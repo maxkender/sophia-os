@@ -1,0 +1,3386 @@
+{
+ "id": "sg-075",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "d334ed81-1143-4cf4-ad8f-c86798115419",
+ "musique": {
+  "titre": "sonido original - Lexn🧛🏽",
+  "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
+ },
+ "notes": "Déclinaison G2 de sg-039 (06/12) : même promesse (« … que tu peux apprendre en un jour »), autres mots (« … à acquérir en un après-midi »), couverture neuve dans son style, musique de sg-039. Étapes : PowerPoint, smoothie, Canva, Sophia en étape 4 (cta C, « PIQUER / SA CURIOSITÉ »), site web, limonade maison ; vraies vidéos natives. Écart : en lv, la limonade devient « PAGATAVOT / ĀBOLU KOMPOTU » (compote de pommes, TheWamda), faute de tuto letton de limonade (seulement des chaînes traduites ou une vidéo avec enfant). Rose et pouls écartés (chaînes doublées, rien en fi/lt/lv).",
+ "titre": {
+  "fr": "Compétences 10/10 à acquérir en un après-midi",
+  "en": "10/10 skills to pick up in one afternoon",
+  "de": "10/10-Skills, die du an einem Nachmittag lernst",
+  "it": "Competenze 10/10 da imparare in un pomeriggio",
+  "pt-BR": "Habilidades 10/10 pra aprender em uma tarde",
+  "tr": "Bir öğleden sonrada öğrenebileceğin 10/10 beceriler",
+  "ro": "Abilități 10/10 de învățat într-o după-amiază",
+  "cs": "Dovednosti 10/10, které zvládneš za jedno odpoledne",
+  "hu": "10/10-es készségek, amiket egy délután alatt megtanulsz",
+  "el": "Δεξιότητες 10/10 που μαθαίνεις σε ένα απόγευμα",
+  "sr": "Veštine 10/10 koje naučiš za jedno popodne",
+  "es": "Habilidades 10/10 para aprender en una tarde",
+  "es-419": "Habilidades 10/10 que aprendes en una tarde",
+  "pl": "Umiejętności 10/10, które opanujesz w jedno popołudnie",
+  "sk": "Zručnosti 10/10, ktoré zvládneš za jedno popoludnie",
+  "hr": "Vještine 10/10 koje naučiš za jedno poslijepodne",
+  "sv": "10/10-färdigheter att lära sig på en eftermiddag",
+  "lv": "10/10 prasmes, ko apgūt vienā pēcpusdienā",
+  "bg": "Умения 10/10, които усвояваш за един следобед",
+  "fi": "10/10 taidot, jotka opit yhdessä iltapäivässä",
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 à acquérir en un après-midi #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills to pick up in one afternoon #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die du an einem Nachmittag lernst #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 da imparare in un pomeriggio #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 pra aprender em uma tarde #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Bir öğleden sonrada öğrenebileceğin 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 de învățat într-o după-amiază #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které zvládneš za jedno odpoledne #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10/10-es készségek, amiket egy délután alatt megtanulsz #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "Δεξιότητες 10/10 που μαθαίνεις σε ένα απόγευμα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "Veštine 10/10 koje naučiš za jedno popodne #učinatiktoku #samorazvoj #veštine",
+  "es": "Habilidades 10/10 para aprender en una tarde #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "Habilidades 10/10 que aprendes en una tarde #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "Umiejętności 10/10, które opanujesz w jedno popołudnie #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "Zručnosti 10/10, ktoré zvládneš za jedno popoludnie #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje naučiš za jedno poslijepodne #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10/10-färdigheter att lära sig på en eftermiddag #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10/10 prasmes, ko apgūt vienā pēcpusdienā #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които усвояваш за един следобед #учисвтикток #саморазвитие #умения",
+  "fi": "10/10 taidot, jotka opit yhdessä iltapäivässä #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10/10 įgūdžiai, kuriuos išmoksi per vieną popietę #mokykistiktoke #saviugda #įgūdžiai"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "À ACQUÉRIR",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UN",
+      "cap": 150
+     },
+     {
+      "t": "APRÈS-MIDI",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "TO PICK UP",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "IN ONE",
+      "cap": 150
+     },
+     {
+      "t": "AFTERNOON",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 122
+     },
+     {
+      "t": "DIE DU AN",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EINEM NACHMITTAG",
+      "cap": 150
+     },
+     {
+      "t": "LERNST",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122
+     },
+     {
+      "t": "DA IMPARARE",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "IN UN",
+      "cap": 150
+     },
+     {
+      "t": "POMERIGGIO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PRA APRENDER",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EM UMA",
+      "cap": 150
+     },
+     {
+      "t": "TARDE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BİR ÖĞLEDEN SONRADA",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÖĞRENEBİLECEĞİN",
+      "cap": 160
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "DE ÎNVĂȚAT",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÎNTR-O",
+      "cap": 150
+     },
+     {
+      "t": "DUPĂ-AMIAZĂ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTERÉ ZVLÁDNEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDNO",
+      "cap": 150
+     },
+     {
+      "t": "ODPOLEDNE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 122
+     },
+     {
+      "t": "AMIKET",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EGY DÉLUTÁN ALATT",
+      "cap": 150
+     },
+     {
+      "t": "MEGTANULSZ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΠΟΥ ΜΑΘΑΙΝΕΙΣ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΣΕ ΕΝΑ",
+      "cap": 150
+     },
+     {
+      "t": "ΑΠΟΓΕΥΜΑ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE NAUČIŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDNO",
+      "cap": 150
+     },
+     {
+      "t": "POPODNE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "PARA APRENDER",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UNA",
+      "cap": 150
+     },
+     {
+      "t": "TARDE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE APRENDES",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UNA",
+      "cap": 150
+     },
+     {
+      "t": "TARDE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 122
+     },
+     {
+      "t": "KTÓRE OPANUJESZ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "W JEDNO",
+      "cap": 150
+     },
+     {
+      "t": "POPOŁUDNIE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTORÉ ZVLÁDNEŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDNO",
+      "cap": 150
+     },
+     {
+      "t": "POPOLUDNIE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE NAUČIŠ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZA JEDNO",
+      "cap": 150
+     },
+     {
+      "t": "POSLIJEPODNE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 122
+     },
+     {
+      "t": "ATT LÄRA SIG",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "PÅ EN",
+      "cap": 150
+     },
+     {
+      "t": "EFTERMIDDAG",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "KO APGŪT",
+      "cap": 160
+     },
+     {
+      "t": "VIENĀ PĒCPUSDIENĀ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 122
+     },
+     {
+      "t": "КОИТО УСВОЯВАШ",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "ЗА ЕДИН",
+      "cap": 150
+     },
+     {
+      "t": "СЛЕДОБЕД",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "JOTKA OPIT",
+      "cap": 160
+     },
+     {
+      "t": "YHDESSÄ ILTAPÄIVÄSSÄ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 122
+     },
+     {
+      "t": "KURIUOS IŠMOKSI",
+      "cap": 200,
+      "couleur": "brun"
+     },
+     {
+      "t": "PER VIENĄ",
+      "cap": 150
+     },
+     {
+      "t": "POPIETĘ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kODQULUGi-A",
+     "titre": "Comment Faire Un Bon POWERPOINT : Les BASES [Tutoriel 2020]",
+     "chaine": "Alex Tutoriel PowerPoint",
+     "vues": "1 M de vues",
+     "date": "il y a 6 ans",
+     "duree": "14:39",
+     "avatar": "https://yt3.ggpht.com/WN1MrNFwIQWIT1NmWL3hWjQdm2_4cmIpTS_yjqbIl_yo2T959DEUphMCaINkeXMxTSgYbLNK-1c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE A",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l5Ij7nUy9UQ",
+     "titre": "PowerPoint Tutorial for Beginners",
+     "chaine": "Kevin Stratvert",
+     "vues": "4.1M views",
+     "date": "3 years ago",
+     "duree": "20:28",
+     "avatar": "https://yt3.ggpht.com/FHaircC3fnPqOhk3M4POJQlPF2_yVnCj5W60SNbFL_zK5jzmJ5mNyFVaoLKZufC4uPo4WP8gQw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "POWERPOINT",
+     [
+      {
+       "t": "ERSTELLEN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cie6V4gPm5I",
+     "titre": "Wie erstelle ich eine einfache Powerpoint-Präsentation?",
+     "chaine": "Der Werklehrer (Ich und mein Holz)",
+     "vues": "310.562 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "12:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lSWZn90Fa6Oq4jyMX_sw2S_pWnauVcX6HBjZFtpg42qrk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CREARE UN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wQ-vhqdMzfQ",
+     "titre": "Come fare un power point",
+     "chaine": "Giovanni Raffaele Marchese",
+     "vues": "486K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "9:45",
+     "avatar": "https://yt3.ggpht.com/NzbHOWsqySYylyyuLRfxWltJVF3p9wQ8BHVJvxBl2IwuruS31cYXpfvXStPYAmgs1bwo626U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CRIAR SLIDES",
+     [
+      {
+       "t": "NO POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "t0MNW1wQDhc",
+     "titre": "COMO FAZER UM SLIDE NO POWER POINT (ATUAL)",
+     "chaine": "Dicas de informática!",
+     "vues": "1,7 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "9:26",
+     "avatar": "https://yt3.ggpht.com/F7s0fY4bQgcU6KZANtTQszx-BJ1V2aBs98r_1jBdKdFGAmpJrCid94tfqV9CSevy2kuzZtcq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "POWERPOINT",
+     [
+      {
+       "t": "SUNUMU HAZIRLAMAK",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eMhJOPQmChA",
+     "titre": "POWERPOİNT İLE BASİT SUNUM HAZIRLAMA / POWERPOİNT NASIL KULLANILIR? SLAYT YAPIMI",
+     "chaine": "Alternator Web",
+     "vues": "1,2 Mn görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgQDyLZwdQKFz3-mst7JOcrkVdaaac7g9qnJ19tbcVaA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI UN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iGMLJwKFIJM",
+     "titre": "🎤 Cum să îți creezi prima prezentare Microsoft PowerPoint | Tutorial pas cu pas pentru începători",
+     "chaine": "Aidu",
+     "vues": "190 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "15:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh4zcY1ims9_M3uCtkRYl17QaUFx9zTqdTS6sEWTV8Mh4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDĚLAT",
+     [
+      {
+       "t": "PREZENTACI",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8C6ju4ey5T8",
+     "titre": "Vytvoř Krásnou Prezentaci za 10 Vteřin | PowerPoint",
+     "chaine": "Elwen",
+     "vues": "19 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "3:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfVv2vZf_YhlOEmD63VrcW3iMVyPpjc2EnECfS9LPgUw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PREZENTÁCIÓT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mrh57moShm4",
+     "titre": "Powerpoint bemutató készítése, alapok 1.",
+     "chaine": "Zoltán Kovács",
+     "vues": "125 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "26:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nAj1f3-2bWiURjD1wUkQUTMGGKzO3uBnU0_YCM2pfO-w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΠΑΡΟΥΣΙΑΣΗ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8TmY6IfCUrc",
+     "titre": "Δημιουργία απλής παρουσίασης στο PowerPoint",
+     "chaine": "techteacher. gr",
+     "vues": "61 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "3:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBpHVapz79i_Ro0Pcma0HM9IDT47VRktbyhlNDvDlzuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "PREZENTACIJU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GRkSqb4xUJk",
+     "titre": "KAKO NAPRAVITI JEDNOSTAVNU PREZENTACIJU U POWER POINTU? PowerPoint presentation for beginners",
+     "chaine": "Filip Ljubojević",
+     "vues": "155 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "3:21",
+     "avatar": "https://yt3.ggpht.com/fA38Oq6NnKlhNQoiW1Te2RDerCBtYD-kbfWADChQwvRwMlHCtuvdbe1reFqBaQDtH2tM5nj-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eAEbWuPcXGM",
+     "titre": "COMO CREAR PRESENTACIONES DE DIAPOSITIVAS EN POWER POINT",
+     "chaine": "Praza Tech",
+     "vues": "289 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "9:29",
+     "avatar": "https://yt3.ggpht.com/Ax27KufivtovNeBdzBmam_iPatVS4_GPu-iBdd5RXB3XoJB1075G6RutXgaMvyJT8DifwV7p=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER UNA",
+     [
+      {
+       "t": "PRESENTACIÓN",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iludHqywMIQ",
+     "titre": "Como Hacer una Presentación en POWERPOINT | Aprende a Crear Diapositivas Paso a Paso",
+     "chaine": "EduProgramas",
+     "vues": "15 k vistas",
+     "date": "hace 1 año",
+     "duree": "17:38",
+     "avatar": "https://yt3.ggpht.com/k-5jGkgiCFz0nElAKO1UECibsP9ok5prNv2cX7tF2_VbYRvDdvvWoJsyS0EklQ3Tu9Dn0p373Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "PREZENTACJĘ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fgfViofnLyg",
+     "titre": "Jak zrobić prezentację w Power Point?",
+     "chaine": "Evir",
+     "vues": "434 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "21:47",
+     "avatar": "https://yt3.ggpht.com/atUI6F9e_A-vDR-4S9Qop7LVqZtmRGmHpuflUbomE2ynhnlxNkjoFDXIVD12VNZmBstOl_8UMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ",
+     [
+      {
+       "t": "PREZENTÁCIU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SXFq72EZiDs",
+     "titre": "PowerPoint - vytvorenie prezentácie",
+     "chaine": "Iveta Kubicová",
+     "vues": "24 tis. zhliadnutí",
+     "date": "pred 6 rokmi",
+     "duree": "33:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mWTx625j_bNYyjgvf5nUVXuSKniHG5aJ_tTudNuMM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "PREZENTACIJU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vDI6dUn6Tmk",
+     "titre": "KAKO NAPRAVITI NAJBOLJU PREZENTACIJU + PRIMJER | Marija Vlahović",
+     "chaine": "Marija Vlahović",
+     "vues": "81 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "16:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k38vQ-I1xRvCXBt3SCyYl_T5GOQOL_36r-gK56eTdgB5I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA EN",
+     [
+      {
+       "t": "POWERPOINT",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vXllxp7DFFc",
+     "titre": "Hur man gör en PowerPoint presentation",
+     "chaine": "M.Akerman",
+     "vues": "91 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "7:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lkd0rxDNf5fMK_UoPYRhOsgwNtwY9ZOs1KY-dpA5QhVhAqxMEwBKhHbjPdHHUvhecsUw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZVEIDOT",
+     [
+      {
+       "t": "PREZENTĀCIJU",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3Csg78VUb6c",
+     "titre": "Kā veidot prezentāciju?",
+     "chaine": "Psoft",
+     "vues": "9,3 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "27:22",
+     "avatar": "https://yt3.ggpht.com/vqb7LAKY4Xkfr-0fTgX26lZ-QGzv1tMEdw36-5DBZJBCMrY9rxXHIHMy0CYmlam_8a2nyRTxMg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАПРАВИШ",
+     [
+      {
+       "t": "ПРЕЗЕНТАЦИЯ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WJplJ6s3DaM",
+     "titre": "Как се прави лесна и бърза презентация с Power Point",
+     "chaine": "ellszz",
+     "vues": "176 хил. показвания",
+     "date": "преди 12 години",
+     "duree": "11:03",
+     "avatar": "https://yt3.ggpht.com/MiODie2UH4bxpVeVpqui0yqVsIeKohQEBR1kJ3SVjn8G3fP8amZ93iGvjf-5rdQiwNf_rwR4sA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEHDÄ",
+     [
+      {
+       "t": "POWERPOINT-ESITYS",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3f5wOzCkdlQ",
+     "titre": "PowerPoint - uuden esityksen muodostaminen",
+     "chaine": "TAMK Digitalisaatio",
+     "vues": "14 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "6:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYb2UKi-RlxY4thxRqNm2xtsHsVpS7Os0hV8oxZSoPDy0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUKURTI",
+     [
+      {
+       "t": "PRISTATYMĄ",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pSKzAqzdh2U",
+     "titre": "Pirmoji skaidrių kūrimo pamoka su PowerPoint",
+     "chaine": "Vaida Rutkauskienė",
+     "vues": "13 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "22:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzvqBzC6fY6zA6uGYray-m98W0rLkFN-UBKQZGT0pe5rCZwKob-WW8VOH_U81sHWX3tg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UN",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VnLboiHg2Mo",
+     "titre": "4 SMOOTHIES POUR FAIRE LE PLEIN DE VITAMINES -- FOOD IS LOVE",
+     "chaine": "Food is Love",
+     "vues": "1 M de vues",
+     "date": "il y a 5 ans",
+     "duree": "4:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mUgTxgdHYZvgwz5yrBKV-gxDymSGdShR793eQEd6Nrsg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE A",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2CzMagqdjko",
+     "titre": "The Easy Guide On Making Just About Any Smoothie",
+     "chaine": "Joshua Weissman",
+     "vues": "4.1M views",
+     "date": "7 years ago",
+     "duree": "6:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfXRvoxu5cFt2H4WhJfFLbL5SVdzmvEnFymnPzH3_1qPM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SMOOTHIES",
+     [
+      {
+       "t": "SELBER MACHEN",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hvLxjXURkM4",
+     "titre": "Smoothies selber machen | 3 EINFACHE Smoothie Rezepte | Wenige Zutaten",
+     "chaine": "Let's Cook mit Julian",
+     "vues": "278.943 Aufrufe",
+     "date": "vor 9 Jahren",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/AXWDSGk0PS_WxVx_hHxH9bVwEld-vah1uCjkpseOr7aTibNNycgvBJ6NdWXt7hLYQq8uCYHK=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PREPARARE",
+     [
+      {
+       "t": "UN FRULLATO",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UNFoTkuRs2Y",
+     "titre": "Guida pratica per preparare qualsiasi FRULLATO",
+     "chaine": "Cucina Botanica",
+     "vues": "203K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/TUN0HlwEJKRrkn4NVPv_NaKtWc79cel7JZJuFTvrNkuZo_WkcrwgAi1ZKD-FkALDi5ak4IDG=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "VITAMINA DE FRUTAS",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hOlNy2CL7Es",
+     "titre": "3 VITAMINAS DE FRUTAS PARA UM CAFÉ DA MANHÃ OU LANCHE SAUDÁVEL | PLANTTE",
+     "chaine": "Plantte",
+     "vues": "126 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kVJIqNqdE7vsCMXASMS_IuZyZv2KHswMw5j98Q7_h9CQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "SMOOTHIE",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HzqJrezYd_E",
+     "titre": "VİTAMİN DEPOSU 3 Muhteşem Smoothie Tarifi",
+     "chaine": "Nefis Yemek Tarifleri",
+     "vues": "633 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/tX0tJPs42-5_5cy9RbtEDs90jzkQuKvgWO3Hj-lzIG8aQdtME1ffs1jloPkNzBtFDZ0GNqY0rA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI UN",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CKEwkyEScQk",
+     "titre": "Smoothie de fructe | Fruit smoothie (CC Eng Sub) | JamilaCuisine",
+     "chaine": "JamilaCuisine",
+     "vues": "643 K vizionări",
+     "date": "acum 10 ani",
+     "duree": "4:55",
+     "avatar": "https://yt3.ggpht.com/s2Fxa4zotL6Fkm8JY4IT62dFuWBbYIZRVm27YvbpkVpv-79b3f9qaesA15ldMAQhI07WjcotwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDĚLAT",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nL1c5tK22-c",
+     "titre": "Ovocný smoothie recept na Onefit.cz: Ovocný smoothie šejk plný vitamínů",
+     "chaine": "Onefit.cz",
+     "vues": "20 tis. zhlédnutí",
+     "date": "před 11 lety",
+     "duree": "2:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcd32ioH9ruInOZUCvlSUBhp7OdXg2t7kFCU0ENuZvDA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "SMOOTHIE-T",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mnvTDKZbcCM",
+     "titre": "3 tuti napindító smoothie",
+     "chaine": "Street Kitchen",
+     "vues": "73 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "6:39",
+     "avatar": "https://yt3.ggpht.com/3fJMKfBUrEM8w4WhBqBI-Md-eoeRjHcnuQZ9EGOOtgDa2nRkBRrVRwop9sZ-SlvEBei7E0lT0Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "p4-VImDj4QM",
+     "titre": "How To: Πώς Αποθηκεύουμε Μερίδες για Smoothies | Άκης Πετρετζίκης",
+     "chaine": "Άκης Πετρετζίκης",
+     "vues": "16 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "1:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLV72YCxwdZEQtRYjPH6t7qAVkutpH67S_o4FtjH2YOsk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FhXOnpkZPTk",
+     "titre": "VITAMINSKA BOMBA ZA IMUNITET-ODLICAN SMUTI ZA SVAKI DAN* RECEPT*",
+     "chaine": "Moja Kuhinja Official",
+     "vues": "18 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "2:30",
+     "avatar": "https://yt3.ggpht.com/fckBJ8dm16KN_dl6Ul7gaTIwXsaAJF_CLF9cTIz6LUUdVBH1EUW_gfyE_Pu7vvYHXwvTIy0T=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "BATIDO",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4v2jDybeJ8Q",
+     "titre": "3 Recetas de Batidos de Fruta Sanos y Fáciles | Smoothies de Frutas",
+     "chaine": "Up to Craft",
+     "vues": "1,5 M de visualizaciones",
+     "date": "hace 10 años",
+     "duree": "2:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfD32uk8mBx_DH4DRqWYtgJ_0rmY766ubkpWmMG_N0U9M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER UN",
+     [
+      {
+       "t": "LICUADO",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "O6JPhulvGUA",
+     "titre": "🍌🥛 Licuado de Plátano con Leche | Bebida Cremosa, Nutritiva y Deliciosa",
+     "chaine": "Cecilia Tupac",
+     "vues": "162 k vistas",
+     "date": "hace 1 año",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/guEdUNI0iZMV154qsoHpOHp-HsytNW63fIdyLWdYcj_ofuD39hQIcinTnjUyuunSN002lmym=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "ZDROWY KOKTAJL",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jualTMK4HKQ",
+     "titre": "🍅ZDROWE KOKTAJLE WARZYWNE - Z BURAKA, SELERA, MARCHEWKI I SZPINAKU | Nutka Smaku",
+     "chaine": "Nutka Smaku",
+     "vues": "35 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "3:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7yc5UYtewLfl6oUwbS0GcSUCa4i05LU-4ejl4rQOkLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mXH5hSc7IV8",
+     "titre": "TOP 3 najlepšie zdravé smoothie recepty",
+     "chaine": "Fit recepty - Lucia Wagnerová",
+     "vues": "60 tis. zhliadnutí",
+     "date": "pred 8 rokmi",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/HquGJL6_QoElwv5IIexvsHkdgs-S2PkKwmVtvLO-kcwnLUQKbRpi5uAnKyJ2DECffSWKeogt=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Dyijgjxiz2w",
+     "titre": "Zdravi doručak za 5 minuta, smoothie sa zobenim pahuljicama. Bez mlijeka, bez šećera!",
+     "chaine": "MammaMia Recepti",
+     "vues": "414 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/EfpHY5LotyvWfcTPwy2GAIHh_03RLlY5OxBkQcY6bbka0_vxU74iFdmw9ipiUynjLceL3Ztrmw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA EN",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "g2DHLcCDiTg",
+     "titre": "Smoothie för att kickstarta vintermorgonen",
+     "chaine": "Matgeek",
+     "vues": "35 tn visningar",
+     "date": "för 9 år sedan",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ncqqOM2gb-xTDXk4vIH5JLtnYqpCwEt_kdH2utzyzT5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT",
+     [
+      {
+       "t": "SMŪTIJU",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pQADNbLGUo8",
+     "titre": "Raimonda Zommera dārzeņu smūtija recepte",
+     "chaine": "Rīta Panorāma",
+     "vues": "1,5 tūkst. skatījumu",
+     "date": "pirms 10 gadiem",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxooXYtlhMP4yC389fK2_VoSdwhTW2_X0MhxIyfndw1w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАПРАВИШ",
+     [
+      {
+       "t": "СМУТИ",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Rnw0FmW_Vp8",
+     "titre": "ПЛОДОВО-ТРОПИЧЕСКО СМУТИ | ВИДЕО РЕЦЕПТА",
+     "chaine": "Хапка по Хапка",
+     "vues": "4,3 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSQqzIuVhHfiC8Dwad4VMTjOUr520sy-vRNmXTKiliAFk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEHDÄ",
+     [
+      {
+       "t": "SMOOTHIE",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w9kILe8IDiw",
+     "titre": "Smoothie-juoman tekeminen",
+     "chaine": "Paputuubi",
+     "vues": "16 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "2:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lLjdtEG2OGXDthDHR-uXFHlf9xfXFbmNND_a_SnrOCPg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PASIGAMINTI",
+     [
+      {
+       "t": "ŽALIĄ KOKTEILĮ",
+       "couleur": "#3a9a5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0YqXt1oXO2M",
+     "titre": "Žaliasis kokteilis: vartokite kasdien organizmui stiprinti",
+     "chaine": "Tavo Sveikata",
+     "vues": "559 peržiūros",
+     "date": "prieš 3 metus",
+     "duree": "7:58",
+     "avatar": "https://yt3.ggpht.com/RmrAZGduxv5C73ZtlUS-qLAZplJE7elan8iJYxyDtYx2wTzJJ4Y1dt5EAubQtJf6-y-WnMK3=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "MAÎTRISER",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kKKHqD-CJf8",
+     "titre": "Comment utiliser CANVA : Tuto en français, le guide complet de A à Z",
+     "chaine": "Labo Des Réseaux",
+     "vues": "1 M de vues",
+     "date": "il y a 6 ans",
+     "duree": "23:17",
+     "avatar": "https://yt3.ggpht.com/mP8pcFEDMVdNTpqBb6Qw8fnu88hnvP7ZYfwPn6W7RL7zudkQDUWTUummJ4NnQBQh4-3Di5KwZvg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MASTER",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jzWxBuvwuwQ",
+     "titre": "MASTER CANVA IN 15 MINUTES! Canva Tutorial For Beginners",
+     "chaine": "Aurelius Tjin",
+     "vues": "2.6M views",
+     "date": "2 years ago",
+     "duree": "16:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kO961qZxMmc8x-TiD1SLnltIvwhVz-3PUL1Ex2H5Da0YLm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "CANVA",
+     [
+      {
+       "t": "BEHERRSCHEN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s7jPXnFDyTA",
+     "titre": "Crashkurs für Anfänger | Canva Tutorial Deutsch",
+     "chaine": "Schulung Für Dich",
+     "vues": "225.617 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "39:04",
+     "avatar": "https://yt3.ggpht.com/14jwJ1lMLf0ChU16i0_ZCTbXGfLA9sgQS4b1O2BFDDb4Q7q7ktidZPuyGIh27LcdIb2B5nRyiIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "USARE",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "89ktUcZEx4w",
+     "titre": "Tutorial: Canva Base spiegato in 5 minuti",
+     "chaine": "Aida Digital Branding",
+     "vues": "53K visualizzazioni",
+     "date": "2 anni fa",
+     "duree": "6:15",
+     "avatar": "https://yt3.ggpht.com/kQP5_wUP-hp_Zd_rqf_G6DwfoI-8i6REdLPp6Z7LBJm-_tjrcS0WwDQGK70EUQe8jhj6IYvBGw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "O CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mfrWF5bymGg",
+     "titre": "COMO USAR CANVA DO ZERO PARA INICIANTES | Como criar post no Canva",
+     "chaine": "Sabrina Adriane",
+     "vues": "725 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "24:35",
+     "avatar": "https://yt3.ggpht.com/buhlED8T5Iycyhhn7UsaoPDXOUwjalFqxqEYU-w_UXVXZ72of7CareakEiwXLnd4Rk0HMPEItw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "CANVA",
+     [
+      {
+       "t": "KULLANMAK",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BKJYSTVXG2A",
+     "titre": "Canva Nasıl Kullanılır? 10 Dakikada Canva Dersi",
+     "chaine": "Bu Ne Biçim Ders",
+     "vues": "355 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "11:07",
+     "avatar": "https://yt3.ggpht.com/p-12KBemINEx10-CHSqAuvNG_MTNpU74_qdvue27tHYQD71tSPySa_yKlF_Ar5h0fSFpfzrElt0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FOLOSEȘTI",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W_9S-jK05KE",
+     "titre": "Canva Pentru Incepatori - Invata Canva Rapid (Cu exemple)",
+     "chaine": "MP-Educativ",
+     "vues": "47 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "10:46",
+     "avatar": "https://yt3.ggpht.com/6eDFmFi-JW4XaEWgWkaFeTNAE_BjWIpwxktvJJJseQbMp51xi2Sj3PqfRWnsJAbr0G2j6JuM50I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "OVLÁDAT",
+     [
+      {
+       "t": "CANVU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "hTGTdO39YTo",
+     "titre": "Canva pro začátečníky: jak v ní pracovat a udělat první logo",
+     "chaine": "Karel Hladiš",
+     "vues": "10 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "13:09",
+     "avatar": "https://yt3.ggpht.com/azg3owIZ92cbSwxmTf6a4a6muqtabtfTlIy0RM8KWoT71LajGR0tjCO0fxk7K5lgLbtxG6g7jQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "A CANVÁT",
+     [
+      {
+       "t": "HASZNÁLNI",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "y89Y-8H1EtI",
+     "titre": "Canva használata kezdőknek | Gyorstalpaló 2024",
+     "chaine": "Dávid Major",
+     "vues": "38 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "9:46",
+     "avatar": "https://yt3.ggpht.com/FzNmKHUKyRsK6dZr89SVaHHfuzp-0cXraMxz1CuyKUZxgD6Uu56WseWWe7x0L_F9QtnLFbbC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΜΑΘΕΙΣ",
+     [
+      {
+       "t": "ΤΟ CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9jvNdOYo0z8",
+     "titre": "Canva Tutorial (Greek - Ελληνικά)",
+     "chaine": "Mousikoukis",
+     "vues": "28 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "28:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_loLAZNlJAWfKCsYnucgdRulG9xQgNoIJ9wT3tR9KlHHA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "SAVLADATI",
+     [
+      {
+       "t": "CANVU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ESFdByQWooA",
+     "titre": "Canva za početnike 2022. / Kako se koriste opcije, alati i radna površina u Canvi / Miloš Brender",
+     "chaine": "Miloš Brender",
+     "vues": "31 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "41:44",
+     "avatar": "https://yt3.ggpht.com/JOqmtnQAnkmyo_GTiNJULFnVTRUKcZBmss6aBxfXLONFxx4cuqFv0euxtEDg_V6EzOMlAZ3isQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kMOZK3Y31UI",
+     "titre": "Canva 2026: Curso Completo para Principiantes (Tutorial desde Cero) ✨",
+     "chaine": "Digitaldemy",
+     "vues": "194 K visualizaciones",
+     "date": "hace 9 meses",
+     "duree": "39:52",
+     "avatar": "https://yt3.ggpht.com/AkrbDu9ANM-KEsDabPvK4INwSO8m_NRaF9Gk2CyOAmFneOlqYTBQfsvff7Y4meA0OF_VJBfq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "USAR",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "K_h8vVleTC0",
+     "titre": "Como usar CANVA GRATIS 2026 TUTORIAL",
+     "chaine": "Susan Gorbina",
+     "vues": "1.3 M de vistas",
+     "date": "hace 3 años",
+     "duree": "28:01",
+     "avatar": "https://yt3.ggpht.com/TFBLgpsitGc4oJ9Bqxo9yY7L-Sk8cNbgtBbMlguTkXZjz0Uh-o3ajyorHhHjGFZEhajIV4a8EA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPANOWAĆ",
+     [
+      {
+       "t": "CANVĘ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I2iyJLzkNnA",
+     "titre": "CANVA w 20 minut - dla całkiem początkujących - POKAZUJĘ krok po kroku najfajniejsze funkcje",
+     "chaine": "Daria Robbe - Marka na sukces",
+     "vues": "109 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "25:17",
+     "avatar": "https://yt3.ggpht.com/Rk9mmPv72M9vNf-sHkZc3YDmD5DClOfdy8g6SUEtji87Ol8SucSVKB9vkAdtEvWnuZYmbisaNl0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "OVLÁDAŤ",
+     [
+      {
+       "t": "CANVU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uv-S2T1EAXs",
+     "titre": "Canva - návod ako s ňou pracovať, výroba dizajnov, fotiek a videí",
+     "chaine": "Matej Mravec",
+     "vues": "5 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "28:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m8B0NuS5HOL9F4seK2bCZNJ0KJ-1OPMUdtq-qG_1xJwtv-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SVLADATI",
+     [
+      {
+       "t": "CANVU",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AFYxg5I6TW0",
+     "titre": "Digitalni radni list i povlačenje elemenata u Canvi | Canva Hrvatska",
+     "chaine": "Canva Hrvatska",
+     "vues": "409 pregleda",
+     "date": "prije 3 godine",
+     "duree": "4:44",
+     "avatar": "https://yt3.ggpht.com/6JD6fYEGV1DrIFxuqPF3fNvzznKZqDeLfLPKcAvpoxQLTtMo2Vn9oYRC2ythfBhsM7_ByoKIzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BEMÄSTRA",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FxfWZnhM8dI",
+     "titre": "Kom igång med Canva nybörjare",
+     "chaine": "Hälsocoach online",
+     "vues": "10 tn visningar",
+     "date": "för 4 år sedan",
+     "duree": "7:33",
+     "avatar": "https://yt3.ggpht.com/vwZ9Pl24N57lzOZopVM2qnLrJCFHDs8X_O58qtAzEa_wGpIUTKdpjp-lpk2g_hYlK75LREVcfxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "APGŪT",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HIJn8vG-ogw",
+     "titre": "Canva.com lietošanas pamācība - kā strādāt ar slaidiem?",
+     "chaine": "Ieva Maļinovska",
+     "vues": "1,3 tūkst. skatījumu",
+     "date": "pirms 6 gadiem",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mrJnyOdEQY-wfnv26LQ-gFIkTl6XOWzNKECBLkYHLIQXZU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ОВЛАДЕЕШ",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cOb7lDr9J5c",
+     "titre": "Бързо ръководство: Как да работиш с Canva за начинаещи",
+     "chaine": "Antoaneta Stankovska",
+     "vues": "22 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "26:52",
+     "avatar": "https://yt3.ggpht.com/PAEiSU3yyciIJQaunVuvd78OhEsIOdSSpDNzVfWRz6jFyqr13nRyXJFvJpEZc2mXRBAJg-rE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPPIA",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jl63Y3TUbDw",
+     "titre": "Kuinka käytät canvaa? Tutorial aloittelijoille",
+     "chaine": "Media-Assari",
+     "vues": "28 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "9:53",
+     "avatar": "https://yt3.ggpht.com/RjZWhWgakzYNDnSEMxeY66DgaJ9Vp0uegEQrVbQ96tVOTRbKpA7C4hnK3cNxdI6fxUKFBhKf=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMOKTI",
+     [
+      {
+       "t": "CANVA",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ujwxDjbEAyo",
+     "titre": "Kaip naudotis \"CANVA\"",
+     "chaine": "SEO STEP - Svetainių Kūrimas, SEO Paslaugos",
+     "vues": "14 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "18:30",
+     "avatar": "https://yt3.ggpht.com/rayItcY5ve92E0493msnrtAj1uVWxjnXnnbnw0MYESwl9dnqwWu_ijyRb93a96XTj2i2HazL2uA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "PIQUER",
+     [
+      {
+       "t": "SA CURIOSITÉ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce que j'ouvre",
+      "au lieu de scroller."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SPARK",
+     [
+      {
+       "t": "YOUR CURIOSITY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "NEUGIER",
+     [
+      {
+       "t": "ENTFACHEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "was ich öffne,",
+      "statt zu scrollen."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "ACCENDERE",
+     [
+      {
+       "t": "LA CURIOSITÀ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "quello che apro",
+      "invece di scrollare."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "ATIÇAR",
+     [
+      {
+       "t": "A CURIOSIDADE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "o que eu abro",
+      "em vez de rolar o feed."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "MERAKINI",
+     [
+      {
+       "t": "CANLANDIRMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kaydırmak yerine",
+      "açtığım şey."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI APRINZI",
+     [
+      {
+       "t": "CURIOZITATEA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ce deschid",
+      "în loc să dau scroll."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ROZPROUDIT",
+     [
+      {
+       "t": "ZVĚDAVOST",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "co otevírám",
+      "místo scrollování."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ÉBRESZD FEL",
+     [
+      {
+       "t": "A KÍVÁNCSISÁGOD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ezt nyitom meg",
+      "görgetés helyett."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΞΥΠΝΑ",
+     [
+      {
+       "t": "ΤΗΝ ΠΕΡΙΕΡΓΕΙΑ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "PROBUDITI",
+     [
+      {
+       "t": "RADOZNALOST",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umesto skrolovanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "DESPERTAR",
+     [
+      {
+       "t": "LA CURIOSIDAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "AVIVAR",
+     [
+      {
+       "t": "LA CURIOSIDAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en lugar de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ROZBUDZIĆ",
+     [
+      {
+       "t": "CIEKAWOŚĆ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to otwieram",
+      "zamiast scrollować."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "PREBUDIŤ",
+     [
+      {
+       "t": "ZVEDAVOSŤ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "toto otváram",
+      "namiesto scrollovania."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "PROBUDITI",
+     [
+      {
+       "t": "ZNATIŽELJU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ovo otvaram",
+      "umjesto skrolanja."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "VÄCKA",
+     [
+      {
+       "t": "NYFIKENHETEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jag öppnar",
+      "i stället för att scrolla."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MODINĀT",
+     [
+      {
+       "t": "ZINĀTKĀRI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "to es atveru",
+      "ritināšanas vietā."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СЪБУДИ",
+     [
+      {
+       "t": "ЛЮБОПИТСТВОТО СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HERÄTÄ",
+     [
+      {
+       "t": "UTELIAISUUS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PAŽADINTI",
+     [
+      {
+       "t": "SMALSUMĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "CRÉER",
+     [
+      {
+       "t": "SON SITE WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "X7ZA9pteqqQ",
+     "titre": "TUTO WORDPRESS (Débutant) : Créer un site WordPress pour les Nuls",
+     "chaine": "L'Académie Hostinger",
+     "vues": "78 k vues",
+     "date": "il y a 2 ans",
+     "duree": "12:57",
+     "avatar": "https://yt3.ggpht.com/xcCzK1HxxsWZMBwTXEK_7tOMVylqoYmDs-DMhSQaAmgRuuCQ4Z7CyuxmbJmM7r292F8Y2TPpcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "BUILD",
+     [
+      {
+       "t": "A WEBSITE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NxjMH3DHHCQ",
+     "titre": "How to Make a Website for Beginners (2026)",
+     "chaine": "Steve Builds Websites",
+     "vues": "34K views",
+     "date": "2 months ago",
+     "duree": "28:08",
+     "avatar": "https://yt3.ggpht.com/Uf4wHl-yCvN1kQx4u_-MwE0YXXSIpO5H2HwepRKQ6tDmirGoidOHxRHBZ2WaC9cG3uNEBA9aQQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EINE WEBSITE",
+     [
+      {
+       "t": "ERSTELLEN",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "v_z2kgJwPEU",
+     "titre": "Eigene Internetseite erstellen - Anfänger Tutorial Deutsch",
+     "chaine": "Programmieren lernen",
+     "vues": "330.464 Aufrufe",
+     "date": "vor 3 Jahren",
+     "duree": "1:08:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh1hKt9hjsPwNfCgE_3EPrrXuBOJwvL_Kftar4JqIiFw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "CREARE",
+     [
+      {
+       "t": "UN SITO WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KtQJdiPIqTM",
+     "titre": "Come Creare un Sito Web GRATIS in meno di 10 Minuti",
+     "chaine": "Orbita Digitale",
+     "vues": "71K visualizzazioni",
+     "date": "6 anni fa",
+     "duree": "7:24",
+     "avatar": "https://yt3.ggpht.com/yxliCL3_geTTSDXwCd1jMmrCmYcXJT1d13IsSUZinAE-b7KIXdILjy-IPrgx0Di5YaBa6mqVWZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "CRIAR",
+     [
+      {
+       "t": "UM SITE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QC37e8uXbDY",
+     "titre": "COMO CONSTRUIR UM SITE DE 2 MIL REAIS EM 30 MINUTOS COM IA E SEM CODAR",
+     "chaine": "Nerds de Negócios",
+     "vues": "105 mil visualizações",
+     "date": "há 3 meses",
+     "duree": "15:30",
+     "avatar": "https://yt3.ggpht.com/kWR6tINMMvP9J2_shYvBeojfWWdTW6Bs8Q1IBJ_TXU3_6ldt4MLvCWa6Ci3X5bjGhUW8GNrvZ3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "WEB SİTESİ",
+     [
+      {
+       "t": "KURMAK",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AzI3txg6MKk",
+     "titre": "WEB SİTESİ NASIL YAPILIR? \"Sıfırdan Wordpress Web Sitesi Oluşturma\" #websitesinasılyapılır",
+     "chaine": "Tasarımcı Dayı",
+     "vues": "628 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "10:23",
+     "avatar": "https://yt3.ggpht.com/zsnUQDKXcK802n_VStddKLjZVkjqAla0ej-C9bXCEnBTnrVJWoDMTCDtWKIZqiKwV7iJdnBu7w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "UN SITE WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cJRA8DgiODA",
+     "titre": "Cum se face un WEBSITE ? *pentru incepatori* (2024)",
+     "chaine": "Tutoriale Gratuite",
+     "vues": "36 K vizionări",
+     "date": "acum 2 ani",
+     "duree": "23:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k7J_U_x5Wb7UjMJrpgPVWRIZMRa8R02yYmgdUvgiOSD8Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VYTVOŘIT",
+     [
+      {
+       "t": "WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Zs6bQKKnDuE",
+     "titre": "Jak vytvořit webové stránky zdarma – návod v 5 krocích",
+     "chaine": "Daniel Križák",
+     "vues": "10 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "28:34",
+     "avatar": "https://yt3.ggpht.com/h-oMFdaW_c6-sX98ZePp5M9ikMUtfpjlfu0nPsXBPpcyXgh9XsniuS9OFqXQM8toNzG8ES2Bwg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "WEBOLDALT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OgGGIKsRcRc",
+     "titre": "WordPress weboldal készítés kezdőknek – 2026 WordPress Oktatóvideó",
+     "chaine": "Készíts Weblapot",
+     "vues": "42 E megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "44:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mA3q9NIY3K033vGXKVS99OF9IJzId94mHOCY5FRfk5RA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΙΣΤΟΣΕΛΙΔΑ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8SE5sbZBeM4",
+     "titre": "Πώς να δημιουργήσετε μία ιστοσελίδα",
+     "chaine": "Webnode στα Ελληνικά",
+     "vues": "280 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "7:39",
+     "avatar": "https://yt3.ggpht.com/LjZBiG0Aa17hr_-ECXpxoKATATrUIva07AaLu5ZnGXKQqlEwXGs8o3vjIuqrmDfME4OMj5FXGg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "SAJT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5JG_SxBUqW4",
+     "titre": "Kako napraviti website bez iskustva",
+     "chaine": "Ivan Mirovic Vlog",
+     "vues": "6,9 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "8:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYdek6fmQlO6yxr28iq3ueHcine5d2hG9Y3US4nrPFIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CREAR",
+     [
+      {
+       "t": "UNA WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WUYqYma1qmw",
+     "titre": "¿Cómo HACER una PÁGINA WEB Desde 0? (Tutorial 2026)",
+     "chaine": "Andres Garza",
+     "vues": "549 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "12:44",
+     "avatar": "https://yt3.ggpht.com/cIr0soR9lJgvp54ZznA6CwRpN9Nd09_OiIMjaAI_F_--5qraoZp-W0aOPEKSdu_noRZD4cUgEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "CREAR",
+     [
+      {
+       "t": "UNA PÁGINA WEB",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aTVtySouXOg",
+     "titre": "Cómo crear una página web gratis con Canva en 5 minutos ✅",
+     "chaine": "Luis R. Silva",
+     "vues": "887 k vistas",
+     "date": "hace 3 años",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/NQlw-h6w0s3didU0Hk2l-ymtnSCFmj-TNfnJ60Mnhc6ffX-MAhOwR_6PP3tzZqOit2CgOB1tSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "STRONĘ WWW",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LD3l5PZsUvk",
+     "titre": "Jak Zrobić Stronę Internetową w 2026? Krok po Kroku",
+     "chaine": "Biznesowi",
+     "vues": "3,3 tys. wyświetleń",
+     "date": "4 miesiące temu",
+     "duree": "18:04",
+     "avatar": "https://yt3.ggpht.com/mRSIrBVeUcgHhtC4JzKYXUNtiBMHv-pHRPysHLxIvob8pkZ9w2yFVrkUlpF8aNOG0HMcdTFxbQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VYTVORIŤ",
+     [
+      {
+       "t": "WEBSTRÁNKU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zaLRoECC3i8",
+     "titre": "Ako vytvoriť web stránku ľahko a rýchlo",
+     "chaine": "VIDEO ACADEMY",
+     "vues": "65 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "8:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kTKNKQxbwoA1GjvfcXlKj3L7KxqfanOB4s6MwCdRVq67M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "WEB STRANICU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wVuNfI2pXOU",
+     "titre": "Jeftino I Brzo Napravi Web Stranicu",
+     "chaine": "Noa Novosel",
+     "vues": "19 tis. pregleda",
+     "date": "prije 4 godine",
+     "duree": "5:03",
+     "avatar": "https://yt3.ggpht.com/9_-coEY90xYTuFxFlxRts6YBiWxzn0BOt5OkO_51AqCDMYyIThkUojKaGAbS9sJgebYzTiAs7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 sata za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "BYGGA EN",
+     [
+      {
+       "t": "HEMSIDA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_3wyfwgrywA",
+     "titre": "DIVI-guiden: Bygg hemsida i Wordpress. Ny design på 10 min (Svenska)",
+     "chaine": "Hillman Academy",
+     "vues": "5,5 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "10:48",
+     "avatar": "https://yt3.ggpht.com/vU_bcTA261xHM_HlYG0gKqTxWblOvUW9GrH5Uaggpcq39vq2k-dQg1kpo4eTUNwD4_bqfq2f=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZVEIDOT",
+     [
+      {
+       "t": "MĀJASLAPU",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AEu-flwdoo0",
+     "titre": "Kā uztaisīt mājaslapu",
+     "chaine": "Ambex LV",
+     "vues": "1,1 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "4:26",
+     "avatar": "https://yt3.ggpht.com/uC3BitQ2dSI3GnAQwVO5W8olF5dc_LkCcgMf-N_pkf_i6ZcDA6EloNpWdIXT6sMeFk66vQ6O=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАПРАВИШ",
+     [
+      {
+       "t": "САЙТ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w1P4m5mMMZE",
+     "titre": "Как да направим уебсайт БЕЗ да разбираме от ПРОГРАМИРАНЕ",
+     "chaine": "Павката Прави Неща",
+     "vues": "6,5 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "9:50",
+     "avatar": "https://yt3.ggpht.com/5OX6VlvEB-7aXT7jUVNp9R2C2NrlYNPeVypswKMHjrSt9mHX85fykAV_xZy8bWH5Y1DpxxFOqdI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEHDÄ",
+     [
+      {
+       "t": "NETTISIVUT",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lv7EWSISrI0",
+     "titre": "Näin teet tyylikkäät nettisivut todella nopeasti WordPressillä",
+     "chaine": "WP-koulu",
+     "vues": "11 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "7:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxdU-8ABBiCPzljGPz7tRHUs394ml6GPr5cESE5QW1-bQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 tuntia oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUKURTI",
+     [
+      {
+       "t": "SVETAINĘ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6B6YyBIAX2w",
+     "titre": "Kaip susikurti internetinį puslapį su WordPress per 10 minučių?",
+     "chaine": "Hostinger Lietuva",
+     "vues": "10 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "11:22",
+     "avatar": "https://yt3.ggpht.com/hgc-TosiA8CX2MiQotyFuDcuLOnD9JAGV_jlK6sRNRgdHHXb7zm96-ElInt8hj5z0o9gZyzjjA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2 val. mokymosi"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE UNE",
+     [
+      {
+       "t": "LIMONADE MAISON",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I85nKlGw9mY",
+     "titre": "Recette de la limonade maison - 750g",
+     "chaine": "750g",
+     "vues": "37 k vues",
+     "date": "il y a 5 ans",
+     "duree": "1:26",
+     "avatar": "https://yt3.ggpht.com/JcO3vwva6-fbfK_Rm2dIdIRQ4-owfjiYZKQabYPcNMvdsN9ClM0JRf5K9_fgQKhrVl8Qrpn5AHI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MAKE",
+     [
+      {
+       "t": "LEMONADE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "COx5Bf0PsQs",
+     "titre": "How to Make Lemonade | Allrecipes",
+     "chaine": "Allrecipes",
+     "vues": "1.9M views",
+     "date": "15 years ago",
+     "duree": "1:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kbMMelLXlcwPGEbCBEoHi8CWZ5LYKW0cBX-3zEFIXIegGc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "LIMONADE",
+     [
+      {
+       "t": "SELBER MACHEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yJfWnRnNbmA",
+     "titre": "Zitronen-Limonade selber machen - das beste Rezept | Leckere Rezepte",
+     "chaine": "Leckere Rezepte",
+     "vues": "39.436 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "1:59",
+     "avatar": "https://yt3.ggpht.com/lrcHoVY12uxmR5AyjRasIQ7nXecKLrPN_jEoGhbilxcWVjwQY37VDEmp5xqHs5mOgpOrgnwfeA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 Min. zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE LA",
+     [
+      {
+       "t": "LIMONATA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6AlrFBK6SCo",
+     "titre": "Limonata Fatto in Casa ! Ricetta Originale 🤩🤩🤩",
+     "chaine": "Fatto in Casa da Alba",
+     "vues": "126K visualizzazioni",
+     "date": "5 anni fa",
+     "duree": "3:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m4Q-GkiuzMizM66koV-ijdgM8S0a_bcMPb-fpn3f_FxC8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "LIMONADA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9QUhRXEBY8o",
+     "titre": "LIMONADA PERFEITA de liquidificador | rende 1,2 litros",
+     "chaine": "Metida a Gourmet",
+     "vues": "895 mil visualizações",
+     "date": "há 5 anos",
+     "duree": "5:18",
+     "avatar": "https://yt3.ggpht.com/0GFFqlgllGVKkNuW7DTYOJYJeboo9KNrmfTGJhVfYcmR3QgNMHsUoEd69IVlw-Avd0kN2b2o9ps=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "LİMONATA",
+     [
+      {
+       "t": "YAPMAK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dUEskp2CxZw",
+     "titre": "Ev Yapımı Limonata Tarifi | Hayat Size Limon Verirse, Siz de Onunla Limonata Yapın 🍋😉",
+     "chaine": "Refika'nın Mutfağı",
+     "vues": "3,4 Mn görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "6:37",
+     "avatar": "https://yt3.ggpht.com/cqoZ06A5fIOfkQOrHQI5xgf7V5uQ2qtm336J9kmaHSHy554jgIUBqHTM6p5fqhHT8QhR3nkU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 dakikada öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "LIMONADĂ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sFfrOp9DtAA",
+     "titre": "Cea mai bună limonadă de casă se face din 3 ingrediente, e foarte aromată și are o culoare minunată!",
+     "chaine": "Bucate Aromate",
+     "vues": "166 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/CjtvKpkB0atNqwLCv98HICKxc0aIyTvEX2mNMmbJDq4pI36QK9sXQ3UCdchf6B-cAX0fClP8rg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "UDĚLAT",
+     [
+      {
+       "t": "LIMONÁDU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TimHH3rGL8s",
+     "titre": "Poctivá citronová limonáda - Roman Paulus - Kulinářská Akademie Lidlu",
+     "chaine": "Kuchyně Lidlu",
+     "vues": "63 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnHNf9fovCFxmB1zs1daJyyEKBWmYOXRObn13YH-Q1TaE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LIMONÁDÉT",
+     [
+      {
+       "t": "KÉSZÍTENI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "unK4Jrjbh-c",
+     "titre": "A legfinomabb limonádé receptje / @anzsykonyhaja",
+     "chaine": "Anzsy konyhája",
+     "vues": "17 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "1:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l8uzAVyz7bv6V6m1LYTJmAO-NMN9VZdNvOmNEq5YYn2Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 perc a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΞΕΙΣ",
+     [
+      {
+       "t": "ΛΕΜΟΝΑΔΑ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f-2u6LUrvDE",
+     "titre": "ΕΥΚΟΛΗ και Δροσιστική Σπιτική Λεμονάδα | Δημήτρης Μιχαηλίδης",
+     "chaine": "Dimitris Michailidis",
+     "vues": "96 χιλ. προβολές",
+     "date": "πριν από 3 έτη",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/lrO2VBTc90myjAmL_-prBUcrp41ADkV5R3Shk1LQuqqgW7OyxXbTs5zrW08HUAdAcRKOl0UhAdo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "LIMUNADU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CxLWp6rpA7M",
+     "titre": "Limunada kao iz poslastičarnice",
+     "chaine": "Oklagija",
+     "vues": "43 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "1:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZGteyhgM74KiPQlrHjZJLdoMqBjaiclkQehsD85ljzA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "LIMONADA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Rd9HV8iweU",
+     "titre": "Limonada casera: la mejor y más fácil receta",
+     "chaine": "Las Recetas de MJ",
+     "vues": "1 M de visualizaciones",
+     "date": "hace 4 años",
+     "duree": "1:17",
+     "avatar": "https://yt3.ggpht.com/5GOz_LWZbY1BNrjitxFZfIugSVcsVWmEJ76KzoS2VaaL9Fm5yYo653EQiymcrXCCnpbg0N0cBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "AGUA DE LIMÓN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IpB4PLibJSM",
+     "titre": "LIMONADA / LEMONADE (AGUA DE LIMON) | Receta Facil",
+     "chaine": "VICKY RECETA FACIL",
+     "vues": "1.3 M de vistas",
+     "date": "hace 13 años",
+     "duree": "3:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUgl3_KyfChJD9een5vfLCtixdOeMbnaeg4a2s_N4zKmY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZROBIĆ",
+     [
+      {
+       "t": "LEMONIADĘ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "897qbTHtkeI",
+     "titre": "Jak zrobić domową lemoniadę?",
+     "chaine": "Kocham Gotować",
+     "vues": "229 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "6:27",
+     "avatar": "https://yt3.ggpht.com/NcT9xqV7BFZUIXmPXPPsZzkXl0Xk82NgD-pchq5KUAAomDPFFNAf6OLHE0qAA_hNOPzY-Wca6g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "UROBIŤ",
+     [
+      {
+       "t": "LIMONÁDU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3Msvb9nVqK8",
+     "titre": "ŠUMIVÉ LIMONÁDY Z BYLINIEK A PLODOV / Domáce šumivé limonády",
+     "chaine": "Zelená Bosorka",
+     "vues": "55 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "10:29",
+     "avatar": "https://yt3.ggpht.com/dkDFlPXdcvkQhx3aOcP0enohbRTR7SDAlJDcofNzHcVXsDG7fj7RSih_2mdMOdptkPmGpV2K=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "NAPRAVITI",
+     [
+      {
+       "t": "LIMUNADU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BNf1dr60OoU",
+     "titre": "KAKO NAPRAVITI SAVRSENU STARINSKU LIMUNADU - OSVJEZENJE ZA NAJVECE VRUCINE",
+     "chaine": "just.katebake",
+     "vues": "119 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "9:58",
+     "avatar": "https://yt3.ggpht.com/KTsYK9uYmSLnQrZbNq3pSsRRtjLVIzOULf9IRe7gAGJZZpNxI6yOxhlORTikWFgGAoeCC0xdoQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min za učenje"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "GÖRA",
+     [
+      {
+       "t": "LEMONAD",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1NL6NwW659Q",
+     "titre": "Mitt kök: Hemlagad lemonad - TV4",
+     "chaine": "Köket",
+     "vues": "4,1 tn visningar",
+     "date": "för 12 år sedan",
+     "duree": "2:43",
+     "avatar": "https://yt3.ggpht.com/shX0wVow2LGlhD0JlIJssWEeOE7eCYrJonP65LJVpswv0H4Z8qS_isJAUNKHiwyZYbzBl3wbog=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PAGATAVOT",
+     [
+      {
+       "t": "ĀBOLU KOMPOTU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "go7iHoj1weE",
+     "titre": "Kā pagatavot gardu ābolu kompotu? Ābolu kompota recepte",
+     "chaine": "TheWamda",
+     "vues": "34 tūkst. skatījumu",
+     "date": "pirms 8 gadiem",
+     "duree": "1:02",
+     "avatar": "https://yt3.ggpht.com/ou3ohLyURRK4dFnjmlrQbHhaTjp3PRvmTNaCeA8vsxQ27Qt5iM-vQ5Ov6WudQnqfiak9m7f_=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАПРАВИШ",
+     [
+      {
+       "t": "ЛИМОНАДА",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NQsKqZj6m5E",
+     "titre": "Как се прави ДОМАШНА ЛИМОНАДА Без Варене. Разхлаждаща Класическа напитка за лятото.",
+     "chaine": "Antonina Petrowa",
+     "vues": "51 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/9FfgyAc3KWdJwthIX2nK1q2zvf2cnipGxdIWtCJJlRLM3XPCYxw3mLgunmhO2FSBKF1E1pfG=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "TEHDÄ",
+     [
+      {
+       "t": "LIMONADIA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "x85gbIPrxLQ",
+     "titre": "Hard Kokki: Sitruunalimonadi",
+     "chaine": "Hard Kokki",
+     "vues": "52 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "7:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPUP_NCJS8jhwRyPo75fRmImza_dFXT3X01_88tOrzZXs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min oppimiseen"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PASIGAMINTI",
+     [
+      {
+       "t": "LIMONADĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eS7NZ_P0_J4",
+     "titre": "Naminis limonadas",
+     "chaine": "Silvija│Virtuvės Fėja",
+     "vues": "2,7 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/H6frMJUlwok0xOS2fm--liduaLX82C-tr7ee3vYp8IrbfGfOMsOvniyUjVfhfpzFMvF93kUGlA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   }
+  }
+ ]
+}

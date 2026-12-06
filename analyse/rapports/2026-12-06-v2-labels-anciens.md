@@ -118,7 +118,7 @@ La règle : on ne déclenche rien tant que le label a au moins 7 jours de stock 
 
 | # | Barreau | Rendement | Pour qui | Qui décide | Comment on saura |
 | --- | --- | --- | --- | --- | --- |
-| 0 | V2 tout seul : la part à tester non prise va à la récolte, puis aux 10 k resservis | 7 % pour un 10 k resservi (RH 3,8 %, alpha_male 13 %) | tous | déjà en place | P77, lundi 8/12 et 15/12 |
+| 0 | V2 tout seul : la part à tester non prise va à la récolte, puis aux 10 k resservis | 7 % pour un 10 k resservi (RH 3,8 %, alpha_male 13 %) | tous | déjà en place | P77, mardis 8/12 et 15/12 |
 | 1 | **Imports frais** : un sujet d'éclaireur par label, et trancher les 7 candidats en attente | 11,4 % en test (RH 32 %, alpha_male 14 %) ; un import qui perce se récolte ensuite à 15 % dans une vingtaine de langues | **RH et clean_study d'abord**, puis alpha_male et weird_alpha | Max (sujets et candidats), éclaireurs | imports valides par semaine et par label (§3) ; tests placés dans le plan |
 | 2 | **Vieux imports**, seulement dans les langues de moins de 7 jours de stock, après les imports frais et les full tests (P79) | 3,5 % de 30 à 60 jours, 2,9 % au-delà : deux fois un full test, et ce qui perce redevient de la récolte | RH (52), clean_study (5), beau_smart_girl (49) ; pas alpha_male, où le resservi fait 13 % | Max (go), moteur : règle du tirage à écrire | % à 10 k de ces tests ; jours de stock de RH en tr, ro, it et el |
 | 3 | **Emprunter la récolte d'un label voisin** : smart_girl sur une partie des comptes clean_study, comme l'A/B weird_alpha + alpha_male (P78) | inconnu : c'est ce que mesure l'A/B (lecture le 22/12) | clean_study : 1,7 jour de 10 k, alors que smart_girl en a 12 à 109 jours dans 11 de ses 14 langues | Max (go) | A/B sur la moitié des 45 comptes clean_study, 14 jours, même requête que `21_ab_weird_alpha.sql` |
@@ -140,7 +140,7 @@ La règle : on ne déclenche rien tant que le label a au moins 7 jours de stock 
 4. **smart_girl, weird_alpha et alpha_male : rien.**
    - Ils ont des semaines de récolte, ou un resservi qui marche.
    - On ne leur ajoute pas de vieux imports.
-5. **Ne pas juger V2 avant le 9/12.** La mesure de lundi 8/12 (P77) ne verra que les posts du 6/12, à moins de 2 jours. La vraie lecture : le 15/12.
+5. **Ne pas juger V2 avant le 9/12.** La mesure du mardi 8/12 (P77) ne verra que les posts du 6/12, à moins de 2 jours. La vraie lecture : le 15/12.
 
 ## Suivi
 
@@ -296,3 +296,103 @@ Trois manques pour décider où mettre les imports :
 Proposition (P90) : ces trois ajouts, plus une ligne d'état par label (« tient sur la récolte », « tient sur ses imports », « ne tient pas : il faut N imports par semaine »). Changement de code et migration : go de Max.
 
 Requêtes : celles de ce rapport sont dans `analyse/outils/v2-labels-anciens-2026-12-06/`.
+
+## 8. Règle de tenue des labels et vue à l'avance (proposition, 6/12 soir)
+
+**Pourquoi le tirage a posé les 22 full tests avant de la récolte.**
+- La part à tester (30 % des créneaux des langues de test) est réservée aux tests. Ce que les tests ne prennent pas va à la récolte (0976).
+- Dans cette part, l'ordre est : imports de moins de 10 jours, puis contenus des podz (full tests), puis imports de 10 à 30 jours. Les tests vont d'abord dans les langues où la récolte est la plus courte.
+- Les imports passent donc bien avant : alpha_male_yellow a 11 tests d'imports demain, beau_smart_girl 17. Les 5 autres labels anciens n'ont aucun import testable : les full tests sont les seuls tests qui leur restent.
+- Coût : chaque full test prend un créneau qui serait allé à la récolte, en pratique un 10 k resservi (7,2 % de posts à 10 k), alors qu'un full test fait 0,3 %. Pour 22 créneaux, cela fait environ 1,5 post à 10 k de moins par jour, sur 7 labels.
+- C'est voulu par V2 : garder un petit flux d'idées neuves quand aucun import n'arrive. Le frein qualité a déjà mis alpha_male et alpha_male_yellow à 1 full test par jour.
+- À trancher au point de P71, vers le 19/12 : si les full tests restent sous 1 % de posts à 10 k, passer leur quota à 0 dans les labels qui tiennent sur la récolte.
+
+**La règle.** Elle est calculée chaque jour après le tirage de 14 h, pour chaque label mixte ou d'import. Les labels 100 % podz gardent la règle de P86.
+
+Trois mesures, lues dans le plan qui vient d'être tiré :
+- **R7 et R14 (récolte).** Part des créneaux hors anglais qui auront encore un 10 k jamais posté dans leur langue dans 7 et 14 jours, si rien de neuf n'arrive. Par langue : stock de 10 k neufs ÷ créneaux par jour.
+- **T (tests).** Jours de tests en stock : (imports testables + contenus de podz en attente) × 2 passages ÷ place pour tester par jour. T est plafonné aux jours qui restent avant que la moitié des imports testables passe la limite d'âge (30 jours ; 60 pour history et psychologiefaits).
+- **F (flux).** Imports valides reçus par semaine, en moyenne sur 14 jours, ÷ besoin. Le besoin est la place pour tester × 7 ÷ 2.
+
+| État | Condition | Ce qui se passe |
+| --- | --- | --- |
+| Vert | R14 ≥ 50 %, ou F ≥ 50 % avec au moins un import en 7 jours, ou T ≥ 14 jours | rien |
+| Orange | ni vert ni rouge | le jour même : un sujet d'éclaireur créé pour le label ; ses candidats en attente remontent sur la page. Si R7 < 50 % et que le label a des imports de 30 à 60 jours, un bouton « ouvrir les vieux imports » (`age_max_import_jours_labels` à 60, réversible, noté au journal) |
+| Rouge | R7 < 25 % et T < 3 jours et aucun import valide en 7 jours | comme orange, et le plan B est préparé : le label de secours est affiché |
+| Rouge 7 jours de suite | — | plan B, en un clic de Max : le label de secours est ajouté à la moitié des comptes du label, tirée au hasard, pour 14 jours |
+| Fin du plan B, 14 jours plus tard | au moins 20 posts mûrs de chaque côté | si les comptes avec le secours font au moins 1,5 fois le % de posts à 10 k des autres : secours sur tous les comptes. Sinon, déplacement des comptes vers le secours (`compte_deplacer`) ou pause, décision de Max |
+| Sortie | 7 jours verts de suite | l'alerte s'éteint ; le secours reste s'il a gagné |
+
+Garde-fous :
+- un seul plan B à la fois par label ;
+- pas de plan B sur un label de moins de 21 jours ;
+- le secours doit garder R14 ≥ 50 % une fois les créneaux ajoutés.
+
+**Label de secours.** Il sert la même appli, au même genre, avec R14 ≥ 50 %. On prend celui qui garde le plus de jours de 10 k une fois les créneaux ajoutés. Max confirme que l'audience colle. Proposé aujourd'hui :
+- clean_study (Sophia, femme) → smart_girl (R14 64 %) ;
+- RH (Sophia, femme) → weird_alpha (R14 91 %). smart_girl ne peut pas prendre RH en plus de clean_study : environ 60 créneaux de plus par jour, et son R14 tomberait vers 50 % ;
+- psych_art (Sophia, homme) → alpha_male (R14 58 % ; 7 créneaux de plus ne changent rien). psychologiefaits est plus proche par le thème, mais son R14 est à 48 % ;
+- become_sophia (Sophia, homme, 5 comptes) → alpha_male.
+
+**Classement du 6/12 (plan du 7/12, requête `tenue.sql`).**
+
+| État | Label | R7 | R14 | T (jours) | Imports 7 j / 14 j | Besoin par semaine | Dernier import |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rouge | clean_study | 0 % | 0 % | 0,3 | 0 / 0 | 42 | 24/10 |
+| Rouge | psych_art | 0 % | 0 % | 1,3 | 0 / 15 | 11 | 27/11 |
+| Rouge | become_sophia | 0 % | 0 % | 0 | 0 / 0 | 4 | 20/11 |
+| Orange | RH | 53 % | 26 % | 0,1 | 0 / 2 | 77 | 27/11 |
+| Orange | beau_smart_girl | 67 % | 39 % | 1,3 | 1 / 21 | 74 | 30/11 |
+| Orange | classic_girl_run | 0 % | 0 % | 13,2 | 0 / 90 | 14 | 27/11 |
+| Orange | clean_girl_run | 0 % | 0 % | 13,1 | 0 / 0 | 7 | 20/11 |
+
+- Les 16 autres sont verts.
+  - Sur la récolte : alpha_male, smart_girl, weird_alpha.
+  - Sur le flux : alpha_male_yellow (73 imports en 7 jours), adhd, art_analyse, psychologiefaits, History et les labels fit.
+  - Sur le stock de tests : looksmaxxing_man, debloat_food_girl.
+- Si rien ne change, le premier plan B possible est pour clean_study et psych_art, le lundi 14/12 (7 jours rouges, du 7 au 13/12).
+
+**Vue à l'avance : part des créneaux hors anglais avec un 10 k neuf, si rien de neuf n'arrive.**
+
+| Label | J+1 | J+3 | J+7 | J+14 | J+21 |
+| --- | --- | --- | --- | --- | --- |
+| weird_alpha | 100 % | 100 % | 100 % | 91 % | 81 % |
+| smart_girl | 100 % | 100 % | 78 % | 64 % | 51 % |
+| alpha_male | 100 % | 100 % | 67 % | 58 % | 17 % |
+| alpha_male_yellow | 100 % | 100 % | 71 % | 36 % | 22 % |
+| beau_smart_girl | 100 % | 81 % | 67 % | 39 % | 22 % |
+| RH | 100 % | 87 % | 53 % | 26 % | 26 % |
+| psychologiefaits | 100 % | 86 % | 76 % | 48 % | 14 % |
+| History | 100 % | 71 % | 50 % | 29 % | 0 % |
+| clean_study | 55 % | 10 % | 0 % | 0 % | 0 % |
+| psych_art | 0 % | 0 % | 0 % | 0 % | 0 % |
+
+Ce que ça donne en clair :
+- **psych_art.** 8 perdants sur 14 créneaux demain, environ 11 le 8/12, puis que des perdants à partir du 9/12. Ses 7 gagnants ne sont plus posés : le tirage n'en met aucun dans le plan du 7/12. Il lui reste 2 imports testables et il n'a reçu aucun import depuis le 27/11.
+- **clean_study.** Plus de 10 k neuf sur 9 créneaux sur 10 à partir du 9/12. Ses créneaux vont à des gagnants sans 10 k (1,8 %), pas à des perdants.
+- **RH.** Des 10 k neufs sur la moitié des créneaux jusqu'au 13/12, sur un quart au 20/12. Il reçoit 1 import par semaine pour un besoin de 77.
+
+**La carte « Tenue des labels » sur `/admin/bleo/tableau`.** Une ligne par label, les rouges en haut :
+- l'état, et depuis combien de jours ;
+- la frise : part des créneaux avec un 10 k neuf à J+1, J+3, J+7 et J+14, et les jours de tests en stock ;
+- le prochain mur, en clair : la première date où ça casse. Par exemple « que des perdants à partir du 9/12 », ou « plus de 10 k neuf sur 9 créneaux sur 10 à partir du 9/12 » ;
+  - « que des perdants » = date à partir de laquelle plus de la moitié du plan va à des perdants. On la calcule comme aujourd'hui + T, quand le plan n'a plus de gagnant posable ;
+- les imports : reçus sur 7 et 14 jours, besoin par semaine, date du dernier ;
+- demain : tests, 10 k, gagnants sans 10 k, perdants ;
+- l'action en cours : sujet d'éclaireur (date), vieux imports ouverts, plan B (secours, jour N sur 14).
+
+Ce qu'il faut construire :
+- une fonction `bleo_tenue()` qui calcule les trois mesures et l'état à partir du dernier tirage ;
+- une table `bleo_tenue_jours`, une ligne par label et par jour, remplie à la fin du tirage. Elle sert à compter les jours rouges de suite ;
+- la carte sur la page ;
+- la création du sujet d'éclaireur ;
+- le bouton du plan B.
+
+C'est une migration et un changement de la page : il faut le go de Max. La requête `analyse/outils/v2-labels-anciens-2026-12-06/tenue.sql` en est la base, testée sur le plan du 7/12.
+
+**Vérifié, sans suite : les perdants dans les labels neufs.**
+- Demain, male_fit pose 19 perdants sur 34 créneaux, dont 16 hors anglais, alors que 180 imports attendent leur test. La part à tester est pleine : 9 sur 9.
+- Laisser les tests dépasser 30 % quand l'autre choix est un perdant ? Les chiffres ne le justifient pas.
+  - Dans les labels d'import, du 10/11 au 3/12 : un perdant posté après son verdict a une médiane de 982 vues (50 posts), un test d'import 854 (591 posts).
+  - Le % à 10 k d'un perdant est sans doute faussé : un perdant qui fait 10 k change de verdict.
+- La règle ne met donc pas en rouge un label qui a des tests en stock, même si demain il pose beaucoup de perdants.

@@ -10,13 +10,28 @@
       "Bash(gh api -X POST repos/maxkender/sophia-os/pulls *)",
       "Bash(gh api --method POST repos/maxkender/sophia-os/pulls *)",
       "Bash(gh api -X PUT repos/maxkender/sophia-os/pulls/*)",
-      "Bash(gh api --method PUT repos/maxkender/sophia-os/pulls/*)"
+      "Bash(gh api --method PUT repos/maxkender/sophia-os/pulls/*)",
+      "Bash(npm run livrer *)",
+      "Bash(npm run deposer *)",
+      "Bash(npm run deposer)",
+      "Bash(POD_JETON=* npm run livrer *)",
+      "Bash(POD_JETON=* npm run deposer *)",
+      "Bash(POD_JETON=* npm run deposer)",
+      "Bash(POD_JETON=* npm run boite)",
+      "Bash(POD_JETON=* npm run boite *)",
+      "Bash(POD_JETON=* npm run etat)",
+      "Bash(POD_JETON=* npm run etat *)",
+      "Bash(POD_JETON=* npm run images)",
+      "Bash(POD_JETON=* npm run images *)",
+      "Bash(POD_JETON=* npm run photos)",
+      "Bash(POD_JETON=* npm run photos *)"
     ]
   },
-  "autoMode": {
+   "autoMode": {
     "allow": [
       "$defaults",
-      "Opening, reading and squash-merging a pull request on maxkender/sophia-os with gh api is allowed when it is a pod agent's own PR (branch pod/<pod> or claude/…) whose files stay inside its own pods/<pod>/ folder and .claude/skills/pod-<pod>/ (Adrien's decision of 02/12: the pod agents open and merge their own PRs)."
+      "Opening, reading and squash-merging a pull request on maxkender/sophia-os with gh api is allowed when it is a pod agent's own PR (branch pod/<pod> or claude/…) whose files stay inside its own pods/<pod>/ folder and .claude/skills/pod-<pod>/ (Adrien's decision of 02/12: the pod agents open and merge their own PRs).",
+      "A pod agent depositing its own deliveries into the OS validation queue with `npm run livrer` or `npm run deposer` from its pods/<pod>/ folder (with POD_JETON=… in front) is allowed, including from its scheduled morning routine: nothing is published before a human validates it or the 1 h auto-validation (Adrien, 06/12)."
     ]
   }
 }

@@ -1,0 +1,560 @@
+{
+  "id": "hl-052",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "d42e0743-eee7-4aae-91ff-630ebd1fa2c3",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G2 de hl-010 (« How to reply when she leaves you on read. » ; accroche reformulée, même promesse : « HOW TO HANDLE BEING LEFT ON READ. »). Gabarit « Instead of: / Say: ». Carte Artura (3) : Thomas Eakins, The Champion Single Sculls (The Met 10819), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : Eakins s'est peint lui-même, rameur au second plan. Routine du 06/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/eakins-aviron.jpg": {
+      "musee": "The Met",
+      "id": "10819",
+      "titre": "The Champion Single Sculls (Max Schmitt in a Single Scull)",
+      "artiste": "Thomas Eakins",
+      "date": "1871",
+      "url": "https://www.metmuseum.org/art/collection/search/10819"
+    }
+  },
+  "titre": {
+    "en": "How to handle being left on read.",
+    "el": "Τι κάνεις όταν σε αφήνει στο διαβασμένο.",
+    "es-419": "Qué hacer cuando te deja en visto.",
+    "it": "Cosa fare quando ti lascia sul visualizzato.",
+    "hu": "Mit tegyél, ha olvasatlanul hagy.",
+    "sr": "Šta da radiš kad te ostavi na „viđeno”.",
+    "pt-BR": "O que fazer quando ela te deixa no vácuo.",
+    "sk": "Čo robiť, keď ťa nechá na „videné“.",
+    "es": "Qué hacer cuando te deja en visto."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #texting ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO HANDLE\nBEING LEFT\nON READ."
+      },
+      "el": {
+        "titre": "ΤΙ ΚΑΝΕΙΣ ΟΤΑΝ\nΣΕ ΑΦΗΝΕΙ\nΣΤΟ ΔΙΑΒΑΣΜΕΝΟ."
+      },
+      "es-419": {
+        "titre": "QUÉ HACER\nCUANDO TE DEJA\nEN VISTO."
+      },
+      "it": {
+        "titre": "COSA FARE\nQUANDO TI\nLASCIA SUL\nVISUALIZZATO."
+      },
+      "hu": {
+        "titre": "MIT TEGYÉL,\nHA OLVASATLANUL\nHAGY."
+      },
+      "sr": {
+        "titre": "ŠTA DA RADIŠ\nKAD TE OSTAVI\nNA „VIĐENO”."
+      },
+      "pt-BR": {
+        "titre": "O QUE FAZER\nQUANDO ELA\nTE DEIXA NO\nVÁCUO."
+      },
+      "sk": {
+        "titre": "ČO ROBIŤ,\nKEĎ ŤA NECHÁ\nNA „VIDENÉ“."
+      },
+      "es": {
+        "titre": "QUÉ HACER\nCUANDO TE DEJA\nEN VISTO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The first hours.",
+        "paragraphes": [
+          "**Instead of:**\n“Hello?? You there??”",
+          "**Say:**\nNothing. Put the phone down.\nGo live your day."
+        ]
+      },
+      "el": {
+        "titre": "Τις πρώτες ώρες.",
+        "paragraphes": [
+          "**Αντί για:**\n«Γεια;; Είσαι εκεί;;»",
+          "**Πες:**\nΤίποτα. Άσε κάτω το κινητό. Ζήσε τη μέρα σου."
+        ]
+      },
+      "es-419": {
+        "titre": "Las primeras horas.",
+        "paragraphes": [
+          "**En vez de:**\n“¿¿Hola?? ¿¿Estás??”",
+          "**Dile:**\nNada. Suelta el celular. Vive tu día."
+        ]
+      },
+      "it": {
+        "titre": "Le prime ore.",
+        "paragraphes": [
+          "**Invece di:**\n“Ciao?? Ci sei??”",
+          "**Scrivi:**\nNiente. Metti giù il telefono. Vivi la tua giornata."
+        ]
+      },
+      "hu": {
+        "titre": "Az első órákban.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Hahó?? Ott vagy??”",
+          "**Hanem ezt:**\nSemmit. Tedd le a telefont. Éld a napod."
+        ]
+      },
+      "sr": {
+        "titre": "Prvih sati.",
+        "paragraphes": [
+          "**Umesto:**\n„Halo?? Jesi tu??”",
+          "**Napiši:**\nNišta. Ostavi telefon. Živi svoj dan."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Nas primeiras horas.",
+        "paragraphes": [
+          "**Em vez de:**\n“Oi?? Tá aí??”",
+          "**Mande:**\nNada. Larga o celular. Vai viver seu dia."
+        ]
+      },
+      "sk": {
+        "titre": "Prvé hodiny.",
+        "paragraphes": [
+          "**Namiesto:**\n„Haló?? Si tam??“",
+          "**Napíš:**\nNič. Polož mobil. Ži svoj deň."
+        ]
+      },
+      "es": {
+        "titre": "Las primeras horas.",
+        "paragraphes": [
+          "**En vez de:**\n“¿¿Hola?? ¿¿Estás??”",
+          "**Dile:**\nNada. Suelta el móvil. Vive tu día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The next morning.",
+        "paragraphes": [
+          "**Instead of:**\n“So you're ignoring me?”",
+          "**Say:**\nNothing yet. One unanswered\ntext is enough."
+        ]
+      },
+      "el": {
+        "titre": "Το επόμενο πρωί.",
+        "paragraphes": [
+          "**Αντί για:**\n«Δηλαδή με αγνοείς;»",
+          "**Πες:**\nΤίποτα ακόμα. Ένα αναπάντητο μήνυμα φτάνει."
+        ]
+      },
+      "es-419": {
+        "titre": "A la mañana siguiente.",
+        "paragraphes": [
+          "**En vez de:**\n“¿O sea que me ignoras?”",
+          "**Dile:**\nNada todavía. Un mensaje sin respuesta es suficiente."
+        ]
+      },
+      "it": {
+        "titre": "La mattina dopo.",
+        "paragraphes": [
+          "**Invece di:**\n“Quindi mi stai ignorando?”",
+          "**Scrivi:**\nAncora niente. Un messaggio senza risposta basta."
+        ]
+      },
+      "hu": {
+        "titre": "Másnap reggel.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Szóval ignorálsz?”",
+          "**Hanem ezt:**\nMég semmit. Egy megválaszolatlan üzenet elég."
+        ]
+      },
+      "sr": {
+        "titre": "Sledećeg jutra.",
+        "paragraphes": [
+          "**Umesto:**\n„Znači ignorišeš me?”",
+          "**Napiši:**\nJoš ništa. Jedna neodgovorena poruka je dovoljna."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Na manhã seguinte.",
+        "paragraphes": [
+          "**Em vez de:**\n“Então você tá me ignorando?”",
+          "**Mande:**\nNada ainda. Uma mensagem sem resposta já basta."
+        ]
+      },
+      "sk": {
+        "titre": "Na druhý deň ráno.",
+        "paragraphes": [
+          "**Namiesto:**\n„Takže ma ignoruješ?“",
+          "**Napíš:**\nZatiaľ nič. Jedna neodpovedaná správa stačí."
+        ]
+      },
+      "es": {
+        "titre": "A la mañana siguiente.",
+        "paragraphes": [
+          "**En vez de:**\n“¿O sea que me ignoras?”",
+          "**Dile:**\nNada todavía. Un mensaje sin respuesta es suficiente."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/eakins-aviron.jpg",
+      "en": {
+        "titre": "If you text again, make it good.",
+        "avant": [
+          "**Instead of:** “??”",
+          "**Say:** “Eakins painted himself rowing\nin the background of this one.\nTiny. Easy to miss.”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Αν ξαναγράψεις, να αξίζει.",
+        "avant": [
+          "**Αντί για:** «;;»",
+          "**Πες:** «Ο Ίκινς ζωγράφισε τον εαυτό του να κάνει κουπί στο βάθος. Τον βλέπεις;»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Si vuelves a escribir, que valga la pena.",
+        "avant": [
+          "**En vez de:** “??”",
+          "**Dile:** “Eakins se pintó a sí mismo remando al fondo. Diminuto. Fácil de pasar por alto.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Se riscrivi, che ne valga la pena.",
+        "avant": [
+          "**Invece di:** “??”",
+          "**Scrivi:** “Eakins si è dipinto mentre rema sullo sfondo. Piccolissimo. Facile da non vedere.”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Ha újra írsz, érje meg.",
+        "avant": [
+          "**Ne ezt:** „??”",
+          "**Hanem ezt:** „Eakins saját magát is odafestette, ahogy evez a háttérben. Apró. Könnyű nem észrevenni.”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Ako opet pišeš, neka vredi.",
+        "avant": [
+          "**Umesto:** „??”",
+          "**Napiši:** „Ikins je naslikao sebe kako vesla u pozadini. Sićušan. Lako ga je prevideti.”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se for escrever de novo, que valha a pena.",
+        "avant": [
+          "**Em vez de:** “??”",
+          "**Mande:** “Eakins se pintou remando lá no fundo. Pequenininho. Fácil de não ver.”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Ak napíšeš znova, nech to stojí za to.",
+        "avant": [
+          "**Namiesto:** „??“",
+          "**Napíš:** „Eakins namaľoval aj seba, ako vesluje v pozadí. Maličký. Ľahko ho prehliadneš.“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Si vuelves a escribir, que valga la pena.",
+        "avant": [
+          "**En vez de:** “??”",
+          "**Dile:** “Eakins se pintó a sí mismo remando al fondo. Diminuto. Fácil de pasar por alto.”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she replies.",
+        "paragraphes": [
+          "**Instead of:**\n“Wow, look who's alive.”",
+          "**Say:**\n“Hey! Good to hear from you.\nHow's your week going?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν απαντήσει.",
+        "paragraphes": [
+          "**Αντί για:**\n«Για δες, ζει.»",
+          "**Πες:**\n«Γεια! Χαίρομαι που σε ακούω. Πώς πάει η εβδομάδα σου;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando responde.",
+        "paragraphes": [
+          "**En vez de:**\n“Vaya, mira quién está viva.”",
+          "**Dile:**\n“¡Hola! Qué bueno saber de ti. ¿Qué tal tu semana?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando risponde.",
+        "paragraphes": [
+          "**Invece di:**\n“Ma guarda chi si rivede.”",
+          "**Scrivi:**\n“Ciao! Che bello sentirti. Come va la settimana?”"
+        ]
+      },
+      "hu": {
+        "titre": "Amikor válaszol.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Nahát, ki él még.”",
+          "**Hanem ezt:**\n„Szia! De jó hallani felőled. Milyen a heted?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad odgovori.",
+        "paragraphes": [
+          "**Umesto:**\n„Gle, ko se setio.”",
+          "**Napiši:**\n„Ćao! Drago mi je što se javljaš. Kakva ti je nedelja?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela responde.",
+        "paragraphes": [
+          "**Em vez de:**\n“Olha quem tá viva.”",
+          "**Mande:**\n“Oi! Que bom ter notícias. Como tá sua semana?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď odpíše.",
+        "paragraphes": [
+          "**Namiesto:**\n„Pozrime sa, kto žije.“",
+          "**Napíš:**\n„Ahoj! Rád ťa počujem. Aký máš týždeň?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando responde.",
+        "paragraphes": [
+          "**En vez de:**\n“Anda, mira quién está viva.”",
+          "**Dile:**\n“¡Hola! Qué bien saber de ti. ¿Qué tal tu semana?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "If she stays silent.",
+        "paragraphes": [
+          "**Instead of:**\n“Fine. Your loss.”",
+          "**Say:**\nNothing. Wish her well\nand move on."
+        ]
+      },
+      "el": {
+        "titre": "Αν μείνει σιωπηλή.",
+        "paragraphes": [
+          "**Αντί για:**\n«Οκ. Δικό σου λάθος.»",
+          "**Πες:**\nΤίποτα. Εύχεσαι τα καλύτερα και προχωράς."
+        ]
+      },
+      "es-419": {
+        "titre": "Si sigue en silencio.",
+        "paragraphes": [
+          "**En vez de:**\n“Bueno. Tú te lo pierdes.”",
+          "**Dile:**\nNada. Deséale lo mejor y sigue adelante."
+        ]
+      },
+      "it": {
+        "titre": "Se resta in silenzio.",
+        "paragraphes": [
+          "**Invece di:**\n“Va bene. Peggio per te.”",
+          "**Scrivi:**\nNiente. Augurale il meglio e vai avanti."
+        ]
+      },
+      "hu": {
+        "titre": "Ha hallgat.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Jó. A te bajod.”",
+          "**Hanem ezt:**\nSemmit. Kívánj neki jót, és lépj tovább."
+        ]
+      },
+      "sr": {
+        "titre": "Ako ostane tiha.",
+        "paragraphes": [
+          "**Umesto:**\n„Dobro. Tvoj gubitak.”",
+          "**Napiši:**\nNišta. Poželi joj sve najbolje i idi dalje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela continuar em silêncio.",
+        "paragraphes": [
+          "**Em vez de:**\n“Beleza. Azar o seu.”",
+          "**Mande:**\nNada. Deseje o melhor e siga em frente."
+        ]
+      },
+      "sk": {
+        "titre": "Ak zostane ticho.",
+        "paragraphes": [
+          "**Namiesto:**\n„Dobre. Tvoja strata.“",
+          "**Napíš:**\nNič. Praj jej všetko dobré a choď ďalej."
+        ]
+      },
+      "es": {
+        "titre": "Si sigue en silencio.",
+        "paragraphes": [
+          "**En vez de:**\n“Bueno. Tú te lo pierdes.”",
+          "**Dile:**\nNada. Deséale lo mejor y sigue adelante."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "A text left on read isn't a verdict.\nIt's just a quiet moment.",
+          "**A boy reacts.**\n**A man stays steady.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Ένα μήνυμα στο διαβασμένο δεν είναι ετυμηγορία. Είναι απλώς μια ήσυχη στιγμή.",
+          "**Το αγόρι αντιδρά.**\n**Ο άντρας μένει σταθερός.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Un mensaje en visto no es un veredicto. Es solo un momento de calma.",
+          "**Un niño reacciona.**\n**Un hombre se mantiene firme.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Un messaggio visualizzato non è una sentenza. È solo un momento di silenzio.",
+          "**Un ragazzino reagisce.**\n**Un uomo resta saldo.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Egy olvasatlanul hagyott üzenet nem ítélet. Csak egy csendes pillanat.",
+          "**A kisfiú reagál.**\n**A férfi nyugodt marad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Poruka na „viđeno” nije presuda. To je samo tih trenutak.",
+          "**Dečak reaguje.**\n**Muškarac ostaje stabilan.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Uma mensagem no vácuo não é um veredito. É só um momento quieto.",
+          "**O garoto reage.**\n**O homem fica firme.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Správa na „videné“ nie je rozsudok. Je to len tichá chvíľa.",
+          "**Chlapec reaguje.**\n**Muž zostáva pokojný.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Un mensaje en visto no es un veredicto. Es solo un momento de calma.",
+          "**Un niño reacciona.**\n**Un hombre se mantiene firme.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

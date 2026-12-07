@@ -1,0 +1,297 @@
+{
+ "post_id": "7700620281760533792",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "top 5 habits to ruin your 20s"
+     ],
+     "texte": "5 Wege, deine 20er zu ruinieren"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(harte Wahrheit)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0306ea97.jpg",
+      "boite": [
+       140,
+       0,
+       2089,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "always wait until you feel motivated"
+     ],
+     "texte": "warte immer, [[bis du motiviert bist]]"
+    },
+    "T2": {
+     "en": [
+      "why go to the gym when you're tired?",
+      "why study when you're not in the mood?"
+     ],
+     "texte": "[[wozu ins Gym]], wenn du müde bist? [[wozu lernen]], wenn du keinen Bock hast?"
+    },
+    "T3": {
+     "en": [
+      "wait for the day you finally feel",
+      "like it. it'll come eventually.",
+      "probably tomorrow"
+     ],
+     "texte": "warte auf den Tag, an dem du [[endlich Lust hast]]. der kommt schon. [[wahrscheinlich morgen]]"
+    },
+    "T4": {
+     "en": [
+      "and if it never comes, at least",
+      "you never had to do anything",
+      "hard!"
+     ],
+     "texte": "und wenn er nie kommt, [[musstest du wenigstens nie was Schweres machen!]]"
+    },
+    "T5": {
+     "en": [
+      "your dreams weren't worth it",
+      "anyway"
+     ],
+     "texte": "[[deine Träume waren's eh nicht wert]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_158a0bb0.jpg",
+      "boite": [
+       0,
+       150,
+       1760,
+       2200
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "keep skipping slides instead of",
+      "reading"
+     ],
+     "texte": "[[Slides weiter skippen]] statt lesen"
+    },
+    "T1b": {
+     "en": [
+      "why read the actual text when you can just look at",
+      "the headings and swipe?"
+     ],
+     "texte": "[[wozu den Text lesen]], wenn du nur die Überschriften checken und wischen kannst?"
+    },
+    "T2": {
+     "en": [
+      "train your brain to",
+      "only read the",
+      "headline and",
+      "move on"
+     ],
+     "texte": "trainier dein Hirn, [[nur die Headline zu lesen]] und weiter"
+    },
+    "T3": {
+     "en": [
+      "most people won't even read this part, just keep",
+      "reading headlines and being misinformed!"
+     ],
+     "texte": "die meisten lesen das hier eh nicht, [[lies weiter nur Headlines und bleib falsch informiert!]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never read a book"
+     ],
+     "texte": "[[lies nie ein Buch]]"
+    },
+    "T2": {
+     "en": [
+      "books are long, slow and boring"
+     ],
+     "texte": "Bücher sind [[lang]], [[langsam]] und [[langweilig]]"
+    },
+    "T3": {
+     "en": [
+      "why read 300 pages when",
+      "someone on tiktok can",
+      "summarise it in 30 seconds?"
+     ],
+     "texte": "wozu 300 Seiten lesen, wenn irgendein Video [[das in 30 Sekunden zusammenfasst?]]"
+    },
+    "T4": {
+     "en": [
+      "let your attention span",
+      "shrink until even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "lass deine [[Aufmerksamkeit]] schrumpfen, bis [[selbst 2 Minuten Video zu lang sind]]"
+    },
+    "T5": {
+     "en": [
+      "or do what i did and get this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "texte": "oder mach's wie ich: [[ein Buch am Bett]] und [[die Sophia-App]], wenn ich doch zum Handy greife"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat whatever you want"
+     ],
+     "texte": "iss [[was du willst]]"
+    },
+    "T2": {
+     "en": [
+      "fast food for lunch, sugar for energy, energy drinks to",
+      "stay awake. you're young, your body can handle it"
+     ],
+     "texte": "Fast Food mittags, Zucker für Energie, [[Energydrinks]] zum Wachbleiben. [[du bist jung, dein Körper packt das]]"
+    },
+    "T3": {
+     "en": [
+      "then wonder why you're",
+      "tired all the time"
+     ],
+     "texte": "dann wundern, warum du dauernd müde bist"
+    },
+    "T4": {
+     "en": [
+      "it's probably just your",
+      "sleep, right?"
+     ],
+     "texte": "liegt [[bestimmt nur am Schlaf, oder?]]"
+    },
+    "T5": {
+     "en": [
+      "it's not like what you",
+      "eat affects your mood,",
+      "energy, focus and",
+      "discipline!"
+     ],
+     "texte": "als ob Essen was mit [[Laune]], [[Energie]], [[Fokus]] und [[Disziplin]] zu tun hätte!"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spend every paycheck"
+     ],
+     "texte": "gib [[jedes Gehalt]] aus"
+    },
+    "T2": {
+     "en": [
+      "you only live once, so buy the clothes, the takeaway, the",
+      "new phone"
+     ],
+     "texte": "[[man lebt nur einmal]], also kauf die Klamotten, das Essen to go, das neue Handy"
+    },
+    "T3": {
+     "en": [
+      "saving is for boring people, future",
+      "you can deal with it"
+     ],
+     "texte": "[[Sparen ist für Langweiler]], dein Zukunfts-Ich regelt das"
+    },
+    "T4": {
+     "en": [
+      "the money you waste in your 20s",
+      "is the money that could give you",
+      "freedom in your 30s"
+     ],
+     "texte": "das Geld, das du in deinen 20ern verschwendest, könnte dir in deinen 30ern Freiheit geben"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

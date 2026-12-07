@@ -24,7 +24,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `cozy_girl` (migrations 0782 puis 0783), qui sert **Sophia seule**, 100 % podz, genre `femme` (créé `cozy_study` pour micabo, passé à Sophia le 20/11 : un nom en `_study` donnerait aux comptes l'identité de micabo). L'OS le range en voie 2 dès le premier remake validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » ou Adrien et Max (Pilotage). `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En 10 langues depuis le 20/11** (refonte des labels, demande d'Adrien : un compte cozy_girl par langue) : en, fr, es, es-419, it, tr, pt-BR, sl, de, hu (`LANGUES` dans `atelier/api.ts`). Chaque post part dans les 10, texte natif (es et es-419 distincts, espaces insécables avant « ! ? : ; » en français, posées par l'atelier), applis vérifiées sur l'App Store des 10 pays (lookup iTunes `country=`). Son ton, dans toutes les langues : tout en minuscules dans les cartes, doux, complice (« psst... », « bestie », « smart girls don't gatekeep »).
-- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un remake
 

@@ -1,0 +1,469 @@
+{
+ "id": "aw-031",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7688293650597416225",
+  "vues": 175900,
+  "publie_le": "2026-09-22",
+  "accroche": "6 habitudes wellness qui font leur effet au bout d'une semaine"
+ },
+ "titre": {
+  "en": "6 small wellness habits you'll feel after just one week",
+  "fr": "6 petites habitudes wellness que tu sentiras après une seule semaine",
+  "de": "6 kleine wellness-gewohnheiten, die du schon nach einer woche spürst",
+  "it": "6 piccole abitudini wellness che sentirai dopo appena una settimana",
+  "hu": "6 apró wellness szokás, aminek már egy hét után érzed a hatását",
+  "ro": "6 mici obiceiuri wellness pe care le simți după doar o săptămână",
+  "el": "6 μικρές wellness συνήθειες που θα νιώσεις μετά από μόλις μία εβδομάδα"
+ },
+ "legendes": {
+  "en": "tell me which one you're trying first 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "fr": "dis-moi laquelle tu testes en premier 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "de": "sag mir, welche du zuerst ausprobierst 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "it": "dimmi quale provi per prima 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "hu": "írd meg, melyiket próbálod ki először 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "ro": "spune-mi pe care îl încerci primul 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving",
+  "el": "πες μου ποια θα δοκιμάσεις πρώτη 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « 6 habitudes wellness qui font leur effet au bout d'une semaine » (175,9 k, 22/09). Sa structure : 6 slides, couverture, 4 habitudes (10 min de marche après chaque repas, des électrolytes dans l'eau, arrêter de commander n'importe quoi avec une appli, s'étirer 5 min) puis la fin « vole-moi une habitude » ; ici sa slide d'appli devient la slide Calyra en 5e (V17), sa slide de fin une habitude (le thé au citron). Accroche reformulée pour ne pas reprendre aw-001 mot pour mot. Aucune promesse santé. Pris avant les posts à 14 k et 12 k de la liste : ce sont la même série que le post à 156,3 k (mêmes slides, autre couverture), refait juste avant en aw-030. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/se-couv-a.jpg": "590a9f9a-bb6a-43b9-8c5d-2905f8810fe1",
+  "images/banque/se-couv-b.jpg": "527d6209-14db-4a31-b17c-9c98f84dcd4e",
+  "images/banque/se-rue.jpg": "1033a1a8-daed-4649-90d6-b88c61dc8f7c",
+  "images/banque/se-eau.jpg": "3dbe58d0-2fa3-411c-b7eb-a8527a62cdb3",
+  "images/banque/se-etirement.jpg": "2f537932-583e-443a-8154-9eefe3dc046f",
+  "images/banque/repas-31.jpg": "25e078be-1afa-4a77-bb5d-475441e5cd0c",
+  "images/banque/se-the.jpg": "2310d501-51e3-4160-a0b3-8b188d12939e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/se-couv-a.jpg",
+    "images/banque/se-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 small wellness habits you'll feel after just one week",
+    "note": "(steal one)"
+   },
+   "fr": {
+    "titre": "6 petites habitudes wellness que tu sentiras après une seule semaine",
+    "note": "(pique-en une)"
+   },
+   "de": {
+    "titre": "6 kleine wellness-gewohnheiten, die du schon nach einer woche spürst",
+    "note": "(klau dir eine)"
+   },
+   "it": {
+    "titre": "6 piccole abitudini wellness che sentirai dopo appena una settimana",
+    "note": "(rubane una)"
+   },
+   "hu": {
+    "titre": "6 apró wellness szokás, aminek már egy hét után érzed a hatását",
+    "note": "(lopj el egyet)"
+   },
+   "ro": {
+    "titre": "6 mici obiceiuri wellness pe care le simți după doar o săptămână",
+    "note": "(fură unul)"
+   },
+   "el": {
+    "titre": "6 μικρές wellness συνήθειες που θα νιώσεις μετά από μόλις μία εβδομάδα",
+    "note": "(κλέψε μία)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-rue.jpg",
+   "en": {
+    "titre": "10 minutes of walking _after every meal_",
+    "intro": "the easiest habit _on this list_",
+    "paragraphes": [
+     "a slow walk after eating leaves you _feeling lighter_ instead of heavy",
+     "you can _start tonight_"
+    ],
+    "chute": "eat, then _walk_"
+   },
+   "fr": {
+    "titre": "marcher 10 min _après le repas_",
+    "intro": "l'habitude la plus facile _de cette liste_",
+    "paragraphes": [
+     "une petite marche après manger te laisse _plus légère_ au lieu de lourde",
+     "tu peux _commencer ce soir_"
+    ],
+    "chute": "mange, puis _marche_"
+   },
+   "de": {
+    "titre": "10 min gehen _nach jedem essen_",
+    "intro": "die leichteste gewohnheit _auf dieser liste_",
+    "paragraphes": [
+     "ein langsamer spaziergang nach dem essen und du fühlst dich _leichter_ statt vollgestopft",
+     "du kannst _heute abend anfangen_"
+    ],
+    "chute": "essen, dann _gehen_"
+   },
+   "it": {
+    "titre": "camminare 10 min _dopo i pasti_",
+    "intro": "l'abitudine più facile _della lista_",
+    "paragraphes": [
+     "una passeggiata lenta dopo mangiato ti fa _sentire più leggera_ invece che appesantita",
+     "puoi _iniziare stasera_"
+    ],
+    "chute": "mangia, poi _cammina_"
+   },
+   "hu": {
+    "titre": "10 perc séta _minden étkezés után_",
+    "intro": "a legkönnyebb szokás _ezen a listán_",
+    "paragraphes": [
+     "egy lassú séta evés után, és _könnyebbnek érzed magad_ elnehezülés helyett",
+     "_már ma este elkezdheted_"
+    ],
+    "chute": "egyél, aztán _sétálj_"
+   },
+   "ro": {
+    "titre": "10 min de mers _după fiecare masă_",
+    "intro": "cel mai ușor obicei _de pe listă_",
+    "paragraphes": [
+     "o plimbare lentă după masă te lasă _mai ușoară_ în loc de grea",
+     "poți _începe din seara asta_"
+    ],
+    "chute": "mănânci, apoi _mergi_"
+   },
+   "el": {
+    "titre": "περπάτα 10 λεπτά _μετά το φαγητό_",
+    "intro": "η πιο εύκολη συνήθεια _αυτής της λίστας_",
+    "paragraphes": [
+     "μια χαλαρή βόλτα μετά το φαγητό σε αφήνει _να νιώθεις πιο ελαφριά_ αντί για βαριά",
+     "μπορείς _να ξεκινήσεις απόψε_"
+    ],
+    "chute": "φάε, μετά _περπάτα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-eau.jpg",
+   "en": {
+    "titre": "a pinch of salt _in your water_",
+    "intro": "salt, lemon, _cucumber_",
+    "paragraphes": [
+     "plain water all day can feel flat: a pinch of salt and lemon makes it _easier to drink more_",
+     "try it _for 3 days_"
+    ],
+    "chute": "small pinch, _big difference_"
+   },
+   "fr": {
+    "titre": "une pincée de sel _dans ton eau_",
+    "intro": "sel, citron, _concombre_",
+    "paragraphes": [
+     "l'eau nature toute la journée, ça lasse : une pincée de sel et du citron, et c'est _plus facile d'en boire plus_",
+     "essaie _pendant 3 jours_"
+    ],
+    "chute": "petite pincée, _grosse différence_"
+   },
+   "de": {
+    "titre": "eine prise salz _ins wasser_",
+    "intro": "salz, zitrone, _gurke_",
+    "paragraphes": [
+     "den ganzen tag nur wasser wird schnell langweilig: eine prise salz und zitrone machen es _leichter, mehr zu trinken_",
+     "probier es _3 tage lang_"
+    ],
+    "chute": "kleine prise, _großer unterschied_"
+   },
+   "it": {
+    "titre": "un pizzico di sale _nell'acqua_",
+    "intro": "sale, limone, _cetriolo_",
+    "paragraphes": [
+     "acqua liscia tutto il giorno può stancare: un pizzico di sale e limone la rendono _più facile da bere_",
+     "provalo _per 3 giorni_"
+    ],
+    "chute": "piccolo pizzico, _grande differenza_"
+   },
+   "hu": {
+    "titre": "egy csipet só _a vizedbe_",
+    "intro": "só, citrom, _uborka_",
+    "paragraphes": [
+     "egész nap sima víz unalmas lehet: egy csipet só és citrom, és _könnyebb többet inni_",
+     "próbáld ki _3 napig_"
+    ],
+    "chute": "kis csipet, _nagy különbség_"
+   },
+   "ro": {
+    "titre": "un praf de sare _în apă_",
+    "intro": "sare, lămâie, _castravete_",
+    "paragraphes": [
+     "apa simplă toată ziua poate deveni plictisitoare: un praf de sare și lămâie o fac _mai ușor de băut_",
+     "încearcă _3 zile_"
+    ],
+    "chute": "un praf mic, _o diferență mare_"
+   },
+   "el": {
+    "titre": "μια πρέζα αλάτι _στο νερό σου_",
+    "intro": "αλάτι, λεμόνι, _αγγούρι_",
+    "paragraphes": [
+     "σκέτο νερό όλη μέρα κουράζει: μια πρέζα αλάτι και λεμόνι, και _πίνεις πιο εύκολα περισσότερο_",
+     "δοκίμασέ το _για 3 μέρες_"
+    ],
+    "chute": "μικρή πρέζα, _μεγάλη διαφορά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-etirement.jpg",
+   "en": {
+    "titre": "stretch _5 minutes a day_",
+    "intro": "posture, _stiff back_, long days",
+    "paragraphes": [
+     "five minutes on the floor undoes _hours of sitting_",
+     "you can do it _in front of a show_"
+    ],
+    "chute": "stretch it _out_"
+   },
+   "fr": {
+    "titre": "s'étirer _5 minutes par jour_",
+    "intro": "posture, _dos raide_, longues journées",
+    "paragraphes": [
+     "cinq minutes au sol rattrapent _des heures assise_",
+     "tu peux le faire _devant une série_"
+    ],
+    "chute": "étire-toi, _relâche_"
+   },
+   "de": {
+    "titre": "dehnen, _5 minuten am tag_",
+    "intro": "haltung, _steifer rücken_, lange tage",
+    "paragraphes": [
+     "fünf minuten auf dem boden machen _stundenlanges sitzen_ wieder wett",
+     "du kannst es _vor einer serie_ machen"
+    ],
+    "chute": "streck dich, _lass los_"
+   },
+   "it": {
+    "titre": "stretching _5 minuti al giorno_",
+    "intro": "postura, _schiena rigida_, giornate lunghe",
+    "paragraphes": [
+     "cinque minuti sul pavimento sciolgono _ore passate seduta_",
+     "puoi farlo _davanti a una serie_"
+    ],
+    "chute": "allungati, _lascia andare_"
+   },
+   "hu": {
+    "titre": "nyújts _napi 5 percet_",
+    "intro": "testtartás, _merev hát_, hosszú napok",
+    "paragraphes": [
+     "öt perc a földön ellensúlyozza _az órákig tartó ülést_",
+     "megcsinálhatod _egy sorozat előtt_"
+    ],
+    "chute": "nyújtózz, _engedd el_"
+   },
+   "ro": {
+    "titre": "stretching _5 minute pe zi_",
+    "intro": "postură, _spate înțepenit_, zile lungi",
+    "paragraphes": [
+     "cinci minute pe podea compensează _ore întregi de stat pe scaun_",
+     "poți să-l faci _în fața unui serial_"
+    ],
+    "chute": "întinde-te, _relaxează-te_"
+   },
+   "el": {
+    "titre": "διατάσεις _5 λεπτά τη μέρα_",
+    "intro": "στάση σώματος, _πιασμένη πλάτη_, μεγάλες μέρες",
+    "paragraphes": [
+     "πέντε λεπτά στο πάτωμα ξεπιάνουν _ώρες καθίσματος_",
+     "μπορείς να το κάνεις _βλέποντας μια σειρά_"
+    ],
+    "chute": "τεντώσου, _χαλάρωσε_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-31.jpg",
+   "en": {
+    "titre": "stop ordering _just anything_",
+    "intro": "starving = _the worst thing on the menu_",
+    "paragraphes": [
+     "a plate with protein and veggies keeps you full _without the 4pm crash_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "ne commande plus _n'importe quoi_",
+    "intro": "affamée = _le pire plat du menu_",
+    "paragraphes": [
+     "une assiette avec protéines et légumes te cale _sans le coup de barre de 16h_",
+     "mon tip : je prends mon assiette en photo avec l'appli Calyra et je vois _ses calories et macros_ en quelques secondes"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "nicht mehr _irgendwas bestellen_",
+    "intro": "ausgehungert = _das schlechteste auf der karte_",
+    "paragraphes": [
+     "ein teller mit protein und gemüse hält dich satt, _ohne das tief um 16 uhr_",
+     "mein tipp: ich fotografiere meinen teller mit der Calyra-App und sehe _seine kalorien und makros_ in sekunden"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "basta ordinare _a caso_",
+    "intro": "affamata = _la cosa peggiore del menu_",
+    "paragraphes": [
+     "un piatto con proteine e verdure ti sazia _senza il calo delle 16_",
+     "il mio tip: fotografo il piatto con l'app Calyra e vedo _calorie e macro_ in pochi secondi"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "ne rendelj _bármit_",
+    "intro": "farkaséhes = _a legrosszabb a menün_",
+    "paragraphes": [
+     "egy tányér fehérjével és zöldséggel jóllakottan tart, _délután 4-kor sem esel le_",
+     "a tippem: lefotózom a tányéromat a Calyra alkalmazással, és pár másodperc alatt látom _a kalóriáit és a makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "nu mai comanda _orice_",
+    "intro": "lihnită = _cel mai prost lucru din meniu_",
+    "paragraphes": [
+     "o farfurie cu proteine și legume te ține sătulă _fără căderea de la ora 16_",
+     "sfatul meu: îmi fotografiez farfuria cu aplicația Calyra și văd _caloriile și macro-urile_ în câteva secunde"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "μην παραγγέλνεις _ό,τι να 'ναι_",
+    "intro": "πεινασμένη = _το χειρότερο του μενού_",
+    "paragraphes": [
+     "ένα πιάτο με πρωτεΐνη και λαχανικά σε κρατάει χορτάτη _χωρίς την πτώση των 4_",
+     "το tip μου: φωτογραφίζω το πιάτο μου με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ σε δευτερόλεπτα"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-the.jpg",
+   "en": {
+    "titre": "lemon tea _before bed_",
+    "intro": "the cozy end _of the day_",
+    "paragraphes": [
+     "a warm cup in bed is the softest way _to slow down_",
+     "herbal, _no caffeine_"
+    ],
+    "chute": "sip, _then sleep_"
+   },
+   "fr": {
+    "titre": "tisane citron _avant de dormir_",
+    "intro": "la fin cosy _de la journée_",
+    "paragraphes": [
+     "une tasse chaude au lit, c'est la façon la plus douce _de ralentir_",
+     "aux plantes, _sans caféine_"
+    ],
+    "chute": "sirote, _puis dors_"
+   },
+   "de": {
+    "titre": "zitronentee _vorm schlafen_",
+    "intro": "das gemütliche ende _des tages_",
+    "paragraphes": [
+     "eine warme tasse im bett ist der sanfteste weg, _runterzukommen_",
+     "kräutertee, _kein koffein_"
+    ],
+    "chute": "nippen, _dann schlafen_"
+   },
+   "it": {
+    "titre": "tè al limone _prima di dormire_",
+    "intro": "la fine cozy _della giornata_",
+    "paragraphes": [
+     "una tazza calda a letto è il modo più dolce _per rallentare_",
+     "alle erbe, _senza caffeina_"
+    ],
+    "chute": "sorseggia, _poi dormi_"
+   },
+   "hu": {
+    "titre": "citromos tea _lefekvés előtt_",
+    "intro": "a nap _kuckós vége_",
+    "paragraphes": [
+     "egy meleg bögre az ágyban a legpuhább módja _a lelassulásnak_",
+     "gyógytea, _koffein nélkül_"
+    ],
+    "chute": "kortyolj, _aztán aludj_"
+   },
+   "ro": {
+    "titre": "ceai cu lămâie _înainte de somn_",
+    "intro": "finalul cozy _al zilei_",
+    "paragraphes": [
+     "o cană caldă în pat e cel mai blând mod _de a încetini_",
+     "din plante, _fără cofeină_"
+    ],
+    "chute": "savurează, _apoi dormi_"
+   },
+   "el": {
+    "titre": "τσάι με λεμόνι _πριν τον ύπνο_",
+    "intro": "το cozy τέλος _της μέρας_",
+    "paragraphes": [
+     "μια ζεστή κούπα στο κρεβάτι είναι ο πιο απαλός τρόπος _να χαλαρώσεις_",
+     "βοτάνων, _χωρίς καφεΐνη_"
+    ],
+    "chute": "μια γουλιά, _μετά ύπνος_"
+   }
+  }
+ ]
+}

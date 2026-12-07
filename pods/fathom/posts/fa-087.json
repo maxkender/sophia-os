@@ -1,0 +1,149 @@
+{
+ "id": "fa-087",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7711757237114457366",
+  "vues": 35800
+ },
+ "titre": {
+  "en": "10/10 Careers That Will Boom In The Next 10 Years"
+ },
+ "legendes": {
+  "en": "10/10 Careers That Will Boom In The Next 10 Years #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta C, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (règle du 6/12, liste « Posts prouvés à refaire »), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "CAREERS THAT WILL",
+     "BOOM IN THE",
+     [
+      {
+       "t": "NEXT 10 YEARS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "ROBOTICS",
+     "ENGINEER"
+    ],
+    "video": {
+     "id": "z_uGhq2ayVA",
+     "titre": "Robotics engineers are in high demand — but what is the job really like?",
+     "chaine": "CNBC International",
+     "vues": "478K views",
+     "date": "2 years ago",
+     "duree": "11:00",
+     "avatar": "https://yt3.ggpht.com/znh6yDyIqYc9L2LrVB-9wNeG3tpkYGSP_crkAGIyuakbFdhCYxaLbd3yXpJuwBN7FfgB_9LElQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PHYSICIAN",
+     "ASSISTANT"
+    ],
+    "video": {
+     "id": "0n90N3IkMNM",
+     "titre": "What It’s Really Like to Be a Physician Assistant | Full Day in Surgery and Clinic",
+     "chaine": "Summit Medical Institute",
+     "vues": "213K views",
+     "date": "1 year ago",
+     "duree": "34:58",
+     "avatar": "https://yt3.ggpht.com/OI77Ke9azqnUwOn6PKP2oIncMTfLKEF5OqzYrwKA_vBcKvqREcJ1i1Yq7LoSnJmPq4FoeCaH9w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "EXPLORE ANY FIELD",
+     "FIRST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "AI PROMPT",
+     "ENGINEER"
+    ],
+    "video": {
+     "id": "p09yRj47kNM",
+     "titre": "Google's 9 Hour AI Prompt Engineering Course In 20 Minutes",
+     "chaine": "Tina Huang",
+     "vues": "2.4M views",
+     "date": "1 year ago",
+     "duree": "20:17",
+     "avatar": "https://yt3.ggpht.com/5Eyvt8Lqdea_DD_YRQoZ1EPrROHQuhbqfZmBfiiXrqYBv1PGU2cHAWGR0QzXKp3O9NVxTtOd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "RENEWABLE ENERGY",
+     "ENGINEER"
+    ],
+    "video": {
+     "id": "fZbCSiabgKY",
+     "titre": "Renewable Energy Engineering Jobs: My Education and Career Path as a Mechanical Engineer",
+     "chaine": "Engineering with Rosie",
+     "vues": "112K views",
+     "date": "5 years ago",
+     "duree": "8:10",
+     "avatar": "https://yt3.ggpht.com/BRL9y7-KXhHn13nHhdyEhij5IsZ8JnBFASf51k9hodKpV5-VORGSRBZC0snmFobgosmVkyLK=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "RESEARCH",
+     "SCIENTIST"
+    ],
+    "video": {
+     "id": "vS85BnxZSCE",
+     "titre": "Day in the life of a Research Scientist | Cambridge",
+     "chaine": "seuninscience",
+     "vues": "26K views",
+     "date": "7 years ago",
+     "duree": "11:21",
+     "avatar": "https://yt3.ggpht.com/FZfucpV6sJr7hJZWUGcaMsmTfGFgqMXzz97lxko2jqfSHTQnXk6d7JgxhNMAAxSqjSqkOmKpLSs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

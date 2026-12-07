@@ -15,7 +15,8 @@
   "pl": "ruchy na detoks dopaminowy, które serio działają, część 2 #detoksdopaminowy #mentalmaxxing #tierlist #rozwojosobisty",
   "hu": "dopamin detox lépések, amik tényleg működnek, 2. rész #dopamindetox #mentalmaxxing #tierlist #önfejlesztés",
   "ro": "mișcări de detox de dopamină care chiar merg, partea 2 #detoxdedopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "dopaminski detoks koji stvarno radi, 2. deo #dopaminskidetoks #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "dopaminski detoks koji stvarno radi, 2. deo #dopaminskidetoks #mentalmaxxing #tierlist #samorazvoj",
+  "hr": "dopaminski detoks koji stvarno radi, 2. dio #dopaminskidetoks #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "image": {
@@ -38,7 +39,8 @@
    "pl": "tier list:",
    "hu": "tier list:",
    "ro": "tier list cu",
-   "sr": "tier lista:"
+   "sr": "tier lista:",
+   "hr": "tier lista:"
   },
   "gros": {
    "en": "Dopamine",
@@ -51,7 +53,8 @@
    "pl": "detoks",
    "hu": "dopamin",
    "ro": "mișcări de",
-   "sr": "Dopamin"
+   "sr": "Dopamin",
+   "hr": "Dopamin"
   },
   "bas": {
    "en": "detox moves pt2",
@@ -64,7 +67,8 @@
    "pl": "dopaminowy 2",
    "hu": "detox lépések 2",
    "ro": "detox dopamină 2",
-   "sr": "detoks potezi 2. deo"
+   "sr": "detoks potezi 2. deo",
+   "hr": "detoks potezi 2. dio"
   },
   "par_langue": {
    "ro": {
@@ -90,6 +94,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "hr": {
+    "image": {
+     "src": "7697820355800370448/1",
+     "boite": [
+      222,
+      402,
+      636,
+      756
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -104,7 +120,8 @@
   "pl": "udowodnij, że się mylę",
   "hu": "cáfolj meg",
   "ro": "dovedește-mi că greșesc",
-  "sr": "dokaži da grešim"
+  "sr": "dokaži da grešim",
+  "hr": "dokaži da griješim"
  },
  "pied": {
   "en": "which one did you try?",
@@ -117,7 +134,8 @@
   "pl": "który z nich robisz?",
   "hu": "melyiket próbáltad?",
   "ro": "pe care l-ai încercat?",
-  "sr": "šta si ti probao?"
+  "sr": "šta si ti probao?",
+  "hr": "što si ti probao?"
  },
  "rangs": [
   {
@@ -135,7 +153,8 @@
     "pl": "resetuje cię",
     "hu": "lenulláz",
     "ro": "te resetează",
-    "sr": "resetuje te"
+    "sr": "resetuje te",
+    "hr": "resetira te"
    },
    "cases": [
     {
@@ -160,7 +179,8 @@
       "pl": "poranek|bez telefonu",
       "hu": "egy reggel|telefon nélkül",
       "ro": "o dimineață|fără telefon",
-      "sr": "jutro|bez telefona"
+      "sr": "jutro|bez telefona",
+      "hr": "jutro|bez mobitela"
      }
     },
     {
@@ -182,7 +202,8 @@
       "pl": "10k kroków",
       "hu": "10k lépés",
       "ro": "10k pași",
-      "sr": "10k koraka"
+      "sr": "10k koraka",
+      "hr": "10k koraka"
      }
     },
     {
@@ -204,7 +225,8 @@
       "pl": "papierowa|książka",
       "hu": "papírkönyv",
       "ro": "o carte|pe hârtie",
-      "sr": "papirna knjiga"
+      "sr": "papirna knjiga",
+      "hr": "papirnata knjiga"
      }
     }
    ]
@@ -224,7 +246,8 @@
     "pl": "mocne",
     "hu": "erős",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "hr": "jako"
    },
    "cases": [
     {
@@ -246,7 +269,8 @@
       "pl": "zimny prysznic",
       "hu": "hideg zuhany",
       "ro": "duș rece",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "hr": "hladan tuš"
      }
     },
     {
@@ -268,7 +292,8 @@
       "pl": "siłownia",
       "hu": "súlyzózás",
       "ro": "sala",
-      "sr": "teretana"
+      "sr": "teretana",
+      "hr": "teretana"
      }
     },
     {
@@ -290,7 +315,8 @@
       "pl": "siedzieć|w ciszy",
       "hu": "csendben|ülni",
       "ro": "să stai|în liniște",
-      "sr": "sedenje|u tišini"
+      "sr": "sedenje|u tišini",
+      "hr": "sjedenje|u tišini"
      }
     },
     {
@@ -312,7 +338,8 @@
       "pl": "słońce",
       "hu": "napfény",
       "ro": "soare",
-      "sr": "sunce"
+      "sr": "sunce",
+      "hr": "sunce"
      }
     }
    ]
@@ -332,7 +359,8 @@
     "pl": "solidne",
     "hu": "stabil",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "hr": "solidno"
    },
    "cases": [
     {
@@ -354,7 +382,8 @@
       "pl": "gotowanie",
       "hu": "főzés",
       "ro": "să gătești",
-      "sr": "kuvanje"
+      "sr": "kuvanje",
+      "hr": "kuhanje"
      }
     },
     {
@@ -376,7 +405,8 @@
       "pl": "jeden album|bez skipów",
       "hu": "egy album|skip nélkül",
       "ro": "un album,|fără skip",
-      "sr": "ceo album,|bez preskakanja"
+      "sr": "ceo album,|bez preskakanja",
+      "hr": "cijeli album,|bez preskakanja"
      }
     },
     {
@@ -398,7 +428,8 @@
       "pl": "czyste biurko",
       "hu": "tiszta asztal",
       "ro": "birou curat",
-      "sr": "čist sto"
+      "sr": "čist sto",
+      "hr": "čist stol"
      }
     },
     {
@@ -420,7 +451,8 @@
       "pl": "szachy",
       "hu": "sakk",
       "ro": "șah",
-      "sr": "šah"
+      "sr": "šah",
+      "hr": "šah"
      }
     }
    ]
@@ -440,7 +472,8 @@
     "pl": "połowicznie",
     "hu": "félmegoldás",
     "ro": "pe jumătate",
-    "sr": "pola rešenja"
+    "sr": "pola rešenja",
+    "hr": "pola rješenja"
    },
    "cases": [
     {
@@ -462,7 +495,8 @@
       "pl": "limity|w apkach",
       "hu": "app|időzítők",
       "ro": "limite|pe aplicații",
-      "sr": "tajmeri za aplikacije"
+      "sr": "tajmeri za aplikacije",
+      "hr": "timeri za aplikacije"
      }
     },
     {
@@ -484,7 +518,8 @@
       "pl": "lofi|cały dzień",
       "hu": "lofi|egész nap",
       "ro": "lofi toată|ziua",
-      "sr": "lofi ceo dan"
+      "sr": "lofi ceo dan",
+      "hr": "lofi cijeli dan"
      }
     },
     {
@@ -506,7 +541,8 @@
       "pl": "jedna kawa",
       "hu": "csak egy kávé",
       "ro": "o singură|cafea",
-      "sr": "jedna kafa"
+      "sr": "jedna kafa",
+      "hr": "jedna kava"
      }
     },
     {
@@ -528,7 +564,8 @@
       "pl": "długie|drzemki",
       "hu": "hosszú|szundik",
       "ro": "pui de somn|lungi",
-      "sr": "duge dremke"
+      "sr": "duge dremke",
+      "hr": "dugi drijemeži"
      }
     }
    ]
@@ -548,7 +585,8 @@
     "pl": "ledwo pomaga",
     "hu": "alig segít",
     "ro": "abia ajută",
-    "sr": "jedva pomaže"
+    "sr": "jedva pomaže",
+    "hr": "jedva pomaže"
    },
    "cases": [
     {
@@ -570,7 +608,8 @@
       "pl": "spanie|do południa",
       "hu": "délig alvás",
       "ro": "să dormi|până târziu",
-      "sr": "spavanje do podne"
+      "sr": "spavanje do podne",
+      "hr": "spavanje do podne"
      }
     },
     {
@@ -592,7 +631,8 @@
       "pl": "cheat days",
       "hu": "cheat days",
       "ro": "cheat days",
-      "sr": "cheat dani"
+      "sr": "cheat dani",
+      "hr": "cheat dani"
      }
     },
     {
@@ -614,7 +654,8 @@
       "pl": "zakupy",
       "hu": "vásárlás",
       "ro": "shopping",
-      "sr": "šoping"
+      "sr": "šoping",
+      "hr": "šoping"
      }
     },
     {
@@ -636,7 +677,8 @@
       "pl": "„przydatny”|youtube",
       "hu": "„hasznos”|youtube",
       "ro": "youtube|„util”",
-      "sr": "„koristan“|youtube"
+      "sr": "„koristan“|youtube",
+      "hr": "„koristan”|youtube"
      }
     }
    ]
@@ -657,7 +699,8 @@
    "pl": "fake detoks",
    "hu": "kamu detox",
    "ro": "detox fals",
-   "sr": "lažni detoks"
+   "sr": "lažni detoks",
+   "hr": "lažni detoks"
   },
   "cases": [
    {
@@ -679,7 +722,8 @@
      "pl": "detoks,|potem binge",
      "hu": "detox,|aztán binge",
      "ro": "detox,|apoi recădere",
-     "sr": "detoks,|pa binge"
+     "sr": "detoks,|pa binge",
+     "hr": "detoks,|pa binge"
     }
    },
    {
@@ -701,7 +745,8 @@
      "pl": "zmiana|apki",
      "hu": "appot|váltani",
      "ro": "să schimbi|aplicația",
-     "sr": "menjanje|aplikacija"
+     "sr": "menjanje|aplikacija",
+     "hr": "mijenjanje|aplikacija"
     }
    },
    {
@@ -723,7 +768,8 @@
      "pl": "doomscrolling",
      "hu": "doomscrolling",
      "ro": "doomscrolling",
-     "sr": "doomscrolling"
+     "sr": "doomscrolling",
+     "hr": "doomscrolling"
     }
    },
    {
@@ -745,7 +791,8 @@
      "pl": "twoja opcja|(komentuj)",
      "hu": "a te opciód|(kommentelj)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoj izbor|(komentar)"
+     "sr": "tvoj izbor|(komentar)",
+     "hr": "tvoj izbor|(komentar)"
     }
    }
   ]

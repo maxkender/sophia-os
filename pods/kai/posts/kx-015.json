@@ -1,0 +1,557 @@
+{
+ "id": "kx-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7705918330338577682",
+  "vues": 87700,
+  "publie_le": "2026-11-08",
+  "accroche": "HOW TO BECOME GOOD LOOKING AS F**K"
+ },
+ "titre": {
+  "en": "How to become good looking as f**k",
+  "sr": "Kako da izgledaš opasno dobro",
+  "hu": "Hogyan nézz ki istenien",
+  "it": "Come essere bello da urlo",
+  "ro": "Cum să fii chipeș rău de tot",
+  "de": "Wie du richtig gut aussiehst",
+  "tr": "Nasıl bakımlı ve çekici olunur"
+ },
+ "legendes": {
+  "en": "Time to take your appearance seriously 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips #attractiveness",
+  "sr": "Vreme je da ozbiljno shvatiš svoj izgled 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Ideje komolyan venni a megjelenésed 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "È ora di prendere sul serio il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "E timpul să-ți iei aspectul în serios 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Zeit, dein Aussehen ernst zu nehmen 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Görünümünü ciddiye alma zamanı 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7462750711610116869"
+ },
+ "notes": "Remake de son post « HOW TO BECOME GOOD LOOKING AS F**K » du 2026-11-08 (87,7 k vues au relevé du 7/12, posts prouvés de la boîte ; autre post que celui de kx-005, même titre), même musique. SES slides 1, 4, 5 et 6 au pixel près, son personnage compris ; son gabarit « mauvaise habitude ✗ → bonne habitude ✓ » : en-tête Bebas sans soulignement (`base`, `souligne: false`), pastilles Bebas arrondies (`haut`, `rayon`, `marge`), son trait vertical et ses flèches gardés. Retirées : sa slide 2 (« NOSE ROUTINE » : nose taping) et sa slide 3 (« JAWLINE » : towel method, mewing). « (HOLLOW CHEEKS) » → « (FRESHER LOOK) », « (BREAKOUT-PRONE SKIN) » → « (MORE BREAKOUTS) », « (SUPPORTING ANTIOXIDANTS) » → « (RICH IN ANTIOXIDANTS) ». Sa case LooksLab (« Identify your hair type and needs », captures, logo, « LINK IN MY BIO », « HAIR ANALYSIS ») devient la case Calyra : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (7/12).",
+ "images": {
+  "images/source/7705918330338577682/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7705918330338577682",
+   "slide": 1
+  },
+  "images/source/7705918330338577682/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7705918330338577682",
+   "slide": 4
+  },
+  "images/source/7705918330338577682/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7705918330338577682",
+   "slide": 5
+  },
+  "images/source/7705918330338577682/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7705918330338577682",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7705918330338577682/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      185,
+      1320,
+      575
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO BECOME\n{GOOD LOOKING}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA IZGLEDAŠ\n{OPASNO DOBRO}"
+   },
+   "hu": {
+    "t": "HOGYAN NÉZZ KI\n{ISTENIEN}"
+   },
+   "it": {
+    "t": "COME ESSERE\n{BELLO}\nDA URLO"
+   },
+   "ro": {
+    "t": "CUM SĂ FII\n{CHIPEȘ}\nRĂU DE TOT"
+   },
+   "de": {
+    "t": "WIE DU\n{RICHTIG GUT}\nAUSSIEHST"
+   },
+   "tr": {
+    "t": "NASIL\n{BAKIMLI VE ÇEKİCİ}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7705918330338577682/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      736,
+      326,
+      694,
+      62
+     ],
+     "taille": 40
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      736,
+      384,
+      694,
+      436
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      94,
+      822,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      724,
+      822,
+      680,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      91,
+      1440,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "box": [
+      726,
+      1446,
+      700,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    }
+   ],
+   "en": {
+    "t": "HAIR ROUTINE",
+    "x": "Hair is made of keratin, a protein.",
+    "a": "DAILY SHAMPOO",
+    "b": "EAT ENOUGH PROTEIN",
+    "c": "( DRY HAIR )",
+    "d": "( THE CALYRA APP SHOWS IT )",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "RUTINA ZA KOSU",
+    "x": "Kosa je građena od keratina, proteina.",
+    "a": "ŠAMPON SVAKI DAN",
+    "b": "DOVOLJNO PROTEINA",
+    "c": "( SUVA KOSA )",
+    "d": "( APLIKACIJA CALYRA TI POKAŽE )",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "HAJÁPOLÁSI RUTIN",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "a": "NAPI SAMPONOZÁS",
+    "b": "ELÉG FEHÉRJE",
+    "c": "( SZÁRAZ HAJ )",
+    "d": "( A CALYRA ALKALMAZÁSBAN )",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "ROUTINE CAPELLI",
+    "x": "I capelli sono cheratina, una proteina.",
+    "a": "SHAMPOO OGNI GIORNO",
+    "b": "PIÙ PROTEINE",
+    "c": "( CAPELLI SECCHI )",
+    "d": "( TE LO MOSTRA L'APP CALYRA )",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "RUTINA PENTRU PĂR",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "a": "ȘAMPON ZILNIC",
+    "b": "DESTULE PROTEINE",
+    "c": "( PĂR USCAT )",
+    "d": "( ÎȚI ARATĂ APLICAȚIA CALYRA )",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "HAAR-ROUTINE",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "a": "TÄGLICH SHAMPOO",
+    "b": "GENUG PROTEIN",
+    "c": "( TROCKENES HAAR )",
+    "d": "( DIE CALYRA-APP ZEIGT ES DIR )",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAÇ RUTİNİ",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "a": "HER GÜN ŞAMPUAN",
+    "b": "YETERLİ PROTEİN",
+    "c": "( KURU SAÇ )",
+    "d": "( CALYRA UYGULAMASI GÖSTERİR )",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7705918330338577682/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      94,
+      822,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      724,
+      822,
+      680,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      91,
+      1440,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "box": [
+      726,
+      1446,
+      700,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT",
+    "a": "SALTY FOODS",
+    "b": "INCLINED TREADMILL",
+    "c": "( PUFFY FACE )",
+    "d": "( FRESHER LOOK )"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "a": "SLANA HRANA",
+    "b": "TRAKA POD NAGIBOM",
+    "c": "( NATEČENO LICE )",
+    "d": "( SVEŽIJI IZGLED )"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "a": "SÓS ÉTELEK",
+    "b": "EMELKEDŐS FUTÓPAD",
+    "c": "( PUFFADT ARC )",
+    "d": "( FRISSEBB KÜLSŐ )"
+   },
+   "it": {
+    "t": "SGONFIATI",
+    "a": "CIBI SALATI",
+    "b": "TAPIS ROULANT IN SALITA",
+    "c": "( VISO GONFIO )",
+    "d": "( ASPETTO PIÙ FRESCO )"
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "a": "MÂNCARE SĂRATĂ",
+    "b": "BANDĂ CU ÎNCLINARE",
+    "c": "( FAȚĂ UMFLATĂ )",
+    "d": "( ASPECT MAI PROASPĂT )"
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "a": "SALZIGES ESSEN",
+    "b": "LAUFBAND MIT STEIGUNG",
+    "c": "( AUFGEDUNSEN )",
+    "d": "( FRISCHERER LOOK )"
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞİ AT",
+    "a": "TUZLU YİYECEKLER",
+    "b": "EĞİMLİ KOŞU BANDI",
+    "c": "( ŞİŞ YÜZ )",
+    "d": "( DAHA ZİNDE GÖRÜNÜM )"
+   }
+  },
+  {
+   "image": "images/source/7705918330338577682/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      94,
+      822,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      724,
+      822,
+      680,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      91,
+      1440,
+      584,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "box": [
+      726,
+      1446,
+      700,
+      80
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 200,
+     "police": "bebas",
+     "taille": 64
+    }
+   ],
+   "en": {
+    "t": "CLEAR SKIN",
+    "a": "SUGARY TREATS",
+    "b": "GINGER TEA",
+    "c": "( MORE BREAKOUTS )",
+    "d": "( RICH IN ANTIOXIDANTS )"
+   },
+   "sr": {
+    "t": "ČISTA KOŽA",
+    "a": "SLATKIŠI",
+    "b": "ČAJ OD ĐUMBIRA",
+    "c": "( VIŠE BUBULJICA )",
+    "d": "( PUN ANTIOKSIDANSA )"
+   },
+   "hu": {
+    "t": "TISZTA BŐR",
+    "a": "ÉDESSÉGEK",
+    "b": "GYÖMBÉRTEA",
+    "c": "( TÖBB PATTANÁS )",
+    "d": "( SOK ANTIOXIDÁNS )"
+   },
+   "it": {
+    "t": "PELLE PULITA",
+    "a": "DOLCI",
+    "b": "TÈ ALLO ZENZERO",
+    "c": "( PIÙ BRUFOLI )",
+    "d": "( RICCO DI ANTIOSSIDANTI )"
+   },
+   "ro": {
+    "t": "PIELE CURATĂ",
+    "a": "DULCIURI",
+    "b": "CEAI DE GHIMBIR",
+    "c": "( MAI MULTE COȘURI )",
+    "d": "( BOGAT ÎN ANTIOXIDANȚI )"
+   },
+   "de": {
+    "t": "REINE HAUT",
+    "a": "SÜSSIGKEITEN",
+    "b": "INGWERTEE",
+    "c": "( MEHR PICKEL )",
+    "d": "( VOLLER ANTIOXIDANTIEN )"
+   },
+   "tr": {
+    "t": "TEMİZ CİLT",
+    "a": "ŞEKERLEMELER",
+    "b": "ZENCEFİL ÇAYI",
+    "c": "( DAHA ÇOK SİVİLCE )",
+    "d": "( ANTİOKSİDAN DOLU )"
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "md-064",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7305eb4c-6e9c-4190-b03c-fd09c9952188",
+ "titre": {
+  "en": "Paintings Everyone Knows But Nobody Sees"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #thomascole #winslowhomer #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/cole-oxbow.jpg": {
+   "musee": "The Met",
+   "id": "10497",
+   "titre": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+   "artiste": "Thomas Cole",
+   "date": "1836",
+   "url": "https://www.metmuseum.org/art/collection/search/10497"
+  },
+  "images/oeuvres/homer-gulf-stream.jpg": {
+   "musee": "The Met",
+   "id": "11122",
+   "titre": "The Gulf Stream",
+   "artiste": "Winslow Homer",
+   "date": "1899; reworked by 1906",
+   "url": "https://www.metmuseum.org/art/collection/search/11122"
+  },
+  "images/oeuvres/church-andes.jpg": {
+   "musee": "The Met",
+   "id": "10481",
+   "titre": "Heart of the Andes",
+   "artiste": "Frederic Edwin Church",
+   "date": "1859",
+   "url": "https://www.metmuseum.org/art/collection/search/10481"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-01.jpg": "https://www.pinterest.com/pin/859061697706213173/"
+ },
+ "notes": "Déclinaison G1 de md-029 (« Paintings Everyone Knows But Nobody Sees », 0/3 dans la boîte du 7/12) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Thomas Cole, Vue du mont Holyoke… L'Oxbow (1836) : lettres hébraïques « Noé » (נח) dans les défrichements de la colline, lues à l'envers « Shaddaï » ; autoportrait au chevalet (fiche du Met). Winslow Homer, The Gulf Stream (1899, repris vers 1906) : navire à l'horizon (fiche du Met). Frederic Edwin Church, Heart of the Andes (1859) : exposition payante à New York en 1859 (25 cents), jumelles fournies aux visiteurs ; signature gravée dans l'écorce d'un arbre à gauche (fiche du Met). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-01.jpg",
+   "en": {
+    "titre": "Paintings Everyone Knows But Nobody Sees"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/cole-oxbow.jpg",
+   "en": {
+    "titre": "The Oxbow",
+    "texte": "was painted by Thomas Cole in 1836. On the far hill, the cleared fields spell the Hebrew letters for Noah, and Cole painted himself, tiny, at his easel in the foreground.",
+    "artiste": "Thomas Cole"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/homer-gulf-stream.jpg",
+   "en": {
+    "titre": "The Gulf Stream",
+    "texte": "shows a sailor adrift among sharks, with a waterspout behind him. I only noticed the ship on the horizon, maybe coming to save him because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Winslow Homer"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/church-andes.jpg",
+   "en": {
+    "titre": "Heart of the Andes",
+    "texte": "drew crowds in New York in 1859; visitors paid 25 cents and used opera glasses to study it. Church carved his own name into the bark of a tree on the left.",
+    "artiste": "Frederic Edwin Church"
+   }
+  }
+ ]
+}

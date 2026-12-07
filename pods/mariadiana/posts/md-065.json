@@ -1,0 +1,86 @@
+{
+ "id": "md-065",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Lie To You A Little"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #washingtoncrossingthedelaware #panini #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/leutze-delaware.jpg": {
+   "musee": "The Met",
+   "id": "11417",
+   "titre": "Washington Crossing the Delaware",
+   "artiste": "Emanuel Leutze",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/11417"
+  },
+  "images/oeuvres/panini-rome-antique.jpg": {
+   "musee": "The Met",
+   "id": "437244",
+   "titre": "Ancient Rome",
+   "artiste": "Giovanni Paolo Panini",
+   "date": "1757",
+   "url": "https://www.metmuseum.org/art/collection/search/437244"
+  },
+  "images/oeuvres/joli-londres.jpg": {
+   "musee": "The Met",
+   "id": "436782",
+   "titre": "Capriccio with St. Paul's and Old London Bridge",
+   "artiste": "Antonio Joli",
+   "date": "ca. 1745",
+   "url": "https://www.metmuseum.org/art/collection/search/436782"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-02.jpg": "https://www.pinterest.com/pin/1114640976544546056/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Leutze, Washington franchissant le Delaware (1851) : peint à Düsseldorf, le Rhin pour modèle ; traversée la nuit du 25 au 26 décembre 1776, drapeau étoilé adopté le 14 juin 1777. Panini, La Rome antique (1757) : galerie imaginaire de vedute de monuments antiques, pendant de La Rome moderne (fiche du Met). Antonio Joli, Capriccio avec Saint-Paul et le vieux pont de Londres (vers 1745) : décorateur au King's Theatre de Londres (vers 1744-48). Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-02.jpg",
+   "en": {
+    "titre": "Paintings That Lie To You A Little"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/leutze-delaware.jpg",
+   "en": {
+    "titre": "Washington Crossing the Delaware",
+    "texte": "was painted in Germany in 1851, with the Rhine as a model for the river. The flag in the boat didn't exist yet: the Stars and Stripes was adopted in 1777, months after the crossing.",
+    "artiste": "Emanuel Leutze"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/panini-rome-antique.jpg",
+   "en": {
+    "titre": "Ancient Rome",
+    "texte": "shows a gallery that never existed, its walls covered with paintings of Rome's ancient monuments. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Giovanni Paolo Panini"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/joli-londres.jpg",
+   "en": {
+    "titre": "Capriccio with St. Paul's and Old London Bridge",
+    "texte": "puts London's real landmarks behind an imaginary Italian loggia. Antonio Joli painted it while working as a stage designer at a London opera house.",
+    "artiste": "Antonio Joli"
+   }
+  }
+ ]
+}

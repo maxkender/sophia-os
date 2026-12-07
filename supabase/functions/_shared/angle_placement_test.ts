@@ -9,6 +9,7 @@ import { assert, assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 import {
   anglesPourApplication,
   anglesTestPourApplication,
+  blocConsignePertinence,
   blocConsignePlacement,
   liensActifs,
   copieAngle,
@@ -216,4 +217,18 @@ Deno.test("liensActifs / anglesTestPourApplication : l'actif pour la nuit, les t
     { id: "6", texte: "test B" },
   ]);
   assertEquals(anglesTestPourApplication(labels, angles, SOPHIA), [{ id: "4", texte: "test Sophia" }]);
+});
+
+
+Deno.test("pertinence : angle vide → aucun bloc, le prompt ne bouge pas", () => {
+  assertEquals(blocConsignePertinence(null, "Sophia"), "");
+  assertEquals(blocConsignePertinence("   ", "Sophia"), "");
+});
+
+Deno.test("pertinence : l'angle du label est ajouté, avec la consigne de juger à son regard", () => {
+  const bloc = blocConsignePertinence("  IF the post is about interviews: general knowledge makes a candidate memorable.  ", "Sophia");
+  assertStringIncludes(bloc, "IF the post is about interviews: general knowledge makes a candidate memorable.");
+  assertStringIncludes(bloc, "AU REGARD DE CET ANGLE");
+  assertStringIncludes(bloc, "amener Sophia naturellement");
+  assert(bloc.startsWith("\n\n"));
 });

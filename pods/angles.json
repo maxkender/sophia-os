@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-03",
+ "maj": "2026-12-07",
  "podz": {
   "originaux_adhd": [
    {
@@ -120,14 +120,6 @@
     "application": "calyra",
     "maj": "2026-12-01",
     "texte": "The Calyra slide is the 4-meal grid in the middle of the list (its image: his meals and the real app screen). Make it one more glow-up tip in his voice: \"eat healthy and track your carbs\", snap your plate and the app estimates the carbs, protein and fat. Short and casual like his other tips, never a guaranteed result."
-   }
-  ],
-  "remakes_studyingsmiski": [
-   {
-    "label": "cozy-girl",
-    "application": "sophia",
-    "maj": "2026-11-24",
-    "texte": "IF the post is about revision routines or study days: the one cozy moment of the day where she reads something she's curious about, not on the syllabus, on Sophia. IF it's about trends or lifestyle: choosing to know things over following trends. OTHERWISE: soft, slow, curious life. Tone: cozy, warm, lowercase. PERSONA: female creator, use feminine agreements."
    }
   ]
  }

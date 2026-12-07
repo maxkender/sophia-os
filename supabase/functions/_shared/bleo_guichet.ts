@@ -60,6 +60,21 @@ export function lireDeclarationBleo(body: Record<string, unknown>): DeclarationB
  * L'accroche comparable d'un dépôt livré (voie 2, 0653) : son titre normalisé, le
  * texte des slides étant dans l'image. Même règle que `bleo_accroches_podz` (0652).
  */
+/**
+ * 0986 : le post du compte modèle qu'un remake de la voie 1 déclare (`remake_de`) : son lien
+ * TikTok ou son identifiant. Il va avec `type_bleo` « full_test » (un remake est un post neuf à
+ * tester, qui passe avant le quota de full tests). Rend l'identifiant TikTok, null sans
+ * déclaration.
+ */
+export function lireRemakeDe(body: Record<string, unknown>, typeBleo: string | null): string | null | { erreur: string } {
+  const brut = body.remake_de;
+  if (brut == null || brut === "") return null;
+  const id = String(brut).trim().match(/(?:^|\/)(\d{15,25})(?:$|[/?#])/)?.[1] ?? null;
+  if (!id) return { erreur: "remake_de : le lien TikTok du post du compte modèle (npm run boite, « Posts prouvés à refaire »)" };
+  if (typeBleo !== "full_test") return { erreur: "remake_de va avec type_bleo « full_test » : un remake est un post neuf à tester" };
+  return id;
+}
+
 export function accrocheDuTitre(titre: string | null | undefined): string | null {
   return normaliserAccroche(titre ?? null);
 }

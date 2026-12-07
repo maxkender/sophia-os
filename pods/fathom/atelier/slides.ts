@@ -82,6 +82,7 @@ export type Post = {
    * neuve, déposée sans le post modèle). Absent : le remake d'un post du compte modèle.
    */
   type_bleo?: "full_test" | "declinaison";
+  remake_de?: string;
   parent_contenu_id?: string;
 };
 

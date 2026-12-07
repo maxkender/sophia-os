@@ -11,14 +11,17 @@
 // En tête, la journée : les langues à livrer (0654 : celles où le label a un
 // compte ; l'appel déclare au passage `LANGUES` à l'OS), puis le rattrapage
 // (les posts gagnants à livrer dans une langue qui en manque, au plus la moitié
-// du jour), puis la jauge, qui donne les full tests du jour (des accroches
-// neuves). Le reste du jour va d'abord aux remakes des posts neufs du compte
-// modèle, puis aux déclinaisons de la boîte dans l'ordre ; s'il ne reste ni
-// l'un ni l'autre, à des full tests.
+// du jour), puis la jauge. 0986 (décision de Max du 6/12) : le reste du jour
+// va d'abord aux remakes des posts prouvés des comptes modèles (10 k ou plus,
+// les récents qui ont marché d'abord : la liste « Posts prouvés à refaire »),
+// puis aux déclinaisons de la boîte dans l'ordre ; le full test ne revient que
+// quand il n'y a plus de post à refaire (l'alerte prévient avant).
 //
 // Dépôt : dans posts/<id>.json, "type_bleo": "declinaison" et
 // "parent_contenu_id": "<id complet>", ou "type_bleo": "full_test" (parti sans
 // le post modèle). Rien pour le remake d'un post du compte modèle.
+// Un remake d'un podz en voie 1 (louaannee, saxum) déclare en plus
+// "remake_de": "<lien du post>", avec "type_bleo": "full_test".
 // Sortie : donnees/boite.json (la réponse complète).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename } from "node:path";
@@ -38,6 +41,22 @@ type Ligne = {
   passages: Passage[];
 };
 type Commande = { rang: number; source_id: string | null; titre: string | null; accroche: string | null; langues: string[]; en_attente: boolean };
+// 0986 (décision de Max du 6/12) : les posts prouvés des comptes modèles qui restent à refaire.
+type Remakes = {
+  etat: "remakes" | "alerte" | "full_test" | "sans_modele";
+  message: string;
+  modeles: string[];
+  prouves: number;
+  refaits: number;
+  importes: number;
+  ecartes: number;
+  restants: number;
+  restants_recents: number;
+  restants_50k: number;
+  jours_restants: number | null;
+  du_jour: number;
+  suivants: { url: string; compte: string; vues: number; publie_le: string | null; recent: boolean; legende: string | null }[];
+};
 type Reponse = {
   jour: string;
   voie: 1 | 2;
@@ -45,7 +64,8 @@ type Reponse = {
   rattrapage?: { du_jour: number; en_plus?: boolean; commandes: Commande[] };
   rythme?: { par_jour: number; rattrapage_du_jour: number; consommation: number; stock_jours: number | null; compte_le_plus_juste: string | null } | null;
   jauge: { familles_en_boite: number; semaines: number | null; part_full_test: number; par_jour: number; full_tests_du_jour: number };
-  deposes_aujourdhui: { full_test: number; declinaison: number; sans_type: number; rattrapage?: number };
+  deposes_aujourdhui: { full_test: number; declinaison: number; sans_type: number; rattrapage?: number; remake?: number };
+  remakes?: Remakes | null;
   boite: Ligne[];
 };
 
@@ -56,14 +76,19 @@ const limite = Number(opt("--limite") ?? 30);
 // Voie 2 (lot 4, 0655) : le rythme vient de l'OS, calculé sur les comptes du
 // label ; pods/rythme.json ne garde que la pause (la clé est le nom du dossier).
 let pause = false;
+// 0986 : un podz en voie 1 de cette forme (louaannee, saxum) n'a pas de rythme calculé : son
+// `par_jour` de pods/rythme.json part avec l'appel (l'OS l'ignore quand il calcule le rythme).
+let parJour: number | undefined;
 try {
-  const rythme = JSON.parse(readFileSync("../rythme.json", "utf8")) as Record<string, { pause?: boolean }>;
-  pause = rythme[basename(process.cwd())]?.pause === true;
+  const rythme = JSON.parse(readFileSync("../rythme.json", "utf8")) as Record<string, { pause?: boolean; par_jour?: number }>;
+  const e = rythme[basename(process.cwd())];
+  pause = e?.pause === true;
+  if (e && !e.pause && typeof e.par_jour === "number" && e.par_jour > 0) parJour = e.par_jour;
 } catch {
   // sans rythme.json : pas de pause
 }
 
-const r = await appelPod<Reponse>({ action: "boite", limite, langues: [...LANGUES] });
+const r = await appelPod<Reponse>({ action: "boite", limite, langues: [...LANGUES], ...(parJour ? { par_jour: parJour } : {}) });
 if (!r.ok) throw new Error(r.error);
 mkdirSync("donnees", { recursive: true });
 writeFileSync("donnees/boite.json", JSON.stringify(r, null, 1));
@@ -85,6 +110,14 @@ const resteDuJour = Math.max(
   0,
   j.par_jour - partRattrapage - Math.max(j.full_tests_du_jour, deja.full_test) - deja.declinaison - deja.sans_type,
 );
+// 0986 (décision de Max du 6/12) : ce reste va d'abord aux posts prouvés du compte modèle, puis
+// aux déclinaisons ; le full test revient quand il n'y a plus rien à refaire (avant, le guichet le
+// refuse : remakes_a_faire). En voie 1 (louaannee, saxum), un remake est un full test déclaré.
+const rm = r.remakes ?? null;
+const remakesDuJour = Math.min(rm?.restants ?? 0, resteDuJour);
+const declinaisonsDuJour = Math.max(0, resteDuJour - remakesDuJour);
+const remakesFaits = r.voie === 1 ? (deja.remake ?? 0) : deja.sans_type;
+const fullTestsFaits = Math.max(0, deja.full_test - (r.voie === 1 ? (deja.remake ?? 0) : 0));
 if (r.rythme) {
   console.log(`Rythme du jour (calculé par l'OS) : ${r.rythme.par_jour} livraison(s)` +
     (rattrapage.du_jour ? ` + ${rattrapage.du_jour} rattrapage(s)` : "") +
@@ -109,14 +142,45 @@ console.log("");
 console.log(`Boîte du ${r.jour} : ${j.familles_en_boite} famille(s) gagnante(s) à décliner` +
   (j.semaines == null ? "" : `, ${j.semaines} semaine(s) d'avance`));
 console.log(`Jauge : ${Math.round(j.part_full_test * 100)} % de full tests → aujourd'hui ${j.full_tests_du_jour} full test(s) sur ${j.par_jour}`);
-console.log(`Déjà déposé aujourd'hui : ${rattrapagesFaits} rattrapage(s), ${deja.full_test} full test(s), ${deja.declinaison} déclinaison(s), ${deja.sans_type} remake(s) du compte modèle`);
-console.log(`Reste à faire : ${rattrapagesRestants} rattrapage(s), ${fullTestsRestants} full test(s), puis ${resteDuJour} livraison(s) : ` +
-  "d'abord les posts neufs du compte modèle, puis les déclinaisons ci-dessous dans l'ordre, sinon des full tests.");
+// 0986 : les posts prouvés des comptes modèles à refaire, les récents qui ont marché d'abord.
+if (rm) {
+  const etat = {
+    remakes: "remakes d'abord",
+    alerte: "ALERTE : bientôt plus de remake",
+    full_test: "plus de remake à faire",
+    sans_modele: "aucun compte modèle relevé",
+  }[rm.etat] ?? rm.etat;
+  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à 10 k ou plus de ` +
+    `${rm.modeles.map((c) => `@${c}`).join(", ") || "aucun compte modèle"}, dont ${rm.restants_recents} récent(s) ` +
+    `et ${rm.restants_50k} à 50 k ou plus ; ${rm.refaits} refait(s), ${rm.importes} déjà dans le label, ${rm.ecartes} écarté(s).`);
+  console.log(`   ${rm.message}.`);
+  if (rm.etat === "alerte") {
+    console.log("   ALERTE : écris-le en tête de ton compte rendu (« plus que " + rm.restants +
+      " posts à refaire, le podz va passer en full test ») : le chef relève les comptes modèles ou en ajoute un.");
+  }
+  for (const p of rm.suivants.slice(0, Math.max(remakesDuJour + 2, 5))) {
+    console.log(`   ${p.recent ? "RÉCENT · " : ""}${k(p.vues)} vues · @${p.compte} · ${p.publie_le ? p.publie_le.slice(0, 10) : "?"} · ${p.url}`);
+    if (p.legende) console.log(`      « ${p.legende.replace(/\s+/g, " ").slice(0, 110)} »`);
+  }
+  if (rm.restants > 0 && j.par_jour > 0) console.log(r.voie === 1
+    ? "   Dépôt d'un remake : \"type_bleo\": \"full_test\" et \"remake_de\": \"<lien du post>\" (le quota de " +
+      "full tests ne le retient pas ; refusé s'il est déjà refait ou dans le label : prends le suivant)."
+    : "   Remake : ta commande de remake habituelle, le lien du post en source ; il sort de la liste dès qu'il est livré.");
+}
+console.log(`\nDéjà déposé aujourd'hui : ${rattrapagesFaits} rattrapage(s), ${remakesFaits} remake(s) du compte modèle, ` +
+  `${deja.declinaison} déclinaison(s), ${fullTestsFaits} full test(s)`);
+console.log(`Reste à faire, dans l'ordre : ${rattrapagesRestants} rattrapage(s), ${remakesDuJour} remake(s) des posts prouvés ` +
+  `(liste ci-dessus), ${declinaisonsDuJour} déclinaison(s) de la boîte (ci-dessous, dans l'ordre)` +
+  (rm && rm.restants > 0
+    ? " ; aucun full test tant qu'il reste des posts à refaire."
+    : ` ; ${fullTestsRestants} full test(s), et s'il ne reste ni remake ni déclinaison, des full tests.`));
 if (!r.boite.length) {
-  console.log("\nBoîte vide : le reste du jour en remakes des posts neufs du compte modèle, sinon en full tests.");
+  console.log(rm && rm.restants > 0
+    ? "\nBoîte vide : le reste du jour en remakes des posts prouvés (liste ci-dessus)."
+    : "\nBoîte vide : le reste du jour en full tests (à signaler dans le compte rendu).");
 }
 
-for (const l of r.boite.slice(0, args.includes("--tout") ? r.boite.length : Math.max(resteDuJour + 3, 5))) {
+for (const l of r.boite.slice(0, args.includes("--tout") ? r.boite.length : Math.max(declinaisonsDuJour + 3, 5))) {
   const sorte = l.sorte === "g2" ? "G2 · accroche à REFORMULER (même promesse, autres mots)" : "G1 · titre du parent MOT POUR MOT";
   console.log(`\n#${l.rang} ${sorte} · ${l.faites}/3 faites${l.au_budget ? " · famille au budget (partira plus tard)" : ""}`);
   console.log(`   parent : ${l.parent?.source_id ?? "?"} · parent_contenu_id ${l.parent_contenu_id}` +

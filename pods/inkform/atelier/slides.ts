@@ -62,7 +62,7 @@ export type Zone = {
   /** `titre` / `item` : garder la casse du texte (un nom d'appli : « Calyra »). */
   casse?: "libre";
   /** Une autre de ses polices : "serif" (le titre de sa couverture), "etiquette" (ses étiquettes noires), "titre" (une pastille en capitales condensées). */
-  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins" | "pinceau" | "main" | "carnet";
+  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins" | "pinceau" | "main" | "carnet" | "carlito" | "oswald-600" | "oswald-700" | "nunito-600" | "nunito-italique" | "nunito-italique-gras" | "source-600";
   /** L'espacement des lettres, en part de la taille (ses pastilles espacées : 0,12). */
   espace?: number;
   /** Aucun retour à la ligne automatique : seulement les `\n` (ses listes à puces, une ligne par puce). */
@@ -79,6 +79,8 @@ export type Zone = {
   contour?: number;
   /** Effacer seulement son encre (luminance sous ce seuil, élargie de 3 px) en la bouchant depuis les pixels voisins : sa bande rose et son papier restent. */
   encre?: number;
+  /** Une zone `efface` recouverte par son propre papier, pris à ce décalage [dx, dy] (un multiple du pas de son quadrillage). */
+  depuis?: [number, number];
   /** L'effacement en fondu d'un bord à l'autre (son fond en léger dégradé). */
   lisse?: boolean;
   /** Sa pastille redessinée sous le texte (la zone effacée la couvre en entier) : sa forme, sa couleur. */
@@ -487,6 +489,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
       continue;
     }
+    if (z.depuis) {
+      const [dx, dy] = z.depuis;
+      ctx.putImageData(ctx.getImageData(x + dx, y + dy, l, h), x, y);
+      if (z.type === "efface") continue;
+    }
     if (z.encre) boucher(ctx, z.box, z.encre);
     else effacer(ctx, z.box, z.lisse);
     if (z.pois) pointiller(ctx, z.box, z.pois);
@@ -506,7 +513,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.fixe ? { lignes: 20 } : {}), ...(z.min ? { min: z.min } : {}) };
     if (st.majuscules && z.casse !== "libre") texte = texte.toLocaleUpperCase(langue);
-    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, pinceau: POLICE.pinceau, main: POLICE.main, carnet: POLICE.carnet, nunito: z.gras ? POLICE.gras : POLICE.texte };
+    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, pinceau: POLICE.pinceau, main: POLICE.main, carnet: POLICE.carnet, carlito: z.gras ? POLICE.carlitoGras : POLICE.carlito, nunito: z.gras ? POLICE.gras : POLICE.texte, "oswald-600": POLICE.oswald600, "oswald-700": POLICE.oswald700, "nunito-600": z.gras ? POLICE.gras : POLICE.nunito600, "nunito-italique": POLICE.nunitoItal, "nunito-italique-gras": POLICE.nunitoItalGras, "source-600": z.gras ? POLICE.sourceGras : POLICE.source600 };
     const nomPolice = z.police ? AUTRES[z.police] : z.type === "texte" && z.gras ? POLICE.gras : st.police;
     if (z.type === "pastille") {
       // Sa pastille rose, redessinée à la largeur du texte, calée à gauche.

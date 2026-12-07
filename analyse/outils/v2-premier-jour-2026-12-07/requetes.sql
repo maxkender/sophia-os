@@ -98,3 +98,16 @@ select t.jour, count(*) posts, count(*) filter (where v1>=10000) n10k_j1,
   round(sum(coalesce(base.p, bb.p)),1) attendu_10k_j3
 from t left join base using (typ,b) join base_b bb using (b)
 where t.jour >= '2026-12-05' group by t.jour order by t.jour;
+
+-- 7) Question de Max (7/12) : la hausse des 10 k du 6/12 est-elle concentrée sur les labels anciens ? Par groupe et par jour, vues J1.
+with anc as (select id from labels where nom in ('smart_girl','alpha_male','alpha_male_yellow','beau_smart_girl','RH','weird_alpha','clean_study')),
+p as (
+  select case when x.lid in (select id from anc) then 'anciens' when c.pod is not null then 'podz' else 'imports' end grp,
+    (p.publie_at at time zone 'Europe/Paris')::date jour,
+    (select vues from passage_vues_jalons j where j.passage_id=p.id and j.age_jours=1) v1
+    from passages p join contenus c on c.id=p.contenu_id
+    join lateral (select min(cl.label_id::text)::uuid lid from contenu_labels cl where cl.contenu_id=c.id) x on true
+   where p.statut='publie' and not coalesce(p.est_rappel,false) and p.publie_at >= '2026-11-27 23:00+00' and p.publie_at < '2026-12-06 23:00+00')
+select grp, jour, count(*) n_v1, count(*) filter (where v1>=10000) n10k, round(100.0*avg((v1>=10000)::int),2) pct10k,
+  count(*) filter (where v1>=5000) n5k, round(100.0*avg((v1>=1000)::int),1) pct1k
+from p where v1 is not null group by 1,2 order by 1,2;

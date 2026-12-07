@@ -161,3 +161,19 @@ Ce que ces taux donnent :
 - Le même modèle donne 12,9 pour le 5/12, dernier jour avant V2 : trois fois moins.
 - Une partie du mieux vient du jour : les autres labels montent aussi le 6/12.
 - Les 75 posts entre 3 et 10 k à J1 portent la projection : un sur deux environ finit à 10 k.
+
+## Question de Max (7/12) : la hausse des 10 k du 6/12 est-elle concentrée sur les labels anciens ?
+
+**Oui, pour les 10 k.** Posts hors rappels, vues au relevé J1 (requête 7) :
+
+| Groupe | 10 k à J1, moyenne 1-5/12 | 10 k à J1, 6/12 | 5 k ou plus à J1, moyenne 1-5/12 | 5 k ou plus à J1, 6/12 | % à 1 k, 1-5/12 → 6/12 |
+| --- | --- | --- | --- | --- | --- |
+| Labels anciens | 6,8 (1,2 %) | 12 (2,3 %) | 11,6 (2,1 %) | 37 (7,2 %) | 19 → 36 |
+| Imports | 23,2 (12,6 %) | 24 (12,7 %) | 37,8 (20 %) | 45 (24 %) | 37 → 50 |
+| Autres podz | 4,2 (1,5 %) | 4 (1,7 %) | 10,6 (3,8 %) | 15 (6,5 %) | 21 → 28 |
+| **Tous** | **34,2** | **40** | **60** | **97** | |
+
+- **Les labels anciens font 5 des 6 posts à 10 k en plus.** Les imports et les autres podz ont fait au 6/12 leur nombre habituel.
+- **Le signal le plus net est à 5 k.** Les labels anciens passent de 11,6 à 37 posts à 5 k ou plus à J1, soit trois fois plus. Les imports font +20 %, les podz +40 %. Ce sont ces posts de 5 à 10 k qui portent la projection à J3.
+- **Le % à 1 k monte partout.** C'est l'effet du jour, déjà noté plus haut. Seuls les labels anciens le transforment en 10 k.
+- **Réserve :** les labels anciens reviennent au niveau des 29 et 30/11 (15 et 14 posts à 10 k à J1, 40 et 41 à 5 k ou plus), avant leur creux du 1 au 5/12. Le 29/11 était aussi un dimanche. On ne peut pas encore séparer V2 de la fin du creux : les J1 des 7 et 8/12 le diront.

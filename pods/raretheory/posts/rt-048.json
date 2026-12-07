@@ -1,0 +1,163 @@
+{
+  "id": "rt-048",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7707056481459326228",
+    "vues": 151100,
+    "publie_le": "2026-11-11",
+    "accroche": "topic to research when u're bored"
+  },
+  "titre": {
+    "en": "topic to research when u're bored"
+  },
+  "legendes": {
+    "en": "there's a whole world of things worth understanding beyond ur usual interests.\n\npsychology explains how people think, economics explains how money moves, history explains how societies were shaped, and geopolitics explains how countries deal with each other.\n\nstart by being curious about something u've never studied.\n\nsave this as ur research guide. pick a subject, follow the questions and keep going.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/livre-creme-brulee.jpg": "0acb5ff4-9b66-40d1-9587-0060170e1d8d",
+    "images/banque/bibliotheque-sombre.jpg": "08417aeb-ed9c-4701-b52e-9ce880628a38"
+  },
+  "notes": "Remake du post prouvé de @raretheory_ (179 k vues, 13,2 % d'enregistrements, 11/11, liste « Posts prouvés à refaire » de la boîte du 07/12) : son accroche telle quelle sur la couverture, ses cinq catégories et l'essentiel de ses sujets. Retirés : les guerres mondiales, la guerre froide, la colonisation, les alliances militaires, les conflits territoriaux, les sanctions, la corruption et « démocratie contre autoritarisme ». Ils sont remplacés par des sujets neutres. Sa 5e catégorie devient « Government & Civics », sur le fonctionnement des institutions, sans prise de parti. Sa slide de fin (son autopromo) devient notre fin. Slide Sophia (3, « 02 — where i learn it ») : son LOGO, jamais une capture ; cta C. Photos : livre ouvert, café et crème brûlée (0acb5ff4, texte illisible), bibliothèque sombre (08417aeb).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/livre-creme-brulee.jpg",
+          "cadrage": {
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/bibliotheque-sombre.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "topic to research\nwhen u're bored",
+        "sous_titre": "smarter day by day"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Psychology & Human Behaviour",
+        "sujets": [
+          "Conscious vs Subconscious Mind",
+          "Neuroplasticity",
+          "How the Brain Processes Information",
+          "Emotion vs Logic",
+          "Memory",
+          "Attention",
+          "Cognitive Biases",
+          "Conformity",
+          "Groupthink",
+          "Social Proof",
+          "Peer Pressure",
+          "Social Identity",
+          "The Bystander Effect",
+          "Attribution Theory"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Economics & Economic Systems",
+        "sujets": [
+          "Microeconomics",
+          "Macroeconomics",
+          "Supply & Demand",
+          "Inflation & Deflation",
+          "Interest Rates",
+          "Opportunity Cost",
+          "Market Structures",
+          "Fiscal vs Monetary Policy",
+          "GDP & Economic Growth",
+          "Recessions",
+          "Wealth Inequality",
+          "The Global Economy"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the news started making sense."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "History & Civilizations",
+        "sujets": [
+          "Ancient Civilizations",
+          "Ancient Greece & Rome",
+          "Ancient Egypt",
+          "The Silk Road",
+          "The Middle Ages",
+          "The Renaissance",
+          "The Age of Exploration",
+          "The Industrial Revolution",
+          "The French Revolution",
+          "The History of Capitalism",
+          "The Rise & Fall of Empires",
+          "Modern World History"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Geopolitics & International Relations",
+        "sujets": [
+          "Political Geography",
+          "Nation-States",
+          "Sovereignty",
+          "International Organizations",
+          "Diplomacy",
+          "Foreign Policy",
+          "International Trade",
+          "Soft Power vs Hard Power",
+          "Global Supply Chains",
+          "Global Power Shifts"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Government & Civics",
+        "sujets": [
+          "Separation of Powers",
+          "Constitutional Law",
+          "The Three Branches of Government",
+          "How Laws Are Made",
+          "Electoral Systems",
+          "Public Policy",
+          "Political Economy",
+          "Civil Liberties",
+          "Political Representation",
+          "Federalism vs Unitary States"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this as ur research guide and pick one subject tonight. follow the questions and keep expanding what u know.",
+        "gras": "OR.. stay exactly where u are."
+      }
+    }
+  ]
+}

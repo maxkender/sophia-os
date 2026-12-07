@@ -1,0 +1,150 @@
+{
+  "id": "rt-051",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
+  "titre": {
+    "en": "topics that make museums way more interesting"
+  },
+  "legendes": {
+    "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/tableau-cadre.jpg": "0d74c8bd-c779-4499-bf21-0e86fab62f80",
+    "images/banque/galerie-tableau.jpg": "3e388adc-a2e2-4c62-8134-9d61eeee4592"
+  },
+  "notes": "Déclinaison G1 de rt-013 (2e de la famille, après rt-044 ; boîte du 07/12 : 5 k vues en italien). Titre du parent MOT POUR MOT, même coupe de couverture, sans sous-titre comme le parent. Autres catégories, autres œuvres et lieux (aucune reprise de rt-013, rt-035 ni rt-044), autres photos, autre cta (C ; rt-013 avait A, rt-044 B). Aucun nu mis en avant, rien de violent ni de politique. Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture. Photos : salle de musée blanche avec un grand tableau (0d74c8bd), grand tableau dans une salle sombre (3e388adc, visiteurs de dos en silhouette), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/tableau-cadre.jpg",
+          "cadrage": {
+            "x": 0.65,
+            "y": 0.5
+          }
+        },
+        {
+          "image": "images/banque/galerie-tableau.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make\nmuseums way more\ninteresting"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Masterpieces Up Close",
+        "sujets": [
+          "The Milkmaid",
+          "View of Delft",
+          "The Lacemaker",
+          "The Tower of Babel",
+          "The Gleaners",
+          "Impression, Sunrise",
+          "Café Terrace at Night",
+          "The Card Players",
+          "Christina's World",
+          "The Son of Man",
+          "Composition with Red, Blue and Yellow"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Treasures Behind Glass",
+        "sujets": [
+          "The Papyrus of Hunefer",
+          "The Nimrud Ivories",
+          "The Ardagh Chalice",
+          "The Tara Brooch",
+          "The Hoxne Hoard",
+          "The Mildenhall Treasure",
+          "The Wilton Diptych",
+          "The Unicorn Tapestries",
+          "The Crown of Princess Blanche",
+          "The Royal Gold Cup"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How to Look at a Painting",
+        "sujets": [
+          "Composition",
+          "Focal Points",
+          "Leading Lines",
+          "The Rule of Thirds",
+          "Color Temperature",
+          "Negative Space",
+          "Brushwork",
+          "Light Sources",
+          "Iconography",
+          "Scale"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and now i actually know what i'm looking at."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Stories of Museums",
+        "sujets": [
+          "The Ashmolean, the First Public Museum",
+          "How the Louvre Became a Museum",
+          "The Founding of the British Museum",
+          "The Gardner Museum Heist",
+          "Operation Night Watch",
+          "The Lost Amber Room",
+          "Museum Nights",
+          "Free Museum Days"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Small Museums Worth a Detour",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "The Pitt Rivers Museum",
+          "The Wallace Collection",
+          "The Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "The Teylers Museum",
+          "The Vasa Museum",
+          "The Museum of Broken Relationships"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
+        "gras": "OR.. rush through it in an hour and remember nothing."
+      }
+    }
+  ]
+}

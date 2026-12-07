@@ -1,0 +1,153 @@
+{
+  "id": "rt-050",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0f2faa63-2a22-4384-a880-0981dac36e0d",
+  "titre": {
+    "en": "myths that are better than any movie"
+  },
+  "legendes": {
+    "en": "every culture told stories to explain the world. some of them are wilder than anything on screen.\n\njapanese myths, celtic legends, the oldest stories from mesopotamia, slavic folklore and myths from the americas.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/ange-bleu.jpg": "23ee26b3-ad4b-44a9-b08c-d8828e45fbfa",
+    "images/banque/sarcophage-dore.jpg": "5f4598fb-5d8d-417d-b5e5-aa8a0a0aa734"
+  },
+  "notes": "Déclinaison G1 de rt-031 (famille gagnante de la boîte du 07/12 : 6,4 k vues en italien chez viola.crescita560). Titre du parent MOT POUR MOT, même coupe de couverture, autre sous-titre. Autres traditions, autres sujets (aucune reprise de rt-031 : ni Grèce, ni Nordiques, ni Égypte, ni créatures déjà citées), autres photos, autre cta (B ; le parent avait A). Aucune scène violente mise en avant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture. Photos : statue d'ange en lumière bleue (23ee26b3), sarcophage doré dans une tombe (5f4598fb), sans visage réel ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ange-bleu.jpg",
+          "cadrage": {
+            "y": 0.35
+          }
+        },
+        {
+          "image": "images/banque/sarcophage-dore.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "from every culture"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Japanese Myths",
+        "sujets": [
+          "Izanagi and Izanami",
+          "Susanoo and the Eight-Headed Serpent",
+          "Urashima Tarō",
+          "The Tale of the Bamboo Cutter",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin and Fūjin",
+          "Kappa"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Celtic Legends",
+        "sujets": [
+          "The Children of Lir",
+          "Tír na nÓg",
+          "The Salmon of Knowledge",
+          "Brigid",
+          "The Dagda",
+          "The Morrígan",
+          "Fionn mac Cumhaill",
+          "The Giant's Causeway",
+          "Merlin",
+          "The Lady of the Lake",
+          "Banshees"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. the history ones keep sending me back to the myths."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Mesopotamian Myths",
+        "sujets": [
+          "The Enūma Eliš",
+          "Tiamat",
+          "Marduk",
+          "Inanna's Descent",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana and the Eagle",
+          "Lamassu"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Slavic Folklore",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokosh",
+          "The Firebird",
+          "Koschei the Deathless",
+          "Rusalka",
+          "Domovoi",
+          "Leshy",
+          "Vasilisa the Beautiful",
+          "Kikimora"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Myths From the Americas",
+        "sujets": [
+          "The Popol Vuh",
+          "The Hero Twins",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Coyote the Trickster",
+          "Raven Steals the Light",
+          "Sedna"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth for tonight. find the oldest version u can, not the cartoon one.",
+        "gras": "OR.. keep scrolling past the best stories ever told."
+      }
+    }
+  ]
+}

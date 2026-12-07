@@ -1,0 +1,1097 @@
+{
+ "id": "da-027",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic special interests (music edition)",
+  "es-419": "Iceberg de intereses especiales autistas (edición música)",
+  "tr": "Otistik özel ilgiler buzdağı (müzik özel)",
+  "hu": "Autista különleges érdeklődések jéghegye (zenei kiadás)",
+  "ro": "Icebergul pasiunilor autiste (ediția muzică)",
+  "cs": "Ledovec autistických zálib (hudební edice)",
+  "sr": "Santa leda autističnih interesovanja (muzičko izdanje)",
+  "el": "Το παγόβουνο των αυτιστικών ενδιαφερόντων (μουσική έκδοση)",
+  "it": "Iceberg degli interessi autistici (edizione musica)",
+  "de": "Eisberg der autistischen Spezialinteressen (Musik-Edition)",
+  "lv": "Aisbergs: autistu īpašās intereses (mūzikas izdevums)",
+  "pt-BR": "Iceberg de hiperfocos autistas (edição música)",
+  "sk": "Ľadovec autistických záľub (hudobná edícia)",
+  "hr": "Santa leda autističnih interesa (glazbeno izdanje)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/piano-carre.png": {
+   "musee": "The Met",
+   "id": "501783",
+   "titre": "Square Piano",
+   "artiste": "Anton Vatter",
+   "date": "ca. 1800",
+   "url": "https://www.metmuseum.org/art/collection/search/501783"
+  },
+  "images/objets/violon.png": {
+   "musee": "The Met",
+   "id": "503057",
+   "titre": "Violin",
+   "artiste": "Nicolò Amati (Cremona 1596–1684 Cremona)",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/503057"
+  },
+  "images/objets/tambourin.png": {
+   "musee": "The Met",
+   "id": "501170",
+   "titre": "Tambourine",
+   "artiste": "",
+   "date": "mid 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/501170"
+  },
+  "images/objets/harmonica.png": {
+   "musee": "The Met",
+   "id": "501241",
+   "titre": "Harmonica",
+   "artiste": "Ch. Weiss",
+   "date": "ca. 1895",
+   "url": "https://www.metmuseum.org/art/collection/search/501241"
+  },
+  "images/objets/mandoline.png": {
+   "musee": "The Met",
+   "id": "506858",
+   "titre": "A-4 Mandolin (serial no. 39051)",
+   "artiste": "Gibson Mandolin-Guitar Manufacturing Co., Ltd.",
+   "date": "1917",
+   "url": "https://www.metmuseum.org/art/collection/search/506858"
+  },
+  "images/objets/clarinette.png": {
+   "musee": "The Met",
+   "id": "505208",
+   "titre": "Clarinet",
+   "artiste": "Valentine Metzler",
+   "date": "ca. 1830",
+   "url": "https://www.metmuseum.org/art/collection/search/505208"
+  },
+  "images/objets/cornemuse.png": {
+   "musee": "The Met",
+   "id": "503854",
+   "titre": "Binioù kozh (bagpipe)",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/503854"
+  },
+  "images/objets/metronome.png": {
+   "musee": "The Met",
+   "id": "503169",
+   "titre": "Metronome",
+   "artiste": "Johann Nepomuk Maelzel",
+   "date": "ca. 1821",
+   "url": "https://www.metmuseum.org/art/collection/search/503169"
+  },
+  "images/objets/pipa.png": {
+   "musee": "The Met",
+   "id": "500625",
+   "titre": "Pipa (琵琶 )",
+   "artiste": "Jiu-cheng",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/500625"
+  },
+  "images/objets/cloche.png": {
+   "musee": "The Met",
+   "id": "505062",
+   "titre": "Bell",
+   "artiste": "",
+   "date": "ca. 1875–89",
+   "url": "https://www.metmuseum.org/art/collection/search/505062"
+  },
+  "images/objets/luth.png": {
+   "musee": "The Met",
+   "id": "505741",
+   "titre": "Lute",
+   "artiste": "Pietro Railich",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/505741"
+  }
+ },
+ "notes": "Full test : « Iceberg of Autistic special interests (music edition) », l'angle de la famille gagnante da-009 sur l'autre famille. Artura au 3e étage : « museum facts (artura) », cta C. Sans IA, en 14 langues. NON DÉPOSÉ (6/12) : le guichet refuse le full test (theme_gagnant : « iceberg of adhd hobbies » a gagné). À réutiliser en déclinaison si la boîte le permet.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic special interests",
+    "note": "*music edition"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "intereses autistas",
+    "note": "*edición música"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik özel ilgiler",
+    "note": "*müzik özel"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista különleges érdeklődések",
+    "note": "*zenei kiadás"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "pasiunilor autiste",
+    "note": "*ediția muzică"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických zálib",
+    "note": "*hudební edice"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih interesovanja",
+    "note": "*muzičko izdanje"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά ενδιαφέροντα",
+    "note": "*μουσική έκδοση"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "interessi autistici",
+    "note": "*edizione musica"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Spezialinteressen",
+    "note": "*Musik-Edition"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu īpašās intereses",
+    "note": "*mūzikas izdevums"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hiperfocos autistas",
+    "note": "*edição música"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických záľub",
+    "note": "*hudobná edícia"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih interesa",
+    "note": "*glazbeno izdanje"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violin",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tambourine",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "harmonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolin",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "bagpipes",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "perfect pitch training",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "museum facts (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "bell ringing",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "lute tablature",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violín",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "pandereta",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "armónica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolina",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gaita",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "oído absoluto",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "datos de museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "tocar campanas",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "tablatura de laúd",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "piyano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "keman",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tef",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "mızıka",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolin",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarnet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gayda",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "mutlak kulak",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "müze bilgileri (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "çan çalmak",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "lavta tablatürü",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "zongora",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "hegedű",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "csörgődob",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "fújós harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolin",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinét",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "duda",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "abszolút hallás",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "múzeumi tények (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "harangozás",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "lanttabulatúra",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "pian",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "vioară",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburină",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "muzicuță",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolină",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "cimpoi",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "auz absolut",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "fapte de muzeu (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "trasul clopotelor",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "tabulatură de lăută",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "klavír",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "housle",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "foukací harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolína",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "dudy",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "absolutní sluch",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "muzejní fakta (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pchi-pcha",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "zvonění",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "loutnová tabulatura",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "klavir",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violina",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolina",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gajde",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "apsolutni sluh",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "zvonjenje",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "tablatura za lautu",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "πιάνο",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "βιολί",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "ντέφι",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "φυσαρμόνικα",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "μαντολίνο",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "κλαρίνο",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "γκάιντα",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "απόλυτη ακοή",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "μουσεία (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "πίπα",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "καμπάνες",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "ταμπλατούρα λαούτου",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "pianoforte",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violino",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburello",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "armonica",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolino",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinetto",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "cornamusa",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "orecchio assoluto",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "curiosità di museo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "suonare campane",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "intavolatura per liuto",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Klavier",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "Geige",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "Tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "Harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "Mandoline",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "Klarinette",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "Dudelsack",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "absolutes Gehör",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "Museen (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "Glockenläuten",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "Lauten-Noten",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "klavieres",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "vijole",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburīns",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "mutes harmonikas",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolīna",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarnete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "dūdas",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "absolūtā dzirde",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeju fakti (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "zvanu zvanīšana",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "lautas tabulatūra",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "piano",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violino",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "pandeiro",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "gaita de boca",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "bandolim",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "clarinete",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gaita de foles",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "ouvido absoluto",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "museus (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "tocar sinos",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "tablatura de alaúde",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "klavír",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "husle",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburína",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "ústna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolína",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gajdy",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "absolútny sluch",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "múzejné fakty (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "zvonenie",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "lutnová tabulatúra",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "klavir",
+       "image": "images/objets/piano-carre.png"
+      },
+      {
+       "t": "violina",
+       "image": "images/objets/violon.png"
+      },
+      {
+       "t": "tamburin",
+       "image": "images/objets/tambourin.png"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      }
+     ],
+     [
+      {
+       "t": "mandolina",
+       "image": "images/objets/mandoline.png"
+      },
+      {
+       "t": "klarinet",
+       "image": "images/objets/clarinette.png"
+      },
+      {
+       "t": "gajde",
+       "image": "images/objets/cornemuse.png"
+      },
+      {
+       "t": "apsolutni sluh",
+       "image": "images/objets/metronome.png"
+      }
+     ],
+     [
+      {
+       "t": "muzeji (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "pipa",
+       "image": "images/objets/pipa.png"
+      }
+     ],
+     [
+      {
+       "t": "zvonjenje",
+       "image": "images/objets/cloche.png"
+      }
+     ],
+     [
+      {
+       "t": "tablatura za lutnju",
+       "image": "images/objets/luth.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ]
+}

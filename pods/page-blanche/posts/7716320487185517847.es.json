@@ -1,0 +1,257 @@
+{
+ "post_id": "7716320487185517847",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits that are slowly",
+      "destroying your intelligence"
+     ],
+     "fr": "10/10 habitudes qui te grillent le cerveau à petit feu",
+     "texte": "10/10 hábitos que están destruyendo tu inteligencia poco a poco"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(édition niche)",
+     "texte": "(edición nicho)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0531b483.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "binge-watching video essays"
+     ],
+     "fr": "enchaîner les [[vidéos de vulga]]",
+     "texte": "maratonear [[video ensayos]]"
+    },
+    "T2": {
+     "en": [
+      "a 2 hour video about history or psychology feels",
+      "like learning"
+     ],
+     "fr": "une vidéo de 2h sur l'histoire ou la psycho, t'as [[l'impression d'apprendre]]",
+     "texte": "un video de 2 horas sobre historia o psicología [[se siente como aprender]]"
+    },
+    "T3": {
+     "en": [
+      "but you're just",
+      "watching",
+      "someone else",
+      "think"
+     ],
+     "fr": "mais tu [[regardes quelqu'un d'autre penser]]",
+     "texte": "pero solo [[estás viendo a otro pensar]]"
+    },
+    "T4": {
+     "en": [
+      "you didn't learn anything, you just",
+      "felt smart for 2 hours"
+     ],
+     "fr": "t'as rien appris, t'as juste [[joué au génie pendant 2h]]",
+     "texte": "no aprendiste nada, solo [[te creíste un genio 2 horas]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "reading AI summaries of everything"
+     ],
+     "fr": "lire des [[résumés d'IA]] de tout",
+     "texte": "leer [[resúmenes de IA]] de todo"
+    },
+    "T2": {
+     "en": [
+      "articles, books, youtube",
+      "videos, even your lecture",
+      "notes, all turned into 5",
+      "bullet points"
+     ],
+     "fr": "articles, livres, longues vidéos, même tes notes de cours, tout résumé en [[5 points]]",
+     "texte": "artículos, libros, videos largos, hasta tus apuntes, todo convertido en [[5 puntos clave]]"
+    },
+    "T3": {
+     "en": [
+      "your brain stops",
+      "practicing following an",
+      "idea from start to finish"
+     ],
+     "fr": "ton cerveau arrête de s'entraîner à [[suivre une idée]] du début à la fin",
+     "texte": "tu cerebro deja de practicar [[seguir una idea]] de principio a fin"
+    },
+    "T4": {
+     "en": [
+      "and that's exactly what",
+      "makes you smart"
+     ],
+     "fr": "et c'est justement ça qui [[rend intelligent]]",
+     "texte": "y eso es justo lo que [[te hace inteligente]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "hacer doomscroll [[todos los días]]"
+    },
+    "T2": {
+     "en": [
+      "doomscrolling is rotting your",
+      "brain and frying your attention",
+      "span. books do the opposite"
+     ],
+     "fr": "le doomscroll [[te grille le cerveau]] et ruine ta concentration. apprendre fait l'inverse",
+     "texte": "el doomscroll te [[pudre el cerebro]] y te fríe la atención. aprender hace lo contrario"
+    },
+    "T3": {
+     "en": [
+      "i used to scroll all day until i",
+      "found this thing that blocks",
+      "tiktok until i read a book for",
+      "20 minutes"
+     ],
+     "fr": "avant je scrollais H24, maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]",
+     "texte": "antes hacía doomscroll, ahora si igual estoy con el teléfono hago [[una lección de 5 min en la app Sophia]]"
+    },
+    "T4": {
+     "en": [
+      "don’t become illiterate!!"
+     ],
+     "fr": "[[finis pas inculte !!]]",
+     "texte": "[[¡¡no dejes de aprender!!]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listening to podcasts",
+      "everywhere you go"
+     ],
+     "fr": "écouter des podcasts [[partout où tu vas]]",
+     "texte": "escuchar podcasts [[a donde sea que vayas]]"
+    },
+    "T2": {
+     "en": [
+      "the gym, the commute, cleaning your room, even",
+      "falling asleep"
+     ],
+     "fr": "la salle, les trajets, le ménage, même [[pour t'endormir]]",
+     "texte": "el gym, el trayecto, ordenando tu cuarto, hasta [[para dormirte]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T5": {
+     "en": [
+      "it feels like learning, but",
+      "you barely remember any",
+      "of it"
+     ],
+     "fr": "t'as l'impression d'apprendre, mais t'en [[retiens quasi rien]]",
+     "texte": "sientes que aprendes, pero [[casi no recuerdas nada]]"
+    },
+    "T6": {
+     "en": [
+      "your brain needs quiet to",
+      "form its own thoughts"
+     ],
+     "fr": "ton cerveau a besoin de [[calme]] pour penser par lui-même",
+     "texte": "tu cerebro necesita [[silencio]] para formar sus propias ideas"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling pinterest"
+     ],
+     "fr": "doomscroller sur [[pinterest]]",
+     "texte": "hacer doomscroll en [[pinterest]]"
+    },
+    "T2": {
+     "en": [
+      "saving outfits, recipes and",
+      "room ideas feels so much",
+      "better than tiktok"
+     ],
+     "fr": "enregistrer tenues, recettes et idées déco, ça a l'air [[bien mieux]] que tiktok",
+     "texte": "guardar outfits, recetas e ideas de deco se siente [[mucho mejor]] que tiktok"
+    },
+    "T3": {
+     "en": [
+      "but it's still an algorithm",
+      "built to keep you hooked"
+     ],
+     "fr": "mais ça reste un [[algorithme fait pour te garder accro]]",
+     "texte": "pero sigue siendo un [[algoritmo hecho para engancharte]]"
+    },
+    "T4": {
+     "en": [
+      "and you're only",
+      "consuming other",
+      "people's ideas instead of",
+      "having your own"
+     ],
+     "fr": "et tu consommes seulement [[les idées des autres]] au lieu d'avoir les tiennes",
+     "texte": "y solo consumes [[las ideas de otros]] en vez de tener las tuyas"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

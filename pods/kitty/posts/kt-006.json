@@ -1,0 +1,650 @@
+{
+  "id": "kt-006",
+  "format": "remake",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+    "vues": 16500,
+    "publie_le": "2026-11-21",
+    "accroche": "top 4 embarrassing mistakes making your face look uglier than it should: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "top 4 embarrassing mistakes making your face look uglier than it should",
+    "hu": "4 kínos hiba, amitől az arcod csúnyábbnak látszik, mint amilyen",
+    "sr": "4 sramotne greške zbog kojih ti lice izgleda ružnije nego što treba",
+    "it": "4 errori imbarazzanti che fanno sembrare il tuo viso più brutto del dovuto",
+    "ro": "4 greșeli jenante care îți fac fața să arate mai urât decât ar trebui",
+    "pt-BR": "4 erros vergonhosos que deixam seu rosto mais feio do que deveria",
+    "tr": "yüzünü olduğundan daha çirkin gösteren 4 utanç verici hata"
+  },
+  "legendes": {
+    "en": "4 embarrassing mistakes, and the studies behind them 💧\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 kínos hiba, és a tanulmányok mögöttük 💧\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 sramotne greške i studije iza njih 💧\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 errori imbarazzanti, e gli studi dietro 💧\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 greșeli jenante și studiile din spatele lor 💧\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 erros vergonhosos, e os estudos por trás deles 💧\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "4 utanç verici hata ve arkasındaki çalışmalar 💧\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Solace",
+    "url": "https://www.tiktok.com/music/solace-7629352188019509265"
+  },
+  "notes": "FULL TEST (accroche jamais faite chez nous) fait SANS IA sur SES slides au pixel près : son post à 16,5 k du 21/11, « top 4 embarrassing mistakes making your face look uglier than it should: (backed by actual research & studies) » (images/source/7710749060105358606, provenance de chaque slide dans `images`). Études vérifiées : Axelsson et al., 2010, BMJ (« Beauty sleep » : visages privés de sommeil jugés moins sains et moins attirants) ; Harkin et al., 2016, Psychological Bulletin (138 études ; son « far more likely » → « more likely ») ; Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology (« Dietary water affects human skin hydration and biomechanics » : plus d'eau, meilleure hydratation de la peau, surtout chez les petits buveurs) ; Hughes et al., 2013, Annals of Internal Medicine (essai randomisé, 903 adultes, 4,5 ans : pas de vieillissement cutané détectable avec la crème solaire quotidienne). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil (« you break out every week and still have no idea why », suivre ses progrès) garde son étude ; sa phrase d'appli (« i use the acnera app to track my food, sleep, and habits so i can see what's actually hurting my skin ») devient « so i track what i eat with the Calyra app… », rien sur la peau ; sa carte App Store → la vraie carte calories et macros (libellés traduits) et le logo ; son mème (« Me when pimples ») → une assiette saumon, épinards, pommes de terre. Son gros plan de joue sans yeux (slide 3) reste. Photos remplacées par la banque : couverture (une célébrité) → quelqu'un qui dort, visage dans l'oreiller (étoiles jaunes remises) ; slide 2 (un homme au lit, une poupée) → une fille qui fait la sieste sur un canapé, une fille au lit de dos ; slide 4 (un chat-mème, une fille au Coca) → des verres d'eau citronnée ; slide 5 (un visage brûlé, un chat avec une crème solaire de marque) → deux ciels nuageux. Son ventre et son chaton restent. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7710749060105358606/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 1
+    },
+    "images/source/7710749060105358606/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 2
+    },
+    "images/source/7710749060105358606/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 3
+    },
+    "images/source/7710749060105358606/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 4
+    },
+    "images/source/7710749060105358606/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 5
+    },
+    "images/source/7710749060105358606/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7710749060105358606",
+      "slide": 6
+    },
+    "images/banque/dort-oreiller.jpg": {
+      "source": "banque",
+      "banque": "27077d15-9754-4a1f-9002-2431ea623930"
+    },
+    "images/banque/canape-sieste.jpg": {
+      "source": "banque",
+      "banque": "08340823-3148-4758-8db7-b569aeb0455d"
+    },
+    "images/banque/lit-lecture.jpg": {
+      "source": "banque",
+      "banque": "0c72ac09-298d-450e-b2ae-95749016a363"
+    },
+    "images/banque/saumon-epinards.jpg": {
+      "source": "banque",
+      "banque": "fb4c4c83-55bd-4a36-82ca-02d5ba5f9858"
+    },
+    "images/banque/main-citron.jpg": {
+      "source": "banque",
+      "banque": "08454cbf-d148-4be7-bddf-5362427270a9"
+    },
+    "images/banque/eau-citron.jpg": {
+      "source": "banque",
+      "banque": "10bd6a8c-2df5-4596-a7fe-147d2a4a235e"
+    },
+    "images/banque/ciel-lit.jpg": {
+      "source": "banque",
+      "banque": "3058608e-bd1d-4f10-aeea-c6cf85becfdc"
+    },
+    "images/banque/ciel-cheveux.jpg": {
+      "source": "banque",
+      "banque": "37164921-e2e0-4f10-b15f-003e097f4d2d"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7710749060105358606/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            515,
+            960,
+            300
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            843,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            981,
+            519,
+            421
+          ],
+          "src": "images/banque/dort-oreiller.jpg",
+          "cadre": [
+            0,
+            200,
+            756,
+            613
+          ],
+          "garder": [
+            385,
+            975,
+            140,
+            120
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1417,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "top 4 embarrassing\nmistakes making your face\nlook uglier than it should:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 kínos hiba, amitől\naz arcod csúnyábbnak\nlátszik, mint amilyen:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 sramotne greške\nzbog kojih ti lice izgleda\nružnije nego što treba:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 errori imbarazzanti\nche fanno sembrare il tuo viso\npiù brutto del dovuto:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 greșeli jenante\ncare îți fac fața să arate\nmai urât decât ar trebui:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 erros vergonhosos que\ndeixam seu rosto mais feio\ndo que deveria:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "yüzünü olduğundan daha\nçirkin gösteren\n4 utanç verici hata:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7710749060105358606/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            310
+          ],
+          "taille": 56,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            65,
+            585,
+            486,
+            406
+          ],
+          "src": "images/banque/canape-sieste.jpg",
+          "cadre": [
+            0,
+            500,
+            933,
+            779
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            568,
+            585,
+            345,
+            406
+          ],
+          "src": "images/banque/lit-lecture.jpg",
+          "cadre": [
+            500,
+            150,
+            850,
+            1000
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1032,
+            857,
+            600
+          ]
+        }
+      ],
+      "en": {
+        "t": "you sleep 5 hours and still expect to look good",
+        "c": "you stay up scrolling and then wonder why you look rough. researchers photographed people after a normal night and after being kept awake, and strangers rated the tired faces as **less healthy and less attractive**. people notice, they just don't tell you.\n\nno serum fixes a face **you never let rest**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "hu": {
+        "t": "5 órát alszol, és mégis jól akarsz kinézni",
+        "c": "fent maradsz görgetni, aztán csodálkozol, miért nézel ki nyúzottan. kutatók lefényképezték az embereket egy normális éjszaka után és egy átvirrasztott után, és idegenek a fáradt arcokat **kevésbé egészségesnek és kevésbé vonzónak** ítélték. az emberek észreveszik, csak nem mondják.\n\negyik szérum sem javít meg egy arcot, **amit sosem hagysz pihenni**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "sr": {
+        "t": "spavaš 5 sati i još očekuješ da izgledaš dobro",
+        "c": "ostaješ budna skrolujući, pa se pitaš zašto izgledaš umorno. istraživači su fotografisali ljude posle normalne noći i posle neprospavane, a neznanci su umorna lica ocenili kao **manje zdrava i manje privlačna**. ljudi primete, samo ti ne kažu.\n\nnijedan serum ne popravlja lice **kome nikad ne daš da se odmori**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "it": {
+        "t": "dormi 5 ore e pretendi comunque di stare bene",
+        "c": "resti sveglia a scrollare e poi ti chiedi perché hai una brutta cera. i ricercatori hanno fotografato delle persone dopo una notte normale e dopo una notte in bianco, e degli sconosciuti hanno giudicato i visi stanchi **meno sani e meno attraenti**. la gente se ne accorge, solo che non te lo dice.\n\nnessun siero sistema un viso **che non lasci mai riposare**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "ro": {
+        "t": "dormi 5 ore și tot te aștepți să arăți bine",
+        "c": "stai trează dând scroll și apoi te întrebi de ce arăți obosită. cercetătorii au fotografiat oameni după o noapte normală și după una nedormită, iar niște străini au considerat fețele obosite **mai puțin sănătoase și mai puțin atrăgătoare**. lumea observă, doar că nu-ți spune.\n\nniciun ser nu repară o față **pe care n-o lași niciodată să se odihnească**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "pt-BR": {
+        "t": "dorme 5 horas e ainda espera estar bonita",
+        "c": "você fica acordada rolando a tela e depois se pergunta por que está com cara de cansada. pesquisadores fotografaram pessoas depois de uma noite normal e depois de uma noite sem dormir, e desconhecidos acharam os rostos cansados **menos saudáveis e menos atraentes**. as pessoas percebem, só não te falam.\n\nnenhum sérum conserta um rosto **que você nunca deixa descansar**.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      },
+      "tr": {
+        "t": "5 saat uyuyup yine de iyi görünmeyi bekliyorsun",
+        "c": "gece geç saatlere kadar ekran kaydırıp sonra neden yorgun göründüğünü merak ediyorsun. araştırmacılar insanları normal bir gecenin ve uykusuz bir gecenin ardından fotoğrafladı; yabancılar yorgun yüzleri **daha az sağlıklı ve daha az çekici** buldu. insanlar fark ediyor, sadece sana söylemiyorlar.\n\nhiçbir serum, **hiç dinlenmesine izin vermediğin** bir yüzü düzeltmez.\n\n[[(Axelsson et al., 2010, BMJ)]]"
+      }
+    },
+    {
+      "image": "images/source/7710749060105358606/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            310
+          ],
+          "taille": 56,
+          "pas": 1.23
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            585,
+            486,
+            406
+          ],
+          "src": "images/banque/saumon-epinards.jpg",
+          "cadre": [
+            0,
+            180,
+            756,
+            631
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            1032,
+            860,
+            295
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1330,
+            960,
+            240
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1590,
+            856,
+            80
+          ]
+        }
+      ],
+      "en": {
+        "t": "you break out every week and still have no idea why",
+        "c": "a review of **138 studies** found people who tracked their progress were more likely to reach their goals than people who just guessed.\n\n**so i track what i eat with the Calyra app: one photo of my plate and it estimates the calories and macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "minden héten kipattanásosodsz, és fogalmad sincs, miért",
+        "c": "**138 tanulmány** áttekintése szerint akik követték a fejlődésüket, nagyobb eséllyel érték el a céljaikat, mint akik csak találgattak.\n\n**ezért én a Calyra alkalmazással követem, mit eszem: egy fotó a tányéromról, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "svake nedelje ti izbiju bubuljice i nemaš pojma zašto",
+        "c": "pregled **138 studija** pokazao je da su ljudi koji su pratili svoj napredak češće dostizali ciljeve od onih koji su samo nagađali.\n\n**zato pratim šta jedem u aplikaciji Calyra: jedna fotografija tanjira i ona proceni kalorije i makroe.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "ti spuntano brufoli ogni settimana e non hai idea del perché",
+        "c": "una revisione di **138 studi** ha rilevato che chi monitorava i propri progressi aveva più probabilità di raggiungere i propri obiettivi di chi andava a intuito.\n\n**per questo tengo traccia di quello che mangio con l'app Calyra: una foto del piatto e stima le calorie e i macro.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "îți apar coșuri în fiecare săptămână și habar n-ai de ce",
+        "c": "o analiză a **138 de studii** a arătat că oamenii care își urmăreau progresul aveau mai multe șanse să-și atingă obiectivele decât cei care doar ghiceau.\n\n**de asta îmi urmăresc mesele în aplicația Calyra: o poză cu farfuria și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "tem espinha toda semana e não faz ideia do porquê",
+        "c": "uma revisão de **138 estudos** descobriu que quem acompanhava o próprio progresso tinha mais chance de alcançar seus objetivos do que quem só chutava.\n\n**por isso eu acompanho o que como no app Calyra: uma foto do prato e ele estima as calorias e os macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "her hafta sivilce çıkarıyorsun ve nedenini hiç bilmiyorsun",
+        "c": "**138 çalışmayı** inceleyen bir derleme, ilerlemesini takip edenlerin hedeflerine sadece tahmin yürütenlerden daha sık ulaştığını buldu.\n\n**bu yüzden ne yediğimi Calyra uygulamasıyla takip ediyorum: tabağımın bir fotoğrafı yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7710749060105358606/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            65,
+            524,
+            486,
+            407
+          ],
+          "src": "images/banque/main-citron.jpg",
+          "cadre": [
+            0,
+            250,
+            756,
+            633
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            568,
+            524,
+            345,
+            407
+          ],
+          "src": "images/banque/eau-citron.jpg",
+          "cadre": [
+            0,
+            250,
+            756,
+            891
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you drink soda all day and ignore water",
+        "c": "your whole hydration plan is whatever comes in a can. a trial on water intake found that **drinking more water improved skin hydration**, especially in people who barely drank any to begin with.\n\nbefore you blame your skincare, **look at what you're actually drinking**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "hu": {
+        "t": "egész nap üdítőt iszol, a vizet meg kihagyod",
+        "c": "a teljes hidratálási terved az, ami épp dobozban jön. egy vízfogyasztási vizsgálat szerint **a több víz javította a bőr hidratáltságát**, főleg azoknál, akik előtte alig ittak.\n\nmielőtt a bőrápolásodat hibáztatnád, **nézd meg, mit iszol valójában**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "sr": {
+        "t": "ceo dan piješ gazirano, a vodu ignorišeš",
+        "c": "ceo tvoj plan hidratacije je ono što dođe u limenci. jedno istraživanje o unosu vode pokazalo je da je **više vode poboljšalo hidrataciju kože**, naročito kod onih koji su pre toga jedva pili vodu.\n\npre nego što okriviš negu kože, **pogledaj šta zapravo piješ**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "it": {
+        "t": "bevi bibite gassate tutto il giorno e ignori l'acqua",
+        "c": "il tuo intero piano di idratazione è quello che arriva in lattina. uno studio sull'assunzione di acqua ha rilevato che **bere più acqua migliorava l'idratazione della pelle**, soprattutto in chi prima ne beveva pochissima.\n\nprima di dare la colpa alla skincare, **guarda cosa bevi davvero**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "ro": {
+        "t": "bei suc toată ziua și ignori apa",
+        "c": "tot planul tău de hidratare e ce vine la doză. un studiu despre consumul de apă a arătat că **mai multă apă a îmbunătățit hidratarea pielii**, mai ales la cei care beau foarte puțină înainte.\n\nînainte să dai vina pe skincare, **uită-te la ce bei de fapt**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "bebe refrigerante o dia todo e ignora a água",
+        "c": "todo o seu plano de hidratação é o que vem numa lata. um estudo sobre consumo de água descobriu que **beber mais água melhorou a hidratação da pele**, principalmente em quem quase não bebia antes.\n\nantes de culpar o skincare, **olhe o que você realmente bebe**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      },
+      "tr": {
+        "t": "bütün gün gazlı içecek içip suyu görmezden geliyorsun",
+        "c": "bütün nem planın kutuda ne geliyorsa o. su tüketimi üzerine bir çalışma, **daha fazla su içmenin cilt nemini artırdığını** buldu, özellikle önceden neredeyse hiç su içmeyenlerde.\n\ncilt bakımını suçlamadan önce **gerçekte ne içtiğine bak**.\n\n[[(Palma et al., 2015, Clinical, Cosmetic and Investigational Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7710749060105358606/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            65,
+            524,
+            446,
+            406
+          ],
+          "src": "images/banque/ciel-lit.jpg",
+          "cadre": [
+            0,
+            0,
+            756,
+            688
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            531,
+            524,
+            486,
+            407
+          ],
+          "src": "images/banque/ciel-cheveux.jpg",
+          "cadre": [
+            0,
+            300,
+            600,
+            501
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            640
+          ]
+        }
+      ],
+      "en": {
+        "t": "you skip sunscreen because \"it's cloudy\"",
+        "c": "that's not a reason, that's an excuse. a randomized trial following over 900 adults found daily sunscreen users showed **no detectable increase in skin aging** over 4.5 years, compared to people who used it whenever they felt like it.\n\nthe damage doesn't check the weather. **it just adds up**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "hu": {
+        "t": "kihagyod a fényvédőt, mert \"felhős az idő\"",
+        "c": "ez nem ok, hanem kifogás. egy több mint 900 felnőttet követő randomizált vizsgálatban a naponta fényvédőt használók bőrén **4,5 év alatt nem volt kimutatható öregedés**, szemben azokkal, akik csak akkor kenték, amikor kedvük volt.\n\na károsodás nem nézi az időjárást. **egyszerűen csak összeadódik**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "sr": {
+        "t": "preskačeš kremu za sunčanje jer je \"oblačno\"",
+        "c": "to nije razlog, to je izgovor. randomizovano istraživanje koje je pratilo preko 900 odraslih pokazalo je da kod onih koji su svaki dan koristili kremu za sunčanje **nije bilo merljivog starenja kože** za 4,5 godine, za razliku od onih koji su je stavljali kad im se htelo.\n\nšteta ne gleda vremensku prognozu. **samo se sabira**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "it": {
+        "t": "salti la crema solare perché \"è nuvoloso\"",
+        "c": "non è un motivo, è una scusa. uno studio randomizzato su oltre 900 adulti ha rilevato che chi usava la crema solare ogni giorno **non mostrava un invecchiamento della pelle misurabile** in 4,5 anni, a differenza di chi la usava quando ne aveva voglia.\n\nil danno non guarda il meteo. **si accumula e basta**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "ro": {
+        "t": "sari peste protecția solară pentru că \"e înnorat\"",
+        "c": "nu e un motiv, e o scuză. un studiu randomizat pe peste 900 de adulți a arătat că cei care foloseau zilnic protecție solară **nu aveau o îmbătrânire a pielii măsurabilă** în 4,5 ani, spre deosebire de cei care o foloseau când aveau chef.\n\nrăul nu se uită la vreme. **pur și simplu se adună**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "pt-BR": {
+        "t": "pula o protetor solar porque \"está nublado\"",
+        "c": "isso não é motivo, é desculpa. um estudo randomizado com mais de 900 adultos descobriu que quem usava protetor todo dia **não teve envelhecimento da pele detectável** em 4,5 anos, ao contrário de quem usava quando dava vontade.\n\no dano não olha a previsão do tempo. **ele só vai somando**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      },
+      "tr": {
+        "t": "\"hava bulutlu\" diye güneş kremini atlıyorsun",
+        "c": "bu bir sebep değil, bahane. 900'den fazla yetişkini izleyen randomize bir çalışma, her gün güneş kremi kullananlarda 4,5 yıl boyunca **ölçülebilir bir cilt yaşlanması görülmediğini** buldu; canları istedikçe sürenlerin aksine.\n\nhasar hava durumuna bakmaz. **sadece birikir**.\n\n[[(Hughes et al., 2013, Annals of Internal Medicine)]]"
+      }
+    },
+    {
+      "image": "images/source/7710749060105358606/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

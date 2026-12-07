@@ -85,10 +85,11 @@
  * label 100 % podz en texte + banque (aucune liste de langues) ou dont le podz
  * est en pause n'a pas de place.
  *
- * PALIERS DES LABELS 100 % PODZ (0874, décision d'Adrien du 27/11). Un label
- * au palier n'est plus testé : palier 1 = 7 langues × 1 compte, palier 2 =
- * 14 × 1, palier 3 = 14 × 2 (une semaine à r > 0,9 fait monter, tâche
- * `podz_paliers_maj`, qui ouvre aussi les langues). Ses places (langue
+ * PALIERS DES LABELS 100 % PODZ (0874, décision d'Adrien du 27/11 ; 0980,
+ * go de Max du 6/12). Un label au palier n'est plus testé : palier 1 = 7
+ * langues × 1 compte, palier 2 = 14 × 1, palier 3 = 21 × 1, un seul compte par
+ * langue (2,3 % de posts à 10 k sur 14 jours, sur 30 posts au moins, fait
+ * monter ; tâche `podz_paliers_maj`, qui ouvre aussi les langues). Ses places (langue
  * ouverte, moins de comptes que sa cible) passent avant tout, comme la place
  * libre ; hors de ses places il est écarté (`palierPlein`). Les nouveaux
  * labels 100 % podz y entrent d'office, un ancien par `podz_passer_en_paliers`.
@@ -192,8 +193,8 @@ export interface StatLabelCreation {
   palier_podz?: number | null;
   /**
    * Comptes que le label peut avoir dans la langue du compte (0874) : celle de
-   * son palier (1 ou 2) si un podz actif l'a ouverte, 1 sans palier, 0 pour un
-   * label au palier hors de ses langues. Absent : 1.
+   * son palier (1 depuis 0980) si un podz actif l'a ouverte, 1 sans palier, 0
+   * pour un label au palier hors de ses langues. Absent : 1.
    */
   cible_langue?: number | null;
 }

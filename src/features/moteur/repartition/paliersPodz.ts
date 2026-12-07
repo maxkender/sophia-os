@@ -1,9 +1,11 @@
 /**
  * Les PALIERS des labels 100 % podz (0874, décision d'Adrien du 27/11).
  *
- * Palier 1 = 7 langues × 1 compte, palier 2 = 14 × 1, palier 3 = 14 × 2. Une
- * semaine à r > 0,9 (médiane des r de ses passages mûrs) fait monter, 7 jours
- * au palier au moins ; le palier 3 est le dernier automatique. Les nouveaux
+ * Palier 1 = 7 langues × 1 compte, palier 2 = 14 × 1, palier 3 = 21 × 1 : un
+ * seul compte par langue (0980). Un label monte s'il fait au moins 2,3 % de
+ * posts à 10 k sur 14 jours, sur 30 posts au moins (0980, go de Max du 6/12 ;
+ * avant, une semaine à r > 0,9), 7 jours au palier au moins ; le palier 3 est
+ * le dernier automatique. Les nouveaux
  * labels 100 % podz y entrent d'office (tâche horaire `podz_paliers_maj`), un
  * ancien par `podz_passer_en_paliers`, sans perdre aucun compte. Un label au
  * palier n'est plus en test : ses places passent avant tout au choix de label.
@@ -26,6 +28,10 @@ export interface PalierPodz {
   passages_semaine: number;
   r_semaine: number | null;
   montee_possible_le: string | null;
+  /** Posts des 14 derniers jours (mûrs à 3 jours, ou déjà à 10 k), ceux à 10 k, et leur part : le critère de montée (0980). */
+  posts_14j: number;
+  posts_10k_14j: number;
+  part_10k: number | null;
 }
 
 const nombre = (v: unknown) => (v === null || v === undefined || v === "" ? null : Number(v));
@@ -46,6 +52,9 @@ export async function lirePaliersPodz(): Promise<PalierPodz[]> {
     passages_semaine: nombre(l.passages_semaine) ?? 0,
     r_semaine: nombre(l.r_semaine),
     montee_possible_le: (l.montee_possible_le as string | null) ?? null,
+    posts_14j: nombre(l.posts_14j) ?? 0,
+    posts_10k_14j: nombre(l.posts_10k_14j) ?? 0,
+    part_10k: nombre(l.part_10k),
   }));
 }
 

@@ -1,0 +1,560 @@
+{
+ "id": "bs-008",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+  "vues": 39900,
+  "publie_le": "2025-03-06",
+  "accroche": "things that are about to get a lot more expensive (son fond seulement)"
+ },
+ "titre": {
+  "en": "things to do on sunday so monday doesn’t feel like the end of the world",
+  "hu": "vasárnapi teendők, hogy a hétfő ne tűnjön világvégének",
+  "sr": "šta da radiš nedeljom da ti ponedeljak ne izgleda kao smak sveta",
+  "it": "cose da fare la domenica così il lunedì non sembra la fine del mondo",
+  "pt-BR": "coisas pra fazer no domingo pra segunda não parecer o fim do mundo",
+  "ro": "ce să faci duminica pentru ca lunea să nu pară sfârșitul lumii",
+  "tr": "pazartesi kıyamet gibi gelmesin diye pazar günü yapılacaklar"
+ },
+ "legendes": {
+  "en": "save it for this sunday 🧺\n\n#sundayreset #highschool #studytok #studentlife #niche",
+  "hu": "mentsd el vasárnapra 🧺\n\n#vasárnap #középiskola #tanulás #diákélet #ötletek",
+  "sr": "sačuvaj za ovu nedelju 🧺\n\n#nedelja #srednjaskola #studytok #djackizivot #ideje",
+  "it": "salvalo per domenica 🧺\n\n#domenica #liceo #studytok #vitadastudente #idee",
+  "pt-BR": "salva pro domingo 🧺\n\n#domingo #ensinomedio #studytok #vidadeestudante #ideias",
+  "ro": "salvează pentru duminică 🧺\n\n#duminica #liceu #studytok #viatadeelev #idei",
+  "tr": "bu pazar için kaydet 🧺\n\n#pazar #lise #studytok #öğrencihayatı #fikirler"
+ },
+ "musique": {
+  "titre": "son original (le son de son post)",
+  "url": "https://www.tiktok.com/music/original-sound-7458091895357459242"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4) : une accroche jamais faite chez nous, au format de @bittersheeps (ses listes pour lycéens, son « great for … » en italique sous chaque point). SANS IA : les 5 premières slides de son post sur les droits de douane (7478522686503783723), politique et américain, qui ne se refait pas, tout leur texte et leurs images effacés sur leur fond blanc, son rose (#DD6A9E) gardé. Ses images (un billet Hello Kitty, des photos d'animaux) remplacées par des netsuke du Met : un tigre couché, un escargot, un cheval, un shishi. Le point Sophia est au milieu (4e sur 5, « learn something just for fun ») : la phrase vraie (de courtes leçons écrites par des profs, un quiz après chacune, dix minutes par jour) et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7478522686503783723/1.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post sur les droits de douane, politique, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 1
+  },
+  "images/siennes/7478522686503783723/2.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post sur les droits de douane, politique, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 2
+  },
+  "images/siennes/7478522686503783723/3.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post sur les droits de douane, politique, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 3
+  },
+  "images/siennes/7478522686503783723/4.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post sur les droits de douane, politique, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 4
+  },
+  "images/siennes/7478522686503783723/5.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post sur les droits de douane, politique, ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 5
+  },
+  "images/objets/tigre2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59635,
+   "titre": "Netsuke of Recumbent Tiger, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59635"
+  },
+  "images/objets/escargot-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59753,
+   "titre": "Netsuke of Snail, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59753"
+  },
+  "images/objets/cheval-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 60439,
+   "titre": "Netsuke of Horse, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60439"
+  },
+  "images/objets/shishi-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59656,
+   "titre": "Netsuke of a Seated Shishi, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59656"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7478522686503783723/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      860,
+      360
+     ],
+     "taille": 100,
+     "pas": 1.34,
+     "couleur": "#000000",
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      312,
+      680,
+      456,
+      340
+     ],
+     "src": "images/objets/tigre2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "things to do on sunday so monday doesn’t feel like the *end of the world*"
+   },
+   "hu": {
+    "t": "vasárnapi teendők, hogy a hétfő ne tűnjön *világvégének*"
+   },
+   "sr": {
+    "t": "šta da radiš nedeljom da ti ponedeljak ne izgleda kao *smak sveta*"
+   },
+   "it": {
+    "t": "cose da fare la domenica così il lunedì non sembra la *fine del mondo*"
+   },
+   "pt-BR": {
+    "t": "coisas pra fazer no domingo pra segunda não parecer o *fim do mundo*"
+   },
+   "ro": {
+    "t": "ce să faci duminica pentru ca lunea să nu pară *sfârșitul lumii*"
+   },
+   "tr": {
+    "t": "pazartesi *kıyamet* gibi gelmesin diye pazar günü yapılacaklar"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      260
+     ],
+     "taille": 100,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      420,
+      560,
+      330
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      800,
+      520,
+      120
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      660,
+      700,
+      380,
+      320
+     ],
+     "src": "images/objets/escargot-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "plan your week on paper",
+    "n": "write down the *3 biggest things* you need to do this week, not 20. the list should feel doable, not scary",
+    "p": "great for *overthinkers*"
+   },
+   "hu": {
+    "t": "tervezd meg a heted papíron",
+    "n": "írd le a hét *3 legfontosabb* teendődet, ne húszat. a lista legyen megvalósítható, ne ijesztő",
+    "p": "tökéletes a *túlgondolóknak*"
+   },
+   "sr": {
+    "t": "isplaniraj nedelju na papiru",
+    "n": "zapiši *3 najvažnije stvari* koje treba da uradiš ove nedelje, ne 20. spisak treba da deluje izvodljivo, a ne strašno",
+    "p": "odlično za one koji *previše razmišljaju*"
+   },
+   "it": {
+    "t": "pianifica la settimana su carta",
+    "n": "scrivi le *3 cose più importanti* da fare questa settimana, non 20. la lista deve sembrare fattibile, non spaventosa",
+    "p": "perfetto per chi *pensa troppo*"
+   },
+   "pt-BR": {
+    "t": "planeje a semana no papel",
+    "n": "anota as *3 coisas mais importantes* que você precisa fazer na semana, não 20. a lista tem que parecer possível, não assustadora",
+    "p": "ótimo pra quem *pensa demais*"
+   },
+   "ro": {
+    "t": "planifică-ți săptămâna pe hârtie",
+    "n": "scrie *cele 3 lucruri importante* pe care le ai de făcut săptămâna asta, nu 20. lista trebuie să pară realizabilă, nu înfricoșătoare",
+    "p": "perfect pentru cei care *gândesc prea mult*"
+   },
+   "tr": {
+    "t": "haftanı kâğıt üzerinde planla",
+    "n": "bu hafta yapman gereken *en önemli 3 şeyi* yaz, 20 tanesini değil. liste korkutucu değil, yapılabilir görünmeli",
+    "p": "*fazla düşünenler* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      260
+     ],
+     "taille": 100,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      420,
+      560,
+      330
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      800,
+      520,
+      120
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      580,
+      340,
+      440
+     ],
+     "src": "images/objets/cheval-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "pack your bag tonight",
+    "n": "books, charger, snacks, whatever you need. future you will be so *grateful* at 7am",
+    "p": "great for *slow mornings*"
+   },
+   "hu": {
+    "t": "pakold be a táskád este",
+    "n": "könyvek, töltő, nasi, bármi, ami kell. a reggel 7-kor ébredő éned nagyon *hálás* lesz",
+    "p": "tökéletes a *lassú reggelekhez*"
+   },
+   "sr": {
+    "t": "spakuj torbu večeras",
+    "n": "knjige, punjač, grickalice, šta god ti treba. u 7 ujutru ovo će ti *spasiti jutro*",
+    "p": "odlično za *spora jutra*"
+   },
+   "it": {
+    "t": "prepara lo zaino stasera",
+    "n": "libri, caricabatterie, snack, tutto quello che ti serve. alle 7 di mattina ti *ringrazierai*",
+    "p": "perfetto per le *mattine lente*"
+   },
+   "pt-BR": {
+    "t": "arrume a mochila hoje à noite",
+    "n": "livros, carregador, lanchinho, o que precisar. às 7 da manhã você vai se *agradecer*",
+    "p": "ótimo pras *manhãs lentas*"
+   },
+   "ro": {
+    "t": "fă-ți ghiozdanul de seara",
+    "n": "cărți, încărcător, gustări, tot ce-ți trebuie. la 7 dimineața o să-ți *mulțumești*",
+    "p": "perfect pentru *diminețile lente*"
+   },
+   "tr": {
+    "t": "çantanı bu akşam hazırla",
+    "n": "kitaplar, şarj aleti, atıştırmalık, neye ihtiyacın varsa. sabah 7’de kendine *teşekkür edeceksin*",
+    "p": "*yavaş sabahlar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      260
+     ],
+     "taille": 100,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      420,
+      520,
+      440
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      900,
+      520,
+      100
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn something just for fun",
+    "n": "no grades, no pressure: i do one short lesson in the *Sophia* app: history, philosophy, science… written by teachers, with a quiz after each one. ten minutes a day!",
+    "p": "great for a *lazy* sunday"
+   },
+   "hu": {
+    "t": "tanulj valamit csak úgy, kedvtelésből",
+    "n": "jegyek és stressz nélkül: veszek egy rövid leckét a *Sophia* appban: történelem, filozófia, tudomány… tanárok írják, és minden lecke után van egy kvíz. napi tíz perc!",
+    "p": "tökéletes egy *lusta* vasárnapra"
+   },
+   "sr": {
+    "t": "nauči nešto samo iz zabave",
+    "n": "bez ocena, bez pritiska: uradim jednu kratku lekciju u aplikaciji *Sophia*: istorija, filozofija, nauka… pišu ih profesori, a posle svake ide kviz. deset minuta dnevno!",
+    "p": "odlično za *lenju* nedelju"
+   },
+   "it": {
+    "t": "impara qualcosa solo per piacere",
+    "n": "niente voti, niente pressione: faccio una breve lezione nell’app *Sophia*: storia, filosofia, scienze… scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno!",
+    "p": "perfetto per una domenica *pigra*"
+   },
+   "pt-BR": {
+    "t": "aprenda algo só por diversão",
+    "n": "sem nota, sem pressão: faço uma lição curta no app *Sophia*: história, filosofia, ciência… escritas por professores, com um quiz depois de cada uma. dez minutos por dia!",
+    "p": "ótimo pra um domingo *preguiçoso*"
+   },
+   "ro": {
+    "t": "învață ceva doar de plăcere",
+    "n": "fără note, fără presiune: fac o lecție scurtă în aplicația *Sophia*: istorie, filozofie, științe… scrise de profesori, cu un quiz după fiecare. zece minute pe zi!",
+    "p": "perfect pentru o duminică *leneșă*"
+   },
+   "tr": {
+    "t": "sadece eğlencesine bir şey öğren",
+    "n": "not yok, baskı yok: *Sophia* uygulamasında kısa bir ders yapıyorum: tarih, felsefe, bilim… öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika!",
+    "p": "*tembel* bir pazar için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      260
+     ],
+     "taille": 100,
+     "pas": 1.3,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      420,
+      560,
+      330
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      800,
+      520,
+      120
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      640,
+      620,
+      400,
+      400
+     ],
+     "src": "images/objets/shishi-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "go outside before dark",
+    "n": "a walk, a bike ride, anything. *fresh air* resets your brain way more than another hour of scrolling",
+    "p": "great for *sunday scaries*"
+   },
+   "hu": {
+    "t": "menj ki, mielőtt besötétedik",
+    "n": "egy séta, egy biciklitúra, bármi. a *friss levegő* sokkal jobban felfrissíti az agyad, mint még egy óra görgetés",
+    "p": "tökéletes a *vasárnapi szorongás* ellen"
+   },
+   "sr": {
+    "t": "izađi napolje pre mraka",
+    "n": "šetnja, vožnja bicikla, bilo šta. *svež vazduh* resetuje mozak mnogo bolje nego još sat vremena skrolovanja",
+    "p": "odlično protiv *nedeljne nervoze*"
+   },
+   "it": {
+    "t": "esci prima che faccia buio",
+    "n": "una passeggiata, un giro in bici, qualsiasi cosa. l’*aria fresca* ti resetta il cervello molto più di un’altra ora di scroll",
+    "p": "perfetto contro l’*ansia della domenica*"
+   },
+   "pt-BR": {
+    "t": "saia antes de escurecer",
+    "n": "uma caminhada, um passeio de bike, qualquer coisa. *ar fresco* reinicia seu cérebro muito mais do que mais uma hora rolando o feed",
+    "p": "ótimo pra *ansiedade de domingo*"
+   },
+   "ro": {
+    "t": "ieși afară înainte să se întunece",
+    "n": "o plimbare, o tură cu bicicleta, orice. *aerul curat* îți resetează creierul mult mai bine decât încă o oră de scrollat",
+    "p": "perfect contra *anxietății de duminică*"
+   },
+   "tr": {
+    "t": "hava kararmadan dışarı çık",
+    "n": "bir yürüyüş, bir bisiklet turu, ne olursa. *temiz hava* beynini bir saat daha ekranda kaydırmaktan çok daha iyi sıfırlar",
+    "p": "*pazar akşamı kaygısı* için harika"
+   }
+  }
+ ]
+}

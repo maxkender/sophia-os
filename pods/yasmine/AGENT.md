@@ -17,7 +17,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `that_girl_study`, qui sert **micabo seul**. Aucun compte n'y est rattaché pour l'instant : Adrien et Max choisissent les comptes.
 - **Langues (5/11, 0654)** : chaque post part en français (langue source, toujours) et dans les langues où that_girl_study a un compte actif ; `npm run livrer` les demande à l'OS (aujourd'hui es et tr) et laisse les autres de côté. Tes langues sont fr, en, es, de, it, pt-BR, tr (`LANGUES`, un compte micabo par langue depuis le 15/11, décision d'Adrien) ; **pt-BR, jamais « pt »** : `npm run boite` déclare `LANGUES` à l'OS et écrase `pods.langues`, une langue qui n'y est pas ne reçoit plus rien. Les anciens posts écrits avec la clé « pt » (portugais brésilien) sont lus aussi sous « pt-BR » (`lirePost`) ; un post neuf s'écrit directement en « pt-BR ». Chaque nouveau remake se livre dans les 7 langues : c'est ta déclaration, lue par l'attribution des comptes ; un compte qui s'ouvre dans l'une d'elles reçoit les posts gagnants en rattrapage (`npm run boite`, `pods/ROUTINE.md` §5.5 : `npm run livrer -- <id> --langues <langues> --complement`). Une slide avec une capture de micabo prend la version traduite de la mise en scène (`photo` dans la langue) ; tant qu'elle n'est pas servie et juste à l'écran, la langue attend. Dépose par lots de 2 ou 3 langues (`--langues es,de`) : au-delà, la fonction tombe en WORKER_LIMIT (HTTP 546).
 	- La police d'écriture fine (Nothing You Could Do) n'a pas ğ, ı, ş, İ : en turc, choisis un mot sans ces lettres pour elle.
-- **Parfait ou rien** (décision du 23/10). Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien** (décision du 23/10). Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un remake
 
@@ -107,10 +107,10 @@ Le pilote `posts/yp-001.json` est l'exemple complet. Les ids : `yp-001`, `yp-002
 
 ## L'ordre de travail
 
-1. **Les posts du manifeste au statut `a_faire`**, dans l'ordre de leur `motif` : « organise my phone », puis « after school routine », « school tips », « digital declutter », « sunday reset ».
+1. **Les posts prouvés à refaire** (`npm run boite`, les récents qui ont marché d'abord ; règle du 6/12), dont **les posts du manifeste au statut `a_faire`**, dans l'ordre de leur `motif` : « organise my phone », puis « after school routine », « school tips », « digital declutter », « sunday reset ».
 	- « organise my phone » attend l'icône de micabo en fichier (`assets/micabo/icone.png`). Si elle manque, passe au suivant et dis-le dans ton compte rendu.
 	- Un post livré passe à `fait`, avec l'id et la livraison dans `motif`.
-2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : même structure, autre contenu ; une G2 reformule l'accroche (« comment je révise chaque matière », « comment je fais mes fiches »). Les full tests de la jauge passent avant (`pods/ROUTINE.md` §5.2).
+2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : même structure, autre contenu ; une G2 reformule l'accroche (« comment je révise chaque matière », « comment je fais mes fiches »). Les full tests viennent en dernier, seulement quand il ne reste plus de post prouvé à refaire (`pods/ROUTINE.md`, la règle du 6/12).
 3. **Jamais** un post exclu (`exclu` : sans angle études, ou une autre appli au cœur du post).
 
 ## Règles

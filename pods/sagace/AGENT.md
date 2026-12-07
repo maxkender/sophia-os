@@ -134,7 +134,7 @@ Lance `npm install` une fois par session. `livrer`, `etat` et `boite` demandent 
 | `npm run boite` | La journée BLEO (`pods/ROUTINE.md` §5) : le rythme, les full tests du jour, puis les familles gagnantes à décliner, dans l'ordre, avec le parent (`sg-001`) et son `parent_contenu_id`. |
 
 **Un post neuf en 21 langues pèse plus de 40 Mo** : la fonction `pods` répond HTTP 546. Livre-le en deux temps, dans la même livraison :
-`npm run livrer -- <id> --langues fr,en,de,it,pt-BR,tr,ro,cs,hu,el,sr`, puis `npm run livrer -- <id> --langues es,es-419,pl,sk,hr,sv,lv,bg,fi,lt --complement` (l'OS ajoute ces decks à la livraison du jour). Un 546 ou un 520 isolé : relance après une minute. Si le 546 revient à chaque essai (images lourdes), coupe en trois : `--langues fr,en,de,it,pt-BR,tr`, puis deux `--complement` de 7 langues (ro,cs,hu,el,sr,es,es-419) et de 11 langues (pl,sk,hr,sv,lv,bg,fi,lt,da,et,nl).
+`npm run livrer -- <id> --langues fr,en,de,it,pt-BR,tr,ro,cs,hu,el,sr`, puis `npm run livrer -- <id> --langues es,es-419,pl,sk,hr,sv,lv,bg,fi,lt --complement` (l'OS ajoute ces decks à la livraison du jour). Un 546 ou un 520 isolé : relance après une minute. Si le 546 revient à chaque essai (images lourdes), coupe en trois : `--langues fr,en,de,it,pt-BR,tr`, puis trois `--complement` : ro,cs,hu,el,sr,es,es-419 ; pl,sk,hr,sv,lv,bg ; fi,lt,da,et,nl (24 langues depuis le 07/12).
 
 **L'ordre de dépôt du jour** : les déclinaisons d'abord, puis les full tests et les rattrapages. Le guichet refuse une déclinaison dont l'accroche ressemble à une livraison déjà déposée ce jour-là (`accroche_voisine`, par exemple « … pour avoir réponse à tout » après « … pour avoir la main verte ») : reformule alors l'accroche fr (titre, légende, couverture) et relivre.
 

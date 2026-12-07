@@ -1,0 +1,1532 @@
+{
+ "id": "mx-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+  "vues": 50100,
+  "publie_le": "2026-10-30",
+  "accroche": "HOW VAPING CHANGES YOUR FACE (Even if you only do it casually)"
+ },
+ "papier": "images/source/7702550515699305750/papier.jpg",
+ "titre": {
+  "en": "How vaping changes your face",
+  "hu": "Így változtatja meg a vapolás az arcodat",
+  "sr": "Kako vejpovanje menja tvoje lice",
+  "it": "Come lo svapo cambia il tuo viso",
+  "pt-BR": "Como o vape muda seu rosto",
+  "tr": "Vape yüzünü nasıl değiştirir",
+  "de": "Wie Vapen dein Gesicht verändert"
+ },
+ "legendes": {
+  "en": "Even if you only do it casually 💨 #vaping #skincare #glowup #menshealth #selfimprovement",
+  "hu": "Akkor is, ha csak alkalmanként 💨 #vapolas #borapolas #glowup #ferfiegeszseg #onfejlesztes",
+  "sr": "Čak i ako to radiš samo povremeno 💨 #vejp #negakoze #glowup #muskozdravlje #samorazvoj",
+  "it": "Anche se lo fai solo ogni tanto 💨 #svapo #skincare #glowup #saluteuomo #crescitapersonale",
+  "pt-BR": "Mesmo que você use só às vezes 💨 #vape #skincare #glowup #saudemasculina #autocuidado",
+  "tr": "Arada bir içsen bile 💨 #vape #ciltbakımı #glowup #erkeksağlığı #kişiselgelişim",
+  "de": "Auch wenn du nur ab und zu dampfst 💨 #vapen #hautpflege #glowup #maennergesundheit #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7669889130565798670"
+ },
+ "notes": "Son post du 30/10 (50,1 k vues), 5 slides : couverture, BEFORE | AFTER, THE HIDDEN SIGNAL, HOW TO FIX IT, fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« FEED YOUR SKIN », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli, son bouton repris de sa slide 4). Ses paragraphes fins en Lato Regular (OFL). Ses textes effacés au papier ; « THEMODERNMAN » et ses @ effacés. Aucune marque lisible (la vapoteuse n'en porte pas). Conseils gardés prudents : « vise l'arrêt complet » sans promesse de résultat ; « 3 times a week » de cardio gardé.",
+ "images": {
+  "images/source/7702550515699305750/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slide": 1
+  },
+  "images/source/7702550515699305750/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slide": 2
+  },
+  "images/source/7702550515699305750/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slide": 3
+  },
+  "images/source/7702550515699305750/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slide": 4
+  },
+  "images/source/7702550515699305750/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slide": 5
+  },
+  "images/source/7702550515699305750/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7702550515699305750",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702550515699305750/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      120,
+      270,
+      840,
+      515
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      86,
+      803,
+      878,
+      62
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      74,
+      1458,
+      322,
+      40
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      272,
+      940,
+      520
+     ],
+     "taille": 156,
+     "espace": 0.066,
+     "pas": 1.24,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      808,
+      960,
+      60
+     ],
+     "taille": 44,
+     "espace": 0.105,
+     "pas": 1.27,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW *VAPING*\nCHANGES YOUR\nFACE",
+    "s": "(Even if you only do it casually)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY VÁLTOZTATJA\nMEG A *VAPOLÁS*\nAZ ARCODAT",
+    "s": "(Akkor is, ha csak alkalmanként)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO *VEJPOVANJE*\nMENJA TVOJE\nLICE",
+    "s": "(Čak i ako to radiš samo povremeno)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME LO *SVAPO*\nCAMBIA IL TUO\nVISO",
+    "s": "(Anche se lo fai solo ogni tanto)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO O *VAPE*\nMUDA SEU\nROSTO",
+    "s": "(Mesmo que você use só às vezes)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*VAPE*\nYÜZÜNÜ NASIL\nDEĞİŞTİRİR",
+    "s": "(Arada bir içsen bile)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WIE *VAPEN*\nDEIN GESICHT\nVERÄNDERT",
+    "s": "(Auch wenn du nur selten dampfst)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702550515699305750/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      36,
+      388,
+      470,
+      145
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      572,
+      388,
+      395,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      282,
+      1532,
+      380,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702550515699305750/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      260,
+      274,
+      555,
+      270
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      78,
+      1028,
+      930,
+      565
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      140,
+      1628,
+      655,
+      62
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      280,
+      900,
+      290
+     ],
+     "taille": 141,
+     "espace": 0.03,
+     "pas": 1.13,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      80,
+      1036,
+      920,
+      560
+     ],
+     "taille": 47,
+     "espace": 0.13,
+     "pas": 1.31,
+     "lignes": 9,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      40,
+      1632,
+      780,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "THE HIDDEN\nSIGNAL",
+    "p": "Nicotine triggers *vasoconstriction*, tightening the vessels under your skin. Less blood means less *oxygen* and fewer nutrients for collagen repair. Vapour dries your lips, and nicotine delays ~deep sleep~, when skin repairs. Result: *tired, dull skin*.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A REJTETT\nJEL",
+    "p": "A nikotin *érszűkületet* okoz: összehúzza a bőröd alatti ereket. Kevesebb vér kevesebb *oxigént* és kevesebb tápanyagot jelent a kollagén javításához. A gőz kiszárítja az ajkad, a nikotin pedig késlelteti a ~mély alvást~, amikor a bőr regenerálódik. Az eredmény: *fáradt, fakó bőr*.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "SKRIVENI\nSIGNAL",
+    "p": "Nikotin izaziva *suženje krvnih sudova* ispod kože. Manje krvi znači manje *kiseonika* i manje hranljivih materija za obnovu kolagena. Para isušuje usne, a nikotin odlaže ~dubok san~, kada se koža obnavlja. Rezultat: *umorna, bleda koža*.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL SEGNALE\nNASCOSTO",
+    "p": "La nicotina provoca *vasocostrizione*: stringe i vasi sotto la pelle. Meno sangue, meno *ossigeno* e meno nutrienti per il collagene. Il vapore secca le labbra e la nicotina ritarda il ~sonno profondo~, quando la pelle si ripara. Risultato: *pelle spenta*.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O SINAL\nESCONDIDO",
+    "p": "A nicotina provoca *vasoconstrição*: aperta os vasos sob a pele. Menos sangue, menos *oxigênio* e menos nutrientes para o colágeno. O vapor resseca os lábios, e a nicotina atrasa o ~sono profundo~, quando a pele se recupera. Resultado: *pele opaca*.",
+    "f": "ARRASTE PARA VER A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "GİZLİ\nSİNYAL",
+    "p": "Nikotin *damar daralmasına* yol açar: cildinin altındaki damarları sıkar. Daha az kan, daha az *oksijen* ve kolajen onarımı için daha az besin demektir. Buhar dudaklarını kurutur, nikotin de cildin onarıldığı ~derin uykuyu~ geciktirir. Sonuç: *yorgun, mat bir cilt*.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DAS VERSTECKTE\nSIGNAL",
+    "p": "Nikotin verengt die *Gefäße* unter deiner Haut. Weniger Blut heißt weniger *Sauerstoff* und weniger Nährstoffe für Kollagen. Der Dampf trocknet die Lippen aus, und Nikotin verzögert den ~Tiefschlaf~, in dem sich die Haut erholt. Ergebnis: *fahle Haut*.",
+    "f": "WISCH WEITER ZUR LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7702550515699305750/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      208,
+      270,
+      664,
+      115
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      26,
+      503,
+      600,
+      72
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      40,
+      593,
+      585,
+      245
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      26,
+      903,
+      530,
+      72
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      40,
+      993,
+      595,
+      180
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      26,
+      1260,
+      465,
+      145
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      40,
+      1418,
+      605,
+      168
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      280,
+      840,
+      110
+     ],
+     "taille": 141,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      34,
+      512,
+      610,
+      66
+     ],
+     "taille": 49,
+     "espace": 0.065,
+     "pas": 1.25,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      48,
+      598,
+      590,
+      250
+     ],
+     "taille": 48,
+     "pas": 1.29,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      34,
+      912,
+      620,
+      66
+     ],
+     "taille": 49,
+     "espace": 0.065,
+     "pas": 1.25,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      48,
+      996,
+      600,
+      190
+     ],
+     "taille": 48,
+     "pas": 1.29,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      34,
+      1268,
+      600,
+      140
+     ],
+     "taille": 49,
+     "espace": 0.065,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      48,
+      1424,
+      580,
+      130
+     ],
+     "taille": 48,
+     "pas": 1.29,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Cut the nicotine*",
+    "b1": "Taper down. Last puff 4+ hours before bed to protect deep sleep. Aim to stop completely",
+    "h2": "02 / *Zone 2 cardio*",
+    "b2": "Pushes blood through your skin. 20 minutes, 3 times a week",
+    "h3": "03 / *Vitamin C +\nprotein*",
+    "b3": "No collagen without them. Citrus, eggs or fish daily",
+    "btn": "SLIDE TO FEED YOUR SKIN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Hagyd el a nikotint*",
+    "b1": "Csökkentsd fokozatosan. Az utolsó slukk legalább 4 órával lefekvés előtt, a mély alvásért. A cél a teljes leállás",
+    "h2": "02 / *Zóna 2 kardió*",
+    "b2": "Vért pumpál a bőrödbe. 20 perc, hetente 3-szor",
+    "h3": "03 / *C-vitamin +\nfehérje*",
+    "b3": "Nélkülük nincs kollagén. Citrus, tojás vagy hal naponta",
+    "btn": "LAPOZZ: ETESD A BŐRÖD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA *POPRAVIŠ*",
+    "h1": "01 / *Izbaci nikotin*",
+    "b1": "Smanjuj postepeno. Poslednji dim bar 4 sata pre spavanja, zbog dubokog sna. Cilj je da potpuno prestaneš",
+    "h2": "02 / *Kardio zona 2*",
+    "b2": "Tera krv kroz kožu. 20 minuta, 3 puta nedeljno",
+    "h3": "03 / *Vitamin C +\nproteini*",
+    "b3": "Bez njih nema kolagena. Citrusi, jaja ili riba svaki dan",
+    "btn": "PREVUCI: NAHRANI KOŽU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Taglia la nicotina*",
+    "b1": "Riduci a poco a poco. Ultimo tiro almeno 4 ore prima di dormire, per il sonno profondo. L'obiettivo è smettere del tutto",
+    "h2": "02 / *Cardio zona 2*",
+    "b2": "Porta sangue alla pelle. 20 minuti, 3 volte a settimana",
+    "h3": "03 / *Vitamina C +\nproteine*",
+    "b3": "Niente collagene senza. Agrumi, uova o pesce",
+    "btn": "SCORRI: NUTRI LA PELLE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *CORRIGIR*",
+    "h1": "01 / *Corte a nicotina*",
+    "b1": "Diminua aos poucos. Última tragada 4 horas ou mais antes de dormir, pelo sono profundo. A meta é parar de vez",
+    "h2": "02 / *Cardio zona 2*",
+    "b2": "Leva sangue até a pele. 20 minutos, 3 vezes por semana",
+    "h3": "03 / *Vitamina C +\nproteína*",
+    "b3": "Sem elas, sem colágeno. Cítricos, ovos ou peixe",
+    "btn": "ARRASTE: NUTRA A PELE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Nikotini bırak*",
+    "b1": "Yavaş yavaş azalt. Derin uyku için son nefes yatmadan en az 4 saat önce. Hedef tamamen bırakmak",
+    "h2": "02 / *Zon 2 kardiyo*",
+    "b2": "Cildine kan pompalar. Haftada 3 kez, 20 dakika",
+    "h3": "03 / *C vitamini +\nprotein*",
+    "b3": "Onlarsız kolajen olmaz. Narenciye, yumurta, balık",
+    "btn": "KAYDIR: CİLDİNİ BESLE",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "h1": "01 / *Weg vom Nikotin*",
+    "b1": "Schrittweise reduzieren. Letzter Zug 4+ Stunden vor dem Schlafen. Ziel: ganz aufhören",
+    "h2": "02 / *Zone-2-Cardio*",
+    "b2": "Bringt Blut in die Haut. 20 Minuten, 3-mal pro Woche",
+    "h3": "03 / *Vitamin C +\nProtein*",
+    "b3": "Ohne sie kein Kollagen. Zitrus, Eier oder Fisch",
+    "btn": "WISCH WEITER: NÄHR DEINE HAUT",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7702550515699305750/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      280,
+      840,
+      110
+     ],
+     "taille": 141,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      34,
+      500,
+      590,
+      140
+     ],
+     "taille": 49,
+     "espace": 0.065,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      48,
+      650,
+      570,
+      260
+     ],
+     "taille": 48,
+     "pas": 1.29,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      34,
+      940,
+      590,
+      140
+     ],
+     "taille": 49,
+     "espace": 0.065,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      48,
+      1090,
+      570,
+      470
+     ],
+     "taille": 48,
+     "pas": 1.29,
+     "lignes": 7,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      640,
+      480,
+      420,
+      1060
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7702550515699305750/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "FEED YOUR *SKIN*",
+    "h1": "01 / *Protein at\nevery meal*",
+    "b1": "Your skin rebuilds collagen from the protein you eat",
+    "h2": "02 / *Know your\nplate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "ETESD A *BŐRÖD*",
+    "h1": "01 / *Fehérje minden\nétkezésnél*",
+    "b1": "A bőröd az elfogyasztott fehérjéből építi újra a kollagént",
+    "h2": "02 / *Tudd, mit\neszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "NAHRANI *KOŽU*",
+    "h1": "01 / *Proteini u svakom\nobroku*",
+    "b1": "Koža obnavlja kolagen od proteina koje jedeš",
+    "h2": "02 / *Znaj šta\njedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "NUTRI LA *PELLE*",
+    "h1": "01 / *Proteine a ogni\npasto*",
+    "b1": "La pelle ricostruisce il collagene con le proteine che mangi",
+    "h2": "02 / *Sappi cosa\nmangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "NUTRA SUA *PELE*",
+    "h1": "01 / *Proteína em toda\nrefeição*",
+    "b1": "A pele refaz o colágeno com a proteína que você come",
+    "h2": "02 / *Saiba o que\ncome*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "CİLDİNİ *BESLE*",
+    "h1": "01 / *Her öğünde\nprotein*",
+    "b1": "Cildin kolajeni yediğin proteinle yeniden yapar",
+    "h2": "02 / *Tabağını\nbil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "NÄHR DEINE *HAUT*",
+    "h1": "01 / *Protein zu jeder\nMahlzeit*",
+    "b1": "Deine Haut baut Kollagen aus dem Protein auf, das du isst",
+    "h2": "02 / *Kenne deinen\nTeller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7702550515699305750/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      122,
+      492,
+      836,
+      596
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      156,
+      1203,
+      750,
+      124
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      132,
+      1418,
+      815,
+      265
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      498,
+      880,
+      620
+     ],
+     "taille": 141,
+     "espace": 0.0025,
+     "pas": 1.13,
+     "lignes": 4,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      140,
+      1210,
+      800,
+      120
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1424,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR FACE IS A\nBLOOD SUPPLY\nPROBLEM, NOT A\nGENETICS PROBLEM",
+    "r": "(SAVE THIS FOR BEFORE YOUR NEXT PUFF)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ARCOD\nVÉRELLÁTÁSI\nKÉRDÉS, NEM\nGENETIKAI",
+    "r": "(MENTSD EL A KÖVETKEZŐ SLUKK ELŐTTRE)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJE LICE JE\nPITANJE\nCIRKULACIJE,\nNE GENETIKE",
+    "r": "(SAČUVAJ OVO PRE SLEDEĆEG DIMA)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL TUO VISO\nÈ UNA QUESTIONE\nDI CIRCOLAZIONE,\nNON DI GENETICA",
+    "r": "(SALVALO PER IL PROSSIMO TIRO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU ROSTO É\nUMA QUESTÃO DE\nCIRCULAÇÃO,\nNÃO DE GENÉTICA",
+    "r": "(SALVE PARA ANTES DA PRÓXIMA TRAGADA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜN\nBİR KAN DOLAŞIMI\nMESELESİ,\nGENETİK DEĞİL",
+    "r": "(BİR SONRAKİ NEFESTEN ÖNCE KAYDET)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN GESICHT\nIST EINE FRAGE\nDER DURCHBLUTUNG,\nNICHT DER GENE",
+    "r": "(SPEICHER DAS FÜR VOR DEM NÄCHSTEN ZUG)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

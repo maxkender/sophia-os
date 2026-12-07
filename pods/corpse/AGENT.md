@@ -23,7 +23,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 - **Le label** : `corpse_sophia_art` (migration 0914), qui sert **Sophia et Artura**, 100 % podz, genre femme, **au palier 1** depuis le lancement (02/12) : 7 langues ouvertes, 1 compte par langue ; il monte au palier 2 (14 langues) après une semaine à r > 0,9 (`pods/LANCEMENT.md`). Chaque compte du label reçoit la variante de l'appli qu'il promeut. `npm run etat` te dit où il en est. BLEO : même famille pas avant **6 jours**.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **Les 7 langues** (`LANGUES` dans `atelier/api.ts`) : en (sa langue), hu, sr (latin), it, pt-BR, ro, tr. **Chaque remake part dans les sept, avec ses deux variantes.** Au **palier 2**, l'OS ouvre 7 langues de plus : `npm run boite` les montre « à PRÉPARER » ; tu les prépares et les livres le jour même (`pods/ROUTINE.md` §5.6), en les ajoutant à `LANGUES`.
-- **Parfait ou rien**. Un remake part seulement quand chaque slide, dans chaque langue et chaque variante, est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un remake part seulement quand chaque slide, dans chaque langue et chaque variante, est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Faire un remake (`posts/cp-NNN.json`)
 

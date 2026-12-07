@@ -1,0 +1,540 @@
+{
+ "id": "nh-008",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+  "vues": 4374,
+  "publie_le": "2026-11-25",
+  "accroche": "6 boring habits that will drastically change your life (save this)"
+ },
+ "titre": {
+  "en": "6 boring habits that will drastically change your life (save this)",
+  "hu": "6 unalmas szokás, ami gyökeresen megváltoztatja az életed (mentsd el)",
+  "sr": "6 dosadnih navika koje će ti drastično promeniti život (sačuvaj ovo)",
+  "it": "6 abitudini noiose che ti cambieranno drasticamente la vita (salvalo)",
+  "ro": "6 obiceiuri plictisitoare care îți vor schimba radical viața (salvează asta)",
+  "pt-BR": "6 hábitos chatos que vão mudar sua vida drasticamente (salva isso)",
+  "tr": "Hayatını kökten değiştirecek 6 sıkıcı alışkanlık (bunu kaydet)"
+ },
+ "legendes": {
+  "en": "boring, but they work. save it for later.\n\n#selfimprovement #discipline #clarity #habits #mindset",
+  "hu": "unalmas, de működik. mentsd el későbbre.\n\n#önfejlesztés #fegyelem #szokások #mindset #fejlődés",
+  "sr": "dosadno, ali radi. sačuvaj za kasnije.\n\n#samorazvoj #disciplina #navike #mindset #napredak",
+  "it": "noiose, ma funzionano. salvalo per dopo.\n\n#crescitapersonale #disciplina #abitudini #mindset #miglioramento",
+  "ro": "plictisitoare, dar funcționează. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #disciplina #obiceiuri #mindset #progres",
+  "pt-BR": "chatos, mas funcionam. salva pra depois.\n\n#autodesenvolvimento #disciplina #habitos #mindset #foco",
+  "tr": "sıkıcı ama işe yarıyor. sonra bakmak için kaydet.\n\n#kişiselgelişim #disiplin #alışkanlıklar #mindset #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7259376611647064858"
+ },
+ "images": {
+  "images/source/7712233625516887317/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 1
+  },
+  "images/source/7712233625516887317/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 2
+  },
+  "images/source/7712233625516887317/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 3
+  },
+  "images/source/7712233625516887317/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 4
+  },
+  "images/source/7712233625516887317/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 5
+  },
+  "images/source/7712233625516887317/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 6
+  },
+  "images/source/7712233625516887317/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712233625516887317",
+   "slide": 7
+  }
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : une accroche du compte modèle jamais faite chez nous, « 6 boring habits that will drastically change your life (save this) » (4,4 k vues chez lui, 25/11). SANS IA : ses 7 slides au pixel près (images/source/7712233625516887317), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Ses images (méditant de dos, dormeur, chambre, marcheur de dos, agenda, tableur et calculatrice) restent : ni célébrité ni marque. Slide 7 (sa slide Wondering, la dernière) : sa capture et son « Comment BORING and I'll send it to you » effacés, le logo de Sophia à la place ; sa phrase sur Wondering (et Duolingo) devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7712233625516887317/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 69,
+     "box": [
+      40,
+      380,
+      1000,
+      185
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      565,
+      680,
+      55
+     ]
+    }
+   ],
+   "en": {
+    "t": "6 boring habits that will\ndrastically change your life",
+    "p": "(save this)"
+   },
+   "hu": {
+    "t": "6 unalmas szokás, ami gyökeresen megváltoztatja az életed",
+    "p": "(mentsd el)"
+   },
+   "sr": {
+    "t": "6 dosadnih navika koje će ti drastično promeniti život",
+    "p": "(sačuvaj ovo)"
+   },
+   "it": {
+    "t": "6 abitudini noiose che ti cambieranno drasticamente la vita",
+    "p": "(salvalo)"
+   },
+   "ro": {
+    "t": "6 obiceiuri plictisitoare care îți vor schimba radical viața",
+    "p": "(salvează asta)"
+   },
+   "pt-BR": {
+    "t": "6 hábitos chatos que vão mudar sua vida drasticamente",
+    "p": "(salva isso)"
+   },
+   "tr": {
+    "t": "Hayatını kökten değiştirecek 6 sıkıcı alışkanlık",
+    "p": "(bunu kaydet)"
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      295,
+      1000,
+      229
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      295,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      62,
+      522,
+      960,
+      400
+     ],
+     "largeur": 911
+    }
+   ],
+   "en": {
+    "t": "go to bed at the same time",
+    "c": "Try going to bed around the same time every night, even on weekends. You'll find it much easier to get enough sleep and wake up without feeling an existential dread of doom."
+   },
+   "hu": {
+    "t": "feküdj le mindig ugyanakkor",
+    "c": "Próbálj minden este nagyjából ugyanakkor lefeküdni, hétvégén is. Sokkal könnyebb lesz eleget aludni, és úgy felkelni, hogy nem tör rád az egzisztenciális rettegés."
+   },
+   "sr": {
+    "t": "idi na spavanje u isto vreme",
+    "c": "Pokušaj da ideš na spavanje otprilike u isto vreme svake večeri, čak i vikendom. Biće ti mnogo lakše da se naspavaš i da se probudiš bez osećaja egzistencijalne propasti."
+   },
+   "it": {
+    "t": "vai a letto sempre alla stessa ora",
+    "c": "Prova ad andare a letto più o meno alla stessa ora ogni sera, anche nel weekend. Ti sarà molto più facile dormire abbastanza e svegliarti senza un senso di catastrofe esistenziale."
+   },
+   "ro": {
+    "t": "culcă-te la aceeași oră",
+    "c": "Încearcă să te culci cam la aceeași oră în fiecare seară, chiar și în weekend. O să-ți fie mult mai ușor să dormi suficient și să te trezești fără o groază existențială."
+   },
+   "pt-BR": {
+    "t": "durma sempre no mesmo horário",
+    "c": "Tente ir dormir mais ou menos no mesmo horário toda noite, até no fim de semana. Vai ficar muito mais fácil dormir o suficiente e acordar sem aquela sensação de desgraça existencial."
+   },
+   "tr": {
+    "t": "her gün aynı saatte yat",
+    "c": "Her gece, hafta sonları da dahil, aşağı yukarı aynı saatte yatmaya çalış. Yeterince uyumak ve varoluşsal bir felaket hissi olmadan uyanmak çok daha kolay olacak."
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      194,
+      1000,
+      233
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      194,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      66,
+      425,
+      480,
+      720
+     ],
+     "largeur": 460
+    }
+   ],
+   "en": {
+    "t": "keep your space clean",
+    "c": "Make your bed, wash your dishes and put things back where they belong. You'd be surprised how much easier it is to get things done when your room isn't a complete disaster. Plus, you won't have to spend 20 minutes looking for something that's been sitting right in front of you."
+   },
+   "hu": {
+    "t": "tartsd tisztán a környezeted",
+    "c": "Vesd be az ágyad, mosogass el, és tedd vissza a dolgokat a helyükre. Meglepődnél, mennyivel könnyebb elintézni a dolgokat, ha a szobád nem egy katasztrófa. Ráadásul nem kell 20 percig keresned valamit, ami végig ott volt az orrod előtt."
+   },
+   "sr": {
+    "t": "održavaj prostor čistim",
+    "c": "Namesti krevet, operi sudove i vrati stvari na svoje mesto. Iznenadio bi se koliko je lakše završiti stvari kad ti soba nije potpuna katastrofa. Uz to, nećeš provesti 20 minuta tražeći nešto što ti je sve vreme stajalo ispred nosa."
+   },
+   "it": {
+    "t": "tieni pulito il tuo spazio",
+    "c": "Rifai il letto, lava i piatti e rimetti le cose al loro posto. Ti sorprenderà quanto è più facile fare le cose quando la tua stanza non è un disastro totale. In più, non passerai 20 minuti a cercare qualcosa che era proprio davanti a te."
+   },
+   "ro": {
+    "t": "păstrează-ți spațiul curat",
+    "c": "Fă-ți patul, spală vasele și pune lucrurile la locul lor. Ai fi surprins cât de ușor e să faci lucruri când camera ta nu e un dezastru total. Plus că n-o să mai pierzi 20 de minute căutând ceva ce stătea chiar în fața ta."
+   },
+   "pt-BR": {
+    "t": "mantenha seu espaço limpo",
+    "c": "Arrume a cama, lave a louça e coloque as coisas de volta no lugar. Você ia se surpreender com o quanto fica mais fácil fazer as coisas quando o seu quarto não é um desastre total. E você não vai passar 20 minutos procurando algo que estava bem na sua frente."
+   },
+   "tr": {
+    "t": "alanını temiz tut",
+    "c": "Yatağını topla, bulaşıklarını yıka ve eşyaları yerine koy. Odan tam bir felaket değilken işleri halletmenin ne kadar kolay olduğuna şaşırırsın. Üstelik tam önünde duran bir şeyi 20 dakika boyunca aramak zorunda kalmazsın."
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      194,
+      1000,
+      228
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      194,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      62,
+      420,
+      515,
+      500
+     ],
+     "largeur": 430
+    }
+   ],
+   "en": {
+    "t": "take a daily walk",
+    "c": "Just go outside and walk for 20-30 minutes. It's an easy way to get some movement, clear your head and spend a little less time staring at a screen.\n\n10/10 habit."
+   },
+   "hu": {
+    "t": "sétálj minden nap",
+    "c": "Csak menj ki, és sétálj 20–30 percet. Egyszerű módja annak, hogy mozogj egy kicsit, kitisztuljon a fejed, és kevesebb időt bámulj egy képernyőt.\n\n10/10-es szokás."
+   },
+   "sr": {
+    "t": "šetaj svaki dan",
+    "c": "Samo izađi napolje i šetaj 20–30 minuta. To je lak način da se malo pokreneš, razbistriš glavu i provedeš malo manje vremena buljeći u ekran.\n\nNavika 10/10."
+   },
+   "it": {
+    "t": "fai una passeggiata ogni giorno",
+    "c": "Esci e cammina per 20-30 minuti. È un modo facile per muoverti un po', schiarirti le idee e passare un po' meno tempo a fissare uno schermo.\n\nAbitudine da 10/10."
+   },
+   "ro": {
+    "t": "plimbă-te zilnic",
+    "c": "Ieși afară și mergi pe jos 20–30 de minute. E un mod ușor să faci puțină mișcare, să-ți limpezești mintea și să petreci mai puțin timp holbându-te la un ecran.\n\nObicei de 10/10."
+   },
+   "pt-BR": {
+    "t": "faça uma caminhada todo dia",
+    "c": "Só saia e caminhe por 20 a 30 minutos. É um jeito fácil de se mexer um pouco, clarear a mente e passar um pouco menos de tempo olhando pra uma tela.\n\nHábito nota 10/10."
+   },
+   "tr": {
+    "t": "her gün yürüyüş yap",
+    "c": "Sadece dışarı çık ve 20-30 dakika yürü. Biraz hareket etmenin, kafanı toplamanın ve ekrana daha az bakmanın kolay bir yolu.\n\n10/10'luk bir alışkanlık."
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      186,
+      1000,
+      212
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      186,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      66,
+      396,
+      515,
+      720
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "plan your next day",
+    "c": "Before going to bed, take five minutes to figure out what you need to get done tomorrow. Write down your important tasks and decide which ones deserve your attention first. That way, you don't wake up, grab your phone and spend the next hour wondering what you're supposed to be doing."
+   },
+   "hu": {
+    "t": "tervezd meg a másnapodat",
+    "c": "Lefekvés előtt szánj öt percet arra, hogy kitaláld, mit kell holnap elintézned. Írd le a fontos feladataidat, és döntsd el, melyik érdemli meg először a figyelmedet. Így nem úgy kelsz fel, hogy a telefonodért nyúlsz, és a következő órát azzal töltöd, hogy azon gondolkodsz, mit kellene csinálnod."
+   },
+   "sr": {
+    "t": "isplaniraj sledeći dan",
+    "c": "Pre spavanja odvoji pet minuta da smisliš šta sutra treba da završiš. Zapiši važne zadatke i odluči koji zaslužuju tvoju pažnju prvi. Tako se nećeš probuditi, zgrabiti telefon i provesti sledeći sat pitajući se šta bi trebalo da radiš."
+   },
+   "it": {
+    "t": "pianifica il giorno dopo",
+    "c": "Prima di andare a letto, prenditi cinque minuti per capire cosa devi fare domani. Scrivi le cose importanti e decidi quali meritano per prime la tua attenzione. Così non ti svegli, prendi il telefono e passi l'ora successiva a chiederti cosa dovresti fare."
+   },
+   "ro": {
+    "t": "planifică-ți ziua de mâine",
+    "c": "Înainte de culcare, ia-ți cinci minute să vezi ce ai de făcut mâine. Notează-ți sarcinile importante și decide care merită atenția ta mai întâi. Așa nu te trezești, nu iei telefonul și nu petreci ora următoare întrebându-te ce ar trebui să faci."
+   },
+   "pt-BR": {
+    "t": "planeje o dia seguinte",
+    "c": "Antes de dormir, tire cinco minutos pra descobrir o que você precisa fazer amanhã. Anote as tarefas importantes e decida quais merecem sua atenção primeiro. Assim você não acorda, pega o celular e passa a hora seguinte se perguntando o que deveria estar fazendo."
+   },
+   "tr": {
+    "t": "ertesi gününü planla",
+    "c": "Yatmadan önce yarın neler yapman gerektiğini düşünmek için beş dakika ayır. Önemli işlerini yaz ve hangilerinin önce dikkatini hak ettiğine karar ver. Böylece uyanıp telefonunu kapmaz ve sonraki saati ne yapman gerektiğini düşünerek geçirmezsin."
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      185,
+      1000,
+      224
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      185,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      67,
+      407,
+      960,
+      460
+     ],
+     "largeur": 949
+    }
+   ],
+   "en": {
+    "t": "keep track of your money",
+    "c": "You don't need twelve spreadsheets or some complicated budgeting system. Just keep track of what you're earning, what you're spending and where your money is going. You'll probably discover a few expenses you could've easily avoided. And yes, those “little” purchases add up."
+   },
+   "hu": {
+    "t": "kövesd, hová megy a pénzed",
+    "c": "Nincs szükséged tizenkét táblázatra vagy valami bonyolult költségvetési rendszerre. Csak kövesd, mennyit keresel, mennyit költesz, és hová megy a pénzed. Valószínűleg találsz pár kiadást, amit könnyen elkerülhettél volna. És igen, azok a „kis” vásárlások összeadódnak."
+   },
+   "sr": {
+    "t": "prati svoj novac",
+    "c": "Ne treba ti dvanaest tabela ni neki komplikovan sistem za budžet. Samo prati koliko zarađuješ, koliko trošiš i gde ti novac odlazi. Verovatno ćeš otkriti nekoliko troškova koje si lako mogao da izbegneš. I da, te „sitne” kupovine se saberu."
+   },
+   "it": {
+    "t": "tieni traccia dei tuoi soldi",
+    "c": "Non ti servono dodici fogli di calcolo o un sistema di budget complicato. Tieni traccia di quanto guadagni, quanto spendi e dove vanno i tuoi soldi. Probabilmente scoprirai qualche spesa che potevi evitare facilmente. E sì, quei «piccoli» acquisti si sommano."
+   },
+   "ro": {
+    "t": "ține evidența banilor",
+    "c": "Nu ai nevoie de douăsprezece tabele sau de vreun sistem complicat de buget. Doar ține evidența cât câștigi, cât cheltui și unde se duc banii. Probabil o să descoperi câteva cheltuieli pe care le puteai evita ușor. Și da, cumpărăturile alea „mici” se adună."
+   },
+   "pt-BR": {
+    "t": "controle o seu dinheiro",
+    "c": "Você não precisa de doze planilhas ou de um sistema complicado de orçamento. Só acompanhe quanto você ganha, quanto gasta e pra onde o seu dinheiro vai. Você provavelmente vai descobrir alguns gastos que dava pra evitar fácil. E sim, essas comprinhas “pequenas” somam."
+   },
+   "tr": {
+    "t": "paranı takip et",
+    "c": "On iki tabloya ya da karmaşık bir bütçe sistemine ihtiyacın yok. Sadece ne kazandığını, ne harcadığını ve paranın nereye gittiğini takip et. Muhtemelen kolayca kaçınabileceğin birkaç harcama keşfedeceksin. Ve evet, o “küçük” alışverişler birikiyor."
+   }
+  },
+  {
+   "image": "images/source/7712233625516887317/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      133,
+      1000,
+      209
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      133,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      54,
+      340,
+      980,
+      345
+     ],
+     "largeur": 963
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      40,
+      700,
+      1040,
+      650
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn something every day",
+    "c": "You don't gotta spend three hours reading textbooks or watching lectures. Just pick something you've been curious about and spend time exploring it. I usually use Sophia: short lessons written by teachers on history, philosophy, science or economics, with a quiz after each one. It's a pretty easy way to learn something new in ten minutes a day."
+   },
+   "hu": {
+    "t": "tanulj valamit minden nap",
+    "c": "Nem kell három órát tankönyvek olvasásával vagy előadások nézésével töltened. Csak válassz valamit, ami érdekel, és szánj időt a felfedezésére. Én általában a Sophia alkalmazást használom: rövid leckék történelemből, filozófiából, tudományból vagy közgazdaságtanból, tanárok írják őket, mindegyik után egy kvíz. Elég egyszerű módja annak, hogy napi tíz percben valami újat tanulj."
+   },
+   "sr": {
+    "t": "nauči nešto svaki dan",
+    "c": "Ne moraš da provedeš tri sata čitajući udžbenike ili gledajući predavanja. Samo izaberi nešto što te zanima i posveti vreme tome da to istražiš. Ja obično koristim aplikaciju Sophia: kratke lekcije iz istorije, filozofije, nauke ili ekonomije koje pišu profesori, sa kvizom posle svake. Prilično lak način da naučiš nešto novo za deset minuta dnevno."
+   },
+   "it": {
+    "t": "impara qualcosa ogni giorno",
+    "c": "Non devi passare tre ore a leggere libri di testo o a guardare lezioni. Scegli qualcosa che ti incuriosisce e prenditi del tempo per esplorarlo. Io di solito uso Sophia: lezioni brevi di storia, filosofia, scienze o economia scritte da professori, con un quiz dopo ognuna. È un modo abbastanza facile per imparare qualcosa di nuovo in dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "învață ceva în fiecare zi",
+    "c": "Nu trebuie să petreci trei ore citind manuale sau uitându-te la cursuri. Alege ceva care te interesează și petrece timp explorându-l. Eu folosesc de obicei Sophia: lecții scurte de istorie, filozofie, științe sau economie, scrise de profesori, cu un quiz după fiecare. E un mod destul de ușor să înveți ceva nou în zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "aprenda algo todo dia",
+    "c": "Você não precisa passar três horas lendo livro didático ou assistindo aula. Só escolha algo que te deixa curioso e passe um tempo explorando. Eu costumo usar o Sophia: lições curtas de história, filosofia, ciências ou economia, escritas por professores, com um quiz depois de cada uma. É um jeito bem fácil de aprender algo novo em dez minutos por dia."
+   },
+   "tr": {
+    "t": "her gün bir şey öğren",
+    "c": "Üç saatini ders kitabı okuyarak ya da ders videosu izleyerek geçirmek zorunda değilsin. Sadece merak ettiğin bir şey seç ve onu keşfetmeye zaman ayır. Ben genelde Sophia'yı kullanıyorum: tarih, felsefe, bilim ya da ekonomi üzerine öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. Günde on dakikada yeni bir şey öğrenmenin oldukça kolay bir yolu."
+   }
+  }
+ ]
+}

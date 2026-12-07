@@ -20,15 +20,25 @@ export const LANGUES = ["en", "hu", "sr", "it", "ro", "pt-BR", "tr"] as const;
 export const LANGUE_SOURCE = "en";
 
 /** La déclaration BLEO d'un original (voie 1, pods/ROUTINE.md §4) : « full_test », ou « declinaison » avec son parent. */
-export function declarationBleo(o: { type_bleo?: string; parent_contenu_id?: string }):
-  | { champs: { type_bleo: string; parent_contenu_id: string | null }; resume: string }
+export function declarationBleo(o: { type_bleo?: string; parent_contenu_id?: string; remake_de?: string }):
+  | { champs: { type_bleo: string; parent_contenu_id: string | null; remake_de?: string }; resume: string }
   | { erreur: string } {
+  // 0986 (décision de Max du 6/12) : un remake d'un post prouvé du compte modèle (npm run boite,
+  // « Posts prouvés à refaire ») déclare son lien, avec "type_bleo": "full_test".
+  const remake = (o.remake_de ?? "").trim();
+  if (remake && !/^\d{15,25}$|tiktok\.com\/.*\d{15,25}/.test(remake)) {
+    return { erreur: "remake_de : le lien TikTok du post du compte modèle, copié de npm run boite (« Posts prouvés à refaire »)" };
+  }
+  if (remake && o.type_bleo !== "full_test") {
+    return { erreur: "remake_de va avec \"type_bleo\": \"full_test\" (un remake est un post neuf à tester)" };
+  }
   if (o.type_bleo !== "full_test" && o.type_bleo !== "declinaison") {
     return { erreur: `type_bleo « ${o.type_bleo ?? ""} » : « full_test » ou « declinaison » (obligatoire)` };
   }
   if (o.type_bleo === "full_test") {
     if (o.parent_contenu_id) return { erreur: "full test : pas de parent_contenu_id (sinon type_bleo « declinaison »)" };
-    return { champs: { type_bleo: "full_test", parent_contenu_id: null }, resume: "full test" };
+    return { champs: { type_bleo: "full_test", parent_contenu_id: null, ...(remake ? { remake_de: remake } : {}) },
+      resume: remake ? `remake de ${remake.match(/\d{15,25}/)?.[0] ?? remake}` : "full test" };
   }
   const parent = (o.parent_contenu_id ?? "").trim().toLowerCase();
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(parent)) {

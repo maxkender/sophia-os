@@ -110,3 +110,41 @@ manque déjà de récolte (P93).
    Pour l'étendre aux 35 autres avant le 22/12, il faut sacrifier le groupe témoin de l'A/B. Les
    chiffres ci-dessus plaident déjà pour (28,9 % contre 11,6 % de 10 k, à fraîcheur égale). Garder
    de et tr hors du coup. Décision de Max.
+
+## Complément 2 (7/12) : profiter du stock 2-3 jours, puis fermer
+
+**Ce qui reste à écouler dans weird_alpha :**
+- 27 contenus ont fait un 10 k il y a moins de 30 jours, dont 8 il y a moins de 14 jours. Ils
+  ouvrent 265 créneaux en langue neuve sur les langues des 60 comptes (80 pour ceux de moins de
+  14 jours). Les comptes ont 50 à 62 créneaux weird_alpha par jour : 3 jours ne prennent donc que
+  du gratin, sans jamais resservir une langue.
+- 65 contenus de moins de 10 jours n'ont jamais été postés : 38 imports et 27 contenus de podz.
+- 34 passages sont déjà assignés pour les jours à venir.
+
+**Ce que rapportent 3 jours de gratin seul** (~165 créneaux) :
+- 80 créneaux à 11,6 % de 10 k et 85 à ~6 % : environ 14 posts à 10 k ;
+- au même rythme, le plan actuel ferait environ 6 posts à 10 k (2 par jour : 9 créneaux frais,
+  8 vieux 10 k, 33 sans 10 k) ;
+- le gain est réel mais petit : environ 8 posts à 10 k de plus.
+
+**Les contenus en attente :**
+- Les 27 contenus de podz ne valent pas un créneau : les tests de podz weird_alpha sont à 0 sur 114.
+- Les 38 imports : un passage chacun, pour être fixé. Un import qui perce suivra les comptes dans
+  leur nouveau label s'il y entre.
+
+**Après la fermeture : où mettre les 60 comptes** (posts mûrs du 16/11 au 4/12) :
+
+| Label | Médiane | % 10 k | Gagnants frais | Comptes actifs |
+| --- | --- | --- | --- | --- |
+| psychologiefaits | 19 200 | 60,1 % | 69 | 37 |
+| History | 7 734 | 45,0 % | 48 | 35 |
+| alpha_male | 1 436 | 12,2 % | 56 | 106 |
+
+Réserves :
+- psychologiefaits et History tournent surtout avec 1 compte par langue, des comptes mûrs.
+  Leurs médianes ne se transposent pas telles quelles à des comptes weird_alpha à ~1 200 vues.
+- Une bascule de 60 comptes d'un coup diluerait leur stock de 10 k.
+
+Proposition : psychologiefaits et History dans les langues où ils percent (hu, el, it, tr, es, nl,
+fi, no, lt, lv, sr, he), avec au plus 1 à 2 comptes de plus par langue. Le reste en alpha_male (les
+25 qui l'ont déjà le gardent seul). Mesure : `04` par label et `08` sur les comptes déplacés, à J+7.

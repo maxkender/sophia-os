@@ -72,6 +72,7 @@ const STYLE: Record<TypeTexte, Style> = {
   blanc: { police: POLICE.italique, taille: 44, espace: 0, pas: 1.1, min: 0.6, lignes: 1, cap: 0.69, trait: [0.08, 0.06] },
   intertitre: { police: POLICE.arimo, taille: 51, espace: 0, pas: 1.2, min: 0.6, lignes: 2, cap: 0.69, trait: [0.065, 0.065] },
   texte: { police: POLICE.arimo, taille: 37.5, espace: 0, pas: 1.21, min: 0.7, lignes: 5, cap: 0.69, trait: [0.065, 0.065] },
+  corps: { police: POLICE.lato, taille: 38, espace: 0, pas: 1.4, min: 0.7, lignes: 6, cap: 0.72, trait: [0.08, 0.06] },
 };
 /** Ses couleurs (cœur des lettres, relevé du 02/12). */
 export const COULEURS = {
@@ -85,8 +86,8 @@ export const COULEURS = {
 } as const;
 export type Couleur = keyof typeof COULEURS;
 
-type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte";
-const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte"]);
+type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte" | "corps";
+const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte", "corps"]);
 export type Effacement = "papier" | "masque" | "miroir" | "rangs" | "aucun" | [number, number];
 export type Partie = {
   cle: string;
@@ -118,6 +119,8 @@ export type Zone = {
   couleur?: Couleur;
   /** La couleur des `*mots*`. */
   accent?: Couleur;
+  /** La couleur des `~mots~` (vert par défaut). */
+  accent2?: Couleur;
   souligne?: boolean;
   align?: "centre" | "gauche" | "droite";
   valign?: "haut" | "centre" | "bas";
@@ -194,7 +197,7 @@ export function textesSlide(s: Slide, langue: string): string {
   return s.zones
     .flatMap((z) => cles(z).map((k) => t[k] ?? ""))
     .join(" — ")
-    .replace(/\*/g, "")
+    .replace(/[*~]/g, "")
     .replace(/\n/g, " ");
 }
 
@@ -408,11 +411,11 @@ async function effacer(ctx: Ctx, z: Zone, src: Image | null, papier: Image | nul
 
 // --- Le texte ---------------------------------------------------------------
 
-type Morceau = { t: string; accent: boolean };
+type Morceau = { t: string; accent: 0 | 1 | 2 };
 type Mot = { morceaux: Morceau[]; texte: string };
-/** Les mots d'un texte, paragraphe par paragraphe ; `*…*` passe en couleur d'accent (y compris sur plusieurs mots). */
+/** Les mots d'un texte, paragraphe par paragraphe ; `*…*` passe en couleur d'accent, `~…~` en seconde couleur d'accent (`accent2`), y compris sur plusieurs mots. */
 function paragraphes(texte: string): Mot[][] {
-  let accent = false;
+  let accent: 0 | 1 | 2 = 0;
   return texte.split("\n").map((para) => {
     const out: Mot[] = [];
     // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
@@ -420,10 +423,11 @@ function paragraphes(texte: string): Mot[][] {
       const m: Mot = { morceaux: [], texte: "" };
       let cur = "";
       for (const ch of brut) {
-        if (ch === "*") {
+        if (ch === "*" || ch === "~") {
           if (cur) m.morceaux.push({ t: cur, accent });
           cur = "";
-          accent = !accent;
+          const a = ch === "*" ? 1 : 2;
+          accent = accent === a ? 0 : a;
           continue;
         }
         cur += ch;
@@ -464,7 +468,7 @@ function coupeEgale(ctx: Ctx, paras: Mot[][], max: number): Mot[][] {
   }
   return coupe(ctx, paras, haut);
 }
-type Regle = Style & { couleur: string; accent: string; souligne: boolean; align: "centre" | "gauche" | "droite" };
+type Regle = Style & { couleur: string; accent: string; accent2: string; souligne: boolean; align: "centre" | "gauche" | "droite" };
 /** Une ligne : ses morceaux dans leur couleur, puis son soulignement. Rend sa largeur. */
 function poserLigne(ctx: Ctx, r: Regle, taille: number, ln: Mot[], x: number, l: number, base: number, superposer: boolean) {
   const w = ctx.measureText(texteLigne(ln)).width;
@@ -475,14 +479,14 @@ function poserLigne(ctx: Ctx, r: Regle, taille: number, ln: Mot[], x: number, l:
   const espaceMot = ctx.measureText(" ").width;
   for (const [i, mot] of ln.entries()) {
     for (const m of mot.morceaux) {
-      ctx.fillStyle = superposer ? "rgba(255,0,255,0.55)" : m.accent ? r.accent : r.couleur;
+      ctx.fillStyle = superposer ? "rgba(255,0,255,0.55)" : m.accent === 1 ? r.accent : m.accent === 2 ? r.accent2 : r.couleur;
       ctx.fillText(m.t, lx, base);
       lx += ctx.measureText(m.t).width;
     }
     if (i < ln.length - 1) lx += espaceMot;
   }
   if (r.souligne && ln.length) {
-    ctx.fillStyle = superposer ? "rgba(255,0,255,0.55)" : ln[0].morceaux[0]?.accent ? r.accent : r.couleur;
+    ctx.fillStyle = superposer ? "rgba(255,0,255,0.55)" : ln[0].morceaux[0]?.accent === 1 ? r.accent : ln[0].morceaux[0]?.accent === 2 ? r.accent2 : r.couleur;
     ctx.fillRect(Math.round(x0 - 0.01 * taille), Math.round(base + r.trait[0] * taille), Math.round(w + 0.01 * taille), Math.max(2, Math.round(r.trait[1] * taille)));
   }
 }
@@ -497,8 +501,9 @@ function regle(z: Zone | Partie, type: TypeTexte, base?: Zone): Regle {
     lignes: z.lignes ?? st.lignes,
     couleur: COULEURS[z.couleur ?? base?.couleur ?? (type === "blanc" ? "blanc" : type === "entete" ? "gris" : "noir")],
     accent: COULEURS[zz.accent ?? base?.accent ?? "rouge"],
+    accent2: COULEURS[zz.accent2 ?? base?.accent2 ?? "vert"],
     souligne: !!z.souligne,
-    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" ? "gauche" : "centre"),
+    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" || type === "corps" ? "gauche" : "centre"),
   };
 }
 const casse = (r: Regle, texte: string, langue: string) => (r.casse === "majuscules" ? texte.toLocaleUpperCase(langue === "sr" ? "sr-Latn" : langue) : texte);
@@ -513,7 +518,7 @@ function ecrire(ctx: Ctx, z: Zone, texte: string, langue: string, ou: string, su
     const ls = (type === "titre" || type === "sous") && !z.remplir ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
     const bloc = (ls.length - 1) * t * r.pas + r.cap * t;
     if (ls.some((x) => ctx.measureText(texteLigne(x)).width - r.espace * t > l) || ls.length > r.lignes || bloc > h) continue;
-    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
+    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous" || type === "corps") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
     const valign = z.valign ?? "centre";
     const haut = valign === "haut" ? y : valign === "bas" ? y + h - bloc : y + (h - bloc) / 2;
     for (const [i, ln] of ls.entries()) poserLigne(ctx, r, t, ln, x, l, haut + r.cap * t + i * t * r.pas, superposer);

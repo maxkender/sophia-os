@@ -1,0 +1,57 @@
+{
+ "source_id": "am-o649",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "b1923e5f-39de-49c5-bf5a-a8758bd5580f",
+ "titre": "Signs You're an Introvert #introvert #men #psychology #relatable #personality",
+ "musique_titre": "angels",
+ "musique_url": "https://www.tiktok.com/music/angels-7439542776280451089",
+ "inspirations": [
+  "b1923e5f-39de-49c5-bf5a-a8758bd5580f"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 45 de la boîte (parent b1923e5f, @behimdaily8). Accroche du parent mot pour mot. Même format : un signe par slide. Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 7) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — sinon : être celui qui est intéressant dans la pièce.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "e379d607",
+   "texte_overlay": "Signs You're an Introvert",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "374c91ac",
+   "texte_overlay": "1. You sit in the car a minute before going in.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "a975cb64",
+   "texte_overlay": "2. Voice messages stress you out.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "4b558357",
+   "texte_overlay": "3. You leave parties without saying goodbye.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "a302bd26",
+   "texte_overlay": "4. You rehearse phone calls.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "f9dc0e49",
+   "texte_overlay": "5. You know a lot, you just don't say it.\n\nThen one fact wins the room.",
+   "texte_sophia": "5. You know a lot, you just don't say it.\nI learn daily on the Sophia app.\nThen one fact wins the room.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "30ffea62",
+   "texte_overlay": "6. Staying in is the plan.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7626509760652758294/7.jpg"
+  }
+ ]
+}

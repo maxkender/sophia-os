@@ -31,7 +31,7 @@ Ton label `built_run` sert **Calyra seule** : un compteur de calories par photo 
 	- Le serbe s'écrit en alphabet latin. Le grec des titres passe par Manrope ExtraBold (`polices/`, OFL) : League Spartan n'a pas de grec ; capitales grecques sans accents.
 	- « Follow for more » se traduit (de « Folge für mehr », el « Ακολούθησε για άλλα »…). Une couverture tient en 3 lignes courtes (4 au plus, `npm run rendu` refuse au-delà) : raccourcis plutôt que de couper un mot seul.
 	- Un original déjà validé qui manque d'une langue : `npm run livrer -- <id> --langues <l1,l2> --complement` (pods/ROUTINE.md §5.5).
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

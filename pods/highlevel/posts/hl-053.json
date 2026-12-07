@@ -1,0 +1,533 @@
+{
+  "id": "hl-053",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "19a4be63-0b94-4259-a622-0383f3f40a27",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Déclinaison G2 de hl-006 (« How to make her miss you. » ; accroche reformulée, même promesse : « HOW TO STAY ON HER MIND. »). Conseils titrés. Carte Artura (3) : Courbet, Jo, La Belle Irlandaise (The Met 436001), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Courbet a peint quatre versions de ce portrait de Jo, son modèle irlandais. Routine du 06/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/courbet-jo.jpg": {
+      "musee": "The Met",
+      "id": "436001",
+      "titre": "Jo, La Belle Irlandaise",
+      "artiste": "Gustave Courbet",
+      "date": "1865–66",
+      "url": "https://www.metmuseum.org/art/collection/search/436001"
+    }
+  },
+  "titre": {
+    "en": "How to stay on her mind.",
+    "el": "Πώς να μένεις στο μυαλό της.",
+    "es-419": "Cómo quedarte en su mente.",
+    "it": "Come restare nei suoi pensieri.",
+    "hu": "Hogyan maradj a fejében.",
+    "sr": "Kako da ostaneš u njenim mislima.",
+    "pt-BR": "Como ficar na cabeça dela.",
+    "sk": "Ako zostať v jej mysli.",
+    "es": "Cómo quedarte en su mente."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #attraction ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO STAY\nON HER MIND."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΜΕΝΕΙΣ\nΣΤΟ ΜΥΑΛΟ ΤΗΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO QUEDARTE\nEN SU MENTE."
+      },
+      "it": {
+        "titre": "COME RESTARE\nNEI SUOI\nPENSIERI."
+      },
+      "hu": {
+        "titre": "HOGYAN MARADJ\nA FEJÉBEN."
+      },
+      "sr": {
+        "titre": "KAKO DA\nOSTANEŠ U\nNJENIM MISLIMA."
+      },
+      "pt-BR": {
+        "titre": "COMO FICAR\nNA CABEÇA DELA."
+      },
+      "sk": {
+        "titre": "AKO ZOSTAŤ\nV JEJ MYSLI."
+      },
+      "es": {
+        "titre": "CÓMO QUEDARTE\nEN SU MENTE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Make the time together count.",
+        "paragraphes": [
+          "Be fully there.\nThen let her go home with it."
+        ]
+      },
+      "el": {
+        "titre": "Κάνε τον χρόνο μαζί να μετράει.",
+        "paragraphes": [
+          "Να είσαι εκεί ολόκληρος. Μετά άφησέ τη να το πάρει μαζί της."
+        ]
+      },
+      "es-419": {
+        "titre": "Haz que el tiempo juntos cuente.",
+        "paragraphes": [
+          "Está presente del todo. Luego deja que se lo lleve a casa."
+        ]
+      },
+      "it": {
+        "titre": "Fai contare il tempo insieme.",
+        "paragraphes": [
+          "Sii lì davvero. Poi lascia che se lo porti a casa."
+        ]
+      },
+      "hu": {
+        "titre": "Legyen értelme az együtt töltött időnek.",
+        "paragraphes": [
+          "Légy teljesen jelen. Aztán hadd vigye haza magával."
+        ]
+      },
+      "sr": {
+        "titre": "Neka vreme zajedno vredi.",
+        "paragraphes": [
+          "Budi potpuno tu. Onda neka to ponese kući."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Faça o tempo juntos valer.",
+        "paragraphes": [
+          "Esteja presente de verdade. Depois deixa ela levar isso pra casa."
+        ]
+      },
+      "sk": {
+        "titre": "Nech má spoločný čas zmysel.",
+        "paragraphes": [
+          "Buď tam naplno. Potom nech si to odnesie domov."
+        ]
+      },
+      "es": {
+        "titre": "Haz que el tiempo juntos cuente.",
+        "paragraphes": [
+          "Está presente del todo. Luego deja que se lo lleve a casa."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Leave one thing unfinished.",
+        "paragraphes": [
+          "A story you'll finish next time.",
+          "Curiosity is a good reason\nto see you again."
+        ]
+      },
+      "el": {
+        "titre": "Άφησε κάτι ημιτελές.",
+        "paragraphes": [
+          "Μια ιστορία που θα τελειώσεις την επόμενη φορά.",
+          "Η περιέργεια είναι καλός λόγος να σε ξαναδεί."
+        ]
+      },
+      "es-419": {
+        "titre": "Deja algo sin terminar.",
+        "paragraphes": [
+          "Una historia que terminarás la próxima vez.",
+          "La curiosidad es una buena razón para volver a verte."
+        ]
+      },
+      "it": {
+        "titre": "Lascia una cosa in sospeso.",
+        "paragraphes": [
+          "Una storia che finirai la prossima volta.",
+          "La curiosità è un buon motivo per rivederti."
+        ]
+      },
+      "hu": {
+        "titre": "Hagyj valamit befejezetlenül.",
+        "paragraphes": [
+          "Egy történetet, amit legközelebb fejezel be.",
+          "A kíváncsiság jó ok arra, hogy újra lásson."
+        ]
+      },
+      "sr": {
+        "titre": "Ostavi nešto nedovršeno.",
+        "paragraphes": [
+          "Priču koju ćeš završiti sledeći put.",
+          "Radoznalost je dobar razlog da te opet vidi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Deixe algo pela metade.",
+        "paragraphes": [
+          "Uma história que você termina da próxima vez.",
+          "Curiosidade é um bom motivo pra te ver de novo."
+        ]
+      },
+      "sk": {
+        "titre": "Nechaj niečo nedokončené.",
+        "paragraphes": [
+          "Príbeh, ktorý dokončíš nabudúce.",
+          "Zvedavosť je dobrý dôvod znova sa stretnúť."
+        ]
+      },
+      "es": {
+        "titre": "Deja algo sin terminar.",
+        "paragraphes": [
+          "Una historia que terminarás la próxima vez.",
+          "La curiosidad es una buena razón para volver a verte."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/courbet-jo.jpg",
+      "en": {
+        "titre": "Show her a painting with a story.",
+        "avant": [
+          "Courbet painted this Irish model\nfour times. One portrait\nwas never enough."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Δείξε της έναν πίνακα με ιστορία.",
+        "avant": [
+          "Ο Κουρμπέ ζωγράφισε αυτό το Ιρλανδέζικο μοντέλο τέσσερις φορές. Ένα πορτρέτο δεν του έφτανε."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Muéstrale un cuadro con historia.",
+        "avant": [
+          "Courbet pintó a esta modelo irlandesa cuatro veces. Un retrato nunca le bastó."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Mostrale un quadro con una storia.",
+        "avant": [
+          "Courbet dipinse questa modella irlandese quattro volte. Un ritratto non gli bastava."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Mutass neki egy mesélő képet.",
+        "avant": [
+          "Courbet négyszer festette meg ezt az ír modellt. Egy portré sosem volt elég."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Pokaži joj sliku sa pričom.",
+        "avant": [
+          "Kurbe je ovu irsku manekenku naslikao četiri puta. Jedan portret mu nije bio dovoljan."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Mostre um quadro com história.",
+        "avant": [
+          "Courbet pintou esta modelo irlandesa quatro vezes. Um retrato nunca bastou."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Ukáž jej obraz s príbehom.",
+        "avant": [
+          "Courbet namaľoval túto írsku modelku štyrikrát. Jeden portrét mu nestačil."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Muéstrale un cuadro con historia.",
+        "avant": [
+          "Courbet pintó a esta modelo irlandesa cuatro veces. Un retrato nunca le bastó."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Have a full life.",
+        "paragraphes": [
+          "Your plans. Your friends.\nYour goals.",
+          "She'll think of the man\nwho has a life."
+        ]
+      },
+      "el": {
+        "titre": "Να έχεις γεμάτη ζωή.",
+        "paragraphes": [
+          "Τα σχέδιά σου. Τους φίλους σου. Τους στόχους σου.",
+          "Θα σκέφτεται τον άντρα που έχει ζωή."
+        ]
+      },
+      "es-419": {
+        "titre": "Ten una vida llena.",
+        "paragraphes": [
+          "Tus planes. Tus amigos. Tus metas.",
+          "Va a pensar en el hombre que tiene una vida."
+        ]
+      },
+      "it": {
+        "titre": "Abbi una vita piena.",
+        "paragraphes": [
+          "I tuoi piani. I tuoi amici. I tuoi obiettivi.",
+          "Penserà all'uomo che ha una vita."
+        ]
+      },
+      "hu": {
+        "titre": "Legyen teljes életed.",
+        "paragraphes": [
+          "A terveid. A barátaid. A céljaid.",
+          "Arra a férfira fog gondolni, akinek saját élete van."
+        ]
+      },
+      "sr": {
+        "titre": "Imaj ispunjen život.",
+        "paragraphes": [
+          "Tvoji planovi. Tvoji prijatelji. Tvoji ciljevi.",
+          "Misliće na muškarca koji ima život."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Tenha uma vida cheia.",
+        "paragraphes": [
+          "Seus planos. Seus amigos. Suas metas.",
+          "Ela vai pensar no homem que tem uma vida."
+        ]
+      },
+      "sk": {
+        "titre": "Maj plný život.",
+        "paragraphes": [
+          "Tvoje plány. Tvoji kamaráti. Tvoje ciele.",
+          "Bude myslieť na muža, ktorý má vlastný život."
+        ]
+      },
+      "es": {
+        "titre": "Ten una vida llena.",
+        "paragraphes": [
+          "Tus planes. Tus amigos. Tus metas.",
+          "Pensará en el hombre que tiene una vida."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Say goodbye warmly.",
+        "paragraphes": [
+          "“This was great. Talk soon.”",
+          "Warm. Short. Sure."
+        ]
+      },
+      "el": {
+        "titre": "Αποχαιρέτα ζεστά.",
+        "paragraphes": [
+          "«Ήταν τέλεια. Τα λέμε σύντομα.»",
+          "Ζεστά. Σύντομα. Σίγουρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Despídete con calidez.",
+        "paragraphes": [
+          "“Estuvo genial. Hablamos pronto.”",
+          "Cálido. Corto. Seguro."
+        ]
+      },
+      "it": {
+        "titre": "Saluta con calore.",
+        "paragraphes": [
+          "“È stato bellissimo. A presto.”",
+          "Caldo. Breve. Sicuro."
+        ]
+      },
+      "hu": {
+        "titre": "Búcsúzz melegen.",
+        "paragraphes": [
+          "„Ez nagyon jó volt. Hamarosan beszélünk.”",
+          "Melegen. Röviden. Magabiztosan."
+        ]
+      },
+      "sr": {
+        "titre": "Pozdravi se toplo.",
+        "paragraphes": [
+          "„Bilo je sjajno. Čujemo se uskoro.”",
+          "Toplo. Kratko. Sigurno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se despeça com carinho.",
+        "paragraphes": [
+          "“Foi ótimo. A gente se fala.”",
+          "Caloroso. Curto. Seguro."
+        ]
+      },
+      "sk": {
+        "titre": "Rozlúč sa vrúcne.",
+        "paragraphes": [
+          "„Bolo to super. Ozvem sa.“",
+          "Vrúcne. Krátko. Isto."
+        ]
+      },
+      "es": {
+        "titre": "Despídete con calidez.",
+        "paragraphes": [
+          "“Ha estado genial. Hablamos pronto.”",
+          "Cálido. Corto. Seguro."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "She thinks about the man who\nmade her feel good, not the one\nwho chased her.",
+          "**A boy clings.**\n**A man leaves a good memory.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Σκέφτεται τον άντρα που την έκανε να νιώσει ωραία, όχι αυτόν που την κυνηγούσε.",
+          "**Το αγόρι κολλάει.**\n**Ο άντρας αφήνει μια ωραία ανάμνηση.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Piensa en el hombre que la hizo sentir bien, no en el que la persiguió.",
+          "**Un niño se aferra.**\n**Un hombre deja un buen recuerdo.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Pensa all'uomo che l'ha fatta stare bene, non a quello che la inseguiva.",
+          "**Un ragazzino si aggrappa.**\n**Un uomo lascia un bel ricordo.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Arra a férfira gondol, akivel jól érezte magát, nem arra, aki kergette.",
+          "**A kisfiú csüng rajta.**\n**A férfi szép emléket hagy.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Misli na muškarca uz kog se osećala dobro, ne na onog koji ju je jurio.",
+          "**Dečak se kači.**\n**Muškarac ostavlja lepu uspomenu.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Ela pensa no homem que fez ela se sentir bem, não no que correu atrás dela.",
+          "**O garoto gruda.**\n**O homem deixa uma boa lembrança.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Myslí na muža, pri ktorom sa cítila dobre, nie na toho, čo ju naháňal.",
+          "**Chlapec sa lepí.**\n**Muž zanechá peknú spomienku.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Piensa en el hombre que la hizo sentir bien, no en el que la persiguió.",
+          "**Un niño se aferra.**\n**Un hombre deja un buen recuerdo.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

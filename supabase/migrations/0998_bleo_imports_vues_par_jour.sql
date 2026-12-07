@@ -19,7 +19,13 @@
 -- Réglage : `file_juger.imports_vues_jour` (true).
 -- Retour arrière : mettre `file_juger.imports_vues_jour` à false (le plus récent d'abord, comme avant).
 --
--- ESSAI
+-- ✅ Appliquée le 2026-12-07 à 16 h 13 (heure de Paris, MCP), sur go de Max. Essai à blanc avant (plan du 8/12, deux
+-- tirages annulés, avant et après) : 264 → 266 tests d'imports ; sur un post source à 50 k+ : 121 → 199 ;
+-- sous 10 k : 96 → 39 ; médiane des vues du post source : 32 300 → 159 650 ; imports frais : 162 → 163.
+-- Le reste du plan ne bouge presque pas : récoltes 747 → 744, gagnants resservis 389 → 390, non-gagnants
+-- 113 → 113, tests de podz 243 → 243, tests en anglais 14 → 14, aucun doublon de langue. Environ 80 contenus
+-- d'import changent (109 sur 190 restent). Les tests posés au-delà du besoin (44 contenus, repli `hors_file`,
+-- surtout des remakes de podz) existaient déjà et ne viennent pas de ce changement.
 
 update public.reglages
    set valeur = jsonb_set(valeur, '{file_juger,imports_vues_jour}', 'true'::jsonb)

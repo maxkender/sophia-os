@@ -25,7 +25,7 @@ export const LEGENDE_APP: Record<Langue, { texte: string; appli: string }> = {
   sr: { texte: "uči, pa skroluj", appli: "(appovi kao Sophia)" },
   lv: { texte: "mācies, tad skrollē", appli: "(lietotnes kā Sophia)" },
   sk: { texte: "uč sa, potom scrolluj", appli: "(appky ako Sophia)" },
-  el: { texte: "μάθε, μετά σκρόλαρε", appli: "(εφαρμογές σαν τη Sophia)" },
+  el: { texte: "μάθε, μετά σκρόλα", appli: "(apps σαν τη Sophia)" },
   cs: { texte: "uč se, pak scrolluj", appli: "(appky jako Sophia)" },
   fi: { texte: "opi, sitten skrollaa", appli: "(appit kuten Sophia)" },
 };

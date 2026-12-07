@@ -186,14 +186,41 @@ export function trierLignes(lignes: LigneTache[], posteurs: Map<string, PosteurM
   return { pretes, attente };
 }
 
-/** Les lignes mellow_posteurs des posteurs donnés (par lots de 200). */
+/**
+ * 05/12 (Max : « on paie les 2 comptes sur un seul compte Mellow ») : le profil dont le compte Mellow paie chacun des
+ * posteurs donnés, pour ceux qui sont regroupés (mellow_paie_regroupee, 0977). Les autres n'y sont pas.
+ */
+export async function lirePayeurs(supabase: Supabase, ids: string[]): Promise<Map<string, string>> {
+  const res = new Map<string, string>();
+  const uniques = [...new Set(ids)];
+  for (let i = 0; i < uniques.length; i += 200) {
+    const { data, error } = await supabase.from("mellow_paie_regroupee").select("poster_id, payeur_id").in("poster_id", uniques.slice(i, i + 200));
+    if (error) throw new Error(`mellow_paie_regroupee : ${error.message}`);
+    for (const g of (data ?? []) as { poster_id: string; payeur_id: string }[]) {
+      if (g.payeur_id && g.payeur_id !== g.poster_id) res.set(g.poster_id, g.payeur_id);
+    }
+  }
+  return res;
+}
+
+/**
+ * Le compte Mellow de chacun des posteurs donnés (par lots de 200) : sa ligne mellow_posteurs, ou, pour un 2e profil
+ * regroupé, celle du profil qui le paie (son poster_id est alors celui du payeur : c'est elle qu'on met à jour).
+ */
 export async function lirePosteurs(supabase: Supabase, ids: string[]): Promise<Map<string, PosteurMellow>> {
   const res = new Map<string, PosteurMellow>();
   const uniques = [...new Set(ids)];
-  for (let i = 0; i < uniques.length; i += 200) {
-    const { data, error } = await supabase.from("mellow_posteurs").select(COLONNES_POSTEUR).in("poster_id", uniques.slice(i, i + 200));
+  const payeurs = await lirePayeurs(supabase, uniques);
+  const aLire = [...new Set(uniques.map((id) => payeurs.get(id) ?? id))];
+  const comptes = new Map<string, PosteurMellow>();
+  for (let i = 0; i < aLire.length; i += 200) {
+    const { data, error } = await supabase.from("mellow_posteurs").select(COLONNES_POSTEUR).in("poster_id", aLire.slice(i, i + 200));
     if (error) throw new Error(`mellow_posteurs : ${error.message}`);
-    for (const m of (data ?? []) as PosteurMellow[]) res.set(m.poster_id, m);
+    for (const m of (data ?? []) as PosteurMellow[]) comptes.set(m.poster_id, m);
+  }
+  for (const id of uniques) {
+    const m = comptes.get(payeurs.get(id) ?? id);
+    if (m) res.set(id, m);
   }
   return res;
 }
@@ -297,7 +324,10 @@ export async function payerLignes(
       continue;
     }
     if (!opts.executer) {
-      res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "apercu", montant: l.montant, ...(bloque ? { blocages_a_relire: true } : {}) });
+      res.details.push({
+        cle: l.cle, poster_id: l.poster_id, etat: "apercu", montant: l.montant, ...(bloque ? { blocages_a_relire: true } : {}),
+        ...(m.poster_id !== l.poster_id ? { compte_mellow_de: m.poster_id } : {}),
+      });
       if (!bloque) res.total = arrondi(res.total + Number(l.montant));
       continue;
     }
@@ -317,7 +347,7 @@ export async function payerLignes(
       const blocages = await appelMellow<unknown[] | null>(
         "GET", `/customer/freelancers/check-task-requirements?taskUuid=${uuid}&freelancerUuid=${m.freelancer_uuid}`, undefined, coffre);
       if (Array.isArray(blocages) && blocages.length) {
-        await supabase.from("mellow_posteurs").update({ blocages, pret: false }).eq("poster_id", l.poster_id);
+        await supabase.from("mellow_posteurs").update({ blocages, pret: false }).eq("poster_id", m.poster_id);
         m.blocages = blocages;
         res.en_attente++;
         res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "bloque", blocages });
@@ -325,7 +355,7 @@ export async function payerLignes(
       }
       // Mellow ne voit plus de blocage : les anciens sont effacés tout de suite (quel que soit pret_at).
       if (bloque || (Array.isArray(m.blocages) && m.blocages.length)) {
-        await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", l.poster_id);
+        await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", m.poster_id);
         m.blocages = null;
       }
       engage += Number(l.montant);
@@ -333,8 +363,8 @@ export async function payerLignes(
       const maintenant = new Date().toISOString();
       await supabase.from("mellow_taches").update({ statut: "payee", payee_at: maintenant, erreur: null }).eq("id", l.id);
       // Payé : plus aucun blocage, prêt ; pret_at garde la première fois.
-      await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", l.poster_id);
-      await supabase.from("mellow_posteurs").update({ pret_at: maintenant }).eq("poster_id", l.poster_id).is("pret_at", null);
+      await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", m.poster_id);
+      await supabase.from("mellow_posteurs").update({ pret_at: maintenant }).eq("poster_id", m.poster_id).is("pret_at", null);
       res.payees++;
       res.total = arrondi(res.total + Number(l.montant));
     } catch (e) {

@@ -53,7 +53,7 @@ const STYLE: Record<"titre" | "script" | "texte" | "pastille", Style> = {
   texte: { police: POLICE.texte, taille: 36, pas: 1.3, min: 0.65, lignes: 5 },
 };
 
-type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok";
+type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok" | "anton" | "cond" | "condDemi";
 export type Zone = {
   id: string;
   type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou";
@@ -103,6 +103,8 @@ export type Zone = {
   pas?: number;
   /** La zone à effacer, si elle n'est pas `box` (le texte est écrit dans `box`). */
   efface?: [number, number, number, number];
+  /** `flou` : un flou doux de ce rayon (px), fondu sur ses bords, au lieu de pixels en carrés (une marque sur une photo). */
+  doux?: number;
   /** `calyra` et les textes : inclinaison en degrés (sa couverture penche de -2,5°). */
   rotation?: number;
 };
@@ -414,12 +416,44 @@ export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: stri
     // corrigée de l'écart de lumière mesuré sur l'anneau juste autour (15 à 22 px), puis fondue sur cet anneau.
     const [dx, dy] = recopie;
     const src = ctx.getImageData(x + dx, y + dy, l, h).data;
-    const coeur = dilate(lettre, l, h, 15);
-    const bord = dilate(lettre, l, h, 22);
-    const ec = [0, 0, 0];
-    let n = 0;
-    for (let k = 0; k < l * h; k++) if (bord[k] && !coeur[k]) { for (let c = 0; c < 3; c++) ec[c] += d[k * 4 + c] - src[k * 4 + c]; n++; }
-    for (let c = 0; c < 3; c++) ec[c] /= Math.max(1, n);
+    // Seulement ses vraies lettres : nettement plus claires que le sol autour (le tapis plus clair à droite n'en est pas une).
+    const vraies = new Uint8Array(l * h);
+    for (let k = 0; k < l * h; k++) if (lettre[k] && d[k * 4] + d[k * 4 + 1] + d[k * 4 + 2] - (f[k * 3] + f[k * 3 + 1] + f[k * 3 + 2]) > 150) vraies[k] = 1;
+    const coeur = dilate(vraies, l, h, 15);
+    const bord = dilate(vraies, l, h, 22);
+    // L'écart de lumière entre l'endroit et la copie, mesuré sur l'anneau autour (cases de 20 px), étendu de proche en proche
+    // aux cases sans anneau puis lissé : un champ doux, pas une seule moyenne (sa photo n'est pas éclairée pareil partout).
+    const C = 20, nx = Math.ceil(l / C), ny = Math.ceil(h / C);
+    const som = Array.from({ length: nx * ny }, () => [0, 0, 0, 0]);
+    for (let k = 0; k < l * h; k++) if (bord[k] && !coeur[k]) {
+      const q = Math.floor(Math.floor(k / l) / C) * nx + Math.floor((k % l) / C);
+      for (let c = 0; c < 3; c++) som[q][c] += d[k * 4 + c] - src[k * 4 + c];
+      som[q][3]++;
+    }
+    let champ: (number[] | null)[] = som.map((v) => (v[3] > 8 ? [v[0] / v[3], v[1] / v[3], v[2] / v[3]] : null));
+    for (let passe = 0; passe < nx + ny && champ.some((v) => !v); passe++) {
+      const avant = champ.slice();
+      for (let cy = 0; cy < ny; cy++) for (let cx = 0; cx < nx; cx++) {
+        if (avant[cy * nx + cx]) continue;
+        const vs = [[1, 0], [-1, 0], [0, 1], [0, -1]].map(([a2, b2]) => (cx + a2 >= 0 && cx + a2 < nx && cy + b2 >= 0 && cy + b2 < ny ? avant[(cy + b2) * nx + cx + a2] : null)).filter((v): v is number[] => !!v);
+        if (vs.length) champ[cy * nx + cx] = [0, 1, 2].map((c) => vs.reduce((t, v) => t + v[c], 0) / vs.length);
+      }
+    }
+    for (let r = 0; r < 3; r++) {
+      const avant = champ.slice();
+      champ = avant.map((v, q) => {
+        const cx = q % nx, cy = Math.floor(q / nx);
+        const vs = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]].map(([a2, b2]) => (cx + a2 >= 0 && cx + a2 < nx && cy + b2 >= 0 && cy + b2 < ny ? avant[(cy + b2) * nx + cx + a2] : null)).filter((w): w is number[] => !!w);
+        return vs.length ? [0, 1, 2].map((c) => vs.reduce((t, w) => t + w[c], 0) / vs.length) : v;
+      });
+    }
+    const cel = (cx: number, cy: number) => champ[Math.min(ny - 1, Math.max(0, cy)) * nx + Math.min(nx - 1, Math.max(0, cx))] ?? [0, 0, 0];
+    const ecart = (k: number) => {
+      const gy = (Math.floor(k / l) - C / 2) / C, y0 = Math.floor(gy), v = gy - y0;
+      const gx = ((k % l) - C / 2) / C, x0 = Math.floor(gx), u = gx - x0;
+      const a1 = cel(x0, y0), b1 = cel(x0 + 1, y0), c1 = cel(x0, y0 + 1), e1 = cel(x0 + 1, y0 + 1);
+      return [0, 1, 2].map((c) => (1 - u) * (1 - v) * a1[c] + u * (1 - v) * b1[c] + (1 - u) * v * c1[c] + u * v * e1[c]);
+    };
     // La distance (en px, jusqu'à 7) de chaque pixel de l'anneau au cœur : le fondu.
     const dist = new Float32Array(l * h).fill(99);
     for (let k = 0; k < l * h; k++) if (coeur[k]) dist[k] = 0;
@@ -434,6 +468,7 @@ export function effacerMasque(ctx: Ctx, [x, y, l, h]: Zone["box"], couleur: stri
     for (let k = 0; k < l * h; k++) {
       if (dist[k] > 7) continue;
       const a = 1 - dist[k] / 8;
+      const ec = ecart(k);
       for (let c = 0; c < 3; c++) d[k * 4 + c] = Math.round(a * (src[k * 4 + c] + ec[c]) + (1 - a) * d[k * 4 + c]);
     }
     ctx.putImageData(img, x, y);
@@ -559,6 +594,44 @@ async function caseCalyra(ctx: Ctx, [x, y, l, h]: Zone["box"], t: TexteCalyra, r
   ctx.restore();
 }
 
+/** Un flou doux (une marque sur une photo) : la zone floutée, fondue dans la photo sur ses bords (ellipse). */
+function flouterDoux(ctx: Ctx, [x, y, l, h]: Zone["box"], rayon: number) {
+  // Trois passes de flou en boîte (horizontal puis vertical) : proche d'un flou gaussien.
+  const m = rayon * 3;
+  const X = Math.max(0, x - m), Y = Math.max(0, y - m);
+  const W = Math.min(L, x + l + m) - X, Hh = Math.min(H, y + h + m) - Y;
+  const src = ctx.getImageData(X, Y, W, Hh).data;
+  let buf = new Float32Array(W * Hh * 3);
+  for (let k = 0; k < W * Hh; k++) for (let q = 0; q < 3; q++) buf[k * 3 + q] = src[k * 4 + q];
+  const passe = (horiz: boolean) => {
+    const out = new Float32Array(buf.length);
+    const n = horiz ? W : Hh, lignes = horiz ? Hh : W;
+    for (let a = 0; a < lignes; a++) for (let q = 0; q < 3; q++) {
+      const idx = (i: number) => ((horiz ? a * W + i : i * W + a) * 3 + q);
+      let somme = 0, cnt = 0;
+      for (let i = -rayon; i <= rayon; i++) if (i >= 0 && i < n) { somme += buf[idx(i)]; cnt++; }
+      for (let i = 0; i < n; i++) {
+        out[idx(i)] = somme / cnt;
+        const sort = i - rayon, entre = i + rayon + 1;
+        if (sort >= 0) { somme -= buf[idx(sort)]; cnt--; }
+        if (entre < n) { somme += buf[idx(entre)]; cnt++; }
+      }
+    }
+    buf = out;
+  };
+  for (let p = 0; p < 3; p++) { passe(true); passe(false); }
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  for (let j = 0; j < h; j++) for (let i = 0; i < l; i++) {
+    const u = (i - l / 2) / (l / 2), v = (j - h / 2) / (h / 2);
+    const r = Math.sqrt(u * u + v * v);
+    const a = r < 0.7 ? 1 : r > 1 ? 0 : (1 - r) / 0.3;
+    const k = (j * l + i) * 4;
+    const kb = ((y - Y + j) * W + (x - X + i)) * 3;
+    for (let q = 0; q < 3; q++) d[k + q] = Math.round(a * buf[kb + q] + (1 - a) * d[k + q]);
+  }
+  ctx.putImageData(img, x, y);
+}
 /** Une zone pixellisée : une marque lisible. */
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   const pas = 14;
@@ -638,7 +711,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       const [x, y, l, h] = b;
       if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     }
-    if (z.type === "flou") flouter(ctx, z.box);
+    if (z.type === "flou" && z.doux) flouterDoux(ctx, z.box, z.doux);
+    else if (z.type === "flou") flouter(ctx, z.box);
     else if (z.type === "calyra") continue;
     else if (z.masque) effacerMasque(ctx, z.efface ?? z.box, z.masque, z.dans, z.recopie);
     else if (z.lisse) effacerLisse(ctx, z.efface ?? z.box, z.lisse);
@@ -658,7 +732,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok } as const;
+    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok, anton: POLICE.anton, cond: POLICE.cond, condDemi: POLICE.condDemi } as const;
     // Paytone One seulement pour un titre et Nunito 800 pour un texte (fg-002) ; ses polices serif et Inter partout.
     const nomPolice = z.police === "rond" ? (z.type === "titre" ? POLICE.rond : base.police) : z.police === "noir" ? (z.type === "texte" ? POLICE.texteNoir : base.police) : z.police ? POL[z.police] : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
     espacementCourant = z.espacement ?? 0;
@@ -677,7 +751,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
     // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
-    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok] as string[];
+    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok, POLICE.anton, POLICE.cond, POLICE.condDemi] as string[];
     const capK = mesuree.includes(st.police) ? capitale(ctx, st.police) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";
@@ -738,9 +812,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
           ctx.strokeStyle = z.accent;
         } else fixe();
         if (z.ombre) {
-          ctx.shadowColor = "rgba(0,0,0,0.45)";
-          ctx.shadowBlur = r.taille * 0.12;
-          ctx.shadowOffsetY = r.taille * 0.03;
+          // Son texte blanc TikTok : un contour sombre net autour des lettres, puis une ombre douce.
+          ctx.save();
+          ctx.shadowColor = "rgba(0,0,0,0.35)";
+          ctx.shadowBlur = r.taille * 0.15;
+          ctx.strokeStyle = "rgba(20,10,25,0.85)";
+          ctx.lineWidth = r.taille * 0.09;
+          ctx.lineJoin = "round";
+          ctx.strokeText(sg.t, sx, ly);
+          ctx.restore();
         }
         ctx.fillText(sg.t, sx, ly);
         ctx.shadowColor = "transparent";

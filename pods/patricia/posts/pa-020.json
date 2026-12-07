@@ -1,0 +1,492 @@
+{
+ "id": "pa-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7456413280416894230",
+  "vues": 145600,
+  "publie_le": "2025-01-05",
+  "accroche": "Meilleurs exos triceps >>>>>"
+ },
+ "titre": {
+  "fr": "Meilleurs exos triceps",
+  "en": "Best triceps exercises",
+  "hu": "A legjobb tricepszgyakorlatok",
+  "sr": "Najbolje vežbe za triceps",
+  "it": "I migliori esercizi per i tricipiti",
+  "ro": "Top exerciții pentru triceps",
+  "pt-BR": "Melhores exercícios de tríceps"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance bras 💪\n\n#muscu #triceps #tricepsworkout #salledesport #pourtoi",
+  "en": "save it for your next arm day 💪\n\n#tricepsworkout #armday #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő karedzésedre 💪\n\n#tricepsz #karedzés #edzőterem #fitness #fyp",
+  "sr": "sačuvaj za sledeći trening ruku 💪\n\n#triceps #ruke #teretana #fitnes #fyp",
+  "it": "salvalo per il tuo prossimo allenamento braccia 💪\n\n#tricipiti #braccia #palestra #fitness #perte",
+  "ro": "salvează-l pentru următorul antrenament de brațe 💪\n\n#triceps #brate #sala #fitness #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de braço 💪\n\n#triceps #braco #academia #fitness #fyp"
+ },
+ "musique": {
+  "titre": "WHO WHAT",
+  "url": "https://www.tiktok.com/music/original-sound-7374531705413061418"
+ },
+ "notes": "Preuve : « Meilleurs exos triceps >>>>> » (145,6 k vues, 05/01/2025), dans les posts prouvés de la boîte. SANS IA : sa couverture et 3 de ses 4 exercices au pixel près (images/source/7456413280416894230) ; sa slide 3 est laissée (son titre touche la poulie). Ses titres sur deux lignes réécrits sur une ligne au-dessus du dessin (sa 2e ligne effacée, le dessin intact) ; ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues du palier 1 ; la marque des disques floutée. Page Calyra ajoutée en 3e, au milieu (« Des bras plus fermes ») ; l’appli Calyra estime les calories et les macros de l’assiette en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7456413280416894230/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456413280416894230",
+   "slide": 1
+  },
+  "images/source/7456413280416894230/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456413280416894230",
+   "slide": 2
+  },
+  "images/source/7456413280416894230/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456413280416894230",
+   "slide": 4
+  },
+  "images/source/7456413280416894230/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456413280416894230",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7456413280416894230/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      60,
+      1004,
+      960,
+      180
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "q": "Meilleurs exos triceps\n>>>>>"
+   },
+   "en": {
+    "q": "Best triceps exercises\n>>>>>"
+   },
+   "hu": {
+    "q": "A legjobb tricepszgyakorlatok\n>>>>>"
+   },
+   "sr": {
+    "q": "Najbolje vežbe za triceps\n>>>>>"
+   },
+   "it": {
+    "q": "I migliori esercizi per i tricipiti\n>>>>>"
+   },
+   "ro": {
+    "q": "Top exerciții pentru triceps\n>>>>>"
+   },
+   "pt-BR": {
+    "q": "Melhores exercícios de tríceps\n>>>>>"
+   }
+  },
+  {
+   "image": "images/source/7456413280416894230/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      462,
+      960,
+      80
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Barre au front"
+   },
+   "en": {
+    "t": "Skull crushers"
+   },
+   "hu": {
+    "t": "Homlokra engedés"
+   },
+   "sr": {
+    "t": "Francuski potisak"
+   },
+   "it": {
+    "t": "French press"
+   },
+   "ro": {
+    "t": "Extensii la frunte"
+   },
+   "pt-BR": {
+    "t": "Tríceps testa"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Des bras plus fermes",
+    "c": "tes triceps se renforcent avec l’entraînement et assez de protéines : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "Firmer arms",
+    "c": "your triceps get stronger with training and enough protein: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "Feszesebb karok",
+    "c": "a tricepszed edzéssel és elég fehérjével erősödik: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "Čvršće ruke",
+    "c": "triceps jača uz trening i dovoljno proteina: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "Braccia più sode",
+    "c": "i tricipiti si rinforzano con l’allenamento e abbastanza proteine: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Brațe mai ferme",
+    "c": "tricepșii se întăresc cu antrenament și destule proteine: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "Braços mais firmes",
+    "c": "seu tríceps fica mais forte com treino e proteína suficiente: o app Calyra estima as calorias e os macros do seu prato com uma foto só",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7456413280416894230/4.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      470,
+      500,
+      180,
+      48
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      466,
+      544,
+      74,
+      24
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      612,
+      540,
+      24,
+      12
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      1056,
+      400,
+      24,
+      220
+     ],
+     "efface": [
+      -40,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      424,
+      1000,
+      62
+     ],
+     "taille": 54
+    }
+   ],
+   "fr": {
+    "t": "Extension horizontale à la poulie"
+   },
+   "en": {
+    "t": "Cable triceps extension"
+   },
+   "hu": {
+    "t": "Csigás tricepsznyújtás"
+   },
+   "sr": {
+    "t": "Ekstenzija na sajli"
+   },
+   "it": {
+    "t": "Estensioni al cavo"
+   },
+   "ro": {
+    "t": "Extensii la helcometru"
+   },
+   "pt-BR": {
+    "t": "Tríceps na polia"
+   }
+  },
+  {
+   "image": "images/source/7456413280416894230/5.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      450,
+      508,
+      175,
+      40
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      452,
+      542,
+      168,
+      18
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      40,
+      448,
+      1000,
+      62
+     ],
+     "taille": 54
+    }
+   ],
+   "fr": {
+    "t": "Extension nuque avec haltère"
+   },
+   "en": {
+    "t": "Seated overhead dumbbell extension"
+   },
+   "hu": {
+    "t": "Tarkó mögötti nyújtás kézisúlyzóval"
+   },
+   "sr": {
+    "t": "Ekstenzija iza glave sa bučicom"
+   },
+   "it": {
+    "t": "Estensione dietro la nuca con manubrio"
+   },
+   "ro": {
+    "t": "Extensii la ceafă cu gantera"
+   },
+   "pt-BR": {
+    "t": "Tríceps francês com halter"
+   }
+  }
+ ]
+}

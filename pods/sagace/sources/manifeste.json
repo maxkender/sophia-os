@@ -102,8 +102,8 @@
     "url": "https://www.tiktok.com/music/original-sound-7229869367767485227"
    },
    "competences": "jongler, faire un avion en papier qui vole longtemps, le moonwalk, siffler avec les doigts, faire un backflip ; ABONNE-TOI en fin",
-   "statut": "a_faire",
-   "motif": "accroche déjà dans le label (sg-005, sg-001, sg-002/sg-004) : seulement en déclinaison depuis la boîte (ROUTINE §5.3)"
+   "statut": "fait",
+   "motif": "sg-076, livraison 8f668b51… du 07/12 (règle du 6/12 : refaire les posts prouvés)"
   },
   {
    "id": "7683955324025408801",
@@ -119,8 +119,8 @@
     "url": "https://www.tiktok.com/music/pull-up-7362000806738298897"
    },
    "competences": "arrêter de procrastiner, parler avec éloquence, dire non, ABONNE-TOI au milieu, gérer les conflits, comprendre les intérêts composés (même accroche que le post à 482 k, d'autres compétences)",
-   "statut": "a_faire",
-   "motif": "accroche déjà dans le label (sg-005, sg-001, sg-002/sg-004) : seulement en déclinaison depuis la boîte (ROUTINE §5.3)"
+   "statut": "fait",
+   "motif": "sg-077, livraison 38389444… du 07/12 (règle du 6/12 : refaire les posts prouvés)"
   },
   {
    "id": "7676494598587419937",
@@ -170,8 +170,8 @@
     "url": "https://www.tiktok.com/music/sonido-original-7637325514269838098"
    },
    "competences": "résoudre un Rubik's cube, faire une bonne première impression, faire un massage cardiaque, apprendre une langue rapidement, aiguiser un couteau ; « ENREGISTRE CE POST » en fin (ancienne couverture)",
-   "statut": "a_faire",
-   "motif": "accroche déjà dans le label (sg-005, sg-001, sg-002/sg-004) : seulement en déclinaison depuis la boîte (ROUTINE §5.3)"
+   "statut": "fait",
+   "motif": "sg-078, livraison e0e00792… du 07/12 (règle du 6/12 : refaire les posts prouvés)"
   },
   {
    "id": "7678300054616116512",
@@ -291,5 +291,10 @@
    "statut": "fait",
    "motif": "sg-019 (19/11, livraison ec3fb72f) : 8 langues, vidéos natives, 2 compétences ajoutées (Rubik's cube, partition), Sophia en étape 4, cta C « MUSCLER / SON ESPRIT »"
   }
- ]
+ ],
+ "posts_prouves": {
+  "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
+  "videos": false,
+  "releve_complet_le": "2026-12-06"
+ }
 }

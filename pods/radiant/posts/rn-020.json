@@ -1,0 +1,626 @@
+{
+ "id": "rn-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+  "vues": 291100,
+  "publie_le": "2026-11-08",
+  "accroche": "healthy food inspo"
+ },
+ "titre": {
+  "en": "healthy food inspo",
+  "hu": "egészséges ételek inspiráció",
+  "sr": "inspiracija za zdravu hranu",
+  "it": "ispirazione cibo sano",
+  "ro": "inspirație mâncare sănătoasă",
+  "pt-BR": "inspiração de comida saudável",
+  "tr": "sağlıklı beslenme ilhamı"
+ },
+ "legendes": {
+  "en": "#healthylife #healthyfoodinspo #healthyrecipeideas",
+  "hu": "#egészségeséletmód #ételinspiráció #egészségesreceptek",
+  "sr": "#zdravživot #inspiracijazahranu #zdravirecepti",
+  "it": "#vitasana #ispirazionecibo #ricettesane",
+  "ro": "#viatasanatoasa #inspiratiemancare #retetesanatoase",
+  "pt-BR": "#vidasaudavel #inspiracaodecomida #receitassaudaveis",
+  "tr": "#sağlıklıyaşam #yemekilhamı #sağlıklıtarifler"
+ },
+ "musique": {
+  "titre": "som original - Gym Infinity",
+  "url": "https://www.tiktok.com/music/som-original-gym-infinity-7696019674278562566"
+ },
+ "notes": "Remake de son post « healthy food inspo » (291,1 k vues, 08/11, dans les posts prouvés de l'OS) : la couverture en trois photos (tapis de course, ventre dans l'ombre, kiwis et pommes vertes) puis breakfast, lunch, dinner, snack : le nom du repas, une phrase courte, ses ingrédients en vignettes sans légende. SANS IA : ses 5 slides au pixel près, ses textes effacés par retouche et réécrits en Figtree / TikTok Sans dans les 7 langues ; la petite marque verticale du tapis de course du milieu effacée. Slide 6 AJOUTÉE : la page Calyra de rn-001.",
+ "images": {
+  "images/source/7705634958928399649/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+   "slide": 1
+  },
+  "images/source/7705634958928399649/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+   "slide": 2
+  },
+  "images/source/7705634958928399649/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+   "slide": 3
+  },
+  "images/source/7705634958928399649/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+   "slide": 4
+  },
+  "images/source/7705634958928399649/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@radiantnova7/photo/7705634958928399649",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7705634958928399649/1.jpg",
+   "zones": [
+    {
+     "id": "marque",
+     "type": "efface",
+     "box": [
+      457,
+      456,
+      20,
+      26
+     ],
+     "efface": "plein"
+    },
+    {
+     "id": "couv",
+     "type": "couverture",
+     "box": [
+      456,
+      873,
+      170,
+      172
+     ],
+     "ecrire": [
+      468,
+      885,
+      600,
+      300
+     ],
+     "align": "gauche",
+     "taille": 43.5,
+     "pas": 1.24
+    }
+   ],
+   "en": {
+    "couv": "healthy\nfood\ninspo"
+   },
+   "hu": {
+    "couv": "egészséges\nételek\ninspiráció"
+   },
+   "sr": {
+    "couv": "inspiracija\nza zdravu\nhranu"
+   },
+   "it": {
+    "couv": "ispirazione\ncibo\nsano"
+   },
+   "ro": {
+    "couv": "inspirație\nmâncare\nsănătoasă"
+   },
+   "pt-BR": {
+    "couv": "inspiração\nde comida\nsaudável"
+   },
+   "tr": {
+    "couv": "sağlıklı\nbeslenme\nilhamı"
+   }
+  },
+  {
+   "image": "images/source/7705634958928399649/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      293,
+      1257,
+      493,
+      100
+     ],
+     "ecrire": [
+      49,
+      1268,
+      980,
+      127
+     ],
+     "taille": 104,
+     "graisse": 700
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      69,
+      1367,
+      937,
+      74
+     ],
+     "ecrire": [
+      37,
+      1378,
+      1000,
+      136
+     ],
+     "taille": 57,
+     "pas": 1.1,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "breakfast:",
+    "s": "avocado toast, egg + pomegranate"
+   },
+   "hu": {
+    "t": "reggeli:",
+    "s": "avokádós pirítós, tojás + gránátalma"
+   },
+   "sr": {
+    "t": "doručak:",
+    "s": "tost sa avokadom, jaje + nar"
+   },
+   "it": {
+    "t": "colazione:",
+    "s": "avocado toast, uovo + melagrana"
+   },
+   "ro": {
+    "t": "mic dejun:",
+    "s": "pâine cu avocado, ou + rodie"
+   },
+   "pt-BR": {
+    "t": "café da manhã:",
+    "s": "torrada de abacate, ovo + romã"
+   },
+   "tr": {
+    "t": "kahvaltı:",
+    "s": "avokadolu tost, yumurta + nar"
+   }
+  },
+  {
+   "image": "images/source/7705634958928399649/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      385,
+      1247,
+      312,
+      96
+     ],
+     "ecrire": [
+      51,
+      1258,
+      980,
+      127
+     ],
+     "taille": 104,
+     "graisse": 700
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      123,
+      1350,
+      841,
+      73
+     ],
+     "ecrire": [
+      43,
+      1361,
+      1000,
+      136
+     ],
+     "taille": 57,
+     "pas": 1.1,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "lunch:",
+    "s": "steak, avocado + blueberries"
+   },
+   "hu": {
+    "t": "ebéd:",
+    "s": "steak, avokádó + áfonya"
+   },
+   "sr": {
+    "t": "ručak:",
+    "s": "stek, avokado + borovnice"
+   },
+   "it": {
+    "t": "pranzo:",
+    "s": "bistecca, avocado + mirtilli"
+   },
+   "ro": {
+    "t": "prânz:",
+    "s": "friptură, avocado + afine"
+   },
+   "pt-BR": {
+    "t": "almoço:",
+    "s": "bife, abacate + mirtilos"
+   },
+   "tr": {
+    "t": "öğle yemeği:",
+    "s": "biftek, avokado + yaban mersini"
+   }
+  },
+  {
+   "image": "images/source/7705634958928399649/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      359,
+      1259,
+      365,
+      100
+     ],
+     "ecrire": [
+      51,
+      1270,
+      980,
+      127
+     ],
+     "taille": 104,
+     "graisse": 700
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      56,
+      1372,
+      968,
+      69
+     ],
+     "ecrire": [
+      40,
+      1383,
+      1000,
+      129
+     ],
+     "taille": 54,
+     "pas": 1.1,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "dinner:",
+    "s": "chicken, sweet potato fries + broccoli"
+   },
+   "hu": {
+    "t": "vacsora:",
+    "s": "csirke, édesburgonya-hasáb + brokkoli"
+   },
+   "sr": {
+    "t": "večera:",
+    "s": "piletina, pomfrit od batata + brokoli"
+   },
+   "it": {
+    "t": "cena:",
+    "s": "pollo, patatine di patata dolce + broccoli"
+   },
+   "ro": {
+    "t": "cină:",
+    "s": "pui, cartofi dulci prăjiți + broccoli"
+   },
+   "pt-BR": {
+    "t": "jantar:",
+    "s": "frango, batata-doce frita + brócolis"
+   },
+   "tr": {
+    "t": "akşam yemeği:",
+    "s": "tavuk, tatlı patates kızartması + brokoli"
+   }
+  },
+  {
+   "image": "images/source/7705634958928399649/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      377,
+      1254,
+      315,
+      92
+     ],
+     "ecrire": [
+      44,
+      1265,
+      980,
+      127
+     ],
+     "taille": 104,
+     "graisse": 700
+    },
+    {
+     "id": "s",
+     "type": "titre",
+     "box": [
+      63,
+      1364,
+      959,
+      69
+     ],
+     "ecrire": [
+      42,
+      1375,
+      1000,
+      129
+     ],
+     "taille": 54,
+     "pas": 1.1,
+     "graisse": 700
+    }
+   ],
+   "en": {
+    "t": "snack:",
+    "s": "dates, peanut butter + dark chocolate"
+   },
+   "hu": {
+    "t": "nasi:",
+    "s": "datolya, mogyoróvaj + étcsokoládé"
+   },
+   "sr": {
+    "t": "užina:",
+    "s": "urme, puter od kikirikija + crna čokolada"
+   },
+   "it": {
+    "t": "spuntino:",
+    "s": "datteri, burro di arachidi + cioccolato fondente"
+   },
+   "ro": {
+    "t": "gustare:",
+    "s": "curmale, unt de arahide + ciocolată neagră"
+   },
+   "pt-BR": {
+    "t": "lanche:",
+    "s": "tâmaras, pasta de amendoim + chocolate amargo"
+   },
+   "tr": {
+    "t": "ara öğün:",
+    "s": "hurma, fıstık ezmesi + bitter çikolata"
+   }
+  },
+  {
+   "image": "page",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      245,
+      36,
+      590,
+      1020
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "c_t",
+     "type": "titre",
+     "box": [
+      60,
+      1112,
+      960,
+      140
+     ],
+     "taille": 108
+    },
+    {
+     "id": "c_p",
+     "type": "phrase",
+     "box": [
+      100,
+      1234,
+      880,
+      250
+     ],
+     "taille": 50,
+     "pas": 1.12
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      462,
+      1560,
+      156,
+      156
+     ]
+    },
+    {
+     "id": "c_n",
+     "type": "etiquette",
+     "box": [
+      290,
+      1760,
+      500,
+      80
+     ],
+     "taille": 38
+    }
+   ],
+   "en": {
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    },
+    "c_t": "How I track it",
+    "c_p": "I snap my plate in the Calyra app: it estimates the calories and macros for me.",
+    "c_n": "Calyra"
+   },
+   "hu": {
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    },
+    "c_t": "Így követem",
+    "c_p": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli helyettem a kalóriákat és a makrókat.",
+    "c_n": "Calyra"
+   },
+   "sr": {
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    },
+    "c_t": "Kako to pratim",
+    "c_p": "Slikam tanjir u aplikaciji Calyra: ona umesto mene proceni kalorije i makroe.",
+    "c_n": "Calyra"
+   },
+   "it": {
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    },
+    "c_t": "Come tengo il conto",
+    "c_p": "Fotografo il piatto nell’app Calyra: stima per me calorie e macro.",
+    "c_n": "Calyra"
+   },
+   "ro": {
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    },
+    "c_t": "Cum țin evidența",
+    "c_p": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile și macronutrienții.",
+    "c_n": "Calyra"
+   },
+   "pt-BR": {
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    },
+    "c_t": "Como eu acompanho",
+    "c_p": "Tiro uma foto do meu prato no app Calyra: ele estima as calorias e os macros pra mim.",
+    "c_n": "Calyra"
+   },
+   "tr": {
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    },
+    "c_t": "Nasıl takip ediyorum",
+    "c_p": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kalorileri ve makroları benim için tahmin ediyor.",
+    "c_n": "Calyra"
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "source_id": "am-o652",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "4543598e-1e93-4fa6-b145-c5bec6fba6bb",
+ "titre": "7 hábitos raros que mejoran tu vida más de lo que crees #habitos #hombres #disciplina #vida #rutina",
+ "musique_titre": "realization",
+ "musique_url": "https://www.tiktok.com/music/realization-7489031318131918849",
+ "inspirations": [
+  "4543598e-1e93-4fa6-b145-c5bec6fba6bb"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO V2, 06/12. Déclinaison G1 de la ligne 54 de la boîte (parent 4543598e, @jco.mindset). Accroche du parent mot pour mot. Même format qu'am-o214 : un hábito + une ligne, en espagnol (langue_source du parent). Nouvelle G1 de ce parent, items neufs. Items neufs, aucun du parent. reference_url du parent (1 à 8) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 06/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "54a9a1e0",
+   "texte_overlay": "7 hábitos raros que mejoran tu vida\nmás de lo que crees",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "9046a7e2",
+   "texte_overlay": "1. Termina la ducha con agua fría\n\nte despierta mejor que el café.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "48764bc7",
+   "texte_overlay": "2. Escribe tu día en una línea\n\nen un año tendrás un libro.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "52b12b63",
+   "texte_overlay": "3. Camina después de comer\n\n10 minutos bastan.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "522babb2",
+   "texte_overlay": "4. Pon el móvil en blanco y negro\n\nlo usarás mucho menos.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "fb6e9ae9",
+   "texte_overlay": "5. Aprende algo nuevo cada día\n\nel hábito que cambia a un hombre.",
+   "texte_sophia": "5. Aprende algo nuevo cada día\n\nen una app como la app Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "c774b55b",
+   "texte_overlay": "6. Cocina el domingo para la semana",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "8e6b490b",
+   "texte_overlay": "7. Acuéstate a la misma hora\n\ntodo empieza ahí.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7574927634266623239/8.jpg"
+  }
+ ]
+}

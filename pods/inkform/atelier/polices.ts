@@ -40,6 +40,20 @@ export const POLICE = {
   source: "IK Source Sans 3 Medium",
   sourceGras: "IK Source Sans 3 Bold",
   poppins: "IK Poppins ExtraBold",
+  /** Ses carnets en 9:16 (19/09) : titres au pinceau, notes manuscrites. */
+  pinceau: "IK Caveat Brush",
+  main: "IK Patrick Hand",
+  carnet: "IK Architects Daughter",
+  /** Ses fiches sur papier quadrillé (24/09) : Carlito (le dessin de Lato, avec tous les accents). */
+  carlito: "IK Carlito",
+  carlitoGras: "IK Carlito Bold",
+  /** Sa semaine « salle / maison » (10/10) : Oswald pour ses titres, Nunito Sans pour ses listes, ses accroches en Nunito Sans italique. */
+  oswald600: "IK Oswald SemiBold",
+  oswald700: "IK Oswald Bold",
+  nunito600: "IK Nunito Sans SemiBold",
+  nunitoItal: "IK Nunito Sans SemiBold Italic",
+  nunitoItalGras: "IK Nunito Sans ExtraBold Italic",
+  source600: "IK Source Sans 3 SemiBold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -64,5 +78,16 @@ const fichiers: Record<string, string> = {
   [POLICE.source]: "SourceSans3-500.ttf",
   [POLICE.sourceGras]: "SourceSans3-700.ttf",
   [POLICE.poppins]: "Poppins-800.ttf",
+  [POLICE.pinceau]: "CaveatBrush-400.ttf",
+  [POLICE.main]: "PatrickHand-400.ttf",
+  [POLICE.carnet]: "ArchitectsDaughter-400.ttf",
+  [POLICE.carlito]: "Carlito-400.ttf",
+  [POLICE.carlitoGras]: "Carlito-700.ttf",
+  [POLICE.oswald600]: "Oswald-600.ttf",
+  [POLICE.oswald700]: "Oswald-700.ttf",
+  [POLICE.nunito600]: "NunitoSans-600.ttf",
+  [POLICE.nunitoItal]: "NunitoSans-600i.ttf",
+  [POLICE.nunitoItalGras]: "NunitoSans-800i.ttf",
+  [POLICE.source600]: "SourceSans3-600.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

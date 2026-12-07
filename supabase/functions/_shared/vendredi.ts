@@ -86,9 +86,18 @@ export interface Seuils {
   fidele_semaines: number;
   ventre_mou_part: number;
   ventre_mou_posts_min: number;
+  /** 05/12 (Max) : médiane 28 j à partir de laquelle une série de posts bas n'est pas un kill (schéma de virales). */
+  moyenne_haute: number;
+  /** 05/12 (Max) : vues d'un post viral ; un viral parmi les derniers relevés = compte vivant. */
+  viral_vues: number;
+  /** 05/12 (Max) : en dessous de ce nombre de posts bas d'affilée, le shadowban est ponctuel. */
+  ponctuel_posts: number;
 }
 
-export const SEUILS_DEFAUT: Seuils = { shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5 };
+export const SEUILS_DEFAUT: Seuils = {
+  shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5,
+  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6,
+};
 
 export interface Classement {
   categorie: Categorie;
@@ -113,7 +122,28 @@ export function lireSeuils(v: unknown): Seuils {
     const x = Number(o[k]);
     return Number.isFinite(x) && x > 0 ? x : SEUILS_DEFAUT[k];
   };
-  return { shadowban_vues: n("shadowban_vues"), fidele_semaines: n("fidele_semaines"), ventre_mou_part: n("ventre_mou_part"), ventre_mou_posts_min: n("ventre_mou_posts_min") };
+  return {
+    shadowban_vues: n("shadowban_vues"), fidele_semaines: n("fidele_semaines"), ventre_mou_part: n("ventre_mou_part"),
+    ventre_mou_posts_min: n("ventre_mou_posts_min"), moyenne_haute: n("moyenne_haute"), viral_vues: n("viral_vues"),
+    ponctuel_posts: n("ponctuel_posts"),
+  };
+}
+
+/**
+ * 05/12 (Max) : « il ne faut pas kill quelqu'un si sa moyenne est haute car il peut y avoir un schéma comme ça
+ * [beaucoup de posts à ~100 vues et des virales à 3K, 32K, 83K] ; regarder l'ancienneté du dernier post viral et si le
+ * shadowban est juste ponctuel ». La raison de garder le compte, ou null si la série basse est un vrai shadowban.
+ */
+export function shadowbanPonctuel(e: Pick<EntreeVendredi, "derniers" | "med28" | "max28">, s: Seuils): string | null {
+  if (e.med28 !== null && e.med28 >= s.moyenne_haute) {
+    return `médiane 28 j haute (${e.med28} vues${e.max28 ? `, meilleur post ${e.max28}` : ""})`;
+  }
+  const viral = e.derniers.find((p) => Number(p.vues) >= s.viral_vues);
+  if (viral) return `post viral récent (${viral.vues} vues le ${viral.jour})`;
+  let serie = 0;
+  while (serie < e.derniers.length && Number(e.derniers[serie]!.vues) < s.shadowban_vues) serie++;
+  if (serie < s.ponctuel_posts && serie < e.derniers.length) return `seulement ${serie} posts bas d'affilée`;
+  return null;
 }
 
 /** Shadowban : les 4 derniers posts relevés (48 h ou plus) tous sous le seuil. */
@@ -228,6 +258,14 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
   // a. Shadowban.
   if (estShadowban(e, s.shadowban_vues)) {
     const vues = e.derniers.slice(0, 4).map((p) => p.vues).join(", ");
+    const ponctuel = shadowbanPonctuel(e, s);
+    if (ponctuel) {
+      return {
+        categorie: "shadowban", decision: "keep",
+        raison: `Posts bas (${vues} vues) mais shadowban ponctuel : ${ponctuel} ; on garde et on revoit la semaine prochaine`,
+        drapeaux: [...drapeaux, "shadowban_ponctuel"],
+      };
+    }
     if (estFidele(e, s) && chuteRecente(e, s.shadowban_vues, lundi)) {
       if (e.recreations === 0) {
         return { categorie: "shadowban", decision: "recreate", raison: `Shadowban récent (4 derniers posts : ${vues} vues) chez un posteur fidèle : nouveau compte`, drapeaux };

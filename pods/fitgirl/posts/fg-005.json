@@ -1,0 +1,750 @@
+{
+ "id": "fg-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+  "vues": 13700,
+  "publie_le": "2026-11-04",
+  "accroche": "your back will NOT get defined until you understand this"
+ },
+ "titre": {
+  "en": "your back will NOT get defined until you understand this",
+  "hu": "nem lesz formás a hátad, amíg ezt meg nem érted",
+  "sr": "leđa ti neće biti definisana dok ne shvatiš ovo",
+  "it": "la schiena non si definirà finché non capisci questo",
+  "ro": "spatele nu se va defini până nu înțelegi asta",
+  "pt-BR": "suas costas não vão definir até você entender isso",
+  "tr": "bunu anlayana kadar sırtın belirginleşmeyecek"
+ },
+ "legendes": {
+  "en": "upper AND lower back, every week 🤍 save it for back day\n\n#backworkout #fitgirl #gymtok #womenwholift #backday",
+  "hu": "felső ÉS alsó hát, minden héten 🤍 mentsd el a hátnapra\n\n#hátedzés #edzés #fitness #edzőterem #fitlány",
+  "sr": "gornji I donji deo leđa, svake nedelje 🤍 sačuvaj za trening leđa\n\n#leđa #trening #teretana #fitness #fitgirl",
+  "it": "parte alta E bassa, ogni settimana 🤍 salvalo per il giorno schiena\n\n#schiena #allenamento #palestra #fitness #gymgirl",
+  "ro": "spatele de sus ȘI de jos, în fiecare săptămână 🤍 salvează pentru ziua de spate\n\n#spate #antrenament #sala #fitness #gymgirl",
+  "pt-BR": "costas altas E lombar, toda semana 🤍 salva pro treino de costas\n\n#costas #treinofeminino #academia #fitness #treino",
+  "tr": "üst VE alt sırt, her hafta 🤍 sırt günü için kaydet\n\n#sırtantrenmanı #antrenman #spor #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7637438662204672776"
+ },
+ "notes": "Son post « your back will NOT get defined until you understand this » (13700 vues, 2026-11-04), 4 slides, même format que fg-004 : sa couverture photo (2:3 recadrée, `npm run reprendre -- 7704147321847647519 --remplir 1`), son texte blanc effacé sur le sol et réécrit, la virgule de sa basket floutée ; ses planches d'anatomie et ses notes iPhone (Inter), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées de sa slide 4 (ses 3 conseils, la dernière). La slide Calyra est sa slide 3 (ses listes), complétée dans sa page blanche : la vraie capture de l'appli et le témoignage « tracking my plates with the Calyra app ».",
+ "images": {
+  "images/siennes/7704147321847647519/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+   "slide": 1
+  },
+  "images/siennes/7704147321847647519/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+   "slide": 2
+  },
+  "images/siennes/7704147321847647519/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+   "slide": 3
+  },
+  "images/siennes/7704147321847647519/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704147321847647519",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7704147321847647519/1.jpg",
+   "zones": [
+    {
+     "id": "titre_l2",
+     "type": "efface",
+     "box": [
+      150,
+      672,
+      800,
+      70
+     ],
+     "masque": "#FFFFFF",
+     "recopie": [
+      0,
+      -150
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "tiktok",
+     "couleur": "#FFFFFF",
+     "ombre": true,
+     "box": [
+      60,
+      598,
+      960,
+      140
+     ],
+     "lignes": 2,
+     "pas": 1.24,
+     "taille": 52.6,
+     "masque": "#FFFFFF",
+     "recopie": [
+      0,
+      -170
+     ],
+     "efface": [
+      80,
+      590,
+      920,
+      82
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "doux": 9,
+     "box": [
+      806,
+      1030,
+      106,
+      184
+     ]
+    }
+   ],
+   "en": {
+    "titre": "your back will NOT get defined\nuntil you understand this"
+   },
+   "hu": {
+    "titre": "NEM lesz formás a hátad,\namíg ezt meg nem érted"
+   },
+   "sr": {
+    "titre": "leđa ti NEĆE biti definisana\ndok ne shvatiš ovo"
+   },
+   "it": {
+    "titre": "la schiena NON si definirà\nfinché non capisci questo"
+   },
+   "ro": {
+    "titre": "spatele NU se va defini\npână nu înțelegi asta"
+   },
+   "pt-BR": {
+    "titre": "suas costas NÃO vão definir\naté você entender isso"
+   },
+   "tr": {
+    "titre": "bunu anlayana kadar sırtın\nASLA belirginleşmeyecek"
+   }
+  },
+  {
+   "image": "images/siennes/7704147321847647519/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      128,
+      112,
+      900,
+      66
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 72.2,
+     "masque": "#0E0E0E",
+     "efface": [
+      122,
+      108,
+      560,
+      74
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      128,
+      1026,
+      900,
+      66
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 71.3,
+     "masque": "#0E0E0E",
+     "efface": [
+      122,
+      1022,
+      560,
+      74
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      582,
+      486,
+      494,
+      52
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 38.2,
+     "masque": "#0E0E0E",
+     "efface": [
+      576,
+      482,
+      492,
+      60
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      619,
+      1500,
+      457,
+      54
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 41.3,
+     "masque": "#0E0E0E",
+     "efface": [
+      613,
+      1496,
+      455,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "t1": "UPPER BACK",
+    "t2": "LOWER BACK",
+    "l1": "Rhomboids + Mid-Traps",
+    "l2": "Spinal erectors"
+   },
+   "hu": {
+    "t1": "FELSŐ HÁT",
+    "t2": "ALSÓ HÁT",
+    "l1": "Rombusz + középső csuklyás",
+    "l2": "Gerincfeszítők"
+   },
+   "sr": {
+    "t1": "GORNJI DEO LEĐA",
+    "t2": "DONJI DEO LEĐA",
+    "l1": "Romboidni + srednji trapez",
+    "l2": "Ispravljači kičme"
+   },
+   "it": {
+    "t1": "PARTE ALTA",
+    "t2": "PARTE BASSA",
+    "l1": "Romboidi + trapezio medio",
+    "l2": "Erettori spinali"
+   },
+   "ro": {
+    "t1": "SPATELE SUPERIOR",
+    "t2": "SPATELE INFERIOR",
+    "l1": "Romboizi + trapez mijlociu",
+    "l2": "Erectori spinali"
+   },
+   "pt-BR": {
+    "t1": "COSTAS ALTAS",
+    "t2": "LOMBAR",
+    "l1": "Romboides + trapézio médio",
+    "l2": "Eretores da espinha"
+   },
+   "tr": {
+    "t1": "ÜST SIRT",
+    "t2": "BEL BÖLGESİ",
+    "l1": "Romboidler + orta trapez",
+    "l2": "Omurga dikleştiricileri"
+   }
+  },
+  {
+   "image": "images/siennes/7704147321847647519/3.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      40,
+      320,
+      1000,
+      1380
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "h1",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#0E0E0E",
+     "box": [
+      82,
+      325,
+      918,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 42.7
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      385,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      441,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "a3",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      497,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "h2",
+     "type": "texte",
+     "police": "sansDemi",
+     "couleur": "#0E0E0E",
+     "box": [
+      82,
+      692,
+      918,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 42.7
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      748,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      804,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "b3",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#0E0E0E",
+     "box": [
+      112,
+      860,
+      888,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 37.7
+    },
+    {
+     "id": "titre2",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      82,
+      966,
+      940,
+      110
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.2,
+     "taille": 42.7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      82,
+      1090,
+      290,
+      600
+     ]
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "sans",
+     "policeAccent": "sansGras",
+     "couleur": "#0E0E0E",
+     "accent": "#0E0E0E",
+     "box": [
+      404,
+      1100,
+      620,
+      590
+     ],
+     "lignes": 12,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.36,
+     "taille": 37.7
+    }
+   ],
+   "en": {
+    "h1": "UPPER BACK",
+    "a1": "- Seated cable row",
+    "a2": "- Face pulls",
+    "a3": "- Chest-supported T-bar row",
+    "h2": "LOWER BACK",
+    "b1": "- Romanian deadlift",
+    "b2": "- Back extensions",
+    "b3": "- Superman hold",
+    "titre2": "THE PART NOBODY TELLS YOU",
+    "p": "Muscle is built from what you eat: without enough protein, your back won't firm up. What actually changed things for me: tracking my plates with the *Calyra app.* One photo, and I know if I ate enough protein.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h1": "FELSŐ HÁT",
+    "a1": "- Ülő kábeles evezés",
+    "a2": "- Face pull",
+    "a3": "- Mellkastámaszos T-rúd evezés",
+    "h2": "ALSÓ HÁT",
+    "b1": "- Román felhúzás",
+    "b2": "- Hátfeszítés",
+    "b3": "- Szupermen tartás",
+    "titre2": "AMIT SENKI NEM MOND EL",
+    "p": "Az izom abból épül, amit megeszel: elég fehérje nélkül a hátad nem lesz feszes. Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat. Egy fotó, és tudom, ettem-e elég fehérjét.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h1": "GORNJI DEO LEĐA",
+    "a1": "- Veslanje na sajli u sedu",
+    "a2": "- Face pull",
+    "a3": "- T-šipka s osloncem za grudi",
+    "h2": "DONJI DEO LEĐA",
+    "b1": "- Rumunsko mrtvo dizanje",
+    "b2": "- Hiperekstenzije",
+    "b3": "- Supermen izdržaj",
+    "titre2": "ONO ŠTO TI NIKO NE KAŽE",
+    "p": "Mišić se gradi od onoga što jedeš: bez dovoljno proteina leđa se neće učvrstiti. Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.* Jedna fotografija i znam da li sam unela dovoljno proteina.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h1": "PARTE ALTA",
+    "a1": "- Pulley basso",
+    "a2": "- Face pull",
+    "a3": "- T-bar row con appoggio",
+    "h2": "PARTE BASSA",
+    "b1": "- Stacco rumeno",
+    "b2": "- Iperestensioni",
+    "b3": "- Superman",
+    "titre2": "QUELLO CHE NESSUNO TI DICE",
+    "p": "Il muscolo si costruisce con quello che mangi: senza abbastanza proteine la schiena non si tonifica. Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.* Una foto, e so se ho mangiato abbastanza proteine.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h1": "SPATELE SUPERIOR",
+    "a1": "- Ramat la cablu din șezut",
+    "a2": "- Face pull",
+    "a3": "- Ramat T-bar cu sprijin",
+    "h2": "SPATELE INFERIOR",
+    "b1": "- Îndreptări românești",
+    "b2": "- Hiperextensii",
+    "b3": "- Superman static",
+    "titre2": "CE NU-ȚI SPUNE NIMENI",
+    "p": "Mușchiul se construiește din ce mănânci: fără destule proteine, spatele nu se tonifică. Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.* O poză și știu dacă am mâncat destule proteine.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h1": "COSTAS ALTAS",
+    "a1": "- Remada sentada na polia",
+    "a2": "- Face pull",
+    "a3": "- Remada cavalinho apoiada",
+    "h2": "LOMBAR",
+    "b1": "- Stiff",
+    "b2": "- Extensão lombar",
+    "b3": "- Super-homem isométrico",
+    "titre2": "O QUE NINGUÉM TE CONTA",
+    "p": "O músculo é feito do que você come: sem proteína suficiente, as costas não firmam. O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.* Uma foto e eu sei se comi proteína suficiente.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "h1": "ÜST SIRT",
+    "a1": "- Oturarak kablo row",
+    "a2": "- Face pull",
+    "a3": "- Göğüs destekli T-bar row",
+    "h2": "BEL BÖLGESİ",
+    "b1": "- Romanian deadlift",
+    "b2": "- Sırt ekstansiyonu",
+    "b3": "- Superman tutuşu",
+    "titre2": "KİMSENİN SÖYLEMEDİĞİ",
+    "p": "Kas, yediklerinden yapılır: yeterli protein olmadan sırtın sıkılaşmaz. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek. Bir fotoğraf ve yeterince protein yiyip yemediğimi biliyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7704147321847647519/4.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      40,
+      190,
+      1000,
+      1540
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "sansGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      79,
+      200,
+      940,
+      190
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.2,
+     "taille": 51.5
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "sans",
+     "policeAccent": "sansGras",
+     "couleur": "#0E0E0E",
+     "accent": "#0E0E0E",
+     "box": [
+      80,
+      450,
+      940,
+      1260
+     ],
+     "lignes": 22,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.3,
+     "taille": 37.3
+    }
+   ],
+   "en": {
+    "titre": "If you want your whole back to look firm, not just one part, take note of these 3 things:",
+    "p": "*1- Don't only train the upper back.* Your lower back needs direct work too if you want it to tone up.\n\n*2- Keep good form* on lower back exercises. A controlled movement protects your lower spine while strengthening it.\n\n*3- Split the work between both areas* every week. You already know which exercises hit each one.\n\nSave this for your next back day."
+   },
+   "hu": {
+    "titre": "Ha azt akarod, hogy az egész hátad feszes legyen, ne csak egy része, jegyezd meg ezt a 3 dolgot:",
+    "p": "*1- Ne csak a felső hátat edzd.* Az alsó hátnak is kell célzott munka, ha feszesebbé akarod tenni.\n\n*2- Figyelj a technikára* az alsó hátas gyakorlatoknál. A kontrollált mozgás erősíti és védi is a gerinced alsó részét.\n\n*3- Oszd el a munkát a két terület között* minden héten. Már tudod, melyik gyakorlat melyiket dolgoztatja.\n\nMentsd el a következő hátnapra."
+   },
+   "sr": {
+    "titre": "Ako želiš da ti cela leđa budu čvrsta, a ne samo jedan deo, zapamti ove 3 stvari:",
+    "p": "*1- Ne treniraj samo gornji deo leđa.* I donjem delu treba direktan rad ako želiš da ga zategneš.\n\n*2- Pazi na tehniku* kod vežbi za donji deo leđa. Kontrolisan pokret štiti donji deo kičme dok ga jačaš.\n\n*3- Podeli rad između oba dela* svake nedelje. Već znaš koje vežbe gađaju koji deo.\n\nSačuvaj za sledeći trening leđa."
+   },
+   "it": {
+    "titre": "Se vuoi tutta la schiena tonica, non solo una parte, segnati queste 3 cose:",
+    "p": "*1- Non allenare solo la parte alta.* Anche la parte bassa ha bisogno di lavoro diretto se vuoi tonificarla.\n\n*2- Cura la tecnica* negli esercizi per la parte bassa. Un movimento controllato protegge la zona lombare mentre la rinforzi.\n\n*3- Dividi il lavoro tra le due zone* ogni settimana. Sai già quali esercizi colpiscono ciascuna.\n\nSalvalo per il prossimo allenamento schiena."
+   },
+   "ro": {
+    "titre": "Dacă vrei tot spatele ferm, nu doar o parte, notează aceste 3 lucruri:",
+    "p": "*1- Nu antrena doar spatele superior.* Și partea de jos are nevoie de lucru direct dacă vrei s-o tonifici.\n\n*2- Păstrează tehnica bună* la exercițiile pentru spatele inferior. O mișcare controlată îți protejează zona lombară în timp ce o întărești.\n\n*3- Împarte lucrul între cele două zone* în fiecare săptămână. Știi deja ce exerciții lucrează fiecare zonă.\n\nSalvează pentru următoarea zi de spate."
+   },
+   "pt-BR": {
+    "titre": "Se você quer as costas inteiras firmes, não só uma parte, anota essas 3 coisas:",
+    "p": "*1- Não treine só a parte alta.* A lombar também precisa de trabalho direto se você quer firmar.\n\n*2- Mantenha a boa técnica* nos exercícios de lombar. Um movimento controlado protege a coluna enquanto fortalece.\n\n*3- Divida o trabalho entre as duas áreas* toda semana. Você já sabe quais exercícios trabalham cada uma.\n\nSalva pro próximo treino de costas."
+   },
+   "tr": {
+    "titre": "Sırtının sadece bir kısmı değil tamamı sıkı görünsün istiyorsan, şu 3 şeyi not al:",
+    "p": "*1- Sadece üst sırtı çalıştırma.* Sıkılaşmasını istiyorsan bel bölgen de doğrudan çalışmaya ihtiyaç duyar.\n\n*2- Formunu koru:* bel egzersizlerinde kontrollü bir hareket, omurganın alt kısmını güçlendirirken korur.\n\n*3- İşi iki bölge arasında böl,* her hafta. Hangi egzersizin hangi bölgeyi çalıştırdığını zaten biliyorsun.\n\nBir sonraki sırt günün için kaydet."
+   }
+  }
+ ]
+}

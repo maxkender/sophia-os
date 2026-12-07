@@ -45,7 +45,12 @@ Sophia app ». Le pod livre en 9 langues depuis le 15/11 : en, fr, de, it, tr, p
 | hu | tanulj, aztán görgess | (Sophia-szerű appok) |
 | hr | uči, pa skrolaj | (appovi poput Sophie) |
 | ro | învață, apoi dă scroll | (aplicații ca Sophia) |
-| sr | uči, pa skroluj | (aplikacije poput Sophie) |
+| sr | uči, pa skroluj | (appovi kao Sophia) |
+| lv | mācies, tad skrollē | (lietotnes kā Sophia) |
+| sk | uč sa, potom scrolluj | (appky ako Sophia) |
+| el | μάθε, μετά σκρόλα | (apps σαν τη Sophia) |
+| cs | uč se, pak scrolluj | (appky jako Sophia) |
+| fi | opi, sitten skrollaa | (appit kuten Sophia) |
 
 Jusqu'au 4/11 : l'élément UnSwipe, « delete short-videos (UnSwipe app) ».
 Plus jamais UnSwipe dans un rendu.

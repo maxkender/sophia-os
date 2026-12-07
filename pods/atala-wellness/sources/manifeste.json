@@ -177,5 +177,10 @@
    "url": "https://www.tiktok.com/@healthy_with_emma6/video/7698619728771681568"
   }
  ],
- "veille_23_11": "Veille du 23/11 (Apify) : aucun diaporama neuf depuis le 23/10 (dernier post : une vidéo le 06/11, 835 vues). Ses deux posts les plus vus, absents de l'import du 19/11 : « 6 habitudes wellness qui font leur effet au bout d'une semaine » (167,9 k, 22/09) et « ces habitudes que j'ai volées aux filles toujours parfaites » (155,5 k, 11/10), au format photo plein cadre avec le texte blanc posé dessus (pas le format notes). Accroche null : pas encore relevée."
+ "veille_23_11": "Veille du 23/11 (Apify) : aucun diaporama neuf depuis le 23/10 (dernier post : une vidéo le 06/11, 835 vues). Ses deux posts les plus vus, absents de l'import du 19/11 : « 6 habitudes wellness qui font leur effet au bout d'une semaine » (167,9 k, 22/09) et « ces habitudes que j'ai volées aux filles toujours parfaites » (155,5 k, 11/10), au format photo plein cadre avec le texte blanc posé dessus (pas le format notes). Accroche null : pas encore relevée.",
+ "posts_prouves": {
+  "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
+  "videos": false,
+  "releve_complet_le": "2026-12-06"
+ }
 }

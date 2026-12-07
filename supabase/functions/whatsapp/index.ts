@@ -62,7 +62,7 @@ import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whats
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
 import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
-import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_SLACK_V3, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
   traduireModele,
@@ -92,6 +92,8 @@ Deno.serve(async (request) => {
       case "soumettre_modele_mellow": return json(await soumettreModelesV2(db, [MODELE_MELLOW_SETUP]));
       // 04/12 (relances v2) : soumet à Meta les 4 modèles des relances v2, sur l'OK de Max. Rien n'est envoyé à personne.
       case "soumettre_modeles_relances_v2": return json(await soumettreModelesV2(db, MODELES_RELANCES_V2));
+      // 05/12 : les modèles « _v3 » au bouton Slack stable (MODELES_SLACK_V3), seulement sur l'OK de Max.
+      case "soumettre_modeles_slack_v3": return json(await soumettreModelesV2(db, MODELES_SLACK_V3));
       case "soumettre_traductions": return json(await soumettreTraductions(db, body));
       // 04/12 (Max) : la conversation WhatsApp directe avec Max (max.ts), derrière ses réglages éteints par défaut.
       case "max_problemes": return json(await maxProblemes(db, body.simuler === true));

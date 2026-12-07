@@ -1,3 +1,13 @@
 {
- "_note": "Images Seedream gardées pour un post à venir, avec leur origine. (Le programme dos est parti le 03/12 en my-010 : ses images en sont sorties.)"
+ "_note": "Images Seedream gardées pour un post à venir, avec leur origine (06/12 : un programme cuisses / intérieur des cuisses, en attente de planches anatomiques justes pour les adducteurs et les quadriceps).",
+ "images/exercices/cuisses-ischios.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seen exactly from BEHIND, standing, feet slightly apart, cropped from the waist to the feet, anatomy chart view of the legs. ONLY the hamstrings on the back of both thighs are red. Everything else grey. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ },
+ "images/exercices/machine-adducteurs-3d.jpg": {
+  "source": "généré (fal)",
+  "modele": "seedream_v4",
+  "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated in a plain hip adductor machine, legs pressing the pads together toward the middle, front view, ONLY the inner thighs (adductors) in red. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+ }
 }

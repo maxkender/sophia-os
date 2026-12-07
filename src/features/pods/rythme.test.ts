@@ -11,7 +11,8 @@ describe("fiche d'un podz", () => {
     expect(dossierPod("originaux_plony")).toBe("plony");
     expect(dossierPod("page_blanche")).toBe("page-blanche");
     expect(parJourVoie1("originaux_alpha_male")).toBeGreaterThan(0);
-    expect(parJourVoie1("remakes_kaja")).toBeNull();
+    expect(parJourVoie1("remakes_kaja")).toBe(0);
+    expect(parJourVoie1("remakes_kai")).toBeNull();
   });
 
   it("écrit le changement de rythme et trie les langues", () => {

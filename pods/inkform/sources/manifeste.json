@@ -68,7 +68,8 @@
    "musique": {
     "titre": "original sound",
     "id": "7617263443481086751"
-   }
+   },
+   "remake": "ik-005 (déposé le 05/12, full test, 9:16)"
   },
   {
    "rang": 5,
@@ -84,7 +85,8 @@
    "musique": {
     "titre": "original sound - artchive.",
     "id": "7674846079052942098"
-   }
+   },
+   "remake": "ik-007 (déposé le 07/12, remake, 3:4)"
   },
   {
    "rang": 6,
@@ -117,7 +119,8 @@
    "musique": {
     "titre": "Training Day",
     "id": "7674368741140531981"
-   }
+   },
+   "remake": "ik-006 (déposé le 06/12, full test, 9:16)"
   },
   {
    "rang": 8,
@@ -151,5 +154,10 @@
     "id": "7704045227501275917"
    }
   }
- ]
+ ],
+ "posts_prouves": {
+  "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
+  "videos": true,
+  "releve_complet_le": "2026-12-06"
+ }
 }

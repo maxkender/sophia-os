@@ -754,3 +754,92 @@ export async function listerRattrapage(pod: string): Promise<CommandeRattrapage[
   if (error) throw error;
   return ((data ?? []) as CommandeRattrapage[]).map((c) => ({ ...c, langues: c.langues ?? [] }));
 }
+
+// ---------------------------------------------------------------------------
+// Les remakes d'abord (0986, fonction SQL `podz_remakes`) : les posts prouvés des comptes modèles
+// ---------------------------------------------------------------------------
+
+/**
+ * L'état des remakes d'un podz :
+ *   - remakes : il reste assez de posts prouvés à refaire ;
+ *   - alerte : il en reste peu, le podz passera bientôt aux full tests ;
+ *   - full_test : il n'en reste plus, le podz fait des full tests ;
+ *   - sans_modele : aucun post de ses comptes modèles n'est relevé.
+ */
+export type EtatRemakes = "remakes" | "alerte" | "full_test" | "sans_modele";
+
+const ETATS_REMAKES: readonly EtatRemakes[] = ["remakes", "alerte", "full_test", "sans_modele"];
+
+/** Un podz actif et les posts prouvés de ses comptes modèles (`podz_remakes`, une ligne par podz). */
+export interface RemakesPod {
+  pod: string;
+  /** 1 : podz d'originaux (texte + banque) ; 2 : podz de remakes (images finies). */
+  voie: number;
+  modeles: string[];
+  /** Les posts de ses comptes modèles à 10 k vues ou plus, du genre que le podz refait. */
+  prouves: number;
+  /** Déjà refaits par le podz. */
+  refaits: number;
+  /** Déjà dans le label du podz (venus de l'import) : rien à refaire. */
+  importes: number;
+  /** Écartés : ils ne seront pas refaits. */
+  ecartes: number;
+  /** Prouvés, ni refaits, ni dans le label, ni écartés : à refaire. */
+  restants: number;
+  /** Dont publiés ces 60 derniers jours : les plus rentables à refaire. */
+  restants_recents: number;
+  restants_50k: number;
+  /** Ses livraisons par jour sur 7 jours. */
+  par_jour: number | null;
+  /** restants / par_jour ; nul sans rythme. */
+  jours_restants: number | null;
+  /** Nul : un état que la page ne connaît pas encore (la phrase de l'OS reste). */
+  etat: EtatRemakes | null;
+  /** La phrase de l'OS sur cet état, à montrer telle quelle. */
+  message: string | null;
+  /** Podz d'originaux : les livraisons permises aujourd'hui (il ne livre que sur un besoin) ; nul avec une raison : sans plafond. */
+  besoin_par_jour: number | null;
+  /** Pourquoi ce besoin ; nul (avec le besoin) pour un podz de remakes. */
+  besoin_raison: string | null;
+}
+
+const entier = (x: unknown): number => {
+  const n = Number(x ?? 0);
+  return Number.isFinite(n) ? n : 0;
+};
+const nombreOuNul = (x: unknown): number | null => {
+  if (x === null || x === undefined || x === "") return null;
+  const n = Number(x);
+  return Number.isFinite(n) ? n : null;
+};
+const texteOuNul = (x: unknown): string | null => (typeof x === "string" && x.trim() ? x : null);
+
+/** Une ligne de `podz_remakes` telle que la base la rend : les `numeric` en nombres, les manques à zéro ou nuls. */
+export function ligneRemakes(brut: Record<string, unknown>): RemakesPod {
+  const etat = ETATS_REMAKES.find((e) => e === brut.etat) ?? null;
+  return {
+    pod: String(brut.pod ?? ""),
+    voie: entier(brut.voie),
+    modeles: Array.isArray(brut.modeles) ? brut.modeles.map(String) : [],
+    prouves: entier(brut.prouves),
+    refaits: entier(brut.refaits),
+    importes: entier(brut.importes),
+    ecartes: entier(brut.ecartes),
+    restants: entier(brut.restants),
+    restants_recents: entier(brut.restants_recents),
+    restants_50k: entier(brut.restants_50k),
+    par_jour: nombreOuNul(brut.par_jour),
+    jours_restants: nombreOuNul(brut.jours_restants),
+    etat,
+    message: texteOuNul(brut.message),
+    besoin_par_jour: nombreOuNul(brut.besoin_par_jour),
+    besoin_raison: texteOuNul(brut.besoin_raison),
+  };
+}
+
+/** Les remakes des podz actifs (`pod` : un seul). Admin : rien pour les autres. */
+export async function listerRemakes(pod?: string): Promise<RemakesPod[]> {
+  const { data, error } = await supabase.rpc("podz_remakes", { p_pod: pod ?? null });
+  if (error) throw error;
+  return ((data ?? []) as Record<string, unknown>[]).map(ligneRemakes);
+}

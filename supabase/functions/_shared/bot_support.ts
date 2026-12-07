@@ -68,6 +68,8 @@ export interface EntreeBot {
   historique: { cree_at: string; categorie: string | null; texte: string; bot_reponse?: string | null }[];
   /** Personne introuvable dans l'OS (Slack). */
   inconnu?: boolean;
+  /** 05/12 : un candidat Join (pas encore posteur) retrouvé par son numéro WhatsApp ou l'email cité : fiche = sa candidature. */
+  candidat?: boolean;
   /** 0677 : les consignes de Max (page Support › Consignes), à respecter avant tout le reste. */
   consignes?: string[];
   /** 0680 : les documents de Support › Documents (Comment fonctionne Vik Studios, Poster Guide…). */
@@ -92,7 +94,7 @@ export function promptBot(e: EntreeBot): string {
     : "(aucune)";
   return `Tu réponds aux posteurs (créateurs TikTok payés selon un tarif par semaine) au nom de « the Vik Studios team ».
 Canal : ${e.source === "slack_salon" ? "un salon Slack public (tout le monde lit)" : "la page Help du dashboard (privée)"}.
-Plateforme de paie du posteur : ${plateforme}.${e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
+Plateforme de paie du posteur : ${plateforme}.${e.candidat ? `\nCette personne est un CANDIDAT, pas encore posteur (sa fiche ci-dessous vient de sa candidature) : on l'a déjà retrouvée, ne lui demande JAMAIS son email. Réponds seulement avec ce que disent le catalogue, les infos et les documents. Un tarif, un montant, son contrat ou sa signature en particulier, ou ce qu'ils ne couvrent pas : reponse = "${TEXTE_ON_VERIFIE}", niveau "max". N'invente rien sur sa candidature.` : e.inconnu ? "\nCette personne est INTROUVABLE dans l'OS : demande-lui l'email utilisé pour s'inscrire." : ""}
 
 PROCÉDURE
 1. Lis sa fiche, ses données et ses demandes passées (ci-dessous).
@@ -143,6 +145,12 @@ DASHBOARD = HELP (une seule source de vérité)
 - Si ce qu'il décrit contredit le dashboard d'une façon qui ne peut venir que de notre côté (ex. « nothing planned » alors que des posts sont prévus aujourd'hui, warm-up validé chez nous mais bloqué chez lui) : ecart_dashboard = true, ecart_detail = l'écart en une phrase, niveau "adrien".
 
 ARRÊTS ET KILLS : le code lit la vraie situation et répond lui-même ; ne dis jamais qu'un arrêt est fait, ni qu'il est arrêté, sans que l'OS le montre.
+
+COMPTE COUPÉ (05/12, Max) : il dit avoir perdu un compte, ou qu'un de ses comptes a été désactivé → lis « comptes_coupes » dans ses données.
+- Raison notée pour ce compte : dis-la en mots simples (shadowban = les derniers posts du compte ne font presque plus de vues : TikTok ne le montre plus) ; dis que ses posts déjà faits sont payés normalement SEULEMENT si c'est noté. Niveau "bot". S'il conteste encore après cette explication : niveau "adrien".
+- Aucune raison notée : n'invente AUCUNE règle (jamais « 6 posts par semaine » ni une autre règle de paie pour expliquer une coupure) : reponse = "${TEXTE_ON_VERIFIE}", niveau "adrien".
+
+ESPACEMENT DES POSTS (05/12, Max) : sur un même compte TikTok, deux posts doivent être publiés à au moins 1 h d'écart. Conseil : préparer le post suivant à l'avance et l'enregistrer en brouillon dans TikTok, puis le publier au moins 1 h plus tard. Des posts publiés à moins d'1 h d'écart ne peuvent pas être validés. Dis-le quand il demande s'il peut publier ses posts à la suite, ou combien de temps attendre entre deux posts. Niveau "bot".
 
 ESCALADE (niveau "adrien" ou "max") : remplis "resume" (le problème en une ligne, en français) et "action_proposee" (ex. « fermer le contrat Upwork », « verser 14 $ », « bug dashboard à corriger »). Un bug technique réel : "bug_cle" = un nom court et stable du bug (ex. "mark_as_published_erreur"), le même pour tous ceux qui signalent le même bug.
 

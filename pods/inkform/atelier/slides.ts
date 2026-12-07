@@ -28,6 +28,8 @@ import { POLICE } from "./polices.ts";
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
 export const H = 1440;
+/** Ses posts en 9:16 (942 × 1672, 19/09) : ramenés à 1080 × 1920. */
+export const H_916 = 1920;
 export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 
 /** Sa palette, mesurée sur ses slides (01/12). */
@@ -60,7 +62,7 @@ export type Zone = {
   /** `titre` / `item` : garder la casse du texte (un nom d'appli : « Calyra »). */
   casse?: "libre";
   /** Une autre de ses polices : "serif" (le titre de sa couverture), "etiquette" (ses étiquettes noires), "titre" (une pastille en capitales condensées). */
-  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins";
+  police?: "serif" | "etiquette" | "titre" | "playfair" | "playfair-gras" | "playfair-normal" | "italique" | "script" | "nunito" | "barlow-500" | "barlow-700" | "barlow-800" | "roboto" | "semi-800" | "semi-900" | "source" | "poppins" | "pinceau" | "main" | "carnet" | "carlito" | "oswald-600" | "oswald-700" | "nunito-600" | "nunito-italique" | "nunito-italique-gras" | "source-600";
   /** L'espacement des lettres, en part de la taille (ses pastilles espacées : 0,12). */
   espace?: number;
   /** Aucun retour à la ligne automatique : seulement les `\n` (ses listes à puces, une ligne par puce). */
@@ -69,6 +71,16 @@ export type Zone = {
   ecrit?: [number, number, number, number];
   /** La plus petite taille permise, en part de la taille de départ (sinon celle du type). */
   min?: number;
+  /** Son papier pointillé : après l'effacement, ses points redessinés (pas en x et en y, un point de la grille, force du gris). */
+  pois?: { pas: [number, number]; origine: [number, number]; force?: number };
+  /** `texte` : la couleur de ses passages `**…**`, dans la même police (sinon gras bordeaux). */
+  marque?: string;
+  /** Un trait autour des lettres (en px), de leur couleur : ses titres au gros feutre, plus gras que la police. */
+  contour?: number;
+  /** Effacer seulement son encre (luminance sous ce seuil, élargie de 3 px) en la bouchant depuis les pixels voisins : sa bande rose et son papier restent. */
+  encre?: number;
+  /** Une zone `efface` recouverte par son propre papier, pris à ce décalage [dx, dy] (un multiple du pas de son quadrillage). */
+  depuis?: [number, number];
   /** L'effacement en fondu d'un bord à l'autre (son fond en léger dégradé). */
   lisse?: boolean;
   /** Sa pastille redessinée sous le texte (la zone effacée la couvre en entier) : sa forme, sa couleur. */
@@ -371,6 +383,71 @@ function coeur(ctx: Ctx, x: number, base: number, taille: number, couleur: strin
   return w + taille * 0.08;
 }
 
+/** Son encre bouchée : les pixels sombres (et 3 px autour) remplis par diffusion depuis leurs voisins clairs. */
+function boucher(ctx: Ctx, [x, y, l, h]: Zone["box"], seuil: number) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  const m = new Uint8Array(l * h);
+  for (let j = 0; j < h; j++) for (let i = 0; i < l; i++) {
+    const k = (j * l + i) * 4;
+    if (0.3 * d[k] + 0.59 * d[k + 1] + 0.11 * d[k + 2] < seuil)
+      for (let dj = -3; dj <= 3; dj++) for (let di = -3; di <= 3; di++) {
+        const ii = i + di, jj = j + dj;
+        if (ii >= 0 && jj >= 0 && ii < l && jj < h) m[jj * l + ii] = 1;
+      }
+  }
+  // Les pixels bouchés prennent d'abord la moyenne de leurs voisins connus, de proche en proche, puis on lisse.
+  const f = Float32Array.from(d);
+  const connu = Uint8Array.from(m, (v) => 1 - v);
+  for (let passe = 0; passe < 400; passe++) {
+    let reste = 0;
+    const nouveaux: number[] = [];
+    for (let j = 0; j < h; j++) for (let i = 0; i < l; i++) {
+      const p = j * l + i;
+      if (connu[p]) continue;
+      let r = 0, g = 0, b = 0, c = 0;
+      for (const [di, dj] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]) {
+        const ii = i + di, jj = j + dj;
+        if (ii < 0 || jj < 0 || ii >= l || jj >= h || !connu[jj * l + ii]) continue;
+        const q = (jj * l + ii) * 4; r += f[q]; g += f[q + 1]; b += f[q + 2]; c++;
+      }
+      if (c >= 2) { const q = p * 4; f[q] = r / c; f[q + 1] = g / c; f[q + 2] = b / c; nouveaux.push(p); } else reste++;
+    }
+    for (const p of nouveaux) connu[p] = 1;
+    if (!reste) break;
+  }
+  for (let it = 0; it < 30; it++)
+    for (let j = 1; j < h - 1; j++) for (let i = 1; i < l - 1; i++) {
+      const p = j * l + i;
+      if (!m[p]) continue;
+      for (let c = 0; c < 3; c++) f[p * 4 + c] = (f[(p - 1) * 4 + c] + f[(p + 1) * 4 + c] + f[(p - l) * 4 + c] + f[(p + l) * 4 + c]) / 4;
+    }
+  for (let p = 0; p < l * h; p++) if (m[p]) for (let c = 0; c < 3; c++) d[p * 4 + c] = Math.round(f[p * 4 + c]);
+  ctx.putImageData(img, x, y);
+}
+
+/** Ses points de carnet, redessinés sur la zone effacée : un point gris flou à chaque nœud de sa grille. */
+function pointiller(ctx: Ctx, [x, y, l, h]: Zone["box"], p: NonNullable<Zone["pois"]>) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  const [px, py] = p.pas;
+  const force = p.force ?? 34;
+  const s2 = 2 * 1.25 * 1.25;
+  const i0 = Math.ceil((x - 3 - p.origine[0]) / px), j0 = Math.ceil((y - 3 - p.origine[1]) / py);
+  for (let gj = j0; p.origine[1] + gj * py < y + h + 3; gj++)
+    for (let gi = i0; p.origine[0] + gi * px < x + l + 3; gi++) {
+      const cx = p.origine[0] + gi * px - x, cy = p.origine[1] + gj * py - y;
+      for (let yy = Math.floor(cy - 3); yy <= Math.ceil(cy + 3); yy++)
+        for (let xx = Math.floor(cx - 3); xx <= Math.ceil(cx + 3); xx++) {
+          if (xx < 0 || yy < 0 || xx >= l || yy >= h) continue;
+          const a = force * Math.exp(-((xx - cx) ** 2 + (yy - cy) ** 2) / s2);
+          const k = (yy * l + xx) * 4;
+          for (let c = 0; c < 3; c++) d[k + c] = Math.max(0, d[k + c] - a);
+        }
+    }
+  ctx.putImageData(img, x, y);
+}
+
 /** Une zone pixellisée : une marque lisible. */
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   const pas = 14;
@@ -394,14 +471,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   const n = post.slides.indexOf(s) + 1;
   const ou = `${post.id} ${langue} #${n}`;
   const src = await image(s.image);
-  if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
-  const c = createCanvas(L, H);
+  if (src.width !== L || (src.height !== H && src.height !== H_916)) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} ou ${L} × ${H_916} (npm run source les y ramène)`);
+  const HS = src.height;
+  const c = createCanvas(L, HS);
   const ctx = c.getContext("2d");
   ctx.drawImage(src, 0, 0);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     let [x, y, l, h] = z.box;
-    if (x < 0 || y < 0 || x + l > L || y + h > H) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
+    if (x < 0 || y < 0 || x + l > L || y + h > HS) throw new Error(`${ou} : la zone ${z.id} sort de la slide`);
     if (z.type === "flou") {
       flouter(ctx, z.box);
       continue;
@@ -411,7 +489,14 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       await caseCalyra(ctx, z.box, t.carte!, z.rotation ?? 0);
       continue;
     }
-    effacer(ctx, z.box, z.lisse);
+    if (z.depuis) {
+      const [dx, dy] = z.depuis;
+      ctx.putImageData(ctx.getImageData(x + dx, y + dy, l, h), x, y);
+      if (z.type === "efface") continue;
+    }
+    if (z.encre) boucher(ctx, z.box, z.encre);
+    else effacer(ctx, z.box, z.lisse);
+    if (z.pois) pointiller(ctx, z.box, z.pois);
     if (z.type === "efface") continue;
     if (z.pilule) {
       // Ses pastilles aux bords flous : le rose posé deux fois, la seconde adoucie.
@@ -428,7 +513,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const st = { ...STYLE[z.type], ...(z.pas ? { pas: z.pas } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.fixe ? { lignes: 20 } : {}), ...(z.min ? { min: z.min } : {}) };
     if (st.majuscules && z.casse !== "libre") texte = texte.toLocaleUpperCase(langue);
-    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, nunito: z.gras ? POLICE.gras : POLICE.texte };
+    const AUTRES: Record<string, string> = { serif: POLICE.serif, etiquette: POLICE.etiquette, titre: POLICE.titre, playfair: POLICE.playfair, "playfair-gras": POLICE.playfairGras, "playfair-normal": POLICE.playfairNormal, italique: POLICE.italique, script: POLICE.script, "barlow-500": POLICE.barlow500, "barlow-700": POLICE.barlow700, "barlow-800": POLICE.barlow800, roboto: POLICE.roboto, "semi-800": POLICE.semi800, "semi-900": POLICE.semi900, source: z.gras ? POLICE.sourceGras : POLICE.source, poppins: POLICE.poppins, pinceau: POLICE.pinceau, main: POLICE.main, carnet: POLICE.carnet, carlito: z.gras ? POLICE.carlitoGras : POLICE.carlito, nunito: z.gras ? POLICE.gras : POLICE.texte, "oswald-600": POLICE.oswald600, "oswald-700": POLICE.oswald700, "nunito-600": z.gras ? POLICE.gras : POLICE.nunito600, "nunito-italique": POLICE.nunitoItal, "nunito-italique-gras": POLICE.nunitoItalGras, "source-600": z.gras ? POLICE.sourceGras : POLICE.source600 };
     const nomPolice = z.police ? AUTRES[z.police] : z.type === "texte" && z.gras ? POLICE.gras : st.police;
     if (z.type === "pastille") {
       // Sa pastille rose, redessinée à la largeur du texte, calée à gauche.
@@ -472,20 +557,29 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       // `{…}` : l'autre couleur du titre ; `**…**` : en gras bordeaux dans un texte.
       const parts = z.type === "texte" ? morceaux(ln.replace(/[{}]/g, ""), "**", "**") : morceaux(ln.replace(/\*\*/g, ""), "{", "}");
       for (const p of parts) {
-        if (z.type === "texte") police(ctx, p.marque ? (z.police === "source" ? POLICE.sourceGras : POLICE.gras) : nomPolice, r.taille, st.espace);
+        if (z.type === "texte") police(ctx, p.marque && !z.marque ? (z.police === "source" ? POLICE.sourceGras : POLICE.gras) : nomPolice, r.taille, st.espace);
         else police(ctx, nomPolice, r.taille, st.espace);
-        ctx.fillStyle = p.marque ? (z.type === "texte" ? C.bordeaux : base === C.rose ? C.bordeaux : C.rose) : base;
+        ctx.fillStyle = p.marque ? (z.type === "texte" ? z.marque ?? C.bordeaux : base === C.rose ? C.bordeaux : C.rose) : base;
         // « ♡ » : son petit cœur au trait, dessiné (aucune de ses polices ne l'a).
         for (const [j, bout] of p.t.split("♡").entries()) {
           if (j > 0) lx += coeur(ctx, lx, ly, r.taille, ctx.fillStyle as string);
           if (!bout) continue;
+          if (z.contour) {
+            ctx.lineWidth = z.contour;
+            ctx.lineJoin = "round";
+            ctx.strokeStyle = ctx.fillStyle;
+          }
           if (k !== 1) {
             ctx.save();
             ctx.translate(lx, ly);
             ctx.scale(k, 1);
             ctx.fillText(bout, 0, 0);
+            if (z.contour) ctx.strokeText(bout, 0, 0);
             ctx.restore();
-          } else ctx.fillText(bout, lx, ly);
+          } else {
+            ctx.fillText(bout, lx, ly);
+            if (z.contour) ctx.strokeText(bout, lx, ly);
+          }
           lx += ctx.measureText(bout).width * k;
         }
       }

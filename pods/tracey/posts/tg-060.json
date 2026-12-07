@@ -1,0 +1,111 @@
+{
+ "id": "tg-060",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7706161292159028510",
+  "vues": 47200,
+  "publie_le": "2026-11-09",
+  "accroche": "10/10 hobbies to make you dangerously smart"
+ },
+ "titre": {
+  "en": "10/10 hobbies to make you dangerously smart"
+ },
+ "legendes": {
+  "en": "#hobbies #brain #selfimprovement #lockedin #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 10/10 hobbies to make you dangerously smart », 47200 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 030aba6f ; Artura : Paolo et Francesca d'Ingres (04cf0c0d, domaine public), cta B.",
+ "banque": {
+  "images/banque/repas-060.jpg": "030aba6f-22af-4507-b0b7-8608abd1157e",
+  "images/banque/a-paolo.jpg": "04cf0c0d-cff4-4cf4-a8c8-435197e7455d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-060.jpg",
+   "en": {
+    "titre": "10/10 hobbies to make you\ndangerously smart",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/echecs.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "chess",
+    "accroche": "you lose, you _learn_ _why_",
+    "colonne": [
+     "holding a few options in your head and thinking moves ahead is a workout that carries off the board"
+    ],
+    "chute": "one short game a day, a real board is better"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-060.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "knowing what you eat",
+    "accroche": "nutrition is _brain fuel_",
+    "colonne": [
+     "learning what protein, carbs and fat actually do is a small science you use three times a day",
+     "the calyra app shows me the macros of my plate from one photo, so i learn as i eat"
+    ],
+    "chute": "steak, eggs and avocado: guess the protein"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ecriture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "writing",
+    "accroche": "three pages that _nobody_ _reads_",
+    "colonne": [
+     "you don't really know what you think until you write it down, and writing makes your thinking clearer"
+    ],
+    "chute": "a cheap notebook, ten minutes before your phone"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-paolo.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "learning one painting a day",
+    "accroche": "a _story_ in every _frame_",
+    "colonne": [
+     "every famous painting hides a story from history or a book, and learning one a day adds up fast",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting, one story, every morning"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/sudoku.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "puzzles on paper",
+    "accroche": "one grid, _no hints_",
+    "colonne": [
+     "holding numbers and rules in your head is a real rep for working memory, the part that does the thinking"
+    ],
+    "chute": "one puzzle with your morning coffee"
+   }
+  }
+ ]
+}

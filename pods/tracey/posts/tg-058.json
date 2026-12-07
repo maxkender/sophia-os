@@ -1,0 +1,111 @@
+{
+ "id": "tg-058",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7710323354569346335",
+  "vues": 86100,
+  "publie_le": "2026-11-20",
+  "accroche": "10/10 niche hobbies to make you dangerously confident"
+ },
+ "titre": {
+  "en": "10/10 niche hobbies to make you dangerously confident"
+ },
+ "legendes": {
+  "en": "#hobbies #20s #selfimprovement #lockedin #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 10/10 niche hobbies to make you dangerously confident », 86100 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : sa slide « eating alone at a restaurant » (repas 131c1ad6) ; Artura : une salle de musée (9e64a088), cta B.",
+ "banque": {
+  "images/banque/repas-058.jpg": "131c1ad6-bc1c-4d38-a6cb-e2d60b8fc641",
+  "images/banque/a-hall2.jpg": "9e64a088-5b72-4ea3-9318-30f7ce4b1c9b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-058.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies to make\nyou dangerously confident",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/salsa.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "salsa",
+    "accroche": "asking a stranger _is_ the _lesson_",
+    "colonne": [
+     "every class puts you a little outside your comfort zone, and small, safe doses of nerves are how confidence grows"
+    ],
+    "chute": "one beginner class a week, no partner needed"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-058.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "nom": "eating alone at a restaurant",
+    "accroche": "a _table for one_, no _hiding_",
+    "colonne": [
+     "sitting alone with a real meal and no phone to hide behind is a quiet confidence rep",
+     "i snap my plate with the calyra app, then the phone goes away and i just eat"
+    ],
+    "chute": "start with lunch, it feels easier than dinner"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ski.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "skiing a black run",
+    "accroche": "the slope you _feared_ on _day one_",
+    "colonne": [
+     "your brain builds confidence from proof, and every run you survive is new evidence"
+    ],
+    "chute": "one lesson first saves a week of falling"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-hall2.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a museum alone",
+    "accroche": "your _own pace_, your _own_ _taste_",
+    "colonne": [
+     "walking a museum alone means deciding what you like without checking anyone's face first",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "stay only in the rooms you actually like"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/boxe.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "boxing",
+    "accroche": "staying calm _under pressure_",
+    "colonne": [
+     "sparring teaches your brain to keep thinking when things get intense, and that calm follows you everywhere"
+    ],
+    "chute": "most clubs have a no contact beginner class"
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "tg-057",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7715183455675452703",
+  "vues": 244800,
+  "publie_le": "2026-12-03",
+  "accroche": "10/10 pointless skills that make you instantly cooler"
+ },
+ "titre": {
+  "en": "10/10 pointless skills that make you instantly cooler"
+ },
+ "legendes": {
+  "en": "#niche #hobbies #brain #learning #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 10/10 pointless skills that make you instantly cooler », 244800 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 3dcaa997 ; Artura : détail de l'Ophélie de Millais (1d822618, domaine public), cta A.",
+ "banque": {
+  "images/banque/repas-057.jpg": "3dcaa997-e11d-4d37-b553-51150fb72827",
+  "images/banque/a-ophelie.jpg": "1d822618-ae0b-4948-bfcd-d705f6d91e8b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-057.jpg",
+   "en": {
+    "titre": "10/10 pointless skills that\nmake you instantly cooler",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cartes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "card flourishes",
+    "accroche": "cut a deck _with one hand_",
+    "colonne": [
+     "finger tricks train fine control the same way an instrument does, and people can't look away at a table"
+    ],
+    "chute": "one cheap deck, one move a week"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-057.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "guessing a plate's protein",
+    "accroche": "read a meal _at a glance_",
+    "colonne": [
+     "after a few weeks of checking, you can look at a plate and guess roughly how much protein it has",
+     "i learned it by snapping my plates with the calyra app and comparing with my guess"
+    ],
+    "chute": "guess first, then check, for one week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jonglage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "juggling",
+    "accroche": "three balls, _everyone_ _watches_",
+    "colonne": [
+     "tracking three objects at once is a strange workout for your attention, and the first clean cycle feels huge"
+    ],
+    "chute": "start with two balls, ten minutes a day"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-ophelie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting a painter by the details",
+    "accroche": "flowers that _give it away_",
+    "colonne": [
+     "once you know a painter's habits, the tiny details tell you who made it before you read the label",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "study one painter's flowers this week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etoiles.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "naming the stars",
+    "accroche": "point up and _say_ _what it is_",
+    "colonne": [
+     "learning the shapes in the night sky is pure pattern memory, and you'll spot them every clear night after"
+    ],
+    "chute": "start with orion, it's up all winter"
+   }
+  }
+ ]
+}

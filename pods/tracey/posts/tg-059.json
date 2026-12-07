@@ -1,0 +1,111 @@
+{
+ "id": "tg-059",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7715067863958113566",
+  "vues": 60700,
+  "publie_le": "2026-12-03",
+  "accroche": "10/10 brain skills you can learn in a day"
+ },
+ "titre": {
+  "en": "10/10 brain skills you can learn in a day"
+ },
+ "legendes": {
+  "en": "#brain #learning #memory #neuroscience #niche"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 10/10 brain skills you can learn in a day », 60700 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 6761d281 ; Artura : détail de tableau (826ca158), cta A.",
+ "banque": {
+  "images/banque/repas-059.jpg": "6761d281-6c94-47c4-b14e-6b0b4c91e700",
+  "images/banque/a-robe-fleurs.jpg": "826ca158-350f-4878-8128-c877c7cc2ebd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-059.jpg",
+   "en": {
+    "titre": "10/10 brain skills you can\nlearn in a day",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bibliotheque.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a memory palace",
+    "accroche": "walk your house _in your head_",
+    "colonne": [
+     "linking each item to a place in a room you know uses spatial memory, the trick memory champions rely on"
+    ],
+    "chute": "try it on a ten item shopping list tonight"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-059.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "reading a plate's macros",
+    "accroche": "protein, carbs, fat _in one look_",
+    "colonne": [
+     "it takes an afternoon to learn roughly what's on a plate, and it changes how you eat for good",
+     "i practiced by snapping my meals with the calyra app and checking my guesses"
+    ],
+    "chute": "eggs on toast is a good first test"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/croquis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "drawing upside down",
+    "accroche": "copy a picture _turned over_",
+    "colonne": [
+     "upside down, your brain stops drawing what it expects and starts drawing what's actually there"
+    ],
+    "chute": "flip any photo and give it twenty minutes"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-robe-fleurs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "reading a painting in five minutes",
+    "accroche": "light, _hands_, _story_",
+    "colonne": [
+     "look at where the light falls, then the hands, then guess the story: it's a skill you can learn today",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "try it on one painting before bed"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/diner.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "remembering names",
+    "accroche": "say it back _the second_ you hear it",
+    "colonne": [
+     "repeating a name and tying it to one detail moves it out of short term memory"
+    ],
+    "chute": "at your next dinner, use every name once"
+   }
+  }
+ ]
+}

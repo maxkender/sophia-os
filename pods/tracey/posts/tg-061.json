@@ -1,0 +1,111 @@
+{
+ "id": "tg-061",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7707967820583177502",
+  "vues": 43400,
+  "publie_le": "2026-11-14",
+  "accroche": "10/10 hobbies for people who can't sit still"
+ },
+ "titre": {
+  "en": "10/10 hobbies for people who can't sit still"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 10/10 hobbies for people who can't sit still », 43400 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 10a001f6 ; Artura : une salle de musée (eb3ce136), cta A.",
+ "banque": {
+  "images/banque/repas-061.jpg": "10a001f6-49e3-4711-9f29-77cd7936118b",
+  "images/banque/a-foule.jpg": "eb3ce136-6fee-439c-818d-c50e86046acc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-061.jpg",
+   "en": {
+    "titre": "10/10 hobbies for people\nwho can't sit still",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/escalade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "climbing",
+    "accroche": "a puzzle _only your body_ can solve",
+    "colonne": [
+     "restless energy wants a target, and halfway up a wall you can't think about anything else"
+    ],
+    "chute": "a day pass with shoes is cheap, bring a friend"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-061.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "eating enough to keep moving",
+    "accroche": "_fuel_ for a busy _body_",
+    "colonne": [
+     "moving all day burns through energy, and a real breakfast with protein stops the mid-morning crash",
+     "i snap my breakfast with the calyra app to check it has enough protein for the day"
+    ],
+    "chute": "eggs, toast and fruit before you head out"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tennis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tennis",
+    "accroche": "a ball _every_ _two seconds_",
+    "colonne": [
+     "fast feedback is exactly what a restless brain is good at, there's no time to drift or get bored"
+    ],
+    "chute": "most courts run a beginner group once a week"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-foule.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "walking a museum",
+    "accroche": "art _on foot_",
+    "colonne": [
+     "a museum is a long walk with something new in every room, perfect for a brain that hates sitting",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one wing and walk it slowly"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/randonnee.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "long walks",
+    "accroche": "somewhere _to get to_",
+    "colonne": [
+     "hours on foot with something new around every corner is what your brain was built for"
+    ],
+    "chute": "pick a village a few hours away and walk there"
+   }
+  }
+ ]
+}

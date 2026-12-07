@@ -1,0 +1,111 @@
+{
+ "id": "tg-062",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7711058579016518942",
+  "vues": 39200,
+  "publie_le": "2026-11-22",
+  "accroche": "5 weird hobbies to get smarter in your free time"
+ },
+ "titre": {
+  "en": "5 weird hobbies to get smarter in your free time"
+ },
+ "legendes": {
+  "en": "#brain #selfimprovement #lockedin #hobbies #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12, liste « Posts prouvés à refaire ») : « 5 weird hobbies to get smarter in your free time », 39200 vues. Même accroche, même promesse, 6 slides ; nos images (Seedream, banque), nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 09b99b9f ; Artura : détail de tableau (38e7350c), cta B.",
+ "banque": {
+  "images/banque/repas-062.jpg": "09b99b9f-e801-4d3f-aa0c-f9b8aca70852",
+  "images/banque/a-motifs.jpg": "38e7350c-d54f-4e6e-9451-12b65b781abd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-062.jpg",
+   "en": {
+    "titre": "5 weird hobbies to get\nsmarter in your free time",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/langue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning a language",
+    "accroche": "ten minutes a day of _new_ _wiring_",
+    "colonne": [
+     "a new language makes your brain build fresh connections, and you'll be bad at it for months, everyone is"
+    ],
+    "chute": "pick the language of the next place you visit"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-062.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning nutrition",
+    "accroche": "the science _on your plate_",
+    "colonne": [
+     "understanding protein, carbs and fat is a weirdly fun subject you practice three times a day",
+     "i snap my meals with the calyra app and look at the nutrients, it's like a daily quiz"
+    ],
+    "chute": "oats, banana and something with protein"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/flute.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning the flute",
+    "accroche": "breath, fingers and _reading_ _ahead_",
+    "colonne": [
+     "an instrument trains timing, memory and both hands at once, and adults who start late still get the benefits"
+    ],
+    "chute": "a used student flute and fifteen minutes a day"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-motifs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning art history",
+    "accroche": "patterns with a _story_",
+    "colonne": [
+     "every painting is a puzzle of history, technique and symbols, and decoding one is a small brain workout",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting a day, five minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/croquis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "sketching what you see",
+    "accroche": "a pencil and _twenty minutes_",
+    "colonne": [
+     "drawing forces your brain to notice shapes and light it usually skips, and you start seeing more everywhere"
+    ],
+    "chute": "draw one object on your desk every day"
+   }
+  }
+ ]
+}

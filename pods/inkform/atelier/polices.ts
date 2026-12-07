@@ -44,6 +44,9 @@ export const POLICE = {
   pinceau: "IK Caveat Brush",
   main: "IK Patrick Hand",
   carnet: "IK Architects Daughter",
+  /** Ses fiches sur papier quadrillé (24/09) : Carlito (le dessin de Lato, avec tous les accents). */
+  carlito: "IK Carlito",
+  carlitoGras: "IK Carlito Bold",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -71,5 +74,7 @@ const fichiers: Record<string, string> = {
   [POLICE.pinceau]: "CaveatBrush-400.ttf",
   [POLICE.main]: "PatrickHand-400.ttf",
   [POLICE.carnet]: "ArchitectsDaughter-400.ttf",
+  [POLICE.carlito]: "Carlito-400.ttf",
+  [POLICE.carlitoGras]: "Carlito-700.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

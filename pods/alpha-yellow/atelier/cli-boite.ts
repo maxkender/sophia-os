@@ -7,13 +7,18 @@
 // parent à déclarer au dépôt, les déclinaisons déjà faites sur 3, et le post
 // parent tel que posté (slides, vues, r).
 //
-// En tête, la jauge : combien de full tests déposer aujourd'hui (le reste du
-// jour en déclinaisons, dans l'ordre de la boîte), et ce qui est déjà déposé.
+// En tête, la jauge et ce qui est déjà déposé. 0986 (décision de Max du 6/12) :
+// le podz ne livre que sur un besoin du label (plus d'imports, ou un manque au
+// dernier plan : « Besoin du label »), d'abord les remakes des posts prouvés de
+// son compte modèle (10 k ou plus, les récents qui ont marché d'abord : la liste
+// « Posts prouvés à refaire »), puis les déclinaisons de la boîte dans l'ordre ;
+// le full test ne revient que quand il n'y a plus de post à refaire.
 // Une famille « au budget » passe beaucoup en ce moment : la décliner quand
 // même si elle est en tête, ses déclinaisons partiront plus tard.
 //
 // Dépôt : dans originaux/<id>.json, "type_bleo": "full_test" ou
 // "type_bleo": "declinaison" avec "parent_contenu_id": "<id complet>".
+// Un remake : "type_bleo": "full_test" et "remake_de": "<lien du post>".
 // Images du parent : npm run images -- --depuis <id8 du parent>.
 // Sortie : donnees/boite.json (la réponse complète).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -34,11 +39,30 @@ type Ligne = {
   post: (Passage & { slides: Slide[] }) | null;
   passages: Passage[];
 };
+// 0986 (décision de Max du 6/12) : les posts prouvés des comptes modèles qui restent à refaire.
+type Remakes = {
+  etat: "remakes" | "alerte" | "full_test" | "sans_modele";
+  message: string;
+  modeles: string[];
+  prouves: number;
+  refaits: number;
+  importes: number;
+  ecartes: number;
+  restants: number;
+  restants_recents: number;
+  restants_50k: number;
+  jours_restants: number | null;
+  du_jour: number;
+  suivants: { url: string; compte: string; vues: number; publie_le: string | null; recent: boolean; legende: string | null }[];
+};
 type Reponse = {
   jour: string;
   podz_bleo: boolean;
   jauge: { familles_en_boite: number; semaines: number | null; part_full_test: number; par_jour: number; full_tests_du_jour: number };
-  deposes_aujourdhui: { full_test: number; declinaison: number; sans_type: number };
+  deposes_aujourdhui: { full_test: number; declinaison: number; sans_type: number; remake?: number };
+  remakes?: Remakes | null;
+  // 0986 : le besoin du label (null : la règle ne s'applique pas à ce podz).
+  besoin?: { par_jour: number | null; raison: string } | null;
   boite: Ligne[];
 };
 
@@ -67,16 +91,59 @@ console.log(r.podz_bleo
 const k = (n: number | null | undefined) => (n == null ? "—" : n >= 1000 ? `${Math.round(n / 100) / 10} k` : String(n));
 const j = r.jauge;
 const deja = r.deposes_aujourdhui;
-const fullTestsRestants = Math.max(0, j.full_tests_du_jour - deja.full_test);
-const declinaisonsRestantes = Math.max(0, j.par_jour - j.full_tests_du_jour - deja.declinaison);
+// 0986 (décision de Max du 6/12) : d'abord les posts prouvés du compte modèle (un remake est un full
+// test qui déclare "remake_de"), puis les déclinaisons ; le full test revient quand il n'y a plus
+// rien à refaire (avant, le guichet le refuse : remakes_a_faire).
+const rm = r.remakes ?? null;
+const remakesFaits = deja.remake ?? 0;
+const fullTestsFaits = Math.max(0, deja.full_test - remakesFaits);
+const resteDuJour = Math.max(0, j.par_jour - deja.full_test - deja.declinaison);
+const remakesDuJour = Math.min(rm?.restants ?? 0, resteDuJour);
+const fullTestsRestants = Math.min(Math.max(0, j.full_tests_du_jour - fullTestsFaits), resteDuJour - remakesDuJour);
+const declinaisonsRestantes = Math.max(0, resteDuJour - remakesDuJour - fullTestsRestants);
+if (r.besoin) {
+  console.log(`Besoin du label (0986) : ${r.besoin.raison}` +
+    (r.besoin.par_jour == null ? "." : ` → ${j.par_jour} livraison(s) aujourd'hui.`));
+}
 console.log(`Boîte du ${r.jour} : ${j.familles_en_boite} famille(s) gagnante(s) à décliner` +
   (j.semaines == null ? "" : `, ${j.semaines} semaine(s) d'avance`));
 console.log(`Jauge : ${Math.round(j.part_full_test * 100)} % de full tests → aujourd'hui ${j.full_tests_du_jour} full test(s) sur ${j.par_jour}`);
-console.log(`Déjà déposé aujourd'hui : ${deja.full_test} full test(s), ${deja.declinaison} déclinaison(s)` +
+// 0986 : les posts prouvés des comptes modèles à refaire, les récents qui ont marché d'abord.
+if (rm) {
+  const etat = {
+    remakes: "remakes d'abord",
+    alerte: "ALERTE : bientôt plus de remake",
+    full_test: "plus de remake à faire",
+    sans_modele: "aucun compte modèle relevé",
+  }[rm.etat] ?? rm.etat;
+  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à 10 k ou plus de ` +
+    `${rm.modeles.map((c) => `@${c}`).join(", ") || "aucun compte modèle"}, dont ${rm.restants_recents} récent(s) ` +
+    `et ${rm.restants_50k} à 50 k ou plus ; ${rm.refaits} refait(s), ${rm.importes} déjà dans le label, ${rm.ecartes} écarté(s).`);
+  console.log(`   ${rm.message}.`);
+  if (rm.etat === "alerte") {
+    console.log("   ALERTE : écris-le en tête de ton compte rendu (« plus que " + rm.restants +
+      " posts à refaire, le podz va passer en full test ») : le chef relève les comptes modèles ou en ajoute un.");
+  }
+  for (const p of rm.suivants.slice(0, Math.max(remakesDuJour + 2, 5))) {
+    console.log(`   ${p.recent ? "RÉCENT · " : ""}${k(p.vues)} vues · @${p.compte} · ${p.publie_le ? p.publie_le.slice(0, 10) : "?"} · ${p.url}`);
+    if (p.legende) console.log(`      « ${p.legende.replace(/\s+/g, " ").slice(0, 110)} »`);
+  }
+  if (rm.restants > 0 && j.par_jour > 0) console.log("   Dépôt d'un remake : \"type_bleo\": \"full_test\" et \"remake_de\": \"<lien du post>\" (le quota de " +
+    "full tests ne le retient pas ; refusé s'il est déjà refait ou dans le label : prends le suivant).");
+}
+console.log(`\nDéjà déposé aujourd'hui : ${remakesFaits} remake(s), ${deja.declinaison} déclinaison(s), ${fullTestsFaits} full test(s)` +
   (deja.sans_type ? `, ${deja.sans_type} sans type_bleo` : ""));
-console.log(`Reste à faire : ${fullTestsRestants} full test(s), puis ${declinaisonsRestantes} déclinaison(s) dans l'ordre ci-dessous.`);
-if (!r.boite.length) {
-  console.log("\nBoîte vide : uniquement des full tests aujourd'hui (à signaler dans le compte rendu).");
+if (j.par_jour <= 0) {
+  console.log("Rien à livrer aujourd'hui : le label n'en a pas besoin (Besoin du label ci-dessus). Fais seulement le compte rendu.");
+} else {
+  console.log(`Reste à faire, dans l'ordre : ${remakesDuJour} remake(s) des posts prouvés (liste ci-dessus), ` +
+    `${declinaisonsRestantes} déclinaison(s) dans l'ordre ci-dessous, ${fullTestsRestants} full test(s)` +
+    (rm && rm.restants > 0 ? " (aucun tant qu'il reste des posts à refaire)." : "."));
+}
+if (!r.boite.length && j.par_jour > 0) {
+  console.log(rm && rm.restants > 0
+    ? "\nBoîte vide : le reste du jour en remakes des posts prouvés (liste ci-dessus)."
+    : "\nBoîte vide : uniquement des full tests aujourd'hui (à signaler dans le compte rendu).");
 }
 
 for (const l of r.boite.slice(0, args.includes("--tout") ? r.boite.length : Math.max(declinaisonsRestantes + 3, 5))) {

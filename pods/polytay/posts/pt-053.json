@@ -1,0 +1,710 @@
+{
+ "id": "pt-053",
+ "source": null,
+ "titre": {
+  "en": "slow hobbies for a mind that always wants more",
+  "fr": "des hobbies lents pour un esprit qui en veut toujours plus",
+  "es": "hobbies lentos para una mente que siempre quiere más",
+  "es-419": "hobbies lentos para una mente que siempre quiere más",
+  "it": "hobby lenti per una mente che vuole sempre di più",
+  "tr": "hep daha fazlasını isteyen bir zihin için yavaş hobiler",
+  "pt-BR": "hobbies lentos pra uma mente que sempre quer mais",
+  "sl": "počasni hobiji za um, ki si vedno želi več",
+  "de": "langsame hobbys für einen kopf, der immer mehr will",
+  "sk": "pomalé hobby pre myseľ, ktorá chce vždy viac",
+  "sv": "långsamma hobbyer för ett sinne som alltid vill ha mer",
+  "hu": "lassú hobbik egy elmének, ami mindig többet akar",
+  "sr": "spori hobiji za um koji uvek želi više"
+ },
+ "legendes": {
+  "en": "slow hobbies for a curious head. save one for this winter <3 #girlblogger #selfimprovement #hobbies #learning #cozyhobbies",
+  "fr": "des hobbies lents pour une tête curieuse. enregistre-en un pour cet hiver <3 #girlblogger #developpementpersonnel #hobbies #apprendre #cozyhobbies",
+  "es": "hobbies lentos para una cabeza curiosa. guarda uno para este invierno <3 #girlblogger #desarrollopersonal #hobbies #aprender #cozyhobbies",
+  "es-419": "hobbies lentos para una cabeza curiosa. guarda uno para este invierno <3 #girlblogger #desarrollopersonal #hobbies #aprender #cozyhobbies",
+  "it": "hobby lenti per una testa curiosa. salvane uno per quest'inverno <3 #girlblogger #crescitapersonale #hobby #imparare #cozyhobbies",
+  "tr": "meraklı bir kafa için yavaş hobiler. bu kış için birini kaydet <3 #girlblogger #kişiselgelişim #hobiler #öğrenmek #cozyhobbies",
+  "pt-BR": "hobbies lentos pra uma cabeça curiosa. salva um pra esse inverno <3 #girlblogger #autodesenvolvimento #hobbies #aprender #cozyhobbies",
+  "sl": "počasni hobiji za radovedno glavo. shrani enega za to zimo <3 #girlblogger #osebnirazvoj #hobiji #učenje #cozyhobbies",
+  "de": "langsame hobbys für einen neugierigen kopf. speicher eins für diesen winter <3 #girlblogger #selbstverbesserung #hobbys #lernen #cozyhobbies",
+  "sk": "pomalé hobby pre zvedavú hlavu. ulož si jedno na túto zimu <3 #girlblogger #osobnyrozvoj #hobby #ucenie #cozyhobbies",
+  "sv": "långsamma hobbyer för ett nyfiket huvud. spara en till vintern <3 #girlblogger #självutveckling #hobbyer #lärande #cozyhobbies",
+  "hu": "lassú hobbik egy kíváncsi fejnek. ments el egyet erre a télre <3 #girlblogger #önfejlesztés #hobbik #tanulás #cozyhobbies",
+  "sr": "spori hobiji za radoznalu glavu. sačuvaj jedan za ovu zimu <3 #girlblogger #licnirazvoj #hobiji #ucenje #cozyhobbies"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+ },
+ "notes": "Déclinaison G2 (BLEO, 06/12) de pt-030 « hobbies for a brain that never gets bored » (G1 gagnante : es-419 1,8 k r 3,77) : même promesse, autres mots (pt-049 la veille dans la même famille, autres éléments). Faits : la Nuit étoilée (1889) peinte d'après la vue de sa chambre à Saint-Rémy (vrai) ; Millais a peint la rive d'Ophélie en plein air à l'été 1851 avant d'ajouter le modèle (vrai) ; la neige paraît bleue à l'ombre parce qu'elle reflète le ciel (vrai) ; la Giralda de Séville, d'abord minaret à la fin du XIIe siècle, devenue clocher (vrai). Slide Sophia selon l'angle de placement du label. Photos neuves.",
+ "banque": {
+  "images/banque/couv-musee-galerie-statues.jpg": "9e64a088-5b72-4ea3-9318-30f7ce4b1c9b",
+  "images/banque/couv-monet-nympheas-rose.jpg": "030b2be2-64de-408a-89c9-c897b074de90",
+  "images/banque/van-gogh-nuit-etoilee.jpg": "0385e92f-6af1-4c57-96e6-cbbe250fce6a",
+  "images/banque/peinture-robe-blanche-fleurs.jpg": "0f9f4b02-6be8-4117-8d71-c3de647f06ea",
+  "images/banque/millais-ophelie-fleurs.jpg": "1d822618-ae0b-4948-bfcd-d705f6d91e8b",
+  "images/banque/millais-rive-ophelie.jpg": "2fc56646-0ff4-4168-bf47-6b189c5580a1",
+  "images/banque/allee-platanes-lumiere.jpg": "128f18f9-be47-4edc-9913-15fe0df4a741",
+  "images/banque/peinture-foret-neige.jpg": "4c01db65-a85d-4d48-b483-227aa7da7155",
+  "images/banque/montagne-neige-crepuscule.jpg": "4c2f46cc-8286-47ee-bed3-37d2f6b9046c",
+  "images/banque/cathedrale-rouen-facade.jpg": "ec6f6c6d-453a-4f17-a7b6-19d388886772",
+  "images/banque/giralda-seville.jpg": "1a571806-7859-48b4-841e-487ac4723125"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-musee-galerie-statues.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-monet-nympheas-rose.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "slow hobbies for\na mind that always\nwants more"
+   },
+   "fr": {
+    "titre": "des hobbies lents\npour un esprit qui\nen veut toujours\nplus"
+   },
+   "es": {
+    "titre": "hobbies lentos\npara una mente que\nsiempre quiere más"
+   },
+   "es-419": {
+    "titre": "hobbies lentos\npara una mente que\nsiempre quiere más"
+   },
+   "it": {
+    "titre": "hobby lenti\nper una mente\nche vuole sempre\ndi più"
+   },
+   "tr": {
+    "titre": "hep daha fazlasını\nisteyen bir zihin\niçin yavaş\nhobiler"
+   },
+   "pt-BR": {
+    "titre": "hobbies lentos pra\numa mente que\nsempre quer mais"
+   },
+   "sl": {
+    "titre": "počasni hobiji za\num, ki si vedno\nželi več"
+   },
+   "de": {
+    "titre": "langsame hobbys\nfür einen kopf,\nder immer\nmehr will"
+   },
+   "sk": {
+    "titre": "pomalé hobby pre\nmyseľ, ktorá chce\nvždy viac"
+   },
+   "sv": {
+    "titre": "långsamma hobbyer\nför ett sinne som\nalltid vill ha mer"
+   },
+   "hu": {
+    "titre": "lassú hobbik egy\nelmének, ami\nmindig többet\nakar"
+   },
+   "sr": {
+    "titre": "spori hobiji za\num koji uvek\nželi više"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/van-gogh-nuit-etoilee.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/peinture-robe-blanche-fleurs.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. one painter at a time",
+    "paragraphes": [
+     "Pick one painter and stay with them for a month. van gogh painted the starry night in 1889, from the view of his room in saint-rémy.",
+     "You start recognising their hand everywhere, like an old friend's writing"
+    ]
+   },
+   "fr": {
+    "titre": "1. un peintre à la fois",
+    "paragraphes": [
+     "Choisis un peintre et reste avec lui pendant un mois. van gogh a peint la nuit étoilée en 1889, d'après la vue de sa chambre à saint-rémy.",
+     "Tu reconnais sa main partout, comme l'écriture d'une vieille amie"
+    ]
+   },
+   "es": {
+    "titre": "1. un pintor cada vez",
+    "paragraphes": [
+     "Elige un pintor y quédate con él un mes. van gogh pintó la noche estrellada en 1889, desde la vista de su habitación en saint-rémy.",
+     "Empiezas a reconocer su mano en todas partes, como la letra de una vieja amiga"
+    ]
+   },
+   "es-419": {
+    "titre": "1. un pintor a la vez",
+    "paragraphes": [
+     "Elige un pintor y quédate con él un mes. van gogh pintó la noche estrellada en 1889, desde la vista de su cuarto en saint-rémy.",
+     "Empiezas a reconocer su mano en todos lados, como la letra de una vieja amiga"
+    ]
+   },
+   "it": {
+    "titre": "1. un pittore alla volta",
+    "paragraphes": [
+     "Scegli un pittore e resta con lui per un mese. van gogh dipinse la notte stellata nel 1889, dalla vista della sua stanza a saint-rémy.",
+     "Inizi a riconoscere la sua mano ovunque, come la scrittura di una vecchia amica"
+    ]
+   },
+   "tr": {
+    "titre": "1. her seferinde bir ressam",
+    "paragraphes": [
+     "Bir ressam seç ve bir ay onunla kal. van gogh yıldızlı gece'yi 1889'da saint-rémy'deki odasının manzarasından yaptı.",
+     "Onun elini her yerde tanımaya başlarsın, eski bir arkadaşın el yazısı gibi"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. um pintor de cada vez",
+    "paragraphes": [
+     "Escolha um pintor e fique com ele um mês. van gogh pintou a noite estrelada em 1889, a partir da vista do quarto dele em saint-rémy.",
+     "Você começa a reconhecer a mão dele em todo lugar, como a letra de uma velha amiga"
+    ]
+   },
+   "sl": {
+    "titre": "1. en slikar naenkrat",
+    "paragraphes": [
+     "Izberi slikarja in ostani z njim en mesec. van gogh je zvezdnato noč naslikal leta 1889, po razgledu iz svoje sobe v saint-rémyju.",
+     "Njegovo roko začneš prepoznavati povsod, kot pisavo stare prijateljice"
+    ]
+   },
+   "de": {
+    "titre": "1. ein maler nach dem anderen",
+    "paragraphes": [
+     "Such dir einen maler aus und bleib einen monat bei ihm. van gogh malte die sternennacht 1889, nach dem blick aus seinem zimmer in saint-rémy.",
+     "Du erkennst seine hand überall, wie die schrift einer alten freundin"
+    ]
+   },
+   "sk": {
+    "titre": "1. jeden maliar naraz",
+    "paragraphes": [
+     "Vyber si maliara a zostaň s ním mesiac. van gogh namaľoval hviezdnu noc v roku 1889 podľa výhľadu zo svojej izby v saint-rémy.",
+     "Jeho ruku začneš spoznávať všade, ako písmo starej priateľky"
+    ]
+   },
+   "sv": {
+    "titre": "1. en målare i taget",
+    "paragraphes": [
+     "Välj en målare och stanna hos honom i en månad. van gogh målade stjärnenatten 1889, efter utsikten från sitt rum i saint-rémy.",
+     "Du börjar känna igen hans hand överallt, som en gammal väns handstil"
+    ]
+   },
+   "hu": {
+    "titre": "1. egyszerre egy festő",
+    "paragraphes": [
+     "Válassz egy festőt, és maradj vele egy hónapig. van gogh 1889-ben festette a csillagos éjt, a saint-rémy-i szobája kilátása alapján.",
+     "Mindenhol felismered a kezét, mint egy régi barátnő kézírását"
+    ]
+   },
+   "sr": {
+    "titre": "1. jedan slikar odjednom",
+    "paragraphes": [
+     "Izaberi slikara i ostani sa njim mesec dana. van gog je zvezdanu noć naslikao 1889, prema pogledu iz svoje sobe u sen remiju.",
+     "Počneš da prepoznaješ njegovu ruku svuda, kao rukopis stare prijateljice"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/millais-ophelie-fleurs.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/millais-rive-ophelie.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. the story behind one painting",
+    "paragraphes": [
+     "Read how one famous painting was made. millais painted the riverbank of ophelia outdoors in the summer of 1851, before he added the model.",
+     "A painting with a backstory never feels like just a picture again"
+    ]
+   },
+   "fr": {
+    "titre": "2. l'histoire d'un tableau",
+    "paragraphes": [
+     "Lis comment un tableau célèbre a été fait. millais a peint la rive d'ophélie en plein air à l'été 1851, avant d'ajouter le modèle.",
+     "Un tableau avec une histoire n'est plus jamais une simple image"
+    ]
+   },
+   "es": {
+    "titre": "2. la historia de un cuadro",
+    "paragraphes": [
+     "Lee cómo se hizo un cuadro famoso. millais pintó la orilla de ofelia al aire libre en el verano de 1851, antes de añadir a la modelo.",
+     "Un cuadro con historia nunca vuelve a ser solo una imagen"
+    ]
+   },
+   "es-419": {
+    "titre": "2. la historia de un cuadro",
+    "paragraphes": [
+     "Lee cómo se hizo un cuadro famoso. millais pintó la orilla de ofelia al aire libre en el verano de 1851, antes de agregar a la modelo.",
+     "Un cuadro con historia nunca vuelve a ser solo una imagen"
+    ]
+   },
+   "it": {
+    "titre": "2. la storia di un quadro",
+    "paragraphes": [
+     "Leggi come è nato un quadro famoso. millais dipinse la riva dell'ofelia all'aperto nell'estate del 1851, prima di aggiungere la modella.",
+     "Un quadro con una storia non è mai più solo un'immagine"
+    ]
+   },
+   "tr": {
+    "titre": "2. bir tablonun hikâyesi",
+    "paragraphes": [
+     "Ünlü bir tablonun nasıl yapıldığını oku. millais ofelya'nın nehir kıyısını 1851 yazında açık havada, modeli eklemeden önce resmetti.",
+     "Hikâyesi olan bir tablo bir daha asla sadece bir resim olmaz"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. a história de um quadro",
+    "paragraphes": [
+     "Leia como um quadro famoso foi feito. millais pintou a margem do rio de ofélia ao ar livre no verão de 1851, antes de colocar a modelo.",
+     "Um quadro com história nunca mais é só uma imagem"
+    ]
+   },
+   "sl": {
+    "titre": "2. zgodba ene slike",
+    "paragraphes": [
+     "Preberi, kako je nastala slavna slika. millais je obrežje ofelije poleti 1851 slikal na prostem, preden je dodal model.",
+     "Slika z zgodbo ni nikoli več samo slika"
+    ]
+   },
+   "de": {
+    "titre": "2. die geschichte eines bildes",
+    "paragraphes": [
+     "Lies, wie ein berühmtes bild entstand. millais malte das flussufer der ophelia im sommer 1851 draußen, bevor er das modell einfügte.",
+     "Ein bild mit geschichte ist nie wieder nur ein bild"
+    ]
+   },
+   "sk": {
+    "titre": "2. príbeh jedného obrazu",
+    "paragraphes": [
+     "Prečítaj si, ako vznikol slávny obraz. millais maľoval breh rieky na ofélii v lete 1851 vonku, ešte predtým, než pridal modelku.",
+     "Obraz s príbehom už nikdy nie je len obrázok"
+    ]
+   },
+   "sv": {
+    "titre": "2. historien bakom en målning",
+    "paragraphes": [
+     "Läs hur en berömd målning kom till. millais målade flodbanken i ophelia utomhus sommaren 1851, innan han lade till modellen.",
+     "En målning med en historia är aldrig bara en bild igen"
+    ]
+   },
+   "hu": {
+    "titre": "2. egy festmény története",
+    "paragraphes": [
+     "Olvasd el, hogyan készült egy híres festmény. millais az ophélia folyópartját 1851 nyarán a szabadban festette, mielőtt hozzáadta a modellt.",
+     "Egy festmény a történetével sosem lesz többé csak egy kép"
+    ]
+   },
+   "sr": {
+    "titre": "2. priča jedne slike",
+    "paragraphes": [
+     "Pročitaj kako je nastala jedna slavna slika. mile je obalu reke na ofeliji slikao napolju u leto 1851, pre nego što je dodao model.",
+     "Slika sa pričom više nikad nije samo slika"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/allee-platanes-lumiere.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. easy topics",
+    "paragraphes": [
+     "People relax around someone curious who always has something light to share.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, so I always have an easy topic ready."
+    ]
+   },
+   "fr": {
+    "titre": "3. des sujets faciles",
+    "paragraphes": [
+     "Les gens se détendent avec quelqu'un de curieux qui a toujours quelque chose de léger à partager.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, alors j'ai toujours un sujet facile sous la main."
+    ]
+   },
+   "es": {
+    "titre": "3. temas fáciles",
+    "paragraphes": [
+     "La gente se relaja con alguien curioso que siempre tiene algo ligero que compartir.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, así que siempre tengo un tema fácil a mano."
+    ]
+   },
+   "es-419": {
+    "titre": "3. temas fáciles",
+    "paragraphes": [
+     "La gente se relaja con alguien curioso que siempre tiene algo ligero para compartir.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, así que siempre tengo un tema fácil a la mano."
+    ]
+   },
+   "it": {
+    "titre": "3. argomenti facili",
+    "paragraphes": [
+     "Le persone si rilassano con chi è curioso e ha sempre qualcosa di leggero da condividere.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, così ho sempre un argomento facile pronto."
+    ]
+   },
+   "tr": {
+    "titre": "3. kolay konular",
+    "paragraphes": [
+     "İnsanlar, paylaşacak hep hafif bir şeyi olan meraklı biriyle rahatlar.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, böylece hep hazırda kolay bir konum oluyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. assuntos fáceis",
+    "paragraphes": [
+     "As pessoas relaxam perto de alguém curioso que sempre tem algo leve pra contar.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, então sempre tenho um assunto fácil na manga."
+    ]
+   },
+   "sl": {
+    "titre": "3. lahke teme",
+    "paragraphes": [
+     "Ljudje se sprostijo ob nekom radovednem, ki ima vedno kaj lahkotnega za deliti.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, zato imam vedno pripravljeno lahko temo."
+    ]
+   },
+   "de": {
+    "titre": "3. leichte themen",
+    "paragraphes": [
+     "Menschen entspannen sich bei jemandem, der neugierig ist und immer etwas leichtes zu erzählen hat.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, also habe ich immer ein leichtes thema parat."
+    ]
+   },
+   "sk": {
+    "titre": "3. ľahké témy",
+    "paragraphes": [
+     "Ľudia sa uvoľnia pri niekom zvedavom, kto má vždy čo ľahké povedať.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, takže mám vždy pripravenú ľahkú tému."
+    ]
+   },
+   "sv": {
+    "titre": "3. lätta samtalsämnen",
+    "paragraphes": [
+     "Folk slappnar av med någon nyfiken som alltid har något lätt att dela.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, så jag har alltid ett lätt ämne redo."
+    ]
+   },
+   "hu": {
+    "titre": "3. könnyű témák",
+    "paragraphes": [
+     "Az emberek megnyugszanak egy kíváncsi ember mellett, akinek mindig van valami könnyed megosztanivalója.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, így mindig van egy könnyű témám."
+    ]
+   },
+   "sr": {
+    "titre": "3. lake teme",
+    "paragraphes": [
+     "Ljudi se opuste pored nekog radoznalog ko uvek ima nešto lagano da podeli.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, pa uvek imam spremnu laku temu."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/peinture-foret-neige.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/montagne-neige-crepuscule.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. painting winter",
+    "paragraphes": [
+     "Paint one snowy landscape in watercolour. snow looks blue in the shadows because it reflects the sky.",
+     "You'll never use plain white for snow again"
+    ]
+   },
+   "fr": {
+    "titre": "4. peindre l'hiver",
+    "paragraphes": [
+     "Peins un paysage enneigé à l'aquarelle. la neige paraît bleue à l'ombre parce qu'elle reflète le ciel.",
+     "Tu n'utiliseras plus jamais du blanc pur pour la neige"
+    ]
+   },
+   "es": {
+    "titre": "4. pintar el invierno",
+    "paragraphes": [
+     "Pinta un paisaje nevado en acuarela. la nieve parece azul en la sombra porque refleja el cielo.",
+     "Nunca más usarás blanco puro para la nieve"
+    ]
+   },
+   "es-419": {
+    "titre": "4. pintar el invierno",
+    "paragraphes": [
+     "Pinta un paisaje nevado en acuarela. la nieve se ve azul en la sombra porque refleja el cielo.",
+     "Nunca más vas a usar blanco puro para la nieve"
+    ]
+   },
+   "it": {
+    "titre": "4. dipingere l'inverno",
+    "paragraphes": [
+     "Dipingi un paesaggio innevato ad acquerello. la neve sembra blu in ombra perché riflette il cielo.",
+     "Non userai mai più il bianco puro per la neve"
+    ]
+   },
+   "tr": {
+    "titre": "4. kışı resmetmek",
+    "paragraphes": [
+     "Karlı bir manzarayı suluboyayla yap. kar gölgede mavi görünür, çünkü gökyüzünü yansıtır.",
+     "Kar için bir daha asla düz beyaz kullanmayacaksın"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. pintar o inverno",
+    "paragraphes": [
+     "Pinte uma paisagem com neve em aquarela. a neve parece azul na sombra porque reflete o céu.",
+     "Você nunca mais vai usar branco puro pra neve"
+    ]
+   },
+   "sl": {
+    "titre": "4. slikanje zime",
+    "paragraphes": [
+     "Z akvarelom naslikaj zasnežen pejsaž. sneg je v senci videti moder, ker odseva nebo.",
+     "Za sneg nikoli več ne boš uporabila čiste bele"
+    ]
+   },
+   "de": {
+    "titre": "4. den winter malen",
+    "paragraphes": [
+     "Mal eine schneelandschaft in aquarell. schnee wirkt im schatten blau, weil er den himmel spiegelt.",
+     "Du nimmst nie wieder reines weiß für schnee"
+    ]
+   },
+   "sk": {
+    "titre": "4. maľovať zimu",
+    "paragraphes": [
+     "Namaľuj akvarelom zasneženú krajinu. sneh v tieni vyzerá modro, lebo odráža oblohu.",
+     "Na sneh už nikdy nepoužiješ čistú bielu"
+    ]
+   },
+   "sv": {
+    "titre": "4. att måla vintern",
+    "paragraphes": [
+     "Måla ett snölandskap i akvarell. snö ser blå ut i skuggan eftersom den speglar himlen.",
+     "Du använder aldrig rent vitt för snö igen"
+    ]
+   },
+   "hu": {
+    "titre": "4. a tél megfestése",
+    "paragraphes": [
+     "Fess akvarellel egy havas tájat. a hó árnyékban kéknek látszik, mert az eget tükrözi.",
+     "Soha többé nem használsz tiszta fehéret a hóhoz"
+    ]
+   },
+   "sr": {
+    "titre": "4. slikanje zime",
+    "paragraphes": [
+     "Naslikaj akvarelom snežni pejzaž. sneg u senci deluje plavo jer odražava nebo.",
+     "Za sneg više nikad nećeš koristiti čistu belu"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/cathedrale-rouen-facade.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/giralda-seville.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. one building's history",
+    "paragraphes": [
+     "Choose one famous building and learn its life story. the giralda in seville was built as a minaret in the 1100s and later became a bell tower.",
+     "Every trip becomes a history lesson you actually enjoy"
+    ]
+   },
+   "fr": {
+    "titre": "5. l'histoire d'un monument",
+    "paragraphes": [
+     "Choisis un monument célèbre et apprends sa vie. la giralda de séville a été construite comme minaret au xiie siècle, puis est devenue un clocher.",
+     "Chaque voyage devient une leçon d'histoire que tu aimes vraiment"
+    ]
+   },
+   "es": {
+    "titre": "5. la historia de un edificio",
+    "paragraphes": [
+     "Elige un edificio famoso y aprende su historia. la giralda de sevilla se construyó como alminar en el siglo xii y luego se convirtió en campanario.",
+     "Cada viaje se vuelve una lección de historia que de verdad disfrutas"
+    ]
+   },
+   "es-419": {
+    "titre": "5. la historia de un edificio",
+    "paragraphes": [
+     "Elige un edificio famoso y aprende su historia. la giralda de sevilla se construyó como alminar en el siglo xii y después se volvió campanario.",
+     "Cada viaje se vuelve una clase de historia que de verdad disfrutas"
+    ]
+   },
+   "it": {
+    "titre": "5. la storia di un edificio",
+    "paragraphes": [
+     "Scegli un edificio famoso e impara la sua vita. la giralda di siviglia fu costruita come minareto nel xii secolo e poi divenne un campanile.",
+     "Ogni viaggio diventa una lezione di storia che ti piace davvero"
+    ]
+   },
+   "tr": {
+    "titre": "5. bir yapının tarihi",
+    "paragraphes": [
+     "Ünlü bir yapı seç ve hayat hikâyesini öğren. sevilla'daki giralda 12. yüzyılda minare olarak inşa edildi, sonra çan kulesine dönüştü.",
+     "Her gezi gerçekten keyif aldığın bir tarih dersine dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. a história de um prédio",
+    "paragraphes": [
+     "Escolha um prédio famoso e aprenda a história dele. a giralda de sevilha foi construída como minarete no século xii e depois virou campanário.",
+     "Toda viagem vira uma aula de história que você curte de verdade"
+    ]
+   },
+   "sl": {
+    "titre": "5. zgodovina ene stavbe",
+    "paragraphes": [
+     "Izberi slavno stavbo in spoznaj njeno življenje. giralda v sevilli je bila v 12. stoletju zgrajena kot minaret in pozneje postala zvonik.",
+     "Vsako potovanje postane ura zgodovine, ki te res veseli"
+    ]
+   },
+   "de": {
+    "titre": "5. die geschichte eines gebäudes",
+    "paragraphes": [
+     "Such dir ein berühmtes gebäude aus und lern seine geschichte. die giralda in sevilla wurde im 12. jahrhundert als minarett gebaut und später zum glockenturm.",
+     "Jede reise wird zur geschichtsstunde, die dir wirklich spaß macht"
+    ]
+   },
+   "sk": {
+    "titre": "5. história jednej stavby",
+    "paragraphes": [
+     "Vyber si slávnu stavbu a spoznaj jej život. giralda v seville bola postavená ako minaret v 12. storočí a neskôr sa stala zvonicou.",
+     "Každý výlet sa zmení na hodinu dejepisu, ktorá ťa naozaj baví"
+    ]
+   },
+   "sv": {
+    "titre": "5. en byggnads historia",
+    "paragraphes": [
+     "Välj en berömd byggnad och lär dig dess historia. giralda i sevilla byggdes som minaret på 1100-talet och blev senare ett klocktorn.",
+     "Varje resa blir en historielektion du faktiskt tycker om"
+    ]
+   },
+   "hu": {
+    "titre": "5. egy épület története",
+    "paragraphes": [
+     "Válassz egy híres épületet, és ismerd meg az életét. a sevillai giralda a 12. században minaretnek épült, később harangtorony lett.",
+     "Minden utazás egy történelemóra lesz, amit tényleg élvezel"
+    ]
+   },
+   "sr": {
+    "titre": "5. istorija jedne građevine",
+    "paragraphes": [
+     "Izaberi slavnu građevinu i upoznaj njen život. giralda u sevilji sagrađena je kao minaret u 12. veku, a kasnije je postala zvonik.",
+     "Svako putovanje postane čas istorije u kom stvarno uživaš"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ccce325b-8910-43ee-92d4-efb7f010e2f8"
+}

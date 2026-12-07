@@ -39,7 +39,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
   - aucun accent coupé ;
   - aucun bloc réduit (`npm run rendu` signale « bloc réduit à … % » : raccourcis le texte).
   
-  Sinon, il attend le lendemain.
+  Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Faire un remake (`posts/mx-NNN.json`)
 

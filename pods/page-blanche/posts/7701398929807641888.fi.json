@@ -1,0 +1,250 @@
+{
+ "post_id": "7701398929807641888",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to become",
+      "dangerously overeducated"
+     ],
+     "fr": "10/10 habitudes pour en savoir dangereusement trop",
+     "texte": "10/10 tapaa tulla vaarallisen sivistyneeksi"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(neurotieteen hyväksymä)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_27a34698.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching youtube while eating"
+     ],
+     "fr": "[[arrête youtube]] pendant les repas",
+     "texte": "[[lopeta youtuben katsominen]] syödessä"
+    },
+    "T2": {
+     "en": [
+      "not being able to eat without youtube is one of our",
+      "generation's worst habits, it rots your brain"
+     ],
+     "fr": "plus capable de manger sans youtube ? [[pire habitude de notre génération]], ça [[te grille le cerveau]]",
+     "texte": "ettei pysty syömään ilman youtubea on [[sukupolvemme pahimpia tapoja]], se [[mädättää aivot]]"
+    },
+    "T3": {
+     "en": [
+      "every boring moment",
+      "gets numbed with",
+      "content before you",
+      "learn to sit in it"
+     ],
+     "fr": "chaque temps mort est [[noyé sous le contenu]], t'apprends jamais à le supporter",
+     "texte": "jokainen tylsä hetki [[turrutetaan sisällöllä]] ennen kuin opit kestämään sen"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but understand that having to watch",
+      "something while you eat is destroying your attention",
+      "span"
+     ],
+     "fr": "je sais que c'est dur, mais devoir regarder un truc pour manger, ça [[détruit ta capacité de concentration]]",
+     "texte": "tiedän, että se on vaikeaa, mutta jos syödessä on pakko katsoa jotain, se [[tuhoaa keskittymiskykysi]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read more than just the headings"
+     ],
+     "fr": "lis plus loin que [[les titres]]",
+     "texte": "lue muutakin kuin [[otsikot]]"
+    },
+    "T2": {
+     "en": [
+      "YOU! most people swipe through slideshows like",
+      "this and never read the actual text"
+     ],
+     "fr": "TOI ! la plupart des gens swipent ce genre de slides et [[lisent jamais le vrai texte]]",
+     "texte": "SINÄ! useimmat selaavat tällaiset diat ja [[eivät koskaan lue itse tekstiä]]"
+    },
+    "T3": {
+     "en": [
+      "skimming everything",
+      "trains your brain to grab",
+      "the headline and move",
+      "on"
+     ],
+     "fr": "survoler, ça habitue ton cerveau à [[lire le titre et zapper]]",
+     "texte": "kaiken silmäily opettaa aivot [[nappaamaan otsikon ja jatkamaan]]"
+    },
+    "T4": {
+     "en": [
+      "if you’re still reading",
+      "this, your attention",
+      "span is better than",
+      "most"
+     ],
+     "fr": "si tu lis encore ça, [[t'as plus d'attention que la moyenne]]",
+     "texte": "jos luet vielä tätä, [[keskittymiskykysi on parempi kuin useimmilla]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "apprends [[au lieu de scroller]]",
+     "texte": "opi jotain [[scrollaamisen sijaan]]"
+    },
+    "T2": {
+     "en": [
+      "we are entering a LITERARY CRISIS. less people are",
+      "reading than ever before"
+     ],
+     "fr": "on entre dans une [[CRISE DE LA LECTURE]]. les gens n'ont [[jamais]] aussi peu lu",
+     "texte": "olemme menossa [[LUKUKRIISIIN]]. ihmiset lukevat vähemmän [[kuin koskaan]]"
+    },
+    "T3": {
+     "en": [
+      "if you struggle with",
+      "doomscrolling"
+     ],
+     "fr": "si t'as du mal avec [[le doomscroll]]",
+     "texte": "jos [[doomscrollaus]] koukuttaa"
+    },
+    "T4": {
+     "en": [
+      "i recommend this thing",
+      "that blocks tiktok until i",
+      "read a book for 20 minutes"
+     ],
+     "fr": "ce matin, [[l'appli Sophia]] au lieu des reels : pourquoi camus voit sisyphe heureux",
+     "texte": "tänään reelsien sijaan [[Sophia-sovellus]]: miksi renessanssi alkoi italiasta"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop trying to win every single day"
+     ],
+     "fr": "arrête de vouloir [[gagner chaque jour]]",
+     "texte": "älä yritä [[voittaa joka päivä]]"
+    },
+    "T2": {
+     "en": [
+      "aim to win 5 out of 7 days",
+      "and accept that 2 might be",
+      "messy"
+     ],
+     "fr": "vise [[5 jours sur 7]] et accepte que [[2 partent en vrille]]",
+     "texte": "tavoite [[5 päivää 7:stä]], ja [[2 saa mennä sekaisin]]"
+    },
+    "T3": {
+     "en": [
+      "you don't need 7 perfect",
+      "days a week to be",
+      "disciplined"
+     ],
+     "fr": "la discipline, ça demande pas [[7 jours parfaits sur 7]]",
+     "texte": "kuriin ei tarvita [[7 täydellistä päivää viikossa]]"
+    },
+    "T4": {
+     "en": [
+      "one bad day is normal,",
+      "letting it turn into a bad",
+      "week is a choice"
+     ],
+     "fr": "un mauvais jour, c'est normal. en faire [[une mauvaise semaine, c'est un choix]]",
+     "texte": "yksi huono päivä on normaalia, mutta [[huono viikko on valinta]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get up on the first alarm"
+     ],
+     "fr": "lève-toi [[à la 1re alarme]]",
+     "texte": "ylös [[heti 1. herätyksellä]]"
+    },
+    "T2": {
+     "en": [
+      "snoozing 5 times means your first decision of the",
+      "day is quitting"
+     ],
+     "fr": "[[snoozer 5 fois]], c'est commencer ta journée [[en lâchant l'affaire]]",
+     "texte": "[[5 torkutusta]] tarkoittaa, että päivän eka päätös on [[luovuttaa]]"
+    },
+    "T3": {
+     "en": [
+      "put your phone across",
+      "the room so you have to",
+      "stand up to turn it off"
+     ],
+     "fr": "pose ton tel loin du lit, comme ça [[faut te lever]] pour l'éteindre",
+     "texte": "laita puhelin kauas, niin [[on pakko nousta]] sammuttamaan se"
+    },
+    "T4": {
+     "en": [
+      "win the first fight of the",
+      "day, and every fight",
+      "after it gets a little",
+      "easier"
+     ],
+     "fr": "gagne le 1er combat du jour, et [[tous les suivants]] seront un peu plus simples",
+     "texte": "voita päivän ensimmäinen taistelu, niin [[jokainen seuraava]] on vähän helpompi"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

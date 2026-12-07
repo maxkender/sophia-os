@@ -1,0 +1,277 @@
+{
+  "source_id": "lo-008",
+  "compte": "thatgirlvaultco",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+    "vues": 134000,
+    "publie_le": "2026-11-03",
+    "accroche": "foods that support healthy weight gain"
+  },
+  "type_bleo": "full_test",
+  "titre": "foods that support healthy weight gain 🥑\n\n#healthyfood #healthyeating #weightgain #nutrition #wellness",
+  "langue_source": "en",
+  "musique_titre": "Housewife",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7697010651306838068",
+  "inspirations": [],
+  "notes": "« foods that support healthy weight gain » de @thatgirlvaultco (134 k vues, 7 slides, 5 reprises) : sur chaque slide, deux aliments l'un sur l'autre, chacun son mot « Classique » de TikTok au milieu de sa photo. Images PROPRES sans IA : ses lettres recalées et refaites par retouche par exemples. Couverture : sa photo du haut (un tapis de marque, un ordinateur à pomme) remplacée sur les deux rendus par la banque de l'OS (kiwis, 1ba3c9c0) ; sa photo du milieu (une femme, son texte et ses émojis) remplacée sur l'image propre seulement (bol de noix, 70a84f59). Aucune célébrité. Prendre du poids sainement, sans promesse ni chiffre. Slide 6, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa (5b5c288b) et la vraie capture de Calyra, libellés anglais ; son texte pont sans appli. Full test. Ses slides 6 (saumon / pain complet) et 7 (huile d'olive / lait) ne sont pas reprises : la retouche laissait des taches. Slide 3 : sa photo du poulet remplacée sur l'image propre par la banque (24777677), pour la même raison. Slide 4 : sa photo du yaourt remplacée de même (yaourt aux fraises, 0ad8cf7b).",
+  "images": {
+    "images/source/7703756748452121874/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+      "slide": 1
+    },
+    "images/source/7703756748452121874/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+      "slide": 2
+    },
+    "images/source/7703756748452121874/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+      "slide": 3
+    },
+    "images/source/7703756748452121874/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+      "slide": 4
+    },
+    "images/source/7703756748452121874/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7703756748452121874",
+      "slide": 5
+    },
+    "images/banque/kiwis.jpg": {
+      "source": "banque",
+      "banque": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+    },
+    "images/banque/bol-noix.jpg": {
+      "source": "banque",
+      "banque": "70a84f59-babb-4e6b-8fdd-f343ab7b0fe2"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    },
+    "images/banque/poulet-grille.jpg": {
+      "source": "banque",
+      "banque": "24777677-dbf0-40c3-9044-9b67d908c320"
+    },
+    "images/banque/yaourt-fraises.jpg": {
+      "source": "banque",
+      "banque": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7703756748452121874/1.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            640
+          ],
+          "src": "images/banque/kiwis.jpg"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/bol-noix.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "foods that support healthy weight gain",
+      "legende_banque": "collage of three photos: a white bowl of sliced kiwi, a green bowl of mixed nuts, toast with egg and avocado with blueberries and arugula on a plate",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/1.jpg",
+      "media_id": "2b8c55dc-eb37-4ce9-b2b9-628cefbb5f92"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7703756748452121874/2.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            350,
+            434,
+            372,
+            92
+          ],
+          "ancien": "peanut butter"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            398,
+            1334,
+            284,
+            92
+          ],
+          "ancien": "avocados"
+        }
+      ],
+      "texte_overlay": "peanut butter\navocados",
+      "legende_banque": "a jar of creamy peanut butter above a bowl of halved avocados",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/2.jpg",
+      "media_id": "f9d640b5-7816-4512-8b81-b87e8a638e24"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7703756748452121874/3.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            454,
+            566,
+            172,
+            92
+          ],
+          "ancien": "eggs"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/poulet-grille.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "eggs\nchicken",
+      "legende_banque": "halved boiled eggs with black pepper on a plate above seasoned grilled chicken breasts on a white plate",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/3.jpg",
+      "media_id": "3ba29840-41e4-41e7-8e8d-dce5f3def3ca"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7703756748452121874/4.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            462,
+            462,
+            156,
+            92
+          ],
+          "ancien": "nuts"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/yaourt-fraises.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "nuts\ngreek yogurt",
+      "legende_banque": "a tin of walnuts, almonds, cashews and dark chocolate above a bowl of yogurt with strawberries",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/4.jpg",
+      "media_id": "938082b0-b2f8-4bbe-a307-64031a33e401"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7703756748452121874/5.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            462,
+            470,
+            156,
+            92
+          ],
+          "ancien": "oats"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            414,
+            1326,
+            252,
+            92
+          ],
+          "ancien": "bananas"
+        }
+      ],
+      "texte_overlay": "oats\nbananas",
+      "legende_banque": "a bowl of cooked oatmeal with a spoon above a bowl of sliced bananas",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/5.jpg",
+      "media_id": "ea47fa07-a57b-4393-9e8c-97c24ca5dc4c"
+    },
+    {
+      "position": 6,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: keep an eye on your protein too",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-008/6.jpg",
+      "media_id": "0365917a-0e07-479b-9b8c-24d2fc8e713f"
+    }
+  ]
+}

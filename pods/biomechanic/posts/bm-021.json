@@ -1,0 +1,731 @@
+{
+ "id": "bm-021",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7694275661430656278",
+  "vues": 363100,
+  "publie_le": "2026-10-08",
+  "accroche": "Job Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "job tierlist for optimal health",
+  "it": "tierlist dei lavori per la salute",
+  "hu": "munka tierlist az egészségért",
+  "sr": "tierlista poslova za zdravlje",
+  "ro": "tierlist joburi pentru sănătate",
+  "de": "job tierlist für deine gesundheit",
+  "tr": "sağlık için iş tier listesi"
+ },
+ "legendes": {
+  "en": "be honest, where does your job land? 💼 #health #job #biohacking #wellness #work",
+  "it": "sii sincero, dove finisce il tuo lavoro? 💼 #salute #lavoro #benessere #biohacking #carriera",
+  "hu": "őszintén, hova kerül a munkád? 💼 #egészség #munka #biohacking #wellness #karrier",
+  "sr": "iskreno, gde se nalazi tvoj posao? 💼 #zdravlje #posao #biohacking #wellness #karijera",
+  "ro": "sincer, unde ajunge jobul tău? 💼 #sănătate #job #biohacking #wellness #carieră",
+  "de": "mal ehrlich, wo landet dein job? 💼 #gesundheit #job #biohacking #wellness #arbeit",
+  "tr": "dürüst ol, senin işin nerede? 💼 #sağlık #iş #biohacking #wellness #kariyer"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 07/12 (règle du 6/12, ROUTINE 4.4) du post prouvé de @thebiomechanic « Job Tierlist For Optimal Health (Science based) » (363,1 k vues, 08/10, 13 slides, métiers britanniques). Pas de type_bleo : c'est un remake, le lien du post en source. Même accroche, même promesse (classer des métiers pour la santé), même couverture que bmc-004 (tête, croquis metiers, jauge CORTISOL, « Job » en rouge) ; métiers, textes et photos à nous, tous différents de bmc-004. 11 slides au lieu de 13 : 10 métiers seulement, la banque n'ayant pas d'autre photo de métier sans célébrité, marque ni visage identifiable (hôpital, camion, cuisine écartés). Élément Calyra (slide 9, second A tier) « Any Job, Meals Tracked » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Recadrages : l'avion de la photo d'aéroport hors cadre (logo de compagnie), le short de la photo de salle hors cadre (logo), le bas du reformer hors cadre (marque). Faits : le travail de nuit dérègle le rythme circadien et raccourcit le sommeil (CIRC, études sur le travail posté) ; la sédentarité prolongée est liée à une moins bonne santé cardio-métabolique, même chez les actifs (OMS 2020) ; la lumière du matin aide à recaler l'horloge après un vol ; la natation est un exercice complet à faible impact ; la musculation entretient muscles et os (OMS) ; le pilates travaille gainage, équilibre et souplesse. Rien de médical, aucun chiffre promis.",
+ "banque": {
+  "images/banque/jb-nuit.jpg": "019eee17-65d4-46c9-8dba-24657dd984fb",
+  "images/banque/jb-laptop.jpg": "009e8c17-53da-4686-9eb8-4cd2d807e625",
+  "images/banque/jb-aeroport.jpg": "0c176c3b-5fb6-4c21-a193-81c1fdb20a99",
+  "images/banque/jb-guitare.jpg": "096f6be5-e51c-4a2f-b1e2-007ecb7a4cd1",
+  "images/banque/jb-piscine.jpg": "0c8bade8-3ec1-4505-997f-9aeab8ff3978",
+  "images/banque/jb-coach.jpg": "00619f10-c88b-4b6f-88a9-5ea3f2e7630a",
+  "images/banque/jb-pilates.jpg": "526b0189-7b18-4685-adc3-6cb11f2bb36a",
+  "images/banque/lu-saumon-concombre.jpg": "ce6e4dd3-5396-45ec-89ea-b138668b8122",
+  "images/banque/jb-yoga.jpg": "037e3034-9866-45f6-a4ec-193f18b36ad4",
+  "images/banque/jb-surf.jpg": "0dd79302-3132-4f5a-998c-94db0a1d3940"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/metiers.jpg",
+   "en": {
+    "lignes": [
+     "~Job~ Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "~Lavori~ Tierlist",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "~Munka~ Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "~Poslovi~ Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist ~Joburi~",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "~Job~ Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "~İş~ Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-nuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Night Shift Office Worker",
+    "paragraphes": [
+     "Working through the night puts your body clock against the sun. Night workers tend to sleep less and eat at odd hours.",
+     "If you can't avoid it, keep the same sleep window every day, even on days off."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Ufficio a Turni di Notte",
+    "paragraphes": [
+     "Lavorare di notte mette il tuo orologio biologico contro il sole. Chi lavora di notte tende a dormire meno e a mangiare a orari strani.",
+     "Se non puoi evitarlo, tieni la stessa fascia di sonno ogni giorno, anche nei giorni liberi."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Éjszakai Irodai Műszak",
+    "paragraphes": [
+     "Az éjszakai munka szembeállítja a belső órádat a nappal. Az éjszakások általában kevesebbet alszanak és furcsa időpontokban esznek.",
+     "Ha nem kerülheted el, tartsd ugyanazt az alvási sávot minden nap, szabadnapokon is."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Noćna Smena u Kancelariji",
+    "paragraphes": [
+     "Rad tokom noći stavlja tvoj biološki sat protiv sunca. Noćni radnici obično spavaju manje i jedu u čudno vreme.",
+     "Ako ne možeš da izbegneš, drži isti period sna svaki dan, i kad si slobodan."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Tura de Noapte la Birou",
+    "paragraphes": [
+     "Munca peste noapte îți pune ceasul intern împotriva soarelui. Cei care lucrează noaptea dorm de obicei mai puțin și mănâncă la ore ciudate.",
+     "Dacă nu poți evita, păstrează același interval de somn în fiecare zi, chiar și în zilele libere."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Nachtschicht im Büro",
+    "paragraphes": [
+     "Nachtarbeit stellt deine innere Uhr gegen die Sonne. Nachtarbeiter schlafen meist weniger und essen zu seltsamen Zeiten.",
+     "Wenn es nicht anders geht, halte jeden Tag dasselbe Schlaffenster, auch an freien Tagen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece Vardiyasında Ofis",
+    "paragraphes": [
+     "Gece çalışmak iç saatini güneşe karşı koyar. Gece çalışanlar genelde daha az uyur ve garip saatlerde yer.",
+     "Kaçamıyorsan her gün, izin günlerinde bile aynı uyku aralığını koru."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-laptop.jpg",
+   "cadrage": {
+    "y": 0.15
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Eight Hours At A Desk",
+    "paragraphes": [
+     "Long, unbroken sitting is linked to worse heart and metabolic health, even in people who train after work.",
+     "Stand up and walk for a few minutes every half hour."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Otto Ore alla Scrivania",
+    "paragraphes": [
+     "Stare seduti a lungo senza pause è legato a una peggiore salute del cuore e del metabolismo, anche in chi si allena dopo il lavoro.",
+     "Alzati e cammina qualche minuto ogni mezz'ora."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Nyolc Óra az Íróasztalnál",
+    "paragraphes": [
+     "A hosszú, megszakítás nélküli ülés rosszabb szív- és anyagcsere-egészséggel jár, még azoknál is, akik munka után edzenek.",
+     "Félóránként állj fel és sétálj pár percet."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Osam Sati za Stolom",
+    "paragraphes": [
+     "Dugo sedenje bez pauze povezano je sa lošijim zdravljem srca i metabolizma, čak i kod onih koji treniraju posle posla.",
+     "Ustani i prošetaj par minuta svakih pola sata."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Opt Ore la Birou",
+    "paragraphes": [
+     "Statul mult pe scaun fără pauze e legat de o sănătate mai slabă a inimii și a metabolismului, chiar și la cei care se antrenează după muncă.",
+     "Ridică-te și mergi câteva minute la fiecare jumătate de oră."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Acht Stunden am Schreibtisch",
+    "paragraphes": [
+     "Langes Sitzen ohne Pause hängt mit schlechterer Herz- und Stoffwechselgesundheit zusammen, selbst bei Leuten, die nach der Arbeit trainieren.",
+     "Steh jede halbe Stunde auf und geh ein paar Minuten."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Masada Sekiz Saat",
+    "paragraphes": [
+     "Uzun ve aralıksız oturmak, işten sonra spor yapanlarda bile daha kötü kalp ve metabolizma sağlığıyla ilişkilidir.",
+     "Her yarım saatte kalk ve birkaç dakika yürü."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-aeroport.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Cabin Crew",
+    "paragraphes": [
+     "Time zones, dry cabin air and irregular meals make it hard to keep any routine.",
+     "Daylight in the morning at your destination helps your body clock adjust faster."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Assistente di Volo",
+    "paragraphes": [
+     "Fusi orari, aria secca in cabina e pasti irregolari rendono difficile tenere una routine.",
+     "La luce del mattino a destinazione aiuta l'orologio biologico ad adattarsi prima."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Légiutas-kísérő",
+    "paragraphes": [
+     "Időzónák, száraz levegő a kabinban és rendszertelen étkezés: nehéz bármilyen rutint tartani.",
+     "A reggeli napfény az úti célon segít, hogy a belső órád gyorsabban átálljon."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Kabinsko Osoblje",
+    "paragraphes": [
+     "Vremenske zone, suv vazduh u kabini i neredovni obroci otežavaju bilo kakvu rutinu.",
+     "Jutarnje svetlo na odredištu pomaže da se biološki sat brže prilagodi."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Personal de Cabină",
+    "paragraphes": [
+     "Fusurile orare, aerul uscat din cabină și mesele neregulate fac greu de păstrat orice rutină.",
+     "Lumina de dimineață la destinație ajută ceasul intern să se adapteze mai repede."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Flugbegleiter",
+    "paragraphes": [
+     "Zeitzonen, trockene Kabinenluft und unregelmäßige Mahlzeiten machen jede Routine schwer.",
+     "Morgenlicht am Zielort hilft deiner inneren Uhr, sich schneller umzustellen."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Kabin Ekibi",
+    "paragraphes": [
+     "Saat dilimleri, kabinin kuru havası ve düzensiz öğünler bir rutini korumayı zorlaştırır.",
+     "Varış yerinde sabah ışığı iç saatinin daha hızlı uyum sağlamasına yardım eder."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-guitare.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Touring Musician",
+    "paragraphes": [
+     "Late nights, long drives and irregular meals, but plenty of standing and moving on stage.",
+     "The ones who last on tour are the ones who protect their sleep between shows."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Musicista in Tour",
+    "paragraphes": [
+     "Notti tardi, lunghi viaggi e pasti irregolari, ma tanto stare in piedi e muoversi sul palco.",
+     "Chi dura in tour è chi protegge il sonno tra un concerto e l'altro."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Turnézó Zenész",
+    "paragraphes": [
+     "Késő éjszakák, hosszú utak és rendszertelen étkezés, de sok állás és mozgás a színpadon.",
+     "Azok bírják a turnét, akik a koncertek között vigyáznak az alvásukra."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Muzičar na Turneji",
+    "paragraphes": [
+     "Kasne noći, duga putovanja i neredovni obroci, ali mnogo stajanja i kretanja na bini.",
+     "Na turneji izdrže oni koji čuvaju san između koncerata."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Muzician în Turneu",
+    "paragraphes": [
+     "Nopți târzii, drumuri lungi și mese neregulate, dar mult stat în picioare și mișcare pe scenă.",
+     "Rezistă în turneu cei care își protejează somnul între concerte."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Musiker auf Tour",
+    "paragraphes": [
+     "Lange Nächte, lange Fahrten und unregelmäßiges Essen, aber viel Stehen und Bewegung auf der Bühne.",
+     "Durch die Tour kommen die, die ihren Schlaf zwischen den Shows schützen."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Turnedeki Müzisyen",
+    "paragraphes": [
+     "Geç geceler, uzun yolculuklar ve düzensiz öğünler, ama sahnede bolca ayakta durma ve hareket.",
+     "Turnede dayananlar, konserler arasında uykusunu koruyanlardır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-piscine.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Swimming Coach",
+    "paragraphes": [
+     "On your feet all day and in the water often: swimming works the whole body with little impact on the joints.",
+     "Early pool sessions mean early nights, which usually helps sleep."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Allenatore di Nuoto",
+    "paragraphes": [
+     "In piedi tutto il giorno e spesso in acqua: il nuoto allena tutto il corpo con poco impatto sulle articolazioni.",
+     "Gli allenamenti presto al mattino portano ad andare a letto presto, e questo aiuta il sonno."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Úszóedző",
+    "paragraphes": [
+     "Egész nap talpon és gyakran a vízben: az úszás az egész testet dolgoztatja, kevés terheléssel az ízületeken.",
+     "A korai edzések korai lefekvéssel járnak, ami általában jót tesz az alvásnak."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Trener Plivanja",
+    "paragraphes": [
+     "Ceo dan na nogama i često u vodi: plivanje radi celo telo uz malo opterećenja zglobova.",
+     "Rani treninzi znače rano spavanje, što obično pomaže snu."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Antrenor de Înot",
+    "paragraphes": [
+     "Toată ziua în picioare și des în apă: înotul lucrează tot corpul cu impact mic asupra articulațiilor.",
+     "Antrenamentele devreme înseamnă culcat devreme, ceea ce de obicei ajută somnul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Schwimmtrainer",
+    "paragraphes": [
+     "Den ganzen Tag auf den Beinen und oft im Wasser: Schwimmen trainiert den ganzen Körper und schont die Gelenke.",
+     "Frühe Trainings bedeuten frühe Nächte, und das hilft meist dem Schlaf."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yüzme Antrenörü",
+    "paragraphes": [
+     "Bütün gün ayakta ve sık sık suda: yüzme eklemleri az yorarak tüm vücudu çalıştırır.",
+     "Erken antrenmanlar erken yatmak demektir, bu da genelde uykuya iyi gelir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-coach.jpg",
+   "cadrage": {
+    "y": 0.2
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Personal Trainer",
+    "paragraphes": [
+     "You move all day and lift regularly, which keeps muscle and bone strong as you age.",
+     "The risk is long days with no real break, so plan your meals ahead."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Personal Trainer",
+    "paragraphes": [
+     "Ti muovi tutto il giorno e sollevi pesi spesso, e questo mantiene forti muscoli e ossa con l'età.",
+     "Il rischio sono giornate lunghe senza vere pause, quindi pianifica i pasti."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Személyi Edző",
+    "paragraphes": [
+     "Egész nap mozogsz és rendszeresen emelsz, ami az évek során is erősen tartja az izmot és a csontot.",
+     "A kockázat a hosszú nap valódi szünet nélkül, ezért tervezd meg előre az étkezéseidet."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Lični Trener",
+    "paragraphes": [
+     "Krećeš se ceo dan i redovno dižeš tegove, što s godinama čuva mišiće i kosti jakim.",
+     "Rizik su dugi dani bez prave pauze, zato isplaniraj obroke unapred."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Antrenor Personal",
+    "paragraphes": [
+     "Te miști toată ziua și ridici greutăți des, ceea ce îți ține mușchii și oasele puternice cu vârsta.",
+     "Riscul sunt zilele lungi fără pauze reale, așa că planifică-ți mesele dinainte."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Personal Trainer",
+    "paragraphes": [
+     "Du bewegst dich den ganzen Tag und trainierst mit Gewichten, das hält Muskeln und Knochen im Alter stark.",
+     "Das Risiko sind lange Tage ohne echte Pause, also plane deine Mahlzeiten vorher."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Kişisel Antrenör",
+    "paragraphes": [
+     "Bütün gün hareket edip düzenli ağırlık kaldırırsın, bu da yaşlandıkça kas ve kemiği güçlü tutar.",
+     "Risk, gerçek molası olmayan uzun günlerdir, o yüzden öğünlerini önceden planla."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-pilates.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Pilates Instructor",
+    "paragraphes": [
+     "Pilates builds core strength, balance and flexibility, and instructors move with every class.",
+     "Several classes a day add up to a lot of gentle, steady movement."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Istruttore di Pilates",
+    "paragraphes": [
+     "Il pilates rafforza il core, l'equilibrio e la flessibilità, e l'istruttore si muove a ogni lezione.",
+     "Più lezioni al giorno fanno tanto movimento dolce e costante."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Pilatesoktató",
+    "paragraphes": [
+     "A pilates erősíti a törzset, az egyensúlyt és a hajlékonyságot, az oktató pedig minden órán mozog.",
+     "Napi több óra rengeteg kíméletes, egyenletes mozgást jelent."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Instruktor Pilatesa",
+    "paragraphes": [
+     "Pilates jača trup, ravnotežu i gipkost, a instruktor se kreće na svakom času.",
+     "Nekoliko časova dnevno je mnogo nežnog, stalnog kretanja."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Instructor de Pilates",
+    "paragraphes": [
+     "Pilatesul întărește trunchiul, echilibrul și flexibilitatea, iar instructorul se mișcă la fiecare oră.",
+     "Mai multe ore pe zi înseamnă multă mișcare blândă și constantă."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Pilates-Trainer",
+    "paragraphes": [
+     "Pilates stärkt Rumpf, Gleichgewicht und Beweglichkeit, und Trainer bewegen sich in jeder Stunde mit.",
+     "Mehrere Stunden am Tag ergeben viel sanfte, stetige Bewegung."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Pilates Eğitmeni",
+    "paragraphes": [
+     "Pilates gövdeyi, dengeyi ve esnekliği güçlendirir, eğitmen de her derste hareket eder.",
+     "Günde birkaç ders, bolca nazik ve düzenli hareket demektir."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/lu-saumon-concombre.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Any Job, Meals Tracked",
+    "paragraphes": [
+     "Whatever the job, what you eat during the day decides a big part of your energy at 3 PM.",
+     "I snap my lunch with the Calyra app: it estimates the calories and protein, so busy days do not leave me short."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Ogni Lavoro, Pasti Tracciati",
+    "paragraphes": [
+     "Qualunque sia il lavoro, quello che mangi durante il giorno decide gran parte della tua energia alle 15.",
+     "Fotografo il pranzo con l'app Calyra: stima calorie e proteine, così nei giorni pieni non resto a corto."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Bármilyen Munka, Követett Étkezés",
+    "paragraphes": [
+     "Bármi is a munkád, amit napközben eszel, nagyban eldönti az energiádat délután háromkor.",
+     "Lefotózom az ebédem a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így a zsúfolt napokon sem fogyok ki."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Bilo Koji Posao, Praćeni Obroci",
+    "paragraphes": [
+     "Koji god posao da radiš, ono što jedeš tokom dana u velikoj meri odlučuje tvoju energiju u 15h.",
+     "Slikam ručak aplikacijom Calyra: proceni kalorije i proteine, pa me pretrpani dani ne ostave bez snage."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Orice Job, Mese Urmărite",
+    "paragraphes": [
+     "Oricare ar fi jobul, ce mănânci peste zi decide mult din energia ta la ora 15.",
+     "Îmi fotografiez prânzul cu aplicația Calyra: estimează caloriile și proteinele, așa zilele aglomerate nu mă lasă fără energie."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Jeder Job, Mahlzeiten im Blick",
+    "paragraphes": [
+     "Egal welcher Job: Was du tagsüber isst, entscheidet viel über deine Energie um 15 Uhr.",
+     "Ich fotografiere mein Mittagessen mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so komme ich an vollen Tagen nicht zu kurz."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her İş, Takip Edilen Öğünler",
+    "paragraphes": [
+     "İşin ne olursa olsun, gün içinde ne yediğin saat 15'teki enerjinin büyük kısmını belirler.",
+     "Öğle yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, yoğun günlerde eksik kalmam."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-yoga.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Yoga Instructor",
+    "paragraphes": [
+     "Daily movement, mobility work and slow breathing are part of the job itself.",
+     "Few jobs build flexibility and calm into the workday like this one."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Insegnante di Yoga",
+    "paragraphes": [
+     "Movimento quotidiano, mobilità e respiro lento fanno parte del lavoro stesso.",
+     "Pochi lavori mettono flessibilità e calma dentro la giornata come questo."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Jógaoktató",
+    "paragraphes": [
+     "A napi mozgás, a mobilitás és a lassú légzés maga a munka része.",
+     "Kevés munka épít ennyi hajlékonyságot és nyugalmat a munkanapba."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Instruktor Joge",
+    "paragraphes": [
+     "Svakodnevno kretanje, rad na pokretljivosti i sporo disanje su deo samog posla.",
+     "Malo koji posao ovako ugrađuje gipkost i mir u radni dan."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Instructor de Yoga",
+    "paragraphes": [
+     "Mișcarea zilnică, mobilitatea și respirația lentă fac parte din jobul în sine.",
+     "Puține joburi pun atâta flexibilitate și calm în ziua de lucru."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Yogalehrer",
+    "paragraphes": [
+     "Tägliche Bewegung, Mobilität und ruhiges Atmen sind Teil der Arbeit selbst.",
+     "Kaum ein Job baut so viel Beweglichkeit und Ruhe in den Arbeitstag ein."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yoga Eğitmeni",
+    "paragraphes": [
+     "Günlük hareket, mobilite çalışması ve yavaş nefes işin kendisinin parçasıdır.",
+     "Çok az iş, iş gününe bu kadar esneklik ve sakinlik katar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb-surf.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Surf Instructor",
+    "paragraphes": [
+     "Hours outside, in the water and in daylight: cardio, balance and full-body strength every day.",
+     "The trade-off is the sun, so sunscreen is part of the uniform."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Istruttore di Surf",
+    "paragraphes": [
+     "Ore all'aperto, in acqua e alla luce del giorno: cardio, equilibrio e forza in tutto il corpo ogni giorno.",
+     "Il prezzo è il sole, quindi la crema solare fa parte della divisa."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Szörfoktató",
+    "paragraphes": [
+     "Órák a szabadban, a vízben és napfényben: kardió, egyensúly és egész testes erő minden nap.",
+     "Az ára a nap, ezért a naptej az egyenruha része."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Instruktor Surfa",
+    "paragraphes": [
+     "Sati napolju, u vodi i na dnevnom svetlu: kardio, ravnoteža i snaga celog tela svaki dan.",
+     "Cena je sunce, pa je krema za sunčanje deo uniforme."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Instructor de Surf",
+    "paragraphes": [
+     "Ore afară, în apă și la lumina zilei: cardio, echilibru și forță în tot corpul în fiecare zi.",
+     "Prețul e soarele, așa că protecția solară face parte din uniformă."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Surflehrer",
+    "paragraphes": [
+     "Stunden draußen, im Wasser und bei Tageslicht: Ausdauer, Gleichgewicht und Ganzkörperkraft jeden Tag.",
+     "Der Preis ist die Sonne, also gehört Sonnencreme zur Uniform."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Sörf Eğitmeni",
+    "paragraphes": [
+     "Saatlerce açık havada, suda ve gün ışığında: her gün kardiyo, denge ve tüm vücut gücü.",
+     "Bedeli güneştir, o yüzden güneş kremi üniformanın parçasıdır."
+    ]
+   }
+  }
+ ]
+}

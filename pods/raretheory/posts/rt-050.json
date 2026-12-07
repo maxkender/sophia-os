@@ -1,0 +1,811 @@
+{
+  "id": "rt-050",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0f2faa63-2a22-4384-a880-0981dac36e0d",
+  "titre": {
+    "en": "myths that are better than any movie",
+    "it": "miti che sono meglio di qualsiasi film",
+    "de": "mythen, die besser sind als jeder film",
+    "sv": "myter som är bättre än alla filmer",
+    "ro": "mituri mai tari decât orice film",
+    "tr": "her filmden daha iyi olan mitler",
+    "hu": "ősi mítoszok, amik jobbak bármi filmnél",
+    "fr": "mythes plus dingues que tous les films"
+  },
+  "legendes": {
+    "en": "every culture told stories to explain the world. some of them are wilder than anything on screen.\n\njapanese myths, celtic legends, the oldest stories from mesopotamia, slavic folklore and myths from the americas.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
+    "it": "ogni cultura ha raccontato storie per spiegare il mondo. alcune sono più assurde di qualsiasi cosa sullo schermo.\n\nmiti giapponesi, leggende celtiche, le storie più antiche della mesopotamia, il folklore slavo e i miti delle americhe.\n\nscegline uno e leggi l'originale stasera.\n\nsalvalo per il tuo prossimo rabbit hole notturno.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #leggende #perte",
+    "de": "jede kultur hat geschichten erzählt, um die welt zu erklären. manche davon sind wilder als alles, was du auf dem bildschirm siehst.\n\njapanische mythen, keltische sagen, die ältesten geschichten aus mesopotamien, slawische folklore und mythen aus amerika.\n\nsuch dir einen aus und lies heute abend das original.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #mythologie #geschichte #allgemeinwissen",
+    "sv": "varje kultur berättade historier för att förklara världen. vissa är galnare än allt på skärmen.\n\njapanska myter, keltiska legender, de äldsta berättelserna från mesopotamien, slavisk folktro och myter från amerika.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok",
+    "ro": "fiecare cultură a spus povești ca să explice lumea. unele sunt mai nebune decât orice vezi pe ecran.\n\nmituri japoneze, legende celtice, cele mai vechi povești din mesopotamia, folclor slav și mituri din cele două americi.\n\nalege unul și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
+    "tr": "her kültür dünyayı açıklamak için hikâyeler anlattı. bazıları ekrandaki her şeyden daha çılgın.\n\njapon mitleri, kelt efsaneleri, mezopotamya'nın en eski hikâyeleri, slav folkloru ve amerika mitleri.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
+    "hu": "minden kultúra történeteket mesélt, hogy megmagyarázza a világot. némelyik vadabb bárminél, ami a képernyőn megy.\n\njapán mítoszok, kelta legendák, mezopotámia legősibb történetei, szláv folklór és mítoszok az amerikai kontinensről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
+    "fr": "chaque culture a raconté des histoires pour expliquer le monde. certaines sont plus folles que tout ce qui passe à l'écran.\n\nles mythes japonais, les légendes celtes, les plus vieilles histoires de mésopotamie, le folklore slave et les mythes des amériques.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/ange-bleu.jpg": "23ee26b3-ad4b-44a9-b08c-d8828e45fbfa",
+    "images/banque/sarcophage-dore.jpg": "5f4598fb-5d8d-417d-b5e5-aa8a0a0aa734"
+  },
+  "notes": "Déclinaison G1 de rt-031 (famille gagnante de la boîte du 07/12 : 6,4 k vues en italien chez viola.crescita560). Titre du parent MOT POUR MOT, même coupe de couverture, autre sous-titre. Autres traditions, autres sujets (aucune reprise de rt-031 : ni Grèce, ni Nordiques, ni Égypte, ni créatures déjà citées), autres photos, autre cta (B ; le parent avait A). Aucune scène violente mise en avant. Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture. Photos : statue d'ange en lumière bleue (23ee26b3), sarcophage doré dans une tombe (5f4598fb), sans visage réel ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ange-bleu.jpg",
+          "cadrage": {
+            "y": 0.35
+          }
+        },
+        {
+          "image": "images/banque/sarcophage-dore.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.35
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "from every culture"
+      },
+      "it": {
+        "titre": "miti che sono meglio\ndi qualsiasi film",
+        "sous_titre": "da ogni cultura"
+      },
+      "de": {
+        "titre": "mythen, die besser\nsind als jeder film",
+        "sous_titre": "aus jeder kultur"
+      },
+      "sv": {
+        "titre": "myter som är bättre\nän alla filmer",
+        "sous_titre": "från alla kulturer"
+      },
+      "ro": {
+        "titre": "mituri mai tari decât\norice film",
+        "sous_titre": "din toate culturile"
+      },
+      "tr": {
+        "titre": "her filmden daha iyi\nolan mitler",
+        "sous_titre": "her kültürden"
+      },
+      "hu": {
+        "titre": "ősi mítoszok, amik\njobbak bármi filmnél",
+        "sous_titre": "minden kultúrából"
+      },
+      "fr": {
+        "titre": "mythes plus dingues\nque tous les films",
+        "sous_titre": "de toutes les cultures"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Japanese Myths",
+        "sujets": [
+          "Izanagi and Izanami",
+          "Susanoo and the Eight-Headed Serpent",
+          "Urashima Tarō",
+          "The Tale of the Bamboo Cutter",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin and Fūjin",
+          "Kappa"
+        ]
+      },
+      "it": {
+        "titre": "Miti giapponesi",
+        "sujets": [
+          "Izanagi e Izanami",
+          "Susanoo e il serpente a otto teste",
+          "Urashima Tarō",
+          "Il racconto del tagliabambù",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "I tanuki",
+          "I tengu",
+          "Raijin e Fūjin",
+          "I kappa"
+        ]
+      },
+      "de": {
+        "titre": "Japanische Mythen",
+        "sujets": [
+          "Izanagi und Izanami",
+          "Susanoo und die achtköpfige Schlange",
+          "Urashima Tarō",
+          "Die Geschichte vom Bambussammler",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin und Fūjin",
+          "Kappa"
+        ]
+      },
+      "sv": {
+        "titre": "Japanska myter",
+        "sujets": [
+          "Izanagi och Izanami",
+          "Susanoo och den åthövdade ormen",
+          "Urashima Tarō",
+          "Sagan om bambuhuggaren",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin och Fūjin",
+          "Kappa"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri japoneze",
+        "sujets": [
+          "Izanagi și Izanami",
+          "Susanoo și șarpele cu opt capete",
+          "Urashima Tarō",
+          "Povestea tăietorului de bambus",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin și Fūjin",
+          "Kappa"
+        ]
+      },
+      "tr": {
+        "titre": "Japon mitleri",
+        "sujets": [
+          "İzanagi ve İzanami",
+          "Susanoo ve sekiz başlı yılan",
+          "Urashima Tarō",
+          "Bambu Kesicinin Hikâyesi",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin ve Fūjin",
+          "Kappa"
+        ]
+      },
+      "hu": {
+        "titre": "Japán mítoszok",
+        "sujets": [
+          "Izanagi és Izanami",
+          "Szuszanoo és a nyolcfejű kígyó",
+          "Urasima Taró",
+          "A bambuszvágó meséje",
+          "Momotaró",
+          "Kintaró",
+          "Juki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raidzsin és Fúdzsin",
+          "Kappa"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes japonais",
+        "sujets": [
+          "Izanagi et Izanami",
+          "Susanoo et le serpent à huit têtes",
+          "Urashima Tarō",
+          "Le Conte du coupeur de bambou",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin et Fūjin",
+          "Kappa"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Celtic Legends",
+        "sujets": [
+          "The Children of Lir",
+          "Tír na nÓg",
+          "The Salmon of Knowledge",
+          "Brigid",
+          "The Dagda",
+          "The Morrígan",
+          "Fionn mac Cumhaill",
+          "The Giant's Causeway",
+          "Merlin",
+          "The Lady of the Lake",
+          "Banshees"
+        ]
+      },
+      "it": {
+        "titre": "Leggende celtiche",
+        "sujets": [
+          "I figli di Lir",
+          "Tír na nÓg",
+          "Il salmone della conoscenza",
+          "Brigid",
+          "Il Dagda",
+          "La Morrígan",
+          "Fionn mac Cumhaill",
+          "Il Selciato del gigante",
+          "Merlino",
+          "La Dama del Lago",
+          "Le banshee"
+        ]
+      },
+      "de": {
+        "titre": "Keltische Sagen",
+        "sujets": [
+          "Die Kinder Lirs",
+          "Tír na nÓg",
+          "Der Lachs der Weisheit",
+          "Brigid",
+          "Der Dagda",
+          "Die Morrígan",
+          "Fionn mac Cumhaill",
+          "Der Giant's Causeway",
+          "Merlin",
+          "Die Herrin vom See",
+          "Banshees"
+        ]
+      },
+      "sv": {
+        "titre": "Keltiska legender",
+        "sujets": [
+          "Lirs barn",
+          "Tír na nÓg",
+          "Kunskapens lax",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Giant's Causeway",
+          "Merlin",
+          "Damen i sjön",
+          "Banshees"
+        ]
+      },
+      "ro": {
+        "titre": "Legende celtice",
+        "sujets": [
+          "Copiii lui Lir",
+          "Tír na nÓg",
+          "Somonul cunoașterii",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Drumul Uriașilor",
+          "Merlin",
+          "Doamna Lacului",
+          "Banshee-le"
+        ]
+      },
+      "tr": {
+        "titre": "Kelt efsaneleri",
+        "sujets": [
+          "Lir'in Çocukları",
+          "Tír na nÓg",
+          "Bilgelik Somonu",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Dev Kaldırımı",
+          "Merlin",
+          "Göl Leydisi",
+          "Banşiler"
+        ]
+      },
+      "hu": {
+        "titre": "Kelta legendák",
+        "sujets": [
+          "Lir gyermekei",
+          "Tír na nÓg",
+          "A tudás lazaca",
+          "Brigid",
+          "A Dagda",
+          "A Morrígan",
+          "Fionn mac Cumhaill",
+          "Az Óriások útja",
+          "Merlin",
+          "A tó úrnője",
+          "Banshee-k"
+        ]
+      },
+      "fr": {
+        "titre": "Légendes celtes",
+        "sujets": [
+          "Les Enfants de Lir",
+          "Tír na nÓg",
+          "Le Saumon de la connaissance",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Chaussée des Géants",
+          "Merlin",
+          "La Dame du Lac",
+          "Banshees"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. the history ones keep sending me back to the myths."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. quelle di storia mi riportano sempre ai miti."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. die geschichts-lektionen schicken mich immer wieder zu den mythen."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. historielektionerna skickar mig hela tiden tillbaka till myterna."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. cele de istorie mă tot trimit înapoi la mituri."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. tarih dersleri beni hep mitlere geri gönderiyor."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. a töris leckék mindig visszaküldenek a mítoszokhoz."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. celles d'histoire me renvoient toujours vers les mythes."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Mesopotamian Myths",
+        "sujets": [
+          "The Enūma Eliš",
+          "Tiamat",
+          "Marduk",
+          "Inanna's Descent",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana and the Eagle",
+          "Lamassu"
+        ]
+      },
+      "it": {
+        "titre": "Miti mesopotamici",
+        "sujets": [
+          "L'Enūma eliš",
+          "Tiamat",
+          "Marduk",
+          "La discesa di Inanna",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana e l'aquila",
+          "I lamassu"
+        ]
+      },
+      "de": {
+        "titre": "Mesopotamische Mythen",
+        "sujets": [
+          "Enuma Elisch",
+          "Tiamat",
+          "Marduk",
+          "Inannas Gang in die Unterwelt",
+          "Ereschkigal",
+          "Enki",
+          "Utnapischtim",
+          "Adapa",
+          "Etana und der Adler",
+          "Lamassu"
+        ]
+      },
+      "sv": {
+        "titre": "Mesopotamiska myter",
+        "sujets": [
+          "Enuma elish",
+          "Tiamat",
+          "Marduk",
+          "Inannas nedstigning",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana och örnen",
+          "Lamassu"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri mesopotamiene",
+        "sujets": [
+          "Enuma Eliș",
+          "Tiamat",
+          "Marduk",
+          "Coborârea Inannei în Infern",
+          "Ereșkigal",
+          "Enki",
+          "Utnapiștim",
+          "Adapa",
+          "Etana și vulturul",
+          "Lamassu"
+        ]
+      },
+      "tr": {
+        "titre": "Mezopotamya mitleri",
+        "sujets": [
+          "Enuma Eliş",
+          "Tiamat",
+          "Marduk",
+          "İnanna'nın yeraltına inişi",
+          "Ereşkigal",
+          "Enki",
+          "Utnapiştim",
+          "Adapa",
+          "Etana ve Kartal",
+          "Lamassu"
+        ]
+      },
+      "hu": {
+        "titre": "Mezopotámiai mítoszok",
+        "sujets": [
+          "Az Enúma elis",
+          "Tiámat",
+          "Marduk",
+          "Inanna alászállása",
+          "Ereskigal",
+          "Enki",
+          "Utnapistim",
+          "Adapa",
+          "Etana és a sas",
+          "Lamasszu"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes mésopotamiens",
+        "sujets": [
+          "Enuma Elish",
+          "Tiamat",
+          "Marduk",
+          "La Descente d'Inanna",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana et l'aigle",
+          "Lamassu"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Slavic Folklore",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokosh",
+          "The Firebird",
+          "Koschei the Deathless",
+          "Rusalka",
+          "Domovoi",
+          "Leshy",
+          "Vasilisa the Beautiful",
+          "Kikimora"
+        ]
+      },
+      "it": {
+        "titre": "Folklore slavo",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokoš",
+          "L'uccello di fuoco",
+          "Koščej l'immortale",
+          "Le rusalke",
+          "Il domovoj",
+          "Il lešij",
+          "Vasilisa la bella",
+          "La kikimora"
+        ]
+      },
+      "de": {
+        "titre": "Slawische Folklore",
+        "sujets": [
+          "Perun",
+          "Weles",
+          "Mokosch",
+          "Der Feuervogel",
+          "Koschtschei der Unsterbliche",
+          "Rusalka",
+          "Domowoi",
+          "Leschi",
+          "Wassilissa die Schöne",
+          "Kikimora"
+        ]
+      },
+      "sv": {
+        "titre": "Slavisk folktro",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokosj",
+          "Eldfågeln",
+          "Kosjtjej den odödlige",
+          "Rusalka",
+          "Domovoj",
+          "Lesjij",
+          "Vasilisa den vackra",
+          "Kikimora"
+        ]
+      },
+      "ro": {
+        "titre": "Folclor slav",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokoș",
+          "Pasărea de Foc",
+          "Koșei cel Fără de Moarte",
+          "Rusalka",
+          "Domovoi",
+          "Leșii",
+          "Vasilisa cea Preafrumoasă",
+          "Kikimora"
+        ]
+      },
+      "tr": {
+        "titre": "Slav folkloru",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokoş",
+          "Ateş Kuşu",
+          "Ölümsüz Koşey",
+          "Rusalka",
+          "Domovoy",
+          "Leşi",
+          "Güzel Vasilisa",
+          "Kikimora"
+        ]
+      },
+      "hu": {
+        "titre": "Szláv folklór",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokos",
+          "A tűzmadár",
+          "A halhatatlan Kascsej",
+          "Ruszalka",
+          "Domovoj",
+          "Lesij",
+          "A szépséges Vaszilisza",
+          "Kikimora"
+        ]
+      },
+      "fr": {
+        "titre": "Folklore slave",
+        "sujets": [
+          "Péroun",
+          "Vélès",
+          "Mokoch",
+          "L'Oiseau de feu",
+          "Kochtcheï l'Immortel",
+          "Roussalka",
+          "Domovoï",
+          "Léchi",
+          "Vassilissa la Très Belle",
+          "Kikimora"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Myths From the Americas",
+        "sujets": [
+          "The Popol Vuh",
+          "The Hero Twins",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Coyote the Trickster",
+          "Raven Steals the Light",
+          "Sedna"
+        ]
+      },
+      "it": {
+        "titre": "Miti delle Americhe",
+        "sujets": [
+          "Il Popol Vuh",
+          "I gemelli eroi",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "La Pachamama",
+          "Mama Quilla",
+          "Coyote l'imbroglione",
+          "Il corvo che ruba la luce",
+          "Sedna"
+        ]
+      },
+      "de": {
+        "titre": "Mythen aus Amerika",
+        "sujets": [
+          "Das Popol Vuh",
+          "Die Heldenzwillinge",
+          "Kukulcán",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Killa",
+          "Kojote, der Trickster",
+          "Der Rabe stiehlt das Licht",
+          "Sedna"
+        ]
+      },
+      "sv": {
+        "titre": "Myter från Amerika",
+        "sujets": [
+          "Popol Vuh",
+          "Hjältetvillingarna",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Prärievargen som trickster",
+          "Korpen som stjäl ljuset",
+          "Sedna"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri din cele două Americi",
+        "sujets": [
+          "Popol Vuh",
+          "Gemenii Eroi",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Coiotul șiret",
+          "Corbul care a furat lumina",
+          "Sedna"
+        ]
+      },
+      "tr": {
+        "titre": "Amerika mitleri",
+        "sujets": [
+          "Popol Vuh",
+          "Kahraman İkizler",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Düzenbaz Çakal",
+          "Işığı Çalan Kuzgun",
+          "Sedna"
+        ]
+      },
+      "hu": {
+        "titre": "Mítoszok az amerikai kontinensről",
+        "sujets": [
+          "A Popol Vuh",
+          "Az ikerhősök",
+          "Kukulkán",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pacsamama",
+          "Mama Quilla",
+          "Prérifarkas, a cselszövő",
+          "A holló ellopja a fényt",
+          "Szedna"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes des Amériques",
+        "sujets": [
+          "Popol Vuh",
+          "Les Jumeaux héroïques",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Coyote le filou",
+          "Le Corbeau vole la lumière",
+          "Sedna"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth for tonight. find the oldest version u can, not the cartoon one.",
+        "gras": "OR.. keep scrolling past the best stories ever told."
+      },
+      "it": {
+        "texte": "salvalo e scegli un mito per stasera. trova la versione più antica che puoi, non quella dei cartoni animati.",
+        "gras": "O.. continua a scrollare oltre le storie più belle mai raccontate."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen mythos für heute abend aus. finde die älteste version, nicht die zeichentrickfassung.",
+        "gras": "ODER.. scroll weiter an den besten geschichten der welt vorbei."
+      },
+      "sv": {
+        "texte": "spara det här och välj en myt till i kväll. leta upp den äldsta versionen, inte den tecknade.",
+        "gras": "ELLER.. fortsätt scrolla förbi världens bästa historier."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un mit pt diseară. caută cea mai veche versiune a lui, nu pe cea din desene animate.",
+        "gras": "SAU.. treci mai departe pe lângă cele mai bune povești din lume."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu gece için bir mit seç. çizgi filmdekini değil, bulabileceğin en eski hâlini oku.",
+        "gras": "YA DA.. anlatılmış en güzel hikâyeleri kaydırıp geç."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz ki egy mítoszt ma estére. keresd meg a legrégebbi változatát, ne a rajzfilmeset.",
+        "gras": "VAGY.. görgess tovább a valaha elmesélt legjobb történetek mellett."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un mythe pour ce soir. lis la version la plus ancienne que tu trouves, pas le dessin animé.",
+        "gras": "OU.. continue de zapper les plus belles histoires jamais racontées."
+      }
+    }
+  ]
+}

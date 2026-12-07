@@ -680,11 +680,72 @@
    },
    "releve_le": "2026-12-06",
    "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7716150572511939871",
+   "url": "https://www.tiktok.com/@traceygreen589/photo/7716150572511939871",
+   "compte": "traceygreen589",
+   "publie_le": "2026-12-06",
+   "vues": 20800,
+   "likes": 1976,
+   "partages": 31,
+   "enregistrements": 581,
+   "commentaires": 2,
+   "slides": 6,
+   "legende": "#hobbies #selfimprovement #20s #brain #slowliving",
+   "musique": {
+    "titre": "original sound",
+    "id": "7695559841083427592",
+    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7716203731959811359",
+   "url": "https://www.tiktok.com/@traceygreen589/photo/7716203731959811359",
+   "compte": "traceygreen589",
+   "publie_le": "2026-12-06",
+   "vues": 16400,
+   "likes": 923,
+   "partages": 7,
+   "enregistrements": 262,
+   "commentaires": 0,
+   "slides": 6,
+   "legende": "#hobbies #selfimprovement #20s #brain #niche",
+   "musique": {
+    "titre": "original sound",
+    "id": "7695559841083427592",
+    "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7712430229163085087",
+   "url": "https://www.tiktok.com/@traceygreen589/photo/7712430229163085087",
+   "compte": "traceygreen589",
+   "publie_le": "2026-11-26",
+   "vues": 10000,
+   "likes": 542,
+   "partages": 10,
+   "enregistrements": 133,
+   "commentaires": 1,
+   "slides": 6,
+   "legende": "#adhd #dopaminedetox #brain #screentime #selfimprovement ",
+   "musique": {
+    "titre": "oryginalny dźwięk – 𝑮𝒅𝒂𝒏𝒔𝒌𝒚𝒚🇵🇱",
+    "id": "7626429514826517270",
+    "url": "https://www.tiktok.com/music/oryginalny-dzwiek-gdanskyy-7626429514826517270"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
   }
  ],
  "posts_prouves": {
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
-  "releve_complet_le": "2026-12-06"
+  "releve_complet_le": "2026-12-06",
+  "releve_lundi_le": "2026-12-07"
  }
 }

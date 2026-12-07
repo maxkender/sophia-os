@@ -584,11 +584,32 @@
    },
    "releve_le": "2026-12-06",
    "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7716125014222703894",
+   "url": "https://www.tiktok.com/@maya.muscu/photo/7716125014222703894",
+   "compte": "maya.muscu",
+   "publie_le": "2026-12-06",
+   "vues": 14700,
+   "likes": 850,
+   "partages": 81,
+   "enregistrements": 1155,
+   "commentaires": 0,
+   "slides": 6,
+   "legende": "#seancefessier #programmemuscu #conseilsmuscu",
+   "musique": {
+    "titre": "original sound",
+    "id": "7650583153832233736",
+    "url": "https://www.tiktok.com/music/original-sound-7650583153832233736"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
   }
  ],
  "posts_prouves": {
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
-  "releve_complet_le": "2026-12-06"
+  "releve_complet_le": "2026-12-06",
+  "releve_lundi_le": "2026-12-07"
  }
 }

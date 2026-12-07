@@ -593,11 +593,32 @@
    },
    "releve_le": "2026-12-06",
    "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7716187290850118951",
+   "url": "https://www.tiktok.com/@charl.focus/photo/7716187290850118951",
+   "compte": "charl.focus",
+   "publie_le": "2026-12-06",
+   "vues": 12300,
+   "likes": 1290,
+   "partages": 50,
+   "enregistrements": 541,
+   "commentaires": 1,
+   "slides": 9,
+   "legende": "#brainmaxxing #habitos #concentración #doomscrollingbreak #unrespiroapp ",
+   "musique": {
+    "titre": "Jealous (Instrumental Slowed + Reverb)",
+    "id": "7622057904577447937",
+    "url": "https://www.tiktok.com/music/jealous-instrumental-slowed-reverb-7622057904577447937"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
   }
  ],
  "posts_prouves": {
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
-  "releve_complet_le": "2026-12-06"
+  "releve_complet_le": "2026-12-06",
+  "releve_lundi_le": "2026-12-07"
  }
 }

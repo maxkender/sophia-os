@@ -81,7 +81,10 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
   const miniatures = miniaturesDA(sources);
   // Sans source : le contenu du podz du label, s'il en a un. Lecture à part, tolérante (un échec laisse l'ancien vide).
   const sansSource = donnees.isSuccess && sources.length === 0;
-  const podz = useQuery({ queryKey: ["label-podz-apercu", labelId], queryFn: () => lireApercuPodz(labelId), enabled: sansSource, staleTime: 5 * 60_000 });
+  // 7/12 (Max) : un compte modèle ajouté depuis la Bible n'apparaissait pas ici (cache de 5 min, jamais vidé par la
+  // Bible). La clé est sous « pods », que la Bible et la page Podz vident à chaque changement, et la liste est relue
+  // à chaque ouverture.
+  const podz = useQuery({ queryKey: ["pods", "label-apercu", labelId], queryFn: () => lireApercuPodz(labelId), enabled: sansSource, staleTime: 0 });
   const apercu = sansSource ? podz.data : undefined;
   const duPodz = Boolean(apercu && apercu.podz.length > 0);
   const modeles = [...new Set((apercu?.podz ?? []).flatMap((p) => p.modeles))];

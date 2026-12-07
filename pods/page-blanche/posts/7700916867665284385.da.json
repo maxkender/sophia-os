@@ -1,0 +1,395 @@
+{
+ "post_id": "7700916867665284385",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to become",
+      "dangerously successful"
+     ],
+     "fr": "10/10 habitudes pour réussir à un niveau flippant",
+     "texte": "10/10 vaner, der gør dig farligt succesfuld"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(édition niche)",
+     "texte": "(niche-udgave)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_00c7db08.jpg",
+      "boite": [
+       0,
+       0,
+       2048,
+       2048
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "dont rely on AI"
+     ],
+     "fr": "lâche un peu l'[[IA]]",
+     "texte": "stol ikke på [[AI]]"
+    },
+    "T2": {
+     "en": [
+      "if you're using AI for everything, your brain is",
+      "shrinking"
+     ],
+     "fr": "si tu passes par l'IA pour [[tout]], ton [[cerveau rétrécit]]",
+     "texte": "hvis du bruger AI til [[alt]], så [[skrumper din hjerne]]"
+    },
+    "T3": {
+     "en": [
+      "try to recall the",
+      "answer yourself",
+      "first, then use AI to",
+      "check it"
+     ],
+     "fr": "essaie d'abord de [[trouver la réponse de tête]], puis vérifie avec l'IA",
+     "texte": "prøv at [[huske svaret selv først]], og tjek det bagefter med AI"
+    },
+    "T4": {
+     "en": [
+      "otherwise you get used to looking everything",
+      "up and forget things faster"
+     ],
+     "fr": "sinon tu prends l'habitude de tout chercher et tu [[oublies plus vite]]",
+     "texte": "ellers vænner du dig til at slå alt op og [[glemmer hurtigere]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0f5a4f62.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 48,
+      "y": 240,
+      "l": 392,
+      "h": 59
+     },
+     "lignes": [
+      {
+       "x": 48,
+       "y": 240,
+       "l": 392,
+       "h": 59,
+       "base": 285
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 39,
+      "y": 391,
+      "l": 805,
+      "h": 89
+     },
+     "lignes": [
+      {
+       "x": 41,
+       "y": 391,
+       "l": 803,
+       "h": 41,
+       "base": 429
+      },
+      {
+       "x": 39,
+       "y": 440,
+       "l": 165,
+       "h": 40,
+       "base": 477
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 37,
+      "y": 542,
+      "l": 442,
+      "h": 282
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 542,
+      "y": 566,
+      "l": 341,
+      "h": 178
+     },
+     "lignes": [
+      {
+       "x": 543,
+       "y": 566,
+       "l": 272,
+       "h": 39,
+       "base": 596
+      },
+      {
+       "x": 544,
+       "y": 613,
+       "l": 287,
+       "h": 41,
+       "base": 651
+      },
+      {
+       "x": 542,
+       "y": 662,
+       "l": 341,
+       "h": 39,
+       "base": 700
+      },
+      {
+       "x": 544,
+       "y": 711,
+       "l": 140,
+       "h": 33,
+       "base": 741
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 29,
+      "y": 896,
+      "l": 815,
+      "h": 92
+     },
+     "lignes": [
+      {
+       "x": 29,
+       "y": 896,
+       "l": 815,
+       "h": 44,
+       "base": 930
+      },
+      {
+       "x": 31,
+       "y": 945,
+       "l": 481,
+       "h": 43,
+       "base": 985
+      }
+     ],
+     "pas": 55,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "use feynmans technique"
+     ],
+     "fr": "utilise la [[méthode feynman]]",
+     "texte": "brug [[feynman-teknikken]]"
+    },
+    "T2": {
+     "en": [
+      "pick something you learned",
+      "and explain it like you're",
+      "teaching a 12 year old"
+     ],
+     "fr": "prends un truc que t'as appris et explique-le comme [[à un gamin de 12 ans]]",
+     "texte": "tag noget, du har lært, og forklar det, som om du [[underviser en 12-årig]]"
+    },
+    "T3": {
+     "en": [
+      "when you get stuck, that's",
+      "the part you don't actually",
+      "understand yet"
+     ],
+     "fr": "là où tu bloques, c'est ce que tu [[comprends pas encore vraiment]]",
+     "texte": "når du går i stå, er det dér, du [[ikke rigtig har forstået det]] endnu"
+    },
+    "T4": {
+     "en": [
+      "go back, relearn it, and try",
+      "again until you can explain it",
+      "simply"
+     ],
+     "fr": "relis, réapprends, et recommence jusqu'à [[l'expliquer simplement]]",
+     "texte": "gå tilbage, lær det igen, og prøv, til du kan [[forklare det enkelt]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "work out in the morning"
+     ],
+     "fr": "fais du sport [[le matin]]",
+     "texte": "træn [[om morgenen]]"
+    },
+    "T2": {
+     "en": [
+      "even a 20–30 minute run or gym session before",
+      "school or work"
+     ],
+     "fr": "même 20–30 minutes de course ou de salle [[avant les cours ou le taf]]",
+     "texte": "bare 20–30 minutters løb eller fitness [[før skole eller arbejde]]"
+    },
+    "T3": {
+     "en": [
+      "exercise is",
+      "proven to grow",
+      "the part of your",
+      "brain that",
+      "handles",
+      "memory"
+     ],
+     "fr": "c'est [[prouvé]] : le sport fait grossir la zone du cerveau qui gère la [[mémoire]]",
+     "texte": "motion er [[bevist]] at få den del af hjernen, der styrer [[hukommelsen]], til at vokse"
+    },
+    "T4": {
+     "en": [
+      "so you get a sharper brain for the",
+      "rest of the day"
+     ],
+     "fr": "t'as un [[cerveau plus vif]] pour le reste de la journée",
+     "texte": "så du har en [[skarpere hjerne]] resten af dagen"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books"
+     ],
+     "fr": "lis des [[livres]]",
+     "texte": "læs [[bøger]]"
+    },
+    "T2": {
+     "en": [
+      "if you only consume short form content, your brain",
+      "rarely has to remember anything for long"
+     ],
+     "fr": "si tu regardes que des vidéos courtes, ton cerveau a jamais à [[retenir un truc longtemps]]",
+     "texte": "hvis du kun ser korte videoer, skal din hjerne sjældent [[huske noget ret længe]]"
+    },
+    "T3": {
+     "en": [
+      "books force you to keep",
+      "track of characters, ideas,",
+      "and what happened",
+      "chapters ago"
+     ],
+     "fr": "[[un livre t'oblige à suivre]] les persos, les idées et ce qui s'est passé avant",
+     "texte": "[[bøger tvinger dig til at holde styr på]] personer, idéer og hvad der skete kapitler tilbage"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "avant je scrollais H24, maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]",
+     "texte": "jeg doomscrollede før, nu når jeg alligevel er på telefonen, tager jeg [[en 5 min lektion i Sophia-appen]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "fr": "apprends une [[deuxième langue]]",
+     "texte": "lær et [[andet sprog]]"
+    },
+    "T2": {
+     "en": [
+      "remembering new words",
+      "every day is a workout",
+      "for your memory"
+     ],
+     "fr": "apprendre des mots chaque jour, c'est [[du sport pour ta mémoire]]",
+     "texte": "at huske nye ord hver dag er [[træning for din hukommelse]]"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows with",
+      "subtitles, talking to",
+      "people, whatever works",
+      "for you"
+     ],
+     "fr": "flashcards, séries sous-titrées, parler avec des gens, ce qui te va",
+     "texte": "flashcards, serier med undertekster, snak med folk, hvad der end virker for dig"
+    },
+    "T4": {
+     "en": [
+      "science proves bilingual people keep their memory",
+      "sharper as they get older"
+     ],
+     "fr": "des études montrent que les bilingues [[gardent une meilleure mémoire]] en vieillissant",
+     "texte": "forskning viser, at tosprogede [[bevarer en skarpere hukommelse]] med alderen"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_154b332b.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

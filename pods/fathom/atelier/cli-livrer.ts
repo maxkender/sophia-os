@@ -110,6 +110,8 @@ const corps = {
   decks,
   // BLEO (pods/ROUTINE.md §5) : jugé au guichet sur la boîte du label ; refusé avec un code sinon.
   ...(post.type_bleo ? { type_bleo: post.type_bleo, ...(post.parent_contenu_id ? { parent_contenu_id: post.parent_contenu_id } : {}) } : {}),
+  // Remake d'un post prouvé du compte modèle (règle du 6/12, pods/ROUTINE.md §4.4).
+  ...(post.remake_de ? { remake_de: post.remake_de } : {}),
 };
 
 if (essai) {

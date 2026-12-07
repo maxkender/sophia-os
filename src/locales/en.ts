@@ -3401,6 +3401,7 @@ export const en = {
         tout: "all relaxed",
         hors_file: "outside the queue",
         perdant: "loser, after content to judge",
+        part_juger: "test beyond the test share, instead of a non-winner",
         budget: "budget relaxed",
         "budget+couverture": "budget and cover relaxed",
         "budget+couverture+famille": "budget, cover and family relaxed",

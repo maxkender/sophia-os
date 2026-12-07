@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   autonomieMin,
   echeanceAutoValidation,
+  ligneRemakes,
   nomApplication,
   parPod,
   partSurPeriode,
@@ -100,5 +101,51 @@ describe("autonomieMin", () => {
   it("rien de mesuré : null", () => {
     expect(autonomieMin([])).toBeNull();
     expect(autonomieMin([a("sophia", null)])).toBeNull();
+  });
+});
+
+describe("ligneRemakes", () => {
+  it("lit une ligne de podz_remakes : les numeric en nombres", () => {
+    const r = ligneRemakes({
+      pod: "remakes_fathom",
+      voie: 2,
+      modeles: ["fathom0g"],
+      prouves: 42,
+      refaits: 37,
+      importes: "0",
+      ecartes: "0",
+      restants: 5,
+      restants_recents: 2,
+      restants_50k: 0,
+      par_jour: "2.5",
+      jours_restants: "2.0",
+      etat: "alerte",
+      message: "plus que 5 post(s) prouvé(s) du compte modèle à refaire",
+      besoin_par_jour: null,
+      besoin_raison: null,
+    });
+    expect(r).toEqual({
+      pod: "remakes_fathom",
+      voie: 2,
+      modeles: ["fathom0g"],
+      prouves: 42,
+      refaits: 37,
+      importes: 0,
+      ecartes: 0,
+      restants: 5,
+      restants_recents: 2,
+      restants_50k: 0,
+      par_jour: 2.5,
+      jours_restants: 2,
+      etat: "alerte",
+      message: "plus que 5 post(s) prouvé(s) du compte modèle à refaire",
+      besoin_par_jour: null,
+      besoin_raison: null,
+    });
+  });
+
+  it("les manques : compteurs à zéro, rythme et besoin nuls, un état inconnu n'est pas deviné", () => {
+    const r = ligneRemakes({ pod: "originaux_rh", voie: 1, modeles: null, etat: "autre_chose", message: "", besoin_par_jour: 0, besoin_raison: "pas de besoin" });
+    expect(r).toMatchObject({ modeles: [], prouves: 0, importes: 0, ecartes: 0, restants: 0, par_jour: null, jours_restants: null, etat: null, message: null, besoin_par_jour: 0 });
   });
 });

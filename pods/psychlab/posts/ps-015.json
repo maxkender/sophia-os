@@ -1,0 +1,460 @@
+{
+ "id": "ps-015",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+  "vues": 539300,
+  "publie_le": "2025-10-13",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "how first impressions actually work",
+  "hu": "hogyan működik valójában az első benyomás",
+  "sr": "kako zaista funkcioniše prvi utisak",
+  "it": "come funziona davvero la prima impressione",
+  "ro": "cum funcționează de fapt prima impresie",
+  "pt-BR": "como a primeira impressão realmente funciona",
+  "tr": "ilk izlenim aslında nasıl işler"
+ },
+ "legendes": {
+  "en": "what's the first thing you notice about someone?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "mi az első, amit észreveszel valakiben?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "šta prvo primetiš kod nekoga?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "qual è la prima cosa che noti in qualcuno?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care e primul lucru pe care îl observi la cineva?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual é a primeira coisa que você repara em alguém?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "birinde ilk neyi fark ediyorsun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "sa musique (son tube du 13/10/2025 et son post du 6/10)",
+  "url": "https://www.tiktok.com/music/original-sound-7473809427460836151"
+ },
+ "images": {
+  "images/source/7560793699752348950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/couverture-psych.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 1
+  },
+  "images/fond/livres.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 2
+  },
+  "images/source/7556716656752397590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 3
+  },
+  "images/source/7556716656752397590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 4
+  },
+  "images/source/7556716656752397590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 5
+  },
+  "images/source/7556716656752397590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+   "slide": 6
+  }
+ },
+ "notes": "Full test : « how first impressions actually work », une accroche jamais faite chez nous, à son format (un point par slide, son titre suivi de deux-points, sa définition en serif blanc). SANS IA : ses slides de vieux livres du 2/10 sur son fond propre `livres`, sa couverture du 13/10 (fond propre couverture-psych, l'enseigne floutée). Slide Sophia en 4e (cta C, le LOGO, la phrase vraie). Faits vérifiés, sans chiffres ni années (chiffres elzéviriens).",
+ "slides": [
+  {
+   "image": "images/source/7560793699752348950/1.jpg",
+   "fond": "images/fond/couverture-psych.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      860,
+      790,
+      190
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      1012,
+      118,
+      68,
+      92
+     ]
+    }
+   ],
+   "en": {
+    "c": "how first impressions\nactually work"
+   },
+   "hu": {
+    "c": "hogyan működik valójában\naz első benyomás"
+   },
+   "sr": {
+    "c": "kako zaista funkcioniše\nprvi utisak"
+   },
+   "it": {
+    "c": "come funziona davvero\nla prima impressione"
+   },
+   "ro": {
+    "c": "cum funcționează de fapt\nprima impresie"
+   },
+   "pt-BR": {
+    "c": "como a primeira impressão\nrealmente funciona"
+   },
+   "tr": {
+    "c": "ilk izlenim aslında\nnasıl işler"
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/2.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Thin Slicing:",
+    "d": "People form surprisingly consistent impressions of others from just a few seconds of behaviour."
+   },
+   "hu": {
+    "t": "Vékony szeletek:",
+    "d": "Az emberek már néhány másodpercnyi viselkedés alapján meglepően egybehangzó benyomást alakítanak ki másokról."
+   },
+   "sr": {
+    "t": "Tanki isečci:",
+    "d": "Ljudi stiču iznenađujuće dosledne utiske o drugima na osnovu samo nekoliko sekundi ponašanja."
+   },
+   "it": {
+    "t": "Il thin slicing:",
+    "d": "Ci facciamo impressioni sorprendentemente coerenti sugli altri a partire da pochi secondi del loro comportamento."
+   },
+   "ro": {
+    "t": "Felierea subțire:",
+    "d": "Oamenii își formează impresii surprinzător de consecvente despre alții din doar câteva secunde de comportament."
+   },
+   "pt-BR": {
+    "t": "As fatias finas:",
+    "d": "As pessoas formam impressões surpreendentemente consistentes sobre os outros a partir de poucos segundos de comportamento."
+   },
+   "tr": {
+    "t": "İnce Dilimleme:",
+    "d": "İnsanlar, yalnızca birkaç saniyelik davranıştan başkaları hakkında şaşırtıcı derecede tutarlı izlenimler edinir."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/3.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Primacy Effect:",
+    "d": "What we learn first about someone shapes how we interpret everything we learn after."
+   },
+   "hu": {
+    "t": "Az elsőbbségi hatás:",
+    "d": "Amit elsőként megtudunk valakiről, az meghatározza, hogyan értelmezünk mindent, amit utána tudunk meg."
+   },
+   "sr": {
+    "t": "Efekat prvenstva:",
+    "d": "Ono što prvo saznamo o nekome oblikuje način na koji tumačimo sve što saznamo posle."
+   },
+   "it": {
+    "t": "L'effetto primacy:",
+    "d": "Quello che scopriamo per primo su qualcuno influenza il modo in cui interpretiamo tutto ciò che scopriamo dopo."
+   },
+   "ro": {
+    "t": "Efectul primatului:",
+    "d": "Ce aflăm primul despre cineva influențează felul în care interpretăm tot ce aflăm după."
+   },
+   "pt-BR": {
+    "t": "O efeito primazia:",
+    "d": "O que descobrimos primeiro sobre alguém molda a forma como interpretamos tudo o que descobrimos depois."
+   },
+   "tr": {
+    "t": "İlklik Etkisi:",
+    "d": "Biri hakkında ilk öğrendiğimiz şey, sonradan öğrendiğimiz her şeyi nasıl yorumladığımızı şekillendirir."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/4.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "What I do instead of scrolling:",
+    "d": "I open the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Amit görgetés helyett csinálok:",
+    "d": "Megnyitom a Sophia alkalmazást: tanárok által írt rövid leckék (történelem, filozófia, tudomány), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Šta radim umesto skrolovanja:",
+    "d": "Otvorim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Cosa faccio invece di scrollare:",
+    "d": "Apro l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Ce fac în loc să dau scroll:",
+    "d": "Deschid aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "O que eu faço em vez de rolar o feed:",
+    "d": "Eu abro o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Kaydırmak yerine yaptığım şey:",
+    "d": "Sophia uygulamasını açıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/5.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Warmth First:",
+    "d": "When judging strangers, we tend to notice how warm and trustworthy they seem before how competent they are."
+   },
+   "hu": {
+    "t": "Először a melegség:",
+    "d": "Idegenek megítélésekor hajlamosak vagyunk előbb azt észrevenni, mennyire tűnnek kedvesnek és megbízhatónak, mint azt, mennyire hozzáértők."
+   },
+   "sr": {
+    "t": "Prvo toplina:",
+    "d": "Kada procenjujemo strance, obično prvo primetimo koliko deluju toplo i pouzdano, pa tek onda koliko su sposobni."
+   },
+   "it": {
+    "t": "Prima il calore:",
+    "d": "Quando giudichiamo degli sconosciuti, tendiamo a notare quanto sembrino cordiali e affidabili prima di quanto siano competenti."
+   },
+   "ro": {
+    "t": "Întâi căldura:",
+    "d": "Când judecăm străini, tindem să observăm cât de calzi și de demni de încredere par înainte de cât de competenți sunt."
+   },
+   "pt-BR": {
+    "t": "Primeiro, o calor humano:",
+    "d": "Ao julgar desconhecidos, tendemos a notar o quanto parecem calorosos e confiáveis antes de notar o quanto são competentes."
+   },
+   "tr": {
+    "t": "Önce Sıcaklık:",
+    "d": "Yabancıları değerlendirirken, ne kadar yetkin olduklarından önce ne kadar sıcak ve güvenilir göründüklerine bakarız."
+   }
+  },
+  {
+   "image": "images/source/7556716656752397590/6.jpg",
+   "fond": "images/fond/livres.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      905,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Mirroring:",
+    "d": "People often copy each other's posture and gestures without noticing, and being mirrored can make a conversation feel smoother."
+   },
+   "hu": {
+    "t": "Tükrözés:",
+    "d": "Az emberek gyakran észrevétlenül utánozzák egymás testtartását és gesztusait, és ha valaki tükröz minket, a beszélgetés gördülékenyebbnek tűnhet."
+   },
+   "sr": {
+    "t": "Preslikavanje:",
+    "d": "Ljudi često nesvesno oponašaju jedni drugima držanje i gestove, a kada nas neko preslikava, razgovor može delovati prijatnije."
+   },
+   "it": {
+    "t": "Il rispecchiamento:",
+    "d": "Spesso imitiamo postura e gesti degli altri senza accorgercene, e sentirsi rispecchiati può rendere una conversazione più fluida."
+   },
+   "ro": {
+    "t": "Oglindirea:",
+    "d": "Oamenii își copiază adesea postura și gesturile fără să-și dea seama, iar a fi oglindit poate face o conversație să curgă mai ușor."
+   },
+   "pt-BR": {
+    "t": "O espelhamento:",
+    "d": "As pessoas costumam copiar a postura e os gestos umas das outras sem perceber, e ser espelhado pode deixar uma conversa mais fluida."
+   },
+   "tr": {
+    "t": "Aynalama:",
+    "d": "İnsanlar çoğu zaman farkında olmadan birbirlerinin duruşunu ve jestlerini taklit eder; aynalanmak da bir sohbeti daha akıcı hissettirebilir."
+   }
+  }
+ ]
+}

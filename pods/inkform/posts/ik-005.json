@@ -1,0 +1,2819 @@
+{
+ "id": "ik-005",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "qualite": 74,
+ "source": {
+  "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+  "vues": 1400000,
+  "publie_le": "2026-09-19",
+  "accroche": "GYM | CARDIO, full-body workouts"
+ },
+ "titre": {
+  "en": "gym or cardio? full-body workouts at the gym and at home",
+  "hu": "terem vagy kardió? teljes testes edzések teremben és otthon",
+  "sr": "teretana ili kardio? treninzi za celo telo u teretani i kod kuće",
+  "it": "palestra o cardio? allenamenti total body in palestra e a casa",
+  "ro": "sală sau cardio? antrenamente full-body la sală și acasă",
+  "pt-BR": "academia ou cardio? treinos de corpo inteiro na academia e em casa",
+  "tr": "salon mu kardiyo mu? salonda ve evde tüm vücut antrenmanları"
+ },
+ "legendes": {
+  "en": "every muscle group, at the gym or at home 💗 save it for your next workout\n\n#gymtok #gymgirl #fitness #homeworkout #workoutplan",
+  "hu": "minden izomcsoport, teremben vagy otthon 💗 mentsd el a következő edzésedhez\n\n#fitness #edzés #otthoniedzés #edzésterv #konditerem",
+  "sr": "svaka grupa mišića, u teretani ili kod kuće 💗 sačuvaj za sledeći trening\n\n#fitnes #trening #teretana #treningkodkuce #plantreninga",
+  "it": "ogni gruppo muscolare, in palestra o a casa 💗 salvalo per il prossimo allenamento\n\n#fitness #allenamento #palestra #allenamentoacasa #schedapalestra",
+  "ro": "fiecare grupă de mușchi, la sală sau acasă 💗 salvează-l pentru următorul antrenament\n\n#fitness #antrenament #sala #antrenamentacasa #plandeantrenament",
+  "pt-BR": "cada grupo muscular, na academia ou em casa 💗 salva pro próximo treino\n\n#fitness #treino #academia #treinoemcasa #treinofeminino",
+  "tr": "her kas grubu, salonda ya da evde 💗 bir sonraki antrenmanın için kaydet\n\n#fitness #antrenman #spor #evdespor #sporsalonu"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7617263443481086751"
+ },
+ "notes": "Son post du 19/09 (1,4 M vues, 44 k enregistrements, 6 slides en 9:16, son carnet à spirale) : couverture « GYM | CARDIO », puis fessiers, quadriceps, dos + biceps, pectoraux + triceps, chacun à la salle et à la maison, et en dernier sa slide de pub (une appli de gym : son personnage tient le téléphone, « The … app turns that gap into a plan », « Download the app now », le logo et les badges des stores). Chez nous, sa slide de pub devient la slide Calyra et remonte en 5e, entre le dos + biceps et les pectoraux + triceps (son post n'a pas de slide nutrition ; jamais la dernière) : son personnage reste, la vraie capture de Calyra (libellés traduits) à la place de son téléphone, « MAKE YOUR PLATE WORK FOR YOU », « sans assez de protéines, même de bons entraînements n'avancent plus », « c'est pour ça que j'utilise l'appli Calyra : une photo de mon assiette, montre les calories, protéines, glucides et lipides, sans peser » ; son logo, son nom et les badges des stores effacés (fond et points du carnet refaits), « Calyra » écrit à la main. Sans IA : ses 6 slides au pixel près (l'atelier rend désormais le 9:16, 1080 × 1920) ; son encre seule bouchée par diffusion (ses bandes roses, son papier et ses points gardés) et réécrite dans des polices proches des siennes (Caveat Brush pour ses titres au feutre, Patrick Hand pour ses notes, Architects Daughter pour ses capitales espacées). Full test : son accroche n'a jamais été faite chez nous.",
+ "images": {
+  "images/source/7687322481413131534/1.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 1
+  },
+  "images/source/7687322481413131534/2.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 2
+  },
+  "images/source/7687322481413131534/3.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 3
+  },
+  "images/source/7687322481413131534/4.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 4
+  },
+  "images/source/7687322481413131534/6.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 6
+  },
+  "images/source/7687322481413131534/5.jpg": {
+   "source": "@inkform.fit",
+   "url": "https://www.tiktok.com/@inkform.fit/photo/7687322481413131534",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7687322481413131534/1.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "texte",
+     "box": [
+      246,
+      35,
+      584,
+      37
+     ],
+     "ecrit": [
+      200,
+      35,
+      680,
+      37
+     ],
+     "police": "carnet",
+     "espace": 0.16,
+     "taille": 38,
+     "couleur": "#292723",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      96,
+      114,
+      404,
+      194
+     ],
+     "ecrit": [
+      90,
+      114,
+      420,
+      194
+     ],
+     "police": "pinceau",
+     "contour": 8,
+     "taille": 224,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.38,
+     "encre": 110,
+     "lisse": true
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      570,
+      127,
+      477,
+      173
+     ],
+     "ecrit": [
+      570,
+      127,
+      470,
+      173
+     ],
+     "police": "pinceau",
+     "contour": 7,
+     "taille": 197,
+     "couleur": "#D25A8F",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.38,
+     "encre": 172,
+     "lisse": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "box": [
+      198,
+      312,
+      701,
+      34
+     ],
+     "ecrit": [
+      160,
+      312,
+      770,
+      34
+     ],
+     "police": "carnet",
+     "espace": 0.16,
+     "taille": 34,
+     "couleur": "#3C3935",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 150,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "a": "FULL-BODY WORKOUTS",
+    "g": "GYM",
+    "c": "CARDIO",
+    "b": "WORKOUTS FOR EVERY MUSCLE GROUP"
+   },
+   "hu": {
+    "a": "TELJES TESTES EDZÉSEK",
+    "g": "TEREM",
+    "c": "KARDIÓ",
+    "b": "EDZÉSEK MINDEN IZOMCSOPORTRA"
+   },
+   "sr": {
+    "a": "TRENINZI ZA CELO TELO",
+    "g": "TERETANA",
+    "c": "KARDIO",
+    "b": "TRENINZI ZA SVAKU GRUPU MIŠIĆA"
+   },
+   "it": {
+    "a": "ALLENAMENTI TOTAL BODY",
+    "g": "PALESTRA",
+    "c": "CARDIO",
+    "b": "ALLENAMENTI PER OGNI GRUPPO MUSCOLARE"
+   },
+   "ro": {
+    "a": "ANTRENAMENTE FULL-BODY",
+    "g": "SALĂ",
+    "c": "CARDIO",
+    "b": "ANTRENAMENTE PENTRU FIECARE GRUPĂ"
+   },
+   "pt-BR": {
+    "a": "TREINOS DE CORPO INTEIRO",
+    "g": "ACADEMIA",
+    "c": "CARDIO",
+    "b": "TREINOS PARA CADA GRUPO MUSCULAR"
+   },
+   "tr": {
+    "a": "TÜM VÜCUT ANTRENMANLARI",
+    "g": "SALON",
+    "c": "KARDİYO",
+    "b": "HER KAS GRUBU İÇİN ANTRENMAN"
+   }
+  },
+  {
+   "image": "images/source/7687322481413131534/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      308,
+      122,
+      480,
+      177
+     ],
+     "ecrit": [
+      300,
+      122,
+      520,
+      177
+     ],
+     "police": "pinceau",
+     "contour": 7,
+     "taille": 202,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      113,
+      587,
+      341,
+      83
+     ],
+     "ecrit": [
+      140,
+      587,
+      320,
+      83
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 78,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      684,
+      587,
+      257,
+      84
+     ],
+     "ecrit": [
+      640,
+      587,
+      340,
+      84
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 79,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "a1",
+     "type": "texte",
+     "box": [
+      341,
+      754,
+      189,
+      75
+     ],
+     "ecrit": [
+      347,
+      751,
+      199,
+      99
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "b1",
+     "type": "texte",
+     "box": [
+      846,
+      756,
+      174,
+      73
+     ],
+     "ecrit": [
+      852,
+      753,
+      223,
+      97
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "a2",
+     "type": "texte",
+     "box": [
+      363,
+      973,
+      147,
+      109
+     ],
+     "ecrit": [
+      369,
+      970,
+      177,
+      115
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "b2",
+     "type": "texte",
+     "box": [
+      856,
+      981,
+      171,
+      74
+     ],
+     "ecrit": [
+      862,
+      978,
+      213,
+      82
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "a3",
+     "type": "texte",
+     "box": [
+      357,
+      1188,
+      152,
+      108
+     ],
+     "ecrit": [
+      363,
+      1185,
+      183,
+      115
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "b3",
+     "type": "texte",
+     "box": [
+      850,
+      1186,
+      195,
+      114
+     ],
+     "ecrit": [
+      856,
+      1183,
+      219,
+      117
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "a4",
+     "type": "texte",
+     "box": [
+      363,
+      1421,
+      177,
+      108
+     ],
+     "ecrit": [
+      369,
+      1418,
+      177,
+      117
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "b4",
+     "type": "texte",
+     "box": [
+      835,
+      1439,
+      222,
+      81
+     ],
+     "ecrit": [
+      841,
+      1436,
+      234,
+      89
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "a5",
+     "type": "texte",
+     "box": [
+      314,
+      1660,
+      222,
+      108
+     ],
+     "ecrit": [
+      320,
+      1657,
+      226,
+      118
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "b5",
+     "type": "texte",
+     "box": [
+      869,
+      1646,
+      180,
+      108
+     ],
+     "ecrit": [
+      875,
+      1643,
+      200,
+      117
+     ],
+     "police": "main",
+     "taille": 35,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "GLUTES",
+    "g": "AT THE GYM",
+    "h": "AT HOME",
+    "a1": "Barbell squat -\n**4 × 10-12**",
+    "b1": "Sumo squat -\n**4 × 20**",
+    "a2": "Machine hip\nthrust -\n**4 × 12**",
+    "b2": "Glute bridge -\n**4 × 15-20**",
+    "a3": "Machine hip\nabduction -\n**3 × 15-20**",
+    "b3": "Quadruped glute\nkickback -\n**3 × 15 per leg**",
+    "a4": "Cable glute\nkickback -\n**3 × 12-15 per leg**",
+    "b4": "Alternating lunge -\n**3 × 10 per leg**",
+    "a5": "Dumbbell Romanian\ndeadlift -\n**3 × 12**",
+    "b5": "Isometric glute\nbridge -\n**3 × 30-45 s**"
+   },
+   "hu": {
+    "t": "FENÉK",
+    "g": "A TEREMBEN",
+    "h": "OTTHON",
+    "a1": "Guggolás rúddal -\n**4 × 10-12**",
+    "b1": "Szumó guggolás -\n**4 × 20**",
+    "a2": "Csípőemelés\ngépen -\n**4 × 12**",
+    "b2": "Farizomhíd -\n**4 × 15-20**",
+    "a3": "Csípőtávolító\ngép -\n**3 × 15-20**",
+    "b3": "Hátrarúgás\nnégykézláb -\n**3 × 15 lábanként**",
+    "a4": "Hátrarúgás\ncsigán -\n**3 × 12-15 lábanként**",
+    "b4": "Váltott kitörés -\n**3 × 10 lábanként**",
+    "a5": "Román felhúzás\nkézisúlyzóval -\n**3 × 12**",
+    "b5": "Tartott\nfarizomhíd -\n**3 × 30-45 mp**"
+   },
+   "sr": {
+    "t": "GLUTEUSI",
+    "g": "U TERETANI",
+    "h": "KOD KUĆE",
+    "a1": "Čučanj sa šipkom -\n**4 × 10-12**",
+    "b1": "Sumo čučanj -\n**4 × 20**",
+    "a2": "Potisak kukovima\nna mašini -\n**4 × 12**",
+    "b2": "Gluteus most -\n**4 × 15-20**",
+    "a3": "Mašina za\nabdukciju -\n**3 × 15-20**",
+    "b3": "Zabacivanje noge\nu četvoronožnom -\n**3 × 15 po nozi**",
+    "a4": "Zabacivanje noge\nna sajli -\n**3 × 12-15 po nozi**",
+    "b4": "Naizmenični iskorak -\n**3 × 10 po nozi**",
+    "a5": "Rumunsko mrtvo\ndizanje bučicama -\n**3 × 12**",
+    "b5": "Izometrijski\ngluteus most -\n**3 × 30-45 s**"
+   },
+   "it": {
+    "t": "GLUTEI",
+    "g": "IN PALESTRA",
+    "h": "A CASA",
+    "a1": "Squat con bilanciere -\n**4 × 10-12**",
+    "b1": "Squat sumo -\n**4 × 20**",
+    "a2": "Hip thrust\nalla macchina -\n**4 × 12**",
+    "b2": "Ponte glutei -\n**4 × 15-20**",
+    "a3": "Abductor\nmachine -\n**3 × 15-20**",
+    "b3": "Kickback glutei\nin quadrupedia -\n**3 × 15 per gamba**",
+    "a4": "Kickback glutei\nal cavo -\n**3 × 12-15 per gamba**",
+    "b4": "Affondi alternati -\n**3 × 10 per gamba**",
+    "a5": "Stacco rumeno\ncon manubri -\n**3 × 12**",
+    "b5": "Ponte glutei\nisometrico -\n**3 × 30-45 s**"
+   },
+   "ro": {
+    "t": "FESIERI",
+    "g": "LA SALĂ",
+    "h": "ACASĂ",
+    "a1": "Genuflexiuni cu bara -\n**4 × 10-12**",
+    "b1": "Genuflexiuni sumo -\n**4 × 20**",
+    "a2": "Hip thrust\nla aparat -\n**4 × 12**",
+    "b2": "Pod fesier -\n**4 × 15-20**",
+    "a3": "Aparat\nabductori -\n**3 × 15-20**",
+    "b3": "Kickback fesier\ndin patrupedie -\n**3 × 15 pe picior**",
+    "a4": "Kickback fesier\nla cablu -\n**3 × 12-15 pe picior**",
+    "b4": "Fandări alternative -\n**3 × 10 pe picior**",
+    "a5": "Îndreptări românești\ncu gantere -\n**3 × 12**",
+    "b5": "Pod fesier\nizometric -\n**3 × 30-45 s**"
+   },
+   "pt-BR": {
+    "t": "GLÚTEOS",
+    "g": "NA ACADEMIA",
+    "h": "EM CASA",
+    "a1": "Agachamento\ncom barra -\n**4 × 10-12**",
+    "b1": "Agachamento sumô -\n**4 × 20**",
+    "a2": "Elevação pélvica\nna máquina -\n**4 × 12**",
+    "b2": "Ponte de glúteo -\n**4 × 15-20**",
+    "a3": "Cadeira\nabdutora -\n**3 × 15-20**",
+    "b3": "Coice de glúteo\nem quatro apoios -\n**3 × 15 cada perna**",
+    "a4": "Coice de glúteo\nna polia -\n**3 × 12-15 cada perna**",
+    "b4": "Afundo alternado -\n**3 × 10 cada perna**",
+    "a5": "Stiff com\nhalteres -\n**3 × 12**",
+    "b5": "Ponte de glúteo\nisométrica -\n**3 × 30-45 s**"
+   },
+   "tr": {
+    "t": "KALÇA",
+    "g": "SALONDA",
+    "h": "EVDE",
+    "a1": "Barla squat -\n**4 × 10-12**",
+    "b1": "Sumo squat -\n**4 × 20**",
+    "a2": "Makinede\nhip thrust -\n**4 × 12**",
+    "b2": "Kalça köprüsü -\n**4 × 15-20**",
+    "a3": "Abductor\nmakinesi -\n**3 × 15-20**",
+    "b3": "Dört ayak üstü\nkickback -\n**her bacak 3 × 15**",
+    "a4": "Kabloda\nkickback -\n**her bacak 3 × 12-15**",
+    "b4": "Dönüşümlü lunge -\n**her bacak 3 × 10**",
+    "a5": "Dambılla\nRomanian deadlift -\n**3 × 12**",
+    "b5": "İzometrik\nkalça köprüsü -\n**3 × 30-45 sn**"
+   }
+  },
+  {
+   "image": "images/source/7687322481413131534/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      347,
+      13,
+      413,
+      157
+     ],
+     "ecrit": [
+      330,
+      13,
+      500,
+      157
+     ],
+     "police": "pinceau",
+     "contour": 6,
+     "taille": 176,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      333,
+      198,
+      280,
+      73
+     ],
+     "ecrit": [
+      300,
+      198,
+      420,
+      73
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 86,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      151,
+      1089,
+      232,
+      74
+     ],
+     "ecrit": [
+      140,
+      1089,
+      330,
+      74
+     ],
+     "police": "pinceau",
+     "contour": 2,
+     "taille": 66,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      624,
+      306,
+      345,
+      47
+     ],
+     "ecrit": [
+      630,
+      303,
+      432,
+      62
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      625,
+      434,
+      313,
+      47
+     ],
+     "ecrit": [
+      631,
+      431,
+      431,
+      59
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "box": [
+      625,
+      550,
+      333,
+      70
+     ],
+     "ecrit": [
+      631,
+      547,
+      431,
+      83
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "box": [
+      625,
+      696,
+      397,
+      46
+     ],
+     "ecrit": [
+      631,
+      693,
+      431,
+      57
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "texte",
+     "box": [
+      625,
+      808,
+      390,
+      76
+     ],
+     "ecrit": [
+      631,
+      805,
+      431,
+      90
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g6",
+     "type": "texte",
+     "box": [
+      624,
+      963,
+      400,
+      46
+     ],
+     "ecrit": [
+      630,
+      960,
+      432,
+      55
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "box": [
+      425,
+      1199,
+      229,
+      44
+     ],
+     "ecrit": [
+      428,
+      1196,
+      272,
+      56
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m2",
+     "type": "texte",
+     "box": [
+      432,
+      1307,
+      238,
+      36
+     ],
+     "ecrit": [
+      438,
+      1304,
+      422,
+      48
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m3",
+     "type": "texte",
+     "box": [
+      431,
+      1417,
+      411,
+      46
+     ],
+     "ecrit": [
+      437,
+      1414,
+      423,
+      56
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m4",
+     "type": "texte",
+     "box": [
+      432,
+      1534,
+      436,
+      45
+     ],
+     "ecrit": [
+      438,
+      1531,
+      437,
+      57
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m5",
+     "type": "texte",
+     "box": [
+      432,
+      1663,
+      297,
+      42
+     ],
+     "ecrit": [
+      438,
+      1660,
+      332,
+      52
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m6",
+     "type": "texte",
+     "box": [
+      432,
+      1788,
+      268,
+      43
+     ],
+     "ecrit": [
+      438,
+      1785,
+      274,
+      51
+     ],
+     "police": "main",
+     "taille": 31,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "QUADS",
+    "g": "AT THE GYM",
+    "h": "AT HOME",
+    "g1": "Barbell squat - **4 × 10-12**",
+    "g2": "45° leg press - **4 × 12**",
+    "g3": "Leg extension - **4 × 15** -\nlast set to failure",
+    "g4": "Lying leg curl - **3 × 12 per leg**",
+    "g5": "Hack squat or Smith machine\nsquat - **3 × 10-12**",
+    "g6": "Dumbbell sumo squat - **3 × 15**",
+    "m1": "Air squat - **4 × 20**",
+    "m2": "Wall sit - **4 × 40 s**",
+    "m3": "Alternating lunge - **3 × 15 per leg**",
+    "m4": "Bulgarian split squat - **3 × 12 per leg**",
+    "m5": "Step-up - **3 × 15 per leg**",
+    "m6": "Squat pulses - **3 × 20**"
+   },
+   "hu": {
+    "t": "COMB",
+    "g": "A TEREMBEN",
+    "h": "OTTHON",
+    "g1": "Guggolás rúddal - **4 × 10-12**",
+    "g2": "45°-os lábtoló - **4 × 12**",
+    "g3": "Lábnyújtás - **4 × 15** -\nutolsó sorozat kifáradásig",
+    "g4": "Fekvő lábhajlítás - **3 × 12 lábanként**",
+    "g5": "Hack guggolás vagy guggolás\nSmith-gépen - **3 × 10-12**",
+    "g6": "Szumó guggolás súlyzóval - **3 × 15**",
+    "m1": "Guggolás - **4 × 20**",
+    "m2": "Falnak ülés - **4 × 40 mp**",
+    "m3": "Váltott kitörés - **3 × 15 lábanként**",
+    "m4": "Bolgár guggolás - **3 × 12 lábanként**",
+    "m5": "Fellépés - **3 × 15 lábanként**",
+    "m6": "Pulzáló guggolás - **3 × 20**"
+   },
+   "sr": {
+    "t": "KVADRICEPSI",
+    "g": "U TERETANI",
+    "h": "KOD KUĆE",
+    "g1": "Čučanj sa šipkom - **4 × 10-12**",
+    "g2": "Nožna presa 45° - **4 × 12**",
+    "g3": "Opružanje nogu - **4 × 15** -\nposlednja serija do otkaza",
+    "g4": "Pregib nogu u ležanju - **3 × 12 po nozi**",
+    "g5": "Hack čučanj ili čučanj\nna Smit mašini - **3 × 10-12**",
+    "g6": "Sumo čučanj sa bučicom - **3 × 15**",
+    "m1": "Čučanj - **4 × 20**",
+    "m2": "Stolica uz zid - **4 × 40 s**",
+    "m3": "Naizmenični iskorak - **3 × 15 po nozi**",
+    "m4": "Bugarski čučanj - **3 × 12 po nozi**",
+    "m5": "Step-up - **3 × 15 po nozi**",
+    "m6": "Pulsirajući čučanj - **3 × 20**"
+   },
+   "it": {
+    "t": "QUADRICIPITI",
+    "g": "IN PALESTRA",
+    "h": "A CASA",
+    "g1": "Squat con bilanciere - **4 × 10-12**",
+    "g2": "Leg press 45° - **4 × 12**",
+    "g3": "Leg extension - **4 × 15** -\nultima serie a cedimento",
+    "g4": "Leg curl da sdraiata - **3 × 12 per gamba**",
+    "g5": "Hack squat o squat\nal multipower - **3 × 10-12**",
+    "g6": "Squat sumo con manubrio - **3 × 15**",
+    "m1": "Squat libero - **4 × 20**",
+    "m2": "Wall sit - **4 × 40 s**",
+    "m3": "Affondi alternati - **3 × 15 per gamba**",
+    "m4": "Split squat bulgaro - **3 × 12 per gamba**",
+    "m5": "Step-up - **3 × 15 per gamba**",
+    "m6": "Squat pulsanti - **3 × 20**"
+   },
+   "ro": {
+    "t": "CVADRICEPȘI",
+    "g": "LA SALĂ",
+    "h": "ACASĂ",
+    "g1": "Genuflexiuni cu bara - **4 × 10-12**",
+    "g2": "Presă picioare 45° - **4 × 12**",
+    "g3": "Extensii picioare - **4 × 15** -\nultima serie până la epuizare",
+    "g4": "Flexii picioare din culcat - **3 × 12 pe picior**",
+    "g5": "Hack squat sau genuflexiuni\nla Smith - **3 × 10-12**",
+    "g6": "Genuflexiuni sumo cu gantera - **3 × 15**",
+    "m1": "Genuflexiuni - **4 × 20**",
+    "m2": "Scaunul la perete - **4 × 40 s**",
+    "m3": "Fandări alternative - **3 × 15 pe picior**",
+    "m4": "Fandări bulgărești - **3 × 12 pe picior**",
+    "m5": "Step-up - **3 × 15 pe picior**",
+    "m6": "Squat pulsat - **3 × 20**"
+   },
+   "pt-BR": {
+    "t": "QUADRÍCEPS",
+    "g": "NA ACADEMIA",
+    "h": "EM CASA",
+    "g1": "Agachamento com barra - **4 × 10-12**",
+    "g2": "Leg press 45° - **4 × 12**",
+    "g3": "Cadeira extensora - **4 × 15** -\núltima série até a falha",
+    "g4": "Mesa flexora - **3 × 12 cada perna**",
+    "g5": "Hack ou agachamento\nno Smith - **3 × 10-12**",
+    "g6": "Agachamento sumô com halter - **3 × 15**",
+    "m1": "Agachamento - **4 × 20**",
+    "m2": "Cadeirinha na parede - **4 × 40 s**",
+    "m3": "Afundo alternado - **3 × 15 cada perna**",
+    "m4": "Agachamento búlgaro - **3 × 12 cada perna**",
+    "m5": "Step-up - **3 × 15 cada perna**",
+    "m6": "Squat pulsado - **3 × 20**"
+   },
+   "tr": {
+    "t": "ÖN BACAK",
+    "g": "SALONDA",
+    "h": "EVDE",
+    "g1": "Barla squat - **4 × 10-12**",
+    "g2": "45° leg press - **4 × 12**",
+    "g3": "Leg extension - **4 × 15** -\nson set tükenene kadar",
+    "g4": "Yatarak leg curl - **her bacak 3 × 12**",
+    "g5": "Hack squat ya da Smith\nmakinede squat - **3 × 10-12**",
+    "g6": "Dambılla sumo squat - **3 × 15**",
+    "m1": "Squat - **4 × 20**",
+    "m2": "Duvarda oturma - **4 × 40 sn**",
+    "m3": "Dönüşümlü lunge - **her bacak 3 × 15**",
+    "m4": "Bulgar split squat - **her bacak 3 × 12**",
+    "m5": "Step-up - **her bacak 3 × 15**",
+    "m6": "Pulse squat - **3 × 20**"
+   }
+  },
+  {
+   "image": "images/source/7687322481413131534/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      188,
+      13,
+      321,
+      198
+     ],
+     "ecrit": [
+      190,
+      13,
+      310,
+      198
+     ],
+     "police": "pinceau",
+     "contour": 8,
+     "taille": 92,
+     "pas": 0.92,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      110,
+      241,
+      283,
+      66
+     ],
+     "ecrit": [
+      110,
+      241,
+      330,
+      66
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 77,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      186,
+      981,
+      261,
+      65
+     ],
+     "ecrit": [
+      185,
+      981,
+      315,
+      65
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 75,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      538,
+      355,
+      371,
+      44
+     ],
+     "ecrit": [
+      544,
+      352,
+      361,
+      50
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      538,
+      479,
+      365,
+      36
+     ],
+     "ecrit": [
+      544,
+      476,
+      361,
+      42
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "box": [
+      538,
+      606,
+      285,
+      36
+     ],
+     "ecrit": [
+      544,
+      603,
+      361,
+      42
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "box": [
+      538,
+      733,
+      295,
+      41
+     ],
+     "ecrit": [
+      544,
+      730,
+      361,
+      47
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "texte",
+     "box": [
+      538,
+      865,
+      337,
+      36
+     ],
+     "ecrit": [
+      544,
+      862,
+      361,
+      41
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "box": [
+      539,
+      1105,
+      330,
+      40
+     ],
+     "ecrit": [
+      545,
+      1102,
+      360,
+      46
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m2",
+     "type": "texte",
+     "box": [
+      560,
+      1220,
+      209,
+      40
+     ],
+     "ecrit": [
+      562,
+      1217,
+      343,
+      46
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m3",
+     "type": "texte",
+     "box": [
+      540,
+      1341,
+      367,
+      40
+     ],
+     "ecrit": [
+      546,
+      1338,
+      359,
+      45
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m4",
+     "type": "texte",
+     "box": [
+      541,
+      1468,
+      311,
+      41
+     ],
+     "ecrit": [
+      547,
+      1465,
+      358,
+      47
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m5",
+     "type": "texte",
+     "box": [
+      539,
+      1604,
+      290,
+      36
+     ],
+     "ecrit": [
+      545,
+      1601,
+      360,
+      42
+     ],
+     "police": "main",
+     "taille": 28,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      453,
+      1751,
+      227,
+      43
+     ],
+     "ecrit": [
+      470,
+      1751,
+      198,
+      43
+     ],
+     "police": "pinceau",
+     "contour": 2,
+     "taille": 36,
+     "couleur": "#2E2236",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      676,
+      1751,
+      236,
+      45
+     ],
+     "ecrit": [
+      676,
+      1748,
+      232,
+      48
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.5,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "BACK +\nBICEPS",
+    "g": "AT THE GYM",
+    "h": "AT HOME",
+    "g1": "Wide-grip lat pulldown - **4 × 10-12**",
+    "g2": "Barbell bent-over row - **4 × 10-12**",
+    "g3": "Seated cable row - **3 × 12**",
+    "g4": "Barbell biceps curl - **3 × 12**",
+    "g5": "Dumbbell hammer curl - **3 × 12**",
+    "m1": "Backpack bent-over row - **4 × 15**",
+    "m2": "Superman - **4 × 20**",
+    "m3": "One-arm bottle row - **3 × 12 per side**",
+    "m4": "Backpack biceps curl - **3 × 15**",
+    "m5": "Bottle hammer curl - **3 × 15**",
+    "c": "COOL-DOWN",
+    "d": "- Stretching **5-10 min**"
+   },
+   "hu": {
+    "t": "HÁT +\nBICEPSZ",
+    "g": "A TEREMBEN",
+    "h": "OTTHON",
+    "g1": "Széles lehúzás csigán - **4 × 10-12**",
+    "g2": "Döntött evezés rúddal - **4 × 10-12**",
+    "g3": "Ülő evezés csigán - **3 × 12**",
+    "g4": "Bicepsz rúddal - **3 × 12**",
+    "g5": "Kalapácsbicepsz - **3 × 12**",
+    "m1": "Döntött evezés hátizsákkal - **4 × 15**",
+    "m2": "Superman - **4 × 20**",
+    "m3": "Evezés palackkal - **3 × 12 oldalanként**",
+    "m4": "Bicepsz hátizsákkal - **3 × 15**",
+    "m5": "Kalapácsbicepsz palackkal - **3 × 15**",
+    "c": "LEVEZETÉS",
+    "d": "- Nyújtás **5-10 perc**"
+   },
+   "sr": {
+    "t": "LEĐA +\nBICEPS",
+    "g": "U TERETANI",
+    "h": "KOD KUĆE",
+    "g1": "Lat mašina, širok hvat - **4 × 10-12**",
+    "g2": "Veslanje šipkom - **4 × 10-12**",
+    "g3": "Veslanje na sajli - **3 × 12**",
+    "g4": "Pregib šipkom za biceps - **3 × 12**",
+    "g5": "Hamer pregib bučicama - **3 × 12**",
+    "m1": "Veslanje rancem - **4 × 15**",
+    "m2": "Supermen - **4 × 20**",
+    "m3": "Veslanje flašom - **3 × 12 po strani**",
+    "m4": "Pregib rancem za biceps - **3 × 15**",
+    "m5": "Hamer pregib flašama - **3 × 15**",
+    "c": "HLAĐENJE",
+    "d": "- Istezanje **5-10 min**"
+   },
+   "it": {
+    "t": "SCHIENA +\nBICIPITI",
+    "g": "IN PALESTRA",
+    "h": "A CASA",
+    "g1": "Lat machine presa larga - **4 × 10-12**",
+    "g2": "Rematore con bilanciere - **4 × 10-12**",
+    "g3": "Pulley basso - **3 × 12**",
+    "g4": "Curl con bilanciere - **3 × 12**",
+    "g5": "Hammer curl con manubri - **3 × 12**",
+    "m1": "Rematore con zaino - **4 × 15**",
+    "m2": "Superman - **4 × 20**",
+    "m3": "Rematore con bottiglia - **3 × 12 per lato**",
+    "m4": "Curl con zaino - **3 × 15**",
+    "m5": "Hammer curl con bottiglie - **3 × 15**",
+    "c": "DEFATICAMENTO",
+    "d": "- Stretching **5-10 min**"
+   },
+   "ro": {
+    "t": "SPATE +\nBICEPS",
+    "g": "LA SALĂ",
+    "h": "ACASĂ",
+    "g1": "Helcometru priză largă - **4 × 10-12**",
+    "g2": "Ramat cu bara din aplecat - **4 × 10-12**",
+    "g3": "Ramat la cablu din șezut - **3 × 12**",
+    "g4": "Flexii biceps cu bara - **3 × 12**",
+    "g5": "Flexii ciocan cu gantere - **3 × 12**",
+    "m1": "Ramat cu rucsacul - **4 × 15**",
+    "m2": "Superman - **4 × 20**",
+    "m3": "Ramat cu sticla - **3 × 12 pe parte**",
+    "m4": "Flexii biceps cu rucsacul - **3 × 15**",
+    "m5": "Flexii ciocan cu sticle - **3 × 15**",
+    "c": "REVENIRE",
+    "d": "- Întinderi **5-10 min**"
+   },
+   "pt-BR": {
+    "t": "COSTAS +\nBÍCEPS",
+    "g": "NA ACADEMIA",
+    "h": "EM CASA",
+    "g1": "Puxada aberta - **4 × 10-12**",
+    "g2": "Remada curvada com barra - **4 × 10-12**",
+    "g3": "Remada baixa - **3 × 12**",
+    "g4": "Rosca direta com barra - **3 × 12**",
+    "g5": "Rosca martelo com halteres - **3 × 12**",
+    "m1": "Remada curvada com mochila - **4 × 15**",
+    "m2": "Super-homem - **4 × 20**",
+    "m3": "Remada com garrafa - **3 × 12 cada lado**",
+    "m4": "Rosca com mochila - **3 × 15**",
+    "m5": "Rosca martelo com garrafas - **3 × 15**",
+    "c": "VOLTA À CALMA",
+    "d": "- Alongamento **5-10 min**"
+   },
+   "tr": {
+    "t": "SIRT +\nBİSEPS",
+    "g": "SALONDA",
+    "h": "EVDE",
+    "g1": "Geniş tutuş lat pulldown - **4 × 10-12**",
+    "g2": "Barla eğilerek row - **4 × 10-12**",
+    "g3": "Oturarak kablo row - **3 × 12**",
+    "g4": "Barla biseps curl - **3 × 12**",
+    "g5": "Dambılla hammer curl - **3 × 12**",
+    "m1": "Sırt çantasıyla row - **4 × 15**",
+    "m2": "Superman - **4 × 20**",
+    "m3": "Şişeyle tek kol row - **her taraf 3 × 12**",
+    "m4": "Sırt çantasıyla biseps curl - **3 × 15**",
+    "m5": "Şişelerle hammer curl - **3 × 15**",
+    "c": "SOĞUMA",
+    "d": "- Esneme **5-10 dk**"
+   }
+  },
+  {
+   "image": "images/source/7687322481413131534/6.jpg",
+   "zones": [
+    {
+     "id": "w",
+     "type": "texte",
+     "box": [
+      91,
+      81,
+      487,
+      49
+     ],
+     "ecrit": [
+      92,
+      81,
+      494,
+      49
+     ],
+     "police": "carnet",
+     "espace": 0.16,
+     "taille": 34,
+     "couleur": "#1F1C1C",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "box": [
+      63,
+      148,
+      842,
+      129
+     ],
+     "ecrit": [
+      70,
+      148,
+      870,
+      129
+     ],
+     "police": "pinceau",
+     "contour": 5,
+     "taille": 139,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "box": [
+      64,
+      269,
+      778,
+      144
+     ],
+     "ecrit": [
+      76,
+      269,
+      804,
+      144
+     ],
+     "police": "pinceau",
+     "contour": 5,
+     "taille": 158,
+     "couleur": "#D25A8F",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      71,
+      425,
+      654,
+      88
+     ],
+     "ecrit": [
+      77,
+      422,
+      683,
+      93
+     ],
+     "police": "main",
+     "taille": 38,
+     "pas": 1.1,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "l",
+     "type": "texte",
+     "box": [
+      70,
+      590,
+      425,
+      110
+     ],
+     "ecrit": [
+      75,
+      587,
+      365,
+      148
+     ],
+     "police": "main",
+     "taille": 36,
+     "pas": 1.05,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 140,
+     "lisse": true
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "box": [
+      105,
+      761,
+      286,
+      81
+     ],
+     "ecrit": [
+      111,
+      758,
+      229,
+      84
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 110,
+     "lisse": true
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "box": [
+      104,
+      895,
+      296,
+      97
+     ],
+     "ecrit": [
+      110,
+      892,
+      230,
+      100
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 110,
+     "lisse": true
+    },
+    {
+     "id": "p3",
+     "type": "texte",
+     "box": [
+      107,
+      1041,
+      259,
+      72
+     ],
+     "ecrit": [
+      113,
+      1038,
+      227,
+      77
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 110,
+     "lisse": true
+    },
+    {
+     "id": "p4",
+     "type": "texte",
+     "box": [
+      106,
+      1178,
+      270,
+      88
+     ],
+     "ecrit": [
+      112,
+      1175,
+      228,
+      91
+     ],
+     "police": "main",
+     "taille": 33,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 110,
+     "lisse": true
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      70,
+      1490,
+      615,
+      50
+     ],
+     "ecrit": [
+      73,
+      1486,
+      627,
+      54
+     ],
+     "police": "main",
+     "taille": 36,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.62,
+     "vertical": "haut",
+     "encre": 150,
+     "lisse": true
+    },
+    {
+     "id": "pied",
+     "type": "efface",
+     "box": [
+      64,
+      1545,
+      645,
+      290
+     ],
+     "lisse": true
+    },
+    {
+     "id": "nom",
+     "type": "texte",
+     "box": [
+      80,
+      1565,
+      620,
+      150
+     ],
+     "pois": {
+      "pas": [
+       29.28,
+       29.02
+      ],
+      "origine": [
+       5,
+       17.6
+      ],
+      "force": 31
+     },
+     "lisse": true,
+     "ecrit": [
+      80,
+      1565,
+      620,
+      150
+     ],
+     "police": "pinceau",
+     "taille": 150,
+     "contour": 6,
+     "couleur": "#1A1515",
+     "fixe": true,
+     "vertical": "centre",
+     "min": 0.6
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "box": [
+      84,
+      1732,
+      620,
+      60
+     ],
+     "pois": {
+      "pas": [
+       29.28,
+       29.02
+      ],
+      "origine": [
+       5,
+       17.6
+      ],
+      "force": 31
+     },
+     "lisse": true,
+     "ecrit": [
+      84,
+      1732,
+      620,
+      60
+     ],
+     "police": "carnet",
+     "espace": 0.12,
+     "taille": 30,
+     "couleur": "#3C3935",
+     "fixe": true,
+     "vertical": "centre",
+     "min": 0.55
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      444,
+      640,
+      338,
+      664
+     ]
+    }
+   ],
+   "en": {
+    "w": "WHEN YOU TRAIN HARD",
+    "t1": "MAKE YOUR PLATE",
+    "t2": "WORK FOR YOU",
+    "c": "Without enough protein, even good\nworkouts stop moving you forward.",
+    "l": "That’s why I use\n**the Calyra app**:",
+    "p1": "one photo of\nmy plate",
+    "p2": "shows the\ncalories",
+    "p3": "protein, carbs\nand fats",
+    "p4": "no weighing,\nno guessing",
+    "d": "One photo. Your macros. Keep progressing.",
+    "nom": "Calyra",
+    "sous": "ONE PHOTO · CALORIES · MACROS",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "w": "HA KEMÉNYEN EDZEL",
+    "t1": "A TÁNYÉROD IS",
+    "t2": "DOLGOZZON NEKED",
+    "c": "Elég fehérje nélkül a jó edzések\nsem visznek előre.",
+    "l": "Ezért használom\n**a Calyra alkalmazást**:",
+    "p1": "egy fotó\na tányéromról",
+    "p2": "megmutatja\na kalóriát",
+    "p3": "fehérje, szénhidrát\nés zsír",
+    "p4": "mérlegelés és\nsaccolás nélkül",
+    "d": "Egy fotó. A makróid. Haladj tovább.",
+    "nom": "Calyra",
+    "sous": "EGY FOTÓ · KALÓRIA · MAKRÓK",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "w": "KAD TRENIRAŠ NAPORNO",
+    "t1": "NEKA I TANJIR",
+    "t2": "RADI ZA TEBE",
+    "c": "Bez dovoljno proteina ni dobri\ntreninzi te ne vode napred.",
+    "l": "Zato koristim\n**aplikaciju Calyra**:",
+    "p1": "jedna fotka\ntanjira",
+    "p2": "pokaže\nkalorije",
+    "p3": "proteine, ugljene\nhidrate i masti",
+    "p4": "bez merenja,\nbez nagađanja",
+    "d": "Jedna fotka. Tvoji makroi. Napreduj dalje.",
+    "nom": "Calyra",
+    "sous": "JEDNA FOTKA · KALORIJE · MAKROI",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "w": "QUANDO TI ALLENI DURO",
+    "t1": "FAI LAVORARE",
+    "t2": "ANCHE IL PIATTO",
+    "c": "Senza abbastanza proteine, anche i buoni\nallenamenti smettono di farti avanzare.",
+    "l": "Per questo uso\n**l’app Calyra**:",
+    "p1": "una foto\ndel piatto",
+    "p2": "mostra\nle calorie",
+    "p3": "proteine, carboidrati\ne grassi",
+    "p4": "senza pesare,\nsenza indovinare",
+    "d": "Una foto. I tuoi macro. Continua a progredire.",
+    "nom": "Calyra",
+    "sous": "UNA FOTO · CALORIE · MACRO",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "w": "CÂND TE ANTRENEZI SERIOS",
+    "t1": "FĂ CA FARFURIA",
+    "t2": "SĂ LUCREZE PENTRU TINE",
+    "c": "Fără destule proteine, nici antrenamentele\nbune nu te mai duc înainte.",
+    "l": "De aceea folosesc\n**aplicația Calyra**:",
+    "p1": "o poză cu\nfarfuria",
+    "p2": "arată\ncaloriile",
+    "p3": "proteine, carbohidrați\nși grăsimi",
+    "p4": "fără cântărit,\nfără ghicit",
+    "d": "O poză. Macro-urile tale. Continuă să progresezi.",
+    "nom": "Calyra",
+    "sous": "O POZĂ · CALORII · MACRO",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "w": "QUANDO VOCÊ TREINA PESADO",
+    "t1": "FAÇA SEU PRATO",
+    "t2": "TRABALHAR POR VOCÊ",
+    "c": "Sem proteína suficiente, até os bons\ntreinos param de te fazer evoluir.",
+    "l": "Por isso eu uso\n**o app Calyra**:",
+    "p1": "uma foto do\nmeu prato",
+    "p2": "mostra as\ncalorias",
+    "p3": "proteínas, carboidratos\ne gorduras",
+    "p4": "sem pesar,\nsem chutar",
+    "d": "Uma foto. Seus macros. Continue evoluindo.",
+    "nom": "Calyra",
+    "sous": "UMA FOTO · CALORIAS · MACROS",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "w": "SIKI ÇALIŞIYORSAN",
+    "t1": "TABAĞIN DA",
+    "t2": "SENİN İÇİN ÇALIŞSIN",
+    "c": "Yeterli protein olmadan iyi antrenmanlar\nbile seni ileri taşımaz.",
+    "l": "Bu yüzden **Calyra**\n**uygulamasını** kullanıyorum:",
+    "p1": "tabağımın tek\nbir fotoğrafı",
+    "p2": "kaloriyi\ngösteriyor",
+    "p3": "protein, karbonhidrat\nve yağ",
+    "p4": "tartmadan,\ntahmin etmeden",
+    "d": "Tek fotoğraf. Makroların. İlerlemeye devam.",
+    "nom": "Calyra",
+    "sous": "TEK FOTOĞRAF · KALORİ · MAKROLAR",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7687322481413131534/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      128,
+      52,
+      643,
+      138
+     ],
+     "ecrit": [
+      150,
+      52,
+      620,
+      138
+     ],
+     "police": "pinceau",
+     "contour": 5,
+     "taille": 150,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "centre",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g",
+     "type": "texte",
+     "box": [
+      75,
+      233,
+      306,
+      69
+     ],
+     "ecrit": [
+      75,
+      233,
+      307,
+      69
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 81,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "h",
+     "type": "texte",
+     "box": [
+      80,
+      1004,
+      263,
+      89
+     ],
+     "ecrit": [
+      75,
+      1004,
+      260,
+      89
+     ],
+     "police": "pinceau",
+     "contour": 4,
+     "taille": 107,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "box": [
+      596,
+      345,
+      284,
+      66
+     ],
+     "ecrit": [
+      602,
+      336,
+      278,
+      106
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "box": [
+      595,
+      471,
+      325,
+      75
+     ],
+     "ecrit": [
+      601,
+      468,
+      399,
+      80
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "box": [
+      595,
+      619,
+      314,
+      49
+     ],
+     "ecrit": [
+      601,
+      616,
+      399,
+      54
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "box": [
+      602,
+      741,
+      320,
+      73
+     ],
+     "ecrit": [
+      608,
+      738,
+      392,
+      77
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "g5",
+     "type": "texte",
+     "box": [
+      598,
+      880,
+      312,
+      66
+     ],
+     "ecrit": [
+      604,
+      877,
+      396,
+      73
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m1",
+     "type": "texte",
+     "box": [
+      606,
+      1102,
+      297,
+      43
+     ],
+     "ecrit": [
+      612,
+      1099,
+      343,
+      61
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m2",
+     "type": "texte",
+     "box": [
+      608,
+      1223,
+      227,
+      71
+     ],
+     "ecrit": [
+      614,
+      1220,
+      341,
+      75
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m3",
+     "type": "texte",
+     "box": [
+      605,
+      1343,
+      244,
+      69
+     ],
+     "ecrit": [
+      611,
+      1340,
+      389,
+      72
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m4",
+     "type": "texte",
+     "box": [
+      607,
+      1469,
+      310,
+      43
+     ],
+     "ecrit": [
+      613,
+      1466,
+      387,
+      46
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "m5",
+     "type": "texte",
+     "box": [
+      597,
+      1592,
+      401,
+      76
+     ],
+     "ecrit": [
+      603,
+      1589,
+      397,
+      83
+     ],
+     "police": "main",
+     "taille": 30,
+     "pas": 1.06,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "fixe": true,
+     "min": 0.58,
+     "vertical": "haut",
+     "encre": 175,
+     "lisse": true
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      74,
+      1734,
+      351,
+      81
+     ],
+     "ecrit": [
+      70,
+      1734,
+      400,
+      81
+     ],
+     "police": "pinceau",
+     "contour": 3,
+     "taille": 96,
+     "couleur": "#181515",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 120,
+     "lisse": true
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      72,
+      1804,
+      458,
+      73
+     ],
+     "ecrit": [
+      78,
+      1804,
+      482,
+      73
+     ],
+     "police": "main",
+     "taille": 34,
+     "couleur": "#2B2927",
+     "marque": "#BE7191",
+     "align": "gauche",
+     "vertical": "centre",
+     "fixe": true,
+     "min": 0.5,
+     "encre": 175,
+     "lisse": true
+    }
+   ],
+   "en": {
+    "t": "CHEST + TRICEPS",
+    "g": "AT THE GYM",
+    "h": "AT HOME",
+    "g1": "Barbell bench press -\n4 × **10-12**",
+    "g2": "Incline dumbbell press -\n3 × **10-12**",
+    "g3": "Cable fly - 3 × **12-15**",
+    "g4": "Rope triceps pushdown -\n3 × **12-15**",
+    "g5": "Lying barbell triceps\nextension - 3 × **10-12**",
+    "m1": "Push-ups - 4 × **15-20**",
+    "m2": "Incline push-ups -\n3 × **12-15**",
+    "m3": "Diamond push-ups -\n3 × **12-15**",
+    "m4": "Bench dips - 3 × **12-15**",
+    "m5": "Backpack triceps kickback -\n3 × **12-15 per arm**",
+    "c": "COOL-DOWN",
+    "d": "- Stretching **5-10 min**"
+   },
+   "hu": {
+    "t": "MELL + TRICEPSZ",
+    "g": "A TEREMBEN",
+    "h": "OTTHON",
+    "g1": "Fekvenyomás rúddal -\n4 × **10-12**",
+    "g2": "Ferde nyomás kézisúlyzóval -\n3 × **10-12**",
+    "g3": "Tárás csigán - 3 × **12-15**",
+    "g4": "Tricepsz letolás kötéllel -\n3 × **12-15**",
+    "g5": "Fekvő tricepsz-\nnyújtás rúddal - 3 × **10-12**",
+    "m1": "Fekvőtámasz - 4 × **15-20**",
+    "m2": "Ferde fekvőtámasz -\n3 × **12-15**",
+    "m3": "Gyémánt fekvőtámasz -\n3 × **12-15**",
+    "m4": "Tolódzkodás padon - 3 × **12-15**",
+    "m5": "Tricepsz hátrarúgás hátizsákkal -\n3 × **12-15 karonként**",
+    "c": "LEVEZETÉS",
+    "d": "- Nyújtás **5-10 perc**"
+   },
+   "sr": {
+    "t": "GRUDI + TRICEPS",
+    "g": "U TERETANI",
+    "h": "KOD KUĆE",
+    "g1": "Bench pres sa šipkom -\n4 × **10-12**",
+    "g2": "Kosi potisak bučicama -\n3 × **10-12**",
+    "g3": "Razvlačenje na sajli - 3 × **12-15**",
+    "g4": "Triceps na sajli sa konopcem -\n3 × **12-15**",
+    "g5": "Opružanje za triceps\nšipkom u ležanju - 3 × **10-12**",
+    "m1": "Sklekovi - 4 × **15-20**",
+    "m2": "Kosi sklekovi -\n3 × **12-15**",
+    "m3": "Dijamant sklekovi -\n3 × **12-15**",
+    "m4": "Propadanja na klupi - 3 × **12-15**",
+    "m5": "Triceps opružanje sa rancem -\n3 × **12-15 po ruci**",
+    "c": "HLAĐENJE",
+    "d": "- Istezanje **5-10 min**"
+   },
+   "it": {
+    "t": "PETTO + TRICIPITI",
+    "g": "IN PALESTRA",
+    "h": "A CASA",
+    "g1": "Panca piana con bilanciere -\n4 × **10-12**",
+    "g2": "Panca inclinata manubri -\n3 × **10-12**",
+    "g3": "Croci ai cavi - 3 × **12-15**",
+    "g4": "Pushdown con corda -\n3 × **12-15**",
+    "g5": "French press\ncon bilanciere - 3 × **10-12**",
+    "m1": "Piegamenti - 4 × **15-20**",
+    "m2": "Piegamenti inclinati -\n3 × **12-15**",
+    "m3": "Piegamenti diamante -\n3 × **12-15**",
+    "m4": "Dip sulla panca - 3 × **12-15**",
+    "m5": "Kickback tricipiti con zaino -\n3 × **12-15 per braccio**",
+    "c": "DEFATICAMENTO",
+    "d": "- Stretching **5-10 min**"
+   },
+   "ro": {
+    "t": "PIEPT + TRICEPS",
+    "g": "LA SALĂ",
+    "h": "ACASĂ",
+    "g1": "Împins cu bara la piept -\n4 × **10-12**",
+    "g2": "Împins înclinat cu gantere -\n3 × **10-12**",
+    "g3": "Fluturări la cablu - 3 × **12-15**",
+    "g4": "Extensii triceps cu frânghia -\n3 × **12-15**",
+    "g5": "Extensii triceps cu bara\ndin culcat - 3 × **10-12**",
+    "m1": "Flotări - 4 × **15-20**",
+    "m2": "Flotări înclinate -\n3 × **12-15**",
+    "m3": "Flotări diamant -\n3 × **12-15**",
+    "m4": "Flotări la bancă - 3 × **12-15**",
+    "m5": "Kickback triceps cu rucsacul -\n3 × **12-15 pe braț**",
+    "c": "REVENIRE",
+    "d": "- Întinderi **5-10 min**"
+   },
+   "pt-BR": {
+    "t": "PEITO + TRÍCEPS",
+    "g": "NA ACADEMIA",
+    "h": "EM CASA",
+    "g1": "Supino reto com barra -\n4 × **10-12**",
+    "g2": "Supino inclinado com halteres -\n3 × **10-12**",
+    "g3": "Crucifixo na polia - 3 × **12-15**",
+    "g4": "Tríceps corda na polia -\n3 × **12-15**",
+    "g5": "Tríceps testa\ncom barra - 3 × **10-12**",
+    "m1": "Flexões - 4 × **15-20**",
+    "m2": "Flexões inclinadas -\n3 × **12-15**",
+    "m3": "Flexões diamante -\n3 × **12-15**",
+    "m4": "Mergulho no banco - 3 × **12-15**",
+    "m5": "Tríceps coice com mochila -\n3 × **12-15 cada braço**",
+    "c": "VOLTA À CALMA",
+    "d": "- Alongamento **5-10 min**"
+   },
+   "tr": {
+    "t": "GÖĞÜS + TRİSEPS",
+    "g": "SALONDA",
+    "h": "EVDE",
+    "g1": "Barla bench press -\n4 × **10-12**",
+    "g2": "Dambılla incline press -\n3 × **10-12**",
+    "g3": "Kabloda fly - 3 × **12-15**",
+    "g4": "İple triseps pushdown -\n3 × **12-15**",
+    "g5": "Yatarak barla\ntriseps extension - 3 × **10-12**",
+    "m1": "Şınav - 4 × **15-20**",
+    "m2": "Eğimli şınav -\n3 × **12-15**",
+    "m3": "Elmas şınav -\n3 × **12-15**",
+    "m4": "Bench dip - 3 × **12-15**",
+    "m5": "Sırt çantasıyla triseps kickback -\nher kol 3 × **12-15**",
+    "c": "SOĞUMA",
+    "d": "- Esneme **5-10 dk**"
+   }
+  }
+ ]
+}

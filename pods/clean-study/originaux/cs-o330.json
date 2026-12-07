@@ -1,0 +1,49 @@
+{
+  "source_id": "cs-o330",
+  "type_bleo": "full_test",
+  "titre": "which study method works best for each subject #studytok #studytips #studymethod",
+  "musique_titre": "Dreamin'",
+  "musique_url": "https://www.tiktok.com/music/dreamin-6720081936129198081",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @studyy.hackz (219,9 k vues, 10/10, RÉCENT), règle du 6/12. Même structure que le post (phrase entre guillemets, réponse, trois méthodes « best for », slide d'appli devenue la slide Sophia). Accroche reformulée et méthodes différentes de cs-o329 : rappel actif, répétition espacée, cartes mentales. Angle examens. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné. Règle du 6/12 : remakes des posts prouvés d abord.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "ae5048f0",
+      "texte_overlay": "\"which study method works best\nfor which subject?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7f651554",
+      "texte_overlay": "here's what worked for me.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "be17c429",
+      "texte_overlay": "active recall️\nbest for:\nlanguages\nmaths formulas\nvocabulary",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "2ccce730",
+      "texte_overlay": "spaced repetition\nbest for:\ndates\ndefinitions\nanything to memorize",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "2020a2b1",
+      "texte_overlay": "mind maps\nbest for:\ngeography\nliterature\nbig chapters",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "6be4a7ed",
+      "texte_overlay": "a little culture every day\nbest for:\nessays\norals\ngood grades",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "short courses by university professors\non a micro-learning app like the Sophia app\nbest for:\nessays\norals\ngood grades"
+    }
+  ],
+  "remake_de": "https://www.tiktok.com/@studyy.hackz/photo/7701456000129240340"
+}

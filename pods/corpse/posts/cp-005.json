@@ -1,0 +1,578 @@
+{
+ "id": "cp-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+  "vues": 83300,
+  "publie_le": "2026-11-08",
+  "accroche": "journals to add to your ecosystem"
+ },
+ "titre": {
+  "en": "journals to add to your ecosystem",
+  "hu": "naplók, amiket érdemes bevezetned",
+  "sr": "dnevnici koje vredi da započneš",
+  "it": "diari da aggiungere al tuo ecosistema",
+  "pt-BR": "diários pra adicionar ao seu ecossistema",
+  "ro": "jurnale de adăugat în ecosistemul tău",
+  "tr": "ekosistemine ekleyeceğin günlükler"
+ },
+ "legendes": {
+  "en": "which one are you starting first?\n\n#journaling #journal #journalideas #creativity #writing",
+  "hu": "melyikkel kezded?\n\n#napló #naplóírás #naplóötletek #kreativitás #írás",
+  "sr": "koji ćeš prvi započeti?\n\n#dnevnik #pisanjednevnika #idejezadnevnik #kreativnost #pisanje",
+  "it": "quale inizi per primo?\n\n#diario #journaling #ideediario #creatività #scrittura",
+  "pt-BR": "qual você vai começar primeiro?\n\n#diario #journaling #ideiasdediario #criatividade #escrita",
+  "ro": "pe care îl începi primul?\n\n#jurnal #journaling #ideidejurnal #creativitate #scris",
+  "tr": "ilk hangisine başlıyorsun?\n\n#günlük #günlükyazmak #günlükfikirleri #yaratıcılık #yazmak"
+ },
+ "musique": {
+  "titre": "original sound - parawhorre",
+  "url": "https://www.tiktok.com/music/original-sound-7642713379890580227"
+ },
+ "notes": "Preuve : « journals to add to your ecosystem » (83,3 k vues, 10,4 % d'enregistrements, 08/11), son format blanc : un carnet par slide, sans visage. Remake SANS IA : 5 de ses 6 slides, ses textes effacés et réécrits en Arimo à ses tailles (mesurées par largeur et superposées), avec ses coupures en anglais ; ses gribouillis gardés quand ils suivent le dernier mot (couverture), effacés quand ils sont posés sur un mot (« life is good », « eyes of a painter », « musings », « media diet »), sinon ils mordraient les lettres traduites. Slide sautée : « physical pinterest board » (une marque d'appli dans le titre, des photos de visages). Retouches : « media diet », la vignette YouTube (deux visages, titre de vidéo) floutée. « soundtrack » corrigé (elle avait écrit « sountrack »). Slide d'appli en 4 : Sophia sur son kit de poésie (7704625263308475670, slide 2), « a journal of things you learned » ; Artura sur « Cypresses » de Van Gogh (1889, The Met 437980), « a journal of paintings you love ». Traduit à la main, au féminin (sr « srećnom », « konkretna », it « precisa », pt « específica », ro « fericită », « concretă »).",
+ "images": {
+  "images/source/7705949091473214742/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 1
+  },
+  "images/source/7705949091473214742/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 2
+  },
+  "images/source/7705949091473214742/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 3
+  },
+  "images/source/7705949091473214742/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 4
+  },
+  "images/source/7705949091473214742/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 5
+  },
+  "images/source/7704625263308475670/2.jpg": {
+   "source": "sa slide (son kit de poésie)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7704625263308475670",
+   "slide": 2
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/van-gogh-cypres.jpg": {
+   "musee": "The Met",
+   "id": "437980",
+   "titre": "Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/437980"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7705949091473214742/1.jpg",
+   "efface": [
+    [
+     30,
+     600,
+     820,
+     215
+    ],
+    [
+     470,
+     540,
+     220,
+     70
+    ]
+   ],
+   "decor": {
+    "de": [
+     472,
+     545,
+     212,
+     62
+    ],
+    "ecart": 24,
+    "dy": -82
+   },
+   "obstacles": [
+    [
+     678,
+     54,
+     354,
+     504
+    ],
+    [
+     96,
+     882,
+     516,
+     384
+    ]
+   ],
+   "bloc": {
+    "x": 50,
+    "base": 683,
+    "titre": 105.5,
+    "pas": 102,
+    "bas": 880,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "journals to add to\nyour ecosystem"
+   },
+   "hu": {
+    "titre": "naplók, amiket érdemes\nbevezetned"
+   },
+   "sr": {
+    "titre": "dnevnici koje vredi\nda započneš"
+   },
+   "it": {
+    "titre": "diari da aggiungere\nal tuo ecosistema"
+   },
+   "pt-BR": {
+    "titre": "diários pra adicionar\nao seu ecossistema"
+   },
+   "ro": {
+    "titre": "jurnale de adăugat\nîn ecosistemul tău"
+   },
+   "tr": {
+    "titre": "ekosistemine ekleyeceğin\ngünlükler"
+   }
+  },
+  {
+   "image": "images/source/7705949091473214742/2.jpg",
+   "efface": [
+    [
+     30,
+     500,
+     650,
+     135
+    ],
+    [
+     30,
+     635,
+     1010,
+     450
+    ]
+   ],
+   "obstacles": [
+    [
+     690,
+     54,
+     318,
+     570
+    ]
+   ],
+   "bloc": {
+    "x": 46,
+    "base": 619,
+    "titre": 119.3,
+    "pas": 118,
+    "sous": 59.5,
+    "pasSous": 60.8,
+    "xSous": 43,
+    "ecart": 81,
+    "bas": 1300,
+    "min": 0.6,
+    "droiteSous": 1068,
+    "sousMin": 54
+   },
+   "en": {
+    "titre": "life is good",
+    "sous": "the purpose of this journal is\nfocusing on the good things in life.\nwrite about the little things that\nmake you happy, the things that\ngo well, gratitude lists, compliments,\nlovely experiences and people you\nmeet, etc"
+   },
+   "hu": {
+    "titre": "az élet szép",
+    "sous": "ennek a naplónak az a célja, hogy az élet jó dolgaira figyelj. írj az apróságokról, amik boldoggá tesznek, arról, ami jól megy, hálalistákat, bókokat, szép élményeket és embereket, akikkel találkozol, stb."
+   },
+   "sr": {
+    "titre": "život je lep",
+    "sous": "svrha ovog dnevnika je da se fokusiraš na lepe stvari u životu. piši o sitnicama koje te čine srećnom, o stvarima koje idu dobro, liste zahvalnosti, komplimente, lepa iskustva i ljude koje upoznaš, itd."
+   },
+   "it": {
+    "titre": "la vita è bella",
+    "sous": "lo scopo di questo diario è concentrarti sulle cose belle della vita. scrivi delle piccole cose che ti rendono felice, di quello che va bene, liste di gratitudine, complimenti, esperienze belle e persone che incontri, ecc."
+   },
+   "pt-BR": {
+    "titre": "a vida é boa",
+    "sous": "o objetivo desse diário é focar nas coisas boas da vida. escreva sobre as pequenas coisas que te deixam feliz, o que dá certo, listas de gratidão, elogios, experiências bonitas e pessoas que você conhece etc."
+   },
+   "ro": {
+    "titre": "viața e frumoasă",
+    "sous": "scopul jurnalului ăstuia e să te concentrezi pe lucrurile bune din viață. scrie despre lucrurile mici care te fac fericită, ce merge bine, liste de recunoștință, complimente, experiențe frumoase și oamenii pe care îi cunoști etc."
+   },
+   "tr": {
+    "titre": "hayat güzel",
+    "sous": "bu günlüğün amacı hayattaki güzel şeylere odaklanmak. seni mutlu eden küçük şeyleri, iyi giden şeyleri, şükran listelerini, iltifatları, güzel deneyimleri ve tanıştığın insanları yaz vb."
+   }
+  },
+  {
+   "image": "images/source/7705949091473214742/3.jpg",
+   "efface": [
+    [
+     40,
+     420,
+     590,
+     225
+    ],
+    [
+     400,
+     580,
+     232,
+     75
+    ],
+    [
+     30,
+     640,
+     1040,
+     470
+    ]
+   ],
+   "obstacles": [
+    [
+     650,
+     96,
+     370,
+     534
+    ]
+   ],
+   "bloc": {
+    "x": 55,
+    "base": 510,
+    "titre": 108.2,
+    "pas": 102,
+    "sous": 63.2,
+    "pasSous": 61,
+    "xSous": 43,
+    "ecart": 100,
+    "bas": 1300,
+    "min": 0.6,
+    "droiteSous": 1068,
+    "sousMin": 52
+   },
+   "en": {
+    "titre": "eyes of a\npainter",
+    "sous": "instead of writing about experiences,\nwrite about feelings, the little details\nand descriptions. be specific.\n(excerpt from mine: the glitches in\nthe radio are making it sound like\nthe soundtrack of a horror film and\npeople are walking by in raincoats)"
+   },
+   "hu": {
+    "titre": "egy festő\nszemével",
+    "sous": "az élmények helyett írj az érzésekről, az apró részletekről és leírásokról. légy konkrét. (részlet az enyémből: a rádió recsegése miatt úgy szól, mint egy horrorfilm zenéje, és esőkabátos emberek sétálnak el mellettem)"
+   },
+   "sr": {
+    "titre": "očima\nslikarke",
+    "sous": "umesto o doživljajima, piši o osećanjima, sitnim detaljima i opisima. budi konkretna. (iz mog: smetnje na radiju zvuče kao muzika iz horor filma, a pored mene prolaze ljudi u kabanicama)"
+   },
+   "it": {
+    "titre": "occhi di\nuna pittrice",
+    "sous": "invece di scrivere delle esperienze, scrivi delle emozioni, dei piccoli dettagli e delle descrizioni. sii precisa. (dal mio: i disturbi della radio la fanno sembrare la colonna sonora di un film horror e passano persone in impermeabile)"
+   },
+   "pt-BR": {
+    "titre": "olhos de\numa pintora",
+    "sous": "em vez de escrever sobre experiências, escreva sobre sentimentos, os pequenos detalhes e descrições. seja específica. (trecho do meu: os chiados do rádio fazem parecer trilha de filme de terror e tem gente passando de capa de chuva)"
+   },
+   "ro": {
+    "titre": "ochii unei\npictorițe",
+    "sous": "în loc să scrii despre experiențe, scrie despre sentimente, detaliile mici și descrieri. fii concretă. (fragment din al meu: pârâiturile radioului îl fac să sune ca muzica dintr-un film de groază, iar pe lângă mine trec oameni în pelerine de ploaie)"
+   },
+   "tr": {
+    "titre": "bir ressamın\ngözünden",
+    "sous": "deneyimler yerine duyguları, küçük ayrıntıları ve betimlemeleri yaz. net ol. (benimkinden bir parça: radyodaki cızırtılar onu bir korku filminin müziği gibi gösteriyor ve yağmurluklu insanlar yanımdan geçiyor)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7704625263308475670/2.jpg",
+     "box": [
+      355,
+      95,
+      700,
+      420
+     ],
+     "a": [
+      345,
+      60
+     ]
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-gogh-cypres.jpg",
+     "a": [
+      640,
+      40,
+      390,
+      490
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     345,
+     60,
+     700,
+     420
+    ],
+    [
+     630,
+     30,
+     410,
+     510
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 50,
+    "base": 683,
+    "titre": 105.5,
+    "pas": 102,
+    "sous": 63,
+    "pasSous": 62,
+    "xSous": 52,
+    "ecart": 84,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "a journal of things\nyou learned",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "a journal of\npaintings you love",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "napló arról,\namit tanultál",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "napló a kedvenc\nfestményeidről",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "dnevnik stvari\nkoje si naučila",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "dnevnik slika\nkoje voliš",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "un diario delle cose\nche hai imparato",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "un diario dei\ndipinti che ami",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "um diário do que\nvocê aprendeu",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "um diário das\npinturas que você ama",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "un jurnal cu ce\nai învățat",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "un jurnal cu tablourile\npe care le iubești",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "öğrendiklerinin\ngünlüğü",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "sevdiğin tabloların\ngünlüğü",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7705949091473214742/4.jpg",
+   "efface": [
+    [
+     40,
+     460,
+     565,
+     165
+    ],
+    [
+     40,
+     640,
+     1010,
+     410
+    ]
+   ],
+   "obstacles": [
+    [
+     612,
+     60,
+     354,
+     570
+    ]
+   ],
+   "bloc": {
+    "x": 62,
+    "base": 588,
+    "titre": 124.7,
+    "pas": 120,
+    "sous": 64.5,
+    "pasSous": 61.3,
+    "xSous": 55,
+    "ecart": 122,
+    "bas": 1300,
+    "min": 0.6,
+    "sousMin": 52
+   },
+   "en": {
+    "titre": "musings",
+    "sous": "musings are thoughts, remarks,\nor written reflections that someone\nhas produced after thinking\ncarefully and deeply about a\nsubject.\nfill a journal with yours"
+   },
+   "hu": {
+    "titre": "gondolatok",
+    "sous": "a gondolatok olyan észrevételek, megjegyzések vagy leírt elmélkedések, amiket valaki alapos és mély gondolkodás után ír le egy témáról.\ntölts meg egy naplót a sajátjaiddal"
+   },
+   "sr": {
+    "titre": "misli",
+    "sous": "misli su zapažanja, primedbe ili zapisana promišljanja do kojih neko dođe kad pažljivo i duboko razmisli o nekoj temi.\nnapuni dnevnik svojima"
+   },
+   "it": {
+    "titre": "riflessioni",
+    "sous": "le riflessioni sono pensieri, osservazioni o considerazioni scritte che qualcuno produce dopo aver pensato con cura e a fondo a un argomento.\nriempi un diario con le tue"
+   },
+   "pt-BR": {
+    "titre": "reflexões",
+    "sous": "reflexões são pensamentos, observações ou ideias escritas que alguém produz depois de pensar com calma e a fundo sobre um assunto.\nencha um diário com as suas"
+   },
+   "ro": {
+    "titre": "reflecții",
+    "sous": "reflecțiile sunt gânduri, observații sau meditații scrise la care ajunge cineva după ce s-a gândit atent și profund la un subiect.\numple un jurnal cu ale tale"
+   },
+   "tr": {
+    "titre": "düşünceler",
+    "sous": "düşünceler, birinin bir konu üzerine dikkatle ve derinlemesine düşündükten sonra ortaya koyduğu fikirler, gözlemler ya da yazılı yansımalardır.\nbir günlüğü kendi düşüncelerinle doldur"
+   }
+  },
+  {
+   "image": "images/source/7705949091473214742/5.jpg",
+   "efface": [
+    [
+     45,
+     585,
+     570,
+     150
+    ],
+    [
+     45,
+     740,
+     1010,
+     280
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      690,
+      70,
+      290,
+      155
+     ],
+     "rayon": 8
+    }
+   ],
+   "obstacles": [
+    [
+     630,
+     0,
+     450,
+     660
+    ],
+    [
+     320,
+     20,
+     360,
+     480
+    ]
+   ],
+   "bloc": {
+    "x": 59,
+    "base": 713,
+    "titre": 121.6,
+    "pas": 120,
+    "sous": 61.9,
+    "pasSous": 62,
+    "xSous": 60,
+    "ecart": 92,
+    "bas": 1300,
+    "min": 0.6,
+    "sousMin": 54
+   },
+   "en": {
+    "titre": "media diet",
+    "sous": "the purpose of this is being more\nmindful of the media you consume.\ntake notes and write reviews of\nevery piece of media you consume"
+   },
+   "hu": {
+    "titre": "médiadiéta",
+    "sous": "a célja, hogy tudatosabban fogyaszd a médiát. jegyzetelj, és írj kritikát mindenről, amit nézel, olvasol vagy hallgatsz"
+   },
+   "sr": {
+    "titre": "medijska dijeta",
+    "sous": "svrha je da budeš svesnija medija koje pratiš. vodi beleške i piši kritike o svemu što gledaš, čitaš ili slušaš"
+   },
+   "it": {
+    "titre": "dieta mediatica",
+    "sous": "lo scopo è essere più consapevole dei media che consumi. prendi appunti e scrivi una recensione di tutto quello che guardi, leggi o ascolti"
+   },
+   "pt-BR": {
+    "titre": "dieta de mídia",
+    "sous": "o objetivo é ser mais consciente da mídia que você consome. faça anotações e escreva resenhas de tudo que você assiste, lê ou ouve"
+   },
+   "ro": {
+    "titre": "dietă media",
+    "sous": "scopul e să fii mai atentă la media pe care o consumi. ia notițe și scrie recenzii despre tot ce urmărești, citești sau asculți"
+   },
+   "tr": {
+    "titre": "medya diyeti",
+    "sous": "amacı tükettiğin medyanın daha çok farkında olmak. not al ve izlediğin, okuduğun ya da dinlediğin her şey için bir yorum yaz"
+   }
+  }
+ ]
+}

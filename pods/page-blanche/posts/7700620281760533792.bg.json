@@ -1,0 +1,297 @@
+{
+ "post_id": "7700620281760533792",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "top 5 habits to ruin your 20s"
+     ],
+     "texte": "5 начина да съсипеш 20-те си"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(горчива истина)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0b1bc61c.jpg",
+      "boite": [
+       0,
+       800,
+       1760,
+       1483
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "always wait until you feel motivated"
+     ],
+     "texte": "винаги [[чакай да ти дойде мотивация]]"
+    },
+    "T2": {
+     "en": [
+      "why go to the gym when you're tired?",
+      "why study when you're not in the mood?"
+     ],
+     "texte": "[[защо да ходиш във фитнеса]], ако нямаш сили? [[защо да учиш]], ако не ти се учи?"
+    },
+    "T3": {
+     "en": [
+      "wait for the day you finally feel",
+      "like it. it'll come eventually.",
+      "probably tomorrow"
+     ],
+     "texte": "чакай деня, в който най-накрая [[ще ти се прииска]]. все някога ще дойде. [[вероятно утре]]"
+    },
+    "T4": {
+     "en": [
+      "and if it never comes, at least",
+      "you never had to do anything",
+      "hard!"
+     ],
+     "texte": "а ако не дойде, [[поне никога не ти се е налагало да правиш нещо трудно!]]"
+    },
+    "T5": {
+     "en": [
+      "your dreams weren't worth it",
+      "anyway"
+     ],
+     "texte": "[[мечтите ти и без това не си струваха]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_158a0bb0.jpg",
+      "boite": [
+       0,
+       150,
+       1760,
+       2200
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "keep skipping slides instead of",
+      "reading"
+     ],
+     "texte": "[[прескачай слайдовете]], вместо да четеш"
+    },
+    "T1b": {
+     "en": [
+      "why read the actual text when you can just look at",
+      "the headings and swipe?"
+     ],
+     "texte": "[[защо да четеш]] текста, като можеш само да гледаш заглавията и да свайпваш?"
+    },
+    "T2": {
+     "en": [
+      "train your brain to",
+      "only read the",
+      "headline and",
+      "move on"
+     ],
+     "texte": "научи мозъка си [[да чете само заглавието]] и да продължава"
+    },
+    "T3": {
+     "en": [
+      "most people won't even read this part, just keep",
+      "reading headlines and being misinformed!"
+     ],
+     "texte": "повечето няма да прочетат тази част, [[продължавай да четеш само заглавия и да не знаеш истината!]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never read a book"
+     ],
+     "texte": "[[никога не чети книги]]"
+    },
+    "T2": {
+     "en": [
+      "books are long, slow and boring"
+     ],
+     "texte": "книгите са [[дълги]], [[бавни]] и [[скучни]]"
+    },
+    "T3": {
+     "en": [
+      "why read 300 pages when",
+      "someone on tiktok can",
+      "summarise it in 30 seconds?"
+     ],
+     "texte": "защо да четеш 300 страници, ако някое видео [[ги обобщава за 30 секунди?]]"
+    },
+    "T4": {
+     "en": [
+      "let your attention span",
+      "shrink until even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "остави [[вниманието]] си да се свие, докато [[и 2-минутно видео не ти дойде дълго]]"
+    },
+    "T5": {
+     "en": [
+      "or do what i did and get this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "texte": "или като мен: [[книга до леглото]] и [[приложението Sophia]], когато все пак взема телефона"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat whatever you want"
+     ],
+     "texte": "яж [[каквото си искаш]]"
+    },
+    "T2": {
+     "en": [
+      "fast food for lunch, sugar for energy, energy drinks to",
+      "stay awake. you're young, your body can handle it"
+     ],
+     "texte": "фастфуд на обяд, захар за енергия, [[енергийни напитки]] срещу съня. [[тялото ти е младо, ще издържи]]"
+    },
+    "T3": {
+     "en": [
+      "then wonder why you're",
+      "tired all the time"
+     ],
+     "texte": "и после се чудиш защо нямаш сили"
+    },
+    "T4": {
+     "en": [
+      "it's probably just your",
+      "sleep, right?"
+     ],
+     "texte": "сигурно [[е от съня, нали?]]"
+    },
+    "T5": {
+     "en": [
+      "it's not like what you",
+      "eat affects your mood,",
+      "energy, focus and",
+      "discipline!"
+     ],
+     "texte": "все едно храната не влияе на [[настроението]], [[енергията]], [[фокуса]] и [[волята!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spend every paycheck"
+     ],
+     "texte": "харчи [[всяка заплата]]"
+    },
+    "T2": {
+     "en": [
+      "you only live once, so buy the clothes, the takeaway, the",
+      "new phone"
+     ],
+     "texte": "[[живее се само веднъж]], така че купи дрехите, храната за вкъщи, новия телефон"
+    },
+    "T3": {
+     "en": [
+      "saving is for boring people, future",
+      "you can deal with it"
+     ],
+     "texte": "[[спестяването е за скучните]], бъдещият ти ще се оправи"
+    },
+    "T4": {
+     "en": [
+      "the money you waste in your 20s",
+      "is the money that could give you",
+      "freedom in your 30s"
+     ],
+     "texte": "парите, които пилееш на 20, могат да ти дадат свобода на 30"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

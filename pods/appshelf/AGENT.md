@@ -19,7 +19,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `appshelf` (migration 0730), qui sert **Sophia seul**, 100 % podz, genre `femme`. L'OS le range en voie 2 dès le premier original validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » (test sur 4 comptes anglais) ou Adrien et Max (Pilotage). `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En 4 langues** (décision d'Adrien du 15/11, via la coordination BLEO) : en, es, it, pt-BR, un deck par langue dans chaque livraison, traduit à la main, simple et chaleureux comme elle. Chaque langue tient sur sa slide : raccourcis, ne réduis pas (le rendu refuse un sous-titre trop long). Chaque appli doit exister dans le magasin de chaque pays (`npm run appli -- --id` le vérifie et prend ses captures locales). Au moins 2 livraisons par jour, ou le rythme de l'OS s'il est plus haut. Un contenu ne va qu'à un compte par langue (0720).
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

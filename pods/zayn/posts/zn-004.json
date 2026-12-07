@@ -1,0 +1,1169 @@
+{
+ "id": "zn-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+  "vues": 631100,
+  "publie_le": "2026-11-10",
+  "accroche": "Ectomorph : Side Plank / Mesomorph : Russian Twist / Endomorph : Side Crunch"
+ },
+ "titre": {
+  "en": "Your body type, your exercise: obliques, chest, abs, arms",
+  "hu": "A testalkatod, a gyakorlatod: ferde hasizom, mell, has, kar",
+  "sr": "Tvoj tip tela, tvoja vežba: kosi trbušnjaci, grudi, stomak, ruke",
+  "it": "Il tuo tipo di corpo, il tuo esercizio: obliqui, petto, addominali, braccia",
+  "ro": "Tipul tău de corp, exercițiul tău: oblici, piept, abdomen, brațe",
+  "pt-BR": "Seu tipo de corpo, seu exercício: oblíquos, peito, abdômen, braços",
+  "tr": "Vücut tipin, egzersizin: yan karın, göğüs, karın, kollar"
+ },
+ "legendes": {
+  "en": "Ecto, meso or endo? Find yours and save this for the gym 💪 #calisthenics #bodytype #workout #training #gym",
+  "hu": "Ekto, mezo vagy endo? Keresd meg a tiédet, és mentsd el az edzéshez 💪 #kalisztenika #testalkat #edzes #edzesterv #konditerem",
+  "sr": "Ekto, mezo ili endo? Nađi svoj tip i sačuvaj za teretanu 💪 #kalistenika #tiptela #trening #vezbe #teretana",
+  "it": "Ecto, meso o endo? Trova il tuo e salvalo per la palestra 💪 #calisthenics #tipodicorpo #allenamento #workout #palestra",
+  "ro": "Ecto, mezo sau endo? Află-l pe al tău și salvează-l pentru sală 💪 #calistenie #tipdecorp #antrenament #workout #sala",
+  "pt-BR": "Ecto, meso ou endo? Descubra o seu e salva pra academia 💪 #calistenia #tipodecorpo #treino #workout #academia",
+  "tr": "Ekto, mezo mu endo mu? Seninkini bul, salon için kaydet 💪 #kalistenik #vücuttipi #antrenman #egzersiz #spor"
+ },
+ "musique": {
+  "titre": "Royalty X Shameless",
+  "url": "https://www.tiktok.com/music/royalty-x-shameless-7279258448092744454"
+ },
+ "notes": "Son diaporama ecto / méso / endomorphe (10/11, 631,1 k vues, 28,6 k enregistrements), SANS IA : ses 4 grilles « morphotype → exercice » (obliques, pectoraux, abdos, bras) au pixel près, son personnage compris ; ses pastilles repeintes en noir sous le texte, ses noms d'exercices effacés et réécrits en Inter. Sa slide 5 « USE MAXED AI » (appli concurrente, en dernier chez lui) devient la page Calyra et passe au milieu (3e) : même image que la slide 4 de zn-001, ses zones reprises (décalées de 6 px) : vraie capture, libellés traduits, logo, « the Calyra app ». Traduit à la main dans les 7 langues du palier 1.",
+ "images": {
+  "images/source/7706675661141708064/1.jpg": {
+   "source": "sa slide 1 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 1
+  },
+  "images/source/7706675661141708064/2.jpg": {
+   "source": "sa slide 2 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 2
+  },
+  "images/source/7706675661141708064/5.jpg": {
+   "source": "sa slide 5 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 5
+  },
+  "images/source/7706675661141708064/3.jpg": {
+   "source": "sa slide 3 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 3
+  },
+  "images/source/7706675661141708064/4.jpg": {
+   "source": "sa slide 4 (@zayn.calisthenics), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@zayn.calisthenics/photo/7706675661141708064",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7706675661141708064/1.jpg",
+   "zones": [
+    {
+     "id": "x_e1",
+     "type": "efface",
+     "box": [
+      604,
+      22,
+      323,
+      62
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e2",
+     "type": "efface",
+     "box": [
+      575,
+      503,
+      402,
+      62
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e3",
+     "type": "efface",
+     "box": [
+      594,
+      939,
+      362,
+      61
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "p1",
+     "type": "pilule",
+     "box": [
+      71,
+      33,
+      332,
+      62
+     ],
+     "fond": [
+      71,
+      33,
+      332,
+      62
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p2",
+     "type": "pilule",
+     "box": [
+      69,
+      512,
+      351,
+      58
+     ],
+     "fond": [
+      69,
+      512,
+      351,
+      58
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p3",
+     "type": "pilule",
+     "box": [
+      71,
+      942,
+      347,
+      57
+     ],
+     "fond": [
+      71,
+      942,
+      347,
+      57
+     ],
+     "taille": 54
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      481,
+      28,
+      569,
+      62
+     ],
+     "taille": 62,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      502,
+      509,
+      548,
+      61
+     ],
+     "taille": 61,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      500,
+      945,
+      550,
+      61
+     ],
+     "taille": 61,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "p1": "Ectomorph",
+    "p2": "Mesomorph",
+    "p3": "Endomorph",
+    "e1": "Side Plank",
+    "e2": "Russian Twist",
+    "e3": "Side Crunch"
+   },
+   "hu": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Oldalsó plank",
+    "e2": "Orosz csavar",
+    "e3": "Oldalsó hasprés"
+   },
+   "sr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Bočni plank",
+    "e2": "Ruski tvist",
+    "e3": "Bočni kranč"
+   },
+   "it": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Plank laterale",
+    "e2": "Russian twist",
+    "e3": "Crunch laterale"
+   },
+   "ro": {
+    "p1": "Ectomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Planșă laterală",
+    "e2": "Răsuciri rusești",
+    "e3": "Abdomene laterale"
+   },
+   "pt-BR": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Prancha lateral",
+    "e2": "Rotação russa",
+    "e3": "Abdominal lateral"
+   },
+   "tr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Yan plank",
+    "e2": "Rus twist",
+    "e3": "Yan crunch"
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/2.jpg",
+   "zones": [
+    {
+     "id": "x_e1",
+     "type": "efface",
+     "box": [
+      542,
+      53,
+      413,
+      78
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e2",
+     "type": "efface",
+     "box": [
+      521,
+      515,
+      475,
+      75
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e3",
+     "type": "efface",
+     "box": [
+      522,
+      928,
+      491,
+      76
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "p1",
+     "type": "pilule",
+     "box": [
+      59,
+      56,
+      331,
+      60
+     ],
+     "fond": [
+      59,
+      56,
+      331,
+      60
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p2",
+     "type": "pilule",
+     "box": [
+      58,
+      512,
+      338,
+      55
+     ],
+     "fond": [
+      58,
+      512,
+      338,
+      55
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p3",
+     "type": "pilule",
+     "box": [
+      59,
+      929,
+      338,
+      56
+     ],
+     "fond": [
+      59,
+      929,
+      338,
+      56
+     ],
+     "taille": 54
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      480,
+      59,
+      537,
+      66
+     ],
+     "taille": 66,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      480,
+      521,
+      557,
+      64
+     ],
+     "taille": 64,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      485,
+      934,
+      565,
+      65
+     ],
+     "taille": 65,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "p1": "Ectomorph",
+    "p2": "Mesomorph",
+    "p3": "Endomorph",
+    "e1": "Pike Push Up",
+    "e2": "Archer Push Up",
+    "e3": "Decline Push Up"
+   },
+   "hu": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Pike fekvőtámasz",
+    "e2": "Íjász fekvőtámasz",
+    "e3": "Emelt lábú fekvőtámasz"
+   },
+   "sr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Pike sklek",
+    "e2": "Streličarski sklek",
+    "e3": "Sklek s povišenim nogama"
+   },
+   "it": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Pike push-up",
+    "e2": "Archer push-up",
+    "e3": "Decline push-up"
+   },
+   "ro": {
+    "p1": "Ectomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Flotări pike",
+    "e2": "Flotări arcaș",
+    "e3": "Flotări declinate"
+   },
+   "pt-BR": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Flexão pike",
+    "e2": "Flexão arqueiro",
+    "e3": "Flexão declinada"
+   },
+   "tr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Pike şınav",
+    "e2": "Okçu şınavı",
+    "e3": "Ayak yüksekte şınav"
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/5.jpg",
+   "zones": [
+    {
+     "id": "x_i1",
+     "type": "efface",
+     "box": [
+      16,
+      688,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i2",
+     "type": "efface",
+     "box": [
+      16,
+      1010,
+      250,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_i3",
+     "type": "efface",
+     "box": [
+      14,
+      1328,
+      256,
+      88
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_titre",
+     "type": "efface",
+     "box": [
+      30,
+      9,
+      770,
+      310
+     ]
+    },
+    {
+     "id": "x_logo",
+     "type": "efface",
+     "box": [
+      812,
+      2,
+      240,
+      262
+     ]
+    },
+    {
+     "id": "x_lien",
+     "type": "efface",
+     "box": [
+      300,
+      316,
+      480,
+      80
+     ]
+    },
+    {
+     "id": "x_tel",
+     "type": "efface",
+     "box": [
+      282,
+      392,
+      600,
+      1220
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "grand",
+     "box": [
+      40,
+      60,
+      740,
+      106
+     ],
+     "efface": "aucun",
+     "taille": 106
+    },
+    {
+     "id": "t2",
+     "type": "grand",
+     "box": [
+      40,
+      194,
+      740,
+      112
+     ],
+     "couleur": "bleu",
+     "efface": "aucun",
+     "taille": 118
+    },
+    {
+     "id": "logo",
+     "type": "logo",
+     "box": [
+      838,
+      22,
+      172,
+      172
+     ]
+    },
+    {
+     "id": "nom",
+     "type": "grand",
+     "box": [
+      815,
+      199,
+      230,
+      56
+     ],
+     "taille": 52,
+     "couleur": "bleu",
+     "efface": "aucun"
+    },
+    {
+     "id": "avec",
+     "type": "grand",
+     "box": [
+      200,
+      324,
+      680,
+      64
+     ],
+     "taille": 62,
+     "efface": "aucun"
+    },
+    {
+     "id": "i1",
+     "type": "grand",
+     "box": [
+      12,
+      684,
+      268,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i2",
+     "type": "grand",
+     "box": [
+      10,
+      1006,
+      272,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "i3",
+     "type": "grand",
+     "box": [
+      10,
+      1324,
+      276,
+      102
+     ],
+     "taille": 44,
+     "pas": 1.16,
+     "efface": "aucun"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      414,
+      560,
+      1185
+     ]
+    }
+   ],
+   "en": {
+    "t1": "TRACK",
+    "t2": "YOUR MEALS",
+    "nom": "CALYRA",
+    "avec": "WITH THE CALYRA APP",
+    "i1": "SNAP YOUR\nPLATE",
+    "i2": "CALORIES\n& MACROS",
+    "i3": "DAILY\nMEAL LOG",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t1": "KÖVESD",
+    "t2": "AZ ÉTKEZÉSEID",
+    "nom": "CALYRA",
+    "avec": "A CALYRA ALKALMAZÁSSAL",
+    "i1": "FOTÓZD LE\nA TÁNYÉRT",
+    "i2": "KALÓRIA\nÉS MAKRÓK",
+    "i3": "NAPI\nÉTKEZÉSNAPLÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t1": "PRATI",
+    "t2": "SVOJE OBROKE",
+    "nom": "CALYRA",
+    "avec": "SA APLIKACIJOM CALYRA",
+    "i1": "SLIKAJ\nTANJIR",
+    "i2": "KALORIJE\nI MAKROI",
+    "i3": "DNEVNIK\nOBROKA",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t1": "TIENI TRACCIA",
+    "t2": "DEI TUOI PASTI",
+    "nom": "CALYRA",
+    "avec": "CON L'APP CALYRA",
+    "i1": "FOTOGRAFA\nIL PIATTO",
+    "i2": "CALORIE\nE MACRO",
+    "i3": "DIARIO\nDEI PASTI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t1": "URMĂREȘTE",
+    "t2": "CE MĂNÂNCI",
+    "nom": "CALYRA",
+    "avec": "CU APLICAȚIA CALYRA",
+    "i1": "FOTOGRAFIAZĂ\nFARFURIA",
+    "i2": "CALORII\nȘI MACRO",
+    "i3": "JURNAL\nDE MESE",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t1": "ACOMPANHE",
+    "t2": "SUAS REFEIÇÕES",
+    "nom": "CALYRA",
+    "avec": "COM O APP CALYRA",
+    "i1": "FOTOGRAFE\nO PRATO",
+    "i2": "CALORIAS\nE MACROS",
+    "i3": "DIÁRIO DE\nREFEIÇÕES",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t1": "ÖĞÜNLERİNİ",
+    "t2": "TAKİP ET",
+    "nom": "CALYRA",
+    "avec": "CALYRA UYGULAMASIYLA",
+    "i1": "TABAĞININ\nFOTOĞRAFINI ÇEK",
+    "i2": "KALORİ\nVE MAKROLAR",
+    "i3": "GÜNLÜK\nÖĞÜN KAYDI",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/3.jpg",
+   "zones": [
+    {
+     "id": "x_e1",
+     "type": "efface",
+     "box": [
+      610,
+      26,
+      294,
+      72
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e2",
+     "type": "efface",
+     "box": [
+      543,
+      499,
+      454,
+      54
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e3",
+     "type": "efface",
+     "box": [
+      629,
+      926,
+      277,
+      60
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "p1",
+     "type": "pilule",
+     "box": [
+      79,
+      39,
+      319,
+      56
+     ],
+     "fond": [
+      79,
+      39,
+      319,
+      56
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p2",
+     "type": "pilule",
+     "box": [
+      79,
+      514,
+      337,
+      53
+     ],
+     "fond": [
+      79,
+      514,
+      337,
+      53
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p3",
+     "type": "pilule",
+     "box": [
+      77,
+      929,
+      339,
+      55
+     ],
+     "fond": [
+      77,
+      929,
+      339,
+      55
+     ],
+     "taille": 54
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      480,
+      32,
+      554,
+      59
+     ],
+     "taille": 59,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      490,
+      505,
+      560,
+      46
+     ],
+     "taille": 46,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      485,
+      932,
+      565,
+      58
+     ],
+     "taille": 58,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "p1": "Ectomorph",
+    "p2": "Mesomorph",
+    "p3": "Endomorph",
+    "e1": "Leg Raises",
+    "e2": "Hanging Knee Raises",
+    "e3": "Crunches"
+   },
+   "hu": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Lábemelés",
+    "e2": "Térdemelés függésben",
+    "e3": "Hasprés"
+   },
+   "sr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Podizanje nogu",
+    "e2": "Podizanje kolena u visu",
+    "e3": "Krančevi"
+   },
+   "it": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Sollevamento gambe",
+    "e2": "Ginocchia al petto alla sbarra",
+    "e3": "Crunch"
+   },
+   "ro": {
+    "p1": "Ectomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Ridicări de picioare",
+    "e2": "Ridicări de genunchi la bară",
+    "e3": "Abdomene crunch"
+   },
+   "pt-BR": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Elevação de pernas",
+    "e2": "Elevação de joelhos na barra",
+    "e3": "Abdominal crunch"
+   },
+   "tr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Bacak kaldırma",
+    "e2": "Barda diz çekme",
+    "e3": "Crunch"
+   }
+  },
+  {
+   "image": "images/source/7706675661141708064/4.jpg",
+   "zones": [
+    {
+     "id": "x_e1",
+     "type": "efface",
+     "box": [
+      549,
+      25,
+      445,
+      63
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e2",
+     "type": "efface",
+     "box": [
+      696,
+      500,
+      129,
+      61
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "x_e3",
+     "type": "efface",
+     "box": [
+      607,
+      926,
+      322,
+      63
+     ],
+     "efface": "grain"
+    },
+    {
+     "id": "p1",
+     "type": "pilule",
+     "box": [
+      79,
+      38,
+      320,
+      56
+     ],
+     "fond": [
+      79,
+      38,
+      320,
+      56
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p2",
+     "type": "pilule",
+     "box": [
+      79,
+      514,
+      337,
+      53
+     ],
+     "fond": [
+      79,
+      514,
+      337,
+      53
+     ],
+     "taille": 54
+    },
+    {
+     "id": "p3",
+     "type": "pilule",
+     "box": [
+      77,
+      931,
+      340,
+      55
+     ],
+     "fond": [
+      77,
+      931,
+      340,
+      55
+     ],
+     "taille": 54
+    },
+    {
+     "id": "e1",
+     "type": "gras",
+     "box": [
+      493,
+      31,
+      557,
+      51
+     ],
+     "taille": 51,
+     "efface": "aucun"
+    },
+    {
+     "id": "e2",
+     "type": "gras",
+     "box": [
+      480,
+      506,
+      561,
+      55
+     ],
+     "taille": 55,
+     "efface": "aucun"
+    },
+    {
+     "id": "e3",
+     "type": "gras",
+     "box": [
+      486,
+      932,
+      564,
+      58
+     ],
+     "taille": 58,
+     "efface": "aucun"
+    }
+   ],
+   "en": {
+    "p1": "Ectomorph",
+    "p2": "Mesomorph",
+    "p3": "Endomorph",
+    "e1": "Diamond Push Up",
+    "e2": "Dips",
+    "e3": "Bicep Curls"
+   },
+   "hu": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Gyémánt fekvőtámasz",
+    "e2": "Tolódzkodás",
+    "e3": "Bicepszhajlítás"
+   },
+   "sr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Dijamant sklek",
+    "e2": "Propadanja",
+    "e3": "Pregib za biceps"
+   },
+   "it": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Diamond push-up",
+    "e2": "Dip",
+    "e3": "Curl per bicipiti"
+   },
+   "ro": {
+    "p1": "Ectomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Flotări diamant",
+    "e2": "Dips",
+    "e3": "Flexii pentru biceps"
+   },
+   "pt-BR": {
+    "p1": "Ectomorfo",
+    "p2": "Mesomorfo",
+    "p3": "Endomorfo",
+    "e1": "Flexão diamante",
+    "e2": "Mergulho",
+    "e3": "Rosca bíceps"
+   },
+   "tr": {
+    "p1": "Ektomorf",
+    "p2": "Mezomorf",
+    "p3": "Endomorf",
+    "e1": "Elmas şınav",
+    "e2": "Dips",
+    "e3": "Biceps curl"
+   }
+  }
+ ]
+}

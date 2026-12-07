@@ -1,0 +1,415 @@
+{
+  "id": "sx-006",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+    "vues": 139800,
+    "publie_le": "2026-09-08",
+    "accroche": "Top 5 glow up tips (of all time)"
+  },
+  "titre": "Top glow up tips of all time 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7354077852066761505"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Son « Top 5 best glow up tips » (139,8 k vues, 08/09, hors du manifeste ; relevé à la veille du 03/12). Le post garde 5 de ses 6 slides : « 1. Tinted sunscreen » est retirée, à cause du logo La Roche-Posay et de son texte en grand sur chaque flacon. Le titre devient « Top glow up tips » (4 numéros, de 4 à 1, plus la slide de l'appli). Sur sa couverture, ses deux cases du bas (des hommes qui ressemblent à des mannequins connus) sont remplacées par SES photos d'abdos et de bijoux, et ses cases du haut sont recadrées. La slide de l'appli est en 4e : sa grille de repas (son « 24H debloating guide », slide 5), avec le téléphone de Calyra en bas à droite et le texte sans appli. Ailleurs, ses légendes sont effacées en recopiant la case propre de la diagonale.",
+  "images": {
+    "images/source/7683221289049328928/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+      "slide": 1
+    },
+    "images/source/7683221289049328928/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+      "slide": 2
+    },
+    "images/source/7683221289049328928/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+      "slide": 3
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7683221289049328928/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+      "slide": 4
+    },
+    "images/source/7683221289049328928/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7683221289049328928",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7683221289049328928/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            62.26,
+            0
+          ],
+          "echelle": 0.7694
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            602.26,
+            0
+          ],
+          "echelle": 0.7694
+        },
+        {
+          "id": "bl",
+          "type": "image",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7683221289049328928/cellule-abdos.jpg"
+        },
+        {
+          "id": "br",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7683221289049328928/cellule-bijoux.jpg"
+        },
+        {
+          "id": "marque-jogging",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            364,
+            540,
+            50,
+            62
+          ]
+        }
+      ],
+      "texte": "Top glow up tips\n(of all time)",
+      "reference": "images/source/7683221289049328928/1.jpg",
+      "banque": {
+        "legende": "four photo grid: a young blond man in black sitting on a bed, a close-up of a young man with messy brown hair, a man doing crunches on a wooden floor, a hand with gold rings and bracelets on a white shirt",
+        "media_id": "cbd8bf6b-3a2a-46d8-91e7-04fe5638a686"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/1.jpg"
+    },
+    {
+      "image": "images/source/7683221289049328928/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "filigrane-1",
+          "type": "copie",
+          "box": [
+            248,
+            72,
+            86,
+            70
+          ],
+          "de": [
+            248,
+            152
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "filigrane-2",
+          "type": "copie",
+          "box": [
+            118,
+            206,
+            78,
+            76
+          ],
+          "de": [
+            204,
+            206
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "filigrane-3",
+          "type": "copie",
+          "box": [
+            0,
+            340,
+            66,
+            74
+          ],
+          "de": [
+            0,
+            262
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "4. Growing abs",
+      "reference": "images/source/7683221289049328928/2.jpg",
+      "banque": {
+        "legende": "four photo grid: a top-down view of defined abs on a dark gym mat and a man doing crunches on a wooden floor",
+        "media_id": "94d8cc4d-5e1d-475e-b864-8bc83b920441"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/2.jpg"
+    },
+    {
+      "image": "images/source/7683221289049328928/3.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "3. Mewing",
+      "reference": "images/source/7683221289049328928/3.jpg",
+      "banque": {
+        "legende": "four photo grid: a line drawing of correct tongue posture on the roof of the mouth with a green check, and a side profile of a young man with a sharp jawline",
+        "media_id": "cd125dff-6196-4f84-8c2f-c809094f540c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          600,
+          980,
+          400,
+          650
+        ],
+        "rotation": -3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "46a6760c-8cf6-44b3-88b1-91f79a83f81c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/4.jpg"
+    },
+    {
+      "image": "images/source/7683221289049328928/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "2. Use gold jewelry",
+      "reference": "images/source/7683221289049328928/4.jpg",
+      "banque": {
+        "legende": "four photo grid: close-ups of hands with gold rings, bracelets and gold necklaces on a white linen shirt",
+        "media_id": "ba836b3d-1aeb-4f40-8769-639eeb5dc0f3"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/5.jpg"
+    },
+    {
+      "image": "images/source/7683221289049328928/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "1. Dark eyelashes",
+      "reference": "images/source/7683221289049328928/5.jpg",
+      "banque": {
+        "legende": "four photo grid: close-ups of a young man with blue eyes and dark eyelashes",
+        "media_id": "735c715c-87ab-4d5a-ba14-d93be7d1c069"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-006/6.jpg"
+    }
+  ]
+}

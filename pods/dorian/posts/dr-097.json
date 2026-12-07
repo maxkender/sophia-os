@@ -1,0 +1,168 @@
+{
+ "id": "dr-097",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7699618669411831061",
+  "vues": 139300,
+  "publie_le": "2026-10-22",
+  "accroche": "5 niche ways to become scary good at physics"
+ },
+ "titre": {
+  "en": "5 niche ways to become scary good at physics",
+  "it": "5 modi di nicchia per diventare paurosamente bravo in fisica",
+  "pt-BR": "5 jeitos nichados de ficar absurdamente bom em física",
+  "hu": "5 niche módszer, hogy ijesztően jó legyél fizikából"
+ },
+ "legendes": {
+  "en": "#physics #niche #smarttok #college #studytips",
+  "it": "#fisica #studio #scuola #consigli",
+  "pt-BR": "#física #estudos #dicasdeestudo #vestibular",
+  "hu": "#fizika #tanulás #iskola #tippek"
+ },
+ "musique": {
+  "titre": "original sound - 𝙆𝙍𝙄𝙎 - 𝙆𝙍𝙄𝙎",
+  "url": "https://www.tiktok.com/music/original-sound-7697351034850560771"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 niche ways to become scary good at physics », 139 k vues, 22/10) : même accroche, même méthode, nos propres textes ; sa slide d'appli (5e et dernière) devient l'item Sophia au milieu (3e sur 5), selon l'angle « tips » (titre « knowing more », phrase sur l'appli de culture générale). Faits : l'expérience de pensée d'Einstein à 16 ans (rayon de lumière, Autobiographical Notes) ; plans inclinés de Galilée (vers 1603-1608). Images Seedream. En, it, pt-BR, hu.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 niche ways to become scary good at physics",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(save this)"
+   },
+   "it": {
+    "titre": "5 modi di nicchia per diventare paurosamente bravo in fisica",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(salvalo)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos nichados de ficar absurdamente bom em física",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(salva isso)"
+   },
+   "hu": {
+    "titre": "5 niche módszer, hogy ijesztően jó legyél fizikából",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(mentsd el)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "thought experiments",
+    "texte": "do what einstein did at 16: imagine riding next to a beam of light. picture a situation, predict what happens, then check. turn physics into a game of \"what happens if?\"",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "it": {
+    "titre": "esperimenti mentali",
+    "texte": "fai come einstein a 16 anni: immagina di viaggiare accanto a un raggio di luce. pensa a una situazione, prevedi cosa succede, poi verifica. trasforma la fisica in un gioco di \"cosa succede se?\"",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "pt-BR": {
+    "titre": "experimentos mentais",
+    "texte": "faz o que o einstein fez aos 16: imagina viajar do lado de um raio de luz. pensa numa situação, prevê o que acontece, depois confere. transforma a física num jogo de \"e se?\"",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "hu": {
+    "titre": "gondolatkísérletek",
+    "texte": "csináld, amit einstein 16 évesen: képzeld el, hogy egy fénysugár mellett utazol. gondolj ki egy helyzetet, tippeld meg, mi lesz, aztán ellenőrizd. legyen a fizika egy \"mi lenne, ha?\" játék",
+    "image": "images/penseur-bronze.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "derive the formulas",
+    "texte": "don't memorise f = ma. push an empty cart and a full one with the same force: the full one speeds up less. ask what changes and what stays the same, and the formula makes sense on its own",
+    "image": "images/chariots.jpg"
+   },
+   "it": {
+    "titre": "ricava le formule",
+    "texte": "non imparare a memoria f = ma. spingi un carrello vuoto e uno pieno con la stessa forza: quello pieno accelera meno. chiediti cosa cambia e cosa resta uguale, e la formula avrà senso da sola",
+    "image": "images/chariots.jpg"
+   },
+   "pt-BR": {
+    "titre": "deduz as fórmulas",
+    "texte": "não decora f = ma. empurra um carrinho vazio e um cheio com a mesma força: o cheio acelera menos. pergunta o que muda e o que fica igual, e a fórmula faz sentido sozinha",
+    "image": "images/chariots.jpg"
+   },
+   "hu": {
+    "titre": "vezesd le a képleteket",
+    "texte": "ne magold be, hogy f = ma. tolj meg egy üres és egy teli bevásárlókocsit ugyanakkora erővel: a teli kevésbé gyorsul. kérdezd meg, mi változik és mi marad, és a képlet magától értelmet nyer",
+    "image": "images/chariots.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "knowing more",
+    "texte": "physics makes more sense when you know where the ideas came from. there's no magic trick, but a few short courses on the general knowledge app sophia can help",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "saperne di più",
+    "texte": "la fisica ha più senso quando sai da dove vengono le idee. non c'è un trucco magico, ma qualche corso breve sull'app di cultura generale sophia può aiutare",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "saber mais",
+    "texte": "a física faz mais sentido quando você sabe de onde vieram as ideias. não tem truque mágico, mas uns cursos curtos no app de cultura geral sophia podem ajudar",
+    "telephone": "cours"
+   },
+   "hu": {
+    "titre": "többet tudni",
+    "texte": "a fizika jobban érthető, ha tudod, honnan jöttek az ötletek. nincs varázstrükk, de pár rövid kurzus a sophia általános műveltségi appban segíthet",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "test it in real life",
+    "texte": "roll a ball down ramps of different heights and watch how its speed changes. galileo did the same thing with inclined planes around 1600",
+    "image": "images/rampe-bille.jpg"
+   },
+   "it": {
+    "titre": "provala nella vita reale",
+    "texte": "fai rotolare una pallina giù da rampe di altezze diverse e guarda come cambia la velocità. galileo faceva la stessa cosa con i piani inclinati intorno al 1600",
+    "image": "images/rampe-bille.jpg"
+   },
+   "pt-BR": {
+    "titre": "testa na vida real",
+    "texte": "faz uma bolinha descer rampas de alturas diferentes e vê como a velocidade muda. galileu fazia a mesma coisa com planos inclinados por volta de 1600",
+    "image": "images/rampe-bille.jpg"
+   },
+   "hu": {
+    "titre": "próbáld ki a valóságban",
+    "texte": "guríts le egy golyót különböző magasságú lejtőkön, és figyeld, hogyan változik a sebessége. galilei ugyanezt csinálta lejtőkkel 1600 körül",
+    "image": "images/rampe-bille.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "draw the forces",
+    "texte": "draw every force on the object as an arrow: gravity, friction, your push. then ask what happens if one disappears. invisible forces get easy to reason about",
+    "image": "images/limaille.jpg"
+   },
+   "it": {
+    "titre": "disegna le forze",
+    "texte": "disegna ogni forza sull'oggetto come una freccia: gravità, attrito, la tua spinta. poi chiediti cosa succede se una sparisce. le forze invisibili diventano facili da ragionare",
+    "image": "images/limaille.jpg"
+   },
+   "pt-BR": {
+    "titre": "desenha as forças",
+    "texte": "desenha cada força no objeto como uma seta: gravidade, atrito, o seu empurrão. depois pergunta o que acontece se uma sumir. forças invisíveis ficam fáceis de entender",
+    "image": "images/limaille.jpg"
+   },
+   "hu": {
+    "titre": "rajzold le az erőket",
+    "texte": "rajzolj minden erőt nyílként a tárgyra: gravitáció, súrlódás, a te lökésed. aztán kérdezd meg, mi történik, ha az egyik eltűnik. a láthatatlan erők így könnyen átláthatók",
+    "image": "images/limaille.jpg"
+   }
+  }
+ ]
+}

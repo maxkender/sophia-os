@@ -24,7 +24,9 @@
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā",
   "hr": "10 vještina 10/10 za naučiti umjesto skrolanja",
   "pl": "10 umiejętności 10/10 do nauczenia zamiast scrollowania",
-  "fi": "10/10-taidot opittavaksi selaamisen sijaan"
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan",
+  "el": "10 δεξιότητες 10/10 να μάθεις αντί να σκρολάρεις",
+  "es": "10 habilidades 10/10 para aprender en vez de hacer scroll"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -42,13 +44,15 @@
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
   "hr": "10 vještina 10/10 za naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
   "pl": "10 umiejętności 10/10 do nauczenia zamiast scrollowania #uczsięnatiktoku #rozwójosobisty #umiejętności",
-  "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
+  "el": "10 δεξιότητες 10/10 να μάθεις αντί να σκρολάρεις #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "es": "10 habilidades 10/10 para aprender en vez de hacer scroll #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound - m - m",
   "url": "https://www.tiktok.com/music/original-sound-m-7638549822647159565"
  },
- "notes": "Déclinaison G1 de sg-002 (boîte du 20/11) : son titre et sa couverture mot pour mot dans les 8 langues, 5 autres compétences « au lieu de scroller » (belles photos au téléphone, pompes, crêpes, jongler avec un ballon, toucher ses pieds), d'autres vraies vidéos natives. Sophia en étape 4 sur 7 (cta C : « SE COUCHER / MOINS BÊTE », ce que j'ouvre au lieu de scroller). Deck sr (rattrapage du 25/11) : « jongler avec un ballon » devient « ŽONGLIRATI SA 3 LOPTICE » (jongler avec 3 balles, DakiMC), faute de tuto serbe de jonglage au football. Decks es-419, sk et lv (rattrapage du 28/11) : vraies vidéos natives ; en sk et lv, « jongler avec un ballon » devient « sauter à la corde » (pas de tuto natif sérieux sans enfant) ; en lv, « toucher ses pieds » devient « être plus souple » (yoga du matin). hr et pl (29/11) : cta C ; hr « jongler » devient « sauter à la corde » (vidéos de jonglage hr avec enfants), comme sk.",
+ "notes": "Déclinaison G1 de sg-002 (boîte du 20/11) : son titre et sa couverture mot pour mot dans les 8 langues, 5 autres compétences « au lieu de scroller » (belles photos au téléphone, pompes, crêpes, jongler avec un ballon, toucher ses pieds), d'autres vraies vidéos natives. Sophia en étape 4 sur 7 (cta C : « SE COUCHER / MOINS BÊTE », ce que j'ouvre au lieu de scroller). Deck sr (rattrapage du 25/11) : « jongler avec un ballon » devient « ŽONGLIRATI SA 3 LOPTICE » (jongler avec 3 balles, DakiMC), faute de tuto serbe de jonglage au football. Decks es-419, sk et lv (rattrapage du 28/11) : vraies vidéos natives ; en sk et lv, « jongler avec un ballon » devient « sauter à la corde » (pas de tuto natif sérieux sans enfant) ; en lv, « toucher ses pieds » devient « être plus souple » (yoga du matin). hr et pl (29/11) : cta C ; hr « jongler » devient « sauter à la corde » (vidéos de jonglage hr avec enfants), comme sk. Decks el et es (07/12) : vraies vidéos natives (es : chaînes d'Espagne), cta C ; en el, « jongler avec un ballon » devient « faire des tractions » (ΝΑ ΚΑΝΕΙΣ ΕΛΞΕΙΣ), faute de tuto grec sérieux ; Sophia « ΝΑ ΚΟΙΜΑΣΑΙ / ΠΙΟ ΕΞΥΠΝΟΣ », « ACOSTARTE / MÁS LISTO ».",
  "slides": [
   {
    "type": "couverture",
@@ -401,6 +405,50 @@
       "t": "SIJAAN",
       "couleur": "brun",
       "cap": 188
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 138
+     },
+     {
+      "t": "ΝΑ ΜΑΘΕΙΣ",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΑΝΤΙ ΝΑ",
+      "cap": 149
+     },
+     {
+      "t": "ΣΚΡΟΛΑΡΕΙΣ",
+      "cap": 188,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 138
+     },
+     {
+      "t": "PARA APRENDER",
+      "cap": 150,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN VEZ DE",
+      "cap": 149
+     },
+     {
+      "t": "HACER SCROLL",
+      "cap": 188,
+      "couleur": "brun"
      }
     ]
    }
@@ -774,6 +822,52 @@
     "sous": [
      "30 min opetteluun"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΒΓΑΖΕΙΣ",
+     [
+      {
+       "t": "ΩΡΑΙΕΣ ΦΩΤΟΓΡΑΦΙΕΣ",
+       "couleur": "#2f7fb8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ReWbV5a0jA8",
+     "titre": "5 TIPS Για καλύτερες φωτογραφίες! (Με το κινητό)",
+     "chaine": "NickLiakopoulos",
+     "vues": "17 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "5:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lA3NNM2PiPxcIotbZ6ISr7X2MSHtQ1-7ZHmrfEL_Wnmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "BUENAS FOTOS",
+       "couleur": "#2f7fb8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "kviEXiI6QFU",
+     "titre": "7 Trucos para hacer Mejores FOTOS (al momento) 📱📸",
+     "chaine": "De Viaje con la Cámara",
+     "vues": "131 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "4:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lfHtteOCeQR6OofzjvTviT7JR-qb_gBrjyoqiuXZ1wWiQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
+    ]
    }
   },
   {
@@ -1145,6 +1239,52 @@
     "sous": [
      "harjoittelua useana viikkona"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "ΚΑΜΨΕΙΣ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OmZDzIgKOxQ",
+     "titre": "Κάνε σωστά PUSH UPS | Συχνά λάθη",
+     "chaine": "Giorgos Tsamadias",
+     "vues": "14 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "4:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kLP8Sawg9uWj2jj6hjT8N598m-POTtkPgqTUtZvaqZLqg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Προπόνηση πολλών εβδομάδων"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "FLEXIONES",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5HL5WY0WVJQ",
+     "titre": "¿SABES HACER FLEXIONES CORRECTAMENTE?",
+     "chaine": "Revista Triatlón",
+     "vues": "205 K visualizaciones",
+     "date": "hace 8 años",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nzi2LhamCXequHXSPnJYCEvOH83VvfvUnbuXW_1taV2Xw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varias semanas"
+    ]
    }
   },
   {
@@ -1484,6 +1624,48 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΟΙΜΑΣΑΙ",
+     [
+      {
+       "t": "ΠΙΟ ΕΞΥΠΝΟΣ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ACOSTARTE",
+     [
+      {
+       "t": "MÁS LISTO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
     ]
    }
   },
@@ -1856,6 +2038,52 @@
     "sous": [
      "20 min opetteluun"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΧΝΕΙΣ",
+     [
+      {
+       "t": "ΚΡΕΠΕΣ",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "k38ai7OvErQ",
+     "titre": "ΚΡΕΠΕΣ (βασική συνταγή) αλμυρες και γλυκές!Θα σας ζητάνε να τις φτιαχνετε συνέχεια ||Cooking Lab Gr",
+     "chaine": "COOKING LAB GR",
+     "vues": "147 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/3lcZAjk_BAgn2fPq5b8pIufRpH5FfLaIE5z4sT5OYwEr9F1iKsOnWVOvTWrVP73QMpf07qa_Zg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 λεπτά για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "CREPES",
+       "couleur": "#d9a441"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LaHpfrlCEKw",
+     "titre": "Crepes caseros perfectos (receta fácil paso a paso)",
+     "chaine": "Lolita la pastelera",
+     "vues": "3,5 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "2:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kPkS1dseRuIcokO7YMUhY9JLPcHlD0SQjDL1ozy5i1crM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min para aprender"
+    ]
    }
   },
   {
@@ -2226,6 +2454,52 @@
     },
     "sous": [
      "harjoittelua useana päivänä"
+    ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΝΑ ΚΑΝΕΙΣ",
+       "couleur": "#3c8d3a"
+      }
+     ],
+     "ΕΛΞΕΙΣ"
+    ],
+    "video": {
+     "id": "mA3YGzWiYT8",
+     "titre": "Πως θα βγάλω τη πρώτη μου έλξη",
+     "chaine": "The art of fitness",
+     "vues": "2,2 χιλ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/LKJC51jyy4tJRBdy5YjGz1NH9wrdnCJHL0u1P9daCv_sCHeMafqBMYAAf5mCe2r5ZAsEgPFVWhk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Προπόνηση πολλών ημερών"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "DOMINAR",
+       "couleur": "#3c8d3a"
+      }
+     ],
+     "EL BALÓN"
+    ],
+    "video": {
+     "id": "iMeX57K7UAY",
+     "titre": "Aprende a hacer TOQUES / DOMINAR el BALÓN - Freestyle Football (Tutorial)",
+     "chaine": "Adrián Nieto",
+     "vues": "207 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "1:13",
+     "avatar": "https://yt3.ggpht.com/8J6ZWvg9egTLPfgEyf03E8eqlkgGAXtRxjRVRLUH5PE1Yj6nRxZKXQYL3KUv0zmtqrvmdvmyog=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varios días"
     ]
    }
   },
@@ -2613,6 +2887,54 @@
     "sous": [
      "10 min päivässä",
      "1 kuukauden ajan"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΑΓΓΙΖΕΙΣ",
+     [
+      {
+       "t": "ΤΑ ΠΟΔΙΑ ΣΟΥ",
+       "couleur": "#8a5bb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1pDMhOZGLnA",
+     "titre": "Βελτίωσε την ΕΥΛΥΓΙΣΙΑ των ΔΙΚΕΦΑΛΩΝ σου (οπίσθιοι μηριαιοι)",
+     "chaine": "Body In Motion - Rehab & Sports Training",
+     "vues": "12 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "4:40",
+     "avatar": "https://yt3.ggpht.com/Pnrm6sfwuZqMLzCc6A6O4lV-zt0P46pmx4yq2wnbPMCeK_tmt-rowe7BKOGWLq52vxEI8xr5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 λεπτά τη μέρα",
+     "για 1 μήνα"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TOCARTE",
+     [
+      {
+       "t": "LOS PIES",
+       "couleur": "#8a5bb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OYJq3vPJW50",
+     "titre": "Cómo estirar los isquiotibiales",
+     "chaine": "Ebrefisio, Cinta Mestre",
+     "vues": "78 K visualizaciones",
+     "date": "hace 12 años",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njfI2qbO0RMJPUiAy78lGXsr-fswQiF5pBMUEW2FKDyNY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min al día",
+     "durante 1 mes"
     ]
    }
   }

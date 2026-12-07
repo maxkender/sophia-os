@@ -29,7 +29,9 @@ vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>
 const suivi = vi.hoisted(() => ({ lireSuiviImport: vi.fn(async () => ({ suivis: [], journalDisponible: true, lu: Date.now() })) }));
 vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiviImport")>()), ...suivi }));
 // Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.
-const modeles = vi.hoisted(() => ({ lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn() }));
+const modeles = vi.hoisted(() => ({
+  lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn(), lireLabelsCentPodz: vi.fn(async (): Promise<string[]> => []),
+}));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
 
 import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
@@ -454,6 +456,27 @@ describe("page Bible", () => {
     fireEvent.click(within(sansLangue).getByRole("button", { name: "Importer" }));
     expect(await screen.findByRole("button", { name: "Lancer l'import de 1 compte" })).toBeDisabled();
     expect(screen.getByLabelText("Langue de @pret.sans.langue")).toHaveValue("");
+  });
+
+  it("0996 : « Importer » sur une tuile d'un label 100 % podz : pas de fenêtre, le compte devient un compte modèle du podz", async () => {
+    modeles.lireModelesPodz.mockResolvedValue([{ slug: "remakes_corpse", nom: "Remakes @corpseprize (Sophia + Artura)", modeles: ["corpseprize"], label_id: "L1" }]);
+    modeles.lireLabelsCentPodz.mockResolvedValue(["L1"]);
+    try {
+      api.lireComptes.mockResolvedValue([compte({ id: "c2", handle: "anngela830", label_propose_id: "k3", langue: "es" })]);
+      api.lancerBatch.mockResolvedValue([{ id: "c2", handle: "anngela830", statut: "modele", pod: "remakes_corpse", pod_nom: "Remakes @corpseprize (Sophia + Artura)" }]);
+      rendre();
+      const tuile = (await screen.findByText(/anngela830/)).closest("[data-compte]") as HTMLElement;
+      const bouton = await within(tuile).findByRole("button", { name: "Importer" });
+      await waitFor(() => expect(bouton).toHaveAttribute("title", expect.stringContaining("compte modèle du podz « Remakes @corpseprize (Sophia + Artura) »")));
+      fireEvent.click(bouton);
+      // Rien à choisir : le compte part tout de suite au podz, et la base refusera plutôt que d'importer.
+      await waitFor(() => expect(api.lancerBatch).toHaveBeenCalledWith([{ id: "c2", langue: "es", podz_seulement: true }]));
+      expect(screen.queryByLabelText("Langue de @anngela830")).toBeNull();
+      expect(await screen.findByText(/@anngela830 est maintenant un compte modèle du podz « Remakes @corpseprize \(Sophia \+ Artura\) »/)).toBeInTheDocument();
+    } finally {
+      modeles.lireModelesPodz.mockResolvedValue([]);
+      modeles.lireLabelsCentPodz.mockResolvedValue([]);
+    }
   });
 
   it("actions groupées : on coche des tuiles ou tout un label, puis étape, label, import ou corbeille d'un coup", async () => {

@@ -1,0 +1,569 @@
+{
+ "id": "nh-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+  "vues": 4550,
+  "publie_le": "2026-11-28",
+  "accroche": "10/10 ways to become ridiculously articulate (save this)"
+ },
+ "titre": {
+  "en": "10/10 ways to become ridiculously articulate (save this)",
+  "hu": "10/10 módszer, hogy elképesztően jól fogalmazz (mentsd el)",
+  "sr": "10/10 načina da postaneš neverovatno rečit (sačuvaj ovo)",
+  "it": "10/10 modi per diventare incredibilmente eloquente (salvalo)",
+  "ro": "10/10 moduri să devii incredibil de elocvent (salvează asta)",
+  "pt-BR": "10/10 jeitos de ficar absurdamente articulado (salva isso)",
+  "tr": "İnanılmaz derecede iyi konuşmanın 10/10 yolu (bunu kaydet)"
+ },
+ "legendes": {
+  "en": "say it better. save it for later.\n\n#articulate #selfimprovement #lockedin #communication #mindset",
+  "hu": "mondd jobban. mentsd el későbbre.\n\n#önfejlesztés #kommunikáció #férfiak #mindset #fejlődés",
+  "sr": "reci to bolje. sačuvaj za kasnije.\n\n#samorazvoj #komunikacija #muškarci #mindset #napredak",
+  "it": "dillo meglio. salvalo per dopo.\n\n#crescitapersonale #comunicazione #uomini #mindset #miglioramento",
+  "ro": "spune-o mai bine. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #comunicare #barbati #mindset #progres",
+  "pt-BR": "fale melhor. salva pra depois.\n\n#autodesenvolvimento #comunicacao #masculinidade #mindset #foco",
+  "tr": "daha iyi anlat. sonra bakmak için kaydet.\n\n#kişiselgelişim #iletişim #erkek #mindset #odak"
+ },
+ "musique": {
+  "titre": "nhạc nền - Plennus",
+  "url": "https://www.tiktok.com/music/nhac-nen-Plennus-7495826852004203281"
+ },
+ "images": {
+  "images/source/7712950353548807432/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 1
+  },
+  "images/source/7712950353548807432/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 2
+  },
+  "images/source/7712950353548807432/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 3
+  },
+  "images/source/7712950353548807432/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 4
+  },
+  "images/source/7712950353548807432/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 5
+  },
+  "images/source/7712950353548807432/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 6
+  },
+  "images/source/7712950353548807432/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712950353548807432",
+   "slide": 7
+  },
+  "images/banque/pupitre-micro.jpg": {
+   "source": "banque",
+   "banque": "0a610021-27c1-484e-a8a6-875dd46143e8"
+  },
+  "images/banque/amphi-cours.jpg": {
+   "source": "banque",
+   "banque": "4750405d-cd8c-4950-ab21-cf4abb6836a2"
+  }
+ },
+ "notes": "Remake de son post « 10/10 ways to become ridiculously articulate (save this) » (4,6 k vues, 28/11), le suivant du manifeste (les deux autres posts prouvés de la boîte sont déjà chez nous : nh-005 et nh-006, déposés en full test le 04 et le 05/12). SANS IA : ses 7 slides au pixel près (images/source/7712950353548807432), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : Tony Robbins (une célébrité) remplacé par un pupitre avec micro (banque) ; ses livres et sa prof devant ses élèves restent. Slide 4 : Jordan Peterson et Tony Robbins (des célébrités) remplacés par un amphithéâtre vu de dos (banque). Slide 7 (sa slide Wondering, la dernière) : sa capture et sa carte App Store effacées, le logo de Sophia à la place ; sa phrase sur Wondering devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7712950353548807432/1.jpg",
+   "zones": [
+    {
+     "id": "g",
+     "type": "image",
+     "src": "images/banque/pupitre-micro.jpg",
+     "box": [
+      144,
+      102,
+      228,
+      228
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      400,
+      1000,
+      186
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      583,
+      680,
+      52
+     ]
+    }
+   ],
+   "en": {
+    "t": "10/10 ways to become\nridiculously articulate",
+    "p": "(save this)"
+   },
+   "hu": {
+    "t": "10/10 módszer, hogy elképesztően jól fogalmazz",
+    "p": "(mentsd el)"
+   },
+   "sr": {
+    "t": "10/10 načina da postaneš neverovatno rečit",
+    "p": "(sačuvaj ovo)"
+   },
+   "it": {
+    "t": "10/10 modi per diventare incredibilmente eloquente",
+    "p": "(salvalo)"
+   },
+   "ro": {
+    "t": "10/10 moduri să devii incredibil de elocvent",
+    "p": "(salvează asta)"
+   },
+   "pt-BR": {
+    "t": "10/10 jeitos de ficar absurdamente articulado",
+    "p": "(salva isso)"
+   },
+   "tr": {
+    "t": "İnanılmaz derecede iyi konuşmanın 10/10 yolu",
+    "p": "(bunu kaydet)"
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      200,
+      1000,
+      259
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      200,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      80,
+      457,
+      960,
+      430
+     ],
+     "largeur": 760
+    }
+   ],
+   "en": {
+    "t": "Read challenging books",
+    "c": "Pick authors who say hard things clearly. Watch how they build a sentence, explain a complicated idea and choose one word over another. You'll start borrowing it without trying."
+   },
+   "hu": {
+    "t": "Olvass nehéz könyveket",
+    "c": "Válassz olyan szerzőket, akik a nehéz dolgokat is világosan mondják el. Figyeld, hogyan építenek fel egy mondatot, hogyan magyaráznak el egy bonyolult gondolatot, és miért választanak egy szót a másik helyett. Észrevétlenül átveszed tőlük."
+   },
+   "sr": {
+    "t": "Čitaj zahtevne knjige",
+    "c": "Biraj autore koji teške stvari kažu jasno. Gledaj kako grade rečenicu, objašnjavaju složenu ideju i biraju jednu reč umesto druge. Počećeš to da preuzimaš i bez truda."
+   },
+   "it": {
+    "t": "Leggi libri impegnativi",
+    "c": "Scegli autori che dicono cose difficili in modo chiaro. Osserva come costruiscono una frase, spiegano un'idea complicata e scelgono una parola invece di un'altra. Inizierai a farlo tuo senza nemmeno provarci."
+   },
+   "ro": {
+    "t": "Citește cărți solicitante",
+    "c": "Alege autori care spun lucruri grele clar. Urmărește cum construiesc o frază, cum explică o idee complicată și de ce aleg un cuvânt în locul altuia. O să începi să-i imiți fără să încerci."
+   },
+   "pt-BR": {
+    "t": "Leia livros desafiadores",
+    "c": "Escolha autores que dizem coisas difíceis com clareza. Repare como eles montam uma frase, explicam uma ideia complicada e escolhem uma palavra em vez de outra. Você vai começar a pegar isso sem nem tentar."
+   },
+   "tr": {
+    "t": "Zorlayıcı kitaplar oku",
+    "c": "Zor şeyleri açıkça anlatan yazarları seç. Bir cümleyi nasıl kurduklarına, karmaşık bir fikri nasıl açıkladıklarına ve bir kelimeyi diğerine neden tercih ettiklerine bak. Farkında olmadan onlardan almaya başlayacaksın."
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      175,
+      1000,
+      244
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      175,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      70,
+      417,
+      500,
+      720
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "Record yourself speaking.",
+    "c": "Pick a random subject and talk about it for two minutes, then listen back. Mark where you ramble, stumble or repeat yourself. It's painful for about a minute, then it's the most useful thing on this list."
+   },
+   "hu": {
+    "t": "Vedd fel magad, ahogy beszélsz.",
+    "c": "Válassz egy véletlen témát, beszélj róla két percig, aztán hallgasd vissza. Jelöld meg, hol kalandozol el, hol akadsz el, és hol ismétled magad. Kb. egy percig kínos, utána ez a lista leghasznosabb pontja."
+   },
+   "sr": {
+    "t": "Snimi sebe dok pričaš.",
+    "c": "Izaberi nasumičnu temu, pričaj o njoj dva minuta, pa preslušaj. Obeleži gde lutaš, zapinješ ili se ponavljaš. Bolno je otprilike minut, a onda je to najkorisnija stvar na ovoj listi."
+   },
+   "it": {
+    "t": "Registrati mentre parli.",
+    "c": "Scegli un argomento a caso, parlane per due minuti e poi riascoltati. Segna dove divaghi, inciampi o ti ripeti. È doloroso per circa un minuto, poi diventa la cosa più utile di questa lista."
+   },
+   "ro": {
+    "t": "Înregistrează-te când vorbești.",
+    "c": "Alege un subiect la întâmplare, vorbește despre el două minute, apoi ascultă-te. Notează unde divaghezi, te poticnești sau te repeți. E dureros cam un minut, apoi e cel mai util lucru de pe listă."
+   },
+   "pt-BR": {
+    "t": "Grave você mesmo falando.",
+    "c": "Escolha um assunto aleatório e fale sobre ele por dois minutos, depois escute. Marque onde você enrola, trava ou se repete. É doloroso por mais ou menos um minuto, depois é a coisa mais útil dessa lista."
+   },
+   "tr": {
+    "t": "Konuşurken kendini kaydet.",
+    "c": "Rastgele bir konu seç, iki dakika onun hakkında konuş, sonra dinle. Nerede lafı dolandırdığını, takıldığını ya da kendini tekrar ettiğini işaretle. Yaklaşık bir dakika acı verir, sonra bu listedeki en faydalı şey olur."
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      195,
+      1000,
+      293
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      195,
+      1000,
+      260
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      72,
+      486,
+      960,
+      380
+     ],
+     "largeur": 840
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "src": "images/banque/amphi-cours.jpg",
+     "box": [
+      384,
+      878,
+      642,
+      420
+     ]
+    }
+   ],
+   "en": {
+    "t": "Listen to articulate speakers",
+    "c": "Find people who explain hard things well, then listen to how they order their thoughts, move between ideas and stress certain words. Podcasts and lectures both work."
+   },
+   "hu": {
+    "t": "Hallgass jó előadókat",
+    "c": "Keress olyanokat, akik jól magyaráznak el nehéz dolgokat, és figyeld, hogyan rendezik a gondolataikat, hogyan lépnek egyik ötletről a másikra, és mely szavakat hangsúlyozzák. A podcastok és az előadások is jók erre."
+   },
+   "sr": {
+    "t": "Slušaj rečite govornike",
+    "c": "Pronađi ljude koji dobro objašnjavaju teške stvari, pa slušaj kako slažu misli, prelaze s ideje na ideju i naglašavaju određene reči. Rade i podkasti i predavanja."
+   },
+   "it": {
+    "t": "Ascolta chi parla bene",
+    "c": "Trova persone che spiegano bene le cose difficili e ascolta come ordinano i pensieri, passano da un'idea all'altra e mettono l'accento su certe parole. Vanno bene sia i podcast sia le lezioni."
+   },
+   "ro": {
+    "t": "Ascultă vorbitori elocvenți",
+    "c": "Găsește oameni care explică bine lucruri grele și ascultă cum își ordonează gândurile, cum trec de la o idee la alta și ce cuvinte accentuează. Merg și podcasturile, și cursurile."
+   },
+   "pt-BR": {
+    "t": "Ouça quem fala bem",
+    "c": "Encontre pessoas que explicam bem coisas difíceis e escute como elas organizam os pensamentos, passam de uma ideia pra outra e enfatizam certas palavras. Podcasts e aulas funcionam."
+   },
+   "tr": {
+    "t": "İyi konuşanları dinle",
+    "c": "Zor şeyleri iyi anlatan insanlar bul ve düşüncelerini nasıl sıraladıklarını, fikirler arasında nasıl geçtiklerini ve hangi kelimeleri vurguladıklarını dinle. Hem podcast'ler hem dersler işe yarar."
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      195,
+      1000,
+      293
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      195,
+      1000,
+      260
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      71,
+      486,
+      960,
+      440
+     ],
+     "largeur": 880
+    }
+   ],
+   "en": {
+    "t": "Practise impromptu speaking.",
+    "c": "Pick a random topic and talk about it for a minute or two with zero prep. Your brain gets faster at organising thoughts when it has no choice."
+   },
+   "hu": {
+    "t": "Gyakorold a rögtönzött beszédet.",
+    "c": "Válassz egy véletlen témát, és beszélj róla egy-két percig minden felkészülés nélkül. Az agyad gyorsabban rendezi a gondolatokat, ha nincs más választása."
+   },
+   "sr": {
+    "t": "Vežbaj govor bez pripreme.",
+    "c": "Izaberi nasumičnu temu i pričaj o njoj minut-dva bez ikakve pripreme. Mozak brže slaže misli kad nema izbora."
+   },
+   "it": {
+    "t": "Allenati a parlare senza preparazione.",
+    "c": "Scegli un argomento a caso e parlane per un paio di minuti senza preparazione. Il cervello diventa più veloce a ordinare i pensieri quando non ha scelta."
+   },
+   "ro": {
+    "t": "Exersează vorbitul spontan.",
+    "c": "Alege un subiect la întâmplare și vorbește despre el un minut sau două fără nicio pregătire. Creierul devine mai rapid la ordonat gândurile când n-are de ales."
+   },
+   "pt-BR": {
+    "t": "Treine falar de improviso.",
+    "c": "Escolha um tema aleatório e fale sobre ele por um ou dois minutos sem nenhuma preparação. Seu cérebro fica mais rápido pra organizar ideias quando não tem escolha."
+   },
+   "tr": {
+    "t": "Hazırlıksız konuşmayı çalış.",
+    "c": "Rastgele bir konu seç ve hiç hazırlanmadan bir iki dakika konuş. Beynin, başka seçeneği olmadığında düşüncelerini daha hızlı toparlamayı öğrenir."
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      290,
+      1000,
+      197
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      290,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      70,
+      485,
+      960,
+      440
+     ],
+     "largeur": 840
+    }
+   ],
+   "en": {
+    "t": "Stop relying on filler words",
+    "c": "Count how often you say \"um\", \"like\" and \"you know\". Then let the silence happen while you think. A pause sounds a lot smarter than \"like\"."
+   },
+   "hu": {
+    "t": "Szokj le a töltelékszavakról",
+    "c": "Számold meg, milyen gyakran mondod, hogy „öö”, „hát” és „tudod”. Aztán hagyd, hogy legyen csend, amíg gondolkodsz. Egy szünet sokkal okosabban hangzik, mint egy „hát”."
+   },
+   "sr": {
+    "t": "Prestani da se oslanjaš na poštapalice",
+    "c": "Izbroj koliko često kažeš „ovaj”, „kao” i „znaš”. Onda pusti da bude tišina dok razmišljaš. Pauza zvuči mnogo pametnije od „kao”."
+   },
+   "it": {
+    "t": "Smetti di usare le parole riempitive",
+    "c": "Conta quante volte dici «ehm», «tipo» e «cioè». Poi lascia spazio al silenzio mentre pensi. Una pausa suona molto più intelligente di «tipo»."
+   },
+   "ro": {
+    "t": "Renunță la cuvintele de umplutură",
+    "c": "Numără de câte ori spui „ăăă”, „gen” și „știi”. Apoi lasă să fie liniște cât timp te gândești. O pauză sună mult mai inteligent decât „gen”."
+   },
+   "pt-BR": {
+    "t": "Pare de usar muletas na fala",
+    "c": "Conte quantas vezes você fala “é...”, “tipo” e “sabe”. Depois deixe o silêncio acontecer enquanto pensa. Uma pausa soa bem mais inteligente que “tipo”."
+   },
+   "tr": {
+    "t": "Dolgu kelimelere yaslanmayı bırak",
+    "c": "“Ee”, “yani” ve “işte” kelimelerini ne sıklıkla söylediğini say. Sonra düşünürken sessizliğe izin ver. Bir duraklama “yani”den çok daha akıllıca duyulur."
+   }
+  },
+  {
+   "image": "images/source/7712950353548807432/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      177,
+      1000,
+      230
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      177,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      73,
+      405,
+      530,
+      880
+     ],
+     "largeur": 485
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      600,
+      420,
+      470,
+      900
+     ]
+    }
+   ],
+   "en": {
+    "t": "Learn a new word every day",
+    "c": "Pick one unfamiliar word, learn what it means and how it's used, then slip it into a conversation before the day ends.\n\nI also do a short lesson on Sophia: history, philosophy, science, written by teachers, with a quiz after each one. Ten minutes a day gives you a lot more to talk about."
+   },
+   "hu": {
+    "t": "Tanulj meg minden nap egy új szót",
+    "c": "Válassz egy ismeretlen szót, tanuld meg, mit jelent és hogyan használják, aztán csempészd bele egy beszélgetésbe, mielőtt véget ér a nap.\n\nÉn emellett csinálok egy rövid leckét a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, mindegyik után egy kvíz. Napi tíz perctől sokkal több témád lesz."
+   },
+   "sr": {
+    "t": "Nauči novu reč svaki dan",
+    "c": "Izaberi jednu nepoznatu reč, nauči šta znači i kako se koristi, pa je ubaci u razgovor pre kraja dana.\n\nJa pored toga uradim kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, pišu ih profesori, sa kvizom posle svake. Deset minuta dnevno ti daje mnogo više tema za razgovor."
+   },
+   "it": {
+    "t": "Impara una parola nuova ogni giorno",
+    "c": "Scegli una parola che non conosci, impara cosa significa e come si usa, poi infilala in una conversazione prima che finisca la giornata.\n\nIo in più faccio una lezione breve su Sophia: storia, filosofia, scienze, scritte da professori, con un quiz dopo ognuna. Dieci minuti al giorno ti danno molti più argomenti di conversazione."
+   },
+   "ro": {
+    "t": "Învață un cuvânt nou în fiecare zi",
+    "c": "Alege un cuvânt necunoscut, află ce înseamnă și cum se folosește, apoi strecoară-l într-o conversație până se termină ziua.\n\nEu fac în plus o lecție scurtă pe Sophia: istorie, filozofie, științe, scrise de profesori, cu un quiz după fiecare. Zece minute pe zi îți dau mult mai multe subiecte de discuție."
+   },
+   "pt-BR": {
+    "t": "Aprenda uma palavra nova todo dia",
+    "c": "Escolha uma palavra que você não conhece, aprenda o que significa e como se usa, e encaixe ela numa conversa antes do fim do dia.\n\nEu também faço uma lição curta no Sophia: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma. Dez minutos por dia te dão muito mais assunto."
+   },
+   "tr": {
+    "t": "Her gün yeni bir kelime öğren",
+    "c": "Bilmediğin bir kelime seç, ne anlama geldiğini ve nasıl kullanıldığını öğren, sonra gün bitmeden bir sohbete sıkıştır.\n\nBen ayrıca Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, öğretmenlerin yazdığı dersler, her dersin ardından kısa bir test. Günde on dakika sana çok daha fazla konuşacak konu verir."
+   }
+  }
+ ]
+}

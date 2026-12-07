@@ -1,0 +1,214 @@
+{
+ "id": "dr-098",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7704076567672163604",
+  "vues": 135600,
+  "publie_le": "2026-11-03",
+  "accroche": "6 common logical fallacies people fall into when arguing"
+ },
+ "titre": {
+  "en": "6 common logical fallacies people fall into when arguing",
+  "de": "6 denkfehler, in die man beim streiten fällt",
+  "tr": "tartışırken herkesin düştüğü 6 mantık hatası",
+  "nl": "6 drogredenen waar mensen in trappen bij ruzie"
+ },
+ "legendes": {
+  "en": "#debate #logicalfallacy #selfimprovement #logic",
+  "de": "#debatte #logik #denkfehler #wissen",
+  "tr": "#tartışma #mantık #kendinigeliştir #bilgi",
+  "nl": "#debat #logica #drogredenen #kennis"
+ },
+ "musique": {
+  "titre": "оригинальный звук - butazer",
+  "url": "https://www.tiktok.com/music/original-sound-7648276161688062742"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 6 common logical fallacies people fall into when arguing », 136 k vues, 03/11) : même accroche, mêmes six sophismes, nos propres exemples et parades ; l'item Sophia au milieu (4e sur 7, hors des six), selon l'angle « tips » (« Knowing more », l'appli de culture générale). Images Seedream. En, de, tr, nl.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "6 common logical fallacies people fall into when arguing",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(and how to counter them)"
+   },
+   "de": {
+    "titre": "6 denkfehler, in die man beim streiten fällt",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(und wie du sie konterst)"
+   },
+   "tr": {
+    "titre": "tartışırken herkesin düştüğü 6 mantık hatası",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(ve onlara nasıl karşılık verilir)"
+   },
+   "nl": {
+    "titre": "6 drogredenen waar mensen in trappen bij ruzie",
+    "image": "images/cerveau-30.jpg",
+    "legende": "(en hoe je ze weerlegt)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Ad hominem",
+    "texte": "attacking the person instead of the argument. \"why should i listen to you, you're broke\". to counter it, separate who says it from what is said, and go back to the actual claim",
+    "image": "images/dispute.jpg"
+   },
+   "de": {
+    "titre": "Ad hominem",
+    "texte": "die person angreifen statt das argument. „warum sollte ich auf dich hören, du bist pleite“. konter: trenn, wer etwas sagt, von dem, was gesagt wird, und geh zurück zur eigentlichen aussage",
+    "image": "images/dispute.jpg"
+   },
+   "tr": {
+    "titre": "Ad hominem",
+    "texte": "argümana değil kişiye saldırmak. \"seni neden dinleyeyim, beş parasızsın\". karşılık vermek için: kimin söylediğini söylenenden ayır ve asıl iddiaya geri dön",
+    "image": "images/dispute.jpg"
+   },
+   "nl": {
+    "titre": "Ad hominem",
+    "texte": "de persoon aanvallen in plaats van het argument. \"waarom zou ik naar jou luisteren, je bent blut\". tegenzet: scheid wie iets zegt van wat er gezegd wordt, en ga terug naar de eigenlijke bewering",
+    "image": "images/dispute.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Strawman",
+    "texte": "twisting what you said into a weaker version that's easier to attack. you: \"exams should be optional\". them: \"so you want students to learn nothing?\" to counter it, restate your real position",
+    "image": "images/epouvantail.jpg"
+   },
+   "de": {
+    "titre": "Strohmann",
+    "texte": "deine aussage wird zu einer schwächeren version verdreht, die leichter anzugreifen ist. du: „prüfungen sollten freiwillig sein“. sie: „also sollen schüler nichts lernen?“ konter: wiederhole deine echte position",
+    "image": "images/epouvantail.jpg"
+   },
+   "tr": {
+    "titre": "Korkuluk safsatası",
+    "texte": "söylediğin şeyi saldırması daha kolay, daha zayıf bir hâle çevirmek. sen: \"sınavlar isteğe bağlı olmalı\". o: \"yani öğrenciler hiçbir şey öğrenmesin mi?\" karşılık vermek için gerçek görüşünü yeniden söyle",
+    "image": "images/epouvantail.jpg"
+   },
+   "nl": {
+    "titre": "Stropop",
+    "texte": "wat je zei wordt verdraaid tot een zwakkere versie die makkelijker aan te vallen is. jij: \"examens zouden vrijwillig moeten zijn\". zij: \"dus leerlingen hoeven niks te leren?\" tegenzet: herhaal je echte standpunt",
+    "image": "images/epouvantail.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Moving the goalposts",
+    "texte": "you meet their standard of proof, so they change it. one study isn't enough, now they want ten. to counter it, ask them what evidence would actually change their mind",
+    "image": "images/cages-but.jpg"
+   },
+   "de": {
+    "titre": "Torpfosten verschieben",
+    "texte": "du erfüllst ihren beweisstandard, also ändern sie ihn. eine studie reicht nicht, jetzt wollen sie zehn. konter: frag, welcher beweis ihre meinung wirklich ändern würde",
+    "image": "images/cages-but.jpg"
+   },
+   "tr": {
+    "titre": "Kale direklerini kaydırmak",
+    "texte": "istedikleri kanıtı getiriyorsun, onlar da çıtayı değiştiriyor. bir çalışma yetmez, şimdi on tane istiyorlar. karşılık vermek için hangi kanıtın fikirlerini gerçekten değiştireceğini sor",
+    "image": "images/cages-but.jpg"
+   },
+   "nl": {
+    "titre": "De doelpalen verplaatsen",
+    "texte": "je voldoet aan hun bewijsnorm, dus veranderen ze die. één studie is niet genoeg, nu willen ze er tien. tegenzet: vraag welk bewijs hun mening echt zou veranderen",
+    "image": "images/cages-but.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "half of winning an argument is knowing what you're talking about. there's no magic trick, but a few short courses on the general knowledge app sophia can help",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Mehr wissen",
+    "texte": "die hälfte einer diskussion gewinnt man, wenn man weiß, wovon man redet. es gibt keinen zaubertrick, aber ein paar kurze kurse in der allgemeinwissen-app sophia können helfen",
+    "telephone": "quiz"
+   },
+   "tr": {
+    "titre": "Daha çok bilmek",
+    "texte": "bir tartışmayı kazanmanın yarısı neden bahsettiğini bilmektir. sihirli bir yolu yok, ama genel kültür uygulaması sophia'daki birkaç kısa ders yardımcı olabilir",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Meer weten",
+    "texte": "de helft van een discussie winnen is weten waar je het over hebt. er is geen magische truc, maar een paar korte cursussen in de algemene-kennisapp sophia kunnen helpen",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Whataboutism",
+    "texte": "answering a criticism by pointing at someone else's problem. \"what about the last government?\" to counter it: another problem existing doesn't cancel this one. one claim at a time",
+    "image": "images/doigts.jpg"
+   },
+   "de": {
+    "titre": "Whataboutism",
+    "texte": "auf kritik antworten, indem man auf das problem von jemand anderem zeigt. „und was ist mit der letzten regierung?“ konter: ein anderes problem hebt dieses nicht auf. eine aussage nach der anderen",
+    "image": "images/doigts.jpg"
+   },
+   "tr": {
+    "titre": "\"Ya onlar?\" safsatası",
+    "texte": "bir eleştiriye başkasının sorununu göstererek cevap vermek. \"ya önceki hükümet?\" karşılık vermek için: başka bir sorunun olması bunu ortadan kaldırmaz. her seferinde tek bir iddia",
+    "image": "images/doigts.jpg"
+   },
+   "nl": {
+    "titre": "Whataboutism",
+    "texte": "op kritiek reageren door naar het probleem van iemand anders te wijzen. \"en de vorige regering dan?\" tegenzet: dat er een ander probleem is, maakt dit niet ongedaan. één bewering tegelijk",
+    "image": "images/doigts.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "False dilemma",
+    "texte": "pretending there are only two options. \"either you support this, or you don't care about the poor\". to counter it, name the options they left out",
+    "image": "images/fourche.jpg"
+   },
+   "de": {
+    "titre": "Falsches Dilemma",
+    "texte": "so tun, als gäbe es nur zwei möglichkeiten. „entweder du bist dafür, oder dir sind arme menschen egal“. konter: nenn die möglichkeiten, die sie weggelassen haben",
+    "image": "images/fourche.jpg"
+   },
+   "tr": {
+    "titre": "Yanlış ikilem",
+    "texte": "sadece iki seçenek varmış gibi davranmak. \"ya bunu desteklersin ya da yoksullar umurunda değildir\". karşılık vermek için dışarıda bıraktıkları seçenekleri say",
+    "image": "images/fourche.jpg"
+   },
+   "nl": {
+    "titre": "Vals dilemma",
+    "texte": "doen alsof er maar twee opties zijn. \"of je steunt dit, of je geeft niet om arme mensen\". tegenzet: noem de opties die ze hebben weggelaten",
+    "image": "images/fourche.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Appeal to popularity",
+    "texte": "it must be true because lots of people believe it. \"millions of people believe in astrology\". to counter it: popularity isn't evidence, so ask for the evidence",
+    "image": "images/foule.jpg"
+   },
+   "de": {
+    "titre": "Appell an die Mehrheit",
+    "texte": "es muss stimmen, weil viele es glauben. „millionen menschen glauben an astrologie“. konter: beliebtheit ist kein beweis, also frag nach dem beweis",
+    "image": "images/foule.jpg"
+   },
+   "tr": {
+    "titre": "Çoğunluğa başvurma",
+    "texte": "çok kişi inandığına göre doğru olmalı. \"milyonlarca insan astrolojiye inanıyor\". karşılık vermek için: popülerlik kanıt değildir, kanıtı sor",
+    "image": "images/foule.jpg"
+   },
+   "nl": {
+    "titre": "Beroep op populariteit",
+    "texte": "het moet wel waar zijn, want veel mensen geloven het. \"miljoenen mensen geloven in astrologie\". tegenzet: populariteit is geen bewijs, dus vraag naar het bewijs",
+    "image": "images/foule.jpg"
+   }
+  }
+ ]
+}

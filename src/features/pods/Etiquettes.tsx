@@ -1,10 +1,12 @@
-// Les petites marques d'un podz : son format, son état, son compte modèle.
+// Les petites marques d'un podz : son format, son état, son compte modèle, ses remakes.
 import { useTranslation } from "react-i18next";
 import { Film, Images, Type } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
+import type { EtatRemakes } from "./api";
 import type { FormatPodz } from "./identite";
+import { ETIQUETTE_REMAKES, type TonRemakes } from "./remakes";
 
 const ICONE_FORMAT = { texte_banque: Type, images_finies: Images, video: Film } as const;
 
@@ -35,6 +37,29 @@ export function EtiquetteEtat({ actif, comptes }: { actif: boolean; comptes: num
     <span className="inline-flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground">
       <span className={cn("size-1.5 rounded-full", point)} aria-hidden />
       {t(`pods.etat.${cle}`)}
+    </span>
+  );
+}
+
+/** Ce qui doit se voir (alerte, full tests) est encadré et teinté ; le reste reste discret. */
+const TON_REMAKES: Record<TonRemakes, { cadre: string; point: string }> = {
+  alerte: { cadre: "rounded-full border border-warning/40 bg-warning/10 px-2 py-0.5 font-medium text-warning-foreground", point: "bg-warning" },
+  info: { cadre: "rounded-full border border-info/30 bg-info/8 px-2 py-0.5 font-medium text-info-foreground", point: "bg-info" },
+  calme: { cadre: "text-muted-foreground", point: "bg-success" },
+  muet: { cadre: "text-muted-foreground", point: "bg-muted-foreground/60" },
+};
+
+/** L'état des remakes d'un podz (0986) ; la phrase de l'OS en bulle. */
+export function EtiquetteRemakes({ etat, message, className }: { etat: EtatRemakes; message?: string | null; className?: string }) {
+  const { libelle, ton } = ETIQUETTE_REMAKES[etat];
+  return (
+    <span
+      title={message ?? undefined}
+      data-etat-remakes={etat}
+      className={cn("inline-flex shrink-0 items-center gap-1.5 text-[11px]", TON_REMAKES[ton].cadre, className)}
+    >
+      <span className={cn("size-1.5 rounded-full", TON_REMAKES[ton].point)} aria-hidden />
+      {libelle}
     </span>
   );
 }

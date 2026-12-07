@@ -1,0 +1,374 @@
+{
+ "id": "sc-034",
+ "titre": {
+  "en": "What a painting tells you based on what's on the table",
+  "de": "Was dir ein Gemälde sagt, je nachdem was auf dem Tisch liegt",
+  "fr": "Ce qu'un tableau te dit selon ce qu'il y a sur la table",
+  "it": "Cosa ti dice un dipinto in base a cosa c'è sul tavolo",
+  "es": "Lo que te dice un cuadro según lo que hay en la mesa",
+  "pt-BR": "O que um quadro te diz dependendo do que está na mesa",
+  "nl": "Wat een schilderij je vertelt op basis van wat er op tafel staat",
+  "pl": "Co mówi ci obraz w zależności od tego, co jest na stole",
+  "tr": "Masada ne olduğuna göre bir tablo sana ne anlatır",
+  "sr": "Šta ti slika govori u zavisnosti od toga šta je na stolu",
+  "hu": "Mit mond egy festmény aszerint, mi van az asztalon",
+  "ro": "Ce îți spune un tablou după ce e pe masă",
+  "lv": "Ko glezna tev pasaka atkarībā no tā, kas ir uz galda",
+  "cs": "Co ti obraz řekne podle toho, co je na stole"
+ },
+ "legendes": {
+  "en": "what's on your table today? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "de": "was liegt heute bei dir auf dem Tisch? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "fr": "qu'est-ce qu'il y a sur ta table aujourd'hui ? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "it": "cosa c'è sul tuo tavolo oggi? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "es": "¿qué hay hoy en tu mesa? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "pt-BR": "o que tem na sua mesa hoje? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "nl": "wat staat er vandaag op jouw tafel? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "pl": "co masz dziś na stole? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "tr": "bugün masanda ne var? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "sr": "šta ti je danas na stolu? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "hu": "mi van ma az asztalodon? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "ro": "ce ai azi pe masă? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "lv": "kas šodien uz tava galda? 🍐\n#art #paintings #stilllife #arthistory #slowliving",
+  "cs": "co máš dnes na stole? 🍐\n#art #paintings #stilllife #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Deep in a Wave",
+  "url": "https://www.tiktok.com/music/Deep-in-a-Wave-7080777625089690414"
+ },
+ "oeuvres": {
+  "images/oeuvres/fantin-fleurs-fruits.jpg": {
+   "musee": "The Met",
+   "id": "436293",
+   "titre": "Still Life with Flowers and Fruit",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1866",
+   "url": "https://www.metmuseum.org/art/collection/search/436293"
+  },
+  "images/oeuvres/cezanne-pommes-poires.jpg": {
+   "musee": "The Met",
+   "id": "435883",
+   "titre": "Still Life with Apples and Pears",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1891–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435883"
+  },
+  "images/oeuvres/fantin-pensees.jpg": {
+   "musee": "The Met",
+   "id": "436294",
+   "titre": "Still Life with Pansies",
+   "artiste": "Henri Fantin-Latour",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436294"
+  },
+  "images/oeuvres/vollon-fromage.jpg": {
+   "musee": "The Met",
+   "id": "437916",
+   "titre": "Still Life with Cheese",
+   "artiste": "Antoine Vollon",
+   "date": "probably late 1870s",
+   "url": "https://www.metmuseum.org/art/collection/search/437916"
+  },
+  "images/oeuvres/renoir-figues.jpg": {
+   "musee": "The Met",
+   "id": "441104",
+   "titre": "Still Life with Flowers and Prickly Pears",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1885",
+   "url": "https://www.metmuseum.org/art/collection/search/441104"
+  }
+ },
+ "notes": "Full test (accroche jamais faite chez nous), famille « What … based on … » au format de @scilla2047 : les natures mortes, ce qu'il y a sur la table. Couverture : Fantin-Latour, Still Life with Flowers and Fruit (1866, Met 436293). Faits (visibles) : Still Life with Apples and Pears (Cézanne, ca. 1891–92, Met 435883) ; Still Life with Pansies (Fantin-Latour, 1874, Met 436294), des pensées en pots et des pommes ; Still Life with Cheese (Vollon, probablement fin des années 1870, Met 437916), un fromage, un grand bol, des tomates ; Still Life with Flowers and Prickly Pears (Renoir, ca. 1885, Met 441104), des fleurs dans un vase et des figues de Barbarie sur un linge. Slide Artura (3, sur 5) : Fantin-Latour avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/fantin-fleurs-fruits.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {what's on the table}"
+   },
+   "de": {
+    "titre": "Was dir ein Gemälde sagt, je nachdem {was auf dem Tisch liegt}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau te dit selon {ce qu'il y a sur la table}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un dipinto in base a {cosa c'è sul tavolo}"
+   },
+   "es": {
+    "titre": "Lo que te dice un cuadro según {lo que hay en la mesa}"
+   },
+   "pt-BR": {
+    "titre": "O que um quadro te diz dependendo do {que está na mesa}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt op basis van {wat er op tafel staat}"
+   },
+   "pl": {
+    "titre": "Co mówi ci obraz w zależności od tego, {co jest na stole}"
+   },
+   "tr": {
+    "titre": "{Masada ne olduğuna} göre bir tablo sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori u zavisnosti od toga {šta je na stolu}"
+   },
+   "hu": {
+    "titre": "Mit mond egy festmény aszerint, {mi van az asztalon}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {ce e pe masă}"
+   },
+   "lv": {
+    "titre": "Ko glezna tev pasaka atkarībā no tā, {kas ir uz galda}"
+   },
+   "cs": {
+    "titre": "Co ti obraz řekne podle toho, {co je na stole}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cezanne-pommes-poires.jpg",
+   "en": {
+    "titre": "If it's fruit",
+    "texte": "It's about looking. Cézanne painted the same apples and pears again and again, and every time the table seems to tilt a little."
+   },
+   "de": {
+    "titre": "Wenn es Obst ist",
+    "texte": "Es geht ums Hinschauen. Cézanne hat immer wieder dieselben Äpfel und Birnen gemalt, und jedes Mal scheint der Tisch ein bisschen zu kippen."
+   },
+   "fr": {
+    "titre": "Si ce sont des fruits",
+    "texte": "C'est une histoire de regard. Cézanne a peint les mêmes pommes et les mêmes poires encore et encore, et à chaque fois la table semble pencher un peu."
+   },
+   "it": {
+    "titre": "Se c'è frutta",
+    "texte": "Parla di guardare. Cézanne ha dipinto le stesse mele e pere più e più volte, e ogni volta il tavolo sembra inclinarsi un po'."
+   },
+   "es": {
+    "titre": "Si es fruta",
+    "texte": "Va de mirar. Cézanne pintó las mismas manzanas y peras una y otra vez, y cada vez la mesa parece inclinarse un poco."
+   },
+   "pt-BR": {
+    "titre": "Se for fruta",
+    "texte": "É sobre olhar. Cézanne pintou as mesmas maçãs e peras várias e várias vezes, e em cada uma a mesa parece inclinar um pouquinho."
+   },
+   "nl": {
+    "titre": "Als het fruit is",
+    "texte": "Het gaat om kijken. Cézanne schilderde steeds weer dezelfde appels en peren, en elke keer lijkt de tafel een beetje te kantelen."
+   },
+   "pl": {
+    "titre": "Jeśli owoce",
+    "texte": "Chodzi o patrzenie. Cézanne malował w kółko te same jabłka i gruszki, a za każdym razem stół jakby lekko się przechylał."
+   },
+   "tr": {
+    "titre": "Meyveyse",
+    "texte": "Mesele bakmak. Cézanne aynı elmaları ve armutları tekrar tekrar resmetti ve her seferinde masa biraz yana yatıyor gibi."
+   },
+   "sr": {
+    "titre": "Ako je voće",
+    "texte": "Radi se o gledanju. Sezan je slikao iste jabuke i kruške iznova i iznova, i svaki put kao da se sto malo nagne."
+   },
+   "hu": {
+    "titre": "Ha gyümölcs",
+    "texte": "A nézésről szól. Cézanne újra és újra ugyanazokat az almákat és körtéket festette, és az asztal mindig kicsit megbillenni látszik."
+   },
+   "ro": {
+    "titre": "Dacă sunt fructe",
+    "texte": "E despre privit. Cézanne a pictat aceleași mere și pere iar și iar, și de fiecare dată masa pare să se încline puțin."
+   },
+   "lv": {
+    "titre": "Ja tie ir augļi",
+    "texte": "Tas ir par skatīšanos. Cézanne atkal un atkal gleznoja tos pašus ābolus un bumbierus, un katru reizi galds šķiet mazliet sasvēries."
+   },
+   "cs": {
+    "titre": "Když je to ovoce",
+    "texte": "Jde o dívání. Cézanne maloval pořád dokola stejná jablka a hrušky a stůl se pokaždé trochu naklání."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/fantin-pensees.jpg",
+   "en": {
+    "titre": "If it's flowers",
+    "texte": "It's about time. Fantin-Latour painted his pansies at their freshest, and pansies never stay that way for long. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Wenn es Blumen sind",
+    "texte": "Es geht um Zeit. Fantin-Latour hat seine Stiefmütterchen gemalt, als sie am frischesten waren. Und so bleiben sie nie lange. Mit Artura schaue ich mir jeden Tag ein Gemälde an, und jetzt fallen mir überall Details auf."
+   },
+   "fr": {
+    "titre": "Si ce sont des fleurs",
+    "texte": "C'est une histoire de temps. Fantin-Latour a peint ses pensées au sommet de leur fraîcheur, et ça ne dure jamais longtemps. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Se ci sono fiori",
+    "texte": "Parla del tempo. Fantin-Latour ha dipinto le sue viole del pensiero nel loro momento più fresco, e non restano mai così a lungo. Guardo un dipinto al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Si son flores",
+    "texte": "Va del tiempo. Fantin-Latour pintó sus pensamientos en su momento más fresco, y eso nunca dura mucho. Miro un cuadro al día en Artura, y ahora veo detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Se forem flores",
+    "texte": "É sobre o tempo. Fantin-Latour pintou seus amores-perfeitos no auge do frescor, e eles nunca ficam assim por muito tempo. Olho um quadro por dia no Artura, e agora vejo detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Als het bloemen zijn",
+    "texte": "Het gaat om tijd. Fantin-Latour schilderde zijn viooltjes op hun allerfrist, en zo blijven viooltjes nooit lang. Ik bekijk elke dag één schilderij op Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Jeśli kwiaty",
+    "texte": "Chodzi o czas. Fantin-Latour namalował swoje bratki w pełni świeżości, a bratki nigdy nie zostają takie na długo. W aplikacji Artura oglądam jeden obraz dziennie i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Çiçekse",
+    "texte": "Mesele zaman. Fantin-Latour hercai menekşelerini en taze hâlleriyle resmetti ve hercai menekşeler o hâlde hiç uzun kalmaz. Artura uygulamasında her gün bir tabloya bakıyorum, artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ako je cveće",
+    "texte": "Radi se o vremenu. Fanten-Latur je naslikao svoje maćuhice dok su najsvežije, a maćuhice nikad dugo ne ostaju takve. U aplikaciji Artura gledam jednu sliku dnevno i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Ha virág",
+    "texte": "Az időről szól. Fantin-Latour a legfrissebb pillanatukban festette meg az árvácskáit, és az árvácska sosem marad sokáig ilyen. Az Artura alkalmazásban minden nap megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Dacă sunt flori",
+    "texte": "E despre timp. Fantin-Latour și-a pictat panseluțele când erau cele mai proaspete, iar panseluțele nu rămân așa prea mult. În aplicația Artura mă uit la un tablou pe zi, iar acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Ja tie ir ziedi",
+    "texte": "Tas ir par laiku. Fantin-Latour uzgleznoja savas atraitnītes pašā svaigumā, un atraitnītes nekad ilgi tādas nepaliek. Lietotnē Artura es katru dienu skatos vienu gleznu, un tagad pamanu detaļas visur."
+   },
+   "cs": {
+    "titre": "Když jsou to květiny",
+    "texte": "Jde o čas. Fantin-Latour namaloval své macešky v nejčerstvější chvíli a macešky takové nikdy dlouho nezůstanou. V aplikaci Artura se každý den podívám na jeden obraz a teď si všímám detailů všude."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vollon-fromage.jpg",
+   "en": {
+    "titre": "If it's food",
+    "texte": "It's about sharing. Vollon painted a big wedge of cheese, a bowl and a few tomatoes, ready for whoever sits down."
+   },
+   "de": {
+    "titre": "Wenn es Essen ist",
+    "texte": "Es geht ums Teilen. Vollon hat ein großes Stück Käse, eine Schüssel und ein paar Tomaten gemalt, bereit für alle, die sich dazusetzen."
+   },
+   "fr": {
+    "titre": "Si c'est à manger",
+    "texte": "C'est une histoire de partage. Vollon a peint une grosse part de fromage, un bol et quelques tomates, prêts pour qui passe à table."
+   },
+   "it": {
+    "titre": "Se c'è da mangiare",
+    "texte": "Parla di condivisione. Vollon ha dipinto una grossa fetta di formaggio, una ciotola e qualche pomodoro, pronti per chiunque si sieda."
+   },
+   "es": {
+    "titre": "Si es comida",
+    "texte": "Va de compartir. Vollon pintó una gran cuña de queso, un cuenco y unos tomates, listos para quien se siente."
+   },
+   "pt-BR": {
+    "titre": "Se for comida",
+    "texte": "É sobre dividir. Vollon pintou um pedaço enorme de queijo, uma tigela e alguns tomates, prontos para quem sentar."
+   },
+   "nl": {
+    "titre": "Als het eten is",
+    "texte": "Het gaat om delen. Vollon schilderde een flinke punt kaas, een kom en een paar tomaten, klaar voor wie aanschuift."
+   },
+   "pl": {
+    "titre": "Jeśli jedzenie",
+    "texte": "Chodzi o dzielenie się. Vollon namalował wielki klin sera, miskę i kilka pomidorów, gotowe dla każdego, kto usiądzie."
+   },
+   "tr": {
+    "titre": "Yemekse",
+    "texte": "Mesele paylaşmak. Vollon kocaman bir dilim peynir, bir kâse ve birkaç domates resmetti; masaya kim oturursa onun için hazır."
+   },
+   "sr": {
+    "titre": "Ako je hrana",
+    "texte": "Radi se o deljenju. Volon je naslikao veliko parče sira, činiju i nekoliko paradajza, spremne za svakoga ko sedne."
+   },
+   "hu": {
+    "titre": "Ha étel",
+    "texte": "A megosztásról szól. Vollon egy nagy szelet sajtot, egy tálat és pár paradicsomot festett, készen arra, aki leül."
+   },
+   "ro": {
+    "titre": "Dacă e mâncare",
+    "texte": "E despre împărțit. Vollon a pictat o bucată mare de brânză, un bol și câteva roșii, gata pentru cine se așază la masă."
+   },
+   "lv": {
+    "titre": "Ja tas ir ēdiens",
+    "texte": "Tas ir par dalīšanos. Vollon uzgleznoja lielu siera šķēli, bļodu un dažus tomātus, gatavus tam, kurš apsēdīsies."
+   },
+   "cs": {
+    "titre": "Když je to jídlo",
+    "texte": "Jde o sdílení. Vollon namaloval velký klín sýra, misku a pár rajčat, připravené pro toho, kdo si přisedne."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-figues.jpg",
+   "en": {
+    "titre": "If it's everything",
+    "texte": "It's about joy. Renoir crowded the table with flowers and prickly pears, as if he couldn't choose."
+   },
+   "de": {
+    "titre": "Wenn alles da ist",
+    "texte": "Es geht um Freude. Renoir hat den Tisch mit Blumen und Kaktusfeigen vollgepackt, als könnte er sich nicht entscheiden."
+   },
+   "fr": {
+    "titre": "Si c'est un peu de tout",
+    "texte": "C'est une histoire de joie. Renoir a couvert la table de fleurs et de figues de Barbarie, comme s'il n'arrivait pas à choisir."
+   },
+   "it": {
+    "titre": "Se c'è di tutto",
+    "texte": "Parla di gioia. Renoir ha riempito il tavolo di fiori e fichi d'India, come se non riuscisse a scegliere."
+   },
+   "es": {
+    "titre": "Si hay de todo",
+    "texte": "Va de alegría. Renoir llenó la mesa de flores y higos chumbos, como si no pudiera elegir."
+   },
+   "pt-BR": {
+    "titre": "Se tiver de tudo",
+    "texte": "É sobre alegria. Renoir lotou a mesa de flores e figos-da-índia, como se não conseguisse escolher."
+   },
+   "nl": {
+    "titre": "Als het alles is",
+    "texte": "Het gaat om plezier. Renoir propte de tafel vol bloemen en cactusvijgen, alsof hij niet kon kiezen."
+   },
+   "pl": {
+    "titre": "Jeśli wszystko",
+    "texte": "Chodzi o radość. Renoir zastawił stół kwiatami i opuncjami, jakby nie mógł się zdecydować."
+   },
+   "tr": {
+    "titre": "Her şeyse",
+    "texte": "Mesele neşe. Renoir masayı çiçekler ve kaktüs incirleriyle doldurdu, sanki seçemiyormuş gibi."
+   },
+   "sr": {
+    "titre": "Ako je sve",
+    "texte": "Radi se o radosti. Renoar je natrpao sto cvećem i plodovima opuncije, kao da nije mogao da izabere."
+   },
+   "hu": {
+    "titre": "Ha minden",
+    "texte": "Az örömről szól. Renoir telezsúfolta az asztalt virágokkal és fügekaktusz-termésekkel, mintha nem tudott volna választani."
+   },
+   "ro": {
+    "titre": "Dacă e de toate",
+    "texte": "E despre bucurie. Renoir a umplut masa cu flori și smochine de cactus, de parcă n-ar fi putut alege."
+   },
+   "lv": {
+    "titre": "Ja tur ir viss",
+    "texte": "Tas ir par prieku. Renoir piekrāva galdu ar ziediem un opuncijām, it kā nespētu izvēlēties."
+   },
+   "cs": {
+    "titre": "Když je tam všechno",
+    "texte": "Jde o radost. Renoir zaplnil stůl květinami a opunciemi, jako by se nemohl rozhodnout."
+   }
+  }
+ ],
+ "type_bleo": "full_test"
+}

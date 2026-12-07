@@ -1,0 +1,297 @@
+{
+ "post_id": "7700620281760533792",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "top 5 habits to ruin your 20s"
+     ],
+     "texte": "top 5 habits to ruin your 20s"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(harsh truth)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_10f0a45b.jpg",
+      "boite": [
+       0,
+       500,
+       1888,
+       1590
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "always wait until you feel motivated"
+     ],
+     "texte": "always [[wait until you feel motivated]]"
+    },
+    "T2": {
+     "en": [
+      "why go to the gym when you're tired?",
+      "why study when you're not in the mood?"
+     ],
+     "texte": "[[why go to the gym]] when you're tired? [[why study]] when you're not in the mood?"
+    },
+    "T3": {
+     "en": [
+      "wait for the day you finally feel",
+      "like it. it'll come eventually.",
+      "probably tomorrow"
+     ],
+     "texte": "wait for the day you finally [[feel like it]]. it'll come eventually. probably [[tomorrow]]"
+    },
+    "T4": {
+     "en": [
+      "and if it never comes, at least",
+      "you never had to do anything",
+      "hard!"
+     ],
+     "texte": "and if it never comes, [[at least you never had to do anything hard!]]"
+    },
+    "T5": {
+     "en": [
+      "your dreams weren't worth it",
+      "anyway"
+     ],
+     "texte": "[[your dreams weren't worth it anyway]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_158a0bb0.jpg",
+      "boite": [
+       0,
+       150,
+       1760,
+       2200
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "keep skipping slides instead of",
+      "reading"
+     ],
+     "texte": "[[keep skipping slides]] instead of reading"
+    },
+    "T1b": {
+     "en": [
+      "why read the actual text when you can just look at",
+      "the headings and swipe?"
+     ],
+     "texte": "[[why read]] the actual text when you can just look at the headings and swipe?"
+    },
+    "T2": {
+     "en": [
+      "train your brain to",
+      "only read the",
+      "headline and",
+      "move on"
+     ],
+     "texte": "train your brain to [[only read the headline]] and move on"
+    },
+    "T3": {
+     "en": [
+      "most people won't even read this part, just keep",
+      "reading headlines and being misinformed!"
+     ],
+     "texte": "most people won't even read this part, just [[keep reading headlines and being misinformed!]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never read a book"
+     ],
+     "texte": "[[never read a book]]"
+    },
+    "T2": {
+     "en": [
+      "books are long, slow and boring"
+     ],
+     "texte": "books are [[long]], [[slow]] and [[boring]]"
+    },
+    "T3": {
+     "en": [
+      "why read 300 pages when",
+      "someone on tiktok can",
+      "summarise it in 30 seconds?"
+     ],
+     "texte": "why read 300 pages when some random video can [[summarise it in 30 seconds?]]"
+    },
+    "T4": {
+     "en": [
+      "let your attention span",
+      "shrink until even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "let your [[attention span]] shrink until [[even a 2 minute video feels too long]]"
+    },
+    "T5": {
+     "en": [
+      "or do what i did and get this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "texte": "or do what i did: [[a book by the bed]], and [[the Sophia app]] when i grab my phone anyway"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat whatever you want"
+     ],
+     "texte": "eat [[whatever you want]]"
+    },
+    "T2": {
+     "en": [
+      "fast food for lunch, sugar for energy, energy drinks to",
+      "stay awake. you're young, your body can handle it"
+     ],
+     "texte": "fast food for lunch, sugar for energy, [[energy drinks]] to stay awake. [[you're young, your body can handle it]]"
+    },
+    "T3": {
+     "en": [
+      "then wonder why you're",
+      "tired all the time"
+     ],
+     "texte": "then wonder why you're tired all the time"
+    },
+    "T4": {
+     "en": [
+      "it's probably just your",
+      "sleep, right?"
+     ],
+     "texte": "it's [[probably just your sleep, right?]]"
+    },
+    "T5": {
+     "en": [
+      "it's not like what you",
+      "eat affects your mood,",
+      "energy, focus and",
+      "discipline!"
+     ],
+     "texte": "it's not like what you eat affects your [[mood]], [[energy]], [[focus]] and [[discipline!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spend every paycheck"
+     ],
+     "texte": "spend [[every paycheck]]"
+    },
+    "T2": {
+     "en": [
+      "you only live once, so buy the clothes, the takeaway, the",
+      "new phone"
+     ],
+     "texte": "[[you only live once]], so buy the clothes, the takeaway, the new phone"
+    },
+    "T3": {
+     "en": [
+      "saving is for boring people, future",
+      "you can deal with it"
+     ],
+     "texte": "[[saving is for boring people]], future you can deal with it"
+    },
+    "T4": {
+     "en": [
+      "the money you waste in your 20s",
+      "is the money that could give you",
+      "freedom in your 30s"
+     ],
+     "texte": "the money you waste in your 20s is the money that could give you freedom in your 30s"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

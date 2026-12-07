@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
+import type { PodzModeles } from "./api";
 import type { CarteLabel, CompteBible } from "./moodboard";
 import type { Proposition } from "./propositions";
 import type { DonneesSources, SourceBible } from "./sources";
@@ -27,6 +28,9 @@ const sujets = vi.hoisted(() => ({
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...sujets }));
 const suivi = vi.hoisted(() => ({ lireSuiviImport: vi.fn(async () => ({ suivis: [], journalDisponible: true, lu: Date.now() })) }));
 vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiviImport")>()), ...suivi }));
+// Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.
+const modeles = vi.hoisted(() => ({ lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn() }));
+vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
 
 import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
 import { DialogueAjout } from "./DialoguesBible";
@@ -128,6 +132,7 @@ describe("page Bible", () => {
     api.changerEtape.mockResolvedValue(undefined);
     src.lireSources.mockResolvedValue(donnees());
     prop.lirePropositions.mockResolvedValue([]);
+    modeles.lireModelesPodz.mockResolvedValue([]);
   });
 
   it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {
@@ -615,6 +620,38 @@ describe("page Bible", () => {
     fireEvent.change(screen.getByLabelText("Rechercher"), { target: { value: "etude" } });
     expect(screen.getByText("@etude")).toBeInTheDocument();
     expect(screen.queryByText("@chiara")).toBeNull();
+  });
+
+  it("comptes modèles des podz : la tuile dit de quels podz son compte est le modèle ; « Compte modèle d'un podz… » dans son menu ; « Comptes modèles » en haut", async () => {
+    let base: PodzModeles[] = [
+      { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["compte.un"] },
+      { slug: "remakes_kaja", nom: "Remakes @kaja.learn (Sophia)", modeles: ["kaja.learn", "compte.un"] },
+    ];
+    modeles.lireModelesPodz.mockImplementation(async () => base);
+    modeles.changerModelePodz.mockImplementation(async (pod: string, c: string) => {
+      base = base.map((p) => (p.slug === pod ? { ...p, modeles: [...p.modeles, c] } : p));
+      return base.find((p) => p.slug === pod)!.modeles;
+    });
+    api.lireComptes.mockResolvedValue([compte({}), compte({ id: "c2", handle: "compte.deux" })]);
+    rendre();
+    expect(await screen.findByTestId("modele-compte.un")).toHaveTextContent("modèle de Remakes @fathom0g (Sophia), Remakes @kaja.learn (Sophia)");
+    expect(screen.queryByTestId("modele-compte.deux")).toBeNull();
+
+    const tuile = screen.getByText(/compte\.deux/).closest("[data-compte]") as HTMLElement;
+    fireEvent.click(dansMenu(tuile, "Compte modèle d'un podz…"));
+    const fenetre = await screen.findByRole("dialog");
+    expect(within(fenetre).getByRole("heading", { name: "Compte modèle d'un podz" })).toBeInTheDocument();
+    fireEvent.change(within(fenetre).getByLabelText("Podz"), { target: { value: "remakes_kaja" } });
+    fireEvent.click(within(fenetre).getByRole("button", { name: "Ajouter" }));
+    await waitFor(() => expect(modeles.changerModelePodz).toHaveBeenCalledWith("remakes_kaja", "compte.deux", "ajouter"));
+    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts seront relevés en entier au relevé suivant.");
+    expect(await screen.findByTestId("modele-compte.deux")).toHaveTextContent("modèle de Remakes @kaja.learn (Sophia)");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+
+    fireEvent.click(screen.getByRole("button", { name: "Comptes modèles" }));
+    const liste = await screen.findByTestId("modeles-podz");
+    expect([...liste.querySelectorAll<HTMLElement>("[data-podz]")].map((l) => l.dataset.podz)).toEqual(["remakes_fathom", "remakes_kaja"]);
+    expect(within(liste.querySelector<HTMLElement>('[data-podz="remakes_kaja"]')!).getAllByRole("link").map((a) => a.textContent)).toEqual(["@kaja.learn", "@compte.un", "@compte.deux"]);
   });
 
   it("« Fusionner » verse un label dans un autre (même déjà créé), confirmé avant, et s'annule depuis le message", async () => {

@@ -1,0 +1,598 @@
+{
+ "id": "rc-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+  "vues": 1300000,
+  "publie_le": "2026-08-27",
+  "accroche": "Lunes"
+ },
+ "titre": {
+  "es": "una semana de comidas sanas",
+  "en": "a week of healthy meals",
+  "hu": "egy hét egészséges étkezés",
+  "sr": "nedelja zdravih obroka",
+  "it": "una settimana di pasti sani",
+  "ro": "o săptămână de mese sănătoase",
+  "pt-BR": "uma semana de refeições saudáveis"
+ },
+ "legendes": {
+  "es": "una semana de comidas sanas y fáciles 🥗\n\n#recetassanas #comidasaludable #ideasdecomida #mealprep #altoenproteina",
+  "en": "a week of easy healthy meals 🥗\n\n#healthyrecipes #mealideas #mealprep #highprotein #eatclean",
+  "hu": "egy hét könnyű, egészséges étkezés 🥗\n\n#egeszseges #receptek #etelotletek #mealprep #feherje",
+  "sr": "nedelja lakih i zdravih obroka 🥗\n\n#zdravahrana #recepti #idejezaobrok #mealprep #proteini",
+  "it": "una settimana di pasti sani e facili 🥗\n\n#ricettesane #mangiaresano #ideepasti #mealprep #proteine",
+  "ro": "o săptămână de mese sănătoase și simple 🥗\n\n#retete #mancaresanatoasa #ideidemancare #mealprep #proteine",
+  "pt-BR": "uma semana de refeições saudáveis e fáceis 🥗\n\n#receitas #comidasaudavel #ideiasderefeicao #mealprep #proteina"
+ },
+ "musique": {
+  "titre": "club.bichota_",
+  "url": "https://www.tiktok.com/music/club-7671215508712360711"
+ },
+ "notes": "Remake de son 2e post le plus vu (@recetassaludables_3, 1,3 M vues, 27/08, 7 slides : une assiette par jour, du lundi au dimanche), SANS IA : ses 7 photos au pixel près, ses jours (TikTok blanc cerné de noir) effacés par la retouche « lettres » et réécrits dans les 7 langues. Sa semaine a déjà un dimanche : la slide Calyra AJOUTÉE à la fin est « Mi truco » (une assiette de saumon de la banque, la vraie capture, libellés traduits), dans son style TikTok. ÉTAT 06/12 : PAS LIVRÉ. Ses jours sont effacés proprement partout sauf « Miércoles » (slide 3), posé sur le bord moucheté d'une assiette bleu foncé : la retouche y laisse deux plaques lisses aux bouts du mot (sans le grain de l'assiette) ; la recopie est impossible (bois au-dessus, saucisse en dessous). À refaire avec une retouche qui garde le grain.",
+ "images": {
+  "images/source/7678719572928630023/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 1
+  },
+  "images/source/7678719572928630023/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 2
+  },
+  "images/source/7678719572928630023/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 3
+  },
+  "images/source/7678719572928630023/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 4
+  },
+  "images/source/7678719572928630023/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 5
+  },
+  "images/source/7678719572928630023/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 6
+  },
+  "images/source/7678719572928630023/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7678719572928630023",
+   "slide": 7
+  },
+  "images/banque/saumon-deux.jpg": {
+   "source": "banque",
+   "banque": "6d99359b-1fe2-4047-ad00-7b4b3cb3ac14"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7678719572928630023/1.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      330,
+      95,
+      420,
+      100
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Lunes"
+   },
+   "en": {
+    "j": "Monday"
+   },
+   "hu": {
+    "j": "Hétfő"
+   },
+   "sr": {
+    "j": "Ponedeljak"
+   },
+   "it": {
+    "j": "Lunedì"
+   },
+   "ro": {
+    "j": "Luni"
+   },
+   "pt-BR": {
+    "j": "Segunda"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/2.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      330,
+      105,
+      420,
+      105
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Martes"
+   },
+   "en": {
+    "j": "Tuesday"
+   },
+   "hu": {
+    "j": "Kedd"
+   },
+   "sr": {
+    "j": "Utorak"
+   },
+   "it": {
+    "j": "Martedì"
+   },
+   "ro": {
+    "j": "Marți"
+   },
+   "pt-BR": {
+    "j": "Terça"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/3.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      300,
+      42,
+      480,
+      100
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Miércoles"
+   },
+   "en": {
+    "j": "Wednesday"
+   },
+   "hu": {
+    "j": "Szerda"
+   },
+   "sr": {
+    "j": "Sreda"
+   },
+   "it": {
+    "j": "Mercoledì"
+   },
+   "ro": {
+    "j": "Miercuri"
+   },
+   "pt-BR": {
+    "j": "Quarta"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/4.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      340,
+      95,
+      400,
+      95
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Jueves"
+   },
+   "en": {
+    "j": "Thursday"
+   },
+   "hu": {
+    "j": "Csütörtök"
+   },
+   "sr": {
+    "j": "Četvrtak"
+   },
+   "it": {
+    "j": "Giovedì"
+   },
+   "ro": {
+    "j": "Joi"
+   },
+   "pt-BR": {
+    "j": "Quinta"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/5.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      340,
+      70,
+      400,
+      100
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Viernes"
+   },
+   "en": {
+    "j": "Friday"
+   },
+   "hu": {
+    "j": "Péntek"
+   },
+   "sr": {
+    "j": "Petak"
+   },
+   "it": {
+    "j": "Venerdì"
+   },
+   "ro": {
+    "j": "Vineri"
+   },
+   "pt-BR": {
+    "j": "Sexta"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/6.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      340,
+      30,
+      400,
+      100
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Sábado"
+   },
+   "en": {
+    "j": "Saturday"
+   },
+   "hu": {
+    "j": "Szombat"
+   },
+   "sr": {
+    "j": "Subota"
+   },
+   "it": {
+    "j": "Sabato"
+   },
+   "ro": {
+    "j": "Sâmbătă"
+   },
+   "pt-BR": {
+    "j": "Sábado"
+   }
+  },
+  {
+   "image": "images/source/7678719572928630023/7.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      310,
+      45,
+      460,
+      100
+     ],
+     "taille": 70,
+     "coupes": [
+      1080,
+      3000
+     ],
+     "efface": "masque",
+     "couleur": "lettres",
+     "gras": true
+    }
+   ],
+   "es": {
+    "j": "Domingo"
+   },
+   "en": {
+    "j": "Sunday"
+   },
+   "hu": {
+    "j": "Vasárnap"
+   },
+   "sr": {
+    "j": "Nedelja"
+   },
+   "it": {
+    "j": "Domenica"
+   },
+   "ro": {
+    "j": "Duminică"
+   },
+   "pt-BR": {
+    "j": "Domingo"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1440
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "src": "images/banque/saumon-deux.jpg"
+    },
+    {
+     "id": "j",
+     "type": "tiktok",
+     "box": [
+      370,
+      56,
+      340,
+      86
+     ],
+     "taille": 70
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      600,
+      250,
+      440,
+      900
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "tiktok",
+     "box": [
+      40,
+      1210,
+      1000,
+      190
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "Mi truco",
+    "s": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "My trick",
+    "s": "i snap my plate and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "A trükköm",
+    "s": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "Moj trik",
+    "s": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "Il mio trucco",
+    "s": "fotografo il piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "Trucul meu",
+    "s": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "Meu truque",
+    "s": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

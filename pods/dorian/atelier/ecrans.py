@@ -62,6 +62,15 @@ T={
 'ro':dict(foryou='Pentru tine',following='Urmăriți',science='Știință',titre='De ce visăm?',sous='Petreci cam șase ani din viață visând. Și uiți aproape tot.',team='Echipa Sophia',
    cat='ȘTIINȚĂ · ÎNTREBAREA 6 DIN 8',q=['Ce element, acumulat în','miezul unei stele masive,','îi anunță prăbușirea?'],opts=['Carbon','Hidrogen','Heliu','Fier'],
    fini='Curs terminat!',sci='Știință',xp='· 62 până la LVL 5',earned='+10 XP câștigate',like='Îmi place',follow='Urmărește Muhamm...'),
+'lv':dict(foryou='Tev',following='Seko',science='Zinātne',titre='Kāpēc mēs sapņojam?',sous='Apmēram sešus dzīves gadus tu pavadi sapņojot. Un gandrīz visu aizmirsti.',team='Sophia komanda',
+   cat='ZINĀTNE · 6. JAUTĀJUMS NO 8',q=['Kurš elements, uzkrājoties','masīvas zvaigznes kodolā,','vēsta par tās sabrukumu?'],opts=['Ogleklis','Ūdeņradis','Hēlijs','Dzelzs'],
+   fini='Kurss pabeigts!',sci='Zinātne',xp='· 62 līdz LVL 5',earned='+10 XP nopelnīti',like='Patīk',follow='Sekot Muhamm...'),
+'sk':dict(foryou='Pre teba',following='Sledované',science='Veda',titre='Prečo snívame?',sous='Snívaním strávíš asi šesť rokov života. A skoro všetko zabudneš.',team='Tím Sophia',
+   cat='VEDA · OTÁZKA 6 Z 8',q=['Ktorý prvok, hromadiaci sa','v jadre masívnej hviezdy,','ohlasuje jej kolaps?'],opts=['Uhlík','Vodík','Hélium','Železo'],
+   fini='Kurz dokončený!',sci='Veda',xp='· 62 do LVL 5',earned='+10 XP získaných',like='Páči sa mi',follow='Sledovať Muhamm...'),
+'cs':dict(foryou='Pro tebe',following='Sledované',science='Věda',titre='Proč sníme?',sous='Sněním strávíš asi šest let života. A skoro všechno zapomeneš.',team='Tým Sophia',
+   cat='VĚDA · OTÁZKA 6 Z 8',q=['Který prvek, hromadící se','v jádru hmotné hvězdy,','ohlašuje její kolaps?'],opts=['Uhlík','Vodík','Helium','Železo'],
+   fini='Kurz dokončen!',sci='Věda',xp='· 62 do LVL 5',earned='+10 XP získáno',like='Líbí se mi',follow='Sledovat Muhamm...'),
 }
 EN=T['en']
 def accueil(l):

@@ -15,7 +15,8 @@
   "pl": "strzały dopaminy, od prawdziwych po tanie #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
   "hu": "dopamin löketek, a valóditól az olcsóig #dopamin #mentalmaxxing #tierlist #önfejlesztés",
   "ro": "shot-uri de dopamină, de la cele reale la cele ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "image": {
@@ -38,7 +39,8 @@
    "pl": "tier list:",
    "hu": "tier list:",
    "ro": "tier list cu",
-   "sr": "tier lista:"
+   "sr": "tier lista:",
+   "hr": "tier lista:"
   },
   "gros": {
    "en": "Dopamine",
@@ -51,7 +53,8 @@
    "pl": "strzały",
    "hu": "dopamin",
    "ro": "shot-uri de",
-   "sr": "Dopamin"
+   "sr": "Dopamin",
+   "hr": "Dopamin"
   },
   "bas": {
    "en": "hits",
@@ -64,7 +67,8 @@
    "pl": "dopaminy",
    "hu": "löketek",
    "ro": "dopamină",
-   "sr": "udari"
+   "sr": "udari",
+   "hr": "udari"
   },
   "par_langue": {
    "ro": {
@@ -90,6 +94,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "hr": {
+    "image": {
+     "src": "7698939556371975431/5",
+     "boite": [
+      300,
+      400,
+      480,
+      520
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -104,7 +120,8 @@
   "pl": "udowodnij, że się mylę",
   "hu": "győzz meg az ellenkezőjéről",
   "ro": "dovedește-mi că greșesc",
-  "sr": "dokaži da grešim"
+  "sr": "dokaži da grešim",
+  "hr": "dokaži da griješim"
  },
  "pied": {
   "en": "which one is your daily hit?",
@@ -117,7 +134,8 @@
   "pl": "jaki jest twój codzienny strzał?",
   "hu": "mi a napi löketed?",
   "ro": "care e shot-ul tău zilnic?",
-  "sr": "koji je tvoj dnevni udar?"
+  "sr": "koji je tvoj dnevni udar?",
+  "hr": "koji je tvoj dnevni udar?"
  },
  "rangs": [
   {
@@ -135,7 +153,8 @@
     "pl": "zasłużony, trwały",
     "hu": "megérdemelt, tartós",
     "ro": "meritat, durează",
-    "sr": "zarađeno, traje"
+    "sr": "zarađeno, traje",
+    "hr": "zarađeno, traje"
    },
    "cases": [
     {
@@ -160,7 +179,8 @@
       "pl": "ciężki|trening",
       "hu": "kemény|edzés",
       "ro": "antrenament|greu",
-      "sr": "težak|trening"
+      "sr": "težak|trening",
+      "hr": "težak|trening"
      }
     },
     {
@@ -182,7 +202,8 @@
       "pl": "osiągnięty|cel",
       "hu": "elért|cél",
       "ro": "un obiectiv|atins",
-      "sr": "ostvaren|cilj"
+      "sr": "ostvaren|cilj",
+      "hr": "ostvaren|cilj"
      }
     },
     {
@@ -204,7 +225,8 @@
       "pl": "nauka|czegoś nowego",
       "hu": "tanulni|valami újat",
       "ro": "să înveți|ceva nou",
-      "sr": "učenje|veštine"
+      "sr": "učenje|veštine",
+      "hr": "učenje|vještine"
      }
     }
    ]
@@ -224,7 +246,8 @@
     "pl": "mocny",
     "hu": "erős",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "hr": "jako"
    },
    "cases": [
     {
@@ -246,7 +269,8 @@
       "pl": "słońce",
       "hu": "napfény",
       "ro": "soare",
-      "sr": "sunce"
+      "sr": "sunce",
+      "hr": "sunce"
      }
     },
     {
@@ -268,7 +292,8 @@
       "pl": "długi|spacer",
       "hu": "hosszú|séta",
       "ro": "o plimbare|lungă",
-      "sr": "duga šetnja"
+      "sr": "duga šetnja",
+      "hr": "duga šetnja"
      }
     },
     {
@@ -290,7 +315,8 @@
       "pl": "medytacja",
       "hu": "meditáció",
       "ro": "meditație",
-      "sr": "meditacija"
+      "sr": "meditacija",
+      "hr": "meditacija"
      }
     },
     {
@@ -312,7 +338,8 @@
       "pl": "dobra książka",
       "hu": "egy jó könyv",
       "ro": "o carte bună",
-      "sr": "dobra knjiga"
+      "sr": "dobra knjiga",
+      "hr": "dobra knjiga"
      }
     }
    ]
@@ -332,7 +359,8 @@
     "pl": "solidny",
     "hu": "stabil",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "hr": "solidno"
    },
    "cases": [
     {
@@ -354,7 +382,8 @@
       "pl": "muzyka",
       "hu": "zene",
       "ro": "muzică",
-      "sr": "muzika"
+      "sr": "muzika",
+      "hr": "glazba"
      }
     },
     {
@@ -376,7 +405,8 @@
       "pl": "dobre|śniadanie",
       "hu": "jó|reggeli",
       "ro": "un mic dejun|bun",
-      "sr": "dobar|doručak"
+      "sr": "dobar|doručak",
+      "hr": "dobar|doručak"
      }
     },
     {
@@ -398,7 +428,8 @@
       "pl": "szachy",
       "hu": "sakk",
       "ro": "șah",
-      "sr": "šah"
+      "sr": "šah",
+      "hr": "šah"
      }
     },
     {
@@ -420,7 +451,8 @@
       "pl": "drzemka",
       "hu": "szunyókálás",
       "ro": "un pui|de somn",
-      "sr": "dremka"
+      "sr": "dremka",
+      "hr": "drijemež"
      }
     }
    ]
@@ -440,7 +472,8 @@
     "pl": "pożyczony",
     "hu": "kölcsönzött",
     "ro": "împrumutat",
-    "sr": "na pozajmicu"
+    "sr": "na pozajmicu",
+    "hr": "na posudbu"
    },
    "cases": [
     {
@@ -462,7 +495,8 @@
       "pl": "espresso",
       "hu": "espresso",
       "ro": "espresso",
-      "sr": "espreso"
+      "sr": "espreso",
+      "hr": "espresso"
      }
     },
     {
@@ -484,7 +518,8 @@
       "pl": "serial",
       "hu": "egy sorozat",
       "ro": "un serial",
-      "sr": "serija"
+      "sr": "serija",
+      "hr": "serija"
      }
     },
     {
@@ -506,7 +541,8 @@
       "pl": "zakupy",
       "hu": "vásárlás",
       "ro": "shopping",
-      "sr": "šoping"
+      "sr": "šoping",
+      "hr": "šoping"
      }
     },
     {
@@ -528,7 +564,8 @@
       "pl": "stare|playlisty",
       "hu": "régi|playlistek",
       "ro": "playlisturi|vechi",
-      "sr": "stare plejliste"
+      "sr": "stare plejliste",
+      "hr": "stare playliste"
      }
     }
    ]
@@ -548,7 +585,8 @@
     "pl": "tani",
     "hu": "olcsó",
     "ro": "ieftin",
-    "sr": "jeftino"
+    "sr": "jeftino",
+    "hr": "jeftino"
    },
    "cases": [
     {
@@ -570,7 +608,8 @@
       "pl": "fast food",
       "hu": "fast food",
       "ro": "fast food",
-      "sr": "brza hrana"
+      "sr": "brza hrana",
+      "hr": "brza hrana"
      }
     },
     {
@@ -592,7 +631,8 @@
       "pl": "gamingowe|maratony",
       "hu": "gaming|maratonok",
       "ro": "maratoane|de gaming",
-      "sr": "gejming|maratoni"
+      "sr": "gejming|maratoni",
+      "hr": "gaming|maratoni"
      }
     },
     {
@@ -614,7 +654,8 @@
       "pl": "sprawdzanie|lajków",
       "hu": "lájkok|nézegetése",
       "ro": "să verifici|like-urile",
-      "sr": "provera|lajkova"
+      "sr": "provera|lajkova",
+      "hr": "provjera|lajkova"
      }
     },
     {
@@ -636,7 +677,8 @@
       "pl": "autoplay",
       "hu": "autoplay",
       "ro": "autoplay",
-      "sr": "autoplay"
+      "sr": "autoplay",
+      "hr": "autoplay"
      }
     }
    ]
@@ -657,7 +699,8 @@
    "pl": "wysysa cię",
    "hu": "lemerít",
    "ro": "te golește",
-   "sr": "crpi te"
+   "sr": "crpi te",
+   "hr": "crpi te"
   },
   "cases": [
    {
@@ -679,7 +722,8 @@
      "pl": "reels|bez końca",
      "hu": "végtelen reels",
      "ro": "reels|la nesfârșit",
-     "sr": "beskrajni rilsi"
+     "sr": "beskrajni rilsi",
+     "hr": "beskrajni reelsi"
     }
    },
    {
@@ -701,7 +745,8 @@
      "pl": "zakłady|online",
      "hu": "fogadási|appok",
      "ro": "aplicații|de pariuri",
-     "sr": "aplikacije za klađenje"
+     "sr": "aplikacije za klađenje",
+     "hr": "kladionice"
     }
    },
    {
@@ -723,7 +768,8 @@
      "pl": "scroll|o 3 w nocy",
      "hu": "scroll|hajnali 3-kor",
      "ro": "scroll|la 3 noaptea",
-     "sr": "skrolovanje u 3h"
+     "sr": "skrolovanje u 3h",
+     "hr": "skrolanje u 3h"
     }
    },
    {
@@ -745,7 +791,8 @@
      "pl": "twój wybór|(komentuj)",
      "hu": "a te ötleted|(kommenteld)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoj izbor|(komentar)"
+     "sr": "tvoj izbor|(komentar)",
+     "hr": "tvoj izbor|(komentar)"
     }
    }
   ]

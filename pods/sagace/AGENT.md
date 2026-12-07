@@ -29,7 +29,7 @@ rejette est validée toute seule 5 h après son dépôt.
 	- **Le croate** s'écrit en ijekavien (« vrijeme », « prije », « općenito ») avec des chaînes croates : jamais du serbe. **Le slovaque** n'est pas du tchèque (« ako », « prehľad ») : des chaînes slovaques ; une chaîne tchèque seulement s'il n'y a rien de sérieux en slovaque, et alors dans le titre natif de la chaîne. **Le suédois** et **le letton** ont peu de vidéos : prends la plus sérieuse en langue native, même à quelques milliers de vues.
 	- **Les textes** : l'accroche gardée mot pour mot en français, puis traduite comme un natif l'écrirait (pas mot à mot), même nombre de lignes et même couleurs sur la couverture, `cap` ajustés pour que les lignes tiennent. Les titres d'étape, le temps et la carte Sophia sont traduits de même.
 	- **Les vidéos YouTube** : **une vraie vidéo native par langue** (une chaîne de cette langue, titre natif), jamais une vidéo doublée ou au titre traduit par la chaîne (« Comment gérer votre argent comme le top 1 % » de Mark Tilbury : non). `npm run youtube -- "…" --langue de` cherche dans la langue (YouTube de la région : en/US, de/DE, it/IT, pt-BR/BR, tr/TR, ro/RO, cs/CZ, hu/HU, el/GR, sr/RS, es/ES, es-419/MX, pl/PL, sk/SK, hr/HR, sv/SE, lv/LV, bg/BG, fi/FI, lt/LT ; vues et dates au format de l'appli dans chaque langue) et `--id <id> --langue de` écrit le bloc `video` au format de l'appli dans cette langue.
-- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un remake
 
@@ -149,10 +149,10 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 ## L'ordre de travail
 
-1. **Les posts du manifeste au statut `a_faire`**, de haut en bas (du plus vu au moins vu).
+1. **Les posts prouvés à refaire** (`npm run boite`, les récents qui ont marché d'abord ; règle du 6/12), dont **les posts du manifeste au statut `a_faire`**, de haut en bas (du plus vu au moins vu).
 	- Un post livré passe à `fait`, avec l'id et la livraison dans `motif`.
 	- Ses compétences sont dans `competences` (lues le 15/11). Ses formats « vidéos à absolument voir » n'ont pas de titre d'étape : écris-en un dans son style (« LA SOLITUDE », « ARRÊTER / UNE ADDICTION »).
-2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : il recycle ses accroches avec d'autres compétences (« Compétence 10/10 à apprendre avant 20 ans » deux fois) ; fais pareil sur les familles qui ont gagné chez nous (autres compétences, autres vidéos, autre version de la carte Sophia). Les full tests de la jauge passent avant (`pods/ROUTINE.md` §5.2).
+2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : il recycle ses accroches avec d'autres compétences (« Compétence 10/10 à apprendre avant 20 ans » deux fois) ; fais pareil sur les familles qui ont gagné chez nous (autres compétences, autres vidéos, autre version de la carte Sophia). Les full tests viennent en dernier, seulement quand il ne reste plus de post prouvé à refaire (`pods/ROUTINE.md`, la règle du 6/12).
 3. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles

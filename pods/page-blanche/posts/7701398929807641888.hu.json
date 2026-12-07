@@ -1,0 +1,250 @@
+{
+ "post_id": "7701398929807641888",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to become",
+      "dangerously overeducated"
+     ],
+     "fr": "10/10 habitudes pour en savoir dangereusement trop",
+     "texte": "10/10 szokás, hogy veszélyesen művelt legyél"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience approved)"
+     ],
+     "fr": "(la science est d'accord)",
+     "texte": "(az idegtudomány szerint)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_231891fe.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop watching youtube while eating"
+     ],
+     "fr": "[[arrête youtube]] pendant les repas",
+     "texte": "[[ne nézz youtube-ot]] evés közben"
+    },
+    "T2": {
+     "en": [
+      "not being able to eat without youtube is one of our",
+      "generation's worst habits, it rots your brain"
+     ],
+     "fr": "plus capable de manger sans youtube ? [[pire habitude de notre génération]], ça [[te grille le cerveau]]",
+     "texte": "ha youtube nélkül nem tudsz enni, az [[a generációnk egyik legrosszabb szokása]], [[tönkreteszi az agyad]]"
+    },
+    "T3": {
+     "en": [
+      "every boring moment",
+      "gets numbed with",
+      "content before you",
+      "learn to sit in it"
+     ],
+     "fr": "chaque temps mort est [[noyé sous le contenu]], t'apprends jamais à le supporter",
+     "texte": "minden unalmas pillanatot [[elnyom a tartalom]], mielőtt megtanulnád kibírni"
+    },
+    "T4": {
+     "en": [
+      "i know it's hard, but understand that having to watch",
+      "something while you eat is destroying your attention",
+      "span"
+     ],
+     "fr": "je sais que c'est dur, mais devoir regarder un truc pour manger, ça [[détruit ta capacité de concentration]]",
+     "texte": "tudom, hogy nehéz, de ha evés közben mindig nézned kell valamit, az [[tönkreteszi a figyelmedet]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read more than just the headings"
+     ],
+     "fr": "lis plus loin que [[les titres]]",
+     "texte": "ne csak [[a címeket]] olvasd el"
+    },
+    "T2": {
+     "en": [
+      "YOU! most people swipe through slideshows like",
+      "this and never read the actual text"
+     ],
+     "fr": "TOI ! la plupart des gens swipent ce genre de slides et [[lisent jamais le vrai texte]]",
+     "texte": "TE! a legtöbben átpörgetik az ilyen diákat, és [[soha nem olvassák el a szöveget]]"
+    },
+    "T3": {
+     "en": [
+      "skimming everything",
+      "trains your brain to grab",
+      "the headline and move",
+      "on"
+     ],
+     "fr": "survoler, ça habitue ton cerveau à [[lire le titre et zapper]]",
+     "texte": "a futó olvasás megtanítja az agyad, hogy [[címet lát, és már lapoz]]"
+    },
+    "T4": {
+     "en": [
+      "if you’re still reading",
+      "this, your attention",
+      "span is better than",
+      "most"
+     ],
+     "fr": "si tu lis encore ça, [[t'as plus d'attention que la moyenne]]",
+     "texte": "ha még mindig olvasod, [[jobban tudsz figyelni, mint a legtöbben]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "apprends [[au lieu de scroller]]",
+     "texte": "tanulj valamit [[görgetés helyett]]"
+    },
+    "T2": {
+     "en": [
+      "we are entering a LITERARY CRISIS. less people are",
+      "reading than ever before"
+     ],
+     "fr": "on entre dans une [[CRISE DE LA LECTURE]]. les gens n'ont [[jamais]] aussi peu lu",
+     "texte": "[[OLVASÁSI VÁLSÁG]] jön. az emberek [[soha nem]] olvastak ilyen keveset"
+    },
+    "T3": {
+     "en": [
+      "if you struggle with",
+      "doomscrolling"
+     ],
+     "fr": "si t'as du mal avec [[le doomscroll]]",
+     "texte": "ha rabja vagy a [[doomscrollnak]]"
+    },
+    "T4": {
+     "en": [
+      "i recommend this thing",
+      "that blocks tiktok until i",
+      "read a book for 20 minutes"
+     ],
+     "fr": "ce matin, [[l'appli Sophia]] au lieu des reels : pourquoi camus voit sisyphe heureux",
+     "texte": "ma reels helyett [[a Sophia app]] jött: miért olaszországban indult a reneszánsz"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop trying to win every single day"
+     ],
+     "fr": "arrête de vouloir [[gagner chaque jour]]",
+     "texte": "ne akarj [[minden nap nyerni]]"
+    },
+    "T2": {
+     "en": [
+      "aim to win 5 out of 7 days",
+      "and accept that 2 might be",
+      "messy"
+     ],
+     "fr": "vise [[5 jours sur 7]] et accepte que [[2 partent en vrille]]",
+     "texte": "legyen [[7-ből 5 jó nap]], és [[2 lehet kaotikus]]"
+    },
+    "T3": {
+     "en": [
+      "you don't need 7 perfect",
+      "days a week to be",
+      "disciplined"
+     ],
+     "fr": "la discipline, ça demande pas [[7 jours parfaits sur 7]]",
+     "texte": "nem kell [[heti 7 tökéletes nap]] a fegyelemhez"
+    },
+    "T4": {
+     "en": [
+      "one bad day is normal,",
+      "letting it turn into a bad",
+      "week is a choice"
+     ],
+     "fr": "un mauvais jour, c'est normal. en faire [[une mauvaise semaine, c'est un choix]]",
+     "texte": "egy rossz nap normális, de hagyni, hogy [[rossz hét legyen belőle, az döntés]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "get up on the first alarm"
+     ],
+     "fr": "lève-toi [[à la 1re alarme]]",
+     "texte": "kelj fel [[az első ébresztőre]]"
+    },
+    "T2": {
+     "en": [
+      "snoozing 5 times means your first decision of the",
+      "day is quitting"
+     ],
+     "fr": "[[snoozer 5 fois]], c'est commencer ta journée [[en lâchant l'affaire]]",
+     "texte": "[[ha 5-ször szundizol]], a nap első döntésed [[a feladás]]"
+    },
+    "T3": {
+     "en": [
+      "put your phone across",
+      "the room so you have to",
+      "stand up to turn it off"
+     ],
+     "fr": "pose ton tel loin du lit, comme ça [[faut te lever]] pour l'éteindre",
+     "texte": "tedd a telód messzire, hogy [[fel kelljen kelned]] érte"
+    },
+    "T4": {
+     "en": [
+      "win the first fight of the",
+      "day, and every fight",
+      "after it gets a little",
+      "easier"
+     ],
+     "fr": "gagne le 1er combat du jour, et [[tous les suivants]] seront un peu plus simples",
+     "texte": "nyerd meg a nap első csatáját, és [[minden további]] egy kicsit könnyebb lesz"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

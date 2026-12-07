@@ -56,7 +56,7 @@ if (app.length !== 1) throw new Error(`${id} : une seule slide avec le logo d'Ar
 if (post.format !== "remake") throw new Error(`${id} : format « remake »`);
 if (app[0] === 0 || app[0] === post.slides.length - 1) throw new Error(`${id} : le conseil Artura n'est ni la couverture ni la dernière slide`);
 if (post.slides.length < 4 || post.slides.length > 15) throw new Error(`${id} : 4 à 15 slides, comme les siennes (trouvé ${post.slides.length})`);
-if (post.slides.reduce((n, s) => n + s.zones.filter((z) => z.type === "artura" || (z.type === "carte" && z.artura)).length, 0) !== 1) throw new Error(`${id} : un seul logo d'Artura dans le post`);
+if (post.slides.reduce((n, s) => n + s.zones.filter((z) => z.type === "artura" || ((z.type === "carte" || z.type === "carteC") && z.artura)).length, 0) !== 1) throw new Error(`${id} : un seul logo d'Artura dans le post`);
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
 const SON_POST = /^https:\/\/www\.tiktok\.com\/@coolgirllegacy\/photo\/\d+$/;
 const images = post.slides.map((s) => s.image);

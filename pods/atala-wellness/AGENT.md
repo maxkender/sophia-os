@@ -37,7 +37,7 @@ rejette est validée toute seule 5 h après son dépôt.
 	- les originaux d'avant le 24/11 se rattrapent avec `npm run livrer -- <id> --langues fr,de,it,hu,ro,el --complement` (`pods/ROUTINE.md` §5.5) ;
 	- la slide Atala suit `placement_atala` dans chaque langue, avec le mot pour « appli » (fr « une appli de coaching running comme Atala », de « eine Lauf-Coach-App wie Atala », it « un'app di coaching per la corsa come Atala », hu « egy futóedző app, mint az Atala », ro « o aplicație de antrenor de alergare ca Atala », el « μια εφαρμογή προπονητή τρεξίματος όπως η Atala ») ; la carte garde son nom de l'App Store en anglais (« Atala : AI Running Coach », « Reach your running goals »), « the app: » se traduit ;
 	- les textes allongent (de, hu, el) : `npm run rendu` refuse une colonne plus haute que la photo, raccourcis.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

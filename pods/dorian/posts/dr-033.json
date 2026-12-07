@@ -15,7 +15,8 @@
   "nl": "5 wetenschappelijke ideeën die echt verdomd moeilijk zijn",
   "pt-BR": "5 ideias da ciência difíceis pra c*ralho",
   "sv": "5 vetenskapliga idéer som är sjukt jävla svåra",
-  "hu": "5 tudományos ötlet, ami tényleg k*rva nehéz"
+  "hu": "5 tudományos ötlet, ami tényleg k*rva nehéz",
+  "sr": "5 naučnih ideja koje su stvarno j*beno teške"
  },
  "legendes": {
   "en": "#niche #science #physics #smarttok #lockedin",
@@ -25,7 +26,8 @@
   "nl": "#wetenschap #natuurkunde #kennis #leren",
   "pt-BR": "#ciência #física #conhecimento #aprender",
   "sv": "#vetenskap #fysik #kunskap #lärande",
-  "hu": "#tudomány #fizika #tudás #tanulás"
+  "hu": "#tudomány #fizika #tudás #tanulás",
+  "sr": "#nauka #fizika #znanje #zanimljivosti"
  },
  "musique": {
   "titre": "original sound - Spëāķèř",
@@ -74,6 +76,11 @@
     "titre": "5 tudományos ötlet, ami tényleg k*rva nehéz",
     "image": "images/cerveau-27.jpg",
     "legende": "(próbáld elmagyarázni)"
+   },
+   "sr": {
+    "titre": "5 naučnih ideja koje su stvarno j*beno teške",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(probaj da ih objasniš)"
    }
   },
   {
@@ -125,6 +132,12 @@
     "difficulte": "30/50",
     "texte": "einstein: az órák magasabban gyorsabban, nagy sebességnél lassabban járnak. a gps-műholdak órái naponta kb. 38 mikroszekundumot csúsznak, ezt korrigálni kell",
     "image": "images/satellite.jpg"
+   },
+   "sr": {
+    "titre": "Vreme teče različitom brzinom",
+    "difficulte": "30/50",
+    "texte": "ajnštajn: satovi idu brže na većoj visini, a sporije kad se brzo kreću. satovi gps satelita odstupaju oko 38 mikrosekundi dnevno i moraju da se ispravljaju",
+    "image": "images/satellite.jpg"
    }
   },
   {
@@ -175,6 +188,12 @@
     "titre": "Egyes végtelenek nagyobbak",
     "difficulte": "36/50",
     "texte": "georg cantor bebizonyította, hogy 0 és 1 között több szám van, mint ahány egész szám, pedig egyik lista sem ér véget",
+    "image": "images/miroirs.jpg"
+   },
+   "sr": {
+    "titre": "Neke beskonačnosti su veće",
+    "difficulte": "36/50",
+    "texte": "georg kantor je dokazao da između 0 i 1 ima više brojeva nego što ima celih brojeva, iako se oba spiska nikad ne završavaju",
     "image": "images/miroirs.jpg"
    }
   },
@@ -228,6 +247,12 @@
     "difficulte": "4/50",
     "texte": "10 perc, egy igazi professzor által írt lecke, aztán egy kvíz, hogy megmaradjon. tudomány fejfájás nélkül",
     "telephone": "quiz"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane u glavi. nauka objašnjena bez glavobolje",
+    "telephone": "quiz"
    }
   },
   {
@@ -278,6 +303,12 @@
     "titre": "Kvantum-összefonódás",
     "difficulte": "42/50",
     "texte": "mérj meg egy részecskét, és azonnal tudsz valamit a párjáról, bármilyen messze is van. einstein \"kísérteties távolhatásnak\" nevezte",
+    "image": "images/particules.jpg"
+   },
+   "sr": {
+    "titre": "Kvantna isprepletenost",
+    "difficulte": "42/50",
+    "texte": "izmeri jednu česticu i odmah znaš nešto o njenom paru, ma koliko daleko bili. ajnštajn je to zvao \"sablasno delovanje na daljinu\"",
     "image": "images/particules.jpg"
    }
   },
@@ -330,6 +361,12 @@
     "difficulte": "45/50",
     "texte": "egy zárt rendszerben a rendezetlenség mindig nőni hajlamos. egyes fizikusok szerint ezért halad az idő csak előre",
     "image": "images/sablier-cosmos.jpg"
+   },
+   "sr": {
+    "titre": "Entropija",
+    "difficulte": "45/50",
+    "texte": "nered u zatvorenom sistemu uvek teži da raste. neki fizičari misle da zato vreme ide samo napred",
+    "image": "images/sablier-cosmos.jpg"
    }
   },
   {
@@ -380,6 +417,12 @@
     "titre": "Gödel nemteljességi tétele",
     "difficulte": "49/50",
     "texte": "1931-ben kurt gödel bebizonyította, hogy minden ellentmondásmentes, számolni tudó matematikai rendszerben vannak igaz állítások, amelyeket sosem tud bizonyítani",
+    "image": "images/vieil-homme-livre.jpg"
+   },
+   "sr": {
+    "titre": "Gedelova nepotpunost",
+    "difficulte": "49/50",
+    "texte": "1931. kurt gedel je dokazao da svaki neprotivrečan sistem matematike koji ume osnovnu aritmetiku sadrži istinite tvrdnje koje nikad ne može da dokaže",
     "image": "images/vieil-homme-livre.jpg"
    }
   }

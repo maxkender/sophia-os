@@ -25,7 +25,7 @@ rejette est validée toute seule 5 h après son dépôt.
 	- Vérifie que chaque appli est sur l'App Store du pays (`https://itunes.apple.com/lookup?id=<id>&country=fr|es|it|tr`). Si une appli manque, remplace-la pour cette langue ou dis-le.
 	- Regarde la planche de chaque langue : une phrase plus longue que l'anglais laisse souvent un mot seul sur la dernière ligne, reformule-la.
 	- Exemple : `posts/ig-001.json` (« 4 applis que toute fille doit avoir », « 4 apps que toda chica necesita », « 4 app che ogni ragazza deve avere », « her kızın ihtiyacı olan 4 uygulama »).
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

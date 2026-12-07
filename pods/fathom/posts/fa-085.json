@@ -1,0 +1,148 @@
+{
+ "id": "fa-085",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7712116874443574550",
+  "vues": 217200
+ },
+ "titre": {
+  "en": "10/10 Brain Skills You Can Learn This Week"
+ },
+ "legendes": {
+  "en": "10/10 Brain Skills You Can Learn This Week #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta A, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (règle du 6/12, liste « Posts prouvés à refaire »), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BRAIN SKILLS YOU CAN",
+     [
+      {
+       "t": "LEARN THIS WEEK",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "REMEMBER",
+     "YOUR DREAMS"
+    ],
+    "video": {
+     "id": "GFIZvwSPevE",
+     "titre": "How to Remember Your Dreams",
+     "chaine": "Adam Savage’s Tested",
+     "vues": "65K views",
+     "date": "1 year ago",
+     "duree": "9:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJNRS5W3nnMhU5L_V3Nl2zqoJTh1POU3hrHSYYIzLCycE=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MEASURE DISTANCE",
+     "BY EYE"
+    ],
+    "video": {
+     "id": "0-zZ65MeMeU",
+     "titre": "Rule of Thumb - Distance  (  EASY !!! ). No  Math Needed",
+     "chaine": "yyyAlbert",
+     "vues": "3.8M views",
+     "date": "4 years ago",
+     "duree": "4:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSijjrkyzzRcsS78V4WB7e2FhRQsrASbmHcUqhZDHFOYY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "TRAIN YOUR BRAIN",
+     "IN 5 MINUTES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPOT",
+     "CHECKMATES"
+    ],
+    "video": {
+     "id": "iBZLU1FXhcI",
+     "titre": "6 Checkmate Patterns YOU MUST KNOW",
+     "chaine": "GothamChess",
+     "vues": "3.9M views",
+     "date": "5 years ago",
+     "duree": "21:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "READ",
+     "UPSIDE DOWN"
+    ],
+    "video": {
+     "id": "CDYjEHWL8so",
+     "titre": "Most people are not able to watch this Upside down",
+     "chaine": "Sowball",
+     "vues": "183K views",
+     "date": "5 years ago",
+     "duree": "0:33",
+     "avatar": "https://yt3.ggpht.com/kGXXynw4akdwE7_l7FLms0auMLixdI9s9ilpn1uEophHunFks8cqneherfthe2iAPBUwKBKNPA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CALCULATE ANY",
+     "DAY AND DATE"
+    ],
+    "video": {
+     "id": "714LTMNJy5M",
+     "titre": "How to Figure Out the Day of the Week For Any Date Ever",
+     "chaine": "Be Smart",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/vZZ2-IB7QjYxt-VQPzQyMVqxBQZVWaL-hYu1WsZLsMCtqH0ECwhCWfeMmMP-kPiQsNgES2nglA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

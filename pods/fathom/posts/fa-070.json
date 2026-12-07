@@ -9,7 +9,21 @@
   "de": "4 Hobbys für ein junges Gehirn",
   "it": "4 hobby per un cervello sempre giovane",
   "pt-BR": "4 hobbies que mantêm seu cérebro jovem",
-  "es-419": "4 pasatiempos que mantienen tu cerebro joven"
+  "es-419": "4 pasatiempos que mantienen tu cerebro joven",
+  "cs": "4 koníčky, které udrží tvůj mozek mladý",
+  "et": "4 hobi, mis hoiavad su aju noorena",
+  "fi": "4 harrastusta, jotka pitävät aivosi nuorina",
+  "hr": "4 hobija koji održavaju mozak mladim",
+  "hu": "4 hobbi, ami fiatalon tartja az agyad",
+  "lt": "4 pomėgiai, kurie palaiko jauną smegenų būklę",
+  "nl": "4 hobby's die je brein jong houden",
+  "no": "4 hobbyer som holder hjernen ung",
+  "pl": "4 hobby, które utrzymują mózg w młodości",
+  "ro": "4 hobby-uri care îți țin creierul tânăr",
+  "sl": "4 hobiji, ki ohranjajo možgane mlade",
+  "sr": "4 hobija koji održavaju mozak mladim",
+  "sv": "4 hobbyer som håller hjärnan ung",
+  "tr": "Beynini genç tutan 4 hobi"
  },
  "legendes": {
   "en": "4 Hobbies That Keep Your Brain Young #brainhealth #learnontiktok #selfimprovement",
@@ -18,13 +32,27 @@
   "de": "4 Hobbys für ein junges Gehirn #gehirn #lernenmittiktok #selbstverbesserung",
   "it": "4 hobby per un cervello sempre giovane #cervello #imparacontiktok #crescitapersonale",
   "pt-BR": "4 hobbies que mantêm seu cérebro jovem #cérebro #aprendanotiktok #desenvolvimentopessoal",
-  "es-419": "4 pasatiempos que mantienen tu cerebro joven #cerebro #aprendeentiktok #desarrollopersonal"
+  "es-419": "4 pasatiempos que mantienen tu cerebro joven #cerebro #aprendeentiktok #desarrollopersonal",
+  "cs": "4 koníčky, které udrží tvůj mozek mladý #dovednosti #seberozvoj #vzdělávání",
+  "et": "4 hobi, mis hoiavad su aju noorena #oskused #eneseareng #õppimine",
+  "fi": "4 harrastusta, jotka pitävät aivosi nuorina #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "4 hobija koji održavaju mozak mladim #vještine #osobnirazvoj #učenje",
+  "hu": "4 hobbi, ami fiatalon tartja az agyad #készségek #önfejlesztés #tanulás",
+  "lt": "4 pomėgiai, kurie palaiko jauną smegenų būklę #įgūdžiai #saviugda #mokymasis",
+  "nl": "4 hobby's die je brein jong houden #skills #zelfontwikkeling #leren",
+  "no": "4 hobbyer som holder hjernen ung #ferdigheter #selvutvikling #læring",
+  "pl": "4 hobby, które utrzymują mózg w młodości #umiejętności #rozwójosobisty #nauka",
+  "ro": "4 hobby-uri care îți țin creierul tânăr #abilități #dezvoltarepersonală #învățare",
+  "sl": "4 hobiji, ki ohranjajo možgane mlade #veščine #osebnarast #učenje",
+  "sr": "4 hobija koji održavaju mozak mladim #veštine #ličnirazvoj #učenje",
+  "sv": "4 hobbyer som håller hjärnan ung #färdigheter #självutveckling #lärande",
+  "tr": "Beynini genç tutan 4 hobi #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7378160940899994401"
  },
- "notes": "cta B. Déclinaison G1 de fa-057 (boîte BLEO du 15/11, ligne 5 : les lignes 3 et 4 ont eu un rattrapage aujourd'hui, refusées pour accroche voisine) : titre du parent mot pour mot (« 4 Hobbies That Keep Your Brain Young »), traductions du parent ; autres étapes (jonglage, grue en papier, skate), autre CTA, autre son (0671). Sophia à l'étape 3 comme le parent. Langues des comptes du label (7), vidéos natives par langue.",
+ "notes": "cta B. Déclinaison G1 de fa-057 (boîte BLEO du 15/11, ligne 5 : les lignes 3 et 4 ont eu un rattrapage aujourd'hui, refusées pour accroche voisine) : titre du parent mot pour mot (« 4 Hobbies That Keep Your Brain Young »), traductions du parent ; autres étapes (jonglage, grue en papier, skate), autre CTA, autre son (0671). Sophia à l'étape 3 comme le parent. Langues des comptes du label (7), vidéos natives par langue. 07/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (couverture de fa-057, jonglage et grue de fa-003, skate de fa-060), vidéos déjà choisies.",
  "slides": [
   {
    "type": "couverture",
@@ -147,6 +175,238 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "KONÍČKY, KTERÉ UDRŽÍ",
+     [
+      {
+       "t": "TVŮJ MOZEK MLADÝ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBI, MIS HOIAVAD",
+     [
+      {
+       "t": "SU AJU NOORENA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HARRASTUSTA, JOTKA PITÄVÄT",
+     [
+      {
+       "t": "AIVOSI NUORINA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJA KOJI ODRŽAVAJU",
+     [
+      {
+       "t": "MOZAK MLADIM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBI, AMI FIATALON",
+     [
+      {
+       "t": "TARTJA AZ AGYAD",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "POMĖGIAI, KURIE PALAIKO",
+     [
+      {
+       "t": "JAUNAS SMEGENIS",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY'S DIE JE",
+     [
+      {
+       "t": "BREIN JONG HOUDEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBYER SOM HOLDER",
+     [
+      {
+       "t": "HJERNEN UNG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY, KTÓRE UTRZYMUJĄ",
+     [
+      {
+       "t": "MÓZG W MŁODOŚCI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBY-URI CARE ÎȚI",
+     [
+      {
+       "t": "ȚIN CREIERUL TÂNĂR",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJI, KI OHRANJAJO",
+     [
+      {
+       "t": "MOŽGANE MLADE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBIJA KOJI ODRŽAVAJU",
+     [
+      {
+       "t": "MOZAK MLADIM",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "4",
+       "bronze": true
+      }
+     ],
+     "HOBBYER SOM HÅLLER",
+     [
+      {
+       "t": "HJÄRNAN UNG",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "BEYNİNİ GENÇ TUTAN",
+     [
+      {
+       "t": "4 HOBİ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -254,6 +514,216 @@
      "date": "hace 6 años",
      "duree": "8:45",
      "avatar": "https://yt3.ggpht.com/elHyVvjHmnAeI7WLzwIeFEh2m6tyHX9ahYThcNjr5m6k7DgU-dlT2M-E6QAquES0UcYtVf6_=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "ŽONGLUJ",
+     "SE TŘEMI MÍČKY"
+    ],
+    "video": {
+     "id": "gahv1_gS9jY",
+     "titre": "🤹‍♂️ Jak na žonglování se 3 & 2 míčky? To zvládneš! | FYFT.cz",
+     "chaine": "FYFT",
+     "vues": "46 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "11:21",
+     "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ŽONGLEERI",
+     "KOLME PALLIGA"
+    ],
+    "video": {
+     "id": "y5l90iP244g",
+     "titre": "KUIDAS ŽONGLEERIDA KOLME PALLIGA? | Athlete Peak",
+     "chaine": "Athlete Peak",
+     "vues": "1,5 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "3:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNppT8bDM_5NkyqK7jEOIkAOdXavFsMAWit1qZST6cLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "JONGLEERAA",
+     "KOLMELLA PALLOLLA"
+    ],
+    "video": {
+     "id": "ffXcLj8LxUw",
+     "titre": "Opi jongleeraus 5 minuutissa",
+     "chaine": "Herra Koskinen",
+     "vues": "20 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "5.47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lbu_wDMcdNttl1LUMm9RvD7EzQ_JDStyrbJ3zYr8msyYM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ŽONGLIRAJ",
+     "S TRI LOPTICE"
+    ],
+    "video": {
+     "id": "0eTqPkeaTPI",
+     "titre": "Kako Žonglirati Sa 3 Loptice?",
+     "chaine": "DakiMC",
+     "vues": "68 tis. pregleda",
+     "date": "prije 7 godina",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCTo2OptHGpxKfCm31FcG8rB52wT03jIJPmQLPkbvqmA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "ZSONGLŐRKÖDJ",
+     "HÁROM LABDÁVAL"
+    ],
+    "video": {
+     "id": "83Vs6KyqSzY",
+     "titre": "Tanulj Meg Zsonglőrködni 5 Perc Alatt! | Zsonglőrködés 3 Labdával",
+     "chaine": "Forzor",
+     "vues": "24 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "4:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpDzoDuCpPfbsRkLC-S-JdjatqK9QDF4B1y6DIB-ZB4w8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "ŽONGLIRUOK",
+     "TRIMIS KAMUOLIUKAIS"
+    ],
+    "video": {
+     "id": "dCYDZDlcO6g",
+     "titre": "Learn to JUGGLE 3 BALLS - Beginner Tutorial",
+     "chaine": "Taylor Tries",
+     "vues": "2,8 mln. peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOzROZXubZiy5eJJBW8B3zaYPN9Zkqd6TLUmUd1XMTwcY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "JONGLEER MET",
+     "DRIE BALLEN"
+    ],
+    "video": {
+     "id": "LgqP-xilWG4",
+     "titre": "Leren Jongleren met 3 Ballen | Tutorial | Circus-expert.nl | Balletjes",
+     "chaine": "Circus-expert.nl",
+     "vues": "309K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "3:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k58rZ6XzYqbnby6liyVbNz1lQiIvHZIF_t2NdMBujJGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SJONGLER MED",
+     "TRE BALLER"
+    ],
+    "video": {
+     "id": "dCYDZDlcO6g",
+     "titre": "Learn to JUGGLE 3 BALLS - Beginner Tutorial",
+     "chaine": "Taylor Tries",
+     "vues": "2,8 mill. avspillinger",
+     "date": "for 7 år siden",
+     "duree": "13:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lOzROZXubZiy5eJJBW8B3zaYPN9Zkqd6TLUmUd1XMTwcY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ŻONGLUJ",
+     "TRZEMA PIŁECZKAMI"
+    ],
+    "video": {
+     "id": "gi0qOA2Jkp0",
+     "titre": "WF w domu - Jak nauczyć się żonglować 3 piłeczkami w mniej niż 5 minut - trening w domu",
+     "chaine": "BIELECKI-ES",
+     "vues": "95 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGEbxE3mQHl6xl08i2qsLNyySIOvnWjUMUe38Ey32-IV0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "JONGLEAZĂ CU",
+     "TREI MINGI"
+    ],
+    "video": {
+     "id": "q7YGTsB8DIs",
+     "titre": "Cum să jonglezi cu 3 mingi: Cascade",
+     "chaine": "Jonglator",
+     "vues": "11 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/qatgY5Oceiy_Fap1RRxaSuF9Qh1amlBqIBsisaayNmruQQfy14HyKrAosOnMDSuOKCNn_w8JQQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ŽONGLIRAJ",
+     "S TREMI ŽOGICAMI"
+    ],
+    "video": {
+     "id": "2PMTMRWod9s",
+     "titre": "Kako ŽONGLIRATI s 3 žogicami - postopen vodič!",
+     "chaine": "Nik Škrlec",
+     "vues": "90 tis. ogledov",
+     "date": "pred 9 leti",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ŽONGLIRAJ",
+     "SA TRI LOPTICE"
+    ],
+    "video": {
+     "id": "0eTqPkeaTPI",
+     "titre": "Kako Žonglirati Sa 3 Loptice?",
+     "chaine": "DakiMC",
+     "vues": "68 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "3.44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCTo2OptHGpxKfCm31FcG8rB52wT03jIJPmQLPkbvqmA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "JONGLERA MED",
+     "TRE BOLLAR"
+    ],
+    "video": {
+     "id": "IWQGUnqXdk4",
+     "titre": "LÄR DIG JONGLERA!",
+     "chaine": "Douglas Nordenbelt",
+     "vues": "74 180 visningar",
+     "date": "för 7 år sen",
+     "duree": "9:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPPqDaGgNcgsSt1roPcZkAXbf0rb3M82Y9iYLQSJp6ZQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÜÇ TOPLA",
+     "JONGLÖRLÜK YAP"
+    ],
+    "video": {
+     "id": "yfpqH5ig_1Y",
+     "titre": "Jonglörlük 3 Top Nasıl Çevirilir",
+     "chaine": "Enes Özen 2",
+     "vues": "118 B görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "3:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNCnz-2ZB31RgMLJ4iTrJ8WFSKlEZgmSCuZwXMgl4Hiw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -363,6 +833,216 @@
      "duree": "4:33",
      "avatar": "https://yt3.ggpht.com/ebUZcUT-pZZm1MHvMXoLMMKkNS143JeRCivKEcCnJIzz7264KyODt1crMNwTOmMNrA7CxLJ45Q=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "SLOŽ PAPÍROVÉHO",
+     "JEŘÁBA"
+    ],
+    "video": {
+     "id": "aJG3LW7lCHk",
+     "titre": "Jak složit origami jeřáb (Origami Crane) - Vyrobte si symbol dlouhověkosti",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "17 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "VOLDI",
+     "PABERKURG"
+    ],
+    "video": {
+     "id": "-6odh9g2ZBI",
+     "titre": "Origami kurg",
+     "chaine": "kirke",
+     "vues": "87 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ngRB5573lCQQCDbttqKt5LEuTnYqNqtCJm8hBKhROgzctp8kdESRIcRFD2r9DO68HznQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "TAITA",
+     "PAPERIKURKI"
+    ],
+    "video": {
+     "id": "61UWpebTW0k",
+     "titre": "Ohje: Kurkiorigami",
+     "chaine": "OrigamiSuomi",
+     "vues": "14 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "14.18",
+     "avatar": "https://yt3.ggpht.com/ZJbG7VLVcCyZTUiFtagihw48kSe-AqZGRc-7TjePSJG9boBw-jN6uuh3bOpnN2npOdOMfONeqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "PRESAVIJ",
+     "PAPIRNATOG ŽDRALA"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "3:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "HAJTOGASS",
+     "PAPÍRDARUT"
+    ],
+    "video": {
+     "id": "tfC4VFVT2uk",
+     "titre": "Origami daru madár hajtogatás néhány egyszerű lépésben",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "51 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SULANKSTYK",
+     "POPIERINĘ GERVĘ"
+    ],
+    "video": {
+     "id": "QMoQtdVG4CM",
+     "titre": "Gervė (origamis)",
+     "chaine": "rovore rovore",
+     "vues": "8,4 tūkst. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "04:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_niQ-vY-LspNbMSW04avTu9Dm5ekHEUFgTvBq1l8Ya8RCA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "VOUW EEN",
+     "PAPIEREN KRAANVOGEL"
+    ],
+    "video": {
+     "id": "Mk2killzERc",
+     "titre": "DIY Origami - Kraanvogel Vouwen Voor Kinderen - Makkelijk",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "364K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BRETT EN",
+     "PAPIRTRANE"
+    ],
+    "video": {
+     "id": "ersbbrM4dOk",
+     "titre": "Hvordan folder man en trane i papir?? - Origami",
+     "chaine": "Friluftsaktiviteter",
+     "vues": "36k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "8:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kQBs9R1OPx7uTAdYkrctOS0n7ciTb56NlAQjftR1U6uNw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZŁÓŻ PAPIEROWEGO",
+     "ŻURAWIA"
+    ],
+    "video": {
+     "id": "h-lR3H2qHWc",
+     "titre": "Origami - Żuraw",
+     "chaine": "Vinci",
+     "vues": "567 tys. wyświetleń",
+     "date": "12 lat temu",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l79072PjdBUDs2ZluMwdO-yHLdrSg9x_v019ZpaEqEyqg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎMPĂTUREȘTE UN",
+     "COCOR DIN HÂRTIE"
+    ],
+    "video": {
+     "id": "T41RRchbP08",
+     "titre": "Faceți origami ușor - Cocor",
+     "chaine": "SIKANA Română",
+     "vues": "11 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/HACqt7Gr62GpCSHT3AVroOldaISFH_Y5-7EVRtMCF9-lHp3X1IT2mufiCqLXJMrepxEfQFkp1l0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZLOŽI PAPIRNATEGA",
+     "ŽERJAVA"
+    ],
+    "video": {
+     "id": "GC_Szxdqh2Y",
+     "titre": "How To Make a Paper Crane - Origami Crane Easy - Step by Step Tutorial",
+     "chaine": "Easy Paper Origami",
+     "vues": "8,5 mio. ogledov",
+     "date": "pred 5 leti",
+     "duree": "6:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGp-GWu8LkHNkzKa6QTz9iOqiFa8wuO_TJ8J1UCAH-MUM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SAVIJ PAPIRNOG",
+     "ŽDRALA"
+    ],
+    "video": {
+     "id": "l6MuhyHfCQo",
+     "titre": "Kako napraviti Origami Ždral // Origami Ždrala.",
+     "chaine": "Gấp Xếp Giấy",
+     "vues": "11 hilj. pregleda",
+     "date": "pre 3 godine",
+     "duree": "3.52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ka3FDRdcUc2bxjhXI8tUMI9bzZHU4Jnm6lT3mX2tEgxw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VIK EN",
+     "PAPPERSTRANA"
+    ],
+    "video": {
+     "id": "64aoBTHy5kY",
+     "titre": "Lär dig vika en trana -  origami",
+     "chaine": "Världskulturmuseerna",
+     "vues": "47 581 visningar",
+     "date": "för 5 år sen",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/WqyyhDEqb5rWpZs40fU3a0y3n9lUoz3c0xtR8XtORm2GAgxivWO5i532bFcDRtd4qcrplEnbhQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KAĞITTAN",
+     "TURNA KATLA"
+    ],
+    "video": {
+     "id": "eUiR3_1QW-s",
+     "titre": "Origami Turna Kuşu Yapımı Kolay, Kağıttan Kuş Nasıl Yapılır?",
+     "chaine": "Origami Mate",
+     "vues": "168 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "9:09",
+     "avatar": "https://yt3.ggpht.com/i_3vIHPGKFuZtzT_7pCsQDVEyqgWIJ1eHouWSapJkp6Gz24pbKg_R_gnI_31n1O4BqPW6rYH-w=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -456,6 +1136,188 @@
      "texte": [
       "5 minutos al día",
       "para saber un poco de todo."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "NIKDY SE",
+     "NEPŘESTÁVEJ UČIT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut denně",
+      "a víš trochu o všem."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÄRA KUNAGI",
+     "LÕPETA ÕPPIMIST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "ÄLÄ KOSKAAN",
+     "LOPETA OPPIMISTA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "NIKAD NE",
+     "PRESTANI UČITI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "SOHA NE HAGYD",
+     "ABBA A TANULÁST"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "napi 5 perc,",
+      "hogy mindenről tudj egy kicsit."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "NIEKADA",
+     "NENUSTOK MOKYTIS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "STOP NOOIT",
+     "MET LEREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "SLUTT ALDRI",
+     "Å LÆRE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "NIGDY NIE",
+     "PRZESTAWAJ SIĘ UCZYĆ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "NU TE OPRI",
+     "NICIODATĂ DIN ÎNVĂȚAT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "NIKOLI SE",
+     "NE NEHAJ UČITI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "NIKAD NE",
+     "PRESTAJ DA UČIŠ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "SLUTA ALDRIG",
+     "LÄRA DIG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuter om dagen",
+      "för att kunna lite om allt."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "ÖĞRENMEYİ",
+     "ASLA BIRAKMA"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
      ]
     }
    }
@@ -565,6 +1427,216 @@
      "date": "hace 9 años",
      "duree": "5:42",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWvi4JKGe3JAsEtW5tG13upMB9WaM_I_9PbHi7F5vpwg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "NAUČ SE JEZDIT",
+     "NA SKATEBOARDU"
+    ],
+    "video": {
+     "id": "peINes1Nqlg",
+     "titre": "Ze skatu UŽ NESPADNEŠ! Tipy na první jízdu👍🛹",
+     "chaine": "Český olympijský tým",
+     "vues": "41 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "3:25",
+     "avatar": "https://yt3.ggpht.com/4G4g9k7pPjO3-41heY1LjWpFr5lTs_8bsQ2jBWGgt-QK8i1A5EswLUpGV7QLnWJ2K5SgaD-jsQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "RULATAMA"
+    ],
+    "video": {
+     "id": "PQoCWv6cQp8",
+     "titre": "Uisuplats - soovitused algajatele",
+     "chaine": "iRestartee",
+     "vues": "1,7 tuh vaatamist",
+     "date": "14 aasta eest",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mMahszO-klDewDuIMW0I_Dre-9mqxuAker4eDXczapTw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "SKEITTAAMAAN"
+    ],
+    "video": {
+     "id": "qv1VGlIMGj0",
+     "titre": "SKEITTAAMISEN PERUSTEET",
+     "chaine": "FromTheBushes",
+     "vues": "288 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "6.05",
+     "avatar": "https://yt3.ggpht.com/qW9VOd1zzLlsZgjVN06y1jTHmR_etNJXAYhNm4Mbq1osVCfouY0rvLUjBOqnxXfG8S-_ffH_6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "NAUČI VOZITI",
+     "SKATEBOARD"
+    ],
+    "video": {
+     "id": "LNkY8PnF0qY",
+     "titre": "KAKO SE PRAVILNO VOZITI NA SKEJTU ?!",
+     "chaine": "ActionAnte",
+     "vues": "17 tis. pregleda",
+     "date": "prije 6 godina",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcXxmDHp8V43JzxLhIpi3C4m6x05CyBxhKmxh3zQJGMzw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MEG",
+     "GÖRDESZKÁZNI"
+    ],
+    "video": {
+     "id": "yVPARwYfJi4",
+     "titre": "Gördeszka alapok, azaz hogyan kezdjünk el gördeszkázni",
+     "chaine": "Skate Morvay Gergely",
+     "vues": "81 E megtekintés",
+     "date": "12 évvel ezelőtt",
+     "duree": "3:07",
+     "avatar": "https://yt3.ggpht.com/BroKvZD9IdvqmrK67yWILxd_zK4ybAXxm4FIN4ngPC2fnS9Hq_pfDRuethR-SWWVn86naAQntw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "IŠMOK",
+     "ČIUOŽTI RIEDLENTE"
+    ],
+    "video": {
+     "id": "4j0zbZHh3iM",
+     "titre": "Kaip pradeti vaziuoti riedlente. Detalus SKATE pradziamokslis",
+     "chaine": "Deividas Karvelis",
+     "vues": "5,7 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "10:45",
+     "avatar": "https://yt3.ggpht.com/K-F2UQnpBy5ZXAUzs-TXw9QU2LugjjjCts2F8wxQSmXaCVJI5uBgEulOjNMNEbURcmGm2rPPSA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "SKATEBOARDEN"
+    ],
+    "video": {
+     "id": "2AlMbZ0jA-s",
+     "titre": "Leren skateboarden: Les 1",
+     "chaine": "Skate Vlaanderen",
+     "vues": "82K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCKn6LQ-edV0C5Vz_zf_yCojT6qcZROEClBPxIDd8zIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR DEG",
+     "Å SKATE"
+    ],
+    "video": {
+     "id": "4BF3UQnFpXg",
+     "titre": "Lær riktig teknikk på skøyter",
+     "chaine": "coopnorge",
+     "vues": "25k avspillinger",
+     "date": "for 8 år siden",
+     "duree": "0:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kpoOA1-66uyk8qcc6HoaRhc_csFuPTeVefoEYYlfkVui0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "NAUCZ SIĘ JEŹDZIĆ",
+     "NA DESKOROLCE"
+    ],
+    "video": {
+     "id": "AbtI82HImBU",
+     "titre": "Jak zacząć jeździć na deskorolce?",
+     "chaine": "SkateboardPL",
+     "vues": "42 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "6:51",
+     "avatar": "https://yt3.ggpht.com/MvP7bEeSkHuITV77f0raSQ1Pp33DtSsBkgKXmF2O0nr0ITu1R5kWZkZJ4hKXHXoloMm-BfPkDw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ SĂ",
+     "MERGI PE SKATEBOARD"
+    ],
+    "video": {
+     "id": "UJTHDi4VgZs",
+     "titre": "TUTORIAL : Primii pași pe placa de freestyle  / Part 1",
+     "chaine": "Marius Constantin",
+     "vues": "12 K de vizionări",
+     "date": "acum 4 ani",
+     "duree": "9:11",
+     "avatar": "https://yt3.ggpht.com/4qpZU82QexhNDt-c_PouGLt-Q3aUNoJpKScGnCuDkTyCQOUnrJ98XN4ud2eStwzY1Wn_qSBrtQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "NAUČI SE",
+     "ROLKATI"
+    ],
+    "video": {
+     "id": "2PMTMRWod9s",
+     "titre": "Kako ŽONGLIRATI s 3 žogicami - postopen vodič!",
+     "chaine": "Nik Škrlec",
+     "vues": "90 tis. ogledov",
+     "date": "pred 9 leti",
+     "duree": "7:35",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "NAUČI DA VOZIŠ",
+     "SKEJTBORD"
+    ],
+    "video": {
+     "id": "cHK180EPQ3w",
+     "titre": "MŠS 1 Mala Škola Skejta",
+     "chaine": "Pedja Marcikic",
+     "vues": "9,4 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "6.03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mh7VrMOLJVz0kxIsDA7utIz4KzDcBSDiOh5tW5awWYKA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG",
+     "ÅKA SKATEBOARD"
+    ],
+    "video": {
+     "id": "CYTIlY6cGjw",
+     "titre": "Grunderna för att börja åka skateboard",
+     "chaine": "Sveriges Skateboardförbund",
+     "vues": "9 445 visningar",
+     "date": "för 2 år sen",
+     "duree": "3:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kzcpKHbahgEVFlmYMcgdXdKwze-68xzGm0qIaGOF5JObc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KAYKAY SÜRMEYİ",
+     "ÖĞREN"
+    ],
+    "video": {
+     "id": "A43lUXTkaCE",
+     "titre": "KAYKAY NASIL KAYILIR?",
+     "chaine": "Tuna Özsoy",
+     "vues": "942 B görüntüleme",
+     "date": "10 yıl önce",
+     "duree": "3:13",
+     "avatar": "https://yt3.ggpht.com/nenigceom6iWbgHKDDqcQtOj7atM6qBNzusi05Hs72M3jaIjlYCbz8KNUmtVe5ujgQVndgeZ0JI=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

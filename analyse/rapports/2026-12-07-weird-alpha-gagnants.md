@@ -73,3 +73,40 @@ le 16/11 (« If he does these, you're in » 43 passages, « This is how you know
   « psychology tricks ».
 - P78 : rien de mûr, lecture le 22/12.
 - Nouvelle piste P104.
+
+## Complément (7/12 soir) : ne leur donner que le gratin ?
+
+**Les comptes.** 60 comptes actifs portent weird_alpha, répartis sur 27 langues (1 à 5 comptes par
+langue). Ils postent 82 posts par jour, dont 62 en weird_alpha. 25 de ces comptes ont aussi alpha_male :
+les 23 comptes test de l'A/B et 2 autres. 33 comptes ont plusieurs labels.
+
+**La fraîcheur du dernier 10 k sépare bien les contenus** (posts mûrs du 20/10 au 4/12) :
+
+| Contenu au moment du post | weird_alpha : posts / médiane / % 10 k | alpha_male | smart_girl |
+| --- | --- | --- | --- |
+| dernier 10 k il y a moins de 14 jours | 644 / 2 794 / 11,6 % | 1 527 / 4 521 / 28,9 % | 1 470 / 3 228 / 19,0 % |
+| dernier 10 k il y a 14 à 30 jours | 206 / 1 802 / 5,3 % | 170 / 3 540 / 20,0 % | 346 / 1 631 / 13,9 % |
+| dernier 10 k il y a plus de 30 jours | 171 / 1 818 / 7,0 % | 134 / 1 398 / 9,7 % | 211 / 1 328 / 8,5 % |
+| jamais 10 k | 2 502 / 942 / 1,6 % | 2 408 / 1 282 / 5,2 % | 2 980 / 1 151 / 4,3 % |
+
+**Le plan du 8/12** (tirage 4ef32ace, 7/12 à 14 h) donne 50 créneaux à weird_alpha :
+- 9 vont à un 10 k de moins de 14 jours ;
+- 8 vont à un 10 k plus ancien ;
+- 33 (66 %) vont à des contenus qui n'ont jamais fait 10 k : 18 récoltes « r ≥ 2 », 7 gagnants
+  resservis, 5 non-gagnants et 3 tests.
+
+**Mais le gratin de weird_alpha seul ne suffit pas.** Il n'y a que 8 contenus weird_alpha avec un
+10 k de moins de 14 jours, soit 0 à 6 langues à faire par langue de compte, environ 1 à 3 jours de
+stock. Le gratin, c'est alpha_male : 56 contenus avec un 10 k de moins de 14 jours, et 4 à 56
+contenus pas encore faits par langue. Exceptions : en 10, de 5, tr 4. En de et en tr, alpha_male
+manque déjà de récolte (P93).
+
+**Proposition, en deux étapes :**
+1. **Dans weird_alpha, tout de suite, ne servir que les contenus dont le dernier 10 k date de moins
+   de 30 jours.** On coupe les vieux hooks dating et les gagnants sans 10 k. Ça touche les deux
+   groupes de l'A/B pareil, donc l'A/B reste lisible. Gain attendu : environ 35 créneaux par jour,
+   passés de ~1 000 vues et 1,6 % de 10 k à ce qu'on met à la place.
+2. **Ce qu'on met à la place : alpha_male frais.** Sur les 25 comptes qui l'ont, c'est déjà le cas.
+   Pour l'étendre aux 35 autres avant le 22/12, il faut sacrifier le groupe témoin de l'A/B. Les
+   chiffres ci-dessus plaident déjà pour (28,9 % contre 11,6 % de 10 k, à fraîcheur égale). Garder
+   de et tr hors du coup. Décision de Max.

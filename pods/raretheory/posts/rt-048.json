@@ -7,10 +7,22 @@
     "accroche": "topic to research when u're bored"
   },
   "titre": {
-    "en": "topic to research when u're bored"
+    "en": "topic to research when u're bored",
+    "it": "cose da cercare se ti annoi",
+    "de": "themen zum recherchieren, wenn dir langweilig ist",
+    "sv": "ämne att researcha när du har tråkigt",
+    "ro": "subiecte de cercetat când te plictisești",
+    "tr": "canın sıkılınca araştıracağın konular",
+    "hu": "minek nézz utána, ha unatkozol"
   },
   "legendes": {
-    "en": "there's a whole world of things worth understanding beyond ur usual interests.\n\npsychology explains how people think, economics explains how money moves, history explains how societies were shaped, and geopolitics explains how countries deal with each other.\n\nstart by being curious about something u've never studied.\n\nsave this as ur research guide. pick a subject, follow the questions and keep going.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok"
+    "en": "there's a whole world of things worth understanding beyond ur usual interests.\n\npsychology explains how people think, economics explains how money moves, history explains how societies were shaped, and geopolitics explains how countries deal with each other.\n\nstart by being curious about something u've never studied.\n\nsave this as ur research guide. pick a subject, follow the questions and keep going.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
+    "it": "c'è un mondo intero di cose che vale la pena capire oltre i tuoi soliti interessi.\n\nla psicologia spiega come pensano le persone, l'economia come si muovono i soldi, la storia come si sono formate le società e la geopolitica come i paesi si rapportano tra loro.\n\ninizia con la curiosità per qualcosa che non hai mai studiato.\n\nsalvalo come guida per le tue ricerche. scegli una materia, segui le domande e vai avanti.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #imparaconte #cultura #perte",
+    "de": "es gibt eine ganze welt voller dinge, die es wert sind, verstanden zu werden, auch jenseits deiner üblichen interessen.\n\npsychologie erklärt, wie menschen denken, wirtschaft erklärt, wie geld sich bewegt, geschichte erklärt, wie gesellschaften entstanden sind, und geopolitik erklärt, wie länder miteinander umgehen.\n\nfang damit an, neugierig auf etwas zu sein, das du noch nie gelernt hast.\n\nspeicher dir das als recherche-guide. such dir ein fach aus, folg den fragen und bleib dran.\n\n#studytok #learning #lernen #allgemeinwissen #wissen",
+    "sv": "det finns en hel värld av saker som är värda att förstå utanför dina vanliga intressen.\n\npsykologi förklarar hur människor tänker, ekonomi förklarar hur pengar rör sig, historia förklarar hur samhällen formades och geopolitik förklarar hur länder hanterar varandra.\n\nbörja med att bli nyfiken på något du aldrig har pluggat.\n\nspara det här som din research-guide. välj ett ämne, följ frågorna och fortsätt.\n\n#learning #studytok #plugga #allmänbildning #fördig",
+    "ro": "există o lume întreagă de lucruri care merită înțelese dincolo de ce te interesează de obicei.\n\npsihologia explică cum gândesc oamenii, economia cum circulă banii, istoria cum s-au format societățile, iar geopolitica cum se înțeleg țările între ele.\n\nîncepe cu o curiozitate pentru ceva ce n-ai studiat niciodată.\n\nsalvează asta ca ghid de cercetare. alege un subiect, urmează întrebările și mergi mai departe.\n\n#studytok #learning #invatare #curiozitati #romania",
+    "tr": "alıştığın ilgi alanlarının ötesinde anlamaya değer koca bir dünya var.\n\npsikoloji insanların nasıl düşündüğünü, ekonomi paranın nasıl döndüğünü, tarih toplumların nasıl şekillendiğini, jeopolitik de ülkelerin birbiriyle nasıl ilişki kurduğunu açıklıyor.\n\nhiç çalışmadığın bir şeyi merak ederek başla.\n\nbunu araştırma rehberin olarak kaydet. bir konu seç, soruların peşinden git ve devam et.\n\n#studytok #learning #keşfet #bilgi #kendinigeliştir",
+    "hu": "rengeteg dolog van, amit megéri megérteni a szokásos érdeklődési köreiden túl.\n\na pszichológia megmagyarázza, hogyan gondolkodnak az emberek, a közgazdaságtan, hogyan mozog a pénz, a történelem, hogyan formálódtak a társadalmak, a geopolitika pedig azt, hogyan bánnak egymással az országok.\n\nkezdd azzal, hogy kíváncsi leszel valamire, amit még sosem tanultál.\n\nmentsd el kutatási útmutatónak. válassz egy témát, kövesd a kérdéseket, és menj tovább.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -42,6 +54,30 @@
       "en": {
         "titre": "topic to research\nwhen u're bored",
         "sous_titre": "smarter day by day"
+      },
+      "it": {
+        "titre": "cose da cercare se\nti annoi",
+        "sous_titre": "più smart ogni giorno"
+      },
+      "de": {
+        "titre": "recherche-themen\nfür langeweile",
+        "sous_titre": "tag für tag schlauer"
+      },
+      "sv": {
+        "titre": "ämne att researcha\nnär du har tråkigt",
+        "sous_titre": "smartare för varje dag"
+      },
+      "ro": {
+        "titre": "subiecte de cercetat\ncând te plictisești",
+        "sous_titre": "te deștepți zi de zi"
+      },
+      "tr": {
+        "titre": "canın sıkılınca bu\nkonuları araştır",
+        "sous_titre": "her gün biraz daha akıllan"
+      },
+      "hu": {
+        "titre": "minek nézz utána,\nha unatkozol",
+        "sous_titre": "napról napra okosabban"
       }
     },
     {
@@ -64,6 +100,120 @@
           "The Bystander Effect",
           "Attribution Theory"
         ]
+      },
+      "it": {
+        "titre": "Psicologia e comportamento umano",
+        "sujets": [
+          "Mente conscia e inconscia",
+          "La neuroplasticità",
+          "Come il cervello elabora le informazioni",
+          "Emozione e logica",
+          "La memoria",
+          "L'attenzione",
+          "I bias cognitivi",
+          "Il conformismo",
+          "Il pensiero di gruppo",
+          "La riprova sociale",
+          "La pressione dei pari",
+          "L'identità sociale",
+          "L'effetto spettatore",
+          "La teoria dell'attribuzione"
+        ]
+      },
+      "de": {
+        "titre": "Psychologie & menschliches Verhalten",
+        "sujets": [
+          "Bewusstsein vs. Unterbewusstsein",
+          "Neuroplastizität",
+          "Wie das Gehirn Informationen verarbeitet",
+          "Gefühl vs. Logik",
+          "Gedächtnis",
+          "Aufmerksamkeit",
+          "Kognitive Verzerrungen",
+          "Konformität",
+          "Gruppendenken",
+          "Soziale Bewährtheit",
+          "Gruppenzwang",
+          "Soziale Identität",
+          "Der Zuschauereffekt",
+          "Die Attributionstheorie"
+        ]
+      },
+      "sv": {
+        "titre": "Psykologi och mänskligt beteende",
+        "sujets": [
+          "Medvetet vs undermedvetet",
+          "Neuroplasticitet",
+          "Hur hjärnan bearbetar information",
+          "Känsla vs logik",
+          "Minnet",
+          "Uppmärksamhet",
+          "Kognitiva biaser",
+          "Konformitet",
+          "Grupptänkande",
+          "Socialt bevis",
+          "Grupptryck",
+          "Social identitet",
+          "Åskådareffekten",
+          "Attributionsteori"
+        ]
+      },
+      "ro": {
+        "titre": "Psihologie și comportament uman",
+        "sujets": [
+          "Mintea conștientă vs subconștientă",
+          "Neuroplasticitatea",
+          "Cum procesează creierul informația",
+          "Emoție vs logică",
+          "Memoria",
+          "Atenția",
+          "Erorile cognitive",
+          "Conformismul",
+          "Gândirea de grup",
+          "Dovada socială",
+          "Presiunea grupului",
+          "Identitatea socială",
+          "Efectul spectatorului",
+          "Teoria atribuirii"
+        ]
+      },
+      "tr": {
+        "titre": "Psikoloji ve insan davranışı",
+        "sujets": [
+          "Bilinçli ve bilinçaltı zihin",
+          "Nöroplastisite",
+          "Beyin bilgiyi nasıl işler",
+          "Duygu ve mantık",
+          "Bellek",
+          "Dikkat",
+          "Bilişsel önyargılar",
+          "Uyma davranışı",
+          "Grup düşüncesi",
+          "Sosyal kanıt",
+          "Akran baskısı",
+          "Sosyal kimlik",
+          "Seyirci etkisi",
+          "Yükleme kuramı"
+        ]
+      },
+      "hu": {
+        "titre": "Pszichológia és emberi viselkedés",
+        "sujets": [
+          "Tudatos vs. tudattalan elme",
+          "Neuroplaszticitás",
+          "Hogyan dolgozza fel az agy az információt",
+          "Érzelem vs. logika",
+          "Emlékezet",
+          "Figyelem",
+          "Kognitív torzítások",
+          "Konformitás",
+          "Csoportgondolkodás",
+          "Társas bizonyíték",
+          "Kortárs nyomás",
+          "Társas identitás",
+          "A bámészkodóhatás",
+          "Attribúcióelmélet"
+        ]
       }
     },
     {
@@ -84,6 +234,108 @@
           "Wealth Inequality",
           "The Global Economy"
         ]
+      },
+      "it": {
+        "titre": "Economia e sistemi economici",
+        "sujets": [
+          "La microeconomia",
+          "La macroeconomia",
+          "Domanda e offerta",
+          "Inflazione e deflazione",
+          "I tassi di interesse",
+          "Il costo opportunità",
+          "Le forme di mercato",
+          "Politica fiscale e monetaria",
+          "Il PIL e la crescita economica",
+          "Le recessioni",
+          "La disuguaglianza della ricchezza",
+          "L'economia globale"
+        ]
+      },
+      "de": {
+        "titre": "Wirtschaft & Wirtschaftssysteme",
+        "sujets": [
+          "Mikroökonomie",
+          "Makroökonomie",
+          "Angebot & Nachfrage",
+          "Inflation & Deflation",
+          "Zinsen",
+          "Opportunitätskosten",
+          "Marktformen",
+          "Fiskal- vs. Geldpolitik",
+          "BIP & Wirtschaftswachstum",
+          "Rezessionen",
+          "Vermögensungleichheit",
+          "Die Weltwirtschaft"
+        ]
+      },
+      "sv": {
+        "titre": "Ekonomi och ekonomiska system",
+        "sujets": [
+          "Mikroekonomi",
+          "Makroekonomi",
+          "Utbud och efterfrågan",
+          "Inflation och deflation",
+          "Räntor",
+          "Alternativkostnad",
+          "Marknadsformer",
+          "Finanspolitik vs penningpolitik",
+          "BNP och ekonomisk tillväxt",
+          "Lågkonjunkturer",
+          "Förmögenhetsklyftor",
+          "Världsekonomin"
+        ]
+      },
+      "ro": {
+        "titre": "Economie și sisteme economice",
+        "sujets": [
+          "Microeconomia",
+          "Macroeconomia",
+          "Cererea și oferta",
+          "Inflația și deflația",
+          "Ratele dobânzii",
+          "Costul de oportunitate",
+          "Structurile de piață",
+          "Politica fiscală vs monetară",
+          "PIB-ul și creșterea economică",
+          "Recesiunile",
+          "Inegalitatea averii",
+          "Economia globală"
+        ]
+      },
+      "tr": {
+        "titre": "Ekonomi ve ekonomik sistemler",
+        "sujets": [
+          "Mikroekonomi",
+          "Makroekonomi",
+          "Arz ve talep",
+          "Enflasyon ve deflasyon",
+          "Faiz oranları",
+          "Fırsat maliyeti",
+          "Piyasa yapıları",
+          "Maliye ve para politikası",
+          "GSYH ve ekonomik büyüme",
+          "Resesyonlar",
+          "Servet eşitsizliği",
+          "Küresel ekonomi"
+        ]
+      },
+      "hu": {
+        "titre": "Közgazdaságtan és gazdasági rendszerek",
+        "sujets": [
+          "Mikroökonómia",
+          "Makroökonómia",
+          "Kereslet és kínálat",
+          "Infláció és defláció",
+          "Kamatlábak",
+          "Alternatív költség",
+          "Piaci szerkezetek",
+          "Fiskális vs. monetáris politika",
+          "A GDP és a gazdasági növekedés",
+          "Recessziók",
+          "Vagyoni egyenlőtlenség",
+          "A világgazdaság"
+        ]
       }
     },
     {
@@ -93,6 +345,48 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and the news started making sense."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e le notizie hanno iniziato ad avere senso."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und die nachrichten haben angefangen, sinn zu ergeben."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nyheterna började gå ihop."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și știrile au început să aibă sens."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve haberler anlam kazanmaya başladı."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és a hírek kezdtek értelmet nyerni."
         ]
       }
     },
@@ -114,6 +408,108 @@
           "The Rise & Fall of Empires",
           "Modern World History"
         ]
+      },
+      "it": {
+        "titre": "Storia e civiltà",
+        "sujets": [
+          "Le civiltà antiche",
+          "Grecia e Roma antiche",
+          "L'antico Egitto",
+          "La via della seta",
+          "Il Medioevo",
+          "Il Rinascimento",
+          "L'età delle esplorazioni",
+          "La rivoluzione industriale",
+          "La Rivoluzione francese",
+          "La storia del capitalismo",
+          "Ascesa e caduta degli imperi",
+          "La storia contemporanea"
+        ]
+      },
+      "de": {
+        "titre": "Geschichte & Zivilisationen",
+        "sujets": [
+          "Antike Hochkulturen",
+          "Das antike Griechenland & Rom",
+          "Das alte Ägypten",
+          "Die Seidenstraße",
+          "Das Mittelalter",
+          "Die Renaissance",
+          "Das Zeitalter der Entdeckungen",
+          "Die Industrielle Revolution",
+          "Die Französische Revolution",
+          "Die Geschichte des Kapitalismus",
+          "Aufstieg & Fall von Imperien",
+          "Neuere Weltgeschichte"
+        ]
+      },
+      "sv": {
+        "titre": "Historia och civilisationer",
+        "sujets": [
+          "Forntida civilisationer",
+          "Antikens Grekland och Rom",
+          "Forntida Egypten",
+          "Sidenvägen",
+          "Medeltiden",
+          "Renässansen",
+          "Upptäcktsresornas tid",
+          "Industriella revolutionen",
+          "Franska revolutionen",
+          "Kapitalismens historia",
+          "Imperiers uppgång och fall",
+          "Modern världshistoria"
+        ]
+      },
+      "ro": {
+        "titre": "Istorie și civilizații",
+        "sujets": [
+          "Civilizațiile antice",
+          "Grecia și Roma antică",
+          "Egiptul antic",
+          "Drumul Mătăsii",
+          "Evul Mediu",
+          "Renașterea",
+          "Epoca Marilor Descoperiri",
+          "Revoluția industrială",
+          "Revoluția franceză",
+          "Istoria capitalismului",
+          "Ascensiunea și căderea imperiilor",
+          "Istoria lumii moderne"
+        ]
+      },
+      "tr": {
+        "titre": "Tarih ve uygarlıklar",
+        "sujets": [
+          "Antik uygarlıklar",
+          "Antik Yunan ve Roma",
+          "Antik Mısır",
+          "İpek Yolu",
+          "Orta Çağ",
+          "Rönesans",
+          "Keşifler Çağı",
+          "Sanayi Devrimi",
+          "Fransız Devrimi",
+          "Kapitalizmin tarihi",
+          "İmparatorlukların yükselişi ve çöküşü",
+          "Modern dünya tarihi"
+        ]
+      },
+      "hu": {
+        "titre": "Történelem és civilizációk",
+        "sujets": [
+          "Ókori civilizációk",
+          "Az ókori Görögország és Róma",
+          "Az ókori Egyiptom",
+          "A selyemút",
+          "A középkor",
+          "A reneszánsz",
+          "A nagy földrajzi felfedezések kora",
+          "Az ipari forradalom",
+          "A francia forradalom",
+          "A kapitalizmus története",
+          "Birodalmak felemelkedése és bukása",
+          "Modern világtörténelem"
+        ]
       }
     },
     {
@@ -131,6 +527,96 @@
           "Soft Power vs Hard Power",
           "Global Supply Chains",
           "Global Power Shifts"
+        ]
+      },
+      "it": {
+        "titre": "Geopolitica e relazioni internazionali",
+        "sujets": [
+          "La geografia politica",
+          "Gli stati nazionali",
+          "La sovranità",
+          "Le organizzazioni internazionali",
+          "La diplomazia",
+          "La politica estera",
+          "Il commercio internazionale",
+          "Soft power e hard power",
+          "Le catene di fornitura globali",
+          "Gli spostamenti del potere globale"
+        ]
+      },
+      "de": {
+        "titre": "Geopolitik & internationale Beziehungen",
+        "sujets": [
+          "Politische Geographie",
+          "Nationalstaaten",
+          "Souveränität",
+          "Internationale Organisationen",
+          "Diplomatie",
+          "Außenpolitik",
+          "Welthandel",
+          "Soft Power vs. Hard Power",
+          "Globale Lieferketten",
+          "Globale Machtverschiebungen"
+        ]
+      },
+      "sv": {
+        "titre": "Geopolitik och internationella relationer",
+        "sujets": [
+          "Politisk geografi",
+          "Nationalstater",
+          "Suveränitet",
+          "Internationella organisationer",
+          "Diplomati",
+          "Utrikespolitik",
+          "Internationell handel",
+          "Mjuk makt vs hård makt",
+          "Globala leveranskedjor",
+          "Globala maktskiften"
+        ]
+      },
+      "ro": {
+        "titre": "Geopolitică și relații internaționale",
+        "sujets": [
+          "Geografia politică",
+          "Statele-națiune",
+          "Suveranitatea",
+          "Organizațiile internaționale",
+          "Diplomația",
+          "Politica externă",
+          "Comerțul internațional",
+          "Soft power vs hard power",
+          "Lanțurile globale de aprovizionare",
+          "Schimbările de putere globală"
+        ]
+      },
+      "tr": {
+        "titre": "Jeopolitik ve uluslararası ilişkiler",
+        "sujets": [
+          "Siyasi coğrafya",
+          "Ulus devletler",
+          "Egemenlik",
+          "Uluslararası örgütler",
+          "Diplomasi",
+          "Dış politika",
+          "Uluslararası ticaret",
+          "Yumuşak güç ve sert güç",
+          "Küresel tedarik zincirleri",
+          "Küresel güç kaymaları"
+        ]
+      },
+      "hu": {
+        "titre": "Geopolitika és nemzetközi kapcsolatok",
+        "sujets": [
+          "Politikai földrajz",
+          "Nemzetállamok",
+          "Szuverenitás",
+          "Nemzetközi szervezetek",
+          "Diplomácia",
+          "Külpolitika",
+          "Nemzetközi kereskedelem",
+          "Puha hatalom vs. kemény hatalom",
+          "Globális ellátási láncok",
+          "Globális erőeltolódások"
         ]
       }
     },
@@ -150,6 +636,96 @@
           "Political Representation",
           "Federalism vs Unitary States"
         ]
+      },
+      "it": {
+        "titre": "Istituzioni ed educazione civica",
+        "sujets": [
+          "La separazione dei poteri",
+          "Il diritto costituzionale",
+          "I tre poteri dello Stato",
+          "Come nasce una legge",
+          "I sistemi elettorali",
+          "Le politiche pubbliche",
+          "L'economia politica",
+          "Le libertà civili",
+          "La rappresentanza politica",
+          "Stati federali e unitari"
+        ]
+      },
+      "de": {
+        "titre": "Staat & Bürgerkunde",
+        "sujets": [
+          "Gewaltenteilung",
+          "Verfassungsrecht",
+          "Die drei Staatsgewalten",
+          "Wie Gesetze entstehen",
+          "Wahlsysteme",
+          "Politikgestaltung",
+          "Politische Ökonomie",
+          "Bürgerrechte",
+          "Politische Repräsentation",
+          "Föderalismus vs. Einheitsstaat"
+        ]
+      },
+      "sv": {
+        "titre": "Statsskick och samhällskunskap",
+        "sujets": [
+          "Maktdelning",
+          "Konstitutionell rätt",
+          "Statsmaktens tre grenar",
+          "Hur lagar stiftas",
+          "Valsystem",
+          "Offentlig politik",
+          "Politisk ekonomi",
+          "Medborgerliga fri- och rättigheter",
+          "Politisk representation",
+          "Federalism vs enhetsstat"
+        ]
+      },
+      "ro": {
+        "titre": "Guvernare și educație civică",
+        "sujets": [
+          "Separația puterilor",
+          "Dreptul constituțional",
+          "Cele trei puteri ale statului",
+          "Cum se fac legile",
+          "Sistemele electorale",
+          "Politicile publice",
+          "Economia politică",
+          "Libertățile civile",
+          "Reprezentarea politică",
+          "Statul federal vs statul unitar"
+        ]
+      },
+      "tr": {
+        "titre": "Devlet ve yurttaşlık",
+        "sujets": [
+          "Kuvvetler ayrılığı",
+          "Anayasa hukuku",
+          "Devletin üç erki",
+          "Yasalar nasıl yapılır",
+          "Seçim sistemleri",
+          "Kamu politikası",
+          "Ekonomi politik",
+          "Sivil özgürlükler",
+          "Siyasi temsil",
+          "Federal ve üniter devletler"
+        ]
+      },
+      "hu": {
+        "titre": "Állam és állampolgári ismeretek",
+        "sujets": [
+          "A hatalmi ágak szétválasztása",
+          "Alkotmányjog",
+          "A három hatalmi ág",
+          "Hogyan születnek a törvények",
+          "Választási rendszerek",
+          "Közpolitika",
+          "Politikai gazdaságtan",
+          "Polgári szabadságjogok",
+          "Politikai képviselet",
+          "Szövetségi vs. egységes állam"
+        ]
       }
     },
     {
@@ -157,6 +733,30 @@
       "en": {
         "texte": "save this as ur research guide and pick one subject tonight. follow the questions and keep expanding what u know.",
         "gras": "OR.. stay exactly where u are."
+      },
+      "it": {
+        "texte": "salvalo come guida per le tue ricerche e scegli una materia stasera. segui le domande e continua ad ampliare quello che sai.",
+        "gras": "O.. resta esattamente dove sei."
+      },
+      "de": {
+        "texte": "speicher dir das als guide für deine recherche und such dir heute abend ein fach aus. folg den fragen und erweitere dein wissen immer weiter.",
+        "gras": "ODER.. bleib genau da, wo du bist."
+      },
+      "sv": {
+        "texte": "spara det här som din guide och välj ett ämne i kväll. följ frågorna och fortsätt bygga på det du kan.",
+        "gras": "ELLER.. stanna exakt där du är."
+      },
+      "ro": {
+        "texte": "salvează asta ca pe un ghid de cercetare și alege un subiect diseară. urmează întrebările și lărgește-ți mereu ce știi.",
+        "gras": "SAU.. rămâi exact unde ești."
+      },
+      "tr": {
+        "texte": "bunu araştırma rehberin olarak kaydet ve bu gece bir konu seç. soruların peşinden git ve bildiklerini genişletmeye devam et.",
+        "gras": "YA DA.. tam olduğun yerde kal."
+      },
+      "hu": {
+        "texte": "mentsd el, ez lesz a kutatási útmutatód, és ma este válassz ki egy témát. kövesd a kérdéseket, és bővítsd tovább, amit tudsz.",
+        "gras": "VAGY.. maradj pontosan ott, ahol vagy."
       }
     }
   ]

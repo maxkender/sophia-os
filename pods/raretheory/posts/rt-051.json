@@ -3,10 +3,22 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
   "titre": {
-    "en": "topics that make museums way more interesting"
+    "en": "topics that make museums way more interesting",
+    "it": "cose che rendono i musei molto più interessanti",
+    "de": "so werden museen viel spannender",
+    "sv": "ämnen som gör att museer blir mycket roligare",
+    "ro": "subiecte care fac muzeele mult mai interesante",
+    "tr": "müzeleri çok daha ilginç yapan konular",
+    "hu": "így lesz a múzeum sokkal izgalmasabb"
   },
   "legendes": {
-    "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+    "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
+    "it": "un museo è molto più bello quando sai cosa stai guardando.\n\ncapolavori da vicino, tesori dietro il vetro, come guardare davvero un quadro, le storie dei musei e piccoli musei che valgono una deviazione.\n\nsalvalo prima del tuo prossimo giorno al museo.\n\n#museum #arthistory #learning #curiosity #studytok #musei #storiadellarte #perte",
+    "de": "ein museum ist so viel besser, wenn du weißt, was du dir da anschaust.\n\nmeisterwerke aus der nähe, schätze hinter glas, wie man ein gemälde wirklich anschaut, die geschichten der museen selbst und kleine museen, die einen umweg wert sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen",
+    "sv": "ett museum är så mycket bättre när du vet vad du tittar på.\n\nmästerverk på nära håll, skatter bakom glas, hur man faktiskt tittar på en målning, museernas egna historier och små museer som är värda en omväg.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
+    "ro": "un muzeu e mult mai fain când știi la ce te uiți.\n\ncapodopere de aproape, comori după geam, cum să te uiți cu adevărat la un tablou, poveștile muzeelor înseși și muzee mici care merită un ocol.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
+    "tr": "neye baktığını bilince bir müze çok daha güzel.\n\nyakından başyapıtlar, camın ardındaki hazineler, bir tabloya gerçekten nasıl bakılır, müzelerin kendi hikâyeleri ve yolunu değiştirmeye değer küçük müzeler.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
+    "hu": "egy múzeum sokkal jobb, ha tudod, mit nézel.\n\nremekművek közelről, kincsek üveg mögött, hogyan nézz meg igazán egy festményt, maguknak a múzeumoknak a története, és kis múzeumok, amikért megéri kitérőt tenni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +50,24 @@
       ],
       "en": {
         "titre": "topics that make\nmuseums way more\ninteresting"
+      },
+      "it": {
+        "titre": "cose che rendono\ni musei molto più\ninteressanti"
+      },
+      "de": {
+        "titre": "so werden museen\nviel spannender"
+      },
+      "sv": {
+        "titre": "ämnen som gör att\nmuseer blir mycket\nroligare"
+      },
+      "ro": {
+        "titre": "subiecte care fac\nmuzeele mult mai\ninteresante"
+      },
+      "tr": {
+        "titre": "müzeleri çok daha\nilginç yapan konular"
+      },
+      "hu": {
+        "titre": "így lesz a múzeum\nsokkal izgalmasabb"
       }
     },
     {
@@ -57,6 +87,102 @@
           "The Son of Man",
           "Composition with Red, Blue and Yellow"
         ]
+      },
+      "it": {
+        "titre": "Capolavori da vicino",
+        "sujets": [
+          "La lattaia",
+          "Veduta di Delft",
+          "La merlettaia",
+          "La torre di Babele",
+          "Le spigolatrici",
+          "Impressione, levar del sole",
+          "Terrazza del caffè la sera",
+          "I giocatori di carte",
+          "Il mondo di Christina",
+          "Il figlio dell'uomo",
+          "Composizione con rosso, blu e giallo"
+        ]
+      },
+      "de": {
+        "titre": "Meisterwerke aus der Nähe",
+        "sujets": [
+          "Die Milchmagd",
+          "Ansicht von Delft",
+          "Die Spitzenklöpplerin",
+          "Der Turmbau zu Babel",
+          "Die Ährenleserinnen",
+          "Impression, Sonnenaufgang",
+          "Caféterrasse am Abend",
+          "Die Kartenspieler",
+          "Christinas Welt",
+          "Der Sohn des Menschen",
+          "Komposition mit Rot, Blau und Gelb"
+        ]
+      },
+      "sv": {
+        "titre": "Mästerverk på nära håll",
+        "sujets": [
+          "Mjölkpigan",
+          "Utsikt över Delft",
+          "Spetsknypplerskan",
+          "Babels torn",
+          "Axplockerskorna",
+          "Impression, soluppgång",
+          "Kaféterrass på natten",
+          "Kortspelarna",
+          "Christinas värld",
+          "Människosonen",
+          "Komposition med rött, blått och gult"
+        ]
+      },
+      "ro": {
+        "titre": "Capodopere de aproape",
+        "sujets": [
+          "Lăptăreasa",
+          "Vedere din Delft",
+          "Dantelăreasa",
+          "Turnul Babel",
+          "Culegătoarele de spice",
+          "Impresie, răsărit de soare",
+          "Terasa cafenelei noaptea",
+          "Jucătorii de cărți",
+          "Lumea Christinei",
+          "Fiul omului",
+          "Compoziție cu roșu, albastru și galben"
+        ]
+      },
+      "tr": {
+        "titre": "Yakından başyapıtlar",
+        "sujets": [
+          "Sütçü Kız",
+          "Delft Manzarası",
+          "Dantel Ören Kız",
+          "Babil Kulesi",
+          "Başak Toplayıcılar",
+          "İzlenim, Gün Doğumu",
+          "Gece Kafe Terası",
+          "Kâğıt Oyuncuları",
+          "Christina'nın Dünyası",
+          "İnsanın Oğlu",
+          "Kırmızı, Mavi ve Sarılı Kompozisyon"
+        ]
+      },
+      "hu": {
+        "titre": "Remekművek közelről",
+        "sujets": [
+          "A tejet öntő nő",
+          "Delft látképe",
+          "A csipkeverőnő",
+          "Bábel tornya",
+          "A kalászszedők",
+          "Impresszió, a felkelő nap",
+          "Kávéházi terasz éjjel",
+          "A kártyázók",
+          "Christina világa",
+          "Az ember fia",
+          "Kompozíció pirossal, kékkel és sárgával"
+        ]
       }
     },
     {
@@ -74,6 +200,96 @@
           "The Unicorn Tapestries",
           "The Crown of Princess Blanche",
           "The Royal Gold Cup"
+        ]
+      },
+      "it": {
+        "titre": "Tesori dietro il vetro",
+        "sujets": [
+          "Il papiro di Hunefer",
+          "Gli avori di Nimrud",
+          "Il calice di Ardagh",
+          "La spilla di Tara",
+          "Il tesoro di Hoxne",
+          "Il tesoro di Mildenhall",
+          "Il dittico Wilton",
+          "Gli arazzi dell'unicorno",
+          "La corona della principessa Bianca",
+          "La coppa d'oro reale"
+        ]
+      },
+      "de": {
+        "titre": "Schätze hinter Glas",
+        "sujets": [
+          "Der Papyrus des Hunefer",
+          "Die Elfenbeine von Nimrud",
+          "Der Kelch von Ardagh",
+          "Die Tara-Brosche",
+          "Der Hoxne-Schatz",
+          "Der Mildenhall-Schatz",
+          "Das Wilton-Diptychon",
+          "Die Einhorn-Tapisserien",
+          "Die Krone der Prinzessin Blanche",
+          "Der Royal Gold Cup"
+        ]
+      },
+      "sv": {
+        "titre": "Skatter bakom glas",
+        "sujets": [
+          "Hunefers papyrus",
+          "Nimrudelfenbenen",
+          "Ardaghkalken",
+          "Tarabrosschen",
+          "Hoxneskatten",
+          "Mildenhallskatten",
+          "Wiltondiptyken",
+          "Enhörningstapeterna",
+          "Prinsessan Blanches krona",
+          "Den kungliga guldbägaren"
+        ]
+      },
+      "ro": {
+        "titre": "Comori după geam",
+        "sujets": [
+          "Papirusul lui Hunefer",
+          "Fildeșurile de la Nimrud",
+          "Potirul de la Ardagh",
+          "Broșa Tara",
+          "Tezaurul de la Hoxne",
+          "Tezaurul de la Mildenhall",
+          "Dipticul Wilton",
+          "Tapiseriile cu unicorn",
+          "Coroana prințesei Blanche",
+          "Cupa regală de aur"
+        ]
+      },
+      "tr": {
+        "titre": "Camın ardındaki hazineler",
+        "sujets": [
+          "Hunefer Papirüsü",
+          "Nimrud fildişileri",
+          "Ardagh Kadehi",
+          "Tara Broşu",
+          "Hoxne Hazinesi",
+          "Mildenhall Hazinesi",
+          "Wilton Diptiği",
+          "Tek Boynuzlu At Duvar Halıları",
+          "Prenses Blanche'ın Tacı",
+          "Kraliyet Altın Kupası"
+        ]
+      },
+      "hu": {
+        "titre": "Kincsek üveg mögött",
+        "sujets": [
+          "Hunefer papirusza",
+          "A nimrudi elefántcsontok",
+          "Az ardaghi kehely",
+          "A tarai bross",
+          "A hoxne-i kincs",
+          "A mildenhalli kincs",
+          "A Wilton-diptichon",
+          "Az egyszarvús faliszőnyegek",
+          "Blanka hercegnő koronája",
+          "A királyi aranykupa"
         ]
       }
     },
@@ -93,6 +309,96 @@
           "Iconography",
           "Scale"
         ]
+      },
+      "it": {
+        "titre": "Come guardare un quadro",
+        "sujets": [
+          "La composizione",
+          "I punti focali",
+          "Le linee guida",
+          "La regola dei terzi",
+          "La temperatura del colore",
+          "Lo spazio negativo",
+          "La pennellata",
+          "Le fonti di luce",
+          "L'iconografia",
+          "La scala"
+        ]
+      },
+      "de": {
+        "titre": "Wie man ein Gemälde anschaut",
+        "sujets": [
+          "Komposition",
+          "Blickpunkte",
+          "Führungslinien",
+          "Die Drittelregel",
+          "Farbtemperatur",
+          "Negativraum",
+          "Pinselführung",
+          "Lichtquellen",
+          "Ikonografie",
+          "Maßstab"
+        ]
+      },
+      "sv": {
+        "titre": "Hur man tittar på en målning",
+        "sujets": [
+          "Komposition",
+          "Blickfång",
+          "Ledande linjer",
+          "Tredjedelsregeln",
+          "Färgtemperatur",
+          "Negativt utrymme",
+          "Penselföring",
+          "Ljuskällor",
+          "Ikonografi",
+          "Skala"
+        ]
+      },
+      "ro": {
+        "titre": "Cum să te uiți la un tablou",
+        "sujets": [
+          "Compoziția",
+          "Punctele focale",
+          "Liniile directoare",
+          "Regula treimilor",
+          "Temperatura culorii",
+          "Spațiul negativ",
+          "Tușa pensulei",
+          "Sursele de lumină",
+          "Iconografia",
+          "Scara"
+        ]
+      },
+      "tr": {
+        "titre": "Bir tabloya nasıl bakılır",
+        "sujets": [
+          "Kompozisyon",
+          "Odak noktaları",
+          "Yönlendirici çizgiler",
+          "Üçler kuralı",
+          "Renk sıcaklığı",
+          "Negatif alan",
+          "Fırça işçiliği",
+          "Işık kaynakları",
+          "İkonografi",
+          "Ölçek"
+        ]
+      },
+      "hu": {
+        "titre": "Hogyan nézz meg egy festményt",
+        "sujets": [
+          "Kompozíció",
+          "Fókuszpontok",
+          "Vezetővonalak",
+          "A harmadolás szabálya",
+          "Színhőmérséklet",
+          "Negatív tér",
+          "Ecsetkezelés",
+          "Fényforrások",
+          "Ikonográfia",
+          "Lépték"
+        ]
       }
     },
     {
@@ -102,6 +408,48 @@
         "paragraphes": [
           "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
           "10 minutes a day, and now i actually know what i'm looking at."
+        ]
+      },
+      "it": {
+        "titre": "dove l'ho imparato",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno, scritta da veri professori, con un piccolo quiz alla fine. storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "10 minuti al giorno, e ora so davvero cosa sto guardando."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und jetzt weiß ich wirklich, was ich da anschaue."
+        ]
+      },
+      "sv": {
+        "titre": "där jag lär mig det",
+        "paragraphes": [
+          "Sophia ger mig en lektion om dagen, skriven av riktiga professorer, med ett litet quiz efteråt. historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "10 minuter om dagen, och nu vet jag faktiskt vad jag tittar på."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și acum chiar știu la ce mă uit."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve artık neye baktığımı gerçekten biliyorum."
+        ]
+      },
+      "hu": {
+        "titre": "ahol tanulom",
+        "paragraphes": [
+          "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "napi 10 perc, és most már tényleg tudom, mit nézek."
         ]
       }
     },
@@ -118,6 +466,84 @@
           "The Lost Amber Room",
           "Museum Nights",
           "Free Museum Days"
+        ]
+      },
+      "it": {
+        "titre": "Storie di musei",
+        "sujets": [
+          "L'Ashmolean, il primo museo pubblico",
+          "Come il Louvre è diventato un museo",
+          "La nascita del British Museum",
+          "Il furto al Gardner Museum",
+          "L'operazione Ronda di Notte",
+          "La perduta Camera d'ambra",
+          "Le notti dei musei",
+          "Le giornate a ingresso libero"
+        ]
+      },
+      "de": {
+        "titre": "Geschichten der Museen",
+        "sujets": [
+          "Das Ashmolean, das erste öffentliche Museum",
+          "Wie der Louvre zum Museum wurde",
+          "Die Gründung des British Museum",
+          "Der Kunstraub im Gardner Museum",
+          "Operation Nachtwache",
+          "Das verschollene Bernsteinzimmer",
+          "Museumsnächte",
+          "Museumstage mit freiem Eintritt"
+        ]
+      },
+      "sv": {
+        "titre": "Museernas historier",
+        "sujets": [
+          "Ashmolean, det första offentliga museet",
+          "Hur Louvren blev ett museum",
+          "Grundandet av British Museum",
+          "Stölden på Gardnermuseet",
+          "Operation Nattvakten",
+          "Den försvunna bärnstenskammaren",
+          "Museinätter",
+          "Dagar med fri entré"
+        ]
+      },
+      "ro": {
+        "titre": "Povești despre muzee",
+        "sujets": [
+          "Ashmolean, primul muzeu public",
+          "Cum a devenit Luvrul muzeu",
+          "Înființarea British Museum",
+          "Jaful de la Muzeul Gardner",
+          "Operațiunea Rondul de noapte",
+          "Camera de chihlimbar pierdută",
+          "Noaptea muzeelor",
+          "Zilele cu intrare liberă la muzee"
+        ]
+      },
+      "tr": {
+        "titre": "Müzelerin hikâyeleri",
+        "sujets": [
+          "İlk halka açık müze: Ashmolean",
+          "Louvre nasıl müze oldu",
+          "British Museum'un kuruluşu",
+          "Gardner Müzesi soygunu",
+          "Gece Devriyesi Operasyonu",
+          "Kayıp Kehribar Oda",
+          "Müze geceleri",
+          "Müzelerin açık kapı günleri"
+        ]
+      },
+      "hu": {
+        "titre": "A múzeumok történetei",
+        "sujets": [
+          "Az Ashmolean, az első nyilvános múzeum",
+          "Hogyan lett a Louvre múzeum",
+          "A British Museum megalapítása",
+          "A Gardner Múzeum kifosztása",
+          "Az Éjjeli őrjárat-projekt",
+          "Az elveszett Borostyánszoba",
+          "A múzeumok éjszakája",
+          "Belépődíj nélküli múzeumi napok"
         ]
       }
     },
@@ -137,6 +563,96 @@
           "The Vasa Museum",
           "The Museum of Broken Relationships"
         ]
+      },
+      "it": {
+        "titre": "Piccoli musei che valgono una deviazione",
+        "sujets": [
+          "Il Sir John Soane's Museum",
+          "Il Pitt Rivers Museum",
+          "La Wallace Collection",
+          "La Frick Collection",
+          "Il Musée Rodin",
+          "Il Musée Jacquemart-André",
+          "Il Museo Sorolla",
+          "Il Teylers Museum",
+          "Il museo Vasa",
+          "Il Museo delle relazioni interrotte"
+        ]
+      },
+      "de": {
+        "titre": "Kleine Museen, die einen Umweg wert sind",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "Das Pitt Rivers Museum",
+          "Die Wallace Collection",
+          "Die Frick Collection",
+          "Das Musée Rodin",
+          "Das Musée Jacquemart-André",
+          "Das Museo Sorolla",
+          "Das Teylers Museum",
+          "Das Vasa-Museum",
+          "Das Museum der zerbrochenen Beziehungen"
+        ]
+      },
+      "sv": {
+        "titre": "Små museer värda en omväg",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "Pitt Rivers Museum",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "Teylers museum",
+          "Vasamuseet",
+          "Museet för brustna relationer"
+        ]
+      },
+      "ro": {
+        "titre": "Muzee mici care merită un ocol",
+        "sujets": [
+          "Muzeul Sir John Soane",
+          "Muzeul Pitt Rivers",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "Muzeul Teylers",
+          "Muzeul Vasa",
+          "Muzeul Relațiilor Destrămate"
+        ]
+      },
+      "tr": {
+        "titre": "Yolunu değiştirmeye değer küçük müzeler",
+        "sujets": [
+          "Sir John Soane Müzesi",
+          "Pitt Rivers Müzesi",
+          "Wallace Koleksiyonu",
+          "Frick Koleksiyonu",
+          "Rodin Müzesi",
+          "Jacquemart-André Müzesi",
+          "Sorolla Müzesi",
+          "Teylers Müzesi",
+          "Vasa Müzesi",
+          "Kırık İlişkiler Müzesi"
+        ]
+      },
+      "hu": {
+        "titre": "Kis múzeumok, amikért megéri kitérőt tenni",
+        "sujets": [
+          "Sir John Soane múzeuma",
+          "A Pitt Rivers Múzeum",
+          "A Wallace-gyűjtemény",
+          "A Frick-gyűjtemény",
+          "A Rodin Múzeum",
+          "A Jacquemart-André Múzeum",
+          "A Sorolla Múzeum",
+          "A Teylers Múzeum",
+          "A Vasa Múzeum",
+          "A Szakítások Múzeuma"
+        ]
       }
     },
     {
@@ -144,6 +660,30 @@
       "en": {
         "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
         "gras": "OR.. rush through it in an hour and remember nothing."
+      },
+      "it": {
+        "texte": "salvalo e portalo al museo la prossima volta. scegli tre cose da questa lista e vai a cercarle di persona.",
+        "gras": "O.. giralo in un'ora e non ricordarti niente."
+      },
+      "de": {
+        "texte": "speicher dir das und nimm es mit ins nächste museum. such dir drei dinge von der liste aus und finde sie vor ort.",
+        "gras": "ODER.. hetz in einer stunde durch und merk dir nichts."
+      },
+      "sv": {
+        "texte": "spara det här och ta med det till nästa museidag. välj tre saker från listan och leta upp dem på riktigt.",
+        "gras": "ELLER.. spring igenom på en timme och kom inte ihåg något."
+      },
+      "ro": {
+        "texte": "salvează asta și ia-o cu tine la următoarea vizită la muzeu. alege trei lucruri din lista asta și caută-le pe viu.",
+        "gras": "SAU.. treci prin el într-o oră și nu-ți amintești nimic."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir sonraki müze gününde yanına al. bu listeden üç şey seç ve git onları kendi gözünle bul.",
+        "gras": "YA DA.. bir saatte koştur ve hiçbir şey hatırlama."
+      },
+      "hu": {
+        "texte": "mentsd el, és vidd magaddal a következő múzeumos napodra. válassz ki hármat erről a listáról, és keresd meg őket élőben.",
+        "gras": "VAGY.. rohanj végig rajta egy óra alatt, és ne emlékezz semmire."
       }
     }
   ]

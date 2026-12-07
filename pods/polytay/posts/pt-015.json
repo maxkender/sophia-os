@@ -11,7 +11,8 @@
   "sl": "jutranje navade punc, ki se vsak dan naučijo nekaj novega",
   "de": "was mädchen, die jeden tag etwas lernen, morgens machen",
   "sk": "ranné zvyky dievčat, ktoré sa každý deň niečo naučia",
-  "sv": "morgonvanor hos tjejer som lär sig något varje dag"
+  "sv": "morgonvanor hos tjejer som lär sig något varje dag",
+  "hu": "reggeli szokások lányoknak, akik minden nap tanulnak valamit"
  },
  "legendes": {
   "en": "small mornings, big brains. steal one for tomorrow <3 #girlblogger #morningroutine #learning #selfimprovement #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "majhna jutra, veliki možgani. ukradi eno za jutri <3 #girlblogger #jutranjarutina #učenje #osebnirazvoj #thatgirl",
   "de": "kleine morgen, große köpfe. klau dir eine für morgen <3 #girlblogger #morgenroutine #lernen #selbstverbesserung #thatgirl",
   "sk": "malé rána, veľké mozgy. ukradni si jeden na zajtra <3 #girlblogger #rannarutina #ucenie #osobnyrozvoj #thatgirl",
-  "sv": "små morgnar, stora hjärnor. sno en till i morgon <3 #girlblogger #morgonrutin #lärande #självutveckling #thatgirl"
+  "sv": "små morgnar, stora hjärnor. sno en till i morgon <3 #girlblogger #morgonrutin #lärande #självutveckling #thatgirl",
+  "hu": "apró reggelek, nagy agyak. lopj el egyet holnapra <3 #girlblogger #reggelirutin #tanulás #önfejlesztés #thatgirl"
  },
  "musique": {
   "titre": "Contemplation",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "morgonvanor hos\ntjejer som lär sig\nnågot varje dag"
+   },
+   "hu": {
+    "titre": "reggeli szokások\nlányoknak, akik\nminden nap\ntanulnak valamit"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Ha en bok på nattduksbordet och läs en sida innan du rör mobilen. bara en, med ögonen fortfarande sömniga.",
      "Det första hjärnan får varje dag är något bra"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy oldal a telefon előtt",
+    "paragraphes": [
+     "Tarts egy könyvet az éjjeliszekrényeden, és olvass el egy oldalt, mielőtt hozzányúlsz a telefonodhoz. csak egyet, még álmos szemmel.",
+     "Az első, amit az agyad minden nap kap, valami jó"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Skriv ett nytt ord på en post-it-lapp och sätt den på spegeln. läs det medan du borstar tänderna.",
      "Sju ord i veckan, och de fastnar för att du ser dem varje morgon"
     ]
+   },
+   "hu": {
+    "titre": "2. egy szó egy cetlin",
+    "paragraphes": [
+     "Írj fel egy új szót egy cetlire, és ragaszd a tükrödre. olvasd el, miközben fogat mosol.",
+     "Heti hét szó, és tényleg megmaradnak, mert minden reggel látod őket"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. jag läser den till kaffet, sedan kommer ett litet quiz.",
      "Tio minuter, och jag börjar dagen med något nytt i huvudet"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke reggelihez",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. a kávém mellett olvasom, utána jön egy kis kvíz.",
+     "Tíz perc, és úgy kezdem a napot, hogy már tudok valami újat"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "I stället för femtio rubriker, välj en nyhet och läs hela artikeln. leta upp platsen på en karta om du inte känner till den.",
      "Du förstår världen lite bättre, och kan faktiskt prata om den"
     ]
+   },
+   "hu": {
+    "titre": "4. egy hír végigolvasva",
+    "paragraphes": [
+     "Ötven főcím helyett válassz egy hírt, és olvasd el az egész cikket. nézd meg a helyet a térképen, ha nem ismered.",
+     "Egy kicsit jobban érted a világot, és tényleg tudsz róla beszélni"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Ta en kort promenad med en fråga i huvudet, som varför löven byter färg. slå upp svaret när du kommer hem.",
      "Dina morgnar börjar med nyfikenhet i stället för en att-göra-lista"
     ]
+   },
+   "hu": {
+    "titre": "5. séta egy kérdéssel",
+    "paragraphes": [
+     "Menj el egy rövid sétára egy kérdéssel a fejedben, például hogy miért színeződnek el a levelek. otthon nézz utána a válasznak.",
+     "A reggeleid kíváncsisággal kezdődnek, nem teendőlistával"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

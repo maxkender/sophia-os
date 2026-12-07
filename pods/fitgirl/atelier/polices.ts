@@ -19,6 +19,7 @@
 // (le texte de sa couverture photo).
 // Ses posts « exercices » sur fond blanc (« MAKE LEGS & GLUTES YOUR NEXT FOCUS », 06/12) :
 // Anton (ses titres), Roboto Condensed 600 et 700 (ses annotations, ses pastilles).
+// Ses repas « by your goal » (07/12) : Archivo 900 étroit (ses titres), Nunito 900 (ses étiquettes).
 
 import { GlobalFonts } from "@napi-rs/canvas";
 import { join } from "node:path";
@@ -45,6 +46,8 @@ export const POLICE = {
   anton: "FG Anton",
   cond: "FG Roboto Condensed Bold",
   condDemi: "FG Roboto Condensed SemiBold",
+  archivo: "FG Archivo Black Condensed",
+  nunito9: "FG Nunito Black",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -65,3 +68,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-600.ttf"), POLICE.tiktok)
 GlobalFonts.registerFromPath(join(DOSSIER, "Anton-400.ttf"), POLICE.anton);
 GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-700.ttf"), POLICE.cond);
 GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-600.ttf"), POLICE.condDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "Archivo-900-66.ttf"), POLICE.archivo);
+GlobalFonts.registerFromPath(join(DOSSIER, "Nunito-900.ttf"), POLICE.nunito9);

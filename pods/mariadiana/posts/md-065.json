@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings That Lie To You A Little"
+  "en": "Paintings That Lie To You A Little",
+  "el": "Πίνακες που σου λένε λίγα ψέματα",
+  "es-419": "Pinturas que te mienten un poco",
+  "it": "Quadri che ti mentono un po'",
+  "fr": "Des tableaux qui vous mentent un peu",
+  "hu": "Festmények, amelyek kicsit hazudnak",
+  "sr": "Slike koje te malo lažu",
+  "hr": "Slike koje te malo lažu",
+  "lv": "Gleznas, kas tev mazliet melo",
+  "ro": "Tablouri care te mint puțin",
+  "pt-BR": "Pinturas que mentem um pouco pra você",
+  "cs": "Obrazy, které vám trochu lžou",
+  "de": "Gemälde, die dich ein bisschen anlügen",
+  "tr": "Sana biraz yalan söyleyen tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #washingtoncrossingthedelaware #panini #museum"
+  "en": "#arthistory #painting #washingtoncrossingthedelaware #panini #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #ουάσινγκτον #πανίνι #μουσείο",
+  "es-419": "#historiadelarte #pintura #washington #panini #museo",
+  "it": "#storiadellarte #pittura #washington #panini #museo",
+  "fr": "#histoiredelart #peinture #washington #panini #musée",
+  "hu": "#művészettörténet #festészet #washington #panini #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #vašington #panini #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #washington #panini #muzej",
+  "lv": "#mākslasvēsture #glezniecība #vašingtons #panīni #muzejs",
+  "ro": "#istoriaartei #pictură #washington #panini #muzeu",
+  "pt-BR": "#históriadaarte #pintura #washington #panini #museu",
+  "cs": "#dějinyumění #malířství #washington #panini #muzeum",
+  "de": "#kunstgeschichte #malerei #washington #panini #museum",
+  "tr": "#sanattarihi #resim #washington #panini #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin11-02.jpg",
    "en": {
     "titre": "Paintings That Lie To You A Little"
+   },
+   "el": {
+    "titre": "Πίνακες που σου λένε λίγα ψέματα"
+   },
+   "es-419": {
+    "titre": "Pinturas que te mienten un poco"
+   },
+   "it": {
+    "titre": "Quadri che ti mentono un po'"
+   },
+   "fr": {
+    "titre": "Des tableaux qui vous mentent un peu"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek kicsit hazudnak"
+   },
+   "sr": {
+    "titre": "Slike koje te malo lažu"
+   },
+   "hr": {
+    "titre": "Slike koje te malo lažu"
+   },
+   "lv": {
+    "titre": "Gleznas, kas tev mazliet melo"
+   },
+   "ro": {
+    "titre": "Tablouri care te mint puțin"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que mentem um pouco pra você"
+   },
+   "cs": {
+    "titre": "Obrazy, které vám trochu lžou"
+   },
+   "de": {
+    "titre": "Gemälde, die dich ein bisschen anlügen"
+   },
+   "tr": {
+    "titre": "Sana biraz yalan söyleyen tablolar"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "Washington Crossing the Delaware",
     "texte": "was painted in Germany in 1851, with the Rhine as a model for the river. The flag in the boat didn't exist yet: the Stars and Stripes was adopted in 1777, months after the crossing.",
+    "artiste": "Emanuel Leutze"
+   },
+   "el": {
+    "titre": "Ο Ουάσινγκτον διασχίζει τον Ντέλαγουερ",
+    "texte": "ζωγραφίστηκε στη Γερμανία το 1851, με τον Ρήνο για πρότυπο του ποταμού. Η σημαία στη βάρκα δεν υπήρχε ακόμα: η σημαία με τα αστέρια υιοθετήθηκε το 1777, μήνες μετά τη διάβαση.",
+    "artiste": "Εμάνουελ Λόιτσε"
+   },
+   "es-419": {
+    "titre": "Washington cruzando el Delaware",
+    "texte": "fue pintado en Alemania en 1851, con el Rin como modelo del río. La bandera de la barca aún no existía: las barras y estrellas se adoptaron en 1777, meses después del cruce.",
+    "artiste": "Emanuel Leutze"
+   },
+   "it": {
+    "titre": "Washington attraversa il Delaware",
+    "texte": "fu dipinto in Germania nel 1851, prendendo il Reno come modello per il fiume. La bandiera sulla barca non esisteva ancora: la bandiera a stelle e strisce fu adottata nel 1777, mesi dopo la traversata.",
+    "artiste": "Emanuel Leutze"
+   },
+   "fr": {
+    "titre": "Washington traversant le Delaware",
+    "texte": "a été peint en Allemagne en 1851, avec le Rhin pour modèle du fleuve. Le drapeau dans la barque n'existait pas encore : la bannière étoilée a été adoptée en 1777, des mois après la traversée.",
+    "artiste": "Emanuel Leutze"
+   },
+   "hu": {
+    "titre": "Washington átkel a Delaware-en",
+    "texte": "1851-ben készült Németországban, a folyóhoz a Rajna szolgált mintául. A zászló a csónakban akkor még nem létezett: a csillagos-sávos lobogót 1777-ben fogadták el, hónapokkal az átkelés után.",
+    "artiste": "Emanuel Leutze"
+   },
+   "sr": {
+    "titre": "Vašington prelazi Delaver",
+    "texte": "naslikan je u Nemačkoj 1851. godine, a model za reku bila je Rajna. Zastava u čamcu tada još nije postojala: zastava sa zvezdama i prugama usvojena je 1777, mesecima posle prelaska.",
+    "artiste": "Emanuel Lojce"
+   },
+   "hr": {
+    "titre": "Washington prelazi Delaware",
+    "texte": "naslikan je u Njemačkoj 1851., a model za rijeku bila je Rajna. Zastava u čamcu tada još nije postojala: zastava sa zvjezdicama i prugama prihvaćena je 1777., mjesecima nakon prijelaza.",
+    "artiste": "Emanuel Leutze"
+   },
+   "lv": {
+    "titre": "Vašingtons šķērso Delavēru",
+    "texte": "gleznota Vācijā 1851. gadā, par upes paraugu ņemot Reinu. Karogs laivā tad vēl nepastāvēja: zvaigžņu un svītru karogu pieņēma 1777. gadā, mēnešus pēc pārcelšanās.",
+    "artiste": "Emanuels Loice"
+   },
+   "ro": {
+    "titre": "Washington traversând Delaware",
+    "texte": "a fost pictat în Germania în 1851, cu Rinul drept model pentru râu. Steagul din barcă nu exista încă: drapelul cu stele și dungi a fost adoptat în 1777, la câteva luni după traversare.",
+    "artiste": "Emanuel Leutze"
+   },
+   "pt-BR": {
+    "titre": "Washington atravessando o Delaware",
+    "texte": "foi pintado na Alemanha em 1851, com o Reno como modelo para o rio. A bandeira no barco ainda não existia: a bandeira de estrelas e listras foi adotada em 1777, meses depois da travessia.",
+    "artiste": "Emanuel Leutze"
+   },
+   "cs": {
+    "titre": "Washington překračuje Delaware",
+    "texte": "vznikl v Německu v roce 1851 a jako předloha řeky posloužil Rýn. Vlajka na lodi tehdy ještě neexistovala: hvězdy a pruhy byly přijaty v roce 1777, měsíce po přechodu.",
+    "artiste": "Emanuel Leutze"
+   },
+   "de": {
+    "titre": "Washington überquert den Delaware",
+    "texte": "entstand 1851 in Deutschland, mit dem Rhein als Vorbild für den Fluss. Die Flagge im Boot gab es noch gar nicht: Die Stars and Stripes wurden erst 1777 eingeführt, Monate nach der Überquerung.",
+    "artiste": "Emanuel Leutze"
+   },
+   "tr": {
+    "titre": "Washington Delaware'i Geçiyor",
+    "texte": "1851'de Almanya'da, nehir için Ren örnek alınarak yapıldı. Kayıktaki bayrak o zaman henüz yoktu: yıldızlı ve çizgili bayrak, geçişten aylar sonra, 1777'de kabul edildi.",
     "artiste": "Emanuel Leutze"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "Ancient Rome",
     "texte": "shows a gallery that never existed, its walls covered with paintings of Rome's ancient monuments. Artura gives me one painting a day and the story behind it; this one stayed with me.",
     "artiste": "Giovanni Paolo Panini"
+   },
+   "el": {
+    "titre": "Η αρχαία Ρώμη",
+    "texte": "δείχνει μια πινακοθήκη που δεν υπήρξε ποτέ, με τους τοίχους γεμάτους πίνακες με τα αρχαία μνημεία της Ρώμης. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία πίσω του· αυτός μου έμεινε.",
+    "artiste": "Τζοβάνι Πάολο Πανίνι"
+   },
+   "es-419": {
+    "titre": "La Roma antigua",
+    "texte": "muestra una galería que nunca existió, con las paredes cubiertas de cuadros de los monumentos antiguos de Roma. Artura me da una pintura al día y la historia que hay detrás; esta se me quedó grabada.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "it": {
+    "titre": "Roma antica",
+    "texte": "mostra una galleria mai esistita, con le pareti coperte di quadri dei monumenti antichi di Roma. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "fr": {
+    "titre": "La Rome antique",
+    "texte": "montre une galerie qui n'a jamais existé, aux murs couverts de tableaux des monuments antiques de Rome. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "hu": {
+    "titre": "Az ókori Róma",
+    "texte": "egy sosem létezett képtárat mutat, falain Róma ókori emlékeit ábrázoló festményekkel. Az Artura app minden nap ad egy festményt és a mögötte álló történetet; ez velem maradt.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "sr": {
+    "titre": "Antički Rim",
+    "texte": "prikazuje galeriju koja nikada nije postojala, zidova prekrivenih slikama antičkih spomenika Rima. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Đovani Paolo Panini"
+   },
+   "hr": {
+    "titre": "Antički Rim",
+    "texte": "prikazuje galeriju koja nikada nije postojala, zidova prekrivenih slikama antičkih spomenika Rima. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala u srcu.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "lv": {
+    "titre": "Senā Roma",
+    "texte": "rāda galeriju, kas nekad nav pastāvējusi, ar sienām, kas pilnas ar Romas antīko pieminekļu gleznām. Lietotne Artura man katru dienu dod vienu gleznu un stāstu aiz tās; šī palika ar mani.",
+    "artiste": "Džovanni Paolo Panīni"
+   },
+   "ro": {
+    "titre": "Roma antică",
+    "texte": "arată o galerie care n-a existat niciodată, cu pereții acoperiți de tablouri cu monumentele antice ale Romei. Aplicația Artura îmi oferă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "pt-BR": {
+    "titre": "A Roma antiga",
+    "texte": "mostra uma galeria que nunca existiu, com as paredes cobertas de quadros dos monumentos antigos de Roma. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "cs": {
+    "titre": "Antický Řím",
+    "texte": "ukazuje galerii, která nikdy neexistovala, se stěnami pokrytými obrazy antických památek Říma. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "de": {
+    "titre": "Das antike Rom",
+    "texte": "zeigt eine Galerie, die es nie gab, ihre Wände voller Bilder der antiken Monumente Roms. Die App Artura schenkt mir jeden Tag ein Gemälde und die Geschichte dahinter; dieses ist mir geblieben.",
+    "artiste": "Giovanni Paolo Panini"
+   },
+   "tr": {
+    "titre": "Antik Roma",
+    "texte": "hiç var olmamış bir galeriyi, duvarları Roma'nın antik anıtlarının resimleriyle kaplı hâlde gösteriyor. Artura uygulaması bana her gün bir tablo ve ardındaki hikâyeyi veriyor; bu benimle kaldı.",
+    "artiste": "Giovanni Paolo Panini"
    }
   },
   {
@@ -79,6 +274,71 @@
    "en": {
     "titre": "Capriccio with St. Paul's and Old London Bridge",
     "texte": "puts London's real landmarks behind an imaginary Italian loggia. Antonio Joli painted it while working as a stage designer at a London opera house.",
+    "artiste": "Antonio Joli"
+   },
+   "el": {
+    "titre": "Καπρίτσιο με τον Άγιο Παύλο και την παλιά Γέφυρα του Λονδίνου",
+    "texte": "βάζει τα αληθινά αξιοθέατα του Λονδίνου πίσω από μια φανταστική ιταλική λότζια. Ο Αντόνιο Τζόλι το ζωγράφισε όταν δούλευε σκηνογράφος σε μια όπερα του Λονδίνου.",
+    "artiste": "Αντόνιο Τζόλι"
+   },
+   "es-419": {
+    "titre": "Capricho con San Pablo y el viejo Puente de Londres",
+    "texte": "pone los monumentos reales de Londres detrás de una logia italiana imaginaria. Antonio Joli lo pintó mientras trabajaba como escenógrafo en una ópera de Londres.",
+    "artiste": "Antonio Joli"
+   },
+   "it": {
+    "titre": "Capriccio con San Paolo e il vecchio London Bridge",
+    "texte": "mette i veri monumenti di Londra dietro una loggia italiana immaginaria. Antonio Joli lo dipinse mentre lavorava come scenografo in un teatro d'opera di Londra.",
+    "artiste": "Antonio Joli"
+   },
+   "fr": {
+    "titre": "Caprice avec Saint-Paul et le vieux pont de Londres",
+    "texte": "place les vrais monuments de Londres derrière une loggia italienne imaginaire. Antonio Joli l'a peint quand il était décorateur dans un opéra de Londres.",
+    "artiste": "Antonio Joli"
+   },
+   "hu": {
+    "titre": "Capriccio a Szent Pállal és a London Bridge-dzsel",
+    "texte": "London valódi nevezetességeit egy képzelt itáliai loggia mögé helyezi. Antonio Joli akkor festette, amikor díszlettervezőként dolgozott egy londoni operaházban.",
+    "artiste": "Antonio Joli"
+   },
+   "sr": {
+    "titre": "Kapričo sa Svetim Pavlom i starim Londonskim mostom",
+    "texte": "stavlja prave londonske znamenitosti iza izmišljene italijanske lođe. Antonio Joli ju je naslikao dok je radio kao scenograf u jednoj londonskoj operi.",
+    "artiste": "Antonio Joli"
+   },
+   "hr": {
+    "titre": "Capriccio sa Svetim Pavlom i starim Londonskim mostom",
+    "texte": "stavlja prave londonske znamenitosti iza izmišljene talijanske lođe. Antonio Joli naslikao ga je dok je radio kao scenograf u jednoj londonskoj operi.",
+    "artiste": "Antonio Joli"
+   },
+   "lv": {
+    "titre": "Kapričo ar Svētā Pāvila katedrāli un veco Londonas tiltu",
+    "texte": "novieto īstos Londonas apskates objektus aiz iedomātas itāļu lodžijas. Antonio Joli to gleznoja, strādājot par scenogrāfu kādā Londonas operā.",
+    "artiste": "Antonio Joli"
+   },
+   "ro": {
+    "titre": "Capriciu cu Catedrala Sf. Pavel și vechiul Pod al Londrei",
+    "texte": "așază monumentele reale ale Londrei în spatele unei loggii italiene imaginare. Antonio Joli l-a pictat pe când lucra ca scenograf la o operă din Londra.",
+    "artiste": "Antonio Joli"
+   },
+   "pt-BR": {
+    "titre": "Capricho com São Paulo e a velha Ponte de Londres",
+    "texte": "coloca os monumentos reais de Londres atrás de uma loggia italiana imaginária. Antonio Joli o pintou quando trabalhava como cenógrafo numa ópera de Londres.",
+    "artiste": "Antonio Joli"
+   },
+   "cs": {
+    "titre": "Capriccio s katedrálou sv. Pavla a starým Londýnským mostem",
+    "texte": "staví skutečné londýnské památky za vymyšlenou italskou lodžii. Antonio Joli ho namaloval, když pracoval jako scénograf v jedné londýnské opeře.",
+    "artiste": "Antonio Joli"
+   },
+   "de": {
+    "titre": "Capriccio mit St. Paul's und der alten London Bridge",
+    "texte": "setzt Londons echte Wahrzeichen hinter eine erfundene italienische Loggia. Antonio Joli malte es, als er als Bühnenbildner an einem Londoner Opernhaus arbeitete.",
+    "artiste": "Antonio Joli"
+   },
+   "tr": {
+    "titre": "Aziz Paul Katedrali ve Eski Londra Köprüsü ile Kapriçyo",
+    "texte": "Londra'nın gerçek simgelerini hayalî bir İtalyan revakının arkasına yerleştiriyor. Antonio Joli bunu Londra'da bir opera binasında sahne tasarımcısı olarak çalışırken yaptı.",
     "artiste": "Antonio Joli"
    }
   }

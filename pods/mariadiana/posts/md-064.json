@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "7305eb4c-6e9c-4190-b03c-fd09c9952188",
  "titre": {
-  "en": "Paintings Everyone Knows But Nobody Sees"
+  "en": "Paintings Everyone Knows But Nobody Sees",
+  "el": "Πίνακες που όλοι ξέρουν, κανείς δεν βλέπει",
+  "es-419": "Pinturas que todos conocen y nadie ve",
+  "it": "Quadri noti a tutti, visti da nessuno",
+  "fr": "Des tableaux connus de tous, vus par personne",
+  "hu": "Ismert festmények, amiket senki sem lát",
+  "sr": "Slike koje svi znaju, a niko ne vidi",
+  "hr": "Slike koje svi znaju, a nitko ne vidi",
+  "lv": "Gleznas, ko zina visi, bet neredz neviens",
+  "ro": "Tablouri știute de toți, văzute de nimeni",
+  "pt-BR": "Quadros que todos conhecem e ninguém vê",
+  "cs": "Obrazy, které všichni znají, ale nikdo nevidí",
+  "de": "Gemälde, die jeder kennt und keiner sieht",
+  "tr": "Herkesin bilip kimsenin görmediği tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #thomascole #winslowhomer #museum"
+  "en": "#arthistory #painting #thomascole #winslowhomer #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #thomascole #winslowhomer #μουσείο",
+  "es-419": "#historiadelarte #pintura #thomascole #winslowhomer #museo",
+  "it": "#storiadellarte #pittura #thomascole #winslowhomer #museo",
+  "fr": "#histoiredelart #peinture #thomascole #winslowhomer #musée",
+  "hu": "#művészettörténet #festészet #thomascole #winslowhomer #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #thomascole #winslowhomer #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #thomascole #winslowhomer #muzej",
+  "lv": "#mākslasvēsture #glezniecība #thomascole #winslowhomer #muzejs",
+  "ro": "#istoriaartei #pictură #thomascole #winslowhomer #muzeu",
+  "pt-BR": "#históriadaarte #pintura #thomascole #winslowhomer #museu",
+  "cs": "#dějinyumění #malířství #thomascole #winslowhomer #muzeum",
+  "de": "#kunstgeschichte #malerei #thomascole #winslowhomer #museum",
+  "tr": "#sanattarihi #resim #thomascole #winslowhomer #müze"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -54,6 +80,45 @@
    "image": "images/pinterest/pin11-01.jpg",
    "en": {
     "titre": "Paintings Everyone Knows But Nobody Sees"
+   },
+   "el": {
+    "titre": "Πίνακες που όλοι ξέρουν, κανείς δεν βλέπει"
+   },
+   "es-419": {
+    "titre": "Pinturas que todos conocen y nadie ve"
+   },
+   "it": {
+    "titre": "Quadri noti a tutti, visti da nessuno"
+   },
+   "fr": {
+    "titre": "Des tableaux connus de tous, vus par personne"
+   },
+   "hu": {
+    "titre": "Ismert festmények, amiket senki sem lát"
+   },
+   "sr": {
+    "titre": "Slike koje svi znaju, a niko ne vidi"
+   },
+   "hr": {
+    "titre": "Slike koje svi znaju, a nitko ne vidi"
+   },
+   "lv": {
+    "titre": "Gleznas, ko zina visi, bet neredz neviens"
+   },
+   "ro": {
+    "titre": "Tablouri știute de toți, văzute de nimeni"
+   },
+   "pt-BR": {
+    "titre": "Quadros que todos conhecem e ninguém vê"
+   },
+   "cs": {
+    "titre": "Obrazy, které všichni znají, ale nikdo nevidí"
+   },
+   "de": {
+    "titre": "Gemälde, die jeder kennt und keiner sieht"
+   },
+   "tr": {
+    "titre": "Herkesin bilip kimsenin görmediği tablolar"
    }
   },
   {
@@ -62,6 +127,71 @@
    "en": {
     "titre": "The Oxbow",
     "texte": "was painted by Thomas Cole in 1836. On the far hill, the cleared fields spell the Hebrew letters for Noah, and Cole painted himself, tiny, at his easel in the foreground.",
+    "artiste": "Thomas Cole"
+   },
+   "el": {
+    "titre": "Το Oxbow",
+    "texte": "ζωγραφίστηκε από τον Τόμας Κόουλ το 1836. Στον μακρινό λόφο, τα ξέφωτα σχηματίζουν τα εβραϊκά γράμματα του ονόματος Νώε, και ο Κόουλ ζωγράφισε τον εαυτό του, μικροσκοπικό, στο καβαλέτο του, στο πρώτο πλάνο.",
+    "artiste": "Τόμας Κόουλ"
+   },
+   "es-419": {
+    "titre": "El Oxbow",
+    "texte": "fue pintado por Thomas Cole en 1836. En la colina del fondo, los campos talados forman las letras hebreas de Noé, y Cole se pintó a sí mismo, diminuto, frente a su caballete en primer plano.",
+    "artiste": "Thomas Cole"
+   },
+   "it": {
+    "titre": "L'Oxbow",
+    "texte": "fu dipinto da Thomas Cole nel 1836. Sulla collina lontana, i campi disboscati formano le lettere ebraiche di Noè, e Cole si dipinse minuscolo, al cavalletto, in primo piano.",
+    "artiste": "Thomas Cole"
+   },
+   "fr": {
+    "titre": "L'Oxbow",
+    "texte": "a été peint par Thomas Cole en 1836. Sur la colline au loin, les champs défrichés forment les lettres hébraïques de Noé, et Cole s'est peint lui-même, minuscule, à son chevalet au premier plan.",
+    "artiste": "Thomas Cole"
+   },
+   "hu": {
+    "titre": "Az Oxbow",
+    "texte": "Thomas Cole festette 1836-ban. A távoli dombon a kiirtott erdőfoltok kiadják Noé nevének héber betűit, Cole pedig önmagát is odafestette, apró alakként, a festőállványa mellett az előtérben.",
+    "artiste": "Thomas Cole"
+   },
+   "sr": {
+    "titre": "Oksbou",
+    "texte": "je naslikao Tomas Kol 1836. godine. Na dalekom brdu, iskrčena polja ispisuju hebrejska slova Nojevog imena, a Kol je naslikao i sebe, sićušnog, za štafelajem u prvom planu.",
+    "artiste": "Tomas Kol"
+   },
+   "hr": {
+    "titre": "Oxbow",
+    "texte": "je naslikao Thomas Cole 1836. godine. Na dalekom brdu iskrčena polja ispisuju hebrejska slova Noina imena, a Cole je naslikao i sebe, sićušnog, za štafelajem u prvom planu.",
+    "artiste": "Thomas Cole"
+   },
+   "lv": {
+    "titre": "Oksbovs",
+    "texte": "1836. gadā gleznoja Tomass Kouls. Tālajā kalnā izcirstie lauki veido Noasa vārda ebreju burtus, un Kouls priekšplānā uzgleznoja arī sevi — sīku, pie molberta.",
+    "artiste": "Tomass Kouls"
+   },
+   "ro": {
+    "titre": "Oxbow",
+    "texte": "a fost pictat de Thomas Cole în 1836. Pe dealul din depărtare, câmpurile defrișate formează literele ebraice ale numelui lui Noe, iar Cole s-a pictat pe sine, minuscul, la șevalet, în prim-plan.",
+    "artiste": "Thomas Cole"
+   },
+   "pt-BR": {
+    "titre": "O Oxbow",
+    "texte": "foi pintado por Thomas Cole em 1836. Na colina ao longe, os campos desmatados formam as letras hebraicas de Noé, e Cole se pintou, minúsculo, diante do cavalete em primeiro plano.",
+    "artiste": "Thomas Cole"
+   },
+   "cs": {
+    "titre": "Oxbow",
+    "texte": "namaloval Thomas Cole v roce 1836. Na vzdáleném kopci tvoří vykácená pole hebrejská písmena Noemova jména a Cole v popředí namaloval i sám sebe, drobounkého, u stojanu.",
+    "artiste": "Thomas Cole"
+   },
+   "de": {
+    "titre": "Der Oxbow",
+    "texte": "wurde 1836 von Thomas Cole gemalt. Auf dem fernen Hügel bilden die gerodeten Felder die hebräischen Buchstaben für Noah, und Cole malte sich selbst, winzig, an der Staffelei im Vordergrund.",
+    "artiste": "Thomas Cole"
+   },
+   "tr": {
+    "titre": "Oxbow",
+    "texte": "1836'da Thomas Cole tarafından yapıldı. Uzaktaki tepede açılmış tarlalar Nuh adının İbranice harflerini oluşturuyor ve Cole ön planda kendini de, minicik, şövalesinin başında resmetti.",
     "artiste": "Thomas Cole"
    }
   },
@@ -72,6 +202,71 @@
     "titre": "The Gulf Stream",
     "texte": "shows a sailor adrift among sharks, with a waterspout behind him. I only noticed the ship on the horizon, maybe coming to save him because of Artura, which zooms into the details you'd miss.",
     "artiste": "Winslow Homer"
+   },
+   "el": {
+    "titre": "Το Ρεύμα του Κόλπου",
+    "texte": "δείχνει έναν ναύτη ακυβέρνητο ανάμεσα σε καρχαρίες, με έναν υδροστρόβιλο πίσω του. Πρόσεξα το πλοίο στον ορίζοντα, που ίσως έρχεται να τον σώσει, μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Γουίνσλοου Χόμερ"
+   },
+   "es-419": {
+    "titre": "La corriente del Golfo",
+    "texte": "muestra a un marinero a la deriva entre tiburones, con una tromba de agua detrás. Solo noté el barco en el horizonte, que quizá viene a salvarlo, gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Winslow Homer"
+   },
+   "it": {
+    "titre": "La corrente del Golfo",
+    "texte": "mostra un marinaio alla deriva tra gli squali, con una tromba d'acqua alle spalle. Ho notato la nave all'orizzonte, che forse sta venendo a salvarlo, solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Winslow Homer"
+   },
+   "fr": {
+    "titre": "Le Gulf Stream",
+    "texte": "montre un marin à la dérive parmi les requins, une trombe d'eau derrière lui. Je n'ai remarqué le navire à l'horizon, qui vient peut-être le sauver, que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Winslow Homer"
+   },
+   "hu": {
+    "titre": "A Golf-áramlat",
+    "texte": "egy cápák között sodródó tengerészt mutat, mögötte tölcsérrel. A horizonton álló hajót, amely talán a megmentésére jön, csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Winslow Homer"
+   },
+   "sr": {
+    "titre": "Golfska struja",
+    "texte": "prikazuje mornara koga nosi struja među ajkulama, s pijavicom iza njega. Brod na horizontu, koji možda dolazi da ga spase, primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Vinslou Homer"
+   },
+   "hr": {
+    "titre": "Golfska struja",
+    "texte": "prikazuje mornara kojeg nosi struja među morskim psima, s pijavicom iza njega. Brod na obzoru, koji ga možda dolazi spasiti, primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Winslow Homer"
+   },
+   "lv": {
+    "titre": "Golfa straume",
+    "texte": "rāda jūrnieku, ko starp haizivīm nes straume, ar ūdens viesuli aiz muguras. Kuģi pie horizonta, kas varbūt nāk viņu glābt, pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Vinslovs Homers"
+   },
+   "ro": {
+    "titre": "Curentul Golfului",
+    "texte": "arată un marinar în derivă printre rechini, cu o trombă de apă în spate. Am observat corabia de la orizont, care poate vine să-l salveze, doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Winslow Homer"
+   },
+   "pt-BR": {
+    "titre": "A Corrente do Golfo",
+    "texte": "mostra um marinheiro à deriva entre tubarões, com uma tromba-d'água atrás dele. Só notei o navio no horizonte, que talvez venha salvá-lo, graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Winslow Homer"
+   },
+   "cs": {
+    "titre": "Golfský proud",
+    "texte": "ukazuje námořníka unášeného mezi žraloky, za ním vodní smršť. Lodi na obzoru, která ho možná jede zachránit, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Winslow Homer"
+   },
+   "de": {
+    "titre": "Der Golfstrom",
+    "texte": "zeigt einen Seemann, der zwischen Haien treibt, hinter ihm eine Wasserhose. Das Schiff am Horizont, das ihn vielleicht retten kommt, habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Winslow Homer"
+   },
+   "tr": {
+    "titre": "Gulf Stream",
+    "texte": "köpekbalıkları arasında sürüklenen bir denizciyi, arkasında bir su hortumuyla gösteriyor. Ufukta, belki onu kurtarmaya gelen gemiyi ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Winslow Homer"
    }
   },
   {
@@ -80,6 +275,71 @@
    "en": {
     "titre": "Heart of the Andes",
     "texte": "drew crowds in New York in 1859; visitors paid 25 cents and used opera glasses to study it. Church carved his own name into the bark of a tree on the left.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "el": {
+    "titre": "Η Καρδιά των Άνδεων",
+    "texte": "τράβηξε πλήθη στη Νέα Υόρκη το 1859· οι επισκέπτες πλήρωναν 25 σεντς και τη μελετούσαν με κιάλια θεάτρου. Ο Τσερτς χάραξε το όνομά του στον φλοιό ενός δέντρου αριστερά.",
+    "artiste": "Φρέντερικ Τσερτς"
+   },
+   "es-419": {
+    "titre": "El corazón de los Andes",
+    "texte": "atrajo multitudes en Nueva York en 1859: los visitantes pagaban 25 centavos y lo estudiaban con binoculares de teatro. Church grabó su nombre en la corteza de un árbol a la izquierda.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "it": {
+    "titre": "Il cuore delle Ande",
+    "texte": "attirò folle a New York nel 1859: i visitatori pagavano 25 centesimi e lo studiavano con il binocolo da teatro. Church incise il proprio nome nella corteccia di un albero a sinistra.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "fr": {
+    "titre": "Le Cœur des Andes",
+    "texte": "a attiré les foules à New York en 1859 : les visiteurs payaient 25 cents et l'étudiaient avec des jumelles de théâtre. Church a gravé son nom dans l'écorce d'un arbre, à gauche.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "hu": {
+    "titre": "Az Andok szíve",
+    "texte": "1859-ben tömegeket vonzott New Yorkban: a látogatók 25 centet fizettek, és színházi látcsővel tanulmányozták. Church a nevét egy bal oldali fa kérgébe véste.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "sr": {
+    "titre": "Srce Anda",
+    "texte": "je 1859. privuklo gomile u Njujorku: posetioci su plaćali 25 centi i proučavali ga pozorišnim dvogledima. Čerč je urezao svoje ime u koru drveta levo.",
+    "artiste": "Frederik Čerč"
+   },
+   "hr": {
+    "titre": "Srce Anda",
+    "texte": "je 1859. privuklo mnoštvo u New Yorku: posjetitelji su plaćali 25 centi i proučavali ga kazališnim dalekozorima. Church je urezao svoje ime u koru stabla lijevo.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "lv": {
+    "titre": "Andu sirds",
+    "texte": "1859. gadā Ņujorkā pievilka pūļus: apmeklētāji maksāja 25 centus un pētīja to ar teātra binokļiem. Čērčs savu vārdu iegrieza koka mizā pa kreisi.",
+    "artiste": "Frederiks Čērčs"
+   },
+   "ro": {
+    "titre": "Inima Anzilor",
+    "texte": "a atras mulțimi la New York în 1859: vizitatorii plăteau 25 de cenți și îl studiau cu binocluri de teatru. Church și-a scrijelit numele în scoarța unui copac din stânga.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "pt-BR": {
+    "titre": "O Coração dos Andes",
+    "texte": "atraiu multidões em Nova York em 1859: os visitantes pagavam 25 centavos e o estudavam com binóculos de teatro. Church gravou o próprio nome na casca de uma árvore à esquerda.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "cs": {
+    "titre": "Srdce And",
+    "texte": "přilákalo v roce 1859 v New Yorku davy: návštěvníci platili 25 centů a prohlíželi si ho divadelními kukátky. Church vyryl své jméno do kůry stromu vlevo.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "de": {
+    "titre": "Das Herz der Anden",
+    "texte": "zog 1859 in New York die Massen an: Besucher zahlten 25 Cent und betrachteten es mit Operngläsern. Church ritzte seinen Namen in die Rinde eines Baums links.",
+    "artiste": "Frederic Edwin Church"
+   },
+   "tr": {
+    "titre": "And Dağları'nın Kalbi",
+    "texte": "1859'da New York'ta kalabalıkları çekti: ziyaretçiler 25 sent ödeyip onu tiyatro dürbünleriyle inceledi. Church adını soldaki bir ağacın kabuğuna kazıdı.",
     "artiste": "Frederic Edwin Church"
    }
   }

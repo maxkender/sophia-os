@@ -1,0 +1,537 @@
+{
+  "id": "sx-007",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+    "vues": 54900,
+    "publie_le": "2026-09-24",
+    "accroche": "Top 5 Skin Mistakes (don't ruin ur face)"
+  },
+  "titre": "DON'T do these skin mistakes and keep your skin healthy 🍀 #glowuptips #howtoglowup #skincaretips #selfimprovement #fyp",
+  "musique": {
+    "titre": "NON MI INNAMORERÓ (Brazilian Remix)",
+    "url": "https://www.tiktok.com/music/non-mi-innamorero-brazilian-remix-7677698634461562896"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Son « DON'T do these 5 Mistakes » (54,9 k vues, 24/09, relevé à la veille du 03/12) : 5 de ses 6 slides. Sans « Toothpaste on pimples » : Colgate et Crest en grand. Le titre devient « Top skin mistakes » (4 numéros), et ses petites lignes d'explication sont retirées (pas d'affirmation de santé). Ses cases sont quatre photos différentes et sa légende est à cheval sur la ligne du milieu : chaque case est recadrée sur sa partie propre (le haut garde ses ~690 premières lignes, le bas part de ~790). La slide de l'appli est en 4e : sa grille de repas (son « 24H debloating guide », slide 5), avec le téléphone de Calyra en bas à gauche et le texte sans appli.",
+  "images": {
+    "images/source/7689140329898970401/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+      "slide": 1
+    },
+    "images/source/7689140329898970401/3.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+      "slide": 3
+    },
+    "images/source/7689140329898970401/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+      "slide": 4
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7689140329898970401/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+      "slide": 5
+    },
+    "images/source/7689140329898970401/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7689140329898970401",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7689140329898970401/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            31.509,
+            0
+          ],
+          "echelle": 0.8833
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            571.509,
+            0
+          ],
+          "echelle": 0.8833
+        },
+        {
+          "id": "bl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            24.759,
+            786
+          ],
+          "echelle": 0.9083
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            564.759,
+            786
+          ],
+          "echelle": 0.9083
+        },
+        {
+          "id": "plaque",
+          "type": "flou",
+          "box": [
+            722,
+            636,
+            170,
+            58
+          ],
+          "fondu": 8,
+          "rayon": 14
+        },
+        {
+          "id": "casquette",
+          "type": "flou",
+          "box": [
+            66,
+            585,
+            80,
+            105
+          ],
+          "fondu": 8,
+          "rayon": 10
+        },
+        {
+          "id": "ceinture",
+          "type": "efface",
+          "masque": "clair",
+          "box": [
+            196,
+            1222,
+            184,
+            40
+          ]
+        },
+        {
+          "id": "ceinture-bout",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            334,
+            1216,
+            46,
+            22
+          ]
+        },
+        {
+          "id": "logo-sweat",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            900,
+            1218,
+            90,
+            44
+          ]
+        }
+      ],
+      "texte": "Top skin mistakes\n(don't ruin ur face)",
+      "reference": "images/source/7689140329898970401/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: shirtless on a green lawn, sitting in a car trunk, white tank top on a street at sunset, smiling on a beach at dusk",
+        "media_id": "5916b72a-2c14-4f4f-bb2c-ad786bfd06b4"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/1.jpg"
+    },
+    {
+      "image": "images/source/7689140329898970401/3.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            13.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            553.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "bl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            32.238,
+            806
+          ],
+          "echelle": 0.8806
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            572.238,
+            806
+          ],
+          "echelle": 0.8806
+        }
+      ],
+      "texte": "4. Nose pore strips",
+      "reference": "images/source/7689140329898970401/3.jpg",
+      "banque": {
+        "legende": "four photo grid of young men wearing nose pore strips and one squeezing his nose",
+        "media_id": "96363d46-0b40-44e4-a4c6-d621909391c8"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/2.jpg"
+    },
+    {
+      "image": "images/source/7689140329898970401/4.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            13.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            553.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "bl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            32.238,
+            806
+          ],
+          "echelle": 0.8806
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            572.238,
+            806
+          ],
+          "echelle": 0.8806
+        }
+      ],
+      "texte": "3. Physical face scrubs",
+      "reference": "images/source/7689140329898970401/4.jpg",
+      "banque": {
+        "legende": "four photo grid: men with coffee face scrubs on their faces, a close-up of red irritated cheek skin, and dry flaky skin",
+        "media_id": "fe051b51-da1a-4b85-820c-aa71b9f0aab8"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/3.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          70,
+          980,
+          400,
+          650
+        ],
+        "rotation": 3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "deae04e0-0224-40ef-a78a-83da40351e79"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/4.jpg"
+    },
+    {
+      "image": "images/source/7689140329898970401/5.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            13.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            553.5,
+            0
+          ],
+          "echelle": 0.95
+        },
+        {
+          "id": "bl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            30.753,
+            802
+          ],
+          "echelle": 0.8861
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            570.753,
+            802
+          ],
+          "echelle": 0.8861
+        }
+      ],
+      "texte": "2. Sunbeds for acne",
+      "reference": "images/source/7689140329898970401/5.jpg",
+      "banque": {
+        "legende": "four photo grid: a man tanning on a beach chair, a young man with red skin, a close-up of sunburned skin, a man sunbathing on a lounger",
+        "media_id": "860f295c-eb78-4891-8caf-7b52fb1e0815"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/5.jpg"
+    },
+    {
+      "image": "images/source/7689140329898970401/6.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            12.744,
+            0
+          ],
+          "echelle": 0.9528
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            552.744,
+            0
+          ],
+          "echelle": 0.9528
+        },
+        {
+          "id": "bl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            31.131,
+            803
+          ],
+          "echelle": 0.8847
+        },
+        {
+          "id": "br-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            571.131,
+            803
+          ],
+          "echelle": 0.8847
+        }
+      ],
+      "texte": "1. Popping pimples",
+      "reference": "images/source/7689140329898970401/6.jpg",
+      "banque": {
+        "legende": "four photo grid: young men touching and squeezing spots on their face on pink and blue backgrounds",
+        "media_id": "d87e1213-9848-49fd-9c04-9baf97ed974c"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-007/6.jpg"
+    }
+  ]
+}

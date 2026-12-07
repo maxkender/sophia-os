@@ -1,0 +1,1533 @@
+{
+ "id": "mx-004",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+  "vues": 74000,
+  "publie_le": "2026-09-04",
+  "accroche": "HOW TO ACHIEVE BETTER CHIN PROJECTION (What actually works after trying everything)"
+ },
+ "papier": "images/source/7681732505170431254/papier.jpg",
+ "titre": {
+  "en": "How to achieve better chin projection",
+  "hu": "Így lesz hangsúlyosabb az állad",
+  "sr": "Kako da izbaciš bradu napred",
+  "it": "Come ottenere un mento più pronunciato",
+  "pt-BR": "Como ter um queixo mais projetado",
+  "tr": "Daha belirgin bir çene nasıl olur",
+  "de": "So bekommst du ein markanteres Kinn"
+ },
+ "legendes": {
+  "en": "What actually works after trying everything 🗿 #jawline #chin #glowup #posture #selfimprovement",
+  "hu": "Ami tényleg működik, mindent kipróbálva 🗿 #allkapocs #all #glowup #testtartas #onfejlesztes",
+  "sr": "Šta zaista radi kad sve probaš 🗿 #vilica #brada #glowup #drzanje #samorazvoj",
+  "it": "Cosa funziona davvero dopo aver provato tutto 🗿 #mascella #mento #glowup #postura #crescitapersonale",
+  "pt-BR": "O que funciona de verdade depois de testar tudo 🗿 #mandibula #queixo #glowup #postura #autocuidado",
+  "tr": "Her şeyi denedikten sonra gerçekten işe yarayan 🗿 #çenehattı #çene #glowup #duruş #kişiselgelişim",
+  "de": "Was wirklich funktioniert, nachdem ich alles probiert habe 🗿 #kieferlinie #kinn #glowup #haltung #selbstverbesserung"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7677643509263829778"
+ },
+ "notes": "Full test (accroche jamais faite chez nous, prise dans ses posts non refaits) : son post menton (74 k vues), 5 slides : couverture, BEFORE | AFTER, WHAT DEFINES CHIN PROJECTION, HOW TO FIX IT, fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« YOUR PLATE », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli, son bouton repris de sa slide 4). Ses paragraphes fins en Lato Regular (OFL). Conseil remplacé : « Mewing all day… fundamental for all maxilla and jaw development » (non prouvé) devient « Lower body fat » (la graisse sous le menton cache sa ligne). Aucune marque lisible.",
+ "images": {
+  "images/source/7681732505170431254/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slide": 1
+  },
+  "images/source/7681732505170431254/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slide": 2
+  },
+  "images/source/7681732505170431254/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slide": 3
+  },
+  "images/source/7681732505170431254/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slide": 4
+  },
+  "images/source/7681732505170431254/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slide": 5
+  },
+  "images/source/7681732505170431254/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7681732505170431254",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7681732505170431254/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      108,
+      238,
+      896,
+      478
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      152,
+      755,
+      760,
+      118
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      38,
+      1692,
+      324,
+      44
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      248,
+      940,
+      470
+     ],
+     "taille": 156,
+     "espace": 0.03,
+     "pas": 1.13,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      120,
+      764,
+      840,
+      112
+     ],
+     "taille": 44,
+     "espace": 0.1125,
+     "pas": 1.27,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO ACHIEVE\nBETTER\n*CHIN PROJECTION*",
+    "s": "(What actually works after\ntrying everything)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY LESZ\nHANGSÚLYOSABB\nAZ *ÁLLAD*",
+    "s": "(Ami tényleg működik,\nmindent kipróbálva)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA\nIZBACIŠ\n*BRADU* NAPRED",
+    "s": "(Šta zaista radi\nkad sve probaš)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME OTTENERE\nUN MENTO\n*PIÙ PRONUNCIATO*",
+    "s": "(Cosa funziona davvero\ndopo aver provato tutto)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO TER\nUM QUEIXO\n*MAIS PROJETADO*",
+    "s": "(O que funciona de verdade\ndepois de testar tudo)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "DAHA BELİRGİN\nBİR *ÇENE*\nNASIL OLUR",
+    "s": "(Her şeyi denedikten sonra\ngerçekten işe yarayan)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO BEKOMMST DU\nEIN MARKANTERES\n*KINN*",
+    "s": "(Was wirklich funktioniert,\nnachdem ich alles probiert habe)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7681732505170431254/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      36,
+      388,
+      470,
+      145
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      572,
+      388,
+      395,
+      145
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      282,
+      1532,
+      380,
+      60
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7681732505170431254/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      156,
+      272,
+      770,
+      435
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      62,
+      1142,
+      952,
+      482
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      88,
+      1638,
+      740,
+      56
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      280,
+      900,
+      430
+     ],
+     "taille": 141,
+     "espace": 0.04,
+     "pas": 1.11,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      88,
+      1156,
+      904,
+      480
+     ],
+     "taille": 47,
+     "espace": 0.1,
+     "pas": 1.28,
+     "lignes": 8,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      40,
+      1646,
+      776,
+      50
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHAT ACTUALLY\nDEFINES *CHIN*\n*PROJECTION*?",
+    "p": "*Pogonion* is the clinical term for the most forward point of your chin. It's ~measured against a line dropped from your lower lip~, perpendicular to a level head position. A chin that falls behind that line reads as *weak*",
+    "f": "SLIDE TO SEE IF YOURS IS WEAK",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MITŐL\nHANGSÚLYOS\nAZ *ÁLL*?",
+    "p": "A *pogonion* az áll legelöl lévő pontjának orvosi neve. ~Az alsó ajakról leejtett függőleges vonalhoz mérik~, egyenes fejtartás mellett. Ha az áll e vonal mögé esik, *gyengének* hat",
+    "f": "LAPOZZ: GYENGE-E A TIÉD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA ZAPRAVO\nODREĐUJE ISTURENOST\n*BRADE*?",
+    "p": "*Pogonion* je stručni naziv za najisturenu tačku brade. ~Meri se prema liniji spuštenoj od donje usne~, pod pravim uglom na ravan položaj glave. Brada koja pada iza te linije deluje *slabo*",
+    "f": "PREVUCI: DA LI JE TVOJA SLABA",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COSA DEFINISCE\nDAVVERO UN *MENTO*\n*PRONUNCIATO*?",
+    "p": "Il *pogonion* è il termine clinico per il punto più avanzato del mento. ~Si misura rispetto a una linea che scende dal labbro inferiore~, perpendicolare alla testa dritta. Un mento che cade dietro quella linea appare *debole*",
+    "f": "SCORRI: IL TUO È DEBOLE?",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE DEFINE\nUM *QUEIXO*\n*PROJETADO*?",
+    "p": "*Pogônio* é o termo clínico para o ponto mais à frente do queixo. ~Ele é medido em relação a uma linha que desce do lábio inferior~, perpendicular à cabeça reta. Um queixo atrás dessa linha parece *fraco*",
+    "f": "ARRASTE: O SEU É FRACO?",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "*ÇENEYİ*\nBELİRGİN YAPAN\nNEDİR?",
+    "p": "*Pogonion*, çenenin en öndeki noktasının tıbbi adıdır. ~Alt dudaktan inen bir çizgiye göre ölçülür~, baş düz dururken. Bu çizginin gerisinde kalan bir çene *zayıf* görünür",
+    "f": "SENİNKİ ZAYIF MI, KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS EIN *KINN*\nWIRKLICH\n*MARKANT* MACHT",
+    "p": "*Pogonion* ist der Fachbegriff für den vordersten Punkt deines Kinns. ~Gemessen wird an einer Linie, die von der Unterlippe nach unten fällt~, bei gerader Kopfhaltung. Liegt das Kinn hinter dieser Linie, wirkt es *schwach*",
+    "f": "WISCH WEITER: IST DEINS SCHWACH?",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7681732505170431254/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      206,
+      268,
+      668,
+      116
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      28,
+      438,
+      620,
+      66
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      56,
+      545,
+      672,
+      160
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      26,
+      788,
+      446,
+      136
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      48,
+      968,
+      648,
+      222
+     ]
+    },
+    {
+     "id": "e7",
+     "type": "efface",
+     "box": [
+      52,
+      1268,
+      506,
+      66
+     ]
+    },
+    {
+     "id": "e8",
+     "type": "efface",
+     "box": [
+      54,
+      1376,
+      666,
+      172
+     ]
+    },
+    {
+     "id": "e9",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      280,
+      840,
+      110
+     ],
+     "taille": 141,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      36,
+      446,
+      680,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.25,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      66,
+      555,
+      650,
+      160
+     ],
+     "taille": 43.5,
+     "pas": 1.26,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      34,
+      798,
+      640,
+      130
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      58,
+      979,
+      610,
+      215
+     ],
+     "taille": 43.5,
+     "pas": 1.26,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      58,
+      1277,
+      640,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.25,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      64,
+      1385,
+      650,
+      165
+     ],
+     "taille": 43.5,
+     "pas": 1.26,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      191,
+      1557,
+      698,
+      126
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      200,
+      1562,
+      680,
+      116
+     ],
+     "taille": 48,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Fix your posture*",
+    "b1": "Forward head posture pulls the line of your chin even further back than it should be",
+    "h2": "02 / *Tighten under\nyour chin*",
+    "b2": "Chin tucks and neck curls tighten the muscles under your chin, sharpening the line without changing the bone",
+    "h3": "03 / *Lower body fat*",
+    "b3": "Fat under the chin hides its line. A small, steady deficit brings it back",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Javíts a tartásodon*",
+    "b1": "Az előreeső fejtartás még hátrébb húzza az állad vonalát",
+    "h2": "02 / *Feszesítsd az\náll alatti részt*",
+    "b2": "Az állbehúzás és a nyakhajlítás megfeszíti az áll alatti izmokat, és élesebb lesz a vonal, a csont változása nélkül",
+    "h3": "03 / *Kevesebb zsír*",
+    "b3": "Az áll alatti zsír eltakarja a vonalát. Egy kis, egyenletes deficit visszahozza",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA JE *POPRAVIŠ*",
+    "h1": "01 / *Popravi držanje*",
+    "b1": "Glava isturena napred vuče liniju brade još više unazad",
+    "h2": "02 / *Zategni deo\nispod brade*",
+    "b2": "Uvlačenje brade i pregibi vrata zatežu mišiće ispod brade i oštre liniju, bez promene kosti",
+    "h3": "03 / *Manje masti*",
+    "b3": "Mast ispod brade krije njenu liniju. Mali, ujednačen deficit je vraća",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Correggi la postura*",
+    "b1": "La testa in avanti porta la linea del mento ancora più indietro",
+    "h2": "02 / *Rassoda sotto\nil mento*",
+    "b2": "Chin tuck e curl per il collo rassodano i muscoli sotto il mento e affinano la linea, senza cambiare l'osso",
+    "h3": "03 / *Meno grasso*",
+    "b3": "Il grasso sotto il mento ne nasconde la linea. Un deficit piccolo e costante la riporta",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *CORRIGIR*",
+    "h1": "01 / *Corrija a postura*",
+    "b1": "A cabeça projetada para frente leva a linha do queixo ainda mais para trás",
+    "h2": "02 / *Firme a região\nabaixo do queixo*",
+    "b2": "Retração do queixo e flexão de pescoço firmam os músculos abaixo do queixo e afinam a linha, sem mudar o osso",
+    "h3": "03 / *Menos gordura*",
+    "b3": "A gordura sob o queixo esconde a linha dele. Um déficit pequeno e constante a traz de volta",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Duruşunu düzelt*",
+    "b1": "Öne eğik baş duruşu, çene çizgini olması gerekenden de geriye çeker",
+    "h2": "02 / *Çene altını\nsıkılaştır*",
+    "b2": "Çene geri çekme ve boyun bükme çene altındaki kasları sıkılaştırır, kemiği değiştirmeden çizgiyi keskinleştirir",
+    "h3": "03 / *Daha az yağ*",
+    "b3": "Çene altındaki yağ çizgiyi gizler. Küçük ve düzenli bir açık onu geri getirir",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "h1": "01 / *Bessere Haltung*",
+    "b1": "Eine nach vorn geschobene Kopfhaltung zieht die Kinnlinie noch weiter zurück",
+    "h2": "02 / *Straffe die Partie\nunter dem Kinn*",
+    "b2": "Chin Tucks und Nacken-Curls straffen die Muskeln unter dem Kinn und schärfen die Linie, ohne den Knochen zu verändern",
+    "h3": "03 / *Weniger Körperfett*",
+    "b3": "Fett unter dem Kinn versteckt seine Linie. Ein kleines, stetiges Defizit holt sie zurück",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7681732505170431254/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      280,
+      840,
+      110
+     ],
+     "taille": 141,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      40,
+      450,
+      580,
+      130
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      60,
+      600,
+      560,
+      280
+     ],
+     "taille": 43.5,
+     "pas": 1.26,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      40,
+      920,
+      580,
+      130
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      60,
+      1070,
+      560,
+      460
+     ],
+     "taille": 43.5,
+     "pas": 1.26,
+     "lignes": 8,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      650,
+      470,
+      410,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      191,
+      1557,
+      698,
+      127
+     ],
+     "de": "images/source/7681732505170431254/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      191,
+      1557,
+      698,
+      126
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      200,
+      1562,
+      680,
+      116
+     ],
+     "taille": 48,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "01 / *A small deficit*",
+    "b1": "Lose fat slowly: you keep your muscle and the jawline shows",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "01 / *Kis deficit*",
+    "b1": "Fogyj lassan: megtartod az izmot, és kirajzolódik az állkapcsod",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "01 / *Mali deficit*",
+    "b1": "Mršavi polako: čuvaš mišiće, a linija vilice se vidi",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "01 / *Un piccolo deficit*",
+    "b1": "Dimagrisci piano: tieni il muscolo e la mascella si vede",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "01 / *Um déficit pequeno*",
+    "b1": "Emagreça devagar: você mantém o músculo e a mandíbula aparece",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "*TABAĞIN*",
+    "h1": "01 / *Küçük bir açık*",
+    "b1": "Yavaş zayıfla: kasını korursun ve çene hattın ortaya çıkar",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "01 / *Ein kleines Defizit*",
+    "b1": "Nimm langsam ab: Du behältst deine Muskeln und die Kieferlinie zeigt sich",
+    "h2": "02 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7681732505170431254/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      152,
+      592,
+      776,
+      432
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      158,
+      1172,
+      770,
+      120
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      132,
+      1415,
+      815,
+      270
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      598,
+      880,
+      430
+     ],
+     "taille": 141,
+     "espace": 0,
+     "pas": 1.12,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      140,
+      1182,
+      800,
+      110
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1424,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "CHIN PROJECTION\nCAN MAKE OR\nBREAK YOUR FACE",
+    "r": "(COMMENT IF YOU THINK YOUR CHIN IS RECESSED)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "AZ ÁLLAD\nVONALA SOKAT\nSZÁMÍT AZ ARCODON",
+    "r": "(ÍRD MEG, HA SZERINTED HÁTRAHÚZOTT AZ ÁLLAD)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "BRADA MOŽE\nDA NAPRAVI ILI\nUPROPASTI LICE",
+    "r": "(NAPIŠI AKO MISLIŠ DA TI JE BRADA UVUČENA)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL MENTO PUÒ\nFARE O DISFARE\nIL TUO VISO",
+    "r": "(COMMENTA SE PENSI DI AVERE IL MENTO SFUGGENTE)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUEIXO PODE\nFAZER OU DESFAZER\nSEU ROSTO",
+    "r": "(COMENTE SE ACHA QUE SEU QUEIXO É RETRAÍDO)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ÇENEN\nYÜZÜNÜ YAPAR\nYA DA BOZAR",
+    "r": "(ÇENEN GERİDE Mİ? YORUMA YAZ)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN KINN\nKANN DEIN GESICHT\nPRÄGEN",
+    "r": "(KOMMENTIERE, WENN DU DEIN KINN FLIEHEND FINDEST)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

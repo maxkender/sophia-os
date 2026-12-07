@@ -1,0 +1,360 @@
+{
+ "id": "iv-016",
+ "theme": "cuaderno",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33000,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender nada?"
+ },
+ "titre": {
+  "es": "¿Te quedas en blanco en los exámenes?",
+  "en": "Do you go blank in exams?",
+  "sr": "Zablokiraš na ispitima?",
+  "hu": "Lefagysz a dolgozatoknál?",
+  "it": "Vai nel pallone agli esami?",
+  "ro": "Te blochezi la examene?",
+  "de": "Hast du in Prüfungen ein Blackout?"
+ },
+ "legendes": {
+  "es": "Guárdalo para tu próximo examen 📚✨ #examenes #estudiar #tecnicasdeestudio #estudiante #fyp",
+  "en": "Save this for your next exam 📚✨ #exams #study #studytips #student #fyp",
+  "sr": "Sačuvaj za sledeći ispit 📚✨ #ispiti #učenje #savetizaučenje #student #fyp",
+  "hu": "Mentsd el a következő vizsgádhoz 📚✨ #vizsga #tanulás #tanulásitippek #diák #fyp",
+  "it": "Salvalo per il prossimo esame 📚✨ #esami #studio #metodidistudio #studente #fyp",
+  "ro": "Salvează pentru următorul examen 📚✨ #examene #invatare #sfaturidestudiu #student #fyp",
+  "de": "Speicher dir das für deine nächste Prüfung 📚✨ #prüfung #lernen #lerntipps #studium #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7627692912205187861"
+ },
+ "notes": "Full test : accroche neuve « ¿Te quedas en blanco en los exámenes? », au format cuaderno de sa famille « técnicas de estudio » (33 k). Conseils à nous (s’entraîner en conditions d’examen, relier histoire et art, un schéma de mémoire), sans chiffre ni étude cités, aucun conseil de santé. Artura au point 2, logo au rendu, avec Antoine-Laurent Lavoisier et sa femme de Jacques-Louis David (1788, Met 436106 : le chimiste fut guillotiné en 1794, sous la Terreur). 7 langues traduites à la main (6/12).",
+ "oeuvres": {
+  "images/objets/sablier-verre.png": {
+   "musee": "The Met",
+   "id": "202374",
+   "titre": "Hourglass",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/202374"
+  },
+  "images/objets/calendrier.png": {
+   "musee": "The Met",
+   "id": "188867",
+   "titre": "Perpetual calendar",
+   "artiste": "",
+   "date": "possibly 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/188867"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/oeuvres/lavoisier.jpg": {
+   "musee": "The Met",
+   "id": "436106",
+   "titre": "Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)",
+   "artiste": "Jacques Louis David",
+   "date": "1788",
+   "url": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/sablier-verre.png",
+     "x": 840,
+     "y": 60,
+     "l": 150,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/calendrier.png",
+     "x": 660,
+     "y": 980,
+     "l": 320,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 40,
+     "y": 1040,
+     "l": 280,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Te quedas en",
+     "blanco en los",
+     "exámenes?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Do you go",
+     "blank in",
+     "exams?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Zablokiraš",
+     "na ispitima?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Lefagysz a",
+     "dolgozatoknál?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Vai nel pallone",
+     "agli esami?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Te blochezi",
+     "la examene?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Hast du in",
+     "Prüfungen ein",
+     "Blackout?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 110,
+     "y": 880,
+     "l": 260,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Practica como en el examen",
+    "texte": "Resuelve preguntas de exámenes anteriores con el tiempo cronometrado",
+    "encadre": "Así la situación ya te es **conocida** y el día del examen te sorprende mucho menos"
+   },
+   "en": {
+    "titre": "Practise like it's the exam",
+    "texte": "Answer past exam questions with a timer running",
+    "encadre": "That way the situation feels **familiar** and exam day surprises you much less"
+   },
+   "sr": {
+    "titre": "Vežbaj kao na ispitu",
+    "texte": "Rešavaj pitanja sa starih ispita uz štopericu",
+    "encadre": "Tako ti situacija postane **poznata** i na dan ispita te mnogo manje iznenadi"
+   },
+   "hu": {
+    "titre": "Gyakorolj, mint a vizsgán",
+    "texte": "Oldj meg régi vizsgakérdéseket stopperrel",
+    "encadre": "Így a helyzet már **ismerős**, és a vizsga napján sokkal kevésbé ér meglepetés"
+   },
+   "it": {
+    "titre": "Esercitati come all'esame",
+    "texte": "Risolvi domande di esami passati con il cronometro",
+    "encadre": "Così la situazione ti è già **familiare** e il giorno dell'esame ti sorprende molto meno"
+   },
+   "ro": {
+    "titre": "Exersează ca la examen",
+    "texte": "Rezolvă subiecte din anii trecuți cu cronometrul pornit",
+    "encadre": "Așa situația îți e deja **cunoscută** și în ziua examenului te surprinde mult mai puțin"
+   },
+   "de": {
+    "titre": "Üb wie in der Prüfung",
+    "texte": "Löse alte Prüfungsfragen mit laufender Stoppuhr",
+    "encadre": "So kennst du die Situation **schon** und der Prüfungstag überrascht dich viel weniger"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/lavoisier.jpg",
+     "x": 60,
+     "y": 790,
+     "l": 300,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 310,
+     "y": 1160,
+     "l": 140
+    }
+   ],
+   "es": {
+    "titre": "Une historia y arte",
+    "texte": "Asocia cada época que estudias a un cuadro",
+    "encadre": "Con **Artura** ves cada día una obra con su época: así las fechas y los nombres tienen una imagen"
+   },
+   "en": {
+    "titre": "Link history and art",
+    "texte": "Connect each period you study to a painting",
+    "encadre": "With **Artura** you see one artwork a day with its era: dates and names finally get a picture"
+   },
+   "sr": {
+    "titre": "Poveži istoriju i umetnost",
+    "texte": "Svako doba koje učiš poveži sa jednom slikom",
+    "encadre": "U aplikaciji **Artura** svaki dan vidiš delo i njegovo doba: datumi i imena dobijaju sliku"
+   },
+   "hu": {
+    "titre": "Történelem és művészet",
+    "texte": "Minden korszakhoz, amit tanulsz, társíts egy festményt",
+    "encadre": "Az **Artura** appban naponta látsz egy művet a korával: így a dátumok és nevek képet kapnak"
+   },
+   "it": {
+    "titre": "Unisci storia e arte",
+    "texte": "Associa ogni epoca che studi a un quadro",
+    "encadre": "Con **Artura** vedi ogni giorno un'opera con la sua epoca: così date e nomi hanno un'immagine"
+   },
+   "ro": {
+    "titre": "Leagă istoria de artă",
+    "texte": "Asociază fiecare epocă pe care o înveți cu un tablou",
+    "encadre": "Cu **Artura** vezi în fiecare zi o operă cu epoca ei: așa datele și numele capătă o imagine"
+   },
+   "de": {
+    "titre": "Geschichte und Kunst",
+    "texte": "Ordne jeder Epoche, die du lernst, ein Gemälde zu",
+    "encadre": "Mit **Artura** siehst du jeden Tag ein Werk mit seiner Zeit: So bekommen Daten und Namen ein Bild"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 90,
+     "y": 850,
+     "l": 280,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Un esquema de memoria",
+    "texte": "Antes del examen, escribe en una hoja todo lo que recuerdes del tema",
+    "encadre": "Lo que no te sale es justo lo que te **falta repasar**: así sabes qué mirar"
+   },
+   "en": {
+    "titre": "A memory outline",
+    "texte": "Before the exam, write down everything you remember about the topic",
+    "encadre": "Whatever you can't recall is exactly what you **still need to review**: now you know where to look"
+   },
+   "sr": {
+    "titre": "Šema iz glave",
+    "texte": "Pre ispita na papir zapiši sve čega se sećaš iz teme",
+    "encadre": "Ono što ti ne pada na pamet je baš ono što **treba da ponoviš**: tako znaš šta da pogledaš"
+   },
+   "hu": {
+    "titre": "Vázlat fejből",
+    "texte": "A vizsga előtt írj le egy lapra mindent, amire a témából emlékszel",
+    "encadre": "Ami nem jut eszedbe, épp azt kell még **átismételned**: így tudod, mit nézz meg"
+   },
+   "it": {
+    "titre": "Uno schema a memoria",
+    "texte": "Prima dell'esame, scrivi su un foglio tutto ciò che ricordi",
+    "encadre": "Quello che non ti viene è proprio ciò che **devi ripassare**: così sai cosa guardare"
+   },
+   "ro": {
+    "titre": "O schemă din memorie",
+    "texte": "Înainte de examen, scrie pe o foaie tot ce-ți amintești",
+    "encadre": "Ce nu-ți vine în minte e exact ce **mai trebuie să repeți**: așa știi ce să verifici"
+   },
+   "de": {
+    "titre": "Eine Gedächtnisskizze",
+    "texte": "Schreib vor der Prüfung alles auf, was du noch weißt",
+    "encadre": "Was dir nicht einfällt, musst du **noch wiederholen**: So weißt du genau, wo du nachschauen musst"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 750,
+     "y": 720,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "El examen se prepara, no se improvisa"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Exams are prepared, not improvised"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ispit se sprema, ne improvizuje"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A vizsgára készülni kell, nem rögtönözni"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "L'esame si prepara, non si improvvisa"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Examenul se pregătește, nu se improvizează"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Prüfungen bereitet man vor, man improvisiert sie nicht"
+    ]
+   }
+  }
+ ]
+}

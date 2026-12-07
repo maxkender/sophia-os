@@ -15,7 +15,8 @@
   "pl": "skąd naprawdę bierze się twoja dopamina, ranking. ostatnia część #dopamina #mentalmaxxing #tierlist #samorozwój",
   "ro": "de unde vine de fapt dopamina ta, în clasament. ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
   "tr": "dopaminin aslında nereden geliyor, sıralı. son bölüm #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
-  "sr": "odakle ti zaista dolazi dopamin, rangirano. poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "odakle ti zaista dolazi dopamin, rangirano. poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "hr": "odakle ti zapravo dolazi dopamin, rangirano. zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "mise": "classique",
@@ -39,7 +40,8 @@
    "pl": "skąd bierze się",
    "ro": "de unde vine",
    "tr": "senin",
-   "sr": "odakle ti"
+   "sr": "odakle ti",
+   "hr": "odakle ti"
   },
   "gros": {
    "en": "dopamine",
@@ -52,7 +54,8 @@
    "pl": "dopamina",
    "ro": "dopamina",
    "tr": "dopaminin",
-   "sr": "dopamin"
+   "sr": "dopamin",
+   "hr": "dopamin"
   },
   "bas": {
    "en": "comes from (final)",
@@ -65,7 +68,8 @@
    "pl": "(finał)",
    "ro": "ta (finalul)",
    "tr": "kaynağı (final)",
-   "sr": "dolazi (finale)"
+   "sr": "dolazi (finale)",
+   "hr": "dolazi (finale)"
   },
   "edition": {
    "en": "final part",
@@ -78,7 +82,8 @@
    "pl": "ostatnia część",
    "ro": "ultima parte",
    "tr": "son bölüm",
-   "sr": "poslednji deo"
+   "sr": "poslednji deo",
+   "hr": "zadnji dio"
   },
   "par_langue": {
    "pt-BR": {
@@ -200,6 +205,18 @@
      ]
     },
     "mise": "collage"
+   },
+   "hr": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -214,7 +231,8 @@
   "pl": "ostateczny ranking",
   "ro": "clasamentul final",
   "tr": "final sıralaması",
-  "sr": "konačni poredak"
+  "sr": "konačni poredak",
+  "hr": "konačni poredak"
  },
  "pied": {
   "en": "what did all 3 parts miss?",
@@ -227,7 +245,8 @@
   "pl": "czego zabrakło we wszystkich 3 częściach?",
   "ro": "ce le-a scăpat tuturor celor 3 părți?",
   "tr": "3 bölümün hepsinde ne eksikti?",
-  "sr": "šta su sva 3 dela propustila?"
+  "sr": "šta su sva 3 dela propustila?",
+  "hr": "što su sva 3 dijela propustila?"
  },
  "rangs": [
   {
@@ -245,7 +264,8 @@
     "pl": "realne, zasłużone",
     "ro": "reală, meritată",
     "tr": "gerçek, emekle",
-    "sr": "pravo, zarađeno"
+    "sr": "pravo, zarađeno",
+    "hr": "pravo, zarađeno"
    },
    "cases": [
     {
@@ -267,7 +287,8 @@
       "pl": "opanować|umiejętność",
       "ro": "să stăpânești|un skill",
       "tr": "bir beceride|ustalaşmak",
-      "sr": "savladana|veština"
+      "sr": "savladana|veština",
+      "hr": "savladana|vještina"
      }
     },
     {
@@ -292,7 +313,8 @@
       "pl": "nowy rekord",
       "ro": "un nou|record",
       "tr": "yeni rekor",
-      "sr": "novi PR"
+      "sr": "novi PR",
+      "hr": "novi PR"
      }
     },
     {
@@ -314,7 +336,8 @@
       "pl": "dzień|w naturze",
       "ro": "o zi|în natură",
       "tr": "doğada|bir gün",
-      "sr": "dan|u prirodi"
+      "sr": "dan|u prirodi",
+      "hr": "dan|u prirodi"
      }
     }
    ]
@@ -334,7 +357,8 @@
     "pl": "mocne",
     "ro": "puternică",
     "tr": "güçlü",
-    "sr": "jako"
+    "sr": "jako",
+    "hr": "jako"
    },
    "cases": [
     {
@@ -356,7 +380,8 @@
       "pl": "głęboki sen",
       "ro": "somn profund",
       "tr": "derin uyku",
-      "sr": "dubok san"
+      "sr": "dubok san",
+      "hr": "dubok san"
      }
     },
     {
@@ -378,7 +403,8 @@
       "pl": "spacery",
       "ro": "plimbări",
       "tr": "yürüyüş",
-      "sr": "šetnja"
+      "sr": "šetnja",
+      "hr": "šetnja"
      }
     },
     {
@@ -400,7 +426,8 @@
       "pl": "medytacja",
       "ro": "meditație",
       "tr": "meditasyon",
-      "sr": "meditacija"
+      "sr": "meditacija",
+      "hr": "meditacija"
      }
     },
     {
@@ -422,7 +449,8 @@
       "pl": "zimny|prysznic",
       "ro": "duș rece",
       "tr": "soğuk duş",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "hr": "hladan tuš"
      }
     }
    ]
@@ -442,7 +470,8 @@
     "pl": "solidne",
     "ro": "solidă",
     "tr": "sağlam",
-    "sr": "solidno"
+    "sr": "solidno",
+    "hr": "solidno"
    },
    "cases": [
     {
@@ -464,7 +493,8 @@
       "pl": "dobre|jedzenie",
       "ro": "mâncare bună",
       "tr": "iyi yemek",
-      "sr": "dobra hrana"
+      "sr": "dobra hrana",
+      "hr": "dobra hrana"
      }
     },
     {
@@ -486,7 +516,8 @@
       "pl": "winyle",
       "ro": "viniluri",
       "tr": "plak",
-      "sr": "vinil"
+      "sr": "vinil",
+      "hr": "vinil"
      }
     },
     {
@@ -508,7 +539,8 @@
       "pl": "gotowanie",
       "ro": "gătit",
       "tr": "yemek yapmak",
-      "sr": "kuvanje"
+      "sr": "kuvanje",
+      "hr": "kuhanje"
      }
     },
     {
@@ -530,7 +562,8 @@
       "pl": "czas|ze zwierzakiem",
       "ro": "timp cu|animalul",
       "tr": "evcil hayvanla|vakit",
-      "sr": "vreme s ljubimcem"
+      "sr": "vreme s ljubimcem",
+      "hr": "vrijeme s ljubimcem"
      }
     }
    ]
@@ -550,7 +583,8 @@
     "pl": "neutralne",
     "ro": "neutră",
     "tr": "nötr",
-    "sr": "neutralno"
+    "sr": "neutralno",
+    "hr": "neutralno"
    },
    "cases": [
     {
@@ -572,7 +606,8 @@
       "pl": "filmy",
       "ro": "filme",
       "tr": "filmler",
-      "sr": "filmovi"
+      "sr": "filmovi",
+      "hr": "filmovi"
      }
     },
     {
@@ -594,7 +629,8 @@
       "pl": "kawa",
       "ro": "cafea",
       "tr": "kahve",
-      "sr": "kafa"
+      "sr": "kafa",
+      "hr": "kava"
      }
     },
     {
@@ -616,7 +652,8 @@
       "pl": "zakupy",
       "ro": "shopping",
       "tr": "alışveriş",
-      "sr": "šoping"
+      "sr": "šoping",
+      "hr": "šoping"
      }
     },
     {
@@ -638,7 +675,8 @@
       "pl": "espresso",
       "ro": "espresso",
       "tr": "espresso",
-      "sr": "espreso"
+      "sr": "espreso",
+      "hr": "espresso"
      }
     }
    ]
@@ -658,7 +696,8 @@
     "pl": "tanie",
     "ro": "ieftină",
     "tr": "ucuz",
-    "sr": "jeftino"
+    "sr": "jeftino",
+    "hr": "jeftino"
    },
    "cases": [
     {
@@ -680,7 +719,8 @@
       "pl": "youtube",
       "ro": "youtube",
       "tr": "youtube",
-      "sr": "youtube"
+      "sr": "youtube",
+      "hr": "youtube"
      }
     },
     {
@@ -702,7 +742,8 @@
       "pl": "lajki",
       "ro": "like-uri",
       "tr": "beğeniler",
-      "sr": "lajkovi"
+      "sr": "lajkovi",
+      "hr": "lajkovi"
      }
     },
     {
@@ -724,7 +765,8 @@
       "pl": "śmieciowe|jedzenie",
       "ro": "mâncare|nesănătoasă",
       "tr": "abur cubur",
-      "sr": "brza hrana"
+      "sr": "brza hrana",
+      "hr": "junk food"
      }
     },
     {
@@ -746,7 +788,8 @@
       "pl": "granie",
       "ro": "gaming",
       "tr": "oyun",
-      "sr": "gejming"
+      "sr": "gejming",
+      "hr": "gaming"
      }
     }
    ]
@@ -767,7 +810,8 @@
    "pl": "bezużyteczne",
    "ro": "inutilă",
    "tr": "işe yaramaz",
-   "sr": "beskorisno"
+   "sr": "beskorisno",
+   "hr": "beskorisno"
   },
   "cases": [
    {
@@ -789,7 +833,8 @@
      "pl": "reelsy|bez końca",
      "ro": "reels la|nesfârșit",
      "tr": "sonsuz reels",
-     "sr": "beskrajni rilsi"
+     "sr": "beskrajni rilsi",
+     "hr": "beskrajni reelsi"
     }
    },
    {
@@ -811,7 +856,8 @@
      "pl": "aplikacje|bukmacherskie",
      "ro": "aplicații|de pariuri",
      "tr": "bahis|uygulamaları",
-     "sr": "aplikacije za klađenje"
+     "sr": "aplikacije za klađenje",
+     "hr": "kladionice"
     }
    },
    {
@@ -833,7 +879,8 @@
      "pl": "scrollowanie|o 3 w nocy",
      "ro": "scroll|la 3 noaptea",
      "tr": "gece 3’te|scroll",
-     "sr": "skrolovanje u 3h"
+     "sr": "skrolovanje u 3h",
+     "hr": "skrolanje u 3h"
     }
    },
    {
@@ -855,7 +902,8 @@
      "pl": "twój wybór|(skomentuj)",
      "ro": "alegerea ta|(comentează)",
      "tr": "senin seçimin|(yorum yap)",
-     "sr": "tvoj izbor|(komentar)"
+     "sr": "tvoj izbor|(komentar)",
+     "hr": "tvoj izbor|(komentar)"
     }
    }
   ]

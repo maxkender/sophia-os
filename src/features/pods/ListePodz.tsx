@@ -15,8 +15,8 @@ import { SEUIL_STOCK_JOURS } from "@/features/moteur/pilotage";
 import { Aide, BarreReserve } from "@/features/moteur/repartition/graphes";
 import { cn } from "@/lib/utils";
 
-import { autonomieMin, type OuvertureLangue } from "./api";
-import { EtiquetteEtat, EtiquetteFormat, LienCompte } from "./Etiquettes";
+import { autonomieMin, type OuvertureLangue, type RemakesPod } from "./api";
+import { EtiquetteEtat, EtiquetteFormat, EtiquetteRemakes, LienCompte } from "./Etiquettes";
 import {
   etatLangues,
   filtrerPodz,
@@ -27,6 +27,7 @@ import {
   type FormatPodz,
   type LignePodz,
 } from "./identite";
+import { besoinDuJour, chiffresRemakes, useRemakes } from "./remakes";
 
 const TH = cn(MICRO_LABEL, "px-3 py-2 text-left font-medium whitespace-nowrap");
 const TD = "px-3 py-3 align-middle";
@@ -74,7 +75,29 @@ function Langues({ ligne, ouvertures }: { ligne: LignePodz; ouvertures: Ouvertur
   );
 }
 
-function Ligne({ ligne, ouvertures, suite }: { ligne: LignePodz; ouvertures: OuvertureLangue[]; suite: boolean }) {
+/** Les posts prouvés de ses comptes modèles, puis, pour un podz d'originaux, son besoin du jour (0986). */
+function Remakes({ r }: { r: RemakesPod }) {
+  const chiffres = chiffresRemakes(r);
+  const besoin = besoinDuJour(r);
+  if (!chiffres && !besoin) return null;
+  return (
+    <div className="mt-0.5 space-y-0.5 text-xs text-muted-foreground" data-remakes={r.pod}>
+      {chiffres && (
+        <p>
+          <span className="text-foreground/80">{chiffres[0]}</span>
+          {chiffres.slice(1).map((c) => ` · ${c}`).join("")}
+        </p>
+      )}
+      {besoin && (
+        <p className="line-clamp-1" title={besoin.raison}>
+          <span className="text-foreground/80">{besoin.libelle}</span> · {besoin.raison}
+        </p>
+      )}
+    </div>
+  );
+}
+
+function Ligne({ ligne, ouvertures, suite, remakes }: { ligne: LignePodz; ouvertures: OuvertureLangue[]; suite: boolean; remakes?: RemakesPod }) {
   const { t, i18n } = useTranslation();
   const langue = i18n.language;
   const { pod, fiche, tableau } = ligne;
@@ -93,6 +116,7 @@ function Ligne({ ligne, ouvertures, suite }: { ligne: LignePodz; ouvertures: Ouv
             {ligne.titre}
           </Link>
           <EtiquetteFormat format={ligne.format} />
+          {remakes?.etat && <EtiquetteRemakes etat={remakes.etat} message={remakes.message} />}
         </div>
         <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
           {!pod.actif || fiche?.comptes === 0 ? <EtiquetteEtat actif={pod.actif} comptes={fiche?.comptes ?? null} /> : null}
@@ -112,6 +136,7 @@ function Ligne({ ligne, ouvertures, suite }: { ligne: LignePodz; ouvertures: Ouv
           )}
           </span>
         </div>
+        {remakes && <Remakes r={remakes} />}
       </td>
       <td className={cn(TD, "min-w-44")}>
         <Langues ligne={ligne} ouvertures={ouvertures} />
@@ -165,6 +190,9 @@ export function ListePodz({ lignes, ouvertures }: { lignes: LignePodz[]; ouvertu
   const { t } = useTranslation();
   const [format, setFormat] = React.useState<FormatPodz | "tous">("tous");
   const [etat, setEtat] = React.useState<FiltreEtat>("actifs");
+  // Les remakes d'abord (0986) : lus à part ; sans eux (fonction absente, lecture refusée), la liste reste telle quelle.
+  const remakes = useRemakes();
+  const remakesParPod = new Map((remakes.data ?? []).map((r) => [r.pod, r]));
   const filtrees = filtrerPodz(lignes, { format, etat });
   const groupes = grouperParApplication(filtrees);
   const compte = (f: FormatPodz | "tous") => filtrerPodz(lignes, { format: f, etat }).length;
@@ -239,6 +267,7 @@ export function ListePodz({ lignes, ouvertures }: { lignes: LignePodz[]; ouvertu
                     ligne={l}
                     ouvertures={ouvertures}
                     suite={i > 0 && Boolean(l.pod.label_id) && g.lignes[i - 1]!.pod.label_id === l.pod.label_id}
+                    remakes={remakesParPod.get(l.pod.slug)}
                   />
                 ))}
               </tbody>

@@ -1,0 +1,564 @@
+{
+ "id": "nh-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+  "vues": 5226,
+  "publie_le": "2026-11-28",
+  "accroche": "6 things you can do now instead of doomscrolling (part 2)"
+ },
+ "titre": {
+  "en": "6 things you can do now instead of doomscrolling (part 2)",
+  "hu": "6 dolog, amit most csinálhatsz görgetés helyett (2. rész)",
+  "sr": "6 stvari koje možeš da radiš umesto skrolovanja (2. deo)",
+  "it": "6 cose che puoi fare ora invece di scrollare (parte 2)",
+  "ro": "6 lucruri pe care le poți face acum în loc de scroll (partea 2)",
+  "pt-BR": "6 coisas pra fazer agora em vez de ficar rolando a tela (parte 2)",
+  "tr": "Sonsuz kaydırma yerine şimdi yapabileceğin 6 şey (2. bölüm)"
+ },
+ "legendes": {
+  "en": "part 2. save it for the next time you open the app.\n\n#doomscrolling #selfimprovement #lockedin #mindset #brainrot",
+  "hu": "2. rész. mentsd el, legközelebbre.\n\n#önfejlesztés #fegyelem #doomscrolling #mindset #fejlődés",
+  "sr": "2. deo. sačuvaj za sledeći put.\n\n#samorazvoj #disciplina #doomscrolling #mindset #napredak",
+  "it": "parte 2. salvalo per la prossima volta.\n\n#crescitapersonale #disciplina #doomscrolling #mindset #miglioramento",
+  "ro": "partea 2. salvează-l pentru data viitoare.\n\n#dezvoltarepersonala #disciplina #doomscrolling #mindset #progres",
+  "pt-BR": "parte 2. salva pra próxima vez.\n\n#autodesenvolvimento #disciplina #doomscrolling #mindset #foco",
+  "tr": "2. bölüm. bir dahaki sefere kaydet.\n\n#kişiselgelişim #disiplin #doomscrolling #mindset #odak"
+ },
+ "musique": {
+  "titre": "in that case, i want wings.",
+  "url": "https://www.tiktok.com/music/in-that-case-i-want-wings-7706390730445834292"
+ },
+ "images": {
+  "images/source/7712949993136508212/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 1
+  },
+  "images/source/7712949993136508212/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 2
+  },
+  "images/source/7712949993136508212/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 3
+  },
+  "images/source/7712949993136508212/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 4
+  },
+  "images/source/7712949993136508212/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 5
+  },
+  "images/source/7712949993136508212/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 6
+  },
+  "images/source/7712949993136508212/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7712949993136508212",
+   "slide": 7
+  },
+  "images/banque/carnet-dessins.jpg": {
+   "source": "banque",
+   "banque": "34a18598-b119-4ba1-b13c-a8e40922f4ac"
+  }
+ },
+ "notes": "Remake de son post « 6 things you can do now instead of doomscrolling (part 2) » (5,2 k vues, 28/11). SANS IA : ses 7 slides au pixel près (images/source/7712949993136508212), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Slide 2 : « random YouTube video » devient « random video ». Slide 4 : sa photo d'archives marquée « LIFE » (une marque, des personnes réelles) remplacée par une main qui dessine dans un carnet (banque). Slide 5 (sa slide Wondering, au milieu) : sa capture (son prénom, « Close Instagram ») et sa carte App Store effacées, le logo de Sophia à la place ; sa phrase sur Wondering (Duolingo, appli qui bloque) devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7712949993136508212/1.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      560,
+      1000,
+      30
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 70,
+     "box": [
+      40,
+      385,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      575,
+      680,
+      58
+     ]
+    }
+   ],
+   "en": {
+    "t": "6 things you can do now\ninstead of doomscrolling",
+    "p": "(part 2)"
+   },
+   "hu": {
+    "t": "6 dolog, amit most csinálhatsz görgetés helyett",
+    "p": "(2. rész)"
+   },
+   "sr": {
+    "t": "6 stvari koje možeš da radiš umesto skrolovanja",
+    "p": "(2. deo)"
+   },
+   "it": {
+    "t": "6 cose che puoi fare ora invece di scrollare",
+    "p": "(parte 2)"
+   },
+   "ro": {
+    "t": "6 lucruri pe care le poți face acum în loc de scroll",
+    "p": "(partea 2)"
+   },
+   "pt-BR": {
+    "t": "6 coisas pra fazer agora em vez de ficar rolando a tela",
+    "p": "(parte 2)"
+   },
+   "tr": {
+    "t": "Sonsuz kaydırma yerine şimdi yapabileceğin 6 şey",
+    "p": "(2. bölüm)"
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      200,
+      1000,
+      292
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      200,
+      1000,
+      250
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      68,
+      490,
+      520,
+      720
+     ],
+     "largeur": 500
+    }
+   ],
+   "en": {
+    "t": "Go for a walk without your phone",
+    "c": "I know this one's gonna be hard but leave the headphones at home too. Walk for 15 minutes, look at what's around you and let your mind wander. You don't need a podcast, playlist or random video every time you step outside. It's strangely nice hearing your own thoughts for a change."
+   },
+   "hu": {
+    "t": "Sétálj egyet telefon nélkül",
+    "c": "Tudom, hogy ez nehéz lesz, de a fülhallgatót is hagyd otthon. Sétálj 15 percet, nézz körül, és hagyd, hogy elkalandozzanak a gondolataid. Nincs szükséged podcastra, lejátszási listára vagy véletlen videóra minden alkalommal, amikor kilépsz az ajtón. Furcsán jó végre a saját gondolataidat hallani."
+   },
+   "sr": {
+    "t": "Prošetaj bez telefona",
+    "c": "Znam da će ovo biti teško, ali ostavi i slušalice kod kuće. Šetaj 15 minuta, gledaj oko sebe i pusti misli da lutaju. Ne treba ti podkast, plejlista ili nasumičan video svaki put kad izađeš. Neobično je prijatno za promenu čuti sopstvene misli."
+   },
+   "it": {
+    "t": "Fai una passeggiata senza telefono",
+    "c": "So che sarà dura, ma lascia a casa anche le cuffie. Cammina per 15 minuti, guardati intorno e lascia vagare la mente. Non ti serve un podcast, una playlist o un video a caso ogni volta che esci. È stranamente bello sentire i tuoi pensieri, per una volta."
+   },
+   "ro": {
+    "t": "Ieși la plimbare fără telefon",
+    "c": "Știu că o să fie greu, dar lasă și căștile acasă. Mergi pe jos 15 minute, uită-te în jur și lasă-ți mintea să hoinărească. Nu ai nevoie de un podcast, un playlist sau un video la întâmplare de fiecare dată când ieși. E ciudat de plăcut să-ți auzi propriile gânduri, pentru o schimbare."
+   },
+   "pt-BR": {
+    "t": "Saia pra caminhar sem o celular",
+    "c": "Eu sei que essa vai ser difícil, mas deixe o fone em casa também. Caminhe por 15 minutos, olhe ao redor e deixe a mente vagar. Você não precisa de um podcast, uma playlist ou um vídeo aleatório toda vez que sai de casa. É estranhamente bom ouvir os próprios pensamentos, pra variar."
+   },
+   "tr": {
+    "t": "Telefonsuz yürüyüşe çık",
+    "c": "Bunun zor olacağını biliyorum ama kulaklığı da evde bırak. 15 dakika yürü, etrafına bak ve zihninin dolaşmasına izin ver. Dışarı her çıktığında bir podcast'e, çalma listesine ya da rastgele bir videoya ihtiyacın yok. Değişiklik olsun diye kendi düşüncelerini duymak tuhaf bir şekilde güzel."
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      250,
+      1000,
+      242
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      250,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      68,
+      490,
+      520,
+      720
+     ],
+     "largeur": 495
+    }
+   ],
+   "en": {
+    "t": "Do a proper room reset",
+    "c": "Change your bedsheets, clear your desk, rearrange a few things and get rid of the rubbish that's been sitting there for three weeks. Wipe down the surfaces, sort your drawers and finally put away the clothes you've been pretending aren't laundry. Your room will feel a lot less depressing afterwards."
+   },
+   "hu": {
+    "t": "Tegyél rendet a szobádban",
+    "c": "Húzd át az ágyat, pakold le az asztalod, rendezz át néhány dolgot, és dobd ki a szemetet, ami három hete ott áll. Töröld le a felületeket, rendezd el a fiókjaidat, és végre tedd el a ruhákat, amikről úgy teszel, mintha nem lennének szennyesek. Utána a szobád sokkal kevésbé lesz lehangoló."
+   },
+   "sr": {
+    "t": "Sredi sobu kako treba",
+    "c": "Promeni posteljinu, raščisti sto, premesti par stvari i baci smeće koje tu stoji tri nedelje. Obriši površine, sredi fioke i konačno skloni odeću za koju se praviš da nije za pranje. Soba će ti posle delovati mnogo manje depresivno."
+   },
+   "it": {
+    "t": "Riordina davvero la tua stanza",
+    "c": "Cambia le lenzuola, libera la scrivania, sposta un paio di cose e butta la spazzatura che è lì da tre settimane. Pulisci le superfici, sistema i cassetti e metti finalmente via i vestiti che fai finta non siano da lavare. Dopo la tua stanza sembrerà molto meno deprimente."
+   },
+   "ro": {
+    "t": "Fă ordine ca lumea în cameră",
+    "c": "Schimbă așternuturile, eliberează biroul, mută câteva lucruri și aruncă gunoiul care stă acolo de trei săptămâni. Șterge suprafețele, aranjează sertarele și pune în sfârșit la loc hainele despre care te prefaci că nu sunt de spălat. Camera o să pară mult mai puțin deprimantă după."
+   },
+   "pt-BR": {
+    "t": "Dê um reset de verdade no quarto",
+    "c": "Troque a roupa de cama, limpe a mesa, mude algumas coisas de lugar e jogue fora o lixo que está ali há três semanas. Passe um pano nas superfícies, organize as gavetas e finalmente guarde as roupas que você finge que não são pra lavar. Seu quarto vai parecer bem menos deprimente depois."
+   },
+   "tr": {
+    "t": "Odanı baştan düzenle",
+    "c": "Çarşaflarını değiştir, masanı topla, birkaç şeyin yerini değiştir ve üç haftadır orada duran çöpleri at. Yüzeyleri sil, çekmecelerini düzenle ve kirli değilmiş gibi davrandığın kıyafetleri sonunda kaldır. Sonrasında odan çok daha az iç karartıcı gelecek."
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      230,
+      1000,
+      272
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      230,
+      1000,
+      260
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      66,
+      500,
+      520,
+      720
+     ],
+     "largeur": 495
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "src": "images/banque/carnet-dessins.jpg",
+     "box": [
+      600,
+      624,
+      396,
+      552
+     ]
+    }
+   ],
+   "en": {
+    "t": "Draw something from memory",
+    "c": "Try drawing your childhood home, your favourite cartoon character or a map of your country without looking anything up. Don't worry about the details, just draw what you remember and see how close you get. It'll probably look atrocious, but you'll find out how much you actually remember."
+   },
+   "hu": {
+    "t": "Rajzolj le valamit emlékezetből",
+    "c": "Próbáld lerajzolni a gyerekkori otthonodat, a kedvenc rajzfilmfigurádat vagy az országod térképét anélkül, hogy bármit megnéznél. Ne törődj a részletekkel, csak rajzold le, amire emlékszel, és nézd meg, mennyire jár közel. Valószínűleg borzalmas lesz, de kiderül, mennyire emlékszel valójában."
+   },
+   "sr": {
+    "t": "Nacrtaj nešto po sećanju",
+    "c": "Pokušaj da nacrtaš kuću u kojoj si odrastao, omiljeni crtani lik ili mapu svoje zemlje bez gledanja. Ne brini o detaljima, samo nacrtaj ono čega se sećaš i vidi koliko si blizu. Verovatno će izgledati užasno, ali saznaćeš koliko zapravo pamtiš."
+   },
+   "it": {
+    "t": "Disegna qualcosa a memoria",
+    "c": "Prova a disegnare la casa dove sei cresciuto, il tuo personaggio dei cartoni preferito o la mappa del tuo paese senza guardare niente. Non preoccuparti dei dettagli, disegna quello che ricordi e vedi quanto ti avvicini. Probabilmente sarà orribile, ma scoprirai quanto ricordi davvero."
+   },
+   "ro": {
+    "t": "Desenează ceva din memorie",
+    "c": "Încearcă să desenezi casa copilăriei, personajul tău preferat din desene animate sau harta țării tale fără să te uiți nicăieri. Nu-ți face griji pentru detalii, desenează ce-ți amintești și vezi cât de aproape ajungi. Probabil o să arate groaznic, dar o să afli cât de mult îți amintești de fapt."
+   },
+   "pt-BR": {
+    "t": "Desenhe algo de memória",
+    "c": "Tente desenhar a casa onde você cresceu, seu personagem de desenho favorito ou o mapa do seu país sem olhar nada. Não se preocupe com os detalhes, só desenhe o que você lembra e veja o quanto chega perto. Provavelmente vai ficar horrível, mas você vai descobrir o quanto realmente lembra."
+   },
+   "tr": {
+    "t": "Hafızandan bir şey çiz",
+    "c": "Hiçbir şeye bakmadan çocukluk evini, en sevdiğin çizgi film karakterini ya da ülkenin haritasını çizmeyi dene. Ayrıntılara takılma, sadece hatırladığını çiz ve ne kadar yaklaştığına bak. Muhtemelen berbat görünecek ama aslında ne kadarını hatırladığını öğreneceksin."
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      120,
+      1000,
+      222
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      120,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      63,
+      340,
+      540,
+      900
+     ],
+     "largeur": 500
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      590,
+      400,
+      470,
+      920
+     ]
+    }
+   ],
+   "en": {
+    "t": "Learn something instead",
+    "c": "do you remember what video you saw 5 scrolls ago?\n\nexactly. short form content is frying your attention span. Instead of scrolling, nerd out on something you find interesting.\n\ni open Sophia instead: short lessons written by teachers, with a quiz after each one. ten minutes a day."
+   },
+   "hu": {
+    "t": "Tanulj inkább valamit",
+    "c": "emlékszel, milyen videót láttál 5 görgetéssel ezelőtt?\n\npontosan. a rövid videók kiégetik a figyelmedet. Görgetés helyett merülj el valamiben, ami tényleg érdekel.\n\nén helyette a Sophia alkalmazást nyitom meg: rövid leckék, tanárok írják őket, mindegyik után egy kvíz. napi tíz perc."
+   },
+   "sr": {
+    "t": "Radije nauči nešto",
+    "c": "sećaš li se koji si video gledao pre 5 skrolova?\n\ntačno. kratki sadržaji ti uništavaju pažnju. Umesto skrolovanja, zadubi se u nešto što ti je zanimljivo.\n\nja umesto toga otvorim aplikaciju Sophia: kratke lekcije koje pišu profesori, sa kvizom posle svake. deset minuta dnevno."
+   },
+   "it": {
+    "t": "Impara qualcosa, piuttosto",
+    "c": "ti ricordi che video hai visto 5 scroll fa?\n\nappunto. i contenuti brevi ti stanno bruciando la capacità di attenzione. Invece di scrollare, appassionati a qualcosa che trovi interessante.\n\nio invece apro Sophia: lezioni brevi scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Mai bine învață ceva",
+    "c": "îți amintești ce video ai văzut acum 5 scroll-uri?\n\nexact. conținutul scurt îți prăjește atenția. În loc să dai scroll, pasionează-te de ceva ce ți se pare interesant.\n\neu deschid în schimb Sophia: lecții scurte scrise de profesori, cu un quiz după fiecare. zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Aprenda alguma coisa no lugar",
+    "c": "você lembra qual vídeo viu 5 rolagens atrás?\n\nexato. conteúdo curto está fritando a sua atenção. Em vez de rolar a tela, mergulhe em algo que você acha interessante.\n\neu abro o Sophia no lugar: lições curtas escritas por professores, com um quiz depois de cada uma. dez minutos por dia."
+   },
+   "tr": {
+    "t": "Onun yerine bir şey öğren",
+    "c": "5 kaydırma önce hangi videoyu izlediğini hatırlıyor musun?\n\naynen. kısa videolar dikkatini kızartıyor. Kaydırmak yerine ilginç bulduğun bir şeye dal.\n\nben onun yerine Sophia'yı açıyorum: öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      230,
+      1000,
+      217
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      230,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      62,
+      445,
+      545,
+      720
+     ],
+     "largeur": 495
+    }
+   ],
+   "en": {
+    "t": "Clean out your gallery",
+    "c": "Go through your camera roll and delete the duplicate screenshots, blurry pictures, random memes and photos you don't remember saving. You've probably got 2047 screenshots of things you were meant to do something with six months ago. You're never going to use them, and your phone will finally stop telling you it's full."
+   },
+   "hu": {
+    "t": "Takarítsd ki a galériádat",
+    "c": "Nézd át a galériádat, és töröld a duplikált képernyőképeket, az elmosódott fotókat, a véletlen mémeket és a képeket, amikről nem is emlékszel, hogy elmentetted. Valószínűleg van 2047 képernyőképed dolgokról, amikkel hat hónapja kezdeni akartál valamit. Soha nem fogod használni őket, és a telefonod végre nem fogja azt mondani, hogy megtelt."
+   },
+   "sr": {
+    "t": "Očisti galeriju",
+    "c": "Prođi kroz galeriju i obriši duple snimke ekrana, mutne slike, nasumične memove i fotke za koje se ne sećaš da si ih sačuvao. Verovatno imaš 2047 snimaka ekrana stvari sa kojima je trebalo nešto da uradiš pre šest meseci. Nikad ih nećeš iskoristiti, a telefon će konačno prestati da ti govori da je pun."
+   },
+   "it": {
+    "t": "Fai pulizia nella galleria",
+    "c": "Scorri il rullino e cancella gli screenshot doppi, le foto sfocate, i meme a caso e le immagini che non ricordi di aver salvato. Probabilmente hai 2047 screenshot di cose con cui dovevi fare qualcosa sei mesi fa. Non li userai mai, e il telefono smetterà finalmente di dirti che è pieno."
+   },
+   "ro": {
+    "t": "Curăță-ți galeria",
+    "c": "Treci prin galerie și șterge capturile de ecran duplicate, pozele neclare, meme-urile la întâmplare și fotografiile pe care nu-ți amintești să le fi salvat. Probabil ai 2047 de capturi cu lucruri cu care trebuia să faci ceva acum șase luni. N-o să le folosești niciodată, iar telefonul o să înceteze în sfârșit să-ți spună că e plin."
+   },
+   "pt-BR": {
+    "t": "Faça uma limpa na galeria",
+    "c": "Passe pela sua galeria e apague prints repetidos, fotos borradas, memes aleatórios e imagens que você nem lembra de ter salvado. Você provavelmente tem 2047 prints de coisas com as quais ia fazer algo seis meses atrás. Você nunca vai usar, e o seu celular finalmente vai parar de dizer que está cheio."
+   },
+   "tr": {
+    "t": "Galerini temizle",
+    "c": "Galerini gözden geçir ve tekrarlanan ekran görüntülerini, bulanık fotoğrafları, rastgele mizahları ve kaydettiğini hatırlamadığın resimleri sil. Muhtemelen altı ay önce bir şey yapacağın şeylerin 2047 ekran görüntüsü var. Onları asla kullanmayacaksın ve telefonun sonunda dolu olduğunu söylemeyi bırakacak."
+   }
+  },
+  {
+   "image": "images/source/7712949993136508212/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      215,
+      1000,
+      267
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      215,
+      1000,
+      240
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      61,
+      480,
+      545,
+      700
+     ],
+     "largeur": 495
+    }
+   ],
+   "en": {
+    "t": "Try writing with your non-dominant hand",
+    "c": "Write a paragraph, your name or the alphabet with your other hand. Start slowly and see how legible you can make it. It's weirdly hard, and you'll probably produce some of the ugliest handwriting known to mankind."
+   },
+   "hu": {
+    "t": "Próbálj a gyengébbik kezeddel írni",
+    "c": "Írj le egy bekezdést, a nevedet vagy az ábécét a másik kezeddel. Kezdd lassan, és nézd meg, mennyire tudod olvashatóvá tenni. Furcsán nehéz, és valószínűleg az emberiség legcsúnyább kézírását fogod produkálni."
+   },
+   "sr": {
+    "t": "Probaj da pišeš drugom rukom",
+    "c": "Napiši pasus, svoje ime ili azbuku drugom rukom. Počni polako i vidi koliko čitko možeš da napišeš. Neobično je teško, a verovatno ćeš proizvesti jedan od najružnijih rukopisa poznatih čovečanstvu."
+   },
+   "it": {
+    "t": "Prova a scrivere con l'altra mano",
+    "c": "Scrivi un paragrafo, il tuo nome o l'alfabeto con l'altra mano. Inizia piano e vedi quanto riesci a renderlo leggibile. È stranamente difficile, e probabilmente produrrai una delle calligrafie più brutte della storia dell'umanità."
+   },
+   "ro": {
+    "t": "Încearcă să scrii cu cealaltă mână",
+    "c": "Scrie un paragraf, numele tău sau alfabetul cu cealaltă mână. Începe încet și vezi cât de lizibil îl poți face. E ciudat de greu și probabil o să produci unul dintre cele mai urâte scrisuri cunoscute omenirii."
+   },
+   "pt-BR": {
+    "t": "Tente escrever com a outra mão",
+    "c": "Escreva um parágrafo, o seu nome ou o alfabeto com a outra mão. Comece devagar e veja o quanto consegue deixar legível. É estranhamente difícil, e você provavelmente vai produzir uma das letras mais feias que a humanidade já viu."
+   },
+   "tr": {
+    "t": "Diğer elinle yazmayı dene",
+    "c": "Diğer elinle bir paragraf, adını ya da alfabeyi yaz. Yavaş başla ve ne kadar okunaklı yazabildiğine bak. Tuhaf bir şekilde zor ve muhtemelen insanlığın gördüğü en çirkin el yazılarından birini ortaya çıkaracaksın."
+   }
+  }
+ ]
+}

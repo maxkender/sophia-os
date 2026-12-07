@@ -40,7 +40,7 @@ Atala est en pause depuis le 29/11. Depuis le 01/12 (migration 0899), le label `
 	- « S TIER » reste tel quel dans toutes les langues ; la jauge est traduite au rendu (CORTISOLO / KORTIZOL, BASSO-MEDIO-ALTO, ALACSONY-KÖZEPES-MAGAS, NIZAK-SREDNJI-VISOK) ; une ligne de couverture plus large que 1000 px est refusée par `npm run rendu` : raccourcis ;
 	- rattrapage d'un post déjà validé : `npm run livrer -- <id> --langues hu,sr,it --complement`.
 - Son ton : des affirmations tranchées, un vocabulaire « biologique » (cortisol, circadian rhythm, aerobic base), du pire au meilleur.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

@@ -1,0 +1,117 @@
+{
+ "id": "aw-030",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7695261782952185120",
+  "vues": 156300,
+  "publie_le": "2026-10-11",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites <3"
+ },
+ "titre": {
+  "en": "habits i stole from parisian girls who always look perfect"
+ },
+ "legendes": {
+  "en": "steal one, thank me later 🤍 #wellness #healthyhabits #thatgirl #parisiangirl #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12, ROUTINE §4.4) : « ces habitudes que j'ai volées aux filles toujours parfaites » (156,3 k, 11/10, série avec « ces secrets des parisiennes toujours parfaites »). Sa structure : 6 slides, couverture, 4 habitudes (marcher partout, spf tous les matins, les bonnes adresses avec une appli, la lumière du jour dans les 30 min) puis la fin ; ici sa slide d'appli devient la slide Calyra en 5e (V16), sa slide de fin une habitude (le café assis), pour garder Calyra ni première ni dernière. Accroche reformulée (« parisian girls », « perfect ») pour ne pas reprendre aw-003 mot pour mot. Fait vérifié : écran solaire quotidien et vieillissement cutané (Hughes et al., Annals of Internal Medicine 2013, 4,5 ans). Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/pa-couv-a.jpg": "2ee85d5f-ebf0-4fe4-a295-d8aad1e81366",
+  "images/banque/pa-couv-b.jpg": "4a06a7bc-d7ac-48e2-923a-8600c1bf8a4a",
+  "images/banque/pa-pont.jpg": "42972042-8b57-49ed-b62a-f5ee4b4581ed",
+  "images/banque/pa-creme.jpg": "dddae78b-cab8-4d34-ac1e-4a7c48780d9b",
+  "images/banque/pa-matin.jpg": "763b93b5-d7ab-40d7-be33-3e6ed27b00eb",
+  "images/banque/repas-30.jpg": "07075b9b-ee31-4f74-9227-507281ee0c40",
+  "images/banque/pa-cafe.jpg": "7e82629f-1e82-4dc1-bbb2-a65e14030143"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/pa-couv-a.jpg",
+    "images/banque/pa-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from parisian girls who always look perfect",
+    "note": "<3"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pa-pont.jpg",
+   "en": {
+    "titre": "they _walk everywhere_",
+    "intro": "the metro? _only if it's 25+ min on foot_",
+    "paragraphes": [
+     "they hit 10,000 steps a day _without even noticing_",
+     "no gym needed _after that_"
+    ],
+    "chute": "the city is _their workout_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pa-creme.jpg",
+   "en": {
+    "titre": "sunscreen _every single morning_",
+    "intro": "even in winter, _even when it rains_",
+    "paragraphes": [
+     "a big australian study found daily sunscreen users _aged visibly slower_ over 4 years",
+     "fewer dark spots, _fewer marks_"
+    ],
+    "chute": "spf first, _then coffee_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pa-matin.jpg",
+   "en": {
+    "titre": "daylight _within 30 min of waking_",
+    "intro": "window wide open, _or a walk to the bakery_",
+    "paragraphes": [
+     "morning light tells your body clock _it's daytime_",
+     "and you feel awake _all day long_"
+    ],
+    "chute": "light first, _scroll never_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-30.jpg",
+   "en": {
+    "titre": "they know _the good spots_",
+    "intro": "while you struggle to find lunch, _they already know_",
+    "paragraphes": [
+     "a real plate, not overpriced, that _fits their goals_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/pa-cafe.jpg",
+   "en": {
+    "titre": "coffee _sitting down_",
+    "intro": "never a cup _on the go_",
+    "paragraphes": [
+     "ten minutes at a café table is _a tiny reset_ in the middle of the day",
+     "a glass of water _on the side_"
+    ],
+    "chute": "sit, sip, _breathe_"
+   }
+  }
+ ],
+ "remake_de": "https://www.tiktok.com/@healthy_with_emma6/photo/7695261782952185120"
+}

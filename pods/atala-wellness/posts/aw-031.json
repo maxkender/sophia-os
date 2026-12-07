@@ -1,0 +1,117 @@
+{
+ "id": "aw-031",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7688293650597416225",
+  "vues": 175900,
+  "publie_le": "2026-09-22",
+  "accroche": "6 habitudes wellness qui font leur effet au bout d'une semaine"
+ },
+ "titre": {
+  "en": "6 small wellness habits you'll feel after just one week"
+ },
+ "legendes": {
+  "en": "tell me which one you're trying first 🤍 #wellness #healthyhabits #thatgirl #selfcare #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12, ROUTINE §4.4) : « 6 habitudes wellness qui font leur effet au bout d'une semaine » (175,9 k, 22/09). Sa structure : 6 slides, couverture, 4 habitudes (10 min de marche après chaque repas, des électrolytes dans l'eau, arrêter de commander n'importe quoi avec une appli, s'étirer 5 min) puis la fin « vole-moi une habitude » ; ici sa slide d'appli devient la slide Calyra en 5e (V17), sa slide de fin une habitude (le thé au citron). Accroche reformulée pour ne pas reprendre aw-001 mot pour mot. Aucune promesse santé. Pris avant les posts à 14 k et 12 k de la liste : ce sont la même série que le post à 156,3 k (mêmes slides, autre couverture), refait juste avant en aw-030. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/se-couv-a.jpg": "590a9f9a-bb6a-43b9-8c5d-2905f8810fe1",
+  "images/banque/se-couv-b.jpg": "527d6209-14db-4a31-b17c-9c98f84dcd4e",
+  "images/banque/se-rue.jpg": "1033a1a8-daed-4649-90d6-b88c61dc8f7c",
+  "images/banque/se-eau.jpg": "3dbe58d0-2fa3-411c-b7eb-a8527a62cdb3",
+  "images/banque/se-etirement.jpg": "2f537932-583e-443a-8154-9eefe3dc046f",
+  "images/banque/repas-31.jpg": "25e078be-1afa-4a77-bb5d-475441e5cd0c",
+  "images/banque/se-the.jpg": "2310d501-51e3-4160-a0b3-8b188d12939e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/se-couv-a.jpg",
+    "images/banque/se-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "6 small wellness habits you'll feel after just one week",
+    "note": "(steal one)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-rue.jpg",
+   "en": {
+    "titre": "10 minutes of walking _after every meal_",
+    "intro": "the easiest habit _on this list_",
+    "paragraphes": [
+     "a slow walk after eating leaves you _feeling lighter_ instead of heavy",
+     "you can _start tonight_"
+    ],
+    "chute": "eat, then _walk_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-eau.jpg",
+   "en": {
+    "titre": "a pinch of salt _in your water_",
+    "intro": "salt, lemon, _cucumber_",
+    "paragraphes": [
+     "plain water all day can feel flat: a pinch of salt and lemon makes it _easier to drink more_",
+     "try it _for 3 days_"
+    ],
+    "chute": "small pinch, _big difference_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-etirement.jpg",
+   "en": {
+    "titre": "stretch _5 minutes a day_",
+    "intro": "posture, _stiff back_, long days",
+    "paragraphes": [
+     "five minutes on the floor undoes _hours of sitting_",
+     "you can do it _in front of a show_"
+    ],
+    "chute": "stretch it _out_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-31.jpg",
+   "en": {
+    "titre": "stop ordering _just anything_",
+    "intro": "starving = _the worst thing on the menu_",
+    "paragraphes": [
+     "a plate with protein and veggies keeps you full _without the 4pm crash_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/se-the.jpg",
+   "en": {
+    "titre": "lemon tea _before bed_",
+    "intro": "the cozy end _of the day_",
+    "paragraphes": [
+     "a warm cup in bed is the softest way _to slow down_",
+     "herbal, _no caffeine_"
+    ],
+    "chute": "sip, _then sleep_"
+   }
+  }
+ ],
+ "remake_de": "https://www.tiktok.com/@healthy_with_emma6/photo/7688293650597416225"
+}

@@ -1,0 +1,297 @@
+{
+ "post_id": "7700620281760533792",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "top 5 habits to ruin your 20s"
+     ],
+     "texte": "5 načina da uništiš svoje 20-e"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(gorka istina)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1ee3532b.jpg",
+      "boite": [
+       140,
+       0,
+       2089,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "always wait until you feel motivated"
+     ],
+     "texte": "uvijek [[čekaj da dođe motivacija]]"
+    },
+    "T2": {
+     "en": [
+      "why go to the gym when you're tired?",
+      "why study when you're not in the mood?"
+     ],
+     "texte": "[[zašto u teretanu]] kad nemaš snage? [[zašto učiti]] kad ti se ne da?"
+    },
+    "T3": {
+     "en": [
+      "wait for the day you finally feel",
+      "like it. it'll come eventually.",
+      "probably tomorrow"
+     ],
+     "texte": "čekaj dan kad ti se [[napokon bude dalo]]. doći će valjda. [[vjerojatno sutra]]"
+    },
+    "T4": {
+     "en": [
+      "and if it never comes, at least",
+      "you never had to do anything",
+      "hard!"
+     ],
+     "texte": "a ako ne dođe nikad, [[barem ti se nikad nije trebalo mučiti!]]"
+    },
+    "T5": {
+     "en": [
+      "your dreams weren't worth it",
+      "anyway"
+     ],
+     "texte": "[[snovi ti ionako nisu bili vrijedni]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_158a0bb0.jpg",
+      "boite": [
+       0,
+       150,
+       1760,
+       2200
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "keep skipping slides instead of",
+      "reading"
+     ],
+     "texte": "[[preskači slajdove]] umjesto da čitaš"
+    },
+    "T1b": {
+     "en": [
+      "why read the actual text when you can just look at",
+      "the headings and swipe?"
+     ],
+     "texte": "[[zašto čitati]] cijeli tekst kad možeš samo pogledati naslove i swipeati?"
+    },
+    "T2": {
+     "en": [
+      "train your brain to",
+      "only read the",
+      "headline and",
+      "move on"
+     ],
+     "texte": "nauči mozak da [[čita samo naslov]] i ide dalje"
+    },
+    "T3": {
+     "en": [
+      "most people won't even read this part, just keep",
+      "reading headlines and being misinformed!"
+     ],
+     "texte": "većina neće ni pročitati ovaj dio, [[samo nastavi čitati naslove i živjeti u dezinformacijama!]]"
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   },
+   "scissions": {
+    "T1": 2
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "never read a book"
+     ],
+     "texte": "[[nikad ne čitaj knjigu]]"
+    },
+    "T2": {
+     "en": [
+      "books are long, slow and boring"
+     ],
+     "texte": "knjige su [[duge]], [[spore]] i [[dosadne]]"
+    },
+    "T3": {
+     "en": [
+      "why read 300 pages when",
+      "someone on tiktok can",
+      "summarise it in 30 seconds?"
+     ],
+     "texte": "zašto čitati 300 stranica kad ti neki video [[to sažme u 30 sekundi?]]"
+    },
+    "T4": {
+     "en": [
+      "let your attention span",
+      "shrink until even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "pusti da ti se [[pažnja]] smanjuje dok [[ti i video od 2 minute ne bude predug]]"
+    },
+    "T5": {
+     "en": [
+      "or do what i did and get this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "texte": "ili radi kao ja: [[knjiga uz krevet]] i [[aplikacija Sophia]] kad ipak uzmem mobitel"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {},
+   "zones": [
+    {
+     "elements": [
+      "I1"
+     ],
+     "action": "sophia_capture"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat whatever you want"
+     ],
+     "texte": "jedi [[što god želiš]]"
+    },
+    "T2": {
+     "en": [
+      "fast food for lunch, sugar for energy, energy drinks to",
+      "stay awake. you're young, your body can handle it"
+     ],
+     "texte": "brza hrana za ručak, šećer za energiju, [[energetska pića]] da ne zaspiš. [[u tim godinama tijelo sve izdrži]]"
+    },
+    "T3": {
+     "en": [
+      "then wonder why you're",
+      "tired all the time"
+     ],
+     "texte": "a onda se pitaj zašto stalno nemaš snage"
+    },
+    "T4": {
+     "en": [
+      "it's probably just your",
+      "sleep, right?"
+     ],
+     "texte": "[[sigurno je do spavanja, zar ne?]]"
+    },
+    "T5": {
+     "en": [
+      "it's not like what you",
+      "eat affects your mood,",
+      "energy, focus and",
+      "discipline!"
+     ],
+     "texte": "kao da hrana utječe na [[raspoloženje]], [[energiju]], [[fokus]] i [[disciplinu!]]"
+    },
+    "T6": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spend every paycheck"
+     ],
+     "texte": "potroši [[svaku plaću]]"
+    },
+    "T2": {
+     "en": [
+      "you only live once, so buy the clothes, the takeaway, the",
+      "new phone"
+     ],
+     "texte": "[[živi se samo jednom]], zato kupi odjeću, hranu s dostave, novi mobitel"
+    },
+    "T3": {
+     "en": [
+      "saving is for boring people, future",
+      "you can deal with it"
+     ],
+     "texte": "[[štednja je za dosadne]], budući ti će to riješiti"
+    },
+    "T4": {
+     "en": [
+      "the money you waste in your 20s",
+      "is the money that could give you",
+      "freedom in your 30s"
+     ],
+     "texte": "novac koji spiskaš u 20-ima je novac koji bi ti u 30-ima dao slobodu"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

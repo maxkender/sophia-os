@@ -1,0 +1,54 @@
+{
+  "source_id": "cs-o325",
+  "type_bleo": "full_test",
+  "titre": "how i revise when i only have 20 minutes #studytok #studytips #revision",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Full test (BLEO V2, jauge du 6/12 : 2 full tests sur 4). Accroche jamais faite chez nous ; trois accroches écrites, celle-ci retenue pour son moment précis et sa promesse modeste et vraie. Angle révision : la culture hors programme. Gestes vrais : une seule notion, 5 minutes de relecture, 10 minutes à se tester sans notes, noter ce qui manque, un exemple hors programme pour finir (slide Sophia, 5), s'arrêter à l'heure. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné. BLEO V2 (5/12) : 4 par jour, 2 full tests au plus.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "08ff16b6",
+      "texte_overlay": "how i revise when i only have\n20 minutes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "08dff72f",
+      "texte_overlay": "one notion. only one.\nnot a whole chapter.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "f48c653c",
+      "texte_overlay": "5 minutes: i reread it once.\nslowly, pen down.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "f7e0ff91",
+      "texte_overlay": "10 minutes: notes closed, i test myself.\nout loud or on paper.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "5e58cf92",
+      "texte_overlay": "last minutes: one example from outside the syllabus.\nthe kind that makes an answer stand out.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg",
+      "texte_sophia": "last minutes: one example from outside the syllabus,\nfrom courses by university professors\non a micro-learning app like the Sophia app."
+    },
+    {
+      "position": 6,
+      "media_id": "fd8039ae",
+      "texte_overlay": "what i missed goes on a sticky note.\nthat's the next 20 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "36b61f5d",
+      "texte_overlay": "and i stop on time.\nshort and often beats long and rare.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

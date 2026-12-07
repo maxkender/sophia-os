@@ -23,7 +23,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 - **Le label** : `thinkuke_art` (migration 0882), qui sert **Artura seule**, 100 % podz, **au palier 2 dès le lancement** (Adrien, 29/11) : 14 langues ouvertes, 1 compte par langue, puis 2 par langue (palier 3) après une semaine à r > 0,9 (`pods/LANCEMENT.md`). L'OS le range en voie 2 dès le premier original validé. `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **Les 14 langues** (`LANGUES` dans `atelier/api.ts`) : en, sr (latin), hu, it, ro, de, tr, lv, pt-BR, sk, cs, hr, lt, pl. **Chaque original part dans les quatorze**, traduit à la main et relu (pas de traduction mot à mot : le ton de TikTok dans chaque langue, en minuscules en début de phrase, les noms allemands avec leur majuscule). La police (Google Sans Flex) n'a ni grec ni cyrillique : le serbe s'écrit en latin. N'ajoute une langue qu'une fois ses textes prêts : la déclarer l'**ouvre** pour le label (0781, `pods/ROUTINE.md` §5.6).
-- **Parfait ou rien**. Un original part seulement quand chaque slide, dans chaque langue, est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide, dans chaque langue, est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

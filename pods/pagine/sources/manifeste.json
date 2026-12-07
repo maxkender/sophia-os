@@ -1960,11 +1960,52 @@
    },
    "releve_le": "2026-12-06",
    "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7715890516327550247",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7715890516327550247",
+   "compte": "pagine.disciplina",
+   "publie_le": "2026-12-05",
+   "vues": 14100,
+   "likes": 582,
+   "partages": 87,
+   "enregistrements": 571,
+   "commentaires": 5,
+   "slides": 10,
+   "legende": "8 sfide da fare da sola a gennaio 📖 quale non faresti mai? #disciplina #sfida #gennaio #crescitapersonale #bedoutnow",
+   "musique": {
+    "titre": "Cracks Let the Light Shine",
+    "id": "7708295265106528307",
+    "url": "https://www.tiktok.com/music/cracks-let-the-light-shine-7708295265106528307"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7716205322926427425",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7716205322926427425",
+   "compte": "pagine.disciplina",
+   "publie_le": "2026-12-06",
+   "vues": 11300,
+   "likes": 354,
+   "partages": 57,
+   "enregistrements": 270,
+   "commentaires": 1,
+   "slides": 7,
+   "legende": "30 regole sui soldi che i tuoi non ti hanno mai insegnato 💸 quale non ti convince? #soldi #risparmio #finanzapersonale #consigli #bedoutnow",
+   "musique": {
+    "titre": "الصوت الأصلي",
+    "id": "7704607751683984148",
+    "url": "https://www.tiktok.com/music/son-7704607751683984148"
+   },
+   "releve_le": "2026-12-07",
+   "ajoute_par": "releve_lundi"
   }
  ],
  "posts_prouves": {
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
-  "releve_complet_le": "2026-12-06"
+  "releve_complet_le": "2026-12-06",
+  "releve_lundi_le": "2026-12-07"
  }
 }

@@ -7,10 +7,36 @@
   "accroche": "(le gabarit « … based on your coping mechanism » ; 17 k enregistrements)"
  },
  "titre": {
-  "en": "What to look at based on how your week went"
+  "en": "What to look at based on how your week went",
+  "de": "Was du anschauen solltest, je nach deiner Woche",
+  "fr": "Quoi regarder selon ta semaine",
+  "it": "Cosa guardare in base alla tua settimana",
+  "es": "Qué mirar según cómo ha ido tu semana",
+  "pt-BR": "O que olhar de acordo com como foi sua semana",
+  "nl": "Waar je naar kijkt, afhankelijk van hoe je week was",
+  "pl": "Na co patrzeć w zależności od tego, jaki był twój tydzień",
+  "tr": "Haftanın nasıl geçtiğine göre neye bakmalısın",
+  "sr": "Šta da gledaš prema tome kakva ti je bila nedelja",
+  "hu": "Mit nézz meg aszerint, milyen heted volt",
+  "ro": "La ce să te uiți în funcție de cum ți-a fost săptămâna",
+  "lv": "Uz ko skatīties atkarībā no tā, kāda bija tava nedēļa",
+  "cs": "Na co se dívat podle toho, jaký byl tvůj týden"
  },
  "legendes": {
-  "en": "how was yours? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
+  "en": "how was yours? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "de": "wie war deine? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "fr": "et la tienne, elle était comment ? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "it": "la tua com'è andata? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "es": "¿qué tal la tuya? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "pt-BR": "como foi a sua? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "nl": "hoe was die van jou? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "pl": "a jak tam twój? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "tr": "seninki nasıldı? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "sr": "kakva je bila tvoja? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "hu": "a tiéd milyen volt? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "ro": "a ta cum a fost? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "lv": "kāda bija tavējā? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend",
+  "cs": "jaký byl ten tvůj? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
  },
  "musique": {
   "titre": "Harder to Stand (The Rose Hips)",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "What to look at based on {how your week went}"
+   },
+   "de": {
+    "titre": "Was du anschauen solltest, je nach {deiner Woche}"
+   },
+   "fr": {
+    "titre": "Quoi regarder selon {ta semaine}"
+   },
+   "it": {
+    "titre": "Cosa guardare in base alla {tua settimana}"
+   },
+   "es": {
+    "titre": "Qué mirar según {cómo ha ido tu semana}"
+   },
+   "pt-BR": {
+    "titre": "O que olhar de acordo com {como foi sua semana}"
+   },
+   "nl": {
+    "titre": "Waar je naar kijkt, afhankelijk van {hoe je week was}"
+   },
+   "pl": {
+    "titre": "Na co patrzeć w zależności od tego, {jaki był twój tydzień}"
+   },
+   "tr": {
+    "titre": "{Haftanın nasıl geçtiğine} göre neye bakmalısın"
+   },
+   "sr": {
+    "titre": "Šta da gledaš prema tome {kakva ti je bila nedelja}"
+   },
+   "hu": {
+    "titre": "Mit nézz meg aszerint, {milyen heted volt}"
+   },
+   "ro": {
+    "titre": "La ce să te uiți în funcție de {cum ți-a fost săptămâna}"
+   },
+   "lv": {
+    "titre": "Uz ko skatīties atkarībā no tā, {kāda bija tava nedēļa}"
+   },
+   "cs": {
+    "titre": "Na co se dívat podle toho, {jaký byl tvůj týden}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "Too grey",
     "texte": "Look at something in bloom. Van Gogh painted an orchard full of white blossoms under a pale spring sky."
+   },
+   "de": {
+    "titre": "Zu grau",
+    "texte": "Schau dir etwas Blühendes an. Van Gogh malte einen Obstgarten voller weißer Blüten unter einem blassen Frühlingshimmel."
+   },
+   "fr": {
+    "titre": "Trop grise",
+    "texte": "Regarde quelque chose en fleurs. Van Gogh a peint un verger plein de fleurs blanches sous un ciel pâle de printemps."
+   },
+   "it": {
+    "titre": "Troppo grigia",
+    "texte": "Guarda qualcosa in fiore. Van Gogh ha dipinto un frutteto pieno di fiori bianchi sotto un pallido cielo di primavera."
+   },
+   "es": {
+    "titre": "Demasiado gris",
+    "texte": "Mira algo en flor. Van Gogh pintó un huerto lleno de flores blancas bajo un cielo pálido de primavera."
+   },
+   "pt-BR": {
+    "titre": "Cinza demais",
+    "texte": "Olhe para algo em flor. Van Gogh pintou um pomar cheio de flores brancas sob um céu pálido de primavera."
+   },
+   "nl": {
+    "titre": "Te grijs",
+    "texte": "Kijk naar iets in bloei. Van Gogh schilderde een boomgaard vol witte bloesem onder een bleke lentelucht."
+   },
+   "pl": {
+    "titre": "Za szaro",
+    "texte": "Popatrz na coś, co kwitnie. Van Gogh namalował sad pełen białych kwiatów pod bladym wiosennym niebem."
+   },
+   "tr": {
+    "titre": "Fazla gri",
+    "texte": "Çiçek açmış bir şeye bak. Van Gogh solgun bir bahar göğünün altında beyaz çiçeklerle dolu bir meyve bahçesi resmetti."
+   },
+   "sr": {
+    "titre": "Previše sivo",
+    "texte": "Pogledaj nešto što cveta. Van Gogh je naslikao voćnjak pun belih cvetova pod bledim prolećnim nebom."
+   },
+   "hu": {
+    "titre": "Túl szürke",
+    "texte": "Nézz valamit, ami virágzik. Van Gogh fehér virágokkal teli gyümölcsöst festett a sápadt tavaszi ég alatt."
+   },
+   "ro": {
+    "titre": "Prea gri",
+    "texte": "Uită-te la ceva înflorit. Van Gogh a pictat o livadă plină de flori albe sub un cer palid de primăvară."
+   },
+   "lv": {
+    "titre": "Pārāk pelēka",
+    "texte": "Paskaties uz kaut ko ziedošu. Van Gogh uzgleznoja augļu dārzu baltos ziedos zem bāla pavasara debesīm."
+   },
+   "cs": {
+    "titre": "Moc šedý",
+    "texte": "Podívej se na něco, co kvete. Van Gogh namaloval sad plný bílých květů pod bledou jarní oblohou."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "Too stuck",
     "texte": "Look at water that keeps moving. Michallon painted a waterfall pouring through the rocks behind an old tree. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Festgefahren",
+    "texte": "Schau dir Wasser an, das immer weiterfließt. Michallon malte einen Wasserfall, der hinter einem alten Baum durch die Felsen stürzt. Ich schaue mir jeden Tag ein Gemälde auf Artura an, und jetzt entdecke ich überall Details."
+   },
+   "fr": {
+    "titre": "Trop bloquée",
+    "texte": "Regarde de l'eau qui ne s'arrête jamais. Michallon a peint une cascade qui dévale les rochers derrière un vieil arbre. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Troppo bloccata",
+    "texte": "Guarda l'acqua che non smette mai di scorrere. Michallon ha dipinto una cascata che scende tra le rocce dietro un vecchio albero. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Demasiado atascada",
+    "texte": "Mira agua que no deja de moverse. Michallon pintó una cascada que cae entre las rocas detrás de un viejo árbol. Miro un cuadro al día en Artura, y ahora veo detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Tudo travado",
+    "texte": "Olhe para uma água que não para. Michallon pintou uma cachoeira caindo entre as pedras atrás de uma árvore antiga. Vejo um quadro por dia no app Artura, e agora reparo em detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Muurvast",
+    "texte": "Kijk naar water dat blijft stromen. Michallon schilderde een waterval die tussen de rotsen door stort, achter een oude boom. In de app Artura kijk ik elke dag naar één schilderij, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Totalny zastój",
+    "texte": "Popatrz na wodę, która ciągle płynie. Michallon namalował wodospad spadający między skałami za starym drzewem. W aplikacji Artura oglądam jeden obraz dziennie i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Fazla sıkışmış",
+    "texte": "Durmadan akan suya bak. Michallon yaşlı bir ağacın ardında kayaların arasından dökülen bir şelale resmetti. Artura uygulamasında her gün bir tabloya bakıyorum ve artık her yerde detayları fark ediyorum."
+   },
+   "sr": {
+    "titre": "Sve stoji",
+    "texte": "Pogledaj vodu koja se stalno kreće. Michallon je naslikao vodopad koji se obrušava kroz stene iza starog drveta. U aplikaciji Artura gledam jednu sliku dnevno i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "Túl sok egy helyben",
+    "texte": "Nézz vizet, ami folyton mozog. Michallon egy vízesést festett, ami egy öreg fa mögött zúdul át a sziklákon. Az Artura alkalmazásban minden nap megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Prea blocată",
+    "texte": "Uită-te la o apă care nu stă pe loc. Michallon a pictat o cascadă care se revarsă printre stânci, în spatele unui copac bătrân. În aplicația Artura mă uit la un tablou pe zi, iar acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Pārāk iestrēgusi",
+    "texte": "Paskaties uz ūdeni, kas nemitīgi kustas. Michallon uzgleznoja ūdenskritumu, kas gāžas pār akmeņiem aiz veca koka. Lietotnē Artura es katru dienu skatos vienu gleznu, un tagad visur pamanu detaļas."
+   },
+   "cs": {
+    "titre": "Moc zaseknutý",
+    "texte": "Podívej se na vodu, která se pořád hýbe. Michallon namaloval vodopád, který se valí mezi skalami za starým stromem. V aplikaci Artura se dívám na jeden obraz denně a teď si všímám detailů všude."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "Too much screen",
     "texte": "Look at people outside. Pissarro painted a harvest on a green hillside, everyone bent over the work, the sky wide open."
+   },
+   "de": {
+    "titre": "Zu viel Bildschirm",
+    "texte": "Schau dir Menschen draußen an. Pissarro malte eine Ernte auf einem grünen Hügel, alle über die Arbeit gebeugt, der Himmel weit offen."
+   },
+   "fr": {
+    "titre": "Trop d'écran",
+    "texte": "Regarde des gens dehors. Pissarro a peint une moisson sur une colline verte, tout le monde penché sur le travail, le ciel grand ouvert."
+   },
+   "it": {
+    "titre": "Troppo schermo",
+    "texte": "Guarda gente all'aperto. Pissarro ha dipinto una mietitura su una collina verde, tutti chini sul lavoro, il cielo spalancato."
+   },
+   "es": {
+    "titre": "Demasiada pantalla",
+    "texte": "Mira gente al aire libre. Pissarro pintó una cosecha en una colina verde, todos inclinados sobre el trabajo, el cielo abierto de par en par."
+   },
+   "pt-BR": {
+    "titre": "Tela demais",
+    "texte": "Olhe para gente ao ar livre. Pissarro pintou uma colheita numa colina verde, todo mundo curvado no trabalho, o céu bem aberto."
+   },
+   "nl": {
+    "titre": "Te veel scherm",
+    "texte": "Kijk naar mensen buiten. Pissarro schilderde een oogst op een groene heuvel, iedereen gebogen over het werk, de lucht wijd open."
+   },
+   "pl": {
+    "titre": "Za dużo ekranu",
+    "texte": "Popatrz na ludzi na zewnątrz. Pissarro namalował żniwa na zielonym zboczu, wszyscy pochyleni nad pracą, niebo szeroko otwarte."
+   },
+   "tr": {
+    "titre": "Fazla ekran",
+    "texte": "Dışarıdaki insanlara bak. Pissarro yeşil bir yamaçta hasadı resmetti, herkes işin başına eğilmiş, gökyüzü sonuna kadar açık."
+   },
+   "sr": {
+    "titre": "Previše ekrana",
+    "texte": "Pogledaj ljude napolju. Pissarro je naslikao žetvu na zelenom brežuljku, svi su pognuti nad poslom, nebo širom otvoreno."
+   },
+   "hu": {
+    "titre": "Túl sok képernyő",
+    "texte": "Nézz embereket a szabadban. Pissarro aratást festett egy zöld domboldalon, mindenki a munka fölé hajol, az ég tárva-nyitva."
+   },
+   "ro": {
+    "titre": "Prea mult ecran",
+    "texte": "Uită-te la oameni afară. Pissarro a pictat un seceriș pe un deal verde, toți aplecați peste muncă, cu cerul larg deschis."
+   },
+   "lv": {
+    "titre": "Pārāk daudz ekrāna",
+    "texte": "Paskaties uz cilvēkiem ārā. Pissarro uzgleznoja ražas novākšanu zaļā pakalnā, visi noliekušies pie darba, debesis plaši atvērtas."
+   },
+   "cs": {
+    "titre": "Moc obrazovky",
+    "texte": "Podívej se na lidi venku. Pissarro namaloval žně na zeleném svahu, všichni sklonění nad prací, obloha dokořán."
    }
   }
  ],

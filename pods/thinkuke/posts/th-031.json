@@ -1,0 +1,772 @@
+{
+ "id": "th-031",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : deep thinkers)"
+ },
+ "titre": {
+  "en": "7 niche habits of deep thinkers",
+  "sr": "7 neobičnih navika ljudi koji duboko razmišljaju",
+  "hu": "a mélyen gondolkodó emberek 7 különös szokása",
+  "it": "7 abitudini di nicchia dei pensatori profondi",
+  "ro": "7 obiceiuri de nișă ale celor care gândesc profund",
+  "de": "7 ungewöhnliche Gewohnheiten tiefer Denker",
+  "tr": "derin düşünen insanların 7 niş alışkanlığı",
+  "lv": "7 nišas ieradumi cilvēkiem, kas domā dziļi",
+  "pt-BR": "7 hábitos de nicho de quem pensa fundo",
+  "sk": "7 netypických zvykov ľudí, ktorí myslia do hĺbky",
+  "cs": "7 netypických zvyků lidí, kteří myslí do hloubky",
+  "hr": "7 neobičnih navika ljudi koji duboko razmišljaju",
+  "lt": "7 neįprasti giliai mąstančių žmonių įpročiai",
+  "pl": "7 niszowych nawyków ludzi, którzy myślą głęboko",
+  "fr": "7 habitudes de niche des esprits profonds",
+  "es": "7 hábitos de nicho de los pensadores profundos",
+  "es-419": "7 hábitos de nicho de los pensadores profundos",
+  "fi": "7 erikoista tapaa syvällisillä ajattelijoilla",
+  "sv": "7 nischade vanor hos djupa tänkare"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "fr": "#développementpersonnel #habitudes #confianceensoi #apprendre #loisirs",
+  "es": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "es-419": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "fi": "#itsensäkehittäminen #tavat #henkilökohtainenkasvu #oppiminen #harrastukset",
+  "sv": "#personligutveckling #vanor #självutveckling #lärande #hobbies"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Déclinaison G1 (boîte du 7/12) de th-010 « 7 niche habits of deep thinkers » (en 1,1 k, hu 817, pl r 2,69) : le titre du parent mot pour mot dans chaque langue, d'autres habitudes, d'autres tableaux. Habitudes à nous, sans fait chiffré à sourcer. Artura en dernière habitude (« why this moment? »). 19 langues traduites à la main (7/12).",
+ "oeuvres": {
+  "images/oeuvres/piazza-san-marco.jpg": {
+   "musee": "The Met",
+   "id": "435839",
+   "titre": "Piazza San Marco",
+   "artiste": "Canaletto (Giovanni Antonio Canal)",
+   "date": "late 1720s",
+   "url": "https://www.metmuseum.org/art/collection/search/435839"
+  },
+  "images/oeuvres/architecte-goya.jpg": {
+   "musee": "The Met",
+   "id": "436544",
+   "titre": "Tiburcio Pérez y Cuervo (1785/86–1841), the Architect",
+   "artiste": "Goya (Francisco de Goya y Lucientes)",
+   "date": "1820",
+   "url": "https://www.metmuseum.org/art/collection/search/436544"
+  },
+  "images/oeuvres/gulf-stream.jpg": {
+   "musee": "The Met",
+   "id": "11122",
+   "titre": "The Gulf Stream",
+   "artiste": "Winslow Homer",
+   "date": "1899; reworked by 1906",
+   "url": "https://www.metmuseum.org/art/collection/search/11122"
+  },
+  "images/oeuvres/charlotte-du-val-dognes.jpg": {
+   "musee": "The Met",
+   "id": "437903",
+   "titre": "Marie Joséphine Charlotte du Val d'Ognes (1786–1868)",
+   "artiste": "Marie Denise Villers",
+   "date": "1801",
+   "url": "https://www.metmuseum.org/art/collection/search/437903"
+  },
+  "images/oeuvres/tuileries-printemps.jpg": {
+   "musee": "The Met",
+   "id": "437313",
+   "titre": "The Garden of the Tuileries on a Spring Morning",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437313"
+  },
+  "images/oeuvres/muse-histoire.jpg": {
+   "musee": "The Met",
+   "id": "435978",
+   "titre": "The Muse: History",
+   "artiste": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435978"
+  },
+  "images/oeuvres/jeune-femme-tricotant.jpg": {
+   "musee": "The Met",
+   "id": "437159",
+   "titre": "Young Woman Knitting",
+   "artiste": "Berthe Morisot",
+   "date": "ca. 1883",
+   "url": "https://www.metmuseum.org/art/collection/search/437159"
+  },
+  "images/oeuvres/sibylle.jpg": {
+   "musee": "The Met",
+   "id": "435984",
+   "titre": "Sibylle",
+   "artiste": "Camille Corot",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/435984"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/piazza-san-marco.jpg",
+   "en": {
+    "titre": "7 niche habits of\ndeep thinkers",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "7 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a mélyen gondolkodó emberek\n7 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "7 abitudini di nicchia\ndei pensatori profondi",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "7 obiceiuri de nișă\nale celor care gândesc profund",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "7 ungewöhnliche Gewohnheiten\ntiefer Denker",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "derin düşünen insanların\n7 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "7 nišas ieradumi\ncilvēkiem, kas domā dziļi",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "7 hábitos de nicho\nde quem pensa fundo",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "7 netypických zvykov\nľudí, ktorí myslia do hĺbky",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "7 netypických zvyků\nlidí, kteří myslí do hloubky",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "7 neobičnih navika\nljudi koji duboko razmišljaju",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "7 neįprasti giliai\nmąstančių žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "7 niszowych nawyków\nludzi, którzy myślą głęboko",
+    "legende": "(skopiuj je)"
+   },
+   "fr": {
+    "titre": "7 habitudes de niche\ndes esprits profonds",
+    "legende": "(copie-les)"
+   },
+   "es": {
+    "titre": "7 hábitos de nicho\nde los pensadores profundos",
+    "legende": "(cópialos)"
+   },
+   "es-419": {
+    "titre": "7 hábitos de nicho\nde los pensadores profundos",
+    "legende": "(cópialos)"
+   },
+   "fi": {
+    "titre": "7 erikoista tapaa\nsyvällisillä ajattelijoilla",
+    "legende": "(kopioi ne)"
+   },
+   "sv": {
+    "titre": "7 nischade vanor\nhos djupa tänkare",
+    "legende": "(kopiera dem)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/architecte-goya.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "letters, not texts",
+    "texte": "once a month they write a long letter by hand to someone. writing slowly, with no delete key, forces them to know what they actually think."
+   },
+   "sr": {
+    "titre": "pisma, a ne poruke",
+    "texte": "jednom mesečno nekome napišu dugo pismo rukom. sporo pisanje, bez brisanja, tera ih da znaju šta zapravo misle."
+   },
+   "hu": {
+    "titre": "levelek, nem üzenetek",
+    "texte": "havonta egyszer hosszú levelet írnak kézzel valakinek. a lassú írás törlés nélkül rákényszeríti őket, hogy tudják, mit gondolnak valójában."
+   },
+   "it": {
+    "titre": "lettere, non messaggi",
+    "texte": "una volta al mese scrivono a mano una lunga lettera a qualcuno. scrivere piano, senza tasto per cancellare, li costringe a sapere cosa pensano davvero."
+   },
+   "ro": {
+    "titre": "scrisori, nu mesaje",
+    "texte": "o dată pe lună scriu de mână o scrisoare lungă cuiva. scrisul lent, fără tastă de șters, îi obligă să știe ce gândesc de fapt."
+   },
+   "de": {
+    "titre": "Briefe statt Nachrichten",
+    "texte": "einmal im Monat schreiben sie jemandem einen langen Brief von Hand. langsam schreiben, ohne Löschtaste, zwingt sie zu wissen, was sie wirklich denken."
+   },
+   "tr": {
+    "titre": "mesaj değil, mektup",
+    "texte": "ayda bir kez birine elle uzun bir mektup yazarlar. silme tuşu olmadan yavaş yazmak, gerçekten ne düşündüklerini bilmeye zorlar."
+   },
+   "lv": {
+    "titre": "vēstules, nevis īsziņas",
+    "texte": "reizi mēnesī viņi kādam ar roku uzraksta garu vēstuli. lēna rakstīšana bez dzēšanas pogas liek zināt, ko viņi patiesībā domā."
+   },
+   "pt-BR": {
+    "titre": "cartas, não mensagens",
+    "texte": "uma vez por mês eles escrevem uma carta longa à mão para alguém. escrever devagar, sem tecla de apagar, obriga a saber o que realmente pensam."
+   },
+   "sk": {
+    "titre": "listy, nie správy",
+    "texte": "raz za mesiac niekomu napíšu rukou dlhý list. pomalé písanie bez mazania ich prinúti vedieť, čo si naozaj myslia."
+   },
+   "cs": {
+    "titre": "dopisy, ne zprávy",
+    "texte": "jednou za měsíc někomu napíšou rukou dlouhý dopis. pomalé psaní bez mazání je donutí vědět, co si doopravdy myslí."
+   },
+   "hr": {
+    "titre": "pisma, a ne poruke",
+    "texte": "jednom mjesečno nekome napišu dugo pismo rukom. sporo pisanje, bez brisanja, tjera ih da znaju što zapravo misle."
+   },
+   "lt": {
+    "titre": "laiškai, ne žinutės",
+    "texte": "kartą per mėnesį jie kam nors ranka parašo ilgą laišką. lėtas rašymas be trynimo verčia žinoti, ką iš tikrųjų galvoja."
+   },
+   "pl": {
+    "titre": "listy, nie wiadomości",
+    "texte": "raz w miesiącu piszą do kogoś ręcznie długi list. pisanie powoli, bez kasowania, zmusza ich do wiedzy, co naprawdę myślą."
+   },
+   "fr": {
+    "titre": "des lettres, pas des messages",
+    "texte": "une fois par mois, ils écrivent à la main une longue lettre à quelqu'un. écrire lentement, sans touche effacer, les oblige à savoir ce qu'ils pensent vraiment."
+   },
+   "es": {
+    "titre": "cartas, no mensajes",
+    "texte": "una vez al mes escriben a mano una carta larga a alguien. escribir despacio, sin tecla de borrar, les obliga a saber qué piensan de verdad."
+   },
+   "es-419": {
+    "titre": "cartas, no mensajes",
+    "texte": "una vez al mes le escriben a mano una carta larga a alguien. escribir despacio, sin tecla para borrar, los obliga a saber qué piensan de verdad."
+   },
+   "fi": {
+    "titre": "kirjeitä, ei viestejä",
+    "texte": "kerran kuussa he kirjoittavat jollekulle pitkän kirjeen käsin. hidas kirjoittaminen ilman poistonäppäintä pakottaa tietämään, mitä he oikeasti ajattelevat."
+   },
+   "sv": {
+    "titre": "brev, inte sms",
+    "texte": "en gång i månaden skriver de ett långt brev för hand till någon. att skriva långsamt, utan raderknapp, tvingar dem att veta vad de faktiskt tycker."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/gulf-stream.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one big question a year",
+    "texte": "each year they pick one question, how do cities work, why do empires fall, and read everything around it. by december, they know a field."
+   },
+   "sr": {
+    "titre": "jedno veliko pitanje godišnje",
+    "texte": "svake godine izaberu jedno pitanje, kako gradovi funkcionišu, zašto carstva propadaju, i čitaju sve oko njega. do decembra poznaju celu oblast."
+   },
+   "hu": {
+    "titre": "évente egy nagy kérdés",
+    "texte": "minden évben választanak egy kérdést, hogyan működnek a városok, miért buknak el a birodalmak, és mindent elolvasnak körülötte. decemberre egy egész területet ismernek."
+   },
+   "it": {
+    "titre": "una grande domanda all'anno",
+    "texte": "ogni anno scelgono una domanda, come funzionano le città, perché cadono gli imperi, e leggono tutto quello che c'è intorno. a dicembre conoscono un intero campo."
+   },
+   "ro": {
+    "titre": "o întrebare mare pe an",
+    "texte": "în fiecare an aleg o întrebare, cum funcționează orașele, de ce cad imperiile, și citesc tot ce e în jurul ei. până în decembrie cunosc un domeniu întreg."
+   },
+   "de": {
+    "titre": "eine große Frage pro Jahr",
+    "texte": "jedes Jahr wählen sie eine Frage, wie funktionieren Städte, warum fallen Imperien, und lesen alles drumherum. im Dezember kennen sie ein ganzes Gebiet."
+   },
+   "tr": {
+    "titre": "yılda bir büyük soru",
+    "texte": "her yıl bir soru seçerler, şehirler nasıl işler, imparatorluklar neden çöker, ve çevresindeki her şeyi okurlar. aralığa kadar koca bir alanı tanırlar."
+   },
+   "lv": {
+    "titre": "viens liels jautājums gadā",
+    "texte": "katru gadu viņi izvēlas vienu jautājumu, kā darbojas pilsētas, kāpēc krīt impērijas, un izlasa visu ap to. līdz decembrim viņi pārzina veselu jomu."
+   },
+   "pt-BR": {
+    "titre": "uma grande pergunta por ano",
+    "texte": "todo ano eles escolhem uma pergunta, como as cidades funcionam, por que os impérios caem, e leem tudo em volta dela. em dezembro, conhecem uma área inteira."
+   },
+   "sk": {
+    "titre": "jedna veľká otázka ročne",
+    "texte": "každý rok si vyberú jednu otázku, ako fungujú mestá, prečo padajú ríše, a čítajú všetko okolo nej. do decembra poznajú celý odbor."
+   },
+   "cs": {
+    "titre": "jedna velká otázka ročně",
+    "texte": "každý rok si vyberou jednu otázku, jak fungují města, proč padají říše, a čtou všechno kolem ní. do prosince znají celý obor."
+   },
+   "hr": {
+    "titre": "jedno veliko pitanje godišnje",
+    "texte": "svake godine izaberu jedno pitanje, kako gradovi funkcioniraju, zašto carstva propadaju, i čitaju sve oko njega. do prosinca poznaju cijelo područje."
+   },
+   "lt": {
+    "titre": "vienas didelis klausimas per metus",
+    "texte": "kasmet jie išsirenka vieną klausimą, kaip veikia miestai, kodėl žlunga imperijos, ir skaito viską aplink jį. iki gruodžio jie išmano visą sritį."
+   },
+   "pl": {
+    "titre": "jedno wielkie pytanie na rok",
+    "texte": "co roku wybierają jedno pytanie, jak działają miasta, dlaczego upadają imperia, i czytają wszystko wokół niego. do grudnia znają całą dziedzinę."
+   },
+   "fr": {
+    "titre": "une grande question par an",
+    "texte": "chaque année, ils choisissent une question, comment marchent les villes, pourquoi les empires tombent, et lisent tout autour. en décembre, ils connaissent un domaine entier."
+   },
+   "es": {
+    "titre": "una gran pregunta al año",
+    "texte": "cada año eligen una pregunta, cómo funcionan las ciudades, por qué caen los imperios, y leen todo lo que hay alrededor. en diciembre conocen un campo entero."
+   },
+   "es-419": {
+    "titre": "una gran pregunta al año",
+    "texte": "cada año eligen una pregunta, cómo funcionan las ciudades, por qué caen los imperios, y leen todo lo que la rodea. para diciembre conocen un área completa."
+   },
+   "fi": {
+    "titre": "yksi iso kysymys vuodessa",
+    "texte": "joka vuosi he valitsevat yhden kysymyksen, miten kaupungit toimivat, miksi imperiumit kaatuvat, ja lukevat kaiken sen ympäriltä. joulukuussa he tuntevat kokonaisen alan."
+   },
+   "sv": {
+    "titre": "en stor fråga per år",
+    "texte": "varje år väljer de en fråga, hur fungerar städer, varför faller imperier, och läser allt runt den. i december kan de ett helt område."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/charlotte-du-val-dognes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "children's books first",
+    "texte": "when they start a new subject, they begin with a children's book on it. the clearest explanations are usually written for ten-year-olds."
+   },
+   "sr": {
+    "titre": "prvo knjige za decu",
+    "texte": "kad počnu novu temu, kreću od knjige za decu o njoj. najjasnija objašnjenja obično su napisana za desetogodišnjake."
+   },
+   "hu": {
+    "titre": "először gyerekkönyvek",
+    "texte": "ha új témába kezdenek, egy gyerekkönyvvel indítanak róla. a legvilágosabb magyarázatokat általában tízéveseknek írják."
+   },
+   "it": {
+    "titre": "prima i libri per bambini",
+    "texte": "quando iniziano un argomento nuovo, partono da un libro per bambini. le spiegazioni più chiare di solito sono scritte per chi ha dieci anni."
+   },
+   "ro": {
+    "titre": "întâi cărțile pentru copii",
+    "texte": "când încep un subiect nou, pornesc de la o carte pentru copii despre el. cele mai clare explicații sunt de obicei scrise pentru copii de zece ani."
+   },
+   "de": {
+    "titre": "zuerst Kinderbücher",
+    "texte": "wenn sie ein neues Thema anfangen, beginnen sie mit einem Kinderbuch darüber. die klarsten Erklärungen sind meist für Zehnjährige geschrieben."
+   },
+   "tr": {
+    "titre": "önce çocuk kitapları",
+    "texte": "yeni bir konuya başladıklarında, o konudaki bir çocuk kitabıyla başlarlar. en net açıklamalar genellikle on yaşındakiler için yazılır."
+   },
+   "lv": {
+    "titre": "vispirms bērnu grāmatas",
+    "texte": "sākot jaunu tēmu, viņi sāk ar bērnu grāmatu par to. skaidrākie skaidrojumi parasti ir rakstīti desmitgadniekiem."
+   },
+   "pt-BR": {
+    "titre": "primeiro, livros infantis",
+    "texte": "quando começam um assunto novo, partem de um livro infantil sobre ele. as explicações mais claras costumam ser escritas para crianças de dez anos."
+   },
+   "sk": {
+    "titre": "najprv detské knihy",
+    "texte": "keď začínajú novú tému, začnú detskou knihou o nej. najjasnejšie vysvetlenia sú zvyčajne písané pre desaťročných."
+   },
+   "cs": {
+    "titre": "nejdřív dětské knihy",
+    "texte": "když začínají nové téma, začnou dětskou knihou o něm. nejjasnější vysvětlení bývají psaná pro desetileté."
+   },
+   "hr": {
+    "titre": "prvo knjige za djecu",
+    "texte": "kad počnu novu temu, kreću od knjige za djecu o njoj. najjasnija objašnjenja obično su napisana za desetogodišnjake."
+   },
+   "lt": {
+    "titre": "pirma vaikiškos knygos",
+    "texte": "pradėdami naują temą, jie pradeda nuo vaikiškos knygos apie ją. aiškiausi paaiškinimai paprastai parašyti dešimtmečiams."
+   },
+   "pl": {
+    "titre": "najpierw książki dla dzieci",
+    "texte": "kiedy zaczynają nowy temat, zaczynają od książki dla dzieci. najjaśniejsze wyjaśnienia są zwykle pisane dla dziesięciolatków."
+   },
+   "fr": {
+    "titre": "d'abord les livres pour enfants",
+    "texte": "quand ils attaquent un nouveau sujet, ils commencent par un livre pour enfants. les explications les plus claires sont souvent écrites pour des enfants de dix ans."
+   },
+   "es": {
+    "titre": "primero, libros infantiles",
+    "texte": "cuando empiezan un tema nuevo, arrancan con un libro infantil sobre él. las explicaciones más claras suelen estar escritas para niños de diez años."
+   },
+   "es-419": {
+    "titre": "primero, libros infantiles",
+    "texte": "cuando empiezan un tema nuevo, arrancan con un libro para niños sobre él. las explicaciones más claras suelen estar escritas para chicos de diez años."
+   },
+   "fi": {
+    "titre": "ensin lastenkirjat",
+    "texte": "kun he aloittavat uuden aiheen, he aloittavat siitä kertovalla lastenkirjalla. selkeimmät selitykset on yleensä kirjoitettu kymmenvuotiaille."
+   },
+   "sv": {
+    "titre": "barnböcker först",
+    "texte": "när de börjar med ett nytt ämne börjar de med en barnbok om det. de tydligaste förklaringarna är oftast skrivna för tioåringar."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/tuileries-printemps.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "an evening without input",
+    "texte": "once a week, one evening with no podcast, no feed, no show. just a walk, a pen, and their own thoughts for company."
+   },
+   "sr": {
+    "titre": "veče bez sadržaja",
+    "texte": "jednom nedeljno jedno veče bez podkasta, bez fida, bez serije. samo šetnja, olovka i sopstvene misli za društvo."
+   },
+   "hu": {
+    "titre": "egy este bemenet nélkül",
+    "texte": "hetente egyszer egy este podcast, hírfolyam és sorozat nélkül. csak egy séta, egy toll és a saját gondolataik társaságában."
+   },
+   "it": {
+    "titre": "una sera senza input",
+    "texte": "una volta a settimana, una sera senza podcast, senza feed, senza serie. solo una passeggiata, una penna e i propri pensieri come compagnia."
+   },
+   "ro": {
+    "titre": "o seară fără input",
+    "texte": "o dată pe săptămână, o seară fără podcast, fără feed, fără serial. doar o plimbare, un pix și propriile gânduri drept companie."
+   },
+   "de": {
+    "titre": "ein Abend ohne Input",
+    "texte": "einmal pro Woche ein Abend ohne Podcast, ohne Feed, ohne Serie. nur ein Spaziergang, ein Stift und die eigenen Gedanken als Gesellschaft."
+   },
+   "tr": {
+    "titre": "girdi olmayan bir akşam",
+    "texte": "haftada bir, podcast, akış ve dizi olmayan bir akşam. sadece bir yürüyüş, bir kalem ve kendi düşünceleri."
+   },
+   "lv": {
+    "titre": "vakars bez satura",
+    "texte": "reizi nedēļā viens vakars bez podkāsta, bez ziņu plūsmas, bez seriāla. tikai pastaiga, pildspalva un savas domas par sabiedrību."
+   },
+   "pt-BR": {
+    "titre": "uma noite sem estímulos",
+    "texte": "uma vez por semana, uma noite sem podcast, sem feed, sem série. só uma caminhada, uma caneta e os próprios pensamentos como companhia."
+   },
+   "sk": {
+    "titre": "večer bez vstupov",
+    "texte": "raz týždenne jeden večer bez podcastu, bez feedu, bez seriálu. len prechádzka, pero a vlastné myšlienky ako spoločnosť."
+   },
+   "cs": {
+    "titre": "večer bez vstupů",
+    "texte": "jednou týdně jeden večer bez podcastu, bez feedu, bez seriálu. jen procházka, pero a vlastní myšlenky jako společnost."
+   },
+   "hr": {
+    "titre": "večer bez sadržaja",
+    "texte": "jednom tjedno jedna večer bez podcasta, bez feeda, bez serije. samo šetnja, olovka i vlastite misli za društvo."
+   },
+   "lt": {
+    "titre": "vakaras be turinio",
+    "texte": "kartą per savaitę vienas vakaras be tinklalaidžių, be naujienų srauto, be serialo. tik pasivaikščiojimas, rašiklis ir savos mintys draugijai."
+   },
+   "pl": {
+    "titre": "wieczór bez bodźców",
+    "texte": "raz w tygodniu jeden wieczór bez podcastu, bez feedu, bez serialu. tylko spacer, długopis i własne myśli do towarzystwa."
+   },
+   "fr": {
+    "titre": "une soirée sans bruit de fond",
+    "texte": "une fois par semaine, une soirée sans podcast, sans fil d'actu, sans série. juste une balade, un stylo et leurs propres pensées pour compagnie."
+   },
+   "es": {
+    "titre": "una tarde sin estímulos",
+    "texte": "una vez por semana, una tarde sin pódcast, sin feed, sin series. solo un paseo, un boli y sus propios pensamientos como compañía."
+   },
+   "es-419": {
+    "titre": "una noche sin estímulos",
+    "texte": "una vez por semana, una noche sin podcast, sin feed, sin series. solo una caminata, una pluma y sus propios pensamientos como compañía."
+   },
+   "fi": {
+    "titre": "ilta ilman syötettä",
+    "texte": "kerran viikossa yksi ilta ilman podcastia, syötettä tai sarjaa. vain kävely, kynä ja omat ajatukset seurana."
+   },
+   "sv": {
+    "titre": "en kväll utan intryck",
+    "texte": "en gång i veckan en kväll utan podd, utan flöde, utan serie. bara en promenad, en penna och de egna tankarna som sällskap."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/muse-histoire.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the long conversation",
+    "texte": "once a week, a conversation that lasts more than an hour, phones away. the best ideas tend to show up after the first forty minutes."
+   },
+   "sr": {
+    "titre": "dug razgovor",
+    "texte": "jednom nedeljno razgovor koji traje duže od sat vremena, telefoni po strani. najbolje ideje obično se pojave posle prvih četrdeset minuta."
+   },
+   "hu": {
+    "titre": "a hosszú beszélgetés",
+    "texte": "hetente egyszer egy több mint egyórás beszélgetés, telefonok nélkül. a legjobb ötletek általában az első negyven perc után jönnek."
+   },
+   "it": {
+    "titre": "la conversazione lunga",
+    "texte": "una volta a settimana, una conversazione di più di un'ora, telefoni lontani. le idee migliori di solito arrivano dopo i primi quaranta minuti."
+   },
+   "ro": {
+    "titre": "conversația lungă",
+    "texte": "o dată pe săptămână, o conversație de peste o oră, cu telefoanele deoparte. ideile cele mai bune apar de obicei după primele patruzeci de minute."
+   },
+   "de": {
+    "titre": "das lange Gespräch",
+    "texte": "einmal pro Woche ein Gespräch, das länger als eine Stunde dauert, die Handys weg. die besten Ideen kommen meist nach den ersten vierzig Minuten."
+   },
+   "tr": {
+    "titre": "uzun sohbet",
+    "texte": "haftada bir, bir saatten uzun süren, telefonların kenara konduğu bir sohbet. en iyi fikirler genelde ilk kırk dakikadan sonra gelir."
+   },
+   "lv": {
+    "titre": "garā saruna",
+    "texte": "reizi nedēļā saruna, kas ilgst vairāk par stundu, telefoni nolikti malā. labākās idejas parasti parādās pēc pirmajām četrdesmit minūtēm."
+   },
+   "pt-BR": {
+    "titre": "a conversa longa",
+    "texte": "uma vez por semana, uma conversa de mais de uma hora, celulares guardados. as melhores ideias costumam aparecer depois dos primeiros quarenta minutos."
+   },
+   "sk": {
+    "titre": "dlhý rozhovor",
+    "texte": "raz týždenne rozhovor, ktorý trvá viac ako hodinu, telefóny bokom. najlepšie nápady prídu zvyčajne po prvých štyridsiatich minútach."
+   },
+   "cs": {
+    "titre": "dlouhý rozhovor",
+    "texte": "jednou týdně rozhovor, který trvá přes hodinu, telefony stranou. nejlepší nápady obvykle přijdou po prvních čtyřiceti minutách."
+   },
+   "hr": {
+    "titre": "dugi razgovor",
+    "texte": "jednom tjedno razgovor koji traje dulje od sat vremena, mobiteli po strani. najbolje ideje obično se pojave nakon prvih četrdeset minuta."
+   },
+   "lt": {
+    "titre": "ilgas pokalbis",
+    "texte": "kartą per savaitę pokalbis, trunkantis ilgiau nei valandą, telefonai padėti. geriausios idėjos paprastai atsiranda po pirmųjų keturiasdešimties minučių."
+   },
+   "pl": {
+    "titre": "długa rozmowa",
+    "texte": "raz w tygodniu rozmowa, która trwa ponad godzinę, telefony odłożone. najlepsze pomysły zwykle pojawiają się po pierwszych czterdziestu minutach."
+   },
+   "fr": {
+    "titre": "la longue conversation",
+    "texte": "une fois par semaine, une conversation de plus d'une heure, téléphones rangés. les meilleures idées arrivent souvent après les quarante premières minutes."
+   },
+   "es": {
+    "titre": "la conversación larga",
+    "texte": "una vez por semana, una conversación de más de una hora, con los móviles guardados. las mejores ideas suelen aparecer después de los primeros cuarenta minutos."
+   },
+   "es-419": {
+    "titre": "la conversación larga",
+    "texte": "una vez por semana, una conversación de más de una hora, con los celulares guardados. las mejores ideas suelen aparecer después de los primeros cuarenta minutos."
+   },
+   "fi": {
+    "titre": "pitkä keskustelu",
+    "texte": "kerran viikossa keskustelu, joka kestää yli tunnin, puhelimet pois. parhaat ideat tulevat yleensä ensimmäisten neljänkymmenen minuutin jälkeen."
+   },
+   "sv": {
+    "titre": "det långa samtalet",
+    "texte": "en gång i veckan ett samtal som varar mer än en timme, mobilerna undan. de bästa idéerna brukar dyka upp efter de första fyrtio minuterna."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/jeune-femme-tricotant.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "rereading old notes",
+    "texte": "every few months they read what they wrote a year ago. seeing how their thinking changed is the best proof they're still learning."
+   },
+   "sr": {
+    "titre": "čitanje starih beleški",
+    "texte": "na svakih nekoliko meseci pročitaju ono što su napisali pre godinu dana. kad vide kako im se razmišljanje promenilo, to je najbolji dokaz da još uče."
+   },
+   "hu": {
+    "titre": "régi jegyzetek újraolvasása",
+    "texte": "néhány havonta elolvassák, amit egy évvel korábban írtak. látni, hogyan változott a gondolkodásuk, a legjobb bizonyíték arra, hogy még tanulnak."
+   },
+   "it": {
+    "titre": "rileggere i vecchi appunti",
+    "texte": "ogni pochi mesi rileggono quello che hanno scritto un anno prima. vedere come è cambiato il loro modo di pensare è la prova migliore che stanno ancora imparando."
+   },
+   "ro": {
+    "titre": "recititul notițelor vechi",
+    "texte": "la câteva luni citesc ce au scris acum un an. să vadă cum li s-a schimbat gândirea e cea mai bună dovadă că încă învață."
+   },
+   "de": {
+    "titre": "alte Notizen wieder lesen",
+    "texte": "alle paar Monate lesen sie, was sie vor einem Jahr geschrieben haben. zu sehen, wie sich ihr Denken verändert hat, ist der beste Beweis, dass sie noch lernen."
+   },
+   "tr": {
+    "titre": "eski notları yeniden okumak",
+    "texte": "birkaç ayda bir, bir yıl önce yazdıklarını okurlar. düşüncelerinin nasıl değiştiğini görmek, hâlâ öğrendiklerinin en iyi kanıtıdır."
+   },
+   "lv": {
+    "titre": "vecu piezīmju pārlasīšana",
+    "texte": "ik pēc dažiem mēnešiem viņi izlasa, ko rakstīja pirms gada. redzēt, kā mainījusies viņu domāšana, ir labākais pierādījums, ka viņi joprojām mācās."
+   },
+   "pt-BR": {
+    "titre": "reler anotações antigas",
+    "texte": "a cada poucos meses eles leem o que escreveram um ano antes. ver como o pensamento mudou é a melhor prova de que ainda estão aprendendo."
+   },
+   "sk": {
+    "titre": "čítanie starých poznámok",
+    "texte": "každých pár mesiacov si prečítajú, čo napísali pred rokom. vidieť, ako sa ich myslenie zmenilo, je najlepší dôkaz, že sa stále učia."
+   },
+   "cs": {
+    "titre": "čtení starých poznámek",
+    "texte": "každých pár měsíců si přečtou, co napsali před rokem. vidět, jak se jejich myšlení změnilo, je nejlepší důkaz, že se pořád učí."
+   },
+   "hr": {
+    "titre": "čitanje starih bilješki",
+    "texte": "svakih nekoliko mjeseci pročitaju ono što su napisali prije godinu dana. kad vide kako im se razmišljanje promijenilo, to je najbolji dokaz da još uče."
+   },
+   "lt": {
+    "titre": "senų užrašų skaitymas",
+    "texte": "kas kelis mėnesius jie perskaito, ką rašė prieš metus. matyti, kaip pasikeitė jų mąstymas, yra geriausias įrodymas, kad jie vis dar mokosi."
+   },
+   "pl": {
+    "titre": "czytanie starych notatek",
+    "texte": "co kilka miesięcy czytają, co napisali rok temu. widzieć, jak zmieniło się ich myślenie, to najlepszy dowód, że wciąż się uczą."
+   },
+   "fr": {
+    "titre": "relire ses vieilles notes",
+    "texte": "tous les quelques mois, ils relisent ce qu'ils ont écrit il y a un an. voir comment leur pensée a changé, c'est la meilleure preuve qu'ils apprennent encore."
+   },
+   "es": {
+    "titre": "releer notas viejas",
+    "texte": "cada pocos meses leen lo que escribieron hace un año. ver cómo ha cambiado su forma de pensar es la mejor prueba de que siguen aprendiendo."
+   },
+   "es-419": {
+    "titre": "releer notas viejas",
+    "texte": "cada pocos meses leen lo que escribieron hace un año. ver cómo cambió su forma de pensar es la mejor prueba de que siguen aprendiendo."
+   },
+   "fi": {
+    "titre": "vanhojen muistiinpanojen lukeminen",
+    "texte": "muutaman kuukauden välein he lukevat, mitä kirjoittivat vuosi sitten. nähdä, miten ajattelu on muuttunut, on paras todiste siitä, että he oppivat yhä."
+   },
+   "sv": {
+    "titre": "att läsa gamla anteckningar",
+    "texte": "med några månaders mellanrum läser de vad de skrev för ett år sedan. att se hur tänkandet har förändrats är det bästa beviset på att de fortfarande lär sig."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/sibylle.jpg",
+   "en": {
+    "titre": "why this moment?",
+    "texte": "in front of a masterpiece, they ask why the painter chose that exact second to paint. one painting and its story every morning, and the answers get deeper."
+   },
+   "sr": {
+    "titre": "zašto baš taj trenutak?",
+    "texte": "pred remek-delom se pitaju zašto je slikar izabrao baš tu sekundu. jedna slika i njena priča svakog jutra, i odgovori postaju sve dublji."
+   },
+   "hu": {
+    "titre": "miért pont ez a pillanat?",
+    "texte": "egy mestermű előtt azt kérdezik, miért épp azt a másodpercet választotta a festő. minden reggel egy festmény és a története, és a válaszok egyre mélyebbek."
+   },
+   "it": {
+    "titre": "perché proprio quell'istante?",
+    "texte": "davanti a un capolavoro si chiedono perché il pittore abbia scelto proprio quel secondo. un quadro e la sua storia ogni mattina, e le risposte diventano più profonde."
+   },
+   "ro": {
+    "titre": "de ce tocmai clipa asta?",
+    "texte": "în fața unei capodopere se întreabă de ce a ales pictorul exact acea secundă. un tablou și povestea lui în fiecare dimineață, iar răspunsurile devin tot mai adânci."
+   },
+   "de": {
+    "titre": "warum genau dieser Moment?",
+    "texte": "vor einem Meisterwerk fragen sie, warum der Maler genau diese Sekunde gewählt hat. jeden Morgen ein Gemälde und seine Geschichte, und die Antworten werden tiefer."
+   },
+   "tr": {
+    "titre": "neden tam bu an?",
+    "texte": "bir şaheserin önünde, ressamın neden tam o saniyeyi seçtiğini sorarlar. her sabah bir tablo ve hikâyesi, ve cevaplar giderek derinleşir."
+   },
+   "lv": {
+    "titre": "kāpēc tieši šis mirklis?",
+    "texte": "šedevra priekšā viņi jautā, kāpēc gleznotājs izvēlējās tieši šo sekundi. katru rītu viena glezna un tās stāsts, un atbildes kļūst dziļākas."
+   },
+   "pt-BR": {
+    "titre": "por que esse momento?",
+    "texte": "diante de uma obra-prima, eles se perguntam por que o pintor escolheu exatamente aquele segundo. um quadro e a sua história toda manhã, e as respostas ficam mais profundas."
+   },
+   "sk": {
+    "titre": "prečo práve tento moment?",
+    "texte": "pred majstrovským dielom sa pýtajú, prečo maliar vybral práve túto sekundu. každé ráno jeden obraz a jeho príbeh a odpovede sú čoraz hlbšie."
+   },
+   "cs": {
+    "titre": "proč právě tenhle okamžik?",
+    "texte": "před mistrovským dílem se ptají, proč malíř vybral právě tuhle vteřinu. každé ráno jeden obraz a jeho příběh a odpovědi jsou čím dál hlubší."
+   },
+   "hr": {
+    "titre": "zašto baš taj trenutak?",
+    "texte": "pred remek-djelom pitaju se zašto je slikar odabrao baš tu sekundu. jedna slika i njezina priča svako jutro, i odgovori postaju sve dublji."
+   },
+   "lt": {
+    "titre": "kodėl būtent ši akimirka?",
+    "texte": "prieš šedevrą jie klausia, kodėl dailininkas pasirinko būtent tą sekundę. kiekvieną rytą vienas paveikslas ir jo istorija, ir atsakymai darosi gilesni."
+   },
+   "pl": {
+    "titre": "dlaczego właśnie ta chwila?",
+    "texte": "przed arcydziełem pytają, dlaczego malarz wybrał właśnie tę sekundę. co rano jeden obraz i jego historia, a odpowiedzi stają się coraz głębsze."
+   },
+   "fr": {
+    "titre": "pourquoi cet instant ?",
+    "texte": "devant un chef-d'œuvre, ils se demandent pourquoi le peintre a choisi cette seconde-là. un tableau et son histoire chaque matin, et les réponses deviennent plus profondes."
+   },
+   "es": {
+    "titre": "¿por qué ese instante?",
+    "texte": "delante de una obra maestra se preguntan por qué el pintor eligió justo ese segundo. un cuadro y su historia cada mañana, y las respuestas se vuelven más profundas."
+   },
+   "es-419": {
+    "titre": "¿por qué ese instante?",
+    "texte": "frente a una obra maestra se preguntan por qué el pintor eligió justo ese segundo. un cuadro y su historia cada mañana, y las respuestas se vuelven más profundas."
+   },
+   "fi": {
+    "titre": "miksi juuri tämä hetki?",
+    "texte": "mestariteoksen edessä he kysyvät, miksi taiteilija valitsi juuri sen sekunnin. joka aamu yksi maalaus ja sen tarina, ja vastaukset syvenevät."
+   },
+   "sv": {
+    "titre": "varför just det ögonblicket?",
+    "texte": "framför ett mästerverk frågar de varför målaren valde just den sekunden. en målning och dess historia varje morgon, och svaren blir djupare."
+   }
+  }
+ ],
+ "parent_contenu_id": "dd55921e-9d00-4818-b761-5d349de10d29"
+}

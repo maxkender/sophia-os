@@ -1,7 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import { TEXTES_MELLOW } from "./mellow_bot.ts";
-import { dansFenetreMellow, decisionRelanceMellow, emailRelanceMellow, type EtatRelanceMellow, MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
+import { dansFenetreMellow, decisionRelanceMellow, emailRelanceMellow, type EtatRelanceMellow, INTRO_RELANCE_MELLOW, MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
 import { motsInterdits } from "./whatsapp_modeles_v2.ts";
 
 // Mercredi 3 décembre 2026, 11 h à Paris (10 h UTC).
@@ -55,8 +55,9 @@ Deno.test("l'email : les excuses dans la 1re relance seulement, l'étape, lundi 
   const e = etat({ inscrit: true });
   const premier = emailRelanceMellow(e, 1);
   const deuxieme = emailRelanceMellow(e, 2);
-  assert(premier.corps.includes(TEXTES_MELLOW.excuses));
-  assert(!deuxieme.corps.includes(TEXTES_MELLOW.excuses));
+  assert(premier.corps.includes(INTRO_RELANCE_MELLOW));
+  assert(!premier.corps.includes(TEXTES_MELLOW.excuses));
+  assert(!deuxieme.corps.includes(INTRO_RELANCE_MELLOW));
   assert(premier.corps.startsWith("Hi Ana,"));
   assert(/every Monday via Mellow/.test(deuxieme.corps));
   assertEquals(deuxieme.objet, "One step left on Mellow: complete your sign-up");

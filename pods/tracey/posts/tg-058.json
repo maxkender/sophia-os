@@ -7,10 +7,36 @@
   "accroche": "10/10 niche hobbies to make you dangerously confident"
  },
  "titre": {
-  "en": "10/10 niche hobbies to make you dangerously confident"
+  "en": "10/10 niche hobbies to make you dangerously confident",
+  "bg": "10/10 нишови хобита, които те правят опасно уверен",
+  "cs": "10/10 niche koníčků, se kterými budeš nebezpečně sebevědomý",
+  "de": "10/10 nischige hobbys, die dich gefährlich selbstbewusst machen",
+  "el": "10/10 niche χόμπι για επικίνδυνη αυτοπεποίθηση",
+  "es-419": "10/10 hobbies de nicho para una confianza peligrosa",
+  "fr": "10/10 loisirs de niche pour une confiance dangereuse",
+  "hu": "10/10 niche hobbi, amitől veszélyesen magabiztos leszel",
+  "it": "10/10 hobby di nicchia per una sicurezza pericolosa",
+  "lv": "10/10 nišas hobiji, kas padarīs tevi bīstami pašpārliecinātu",
+  "pt-BR": "10/10 hobbies de nicho pra ficar perigosamente confiante",
+  "ro": "10/10 hobbyuri de nișă care te fac periculos de încrezător",
+  "sr": "10/10 niche hobija da postaneš opasno samopouzdan",
+  "tr": "seni tehlikeli derecede özgüvenli yapacak 10/10 niş hobi"
  },
  "legendes": {
-  "en": "#hobbies #20s #selfimprovement #lockedin #brain"
+  "en": "#hobbies #20s #selfimprovement #lockedin #brain",
+  "bg": "#хобита #20те #самоусъвършенстване #фокус #мозък",
+  "cs": "#konicky #20s #seberozvoj #lockedin #mozek",
+  "de": "#hobbys #20er #selbstverbesserung #lockedin #gehirn",
+  "el": "#χομπι #20s #αυτοβελτιωση #lockedin #εγκεφαλος",
+  "es-419": "#hobbies #20s #superacionpersonal #lockedin #cerebro",
+  "fr": "#loisirs #20ans #developpementpersonnel #lockedin #cerveau",
+  "hu": "#hobbi #20asevek #önfejlesztés #lockedin #agy",
+  "it": "#hobby #20anni #crescitapersonale #lockedin #cervello",
+  "lv": "#hobiji #20gadi #pašattīstība #fokuss #smadzenes",
+  "pt-BR": "#hobbies #20anos #autodesenvolvimento #lockedin #cerebro",
+  "ro": "#hobbyuri #20ani #dezvoltarepersonala #lockedin #creier",
+  "sr": "#hobiji #20e #samorazvoj #lockedin #mozak",
+  "tr": "#hobiler #20ler #kişiselgelişim #odaklan #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "10/10 niche hobbies to make\nyou dangerously confident",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 нишови хобита, които\nте правят опасно уверен",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 niche koníčků pro\nnebezpečné sebevědomí",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 nischige hobbys für\ngefährliches selbstvertrauen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 niche χόμπι για\nεπικίνδυνη αυτοπεποίθηση",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies de nicho para\nuna confianza peligrosa",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs de niche pour\nune confiance dangereuse",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 niche hobbi, amitől\nveszélyesen magabiztos leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby di nicchia per\nuna sicurezza pericolosa",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 nišas hobiji, kas tevi\npadarīs bīstami drošu",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies de nicho\npra ficar confiante demais",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobbyuri de nișă care\nte fac periculos de încrezător",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 niche hobija da postaneš\nopasno samopouzdan",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "seni tehlikeli derecede\nözgüvenli yapacak 10/10 hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -40,9 +118,113 @@
     "nom": "salsa",
     "accroche": "asking a stranger _is_ the _lesson_",
     "colonne": [
-     "every class puts you a little outside your comfort zone, and small, safe doses of nerves are how confidence grows"
+     "every class puts you a little outside your comfort zone, and small, safe bits of nerves are how confidence grows"
     ],
     "chute": "one beginner class a week, no partner needed"
+   },
+   "bg": {
+    "nom": "салса",
+    "accroche": "да поканиш непознат _е_ _урокът_",
+    "colonne": [
+     "всеки урок те изкарва малко от зоната на комфорт, а малки, безопасни дози притеснение карат увереността да расте"
+    ],
+    "chute": "един клас за начинаещи седмично, без партньор"
+   },
+   "cs": {
+    "nom": "salsa",
+    "accroche": "pozvat cizího k tanci _je_ celá _lekce_",
+    "colonne": [
+     "každá lekce tě trochu vytáhne z komfortní zóny a malé, bezpečné dávky nervozity budují sebevědomí"
+    ],
+    "chute": "jedna lekce pro začátečníky týdně, partner netřeba"
+   },
+   "de": {
+    "nom": "salsa",
+    "accroche": "fremde auffordern _ist_ die _lektion_",
+    "colonne": [
+     "jede stunde bringt dich ein bisschen aus deiner komfortzone, und kleine, sichere momente nervosität lassen selbstvertrauen wachsen"
+    ],
+    "chute": "ein anfängerkurs pro woche, kein partner nötig"
+   },
+   "el": {
+    "nom": "σάλσα",
+    "accroche": "να ζητάς χορό _είναι_ _το μάθημα_",
+    "colonne": [
+     "κάθε μάθημα σε βγάζει λίγο από τη ζώνη άνεσης, και το λίγο άγχος χτίζει αυτοπεποίθηση"
+    ],
+    "chute": "ένα μάθημα αρχαρίων την εβδομάδα, χωρίς ζευγάρι"
+   },
+   "es-419": {
+    "nom": "salsa",
+    "accroche": "sacar a bailar a alguien _es_ _la clase_",
+    "colonne": [
+     "cada clase te saca un poco de tu zona de confort, y esos nervios pequeños hacen crecer la confianza"
+    ],
+    "chute": "una clase de principiantes por semana, sin pareja"
+   },
+   "fr": {
+    "nom": "la salsa",
+    "accroche": "inviter un inconnu, _c'est_ _la leçon_",
+    "colonne": [
+     "chaque cours te sort un peu de ta zone de confort, et ces petits moments de trac font grandir la confiance"
+    ],
+    "chute": "un cours débutant par semaine, sans partenaire"
+   },
+   "hu": {
+    "nom": "salsa",
+    "accroche": "felkérni egy idegent _maga_ a _lecke_",
+    "colonne": [
+     "minden óra kicsit kitol a komfortzónádból, és az izgalom kis, biztonságos adagjaiból nő a magabiztosság"
+    ],
+    "chute": "heti egy kezdő óra, partner nem kell"
+   },
+   "it": {
+    "nom": "la salsa",
+    "accroche": "invitare uno sconosciuto _è_ _la lezione_",
+    "colonne": [
+     "ogni lezione ti porta un po' fuori dalla zona di comfort, e piccoli momenti di tensione fanno crescere la sicurezza"
+    ],
+    "chute": "una lezione base a settimana, senza partner"
+   },
+   "lv": {
+    "nom": "salsa",
+    "accroche": "uzaicināt svešinieku _ir_ visa _nodarbība_",
+    "colonne": [
+     "katra nodarbība tevi mazliet izved no komforta zonas, un mazas, drošas uztraukuma devas audzē pārliecību"
+    ],
+    "chute": "viena iesācēju nodarbība nedēļā, pāris nav vajadzīgs"
+   },
+   "pt-BR": {
+    "nom": "salsa",
+    "accroche": "chamar um estranho _é_ a _aula_",
+    "colonne": [
+     "cada aula te tira um pouco da zona de conforto, e pequenas pitadas seguras de nervoso fazem a confiança crescer"
+    ],
+    "chute": "uma aula pra iniciantes por semana, sem par"
+   },
+   "ro": {
+    "nom": "salsa",
+    "accroche": "să inviți un străin _e_ _lecția_",
+    "colonne": [
+     "fiecare curs te scoate puțin din zona de confort, iar doze mici și sigure de emoții fac încrederea să crească"
+    ],
+    "chute": "un curs pentru începători pe săptămână, fără partener"
+   },
+   "sr": {
+    "nom": "salsa",
+    "accroche": "pozvati stranca _jeste_ _lekcija_",
+    "colonne": [
+     "svaki čas te malo izgura iz zone komfora, a mala, sigurna količina treme je način na koji raste samopouzdanje"
+    ],
+    "chute": "jedan početni čas nedeljno, partner ne treba"
+   },
+   "tr": {
+    "nom": "salsa",
+    "accroche": "bir yabancıyı dansa davet etmek _dersin_ _kendisi_",
+    "colonne": [
+     "her ders seni biraz konfor alanının dışına çıkarır, küçük ve güvenli heyecanlar özgüveni büyütür"
+    ],
+    "chute": "haftada bir başlangıç dersi, partner gerekmez"
    }
   },
   {
@@ -59,6 +241,123 @@
      "i snap my plate with the calyra app, then the phone goes away and i just eat"
     ],
     "chute": "start with lunch, it feels easier than dinner"
+   },
+   "bg": {
+    "nom": "да ядеш сам в ресторант",
+    "accroche": "_маса за един_, без _криене_",
+    "colonne": [
+     "да седиш сам с истинска храна и без телефон, зад който да се скриеш, е тиха тренировка за увереност",
+     "снимам чинията с приложението calyra, после телефонът отива в джоба и просто ям"
+    ],
+    "chute": "започни с обяд, по-лесно е от вечеря"
+   },
+   "cs": {
+    "nom": "jíst sám v restauraci",
+    "accroche": "_stůl pro jednoho_, žádné _schovávání_",
+    "colonne": [
+     "sedět sám u pořádného jídla bez telefonu, za který se schovat, je tichý trénink sebevědomí",
+     "vyfotím si talíř v aplikaci calyra, pak telefon schovám a jen jím"
+    ],
+    "chute": "začni obědem, je to snazší než večeře"
+   },
+   "de": {
+    "nom": "allein im restaurant essen",
+    "accroche": "ein _tisch für eins_, kein _verstecken_",
+    "colonne": [
+     "allein mit einem echten essen und ohne handy zum verstecken ist eine stille übung in selbstvertrauen",
+     "ich fotografiere meinen teller mit der calyra-app, dann kommt das handy weg und ich esse einfach"
+    ],
+    "chute": "fang mit dem mittagessen an, das ist leichter"
+   },
+   "el": {
+    "nom": "φαγητό μόνος έξω",
+    "accroche": "ένα _τραπέζι για έναν_, χωρίς _κρυψώνα_",
+    "colonne": [
+     "να κάθεσαι μόνος με ένα κανονικό πιάτο χωρίς κινητό για να κρυφτείς είναι ήσυχη εξάσκηση",
+     "βγάζω το πιάτο μου με την εφαρμογή calyra και μετά αφήνω το κινητό και τρώω"
+    ],
+    "chute": "ξεκίνα με μεσημεριανό, είναι πιο εύκολο"
+   },
+   "es-419": {
+    "nom": "comer solo en un restaurante",
+    "accroche": "una _mesa para uno_, sin _esconderte_",
+    "colonne": [
+     "sentarte solo frente a una comida de verdad, sin el celular para esconderte, es un ejercicio silencioso",
+     "tomo foto de mi plato con la app calyra, luego guardo el celular y como"
+    ],
+    "chute": "empieza con un almuerzo, es más fácil que la cena"
+   },
+   "fr": {
+    "nom": "manger seul au resto",
+    "accroche": "une _table pour un_, rien pour _se cacher_",
+    "colonne": [
+     "s'asseoir seul devant un vrai repas, sans téléphone derrière lequel se cacher, c'est un entraînement discret",
+     "je photographie mon assiette avec l'appli calyra, puis le téléphone part et je mange"
+    ],
+    "chute": "commence par un déjeuner, c'est plus facile"
+   },
+   "hu": {
+    "nom": "egyedül enni étteremben",
+    "accroche": "egy _asztal_ egy főre, _nincs_ hova bújni",
+    "colonne": [
+     "egyedül ülni egy rendes étellel, telefon nélkül, csendes magabiztosság-edzés",
+     "lefotózom a tányért a calyra alkalmazással, aztán elteszem a telefont és csak eszem"
+    ],
+    "chute": "kezdd ebéddel, az könnyebb, mint a vacsora"
+   },
+   "it": {
+    "nom": "mangiare da solo fuori",
+    "accroche": "un _tavolo per uno_, niente _dietro cui nasconderti_",
+    "colonne": [
+     "sederti da solo davanti a un vero pasto senza il telefono è un allenamento silenzioso di sicurezza",
+     "fotografo il piatto con l'app calyra, poi metto via il telefono e mangio"
+    ],
+    "chute": "inizia da un pranzo, è più facile della cena"
+   },
+   "lv": {
+    "nom": "ēst vienam restorānā",
+    "accroche": "_galds vienam_, nav kur _slēpties_",
+    "colonne": [
+     "sēdēt vienam ar īstu maltīti un bez telefona, aiz kura slēpties, ir kluss pārliecības treniņš",
+     "es nofotografēju šķīvi ar lietotni calyra, tad telefons pazūd un es vienkārši ēdu"
+    ],
+    "chute": "sāc ar pusdienām, tās šķiet vieglākas"
+   },
+   "pt-BR": {
+    "nom": "comer sozinho no restaurante",
+    "accroche": "mesa pra _um_, _sem_ esconderijo",
+    "colonne": [
+     "sentar sozinho com uma refeição de verdade e sem celular pra se esconder é um treino de confiança",
+     "fotografo o prato com o app calyra, depois guardo o celular e só como"
+    ],
+    "chute": "comece pelo almoço, é mais fácil que o jantar"
+   },
+   "ro": {
+    "nom": "mâncatul singur la restaurant",
+    "accroche": "o _masă pentru unul_, fără _ascunzișuri_",
+    "colonne": [
+     "să stai singur cu o masă adevărată și fără telefon după care să te ascunzi e un exercițiu tăcut de încredere",
+     "îmi fotografiez farfuria cu aplicația calyra, apoi telefonul dispare și doar mănânc"
+    ],
+    "chute": "începe cu prânzul, e mai ușor decât cina"
+   },
+   "sr": {
+    "nom": "jesti sam u restoranu",
+    "accroche": "sto za _jednog_, _nema_ skrivanja",
+    "colonne": [
+     "sesti sam uz pravi obrok, bez telefona iza kog se kriješ, tihi je trening samopouzdanja",
+     "slikam tanjir aplikacijom calyra, pa telefon ide u stranu i samo jedem"
+    ],
+    "chute": "kreni od ručka, lakše je nego večera"
+   },
+   "tr": {
+    "nom": "restoranda yalnız yemek",
+    "accroche": "_tek kişilik_ masa, _saklanmak_ yok",
+    "colonne": [
+     "arkasına saklanacak telefon olmadan gerçek bir yemekle yalnız oturmak sessiz bir özgüven antrenmanı",
+     "tabağımı calyra uygulamasıyla fotoğraflıyorum, sonra telefon kalkıyor ve sadece yiyorum"
+    ],
+    "chute": "öğle yemeğiyle başla, akşamdan kolay gelir"
    }
   },
   {
@@ -74,6 +373,110 @@
      "your brain builds confidence from proof, and every run you survive is new evidence"
     ],
     "chute": "one lesson first saves a week of falling"
+   },
+   "bg": {
+    "nom": "черна писта",
+    "accroche": "склонът, от който _се страхуваше_ _първия ден_",
+    "colonne": [
+     "мозъкът ти гради увереност от доказателства, а всяко спускане е ново доказателство"
+    ],
+    "chute": "един урок в началото спестява седмица падания"
+   },
+   "cs": {
+    "nom": "černá sjezdovka",
+    "accroche": "svah, kterého ses _bál_ _první_ den",
+    "colonne": [
+     "mozek staví sebevědomí z důkazů a každá zvládnutá jízda je nový důkaz"
+    ],
+    "chute": "jedna lekce na začátku ušetří týden pádů"
+   },
+   "de": {
+    "nom": "eine schwarze piste",
+    "accroche": "der hang, vor dem du _am ersten tag_ _angst_ hattest",
+    "colonne": [
+     "dein gehirn baut selbstvertrauen aus beweisen, und jede abfahrt ist ein neuer beweis"
+    ],
+    "chute": "eine stunde unterricht spart eine woche stürze"
+   },
+   "el": {
+    "nom": "μια μαύρη πίστα",
+    "accroche": "η πλαγιά που σε _φόβιζε_ _στην αρχή_",
+    "colonne": [
+     "ο εγκέφαλος χτίζει αυτοπεποίθηση με αποδείξεις, και κάθε κατάβαση είναι μια νέα απόδειξη"
+    ],
+    "chute": "ένα μάθημα πρώτα σε γλιτώνει από πτώσεις"
+   },
+   "es-419": {
+    "nom": "una pista negra",
+    "accroche": "la pendiente que te _daba miedo_ _al inicio_",
+    "colonne": [
+     "tu cerebro construye confianza con pruebas, y cada bajada que logras es una prueba nueva"
+    ],
+    "chute": "una clase primero te ahorra una semana de caídas"
+   },
+   "fr": {
+    "nom": "une piste noire",
+    "accroche": "la pente qui te _faisait peur_ _au début_",
+    "colonne": [
+     "ton cerveau construit la confiance avec des preuves, et chaque descente réussie en est une"
+    ],
+    "chute": "un cours d'abord t'évite une semaine de chutes"
+   },
+   "hu": {
+    "nom": "fekete pálya síelés",
+    "accroche": "a lejtő, amitől _féltél_ az _első_ napon",
+    "colonne": [
+     "az agyad bizonyítékokból épít magabiztosságot, és minden túlélt lesiklás új bizonyíték"
+    ],
+    "chute": "egy óra oktatóval sok esést megspórol"
+   },
+   "it": {
+    "nom": "una pista nera",
+    "accroche": "la discesa che ti _spaventava_ _all'inizio_",
+    "colonne": [
+     "il cervello costruisce sicurezza con le prove, e ogni discesa superata è una prova nuova"
+    ],
+    "chute": "una lezione prima ti risparmia una settimana di cadute"
+   },
+   "lv": {
+    "nom": "slēpot pa melno trasi",
+    "accroche": "nogāze, no kuras _baidījies_ _pirmajā_ dienā",
+    "colonne": [
+     "smadzenes būvē pārliecību no pierādījumiem, un katrs nobrauciens ir jauns pierādījums"
+    ],
+    "chute": "viena nodarbība sākumā ietaupa nedēļu kritienu"
+   },
+   "pt-BR": {
+    "nom": "esquiar numa pista preta",
+    "accroche": "a pista que te dava _medo_ no _primeiro_ dia",
+    "colonne": [
+     "o cérebro constrói confiança com provas, e cada descida que você sobrevive é uma prova nova"
+    ],
+    "chute": "uma aula no começo poupa uma semana de tombos"
+   },
+   "ro": {
+    "nom": "o pârtie neagră",
+    "accroche": "pârtia de care _te temeai_ _în prima zi_",
+    "colonne": [
+     "creierul tău își construiește încrederea din dovezi, iar fiecare coborâre e o dovadă nouă"
+    ],
+    "chute": "o lecție la început te scapă de o săptămână de căzături"
+   },
+   "sr": {
+    "nom": "crna staza na skijanju",
+    "accroche": "staza koje si se _plašio_ _prvog_ dana",
+    "colonne": [
+     "mozak gradi samopouzdanje iz dokaza, a svaka staza koju preživiš je novi dokaz"
+    ],
+    "chute": "jedan čas na početku štedi nedelju padanja"
+   },
+   "tr": {
+    "nom": "siyah pistte kayak",
+    "accroche": "ilk gün _korktuğun_ _yokuş_",
+    "colonne": [
+     "beynin özgüveni kanıttan kurar, atlattığın her iniş yeni bir kanıt"
+    ],
+    "chute": "önce bir ders, bir haftalık düşmeden kurtarır"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "stay only in the rooms you actually like"
+   },
+   "bg": {
+    "nom": "сам в музей",
+    "accroche": "_твоето темпо_, _твоят вкус_",
+    "colonne": [
+     "да обикаляш музей сам значи да решаваш какво харесваш, без да гледаш първо чуждите лица",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "стой само в залите, които наистина харесваш"
+   },
+   "cs": {
+    "nom": "muzeum o samotě",
+    "accroche": "tvoje _tempo_, tvůj _vkus_",
+    "colonne": [
+     "projít muzeum sám znamená rozhodnout, co se ti líbí, bez koukání na ostatní",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "zůstaň jen v sálech, které tě baví"
+   },
+   "de": {
+    "nom": "allein ins museum",
+    "accroche": "dein _tempo_, dein _geschmack_",
+    "colonne": [
+     "allein durchs museum heißt entscheiden, was dir gefällt, ohne erst in andere gesichter zu schauen",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "bleib nur in den räumen, die dir wirklich gefallen"
+   },
+   "el": {
+    "nom": "μουσείο μόνος",
+    "accroche": "ο _ρυθμός_ σου, το _γούστο_ σου",
+    "colonne": [
+     "να γυρνάς ένα μουσείο μόνος σημαίνει να αποφασίζεις τι σου αρέσει χωρίς να κοιτάς τους άλλους",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "μείνε μόνο στις αίθουσες που σου αρέσουν"
+   },
+   "es-419": {
+    "nom": "un museo a solas",
+    "accroche": "tu _ritmo_, tu _gusto_",
+    "colonne": [
+     "recorrer un museo solo es decidir qué te gusta sin mirar antes la cara de nadie",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "quédate solo en las salas que de verdad te gustan"
+   },
+   "fr": {
+    "nom": "un musée seul",
+    "accroche": "ton _rythme_, tes _goûts_",
+    "colonne": [
+     "visiter un musée seul, c'est décider ce que tu aimes sans regarder la tête des autres d'abord",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "reste seulement dans les salles que tu aimes"
+   },
+   "hu": {
+    "nom": "múzeum egyedül",
+    "accroche": "a _saját_ tempód, a _saját_ ízlésed",
+    "colonne": [
+     "egyedül járni egy múzeumot azt jelenti, hogy eldöntöd, mi tetszik, anélkül hogy másra néznél",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "csak azokban a termekben maradj, amik tetszenek"
+   },
+   "it": {
+    "nom": "un museo da solo",
+    "accroche": "il tuo _ritmo_, i tuoi _gusti_",
+    "colonne": [
+     "girare un museo da solo vuol dire decidere cosa ti piace senza guardare prima la faccia degli altri",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "resta solo nelle sale che ti piacciono davvero"
+   },
+   "lv": {
+    "nom": "muzejs vienatnē",
+    "accroche": "tavs _temps_, tava _gaume_",
+    "colonne": [
+     "staigāt pa muzeju vienam nozīmē izlemt, kas tev patīk, nepaskatoties uz citiem",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "paliec tikai zālēs, kas tev tiešām patīk"
+   },
+   "pt-BR": {
+    "nom": "um museu sozinho",
+    "accroche": "o _seu_ ritmo, o _seu_ gosto",
+    "colonne": [
+     "andar num museu sozinho é decidir do que você gosta sem olhar a cara de ninguém antes",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "fique só nas salas de que você gosta"
+   },
+   "ro": {
+    "nom": "singur la muzeu",
+    "accroche": "_ritmul tău_, _gustul tău_",
+    "colonne": [
+     "să mergi singur printr-un muzeu înseamnă să decizi ce-ți place fără să te uiți întâi la ceilalți",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "rămâi doar în sălile care chiar îți plac"
+   },
+   "sr": {
+    "nom": "muzej sam",
+    "accroche": "tvoj _tempo_, tvoj _ukus_",
+    "colonne": [
+     "kad obilaziš muzej sam, odlučuješ šta ti se sviđa bez gledanja u tuđe lice",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "ostani samo u salama koje ti se stvarno sviđaju"
+   },
+   "tr": {
+    "nom": "müzeye yalnız gitmek",
+    "accroche": "kendi _hızın_, kendi _zevkin_",
+    "colonne": [
+     "müzeyi yalnız gezmek, kimsenin yüzüne bakmadan neyi sevdiğine karar vermek demek",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "sadece gerçekten sevdiğin salonlarda kal"
    }
   },
   {
@@ -105,6 +625,110 @@
      "sparring teaches your brain to keep thinking when things get intense, and that calm follows you everywhere"
     ],
     "chute": "most clubs have a no contact beginner class"
+   },
+   "bg": {
+    "nom": "бокс",
+    "accroche": "спокойствие _под натиск_",
+    "colonne": [
+     "спарингът учи мозъка ти да мисли, когато става напечено, и това спокойствие те следва навсякъде"
+    ],
+    "chute": "повечето клубове имат клас без контакт"
+   },
+   "cs": {
+    "nom": "box",
+    "accroche": "zůstat v klidu _pod tlakem_",
+    "colonne": [
+     "sparing učí mozek přemýšlet, i když je to intenzivní, a ten klid jde s tebou všude"
+    ],
+    "chute": "většina klubů má bezkontaktní lekci pro začátečníky"
+   },
+   "de": {
+    "nom": "boxen",
+    "accroche": "ruhig bleiben _unter druck_",
+    "colonne": [
+     "sparring bringt deinem gehirn bei, weiterzudenken, wenn es intensiv wird, und diese ruhe begleitet dich überall"
+    ],
+    "chute": "die meisten clubs haben einen kurs ohne kontakt"
+   },
+   "el": {
+    "nom": "μποξ",
+    "accroche": "ψυχραιμία _υπό πίεση_",
+    "colonne": [
+     "το sparring μαθαίνει τον εγκέφαλο να σκέφτεται όταν ζορίζει, και αυτή η ηρεμία σε ακολουθεί"
+    ],
+    "chute": "οι περισσότεροι σύλλογοι έχουν μάθημα χωρίς επαφή"
+   },
+   "es-419": {
+    "nom": "boxeo",
+    "accroche": "mantener la calma _bajo presión_",
+    "colonne": [
+     "el sparring enseña a tu cerebro a pensar cuando todo se pone intenso, y esa calma te acompaña"
+    ],
+    "chute": "casi todos los clubes tienen una clase sin contacto"
+   },
+   "fr": {
+    "nom": "la boxe",
+    "accroche": "rester calme _sous pression_",
+    "colonne": [
+     "le sparring apprend à ton cerveau à réfléchir quand ça chauffe, et ce calme te suit partout"
+    ],
+    "chute": "la plupart des clubs ont un cours sans contact"
+   },
+   "hu": {
+    "nom": "boksz",
+    "accroche": "nyugodtnak _maradni_ _nyomás_ alatt",
+    "colonne": [
+     "a sparring megtanítja az agyat gondolkodni, amikor feszült a helyzet, és ez a nyugalom veled marad"
+    ],
+    "chute": "a legtöbb klubban van érintés nélküli kezdő óra"
+   },
+   "it": {
+    "nom": "la boxe",
+    "accroche": "restare calmo _sotto pressione_",
+    "colonne": [
+     "lo sparring insegna al cervello a ragionare quando le cose si scaldano, e quella calma ti segue ovunque"
+    ],
+    "chute": "quasi tutte le palestre hanno un corso senza contatto"
+   },
+   "lv": {
+    "nom": "bokss",
+    "accroche": "palikt mierīgam _zem spiediena_",
+    "colonne": [
+     "sparings māca smadzenēm turpināt domāt, kad kļūst karsti, un šis miers seko visur"
+    ],
+    "chute": "vairumam klubu ir bezkontakta iesācēju nodarbība"
+   },
+   "pt-BR": {
+    "nom": "boxe",
+    "accroche": "ficar calmo _sob_ _pressão_",
+    "colonne": [
+     "o sparring ensina o cérebro a continuar pensando quando aperta, e essa calma vai com você pra todo lado"
+    ],
+    "chute": "a maioria das academias tem aula sem contato"
+   },
+   "ro": {
+    "nom": "box",
+    "accroche": "calm _sub presiune_",
+    "colonne": [
+     "sparringul îți învață creierul să gândească și când e intens, iar calmul ăsta te urmează peste tot"
+    ],
+    "chute": "majoritatea cluburilor au curs fără contact"
+   },
+   "sr": {
+    "nom": "boks",
+    "accroche": "miran _pod_ _pritiskom_",
+    "colonne": [
+     "sparing uči mozak da misli kad postane napeto, i taj mir ide sa tobom svuda"
+    ],
+    "chute": "većina klubova ima početni čas bez kontakta"
+   },
+   "tr": {
+    "nom": "boks",
+    "accroche": "baskı altında _sakin kalmak_",
+    "colonne": [
+     "idman maçları işler yoğunlaşınca düşünmeye devam etmeyi öğretir, o sakinlik her yerde seninle"
+    ],
+    "chute": "çoğu kulübün temassız başlangıç dersi var"
    }
   }
  ]

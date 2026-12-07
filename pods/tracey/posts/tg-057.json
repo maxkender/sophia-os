@@ -7,10 +7,36 @@
   "accroche": "10/10 pointless skills that make you instantly cooler"
  },
  "titre": {
-  "en": "10/10 pointless skills that make you instantly cooler"
+  "en": "10/10 pointless skills that make you instantly cooler",
+  "bg": "10/10 безполезни умения, които те правят по-готин",
+  "cs": "10/10 zbytečných dovedností, se kterými jsi hned cool",
+  "de": "10/10 nutzlose skills, die dich sofort cooler machen",
+  "el": "10/10 άχρηστες δεξιότητες που σε κάνουν πιο cool",
+  "es-419": "10/10 habilidades inútiles que te hacen más cool",
+  "fr": "10/10 compétences inutiles qui te rendent cool",
+  "hu": "10/10 haszontalan készség, amitől azonnal menőbb leszel",
+  "it": "10/10 abilità inutili che ti rendono subito più figo",
+  "lv": "10/10 bezjēdzīgas prasmes, ar kurām uzreiz izskaties foršāk",
+  "pt-BR": "10/10 habilidades inúteis que te deixam mais legal na hora",
+  "ro": "10/10 abilități inutile care te fac instant mai cool",
+  "sr": "10/10 beskorisnih veština zbog kojih si odmah kul",
+  "tr": "havalı görünmeni sağlayan 10/10 gereksiz beceri"
  },
  "legendes": {
-  "en": "#niche #hobbies #brain #learning #selfimprovement"
+  "en": "#niche #hobbies #brain #learning #selfimprovement",
+  "bg": "#ниша #хобита #мозък #учене #самоусъвършенстване",
+  "cs": "#niche #konicky #mozek #uceni #seberozvoj",
+  "de": "#nische #hobbys #gehirn #lernen #selbstverbesserung",
+  "el": "#niche #χομπι #εγκεφαλος #μαθηση #αυτοβελτιωση",
+  "es-419": "#nicho #hobbies #cerebro #aprender #superacionpersonal",
+  "fr": "#niche #loisirs #cerveau #apprendre #developpementpersonnel",
+  "hu": "#niche #hobbi #agy #tanulás #önfejlesztés",
+  "it": "#nicchia #hobby #cervello #imparare #crescitapersonale",
+  "lv": "#niša #hobiji #smadzenes #mācīšanās #pašattīstība",
+  "pt-BR": "#nicho #hobbies #cerebro #aprender #autodesenvolvimento",
+  "ro": "#nisa #hobbyuri #creier #invatare #dezvoltarepersonala",
+  "sr": "#niche #hobiji #mozak #ucenje #samorazvoj",
+  "tr": "#niş #hobiler #beyin #öğrenme #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "10/10 pointless skills that\nmake you instantly cooler",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 безполезни умения,\nкоито те правят по-готин",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 zbytečných dovedností,\nse kterými jsi hned cool",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 nutzlose skills, die\ndich sofort cooler machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 άχρηστες δεξιότητες\nπου σε κάνουν πιο cool",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 habilidades inútiles\nque te hacen más cool",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 compétences inutiles\nqui te rendent cool",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 haszontalan készség,\namitől menőbb leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 abilità inutili che\nti rendono subito più figo",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 bezjēdzīgas prasmes, ar\nkurām uzreiz izskaties foršāk",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 habilidades inúteis que\nte deixam mais legal na hora",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 abilități inutile care\nte fac instant mai cool",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 beskorisnih veština\nzbog kojih si odmah kul",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "havalı görünmeni sağlayan\n10/10 gereksiz beceri",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +121,110 @@
      "finger tricks train fine control the same way an instrument does, and people can't look away at a table"
     ],
     "chute": "one cheap deck, one move a week"
+   },
+   "bg": {
+    "nom": "трикове с карти",
+    "accroche": "цепиш тесте _с една ръка_",
+    "colonne": [
+     "триковете с пръсти тренират фината моторика като инструмент, а на масата никой не може да спре да гледа"
+    ],
+    "chute": "евтино тесте, по един трик на седмица"
+   },
+   "cs": {
+    "nom": "triky s kartami",
+    "accroche": "sejmi balíček _jednou rukou_",
+    "colonne": [
+     "triky prsty trénují jemnou kontrolu jako hudební nástroj a lidi u stolu nemůžou odtrhnout oči"
+    ],
+    "chute": "levný balíček, jeden pohyb týdně"
+   },
+   "de": {
+    "nom": "kartentricks",
+    "accroche": "ein deck _mit einer hand_ teilen",
+    "colonne": [
+     "fingertricks trainieren feinmotorik wie ein instrument, und am tisch schaut jeder hin"
+    ],
+    "chute": "ein billiges deck, ein trick pro woche"
+   },
+   "el": {
+    "nom": "κόλπα με τράπουλα",
+    "accroche": "κόβεις την τράπουλα _με ένα χέρι_",
+    "colonne": [
+     "τα κόλπα με τα δάχτυλα γυμνάζουν την ακρίβεια όπως ένα όργανο, και στο τραπέζι όλοι κοιτάνε"
+    ],
+    "chute": "μια φτηνή τράπουλα, ένα κόλπο την εβδομάδα"
+   },
+   "es-419": {
+    "nom": "trucos con cartas",
+    "accroche": "cortar el mazo _con una mano_",
+    "colonne": [
+     "los trucos con los dedos entrenan la precisión como un instrumento, y en la mesa nadie deja de mirar"
+    ],
+    "chute": "un mazo barato, un truco por semana"
+   },
+   "fr": {
+    "nom": "les tours de cartes",
+    "accroche": "couper un jeu _d'une seule main_",
+    "colonne": [
+     "les tours de doigts entraînent la précision comme un instrument, et à table tout le monde regarde"
+    ],
+    "chute": "un jeu pas cher, un geste par semaine"
+   },
+   "hu": {
+    "nom": "kártyatrükkök",
+    "accroche": "pakli emelés _egy_ _kézzel_",
+    "colonne": [
+     "az ujjtrükkök úgy edzik a finom mozgást, mint egy hangszer, és az asztalnál senki nem tud odanézni máshova"
+    ],
+    "chute": "egy olcsó pakli, hetente egy mozdulat"
+   },
+   "it": {
+    "nom": "trucchi con le carte",
+    "accroche": "tagliare il mazzo _con una mano_",
+    "colonne": [
+     "i trucchi con le dita allenano la precisione come uno strumento, e al tavolo tutti guardano"
+    ],
+    "chute": "un mazzo economico, una mossa a settimana"
+   },
+   "lv": {
+    "nom": "kāršu triki",
+    "accroche": "nocel kavu _ar vienu roku_",
+    "colonne": [
+     "pirkstu triki trenē smalku kontroli kā mūzikas instruments, un pie galda neviens nespēj atraut acis"
+    ],
+    "chute": "lēta kava, viena kustība nedēļā"
+   },
+   "pt-BR": {
+    "nom": "truques com cartas",
+    "accroche": "cortar o baralho _com_ _uma mão_",
+    "colonne": [
+     "truques com os dedos treinam o controle fino como um instrumento, e ninguém na mesa consegue desviar o olho"
+    ],
+    "chute": "um baralho barato, um movimento por semana"
+   },
+   "ro": {
+    "nom": "trucuri cu cărți",
+    "accroche": "tai pachetul _cu o mână_",
+    "colonne": [
+     "trucurile cu degetele antrenează controlul fin ca un instrument, iar la masă nimeni nu-și mai ia ochii"
+    ],
+    "chute": "un pachet ieftin, un truc pe săptămână"
+   },
+   "sr": {
+    "nom": "trikovi sa kartama",
+    "accroche": "seci špil _jednom_ _rukom_",
+    "colonne": [
+     "trikovi prstima treniraju finu kontrolu kao instrument, a ljudi za stolom ne mogu da skinu pogled"
+    ],
+    "chute": "jedan jeftin špil, jedan pokret nedeljno"
+   },
+   "tr": {
+    "nom": "kart numaraları",
+    "accroche": "desteyi _tek elle_ kes",
+    "colonne": [
+     "parmak numaraları bir enstrüman gibi ince kontrolü çalıştırır, masadakiler gözünü ayıramaz"
+    ],
+    "chute": "ucuz bir deste, haftada bir hareket"
    }
   },
   {
@@ -59,6 +241,123 @@
      "i learned it by snapping my plates with the calyra app and comparing with my guess"
     ],
     "chute": "guess first, then check, for one week"
+   },
+   "bg": {
+    "nom": "познаваш протеина в чинията",
+    "accroche": "разчиташ храна _с един поглед_",
+    "colonne": [
+     "след няколко седмици поглеждаш чинията и горе-долу знаеш колко протеин има",
+     "научих го, като снимах чиниите си с приложението calyra и сравнявах с моята догадка"
+    ],
+    "chute": "първо познай, после провери, цяла седмица"
+   },
+   "cs": {
+    "nom": "odhad bílkovin na talíři",
+    "accroche": "přečti jídlo _na první pohled_",
+    "colonne": [
+     "po pár týdnech kontrol se podíváš na talíř a zhruba víš, kolik má bílkovin",
+     "naučil jsem se to focením talířů v aplikaci calyra a porovnáváním s mým odhadem"
+    ],
+    "chute": "nejdřív odhadni, pak zkontroluj, jeden týden"
+   },
+   "de": {
+    "nom": "protein schätzen",
+    "accroche": "ein essen _auf einen blick_ lesen",
+    "colonne": [
+     "nach ein paar wochen siehst du auf einen teller und schätzt grob, wie viel protein er hat",
+     "ich habe es gelernt, indem ich meine teller mit der calyra-app fotografiere und mit meiner schätzung vergleiche"
+    ],
+    "chute": "erst schätzen, dann prüfen, eine woche lang"
+   },
+   "el": {
+    "nom": "μάντεψε την πρωτεΐνη",
+    "accroche": "διαβάζεις ένα πιάτο _με μια ματιά_",
+    "colonne": [
+     "μετά από λίγες εβδομάδες, κοιτάς ένα πιάτο και μαντεύεις περίπου πόση πρωτεΐνη έχει",
+     "το έμαθα βγάζοντας τα πιάτα μου με την εφαρμογή calyra και συγκρίνοντας"
+    ],
+    "chute": "πρώτα μάντεψε, μετά έλεγξε, μία εβδομάδα"
+   },
+   "es-419": {
+    "nom": "adivinar las proteínas",
+    "accroche": "leer un plato _de un vistazo_",
+    "colonne": [
+     "tras unas semanas, miras un plato y adivinas más o menos cuánta proteína tiene",
+     "aprendí tomando fotos de mis platos con la app calyra y comparando con mi cálculo"
+    ],
+    "chute": "adivina primero, revisa después, una semana"
+   },
+   "fr": {
+    "nom": "deviner les protéines",
+    "accroche": "lire un repas _d'un coup d'œil_",
+    "colonne": [
+     "après quelques semaines, tu regardes une assiette et tu devines à peu près ses protéines",
+     "j'ai appris en photographiant mes assiettes avec l'appli calyra pour comparer"
+    ],
+    "chute": "devine d'abord, vérifie ensuite, une semaine"
+   },
+   "hu": {
+    "nom": "egy tányér fehérjéje ránézésre",
+    "accroche": "olvasd le a kaját _egy_ _pillantással_",
+    "colonne": [
+     "pár hét ellenőrzés után ránézel egy tányérra, és nagyjából megmondod, mennyi fehérje van benne",
+     "úgy tanultam meg, hogy a calyra alkalmazással lefotóztam a tányéromat, és összevetettem a tippemmel"
+    ],
+    "chute": "előbb tippelj, aztán ellenőrizd, egy hétig"
+   },
+   "it": {
+    "nom": "indovinare le proteine",
+    "accroche": "leggere un piatto _a colpo d'occhio_",
+    "colonne": [
+     "dopo qualche settimana guardi un piatto e indovini più o meno quante proteine ha",
+     "ho imparato fotografando i piatti con l'app calyra e confrontando con la mia stima"
+    ],
+    "chute": "prima indovina, poi controlla, per una settimana"
+   },
+   "lv": {
+    "nom": "minēt olbaltumvielas šķīvī",
+    "accroche": "nolasi maltīti _vienā skatienā_",
+    "colonne": [
+     "pēc pāris nedēļām tu paskaties uz šķīvi un aptuveni zini, cik tajā olbaltumvielu",
+     "es to iemācījos, fotografējot šķīvjus ar lietotni calyra un salīdzinot ar savu minējumu"
+    ],
+    "chute": "vispirms min, tad pārbaudi, vienu nedēļu"
+   },
+   "pt-BR": {
+    "nom": "adivinhar a proteína do prato",
+    "accroche": "leia uma refeição _num_ _olhar_",
+    "colonne": [
+     "depois de umas semanas conferindo, você olha um prato e sabe mais ou menos quanta proteína tem",
+     "aprendi fotografando meus pratos com o app calyra e comparando com o meu palpite"
+    ],
+    "chute": "chute primeiro, depois confira, por uma semana"
+   },
+   "ro": {
+    "nom": "ghicești proteina din farfurie",
+    "accroche": "citești o masă _dintr-o privire_",
+    "colonne": [
+     "după câteva săptămâni, te uiți la o farfurie și știi cam câtă proteină are",
+     "am învățat fotografiindu-mi farfuriile cu aplicația calyra și comparând cu ce ghicisem"
+    ],
+    "chute": "întâi ghicește, apoi verifică, o săptămână"
+   },
+   "sr": {
+    "nom": "proteini na tanjiru od oka",
+    "accroche": "pročitaj obrok _na_ _prvi pogled_",
+    "colonne": [
+     "posle par nedelja proveravanja, pogledaš tanjir i otprilike znaš koliko proteina ima",
+     "naučio sam tako što sam slikao tanjire aplikacijom calyra i poredio sa svojom procenom"
+    ],
+    "chute": "prvo pogodi, pa proveri, nedelju dana"
+   },
+   "tr": {
+    "nom": "tabağın proteinini tahmin etmek",
+    "accroche": "bir yemeği _bir bakışta_ oku",
+    "colonne": [
+     "birkaç hafta kontrol ettikten sonra bir tabağa bakıp proteini kabaca tahmin edebilirsin",
+     "tabaklarımı calyra uygulamasıyla fotoğraflayıp tahminimle karşılaştırarak öğrendim"
+    ],
+    "chute": "önce tahmin et, sonra kontrol et, bir hafta"
    }
   },
   {
@@ -74,6 +373,110 @@
      "tracking three objects at once is a strange workout for your attention, and the first clean cycle feels huge"
     ],
     "chute": "start with two balls, ten minutes a day"
+   },
+   "bg": {
+    "nom": "жонглиране",
+    "accroche": "три топки, _всички_ _гледат_",
+    "colonne": [
+     "да следиш три неща наведнъж е странна тренировка за вниманието, а първият чист кръг е огромна радост"
+    ],
+    "chute": "започни с две топки, по десет минути на ден"
+   },
+   "cs": {
+    "nom": "žonglování",
+    "accroche": "tři míčky, _všichni_ _koukají_",
+    "colonne": [
+     "sledovat tři věci najednou je zvláštní trénink pozornosti a první čisté kolo je skvělý pocit"
+    ],
+    "chute": "začni se dvěma míčky, deset minut denně"
+   },
+   "de": {
+    "nom": "jonglieren",
+    "accroche": "drei bälle, _alle_ _schauen_",
+    "colonne": [
+     "drei dinge gleichzeitig verfolgen ist ein seltsames training für die aufmerksamkeit, und der erste saubere durchgang fühlt sich riesig an"
+    ],
+    "chute": "starte mit zwei bällen, zehn minuten am tag"
+   },
+   "el": {
+    "nom": "ζογκλέρ",
+    "accroche": "τρία μπαλάκια, _όλοι_ _κοιτάνε_",
+    "colonne": [
+     "να παρακολουθείς τρία αντικείμενα μαζί γυμνάζει την προσοχή, και ο πρώτος καθαρός γύρος είναι τεράστιος"
+    ],
+    "chute": "ξεκίνα με δύο μπαλάκια, δέκα λεπτά τη μέρα"
+   },
+   "es-419": {
+    "nom": "hacer malabares",
+    "accroche": "tres pelotas, _todos_ _miran_",
+    "colonne": [
+     "seguir tres objetos a la vez entrena tu atención, y la primera ronda limpia se siente enorme"
+    ],
+    "chute": "empieza con dos pelotas, diez minutos al día"
+   },
+   "fr": {
+    "nom": "jongler",
+    "accroche": "trois balles, _tout le monde_ _regarde_",
+    "colonne": [
+     "suivre trois objets à la fois muscle ton attention, et le premier tour propre fait un bien fou"
+    ],
+    "chute": "commence avec deux balles, dix minutes par jour"
+   },
+   "hu": {
+    "nom": "zsonglőrködés",
+    "accroche": "három labda, _mindenki_ _nézi_",
+    "colonne": [
+     "három tárgyat egyszerre követni furcsa edzés a figyelemnek, és az első tiszta kör hatalmas érzés"
+    ],
+    "chute": "kezdd két labdával, napi tíz perc"
+   },
+   "it": {
+    "nom": "la giocoleria",
+    "accroche": "tre palline, _tutti_ _guardano_",
+    "colonne": [
+     "seguire tre oggetti insieme allena l'attenzione, e il primo giro pulito è una soddisfazione enorme"
+    ],
+    "chute": "inizia con due palline, dieci minuti al giorno"
+   },
+   "lv": {
+    "nom": "žonglēšana",
+    "accroche": "trīs bumbas, _visi_ _skatās_",
+    "colonne": [
+     "sekot trim priekšmetiem vienlaikus ir dīvains treniņš uzmanībai, un pirmais tīrais aplis ir lieliska sajūta"
+    ],
+    "chute": "sāc ar divām bumbām, desmit minūtes dienā"
+   },
+   "pt-BR": {
+    "nom": "malabarismo",
+    "accroche": "três bolas, _todo mundo_ _olha_",
+    "colonne": [
+     "acompanhar três objetos de uma vez é um treino estranho pra atenção, e o primeiro ciclo limpo é incrível"
+    ],
+    "chute": "comece com duas bolas, dez minutos por dia"
+   },
+   "ro": {
+    "nom": "jonglerie",
+    "accroche": "trei mingi, _toți_ _se uită_",
+    "colonne": [
+     "să urmărești trei lucruri deodată e un antrenament ciudat pentru atenție, iar primul ciclu curat te bucură enorm"
+    ],
+    "chute": "începe cu două mingi, zece minute pe zi"
+   },
+   "sr": {
+    "nom": "žongliranje",
+    "accroche": "tri loptice, _svi_ _gledaju_",
+    "colonne": [
+     "praćenje tri predmeta odjednom je čudan trening za pažnju, a prvi čist krug je ogroman osećaj"
+    ],
+    "chute": "kreni sa dve loptice, deset minuta dnevno"
+   },
+   "tr": {
+    "nom": "jonglörlük",
+    "accroche": "üç top, _herkes_ _izler_",
+    "colonne": [
+     "üç nesneyi aynı anda takip etmek dikkatin için garip bir antrenman, ilk temiz tur harika hissettirir"
+    ],
+    "chute": "iki topla başla, günde on dakika"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "study one painter's flowers this week"
+   },
+   "bg": {
+    "nom": "познаваш художник по детайлите",
+    "accroche": "цветя, които _го издават_",
+    "colonne": [
+     "щом знаеш навиците на един художник, малките детайли ти казват кой е, преди да прочетеш табелката",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "тази седмица изучи цветята на един художник"
+   },
+   "cs": {
+    "nom": "poznat malíře podle detailů",
+    "accroche": "květiny, které _ho prozradí_",
+    "colonne": [
+     "když znáš malířovy zvyky, drobné detaily ti řeknou autora dřív, než přečteš popisek",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "tento týden si prohlédni květiny jednoho malíře"
+   },
+   "de": {
+    "nom": "maler an details erkennen",
+    "accroche": "blumen, die _ihn verraten_",
+    "colonne": [
+     "kennst du die gewohnheiten eines malers, verraten dir die kleinen details, wer es war, bevor du das schild liest",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "studiere diese woche die blumen eines malers"
+   },
+   "el": {
+    "nom": "αναγνώρισε τον ζωγράφο",
+    "accroche": "τα λουλούδια _τον προδίδουν_",
+    "colonne": [
+     "όταν ξέρεις τις συνήθειες ενός ζωγράφου, οι λεπτομέρειες σου λένε ποιος το έφτιαξε",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "μελέτησε τα λουλούδια ενός ζωγράφου"
+   },
+   "es-419": {
+    "nom": "reconocer a un pintor",
+    "accroche": "las flores _lo delatan_",
+    "colonne": [
+     "cuando conoces las mañas de un pintor, los detalles te dicen quién lo pintó antes de leer la ficha",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "estudia las flores de un pintor esta semana"
+   },
+   "fr": {
+    "nom": "reconnaître un peintre",
+    "accroche": "les fleurs _le trahissent_",
+    "colonne": [
+     "quand tu connais les habitudes d'un peintre, les petits détails te disent qui l'a peint avant le cartel",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "étudie les fleurs d'un peintre cette semaine"
+   },
+   "hu": {
+    "nom": "festő a részletekből",
+    "accroche": "a virágok _elárulják_",
+    "colonne": [
+     "ha ismered egy festő szokásait, az apró részletek megmondják, ki festette, mielőtt elolvasod a táblát",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "ezen a héten egy festő virágait nézd meg"
+   },
+   "it": {
+    "nom": "riconoscere un pittore",
+    "accroche": "i fiori _lo tradiscono_",
+    "colonne": [
+     "quando conosci le abitudini di un pittore, i dettagli ti dicono chi l'ha dipinto prima della targhetta",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "studia i fiori di un pittore questa settimana"
+   },
+   "lv": {
+    "nom": "atpazīt gleznotāju pēc detaļām",
+    "accroche": "ziedi, kas _viņu nodod_",
+    "colonne": [
+     "kad zini gleznotāja ieradumus, sīkās detaļas pasaka autoru vēl pirms uzraksta",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "šonedēļ izpēti viena gleznotāja ziedus"
+   },
+   "pt-BR": {
+    "nom": "o pintor pelos detalhes",
+    "accroche": "as flores _entregam_",
+    "colonne": [
+     "quando você conhece os hábitos de um pintor, os detalhes contam quem pintou antes de você ler a placa",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "estude as flores de um pintor esta semana"
+   },
+   "ro": {
+    "nom": "pictorul după detalii",
+    "accroche": "flori care _îl trădează_",
+    "colonne": [
+     "când știi obiceiurile unui pictor, detaliile mici îți spun cine e înainte să citești eticheta",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "studiază florile unui pictor săptămâna asta"
+   },
+   "sr": {
+    "nom": "prepoznaj slikara po detaljima",
+    "accroche": "cveće ga _odaje_",
+    "colonne": [
+     "kad znaš navike jednog slikara, sitni detalji ti kažu ko je naslikao pre nego što pročitaš natpis",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "ove nedelje prouči cveće jednog slikara"
+   },
+   "tr": {
+    "nom": "ressamı detaylardan tanımak",
+    "accroche": "onu _ele veren_ çiçekler",
+    "colonne": [
+     "bir ressamın alışkanlıklarını bilince, küçük detaylar etiketi okumadan kimin yaptığını söyler",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bu hafta bir ressamın çiçeklerini incele"
    }
   },
   {
@@ -105,6 +625,110 @@
      "learning the shapes in the night sky is pure pattern memory, and you'll spot them every clear night after"
     ],
     "chute": "start with orion, it's up all winter"
+   },
+   "bg": {
+    "nom": "назоваваш звездите",
+    "accroche": "посочваш нагоре и _казваш_ _какво е_",
+    "colonne": [
+     "да учиш фигурите в нощното небе е чиста памет за модели, и после ги виждаш всяка ясна нощ"
+    ],
+    "chute": "започни с орион, той е там цяла зима"
+   },
+   "cs": {
+    "nom": "pojmenovávání hvězd",
+    "accroche": "ukaž nahoru a _řekni, co to je_",
+    "colonne": [
+     "učit se tvary na noční obloze je čistá paměť na vzory a uvidíš je každou jasnou noc"
+    ],
+    "chute": "začni orionem, je vidět celou zimu"
+   },
+   "de": {
+    "nom": "sterne benennen",
+    "accroche": "nach oben zeigen und _sagen_ _was es ist_",
+    "colonne": [
+     "die formen am nachthimmel zu lernen ist reines mustergedächtnis, und danach erkennst du sie in jeder klaren nacht"
+    ],
+    "chute": "fang mit orion an, er ist den ganzen winter da"
+   },
+   "el": {
+    "nom": "ονόμασε τα αστέρια",
+    "accroche": "κοίτα ψηλά και _πες_ _τι είναι_",
+    "colonne": [
+     "να μαθαίνεις τα σχήματα του ουρανού είναι καθαρή οπτική μνήμη, και θα τα βλέπεις κάθε καθαρή νύχτα"
+    ],
+    "chute": "ξεκίνα από τον ωρίωνα, φαίνεται όλο τον χειμώνα"
+   },
+   "es-419": {
+    "nom": "nombrar las estrellas",
+    "accroche": "mira arriba y _di_ _qué es_",
+    "colonne": [
+     "aprender las formas del cielo es memoria visual pura, y las verás cada noche despejada"
+    ],
+    "chute": "empieza por orión, se ve todo el invierno"
+   },
+   "fr": {
+    "nom": "nommer les étoiles",
+    "accroche": "lève les yeux et _dis_ _ce que c'est_",
+    "colonne": [
+     "apprendre les formes du ciel, c'est de la mémoire des motifs pure, et tu les reverras chaque nuit claire"
+    ],
+    "chute": "commence par orion, visible tout l'hiver"
+   },
+   "hu": {
+    "nom": "a csillagok neve",
+    "accroche": "nézz fel és _mondd_ _meg_, mi az",
+    "colonne": [
+     "a csillagképek megtanulása tiszta mintamemória, és utána minden tiszta éjjel felismered őket"
+    ],
+    "chute": "kezdd az orionnal, egész télen fent van"
+   },
+   "it": {
+    "nom": "dare un nome alle stelle",
+    "accroche": "guarda su e _di' cos'è_",
+    "colonne": [
+     "imparare le forme del cielo è pura memoria visiva, e le riconoscerai ogni notte serena"
+    ],
+    "chute": "inizia da orione, si vede tutto l'inverno"
+   },
+   "lv": {
+    "nom": "zvaigžņu nosaukšana",
+    "accroche": "parādi augšā un _pasaki, kas tas ir_",
+    "colonne": [
+     "zvaigznāju formu mācīšanās ir tīra rakstu atmiņa, un tu tos redzēsi katrā skaidrā naktī"
+    ],
+    "chute": "sāc ar orionu, tas redzams visu ziemu"
+   },
+   "pt-BR": {
+    "nom": "dar nome às estrelas",
+    "accroche": "olhe pra cima e _diga_ _o que_ é",
+    "colonne": [
+     "aprender as formas do céu é pura memória de padrões, e você vai reconhecer em toda noite limpa"
+    ],
+    "chute": "comece por órion, aparece o inverno todo"
+   },
+   "ro": {
+    "nom": "numești stelele",
+    "accroche": "arăți în sus și _spui_ _ce e_",
+    "colonne": [
+     "să înveți formele din cerul nopții e memorie de tipare pură, și le vei vedea în fiecare noapte senină"
+    ],
+    "chute": "începe cu orion, e acolo toată iarna"
+   },
+   "sr": {
+    "nom": "imena zvezda",
+    "accroche": "pogledaj gore i _reci_ _šta_ je to",
+    "colonne": [
+     "učenje oblika na nebu je čista memorija obrazaca, i posle ih vidiš svake vedre noći"
+    ],
+    "chute": "kreni od oriona, vidi se cele zime"
+   },
+   "tr": {
+    "nom": "yıldızlara isim vermek",
+    "accroche": "yukarı göster ve _ne olduğunu_ söyle",
+    "colonne": [
+     "gökyüzündeki şekilleri öğrenmek saf örüntü hafızasıdır, sonra her açık gecede onları görürsün"
+    ],
+    "chute": "orion'la başla, bütün kış orada"
    }
   }
  ]

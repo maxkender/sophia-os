@@ -7,10 +7,36 @@
   "accroche": "10/10 hobbies to make you dangerously smart"
  },
  "titre": {
-  "en": "10/10 hobbies to make you dangerously smart"
+  "en": "10/10 hobbies to make you dangerously smart",
+  "bg": "10/10 хобита, които те правят опасно умен",
+  "cs": "10/10 koníčků, se kterými budeš nebezpečně chytrý",
+  "de": "10/10 hobbys, die dich gefährlich schlau machen",
+  "el": "10/10 χόμπι για να γίνεις επικίνδυνα έξυπνος",
+  "es-419": "10/10 hobbies para ser peligrosamente inteligente",
+  "fr": "10/10 loisirs pour devenir dangereusement intelligent",
+  "hu": "10/10 hobbi, amitől veszélyesen okos leszel",
+  "it": "10/10 hobby per diventare pericolosamente intelligente",
+  "lv": "10/10 hobiji, kas tevi padarīs bīstami gudru",
+  "pt-BR": "10/10 hobbies pra ficar perigosamente inteligente",
+  "ro": "10/10 hobbyuri care te fac periculos de deștept",
+  "sr": "10/10 hobija da postaneš opasno pametan",
+  "tr": "seni tehlikeli derecede zeki yapacak 10/10 hobi"
  },
  "legendes": {
-  "en": "#hobbies #brain #selfimprovement #lockedin #neuroscience"
+  "en": "#hobbies #brain #selfimprovement #lockedin #neuroscience",
+  "bg": "#хобита #мозък #самоусъвършенстване #фокус #невронаука",
+  "cs": "#konicky #mozek #seberozvoj #lockedin #neuroveda",
+  "de": "#hobbys #gehirn #selbstverbesserung #lockedin #neurowissenschaft",
+  "el": "#χομπι #εγκεφαλος #αυτοβελτιωση #lockedin #νευροεπιστημη",
+  "es-419": "#hobbies #cerebro #superacionpersonal #lockedin #neurociencia",
+  "fr": "#loisirs #cerveau #developpementpersonnel #lockedin #neurosciences",
+  "hu": "#hobbi #agy #önfejlesztés #lockedin #idegtudomány",
+  "it": "#hobby #cervello #crescitapersonale #lockedin #neuroscienze",
+  "lv": "#hobiji #smadzenes #pašattīstība #fokuss #neirozinātne",
+  "pt-BR": "#hobbies #cerebro #autodesenvolvimento #lockedin #neurociencia",
+  "ro": "#hobbyuri #creier #dezvoltarepersonala #lockedin #neurostiinta",
+  "sr": "#hobiji #mozak #samorazvoj #lockedin #neuronauka",
+  "tr": "#hobiler #beyin #kişiselgelişim #odaklan #nörobilim"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "10/10 hobbies to make you\ndangerously smart",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които те\nправят опасно умен",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, se kterými\nbudeš nebezpečně chytrý",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die dich\ngefährlich schlau machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι για να γίνεις\nεπικίνδυνα έξυπνος",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies para ser\npeligrosamente inteligente",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs pour devenir\ndangereusement intelligent",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi, amitől\nveszélyesen okos leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby per diventare\npericolosamente intelligente",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas tevi\npadarīs bīstami gudru",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies pra ficar\nperigosamente inteligente",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobbyuri care te fac\npericulos de deștept",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija da postaneš\nopasno pametan",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "seni tehlikeli derecede zeki\nyapacak 10/10 hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +121,110 @@
      "holding a few options in your head and thinking moves ahead is a workout that carries off the board"
     ],
     "chute": "one short game a day, a real board is better"
+   },
+   "bg": {
+    "nom": "шах",
+    "accroche": "губиш, _разбираш_ _защо_",
+    "colonne": [
+     "да държиш няколко варианта наум и да мислиш ходове напред е тренировка, която излиза извън дъската"
+    ],
+    "chute": "една кратка партия на ден, истинска дъска е по-добре"
+   },
+   "cs": {
+    "nom": "šachy",
+    "accroche": "prohraješ a _pochopíš_ _proč_",
+    "colonne": [
+     "držet v hlavě několik možností a myslet tahy dopředu je trénink, který funguje i mimo šachovnici"
+    ],
+    "chute": "jedna krátká partie denně, skutečná šachovnice je lepší"
+   },
+   "de": {
+    "nom": "schach",
+    "accroche": "du verlierst, du _lernst_ _warum_",
+    "colonne": [
+     "mehrere optionen im kopf halten und züge vorausdenken ist ein training, das über das brett hinausgeht"
+    ],
+    "chute": "eine kurze partie am tag, ein echtes brett ist besser"
+   },
+   "el": {
+    "nom": "σκάκι",
+    "accroche": "χάνεις, _καταλαβαίνεις_ _γιατί_",
+    "colonne": [
+     "να κρατάς επιλογές στο μυαλό και να σκέφτεσαι κινήσεις μπροστά είναι προπόνηση και εκτός σκακιέρας"
+    ],
+    "chute": "μια σύντομη παρτίδα τη μέρα, καλύτερα σε αληθινή σκακιέρα"
+   },
+   "es-419": {
+    "nom": "ajedrez",
+    "accroche": "pierdes y _entiendes_ _por qué_",
+    "colonne": [
+     "mantener varias opciones en la cabeza y pensar jugadas adelante es un ejercicio que sirve fuera del tablero"
+    ],
+    "chute": "una partida corta al día, mejor en tablero real"
+   },
+   "fr": {
+    "nom": "les échecs",
+    "accroche": "tu perds, tu _comprends_ _pourquoi_",
+    "colonne": [
+     "garder plusieurs options en tête et prévoir des coups, c'est un entraînement qui sert hors du plateau"
+    ],
+    "chute": "une petite partie par jour, un vrai plateau c'est mieux"
+   },
+   "hu": {
+    "nom": "sakk",
+    "accroche": "veszítesz, _megérted_ _miért_",
+    "colonne": [
+     "több lehetőséget fejben tartani és előre gondolkodni olyan edzés, ami a táblán kívül is megmarad"
+    ],
+    "chute": "napi egy rövid parti, igazi táblán még jobb"
+   },
+   "it": {
+    "nom": "gli scacchi",
+    "accroche": "perdi, _capisci_ _perché_",
+    "colonne": [
+     "tenere in testa più opzioni e pensare mosse avanti è un allenamento che serve anche fuori dalla scacchiera"
+    ],
+    "chute": "una partita breve al giorno, meglio una scacchiera vera"
+   },
+   "lv": {
+    "nom": "šahs",
+    "accroche": "zaudē un _saproti_ _kāpēc_",
+    "colonne": [
+     "turēt galvā dažus variantus un domāt gājienus uz priekšu ir treniņš, kas noder arī ārpus galdiņa"
+    ],
+    "chute": "viena īsa partija dienā, īsts galdiņš ir labāks"
+   },
+   "pt-BR": {
+    "nom": "xadrez",
+    "accroche": "você perde, _entende_ _por quê_",
+    "colonne": [
+     "segurar várias opções na cabeça e pensar lances à frente é um treino que continua fora do tabuleiro"
+    ],
+    "chute": "uma partida curta por dia, tabuleiro de verdade é melhor"
+   },
+   "ro": {
+    "nom": "șah",
+    "accroche": "pierzi, _afli_ _de ce_",
+    "colonne": [
+     "să ții mai multe variante în minte și să gândești mutări înainte e un antrenament care trece dincolo de tablă"
+    ],
+    "chute": "o partidă scurtă pe zi, o tablă adevărată e mai bună"
+   },
+   "sr": {
+    "nom": "šah",
+    "accroche": "izgubiš, _shvatiš_ _zašto_",
+    "colonne": [
+     "držanje više opcija u glavi i razmišljanje unapred je trening koji ostaje i van table"
+    ],
+    "chute": "jedna kratka partija dnevno, prava tabla je bolja"
+   },
+   "tr": {
+    "nom": "satranç",
+    "accroche": "kaybedersin, _nedenini_ _öğrenirsin_",
+    "colonne": [
+     "birkaç seçeneği kafanda tutup hamleleri önceden düşünmek tahtanın dışına da taşan bir antrenman"
+    ],
+    "chute": "günde bir kısa oyun, gerçek tahta daha iyi"
    }
   },
   {
@@ -59,6 +241,123 @@
      "the calyra app shows me the macros of my plate from one photo, so i learn as i eat"
     ],
     "chute": "steak, eggs and avocado: guess the protein"
+   },
+   "bg": {
+    "nom": "да знаеш какво ядеш",
+    "accroche": "храненето е _гориво за мозъка_",
+    "colonne": [
+     "да научиш какво правят протеинът, въглехидратите и мазнините е малка наука, която ползваш три пъти на ден",
+     "приложението calyra ми показва макросите от една снимка на чинията, така уча, докато ям"
+    ],
+    "chute": "пържола, яйца и авокадо: познай протеина"
+   },
+   "cs": {
+    "nom": "vědět, co jíš",
+    "accroche": "výživa je _palivo pro mozek_",
+    "colonne": [
+     "naučit se, co dělají bílkoviny, sacharidy a tuky, je malá věda, kterou používáš třikrát denně",
+     "aplikace calyra mi z jedné fotky ukáže makra mého talíře, takže se učím při jídle"
+    ],
+    "chute": "steak, vejce a avokádo: odhadni bílkoviny"
+   },
+   "de": {
+    "nom": "wissen, was du isst",
+    "accroche": "ernährung ist _gehirn-treibstoff_",
+    "colonne": [
+     "zu lernen, was protein, kohlenhydrate und fett tun, ist eine kleine wissenschaft, die du dreimal am tag nutzt",
+     "die calyra-app zeigt mir die makros meines tellers von einem foto, so lerne ich beim essen"
+    ],
+    "chute": "steak, eier und avocado: schätz das protein"
+   },
+   "el": {
+    "nom": "ξέρε τι τρως",
+    "accroche": "η διατροφή είναι _καύσιμο_ _για το μυαλό_",
+    "colonne": [
+     "να καταλαβαίνεις τι κάνουν πρωτεΐνες, υδατάνθρακες και λίπη είναι μια μικρή επιστήμη τρεις φορές τη μέρα",
+     "η εφαρμογή calyra μου δείχνει τα macros του πιάτου από μια φωτογραφία"
+    ],
+    "chute": "μπριζόλα, αυγά, αβοκάντο: μάντεψε την πρωτεΐνη"
+   },
+   "es-419": {
+    "nom": "saber qué comes",
+    "accroche": "la nutrición es _combustible_ _mental_",
+    "colonne": [
+     "entender qué hacen la proteína, los carbos y la grasa es una ciencia pequeña que usas tres veces al día",
+     "la app calyra me muestra los macros de mi plato con una foto, aprendo mientras como"
+    ],
+    "chute": "bistec, huevos y aguacate: adivina la proteína"
+   },
+   "fr": {
+    "nom": "savoir ce qu'on mange",
+    "accroche": "la nutrition, _carburant_ _du cerveau_",
+    "colonne": [
+     "comprendre à quoi servent protéines, glucides et lipides, c'est une petite science qu'on pratique trois fois par jour",
+     "l'appli calyra me montre les macros de mon assiette en une photo, j'apprends en mangeant"
+    ],
+    "chute": "steak, œufs, avocat : devine les protéines"
+   },
+   "hu": {
+    "nom": "tudni, mit eszel",
+    "accroche": "a táplálkozás _agyi_ _üzemanyag_",
+    "colonne": [
+     "megtanulni, mit csinál a fehérje, a szénhidrát és a zsír, napi háromszor használt kis tudomány",
+     "a calyra alkalmazás egy fotóból megmutatja a tányérom makróit, így evés közben tanulok"
+    ],
+    "chute": "steak, tojás, avokádó: tippeld meg a fehérjét"
+   },
+   "it": {
+    "nom": "sapere cosa mangi",
+    "accroche": "la nutrizione è _carburante_ _per il cervello_",
+    "colonne": [
+     "capire cosa fanno proteine, carboidrati e grassi è una piccola scienza che usi tre volte al giorno",
+     "l'app calyra mi mostra i macro del piatto da una foto, così imparo mentre mangio"
+    ],
+    "chute": "bistecca, uova e avocado: indovina le proteine"
+   },
+   "lv": {
+    "nom": "zināt, ko ēd",
+    "accroche": "uzturs ir _smadzeņu degviela_",
+    "colonne": [
+     "saprast, ko dara olbaltumvielas, ogļhidrāti un tauki, ir maza zinātne, ko lieto trīs reizes dienā",
+     "lietotne calyra no viena foto parāda manu šķīvja makro, tāpēc mācos ēdot"
+    ],
+    "chute": "steiks, olas un avokado: min olbaltumvielas"
+   },
+   "pt-BR": {
+    "nom": "saber o que você come",
+    "accroche": "nutrição é _combustível_ do _cérebro_",
+    "colonne": [
+     "aprender o que proteína, carbo e gordura fazem é uma pequena ciência que você usa três vezes por dia",
+     "o app calyra me mostra os macros do prato com uma foto, então eu aprendo enquanto como"
+    ],
+    "chute": "bife, ovos e abacate: chute a proteína"
+   },
+   "ro": {
+    "nom": "să știi ce mănânci",
+    "accroche": "nutriția e _combustibil pentru creier_",
+    "colonne": [
+     "să înveți ce fac proteinele, carbohidrații și grăsimile e o mică știință pe care o folosești de trei ori pe zi",
+     "aplicația calyra îmi arată macro din farfurie dintr-o poză, așa învăț în timp ce mănânc"
+    ],
+    "chute": "friptură, ouă și avocado: ghicește proteina"
+   },
+   "sr": {
+    "nom": "znati šta jedeš",
+    "accroche": "ishrana je _gorivo_ za _mozak_",
+    "colonne": [
+     "naučiti šta proteini, ugljeni hidrati i masti rade je mala nauka koju koristiš tri puta dnevno",
+     "aplikacija calyra mi iz jedne fotke pokaže makroe tanjira, pa učim dok jedem"
+    ],
+    "chute": "stek, jaja i avokado: pogodi proteine"
+   },
+   "tr": {
+    "nom": "ne yediğini bilmek",
+    "accroche": "beslenme _beyin yakıtıdır_",
+    "colonne": [
+     "protein, karbonhidrat ve yağın ne yaptığını öğrenmek günde üç kez kullandığın küçük bir bilim",
+     "calyra uygulaması tek fotoğraftan tabağımın makrolarını gösteriyor, yerken öğreniyorum"
+    ],
+    "chute": "biftek, yumurta ve avokado: proteini tahmin et"
    }
   },
   {
@@ -74,6 +373,110 @@
      "you don't really know what you think until you write it down, and writing makes your thinking clearer"
     ],
     "chute": "a cheap notebook, ten minutes before your phone"
+   },
+   "bg": {
+    "nom": "писане",
+    "accroche": "три страници, които _никой_ _не чете_",
+    "colonne": [
+     "не знаеш какво мислиш, докато не го напишеш, а писането прави мисленето ти по-ясно"
+    ],
+    "chute": "евтина тетрадка, десет минути преди телефона"
+   },
+   "cs": {
+    "nom": "psaní",
+    "accroche": "tři stránky, které _nikdo_ _nečte_",
+    "colonne": [
+     "pořádně nevíš, co si myslíš, dokud to nenapíšeš, a psaní ti myšlení vyjasní"
+    ],
+    "chute": "levný sešit, deset minut před telefonem"
+   },
+   "de": {
+    "nom": "schreiben",
+    "accroche": "drei seiten, die _niemand_ _liest_",
+    "colonne": [
+     "du weißt nicht wirklich, was du denkst, bis du es aufschreibst, und schreiben macht dein denken klarer"
+    ],
+    "chute": "ein billiges heft, zehn minuten vor dem handy"
+   },
+   "el": {
+    "nom": "γράψιμο",
+    "accroche": "τρεις σελίδες που _κανείς_ δεν διαβάζει",
+    "colonne": [
+     "δεν ξέρεις τι σκέφτεσαι μέχρι να το γράψεις, και το γράψιμο ξεκαθαρίζει τη σκέψη"
+    ],
+    "chute": "ένα φτηνό τετράδιο, δέκα λεπτά πριν το κινητό"
+   },
+   "es-419": {
+    "nom": "escribir",
+    "accroche": "tres páginas que _nadie_ lee",
+    "colonne": [
+     "no sabes bien lo que piensas hasta que lo escribes, y escribir aclara tu forma de pensar"
+    ],
+    "chute": "un cuaderno barato, diez minutos antes del celular"
+   },
+   "fr": {
+    "nom": "écrire",
+    "accroche": "trois pages que _personne_ ne lit",
+    "colonne": [
+     "tu ne sais pas vraiment ce que tu penses avant de l'écrire, et écrire rend ta pensée plus claire"
+    ],
+    "chute": "un carnet pas cher, dix minutes avant ton téléphone"
+   },
+   "hu": {
+    "nom": "írás",
+    "accroche": "három oldal, amit _senki_ _nem_ olvas",
+    "colonne": [
+     "nem igazán tudod, mit gondolsz, amíg le nem írod, és az írás tisztábbá teszi a gondolkodást"
+    ],
+    "chute": "egy olcsó füzet, tíz perc a telefon előtt"
+   },
+   "it": {
+    "nom": "scrivere",
+    "accroche": "tre pagine che _nessuno_ legge",
+    "colonne": [
+     "non sai davvero cosa pensi finché non lo scrivi, e scrivere rende i pensieri più chiari"
+    ],
+    "chute": "un quaderno economico, dieci minuti prima del telefono"
+   },
+   "lv": {
+    "nom": "rakstīšana",
+    "accroche": "trīs lapas, ko _neviens_ _nelasa_",
+    "colonne": [
+     "tu īsti nezini, ko domā, kamēr to neuzraksti, un rakstīšana padara domas skaidrākas"
+    ],
+    "chute": "lēta klade, desmit minūtes pirms telefona"
+   },
+   "pt-BR": {
+    "nom": "escrever",
+    "accroche": "três páginas que _ninguém_ _lê_",
+    "colonne": [
+     "você não sabe direito o que pensa até escrever, e escrever deixa o pensamento mais claro"
+    ],
+    "chute": "um caderno barato, dez minutos antes do celular"
+   },
+   "ro": {
+    "nom": "scris",
+    "accroche": "trei pagini pe care _nimeni_ _nu le citește_",
+    "colonne": [
+     "nu știi cu adevărat ce gândești până nu scrii, iar scrisul îți limpezește gândurile"
+    ],
+    "chute": "un caiet ieftin, zece minute înainte de telefon"
+   },
+   "sr": {
+    "nom": "pisanje",
+    "accroche": "tri strane koje _niko_ _ne_ čita",
+    "colonne": [
+     "ne znaš stvarno šta misliš dok ne zapišeš, i pisanje ti razbistri razmišljanje"
+    ],
+    "chute": "jeftina sveska, deset minuta pre telefona"
+   },
+   "tr": {
+    "nom": "yazmak",
+    "accroche": "_kimsenin_ _okumadığı_ üç sayfa",
+    "colonne": [
+     "yazana kadar ne düşündüğünü tam bilmezsin, yazmak düşünceni netleştirir"
+    ],
+    "chute": "ucuz bir defter, telefondan önce on dakika"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painting, one story, every morning"
+   },
+   "bg": {
+    "nom": "по една картина на ден",
+    "accroche": "_история_ във всяка _рамка_",
+    "colonne": [
+     "зад всяка известна картина има история от миналото или от книга, и по една на ден се натрупва бързо",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина, една история, всяка сутрин"
+   },
+   "cs": {
+    "nom": "jeden obraz denně",
+    "accroche": "v každém _rámu_ _příběh_",
+    "colonne": [
+     "každý slavný obraz skrývá příběh z dějin nebo z knihy a jeden denně se rychle nasčítá",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz, jeden příběh, každé ráno"
+   },
+   "de": {
+    "nom": "jeden tag ein gemälde",
+    "accroche": "eine _geschichte_ in jedem _rahmen_",
+    "colonne": [
+     "hinter jedem berühmten gemälde steckt eine geschichte aus der geschichte oder einem buch, und eins pro tag summiert sich",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde, eine geschichte, jeden morgen"
+   },
+   "el": {
+    "nom": "ένας πίνακας τη μέρα",
+    "accroche": "μια _ιστορία_ σε κάθε _κάδρο_",
+    "colonne": [
+     "κάθε διάσημος πίνακας κρύβει μια ιστορία από την ιστορία ή ένα βιβλίο, και ένας τη μέρα μετράει γρήγορα",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας, μια ιστορία, κάθε πρωί"
+   },
+   "es-419": {
+    "nom": "una pintura al día",
+    "accroche": "una _historia_ en cada _cuadro_",
+    "colonne": [
+     "cada pintura famosa esconde una historia de la historia o de un libro, y una al día suma rápido",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura, una historia, cada mañana"
+   },
+   "fr": {
+    "nom": "un tableau par jour",
+    "accroche": "une _histoire_ dans chaque _cadre_",
+    "colonne": [
+     "chaque tableau célèbre cache une histoire tirée de l'histoire ou d'un livre, et un par jour, ça s'accumule vite",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau, une histoire, chaque matin"
+   },
+   "hu": {
+    "nom": "napi egy festmény",
+    "accroche": "minden _képben_ egy _történet_",
+    "colonne": [
+     "minden híres festmény mögött egy történet van a múltból vagy egy könyvből, és napi egy gyorsan összeadódik",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény, egy történet, minden reggel"
+   },
+   "it": {
+    "nom": "un dipinto al giorno",
+    "accroche": "una _storia_ in ogni _cornice_",
+    "colonne": [
+     "ogni dipinto famoso nasconde una storia della storia o di un libro, e uno al giorno fa tanto",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un dipinto, una storia, ogni mattina"
+   },
+   "lv": {
+    "nom": "viena glezna dienā",
+    "accroche": "_stāsts_ katrā _rāmī_",
+    "colonne": [
+     "katra slavena glezna slēpj stāstu no vēstures vai grāmatas, un viena dienā ātri krājas",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna, viens stāsts, katru rītu"
+   },
+   "pt-BR": {
+    "nom": "uma pintura por dia",
+    "accroche": "uma _história_ em cada _quadro_",
+    "colonne": [
+     "toda pintura famosa esconde uma história da época ou de um livro, e uma por dia soma rápido",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura, uma história, toda manhã"
+   },
+   "ro": {
+    "nom": "un tablou pe zi",
+    "accroche": "o _poveste_ în fiecare _ramă_",
+    "colonne": [
+     "fiecare tablou celebru ascunde o poveste din istorie sau dintr-o carte, iar unul pe zi se adună repede",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou, o poveste, în fiecare dimineață"
+   },
+   "sr": {
+    "nom": "jedna slika dnevno",
+    "accroche": "priča u _svakom_ _ramu_",
+    "colonne": [
+     "svaka poznata slika krije priču iz istorije ili knjige, a jedna dnevno se brzo sabere",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika, jedna priča, svako jutro"
+   },
+   "tr": {
+    "nom": "her gün bir tablo öğrenmek",
+    "accroche": "her _karede_ bir _hikaye_",
+    "colonne": [
+     "her ünlü tablo tarihten ya da bir kitaptan bir hikaye saklar, günde bir tane hızla birikir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "her sabah bir tablo, bir hikaye"
    }
   },
   {
@@ -105,6 +625,110 @@
      "holding numbers and rules in your head is a real rep for working memory, the part that does the thinking"
     ],
     "chute": "one puzzle with your morning coffee"
+   },
+   "bg": {
+    "nom": "пъзели на хартия",
+    "accroche": "една решетка, _без подсказки_",
+    "colonne": [
+     "да държиш числа и правила наум тренира работната памет, частта, която мисли"
+    ],
+    "chute": "един пъзел със сутрешното кафе"
+   },
+   "cs": {
+    "nom": "hlavolamy na papíře",
+    "accroche": "jedna mřížka, _žádné nápovědy_",
+    "colonne": [
+     "držet v hlavě čísla a pravidla je skutečný trénink pracovní paměti, té části, která myslí"
+    ],
+    "chute": "jeden hlavolam k ranní kávě"
+   },
+   "de": {
+    "nom": "rätsel auf papier",
+    "accroche": "ein raster, _keine tipps_",
+    "colonne": [
+     "zahlen und regeln im kopf halten trainiert das arbeitsgedächtnis, den teil, der denkt"
+    ],
+    "chute": "ein rätsel zum morgenkaffee"
+   },
+   "el": {
+    "nom": "γρίφοι σε χαρτί",
+    "accroche": "ένα πλέγμα, _χωρίς βοήθεια_",
+    "colonne": [
+     "να κρατάς αριθμούς και κανόνες στο μυαλό γυμνάζει τη μνήμη εργασίας, αυτή που σκέφτεται"
+    ],
+    "chute": "ένας γρίφος με τον πρωινό καφέ"
+   },
+   "es-419": {
+    "nom": "acertijos en papel",
+    "accroche": "una cuadrícula, _sin pistas_",
+    "colonne": [
+     "mantener números y reglas en la cabeza entrena la memoria de trabajo, la parte que piensa"
+    ],
+    "chute": "un acertijo con tu café de la mañana"
+   },
+   "fr": {
+    "nom": "les jeux sur papier",
+    "accroche": "une grille, _sans indice_",
+    "colonne": [
+     "garder chiffres et règles en tête entraîne la mémoire de travail, celle qui fait réfléchir"
+    ],
+    "chute": "une grille avec ton café du matin"
+   },
+   "hu": {
+    "nom": "papíros fejtörők",
+    "accroche": "egy rács, _nincs_ _segítség_",
+    "colonne": [
+     "számokat és szabályokat fejben tartani igazi edzés a munkamemóriának, annak a résznek, ami gondolkodik"
+    ],
+    "chute": "egy fejtörő a reggeli kávé mellé"
+   },
+   "it": {
+    "nom": "enigmi su carta",
+    "accroche": "una griglia, _niente aiuti_",
+    "colonne": [
+     "tenere numeri e regole in testa allena la memoria di lavoro, la parte che ragiona"
+    ],
+    "chute": "un enigma con il caffè del mattino"
+   },
+   "lv": {
+    "nom": "mīklas uz papīra",
+    "accroche": "viens režģis, _bez mājieniem_",
+    "colonne": [
+     "turēt galvā skaitļus un noteikumus ir īsts treniņš darba atmiņai, tai daļai, kas domā"
+    ],
+    "chute": "viena mīkla ar rīta kafiju"
+   },
+   "pt-BR": {
+    "nom": "passatempos no papel",
+    "accroche": "um tabuleiro, _sem_ _dicas_",
+    "colonne": [
+     "segurar números e regras na cabeça é treino de verdade pra memória de trabalho, a parte que pensa"
+    ],
+    "chute": "um passatempo com o café da manhã"
+   },
+   "ro": {
+    "nom": "puzzle-uri pe hârtie",
+    "accroche": "o grilă, _fără indicii_",
+    "colonne": [
+     "să ții cifre și reguli în minte antrenează memoria de lucru, partea care gândește"
+    ],
+    "chute": "un puzzle la cafeaua de dimineață"
+   },
+   "sr": {
+    "nom": "zagonetke na papiru",
+    "accroche": "jedna mreža, _bez_ _pomoći_",
+    "colonne": [
+     "držanje brojeva i pravila u glavi je pravi trening za radnu memoriju, deo koji razmišlja"
+    ],
+    "chute": "jedna zagonetka uz jutarnju kafu"
+   },
+   "tr": {
+    "nom": "kağıt bulmacalar",
+    "accroche": "bir tablo, _ipucu yok_",
+    "colonne": [
+     "sayıları ve kuralları kafanda tutmak çalışma belleği için gerçek bir tekrar, düşünen kısım orası"
+    ],
+    "chute": "sabah kahvesiyle bir bulmaca"
    }
   }
  ]

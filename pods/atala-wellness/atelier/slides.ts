@@ -78,6 +78,8 @@ export type Post = {
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
+  /** Remake d'un post prouvé du compte modèle (pods/ROUTINE.md §4.4) : le lien de son post. */
+  remake_de?: string;
 };
 
 export function lirePost(id: string): Post {

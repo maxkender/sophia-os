@@ -330,12 +330,14 @@ export function PageBible() {
   // La proposition entre dans la Bible. `carte` absent : sous le label que l'agent proposait ; donné : le bloc choisi.
   const passer = (p: Proposition, etape: "a_importer" | "prochain_batch", carte?: CarteLabel | null) => surProposition(p, async () => {
     const r = await passerDansLaBible(p.id, etape, carte);
-    // Ses 3 derniers TikToks, en arrière-plan : la tuile les montre dès qu'ils sont copiés.
-    if (r.bibleId) void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
+    // 7/12 (0997) : les miniatures de la proposition suivent le compte. On ne relève (Apify) que s'il en manque,
+    // sinon la tuile tournait puis changeait d'images.
+    if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
   });
   const actionsProposition: ActionsProposition = {
-    // « À importer » : un clic. « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
-    onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape); },
+    // « À importer » : un clic, et TOUJOURS sans label (7/12, Max) ; le label se choisit ensuite dans la Bible.
+    // « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
+    onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape, null); },
     onDecider: (p, statut, raison) => void surProposition(p, () => deciderProposition(p.id, statut, raison)),
   };
   const validerLabel = async (carte: CarteLabel) => {

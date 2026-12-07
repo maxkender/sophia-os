@@ -26,8 +26,8 @@ type Supabase = ReturnType<typeof serviceClient>;
 
 const APP_CALYRA = "00000000-0000-4000-8000-000000000006";
 const EQUIPE = "équipe maximilien kender";
-/** Retirés des gardés : Viktoriia V (contrat fermé par elle le 04/12, compte supprimé). */
-const EXCLUS_CONTRATS = new Set(["44166665"]);
+/** Retirés des gardés : Viktoriia V (contrat 44166665 fermé par elle le 04/12, compte supprimé). */
+const EXCLUS_CALYRA = new Set(["b8f3c5f4-64c9-4656-b832-c8805c7615d5"]);
 const TARIF_ZONE_B = 10; // Portugal → zone B (OK Max 07/12), $ par compte et par semaine
 
 interface Createur {
@@ -98,10 +98,16 @@ async function construirePlan(supabase: Supabase, noms?: string[]): Promise<Lign
   if (error) throw error;
   const { data: comptes, error: e2 } = await supabase.from("calyra_mig_comptes").select("*");
   if (e2) throw e2;
+  // Contrat manquant dans la liste Calyra (ex. wiktorias) : celui du rapprochement Upwork.
+  const { data: rap, error: e3 } = await supabase.from("calyra_mig_rapprochement").select("createur, contrat_id")
+    .eq("statut", "gardé");
+  if (e3) throw e3;
+  const contratRap = new Map((rap ?? []).map((r) => [String(r.createur), r.contrat_id ? String(r.contrat_id) : null]));
   const voulus = noms?.length ? new Set(noms.map((n) => n.toLowerCase())) : null;
   const lignes: Ligne[] = [];
   for (const c of (createurs ?? []) as Createur[]) {
-    if (EXCLUS_CONTRATS.has(String(c.upwork_contract_id ?? ""))) continue;
+    if (EXCLUS_CALYRA.has(c.calyra_user_id)) continue;
+    if (!c.upwork_contract_id) c.upwork_contract_id = contratRap.get(c.nom_calyra) ?? null;
     if (voulus && !voulus.has(c.nom_calyra.toLowerCase())) continue;
     let profilExistant: string | null = null;
     if (c.profil_os_existant) {

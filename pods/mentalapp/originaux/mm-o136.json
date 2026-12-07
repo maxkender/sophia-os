@@ -9,7 +9,10 @@
   "it": "come uscire dal loop, in classifica #motivazione #mentalmaxxing #tierlist #crescitapersonale",
   "tr": "durgunluktan nasıl çıkılır, sıralı #motivasyon #mentalmaxxing #tierlist #kişiselgelişim",
   "lv": "kā izkļūt no bedres, reitings #motivacija #mentalmaxxing #tierlist #pasattistiba",
-  "sk": "ako sa dostať z krízy, rebríček #motivacia #mentalmaxxing #tierlist #sebarozvoj"
+  "sk": "ako sa dostať z krízy, rebríček #motivacia #mentalmaxxing #tierlist #sebarozvoj",
+  "el": "πώς να βγεις από το τέλμα, κατάταξη #κίνητρο #mentalmaxxing #tierlist #αυτοβελτίωση",
+  "cs": "jak se dostat z krize, seřazeno #motivace #mentalmaxxing #tierlist #seberozvoj",
+  "fi": "miten päästä pois jumista, rankattuna #motivaatio #mentalmaxxing #tierlist #itsensäkehittäminen"
  },
  "couverture": {
   "mise": "classique",
@@ -28,7 +31,10 @@
    "it": "come uscire",
    "tr": "durgunluktan",
    "lv": "kā izkļūt",
-   "sk": "ako sa dostať"
+   "sk": "ako sa dostať",
+   "el": "πώς να βγεις",
+   "cs": "jak se dostat",
+   "fi": "miten pääset"
   },
   "gros": {
    "en": "out of a rut",
@@ -36,7 +42,10 @@
    "it": "dal loop",
    "tr": "nasıl çıkılır",
    "lv": "no bedres",
-   "sk": "z krízy"
+   "sk": "z krízy",
+   "el": "από το τέλμα",
+   "cs": "z krize",
+   "fi": "pois jumista"
   },
   "bas": {
    "en": "(ranked)",
@@ -44,7 +53,10 @@
    "it": "(classifica)",
    "tr": "(sıralı)",
    "lv": "(reitings)",
-   "sk": "(rebríček)"
+   "sk": "(rebríček)",
+   "el": "(κατάταξη)",
+   "cs": "(seřazeno)",
+   "fi": "(rankattu)"
   },
   "edition": {
    "en": "restart edition",
@@ -52,7 +64,10 @@
    "it": "edizione restart",
    "tr": "yeniden başla özel",
    "lv": "restarta izdevums",
-   "sk": "edícia reštart"
+   "sk": "edícia reštart",
+   "el": "έκδοση restart",
+   "cs": "edice restart",
+   "fi": "restart-editio"
   },
   "par_langue": {
    "pl": {
@@ -114,6 +129,42 @@
      ]
     },
     "mise": "classique"
+   },
+   "el": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "cs": {
+    "image": {
+     "src": "7698939556371975431/8",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "fi": {
+    "image": {
+     "src": "7698939556371975431/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -123,7 +174,10 @@
   "it": "vota il mio reset",
   "tr": "resetimi puanla",
   "lv": "novērtē manu restartu",
-  "sk": "ohodnoť môj reštart"
+  "sk": "ohodnoť môj reštart",
+  "el": "βαθμολόγησε το reset μου",
+  "cs": "ohodnoť můj reset",
+  "fi": "arvioi mun reset"
  },
  "pied": {
   "en": "what got you out last time?",
@@ -131,7 +185,10 @@
   "it": "cosa ti ha tirato fuori?",
   "tr": "seni en son ne çıkardı?",
   "lv": "kas tevi izvilka pēdējo reizi?",
-  "sk": "čo ťa naposledy vytiahlo?"
+  "sk": "čo ťa naposledy vytiahlo?",
+  "el": "τι σε έβγαλε την τελευταία φορά;",
+  "cs": "co tě z toho dostalo naposled?",
+  "fi": "mikä nosti sut ylös viimeksi?"
  },
  "rangs": [
   {
@@ -144,7 +201,10 @@
     "it": "ti tira fuori",
     "tr": "seni çıkarır",
     "lv": "izvelk ārā",
-    "sk": "vytiahne ťa"
+    "sk": "vytiahne ťa",
+    "el": "σε βγάζει",
+    "cs": "vytáhne tě",
+    "fi": "nostaa ylös"
    },
    "cases": [
     {
@@ -164,7 +224,10 @@
       "it": "un giorno|senza telefono",
       "tr": "telefonsuz|bir gün",
       "lv": "diena|bez telefona",
-      "sk": "deň|bez mobilu"
+      "sk": "deň|bez mobilu",
+      "el": "μια μέρα|χωρίς κινητό",
+      "cs": "den|bez mobilu",
+      "fi": "päivä|ilman luuria"
      }
     },
     {
@@ -181,7 +244,10 @@
       "it": "imparare qualcosa",
       "tr": "yeni beceri",
       "lv": "jaunas prasmes|apgūšana",
-      "sk": "učiť sa|novú zručnosť"
+      "sk": "učiť sa|novú zručnosť",
+      "el": "να μάθεις|κάτι νέο",
+      "cs": "naučit se|něco nového",
+      "fi": "uuden taidon|opettelu"
      }
     },
     {
@@ -198,7 +264,10 @@
       "it": "un allenamento|duro",
       "tr": "zor bir|antrenman",
       "lv": "smags|treniņš",
-      "sk": "tvrdý|tréning"
+      "sk": "tvrdý|tréning",
+      "el": "σκληρή|προπόνηση",
+      "cs": "tvrdý|trénink",
+      "fi": "kova|treeni"
      }
     }
    ]
@@ -213,7 +282,10 @@
     "it": "funziona",
     "tr": "işe yarar",
     "lv": "strādā",
-    "sk": "funguje"
+    "sk": "funguje",
+    "el": "πιάνει",
+    "cs": "funguje",
+    "fi": "toimii"
    },
    "cases": [
     {
@@ -230,7 +302,10 @@
       "it": "una lunga|passeggiata",
       "tr": "uzun bir|yürüyüş",
       "lv": "gara pastaiga|ārā",
-      "sk": "dlhá prechádzka|vonku"
+      "sk": "dlhá prechádzka|vonku",
+      "el": "μεγάλη|βόλτα",
+      "cs": "dlouhá procházka|venku",
+      "fi": "pitkä kävely|ulkona"
      }
     },
     {
@@ -247,7 +322,10 @@
       "it": "pulizie|a fondo",
       "tr": "büyük|temizlik",
       "lv": "lielā|tīrīšana",
-      "sk": "veľké|upratovanie"
+      "sk": "veľké|upratovanie",
+      "el": "γενικό καθάρισμα",
+      "cs": "velký úklid",
+      "fi": "suursiivous"
      }
     },
     {
@@ -264,7 +342,10 @@
       "it": "cucinare|davvero",
       "tr": "gerçek yemek|yapmak",
       "lv": "gatavot|īstu ēdienu",
-      "sk": "uvariť si|poriadne jedlo"
+      "sk": "uvariť si|poriadne jedlo",
+      "el": "μαγείρεμα",
+      "cs": "uvařit si|pořádné jídlo",
+      "fi": "kokkaus|kunnon ruokaa"
      }
     },
     {
@@ -281,7 +362,10 @@
       "it": "andare a letto presto",
       "tr": "erken yatmak",
       "lv": "agri|gulēt",
-      "sk": "ísť skoro|spať"
+      "sk": "ísť skoro|spať",
+      "el": "νωρίς για ύπνο",
+      "cs": "jít brzo spát",
+      "fi": "aikaiset unet"
      }
     }
    ]
@@ -296,7 +380,10 @@
     "it": "aiuta",
     "tr": "yardımcı",
     "lv": "palīdz",
-    "sk": "pomáha"
+    "sk": "pomáha",
+    "el": "βοηθάει",
+    "cs": "pomáhá",
+    "fi": "auttaa"
    },
    "cases": [
     {
@@ -313,7 +400,10 @@
       "it": "meditazione",
       "tr": "meditasyon",
       "lv": "meditācija",
-      "sk": "meditácia"
+      "sk": "meditácia",
+      "el": "διαλογισμός",
+      "cs": "meditace",
+      "fi": "meditaatio"
      }
     },
     {
@@ -330,7 +420,10 @@
       "it": "road trip",
       "tr": "yolculuk",
       "lv": "ceļojums|ar auto",
-      "sk": "výlet|autom"
+      "sk": "výlet|autom",
+      "el": "road trip",
+      "cs": "výlet autem",
+      "fi": "roadtrip"
      }
     },
     {
@@ -347,7 +440,10 @@
       "it": "album nuovo",
       "tr": "yeni albüm",
       "lv": "jauns|albums",
-      "sk": "nový|album"
+      "sk": "nový|album",
+      "el": "νέο άλμπουμ",
+      "cs": "nové album",
+      "fi": "uusi albumi"
      }
     },
     {
@@ -364,7 +460,10 @@
       "it": "trekking",
       "tr": "doğa yürüyüşü",
       "lv": "pārgājiens",
-      "sk": "turistika"
+      "sk": "turistika",
+      "el": "πεζοπορία",
+      "cs": "turistika",
+      "fi": "vaellus"
      }
     }
    ]
@@ -379,7 +478,10 @@
     "it": "mah",
     "tr": "eh",
     "lv": "nu tā",
-    "sk": "nič moc"
+    "sk": "nič moc",
+    "el": "μέτριο",
+    "cs": "nic moc",
+    "fi": "meh"
    },
    "cases": [
     {
@@ -396,7 +498,10 @@
       "it": "outfit nuovo",
       "tr": "yeni kıyafet",
       "lv": "jauns|tērps",
-      "sk": "nový|outfit"
+      "sk": "nový|outfit",
+      "el": "νέο outfit",
+      "cs": "nový outfit",
+      "fi": "uusi asu"
      }
     },
     {
@@ -413,7 +518,10 @@
       "it": "controllare|i like",
       "tr": "beğenilere|bakmak",
       "lv": "laiku|pārbaudīšana",
-      "sk": "kontrola|lajkov"
+      "sk": "kontrola|lajkov",
+      "el": "likes",
+      "cs": "kontrola lajků",
+      "fi": "tykkäysten tsekkaus"
      }
     },
     {
@@ -430,7 +538,10 @@
       "it": "pisolino|di 2 ore",
       "tr": "2 saat uyku",
       "lv": "2 h|diendusa",
-      "sk": "2 h|šlofík"
+      "sk": "2 h|šlofík",
+      "el": "2ωρος υπνάκος",
+      "cs": "2h šlofík",
+      "fi": "2h päikkärit"
      }
     },
     {
@@ -447,7 +558,10 @@
       "it": "cibo|consolatorio",
       "tr": "teselli|yemeği",
       "lv": "mierinošs|ēdiens",
-      "sk": "jedlo|na útechu"
+      "sk": "jedlo|na útechu",
+      "el": "comfort food",
+      "cs": "comfort food",
+      "fi": "lohturuoka"
      }
     }
    ]
@@ -462,7 +576,10 @@
     "it": "ti blocca",
     "tr": "seni bağlar",
     "lv": "tur uz vietas",
-    "sk": "drží ťa dole"
+    "sk": "drží ťa dole",
+    "el": "σε κρατάει πίσω",
+    "cs": "drží tě dole",
+    "fi": "pitää jumissa"
    },
    "cases": [
     {
@@ -479,7 +596,10 @@
       "it": "gaming|tutto il giorno",
       "tr": "bütün gün|oyun",
       "lv": "spēles|visu dienu",
-      "sk": "hry|celý deň"
+      "sk": "hry|celý deň",
+      "el": "gaming|όλη μέρα",
+      "cs": "hraní|celý den",
+      "fi": "pelailu|koko päivän"
      }
     },
     {
@@ -496,7 +616,10 @@
       "it": "maratona|youtube",
       "tr": "youtube|maratonu",
       "lv": "youtube|maratons",
-      "sk": "youtube|maratón"
+      "sk": "youtube|maratón",
+      "el": "youtube|μαραθώνιος",
+      "cs": "youtube|maraton",
+      "fi": "youtube|maraton"
      }
     },
     {
@@ -513,7 +636,10 @@
       "it": "notti tarde",
       "tr": "geç saatler",
       "lv": "vēlas|naktis",
-      "sk": "ponocovanie"
+      "sk": "ponocovanie",
+      "el": "ξενύχτια",
+      "cs": "ponocování",
+      "fi": "valvominen"
      }
     },
     {
@@ -530,7 +656,10 @@
       "it": "cibo spazzatura",
       "tr": "abur cubur",
       "lv": "neveselīgs|ēdiens",
-      "sk": "nezdravé|jedlo"
+      "sk": "nezdravé|jedlo",
+      "el": "junk food",
+      "cs": "junk food",
+      "fi": "roskaruoka"
      }
     }
    ]
@@ -546,7 +675,10 @@
    "it": "bloccato per sempre",
    "tr": "sonsuza dek takılı",
    "lv": "mūžīgi iestrēdzis",
-   "sk": "zaseknutý navždy"
+   "sk": "zaseknutý navždy",
+   "el": "κόλλημα για πάντα",
+   "cs": "navždy zaseklý",
+   "fi": "ikuisesti jumissa"
   },
   "cases": [
    {
@@ -563,7 +695,10 @@
      "it": "doomscrolling",
      "tr": "sonsuz scroll",
      "lv": "doomscrolling",
-     "sk": "doomscrolling"
+     "sk": "doomscrolling",
+     "el": "doomscrolling",
+     "cs": "doomscrolling",
+     "fi": "doomscrolling"
     }
    },
    {
@@ -580,7 +715,10 @@
      "it": "reel a letto",
      "tr": "yatakta reels",
      "lv": "rīli|gultā",
-     "sk": "reelsy|v posteli"
+     "sk": "reelsy|v posteli",
+     "el": "reels|στο κρεβάτι",
+     "cs": "reelsy v posteli",
+     "fi": "reelsit sängyssä"
     }
    },
    {
@@ -597,7 +735,10 @@
      "it": "app di scommesse",
      "tr": "bahis uygulamaları",
      "lv": "derību|lietotnes",
-     "sk": "stávkové|appky"
+     "sk": "stávkové|appky",
+     "el": "στοίχημα",
+     "cs": "sázkové appky",
+     "fi": "vedonlyöntiäpit"
     }
    },
    {
@@ -614,7 +755,10 @@
      "it": "la tua scelta|(commenta)",
      "tr": "senin seçimin|(yorum yap)",
      "lv": "tavs variants|(komentārā)",
-     "sk": "tvoja možnosť|(komentuj)"
+     "sk": "tvoja možnosť|(komentuj)",
+     "el": "η δική σου|(σχόλιο)",
+     "cs": "tvoje volba|(komentuj)",
+     "fi": "sun vaihtoehto|(kommentoi)"
     }
    }
   ]

@@ -19,6 +19,7 @@ import {
 } from "@/features/bleo/api";
 import { CATEGORIES_PLAN, formaterJour, formaterNombre, formaterPart, formaterQuand, part } from "@/features/bleo/format";
 import { BarresEmpilees, BarresJours, BarreTranches, Legende, type LigneJours, type SerieEmpilee } from "@/features/bleo/GraphesTableau";
+import { CarteImportsManquants } from "@/features/bleo/CarteImportsManquants";
 import { CarteTenue } from "@/features/bleo/CarteTenue";
 import { EnteteTableau, EtatRequete, Ligne, TD, TD_NUM, TH, TH_NUM, Tableau, TitreCarte, selectClass } from "@/features/bleo/ui";
 import { cn } from "@/lib/utils";
@@ -678,6 +679,8 @@ export function AdminBleoTableauPage() {
               detail={t(`${P}.stats.recolteDetail`, { n: nombre(totaux.aPrendre10k) })}
             />
           </StatGroup>
+
+          <CarteImportsManquants />
 
           <div className="grid gap-6 lg:grid-cols-2">
             <CarteAlertes alertes={alertes} />

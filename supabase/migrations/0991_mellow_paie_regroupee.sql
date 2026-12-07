@@ -1,4 +1,4 @@
--- 0977 (05/12, Max : « on paie les 2 comptes sur un seul compte Mellow ») — une même personne avec deux profils
+-- 0991 (ex-0977) (05/12, Max : « on paie les 2 comptes sur un seul compte Mellow ») — une même personne avec deux profils
 -- posteur : les semaines de son 2e profil sont payées sur le compte Mellow de son profil principal. Additif seulement.
 --   mellow_paie_regroupee : poster_id (le profil payé ailleurs) → payeur_id (le profil dont le compte Mellow reçoit).
 --   Posé à la main, profil par profil (jamais deviné depuis l'email : « prenom1@ » n'est pas toujours la même personne).

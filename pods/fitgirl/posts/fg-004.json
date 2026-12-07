@@ -1,0 +1,752 @@
+{
+ "id": "fg-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+  "vues": 22700,
+  "publie_le": "2026-11-06",
+  "accroche": "You will NOT get abs until you understand this"
+ },
+ "titre": {
+  "en": "you will NOT get abs until you understand this",
+  "hu": "nem lesz kockás hasad, amíg ezt meg nem érted",
+  "sr": "nećeš imati trbušnjake dok ne shvatiš ovo",
+  "it": "non avrai gli addominali finché non capisci questo",
+  "ro": "nu vei avea abdomen definit până nu înțelegi asta",
+  "pt-BR": "você não vai ter abdômen até entender isso",
+  "tr": "bunu anlayana kadar karın kasların çıkmayacak"
+ },
+ "legendes": {
+  "en": "one exercise per movement and you're set 🤍 save it for core day\n\n#abs #coreworkout #fitgirl #gymtok #womenwholift",
+  "hu": "mozgásonként egy gyakorlat, és kész 🤍 mentsd el a hasizomnapra\n\n#hasizom #edzés #fitness #edzőterem #fitlány",
+  "sr": "jedna vežba po pokretu i spremna si 🤍 sačuvaj za trening stomaka\n\n#trbušnjaci #trening #teretana #fitness #fitgirl",
+  "it": "un esercizio per movimento e sei a posto 🤍 salvalo per il giorno addominali\n\n#addominali #allenamento #palestra #fitness #gymgirl",
+  "ro": "un exercițiu pe mișcare și gata 🤍 salvează pentru ziua de abdomen\n\n#abdomen #antrenament #sala #fitness #gymgirl",
+  "pt-BR": "um exercício por movimento e pronto 🤍 salva pro treino de abdômen\n\n#abdomen #treinofeminino #academia #fitness #treino",
+  "tr": "her hareket için tek egzersiz, o kadar 🤍 karın günü için kaydet\n\n#karınkası #antrenman #spor #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "fragment - slowed",
+  "url": "https://www.tiktok.com/music/fragment-slowed-7459875618131413009"
+ },
+ "notes": "Son post « You will NOT get abs until you understand this » (22700 vues, 2026-11-06), 4 slides : sa couverture photo (en 2:3, recadrée en 9:16 par `npm run reprendre -- 7704863006647176479 --remplir 1`, son texte blanc effacé en recopiant le sol de sa photo et réécrit en TikTok Sans), ses planches d'anatomie et ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées de sa slide 4 (ses 3 conseils, la dernière). La slide Calyra est sa slide 3 (sa liste), complétée dans sa page blanche : la vraie capture de l'appli et le témoignage « tracking my plates with the Calyra app ».",
+ "images": {
+  "images/siennes/7704863006647176479/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+   "slide": 1
+  },
+  "images/siennes/7704863006647176479/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+   "slide": 2
+  },
+  "images/siennes/7704863006647176479/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+   "slide": 3
+  },
+  "images/siennes/7704863006647176479/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7704863006647176479",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7704863006647176479/1.jpg",
+   "zones": [
+    {
+     "id": "titre_l2",
+     "type": "efface",
+     "box": [
+      30,
+      736,
+      1020,
+      120
+     ],
+     "masque": "#FFFFFF",
+     "recopie": [
+      18,
+      110
+     ]
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "tiktok",
+     "couleur": "#FFFFFF",
+     "ombre": true,
+     "box": [
+      40,
+      640,
+      1000,
+      190
+     ],
+     "lignes": 2,
+     "pas": 1.2,
+     "taille": 81.2,
+     "masque": "#FFFFFF",
+     "recopie": [
+      33,
+      202
+     ],
+     "efface": [
+      30,
+      610,
+      1010,
+      145
+     ]
+    }
+   ],
+   "en": {
+    "titre": "You will NOT get abs until\nyou understand this"
+   },
+   "hu": {
+    "titre": "NEM lesz kockás hasad,\namíg ezt meg nem érted"
+   },
+   "sr": {
+    "titre": "NEĆEŠ imati trbušnjake\ndok ne shvatiš ovo"
+   },
+   "it": {
+    "titre": "NON avrai gli addominali\nfinché non capisci questo"
+   },
+   "ro": {
+    "titre": "NU vei avea abdomen definit\npână nu înțelegi asta"
+   },
+   "pt-BR": {
+    "titre": "Você NÃO vai ter abdômen\naté entender isso"
+   },
+   "tr": {
+    "titre": "Bunu anlayana kadar\nkarın kasların ÇIKMAYACAK"
+   }
+  },
+  {
+   "image": "images/siennes/7704863006647176479/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      20,
+      84,
+      644,
+      60
+     ],
+     "lignes": 1,
+     "taille": 66.5,
+     "masque": "#0E0E0E",
+     "efface": [
+      50,
+      82,
+      600,
+      60
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      20,
+      692,
+      644,
+      60
+     ],
+     "lignes": 1,
+     "taille": 69.5,
+     "masque": "#0E0E0E",
+     "efface": [
+      50,
+      690,
+      600,
+      60
+     ]
+    },
+    {
+     "id": "t3",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      20,
+      1286,
+      644,
+      60
+     ],
+     "lignes": 1,
+     "taille": 65.4,
+     "masque": "#0E0E0E",
+     "efface": [
+      50,
+      1284,
+      600,
+      60
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      620,
+      330,
+      440,
+      52
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 45.9,
+     "masque": "#0E0E0E",
+     "efface": [
+      615,
+      330,
+      440,
+      54
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      620,
+      923,
+      440,
+      52
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 44.9,
+     "masque": "#0E0E0E",
+     "efface": [
+      615,
+      923,
+      440,
+      54
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      620,
+      1539,
+      440,
+      52
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 45.7,
+     "masque": "#0E0E0E",
+     "efface": [
+      615,
+      1539,
+      440,
+      54
+     ]
+    }
+   ],
+   "en": {
+    "t1": "SPINE FLEXION",
+    "t2": "ROTATION",
+    "t3": "ANTI-EXTENSION",
+    "l1": "Abs",
+    "l2": "Obliques",
+    "l3": "Lower abs"
+   },
+   "hu": {
+    "t1": "GERINCHAJLÍTÁS",
+    "t2": "ROTÁCIÓ",
+    "t3": "ANTI-EXTENZIÓ",
+    "l1": "Hasizom",
+    "l2": "Ferde hasizmok",
+    "l3": "Alsó has"
+   },
+   "sr": {
+    "t1": "FLEKSIJA KIČME",
+    "t2": "ROTACIJA",
+    "t3": "ANTI-EKSTENZIJA",
+    "l1": "Trbušnjaci",
+    "l2": "Kosi mišići",
+    "l3": "Donji trbuh"
+   },
+   "it": {
+    "t1": "FLESSIONE DEL BUSTO",
+    "t2": "ROTAZIONE",
+    "t3": "ANTI-ESTENSIONE",
+    "l1": "Addominali",
+    "l2": "Obliqui",
+    "l3": "Basso addome"
+   },
+   "ro": {
+    "t1": "FLEXIA COLOANEI",
+    "t2": "ROTAȚIE",
+    "t3": "ANTI-EXTENSIE",
+    "l1": "Abdomen",
+    "l2": "Oblici",
+    "l3": "Abdomen inferior"
+   },
+   "pt-BR": {
+    "t1": "FLEXÃO DA COLUNA",
+    "t2": "ROTAÇÃO",
+    "t3": "ANTIEXTENSÃO",
+    "l1": "Abdômen",
+    "l2": "Oblíquos",
+    "l3": "Abdômen inferior"
+   },
+   "tr": {
+    "t1": "OMURGA FLEKSİYONU",
+    "t2": "ROTASYON",
+    "t3": "ANTİ-EKSTANSİYON",
+    "l1": "Karın",
+    "l2": "Yan karın",
+    "l3": "Alt karın"
+   }
+  },
+  {
+   "image": "images/siennes/7704863006647176479/3.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      136,
+      300,
+      904,
+      520
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "corps2",
+     "type": "efface",
+     "box": [
+      60,
+      300,
+      80,
+      225
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "corps3",
+     "type": "efface",
+     "box": [
+      60,
+      700,
+      80,
+      120
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      86,
+      318,
+      950,
+      160
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.16,
+     "taille": 69.4
+    },
+    {
+     "id": "i1",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#0E0E0E",
+     "box": [
+      143,
+      530,
+      900,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 41.4
+    },
+    {
+     "id": "i2",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#0E0E0E",
+     "box": [
+      143,
+      584,
+      900,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 41.4
+    },
+    {
+     "id": "i3",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#0E0E0E",
+     "box": [
+      143,
+      637,
+      900,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 41.4
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#0E0E0E",
+     "box": [
+      86,
+      746,
+      950,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 41.4
+    },
+    {
+     "id": "titre2",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      86,
+      868,
+      930,
+      116
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.2,
+     "taille": 41.9
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      86,
+      1000,
+      300,
+      640
+     ]
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "notes",
+     "policeAccent": "notesGras",
+     "couleur": "#0E0E0E",
+     "accent": "#0E0E0E",
+     "box": [
+      420,
+      1010,
+      600,
+      640
+     ],
+     "lignes": 13,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.36,
+     "taille": 41.6
+    }
+   ],
+   "en": {
+    "titre": "One exercise per\nmovement",
+    "i1": "Cable crunch → flexion",
+    "i2": "Russian twists → rotation",
+    "i3": "Plank → anti-extension",
+    "titre2": "The part nobody tells you about abs:",
+    "p": "Abs show when there's less fat over them, and that part happens in the kitchen. What actually changed things for me: tracking my plates with the *Calyra app.* One photo, and I see my calories and protein for the day.",
+    "series": "3 x 10–12 reps each",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "titre": "Mozgásonként\negy gyakorlat",
+    "i1": "Kábeles hasprés → hajlítás",
+    "i2": "Orosz csavarás → rotáció",
+    "i3": "Plank → anti-extenzió",
+    "titre2": "Amit senki nem mond el a kockás hasról:",
+    "p": "A hasizom akkor látszik, ha kevesebb zsír van rajta, és ez a konyhában dől el. Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat. Egy fotó, és látom a napi kalóriát és fehérjét.",
+    "series": "3 x 10–12 ismétlés mindegyikből",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "titre": "Jedna vežba\npo pokretu",
+    "i1": "Krančevi na sajli → fleksija",
+    "i2": "Ruski uvrtaji → rotacija",
+    "i3": "Plank → anti-ekstenzija",
+    "titre2": "Ono što ti niko ne kaže o trbušnjacima:",
+    "p": "Trbušnjaci se vide kad je preko njih manje masti, a to se rešava u kuhinji. Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.* Jedna fotografija i vidim kalorije i proteine za taj dan.",
+    "series": "3 x 10–12 ponavljanja svaka",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "titre": "Un esercizio\nper movimento",
+    "i1": "Crunch al cavo → flessione",
+    "i2": "Russian twist → rotazione",
+    "i3": "Plank → anti-estensione",
+    "titre2": "Quello che nessuno ti dice sugli addominali:",
+    "p": "Gli addominali si vedono quando sopra c'è meno grasso, e questo si decide in cucina. Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.* Una foto, e vedo calorie e proteine della giornata.",
+    "series": "3 x 10–12 ripetizioni ciascuno",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "titre": "Un exercițiu\npe mișcare",
+    "i1": "Abdomene la cablu → flexie",
+    "i2": "Russian twists → rotație",
+    "i3": "Plank → anti-extensie",
+    "titre2": "Ce nu-ți spune nimeni despre abdomen:",
+    "p": "Abdomenul se vede când e mai puțină grăsime peste el, iar asta se decide în bucătărie. Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.* O poză și văd caloriile și proteinele din ziua aceea.",
+    "series": "3 x 10–12 repetări fiecare",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "titre": "Um exercício\npor movimento",
+    "i1": "Abdominal na polia → flexão",
+    "i2": "Russian twist → rotação",
+    "i3": "Prancha → antiextensão",
+    "titre2": "O que ninguém te conta sobre abdômen:",
+    "p": "O abdômen aparece quando tem menos gordura por cima, e isso se resolve na cozinha. O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.* Uma foto e eu vejo as calorias e a proteína do dia.",
+    "series": "3 x 10–12 repetições cada",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "titre": "Her hareket için\ntek egzersiz",
+    "i1": "Kablo crunch → fleksiyon",
+    "i2": "Russian twist → rotasyon",
+    "i3": "Plank → anti-ekstansiyon",
+    "titre2": "Karın kasları hakkında kimsenin söylemediği:",
+    "p": "Karın kasları üzerlerinde daha az yağ olduğunda görünür ve bu mutfakta belirlenir. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek. Bir fotoğraf ve günün kalorisini ve proteinini görüyorum.",
+    "series": "her biri 3 x 10–12 tekrar",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7704863006647176479/4.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      40,
+      290,
+      1000,
+      1370
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#0E0E0E",
+     "box": [
+      86,
+      322,
+      930,
+      116
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.2,
+     "taille": 41.9
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "notes",
+     "policeAccent": "notesGras",
+     "couleur": "#0E0E0E",
+     "accent": "#0E0E0E",
+     "box": [
+      86,
+      500,
+      930,
+      1100
+     ],
+     "lignes": 18,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.42,
+     "taille": 41.6
+    }
+   ],
+   "en": {
+    "titre": "Nobody tells you these 3 things that got me a core I'm proud of",
+    "p": "*1-* Choose one exercise per movement.\n\n*2-* Progress slowly: more reps first, then more weight.\n\n*3-* Be consistent. A good plan done every week works better than a perfect one done once.\n\nSave this for your next core day."
+   },
+   "hu": {
+    "titre": "Ezt a 3 dolgot senki nem mondja el, pedig ezektől lett büszke a hasamra",
+    "p": "*1-* Mozgásonként egy gyakorlatot válassz.\n\n*2-* Lassan haladj: előbb több ismétlés, aztán több súly.\n\n*3-* Légy kitartó. Egy jó terv minden héten többet ér, mint egy tökéletes egyszer.\n\nMentsd el a következő hasizomnapra."
+   },
+   "sr": {
+    "titre": "Niko ti ne kaže ove 3 stvari zbog kojih sam ponosna na svoj stomak",
+    "p": "*1-* Izaberi jednu vežbu po pokretu.\n\n*2-* Napreduj polako: prvo više ponavljanja, pa onda veći teg.\n\n*3-* Budi dosledna. Dobar plan svake nedelje vredi više od savršenog plana jednom.\n\nSačuvaj za sledeći trening stomaka."
+   },
+   "it": {
+    "titre": "Nessuno ti dice queste 3 cose che mi hanno dato un core di cui vado fiera",
+    "p": "*1-* Scegli un esercizio per movimento.\n\n*2-* Progredisci piano: prima più ripetizioni, poi più peso.\n\n*3-* Sii costante. Un buon piano fatto ogni settimana funziona meglio di uno perfetto fatto una volta.\n\nSalvalo per il prossimo allenamento addominali."
+   },
+   "ro": {
+    "titre": "Nimeni nu-ți spune aceste 3 lucruri datorită cărora sunt mândră de abdomenul meu",
+    "p": "*1-* Alege un exercițiu pe mișcare.\n\n*2-* Progresează încet: întâi mai multe repetări, apoi mai multă greutate.\n\n*3-* Fii constantă. Un plan bun făcut în fiecare săptămână merge mai bine decât unul perfect făcut o dată.\n\nSalvează pentru următorul antrenament de abdomen."
+   },
+   "pt-BR": {
+    "titre": "Ninguém te conta essas 3 coisas que me deram um abdômen do qual me orgulho",
+    "p": "*1-* Escolha um exercício por movimento.\n\n*2-* Evolua devagar: primeiro mais repetições, depois mais carga.\n\n*3-* Seja constante. Um bom plano feito toda semana funciona melhor que um perfeito feito uma vez.\n\nSalva pro próximo treino de abdômen."
+   },
+   "tr": {
+    "titre": "Kimsenin söylemediği, gurur duyduğum karnımı bana kazandıran 3 şey",
+    "p": "*1-* Her hareket için tek egzersiz seç.\n\n*2-* Yavaş ilerle: önce daha fazla tekrar, sonra daha fazla ağırlık.\n\n*3-* İstikrarlı ol. Her hafta yapılan iyi bir plan, bir kez yapılan mükemmel plandan daha iyi işler.\n\nBir sonraki karın antrenmanın için kaydet."
+   }
+  }
+ ]
+}

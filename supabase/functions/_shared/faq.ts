@@ -21,6 +21,7 @@
 import { enumererMarques } from "./catalogue_applications.ts";
 import { DEFINITION_PROBLEME_TECHNIQUE, DEFINITION_QUESTION } from "./frontiere_it.ts";
 import { estRoleManager } from "./roles.ts";
+import { SALONS_POSTEURS_TEXTE } from "./salons_slack.ts";
 
 export type DecisionFaq = "repondu" | "incertain" | "bug" | "inconnu" | "hors_sujet";
 export type EtatFaq =
@@ -47,7 +48,7 @@ export interface ReglagesFaq {
   message_attente: boolean;
 }
 
-/** 12/11 : #questions est archivé ; le salon par défaut est #posting-help (puis #ruul-posters, #upwork-posters). */
+/** 12/11 : #questions est archivé ; le salon par défaut est #posting-help (puis #mellow-posters, ex-#ruul-posters, et #upwork-posters). */
 export const CANAL_QUESTIONS = "C0CGA81NTDH";
 
 export const REGLAGES_FAQ_DEFAUT: ReglagesFaq = {
@@ -213,7 +214,7 @@ export function construirePromptFaq(input: {
 }): string {
   const slack = input.canal === "slack";
   const ou = slack
-    ? "posté sur Slack dans un salon des posteurs (#posting-help, #ruul-posters ou #upwork-posters)"
+    ? `posté sur Slack dans un salon des posteurs (${SALONS_POSTEURS_TEXTE})`
     : "posé dans la bulle d'aide de son dashboard (l'OS)";
   const langue = slack
     ? "Réponds dans la langue du message (le plus souvent l'anglais : toute la communication de l'équipe est en anglais)."
@@ -392,6 +393,16 @@ export type TriSlack =
 const SOUS_TYPES_HUMAINS = new Set(["file_share", "thread_broadcast"]);
 // 24/11 : jusqu'à 3 captures décrites (« [Screenshot: …] 📎 lien ») s'ajoutent au texte.
 const QUESTION_MAX = 3_500;
+
+/**
+ * 05/12 (Max) : un message qui tague quelqu'un de l'équipe (« @Adrien something is not right ») lui est adressé : le bot
+ * ne répond pas à sa place. Vrai si le texte mentionne (<@U…>) un membre de `equipe` (admins et HM).
+ */
+export function mentionneEquipe(texte: string | null | undefined, equipe: ReadonlySet<string>): boolean {
+  if (!texte) return false;
+  for (const m of texte.matchAll(/<@([A-Z0-9]+)(?:\|[^>]*)?>/g)) if (equipe.has(m[1])) return true;
+  return false;
+}
 
 /**
  * Ce qu'on fait d'un événement `message` : une nouvelle question (message

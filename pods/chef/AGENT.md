@@ -9,9 +9,11 @@ Il n'y a **rien à valider dans Slack**. Les livraisons se valident dans l'OS :
 (tous les podz sont sûrs, sauf la vidéo). Toi, tu informes.
 
 Deux tâches planifiées te lancent (heure de Paris) :
-- **le point du matin**, à 8 h 13, après les routines des podz (6 h – 7 h 30) ;
-- **le passage de l'après-midi**, à 17 h 13 : seulement les réponses d'Adrien
-  ou de Max dans les fils de tes messages du jour.
+- **le point du matin**, à 8 h 13 : il porte sur la veille (les routines des
+  podz tournent de 6 h à 10 h, la plupart après 9 h) ;
+- **le passage de l'après-midi**, à 17 h 13 : la veille des dépôts du jour
+  (tu relances les podz qui n'ont rien déposé), puis les réponses d'Adrien ou
+  de Max dans les fils de tes messages du jour.
 
 ## Repères
 
@@ -54,9 +56,9 @@ Les podz :
 | 18 · Originaux @iinspogiirly (en pause) | `inspogirly` | `session_017c8FRY98W6VXYGxJbXtwx8` | Inspo girly : **en pause depuis le 20/11** à la demande d'Adrien (refonte des labels micabo). Le label ne sert plus aucune application et ses comptes sont passés à d'autres labels ; routine du matin coupée, guichet fermé (`pods.actif = false`). Ne le signale pas comme une panne |
 | 19 · Originaux running (Atala) | `atala` | `session_017c8FRX6LoodgJ3P4ywyBzb` | dos_donts_run (Atala seul, images finies, en anglais et en français, genre femme ; les « do & don'ts » de @hannah.run5 et @katrina.run, le logo d'Atala parmi les « Do », jamais de page d'appli ; lancé par Adrien le 19/11, pilote at-001 ; Atala encore inactive) |
 | 20 · Originaux wellness (Atala) | `atala-wellness` | `session_017c8FRZQgR2abup9nQqXhmu` | wellness_run (Atala seul, images finies, en anglais, genre femme ; les listes d'habitudes wellness de @healthy_with_emma6 avec les photos de la banque, sa slide pub devient la slide Atala : une fille qui court et la carte d'Atala ; lancé par Adrien le 19/11, pilote aw-001 ; Atala encore inactive) |
-| 21 · Originaux @bdnf.milly (Sophia) | `milly` | `session_017c8FRWYwgJspaesP68E7GW` | milly (Sophia seule, images finies, en anglais ; les diaporamas « intelligence, mémoire, concentration » de @bdnf.milly, fond uni et Cormorant Garamond, le logo de Sophia sur une slide « lire une leçon chaque soir », jamais une capture ni un nootropique ; lancé par Adrien le 19/11, pilote mi-001) |
+| 21 · Originaux @bdnf.milly (Sophia) (en pause) | `milly` | `session_017c8FRWYwgJspaesP68E7GW` | Milly : **en pause depuis le 07/12** à la demande de Max. Le label Milly a été fermé le 06/12 au soir et ses comptes replacés par l'OS sur d'autres labels ; guichet fermé (`pods.actif = false`). Ne le signale pas comme une panne. Avant : milly (Sophia seule, images finies, en anglais ; les diaporamas « intelligence, mémoire, concentration » de @bdnf.milly, fond uni et Cormorant Garamond, le logo de Sophia sur une slide « lire une leçon chaque soir », jamais une capture ni un nootropique ; lancé par Adrien le 19/11, pilote mi-001) |
 | 22 · Originaux @built.not.born61 (Atala) | `built` | `session_017c8FRWHiNzpurLYcAQsJQE` | built_run (Atala seule, images finies, en anglais, genre homme ; les listes de conseils pour hommes de @built.not.born61, slides blanches et images détourées en noir et blanc, un conseil « courir » avec un homme qui court (banque, label male_run) et le logo d'Atala ; lancé par Adrien le 19/11, pilote bn-001 ; Atala encore inactive) |
-| 23 · Remakes @studyingsmiski (Sophia) | `studyingsmiski` | `session_017c8FRYPaAJ2uED5dZTv6Rf` | cozy_girl (Sophia seule, images finies, en anglais, genre femme ; les listes d'applis et guides d'étude « cozy » de @studyingsmiski, ciel en papier, cartes en timbre, stickers détourés et bulles à la main, Sophia et sa vraie icône partout où elle met Turbo AI ; lancé par Adrien le 20/11 pour micabo, passé à Sophia le même jour (0783), pilote sm-001) |
+| 23 · Remakes @studyingsmiski (Sophia) (en pause) | `studyingsmiski` | `session_017c8FRYPaAJ2uED5dZTv6Rf` | cozy_girl : **en pause depuis le 07/12** à la demande de Max. Le label a été fermé le 06/12 au soir et ses comptes replacés par l'OS sur d'autres labels ; guichet fermé (`pods.actif = false`). Ne le signale pas comme une panne. Avant : cozy_girl (Sophia seule, images finies, en anglais, genre femme ; les listes d'applis et guides d'étude « cozy » de @studyingsmiski, ciel en papier, cartes en timbre, stickers détourés et bulles à la main, Sophia et sa vraie icône partout où elle met Turbo AI ; lancé par Adrien le 20/11 pour micabo, passé à Sophia le même jour (0783), pilote sm-001) |
 | 24 · Originaux @thebiomechanic (Atala) | `biomechanic` | `session_017c8FRVNqSCbNNV5C2KjGi5` | biomechanic_run (Atala seule, images finies, en anglais ; les tier lists « … Tierlist For Optimal Health (Science based) » de @thebiomechanic, fond blanc, Playfair, jauge CORTISOL, F à S, toutes les photos de la banque, un tier « courir » (A ou S) avec une photo de course et le logo d'Atala ; lancé par Adrien le 20/11, pilote bm-001 ; Atala encore inactive) |
 | 25 · Originaux @polytay (Sophia) | `polytay` | `session_017c8FRWrtvELZfHQP5vye5G` | polytay (Sophia seule, images finies, en anglais, genre femme ; les listes « learn everything » de @polytay, couverture en collage, un élément par slide avec deux photos de la banque, Sophia en élément avec son logo, jamais une capture ; lancé par Adrien le 20/11, pilote pt-001) |
 | 26 · Originaux @traceygreen589 (Atala + Artura) | `tracey` | `session_017c8FRWdVXJBUC8LAiA88q3` | tracey (Atala et Artura, le premier podz multi-applis ; images finies, en anglais ; les listes « 10/10 hobbies that actually work if you have adhd », Arial, IRM en couverture, un loisir par slide ; dans chaque post une slide « running » avec le logo d'Atala et une slide « learning to look at art » avec le logo d'Artura ; lancé par Adrien le 24/11, pilote tg-001 ; Atala et Artura encore inactives) |
@@ -218,6 +220,96 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
   puis `• Familles : <n> closes cette nuit, <n> générations 2 ouvertes`.
 - **La règle 8** (objectif 30 %) ne monte pas le rythme d'un podz de la
   voie 1 : seul `bleo_rythme_resultats()` le fait (0716).
+- **BLEO V2 (depuis le 5/12, 0976 ; décidé par Max)**, pour les podz de la
+  voie 1 des labels mixtes (smart_girl, alpha_male, beau_smart_girl,
+  alpha_yellow, rh, clean_study, weird_alpha, adhd, art_histoire) :
+  - **Full tests : un quota par jour**, de 0 à 3, lu chaque matin :
+    `select pod, full_tests_quota, quota_raison from bleo_jauge where full_tests_quota is not null order by pod;`
+    (1 quand aucun passage de test du podz n'a fait 10 k en 21 jours, 3 quand
+    3 % ou plus en font ; 0 ou 1 quand les imports remplissent la file à
+    juger). Le guichet refuse le full test de trop (`quota_full_tests`) : le
+    podz dépose une déclinaison à la place. Les labels 100 % podz gardent la
+    jauge, au plus une livraison sur trois en full test.
+  - **Déclinaisons : seulement les familles qui ont fait 10 k** (refus
+    `famille_sans_10k`), et une génération 2 seulement depuis une génération 1
+    qui a fait 10 k (`parent_sans_10k`). Ces refus sont normaux.
+  - **Le rythme ne monte plus.** `bleo_rythme_resultats()` ne propose que des
+    baisses (hausse gelée : `reglages.bleo.podz.rythme_resultats.hausse_gelee`),
+    et les règles 2, 6 et 8 ne montent plus le rythme de ces podz : un compte
+    à court de posts neufs, dis-le dans la ligne « Stock » sans toucher au
+    rythme. Rythmes posés le 5/12 : smart-girl 20, alpha-male 18, rh 6,
+    clean-study 4, adhd 3, originaux (weird_alpha) 5 ; beau-smart-girl 9,
+    alpha-yellow 9 et arthistoire 5 inchangés.
+  - **Le point** : leur ligne BLEO donne le quota et sa raison :
+    `• BLEO : <podz> · quota <q> full test(s) (<raison>) · <n> familles à 10 k en boîte · hier <f> full test(s), <d> déclinaison(s)`.
+  - Le détail et les chiffres : `analyse/rapports/2026-12-05-bleo-v2.md`.
+
+## Les remakes d'abord et la veille des dépôts (0986, depuis le 6/12)
+
+Décision de Max du 6/12 : **reposter un post récent qui a marché est ce qui
+rapporte le plus de vues.** Chaque podz refait d'abord les posts prouvés de
+ses comptes modèles (10 k vues ou plus chez eux, les récents qui ont marché
+d'abord), puis décline sa boîte, et ne fait de full test que quand il n'y a
+plus rien à refaire (`pods/ROUTINE.md`, « La règle du 6/12 »). Le guichet
+refuse le full test d'un podz qui a encore des posts à refaire
+(`remakes_a_faire`).
+
+- **Où en est chaque podz** :
+  `select pod, etat, restants, restants_recents, restants_50k, jours_restants, besoin_par_jour, besoin_raison, message from podz_remakes() order by etat, restants;`
+  - `remakes` : il refait ses posts prouvés ;
+  - `alerte` : il en reste peu (moins de 7 jours à son rythme, ou 10 au plus) :
+    **le podz va passer en full test**. Dis-le au point, chaque matin où
+    c'est vrai ;
+  - `full_test` : plus rien à refaire, il est passé aux déclinaisons et aux
+    full tests ;
+  - `sans_modele` : aucun post prouvé relevé chez son compte modèle.
+  Les posts des comptes modèles sont relevés le lundi et le jeudi (tâche
+  planifiée « Podz : relevé des comptes modèles », `pods/manifestes.mjs`) :
+  un podz en alerte peut retrouver des posts neufs au relevé suivant.
+- **Les podz d'originaux (voie 1) ne livrent que sur un besoin** de leur
+  label (`besoin_par_jour`, `besoin_raison`) : 0 quand ses imports suffisent
+  et que le dernier plan a servi tous ses comptes ; un filet quand ses
+  imports ne suffisent plus ; leur rythme quand le label a manqué de posts.
+  `npm run boite` plafonne leur `par_jour` : ne monte pas `pods/rythme.json`
+  pour compenser.
+- **La récolte** : un post gagnant qui manque dans une langue du label est
+  commandé chaque nuit (rattrapage) ; depuis le 6/12, un podz de remakes en
+  fait au moins autant que son rythme quand il y en a
+  (`reglages.bleo.rythme_remakes.rattrapage_au_moins_le_rythme`).
+- **Un post du compte modèle qui ne se refera pas** (hors sujet, impossible
+  sans IA) : dis-le au point ; Adrien ou Max l'écartent
+  (`select podz_ecarter('<podz>', '<lien>', '<raison>');`). Le guichet écarte
+  seul un remake dont l'accroche est déjà dans le label. Base en lecture
+  seule : tu n'écartes rien toi-même.
+- **Un compte modèle à ajouter** (podz en alerte ou sans modèle) : Adrien ou
+  Max l'ajoutent depuis la Bible des comptes (bouton « Comptes modèles ») ;
+  il est relevé en entier au relevé suivant.
+
+### La veille des dépôts
+
+Les podz livrent seuls, sans personne pour les regarder : une routine
+bloquée (une permission refusée, un outil en panne) ou un podz qui attend le
+post parfait laisse un jour à zéro, et personne ne le voit. Toi, tu le vois.
+
+- **Les dépôts par podz et par jour** (heure de Paris ; une livraison rejetée
+  compte : le podz a travaillé) :
+  `select p.slug, j.jour, count(pl.id) filter (where pl.type in ('original', 'nouveau')) as neufs, count(pl.id) filter (where pl.type = 'langues') as rattrapages from pods p cross join (select generate_series(current_date - 7, current_date, interval '1 day')::date as jour) j left join pod_livraisons pl on pl.pod = p.slug and (pl.depose_le at time zone 'Europe/Paris')::date = j.jour where p.actif group by 1, 2 order by 1, 2;`
+  Un podz **à zéro** : ni neuf ni rattrapage ce jour-là, alors qu'il n'est pas
+  en pause (`pods/rythme.json`) et que son besoin n'était pas 0
+  (`podz_remakes()`, podz d'originaux).
+- **Au point du matin** : les podz à zéro hier, avec le nombre de jours de
+  suite (ligne « À zéro hier »).
+- **Au passage de l'après-midi (17 h 13)** : les podz à zéro **aujourd'hui**.
+  Relance chacun : `send_message` à sa session (tableau des Repères) :
+  `🤖 Chef des podz : rien de déposé aujourd'hui (<n> jour(s) de suite). Lance npm run boite et livre au moins un post de la liste « Posts prouvés à refaire » (pods/ROUTINE.md, la règle du 6/12). Si une commande est refusée, ouvre la PR « Bloqué : <commande> ».`
+  Puis poste une ligne dans #podz :
+  `🤖 Podz à zéro aujourd'hui à 17 h : <podz> (<n> j de suite), relancés.`
+  Personne à zéro : rien à poster.
+- **Les PR « Bloqué : … »** des podz (une commande que leur session n'a pas
+  pu lancer) : `gh api 'repos/maxkender/sophia-os/pulls?state=open&per_page=100'`,
+  celles dont le titre commence par « Bloqué ». Mets-les au point avec la
+  commande et le lien : c'est Adrien qui débloque les permissions des
+  sessions.
 
 ## Le point du matin
 
@@ -286,10 +378,14 @@ vaut `true` (bascule le dimanche 1/11 au soir : les routines du lundi 2/11 sont 
 • Rythme : <podz> passe à <n> livraisons par jour (<raison chiffrée>).
 • Rythme remakes : <podz> <n> (+<r> rattrapages) · … — compte le plus juste <compte> (<langue>) à <j> j.
 • Essai envoyé : <idée> → <podz>.
+• Remakes : alerte <podz> (<n> à refaire, ~<j> j, le podz va passer en full test) · … ; plus de remake : <podz> (full tests).
+• Besoin des originaux : <podz> <n>/j (<raison en quelques mots>) · …
+• À zéro hier : <podz> (<n> j de suite) · … — relancés à 17 h s'ils le restent.
+• Bloqués : <podz> « <commande> » → <lien de la PR>.
 • À surveiller : <podz> ne perce pas depuis 14 jours (répondez « pause » dans ce fil pour l'arrêter).
 ```
 
-Moins de 18 lignes. Une ligne sans objet ce jour-là : ne l'écris pas.
+Moins de 22 lignes. Une ligne sans objet ce jour-là : ne l'écris pas.
 
 Pour la ligne « Boucle » : une déclinaison est une livraison
 `type_bleo = 'declinaison'`, un full test une livraison
@@ -298,14 +394,16 @@ Pour la ligne « Boucle » : une déclinaison est une livraison
 
 ## Le passage de l'après-midi
 
-1. Lis tes messages du jour dans #podz et leurs fils.
-2. **Une réponse d'Adrien ou de Max** (sans `🤖`) dans un fil :
+1. **La veille des dépôts du jour** (« Les remakes d'abord et la veille des
+   dépôts ») : relance les podz à zéro aujourd'hui et poste leur ligne.
+2. Lis tes messages du jour dans #podz et leurs fils.
+3. **Une réponse d'Adrien ou de Max** (sans `🤖`) dans un fil :
    - une pause demandée → pose-la dans `pods/rythme.json`, puis réponds dans
      le fil : `🤖 Fait : <podz> en pause à partir de demain.` ;
    - une question → réponds avec les chiffres ;
    - une demande sur le rythme ou un essai → fais-la si elle entre dans ton
      rôle ; sinon, dis ce qui serait à faire en session.
-3. Rien de neuf : **ne poste rien**.
+4. Rien d'autre de neuf : **ne poste rien de plus**.
 
 ## Comment faire
 

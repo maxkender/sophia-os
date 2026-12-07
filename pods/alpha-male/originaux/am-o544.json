@@ -1,0 +1,60 @@
+{
+ "source_id": "am-o544",
+ "type_bleo": "full_test",
+ "titre": "How to buy winter boots that last #men #boots #winter #style #shoes",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7652148333531663135",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 03/12. Full test du jour (6 sur 10, jauge : 10 sur 34 ; thèmes de saison). Accroche jamais faite chez nous : aucun « winter boots » dans donnees/label.json. reference_url : slides du deck de référence 7691041507138112775, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 03/12) appliqué à la slide Sophia — respect/statut : savoir des choses = être pris au sérieux.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "132e7edc",
+   "texte_overlay": "How to buy winter boots\nthat last",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "301ca1d6",
+   "texte_overlay": "1. Leather or proper waterproofing",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "273120af",
+   "texte_overlay": "2. Rubber sole with deep grip",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "97a73b62",
+   "texte_overlay": "3. Try them with thick socks",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "97f298c2",
+   "texte_overlay": "4. Room for your toes to move",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "d4f32f1c",
+   "texte_overlay": "5. Buy in the afternoon. Feet swell.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "5da25bc4",
+   "texte_overlay": "6. Know what Goodyear welt means\n\nThe guy who knows gets the respect at the counter.",
+   "texte_sophia": "6. Know what Goodyear welt means\n\nI read about it on the Sophia app.\nThe guy who knows gets respect.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "143a0952",
+   "texte_overlay": "7. Treat them once a season",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7691041507138112775/8.jpg"
+  }
+ ]
+}

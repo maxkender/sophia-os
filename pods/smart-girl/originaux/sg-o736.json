@@ -1,0 +1,56 @@
+{
+  "source_id": "sg-o736",
+  "type_bleo": "full_test",
+  "titre": "the women who wrote the first cookbooks #cookbook #food #womeninhistory #smartgirl #cooking",
+  "musique_titre": "original sound - stevelacyoffline",
+  "musique_url": "https://www.tiktok.com/music/original-sound-stevelacyoffline-7667284290392083221",
+  "inspirations": [
+    "905ac33d-906a-4223-9d93-29df2e258b6f"
+  ],
+  "notes": "cta C. Full test 9/15 (la jauge en demande 15 sur 37) : accroche jamais faite chez nous (« cookbooks » absent des accroches du label et de nos originaux). Angle de placement appliqué. Accroches écrites : « the women who wrote the first cookbooks » (retenue : cuisine + femmes), « old recipes » (écartée : proche des plus vieilles recettes), « cooking history » (écartée : vague). Faits vérifiés : Hannah Glasse (1747, un best-seller pendant un siècle), Eliza Acton (1845, parmi les premières à lister les ingrédients à part), Isabella Beeton (1861), Fannie Farmer (1896, les mesures précises), Julia Child (1961). Sophia à la fin comme rituel (cta C). CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "92401ba3",
+      "texte_overlay": "the women who wrote the\nfirst cookbooks",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "43901645",
+      "texte_overlay": "hannah glasse, 1747\n\na bestseller for a century.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "2020a2b1",
+      "texte_overlay": "eliza acton, 1845\n\none of the first to list ingredients\nseparately.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "fee6dd0b",
+      "texte_overlay": "isabella beeton, 1861",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "eac45c1c",
+      "texte_overlay": "fannie farmer, 1896\n\nexact measurements, finally.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "59b0d8e1",
+      "texte_overlay": "julia child, 1961",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "60041d9d",
+      "texte_overlay": "one story a day while the kettle boils.",
+      "texte_sophia": "one story a day while the kettle boils, on an\napp like Sophia.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+    }
+  ]
+}

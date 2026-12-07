@@ -23,7 +23,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 - **Le label** : `thinkuke_art` (migration 0882), qui sert **Artura seule**, 100 % podz, **au palier 2 dès le lancement** (Adrien, 29/11) : 14 langues ouvertes, 1 compte par langue, puis 2 par langue (palier 3) après une semaine à r > 0,9 (`pods/LANCEMENT.md`). L'OS le range en voie 2 dès le premier original validé. `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **Les 14 langues** (`LANGUES` dans `atelier/api.ts`) : en, sr (latin), hu, it, ro, de, tr, lv, pt-BR, sk, cs, hr, lt, pl. **Chaque original part dans les quatorze**, traduit à la main et relu (pas de traduction mot à mot : le ton de TikTok dans chaque langue, en minuscules en début de phrase, les noms allemands avec leur majuscule). La police (Google Sans Flex) n'a ni grec ni cyrillique : le serbe s'écrit en latin. N'ajoute une langue qu'une fois ses textes prêts : la déclarer l'**ouvre** pour le label (0781, `pods/ROUTINE.md` §5.6).
-- **Parfait ou rien**. Un original part seulement quand chaque slide, dans chaque langue, est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide, dans chaque langue, est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 
@@ -89,6 +89,13 @@ Regarde **toujours** la planche de chaque langue, puis les slides en taille rée
 ## Leçons (1/12)
 
 - **9 slides ne passent pas** : le dépôt de th-007 à 9 slides a été refusé (HTTP 546, environ 23 Mo envoyés). Reste à 8 slides au plus, et allège les tableaux très détaillés (pointillisme, foules) si un dépôt à 8 slides est refusé.
+- **Vise moins de 17 Mo** (`livrer --essai`) : le 4/12, deux dépôts de 18,4 et 19 Mo ont été refusés (HTTP 546). Une couverture chargée pèse à elle seule près de 4 Mo sur 14 langues : c'est le premier tableau à alléger. Un 546 sous 17 Mo est souvent passager (vu à 14 Mo le 5/12) : relance jusqu’à trois fois, la livraison reste la même.
 - **Slide Artura : un tableau vertical**, sinon la carte App Store chevauche un tableau en largeur.
 - **La Met bloque (403) après une rafale de recherches** : `npm run oeuvre -- --chercher` lit jusqu'à 120 fiches. Cherche peu, espace les appels (30 s ou plus), et télécharge par id connu.
 - **Les filtres de `livrer` lisent toutes les langues** : le turc « hataları » contient « atala » (une autre appli de l'OS) ; l'anglais « cure » est pris pour une promesse de soin. Reformule.
+
+## Leçons (7/12)
+
+- **19 langues depuis le 7/12** : fr, es, es-419, fi et sv ouvertes par l'OS et ajoutées à `LANGUES` (mots de l'App Store dans `atelier/slides.ts`, légendes et « (copy them) » traduits). Chaque original s'écrit désormais dans les 19.
+- **Dépôt par lots** : à 19 langues, un dépôt entier dépasse la limite. Livre en lots de 9 langues au plus, chacun avec `en` (`npm run livrer -- <id> --langues en,sr,…`) : chaque lot retombe sur la même livraison et s'y ajoute. Un lot refusé (546, ou 520 au stockage) se relance seul, ou coupé en deux.
+- **el et bg pas préparées** : Google Sans Flex n'a ni le grec ni le cyrillique (rendu en carrés), et une autre police sortirait du gabarit du compte modèle. Elles restent « à préparer » ; à Adrien de les fermer ou de choisir une police.

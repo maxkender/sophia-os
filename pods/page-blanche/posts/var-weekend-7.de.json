@@ -1,0 +1,311 @@
+{
+ "post_id": "var-weekend-7",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "top 5 ways to ruin your 20s"
+     ],
+     "fr": "top 5 pour foirer ta vingtaine",
+     "texte": "dein wochenende im müll: top 5"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "fr": "(ça pique)",
+     "alignement": "droite",
+     "texte": "(aus erfahrung)"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_193a1062.jpg",
+      "boite": [
+       0,
+       100,
+       2048,
+       1860
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "watching productivity videos"
+     ],
+     "fr": "mater des [[vidéos de productivité]]",
+     "texte": "fahr raus, [[mit der ganzen stadt]]"
+    },
+    "T2": {
+     "en": [
+      "study with me, how i plan my week, 5am morning",
+      "routines, you watch other people be productive"
+     ],
+     "fr": "study with me, ma semaine, routines à 5h du mat, tu regardes les autres [[être productifs]]",
+     "texte": "samstag, 9 uhr, alle hatten dieselbe idee: ein bisschen berge, ein kamin, [[eine heiße schokolade]]"
+    },
+    "T3": {
+     "en": [
+      "your brain gets a",
+      "hit of dopamine",
+      "like you’ve actually",
+      "done something"
+     ],
+     "fr": "ton cerveau prend [[sa dose de dopamine]] comme si t'avais bossé",
+     "texte": "3 stunden autobahn hinter demselben lkw, und [[ein sandwich von der raststätte]]"
+    },
+    "T4": {
+     "en": [
+      "close the video and do the thing instead"
+     ],
+     "fr": "ferme la vidéo et [[fais-le vraiment]]",
+     "texte": "1 stunde berge, 4 stunden stau. [[entspannung pur]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_031fa068.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1300
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "reading book summaries"
+     ],
+     "fr": "lire des [[résumés de livres]]",
+     "texte": "such 2 stunden [[ein restaurant]] aus"
+    },
+    "T2": {
+     "en": [
+      "blinkist, 10 minute youtube recaps, “5 lessons from",
+      "atomic habits” threads, you feel like you’ve read 50",
+      "books this year"
+     ],
+     "fr": "applis de résumés, récaps vidéo de 10 min, threads « 5 leçons de… », t'as l'impression d'avoir [[lu 50 livres cette année]]",
+     "texte": "samstagabend, 4 leute, 30 offene tabs. du liest bewertungen von 2019, zoomst auf essensfotos, suchst [[den perfekten laden]]"
+    },
+    "T3": {
+     "en": [
+      "but you only get the",
+      "conclusions, never the",
+      "thinking that got there"
+     ],
+     "fr": "mais t'as que [[les conclusions]], jamais le raisonnement derrière",
+     "texte": "um 23 uhr ist alles voll und [[die küchen sind zu]]"
+    },
+    "T4": {
+     "en": [
+      "so a week later you",
+      "remember nothing,",
+      "because your brain",
+      "never did the work"
+     ],
+     "fr": "une semaine après t'as tout oublié, parce que [[ton cerveau a rien fait]]",
+     "texte": "am ende esst ihr pommes im auto, auf dem parkplatz. [[5 sterne]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_033c2aee.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1500
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling everyday"
+     ],
+     "fr": "doomscroller [[tous les jours]]",
+     "texte": "brunch um 12, [[sie kommen um 1]]"
+    },
+    "T2": {
+     "en": [
+      "you go on tiktok without even realising, then lose hours",
+      "of your day to it. that is frying your attention span"
+     ],
+     "fr": "tu vas sur tiktok [[sans même t'en rendre compte]] et tu perds des heures. ça [[te grille l'attention]]",
+     "texte": "tisch für vier. du, ein eiskaffee und ein „bin gleich da, 5 min!!“, das [[eine ganze stunde]] dauert"
+    },
+    "T3": {
+     "en": [
+      "don’t become illiterate"
+     ],
+     "fr": "[[oublie pas comment lire]]",
+     "texte": "[[immerhin gibt's wlan]]"
+    },
+    "T4": {
+     "en": [
+      "you can try using willpower",
+      "to stop, but i use a thing",
+      "that blocks tiktok until i read",
+      "a book for 20 minutes"
+     ],
+     "fr": "ce qui marche pour moi : un livre dans le bus, marcher sans musique et [[l'appli Sophia]] quand je prends mon tel",
+     "texte": "früher hab ich da nur gescrollt. jetzt, wenn ich eh am handy bin, mach ich 5 min in [[der Sophia-App]]: was beim urknall wirklich passiert ist"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "listening to music all the time"
+     ],
+     "fr": "écouter de la musique [[H24]]",
+     "texte": "check [[das wetter]] 12 mal"
+    },
+    "T2": {
+     "en": [
+      "on the bus, at the gym,",
+      "while studying, falling",
+      "asleep, there’s always",
+      "something playing"
+     ],
+     "fr": "dans le bus, à la salle, en bossant, pour t'endormir, y'a [[toujours un truc qui tourne]]",
+     "texte": "vielleicht regen um 16 uhr. oder um 17. 30 % chance. lieber [[nichts riskieren]] und zu hause bleiben"
+    },
+    "T3": {
+     "en": [
+      "your brain never gets a",
+      "quiet moment to think for",
+      "itself"
+     ],
+     "fr": "ton cerveau a [[jamais un moment au calme]] pour penser seul",
+     "texte": "sonntag [[den ganzen tag sonne]], und du siehst sie vom sofa aus durchs fenster"
+    },
+    "T4": {
+     "en": [
+      "that’s why silence feels so uncomfortable now, and",
+      "you struggle to remember anything"
+     ],
+     "fr": "du coup le silence te met [[trop mal à l'aise]], et [[t'arrives plus à rien retenir]]",
+     "texte": "der regen kam dann doch. am dienstag, [[um 9 uhr morgens]], genau wenn du zur arbeit gehst"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_086bb90b.jpg",
+      "boite": [
+       0,
+       250,
+       1888,
+       1750
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write things by hand"
+     ],
+     "fr": "écris tout [[à la main]]",
+     "texte": "sonntag, 17 uhr: [[„nur 20 minuten“]]"
+    },
+    "T2": {
+     "en": [
+      "typing your notes feels faster, but your brain",
+      "barely has to work"
+     ],
+     "fr": "taper tes notes, ça va plus vite, mais [[ton cerveau bosse à peine]]",
+     "texte": "du legst dich vor dem montag kurz aufs sofa. [[ein kleines nickerchen]], mehr nicht"
+    },
+    "T3": {
+     "en": [
+      "writing by hand makes",
+      "you slow down and",
+      "process every idea",
+      "before it hits the page"
+     ],
+     "fr": "écrire à la main te force à [[ralentir et assimiler]] chaque idée avant de la poser",
+     "texte": "du wachst um 20:40 auf und weißt nicht, [[welcher tag ist]] und in welchem land du lebst"
+    },
+    "T4": {
+     "en": [
+      "it's proven to help you remember more and understand",
+      "things better than typing"
+     ],
+     "fr": "c'est [[prouvé]], tu [[retiens plus]] et tu comprends mieux qu'au clavier",
+     "texte": "um 3 uhr nachts starrst du immer noch an die decke. und nächstes wochenende? [[alles wieder von vorn!!]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0b1bc61c.jpg",
+      "boite": [
+       0,
+       350,
+       1760,
+       1700
+      ]
+     }
+    }
+   }
+  }
+ }
+}

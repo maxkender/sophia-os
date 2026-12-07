@@ -11,7 +11,10 @@
   "hu": "10/10 téli hobbi, ami tényleg működik, ha adhd-s vagy",
   "it": "10/10 hobby invernali che funzionano se hai l'adhd",
   "pt-BR": "10/10 hobbies de inverno que funcionam de verdade se você tem tdah",
-  "sr": "10/10 zimskih hobija koji stvarno pomažu ako imaš adhd"
+  "sr": "10/10 zimskih hobija koji stvarno pomažu ako imaš adhd",
+  "cs": "10/10 zimních koníčků, co fakt fungují s adhd",
+  "lv": "10/10 ziemas hobiji, kas tiešām der, ja tev ir adhd",
+  "tr": "10/10 dehb'de gerçekten işe yarayan kış hobileri"
  },
  "legendes": {
   "en": "#adhd #hobbies #winter #focus #brain",
@@ -23,7 +26,10 @@
   "hu": "#adhd #hobbi #tél #fókusz #agy",
   "it": "#adhd #hobby #inverno #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #inverno #foco #cerebro",
-  "sr": "#adhd #hobi #zima #fokus #mozak"
+  "sr": "#adhd #hobi #zima #fokus #mozak",
+  "cs": "#adhd #konicky #zima #fokus #mozek",
+  "lv": "#adhd #hobiji #ziema #fokuss #smadzenes",
+  "tr": "#dehb #hobiler #kış #odak #beyin"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +83,18 @@
    "sr": {
     "titre": "10/10 zimskih hobija koji\nstvarno pomažu ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 zimních koníčků, co\nfakt fungují s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 ziemas hobiji, kas\ntiešām der, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "tr": {
+    "titre": "10/10 dehb'de gerçekten işe\nyarayan kış hobileri",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -297,6 +315,30 @@
      "petlje se ponavljaju, šal raste svako veče i _vidiš_ napredak"
     ],
     "chute": "jedno klupko debele vune i velike igle za početak"
+   },
+   "cs": {
+    "nom": "pletení",
+    "accroche": "ruce jsou zaměstnané, _mysl zpomalí_",
+    "colonne": [
+     "oka se opakují, šála každý večer trochu povyroste a pokrok _vidíš_"
+    ],
+    "chute": "na začátek klubko silné vlny a velké jehlice"
+   },
+   "lv": {
+    "nom": "adīšana",
+    "accroche": "rokas aizņemtas, _prāts palēninās_",
+    "colonne": [
+     "valdziņi atkārtojas, šalle katru vakaru mazliet aug, un tu _redzi_ progresu"
+    ],
+    "chute": "viens resnas dzijas kamols un lielas adatas sākumam"
+   },
+   "tr": {
+    "nom": "örgü",
+    "accroche": "ellerin meşgul, _zihnin yavaşlar_",
+    "colonne": [
+     "ilmekler tekrar eder, atkı her gece biraz büyür ve ilerlemeyi _görürsün_"
+    ],
+    "chute": "başlamak için bir yumak kalın yün ve kalın şişler"
    }
   },
   {
@@ -394,6 +436,33 @@
      "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
     ],
     "chute": "izaberi jednu salu i ostani dok ti ne dosadi"
+   },
+   "cs": {
+    "nom": "muzeum za chladného dne",
+    "accroche": "teplé sály, _žádný spěch_, _jeden obraz_",
+    "colonne": [
+     "zima je nejlepší čas pomalu procházet galerií a zastavit se, kde tě něco zaujme",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "vyber si jeden sál a zůstaň, dokud tě to nepřestane bavit"
+   },
+   "lv": {
+    "nom": "muzejs aukstā dienā",
+    "accroche": "siltas zāles, _bez steigas_, _viena glezna_",
+    "colonne": [
+     "ziema ir labākais laiks lēnām klīst pa galeriju un apstāties, kur kas piesaista skatienu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "izvēlies vienu zāli un paliec, līdz apnīk"
+   },
+   "tr": {
+    "nom": "soğuk bir günde müze",
+    "accroche": "sıcak salonlar, _acele yok_, _tek tablo_",
+    "colonne": [
+     "kış, bir galeride yavaşça dolaşıp gözüne çarpan yerde durmak için en iyi zaman",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir salon seç, sıkılana kadar kal"
    }
   },
   {
@@ -481,6 +550,30 @@
      "oči stalno traže jedan oblik ili boju, pa se rasut um zaključa na _jedan zadatak_"
     ],
     "chute": "počni sa 500 delova, ne 2000"
+   },
+   "cs": {
+    "nom": "puzzle",
+    "accroche": "každý dílek je _malá výhra_",
+    "colonne": [
+     "oči hledají jeden tvar nebo barvu, takže roztěkaný mozek se chytí _jedné práce_"
+    ],
+    "chute": "začni s 500 dílky, ne s 2000"
+   },
+   "lv": {
+    "nom": "puzles",
+    "accroche": "katrs gabaliņš ir _maza uzvara_",
+    "colonne": [
+     "acis meklē vienu formu vai krāsu, un izkliedētas smadzenes pieķeras _vienam darbam_"
+    ],
+    "chute": "sāc ar 500 gabaliņiem, ne 2000"
+   },
+   "tr": {
+    "nom": "yapboz",
+    "accroche": "her parça _küçük bir zafer_",
+    "colonne": [
+     "gözlerin tek bir şekli ya da rengi arar, dağınık beynin _tek bir işe_ kilitlenir"
+    ],
+    "chute": "2000 değil, 500 parçayla başla"
    }
   },
   {
@@ -568,6 +661,30 @@
      "ravnoteža traži svu tvoju pažnju, a svaki krug na nogama je mala _pobeda_ za mozak"
     ],
     "chute": "većina klizališta iznajmljuje klizaljke na sat"
+   },
+   "cs": {
+    "nom": "bruslení",
+    "accroche": "na ledě se do telefonu _nepodíváš_",
+    "colonne": [
+     "rovnováha chce celou tvou pozornost a každé kolo bez pádu je pro mozek malá _výhra_"
+    ],
+    "chute": "většina kluzišť půjčuje brusle na hodinu"
+   },
+   "lv": {
+    "nom": "slidošana",
+    "accroche": "uz ledus telefonā _nevari_ skatīties",
+    "colonne": [
+     "līdzsvars prasa visu uzmanību, un katrs aplis bez kritiena ir maza _uzvara_ smadzenēm"
+    ],
+    "chute": "lielākā daļa slidotavu iznomā slidas uz stundu"
+   },
+   "tr": {
+    "nom": "buz pateni",
+    "accroche": "buzda telefonuna _bakamazsın_",
+    "colonne": [
+     "denge tüm dikkatini ister, düşmeden attığın her tur beynin için küçük bir _zafer_"
+    ],
+    "chute": "çoğu pist saatlik paten kiralar"
    }
   }
  ]

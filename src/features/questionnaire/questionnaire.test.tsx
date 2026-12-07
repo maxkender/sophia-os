@@ -8,7 +8,8 @@ vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), .
 
 import { PageQuestionnaire } from "./PageQuestionnaire";
 import { versCsv } from "./PageQuestionnaires";
-import { colonnes, complet, dictionnaireAnglais, listePays, manquantes, paysOptions, type Reponses, SECTIONS, visible } from "./questions";
+import { lienQuestionnaire } from "./api";
+import { colonnes, complet, dictionnaireAnglais, listePays, manquantes, montantDollars, paysOptions, type Reponses, SECTIONS, visible } from "./questions";
 import { remplir } from "./textes";
 
 /** Une réponse à chaque question obligatoire (choix : la 1re option ; textes : assez longs). */
@@ -74,6 +75,18 @@ describe("Questionnaire (15/11)", () => {
     expect(derniere[2].reponses).toMatchObject({ niveau_langue: "Native", pays: "France" });
   });
 
+  it("05/12 : 2e vague, le lien du pop-up porte le bonus (?b=3) ; le merci prend le montant rendu par le serveur", async () => {
+    const { unmount } = rendu("/questionnaire/top-posters?b=3");
+    expect(screen.getByTestId("accroche-bonus")).toHaveTextContent("Hey! You'll get a $3 bonus for answering this (about 5 minutes).");
+    unmount();
+    const base = { identite: { nom: "Ana T.", email: "ana@example.com", tiktok: "ana" }, reponses: toutRepondu(), captures: { capture_temps: ["p/1.png"] }, ecran: SECTIONS.length, termine: false };
+    localStorage.setItem("questionnaire:top-posters:brouillon", JSON.stringify(base));
+    a.sauverReponses.mockResolvedValue({ ok: true, bonus_lundi: "2026-12-07", bonus_montant: 3 });
+    rendu();
+    fireEvent.click(screen.getByTestId("suivant"));
+    expect(await screen.findByTestId("merci-bonus")).toHaveTextContent("Thanks! Your $3 bonus will be added to your next payment.");
+  });
+
   it("« Do the star survey » en test (?test=1) : bandeau, rien n'est enregistré", async () => {
     rendu("/questionnaire/top-posters?test=1");
     expect(screen.getByTestId("mode-test")).toHaveTextContent("nothing is saved");
@@ -114,8 +127,17 @@ describe("Questionnaire (15/11)", () => {
 
   it("20/11 : textes à traduire (clés), variables, pays dans la langue du posteur", () => {
     const d = dictionnaireAnglais();
-    expect(d["ui.popup_titre"]).toBe("Hey! You'll get a $5 bonus for answering this (about 5 minutes).");
-    expect(d["ui.merci_bonus"]).toBe("Thanks! Your $5 bonus will be added to your payment on Monday {date}.");
+    // 05/12 : le montant est une variable (celui du pop-up) ; le pop-up demande d'abord.
+    expect(d["ui.popup_titre"]).toBe("Would you like to answer a short questionnaire? You'll get {montant} when you finish it.");
+    expect(d["ui.accroche"]).toBe("Hey! You'll get a {montant} bonus for answering this (about 5 minutes).");
+    expect(d["ui.merci_bonus"]).toBe("Thanks! Your {montant} bonus will be added to your next payment.");
+    expect(remplir(d["ui.popup_titre"]!, { montant: montantDollars(3) })).toBe(
+      "Would you like to answer a short questionnaire? You'll get $3 when you finish it.",
+    );
+    expect(montantDollars(undefined)).toBe("$5");
+    expect(montantDollars("2.5")).toBe("$2.50");
+    expect(montantDollars("abc")).toBe("$5");
+    expect(lienQuestionnaire("top-posters", "https://x.y", "fr", { t: "j", bonus: 3 })).toBe("https://x.y/questionnaire/top-posters?lang=fr&t=j&b=3");
     expect(d["s.routine"]).toBe("Your daily posting routine");
     expect(d["a.montage"]).toContain("which app you use".replace("which", "Which"));
     expect(d["o.duree_post.0"]).toBe("Less than 5 min");
@@ -136,7 +158,7 @@ describe("Questionnaire (15/11)", () => {
     localStorage.setItem("questionnaire:top-posters:brouillon", JSON.stringify({ ...base, captures: { capture_temps: ["p/1.png"] } }));
     rendu();
     fireEvent.click(screen.getByTestId("suivant"));
-    expect(await screen.findByTestId("merci-bonus")).toHaveTextContent("Thanks! Your $5 bonus will be added to your payment on Monday 23 November.");
+    expect(await screen.findByTestId("merci-bonus")).toHaveTextContent("Thanks! Your $5 bonus will be added to your next payment.");
     const appel = a.sauverReponses.mock.calls.at(-1)!;
     expect(appel[3]).toBe(true);
   });

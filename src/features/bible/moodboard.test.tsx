@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
+import type { PodzModeles } from "./api";
 import type { CarteLabel, CompteBible } from "./moodboard";
 import type { Proposition } from "./propositions";
 import type { DonneesSources, SourceBible } from "./sources";
@@ -27,6 +28,11 @@ const sujets = vi.hoisted(() => ({
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...sujets }));
 const suivi = vi.hoisted(() => ({ lireSuiviImport: vi.fn(async () => ({ suivis: [], journalDisponible: true, lu: Date.now() })) }));
 vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiviImport")>()), ...suivi }));
+// Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.
+const modeles = vi.hoisted(() => ({
+  lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn(), lireLabelsCentPodz: vi.fn(async (): Promise<string[]> => []),
+}));
+vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
 
 import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
 import { DialogueAjout } from "./DialoguesBible";
@@ -128,6 +134,7 @@ describe("page Bible", () => {
     api.changerEtape.mockResolvedValue(undefined);
     src.lireSources.mockResolvedValue(donnees());
     prop.lirePropositions.mockResolvedValue([]);
+    modeles.lireModelesPodz.mockResolvedValue([]);
   });
 
   it("« Propositions » : les cartes d'un sujet de recherche sont dans le cadre de ce sujet, les recherches libres dessous", async () => {
@@ -160,7 +167,7 @@ describe("page Bible", () => {
       proposition({ id: "p3", handle: "mis.de.cote", statut: "plus_tard", note: "à revoir en décembre", creeLe: "2026-11-15T10:00:00Z" }),
       proposition({ id: "p4", handle: "deja.la", creeLe: "2026-11-15T11:00:00Z", score: 40 }),
     ]);
-    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b9", handle: "encantre", deja: false });
+    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b9", handle: "encantre", deja: false, miniatures: "ok" });
     prop.deciderProposition.mockResolvedValue(undefined);
     rendre();
     await screen.findByRole("tab", { name: /Propositions 4/ });
@@ -186,9 +193,11 @@ describe("page Bible", () => {
     expect(screen.getByText(/@deja\.la/).closest("[data-proposition]")).toHaveTextContent("déjà dans la Bible");
 
     fireEvent.click(within(tuile).getByRole("button", { name: "À importer" }));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", undefined));
-    // Ses 3 derniers TikToks arrivent ensuite, comme pour un compte ajouté à la main.
-    await waitFor(() => expect(api.rafraichirMiniatures).toHaveBeenCalledWith("b9"));
+    // 7/12 (Max) : « À importer », c'est TOUJOURS sans label.
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", null));
+    // Ses miniatures l'ont suivi (« ok ») : rien n'est relevé, les images ne rechargent pas.
+    await new Promise((r) => setTimeout(r, 20));
+    expect(api.rafraichirMiniatures).not.toHaveBeenCalled();
     // « Prochain batch » : on choisit d'abord le label. Un concept n'en a pas : rien n'est présélectionné.
     fireEvent.click(within(deCote).getByRole("button", { name: "Prochain batch" }));
     expect(await screen.findByRole("heading", { name: "Envoyer dans le prochain batch" })).toBeInTheDocument();
@@ -451,6 +460,27 @@ describe("page Bible", () => {
     expect(screen.getByLabelText("Langue de @pret.sans.langue")).toHaveValue("");
   });
 
+  it("0996 : « Importer » sur une tuile d'un label 100 % podz : pas de fenêtre, le compte devient un compte modèle du podz", async () => {
+    modeles.lireModelesPodz.mockResolvedValue([{ slug: "remakes_corpse", nom: "Remakes @corpseprize (Sophia + Artura)", modeles: ["corpseprize"], label_id: "L1" }]);
+    modeles.lireLabelsCentPodz.mockResolvedValue(["L1"]);
+    try {
+      api.lireComptes.mockResolvedValue([compte({ id: "c2", handle: "anngela830", label_propose_id: "k3", langue: "es" })]);
+      api.lancerBatch.mockResolvedValue([{ id: "c2", handle: "anngela830", statut: "modele", pod: "remakes_corpse", pod_nom: "Remakes @corpseprize (Sophia + Artura)" }]);
+      rendre();
+      const tuile = (await screen.findByText(/anngela830/)).closest("[data-compte]") as HTMLElement;
+      const bouton = await within(tuile).findByRole("button", { name: "Importer" });
+      await waitFor(() => expect(bouton).toHaveAttribute("title", expect.stringContaining("compte modèle du podz « Remakes @corpseprize (Sophia + Artura) »")));
+      fireEvent.click(bouton);
+      // Rien à choisir : le compte part tout de suite au podz, et la base refusera plutôt que d'importer.
+      await waitFor(() => expect(api.lancerBatch).toHaveBeenCalledWith([{ id: "c2", langue: "es", podz_seulement: true }]));
+      expect(screen.queryByLabelText("Langue de @anngela830")).toBeNull();
+      expect(await screen.findByText(/@anngela830 est maintenant un compte modèle du podz « Remakes @corpseprize \(Sophia \+ Artura\) »/)).toBeInTheDocument();
+    } finally {
+      modeles.lireModelesPodz.mockResolvedValue([]);
+      modeles.lireLabelsCentPodz.mockResolvedValue([]);
+    }
+  });
+
   it("actions groupées : on coche des tuiles ou tout un label, puis étape, label, import ou corbeille d'un coup", async () => {
     api.lireComptes.mockResolvedValue([
       compte({ id: "c1", handle: "un.run" }),
@@ -615,6 +645,38 @@ describe("page Bible", () => {
     fireEvent.change(screen.getByLabelText("Rechercher"), { target: { value: "etude" } });
     expect(screen.getByText("@etude")).toBeInTheDocument();
     expect(screen.queryByText("@chiara")).toBeNull();
+  });
+
+  it("comptes modèles des podz : la tuile dit de quels podz son compte est le modèle ; « Compte modèle d'un podz… » dans son menu ; « Comptes modèles » en haut", async () => {
+    let base: PodzModeles[] = [
+      { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["compte.un"] },
+      { slug: "remakes_kaja", nom: "Remakes @kaja.learn (Sophia)", modeles: ["kaja.learn", "compte.un"] },
+    ];
+    modeles.lireModelesPodz.mockImplementation(async () => base);
+    modeles.changerModelePodz.mockImplementation(async (pod: string, c: string) => {
+      base = base.map((p) => (p.slug === pod ? { ...p, modeles: [...p.modeles, c] } : p));
+      return base.find((p) => p.slug === pod)!.modeles;
+    });
+    api.lireComptes.mockResolvedValue([compte({}), compte({ id: "c2", handle: "compte.deux" })]);
+    rendre();
+    expect(await screen.findByTestId("modele-compte.un")).toHaveTextContent("modèle de Remakes @fathom0g (Sophia), Remakes @kaja.learn (Sophia)");
+    expect(screen.queryByTestId("modele-compte.deux")).toBeNull();
+
+    const tuile = screen.getByText(/compte\.deux/).closest("[data-compte]") as HTMLElement;
+    fireEvent.click(dansMenu(tuile, "Compte modèle d'un podz…"));
+    const fenetre = await screen.findByRole("dialog");
+    expect(within(fenetre).getByRole("heading", { name: "Compte modèle d'un podz" })).toBeInTheDocument();
+    fireEvent.change(within(fenetre).getByLabelText("Podz"), { target: { value: "remakes_kaja" } });
+    fireEvent.click(within(fenetre).getByRole("button", { name: "Ajouter" }));
+    await waitFor(() => expect(modeles.changerModelePodz).toHaveBeenCalledWith("remakes_kaja", "compte.deux", "ajouter"));
+    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts seront relevés en entier au relevé suivant.");
+    expect(await screen.findByTestId("modele-compte.deux")).toHaveTextContent("modèle de Remakes @kaja.learn (Sophia)");
+    await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
+
+    fireEvent.click(screen.getByRole("button", { name: "Comptes modèles" }));
+    const liste = await screen.findByTestId("modeles-podz");
+    expect([...liste.querySelectorAll<HTMLElement>("[data-podz]")].map((l) => l.dataset.podz)).toEqual(["remakes_fathom", "remakes_kaja"]);
+    expect(within(liste.querySelector<HTMLElement>('[data-podz="remakes_kaja"]')!).getAllByRole("link").map((a) => a.textContent)).toEqual(["@kaja.learn", "@compte.un", "@compte.deux"]);
   });
 
   it("« Fusionner » verse un label dans un autre (même déjà créé), confirmé avant, et s'annule depuis le message", async () => {

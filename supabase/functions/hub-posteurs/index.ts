@@ -37,6 +37,8 @@
  *       Idempotent sur `hub_id` : un rejeu renvoie `existed: true` et, si le
  *       poster ne s'est jamais connecté, un mot de passe neuf remis et renvoyé (sinon
  *       `password: null`, `deja_connecte: true`).
+ *       04/12 : une recrue Mellow (hors US) est invitée sur Mellow juste après,
+ *       en arrière-plan (fonction mellow, « inviter_recrue » ; jamais bloquant).
  *   { action: "posts_semaine", profile_ids, lundi }
  *       Prévus / publiés / manqués de la semaine par poster (paie du site).
  *   { action: "stats_pays" }
@@ -94,10 +96,12 @@ import {
   resoudreAffectationSite,
   secretValide,
   zoneEtTarifSignes,
+  canalPaieRecrue,
 } from "../_shared/hub_posteurs.ts";
 import { actionPourJournal, appelReussi, erreurPourJournal } from "../_shared/hub_pont.ts";
 import { lireParLots, lireTout } from "../_shared/lots.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
+import { inviterSurMellow, lancerInvitationMellow } from "../_shared/mellow_invitation.ts";
 import { aujourdhuiParis, corsHeaders, estSecretCron, json, messageErreur, secretCron, serviceClient } from "../_shared/supabase.ts";
 
 const VERSION = "2026-11-10-ruul-p1";
@@ -512,12 +516,16 @@ async function creerPosteur(supabase: Supabase, body: any): Promise<Response> {
   // ceux du pays dans l'OS à cette heure) : un changement de zone plus tard (États-Unis à 30 $) ne touche que les
   // nouvelles recrues. Zones lues dans zones_paie (A, B, C, US…), plus de liste en dur.
   const signes = zoneEtTarifSignes(body, affectation.zone, tarifsZones);
+  // 03/12 (Max) : Mellow pour tous les pays, sauf les États-Unis (Ruul). Un posteur Mellow n'entre pas dans la liste
+  // « à ajouter sur Ruul » (ruul_statut laissé vide) ; son invitation Mellow part de la fonction `mellow`. L'email de
+  // paie donné à la signature reste gardé dans ruul_email (la seule colonne d'email de paie du profil).
+  const canal = canalPaieRecrue(pays);
   const { error: errProfil } = await supabase
     .from("profiles")
     .update({
       manager_id: rattachement.id,
-      canal_paie: "ruul",
-      ruul_statut: "a_ajouter",
+      canal_paie: canal,
+      ...(canal === "ruul" ? { ruul_statut: "a_ajouter" } : {}),
       ruul_email: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailRuul) ? emailRuul : null,
       ruul_zone: signes.zone,
       ruul_tarif_semaine: signes.tarif,
@@ -532,6 +540,16 @@ async function creerPosteur(supabase: Supabase, body: any): Promise<Response> {
     p_email: String(body.email_perso ?? ""), p_ref: body.ref ? String(body.ref) : null, p_recrue: cree.userId,
   });
   if (errParrain) console.error("parrainage_rapprocher", errParrain.message);
+
+  // 04/12 (Max) : une recrue Mellow est invitée sur Mellow tout de suite (fonction mellow, « inviter_recrue »), sans
+  // attendre le passage quotidien. En arrière-plan : jamais bloquant, une erreur est seulement notée dans les journaux.
+  if (inviterSurMellow(canal)) {
+    const invitation = secretCron()
+      .then((secret) => lancerInvitationMellow(cree.userId, { url: Deno.env.get("SUPABASE_URL"), secret }))
+      .catch((e) => console.error("[hub-posteurs] invitation Mellow", messageErreur(e)));
+    // deno-lint-ignore no-explicit-any
+    (globalThis as any).EdgeRuntime?.waitUntil?.(invitation);
+  }
 
   return json({
     ok: true,

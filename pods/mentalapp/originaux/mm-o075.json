@@ -1,0 +1,864 @@
+{
+ "id": "mm-o075",
+ "titre": "tier list of Dopamine hits",
+ "position_app": 2,
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9f779280-e053-4e8b-8d65-2edb702907ac",
+ "legendes": {
+  "en": "dopamine hits, ranked by what they leave you with #dopamine #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "les shoots de dopamine, classés selon ce qu’ils te laissent #dopamine #mentalmaxxing #tierlist #developpementpersonnel",
+  "it": "scariche di dopamina, in base a cosa ti lasciano #dopamina #mentalmaxxing #tierlist #crescitapersonale",
+  "tr": "dopamin vuruşları, sana ne bıraktığına göre #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
+  "de": "Dopamin-Kicks, danach gerankt, was sie dir lassen #dopamin #mentalmaxxing #tierlist #selbstverbesserung",
+  "es": "chutes de dopamina, según lo que te dejan #dopamina #mentalmaxxing #tierlist #superacionpersonal",
+  "hu": "dopaminlöketek, aszerint, mit hagynak maguk után #dopamin #mentalmaxxing #tierlist #önfejlesztés",
+  "pl": "strzały dopaminy według tego, co po nich zostaje #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
+  "pt-BR": "doses de dopamina, pelo que deixam em você #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "ro": "doze de dopamină, clasate după ce-ți lasă #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
+  "sr": "dopamin hitovi, rangirani po tome šta ti ostave #dopamin #mentalmaxxing #tierlist #samorazvoj"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7695071104116870407/1",
+   "boite": [
+    260,
+    320,
+    560,
+    600
+   ]
+  },
+  "haut": {
+   "en": "tier list of",
+   "fr": "tier list des",
+   "it": "tier list delle",
+   "tr": "tier list:",
+   "de": "Tierlist der",
+   "es": "tier list de los",
+   "hu": "tier list:",
+   "pl": "tier list:",
+   "pt-BR": "tier list das",
+   "ro": "tier list cu",
+   "sr": "tier lista"
+  },
+  "gros": {
+   "en": "Dopamine",
+   "fr": "shoots de",
+   "it": "scariche di",
+   "tr": "dopamin",
+   "de": "Dopamin-",
+   "es": "chutes de",
+   "hu": "dopamin",
+   "pl": "strzały",
+   "pt-BR": "doses de",
+   "ro": "doze de",
+   "sr": "Dopamin"
+  },
+  "bas": {
+   "en": "hits",
+   "fr": "dopamine",
+   "it": "dopamina",
+   "tr": "vuruşları",
+   "de": "Kicks",
+   "es": "dopamina",
+   "hu": "löketek",
+   "pl": "dopaminy",
+   "pt-BR": "dopamina",
+   "ro": "dopamină",
+   "sr": "hitova"
+  },
+  "edition": {
+   "en": "earned edition",
+   "fr": "édition méritée",
+   "it": "edizione meritata",
+   "tr": "hak edilmiş sürüm",
+   "de": "verdiente Edition",
+   "es": "edición ganada",
+   "hu": "kiérdemelt kiadás",
+   "pl": "edycja zasłużona",
+   "pt-BR": "edição merecida",
+   "ro": "ediția meritată",
+   "sr": "zasluženo izdanje"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7697820355800370448/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "it": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "tr": {
+    "image": {
+     "src": "7692474077684059400/1",
+     "boite": [
+      290,
+      430,
+      520,
+      500
+     ]
+    },
+    "mise": "classique"
+   },
+   "de": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "es": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "hu": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "classique"
+   },
+   "pl": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7692811167261248775/1",
+     "boite": [
+      134,
+      280,
+      746,
+      588
+     ]
+    },
+    "mise": "collage"
+   },
+   "ro": {
+    "image": {
+     "src": "7698939556371975431/7",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7698939556371975431/4",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "be honest",
+  "fr": "sois honnête",
+  "it": "sii onesto",
+  "tr": "dürüst ol",
+  "de": "sei ehrlich",
+  "es": "sé honesto",
+  "hu": "légy őszinte",
+  "pl": "bądź szczery",
+  "pt-BR": "seja sincero",
+  "ro": "fii sincer",
+  "sr": "budi iskren"
+ },
+ "pied": {
+  "en": "which one did you get today?",
+  "fr": "t’as eu lequel aujourd’hui ?",
+  "it": "quale hai avuto oggi?",
+  "tr": "bugün hangisini aldın?",
+  "de": "welchen hattest du heute?",
+  "es": "¿cuál tuviste hoy?",
+  "hu": "ma melyik volt meg?",
+  "pl": "który miałeś dziś?",
+  "pt-BR": "qual você teve hoje?",
+  "ro": "ce doză ai prins azi?",
+  "sr": "koji si dobio danas?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "earned, lasts",
+    "fr": "mérité, durable",
+    "it": "meritato, dura",
+    "tr": "hak edilmiş, kalıcı",
+    "de": "verdient, bleibt",
+    "es": "ganado, dura",
+    "hu": "kiérdemelt, tartós",
+    "pl": "zasłużone, trwałe",
+    "pt-BR": "merecido, dura",
+    "ro": "meritat, durează",
+    "sr": "zasluženo, traje"
+   },
+   "cases": [
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "finishing|what you start",
+      "fr": "finir ce que|tu commences",
+      "it": "finire quello|che inizi",
+      "tr": "başladığını|bitirmek",
+      "de": "beenden, was|du anfängst",
+      "es": "terminar lo que|empiezas",
+      "hu": "befejezni,|amit elkezdesz",
+      "pl": "kończenie|tego, co zaczynasz",
+      "pt-BR": "terminar o que|você começa",
+      "ro": "să termini|ce începi",
+      "sr": "završiti|što počneš"
+     }
+    },
+    {
+     "app": true
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      596,
+      552,
+      92,
+      96
+     ],
+     "t": {
+      "en": "a day|in nature",
+      "fr": "une journée|dans la nature",
+      "it": "una giornata|nella natura",
+      "tr": "doğada|bir gün",
+      "de": "ein tag in|der natur",
+      "es": "un día en|la naturaleza",
+      "hu": "egy nap|a szabadban",
+      "pl": "dzień|w naturze",
+      "pt-BR": "um dia na|natureza",
+      "ro": "o zi|în natură",
+      "sr": "dan|u prirodi"
+     }
+    },
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      880,
+      1092,
+      120,
+      125
+     ],
+     "t": {
+      "en": "mastering|a skill",
+      "fr": "maîtriser|un truc",
+      "it": "padroneggiare|una skill",
+      "tr": "bir beceride|ustalaşmak",
+      "de": "einen skill|meistern",
+      "es": "dominar|una habilidad",
+      "hu": "profi lenni|valamiben",
+      "pl": "opanować|umiejętność",
+      "pt-BR": "dominar uma|habilidade",
+      "ro": "să stăpânești|un skill",
+      "sr": "savladati|veštinu"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "strong",
+    "fr": "fort",
+    "it": "forte",
+    "tr": "güçlü",
+    "de": "stark",
+    "es": "fuerte",
+    "hu": "erős",
+    "pl": "mocne",
+    "pt-BR": "forte",
+    "ro": "puternic",
+    "sr": "jako"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      55,
+      360,
+      185,
+      155
+     ],
+     "t": {
+      "en": "morning|sunlight",
+      "fr": "soleil|du matin",
+      "it": "sole del|mattino",
+      "tr": "sabah|güneşi",
+      "de": "Morgen-|sonne",
+      "es": "sol de|la mañana",
+      "hu": "reggeli|napfény",
+      "pl": "poranne|słońce",
+      "pt-BR": "sol|da manhã",
+      "ro": "soare|de dimineață",
+      "sr": "jutarnje|sunce"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      695,
+      236,
+      114,
+      152
+     ],
+     "t": {
+      "en": "cold water|on your face",
+      "fr": "eau froide|sur le visage",
+      "it": "acqua fredda|in faccia",
+      "tr": "yüzüne|soğuk su",
+      "de": "kaltes Wasser|ins Gesicht",
+      "es": "agua fría|en la cara",
+      "hu": "hideg víz|az arcodra",
+      "pl": "zimna woda|na twarz",
+      "pt-BR": "água fria|no rosto",
+      "ro": "apă rece|pe față",
+      "sr": "hladna voda|na lice"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "a game|of chess",
+      "fr": "une partie|d’échecs",
+      "it": "una partita|a scacchi",
+      "tr": "bir el|satranç",
+      "de": "eine Partie|Schach",
+      "es": "una partida|de ajedrez",
+      "hu": "egy parti|sakk",
+      "pl": "partia|szachów",
+      "pt-BR": "uma partida|de xadrez",
+      "ro": "o partidă|de șah",
+      "sr": "partija|šaha"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      592,
+      556,
+      122,
+      84
+     ],
+     "t": {
+      "en": "cooking|for friends",
+      "fr": "cuisiner|pour des potes",
+      "it": "cucinare|per gli amici",
+      "tr": "arkadaşlara|yemek",
+      "de": "für Freunde|kochen",
+      "es": "cocinar|para amigos",
+      "hu": "főzni|a haveroknak",
+      "pl": "gotowanie|dla znajomych",
+      "pt-BR": "cozinhar|pros amigos",
+      "ro": "gătit|pentru amici",
+      "sr": "kuvanje|za drugare"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "solid",
+    "fr": "solide",
+    "it": "solido",
+    "tr": "sağlam",
+    "de": "solide",
+    "es": "sólido",
+    "hu": "stabil",
+    "pl": "solidne",
+    "pt-BR": "sólido",
+    "ro": "solid",
+    "sr": "solidno"
+   },
+   "cases": [
+    {
+     "src": "7701153376846826760/1",
+     "boite": [
+      878,
+      905,
+      135,
+      95
+     ],
+     "t": {
+      "en": "a full|night of sleep",
+      "fr": "une vraie|nuit de sommeil",
+      "it": "una notte|intera di sonno",
+      "tr": "tam bir|gece uykusu",
+      "de": "eine volle|Nacht Schlaf",
+      "es": "una noche|completa",
+      "hu": "egy teljes|éjszakai alvás",
+      "pl": "przespana|cała noc",
+      "pt-BR": "uma noite|inteira de sono",
+      "ro": "somn bun|toată noaptea",
+      "sr": "cela noć|sna"
+     }
+    },
+    {
+     "src": "7687225533431565586/2",
+     "boite": [
+      265,
+      692,
+      112,
+      108
+     ],
+     "t": {
+      "en": "new album",
+      "fr": "nouvel album",
+      "it": "album nuovo",
+      "tr": "yeni albüm",
+      "de": "neues Album",
+      "es": "álbum nuevo",
+      "hu": "új album",
+      "pl": "nowy album",
+      "pt-BR": "álbum novo",
+      "ro": "album nou",
+      "sr": "novi album"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      439,
+      550,
+      100,
+      84
+     ],
+     "t": {
+      "en": "pet cuddles",
+      "fr": "câlins|à l’animal",
+      "it": "coccole|al gatto",
+      "tr": "kedi|sevmek",
+      "de": "Haustier|kuscheln",
+      "es": "mimos|a tu mascota",
+      "hu": "kisállat|simogatás",
+      "pl": "przytulanie|zwierzaka",
+      "pt-BR": "carinho|no pet",
+      "ro": "îmbrățișări|cu animalul",
+      "sr": "maženje ljubimca"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "a walk|after dinner",
+      "fr": "marcher|après manger",
+      "it": "camminare|dopo cena",
+      "tr": "yemekten|sonra yürüyüş",
+      "de": "spaziergang|nach dem essen",
+      "es": "caminar|tras cenar",
+      "hu": "séta|vacsora után",
+      "pl": "spacer|po kolacji",
+      "pt-BR": "caminhar|pós-janta",
+      "ro": "o plimbare|după cină",
+      "sr": "šetnja|posle večere"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "borrowed",
+    "fr": "emprunté",
+    "it": "in prestito",
+    "tr": "ödünç",
+    "de": "geliehen",
+    "es": "prestado",
+    "hu": "kölcsönvett",
+    "pl": "pożyczone",
+    "pt-BR": "emprestado",
+    "ro": "împrumutat",
+    "sr": "pozajmljeno"
+   },
+   "cases": [
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "one coffee",
+      "fr": "un seul café",
+      "it": "un solo caffè",
+      "tr": "tek kahve",
+      "de": "ein Kaffee",
+      "es": "un café",
+      "hu": "egy kávé",
+      "pl": "jedna kawa",
+      "pt-BR": "um café",
+      "ro": "o singură|cafea",
+      "sr": "jedna kafa"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "movie night",
+      "fr": "soirée film",
+      "it": "serata film",
+      "tr": "film gecesi",
+      "de": "Filmabend",
+      "es": "noche de peli",
+      "hu": "filmest",
+      "pl": "wieczór filmowy",
+      "pt-BR": "noite de filme",
+      "ro": "seară|de film",
+      "sr": "filmsko veče"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "online|shopping",
+      "fr": "shopping|en ligne",
+      "it": "shopping|online",
+      "tr": "online|alışveriş",
+      "de": "Online-|Shopping",
+      "es": "compras|online",
+      "hu": "online|vásárlás",
+      "pl": "zakupy|online",
+      "pt-BR": "compras|online",
+      "ro": "shopping|online",
+      "sr": "onlajn|kupovina"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "old playlists",
+      "fr": "vieilles|playlists",
+      "it": "vecchie|playlist",
+      "tr": "eski|playlistler",
+      "de": "alte Playlists",
+      "es": "playlists viejas",
+      "hu": "régi playlistek",
+      "pl": "stare playlisty",
+      "pt-BR": "playlists|antigas",
+      "ro": "playlisturi|vechi",
+      "sr": "stare plejliste"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "cheap",
+    "fr": "toc",
+    "it": "finto",
+    "tr": "ucuz",
+    "de": "billig",
+    "es": "barato",
+    "hu": "olcsó",
+    "pl": "tanie",
+    "pt-BR": "barato",
+    "ro": "ieftin",
+    "sr": "jeftino"
+   },
+   "cases": [
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "sugar rush",
+      "fr": "shoot de sucre",
+      "it": "picco di zuccheri",
+      "tr": "şeker patlaması",
+      "de": "Zuckerkick",
+      "es": "subidón de azúcar",
+      "hu": "cukorlöket",
+      "pl": "cukrowy|haj",
+      "pt-BR": "pico de|açúcar",
+      "ro": "val de zahăr",
+      "sr": "nalet šećera"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "likes on|your posts",
+      "fr": "les likes|sur tes posts",
+      "it": "like ai|tuoi post",
+      "tr": "paylaşımlarına|beğeni",
+      "de": "Likes auf|deine Posts",
+      "es": "likes en|tus posts",
+      "hu": "lájkok|a posztjaidon",
+      "pl": "lajki|pod postami",
+      "pt-BR": "likes nos|seus posts",
+      "ro": "like-uri|la postări",
+      "sr": "lajkovi na|objave"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "ranked games",
+      "fr": "parties|classées",
+      "it": "partite|classificate",
+      "tr": "dereceli|maçlar",
+      "de": "Ranked-Spiele",
+      "es": "partidas ranked",
+      "hu": "ranked meccsek",
+      "pl": "rankedy",
+      "pt-BR": "partidas|ranqueadas",
+      "ro": "meciuri|ranked",
+      "sr": "rankovane partije"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "youtube|in bed",
+      "fr": "youtube|au lit",
+      "it": "youtube|a letto",
+      "tr": "yatakta|youtube",
+      "de": "YouTube|im Bett",
+      "es": "youtube|en la cama",
+      "hu": "youtube|az ágyban",
+      "pl": "youtube|w łóżku",
+      "pt-BR": "youtube|na cama",
+      "ro": "youtube|în pat",
+      "sr": "youtube|u krevetu"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "drains you",
+   "fr": "te vide",
+   "it": "ti svuota",
+   "tr": "seni tüketir",
+   "de": "saugt dich aus",
+   "es": "te drena",
+   "hu": "lemerít",
+   "pl": "drenuje cię",
+   "pt-BR": "te esgota",
+   "ro": "te golește",
+   "sr": "isisava te"
+  },
+  "cases": [
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     421,
+     863,
+     91,
+     84
+    ],
+    "t": {
+     "en": "“just one reel”",
+     "fr": "« juste un reel »",
+     "it": "“solo un reel”",
+     "tr": "“sadece bir reel”",
+     "de": "„nur ein Reel“",
+     "es": "“solo un reel”",
+     "hu": "„csak egy reel”",
+     "pl": "„tylko jeden reel”",
+     "pt-BR": "“só um reel”",
+     "ro": "„doar un reel”",
+     "sr": "“samo jedan rils”"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     258,
+     1067,
+     100,
+     109
+    ],
+    "t": {
+     "en": "betting apps",
+     "fr": "applis de paris",
+     "it": "app di scommesse",
+     "tr": "bahis|uygulamaları",
+     "de": "Wett-Apps",
+     "es": "apps de apuestas",
+     "hu": "fogadási appok",
+     "pl": "bukmacherka",
+     "pt-BR": "apps de aposta",
+     "ro": "aplicații|de pariuri",
+     "sr": "kladionice"
+    }
+   },
+   {
+    "src": "7692811167261248775/2",
+    "boite": [
+     759,
+     856,
+     120,
+     96
+    ],
+    "t": {
+     "en": "gaming|till 2am",
+     "fr": "gaming|jusqu’à 2h",
+     "it": "gaming|fino alle 2",
+     "tr": "gece 2’ye|kadar oyun",
+     "de": "Gaming|bis 2 Uhr",
+     "es": "gaming|hasta las 2",
+     "hu": "gaming|hajnali 2-ig",
+     "pl": "granie|do 2 w nocy",
+     "pt-BR": "games|até as 2h",
+     "ro": "gaming|până la 2",
+     "sr": "gejming|do 2h"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton choix|(commente)",
+     "it": "la tua scelta|(commenta)",
+     "tr": "senin seçimin|(yorum yap)",
+     "de": "deine Wahl|(kommentiere)",
+     "es": "tu opción|(comenta)",
+     "hu": "a te tipped|(kommenteld)",
+     "pl": "twój typ|(skomentuj)",
+     "pt-BR": "sua opção|(comenta)",
+     "ro": "opțiunea ta|(comentează)",
+     "sr": "tvoja opcija|(komentar)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 19/11 : déclinaison G1 #1 de la boîte (parent mm-o021-s), titre mot pour mot, cases neuves, cta A bis (2e case du S+). Langues en, fr, it, tr ; couverture propre à chaque langue (en titre_haut cerveau coloré, fr classique chat gamer, it collage méditant bleu, tr classique homme qui tombe). Refusé le 19/11 (accroche_voisine avec les rattrapages du jour) : déposé le 20/11. Rattrapage du 21/11 : de, es, hu, pl, pt-BR. Rattrapage du 26/11 : ro (textes traduits par un sous-agent, relus sur la planche)."
+}

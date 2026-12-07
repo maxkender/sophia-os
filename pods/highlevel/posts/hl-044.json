@@ -1,0 +1,523 @@
+{
+  "id": "hl-044",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7686199268775939350",
+    "vues": 1400000,
+    "publie_le": "2026-09-16",
+    "accroche": "HOW TO GIVE A GIRL BUTTERFLIES."
+  },
+  "musique": {
+    "titre": "Les (Instrumental Slowed)",
+    "url": "https://www.tiktok.com/music/Les-Instrumental-Slowed-7601037808778708993"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO GIVE A GIRL BUTTERFLIES. » (1,4 M), conseils titrés. Accroche neuve « HOW TO SHOW HER YOU'RE SERIOUS. ». Carte Artura (3) : Frederic Edwin Church, Heart of the Andes (The Met 10481), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : exposé seul à New York en 1859, le tableau attirait des visiteurs payants, venus avec des jumelles de théâtre pour en voir les détails. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/church-andes.jpg": {
+      "musee": "The Met",
+      "id": "10481",
+      "titre": "Heart of the Andes",
+      "artiste": "Frederic Edwin Church",
+      "date": "1859",
+      "url": "https://www.metmuseum.org/art/collection/search/10481"
+    }
+  },
+  "titre": {
+    "en": "How to show her you're serious.",
+    "el": "Πώς να της δείξεις ότι το εννοείς.",
+    "es-419": "Cómo demostrarle que vas en serio.",
+    "it": "Come dimostrarle che fai sul serio.",
+    "hu": "Hogyan mutasd meg, hogy komolyan gondolod.",
+    "sr": "Kako da joj pokažeš da si ozbiljan.",
+    "pt-BR": "Como mostrar que você está falando sério.",
+    "sk": "Ako jej ukázať, že to myslíš vážne.",
+    "es": "Cómo demostrarle que vas en serio."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #relationships ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO SHOW HER\nYOU'RE SERIOUS."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΤΗΣ\nΔΕΙΞΕΙΣ ΟΤΙ\nΤΟ ΕΝΝΟΕΙΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO DEMOSTRARLE\nQUE VAS EN SERIO."
+      },
+      "it": {
+        "titre": "COME DIMOSTRARLE\nCHE FAI SUL SERIO."
+      },
+      "hu": {
+        "titre": "HOGYAN MUTASD\nMEG, HOGY\nKOMOLYAN\nGONDOLOD."
+      },
+      "sr": {
+        "titre": "KAKO DA JOJ\nPOKAŽEŠ DA\nSI OZBILJAN."
+      },
+      "pt-BR": {
+        "titre": "COMO MOSTRAR\nQUE VOCÊ\nESTÁ FALANDO\nSÉRIO."
+      },
+      "sk": {
+        "titre": "AKO JEJ\nUKÁZAŤ, ŽE TO\nMYSLÍŠ VÁŽNE."
+      },
+      "es": {
+        "titre": "CÓMO DEMOSTRARLE\nQUE VAS EN SERIO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Make time, not excuses.",
+        "paragraphes": [
+          "Busy is real.\nSo is priority."
+        ]
+      },
+      "el": {
+        "titre": "Βρες χρόνο, όχι δικαιολογίες.",
+        "paragraphes": [
+          "Η πίεση είναι αληθινή. Το ίδιο και οι προτεραιότητες."
+        ]
+      },
+      "es-419": {
+        "titre": "Haz tiempo, no excusas.",
+        "paragraphes": [
+          "Estar ocupado es real. Las prioridades también."
+        ]
+      },
+      "it": {
+        "titre": "Trova tempo, non scuse.",
+        "paragraphes": [
+          "Essere impegnati è vero. Anche le priorità."
+        ]
+      },
+      "hu": {
+        "titre": "Időt szakíts, ne kifogást.",
+        "paragraphes": [
+          "A sok dolog valós. A fontossági sorrend is."
+        ]
+      },
+      "sr": {
+        "titre": "Nađi vreme, ne izgovore.",
+        "paragraphes": [
+          "Zauzetost je stvarna. I prioriteti su."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Arrume tempo, não desculpas.",
+        "paragraphes": [
+          "Estar ocupado é real. Prioridade também."
+        ]
+      },
+      "sk": {
+        "titre": "Nájdi čas, nie výhovorky.",
+        "paragraphes": [
+          "Veľa práce je skutočné. Aj priority."
+        ]
+      },
+      "es": {
+        "titre": "Haz tiempo, no excusas.",
+        "paragraphes": [
+          "Estar ocupado es real. Las prioridades también."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Keep your word.",
+        "paragraphes": [
+          "Say 8, arrive at 8.",
+          "Small promises build big trust."
+        ]
+      },
+      "el": {
+        "titre": "Κράτα τον λόγο σου.",
+        "paragraphes": [
+          "Λες 8, έρχεσαι στις 8.",
+          "Οι μικρές υποσχέσεις χτίζουν μεγάλη εμπιστοσύνη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cumple tu palabra.",
+        "paragraphes": [
+          "Dices a las 8, llegas a las 8.",
+          "Las promesas pequeñas construyen mucha confianza."
+        ]
+      },
+      "it": {
+        "titre": "Mantieni la parola.",
+        "paragraphes": [
+          "Dici alle 8, arrivi alle 8.",
+          "Le piccole promesse creano grande fiducia."
+        ]
+      },
+      "hu": {
+        "titre": "Tartsd a szavad.",
+        "paragraphes": [
+          "Ha nyolcat mondasz, nyolcra ott vagy.",
+          "A kis ígéretekből lesz a nagy bizalom."
+        ]
+      },
+      "sr": {
+        "titre": "Drži reč.",
+        "paragraphes": [
+          "Kažeš u 8, dođeš u 8.",
+          "Mala obećanja grade veliko poverenje."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Cumpra o que diz.",
+        "paragraphes": [
+          "Falou 8, chegou às 8.",
+          "Pequenas promessas constroem muita confiança."
+        ]
+      },
+      "sk": {
+        "titre": "Dodrž slovo.",
+        "paragraphes": [
+          "Povieš o 8, prídeš o 8.",
+          "Malé sľuby budujú veľkú dôveru."
+        ]
+      },
+      "es": {
+        "titre": "Cumple tu palabra.",
+        "paragraphes": [
+          "Dices a las 8, llegas a las 8.",
+          "Las promesas pequeñas construyen mucha confianza."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/church-andes.jpg",
+      "en": {
+        "titre": "Share what you love.",
+        "avant": [
+          "When Church showed this in 1859,\npeople paid to see it and brought\nopera glasses for the details."
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Μοιράσου ό,τι αγαπάς.",
+        "avant": [
+          "Όταν ο Τσερτς τον έδειξε το 1859, ο κόσμος πλήρωνε για να τον δει, με κιάλια θεάτρου για τις λεπτομέρειες."
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Comparte lo que amas.",
+        "avant": [
+          "Cuando Church lo expuso en 1859, la gente pagaba por verlo y llevaba binoculares de teatro para los detalles."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Condividi ciò che ami.",
+        "avant": [
+          "Quando Church lo espose nel 1859, la gente pagava per vederlo e portava il binocolo da teatro per i dettagli."
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Oszd meg, amit szeretsz.",
+        "avant": [
+          "Amikor Church 1859-ben kiállította, fizettek a megtekintéséért, és színházi látcsővel nézték a részleteket."
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Podeli ono što voliš.",
+        "avant": [
+          "Kad ju je Čerč izložio 1859, ljudi su plaćali da je vide i nosili pozorišne dvoglede zbog detalja."
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Divida o que você ama.",
+        "avant": [
+          "Quando Church expôs este quadro em 1859, as pessoas pagavam pra ver e levavam binóculos de teatro pros detalhes."
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Zdieľaj, čo miluješ.",
+        "avant": [
+          "Keď ho Church v roku 1859 vystavil, ľudia platili, aby ho videli, a nosili si divadelné kukátka na detaily."
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Comparte lo que amas.",
+        "avant": [
+          "Cuando Church lo expuso en 1859, la gente pagaba por verlo y llevaba prismáticos de teatro para los detalles."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Talk about the future.",
+        "paragraphes": [
+          "Not marriage on date two.\nJust: “Next month, let's...”"
+        ]
+      },
+      "el": {
+        "titre": "Μίλα για το μέλλον.",
+        "paragraphes": [
+          "Όχι γάμος στο δεύτερο ραντεβού. Απλώς: «Τον άλλο μήνα, πάμε...»"
+        ]
+      },
+      "es-419": {
+        "titre": "Habla del futuro.",
+        "paragraphes": [
+          "No de boda en la segunda cita. Solo: “El mes que viene, vamos a...”"
+        ]
+      },
+      "it": {
+        "titre": "Parla del futuro.",
+        "paragraphes": [
+          "Non di matrimonio al secondo appuntamento. Solo: “Il mese prossimo andiamo...”"
+        ]
+      },
+      "hu": {
+        "titre": "Beszélj a jövőről.",
+        "paragraphes": [
+          "Nem esküvőről a második randin. Csak: „Jövő hónapban menjünk...”"
+        ]
+      },
+      "sr": {
+        "titre": "Pričaj o budućnosti.",
+        "paragraphes": [
+          "Ne o venčanju na drugom sastanku. Samo: „Sledećeg meseca, hajde da...”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Fale do futuro.",
+        "paragraphes": [
+          "Não de casamento no segundo encontro. Só: “Mês que vem, vamos...”"
+        ]
+      },
+      "sk": {
+        "titre": "Hovor o budúcnosti.",
+        "paragraphes": [
+          "Nie o svadbe na druhom rande. Len: „Budúci mesiac poďme...“"
+        ]
+      },
+      "es": {
+        "titre": "Habla del futuro.",
+        "paragraphes": [
+          "No de boda en la segunda cita. Solo: “El mes que viene, vamos a...”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Be the same man every day.",
+        "paragraphes": [
+          "Consistency is louder\nthan any big gesture."
+        ]
+      },
+      "el": {
+        "titre": "Να είσαι ο ίδιος κάθε μέρα.",
+        "paragraphes": [
+          "Η συνέπεια μιλά πιο δυνατά από κάθε μεγάλη χειρονομία."
+        ]
+      },
+      "es-419": {
+        "titre": "Sé el mismo hombre cada día.",
+        "paragraphes": [
+          "La constancia habla más fuerte que cualquier gran gesto."
+        ]
+      },
+      "it": {
+        "titre": "Sii lo stesso uomo ogni giorno.",
+        "paragraphes": [
+          "La costanza parla più forte di ogni grande gesto."
+        ]
+      },
+      "hu": {
+        "titre": "Légy minden nap ugyanaz a férfi.",
+        "paragraphes": [
+          "A kitartás hangosabb minden nagy gesztusnál."
+        ]
+      },
+      "sr": {
+        "titre": "Budi isti muškarac svaki dan.",
+        "paragraphes": [
+          "Doslednost govori glasnije od svakog velikog gesta."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Seja o mesmo homem todo dia.",
+        "paragraphes": [
+          "Constância fala mais alto que qualquer grande gesto."
+        ]
+      },
+      "sk": {
+        "titre": "Buď každý deň ten istý chlap.",
+        "paragraphes": [
+          "Stálosť hovorí hlasnejšie než akékoľvek veľké gesto."
+        ]
+      },
+      "es": {
+        "titre": "Sé el mismo hombre cada día.",
+        "paragraphes": [
+          "La constancia habla más fuerte que cualquier gran gesto."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Serious isn't heavy.\nIt's steady.",
+          "**A boy keeps it vague.**\n**A man makes it clear.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Σοβαρός δεν σημαίνει βαρύς. Σημαίνει σταθερός.",
+          "**Το αγόρι το αφήνει θολό.**\n**Ο άντρας το κάνει ξεκάθαρο.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Ir en serio no es ser pesado. Es ser constante.",
+          "**Un niño lo deja en el aire.**\n**Un hombre lo deja claro.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Fare sul serio non è essere pesanti. È essere costanti.",
+          "**Un ragazzino resta sul vago.**\n**Un uomo è chiaro.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A komolyság nem nehézség. Hanem kiszámíthatóság.",
+          "**A kisfiú homályban hagyja.**\n**A férfi egyértelművé teszi.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ozbiljno ne znači teško. Znači postojano.",
+          "**Dečak ostavlja nejasno.**\n**Muškarac kaže jasno.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Sério não é pesado. É constante.",
+          "**O garoto deixa no ar.**\n**O homem deixa claro.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Vážne neznamená ťažko. Znamená stálo.",
+          "**Chlapec to necháva nejasné.**\n**Muž to povie jasne.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Ir en serio no es ser pesado. Es ser constante.",
+          "**Un niño lo deja en el aire.**\n**Un hombre lo deja claro.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

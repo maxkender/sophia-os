@@ -1,0 +1,494 @@
+{
+  "id": "pg-004",
+  "format": "remake",
+  "type_bleo": "full_test",
+  "titre": {
+    "it": "11 abitudini da prendere prima dei 30 anni",
+    "en": "11 habits to build before 30",
+    "hu": "11 szokás, amit 30 előtt érdemes felvenni",
+    "sr": "11 navika koje treba steći pre 30. godine",
+    "pt-BR": "11 hábitos para criar antes dos 30",
+    "ro": "11 obiceiuri de format înainte de 30 de ani",
+    "tr": "30 yaşından önce edinmen gereken 11 alışkanlık"
+  },
+  "legendes": {
+    "it": "11 abitudini da prendere prima dei 30 anni 📖 quale hai già? #abitudini #disciplina #crescitapersonale #consigli",
+    "en": "11 habits to build before 30 📖 which one do you already have? #habits #discipline #selfgrowth #advice",
+    "hu": "11 szokás, amit 30 előtt érdemes felvenni 📖 melyik van már meg? #szokások #fegyelem #önfejlesztés #tanácsok",
+    "sr": "11 navika koje treba steći pre 30. godine 📖 koju već imaš? #navike #disciplina #samorazvoj #saveti",
+    "pt-BR": "11 hábitos para criar antes dos 30 📖 qual você já tem? #hábitos #disciplina #autodesenvolvimento #dicas",
+    "ro": "11 obiceiuri de format înainte de 30 de ani 📖 pe care îl ai deja? #obiceiuri #disciplină #dezvoltarepersonală #sfaturi",
+    "tr": "30 yaşından önce edinmen gereken 11 alışkanlık 📖 hangisi sende zaten var? #alışkanlıklar #disiplin #kişiselgelişim #tavsiyeler"
+  },
+  "musique": {
+    "titre": "timeless tape 1",
+    "url": "https://www.tiktok.com/music/timeless-tape-1-7446638911080679425"
+  },
+  "notes": "Full test du 06/12 (boîte vide ; le remake de « 3 anni in una casa di riposo » attend toujours ses slides, la veille Apify ayant été refusée le 03/12 : §5.2). Une autre famille que les « missioni » des pg-001 à 003, à sa façon (ses règles et sa « disciplina ») : « 11 abitudini da prendere prima dei 30 anni », écrite par nous, sans conseil de santé (ni sommeil, ni corps, ni alcool). Sans IA : ses 13 pages de papier gris (post 7709551392221908256). Slide 3 : la slide Sophia, « 2. Imparare una cosa nuova al giorno », la phrase vraie seule, sans logo ni capture (Adrien, 02/12). Montants dans la monnaie de la langue (2 €, $2, 600 forints, 200 dinars, R$ 10, 10 lei, 50 lira).",
+  "images": {
+    "images/source/7709551392221908256/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 1
+    },
+    "images/source/7709551392221908256/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 2
+    },
+    "images/source/7709551392221908256/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 3
+    },
+    "images/source/7709551392221908256/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 4
+    },
+    "images/source/7709551392221908256/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 5
+    },
+    "images/source/7709551392221908256/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 6
+    },
+    "images/source/7709551392221908256/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 7
+    },
+    "images/source/7709551392221908256/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 8
+    },
+    "images/source/7709551392221908256/9.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 9
+    },
+    "images/source/7709551392221908256/10.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 10
+    },
+    "images/source/7709551392221908256/11.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 11
+    },
+    "images/source/7709551392221908256/12.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 12
+    },
+    "images/source/7709551392221908256/13.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709551392221908256",
+      "slide": 13
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7709551392221908256/1.jpg",
+      "efface": [
+        [
+          88,
+          611,
+          703,
+          293
+        ]
+      ],
+      "bloc": {
+        "x": 106,
+        "y": 629,
+        "bas": 880,
+        "largeur": 707,
+        "taille": 56.7,
+        "pas": 1.18,
+        "para": 0,
+        "ancre": "centre"
+      },
+      "it": "**11 abitudini da prendere prima dei 30 anni** (dopo, cambiare diventa molto più difficile):",
+      "en": "**11 habits to build before 30** (after that, changing gets much harder):",
+      "hu": "**11 szokás, amit 30 előtt érdemes felvenni** (utána sokkal nehezebb változtatni):",
+      "sr": "**11 navika koje treba steći pre 30. godine** (posle toga, promena postaje mnogo teža):",
+      "pt-BR": "**11 hábitos para criar antes dos 30** (depois, mudar fica muito mais difícil):",
+      "ro": "**11 obiceiuri de format înainte de 30 de ani** (după, să te schimbi devine mult mai greu):",
+      "tr": "**30 yaşından önce edinmen gereken 11 alışkanlık** (sonrasında değişmek çok daha zor):"
+    },
+    {
+      "image": "images/source/7709551392221908256/2.jpg",
+      "efface": [
+        [
+          56,
+          423,
+          929,
+          639
+        ]
+      ],
+      "bloc": {
+        "x": 74,
+        "y": 441,
+        "bas": 1038,
+        "largeur": 933,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **1. Leggere 10 pagine ogni sera**\n\nNon un capitolo, non un’ora: 10 pagine.\n\nSembra niente.\n\nFanno più di 15 libri l’anno.\n\nA 30 anni avrai letto più di quasi tutti quelli che conosci.",
+      "en": "## **1. Read 10 pages every night**\n\nNot a chapter, not an hour: 10 pages.\n\nIt sounds like nothing.\n\nIt adds up to more than 15 books a year.\n\nBy 30 you’ll have read more than almost everyone you know.",
+      "hu": "## **1. Minden este 10 oldalt olvasni**\n\nNem egy fejezetet, nem egy órát: 10 oldalt.\n\nSemmiségnek tűnik.\n\nÉvente több mint 15 könyv lesz belőle.\n\n30 évesen többet olvastál, mint szinte bárki, akit ismersz.",
+      "sr": "## **1. Čitati 10 strana svake večeri**\n\nNe jedno poglavlje, ne jedan sat: 10 strana.\n\nDeluje kao ništa.\n\nTo je više od 15 knjiga godišnje.\n\nSa 30 ćeš biti pročitala više od skoro svih koje poznaješ.",
+      "pt-BR": "## **1. Ler 10 páginas toda noite**\n\nNão um capítulo, não uma hora: 10 páginas.\n\nParece nada.\n\nDá mais de 15 livros por ano.\n\nAos 30 você vai ter lido mais do que quase todo mundo que conhece.",
+      "ro": "## **1. Să citești 10 pagini în fiecare seară**\n\nNu un capitol, nu o oră: 10 pagini.\n\nPare nimic.\n\nÎnseamnă peste 15 cărți pe an.\n\nLa 30 de ani vei fi citit mai mult decât aproape toți cei pe care îi cunoști.",
+      "tr": "## **1. Her akşam 10 sayfa okumak**\n\nBir bölüm değil, bir saat değil: 10 sayfa.\n\nHiçbir şey gibi görünüyor.\n\nYılda 15’ten fazla kitap ediyor.\n\n30 yaşında tanıdığın neredeyse herkesten fazla okumuş olacaksın."
+    },
+    {
+      "image": "images/source/7709551392221908256/3.jpg",
+      "efface": [
+        [
+          100,
+          247,
+          930,
+          800
+        ]
+      ],
+      "bloc": {
+        "x": 118,
+        "y": 265,
+        "bas": 812,
+        "largeur": 880,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "haut",
+        "limite": 838
+      },
+      "sophia": {
+        "logo": [
+          118,
+          872,
+          148
+        ],
+        "nom": 63
+      },
+      "it": "## **2. Imparare una cosa nuova al giorno**\n\nUna sola, ma ogni giorno.\n\nIn un anno fanno 365 cose che prima non sapevi.\n\nIo lo faccio con l’app Sophia: brevi lezioni scritte da professori, e un quiz dopo ognuna. Dieci minuti al giorno.",
+      "en": "## **2. Learn one new thing a day**\n\nJust one, but every day, Sundays included.\n\nIn a year that’s 365 things you didn’t know before.\n\nI do it with the Sophia app: short lessons written by teachers, and a quiz after each one. Ten minutes a day.",
+      "hu": "## **2. Minden nap megtanulni valami újat**\n\nCsak egyet, de minden nap.\n\nEgy év alatt 365 új dolog.\n\nÉn a Sophia alkalmazással csinálom: tanárok által írt rövid leckék, és mindegyik után egy kvíz. Napi tíz perc.",
+      "sr": "## **2. Svakog dana naučiti nešto novo**\n\nSamo jednu stvar, ali svaki dan, i nedeljom.\n\nZa godinu dana to je 365 stvari koje ranije nisi znala.\n\nJa to radim u aplikaciji Sophia: kratke lekcije koje pišu profesori i kviz posle svake. Deset minuta dnevno.",
+      "pt-BR": "## **2. Aprender uma coisa nova por dia**\n\nSó uma, mas todo dia, domingo também.\n\nEm um ano são 365 coisas que você não sabia.\n\nEu faço isso com o app Sophia: aulas curtas escritas por professores e um quiz depois de cada uma. Dez minutos por dia.",
+      "ro": "## **2. Să înveți un lucru nou pe zi**\n\nUnul singur, dar în fiecare zi, și duminica.\n\nÎntr-un an sunt 365 de lucruri pe care nu le știai.\n\nEu fac asta cu aplicația Sophia: lecții scurte scrise de profesori și un quiz după fiecare. Zece minute pe zi.",
+      "tr": "## **2. Her gün yeni bir şey öğrenmek**\n\nSadece bir tane, ama her gün, pazar dahil.\n\nBir yılda önceden bilmediğin 365 şey eder.\n\nBen bunu Sophia uygulamasıyla yapıyorum: öğretmenlerin yazdığı kısa dersler ve her dersten sonra bir test. Günde on dakika."
+    },
+    {
+      "image": "images/source/7709551392221908256/4.jpg",
+      "efface": [
+        [
+          101,
+          396,
+          906,
+          651
+        ]
+      ],
+      "bloc": {
+        "x": 119,
+        "y": 414,
+        "bas": 1023,
+        "largeur": 910,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **3. Mettere da parte il 10% di ogni stipendio**\n\nIl giorno stesso in cui arriva, non a fine mese.\n\nPrima di pagare qualunque altra cosa.\n\nI primi mesi ti sembrerà impossibile.\n\nA 30 anni sarai l’unica a non avere paura degli imprevisti.",
+      "en": "## **3. Save 10% of every paycheck**\n\nThe day it arrives, not at the end of the month.\n\nBefore you pay for anything else.\n\nThe first months it will feel impossible.\n\nBy 30 you’ll be the only one not scared of surprises.",
+      "hu": "## **3. Minden fizetés 10%-át félretenni**\n\nAznap, amikor megjön, nem a hónap végén.\n\nMielőtt bármi mást kifizetnél.\n\nAz első hónapokban lehetetlennek tűnik.\n\n30 évesen te leszel az egyetlen, aki nem fél a váratlan kiadásoktól.",
+      "sr": "## **3. Odvajati 10% od svake plate**\n\nIstog dana kad stigne, ne na kraju meseca.\n\nPre nego što platiš bilo šta drugo.\n\nPrvih meseci će ti delovati nemoguće.\n\nSa 30 ćeš biti jedina koja se ne plaši nepredviđenih troškova.",
+      "pt-BR": "## **3. Guardar 10% de cada salário**\n\nNo dia em que cai, não no fim do mês.\n\nAntes de pagar qualquer outra coisa.\n\nNos primeiros meses vai parecer impossível.\n\nAos 30 você vai ser a única sem medo de imprevistos.",
+      "ro": "## **3. Să pui deoparte 10% din fiecare salariu**\n\nÎn ziua în care vine, nu la final de lună.\n\nÎnainte să plătești orice altceva.\n\nÎn primele luni o să ți se pară imposibil.\n\nLa 30 de ani vei fi singura care nu se teme de neprevăzut.",
+      "tr": "## **3. Her maaşın %10’unu kenara koymak**\n\nYattığı gün, ay sonunda değil.\n\nBaşka hiçbir şeyi ödemeden önce.\n\nİlk aylarda imkânsız gelecek.\n\n30 yaşında beklenmedik masraflardan korkmayan tek kişi sen olacaksın."
+    },
+    {
+      "image": "images/source/7709551392221908256/5.jpg",
+      "efface": [
+        [
+          41,
+          420,
+          973,
+          592
+        ]
+      ],
+      "bloc": {
+        "x": 59,
+        "y": 438,
+        "bas": 988,
+        "largeur": 977,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **4. Dire di no senza giustificarti**\n\n«No, grazie.» Punto.\n\nNiente scuse inventate, niente «magari un’altra volta».\n\nLe prime volte ti sentirai cattiva.\n\nPoi ti accorgerai di quanto tempo ti restituisce.",
+      "en": "## **4. Say no without explaining yourself**\n\n“No, thanks.” Period.\n\nNo made-up excuses, no “maybe next time.”\n\nThe first few times you’ll feel mean.\n\nThen you’ll notice how much time it gives you back.",
+      "hu": "## **4. Nemet mondani magyarázkodás nélkül**\n\n„Nem, köszönöm.” Pont.\n\nSemmi kitalált kifogás, semmi „talán majd máskor”.\n\nAz első néhány alkalommal gonosznak érzed magad.\n\nAztán észreveszed, mennyi időt ad vissza.",
+      "sr": "## **4. Reći ne bez objašnjavanja**\n\n„Ne, hvala.” Tačka.\n\nBez izmišljenih izgovora, bez „možda drugi put”.\n\nPrvih nekoliko puta osećaćeš se zlobno.\n\nOnda ćeš primetiti koliko ti vremena vraća.",
+      "pt-BR": "## **4. Dizer não sem se justificar**\n\n“Não, obrigada.” Ponto.\n\nSem desculpa inventada, sem “quem sabe outra vez”.\n\nNas primeiras vezes você vai se sentir malvada.\n\nDepois vai perceber quanto tempo isso te devolve.",
+      "ro": "## **4. Să spui nu fără să te justifici**\n\n„Nu, mulțumesc.” Punct.\n\nFără scuze inventate, fără „poate altă dată”.\n\nPrimele dăți te vei simți rea.\n\nApoi o să vezi cât timp îți dă înapoi.",
+      "tr": "## **4. Açıklama yapmadan hayır demek**\n\n“Hayır, teşekkürler.” Nokta.\n\nUydurma bahane yok, “belki başka zaman” yok.\n\nİlk birkaç seferde kendini kötü hissedeceksin.\n\nSonra sana ne kadar zaman kazandırdığını göreceksin."
+    },
+    {
+      "image": "images/source/7709551392221908256/6.jpg",
+      "efface": [
+        [
+          110,
+          294,
+          777,
+          758
+        ]
+      ],
+      "bloc": {
+        "x": 128,
+        "y": 312,
+        "bas": 1028,
+        "largeur": 781,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **5. Chiamare i nonni ogni domenica**\n\nDieci minuti, sempre alla stessa ora.\n\nTi racconteranno le stesse storie.\n\nAscoltale come se fosse la prima volta.\n\nUn giorno daresti tutto per sentirle ancora.",
+      "en": "## **5. Call your grandparents every Sunday**\n\nTen minutes, always at the same time.\n\nThey’ll tell you the same stories.\n\nListen like it’s the first time.\n\nOne day you’d give anything to hear them again.",
+      "hu": "## **5. Minden vasárnap felhívni a nagyszüleidet**\n\nTíz perc, mindig ugyanabban az időben.\n\nUgyanazokat a történeteket mesélik majd.\n\nHallgasd úgy, mintha először hallanád.\n\nEgy nap mindent megadnál, hogy újra halld őket.",
+      "sr": "## **5. Zvati baku i deku svake nedelje**\n\nDeset minuta, uvek u isto vreme.\n\nPričaće ti iste priče.\n\nSlušaj ih kao da ih čuješ prvi put.\n\nJednog dana dala bi sve da ih ponovo čuješ.",
+      "pt-BR": "## **5. Ligar para os avós todo domingo**\n\nDez minutos, sempre no mesmo horário.\n\nEles vão contar as mesmas histórias.\n\nEscute como se fosse a primeira vez.\n\nUm dia você daria tudo para ouvir de novo.",
+      "ro": "## **5. Să-ți suni bunicii în fiecare duminică**\n\nZece minute, mereu la aceeași oră.\n\nÎți vor spune aceleași povești.\n\nAscultă-le ca și cum ar fi prima dată.\n\nÎntr-o zi ai da orice să le mai auzi.",
+      "tr": "## **5. Her pazar büyükanne ve büyükbabanı aramak**\n\nOn dakika, hep aynı saatte.\n\nSana aynı hikâyeleri anlatacaklar.\n\nİlk kez duyuyormuş gibi dinle.\n\nBir gün onları yeniden duymak için her şeyini verirdin."
+    },
+    {
+      "image": "images/source/7709551392221908256/7.jpg",
+      "efface": [
+        [
+          77,
+          429,
+          956,
+          512
+        ]
+      ],
+      "bloc": {
+        "x": 95,
+        "y": 447,
+        "bas": 917,
+        "largeur": 945,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **6. Scrivere ogni spesa del mese**\n\nAnche il caffè, anche le cose da 2 €.\n\nA fine mese rileggi tutto.\n\nScoprirai dove spariscono davvero i tuoi soldi.",
+      "en": "## **6. Write down every expense**\n\nEven the coffee, even the $2 things.\n\nAt the end of the month, read it all.\n\nYou’ll find out where your money really goes.",
+      "hu": "## **6. Leírni minden kiadást**\n\nA kávét is, a 600 forintos dolgokat is.\n\nA hónap végén olvasd át az egészet.\n\nRájössz, hová tűnik el valójában a pénzed.",
+      "sr": "## **6. Zapisivati svaki trošak**\n\nI kafu, i stvari od 200 dinara.\n\nNa kraju meseca pročitaj sve.\n\nOtkrićeš gde ti novac zaista nestaje.",
+      "pt-BR": "## **6. Anotar cada gasto do mês**\n\nAté o cafezinho, até as coisas de R$ 10.\n\nNo fim do mês, releia tudo.\n\nVocê vai descobrir para onde o seu dinheiro vai de verdade.",
+      "ro": "## **6. Să notezi fiecare cheltuială**\n\nȘi cafeaua, și lucrurile de 10 lei.\n\nLa final de lună, recitește tot.\n\nO să afli unde îți dispar de fapt banii.",
+      "tr": "## **6. Her harcamayı yazmak**\n\nKahveyi de, 50 liralık şeyleri de.\n\nAy sonunda hepsini oku.\n\nParanın gerçekte nereye gittiğini göreceksin."
+    },
+    {
+      "image": "images/source/7709551392221908256/8.jpg",
+      "efface": [
+        [
+          149,
+          328,
+          818,
+          700
+        ]
+      ],
+      "bloc": {
+        "x": 167,
+        "y": 346,
+        "bas": 1004,
+        "largeur": 822,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **7. Arrivare 10 minuti prima**\n\nAl lavoro, agli appuntamenti, alle cene.\n\nNessuno lo nota il primo giorno.\n\nTutti lo notano dopo un anno.\n\nÈ la reputazione più facile da costruire.",
+      "en": "## **7. Arrive 10 minutes early**\n\nAt work, to appointments, to dinners.\n\nNo one notices on day one.\n\nEveryone notices after a year.\n\nIt’s the easiest reputation to build.",
+      "hu": "## **7. 10 perccel korábban odaérni**\n\nA munkába, a találkozókra, a vacsorákra.\n\nAz első napon senki sem veszi észre.\n\nEgy év után mindenki észreveszi.\n\nEz a legkönnyebben felépíthető hírnév.",
+      "sr": "## **7. Stizati 10 minuta ranije**\n\nNa posao, na sastanke, na večere.\n\nPrvog dana niko ne primeti.\n\nPosle godinu dana svi primete.\n\nTo je najlakša reputacija koju možeš da izgradiš.",
+      "pt-BR": "## **7. Chegar 10 minutos antes**\n\nNo trabalho, nos compromissos, nos jantares.\n\nNinguém repara no primeiro dia.\n\nTodo mundo repara depois de um ano.\n\nÉ a reputação mais fácil de construir.",
+      "ro": "## **7. Să ajungi cu 10 minute mai devreme**\n\nLa job, la întâlniri, la cine.\n\nNimeni nu observă în prima zi.\n\nToată lumea observă după un an.\n\nE cea mai ușoară reputație de construit.",
+      "tr": "## **7. 10 dakika erken gitmek**\n\nİşe, randevulara, yemeklere.\n\nİlk gün kimse fark etmez.\n\nBir yıl sonra herkes fark eder.\n\nKurması en kolay itibar budur."
+    },
+    {
+      "image": "images/source/7709551392221908256/9.jpg",
+      "efface": [
+        [
+          174,
+          309,
+          855,
+          747
+        ]
+      ],
+      "bloc": {
+        "x": 192,
+        "y": 327,
+        "bas": 1032,
+        "largeur": 848,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **8. Tenere un quaderno di idee**\n\nSempre in borsa, con una penna.\n\nUn titolo, una frase, un progetto assurdo.\n\nRileggilo una volta al mese.\n\nLa metà delle cose belle della tua vita partirà da lì.",
+      "en": "## **8. Keep a notebook of ideas**\n\nAlways in your bag, with a pen.\n\nA title, a sentence, a crazy project.\n\nReread it once a month.\n\nHalf of the good things in your life will start there.",
+      "hu": "## **8. Ötletfüzetet vezetni**\n\nMindig a táskádban, egy tollal.\n\nEgy cím, egy mondat, egy őrült terv.\n\nOlvasd át havonta egyszer.\n\nAz életed szép dolgainak fele innen indul majd.",
+      "sr": "## **8. Voditi svesku sa idejama**\n\nUvek u torbi, sa olovkom.\n\nNaslov, rečenica, ludi projekat.\n\nPročitaj je jednom mesečno.\n\nPola lepih stvari u tvom životu počeće odatle.",
+      "pt-BR": "## **8. Ter um caderno de ideias**\n\nSempre na bolsa, com uma caneta.\n\nUm título, uma frase, um projeto maluco.\n\nReleia uma vez por mês.\n\nMetade das coisas boas da sua vida vai começar ali.",
+      "ro": "## **8. Să ții un caiet de idei**\n\nMereu în geantă, cu un pix.\n\nUn titlu, o frază, un proiect nebun.\n\nRecitește-l o dată pe lună.\n\nJumătate din lucrurile frumoase din viața ta vor porni de acolo.",
+      "tr": "## **8. Bir fikir defteri tutmak**\n\nHep çantanda, bir kalemle.\n\nBir başlık, bir cümle, çılgın bir proje.\n\nAyda bir yeniden oku.\n\nHayatındaki güzel şeylerin yarısı oradan başlayacak."
+    },
+    {
+      "image": "images/source/7709551392221908256/10.jpg",
+      "efface": [
+        [
+          124,
+          286,
+          883,
+          758
+        ]
+      ],
+      "bloc": {
+        "x": 142,
+        "y": 304,
+        "bas": 1020,
+        "largeur": 887,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **9. Cucinare per qualcuno una volta a settimana**\n\nNon serve essere brave, serve farlo.\n\nUn’amica, tua madre, un vicino.\n\nUna tavola apparecchiata vale più di cento messaggi.\n\nÈ così che si tengono le persone vicine.",
+      "en": "## **9. Cook for someone once a week**\n\nYou don’t need to be good, you need to do it.\n\nA friend, your mom, a neighbor.\n\nA set table is worth more than a hundred texts.\n\nThat’s how you keep people close.",
+      "hu": "## **9. Hetente egyszer főzni valakinek**\n\nNem kell jónak lenned, csak csináld.\n\nEgy barátnőnek, anyukádnak, egy szomszédnak.\n\nEgy megterített asztal többet ér száz üzenetnél.\n\nÍgy tartod meg magad közelében az embereket.",
+      "sr": "## **9. Jednom nedeljno kuvati za nekoga**\n\nNe moraš da budeš dobra, moraš da to radiš.\n\nZa drugaricu, za mamu, za komšiju.\n\nPostavljen sto vredi više od sto poruka.\n\nTako se ljudi drže blizu.",
+      "pt-BR": "## **9. Cozinhar para alguém uma vez por semana**\n\nNão precisa ser boa, precisa fazer.\n\nUma amiga, a sua mãe, um vizinho.\n\nUma mesa posta vale mais que cem mensagens.\n\nÉ assim que se mantém as pessoas por perto.",
+      "ro": "## **9. Să gătești pentru cineva o dată pe săptămână**\n\nNu trebuie să fii pricepută, trebuie s-o faci.\n\nO prietenă, mama ta, un vecin.\n\nO masă pusă valorează mai mult decât o sută de mesaje.\n\nAșa îți ții oamenii aproape.",
+      "tr": "## **9. Haftada bir birine yemek yapmak**\n\nİyi olman gerekmiyor, yapman gerekiyor.\n\nBir arkadaşına, annene, bir komşuna.\n\nKurulmuş bir sofra yüz mesajdan değerlidir.\n\nİnsanları yakında böyle tutarsın."
+    },
+    {
+      "image": "images/source/7709551392221908256/11.jpg",
+      "efface": [
+        [
+          94,
+          429,
+          775,
+          571
+        ]
+      ],
+      "bloc": {
+        "x": 112,
+        "y": 447,
+        "bas": 976,
+        "largeur": 779,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **10. Rispondere ai messaggi in giornata**\n\nAnche solo con «ci penso e ti dico».\n\nLasciare le persone in sospeso le allontana.\n\nSembra poco, cambia tutto.",
+      "en": "## **10. Reply to messages the same day**\n\nEven just with “let me think and get back to you.”\n\nLeaving people hanging pushes them away.\n\nIt seems small, it changes everything.",
+      "hu": "## **10. Még aznap válaszolni az üzenetekre**\n\nAkár csak annyival, hogy „átgondolom és szólok”.\n\nAki függőben hagyja az embereket, eltávolítja őket.\n\nApróságnak tűnik, mindent megváltoztat.",
+      "sr": "## **10. Odgovarati na poruke istog dana**\n\nMakar samo sa „razmisliću pa ti javim”.\n\nKad ljude ostaviš da čekaju, udaljiš ih.\n\nDeluje sitno, a menja sve.",
+      "pt-BR": "## **10. Responder mensagens no mesmo dia**\n\nNem que seja com “vou pensar e te falo”.\n\nDeixar as pessoas no vácuo afasta elas.\n\nParece pouco, muda tudo.",
+      "ro": "## **10. Să răspunzi la mesaje în aceeași zi**\n\nChiar și doar cu „mă gândesc și-ți spun”.\n\nSă lași oamenii în așteptare îi îndepărtează.\n\nPare puțin, schimbă tot.",
+      "tr": "## **10. Mesajlara aynı gün cevap vermek**\n\nSadece “düşünüp haber veririm” diye bile olsa.\n\nİnsanları bekletmek onları uzaklaştırır.\n\nKüçük görünür, her şeyi değiştirir."
+    },
+    {
+      "image": "images/source/7709551392221908256/12.jpg",
+      "efface": [
+        [
+          102,
+          430,
+          861,
+          580
+        ]
+      ],
+      "bloc": {
+        "x": 120,
+        "y": 448,
+        "bas": 986,
+        "largeur": 865,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 49.5,
+        "ancre": "centre"
+      },
+      "it": "## **11. Scegliere con cura chi ti sta intorno**\n\nAllontanati da chi ti fa sentire piccola.\n\nAvvicinati a chi ti fa venire voglia di fare.\n\nÈ la scelta che ringrazierai di più.",
+      "en": "## **11. Choose carefully who’s around you**\n\nStep away from those who make you feel small.\n\nGet closer to those who make you want to do things.\n\nIt’s the choice you’ll thank yourself for most.",
+      "hu": "## **11. Gondosan megválogatni a társaságod**\n\nTávolodj el azoktól, akik mellett kicsinek érzed magad.\n\nKözeledj azokhoz, akik mellett kedved lesz tenni.\n\nEzt a döntést fogod a legjobban megköszönni.",
+      "sr": "## **11. Pažljivo birati ko je oko tebe**\n\nUdalji se od onih pored kojih se osećaš malom.\n\nPribliži se onima koji ti daju volju da nešto radiš.\n\nTo je izbor na kom ćeš biti najzahvalnija.",
+      "pt-BR": "## **11. Escolher com cuidado quem está ao seu redor**\n\nSe afaste de quem te faz se sentir pequena.\n\nChegue perto de quem te dá vontade de fazer.\n\nÉ a escolha que você mais vai agradecer.",
+      "ro": "## **11. Să alegi cu grijă pe cine ai în jur**\n\nÎndepărtează-te de cei lângă care te simți mică.\n\nApropie-te de cei care îți dau chef să faci ceva.\n\nE alegerea pentru care vei fi cea mai recunoscătoare.",
+      "tr": "## **11. Etrafındaki insanları dikkatle seçmek**\n\nSeni küçük hissettirenlerden uzaklaş.\n\nSana bir şeyler yapma isteği verenlere yaklaş.\n\nEn çok bu seçimine teşekkür edeceksin."
+    },
+    {
+      "image": "images/source/7709551392221908256/13.jpg",
+      "efface": [
+        [
+          88,
+          420,
+          935,
+          439
+        ]
+      ],
+      "bloc": {
+        "x": 106,
+        "y": 438,
+        "bas": 835,
+        "largeur": 934,
+        "taille": 49.7,
+        "tailleTitre": 56.2,
+        "pas": 1.177,
+        "pasTitre": 1.245,
+        "para": 30,
+        "ancre": "centre"
+      },
+      "it": "A 30 anni non cambi in un giorno.\n\nCambi con quello che fai ogni giorno, da adesso.\n\nScegline una e inizia domani mattina.",
+      "en": "You don’t change in a day at 30.\n\nYou change with what you do every day, starting now.\n\nPick one and start tomorrow morning.",
+      "hu": "30 évesen nem egy nap alatt változol meg.\n\nAttól változol, amit mostantól minden nap csinálsz.\n\nVálassz ki egyet, és kezdd holnap reggel.",
+      "sr": "Sa 30 se ne menjaš za jedan dan.\n\nMenjaš se onim što od sada radiš svakog dana.\n\nIzaberi jednu i počni sutra ujutru.",
+      "pt-BR": "Aos 30 você não muda em um dia.\n\nMuda com o que faz todo dia, a partir de agora.\n\nEscolha um e comece amanhã de manhã.",
+      "ro": "La 30 de ani nu te schimbi într-o zi.\n\nTe schimbi prin ce faci în fiecare zi, de acum.\n\nAlege unul și începe mâine dimineață.",
+      "tr": "30 yaşında bir günde değişmezsin.\n\nŞu andan itibaren her gün yaptıklarınla değişirsin.\n\nBirini seç ve yarın sabah başla."
+    }
+  ]
+}

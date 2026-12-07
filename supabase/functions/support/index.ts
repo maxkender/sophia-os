@@ -1,16 +1,24 @@
 import { chargerBase, demanderAuCerveau, jetonSlackFaq, posterSlack } from "../_shared/faq_moteur.ts";
 import { brevoGet } from "../_shared/emails.ts";
-import { chargerSourcesSupport } from "../_shared/support_sources.ts";
+import { chargerSourcesSupport, type ExempleMax, exemplesProches } from "../_shared/support_sources.ts";
 import { CANAL_TICKETS, erreurTicket, promptContexte, texteTicket } from "../_shared/support_ticket.ts";
 import { emailReel, jetonValide, lireEmailsBrevo, texteReponseEmail } from "../_shared/email_entrant.ts";
 import { lienMotDePasse, refusMotDePasseUpwork } from "../_shared/lien_mot_de_passe.ts";
 import { envoyerEmailSite, rendreEmailRuul } from "../_shared/ruul.ts";
+import { v2Actif } from "../_shared/relances_v2.ts";
+import { lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { type CasFin, estDemandePosteur, OBJET_FIN, raisonFixe, texteCompteArrete, texteFin } from "../_shared/fin_collaboration.ts";
 import { type RapportSamedi, samediDe, texteRapportSamedi } from "../_shared/rapport_samedi.ts";
-import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
+import { dmSlackEnPause, ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
 import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
+import { type CandidatJoin, candidatTexte, type DemandeNumero, extraireEmails, motifExact, suiteSansPosteur } from "../_shared/whatsapp_inconnu.ts";
+import { detecterLangue } from "../_shared/support_v2_regles.ts";
+import {
+  cequeVoitOS, type DonneesPaie, estPaieNonReglee, lireReglageGrokPaie, lireSolutions, nomCourt, promptSolutions, seuilGrok, semaineAttendue,
+  solutionsParDefaut, texteGrokPaie,
+} from "../_shared/grok_paie.ts";
 import { lundiEnClair, reponseDouble, TEXTE_REFUS_DOUBLE, texteAccordDouble, texteDemarrageDouble, texteOffreDouble } from "../_shared/doublement.ts";
 import {
   type CasRuul,
@@ -24,13 +32,30 @@ import {
   texteEtape,
 } from "../_shared/ruul_bot.ts";
 import {
+  avecExcuses,
+  type CasMellow,
+  CLE_EXCUSES_MELLOW,
+  detecterCasMellow,
+  escaladerMellow,
+  etapeMellow,
+  reponseCasMellow,
+  type SuiviMellow,
+  TEXTES_MELLOW,
+  texteCodeMellow,
+  textePaieMellow,
+} from "../_shared/mellow_bot.ts";
+import {
   CATEGORIES_PROBLEME,
+  comptesCoupes,
   contexteTexte,
+  type DecisionCompte,
   estCategorie,
   type Fiche,
   ficheTexte,
+  nomPlateforme,
   parleDeLAutrePlateforme,
   type Plateforme,
+  plateformeDe,
   TEXTE_ENVOYE_EQUIPE,
   texteAlerteMax,
   texteEmailReponse,
@@ -38,21 +63,26 @@ import {
   promptVerdict,
   texteProblemeRecu,
 } from "../_shared/support.ts";
-import { decrireCapture, generateTextFast } from "../_shared/gemini.ts";
-import { contientCapture } from "../_shared/slack_captures.ts";
+import { generateTextFast } from "../_shared/gemini.ts";
+import { CAPTURE_ILLISIBLE, contientCapture } from "../_shared/slack_captures.ts";
+import { lireCaptureEmail, texteHelpAvecCapture, texteLecture } from "../_shared/support_captures.ts";
 import { lireGroupes, promptRegroupement, type QuestionLue, resumerGroupe, TEXTE_ATTENTE } from "../_shared/entrainement.ts";
 import {
   appliquerControle, type CanalControle, journaliser, lireControle, modeAction, modeAgent, type ResultatControle,
 } from "../_shared/controle.ts";
 import {
   type ActionBot, appliquerGardeFous, type DecisionBot, lireDecision, lireTop10, plainteSansDonnees, promptBot, promptTop10, signer, type SourceBot, testOk, TEXTE_ON_VERIFIE, type Top10,
-  accuseReception, texteBugMax, texteListeAdrien, texteTop10,
+  accuseReception, incertainVersMax, modeAllume, raisonIncertain, sansRenvoiSlack, texteBugMax, texteListeAdrien, texteTop10,
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
+import { executerActionSupport } from "../_shared/support_actions.ts";
+import { type DepsOn, type DepsV2, lireModeV2, type MessageV2, repondreV2, simulerV2 } from "../_shared/support_v2.ts";
+import { ACTIONS_V2, executeurV2 } from "../_shared/support_v2_actions.ts";
+import { portSupabase } from "../_shared/support_actions_port.ts";
 import {
   casDeCategorie, type CasFixe, detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, etatDashboardTexte,
   ligneStatut, type Situation, situation, TEXTES, texteStatut,
-  aDemandeArret, ditPasRecu, estArretDouteux, estCodeRuul, estQuestionPaie, paieRuulEnRoute, QUESTION_ARRET, texteArret, texteCodeRuul, textePaieRuul,
+  aDemandeArret, ditPasRecu, estArretDouteux, estAutrePosteurDuFil, estCodeRuul, estQuestionPaie, paieRuulEnRoute, QUESTION_ARRET, texteArret, texteCodeRuul, textePaieRuul,
 } from "../_shared/support_regles.ts";
 
 /**
@@ -73,12 +103,18 @@ import {
  *       Le bot sur un vrai posteur, sans rien écrire ni envoyer (réponse, brouillon, verdict).
  *   { action: "alertes" }                                 cron support-alertes (toutes les heures)
  *       Paiement pas encore signalé, compte Ruul / Upwork bloqué depuis 24 h : alerte à Max.
+ *   { action: "action_executer", nom, poster_id, demande_id?, parametres?, simulation?, par? }   admin, Head of Ops, cron
+ *       05/12 : une action du support (_shared/support_actions.ts : Mellow, post, warm-up, lien, statut de paie), simulée
+ *       par défaut ; exécutée (simulation: false) seulement si reglages.support_actions est allumé. Rien n'est envoyé
+ *       au posteur : le texte_posteur rendu part ensuite par « repondre ». par : « admin:<id> » (JWT), bot ou max (cron).
  */
 
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
 /** L'ID Slack de Max (ADMINS_SLACK). */
 const MAX_SLACK = "U0BL5FRLBEU";
 const ADRIEN_SLACK = "U0BMTK7BLCW";
+/** 05/12 (Max) : un posteur qui tague l'équipe dans Slack s'adresse à elle : le bot ne répond pas à sa place. */
+const RAISON_EQUIPE_TAGUEE = "Message adressé à l'équipe (tag Slack) : le bot ne répond pas, à l'équipe de répondre.";
 
 type Db = ReturnType<typeof serviceClient>;
 
@@ -221,7 +257,8 @@ Deno.serve(async (request) => {
         if (!admin) return json({ ok: false, error: "forbidden" }, 403);
         return json(await messageSlack(db, {
           canal: String(body.canal ?? ""), ts: String(body.ts ?? ""), auteur: String(body.auteur ?? ""), texte: String(body.texte ?? ""),
-          nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" ? body.plateforme : null,
+          nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
+          equipeTaguee: body.equipe_taguee === true,
         }));
       case "brevo_entrants":
         // 18/11 (Max) : la réception des emails ne marche plus depuis le 16/11 : ce que Brevo a reçu, et ses
@@ -273,16 +310,28 @@ Deno.serve(async (request) => {
         const texteSuite = String(body.texte ?? "").trim();
         const { data: dem } = await db.from("support_demandes").select("id, poster_id")
           .eq("slack_canal", canal).eq("slack_ts", parent).limit(1).maybeSingle();
-        if (!dem?.id) {
-          // Un fil qui n'est pas une demande suivie (la réponse d'un autre posteur, un message de l'équipe) : un message
-          // à part entière, la réponse va dans ce fil.
+        // 05/12 : un AUTRE posteur qui écrit dans le fil d'une demande (« I have the same question ») n'est pas la suite
+        // de cette demande : sans ce contrôle, son message entrait sous le poster_id du demandeur (support_messages,
+        // contexte du bot, résumé) et le résumé mélangeait les deux posteurs.
+        let autrePosteur = false;
+        if (dem?.id && dem.poster_id && body.auteur) {
+          const { data: pa } = await db.from("profiles").select("id").eq("slack_user_id", String(body.auteur)).limit(1).maybeSingle();
+          autrePosteur = estAutrePosteurDuFil((pa?.id as string | undefined) ?? null, dem.poster_id as string);
+        }
+        if (!dem?.id || autrePosteur) {
+          // Un fil qui n'est pas une demande suivie (la réponse d'un autre posteur, un message de l'équipe), ou un autre
+          // posteur dans le fil d'une demande : un message à part entière (sa propre demande), la réponse va dans ce fil.
           if (!body.auteur || !body.ts) return json({ ok: true, ignore: "pas une demande suivie" });
           return json(await messageSlack(db, {
             canal, ts: String(body.ts), fil: parent, auteur: String(body.auteur), texte: texteSuite,
-            nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" ? body.plateforme : null,
+            nom: typeof body.nom === "string" ? body.nom : null, plateforme: body.plateforme === "ruul" || body.plateforme === "upwork" || body.plateforme === "mellow" ? body.plateforme : null,
+            equipeTaguee: body.equipe_taguee === true,
           }));
         }
-        return json(await suiteFilSlack(db, { canal, parent_ts: parent, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null }));
+        return json(await suiteFilSlack(db, {
+          canal, parent_ts: parent, ts: typeof body.ts === "string" ? body.ts : null, texte: texteSuite, demande: dem.id as string, poster: (dem.poster_id as string | null) ?? null,
+          equipeTaguee: body.equipe_taguee === true,
+        }));
       }
       case "lien_mot_de_passe":
         // 13/11 (Max) : envoyer (ou renvoyer, avec excuse) le login + lien « choisir mon mot de passe » par email.
@@ -305,6 +354,24 @@ Deno.serve(async (request) => {
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
         if (!body.forcer && heureParis() !== 18) return json({ ok: true, ignore: "pas 18 h à Paris" });
         return json(await aujourdhuiResume(db, body.envoyer !== false));
+      case "grok_paie":
+        // 05/12 (Max, 0970) : demandes paiement pas réglées par le bot → #grok-paie (une fois par demande), cron */15.
+        // Derrière support_grok_paie (éteint par défaut) ; { simuler: true } : les textes seulement, rien n'est écrit ni posté.
+        if (!admin) return json({ ok: false, error: "forbidden" }, 403);
+        return json(await grokPaie(db, body.simuler === true));
+      case "action_executer": {
+        // 05/12 (Max) : le bot doit faire au lieu de promettre. Montant, paiement, jalon, suppression de compte : refusés
+        // par le code (support_actions.ts) ; une ligne de support_actions_journal par appel.
+        if (!admin) return json({ ok: false, error: "forbidden" }, 403);
+        const par = acces.userId === "cron" ? (body.par === "bot" || body.par === "max" ? body.par : null) : `admin:${acces.userId}`;
+        if (!par) return json({ ok: false, error: "par requis : bot ou max" }, 400);
+        return json(await executerActionSupport(portSupabase(db), {
+          action: String(body.nom ?? ""), poster_id: String(body.poster_id ?? ""),
+          demande_id: typeof body.demande_id === "string" ? body.demande_id : null,
+          parametres: body.parametres && typeof body.parametres === "object" ? body.parametres as Record<string, unknown> : {},
+          simulation: body.simulation !== false, par,
+        }));
+      }
       case "qualite_semaine":
         // 21/11 (Max, point 10) : le rapport qualité du lundi 9 h (Paris), semaine qui vient de finir.
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
@@ -328,19 +395,41 @@ async function fiche(db: Db, poster: string): Promise<Fiche | null> {
 /** 0673 : tout ce que l'OS sait du posteur (messages Upwork et Slack, envois de l'OS, paie, milestones, posts). Ne lève pas. */
 async function contexte(db: Db, poster: string): Promise<string> {
   // 0682 : + ses demandes Help et nos réponses, les décisions, ses posts récents, le dernier import Ruul.
-  const [base, plus] = await Promise.all([
+  // 05/12 (Max, 0966) : + ses tâches Mellow et ses lignes / paquets Ruul, quel que soit son canal : à toute plainte de
+  // paiement, le bot vérifie tout (paie, Mellow, Ruul, Upwork).
+  const [base, plus, paie, coupes] = await Promise.all([
     db.rpc("support_contexte", { p_poster: poster }),
     db.rpc("support_contexte_plus", { p_poster: poster }),
+    db.rpc("support_contexte_paie", { p_poster: poster }),
+    // 05/12 (Max) : les comptes coupés le samedi et pourquoi (le bot inventait « 6 posts par semaine » à un shadowban).
+    db.from("vendredi_decisions").select("handle, compte_id, decision_max, decision_proposee, raison, execute_at")
+      .eq("poster_id", poster).eq("execution_statut", "fait").gte("execute_at", new Date(Date.now() - 21 * 86_400_000).toISOString())
+      .order("execute_at", { ascending: false }).limit(10),
   ]);
+  if (coupes.error) console.warn(`[support] comptes coupés : ${coupes.error.message}`);
   if (base.error) console.warn(`[support] contexte : ${base.error.message}`);
   if (plus.error) console.warn(`[support] contexte_plus : ${plus.error.message}`);
-  if (base.error && plus.error) return "";
-  return contexteTexte({ ...((plus.data ?? {}) as Record<string, unknown>), ...((base.data ?? {}) as Record<string, unknown>) });
+  if (paie.error) console.warn(`[support] contexte_paie : ${paie.error.message}`);
+  if (base.error && plus.error && paie.error) return "";
+  // 05/12 (Max) : un compte réactivé depuis (is_active) n'est plus « coupé » : le bot ne le dit plus au posteur.
+  const lignesCoupes = (coupes.data ?? []) as (DecisionCompte & { compte_id: string | null })[];
+  const idsCoupes = lignesCoupes.map((l) => l.compte_id).filter((x): x is string => !!x);
+  const { data: actifs } = idsCoupes.length
+    ? await db.from("comptes").select("id").in("id", idsCoupes).eq("is_active", true)
+    : { data: [] as { id: string }[] };
+  const reactives = new Set((actifs ?? []).map((c) => c.id as string));
+  const coupesTexte = comptesCoupes(lignesCoupes.map((l) => ({ ...l, reactive: !!l.compte_id && reactives.has(l.compte_id) })));
+  return contexteTexte({
+    ...((plus.data ?? {}) as Record<string, unknown>),
+    ...((paie.data ?? {}) as Record<string, unknown>),
+    ...((base.data ?? {}) as Record<string, unknown>),
+    ...(coupesTexte.length ? { comptes_coupes: coupesTexte } : {}),
+  });
 }
 
 /** Le bot sur une question (ou un problème, pour le brouillon de l'équipe). Ne lève pas. */
 async function cerveau(db: Db, f: Fiche | null, texte: string, ctx = "") {
-  const plateforme: Plateforme = f?.plateforme === "ruul" ? "ruul" : "upwork";
+  const plateforme: Plateforme = plateformeDe(f?.plateforme);
   try {
     const charge = await chargerBase(db, "poster", plateforme);
     const live = ctx ? `${ficheTexte(f)}\n\n${ctx}` : ficheTexte(f);
@@ -358,6 +447,14 @@ async function cerveau(db: Db, f: Fiche | null, texte: string, ctx = "") {
 async function poserQuestion(db: Db, poster: string, texte: string, categorie: string | null, source: "help" | "email" = "help") {
   texte = texte.trim();
   if (texte.length < 3) return { ok: false, error: "Please write your question." };
+  const debut = new Date().toISOString();
+  // 05/12 (Max, refonte du support) : le bot v2 répond à la place de l'ancien (réglage support_bot_v2 = on) ; une demande
+  // d'arrêt garde sa procédure habituelle.
+  const modeV2 = await lireModeV2(db);
+  if (modeV2 === "on" && !estDemandeArret(texte)) {
+    const s = await repondreV2(db, { canal: source, poster, texte, at: debut }, depsV2(db));
+    return { ok: true, id: s.id, reponse: s.reponse ?? "", envoye_equipe: !s.ok || s.niveau === "max" || s.niveau === "adrien", muet: !s.reponse };
+  }
   // 13/11 (refonte, Phase 3) : un simple accusé (« thanks », « ok », « will do ») : pas de réponse, sur tous les canaux, Help compris.
   if (accuseReception(texte)) {
     await noterVu(db, poster, source, texte, `${source}:${crypto.randomUUID()}`);
@@ -383,6 +480,8 @@ async function poserQuestion(db: Db, poster: string, texte: string, categorie: s
   if (id) await apresDemande(db, { poster, demande: id, plan: r.plan, decision: d, source, texte });
   await noterControle(db, poster, id, source, regle ? r.texte : null, r.controle);
   if (id && d.niveau === "max") await alerterMax(db, id, { nom: (await fiche(db, poster))?.nom ?? "?", plateforme: r.plateforme ?? "upwork", categorie: d.categorie, texte, raison: "urgent", os: d.raison, action: d.reponse });
+  // Simulation : le v2 calcule ce qu'il aurait fait, à côté (support_v2_simulations), sans rien envoyer.
+  if (modeV2 === "simulation" && id) enArrierePlan(simulerV2(db, { canal: source, poster, texte, at: debut, demande: id }, depsSimulationV2(db)));
   return { ok: true, id, reponse: r.texte, envoye_equipe: !regle, muet: r.controle.muet };
 }
 
@@ -436,6 +535,11 @@ async function executerActionBrute(
 ): Promise<{ texte: string; ok: boolean; details?: Record<string, unknown> }> {
   const t = (texte: string, ok = true) => ({ texte, ok });
   try {
+    // 03/12 (Max) : les actions Ruul ne touchent jamais un posteur Mellow (sa paie et son email Ruul ne servent plus).
+    if (d.action === "email_ruul" || d.action === "invitation_ruul" || d.action === "nom_legal") {
+      const { data: canal } = await db.from("profiles").select("canal_paie").eq("id", poster).maybeSingle();
+      if (canal?.canal_paie === "mellow") return t(`${d.action} : posteur Mellow, rien changé (l'équipe gère Mellow)`, false);
+    }
     switch (d.action) {
       case "lien_mot_de_passe":
         return t(`lien de mot de passe : ${await envoyerLienMotDePasse(db, poster, null)}`);
@@ -501,7 +605,7 @@ async function executerActionBrute(
         if (!jeton) return t("Max pas prévenu : jeton Slack absent", false);
         const f = await fiche(db, poster);
         const r = await posterSlack(jeton, MAX_SLACK, texteBugMax({
-          nom: f?.nom ?? "?", plateforme: f?.plateforme === "ruul" ? "ruul" : "upwork", message, reponse: d.reponse, raison: d.raison,
+          nom: f?.nom ?? "?", plateforme: plateformeDe(f?.plateforme), message, reponse: d.reponse, raison: d.raison,
         }, OS_URL));
         return r.ok ? t("Max prévenu (bug)") : t(`Max pas prévenu : ${r.error}`, false);
       }
@@ -517,8 +621,10 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
   texte = texte.trim();
   if (!(CATEGORIES_PROBLEME as readonly string[]).includes(categorie)) return { ok: false, error: "Please choose a category." };
   if (texte.length < 3) return { ok: false, error: "Please tell us what happens." };
+  // 05/12 (Max) : la capture jointe est lue EN IMAGE par le modèle ; sa lecture entre dans le texte (_shared/support_captures.ts).
+  texte = await texteHelpAvecCapture(db, { poster, chemin: capture, texte });
   const [f, ctx] = await Promise.all([fiche(db, poster), contexte(db, poster)]);
-  const plateforme: Plateforme = f?.plateforme === "ruul" ? "ruul" : "upwork";
+  const plateforme: Plateforme = plateformeDe(f?.plateforme);
 
   // L'OS tente d'abord seul.
   let auto: "lien_envoye" | "arret" | null = null;
@@ -554,6 +660,8 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
     const b = await cerveau(db, f, questionProbleme(categorie, texte, v), ctx);
     brouillon = b.brouillon;
     niveau = v?.verdict === "probleme_confirme" ? "max" : v?.verdict === "pas_de_probleme" && b.sur ? "bot" : "adrien";
+    // 05/12 (Max, réglage support_incertain_max éteint par défaut) : paiement sans verdict clair : à Max, pas à Adrien.
+    if (niveau === "adrien" && await reglageMode(db, "support_incertain_max")) niveau = "max";
     if (niveau === "bot") reponseBot = signer(b.reponse, (b as { langue?: string | null }).langue ?? null);
   } else {
     const r = await deciderBot(db, { message: `[${categorie}] ${texte}`, source: "help", poster, profil: null, canal: "help" });
@@ -588,6 +696,10 @@ async function signalerProbleme(db: Db, poster: string, categorie: string, texte
     await db.from("support_demandes").update({
       niveau, risque: d?.risque ?? [], action_faite: action, raison: d?.raison ?? v?.phrase ?? null, langue: d?.langue ?? null,
       ...(niveau === "bot" ? { statut: "bot" } : {}),
+      // 05/12 (Max, 0967) : paiement sans verdict clair : le bot n'était pas sûr (récap support de Max).
+      ...(categorie === "paiement" && niveau !== "bot" && v?.verdict !== "probleme_confirme"
+        ? { incertain_at: new Date().toISOString(), incertain_pourquoi: `verdict de paie : ${v ? `${v.verdict} (${v.phrase.slice(0, 200)})` : "aucun"}` }
+        : {}),
     }).eq("id", res.id);
   }
   if (res?.id && ctlRes) await noterControle(db, poster, res.id, "help", reponseBot, ctlRes);
@@ -742,7 +854,7 @@ async function alertes(db: Db) {
       : { data: null };
     const nom = [p?.prenom, p?.nom].filter(Boolean).join(" ") || p?.email || "?";
     if (await alerterMax(db, d.id, {
-      nom, plateforme: d.plateforme === "ruul" ? "ruul" : "upwork", categorie: d.categorie, texte: d.texte,
+      nom, plateforme: plateformeDe(d.plateforme), categorie: d.categorie, texte: d.texte,
       raison: d.categorie === "paiement" ? "paiement" : "compte_24h",
     })) envoyees++;
   }
@@ -755,7 +867,7 @@ async function alertes(db: Db) {
 
 /** Un faux posteur pour le bac à sable (/admin/bot). */
 interface ProfilFictif {
-  plateforme?: "ruul" | "upwork";
+  plateforme?: Plateforme;
   zone?: string;
   etape?: string;
   statut?: string;
@@ -768,12 +880,22 @@ const TEXTE_LIEN_ENVOYE = "I've just emailed you your login and a personal link 
 
 function ficheFictive(p: ProfilFictif): string {
   return [
-    `Posteur FICTIF (test) : ${p.prenom ?? "Alex"}. Plateforme de paie : ${p.plateforme === "ruul" ? "Ruul" : "Upwork"}.`,
-    p.plateforme === "ruul"
+    `Posteur FICTIF (test) : ${p.prenom ?? "Alex"}. Plateforme de paie : ${nomPlateforme(p.plateforme)}.`,
+    p.plateforme === "mellow"
+      ? "RÈGLE : ce posteur est payé chaque lundi via Mellow. Ne parle JAMAIS d'Upwork ni de Ruul."
+      : p.plateforme === "ruul"
       ? "RÈGLE : ce posteur est payé par Ruul. Ne parle JAMAIS d'Upwork (ni contrat, ni milestone, ni message Upwork)."
       : "RÈGLE : ce posteur est payé par Upwork. Ne parle JAMAIS de Ruul.",
     `Zone : ${p.zone ?? "?"}. Étape : ${p.etape ?? "?"}. Statut : ${p.statut ?? "actif"}.`,
   ].join("\n");
+}
+
+/** 05/12 (Max, 0969) : les réponses de Max sur WhatsApp gardées comme exemples (à relire ou validées). Ne lève pas. */
+async function exemplesMax(db: Db): Promise<ExempleMax[]> {
+  const { data, error } = await db.from("support_exemples_max").select("question, reponse, categorie, plateforme, statut")
+    .neq("statut", "refuse").order("cree_at", { ascending: false }).limit(300);
+  if (error) console.warn(`[support] exemples de Max : ${error.message}`);
+  return (data ?? []) as ExempleMax[];
 }
 
 async function deciderBot(
@@ -789,9 +911,12 @@ async function deciderBot(
     canal?: CanalControle;
     /** Simulation (/admin/bot, tests) : la page Contrôle ne s'applique pas. */
     simulation?: boolean;
+    /** 05/12 : un candidat Join (WhatsApp, pas encore posteur) : sa candidature sert de fiche, on ne redemande pas l'email. */
+    candidat?: CandidatJoin | null;
   },
 ) {
   const fictif = !o.poster && o.profil;
+  const candidat = !o.poster && !fictif ? (o.candidat ?? null) : null;
   const ctlReglage = o.simulation ? null : await lireControle(db);
   // 13/11 (Contrôle) : STOP général ou cerveau éteint : pas de modèle, tout va à Max.
   const eteint = ctlReglage ? modeAgent(ctlReglage, "cerveau_support") === "eteint" : false;
@@ -805,24 +930,29 @@ async function deciderBot(
       ? db.from("support_demandes").select("cree_at, categorie, texte, bot_reponse").eq("poster_id", o.poster).order("cree_at", { ascending: false }).limit(10)
       : Promise.resolve({ data: [] as { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[] }),
   ]);
-  const plateforme: "ruul" | "upwork" | null = f?.plateforme ?? (fictif ? (o.profil!.plateforme === "ruul" ? "ruul" : "upwork") : null);
   // 17/11 (Max, point 2) : le dashboard et le bot lisent la même source (support_etat_reel).
   const etat = o.poster ? await etatReel(db, o.poster) : null;
+  // 03/12 : le canal de paie réel (canal_paie = 'mellow') prime, même si la fiche n'est pas encore à jour.
+  const plateforme: Plateforme | null = etat?.canal_paie === "mellow" ? "mellow"
+    : f?.plateforme ? plateformeDe(f.plateforme) : (fictif ? plateformeDe(o.profil!.plateforme) : null);
   // 0680 : consignes, catalogue et documents lus exactement là où Support les montre.
-  const sources = await chargerSourcesSupport(db, { plateforme, poster: o.poster });
+  const [sources, exemples] = await Promise.all([chargerSourcesSupport(db, { plateforme, poster: o.poster }), exemplesMax(db)]);
   const entree = {
     message: o.message,
     source: o.source,
     plateforme,
-    fiche: f ? ficheTexte(f) : fictif ? ficheFictive(o.profil!) : "Fiche : personne introuvable dans l'OS.",
+    fiche: f ? ficheTexte(f) : fictif ? ficheFictive(o.profil!) : candidat ? candidatTexte(candidat) : "Fiche : personne introuvable dans l'OS.",
     contexte: ctx,
     infos: (infos.data ?? []) as { titre: string; valeur: string }[],
     catalogue: sources.catalogue,
     historique: ((histo.data ?? []) as { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[]),
-    inconnu: !f && !fictif,
+    inconnu: !f && !fictif && !candidat,
+    candidat: !!candidat,
     consignes: sources.consignes,
     documents: sources.documents,
     etat: o.poster ? etatDashboardTexte(etat) : "",
+    // 05/12 (Max, 0969) : ses réponses WhatsApp à des questions proches (à relire), comme exemples.
+    exemples: exemplesProches(o.message, exemples, { plateforme }).map((x) => ({ question: x.question, reponse: x.reponse })),
   };
   let decision: DecisionBot | null = null;
   if (eteint) {
@@ -840,7 +970,7 @@ async function deciderBot(
       niveau: "adrien", regle: null, risque: [], raison: "Le modèle n'a pas répondu : la demande va à Adrien." };
   }
   const nbMemeSujet = entree.historique.filter((h) => h.categorie && h.categorie === decision!.categorie).length;
-  const finale = appliquerGardeFous(decision, { source: o.source, plateforme, lienHelp: LIEN_HELP, nbMemeSujet, connu: !!f });
+  const finale = appliquerGardeFous(decision, { source: o.source, plateforme, lienHelp: LIEN_HELP, nbMemeSujet, connu: !!f, message: o.message });
   // 13/11 (Max) : jamais de mot de passe dans un message : le lien « choisir mon mot de passe » à la place.
   if (refusMotDePasseUpwork(finale.reponse)) {
     finale.raison = `${finale.raison} (mot de passe retiré de la réponse : lien « choisir mon mot de passe » à la place)`.trim();
@@ -873,7 +1003,12 @@ async function deciderBot(
     finale.raison = `${finale.raison} (plainte de paie sans paie connue dans l'OS : à Max)`.trim();
   }
   // 17/11 (Max) : les cas à réponse fixe, la vraie situation (arrêt / kill), l'écart dashboard, l'escalade utile.
-  const plan = await appliquerRegles(db, { message: o.message, poster: o.poster, plateforme, etat, decision: finale, historique: entree.historique, simulation: !!o.simulation });
+  const plan = await appliquerRegles(db, { message: o.message, poster: o.poster, plateforme, etat, decision: finale, historique: entree.historique, simulation: !!o.simulation, source: o.source });
+  // 05/12 (Max) : le bot n'est pas sûr : au lieu d'Adrien, la demande va à Max (WhatsApp, cron max_problemes).
+  // Derrière le réglage support_incertain_max (éteint par défaut) ; le posteur garde « We're checking ».
+  if (finale.niveau === "adrien" && raisonIncertain(finale)) incertainVersMax(finale, await reglageMode(db, "support_incertain_max"));
+  // 05/12 (boucle dashboard ↔ Slack) : une demande du dashboard se règle sur le dashboard, réponses fixes comprises.
+  if (o.source !== "slack_salon") finale.reponse = sansRenvoiSlack(finale.reponse, { message: o.message, categorie: finale.categorie, action: finale.action });
   const regle = finale.regle ? (entree.catalogue.find((c) => c.id === finale.regle)?.question ?? finale.regle) : null;
   return {
     plan,
@@ -892,6 +1027,7 @@ async function deciderBot(
       documents: (entree.documents ?? []).map((d) => d.titre),
       catalogue: entree.catalogue.length,
       demandes_passees: entree.historique.length,
+      exemples_max: entree.exemples.length,
       meme_sujet: nbMemeSujet,
     },
   };
@@ -904,7 +1040,13 @@ async function deciderBot(
 
 /** Ce qui doit se passer après la réponse (écritures faites par apresDemande, jamais en simulation). */
 export interface PlanRegles {
-  cas: CasFixe | "statut" | "arret" | "ecart_dashboard" | "code_ruul" | "paie_ruul" | `ruul_${CasRuul}` | "double_jeudi" | `situation_${CleSituation}` | "annule" | null;
+  cas:
+    | CasFixe | "statut" | "arret" | "ecart_dashboard" | "code_ruul" | "paie_ruul" | `ruul_${CasRuul}` | "double_jeudi" | `situation_${CleSituation}` | "annule"
+    | "code_mellow" | "paie_mellow" | `mellow_${CasMellow}` | null;
+  /** 03/12 (Max) : escalade Mellow (3e message sur le même problème) → ticket dans #a-os-tickets. */
+  escalade_mellow?: boolean;
+  /** 03/12 (Max) : les excuses pour le passage de Ruul à Mellow sont dans cette réponse (notées : une seule fois). */
+  excuses_mellow?: boolean;
   /** 21/11 (Max) : la demande se ferme dès la réponse envoyée. */
   fermer?: boolean;
   /** 21/11 : le contenu du jour est signalé à la qualité (jamais à Max). */
@@ -958,7 +1100,7 @@ async function traduire(texte: string, langue: string | null | undefined): Promi
   if (!l || l.startsWith("en")) return texte;
   try {
     const r = (await generateTextFast(
-      `Translate this message into the language whose ISO code is "${l}". Keep links, numbers, "$", "Upwork" and "Ruul" unchanged. ` +
+      `Translate this message into the language whose ISO code is "${l}". Keep links, numbers, "$", "Upwork", "Ruul" and "Mellow" (a company name) unchanged. ` +
         `Same meaning, natural and short, nothing added. Reply with the translation only.\n\n${texte}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : texte;
@@ -972,7 +1114,7 @@ async function traduireEn(texte: string): Promise<string> {
   try {
     const r = (await generateTextFast(
       "Translate this message into natural, friendly English, as written by a support team to a freelancer. Keep links, @ handles, " +
-        "numbers, dates, \"$\", \"Ruul\", \"Upwork\", \"TikTok\" and \"Slack\" unchanged. If it is already in English, return it as is. " +
+        "numbers, dates, \"$\", \"Ruul\", \"Mellow\", \"Upwork\", \"TikTok\" and \"Slack\" unchanged. If it is already in English, return it as is. " +
         `Reply with the message only.\n\n${texte}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : texte;
@@ -1051,7 +1193,7 @@ async function traduireSoigne(texte: string, langue: string | null | undefined):
     const r = (await generateTextFast(
       `Below is an English message and its translation into the language whose ISO code is "${l}". Proofread the translation: ` +
         `fix any mistranslation, wrong, English or non-existent word, so it reads like a native speaker wrote it. Keep "Accept" ` +
-        `(a button name), "@" handles, "TikTok", numbers, dates and "$" unchanged. Same meaning, nothing added. Reply with the ` +
+        `(a button name), "@" handles, "TikTok", "Mellow", numbers, dates and "$" unchanged. Same meaning, nothing added. Reply with the ` +
         `corrected translation only.\n\nENGLISH:\n${texte}\n\nTRANSLATION:\n${premier}`,
     )).trim().replace(/^["«“]+|["»”]+$/g, "");
     return r && r.length < texte.length * 3 ? r : premier;
@@ -1181,6 +1323,8 @@ async function nudgeJeudiRuul(db: Db, lundi: string, comptes: string[], simuler:
   if (!ids.length) return { ok: true, envoyes: 0, deja: 0, erreurs: [] };
   const { data: pause } = await db.rpc("automation_en_pause");
   if (pause === true && !simuler) return { ok: false, error: "automatisation en pause : rien n'est parti" };
+  // 04/12 (Max) : relances v2 sur on : plus de nudge « performance » du jeudi (le rappel du jour à 18 h le remplace).
+  if (!simuler && v2Actif(await lireRelancesV2(db))) return { ok: false, error: "relances v2 : plus de nudge du jeudi (réglage relances_v2)" };
   const { data, error } = await db.rpc("jeudi_nudges_ruul", { p_lundi: lundi, p_comptes: ids });
   if (error) throw new Error(error.message);
   const bilan = { envoyes: 0, deja: 0, email: 0, slack: 0, bandeau: 0, sans_canal: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; texte: string }[] };
@@ -1291,7 +1435,7 @@ async function doublesOffres(db: Db, simuler: boolean) {
   const bilan = { envoyees: 0, erreurs: [] as string[], exemples: [] as { langue: string | null; canal: string; texte_en: string; texte: string }[] };
   for (const o of (data ?? []) as { id: string; poster_id: string; prenom: string | null; canal_paie: string; pays: string | null; handle: string | null; label: string | null; lundi: string; tarif: number | null }[]) {
     const langue = await langueDuPosteur(db, o.poster_id);
-    const canal = o.canal_paie === "ruul" ? "ruul" : "upwork";
+    const canal = plateformeDe(o.canal_paie);
     const en = texteOffreDouble({ prenom: o.prenom, handle: o.handle, tarif: o.tarif === null ? null : Number(o.tarif), lundi: o.lundi, canal });
     const texte = await traduireSoigne(en, langue);
     if (simuler) {
@@ -1323,7 +1467,7 @@ async function doublesDemarrages(db: Db, simuler: boolean) {
       bilan.exemples.push({ langue, texte });
       continue;
     }
-    const r = await envoyerDoublement(db, { poster: o.poster_id, canal: o.canal_paie === "ruul" ? "ruul" : "upwork", cle: `double_demarrage:${o.id}`, en, texte, langue, objet: "Your 2 accounts", tag: "double_demarrage" });
+    const r = await envoyerDoublement(db, { poster: o.poster_id, canal: plateformeDe(o.canal_paie), cle: `double_demarrage:${o.id}`, en, texte, langue, objet: "Your 2 accounts", tag: "double_demarrage" });
     if (r.canaux.some((c) => c !== "dashboard")) {
       await db.rpc("double_demarrage_noter", { p_id: o.id });
       bilan.envoyes++;
@@ -1334,6 +1478,12 @@ async function doublesDemarrages(db: Db, simuler: boolean) {
 }
 
 const TEXTE_FIN_IMMEDIAT = "We're ending our collaboration today, thank you for your understanding.";
+
+/** 05/12 : un réglage { mode: "on" } ; tout le reste (absent, { mode: "off" }) : éteint. Ne lève pas. */
+async function reglageMode(db: Db, cle: string): Promise<boolean> {
+  const { data } = await db.from("reglages").select("valeur").eq("cle", cle).maybeSingle();
+  return modeAllume(data?.valeur);
+}
 
 async function reglageVrai(db: Db, cle: string): Promise<boolean> {
   const { data } = await db.from("reglages").select("valeur").eq("cle", cle).maybeSingle();
@@ -1463,10 +1613,38 @@ async function tentativesRuul(db: Db, poster: string, cle: string): Promise<numb
   return Number(data?.n ?? 0);
 }
 
+/**
+ * 03/12 (Max) : les excuses pour le changement ne vont qu'à qui a été payé (ou invité) par Ruul avant ; une nouvelle
+ * recrue Mellow n'en reçoit pas (même règle que vient_de_ruul de mellow_parcours_etat, 0930). Déjà excusé : vrai aussi.
+ */
+async function sansExcusesMellow(db: Db, poster: string): Promise<boolean> {
+  if ((await tentativesRuul(db, poster, CLE_EXCUSES_MELLOW)) > 0) return true;
+  return !(await vientDeRuul(db, poster));
+}
+
+/** Passé par Ruul avant Mellow (compte, statut ou emails A/B Ruul). */
+async function vientDeRuul(db: Db, poster: string): Promise<boolean> {
+  const { data: p } = await db.from("profiles").select("ruul_compte, ruul_statut, ruul_email_a_at, ruul_email_b_at").eq("id", poster).maybeSingle();
+  return !!p && (p.ruul_compte != null || ["invite", "pret", "paye_1x"].includes(String(p.ruul_statut ?? "")) ||
+    p.ruul_email_a_at != null || p.ruul_email_b_at != null);
+}
+
 async function paysRuulRefuse(db: Db, poster: string): Promise<boolean> {
   const { data } = await db.rpc("ruul_pays_refuse", { p_poster: poster });
   return data === true;
 }
+
+/** 03/12 : son avancée dans Mellow (mellow_posteurs) et son pays (numéro fiscal, vérification). Ne lève pas. */
+async function suiviMellow(db: Db, poster: string): Promise<{ suivi: SuiviMellow | null; pays: string | null }> {
+  const [{ data: m }, { data: h }] = await Promise.all([
+    db.from("mellow_posteurs").select("email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur").eq("poster_id", poster).maybeSingle(),
+    db.from("hub_posteurs").select("pays_code").eq("profile_id", poster).maybeSingle(),
+  ]);
+  return { suivi: (m ?? null) as SuiviMellow | null, pays: h?.pays_code ? String(h.pays_code).toUpperCase() : null };
+}
+
+/** 03/12 : les cas Mellow (réponses fixes) qui reçoivent les excuses pour le changement, une seule fois. */
+const CAS_EXCUSES_MELLOW = /^(mellow_|code_mellow$|paie_mellow$|situation_(frais_mellow|mellow_deux_comptes|pas_freelance_mellow)$)/;
 
 /** Ses 3 étapes Ruul et son email de candidature. */
 async function setupRuul(db: Db, poster: string): Promise<{ etapes: { inscrit: boolean; identite: boolean; banque: boolean; refus_identite?: number }; email: string | null }> {
@@ -1482,7 +1660,11 @@ async function setupRuul(db: Db, poster: string): Promise<{ etapes: { inscrit: b
 
 async function appliquerRegles(
   db: Db,
-  o: { message: string; poster: string | null; plateforme: "ruul" | "upwork" | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean },
+  o: {
+    message: string; poster: string | null; plateforme: Plateforme | null; etat: EtatReel | null; decision: DecisionBot; historique: { bot_reponse?: string | null }[]; simulation: boolean;
+    /** 05/12 : d'où vient le message (dans un salon Slack, une question générale sur Mellow se répond dans le fil). */
+    source?: SourceBot;
+  },
 ): Promise<PlanRegles> {
   const d = o.decision;
   const plan: PlanRegles = {
@@ -1497,6 +1679,14 @@ async function appliquerRegles(
     d.action = null;
     d.action_valeur = null;
     d.risque = d.risque.filter((r) => r !== "argent_tiers" && r !== "hors_plateforme");
+  };
+  // 03/12 (Max) : un posteur Mellow : les excuses pour le passage de Ruul à Mellow devant sa 1re réponse Mellow, une seule fois.
+  const mellow = o.plateforme === "mellow" || o.etat?.canal_paie === "mellow";
+  const excuserMellow = async () => {
+    if (!mellow || !plan.cas || !CAS_EXCUSES_MELLOW.test(plan.cas)) return;
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
+    d.reponse = avecExcuses(d.reponse, deja);
+    plan.excuses_mellow = !deja;
   };
   // 21/11 (Max) : une proposition de 2e compte en cours et un « yes » / « no » court (Upwork, email, Help) : la réponse
   // est enregistrée (le 2e compte est créé s'il ne l'est pas encore) et le posteur reçoit la confirmation.
@@ -1537,6 +1727,7 @@ async function appliquerRegles(
     if (sit.jourCompte) plan.jour_compte = "Contenu faux signalé par le posteur : jour compté comme fait";
     if (sit.ticket) plan.ticket = sit.ticket;
     plan.resume = plan.resume ?? `Situation « ${sit.cle} » : réponse fixe.`;
+    await excuserMellow();
     d.reponse = await traduire(d.reponse, d.langue);
     return plan;
   }
@@ -1575,8 +1766,8 @@ async function appliquerRegles(
     fixe(TEXTES.lien_post, "lien_post");
     plan.incident = { cle: "lien_post", titre: "Liens de posts impossibles à ajouter", groupe_seul: true };
   } else if (cas === "upwork_demande") {
-    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, payé chaque
-    // lundi, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
+    // 21/11 (Max) : pays refusé par Ruul → Upwork sans discuter ; 1re demande → une réponse (pas de frais, même tarif
+    // par semaine, 5 minutes, sa prochaine étape) ; 2e demande → exception Upwork, sans discuter.
     const avant = o.poster ? await tentativesRuul(db, o.poster, "upwork_demande") : 0;
     const refuse = o.poster ? await paysRuulRefuse(db, o.poster) : false;
     if (decisionUpwork({ paysRefuse: refuse, demandesAvant: avant }) === "exception") {
@@ -1609,7 +1800,8 @@ async function appliquerRegles(
   if (cas && cas !== "pas_regle") plan.cas = cas;
 
   // 19/11 (Max) : posteurs Ruul : le code à 6 chiffres (il vient de Ruul) et « quand serai-je payé ? » (le vrai statut).
-  const ruul = o.plateforme === "ruul" || o.etat?.canal_paie === "ruul";
+  // 03/12 : un posteur Mellow n'est jamais traité comme un posteur Ruul (les US restent sur Ruul).
+  const ruul = !mellow && (o.plateforme === "ruul" || o.etat?.canal_paie === "ruul");
   // 21/11 (Max) : réponse à la question « Do you want to end our collaboration? » : « yes » = arrêt, « no » = rien.
   const derniereReponse = o.historique.find((h) => h.bot_reponse)?.bot_reponse ?? null;
   const suiteQuestion = aDemandeArret(derniereReponse) ? reponseDouble(o.message) : null;
@@ -1622,6 +1814,58 @@ async function appliquerRegles(
     // Frustration ou condition : une seule question, jamais d'arrêt sur un doute.
     fixe(QUESTION_ARRET, "arret");
     plan.cas = "arret";
+  }
+  // 03/12 (Max) : posteurs Mellow : les cas connus (invitation, numéro fiscal, vérification, carte…), le code à 6 chiffres
+  // et « quand serai-je payé ? » (payé chaque lundi via Mellow, d'après son avancée dans Mellow). Le même problème une
+  // 3e fois : le support Mellow pour le posteur, un ticket pour l'équipe.
+  if (!plan.cas && mellow && !demandeArretMsg) {
+    const { suivi, pays } = o.poster ? await suiviMellow(db, o.poster) : { suivi: null, pays: null };
+    const paie = estQuestionPaie(o.message) && !estCodeRuul(o.message);
+    const casM0 = paie ? null : detecterCasMellow(o.message, { categorie: d.categorie });
+    // Un bug avec sa capture : on ne redemande pas la capture, la réponse du modèle reste.
+    const casM = casM0 === "bug" && contientCapture(o.message) ? null : casM0;
+    if (casM) {
+      const cle = `mellow_${casM}` as const;
+      const avant = o.poster ? await tentativesRuul(db, o.poster, cle) : 0;
+      plan.cas = cle;
+      plan.tentative_ruul = cle;
+      const nouveau = casM === "pourquoi" && o.poster ? !(await vientDeRuul(db, o.poster)) : false;
+      // 05/12 (Max) : dans un salon Slack, une question générale sur Mellow (inscription, carte, Turquie / IBAN, numéro
+      // fiscal, sécurité, bonus, Ruul) se répond dans le fil ; le message privé seulement pour son adresse ou son compte.
+      const enPublic = o.source === "slack_salon";
+      const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau, enPublic });
+      d.personnel = r.personnel;
+      if (escaladerMellow(avant)) {
+        fixe(TEXTES_MELLOW.support_mellow, "mellow");
+        d.niveau = "adrien";
+        plan.escalade_mellow = true;
+        plan.resume = `Mellow bloqué à l'étape « ${etapeMellow(suivi, pays)} » (${casM}) : 3e demande sur le même problème.`;
+        plan.action_proposee = plan.action_proposee ?? "regarder son compte Mellow (sync) ou contacter le support Mellow";
+      } else {
+        fixe(r.texte, "mellow");
+        if (r.nouvelle_adresse) {
+          // Une nouvelle adresse pour Mellow : l'équipe l'invite (action inviter de la fonction mellow) ; rien n'est changé ici.
+          d.niveau = "adrien";
+          plan.resume = `Posteur Mellow : nouvelle adresse donnée (${r.nouvelle_adresse}) : à inviter sur Mellow.`;
+          plan.action_proposee = `inviter ${r.nouvelle_adresse} sur Mellow (fonction mellow, action inviter, poster_ids)`;
+        }
+      }
+    } else if (estCodeRuul(o.message)) {
+      fixe(texteCodeMellow(suivi?.email ?? null), "mellow");
+      plan.cas = "code_mellow";
+      d.personnel = true;
+    } else if (paie) {
+      fixe(textePaieMellow(suivi, pays), "paie");
+      plan.cas = "paie_mellow";
+      d.personnel = true;
+      // Prêt chez Mellow mais « pas reçu » : on vérifie, Max regarde (jamais de litige sans lui).
+      if (ditPasRecu(o.message) && etapeMellow(suivi, pays) === "pret") {
+        fixe(TEXTES_MELLOW.paie_en_verification, "paie");
+        d.niveau = "max";
+        plan.resume = "Posteur Mellow prêt : dit ne pas avoir reçu sa paie.";
+        plan.action_proposee = "vérifier ses tâches Mellow (mellow_taches) et le paiement chez Mellow";
+      }
+    }
   }
   // 21/11 (Max) : « je n'arrive pas à activer Ruul » : les cas connus réglés par le bot ; le même problème une 3e fois,
   // escalade (#a-os-tickets) avec l'étape bloquée, ce qui a été tenté et une réponse proposée.
@@ -1706,7 +1950,10 @@ async function appliquerRegles(
         // 21/11 (Max) : demande claire = fin immédiate : le message de fin (avec la dernière semaine si elle est due),
         // puis l'arrêt (arrets) : posteur et comptes désactivés, Slack, relances coupées, contrat fermé après la paie.
         const due = s.a_payer.length > 0 || (o.etat.posts_semaine?.publies ?? 0) > 0;
-        const en = TEXTE_FIN_IMMEDIAT + (due ? ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.` : "");
+        // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : « with your next payment ».
+        const en = TEXTE_FIN_IMMEDIAT + (!due ? "" : o.etat.canal_paie === "ruul"
+          ? " Your last validated weeks will of course be paid via Ruul with your next payment."
+          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`);
         fixe(en, "arret");
         plan.cas = "arret";
         plan.arret_immediat = { en };
@@ -1756,6 +2003,15 @@ async function appliquerRegles(
     plan.incident = { cle: d.bug_cle, titre: plan.resume ?? d.raison ?? d.bug_cle, groupe_seul: false };
   }
 
+  // 03/12 (Max) : les excuses pour le passage à Mellow, une seule fois (réponse fixe Mellow, ou réponse du modèle sur Mellow).
+  await excuserMellow();
+  if (mellow && !plan.cas && d.niveau === "bot" && /^mellow/.test(d.categorie) && d.reponse !== TEXTE_ON_VERIFIE) {
+    const deja = o.poster ? await sansExcusesMellow(db, o.poster) : false;
+    // La réponse du modèle est déjà dans la langue du posteur : les excuses sont traduites à part.
+    if (!deja) d.reponse = `${await traduire(TEXTES_MELLOW.excuses, d.langue)} ${d.reponse}`.trim();
+    plan.excuses_mellow = !deja;
+  }
+
   // 5. La langue du message : les textes fixes sont traduits ; « We're checking » aussi.
   if (plan.cas || d.reponse === TEXTE_ON_VERIFIE) d.reponse = await traduire(d.reponse, d.langue);
   if (!d.reponse.trim()) d.reponse = await traduire(TEXTES.equipe, d.langue);
@@ -1780,6 +2036,9 @@ async function apresDemande(
     await db.from("support_demandes").update({
       resume: plan.resume, action_proposee: plan.action_proposee, statut_posteur: plan.statut_posteur,
     }).eq("id", o.demande);
+    // 05/12 (Max, 0967) : le bot n'était pas sûr : noté (récap support de Max, réglage support_recap_max).
+    const incertain = raisonIncertain(d);
+    if (incertain) await db.from("support_demandes").update({ incertain_at: new Date().toISOString(), incertain_pourquoi: incertain }).eq("id", o.demande);
     const source = o.source === "slack_salon" || o.source === "slack_aide" ? "slack" : o.source;
     if (o.poster && plan.tentative_ruul) {
       const { error } = await db.rpc("support_ruul_tentative_noter", { p_poster: o.poster, p_cle: plan.tentative_ruul });
@@ -1791,6 +2050,14 @@ async function apresDemande(
         { onConflict: "poster_id" },
       );
       fait.push(error ? `support Ruul : ${error.message}` : `renvoyé au support Ruul (échéance ${plan.support_ruul.echeance})`);
+    }
+    if (o.poster && plan.excuses_mellow) {
+      const { error } = await db.rpc("support_ruul_tentative_noter", { p_poster: o.poster, p_cle: CLE_EXCUSES_MELLOW });
+      if (error) fait.push(`excuses Mellow : ${error.message}`);
+    }
+    if (plan.escalade_mellow) {
+      const r = await envoyerTicket(db, null, o.demande, "Mellow : le même problème pour la 3e fois. Adrien regarde son compte Mellow (sync) ou contacte le support Mellow, puis valide la réponse (Boîte).");
+      fait.push(r.ok ? "escalade Mellow : ticket #a-os-tickets" : `escalade Mellow : ${(r as { error?: string }).error ?? "échec"}`);
     }
     if (plan.escalade_ruul) {
       const r = await envoyerTicket(db, null, o.demande, "Ruul : le bot a échoué 2 fois sur le même problème. Adrien valide la réponse proposée en un clic (Boîte) ou contacte le support Ruul.");
@@ -1883,7 +2150,7 @@ async function incidentAjouter(db: Db, poster: string | null, demande: string, i
     await db.from("support_demandes").update({ ticket_at: r.ticket_at, ticket_slack_ts: r.ticket_ts }).eq("id", demande);
     if (r.nouveau_posteur && jeton && poster) {
       const f = await fiche(db, poster);
-      await posterSlack(jeton, CANAL_TICKETS, `+ ${f?.nom ?? "un posteur"} (${f?.plateforme === "ruul" ? "Ruul" : "Upwork"}) — même problème.`, r.ticket_ts);
+      await posterSlack(jeton, CANAL_TICKETS, `+ ${f?.nom ?? "un posteur"} (${nomPlateforme(f?.plateforme)}) — même problème.`, r.ticket_ts);
     }
     return `incident ${inc.cle} (${r.nb} posteurs, ticket existant)`;
   }
@@ -1893,7 +2160,7 @@ async function incidentAjouter(db: Db, poster: string | null, demande: string, i
   const i = await lire();
   const texte = [
     `🎫 Ticket (Support OS) — Incident groupé : ${i?.titre ?? inc.titre} (${r.nb} posteurs aujourd'hui)`,
-    ...(i?.posteurs ?? []).map((p) => `• ${p.nom} (${p.plateforme === "ruul" ? "Ruul" : "Upwork"})`),
+    ...(i?.posteurs ?? []).map((p) => `• ${p.nom} (${nomPlateforme(p.plateforme)})`),
     ...(i?.messages ?? []).slice(0, 5).map((m) => `« ${m.replace(/\s+/g, " ")} »`),
     "Réponse déjà envoyée à chacun : « As long as you posted, it's fine… » (pas d'escalade individuelle).",
     `Action proposée : corriger le bug d'ajout du lien. Support : ${OS_URL}/admin/auto/support`,
@@ -2134,7 +2401,7 @@ async function traiterCarteMessage(
       if (d.niveau === "max") {
         const f = await fiche(db, c.poster_id);
         await alerterMax(db, id, {
-          nom: f?.nom ?? "?", plateforme: f?.plateforme === "ruul" ? "ruul" : "upwork", categorie: d.categorie, texte, raison: "urgent",
+          nom: f?.nom ?? "?", plateforme: plateformeDe(f?.plateforme), categorie: d.categorie, texte, raison: "urgent",
           os: d.raison, action: brouillonDe(r) ?? d.reponse,
         });
       }
@@ -2236,7 +2503,7 @@ async function trierDemande(db: Db, id: string) {
   await db.from("support_demandes").update({ ...maj, niveau, raison: os, brouillon }).eq("id", id);
   if (niveau === "max") {
     await alerterMax(db, id, {
-      nom: f?.nom ?? "?", plateforme: dem.plateforme === "ruul" ? "ruul" : "upwork", categorie: dem.categorie, texte: dem.texte,
+      nom: f?.nom ?? "?", plateforme: plateformeDe(dem.plateforme), categorie: dem.categorie, texte: dem.texte,
       raison: dem.categorie === "paiement" ? "paiement" : "urgent", os, action: brouillon,
     });
   }
@@ -2405,7 +2672,12 @@ async function entrainementRegrouper(db: Db) {
     const { data } = await db.from("profiles").select("id, prenom, canal_paie").in("id", ids.slice(i, i + 300));
     for (const p of (data ?? []) as { id: string; prenom: string | null; canal_paie: string | null }[]) profils.set(p.id, p);
   }
-  const plat = (id: string | null) => (id ? (profils.get(id)?.canal_paie === "ruul" ? "ruul" : "upwork") : null) as QuestionLue["plateforme"];
+  // 03/12 : un posteur Mellow compte pour Mellow (plus pour Upwork).
+  const plat = (id: string | null) => {
+    if (!id) return null;
+    const c = profils.get(id)?.canal_paie;
+    return (c === "ruul" || c === "mellow" ? c : "upwork") as QuestionLue["plateforme"];
+  };
   const lues: QuestionLue[] = [
     ...((cq.data ?? []) as { id: string; user_id: string | null; question: string; reponse: string | null; etat: string | null; source: string; slack_nom: string | null; created_at: string }[])
       .filter((q) => (q.question ?? "").trim().length >= 4)
@@ -2417,7 +2689,7 @@ async function entrainementRegrouper(db: Db) {
     ...((sd.data ?? []) as { id: string; poster_id: string | null; texte: string; bot_reponse: string | null; niveau: string | null; plateforme: string | null; source: string; cree_at: string; regle: string | null; slack_user: string | null; email_de: string | null }[])
       .map((d) => ({
         ref: `s:${d.id}`, texte: d.texte, reponse: d.bot_reponse, repondu: d.niveau === "bot" && !!d.bot_reponse && !d.bot_reponse.includes(TEXTE_ATTENTE),
-        plateforme: (d.plateforme === "ruul" ? "ruul" : d.plateforme === "upwork" ? "upwork" : plat(d.poster_id)) as QuestionLue["plateforme"],
+        plateforme: (d.plateforme === "ruul" || d.plateforme === "upwork" || d.plateforme === "mellow" ? d.plateforme : plat(d.poster_id)) as QuestionLue["plateforme"],
         source: d.source === "help" ? "Help" : d.source === "email" ? "Email" : "Slack", qui: (d.poster_id ? profils.get(d.poster_id)?.prenom : null) ?? d.slack_user ?? d.email_de ?? null,
         at: d.cree_at, regle: d.regle,
       })),
@@ -2576,7 +2848,7 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
     if ((deja ?? []).length) { bilan.push({ de: e.de, ignore: "déjà reçu" }); continue; }
     let poster = await posteurParEmail(db, e.de);
     // 13/11 (Max) : une capture jointe est lue (décrite en une phrase) et ajoutée au message.
-    const captures = await decrireImagesBrevo(e.images ?? []);
+    const captures = await decrireImagesBrevo(db, e.images ?? [], { ref: e.messageId, poster, texte: e.texte });
     const corpsEmail = captures.length ? `${e.texte}\n\n${captures.map((c) => `[Screenshot: ${c}]`).join("\n")}` : e.texte;
     const texte = e.sujet && !/^re:/i.test(e.sujet) ? `${e.sujet}\n\n${corpsEmail}` : corpsEmail;
     // 13/11 (Max) : un simple accusé d'un posteur : pas de demande ni de réponse, « vu » dans son fil.
@@ -2658,7 +2930,7 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
  * va à Max (« We're checking » dans le fil seulement pour une vraie remontée). Jamais de renvoi vers Help ni #questions
  * quand on connaît le posteur. Tout passe par la page Contrôle.
  */
-async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: "ruul" | "upwork" | null }) {
+async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string; auteur: string; texte: string; nom: string | null; plateforme: Plateforme | null; equipeTaguee?: boolean }) {
   const filReponse = o.fil ?? o.ts;
   const texte = o.texte.trim();
   if (!o.canal || !o.ts || texte.length < 2) return { ok: false, error: "canal, ts et texte requis" };
@@ -2666,6 +2938,27 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
   if ((deja ?? []).length) return { ok: true, deja: true };
   const { data: p } = await db.from("profiles").select("id").eq("slack_user_id", o.auteur).limit(1).maybeSingle();
   const poster = (p?.id as string | undefined) ?? null;
+  // 05/12 (Max) : un message qui tague l'équipe (« @Adrien … ») lui est adressé : il entre au support pour elle, le bot se tait.
+  if (o.equipeTaguee) {
+    const { data: aj, error } = await db.rpc("support_ajouter", {
+      p: {
+        poster_id: poster, type: "question", categorie: "autre", texte, source: "slack_salon", escalader: true, plateforme: o.plateforme,
+        bot_reponse: null, bot_decision: "adrien", brouillon: null, slack_canal: o.canal, slack_ts: o.ts, slack_user: o.nom ?? o.auteur,
+      },
+    });
+    if (error) return { ok: false, error: `support_ajouter : ${error.message}` };
+    const id = (aj as { id?: string } | null)?.id ?? null;
+    if (id) await db.from("support_demandes").update({ niveau: "adrien", raison: RAISON_EQUIPE_TAGUEE }).eq("id", id);
+    return { ok: true, id, niveau: "adrien", envoi: "rien (équipe taguée)" };
+  }
+  // 05/12 (refonte du support) : le bot v2 (réglage support_bot_v2 : on = il répond, simulation = il calcule à côté).
+  const modeV2 = await lireModeV2(db);
+  const messageV2: MessageV2 = { canal: "slack", poster, texte, at: heureSlack(o.ts), slack: { canal: o.canal, ts: o.ts, fil: o.fil ?? null, public: true } };
+  if (modeV2 === "on" && !estDemandeArret(texte)) {
+    const s = await repondreV2(db, messageV2, depsV2(db, { plateforme: o.plateforme, nom: o.nom ?? o.auteur }));
+    return { ok: s.ok, id: s.id, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+  }
+  if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
   if (poster && accuseReception(texte)) {
     await noterVu(db, poster, "slack", texte, `slack:${o.canal}:${o.ts}`);
     return { ok: true, vu: true };
@@ -2725,9 +3018,27 @@ async function messageSlack(db: Db, o: { canal: string; ts: string; fil?: string
  * 21/11 (Max) : la suite d'un fil Slack suivi (le posteur répond au bot) : le bot lit le message, vérifie et répond dans
  * le même fil. Un simple « thanks » / « ok » : noté vu, pas de réponse.
  */
-async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; texte: string; demande: string; poster: string | null }) {
+async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; ts?: string | null; texte: string; demande: string; poster: string | null; equipeTaguee?: boolean }) {
   const maintenant = new Date().toISOString();
   if (o.texte.length < 1) return { ok: true, ignore: "vide" };
+  // 05/12 (Max) : « @Adrien something is not right » : le message est pour l'équipe. Il entre dans le fil de la demande,
+  // qui repasse « à répondre » pour elle ; le bot ne répond pas à sa place.
+  if (o.equipeTaguee) {
+    await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: o.poster, texte: o.texte.slice(0, 4000) });
+    await db.from("support_demandes").update({ statut: "ouvert", posteur_at: maintenant, maj_at: maintenant }).eq("id", o.demande);
+    return { ok: true, id: o.demande, envoi: "rien (équipe taguée)" };
+  }
+  // 05/12 (refonte du support) : le bot v2 lit tout le fil (réglage support_bot_v2 : on = il répond, simulation = à côté).
+  const modeV2 = await lireModeV2(db);
+  const messageV2: MessageV2 = {
+    canal: "slack", poster: o.poster, texte: o.texte, at: o.ts ? heureSlack(o.ts) : maintenant, demande: o.demande,
+    slack: { canal: o.canal, ts: o.ts || `${o.parent_ts}:${Date.now()}`, fil: o.parent_ts, public: true },
+  };
+  if (modeV2 === "on" && !estDemandeArret(o.texte)) {
+    const s = await repondreV2(db, messageV2, depsV2(db));
+    return { ok: s.ok, id: s.id ?? o.demande, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+  }
+  if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
   await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: o.poster, texte: o.texte.slice(0, 4000) });
   if (accuseReception(o.texte)) {
     await db.from("support_demandes").update({ posteur_at: maintenant, maj_at: maintenant }).eq("id", o.demande);
@@ -2754,23 +3065,20 @@ async function suiteFilSlack(db: Db, o: { canal: string; parent_ts: string; text
   return { ok: true, id: o.demande, niveau: parBot ? "bot" : d.niveau, envoi };
 }
 
-/** Les images jointes d'un email Brevo, téléchargées (API Brevo) et décrites par le modèle. Ne lève pas. */
-async function decrireImagesBrevo(images: { nom: string; type: string; jeton: string }[]): Promise<string[]> {
-  const cle = Deno.env.get("BREVO_API_KEY");
-  if (!cle || !images.length) return [];
+/**
+ * Les images jointes d'un email Brevo, téléchargées (API Brevo) et lues EN IMAGE par le modèle ; chaque lecture est
+ * enregistrée dans support_captures (05/12, _shared/support_captures.ts). Ne lève pas.
+ */
+async function decrireImagesBrevo(
+  db: Db,
+  images: { nom: string; type: string; jeton: string }[],
+  o: { ref: string; poster: string | null; texte: string },
+): Promise<string[]> {
+  if (!Deno.env.get("BREVO_API_KEY") || !images.length) return [];
   const sortie: string[] = [];
   for (const im of images) {
-    try {
-      const r = await fetch(`https://api.brevo.com/v3/inbound/attachments/${encodeURIComponent(im.jeton)}`, { headers: { "api-key": cle } });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      const octets = new Uint8Array(await r.arrayBuffer());
-      let binaire = "";
-      for (let i = 0; i < octets.length; i += 0x8000) binaire += String.fromCharCode(...octets.subarray(i, i + 0x8000));
-      sortie.push((await decrireCapture(btoa(binaire), im.type === "image/jpg" ? "image/jpeg" : im.type)).slice(0, 600));
-    } catch (erreur) {
-      console.warn(`[support] capture ${im.nom} : ${messageErreur(erreur)}`);
-      sortie.push(`${im.nom} (image not readable)`);
-    }
+    const c = await lireCaptureEmail(db, im, o);
+    sortie.push(c.statut === "lu" && c.lecture ? texteLecture(c.lecture) : CAPTURE_ILLISIBLE);
   }
   return sortie;
 }
@@ -2785,9 +3093,13 @@ async function decrireImagesBrevo(images: { nom: string; type: string; jeton: st
 async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: string; poster: string | null; apresFin: boolean }) {
   const texte = o.texte.trim().slice(0, 3900);
   if (!o.e164 || texte.length < 2) return { ok: false, error: "e164 et texte requis" };
-  const poster = o.poster;
+  // 05/12 (Max) : un numéro sans posteur : candidat Join ou posteur retrouvé (son numéro, une demande récente, l'email
+  // cité). Lecture seule : rien n'est écrit dans les candidatures ni les profils.
+  const qui = o.poster ? null : await identifierNumero(db, o.e164, o.wamid, texte);
+  const poster = o.poster ?? qui?.poster ?? null;
+  const candidat = poster ? null : (qui?.candidat ?? null);
   const { data: prof } = poster ? await db.from("profiles").select("prenom, nom, canal_paie").eq("id", poster).maybeSingle() : { data: null };
-  const plateforme = prof?.canal_paie === "ruul" ? "ruul" : poster ? "upwork" : null;
+  const plateforme = poster ? plateformeDe(prof?.canal_paie) : null;
   const nom = prof ? [prof.prenom, prof.nom].filter(Boolean).join(" ") : o.e164;
 
   if (o.apresFin) {
@@ -2806,16 +3118,43 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     return { ok: true, id, niveau: "max", envoi: "rien (remonté à Max)" };
   }
 
+  // 05/12 (refonte du support) : le bot v2 lit toute la conversation WhatsApp (réglage support_bot_v2 : on = il répond,
+  // simulation = il calcule à côté). Une demande d'arrêt garde sa procédure habituelle.
+  const modeV2 = await lireModeV2(db);
+  if (modeV2 !== "off") {
+    const { data: recu } = await db.from("whatsapp_recus").select("recu_at").eq("wamid", o.wamid).limit(1).maybeSingle();
+    const messageV2: MessageV2 = { canal: "whatsapp", poster, texte, at: (recu?.recu_at as string | null) ?? new Date().toISOString(), e164: o.e164, wamid: o.wamid };
+    if (modeV2 === "on" && !estDemandeArret(texte)) {
+      const s = await repondreV2(db, messageV2, depsV2(db, { plateforme: prof?.canal_paie ?? null, nom }));
+      return { ok: s.ok, id: s.id, niveau: s.niveau, envoi: s.envoi, ...(s.error ? { error: s.error } : {}) };
+    }
+    if (modeV2 === "simulation") enArrierePlan(simulerV2(db, messageV2, depsSimulationV2(db)));
+  }
+  // 05/12 (Max) : toujours sans posteur : plus de boucle « send us your email ». Un « ok » ne reçoit rien, l'email n'est
+  // demandé qu'une fois, puis « on vérifie » une fois et Max ; ensuite les messages entrent dans la demande remontée.
+  let escaladee: string | null = null;
+  if (!poster && qui) {
+    const suite = suiteSansPosteur({ texte, candidat: !!candidat, emailsCites: qui.emails.length, recentes: qui.recentes });
+    if (suite.suite === "rien") return { ok: true, vu: true, niveau: "vu", envoi: "rien" };
+    if (suite.suite === "rattacher") return await rattacherWhatsApp(db, { demande: suite.demande, texte, rouvrir: suite.rouvrir });
+    if (suite.suite === "on_verifie") return await onVerifieNumero(db, { e164: o.e164, wamid: o.wamid, texte, raison: suite.raison, emails: qui.emails, textes: qui.textes, langue: candidat?.langue ?? null });
+    escaladee = suite.escaladee;
+  }
   if (poster && accuseReception(texte)) {
     await noterVu(db, poster, "whatsapp", texte, `whatsapp:${o.wamid}`);
     return { ok: true, vu: true, niveau: "vu", envoi: "rien" };
   }
-  const r = await deciderBot(db, { message: texte, source: "help", poster, profil: null, canal: "help" });
+  const r = await deciderBot(db, {
+    message: texte, source: "help", poster, profil: null, canal: "help", candidat,
+    historique: !poster && qui?.historique.length ? qui.historique : null,
+  });
   const d = r.decision;
   if (d.categorie === "salutation" && poster) {
     await noterVu(db, poster, "whatsapp", texte, `whatsapp:${o.wamid}`);
   }
   const parBot = d.niveau === "bot" && d.reponse !== TEXTE_ON_VERIFIE;
+  // 05/12 : un candidat déjà remonté (« We're checking » déjà envoyé) : une nouvelle remontée entre dans la même demande.
+  if (escaladee && !parBot) return await rattacherWhatsApp(db, { demande: escaladee, texte, rouvrir: true });
   let action: string | null = null;
   if (parBot && poster && d.action) action = await executerAction(db, poster, d, texte);
   let envoi = "rien";
@@ -2846,6 +3185,167 @@ async function messageWhatsApp(db: Db, o: { e164: string; wamid: string; texte: 
     }
   }
   return { ok: true, id, niveau: parBot ? "bot" : d.niveau, envoi };
+}
+
+/** 05/12 : ce qu'on sait d'un numéro WhatsApp sans posteur (lecture seule). */
+interface NumeroWhatsApp {
+  poster: string | null;
+  candidat: CandidatJoin | null;
+  emails: string[];
+  /** Ses demandes des dernières 24 h, la plus récente d'abord. */
+  recentes: DemandeNumero[];
+  /** Ses demandes récentes pour le bot (« DÉJÀ RÉPONDU »). */
+  historique: { cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[];
+  /** Ses messages des dernières 24 h (pour la langue). */
+  textes: string[];
+}
+
+const CHAMPS_CANDIDAT = "id, prenom, pays, langue, decision, cree_at, profile_id, whatsapp_e164";
+
+/**
+ * 05/12 (Max) : un numéro sans posteur_contacts. Dans l'ordre : sa candidature Join (même numéro) reliée à un profil ;
+ * le posteur d'une de ses demandes des 30 derniers jours ; l'email cité dans ce message ou ses messages des 30 derniers
+ * jours (profils, puis candidatures), seulement si ce posteur n'a pas déjà un autre numéro WhatsApp. Sinon sa
+ * candidature (sans profil) s'il en a une. `emails` : ceux de ce message seulement.
+ */
+async function identifierNumero(db: Db, e164: string, wamid: string, texte: string): Promise<NumeroWhatsApp> {
+  const emails = extraireEmails(texte);
+  const vide: NumeroWhatsApp = { poster: null, candidat: null, emails, recentes: [], historique: [], textes: [] };
+  try {
+    const depuis30 = new Date(Date.now() - 30 * 86_400_000).toISOString();
+    const depuis24 = Date.now() - 86_400_000;
+    const [{ data: cand }, { data: recus }] = await Promise.all([
+      db.from("join_candidatures").select(CHAMPS_CANDIDAT).eq("whatsapp_e164", e164).not("test", "is", true)
+        .order("cree_at", { ascending: false }).limit(1).maybeSingle(),
+      db.from("whatsapp_recus").select("demande_id, texte, recu_at").eq("de", e164).neq("wamid", wamid).gte("recu_at", depuis30)
+        .order("recu_at", { ascending: false }).limit(60),
+    ]);
+    const lus = (recus ?? []) as { demande_id: string | null; texte: string | null; recu_at: string }[];
+    const ids = [...new Set(lus.map((x) => x.demande_id).filter((x): x is string => !!x))];
+    const { data: dems } = ids.length
+      ? await db.from("support_demandes").select("id, poster_id, niveau, statut, cree_at, categorie, texte, bot_reponse").in("id", ids)
+        .order("cree_at", { ascending: false })
+      : { data: [] };
+    const demandes = (dems ?? []) as { id: string; poster_id: string | null; niveau: string | null; statut: string | null; cree_at: string; categorie: string | null; texte: string; bot_reponse: string | null }[];
+    const info: NumeroWhatsApp = {
+      ...vide,
+      recentes: demandes.filter((d) => new Date(d.cree_at).getTime() >= depuis24)
+        .map((d) => ({ id: d.id, niveau: d.niveau, statut: d.statut, cree_at: d.cree_at })),
+      historique: demandes.slice(0, 10).map((d) => ({ cree_at: d.cree_at, categorie: d.categorie, texte: d.texte ?? "", bot_reponse: d.bot_reponse })),
+      textes: lus.filter((x) => new Date(x.recu_at).getTime() >= depuis24).map((x) => x.texte ?? "").filter(Boolean).slice(0, 10),
+    };
+    let candidat = (cand as CandidatJoin | null) ?? null;
+    if (candidat?.profile_id) return { ...info, poster: candidat.profile_id };
+    const dejaRelie = demandes.find((d) => d.poster_id)?.poster_id ?? null;
+    if (dejaRelie) return { ...info, poster: dejaRelie };
+    // L'email cité dans ce message, puis ceux de ses messages des 30 derniers jours (rien n'est enregistré : on relit).
+    const aChercher = [...new Set([...emails, ...lus.flatMap((x) => extraireEmails(x.texte ?? ""))])].slice(0, 3);
+    for (const email of aChercher) {
+      const motif = motifExact(email);
+      for (const colonne of ["email", "email_perso"]) {
+        const { data: profs } = await db.from("profiles").select("id").ilike(colonne, motif).limit(2);
+        if (profs?.length === 1 && await numeroLibre(db, profs[0].id as string, e164)) return { ...info, poster: profs[0].id as string };
+      }
+      const { data: c } = await db.from("join_candidatures").select(CHAMPS_CANDIDAT).ilike("email", motif).not("test", "is", true)
+        .order("cree_at", { ascending: false }).limit(1).maybeSingle();
+      const parEmail = (c as CandidatJoin | null) ?? null;
+      if (!parEmail || (parEmail.whatsapp_e164 && parEmail.whatsapp_e164 !== e164)) continue;
+      if (parEmail.profile_id && await numeroLibre(db, parEmail.profile_id, e164)) return { ...info, poster: parEmail.profile_id };
+      if (!parEmail.profile_id && !candidat) candidat = parEmail;
+    }
+    return { ...info, candidat };
+  } catch (e) {
+    console.warn(`[support] numéro WhatsApp sans posteur : ${messageErreur(e)}`);
+    return vide;
+  }
+}
+
+/** Le posteur n'a pas déjà un autre numéro WhatsApp (sinon l'email cité ne suffit pas à le relier à ce numéro). */
+async function numeroLibre(db: Db, poster: string, e164: string): Promise<boolean> {
+  const { data } = await db.from("posteur_contacts").select("whatsapp_e164").eq("poster_id", poster).not("whatsapp_e164", "is", null).limit(5);
+  return !(data ?? []).some((c) => c.whatsapp_e164 && c.whatsapp_e164 !== e164);
+}
+
+/** 05/12 : le message entre dans le fil d'une demande déjà ouverte ; rien n'est envoyé. */
+async function rattacherWhatsApp(db: Db, o: { demande: string; texte: string; rouvrir: boolean }) {
+  const maintenant = new Date().toISOString();
+  const { error } = await db.from("support_messages").insert({ demande_id: o.demande, auteur: "posteur", auteur_id: null, texte: o.texte.slice(0, 4000) });
+  if (error) return { ok: false, error: `support_messages : ${error.message}` };
+  await db.from("support_demandes").update(o.rouvrir ? { posteur_at: maintenant, maj_at: maintenant } : { maj_at: maintenant }).eq("id", o.demande);
+  return { ok: true, id: o.demande, niveau: "rattache", envoi: "rien (déjà dans la demande)" };
+}
+
+/** 05/12 : numéro inconnu, email déjà demandé (ou cité mais introuvable) : « We're checking » une fois, la demande à Max. */
+async function onVerifieNumero(db: Db, o: { e164: string; wamid: string; texte: string; raison: string; emails: string[]; textes: string[]; langue: string | null }) {
+  const langue = detecterLangue([o.texte, ...o.textes].join("\n"), { prefere: o.langue }) ?? o.langue ?? "en";
+  const corps = signer(await traduire(TEXTE_ON_VERIFIE, langue), langue);
+  const w = await envoyerWhatsApp(db, { e164: o.e164, posterId: null, motif: "reponse_bot", cle: `bot:${o.wamid}`, texte: corps });
+  const envoi = w.ok ? "whatsapp" : `whatsapp : ${w.erreur ?? w.statut}`;
+  const { data: aj, error } = await db.rpc("support_ajouter", {
+    p: { poster_id: null, type: "question", categorie: "autre", texte: o.texte, source: "whatsapp", escalader: true, bot_decision: "max" },
+  });
+  if (error) return { ok: false, error: `support_ajouter : ${error.message}` };
+  const id = (aj as { id?: string } | null)?.id ?? null;
+  if (id) {
+    const raison = `${o.raison}${o.emails.length ? ` (${o.emails.join(", ")})` : ""}. À l'équipe de répondre : le bot ne redemande plus l'email.`;
+    await db.from("support_demandes").update({ niveau: "max", raison: `${raison} (WhatsApp ; réponse : ${envoi})`, langue }).eq("id", id);
+    await db.from("whatsapp_envois").update({ demande_id: id }).eq("cle", `bot:${o.wamid}`);
+    await alerterMax(db, id, { nom: o.e164, plateforme: "upwork", categorie: "autre", texte: o.texte, raison: "urgent", os: raison, action: null });
+  }
+  return { ok: true, id, niveau: "max", envoi };
+}
+
+// ---------------------------------------------------------------------------
+// 05/12 (Max : « le support est trop bête… ») : le bot support v2 (_shared/support_v2.ts), derrière reglages.support_bot_v2
+// ({"mode": "off" | "simulation" | "on"}, éteint par défaut). Ses actions passent par le module des actions du support,
+// derrière support_bot_v2_actions (éteint par défaut).
+// ---------------------------------------------------------------------------
+
+/** Une tâche après la réponse (EdgeRuntime.waitUntil) ; hors Edge, elle tourne simplement. */
+function enArrierePlan(p: Promise<unknown>) {
+  const edge = (globalThis as { EdgeRuntime?: { waitUntil: (p: Promise<unknown>) => void } }).EdgeRuntime;
+  const sur = p.catch((e) => console.warn(`[support v2] arrière-plan : ${messageErreur(e)}`));
+  if (edge) edge.waitUntil(sur);
+}
+
+/** L'heure d'un message Slack (son ts) en ISO. */
+function heureSlack(ts: string): string {
+  const n = Number(String(ts).split(":")[0]);
+  return Number.isFinite(n) && n > 0 ? new Date(n * 1000).toISOString() : new Date().toISOString();
+}
+
+/** Simulation : les mêmes actions proposées, exécutées en simulation seulement (rien n'est fait ni envoyé). */
+function depsSimulationV2(db: Db): DepsV2 {
+  return { actions: ACTIONS_V2, executer: executeurV2(db) };
+}
+
+function depsV2(db: Db, o: { plateforme?: string | null; nom?: string | null } = {}): DepsOn {
+  return {
+    actions: ACTIONS_V2,
+    executer: executeurV2(db, { motDePasse: (poster) => envoyerLienMotDePasse(db, poster, null) }),
+    envoyerPrive: (poster, texte) => envoyerPriveV2(db, poster, texte),
+    alerter: (demande, a) =>
+      alerterMax(db, demande, { nom: o.nom ?? "?", plateforme: plateformeDe(o.plateforme ?? null), categorie: a.categorie, texte: a.texte, raison: "urgent", os: `v2 : ${a.raison}`, action: null }),
+    plateforme: o.plateforme ?? null,
+    nom: o.nom ?? null,
+  };
+}
+
+/**
+ * Une réponse personnelle à un message d'un salon Slack public : en message privé Slack (si les messages privés aux
+ * posteurs ne sont pas en pause), sinon par email. Rien n'est écrit dans le salon.
+ */
+async function envoyerPriveV2(db: Db, poster: string, texte: string): Promise<{ ok: boolean; canal: string; erreur?: string }> {
+  if (!(await dmSlackEnPause(db, poster))) {
+    const dm = await ecrireAuPosteur(db, poster, texte, fetch, undefined, { malgreStop: "reponse" });
+    if (dm.statut === "envoye") return { ok: true, canal: "slack_prive" };
+  }
+  const c = await contactPosteur(db, poster);
+  if (!c.email) return { ok: false, canal: "email", erreur: "pas d'email" };
+  const objet = "Your question on Slack";
+  const e = rendreEmailRuul({ objet, corps: `Hi ${c.prenom || "there"},\n\n${texte}`, lienStop: OS_URL, sansPied: true });
+  const r = await envoyerEmailSite(c.email, objet, e.html, e.texte, OS_URL, ["support", "reponse_privee_v2"]);
+  return r.ok ? { ok: true, canal: "email" } : { ok: false, canal: "email", erreur: r.erreur ?? "échec" };
 }
 
 async function noterVu(db: Db, poster: string, canal: string, texte: string, ref: string) {
@@ -2977,4 +3477,91 @@ async function qualiteSemaine(db: Db, lundi: string | null, envoyer: boolean) {
   if (!jeton) return { ok: false, error: "jeton Slack absent" };
   const r = await posterSlack(jeton, MAX_SLACK, texte);
   return r.ok ? { ok: true } : { ok: false, error: r.error ?? "Slack" };
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// 05/12 (Max, 0970) : l'escalade paie vers Grok (#grok-paie), derrière support_grok_paie (éteint par défaut)
+// ---------------------------------------------------------------------------------------------------------------
+
+const ESSAIS_GROK = 3;
+
+/** Le message #grok-paie d'une demande : posteur (prénom + initiale, id), semaine, montant, ce que l'OS voit, solutions. */
+async function texteGrokDemande(db: Db, d: Record<string, unknown>): Promise<string> {
+  const poster = (d.poster_id as string | null) ?? null;
+  const [{ data: p }, base, paie, { data: wa }] = await Promise.all([
+    poster ? db.from("profiles").select("prenom, nom, canal_paie, upwork_contract_id").eq("id", poster).maybeSingle() : Promise.resolve({ data: null }),
+    poster ? db.rpc("support_contexte", { p_poster: poster }) : Promise.resolve({ data: null, error: null }),
+    poster ? db.rpc("support_contexte_paie", { p_poster: poster }) : Promise.resolve({ data: null, error: null }),
+    db.from("whatsapp_max_problemes").select("code").eq("demande_id", d.id as string).order("cree_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  const donnees: DonneesPaie = {
+    canal_paie: (p?.canal_paie as string | null) ?? (d.plateforme as string | null) ?? null,
+    contrat_upwork: (p?.upwork_contract_id as string | null) ?? null,
+    contexte: { ...((paie.data ?? {}) as Record<string, unknown>), ...((base.data ?? {}) as Record<string, unknown>) },
+  };
+  const s = semaineAttendue(donnees);
+  const voit = cequeVoitOS(donnees);
+  const demande = String(d.resume ?? d.texte ?? "");
+  let solutions: string[] | null = null;
+  try {
+    solutions = lireSolutions(await generateTextFast(promptSolutions({ demande: String(d.texte ?? demande), semaine: s.semaine, montant: s.montant, voit, canal: donnees.canal_paie })));
+  } catch (erreur) {
+    console.warn(`[support] grok paie, solutions : ${messageErreur(erreur)}`);
+  }
+  return texteGrokPaie({
+    nom: nomCourt(p?.prenom as string | null, p?.nom as string | null), posteur: poster, demande: String(d.texte ?? demande),
+    code: (wa?.code as string | undefined) ?? null, canal: donnees.canal_paie, niveau: (d.niveau as string | null) ?? null,
+    semaine: s.semaine, montant: s.montant, payee: s.payee, voit, solutions: solutions ?? solutionsParDefaut(donnees, s), lien: `${OS_URL}/admin/auto/support`,
+  });
+}
+
+async function grokPaie(db: Db, simuler: boolean) {
+  const { data: rv } = await db.from("reglages").select("valeur").eq("cle", "support_grok_paie").maybeSingle();
+  const r = lireReglageGrokPaie(rv?.valeur);
+  if (!r.actif && !simuler) return { ok: true, ignore: "réglage support_grok_paie éteint" };
+  const { data, error } = await db.from("support_demandes")
+    .select("id, poster_id, categorie, risque, niveau, statut, texte, resume, plateforme")
+    .eq("statut", "ouvert").in("niveau", ["adrien", "max"]).is("doublon_de", null).gte("cree_at", seuilGrok(r))
+    .order("cree_at").limit(100);
+  if (error) throw new Error(`support_demandes : ${error.message}`);
+  const paie = ((data ?? []) as Record<string, unknown>[]).filter((d) => estPaieNonReglee(d as Parameters<typeof estPaieNonReglee>[0]));
+  if (!paie.length) return { ok: true, candidats: 0 };
+  const { data: deja } = await db.from("support_grok_paie").select("demande_id, statut, essais").in("demande_id", paie.map((d) => d.id as string));
+  const etat = new Map(((deja ?? []) as { demande_id: string; statut: string; essais: number }[]).map((x) => [x.demande_id, x]));
+  const aFaire = paie.filter((d) => {
+    const e = etat.get(d.id as string);
+    return !e || (e.statut === "erreur" && e.essais < ESSAIS_GROK);
+  }).slice(0, r.maxParPassage);
+  if (simuler) {
+    const textes: string[] = [];
+    for (const d of aFaire) textes.push(await texteGrokDemande(db, d));
+    return { ok: true, simulation: true, actif: r.actif, candidats: paie.length, textes };
+  }
+  const jeton = jetonSlackFaq();
+  if (!jeton) return { ok: false, error: "pas de jeton Slack" };
+  const bilan = { envoyes: 0, erreurs: [] as string[] };
+  for (const d of aFaire) {
+    const id = d.id as string;
+    // Pris d'abord (statut « envoi ») : deux passages ne postent jamais deux fois la même demande.
+    const e = etat.get(id);
+    const { data: pris } = e
+      ? await db.from("support_grok_paie").update({ statut: "envoi" }).eq("demande_id", id).eq("statut", "erreur").select("id")
+      : await db.from("support_grok_paie").upsert({ demande_id: id, poster_id: d.poster_id ?? null, statut: "envoi" }, { onConflict: "demande_id", ignoreDuplicates: true }).select("id");
+    if (!pris?.length) continue;
+    let texte = "";
+    let res: { ok: boolean; ts?: string; error?: string };
+    try {
+      texte = await texteGrokDemande(db, d);
+      res = await posterSlack(jeton, r.canal, texte);
+    } catch (erreur) {
+      res = { ok: false, error: messageErreur(erreur) };
+    }
+    await db.from("support_grok_paie").update({
+      statut: res.ok ? "envoye" : "erreur", canal: r.canal, slack_ts: res.ts ?? null, texte: texte || null, erreur: res.ok ? null : res.error ?? "?",
+      essais: (e?.essais ?? 0) + 1, envoye_at: res.ok ? new Date().toISOString() : null,
+    }).eq("demande_id", id);
+    if (res.ok) bilan.envoyes++;
+    else bilan.erreurs.push(`${id} : ${res.error}`);
+  }
+  return { ok: true, candidats: paie.length, ...bilan };
 }

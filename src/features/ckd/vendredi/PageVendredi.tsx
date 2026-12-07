@@ -1,0 +1,181 @@
+/**
+ * 04/12 (Max) : « Vendredi : ce qui part samedi ». Chaque compte qui poste, avec la décision du moteur unique
+ * (fonction `vendredi`), sa raison, l'historique du posteur, la preuve (relevé TikTok d'un zéro post) et la réponse
+ * du posteur au pop-up du vendredi. Max change une décision (Kill & pay, Kill & don't pay, Recréer, Garder) ;
+ * samedi 18 h (Paris), ce qui reste part tout seul si le réglage `samedi_auto` est sur « on ».
+ */
+import * as React from "react";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useSearchParams } from "react-router-dom";
+
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Chargement, ErreurChargement } from "@/components/ui/etats";
+import { aujourdhuiParis } from "@/features/moteur/cohortes";
+import { cn } from "@/lib/utils";
+
+import { lundiDeLaSemaine } from "../decisions/logique";
+import {
+  calculerVendredi, deciderVendredi, type DecisionVendredi, type LigneVendredi, lireVendredi, resumeVendredi, simulerSamedi,
+} from "./api";
+import {
+  compterVendredi, filtrerVendredi, type FiltreVendredi, LIBELLE_CATEGORIE, LIBELLE_CLASSE, LIBELLE_DECISION, LIBELLE_DRAPEAU,
+  resumeHistorique, resumePreuve,
+} from "./logique";
+
+const DECISIONS: DecisionVendredi[] = ["kill_pay", "kill_np", "recreate", "keep"];
+const FILTRES: { f: FiltreVendredi; libelle: string }[] = [
+  { f: "a_voir", libelle: "À voir" },
+  { f: "kills", libelle: "Kills" },
+  { f: "pas_sur", libelle: "Pas sûr" },
+  { f: "us", libelle: "🇺🇸 Américains" },
+  { f: "tout", libelle: "Tout" },
+];
+
+const VARIANTE: Record<DecisionVendredi, "error" | "warning" | "info" | "neutral"> = {
+  kill_np: "error",
+  kill_pay: "warning",
+  recreate: "info",
+  keep: "neutral",
+};
+
+export function PageVendredi({ maintenant }: { maintenant?: Date }) {
+  const [params] = useSearchParams();
+  const lundi = lundiDeLaSemaine(aujourdhuiParis(maintenant ?? new Date()));
+  const qc = useQueryClient();
+  const lu = useQuery({ queryKey: ["vendredi", lundi], queryFn: () => lireVendredi(lundi) });
+  const [filtre, setFiltre] = React.useState<FiltreVendredi>("a_voir");
+  const [message, setMessage] = React.useState<string | null>(null);
+  const rafraichir = () => void qc.invalidateQueries({ queryKey: ["vendredi", lundi] });
+  const calcul = useMutation({
+    mutationFn: () => calculerVendredi(lundi),
+    onSuccess: (r) => {
+      setMessage(r.ok
+        ? `Recalculé : ${r.comptes} comptes, ${r.apify} profils relevés${r.apify_restants ? `, ${r.apify_restants} restants (relancer)` : ""}${r.erreurs.length ? ` · ${r.erreurs.join(" · ")}` : ""}`
+        : `Erreur : ${r.error ?? "?"}`);
+      rafraichir();
+    },
+    onError: (e: Error) => setMessage(`Erreur : ${e.message}`),
+  });
+  const simulation = useMutation({
+    mutationFn: () => simulerSamedi(lundi),
+    onSuccess: (r) => setMessage(`Samedi ferait : ${r.a_faire.length ? r.a_faire.map((x) => `@${x.handle ?? "?"} ${LIBELLE_DECISION[x.decision]}`).join(", ") : "rien"}`),
+    onError: (e: Error) => setMessage(`Erreur : ${e.message}`),
+  });
+  const resume = useMutation({
+    mutationFn: () => resumeVendredi(lundi),
+    onSuccess: async (r) => {
+      try {
+        await navigator.clipboard.writeText(r.texte);
+        setMessage("Résumé copié.");
+      } catch {
+        setMessage(r.texte);
+      }
+    },
+    onError: (e: Error) => setMessage(`Erreur : ${e.message}`),
+  });
+
+  const lignes = lu.data ?? [];
+  const n = compterVendredi(lignes);
+  const montres = filtrerVendredi(lignes, filtre);
+  return (
+    <section className="space-y-3" data-testid="page-vendredi" id={params.get("vue") === "vendredi" ? "vendredi" : undefined}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 className="text-lg font-semibold">Vendredi : ce qui part samedi (semaine du {lundi})</h2>
+          <p className="text-sm text-muted-foreground">
+            Kill & pay {n.kill_pay} · Kill & don't pay {n.kill_np} · Recréer {n.recreate} · Pas sûr {n.pas_sur} (gardés sans décision) · 🇺🇸 Américains {n.us}, {n.us_sans_decision} sans ta décision (jamais exécutés sans toi)
+            {n.inactifs ? ` · Inactifs ${n.inactifs}` : ""}{n.executes ? ` · Exécutés ${n.executes}` : ""}
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button size="sm" variant="outline" loading={calcul.isPending} onClick={() => calcul.mutate()}>Recalculer</Button>
+          <Button size="sm" variant="outline" loading={simulation.isPending} onClick={() => simulation.mutate()}>Simuler samedi</Button>
+          <Button size="sm" variant="outline" loading={resume.isPending} onClick={() => resume.mutate()}>Copier le résumé</Button>
+        </div>
+      </div>
+      {message && <p className="whitespace-pre-wrap rounded-md border p-2 text-xs" data-testid="vendredi-message">{message}</p>}
+      <div className="flex gap-1">
+        {FILTRES.map(({ f, libelle }) => (
+          <Button key={f} size="sm" variant={filtre === f ? "default" : "ghost"} onClick={() => setFiltre(f)}>{libelle}</Button>
+        ))}
+      </div>
+      {lu.isLoading && <Chargement />}
+      <ErreurChargement erreur={lu.error} />
+      {!lu.isLoading && !lu.error && lignes.length === 0 && (
+        <p className="text-sm text-muted-foreground">Pas encore calculé cette semaine (vendredi matin, ou « Recalculer »).</p>
+      )}
+      <div className="space-y-2">
+        {montres.map((l) => <LigneVendrediCarte key={l.id} l={l} onChange={rafraichir} />)}
+      </div>
+    </section>
+  );
+}
+
+function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () => void }) {
+  const [erreur, setErreur] = React.useState<string | null>(null);
+  const decider = useMutation({
+    mutationFn: (d: DecisionVendredi | null) => deciderVendredi(l.id, d, null),
+    onSuccess: () => {
+      setErreur(null);
+      onChange();
+    },
+    onError: (e: Error) => setErreur(e.message),
+  });
+  const preuve = resumePreuve(l.preuve);
+  const derniers = (l.donnees.derniers ?? []).slice(0, 4).map((p) => p.vues).join(", ");
+  const bloque = l.execution_statut !== null;
+  // Un inactif : seulement « Garder » (0949 : il n'est alors pas arrêté à 19:07).
+  const choix = l.executable ? DECISIONS : (["keep"] as DecisionVendredi[]);
+  return (
+    <div className="rounded-lg border p-3 text-sm" data-testid="ligne-vendredi" data-decision={l.decision_finale}>
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <div className="space-y-0.5">
+          <p className="font-medium">
+            @{l.handle ?? "?"} <span className="font-normal text-muted-foreground">· {l.posteur_nom ?? "?"} · {l.pays ?? "?"} · {l.canal_paie ?? "upwork"}{l.hm_nom ? ` · HM ${l.hm_nom}` : ""}</span>
+          </p>
+          <p className="flex flex-wrap items-center gap-1.5">
+            <Badge variant="neutral">{LIBELLE_CATEGORIE[l.categorie] ?? l.categorie}</Badge>
+            <Badge variant={VARIANTE[l.decision_finale]}>{LIBELLE_DECISION[l.decision_finale]}</Badge>
+            {l.decision_max && <span className="text-xs text-muted-foreground">(choix de Max ; moteur : {LIBELLE_DECISION[l.decision_proposee]})</span>}
+            {(l.drapeaux ?? []).map((d) => <Badge key={d} variant="warning">{LIBELLE_DRAPEAU[d] ?? d}</Badge>)}
+          </p>
+          <p>{l.raison}</p>
+          <p className="text-xs text-muted-foreground">
+            Semaine : {l.donnees.faits ?? 0}/{l.donnees.echus ?? 0} posts faits{derniers ? ` · 4 derniers : ${derniers} vues` : ""}
+            {l.donnees.med28 != null ? ` · médiane 28 j ${l.donnees.med28} (réf. ${l.donnees.med_ref ?? "?"})` : ""}
+          </p>
+          <p className="text-xs text-muted-foreground">Historique : {resumeHistorique(l.historique ?? {})}</p>
+          {preuve && <p className="text-xs" data-testid="preuve">Preuve : {preuve}</p>}
+          {l.reponse && (
+            <p className="text-xs" data-testid="reponse-popup">
+              Réponse au pop-up{l.reponse.classe ? ` (${LIBELLE_CLASSE[l.reponse.classe] ?? l.reponse.classe})` : ""} : « {l.reponse.texte} »
+            </p>
+          )}
+          {l.execution_statut && (
+            <p className={cn("text-xs", l.execution_statut === "fait" ? "text-success" : "text-destructive")}>
+              Samedi : {l.execution_statut}{l.execution_detail ? ` (${l.execution_detail})` : ""}
+            </p>
+          )}
+          {erreur && <p className="text-xs text-destructive">{erreur}</p>}
+        </div>
+        {!bloque && (
+          <div className="flex flex-wrap gap-1" role="group" aria-label="Décision">
+            {choix.map((d) => (
+              <Button
+                key={d}
+                size="sm"
+                variant={l.decision_finale === d ? "default" : "outline"}
+                disabled={decider.isPending}
+                onClick={() => decider.mutate(d === l.decision_proposee || (!l.executable && l.decision_max === d) ? null : d)}
+              >
+                {LIBELLE_DECISION[d]}
+              </Button>
+            ))}
+          </div>
+        )}
+        {!l.executable && <p className="text-xs text-muted-foreground">Arrêté par les inactifs automatiques (19:07), sauf si gardé.</p>}
+      </div>
+    </div>
+  );
+}

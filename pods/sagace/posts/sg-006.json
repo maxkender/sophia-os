@@ -22,7 +22,9 @@
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā",
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu",
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
-  "fi": "10/10-taidot, jotka opit yhdessä päivässä"
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä",
+  "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα",
+  "es": "Habilidades 10/10 que puedes aprender en un día"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -40,13 +42,15 @@
   "lv": "10/10 prasmes, ko vari apgūt vienā dienā #mācītiestiktokā #pašattīstība #prasmes",
   "hr": "Vještine 10/10 koje možeš naučiti u jednom danu #učinatiktoku #osobnirazvoj #vještine",
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
-  "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot",
+  "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native. fi (02/12) : aucune vidéo finnoise sur la lecture des nuages, l'étape devient « YMMÄRRÄ UKKOSTA » (Ilmatieteen laitos, la naissance de l'orage).",
+ "notes": "Son post à 81,5 k (21/08), refait le 16/11 en 8 langues. Couverture actuelle (la sienne était l'ancienne) avec ses 4 lignes « COMPÉTENCES / QUE TU PEUX / APPRENDRE / EN UNE JOURNÉE », la ligne orange passée en brun. Ses 5 compétences dans son ordre (nuages, calcul mental, forêt, omelette, cravate), d'autres vraies vidéos natives que les siennes (MétéoMédia, LesCoursSimples, Brut, Robb Report, Pratiks). Sophia en étape 4 sur 7 (cta C : « NOURRIR / SON CERVEAU »), sa slide « ENREGISTRE CE POST » retirée. Deck sr ajouté le 26/11 (rattrapage) : titre et couverture de sg-039 ; vidéos Pravi Trenutak, Mirjana Spajić Buturac, Знање У Пракси (titre natif en cyrillique), Najbolji domaći recepti, e-kako portal (chaîne croate, la seule correcte pour la cravate). Decks es-419, sk, lv ajoutés le 28/11 (rattrapage) : vidéos natives ; cta C ; en sk et lv « lire les nuages » devient « comprendre les nuages » (pas de tuto natif sur la lecture des nuages), en lv « monstre du calcul » devient « maître du calcul mental ». hr et pl (29/11) : en hr, la cravate devient « IZGLAČATI KOŠULJU » (repasser une chemise, IRONMAN) : les vidéos croates de cravate sont déjà prises en hr ; titre pl de Marcin Nawrocki repris dans sa version polonaise native. fi (02/12) : aucune vidéo finnoise sur la lecture des nuages, l'étape devient « YMMÄRRÄ UKKOSTA » (Ilmatieteen laitos, la naissance de l'orage). Decks el et es (07/12) : vraies vidéos natives (es : chaînes d'Espagne), cta C ; en el et es, la forêt devient « trouver le nord sans boussole » ; Sophia « ΘΡΕΨΕ / ΤΟ ΜΥΑΛΟ ΣΟΥ », « ALIMENTAR / TU CEREBRO ».",
  "slides": [
   {
    "type": "couverture",
@@ -374,6 +378,48 @@
      },
      {
       "t": "PÄIVÄSSÄ",
+      "cap": 118
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 138
+     },
+     {
+      "t": "ΠΟΥ ΜΠΟΡΕΙΣ",
+      "cap": 120
+     },
+     {
+      "t": "ΝΑ ΜΑΘΕΙΣ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ΣΕ ΜΙΑ ΜΕΡΑ",
+      "cap": 118
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 138
+     },
+     {
+      "t": "QUE PUEDES",
+      "cap": 120
+     },
+     {
+      "t": "APRENDER",
+      "cap": 190,
+      "couleur": "brun"
+     },
+     {
+      "t": "EN UN DÍA",
       "cap": 118
      }
     ]
@@ -747,6 +793,52 @@
     },
     "sous": [
      "1 tunti opetteluun"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΔΙΑΒΑΖΕΙΣ",
+     [
+      {
+       "t": "ΤΑ ΣΥΝΝΕΦΑ",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l65h5aCu4pQ",
+     "titre": "Ποια Σύννεφα έχουν Βροχή; Τα Σημάδια ότι θα Βρέξει!",
+     "chaine": "HELLENIC WEATHER",
+     "vues": "8,7 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nY02OEvr5r5owHMP4diS8gmNfAcDIO_wH3t-yre8T_u_k=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CÓMO",
+     [
+      {
+       "t": "LEER LAS NUBES",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BUqej91WqJk",
+     "titre": "TIPOS de NUBES🌥️ ¿Cómo se forman? 💧",
+     "chaine": "EcologíaVerde",
+     "vues": "169 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "5:39",
+     "avatar": "https://yt3.ggpht.com/yYqU-Mj8mNQGTeGeV5bpiW6lUydOEIX5JhuOOso958g9C1GAZ8ZTn7p5JkX4MeP4O-0qXEKkZcA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
     ]
    }
   },
@@ -1135,6 +1227,54 @@
     "sous": [
      "3-4 tuntia opetteluun"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΓΙΝΕΙΣ",
+     [
+      {
+       "t": "ΤΕΡΑΣ",
+       "couleur": "#e0262b"
+      }
+     ],
+     "ΣΤΙΣ ΝΟΕΡΕΣ ΠΡΑΞΕΙΣ"
+    ],
+    "video": {
+     "id": "93-sVlLI9wI",
+     "titre": "Αφαιρώ από το 100, 1000 ή 10.000. Τρικ για νοερή αφαίρεση - ΔΟΚΙΜΑΣΤΕ ΤΟ ΚΟΛΠΟ",
+     "chaine": "Prasini Priza (Ιδιωτ. Φρ. Πράσινη Πρίζα)",
+     "vues": "1,4 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "7:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nJSncy2-icS0h2dLoYJkh7eDwMAbtNonb6qGFd6HJbgA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ώρες για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CONVERTIRTE EN",
+     [
+      {
+       "t": "UN MONSTRUO",
+       "couleur": "#e0262b"
+      }
+     ],
+     "DEL CÁLCULO MENTAL"
+    ],
+    "video": {
+     "id": "kpcHOBGhm-o",
+     "titre": "CÓMO MULTIPLICAR NÚMEROS DE DOS CIFRAS. CÁLCULO MENTAL",
+     "chaine": "Matemáticas con Juan",
+     "vues": "465 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "8:04",
+     "avatar": "https://yt3.ggpht.com/Fyjo8CIATVw9DU0cWweSMWObo47mpxvOlrc_jw9fWM8DiSDTyG8glEOvsAwHwkV85HXIOHZP=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
    }
   },
   {
@@ -1474,6 +1614,48 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΘΡΕΨΕ",
+     [
+      {
+       "t": "ΤΟ ΜΥΑΛΟ ΣΟΥ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "αυτό ανοίγω",
+      "αντί να σκρολάρω."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ALIMENTAR",
+     [
+      {
+       "t": "TU CEREBRO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
     ]
    }
   },
@@ -1846,6 +2028,52 @@
     "sous": [
      "1 tunti opetteluun"
     ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΒΡΙΣΚΕΙΣ ΤΟΝ ΒΟΡΡΑ",
+     [
+      {
+       "t": "ΧΩΡΙΣ ΠΥΞΙΔΑ",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iKRxBPfOccQ",
+     "titre": "2 Τρόποι για να βρεις τον Βορρά χωρίς πυξίδα",
+     "chaine": "Buff Sailor",
+     "vues": "4,2 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "4:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNrB6j4LorQpofD7spogBYMXVfmVMzKGb8KXLF54YN2Js=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "ORIENTARTE",
+     [
+      {
+       "t": "SIN BRÚJULA",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RqJa7Fc797c",
+     "titre": "ORIENTACIÓN - Sin brújula ni GPS",
+     "chaine": "Aventura Vivac",
+     "vues": "25 K visualizaciones",
+     "date": "hace 4 años",
+     "duree": "8:18",
+     "avatar": "https://yt3.ggpht.com/KprJuKtYWlx4ACOAXoUZi0QMIqn_1NCidYmqjApE0HkTX3eGYUDvITiryYRzAcCbG0zlA4JYwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
    }
   },
   {
@@ -2216,6 +2444,52 @@
     },
     "sous": [
      "30 min opetteluun"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΦΤΙΑΧΝΕΙΣ ΟΜΕΛΕΤΑ",
+     [
+      {
+       "t": "ΣΑΝ ΣΕΦ",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2ObWl1zZkes",
+     "titre": "Ομελέτα | Master Class By Chef Panos Ioannidis",
+     "chaine": "Panos Ioannidis",
+     "vues": "2,9 εκ. προβολές",
+     "date": "πριν από 7 έτη",
+     "duree": "5:54",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k7uYJYWgNVLwHRstAHpg4QERAXbsdj-B1_wj-Tns0k7yo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 λεπτά για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "UNA TORTILLA FRANCESA",
+     [
+      {
+       "t": "COMO UN CHEF",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lMsdklDAq3Q",
+     "titre": "Cómo hacer una tortilla francesa perfecta",
+     "chaine": "Recetas de rechupete",
+     "vues": "293 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "1:26",
+     "avatar": "https://yt3.ggpht.com/UyhF4bdq75AvsdstDZmz2AOjtzR6wL2B20Dbz_0WuKdCVf9WgKYsQvDAS3Am8-QMyHvHjbnzDBs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min para aprender"
     ]
    }
   },
@@ -2593,6 +2867,53 @@
     },
     "sous": [
      "15 min opetteluun"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΔΕΝΕΙΣ",
+     [
+      {
+       "t": "ΓΡΑΒΑΤΑ",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "HdWUfSo5bls",
+     "titre": "Πώς να δέσεις τη γραβάτα σου!",
+     "chaine": "Μονόπετο",
+     "vues": "98 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "11:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nyTzwO4-neXJ5_ovsU-u5Qntogj_Lkm5bcp3-fi9G0Dw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 λεπτά για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "UN NUDO",
+       "couleur": "#b77bd6"
+      }
+     ],
+     "DE CORBATA"
+    ],
+    "video": {
+     "id": "XtcizpKBFAU",
+     "titre": "Nudo de Corbata Windsor Alucinante. Como Hacer el Nudo Windsor",
+     "chaine": "Gentleman Emotion",
+     "vues": "18 M de visualizaciones",
+     "date": "hace 17 años",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/XgFoVlyUkmCzRkMnT1EKBh-0zheTcZLtux5dJgcWxJdOa3LomoJExhLBiHLe8RCwb-J3uVTyjg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min para aprender"
     ]
    }
   }

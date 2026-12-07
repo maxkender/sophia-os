@@ -1,0 +1,678 @@
+{
+ "id": "rc-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+  "vues": 497200,
+  "publie_le": "2026-04-22",
+  "accroche": "Kilo vermek istiyorsan bunları asla unutma"
+ },
+ "titre": {
+  "es": "si quieres bajar de peso, no olvides esto",
+  "en": "if you want to lose weight, never forget these",
+  "hu": "ha fogyni szeretnél, ezeket soha ne felejtsd el",
+  "sr": "ako želiš da smršaš, nikad ne zaboravi ovo",
+  "it": "se vuoi perdere peso, non dimenticare mai questo",
+  "ro": "dacă vrei să slăbești, nu uita niciodată asta",
+  "pt-BR": "se você quer emagrecer, nunca esqueça disso"
+ },
+ "legendes": {
+  "es": "cambios pequeños que suman 🤍\n\n#dieta #comidasaludable #bajardepeso #recetassanas #habitossaludables",
+  "en": "small swaps that add up 🤍\n\n#healthyswaps #healthyeating #weightloss #mealideas #healthyhabits",
+  "hu": "apró cserék, amik összeadódnak 🤍\n\n#dieta #egeszseges #fogyas #etelotletek #egeszsegeseletmod",
+  "sr": "male zamene koje se sabiraju 🤍\n\n#dijeta #zdravahrana #mrsavljenje #idejezaobrok #zdravenavike",
+  "it": "piccoli scambi che fanno la differenza 🤍\n\n#dieta #mangiaresano #dimagrire #ideepasti #abitudinisane",
+  "ro": "schimbări mici care contează 🤍\n\n#dieta #mancaresanatoasa #slabire #ideidemancare #obiceiurisanatoase",
+  "pt-BR": "pequenas trocas que fazem diferença 🤍\n\n#dieta #comidasaudavel #emagrecimento #ideiasderefeicao #habitossaudaveis"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/music/orijinal-ses-7628285522716134164"
+ },
+ "notes": "Remake de son post « Kilo vermek istiyorsan bunları asla unutma » (@diyetteyz, 497,2 k vues, 22/04, 6 slides), SANS IA : ses 6 slides (deux photos l'une sur l'autre) au pixel près ; ses deux lignes par slide (le plat calorique en haut, l'alternative en bas) effacées par la retouche « lettres » et réécrites dans les 7 langues ; son « + » gardé. Slide Calyra AJOUTÉE à la fin dans son format (deux photos de la banque l'une sur l'autre, autres que rc-003 à rc-005), la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7631654310367038741/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 1
+  },
+  "images/source/7631654310367038741/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 2
+  },
+  "images/source/7631654310367038741/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 3
+  },
+  "images/source/7631654310367038741/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 4
+  },
+  "images/source/7631654310367038741/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 5
+  },
+  "images/source/7631654310367038741/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7631654310367038741",
+   "slide": 6
+  },
+  "images/banque/pommes-de-terre-haricots.jpg": {
+   "source": "banque",
+   "banque": "08ff3373-64b1-4d02-8770-90524ed1c6a0"
+  },
+  "images/banque/fruits-rouges-bol.jpg": {
+   "source": "banque",
+   "banque": "0e0f9316-b201-489b-b093-4d9ab576f49c"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7631654310367038741/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      100,
+      880,
+      880,
+      150
+     ],
+     "taille": 46,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "t": "si quieres bajar de peso,\nno olvides esto"
+   },
+   "en": {
+    "t": "if you want to lose weight,\nnever forget these"
+   },
+   "hu": {
+    "t": "ha fogyni szeretnél,\nezeket soha ne felejtsd el"
+   },
+   "sr": {
+    "t": "ako želiš da smršaš,\nnikad ne zaboravi ovo"
+   },
+   "it": {
+    "t": "se vuoi perdere peso,\nnon dimenticare mai questo"
+   },
+   "ro": {
+    "t": "dacă vrei să slăbești,\nnu uita niciodată asta"
+   },
+   "pt-BR": {
+    "t": "se você quer emagrecer,\nnunca esqueça disso"
+   }
+  },
+  {
+   "image": "images/source/7631654310367038741/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "huevos con chorizo, muy calóricos",
+    "b": "huevos duros que llenan"
+   },
+   "en": {
+    "a": "high-calorie eggs with sausage",
+    "b": "filling boiled eggs"
+   },
+   "hu": {
+    "a": "kalóriadús kolbászos tojás",
+    "b": "laktató főtt tojás"
+   },
+   "sr": {
+    "a": "kalorična jaja sa kobasicom",
+    "b": "kuvana jaja koja zasićuju"
+   },
+   "it": {
+    "a": "uova con salsiccia, molto caloriche",
+    "b": "uova sode che saziano"
+   },
+   "ro": {
+    "a": "ouă cu cârnați, foarte calorice",
+    "b": "ouă fierte care te țin sătul"
+   },
+   "pt-BR": {
+    "a": "ovos com linguiça, muito calóricos",
+    "b": "ovos cozidos que dão saciedade"
+   }
+  },
+  {
+   "image": "images/source/7631654310367038741/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "solo fruta",
+    "b": "fruta con yogur"
+   },
+   "en": {
+    "a": "just fruit",
+    "b": "fruit with yogurt"
+   },
+   "hu": {
+    "a": "csak gyümölcs",
+    "b": "gyümölcs joghurttal"
+   },
+   "sr": {
+    "a": "samo voće",
+    "b": "voće sa jogurtom"
+   },
+   "it": {
+    "a": "solo frutta",
+    "b": "frutta con yogurt"
+   },
+   "ro": {
+    "a": "doar fructe",
+    "b": "fructe cu iaurt"
+   },
+   "pt-BR": {
+    "a": "só fruta",
+    "b": "fruta com iogurte"
+   }
+  },
+  {
+   "image": "images/source/7631654310367038741/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "albóndigas con papas fritas",
+    "b": "albóndigas con ensalada"
+   },
+   "en": {
+    "a": "meatballs with fries",
+    "b": "meatballs with salad"
+   },
+   "hu": {
+    "a": "fasírt sült krumplival",
+    "b": "fasírt salátával"
+   },
+   "sr": {
+    "a": "ćufte sa pomfritom",
+    "b": "ćufte sa salatom"
+   },
+   "it": {
+    "a": "polpette e patatine fritte",
+    "b": "polpette e insalata"
+   },
+   "ro": {
+    "a": "chiftele cu cartofi prăjiți",
+    "b": "chiftele cu salată"
+   },
+   "pt-BR": {
+    "a": "almôndegas com batata frita",
+    "b": "almôndegas com salada"
+   }
+  },
+  {
+   "image": "images/source/7631654310367038741/5.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "en lugar de comida rápida bomba de calorías",
+    "b": "un plato equilibrado lleno de proteína"
+   },
+   "en": {
+    "a": "instead of calorie-bomb fast food",
+    "b": "a balanced protein-packed plate"
+   },
+   "hu": {
+    "a": "kalóriabomba gyorskaja helyett",
+    "b": "kiegyensúlyozott, fehérjedús tányér"
+   },
+   "sr": {
+    "a": "umesto kaloričnog brzog obroka",
+    "b": "uravnotežen tanjir pun proteina"
+   },
+   "it": {
+    "a": "invece del fast food bomba calorica",
+    "b": "un piatto equilibrato pieno di proteine"
+   },
+   "ro": {
+    "a": "în loc de fast-food plin de calorii",
+    "b": "o farfurie echilibrată, plină de proteine"
+   },
+   "pt-BR": {
+    "a": "em vez de fast food bomba calórica",
+    "b": "um prato equilibrado cheio de proteína"
+   }
+  },
+  {
+   "image": "images/source/7631654310367038741/6.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "tiktok",
+     "box": [
+      100,
+      856,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      100,
+      980,
+      880,
+      92
+     ],
+     "taille": 44,
+     "coupes": [
+      1080,
+      960
+     ],
+     "efface": "masque",
+     "couleur": "lettres"
+    }
+   ],
+   "es": {
+    "a": "pollo frito en aceite",
+    "b": "pollo sin aceite y un plato equilibrado"
+   },
+   "en": {
+    "a": "deep-fried chicken",
+    "b": "chicken without oil and a balanced plate"
+   },
+   "hu": {
+    "a": "olajban sült csirke",
+    "b": "olaj nélküli csirke és kiegyensúlyozott tányér"
+   },
+   "sr": {
+    "a": "pohovana piletina u ulju",
+    "b": "piletina bez ulja i uravnotežen tanjir"
+   },
+   "it": {
+    "a": "pollo fritto nell'olio",
+    "b": "pollo senza olio e un piatto equilibrato"
+   },
+   "ro": {
+    "a": "pui prăjit în ulei",
+    "b": "pui fără ulei și o farfurie echilibrată"
+   },
+   "pt-BR": {
+    "a": "frango frito no óleo",
+    "b": "frango sem óleo e um prato equilibrado"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "p1",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      960
+     ],
+     "src": "images/banque/pommes-de-terre-haricots.jpg"
+    },
+    {
+     "id": "p2",
+     "type": "image",
+     "box": [
+      0,
+      960,
+      1080,
+      960
+     ],
+     "src": "images/banque/fruits-rouges-bol.jpg"
+    },
+    {
+     "id": "h",
+     "type": "tiktok",
+     "box": [
+      80,
+      240,
+      920,
+      220
+     ],
+     "taille": 52
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      300,
+      520,
+      480,
+      960
+     ],
+     "rotation": -4
+    },
+    {
+     "id": "b",
+     "type": "tiktok",
+     "box": [
+      60,
+      1530,
+      960,
+      270
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "h": "lo que no me puede faltar: saber qué como",
+    "b": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "h": "what i never skip: knowing what i eat",
+    "b": "i snap my plate and the Calyra app estimates the calories and macros for me",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "h": "amiről sosem mondok le:\ntudni, mit eszem",
+    "b": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "h": "ono što nikad ne preskačem: da znam šta jedem",
+    "b": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "h": "quello che non salto mai: sapere cosa mangio",
+    "b": "fotografo il piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "h": "ce nu sar niciodată: să știu ce mănânc",
+    "b": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macro-urile",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "h": "o que eu nunca pulo: saber o que eu como",
+    "b": "tiro uma foto do prato e o app Calyra estima as calorias e os macros pra mim",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

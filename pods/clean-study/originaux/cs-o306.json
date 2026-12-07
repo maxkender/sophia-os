@@ -1,0 +1,57 @@
+{
+  "source_id": "cs-o306",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "94c54111-399b-4fb2-ae43-9b2070389a96",
+  "titre": "things the top student does that no one ever notices #studytok #studytips #school",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [
+    "94c54111-399b-4fb2-ae43-9b2070389a96"
+  ],
+  "notes": "Déclinaison G2 de 94c54111 (génération 1, issu de notre cs-o189), ligne 1 de la boîte, 3e et dernière déclinaison de la famille. Accroche reformulée, différente de cs-o268 et cs-o293. Habitudes neuves. Angle par défaut. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "789d4a59",
+      "texte_overlay": "things the top student does\nthat no one ever notices",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "19722061",
+      "texte_overlay": "she writes her questions during class.\nand gets them answered before she leaves.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c6613782",
+      "texte_overlay": "she keeps a small notebook of mistakes.\nshe never makes the same one twice.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "26cedeb2",
+      "texte_overlay": "she reads ahead one lesson.\nclass is her second time.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "3b873b70",
+      "texte_overlay": "she plans her week every sunday.\n10 minutes, no stress.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "1770aaa7",
+      "texte_overlay": "she knows a little about everything.\nhistory, art, science. she gets every reference.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "she knows a little about everything,\nfrom a few minutes a day on a micro-learning app\nlike the Sophia app. she gets every reference."
+    },
+    {
+      "position": 7,
+      "media_id": "2b7d7f03",
+      "texte_overlay": "she says no to some plans before tests.\nand yes to all the others.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
  "_doc": "Angles de placement ACTIFS du label de chaque podz, recopiés de l'OS (table angles_placement) par le chef des podz à chaque point du matin. Un podz absent = pas d'angle. Lus par `node ../angle.mjs`.",
- "maj": "2026-12-02",
+ "maj": "2026-12-07",
  "podz": {
   "originaux_adhd": [
    {
@@ -42,6 +42,14 @@
     "texte": "IF the post is about books, classics, art or museums: having the background that makes references finally click. IF it’s about careers, law, writing or studies: culture as an edge for ambitious paths. IF it’s about confidence or independence: quietly knowing more than most people her age. OTHERWISE: the cultured girl. Tone: elegant and personal, never school-like. PERSONA: female creator, use feminine agreements"
    }
   ],
+  "originaux_charl": [
+   {
+    "label": "charl",
+    "application": "sophia",
+    "maj": "2026-12-02",
+    "texte": "IF it's about curiosity, creativity, memory, reading or being more interesting: curiosity grows when you feed it topics you know nothing about (history, philosophy, geopolitics), one course at a time.\nIF it's about confidence, shyness or comparing yourself: having something real to bring into a conversation takes the pressure off.\nIF it's about discipline, motivation, energy or planning the week: one small thing finished (a short course) as the first win of the day.\nOTHERWISE: a brain that keeps learning stays sharp.\nNever invent a study, a researcher or a number: the other slides cite real research, the Sophia step does not. Tone: calm, explanatory, lowercase titles with bold key words like the deck.\n\nAlways say \"the Sophia app\", of course translated"
+   }
+  ],
   "originaux_clean_study": [
    {
     "label": "clean-study",
@@ -50,12 +58,28 @@
     "texte": "clean_study\nIF the post is about exams, revision or grades: the culture beyond the syllabus that makes essays and orals stand out, learned in courses written by university professors on Sophia. IF it's about forgetting what you study or understanding in class: reading the same topic told as a story, which is how she finally remembered it. IF it's about motivation: one curious fact that made her want to open the textbook. OTHERWISE: being the student who gets the references. Tone: calm, organized study girl, personal. PERSONA: female creator, use feminine agreements."
    }
   ],
+  "originaux_dorian": [
+   {
+    "label": "dorian",
+    "application": "sophia",
+    "maj": "2026-12-02",
+    "texte": "IF the deck ranks or scores items: the Sophia placement is one item of the ranking, with its own score like the others (8/10 to 10/10). Example: \"Reading 10 min a day on the Sophia app – 9/10 / You understand people and the news way faster. Short courses by real university professors, honestly worth it.\"\nIF the deck is a list of tips, habits or things to do: the placement is one numbered tip titled like \"Knowing more\" / \"Read new things\". Example: \"4. Knowing more / Knowledge is what makes you understand others. There isn't any magical solution, but reading a few courses on the general knowledge app Sophia can help.\"\nOTHERWISE (story, facts, opinion, anything else): replace the final CTA, or add it to the last slide, with one plain recommendation. Example: \"If you want to know more things like this, I recommend the Sophia app, short courses written by real university professors.\"\nIn every case: 1 sentence on why knowing more matters for the deck's topic + 1 plain recommendation. Max 3 short sentences, same length and tone as the other slides, no metaphors, no abstract words (depth, substance, quiet, noise, flex). Exception to the placement rules: \"the general knowledge app Sophia\" / \"the Sophia app\" allowed here."
+   }
+  ],
   "originaux_ivy": [
    {
     "label": "ivy_art",
     "application": "artura",
     "maj": "2026-11-30",
     "texte": "ALWAYS name it as an app, with the word \"app\" right next to the name, so the reader knows it's an app to download: \"the Artura app\" (en), \"la app Artura\" (es), \"l'appli Artura\" (fr), \"die Artura-App\" (de), \"l'app Artura\" (it), \"o app Artura\" (pt). Never \"Artura\" alone, never \"on Artura\" without the word app.\nIF the deck is about memory or studying (memory palace, learning with images, Pomodoro blocks, \"do you forget everything you study?\"): keep the method and its slide title; Artura fits on the \"learn with images\" idea: with the Artura app she looks at one painting a day and its story, and an image with a story stays in memory. Never replace a study method.\nIF it's \"hobbies that make you more interesting\" or \"skills that change your conversations\": one item in the exact same format (title + \"what you learn\" lines): art history with the Artura app, one painting a day and the hidden details behind it.\nIF it's about curiosity or doomscrolling: swap a scroll for one painting and its story in the Artura app.\nOTHERWISE: knowing the story behind a painting makes you the most interesting person in the room.\nTone: simple, curious, never snobbish. Always in the deck's language."
+   }
+  ],
+  "originaux_polytay": [
+   {
+    "label": "polytay",
+    "application": "sophia",
+    "maj": "2026-12-02",
+    "texte": "The Sophia placement is one tip titled like \"Know more things\" / \"Bring easy topics\". Structure: 1) why knowing more makes you easier to talk to (you always have a weird fact or a story, people relax around someone curious); 2) one plain recommendation: \"I read 10 minutes a day on the Sophia app, short courses by real university professors, and I never run out of things to talk about.\" Max 3 short sentences, same punchy tone as the other slides. No metaphors. Exception to the placement rules: \"the Sophia app\" allowed here.\nExample: \"Know more things / People love talking to someone who always has a weird fact. I read 10 minutes a day on the Sophia app, and I never run out of things to say.\""
    }
   ],
   "originaux_rh": [
@@ -96,14 +120,6 @@
     "application": "calyra",
     "maj": "2026-12-01",
     "texte": "The Calyra slide is the 4-meal grid in the middle of the list (its image: his meals and the real app screen). Make it one more glow-up tip in his voice: \"eat healthy and track your carbs\", snap your plate and the app estimates the carbs, protein and fat. Short and casual like his other tips, never a guaranteed result."
-   }
-  ],
-  "remakes_studyingsmiski": [
-   {
-    "label": "cozy-girl",
-    "application": "sophia",
-    "maj": "2026-11-24",
-    "texte": "IF the post is about revision routines or study days: the one cozy moment of the day where she reads something she's curious about, not on the syllabus, on Sophia. IF it's about trends or lifestyle: choosing to know things over following trends. OTHERWISE: soft, slow, curious life. Tone: cozy, warm, lowercase. PERSONA: female creator, use feminine agreements."
    }
   ]
  }

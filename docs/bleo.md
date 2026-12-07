@@ -367,6 +367,8 @@ Mise à jour = importer ses posts publiés depuis `dernier_scrape_at`, par le ci
 
 *19/11 (0768) :* depuis « Source proposals », « Prochain batch » demande d'abord le label du compte : un bloc de la Bible, un label de l'OS, un nouveau label (créé tout de suite dans l'OS si on le coche), ou aucun (`sources_candidats_vers_bible` avec `p_choisir`). « À importer » reste un clic, sous le label que l'agent proposait.
 
+*7/12 (0997) :* depuis « Source proposals », « À importer » range TOUJOURS le compte sans label (le label se choisit ensuite dans la Bible), même si l'agent en proposait un. Les miniatures déjà copiées de ses posts d'exemple le suivent : la tuile ne relance plus de relevé Apify et ses images ne rechargent plus.
+
 *24/11 (0853) :* trois agents éclaireurs au lieu d'un (`eclaireur-1` à `eclaireur-3`), 50 $ par jour en commun. En tête de l'onglet « Propositions », l'admin donne des **sujets de recherche** (`sources_sujets` : thème, consigne, langues, budget, nombre de cartes) ; un agent prend le plus ancien sujet en attente (`sources_sujet_prendre`, jamais deux agents sur le même), dépose ses cartes et rend son compte rendu (`sources_sujet_rendre`). Sans sujet, chacun cherche librement dans son couloir (labels qui manquent de sources, concepts nouveaux, langues hors anglais) avec 5 $ et 5 cartes. `sources_recherches` et `sources_candidats` disent quel agent et quel sujet ; `sources_eclaireur_budget(agent)` rend le reste du jour, de l'agent et de son sujet. Consignes : `eclaireur/AGENT.md`.
 
 *30/11 (Adrien : « plus régulier, même un clic peut lancer direct ») :* les trois éclaireurs passent **chaque heure de 8 h à 21 h** (Paris), aux minutes 3, 23 et 43, au lieu d'une fois par jour : un sujet donné dans la journée est pris en 20 minutes au plus. Sans sujet, chacun fait sa recherche libre une fois par jour et s'arrête en une ligne aux autres passages (aucune dépense Apify). Le panneau des sujets dit dans combien de minutes vient le prochain passage, et le bouton « Lancer une recherche libre » met dans la file un sujet sans thème (5 $, 5 cartes) que le prochain agent prend. Pas de migration.
@@ -729,6 +731,9 @@ D'où viennent les valeurs qui ne sont pas des choix de conception (base de l'OS
 | Réglage | Valeur | Mesure qui la fonde |
 | --- | --- | --- |
 | `fatigue_post` | 0,6 | Percée de 8,3 % au 1er passage dans une langue, 5,0 % au 2e, 3,1 % au 3e |
+| `fatigue_post_gagnant_langues` | en : 0,85 (0945, 4/12) | En anglais, un gagnant resservi perce à 23,5 % contre 15,3 % pour la récolte ; 2e passage d'un gagnant 31,7 % contre 28,4 % au 1er (ailleurs 35,9 % → 27,2 %) |
+| `facteur_non_gagnant` | 0,35 (0945, 4/12 ; 0,5 depuis 0661) | « Non gagnant, langue neuve » : 7-11 % des posts, percée 7-8 %, sous un test (8-10 %) |
+| `file_juger.langues_sans_test` | ["en"] (0945, 4/12) | Tests en anglais : 27 % des posts anglais à 8,3 % de percée ; l'anglais est le marché qui rapporte le plus par vue |
 | `fatigue_accroche` | 0,75 | Un autre contenu de la même accroche déjà passé dans la langue : 10,5 % → 8,2 % et 10,3 % → 7,6 % |
 | `age_facteur` | 0,7 | Percée d'un gagnant : 33 % la première semaine, 9,7 % après 45 jours |
 | `forme.k` | 2 | Après 2 passages, la percée des suivants va de 0,9 % à 17,9 % selon leur r moyen |

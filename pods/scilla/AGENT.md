@@ -24,7 +24,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `scilla_art` (migration 0870), qui sert **Artura seule**, 100 % podz. L'OS le range en voie 2 dès le premier original validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » ou Adrien et Max (Pilotage). **Artura est encore inactive** : rien n'est publié avant son activation, mais la file et la validation marchent. `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En anglais** (`LANGUES` dans `atelier/api.ts`). N'y ajoute une langue qu'une fois ses textes prêts : la déclarer l'**ouvre** pour le label (0781, `pods/ROUTINE.md` §5.6).
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

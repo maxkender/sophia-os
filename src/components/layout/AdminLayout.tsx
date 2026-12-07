@@ -19,6 +19,7 @@ import {
   Siren,
   type LucideIcon,
   Gift,
+  Landmark,
   GitBranch,
   Images,
   Languages,
@@ -61,6 +62,7 @@ const ICONES_MENU: Record<EntreeMenuAuto, LucideIcon> = {
   problemes: Siren,
   posteurs: Users,
   ruul: UserPlus,
+  mellow: Landmark,
   upwork: Briefcase,
   decisions: Gavel,
   paie: Wallet,
@@ -175,6 +177,12 @@ export function AdminLayout() {
               icon: Film,
               description: t("navDesc.motion"),
             },
+            {
+              to: "/admin/videos",
+              label: t("nav.videos"),
+              icon: Film,
+              description: t("navDesc.videos"),
+            },
           ],
         },
         // BLEO (docs/bleo.md) : la nouvelle distribution, à blanc. Admin seulement.
@@ -182,6 +190,7 @@ export function AdminLayout() {
           title: t("navSection.bleo"),
           items: [
             { to: "/admin/bleo", label: t("nav.bleo"), icon: Radar, description: t("navDesc.bleo") },
+            { to: "/admin/bleo/tableau", label: t("nav.bleoTableau"), icon: Gauge, description: t("navDesc.bleoTableau") },
             { to: "/admin/bleo/plan", label: t("nav.bleoPlan"), icon: Shuffle, description: t("navDesc.bleoPlan") },
             {
               to: "/admin/bleo/familles",

@@ -1,0 +1,4445 @@
+{
+ "source_id": "7682573437985901832",
+ "format": "tier-list",
+ "titre": "tier list of Mentalmaxxing things part 2",
+ "legendes": {
+  "en": "mentalmaxxing tier list, part 2. which one would you move? #mentalmaxxing #tierlist #selfimprovement #discipline",
+  "fr": "tier list mentalmaxxing, partie 2. lequel tu déplacerais ? #mentalmaxxing #tierlist #developpementpersonnel #discipline",
+  "de": "Mentalmaxxing Tierlist, Teil 2. welches würdest du verschieben? #mentalmaxxing #tierlist #selbstverbesserung #disziplin",
+  "it": "tier list del mentalmaxxing, parte 2. quale sposteresti? #mentalmaxxing #tierlist #crescitapersonale #disciplina",
+  "tr": "mentalmaxxing tier list, 2. bölüm. hangisini taşırdın? #mentalmaxxing #tierlist #kişiselgelişim #disiplin",
+  "pt-BR": "tier list de mentalmaxxing, parte 2. qual você mudaria? #mentalmaxxing #tierlist #desenvolvimentopessoal #disciplina",
+  "pl": "tier list mentalmaxxingu, część 2. co powinno być wyżej? #mentalmaxxing #tierlist #rozwojosobisty #dyscyplina",
+  "hu": "mentalmaxxing tier list, 2. rész. melyiket tennéd máshova? #mentalmaxxing #tierlist #önfejlesztés #fegyelem",
+  "es": "tier list de mentalmaxxing, parte 2. ¿cuál moverías? #mentalmaxxing #tierlist #superacionpersonal #disciplina",
+  "hr": "mentalmaxxing tier lista, 2. dio. što bi ti premjestio? #mentalmaxxing #tierlist #osobnirazvoj #disciplina",
+  "ro": "tier list de mentalmaxxing, partea 2. pe care l-ai muta? #mentalmaxxing #tierlist #dezvoltarepersonala #disciplina",
+  "sr": "mentalmaxxing tier lista, 2. deo. šta bi ti pomerio? #mentalmaxxing #tierlist #licnirazvoj #disciplina"
+ },
+ "app": {
+  "position": 2,
+  "icone": [
+   471,
+   243,
+   80,
+   80
+  ],
+  "legende": "m2"
+ },
+ "slides": [
+  {
+   "position": 1,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      213,
+      102,
+      652,
+      147
+     ],
+     "lignes": [
+      [
+       213,
+       102,
+       652,
+       147
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010200",
+     "fond": "#edf2eb",
+     "libre": [
+      40,
+      1040
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "tier list of"
+     ],
+     "textes": {
+      "fr": [
+       "tier list des"
+      ],
+      "de": [
+       "Tierlist der"
+      ],
+      "it": [
+       "tier list delle"
+      ],
+      "tr": [
+       "tier list:"
+      ],
+      "pt-BR": [
+       "tier list das"
+      ],
+      "pl": [
+       "tier list:"
+      ],
+      "hu": [
+       "tier list:"
+      ],
+      "es": [
+       "tier list de"
+      ],
+      "hr": [
+       "tier lista:"
+      ],
+      "ro": [
+       "tier list cu"
+      ],
+      "sr": [
+       "tier lista:"
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "boite": [
+      666,
+      377,
+      11,
+      22
+     ],
+     "lignes": [
+      [
+       666,
+       377,
+       11,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#4f3920",
+     "fond": "#ecf3eb",
+     "libre": [
+      477,
+      677
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      354,
+      396,
+      10,
+      6
+     ],
+     "lignes": [
+      [
+       354,
+       396,
+       10,
+       6
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#d1cfca",
+     "libre": [
+      354,
+      364
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t4",
+     "boite": [
+      800,
+      400,
+      16,
+      12
+     ],
+     "lignes": [
+      [
+       800,
+       400,
+       16,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#87613d",
+     "fond": "#edf2ea",
+     "libre": [
+      800,
+      816
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      365,
+      402,
+      16,
+      13
+     ],
+     "lignes": [
+      [
+       365,
+       402,
+       16,
+       13
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#b9b8b3",
+     "fond": "#d2cfca",
+     "libre": [
+      365,
+      381
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      353,
+      543,
+      7,
+      5
+     ],
+     "lignes": [
+      [
+       353,
+       543,
+       7,
+       5
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#d4d3ce",
+     "libre": [
+      348,
+      360
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      727,
+      560,
+      20,
+      10
+     ],
+     "lignes": [
+      [
+       727,
+       560,
+       20,
+       10
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#582d0c",
+     "fond": "#a4693b",
+     "libre": [
+      727,
+      747
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      781,
+      583,
+      11,
+      4
+     ],
+     "lignes": [
+      [
+       781,
+       583,
+       11,
+       4
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#cc8f57",
+     "libre": [
+      780,
+      792
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      739,
+      616,
+      26,
+      14
+     ],
+     "lignes": [
+      [
+       739,
+       616,
+       26,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#844e18",
+     "fond": "#c38f5d",
+     "libre": [
+      739,
+      765
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t10",
+     "boite": [
+      392,
+      622,
+      12,
+      10
+     ],
+     "lignes": [
+      [
+       392,
+       622,
+       12,
+       10
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#bebdb6",
+     "fond": "#cdcbc3",
+     "libre": [
+      392,
+      404
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t11",
+     "boite": [
+      738,
+      800,
+      14,
+      5
+     ],
+     "lignes": [
+      [
+       738,
+       800,
+       14,
+       5
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#cfa87e",
+     "libre": [
+      738,
+      752
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t12",
+     "boite": [
+      467,
+      810,
+      7,
+      6
+     ],
+     "lignes": [
+      [
+       467,
+       810,
+       7,
+       6
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#bfbeb9",
+     "fond": "#cfcdc9",
+     "libre": [
+      467,
+      474
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t13",
+     "boite": [
+      784,
+      810,
+      9,
+      6
+     ],
+     "lignes": [
+      [
+       784,
+       810,
+       9,
+       6
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#be9468",
+     "libre": [
+      784,
+      793
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t14",
+     "boite": [
+      186,
+      825,
+      15,
+      15
+     ],
+     "lignes": [
+      [
+       186,
+       825,
+       15,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#403e33",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      201
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t15",
+     "boite": [
+      463,
+      863,
+      137,
+      25
+     ],
+     "lignes": [
+      [
+       463,
+       863,
+       137,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#161b15",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [
+      "@mentalapp"
+     ],
+     "textes": {}
+    },
+    {
+     "id": "t16",
+     "boite": [
+      88,
+      898,
+      889,
+      284
+     ],
+     "lignes": [
+      [
+       88,
+       898,
+       889,
+       135
+      ],
+      [
+       366,
+       1047,
+       346,
+       135
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010200",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Mentalmaxxing",
+      "things"
+     ],
+     "textes": {
+      "fr": [
+       "trucs de",
+       "Mentalmaxxing"
+      ],
+      "de": [
+       "Mentalmaxxing-",
+       "Dinge"
+      ],
+      "it": [
+       "cose da",
+       "Mentalmaxxing"
+      ],
+      "tr": [
+       "Mentalmaxxing",
+       "şeyleri"
+      ],
+      "pt-BR": [
+       "coisas de",
+       "Mentalmaxxing"
+      ],
+      "pl": [
+       "Mentalmaxxing",
+       "rzeczy"
+      ],
+      "hu": [
+       "Mentalmaxxing",
+       "dolgok"
+      ],
+      "es": [
+       "cosas de",
+       "Mentalmaxxing"
+      ],
+      "hr": [
+       "Mentalmaxxing",
+       "stvari"
+      ],
+      "ro": [
+       "lucruri de",
+       "Mentalmaxxing"
+      ],
+      "sr": [
+       "Mentalmaxxing",
+       "stvari"
+      ]
+     }
+    },
+    {
+     "id": "t17",
+     "boite": [
+      476,
+      1248,
+      128,
+      52
+     ],
+     "lignes": [
+      [
+       476,
+       1248,
+       128,
+       52
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010601",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "part 2"
+     ],
+     "textes": {
+      "fr": [
+       "partie 2"
+      ],
+      "de": [
+       "Teil 2"
+      ],
+      "it": [
+       "parte 2"
+      ],
+      "tr": [
+       "2. bölüm"
+      ],
+      "pt-BR": [
+       "parte 2"
+      ],
+      "pl": [
+       "część 2"
+      ],
+      "hu": [
+       "2. rész"
+      ],
+      "es": [
+       "parte 2"
+      ],
+      "hr": [
+       "2. dio"
+      ],
+      "ro": [
+       "partea 2"
+      ],
+      "sr": [
+       "2. deo"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      157,
+      88,
+      568,
+      81
+     ],
+     "lignes": [
+      [
+       157,
+       88,
+       568,
+       81
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000400",
+     "fond": "#edf2eb",
+     "libre": [
+      60,
+      1020
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "stop sleep on S+"
+     ],
+     "textes": {
+      "fr": [
+       "arrête d’ignorer le S+"
+      ],
+      "de": [
+       "unterschätz S+ nicht"
+      ],
+      "it": [
+       "non sottovalutare l’S+"
+      ],
+      "tr": [
+       "S+’yı hafife alma"
+      ],
+      "pt-BR": [
+       "para de ignorar o S+"
+      ],
+      "pl": [
+       "nie lekceważ S+"
+      ],
+      "hu": [
+       "ne hagyd ki az S+-t"
+      ],
+      "es": [
+       "deja de ignorar el S+"
+      ],
+      "hr": [
+       "ne podcjenjuj S+"
+      ],
+      "ro": [
+       "nu subestima S+"
+      ],
+      "sr": [
+       "ne potcenjuj S+"
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "boite": [
+      81,
+      240,
+      4,
+      149
+     ],
+     "lignes": [
+      [
+       81,
+       240,
+       4,
+       149
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#67342d",
+     "fond": "#f09366",
+     "libre": [
+      81,
+      85
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      267,
+      241,
+      289,
+      261
+     ],
+     "lignes": [
+      [
+       271,
+       241,
+       111,
+       115
+      ],
+      [
+       267,
+       397,
+       289,
+       105
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#2a201a",
+     "fond": "#edf2eb",
+     "libre": [
+      267,
+      556
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t4",
+     "boite": [
+      126,
+      290,
+      63,
+      46
+     ],
+     "lignes": [
+      [
+       126,
+       290,
+       63,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2b0100",
+     "fond": "#fc3a3a",
+     "libre": [
+      92,
+      231
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      648,
+      348,
+      98,
+      34
+     ],
+     "lignes": [
+      [
+       648,
+       348,
+       98,
+       34
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#070c05",
+     "fond": "#edf2eb",
+     "libre": [
+      690,
+      808
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "eat well"
+     ],
+     "textes": {
+      "fr": [
+       "bien manger"
+      ],
+      "de": [
+       "gut essen"
+      ],
+      "it": [
+       "cibo sano"
+      ],
+      "tr": [
+       "iyi beslen"
+      ],
+      "pt-BR": [
+       "comer bem"
+      ],
+      "pl": [
+       "jedz zdrowo"
+      ],
+      "hu": [
+       "jól enni"
+      ],
+      "es": [
+       "comer bien"
+      ],
+      "hr": [
+       "jesti zdravo"
+      ],
+      "ro": [
+       "mese bune"
+      ],
+      "sr": [
+       "jesti zdravo"
+      ]
+     }
+    },
+    {
+     "id": "t6",
+     "boite": [
+      807,
+      353,
+      102,
+      31
+     ],
+     "lignes": [
+      [
+       807,
+       353,
+       102,
+       31
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#030700",
+     "fond": "#edf2e9",
+     "libre": [
+      812,
+      916
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "sunlight"
+     ],
+     "textes": {
+      "fr": [
+       "soleil"
+      ],
+      "de": [
+       "Sonne"
+      ],
+      "it": [
+       "sole"
+      ],
+      "tr": [
+       "güneş"
+      ],
+      "pt-BR": [
+       "sol"
+      ],
+      "pl": [
+       "słońce"
+      ],
+      "hu": [
+       "napfény"
+      ],
+      "es": [
+       "sol"
+      ],
+      "hr": [
+       "sunce"
+      ],
+      "ro": [
+       "soare"
+      ],
+      "sr": [
+       "sunce"
+      ]
+     }
+    },
+    {
+     "id": "t7",
+     "boite": [
+      421,
+      357,
+      161,
+      25
+     ],
+     "lignes": [
+      [
+       421,
+       357,
+       161,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#060b03",
+     "fond": "#edf2eb",
+     "libre": [
+      421,
+      582
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      250,
+      358,
+      137,
+      23
+     ],
+     "lignes": [
+      [
+       250,
+       358,
+       137,
+       23
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      387
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      91,
+      363,
+      140,
+      18
+     ],
+     "lignes": [
+      [
+       91,
+       363,
+       140,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#850400",
+     "fond": "#fc3a3a",
+     "libre": [
+      91,
+      231
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "must have 100%"
+     ],
+     "textes": {
+      "fr": [
+       "obligatoire 100%"
+      ],
+      "de": [
+       "100% Pflicht"
+      ],
+      "it": [
+       "obbligatorio 100%"
+      ],
+      "tr": [
+       "%100 şart"
+      ],
+      "pt-BR": [
+       "obrigatório 100%"
+      ],
+      "pl": [
+       "obowiązkowe 100%"
+      ],
+      "hu": [
+       "100% kötelező"
+      ],
+      "es": [
+       "obligatorio 100%"
+      ],
+      "hr": [
+       "100% obvezno"
+      ],
+      "ro": [
+       "obligatoriu 100%"
+      ],
+      "sr": [
+       "100% obavezno"
+      ]
+     }
+    },
+    {
+     "id": "t10",
+     "boite": [
+      453,
+      392,
+      20,
+      34
+     ],
+     "lignes": [
+      [
+       453,
+       392,
+       20,
+       34
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3b2c21",
+     "fond": "#ecf2e8",
+     "libre": [
+      453,
+      473
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t11",
+     "boite": [
+      831,
+      393,
+      51,
+      92
+     ],
+     "lignes": [
+      [
+       831,
+       393,
+       51,
+       92
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#616361",
+     "fond": "#edf2eb",
+     "libre": [
+      831,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t12",
+     "boite": [
+      831,
+      394,
+      50,
+      22
+     ],
+     "lignes": [
+      [
+       831,
+       394,
+       50,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#232621",
+     "fond": "#edf2eb",
+     "libre": [
+      737,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t13",
+     "boite": [
+      635,
+      400,
+      95,
+      105
+     ],
+     "lignes": [
+      [
+       635,
+       400,
+       95,
+       105
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#963152",
+     "fond": "#edf2eb",
+     "libre": [
+      635,
+      823
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t14",
+     "boite": [
+      140,
+      441,
+      38,
+      45
+     ],
+     "lignes": [
+      [
+       140,
+       441,
+       38,
+       45
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#190100",
+     "fond": "#fcbc75",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t15",
+     "boite": [
+      809,
+      487,
+      99,
+      46
+     ],
+     "lignes": [
+      [
+       828,
+       487,
+       55,
+       26
+      ],
+      [
+       809,
+       507,
+       99,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d120c",
+     "fond": "#edf2eb",
+     "libre": [
+      760,
+      915
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "cold",
+      "shower"
+     ],
+     "textes": {
+      "fr": [
+       "douche",
+       "froide"
+      ],
+      "de": [
+       "kalte",
+       "Dusche"
+      ],
+      "it": [
+       "doccia",
+       "fredda"
+      ],
+      "tr": [
+       "soğuk",
+       "duş"
+      ],
+      "pt-BR": [
+       "banho",
+       "gelado"
+      ],
+      "pl": [
+       "zimny",
+       "prysznic"
+      ],
+      "hu": [
+       "hideg",
+       "zuhany"
+      ],
+      "es": [
+       "ducha",
+       "fría"
+      ],
+      "hr": [
+       "hladni",
+       "tuš"
+      ],
+      "ro": [
+       "duș",
+       "rece"
+      ],
+      "sr": [
+       "hladan",
+       "tuš"
+      ]
+     }
+    },
+    {
+     "id": "t16",
+     "boite": [
+      271,
+      489,
+      94,
+      47
+     ],
+     "lignes": [
+      [
+       271,
+       489,
+       94,
+       47
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d120b",
+     "fond": "#edf2eb",
+     "libre": [
+      271,
+      365
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t17",
+     "boite": [
+      611,
+      505,
+      142,
+      31
+     ],
+     "lignes": [
+      [
+       611,
+       505,
+       142,
+       31
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f140e",
+     "fond": "#edf2eb",
+     "libre": [
+      557,
+      801
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t18",
+     "boite": [
+      448,
+      506,
+      85,
+      25
+     ],
+     "lignes": [
+      [
+       448,
+       506,
+       85,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010600",
+     "fond": "#eff2eb",
+     "libre": [
+      372,
+      533
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t19",
+     "boite": [
+      124,
+      514,
+      70,
+      15
+     ],
+     "lignes": [
+      [
+       124,
+       514,
+       70,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#754512",
+     "fond": "#fcbc75",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "excellent"
+     ],
+     "textes": {
+      "fr": [
+       "excellent"
+      ],
+      "de": [
+       "exzellent"
+      ],
+      "it": [
+       "eccellente"
+      ],
+      "tr": [
+       "mükemmel"
+      ],
+      "pt-BR": [
+       "excelente"
+      ],
+      "pl": [
+       "świetne"
+      ],
+      "hu": [
+       "kiváló"
+      ],
+      "es": [
+       "excelente"
+      ],
+      "hr": [
+       "izvrsno"
+      ],
+      "ro": [
+       "excelent"
+      ],
+      "sr": [
+       "odlično"
+      ]
+     }
+    },
+    {
+     "id": "t20",
+     "boite": [
+      667,
+      548,
+      20,
+      72
+     ],
+     "lignes": [
+      [
+       667,
+       548,
+       20,
+       72
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#010600",
+     "fond": "#edf2eb",
+     "libre": [
+      667,
+      691
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t21",
+     "boite": [
+      491,
+      552,
+      46,
+      81
+     ],
+     "lignes": [
+      [
+       491,
+       552,
+       46,
+       81
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#222229",
+     "fond": "#edf2eb",
+     "libre": [
+      491,
+      537
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t22",
+     "boite": [
+      657,
+      554,
+      8,
+      8
+     ],
+     "lignes": [
+      [
+       657,
+       554,
+       8,
+       8
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e130c",
+     "fond": "#edf2eb",
+     "libre": [
+      544,
+      665
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t23",
+     "boite": [
+      700,
+      554,
+      8,
+      8
+     ],
+     "lignes": [
+      [
+       700,
+       554,
+       8,
+       8
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#060b04",
+     "fond": "#edf2eb",
+     "libre": [
+      700,
+      708
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t24",
+     "boite": [
+      801,
+      560,
+      15,
+      16
+     ],
+     "lignes": [
+      [
+       801,
+       560,
+       15,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#dc080d",
+     "fond": "#edf2e9",
+     "libre": [
+      733,
+      816
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t25",
+     "boite": [
+      864,
+      560,
+      15,
+      16
+     ],
+     "lignes": [
+      [
+       864,
+       560,
+       15,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#dd0911",
+     "fond": "#edf2eb",
+     "libre": [
+      864,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t26",
+     "boite": [
+      825,
+      564,
+      30,
+      56
+     ],
+     "lignes": [
+      [
+       825,
+       564,
+       30,
+       36
+      ],
+      [
+       825,
+       584,
+       30,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0a0603",
+     "fond": "#eff2eb",
+     "libre": [
+      825,
+      855
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t27",
+     "boite": [
+      143,
+      591,
+      33,
+      46
+     ],
+     "lignes": [
+      [
+       143,
+       591,
+       33,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#120200",
+     "fond": "#fddd70",
+     "libre": [
+      89,
+      231
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t28",
+     "boite": [
+      801,
+      608,
+      15,
+      16
+     ],
+     "lignes": [
+      [
+       801,
+       608,
+       15,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#df0910",
+     "fond": "#edf2eb",
+     "libre": [
+      732,
+      816
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t29",
+     "boite": [
+      864,
+      608,
+      14,
+      16
+     ],
+     "lignes": [
+      [
+       864,
+       608,
+       14,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#dc0a0f",
+     "fond": "#edf2eb",
+     "libre": [
+      864,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t30",
+     "boite": [
+      643,
+      611,
+      8,
+      8
+     ],
+     "lignes": [
+      [
+       643,
+       611,
+       8,
+       8
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0b1009",
+     "fond": "#edf2eb",
+     "libre": [
+      547,
+      651
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t31",
+     "boite": [
+      657,
+      625,
+      8,
+      8
+     ],
+     "lignes": [
+      [
+       657,
+       625,
+       8,
+       8
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#080d06",
+     "fond": "#edf2eb",
+     "libre": [
+      657,
+      665
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t32",
+     "boite": [
+      700,
+      625,
+      8,
+      8
+     ],
+     "lignes": [
+      [
+       700,
+       625,
+       8,
+       8
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0c110a",
+     "fond": "#edf2eb",
+     "libre": [
+      700,
+      708
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t33",
+     "boite": [
+      625,
+      630,
+      113,
+      51
+     ],
+     "lignes": [
+      [
+       625,
+       630,
+       110,
+       26
+      ],
+      [
+       627,
+       661,
+       111,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#181d16",
+     "fond": "#edf2eb",
+     "libre": [
+      560,
+      763
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "consistent",
+      "wake time"
+     ],
+     "textes": {
+      "fr": [
+       "réveil",
+       "à heure fixe"
+      ],
+      "de": [
+       "feste",
+       "Aufstehzeit"
+      ],
+      "it": [
+       "sveglia",
+       "fissa"
+      ],
+      "tr": [
+       "düzenli",
+       "uyanma saati"
+      ],
+      "pt-BR": [
+       "horário fixo",
+       "de acordar"
+      ],
+      "pl": [
+       "stała pora",
+       "pobudki"
+      ],
+      "hu": [
+       "fix",
+       "ébredés"
+      ],
+      "es": [
+       "hora fija",
+       "de despertar"
+      ],
+      "hr": [
+       "redovito",
+       "buđenje"
+      ],
+      "ro": [
+       "trezire",
+       "la oră fixă"
+      ],
+      "sr": [
+       "redovno",
+       "buđenje"
+      ]
+     }
+    },
+    {
+     "id": "t34",
+     "boite": [
+      248,
+      632,
+      19,
+      25
+     ],
+     "lignes": [
+      [
+       248,
+       632,
+       19,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#151a13",
+     "fond": "#ecf1ea",
+     "libre": [
+      245,
+      267
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t35",
+     "boite": [
+      332,
+      632,
+      87,
+      26
+     ],
+     "lignes": [
+      [
+       332,
+       632,
+       87,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#050a03",
+     "fond": "#edf2eb",
+     "libre": [
+      332,
+      482
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t36",
+     "boite": [
+      774,
+      636,
+      132,
+      45
+     ],
+     "lignes": [
+      [
+       774,
+       636,
+       132,
+       21
+      ],
+      [
+       801,
+       660,
+       77,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10150e",
+     "fond": "#edf2eb",
+     "libre": [
+      774,
+      915
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t37",
+     "boite": [
+      312,
+      657,
+      48,
+      26
+     ],
+     "lignes": [
+      [
+       312,
+       657,
+       48,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0b1009",
+     "fond": "#edf2eb",
+     "libre": [
+      273,
+      391
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t38",
+     "boite": [
+      485,
+      660,
+      68,
+      21
+     ],
+     "lignes": [
+      [
+       485,
+       660,
+       68,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#161912",
+     "fond": "#edf2eb",
+     "libre": [
+      367,
+      617
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "chess"
+     ],
+     "textes": {
+      "fr": [
+       "échecs"
+      ],
+      "de": [
+       "Schach"
+      ],
+      "it": [
+       "scacchi"
+      ],
+      "tr": [
+       "satranç"
+      ],
+      "pt-BR": [
+       "xadrez"
+      ],
+      "pl": [
+       "szachy"
+      ],
+      "hu": [
+       "sakk"
+      ],
+      "es": [
+       "ajedrez"
+      ],
+      "hr": [
+       "šah"
+      ],
+      "ro": [
+       "șah"
+      ],
+      "sr": [
+       "šah"
+      ]
+     }
+    },
+    {
+     "id": "t39",
+     "boite": [
+      142,
+      665,
+      35,
+      16
+     ],
+     "lignes": [
+      [
+       142,
+       665,
+       35,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#684c00",
+     "fond": "#fddd71",
+     "libre": [
+      142,
+      231
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "solid"
+     ],
+     "textes": {
+      "fr": [
+       "solide"
+      ],
+      "de": [
+       "solide"
+      ],
+      "it": [
+       "solido"
+      ],
+      "tr": [
+       "sağlam"
+      ],
+      "pt-BR": [
+       "sólido"
+      ],
+      "pl": [
+       "solidne"
+      ],
+      "hu": [
+       "stabil"
+      ],
+      "es": [
+       "sólido"
+      ],
+      "hr": [
+       "solidno"
+      ],
+      "ro": [
+       "solid"
+      ],
+      "sr": [
+       "solidno"
+      ]
+     }
+    },
+    {
+     "id": "t40",
+     "boite": [
+      252,
+      693,
+      305,
+      101
+     ],
+     "lignes": [
+      [
+       252,
+       693,
+       305,
+       101
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#181717",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      610
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t41",
+     "boite": [
+      619,
+      695,
+      79,
+      88
+     ],
+     "lignes": [
+      [
+       619,
+       695,
+       79,
+       88
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#181817",
+     "fond": "#edf2eb",
+     "libre": [
+      564,
+      698
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t42",
+     "boite": [
+      140,
+      741,
+      38,
+      47
+     ],
+     "lignes": [
+      [
+       140,
+       741,
+       38,
+       47
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d0700",
+     "fond": "#fffe68",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t43",
+     "boite": [
+      779,
+      783,
+      110,
+      46
+     ],
+     "lignes": [
+      [
+       779,
+       783,
+       110,
+       27
+      ],
+      [
+       803,
+       808,
+       62,
+       21
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "libre": [
+      721,
+      915
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "long-form",
+      "focus"
+     ],
+     "textes": {
+      "fr": [
+       "focus",
+       "prolongé"
+      ],
+      "de": [
+       "langer",
+       "Fokus"
+      ],
+      "it": [
+       "focus",
+       "prolungato"
+      ],
+      "tr": [
+       "uzun süreli",
+       "odak"
+      ],
+      "pt-BR": [
+       "foco",
+       "prolongado"
+      ],
+      "pl": [
+       "długie",
+       "skupienie"
+      ],
+      "hu": [
+       "hosszú",
+       "fókusz"
+      ],
+      "es": [
+       "foco",
+       "prolongado"
+      ],
+      "hr": [
+       "dugotrajni",
+       "fokus"
+      ],
+      "ro": [
+       "focus",
+       "prelungit"
+      ],
+      "sr": [
+       "dugotrajan",
+       "fokus"
+      ]
+     }
+    },
+    {
+     "id": "t44",
+     "boite": [
+      604,
+      787,
+      109,
+      46
+     ],
+     "lignes": [
+      [
+       604,
+       787,
+       109,
+       27
+      ],
+      [
+       605,
+       812,
+       31,
+       21
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#141912",
+     "fond": "#edf2eb",
+     "libre": [
+      565,
+      771
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t45",
+     "boite": [
+      249,
+      790,
+      163,
+      43
+     ],
+     "lignes": [
+      [
+       249,
+       790,
+       163,
+       43
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#42453f",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      439
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t46",
+     "boite": [
+      299,
+      791,
+      65,
+      41
+     ],
+     "lignes": [
+      [
+       299,
+       791,
+       65,
+       41
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#141811",
+     "fond": "#edf2eb",
+     "libre": [
+      299,
+      364
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t47",
+     "boite": [
+      447,
+      802,
+      110,
+      27
+     ],
+     "lignes": [
+      [
+       447,
+       802,
+       110,
+       27
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120b",
+     "fond": "#edf2eb",
+     "libre": [
+      421,
+      596
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "podcasts"
+     ],
+     "textes": {
+      "fr": [
+       "podcasts"
+      ],
+      "de": [
+       "Podcasts"
+      ],
+      "it": [
+       "podcast"
+      ],
+      "tr": [
+       "podcastler"
+      ],
+      "pt-BR": [
+       "podcasts"
+      ],
+      "pl": [
+       "podcasty"
+      ],
+      "hu": [
+       "podcastok"
+      ],
+      "es": [
+       "podcasts"
+      ],
+      "hr": [
+       "podcasti"
+      ],
+      "ro": [
+       "podcasturi"
+      ],
+      "sr": [
+       "podkasti"
+      ]
+     }
+    },
+    {
+     "id": "t48",
+     "boite": [
+      249,
+      816,
+      93,
+      16
+     ],
+     "lignes": [
+      [
+       249,
+       816,
+       93,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#181d16",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      342
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t49",
+     "boite": [
+      367,
+      816,
+      45,
+      16
+     ],
+     "lignes": [
+      [
+       367,
+       816,
+       45,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#070c05",
+     "fond": "#edf2eb",
+     "libre": [
+      367,
+      438
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t50",
+     "boite": [
+      90,
+      817,
+      139,
+      18
+     ],
+     "lignes": [
+      [
+       90,
+       817,
+       139,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#595700",
+     "fond": "#fefd68",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "average, but helpful"
+     ],
+     "textes": {
+      "fr": [
+       "moyen, mais utile"
+      ],
+      "de": [
+       "mittel, aber nützlich"
+      ],
+      "it": [
+       "medio, ma utile"
+      ],
+      "tr": [
+       "orta, ama faydalı"
+      ],
+      "pt-BR": [
+       "médio, mas útil"
+      ],
+      "pl": [
+       "średnie, ale pomocne"
+      ],
+      "hu": [
+       "közepes, de hasznos"
+      ],
+      "es": [
+       "normal, pero útil"
+      ],
+      "hr": [
+       "prosječno, ali korisno"
+      ],
+      "ro": [
+       "mediu, dar util"
+      ],
+      "sr": [
+       "prosečno, ali korisno"
+      ]
+     }
+    },
+    {
+     "id": "t51",
+     "boite": [
+      654,
+      817,
+      27,
+      16
+     ],
+     "lignes": [
+      [
+       654,
+       817,
+       27,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#070c06",
+     "fond": "#edf2eb",
+     "libre": [
+      654,
+      681
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t52",
+     "boite": [
+      697,
+      817,
+      14,
+      16
+     ],
+     "lignes": [
+      [
+       697,
+       817,
+       14,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#131811",
+     "fond": "#edf2eb",
+     "libre": [
+      697,
+      771
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t53",
+     "boite": [
+      288,
+      847,
+      64,
+      105
+     ],
+     "lignes": [
+      [
+       289,
+       847,
+       63,
+       27
+      ],
+      [
+       288,
+       904,
+       61,
+       48
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#16150f",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      431
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t54",
+     "boite": [
+      459,
+      856,
+      29,
+      20
+     ],
+     "lignes": [
+      [
+       459,
+       856,
+       29,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#a6a8a3",
+     "fond": "#eff2eb",
+     "libre": [
+      359,
+      502
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t55",
+     "boite": [
+      520,
+      888,
+      52,
+      9
+     ],
+     "lignes": [
+      [
+       520,
+       888,
+       52,
+       9
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#b4b8b2",
+     "fond": "#edf2eb",
+     "libre": [
+      508,
+      645
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t56",
+     "boite": [
+      699,
+      888,
+      6,
+      19
+     ],
+     "lignes": [
+      [
+       699,
+       888,
+       6,
+       19
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#855200",
+     "fond": "#fdd342",
+     "libre": [
+      699,
+      705
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t57",
+     "boite": [
+      142,
+      892,
+      35,
+      46
+     ],
+     "lignes": [
+      [
+       142,
+       892,
+       35,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#001000",
+     "fond": "#affd6b",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t58",
+     "boite": [
+      520,
+      904,
+      53,
+      18
+     ],
+     "lignes": [
+      [
+       520,
+       904,
+       53,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#b2b7b1",
+     "fond": "#edf2eb",
+     "libre": [
+      500,
+      573
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t59",
+     "boite": [
+      512,
+      929,
+      16,
+      9
+     ],
+     "lignes": [
+      [
+       512,
+       929,
+       16,
+       9
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#abada8",
+     "fond": "#edf2eb",
+     "libre": [
+      485,
+      658
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t60",
+     "boite": [
+      425,
+      952,
+      156,
+      32
+     ],
+     "lignes": [
+      [
+       425,
+       952,
+       156,
+       32
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#080d06",
+     "fond": "#edf2eb",
+     "libre": [
+      389,
+      643
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "good music"
+     ],
+     "textes": {
+      "fr": [
+       "bonne musique"
+      ],
+      "de": [
+       "gute Musik"
+      ],
+      "it": [
+       "buona musica"
+      ],
+      "tr": [
+       "iyi müzik"
+      ],
+      "pt-BR": [
+       "música boa"
+      ],
+      "pl": [
+       "dobra muzyka"
+      ],
+      "hu": [
+       "jó zene"
+      ],
+      "es": [
+       "buena música"
+      ],
+      "hr": [
+       "dobra glazba"
+      ],
+      "ro": [
+       "muzică bună"
+      ],
+      "sr": [
+       "dobra muzika"
+      ]
+     }
+    },
+    {
+     "id": "t61",
+     "boite": [
+      651,
+      954,
+      91,
+      26
+     ],
+     "lignes": [
+      [
+       651,
+       954,
+       91,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0a0f09",
+     "fond": "#edf2eb",
+     "libre": [
+      589,
+      915
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "silence"
+     ],
+     "textes": {
+      "fr": [
+       "silence"
+      ],
+      "de": [
+       "Stille"
+      ],
+      "it": [
+       "silenzio"
+      ],
+      "tr": [
+       "sessizlik"
+      ],
+      "pt-BR": [
+       "silêncio"
+      ],
+      "pl": [
+       "cisza"
+      ],
+      "hu": [
+       "csend"
+      ],
+      "es": [
+       "silencio"
+      ],
+      "hr": [
+       "tišina"
+      ],
+      "ro": [
+       "liniște"
+      ],
+      "sr": [
+       "tišina"
+      ]
+     }
+    },
+    {
+     "id": "t62",
+     "boite": [
+      131,
+      958,
+      57,
+      18
+     ],
+     "lignes": [
+      [
+       131,
+       958,
+       57,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2c6900",
+     "fond": "#affd6b",
+     "libre": [
+      90,
+      231
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "optional"
+     ],
+     "textes": {
+      "fr": [
+       "optionnel"
+      ],
+      "de": [
+       "optional"
+      ],
+      "it": [
+       "opzionale"
+      ],
+      "tr": [
+       "isteğe bağlı"
+      ],
+      "pt-BR": [
+       "opcional"
+      ],
+      "pl": [
+       "opcjonalne"
+      ],
+      "hu": [
+       "opcionális"
+      ],
+      "es": [
+       "opcional"
+      ],
+      "hr": [
+       "po želji"
+      ],
+      "ro": [
+       "opțional"
+      ],
+      "sr": [
+       "po želji"
+      ]
+     }
+    },
+    {
+     "id": "t63",
+     "boite": [
+      259,
+      961,
+      123,
+      24
+     ],
+     "lignes": [
+      [
+       259,
+       961,
+       123,
+       24
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#090e08",
+     "fond": "#edf2eb",
+     "libre": [
+      245,
+      417
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "espresso"
+     ],
+     "textes": {
+      "fr": [
+       "espresso"
+      ],
+      "de": [
+       "Espresso"
+      ],
+      "it": [
+       "espresso"
+      ],
+      "tr": [
+       "espresso"
+      ],
+      "pt-BR": [
+       "expresso"
+      ],
+      "pl": [
+       "espresso"
+      ],
+      "hu": [
+       "eszpresszó"
+      ],
+      "es": [
+       "espresso"
+      ],
+      "hr": [
+       "espresso"
+      ],
+      "ro": [
+       "espresso"
+      ],
+      "sr": [
+       "espreso"
+      ]
+     }
+    },
+    {
+     "id": "t64",
+     "boite": [
+      141,
+      1004,
+      39,
+      43
+     ],
+     "lignes": [
+      [
+       141,
+       1004,
+       39,
+       43
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000500",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t65",
+     "boite": [
+      81,
+      1072,
+      159,
+      144
+     ],
+     "lignes": [
+      [
+       81,
+       1072,
+       159,
+       144
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#7f7efd",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      251
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t66",
+     "boite": [
+      758,
+      1076,
+      94,
+      89
+     ],
+     "lignes": [
+      [
+       758,
+       1076,
+       94,
+       89
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f2021",
+     "fond": "#edf2eb",
+     "libre": [
+      637,
+      915
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t67",
+     "boite": [
+      145,
+      1118,
+      30,
+      46
+     ],
+     "lignes": [
+      [
+       145,
+       1118,
+       30,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000625",
+     "fond": "#7f7efd",
+     "libre": [
+      145,
+      175
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t68",
+     "boite": [
+      536,
+      1165,
+      91,
+      25
+     ],
+     "lignes": [
+      [
+       536,
+       1165,
+       91,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0c110b",
+     "fond": "#edf2eb",
+     "libre": [
+      438,
+      704
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t69",
+     "boite": [
+      88,
+      1176,
+      141,
+      36
+     ],
+     "lignes": [
+      [
+       88,
+       1176,
+       141,
+       17
+      ],
+      [
+       115,
+       1194,
+       90,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#282a8b",
+     "fond": "#807ff9",
+     "libre": [
+      88,
+      229
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "absolutely useless /",
+      "bad practice"
+     ],
+     "textes": {
+      "fr": [
+       "totalement inutile /",
+       "mauvaise pratique"
+      ],
+      "de": [
+       "völlig nutzlos /",
+       "schlechte Praxis"
+      ],
+      "it": [
+       "del tutto inutile /",
+       "cattiva pratica"
+      ],
+      "tr": [
+       "tamamen gereksiz /",
+       "kötü alışkanlık"
+      ],
+      "pt-BR": [
+       "totalmente inútil /",
+       "má prática"
+      ],
+      "pl": [
+       "kompletnie zbędne /",
+       "zła praktyka"
+      ],
+      "hu": [
+       "teljesen haszontalan /",
+       "rossz szokás"
+      ],
+      "es": [
+       "totalmente inútil /",
+       "mala práctica"
+      ],
+      "hr": [
+       "potpuno beskorisno /",
+       "loša praksa"
+      ],
+      "ro": [
+       "complet inutil /",
+       "practică proastă"
+      ],
+      "sr": [
+       "potpuno beskorisno /",
+       "loša praksa"
+      ]
+     }
+    },
+    {
+     "id": "t70",
+     "boite": [
+      712,
+      1176,
+      171,
+      33
+     ],
+     "lignes": [
+      [
+       712,
+       1176,
+       171,
+       18
+      ],
+      [
+       760,
+       1192,
+       75,
+       17
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#171c15",
+     "fond": "#edf2eb",
+     "libre": [
+      646,
+      915
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "copying someone",
+      "routines"
+     ],
+     "textes": {
+      "fr": [
+       "copier la routine",
+       "d’un autre"
+      ],
+      "de": [
+       "Routinen anderer",
+       "kopieren"
+      ],
+      "it": [
+       "copiare la routine",
+       "di qualcuno"
+      ],
+      "tr": [
+       "başkasının",
+       "rutinini kopyalamak"
+      ],
+      "pt-BR": [
+       "copiar a rotina",
+       "de alguém"
+      ],
+      "pl": [
+       "kopiowanie",
+       "cudzych rutyn"
+      ],
+      "hu": [
+       "más rutinjának",
+       "másolása"
+      ],
+      "es": [
+       "copiar la rutina",
+       "de alguien"
+      ],
+      "hr": [
+       "kopiranje",
+       "tuđih rutina"
+      ],
+      "ro": [
+       "să copiezi",
+       "rutina altcuiva"
+      ],
+      "sr": [
+       "kopiranje",
+       "tuđih rutina"
+      ]
+     }
+    },
+    {
+     "id": "t71",
+     "boite": [
+      260,
+      1180,
+      6,
+      6
+     ],
+     "lignes": [
+      [
+       260,
+       1180,
+       6,
+       6
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#131811",
+     "fond": "#edf2eb",
+     "libre": [
+      247,
+      266
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t72",
+     "boite": [
+      329,
+      1180,
+      6,
+      6
+     ],
+     "lignes": [
+      [
+       329,
+       1180,
+       6,
+       6
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1e231c",
+     "fond": "#ecf2ea",
+     "libre": [
+      329,
+      335
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t73",
+     "boite": [
+      343,
+      1180,
+      88,
+      26
+     ],
+     "lignes": [
+      [
+       343,
+       1180,
+       88,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#070c05",
+     "fond": "#ecf1eb",
+     "libre": [
+      343,
+      514
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t74",
+     "boite": [
+      268,
+      1187,
+      58,
+      25
+     ],
+     "lignes": [
+      [
+       268,
+       1187,
+       58,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0b1009",
+     "fond": "#edf2eb",
+     "libre": [
+      247,
+      331
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t75",
+     "boite": [
+      524,
+      1191,
+      71,
+      19
+     ],
+     "lignes": [
+      [
+       524,
+       1191,
+       71,
+       19
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1a1f18",
+     "fond": "#edf2eb",
+     "libre": [
+      438,
+      595
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t76",
+     "boite": [
+      611,
+      1195,
+      28,
+      15
+     ],
+     "lignes": [
+      [
+       611,
+       1195,
+       28,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#21261f",
+     "fond": "#edf2eb",
+     "libre": [
+      611,
+      704
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t77",
+     "boite": [
+      120,
+      1272,
+      334,
+      37
+     ],
+     "lignes": [
+      [
+       120,
+       1272,
+       334,
+       37
+      ]
+     ],
+     "alignement": "gauche",
+     "couleur": "#040903",
+     "fond": "#edf2eb",
+     "libre": [
+      110,
+      1000
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "check bio instead"
+     ],
+     "textes": {
+      "en": [
+       "which one would you move?"
+      ],
+      "fr": [
+       "lequel tu déplacerais ?"
+      ],
+      "de": [
+       "welches würdest du verschieben?"
+      ],
+      "it": [
+       "quale sposteresti?"
+      ],
+      "tr": [
+       "hangisini taşırdın?"
+      ],
+      "pt-BR": [
+       "qual você mudaria?"
+      ],
+      "pl": [
+       "co powinno być wyżej?"
+      ],
+      "hu": [
+       "melyiket tennéd máshova?"
+      ],
+      "es": [
+       "¿cuál moverías?"
+      ],
+      "hr": [
+       "što bi ti premjestio?"
+      ],
+      "ro": [
+       "pe care l-ai muta?"
+      ],
+      "sr": [
+       "šta bi ti pomerio?"
+      ]
+     }
+    },
+    {
+     "id": "t78",
+     "boite": [
+      784,
+      1281,
+      137,
+      25
+     ],
+     "lignes": [
+      [
+       784,
+       1281,
+       137,
+       25
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#161b14",
+     "fond": "#edf2eb",
+     "libre": [
+      461,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [
+      "@mentalapp"
+     ],
+     "textes": {}
+    },
+    {
+     "id": "m1",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "8-hour sleep"
+     ],
+     "textes": {
+      "fr": [
+       "dormir 8 h"
+      ],
+      "de": [
+       "8 Std. Schlaf"
+      ],
+      "it": [
+       "8 ore di sonno"
+      ],
+      "tr": [
+       "8 saat uyku"
+      ],
+      "pt-BR": [
+       "8h de sono"
+      ],
+      "pl": [
+       "8 godzin snu"
+      ],
+      "hu": [
+       "8 óra alvás"
+      ],
+      "es": [
+       "dormir 8 h"
+      ],
+      "hr": [
+       "8 sati sna"
+      ],
+      "ro": [
+       "8 ore de somn"
+      ],
+      "sr": [
+       "8 sati sna"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      250,
+      354,
+      154,
+      32
+     ],
+     "lignes": [
+      [
+       250,
+       354,
+       154,
+       32
+      ]
+     ],
+     "libre": [
+      243,
+      402
+     ]
+    },
+    {
+     "id": "m2",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "effacer",
+     "en": [
+      "state tracking"
+     ],
+     "textes": {},
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      420,
+      354,
+      181,
+      32
+     ],
+     "lignes": [
+      [
+       420,
+       354,
+       181,
+       32
+      ]
+     ],
+     "libre": [
+      406,
+      682
+     ]
+    },
+    {
+     "id": "m3",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "strength",
+      "training"
+     ],
+     "textes": {
+      "fr": [
+       "séance",
+       "de muscu"
+      ],
+      "de": [
+       "Kraft-",
+       "training"
+      ],
+      "it": [
+       "allenarsi",
+       "con i pesi"
+      ],
+      "tr": [
+       "ağırlık",
+       "antrenmanı"
+      ],
+      "pt-BR": [
+       "treino",
+       "de força"
+      ],
+      "pl": [
+       "trening",
+       "siłowy"
+      ],
+      "hu": [
+       "erő-",
+       "edzés"
+      ],
+      "es": [
+       "entreno",
+       "de fuerza"
+      ],
+      "hr": [
+       "trening",
+       "snage"
+      ],
+      "ro": [
+       "ridicat",
+       "de greutăți"
+      ],
+      "sr": [
+       "trening",
+       "snage"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      270,
+      489,
+      96,
+      46
+     ],
+     "lignes": [
+      [
+       270,
+       489,
+       96,
+       22
+      ],
+      [
+       278,
+       513,
+       84,
+       22
+      ]
+     ],
+     "libre": [
+      243,
+      432
+     ]
+    },
+    {
+     "id": "m4",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "learning"
+     ],
+     "textes": {
+      "fr": [
+       "apprendre"
+      ],
+      "de": [
+       "lernen"
+      ],
+      "it": [
+       "imparare"
+      ],
+      "tr": [
+       "öğrenmek"
+      ],
+      "pt-BR": [
+       "aprender"
+      ],
+      "pl": [
+       "nauka"
+      ],
+      "hu": [
+       "tanulás"
+      ],
+      "es": [
+       "aprender"
+      ],
+      "hr": [
+       "učenje"
+      ],
+      "ro": [
+       "învățare"
+      ],
+      "sr": [
+       "učenje"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      448,
+      506,
+      103,
+      29
+     ],
+     "lignes": [
+      [
+       448,
+       506,
+       103,
+       29
+      ]
+     ],
+     "libre": [
+      425,
+      595
+     ]
+    },
+    {
+     "id": "m5",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "informational",
+      "diet"
+     ],
+     "textes": {
+      "fr": [
+       "diète",
+       "d’infos"
+      ],
+      "de": [
+       "Info-",
+       "Diät"
+      ],
+      "it": [
+       "dieta",
+       "di info"
+      ],
+      "tr": [
+       "bilgi",
+       "diyeti"
+      ],
+      "pt-BR": [
+       "dieta",
+       "de info"
+      ],
+      "pl": [
+       "dieta",
+       "informacyjna"
+      ],
+      "hu": [
+       "infó-",
+       "diéta"
+      ],
+      "es": [
+       "dieta",
+       "informativa"
+      ],
+      "hr": [
+       "info",
+       "dijeta"
+      ],
+      "ro": [
+       "dietă",
+       "de info"
+      ],
+      "sr": [
+       "info",
+       "dijeta"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      248,
+      634,
+      172,
+      49
+     ],
+     "lignes": [
+      [
+       248,
+       634,
+       172,
+       27
+      ],
+      [
+       312,
+       662,
+       48,
+       21
+      ]
+     ],
+     "libre": [
+      242,
+      445
+     ]
+    },
+    {
+     "id": "m6",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "screen time",
+      "control"
+     ],
+     "textes": {
+      "fr": [
+       "contrôle",
+       "de l’écran"
+      ],
+      "de": [
+       "Screentime",
+       "im Griff"
+      ],
+      "it": [
+       "controllo",
+       "dello schermo"
+      ],
+      "tr": [
+       "ekran süresi",
+       "kontrolü"
+      ],
+      "pt-BR": [
+       "controle",
+       "de tela"
+      ],
+      "pl": [
+       "kontrola",
+       "czasu ekranu"
+      ],
+      "hu": [
+       "képernyőidő",
+       "kontroll"
+      ],
+      "es": [
+       "controlar",
+       "la pantalla"
+      ],
+      "hr": [
+       "kontrola",
+       "ekrana"
+      ],
+      "ro": [
+       "ecran",
+       "limitat"
+      ],
+      "sr": [
+       "kontrola",
+       "ekrana"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      773,
+      630,
+      134,
+      52
+     ],
+     "lignes": [
+      [
+       773,
+       630,
+       134,
+       28
+      ],
+      [
+       800,
+       659,
+       79,
+       23
+      ]
+     ],
+     "libre": [
+      765,
+      918
+     ]
+    },
+    {
+     "id": "m7",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "deep",
+      "conversations"
+     ],
+     "textes": {
+      "fr": [
+       "discussions",
+       "profondes"
+      ],
+      "de": [
+       "tiefe",
+       "Gespräche"
+      ],
+      "it": [
+       "conversazioni",
+       "profonde"
+      ],
+      "tr": [
+       "derin",
+       "sohbetler"
+      ],
+      "pt-BR": [
+       "conversas",
+       "profundas"
+      ],
+      "pl": [
+       "głębokie",
+       "rozmowy"
+      ],
+      "hu": [
+       "mély",
+       "beszélgetés"
+      ],
+      "es": [
+       "charlas",
+       "profundas"
+      ],
+      "hr": [
+       "duboki",
+       "razgovori"
+      ],
+      "ro": [
+       "discuții",
+       "profunde"
+      ],
+      "sr": [
+       "duboki",
+       "razgovori"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      249,
+      789,
+      163,
+      44
+     ],
+     "lignes": [
+      [
+       298,
+       789,
+       70,
+       24
+      ],
+      [
+       249,
+       814,
+       163,
+       19
+      ]
+     ],
+     "libre": [
+      242,
+      428
+     ]
+    },
+    {
+     "id": "m8",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "learning a",
+      "language"
+     ],
+     "textes": {
+      "fr": [
+       "apprendre",
+       "une langue"
+      ],
+      "de": [
+       "eine Sprache",
+       "lernen"
+      ],
+      "it": [
+       "imparare",
+       "una lingua"
+      ],
+      "tr": [
+       "dil",
+       "öğrenmek"
+      ],
+      "pt-BR": [
+       "aprender",
+       "um idioma"
+      ],
+      "pl": [
+       "nauka",
+       "języka"
+      ],
+      "hu": [
+       "nyelv-",
+       "tanulás"
+      ],
+      "es": [
+       "aprender",
+       "un idioma"
+      ],
+      "hr": [
+       "učenje",
+       "jezika"
+      ],
+      "ro": [
+       "să înveți",
+       "o limbă"
+      ],
+      "sr": [
+       "učenje",
+       "jezika"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      603,
+      786,
+      110,
+      49
+     ],
+     "lignes": [
+      [
+       603,
+       786,
+       110,
+       28
+      ],
+      [
+       605,
+       813,
+       106,
+       22
+      ]
+     ],
+     "libre": [
+      575,
+      765
+     ]
+    },
+    {
+     "id": "m9",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "“guru” advice"
+     ],
+     "textes": {
+      "fr": [
+       "conseils “gourou”"
+      ],
+      "de": [
+       "„Guru“-Tipps"
+      ],
+      "it": [
+       "consigli da “guru”"
+      ],
+      "tr": [
+       "“guru” tavsiyeleri"
+      ],
+      "pt-BR": [
+       "dicas de “guru”"
+      ],
+      "pl": [
+       "rady „guru”"
+      ],
+      "hu": [
+       "„guru” tanácsok"
+      ],
+      "es": [
+       "consejos de “gurú”"
+      ],
+      "hr": [
+       "„guru” savjeti"
+      ],
+      "ro": [
+       "sfaturi de „guru”"
+      ],
+      "sr": [
+       "„guru” saveti"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      259,
+      1180,
+      172,
+      32
+     ],
+     "lignes": [
+      [
+       259,
+       1180,
+       172,
+       32
+      ]
+     ],
+     "libre": [
+      242,
+      480
+     ]
+    },
+    {
+     "id": "m10",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "plenty of",
+      "nootropics"
+     ],
+     "textes": {
+      "fr": [
+       "plein de",
+       "nootropiques"
+      ],
+      "de": [
+       "jede Menge",
+       "Nootropika"
+      ],
+      "it": [
+       "tanti",
+       "nootropi"
+      ],
+      "tr": [
+       "bolca",
+       "nootropik"
+      ],
+      "pt-BR": [
+       "muitos",
+       "nootrópicos"
+      ],
+      "pl": [
+       "dużo",
+       "nootropików"
+      ],
+      "hu": [
+       "rengeteg",
+       "nootropikum"
+      ],
+      "es": [
+       "muchos",
+       "nootrópicos"
+      ],
+      "hr": [
+       "puno",
+       "nootropika"
+      ],
+      "ro": [
+       "multe",
+       "nootropice"
+      ],
+      "sr": [
+       "mnogo",
+       "nootropika"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      524,
+      1164,
+      115,
+      49
+     ],
+     "lignes": [
+      [
+       536,
+       1164,
+       91,
+       30
+      ],
+      [
+       524,
+       1195,
+       115,
+       18
+      ]
+     ],
+     "libre": [
+      480,
+      690
+     ]
+    },
+    {
+     "id": "m11",
+     "probable": "texte",
+     "alignement": "centre",
+     "action": "traduire",
+     "en": [
+      "10k+ steps"
+     ],
+     "textes": {
+      "fr": [
+       "10k+ pas"
+      ],
+      "de": [
+       "10k+ Schritte"
+      ],
+      "it": [
+       "10k+ passi"
+      ],
+      "tr": [
+       "10k+ adım"
+      ],
+      "pt-BR": [
+       "10k+ passos"
+      ],
+      "pl": [
+       "10k+ kroków"
+      ],
+      "hu": [
+       "10k+ lépés"
+      ],
+      "es": [
+       "10k+ pasos"
+      ],
+      "hr": [
+       "10k+ koraka"
+      ],
+      "ro": [
+       "10k+ pași"
+      ],
+      "sr": [
+       "10k+ koraka"
+      ]
+     },
+     "couleur": "#0a0f08",
+     "fond": "#edf2eb",
+     "boite": [
+      611,
+      500,
+      142,
+      35
+     ],
+     "lignes": [
+      [
+       611,
+       500,
+       142,
+       35
+      ]
+     ],
+     "libre": [
+      600,
+      775
+     ]
+    },
+    {
+     "id": "m12",
+     "probable": "autre",
+     "alignement": "centre",
+     "action": "effacer",
+     "en": [],
+     "textes": {},
+     "couleur": "#000000",
+     "fond": "#edf2eb",
+     "boite": [
+      455,
+      243,
+      112,
+      113
+     ],
+     "lignes": [
+      [
+       455,
+       243,
+       112,
+       113
+      ]
+     ],
+     "libre": [
+      455,
+      567
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "source : https://www.tiktok.com/@mentalapp/photo/7682573437985901832 · 464500 vues · « #mental #mentalmaxxing #mentalhealth #tierlist #selfimprovement  »"
+}

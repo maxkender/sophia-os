@@ -64,7 +64,7 @@ export type Zone = {
   /** Comment effacer son texte (voir plus haut). */
   efface?: Effacement;
   /** Le texte : sombre (défaut de `titre` et `serif`), clair, ou blanc cerné de noir (« cerne », défaut de `tiktok`) ; décide aussi de la retouche. */
-  couleur?: "sombre" | "clair" | "cerne";
+  couleur?: "sombre" | "clair" | "cerne" | "lettres";
   /** Alignement (centré par défaut). */
   align?: "centre" | "gauche";
   /** `calyra` : inclinaison en degrés (ses téléphones penchent de 4 à 6°). */
@@ -75,6 +75,10 @@ export type Zone = {
   coupes?: [number, number];
   /** Une pièce ([dx, dy]) posée seulement dans ce polygone (x1, y1, x2, y2, …) : le bord de leur assiette sous leur titre. */
   contour?: number[];
+  /** « lettres » : le cerne est plus sombre que ce seuil (100 par défaut ; plus bas sur un fond sombre). */
+  noir?: number;
+  /** `tiktok` : en SemiBold. */
+  gras?: boolean;
 };
 /** Les libellés de la capture de Calyra, dans la langue du compte. */
 export type TexteCalyra = {
@@ -157,7 +161,7 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion") {
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "lettres" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion", noirMax = 100) {
   // (En miroir, on refait le texte de la photo au-dessus et en dessous : on lit plus haut et plus bas.)
   const m = 8, mv = remplissage === "miroir" ? 130 : 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - mv);
@@ -174,6 +178,33 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
   // Leurs lettres sombres (#2A1D19) : nettement plus sombres que la photo autour.
   const seuilSombre = Math.max(18, Math.min(med - 28, 125));
   const masque = new Uint8Array(W * Hh);
+  if (teinte === "lettres") {
+    // « lettres » (leurs phrases TikTok sur un fond clair ou chargé) : seulement le blanc pur
+    // qui touche un cerne noir, et le noir qui touche ce blanc ; jamais un fond clair seul
+    // (une nappe, un bord d'assiette), qui n'a pas de cerne.
+    const blanc = (k: number) => Math.min(d[k], d[k + 1], d[k + 2]) >= 222;
+    const noir = (k: number) => lum(k) < noirMax;
+    const pres = (i: number, j: number, test: (k: number) => boolean, r: number) => {
+      for (let b = Math.max(0, j - r); b <= Math.min(Hh - 1, j + r); b++)
+        for (let a = Math.max(0, i - r); a <= Math.min(W - 1, i + r); a++) if (test((b * W + a) * 4)) return true;
+      return false;
+    };
+    const lettre = new Uint8Array(W * Hh);
+    for (let j = y - Y; j < y - Y + h; j++)
+      for (let i = x - X; i < x - X + l; i++) if (blanc((j * W + i) * 4) && pres(i, j, noir, 5)) lettre[j * W + i] = 1;
+    for (let j = y - Y; j < y - Y + h; j++)
+      for (let i = x - X; i < x - X + l; i++) {
+        const k = (j * W + i) * 4;
+        if (lettre[j * W + i]) masque[j * W + i] = 1;
+        else if (noir(k) && pres(i, j, (kk) => lettre[kk / 4] === 1, 5)) masque[j * W + i] = 1;
+      }
+    for (let pass = 0; pass < 3; pass++) {
+      const avant = masque.slice();
+      for (let j = 1; j < Hh - 1; j++)
+        for (let i = 1; i < W - 1; i++)
+          if (!avant[j * W + i] && (avant[j * W + i - 1] || avant[j * W + i + 1] || avant[(j - 1) * W + i] || avant[(j + 1) * W + i])) masque[j * W + i] = 1;
+    }
+  } else
   for (let j = y - Y; j < y - Y + h; j++)
     for (let i = x - X; i < x - X + l; i++) {
       const k = (j * W + i) * 4;
@@ -181,7 +212,7 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
     }
   // Élargi de 3 px (le liseré clair et l'ombre douce autour des lettres) ; de 6 px pour le
   // texte TikTok (« cerne » : ses lettres blanches cernées de noir, le cerne compris).
-  for (let pass = 0; pass < (teinte === "cerne" ? 6 : 3); pass++) {
+  for (let pass = 0; pass < (teinte === "lettres" ? 0 : teinte === "cerne" ? 6 : 3); pass++) {
     const avant = masque.slice();
     for (let j = 1; j < Hh - 1; j++)
       for (let i = 1; i < W - 1; i++)
@@ -198,7 +229,7 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
   // (Le texte TikTok : seulement ce qui reste de son cerne noir, à 3 px au plus.)
   for (let j = 0; j < Hh; j++)
     for (let i = 0; i < W; i++) {
-      if (!proche[j * W + i] || masque[j * W + i]) continue;
+      if (teinte === "lettres" || !proche[j * W + i] || masque[j * W + i]) continue;
       const v = lum((j * W + i) * 4);
       if (teinte === "cerne" ? v < Math.max(60, med - 40) : Math.abs(v - med) > 12) masque[j * W + i] = 1;
     }
@@ -634,7 +665,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const sombre = couleur === "sombre";
     if (z.type !== "calyra" && src && z.efface !== "aucun") {
       const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-      if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, couleur, z.coupes, methode === "miroir" ? "miroir" : "diffusion");
+      if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, couleur, z.coupes, methode === "miroir" ? "miroir" : "diffusion", z.noir ?? 100);
       else if (methode === "rangs") rangs(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode, z.contour);
     }
@@ -646,7 +677,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    // `gras` : le texte TikTok en SemiBold (les jours de @recetassaludables_3, plus épais que ses phrases).
+    const st = z.gras ? { ...STYLE[z.type], police: POLICE.gras } : STYLE[z.type];
     if (st.casse === "majuscules") texte = texte.toLocaleUpperCase(langue);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, l, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);

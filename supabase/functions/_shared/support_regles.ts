@@ -24,8 +24,8 @@ export const TEXTES = {
   /** 7. Message vide ou flou. */
   flou: "What exactly is happening? You can send a screenshot.",
   meme_probleme: "Thanks, we've added you to the same issue. We'll update you there.",
-  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même ou passe par Slack. */
-  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or post your question in Slack in #posting-help. The team will pick it up there.",
+  /** 18/11 (Max) : le posteur se plaint de ne pas avoir de réponse : il escalade lui-même. 05/12 : là où il a écrit, jamais vers Slack. */
+  pas_de_reponse: "Sorry for the wait. To escalate, click « I still need help » under our answer in Help, or simply reply here. The team will pick it up.",
   /** 8. Le posteur dit que ce n'est pas réglé. */
   rouverte: "Sorry it's still not fixed. The team is looking at it again with everything you sent.",
   /** 7. Le minimum quand l'équipe doit regarder. */
@@ -85,7 +85,7 @@ export function estProfilUpwork(lien: string): boolean {
  * Le cas réglé par une réponse fixe, d'après le message seul (le modèle peut aussi l'avoir classé : voir
  * casDeCategorie). `attenteLienUpwork` : le posteur a demandé l'exception Upwork et on attend son lien.
  */
-export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
+export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" | "mellow" | null; attenteLienUpwork: boolean }): { cas: CasFixe; lien?: string; meme_que?: string } {
   const t = message.trim();
   const lien = lienUpwork(t);
   if (lien && (o.attenteLienUpwork || o.plateforme === "ruul")) return { cas: "upwork_lien", lien };
@@ -100,7 +100,7 @@ export function detecterCas(message: string, o: { plateforme: "ruul" | "upwork" 
 }
 
 /** Le cas d'après la catégorie donnée par le modèle (quand le message n'a pas été reconnu par les règles). */
-export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | null): CasFixe {
+export function casDeCategorie(categorie: string, plateforme: "ruul" | "upwork" | "mellow" | null): CasFixe {
   if (categorie === "lien_post") return "lien_post";
   if (categorie === "paie_upwork" && plateforme === "ruul") return "upwork_demande";
   if (categorie === "parrainage_cash") return "parrainage_cash";
@@ -169,10 +169,17 @@ function jourLong(jour: string): string {
  * 19/11 (Max) : la réponse à une demande d'arrêt, avec la vraie situation : traitée le samedi, dernière semaine payée
  * le lundi suivant (par Ruul ou Upwork), et il peut arrêter de poster dès ce samedi. Jamais « continue de poster ».
  */
-export function texteArret(canal: "ruul" | "upwork", maintenant: Date): string {
+export function texteArret(canal: "ruul" | "upwork" | "mellow", maintenant: Date): string {
   const samedi = samediDeTraitement(maintenant);
   const lundi = plusJours(samedi, 2);
-  return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. Your last week will be paid on ${jourLong(lundi)} via ${canal === "ruul" ? "Ruul" : "Upwork"}. You can stop posting from ${jourLong(samedi)}.`;
+  // 02/12 (Max) : un posteur Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement chez Ruul).
+  // 03/12 (Max) : un posteur Mellow est payé chaque lundi via Mellow.
+  const paie = canal === "ruul"
+    ? "Your last validated weeks will be paid via Ruul with your next payment."
+    : canal === "mellow"
+    ? `Your last week will be paid on ${jourLong(lundi)} via Mellow.`
+    : `Your last week will be paid on ${jourLong(lundi)} via Upwork.`;
+  return `Your stop request is registered. It will be processed on ${jourLong(samedi)}. ${paie} You can stop posting from ${jourLong(samedi)}.`;
 }
 
 /** 19/11 (Max) : le code à 6 chiffres vient de Ruul ; on ne peut pas l'envoyer. */
@@ -187,9 +194,15 @@ const MANQUE_RUUL: Record<string, string> = {
   PENDING_COLLECTION_ACCOUNT: "add your bank account",
 };
 
-/** 21/11 (Max) : la règle de paie Ruul, avec le délai de la validation bancaire. */
-export const REGLE_PAIE_RUUL = "You are paid every Monday for the previous week (Monday to Sunday), via Ruul. " +
-  "Because of bank validation, the money usually reaches your account 1 to 2 business days later (Tuesday or Wednesday).";
+/**
+ * 21/11 (Max) : la règle de paie Ruul, avec le délai de la validation bancaire.
+ * 02/12 (Max) : plus chaque lundi : Ruul impose 50 € au moins par paiement, le posteur est payé dès que ses semaines
+ * validées atteignent le minimum (toutes les N semaines). Le tarif par semaine ne change pas.
+ */
+export const REGLE_PAIE_RUUL = "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, " +
+  "you are paid via Ruul every few weeks: as soon as your validated weeks add up to the minimum. Your dashboard shows your next " +
+  "payment date and amount. With a 2nd account, you are paid more often. " +
+  "Because of bank validation, the money usually reaches your account 1 to 2 business days after a payment is sent.";
 
 const ECHECS_RUUL = new Set(["FAILED", "REJECTED", "CANCELLED", "CANCELED", "RETURNED", "ERROR", "DECLINED"]);
 
@@ -223,16 +236,14 @@ export function paieRuulEnRoute(e: EtatReel, maintenant: Date): { texte: string;
 
 /**
  * 19/11 (Max) : « quand serai-je payé ? » pour un posteur Ruul, d'après son vrai statut de paiement :
- * payé le [date] / envoyé, en attente de son action sur Ruul / pas encore payable (ce qui manque) / payé chaque lundi.
+ * payé le [date] / envoyé, en attente de son action sur Ruul / pas encore payable (ce qui manque) / la règle (02/12 :
+ * payé dès que les semaines validées atteignent 50 €, la date sur le dashboard).
  */
 export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string | null = null): string {
   const lignes = [...e.paie].sort((a, b) => b.semaine.localeCompare(a.semaine));
   const payee = lignes.find((p) => p.paye_at || p.ruul_statut === "PAID");
   const envoyee = lignes.find((p) => !p.paye_at && p.ruul_statut && p.ruul_statut !== "PAID" && !["annule"].includes(p.statut ?? ""));
   const onboarding = e.ruul?.onboarding ?? "NOT_REGISTERED";
-  const jour = jourParis(maintenant);
-  const dow = new Date(`${jour}T12:00:00Z`).getUTCDay();
-  const prochainLundi = plusJours(jour, ((1 - dow + 7) % 7) || 7);
   const montant = (p: EtatReel["paie"][number]) => Number(p.total ?? p.montant ?? 0);
   const regle = REGLE_PAIE_RUUL;
   // 21/11 (Max) : lot parti, compte prêt : la validation bancaire de Ruul (1 à 2 jours ouvrés).
@@ -247,9 +258,9 @@ export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string |
   }
   if (payee) {
     const le = payee.paye_at ? dateCourte(payee.paye_at) : null;
-    return `Your payment of ${montant(payee)} $ for the week of ${dateCourte(payee.semaine)} was paid${le ? ` on ${le}` : ""} via Ruul. ${regle} Your next payment is on ${jourLong(prochainLundi)}.`;
+    return `Your payment of ${montant(payee)} $ for the week of ${dateCourte(payee.semaine)} was paid${le ? ` on ${le}` : ""} via Ruul. ${regle}`;
   }
-  return `${regle} Your Ruul account is ready, so your next payment is on ${jourLong(prochainLundi)}.`;
+  return `Your Ruul account is ready. ${regle}`;
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -258,7 +269,7 @@ export function textePaieRuul(e: EtatReel, maintenant: Date, emailRuul: string |
 
 export interface EtatReel {
   actif: boolean;
-  canal_paie: "ruul" | "upwork";
+  canal_paie: "ruul" | "upwork" | "mellow";
   cohorte: string | null;
   comptes: { handle: string | null; actif: boolean; non_renouveler: boolean | null; raison: string | null; le: string | null }[];
   comptes_actifs: number;
@@ -371,7 +382,7 @@ export function ligneStatut(e: EtatReel | null): string {
     s.statut === "kill" ? `kill${s.le ? ` le ${s.le.slice(0, 10)}` : ""}${s.raison ? ` (${s.raison})` : ""}` : s.statut === "arret_en_cours" ? "arrêt en cours" : "actif",
     warmup,
     e.cohorte ? `cohorte du ${e.cohorte}` : null,
-    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : "Upwork",
+    e.canal_paie === "ruul" ? `Ruul${e.ruul?.onboarding ? ` ${e.ruul.onboarding}` : ""}` : e.canal_paie === "mellow" ? "Mellow" : "Upwork",
     e.posts_semaine ? `posts semaine ${e.posts_semaine.publies}/${e.posts_semaine.prevus}` : null,
   ].filter(Boolean).join(" · ");
 }
@@ -385,8 +396,17 @@ export function etatDashboardTexte(e: EtatReel | null): string {
     `- warm-up : ${texteWarmup(e.warmup)}`,
     `- posts aujourd'hui : ${e.posts_aujourdhui?.publies ?? 0} publiés sur ${e.posts_aujourdhui?.prevus ?? 0} prévus`,
     `- posts cette semaine : ${e.posts_semaine?.publies ?? 0} publiés sur ${e.posts_semaine?.prevus ?? 0} prévus (${e.posts_semaine?.liens ?? 0} avec lien)`,
-    `- canal de paie : ${e.canal_paie}${e.ruul ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}`,
+    `- canal de paie : ${e.canal_paie}${e.ruul && e.canal_paie === "ruul" ? ` (Ruul : ${e.ruul.onboarding ?? "?"})` : ""}${e.canal_paie === "mellow" ? " (payé chaque lundi via Mellow ; son avancée Mellow est sur sa fiche)" : ""}`,
     `- paiements : ${e.paie.length ? e.paie.map((p) => `semaine ${p.semaine} ${p.total ?? p.montant ?? 0} $ ${p.paye_at ? "payé" : p.statut ?? ""}`).join(" ; ") : "aucun"}`,
     `- arrêt : ${e.arret ? `${e.arret.source ?? ""} ${e.arret.statut ?? ""} le ${(e.arret.le ?? "").slice(0, 10)} (${e.arret.motif ?? "sans motif"})` : "aucun"}`,
   ].join("\n");
+}
+
+/**
+ * 05/12 (Max) : un AUTRE posteur qui écrit dans le fil Slack d'une demande (« I have the same question ») n'est pas la
+ * suite de cette demande : son message devient sa propre demande (même fil pour la réponse), jamais rattaché au
+ * demandeur. Seul un auteur relié à un posteur différent compte : un auteur inconnu (pas relié) reste la suite du fil.
+ */
+export function estAutrePosteurDuFil(auteurPoster: string | null | undefined, demandePoster: string | null | undefined): boolean {
+  return !!auteurPoster && !!demandePoster && auteurPoster !== demandePoster;
 }

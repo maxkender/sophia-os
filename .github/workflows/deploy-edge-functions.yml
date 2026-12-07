@@ -134,6 +134,8 @@ jobs:
             echo "$f → HTTP $code · $corps"
             case "$code" in
               400|401|403) ;;
+              # mellow-webhook démarre bien mais répond 503 tant que le secret du webhook Mellow n'est pas posé (voulu).
+              503) case "$corps" in *"webhook secret not configured"*) ;; *) echo "::error::$f ne démarre pas correctement (HTTP $code)"; echecs="$echecs $f" ;; esac ;;
               *) echo "::error::$f ne démarre pas correctement (HTTP $code)"; echecs="$echecs $f" ;;
             esac
           done

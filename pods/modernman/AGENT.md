@@ -39,7 +39,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
   - aucun accent coupé ;
   - aucun bloc réduit (`npm run rendu` signale « bloc réduit à … % » : raccourcis le texte).
   
-  Sinon, il attend le lendemain.
+  Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Faire un remake (`posts/mx-NNN.json`)
 
@@ -106,7 +106,8 @@ Avant de livrer, regarde **toujours** avec l'outil Read :
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
 3. **Puis ses diaporamas, du plus vu au moins vu** (le manifeste), jamais deux fois le même, en sautant ceux qui montrent une célébrité ou poussent une dose d'hormone :
    - le 148,2 k (cardio) est mx-001 ;
-   - viennent ensuite le 193,4 k (acné), puis le 121,1 k, le 115,4 k, etc.
+   - le 193,4 k (acné) est mx-002 (le point Calyra en slide 6, « YOUR PLATE », la capture au centre à la place de ses photos) ;
+   - viennent ensuite le 121,1 k, le 115,4 k, etc.
    
    Ses vidéos ne sont pas pour ce podz.
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.

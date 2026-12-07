@@ -10,6 +10,9 @@
  *        etat              les secrets présents (oui/non, jamais leur valeur), le numéro, le mode
  *        modeles_sync      les modèles et leur statut d'approbation chez Meta → whatsapp_modeles
  *        modele_ruul_setup soumet le modèle ruul_setup (Utility, anglais) s'il n'existe pas
+ *        soumettre_modele_mellow (03/12, Max) soumet à Meta le seul modèle mellow_payment_setup ;
+ *        soumettre_modeles_relances_v2 (04/12) soumet à Meta les 4 modèles des relances v2 (start_tomorrow,
+ *                          start_today_first_post, post_not_done_today, next_step_reminder) ; ne change rien aux envois
  *        soumettre_modeles_v2  (23/11, Max) soumet à Meta les 5 modèles v2 (anglais) qui n'existent pas encore ;
  *                          ne change rien aux envois
  *        soumettre_traductions (25/11, Max) traduit les modèles anglais APPROVED (sauf hello_world) en es, pt_BR, it,
@@ -25,6 +28,20 @@
  *                          part ; { simuler: true, comme_live: true } : comme si le mode était live. Mode test : numéros autorisés seuls ; live : seulement si whatsapp_relances.live est vrai.
  *                          25/11 : modèles v2 (repli sur l'ancien tant que le v2 n'est pas APPROVED), dans la langue
  *                          du posteur (celle de ses emails) si le modèle y est APPROVED, sinon en anglais.
+ *        04/12 (Max) : la conversation WhatsApp directe Max ↔ OS (max.ts), réglage support_whatsapp_max éteint par défaut :
+ *        max_problemes     (cron toutes les 15 min, 0960) les vrais problèmes (audit, support niveau max), un message par
+ *                          problème avec un code court (P12), dédoublonnés ; { simuler: true } : la liste seulement.
+ *        max_vendredi      (cron vendredi, 10 h Paris) le résumé du kill (réglage support_whatsapp_max_vendredi) ;
+ *                          { simuler: true } : le texte seulement ; { forcer: true } : hors de 10 h.
+ *        max_analyse_repondre { code, texte } : la réponse d'une analyse (« grok ? » / « creuse ») dans le fil de Max.
+ *        max_recap         (cron 9 h et 18 h Paris, 0967) le récap support (« pas réglé », « bot pas sûr ») ; réglage
+ *                          support_recap_max éteint par défaut ; { simuler: true } : la liste seulement ; { forcer: true } : hors de l'heure.
+ *        max_metriques     (cron 9 h Paris, 0975) les chiffres du support de la veille (support_metriques_jour) ; réglage
+ *                          support_metriques_max éteint par défaut ; { simuler: true } : le texte seulement ; { forcer: true } :
+ *                          hors de l'heure ; { jour: "AAAA-MM-JJ" } : un autre jour que la veille.
+ *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
+ *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
+ *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
  *
  * Les secrets ne sont jamais écrits dans la base ni dans les journaux.
  */
@@ -38,9 +55,14 @@ import {
   envoyerWhatsApp, graph, injoignablesWhatsApp, lireModeWhatsApp, modelesApprouves, modelesApprouvesLangues, secretsWhatsApp, wabaId,
 } from "../_shared/whatsapp_envoi.ts";
 import { relancesBloquees } from "../_shared/stop.ts";
+import { ligneCaptureWhatsApp } from "../_shared/support_captures.ts";
+import { analyseRepondre, maxMetriques, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
+import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
+import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
+import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
-import { MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_SLACK_V3, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
   traduireModele,
@@ -66,7 +88,22 @@ Deno.serve(async (request) => {
       case "modeles_sync": return json(await modelesSync(db));
       case "modele_ruul_setup": return json(await modeleRuulSetup(db));
       case "soumettre_modeles_v2": return json(await soumettreModelesV2(db));
+      // 03/12 (Max : « Ok ») : soumet à Meta le modèle Mellow seul. Rien n'est envoyé à personne.
+      case "soumettre_modele_mellow": return json(await soumettreModelesV2(db, [MODELE_MELLOW_SETUP]));
+      // 04/12 (relances v2) : soumet à Meta les 4 modèles des relances v2, sur l'OK de Max. Rien n'est envoyé à personne.
+      case "soumettre_modeles_relances_v2": return json(await soumettreModelesV2(db, MODELES_RELANCES_V2));
+      // 05/12 : les modèles « _v3 » au bouton Slack stable (MODELES_SLACK_V3), seulement sur l'OK de Max.
+      case "soumettre_modeles_slack_v3": return json(await soumettreModelesV2(db, MODELES_SLACK_V3));
       case "soumettre_traductions": return json(await soumettreTraductions(db, body));
+      // 04/12 (Max) : la conversation WhatsApp directe avec Max (max.ts), derrière ses réglages éteints par défaut.
+      case "max_problemes": return json(await maxProblemes(db, body.simuler === true));
+      case "max_vendredi": return json(await maxVendredi(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
+      case "max_analyse_repondre": return json(await analyseRepondre(db, String(body.code ?? ""), String(body.texte ?? "")));
+      // 05/12 (Max, 0967) : le récap support de 9 h et 18 h (Paris), derrière support_recap_max (éteint par défaut).
+      case "max_recap": return json(await maxRecap(db, { simuler: body.simuler === true, forcer: body.forcer === true }));
+      // 05/12 (Max, 0975) : les métriques du support de la veille, derrière support_metriques_max (éteint par défaut).
+      case "max_metriques": return json(await maxMetriques(db, { simuler: body.simuler === true, forcer: body.forcer === true, jour: body.jour }));
+      case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
       case "test_modeles": return json(await testModeles(db));
@@ -154,6 +191,8 @@ async function recevoir(db: Db, m: MessageRecu) {
 
   // Médias : téléchargés et gardés dans l'espace privé « support » ; un vocal est transcrit si possible.
   let transcription: string | null = null;
+  // 05/12 : l'image reçue, gardée pour la lecture de capture juste avant le support (_shared/support_captures.ts).
+  let imageB64: string | null = null;
   if (m.media) {
     const med = await telechargerMedia(db, m.wamid, m.media);
     maj.media = med;
@@ -161,9 +200,19 @@ async function recevoir(db: Db, m: MessageRecu) {
       transcription = await transcrire(med.base64, m.media.mime ?? "audio/ogg");
       maj.transcription = transcription;
     }
+    imageB64 = med.base64;
     delete (med as { base64?: string }).base64;
   }
   const texte = [m.texte, transcription ? `[voice] ${transcription}` : null].filter(Boolean).join("\n").trim();
+
+  // 04/12 (Max) : une réponse de Max à un problème (réglage support_whatsapp_max allumé, son numéro seulement) est
+  // traitée à part ; tout le reste (autres numéros, messages sans problème cité ni code) suit le chemin habituel.
+  const max = await reponseMax(db, m, texte).catch((e) => ({ traite: false, resultat: undefined as string | undefined, erreur: messageErreur(e) }));
+  if (max.traite) {
+    await db.from("whatsapp_recus").update({ ...maj, resultat: max.resultat ?? "réponse de Max", traite_at: new Date().toISOString() }).eq("wamid", m.wamid);
+    return;
+  }
+  if ("erreur" in max) console.warn(`[whatsapp] réponse de Max : ${max.erreur}`);
 
   const mode = await lireModeWhatsApp(db);
   const autorise = numeroAutorise(mode, m.de);
@@ -187,7 +236,13 @@ async function recevoir(db: Db, m: MessageRecu) {
   const apresFin = envoiPrecedent?.motif === "fin_stop" && envoiPrecedent.envoye_at &&
     Date.now() - new Date(envoiPrecedent.envoye_at as string).getTime() < 24 * 3600_000;
 
-  const r = await versSupport({ de: m.de, wamid: m.wamid, texte: texte || `[${m.type}]`, poster, media: maj.media ?? null, apresFin: !!apresFin, autorise });
+  // 05/12 (Max) : une image est lue EN IMAGE par le modèle ; sa lecture entre dans le message passé au support.
+  const med = maj.media as { type: string; mime: string | null; chemin: string | null; erreur: string | null } | undefined;
+  const ligneImage = med
+    ? await ligneCaptureWhatsApp(db, { wamid: m.wamid, type: med.type, mime: med.mime, chemin: med.chemin, base64: imageB64, erreur: med.erreur, poster, texte: m.texte })
+    : null;
+  const texteSupport = [texte, ligneImage].filter(Boolean).join("\n\n");
+  const r = await versSupport({ de: m.de, wamid: m.wamid, texte: texteSupport || `[${m.type}]`, poster, media: maj.media ?? null, apresFin: !!apresFin, autorise });
   await db.from("whatsapp_recus").update({ ...maj, demande_id: r.id ?? null, resultat: r.resultat, erreur: r.erreur ?? null, traite_at: new Date().toISOString() }).eq("wamid", m.wamid);
 }
 
@@ -438,13 +493,13 @@ async function modeleRuulSetup(db: Db) {
 }
 
 /** 23/11 (Max) : soumet à Meta les modèles v2 absents (anglais, Utility). Rien n'est envoyé à personne. */
-async function soumettreModelesV2(db: Db) {
+async function soumettreModelesV2(db: Db, liste: ModeleV2[] = MODELES_V2) {
   const waba = await wabaId(db);
   if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
   const avant = await modelesSync(db);
   const existants = new Set((avant.ok ? avant.modeles ?? [] : []).filter((m) => m.langue === "en").map((m) => m.nom));
   const resultats: Record<string, unknown>[] = [];
-  for (const m of MODELES_V2) {
+  for (const m of liste) {
     const p = problemesModele(m);
     if (p.length) { resultats.push({ modele: m.nom, soumis: false, erreur: p.join(", ") }); continue; }
     if (existants.has(m.nom)) { resultats.push({ modele: m.nom, soumis: false, deja: true }); continue; }
@@ -658,6 +713,9 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
   const approuvesLangues = await modelesApprouvesLangues(db);
   const langueDe = langueDuPosteur(db);
   // 0913 (2/12) : un numéro déjà refusé pour de bon par Meta (131026, 130497) n'est plus essayé (l'email part toujours).
+  // 04/12 : le réglage relances_v2 (absent ou off : rien ne change).
+  const v2 = await lireRelancesV2(db);
+  const v2On = v2Actif(v2);
   const injoignables = await injoignablesWhatsApp(db, {
     e164s: faits.map((f) => f.e164), posterIds: faits.map((f) => f.poster_id).filter((x): x is string => !!x),
   });
@@ -672,6 +730,14 @@ async function relances(db: Db, simuler: boolean, commeLive = false) {
     if (!d.refus && f.poster_id) {
       f.bloque = await relancesBloquees(db, f.poster_id);
       if (f.bloque) d = deciderRelance(f, { modeAutorise, maintenant, approuves }) ?? d;
+    }
+    // 04/12 (relances v2 sur on) : certaines relances partent du calendrier v2 (ou de la relance du jour doublée sur
+    // WhatsApp) ; les autres suivent la règle commune (une relance par jour tous canaux, heures du posteur, 3 sans
+    // réaction). La bienvenue (welcome_start) ne change pas. Réglage relances_v2 éteint : rien ne change.
+    if (!d.refus && f.poster_id && v2On && d.type !== "welcome_start") {
+      const refusV2 = refusWhatsAppV2(d.type) ??
+        await gardeGlobaleV2(db, { posterId: f.poster_id, categorie: "relance", maintenant, reglage: v2 });
+      if (refusV2) d = { ...d, refus: refusV2.startsWith("relances v2") ? refusV2 : `relances v2 : ${refusV2}` };
     }
     if (d.type === "warmup_start" && !d.refus && d.modele?.nom === "warmup_start" && f.poster_id) {
       // La niche du compte (null : texte générique « your topic »), lue seulement quand elle sert.

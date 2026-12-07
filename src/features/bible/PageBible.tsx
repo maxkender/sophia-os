@@ -19,26 +19,31 @@
  * bulle « i » ; les apps en pastilles avec leur nombre ; onglets et filtres collés en haut de l'écran.
  * 24/11 : actions groupées. On coche des tuiles (ou tout un label, ou tout l'onglet), puis une barre en bas de
  * l'écran les passe d'un coup dans une étape, sous un label, à l'import, à la corbeille (ou les restaure).
+ * 6/12 (Max) : les comptes modèles des podz se tiennent d'ici (« Comptes modèles », en haut ; « Compte modèle d'un
+ * podz… », dans le menu d'une tuile), et une tuile dit de quels podz son compte est le modèle.
  *
  * Admin au sens strict (RLS + route).
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Tags, Trash2, Undo2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Star, Tags, Trash2, Undo2, X } from "lucide-react";
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+import { lireLabelsCentPodz, lireModelesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
   type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
-  etapeAvantImport, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
+  etapeAvantImport, lancerBatch, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
   restaurerCompte, type Section, SECTIONS, supprimerDefinitivement, valeurDuLabel, validerCarte, validerPodz, type Vue, VUES,
 } from "./moodboard";
 import { LigneLabel, TitreApp } from "./Bloc";
 import { type EntreeMenu, MenuActions } from "./MenuActions";
+import { CLE_MODELES, estModeleDe, handleModele, podzDuLabel, podzParModele } from "./modeles";
+import { DialogueCompteModele, DialogueModeles } from "./ModelesPodz";
 import { BarrePliage } from "./Pli";
 import { usePliage } from "./pliage";
 import { PanneauSujets } from "./PanneauSujets";
@@ -69,6 +74,11 @@ export function PageBible() {
     refetchInterval: (q) => (q.state.data?.sources.some((s) => s.neuve) ? 10_000 : q.state.data?.file.enCours ? 20_000 : false),
   });
   const propositions = useQuery({ queryKey: ["bible", "propositions"], queryFn: lirePropositions });
+  // Les podz actifs et leurs comptes modèles : hors de la clé « bible » (une action sur un compte ne les relit pas),
+  // sous « pods » (un compte modèle changé ici relit aussi la page des podz).
+  const modeles = useQuery({ queryKey: CLE_MODELES, queryFn: lireModelesPodz, staleTime: 60_000 });
+  // 0996 : les labels qui ne font que du podz. « Importer » n'y importe rien : le compte devient un compte modèle du podz.
+  const centPodz = useQuery({ queryKey: ["pods", "labels-100-podz"], queryFn: lireLabelsCentPodz, staleTime: 60_000 });
   const [vue, setVue] = React.useState<Vue>("a_importer");
   const [recherche, setRecherche] = React.useState("");
   const [section, setSection] = React.useState<Section | "sans" | "">("");
@@ -78,6 +88,9 @@ export function PageBible() {
   const [lancement, setLancement] = React.useState<ComptePret[] | null>(null);
   const [blocAModifier, setBlocAModifier] = React.useState<CarteLabel | null>(null);
   const [blocAFusionner, setBlocAFusionner] = React.useState<CarteLabel | null>(null);
+  const [modelesOuverts, setModelesOuverts] = React.useState(false);
+  /** Le compte dont on fait un compte modèle d'un podz (menu de sa tuile). */
+  const [aModeler, setAModeler] = React.useState<CompteBible | null>(null);
   const pliage = usePliage();
   /** La proposition qu'on envoie dans le prochain batch : on choisit d'abord son label. */
   const [propositionARanger, setPropositionARanger] = React.useState<Proposition | null>(null);
@@ -116,9 +129,17 @@ export function PageBible() {
 
   const carteParId = React.useMemo(() => new Map(toutes.map((c) => [c.id, c])), [toutes]);
   const sourceParHandle = React.useMemo(() => sourcesParHandle(sources), [sources]);
+  const podzActifs = React.useMemo(() => modeles.data ?? [], [modeles.data]);
+  const modeleDe = React.useMemo(() => podzParModele(podzActifs), [podzActifs]);
+  /** Les podz dont ce compte est un compte modèle (leurs noms). */
+  const podzDuModele = (c: CompteBible) => modeleDe.get(handleModele(c.handle));
   const carteDe = (c: CompteBible) => (c.label_propose_id ? carteParId.get(c.label_propose_id) ?? null : null);
-  // L'onglet d'un compte avant l'import ; `null` : sa source existe, il se lit dans les onglets des sources.
-  const etapeDe = (c: CompteBible) => etapeAvantImport(c, carteDe(c), sourceParHandle.get(c.handle));
+  const labelsCentPodz = React.useMemo(() => new Set(centPodz.data ?? []), [centPodz.data]);
+  /** 0996 : le podz du label de la carte, quand ce label ne fait que du podz (« Importer » y ajoute un compte modèle). */
+  const podzDeCarte = (carte: CarteLabel | null | undefined) => (carte?.a_podzer ? null : podzDuLabel(carte?.label_id, labelsCentPodz, podzActifs));
+  // L'onglet d'un compte avant l'import ; `null` : sa source existe, il se lit dans les onglets des sources. 0996 : un
+  // compte déjà compte modèle du podz de son label (100 % podz) n'a plus rien à importer non plus.
+  const etapeDe = (c: CompteBible) => (estModeleDe(c.handle, podzDeCarte(carteDe(c))) ? null : etapeAvantImport(c, carteDe(c), sourceParHandle.get(c.handle)));
 
   // Les labels à podzer validés : jamais importés, rangés avec leurs comptes dans « Mise à jour hebdo » (catégorie Podz).
   const blocsPodz = toutes.filter(estPodzValide);
@@ -152,8 +173,10 @@ export function PageBible() {
 
   // Le prochain batch : qui peut partir, et ce qui bloque les autres.
   const batch = liste.filter((c) => !c.supprime_at && etapeDe(c) === "prochain_batch");
-  const blocageDe = (c: CompteBible): Blocage => blocageImport(carteDe(c), sourceParHandle.get(c.handle));
-  const prets: ComptePret[] = batch.filter((c) => blocageDe(c) === "pret").map((compte) => ({ compte, carte: carteDe(compte)! }));
+  // 0996 : dans un label 100 % podz, rien ne bloque : le compte devient un compte modèle du podz (une source déjà créée
+  // pour lui ne compte pas).
+  const blocageDe = (c: CompteBible): Blocage => (podzDeCarte(carteDe(c)) ? "pret" : blocageImport(carteDe(c), sourceParHandle.get(c.handle)));
+  const prets: ComptePret[] = batch.filter((c) => blocageDe(c) === "pret").map((compte) => ({ compte, carte: carteDe(compte)!, podz: podzDeCarte(carteDe(compte)) }));
   const bloques = (Object.keys(LIBELLE_BLOCAGE) as Blocage[])
     .filter((b) => b !== "pret")
     .map((b) => ({ b, nb: batch.filter((c) => blocageDe(c) === b).length }))
@@ -194,12 +217,25 @@ export function PageBible() {
     onRestaurer: (c) => void agir(c, () => restaurerCompte(c.id)),
     onSupprimerDefinitivement: (c) => { if (window.confirm(`Supprimer @${c.handle} pour de bon ? (On ne pourra plus le restaurer.)`)) void agir(c, () => supprimerDefinitivement(c.id)); },
     onImporter: (c) => importer(c),
+    onCompteModele: (c) => setAModeler(c),
   };
   // « Importer » sur une tuile : la fenêtre de lancement s'ouvre pour ce seul compte, langue de ses TikToks
   // pré-remplie (si connue) et modifiable. Elle ne partait avant qu'après une simple confirmation (24/11).
   const importer = (c: CompteBible) => {
     const carte = carteDe(c);
     if (!carte || blocageDe(c) !== "pret") return;
+    // 0996 (Max, 7/12) : un label qui ne fait que du podz n'importe rien. « Importer » ajoute tout de suite le compte
+    // aux comptes modèles du podz du label, sans fenêtre de langue ; le podz refera ses posts qui ont marché.
+    const pod = podzDeCarte(carte);
+    if (pod) {
+      void agir(c, async () => {
+        const [r] = await lancerBatch([{ id: c.id, langue: c.langue ?? "", podz_seulement: true }]);
+        void qc.invalidateQueries({ queryKey: ["pods"] });
+        if (r?.statut !== "modele") throw new Error(`@${c.handle} : pas ajouté au podz (${r?.raison ?? "erreur"})`);
+        setInfo(`@${c.handle} est maintenant un compte modèle du podz « ${r.pod_nom ?? pod.nom} ». Rien n'est importé ; ses posts qui ont marché entrent dans la liste du podz au prochain relevé (lundi et jeudi).`);
+      });
+      return;
+    }
     setLancement([{ compte: c, carte }]);
   };
   // Une action sur tous les comptes cochés : elle dit ce qu'elle a fait, et la sélection se vide si elle a réussi.
@@ -221,7 +257,7 @@ export function PageBible() {
     }
   };
   const nComptes = (k: number) => `${k} compte${k > 1 ? "s" : ""}`;
-  const pretsChoisis: ComptePret[] = choisis.filter((c) => blocageDe(c) === "pret").map((compte) => ({ compte, carte: carteDe(compte)! }));
+  const pretsChoisis: ComptePret[] = choisis.filter((c) => blocageDe(c) === "pret").map((compte) => ({ compte, carte: carteDe(compte)!, podz: podzDeCarte(carteDe(compte)) }));
   const groupe = {
     etape: (e: "a_importer" | "prochain_batch") => void agirGroupe(
       (ids) => changerEtape(ids, e),
@@ -294,12 +330,14 @@ export function PageBible() {
   // La proposition entre dans la Bible. `carte` absent : sous le label que l'agent proposait ; donné : le bloc choisi.
   const passer = (p: Proposition, etape: "a_importer" | "prochain_batch", carte?: CarteLabel | null) => surProposition(p, async () => {
     const r = await passerDansLaBible(p.id, etape, carte);
-    // Ses 3 derniers TikToks, en arrière-plan : la tuile les montre dès qu'ils sont copiés.
-    if (r.bibleId) void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
+    // 7/12 (0997) : les miniatures de la proposition suivent le compte. On ne relève (Apify) que s'il en manque,
+    // sinon la tuile tournait puis changeait d'images.
+    if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
   });
   const actionsProposition: ActionsProposition = {
-    // « À importer » : un clic. « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
-    onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape); },
+    // « À importer » : un clic, et TOUJOURS sans label (7/12, Max) ; le label se choisit ensuite dans la Bible.
+    // « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
+    onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape, null); },
     onDecider: (p, statut, raison) => void surProposition(p, () => deciderProposition(p.id, statut, raison)),
   };
   const validerLabel = async (carte: CarteLabel) => {
@@ -363,7 +401,14 @@ export function PageBible() {
       <PageHeader
         title="Bible des comptes"
         description="Le chemin d'un compte, du repérage à sa mise à jour de chaque lundi."
-        actions={<Button onClick={() => setAjout(true)}><Plus className="size-4" /> Ajouter des comptes</Button>}
+        actions={(
+          <>
+            <Button variant="outline" onClick={() => setModelesOuverts(true)} title="Les comptes TikTok dont chaque podz refait les posts qui ont marché.">
+              <Star className="size-4" /> Comptes modèles
+            </Button>
+            <Button onClick={() => setAjout(true)}><Plus className="size-4" /> Ajouter des comptes</Button>
+          </>
+        )}
       />
 
       {/* Onglets et filtres restent en haut de l'écran quand on défile (sous la barre du haut, sur grand écran). */}
@@ -513,7 +558,7 @@ export function PageBible() {
                     )}
                   >
                     {cs.length === 0 && <p className="text-sm text-stone-400">Aucun compte sous ce label.</p>}
-                    {cs.map((c) => <TuileCompte key={c.id} c={c} actions={actions} occupe={occupes.has(c.id)} podzValide />)}
+                    {cs.map((c) => <TuileCompte key={c.id} c={c} actions={actions} occupe={occupes.has(c.id)} modeleDe={podzDuModele(c)} podzValide />)}
                   </LigneLabel>
                 ))}
               </TitreApp>
@@ -571,6 +616,8 @@ export function PageBible() {
                         actions={actions}
                         occupe={occupes.has(compte.id)}
                         source={vue === "corbeille" ? null : sourceParHandle.get(compte.handle)}
+                        modeleDe={podzDuModele(compte)}
+                        podzImport={vue === "corbeille" ? null : podzDeCarte(carteDe(compte))?.nom}
                         blocage={vue === "corbeille" ? undefined : blocageDe(compte)}
                         montrerBlocage={vue === "prochain_batch"}
                         selectionne={selection.has(compte.id)}
@@ -660,6 +707,19 @@ export function PageBible() {
         nbComptes={(id) => liste.filter((c) => !c.supprime_at && c.label_propose_id === id).length}
         onFermer={() => setBlocAFusionner(null)}
         onFini={(message, defaire) => { setErreur(null); setInfo(message, defaire); rafraichir(); }}
+      />
+      <DialogueModeles
+        ouvert={modelesOuverts}
+        podz={podzActifs}
+        chargement={modeles.isLoading}
+        erreur={modeles.isError ? (modeles.error as Error).message : null}
+        onFermer={() => setModelesOuverts(false)}
+      />
+      <DialogueCompteModele
+        compte={aModeler}
+        podz={podzActifs}
+        onFermer={() => setAModeler(null)}
+        onFini={(message) => { setErreur(null); setInfo(message); }}
       />
       <DialogueLancement
         prets={lancement}

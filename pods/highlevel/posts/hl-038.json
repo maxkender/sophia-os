@@ -1,0 +1,560 @@
+{
+  "id": "hl-038",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "876e228e-0b80-4567-93e3-4ea42645f0e9",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692830169836309782",
+    "vues": 2100000,
+    "publie_le": "2026-10-04",
+    "accroche": "DESTROY HER EGO WITH THESE WORDS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Déclinaison G2 de la famille « What to say when she tests you. » (parent hl-028 depuis la boîte du 06/12 ; d'abord écrite sur hl-024) (« What to say when she tests you. » ; accroche reformulée : « HER TESTS, YOUR ANSWERS. »). Gabarit « She says: / You say: ». Carte Artura (3) : Turner, Whalers (The Met 437854), LOGO d'Artura ; cta B. Fait vérifié (fiche du Met) : tableau de vers 1845 ; Turner, né en 1775, avait autour de soixante-dix ans. Routine du 04/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/turner-baleiniers.jpg": {
+      "musee": "The Met",
+      "id": "437854",
+      "titre": "Whalers",
+      "artiste": "Joseph Mallord William Turner",
+      "date": "ca. 1845",
+      "url": "https://www.metmuseum.org/art/collection/search/437854"
+    }
+  },
+  "titre": {
+    "en": "Her tests, your answers.",
+    "el": "Τα τεστ της, οι απαντήσεις σου.",
+    "es-419": "Sus pruebas, tus respuestas.",
+    "it": "I suoi test, le tue risposte.",
+    "hu": "Az ő tesztjei, a te válaszaid.",
+    "sr": "Njeni testovi, tvoji odgovori.",
+    "pt-BR": "Os testes dela, suas respostas.",
+    "sk": "Jej testy, tvoje odpovede.",
+    "es": "Sus pruebas, tus respuestas."
+  },
+  "legendes": {
+    "en": "#datingadvice #adviceformen #humor ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HER TESTS,\nYOUR ANSWERS."
+      },
+      "el": {
+        "titre": "ΤΑ ΤΕΣΤ ΤΗΣ,\nΟΙ ΑΠΑΝΤΗΣΕΙΣ\nΣΟΥ."
+      },
+      "es-419": {
+        "titre": "SUS PRUEBAS,\nTUS RESPUESTAS."
+      },
+      "it": {
+        "titre": "I SUOI TEST,\nLE TUE RISPOSTE."
+      },
+      "hu": {
+        "titre": "AZ Ő TESZTJEI,\nA TE VÁLASZAID."
+      },
+      "sr": {
+        "titre": "NJENI TESTOVI,\nTVOJI ODGOVORI."
+      },
+      "pt-BR": {
+        "titre": "OS TESTES DELA,\nSUAS RESPOSTAS."
+      },
+      "sk": {
+        "titre": "JEJ TESTY,\nTVOJE ODPOVEDE."
+      },
+      "es": {
+        "titre": "SUS PRUEBAS,\nTUS RESPUESTAS."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says you text a lot.",
+        "paragraphes": [
+          "**She says:**\n“You text a lot.”",
+          "**You say:**\n“Noted. One good one a day.\nThis is it.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι στέλνεις πολλά.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Στέλνεις πολλά μηνύματα.»",
+          "**Εσύ λες:**\n«Σημειώθηκε. Ένα καλό τη μέρα. Αυτό είναι.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que escribes mucho.",
+        "paragraphes": [
+          "**Ella dice:**\n“Escribes mucho.”",
+          "**Tú dices:**\n“Anotado. Uno bueno al día. Este es.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che scrivi troppo.",
+        "paragraphes": [
+          "**Lei dice:**\n“Scrivi un sacco.”",
+          "**Tu dici:**\n“Ricevuto. Uno buono al giorno. È questo.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, sokat írsz.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Sokat írsz.”",
+          "**Te mondod:**\n„Rendben. Napi egy jó. Ez az.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da mnogo pišeš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Mnogo pišeš.”",
+          "**Ti kažeš:**\n„Važi. Jedna dobra dnevno. Ovo je ta.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela diz que você escreve demais.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você manda muita mensagem.”",
+          "**Você diz:**\n“Anotado. Uma boa por dia. É esta.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že píšeš veľa.",
+        "paragraphes": [
+          "**Ona povie:**\n„Píšeš veľa.“",
+          "**Ty povieš:**\n„Beriem na vedomie. Jedna dobrá denne. Toto je ona.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que escribes mucho.",
+        "paragraphes": [
+          "**Ella dice:**\n“Escribes mucho.”",
+          "**Tú dices:**\n“Anotado. Uno bueno al día. Este es.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she calls you a player.",
+        "paragraphes": [
+          "**She says:**\n“You're a player, aren't you?”",
+          "**You say:**\n“I'm here with you.\nThat's my whole game.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σε λέει καμάκι.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Είσαι καμάκι, έτσι;»",
+          "**Εσύ λες:**\n«Είμαι εδώ μαζί σου. Αυτό είναι όλο το παιχνίδι μου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que eres un mujeriego.",
+        "paragraphes": [
+          "**Ella dice:**\n“Eres un mujeriego, ¿no?”",
+          "**Tú dices:**\n“Estoy aquí contigo. Ese es todo mi juego.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti dà del farfallone.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sei un farfallone, vero?”",
+          "**Tu dici:**\n“Sono qui con te. È tutto il mio gioco.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha nőcsábásznak hív.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Te egy nőcsábász vagy, ugye?”",
+          "**Te mondod:**\n„Itt vagyok veled. Ez az egész játékom.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da si zavodnik.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ti si zavodnik, zar ne?”",
+          "**Ti kažeš:**\n„Ovde sam s tobom. To je cela moja igra.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela te chama de pegador.",
+        "paragraphes": [
+          "**Ela diz:**\n“Você é pegador, né?”",
+          "**Você diz:**\n“Tô aqui com você. Esse é todo o meu jogo.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ťa nazve sukničkárom.",
+        "paragraphes": [
+          "**Ona povie:**\n„Ty si sukničkár, však?“",
+          "**Ty povieš:**\n„Som tu s tebou. To je celá moja hra.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que eres un mujeriego.",
+        "paragraphes": [
+          "**Ella dice:**\n“Eres un mujeriego, ¿no?”",
+          "**Tú dices:**\n“Estoy aquí contigo. Ese es todo mi juego.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/turner-baleiniers.jpg",
+      "en": {
+        "titre": "When she says art is boring.",
+        "avant": [
+          "**She says:** “Art is so boring.”",
+          "**You say:** “Turner painted this storm\nat seventy. Still boring?”"
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Όταν βαριέται την τέχνη.",
+        "avant": [
+          "**Εκείνη λέει:** «Βαρετή η τέχνη.»",
+          "**Εσύ λες:** «Ο Τέρνερ την έφτιαξε στα 70. Βαρετή;»"
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que el arte es aburrido.",
+        "avant": [
+          "**Ella dice:** “El arte es aburrido.”",
+          "**Tú dices:** “Turner la pintó a los 70. ¿Sigue aburrido?”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che l'arte è noiosa.",
+        "avant": [
+          "**Lei dice:** “L'arte è noiosa.”",
+          "**Tu dici:** “Turner la dipinse a 70 anni. Ancora noiosa?”"
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, unalmas a művészet.",
+        "avant": [
+          "**Ő mondja:** „Unalmas a művészet.”",
+          "**Te mondod:** „Turner 70 évesen festette. Még unalmas?”"
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da je umetnost dosadna.",
+        "avant": [
+          "**Ona kaže:** „Umetnost je dosadna.”",
+          "**Ti kažeš:** „Tarner ju je naslikao sa 70. I dalje dosadna?”"
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela diz que arte é chato.",
+        "avant": [
+          "**Ela diz:** “Arte é chato.”",
+          "**Você diz:** “Turner pintou isto aos setenta. Ainda chato?”"
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že umenie je nuda.",
+        "avant": [
+          "**Ona povie:** „Umenie je nuda.“",
+          "**Ty povieš:** „Turner ju namaľoval v 70 rokoch. Stále nuda?“"
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que el arte es aburrido.",
+        "avant": [
+          "**Ella dice:** “El arte es aburrido.”",
+          "**Tú dices:** “Turner la pintó a los 70. ¿Sigue aburrido?”"
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says she's hard to impress.",
+        "paragraphes": [
+          "**She says:**\n“I'm hard to impress.”",
+          "**You say:**\n“Good. I'm not trying\nto impress you.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι δύσκολα εντυπωσιάζεται.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Δεν εντυπωσιάζομαι εύκολα.»",
+          "**Εσύ λες:**\n«Ωραία. Δεν προσπαθώ να σε εντυπωσιάσω.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que no se impresiona.",
+        "paragraphes": [
+          "**Ella dice:**\n“Soy difícil de impresionar.”",
+          "**Tú dices:**\n“Bien. No intento impresionarte.”"
+        ]
+      },
+      "it": {
+        "titre": "Se dice che è difficile colpirla.",
+        "paragraphes": [
+          "**Lei dice:**\n“Sono difficile da colpire.”",
+          "**Tu dici:**\n“Bene. Non sto cercando di colpirti.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, nehéz lenyűgözni.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Engem nehéz lenyűgözni.”",
+          "**Te mondod:**\n„Jó. Nem is akarlak lenyűgözni.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da je teško impresionirati.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Mene je teško impresionirati.”",
+          "**Ti kažeš:**\n„Dobro. Ni ne pokušavam.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela diz que é difícil de impressionar.",
+        "paragraphes": [
+          "**Ela diz:**\n“Sou difícil de impressionar.”",
+          "**Você diz:**\n“Ótimo. Não tô tentando te impressionar.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že ju ťažko ohúriť.",
+        "paragraphes": [
+          "**Ona povie:**\n„Mňa je ťažké ohúriť.“",
+          "**Ty povieš:**\n„Dobre. Ani sa o to nesnažím.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que no se impresiona.",
+        "paragraphes": [
+          "**Ella dice:**\n“Soy difícil de impresionar.”",
+          "**Tú dices:**\n“Bien. No intento impresionarte.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says she's not interested.",
+        "paragraphes": [
+          "**She says:**\n“Maybe I'm not interested.”",
+          "**You say:**\n“That's okay. I enjoyed\ntalking to you.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει ότι δεν ενδιαφέρεται.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Ίσως δεν ενδιαφέρομαι.»",
+          "**Εσύ λες:**\n«Κανένα πρόβλημα. Χάρηκα που μιλήσαμε.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice que no le interesa.",
+        "paragraphes": [
+          "**Ella dice:**\n“Quizás no me interesas.”",
+          "**Tú dices:**\n“Está bien. Me gustó hablar contigo.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice che non le interessa.",
+        "paragraphes": [
+          "**Lei dice:**\n“Forse non mi interessi.”",
+          "**Tu dici:**\n“Va bene. Mi è piaciuto parlare con te.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja, nem érdekled.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Lehet, hogy nem érdekelsz.”",
+          "**Te mondod:**\n„Rendben. Jó volt beszélgetni veled.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže da je ne zanimaš.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Možda me ne zanimaš.”",
+          "**Ti kažeš:**\n„U redu je. Bilo mi je lepo da pričamo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela diz que não tá interessada.",
+        "paragraphes": [
+          "**Ela diz:**\n“Talvez eu não esteja interessada.”",
+          "**Você diz:**\n“Tudo bem. Gostei de conversar com você.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie, že nemá záujem.",
+        "paragraphes": [
+          "**Ona povie:**\n„Možno nemám záujem.“",
+          "**Ty povieš:**\n„V poriadku. Rád som sa s tebou rozprával.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice que no le interesa.",
+        "paragraphes": [
+          "**Ella dice:**\n“Igual no me interesas.”",
+          "**Tú dices:**\n“Está bien. Me ha gustado hablar contigo.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "The right answer is rarely clever.\nIt's calm, warm and honest.",
+          "**A boy argues.**\n**A man smiles.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η σωστή απάντηση σπάνια είναι έξυπνη. Είναι ήρεμη, ζεστή και ειλικρινής.",
+          "**Το αγόρι τσακώνεται.**\n**Ο άντρας χαμογελά.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La respuesta correcta rara vez es ingeniosa. Es tranquila, cálida y honesta.",
+          "**Un niño discute.**\n**Un hombre sonríe.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "La risposta giusta raramente è brillante. È calma, calda e sincera.",
+          "**Un ragazzino discute.**\n**Un uomo sorride.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A jó válasz ritkán szellemes. Inkább nyugodt, meleg és őszinte.",
+          "**A kisfiú vitatkozik.**\n**A férfi mosolyog.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Pravi odgovor je retko pametan. On je miran, topao i iskren.",
+          "**Dečak se svađa.**\n**Muškarac se smeši.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "A resposta certa raramente é esperta. É calma, gentil e honesta.",
+          "**O garoto discute.**\n**O homem sorri.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Správna odpoveď je málokedy vtipná. Je pokojná, vrúcna a úprimná.",
+          "**Chlapec sa háda.**\n**Muž sa usmeje.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La respuesta correcta rara vez es ingeniosa. Es tranquila, cálida y honesta.",
+          "**Un niño discute.**\n**Un hombre sonríe.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

@@ -7,7 +7,7 @@
  */
 import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.ts";
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
-import { DASHBOARD_V2, SLACK_V2 } from "./whatsapp_modeles_v2.ts";
+import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
 import { cleBienvenue, dateLocale, echeanceTexte, joursEntre, jourSemaineLocal, type TypeRelance } from "./whatsapp_relances.ts";
 
 /** 23/11 (Max) : l'identité légale de la société, affichée sur le site, en tête du contrat et dans les mentions légales. */
@@ -29,13 +29,48 @@ export const SOCIETE = {
 export const VIDEO_GUIDE_URL = "https://drive.google.com/file/d/10SuGjYGgOtLuW8WkOht1XPbyiM2z9fQi/view?usp=sharing";
 
 /** Le lien d'invitation Slack des posteurs (le même que les modèles WhatsApp v2). */
-export const LIEN_SLACK = SLACK_V2;
+// 05/12 : l'adresse stable qui redirige vers reglages.slack_lien_invitation (plus le lien Slack écrit en dur).
+export const LIEN_SLACK = SLACK_STABLE;
 /** Le dashboard de l'OS (là où le posteur se connecte une fois son compte créé). */
 export const LIEN_DASHBOARD_OS = DASHBOARD_V2;
 /** La page Join (sa checklist personnelle). La fonction peut la remplacer (JOIN_URL) pour les liens des emails. */
 export const JOIN_URL_PUBLIC = "https://join.vikstudios.com";
 /** 25/11 : l'inscription Ruul quand il n'y a pas de lien personnel (le bouton « Create my Ruul account »). */
 export const LIEN_INSCRIPTION_RUUL = LIEN_RUUL;
+/**
+ * 03/12 (Max) : la paie passe de Ruul à Mellow, SAUF aux États-Unis (Mellow ne paie pas les cartes américaines) : un
+ * signé des États-Unis reste sur Ruul (contrat join-v5, invitation Ruul, textes Ruul) ; tous les autres pays sont
+ * payés par Mellow (contrat join-v6, l'invitation part de la fonction `mellow`, jamais de Join).
+ */
+export type CanalPaieJoin = "ruul" | "mellow";
+export function canalPaieJoin(pays: string | null | undefined): CanalPaieJoin {
+  return String(pays ?? "").trim().toUpperCase() === "US" ? "ruul" : "mellow";
+}
+/** L'inscription Mellow sans lien d'invitation personnel (s'inscrire avec le même email : le compte se relie seul). */
+export const LIEN_MELLOW = "https://my.mellow.io";
+/**
+ * 04/12 : toujours la page de Mellow (connexion ou inscription). Le lien d'invitation construit avec freelancer_uuid
+ * renvoyait « User … was not found » chez Mellow : l'invitation se fait par l'email de Mellow.
+ */
+export function lienInscriptionMellow(_companyId?: string | null, _freelancerUuid?: string | null): string {
+  return LIEN_MELLOW;
+}
+/** Les domaines Microsoft que Mellow refuse à l'inscription (outlook.*, hotmail.*, live.*, msn.*, toute extension). */
+export const DOMAINES_REFUSES_MELLOW = ["outlook", "hotmail", "live", "msn"] as const;
+/**
+ * Mellow refuse un email avec « + » ou « - » avant le @, et les adresses Outlook / Hotmail / Live / MSN (04/12) :
+ * le premier mot du domaine (« outlook » dans outlook.fr, hotmail.co.uk…), jamais un mot qui le contient (olive.com).
+ */
+export function emailRefuseParMellow(email: string | null | undefined): boolean {
+  const e = String(email ?? "").trim().toLowerCase();
+  const at = e.lastIndexOf("@");
+  const local = at >= 0 ? e.slice(0, at) : e;
+  if (/[+-]/.test(local)) return true;
+  const domaine = at >= 0 ? e.slice(at + 1) : "";
+  const premier = domaine.includes(".") ? domaine.split(".")[0] : "";
+  return (DOMAINES_REFUSES_MELLOW as readonly string[]).includes(premier);
+}
+
 /** La création d'un compte TikTok (le bouton de l'étape TikTok). */
 export const LIEN_TIKTOK = "https://www.tiktok.com/signup";
 
@@ -637,6 +672,31 @@ export interface EtatOS {
   ruul_kyc?: string | null;
   ruul_banque?: boolean | null;
   ruul_etapes?: Partial<EtapesRuul> | null;
+  /**
+   * 03/12 : la ligne mellow_posteurs du posteur (lue à part par la fonction join), s'il est invité sur Mellow : ses
+   * étapes, l'email invité et son identifiant Mellow (le lien d'inscription personnel).
+   */
+  mellow?: EtapesMellow | null;
+  mellow_email?: string | null;
+  mellow_freelancer_uuid?: string | null;
+}
+
+/** 03/12 : les étapes Mellow d'un posteur (mellow_posteurs) : invité → compte créé → profil complet → prêt. */
+export interface EtapesMellow {
+  invite: boolean;
+  inscrit: boolean;
+  profil_complet: boolean;
+  pret: boolean;
+}
+
+/** Les étapes Mellow depuis une ligne de mellow_posteurs (une étape passée coche les précédentes). */
+export function etapesMellow(
+  l: { invite_at?: string | null; inscrit?: boolean | null; profil_complet?: boolean | null; pret?: boolean | null } | null,
+): EtapesMellow {
+  const pret = !!l?.pret;
+  const profil = !!l?.profil_complet || pret;
+  const inscrit = !!l?.inscrit || profil;
+  return { invite: !!l?.invite_at || inscrit, inscrit, profil_complet: profil, pret };
 }
 
 /**
@@ -675,8 +735,17 @@ export function premierePaie(lundi: string): string {
  * TikTok vu / déclaré / warm-up lancé, warm-up lancé, Slack relié, premier post publié), ou quand Join l'a déjà notée
  * faite (« ok » de la vérification du @ TikTok, « fait »). Une étape cochée le reste.
  */
-export function etatChecklist(j: { signee: boolean; etapes: { etape: string; statut: string }[] }, os: EtatOS | null): EtatChecklist {
+export function etatChecklist(
+  j: { signee: boolean; etapes: { etape: string; statut: string; valeur?: Record<string, unknown> | null }[] }, os: EtatOS | null,
+  paie?: CanalPaieJoin,
+): EtatChecklist {
   const notee = (e: string) => j.etapes.some((x) => x.etape === e && (x.statut === "fait" || x.statut === "ok"));
+  // 03/12 (Max) : hors États-Unis, l'étape de paie est Mellow : un ancien « Ruul READY » (ou une étape Ruul cochée avant
+  // le passage à Mellow) ne la coche plus ; seulement Mellow prêt (mellow_posteurs.pret) ou une ligne notée pour Mellow.
+  const paieFaite = paie === "mellow"
+    ? os?.mellow?.pret === true
+      || j.etapes.some((x) => x.etape === "ruul" && (x.statut === "fait" || x.statut === "ok") && x.valeur?.paie === "mellow")
+    : notee("ruul") || (!!os && (os.ruul_onboarding === "READY" || !!os.ruul_ready_at || os.mellow?.pret === true));
   return {
     contrat: j.signee,
     // 26/11 : la première connexion vue par l'OS (profiles.premiere_connexion_at, sinon auth.users.last_sign_in_at).
@@ -685,7 +754,8 @@ export function etatChecklist(j: { signee: boolean; etapes: { etape: string; sta
     warmup: notee("warmup") || !!os?.warmup_started_at,
     slack: notee("slack") || os?.slack === true,
     premier_post: notee("premier_post") || !!os?.premier_post_at,
-    ruul: notee("ruul") || (!!os && (os.ruul_onboarding === "READY" || !!os.ruul_ready_at)),
+    // 03/12 : l'étape de paie (« ruul » dans join_etapes) : Ruul READY aux États-Unis, Mellow prêt ailleurs.
+    ruul: paieFaite,
   };
 }
 
@@ -773,11 +843,12 @@ export function rappelsDus(o: {
  * (Slack, premier post à J+1 : email seulement). 26/11 : se connecter au dashboard → account_ready (le lien du
  * dashboard ; même motif que la relance « jamais connecté » de l'OS, jamais doublée le même jour).
  */
-export function typeWhatsappRappel(d: RappelDu): TypeRelance | null {
+export function typeWhatsappRappel(d: RappelDu, paie: CanalPaieJoin = "ruul"): TypeRelance | null {
   if (d.etape === "dashboard") return "account_ready";
   if (d.etape === "premier_post") return d.rang.startsWith("lundi:") ? "start_posting_today" : d.rang.startsWith("j3:") ? "no_posts_week" : null;
   if (d.etape === "tiktok" || d.etape === "warmup") return "warmup_start";
-  if (d.etape === "ruul") return "ruul_payment_setup";
+  // 03/12 : le modèle ruul_payment_setup parle de Ruul : pour un posteur Mellow, le rappel part par email seulement.
+  if (d.etape === "ruul") return paie === "ruul" ? "ruul_payment_setup" : null;
   return null;
 }
 
@@ -789,6 +860,8 @@ export function texteRappel(
   dus: readonly RappelDu[],
   v: {
     prenom: string; lundi: string; limite: string; avantDepart: boolean; handle?: string | null; ruulEmail?: string | null;
+    /** 03/12 : Mellow (tous les pays sauf les États-Unis) ou Ruul (États-Unis). Absent : Ruul (comme avant). */
+    paie?: CanalPaieJoin;
     /** 26/11 : l'identifiant de l'OS (join_candidatures.email_os), pour l'étape « se connecter ». */
     login?: string | null;
   },
@@ -800,7 +873,7 @@ export function texteRappel(
     premier_post: debut ? "You start posting today" : "Your first post is waiting",
     tiktok: "Next step: create your TikTok account",
     warmup: "Next step: start your TikTok warm-up",
-    ruul: "Reminder: set up Ruul to get paid",
+    ruul: v.paie === "mellow" ? "Reminder: set up Mellow to get paid" : "Reminder: set up Ruul to get paid",
     slack: "Join our Slack",
   };
   const LIGNES: Record<EtapeRappel, string> = {
@@ -815,7 +888,9 @@ export function texteRappel(
       ? `Create your new TikTok account with this exact username: @${v.handle}, and the name, photo and bio shown on your dashboard (${LIEN_DASHBOARD_OS}).`
       : `Create your new TikTok account: your TikTok details (username, name, photo and bio) are on your dashboard (${LIEN_DASHBOARD_OS}).`,
     warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}), click « Start warmup », follow at least 5 accounts and use TikTok normally a few minutes a day.`,
-    ruul: `Set up Ruul to get paid (about 10 minutes): create your account${v.ruulEmail ? ` with ${v.ruulEmail}` : ""}, then add your ID and bank details. Your personal Ruul link is on your checklist.`,
+    ruul: v.paie === "mellow"
+      ? `Set up Mellow to get paid (about 10 minutes): open the invitation email from Mellow and create your account with ${v.ruulEmail ?? "the same email"}, complete your profile (your tax number is usually your national ID number), then add your Visa or Mastercard. The steps are on your checklist.`
+      : `Set up Ruul to get paid (about 10 minutes): create your account${v.ruulEmail ? ` with ${v.ruulEmail}` : ""}, then add your ID and bank details. Your personal Ruul link is on your checklist.`,
     slack: `Join our Slack with your personal email and your full name: ${LIEN_SLACK}`,
   };
   const intro = v.avantDepart
@@ -876,6 +951,8 @@ export function texteMessage(
     compteCree?: boolean;
     /** acces (25/11) : l'invitation Ruul part dans un email à part (join_reel.ruul) : une ligne courte à la place du guide. */
     ruulParEmail?: boolean;
+    /** acces (03/12) : Mellow (tous les pays sauf les États-Unis) ou Ruul (États-Unis). Absent : Ruul (comme avant). */
+    paie?: CanalPaieJoin;
   },
 ): { objet: string; corps: string; bouton: string | null; boutonApres?: number } {
   const salut = `Hi ${v.prenom},`;
@@ -922,7 +999,10 @@ export function texteMessage(
       const mdp = v.compteCree
         ? `- Your password: choose it here → ${v.lien} (your personal « Set my password » link, valid 14 days)`
         : "- Your password: you choose it with your personal « Set my password » link, which arrives as soon as your account is created";
-      const ruul = v.ruulParEmail
+      // 03/12 (Max) : hors États-Unis, Mellow ; l'invitation part de Mellow (fonction mellow), jamais de Join.
+      const ruul = v.paie === "mellow"
+        ? `Mellow (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack). Your invitation arrives in a separate email from Mellow${v.ruulEmail ? `, sent to ${v.ruulEmail}` : ""}: open it, create your account with that same email (don't change it), complete your profile (your tax number is usually your national ID number) and add your Visa or Mastercard. About 10 minutes. The steps are on your checklist: ${JOIN_URL_PUBLIC}`
+        : v.ruulParEmail
         ? `Ruul (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack). Your personal Ruul link arrives in a separate email${v.ruulEmail ? ` (create your account with ${v.ruulEmail})` : ""}, and it's on your checklist: ${JOIN_URL_PUBLIC}`
         : `Ruul (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack).\n\n${guideRuul(v.ruulEmail ?? null, null)}`;
       return {
@@ -936,7 +1016,9 @@ export function texteMessage(
             mdp,
             `- Dashboard: ${LIEN_DASHBOARD_OS}`,
           ].join("\n"),
-          "Check your emails (and your spam folder) and WhatsApp: your access, your Ruul link and your reminders arrive there.",
+          v.paie === "mellow"
+            ? "Check your emails (and your spam folder) and WhatsApp: your access, your Mellow invitation and your reminders arrive there."
+            : "Check your emails (and your spam folder) and WhatsApp: your access, your Ruul link and your reminders arrive there.",
           `Your job: post 2 slideshows a day on TikTok. Everything you post is ready for you on your dashboard. You start on ${v.lundi ?? "Monday"}.`,
           `Before ${v.limite ?? "Sunday midnight (Paris time)"}:\n1. Set your password and log in to your dashboard.\n2. ${
             v.handle
@@ -1108,4 +1190,26 @@ This agreement is governed by French law. Any dispute falls under the jurisdicti
 /** Le texte signé tel quel (copie intégrale gardée avec la signature, et son empreinte). */
 export function texteContratComplet(): string {
   return `${CONTRAT_RESUME.map((l) => `- ${l}`).join("\n")}\n\n${CONTRAT_TEXTE}`;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// join-v6 (03/12, Max) : la paie par Mellow (tous les pays sauf les États-Unis). join-v5 avec « Mellow » à la place de
+// « Ruul » (résumé, clause 4 « Payment »), rien d'autre (vérifié par join_test.ts). Un signé des États-Unis signe
+// toujours join-v5 (Ruul).
+// ---------------------------------------------------------------------------------------------------------------
+
+export const CONTRAT_VERSION_MELLOW = "join-v6";
+export const CONTRAT_RESUME_MELLOW = CONTRAT_RESUME.map((l) => l.replaceAll("Ruul", "Mellow"));
+export const CONTRAT_TEXTE_MELLOW = CONTRAT_TEXTE.replace(`(version ${CONTRAT_VERSION})`, `(version ${CONTRAT_VERSION_MELLOW})`)
+  .replaceAll("Ruul", "Mellow");
+
+/** Le contrat à signer selon le pays : Ruul (join-v5) aux États-Unis, Mellow (join-v6) partout ailleurs. */
+export function contratPour(pays: string | null | undefined): {
+  paie: CanalPaieJoin; version: string; resume: string[]; texte: string; complet: string;
+} {
+  const paie = canalPaieJoin(pays);
+  const [version, resume, texte] = paie === "ruul"
+    ? [CONTRAT_VERSION, CONTRAT_RESUME, CONTRAT_TEXTE]
+    : [CONTRAT_VERSION_MELLOW, CONTRAT_RESUME_MELLOW, CONTRAT_TEXTE_MELLOW];
+  return { paie, version, resume, texte, complet: `${resume.map((l) => `- ${l}`).join("\n")}\n\n${texte}` };
 }

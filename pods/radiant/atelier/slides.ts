@@ -81,6 +81,10 @@ export type Zone = {
   box: Boite;
   /** La zone d'écriture (voir plus haut) ; sinon `box`. */
   ecrire?: Boite;
+  /** Graisse : 700 = Figtree Bold (ses plats sous « Breakfast: », ses étiquettes plus fines) ; sinon celle du type. */
+  graisse?: 700;
+  /** "arrondie" : sa police arrondie (posts de décembre), à la place de Figtree. */
+  police?: "arrondie";
   /** Taille de départ ; sinon celle du type. */
   taille?: number;
   /** Pas entre deux lignes (× la taille) ; sinon celui du type. */
@@ -642,7 +646,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     if (z.type === "masque" || z.type === "efface" || (effaceSeul && s.image !== PAGE)) continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = STYLE[z.type];
+    const st = z.police === "arrondie" ? { ...STYLE[z.type], police: POLICE.arrondie, espace: 0 } : z.graisse === 700 ? { ...STYLE[z.type], police: POLICE.bold } : STYLE[z.type];
     const [ex, ey, el, eh] = z.ecrire ?? z.box;
     if (ex < 0 || ey < 0 || ex + el > L || ey + eh > H) throw new Error(`${ou} : la zone d'écriture ${z.id} sort de la slide`);
     const pas = z.pas ?? st.pas;
@@ -656,6 +660,13 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
       // Centré sur l'encre, comme ses textes ; à gauche, le bord de l'encre sur x.
       const lx = align === "centre" ? ex + (el - (m.actualBoundingBoxLeft + m.actualBoundingBoxRight)) / 2 + m.actualBoundingBoxLeft : ex + m.actualBoundingBoxLeft;
       ctx.fillText(ln, lx, base0 + i * r.taille * pas);
+      // Sa police arrondie est épaissie (gras simulé) : un contour de la même couleur.
+      if (z.police === "arrondie") {
+        ctx.strokeStyle = st.couleur;
+        ctx.lineWidth = r.taille * 0.045;
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, lx, base0 + i * r.taille * pas);
+      }
     }
     ctx.letterSpacing = "0px";
   }

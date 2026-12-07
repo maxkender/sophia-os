@@ -10,7 +10,7 @@ import { liensPublics } from "./guide_public.ts";
 import { messageErreur, type serviceClient } from "./supabase.ts";
 
 type Db = ReturnType<typeof serviceClient>;
-export type Plateforme = "ruul" | "upwork";
+export type Plateforme = "ruul" | "upwork" | "mellow";
 
 export interface EntreeCatalogueBot {
   id: string;
@@ -159,4 +159,53 @@ export async function chargerSourcesSupport(
     catalogue,
     documents,
   };
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// 05/12 (Max, 0969) : les réponses de Max sur WhatsApp (support_exemples_max), réutilisées pour les questions proches
+// ---------------------------------------------------------------------------------------------------------------
+
+export interface ExempleMax {
+  question: string;
+  reponse: string;
+  categorie: string | null;
+  plateforme: string | null;
+  statut: string;
+}
+
+/** Mots qui ne disent rien du sujet (anglais surtout, quelques langues courantes). */
+const MOTS_VIDES = new Set((
+  "the and for you your with this that have has had not but are was were can could would should will what when where why how " +
+  "please help hello thanks thank still yet just about from they them their there here been being does did dont doesnt cant " +
+  "im ive its it's i'm i've my me our we us any some get got also very much more only into than then which who whom " +
+  "les des une est pas pour que qui dans avec sur mais vous nous mon mes ton tes son ses ils elles "
+).split(/\s+/).filter(Boolean));
+
+/** Les mots porteurs d'un texte (minuscules, sans accents, 3 lettres au moins, sans mots vides). */
+export function motsCles(texte: string): Set<string> {
+  const t = String(texte ?? "").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[’']/g, "");
+  return new Set((t.match(/[\p{L}\p{N}]{3,}/gu) ?? []).filter((m) => !MOTS_VIDES.has(m) && !/^\d+$/.test(m)));
+}
+
+/**
+ * Les exemples de Max les plus proches du message (mots porteurs en commun ; même catégorie ou plateforme : un peu plus
+ * proche). Les exemples refusés et ceux d'une autre plateforme sont écartés. Au plus `n`, 2 mots en commun au moins.
+ */
+export function exemplesProches(
+  message: string,
+  exemples: readonly ExempleMax[],
+  o: { plateforme?: string | null; categorie?: string | null; n?: number } = {},
+): ExempleMax[] {
+  const mots = motsCles(message);
+  if (!mots.size) return [];
+  const notes = exemples
+    .filter((e) => e.statut !== "refuse" && (!o.plateforme || !e.plateforme || e.plateforme === o.plateforme))
+    .map((e) => {
+      const communs = [...motsCles(e.question)].filter((m) => mots.has(m)).length;
+      const bonus = (o.categorie && e.categorie === o.categorie ? 0.5 : 0) + (o.plateforme && e.plateforme === o.plateforme ? 0.25 : 0);
+      return { e, communs, note: communs + bonus };
+    })
+    .filter((x) => x.communs >= 2)
+    .sort((a, b) => b.note - a.note);
+  return notes.slice(0, o.n ?? 3).map((x) => x.e);
 }

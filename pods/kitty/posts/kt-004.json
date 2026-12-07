@@ -1,0 +1,566 @@
+{
+  "id": "kt-004",
+  "format": "remake",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+    "vues": 17000,
+    "publie_le": "2026-10-19",
+    "accroche": "top 4 ways to ruin your face: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "top 4 ways to ruin your face",
+    "hu": "4 mód, hogy tönkretedd az arcod",
+    "sr": "4 načina da uništiš svoje lice",
+    "it": "4 modi per rovinarti il viso",
+    "ro": "4 moduri să-ți distrugi fața",
+    "pt-BR": "4 jeitos de estragar seu rosto",
+    "tr": "yüzünü mahvetmenin 4 yolu"
+  },
+  "legendes": {
+    "en": "4 ways to ruin your face, with the studies 🧸\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "4 mód, hogy tönkretedd az arcod, tanulmányokkal 🧸\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "4 načina da uništiš lice, uz studije 🧸\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "4 modi per rovinarti il viso, con gli studi 🧸\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "4 moduri să-ți distrugi fața, cu studiile 🧸\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "4 jeitos de estragar seu rosto, com os estudos 🧸\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "yüzünü mahvetmenin 4 yolu, çalışmalarıyla 🧸\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7689606021321132830"
+  },
+  "notes": "FULL TEST (accroche jamais faite chez nous) fait SANS IA sur SES slides au pixel près : son post à 17 k du 19/10, « top 4 ways to ruin your face: (backed by actual research & studies) » (images/source/7698460774309711135, provenance de chaque slide dans `images`). Études vérifiées : Tan et al., 2017, JEADV (outil de risque de cicatrices d'acné : la manipulation, toucher et presser, est un des quatre facteurs de risque) ; Harkin et al., 2016, Psychological Bulletin (138 études) ; Yentzer et al., 2009, Journal of Drugs in Dermatology (« Do topical retinoids cause acne to flare? » : pas de preuve d'une poussée au début dans les données d'essais ; son « retinol or tretinoin » simplifié en « retinoids ») ; Fatima et al., 2020, Indian Journal of Dermatology. Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil (« switch products every week », suivre ses progrès) garde son étude ; sa phrase d'appli (« i use the acnera app to track my acne journey ») devient « same with what i eat: i use the Calyra app to track my meals… », rien sur la peau ; sa carte App Store → la vraie carte calories et macros (libellés traduits) et le logo ; son tas de produits aux marques lisibles → un bol saumon, riz, brocoli. Photos remplacées par la banque : couverture (une célébrité) → des mains qui tiennent une rose, sans visage (étoiles jaunes remises) ; slide 4 (un visage de femme) → une fille en peignoir et masque en tissu ; slide 5 (un visage au soleil) → une fille au soleil, yeux cachés sous sa casquette. Gardés : son gros plan de peau sans yeux et son dégradé (slide 2), la main qui étale la crème (slide 5), son ventre, son chaton. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7698460774309711135/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 1
+    },
+    "images/source/7698460774309711135/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 2
+    },
+    "images/source/7698460774309711135/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 3
+    },
+    "images/source/7698460774309711135/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 4
+    },
+    "images/source/7698460774309711135/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 5
+    },
+    "images/source/7698460774309711135/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7698460774309711135",
+      "slide": 6
+    },
+    "images/banque/rose-mains.jpg": {
+      "source": "banque",
+      "banque": "0364e8d6-e45f-48b1-9a0e-cc1fc379bbdd"
+    },
+    "images/banque/bol-brocoli.jpg": {
+      "source": "banque",
+      "banque": "4cfa99bd-0ea9-4557-9cf4-c12022f1de16"
+    },
+    "images/banque/peignoir-masque.jpg": {
+      "source": "banque",
+      "banque": "2f241c6a-a8a7-467a-b788-36008f3ab908"
+    },
+    "images/banque/casquette-soleil.jpg": {
+      "source": "banque",
+      "banque": "373f94c2-4b70-4b98-8f98-b8f7b3a22ffe"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7698460774309711135/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            936,
+            519,
+            422
+          ],
+          "src": "images/banque/rose-mains.jpg",
+          "cadre": [
+            0,
+            300,
+            1041,
+            846
+          ],
+          "garder": [
+            385,
+            930,
+            140,
+            120
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "top 4 ways to\nruin your face:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 mód, hogy\ntönkretedd az arcod:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 načina da\nuništiš svoje lice:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 modi per\nrovinarti il viso:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 moduri să-ți\ndistrugi fața:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 jeitos de\nestragar seu rosto:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "yüzünü mahvetmenin\n4 yolu:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7698460774309711135/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            160
+          ],
+          "taille": 58,
+          "pas": 1.23
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            885,
+            857,
+            560
+          ]
+        }
+      ],
+      "en": {
+        "t": "pop everything you see",
+        "c": "picking and squeezing is **one of the four biggest risk factors for acne scars**.\n\n**the pimple lasts a week. the scar can last years.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "hu": {
+        "t": "nyomj ki mindent, amit látsz",
+        "c": "a piszkálás és a nyomkodás **a pattanásos hegek négy legnagyobb kockázati tényezőjének egyike**.\n\n**a pattanás egy hétig tart. a heg évekig is megmaradhat.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "sr": {
+        "t": "istiskuj sve što vidiš",
+        "c": "čačkanje i istiskivanje je **jedan od četiri najveća faktora rizika za ožiljke od akni**.\n\n**bubuljica traje nedelju dana. ožiljak može da traje godinama.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "it": {
+        "t": "schiaccia tutto quello che vedi",
+        "c": "toccare e schiacciare è **uno dei quattro maggiori fattori di rischio per le cicatrici da acne**.\n\n**il brufolo dura una settimana. la cicatrice può durare anni.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "ro": {
+        "t": "stoarce tot ce vezi",
+        "c": "scărpinatul și storsul sunt **unul dintre cei patru mari factori de risc pentru cicatricile de acnee**.\n\n**coșul durează o săptămână. cicatricea poate rămâne ani de zile.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "pt-BR": {
+        "t": "esprema tudo o que vê",
+        "c": "cutucar e espremer é **um dos quatro maiores fatores de risco para cicatrizes de acne**.\n\n**a espinha dura uma semana. a cicatriz pode durar anos.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      },
+      "tr": {
+        "t": "gördüğün her şeyi sık",
+        "c": "koparmak ve sıkmak **akne izlerinin en büyük dört risk faktöründen biri**.\n\n**sivilce bir hafta sürer. iz yıllarca kalabilir.**\n\n[[(Tan et al., 2017, Journal of the European Academy of Dermatology and Venereology)]]"
+      }
+    },
+    {
+      "image": "images/source/7698460774309711135/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            160
+          ],
+          "taille": 58,
+          "pas": 1.23
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            529,
+            437,
+            486,
+            407
+          ],
+          "src": "images/banque/bol-brocoli.jpg",
+          "cadre": [
+            0,
+            320,
+            756,
+            633
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            885,
+            860,
+            420
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1305,
+            960,
+            275
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1582,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "switch products every week",
+        "c": "a review of **138 studies** found people who tracked their progress were more likely to reach their goals. switching every week means nothing ever gets a chance to work.\n\n**same with what i eat: i use the Calyra app to track my meals. one photo of my plate and it estimates the calories and macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "válts terméket minden héten",
+        "c": "**138 tanulmány** áttekintése szerint akik követték a fejlődésüket, nagyobb eséllyel érték el a céljaikat. ha minden héten váltasz, semminek sincs esélye hatni.\n\n**ugyanez az étkezésemmel: a Calyra alkalmazással követem, mit eszem. egy fotó a tányéromról, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "menjaj proizvode svake nedelje",
+        "c": "pregled **138 studija** pokazao je da su ljudi koji su pratili svoj napredak češće dostizali ciljeve. ako menjaš svake nedelje, ništa nema šansu da proradi.\n\n**isto važi i za ono što jedem: pratim obroke u aplikaciji Calyra. jedna fotografija tanjira i ona proceni kalorije i makroe.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "cambia prodotti ogni settimana",
+        "c": "una revisione di **138 studi** ha rilevato che chi monitorava i propri progressi aveva più probabilità di raggiungere i propri obiettivi. se cambi ogni settimana, niente ha mai il tempo di funzionare.\n\n**lo stesso vale per quello che mangio: tengo traccia dei pasti con l'app Calyra. una foto del piatto e stima le calorie e i macro.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "schimbă produsele săptămânal",
+        "c": "o analiză a **138 de studii** a arătat că oamenii care își urmăreau progresul aveau mai multe șanse să-și atingă obiectivele. dacă schimbi în fiecare săptămână, nimic nu are timp să funcționeze.\n\n**la fel și cu ce mănânc: îmi urmăresc mesele în aplicația Calyra. o poză cu farfuria și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "troque de produto toda semana",
+        "c": "uma revisão de **138 estudos** descobriu que quem acompanhava o próprio progresso tinha mais chance de alcançar seus objetivos. trocando toda semana, nada tem tempo de funcionar.\n\n**com o que eu como é igual: acompanho minhas refeições no app Calyra. uma foto do prato e ele estima as calorias e os macros.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "her hafta ürün değiştir",
+        "c": "**138 çalışmayı** inceleyen bir derleme, ilerlemesini takip edenlerin hedeflerine daha sık ulaştığını buldu. her hafta değiştirirsen hiçbir şeyin işe yaramaya vakti olmaz.\n\n**yediklerimde de aynısı: öğünlerimi Calyra uygulamasıyla takip ediyorum. tabağımın bir fotoğrafı yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Harkin et al., 2016, Psychological Bulletin)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7698460774309711135/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            150
+          ],
+          "taille": 55,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            524,
+            487,
+            407
+          ],
+          "src": "images/banque/peignoir-masque.jpg",
+          "cadre": [
+            0,
+            120,
+            1041,
+            870
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "push through anything and call it \"normal\"",
+        "c": "when people start a strong new product and break out, they're told it's **\"purging\"** and to keep going. but a review of the trial data found **no real evidence that retinoids make breakouts flare at the start**.\n\n**if a new product is making your skin way worse, don't just push through it.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "hu": {
+        "t": "bírj ki bármit, és mondd rá, hogy \"normális\"",
+        "c": "ha valaki egy erős új terméktől kipattanásosodik, azt mondják neki, hogy ez csak **\"purging\"**, és folytassa. de a vizsgálati adatok áttekintése **nem talált valódi bizonyítékot arra, hogy a retinoidok az elején fellángolást okoznának**.\n\n**ha egy új termék sokkal rosszabbá teszi a bőröd, ne erőltesd tovább.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "sr": {
+        "t": "izdrži sve i nazovi to \"normalnim\"",
+        "c": "kad nekoga posle jakog novog proizvoda izbije, kažu mu da je to **\"purging\"** i da nastavi. ali pregled podataka iz studija **nije našao pravi dokaz da retinoidi na početku pogoršavaju bubuljice**.\n\n**ako ti novi proizvod mnogo pogoršava kožu, nemoj samo da istrpiš.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "it": {
+        "t": "sopporta tutto e chiamalo \"normale\"",
+        "c": "quando qualcuno inizia un prodotto forte e gli spuntano brufoli, gli dicono che è **\"purging\"** e di continuare. ma una revisione dei dati degli studi **non ha trovato prove reali che i retinoidi peggiorino i brufoli all'inizio**.\n\n**se un nuovo prodotto ti sta peggiorando molto la pelle, non stringere i denti e basta.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "ro": {
+        "t": "îndură orice și spune că e \"normal\"",
+        "c": "când cuiva îi apar coșuri după un produs nou și puternic, i se spune că e **\"purging\"** și să continue. dar o analiză a datelor din studii **nu a găsit dovezi reale că retinoizii agravează coșurile la început**.\n\n**dacă un produs nou îți face pielea mult mai rea, nu te încăpățâna să continui.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "aguente tudo e chame de \"normal\"",
+        "c": "quando alguém começa um produto forte e a pele piora, dizem que é **\"purging\"** e pra continuar. mas uma revisão dos dados dos estudos **não encontrou evidência real de que os retinoides pioram as espinhas no começo**.\n\n**se um produto novo está deixando sua pele muito pior, não insista só por insistir.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      },
+      "tr": {
+        "t": "her şeye katlan ve buna \"normal\" de",
+        "c": "biri güçlü yeni bir ürüne başlayıp sivilcelenince ona bunun **\"purging\"** olduğu ve devam etmesi söyleniyor. ama çalışma verilerini inceleyen bir derleme **retinoidlerin başta sivilceleri alevlendirdiğine dair gerçek bir kanıt bulamadı**.\n\n**yeni bir ürün cildini çok daha kötü yapıyorsa, sırf dayanmak için devam etme.**\n\n[[(Yentzer et al., 2009, Journal of Drugs in Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7698460774309711135/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.2
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            454,
+            447,
+            407
+          ],
+          "src": "images/banque/casquette-soleil.jpg",
+          "cadre": [
+            300,
+            100,
+            1100,
+            1001
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "never wear sunscreen",
+        "c": "sun makes **dark spots** darker and keeps them around longer.\n\n**skip sunscreen and the marks outlive the pimples.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "hu": {
+        "t": "soha ne használj fényvédőt",
+        "c": "a nap **sötétebbé teszi a foltokat**, és tovább ott tartja őket.\n\n**ha kihagyod a fényvédőt, a foltok túlélik a pattanásokat.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "sr": {
+        "t": "nikad ne koristi kremu za sunce",
+        "c": "sunce **potamni tamne fleke** i drži ih duže.\n\n**preskoči kremu za sunčanje i fleke će nadživeti bubuljice.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "it": {
+        "t": "non mettere mai la crema solare",
+        "c": "il sole rende **le macchie scure** ancora più scure e le fa durare di più.\n\n**salta la crema solare e i segni sopravvivranno ai brufoli.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "ro": {
+        "t": "nu folosi niciodată protecție solară",
+        "c": "soarele face **petele închise** și mai închise și le ține mai mult.\n\n**sari peste protecția solară și petele vor trăi mai mult decât coșurile.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "nunca use protetor solar",
+        "c": "o sol deixa **as manchas escuras** ainda mais escuras e faz elas durarem mais.\n\n**pule o protetor e as marcas duram mais que as espinhas.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      },
+      "tr": {
+        "t": "asla güneş kremi sürme",
+        "c": "güneş **koyu lekeleri** daha da koyulaştırır ve daha uzun süre kalmalarını sağlar.\n\n**güneş kremini atla, izler sivilcelerden uzun yaşasın.**\n\n[[(Fatima et al., 2020, Indian Journal of Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7698460774309711135/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

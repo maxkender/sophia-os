@@ -10,6 +10,8 @@ import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { supabase } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
 
+import { TRANCHES, tranche } from "./tranchesVues";
+
 /**
  * 17/11 (Max) : la « vue tableau » des posteurs, plein écran. Lignes = labels, colonnes = pays ; chaque compte
  * actif est une petite case (@ et nom du posteur), colorée par tranche de vues (moyenne par post, dernier relevé),
@@ -29,7 +31,7 @@ export interface CompteTableau {
   labels: { id: string; nom: string }[];
   classement: Classement;
   cohorte: string | null;
-  canal: "upwork" | "ruul";
+  canal: "upwork" | "ruul" | "mellow";
   /** Vues moyennes par post au dernier relevé (null : pas encore relevé). */
   vues_post?: number | null;
 }
@@ -77,31 +79,12 @@ export async function lireComptesTableau(): Promise<CompteTableau[]> {
       labels: (l.compte_labels ?? []).map((x) => x.labels).filter((x): x is { id: string; nom: string } => !!x),
       classement: l.classement ?? "passable",
       cohorte: l.profiles?.cohorte_lundi ?? null,
-      canal: l.profiles?.canal_paie === "ruul" ? "ruul" : "upwork",
+      canal: l.profiles?.canal_paie === "ruul" ? "ruul" : l.profiles?.canal_paie === "mellow" ? "mellow" : "upwork",
       vues_post: vues.get(l.id) ?? null,
     }));
 }
 
-/** Les tranches de vues moyennes par post, de la plus faible à la plus forte (un éventail de couleurs). */
-export const TRANCHES: readonly { min: number; libelle: string; classe: string }[] = [
-  { min: 0, libelle: "< 300", classe: "bg-red-600 text-white" },
-  { min: 300, libelle: "300 – 1k", classe: "bg-orange-500 text-white" },
-  { min: 1_000, libelle: "1k – 2k", classe: "bg-amber-400 text-black" },
-  { min: 2_000, libelle: "2k – 5k", classe: "bg-yellow-300 text-black" },
-  { min: 5_000, libelle: "5k – 10k", classe: "bg-lime-400 text-black" },
-  { min: 10_000, libelle: "10k – 20k", classe: "bg-emerald-500 text-white" },
-  { min: 20_000, libelle: "20k – 50k", classe: "bg-sky-500 text-white" },
-  { min: 50_000, libelle: "50k – 100k", classe: "bg-indigo-600 text-white" },
-  { min: 100_000, libelle: "100k +", classe: "bg-fuchsia-600 text-white" },
-];
 const SANS_VUES = "bg-zinc-200 text-zinc-600 dark:bg-zinc-700 dark:text-zinc-300";
-
-export function tranche(vues: number | null | undefined): number {
-  if (vues == null) return -1;
-  let i = 0;
-  for (let k = 0; k < TRANCHES.length; k++) if (vues >= TRANCHES[k]!.min) i = k;
-  return i;
-}
 
 export const LIBELLE_CLASSEMENT: Record<Classement, string> = {
   star: "⭐ Star",
@@ -122,7 +105,7 @@ const LIBELLE_CHOIX: Record<string, string> = {
 
 export interface Filtres {
   cohorte: string;
-  canal: "" | "upwork" | "ruul";
+  canal: "" | "upwork" | "ruul" | "mellow";
   classement: "" | Classement;
   recherche: string;
 }
@@ -222,7 +205,7 @@ function Case({ c, choix, taille }: { c: CompteTableau; choix: string | undefine
       </div>
       <div className="truncate opacity-85">
         {decision && <span className="font-bold" data-testid="choix-samedi">{kill ? "✕ " : "↻ "}{decision} · </span>}
-        {c.nom} <BadgePlateforme ruul={c.canal === "ruul"} />
+        {c.nom} <BadgePlateforme plateforme={c.canal} />
       </div>
     </div>
   );
@@ -273,9 +256,10 @@ export function VueTableauPosteurs({ onFermer }: { onFermer?: () => void }) {
           <option value="aucune">Sans cohorte</option>
         </select>
         <select aria-label="Paie" className="h-8 rounded-md border bg-background px-2 text-xs" value={f.canal} onChange={(e) => setF({ ...f, canal: e.target.value as Filtres["canal"] })}>
-          <option value="">Upwork et Ruul</option>
+          <option value="">Upwork, Mellow et Ruul</option>
           <option value="upwork">Upwork</option>
-          <option value="ruul">Ruul</option>
+          <option value="mellow">Mellow</option>
+          <option value="ruul">Ruul (US)</option>
         </select>
         <select aria-label="Classement" className="h-8 rounded-md border bg-background px-2 text-xs" value={f.classement} onChange={(e) => setF({ ...f, classement: e.target.value as Filtres["classement"] })}>
           <option value="">Tous les classements</option>

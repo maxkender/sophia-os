@@ -148,7 +148,7 @@ describe("Support (OS clair)", () => {
       texte: "You're paid every Monday.\n\n— the Vik Studios team", regle_utilisee: null, plateforme: "ruul", action_prevue: null,
     });
     rendu(<SectionSupport />, "/admin/auto/support?onglet=apercu");
-    fireEvent.click(screen.getByRole("button", { name: "Faux profil Ruul" }));
+    fireEvent.click(screen.getByRole("button", { name: "Faux profil Ruul (US)" }));
     const a = await screen.findByTestId("apercu-help");
     fireEvent.change(within(a).getByTestId("saisie-chat"), { target: { value: "When do I get paid?" } });
     fireEvent.click(within(a).getByRole("button", { name: "Send" }));

@@ -1,0 +1,561 @@
+{
+ "id": "iv-014",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7688908110521502982",
+  "vues": 927600,
+  "publie_le": "2026-09-24",
+  "accroche": "3 Hobbies que te harán más interesante"
+ },
+ "titre": {
+  "es": "3 Hobbies que te harán ver el mundo diferente",
+  "en": "3 Hobbies that will make you see the world differently",
+  "sr": "3 hobija zbog kojih ćeš drugačije gledati svet",
+  "hu": "3 hobbi, amitől másképp látod a világot",
+  "it": "3 hobby che ti faranno vedere il mondo diversamente",
+  "ro": "3 hobby-uri care te fac să vezi lumea altfel",
+  "de": "3 Hobbys, mit denen du die Welt anders siehst"
+ },
+ "legendes": {
+  "es": "Hay hobbies que te cambian la forma de mirar ✨📷 #hobbies #aprender #curiosidad #fotografia #fyp",
+  "en": "Some hobbies change the way you look at things ✨📷 #hobbies #learning #curiosity #photography #fyp",
+  "sr": "Neki hobiji menjaju način na koji gledaš ✨📷 #hobiji #učenje #radoznalost #fotografija #fyp",
+  "hu": "Vannak hobbik, amik megváltoztatják, hogyan nézel ✨📷 #hobbi #tanulás #kíváncsiság #fotózás #fyp",
+  "it": "Ci sono hobby che cambiano il tuo modo di guardare ✨📷 #hobby #imparare #curiosità #fotografia #fyp",
+  "ro": "Unele hobby-uri îți schimbă felul de a privi ✨📷 #hobby #invatare #curiozitate #fotografie #fyp",
+  "de": "Manche Hobbys verändern, wie du hinschaust ✨📷 #hobbys #lernen #neugier #fotografie #fyp"
+ },
+ "musique": {
+  "titre": "Stray.wav",
+  "url": "https://www.tiktok.com/music/Stray.wav-7446781768647247873"
+ },
+ "notes": "Full test : accroche neuve « 3 Hobbies que te harán ver el mundo diferente », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (photographie, regarder la lumière, ornithologie), jamais les siens. Artura au point 2, logo au rendu. Fait : The Monet Family in Their Garden at Argenteuil d’Édouard Manet (1874, Met 436965) ; Renoir, arrivé pendant que Manet peignait, peignit la même scène le même jour (notice du Met ; la version de Renoir est à la National Gallery of Art de Washington). 7 langues traduites à la main (5/12).",
+ "oeuvres": {
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/objets/chambre-noire.png": {
+   "musee": "The Met",
+   "id": "631211",
+   "titre": "[Camera Obscura]",
+   "artiste": "Unknown",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/631211"
+  },
+  "images/oeuvres/famille-monet.jpg": {
+   "musee": "The Met",
+   "id": "436965",
+   "titre": "The Monet Family in Their Garden at Argenteuil",
+   "artiste": "Edouard Manet",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436965"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  },
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": -60,
+     "y": -120,
+     "l": 420,
+     "rot": -12
+    },
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 760,
+     "y": 980,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "que te harán",
+     "{ver el mundo}",
+     "{diferente}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies that",
+     "make you {see}",
+     "the world",
+     "{differently}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija zbog",
+     "kojih ćeš",
+     "{drugačije}",
+     "{gledati} svet"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amitől",
+     "{másképp}",
+     "{látod} a világot"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby che ti",
+     "faranno {vedere}",
+     "il mondo",
+     "{diversamente}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri care",
+     "te fac să {vezi}",
+     "lumea",
+     "{altfel}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys, mit",
+     "denen du die",
+     "Welt {anders}",
+     "{siehst}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/chambre-noire.png",
+     "x": 700,
+     "y": 900,
+     "l": 360,
+     "rot": -6
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Fotografía",
+    "texte": "¿Sabes qué es la **regla de los tercios** y por qué mejora tus fotos?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "La luz natural",
+     "Encuadrar bien",
+     "La hora dorada",
+     "Fotos con el móvil"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Photography",
+    "texte": "Do you know the **rule of thirds** and why it makes your photos better?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Natural light",
+     "Framing",
+     "The golden hour",
+     "Phone photography"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Fotografiju",
+    "texte": "Znaš li šta je **pravilo trećina** i zašto su ti fotografije bolje?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Prirodno svetlo",
+     "Kadriranje",
+     "Zlatni sat",
+     "Fotografisanje telefonom"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Fotózni",
+    "texte": "Tudod, mi a **harmadolás szabálya**, és miért lesznek tőle jobbak a képeid?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "A természetes fény",
+     "A képkivágás",
+     "Az aranyóra",
+     "Mobilfotózás"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Fotografia",
+    "texte": "Sai cos'è la **regola dei terzi** e perché migliora le tue foto?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "La luce naturale",
+     "Inquadrare bene",
+     "L'ora d'oro",
+     "Foto con il telefono"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Fotografie",
+    "texte": "Știi ce e **regula treimilor** și de ce îți face pozele mai bune?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Lumina naturală",
+     "Încadrarea",
+     "Ora de aur",
+     "Poze cu telefonul"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Fotografie",
+    "texte": "Kennst du die **Drittel-Regel** und weißt, warum sie Fotos besser macht?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Natürliches Licht",
+     "Bildausschnitt",
+     "Die goldene Stunde",
+     "Fotos mit dem Handy"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/famille-monet.jpg",
+     "x": 700,
+     "y": 930,
+     "l": 360,
+     "rot": 3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Mirar la luz",
+    "texte": "¿Sabías que **Manet** y **Renoir** pintaron a la familia de **Monet** en su jardín el mismo día?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Los impresionistas",
+     "Sus historias"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "See the light",
+    "texte": "Did you know **Manet** and **Renoir** painted **Monet**'s family in his garden on the same day?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "The Impressionists",
+     "Their stories"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Vidiš svetlost",
+    "texte": "Da li si znala da su **Mane** i **Renoar** istog dana naslikali **Moneovu** porodicu u vrtu?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Impresioniste",
+     "Njihove priče"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Látni a fényt",
+    "texte": "Tudtad, hogy **Manet** és **Renoir** ugyanazon a napon festette meg **Monet** családját a kertben?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Az impresszionisták",
+     "A történeteik"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Vedere la luce",
+    "texte": "Sapevi che **Manet** e **Renoir** dipinsero la famiglia di **Monet** nel suo giardino lo stesso giorno?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Gli impressionisti",
+     "Le loro storie"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Vezi lumina",
+    "texte": "Știai că **Manet** și **Renoir** au pictat familia lui **Monet** în grădină în aceeași zi?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Impresioniștii",
+     "Poveștile lor"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "Licht zu sehen",
+    "texte": "Wusstest du, dass **Manet** und **Renoir** am selben Tag **Monets** Familie in seinem Garten malten?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Die Impressionisten",
+     "Ihre Geschichten"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 820,
+     "y": 420,
+     "l": 180,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 780,
+     "y": 900,
+     "l": 240
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Ornitología",
+    "texte": "¿Sabrías reconocer a un **petirrojo** por su canto?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Las aves de tu ciudad",
+     "Sus cantos",
+     "Usar prismáticos",
+     "Un cuaderno de campo"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Birdwatching",
+    "texte": "Could you recognise a **robin** by its song?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Birds in your city",
+     "Their songs",
+     "Using binoculars",
+     "A field notebook"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Posmatranje ptica",
+    "texte": "Da li bi prepoznala **crvendaća** po pesmi?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Ptice u tvom gradu",
+     "Njihove pesme",
+     "Korišćenje dvogleda",
+     "Terensku svesku"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Madarászni",
+    "texte": "Felismernéd a **vörösbegyet** az énekéről?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "A városod madarai",
+     "Az énekük",
+     "Távcsőhasználat",
+     "Egy terepnapló"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Birdwatching",
+    "texte": "Sapresti riconoscere un **pettirosso** dal suo canto?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Gli uccelli della città",
+     "I loro canti",
+     "Usare il binocolo",
+     "Un taccuino da campo"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Ornitologie",
+    "texte": "Ai recunoaște un **măcăleandru** după cântec?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Păsările din oraș",
+     "Cântecele lor",
+     "Binoclul",
+     "Un carnet de teren"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Vögel beobachten",
+    "texte": "Würdest du ein **Rotkehlchen** an seinem Gesang erkennen?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Vögel in deiner Stadt",
+     "Ihr Gesang",
+     "Mit dem Fernglas",
+     "Ein Feldtagebuch"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Mira el mundo con {curiosidad}, no a través del {scroll}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "See the world with {curiosity}, not through the {scroll}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Gledaj svet sa {radoznalošću}, a ne kroz {skrolovanje}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Nézd a világot {kíváncsian}, ne {görgetés} közben"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Guarda il mondo con {curiosità}, non attraverso lo {scroll}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Privește lumea cu {curiozitate}, nu prin {scroll}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Sieh die Welt mit {Neugier}, nicht durch das {Scrollen}"
+    ]
+   }
+  }
+ ]
+}

@@ -53,7 +53,9 @@ import {
   PIED_EN,
 } from "../_shared/ruul.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
+import { ANNONCE_RYTHME_EN, REPERES_RYTHME, remplirRythme, reperesIntacts, sansGras, variablesRythmeWhatsApp } from "../_shared/ruul_rythme.ts";
 import { avecPiedHelp } from "../_shared/relance_jour.ts";
+import { ANNONCE_ESPACEMENT_EN, remplirEspacement, repereIntact } from "../_shared/espacement.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
 import { type AbsenceLue, lireReponseAbsence, parleAbsence, promptAbsence } from "../_shared/absence_message.ts";
 import { estManque, OBJET_KYC, texteKyc } from "../_shared/ruul_kyc.ts";
@@ -61,7 +63,24 @@ import { CAS_REPORTES, casReporte, texteRappelReporte } from "../_shared/ruul_ra
 import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { ADRESSE_CONNEXION, adresseDeConnexion, slackEnPause } from "../_shared/ruul_adresses.ts";
 import { connecter, lienFrais, lienRuul, lireReglageConnect } from "../_shared/ruul_connect.ts";
-import { dansFenetre, type Decision, emailParcours, etatRuul, type EtatParcours, PARIS, prochainEnvoi, ruulPret, type TypeParcours } from "../_shared/parcours_ruul.ts";
+import {
+  dansFenetre,
+  type Decision,
+  emailParcours,
+  etapeMellowParcours,
+  etatDepuisLigneMellow,
+  etatRuul,
+  type EtatParcours,
+  type LigneParcoursMellow,
+  PARIS,
+  type Plateforme,
+  prochainEnvoi,
+  ruulPret,
+  type TypeEmailParcours,
+  type TypeParcours,
+} from "../_shared/parcours_ruul.ts";
+import { ligneParcours, MODELE_V2, roleParcoursV2, v2Actif, variablesV2 } from "../_shared/relances_v2.ts";
+import { compagnonsV2, gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { partiesLocales as partiesParis } from "../_shared/relances.ts";
 import { motDePasseRecrue } from "../_shared/mot_de_passe.ts";
 import { emailRattrapage, estPret as estPretRattrapage, etapesFaites, type SituationRattrapage } from "../_shared/rattrapage_ruul.ts";
@@ -82,7 +101,7 @@ import {
 import { urlEmailSite } from "../_shared/site.ts";
 import { avecLienMotDePasse, LIEN_APERCU, VAR_LIEN_MOT_DE_PASSE } from "../_shared/lien_mot_de_passe.ts";
 import { lireParLots } from "../_shared/lots.ts";
-import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves } from "../_shared/whatsapp_envoi.ts";
+import { contactWhatsApp, envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
 import { type FaitsRelance, modeleRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { fenetreOuverte, heureOk as heureOkWhatsApp, modeLive, numeroAutorise, refusRelance } from "../_shared/whatsapp.ts";
 import {
@@ -98,6 +117,7 @@ import {
   typeWhatsAppRelance,
 } from "../_shared/relance_cohorte.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { nePlusContacter } from "../_shared/stop.ts";
 
 const URL_FONCTION = "https://mbikecieskoobeizixig.supabase.co/functions/v1/ruul";
 
@@ -136,7 +156,8 @@ Deno.serve(async (request) => {
       const { data, error } = await supabase.rpc("ruul_pret_jeton", { p_jeton: pret });
       if (error) return PAGE("Something went wrong", "Please try again later.");
       if (data === null) return PAGE("Link not valid", "This link is not valid.");
-      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there every week.");
+      // 02/12 (Max) : plus « every week » : Ruul impose 50 € au moins par paiement.
+      return PAGE("Thank you!", "Your Ruul account is ready. You'll be paid there as soon as your validated weeks add up to our payment provider's 50 € minimum. Your dashboard shows your next payment date and amount.");
     }
     // 0688 (Max, 12/11) : « I do not wish to continue » → « Are you sure? » → compte désactivé.
     const arreter = url.searchParams.get("arreter");
@@ -210,10 +231,24 @@ Deno.serve(async (request) => {
   }
   try {
     if (body?.action === "envoyer") return json(await envoyer(supabase));
+    // 2/12 (Max) : l'annonce du rythme Ruul (minimum 50 €) : pop-up + email, dans la langue du posteur, une fois.
+    if (body?.action === "rythme_annonce") {
+      return json(body?.whatsapp === true
+        ? await rythmeAnnonceWhatsApp(supabase, body?.confirmer === true)
+        : await rythmeAnnonce(supabase, body?.confirmer === true, body?.email !== false));
+    }
+    // 05/12 (Max) : au moins 1 h entre deux posts d'un même compte : pop-up + email, dans la langue du posteur, une fois.
+    if (body?.action === "espacement_annonce") {
+      return json(await espacementAnnonce(supabase, body?.confirmer === true, body?.email !== false, Number(body?.jours) || 7));
+    }
     if (body?.action === "candidatures") return json(await candidatures(supabase));
     // 0688 : le parcours Ruul (toutes les heures) ; l'aperçu de ses emails pour un posteur (rien n'est envoyé).
-    if (body?.action === "parcours") return json(await parcours(supabase, body?.forcer === true, body?.simuler === true));
-    if (body?.action === "parcours_apercu") return json(await parcoursApercu(supabase, String(body?.poster_id ?? ""), body?.v2 === true));
+    // 03/12 : plateforme « ruul » ou « mellow » (le parcours Mellow) ; sans plateforme (le cron) : les deux, Mellow
+    // éteint tant que reglages.mellow_parcours n'est pas « on ». simuler: true n'envoie ni n'écrit rien.
+    if (body?.action === "parcours") return json(await parcoursTous(supabase, body?.forcer === true, body?.simuler === true, body?.plateforme));
+    if (body?.action === "parcours_apercu") {
+      return json(await parcoursApercu(supabase, String(body?.poster_id ?? ""), body?.v2 === true, body?.plateforme === "mellow" ? "mellow" : "ruul"));
+    }
     // 13/11 : l'email de rattrapage d'une cohorte (aperçu, puis envoi seulement avec confirmer: true).
     if (body?.action === "rattrapage") return json(await rattrapage(supabase, body));
     // 13/11 : le rattrapage des emails perdus (Brevo) : le plan, puis l'envoi seulement avec confirmer: true.
@@ -282,7 +317,7 @@ async function textesAB(supabase: Supabase): Promise<{ a_objet: string; a_texte:
   const { data } = await supabase.from("reglages").select("valeur").eq("cle", "ruul_textes_ab").maybeSingle();
   const v = (data?.valeur ?? {}) as Record<string, string>;
   return {
-    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you every Monday",
+    a_objet: v.a_objet ?? "Action needed: set up Ruul so we can pay you",
     a_texte: v.a_texte ?? "",
     b_objet: v.b_objet ?? "You're connected on Ruul: one last check to get paid",
     b_texte: v.b_texte ?? "",
@@ -679,7 +714,9 @@ async function rappelReportes(supabase: Supabase, semaineDemandee: string | null
     const base = { poster: l.poster_id, prenom: p.prenom, cas, montant, canaux: [] as string[], erreur: null as string | null };
     const email = (p.ruul_email ?? "").trim();
     let ignore: string | null = null;
-    if (p.ruul_onboarding === "READY") ignore = "READY : repris dans le lot suivant";
+    // 03/12 : Ruul ne garde que les posteurs US (canal_paie = 'ruul') ; un posteur passé sur Mellow a ses relances Mellow.
+    if (p.canal_paie !== "ruul") ignore = `canal de paie ${p.canal_paie ?? "?"} (plus Ruul)`;
+    else if (p.ruul_onboarding === "READY") ignore = "READY : repris dans le lot suivant";
     else if (!cas) ignore = `statut Ruul ${p.ruul_onboarding ?? "?"} : pas un des 3 cas`;
     else if (arretes.has(l.poster_id) || p.relances_stop_at) ignore = "arrêté / STOP";
     else if (!(montant > 0)) ignore = "montant 0";
@@ -823,6 +860,191 @@ async function absencesMessages(supabase: Supabase, simuler: boolean) {
     else if (cree === true) bilan.absences++;
   }
   return { ok: true, simulation: simuler, ...bilan };
+}
+
+/**
+ * 2/12 (Max) : l'annonce du rythme de paiement Ruul à chaque posteur Ruul actif : un pop-up (posteur_annonces, reste
+ * affiché jusqu'au clic) et un email à son adresse joignable, dans sa langue, avec SON rythme, la date et le montant de
+ * SON prochain paiement (ruul_rythme_tableau). Le texte est traduit une fois par langue (repères gardés), puis rempli.
+ * Une seule fois par posteur (ruul_rythme_annonces). Sans confirmer: true : un aperçu, rien n'est écrit ni envoyé.
+ */
+async function rythmeAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: boolean) {
+  const { data, error } = await supabase.rpc("ruul_rythme_tableau");
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; nom: string | null; langue: string | null; rythme: number; prochain_paiement: string; montant_prevu: number }[];
+  const { data: faits } = await supabase.from("ruul_rythme_annonces").select("poster_id, popup_at, email_at");
+  const deja = new Map(((faits ?? []) as { poster_id: string; popup_at: string | null; email_at: string | null }[]).map((f) => [f.poster_id, f]));
+  const traductions = new Map<string, { objet: string; corps: string; bouton: string }>();
+  const gabarit = async (langue: string) => {
+    if (traductions.has(langue)) return traductions.get(langue)!;
+    let t = { ...ANNONCE_RYTHME_EN, bouton: "Open my dashboard" };
+    if (langueTraduite(langue)) {
+      try {
+        const { champs } = await traduireChamps(supabase, langue, { ...ANNONCE_RYTHME_EN, bouton: "Open my dashboard" }, [...REPERES_RYTHME]);
+        if (champs.objet && champs.corps && reperesIntacts(champs.corps)) t = { objet: champs.objet, corps: champs.corps, bouton: champs.bouton || t.bouton };
+      } catch { /* l'anglais */ }
+    }
+    traductions.set(langue, t);
+    return t;
+  };
+  const reste = lignes.filter((l) => !deja.get(l.poster_id)?.popup_at || (avecEmail && !deja.get(l.poster_id)?.email_at));
+  if (!confirmer) {
+    const ex = reste[0];
+    const langue = normaliserLangue(ex?.langue ?? "en");
+    const t = ex ? await gabarit(langue) : null;
+    return {
+      ok: true, simulation: true, posteurs: lignes.length, a_prevenir: reste.length,
+      exemple: ex && t ? { langue, objet: t.objet, texte: remplirRythme(t.corps, { prenom: ex.nom, semaines: ex.rythme, date: ex.prochain_paiement, montant: Number(ex.montant_prevu), langue }) } : null,
+      consigne: "rien n'est parti : confirmer: true pour envoyer",
+    };
+  }
+  const bilan = { popups: 0, emails: 0, sans_email: 0, erreurs: [] as string[], reste: 0 };
+  const debut = Date.now();
+  for (const l of reste) {
+    if (Date.now() - debut > 110_000) { bilan.reste = reste.length - bilan.popups; break; }
+    const langue = normaliserLangue(l.langue ?? "en");
+    const t = await gabarit(langue);
+    const v = { prenom: l.nom, semaines: l.rythme, date: l.prochain_paiement, montant: Number(l.montant_prevu), langue };
+    const texte = remplirRythme(t.corps, v);
+    const etat = deja.get(l.poster_id);
+    const maj: Record<string, unknown> = { poster_id: l.poster_id, langue, prochain_paiement: l.prochain_paiement, montant: l.montant_prevu, rythme: l.rythme };
+    if (!etat?.popup_at) {
+      const { error: e } = await supabase.from("posteur_annonces").upsert({ poster_id: l.poster_id, cle: "ruul_rythme:2026-12", texte }, { onConflict: "poster_id,cle", ignoreDuplicates: true });
+      if (e) bilan.erreurs.push(`${l.poster_id} : pop-up ${e.message}`);
+      else { maj.popup_at = new Date().toISOString(); bilan.popups++; }
+    }
+    if (avecEmail && !etat?.email_at) {
+      const { data: adresse } = await supabase.rpc("ruul_adresse_joignable", { p_poster: l.poster_id });
+      const { data: pr } = await supabase.from("profiles").select("ruul_jeton").eq("id", l.poster_id).maybeSingle();
+      if (typeof adresse === "string" && adresse && pr?.ruul_jeton) {
+        const lienStop = `${URL_FONCTION}?stop=${pr.ruul_jeton}`;
+        const pied = langueTraduite(langue) ? (await traduireChamps(supabase, langue, { ...PIED_EN })).champs : undefined;
+        const e = rendreEmailRuul({ objet: t.objet, corps: sansGras(texte), lienStop, langue, pied, bouton: { texte: t.bouton, lien: URL_DASHBOARD } });
+        const r = await envoyerEmail(adresse, t.objet, e.html, e.texte, lienStop, ["ruul", "rythme_annonce"]);
+        if (r.ok) { maj.email_at = new Date().toISOString(); bilan.emails++; } else bilan.erreurs.push(`${l.poster_id} : email ${r.erreur}`);
+      } else bilan.sans_email++;
+    }
+    const { error: e2 } = await supabase.from("ruul_rythme_annonces").upsert(maj, { onConflict: "poster_id" });
+    if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
+  }
+  return { ok: true, posteurs: lignes.length, ...bilan };
+}
+
+/**
+ * 05/12 (Max) : aux posteurs qui ont publié deux posts à moins d'une heure d'écart sur un même compte (espacement_cibles :
+ * heure réelle lue dans l'identifiant TikTok, posteurs actifs et joignables, hors tests) : un pop-up (posteur_annonces)
+ * et un email à son adresse joignable, dans sa langue. Une seule fois par posteur (espacement_annonces). Sans
+ * confirmer: true : un aperçu (nombre par langue, exemple anglais), rien n'est écrit ni envoyé.
+ */
+async function espacementAnnonce(supabase: Supabase, confirmer: boolean, avecEmail: boolean, jours: number) {
+  const { data, error } = await supabase.rpc("espacement_cibles", { p_jours: jours });
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; prenom: string | null; langue: string | null; paires: number; ecart_min_minutes: number }[];
+  const { data: faits } = await supabase.from("espacement_annonces").select("poster_id, popup_at, email_at");
+  const deja = new Map(((faits ?? []) as { poster_id: string; popup_at: string | null; email_at: string | null }[]).map((f) => [f.poster_id, f]));
+  const traductions = new Map<string, { objet: string; corps: string; bouton: string }>();
+  const gabarit = async (langue: string) => {
+    if (traductions.has(langue)) return traductions.get(langue)!;
+    let t = { ...ANNONCE_ESPACEMENT_EN, bouton: "Open my dashboard" };
+    if (langueTraduite(langue)) {
+      try {
+        const { champs } = await traduireChamps(supabase, langue, { ...ANNONCE_ESPACEMENT_EN, bouton: "Open my dashboard" }, ["{prenom}"]);
+        if (champs.objet && champs.corps && repereIntact(champs.corps)) t = { objet: champs.objet, corps: champs.corps, bouton: champs.bouton || t.bouton };
+      } catch { /* l'anglais */ }
+    }
+    traductions.set(langue, t);
+    return t;
+  };
+  const reste = lignes.filter((l) => !deja.get(l.poster_id)?.popup_at || (avecEmail && !deja.get(l.poster_id)?.email_at));
+  if (!confirmer) {
+    const parLangue: Record<string, number> = {};
+    for (const l of reste) { const k = normaliserLangue(l.langue ?? "en"); parLangue[k] = (parLangue[k] ?? 0) + 1; }
+    const t = await gabarit("en");
+    return {
+      ok: true, simulation: true, jours, posteurs: lignes.length, a_prevenir: reste.length, par_langue: parLangue,
+      sous_15_min: reste.filter((l) => l.ecart_min_minutes < 15).length,
+      exemple: { langue: "en", objet: t.objet, texte: remplirEspacement(sansGras(t.corps), reste[0]?.prenom ?? "Ana") },
+      consigne: "rien n'est parti : confirmer: true pour envoyer",
+    };
+  }
+  const bilan = { popups: 0, emails: 0, sans_email: 0, erreurs: [] as string[], reste: 0 };
+  const debut = Date.now();
+  let traites = 0;
+  for (const l of reste) {
+    if (Date.now() - debut > 110_000) { bilan.reste = reste.length - traites; break; }
+    traites++;
+    const langue = normaliserLangue(l.langue ?? "en");
+    const t = await gabarit(langue);
+    const texte = remplirEspacement(t.corps, l.prenom);
+    const etat = deja.get(l.poster_id);
+    const maj: Record<string, unknown> = { poster_id: l.poster_id, langue, paires: l.paires, ecart_min_minutes: l.ecart_min_minutes };
+    if (!etat?.popup_at) {
+      const { error: e } = await supabase.from("posteur_annonces").upsert({ poster_id: l.poster_id, cle: "espacement:2026-12", texte }, { onConflict: "poster_id,cle", ignoreDuplicates: true });
+      if (e) bilan.erreurs.push(`${l.poster_id} : pop-up ${e.message}`);
+      else { maj.popup_at = new Date().toISOString(); bilan.popups++; }
+    }
+    if (avecEmail && !etat?.email_at) {
+      const { data: adresse } = await supabase.rpc("ruul_adresse_joignable", { p_poster: l.poster_id });
+      if (typeof adresse === "string" && adresse) {
+        const { data: pr } = await supabase.from("profiles").select("ruul_jeton").eq("id", l.poster_id).maybeSingle();
+        const lienStop = pr?.ruul_jeton ? `${URL_FONCTION}?stop=${pr.ruul_jeton}` : URL_DASHBOARD;
+        const pied = langueTraduite(langue) ? (await traduireChamps(supabase, langue, { ...PIED_EN })).champs : undefined;
+        const e = rendreEmailRuul({ objet: t.objet, corps: sansGras(texte), lienStop, langue, pied, bouton: { texte: t.bouton, lien: URL_DASHBOARD } });
+        const r = await envoyerEmail(adresse, t.objet, e.html, e.texte, lienStop, ["espacement", "annonce"]);
+        if (r.ok) { maj.email_at = new Date().toISOString(); bilan.emails++; } else bilan.erreurs.push(`${l.poster_id} : email ${r.erreur}`);
+      } else bilan.sans_email++;
+    }
+    const { error: e2 } = await supabase.from("espacement_annonces").upsert(maj, { onConflict: "poster_id" });
+    if (e2) bilan.erreurs.push(`${l.poster_id} : suivi ${e2.message}`);
+  }
+  return { ok: true, posteurs: lignes.length, ...bilan };
+}
+
+/**
+ * 2/12 (Max) : la même annonce par WhatsApp, modèle ruul_payment_schedule (anglais), une fois APPROVED chez Meta,
+ * seulement aux posteurs qui ont donné leur accord WhatsApp (ni STOP, ni « ne plus contacter », ni arrêtés, numéro
+ * joignable), entre 9 h et 21 h chez eux. Une fois par posteur (ruul_rythme_annonces.whatsapp_at, et la clé
+ * anti-doublon de whatsapp_envois). Sans confirmer: true : le nombre de destinataires, rien ne part.
+ */
+async function rythmeAnnonceWhatsApp(supabase: Supabase, confirmer: boolean) {
+  const MODELE = "ruul_payment_schedule";
+  const approuve = (await modelesApprouves(supabase)).has(MODELE);
+  const { data, error } = await supabase.rpc("ruul_rythme_tableau");
+  if (error) throw error;
+  const lignes = (data ?? []) as { poster_id: string; nom: string | null; pays: string | null; rythme: number; prochain_paiement: string; montant_prevu: number }[];
+  // Seulement après le pop-up et l'email (sa ligne de suivi existe), et une seule fois.
+  const { data: faits } = await supabase.from("ruul_rythme_annonces").select("poster_id").not("popup_at", "is", null).is("whatsapp_at", null);
+  const prevenus = new Set(((faits ?? []) as { poster_id: string }[]).map((f) => f.poster_id));
+  const bilan = { envoyes: 0, sans_accord: 0, bloques: 0, hors_heure: 0, erreurs: [] as string[], reste: 0 };
+  const candidats: { l: (typeof lignes)[number]; e164: string }[] = [];
+  for (const l of lignes.filter((x) => prevenus.has(x.poster_id))) {
+    const c = await contactWhatsApp(supabase, l.poster_id);
+    if (!c.e164 || !c.optin || c.optout) { bilan.sans_accord++; continue; }
+    if (await numeroBloque(supabase, c.e164, l.poster_id)) { bilan.bloques++; continue; }
+    if (!heureOkWhatsApp(l.pays)) { bilan.hors_heure++; continue; }
+    candidats.push({ l, e164: c.e164 });
+  }
+  if (!confirmer || !approuve) {
+    return {
+      ok: true, simulation: true, modele_approuve: approuve, a_envoyer: candidats.length, ...bilan,
+      consigne: approuve ? "rien n'est parti : confirmer: true pour envoyer" : `rien ne part tant que ${MODELE} n'est pas APPROVED`,
+    };
+  }
+  const debut = Date.now();
+  for (const [i, { l, e164: numero }] of candidats.entries()) {
+    if (Date.now() - debut > 110_000) { bilan.reste = candidats.length - i; break; }
+    const variables = variablesRythmeWhatsApp({ prenom: l.nom, semaines: l.rythme, date: l.prochain_paiement, montant: Number(l.montant_prevu) });
+    const r = await envoyerWhatsApp(supabase, {
+      e164: numero, posterId: l.poster_id, motif: "rythme_ruul", cle: `ruul_rythme:2026-12:${l.poster_id}`,
+      modele: { nom: MODELE, langue: "en", variables }, sauterSiInjoignable: true,
+    });
+    if (r.ok) {
+      bilan.envoyes++;
+      const { error: e } = await supabase.from("ruul_rythme_annonces").update({ whatsapp_at: new Date().toISOString() }).eq("poster_id", l.poster_id);
+      if (e) bilan.erreurs.push(`${l.poster_id} : suivi ${e.message}`);
+    } else bilan.erreurs.push(`${l.poster_id} : ${r.statut} ${r.erreur ?? ""}`.trim());
+  }
+  return { ok: true, a_envoyer: candidats.length, ...bilan };
 }
 
 /** Le texte du nudge Ruul (point 2), en anglais : pas commencé, ou X posts sur Y. */
@@ -1050,8 +1272,8 @@ const SYNC_ESSAIS = 5;
 const URL_DASHBOARD = "https://sophia-marketing-orga.vercel.app";
 const EMAIL_RUUL_OBJET = "Add your Ruul email so we can pay you";
 // 26/11 (Max) : Ruul n'envoie plus d'invitation : le lien personnel d'inscription (API Ruul) est sur le dashboard.
-const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you every Monday. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
-const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you every Monday. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
+const EMAIL_RUUL_TEXTE = "Hi {prenom},\n\nWe still need your Ruul email to pay you. Log in to your dashboard (Sophia OS) and add it at the top of the page.\n\nNo Ruul account yet? You don't need to wait for an email from Ruul: once your Ruul email is saved, your personal Ruul link is on your dashboard (« Open my Ruul setup »). Create your account with the address shown on your dashboard.";
+const EMAIL_RUUL_SLACK = "Hi {prenom}! We still need your Ruul email to pay you. Please add it at the top of your Sophia dashboard: https://sophia-marketing-orga.vercel.app 🙏";
 
 interface RelanceEmailRuul {
   poster_id: string;
@@ -1307,7 +1529,7 @@ async function creerLiensV2(supabase: Supabase, posterId: string, source: string
  * `liens` (v2, Réparer Ruul 13/11) : titre « Vik Studios » et liens à usage unique sur le dashboard ;
  * sans : l'ancien format (liens de la fonction).
  */
-function rendreEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string, numero?: number,
+function rendreEtape(e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string, numero?: number,
   motDePasse = "(the one in our previous email)", liens: LiensV2 | null = null) {
   const c = contenuEtape(e, type, slack, lundi, numero, motDePasse, liens);
   const r = rendreEmailRuul(c.email);
@@ -1315,14 +1537,14 @@ function rendreEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">,
 }
 
 /** 20/11 : le même email, dans la langue du pays du posteur (l'envoi ; l'aperçu reste en anglais). */
-async function rendreEtapeTraduite(supabase: Supabase, e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string,
+async function rendreEtapeTraduite(supabase: Supabase, e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string,
   numero?: number, motDePasse?: string, liens: LiensV2 | null = null) {
   const c = contenuEtape(e, type, slack, lundi, numero, motDePasse, liens);
   const r = await emailTraduit(supabase, e.poster_id, c.email, [e.prenom, motDePasse, e.login]);
   return { ...r, lienStop: c.lienStop };
 }
 
-function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">, slack: string, lundi?: string, numero?: number,
+function contenuEtape(e: EtatParcours, type: TypeEmailParcours, slack: string, lundi?: string, numero?: number,
   motDePasse = "(the one in our previous email)", liens: LiensV2 | null = null): { email: EmailRuul; lienStop: string } {
   const jeton = e.ruul_jeton ?? "";
   const lienPret = liens ? `${URL_DASHBOARD_OS}/r/done?t=${liens.done}` : `${URL_FONCTION}?pret=${jeton}`;
@@ -1336,6 +1558,8 @@ function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">
       connexion: !!e.premiere_connexion_at, tiktok: e.tiktok_existe === true,
       warmup: !!e.warmup_started_at && (e.abonnements ?? 0) >= 5, slack: !!e.slack_user_id,
     },
+    // 03/12 : un posteur Mellow : le bloc et les relances Mellow (jamais un mot de Ruul).
+    plateforme: e.plateforme ?? "ruul", mellow: e.mellow ?? null, pays: e.pays ?? null, vient_de_ruul: e.vient_de_ruul === true,
   }, lienPret);
   const sansPied = type === "desactivation" || type === "arret";
   return {
@@ -1344,36 +1568,81 @@ function contenuEtape(e: EtatParcours, type: Exclude<TypeParcours, "carte_ruul">
   };
 }
 
-/** Toutes les heures : pour chaque posteur Ruul actif, l'email dû maintenant (au plus un par jour). */
-async function parcours(supabase: Supabase, forcer: boolean, simuler = false) {
-  const mode = await reglageTexte(supabase, "ruul_parcours");
-  if (mode !== "on" && !forcer && !simuler) return { ok: true, ignore: "parcours Ruul éteint (réglage ruul_parcours)" };
+/**
+ * 03/12 : les posteurs du parcours d'une plateforme. Ruul : ruul_parcours_etat (inchangé). Mellow : mellow_parcours_etat
+ * (0930, même forme + l'avancée Mellow, le pays et « vient de Ruul »).
+ */
+async function etatsParcours(supabase: Supabase, plateforme: Plateforme, posterId: string | null = null): Promise<EtatParcours[]> {
+  const args = posterId ? { p_poster: posterId } : undefined;
+  if (plateforme === "mellow") {
+    const { data, error } = await supabase.rpc("mellow_parcours_etat", args);
+    if (error) throw error;
+    return ((data ?? []) as LigneParcoursMellow[]).map(etatDepuisLigneMellow);
+  }
+  const { data, error } = await supabase.rpc("ruul_parcours_etat", args);
+  if (error) throw error;
+  return (data ?? []) as EtatParcours[];
+}
+
+/** Les deux parcours (le cron horaire appelle « parcours » sans plateforme) : Ruul, puis Mellow. */
+async function parcoursTous(supabase: Supabase, forcer: boolean, simuler: boolean, plateforme: unknown) {
+  if (plateforme === "ruul" || plateforme === "mellow") return await parcours(supabase, forcer, simuler, plateforme);
+  const ruul = await parcours(supabase, forcer, simuler, "ruul");
+  let mellow: Record<string, unknown>;
+  try {
+    mellow = await parcours(supabase, forcer, simuler, "mellow");
+  } catch (e) {
+    // Une panne côté Mellow (ex. 0930 pas encore appliquée) ne casse jamais le parcours Ruul.
+    mellow = { ok: false, error: messageErreur(e) };
+  }
+  return { ...ruul, mellow };
+}
+
+/**
+ * Toutes les heures : pour chaque posteur Ruul actif, l'email dû maintenant (au plus un par jour).
+ * 03/12 : plateforme « mellow » : le même parcours pour les posteurs Mellow (réglages mellow_parcours et
+ * mellow_parcours_bienvenue, éteints par défaut ; mêmes formes que ceux de Ruul).
+ */
+async function parcours(supabase: Supabase, forcer: boolean, simuler = false, plateforme: Plateforme = "ruul"): Promise<Record<string, unknown>> {
+  const mellowP = plateforme === "mellow";
+  const reglage = mellowP ? "mellow_parcours" : "ruul_parcours";
+  const mode = await reglageTexte(supabase, reglage);
+  if (mode !== "on" && !forcer && !simuler) return { ok: true, ignore: `parcours ${mellowP ? "Mellow" : "Ruul"} éteint (réglage ${reglage})` };
   // ruul_parcours_bienvenue : false, ou { "depuis": "<instant de l'allumage>" } (seuls les comptes créés après).
-  const reglageBienvenue = await reglageTexte(supabase, "ruul_parcours_bienvenue") as { depuis?: string } | boolean | null;
+  const reglageBienvenue = await reglageTexte(supabase, mellowP ? "mellow_parcours_bienvenue" : "ruul_parcours_bienvenue") as { depuis?: string } | boolean | null;
   const bienvenueDepuis = reglageBienvenue && typeof reglageBienvenue === "object" ? reglageBienvenue.depuis ?? null : null;
   const bienvenue = !!bienvenueDepuis;
-  const { data, error } = await supabase.rpc("ruul_parcours_etat");
-  if (error) throw error;
+  const data = await etatsParcours(supabase, plateforme);
   const slack = await lienSlackInvitation(supabase);
   // 13/11 (Réparer Ruul) : le nouveau format (Vik Studios, liens à usage unique, A/B dans ce moteur).
   const v2 = await reglageTexte(supabase, "ruul_emails_v2") === "on";
-  // 0698 : la vérification d'identité Ruul (import de Ruul Bot).
-  const { data: idents } = await supabase.rpc("ruul_parcours_identite");
-  const identite = new Map(((idents ?? []) as { poster_id: string; identite: string; refus: number }[]).map((x) => [x.poster_id, x]));
-  // Les posteurs que Max a mis de côté (« ne pas inviter ») ne reçoivent rien.
-  const { data: exclus } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").eq("ruul_ne_pas_inviter", true);
-  const deCote = new Set(((exclus ?? []) as { id: string }[]).map((x) => x.id));
-  // 21/11 (Max, point 7) : retiré de Ruul (passé sur Upwork) : plus aucune relance Ruul.
-  const { data: retires } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").not("ruul_retire_at", "is", null);
-  const retire = new Set(((retires ?? []) as { id: string }[]).map((x) => x.id));
-  // 17/11 (API Ruul) : le statut lu chez Ruul ; READY = payable, plus de relance Ruul.
-  const { data: onbs } = await supabase.from("profiles").select("id, ruul_onboarding").eq("canal_paie", "ruul").not("ruul_onboarding", "is", null);
-  const onboarding = new Map(((onbs ?? []) as { id: string; ruul_onboarding: string }[]).map((x) => [x.id, x.ruul_onboarding]));
+  // Ruul seulement : l'identité lue dans Ruul, les mis de côté, les retirés de Ruul, le statut lu par l'API Ruul.
+  let identite = new Map<string, { poster_id: string; identite: string; refus: number }>();
+  let deCote = new Set<string>();
+  let retire = new Set<string>();
+  let onboarding = new Map<string, string>();
+  if (!mellowP) {
+    // 0698 : la vérification d'identité Ruul (import de Ruul Bot).
+    const { data: idents } = await supabase.rpc("ruul_parcours_identite");
+    identite = new Map(((idents ?? []) as { poster_id: string; identite: string; refus: number }[]).map((x) => [x.poster_id, x]));
+    // Les posteurs que Max a mis de côté (« ne pas inviter ») ne reçoivent rien.
+    const { data: exclus } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").eq("ruul_ne_pas_inviter", true);
+    deCote = new Set(((exclus ?? []) as { id: string }[]).map((x) => x.id));
+    // 21/11 (Max, point 7) : retiré de Ruul (passé sur Upwork) : plus aucune relance Ruul.
+    const { data: retires } = await supabase.from("profiles").select("id").eq("canal_paie", "ruul").not("ruul_retire_at", "is", null);
+    retire = new Set(((retires ?? []) as { id: string }[]).map((x) => x.id));
+    // 17/11 (API Ruul) : le statut lu chez Ruul ; READY = payable, plus de relance Ruul.
+    const { data: onbs } = await supabase.from("profiles").select("id, ruul_onboarding").eq("canal_paie", "ruul").not("ruul_onboarding", "is", null);
+    onboarding = new Map(((onbs ?? []) as { id: string; ruul_onboarding: string }[]).map((x) => [x.id, x.ruul_onboarding]));
+  }
   // 25/11 : les posteurs de Join dont Join fait les rappels (ses étapes sont sautées ici).
   const join = await voixJoin(supabase);
   const maintenant = new Date();
+  // 04/12 : le réglage relances_v2 (absent ou off : rien ne change).
+  const reglageV2 = await lireRelancesV2(supabase);
+  const v2On = v2Actif(reglageV2);
   const bilan: Record<string, unknown>[] = [];
-  for (const e of (data ?? []) as EtatParcours[]) {
+  for (const e of data) {
     if (deCote.has(e.poster_id)) continue;
     e.ruul_onboarding = onboarding.get(e.poster_id) ?? null;
     const id = identite.get(e.poster_id);
@@ -1387,8 +1656,37 @@ async function parcours(supabase: Supabase, forcer: boolean, simuler = false) {
       if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true, attend: "fenêtre 9 h–20 h" });
       continue;
     }
+    // 04/12 : Mellow (relance aussi pour les posteurs de Join) : jamais un email à un posteur « ne plus contacter »
+    // (lu par le posteur, en plus du refus par adresse à l'envoi). La carte n'est pas un email.
+    if (mellowP && d.type !== "carte_mellow" && await nePlusContacter(supabase, e.poster_id)) {
+      if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: "ne plus contacter" });
+      continue;
+    }
+    // 04/12 (relances v2 sur on) : « you start tomorrow » part du calendrier v2 (toutes plateformes, tous canaux) ;
+    // une relance suit la règle commune (une par jour tous canaux, heures du posteur, 3 sans réaction) et part aussi
+    // sur WhatsApp. Réglage relances_v2 éteint : rien ne change.
+    const roleV2 = v2On ? roleParcoursV2(d.type) : "hors";
+    if (roleV2 === "remplace") {
+      if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: "relances v2 : remplacé par le calendrier" });
+      continue;
+    }
+    if (roleV2 === "relance") {
+      const refusV2 = await gardeGlobaleV2(supabase, { posterId: e.poster_id, categorie: "relance", maintenant, reglage: reglageV2, signaler: !simuler });
+      if (refusV2) {
+        if (simuler) bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: false, simulation: true, bloque: `relances v2 : ${refusV2}` });
+        continue;
+      }
+    }
     if (simuler) { bilan.push({ poster: e.poster_id, type: d.type, cle: d.cle, ok: true, simulation: true }); continue; }
-    bilan.push(await executer(supabase, e, d, slack, v2));
+    const fait = await executer(supabase, e, d, slack, v2);
+    if (roleV2 === "relance" && fait.ok) {
+      const c = await compagnonsV2(supabase, {
+        posterId: e.poster_id, prenom: e.prenom, type: `parcours_${d.type}`, periode: d.cle, objet: "", corps: "",
+        modele: MODELE_V2.setup, variables: variablesV2(e.prenom, ligneParcours(d.type)), dejaCanaux: ["email"], reglage: reglageV2,
+      }).catch((err) => ({ partis: [] as string[], erreurs: [messageErreur(err)] }));
+      fait.compagnons = c;
+    }
+    bilan.push(fait);
   }
   return {
     ok: true, posteurs: (data ?? []).length, envoyes: bilan.filter((b) => b.ok).length, echecs: bilan.filter((b) => !b.ok).length,
@@ -1413,11 +1711,23 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await noter(!error, error ? [] : ["carte"], error?.message ?? null);
     return { poster: e.poster_id, type: d.type, ok: !error, erreur: error?.message ?? null };
   }
+  if (d.type === "carte_mellow") {
+    // 03/12 : 7 relances Mellow parties, toujours pas prêt chez Mellow : une carte (paie), comme « Ruul jamais fini ».
+    const { error } = await supabase.rpc("probleme_ajouter", {
+      p_type: "mellow_invite", p_ref: `${e.poster_id}:mellow_jamais_fini`, p_poster: e.poster_id, p_contrat: null, p_categorie: "paie",
+      p_resume: "Mellow jamais fini",
+      p_texte: `7 relances Mellow envoyées (${e.mellow?.email ?? e.email ?? "email ?"}), compte Mellow toujours pas prêt (étape : ${etapeMellowParcours(e)}). Sans compte Mellow prêt, sa paie attend.`,
+      p_at: new Date().toISOString(), p_lien: null, p_canal: "os", p_par: null,
+    });
+    await noter(!error, error ? [] : ["carte"], error?.message ?? null);
+    return { poster: e.poster_id, type: d.type, ok: !error, erreur: error?.message ?? null };
+  }
   if (d.type === "report" && d.lundi) {
+    // 0930 : ruul_reporter accepte aussi un posteur Mellow.
     const { error } = await supabase.rpc("ruul_reporter", { p_poster: e.poster_id, p_lundi: d.lundi });
     if (error) return { poster: e.poster_id, type: d.type, ok: false, erreur: error.message };
   }
-  const numero = d.type === "ruul" ? (d.numero ?? Number(d.cle.split("_")[1])) : undefined;
+  const numero = d.type === "ruul" || d.type === "mellow" ? (d.numero ?? Number(d.cle.split("_")[1])) : undefined;
   // 13/11 (Max) : plus jamais de mot de passe par défaut dans un email. Jamais connecté (relance J+1,
   // bienvenue) : un mot de passe neuf, unique et aléatoire, posé sur le compte juste avant l'envoi.
   let motDePasse: string | undefined;
@@ -1434,11 +1744,11 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await noter(false, [], "jetons des liens : création impossible");
     return { poster: e.poster_id, type: d.type, cle: d.cle, ok: false, erreur: "jetons des liens" };
   }
-  if (TYPES_AVEC_RUUL.has(d.type)) {
+  if (TYPES_AVEC_RUUL.has(d.type) && e.plateforme !== "mellow") {
     (e as EtatParcours & { ruul_lien?: string | null }).ruul_lien = await lienRuul(supabase, e.poster_id, await lireReglageConnect(supabase));
   }
   const m = await rendreEtapeTraduite(supabase, e, d.type, slack, d.lundi, numero, motDePasse, liens);
-  const r = await envoyerEmail(e.email!, m.objet, m.html, m.texte, m.lienStop, ["ruul", "parcours", d.type]);
+  const r = await envoyerEmail(e.email!, m.objet, m.html, m.texte, m.lienStop, [e.plateforme === "mellow" ? "mellow" : "ruul", "parcours", d.type]);
   // A/B : la date reste sur la fiche (les relances Ruul tous les 2 jours comptent depuis elle).
   if (r.ok && (d.type === "invite_a" || d.type === "invite_b")) {
     const at = new Date().toISOString();
@@ -1449,6 +1759,7 @@ async function executer(supabase: Supabase, e: EtatParcours, d: Decision & { num
     await supabase.rpc("upwork_exception_demander", { p_poster: e.poster_id, p_source: "email", p_demande: null });
   }
   if (d.type === "desactivation" && r.ok) {
+    // 0930 : ruul_desactiver accepte aussi un posteur Mellow.
     await supabase.rpc("ruul_desactiver", { p_poster: e.poster_id, p_source: "manuel", p_motif: "14 jours sans aucune activité" });
   }
   await noter(r.ok, r.ok ? ["email"] : [], r.erreur);
@@ -1500,14 +1811,20 @@ async function relanceRuul(supabase: Supabase, body: { cohorte?: string; confirm
 }
 
 /** L'aperçu de chaque email du parcours pour un vrai posteur : rien n'est envoyé ni écrit. */
-async function parcoursApercu(supabase: Supabase, posterId: string, v2 = false) {
-  const { data, error } = await supabase.rpc("ruul_parcours_etat", { p_poster: posterId || null });
-  if (error) throw error;
-  const e = ((data ?? []) as EtatParcours[])[0];
-  if (!e) return { ok: false, error: "posteur Ruul actif introuvable" };
+async function parcoursApercu(supabase: Supabase, posterId: string, v2 = false, plateforme: Plateforme = "ruul") {
+  const e = (await etatsParcours(supabase, plateforme, posterId || null))[0];
+  if (!e) return { ok: false, error: `posteur ${plateforme === "mellow" ? "Mellow" : "Ruul"} actif introuvable` };
   const slack = await lienSlackInvitation(supabase);
   const lundiSuivant = e.cohorte_lundi ? new Date(new Date(`${e.cohorte_lundi}T12:00:00Z`).getTime() + 7 * 86_400_000).toISOString().slice(0, 10) : undefined;
-  const types: Exclude<TypeParcours, "carte_ruul">[] = v2
+  if (plateforme === "mellow") {
+    // 03/12 : les emails du parcours Mellow (aucun email Ruul : ni A/B, ni identité Ruul, ni relance Ruul).
+    const typesMellow: TypeEmailParcours[] = ["bienvenue", "jamais_connecte", "tiktok", "warmup", "slack", "mellow", "samedi_mellow", "demain", "report", "desactivation", "arret"];
+    return {
+      ok: true, poster: e.poster_id, plateforme, etape_mellow: etapeMellowParcours(e), prochain: prochainEnvoi(e, new Date(), { bienvenue: false, v2 }),
+      emails: typesMellow.map((t) => ({ type: t, ...rendreEtape(e, t, slack, t === "report" ? lundiSuivant : undefined, t === "mellow" ? 1 : undefined, "••••••", v2 ? LIENS_APERCU : null) })),
+    };
+  }
+  const types: TypeEmailParcours[] = v2
     ? ["bienvenue", "invite_a", "invite_b", "samedi_ruul", "jamais_connecte", "tiktok", "warmup", "slack", "ruul", "demain", "report", "desactivation", "identite_refusee", "identite_fin", "arret"]
     : ["bienvenue", "jamais_connecte", "tiktok", "warmup", "slack", "ruul", "report", "demain", "desactivation"];
   return {
@@ -1813,12 +2130,14 @@ async function utiliserLien(supabase: Supabase, jeton: string, a: string, confir
 /** v2 : l'email court de confirmation après « I do not wish to continue » (une fois, sans lien d'arrêt). */
 async function confirmerArret(supabase: Supabase, posterId: string) {
   if (await reglageTexte(supabase, "ruul_emails_v2") !== "on") return;
-  const { data: p } = await supabase.from("profiles").select("prenom, ruul_email, email_perso, email").eq("id", posterId).maybeSingle();
+  const { data: p } = await supabase.from("profiles").select("prenom, ruul_email, email_perso, email, canal_paie").eq("id", posterId).maybeSingle();
   const to = p?.ruul_email || p?.email_perso;
   if (!to) return;
   const m = emailParcours("arret", {
     prenom: p?.prenom ?? null, login: p?.email ?? null, motDePasse: "", dashboard: URL_DASHBOARD_OS, handle: null, slack: "",
     cohorte_lundi: null, ruul_email: p?.ruul_email ?? null, abonnements: null,
+    // 03/12 : un posteur Mellow : « still paid through Mellow ».
+    plateforme: p?.canal_paie === "mellow" ? "mellow" : "ruul",
   }, URL_DASHBOARD_OS);
   const r = await emailTraduit(supabase, posterId, { objet: m.objet, corps: m.corps, bouton: null, lienStop: URL_DASHBOARD_OS, sansPied: true, titre: "Vik Studios" }, [p?.prenom]);
   const env = await envoyerEmail(to, r.objet, r.html, r.texte, URL_DASHBOARD_OS, ["ruul", "parcours", "arret"]);

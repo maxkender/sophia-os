@@ -134,14 +134,145 @@ export function prenomAmi(prenom: string | null | undefined): string | null {
   return propre || null;
 }
 
-/** « Your friend Antonio is now active: +$10 bonus this Monday 🎉 » (sans prénom : « Your friend is now active… »). */
+/**
+ * « Your friend Antonio is now active: +$10 bonus with your next payment 🎉 » (sans prénom : « Your friend is now active… »).
+ * 02/12 (Max) : plus « this Monday » : un posteur Ruul n'est plus payé chaque lundi ; le bonus part avec le prochain paiement.
+ */
 export function texteAmiActif(prenom: string | null | undefined, montant: number): string {
   const p = prenomAmi(prenom);
   const m = Number.isFinite(montant) && montant > 0 ? montant : 10;
-  return `Your friend ${p ? `${p} ` : ""}is now active: +$${m} bonus this Monday 🎉`;
+  return `Your friend ${p ? `${p} ` : ""}is now active: +$${m} bonus with your next payment 🎉`;
 }
 
 /** Le prénom pour la note du bonus Upwork (« thank you for bringing Antonio to the team! »). */
 export function prenomPourNote(prenom: string | null | undefined): string {
   return prenomAmi(prenom) ?? "your friend";
+}
+
+// ------------------------------------------------------------------------------------------------------------------
+// 04/12 (Max, « fais des relances cohérentes ») : la règle GLOBALE, toutes familles et tous canaux confondus.
+// Derrière le réglage relances_v2 (éteint par défaut) : sans lui, rien de ce qui suit n'est lu par les envois.
+// ------------------------------------------------------------------------------------------------------------------
+
+/**
+ * Ce que compte la règle globale :
+ *   - « annonce » : un rendez-vous du calendrier (« you start tomorrow » le dimanche soir, « you start today » le lundi
+ *     matin) : au plus UNE par jour ;
+ *   - « relance » : un rappel de quelque chose de pas fait (étape d'installation, post du jour, Ruul / Mellow…) : au plus
+ *     UNE par jour, quelle que soit la famille ou le canal.
+ * Le lundi du démarrage, l'annonce du matin et le rappel du soir (21 h) peuvent donc partir tous les deux : c'est le
+ * calendrier voulu par Max. Tout le reste (bienvenue, réponses, paie, parrainage, message de fin) est hors règle.
+ */
+export type CategorieGlobale = "annonce" | "relance";
+
+/** Une ligne du journal commun (relances_v2_journal, 0953) : d'où vient le message, son type, quand il est parti. */
+export interface EnvoiJournal {
+  /** « nudges », « whatsapp » ou « parcours » (ruul_parcours_envois). */
+  source: string;
+  type: string;
+  at: string;
+}
+
+const ANNONCES: Record<string, ReadonlySet<string>> = {
+  nudges: new Set(["v2_veille", "v2_jour_j", "lundi"]),
+  whatsapp: new Set(["relance:start_posting_today"]),
+  parcours: new Set(["demain"]),
+};
+
+const RELANCES: Record<string, ReadonlySet<string>> = {
+  nudges: new Set([
+    "relance", "relance_upwork", "acces", "connexion", "tiktok", "warmup", "warmup_lance", "warmup_bien_fait", "handle",
+    "handle_upwork", "debut_mardi", "debut_mardi_upwork", "lundi_soir", "jeudi", "lien_introuvable", "v2_soir_lundi",
+    "v2_quotidien",
+  ]),
+  whatsapp: new Set([
+    "relance:contract_to_sign", "relance:account_ready", "relance:warmup_start", "relance:warmup_reminder",
+    "relance:ruul_payment_setup", "relance:ruul_setup", "relance:no_posts_week", "relance:no_posts_this_week",
+    "relance_cohorte", "join_signature_j1", "join_signature_j3", "join_signature_vendredi",
+  ]),
+  parcours: new Set([
+    "jamais_connecte", "tiktok", "warmup", "slack", "ruul", "mellow", "samedi_ruul", "samedi_mellow", "relance_cohorte",
+    "join_rappel", "identite_refusee",
+  ]),
+};
+
+/**
+ * La catégorie d'un message du journal pour la règle globale (null : hors règle). Les doublures d'une relance sur
+ * WhatsApp ou par email (motif « compagnon:… ») ne comptent pas : la relance est déjà comptée une fois, par sa ligne
+ * principale.
+ */
+export function categorieJournal(source: string, type: string | null | undefined): CategorieGlobale | null {
+  const t = String(type ?? "").trim();
+  if (!t || t.startsWith("compagnon:")) return null;
+  if (ANNONCES[source]?.has(t)) return "annonce";
+  if (RELANCES[source]?.has(t)) return "relance";
+  return null;
+}
+
+export const HEURES_GLOBALES_DEFAUT = { debut: 9, fin: 22 } as const;
+
+export interface FaitsGlobal {
+  /** Le journal du posteur (au moins les 14 derniers jours). */
+  journal: readonly EnvoiJournal[];
+  /** Ce qui veut partir. */
+  categorie: CategorieGlobale;
+  maintenant: Date;
+  /** Le fuseau du posteur (pays où il vit). */
+  fuseau: string;
+  /** Les heures locales permises [debut, fin). */
+  heures?: { debut: number; fin: number };
+  /** Les signes de vie du posteur (réponse, post publié, connexion…). */
+  reactions?: readonly (string | null | undefined)[];
+  maxSansReaction?: number;
+}
+
+/** La date (AAAA-MM-JJ), l'heure et le jour de la semaine (1 = lundi … 7 = dimanche) locaux d'un instant. */
+export function localDe(instant: Date, fuseau: string): { date: string; heure: number; isoJour: number } {
+  let p: Record<string, string>;
+  try {
+    p = Object.fromEntries(
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: fuseau, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hourCycle: "h23", weekday: "short",
+      }).formatToParts(instant).map((x) => [x.type, x.value]),
+    );
+  } catch {
+    // Fuseau inconnu : Paris, comme partout dans l'OS.
+    return localDe(instant, "Europe/Paris");
+  }
+  const jours: Record<string, number> = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
+  return { date: `${p.year}-${p.month}-${p.day}`, heure: Number(p.hour), isoJour: jours[p.weekday] ?? 1 };
+}
+
+/** Les messages du journal qui comptent (catégorie non nulle), avec leur catégorie. */
+export function journalCompte(journal: readonly EnvoiJournal[]): { categorie: CategorieGlobale; at: string }[] {
+  return journal.flatMap((e) => {
+    const c = categorieJournal(e.source, e.type);
+    return c && temps(e.at) !== null ? [{ categorie: c, at: e.at }] : [];
+  });
+}
+
+/**
+ * La règle globale. Pourquoi ce message ne part pas (null : il peut partir) :
+ *   - hors des heures locales du posteur ;
+ *   - un message de la même catégorie est déjà parti aujourd'hui (jour du posteur), sur n'importe quel canal ;
+ *   - 3 messages (annonces et relances) partis depuis sa dernière réaction : plus rien (`plafond`).
+ */
+export function refusGlobal(f: FaitsGlobal): RefusGarde | null {
+  const h = f.heures ?? HEURES_GLOBALES_DEFAUT;
+  const ici = localDe(f.maintenant, f.fuseau);
+  if (ici.heure < h.debut || ici.heure >= h.fin) {
+    return { raison: `hors des heures du posteur (${ici.heure} h, permis ${h.debut} h–${h.fin} h)`, plafond: false };
+  }
+  const comptes = journalCompte(f.journal);
+  if (comptes.some((e) => e.categorie === f.categorie && localDe(new Date(e.at), f.fuseau).date === ici.date)) {
+    return {
+      raison: f.categorie === "annonce" ? "déjà une annonce aujourd'hui" : "déjà une relance aujourd'hui (une par jour, tous canaux)",
+      plafond: false,
+    };
+  }
+  const depuis = plusRecente(f.reactions ?? []) ?? -Infinity;
+  const sans = comptes.filter((e) => (temps(e.at) ?? -Infinity) > depuis).length;
+  const max = f.maxSansReaction ?? MAX_SANS_REACTION;
+  if (sans >= max) return { raison: `${sans} messages sans réaction : plus de relance`, plafond: true };
+  return null;
 }

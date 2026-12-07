@@ -155,6 +155,43 @@ export async function majLabelPropose(id: string, patch: Partial<LabelPropose>):
   if (error) throw error;
 }
 
+/** 6/12 (Max) : un podz actif et ses comptes modèles (`pods.modeles`, 0785 et 0985), sans @, en minuscules. */
+export interface PodzModeles {
+  slug: string;
+  nom: string;
+  modeles: string[];
+  /** 7/12 (0996) : le label de l'OS dont le podz fait les contenus. */
+  label_id?: string | null;
+}
+
+export async function lireModelesPodz(): Promise<PodzModeles[]> {
+  const { data, error } = await supabase.from("pods").select("slug, nom, actif, modeles, label_id").eq("actif", true).order("nom");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { slug: string; nom: string; modeles: string[] | null; label_id?: string | null }[])
+    .map((p) => ({ slug: p.slug, nom: p.nom, modeles: p.modeles ?? [], label_id: p.label_id ?? null }));
+}
+
+/**
+ * 7/12 (0996) : les labels qui ne font que du podz (`labels_100_podz` : un podz, aucun contenu importé, aucune source
+ * d'import active). « Importer » n'y importe rien : le compte devient un compte modèle du podz du label.
+ */
+export async function lireLabelsCentPodz(): Promise<string[]> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { label_id: string }[]).map((l) => l.label_id);
+}
+
+/**
+ * Ajoute ou retire un compte modèle d'un podz (`podz_modele`, 0985, admin) ; rend les comptes modèles du podz après
+ * le geste. Le compte s'écrit « @compte », « compte » ou en lien TikTok : la base le range sans @, en minuscules, et
+ * refuse en français un podz inconnu ou un compte invalide.
+ */
+export async function changerModelePodz(pod: string, compte: string, action: "ajouter" | "retirer" = "ajouter"): Promise<string[]> {
+  const { data, error } = await supabase.rpc("podz_modele", { p_pod: pod, p_compte: compte, p_action: action });
+  if (error) throw new Error(error.message);
+  return (data ?? []) as string[];
+}
+
 /** Les liens courts (vm.tiktok.com…) suivis jusqu'au vrai lien, côté serveur. */
 export async function resoudreLiens(urls: string[]): Promise<Record<string, string | null>> {
   if (!urls.length) return {};

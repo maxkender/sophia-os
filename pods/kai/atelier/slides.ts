@@ -59,8 +59,17 @@ export type Zone = {
   lignes?: number;
   /** `entete` : écart entre la ligne de base et le soulignement (10 par défaut ; 39 sur ses « HOW TO BECOME FINE »). */
   ecart?: number;
-  /** `pastille` : « bebas » pour ses pastilles en capitales condensées (« HIGH-SALT FOODS ») ; Barlow sinon. */
-  police?: "bebas";
+  /** `pastille` : « bebas » (capitales condensées) ; `titre` : « oswald » (« Healthy hair ») ; `texte` / `legende` : « fin » (Poppins 400). */
+  police?: "bebas" | "oswald" | "fin" | "gelasio" | "questrial";
+  /** `texte` : couleur du texte (noir par défaut), espacement des lettres (px, repère 1440), épaissi (contour), interligne (× taille, 1,12 par défaut). */
+  couleur?: string;
+  espace?: number;
+  gras?: number;
+  interligne?: number;
+  /** `texte` : « haut » pour caler la première ligne en haut de la boîte (ses puces gardées) ; centré sinon. */
+  ancre?: "haut";
+  /** `titre` : sans ombre. */
+  ombre?: boolean;
   /** `entete` : ligne de base imposée (repère 1440), sur une ligne. */
   base?: number;
   /** `entete` : épaisseur du soulignement (10 par défaut) ; `souligne: false` pour aucun. */
@@ -471,14 +480,18 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.fillText(r.lignes[0], cx - tw / 2, py + ph / 2 + r.taille * 0.35);
     } else if (z.type === "titre") {
       // Une ligne, le haut des capitales à 12 px du haut de la boîte, comme les siennes.
-      const r = ajuste(ctx, POLICE.titre, texte, z.taille ?? 130, l, h, 1, 1, `${ou} ${z.id}`);
-      police(ctx, POLICE.titre, r.taille);
+      const nomT = z.police === "oswald" ? POLICE.manchette : z.police === "gelasio" ? POLICE.serif : POLICE.titre;
+      const r = ajuste(ctx, nomT, texte, z.taille ?? 130, l, h, 1, 1, `${ou} ${z.id}`);
+      police(ctx, nomT, r.taille);
+      const capH = ctx.measureText("H").actualBoundingBoxAscent;
       ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,0.30)";
-      ctx.shadowBlur = 5;
-      ctx.shadowOffsetX = 3;
-      ctx.shadowOffsetY = 4;
-      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + r.taille * 0.711, NOIR, "centre", x);
+      if (z.ombre !== false) {
+        ctx.shadowColor = "rgba(0,0,0,0.30)";
+        ctx.shadowBlur = 5;
+        ctx.shadowOffsetX = 3;
+        ctx.shadowOffsetY = 4;
+      }
+      ecrireLigne(ctx, r.lignes[0], cx, y + 12 + capH, NOIR, "centre", x);
       ctx.restore();
     } else if (z.type === "gras") {
       // Une ligne d'abord (jusqu'à 75 %), comme ses légendes ; deux sinon.
@@ -513,17 +526,38 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     } else {
       // legende, texte
       const align = z.align ?? "centre";
+      const nomL = z.police === "fin" ? POLICE.fin : z.police === "questrial" ? POLICE.geo : z.police === "bebas" ? POLICE.entete : POLICE.legende;
+      const pas = z.interligne ?? 1.12;
+      ctx.letterSpacing = `${z.espace ?? 0}px`;
       // Deux lignes d'abord (jusqu'à 78 %), comme les siennes ; trois seulement si le texte est long.
       let r: { taille: number; lignes: string[] };
       try {
-        r = ajuste(ctx, POLICE.legende, texte, z.taille ?? 36, l - 50, h, 1.12, 2, `${ou} ${z.id}`, 0.78);
+        // `lignes: 1` : une seule ligne, réduite jusqu'à 70 % (ses points numérotés).
+        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, 1, `${ou} ${z.id}`, 0.7) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, 2, `${ou} ${z.id}`, 0.78);
       } catch {
-        r = ajuste(ctx, POLICE.legende, texte, z.taille ?? 36, l - 50, h, 1.12, 4, `${ou} ${z.id}`);
+        r = ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, Math.max(4, z.lignes ?? 4), `${ou} ${z.id}`);
       }
-      police(ctx, POLICE.legende, r.taille);
-      const pasL = r.taille * 1.12;
-      const y0 = y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.8;
-      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, y0 + i * pasL, NOIR, align, x + 25));
+      police(ctx, nomL, r.taille);
+      const pasL = r.taille * pas;
+      const y0 = z.ancre === "haut" ? y + r.taille * 0.8 : y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.8;
+      const coul = z.couleur ?? NOIR;
+      r.lignes.forEach((ln, i) => {
+        ecrireLigne(ctx, ln, cx, y0 + i * pasL, coul, align, x + 25);
+        if (z.gras) {
+          // Épaissi : le même texte, tracé au contour.
+          ctx.save();
+          ctx.lineWidth = z.gras;
+          ctx.strokeStyle = coul;
+          const m = morceaux(ln);
+          let xx = align === "centre" ? cx - largeurLigne(ctx, m) / 2 : x + 25;
+          for (const p of m) {
+            ctx.strokeText(p.t, xx, y0 + i * pasL);
+            xx += ctx.measureText(p.t).width;
+          }
+          ctx.restore();
+        }
+      });
+      ctx.letterSpacing = "0px";
     }
   }
   const out = createCanvas(L, H);

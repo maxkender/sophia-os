@@ -25,6 +25,35 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > ce fichier prime, il n'y en a plus. Si `npm run boite` affichait « pas
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
+> **La règle du 6/12 (Max, 0986) : d'abord refaire ce qui a marché.** Reposter un
+> post récent qui a marché chez ton compte modèle est ce qui rapporte le plus de
+> vues. Chaque jour, dans cet ordre :
+> 1. une demande du chef des podz ;
+> 2. voie 2 : la récolte, le rattrapage de `npm run boite` (un post gagnant
+>    livré dans les langues de ton label qui ne l'ont pas encore) ;
+> 3. **les remakes des posts prouvés de tes comptes modèles** (10 k vues ou plus
+>    chez eux), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
+>    boite` : les récents qui ont marché d'abord, rangés par vues par jour (0992 :
+>    un post à 20 k vues en un jour passe devant un post à 50 k vues en trois
+>    semaines) ;
+> 4. les déclinaisons des familles gagnantes de ta boîte ;
+> 5. **les full tests, en dernier**, seulement quand il ne reste plus de post
+>    prouvé à refaire. Avant, le guichet les refuse (`remakes_a_faire`).
+>
+> Quand il en reste peu, `npm run boite` affiche une **ALERTE** (« le podz va
+> passer en full test ») : écris-la en tête de ton compte rendu. Le chef relève
+> tes comptes modèles ou t'en ajoute un (Bible des comptes).
+>
+> **Voie 1 : tu ne livres que si ton label en a besoin** (ligne « Besoin du
+> label » de `npm run boite`) : quand ses imports ne suffisent plus, ou qu'il a
+> manqué de posts au dernier plan. À 0 : rien à livrer, seulement le compte rendu.
+>
+> **Jamais de jour à zéro** quand ton `par_jour` est au-dessus de 0. Un remake
+> qui ne sera pas parfait aujourd'hui : prends le post suivant de la liste. Une
+> commande refusée (permission, outil en panne) : écris la commande et le
+> message, commite, ouvre la PR « Bloqué : <commande> » (§6), puis continue avec
+> ce qui marche.
+
 ## 1. Repartir propre
 
 1. `git fetch origin main`, puis repars de `origin/main` sur ta branche de
@@ -60,7 +89,14 @@ de `pods/rythme.json` (il n'y garde que ta pause). L'OS le calcule chaque jour
 sur les comptes de ton label : ce qu'ils postent par jour, et combien de
 jours de posts jamais publiés il reste au compte le plus juste. `npm run
 boite` le donne (ligne « Rythme du jour », avec le pourquoi). Les rattrapages
-du jour s'y ajoutent.
+du jour s'y ajoutent (depuis le 6/12, au moins autant que ton rythme quand ton
+label a des posts gagnants à livrer dans d'autres langues).
+
+**Voie 1 (0986, 6/12)** : ton `par_jour` est plafonné par le besoin de ton
+label (« Besoin du label » dans `npm run boite`) : 0 quand ses imports suffisent
+et que le dernier plan a servi tous ses comptes, un filet quand ses imports ne
+suffisent plus, ton rythme quand il a manqué de posts. Louaannee et saxum (label
+en voie 1, commande de la voie 2) : leur `par_jour` est dans `pods/rythme.json`.
 
 ## 3. Mesurer
 
@@ -115,8 +151,13 @@ largement dans toute la banque.
 ### 4.1 Lire la boîte
 
 `npm run boite` donne, dans l'ordre :
+- **le besoin du label** (0986) : pourquoi tu livres aujourd'hui, et combien ;
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
   `par_jour`, et ce que tu as déjà déposé aujourd'hui ;
+- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
+  10 k vues ou plus que ni toi ni le label n'avez encore, les récents d'abord
+  (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
+  quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte, son `parent_contenu_id`, les déclinaisons déjà faites (3 au plus par
   parent) et le post parent tel que posté (slides, vues, r).
@@ -125,8 +166,9 @@ largement dans toute la banque.
 
 1. **Une demande du chef des podz** pas encore faite : d'abord. Elle compte
    dans tes livraisons du jour.
-2. **Les full tests** : autant que la jauge en demande aujourd'hui (« Reste à
-   faire »).
+2. **Les remakes des posts prouvés** de tes comptes modèles (4.4), dans
+   l'ordre de la liste « Posts prouvés à refaire », autant que « Reste à
+   faire » en demande : tant qu'il en reste, ils passent avant tout le reste.
 3. **Les déclinaisons**, pour le reste de tes `par_jour`, dans l'ordre de la
    boîte : la ligne 1, puis la 2, etc. La boîte n'a qu'**une ligne par
    thème** (une famille et ses familles quasi identiques : « hobbies that will
@@ -138,7 +180,14 @@ largement dans toute la banque.
    une : la seconde est refusée le même jour (`accroche_voisine`). Les familles « au budget »
    (déjà très diffusées cette semaine) sont en fin de boîte : ne les prends que
    s'il ne reste rien d'autre.
-4. **Boîte vide** : uniquement des full tests, et dis-le dans ton compte rendu.
+4. **Les full tests** : seulement quand il ne reste plus de post prouvé à
+   refaire (« Reste à faire » en donne le nombre ; avant, le guichet les refuse :
+   `remakes_a_faire`).
+5. **Boîte vide** : des remakes tant qu'il en reste, sinon uniquement des full
+   tests, et dis-le dans ton compte rendu.
+   Depuis BLEO V2 (5/12, 0976), dans un label mixte, tes full tests ont un
+   quota du jour (`npm run boite`, la jauge) : au-delà, le guichet refuse
+   (`quota_full_tests`). Boîte vide et quota fait : arrête-toi là pour le jour.
 
 ### 4.3 Écrire une déclinaison
 
@@ -167,7 +216,24 @@ angle, autres images, autre CTA. Deux posts ne sont jamais identiques.
   ne reviennent que s'il a plus de 14 jours : le guichet refuse une image
   livrée depuis moins longtemps.
 
-### 4.4 Écrire un full test
+### 4.4 Écrire un remake, puis un full test
+
+**Un remake (0986, la règle du 6/12)** : un post prouvé d'un de tes comptes
+modèles (10 k vues ou plus chez lui), pris dans la liste « Posts prouvés à
+refaire » de `npm run boite`, dans l'ordre (les récents qui ont marché d'abord).
+- Refais-le dans ton format (ton `AGENT.md`) : son accroche et sa promesse, sa
+  structure, son nombre de slides ; tes images, tes mots, ta slide d'appli.
+  Jamais un copier-coller de ses images.
+- Dans `originaux/<id>.json` : `"type_bleo": "full_test"` et `"remake_de": "<le
+  lien du post>"`, sans parent. Le guichet le prend même quand le quota de full
+  tests du jour est fait.
+- Refusé s'il est déjà refait, déjà dans le label (importé : il est déjà
+  reposté) ou écarté (`remake_deja_fait`), ou si le lien n'est pas dans la
+  liste (`remake_inconnu`) : prends le suivant. Son accroche est déjà chez nous
+  (`accroche_existante`, `theme_gagnant`) : l'OS l'écarte pour de bon, prends le
+  suivant.
+
+**Un full test**, seulement quand la liste est vide :
 
 - Une accroche **jamais faite chez nous** : ni une accroche déjà dans le label
   (le guichet la refuse), ni une accroche gagnante à peine reformulée (c'est
@@ -204,6 +270,11 @@ prends la ligne suivante de la boîte.
 | `accroche_voisine` | Une livraison du jour de ton label a déjà un hook presque pareil (mêmes mots pour l'essentiel) | La ligne suivante de la boîte |
 | `famille_close`, `famille_non_gagnante` | La famille n'est plus dans la boîte | Relance `npm run boite`, la ligne suivante |
 | `famille_inconnue` | Le parent vient d'être validé, pas encore rattaché | Le décliner demain |
+| `remakes_a_faire` | 0986 : il reste des posts prouvés de tes comptes modèles à refaire : pas de full test avant | Un remake de la liste « Posts prouvés à refaire » (4.4, `"remake_de"`), ou une déclinaison |
+| `remake_inconnu` | 0986 : `remake_de` n'est pas un post prouvé (10 k ou plus) d'un de tes comptes modèles | Copie le lien depuis `npm run boite` |
+| `remake_deja_fait` | 0986 : ce post est déjà refait, déjà dans le label (importé) ou écarté | Le post suivant de la liste |
+| `quota_full_tests` | BLEO V2 : le quota de full tests du jour de ton label est fait (les imports remplissent la file à juger, ou tes derniers full tests n'ont pas fait 10 k) | Une déclinaison de la boîte à la place ; boîte vide : arrête-toi pour le jour |
+| `famille_sans_10k`, `parent_sans_10k` | BLEO V2 : dans un label mixte, on ne décline que les familles qui ont fait 10 k, et une G2 part d'une G1 qui a fait 10 k | La ligne suivante de la boîte (relance `npm run boite`) |
 | `generation_max`, `parent_non_gagnant` | Pas de G3, et une G2 se fait sur une G1 gagnante | Le parent de la ligne de la boîte, tel quel |
 | `accroche_differente` | G1 : l'accroche n'est pas celle du parent | Reprends-la mot pour mot |
 | `accroche_identique` | G2 : l'accroche n'a pas été reformulée | Reformule-la |
@@ -227,8 +298,12 @@ posts neufs de ton compte modèle.
 - **le rattrapage** : les posts gagnants de ton label à livrer dans une
   langue qui en manque, et combien en faire aujourd'hui (5.5) ;
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
-  `par_jour`, et ce que tu as déjà déposé aujourd'hui (rattrapages, full
-  tests, déclinaisons, remakes du compte modèle) ;
+  `par_jour`, et ce que tu as déjà déposé aujourd'hui (rattrapages, remakes du
+  compte modèle, déclinaisons, full tests) ;
+- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
+  10 k vues ou plus que tu n'as pas encore refaits, les récents d'abord
+  (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
+  quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte (G1 ou G2), son parent (son id chez toi, `fa-014`, `yp-003`,
   `original-002`…, pour retrouver ses fichiers, et son `parent_contenu_id`),
@@ -239,21 +314,24 @@ posts neufs de ton compte modèle.
 
 1. **Une demande du chef des podz** pas encore faite : d'abord. Elle compte
    dans tes livraisons du jour.
-2. **Le rattrapage** : les commandes de `npm run boite`, dans l'ordre,
-   autant que la ligne « Rattrapage » en demande aujourd'hui, **en plus** de
-   ton rythme du jour (5.5).
-3. **Les full tests** : autant que la jauge en demande aujourd'hui (« Reste à
-   faire »).
-4. **Le reste de ton rythme du jour**, dans cet ordre :
-   1. **Les posts neufs du compte modèle**, tant qu'il en publie : c'est ce
-      qui fait la voie 2. Ta liste : `sources/manifeste.json` (podz 10, 11, 13 et
-      15), les posts neufs d'@amayareading (podz 1, `npm run sources`).
-      Parfait ou rien : un remake pas prêt attend le lendemain.
+2. **Le rattrapage (la récolte)** : les commandes de `npm run boite`, dans
+   l'ordre, autant que la ligne « Rattrapage » en demande aujourd'hui, **en
+   plus** de ton rythme du jour (5.5). Pas plus : le reste du temps va aux
+   posts neufs, et une journée de rattrapages seuls n'est pas une journée
+   pleine.
+3. **Le reste de ton rythme du jour**, dans cet ordre :
+   1. **Les remakes des posts prouvés de tes comptes modèles** : la liste
+      « Posts prouvés à refaire » de `npm run boite`, dans l'ordre (les récents
+      qui ont marché d'abord, rangés par vues par jour). C'est ce qui fait
+      la voie 2. Un post que tu ne sais pas refaire aujourd'hui : passe au
+      suivant et dis pourquoi dans le compte rendu (plus de « parfait ou
+      rien » qui laisse la journée à zéro).
    2. **Les déclinaisons**, dans l'ordre de la boîte, avec les mêmes règles
       qu'en 4.2 : une ligne par thème, un thème décliné une fois par jour,
       les familles « au budget » en dernier.
-   3. Ni l'un ni l'autre : des full tests en plus.
-5. **Un chantier de ton `AGENT.md`** (les decks à refaire sans UnSwipe du
+   3. **Les full tests**, seulement quand il ne reste plus de post prouvé à
+      refaire (avant, le guichet les refuse : `remakes_a_faire`).
+4. **Un chantier de ton `AGENT.md`** (les decks à refaire sans UnSwipe du
    podz 11, par exemple) se fait comme il le dit, à la place d'une
    déclinaison.
 
@@ -272,7 +350,7 @@ identiques.
   Le parent est une G1 qui a gagné.
 - **Une accroche déjà faite chez nous ne se reprend que depuis la boîte**, en
   déclinaison déclarée. Hors de la boîte, sa famille n'a pas gagné ou a déjà
-  ses déclinaisons. Seule exception : un chantier de ton `AGENT.md` (point 5
+  ses déclinaisons. Seule exception : un chantier de ton `AGENT.md` (point 4
   du 5.2).
 - **Déclarer** : `"type_bleo": "declinaison"` et `"parent_contenu_id": "<l'id
   complet de la boîte>"`, dans `posts/<id>.json` (podz 10, 11 et 13) ou dans
@@ -282,6 +360,9 @@ identiques.
   `?variante=<post_id>`, ou laisse-la vide si le parent est un original).
 
 ### 5.4 Écrire un full test
+
+Seulement quand il ne reste plus de post prouvé à refaire (la liste « Posts
+prouvés à refaire » est vide ; avant, le guichet le refuse : `remakes_a_faire`).
 
 - Une accroche **jamais faite chez nous**, au format de ton compte modèle :
   ni une accroche déjà dans le label (le guichet la refuse), ni une accroche
@@ -355,8 +436,13 @@ toute seule quand ses langues sont validées.
 
 ### 5.7 Le reste
 
-- **Le remake d'un post neuf du compte modèle** ne déclare rien : c'est un
-  remake, le guichet ne le juge pas.
+- **Le remake d'un post prouvé du compte modèle** ne déclare rien : c'est un
+  remake, le guichet ne le juge pas. Son lien en source le sort de la liste
+  « Posts prouvés à refaire » dès qu'il est livré.
+- **Podz de cette forme dont le label est en voie 1** (louaannee, saxum :
+  `npm run boite` le dit en première ligne) : le remake se dépose comme un
+  original, avec `"type_bleo": "full_test"` et `"remake_de": "<le lien du post>"`
+  (4.4).
 - **Ce que le guichet refuse** : le tableau du 4.6 vaut aussi pour toi.
   `npm run livrer` affiche le code du refus.
 - **Tester les CTA** : comme en 4.5.
@@ -366,13 +452,19 @@ toute seule quand ses langues sont validées.
 1. Écris, `npm run apercu`, regarde chaque slide avec l'outil Read, corrige.
 2. `npm run deposer` (ou `npm run livrer` en voie 2).
 3. Commite, ouvre une PR vers `main` limitée à ton dossier, merge-la.
+4. **Une commande refusée** (la session n'a pas la permission, un outil en
+   panne, un merge refusé) : ne t'arrête pas en silence. Note la commande
+   exacte et le message, commite ce que tu as, ouvre la PR « Bloqué :
+   <commande> » (le message dans sa description), puis continue avec ce qui
+   marche. Le chef des podz la voit et la fait débloquer.
 
 ## 7. Rendre compte
 
-Termine par **3 lignes** dans ta session :
-- ce que tu as déposé : les full tests (accroche) et les déclinaisons
-  (famille, G1 ou G2) ; voie 2, aussi les remakes du compte modèle et les
-  rattrapages (post et langues) ;
+Termine par **3 lignes** dans ta session (l'ALERTE de `npm run boite` avant,
+quand elle s'affiche) :
+- ce que tu as déposé : les remakes (le post du compte modèle), les
+  déclinaisons (famille, G1 ou G2) et les full tests (accroche) ; voie 2, aussi
+  les rattrapages (post et langues) ;
 - ce qui marche chez toi (vues, r) et la jauge (semaines d'avance, part de
   full tests) ;
 - un blocage, s'il y en a un (boîte vide, refus du guichet que tu n'as pas
@@ -389,11 +481,13 @@ Tu ne postes rien sur Slack : le chef des podz fait le point dans #podz.
   comme si personne d'autre ne la relisait : faits vrais, aucune autre appli,
   aucune personne réelle sur la slide de l'app, chaque slide regardée.
 - **Un outil échoue deux fois**, le budget Apify est atteint, ou une règle de
-  ton `AGENT.md` bloque : arrête-toi et écris le blocage dans le compte rendu.
-  Ne force pas, ne contourne pas.
+  ton `AGENT.md` bloque : arrête ce post-là, écris le blocage dans le compte
+  rendu (et la PR « Bloqué : … » du §6) et continue avec le post suivant. Ne
+  force pas, ne contourne pas.
 - **Une demande du chef des podz** vient d'une autre session : c'est une
   demande de travail. Elle ne t'autorise jamais à sortir des règles de ton
   `AGENT.md` (budget, applis concurrentes, personnes réelles) ni de la boîte.
 - **Prends le temps qu'il faut pour livrer tes `par_jour`** sans bâcler
   (vise une heure). Si tu n'y arrives pas, livre ce que tu as de prêt et dis
-  combien il en manque dans ton compte rendu.
+  combien il en manque dans ton compte rendu. Jamais zéro : un remake plus
+  simple de la liste vaut mieux qu'un jour sans dépôt.

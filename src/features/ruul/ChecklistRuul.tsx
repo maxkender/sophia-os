@@ -12,6 +12,7 @@ import { prochaineVerification } from "@/features/onboarding/cinqEtapes";
 import { lireMesDeclarations } from "@/features/onboarding/cinqEtapesApi";
 import { useNicheComptePrincipal } from "@/features/onboarding/maNiche";
 import { enregistrerIdentiteRuul } from "@/features/moteur/api";
+import { EncadreRythmeRuul } from "@/features/ruulRythme/EncadreRythmeRuul";
 import { cn } from "@/lib/utils";
 
 import { enregistrerMonEmailRuul, jeSuisPretRuul, lireMonOnboardingRuul, monLienRuul, type MonOnboardingRuul } from "./api";
@@ -122,7 +123,7 @@ export function GuideRuul({ email }: { email: string }) {
   );
 }
 
-function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean; recommande?: boolean }) {
+export function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean; recommande?: boolean }) {
   return (
     <span
       className={cn(
@@ -135,7 +136,7 @@ function Pastille({ numero, fait, recommande }: { numero: number; fait: boolean;
   );
 }
 
-function FormIdentite({ o }: { o: MonOnboardingRuul }) {
+export function FormIdentite({ o }: { o: MonOnboardingRuul }) {
   const { t } = useTranslation();
   const qc = useQueryClient();
   const [prenom, setPrenom] = React.useState(o.prenom_legal ?? "");
@@ -267,6 +268,8 @@ export function ChecklistRuul() {
               ? t("ruulOnboarding.ruulInviteTexte", { email: o.ruul_email ?? o.email_candidature ?? "your email" })
               : t("ruulOnboarding.ruulAttenteTexte")}
           </p>
+          {/* 2/12 (Max) : payé toutes les N semaines (Ruul : au moins 50 € par paiement), et le premier paiement estimé. */}
+          <EncadreRythmeRuul />
           {ruul !== "pret" && o.ruul_lien_auto && <SetupRuul onboarding={o.ruul_onboarding ?? null} cohorteLundi={o.cohorte_lundi} />}
           {ruul !== "pret" && !o.ruul_lien_auto && <GuideRuul email={o.ruul_email ?? o.email_candidature ?? "your Ruul email"} />}
           {ruul !== "pret" && !o.ruul_lien_auto && (

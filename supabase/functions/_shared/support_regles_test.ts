@@ -2,7 +2,7 @@ import { assertEquals } from "jsr:@std/assert@1";
 
 import {
   detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, ligneStatut, premierJourPostsParis, situation, TEXTES, texteStatut, texteWarmup,
-  ditPasRecu, estArretDouteux, estCodeRuul, estQuestionPaie, paieRuulEnRoute, REGLE_PAIE_RUUL, samediDeTraitement, texteArret, texteCodeRuul, textePaieRuul,
+  ditPasRecu, estArretDouteux, estAutrePosteurDuFil, estCodeRuul, estQuestionPaie, paieRuulEnRoute, REGLE_PAIE_RUUL, samediDeTraitement, texteArret, texteCodeRuul, textePaieRuul,
 } from "./support_regles.ts";
 
 const ruul = { plateforme: "ruul" as const, attenteLienUpwork: false };
@@ -87,6 +87,8 @@ Deno.test("18/11 : « personne ne répond » → escalader soi-même ou Slack", 
     "You never answer", "Personne ne me répond", "Nadie me responde", "Nessuno mi risponde", "Ich habe keine Antwort bekommen",
   ]) assertEquals(detecterCas(m, upwork).cas, "pas_de_reponse", m);
   assertEquals(detecterCas("When will I get paid?", upwork).cas, null);
+  // 05/12 : la réponse reste là où il a écrit (dashboard), jamais vers Slack.
+  assertEquals(/slack|#posting-help/i.test(TEXTES.pas_de_reponse), false);
   assertEquals(detecterCas("Can you answer this: how many posts per day?", upwork).cas, null);
 });
 
@@ -117,8 +119,9 @@ const ruulPret: EtatReel = { ...base, canal_paie: "ruul", contrat_upwork: null, 
 
 Deno.test("19/11 : demande d'arrêt : samedi, lundi de paie, arrêter de poster (jamais « continue de poster »)", () => {
   const t = texteArret("ruul", JEUDI);
-  assertEquals(t, "Your stop request is registered. It will be processed on Saturday 21 Nov. Your last week will be paid on Monday 23 Nov via Ruul. You can stop posting from Saturday 21 Nov.");
-  assertEquals(texteArret("upwork", JEUDI).includes("via Upwork"), true);
+  assertEquals(t, "Your stop request is registered. It will be processed on Saturday 21 Nov. Your last validated weeks will be paid via Ruul with your next payment. You can stop posting from Saturday 21 Nov.");
+  assertEquals(texteArret("upwork", JEUDI).includes("Your last week will be paid on Monday 23 Nov via Upwork."), true);
+  assertEquals(texteArret("mellow", JEUDI).includes("Your last week will be paid on Monday 23 Nov via Mellow."), true);
   assertEquals(t.includes("keep posting"), false);
   assertEquals(samediDeTraitement(new Date("2026-11-21T09:00:00Z")), "2026-11-21");
   assertEquals(samediDeTraitement(new Date("2026-11-22T09:00:00Z")), "2026-11-28");
@@ -147,7 +150,8 @@ Deno.test("19/11 : « quand serai-je payé ? » : le vrai statut Ruul", () => {
   // Payé.
   const paye = textePaieRuul({ ...ruulPret, paie: [{ semaine: "2026-11-09", total: 10, statut: "paye", ruul_statut: "PAID", paye_at: "2026-11-18T15:06:15Z" }] }, JEUDI);
   assertEquals(paye.startsWith("Your payment of 10 $ for the week of 9 Nov was paid on 18 Nov via Ruul."), true);
-  assertEquals(paye.includes("Monday 23 Nov"), true);
+  assertEquals(paye.endsWith(REGLE_PAIE_RUUL), true);
+  assertEquals(paye.includes("every Monday"), false);
   // Envoyé, en attente de son action.
   const envoye = textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_KYC", statut: "invite", compte: "active" }, paie: [{ semaine: "2026-11-09", total: 10, statut: "a_payer", ruul_statut: "PENDING", paye_at: null }] }, JEUDI);
   assertEquals(envoye.includes("waiting for your action there (identity or bank)"), true);
@@ -155,8 +159,9 @@ Deno.test("19/11 : « quand serai-je payé ? » : le vrai statut Ruul", () => {
   assertEquals(textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_KYC", statut: "invite", compte: "active" } }, JEUDI).startsWith("Not payable yet: you still need to verify your identity (KYC)"), true);
   assertEquals(textePaieRuul({ ...ruulPret, ruul: { onboarding: "PENDING_COLLECTION_ACCOUNT", statut: "pret", compte: "active" } }, JEUDI).includes("add your bank account"), true);
   assertEquals(textePaieRuul({ ...ruulPret, ruul: null }, JEUDI, "ana@example.com").includes("create your Ruul account"), true);
-  // Prêt, rien de payé encore : chaque lundi.
-  assertEquals(textePaieRuul(ruulPret, JEUDI), `${REGLE_PAIE_RUUL} Your Ruul account is ready, so your next payment is on Monday 23 Nov.`);
+  // Prêt, rien de payé encore : la règle (02/12 : minimum de 50 € par paiement, la date sur le dashboard).
+  assertEquals(textePaieRuul(ruulPret, JEUDI), `Your Ruul account is ready. ${REGLE_PAIE_RUUL}`);
+  assertEquals(REGLE_PAIE_RUUL.includes("minimum of 50 € per payment"), true);
   // 21/11 : lot parti, compte prêt : la validation bancaire (1 à 2 jours ouvrés), escalade à partir du jeudi.
   const envoi = { ...ruulPret, paie: [{ semaine: "2026-11-09", total: 10, statut: "a_payer", ruul_statut: "PROCESSING", paye_at: null }] };
   const mardi = paieRuulEnRoute(envoi, new Date("2026-11-17T10:00:00Z"));
@@ -183,4 +188,12 @@ Deno.test("21/11 : arrêt clair, doute (une question) et faux stop", () => {
     assertEquals(estDemandeArret(m), false, m);
     assertEquals(estArretDouteux(m), false, m);
   }
+});
+
+Deno.test("fil Slack : un autre posteur relié n'est pas la suite de la demande", () => {
+  assertEquals(estAutrePosteurDuFil("poster-b", "poster-a"), true);
+  assertEquals(estAutrePosteurDuFil("poster-a", "poster-a"), false);
+  assertEquals(estAutrePosteurDuFil(null, "poster-a"), false);
+  assertEquals(estAutrePosteurDuFil("poster-b", null), false);
+  assertEquals(estAutrePosteurDuFil(undefined, undefined), false);
 });

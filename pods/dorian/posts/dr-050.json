@@ -15,7 +15,8 @@
   "it": "Iceberg degli hobby da nonno",
   "pt-BR": "Iceberg de hobbies de vovô",
   "sv": "Isberget av morfarshobbyer",
-  "tr": "Dede hobileri buzdağı"
+  "tr": "Dede hobileri buzdağı",
+  "sr": "Ledeni breg dedinih hobija"
  },
  "legendes": {
   "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
@@ -25,7 +26,8 @@
   "it": "#iceberg #hobby #nonno #crescitapersonale",
   "pt-BR": "#iceberg #hobbies #vovô #autodesenvolvimento",
   "sv": "#isberg #hobbyer #morfar #självutveckling",
-  "tr": "#buzdağı #hobi #dede #kişiselgelişim"
+  "tr": "#buzdağı #hobi #dede #kişiselgelişim",
+  "sr": "#hobi #deda #znanje #samorazvoj"
  },
  "musique": {
   "titre": "Loving machine slowed instrumental - ew, gif",
@@ -74,6 +76,11 @@
     "haut": "Dede hobileri",
     "bas": "buzdağı",
     "variante": 0
+   },
+   "sr": {
+    "haut": "Ledeni breg",
+    "bas": "dedinih hobija",
+    "variante": 5
    }
   },
   {
@@ -710,6 +717,85 @@
      ]
     ],
     "question": "katılmıyor musun?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "ukrštenice",
+       "image": "images/objets/mots-croises.png"
+      },
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "jutarnji čaj",
+       "image": "images/objets/tasse-the.png"
+      },
+      {
+       "t": "duge šetnje",
+       "image": "images/objets/chaussures-marche.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "pecanje",
+       "image": "images/objets/canne-peche.png"
+      },
+      {
+       "t": "vesti na radiju",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "priče uz lulu",
+       "image": "images/objets/pipe.png"
+      }
+     ],
+     [
+      {
+       "t": "zimnica",
+       "image": "images/objets/bocal.png"
+      },
+      {
+       "t": "baštovanstvo",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "popravka svega",
+       "image": "images/objets/cle-anglaise.png"
+      },
+      {
+       "t": "makete brodova",
+       "image": "images/objets/maquette-bateau.png"
+      }
+     ],
+     [
+      {
+       "t": "golubovi pismonoše",
+       "image": "images/objets/pigeon-voyageur.png"
+      },
+      {
+       "t": "kartanje",
+       "image": "images/objets/cartes.png"
+      },
+      {
+       "t": "stari fotoaparati",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "pisma rukom",
+       "image": "images/objets/lettre-cachet.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

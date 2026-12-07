@@ -565,3 +565,327 @@ export async function listerLabelsBleo(): Promise<LabelBleo[]> {
   if (error) throw error;
   return (data ?? []) as LabelBleo[];
 }
+
+// ---------------------------------------------------------------------------------------
+// Tableau de bord BLEO V2 (/admin/bleo/tableau) : `bleo_tableau()` (0977), un JSON, en lecture.
+
+/** La file à juger d'un label (un contenu compte pour le plus petit de ses labels, comme au tirage). */
+export interface FileAJuger {
+  /** Pas encore leurs passages de test (passages_test). */
+  en_attente: number;
+  /** En attente et plaçables par le tirage (famille, accroche, âge). */
+  testables: number;
+  imports_frais: number;
+  imports_plus_vieux: number;
+  full_tests: number;
+  autres_podz: number;
+  /** Imports plus vieux que l'âge limite : le tirage ne les teste plus. */
+  imports_trop_vieux: number;
+  podz_non_testables: number;
+  /** Leurs passages de test sont posés : on attend la mesure. */
+  en_mesure: number;
+  en_mesure_10k: number;
+  /** Force des imports testables : les vues de leur source. */
+  source_1m: number;
+  source_100k: number;
+  source_10k: number;
+  source_moins_10k: number;
+  source_inconnue: number;
+}
+
+export interface SemaineLabelBleo {
+  semaine: string;
+  passages: number;
+  dix_k: number;
+  tests: number;
+  tests_10k: number;
+  recolte: number;
+  recolte_10k: number;
+}
+
+export interface LabelTableauBleo {
+  label_id: string;
+  label: string;
+  slug: string;
+  cent_podz: boolean;
+  creneaux: number;
+  tests_plan: number;
+  file_juger: { capacite?: number; utilise?: number } | null;
+  age_max_import_jours: number | null;
+  a_juger: Partial<FileAJuger>;
+  recolte_a_prendre: number;
+  recolte_a_prendre_10k: number;
+  semaines: SemaineLabelBleo[];
+}
+
+export interface LangueTableauBleo {
+  label_id: string;
+  label: string;
+  langue: string;
+  creneaux: number;
+  tests: number;
+  recolte_jour: number;
+  gagnants: number;
+  a_prendre: number;
+  a_prendre_10k: number;
+  /** Récolte à prendre en jours de créneaux du label dans la langue. */
+  jours: number | null;
+  sans_test: boolean;
+  /** La décision du plan (resume.langues_test, 0976) ; absente pour une langue sans test. */
+  test: { ok?: boolean; max?: number; jours?: number; tests?: number } | null;
+}
+
+export interface JourPodzBleo {
+  jour: string;
+  ft: number;
+  decl: number;
+  autres: number;
+  quota: number | null;
+}
+
+export interface PodzTableauBleo {
+  pod: string;
+  label_id: string;
+  label: string;
+  mixte: boolean;
+  quota: number | null;
+  raison: string | null;
+  plafond: number | null;
+  budget: number | null;
+  imports_passages: number | null;
+  ft_attente: number | null;
+  ft_passages: number | null;
+  ft_10k: number | null;
+  familles_en_boite: number | null;
+  places_boite: number;
+  par_jour_mesure: number | null;
+  part_full_test: number | null;
+  par_jour_reference: number | null;
+  jours: JourPodzBleo[] | null;
+}
+
+export interface TableauBleo {
+  genere_le: string;
+  jour: string;
+  seuil_10k: number;
+  passages_test: number;
+  import_frais_jours: number;
+  age_max_import_jours: number | null;
+  stock_max_jours: number | null;
+  langues_sans_test: string[];
+  v2: { archives: number; familles_recalculees: number; contenus_recalcules: number };
+  plan: {
+    run_id: string;
+    jour_vise: string;
+    fini_le: string | null;
+    tests_places: number | null;
+    par_categorie: Record<string, number> | null;
+    par_file: Record<string, number> | null;
+    creneaux: number | null;
+  } | null;
+  labels: LabelTableauBleo[];
+  langues: LangueTableauBleo[];
+  podz: PodzTableauBleo[];
+}
+
+export async function lireTableauBleo(jours = 21): Promise<TableauBleo> {
+  const { data, error } = await supabase.rpc("bleo_tableau", { p_jours: jours });
+  if (error) throw error;
+  return data as TableauBleo;
+}
+
+// ---------------------------------------------------------------------------------------
+// Tenue des labels (0983) : `bleo_tenue()` en lecture, et les trois boutons de l'admin.
+// Rien ne part seul : chaque écriture est un clic de l'admin, avec confirmation.
+
+export type EtatTenue = "vert" | "orange" | "rouge";
+
+export interface ResultatPlanB {
+  avec_posts: number;
+  avec_10k: number;
+  temoins_posts: number;
+  temoins_10k: number;
+}
+
+export type StatutPlanB = "en_cours" | "garde" | "etendu" | "retire" | "deplace";
+export type DecisionPlanB = "garder" | "etendre" | "retirer" | "deplacer";
+
+export interface PlanBTenue {
+  id: string;
+  secours_label_id: string;
+  secours: string;
+  statut: StatutPlanB;
+  debut: string;
+  fin_prevue: string;
+  lance_le: string;
+  clos_le: string | null;
+  n_avec: number;
+  n_temoins: number;
+  /** Posts publiés depuis le début du plan, mûrs (plus de 3 jours), hors rappels. */
+  resultat: ResultatPlanB | null;
+}
+
+export interface LabelTenue {
+  label_id: string;
+  label: string;
+  slug: string;
+  genre: string | null;
+  applications: string[];
+  etat: EtatTenue;
+  /** Jours de suite dans cet état, celui du dernier calcul compris. */
+  jours_etat: number;
+  historique: Array<{ jour: string; etat: EtatTenue }> | null;
+  creneaux: number;
+  tests: number;
+  g10k: number;
+  gsans: number;
+  perdants: number;
+  /** Part des créneaux hors anglais que le stock de 10 k neufs pourrait remplir à J+3, J+7, J+14, J+21. */
+  r3: number | null;
+  r7: number | null;
+  r14: number | null;
+  r21: number | null;
+  nouveaux_10k_sem: number | null;
+  /** Jours de tests en stock (null : pas de place pour tester). */
+  t_jours: number | null;
+  /** Imports valides par semaine ÷ besoin. */
+  f: number | null;
+  imports_testables: number;
+  podz_testables: number;
+  /** Imports plus vieux que la limite d'âge et de moins de `vieux_imports_jours` jours. */
+  imports_vieux: number;
+  imp7: number;
+  imp14: number;
+  dernier_import: string | null;
+  capacite_test: number | null;
+  besoin_sem: number | null;
+  age_max_import: number | null;
+  vieux_imports_ouverts: boolean;
+  /** Candidats des éclaireurs en attente de décision. */
+  candidats: number;
+  secours_propose: { label_id: string; label: string } | null;
+  plan_b: PlanBTenue | null;
+}
+
+export interface AutreLabelTenue {
+  label_id: string;
+  label: string;
+  slug: string;
+  genre: string | null;
+  applications: string[];
+  etat: EtatTenue | null;
+  r14: number | null;
+  creneaux: number | null;
+}
+
+export interface TenueBleo {
+  /** Le jour de plan du dernier calcul (null : jamais calculé). */
+  jour: string | null;
+  calcule_le: string | null;
+  seuils: Partial<Record<"r14_vert" | "f_vert" | "t_vert" | "r7_rouge" | "t_rouge", number>>;
+  jours_rouges_plan_b: number;
+  duree_plan_b_jours: number;
+  vieux_imports_jours: number;
+  labels: LabelTenue[];
+  autres_labels: AutreLabelTenue[];
+}
+
+export async function lireTenueBleo(historique = 14): Promise<TenueBleo> {
+  const { data, error } = await supabase.rpc("bleo_tenue", { p_historique: historique });
+  if (error) throw error;
+  return data as TenueBleo;
+}
+
+/** Bouton « ouvrir les vieux imports » (ou les refermer) : limite d'âge du label à 60 jours, pris au tirage suivant. */
+export async function changerVieuxImports(labelId: string, ouvrir: boolean): Promise<{ label: string; age_max: number | null; change: boolean }> {
+  const { data, error } = await supabase.rpc("bleo_tenue_vieux_imports", { p_label: labelId, p_ouvrir: ouvrir });
+  if (error) throw error;
+  return data as { label: string; age_max: number | null; change: boolean };
+}
+
+export interface LancementPlanB {
+  plan: string;
+  label: string;
+  secours: string;
+  avec: number;
+  temoins: number;
+  debut: string;
+  fin_prevue: string;
+}
+
+/** Bouton « plan B » : le secours choisi est ajouté à la moitié des comptes du label, l'autre moitié en témoin. */
+export async function lancerPlanB(labelId: string, secoursId: string, note?: string): Promise<LancementPlanB> {
+  const { data, error } = await supabase.rpc("bleo_plan_b_lancer", { p_label: labelId, p_secours: secoursId, p_note: note ?? null });
+  if (error) throw error;
+  return data as LancementPlanB;
+}
+
+export async function clorePlanB(planId: string, decision: DecisionPlanB, note?: string): Promise<{ comptes: number }> {
+  const { data, error } = await supabase.rpc("bleo_plan_b_clore", { p_plan: planId, p_decision: decision, p_note: note ?? null });
+  if (error) throw error;
+  return data as { comptes: number };
+}
+
+// ---------------------------------------------------------------------------------------
+// Où il manque des imports neufs (0997) : `bleo_imports_manquants()`, en lecture seule.
+
+/** Les motifs de refus d'un post à l'import (contenus.import_erreur). */
+export type MotifRefus = "note" | "sticker" | "slides" | "pertinence" | "nettoyage" | "autre";
+
+export interface LabelImportsManquants {
+  label_id: string;
+  label: string;
+  slug: string;
+  /** Les places du plan, par catégorie. */
+  creneaux: number;
+  tests: number;
+  recolte: number;
+  gagnant_servi: number;
+  non_gagnant: number;
+  /** Places de test par jour de la file à juger (hors anglais), et celles que le plan utilise. */
+  capacite: number;
+  utilise: number;
+  /** Tests posés au-delà de la part, à la place d'un non-gagnant (0992). */
+  tests_au_dela: number;
+  /** Limite d'âge d'un import à tester, en jours. */
+  age_max: number;
+  /** Tests par jour pris pour compter les jours : max(tests du plan, capacité). */
+  rythme: number;
+  /** Imports à tester (dans leur limite d'âge), dont frais (moins de `import_frais_jours`). */
+  imports: number;
+  imports_frais: number;
+  /** Contenus de podz à tester. */
+  podz: number;
+  /** Tests qui restent à faire (2 par contenu, moins ceux déjà faits ou posés). */
+  tests_restants: number;
+  /** Ceux qui seront faits avant que leur import passe la limite d'âge. */
+  tests_servis: number;
+  /** Jours de tests à partir de demain, au rythme du plan, sans les imports à venir. */
+  jours: number;
+  sources_actives: number;
+  /** Comptes proposés par les éclaireurs, en attente dans la Bible. */
+  candidats: number;
+  recus_14j: number;
+  acceptes_14j: number;
+  refuses_14j: number;
+  refus: Record<MotifRefus, number>;
+  /** Dernier import accepté (60 jours au plus), jour de Paris. */
+  dernier_import: string | null;
+}
+
+export interface ImportsManquants {
+  /** Le jour du dernier plan actif (null : aucun plan). */
+  jour: string | null;
+  run_id?: string;
+  tirage_le?: string;
+  calcule_le?: string;
+  import_frais_jours?: number;
+  passages_test?: number;
+  labels: LabelImportsManquants[];
+}
+
+export async function lireImportsManquants(): Promise<ImportsManquants> {
+  const { data, error } = await supabase.rpc("bleo_imports_manquants");
+  if (error) throw error;
+  return data as ImportsManquants;
+}

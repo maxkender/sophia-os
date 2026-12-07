@@ -5,11 +5,13 @@
  * et si le jour compte comme fait.
  */
 import { PAIE_RUUL_DEUX_COMPTES } from "./doublement.ts";
+import { TEXTES_MELLOW } from "./mellow_bot.ts";
 
 export type CleSituation =
   | "contenu_langue" | "contenu_texte_integre" | "contenu_police" | "contenu_texte_faux" | "contenu_hors_sujet" | "son_indisponible" | "petite_liberte"
   | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "rien_prevu"
-  | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane" | "contenu_rtl";
+  | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane" | "contenu_rtl"
+  | "frais_mellow" | "mellow_deux_comptes" | "pas_freelance_mellow";
 
 export interface SituationFixe {
   cle: CleSituation;
@@ -35,7 +37,7 @@ export const TEXTES_SITUATIONS = {
   son: "Use the sound shown on your dashboard. If it's unavailable, pick a similar trending sound. A post already published with another sound can stay up, no need to delete it.",
   liberte: "That's fine, thanks for letting us know.",
   commentaires: "You can ignore or like those comments, no need to answer them. If someone asks for the link or what the app is, reply with the app link shown on your dashboard.",
-  frais_ruul: "Vik Studios pays the Ruul fees, so your weekly pay arrives in full, nothing is deducted. After Monday's payment, the bank validation takes 1 to 2 business days (Tuesday or Wednesday).",
+  frais_ruul: "Vik Studios pays the Ruul fees, so your pay arrives in full, nothing is deducted. After a payment is sent, the bank validation takes 1 to 2 business days.",
   /** 22/11 (Max) : un posteur Ruul à 2 comptes TikTok n'ouvre pas un 2e compte Ruul. */
   ruul_deux_comptes: PAIE_RUUL_DEUX_COMPTES,
   pas_freelance: "No need to be a freelancer, Ruul pays you as an individual. Just finish your Ruul sign-up.",
@@ -50,11 +52,16 @@ export const TEXTES_SITUATIONS = {
   rtl: "You're doing it right. In Hebrew, Arabic and other right-to-left languages, readability comes first: keep the text clearly visible, inside the frame and away from TikTok's icons, even if that means mirroring the position of the example. Keep the same font and size on every slide. You won't get placement feedback on this anymore.",
   /** 2/12 (Max) : le nom, le logo ou le filigrane d'un autre compte (ex. MINDREVA) sur une image ou dans le texte. */
   filigrane: "Please remove it. Never leave another account's name, logo or watermark on a post: crop it out or cover it, and remove it from the text, then post the rest as usual.",
+  /** 03/12 (Max) : les mêmes situations pour un posteur Mellow (jamais Ruul ni Upwork). */
+  frais_mellow: TEXTES_MELLOW.frais,
+  mellow_deux_comptes: TEXTES_MELLOW.deux_comptes,
+  pas_freelance_mellow: "No need to be a freelancer, Mellow pays you as an individual. Just finish your Mellow setup.",
 } as const;
 
 // 22/11 (Max) : un posteur Ruul à 2 comptes TikTok croit devoir ouvrir un 2e compte Ruul (2e email, 2e vérification).
 const RUUL_DEUX_COMPTES = /(second|2nd|another|two|2|both|separate|new|other)\s+(different\s+|separate\s+|new\s+)?(ruul\s+)?(ruul|verifications?|kyc|e-?mails?|sign[\s-]?ups?|profiles?|ruul\s+accounts?)|(only|just)\s+(do\s+)?(one|1)\s+(ruul\s+)?(verification|kyc|account)|(paid|payments?|pay)\s+for\s+(both|two|2|my\s+(second|2nd|other))\s+accounts?/i;
 const MENTION_RUUL = /\bruul\b/i;
+const MENTION_MELLOW = /\bmellow\b/i;
 
 const n = (t: string) => t.replace(/[’‘`]/g, "'");
 
@@ -72,7 +79,8 @@ const LIBERTE = /\b(i\s+)?(used|changed|put|chose|picked|switched\s+to|replaced)
 const COMMENTAIRES = /\bcomments?\b|\bcommented\b|komment|yorum|comentario|commento|komentarz/i;
 const COMMENTAIRE_SUJET = /\b(ai\b|a\.i\.|fake|not\s+true|isn'?t\s+true|wrong|hate|criticiz|negative|rude|link|what\s+(is\s+)?(the\s+)?app|which\s+app|app\s+name|answer|reply|respond)/i;
 const FRAIS_RUUL = /(fees?|commission|charges?|kezelési|költség|komisyon|comisi[oó]n|commissione|gebühr|prowizj|taxa)[^.?!]{0,60}\bruul|\bruul[^.?!]{0,80}(fees?|commission|charges?|kezelési|költség|komisyon|comisi[oó]n|commissione|gebühr|prowizj|taxa)/i;
-const PAS_FREELANCE = /\b(not|no|never\s+been)\s+(a\s+)?freelancer|i'?m\s+not\s+(a\s+)?freelance|i\s+am\s+not\s+(a\s+)?freelance|not\s+a\s+requirement|nem\s+vagyok\s+szabadúszó|no\s+soy\s+(un[ao]?\s+)?freelance|serbest\s+çalışan\s+değilim|non\s+sono\s+(un[ao]?\s+)?freelance|nie\s+jestem\s+freelancer/i;
+const FRAIS_MELLOW = /(fees?|commission|charges?|kezelési|költség|komisyon|comisi[oó]n|commissione|gebühr|prowizj|taxa)[^.?!]{0,60}\bmellow|\bmellow[^.?!]{0,80}(fees?|commission|charges?|kezelési|költség|komisyon|comisi[oó]n|commissione|gebühr|prowizj|taxa)/i;
+const PAS_FREELANCE =/\b(not|no|never\s+been)\s+(a\s+)?freelancer|i'?m\s+not\s+(a\s+)?freelance|i\s+am\s+not\s+(a\s+)?freelance|not\s+a\s+requirement|nem\s+vagyok\s+szabadúszó|no\s+soy\s+(un[ao]?\s+)?freelance|serbest\s+çalışan\s+değilim|non\s+sono\s+(un[ao]?\s+)?freelance|nie\s+jestem\s+freelancer/i;
 const TEST_APP = /\b(test(ed|ing)?|tried|trying)\s+(out\s+)?(the\s+)?(sophia\s+|micabo\s+|unswipe\s+)?app\b|app\s+test(ing)?\b|additional\s+work[^.?!]{0,40}test/i;
 const BON_AVIS = /\b(good|positive|nice|5[\s-]?star)\s+(review|feedback|rating)|\b(review|feedback|rating)\b[^.?!]{0,60}\b(if\s+i\s+(end|stop|quit|leave)|negative|first\s+week)/i;
 const NOM_COMPTE = /\b(change|rename|modify)\b[^.?!]{0,40}\b(name|gender|persona)\b|\b(feminine|female|masculine|male|girl'?s|boy'?s|woman'?s|man'?s)\s+(name|account|persona)\b/i;
@@ -98,7 +106,7 @@ export const estRienPrevu = (message: string) => RIEN_PREVU.test(n(message));
  * La situation reconnue dans le message, ou null. Les cas de contenu passent avant les questions générales : une
  * image sans texte n'est jamais « we're checking ».
  */
-export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork" | null } = { plateforme: null }): SituationFixe | null {
+export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork" | "mellow" | null } = { plateforme: null }): SituationFixe | null {
   const t = n(message);
   if (ASSISTANT_BOUCLE.test(t)) {
     return { cle: "assistant_boucle", texte: TEXTES_SITUATIONS.assistant_boucle, categorie: "bug", fermer: false, ticket: "L'assistant Help du dashboard répète la même réponse en boucle." };
@@ -115,6 +123,14 @@ export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork
   if (LIBERTE.test(t)) return { cle: "petite_liberte", texte: TEXTES_SITUATIONS.liberte, categorie: "posting", fermer: true };
   if (SON.test(t)) return { cle: "son_indisponible", texte: TEXTES_SITUATIONS.son, categorie: "posting", fermer: true };
   if (COMMENTAIRES.test(t) && COMMENTAIRE_SUJET.test(t)) return { cle: "commentaires", texte: TEXTES_SITUATIONS.commentaires, categorie: "posting", fermer: true };
+  // 03/12 (Max) : un posteur Mellow : les mêmes réponses, avec Mellow (jamais Ruul).
+  if (o.plateforme === "mellow") {
+    if ((MENTION_RUUL.test(t) || MENTION_MELLOW.test(t) || /\b(e-?mails?|verifications?|kyc|sign[\s-]?ups?)\b/i.test(t)) && RUUL_DEUX_COMPTES.test(t)) {
+      return { cle: "mellow_deux_comptes", texte: TEXTES_SITUATIONS.mellow_deux_comptes, categorie: "mellow", fermer: true };
+    }
+    if (FRAIS_RUUL.test(t) || FRAIS_MELLOW.test(t)) return { cle: "frais_mellow", texte: TEXTES_SITUATIONS.frais_mellow, categorie: "mellow", fermer: true };
+    if (PAS_FREELANCE.test(t)) return { cle: "pas_freelance_mellow", texte: TEXTES_SITUATIONS.pas_freelance_mellow, categorie: "mellow", fermer: true };
+  }
   if ((MENTION_RUUL.test(t) || o.plateforme === "ruul") && RUUL_DEUX_COMPTES.test(t)) {
     return { cle: "ruul_deux_comptes", texte: TEXTES_SITUATIONS.ruul_deux_comptes, categorie: "ruul", fermer: true };
   }

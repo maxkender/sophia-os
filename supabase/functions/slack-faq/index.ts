@@ -7,6 +7,7 @@ import {
   type EvenementSlack,
   type LigneSuivie,
   MESSAGE_ATTENTE_SLACK,
+  mentionneEquipe,
   propositionDe,
   reponseDansFil,
   type ReglagesFaq,
@@ -31,11 +32,12 @@ import { chargerModeSituations, colonnesSituation, situationSansRisque } from ".
 import { relierNouveau } from "../_shared/slack_relier.ts";
 import { proposerLienSlack } from "../_shared/slack_connect.ts";
 import { messageAGarder } from "../_shared/slack_messages.ts";
-import { aDesImages, texteSlackAvecCaptures } from "../_shared/slack_captures.ts";
-import { decrireCapture } from "../_shared/gemini.ts";
+import { aDesImages } from "../_shared/slack_captures.ts";
+import { texteSlackLu } from "../_shared/support_captures.ts";
 import { json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { bloquer, PAUSE } from "../_shared/pause.ts";
 import { niveauQuestionPersonnelle, parleDeLAutrePlateforme, questionPersonnelle, texteRenvoiHelp } from "../_shared/support.ts";
+import { idSalonUs, plateformeDuSalon as plateformeSalon, type PlateformePaie, REGLAGE_SALON_US, SALON_PAIE_MELLOW_ID } from "../_shared/salons_slack.ts";
 
 const OS_URL = "https://sophia-marketing-orga.vercel.app";
 
@@ -113,7 +115,8 @@ Deno.serve(async (request) => {
       const db = serviceClient();
       const user = ev.user;
       const repondu = (async () => {
-        const texte = aDesImages(payload.event) ? await texteSlackAvecCaptures(jetonSlackFaq(), payload.event, decrireCapture) : ev.text ?? "";
+        // 05/12 : lue EN IMAGE par le modèle, avec le premier jeton Slack qui a files:read (_shared/support_captures.ts).
+        const texte = aDesImages(payload.event) ? await texteSlackLu(payload.event as Parameters<typeof texteSlackLu>[0], { db }) : ev.text ?? "";
         await Promise.all([
           db.rpc("nudge_repondu_slack", { p_slack_user: user }),
           db.rpc("reponse_noter_slack", { p_slack_user: user, p_ts: ev.ts ?? null, p_texte: texte }),
@@ -186,7 +189,8 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   const reglages = await chargerReglagesFaq(db);
 
   const admins = new Set(Object.keys(ADMINS_SLACK));
-  // 11/11 (0671) : #posting-help, #ruul-posters et #upwork-posters passent par le même bot
+  // 11/11 (0671) : #posting-help, #mellow-posters (ex-#ruul-posters, même id), #us-payments (0936, quand son id est
+  // réglé et ajouté à support_salons) et #upwork-posters passent par le même bot
   // quand l'interrupteur support_slack_salons est sur on.
   const salons = await salonsSupport(db);
   const canaux = [...reglages.canaux_slack, ...salons];
@@ -194,7 +198,7 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   // 24/11 (Max) : dans un canal suivi, les captures jointes sont lues et décrites (« [Screenshot: …] 📎 lien ») avant
   // le bot et le résumé ; une capture seule devient un message à part entière.
   const ev = ev0.channel && canaux.includes(ev0.channel) && !ev0.bot_id && aDesImages(ev0)
-    ? { ...ev0, text: await texteSlackAvecCaptures(token, ev0, decrireCapture) }
+    ? { ...ev0, text: await texteSlackLu(ev0, { db }) }
     : ev0;
   const tri = trierEvenementSlack(ev, { canaux, admins, botUserId });
   if (tri.cas === "ignore") return;
@@ -203,14 +207,18 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
   // 13/11 (refonte, un seul cerveau) : un posteur (ni admin ni HM) passe par le cerveau du support
   // (page Contrôle) ; l'ancien bot FAQ ne garde que les HM.
   if (!admins.has(tri.auteur) && !managers.has(tri.auteur)) {
+    // 03/12 : dans le salon de paie (Mellow et Ruul US), la plateforme suit le canal de paie du posteur.
+    const plateforme = await plateformeDuMessage(db, tri.canal, tri.auteur);
+    // 05/12 (Max) : un message qui tague l'équipe (« @Adrien … ») est pour elle : le support le garde, le bot se tait.
+    const equipe_taguee = mentionneEquipe(tri.texte, new Set([...admins, ...managers.keys()]));
     try {
       if (tri.cas === "suite") {
         // 21/11 (Max) : le bot répond aussi dans le fil ; l'auteur et le ts servent quand le fil n'est pas une demande suivie.
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme: plateformeDuSalon(tri.canal) });
+        await appelSupport({ action: "slack_suite", canal: tri.canal, parent_ts: tri.parentTs, ts: tri.ts, auteur: tri.auteur, nom, texte: tri.texte, plateforme, equipe_taguee });
       } else {
         const nom = token ? await nomSlack(token, tri.auteur) : null;
-        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme: plateformeDuSalon(tri.canal) });
+        await appelSupport({ action: "slack_message", canal: tri.canal, ts: tri.ts, auteur: tri.auteur, texte: tri.texte, nom, plateforme, equipe_taguee });
       }
     } catch (e) {
       console.error("[slack-faq] support", messageErreur(e));
@@ -237,7 +245,7 @@ async function traiter(ev0: EvenementSlack, botUserId: string | null): Promise<v
       const { data: aj, error: e } = await db.rpc("support_ajouter", {
         p: {
           poster_id: posterId, type: n.categorie === "paiement" ? "probleme" : "question", categorie: n.categorie, texte: tri.texte,
-          source: "slack_salon", escalader: true, plateforme: plateformeDuSalon(tri.canal), bot_reponse: texteRenvoiHelp(OS_URL),
+          source: "slack_salon", escalader: true, plateforme: await plateformeDuMessage(db, tri.canal, tri.auteur), bot_reponse: texteRenvoiHelp(OS_URL),
           bot_decision: "renvoi_help", slack_canal: tri.canal, slack_ts: tri.ts, slack_user: nom ?? tri.auteur,
         },
       });
@@ -274,11 +282,32 @@ async function salonsSupport(db: Db): Promise<string[]> {
   return Array.isArray(v.support_salons) ? v.support_salons.map(String) : [];
 }
 
-/** #ruul-posters → Ruul ; #upwork-posters → Upwork ; #posting-help → tous. */
+/**
+ * L'ancien bot (managers seulement) : #upwork-posters → Upwork ; #posting-help → tous (null). #mellow-posters
+ * (ex-#ruul-posters, même id, _shared/salons_slack.ts) : sa base ne connaît que Ruul et Upwork, elle y reste Ruul.
+ */
 function plateformeDuSalon(canal: string): "ruul" | "upwork" | null {
-  if (canal === "C0CA5SH59N0") return "ruul";
-  if (canal === "C0CG13NM2HM") return "upwork";
-  return null;
+  const p = plateformeSalon(canal);
+  return p === "mellow" ? "ruul" : p;
+}
+
+/**
+ * 03/12 : la plateforme d'un message d'un posteur. #us-payments (id du réglage us_payments_salon, null tant qu'il
+ * n'est pas créé) → Ruul ; #mellow-posters → Mellow, sauf un posteur encore payé par Ruul ; sinon le salon seul.
+ */
+async function plateformeDuMessage(db: Db, canal: string, slackUserId: string): Promise<PlateformePaie | null> {
+  let salonUs: string | null = null;
+  try {
+    const { data } = await db.from("reglages").select("valeur").eq("cle", REGLAGE_SALON_US).maybeSingle();
+    salonUs = idSalonUs((data as { valeur?: unknown } | null)?.valeur);
+  } catch { /* pas de réglage : pas de salon US */ }
+  if (canal !== SALON_PAIE_MELLOW_ID) return plateformeSalon(canal, null, salonUs);
+  try {
+    const { data } = await db.from("profiles").select("canal_paie").eq("slack_user_id", slackUserId).limit(1).maybeSingle();
+    return plateformeSalon(canal, (data as { canal_paie?: string | null } | null)?.canal_paie ?? null, salonUs);
+  } catch {
+    return plateformeSalon(canal, null, salonUs);
+  }
 }
 
 async function repondre(
@@ -342,7 +371,7 @@ async function repondre(
     }
   }
   if (modeSituations === "test") sit = await situation;
-  // 0671 : dans #ruul-posters, jamais Upwork ; dans #upwork-posters, jamais Ruul (la question va à l'équipe).
+  // 0671 : dans le salon de paie Mellow / US, jamais Upwork ; dans #upwork-posters, jamais Ruul (la question va à l'équipe).
   if (support && r?.decision === "repondu" && parleDeLAutrePlateforme(r.reponse, support)) {
     r = { ...r, decision: "inconnu", reponse: "" };
   }

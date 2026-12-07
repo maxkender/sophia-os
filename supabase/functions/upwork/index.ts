@@ -17,6 +17,8 @@ import {
   contratFerme,
   lireFinContrat,
   orgDeLOs,
+  orgLue,
+  ORG_MK,
   ORG_VIK,
   ORGS_OS,
   REQUETE_FIN_CONTRAT,
@@ -289,6 +291,9 @@ Deno.serve(async (request) => {
         return json(await verifier(supabase));
       case "contrats":
         return json(await lireContrats(supabase, par));
+      case "lire_mk":
+        // 07/12 : milestones et conversations des contrats Maximilien Kender (lecture seule).
+        return json(await lireOrgMk(supabase, par, Array.isArray(body.contrats) ? body.contrats.map(String).slice(0, 300) : null));
       case "jalons":
         return json(await lireJalons(supabase, par, Array.isArray(body.contrats) ? body.contrats.map(String).slice(0, 300) : null));
       case "rapport_soir":
@@ -873,10 +878,10 @@ interface Organisation {
   organizationId: string;
 }
 
-/** Les organisations lues par l'OS : VIk Studios (et Micabo en attendant). Calyra et Louis Kender : jamais. */
+/** Les organisations lues par l'OS : VIk Studios et, depuis le 07/12, Maximilien Kender (lecture). Louis Kender, Micabo : jamais. */
 async function organisations(supabase: Supabase): Promise<Organisation[]> {
   const { data } = await supabase.from("upwork_connexion").select("organisations").eq("compte", COMPTE).maybeSingle();
-  return ((data?.organisations ?? []) as Organisation[]).filter((o) => o?.organizationId && orgDeLOs(o.organizationId));
+  return ((data?.organisations ?? []) as Organisation[]).filter((o) => o?.organizationId && orgLue(o.organizationId));
 }
 
 async function lireContrats(supabase: Supabase, par: string | null) {
@@ -932,7 +937,8 @@ async function lireContrats(supabase: Supabase, par: string | null) {
       const { data: partis } = await supabase.from("upwork_contrats").update({ actif: false })
         .eq("organisation_id", org.organizationId).eq("actif", true).lt("lu_at", debut)
         .select("contrat_id");
-      for (const c of partis ?? []) if (c.contrat_id) fermes.push({ contrat: String(c.contrat_id), tenant: org.organizationId });
+      // 07/12 : une organisation seulement lue (Maximilien Kender) : le contrat passe inactif, personne n'est désactivé.
+      if (orgDeLOs(org.organizationId)) for (const c of partis ?? []) if (c.contrat_id) fermes.push({ contrat: String(c.contrat_id), tenant: org.organizationId });
     }
     bilan[org.title?.trim() ?? org.organizationId] = { total, lus, erreur };
   }
@@ -3716,9 +3722,19 @@ async function envoyerMessage(
       });
     }
     if (relais) return await envoyerMessage(supabase, par, contratId, texte, { ...o, exclure: [...(o.exclure ?? []), COMPTE_SECOURS] });
-    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, budget: estLimiteUpwork(r.erreur), compte };
+    return { ok: false, error: `compte de secours : ${r.erreur ?? "message non confirmé"}`, ...siBudget(r.erreur), compte };
   }
-  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", budget: estLimiteUpwork(r.erreur), compte };
+  return { ok: false, error: r.erreur ?? "message non confirmé par Upwork", ...siBudget(r.erreur), compte };
+}
+
+/**
+ * 05/12 : « budget » n'apparaît dans la réponse que s'il est atteint. upwork_messages_file_passer lit la réponse en
+ * texte (content ilike '%budget%') : un « "budget": false » y passait pour la limite du jour, et un refus définitif
+ * (« You cannot modify a read-only room », contrat fermé) était remis en tête de file à chaque passage, bloquant tous
+ * les messages derrière lui.
+ */
+function siBudget(erreur: string | null | undefined): { budget?: true } {
+  return estLimiteUpwork(erreur) ? { budget: true } : {};
 }
 
 /** addUserToRoom (par le compte de Max, propriétaire) : Adrien entre dans la conversation. Rend l'erreur, ou null. */
@@ -5276,6 +5292,56 @@ async function lireContratsSansPosteur(supabase: Supabase, par: string | null) {
         room_id: (s?.room_id as string | null) ?? null, freelance_id: (s?.freelance_id as string | null) ?? null,
       });
       if (e) bilan.erreurs.push(`${c.contrat_id} : ${e}`);
+      else bilan.salons++;
+    }));
+  }
+  return { ok: bilan.erreurs.length === 0, ...bilan, erreurs: bilan.erreurs.slice(0, 20) };
+}
+
+/**
+ * 07/12 (Max, Calyra) : les contrats actifs de Maximilien Kender, lus comme ceux de VIk Studios :
+ * milestones (upwork_jalons) et conversation (upwork_salons, upwork_messages). Lecture seule :
+ * rien n'est payé, fermé ni envoyé. Les moins récemment lus d'abord ; ~3 min par passage, la suite
+ * au passage suivant. `contrats` : seulement ceux-là.
+ */
+async function lireOrgMk(supabase: Supabase, par: string | null, seulement: string[] | null) {
+  const debut = Date.now();
+  let q = supabase.from("upwork_contrats").select("contrat_id, organisation_id")
+    .eq("organisation_id", ORG_MK).eq("actif", true).not("contrat_id", "is", null);
+  if (seulement?.length) q = q.in("contrat_id", seulement);
+  const { data, error } = await q;
+  if (error) throw error;
+  const ids = [...new Set((data ?? []).map((c) => String(c.contrat_id)))];
+  const [{ data: jl }, { data: salons }, { data: profils }] = ids.length
+    ? await Promise.all([
+      supabase.from("upwork_jalons").select("contrat_id, lu_at").in("contrat_id", ids),
+      supabase.from("upwork_salons").select("contrat_id, room_id, freelance_id").in("contrat_id", ids),
+      supabase.from("profiles").select("id, upwork_contract_id").in("upwork_contract_id", ids),
+    ])
+    : [{ data: [] }, { data: [] }, { data: [] }];
+  const luAt = new Map((jl ?? []).map((x) => [String(x.contrat_id), x.lu_at ? new Date(x.lu_at).getTime() : 0]));
+  const salonDe = new Map((salons ?? []).map((x) => [String(x.contrat_id), x]));
+  const posteurDe = new Map((profils ?? []).map((x) => [String(x.upwork_contract_id), String(x.id)]));
+  const liste = ids.sort((a, b) => (luAt.get(a) ?? 0) - (luAt.get(b) ?? 0));
+  if (liste.length) await jetonValide(supabase, par);
+  const bilan = { contrats: liste.length, jalons: 0, salons: 0, restants: 0, erreurs: [] as string[] };
+  for (let i = 0; i < liste.length; i += 5) {
+    if (Date.now() - debut > 180_000) { bilan.restants = liste.length - i; break; }
+    await Promise.all(liste.slice(i, i + 5).map(async (contrat) => {
+      const r = await lire(supabase, { par, action: "mk_jalons", query: REQUETE_JALONS, variables: { id: contrat }, tenant: ORG_MK });
+      const cd = r.data?.contractDetails;
+      await supabase.from("upwork_jalons").upsert({
+        contrat_id: contrat, organisation_id: ORG_MK, ...jalonAApprouver(cd),
+        jalons: cd ? lireJalonsContrat(cd) : null, erreur: cd ? null : (r.erreur ?? "réponse sans contractDetails"), lu_at: new Date().toISOString(),
+      }, { onConflict: "contrat_id" });
+      if (cd) bilan.jalons++;
+      else bilan.erreurs.push(`${contrat} : ${r.erreur ?? "milestones illisibles"}`);
+      const s = salonDe.get(contrat);
+      const e = await lireSalon(supabase, par, {
+        poster_id: posteurDe.get(contrat) ?? null, contrat_id: contrat, organisation_id: ORG_MK,
+        room_id: (s?.room_id as string | null) ?? null, freelance_id: (s?.freelance_id as string | null) ?? null,
+      });
+      if (e) bilan.erreurs.push(`${contrat} : ${e}`);
       else bilan.salons++;
     }));
   }

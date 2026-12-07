@@ -1,0 +1,45 @@
+{
+ "source_id": "am-o644",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "dc72c6e2-0042-4b76-a4be-e65be76ae92b",
+ "titre": "30 choses que tu dois faire seul pour vraiment te connaître #homme #seul #vie #confiance #developpement",
+ "musique_titre": "horizons",
+ "musique_url": "https://www.tiktok.com/music/horizons-7321516309459765250",
+ "inspirations": [
+  "dc72c6e2-0042-4b76-a4be-e65be76ae92b"
+ ],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 05/12. Déclinaison G1 de la ligne 74 de la boîte (parent dc72c6e2, @infinitydream7). Accroche du parent mot pour mot. Même format : la liste répartie sur les slides, en français (langue_source du parent). Items neufs, aucun du parent. reference_url du parent (1 à 5) vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune déjà livrée par le podz, aucune partagée avec un autre post du jour) ; slide Sophia sans personne.  Angle de placement du label (node ../angle.mjs, 05/12) appliqué à la slide Sophia — habitudes/transformation : apprendre, une des habitudes qui le changent.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "fd9ad008",
+   "texte_overlay": "30 choses que tu dois faire seul\npour vraiment te connaître",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7605323759704198422/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "7d711408",
+   "texte_overlay": "1. Manger au restaurant\n2. Aller au cinéma\n3. Voyager un week-end\n4. Marcher sans but\n5. Courir à l'aube\n6. Cuisiner un vrai repas\n7. Lire dans un café\n8. Aller à un concert",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7605323759704198422/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "326b95ea",
+   "texte_overlay": "9. Conduire de nuit\n10. Dormir à la belle étoile\n11. Visiter un musée\n12. Faire une rando\n13. Monter une montagne\n14. Passer une journée sans téléphone\n15. Écrire une lettre",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7605323759704198422/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "fc6d8681",
+   "texte_overlay": "16. Apprendre une chose par jour\n17. Lire un livre en une journée\n18. Regarder le lever du soleil\n19. Écrire tes objectifs\n20. Faire le bilan de ton année\n21. Prendre une décision difficile\n22. Dire non sans t'expliquer",
+   "texte_sophia": "16. Apprendre une chose par jour\nsur une appli comme l'appli Sophia\n17. Lire un livre en une journée\n18. Regarder le lever du soleil\n19. Écrire tes objectifs\n20. Faire le bilan de ton année\n21. Prendre une décision difficile\n22. Dire non sans t'expliquer",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7605323759704198422/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "ef03f3de",
+   "texte_overlay": "23. T'entraîner tard\n24. Nager dans la mer\n25. Fêter une victoire\n26. Encaisser un échec\n27. Changer de ville\n28. Apprendre un instrument\n29. Ranger ta vie\n30. Te pardonner",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7605323759704198422/5.jpg"
+  }
+ ]
+}

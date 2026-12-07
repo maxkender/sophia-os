@@ -19,12 +19,14 @@ import { PageBonus } from "@/features/bonus/PageBonus";
 import { DernierImportRuul } from "@/features/ruul/AgentRuul";
 import { SectionAjoutRuul } from "@/features/ruul/SectionAjoutRuul";
 import { PageRapportKills } from "@/features/ckd/rapportKills/PageRapportKills";
+import { PageVendredi } from "@/features/ckd/vendredi/PageVendredi";
 import { InjoignablesRuul } from "@/features/ruul/InjoignablesRuul";
 import { SuiviRuul } from "@/features/ruul/SuiviRuul";
 import { PlateformesPosteurs } from "@/features/ruul/PlateformesPosteurs";
 import { StatutsRuulApi } from "@/features/ruul/StatutsRuulApi";
 import { VueParcoursRuul } from "@/features/ruul/VueParcoursRuul";
 import { PageCandidatsRuul } from "@/features/ruul/PagesRuul";
+import { PageMellow } from "@/features/mellow/admin/PageMellow";
 import { PageRetirerSlack } from "@/features/slackRetrait/PageRetirerSlack";
 import { ResumeNeedsYou } from "@/features/needsYou/ResumeNeedsYou";
 import { PageReponses } from "@/features/reponses/PageReponses";
@@ -100,6 +102,10 @@ export function DecisionsPage() {
         <Link to="/admin/auto/bonus" className="inline-block text-sm font-medium underline" data-testid="lien-bonus-semaine">
           {t("auto.decisions.lienBonus")}
         </Link>
+        {/* 04/12 (Max) : le kill du vendredi, exécuté samedi 18 h : la liste du moteur, décision par décision. */}
+        <SectionSure nom="Vendredi : ce qui part samedi">
+          <PageVendredi />
+        </SectionSure>
         <SectionSure nom={t("auto.pages.decisions.titre")}>
           <AdminCheckKillDoublePage />
         </SectionSure>
@@ -258,6 +264,15 @@ export function CandidatsRuulPage() {
  * 10/11 : Ruul. En haut, la cohorte étape par étape et une ligne de pastilles
  * par posteur ; en bas, replié, l'agent Ruul et les imports (« Marquer ajouté »).
  */
+/** 03/12 (Max) : Mellow (remplace Ruul hors US) : solde, lot de la semaine, validation, aperçu et paiement. Admin seulement. */
+export function MellowPage() {
+  return (
+    <PageAuto cle="mellow">
+      <PageMellow />
+    </PageAuto>
+  );
+}
+
 export function UpworkAAjouterPage() {
   return (
     <PageAuto cle="upwork_ajouter">

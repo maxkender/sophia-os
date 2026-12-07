@@ -8,7 +8,7 @@ import { aujourdhuiParis } from "@/features/moteur/cohortes";
 import { ajouterJours } from "@/features/onboarding/datesRuul";
 import { useResumeProblemes } from "@/features/problemes/BadgeProblemesPosteur";
 import { alerteMemoire, lireMemoireSamedi } from "@/features/doubles/memoire";
-import { plateformeDe, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
+import { plateformeDe, useIdsMellow, useIdsRuul, usePlateformeDecisions } from "@/features/ruul/canal";
 
 import { lireContexte, relireConversationsUpwork } from "./contexte";
 import { lireEtatsHandle } from "./handlesEtat";
@@ -52,6 +52,8 @@ import {
   semaineCommencee,
 } from "./statutCompte";
 import { choixRuulImpose, lireCartesRuul } from "./ruulDecisions";
+import { lireVendredi } from "../vendredi/api";
+import { choixSamediDuMoteur } from "../vendredi/logique";
 import { choixPropose, type FiltreDecision, type RaisonSaisie } from "./samediChoix";
 
 /**
@@ -77,6 +79,12 @@ export function useSamedi(maintenant: Date) {
   // 0513 : les recrues à voir en premier (décision de Max), sans décision proposée d'office.
   const priorites = useQuery({ queryKey: ["samedi-priorites", lundi], queryFn: () => lirePriorites(lundi) });
   const modeArret = useQuery({ queryKey: ["reglage-arret-auto"], queryFn: lireModeArret });
+  // 04/12 (Max) : un seul moteur. La liste du vendredi (0947), quand elle existe, donne la proposition de chaque compte.
+  const vendredi = useQuery({ queryKey: ["vendredi", lundi], queryFn: () => lireVendredi(lundi), retry: false });
+  const moteur = React.useMemo(
+    () => new Map((vendredi.data ?? []).filter((l) => l.executable && l.compte_id).map((l) => [l.compte_id as string, l])),
+    [vendredi.data],
+  );
   const [simulation, setSimulation] = React.useState<{ lignes: LigneSimulation[]; autres: string[] } | null>(null);
   // Prompt 27 : le contexte de chaque posteur (messages, connexion, dernier post, absence déclarée).
   const posteursListe = React.useMemo(() => [...new Set((lu.data ?? []).map((c) => c.poster_id))].sort(), [lu.data]);
@@ -123,12 +131,16 @@ export function useSamedi(maintenant: Date) {
       const r = reports.data?.get(c.poster_id);
       if (r?.regle) m[c.compte_id] = { code: "zero_post", detail: raisonJamaisDemarre(r) };
     }
+    // 04/12 : Kill & don't pay du moteur (zéro post vérifié sur TikTok) : la raison pré-remplie.
+    for (const [id, l] of moteur) {
+      if (l.decision_finale === "kill_np" && !m[id]) m[id] = { code: "zero_post", detail: l.raison ?? "" };
+    }
     for (const [id, b] of brouillons.data ?? []) {
       if (b.raison?.code) m[id] = { code: b.raison.code as RaisonSansPaie | "", detail: b.raison.detail ?? "" };
       else if (b.raison && !m[id]) m[id] = { code: "", detail: b.raison.detail ?? "" };
     }
     return { ...m, ...raisonsLocales };
-  }, [brouillons.data, raisonsLocales, lu.data, reports.data]);
+  }, [brouillons.data, raisonsLocales, lu.data, reports.data, moteur]);
   const enregistrer = (compteId: string, k: ChoixSamedi, r: RaisonSaisie | null = null) => {
     if (!admin) return;
     noterBrouillonSamedi(lundi, compteId, k, r ? { code: r.code, detail: r.detail } : null)
@@ -148,11 +160,15 @@ export function useSamedi(maintenant: Date) {
   const [bilan, setBilan] = React.useState<string | null>(null);
 
   // Parcours Ruul, point 8 : Décisions séparées Upwork | Ruul (onglet en haut de la page).
-  const idsRuul = useIdsRuul();
+  // 03/12 (Max) : + Mellow (hors US). `idsRuul` = les posteurs du Hub (Ruul US + Mellow) : même circuit (pas de contrat
+  // Upwork, cartes Hub, Kill par la désactivation Hub) ; le filtre de plateforme distingue Ruul et Mellow.
+  const idsRuulSeuls = useIdsRuul();
+  const idsMellow = useIdsMellow();
+  const idsRuul = React.useMemo(() => new Set([...idsRuulSeuls, ...idsMellow]), [idsRuulSeuls, idsMellow]);
   const plateforme = usePlateformeDecisions();
   const liste = React.useMemo(
-    () => (lu.data ?? []).filter((c) => !plateforme || plateformeDe(idsRuul, c.poster_id) === plateforme),
-    [lu.data, plateforme, idsRuul],
+    () => (lu.data ?? []).filter((c) => !plateforme || plateformeDe(idsRuulSeuls, c.poster_id, idsMellow) === plateforme),
+    [lu.data, plateforme, idsRuulSeuls, idsMellow],
   );
   // 21/11 (Max, point 5) : posteurs Ruul : absences (Away du X au Y), attente d'une réponse, compte jamais trouvé.
   const posteursRuul = React.useMemo(() => [...new Set(liste.filter((c) => idsRuul.has(c.poster_id)).map((c) => c.poster_id))].sort(), [liste, idsRuul]);
@@ -193,6 +209,9 @@ export function useSamedi(maintenant: Date) {
     if (impose) return impose;
     if (jamais(c)) return "kill_np";
     if (demandeCompte(c)) return "kill";
+    // 04/12 (Max) : la décision du moteur du vendredi (celle de Max sur la page du vendredi, sinon la proposition).
+    const m = moteur.get(c.compte_id);
+    if (m) return choixSamediDuMoteur(m.decision_finale);
     // « Kill Saturday » choisi jeudi : Kill & pay pré-sélectionné (Max valide toujours samedi).
     if (etats.data?.get(c.compte_id)?.kill_jeudi_at) return "kill";
     // 0464 : reporté 2 fois, No channel (et les autres raisons) : Kill & pay proposé.
@@ -247,7 +266,7 @@ export function useSamedi(maintenant: Date) {
   const libelleRaison = (r: RaisonSansPaie) => t(`autoOnglets.decisions.liste.samedi.sansPaie.raisons.${r}`);
   // 0464 : un posteur toujours montré sans compte dans la liste : sa carte, Kill proposé.
   const forcesSansCompte = [...(forces.data?.entries() ?? [])]
-    .filter(([p]) => !posteursMontres.has(p) && (!plateforme || plateformeDe(idsRuul, p) === plateforme))
+    .filter(([p]) => !posteursMontres.has(p) && (!plateforme || plateformeDe(idsRuulSeuls, p, idsMellow) === plateforme))
     .map(([p, f]) => ({ poster_id: p, forces: f, nom: couverture.data?.find((l) => l.poster_id === p)?.nom ?? null }));
   const [choixForces, setChoixForces] = React.useState<Record<string, "kill" | "rien">>({});
   const choixForceDe = (p: string) => choixForces[p] ?? "kill";

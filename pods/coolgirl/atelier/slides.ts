@@ -45,7 +45,7 @@ const STYLE: Record<"titre" | "texte" | "legende", Style> = {
 export type Effacement = "masque" | "rangs" | "lignes" | [number, number];
 export type Zone = {
   id: string;
-  type: "carte" | "titre" | "texte" | "legende" | "artura" | "masque" | "image" | "efface" | "flou";
+  type: "carte" | "carteC" | "titre" | "texte" | "legende" | "artura" | "masque" | "image" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide (1080 × 1350). Pour `carte` : sa carte blanche. */
   box: [number, number, number, number];
   /** Taille de départ (pour `carte` : celle des puces ; le titre en fait 1,63 fois). */
@@ -59,6 +59,12 @@ export type Zone = {
   pas?: number;
   /** Retouche (`masque`) : luminance au-dessus de laquelle un pixel est du texte (sinon calculée sur la zone) ; plus haut sur un fond clair. */
   seuil?: number;
+  /** `titre`, `texte`, `legende` : interlettrage (en fois la taille), mesuré sur ses slides (« well spoken » : -0,03). */
+  espace?: number;
+  /** `texte`, `legende` : aligné à gauche dans sa largeur de mise en page (son paragraphe de « practice speaking without filler words »). */
+  aligne?: "gauche";
+  /** `legende` : en Open Sans Bold Italic (ses catégories « cultural hobbies »). */
+  italique?: boolean;
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -83,7 +89,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["carte", "titre", "texte", "legende"]);
+const AVEC_TEXTE = new Set(["carte", "carteC", "titre", "texte", "legende"]);
 type Textes = Record<string, string>;
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 export function languesCompletes(post: Post): string[] {
@@ -100,7 +106,7 @@ export function languesCompletes(post: Post): string[] {
   );
 }
 /** La slide du conseil Artura (son logo), que l'OS marque `position_app: "artura"`. */
-export const estSlideApp = (s: Slide) => s.zones.some((z) => z.type === "artura" || (z.type === "carte" && z.artura));
+export const estSlideApp = (s: Slide) => s.zones.some((z) => z.type === "artura" || ((z.type === "carte" || z.type === "carteC") && z.artura));
 export function textesSlide(s: Slide, langue: string): string {
   const t = textes(s, langue);
   if (!t) return "";
@@ -434,6 +440,77 @@ async function carte(ctx: Ctx, z: Zone, texte: string, ou: string) {
   throw new Error(`${ou} : la carte « ${titre} » ne tient pas dans la slide, même réduite à 75 %`);
 }
 
+/**
+ * Sa carte blanche CENTRÉE (« things you should NEVER tell people », 26/02) : le titre en
+ * Playfair Display Bold, les puces « • » en Open Sans centrées (une ligne coupée continue sans
+ * puce), `> ` le conseil en Open Sans Bold. Mesures (taille t = ses puces, 36 px) : titre 1,39 t,
+ * interligne 1,39 t, haut → ligne de base du titre 2,53 t, titre → 1re puce 2,47 t, bas 2,3 t,
+ * coins de 2,5 t, fond #FDFDFD, texte noir. Même largeur et même haut que la sienne, plus haute si
+ * le texte l'exige (jamais plus petite : la sienne est entièrement recouverte).
+ */
+async function carteCentree(ctx: Ctx, z: Zone, texte: string, ou: string) {
+  const [x, y, l, h] = z.box;
+  const lignes = texte.split("\n").map((s) => s.trimEnd()).filter(Boolean);
+  const titre = lignes[0];
+  const logo = z.artura ? await image(LOGO_ARTURA) : null;
+  for (let t = z.taille ?? 36; t >= (z.taille ?? 36) * 0.75; t -= 0.5) {
+    const tt = t * 1.39, pas = t * 1.39, marge = t * 1.5;
+    const max = l - 2 * marge;
+    const out: { t: string; gras: boolean }[] = [];
+    for (const c of lignes.slice(1)) {
+      const conseil = c.startsWith("> ");
+      const s = conseil ? c.slice(2) : c.startsWith("- ") ? "• " + c.slice(2) : c;
+      police(ctx, conseil ? POLICE.legende : POLICE.texte, t);
+      let cur = "";
+      for (const mot of s.split(" ").filter(Boolean)) {
+        const essai = cur ? `${cur} ${mot}` : mot;
+        if (ctx.measureText(essai).width > max && cur) { out.push({ t: cur, gras: conseil }); cur = mot; }
+        else cur = essai;
+      }
+      out.push({ t: cur, gras: conseil });
+    }
+    police(ctx, POLICE.titreGras, tt);
+    const lg = logo ? tt * 1.25 : 0;
+    if (ctx.measureText(titre).width + (lg ? lg + t * 0.6 : 0) > max) continue;
+    const avantConseil = out.findIndex((o) => o.gras);
+    const hauteur = t * 2.53 + t * 2.47 + (out.length - 1) * pas + (avantConseil > 0 ? pas * 0.5 : 0) + t * 2.3;
+    const Hc = Math.max(h, Math.ceil(hauteur));
+    if (y + Hc > H - 20) continue;
+    ctx.fillStyle = "#FDFDFD";
+    rectArrondi(ctx, x, y, l, Hc, t * 2.5);
+    ctx.fill();
+    ctx.fillStyle = "#000000";
+    const cx = x + l / 2;
+    const base0 = y + t * 2.53;
+    police(ctx, POLICE.titreGras, tt);
+    const wt = ctx.measureText(titre).width;
+    const xt = cx - (wt + (lg ? lg + t * 0.6 : 0)) / 2;
+    ctx.fillText(titre, xt, base0);
+    if (logo) {
+      const lx = xt + wt + t * 0.6, ly = base0 - tt * 0.36 - lg / 2;
+      ctx.save();
+      rectArrondi(ctx, lx, ly, lg, lg, lg * 0.24);
+      ctx.clip();
+      ctx.drawImage(logo, lx, ly, lg, lg);
+      ctx.restore();
+      rectArrondi(ctx, lx, ly, lg, lg, lg * 0.24);
+      ctx.strokeStyle = "#E2E2E2";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    }
+    let yb = base0 + t * 2.47;
+    for (const [i, o] of out.entries()) {
+      if (i === avantConseil && i > 0) yb += pas * 0.5;
+      police(ctx, o.gras ? POLICE.legende : POLICE.texte, t);
+      ctx.fillStyle = "#000000";
+      ctx.fillText(o.t, cx - ctx.measureText(o.t).width / 2, yb);
+      yb += pas;
+    }
+    return;
+  }
+  throw new Error(`${ou} : la carte centrée « ${titre} » ne tient pas, même réduite à 75 %`);
+}
+
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
@@ -475,6 +552,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.restore();
       continue;
     }
+    if (z.type === "carteC") {
+      const texte = t[z.id];
+      if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la carte ${z.id}`);
+      await carteCentree(ctx, z, texte, `${ou} ${z.id}`);
+      continue;
+    }
     if (z.type === "carte") {
       const texte = t[z.id];
       if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la carte ${z.id}`);
@@ -489,7 +572,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}) };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
@@ -503,7 +586,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.shadowBlur = z.type === "titre" ? 10 : 6;
       ctx.shadowOffsetY = 1;
       ctx.fillStyle = "#FFFFFF";
-      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, x + (l - w) / 2)), base0 + i * pasL);
+      const gauche = z.aligne === "gauche" ? x + (l - lm) / 2 : x + (l - w) / 2;
+      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, gauche)), base0 + i * pasL);
       ctx.restore();
     }
     ctx.letterSpacing = "0px";

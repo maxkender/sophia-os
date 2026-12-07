@@ -15,8 +15,9 @@ import { lundiDe } from "@/features/moteur/semaines";
 /** Clé du filtre pour les posteurs sans aucun compte lancé. */
 export const COHORTE_PAS_DEMARRE = "pas-demarre";
 
-export type TriPosters = "phase" | "cohorte_recente" | "cohorte_ancienne" | "nom";
-export const TRIS_POSTERS: readonly TriPosters[] = ["phase", "cohorte_recente", "cohorte_ancienne", "nom"];
+/** 05/12 (Max) : « vues_desc » (du meilleur au pire, vues des 28 derniers jours) est le tri par défaut de la page Posters. */
+export type TriPosters = "vues_desc" | "vues_asc" | "phase" | "cohorte_recente" | "cohorte_ancienne" | "nom";
+export const TRIS_POSTERS: readonly TriPosters[] = ["vues_desc", "vues_asc", "phase", "cohorte_recente", "cohorte_ancienne", "nom"];
 
 /**
  * Lundi (AAAA-MM-JJ) de départ d'un compte : celui de son premier post prévu,

@@ -1,3 +1,4 @@
+import { NOM_PLATEFORME, plateformeDuCanal } from "@/features/ruul/canal";
 import { useQuery } from "@tanstack/react-query";
 import * as React from "react";
 
@@ -47,7 +48,7 @@ export function SuiviPosteurs({ slug }: { slug: string }) {
         <CardDescription>
           Pas vu {compte(["pas_vu"])} · vu {compte(["vu"])} · plus tard {compte(["plus_tard"])} · en cours {compte(["en_cours"])} · répondu{" "}
           {compte(["repondu", "bonus_ajoute", "bonus_paye"])} · bonus ajoutés {compte(["bonus_ajoute", "bonus_paye"])} (
-          {liste.reduce((s, l) => s + Number(l.bonus_montant ?? 0), 0)} $ / 150 $) · payés {compte(["bonus_paye"])}
+          {liste.reduce((s, l) => s + Number(l.bonus_montant ?? 0), 0)} $ ; plafonds : 150 $ vague 1, 90 $ vague 2) · payés {compte(["bonus_paye"])}
         </CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">
@@ -73,7 +74,7 @@ export function SuiviPosteurs({ slug }: { slug: string }) {
                 <tr key={l.poster_id} className="border-b last:border-0" data-testid="suivi-ligne">
                   <td className="py-1.5 pr-2 font-medium">{l.nom}</td>
                   <td className="py-1.5 pr-2">{l.comptes ?? "—"}</td>
-                  <td className="py-1.5 pr-2">{l.canal_paie === "ruul" ? "Ruul" : "Upwork"}</td>
+                  <td className="py-1.5 pr-2">{NOM_PLATEFORME[plateformeDuCanal(l.canal_paie)]}</td>
                   <td className="py-1.5 pr-2">{l.langue}</td>
                   <td className={cn("py-1.5 pr-2 font-medium", COULEUR[l.statut])} data-testid="suivi-statut">{LIBELLE_STATUT[l.statut]}</td>
                   <td className="py-1.5 pr-2 tabular-nums">{jjmm(l.vu_at)}</td>

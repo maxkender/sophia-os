@@ -17,6 +17,7 @@ Atala est en pause depuis le 29/11. Depuis le 01/12 (migration 0899), le label `
 - **Interdits** (`npm run livrer` les vérifie) : une promesse de kilos ou de délai, l'extrême (< 1200 kcal), le médical, une autre appli (Cal AI, MyFitnessPal, Yazio, Lifesum, Foodvisor, Sophia, Atala, Artura…), une formule de pub (download, essaie, lien en bio, gratuit / free, meilleure appli, abonnement), Calyra dans le titre ou la légende, Calyra hors de sa slide.
 - **Les 16 posts Atala** (bm-001 à bm-016, validés pour Atala) ont été refaits avec l'élément Calyra et **redéposés comme posts neufs** `bmc-001` à `bmc-016` le 01/12 (les plus vus d'abord). BLEO refusant une accroche déjà dans le label, les titres anglais de bmc-003 à bmc-016 sont neufs (« cardio habits ranked for optimal health »…). Leurs fichiers sont `posts/bmc-0XX.json` ; les versions Atala restent dans l'historique git.
 - La banque de photos Pinterest (#1927) n'est plus une priorité.
+- **Tout original neuf déclare `"type_bleo": "full_test"`** (05/12) : sinon `livrer` envoie la `source_url` du tube modèle, déjà prise par un autre contenu, et la validation automatique échoue en silence (`auto_erreur` : `contenus_source_url_uidx`). Avant de déposer, vérifie l'accroche (le titre anglais) avec `bleo_verifier_depot` : une accroche déjà dans le label est refusée.
 
 ## La mission
 
@@ -39,7 +40,7 @@ Atala est en pause depuis le 29/11. Depuis le 01/12 (migration 0899), le label `
 	- « S TIER » reste tel quel dans toutes les langues ; la jauge est traduite au rendu (CORTISOLO / KORTIZOL, BASSO-MEDIO-ALTO, ALACSONY-KÖZEPES-MAGAS, NIZAK-SREDNJI-VISOK) ; une ligne de couverture plus large que 1000 px est refusée par `npm run rendu` : raccourcis ;
 	- rattrapage d'un post déjà validé : `npm run livrer -- <id> --langues hu,sr,it --complement`.
 - Son ton : des affirmations tranchées, un vocabulaire « biologique » (cortisol, circadian rhythm, aerobic base), du pire au meilleur.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

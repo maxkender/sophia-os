@@ -1,9 +1,17 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
-import { MODELES_V2, motsInterdits, problemesModele, problemesTraduction, requeteModele } from "./whatsapp_modeles_v2.ts";
+import { MODELE_MELLOW_SETUP, MODELES_SLACK_V3, MODELES_V2, motsInterdits, SLACK_STABLE, problemesModele, problemesTraduction, requeteModele } from "./whatsapp_modeles_v2.ts";
 
-Deno.test("les 5 modèles v2 respectent les règles de Meta et les nôtres", () => {
-  assertEquals(MODELES_V2.length, 5);
+Deno.test("03/12 : le modèle Mellow respecte les règles, ne parle ni de Ruul ni d'Upwork, et n'est pas dans MODELES_V2", () => {
+  assertEquals(problemesModele(MODELE_MELLOW_SETUP), []);
+  assert(!/ruul|up\s?work/i.test(MODELE_MELLOW_SETUP.corps));
+  assert(/Mellow/.test(MODELE_MELLOW_SETUP.corps) && /every Monday/.test(MODELE_MELLOW_SETUP.corps));
+  assert(!MODELES_V2.some((m) => m.nom === MODELE_MELLOW_SETUP.nom));
+  assertEquals(MODELES_V2.length, 6);
+});
+
+Deno.test("les 6 modèles v2 (dont ruul_payment_schedule, 2/12) respectent les règles de Meta et les nôtres", () => {
+  assertEquals(MODELES_V2.length, 6);
   for (const m of MODELES_V2) assertEquals(problemesModele(m), [], m.nom);
 });
 
@@ -61,4 +69,17 @@ Deno.test("25/11 : une traduction garde les {{n}} dans le même ordre, les même
   assert(problemesTraduction(en, lien).includes("lien du bouton 1 changé"));
   const fin = { ...ok, corps: `${ok.corps} {{4}}` };
   assert(problemesTraduction(en, fin).includes("commence ou finit par une variable"));
+});
+
+Deno.test("05/12 : les modèles _v3 au bouton Slack stable, les approuvés inchangés", () => {
+  const avecSlack = MODELES_V2.filter((m) => m.boutons.some((b) => b.texte === "Join Slack"));
+  assertEquals(MODELES_SLACK_V3.map((m) => m.nom), avecSlack.map((m) => `${m.nom}_v3`));
+  for (const m of MODELES_SLACK_V3) {
+    assertEquals(problemesModele(m), []);
+    assertEquals(m.boutons.find((b) => b.texte === "Join Slack")?.url, SLACK_STABLE);
+    const source = avecSlack.find((x) => `${x.nom}_v3` === m.nom)!;
+    assertEquals(m.corps, source.corps);
+  }
+  // Les modèles déjà approuvés chez Meta gardent leur bouton d'origine.
+  for (const m of avecSlack) assert(m.boutons.some((b) => b.url.includes("sophia-system")));
 });

@@ -23,6 +23,7 @@ import {
   BonusPage,
   CandidatsRuulPage,
   RuulSuiviPage,
+  MellowPage,
   UpworkAAjouterPage,
   QualitePage,
   NeedsYouPage,
@@ -60,6 +61,7 @@ import { AdminPostersPage } from "@/pages/admin/AdminPostersPage";
 import { AdminBibliothequePage } from "@/pages/admin/AdminBibliothequePage";
 import { AdminUgcIaPage } from "@/pages/admin/AdminUgcIaPage";
 import { AdminMotionPage } from "@/pages/admin/AdminMotionPage";
+import { AdminVideosPage } from "@/pages/admin/AdminVideosPage";
 import { AdminReglagesPage } from "@/pages/admin/AdminReglagesPage";
 import { AdminRepartitionPage } from "@/pages/admin/AdminRepartitionPage";
 import { AdminChainePage } from "@/pages/admin/AdminChainePage";
@@ -87,6 +89,7 @@ import { AdminFichesPage } from "@/pages/admin/AdminFichesPage";
 import { AdminRelectureNativePage } from "@/pages/admin/AdminRelectureNativePage";
 import { AdminBleoPage } from "@/pages/admin/AdminBleoPage";
 import { AdminBleoPlanPage } from "@/pages/admin/AdminBleoPlanPage";
+import { AdminBleoTableauPage } from "@/pages/admin/AdminBleoTableauPage";
 import { AdminBleoFamillesPage } from "@/pages/admin/AdminBleoFamillesPage";
 import { AdminBleoFamillePage } from "@/pages/admin/AdminBleoFamillePage";
 import { AdminBleoReglagesPage } from "@/pages/admin/AdminBleoReglagesPage";
@@ -184,6 +187,8 @@ export function AppRouter() {
                 <Route path="/admin" element={<AdminPilotagePage />} />
               {/* 12/11 (Support propre) : le bot du support (tester, catalogue, tests, suivi), admin seulement. */}
               <Route path="/admin/bot" element={<PageBot />} />
+              {/* 03/12 (Max) : la paie Mellow (paiement réel derrière une confirmation), admin seulement. */}
+              <Route path="/admin/auto/mellow" element={<MellowPage />} />
               {/* 15/11 : les questionnaires (lien, réponses, pop-up ciblé), admin seulement. */}
               <Route path="/admin/questionnaires" element={<PageQuestionnaires />} />
               <Route path="/admin/minuit" element={<AdminMinuitPage />} />
@@ -208,6 +213,8 @@ export function AppRouter() {
               <Route path="/admin/ugc-ia" element={<AdminUgcIaPage />} />
               {/* 6/11 : Motion, vidéos explicatives en papier découpé dans chaque langue (moteur Claude Code), hors podz. */}
               <Route path="/admin/motion" element={<AdminMotionPage />} />
+              {/* 4/12 : vidéos « fond + texte » (0951), le texte d'une vidéo TikTok sur un fond monté ou fourni, même BLEO. */}
+              <Route path="/admin/videos" element={<AdminVideosPage />} />
               <Route path="/admin/tests" element={<AdminTestsPage />} />
               {/* 1/12 : le guide premier post en test, plein écran pour le téléphone (invisible aux posteurs). */}
               <Route path="/admin/tests/guide-premier-post" element={<GuidePremierPostTestPage />} />
@@ -224,6 +231,7 @@ export function AppRouter() {
               <Route path="/admin/labels" element={<AdminLabelsPage />} />
               {/* BLEO (docs/bleo.md), en lecture seule : la nuit, les plans, les familles, les podz. */}
               <Route path="/admin/bleo" element={<AdminBleoPage />} />
+              <Route path="/admin/bleo/tableau" element={<AdminBleoTableauPage />} />
               <Route path="/admin/bleo/plan" element={<AdminBleoPlanPage />} />
               <Route path="/admin/bleo/familles" element={<AdminBleoFamillesPage />} />
               <Route path="/admin/bleo/familles/:id" element={<AdminBleoFamillePage />} />

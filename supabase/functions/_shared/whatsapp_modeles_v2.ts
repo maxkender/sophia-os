@@ -2,10 +2,16 @@
  * 23/11 (Max) : les modèles WhatsApp v2, développés comme les emails de l'OS (étapes, Slack, Ruul, niche du warm-up,
  * vidéo). Textes validés par Max ; soumis à Meta par l'action soumettre_modeles_v2. Ils ne remplacent les anciens
  * dans les envois qu'avec l'OK de Max.
+ * 02/12 (Max) : plus « paid every Monday » (Ruul : minimum de 50 € par paiement) : modèles à soumettre de nouveau à Meta.
  */
 
 export const DASHBOARD_V2 = "https://sophia-marketing-orga.vercel.app";
-export const SLACK_V2 = "https://join.slack.com/t/sophia-system/shared_invite/zt-4hweboq01-NKLzgvGLbJMHBtoB7N0iBQ";
+/** 05/12 : le lien d'invitation Slack en dur, seulement en secours (l'ancien a expiré le 05/12). La source est le
+ * réglage slack_lien_invitation ; ce qu'on envoie aux posteurs est SLACK_STABLE, qui y redirige. */
+export const SLACK_V2 = "https://join.slack.com/t/vik-studio-system/shared_invite/zt-4jucnrfg0-hvctCQZdKD3rRNYLS~h4Ng";
+/** 05/12 : une adresse à nous, stable (vercel.json → join?slack=1 → 302 vers reglages.slack_lien_invitation). Un lien
+ * Slack expiré se répare en changeant le réglage, sans toucher aux emails ni aux modèles WhatsApp. */
+export const SLACK_STABLE = `https://sophia-marketing-orga.vercel.app/slack`;
 const VIDEO_EXEMPLE = "https://drive.google.com/file/d/vikstudios-guide/view";
 
 export interface BoutonUrl {
@@ -23,7 +29,9 @@ export interface ModeleV2 {
 }
 
 const DASH: BoutonUrl = { texte: "Open my dashboard", url: DASHBOARD_V2 };
-const SLACK: BoutonUrl = { texte: "Join Slack", url: SLACK_V2 };
+/** Le lien des modèles déjà APPROVED chez Meta (expiré) : MODELES_V2 le garde, pour rester identique à ce qui est approuvé. */
+const SLACK_V2_ANCIEN = "https://join.slack.com/t/sophia-system/shared_invite/zt-4hweboq01-NKLzgvGLbJMHBtoB7N0iBQ";
+const SLACK: BoutonUrl = { texte: "Join Slack", url: SLACK_V2_ANCIEN };
 
 export const MODELES_V2: ModeleV2[] = [
   {
@@ -37,7 +45,9 @@ export const MODELES_V2: ModeleV2[] = [
       "3. Click \"Start warmup\", follow at least 5 accounts and use TikTok normally for a few minutes a day.\n" +
       "4. Join our Slack (button below) with your personal email and your full name. That's where you get news, tips and help.\n\n" +
       "Watch our short video guide: {{5}}\n\n" +
-      "Payment: every Monday, through Ruul, for the week you posted. Finish your Ruul setup (ID + bank) so we can pay you.\n\n" +
+      "Payment: through Ruul. Your weekly rate doesn't change, but our payment provider requires a minimum of 50 € per payment, " +
+      "so you're paid as soon as your validated weeks add up to it (your dashboard shows the date). " +
+      "Finish your Ruul setup (ID + bank) so we can pay you.\n\n" +
       "Any question? Just reply to this message.",
     exemples: ["Ana", "Monday, December 1", "Sunday, November 30 at midnight (Paris time)", "ana.study", VIDEO_EXEMPLE],
     boutons: [DASH, SLACK],
@@ -64,7 +74,9 @@ export const MODELES_V2: ModeleV2[] = [
       "2. Create your account using your real name, as on your ID.\n" +
       "3. Verify your identity (ID + selfie).\n" +
       "4. Add your bank account.\n\n" +
-      "You're paid every Monday for the week you posted (Monday to Sunday). Until Ruul is ready, your payment waits, but you keep earning.\n\n" +
+      "Your weekly rate doesn't change. Because our payment provider requires a minimum of 50 € per payment, you're paid every few weeks: " +
+      "as soon as your validated weeks add up to the minimum. Your dashboard shows your next payment date and amount. " +
+      "Until Ruul is ready, your payment waits, but you keep earning.\n\n" +
       "Ruul technical issue? Contact Ruul support in their app. Other question? Reply here.",
     exemples: ["Ana"],
     boutons: [{ texte: "Finish my Ruul setup", url: `${DASHBOARD_V2}/ruul` }],
@@ -88,10 +100,83 @@ export const MODELES_V2: ModeleV2[] = [
       "3. Post them on TikTok as a photo carousel, with the caption and music shown.\n" +
       "4. Paste the link of each TikTok post on your dashboard.\n\n" +
       "Watch the short video to see how it works: {{2}}\n\n" +
-      "You're paid every Monday for the posts you published the week before, so post every day.\n\n" +
+      "You're paid for the posts you publish, so post every day. Your dashboard shows your next payment date.\n\n" +
       "Any question? Reply here or ask in Slack.",
     exemples: ["Ana", VIDEO_EXEMPLE],
     boutons: [DASH, SLACK],
+  },
+  {
+    // 2/12 (Max) : l'annonce du rythme de paiement Ruul (minimum 50 € par paiement), avec la date et le montant du
+    // prochain paiement du posteur. Envoyée seulement à qui a donné son accord WhatsApp.
+    nom: "ruul_payment_schedule",
+    variables: ["prénom", "semaines", "date du prochain paiement", "montant"],
+    corps: "Hi {{1}}, a change to how you are paid.\n\n" +
+      "Our payment provider (Ruul) requires a minimum of 50 € per payment. Your weekly rate does not change, but from now on you are paid every {{2}} weeks, once your validated weeks add up to the minimum.\n\n" +
+      "Your next payment: {{3}}, about ${{4}} (if all your weeks until then are validated).\n\n" +
+      "Weeks that are not validated are not paid, as before. With a 2nd account, you are paid more often. Your dashboard shows each week and your next payment.",
+    exemples: ["Ana", "6", "Monday, January 11", "60"],
+    boutons: [DASH],
+  },
+];
+
+/**
+ * 03/12 (Max) : Mellow remplace Ruul (sauf aux États-Unis, qui restent sur Ruul). Le modèle de mise en place du compte
+ * Mellow, à part de MODELES_V2 : soumettre_modeles_v2 ne le soumet pas. Il ne part à Meta qu'avec l'annonce, sur
+ * l'OK de Max. Jamais Ruul ni Upwork dedans (le posteur Mellow n'a plus à y penser).
+ */
+export const MODELE_MELLOW_SETUP: ModeleV2 = {
+  nom: "mellow_payment_setup",
+  variables: ["prénom", "email de l'invitation Mellow", "prochaine étape (anglais)"],
+  corps: "Hi {{1}}, we're moving our payments to Mellow. Sorry for the extra step: it works the same way, and you're still paid every Monday.\n\n" +
+    "You got an invitation from Mellow at {{2}} (check your spam). Your next step: {{3}}\n\n" +
+    "The whole setup takes about 10 minutes:\n" +
+    "1. Open the Mellow invitation and create your account with the email already filled in.\n" +
+    "2. Tasks tab, \"Complete Sign Up\": your details, phone (SMS code), tax residence and tax number, address.\n" +
+    "3. Only if Mellow asks: verify your identity.\n" +
+    "4. Finances: add a Visa or Mastercard debit card in EUR or USD (not Maestro, UnionPay or Payoneer).\n\n" +
+    "Weeks you've already validated are kept. Any question? Just reply to this message.",
+  exemples: ["Ana", "ana@example.com", "in Mellow, add your Visa or Mastercard debit card."],
+  boutons: [DASH],
+};
+
+/**
+ * 04/12 (Max, « relances cohérentes ») : les modèles des relances v2 (relances_v2.ts, MODELE_V2), à part de
+ * MODELES_V2 : soumettre_modeles_v2 ne les soumet pas ; l'action soumettre_modeles_relances_v2 le fait, sur l'OK de
+ * Max. Tant qu'un modèle n'est pas APPROVED, la relance part sans WhatsApp (email et canal habituel seulement).
+ * Variables : le prénom, puis une ligne (le texte complet part par email).
+ */
+export const MODELES_RELANCES_V2: ModeleV2[] = [
+  {
+    nom: "start_tomorrow",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, a quick note from the Vik Studios team: {{2}}.\n\n" +
+      "Tomorrow morning, your first posts will be waiting for you on your dashboard (button below). Any question? Reply here.",
+    exemples: ["Ana", "you start posting tomorrow. Still missing: click \"Start warmup\" on your dashboard"],
+    boutons: [DASH],
+  },
+  {
+    nom: "start_today_first_post",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, {{2}}\n\n" +
+      "Download the slides, post them on TikTok with the caption shown, then paste the link of your post on your dashboard. Any question? Reply here.",
+    exemples: ["Ana", `today is your first posting day, your first post is ready: ${DASHBOARD_V2}/posts/0000`],
+    boutons: [DASH],
+  },
+  {
+    nom: "post_not_done_today",
+    variables: ["prénom", "ligne (anglais)"],
+    corps: "Hi {{1}}, {{2}}\n\n" +
+      "Post it on TikTok, then paste the link on your dashboard. You're paid for the posts you publish. Something blocking you? Reply here.",
+    exemples: ["Ana", `you haven't posted today's post yet, it's still time: ${DASHBOARD_V2}/posts/0000`],
+    boutons: [DASH],
+  },
+  {
+    nom: "next_step_reminder",
+    variables: ["prénom", "prochaine étape (anglais)"],
+    corps: "Hi {{1}}, a quick reminder from the Vik Studios team. Your next step: {{2}}.\n\n" +
+      "Everything you need is on your dashboard (button below). Something blocking you? Reply here.",
+    exemples: ["Ana", "click \"Start warmup\" on your dashboard"],
+    boutons: [DASH],
   },
 ];
 
@@ -180,3 +265,12 @@ export function requeteModele(m: ModeleV2, langue = "en", categorie = "UTILITY")
     ],
   };
 }
+
+/**
+ * 05/12 : les modèles anglais de MODELES_V2 qui ont le bouton « Join Slack » (lien d'invitation écrit en dur chez Meta,
+ * expiré le 05/12), en copie « _v3 » dont le bouton pointe vers SLACK_STABLE. À soumettre à Meta seulement avec l'OK de
+ * Max (action soumettre_modeles_slack_v3) ; les envois ne passent sur _v3 qu'une fois APPROVED (changement de code).
+ */
+export const MODELES_SLACK_V3: ModeleV2[] = MODELES_V2
+  .filter((m) => m.boutons.some((b) => b.url === SLACK_V2_ANCIEN || b.url === SLACK_V2))
+  .map((m) => ({ ...m, nom: `${m.nom}_v3`, boutons: m.boutons.map((b) => (b.texte === "Join Slack" ? { ...b, url: SLACK_STABLE } : b)) }));

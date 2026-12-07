@@ -16,22 +16,28 @@ export function lundiEnClair(lundi: string): string {
  * TikTok sont payés ensemble, sur son compte Ruul actuel. Dit dans chaque message de doublement Ruul.
  */
 export const PAIE_RUUL_DEUX_COMPTES =
-  "You are paid for both accounts in the same place, your current Ruul account: no new Ruul account or verification needed.";
+  "You are paid for both accounts in the same place, your current Ruul account: no new Ruul account or verification needed. " +
+  // 02/12 (Max) : minimum de 50 € par paiement chez Ruul : avec 2 comptes, le minimum est atteint plus vite.
+  "With 2 accounts, your validated weeks reach our payment provider's 50 € minimum faster, so you are paid more often.";
 
-const ruul = (canal: string | null | undefined) => (canal === "ruul" ? ` ${PAIE_RUUL_DEUX_COMPTES}` : "");
+/** 03/12 (Max) : un posteur Mellow : un seul compte Mellow pour les deux comptes TikTok (jamais Ruul). */
+export const PAIE_MELLOW_DEUX_COMPTES = "You're paid for both TikTok accounts on your one Mellow account: no second Mellow account is needed.";
+
+const ruul = (canal: string | null | undefined) =>
+  canal === "ruul" ? ` ${PAIE_RUUL_DEUX_COMPTES}` : canal === "mellow" ? ` ${PAIE_MELLOW_DEUX_COMPTES}` : "";
 
 const montant = (n: number) => (Math.round(n * 100) / 100).toString();
 
 /** La proposition (Upwork : « reply YES here » ; Ruul : « reply YES to this email »). */
 export function texteOffreDouble(o: {
-  prenom: string | null; handle: string | null; tarif: number | null; lundi: string; canal: "upwork" | "ruul";
+  prenom: string | null; handle: string | null; tarif: number | null; lundi: string; canal: "upwork" | "ruul" | "mellow";
 }): string {
   const compte = o.handle ? `@${o.handle.replace(/^@/, "")}` : "your account";
   // 21/11 : jamais le nom interne du label (jargon) dans un message au posteur.
   const paie = o.tarif && o.tarif > 0
     ? `Same work on it, and your weekly pay goes from ${montant(o.tarif)} $ to ${montant(2 * o.tarif)} $.`
     : "Same work on it, and you're paid for 2 accounts.";
-  const repondre = o.canal === "ruul" ? "reply YES to this email" : "reply YES here";
+  const repondre = o.canal === "ruul" || o.canal === "mellow" ?"reply YES to this email" : "reply YES here";
   return `Hi ${o.prenom?.trim() || "there"}, ${compte} is doing great. Would you like to manage a 2nd TikTok account? ${paie} ` +
     `To accept, ${repondre} or click "Accept" on your dashboard before Sunday 23:59 (Paris time). ` +
     `The 2nd account does its warm-up until Sunday and starts posting on ${lundiEnClair(o.lundi)}.${ruul(o.canal)}`;

@@ -109,8 +109,8 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
             {recalculer.error && <span className="text-xs text-destructive">{(recalculer.error as Error).message}</span>}
           </div>
 
-          {/* 23/11 (Max) : le plan de paie W47 (libérer, fermer, Grok, kills), le récap et les contrats ouverts sans posteur. */}
-          {!simulation && <PlanPaie />}
+          {/* 07/12 (Max : « je vois pas les boutons ») : la paie bloquée de la semaine passe en premier ; l'ancien plan W47
+              (libérer, fermer, Grok, kills, contrats ouverts sans posteur) reste là, replié, sous la liste. */}
           {!simulation && <RattrapagePaie />}
           {/* 20/11 (Max) : les bonus du questionnaire « top posters ». */}
           {!simulation && <BonusQuestionnairePaie />}
@@ -118,6 +118,15 @@ export function PagePaie({ apres }: { apres?: React.ReactNode }) {
           {!simulation && <ListeAFinancer />}
 
           <ListePaie semaine={semaine} simulation={simulation} />
+
+          {!simulation && (
+            <details className="rounded-xl border px-4 py-3" data-testid="plan-w47-replie">
+              <summary className="cursor-pointer text-sm font-medium">Plan W47 (consignes du 23/11) : ancien, replié</summary>
+              <div className="pt-3">
+                <PlanPaie />
+              </div>
+            </details>
+          )}
 
           {apres}
         </>

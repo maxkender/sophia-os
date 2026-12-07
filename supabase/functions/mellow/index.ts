@@ -479,6 +479,23 @@ async function relances(corps: Record<string, unknown>) {
       bilan.ignores["temps écoulé : au prochain passage"] = (bilan.ignores["temps écoulé : au prochain passage"] ?? 0) + 1;
       continue;
     }
+    // 07/12 (Max : « pas de relances inutiles ») : la synchro générale ne passe qu'une fois par heure ; juste avant
+    // l'email, l'état est relu chez Mellow pour ce posteur (comme poster_sync). Déjà prêt ou plus loin : rien ne part.
+    // Relecture impossible : rien ne part non plus (relancé au passage suivant), jamais sur un état peut-être périmé.
+    if (executer) {
+      const frais = await etatFraisRelance(s.poster_id);
+      if (!frais) {
+        bilan.ignores["statut Mellow pas relu : au prochain passage"] = (bilan.ignores["statut Mellow pas relu : au prochain passage"] ?? 0) + 1;
+        continue;
+      }
+      Object.assign(e, frais);
+      const d2 = decisionRelanceMellow(e, maintenant);
+      if (!d2.envoyer || d2.etape !== d.etape) {
+        const raison = d2.envoyer ? "étape avancée depuis la synchro : pas de relance aujourd'hui" : `relu chez Mellow : ${d2.raison}`;
+        bilan.ignores[raison] = (bilan.ignores[raison] ?? 0) + 1;
+        continue;
+      }
+    }
     const mail = emailRelanceMellow(e, d.numero);
     if (!executer) {
       if (bilan.apercu.length < 10) bilan.apercu.push({ poster_id: s.poster_id, etape: d.etape, numero: d.numero, ...mail });
@@ -632,6 +649,29 @@ async function posterSync(corps: Record<string, unknown>) {
   const { error: e2 } = await supabase.from("mellow_posteurs").update(ligne).eq("poster_id", posterId);
   if (e2) throw new Error(e2.message);
   return { ok: true, trouve: true, simulation: false, email: suivi.email, avant, apres: ligne, lien_inscription };
+}
+
+/**
+ * 07/12 : l'état Mellow d'un posteur relu à l'instant (poster_sync, écrit dans mellow_posteurs), pour la relance.
+ * null si la relecture échoue ou si le freelance est lié à un autre profil : la relance attend. Absent de l'équipe
+ * Mellow (pas encore inscrit, réponse claire de Mellow) : rien de plus frais à lire, l'état noté reste valable ({}).
+ */
+async function etatFraisRelance(posterId: string): Promise<Partial<EtatRelanceMellow> | null> {
+  try {
+    const r = await posterSync({ poster_id: posterId, executer: true }) as { ok?: boolean; trouve?: boolean; apres?: Record<string, unknown> };
+    if (r.ok && r.trouve === false) return {};
+    if (!r.ok || !r.trouve || !r.apres) return null;
+    const a = r.apres;
+    return {
+      inscrit: a.inscrit === true, profil_complet: a.profil_complet === true, pret: a.pret === true,
+      ...(typeof a.verifie === "boolean" ? { verifie: a.verifie } : {}),
+      ...(typeof a.contrat_signe === "boolean" ? { contrat_signe: a.contrat_signe } : {}),
+      ...(typeof a.carte === "boolean" ? { carte: a.carte } : {}),
+      ...(typeof a.moyen_paiement === "boolean" ? { moyen_paiement: a.moyen_paiement } : {}),
+    };
+  } catch {
+    return null;
+  }
 }
 
 async function annonce(corps: Record<string, unknown>) {

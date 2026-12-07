@@ -31,12 +31,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_02a00945.jpg",
+      "source": "sources/os_009e8c17.jpg",
       "boite": [
        0,
-       0,
-       2368,
-       1760
+       500,
+       1760,
+       1350
       ]
      }
     }
@@ -314,7 +314,7 @@
       "constant stimulation"
      ],
      "fr": "apprendre construit [[la patience]], [[la concentration]] et la capacité à tenir [[sans stimulation constante]]",
-     "texte": "learning builds [[patience]], [[focus]], and the ability to keep going [[without constant stimulation]]"
+     "texte": "learning builds [[patience,]] [[focus]], and the ability to keep going [[without constant stimulation]]"
     },
     "T4": {
      "en": [
@@ -324,7 +324,7 @@
       "until i read for 20 minutes"
      ],
      "fr": "mes 5 min du jour sur [[l'appli Sophia]] : pourquoi la renaissance est née en italie. bien plus fun que mon feed",
-     "texte": "today's 5 min on [[the Sophia app]] was why the renaissance began in italy. way more fun than my feed"
+     "texte": "today's 5 min on [[the Sophia app]] was why the renaissance began in italy. way better than my feed"
     },
     "T5": {
      "en": [

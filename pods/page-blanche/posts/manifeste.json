@@ -2108,7 +2108,8 @@
     "id": "7354423336196933649",
     "url_tiktok": "https://www.tiktok.com/music/x-7354423336196933649"
    },
-   "statut": "nouveau"
+   "statut": "rendu_fr",
+   "notes": "cta B"
   },
   {
    "post_id": "original-048",
@@ -10213,6 +10214,33 @@
    },
    "statut": "rendu_fr",
    "notes": "cta A"
+  },
+  {
+   "post_id": "var-dates-5",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#ideesdate #sortieadeux #rendezvous",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7694778035337235744_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7699523873712164128_4",
+    "5": "7712142199261154582_6",
+    "6": "7710658274160430358_6"
+   },
+   "notes": "declinaison G1 de original-116, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "3371bc98-b353-46d8-a7cb-e169aeac4cdf"
   }
  ]
 }

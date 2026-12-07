@@ -1,6 +1,6 @@
 // Usage : npm run livrer -- <id> [--langues en] [--complement] [--essai <dossier>]
 //
-// Rend l'original posts/<id>.json dans les langues du podz (`LANGUES` : les 14 du palier 2)
+// Rend l'original posts/<id>.json dans les langues du podz (`LANGUES` : 19 langues depuis le 7/12)
 // et le DÉPOSE dans la file de validation de l'OS (fonction Edge `pods`,
 // action `deposer`). Un deck incomplet arrête la livraison : chaque compte du
 // label poste dans une seule langue, un post sans la sienne le laisserait à sec.

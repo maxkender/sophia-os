@@ -1,0 +1,362 @@
+{
+ "id": "iv-019",
+ "theme": "cuaderno",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33100,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender NADA?"
+ },
+ "titre": {
+  "es": "¿Cansado de estudiar y no aprender NADA?",
+  "en": "Tired of studying and learning NOTHING?",
+  "sr": "Dosadilo ti je da učiš, a ništa NE NAUČIŠ?",
+  "hu": "Tanulsz, de SEMMI sem marad meg?",
+  "it": "Stanco di studiare e non imparare NIENTE?",
+  "ro": "Te-ai săturat să înveți și să nu rămână NIMIC?",
+  "de": "Du lernst und lernst, aber NICHTS bleibt hängen?"
+ },
+ "legendes": {
+  "es": "Tres técnicas para que lo que estudias se quede contigo 📚✨ #estudiar #tecnicasdeestudio #estudiante #aprende #fyp",
+  "en": "Three techniques so what you study actually sticks 📚✨ #study #studytips #student #learning #fyp",
+  "sr": "Tri tehnike da ti naučeno ostane u glavi 📚✨ #učenje #savetizaučenje #student #znanje #fyp",
+  "hu": "Három technika, hogy megmaradjon, amit tanulsz 📚✨ #tanulás #tanulásitippek #diák #tudás #fyp",
+  "it": "Tre tecniche perché quello che studi resti 📚✨ #studio #metodidistudio #studente #imparare #fyp",
+  "ro": "Trei tehnici ca să rămână ce înveți 📚✨ #invatare #sfaturidestudiu #student #scoala #fyp",
+  "de": "Drei Techniken, damit Gelerntes hängen bleibt 📚✨ #lernen #lerntipps #studium #schule #fyp"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7243646148347054854"
+ },
+ "notes": "Remake (règle du 6/12) de son post prouvé du 16/8 (33,1 k vues) « ¿cansado de estudiar y no aprender NADA? » (3 techniques d’étude) : son accroche et sa promesse, nos techniques à nous, jamais les siennes (sommeil, méthode Feynman, active recall). Mind maps ; regarder une œuvre avec Artura (point 2, logo au rendu) ; l’apprentissage entrelacé (interleaving : Rohrer & Taylor 2007, « The shuffling of mathematics problems improves learning », Instructional Science). 7 langues traduites à la main (7/12).",
+ "oeuvres": {
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/diderot.png": {
+   "musee": "The Met",
+   "id": "205719",
+   "titre": "Denis Diderot (1713–1784)",
+   "artiste": "Jean Antoine Houdon",
+   "date": "1773",
+   "url": "https://www.metmuseum.org/art/collection/search/205719"
+  },
+  "images/objets/vase-tulipes.png": {
+   "musee": "The Met",
+   "id": "201790",
+   "titre": "Tulip vase from a garniture",
+   "artiste": "Vienna",
+   "date": "ca. 1725",
+   "url": "https://www.metmuseum.org/art/collection/search/201790"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  },
+  "images/oeuvres/rembrandt-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "437397",
+   "titre": "Self-Portrait",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1660",
+   "url": "https://www.metmuseum.org/art/collection/search/437397"
+  },
+  "images/objets/cage-oiseau.png": {
+   "musee": "The Met",
+   "id": "41997",
+   "titre": "Bird cage with hook",
+   "artiste": "",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/41997"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 820,
+     "y": 50,
+     "l": 170,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/diderot.png",
+     "x": 60,
+     "y": 930,
+     "l": 240
+    },
+    {
+     "image": "images/objets/vase-tulipes.png",
+     "x": 700,
+     "y": 1010,
+     "l": 300,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Cansado de",
+     "estudiar y no",
+     "aprender NADA?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Tired of studying",
+     "and learning",
+     "NOTHING?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Dosadilo ti je",
+     "da učiš, a ništa",
+     "NE NAUČIŠ?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Tanulsz, de",
+     "SEMMI sem",
+     "marad meg?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Stanco di",
+     "studiare e non",
+     "imparare NIENTE?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Te-ai săturat să",
+     "înveți și să nu",
+     "rămână NIMIC?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Du lernst und",
+     "lernst, aber NICHTS",
+     "bleibt hängen?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 90,
+     "y": 850,
+     "l": 280,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Mapas mentales",
+    "texte": "Pon el tema en el centro y ramifica las ideas con palabras clave",
+    "encadre": "Ver cómo se **conectan** las ideas te ayuda a entender el tema, no solo a memorizarlo"
+   },
+   "en": {
+    "titre": "Mind maps",
+    "texte": "Put the topic in the middle and branch out the ideas with keywords",
+    "encadre": "Seeing how ideas **connect** helps you understand the topic, not just memorise it"
+   },
+   "sr": {
+    "titre": "Mentalne mape",
+    "texte": "Stavi temu u centar i granaj ideje ključnim rečima",
+    "encadre": "Kad vidiš kako se ideje **povezuju**, razumeš temu, a ne samo da je pamtiš"
+   },
+   "hu": {
+    "titre": "Gondolattérkép",
+    "texte": "Írd középre a témát, és ágaztasd el az ötleteket kulcsszavakkal",
+    "encadre": "Ha látod, hogyan **kapcsolódnak** az ötletek, megérted a témát, nem csak bemagolod"
+   },
+   "it": {
+    "titre": "Mappe mentali",
+    "texte": "Metti l'argomento al centro e dirama le idee con parole chiave",
+    "encadre": "Vedere come le idee si **collegano** ti aiuta a capire l'argomento, non solo a memorizzarlo"
+   },
+   "ro": {
+    "titre": "Hărți mentale",
+    "texte": "Pune subiectul în centru și ramifică ideile cu cuvinte-cheie",
+    "encadre": "Când vezi cum se **leagă** ideile, înțelegi subiectul, nu doar îl memorezi"
+   },
+   "de": {
+    "titre": "Mindmaps",
+    "texte": "Schreib das Thema in die Mitte und verzweige die Ideen mit Stichwörtern",
+    "encadre": "Wer sieht, wie Ideen **zusammenhängen**, versteht das Thema, statt es nur auswendig zu lernen"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/rembrandt-autoportrait.jpg",
+     "x": 60,
+     "y": 800,
+     "l": 300,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 310,
+     "y": 1160,
+     "l": 140
+    }
+   ],
+   "es": {
+    "titre": "Entrena tu mirada",
+    "texte": "Mira una obra dos minutos y anota tres detalles",
+    "encadre": "Con **Artura** miras una obra al día con calma y aprendes su historia: te acostumbras a fijarte en los **detalles**"
+   },
+   "en": {
+    "titre": "Train your eye",
+    "texte": "Look at an artwork for two minutes and note three details",
+    "encadre": "With **Artura** you look at one artwork a day calmly and learn its story: you get used to noticing **details**"
+   },
+   "sr": {
+    "titre": "Vežbaj pogled",
+    "texte": "Gledaj jedno delo dva minuta i zapiši tri detalja",
+    "encadre": "U aplikaciji **Artura** svaki dan mirno gledaš jedno delo i učiš njegovu priču: navikneš se da primećuješ **detalje**"
+   },
+   "hu": {
+    "titre": "Edzd a szemed",
+    "texte": "Nézz egy művet két percig, és írj fel három részletet",
+    "encadre": "Az **Artura** appban naponta nyugodtan megnézel egy művet: így megtanulod észrevenni a **részleteket**"
+   },
+   "it": {
+    "titre": "Allena lo sguardo",
+    "texte": "Guarda un'opera per due minuti e annota tre dettagli",
+    "encadre": "Con **Artura** guardi un'opera al giorno con calma e ne impari la storia: ti abitui a notare i **dettagli**"
+   },
+   "ro": {
+    "titre": "Antrenează-ți privirea",
+    "texte": "Privește o operă două minute și notează trei detalii",
+    "encadre": "Cu **Artura** privești în fiecare zi o operă, pe îndelete, și îi afli povestea: te obișnuiești să observi **detaliile**"
+   },
+   "de": {
+    "titre": "Schul deinen Blick",
+    "texte": "Schau dir zwei Minuten ein Kunstwerk an und notier drei Details",
+    "encadre": "Mit **Artura** betrachtest du jeden Tag in Ruhe ein Werk und lernst seine Geschichte: So achtest du mehr auf **Details**"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/cage-oiseau.png",
+     "x": 80,
+     "y": 860,
+     "l": 300,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Intercala temas",
+    "texte": "En vez de tres horas de lo mismo, alterna dos o tres temas por bloques",
+    "encadre": "Cambiar de tema obliga a tu memoria a **recuperar** cada idea, y así se queda mejor"
+   },
+   "en": {
+    "titre": "Mix your topics",
+    "texte": "Instead of three hours of the same thing, alternate two or three topics in blocks",
+    "encadre": "Switching topics makes your memory **retrieve** each idea, so it sticks better"
+   },
+   "sr": {
+    "titre": "Smenjuj teme",
+    "texte": "Umesto tri sata istog, smenjuj dve ili tri teme u blokovima",
+    "encadre": "Kad menjaš temu, pamćenje mora da **prizove** svaku ideju, pa je bolje zadržiš"
+   },
+   "hu": {
+    "titre": "Váltogasd a témákat",
+    "texte": "Három óra egyforma helyett váltogass két-három témát blokkokban",
+    "encadre": "Ha témát váltasz, a memóriádnak **elő kell hívnia** minden gondolatot, így jobban megmarad"
+   },
+   "it": {
+    "titre": "Alterna gli argomenti",
+    "texte": "Invece di tre ore sulla stessa cosa, alterna due o tre argomenti a blocchi",
+    "encadre": "Cambiare argomento costringe la memoria a **richiamare** ogni idea, e così resta meglio"
+   },
+   "ro": {
+    "titre": "Alternează temele",
+    "texte": "În loc de trei ore din același lucru, alternează două-trei teme pe blocuri",
+    "encadre": "Când schimbi tema, memoria trebuie să **recupereze** fiecare idee și așa o reții mai bine"
+   },
+   "de": {
+    "titre": "Themen mischen",
+    "texte": "Statt drei Stunden dasselbe: Wechsle zwei oder drei Themen in Blöcken ab",
+    "encadre": "Ein Themenwechsel zwingt dein Gedächtnis, jede Idee **abzurufen**, so bleibt sie besser hängen"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 770,
+     "y": 720,
+     "l": 210,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Aprender también es saber cómo estudiar"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Learning also means knowing how to study"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Učenje je i znati kako učiti"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A tanuláshoz az is kell, hogy tudd, hogyan tanulj"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Imparare è anche sapere come studiare"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "A învăța înseamnă și a ști cum să înveți"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lernen heißt auch zu wissen, wie man lernt"
+    ]
+   }
+  }
+ ]
+}

@@ -17,6 +17,8 @@
 // Ses posts « notes » (« You will NOT get abs until you understand this », 04/12) :
 // DM Sans 400 et 700 (ses notes iPhone, ses planches d'anatomie), TikTok Sans 600
 // (le texte de sa couverture photo).
+// Ses posts « exercices » sur fond blanc (« MAKE LEGS & GLUTES YOUR NEXT FOCUS », 06/12) :
+// Anton (ses titres), Roboto Condensed 600 et 700 (ses annotations, ses pastilles).
 
 import { GlobalFonts } from "@napi-rs/canvas";
 import { join } from "node:path";
@@ -40,6 +42,9 @@ export const POLICE = {
   notes: "FG DM Sans",
   notesGras: "FG DM Sans Bold",
   tiktok: "FG TikTok Sans SemiBold",
+  anton: "FG Anton",
+  cond: "FG Roboto Condensed Bold",
+  condDemi: "FG Roboto Condensed SemiBold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -57,3 +62,6 @@ GlobalFonts.registerFromPath(join(DOSSIER, "Inter-700.ttf"), POLICE.sansGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-400.ttf"), POLICE.notes);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-700.ttf"), POLICE.notesGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-600.ttf"), POLICE.tiktok);
+GlobalFonts.registerFromPath(join(DOSSIER, "Anton-400.ttf"), POLICE.anton);
+GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-700.ttf"), POLICE.cond);
+GlobalFonts.registerFromPath(join(DOSSIER, "RobotoCondensed-600.ttf"), POLICE.condDemi);

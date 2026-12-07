@@ -606,7 +606,16 @@
     "id": "7693961144901323533",
     "titre": "original sound",
     "auteur": "!"
-   }
+   },
+   "refait": "mc-031",
+   "slides_reprenables": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
   },
   {
    "rang": 30,
@@ -622,7 +631,15 @@
     "id": "7229539815292487681",
     "titre": "Kinda Like It That Way",
     "auteur": "Snow Strippers"
-   }
+   },
+   "refait": "mc-032",
+   "slides_reprenables": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   {
    "id": "7687613720377216278",
@@ -950,5 +967,6 @@
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
   "releve_complet_le": "2026-12-06"
- }
+ },
+ "note_remakes_07_12": "Règle du 6/12 (remakes des posts prouvés d'abord) : la liste de npm run boite commence par ses posts de manipulation (7703262649676516611, 7696974279384075542, 7702878583785639190, 7698090752676482326, 7705073697966640406, 7697657131415129347, 7696118667158850838) ; on les saute (AGENT.md, « jamais la manipulation ») et on prend les suivants."
 }

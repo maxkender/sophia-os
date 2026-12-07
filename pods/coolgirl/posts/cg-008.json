@@ -1,0 +1,333 @@
+{
+ "id": "cg-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+  "vues": 274400,
+  "publie_le": "2026-02-26",
+  "accroche": "things you should NEVER tell people"
+ },
+ "titre": {
+  "en": "things you should NEVER tell people",
+  "hu": "dolgok, amiket SOHA ne mondj el másoknak",
+  "sr": "stvari koje NIKADA ne treba da kažeš ljudima",
+  "it": "cose che non dovresti MAI dire alle persone",
+  "ro": "ce să NU le spui NICIODATĂ oamenilor",
+  "pt-BR": "coisas que você NUNCA deve contar às pessoas",
+  "tr": "insanlara ASLA söylememen gerekenler"
+ },
+ "legendes": {
+  "en": "some things are better kept to yourself 🤍\n\n#psychology #secrets #girlsgirl #itgirl #selfrespect",
+  "hu": "vannak dolgok, amiket jobb megtartani magadnak 🤍\n\n#pszichológia #titkok #itgirl #önbecsülés #határok",
+  "sr": "neke stvari je bolje zadržati za sebe 🤍\n\n#psihologija #tajne #itgirl #samopoštovanje #granice",
+  "it": "certe cose è meglio tenerle per sé 🤍\n\n#psicologia #segreti #itgirl #amorproprio #confini",
+  "ro": "unele lucruri e mai bine să le păstrezi pentru tine 🤍\n\n#psihologie #secrete #itgirl #respectdesine #limite",
+  "pt-BR": "algumas coisas é melhor guardar pra você 🤍\n\n#psicologia #segredos #itgirl #amorproprio #limites",
+  "tr": "bazı şeyleri kendine saklamak daha iyi 🤍\n\n#psikoloji #sırlar #itgirl #özsaygı #sınırlar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7476090514073455362"
+ },
+ "notes": "Remake d'un post prouvé (règle du 6/12 : la liste « Posts prouvés à refaire » de npm run boite) : « things you should NEVER tell people » (26/02, 274 k vues, 6 slides) refait SANS IA : ses photos au pixel près (images/source/7611172797401894166), son titre de couverture (Playfair Display Bold) effacé par retouche et réécrit, ses cinq cartes blanches centrées redessinées par-dessus les siennes (nouvelle zone `carteC` : Playfair Display Bold et Open Sans, ses mesures) dans les 7 langues. Slide 5 (carte « psychological », la photo d'un atelier de peinture) : le conseil Artura ajouté en gras sous ses points (« parle plutôt de ce qui vaut d'être partagé : an app like Artura… ») et le LOGO d'Artura à droite du titre ; jamais une capture. Pixellisés : le logo Apple du portable (slide 2), le sac « CAFE ERCOU », le gobelet et la carte du café (slide 5). Aucune célébrité reconnue au zoom.",
+ "images": {
+  "images/source/7611172797401894166/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 1
+  },
+  "images/source/7611172797401894166/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 2
+  },
+  "images/source/7611172797401894166/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 3
+  },
+  "images/source/7611172797401894166/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 4
+  },
+  "images/source/7611172797401894166/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 5
+  },
+  "images/source/7611172797401894166/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611172797401894166",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7611172797401894166/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "box": [
+      255,
+      590,
+      570,
+      180
+     ],
+     "taille": 70,
+     "pas": 1.37,
+     "largeur": 600
+    }
+   ],
+   "en": {
+    "t": "things you should\nNEVER tell people"
+   },
+   "hu": {
+    "t": "dolgok, amiket SOHA\nne mondj el másoknak"
+   },
+   "sr": {
+    "t": "stvari koje NIKADA ne\ntreba da kažeš ljudima"
+   },
+   "it": {
+    "t": "cose che non dovresti\nMAI dire alle persone"
+   },
+   "ro": {
+    "t": "ce să NU le spui\nNICIODATĂ oamenilor"
+   },
+   "pt-BR": {
+    "t": "coisas que você NUNCA\ndeve contar às pessoas"
+   },
+   "tr": {
+    "t": "insanlara ASLA\nsöylememen gerekenler"
+   }
+  },
+  {
+   "image": "images/source/7611172797401894166/2.jpg",
+   "zones": [
+    {
+     "id": "pomme",
+     "type": "flou",
+     "box": [
+      922,
+      1118,
+      66,
+      72
+     ]
+    },
+    {
+     "id": "c",
+     "type": "carteC",
+     "box": [
+      169,
+      424,
+      762,
+      614
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "c": "personal\n- Your deepest insecurities\n- Your exact long-term plan\n- Every detail of your family issues\n- The habits you’re trying to break\n- The version of yourself you’re still becoming\n- Your childhood traumas and wounds\n- Every mistake you’ve ever made"
+   },
+   "hu": {
+    "c": "személyes\n- A legmélyebb bizonytalanságaidat\n- A pontos hosszú távú terveidet\n- A családi problémáid minden részletét\n- A szokásokat, amiktől szabadulni próbálsz\n- Azt, akivé épp most válsz\n- A gyerekkori traumáidat és sebeidet\n- Minden hibát, amit valaha elkövettél"
+   },
+   "sr": {
+    "c": "lično\n- Tvoje najdublje nesigurnosti\n- Tvoj tačan dugoročni plan\n- Svaki detalj porodičnih problema\n- Navike kojih pokušavaš da se rešiš\n- Osobu koja tek postaješ\n- Traume i rane iz detinjstva\n- Svaku grešku koju si ikada napravila"
+   },
+   "it": {
+    "c": "personale\n- Le tue insicurezze più profonde\n- Il tuo piano esatto a lungo termine\n- Ogni dettaglio dei tuoi problemi familiari\n- Le abitudini che stai cercando di perdere\n- La persona che stai ancora diventando\n- I tuoi traumi e le ferite d’infanzia\n- Ogni errore che hai mai fatto"
+   },
+   "ro": {
+    "c": "personal\n- Nesiguranțele tale cele mai adânci\n- Planul tău exact pe termen lung\n- Fiecare detaliu din problemele familiei\n- Obiceiurile de care încerci să scapi\n- Versiunea ta pe care încă o construiești\n- Traumele și rănile din copilărie\n- Fiecare greșeală pe care ai făcut-o"
+   },
+   "pt-BR": {
+    "c": "pessoal\n- Suas inseguranças mais profundas\n- Seu plano exato de longo prazo\n- Cada detalhe dos problemas da sua família\n- Os hábitos que você está tentando largar\n- A versão de você que ainda está se tornando\n- Seus traumas e feridas de infância\n- Cada erro que você já cometeu"
+   },
+   "tr": {
+    "c": "kişisel\n- En derin güvensizliklerin\n- Uzun vadeli planının tamamı\n- Aile sorunlarının her detayı\n- Bırakmaya çalıştığın alışkanlıklar\n- Henüz dönüşmekte olduğun kişi\n- Çocukluk travmaların ve yaraların\n- Yaptığın her hata"
+   }
+  },
+  {
+   "image": "images/source/7611172797401894166/3.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carteC",
+     "box": [
+      169,
+      414,
+      764,
+      558
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "c": "financial + career\n- Your exact income\n- How much money you have saved\n- Your next move before it’s secured\n- Your business strategy\n- That you’re struggling financially\n- Your future career plans\n- Details about your investments"
+   },
+   "hu": {
+    "c": "pénz + karrier\n- A pontos jövedelmedet\n- Hogy mennyi pénzt tettél félre\n- A következő lépésedet, amíg nem biztos\n- Az üzleti stratégiádat\n- Hogy anyagilag nehéz időszakod van\n- A jövőbeli karrierterveidet\n- A befektetéseid részleteit"
+   },
+   "sr": {
+    "c": "novac + karijera\n- Tvoja tačna primanja\n- Koliko novca si uštedela\n- Tvoj sledeći korak pre nego što je siguran\n- Tvoja poslovna strategija\n- Da imaš finansijskih problema\n- Tvoji budući planovi za karijeru\n- Detalji o tvojim investicijama"
+   },
+   "it": {
+    "c": "soldi + carriera\n- Il tuo reddito esatto\n- Quanti soldi hai messo da parte\n- La tua prossima mossa prima che sia sicura\n- La tua strategia di business\n- Che sei in difficoltà economiche\n- I tuoi piani di carriera\n- I dettagli dei tuoi investimenti"
+   },
+   "ro": {
+    "c": "bani + carieră\n- Venitul tău exact\n- Câți bani ai pus deoparte\n- Următorul pas, înainte să fie sigur\n- Strategia ta de business\n- Că treci prin probleme financiare\n- Planurile tale de carieră\n- Detaliile investițiilor tale"
+   },
+   "pt-BR": {
+    "c": "dinheiro + carreira\n- Sua renda exata\n- Quanto dinheiro você guardou\n- Seu próximo passo antes de estar garantido\n- Sua estratégia de negócios\n- Que você está passando aperto financeiro\n- Seus planos de carreira\n- Detalhes dos seus investimentos"
+   },
+   "tr": {
+    "c": "para + kariyer\n- Tam gelirin\n- Ne kadar para biriktirdiğin\n- Kesinleşmeden önceki bir sonraki adımın\n- İş stratejin\n- Maddi olarak zorlandığın\n- Gelecekteki kariyer planların\n- Yatırımlarının detayları"
+   }
+  },
+  {
+   "image": "images/source/7611172797401894166/4.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carteC",
+     "box": [
+      169,
+      411,
+      763,
+      488
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "c": "relationships\n- Every fight you have with your partner\n- Private things your friends told you\n- Who you like or are interested in\n- That someone rejected you\n- Your full dating history\n- Reasons behind a breakup"
+   },
+   "hu": {
+    "c": "kapcsolatok\n- Minden vitát a pároddal\n- Amit a barátaid bizalmasan elmondtak\n- Hogy ki tetszik neked\n- Hogy valaki visszautasított\n- A teljes randitörténetedet\n- Egy szakítás okait"
+   },
+   "sr": {
+    "c": "veze\n- Svaka svađa sa partnerom\n- Privatne stvari koje su ti drugarice rekle\n- Ko ti se sviđa\n- Da te je neko odbio\n- Cela tvoja ljubavna istorija\n- Razlozi raskida"
+   },
+   "it": {
+    "c": "relazioni\n- Ogni litigio con il tuo partner\n- Le cose private che ti hanno detto le amiche\n- Chi ti piace o ti interessa\n- Che qualcuno ti ha rifiutata\n- Tutta la tua storia sentimentale\n- I motivi di una rottura"
+   },
+   "ro": {
+    "c": "relații\n- Fiecare ceartă cu partenerul\n- Lucrurile private spuse de prietene\n- Cine îți place\n- Că cineva te-a respins\n- Tot istoricul tău amoros\n- Motivele unei despărțiri"
+   },
+   "pt-BR": {
+    "c": "relacionamentos\n- Cada briga com seu parceiro\n- Coisas íntimas que suas amigas te contaram\n- De quem você gosta ou está a fim\n- Que alguém te rejeitou\n- Todo o seu histórico amoroso\n- Os motivos de um término"
+   },
+   "tr": {
+    "c": "ilişkiler\n- Partnerinle yaptığın her kavga\n- Arkadaşlarının sana anlattığı özel şeyler\n- Kimden hoşlandığın\n- Birinin seni reddettiği\n- Tüm ilişki geçmişin\n- Bir ayrılığın nedenleri"
+   }
+  },
+  {
+   "image": "images/source/7611172797401894166/5.jpg",
+   "zones": [
+    {
+     "id": "sac",
+     "type": "flou",
+     "box": [
+      140,
+      0,
+      220,
+      120
+     ]
+    },
+    {
+     "id": "gobelet",
+     "type": "flou",
+     "box": [
+      290,
+      335,
+      130,
+      60
+     ]
+    },
+    {
+     "id": "carton",
+     "type": "flou",
+     "box": [
+      225,
+      365,
+      90,
+      55
+     ]
+    },
+    {
+     "id": "c",
+     "type": "carteC",
+     "box": [
+      169,
+      411,
+      762,
+      437
+     ],
+     "taille": 36,
+     "artura": true
+    }
+   ],
+   "en": {
+    "c": "psychological\n- Your biggest fears\n- What triggers you\n- Exactly how to upset you\n- How badly you want something\n- Where your boundaries are weak\n> Talk about something worth sharing instead: an app like Artura gives you one masterpiece and its story every day."
+   },
+   "hu": {
+    "c": "lelki\n- A legnagyobb félelmeidet\n- Hogy mi indít be\n- Hogy pontosan mivel lehet felbosszantani\n- Hogy mennyire vágysz valamire\n- Hogy hol gyengék a határaid\n> Beszélj inkább olyasmiről, amit érdemes megosztani: egy olyan app, mint az Artura, minden nap ad egy remekművet és a történetét."
+   },
+   "sr": {
+    "c": "psihološko\n- Tvoji najveći strahovi\n- Šta te pokreće\n- Kako tačno da te iznerviraju\n- Koliko nešto želiš\n- Gde su ti granice slabe\n> Umesto toga pričaj o nečemu što vredi podeliti: aplikacija kao što je Artura svaki dan ti daje jedno remek-delo i njegovu priču."
+   },
+   "it": {
+    "c": "psicologico\n- Le tue paure più grandi\n- Cosa ti fa scattare\n- Come farti arrabbiare esattamente\n- Quanto desideri qualcosa\n- Dove i tuoi limiti sono deboli\n> Parla invece di qualcosa che vale la pena condividere: un’app come Artura ti dà ogni giorno un capolavoro e la sua storia."
+   },
+   "ro": {
+    "c": "psihologic\n- Cele mai mari frici ale tale\n- Ce te declanșează\n- Exact cum să te enervezi\n- Cât de mult îți dorești ceva\n- Unde îți sunt limitele slabe\n> Vorbește mai bine despre ceva ce merită împărtășit: o aplicație ca Artura îți oferă în fiecare zi o capodoperă și povestea ei."
+   },
+   "pt-BR": {
+    "c": "psicológico\n- Seus maiores medos\n- O que te tira do sério\n- Exatamente como te irritar\n- O quanto você quer algo\n- Onde seus limites são fracos\n> Fale de algo que vale a pena compartilhar: um app como o Artura te mostra todo dia uma obra-prima e a história dela."
+   },
+   "tr": {
+    "c": "psikolojik\n- En büyük korkuların\n- Seni neyin tetiklediği\n- Seni tam olarak nasıl üzebilecekleri\n- Bir şeyi ne kadar çok istediğin\n- Sınırlarının nerede zayıf olduğu\n> Bunun yerine paylaşmaya değer bir şeyden bahset: Artura gibi bir uygulama sana her gün bir başyapıtı ve hikâyesini sunar."
+   }
+  },
+  {
+   "image": "images/source/7611172797401894166/6.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "carteC",
+     "box": [
+      169,
+      418,
+      763,
+      471
+     ],
+     "taille": 36
+    }
+   ],
+   "en": {
+    "c": "social\n- Who you secretly dislike\n- Who you’re cutting off\n- Your real opinion in unsafe spaces\n- Opinions about other people’s relationships\n- Everything you’re capable of"
+   },
+   "hu": {
+    "c": "társasági\n- Hogy kit nem kedvelsz titokban\n- Hogy kit zársz ki az életedből\n- A valódi véleményedet nem biztonságos helyen\n- A véleményedet mások kapcsolatairól\n- Mindent, amire képes vagy"
+   },
+   "sr": {
+    "c": "društveno\n- Koga potajno ne voliš\n- Koga izbacuješ iz života\n- Pravo mišljenje u nesigurnom društvu\n- Mišljenje o tuđim vezama\n- Sve za šta si sposobna"
+   },
+   "it": {
+    "c": "sociale\n- Chi non sopporti in segreto\n- Chi stai allontanando\n- La tua vera opinione in ambienti poco sicuri\n- Opinioni sulle relazioni degli altri\n- Tutto ciò di cui sei capace"
+   },
+   "ro": {
+    "c": "social\n- Pe cine nu placi în secret\n- Pe cine scoți din viața ta\n- Părerea ta reală în locuri nesigure\n- Păreri despre relațiile altora\n- Tot ce ești în stare să faci"
+   },
+   "pt-BR": {
+    "c": "social\n- De quem você não gosta em segredo\n- Quem você está cortando da sua vida\n- Sua opinião real em lugares inseguros\n- Opiniões sobre o relacionamento dos outros\n- Tudo do que você é capaz"
+   },
+   "tr": {
+    "c": "sosyal\n- Gizlice kimden hoşlanmadığın\n- Kimi hayatından çıkardığın\n- Güvenli olmayan ortamlarda gerçek fikrin\n- Başkalarının ilişkileri hakkındaki fikirlerin\n- Neler yapabileceğinin hepsi"
+   }
+  }
+ ]
+}

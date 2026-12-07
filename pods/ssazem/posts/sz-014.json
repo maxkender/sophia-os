@@ -10,13 +10,21 @@
   "en": "let go of who you were, and become who you are.",
   "sr": "pusti ono što si bio, i postani ono što jesi.",
   "el": "άφησε αυτό που ήσουν, και γίνε αυτό που είσαι.",
-  "it": "lascia andare chi eri, e diventa chi sei."
+  "it": "lascia andare chi eri, e diventa chi sei.",
+  "de": "lass los, wer du warst, und werde, wer du bist.",
+  "hu": "engedd el, aki voltál, és légy az, aki vagy.",
+  "tr": "eskiden olduğun kişiyi bırak, ve olduğun kişi ol.",
+  "ro": "lasă-l pe cel care erai, și devino cine ești."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-vagues-bleues.jpg": "https://www.pinterest.com/pin/e1_AfqPShxPRyE8NX_8HEqIZSXjHwQoWXiwbVou2NnWenvHk1ZVR5N2/",
   "images/pinterest/pin-arbre-moutons.jpg": "https://www.pinterest.com/pin/e1_AfqPShx04WmY7SCWexg6T3mauD3LR-8zHiF5M1VPhyp_zLRcIN5biQ/"
  },
- "notes": "Remake de « let go of who you were, and become who you are. » (17,6 k vues, 28/09 ; #fyp #venting, original sound - Matt) : ses 4 phrases (son post n'en a que 4), dans sa mise en page. Photos Pinterest (accord d'Adrien du 30/11), sans célébrité. Slide Sophia (3) ajoutée entre sa phrase 2 et sa phrase 3 : cta B. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage.",
+ "notes": "Remake de « let go of who you were, and become who you are. » (17,6 k vues, 28/09 ; #fyp #venting, original sound - Matt) : ses 4 phrases (son post n'en a que 4), dans sa mise en page. Photos Pinterest (accord d'Adrien du 30/11), sans célébrité. Slide Sophia (3) ajoutée entre sa phrase 2 et sa phrase 3 : cta B. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "lascia andare\nchi eri,",
     "droite": "e diventa\nchi sei."
+   },
+   "de": {
+    "gauche": "lass los, wer\ndu warst,",
+    "droite": "und werde,\nwer du bist."
+   },
+   "hu": {
+    "gauche": "engedd el, aki\nvoltál,",
+    "droite": "és légy az,\naki vagy."
+   },
+   "tr": {
+    "gauche": "eskiden olduğun\nkişiyi bırak,",
+    "droite": "ve olduğun\nkişi ol."
+   },
+   "ro": {
+    "gauche": "lasă-l pe cel\ncare erai,",
+    "droite": "și devino\ncine ești."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "il confronto è il\nladro della gioia,",
     "droite": "vivi nel\npresente."
+   },
+   "de": {
+    "gauche": "vergleichen ist der\ndieb der freude,",
+    "droite": "lebe in der\ngegenwart."
+   },
+   "hu": {
+    "gauche": "az összehasonlítás\naz öröm tolvaja,",
+    "droite": "élj a\njelenben."
+   },
+   "tr": {
+    "gauche": "kıyaslamak\nneşe hırsızıdır,",
+    "droite": "şimdide\nyaşa."
+   },
+   "ro": {
+    "gauche": "comparația e\nhoțul bucuriei,",
+    "droite": "trăiește în\nprezent."
    }
   },
   {
@@ -107,6 +147,22 @@
    "it": {
     "gauche": "non scrollo più,\nora imparo\nsu Sophia,",
     "droite": "la mia mente\nè più tranquilla."
+   },
+   "de": {
+    "gauche": "statt zu scrollen\nlerne ich jetzt\nauf Sophia,",
+    "droite": "mein kopf ist\nruhiger geworden."
+   },
+   "hu": {
+    "gauche": "nem görgetek,\ntanulok a Sophia\nalkalmazásban,",
+    "droite": "a fejem\nlecsendesedett."
+   },
+   "tr": {
+    "gauche": "kaydırmayı bıraktım,\nSophia'da\nöğrenmeye başladım,",
+    "droite": "zihnim\nsakinleşti."
+   },
+   "ro": {
+    "gauche": "nu mai dau scroll,\nînvăț\npe Sophia,",
+    "droite": "mintea mea\ns-a liniștit."
    }
   },
   {
@@ -133,6 +189,22 @@
    "it": {
     "gauche": "le opinioni altrui\nnon ti toccano",
     "droite": "se non\nglielo permetti."
+   },
+   "de": {
+    "gauche": "die meinungen anderer\nberühren dich nicht,",
+    "droite": "außer du\nlässt es zu."
+   },
+   "hu": {
+    "gauche": "mások véleménye\nnem hat rád,",
+    "droite": "hacsak nem\nhagyod."
+   },
+   "tr": {
+    "gauche": "başkalarının fikirleri\nseni etkilemez,",
+    "droite": "sen izin\nvermedikçe."
+   },
+   "ro": {
+    "gauche": "părerile altora\nnu te ating,",
+    "droite": "decât dacă\nle lași."
    }
   },
   {
@@ -159,6 +231,22 @@
    "it": {
     "gauche": "sono nella mia fase\n\"non so come,",
     "droite": "ma ce la farò.\""
+   },
+   "de": {
+    "gauche": "ich bin in meiner\n„ich weiß nicht wie,",
+    "droite": "aber ich schaffe es“\nphase."
+   },
+   "hu": {
+    "gauche": "a „nem tudom, hogyan,",
+    "droite": "de megcsinálom”\nkorszakomban vagyok."
+   },
+   "tr": {
+    "gauche": "\"nasıl bilmiyorum\nama yapacağım\"",
+    "droite": "dönemimdeyim."
+   },
+   "ro": {
+    "gauche": "sunt în era mea\n„nu știu cum,",
+    "droite": "dar o să reușesc.”"
    }
   }
  ]

@@ -1,0 +1,463 @@
+{
+ "compte": "maelys.nrr",
+ "releve_le": "2026-12-07",
+ "abonnes": 3027,
+ "posts_releves": 60,
+ "note": "Ses 30 diaporamas les plus vus parmi ses 60 derniers posts (Apify, 07/12), en français, tous de santé mentale. Trois formats : ses LISTES BLANCHES en Arial Narrow noir (« les symptômes bizarres de l’anxiété que personne ne t’explique » 99 k, « les habitudes bizarres qui sont en fait de la dépression » 94,2 k, « ce que des années d’anxiété font à ton corps » 34,8 k, « ce que l’anxiété fait à ton corps sans que tu le remarques ») : un point par slide, et au milieu le point qui cite l’appli Delesta avec son icône — le format du podz ; ses listes de PRODUITS sur fond blanc (« mes indispensables chelou pour ma santé mentale » 201,6 k : des marques partout, jamais repris) ; ses textes blancs sur PHOTOS sombres (« comment j’ai arrêté d’être anxieuse en amour » 178,8 k : effacement sur photo, plus tard). Chez nous, sa slide Delesta devient la slide Artura (Adrien, 07/12), son texte presque mot pour mot.",
+ "posts": [
+  {
+   "rang": 1,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7701755795104435489",
+   "publie_le": "2026-10-28",
+   "vues": 201600,
+   "likes": 22100,
+   "enregistrements": 9445,
+   "partages": 511,
+   "slides": 9,
+   "legende": "#pourtoi #santementale #conseils",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 2,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7712141793529318689",
+   "publie_le": "2026-11-25",
+   "vues": 178800,
+   "likes": 21800,
+   "enregistrements": 7452,
+   "partages": 811,
+   "slides": 7,
+   "legende": "#couple #conseil #santementale",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 3,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7714374083135212839",
+   "publie_le": "2026-12-01",
+   "vues": 167100,
+   "likes": 15700,
+   "enregistrements": 8496,
+   "partages": 810,
+   "slides": 9,
+   "legende": "#santementale #conseils #pourtoi",
+   "musique": {
+    "titre": "original sound - anna",
+    "id": "6981755911681411846"
+   }
+  },
+  {
+   "rang": 4,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7711426805772586272",
+   "publie_le": "2026-11-23",
+   "vues": 133700,
+   "likes": 13400,
+   "enregistrements": 8088,
+   "partages": 748,
+   "slides": 10,
+   "legende": "#pourtoi #santementale #conseil",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 5,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7712559660645043489",
+   "publie_le": "2026-11-26",
+   "vues": 99000,
+   "likes": 16700,
+   "enregistrements": 3339,
+   "partages": 825,
+   "slides": 11,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "original sound - susi",
+    "id": "7041742373038066478"
+   },
+   "format": "liste blanche · Delesta slide 5 · refait : ma-001"
+  },
+  {
+   "rang": 6,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713305395342675239",
+   "publie_le": "2026-11-28",
+   "vues": 94200,
+   "likes": 10900,
+   "enregistrements": 1990,
+   "partages": 277,
+   "slides": 7,
+   "legende": "courage <3 #santementale #pourtoi",
+   "musique": {
+    "titre": "Heart To Heart - Mac DeMarco",
+    "id": "7077751437333416750"
+   },
+   "format": "liste blanche · Delesta slide 4 (point 3)"
+  },
+  {
+   "rang": 7,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713151128489250081",
+   "publie_le": "2026-11-28",
+   "vues": 71300,
+   "likes": 5624,
+   "enregistrements": 3607,
+   "partages": 867,
+   "slides": 7,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "sonido original - Larry Lopez®",
+    "id": "7354159141589912325"
+   }
+  },
+  {
+   "rang": 8,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7714644733015952679",
+   "publie_le": "2026-12-02",
+   "vues": 53100,
+   "likes": 7343,
+   "enregistrements": 2259,
+   "partages": 342,
+   "slides": 7,
+   "legende": "#conseils #psychologie #santementale",
+   "musique": {
+    "titre": "Show Me How - Men I Trust",
+    "id": "7309285542272157697"
+   }
+  },
+  {
+   "rang": 9,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7716199050504195367",
+   "publie_le": "2026-12-06",
+   "vues": 44700,
+   "likes": 3106,
+   "enregistrements": 1655,
+   "partages": 118,
+   "slides": 10,
+   "legende": "#santementale #conseils #pourtoi",
+   "musique": {
+    "titre": "original sound - anna",
+    "id": "6981755911681411846"
+   }
+  },
+  {
+   "rang": 10,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715379138525170977",
+   "publie_le": "2026-12-04",
+   "vues": 40800,
+   "likes": 4370,
+   "enregistrements": 901,
+   "partages": 46,
+   "slides": 1,
+   "legende": "#clean #santementale #pourtoi",
+   "musique": {
+    "titre": "оригинальный звук - bon.soir.madame",
+    "id": "7537430965042563862"
+   }
+  },
+  {
+   "rang": 11,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713605112186359073",
+   "publie_le": "2026-11-29",
+   "vues": 37500,
+   "likes": 1819,
+   "enregistrements": 907,
+   "partages": 72,
+   "slides": 10,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "original sound - WildCraftedStudio",
+    "id": "7180897462050147114"
+   }
+  },
+  {
+   "rang": 12,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715154631722110247",
+   "publie_le": "2026-12-03",
+   "vues": 34800,
+   "likes": 4597,
+   "enregistrements": 818,
+   "partages": 175,
+   "slides": 8,
+   "legende": "courage <3 #santementale #pourtoi",
+   "musique": {
+    "titre": "original sound - 🌀",
+    "id": "7510674947866495774"
+   },
+   "format": "liste blanche · Delesta slide 6 (point 5)"
+  },
+  {
+   "rang": 13,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713991983076822311",
+   "publie_le": "2026-11-30",
+   "vues": 34700,
+   "likes": 4679,
+   "enregistrements": 799,
+   "partages": 108,
+   "slides": 9,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 14,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7712422082843266343",
+   "publie_le": "2026-11-26",
+   "vues": 27400,
+   "likes": 3574,
+   "enregistrements": 591,
+   "partages": 61,
+   "slides": 1,
+   "legende": "si seulement elles savaient.. #santementale #pourtoi",
+   "musique": {
+    "titre": "suara asli - yuda - yuda",
+    "id": "7654957419163847432"
+   }
+  },
+  {
+   "rang": 15,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7714046570487893287",
+   "publie_le": "2026-11-30",
+   "vues": 21200,
+   "likes": 2168,
+   "enregistrements": 606,
+   "partages": 176,
+   "slides": 12,
+   "legende": "<3 #santementale #conseil #pourtoi",
+   "musique": {
+    "titre": "sonido original - AxelMG",
+    "id": "7600612848482847495"
+   }
+  },
+  {
+   "rang": 16,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7714728012599643431",
+   "publie_le": "2026-12-02",
+   "vues": 19200,
+   "likes": 1249,
+   "enregistrements": 458,
+   "partages": 323,
+   "slides": 7,
+   "legende": "#couple #conseil #pourtoi",
+   "musique": {
+    "titre": "original sound - anna_edits;)",
+    "id": "7704791292689107725"
+   }
+  },
+  {
+   "rang": 17,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715760463551696161",
+   "publie_le": "2026-12-05",
+   "vues": 12500,
+   "likes": 2518,
+   "enregistrements": 385,
+   "partages": 101,
+   "slides": 9,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "original sound - darkbouquets_ - DarkBouquets_",
+    "id": "7618797874633001736"
+   }
+  },
+  {
+   "rang": 18,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7716279144446692641",
+   "publie_le": "2026-12-06",
+   "vues": 9599,
+   "likes": 767,
+   "enregistrements": 143,
+   "partages": 30,
+   "slides": 9,
+   "legende": "courage <3 #santementale #pourtoi",
+   "musique": {
+    "titre": "Tattoo (Instrumental) - ShyBully",
+    "id": "7556158816577865745"
+   },
+   "format": "liste blanche · Delesta slide 6 (point 5)"
+  },
+  {
+   "rang": 19,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715020744761167143",
+   "publie_le": "2026-12-03",
+   "vues": 8860,
+   "likes": 708,
+   "enregistrements": 190,
+   "partages": 12,
+   "slides": 1,
+   "legende": "#santementale #pourtoi",
+   "musique": {
+    "titre": "Instant Crush (feat. Julian Casablancas) - Daft Punk",
+    "id": "7154121167467448321"
+   }
+  },
+  {
+   "rang": 20,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7712886516543933735",
+   "publie_le": "2026-11-27",
+   "vues": 8860,
+   "likes": 854,
+   "enregistrements": 219,
+   "partages": 30,
+   "slides": 7,
+   "legende": "#couple #rupture #pourtoi",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 21,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713204042566094113",
+   "publie_le": "2026-11-28",
+   "vues": 8766,
+   "likes": 611,
+   "enregistrements": 163,
+   "partages": 17,
+   "slides": 7,
+   "legende": "<3 #santementale #pourtoi",
+   "musique": {
+    "titre": "original sound - ley - ley",
+    "id": "7623095742960421653"
+   }
+  },
+  {
+   "rang": 22,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7712536279283436839",
+   "publie_le": "2026-11-26",
+   "vues": 8706,
+   "likes": 493,
+   "enregistrements": 143,
+   "partages": 15,
+   "slides": 9,
+   "legende": "#couple #santementale #pourtoi",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 23,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715917137423944993",
+   "publie_le": "2026-12-05",
+   "vues": 8696,
+   "likes": 341,
+   "enregistrements": 41,
+   "partages": 10,
+   "slides": 9,
+   "legende": "courage a nous <3 #santementale #pourtoi",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 24,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715804483187445025",
+   "publie_le": "2026-12-05",
+   "vues": 8465,
+   "likes": 1264,
+   "enregistrements": 170,
+   "partages": 59,
+   "slides": 1,
+   "legende": "<3 #santementale",
+   "musique": {
+    "titre": "original sound - 🌀",
+    "id": "7510674947866495774"
+   }
+  },
+  {
+   "rang": 25,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7711770729775140129",
+   "publie_le": "2026-11-24",
+   "vues": 8344,
+   "likes": 890,
+   "enregistrements": 213,
+   "partages": 13,
+   "slides": 7,
+   "legende": "#confiance #bienetre",
+   "musique": {
+    "titre": "Original Sound - TikTok Advertiser",
+    "id": "7571574423778560786"
+   }
+  },
+  {
+   "rang": 26,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7714350033851714855",
+   "publie_le": "2026-12-01",
+   "vues": 8110,
+   "likes": 344,
+   "enregistrements": 185,
+   "partages": 9,
+   "slides": 8,
+   "legende": "#santementale #conseils",
+   "musique": {
+    "titre": "sonido original - Larry Lopez®",
+    "id": "7354159141589912325"
+   }
+  },
+  {
+   "rang": 27,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7711677130165341473",
+   "publie_le": "2026-11-24",
+   "vues": 7627,
+   "likes": 530,
+   "enregistrements": 203,
+   "partages": 19,
+   "slides": 8,
+   "legende": "<3 #santementale #psychologue",
+   "musique": {
+    "titre": "sonido original - Larry Lopez®",
+    "id": "7354159141589912325"
+   }
+  },
+  {
+   "rang": 28,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7711833037696142625",
+   "publie_le": "2026-11-24",
+   "vues": 7398,
+   "likes": 593,
+   "enregistrements": 202,
+   "partages": 26,
+   "slides": 12,
+   "legende": "#bienetre #conseil #pourtoi",
+   "musique": {
+    "titre": "sonido original - Larry Lopez®",
+    "id": "7354159141589912325"
+   }
+  },
+  {
+   "rang": 29,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7715509924339453217",
+   "publie_le": "2026-12-04",
+   "vues": 7273,
+   "likes": 695,
+   "enregistrements": 145,
+   "partages": 156,
+   "slides": 7,
+   "legende": "#couple #relation #pourtoi",
+   "musique": {
+    "titre": "Tattoo (Instrumental) - ShyBully",
+    "id": "7556158816577865745"
+   }
+  },
+  {
+   "rang": 30,
+   "url": "https://www.tiktok.com/@maelys.nrr/photo/7713247635045354785",
+   "publie_le": "2026-11-28",
+   "vues": 6751,
+   "likes": 703,
+   "enregistrements": 98,
+   "partages": 10,
+   "slides": 1,
+   "legende": "#bienetre #wishlist #pourtoi",
+   "musique": {
+    "titre": "оригинальный звук - bon.soir.madame",
+    "id": "7537430965042563862"
+   }
+  }
+ ]
+}

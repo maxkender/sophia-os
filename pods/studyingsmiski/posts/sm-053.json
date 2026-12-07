@@ -1,0 +1,432 @@
+{
+ "id": "sm-053",
+ "type_bleo": "full_test",
+ "musique": {
+  "titre": "Cute Circus",
+  "url": "https://www.tiktok.com/music/cute-circus-7015613917703440386"
+ },
+ "notes": "Full test du 06/12 (pods/ROUTINE.md §5.4) : accroche jamais faite chez nous, au format de ses listes d'applis (cartes en timbre, son ciel, stickers, bulle) : « apps that help me on slow, heavy days ». Sophia en 3e carte (cta C), ni première ni dernière. Angle de placement du label (sinon : une vie douce, lente et curieuse) appliqué à la bulle ; la phrase de la carte reste celle de l'AGENT.md. Autres applis douces, lues sur leur fiche App Store : Finch (soin de soi), Daylio (micro-journal), Calm (respiration, méditations). Toutes sur l'App Store des 10 pays et sur Android (lookup iTunes du 20 et du 21/11). Musique : la sienne de son post à 210 k.",
+ "titre": {
+  "en": "apps that help me on slow, heavy days",
+  "fr": "les applis qui m'aident les jours lents et lourds",
+  "es": "apps que me ayudan en los días lentos y pesados",
+  "es-419": "apps que me ayudan en los días lentos y pesados",
+  "it": "app che mi aiutano nei giorni lenti e pesanti",
+  "tr": "yavaş ve ağır günlerde bana iyi gelen uygulamalar",
+  "pt-BR": "apps que me ajudam nos dias lentos e pesados",
+  "de": "apps, die mir an langsamen, schweren tagen helfen",
+  "sl": "aplikacije, ki mi pomagajo v počasnih, težkih dneh",
+  "hu": "appok, amik segítenek a lassú, nehéz napokon"
+ },
+ "legendes": {
+  "en": "for the days you need a little softness 🤍☁️ #studytok #studytips #academicweapon #studentlife #college",
+  "fr": "pour les jours où on a besoin de douceur 🤍☁️ #studytok #etudiante #conseilsetudes #fac #academicweapon",
+  "es": "para los días en que necesitas un poco de calma 🤍☁️ #studytok #estudiar #universidad #consejosdeestudio #academicweapon",
+  "es-419": "para los días en que necesitas un poco de calma 🤍☁️ #studytok #estudiar #universidad #tipsdeestudio #academicweapon",
+  "it": "per i giorni in cui serve un po' di dolcezza 🤍☁️ #studytok #studiare #università #consiglistudio #academicweapon",
+  "tr": "biraz yumuşaklığa ihtiyacın olan günler için 🤍☁️ #studytok #derscalis #üniversite #öğrenci #academicweapon",
+  "pt-BR": "pros dias em que você precisa de um pouco de leveza 🤍☁️ #studytok #estudos #faculdade #dicasdeestudo #academicweapon",
+  "de": "für die tage, an denen du etwas sanftheit brauchst 🤍☁️ #studytok #lernen #studium #lerntipps #academicweapon",
+  "sl": "za dneve, ko potrebuješ malo nežnosti 🤍☁️ #studytok #učenje #študij #faks #academicweapon",
+  "hu": "azokra a napokra, amikor kell egy kis gyengédség 🤍☁️ #studytok #tanulás #egyetem #tanulásitippek #academicweapon"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fond": "images/fonds/ciel.jpg",
+   "titre_largeur": 480,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/bougie.png",
+     "x": 40,
+     "y": 150,
+     "l": 200,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/nuage-son.png",
+     "x": 790,
+     "y": 130,
+     "l": 260,
+     "rotation": 6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-casque.png",
+     "x": 30,
+     "y": 730,
+     "l": 260,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/plante.png",
+     "x": 830,
+     "y": 740,
+     "l": 190,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "titre": "apps for slow,\nheavy days",
+    "sous": "be gentle\nwith yourself"
+   },
+   "fr": {
+    "titre": "les applis\ndes jours lents\net lourds",
+    "sous": "sois douce\navec toi"
+   },
+   "es": {
+    "titre": "apps para\ndías lentos\ny pesados",
+    "sous": "sé suave\ncontigo"
+   },
+   "es-419": {
+    "titre": "apps para\ndías lentos\ny pesados",
+    "sous": "sé suave\ncontigo"
+   },
+   "it": {
+    "titre": "app per i\ngiorni lenti\ne pesanti",
+    "sous": "sii gentile\ncon te"
+   },
+   "tr": {
+    "titre": "yavaş, ağır\ngünler için\nuygulamalar",
+    "sous": "kendine\nnazik ol"
+   },
+   "pt-BR": {
+    "titre": "apps pros\ndias lentos\ne pesados",
+    "sous": "seja gentil\nconsigo"
+   },
+   "de": {
+    "titre": "apps für\nlangsame,\nschwere tage",
+    "sous": "sei sanft\nzu dir"
+   },
+   "sl": {
+    "titre": "aplikacije za\npočasne,\ntežke dni",
+    "sous": "bodi nežna\ns sabo"
+   },
+   "hu": {
+    "titre": "appok a\nlassú, nehéz\nnapokra",
+    "sous": "légy\ngyengéd magaddal"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/finch/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/oiseau.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -8
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-2.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "a little bird that only asks for tiny goals: drink water, open the window. small wins still count."
+   },
+   "fr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un petit oiseau qui ne demande que de tout petits objectifs : boire de l'eau, ouvrir la fenêtre. les petites victoires comptent."
+   },
+   "es": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que solo pide objetivos chiquitos: beber agua, abrir la ventana. las pequeñas victorias cuentan."
+   },
+   "es-419": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un pajarito que solo pide objetivos chiquitos: tomar agua, abrir la ventana. las pequeñas victorias cuentan."
+   },
+   "it": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "un uccellino che chiede solo obiettivi minuscoli: bere acqua, aprire la finestra. anche le piccole vittorie contano."
+   },
+   "tr": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "sadece minik hedefler isteyen küçük bir kuş: su iç, pencereyi aç. küçük kazanımlar da sayılır."
+   },
+   "pt-BR": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "um passarinho que só pede metas pequenininhas: beber água, abrir a janela. pequenas vitórias contam."
+   },
+   "de": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "ein kleiner vogel, der nur winzige ziele will: wasser trinken, fenster öffnen. kleine erfolge zählen auch."
+   },
+   "sl": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "majhna ptička, ki prosi samo za drobne cilje: popij vodo, odpri okno. tudi majhne zmage štejejo."
+   },
+   "hu": {
+    "nom": "Finch",
+    "plateformes": "iOS, Android",
+    "texte": "egy kis madár, ami csak apró célokat kér: igyál vizet, nyiss ablakot. a kis győzelmek is számítanak."
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/daylio/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/carnet.png",
+     "x": 70,
+     "y": 740,
+     "l": 210,
+     "rotation": -10
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/chat.png",
+     "x": 800,
+     "y": 720,
+     "l": 220,
+     "rotation": 5
+    }
+   ],
+   "en": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "two taps to log how i feel. on hard days, seeing last week's good days reminds me it passes."
+   },
+   "fr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "deux clics pour noter comment je me sens. les jours durs, revoir les bons jours de la semaine dernière me rappelle que ça passe."
+   },
+   "es": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para apuntar cómo me siento. en los días duros, ver los días buenos de la semana pasada me recuerda que pasa."
+   },
+   "es-419": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dos toques para anotar cómo me siento. en los días difíciles, ver los días buenos de la semana pasada me recuerda que pasa."
+   },
+   "it": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "due tocchi per segnare come mi sento. nei giorni duri, rivedere i giorni belli della settimana scorsa mi ricorda che passa."
+   },
+   "tr": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "nasıl hissettiğimi iki dokunuşla kaydediyorum. zor günlerde geçen haftanın güzel günlerini görmek geçeceğini hatırlatıyor."
+   },
+   "pt-BR": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dois toques pra anotar como eu tô. nos dias difíceis, ver os dias bons da semana passada me lembra que passa."
+   },
+   "de": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "zwei taps, um festzuhalten, wie es mir geht. an schweren tagen erinnern mich die guten tage der letzten woche, dass es vorbeigeht."
+   },
+   "sl": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "dva dotika, da zapišem, kako se počutim. v težkih dneh me dobri dnevi prejšnjega tedna spomnijo, da mine."
+   },
+   "hu": {
+    "nom": "Daylio",
+    "plateformes": "iOS, Android",
+    "texte": "két koppintás, hogy leírjam, hogy vagyok. nehéz napokon a múlt heti jó napok emlékeztetnek, hogy elmúlik."
+   }
+  },
+  {
+   "type": "appli",
+   "sophia": true,
+   "fond": "images/fonds/ciel.jpg",
+   "max_lignes": 5,
+   "elements": [
+    {
+     "type": "polaroid",
+     "image": "images/photos/bibliotheque.jpg",
+     "x": 35,
+     "y": 695,
+     "l": 400,
+     "h": 315,
+     "rotation": -4
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/tasse.png",
+     "x": 850,
+     "y": 100,
+     "l": 170,
+     "rotation": 10
+    },
+    {
+     "type": "bulle",
+     "x": 465,
+     "y": 700,
+     "l": 440,
+     "h": 250,
+     "queue": {
+      "x": 415,
+      "y": 850
+     }
+    }
+   ],
+   "en": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "you learn one new thing a day, like why we dream, with a little quiz after so it sticks!",
+    "bulle": "something curious to think about instead!"
+   },
+   "fr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "tu apprends un truc nouveau par jour, comme pourquoi on rêve, avec un petit quiz après pour le retenir !",
+    "bulle": "un truc curieux auquel penser à la place !"
+   },
+   "es": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "algo curioso en lo que pensar!"
+   },
+   "es-419": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "aprendes una cosa nueva al día, como por qué soñamos, ¡con un quiz cortito después para que se te quede!",
+    "bulle": "algo curioso en qué pensar!"
+   },
+   "it": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "impari una cosa nuova al giorno, tipo perché sogniamo, con un piccolo quiz dopo così ti resta!",
+    "bulle": "qualcosa di curioso a cui pensare!"
+   },
+   "tr": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "her gün yeni bir şey öğrenirsin, mesela neden rüya gördüğümüzü, sonra aklında kalsın diye küçük bir test!",
+    "bulle": "onun yerine düşünecek meraklı bir şey!"
+   },
+   "pt-BR": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "você aprende uma coisa nova por dia, tipo por que a gente sonha, com um quiz rapidinho depois pra fixar!",
+    "bulle": "algo curioso pra pensar no lugar!"
+   },
+   "de": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "du lernst jeden tag etwas neues, zum beispiel warum wir träumen, mit einem kleinen quiz danach, damit es hängen bleibt!",
+    "bulle": "etwas spannendes zum nachdenken!"
+   },
+   "sl": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "vsak dan se naučiš nekaj novega, na primer zakaj sanjamo, potem pa kratek kviz, da ti ostane v glavi!",
+    "bulle": "nekaj zanimivega za razmislek!"
+   },
+   "hu": {
+    "nom": "Sophia",
+    "plateformes": "iOS",
+    "texte": "minden nap tanulsz valami újat, például hogy miért álmodunk, utána egy kis kvíz, hogy megmaradjon!",
+    "bulle": "valami érdekes, amin gondolkodhatok!"
+   }
+  },
+  {
+   "type": "appli",
+   "fond": "images/fonds/ciel.jpg",
+   "icone": "images/applis/calm/icone.jpg",
+   "max_lignes": 6,
+   "elements": [
+    {
+     "type": "sticker",
+     "image": "images/stickers/matcha.png",
+     "x": 70,
+     "y": 720,
+     "l": 190,
+     "rotation": -6
+    },
+    {
+     "type": "sticker",
+     "image": "images/stickers/grenouille-1.png",
+     "x": 790,
+     "y": 710,
+     "l": 250,
+     "rotation": 6
+    }
+   ],
+   "en": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "a few minutes of guided breathing on the floor of my room. my shoulders finally drop."
+   },
+   "fr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "quelques minutes de respiration guidée par terre dans ma chambre. mes épaules se relâchent enfin."
+   },
+   "es": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "unos minutos de respiración guiada en el suelo de mi cuarto. por fin se me relajan los hombros."
+   },
+   "es-419": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "unos minutos de respiración guiada en el piso de mi cuarto. por fin se me relajan los hombros."
+   },
+   "it": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "qualche minuto di respirazione guidata sul pavimento della mia stanza. finalmente le spalle si rilassano."
+   },
+   "tr": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "odamın zemininde birkaç dakika rehberli nefes. omuzlarım sonunda gevşiyor."
+   },
+   "pt-BR": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "alguns minutos de respiração guiada no chão do meu quarto. meus ombros finalmente relaxam."
+   },
+   "de": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "ein paar minuten geführtes atmen auf dem boden meines zimmers. endlich sinken meine schultern."
+   },
+   "sl": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "nekaj minut vodenega dihanja na tleh moje sobe. ramena se končno sprostijo."
+   },
+   "hu": {
+    "nom": "Calm",
+    "plateformes": "iOS, Android",
+    "texte": "pár perc vezetett légzés a szobám padlóján. végre leengednek a vállaim."
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+import { beforeEach, describe, expect, it, vi } from "vitest";
+
+const sb = vi.hoisted(() => {
+  const requete = { select: vi.fn(), eq: vi.fn(), order: vi.fn() };
+  requete.select.mockReturnValue(requete);
+  requete.eq.mockReturnValue(requete);
+  return { requete, from: vi.fn(() => requete), rpc: vi.fn() };
+});
+vi.mock("@/lib/supabase/client", () => ({ supabase: { from: sb.from, rpc: sb.rpc } }));
+
+import { changerModelePodz, lireModelesPodz, type PodzModeles } from "./api";
+import { filtrerPodzModeles, handleModele, podzParModele, remplacerModeles } from "./modeles";
+
+const PODZ: PodzModeles[] = [
+  { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["fathom0g"] },
+  { slug: "remakes_kaja", nom: "Remakes @kaja.learn (Sophia)", modeles: ["kaja.learn", "fathom0g"] },
+  { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", modeles: [] },
+];
+
+describe("comptes modèles des podz", () => {
+  it("un compte s'écrit comme la base l'écrit : sans @, en minuscules", () => {
+    expect(handleModele("@Fathom0g")).toBe("fathom0g");
+    expect(handleModele("  @@kaja.learn ")).toBe("kaja.learn");
+    expect(handleModele("")).toBe("");
+  });
+
+  it("pour chaque compte modèle, les podz qui refont ses posts, dans l'ordre des podz et sans doublon", () => {
+    const m = podzParModele([...PODZ, { slug: "doublon", nom: "Remakes @kaja.learn (Sophia)", modeles: ["Kaja.Learn"] }]);
+    expect(m.get("fathom0g")).toEqual(["Remakes @fathom0g (Sophia)", "Remakes @kaja.learn (Sophia)"]);
+    expect(m.get("kaja.learn")).toEqual(["Remakes @kaja.learn (Sophia)"]);
+    expect([...m.keys()]).toEqual(["fathom0g", "kaja.learn"]);
+    expect(podzParModele([]).size).toBe(0);
+  });
+
+  it("la recherche répond par le nom, le slug ou un compte modèle (avec ou sans @)", () => {
+    const slugs = (q: string) => filtrerPodzModeles(PODZ, q).map((p) => p.slug);
+    expect(slugs("")).toEqual(["remakes_fathom", "remakes_kaja", "originaux_adhd"]);
+    expect(slugs("ARTURA")).toEqual(["originaux_adhd"]);
+    expect(slugs("remakes_k")).toEqual(["remakes_kaja"]);
+    expect(slugs("@fathom0g")).toEqual(["remakes_fathom", "remakes_kaja"]);
+    expect(slugs("personne")).toEqual([]);
+  });
+
+  it("après un geste, le podz touché prend les comptes rendus par la base ; les autres ne bougent pas", () => {
+    const apres = remplacerModeles(PODZ, "remakes_kaja", ["kaja.learn"]);
+    expect(apres.map((p) => p.modeles)).toEqual([["fathom0g"], ["kaja.learn"], []]);
+    expect(apres[0]).toBe(PODZ[0]);
+    expect(PODZ[1]!.modeles).toEqual(["kaja.learn", "fathom0g"]);
+  });
+});
+
+describe("lecture et écriture des comptes modèles", () => {
+  beforeEach(() => vi.clearAllMocks());
+
+  it("lit les podz actifs par nom ; un podz sans compte modèle a une liste vide", async () => {
+    sb.requete.order.mockResolvedValue({
+      data: [{ slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", actif: true, modeles: ["fathom0g"] }, { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", actif: true, modeles: null }],
+      error: null,
+    });
+    expect(await lireModelesPodz()).toEqual([
+      { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["fathom0g"] },
+      { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", modeles: [] },
+    ]);
+    expect(sb.from).toHaveBeenCalledWith("pods");
+    expect(sb.requete.select).toHaveBeenCalledWith("slug, nom, actif, modeles");
+    expect(sb.requete.eq).toHaveBeenCalledWith("actif", true);
+    expect(sb.requete.order).toHaveBeenCalledWith("nom");
+  });
+
+  it("ajoute ou retire par podz_modele et rend les comptes du podz ; l'erreur de la base remonte telle quelle", async () => {
+    sb.rpc.mockResolvedValueOnce({ data: ["fathom0g", "nouveau"], error: null });
+    expect(await changerModelePodz("remakes_fathom", "@Nouveau")).toEqual(["fathom0g", "nouveau"]);
+    expect(sb.rpc).toHaveBeenLastCalledWith("podz_modele", { p_pod: "remakes_fathom", p_compte: "@Nouveau", p_action: "ajouter" });
+
+    sb.rpc.mockResolvedValueOnce({ data: null, error: { message: "Podz inconnu : « personne »" } });
+    await expect(changerModelePodz("personne", "fathom0g", "retirer")).rejects.toThrow("Podz inconnu : « personne »");
+    expect(sb.rpc).toHaveBeenLastCalledWith("podz_modele", { p_pod: "personne", p_compte: "fathom0g", p_action: "retirer" });
+
+    sb.requete.order.mockResolvedValue({ data: null, error: { message: "permission refusée" } });
+    await expect(lireModelesPodz()).rejects.toThrow("permission refusée");
+  });
+});

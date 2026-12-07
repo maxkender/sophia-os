@@ -454,6 +454,51 @@
     "titre": "heaven can wait",
     "id": "7687266973537422102"
    }
+  },
+  {
+   "id": "7714849079318088991",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "compte": "kittyglows.skin",
+   "publie_le": "2026-12-02",
+   "vues": 10800,
+   "likes": 317,
+   "partages": 14,
+   "enregistrements": 66,
+   "commentaires": 2,
+   "slides": 6,
+   "legende": "dont forget to say hi to glowing kitty! #fyp #viral #skincare #acnetips #skincaretips ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7600125086699391774",
+    "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+   },
+   "releve_le": "2026-12-06",
+   "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7677762352988622111",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7677762352988622111",
+   "compte": "kittyglows.skin",
+   "publie_le": "2026-08-25",
+   "vues": 10500,
+   "likes": 476,
+   "partages": 32,
+   "enregistrements": 168,
+   "commentaires": 1,
+   "slides": 6,
+   "legende": "#skincare #acne #skintok #skin #hormonalacne ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7615795336560298766",
+    "url": "https://www.tiktok.com/music/original-sound-7615795336560298766"
+   },
+   "releve_le": "2026-12-06",
+   "ajoute_par": "releve_complet"
   }
- ]
+ ],
+ "posts_prouves": {
+  "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
+  "videos": false,
+  "releve_complet_le": "2026-12-06"
+ }
 }

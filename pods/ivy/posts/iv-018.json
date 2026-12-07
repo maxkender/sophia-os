@@ -1,0 +1,552 @@
+{
+ "id": "iv-018",
+ "theme": "elegante",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Señales de que eres una persona curiosa",
+  "en": "5 Signs you're a curious person",
+  "sr": "5 znakova da si radoznala osoba",
+  "hu": "5 jel, hogy kíváncsi ember vagy",
+  "it": "5 segnali che sei una persona curiosa",
+  "ro": "5 semne că ești o persoană curioasă",
+  "de": "5 Zeichen, dass du ein neugieriger Mensch bist"
+ },
+ "legendes": {
+  "es": "¿Cuántas te pasan? 👀✨ #curiosidad #aprender #cultura #datoscuriosos #fyp",
+  "en": "How many of these are you? 👀✨ #curiosity #learning #culture #funfacts #fyp",
+  "sr": "Koliko se pronalaziš? 👀✨ #radoznalost #učenje #kultura #zanimljivosti #fyp",
+  "hu": "Hány illik rád? 👀✨ #kíváncsiság #tanulás #kultúra #érdekességek #fyp",
+  "it": "Quante ti somigliano? 👀✨ #curiosità #imparare #cultura #curiosita #fyp",
+  "ro": "Câte ți se potrivesc? 👀✨ #curiozitate #invatare #cultura #curiozitati #fyp",
+  "de": "Wie viele passen zu dir? 👀✨ #neugier #lernen #kultur #funfacts #fyp"
+ },
+ "musique": {
+  "titre": "ecoute cherie",
+  "url": "https://www.tiktok.com/music/ecoute-cherie-7066841102959266566"
+ },
+ "notes": "Accroche neuve « 5 Señales de que eres una persona curiosa », au format elegante de sa famille « 5 Habilidades… » (35,1 k). Signes à nous, jamais ses compétences. Artura au point 3 sur 5, logo au rendu. Faits : pour peindre The Horse Fair (1852–55, Met 435702), Rosa Bonheur obtint de la préfecture de police de Paris une permission de travestissement pour porter le pantalon et dessiner au marché aux chevaux (notice du Met) ; la pieuvre a trois cœurs (deux branchiaux et un systémique). Objets du Met détourés sans IA, repris de nos posts. 7 langues traduites à la main (6/12).",
+ "oeuvres": {
+  "images/objets/miroir-egyptien.png": {
+   "musee": "The Met",
+   "id": "545128",
+   "titre": "Mirror",
+   "artiste": "",
+   "date": "ca. 1491–1473 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545128"
+  },
+  "images/objets/buste-femme.png": {
+   "musee": "The Met",
+   "id": "250701",
+   "titre": "Marble bust of a woman",
+   "artiste": "",
+   "date": "mid–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/250701"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/marc-aurele.png": {
+   "musee": "The Met",
+   "id": "195735",
+   "titre": "Marcus Aurelius",
+   "artiste": "",
+   "date": "late 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/195735"
+  },
+  "images/oeuvres/marche-chevaux.jpg": {
+   "musee": "The Met",
+   "id": "435702",
+   "titre": "The Horse Fair",
+   "artiste": "Rosa Bonheur",
+   "date": "1852–55",
+   "url": "https://www.metmuseum.org/art/collection/search/435702"
+  },
+  "images/objets/horloge-astronomique.png": {
+   "musee": "The Met",
+   "id": "209211",
+   "titre": "Astronomical table clock",
+   "artiste": "Jeremias Metzger",
+   "date": "1568",
+   "url": "https://www.metmuseum.org/art/collection/search/209211"
+  },
+  "images/objets/oiseau-paradis.png": {
+   "musee": "The Met",
+   "id": "206504",
+   "titre": "Bird of paradise (quetzal) (one of a pair)",
+   "artiste": "Meissen Manufactory",
+   "date": "1733",
+   "url": "https://www.metmuseum.org/art/collection/search/206504"
+  },
+  "images/objets/violon.png": {
+   "musee": "The Met",
+   "id": "503057",
+   "titre": "Violin",
+   "artiste": "Nicolò Amati (Cremona 1596–1684 Cremona)",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/503057"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/miroir-egyptien.png",
+     "x": 20,
+     "y": -40,
+     "l": 200,
+     "rot": -18
+    },
+    {
+     "image": "images/objets/buste-femme.png",
+     "x": 40,
+     "y": 980,
+     "l": 260
+    },
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 780,
+     "y": 960,
+     "l": 250,
+     "rot": 6
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Señales",
+     "de que eres una",
+     "~ persona",
+     "# Curiosa"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Signs",
+     "you're a",
+     "~ curious",
+     "# Person"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Znakova",
+     "da si",
+     "~ radoznala",
+     "# Osoba"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Jel,",
+     "hogy",
+     "~ kíváncsi",
+     "ember",
+     "# Vagy"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Segnali",
+     "che sei una",
+     "~ persona",
+     "# Curiosa"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Semne",
+     "că ești o",
+     "~ persoană",
+     "# Curioasă"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Zeichen,",
+     "dass du ein",
+     "~ neugieriger",
+     "# Mensch",
+     "bist"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 800,
+     "y": 680,
+     "l": 220,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Abres diez\nPESTAÑAS",
+    "chapo": "Una búsqueda lleva a otra",
+    "texte": "Empiezas buscando una palabra y acabas leyendo sobre **volcanes** o **faraones** a la una de la mañana."
+   },
+   "en": {
+    "titre": "You open ten\nTABS",
+    "chapo": "One search leads to another",
+    "texte": "You start by looking up a word and end up reading about **volcanoes** or **pharaohs** at 1 a.m."
+   },
+   "sr": {
+    "titre": "Otvaraš deset\nKARTICA",
+    "chapo": "Jedna pretraga vodi drugoj",
+    "texte": "Kreneš da tražiš jednu reč, a završiš čitajući o **vulkanima** ili **faraonima** u jedan ujutru."
+   },
+   "hu": {
+    "titre": "Tíz fület\nNYITSZ MEG",
+    "chapo": "Egyik keresés hozza a másikat",
+    "texte": "Egy szóra keresel rá, és hajnali egykor már **vulkánokról** vagy **fáraókról** olvasol."
+   },
+   "it": {
+    "titre": "Apri dieci\nSCHEDE",
+    "chapo": "Una ricerca tira l'altra",
+    "texte": "Cerchi una parola e finisci a leggere di **vulcani** o **faraoni** all'una di notte."
+   },
+   "ro": {
+    "titre": "Deschizi zece\nTABURI",
+    "chapo": "O căutare duce la alta",
+    "texte": "Cauți un cuvânt și ajungi să citești despre **vulcani** sau **faraoni** la unu noaptea."
+   },
+   "de": {
+    "titre": "Du öffnest zehn\nTABS",
+    "chapo": "Eine Suche führt zur nächsten",
+    "texte": "Du suchst ein Wort und liest um eins nachts über **Vulkane** oder **Pharaonen**."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/marc-aurele.png",
+     "x": 760,
+     "y": 700,
+     "l": 280
+    }
+   ],
+   "es": {
+    "titre": "Lees los\nCARTELES",
+    "chapo": "En museos, ruinas y parques",
+    "texte": "No te basta con mirar: quieres saber **quién**, **cuándo** y **por qué**."
+   },
+   "en": {
+    "titre": "You read the\nSIGNS",
+    "chapo": "In museums, ruins and parks",
+    "texte": "Looking isn't enough: you want to know **who**, **when** and **why**."
+   },
+   "sr": {
+    "titre": "Čitaš sve\nTABLE",
+    "chapo": "U muzejima, ruševinama i parkovima",
+    "texte": "Nije ti dovoljno da gledaš: želiš da znaš **ko**, **kada** i **zašto**."
+   },
+   "hu": {
+    "titre": "Elolvasod a\nTÁBLÁKAT",
+    "chapo": "Múzeumban, romoknál, parkban",
+    "texte": "Nem elég nézni: tudni akarod, **ki**, **mikor** és **miért**."
+   },
+   "it": {
+    "titre": "Leggi i\nCARTELLI",
+    "chapo": "Nei musei, tra le rovine, nei parchi",
+    "texte": "Guardare non ti basta: vuoi sapere **chi**, **quando** e **perché**."
+   },
+   "ro": {
+    "titre": "Citești\nPANOURILE",
+    "chapo": "În muzee, ruine și parcuri",
+    "texte": "Nu-ți ajunge să privești: vrei să știi **cine**, **când** și **de ce**."
+   },
+   "de": {
+    "titre": "Du liest die\nSCHILDER",
+    "chapo": "In Museen, Ruinen und Parks",
+    "texte": "Schauen reicht dir nicht: Du willst wissen, **wer**, **wann** und **warum**."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/marche-chevaux.jpg",
+     "x": 560,
+     "y": 1040,
+     "l": 500,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Te paras ante\nUN CUADRO",
+    "chapo": "Y quieres su historia",
+    "texte": "Como saber que **Rosa Bonheur** pidió permiso a la policía para vestir pantalones y dibujar en el mercado de caballos. Con **Artura** descubres una obra al día y su historia."
+   },
+   "en": {
+    "titre": "You stop at\nA PAINTING",
+    "chapo": "And want its story",
+    "texte": "Like knowing **Rosa Bonheur** got police permission to wear trousers to sketch at the horse market. With **Artura** you discover one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Zastaneš pred\nSLIKOM",
+    "chapo": "I želiš njenu priču",
+    "texte": "Kao kad saznaš da je **Roza Boner** tražila dozvolu policije da nosi pantalone i crta na konjskoj pijaci. U aplikaciji **Artura** otkrivaš jedno delo dnevno i njegovu priču."
+   },
+   "hu": {
+    "titre": "Megállsz egy\nKÉP ELŐTT",
+    "chapo": "És tudni akarod a történetét",
+    "texte": "Például hogy **Rosa Bonheur** rendőrségi engedélyt kért, hogy nadrágban rajzolhasson a lóvásáron. Az **Artura** appban naponta megismersz egy művet és a történetét."
+   },
+   "it": {
+    "titre": "Ti fermi davanti\nA UN QUADRO",
+    "chapo": "E ne vuoi la storia",
+    "texte": "Come sapere che **Rosa Bonheur** chiese alla polizia il permesso di portare i pantaloni per disegnare al mercato dei cavalli. Con **Artura** scopri un'opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "Te oprești la\nUN TABLOU",
+    "chapo": "Și vrei povestea lui",
+    "texte": "Ca atunci când afli că **Rosa Bonheur** a cerut voie poliției să poarte pantaloni ca să deseneze la târgul de cai. Cu **Artura** descoperi o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Bilder halten\nDICH AUF",
+    "chapo": "Und willst ihre Geschichte",
+    "texte": "Etwa, dass **Rosa Bonheur** eine Polizeierlaubnis bekam, um Hosen zu tragen und auf dem Pferdemarkt zu zeichnen. Mit **Artura** entdeckst du jeden Tag ein Werk und seine Geschichte."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/horloge-astronomique.png",
+     "x": 780,
+     "y": 720,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Te encantan los\nDOCUMENTALES",
+    "chapo": "Sobre cualquier tema",
+    "texte": "Un documental sobre **abejas** o sobre la **Luna**: si te lo explican bien, lo ves entero."
+   },
+   "en": {
+    "titre": "You love\nDOCUMENTARIES",
+    "chapo": "About anything at all",
+    "texte": "A documentary on **bees** or the **Moon**: if it's well explained, you watch the whole thing."
+   },
+   "sr": {
+    "titre": "Obožavaš\nDOKUMENTARCE",
+    "chapo": "O bilo kojoj temi",
+    "texte": "Dokumentarac o **pčelama** ili o **Mesecu**: ako je dobro objašnjen, odgledaš ga do kraja."
+   },
+   "hu": {
+    "titre": "Imádod a\nDOKUFILMEKET",
+    "chapo": "Bármilyen témáról",
+    "texte": "Egy film a **méhekről** vagy a **Holdról**: ha jól elmagyarázzák, végignézed."
+   },
+   "it": {
+    "titre": "Ami i\nDOCUMENTARI",
+    "chapo": "Su qualsiasi argomento",
+    "texte": "Un documentario sulle **api** o sulla **Luna**: se è spiegato bene, lo guardi tutto."
+   },
+   "ro": {
+    "titre": "Iubești\nDOCUMENTARELE",
+    "chapo": "Despre orice subiect",
+    "texte": "Un documentar despre **albine** sau despre **Lună**: dacă e bine explicat, îl vezi până la capăt."
+   },
+   "de": {
+    "titre": "Du liebst\nDOKUS",
+    "chapo": "Über jedes Thema",
+    "texte": "Eine Doku über **Bienen** oder den **Mond**: Wenn sie gut erklärt ist, schaust du sie ganz."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/oiseau-paradis.png",
+     "x": 770,
+     "y": 760,
+     "l": 260
+    }
+   ],
+   "es": {
+    "titre": "Coleccionas\nDATOS RAROS",
+    "chapo": "Y los cuentas en la cena",
+    "texte": "Sabes que los **pulpos** tienen tres corazones y estás deseando que alguien te pregunte."
+   },
+   "en": {
+    "titre": "You collect\nODD FACTS",
+    "chapo": "And share them at dinner",
+    "texte": "You know **octopuses** have three hearts and can't wait for someone to ask."
+   },
+   "sr": {
+    "titre": "Skupljaš\nZANIMLJIVOSTI",
+    "chapo": "I pričaš ih za večerom",
+    "texte": "Znaš da **hobotnice** imaju tri srca i jedva čekaš da te neko pita."
+   },
+   "hu": {
+    "titre": "Furcsa tényeket\nGYŰJTESZ",
+    "chapo": "És vacsoránál elmeséled",
+    "texte": "Tudod, hogy a **polipnak** három szíve van, és alig várod, hogy valaki megkérdezze."
+   },
+   "it": {
+    "titre": "Collezioni\nCURIOSITÀ",
+    "chapo": "E le racconti a cena",
+    "texte": "Sai che i **polpi** hanno tre cuori e non vedi l'ora che qualcuno te lo chieda."
+   },
+   "ro": {
+    "titre": "Colecționezi\nCURIOZITĂȚI",
+    "chapo": "Și le povestești la cină",
+    "texte": "Știi că **caracatițele** au trei inimi și abia aștepți să te întrebe cineva."
+   },
+   "de": {
+    "titre": "Du sammelst\nKURIOSES",
+    "chapo": "Und erzählst sie beim Essen",
+    "texte": "Du weißt, dass **Kraken** drei Herzen haben, und wartest nur darauf, dass jemand fragt."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/violon.png",
+     "x": 800,
+     "y": 700,
+     "l": 200,
+     "rot": 10
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "La {CURIOSIDAD} es el principio de todo lo que sabes"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "{CURIOSITY} is where everything you know begins"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "{RADOZNALOST} je početak svega što znaš"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "A {KÍVÁNCSISÁG} minden tudásod kezdete"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "La {CURIOSITÀ} è l'inizio di tutto ciò che sai"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "{CURIOZITATEA} e începutul a tot ce știi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "{NEUGIER} ist der Anfang von allem, was du weißt"
+    ]
+   }
+  }
+ ]
+}

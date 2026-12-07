@@ -18,8 +18,8 @@ const TITRE = T("notesGras", "Also, nobody tells you these 3 things that", 844);
 const S = [];
 // 1. sa couverture photo
 S.push({ image: img(1), zones: [
-  { id: "titre_l2", type: "efface", box: [30, 736, 1040, 120], masque: "#FFFFFF", recopie: [0, 110] },
-  { id: "titre", type: "texte", police: "tiktok", couleur: "#FFFFFF", ombre: true, box: [40, 640, 1000, 190], lignes: 2, pas: 1.72, taille: T("tiktok", "You will NOT get abs until", 947), masque: "#FFFFFF", recopie: [0, 202], efface: [30, 610, 1040, 145] },
+  { id: "titre_l2", type: "efface", box: [30, 736, 1020, 120], masque: "#FFFFFF", recopie: [18, 110] },
+  { id: "titre", type: "texte", police: "tiktok", couleur: "#FFFFFF", ombre: true, box: [40, 640, 1000, 190], lignes: 2, pas: 1.2, taille: T("tiktok", "You will NOT get abs until", 912), masque: "#FFFFFF", recopie: [33, 202], efface: [30, 610, 1010, 145] },
 ], t: { titre: { en: "You will NOT get abs until\nyou understand this", hu: "NEM lesz kockás hasad,\namíg ezt meg nem érted", sr: "NEĆEŠ imati trbušnjake\ndok ne shvatiš ovo", it: "NON avrai gli addominali\nfinché non capisci questo", ro: "NU vei avea abdomen definit\npână nu înțelegi asta", "pt-BR": "Você NÃO vai ter abdômen\naté entender isso", tr: "Bunu anlayana kadar\nkarın kasların ÇIKMAYACAK" } } });
 // 2. ses planches d'anatomie
 const titreA = (id, y, en) => ({ id, type: "texte", police: "notesGras", couleur: NOIR, box: [20, y - 4, 644, 60], lignes: 1, taille: T("notesGras", en, { "SPINE FLEXION": 478, ROTATION: 343, "ANTI-EXTENSION": 552 }[en]), masque: NOIR, efface: [50, y - 6, 600, 60] });
@@ -43,21 +43,15 @@ S.push({ image: img(3), zones: [
   { id: "titre", type: "texte", police: "notesGras", couleur: NOIR, box: [86, 318, 950, 160], lignes: 2, align: "gauche", vertical: "haut", pas: 1.16, taille: T("notesGras", "One exercise per", 574) },
   item("i1", 540), item("i2", 594), item("i3", 647),
   { id: "series", type: "texte", police: "notes", couleur: NOIR, box: [86, 746, 950, 50], lignes: 1, align: "gauche", taille: LIGNE },
+  { id: "titre2", type: "texte", police: "notesGras", couleur: NOIR, box: [86, 868, 930, 116], lignes: 2, align: "gauche", vertical: "haut", pas: 1.2, taille: TITRE },
+  { id: "app", type: "calyra", box: [86, 1000, 300, 640] },
+  { id: "p", type: "texte", police: "notes", policeAccent: "notesGras", couleur: NOIR, accent: NOIR, box: [420, 1010, 600, 640], lignes: 13, align: "gauche", vertical: "haut", pas: 1.36, taille: CORPS },
 ], t: {
   titre: { en: "One exercise per\nmovement", hu: "Mozgásonként\negy gyakorlat", sr: "Jedna vežba\npo pokretu", it: "Un esercizio\nper movimento", ro: "Un exercițiu\npe mișcare", "pt-BR": "Um exercício\npor movimento", tr: "Her hareket için\ntek egzersiz" },
   i1: { en: "Cable crunch → flexion", hu: "Kábeles hasprés → hajlítás", sr: "Krančevi na sajli → fleksija", it: "Crunch al cavo → flessione", ro: "Abdomene la cablu → flexie", "pt-BR": "Abdominal na polia → flexão", tr: "Kablo crunch → fleksiyon" },
   i2: { en: "Russian twists → rotation", hu: "Orosz csavarás → rotáció", sr: "Ruski uvrtaji → rotacija", it: "Russian twist → rotazione", ro: "Russian twists → rotație", "pt-BR": "Russian twist → rotação", tr: "Russian twist → rotasyon" },
   i3: { en: "Plank → anti-extension", hu: "Plank → anti-extenzió", sr: "Plank → anti-ekstenzija", it: "Plank → anti-estensione", ro: "Plank → anti-extensie", "pt-BR": "Prancha → antiextensão", tr: "Plank → anti-ekstansiyon" },
-  series: { en: "3 x 10–12 reps each", hu: "3 x 10–12 ismétlés mindegyikből", sr: "3 x 10–12 ponavljanja svaka", it: "3 x 10–12 ripetizioni ciascuno", ro: "3 x 10–12 repetări fiecare", "pt-BR": "3 x 10–12 repetições cada", tr: "her biri 3 x 10–12 tekrar" },
-} });
-// 4. la slide Calyra : sa note (sa slide 4), le corps effacé, la vraie capture de l'appli à la place de ses photos
-const corps = { id: "corps", type: "efface", box: [40, 290, 1000, 1370], fond: "#FEFEFE" };
-S.push({ image: img(4), zones: [corps,
-  { id: "titre", type: "texte", police: "notesGras", couleur: NOIR, box: [86, 322, 930, 116], lignes: 2, align: "gauche", vertical: "haut", pas: 1.2, taille: TITRE },
-  { id: "app", type: "calyra", box: [392, 462, 296, 580] },
-  { id: "p", type: "texte", police: "notes", policeAccent: "notesGras", couleur: NOIR, accent: NOIR, box: [86, 1090, 930, 470], lignes: 8, align: "gauche", vertical: "haut", pas: 1.38, taille: CORPS },
-], t: {
-  titre: { en: "The part nobody tells you about abs:", hu: "Amit senki nem mond el a kockás hasról:", sr: "Ono što ti niko ne kaže o trbušnjacima:", it: "Quello che nessuno ti dice sugli addominali:", ro: "Ce nu-ți spune nimeni despre abdomen:", "pt-BR": "O que ninguém te conta sobre abdômen:", tr: "Karın kasları hakkında kimsenin söylemediği:" },
+titre2: { en: "The part nobody tells you about abs:", hu: "Amit senki nem mond el a kockás hasról:", sr: "Ono što ti niko ne kaže o trbušnjacima:", it: "Quello che nessuno ti dice sugli addominali:", ro: "Ce nu-ți spune nimeni despre abdomen:", "pt-BR": "O que ninguém te conta sobre abdômen:", tr: "Karın kasları hakkında kimsenin söylemediği:" },
   p: {
     en: "Abs show when there's less fat over them, and that part happens in the kitchen. What actually changed things for me: tracking my plates with the *Calyra app.* One photo, and I see my calories and protein for the day.",
     hu: "A hasizom akkor látszik, ha kevesebb zsír van rajta, és ez a konyhában dől el. Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat. Egy fotó, és látom a napi kalóriát és fehérjét.",
@@ -67,8 +61,10 @@ S.push({ image: img(4), zones: [corps,
     "pt-BR": "O abdômen aparece quando tem menos gordura por cima, e isso se resolve na cozinha. O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.* Uma foto e eu vejo as calorias e a proteína do dia.",
     tr: "Karın kasları üzerlerinde daha az yağ olduğunda görünür ve bu mutfakta belirlenir. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek. Bir fotoğraf ve günün kalorisini ve proteinini görüyorum.",
   },
+  series: { en: "3 x 10–12 reps each", hu: "3 x 10–12 ismétlés mindegyikből", sr: "3 x 10–12 ponavljanja svaka", it: "3 x 10–12 ripetizioni ciascuno", ro: "3 x 10–12 repetări fiecare", "pt-BR": "3 x 10–12 repetições cada", tr: "her biri 3 x 10–12 tekrar" },
 } });
-// 5. ses 3 conseils (sa slide 4, sans ses photos ni sa phrase d'appli)
+const corps = { id: "corps", type: "efface", box: [40, 290, 1000, 1370], fond: "#FEFEFE" };
+// 4. ses 3 conseils (sa slide 4, sans ses photos ni sa phrase d'appli)
 S.push({ image: img(4), zones: [corps,
   { id: "titre", type: "texte", police: "notesGras", couleur: NOIR, box: [86, 322, 930, 116], lignes: 2, align: "gauche", vertical: "haut", pas: 1.2, taille: TITRE },
   { id: "p", type: "texte", police: "notes", policeAccent: "notesGras", couleur: NOIR, accent: NOIR, box: [86, 500, 930, 1100], lignes: 18, align: "gauche", vertical: "haut", pas: 1.42, taille: CORPS },
@@ -107,7 +103,7 @@ const post = {
     tr: "her hareket için tek egzersiz, o kadar 🤍 karın günü için kaydet\n\n#karınkası #antrenman #spor #fitness #gymgirl",
   },
   musique: { titre: m.musique.titre, url: `https://www.tiktok.com/music/${m.musique.titre.toLowerCase().replace(/[^\w]+/g, "-").replace(/^-|-$/g, "")}-${m.musique.id}` },
-  notes: `Son post « You will NOT get abs until you understand this » (${m.vues} vues, ${m.publie_le}), 4 slides : sa couverture photo (en 2:3, recadrée en 9:16 par \`npm run reprendre -- ${POST} --remplir 1\`, son texte blanc effacé en recopiant le sol de sa photo et réécrit en TikTok Sans), ses planches d'anatomie et ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées : sa slide 4 sert deux fois, une fois pour la slide Calyra (en 4 : la vraie capture de l'appli à la place de ses photos et le témoignage « tracking my plates with the Calyra app »), une fois pour ses 3 conseils (en 5, la dernière).`,
+  notes: `Son post « You will NOT get abs until you understand this » (${m.vues} vues, ${m.publie_le}), 4 slides : sa couverture photo (en 2:3, recadrée en 9:16 par \`npm run reprendre -- ${POST} --remplir 1\`, son texte blanc effacé en recopiant le sol de sa photo et réécrit en TikTok Sans), ses planches d'anatomie et ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. Ses photos avant/après d'une personne réelle et sa phrase d'appli (Gymeo) sont retirées de sa slide 4 (ses 3 conseils, la dernière). La slide Calyra est sa slide 3 (sa liste), complétée dans sa page blanche : la vraie capture de l'appli et le témoignage « tracking my plates with the Calyra app ».`,
   images: { [img(1)]: { source: "@fitgirlglowup", url: URL, slide: 1 }, [img(2)]: { source: "@fitgirlglowup", url: URL, slide: 2 }, [img(3)]: { source: "@fitgirlglowup", url: URL, slide: 3 }, [img(4)]: { source: "@fitgirlglowup", url: URL, slide: 4 } },
   slides,
 };

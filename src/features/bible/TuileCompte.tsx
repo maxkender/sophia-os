@@ -16,9 +16,12 @@
  *
  * 24/11 : une case à cocher devant le @handle sélectionne la tuile pour les actions groupées de la page (étape,
  * label, import, corbeille), en plus des actions de la tuile elle-même.
+ *
+ * 6/12 (Max) : un compte modèle d'un podz le dit (« modèle de … ») ; « Compte modèle d'un podz… », dans le menu, en
+ * fait un.
  */
 import * as React from "react";
-import { ArrowLeft, ArrowRight, ImageOff, Loader2, Pencil, Rocket, RotateCcw, Tags, Trash2, TriangleAlert } from "lucide-react";
+import { ArrowLeft, ArrowRight, ImageOff, Loader2, Pencil, Rocket, RotateCcw, Star, Tags, Trash2, TriangleAlert } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
@@ -35,9 +38,11 @@ export interface ActionsTuile {
   onSupprimerDefinitivement: (c: CompteBible) => void;
   /** Importer ce compte tout de suite (son label existe). */
   onImporter: (c: CompteBible) => void;
+  /** En faire un compte modèle d'un podz (absent : pas d'entrée dans le menu). */
+  onCompteModele?: (c: CompteBible) => void;
 }
 
-export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage, podzValide, source, selectionne, onSelectionner }: {
+export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage, podzValide, source, modeleDe, selectionne, onSelectionner }: {
   c: CompteBible; aussi?: boolean; actions: ActionsTuile; occupe?: boolean;
   /** Cochée pour les actions groupées ; absente (`onSelectionner` non donné) : pas de case. */
   selectionne?: boolean;
@@ -50,6 +55,8 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
   podzValide?: boolean;
   /** Sa source, si le compte en est déjà une (avec les labels qu'elle porte). */
   source?: SourceDuCompte | null;
+  /** Les podz dont ce compte est un compte modèle (leurs noms). */
+  modeleDe?: string[];
 }) {
   const [edition, setEdition] = React.useState(false);
   const [note, setNote] = React.useState(c.note_import ?? "");
@@ -60,8 +67,13 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
   const stats = [c.vues_mediane != null ? `méd. ${vuesCourtes(c.vues_mediane)}` : null, c.meilleur_post_vues != null ? `pic ${vuesCourtes(c.meilleur_post_vues)}` : null].filter(Boolean).join(" · ");
 
   const changerLabel: EntreeMenu = { libelle: "Changer de label", icone: Tags, onClick: () => actions.onChangerLabel(c) };
+  const onCompteModele = actions.onCompteModele;
+  const compteModele: EntreeMenu | false = Boolean(onCompteModele) && {
+    libelle: "Compte modèle d'un podz…", icone: Star, titre: "Le podz choisi refera les posts de ce compte qui ont marché.", onClick: () => onCompteModele?.(c),
+  };
   const modifier: EntreeMenu = { libelle: "Modifier la note et la remarque", icone: Pencil, onClick: ouvrir };
   const supprimer: EntreeMenu = { libelle: "Supprimer", icone: Trash2, danger: true, onClick: () => actions.onSupprimer(c) };
+  const modele = modeleDe?.length ? modeleDe.join(", ") : null;
   const dansBatch = c.etape === "prochain_batch";
   const pret = blocage === "pret";
   // L'action principale, toujours visible ; les autres dans le menu.
@@ -73,11 +85,11 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
     : null;
   const menu: (EntreeMenu | false)[] = c.supprime_at
     ? [{ libelle: "Supprimer pour de bon", icone: Trash2, danger: true, onClick: () => actions.onSupprimerDefinitivement(c) }]
-    : podzValide ? [changerLabel, modifier, supprimer]
+    : podzValide ? [changerLabel, compteModele, modifier, supprimer]
     : [
       pret && !dansBatch && { libelle: "Prochain batch", icone: ArrowRight, onClick: () => actions.onEtape(c, "prochain_batch") },
       dansBatch && { libelle: "Retirer", icone: ArrowLeft, titre: "Retirer du prochain batch : le compte revient dans « À importer ».", onClick: () => actions.onEtape(c, "a_importer") },
-      changerLabel, modifier, supprimer,
+      changerLabel, compteModele, modifier, supprimer,
     ];
 
   return (
@@ -111,9 +123,19 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
           )}
           <MenuActions nom={`Actions de @${c.handle}`} entrees={menu} className="!static" classePanneau="left-0 top-9" classeBouton="inline-flex size-6 shrink-0 items-center justify-center rounded-full text-stone-400 transition hover:bg-stone-100 hover:text-stone-900 aria-expanded:bg-stone-100 aria-expanded:text-stone-900 dark:hover:bg-stone-800 dark:hover:text-white" />
         </div>
-        {(aussi || source || (montrerBlocage && blocage)) && (
+        {(aussi || source || modele || (montrerBlocage && blocage)) && (
           <div className="mt-1 flex flex-wrap gap-1">
             {aussi && <span className="inline-block rounded-full bg-stone-100 px-1.5 py-px text-[10px] text-stone-500 dark:bg-stone-800">aussi ici</span>}
+            {modele && (
+              <span
+                data-testid={`modele-${c.handle}`}
+                className="inline-flex max-w-full items-center gap-0.5 rounded-full bg-violet-50 px-1.5 py-px text-[10px] font-medium text-violet-700 ring-1 ring-violet-200"
+                title={`Compte modèle de ${modele} : le podz refait ses posts qui ont marché.`}
+              >
+                <Star className="size-2.5 shrink-0" aria-hidden />
+                <span className="min-w-0 truncate">modèle de {modele}</span>
+              </span>
+            )}
             {source && (
               <span className="inline-block rounded-full bg-sky-50 px-1.5 py-px text-[10px] font-medium text-sky-700 ring-1 ring-sky-200" title="Ce compte est déjà une source de l'OS : il reste à lui donner le label de cette carte.">
                 déjà une source{source.labels.length ? ` · ${source.labels.join(", ")}` : ""}

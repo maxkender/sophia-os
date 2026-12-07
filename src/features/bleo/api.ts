@@ -825,3 +825,67 @@ export async function clorePlanB(planId: string, decision: DecisionPlanB, note?:
   if (error) throw error;
   return data as { comptes: number };
 }
+
+// ---------------------------------------------------------------------------------------
+// Où il manque des imports neufs (0997) : `bleo_imports_manquants()`, en lecture seule.
+
+/** Les motifs de refus d'un post à l'import (contenus.import_erreur). */
+export type MotifRefus = "note" | "sticker" | "slides" | "pertinence" | "nettoyage" | "autre";
+
+export interface LabelImportsManquants {
+  label_id: string;
+  label: string;
+  slug: string;
+  /** Les places du plan, par catégorie. */
+  creneaux: number;
+  tests: number;
+  recolte: number;
+  gagnant_servi: number;
+  non_gagnant: number;
+  /** Places de test par jour de la file à juger (hors anglais), et celles que le plan utilise. */
+  capacite: number;
+  utilise: number;
+  /** Tests posés au-delà de la part, à la place d'un non-gagnant (0992). */
+  tests_au_dela: number;
+  /** Limite d'âge d'un import à tester, en jours. */
+  age_max: number;
+  /** Tests par jour pris pour compter les jours : max(tests du plan, capacité). */
+  rythme: number;
+  /** Imports à tester (dans leur limite d'âge), dont frais (moins de `import_frais_jours`). */
+  imports: number;
+  imports_frais: number;
+  /** Contenus de podz à tester. */
+  podz: number;
+  /** Tests qui restent à faire (2 par contenu, moins ceux déjà faits ou posés). */
+  tests_restants: number;
+  /** Ceux qui seront faits avant que leur import passe la limite d'âge. */
+  tests_servis: number;
+  /** Jours de tests à partir de demain, au rythme du plan, sans les imports à venir. */
+  jours: number;
+  sources_actives: number;
+  /** Comptes proposés par les éclaireurs, en attente dans la Bible. */
+  candidats: number;
+  recus_14j: number;
+  acceptes_14j: number;
+  refuses_14j: number;
+  refus: Record<MotifRefus, number>;
+  /** Dernier import accepté (60 jours au plus), jour de Paris. */
+  dernier_import: string | null;
+}
+
+export interface ImportsManquants {
+  /** Le jour du dernier plan actif (null : aucun plan). */
+  jour: string | null;
+  run_id?: string;
+  tirage_le?: string;
+  calcule_le?: string;
+  import_frais_jours?: number;
+  passages_test?: number;
+  labels: LabelImportsManquants[];
+}
+
+export async function lireImportsManquants(): Promise<ImportsManquants> {
+  const { data, error } = await supabase.rpc("bleo_imports_manquants");
+  if (error) throw error;
+  return data as ImportsManquants;
+}

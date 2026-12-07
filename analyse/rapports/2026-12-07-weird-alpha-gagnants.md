@@ -148,3 +148,40 @@ Réserves :
 Proposition : psychologiefaits et History dans les langues où ils percent (hu, el, it, tr, es, nl,
 fi, no, lt, lv, sr, he), avec au plus 1 à 2 comptes de plus par langue. Le reste en alpha_male (les
 25 qui l'ont déjà le gardent seul). Mesure : `04` par label et `08` sur les comptes déplacés, à J+7.
+
+## Complément 3 (7/12) : la règle « gratin 3 jours », prête pour le moteur
+
+Fichiers : `outils/gratin-weird-alpha-2026-12-07/`.
+- `0997_bleo_gratin.sql` : la migration, à copier dans `supabase/migrations/`.
+- `essai.sql` : l'essai à blanc, dans une transaction annulée.
+- `test_local.sql` : le test sur un Postgres local.
+
+**La règle.** Réglage `bleo.gratin` = `{"labels": {"weird-alpha": "2026-12-11"}, "dix_k_jours": 30}`.
+- **Les contenus tirés :** jusqu'au plan du 11/12, le tirage ne prend dans weird_alpha que les
+  contenus qui ont fait 10 k depuis moins de 30 jours (25 aujourd'hui). La fatigue habituelle fait
+  passer les langues neuves d'abord.
+- **Le reste du label :** il ne sort qu'à un nouveau repli 7, quand le compte n'a plus rien d'autre.
+  La relâche est alors `hors_gratin`, et c'est compté dans le résumé du tirage (`gratin`).
+- **Les tests :** plus de test pour les contenus de podz du label. Un seul passage de test par import.
+- **Les comptes qui ont d'autres labels** prennent le reste de leurs créneaux dans ces labels.
+
+**Vérifié :**
+- les 7 blocs remplacés existent une fois chacun dans `bleo_tirage` en prod (md5 bf24f825…) ;
+- le nouveau code compile et se comporte comme prévu sur un tirage miniature (Postgres 16 local) :
+  gratin d'abord, `hors_gratin` en dernier recours, contenu de podz jamais tiré, import à un test ;
+  après la date, plan identique à aujourd'hui.
+
+**Pas fait :** l'essai à blanc sur la vraie base. L'analyste n'écrit pas en prod, même dans une
+transaction annulée. C'est `essai.sql`, pour qui applique.
+
+**Attendu :**
+- 150 créneaux weird_alpha sur 3 jours, dont environ 98 en langue neuve ;
+- environ 52 créneaux reprennent un gratin déjà passé dans la langue, puis `hors_gratin` ;
+  c'est surtout en anglais, en espagnol d'Amérique latine, en allemand et en français ;
+- environ 14 posts à 10 k, contre ~6.
+
+**Calendrier :**
+- appliquer le 8/12 au matin : gratin pour les plans des 9, 10 et 11/12 ;
+- puis fermer weird_alpha et basculer les comptes avant le tirage du 11/12 à 14 h, après avoir
+  vérifié que la bascule ne retire pas le plan du jour (P100).
+- L'A/B P78 n'est plus lisible pendant ce temps.

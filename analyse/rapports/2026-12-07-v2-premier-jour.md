@@ -19,10 +19,11 @@ Requêtes : `analyse/outils/v2-premier-jour-2026-12-07/requetes.sql`.
   - 12 posts à 10 k, contre 4 à 9 du 2 au 5/12 ;
   - 36 % des posts à 1 k ou plus, contre 17 à 21 % ;
   - médiane de 746 vues, contre 565 à 672.
-- **Pronostic : en dessous.** Les taux de ces deux dernières semaines appliqués au plan donnent 12,7 posts à 10 k à J1 ; il y en a 12.
-  - À maturité, cela fait environ 31 à 35 posts à 10 k, soit 6 à 7 %.
+- **Pronostic : dans la fourchette** (corrigé après la remarque de Max, voir la dernière section).
+  - Projection à J3 : environ 39 posts à 10 k (7,5 %), entre 34 et 44.
   - Le rapport du 6/12 annonçait 8,4 pour 100 créneaux. Sur les posts réellement publiés, cela fait 41 posts à 10 k (8 %).
-  - L'écart vient des taux du rapport, pris du 16/11 au 2/12 : ils sont plus hauts que ceux d'aujourd'hui. Le plan, lui, n'y est pour rien.
+  - Avant V2 : 13 à 20 par jour du 1 au 5/12, 36 les 29 et 30/11.
+  - La première version de ce rapport disait « en dessous » (31 à 35). Elle multipliait les 12 posts déjà à 10 k par 2,6. C'est trop peu de posts pour projeter, et c'était faux.
 - **Une partie du mieux vient du jour, pas de V2.** Le 6/12, les autres labels ont aussi monté.
   - Part des posts à 1 k : +6 points pour les podz, +11 pour les imports, +16 pour les labels anciens.
   - Le changement de mélange explique à lui seul +6 points. Le reste, c'est le jour.
@@ -87,10 +88,10 @@ Ce que ces taux donnent :
 
 ## Ce qui ne marche pas
 
-- **Les taux ont baissé depuis le rapport.** Le pronostic du 6/12 reposait sur la période du 16/11 au 2/12. Du 23/11 au 4/12 :
+- **Les taux par type ont baissé depuis le rapport.** Le pronostic du 6/12 reposait sur la période du 16/11 au 2/12. Du 23/11 au 4/12 :
   - un 10 k en langue neuve fait 13,5 % au lieu de 15,6 % ;
   - un test d'import fait 6 % au lieu de 11,4 %.
-  - Le gain relatif tient : +51 % avec les mêmes taux, contre +70 % pronostiqués. Mais le niveau est plus bas.
+  - Pourtant les posts du 6/12 font mieux à J1 que ces taux : la projection (39) rejoint le pronostic (41).
 - **Rien encore pour beau_smart_girl, clean_study et weird_alpha**, ni pour les 40 tests d'import du jour. C'est attendu : 1 à 2 posts à 10 k chacun au plus, à J1.
 - **On ne publie que 86 % du plan :** 553 posts publiés pour 642 créneaux. C'était déjà le cas avant V2 (environ 550 par jour).
 
@@ -107,13 +108,56 @@ Ce que ces taux donnent :
 
 | Action | Qui | Gain attendu | Comment on saura |
 | --- | --- | --- | --- |
-| Ne rien toucher à V2 avant le relevé J3 | Max | éviter de juger sur 12 posts | J3 du 6/12, le 9/12 au matin : environ 31 à 35 posts à 10 k attendus (6 à 7 %), 41 pour le pronostic |
-| Refaire les pronostics avec les taux des deux dernières semaines | analyste | des attentes justes : environ 35 posts à 10 k par jour au lieu de 41 à 54 sur ces labels | P77, mesure du mardi 8/12 |
+| Ne rien toucher à V2 avant le relevé J3 | Max | éviter de juger sur une journée | J3 du 6/12, le 9/12 au matin : 34 à 44 posts à 10 k attendus (projection 39), 41 pour le pronostic |
+| Projeter chaque jour V2 depuis son J1 avec le modèle par tranche (requête 6) | analyste | un verdict dès J+1, à ±5 posts près, au lieu d'attendre J3 | P77, mesure du mardi 8/12 (J1 du 7/12) |
 | Lire les J1 des 7 et 8/12 contre les autres labels | analyste | séparer l'effet du jour (dimanche) de celui de V2 | % à 1 k des labels anciens contre les podz : l'écart doit rester d'environ +6 points |
 | Imports frais pour RH et clean_study (P75, P93) | Max, éclaireurs | inchangé : c'est le seul levier qui crée de nouveaux gagnants | imports valides par semaine |
 
 ## Suivi des pistes précédentes
 
-- **P77 :** premier jour lu à J1. Le mélange est conforme ; les posts à 10 k sont en dessous du pronostic, parce que les taux ont baissé. Verdict au J3 du 9/12.
+- **P77 :** premier jour lu à J1. Le mélange est conforme, et la projection à J3 (39, entre 34 et 44) est dans la fourchette du pronostic (41). Verdict au J3 du 9/12.
 - **P73 :** V2 tourne comme prévu le premier jour (full tests 109 → 3).
 - **P75 :** toujours aucun import frais dans RH, clean_study, weird_alpha et alpha_male.
+
+## Correction : projection à J3 depuis le J1 (7/12, après la remarque de Max)
+
+**Ce qui était faux.** La première version projetait 31 à 35 posts à 10 k à J3. Elle multipliait par 2,6 les 12 posts déjà à 10 k à J1. Or ce rapport J3/J1 va de 1,7 à 3,9 selon le jour : 12 posts ne suffisent pas pour projeter.
+
+**La méthode retenue** utilise les vues J1 des 514 posts.
+- On calcule la probabilité d'être à 10 k à J3 selon la tranche de vues à J1 et le type de créneau. Elle est mesurée du 23/11 au 4/12 (requête 6).
+- Exemple, un 10 k en langue neuve : de 2 % sous 1 k à J1, à 11 % de 3 à 5 k, puis à 62 % de 5 à 10 k.
+- Contrôle : chaque jour du 23/11 au 4/12 est prédit sans ses propres posts. L'écart entre prévu et réel va de 0 à 5 posts, avec une erreur moyenne d'environ 2.
+
+**Contrôle, jour par jour : posts à 10 k à J3, prévus et réels**
+
+| Jour | Prévu | Réel |
+| --- | --- | --- |
+| 23/11 | 31,7 | 33 |
+| 24/11 | 35,5 | 33 |
+| 25/11 | 38,2 | 33 |
+| 26/11 | 29,8 | 30 |
+| 28/11 | 23,6 | 26 |
+| 29/11 | 35,6 | 36 |
+| 30/11 | 37,6 | 36 |
+| 1/12 | 20,0 | 20 |
+| 2/12 | 15,9 | 18 |
+| 3/12 | 13,5 | 16 |
+| 4/12 | 11,9 | 13 |
+
+**Le 6/12 : posts par tranche de vues à J1, et 10 k attendus à J3**
+
+| Type | < 1 k | 1 à 3 k | 3 à 5 k | 5 à 10 k | ≥ 10 k | 10 k attendus à J3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10 k en langue neuve | 71 | 29 | 17 | 12 | 6 | 18,3 |
+| 10 k resservi | 88 | 34 | 26 | 9 | 6 | 18,0 |
+| sans 10 k | 134 | 30 | 6 | 3 | 0 | 1,9 |
+| test d'import | 31 | 7 | 1 | 1 | 0 | 0,8 |
+| full test | 3 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | | | | | **12** | **38,8** |
+
+**Le verdict corrigé**
+- Environ 39 posts à 10 k à J3, soit 7,5 % des 514 posts, entre 34 et 44.
+- **C'est le pronostic du 6/12** : 41 posts à 10 k, soit 8 %, sur les posts réellement publiés.
+- Le même modèle donne 12,9 pour le 5/12, dernier jour avant V2 : trois fois moins.
+- Une partie du mieux vient du jour : les autres labels montent aussi le 6/12.
+- Les 75 posts entre 3 et 10 k à J1 portent la projection : un sur deux environ finit à 10 k.

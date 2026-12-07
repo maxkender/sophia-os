@@ -76,9 +76,7 @@ Regarde **toujours** la planche de chaque langue, puis en taille réelle avec l'
 
 1. **Les langues « à PRÉPARER »** de ta boîte (`npm run boite`) : une langue qui s'ouvre se prépare et se livre le jour même (`pods/ROUTINE.md` §5.6).
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
-3. **Puis ses listes blanches avec une slide Delesta, de la plus vue à la moins vue**, jamais deux fois la même. Fait : **ma-001** « les symptômes bizarres de l'anxiété que personne ne t'explique » (99 k, 07/12, livré dans les 7 langues). Suivants, leurs slides déjà dans `images/source/` :
-	- « les habitudes bizarres qui sont en fait de la dépression » (94,2 k, `7713305395342675239`, 7 slides, Delesta en slide 4, « perso j'écris dans l'app delesta ce qui m'angoisse pour tout évacuer et ça m'aide énormément ») : un sujet plus lourd (la dépression) ; garde ses mots exacts, rien de plus, et la slide Artura en témoignage (« ça m'aide énormément » → « et ça m'aide ») ;
-	- « ce que des années d'anxiété font à ton corps » (34,8 k, `7715154631722110247`, 8 slides, Delesta en slide 6) ;
+3. **Puis ses listes blanches avec une slide Delesta, de la plus vue à la moins vue**, jamais deux fois la même. Fait : **ma-001** « les symptômes bizarres de l'anxiété que personne ne t'explique » (99 k, 07/12), **ma-002** « les habitudes bizarres qui sont en fait de la dépression » (94,2 k, 07/12, la slide Artura en 4, « et ça m'aide ») et **ma-003** « ce que des années d'anxiété font à ton corps » (34,8 k, 07/12, la slide Artura en 6), livrés dans les 7 langues. Suivant, ses slides déjà dans `images/source/` :
 	- « ce que l'anxiété fait à ton corps sans que tu le remarques » (9,6 k, `7716279144446692641`, 9 slides, Delesta en slide 6, « ça m'apaise énormément » à adoucir).
 	Puis ses nouvelles listes blanches (la veille du lundi). Quand elles sont toutes faites : des déclinaisons de ma-001 (BLEO, la boîte).
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.

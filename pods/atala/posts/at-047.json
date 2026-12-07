@@ -1,0 +1,430 @@
+{
+ "id": "at-047",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7703199776250072353",
+  "vues": 73500,
+  "publie_le": "2026-11-01",
+  "accroche": "courir pendant tes règles"
+ },
+ "titre": {
+  "en": "period runs do and don’ts",
+  "fr": "courir et règles : les do & don’ts",
+  "de": "laufen mit periode: die do & don’ts",
+  "it": "correre col ciclo: i do & don’ts",
+  "es-419": "correr con la regla: los do & don’ts",
+  "hu": "futás és menzesz: a do & don’ts",
+  "ro": "alergat și ciclu: do & don’ts",
+  "tr": "regl döneminde koşu: do & don’ts",
+  "el": "τρέξιμο με περίοδο: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #periodtips #girlswhorun #runningtips #runnergirl",
+  "fr": "#courseapied #regles #girlswhorun #running #conseil",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « courir pendant tes règles » (@hannah.run5, 73,5 k : ce qui empire / ce qui aide). Conseils de confort seulement (sorties douces, sommeil, soupe, fer, bouillotte, tisane), aucun médicament ni promesse de soin. Objets neufs : soupe, epinards, chocolat-noir, jean ; couverture : coureuse-hiver. Carte Calyra au milieu des « Do » de la slide 3 (la cuisine). Remake d'un post prouvé de la boîte (liste « posts prouvés à refaire » du 07/12), au format do & don'ts de leur tube, style `objets`. Vignette Calyra : la carte calories et macros et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 07/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "period runs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir et règles :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen mit periode:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "correre col ciclo:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr con la regla:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futás és menzesz:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat și ciclu:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "regl döneminde koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο με περίοδο:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/montre.png",
+    "images/objets/masque.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "the runs",
+    "do": [
+     "gentle runs\nor walks",
+     "shorter runs",
+     "more sleep"
+    ],
+    "dont": [
+     "sprinting\nanyway",
+     "5 hours\nof sleep"
+    ]
+   },
+   "fr": {
+    "titre": "les sorties",
+    "do": [
+     "de la marche\ndouce",
+     "des sorties\ncourtes",
+     "dormir plus"
+    ],
+    "dont": [
+     "sprinter\nquand même",
+     "dormir 5 h"
+    ]
+   },
+   "de": {
+    "titre": "die läufe",
+    "do": [
+     "sanft laufen\noder gehen",
+     "kürzere läufe",
+     "mehr schlaf"
+    ],
+    "dont": [
+     "trotzdem\nsprinten",
+     "5 stunden\nschlaf"
+    ]
+   },
+   "it": {
+    "titre": "le corse",
+    "do": [
+     "camminate\no corse lente",
+     "corse brevi",
+     "dormire di più"
+    ],
+    "dont": [
+     "scatti\ncomunque",
+     "dormire 5 ore"
+    ]
+   },
+   "es-419": {
+    "titre": "las salidas",
+    "do": [
+     "trote suave\no caminar",
+     "salidas cortas",
+     "dormir más"
+    ],
+    "dont": [
+     "sprints\nigual",
+     "dormir 5 horas"
+    ]
+   },
+   "hu": {
+    "titre": "a futások",
+    "do": [
+     "laza futás\nvagy séta",
+     "rövidebb\nfutások",
+     "több alvás"
+    ],
+    "dont": [
+     "sprint\nmindenáron",
+     "5 óra alvás"
+    ]
+   },
+   "ro": {
+    "titre": "alergările",
+    "do": [
+     "ieșiri\nușoare",
+     "ieșiri scurte",
+     "mai mult somn"
+    ],
+    "dont": [
+     "sprint\noricum",
+     "5 ore de somn"
+    ]
+   },
+   "tr": {
+    "titre": "koşular",
+    "do": [
+     "hafif koşu\nya da yürüyüş",
+     "kısa koşular",
+     "daha çok uyku"
+    ],
+    "dont": [
+     "yine de\ndepar",
+     "5 saat uyku"
+    ]
+   },
+   "el": {
+    "titre": "οι έξοδοι",
+    "do": [
+     "ήπιο τρέξιμο\nή περπάτημα",
+     "πιο σύντομες\nέξοδοι",
+     "περισσότερος\nύπνος"
+    ],
+    "dont": [
+     "σπριντ\nπαρ’ όλα αυτά",
+     "5 ώρες ύπνος"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/soupe.png",
+    "calyra",
+    "images/objets/epinards.png"
+   ],
+   "dont": [
+    "images/objets/cafes.png",
+    "images/objets/burger.png"
+   ],
+   "en": {
+    "titre": "the kitchen",
+    "do": [
+     "a warm soup",
+     "your macros in\nthe calyra app",
+     "iron-rich\nfoods"
+    ],
+    "dont": [
+     "too much\ncoffee",
+     "fast food"
+    ]
+   },
+   "fr": {
+    "titre": "la cuisine",
+    "do": [
+     "une soupe\nchaude",
+     "tes macros via\nl’appli calyra",
+     "du fer\nau menu"
+    ],
+    "dont": [
+     "trop de café",
+     "les fast-foods"
+    ]
+   },
+   "de": {
+    "titre": "die küche",
+    "do": [
+     "warme suppe",
+     "makros in der\ncalyra-app",
+     "eisenreiches\nessen"
+    ],
+    "dont": [
+     "zu viel kaffee",
+     "fast food"
+    ]
+   },
+   "it": {
+    "titre": "la cucina",
+    "do": [
+     "una zuppa\ncalda",
+     "i tuoi macro\nnell’app calyra",
+     "cibi ricchi\ndi ferro"
+    ],
+    "dont": [
+     "troppo caffè",
+     "fast food"
+    ]
+   },
+   "es-419": {
+    "titre": "la cocina",
+    "do": [
+     "una sopa\ncaliente",
+     "tus macros en\nla app calyra",
+     "comida rica\nen hierro"
+    ],
+    "dont": [
+     "mucho café",
+     "comida rápida"
+    ]
+   },
+   "hu": {
+    "titre": "a konyha",
+    "do": [
+     "meleg leves",
+     "makrók a\ncalyra\nalkalmazásban",
+     "vasban gazdag\nételek"
+    ],
+    "dont": [
+     "túl sok kávé",
+     "gyorskaja"
+    ]
+   },
+   "ro": {
+    "titre": "bucătăria",
+    "do": [
+     "supă caldă",
+     "macro-urile în\naplicația\ncalyra",
+     "alimente\nbogate în fier"
+    ],
+    "dont": [
+     "prea multă\ncafea",
+     "fast-food"
+    ]
+   },
+   "tr": {
+    "titre": "mutfak",
+    "do": [
+     "sıcak çorba",
+     "makrolar\ncalyra\nuygulamasında",
+     "demirli\nbesinler"
+    ],
+    "dont": [
+     "çok fazla\nkahve",
+     "fast food"
+    ]
+   },
+   "el": {
+    "titre": "η κουζίνα",
+    "do": [
+     "ζεστή σούπα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "τροφές\nμε σίδηρο"
+    ],
+    "dont": [
+     "πολύς καφές",
+     "fast food"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bouillotte.png",
+    "images/objets/the.png",
+    "images/objets/chocolat-noir.png"
+   ],
+   "dont": [
+    "images/objets/vin.png",
+    "images/objets/jean.png"
+   ],
+   "en": {
+    "titre": "comfort",
+    "do": [
+     "a hot water\nbottle",
+     "ginger tea",
+     "a square of\ndark chocolate"
+    ],
+    "dont": [
+     "a glass\nof wine",
+     "tight jeans"
+    ]
+   },
+   "fr": {
+    "titre": "le confort",
+    "do": [
+     "une bouillotte",
+     "une tisane\ngingembre",
+     "un carré de\nchocolat noir"
+    ],
+    "dont": [
+     "l’alcool",
+     "un jean serré"
+    ]
+   },
+   "de": {
+    "titre": "wohlfühlen",
+    "do": [
+     "wärmflasche",
+     "ingwertee",
+     "ein stück\nzartbitter"
+    ],
+    "dont": [
+     "alkohol",
+     "enge jeans"
+    ]
+   },
+   "it": {
+    "titre": "il comfort",
+    "do": [
+     "una borsa\ncalda",
+     "tisana\nallo zenzero",
+     "un quadratino\ndi fondente"
+    ],
+    "dont": [
+     "alcol",
+     "jeans stretti"
+    ]
+   },
+   "es-419": {
+    "titre": "el confort",
+    "do": [
+     "bolsa de\nagua caliente",
+     "té de jengibre",
+     "chocolate\namargo"
+    ],
+    "dont": [
+     "alcohol",
+     "jeans\najustados"
+    ]
+   },
+   "hu": {
+    "titre": "a kényelem",
+    "do": [
+     "termofor",
+     "gyömbértea",
+     "egy kocka\nétcsokoládé"
+    ],
+    "dont": [
+     "alkohol",
+     "szűk farmer"
+    ]
+   },
+   "ro": {
+    "titre": "confortul",
+    "do": [
+     "sticlă\ncu apă caldă",
+     "ceai\nde ghimbir",
+     "un pătrățel\nde ciocolată"
+    ],
+    "dont": [
+     "alcool",
+     "blugi strâmți"
+    ]
+   },
+   "tr": {
+    "titre": "konfor",
+    "do": [
+     "sıcak su\ntorbası",
+     "zencefil çayı",
+     "bitter\nçikolata"
+    ],
+    "dont": [
+     "alkol",
+     "dar kot"
+    ]
+   },
+   "el": {
+    "titre": "η άνεση",
+    "do": [
+     "θερμοφόρα",
+     "τσάι τζίντζερ",
+     "μαύρη\nσοκολάτα"
+    ],
+    "dont": [
+     "αλκοόλ",
+     "στενό τζιν"
+    ]
+   }
+  }
+ ]
+}

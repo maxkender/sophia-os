@@ -1,0 +1,607 @@
+{
+  "id": "kt-008",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+    "vues": 34200,
+    "publie_le": "2026-10-23",
+    "accroche": "top 4 ways to make your face uglier in a week: (backed by actual research & studies)"
+  },
+  "titre": {
+    "en": "top 4 ways to make your face uglier in a week",
+    "hu": "4 mód, hogy egy hét alatt csúnyább legyen az arcod",
+    "sr": "4 načina da ti lice bude ružnije za nedelju dana",
+    "it": "4 modi per rendere il tuo viso più brutto in una settimana",
+    "ro": "4 moduri să-ți urâțești fața într-o săptămână",
+    "pt-BR": "4 jeitos de deixar seu rosto mais feio em uma semana",
+    "tr": "bir haftada yüzünü daha çirkin yapmanın 4 yolu"
+  },
+  "legendes": {
+    "en": "one week, 4 habits, and the studies behind them ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+    "hu": "egy hét, 4 szokás, és a tanulmányok mögöttük ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+    "sr": "jedna nedelja, 4 navike i studije iza njih ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+    "it": "una settimana, 4 abitudini e gli studi dietro ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+    "ro": "o săptămână, 4 obiceiuri și studiile din spatele lor ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+    "pt-BR": "uma semana, 4 hábitos e os estudos por trás deles ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+    "tr": "bir hafta, 4 alışkanlık ve arkasındaki çalışmalar ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/plage-coquillage-7359401949991897861"
+  },
+  "notes": "Remake de son post à 34,2 k (23/10, « top 4 ways to make your face uglier in a week: (backed by actual research & studies) », 6 slides), listé par la boîte parmi les posts prouvés à refaire. SANS IA : ses slides au pixel près (images/source/7699957965951929614). Ses quatre études, déjà vérifiées chez nous, avec leurs textes traduits : Kwok 2015 (les mains, comme kt-005 n°1), Draelos & DiNardo 2006 (ce qui bouche les pores, comme kt-002 n°2, avec la même phrase Calyra), Roh 2006 (le sébum, comme kt-003 n°1), Chularojanamontri 2014 (les hydratants : texte neuf, son « moisturizer can actually help acne » adouci en « help the skin barrier and make acne routines easier to stick with », ce que dit la revue). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : sa phrase d'appli (« i use the acnera app to scan products before they touch my face ») devient « same goes for food: i use the Calyra app to see what's actually on my plate… », rien sur la peau ; carte App Store → vraie carte calories et macros et logo. Photos remplacées par la banque : couverture (une célébrité) → une fille vue d'en haut, de dos ; slide 2 (deux visages) → des mains baguées, des mains sur des papiers ; slide 3 (produits de marque, rayons avec visages) → un bouquet recadré sans visage ni téléphone, une assiette de penne ; slide 5 (une fille au bandeau, visage) → une fille de dos en queue de cheval. Gardés : ses gros plans de peau grasse et ses bulles d'huile (slide 4), la joue avec sa crème (slide 5), son ventre, son chaton. Son @ effacé, « follow for more! ».",
+  "images": {
+    "images/source/7699957965951929614/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 1
+    },
+    "images/source/7699957965951929614/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 2
+    },
+    "images/source/7699957965951929614/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 3
+    },
+    "images/source/7699957965951929614/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 4
+    },
+    "images/source/7699957965951929614/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 5
+    },
+    "images/source/7699957965951929614/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@kittyglows.skin/photo/7699957965951929614",
+      "slide": 6
+    },
+    "images/banque/bandeau-dessus.jpg": {
+      "source": "banque",
+      "banque": "1cb9b8e2-04d6-442e-a0ef-4af57276e019"
+    },
+    "images/banque/mains-bagues.jpg": {
+      "source": "banque",
+      "banque": "05b2fa9a-b9a4-4e04-bcc5-fa878642dd06"
+    },
+    "images/banque/mains-papiers.jpg": {
+      "source": "banque",
+      "banque": "05185a85-bc16-45bd-9843-b3f1d41cd963"
+    },
+    "images/banque/bouquet.jpg": {
+      "source": "banque",
+      "banque": "05813528-b415-48b0-97f1-c20e30cbfe45"
+    },
+    "images/banque/penne-main.jpg": {
+      "source": "banque",
+      "banque": "be5b9ece-a0ed-4e1c-948b-7f1a0e8e7ef1"
+    },
+    "images/banque/queue-cheval.jpg": {
+      "source": "banque",
+      "banque": "153efbd5-4203-4204-85f5-923176d268c7"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7699957965951929614/1.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "couverture",
+          "box": [
+            60,
+            562,
+            960,
+            206
+          ],
+          "taille": 59,
+          "pas": 1.5
+        },
+        {
+          "id": "arobase",
+          "type": "efface",
+          "box": [
+            395,
+            798,
+            290,
+            52
+          ]
+        },
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            934,
+            521,
+            425
+          ],
+          "src": "images/banque/bandeau-dessus.jpg",
+          "cadre": [
+            0,
+            450,
+            1041,
+            849
+          ],
+          "garder": [
+            385,
+            930,
+            140,
+            120
+          ]
+        },
+        {
+          "id": "s",
+          "type": "petit",
+          "box": [
+            60,
+            1372,
+            960,
+            62
+          ],
+          "taille": 42
+        }
+      ],
+      "en": {
+        "t": "top 4 ways to make your\nface uglier in a week:",
+        "s": "(backed by actual research & studies)"
+      },
+      "hu": {
+        "t": "4 mód, hogy egy hét alatt\ncsúnyább legyen az arcod:",
+        "s": "(valódi kutatások és tanulmányok alapján)"
+      },
+      "sr": {
+        "t": "4 načina da ti lice\nbude ružnije za nedelju dana:",
+        "s": "(potkrepljeno pravim istraživanjima i studijama)"
+      },
+      "it": {
+        "t": "4 modi per rendere il tuo viso\npiù brutto in una settimana:",
+        "s": "(basato su vere ricerche e studi)"
+      },
+      "ro": {
+        "t": "4 moduri să-ți urâțești\nfața într-o săptămână:",
+        "s": "(susținut de cercetări și studii reale)"
+      },
+      "pt-BR": {
+        "t": "4 jeitos de deixar seu rosto\nmais feio em uma semana:",
+        "s": "(com base em pesquisas e estudos de verdade)"
+      },
+      "tr": {
+        "t": "bir haftada yüzünü daha\nçirkin yapmanın 4 yolu:",
+        "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+      }
+    },
+    {
+      "image": "images/source/7699957965951929614/2.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            222
+          ],
+          "taille": 58,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            510,
+            487,
+            408
+          ],
+          "src": "images/banque/mains-bagues.jpg",
+          "cadre": [
+            0,
+            250,
+            1041,
+            872
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            569,
+            510,
+            345,
+            408
+          ],
+          "src": "images/banque/mains-papiers.jpg",
+          "cadre": [
+            300,
+            100,
+            633,
+            749
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            857,
+            640
+          ]
+        }
+      ],
+      "en": {
+        "t": "your hands are always on your face",
+        "c": "one study filmed people and counted: the average came out to **23 face touches an hour**, way more than anyone would guess.\n\n**your hands pick up everything right before, and all of it rides straight onto your skin.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "hu": {
+        "t": "a kezed folyton az arcodon van",
+        "c": "egy vizsgálatban videóra vették az embereket és megszámolták: átlagosan **óránként 23-szor nyúltak az arcukhoz**, sokkal többször, mint bárki gondolná.\n\n**a kezed mindent felszed előtte, és mindez egyenesen a bőrödre utazik.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "sr": {
+        "t": "ruke su ti stalno na licu",
+        "c": "jedna studija je snimala ljude i brojala: u proseku su **dodirivali lice 23 puta na sat**, mnogo više nego što bi iko pomislio.\n\n**ruke pokupe sve pre toga, i sve to putuje pravo na tvoju kožu.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "it": {
+        "t": "hai sempre le mani sul viso",
+        "c": "uno studio ha filmato delle persone e ha contato: in media **si toccavano il viso 23 volte all'ora**, molto più di quanto chiunque immaginerebbe.\n\n**le tue mani raccolgono tutto prima, e tutto finisce dritto sulla tua pelle.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "ro": {
+        "t": "ai mereu mâinile pe față",
+        "c": "un studiu a filmat oameni și a numărat: în medie **își atingeau fața de 23 de ori pe oră**, mult mai des decât ar crede oricine.\n\n**mâinile adună tot ce ating înainte, și totul ajunge direct pe pielea ta.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "pt-BR": {
+        "t": "suas mãos vivem no seu rosto",
+        "c": "um estudo filmou pessoas e contou: em média elas **tocavam o rosto 23 vezes por hora**, muito mais do que qualquer um imaginaria.\n\n**suas mãos pegam tudo antes, e tudo isso pega carona direto pra sua pele.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      },
+      "tr": {
+        "t": "ellerin hep yüzünde",
+        "c": "bir çalışma insanları kameraya aldı ve saydı: ortalama **saatte 23 kez yüzlerine dokundular**, kimsenin tahmin edeceğinden çok daha fazla.\n\n**ellerin önce her şeyi toplar, sonra hepsi doğrudan cildine taşınır.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+      }
+    },
+    {
+      "image": "images/source/7699957965951929614/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            471,
+            236,
+            445,
+            222
+          ],
+          "taille": 58,
+          "pas": 1.23
+        },
+        {
+          "id": "g",
+          "type": "image",
+          "box": [
+            64,
+            510,
+            448,
+            408
+          ],
+          "src": "images/banque/bouquet.jpg",
+          "cadre": [
+            520,
+            320,
+            700,
+            637
+          ]
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            528,
+            510,
+            487,
+            408
+          ],
+          "src": "images/banque/penne-main.jpg",
+          "cadre": [
+            0,
+            450,
+            756,
+            633
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            960,
+            860,
+            340
+          ]
+        },
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            60,
+            1300,
+            960,
+            290
+          ]
+        },
+        {
+          "id": "src",
+          "type": "texte",
+          "box": [
+            62,
+            1595,
+            856,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "t": "you're using stuff that clogs your pores",
+        "c": "\"for acne\" or \"non clogging\" on the front doesn't tell you much. researchers who looked at how pore clogging is tested found it depends on the **whole finished formula**, not one ingredient or the label.\n\n**same goes for food: i use the Calyra app to see what's actually on my plate. one photo and it estimates the calories and macros.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs"
+        }
+      },
+      "hu": {
+        "t": "olyasmit használsz, ami eltömíti a pórusaidat",
+        "c": "a \"pattanásos bőrre\" vagy \"nem tömíti el a pórusokat\" felirat a doboz elején nem sokat mond. kutatók, akik megvizsgálták, hogyan tesztelik a pórustömítést, azt találták, hogy **a teljes, kész összetételen múlik**, nem egy összetevőn vagy a címkén.\n\n**ugyanez igaz az ételre: én a Calyra alkalmazással nézem meg, mi van valójában a tányéromon. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalória",
+          "proteines": "Fehérje",
+          "lipides": "Zsír",
+          "glucides": "Szénhidrát"
+        }
+      },
+      "sr": {
+        "t": "koristiš nešto što ti zapušava pore",
+        "c": "\"za akne\" ili \"ne zapušava pore\" na prednjoj strani ne govori ti mnogo. istraživači koji su proučili kako se testira zapušavanje pora otkrili su da sve zavisi od **cele gotove formule**, a ne od jednog sastojka ili etikete.\n\n**isto važi i za hranu: ja koristim aplikaciju Calyra da vidim šta je zaista na mom tanjiru. jedna fotografija i ona proceni kalorije i makroe.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalorije",
+          "proteines": "Proteini",
+          "lipides": "Masti",
+          "glucides": "Ugljeni hidrati"
+        }
+      },
+      "it": {
+        "t": "usi prodotti che ti chiudono i pori",
+        "c": "\"per pelli acneiche\" o \"non comedogenico\" sul davanti non ti dice molto. i ricercatori che hanno studiato come si testa l'occlusione dei pori hanno scoperto che conta **l'intera formula finita**, non un singolo ingrediente o l'etichetta.\n\n**lo stesso vale per il cibo: io uso l'app Calyra per vedere cosa c'è davvero nel mio piatto. una foto e stima le calorie e i macro.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorie",
+          "proteines": "Proteine",
+          "lipides": "Grassi",
+          "glucides": "Carboidrati"
+        }
+      },
+      "ro": {
+        "t": "folosești produse care îți înfundă porii",
+        "c": "\"pentru acnee\" sau \"nu înfundă porii\" scris pe ambalaj nu-ți spune mare lucru. cercetătorii care au analizat cum se testează înfundarea porilor au descoperit că totul depinde de **formula finală completă**, nu de un singur ingredient sau de etichetă.\n\n**la fel e și cu mâncarea: eu folosesc aplicația Calyra ca să văd ce am de fapt în farfurie. o poză și îmi estimează caloriile și macro-urile.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorii",
+          "proteines": "Proteine",
+          "lipides": "Grăsimi",
+          "glucides": "Carbohidrați"
+        }
+      },
+      "pt-BR": {
+        "t": "você usa coisas que entopem seus poros",
+        "c": "\"para acne\" ou \"não obstrui os poros\" na frente da embalagem não te diz muita coisa. pesquisadores que analisaram como a obstrução dos poros é testada descobriram que depende da **fórmula final inteira**, não de um ingrediente ou do rótulo.\n\n**com comida é igual: eu uso o app Calyra pra ver o que realmente tem no meu prato. uma foto e ele estima as calorias e os macros.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Calorias",
+          "proteines": "Proteínas",
+          "lipides": "Gorduras",
+          "glucides": "Carboidratos"
+        }
+      },
+      "tr": {
+        "t": "gözeneklerini tıkayan şeyler kullanıyorsun",
+        "c": "önündeki \"akneye karşı\" ya da \"gözenek tıkamaz\" yazısı sana pek bir şey söylemiyor. gözenek tıkanmasının nasıl test edildiğini inceleyen araştırmacılar, belirleyici olanın **bitmiş formülün tamamı** olduğunu buldu, tek bir içerik ya da etiket değil.\n\n**yemekte de aynısı geçerli: tabağımda gerçekte ne olduğunu görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+        "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+        "carte": {
+          "calories": "Kalori",
+          "proteines": "Protein",
+          "lipides": "Yağ",
+          "glucides": "Karbonhidrat"
+        }
+      }
+    },
+    {
+      "image": "images/source/7699957965951929614/4.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            128
+          ],
+          "taille": 55,
+          "pas": 1.2
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            905,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "your face is greasy by lunch",
+        "c": "by lunchtime your face already looks different than it did in the morning. a study found **the more oil your skin produces, the bigger your pores look**.\n\nan oily face left alone all day **only makes them look bigger**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "hu": {
+        "t": "ebédre zsíros az arcod",
+        "c": "ebédre az arcod már máshogy néz ki, mint reggel. egy vizsgálat szerint **minél több faggyút termel a bőröd, annál nagyobbnak látszanak a pórusaid**.\n\nha egész nap hagyod zsírosan, **csak még nagyobbnak tűnnek**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "sr": {
+        "t": "do ručka ti je lice masno",
+        "c": "do ručka ti lice već izgleda drugačije nego ujutru. jedna studija je otkrila da **što koža luči više sebuma, to pore izgledaju veće**.\n\nmasno lice ostavljeno tako ceo dan **samo ih čini još većim**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "it": {
+        "t": "a pranzo hai già il viso unto",
+        "c": "a pranzo il tuo viso è già diverso da com'era la mattina. uno studio ha scoperto che **più sebo produce la pelle, più i pori sembrano grandi**.\n\nun viso unto lasciato così tutto il giorno **li fa solo sembrare più grandi**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "ro": {
+        "t": "până la prânz ai fața grasă",
+        "c": "până la prânz, fața ta arată deja altfel decât dimineața. un studiu a arătat că **cu cât pielea produce mai mult sebum, cu atât porii par mai mari**.\n\no față grasă lăsată așa toată ziua **îi face doar să pară și mai mari**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "no almoço seu rosto já está oleoso",
+        "c": "na hora do almoço seu rosto já está diferente de como estava de manhã. um estudo descobriu que **quanto mais oleosidade a pele produz, maiores os poros parecem**.\n\nrosto oleoso largado o dia todo **só faz eles parecerem ainda maiores**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      },
+      "tr": {
+        "t": "öğlene kadar yüzün yağlanıyor",
+        "c": "öğlene kadar yüzün sabahkinden farklı görünüyor bile. bir çalışma, **cildin ne kadar çok sebum üretirse gözeneklerin o kadar büyük göründüğünü** buldu.\n\ngün boyu kendi haline bırakılan yağlı bir yüz **onları sadece daha da büyük gösterir**.\n\n[[(Roh et al., 2006, British Journal of Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7699957965951929614/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            66,
+            322,
+            850,
+            155
+          ],
+          "taille": 55,
+          "pas": 1.2
+        },
+        {
+          "id": "d",
+          "type": "image",
+          "box": [
+            528,
+            524,
+            487,
+            408
+          ],
+          "src": "images/banque/queue-cheval.jpg",
+          "cadre": [
+            0,
+            300,
+            1041,
+            872
+          ]
+        },
+        {
+          "id": "c",
+          "type": "texte",
+          "box": [
+            60,
+            975,
+            857,
+            620
+          ]
+        }
+      ],
+      "en": {
+        "t": "you skip moisturizer because you're already oily",
+        "c": "oily skin still needs moisture. a review of moisturizers for acne-prone skin found they **can help the skin barrier and make acne routines easier to stick with**.\n\n**shiny doesn't mean hydrated.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "hu": {
+        "t": "kihagyod a hidratálót, mert amúgy is zsíros a bőröd",
+        "c": "a zsíros bőrnek is kell hidratálás. egy áttekintés a pattanásos bőrre szánt hidratálókról azt találta, hogy **segíthetnek a bőrgátnak, és könnyebb kitartani mellettük a rutinnál**.\n\n**a fényes nem jelenti azt, hogy hidratált.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "sr": {
+        "t": "preskačeš hidratantnu kremu jer ti je koža već masna",
+        "c": "i masnoj koži treba hidratacija. pregled hidratantnih krema za kožu sklonu aknama pokazao je da **mogu da pomognu barijeri kože i da olakšaju da se držiš rutine**.\n\n**sjajno ne znači hidrirano.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "it": {
+        "t": "salti la crema idratante perché hai già la pelle grassa",
+        "c": "anche la pelle grassa ha bisogno di idratazione. una revisione delle creme idratanti per pelli a tendenza acneica ha rilevato che **possono aiutare la barriera cutanea e rendere più facile seguire la routine**.\n\n**lucida non vuol dire idratata.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "ro": {
+        "t": "sari peste cremă hidratantă pentru că ai deja pielea grasă",
+        "c": "și pielea grasă are nevoie de hidratare. o analiză a cremelor hidratante pentru tenul predispus la acnee a arătat că **pot ajuta bariera pielii și te ajută să ții rutina mai ușor**.\n\n**lucios nu înseamnă hidratat.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "pt-BR": {
+        "t": "você pula o hidratante porque já é oleosa",
+        "c": "pele oleosa também precisa de hidratação. uma revisão de hidratantes para pele com tendência à acne descobriu que **eles podem ajudar a barreira da pele e facilitar manter a rotina**.\n\n**brilho não quer dizer hidratação.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      },
+      "tr": {
+        "t": "zaten yağlı diye nemlendiriciyi atlıyorsun",
+        "c": "yağlı cildin de neme ihtiyacı var. akneye eğilimli ciltler için nemlendiricileri inceleyen bir derleme, **cilt bariyerine destek olabildiklerini ve rutine devam etmeyi kolaylaştırdıklarını** buldu.\n\n**parlak olmak nemli olmak demek değil.**\n\n[[(Chularojanamontri et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]"
+      }
+    },
+    {
+      "image": "images/source/7699957965951929614/6.jpg",
+      "zones": [
+        {
+          "id": "merci",
+          "type": "italique",
+          "box": [
+            100,
+            1026,
+            880,
+            90
+          ]
+        },
+        {
+          "id": "suis",
+          "type": "italique",
+          "box": [
+            132,
+            1178,
+            900,
+            90
+          ]
+        }
+      ],
+      "en": {
+        "merci": "thanks for reading.",
+        "suis": "follow for more!"
+      },
+      "hu": {
+        "merci": "köszi, hogy elolvastad.",
+        "suis": "kövess még többért!"
+      },
+      "sr": {
+        "merci": "hvala na čitanju.",
+        "suis": "zaprati za još!"
+      },
+      "it": {
+        "merci": "grazie per aver letto.",
+        "suis": "seguimi per altri consigli!"
+      },
+      "ro": {
+        "merci": "mersi că ai citit.",
+        "suis": "urmărește-mă pentru mai multe!"
+      },
+      "pt-BR": {
+        "merci": "obrigada por ler.",
+        "suis": "me segue pra mais!"
+      },
+      "tr": {
+        "merci": "okuduğun için teşekkürler.",
+        "suis": "daha fazlası için takip et!"
+      }
+    }
+  ]
+}

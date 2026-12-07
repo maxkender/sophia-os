@@ -412,6 +412,9 @@ async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ 
 async function relances(corps: Record<string, unknown>) {
   const executer = corps.executer === true;
   const maintenant = new Date();
+  // 07/12 : chaque email est traduit (quelques secondes) : on s'arrête proprement après 100 s ; le passage suivant
+  // (cron toutes les 20 min en journée, 0994) reprend, sans doublon (une relance par jour et par posteur au plus).
+  const debut = Date.now();
   // 03/12 (une seule voix) : parcours Mellow allumé (reglages.mellow_parcours, fonction ruul, action « parcours ») : c'est
   // lui qui relance l'étape Mellow (il compte aussi les relances déjà parties d'ici). Rien ne part d'ici.
   const { data: rp } = await supabase.from("reglages").select("valeur").eq("cle", "mellow_parcours").maybeSingle();
@@ -472,6 +475,10 @@ async function relances(corps: Record<string, unknown>) {
       continue;
     }
     bilan.a_relancer++;
+    if (executer && Date.now() - debut > 100_000) {
+      bilan.ignores["temps écoulé : au prochain passage"] = (bilan.ignores["temps écoulé : au prochain passage"] ?? 0) + 1;
+      continue;
+    }
     const mail = emailRelanceMellow(e, d.numero);
     if (!executer) {
       if (bilan.apercu.length < 10) bilan.apercu.push({ poster_id: s.poster_id, etape: d.etape, numero: d.numero, ...mail });

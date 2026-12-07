@@ -1,0 +1,412 @@
+{
+ "source_id": "lo-009",
+ "compte": "visionboards4u",
+ "remake_de": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+ "source": {
+  "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+  "vues": 372900,
+  "publie_le": "2026-10-10",
+  "accroche": "screenshots to save that help you understand food"
+ },
+ "type_bleo": "full_test",
+ "titre": "screenshots to save that help you understand food 🥑\n\n#healthyfood #nutrition #healthyeating #wellness #gym",
+ "langue_source": "en",
+ "musique_titre": "son original - Electro Anthology",
+ "musique_url": "https://www.tiktok.com/music/son-original-electro-anthology-7318860575797267232",
+ "inspirations": [],
+ "notes": "Remake du post prouvé de @visionboards4u « screenshots to save that help you understand food » (372,9 k vues, 10/10, 8 slides) : une couverture (des boîtes de meal prep sur un plan de travail), puis 7 infographies sur fond blanc (« best heart foods: » et ses aliments en piles sur une planche de marbre). Images PROPRES sans IA : ses textes noirs sur le blanc (titre, notes au-dessus des piles, calories) effacés en rendant le fond (rangs), les noms sous les piles refaits par retouche par exemples (motif), sa signature effacée. Aucune marque, aucune célébrité. Le texte de chaque slide en anglais : le titre et les aliments, sans ses chiffres. Slide 9, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa de la banque (5b5c288b) et la vraie capture de Calyra ; son texte pont sans appli. Sa slide de pub n'existe pas dans ce post. ÉTAT 07/12 : PAS DÉPOSÉ. Premier rendu : la couverture garde un rectangle (rangs sur un mur en dégradé : passer en motif) ; le bas de chaque carte de marbre (ses noms) est déchiqueté par la retouche (motif sur toute la largeur) : effacer chaque nom seul, ou recouper la carte au-dessus des noms ; slides 4 et 5 : ses calories sont dans la carte (au-dessus des piles), pas sur le blanc : les effacer à part.",
+ "images": {
+  "images/source/7695190448133999902/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 1
+  },
+  "images/source/7695190448133999902/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 2
+  },
+  "images/source/7695190448133999902/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 3
+  },
+  "images/source/7695190448133999902/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 4
+  },
+  "images/source/7695190448133999902/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 5
+  },
+  "images/source/7695190448133999902/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 6
+  },
+  "images/source/7695190448133999902/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 7
+  },
+  "images/source/7695190448133999902/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
+   "slide": 8
+  },
+  "images/banque/bol-saumon-quinoa.jpg": {
+   "source": "banque",
+   "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+  }
+ },
+ "slides": [
+  {
+   "position": 1,
+   "image": "images/source/7695190448133999902/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "efface",
+     "box": [
+      280,
+      555,
+      520,
+      195
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "screenshots to save that help you understand food",
+   "legende_banque": "glass meal prep containers with green beans, sweet potato, chicken, rice and ground beef on a white kitchen counter against a light grey wall"
+  },
+  {
+   "position": 2,
+   "image": "images/source/7695190448133999902/2.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      381
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1212,
+      1080,
+      76
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "best heart foods:\nsalmon, berries, oats, avocado, beans, leafy greens, almonds",
+   "legende_banque": "seven stacks of heart friendly foods on a light marble board: salmon, berries, oats, avocado, beans, kale and almonds on a white background"
+  },
+  {
+   "position": 3,
+   "image": "images/source/7695190448133999902/3.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      395
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1160,
+      1080,
+      120
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "foods that keep you fullest the longest:\neggs, chicken breast, potatoes, cottage cheese, beans, greek yogurt, berries, avocado",
+   "legende_banque": "stacks of filling foods on a light marble board: eggs, chicken, potatoes, cottage cheese, beans, yogurt, berries and avocado on a white background"
+  },
+  {
+   "position": 4,
+   "image": "images/source/7695190448133999902/4.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      347
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1200,
+      1080,
+      90
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "best pre-workout foods:\nbanana, white rice, potatoes, oats, sourdough bread, sweet potatoes, dates",
+   "legende_banque": "stacks of pre-workout foods on a light marble board: banana, white rice, potatoes, oats, sourdough bread, sweet potato and dates on a white background"
+  },
+  {
+   "position": 5,
+   "image": "images/source/7695190448133999902/5.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      368
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1255,
+      1080,
+      83
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1415,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "highest protein foods:\nchicken breast, shrimp, tuna, turkey breast, lean beef, greek yogurt, eggs, cottage cheese",
+   "legende_banque": "stacks of high protein foods on a light marble board: chicken, shrimp, tuna, turkey, beef, yogurt, eggs and cottage cheese on a white background"
+  },
+  {
+   "position": 6,
+   "image": "images/source/7695190448133999902/6.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      381
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1200,
+      1080,
+      90
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "best gut health foods:\ngreek yogurt, oats, cooled potatoes, berries, beans & lentils, kiwi, avocado, broccoli",
+   "legende_banque": "stacks of gut friendly foods on a light marble board: yogurt, oats, potatoes, berries, beans and lentils, kiwi, avocado and broccoli on a white background"
+  },
+  {
+   "position": 7,
+   "image": "images/source/7695190448133999902/7.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      348
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1095,
+      1080,
+      175
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "high protein, lower calorie foods:\nchicken breast, eggs, greek yogurt, lean beef, salmon, broccoli, berries, watermelon",
+   "legende_banque": "stacks of foods on a light marble board: chicken, eggs, yogurt, beef, salmon, broccoli, berries and watermelon on a white background"
+  },
+  {
+   "position": 8,
+   "image": "images/source/7695190448133999902/8.jpg",
+   "zones": [
+    {
+     "id": "haut",
+     "type": "efface",
+     "box": [
+      0,
+      330,
+      1080,
+      427
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "bas",
+     "type": "efface",
+     "box": [
+      0,
+      1205,
+      1080,
+      95
+     ],
+     "efface": "motif"
+    },
+    {
+     "id": "signature",
+     "type": "efface",
+     "box": [
+      0,
+      1345,
+      1080,
+      60
+     ],
+     "efface": "rangs"
+    }
+   ],
+   "texte_overlay": "best carbs for staying lean:\npotatoes, oats, jasmine rice, sweet potatoes, quinoa, sourdough bread, banana",
+   "legende_banque": "stacks of carbs on a light marble board: potatoes, oats, jasmine rice, sweet potato, quinoa, sourdough bread and banana on a white background"
+  },
+  {
+   "position": 9,
+   "image": "images/banque/bol-saumon-quinoa.jpg",
+   "zones": [
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      262,
+      352,
+      556,
+      1150
+     ],
+     "rotation": 4,
+     "efface": "aucun"
+    }
+   ],
+   "slide_app": true,
+   "carte": {
+    "mois": "February 2026",
+    "jours": [
+     "MON",
+     "TUE",
+     "WED",
+     "THU",
+     "FRI",
+     "SAT",
+     "SUN"
+    ],
+    "calories": "Calories",
+    "proteines": "Protein",
+    "lipides": "Fat",
+    "glucides": "Carbs",
+    "micronutriments": "Micronutrients",
+    "voir_tout": "See all",
+    "calcium": "Calcium"
+   },
+   "texte_overlay": "bonus: see the macros of your own plate",
+   "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen"
+  }
+ ]
+}

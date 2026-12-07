@@ -9,7 +9,8 @@
     "sv": "ämnen som gör att museer blir mycket roligare",
     "ro": "subiecte care fac muzeele mult mai interesante",
     "tr": "müzeleri çok daha ilginç yapan konular",
-    "hu": "így lesz a múzeum sokkal izgalmasabb"
+    "hu": "így lesz a múzeum sokkal izgalmasabb",
+    "fr": "sujets qui rendent les musées vraiment plus intéressants"
   },
   "legendes": {
     "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -18,7 +19,8 @@
     "sv": "ett museum är så mycket bättre när du vet vad du tittar på.\n\nmästerverk på nära håll, skatter bakom glas, hur man faktiskt tittar på en målning, museernas egna historier och små museer som är värda en omväg.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
     "ro": "un muzeu e mult mai fain când știi la ce te uiți.\n\ncapodopere de aproape, comori după geam, cum să te uiți cu adevărat la un tablou, poveștile muzeelor înseși și muzee mici care merită un ocol.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
     "tr": "neye baktığını bilince bir müze çok daha güzel.\n\nyakından başyapıtlar, camın ardındaki hazineler, bir tabloya gerçekten nasıl bakılır, müzelerin kendi hikâyeleri ve yolunu değiştirmeye değer küçük müzeler.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
-    "hu": "egy múzeum sokkal jobb, ha tudod, mit nézel.\n\nremekművek közelről, kincsek üveg mögött, hogyan nézz meg igazán egy festményt, maguknak a múzeumoknak a története, és kis múzeumok, amikért megéri kitérőt tenni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning"
+    "hu": "egy múzeum sokkal jobb, ha tudod, mit nézel.\n\nremekművek közelről, kincsek üveg mögött, hogyan nézz meg igazán egy festményt, maguknak a múzeumoknak a története, és kis múzeumok, amikért megéri kitérőt tenni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
+    "fr": "un musée, c'est tellement mieux quand tu sais ce que tu regardes.\n\ndes chefs-d'œuvre de près, des trésors derrière les vitrines, comment vraiment regarder un tableau, l'histoire des musées eux-mêmes, et des petits musées qui valent le détour.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -68,6 +70,9 @@
       },
       "hu": {
         "titre": "így lesz a múzeum\nsokkal izgalmasabb"
+      },
+      "fr": {
+        "titre": "sujets qui rendent\nles musées vraiment\nplus intéressants"
       }
     },
     {
@@ -183,6 +188,22 @@
           "Az ember fia",
           "Kompozíció pirossal, kékkel és sárgával"
         ]
+      },
+      "fr": {
+        "titre": "Chefs-d'œuvre de près",
+        "sujets": [
+          "La Laitière",
+          "Vue de Delft",
+          "La Dentellière",
+          "La Tour de Babel",
+          "Des glaneuses",
+          "Impression, soleil levant",
+          "Terrasse du café le soir",
+          "Les Joueurs de cartes",
+          "Christina's World",
+          "Le Fils de l'homme",
+          "Composition en rouge, bleu et jaune"
+        ]
       }
     },
     {
@@ -290,6 +311,21 @@
           "Az egyszarvús faliszőnyegek",
           "Blanka hercegnő koronája",
           "A királyi aranykupa"
+        ]
+      },
+      "fr": {
+        "titre": "Trésors derrière les vitrines",
+        "sujets": [
+          "Papyrus de Hunefer",
+          "Ivoires de Nimrud",
+          "Calice d'Ardagh",
+          "Broche de Tara",
+          "Trésor de Hoxne",
+          "Trésor de Mildenhall",
+          "Diptyque Wilton",
+          "La Chasse à la licorne",
+          "Couronne de la princesse Blanche",
+          "Coupe royale d'or"
         ]
       }
     },
@@ -399,6 +435,21 @@
           "Ikonográfia",
           "Lépték"
         ]
+      },
+      "fr": {
+        "titre": "Comment regarder un tableau",
+        "sujets": [
+          "Composition",
+          "Points focaux",
+          "Lignes directrices",
+          "Règle des tiers",
+          "Température de couleur",
+          "Espace négatif",
+          "La touche",
+          "Sources de lumière",
+          "Iconographie",
+          "Échelle"
+        ]
       }
     },
     {
@@ -450,6 +501,13 @@
         "paragraphes": [
           "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "napi 10 perc, és most már tényleg tudom, mit nézek."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et maintenant je sais vraiment ce que je regarde."
         ]
       }
     },
@@ -544,6 +602,19 @@
           "Az elveszett Borostyánszoba",
           "A múzeumok éjszakája",
           "Belépődíj nélküli múzeumi napok"
+        ]
+      },
+      "fr": {
+        "titre": "L'histoire des musées",
+        "sujets": [
+          "L'Ashmolean, premier musée public",
+          "Comment le Louvre est devenu un musée",
+          "La fondation du British Museum",
+          "Le vol du musée Gardner",
+          "L'opération Ronde de nuit",
+          "La chambre d'ambre disparue",
+          "Nuits des musées",
+          "Journées gratuites au musée"
         ]
       }
     },
@@ -653,6 +724,21 @@
           "A Vasa Múzeum",
           "A Szakítások Múzeuma"
         ]
+      },
+      "fr": {
+        "titre": "Petits musées qui valent le détour",
+        "sujets": [
+          "Sir John Soane's Museum",
+          "Pitt Rivers Museum",
+          "Wallace Collection",
+          "Frick Collection",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Musée Sorolla",
+          "Musée Teylers",
+          "Musée Vasa",
+          "Musée des relations brisées"
+        ]
       }
     },
     {
@@ -684,6 +770,10 @@
       "hu": {
         "texte": "mentsd el, és vidd magaddal a következő múzeumos napodra. válassz ki hármat erről a listáról, és keresd meg őket élőben.",
         "gras": "VAGY.. rohanj végig rajta egy óra alatt, és ne emlékezz semmire."
+      },
+      "fr": {
+        "texte": "enregistre ça pour ta prochaine journée au musée. choisis trois trucs de cette liste et va les voir en vrai.",
+        "gras": "OU.. traverse tout en une heure et retiens rien."
       }
     }
   ]

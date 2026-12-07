@@ -13,7 +13,8 @@
     "sv": "ämne att researcha när du har tråkigt",
     "ro": "subiecte de cercetat când te plictisești",
     "tr": "canın sıkılınca araştıracağın konular",
-    "hu": "minek nézz utána, ha unatkozol"
+    "hu": "minek nézz utána, ha unatkozol",
+    "fr": "un sujet à creuser quand tu t'ennuies"
   },
   "legendes": {
     "en": "there's a whole world of things worth understanding beyond ur usual interests.\n\npsychology explains how people think, economics explains how money moves, history explains how societies were shaped, and geopolitics explains how countries deal with each other.\n\nstart by being curious about something u've never studied.\n\nsave this as ur research guide. pick a subject, follow the questions and keep going.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -22,7 +23,8 @@
     "sv": "det finns en hel värld av saker som är värda att förstå utanför dina vanliga intressen.\n\npsykologi förklarar hur människor tänker, ekonomi förklarar hur pengar rör sig, historia förklarar hur samhällen formades och geopolitik förklarar hur länder hanterar varandra.\n\nbörja med att bli nyfiken på något du aldrig har pluggat.\n\nspara det här som din research-guide. välj ett ämne, följ frågorna och fortsätt.\n\n#learning #studytok #plugga #allmänbildning #fördig",
     "ro": "există o lume întreagă de lucruri care merită înțelese dincolo de ce te interesează de obicei.\n\npsihologia explică cum gândesc oamenii, economia cum circulă banii, istoria cum s-au format societățile, iar geopolitica cum se înțeleg țările între ele.\n\nîncepe cu o curiozitate pentru ceva ce n-ai studiat niciodată.\n\nsalvează asta ca ghid de cercetare. alege un subiect, urmează întrebările și mergi mai departe.\n\n#studytok #learning #invatare #curiozitati #romania",
     "tr": "alıştığın ilgi alanlarının ötesinde anlamaya değer koca bir dünya var.\n\npsikoloji insanların nasıl düşündüğünü, ekonomi paranın nasıl döndüğünü, tarih toplumların nasıl şekillendiğini, jeopolitik de ülkelerin birbiriyle nasıl ilişki kurduğunu açıklıyor.\n\nhiç çalışmadığın bir şeyi merak ederek başla.\n\nbunu araştırma rehberin olarak kaydet. bir konu seç, soruların peşinden git ve devam et.\n\n#studytok #learning #keşfet #bilgi #kendinigeliştir",
-    "hu": "rengeteg dolog van, amit megéri megérteni a szokásos érdeklődési köreiden túl.\n\na pszichológia megmagyarázza, hogyan gondolkodnak az emberek, a közgazdaságtan, hogyan mozog a pénz, a történelem, hogyan formálódtak a társadalmak, a geopolitika pedig azt, hogyan bánnak egymással az országok.\n\nkezdd azzal, hogy kíváncsi leszel valamire, amit még sosem tanultál.\n\nmentsd el kutatási útmutatónak. válassz egy témát, kövesd a kérdéseket, és menj tovább.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning"
+    "hu": "rengeteg dolog van, amit megéri megérteni a szokásos érdeklődési köreiden túl.\n\na pszichológia megmagyarázza, hogyan gondolkodnak az emberek, a közgazdaságtan, hogyan mozog a pénz, a történelem, hogyan formálódtak a társadalmak, a geopolitika pedig azt, hogyan bánnak egymással az országok.\n\nkezdd azzal, hogy kíváncsi leszel valamire, amit még sosem tanultál.\n\nmentsd el kutatási útmutatónak. válassz egy témát, kövesd a kérdéseket, és menj tovább.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning",
+    "fr": "il y a tout un monde de trucs à comprendre au-delà de tes centres d'intérêt habituels.\n\nla psychologie explique comment les gens pensent, l'économie comment l'argent circule, l'histoire comment les sociétés se sont construites, et la géopolitique comment les pays traitent entre eux.\n\ncommence par t'intéresser à un truc que t'as jamais étudié.\n\nenregistre ça comme ton guide de recherche. choisis une matière, suis les questions et continue.\n\n#culturegenerale #apprendresurtiktok #curiosite #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -78,6 +80,10 @@
       "hu": {
         "titre": "minek nézz utána,\nha unatkozol",
         "sous_titre": "napról napra okosabban"
+      },
+      "fr": {
+        "titre": "un sujet à creuser\nquand tu t'ennuies",
+        "sous_titre": "plus de culture chaque jour"
       }
     },
     {
@@ -214,6 +220,25 @@
           "A bámészkodóhatás",
           "Attribúcióelmélet"
         ]
+      },
+      "fr": {
+        "titre": "Psychologie et comportement humain",
+        "sujets": [
+          "Conscient et inconscient",
+          "Neuroplasticité",
+          "Comment le cerveau traite l'information",
+          "Émotion contre logique",
+          "Mémoire",
+          "Attention",
+          "Biais cognitifs",
+          "Conformisme",
+          "Pensée de groupe",
+          "Preuve sociale",
+          "Pression des pairs",
+          "Identité sociale",
+          "Effet du témoin",
+          "Théorie de l'attribution"
+        ]
       }
     },
     {
@@ -336,6 +361,23 @@
           "Vagyoni egyenlőtlenség",
           "A világgazdaság"
         ]
+      },
+      "fr": {
+        "titre": "Économie et systèmes économiques",
+        "sujets": [
+          "Microéconomie",
+          "Macroéconomie",
+          "Offre et demande",
+          "Inflation et déflation",
+          "Taux d'intérêt",
+          "Coût d'opportunité",
+          "Structures de marché",
+          "Politique budgétaire et monétaire",
+          "PIB et croissance",
+          "Récessions",
+          "Inégalités de richesse",
+          "Économie mondiale"
+        ]
       }
     },
     {
@@ -387,6 +429,13 @@
         "paragraphes": [
           "a Sophia minden nap ad nekem egy leckét, amit igazi professzorok írnak, és utána van egy kis kvíz. történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "napi 10 perc, és a hírek kezdtek értelmet nyerni."
+        ]
+      },
+      "fr": {
+        "titre": "là où je l'apprends",
+        "paragraphes": [
+          "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "10 minutes par jour, et j'ai enfin commencé à comprendre les infos."
         ]
       }
     },
@@ -510,6 +559,23 @@
           "Birodalmak felemelkedése és bukása",
           "Modern világtörténelem"
         ]
+      },
+      "fr": {
+        "titre": "Histoire et civilisations",
+        "sujets": [
+          "Civilisations antiques",
+          "Grèce et Rome antiques",
+          "Égypte antique",
+          "Route de la soie",
+          "Moyen Âge",
+          "Renaissance",
+          "Grandes découvertes",
+          "Révolution industrielle",
+          "Révolution française",
+          "Histoire du capitalisme",
+          "Ascension et chute des empires",
+          "Histoire du monde moderne"
+        ]
       }
     },
     {
@@ -617,6 +683,21 @@
           "Puha hatalom vs. kemény hatalom",
           "Globális ellátási láncok",
           "Globális erőeltolódások"
+        ]
+      },
+      "fr": {
+        "titre": "Géopolitique et relations internationales",
+        "sujets": [
+          "Géographie politique",
+          "États-nations",
+          "Souveraineté",
+          "Organisations internationales",
+          "Diplomatie",
+          "Politique étrangère",
+          "Commerce international",
+          "Soft power et hard power",
+          "Chaînes d'approvisionnement mondiales",
+          "Basculements de puissance"
         ]
       }
     },
@@ -726,6 +807,21 @@
           "Politikai képviselet",
           "Szövetségi vs. egységes állam"
         ]
+      },
+      "fr": {
+        "titre": "Institutions et citoyenneté",
+        "sujets": [
+          "Séparation des pouvoirs",
+          "Droit constitutionnel",
+          "Les trois pouvoirs",
+          "Comment une loi est votée",
+          "Systèmes électoraux",
+          "Politiques publiques",
+          "Économie politique",
+          "Libertés publiques",
+          "Représentation politique",
+          "État fédéral et État unitaire"
+        ]
       }
     },
     {
@@ -757,6 +853,10 @@
       "hu": {
         "texte": "mentsd el, ez lesz a kutatási útmutatód, és ma este válassz ki egy témát. kövesd a kérdéseket, és bővítsd tovább, amit tudsz.",
         "gras": "VAGY.. maradj pontosan ott, ahol vagy."
+      },
+      "fr": {
+        "texte": "enregistre ça comme ton guide de recherche et choisis une matière dès ce soir. suis les questions et élargis ce que tu sais.",
+        "gras": "OU.. reste exactement où t'en es."
       }
     }
   ]

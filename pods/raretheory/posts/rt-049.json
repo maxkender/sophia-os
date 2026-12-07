@@ -13,7 +13,8 @@
     "sv": "saker jag tycker är respektlösa, oavsett vem du är (vänner, bästisar, dejting, familj). bryr mig ej.",
     "ro": "chestii pe care le consider nesimțire, oricine ai fi (prieteni, best friends, relații, familie). nu-mi pasă.",
     "tr": "kim olursan ol saygısızca bulduğum şeyler (arkadaşlar, kankalar, flörtler, aile). takmam.",
-    "hu": "dolgok, amiket tiszteletlennek tartok, akárki is vagy (barátok, legjobb barátok, randik, család). nem érdekel."
+    "hu": "dolgok, amiket tiszteletlennek tartok, akárki is vagy (barátok, legjobb barátok, randik, család). nem érdekel.",
+    "fr": "ce que je trouve irrespectueux, peu importe qui tu es (potes, bff, couple, famille). osef."
   },
   "legendes": {
     "en": "respect isn't something u should only show when u want something from someone.\n\nit's in the little things: how u treat people's time, respect their boundaries, listen when they talk, and think about how ur actions land.\n\nbeing close to someone doesn't give u a free pass.\n\nsave this and send it to someone who needs it.\n\n#respect #friendship #selfimprovement #relationships #studytok",
@@ -22,7 +23,8 @@
     "sv": "respekt är inte något du bara ska visa när du vill ha något av någon.\n\ndet sitter i de små sakerna: hur du behandlar folks tid, respekterar deras gränser, lyssnar när de pratar och tänker på hur det du gör tas emot.\n\natt stå någon nära ger dig inget frikort.\n\nspara det här och skicka det till någon som behöver det.\n\n#respekt #vänskap #självutveckling #learning #studytok",
     "ro": "respectul nu e ceva ce arăți doar când vrei ceva de la cineva.\n\ne în lucrurile mici: cum te porți cu timpul oamenilor, cum le respecți limitele, dacă asculți când vorbesc și dacă te gândești la cum îi afectează ce faci.\n\nfaptul că sunteți apropiați nu-ți dă voie la orice.\n\nsalvează asta și trimite-o cuiva care are nevoie.\n\n#studytok #learning #respect #prietenie #romania",
     "tr": "saygı, sadece birinden bir şey istediğinde göstermen gereken bir şey değil.\n\nküçük şeylerde saklı: insanların zamanına nasıl davrandığın, sınırlarına saygı duyman, konuşurken dinlemen ve yaptıklarının nasıl karşılandığını düşünmen.\n\nbirine yakın olmak sana her şeyi yapma hakkı vermiyor.\n\nbunu kaydet ve ihtiyacı olan birine gönder.\n\n#studytok #learning #saygı #arkadaşlık #ilişkiler",
-    "hu": "a tisztelet nem olyasmi, amit csak akkor mutatsz, amikor akarsz valamit valakitől.\n\naz apró dolgokban van: ahogy bánsz mások idejével, tiszteled a határaikat, figyelsz, amikor beszélnek, és végiggondolod, hogyan hatnak a tetteid.\n\nattól, hogy közel állsz valakihez, még nem kapsz szabad utat.\n\nmentsd el, és küldd el valakinek, akinek szüksége van rá.\n\n#tisztelet #barátság #magyartiktok #studytok #learning"
+    "hu": "a tisztelet nem olyasmi, amit csak akkor mutatsz, amikor akarsz valamit valakitől.\n\naz apró dolgokban van: ahogy bánsz mások idejével, tiszteled a határaikat, figyelsz, amikor beszélnek, és végiggondolod, hogyan hatnak a tetteid.\n\nattól, hogy közel állsz valakihez, még nem kapsz szabad utat.\n\nmentsd el, és küldd el valakinek, akinek szüksége van rá.\n\n#tisztelet #barátság #magyartiktok #studytok #learning",
+    "fr": "le respect, c'est pas un truc à montrer seulement quand tu veux quelque chose de quelqu'un.\n\nc'est dans les petits trucs: comment tu traites le temps des gens, respectes leurs limites, écoutes quand ils parlent, et penses à l'effet de ce que tu fais.\n\nêtre proche de quelqu'un, ça te donne pas tous les droits.\n\nenregistre ça et envoie-le à quelqu'un qui en a besoin.\n\n#respect #amitie #developpementpersonnel #studytok #learning"
   },
   "musique": {
     "titre": "Paper Moon Static - Marnie Cusk",
@@ -78,6 +80,10 @@
       "hu": {
         "titre": "dolgok, amiket én\ntiszteletlennek tartok",
         "sous_titre": "akárki is vagy. nem érdekel."
+      },
+      "fr": {
+        "titre": "trucs que je trouve\ntrop irrespectueux",
+        "sous_titre": "peu importe qui tu es. osef."
       }
     },
     {
@@ -129,6 +135,13 @@
         "paragraphes": [
           "együtt lógunk, és öt percre sem tudod letenni a telefont. minden appot megnyitsz ok nélkül, miközben hozzád beszélek.",
           "az üzenetek várhatnak. itt vagyok melletted."
+        ]
+      },
+      "fr": {
+        "titre": "toujours sur ton tel sans urgence",
+        "paragraphes": [
+          "on traîne ensemble et t'arrives pas à lâcher ton tel cinq minutes. t'ouvres toutes tes applis pour rien pendant que je te parle.",
+          "les messages peuvent attendre. je suis juste là."
         ]
       }
     },
@@ -182,6 +195,13 @@
           "ha megvárakoztatsz másokat, az nem cuki jellemvonás. nem tudod, mit terveztek, miután találkoztak veled.",
           "tiszteld mások idejét úgy, ahogy szeretnéd, hogy ők is tiszteljék a tiédet."
         ]
+      },
+      "fr": {
+        "titre": "toujours en retard",
+        "paragraphes": [
+          "faire attendre les gens, c'est pas un trait de personnalité mignon. tu sais pas ce qu'ils ont prévu après toi.",
+          "respecte le temps des gens comme tu veux qu'ils respectent le tien."
+        ]
       }
     },
     {
@@ -233,6 +253,13 @@
         "paragraphes": [
           "főleg, ha valakinek személyes vagy érzékeny dologról van szó. vagy amikor fintorogva megkérdezed: „miért így vagy felöltözve?”",
           "én csak csendben hátrébb lépek, lol."
+        ]
+      },
+      "fr": {
+        "titre": "juger beaucoup trop",
+        "paragraphes": [
+          "surtout sur des trucs perso ou sensibles pour quelqu'un. ou demander « c'est quoi cette tenue ? » avec une tête.",
+          "moi, je recule tranquillement, mdr."
         ]
       }
     },
@@ -286,6 +313,13 @@
           "a képet az emlék miatt csinálta veled. lehet, hogy megvan rá az oka, talán a magánszféráját félti.",
           "akárhogy is, tiszteld a határait."
         ]
+      },
+      "fr": {
+        "titre": "poster une photo qu'on t'a dit de pas poster",
+        "paragraphes": [
+          "la personne a pris la photo avec toi pour le souvenir. elle a peut-être ses raisons, peut-être pour sa vie privée.",
+          "dans tous les cas, respecte ses limites."
+        ]
       }
     },
     {
@@ -337,6 +371,13 @@
         "paragraphes": [
           "egy dolog, amit abbahagytam: hogy minden szabad percemet görgetéssel pazaroljam el. minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "10 perc, igazi professzorok írják, és utána van egy kis kvíz. olyan, mintha a saját agyamat tisztelném."
+        ]
+      },
+      "fr": {
+        "titre": "ton temps compte aussi",
+        "paragraphes": [
+          "un truc que j'ai arrêté: perdre chaque minute libre à scroller. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "c'est 10 minutes, écrit par de vrais profs, avec un petit quiz après. j'ai l'impression de respecter mon propre cerveau."
         ]
       }
     },
@@ -390,6 +431,13 @@
           "valaki elmond neked valamit, öt másodpercig figyelsz, aztán rögtön visszafordítod magadra. újra meg újra.",
           "néha hagyd másokat is a reflektorfényben. ez túl nagy kérés?"
         ]
+      },
+      "fr": {
+        "titre": "tout ramener à toi",
+        "paragraphes": [
+          "quelqu'un te raconte un truc, t'écoutes cinq secondes et tu ramènes tout à toi. encore et encore.",
+          "laisse les autres briller un peu. c'est trop demander ?"
+        ]
       }
     },
     {
@@ -441,6 +489,13 @@
         "paragraphes": [
           "helyzettől függ, de ha nem fontos, egyszerűen ne csináld.",
           "mindenkinek elmeséled, mi történt, vagy mit csinálsz jövő hétvégén, és valaki, aki ott ül melletted, kimaradva érzi magát."
+        ]
+      },
+      "fr": {
+        "titre": "faire des plans devant les non-invités",
+        "paragraphes": [
+          "ça dépend de la situation, mais si c'est pas important, fais-le pas.",
+          "tu racontes à tout le monde ce qui s'est passé ou ce que tu fais le week-end prochain, et quelqu'un juste à côté se retrouve à l'écart."
         ]
       }
     },
@@ -494,6 +549,13 @@
           "kedvesnek lenni jó. de ha mindenért bocsánatot kérsz, egyesek azt hiszik, hogy átgázolhatnak rajtad.",
           "kérj bocsánatot, amikor tényleg komolyan gondolod. neked is jár, hogy jól bánjanak veled."
         ]
+      },
+      "fr": {
+        "titre": "trop t'excuser",
+        "paragraphes": [
+          "la gentillesse, c'est bien. mais t'excuser pour tout fait croire à certaines personnes qu'elles peuvent te marcher dessus.",
+          "dis pardon quand tu le penses. toi aussi, tu mérites qu'on te traite bien."
+        ]
       }
     },
     {
@@ -525,6 +587,10 @@
       "hu": {
         "texte": "a tisztelet az apró dolgokban van: ahogy figyelsz, ahogy jelen vagy, és ahogy bánsz mások idejével és bizalmával.",
         "gras": "VAGY.. ne lepődj meg, ha elkezdenek eltávolodni tőled az emberek."
+      },
+      "fr": {
+        "texte": "le respect se cache dans les petits trucs: ta façon d'écouter, d'être là, de traiter le temps et la confiance des gens.",
+        "gras": "OU.. t'étonne pas quand les gens commencent à s'éloigner."
       }
     }
   ]

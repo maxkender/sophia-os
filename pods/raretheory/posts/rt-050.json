@@ -9,7 +9,8 @@
     "sv": "myter som är bättre än alla filmer",
     "ro": "mituri mai tari decât orice film",
     "tr": "her filmden daha iyi olan mitler",
-    "hu": "ősi mítoszok, amik jobbak bármi filmnél"
+    "hu": "ősi mítoszok, amik jobbak bármi filmnél",
+    "fr": "mythes plus dingues que tous les films"
   },
   "legendes": {
     "en": "every culture told stories to explain the world. some of them are wilder than anything on screen.\n\njapanese myths, celtic legends, the oldest stories from mesopotamia, slavic folklore and myths from the americas.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -18,7 +19,8 @@
     "sv": "varje kultur berättade historier för att förklara världen. vissa är galnare än allt på skärmen.\n\njapanska myter, keltiska legender, de äldsta berättelserna från mesopotamien, slavisk folktro och myter från amerika.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok",
     "ro": "fiecare cultură a spus povești ca să explice lumea. unele sunt mai nebune decât orice vezi pe ecran.\n\nmituri japoneze, legende celtice, cele mai vechi povești din mesopotamia, folclor slav și mituri din cele două americi.\n\nalege unul și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
     "tr": "her kültür dünyayı açıklamak için hikâyeler anlattı. bazıları ekrandaki her şeyden daha çılgın.\n\njapon mitleri, kelt efsaneleri, mezopotamya'nın en eski hikâyeleri, slav folkloru ve amerika mitleri.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
-    "hu": "minden kultúra történeteket mesélt, hogy megmagyarázza a világot. némelyik vadabb bárminél, ami a képernyőn megy.\n\njapán mítoszok, kelta legendák, mezopotámia legősibb történetei, szláv folklór és mítoszok az amerikai kontinensről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning"
+    "hu": "minden kultúra történeteket mesélt, hogy megmagyarázza a világot. némelyik vadabb bárminél, ami a képernyőn megy.\n\njapán mítoszok, kelta legendák, mezopotámia legősibb történetei, szláv folklór és mítoszok az amerikai kontinensről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
+    "fr": "chaque culture a raconté des histoires pour expliquer le monde. certaines sont plus folles que tout ce qui passe à l'écran.\n\nles mythes japonais, les légendes celtes, les plus vieilles histoires de mésopotamie, le folklore slave et les mythes des amériques.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -74,6 +76,10 @@
       "hu": {
         "titre": "ősi mítoszok, amik\njobbak bármi filmnél",
         "sous_titre": "minden kultúrából"
+      },
+      "fr": {
+        "titre": "mythes plus dingues\nque tous les films",
+        "sous_titre": "de toutes les cultures"
       }
     },
     {
@@ -187,6 +193,22 @@
           "Tanuki",
           "Tengu",
           "Raidzsin és Fúdzsin",
+          "Kappa"
+        ]
+      },
+      "fr": {
+        "titre": "Mythes japonais",
+        "sujets": [
+          "Izanagi et Izanami",
+          "Susanoo et le serpent à huit têtes",
+          "Urashima Tarō",
+          "Le Conte du coupeur de bambou",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin et Fūjin",
           "Kappa"
         ]
       }
@@ -304,6 +326,22 @@
           "A tó úrnője",
           "Banshee-k"
         ]
+      },
+      "fr": {
+        "titre": "Légendes celtes",
+        "sujets": [
+          "Les Enfants de Lir",
+          "Tír na nÓg",
+          "Le Saumon de la connaissance",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Chaussée des Géants",
+          "Merlin",
+          "La Dame du Lac",
+          "Banshees"
+        ]
       }
     },
     {
@@ -355,6 +393,13 @@
         "paragraphes": [
           "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. a töris leckék mindig visszaküldenek a mítoszokhoz."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. celles d'histoire me renvoient toujours vers les mythes."
         ]
       }
     },
@@ -464,6 +509,21 @@
           "Etana és a sas",
           "Lamasszu"
         ]
+      },
+      "fr": {
+        "titre": "Mythes mésopotamiens",
+        "sujets": [
+          "Enuma Elish",
+          "Tiamat",
+          "Marduk",
+          "La Descente d'Inanna",
+          "Ereshkigal",
+          "Enki",
+          "Utnapishtim",
+          "Adapa",
+          "Etana et l'aigle",
+          "Lamassu"
+        ]
       }
     },
     {
@@ -570,6 +630,21 @@
           "Domovoj",
           "Lesij",
           "A szépséges Vaszilisza",
+          "Kikimora"
+        ]
+      },
+      "fr": {
+        "titre": "Folklore slave",
+        "sujets": [
+          "Péroun",
+          "Vélès",
+          "Mokoch",
+          "L'Oiseau de feu",
+          "Kochtcheï l'Immortel",
+          "Roussalka",
+          "Domovoï",
+          "Léchi",
+          "Vassilissa la Très Belle",
           "Kikimora"
         ]
       }
@@ -680,6 +755,21 @@
           "A holló ellopja a fényt",
           "Szedna"
         ]
+      },
+      "fr": {
+        "titre": "Mythes des Amériques",
+        "sujets": [
+          "Popol Vuh",
+          "Les Jumeaux héroïques",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Coyote le filou",
+          "Le Corbeau vole la lumière",
+          "Sedna"
+        ]
       }
     },
     {
@@ -711,6 +801,10 @@
       "hu": {
         "texte": "mentsd el, és válassz ki egy mítoszt ma estére. keresd meg a legrégebbi változatát, ne a rajzfilmeset.",
         "gras": "VAGY.. görgess tovább a valaha elmesélt legjobb történetek mellett."
+      },
+      "fr": {
+        "texte": "enregistre ça, puis choisis un mythe pour ce soir. lis la version la plus ancienne que tu trouves, pas le dessin animé.",
+        "gras": "OU.. continue de zapper les plus belles histoires jamais racontées."
       }
     }
   ]

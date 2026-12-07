@@ -60,6 +60,11 @@ const APP_STORE: Record<string, { chercher: string; ouvrir: string; categorie: s
   hr: { chercher: "Pretraži", ouvrir: "Otvori", categorie: "Obrazovanje" },
   lt: { chercher: "Ieškoti", ouvrir: "Atidaryti", categorie: "Švietimas" },
   pl: { chercher: "Szukaj", ouvrir: "Otwórz", categorie: "Edukacja" },
+  fr: { chercher: "Rechercher", ouvrir: "Ouvrir", categorie: "Éducation" },
+  es: { chercher: "Buscar", ouvrir: "Abrir", categorie: "Educación" },
+  "es-419": { chercher: "Buscar", ouvrir: "Abrir", categorie: "Educación" },
+  fi: { chercher: "Haku", ouvrir: "Avaa", categorie: "Opetus" },
+  sv: { chercher: "Sök", ouvrir: "Öppna", categorie: "Utbildning" },
 };
 
 export type TypeSlide = "couverture" | "habitude" | "artura";

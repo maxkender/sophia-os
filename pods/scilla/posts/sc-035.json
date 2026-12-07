@@ -1,0 +1,90 @@
+{
+ "id": "sc-035",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7694402794807102733",
+  "vues": 53400,
+  "publie_le": "2026-10-08",
+  "accroche": "(4 slides ; légende #toxicrelationship)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on how close the two people are"
+ },
+ "legendes": {
+  "en": "which one is you? 👀\n#art #paintings #arthistory #relationships #slowliving"
+ },
+ "musique": {
+  "titre": "original sound (blicktunez)",
+  "url": "https://www.tiktok.com/music/original-sound-7675651687587154719"
+ },
+ "oeuvres": {
+  "images/oeuvres/manet-canotage.jpg": {
+   "musee": "The Met",
+   "id": "436947",
+   "titre": "Boating",
+   "artiste": "Edouard Manet",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436947"
+  },
+  "images/oeuvres/terborch-theorbe.jpg": {
+   "musee": "The Met",
+   "id": "435717",
+   "titre": "A Woman Playing the Theorbo-Lute and a Cavalier",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "ca. 1658",
+   "url": "https://www.metmuseum.org/art/collection/search/435717"
+  },
+  "images/oeuvres/degas-bouderie.jpg": {
+   "musee": "The Met",
+   "id": "436162",
+   "titre": "Sulking",
+   "artiste": "Edgar Degas",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/436162"
+  },
+  "images/oeuvres/daumier-wagon.jpg": {
+   "musee": "The Met",
+   "id": "436095",
+   "titre": "The Third-Class Carriage",
+   "artiste": "Honoré Daumier",
+   "date": "1864",
+   "url": "https://www.metmuseum.org/art/collection/search/436095"
+  }
+ },
+ "notes": "Preuve : son post du 8/10 (53 k vues, 4 slides) sur les relations, listé par la boîte : ici la famille « What … based on … », la distance entre deux personnes dans un tableau, jamais un mot sur les relations toxiques ni un diagnostic. Couverture : Manet, Boating (1874, Met 436947). Faits (visibles) : A Woman Playing the Theorbo-Lute and a Cavalier (ter Borch, ca. 1658, Met 435717), il se penche vers elle par-dessus la table ; Sulking (Degas, ca. 1870, Met 436162), elle se penche vers lui, lui regarde ailleurs ; The Third-Class Carriage (Daumier, 1864, Met 436095), des voyageurs serrés, une femme et son bébé, une vieille femme et son panier. Slide Artura (3, sur 4) : Degas avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/manet-canotage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {how close the two people are}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/terborch-theorbe.jpg",
+   "en": {
+    "titre": "Leaning in",
+    "texte": "She plays, he leans across the table to listen. Ter Borch painted the small distance that means everything."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/degas-bouderie.jpg",
+   "en": {
+    "titre": "Close but far",
+    "texte": "She leans toward him, he looks somewhere else. Degas called it Sulking, and you can feel the silence. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/daumier-wagon.jpg",
+   "en": {
+    "titre": "Shoulder to shoulder",
+    "texte": "Strangers packed into a train car, a mother and her baby, an old woman with her basket. Daumier painted people close together and miles apart."
+   }
+  }
+ ]
+}

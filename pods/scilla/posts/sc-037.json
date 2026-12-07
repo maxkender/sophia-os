@@ -1,0 +1,92 @@
+{
+ "id": "sc-037",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7704045509631118606",
+  "vues": 230500,
+  "publie_le": "2026-11-03",
+  "accroche": "(le gabarit « … based on your coping mechanism » ; 17 k enregistrements)"
+ },
+ "titre": {
+  "en": "What to look at based on how your week went"
+ },
+ "legendes": {
+  "en": "how was yours? 😮‍💨\n#art #paintings #arthistory #slowliving #weekend"
+ },
+ "musique": {
+  "titre": "Harder to Stand (The Rose Hips)",
+  "url": "https://www.tiktok.com/music/Harder-to-Stand-7651738878612654096"
+ },
+ "oeuvres": {
+  "images/oeuvres/lhermitte-vendange.jpg": {
+   "musee": "The Met",
+   "id": "436882",
+   "titre": "The Grape Harvest",
+   "artiste": "Léon-Augustin Lhermitte",
+   "date": "1884",
+   "url": "https://www.metmuseum.org/art/collection/search/436882"
+  },
+  "images/oeuvres/vangogh-verger.jpg": {
+   "musee": "The Met",
+   "id": "436527",
+   "titre": "The Flowering Orchard",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436527"
+  },
+  "images/oeuvres/michallon-cascade.jpg": {
+   "musee": "The Met",
+   "id": "437078",
+   "titre": "Waterfall at Mont-Dore",
+   "artiste": "Achille-Etna Michallon",
+   "date": "1818",
+   "url": "https://www.metmuseum.org/art/collection/search/437078"
+  },
+  "images/oeuvres/pissarro-recolte.jpg": {
+   "musee": "The Met",
+   "id": "459108",
+   "titre": "The Harvest, Pontoise (La Récolte, Pontoise)",
+   "artiste": "Camille Pissarro",
+   "date": "1881",
+   "url": "https://www.metmuseum.org/art/collection/search/459108"
+  }
+ },
+ "notes": "Déclinaison G1 de sc-015 (boîte du 7/12, 2/3 ; meilleur passage sr 468 vues) : le titre du parent mot pour mot, d'autres semaines, d'autres tableaux, un autre cta. Couverture : Lhermitte, The Grape Harvest (1884, Met 436882). Faits (visibles) : The Flowering Orchard (Van Gogh, 1888, Met 436527) ; Waterfall at Mont-Dore (Michallon, 1818, Met 437078) ; The Harvest, Pontoise (Pissarro, 1881, Met 459108), des gens qui récoltent sur une colline. Slide Artura (3, sur 4) : Michallon avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/lhermitte-vendange.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "titre": "What to look at based on {how your week went}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vangogh-verger.jpg",
+   "en": {
+    "titre": "Too grey",
+    "texte": "Look at something in bloom. Van Gogh painted an orchard full of white blossoms under a pale spring sky."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/michallon-cascade.jpg",
+   "en": {
+    "titre": "Too stuck",
+    "texte": "Look at water that keeps moving. Michallon painted a waterfall pouring through the rocks behind an old tree. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pissarro-recolte.jpg",
+   "en": {
+    "titre": "Too much screen",
+    "texte": "Look at people outside. Pissarro painted a harvest on a green hillside, everyone bent over the work, the sky wide open."
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "064608d1-2638-4175-a620-aca61e073b49"
+}

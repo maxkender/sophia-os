@@ -1,0 +1,550 @@
+{
+  "id": "hl-055",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7687701353061387522",
+    "vues": 3800000,
+    "publie_le": "2026-09-20",
+    "accroche": "HOW TO TEXT LIKE A MAN NOT A BOY."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/M83-Solitude-7116098620134394625"
+  },
+  "notes": "Full test (accroche jamais faite chez nous). Preuve de format : « HOW TO TEXT LIKE A MAN NOT A BOY. » (3,8 M), « Instead of: / Say: ». Accroche neuve « HOW TO KEEP A CONVERSATION GOING. ». Carte Artura (3) : Manet, The Spanish Singer (The Met 436944), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : le guitariste joue de la main gauche sur une guitare montée pour un droitier. Routine du 06/12. Écrit dans les 9 langues où le label a un compte (en, el, es-419, it, hu, sr, pt-BR, es, sk). Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/manet-chanteur.jpg": {
+      "musee": "The Met",
+      "id": "436944",
+      "titre": "The Spanish Singer",
+      "artiste": "Edouard Manet",
+      "date": "1860",
+      "url": "https://www.metmuseum.org/art/collection/search/436944"
+    }
+  },
+  "titre": {
+    "en": "How to keep a conversation going.",
+    "el": "Πώς να κρατάς μια συζήτηση ζωντανή.",
+    "es-419": "Cómo mantener viva una conversación.",
+    "it": "Come tenere viva una conversazione.",
+    "hu": "Hogyan tartsd fenn a beszélgetést.",
+    "sr": "Kako da održiš razgovor.",
+    "pt-BR": "Como manter uma conversa fluindo.",
+    "sk": "Ako udržať rozhovor.",
+    "es": "Cómo mantener viva una conversación."
+  },
+  "legendes": {
+    "en": "#datingadvice #tipsformen #conversation ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO KEEP\nA CONVERSATION\nGOING."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΚΡΑΤΑΣ\nΜΙΑ ΣΥΖΗΤΗΣΗ\nΖΩΝΤΑΝΗ."
+      },
+      "es-419": {
+        "titre": "CÓMO MANTENER\nVIVA UNA\nCONVERSACIÓN."
+      },
+      "it": {
+        "titre": "COME TENERE\nVIVA UNA\nCONVERSAZIONE."
+      },
+      "hu": {
+        "titre": "HOGYAN TARTSD\nFENN\nA BESZÉLGETÉST."
+      },
+      "sr": {
+        "titre": "KAKO DA\nODRŽIŠ\nRAZGOVOR."
+      },
+      "pt-BR": {
+        "titre": "COMO MANTER\nUMA CONVERSA\nFLUINDO."
+      },
+      "sk": {
+        "titre": "AKO UDRŽAŤ\nROZHOVOR."
+      },
+      "es": {
+        "titre": "CÓMO MANTENER\nVIVA UNA\nCONVERSACIÓN."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she answers short.",
+        "paragraphes": [
+          "**Instead of:**\n“Cool.”",
+          "**Say:**\n“Wait, how did you\nget into that?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν απαντά σύντομα.",
+        "paragraphes": [
+          "**Αντί για:**\n«Ωραία.»",
+          "**Πες:**\n«Στάσου, πώς ξεκίνησες με αυτό;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando responde corto.",
+        "paragraphes": [
+          "**En vez de:**\n“Qué bien.”",
+          "**Dile:**\n“Espera, ¿cómo empezaste con eso?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando risponde breve.",
+        "paragraphes": [
+          "**Invece di:**\n“Bello.”",
+          "**Dille:**\n“Aspetta, come hai iniziato?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha röviden válaszol.",
+        "paragraphes": [
+          "**Ne ezt:**\n„Király.”",
+          "**Hanem ezt:**\n„Várj, hogy kezdtél bele?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad odgovori kratko.",
+        "paragraphes": [
+          "**Umesto:**\n„Kul.”",
+          "**Reci:**\n„Čekaj, kako si počela s tim?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela responde curto.",
+        "paragraphes": [
+          "**Em vez de:**\n“Legal.”",
+          "**Diga:**\n“Pera, como você começou com isso?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď odpovie stručne.",
+        "paragraphes": [
+          "**Namiesto:**\n„Fajn.“",
+          "**Povedz:**\n„Počkaj, ako si sa k tomu dostala?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando responde corto.",
+        "paragraphes": [
+          "**En vez de:**\n“Qué bien.”",
+          "**Dile:**\n“Espera, ¿cómo empezaste con eso?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When there's a silence.",
+        "paragraphes": [
+          "**Instead of:**\nPanic. “Sooo...”",
+          "**Say:**\nSmile. “I'm enjoying this.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν πέφτει σιωπή.",
+        "paragraphes": [
+          "**Αντί για:**\nΠανικός. «Λοιπόοον...»",
+          "**Πες:**\nΧαμόγελο. «Περνάω ωραία.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando hay un silencio.",
+        "paragraphes": [
+          "**En vez de:**\nPánico. “Bueeeno...”",
+          "**Dile:**\nSonríe. “Me la estoy pasando bien.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando cala il silenzio.",
+        "paragraphes": [
+          "**Invece di:**\nPanico. “Quindiii...”",
+          "**Dille:**\nSorridi. “Mi sto divertendo.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha csend lesz.",
+        "paragraphes": [
+          "**Ne ezt:**\nPánik. „Szóóóval...”",
+          "**Hanem ezt:**\nMosoly. „Jól érzem magam.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad nastane tišina.",
+        "paragraphes": [
+          "**Umesto:**\nPanika. „Pa dobrooo...”",
+          "**Reci:**\nOsmeh. „Uživam u ovome.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando rola um silêncio.",
+        "paragraphes": [
+          "**Em vez de:**\nPânico. “Entãããão...”",
+          "**Diga:**\nSorria. “Tô curtindo isso.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď nastane ticho.",
+        "paragraphes": [
+          "**Namiesto:**\nPanika. „Takžeee...“",
+          "**Povedz:**\nÚsmev. „Užívam si to.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando hay un silencio.",
+        "paragraphes": [
+          "**En vez de:**\nPánico. “Bueeeno...”",
+          "**Dile:**\nSonríe. “Me lo estoy pasando bien.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/manet-chanteur.jpg",
+      "en": {
+        "titre": "When she mentions music.",
+        "avant": [
+          "**Instead of:** “Nice.”",
+          "**Say:** “Look: Manet's guitarist plays\nleft-handed on a guitar\nstrung for the right.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Όταν μιλά για μουσική.",
+        "avant": [
+          "**Αντί για:** «Ωραίο.»",
+          "**Πες:** «Κοίτα: ο κιθαρίστας του Μανέ παίζει με το αριστερό σε κιθάρα για δεξιόχειρες.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando habla de música.",
+        "avant": [
+          "**En vez de:** “Qué bien.”",
+          "**Dile:** “Mira: el guitarrista de Manet toca con la izquierda una guitarra para diestros.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Quando parla di musica.",
+        "avant": [
+          "**Invece di:** “Bello.”",
+          "**Dille:** “Guarda: il chitarrista di Manet suona con la sinistra una chitarra per destrimani.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha zenéről beszél.",
+        "avant": [
+          "**Ne ezt:** „Jó.”",
+          "**Hanem ezt:** „Nézd: Manet gitárosa balkézzel játszik egy jobbkezes gitáron.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pomene muziku.",
+        "avant": [
+          "**Umesto:** „Lepo.”",
+          "**Reci:** „Vidi: Maneov gitarista svira levom rukom na gitari za dešnjake.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela fala de música.",
+        "avant": [
+          "**Em vez de:** “Legal.”",
+          "**Diga:** “Olha: o violonista de Manet toca canhoto num violão de destro.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď spomenie hudbu.",
+        "avant": [
+          "**Namiesto:** „Pekné.“",
+          "**Povedz:** „Pozri: Manetov gitarista hrá ľavou rukou na gitare pre pravákov.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuando habla de música.",
+        "avant": [
+          "**En vez de:** “Qué bien.”",
+          "**Dile:** “Mira: el guitarrista de Manet toca con la izquierda una guitarra para diestros.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she tells a story.",
+        "paragraphes": [
+          "**Instead of:**\nYour own, better story.",
+          "**Say:**\n“And then what happened?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει μια ιστορία.",
+        "paragraphes": [
+          "**Αντί για:**\nΤη δική σου, καλύτερη ιστορία.",
+          "**Πες:**\n«Και μετά τι έγινε;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando cuenta una historia.",
+        "paragraphes": [
+          "**En vez de:**\nTu propia historia, mejor.",
+          "**Dile:**\n“¿Y luego qué pasó?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando racconta una storia.",
+        "paragraphes": [
+          "**Invece di:**\nLa tua storia, migliore.",
+          "**Dille:**\n“E poi cos'è successo?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha mesél valamit.",
+        "paragraphes": [
+          "**Ne ezt:**\nA saját, jobb sztoridat.",
+          "**Hanem ezt:**\n„És aztán mi történt?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad priča priču.",
+        "paragraphes": [
+          "**Umesto:**\nSvoju, bolju priču.",
+          "**Reci:**\n„I šta se onda desilo?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela conta uma história.",
+        "paragraphes": [
+          "**Em vez de:**\nA sua história, melhor.",
+          "**Diga:**\n“E aí, o que aconteceu?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď rozpráva príbeh.",
+        "paragraphes": [
+          "**Namiesto:**\nSvoj vlastný, lepší príbeh.",
+          "**Povedz:**\n„A čo bolo potom?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando cuenta una historia.",
+        "paragraphes": [
+          "**En vez de:**\nTu propia historia, mejor.",
+          "**Dile:**\n“¿Y luego qué pasó?”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When it's going well.",
+        "paragraphes": [
+          "**Instead of:**\nChecking your phone.",
+          "**Say:**\n“I could talk to you\nfor hours.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν πάει καλά.",
+        "paragraphes": [
+          "**Αντί για:**\nΝα κοιτάς το κινητό.",
+          "**Πες:**\n«Θα μπορούσα να σου μιλάω για ώρες.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando va bien.",
+        "paragraphes": [
+          "**En vez de:**\nMirar el celular.",
+          "**Dile:**\n“Podría hablar contigo por horas.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando va bene.",
+        "paragraphes": [
+          "**Invece di:**\nGuardare il telefono.",
+          "**Dille:**\n“Potrei parlare con te per ore.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha jól megy.",
+        "paragraphes": [
+          "**Ne ezt:**\nA telefonodat nézni.",
+          "**Hanem ezt:**\n„Órákig tudnék veled beszélgetni.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad ide dobro.",
+        "paragraphes": [
+          "**Umesto:**\nGledati telefon.",
+          "**Reci:**\n„Mogao bih satima da pričam s tobom.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando tá indo bem.",
+        "paragraphes": [
+          "**Em vez de:**\nOlhar o celular.",
+          "**Diga:**\n“Eu podia conversar com você por horas.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď to ide dobre.",
+        "paragraphes": [
+          "**Namiesto:**\nPozerať do mobilu.",
+          "**Povedz:**\n„S tebou by som sa vedel rozprávať hodiny.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando va bien.",
+        "paragraphes": [
+          "**En vez de:**\nMirar el móvil.",
+          "**Dile:**\n“Podría hablar contigo por horas.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "A conversation isn't a performance.\nIt's two people getting curious.",
+          "**A boy talks.**\n**A man listens, then asks.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η συζήτηση δεν είναι παράσταση. Είναι δύο άνθρωποι που γίνονται περίεργοι.",
+          "**Το αγόρι μιλάει.**\n**Ο άντρας ακούει και μετά ρωτά.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una conversación no es una actuación. Son dos personas con curiosidad.",
+          "**Un niño habla.**\n**Un hombre escucha y pregunta.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Una conversazione non è uno spettacolo. Sono due persone curiose.",
+          "**Un ragazzino parla.**\n**Un uomo ascolta, poi chiede.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A beszélgetés nem előadás. Két ember, aki kíváncsi a másikra.",
+          "**A kisfiú beszél.**\n**A férfi figyel, aztán kérdez.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Razgovor nije predstava. To su dvoje radoznalih ljudi.",
+          "**Dečak priča.**\n**Muškarac sluša, pa pita.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Conversa não é apresentação. São duas pessoas curiosas.",
+          "**O garoto fala.**\n**O homem escuta e pergunta.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Rozhovor nie je predstavenie. Sú to dvaja zvedaví ľudia.",
+          "**Chlapec rozpráva.**\n**Muž počúva a potom sa pýta.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Una conversación no es una actuación. Son dos personas con curiosidad.",
+          "**Un niño habla.**\n**Un hombre escucha y pregunta.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

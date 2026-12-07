@@ -4,12 +4,22 @@
  "titre": {
   "en": "5 history mysteries that are still genuinely unsolved",
   "hu": "5 történelmi rejtély, amit máig nem oldottak meg",
-  "pt-BR": "5 mistérios da história que ninguém resolveu"
+  "pt-BR": "5 mistérios da história que ninguém resolveu",
+  "de": "5 rätsel der geschichte, die bis heute ungelöst sind",
+  "it": "5 misteri della storia ancora irrisolti",
+  "nl": "5 raadsels uit de geschiedenis die nog steeds onopgelost zijn",
+  "sr": "5 istorijskih misterija koje ni danas nisu rešene",
+  "tr": "tarihte hâlâ çözülemeyen 5 gizem"
  },
  "legendes": {
   "en": "#history #mystery #facts #smarttok",
   "hu": "#történelem #rejtély #érdekességek #tudás",
-  "pt-BR": "#história #mistério #curiosidades #aprender"
+  "pt-BR": "#história #mistério #curiosidades #aprender",
+  "de": "#geschichte #rätsel #wissen #fakten",
+  "it": "#storia #misteri #curiosità #cultura",
+  "nl": "#geschiedenis #mysterie #weetjes #kennis",
+  "sr": "#istorija #misterija #zanimljivosti #znanje",
+  "tr": "#tarih #gizem #bilgi #ilginç"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -33,6 +43,31 @@
     "titre": "5 mistérios da história que ninguém resolveu",
     "image": "images/cerveau-05.jpg",
     "legende": "(ninguém sabe)"
+   },
+   "de": {
+    "titre": "5 rätsel der geschichte, die bis heute ungelöst sind",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(niemand weiß es)"
+   },
+   "it": {
+    "titre": "5 misteri della storia ancora irrisolti",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(nessuno lo sa)"
+   },
+   "nl": {
+    "titre": "5 raadsels uit de geschiedenis die nog steeds onopgelost zijn",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(niemand weet het)"
+   },
+   "sr": {
+    "titre": "5 istorijskih misterija koje ni danas nisu rešene",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(niko ne zna)"
+   },
+   "tr": {
+    "titre": "tarihte hâlâ çözülemeyen 5 gizem",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(kimse bilmiyor)"
    }
   },
   {
@@ -51,6 +86,31 @@
     "titre": "O manuscrito Voynich",
     "texte": "um livro de 240 páginas do começo dos anos 1400, numa escrita que ninguém consegue ler, cheio de plantas que não existem. decifradores tentam há um século",
     "image": "images/voynich.jpg"
+   },
+   "de": {
+    "titre": "Das Voynich-Manuskript",
+    "texte": "ein 240 seiten langes buch aus dem frühen 15. jahrhundert, in einer schrift, die niemand lesen kann, voller pflanzen, die es nicht gibt. codeknacker scheitern seit einem jahrhundert",
+    "image": "images/voynich.jpg"
+   },
+   "it": {
+    "titre": "Il manoscritto Voynich",
+    "texte": "un libro di 240 pagine dei primi del '400, scritto in una scrittura che nessuno sa leggere, pieno di piante che non esistono. i decifratori falliscono da un secolo",
+    "image": "images/voynich.jpg"
+   },
+   "nl": {
+    "titre": "Het Voynichmanuscript",
+    "texte": "een boek van 240 pagina's uit de vroege 15e eeuw, in een schrift dat niemand kan lezen, vol planten die niet bestaan. codebrekers falen al een eeuw",
+    "image": "images/voynich.jpg"
+   },
+   "sr": {
+    "titre": "Rukopis Vojnič",
+    "texte": "knjiga od 240 strana s početka 15. veka, napisana pismom koje niko ne ume da pročita, puna biljaka koje ne postoje. razbijači šifara ne uspevaju već vek",
+    "image": "images/voynich.jpg"
+   },
+   "tr": {
+    "titre": "Voynich el yazması",
+    "texte": "1400'lerin başından kalma 240 sayfalık bir kitap. kimsenin okuyamadığı bir yazıyla yazılmış, var olmayan bitkilerle dolu. şifre çözücüler bir asırdır başaramıyor",
+    "image": "images/voynich.jpg"
    }
   },
   {
@@ -68,6 +128,31 @@
    "pt-BR": {
     "titre": "O linear A",
     "texte": "a escrita dos minoicos de creta, com uns 3.500 anos. dá pra ler o som de muitos sinais, mas ninguém sabe o que as palavras querem dizer",
+    "image": "images/lineaire-a.jpg"
+   },
+   "de": {
+    "titre": "Linear A",
+    "texte": "die schrift der minoer auf kreta, rund 3.500 jahre alt. viele zeichen können wir aussprechen, aber niemand weiß, was die wörter bedeuten",
+    "image": "images/lineaire-a.jpg"
+   },
+   "it": {
+    "titre": "La lineare A",
+    "texte": "la scrittura dei minoici di creta, vecchia di circa 3.500 anni. sappiamo pronunciare molti segni, ma nessuno sa cosa vogliano dire le parole",
+    "image": "images/lineaire-a.jpg"
+   },
+   "nl": {
+    "titre": "Lineair A",
+    "texte": "het schrift van de minoërs op kreta, zo'n 3.500 jaar oud. veel tekens kunnen we uitspreken, maar niemand weet wat de woorden betekenen",
+    "image": "images/lineaire-a.jpg"
+   },
+   "sr": {
+    "titre": "Linearno pismo A",
+    "texte": "pismo minojaca sa krita, staro oko 3.500 godina. mnoge znakove znamo da izgovorimo, ali niko ne zna šta reči znače",
+    "image": "images/lineaire-a.jpg"
+   },
+   "tr": {
+    "titre": "Lineer A",
+    "texte": "girit'teki minosluların yazısı, yaklaşık 3.500 yaşında. işaretlerin çoğunu seslendirebiliyoruz ama kelimelerin ne anlama geldiğini kimse bilmiyor",
     "image": "images/lineaire-a.jpg"
    }
   },
@@ -88,6 +173,31 @@
     "titre": "Uma lição por dia no Sophia",
     "texte": "10 minutos por dia, uma lição escrita por um professor de verdade, e depois um quiz. a história é mais estranha que qualquer série",
     "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "texte": "10 minuten am tag, eine lektion von einem echten professor, dann ein quiz. geschichte ist seltsamer als jede serie",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "texte": "10 minuti al giorno, una lezione scritta da un vero professore, poi un quiz. la storia è più strana di qualsiasi serie",
+    "telephone": "cours"
+   },
+   "nl": {
+    "titre": "Elke dag een les op Sophia",
+    "texte": "10 minuten per dag, een les geschreven door een echte professor, dan een quiz. geschiedenis is vreemder dan elke serie",
+    "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. istorija je čudnija od svake serije",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "texte": "günde 10 dakika, gerçek bir profesörün yazdığı bir ders, sonra bir quiz. tarih her diziden daha tuhaf",
+    "telephone": "cours"
    }
   },
   {
@@ -105,6 +215,31 @@
    "pt-BR": {
     "titre": "A colônia perdida de Roanoke",
     "texte": "em 1590, um navio de suprimentos voltou e mais de 100 colonos ingleses tinham sumido. a única pista: a palavra \"croatoan\" entalhada num poste",
+    "image": "images/roanoke.jpg"
+   },
+   "de": {
+    "titre": "Die verlorene Kolonie Roanoke",
+    "texte": "1590 kam ein versorgungsschiff zurück und mehr als 100 englische siedler waren verschwunden. der einzige hinweis: das wort „croatoan“, in einen pfosten geritzt",
+    "image": "images/roanoke.jpg"
+   },
+   "it": {
+    "titre": "La colonia perduta di Roanoke",
+    "texte": "nel 1590 una nave di rifornimenti tornò e più di 100 coloni inglesi erano spariti. l'unico indizio: la parola \"croatoan\" incisa su un palo",
+    "image": "images/roanoke.jpg"
+   },
+   "nl": {
+    "titre": "De verloren kolonie Roanoke",
+    "texte": "in 1590 kwam een bevoorradingsschip terug en waren meer dan 100 engelse kolonisten verdwenen. het enige spoor: het woord \"croatoan\" in een paal gekerfd",
+    "image": "images/roanoke.jpg"
+   },
+   "sr": {
+    "titre": "Izgubljena kolonija Roanok",
+    "texte": "1590. brod sa zalihama se vratio i više od 100 engleskih kolonista je nestalo. jedini trag: reč \"croatoan\" urezana u stub",
+    "image": "images/roanoke.jpg"
+   },
+   "tr": {
+    "titre": "Kayıp Roanoke kolonisi",
+    "texte": "1590'da bir erzak gemisi geri döndüğünde 100'den fazla İngiliz sömürgeci ortadan kaybolmuştu. tek ipucu: bir direğe kazınmış \"croatoan\" kelimesi",
     "image": "images/roanoke.jpg"
    }
   },
@@ -124,6 +259,31 @@
     "titre": "O Mary Celeste",
     "texte": "encontrado à deriva no atlântico em 1872 com carga, comida e pertences a bordo, e ninguém dentro. o bote salva-vidas tinha sumido. a tripulação nunca mais foi vista",
     "image": "images/navire-fantome.jpg"
+   },
+   "de": {
+    "titre": "Die Mary Celeste",
+    "texte": "1872 treibend im atlantik gefunden, mit ladung, essen und habseligkeiten an bord, aber ohne einen menschen. das rettungsboot fehlte. die crew wurde nie wieder gesehen",
+    "image": "images/navire-fantome.jpg"
+   },
+   "it": {
+    "titre": "La Mary Celeste",
+    "texte": "trovata alla deriva nell'atlantico nel 1872 con carico, cibo e oggetti personali a bordo, e nessuno sopra. la scialuppa mancava. l'equipaggio non fu mai più visto",
+    "image": "images/navire-fantome.jpg"
+   },
+   "nl": {
+    "titre": "De Mary Celeste",
+    "texte": "in 1872 drijvend gevonden op de atlantische oceaan, met lading, eten en spullen aan boord, maar niemand erop. de reddingssloep was weg. de bemanning is nooit meer gezien",
+    "image": "images/navire-fantome.jpg"
+   },
+   "sr": {
+    "titre": "Meri Selest",
+    "texte": "pronađena kako pluta atlantikom 1872, s teretom, hranom i stvarima na palubi, a bez ijednog čoveka. čamca za spasavanje nije bilo. posada nikad više nije viđena",
+    "image": "images/navire-fantome.jpg"
+   },
+   "tr": {
+    "titre": "Mary Celeste",
+    "texte": "1872'de atlantik'te sürüklenirken bulundu. yükü, yiyecekleri ve eşyaları yerindeydi ama gemide kimse yoktu. filika kayıptı. mürettebat bir daha hiç görülmedi",
+    "image": "images/navire-fantome.jpg"
    }
   },
   {
@@ -141,6 +301,31 @@
    "pt-BR": {
     "titre": "As linhas de Nazca",
     "texte": "desenhos gigantes riscados no deserto do peru há uns 2.000 anos, alguns só dá pra ver do alto. por que foram feitos ainda é discutido",
+    "image": "images/nazca.jpg"
+   },
+   "de": {
+    "titre": "Die Nazca-Linien",
+    "texte": "riesige zeichnungen, vor etwa 2.000 jahren in die wüste perus gescharrt, manche nur aus der luft erkennbar. warum sie gemacht wurden, ist bis heute umstritten",
+    "image": "images/nazca.jpg"
+   },
+   "it": {
+    "titre": "Le linee di Nazca",
+    "texte": "disegni giganti tracciati nel deserto del perù circa 2.000 anni fa, alcuni leggibili solo dall'alto. perché siano stati fatti è ancora discusso",
+    "image": "images/nazca.jpg"
+   },
+   "nl": {
+    "titre": "De Nazcalijnen",
+    "texte": "reusachtige tekeningen, zo'n 2.000 jaar geleden in de woestijn van peru gekrast, sommige alleen vanuit de lucht te zien. waarom ze gemaakt zijn, is nog altijd onduidelijk",
+    "image": "images/nazca.jpg"
+   },
+   "sr": {
+    "titre": "Linije Naske",
+    "texte": "ogromni crteži urezani u pustinju perua pre oko 2.000 godina, neki se vide samo iz vazduha. zašto su nastali, i dalje se raspravlja",
+    "image": "images/nazca.jpg"
+   },
+   "tr": {
+    "titre": "Nazca çizgileri",
+    "texte": "yaklaşık 2.000 yıl önce peru çölüne kazınmış dev çizimler, bazıları sadece havadan okunabiliyor. neden yapıldıkları hâlâ tartışılıyor",
     "image": "images/nazca.jpg"
    }
   }

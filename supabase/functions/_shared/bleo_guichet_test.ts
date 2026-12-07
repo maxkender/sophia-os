@@ -1,6 +1,15 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
-import { accrocheDuDeck, accrocheDuTitre, accrochesEnAttente, debutJourParis, fullTestsDuJour, lireDeclarationBleo, lireLanguesDeclarees } from "./bleo_guichet.ts";
+import {
+  accrocheDuDeck,
+  accrocheDuTitre,
+  accrochesEnAttente,
+  debutJourParis,
+  fullTestsDuJour,
+  lireDeclarationBleo,
+  lireLanguesDeclarees,
+  lireRemakeDe,
+} from "./bleo_guichet.ts";
 
 Deno.test("guichet BLEO : la déclaration se lit, sa forme est vérifiée", () => {
   assertEquals(lireDeclarationBleo({}), { typeBleo: null, parentContenuId: null });
@@ -83,4 +92,14 @@ Deno.test("guichet BLEO : les langues déclarées par un podz (0654)", () => {
   assert("erreur" in (lireLanguesDeclarees("fr") as object));
   assert("erreur" in (lireLanguesDeclarees(["fr", "français"]) as object));
   assert("erreur" in (lireLanguesDeclarees(["fr", 3]) as object));
+});
+
+Deno.test("guichet BLEO : le post refait par un remake de la voie 1 (0986)", () => {
+  assertEquals(lireRemakeDe({}, "full_test"), null);
+  assertEquals(lireRemakeDe({ remake_de: "https://www.tiktok.com/@modele/photo/7618362277653122326?lang=fr" }, "full_test"), "7618362277653122326");
+  assertEquals(lireRemakeDe({ remake_de: " 7618362277653122326 " }, "full_test"), "7618362277653122326");
+  assert("erreur" in (lireRemakeDe({ remake_de: "https://www.tiktok.com/@modele" }, "full_test") as object));
+  // Un remake n'est pas une déclinaison : il se déclare full_test.
+  assert("erreur" in (lireRemakeDe({ remake_de: "7618362277653122326" }, "declinaison") as object));
+  assert("erreur" in (lireRemakeDe({ remake_de: "7618362277653122326" }, null) as object));
 });

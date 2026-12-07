@@ -159,6 +159,7 @@ import {
   fullTestsDuJour,
   lireDeclarationBleo,
   lireLanguesDeclarees,
+  lireRemakeDe,
 } from "../_shared/bleo_guichet.ts";
 import { lireParLots, lireTout } from "../_shared/lots.ts";
 import {
@@ -800,11 +801,19 @@ async function valider(
       Object.entries(decks).map(async ([langue, d]) => [langue, await legendeLocale(textes, l.titre, langue, d.hashtags ?? "")] as const),
     ),
   );
+  // Une déclinaison arrive avec le lien TikTok de son remake parent. Ce lien est déjà
+  // celui du parent, et deux contenus ne peuvent pas porter le même
+  // (contenus_source_url_uidx) : la validation échouait (4 déclinaisons de tracey
+  // bloquées du 2 au 6/12). La déclinaison laisse le lien à son parent, qui garde
+  // la trace du post d'origine ; sa famille vient de `parent_contenu_id`.
+  const lienDejaPris = l.type_bleo === "declinaison" && l.source_url
+    ? Boolean((await supabase.from("contenus").select("id").eq("source_url", l.source_url).limit(1)).data?.length)
+    : false;
   const { data: contenu, error: cErr } = await supabase
     .from("contenus")
     .insert({
       titre: (l.titre ?? textes[0] ?? "Pod").slice(0, 160),
-      source_url: l.source_url,
+      source_url: lienDejaPris ? null : l.source_url,
       langue_source: l.langue_source,
       musique_url: l.musique_url,
       musique_titre: l.musique_titre,
@@ -1260,12 +1269,29 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
   // `bleo.podz.type_obligatoire` vrai (bascule des podz).
   const declaration = lireDeclarationBleo(body);
   if ("erreur" in declaration) return json({ ok: false, code: "declaration_invalide", error: declaration.erreur }, 400);
+  // 0986 : un remake déclare le post prouvé du compte modèle qu'il refait (`remake_de`).
+  const remakeDe = lireRemakeDe(body, declaration.typeBleo);
+  if (remakeDe !== null && typeof remakeDe === "object") {
+    return json({ ok: false, code: "declaration_invalide", error: remakeDe.erreur }, 400);
+  }
+  const remake = remakeDe ? await remakeDeclare(supabase, pod.slug, remakeDe, existante?.id ?? null) : null;
+  if (remake && "code" in remake) return json({ ok: false, code: remake.code, error: `${remake.code} : ${remake.message}` }, remake.statut);
   let bleo: Record<string, unknown> | null = null;
   let preuve: Record<string, unknown> | null = null;
   if (declaration.typeBleo) {
     const jugement = await jugerDepotBleo(supabase, pod, declaration, accrocheDuDeck(slides), existante?.id ?? null);
-    if (!jugement.ok) return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
-    bleo = jugement.bleo;
+    if (!jugement.ok && remake && (jugement.code === "remakes_a_faire" || jugement.code === "quota_full_tests")) {
+      // Un remake passe avant les full tests : le quota du jour ne le retient pas.
+      bleo = { type_bleo: "full_test", parent_contenu_id: null, famille_id: null, generation: 0, remake: true };
+    } else if (!jugement.ok) {
+      // Son accroche ou son thème est déjà dans le label : le post sort de la liste à refaire.
+      if (remake && (jugement.code === "accroche_existante" || jugement.code === "theme_gagnant")) {
+        await ecarterPostModele(supabase, pod.slug, remake.tiktok_id, `${jugement.code} : ${jugement.message}`);
+      }
+      return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
+    } else {
+      bleo = jugement.bleo;
+    }
   } else {
     if (await typeBleoObligatoire(supabase, pod.label_id)) {
       return json({
@@ -1318,6 +1344,8 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
       inspirations: Array.isArray(body.inspirations) ? body.inspirations.map(String).slice(0, 20) : [],
       ...(preuve ? { preuve } : {}),
       ...(bleo ? { bleo } : {}),
+      // 0986 : le post du compte modèle refait (compté au compteur de la page Podz).
+      ...(remake ? { remake_de: remake } : {}),
     },
     statut: "a_valider",
     depose_le: new Date().toISOString(),
@@ -1331,7 +1359,63 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
     .select("id")
     .single();
   if (error || !l) throw new Error(`livraison : ${messageErreur(error)}`);
-  return json({ ok: true, id: l.id, type: "original", ...(preuve ? { preuve } : {}), ...(bleo ? { bleo } : {}) });
+  return json({
+    ok: true,
+    id: l.id,
+    type: "original",
+    ...(preuve ? { preuve } : {}),
+    ...(bleo ? { bleo } : {}),
+    ...(remake ? { remake_de: remake } : {}),
+  });
+}
+
+type RemakeDeclare = { tiktok_id: string; url: string; compte: string; vues: number; publie_le: string | null };
+
+/**
+ * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé (10 k ou plus) d'un
+ * compte modèle du podz, ni déjà refait, ni déjà dans le label, ni écarté (`podz_remake_valide`).
+ */
+async function remakeDeclare(
+  supabase: Supabase,
+  pod: string,
+  tiktokId: string,
+  remplacee: string | null,
+): Promise<RemakeDeclare | { code: string; message: string; statut: number }> {
+  const { data, error } = await supabase.rpc("podz_remake_valide", { p_pod: pod, p_ref: tiktokId, p_livraison: remplacee });
+  if (error) throw new Error(`podz_remake_valide : ${messageErreur(error)}`);
+  if (!data) {
+    return {
+      code: "remake_inconnu",
+      message: "ce post n'est pas un post prouvé (10 k ou plus) d'un compte modèle du podz : prends-le dans npm run boite, « Posts prouvés à refaire »",
+      statut: 400,
+    };
+  }
+  const deja = data.deja ? String(data.deja) : null;
+  if (deja) {
+    const pourquoi = deja === "refait"
+      ? "le podz l'a déjà refait (une livraison à valider ou validée)"
+      : deja === "dans_label"
+      ? "il est déjà dans le label (importé) : il est déjà reposté"
+      : `il a été écarté (${String(data.ecarte ?? "")})`;
+    return { code: "remake_deja_fait", message: `${pourquoi} : prends le post suivant de npm run boite`, statut: 409 };
+  }
+  return {
+    tiktok_id: String(data.tiktok_id),
+    url: String(data.url),
+    compte: String(data.compte),
+    vues: Number(data.vues),
+    publie_le: data.publie_le ? String(data.publie_le) : null,
+  };
+}
+
+/** 0986 : un post du compte modèle qui ne sera pas refait (son remake est refusé par le guichet). */
+async function ecarterPostModele(supabase: Supabase, pod: string, tiktokId: string, raison: string) {
+  const { error } = await supabase
+    .from("podz_posts_modeles")
+    .update({ ecarte: raison.slice(0, 300) })
+    .eq("pod", pod)
+    .eq("tiktok_id", tiktokId);
+  if (error) console.warn(`podz_posts_modeles ${pod}/${tiktokId} non écarté : ${messageErreur(error)}`);
 }
 
 /**
@@ -1437,6 +1521,23 @@ async function rattacherDeclinaison(supabase: Supabase, contenuId: string, paren
   }
 }
 
+/** 0986 : une ligne de `podz_remakes(pod)`. */
+type LigneRemakes = {
+  etat: "remakes" | "alerte" | "full_test" | "sans_modele";
+  message: string;
+  modeles: string[] | null;
+  prouves: number;
+  refaits: number;
+  importes: number;
+  ecartes: number;
+  restants: number;
+  restants_recents: number;
+  restants_50k: number;
+  jours_restants: number | null;
+  besoin_par_jour: number | null;
+  besoin_raison: string | null;
+};
+
 /**
  * Action `boite` (L4, P1) : la boîte du label du podz, dans l'ordre (le post
  * parent complet, D37), avec la jauge et le nombre de full tests du jour.
@@ -1449,6 +1550,11 @@ async function rattacherDeclinaison(supabase: Supabase, contenuId: string, paren
  * Voie 2 (0655, lot 4) : `par_jour` est le rythme calculé sur les comptes du
  * label (`bleo_rythme_remakes`), pas celui de `pods/rythme.json` ; les
  * rattrapages du jour s'y ajoutent. Sans calcul (fonction absente), comme avant.
+ *
+ * 0986 (décision de Max du 6/12) : `remakes`, les posts prouvés du compte modèle
+ * à refaire (les récents qui ont marché d'abord), qui passent avant les
+ * déclinaisons et les full tests, avec l'alerte quand il en reste peu ; et
+ * `besoin` : un podz d'originaux ne livre que sur un besoin (`par_jour` plafonné).
  */
 async function boite(request: Request, supabase: Supabase, body: Record<string, unknown>) {
   const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
@@ -1468,13 +1574,15 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
     { data: rattrapage },
     { count: rattrapagesDeposes },
     { data: rythmes },
+    { data: remakesLignes },
+    { data: suivants },
   ] = await Promise.all([
     supabase.rpc("bleo_boite_posts", { p_label_id: pod.label_id, p_limite: limite }),
     supabase.from("bleo_jauge").select("familles_en_boite, par_jour, semaines, part_full_test, full_tests_quota, quota_raison").eq("pod", pod.slug).maybeSingle(),
     supabase.from("reglages").select("valeur").eq("cle", "bleo").maybeSingle(),
     supabase
       .from("pod_livraisons")
-      .select("type_bleo")
+      .select("type_bleo, remake:transcription->remake_de")
       .eq("pod", pod.slug)
       .in("type", ["original", "nouveau"])
       .gte("depose_le", debutJourParis(jour))
@@ -1491,6 +1599,10 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
       .gte("depose_le", debutJourParis(jour)),
     // 0655 : le rythme d'un podz de remakes (aucune ligne pour la voie 1).
     supabase.rpc("bleo_rythme_remakes", { p_pod: pod.slug }),
+    // 0986 : les posts prouvés du compte modèle à refaire (les récents d'abord), l'alerte, et le
+    // besoin d'un podz d'originaux. Sans la fonction (base pas à jour) : comme avant.
+    supabase.rpc("podz_remakes", { p_pod: pod.slug }),
+    supabase.rpc("podz_posts_prouves_restants", { p_pod: pod.slug, p_limite: 15 }),
   ]);
   if (error) throw new Error(`bleo_boite_posts : ${messageErreur(error)}`);
   const voie = Number(label?.voie) === 2 ? 2 : 1;
@@ -1503,10 +1615,45 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
     ? (rythmes[0] as Record<string, unknown> & { par_jour: number; rattrapage_du_jour: number })
     : null;
   const parJourDemande = Number(body.par_jour);
-  const parJour = rythme
+  const parJourBase = rythme
     ? Number(rythme.par_jour)
     : Number.isFinite(parJourDemande) && parJourDemande > 0 ? parJourDemande : Number(jauge?.par_jour ?? 0);
-  const aujourdhui = { full_test: 0, declinaison: 0, sans_type: 0, rattrapage: rattrapagesDeposes ?? 0 };
+  // 0986 : un podz d'originaux ne livre que sur un besoin (un manque : son rythme ; plus
+  // d'imports : un filet ; sinon rien). `besoin.par_jour` null : son rythme.
+  const rm = Array.isArray(remakesLignes) && remakesLignes.length ? (remakesLignes[0] as LigneRemakes) : null;
+  const besoin = rm && rm.besoin_raison != null
+    ? { par_jour: rm.besoin_par_jour == null ? null : Number(rm.besoin_par_jour), raison: String(rm.besoin_raison) }
+    : null;
+  const parJour = besoin?.par_jour != null ? Math.min(parJourBase, besoin.par_jour) : parJourBase;
+  const recentsJours = Number(reglage?.valeur?.podz?.remakes_d_abord?.recents_jours ?? 60);
+  const remakes = rm
+    ? {
+      etat: rm.etat,
+      message: rm.message,
+      modeles: rm.modeles ?? [],
+      prouves: rm.prouves,
+      refaits: rm.refaits,
+      importes: rm.importes,
+      ecartes: rm.ecartes,
+      restants: rm.restants,
+      restants_recents: rm.restants_recents,
+      restants_50k: rm.restants_50k,
+      jours_restants: rm.jours_restants,
+      // Les remakes passent avant les déclinaisons et les full tests : autant que le jour en permet.
+      du_jour: Math.min(Number(rm.restants ?? 0), Math.max(0, Math.round(parJour))),
+      suivants: (Array.isArray(suivants) ? suivants : []).map((x: Record<string, unknown>) => ({
+        url: String(x.url),
+        compte: String(x.compte),
+        vues: Number(x.vues),
+        publie_le: x.publie_le ? String(x.publie_le) : null,
+        recent: x.publie_le ? Date.now() - Date.parse(String(x.publie_le)) <= recentsJours * 86_400_000 : false,
+        legende: x.legende ? String(x.legende).slice(0, 160) : null,
+      })),
+    }
+    : null;
+  // 0986 : `remake`, les remakes déclarés (voie 1 : un full test avec `remake_de`) ; en voie 2, un
+  // remake est une livraison sans type_bleo (`sans_type`).
+  const aujourdhui = { full_test: 0, declinaison: 0, sans_type: 0, rattrapage: rattrapagesDeposes ?? 0, remake: 0 };
   // 0654 : les commandes de rattrapage passent d'abord ; 0655 : autant que le
   // rythme calculé en demande, en plus du jour (sinon au plus la moitié du jour).
   const commandes = (Array.isArray(rattrapage) ? rattrapage : []) as Array<{ en_attente?: boolean }>;
@@ -1519,6 +1666,7 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
     const t = (d as { type_bleo: string | null }).type_bleo;
     if (t === "full_test" || t === "declinaison") aujourdhui[t] += 1;
     else aujourdhui.sans_type += 1;
+    if ((d as { remake?: unknown }).remake) aujourdhui.remake += 1;
   }
   return json({
     ok: true,
@@ -1548,6 +1696,10 @@ async function boite(request: Request, supabase: Supabase, body: Record<string, 
     // 0655 (remakes) : d'où vient `par_jour` (consommation des comptes, stock du
     // compte le plus juste, tests de la file à juger) ; null : rythme.json.
     rythme,
+    // 0986 : les posts prouvés du compte modèle à refaire, avant les déclinaisons et les full
+    // tests (état : remakes, alerte, full_test, sans_modele) ; le besoin d'un podz d'originaux.
+    remakes,
+    besoin,
     deposes_aujourdhui: aujourdhui,
     boite: lignes ?? [],
   });

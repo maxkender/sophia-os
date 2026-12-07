@@ -32,7 +32,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
   - Ses séries s'écrivent dans la langue : « 3 × 30 mp » (hu), « 3 × 30 sn » (tr), « 3 × 15 ism. », « pon. », « rip. », « rep. », « tekrar ».
   - Les capitales de la page Calyra se mettent toutes seules (en turc, « İ » pour i).
   - Au **palier 2**, `npm run boite` montre les nouvelles langues « à PRÉPARER » : tu les prépares et les livres le jour même (`pods/ROUTINE.md` §5.6), en les ajoutant à `LANGUES`.
-- **Parfait ou rien**. Un remake part seulement quand chaque slide, dans chaque langue, est au niveau des siennes : aucune trace de son ancien texte (ni lettre blanche au bout d'une pastille, ni jambage sous un titre), aucun accent coupé. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un remake part seulement quand chaque slide, dans chaque langue, est au niveau des siennes : aucune trace de son ancien texte (ni lettre blanche au bout d'une pastille, ni jambage sous un titre), aucun accent coupé. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Faire un remake (`posts/zn-NNN.json`)
 

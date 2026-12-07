@@ -26,7 +26,7 @@ rejette est validée toute seule 5 h après son dépôt.
 	- Les tournures de ka-001 et ka-002 : « COMMENT … » en français, « SO … DU » en allemand (« SO GEHT / SMALLTALK ») ; « COMPÉTENCES » ou « SKILLS » en français (voir la couverture, juste dessous), « SKILLS » en allemand ; les temps « 10-30 min », « 1-2 heures », « 5 min par jour » et « 10-30 Min. », « 1-2 Stunden », « 5 Min. am Tag ».
 	- **La couverture** : chaque ligne remplit la même largeur, donc un mot long sort minuscule à côté de mots courts. Garde des lignes de longueur proche, et regarde la couverture rendue dans chaque langue avant de livrer. « COMPÉTENCES » tient sur la falaise (ka-001 : « COMPÉTENCES / QUE TU PEUX / APPRENDRE »), pas dans la colonne étroite de la branche : là, « SKILLS » (ka-002, refait le 4/11 à la demande d'Adrien : « SKILLS QUE / LA SOCIÉTÉ / DÉTESTE »).
 - **Tous ses sujets qui marchent** (décision d'Adrien du 4/11) : small talk, rizz, flirt, glow up, « to get girls », mais aussi manipulate, lie, fight. Tu ne les écartes pas.
-- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un remake part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un remake
 
@@ -99,10 +99,10 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 ## L'ordre de travail
 
-1. **Les posts du manifeste au statut `a_faire`**, de haut en bas (du plus vu au moins vu).
+1. **Les posts prouvés à refaire** (`npm run boite`, les récents qui ont marché d'abord ; règle du 6/12), dont **les posts du manifeste au statut `a_faire`**, de haut en bas (du plus vu au moins vu).
 	- Un post livré passe à `fait`, avec l'id et la livraison dans `motif`.
 	- Ses compétences sont dans `competences` quand on les a déjà lues ; sinon, lis-les sur ses slides.
-2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : il recycle « 10/10 SKILLS YOU CAN LEARN » avec d'autres compétences ; fais pareil sur les familles qui ont gagné chez nous (autres compétences, autres vidéos, autre version de la carte Sophia). Les full tests de la jauge passent avant (`pods/ROUTINE.md` §5.2).
+2. **Puis les déclinaisons de ta boîte** (`npm run boite`, dans l'ordre) : il recycle « 10/10 SKILLS YOU CAN LEARN » avec d'autres compétences ; fais pareil sur les familles qui ont gagné chez nous (autres compétences, autres vidéos, autre version de la carte Sophia). Les full tests viennent en dernier, seulement quand il ne reste plus de post prouvé à refaire (`pods/ROUTINE.md`, la règle du 6/12).
 3. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles

@@ -15,7 +15,8 @@
   "it": "skill 10/10 per chi si annoia di tutto",
   "nl": "10/10 skills voor wie zich overal bij verveelt",
   "pt-BR": "habilidades 10/10 pra quem enjoa de tudo",
-  "sv": "10/10-färdigheter för dig som tröttnar på allt"
+  "sv": "10/10-färdigheter för dig som tröttnar på allt",
+  "sr": "10/10 veštine za one kojima sve brzo dosadi"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -25,7 +26,8 @@
   "it": "#skill #crescitapersonale #imparare #hobby",
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
-  "sv": "#färdigheter #självutveckling #lärande #hobby"
+  "sv": "#färdigheter #självutveckling #lärande #hobby",
+  "sr": "#veštine #samorazvoj #učenje #hobiji"
  },
  "musique": {
   "titre": "QUANTUM (Slowed) - PHNKR & dnvn & Phonk King",
@@ -74,6 +76,11 @@
     "titre": "10/10-färdigheter för dig som tröttnar på allt",
     "image": "images/cerveau-30.jpg",
     "legende": "(en helg var)"
+   },
+   "sr": {
+    "titre": "10/10 veštine za one kojima sve brzo dosadi",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(svaka za jedan vikend)"
    }
   },
   {
@@ -117,6 +124,11 @@
     "titre": "Jonglering",
     "texte": "tre bollar, en helg. en studie från 2004 visade att tre månader av att lära sig jonglera ökade den grå substansen i hjärnområden som följer rörelse",
     "image": "images/objets/jonglage.png"
+   },
+   "sr": {
+    "titre": "Žongliranje",
+    "texte": "tri loptice, jedan vikend. studija iz 2004. pokazala je da tri meseca učenja žongliranja povećavaju sivu masu u delovima mozga koji prate pokret",
+    "image": "images/objets/jonglage.png"
    }
   },
   {
@@ -159,6 +171,11 @@
    "sv": {
     "titre": "Morsekod",
     "texte": "26 bokstäver av punkter och streck. sos är tre korta, tre långa, tre korta. lär dig det med örat, inte ögat, så läser du det inom en vecka",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "sr": {
+    "titre": "Morzeova azbuka",
+    "texte": "26 slova od tačaka i crta. sos je tri kratka, tri duga, tri kratka. uči je po zvuku, ne po izgledu, i čitaćeš je za nedelju dana",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -204,6 +221,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. aldrig samma ämne två dagar i rad",
     "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. nikad ista tema dva dana zaredom",
+    "telephone": "accueil"
    }
   },
   {
@@ -247,6 +269,11 @@
     "titre": "Touchmetoden",
     "texte": "de små upphöjningarna på f och j finns där så att fingrarna hittar hem utan att du tittar. några veckors träning och du tittar aldrig mer på tangenterna",
     "image": "images/objets/machine-ecrire.png"
+   },
+   "sr": {
+    "titre": "Kucanje naslepo",
+    "texte": "mala ispupčenja na f i j postoje da bi prsti našli svoje mesto bez gledanja. nekoliko nedelja vežbe i više nikad nećeš gledati u tastaturu",
+    "image": "images/objets/machine-ecrire.png"
    }
   },
   {
@@ -289,6 +316,11 @@
    "sv": {
     "titre": "Skissa",
     "texte": "rita ett verkligt föremål varje dag i 30 dagar. du lär dig inte rita, du lär dig se",
+    "image": "images/objets/carnet-croquis.png"
+   },
+   "sr": {
+    "titre": "Skiciranje",
+    "texte": "crtaj jedan pravi predmet svaki dan 30 dana. ne učiš da crtaš, učiš da gledaš",
     "image": "images/objets/carnet-croquis.png"
    }
   }

@@ -1,0 +1,441 @@
+{
+ "post_id": "7703525134610566433",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "fr": "10/10 habitudes pour une discipline de fer",
+     "texte": "10/10 habits to make you extremely disciplined"
+    },
+    "T2": {
+     "en": [
+      "(neuroscience edition)"
+     ],
+     "fr": "(version neurosciences)",
+     "texte": "(neuroscience edition)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_009e8c17.jpg",
+      "boite": [
+       0,
+       500,
+       1760,
+       1350
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop always listening to something"
+     ],
+     "fr": "arrête d'[[écouter un truc H24]]",
+     "texte": "stop [[always listening to something]]"
+    },
+    "T2": {
+     "en": [
+      "music, podcasts, youtube, something constantly playing in",
+      "the background means your brain never gets to rest"
+     ],
+     "fr": "musique, podcasts, vidéos, un truc qui tourne tout le temps en fond, et [[ton cerveau ne se repose jamais]]",
+     "texte": "music, podcasts, videos, something constantly playing in the background means [[your brain never gets to rest]]"
+    },
+    "T5": {
+     "en": [
+      "leave parts of",
+      "your day",
+      "completely quiet",
+      "so your brain can",
+      "actually think",
+      "and come up with",
+      "its own ideas"
+     ],
+     "fr": "laisse des moments de ta journée en silence, que ton cerveau puisse penser et [[sortir ses propres idées]]",
+     "texte": "leave parts of your day completely quiet so your brain can actually think and [[come up with its own ideas]]"
+    },
+    "T6": {
+     "en": [
+      "you don't need music every time you go outside"
+     ],
+     "fr": "[[pas besoin de musique chaque fois que tu sors]]",
+     "texte": "[[you don't need music every time you go outside]]"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T4": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "think for yourself before",
+      "using AI"
+     ],
+     "fr": "réfléchis par toi-même [[avant]] l'IA",
+     "texte": "think for yourself [[before]] using AI"
+    },
+    "T2": {
+     "en": [
+      "don't outsource the first draft of every thought"
+     ],
+     "fr": "ne délègue pas le premier jet de [[chaque pensée]]",
+     "texte": "don't outsource the first draft of [[every thought]]"
+    },
+    "T3": {
+     "en": [
+      "write what you",
+      "think first, then use",
+      "AI to challenge it,",
+      "improve it, or find",
+      "gaps"
+     ],
+     "fr": "écris [[ce que tu penses]] d'abord, puis demande à l'IA de le contredire, l'améliorer ou trouver les trous",
+     "texte": "write what [[you think]] first, then use AI to challenge it, improve it, or find gaps"
+    },
+    "T4": {
+     "en": [
+      "otherwise you get better at prompting while",
+      "your own reasoning gets less practice"
+     ],
+     "fr": "sinon tu progresses en prompts pendant que [[ton raisonnement]] [[s'entraîne moins]]",
+     "texte": "otherwise you get better at prompting while [[your own reasoning]] gets [[less practice]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1dd5bc46.jpg",
+      "boite": [
+       0,
+       250,
+       2208,
+       1380
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 45,
+      "y": 239,
+      "l": 650,
+      "h": 133
+     },
+     "lignes": [
+      {
+       "x": 45,
+       "y": 239,
+       "l": 650,
+       "h": 63,
+       "base": 299
+      },
+      {
+       "x": 48,
+       "y": 313,
+       "l": 208,
+       "h": 59,
+       "base": 358
+      }
+     ],
+     "pas": 59,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 46,
+      "y": 448,
+      "l": 842,
+      "h": 45
+     },
+     "lignes": [
+      {
+       "x": 46,
+       "y": 448,
+       "l": 842,
+       "h": 45,
+       "base": 492
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 577,
+      "y": 596,
+      "l": 349,
+      "h": 232
+     },
+     "lignes": [
+      {
+       "x": 579,
+       "y": 596,
+       "l": 267,
+       "h": 42,
+       "base": 637
+      },
+      {
+       "x": 577,
+       "y": 643,
+       "l": 349,
+       "h": 45,
+       "base": 683
+      },
+      {
+       "x": 579,
+       "y": 692,
+       "l": 308,
+       "h": 40,
+       "base": 722
+      },
+      {
+       "x": 580,
+       "y": 739,
+       "l": 311,
+       "h": 41,
+       "base": 770
+      },
+      {
+       "x": 580,
+       "y": 795,
+       "l": 86,
+       "h": 33,
+       "base": 818
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 53,
+      "y": 600,
+      "l": 444,
+      "h": 277
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 45,
+      "y": 965,
+      "l": 793,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 46,
+       "y": 965,
+       "l": 792,
+       "h": 40,
+       "base": 995
+      },
+      {
+       "x": 45,
+       "y": 1013,
+       "l": 686,
+       "h": 42,
+       "base": 1054
+      }
+     ],
+     "pas": 59,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "fr": "apprends un truc [[au lieu de scroller]]",
+     "texte": "learn something [[instead of scrolling]]"
+    },
+    "T2": {
+     "en": [
+      "short form content is frying",
+      "your attention span"
+     ],
+     "fr": "les vidéos courtes [[te grillent l'attention]]",
+     "texte": "short form content is [[frying your attention span]]"
+    },
+    "T3": {
+     "en": [
+      "reading builds patience,",
+      "focus, and the ability to",
+      "keep going without",
+      "constant stimulation"
+     ],
+     "fr": "apprendre construit [[la patience]], [[la concentration]] et la capacité à tenir [[sans stimulation constante]]",
+     "texte": "learning builds [[patience,]] [[focus]], and the ability to keep going [[without constant stimulation]]"
+    },
+    "T4": {
+     "en": [
+      "i struggled with stopping",
+      "scrolling until i found this",
+      "thing that blocks my apps",
+      "until i read for 20 minutes"
+     ],
+     "fr": "mes 5 min du jour sur [[l'appli Sophia]] : pourquoi la renaissance est née en italie. bien plus fun que mon feed",
+     "texte": "today's 5 min on [[the Sophia app]] was why the renaissance began in italy. way better than my feed"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop skipping slides"
+     ],
+     "fr": "arrête de [[zapper les slides]]",
+     "texte": "stop [[skipping slides]]"
+    },
+    "T2": {
+     "en": [
+      "YOU! most people swipe through slideshows like",
+      "this and never read the actual text"
+     ],
+     "fr": "TOI ! la plupart des gens swipent ce genre de slides et [[ne lisent jamais le texte]]",
+     "texte": "YOU! most people swipe through slideshows like this and [[never read the actual text]]"
+    },
+    "T3": {
+     "en": [
+      "skimming",
+      "everything trains",
+      "your brain to grab",
+      "the headline and",
+      "move on"
+     ],
+     "fr": "tout survoler apprend à ton cerveau à [[lire le titre et passer à autre chose]]",
+     "texte": "skimming everything trains your brain to [[grab the headline and move on]]"
+    },
+    "T4": {
+     "en": [
+      "if you're still reading this, your attention span is",
+      "better than most"
+     ],
+     "fr": "si tu lis encore ça, [[t'as plus d'attention que la plupart des gens]]",
+     "texte": "if you're still reading this, [[your attention span is better than most]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop eating junk food"
+     ],
+     "fr": "arrête la [[malbouffe]]",
+     "texte": "stop eating [[junk food]]"
+    },
+    "T2": {
+     "en": [
+      "junk food is made to hit your dopamine the same way",
+      "scrolling does"
+     ],
+     "fr": "la malbouffe est faite pour [[te shooter à la dopamine]], comme le scroll",
+     "texte": "junk food is made to [[hit your dopamine]] the same way scrolling does"
+    },
+    "T3": {
+     "en": [
+      "the more you eat, the",
+      "more your brain starts",
+      "craving it"
+     ],
+     "fr": "plus t'en manges, plus ton cerveau [[en redemande]]",
+     "texte": "the more you eat, the more your brain [[starts craving it]]"
+    },
+    "T4": {
+     "en": [
+      "every time you say no,",
+      "you practice",
+      "self-control, and that",
+      "gets easier too"
+     ],
+     "fr": "chaque fois que tu dis non, tu [[muscles ta maîtrise de toi]], et ça devient plus facile",
+     "texte": "every time you say no, you [[practice self-control]], and that gets easier too"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

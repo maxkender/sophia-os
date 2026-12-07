@@ -1,0 +1,577 @@
+{
+ "id": "iv-017",
+ "theme": "amarillo",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7688908110521502982",
+  "vues": 927600,
+  "publie_le": "2026-09-24",
+  "accroche": "3 Hobbies que te harán más interesante"
+ },
+ "titre": {
+  "es": "3 Hobbies que puedes empezar sin gastar nada",
+  "en": "3 Hobbies you can start without spending a thing",
+  "sr": "3 hobija koje možeš da počneš bez trošenja novca",
+  "hu": "3 hobbi, amit pénz nélkül elkezdhetsz",
+  "it": "3 hobby da iniziare senza spendere nulla",
+  "ro": "3 hobby-uri pe care le începi fără să cheltui nimic",
+  "de": "3 Hobbys, für die du kein Geld brauchst"
+ },
+ "legendes": {
+  "es": "Aprender algo nuevo no tiene por qué costar dinero 📚✏️ #hobbies #aprender #biblioteca #dibujo #fyp",
+  "en": "Learning something new doesn't have to cost money 📚✏️ #hobbies #learning #library #drawing #fyp",
+  "sr": "Da naučiš nešto novo ne mora da košta 📚✏️ #hobiji #učenje #biblioteka #crtanje #fyp",
+  "hu": "Valami újat tanulni nem kell, hogy pénzbe kerüljön 📚✏️ #hobbi #tanulás #könyvtár #rajzolás #fyp",
+  "it": "Imparare qualcosa di nuovo non deve costare 📚✏️ #hobby #imparare #biblioteca #disegno #fyp",
+  "ro": "Să înveți ceva nou nu trebuie să coste 📚✏️ #hobby #invatare #biblioteca #desen #fyp",
+  "de": "Etwas Neues zu lernen muss nichts kosten 📚✏️ #hobbys #lernen #bibliothek #zeichnen #fyp"
+ },
+ "musique": {
+  "titre": "Ghibli-style nostalgic waltz",
+  "url": "https://www.tiktok.com/music/Ghibli-style-nostalgic-waltz-6817306569852585985"
+ },
+ "notes": "Accroche neuve « 3 Hobbies que puedes empezar sin gastar nada », au format amarillo de sa famille « 3 Hobbies… » (927,6 k, 439,9 k). Hobbies à nous (dessin, l’art et ses histoires, la bibliothèque), jamais les siens. Artura au point 2, logo au rendu. Fait : Madame X (Madame Pierre Gautreau) de John Singer Sargent (1883–84, Met 12127) fit scandale au Salon de 1884, la bretelle de la robe tombant de l’épaule ; Sargent la repeignit ensuite sur l’épaule (notice du Met). 7 langues traduites à la main (6/12).",
+ "oeuvres": {
+  "images/objets/chat-egyptien.png": {
+   "musee": "The Met",
+   "id": "552880",
+   "titre": "Statuette of a cat",
+   "artiste": "",
+   "date": "664–332 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/552880"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/instruments-dessin.png": {
+   "musee": "The Met",
+   "id": "198857",
+   "titre": "Pocket set of drawing instruments",
+   "artiste": "Peter Dollond",
+   "date": "ca. 1755–60",
+   "url": "https://www.metmuseum.org/art/collection/search/198857"
+  },
+  "images/objets/crayon.png": {
+   "musee": "The Met",
+   "id": "210039",
+   "titre": "Pencil with eraser and lead holder (part of a set)",
+   "artiste": "S. Mordan & Co., England",
+   "date": "1848–49",
+   "url": "https://www.metmuseum.org/art/collection/search/210039"
+  },
+  "images/oeuvres/madame-x.jpg": {
+   "musee": "The Met",
+   "id": "12127",
+   "titre": "Madame X (Virginie Amélie Avegno Gautreau)",
+   "artiste": "John Singer Sargent",
+   "date": "1883–84",
+   "url": "https://www.metmuseum.org/art/collection/search/12127"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/chat-egyptien.png",
+     "x": 60,
+     "y": -40,
+     "l": 120,
+     "rot": -6
+    },
+    {
+     "image": "images/objets/theiere.png",
+     "x": 720,
+     "y": 1000,
+     "l": 320,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies que",
+     "puedes {empezar}",
+     "sin {gastar}",
+     "nada"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies you",
+     "can {start}",
+     "without",
+     "{spending} a thing"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija koje",
+     "možeš da {počneš}",
+     "bez trošenja",
+     "{novca}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amit",
+     "{pénz nélkül}",
+     "{elkezdhetsz}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby da",
+     "{iniziare}",
+     "senza spendere",
+     "{nulla}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri pe",
+     "care le {începi}",
+     "fără să",
+     "{cheltui} nimic"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys, für",
+     "die du kein",
+     "{Geld}",
+     "{brauchst}"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/instruments-dessin.png",
+     "x": 720,
+     "y": 760,
+     "l": 330,
+     "rot": 4
+    },
+    {
+     "image": "images/objets/crayon.png",
+     "x": 720,
+     "y": 620,
+     "l": 330,
+     "rot": -15
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Dibujo",
+    "texte": "¿Sabrías dibujar una **cara** con las proporciones correctas?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Líneas y sombras",
+     "Proporciones",
+     "Perspectiva",
+     "Dibujar del natural"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Drawing",
+    "texte": "Could you draw a **face** with the right proportions?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Lines and shading",
+     "Proportions",
+     "Perspective",
+     "Drawing from life"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Crtanje",
+    "texte": "Da li bi umela da nacrtaš **lice** u pravim proporcijama?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Linije i senke",
+     "Proporcije",
+     "Perspektivu",
+     "Crtanje po prirodi"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Rajzolni",
+    "texte": "Le tudnál rajzolni egy **arcot** helyes arányokkal?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Vonalak és árnyékok",
+     "Arányok",
+     "Perspektíva",
+     "Rajzolás élőben"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Disegno",
+    "texte": "Sapresti disegnare un **volto** con le proporzioni giuste?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Linee e ombre",
+     "Proporzioni",
+     "Prospettiva",
+     "Disegnare dal vero"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Desen",
+    "texte": "Ai ști să desenezi o **față** cu proporțiile corecte?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Linii și umbre",
+     "Proporții",
+     "Perspectivă",
+     "Desen după natură"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Zeichnen",
+    "texte": "Könntest du ein **Gesicht** mit den richtigen Proportionen zeichnen?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Linien und Schatten",
+     "Proportionen",
+     "Perspektive",
+     "Zeichnen nach der Natur"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    },
+    {
+     "image": "images/oeuvres/madame-x.jpg",
+     "x": 800,
+     "y": 800,
+     "l": 220,
+     "rot": 3
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Descubre",
+    "titre": "Arte con historia",
+    "texte": "¿Sabías que **Sargent** repintó el tirante caído de **Madame X** tras el escándalo de 1884?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "El escándalo",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Discover",
+    "titre": "Art with a story",
+    "texte": "Did you know **Sargent** repainted the fallen strap of **Madame X** after the 1884 scandal?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "The Salon scandal",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Otkrij",
+    "titre": "Umetnost s pričom",
+    "texte": "Da li si znala da je **Sardžent** preslikao spuštenu bretelu **Madam X** posle skandala 1884?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Skandal na Salonu",
+     "Njenu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezd fel",
+    "titre": "Művészet történettel",
+    "texte": "Tudtad, hogy **Sargent** az 1884-es botrány után átfestette **Madame X** lecsúszott pántját?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "A szalon botránya",
+     "A története"
+    ]
+   },
+   "it": {
+    "surtitre": "Scopri",
+    "titre": "Arte con una storia",
+    "texte": "Sapevi che **Sargent** ridipinse la spallina caduta di **Madame X** dopo lo scandalo del 1884?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Lo scandalo",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Descoperă",
+    "titre": "Artă cu poveste",
+    "texte": "Știai că **Sargent** a repictat breteaua căzută a lui **Madame X** după scandalul din 1884?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Scandalul de la Salon",
+     "Povestea ei"
+    ]
+   },
+   "de": {
+    "surtitre": "Entdecke",
+    "titre": "Kunst mit Geschichte",
+    "texte": "Wusstest du, dass **Sargent** den gerutschten Träger von **Madame X** nach dem Skandal von 1884 übermalte?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Der Salon-Skandal",
+     "Ihre Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 760,
+     "y": 420,
+     "l": 270,
+     "rot": 5
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 700,
+     "y": 1060,
+     "l": 340,
+     "rot": -10
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Usar tu biblioteca",
+    "texte": "¿Sabías que con el carnet de tu **biblioteca** puedes leer casi cualquier libro sin comprarlo?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Clubs de lectura",
+     "Novedades",
+     "Revistas",
+     "Talleres"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Use your library",
+    "texte": "Did you know your **library** card lets you read almost any book without buying it?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Book clubs",
+     "New releases",
+     "Magazines",
+     "Workshops"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Koristiš biblioteku",
+    "texte": "Da li si znala da sa članskom kartom **biblioteke** možeš da čitaš skoro svaku knjigu bez kupovine?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Klubove čitalaca",
+     "Nova izdanja",
+     "Časopise",
+     "Radionice"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezd fel",
+    "titre": "A könyvtárat",
+    "texte": "Tudtad, hogy **könyvtári** tagsággal szinte bármelyik könyvet elolvashatod, vásárlás nélkül?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Olvasóklubok",
+     "Újdonságok",
+     "Folyóiratok",
+     "Workshopok"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Usare la biblioteca",
+    "texte": "Sapevi che con la tessera della **biblioteca** puoi leggere quasi ogni libro senza comprarlo?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Club del libro",
+     "Novità",
+     "Riviste",
+     "Laboratori"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Folosești biblioteca",
+    "texte": "Știai că, cu permisul de la **bibliotecă**, poți citi aproape orice carte fără s-o cumperi?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Cluburi de lectură",
+     "Noutăți",
+     "Reviste",
+     "Ateliere"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "die Bibliothek zu nutzen",
+    "texte": "Wusstest du, dass du mit dem **Bibliotheksausweis** fast jedes Buch lesen kannst, ohne es zu kaufen?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Lesekreise",
+     "Neuerscheinungen",
+     "Zeitschriften",
+     "Workshops"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "No dejes que el {doomscrolling} te robe el {tiempo}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Don't let {doomscrolling} steal your {time}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ne dozvoli da ti {doomscrolling} ukrade {vreme}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Ne hagyd, hogy a {doomscrolling} elvegye az {idődet}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non lasciare che il {doomscrolling} ti rubi il {tempo}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu lăsa {doomscrolling-ul} să-ți fure {timpul}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lass dir deine {Zeit} nicht vom {Doomscrolling} stehlen"
+    ]
+   }
+  }
+ ]
+}

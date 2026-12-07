@@ -18,7 +18,8 @@
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti",
   "lv": "10/10 prasmes, ko skola tev nemāca",
   "pl": "Umiejętności 10/10, których nie nauczy cię szkoła",
-  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí"
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta"
  },
  "legendes": {
   "fr": "Compétences 10/10 que l'école ne t'apprend pas #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -36,13 +37,14 @@
   "hr": "Vještine 10/10 koje te škola nikad neće naučiti #učinatiktoku #osobnirazvoj #vještine",
   "lv": "10/10 prasmes, ko skola tev nemāca #mācītiestiktokā #pašattīstība #prasmes",
   "pl": "Umiejętności 10/10, których nie nauczy cię szkoła #uczsięnatiktoku #rozwójosobisty #umiejętności",
-  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti"
+  "sk": "Zručnosti 10/10, ktoré ťa škola nikdy nenaučí #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "fi": "10/10-taidot, joita koulu ei sinulle opeta #opitiktokissa #itsensäkehittäminen #taidot"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Déclinaison G1 de sg-008 (« que l'école ne t'apprend pas », 23/11), en 11 langues : titre, légende et couverture de sg-008 mot pour mot (hu, el, sr traduits). Compétences neuves : faire un créneau, repérer un manipulateur, voyager pas cher, bien se brosser les dents, vérifier l'huile moteur. Sophia en étape 4 sur 7, cta C « APPRENDRE / AUTREMENT ». Rattrapage es-419, hr, lv, pl, sk (30/11) : titre, légende et couverture de sg-008 ; en lv, voyager pas cher = vidéo des billets d'avion pas chers (Artis Spades), seule vidéo lettone sérieuse.",
+ "notes": "Déclinaison G1 de sg-008 (« que l'école ne t'apprend pas », 23/11), en 11 langues : titre, légende et couverture de sg-008 mot pour mot (hu, el, sr traduits). Compétences neuves : faire un créneau, repérer un manipulateur, voyager pas cher, bien se brosser les dents, vérifier l'huile moteur. Sophia en étape 4 sur 7, cta C « APPRENDRE / AUTREMENT ». Rattrapage es-419, hr, lv, pl, sk (30/11) : titre, légende et couverture de sg-008 ; en lv, voyager pas cher = vidéo des billets d'avion pas chers (Artis Spades), seule vidéo lettone sérieuse. Deck fi ajouté le 06/12 (titre et couverture de sg-008, cta C) ; repérer un manipulateur → reconnaître un message d'arnaque (Jamk), faute de vidéo finnoise sans invité.",
  "slides": [
   {
    "type": "couverture",
@@ -389,6 +391,28 @@
      {
       "t": "NENAUČÍ",
       "cap": 220,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 111
+     },
+     {
+      "t": "JOITA KOULU",
+      "cap": 160,
+      "couleur": "brun"
+     },
+     {
+      "t": "EI SINULLE",
+      "cap": 120
+     },
+     {
+      "t": "OPETA",
+      "cap": 283,
       "couleur": "brun"
      }
     ]
@@ -763,6 +787,29 @@
      "duree": "3:35",
      "avatar": "https://yt3.ggpht.com/e_YtQAKlKb42SRevhiBLhq3Sy8zjdD3fHr00D55crPHw2RMgc7kqy8vA3oJrASWjEkMQcH_PmVQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "TASKUPARKKI",
+       "couleur": "#2f6fd0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "egOOyiMmWwg",
+     "titre": "Näin tehdään taskuparkkeeraus - Nettiauto",
+     "chaine": "Nettiauto",
+     "vues": "199 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "3:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_misjwagGdlI6hOahDAW_SibWi36eQHnLkmpQwXmg6OWZ_F=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana päivänä"
+    ]
    }
   },
   {
@@ -1134,6 +1181,29 @@
      "duree": "10:39",
      "avatar": "https://yt3.ggpht.com/Gll-rBV43edXEesNUFwJx4WgfpKOEMyRMY6rsQwfpJZ9LTWNEGID_VRskor7ffEuksDDYibN=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "TUNNISTA",
+     [
+      {
+       "t": "HUIJAUSVIESTI",
+       "couleur": "#8e44ad"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Uupg3oMWxM",
+     "titre": "Opi tunnistamaan sähköpostihuijaus",
+     "chaine": "Jamk University of Applied Sciences",
+     "vues": "1,1 t. katselukertaa",
+     "date": "5 vuotta sitten",
+     "duree": "3:34",
+     "avatar": "https://yt3.ggpht.com/QjFHEdfTTY8PZufPH16h0-tc9U-zPUqweDN8oafh4Vf2k63JtC686mh3bfZlEJdQPWWn_pDaqjE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -1474,6 +1544,27 @@
       "namiesto scrollovania."
      ]
     }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     [
+      {
+       "t": "TOISIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tämän avaan",
+      "selaamisen sijaan."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
    }
   },
   {
@@ -1845,6 +1936,29 @@
      "duree": "19:48",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mN8UG5Jn19znJO44doySv8Un3WJ4Wfwv-Ackcf4V-f4g=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "MATKUSTA",
+     [
+      {
+       "t": "HALVALLA",
+       "couleur": "#f0a020"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lwMDseEObyU",
+     "titre": "Näin matkustat halvalla vuonna 2025!",
+     "chaine": "Reissuvinkit",
+     "vues": "139 katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "5:49",
+     "avatar": "https://yt3.ggpht.com/GIdHJg0dgkg_-hSz7S1txQbuxo5QNJHUJ_dBVxzeJFZkdgrMZ2mS73psyany4k1LdnT_5tnL8A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 tuntia opetteluun"
+    ]
    }
   },
   {
@@ -2216,6 +2330,29 @@
      "duree": "1:52",
      "avatar": "https://yt3.ggpht.com/aK6pKZwdueJq1FfaY6WllqFcyplNFskP_Jj97I0NvoHyTPzWtDNZ5Xopx63Zdc2YrflYYBskQg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "HARJAA",
+     [
+      {
+       "t": "HAMPAAT OIKEIN",
+       "couleur": "#26a69a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pupGdqcCrxE",
+     "titre": "Hampaiden harjaus",
+     "chaine": "YTHSvideo",
+     "vues": "22 t. katselukertaa",
+     "date": "11 vuotta sitten",
+     "duree": "1:50",
+     "avatar": "https://yt3.ggpht.com/8smSrj1AuhoHj_T_6_QAHkiYE25jtGz1DMs7dXprLfFey06TwgCDdCFBHKTX7KWIm6DMfAWZ8g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min opetteluun"
+    ]
    }
   },
   {
@@ -2587,6 +2724,29 @@
      "duree": "2:18",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2ULN1ar00GQYaMawCX345AcKViVRRLqjVYELIXMJI7TM=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "TARKISTA",
+     [
+      {
+       "t": "MOOTTORIÖLJY",
+       "couleur": "#d9332b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3_6pRIYWRa0",
+     "titre": "Oljyn tarkistus",
+     "chaine": "espoo opistovideot",
+     "vues": "8,8 t. katselukertaa",
+     "date": "13 vuotta sitten",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kWFfIrOurEkKSPgzqFULkjAcI9M3Vu1emhpsgfrHk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
    }
   }
  ]

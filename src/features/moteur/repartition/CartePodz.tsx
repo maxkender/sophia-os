@@ -27,9 +27,10 @@ import type { ReglagesChoixLabel, StatLabel } from "./scoreLabel";
  * comptes ne dépassent pas `niveau_pod`, le moins rempli des AUTRES langues
  * servies où l'application recrute. Même règle que `enAvanceRemplissage`.
  *
- * PALIERS (0874) : un label au palier n'est plus en test. La carte montre son
- * palier (7 langues × 1, 14 × 1, 14 × 2), ses comptes face à la cible et le r
- * de sa semaine ; un ancien label se bascule d'un clic, sans perdre de compte.
+ * PALIERS (0874, 0980) : un label au palier n'est plus en test. La carte montre
+ * son palier (7 langues × 1, 14 × 1, 21 × 1), ses comptes face à la cible et
+ * ses posts à 10 k sur 14 jours, qui le font monter ; un ancien label se
+ * bascule d'un clic, sans perdre de compte.
  */
 
 function Points({ n, max }: { n: number; max: number }) {
@@ -72,7 +73,7 @@ function Phase({ ligne, reglages, palier }: { ligne: LignePod; reglages: Reglage
 function BlocPalier({ palier }: { palier: PalierPodz }) {
   const { t } = useTranslation();
   const cible = comptesCible(palier);
-  const r = palier.r_semaine === null ? "—" : String(palier.r_semaine).replace(".", ",");
+  const pct = palier.part_10k === null ? "—" : `${(100 * palier.part_10k).toFixed(1).replace(".", ",")} %`;
   return (
     <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs" data-testid="bloc-palier">
       <span>
@@ -87,7 +88,7 @@ function BlocPalier({ palier }: { palier: PalierPodz }) {
         </span>
         {t("repartition.podzPalierComptes", { n: palier.comptes, max: cible ?? 0 })}
       </span>
-      <span>{t("repartition.podzPalierR", { r, posts: palier.passages_semaine })}</span>
+      <span>{t("repartition.podzPalierDixK", { n: palier.posts_10k_14j, posts: palier.posts_14j, pct })}</span>
       <span className="text-muted-foreground">
         {palier.palier && palier.palier >= 3
           ? t("repartition.podzPalierDernier")

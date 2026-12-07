@@ -22,7 +22,7 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Le label** : `polytay` (migration 0785), qui sert **Sophia seule**, 100 % podz, genre `femme`. L'OS le range en voie 2 dès le premier original validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » ou Adrien et Max (Pilotage). `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En anglais** (`LANGUES` dans `atelier/api.ts`), son ton : doux, complice, tout en minuscules sauf la première lettre de chaque paragraphe (« Read with a pen in your hand. underline the lines… »), des « <3 » dans la légende.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

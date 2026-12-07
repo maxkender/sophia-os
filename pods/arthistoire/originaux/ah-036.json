@@ -1,0 +1,55 @@
+{
+  "source_id": "ah-036",
+  "type_bleo": "full_test",
+  "titre": "Deux hommes de dos, un arbre mort, un croissant de lune. Samuel Beckett disait avoir trouvé là l'origine d'En attendant Godot. 🌙 #art #histoire #peinture #friedrich",
+  "musique_titre": "Einaudi: Experience",
+  "musique_url": "https://www.tiktok.com/music/einaudi-experience-6749405407854200834",
+  "inspirations": [
+    "1caf3295-4d52-449c-9d0f-174e5c75a123"
+  ],
+  "notes": "Full test, format « un tableau, une histoire » (modèle : 1caf3295). Tableau : Two Men Contemplating the Moon, Caspar David Friedrich, vers 1825-1830, The Met 2000.51 (objet 438417), domaine public. Faits (Wikipédia en « Two Men Contemplating the Moon », lu le 6/12) : Friedrich en a peint au moins trois versions, l'originale (1819-1820) à Dresde, une avec une femme (vers 1824) à Berlin, celle du Met vers 1830 ; les deux hommes regardent le croissant de lune et l'étoile du soir ; l'un s'appuie sur l'épaule de l'autre ; un chêne déraciné couvert de mousse, retenu par un rocher ; au premier plan, une souche et une grosse branche morte ; Samuel Beckett, devant la version avec l'homme et la femme : « This was the source of Waiting for Godot, you know » (d'où « une version de ce tableau »). Accroches écartées : « ILS ATTENDENT QUELQUE CHOSE », « CE TABLEAU A INSPIRÉ BECKETT ».",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "99c789f0",
+      "texte_overlay": "CE TABLEAU\nA INSPIRÉ\nEN ATTENDANT GODOT",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "2ab0406b",
+      "texte_overlay": "Deux hommes, de dos.\nL'un s'appuie sur l'épaule de l'autre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "8f42135d",
+      "texte_overlay": "Ils regardent un croissant de lune\net l'étoile du soir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "b67d5bbf",
+      "texte_overlay": "Au-dessus d'eux,\nles branches d'un chêne déraciné.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "dbdbc14c",
+      "texte_overlay": "Il ne tient plus\nque grâce à un rocher.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "beb4b965",
+      "texte_overlay": "Friedrich a peint cette scène plusieurs fois.\nDevant l'une d'elles, Samuel Beckett a dit :\n« C'est de là que vient En attendant Godot. »",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "8b0d4909",
+      "texte_overlay": "Deux hommes contemplant la lune\nCaspar David Friedrich\nvers 1825-1830",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7611667019158539552/12.jpg"
+    }
+  ]
+}

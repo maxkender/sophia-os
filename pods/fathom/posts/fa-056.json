@@ -8,7 +8,21 @@
   "pt-BR": "3 hábitos que valem a pena para a vida toda",
   "es-419": "3 hábitos que te sirven toda la vida",
   "fr": "3 habitudes qui rapportent toute la vie",
-  "es": "3 hábitos que te sirven toda la vida"
+  "es": "3 hábitos que te sirven toda la vida",
+  "cs": "3 návyky, které se vyplatí na celý život",
+  "et": "3 harjumust, mis tasuvad end kogu elu",
+  "fi": "3 tapaa, jotka kannattavat koko elämän",
+  "hr": "3 navike koje se isplate cijeli život",
+  "hu": "3 szokás, ami egy életen át kifizetődik",
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą",
+  "nl": "3 gewoontes die zich je hele leven terugbetalen",
+  "no": "3 vaner som lønner seg hele livet",
+  "pl": "3 nawyki, które procentują przez całe życie",
+  "ro": "3 obiceiuri care te răsplătesc toată viața",
+  "sl": "3 navade, ki se obrestujejo vse življenje",
+  "sr": "3 navike koje se isplate celog života",
+  "sv": "3 vanor som lönar sig hela livet",
+  "tr": "Hayat boyu karşılığını veren 3 alışkanlık"
  },
  "legendes": {
   "en": "3 Habits That Pay Off For Life #selfimprovement #learnontiktok #selfmastery",
@@ -17,13 +31,27 @@
   "pt-BR": "3 hábitos que valem a pena para a vida toda #desenvolvimentopessoal #aprendanotiktok #hábitos",
   "es-419": "3 hábitos que te sirven toda la vida #desarrollopersonal #aprendeentiktok #hábitos",
   "fr": "3 habitudes qui rapportent toute la vie #développementpersonnel #apprendresurtiktok #habitudes",
-  "es": "3 hábitos que te sirven toda la vida #desarrollopersonal #aprendeentiktok #hábitos"
+  "es": "3 hábitos que te sirven toda la vida #desarrollopersonal #aprendeentiktok #hábitos",
+  "cs": "3 návyky, které se vyplatí na celý život #dovednosti #seberozvoj #vzdělávání",
+  "et": "3 harjumust, mis tasuvad end kogu elu #oskused #eneseareng #õppimine",
+  "fi": "3 tapaa, jotka kannattavat koko elämän #taidot #itsensäkehittäminen #oppiminen",
+  "hr": "3 navike koje se isplate cijeli život #vještine #osobnirazvoj #učenje",
+  "hu": "3 szokás, ami egy életen át kifizetődik #készségek #önfejlesztés #tanulás",
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą #įgūdžiai #saviugda #mokymasis",
+  "nl": "3 gewoontes die zich je hele leven terugbetalen #skills #zelfontwikkeling #leren",
+  "no": "3 vaner som lønner seg hele livet #ferdigheter #selvutvikling #læring",
+  "pl": "3 nawyki, które procentują przez całe życie #umiejętności #rozwójosobisty #nauka",
+  "ro": "3 obiceiuri care te răsplătesc toată viața #abilități #dezvoltarepersonală #învățare",
+  "sl": "3 navade, ki se obrestujejo vse življenje #veščine #osebnarast #učenje",
+  "sr": "3 navike koje se isplate celog života #veštine #ličnirazvoj #učenje",
+  "sv": "3 vanor som lönar sig hela livet #färdigheter #självutveckling #lärande",
+  "tr": "Hayat boyu karşılığını veren 3 alışkanlık #beceriler #kişiselgelişim #öğrenme"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta B. Full test (jauge BLEO du 06/11) : accroche neuve au format « 3 Ways » de @fathom0g, jamais faite chez nous. Étapes : intérêts composés, Sophia au milieu, mémoire. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue.",
+ "notes": "cta B. Full test (jauge BLEO du 06/11) : accroche neuve au format « 3 Ways » de @fathom0g, jamais faite chez nous. Étapes : intérêts composés, Sophia au milieu, mémoire. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 07/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr ; intérêt composé natif sauf en et, lt, sl (Investopedia), mémoire reprise de fa-052.",
  "slides": [
   {
    "type": "couverture",
@@ -146,6 +174,244 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "3 NÁVYKY",
+       "bronze": true
+      }
+     ],
+     "KTERÉ SE VYPLATÍ",
+     [
+      {
+       "t": "NA CELÝ ŽIVOT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 HARJUMUST",
+       "bronze": true
+      }
+     ],
+     "MIS TASUVAD END",
+     [
+      {
+       "t": "KOGU ELU",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 TAPAA",
+       "bronze": true
+      }
+     ],
+     "JOTKA KANNATTAVAT",
+     [
+      {
+       "t": "KOKO ELÄMÄN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "3 NAVIKE",
+       "bronze": true
+      }
+     ],
+     "KOJE SE ISPLATE",
+     [
+      {
+       "t": "CIJELI ŽIVOT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "3 SZOKÁS",
+       "bronze": true
+      }
+     ],
+     "AMI EGY ÉLETEN ÁT",
+     [
+      {
+       "t": "KIFIZETŐDIK",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 ĮPROČIAI",
+       "bronze": true
+      }
+     ],
+     "KURIE ATSIPERKA",
+     [
+      {
+       "t": "VISĄ GYVENIMĄ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "3 GEWOONTES",
+       "bronze": true
+      }
+     ],
+     "DIE ZICH JE HELE LEVEN",
+     [
+      {
+       "t": "TERUGBETALEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 VANER",
+       "bronze": true
+      }
+     ],
+     "SOM LØNNER SEG",
+     [
+      {
+       "t": "HELE LIVET",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "3 NAWYKI",
+       "bronze": true
+      }
+     ],
+     "KTÓRE PROCENTUJĄ",
+     [
+      {
+       "t": "PRZEZ CAŁE ŻYCIE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "3 OBICEIURI",
+       "bronze": true
+      }
+     ],
+     "CARE TE RĂSPLĂTESC",
+     [
+      {
+       "t": "TOATĂ VIAȚA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "3 NAVADE",
+       "bronze": true
+      }
+     ],
+     "KI SE OBRESTUJEJO",
+     [
+      {
+       "t": "VSE ŽIVLJENJE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 NAVIKE",
+       "bronze": true
+      }
+     ],
+     "KOJE SE ISPLATE",
+     [
+      {
+       "t": "CELOG ŽIVOTA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "3 VANOR",
+       "bronze": true
+      }
+     ],
+     "SOM LÖNAR SIG",
+     [
+      {
+       "t": "HELA LIVET",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "HAYAT BOYU",
+       "bronze": true
+      }
+     ],
+     "KARŞILIĞINI VEREN",
+     [
+      {
+       "t": "3 ALIŞKANLIK",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -254,6 +520,216 @@
      "duree": "6:25",
      "avatar": "https://yt3.ggpht.com/RvRUK0MqXB-H3X0h4mTGmVEE9vE4uiUHyxQkWg8Lz8T3O0eVdX91opQ4EgehxYzZamnsFi9UMQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "POCHOP, JAK",
+     "SE PENÍZE ZHODNOCUJÍ"
+    ],
+    "video": {
+     "id": "XP4A7ib5qCY",
+     "titre": "Složené úročení pro začátečníky (+ příklady) | Nejdůležitější investiční princip",
+     "chaine": "Ondřej Koběrský",
+     "vues": "40 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "15:41",
+     "avatar": "https://yt3.ggpht.com/-yhvUEQ_XfYnzxEljirZEo-rL76_GIy0VkHkGR2RwBu6Xs7ur09Vqlw2BHypHXfecFlUZayNKhY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI, KUIDAS",
+     "RAHA KASVAB"
+    ],
+    "video": {
+     "id": "wf91rEGw88Q",
+     "titre": "What Is Compound Interest? | Investopedia",
+     "chaine": "Investopedia",
+     "vues": "2,1 mln vaatamist",
+     "date": "13 aasta eest",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCZDgY285VwOSZiiFRNPUqcFAtA7qXu7QXHvD1YSnzoOU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI, MITEN",
+     "RAHA KASVAA"
+    ],
+    "video": {
+     "id": "VdewUomgElU",
+     "titre": "Näin toimii korkoa korolle -ilmiö!",
+     "chaine": "Mihin Sitä Säästäis?",
+     "vues": "7,8 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "13.32",
+     "avatar": "https://yt3.ggpht.com/CLHLmyNXujsUOSRCISy49vGBKlZ7R2M0fMOEbP_jbcuaszw3m6hwwXvysol8aEsKogKqyCHr-eM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "SHVATI KAKO",
+     "NOVAC RASTE"
+    ],
+    "video": {
+     "id": "xp4E6fhtREA",
+     "titre": "Složena kamatna stopa - tvoj NOVAC NA STEROIDIMA!",
+     "chaine": "O novcu",
+     "vues": "4,3 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/6gxTkCoxK843BB7ATSeosCuWt0T5PRcRhNOjdbMqcavhgDuiuBx4lP-P7BOI9Jy3iXDoyHLK_A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "ÉRTSD MEG, HOGYAN",
+     "NŐ A PÉNZ"
+    ],
+    "video": {
+     "id": "-DvvkzYZ5dg",
+     "titre": "Egyszerű kamat és kamatos kamat általános képlete",
+     "chaine": "Zseni Leszek",
+     "vues": "17 E megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "10:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knM-tFq2fzW_iySbYQbJhNN_GFv6m3e5QFPStJ_2kb2vg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUPRASK, KAIP",
+     "AUGA PINIGAI"
+    ],
+    "video": {
+     "id": "wf91rEGw88Q",
+     "titre": "What Is Compound Interest? | Investopedia",
+     "chaine": "Investopedia",
+     "vues": "2,1 mln. peržiūrų",
+     "date": "prieš 13 metų",
+     "duree": "02:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCZDgY285VwOSZiiFRNPUqcFAtA7qXu7QXHvD1YSnzoOU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "SNAP HOE",
+     "RENTE OP RENTE WERKT"
+    ],
+    "video": {
+     "id": "g9WcD0ES_HE",
+     "titre": "Rente op rente, hoe werkt dat? | Compound Interest",
+     "chaine": "LangzaamRijker",
+     "vues": "15K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/2Xc9BGFlq96F40oM-VBk47VGadiYNm2EKK2OaP7eEXA-9VBZXKRw9cCvAJ9ohqp-iOVT14yStA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR HVORDAN",
+     "PENGER VOKSER"
+    ],
+    "video": {
+     "id": "Z2c_9qdKLH0",
+     "titre": "Økonomiskolen - Renteforståelse",
+     "chaine": "tv3norge",
+     "vues": "22k avspillinger",
+     "date": "for 12 år siden",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMhT4Ju3v-OYnGRyG8OPK7wJXgG4hh6f7ncpwfBNRFnQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "ZROZUM",
+     "PROCENT SKŁADANY"
+    ],
+    "video": {
+     "id": "72i1_iGM5PI",
+     "titre": "Procent składany na giełdzie – tajemnica sukcesu na rynku? Kalkulator Excel gratis",
+     "chaine": "Tomasz Trela – Twój człowiek na Wall Street",
+     "vues": "50 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "10:09",
+     "avatar": "https://yt3.ggpht.com/UkPqlPps5yS9nHkYw186CUHT81E181--GTHbsQdEpKCoG5RFoDQt4lYrun68NmmVWCntYi25KyI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNȚELEGE",
+     "DOBÂNDA COMPUSĂ"
+    ],
+    "video": {
+     "id": "aV7aesD0pi8",
+     "titre": "DOBÂNDĂ COMPUSĂ - Secretul care îi face pe bogați și mai BOGAȚI",
+     "chaine": "Răzvan Bălănescu",
+     "vues": "51 K de vizionări",
+     "date": "acum 6 ani",
+     "duree": "19:07",
+     "avatar": "https://yt3.ggpht.com/8aD83e0hHsQs7uTKSzeD_Ea_I92evY7o9Ybc5ImlbxLLgwjOcD0wttUncd7S5BSWR2e5n3AQvHs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "RAZUMI, KAKO",
+     "DENAR RASTE"
+    ],
+    "video": {
+     "id": "wf91rEGw88Q",
+     "titre": "What Is Compound Interest? | Investopedia",
+     "chaine": "Investopedia",
+     "vues": "2,1 mio. ogledov",
+     "date": "pred 13 leti",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nCZDgY285VwOSZiiFRNPUqcFAtA7qXu7QXHvD1YSnzoOU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "SHVATI KAKO",
+     "NOVAC RASTE"
+    ],
+    "video": {
+     "id": "xp4E6fhtREA",
+     "titre": "Složena kamatna stopa - tvoj NOVAC NA STEROIDIMA!",
+     "chaine": "O novcu",
+     "vues": "4,3 hilj. pregleda",
+     "date": "pre 2 godine",
+     "duree": "4.34",
+     "avatar": "https://yt3.ggpht.com/6gxTkCoxK843BB7ATSeosCuWt0T5PRcRhNOjdbMqcavhgDuiuBx4lP-P7BOI9Jy3iXDoyHLK_A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG HUR",
+     "RÄNTA PÅ RÄNTA FUNKAR"
+    ],
+    "video": {
+     "id": "gKQ5GRQtdLE",
+     "titre": "Ränta på Ränta effekten (Förklarad)",
+     "chaine": "Kreativ Privatekonomi",
+     "vues": "16 108 visningar",
+     "date": "för 6 år sen",
+     "duree": "11:11",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lVvdvVvPzZQgH7qm0VASjA_LWg4kM-jWh2WyQwDeLZwA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "BİLEŞİK FAİZİ",
+     "ANLA"
+    ],
+    "video": {
+     "id": "y27loS0nXvo",
+     "titre": "Bileşik Faiz Nedir? Formülü nedir? BASİT anlatım",
+     "chaine": "Beyaz Tahta",
+     "vues": "46 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "11:51",
+     "avatar": "https://yt3.ggpht.com/gfZ3TCbriDLELRDuVBvIyzW0TsJctM93y1Dy7wgXC3pnOBHQu1G7idvEXdNDctNSxxG7dcnS=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -347,6 +823,188 @@
      "texte": [
       "5 minutos al día",
       "para saber un poco de todo."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "UČ SE KAŽDÝ DEN",
+     "TROCHU"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut denně",
+      "a víš trochu o všem."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "ÕPI IGA PÄEV",
+     "NATUKE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutit päevas,",
+      "et teada natuke kõigest."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI VÄHÄN",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuuttia päivässä",
+      "tietääksesi vähän kaikesta."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "UČI PONEŠTO",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "TANULJ MINDEN NAP",
+     "EGY KICSIT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "napi 5 perc,",
+      "hogy mindenről tudj egy kicsit."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "MOKYKIS KASDIEN",
+     "PO TRUPUTĮ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutės per dieną,",
+      "kad žinotum po truputį apie viską."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "LEER ELKE DAG",
+     "EEN BEETJE"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuten per dag",
+      "om van alles iets te weten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR LITT",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutter om dagen",
+      "for å kunne litt om alt."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "UCZ SIĘ CODZIENNIE",
+     "TROCHĘ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut dziennie,",
+      "by wiedzieć trochę o wszystkim."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "ÎNVAȚĂ PUȚIN",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minute pe zi",
+      "ca să știi câte puțin din toate."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "UČI SE MALO",
+     "VSAK DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minut na dan",
+      "da veš malo o vsem."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "UČI POMALO",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuta dnevno",
+      "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "LÄR DIG LITE",
+     "VARJE DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minuter om dagen",
+      "för att kunna lite om allt."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "HER GÜN",
+     "BİRAZ ÖĞREN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "günde 5 dakika,",
+      "her şeyden biraz bilmek için."
      ]
     }
    }
@@ -456,6 +1114,216 @@
      "date": "hace 3 años",
      "duree": "3:51",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_klre8Ns1D4uOEd5PcmlKPLplGS-1aVaNij25xEwdgbQA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "TRÉNUJ",
+     "PAMĚŤ"
+    ],
+    "video": {
+     "id": "FNKMbJnrKR8",
+     "titre": "Paměťový palác: Jak si mozek trénují šampioni?",
+     "chaine": "Ambryho Projekt",
+     "vues": "53 zhlédnutí",
+     "date": "před 3 měsíci",
+     "duree": "9:04",
+     "avatar": "https://yt3.ggpht.com/Qnr7Pj6INusqAWCK-mzGpOcO8MVg6BnVsDPuI8_S0NBSxhCKuqmT74TjZRpK88Y9EuKKLnpE2A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "TREENI",
+     "MÄLU"
+    ],
+    "video": {
+     "id": "zheliZRMd6Q",
+     "titre": "Kuidas parandada mälu? 10 lihtsat nippi 🧠✨",
+     "chaine": "Liina Palotu",
+     "vues": "361 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "25:28",
+     "avatar": "https://yt3.ggpht.com/pQXtua9tSuXow15OXHd0Dj2rmRvqIQT9Wm5FmMXqNNCOMRZSAdnKayd7ch9fTJ0l5pbnJPuW=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "TREENAA",
+     "MUISTIASI"
+    ],
+    "video": {
+     "id": "p6fLb9G7m7s",
+     "titre": "Viittomakielen alkeet: Sormiaakkoset",
+     "chaine": "ilonanne",
+     "vues": "36 t. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "8.16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZ6ooAx_G1QqZ4an7rbNS4cuacWV68R5JRC-qmVkuLKQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "TRENIRAJ",
+     "PAMĆENJE"
+    ],
+    "video": {
+     "id": "LAWQ3Q3HWeI",
+     "titre": "TEHNIKE PAMĆENJA - memorijski principi - tehnike i teorija prisećanja",
+     "chaine": "tutor up",
+     "vues": "12 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "15:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nUvGzq6RJowVQH8tRF4ncA-E33U0zfcbsQh4pHqr0QBg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "EDZD A",
+     "MEMÓRIÁDAT"
+    ],
+    "video": {
+     "id": "8OIJZiW7U18",
+     "titre": "Memória Palota 01. Bevezetés",
+     "chaine": "SanFranciscobol Jottem",
+     "vues": "26 E megtekintés",
+     "date": "8 évvel ezelőtt",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nnGHodf1vSrp5_8prKdXijF8KrncPTb9xhbqqT6xdNafA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "LAVINK",
+     "ATMINTĮ"
+    ],
+    "video": {
+     "id": "w1zVBJCd48Q",
+     "titre": "Kaip pagerinti atmintį. Algirdas Karalius",
+     "chaine": "Kristijonas Jakubsonas",
+     "vues": "60 tūkst. peržiūrų",
+     "date": "prieš 13 metų",
+     "duree": "26:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mK9POq9SdABYVkQjo2nFOqO6AepHsNqTho0J0Ical2Ij4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "TRAIN JE",
+     "GEHEUGEN"
+    ],
+    "video": {
+     "id": "F451z2rpny4",
+     "titre": "Beter studeren met het geheugenpaleis",
+     "chaine": "Schrijven met Beloftes",
+     "vues": "1,7K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "4:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lBqFACC5siFy8YYDhThBbG1UMWAQaOWF-2XpJ-w6jypA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "TREN",
+     "HUKOMMELSEN"
+    ],
+    "video": {
+     "id": "xwbU_tMfrXM",
+     "titre": "Husketeknikk - Reiserute",
+     "chaine": "tvmarienlyst",
+     "vues": "855 avspillinger",
+     "date": "for 14 år siden",
+     "duree": "2:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxn4yjlKhI3GCEu9UpfySM4-umzfEI1in9qpoaXksrIg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "TRENUJ",
+     "PAMIĘĆ"
+    ],
+    "video": {
+     "id": "s1qe5cwr99k",
+     "titre": "Jak szukać stacji w pałacu pamięci i łączyć je ze skojarzeniami?",
+     "chaine": "Dobra Pamięć",
+     "vues": "1,8 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/waZCUMT-xesTPzH3yCxE-Xqd9kn0dn_CqfrlM7mx0eHy9J5np8mO5QcyRD1uF5o6zVCiNp0h=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "ANTRENEAZĂ-ȚI",
+     "MEMORIA"
+    ],
+    "video": {
+     "id": "tolB7htVLD0",
+     "titre": "Cum să îți faci Castelul Memoriei (Cafeaua de Noapte)",
+     "chaine": "Eduard G",
+     "vues": "653 de vizionări",
+     "date": "acum 8 ani",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/EB91bMxsF6SN_RmTOgR30XGUkSmOUphBc-Bfs5lF6djYAsfyXmLLCCs7BbPOu8uywJOugqh36Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "TRENIRAJ",
+     "SPOMIN"
+    ],
+    "video": {
+     "id": "00CZ46Qxf_A",
+     "titre": "Kako si zapomniti imena - 5 namigov in 1 tehnika (tehnike pomnjenja)",
+     "chaine": "Nik Škrlec",
+     "vues": "9,3 tis. ogledov",
+     "date": "pred 6 leti",
+     "duree": "9:07",
+     "avatar": "https://yt3.ggpht.com/bcc8ZDr84ZrNPLLJgFDm2dq_WJo_XAi0327VYBtUDvcmGC9-poNfFIubq9OKSStm3b4u62eH=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "TRENIRAJ",
+     "PAMĆENJE"
+    ],
+    "video": {
+     "id": "EMDRPZjSxlA",
+     "titre": "Kako Sam Poboljšao Pamćenje Fajnmenovom Tehnikom",
+     "chaine": "Online Lekcije",
+     "vues": "120 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "3.42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "TRÄNA DITT",
+     "MINNE"
+    ],
+    "video": {
+     "id": "8ZfLaT9EaeY",
+     "titre": "Skaffa ett superminne! - Lektion 2: Minnespalats (Del 1/2)",
+     "chaine": "Jonas von Essen",
+     "vues": "56 237 visningar",
+     "date": "för 11 år sen",
+     "duree": "11:02",
+     "avatar": "https://yt3.ggpht.com/1LU4E6FeJYEdj0QBS4j3bceDA7SWt8D2gcx1ubD7DHO6AKVM717N5uH30O-gg7otcJEoPsigew=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "HAFIZANI",
+     "ÇALIŞTIR"
+    ],
+    "video": {
+     "id": "hCuz6tfRKec",
+     "titre": "Hafıza Sarayı: En Güçlü Hafıza Tekniği",
+     "chaine": "Abdullah Yılmaz",
+     "vues": "25 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "3:49",
+     "avatar": "https://yt3.ggpht.com/e18eawTJglhdRd0A1N8pBfBmkSS7b6LaYFgLKbHiGDeVOoKx7qB1oXZmLXl_Yj51XGN4-nLhSQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

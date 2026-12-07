@@ -30,6 +30,35 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   // complète en haut et en bas avec SON fond (la couleur médiane de ses coins),
   // sans toucher à son image ni la mettre à l'échelle.
   const courte = img.width === L && img.height < H && img.height >= H * 0.9;
+  // Ses posts en 1080 × 1376 (un peu plus hauts) : on retire l'excédent en haut et
+  // en bas, SEULEMENT dans des rangées de son fond uni (rien de son image n'est coupé).
+  const haute = img.width === L && img.height > H && img.height <= H * 1.05;
+  if (haute) {
+    const t = createCanvas(img.width, img.height);
+    const tc = t.getContext("2d");
+    tc.drawImage(img, 0, 0);
+    const unie = (y: number) => {
+      const d = tc.getImageData(0, y, img.width, 1).data;
+      let mn = 255, mx = 0;
+      for (let i = 0; i < d.length; i += 4) { const v = (d[i] + d[i + 1] + d[i + 2]) / 3; mn = Math.min(mn, v); mx = Math.max(mx, v); }
+      return mx - mn < 24;
+    };
+    const exces = img.height - H;
+    let haut = 0;
+    while (haut < exces && unie(haut)) haut++;
+    let bas = 0;
+    while (bas < exces && unie(img.height - 1 - bas)) bas++;
+    if (haut + bas < exces) {
+      console.warn(`slide ${n} : ${img.width} × ${img.height}, l'excédent n'est pas que du fond uni (haut ${haut}, bas ${bas}) : ignorée`);
+      continue;
+    }
+    const y0 = Math.min(haut, exces - Math.min(bas, Math.ceil(exces / 2)));
+    const c = createCanvas(L, H);
+    c.getContext("2d").drawImage(img, 0, y0, L, H, 0, 0, L, H);
+    writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
+    console.log(`images/source/${id}/${n}.jpg (${img.width} × ${img.height} recadrée à ${L} × ${H} dans son fond uni : ${y0} px en haut, ${exces - y0} en bas)`);
+    continue;
+  }
   if (!courte && Math.abs(img.width / img.height - L / H) > 0.01) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, pas son format 4:5 : ignorée`);
     continue;

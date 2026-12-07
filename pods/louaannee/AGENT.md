@@ -36,7 +36,7 @@ juste avoir les images créées par les podz. » Donc :
 - **Le texte** : court, en anglais, en minuscules comme elles, sans tiret long ni point-virgule ; l'accroche (slide 1) en 120 caractères au plus, les autres en 320. Les faits nutritionnels restent vrais et sans promesse (`pods/CALYRA.md` : ni promesse chiffrée garantie, ni l'extrême, ni le médical).
 - **Le label** : `louaannee_calyra` (migration 0901), qui sert **Calyra seule**, 100 % podz, genre femme, **au palier 1** depuis le lancement (01/12) : 7 langues ouvertes (`LANGUES` dans `atelier/api.ts`, déclarées à l'OS par `npm run boite`). Au palier 2, l'OS ouvre 7 langues de plus : en mode texte, **rien à préparer** (l'OS traduit), ajoute-les seulement à `LANGUES`. `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
-- **Parfait ou rien**. Un original part seulement quand chaque image propre, en taille réelle, est au niveau de leurs photos : aucune trace de leur texte (ni lettre, ni ombre, ni tache de retouche), aucun plat abîmé, aucune marque lisible. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque image propre, en taille réelle, est au niveau de leurs photos : aucune trace de leur texte (ni lettre, ni ombre, ni tache de retouche), aucun plat abîmé, aucune marque lisible. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Faire un original (`originaux/lo-NNN.json`)
 

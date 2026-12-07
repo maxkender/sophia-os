@@ -36,7 +36,7 @@ Depuis le 01/12, ton label **`tracey` sert Calyra + Artura** (migration 0899, à
 - **Le label** : `tracey` (migration 0854), qui sert **Calyra et Artura** (Atala jusqu'au 01/12, migration 0899), 100 % podz, genre nul. L'OS le range en voie 2 dès le premier original validé (avant : `npm run boite` dit voie 1, c'est normal). Aucun compte au lancement : la règle « démarrage d'un podz » ou Adrien et Max (Pilotage). Une appli inactive dans l'OS ne publie rien, mais la file et la validation marchent. `npm run etat` te dit où il en est.
 - **Le rythme** : calculé par l'OS sur les comptes du label (`npm run boite`, ligne « Rythme du jour »).
 - **En anglais** (`LANGUES` dans `atelier/api.ts`), son ton : tout en minuscules, des phrases courtes, une raison « cerveau » puis un conseil concret pour commencer.
-- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain.
+- **Parfait ou rien**. Un original part seulement quand chaque slide est au niveau des siennes. Sinon, il attend le lendemain, et tu passes au post suivant de la liste « Posts prouvés à refaire » de `npm run boite` : ta journée ne finit jamais à zéro (`pods/ROUTINE.md`, la règle du 6/12).
 
 ## Les règles d'un original
 

@@ -1,0 +1,493 @@
+{
+ "id": "cp-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7698413899057564950",
+  "vues": 385000,
+  "publie_le": "2026-10-19",
+  "accroche": "journal prompts to finally pick up that journal you bought for 25$"
+ },
+ "titre": {
+  "en": "journal prompts to finally pick up that journal you bought for 25$",
+  "hu": "naplóötletek, hogy végre elővedd azt a naplót, amit 25 dollárért vettél",
+  "sr": "ideje za dnevnik da konačno otvoriš onaj dnevnik koji si kupila za 25$",
+  "it": "spunti per il diario per usare finalmente quel diario che hai pagato 25$",
+  "pt-BR": "ideias para o diário pra finalmente usar aquele diário que você comprou por 25$",
+  "ro": "idei pentru jurnal ca să folosești în sfârșit jurnalul pe care l-ai cumpărat cu 25$",
+  "tr": "25$'a aldığın o günlüğü sonunda kullanman için günlük fikirleri"
+ },
+ "legendes": {
+  "en": "no more blank pages.\n\n#journalingprompts #journalprompts #journal #journaling #selfdiscovery",
+  "hu": "nincs több üres oldal.\n\n#naplóötletek #napló #naplóírás #önismeret #journaling",
+  "sr": "nema više praznih stranica.\n\n#idejezadnevnik #dnevnik #pisanjednevnika #samospoznaja #journaling",
+  "it": "basta pagine bianche.\n\n#spuntidiario #diario #journaling #crescitapersonale #scrittura",
+  "pt-BR": "chega de páginas em branco.\n\n#ideiasparadiario #diario #journaling #autoconhecimento #escrita",
+  "ro": "gata cu paginile goale.\n\n#ideipentrujurnal #jurnal #journaling #autocunoastere #scris",
+  "tr": "artık boş sayfa yok.\n\n#günlükfikirleri #günlük #journaling #kendinikeşfet #yazmak"
+ },
+ "musique": {
+  "titre": "original sound - ynaheb",
+  "url": "https://www.tiktok.com/music/original-sound-ynaheb-7674923369380973319"
+ },
+ "notes": "Preuve : « journal prompts to finally pick up that journal you bought for 25$ » (385 k vues, 11,5 % d'enregistrements, 19/10), dans la liste des posts prouvés de la boîte (veille du 07/12, 150 posts). Son format blanc à titres roses (mesurés par slide : #cc6c9c, #cb6e9d, #df7ca4, #da8ea5). Remake SANS IA : 4 de ses 6 slides (1080 × 1376, recadrées à 1080 × 1350 dans son fond uni seulement), ses textes effacés et réécrits en Arimo à ses tailles (mesurées par largeur, superposées). Slides sautées : « the hopeless romantic » (des listes de noms de célébrités lisibles, un titre de film, une photo de deux visages) et « interview » (une célébrité nommée et des captures d'interview). Retouche : « life timeline », l'adresse d'un blog en bas de page floutée. Slide d'appli en 3 : Sophia sur son carnet et son stylo (7706139216165604630, slide 3), « one thing you learned today » ; Artura sur « The Harvesters » de Bruegel (1565, The Met 435809), « a painting that moved you ». Traduit à la main, au féminin (sr « kupila », « naučila », it « emozionata ») ; l'exemple de l'alphabet adapté à chaque langue (a/b gardés, b toujours pour sa « bisexuality »).",
+ "images": {
+  "images/source/7698413899057564950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7698413899057564950",
+   "slide": 1
+  },
+  "images/source/7698413899057564950/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7698413899057564950",
+   "slide": 2
+  },
+  "images/source/7698413899057564950/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7698413899057564950",
+   "slide": 4
+  },
+  "images/source/7698413899057564950/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7698413899057564950",
+   "slide": 6
+  },
+  "images/source/7706139216165604630/3.jpg": {
+   "source": "sa slide (son carnet et son stylo)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7706139216165604630",
+   "slide": 3
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/bruegel-moissonneurs.jpg": {
+   "musee": "The Met",
+   "id": "435809",
+   "titre": "The Harvesters",
+   "artiste": "Pieter Bruegel the Elder",
+   "date": "1565",
+   "url": "https://www.metmuseum.org/art/collection/search/435809"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7698413899057564950/1.jpg",
+   "couleurs": {
+    "titre": "#cc6c9c"
+   },
+   "efface": [
+    [
+     25,
+     440,
+     840,
+     240
+    ]
+   ],
+   "obstacles": [
+    [
+     860,
+     0,
+     230,
+     500
+    ],
+    [
+     600,
+     676,
+     470,
+     130
+    ],
+    [
+     550,
+     800,
+     520,
+     480
+    ]
+   ],
+   "bloc": {
+    "x": 38,
+    "base": 527,
+    "titre": 110.4,
+    "pas": 110,
+    "sous": 58.6,
+    "pasSous": 58,
+    "xSous": 60,
+    "ecart": 70,
+    "bas": 690,
+    "droite": 870,
+    "min": 0.6,
+    "sousMin": 48
+   },
+   "en": {
+    "titre": "journal prompts",
+    "sous": "to finally pick up that journal\nyou bought for 25$"
+   },
+   "hu": {
+    "titre": "naplóötletek",
+    "sous": "hogy végre elővedd azt a naplót,\namit 25 dollárért vettél"
+   },
+   "sr": {
+    "titre": "ideje za dnevnik",
+    "sous": "da konačno otvoriš onaj dnevnik\nkoji si kupila za 25$"
+   },
+   "it": {
+    "titre": "spunti per il diario",
+    "sous": "per usare finalmente quel diario\nche hai pagato 25$"
+   },
+   "pt-BR": {
+    "titre": "ideias para o diário",
+    "sous": "pra finalmente usar aquele\ndiário que você comprou por 25$"
+   },
+   "ro": {
+    "titre": "idei pentru jurnal",
+    "sous": "ca să folosești în sfârșit jurnalul\npe care l-ai cumpărat cu 25$"
+   },
+   "tr": {
+    "titre": "günlük fikirleri",
+    "sous": "25$'a aldığın o günlüğü\nsonunda kullanman için"
+   }
+  },
+  {
+   "image": "images/source/7698413899057564950/2.jpg",
+   "couleurs": {
+    "titre": "#cb6e9d"
+   },
+   "efface": [
+    [
+     30,
+     225,
+     1000,
+     320
+    ]
+   ],
+   "obstacles": [
+    [
+     130,
+     600,
+     950,
+     660
+    ]
+   ],
+   "bloc": {
+    "x": 41.5,
+    "base": 307,
+    "titre": 93.1,
+    "pas": 93,
+    "sous": 57.8,
+    "pasSous": 57,
+    "xSous": 44.7,
+    "ecart": 89,
+    "bas": 585,
+    "min": 0.6,
+    "sousMin": 46
+   },
+   "en": {
+    "titre": "you as the alphabet",
+    "sous": "write something related to you\nfor each letter of the alphabet\n(ex: a for almonds, b for bisexuality)"
+   },
+   "hu": {
+    "titre": "te mint az ábécé",
+    "sous": "írj valamit magadról az ábécé\nminden betűjére (pl. a mint\nananász, b mint biszexualitás)"
+   },
+   "sr": {
+    "titre": "ti kao azbuka",
+    "sous": "napiši nešto o sebi za svako\nslovo abecede (npr. a kao\navokado, b kao biseksualnost)"
+   },
+   "it": {
+    "titre": "tu come l'alfabeto",
+    "sous": "scrivi qualcosa su di te per ogni\nlettera dell'alfabeto (es: a come\nalbicocche, b come bisessualità)"
+   },
+   "pt-BR": {
+    "titre": "você como o alfabeto",
+    "sous": "escreva algo sobre você pra cada\nletra do alfabeto (ex: a de\namêndoas, b de bissexualidade)"
+   },
+   "ro": {
+    "titre": "tu ca alfabet",
+    "sous": "scrie ceva despre tine pentru\nfiecare literă din alfabet (ex: a de\nla afine, b de la bisexualitate)"
+   },
+   "tr": {
+    "titre": "alfabe olarak sen",
+    "sous": "alfabenin her harfi için kendinle\nilgili bir şey yaz (örn: a için\narmut, b için biseksüellik)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7706139216165604630/3.jpg",
+     "box": [
+      504,
+      888,
+      528,
+      396
+     ],
+     "a": [
+      500,
+      60
+     ]
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/bruegel-moissonneurs.jpg",
+     "a": [
+      470,
+      60,
+      580,
+      427
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     460,
+     50,
+     590,
+     450
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 40,
+    "base": 620,
+    "titre": 110,
+    "pas": 108,
+    "sous": 58.6,
+    "pasSous": 58,
+    "xSous": 58,
+    "ecart": 82,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "one thing you\nlearned today",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "a painting that\nmoved you",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "couleurs": {
+    "titre": "#cc6c9c"
+   },
+   "hu": {
+    "sophia": {
+     "titre": "egy dolog, amit\nma tanultál",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "egy festmény, ami\nmegérintett",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "jedna stvar koju si\ndanas naučila",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "slika koja te je\ndirnula",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "una cosa che hai\nimparato oggi",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "un dipinto che\nti ha emozionata",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "uma coisa que você\naprendeu hoje",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "uma pintura que\nte emocionou",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "un lucru pe care\nl-ai învățat azi",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "un tablou care\nte-a emoționat",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "bugün öğrendiğin\nbir şey",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "seni etkileyen\nbir tablo",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7698413899057564950/4.jpg",
+   "couleurs": {
+    "titre": "#df7ca4"
+   },
+   "efface": [
+    [
+     60,
+     350,
+     880,
+     320
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      625,
+      1255,
+      110,
+      22
+     ],
+     "rayon": 5
+    }
+   ],
+   "obstacles": [
+    [
+     590,
+     20,
+     490,
+     328
+    ],
+    [
+     115,
+     680,
+     960,
+     630
+    ]
+   ],
+   "bloc": {
+    "x": 71,
+    "base": 446,
+    "titre": 114.5,
+    "pas": 114,
+    "sous": 62.6,
+    "pasSous": 62,
+    "xSous": 66.6,
+    "ecart": 80,
+    "bas": 675,
+    "min": 0.6,
+    "sousMin": 50
+   },
+   "en": {
+    "titre": "life timeline",
+    "sous": "make a timeline of the major\nevents from your life so far.\nyou could include pictures"
+   },
+   "hu": {
+    "titre": "életidővonal",
+    "sous": "készíts idővonalat az eddigi\néleted fontos eseményeiről.\nképeket is tehetsz bele"
+   },
+   "sr": {
+    "titre": "lenta života",
+    "sous": "napravi vremensku lentu najvažnijih\ndogađaja iz tvog života do sada.\nmožeš dodati i slike"
+   },
+   "it": {
+    "titre": "la linea del tempo",
+    "sous": "fai una linea del tempo dei\nmomenti più importanti della tua\nvita. puoi aggiungere foto"
+   },
+   "pt-BR": {
+    "titre": "linha do tempo",
+    "sous": "faça uma linha do tempo dos\nmomentos mais importantes da sua\nvida. pode incluir fotos"
+   },
+   "ro": {
+    "titre": "linia vieții",
+    "sous": "fă o linie a timpului cu cele mai\nimportante momente din viața ta.\npoți adăuga și poze"
+   },
+   "tr": {
+    "titre": "hayat zaman çizelgesi",
+    "sous": "şimdiye kadarki hayatının önemli\nolaylarının bir zaman çizelgesini\nyap. fotoğraf da ekleyebilirsin"
+   }
+  },
+  {
+   "image": "images/source/7698413899057564950/6.jpg",
+   "couleurs": {
+    "titre": "#da8ea5"
+   },
+   "efface": [
+    [
+     25,
+     200,
+     1020,
+     300
+    ]
+   ],
+   "obstacles": [
+    [
+     245,
+     615,
+     710,
+     640
+    ]
+   ],
+   "bloc": {
+    "x": 37,
+    "base": 298,
+    "titre": 110.2,
+    "pas": 110,
+    "sous": 58.1,
+    "pasSous": 58,
+    "xSous": 36.7,
+    "ecart": 66,
+    "bas": 600,
+    "min": 0.6,
+    "sousMin": 46
+   },
+   "en": {
+    "titre": "the harada method",
+    "sous": "a method you can use to get\nclearer on the steps you should\ntake to achieve your dreams"
+   },
+   "hu": {
+    "titre": "a harada-módszer",
+    "sous": "egy módszer, amivel tisztábban\nláthatod, milyen lépéseket tegyél\naz álmaid eléréséért"
+   },
+   "sr": {
+    "titre": "harada metoda",
+    "sous": "metoda pomoću koje ćeš jasnije\nvideti korake koje treba da\npreduzmeš da ostvariš snove"
+   },
+   "it": {
+    "titre": "il metodo harada",
+    "sous": "un metodo per vedere più chiari\ni passi da fare per realizzare\ni tuoi sogni"
+   },
+   "pt-BR": {
+    "titre": "o método harada",
+    "sous": "um método pra ver com mais\nclareza os passos que você precisa\ndar pra realizar seus sonhos"
+   },
+   "ro": {
+    "titre": "metoda harada",
+    "sous": "o metodă care te ajută să vezi\nmai clar pașii pe care trebuie\nsă-i faci ca să-ți atingi visele"
+   },
+   "tr": {
+    "titre": "harada yöntemi",
+    "sous": "hayallerine ulaşmak için atman\ngereken adımları daha net\ngörmeni sağlayan bir yöntem"
+   }
+  }
+ ]
+}

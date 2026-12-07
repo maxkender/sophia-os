@@ -167,7 +167,7 @@ describe("page Bible", () => {
       proposition({ id: "p3", handle: "mis.de.cote", statut: "plus_tard", note: "à revoir en décembre", creeLe: "2026-11-15T10:00:00Z" }),
       proposition({ id: "p4", handle: "deja.la", creeLe: "2026-11-15T11:00:00Z", score: 40 }),
     ]);
-    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b9", handle: "encantre", deja: false });
+    prop.passerDansLaBible.mockResolvedValue({ bibleId: "b9", handle: "encantre", deja: false, miniatures: "ok" });
     prop.deciderProposition.mockResolvedValue(undefined);
     rendre();
     await screen.findByRole("tab", { name: /Propositions 4/ });
@@ -193,9 +193,11 @@ describe("page Bible", () => {
     expect(screen.getByText(/@deja\.la/).closest("[data-proposition]")).toHaveTextContent("déjà dans la Bible");
 
     fireEvent.click(within(tuile).getByRole("button", { name: "À importer" }));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", undefined));
-    // Ses 3 derniers TikToks arrivent ensuite, comme pour un compte ajouté à la main.
-    await waitFor(() => expect(api.rafraichirMiniatures).toHaveBeenCalledWith("b9"));
+    // 7/12 (Max) : « À importer », c'est TOUJOURS sans label.
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", null));
+    // Ses miniatures l'ont suivi (« ok ») : rien n'est relevé, les images ne rechargent pas.
+    await new Promise((r) => setTimeout(r, 20));
+    expect(api.rafraichirMiniatures).not.toHaveBeenCalled();
     // « Prochain batch » : on choisit d'abord le label. Un concept n'en a pas : rien n'est présélectionné.
     fireEvent.click(within(deCote).getByRole("button", { name: "Prochain batch" }));
     expect(await screen.findByRole("heading", { name: "Envoyer dans le prochain batch" })).toBeInTheDocument();

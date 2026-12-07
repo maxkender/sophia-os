@@ -470,6 +470,11 @@ Tu ne postes rien sur Slack : le chef des podz fait le point dans #podz.
 
 ## Garde-fous
 
+- **Toute source est un compte modèle, enregistré dans l'OS** (décision de Max
+  du 07/12) : il n'y a pas de « banque » ni de source d'inspiration à part. Un
+  podz peut avoir plusieurs modèles. Avant de scraper un nouveau compte ou de
+  t'en inspirer, ajoute-le aux modèles de ton podz dans la Bible des comptes
+  (« Comptes modèles des podz ») : sinon la Bible ne sait pas qu'il est déjà pris.
 - **Tu ne publies jamais rien** : tout passe par la file de validation
   (Pilotage → Pods).
 - **Ton podz est « sûr »** (sauf la vidéo) : une livraison est validée toute

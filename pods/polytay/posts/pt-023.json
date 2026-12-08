@@ -11,7 +11,8 @@
   "sl": "navade, zaradi katerih ti ni nikoli dolgčas",
   "de": "gewohnheiten, mit denen dir nie langweilig wird",
   "sk": "zvyky, vďaka ktorým sa nikdy nenudíš",
-  "sv": "vanor som gör att du aldrig blir uttråkad"
+  "sv": "vanor som gör att du aldrig blir uttråkad",
+  "hu": "szokások, amikkel lehetetlen unalmasnak lenned"
  },
  "legendes": {
   "en": "curious is something you practise, not something you're born with. steal one this week <3 #girlblogger #selfimprovement #learning #curiosity #booktok",
@@ -24,7 +25,8 @@
   "sl": "radovednost se vadi, z njo se ne rodiš. ta teden ukradi eno <3 #girlblogger #osebnirazvoj #učenje #radovednost #booktok",
   "de": "neugier ist übung, nicht angeboren. klau dir diese woche eine <3 #girlblogger #selbstverbesserung #lernen #neugier #booktok",
   "sk": "zvedavosť sa trénuje, nerodíš sa s ňou. tento týždeň si jeden zvyk ukradni <3 #girlblogger #osobnyrozvoj #ucenie #zvedavost #booktok",
-  "sv": "nyfikenhet tränas, man föds inte med den. sno en den här veckan <3 #girlblogger #självutveckling #lärande #nyfikenhet #booktok"
+  "sv": "nyfikenhet tränas, man föds inte med den. sno en den här veckan <3 #girlblogger #självutveckling #lärande #nyfikenhet #booktok",
+  "hu": "a kíváncsiság gyakorlás kérdése, nem születési adottság. lopj el egyet ezen a héten <3 #girlblogger #önfejlesztés #tanulás #kíváncsiság #booktok"
  },
  "musique": {
   "titre": "Contemplation",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "vanor som gör att du\naldrig blir uttråkad"
+   },
+   "hu": {
+    "titre": "szokások, amikkel\nlehetetlen\nunalmasnak lenned"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "En gång i veckan, läs nyheterna från ett land du aldrig varit i, i en av dess egna tidningar. översätt om du behöver.",
      "Du ser världen från en ny vinkel, och har alltid något ingen annan nämnt"
+    ]
+   },
+   "hu": {
+    "titre": "1. hírek egy másik országból",
+    "paragraphes": [
+     "Hetente egyszer olvasd el a híreket egy országból, ahol még sosem jártál, annak egyik saját újságjából. fordítsd le, ha kell.",
+     "Új szögből látod a világot, és mindig van valami, amit senki más nem említett"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Varje kväll, skriv en sak du lärt dig den dagen på en lapp och lägg den i en burk.",
      "På nyårsafton öppnar du den och läser trehundra små saker du glömt att du visste"
     ]
+   },
+   "hu": {
+    "titre": "2. egy „ma tanultam” üveg",
+    "paragraphes": [
+     "Minden este írj fel egy cetlire egy dolgot, amit aznap tanultál, és dobd egy üvegbe.",
+     "Szilveszterkor kinyitod, és háromszáz apróságot olvasol, amiről elfelejtetted, hogy tudod"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "En lektion om dagen på Sophia, som varför vi drömmer, med ett litet quiz efteråt. det är den mest pålitliga vana jag har.",
      "Tio minuter, och varje dag slutar med något nytt"
+    ]
+   },
+   "hu": {
+    "titre": "3. napi egy lecke",
+    "paragraphes": [
+     "Minden nap egy lecke a Sophia appban, például hogy miért álmodunk, a végén egy kis kvízzel. ez a legmegbízhatóbb szokásom.",
+     "Tíz perc, és minden egyes nap valami újjal ér véget"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "En gång i månaden, gå någonstans i din stad där du aldrig varit: en kyrka, ett bibliotek, ett pyttelitet museum. läs dess historia först.",
      "Du blir turist hemma, och staden fortsätter att överraska dig"
     ]
+   },
+   "hu": {
+    "titre": "4. egy új hely a saját városodban",
+    "paragraphes": [
+     "Havonta egyszer menj el valahová a városodban, ahol még sosem jártál: egy templomba, könyvtárba, apró múzeumba. előbb olvasd el a történetét.",
+     "Turista leszel otthon, és a város folyton meglep"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Be din morfar, en granne eller en gammal lärare att lära dig schack. spela en gång i veckan och låt dem berätta.",
      "Du lär dig spelet, och med varje drag kommer ett helt liv av historier"
     ]
+   },
+   "hu": {
+    "titre": "5. sakk valakivel, aki idősebb",
+    "paragraphes": [
+     "Kérd meg a nagypapádat, egy szomszédot vagy egy régi tanárt, hogy tanítson meg sakkozni. játsszatok hetente, és hagyd beszélni.",
+     "Megtanulod a játékot, és minden lépéssel egy egész élet történetei jönnek"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

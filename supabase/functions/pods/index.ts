@@ -1393,8 +1393,9 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
 type RemakeDeclare = { tiktok_id: string; url: string; compte: string; vues: number; publie_le: string | null };
 
 /**
- * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé (10 k ou plus) d'un
- * compte modèle du podz, ni déjà refait, ni déjà dans le label, ni écarté (`podz_remake_valide`).
+ * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé d'un compte modèle du
+ * podz (au moins le palier de vues le plus bas, 5 k depuis 1014), ni déjà refait, ni déjà dans le
+ * label, ni écarté (`podz_remake_valide`).
  */
 async function remakeDeclare(
   supabase: Supabase,
@@ -1407,7 +1408,7 @@ async function remakeDeclare(
   if (!data) {
     return {
       code: "remake_inconnu",
-      message: "ce post n'est pas un post prouvé (10 k ou plus) d'un compte modèle du podz : prends-le dans npm run boite, « Posts prouvés à refaire »",
+      message: "ce post n'est pas un post à refaire d'un compte modèle du podz (pas assez de vues, ou pas un de ses comptes modèles) : prends-le dans npm run boite, « Posts prouvés à refaire »",
       statut: 400,
     };
   }

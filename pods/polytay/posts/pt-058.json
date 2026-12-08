@@ -1,0 +1,713 @@
+{
+ "id": "pt-058",
+ "source": {
+  "url": "https://www.tiktok.com/@polytay/photo/7703976343582641439",
+  "vues": 100700,
+  "publie_le": "2026-11-03",
+  "accroche": "podcasts that taught me more than a lecture hall"
+ },
+ "titre": {
+  "en": "podcasts that taught me more than a lecture hall",
+  "fr": "des podcasts qui m'ont plus appris qu'un amphi",
+  "es": "podcasts que me enseñaron más que un aula magna",
+  "es-419": "podcasts que me enseñaron más que un auditorio",
+  "it": "podcast che mi hanno insegnato più di un'aula magna",
+  "tr": "bana bir amfiden daha çok şey öğreten podcast'ler",
+  "pt-BR": "podcasts que me ensinaram mais que um auditório",
+  "sl": "podcasti, ki so me naučili več kot predavalnica",
+  "de": "podcasts, die mir mehr beigebracht haben als ein hörsaal",
+  "sk": "podcasty, ktoré ma naučili viac ako posluchináreň",
+  "sv": "poddar som lärt mig mer än en föreläsningssal",
+  "hu": "podcastok, amikből többet tanultam, mint egy előadóteremben",
+  "sr": "podkasti koji su me naučili više od amfiteatra"
+ },
+ "legendes": {
+  "en": "four free classes for the walk home. save these before your next commute <3 #podcastrecommendations #learning #girlblogger #studytok",
+  "fr": "quatre cours gratuits pour le chemin du retour. enregistre-les avant ton prochain trajet <3 #podcast #apprendre #girlblogger #studytok",
+  "es": "cuatro clases gratis para el camino a casa. guárdalas antes de tu próximo trayecto <3 #podcast #aprender #girlblogger #studytok",
+  "es-419": "cuatro clases gratis para el camino a casa. guárdalas antes de tu próximo trayecto <3 #podcast #aprender #girlblogger #studytok",
+  "it": "quattro lezioni gratis per la strada di casa. salvale prima del prossimo tragitto <3 #podcast #imparare #girlblogger #studytok",
+  "tr": "eve dönüş yolu için dört ücretsiz ders. bir sonraki yolculuğundan önce kaydet <3 #podcast #öğrenmek #girlblogger #studytok",
+  "pt-BR": "quatro aulas grátis pro caminho de volta pra casa. salva antes do seu próximo trajeto <3 #podcast #aprender #girlblogger #studytok",
+  "sl": "štiri brezplačna predavanja za pot domov. shrani jih pred naslednjo vožnjo <3 #podcast #učenje #girlblogger #studytok",
+  "de": "vier kostenlose kurse für den heimweg. speicher sie vor deiner nächsten fahrt <3 #podcast #lernen #girlblogger #studytok",
+  "sk": "štyri bezplatné kurzy na cestu domov. ulož si ich pred ďalšou cestou <3 #podcast #ucenie #girlblogger #studytok",
+  "sv": "fyra gratis kurser för vägen hem. spara dem inför nästa pendling <3 #podd #lära #girlblogger #studytok",
+  "hu": "négy ingyenes óra a hazaútra. mentsd el a következő utad előtt <3 #podcast #tanulás #girlblogger #studytok",
+  "sr": "četiri besplatna časa za put do kuće. sačuvaj ih pre sledeće vožnje <3 #podkast #učenje #girlblogger #studytok"
+ },
+ "musique": {
+  "titre": "bleu de nuit",
+  "url": "https://www.tiktok.com/music/bleu-de-nuit-7617883902271457297"
+ },
+ "notes": "Remake (règle du 6/12) de son post à 100,7 k vues du 03/11 (« podcasts that taught me more than a lecture hall »), même accroche, mêmes quatre podcasts, nos photos de la banque (aucune pochette), Sophia en 3e. Faits vérifiés : The Happiness Lab (Laurie Santos, dont le cours de Yale sur le bonheur est devenu le plus suivi de l'histoire de Yale, environ 1 200 inscrits en 2018) ; Radiolab, épisode « Colors » (2012), Homère et la « mer vineuse » ; Where Should We Begin? (Esther Perel, vraies séances de thérapie de couple anonymisées) ; Revisionist History (Malcolm Gladwell), épisode 1 « The Lady Vanishes » : Elizabeth Thompson, refusée à la Royal Academy à deux voix près en 1879. Slide Sophia selon l'angle de placement du label.",
+ "banque": {
+  "images/banque/amphi-micro.jpg": "0a610021-27c1-484e-a8a6-875dd46143e8",
+  "images/banque/couv-tasse-bleue.jpg": "0cc4cdaf-c8cd-40b0-9ae1-1576b34dab19",
+  "images/banque/the-citron.jpg": "26d975bf-b74e-4dbc-89b5-65bbac420dfd",
+  "images/banque/livre-lit.jpg": "1f2c19b3-2e51-4724-b828-781abb5380d5",
+  "images/banque/the-sachet.jpg": "84c155ba-b3ee-47d6-90d3-f2ef71db9514",
+  "images/banque/nympheas.jpg": "67339c1a-08f1-48a0-97dd-ed4d632e9a73",
+  "images/banque/lampe-the.jpg": "26bf28c0-d831-40cb-a2b5-3b6f570a4e8a",
+  "images/banque/tasse-bougies-fenetre.jpg": "dcc4ac43-9c08-481a-a14b-3d8fbc11245c",
+  "images/banque/lettres-mains.jpg": "05185a85-bc16-45bd-9843-b3f1d41cd963",
+  "images/banque/bal-peinture.jpg": "603c3a70-3146-449e-83a1-56f728f5cffb",
+  "images/banque/couv-musee-hall.jpg": "501b051b-7275-42b4-9034-1ddd440b0908"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/amphi-micro.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-tasse-bleue.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 560
+   },
+   "en": {
+    "titre": "podcasts that taught\nme more than a\nlecture hall"
+   },
+   "fr": {
+    "titre": "des podcasts qui\nm'ont plus appris\nqu'un amphi"
+   },
+   "es": {
+    "titre": "podcasts que me\nenseñaron más que\nun aula magna"
+   },
+   "es-419": {
+    "titre": "podcasts que me\nenseñaron más que\nun auditorio"
+   },
+   "it": {
+    "titre": "podcast che mi\nhanno insegnato più\ndi un'aula magna"
+   },
+   "tr": {
+    "titre": "bana bir amfiden\ndaha çok şey öğreten\npodcast'ler"
+   },
+   "pt-BR": {
+    "titre": "podcasts que me\nensinaram mais que\num auditório"
+   },
+   "sl": {
+    "titre": "podcasti, ki so me\nnaučili več kot\npredavalnica"
+   },
+   "de": {
+    "titre": "podcasts, die mir\nmehr beigebracht\nhaben als ein hörsaal"
+   },
+   "sk": {
+    "titre": "podcasty, ktoré ma\nnaučili viac ako\nposluchináreň"
+   },
+   "sv": {
+    "titre": "poddar som lärt\nmig mer än en\nföreläsningssal"
+   },
+   "hu": {
+    "titre": "podcastok, amikből\ntöbbet tanultam,\nmint egy\nelőadóteremben"
+   },
+   "sr": {
+    "titre": "podkasti koji su\nme naučili više\nod amfiteatra"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/the-citron.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/livre-lit.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "A yale professor whose happiness class became the most popular course in yale history. the podcast is the same science, minus the 1,200 people in the room.",
+     "Start with the episodes on why we're so bad at guessing what will make us happy"
+    ]
+   },
+   "fr": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Une prof de Yale dont le cours sur le bonheur est devenu le plus suivi de l'histoire de Yale. le podcast, c'est la même science, sans les 1 200 personnes dans la salle.",
+     "Commence par les épisodes sur pourquoi on devine si mal ce qui nous rendra heureux"
+    ]
+   },
+   "es": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Una profesora de Yale cuya clase sobre la felicidad se convirtió en la más popular de la historia de Yale. el podcast es la misma ciencia, sin las 1.200 personas en la sala.",
+     "Empieza por los episodios sobre por qué adivinamos tan mal lo que nos hará felices"
+    ]
+   },
+   "es-419": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Una profesora de Yale cuya clase sobre la felicidad se volvió la más popular de la historia de Yale. el podcast es la misma ciencia, sin las 1,200 personas en el salón.",
+     "Empieza por los episodios sobre por qué adivinamos tan mal lo que nos va a hacer felices"
+    ]
+   },
+   "it": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Una professoressa di Yale il cui corso sulla felicità è diventato il più seguito della storia di Yale. il podcast è la stessa scienza, senza le 1.200 persone in aula.",
+     "Inizia dagli episodi sul perché indoviniamo così male cosa ci renderà felici"
+    ]
+   },
+   "tr": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Mutluluk dersi Yale tarihinin en popüler dersi olan bir Yale profesörü. podcast aynı bilim, sadece salondaki 1.200 kişi yok.",
+     "Bizi neyin mutlu edeceğini neden bu kadar kötü tahmin ettiğimizi anlatan bölümlerle başla"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Uma professora de Yale cuja aula sobre felicidade virou a mais popular da história de Yale. o podcast é a mesma ciência, sem as 1.200 pessoas na sala.",
+     "Começa pelos episódios sobre por que a gente adivinha tão mal o que vai nos fazer feliz"
+    ]
+   },
+   "sl": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Profesorica z Yala, katere predmet o sreči je postal najbolj obiskan v zgodovini Yala. podcast je ista znanost, le brez 1200 ljudi v dvorani.",
+     "Začni z epizodami o tem, zakaj tako slabo ugibamo, kaj nas bo osrečilo"
+    ]
+   },
+   "de": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Eine Yale-professorin, deren kurs über glück zum beliebtesten der Yale-geschichte wurde. der podcast ist dieselbe wissenschaft, nur ohne die 1.200 leute im saal.",
+     "Fang mit den folgen an, warum wir so schlecht vorhersagen, was uns glücklich macht"
+    ]
+   },
+   "sk": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Profesorka z Yale, ktorej predmet o šťastí sa stal najnavštevovanejším v histórii Yale. podcast je tá istá veda, len bez 1 200 ľudí v sále.",
+     "Začni epizódami o tom, prečo tak zle odhadujeme, čo nás urobí šťastnými"
+    ]
+   },
+   "sv": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "En Yale-professor vars kurs om lycka blev den mest populära i Yales historia. podden är samma vetenskap, minus de 1 200 personerna i salen.",
+     "Börja med avsnitten om varför vi är så dåliga på att gissa vad som gör oss lyckliga"
+    ]
+   },
+   "hu": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Egy Yale-professzor, akinek a boldogságról szóló kurzusa lett a Yale történetének legnépszerűbb órája. a podcast ugyanaz a tudomány, csak 1200 ember nélkül.",
+     "Kezdd azokkal a részekkel, amik arról szólnak, miért tippeljük meg ilyen rosszul, mi tesz boldoggá"
+    ]
+   },
+   "sr": {
+    "titre": "1. the happiness lab",
+    "paragraphes": [
+     "Profesorka sa Jejla čiji je kurs o sreći postao najpopularniji u istoriji Jejla. podkast je ista nauka, samo bez 1.200 ljudi u sali.",
+     "Počni od epizoda o tome zašto tako loše pogađamo šta će nas usrećiti"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/the-sachet.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/nympheas.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Science questions told as stories, one question per episode, with real scientists who sound as surprised as you.",
+     "Start with 'colors', the one about why homer never once called the sea blue"
+    ]
+   },
+   "fr": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Des questions de science racontées comme des histoires, une par épisode, avec de vrais scientifiques aussi surpris que toi.",
+     "Commence par « colors », celui où l'on se demande pourquoi Homère n'a jamais dit que la mer était bleue"
+    ]
+   },
+   "es": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Preguntas de ciencia contadas como historias, una por episodio, con científicos de verdad tan sorprendidos como tú.",
+     "Empieza por «colors», el de por qué Homero nunca dijo que el mar fuera azul"
+    ]
+   },
+   "es-419": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Preguntas de ciencia contadas como historias, una por episodio, con científicos de verdad igual de sorprendidos que tú.",
+     "Empieza por «colors», el de por qué Homero nunca dijo que el mar era azul"
+    ]
+   },
+   "it": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Domande di scienza raccontate come storie, una per episodio, con veri scienziati sorpresi quanto te.",
+     "Inizia da «colors», quello sul perché Omero non ha mai detto che il mare era blu"
+    ]
+   },
+   "tr": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Hikâye gibi anlatılan bilim soruları, her bölümde bir soru, senin kadar şaşıran gerçek bilim insanlarıyla.",
+     "«colors» ile başla, Homeros'un denize neden hiç mavi demediğini anlatan bölüm"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Perguntas de ciência contadas como histórias, uma por episódio, com cientistas de verdade tão surpresos quanto você.",
+     "Começa por «colors», o episódio sobre por que Homero nunca chamou o mar de azul"
+    ]
+   },
+   "sl": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Znanstvena vprašanja, povedana kot zgodbe, eno na epizodo, s pravimi znanstveniki, ki so presenečeni kot ti.",
+     "Začni s »colors«, epizodo o tem, zakaj Homer morja nikoli ni imenoval modro"
+    ]
+   },
+   "de": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Wissenschaftsfragen als geschichten erzählt, eine pro folge, mit echten forschern, die genauso staunen wie du.",
+     "Fang mit »colors« an, der folge darüber, warum Homer das meer nie blau nannte"
+    ]
+   },
+   "sk": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Vedecké otázky rozprávané ako príbehy, jedna na epizódu, so skutočnými vedcami, ktorí sú prekvapení rovnako ako ty.",
+     "Začni epizódou »colors« o tom, prečo Homér nikdy nenazval more modrým"
+    ]
+   },
+   "sv": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Vetenskapliga frågor berättade som historier, en per avsnitt, med riktiga forskare som är lika förvånade som du.",
+     "Börja med ”colors”, avsnittet om varför Homeros aldrig kallade havet blått"
+    ]
+   },
+   "hu": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Történetként elmesélt tudományos kérdések, részenként egy, valódi kutatókkal, akik ugyanúgy meglepődnek, mint te.",
+     "Kezdd a »colors« résszel: miért nem nevezte Homérosz soha kéknek a tengert"
+    ]
+   },
+   "sr": {
+    "titre": "2. radiolab",
+    "paragraphes": [
+     "Naučna pitanja ispričana kao priče, jedno po epizodi, sa pravim naučnicima koji su iznenađeni kao i ti.",
+     "Počni od »colors«, epizode o tome zašto Homer more nikad nije nazvao plavim"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/lampe-the.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. know more things",
+    "paragraphes": [
+     "The more you know, the easier you are to talk to. people relax around someone curious.",
+     "I read 10 minutes a day on the Sophia app, short courses by real university professors, and I never run out of things to talk about."
+    ]
+   },
+   "fr": {
+    "titre": "3. en savoir plus",
+    "paragraphes": [
+     "Plus tu en sais, plus on parle facilement avec toi. les gens se détendent avec quelqu'un de curieux.",
+     "Je lis 10 minutes par jour sur l'appli Sophia, de petits cours écrits par de vrais profs d'université, et je ne suis jamais à court de sujets."
+    ]
+   },
+   "es": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Cuanto más sabes, más fácil es hablar contigo. la gente se relaja con alguien curioso.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin temas de conversación."
+    ]
+   },
+   "es-419": {
+    "titre": "3. saber más cosas",
+    "paragraphes": [
+     "Mientras más sabes, más fácil es platicar contigo. la gente se relaja con alguien curioso.",
+     "Leo 10 minutos al día en la app Sophia, cursos cortos de profesores universitarios de verdad, y nunca me quedo sin de qué platicar."
+    ]
+   },
+   "it": {
+    "titre": "3. sapere più cose",
+    "paragraphes": [
+     "Più sai, più è facile parlare con te. le persone si rilassano con chi è curioso.",
+     "Leggo 10 minuti al giorno sull'app Sophia, brevi corsi di veri professori universitari, e non resto mai senza argomenti."
+    ]
+   },
+   "tr": {
+    "titre": "3. daha çok şey bil",
+    "paragraphes": [
+     "Ne kadar çok bilirsen, seninle konuşmak o kadar kolay olur. insanlar meraklı biriyle rahatlar.",
+     "Her gün Sophia uygulamasında 10 dakika okuyorum, gerçek üniversite profesörlerinden kısa dersler, ve konuşacak konum hiç bitmiyor."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. saber mais coisas",
+    "paragraphes": [
+     "Quanto mais você sabe, mais fácil é conversar com você. as pessoas relaxam perto de alguém curioso.",
+     "Eu leio 10 minutos por dia no app Sophia, cursos curtinhos de professores universitários de verdade, e nunca fico sem assunto."
+    ]
+   },
+   "sl": {
+    "titre": "3. vedi več",
+    "paragraphes": [
+     "Več ko veš, lažje se je pogovarjati s tabo. ljudje se sprostijo ob nekom radovednem.",
+     "Vsak dan 10 minut berem v aplikaciji Sophia, kratke tečaje pravih univerzitetnih profesorjev, in nikoli mi ne zmanjka tem za pogovor."
+    ]
+   },
+   "de": {
+    "titre": "3. mehr wissen",
+    "paragraphes": [
+     "Je mehr du weißt, desto leichter redet man mit dir. menschen entspannen sich bei jemandem, der neugierig ist.",
+     "Ich lese jeden tag 10 minuten in der Sophia-app, kurze kurse von echten uniprofessoren, und mir gehen nie die themen aus."
+    ]
+   },
+   "sk": {
+    "titre": "3. vedieť viac",
+    "paragraphes": [
+     "Čím viac vieš, tým ľahšie sa s tebou rozpráva. ľudia sa uvoľnia pri niekom zvedavom.",
+     "Každý deň čítam 10 minút v aplikácii Sophia, krátke kurzy od skutočných univerzitných profesorov, a nikdy mi nedôjdu témy na rozhovor."
+    ]
+   },
+   "sv": {
+    "titre": "3. kunna mer",
+    "paragraphes": [
+     "Ju mer du vet, desto lättare är du att prata med. folk slappnar av med någon nyfiken.",
+     "Jag läser 10 minuter om dagen i Sophia-appen, korta kurser av riktiga universitetsprofessorer, och jag får aldrig slut på saker att prata om."
+    ]
+   },
+   "hu": {
+    "titre": "3. tudj többet",
+    "paragraphes": [
+     "Minél többet tudsz, annál könnyebb veled beszélgetni. az emberek megnyugszanak egy kíváncsi ember mellett.",
+     "Naponta 10 percet olvasok a Sophia appban, rövid kurzusokat valódi egyetemi professzoroktól, és sosem fogyok ki a témákból."
+    ]
+   },
+   "sr": {
+    "titre": "3. znaj više",
+    "paragraphes": [
+     "Što više znaš, lakše je razgovarati s tobom. ljudi se opuste pored nekog radoznalog.",
+     "Svaki dan čitam 10 minuta u aplikaciji Sophia, kratke kurseve pravih univerzitetskih profesora, i nikad mi ne ponestane tema za razgovor."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/tasse-bougies-fenetre.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/lettres-mains.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Real couples therapy sessions with esther perel, anonymized and recorded with permission. you just sit in on a stranger's hardest conversation.",
+     "A relationships seminar where every case study is real: how people fight, and how they come back from it"
+    ]
+   },
+   "fr": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "De vraies séances de thérapie de couple avec Esther Perel, anonymisées et enregistrées avec accord. tu assistes à la conversation la plus dure d'inconnus.",
+     "Un séminaire sur le couple où chaque cas est réel : comment on se dispute, et comment on se retrouve"
+    ]
+   },
+   "es": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Sesiones reales de terapia de pareja con Esther Perel, anónimas y grabadas con permiso. escuchas la conversación más difícil de unos desconocidos.",
+     "Un seminario sobre relaciones donde cada caso es real: cómo se pelea la gente y cómo se reconcilia"
+    ]
+   },
+   "es-419": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Sesiones reales de terapia de pareja con Esther Perel, anónimas y grabadas con permiso. escuchas la plática más difícil de unos desconocidos.",
+     "Un seminario de relaciones donde cada caso es real: cómo se pelea la gente y cómo se reconcilia"
+    ]
+   },
+   "it": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Vere sedute di terapia di coppia con Esther Perel, anonime e registrate con il consenso. ascolti la conversazione più difficile di due sconosciuti.",
+     "Un seminario sulle relazioni dove ogni caso è reale: come si litiga, e come si fa pace"
+    ]
+   },
+   "tr": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Esther Perel ile gerçek çift terapisi seansları, isimsiz ve izinle kaydedilmiş. yabancıların en zor konuşmasına kulak misafiri oluyorsun.",
+     "Her vakanın gerçek olduğu bir ilişki semineri: insanlar nasıl kavga ediyor ve nasıl barışıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Sessões reais de terapia de casal com Esther Perel, anônimas e gravadas com permissão. você escuta a conversa mais difícil de dois desconhecidos.",
+     "Um seminário de relacionamentos em que todo caso é real: como as pessoas brigam e como voltam"
+    ]
+   },
+   "sl": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Prave seanse partnerske terapije z Esther Perel, anonimne in posnete z dovoljenjem. prisluhneš najtežjemu pogovoru neznancev.",
+     "Seminar o odnosih, kjer je vsak primer resničen: kako se ljudje prepirajo in kako se spet najdejo"
+    ]
+   },
+   "de": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Echte paartherapie-sitzungen mit Esther Perel, anonymisiert und mit erlaubnis aufgenommen. du hörst beim schwersten gespräch von fremden zu.",
+     "Ein beziehungsseminar, in dem jeder fall echt ist: wie menschen streiten und wie sie wieder zueinanderfinden"
+    ]
+   },
+   "sk": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Skutočné sedenia párovej terapie s Esther Perel, anonymné a nahraté so súhlasom. počúvaš najťažší rozhovor cudzích ľudí.",
+     "Seminár o vzťahoch, kde je každý prípad skutočný: ako sa ľudia hádajú a ako sa k sebe vracajú"
+    ]
+   },
+   "sv": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Riktiga sessioner i parterapi med Esther Perel, anonymiserade och inspelade med tillstånd. du lyssnar på främlingars svåraste samtal.",
+     "Ett seminarium om relationer där varje fall är på riktigt: hur folk bråkar och hur de hittar tillbaka"
+    ]
+   },
+   "hu": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Valódi párterápiás ülések Esther Perellel, névtelenül és engedéllyel rögzítve. idegenek legnehezebb beszélgetését hallgatod.",
+     "Egy kapcsolati szeminárium, ahol minden eset valódi: hogyan veszekszünk, és hogyan találunk vissza egymáshoz"
+    ]
+   },
+   "sr": {
+    "titre": "4. where should we begin",
+    "paragraphes": [
+     "Prave seanse terapije za parove sa Ester Perel, anonimne i snimljene uz dozvolu. slušaš najteži razgovor nepoznatih ljudi.",
+     "Seminar o vezama u kome je svaki slučaj stvaran: kako se ljudi svađaju i kako se vraćaju jedno drugom"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/bal-peinture.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/couv-musee-hall.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm gladwell picks one overlooked moment per episode and asks whether we remembered it wrong.",
+     "Episode one is about a victorian painter who missed the royal academy by two votes"
+    ]
+   },
+   "fr": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell choisit un moment oublié par épisode et se demande si on s'en souvient mal.",
+     "Le premier épisode parle d'une peintre victorienne refusée à la Royal Academy à deux voix près"
+    ]
+   },
+   "es": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell elige un momento olvidado por episodio y se pregunta si lo recordamos mal.",
+     "El primer episodio trata de una pintora victoriana que se quedó fuera de la Royal Academy por dos votos"
+    ]
+   },
+   "es-419": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell elige un momento olvidado por episodio y se pregunta si lo recordamos mal.",
+     "El primer episodio es sobre una pintora victoriana que se quedó fuera de la Royal Academy por dos votos"
+    ]
+   },
+   "it": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell sceglie un momento dimenticato per episodio e si chiede se lo ricordiamo male.",
+     "Il primo episodio parla di una pittrice vittoriana esclusa dalla Royal Academy per due voti"
+    ]
+   },
+   "tr": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell her bölümde unutulmuş bir anı seçip onu yanlış mı hatırladığımızı soruyor.",
+     "İlk bölüm, Royal Academy'ye iki oyla giremeyen Viktorya dönemi bir ressamı anlatıyor"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell escolhe um momento esquecido por episódio e pergunta se a gente lembra dele errado.",
+     "O primeiro episódio é sobre uma pintora vitoriana que ficou de fora da Royal Academy por dois votos"
+    ]
+   },
+   "sl": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell v vsaki epizodi izbere pozabljen trenutek in se vpraša, ali se ga spominjamo napačno.",
+     "Prva epizoda govori o viktorijanski slikarki, ki ji je do Royal Academy zmanjkalo dveh glasov"
+    ]
+   },
+   "de": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell nimmt pro folge einen übersehenen moment und fragt, ob wir ihn falsch in erinnerung haben.",
+     "Folge eins handelt von einer viktorianischen malerin, der zwei stimmen zur Royal Academy fehlten"
+    ]
+   },
+   "sk": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell si v každej epizóde vyberie zabudnutý moment a pýta sa, či si ho nepamätáme zle.",
+     "Prvá epizóda je o viktoriánskej maliarke, ktorej do Royal Academy chýbali dva hlasy"
+    ]
+   },
+   "sv": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell väljer ett förbisett ögonblick per avsnitt och frågar om vi minns det fel.",
+     "Första avsnittet handlar om en viktoriansk målare som missade Royal Academy med två röster"
+    ]
+   },
+   "hu": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malcolm Gladwell minden részben kiválaszt egy elfeledett pillanatot, és megkérdezi, nem rosszul emlékszünk-e rá.",
+     "Az első rész egy viktoriánus festőnőről szól, akinek két szavazat hiányzott a Royal Academyhez"
+    ]
+   },
+   "sr": {
+    "titre": "5. revisionist history",
+    "paragraphes": [
+     "Malkolm Gladvel u svakoj epizodi bira jedan zaboravljen trenutak i pita da li ga pogrešno pamtimo.",
+     "Prva epizoda je o viktorijanskoj slikarki kojoj su do Royal Academy falila dva glasa"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ]
+}

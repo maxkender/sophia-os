@@ -1,0 +1,122 @@
+{
+ "id": "sc-039",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7708472498240621838",
+  "vues": 18400,
+  "publie_le": "2026-11-15",
+  "accroche": "(6 slides ; légende #burnout)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you do nothing for a minute"
+ },
+ "legendes": {
+  "en": "save this for your next break 🌿\n#art #paintings #arthistory #slowliving #doingnothing"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7530404177126640416"
+ },
+ "oeuvres": {
+  "images/oeuvres/renoir-plage-figures.jpg": {
+   "musee": "The Met",
+   "id": "459109",
+   "titre": "Figures on the Beach",
+   "artiste": "Auguste Renoir",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/459109"
+  },
+  "images/oeuvres/renoir-prairie.jpg": {
+   "musee": "The Met",
+   "id": "437434",
+   "titre": "In the Meadow",
+   "artiste": "Auguste Renoir",
+   "date": "1888–92",
+   "url": "https://www.metmuseum.org/art/collection/search/437434"
+  },
+  "images/oeuvres/corot-batelier.jpg": {
+   "musee": "The Met",
+   "id": "435966",
+   "titre": "Boatman among the Reeds",
+   "artiste": "Camille Corot",
+   "date": "ca. 1865",
+   "url": "https://www.metmuseum.org/art/collection/search/435966"
+  },
+  "images/oeuvres/corot-picardie.jpg": {
+   "musee": "The Met",
+   "id": "435979",
+   "titre": "A Pond in Picardy",
+   "artiste": "Camille Corot",
+   "date": "ca. 1867",
+   "url": "https://www.metmuseum.org/art/collection/search/435979"
+  },
+  "images/oeuvres/pissarro-jardin.jpg": {
+   "musee": "The Met",
+   "id": "437301",
+   "titre": "The Public Garden at Pontoise",
+   "artiste": "Camille Pissarro",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/437301"
+  },
+  "images/oeuvres/tissot-printemps.jpg": {
+   "musee": "The Met",
+   "id": "440729",
+   "titre": "Spring Morning",
+   "artiste": "James Tissot",
+   "date": "ca. 1875",
+   "url": "https://www.metmuseum.org/art/collection/search/440729"
+  }
+ },
+ "notes": "Preuve : son post du 15/11 (18 k vues, 6 slides) sur la fatigue, listé par la boîte : ici la famille « 5 … that will help you … » (notre meilleure : sc-005, sc-011, sc-020), des tableaux où personne n'a rien à faire, jamais une promesse de repos. Couverture : Renoir, Figures on the Beach (1890, Met 459109). Faits (visibles) : In the Meadow (Renoir, 1888–92, Met 437434), deux jeunes filles assises dans l'herbe ; Boatman among the Reeds (Corot, ca. 1865, Met 435966) ; A Pond in Picardy (Corot, ca. 1867, Met 435979) ; The Public Garden at Pontoise (Pissarro, 1874, Met 437301), des promeneurs ; Spring Morning (Tissot, ca. 1875, Met 440729), une femme à l'ombrelle dans un jardin. Slide Artura (4) : Corot (Picardie) avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/renoir-plage-figures.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {do nothing} for a minute"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/renoir-prairie.jpg",
+   "en": {
+    "titre": "In the Meadow",
+    "texte": "Two girls sitting in the grass, no plan, no hurry. Renoir painted an afternoon that belongs to nobody."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/corot-batelier.jpg",
+   "en": {
+    "titre": "Among the Reeds",
+    "texte": "A boatman, still water, a few thin trees. Corot painted the kind of quiet you can almost hear."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/corot-picardie.jpg",
+   "en": {
+    "titre": "A Pond in Picardy",
+    "texte": "Silver trees leaning over a pond and one tiny figure by the water. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/pissarro-jardin.jpg",
+   "en": {
+    "titre": "The Public Garden",
+    "texte": "People strolling under the trees with nowhere to be. Pissarro painted a town taking its time."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/tissot-printemps.jpg",
+   "en": {
+    "titre": "Spring Morning",
+    "texte": "A woman with a parasol stops in a garden full of flowers. Tissot painted the second before she walks on."
+   }
+  }
+ ]
+}

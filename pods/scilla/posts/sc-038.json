@@ -1,0 +1,106 @@
+{
+ "id": "sc-038",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7702509769558396173",
+  "vues": 16400,
+  "publie_le": "2026-10-30",
+  "accroche": "(6 slides ; légende #innervoice)"
+ },
+ "titre": {
+  "en": "What a self-portrait tells you based on where the artist is looking"
+ },
+ "legendes": {
+  "en": "how would you paint yourself? 🪞\n#art #paintings #selfportrait #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Always The Same",
+  "url": "https://www.tiktok.com/music/always-the-same-7488767162313345025"
+ },
+ "oeuvres": {
+  "images/oeuvres/dou-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "436210",
+   "titre": "Self-Portrait",
+   "artiste": "Gerrit Dou",
+   "date": "ca. 1665",
+   "url": "https://www.metmuseum.org/art/collection/search/436210"
+  },
+  "images/oeuvres/vandyck-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "436258",
+   "titre": "Self-Portrait",
+   "artiste": "Anthony van Dyck",
+   "date": "ca. 1620–21",
+   "url": "https://www.metmuseum.org/art/collection/search/436258"
+  },
+  "images/oeuvres/fantin-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "436297",
+   "titre": "Self-Portrait",
+   "artiste": "Henri Fantin-Latour",
+   "date": "ca. 1858",
+   "url": "https://www.metmuseum.org/art/collection/search/436297"
+  },
+  "images/oeuvres/carriere-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "435856",
+   "titre": "Self-Portrait",
+   "artiste": "Eugène Carrière",
+   "date": "ca. 1893",
+   "url": "https://www.metmuseum.org/art/collection/search/435856"
+  },
+  "images/oeuvres/hammershoi-autoportrait.jpg": {
+   "musee": "The Met",
+   "id": "698749",
+   "titre": "Self-Portrait at Spurveskjul",
+   "artiste": "Vilhelm Hammershøi",
+   "date": "1911",
+   "url": "https://www.metmuseum.org/art/collection/search/698749"
+  }
+ },
+ "notes": "Preuve : son post du 30/10 (16 k vues, 6 slides) sur la voix intérieure, listé par la boîte : ici la famille « What … based on … », les autoportraits et le regard des peintres sur eux-mêmes, jamais un mot sur l'estime de soi ni une promesse. Couverture : Gerrit Dou, Self-Portrait (ca. 1665, Met 436210), à sa fenêtre, une palette à la main. Faits (visibles) : Self-Portrait (Van Dyck, ca. 1620–21, Met 436258 ; né en 1599, il avait une vingtaine d'années), il nous regarde par-dessus son épaule ; Self-Portrait (Fantin-Latour, ca. 1858, Met 436297), de profil, le regard ailleurs ; Self-Portrait (Eugène Carrière, ca. 1893, Met 435856), des bruns brumeux, face à nous ; Self-Portrait at Spurveskjul (Hammershøi, 1911, Met 698749), devant une porte vitrée. Slide Artura (4) : Carrière avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/dou-autoportrait.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "titre": "What a self-portrait tells you based on {where the artist is looking}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/vandyck-autoportrait.jpg",
+   "en": {
+    "titre": "Over the shoulder",
+    "texte": "Van Dyck was about twenty-one when he painted this. He turns and catches your eye, like someone who knows he's good."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/fantin-autoportrait.jpg",
+   "en": {
+    "titre": "Away from you",
+    "texte": "Fantin-Latour painted himself in profile, half in shadow, looking somewhere else. It feels like a thought, not a pose."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/carriere-autoportrait.jpg",
+   "en": {
+    "titre": "Straight at you",
+    "texte": "Carrière painted his face coming out of a brown mist, eyes fixed on you, nothing to hide behind. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/hammershoi-autoportrait.jpg",
+   "en": {
+    "titre": "Half in the room",
+    "texte": "Hammershøi stands in front of a glass door, all greys, as if he's about to step out of his own painting."
+   }
+  }
+ ]
+}

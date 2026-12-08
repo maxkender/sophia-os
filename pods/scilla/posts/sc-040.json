@@ -1,0 +1,106 @@
+{
+ "id": "sc-040",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7706605242938346765",
+  "vues": 30300,
+  "publie_le": "2026-11-10",
+  "accroche": "(4 slides ; légende #survivalmode)"
+ },
+ "titre": {
+  "en": "What a painting tells you based on where the path goes"
+ },
+ "legendes": {
+  "en": "which path would you take? 🌳\n#art #paintings #arthistory #slowliving #landscape"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7079174176078089002"
+ },
+ "oeuvres": {
+  "images/oeuvres/renoir-louveciennes.jpg": {
+   "musee": "The Met",
+   "id": "437436",
+   "titre": "A Road in Louveciennes",
+   "artiste": "Auguste Renoir",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/437436"
+  },
+  "images/oeuvres/troyon-route-bois.jpg": {
+   "musee": "The Met",
+   "id": "437847",
+   "titre": "Road in the Woods",
+   "artiste": "Constant Troyon",
+   "date": "mid-1840s",
+   "url": "https://www.metmuseum.org/art/collection/search/437847"
+  },
+  "images/oeuvres/corot-allee.jpg": {
+   "musee": "The Met",
+   "id": "435975",
+   "titre": "A Lane through the Trees",
+   "artiste": "Camille Corot",
+   "date": "ca. 1870–73",
+   "url": "https://www.metmuseum.org/art/collection/search/435975"
+  },
+  "images/oeuvres/harpignies-chemin.jpg": {
+   "musee": "The Met",
+   "id": "459103",
+   "titre": "The Rocky Path in the Morvan (Chemin des roches dans le Morvan)",
+   "artiste": "Henri-Joseph Harpignies",
+   "date": "1869",
+   "url": "https://www.metmuseum.org/art/collection/search/459103"
+  },
+  "images/oeuvres/corot-dardagny.jpg": {
+   "musee": "The Met",
+   "id": "435987",
+   "titre": "A Village Street: Dardagny",
+   "artiste": "Camille Corot",
+   "date": "1852, 1857, or 1863",
+   "url": "https://www.metmuseum.org/art/collection/search/435987"
+  }
+ },
+ "notes": "Preuve : son post du 10/11 (30 k vues, 4 slides), listé par la boîte : ici la famille « What … based on … », où mène le chemin d'un tableau, jamais un mot sur le système nerveux ni une promesse. Couverture : Renoir, A Road in Louveciennes (ca. 1870, Met 437436). Faits (visibles) : Road in the Woods (Troyon, milieu des années 1840, Met 437847), une route droite sous les arbres, une silhouette qui marche ; A Lane through the Trees (Corot, ca. 1870–73, Met 435975) ; The Rocky Path in the Morvan (Harpignies, 1869, Met 459103) ; A Village Street: Dardagny (Corot, Met 435987), un escalier de bois, une femme sur le pas de la porte. Slide Artura (3, sur 5) : Corot (allée) avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/renoir-louveciennes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What a painting tells you based on {where the path goes}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/troyon-route-bois.jpg",
+   "en": {
+    "titre": "Straight ahead",
+    "texte": "A long road under tall trees and one person walking it. Troyon painted the kind of path you trust."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/corot-allee.jpg",
+   "en": {
+    "titre": "Toward the light",
+    "texte": "Corot made the lane dark and the end of it bright, so your eye walks there on its own. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/harpignies-chemin.jpg",
+   "en": {
+    "titre": "Over the rocks",
+    "texte": "A rough path through stones and trees, water somewhere below. Harpignies painted the long way round."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/corot-dardagny.jpg",
+   "en": {
+    "titre": "Into a village",
+    "texte": "A sunny street, a wooden staircase, a woman in a doorway. Corot painted a path that ends at someone's home."
+   }
+  }
+ ]
+}

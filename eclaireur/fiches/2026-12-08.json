@@ -1,0 +1,5135 @@
+{
+ "e42fe5f7-70ca-42e7-876e-f42290102267": {
+  "handle": "aaliyahwellness",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "gym girl, salle sombre, Pinterest"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "infographie",
+     "capture",
+     "stock"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Couverture en photo de fille à la salle (selfie miroir, corps sans visage net), intérieur en infographies d'anatomie des muscles et planches d'exercices dessinées, ou photos POV de salle avec texte. Dernière slide : main tenant un téléphone avec l'appli de macros."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif fine (TikTok)",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc ou noir",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Every part of your BACK matters (train them zone by zone)",
+    "modele": "« Every part of your [MUSCLE] matters (train them zone by zone) »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 5,
+    "max": 8
+   },
+   "cta": {
+    "slide": "Bonus tip : suivre ses macros / progressive overload (I use HealthMeter)",
+    "legende": null,
+    "placement_produit": "appli HealthMeter (suivi calories/macros) en dernière slide, téléphone en main"
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": true,
+   "resume": "Guides de musculation pour filles (zones d'un muscle, exercices dessinés) qui finissent toujours par un « Bonus tip » avec l'appli HealthMeter en main.",
+   "preuves": [
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715521781016153350",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7716241843905629460",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715930342024056085",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7716663573602225460",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715552822095351060",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715129721482136852",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715819503984151828",
+    "https://www.tiktok.com/@aaliyahwellness/photo/7715179901195685126"
+   ]
+  }
+ },
+ "cb4d0920-772b-47b1-b6a7-15c7e917736a": {
+  "handle": "aesthetico7647",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "paparazzi rétro, nocturne, masculin élégant"
+   },
+   "images": {
+    "types": [
+     "celebrite"
+    ],
+    "principal": "celebrite",
+    "detail": "Photos paparazzi de célébrités masculines (Keanu Reeves, Al Pacino, Brad Pitt, Pedro Pascal…), souvent années 90, la nuit en tenue élégante ; une photo plein cadre par slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune doré",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 signs a man is quietly confident",
+    "modele": "« [nombre] signs a man is quietly [qualité] »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Listes « signs a man is quietly … » en petit texte jaune posé sur des photos paparazzi rétro de célébrités masculines.",
+   "preuves": [
+    "https://www.tiktok.com/@aesthetico7647/photo/7695439978515516694",
+    "https://www.tiktok.com/@aesthetico7647/photo/7713305379660107047",
+    "https://www.tiktok.com/@aesthetico7647/photo/7704037612591254806",
+    "https://www.tiktok.com/@aesthetico7647/photo/7708143054565166358",
+    "https://www.tiktok.com/@aesthetico7647/photo/7706672887884827907",
+    "https://www.tiktok.com/@aesthetico7647/photo/7709956615201443105",
+    "https://www.tiktok.com/@aesthetico7647/photo/7701049341665922336",
+    "https://www.tiktok.com/@aesthetico7647/photo/7716226434943012135"
+   ]
+  }
+ },
+ "07220a79-a627-4869-9c93-ada177fb276b": {
+  "handle": "ang4lics0ul",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "sombre, chic, Pinterest, old money"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "collage"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest de filles brunes chics en noir (intérieurs tamisés, rues de Paris, nuit), souvent de dos ou visage partiel ; parfois des collages de 2 à 4 photos (aliments, mosaïques)."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc (parfois rouge ou jaune)",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou rouge",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "behaviours that make you look 10x more attractive:",
+    "modele": "« [behaviours / things] that make you look 10x more attractive »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 5,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Kodi AI en dernière slide (post 1, « ive been using the kodi ai app to become more articulate »)"
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": true,
+   "resume": "Listes de conseils glow-up / « plus attirante » en texte TikTok blanc ou rouge sur des photos Pinterest sombres de filles chics en noir, avec une appli glissée en dernier conseil.",
+   "preuves": [
+    "https://www.tiktok.com/@ang4lics0ul/photo/7695455750612684050",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7700318783029759284",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7709630036315294994",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7695468890050153736",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7705516625025453319",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7703284856834313490",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7715569173044317446",
+    "https://www.tiktok.com/@ang4lics0ul/photo/7715911205289856264"
+   ]
+  }
+ },
+ "d25c7379-07f0-4e51-8654-a2d4d9838770": {
+  "handle": "anngela830",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "aucun",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "cosy, journaling, Pinterest doux"
+   },
+   "images": {
+    "types": [
+     "collage",
+     "stock",
+     "vraie_photo"
+    ],
+    "principal": "collage",
+    "detail": "Fond blanc cassé façon page Canva avec arabesques grises, rubans ou étoiles, et petites photos Pinterest (bougies, carnets, lits, couchers de soleil) collées autour d'un texte dense."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif fine + un mot en script calligraphiée",
+     "taille": "grande",
+     "position": "haut",
+     "couleur": "noir",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine, sous-titres en gras",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "noir",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Cosas que puedes hacer en la primer semana de Diciembre",
+    "modele": "« [Cosas/Ideas/Actividades] que puedes hacer [moment] »"
+   },
+   "nb_slides": {
+    "mediane": 3,
+    "min": 2,
+    "max": 5
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 0.62,
+   "pub_probable": false,
+   "resume": "Listes douces d'activités et de journaling en espagnol, sur pages blanches Canva très denses en texte, ornées d'arabesques et de petites photos cosy façon Pinterest.",
+   "preuves": [
+    "https://www.tiktok.com/@anngela830/photo/7713764017478700296",
+    "https://www.tiktok.com/@anngela830/photo/7709269196298931464",
+    "https://www.tiktok.com/@anngela830/photo/7710005017368907026",
+    "https://www.tiktok.com/@anngela830/photo/7708262659145223442",
+    "https://www.tiktok.com/@anngela830/photo/7706674071412460807",
+    "https://www.tiktok.com/@anngela830/photo/7716030772250971400",
+    "https://www.tiktok.com/@anngela830/photo/7710853596576779527",
+    "https://www.tiktok.com/@anngela830/photo/7712220425274608948"
+   ]
+  }
+ },
+ "38f78a32-8f3e-4ab6-8e3b-b8a0eea49087": {
+  "handle": "arteenunminuto0",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-06-14"
+  }
+ },
+ "7fb60518-a001-4f24-8faf-7112df9c688f": {
+  "handle": "arthur.lct",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "oui",
+    "visages_dans_slides": "createur",
+    "genre": "homme",
+    "age": "18-25",
+    "ambiance": "fitness, nutrition, photos de plats claires"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "collage",
+     "capture"
+    ],
+    "principal": "collage",
+    "detail": "Slides en grilles 2x2 de photos de plats sur fond clair (vue de dessus), parfois un jeune homme blond torse nu (version sèche / version grasse) ; dernière slide : main tenant un téléphone qui scanne une assiette dans l'appli Micron."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "comparaison",
+   "serie": false,
+   "couverture": false,
+   "accroche": {
+    "exemple": "déconseillés avant l'entraînement",
+    "modele": "« [bons / mauvais] [glucides / protéines / aliments] » ou « [aliments] pour [objectif] »"
+   },
+   "nb_slides": {
+    "mediane": 5.5,
+    "min": 5,
+    "max": 9
+   },
+   "cta": {
+    "slide": "Faut traquer ce que tu manges pour avoir une bonne alimentation. Prends tes repas en photo avec une app (moi j'utilise Micron 👇)",
+    "legende": null,
+    "placement_produit": "appli Micron en dernière slide (scan d'un repas au téléphone)"
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": true,
+   "resume": "Grilles 2x2 de plats « bons / mauvais » ou « pour gagner du muscle / prendre du gras » avec un jeune homme sec vs gras, finies chaque fois par la même slide qui place l'appli Micron.",
+   "preuves": [
+    "https://www.tiktok.com/@arthur.lct/photo/7712960070757272871",
+    "https://www.tiktok.com/@arthur.lct/photo/7714073333045759265",
+    "https://www.tiktok.com/@arthur.lct/photo/7715928923233635617",
+    "https://www.tiktok.com/@arthur.lct/photo/7710735046583274785",
+    "https://www.tiktok.com/@arthur.lct/photo/7709585935284882720",
+    "https://www.tiktok.com/@arthur.lct/photo/7711474996299713824",
+    "https://www.tiktok.com/@arthur.lct/photo/7713713918144826657",
+    "https://www.tiktok.com/@arthur.lct/photo/7709959773541764384"
+   ]
+  }
+ },
+ "89efacaa-b409-4130-b1c1-2a6412823fa9": {
+  "handle": "arts_secret_garden",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "sombre, narratif, musée, mystère"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Un seul tableau ancien (XVe-XIXe s.) par post, découpé en gros plans de détails au format 4:5 ; la dernière slide montre le tableau entier sur fond noir avec titre japonais, titre original et nom du peintre."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse japonaise",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif grasse japonaise",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "histoire",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "彼女は、風呂場で男を刺した",
+    "modele": "« [personnage]は、[action choc]した »"
+   },
+   "nb_slides": {
+    "mediane": 15,
+    "min": 10,
+    "max": 19
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "Old Doll",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Un tableau ancien raconté comme un fait divers en japonais : une phrase courte et dramatique par détail zoomé, puis le tableau entier sur fond noir avec son titre entre 《》, et une longue explication historique en légende.",
+   "preuves": [
+    "https://www.tiktok.com/@arts_secret_garden/photo/7699011614846078229",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7700110471801867540",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7713631944562527508",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7715498753469205780",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7710886255537540404",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7715998698181905684",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7715027510479572244",
+    "https://www.tiktok.com/@arts_secret_garden/photo/7711405940951567623"
+   ]
+  }
+ },
+ "f340dc45-98f7-4a62-ae18-cfeb64b30e72": {
+  "handle": "arunnersmind",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "running girl, hiver, Pinterest"
+   },
+   "images": {
+    "types": [
+     "stock"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest de coureuses anonymes (selfies en courant, de dos, paysages d'hiver), une fille différente par slide. Aucune capture d'appli."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 ways to run longer without feeling like you're dying",
+    "modele": "« [nombre] ways to [objectif running] without [douleur] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 7,
+    "max": 7
+   },
+   "cta": {
+    "slide": "« [plainte entre guillemets] » this is exactly why i use RunBuddy… free on the app store",
+    "legende": "what's … ? 👇 (question aux commentaires) / save this",
+    "placement_produit": "appli RunBuddy en dernière slide (texte seul sur photo)"
+   },
+   "musique": "varie",
+   "regularite": 0.75,
+   "pub_probable": true,
+   "resume": "Listes de conseils running sur photos Pinterest de coureuses en hiver, chaque post finissant par la même slide « this is exactly why i use RunBuddy… free on the app store ».",
+   "preuves": [
+    "https://www.tiktok.com/@arunnersmind/photo/7716013012968148254",
+    "https://www.tiktok.com/@arunnersmind/photo/7713786527360273694",
+    "https://www.tiktok.com/@arunnersmind/photo/7714459511083371806",
+    "https://www.tiktok.com/@arunnersmind/photo/7714157687985982733",
+    "https://www.tiktok.com/@arunnersmind/photo/7716685798791286029",
+    "https://www.tiktok.com/@arunnersmind/photo/7714126785792855309",
+    "https://www.tiktok.com/@arunnersmind/photo/7716384114328243487",
+    "https://www.tiktok.com/@arunnersmind/photo/7715641950455581965"
+   ]
+  }
+ },
+ "8f2870f3-0498-4494-b0fb-3de1643fb72e": {
+  "handle": "become.max",
+  "fiche": {
+   "introuvable": true
+  }
+ },
+ "9e5cdaaa-3f29-42ed-b3fb-ac2032b44668": {
+  "handle": "bli_oforstorbar",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2024-01-25"
+  }
+ },
+ "5b77acef-26e0-4a82-af77-b3a1946e3fc5": {
+  "handle": "bonplancdi",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "conseils emploi, amateur, ciel bleu"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos de décor sans personne (ciel nuageux, végétation, tour Eiffel au loin, mur gris) servant de fond, avec un bandeau papier déchiré pour la phrase à dire."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "manuscrite + sans-serif arrondie",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune et blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "rouge et blanc, noir sur bandeau papier",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "autre: phrases à éviter / à dire plutôt",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 phrases qui peuvent te faire perdre des points en entretien",
+    "modele": "« [nombre] phrases qui peuvent te faire perdre des points en [situation] »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 8,
+    "max": 8
+   },
+   "cta": {
+    "slide": "Laquelle de ces phrases as-tu déjà prononcée en entretien ? … on ne juge pas",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "Do You See My Ghost",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Conseils d'entretien d'embauche en français : la phrase à éviter en rouge, l'explication en blanc, puis « À dire plutôt » sur un bandeau papier déchiré, sur des photos de décor.",
+   "preuves": [
+    "https://www.tiktok.com/@bonplancdi/photo/7696581314652228897"
+   ]
+  }
+ },
+ "a6db85b8-6d66-44f8-8244-bba5d1b5397d": {
+  "handle": "celonstudio",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "niche, chic masculin, tons chauds"
+   },
+   "images": {
+    "types": [
+     "celebrite",
+     "stock"
+    ],
+    "principal": "stock",
+    "detail": "Couverture souvent en portrait noir et blanc d'une célébrité masculine (DiCaprio, McConaughey, Bourdain…), puis une photo Pinterest par objet ou habitude (vêtements, montres, sneakers, accessoires de luxe, intérieurs)."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne (parfois serif)",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "jaune",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "jaune",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Things i consider extremely Chic.",
+    "modele": "« Things I consider [extremely / incredibly / wickedly] [Chic / Niche / Cool] »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 8,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": "check out @[marque] @[marque]",
+    "placement_produit": "marques citées en légende à chaque post (@NonDemain, @AzuraGems, @Nobility Boutique, @nordic rêverie)"
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": true,
+   "resume": "Moodboards masculins « Things I consider extremely Chic » : une célébrité en noir et blanc en couverture, puis un objet ou une habitude de luxe par slide avec une courte légende jaune, et deux marques citées en légende.",
+   "preuves": [
+    "https://www.tiktok.com/@celonstudio/photo/7709135818366979350",
+    "https://www.tiktok.com/@celonstudio/photo/7711724665617616150",
+    "https://www.tiktok.com/@celonstudio/photo/7709068360989953302",
+    "https://www.tiktok.com/@celonstudio/photo/7709868762442353942",
+    "https://www.tiktok.com/@celonstudio/photo/7709122126841662742",
+    "https://www.tiktok.com/@celonstudio/photo/7708754741626408214",
+    "https://www.tiktok.com/@celonstudio/photo/7710746945211469078",
+    "https://www.tiktok.com/@celonstudio/photo/7710218912612224278"
+   ]
+  }
+ },
+ "0a26bceb-53f0-4179-9f91-ecd5166612fd": {
+  "handle": "charles.chad7",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, gym, physique veineux"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "vraie_photo",
+     "celebrite"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest d'hommes très secs et veineux, souvent cagoulés ou visage caché, en salle sombre ou miroir de salle de bain, gros plans d'avant-bras ; la fin montre parfois des roses dans une poubelle."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "tier_list",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "J'ai perdu 3 ANS de SALLE pour ne pas savoir ces 6 choses...",
+    "modele": "« [Top N / Classement] des [exos/programmes] pour [résultat] en MAJUSCULES… »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 6,
+    "max": 9
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Ora (scan d'alimentation) en dernière slide « Bonus » du post 7"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Conseils muscu en français notés de -1/10 à 10/10 sur photos sombres d'hommes cagoulés et veineux, slide 2 « fais-moi confiance, je m'y connais » avec un avant/après de débutant.",
+   "preuves": [
+    "https://www.tiktok.com/@charles.chad7/photo/7701747206654627104",
+    "https://www.tiktok.com/@charles.chad7/photo/7710556214056242465",
+    "https://www.tiktok.com/@charles.chad7/photo/7712806633356725543",
+    "https://www.tiktok.com/@charles.chad7/photo/7713919418228591911",
+    "https://www.tiktok.com/@charles.chad7/photo/7706889047616081184",
+    "https://www.tiktok.com/@charles.chad7/photo/7710917279919131937",
+    "https://www.tiktok.com/@charles.chad7/photo/7707260462592724257",
+    "https://www.tiktok.com/@charles.chad7/photo/7711348887163800865"
+   ]
+  }
+ },
+ "039e24ca-a85f-4030-b254-e66357cd0c5e": {
+  "handle": "corporategirli",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "corporate chic, sombre, Pinterest"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos type Pinterest de bureau : selfie miroir d'ascenseur d'une femme en tenue de bureau (visage caché par le téléphone) en couverture, puis talons, bureaux, ordinateurs, couloirs dans une lumière sombre."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "i spent 7 years at deloitte. heres what actually matters:",
+    "modele": "« i [expérience en entreprise]. here's what actually matters: » / « [nombre] corporate [habits / hacks] that … »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 5,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Kodi AI glissée dans un conseil sur l'art de parler en public (avant-dernière ou dernière slide)"
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": true,
+   "resume": "Conseils de survie en entreprise en petit texte jaune pâle sur des photos sombres de bureau, couverture en selfie miroir d'ascenseur, avec l'appli Kodi AI glissée comme conseil de prise de parole.",
+   "preuves": [
+    "https://www.tiktok.com/@corporategirli/photo/7708925266524966145",
+    "https://www.tiktok.com/@corporategirli/photo/7701528262316395777",
+    "https://www.tiktok.com/@corporategirli/photo/7702607465086569734",
+    "https://www.tiktok.com/@corporategirli/photo/7706671925224869126",
+    "https://www.tiktok.com/@corporategirli/photo/7707470971959020852",
+    "https://www.tiktok.com/@corporategirli/photo/7712615207553469697",
+    "https://www.tiktok.com/@corporategirli/photo/7711566637517851905",
+    "https://www.tiktok.com/@corporategirli/photo/7714480718562249990"
+   ]
+  }
+ },
+ "90b975ba-6c95-4ddc-9607-1cdc4a7d8319": {
+  "handle": "crushedethereal",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "sombre, film, Pinterest, paix intérieure"
+   },
+   "images": {
+    "types": [
+     "celebrite",
+     "vraie_photo",
+     "dessin"
+    ],
+    "principal": "celebrite",
+    "detail": "Photos sombres au grain argentique de jeunes femmes brunes (beaucoup de célébrités années 2000 type Jessica Alba, idoles asiatiques, photos Pinterest), souvent la même photo répétée sur tout le post ; parfois une illustration."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "crème / jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "crème / jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "How to stop overthinking everything & finally feel at peace.",
+    "modele": "« How to stop [comportement] » / « [nombre] things you need to stop [action] »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 5,
+    "max": 6
+   },
+   "cta": {
+    "slide": "Ebook « How to Truly Become Unbothered » : lien en bio ou DM « learn »",
+    "legende": "Get a copy of ebook link in bio",
+    "placement_produit": "propre ebook « How to Truly Become Unbothered » en dernière slide (texte blanc sur pavés marron)"
+   },
+   "musique": "varie",
+   "regularite": 0.38,
+   "pub_probable": false,
+   "resume": "Conseils de paix intérieure pour filles en paragraphes crème sur photos sombres de brunes (souvent des célébrités), avec une dernière slide en pavés marron qui vend l'ebook maison « How to Truly Become Unbothered ».",
+   "preuves": [
+    "https://www.tiktok.com/@crushedethereal/photo/7695007262787652878",
+    "https://www.tiktok.com/@crushedethereal/photo/7696216486699945230",
+    "https://www.tiktok.com/@crushedethereal/photo/7695824382517644557",
+    "https://www.tiktok.com/@crushedethereal/photo/7700680974618676493",
+    "https://www.tiktok.com/@crushedethereal/photo/7700198396182777101",
+    "https://www.tiktok.com/@crushedethereal/photo/7701133418926443790",
+    "https://www.tiktok.com/@crushedethereal/photo/7697675981972131086",
+    "https://www.tiktok.com/@crushedethereal/photo/7699272393478393101"
+   ]
+  }
+ },
+ "4131a9f8-cfd0-4036-9060-bd0cba30b12b": {
+  "handle": "daily.geez",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-06-25"
+  }
+ },
+ "12273358-9154-4be8-9cc0-132a07b50617": {
+  "handle": "dailytoolswithsam",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "salle sombre, motivation virile, manga"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "dessin"
+    ],
+    "principal": "stock",
+    "detail": "Photos sombres de salle de sport (gars de dos ou capuche, POV jambes), assiettes protéinées tenues en main, puis une case de manga (Berserk, Vagabond) en dernière slide. Mêmes photos réutilisées d'un post à l'autre."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Ways to improve yourself",
+    "modele": "« Ways to [improve/change/better] yourself »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Listes minimalistes « Ways to improve yourself » en 2-3 mots par slide sur photos sombres de salle et d'assiettes, qui finissent sur une case de manga « Love yourself ».",
+   "preuves": [
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7704011444022463766",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7702556663303245078",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7709971579601440022",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7702935707647528214",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7704809735198952726",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7703304978030415126",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7701004075831266582",
+    "https://www.tiktok.com/@dailytoolswithsam/photo/7707010796693245206"
+   ]
+  }
+ },
+ "b5609762-853b-4b66-9040-930d97ef66d0": {
+  "handle": "deareyna",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "sombre, calme, quiet life asiatique"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "celebrite"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos très sombres et désaturées, style Pinterest : silhouettes de filles de dos ou sans visage net, chambres dans la pénombre, objets (tasse, porte-clés peluche, écouteurs) ; un post reprend des images d'une actrice de série chinoise."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "— how to become a calm person",
+    "modele": "« — how to [devenir / faire quelque chose] »"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 5,
+    "max": 16
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": false,
+   "resume": "Guides self-improvement « — how to … » en petit texte blanc minuscule centré sur des photos très sombres et désaturées, parfois avec un mot japonais en titre de point.",
+   "preuves": [
+    "https://www.tiktok.com/@deareyna/photo/7696566948896967969",
+    "https://www.tiktok.com/@deareyna/photo/7705402812573781281",
+    "https://www.tiktok.com/@deareyna/photo/7708332519443139873",
+    "https://www.tiktok.com/@deareyna/photo/7695330544497839392",
+    "https://www.tiktok.com/@deareyna/photo/7700288458811526432",
+    "https://www.tiktok.com/@deareyna/photo/7696197440315215136",
+    "https://www.tiktok.com/@deareyna/photo/7697587484296842529",
+    "https://www.tiktok.com/@deareyna/photo/7700538156818386208"
+   ]
+  }
+ },
+ "09dab173-dda5-41a8-8cd7-bd67c486bc06": {
+  "handle": "deeppsychology8",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "gris, brumeux, intellectuel, mélancolique"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "texte_seul",
+     "capture"
+    ],
+    "principal": "texte_seul",
+    "detail": "Couverture : un homme en costume de dos dans un champ brumeux (ou photo noir et blanc) ; intérieur : fond gris granuleux uni avec des blocs de texte, et une capture d'un résultat de test de QI « IQ 140 » en dernière slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc (ou noir sur fond blanc)",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "noir sur blanc ou blanc sur noir",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "comparaison",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "How Different IQ Ranges Think About Death",
+    "modele": "« How Different IQ Ranges [Think About / Interpret / Debate] [sujet] »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 4,
+    "max": 10
+   },
+   "cta": {
+    "slide": "IQ test at institute of intelligence link in bio",
+    "legende": null,
+    "placement_produit": "test de QI (institute of intelligence) : « IQ test link in bio » en couverture et capture du résultat IQ 140 en dernière slide"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Comparaisons « comment chaque niveau de QI pense à [la mort, le temps, l'univers] » en blocs de texte sur fond gris brumeux, qui mènent à un test de QI en lien en bio.",
+   "preuves": [
+    "https://www.tiktok.com/@deeppsychology8/photo/7713479357825617153",
+    "https://www.tiktok.com/@deeppsychology8/photo/7715875064138206471",
+    "https://www.tiktok.com/@deeppsychology8/photo/7715856605908159750",
+    "https://www.tiktok.com/@deeppsychology8/photo/7715919205110926600",
+    "https://www.tiktok.com/@deeppsychology8/photo/7716491678768434450",
+    "https://www.tiktok.com/@deeppsychology8/photo/7715852276845382920",
+    "https://www.tiktok.com/@deeppsychology8/photo/7716077094463130888",
+    "https://www.tiktok.com/@deeppsychology8/photo/7716595124339264776"
+   ]
+  }
+ },
+ "7b21ca91-b7b4-48cc-833a-401e0b2a9b22": {
+  "handle": "destinadesa",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "introspectif, cinématographique, self-improvement"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "celebrite",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Format paysage : une même image d'ambiance (brume, silhouette lumineuse, photo d'art saturée ou plan de film) reprise sur toutes les slides avec le texte posé dessus ; un post en captures de vidéos YouTube."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse",
+     "taille": "grande",
+     "position": "centre",
+     "couleur": "blanc ou noir selon le fond",
+     "contour_fond": "aucun",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif, intertitre gras + paragraphe",
+     "taille": "petite",
+     "position": "haut",
+     "couleur": "blanc ou noir selon le fond",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "HOW TO BECOME DANGEROUSLY UNBOTHERED:",
+    "modele": "« HOW TO [BECOME/BE] [adverbe] [qualité] : »"
+   },
+   "nb_slides": {
+    "mediane": 9,
+    "min": 6,
+    "max": 11
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.88,
+   "pub_probable": false,
+   "resume": "Guides « HOW TO… » de développement personnel en anglais, en slides paysage où une seule image cinématographique sert de fond à des paragraphes en minuscules.",
+   "preuves": [
+    "https://www.tiktok.com/@destinadesa/photo/7697204011069443361",
+    "https://www.tiktok.com/@destinadesa/photo/7697941229245386017",
+    "https://www.tiktok.com/@destinadesa/photo/7698317620612746528",
+    "https://www.tiktok.com/@destinadesa/photo/7696846397835889953",
+    "https://www.tiktok.com/@destinadesa/photo/7700162185791540512",
+    "https://www.tiktok.com/@destinadesa/photo/7702785361205841185",
+    "https://www.tiktok.com/@destinadesa/photo/7698741224013860129",
+    "https://www.tiktok.com/@destinadesa/photo/7699116431115341089"
+   ]
+  }
+ },
+ "65eed493-faaf-46df-9bc1-b5c7a0cb89e7": {
+  "handle": "deviens_indestructible",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2024-01-25"
+  }
+ },
+ "51697ad1-441b-42c2-891c-b912a5d45698": {
+  "handle": "disiplin.you",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "noir et blanc, discipline virile"
+   },
+   "images": {
+    "types": [
+     "celebrite",
+     "vraie_photo"
+    ],
+    "principal": "celebrite",
+    "detail": "Photos sombres ou noir et blanc de figures de la discipline (David Goggins en couverture presque toujours, boxeurs, Kobe Bryant, Ronaldo, Keanu Reeves, Khabib) ; format carré ou 3:4."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "TEMBELLİĞİ ÖLDÜRECEK 5 ALIŞKANLIK (Not al ve uygula)",
+    "modele": "« [nombre] [alışkanlık / kural / şey / beceri] … » (ex. « BU 4 ŞEYİ ASLA YAPMA »)"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 5,
+    "max": 10
+   },
+   "cta": {
+    "slide": null,
+    "legende": "question aux abonnés : « hangisini … yorumlara yaz »",
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.88,
+   "pub_probable": false,
+   "resume": "Listes de règles de discipline en turc, texte blanc centré sur des photos noir et blanc de célébrités, avec presque toujours le même portrait sombre de David Goggins en couverture.",
+   "preuves": [
+    "https://www.tiktok.com/@disiplin.you/photo/7710967761857531156",
+    "https://www.tiktok.com/@disiplin.you/photo/7715790834972560660",
+    "https://www.tiktok.com/@disiplin.you/photo/7708504681416346900",
+    "https://www.tiktok.com/@disiplin.you/photo/7711706851360263444",
+    "https://www.tiktok.com/@disiplin.you/photo/7710225871742749973",
+    "https://www.tiktok.com/@disiplin.you/photo/7708742825868889364",
+    "https://www.tiktok.com/@disiplin.you/photo/7716134021083729173",
+    "https://www.tiktok.com/@disiplin.you/photo/7716569435926154517"
+   ]
+  }
+ },
+ "5cdaf3b8-bf75-43d9-b3e1-ec9ebfc73578": {
+  "handle": "ellionrevision",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-10-06"
+  }
+ },
+ "684c11ea-4b3f-4e3d-9510-e57d52da0276": {
+  "handle": "emmaproductivity_",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "Pinterest, tamisé, chic, glow up"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos Pinterest de filles élégantes dans des intérieurs tamisés (miroir, livre, canapé, lumière chaude), cadrages variés et formats d'image mélangés ; la dernière slide ajoute parfois une carte App Store d'appli."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc ou jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "potentially unethical ways become the most attractive girl in every room",
+    "modele": "« [nombre] subtle signs people find you [adjectif] attractive »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 5,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Actualize (Daily Microlearning) en dernière slide, carte App Store avec « an app I love for this » / « Tip: I love using this app »"
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": true,
+   "resume": "Listes « signes que tu es attirante / comportements qui te rendent attirante » en texte blanc-jaune sur photos Pinterest tamisées de filles, avec l'appli Actualize glissée en conseil sur la dernière slide.",
+   "preuves": [
+    "https://www.tiktok.com/@emmaproductivity_/photo/7708357016405740822",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7710988844492950806",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7713308833329777942",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7707240787351735574",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7716834713201036566",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7715816176248442115",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7709120399816035606",
+    "https://www.tiktok.com/@emmaproductivity_/photo/7708723870575987990"
+   ]
+  }
+ },
+ "635e6a2f-409f-43ae-a093-0b8089526666": {
+  "handle": "encantre",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "histoire royale, sombre, musée"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art",
+     "vraie_photo"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Couverture en gros plan plein cadre d'un portrait peint de princesse ou impératrice (XIXe), puis portraits et photos d'époque encadrés au centre d'un fond brun foncé, avec détails recadrés du tableau. Dernière slide : portrait plein cadre de la prochaine femme."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse",
+     "taille": "petite",
+     "position": "bas",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif grasse",
+     "taille": "petite",
+     "position": "bas",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "histoire",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Sie war Sisis Schwiegermutter. Am Hof nannte man sie den einzigen Mann.",
+    "modele": "« [Lien avec Sisi / fait choc]. [Détail intrigant sur sa vie]. »"
+   },
+   "nb_slides": {
+    "mediane": 12,
+    "min": 12,
+    "max": 12
+   },
+   "cta": {
+    "slide": "Teaser de la prochaine royale + « Folg mir, dann verpasst du sie nicht. »",
+    "legende": "Wie … endete, steht im Karussell.",
+    "placement_produit": null
+   },
+   "musique": "La Maritza",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Vies de princesses et impératrices du XIXe (cercle de Sisi et des Habsbourg) racontées sur 12 slides de portraits peints encadrés sur fond brun, chaque post teasant la femme suivante.",
+   "preuves": [
+    "https://www.tiktok.com/@encantre/photo/7714385636454665505",
+    "https://www.tiktok.com/@encantre/photo/7713652369837395239",
+    "https://www.tiktok.com/@encantre/photo/7714014909528280353",
+    "https://www.tiktok.com/@encantre/photo/7710315103966547232",
+    "https://www.tiktok.com/@encantre/photo/7712540728500571425",
+    "https://www.tiktok.com/@encantre/photo/7709984846151437600",
+    "https://www.tiktok.com/@encantre/photo/7714778083839986977",
+    "https://www.tiktok.com/@encantre/photo/7712170602156526887"
+   ]
+  }
+ },
+ "d1262d9b-484d-42f6-9302-5ce8c37b9768": {
+  "handle": "everythinginmind0",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "cinématographique, chaud, nostalgique, mélancolique"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos format paysage d'allure cinéma, lumière chaude orange ou nocturne (rues européennes, intérieurs tamisés, couchers de soleil, couples âgés, musées), personnes anonymes souvent de dos ou au loin."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Things I genuinely never want to experience",
+    "modele": "« things you should [never / at least once] … » / « the concept of … »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 10
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 0.62,
+   "pub_probable": false,
+   "resume": "Listes émotionnelles et nostalgiques (« things you should never take for granted », « the concept of… ») en petit texte blanc sur des photos paysage cinématographiques à lumière chaude, sans légende.",
+   "preuves": [
+    "https://www.tiktok.com/@everythinginmind0/photo/7710549086167944480",
+    "https://www.tiktok.com/@everythinginmind0/photo/7708350236019739936",
+    "https://www.tiktok.com/@everythinginmind0/photo/7710332691819875617",
+    "https://www.tiktok.com/@everythinginmind0/photo/7705780596101926176",
+    "https://www.tiktok.com/@everythinginmind0/photo/7702736022475525408",
+    "https://www.tiktok.com/@everythinginmind0/photo/7702733303094316320",
+    "https://www.tiktok.com/@everythinginmind0/photo/7710571739503152416",
+    "https://www.tiktok.com/@everythinginmind0/photo/7709487744736709921"
+   ]
+  }
+ },
+ "ffd39222-209c-4d48-87d4-5d75d0a9f0d8": {
+  "handle": "fraserparkinson0",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "oui",
+    "visages_dans_slides": "createur",
+    "genre": "homme",
+    "age": "18-25",
+    "ambiance": "vécu, brut, selfies, ADHD relatable"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "texte_seul"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos perso au téléphone du créateur (selfies, visage coupé, rue, chambre, ascenseur), souvent la même photo répétée sur toutes les slides d'un post ; parfois un simple fond uni avec une question."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou jaune",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 hills to die on (unmedicated ADHD edition)",
+    "modele": "« [nombre] [hills to die on / ADHD tips i'd k*ll to tell my 18 year old self] »"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 1,
+    "max": 12
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Tweep (rappels) en dernière slide du post 2, marqué « #ad » / « this is an ad »"
+   },
+   "musique": "son original",
+   "regularite": 0.0,
+   "pub_probable": true,
+   "resume": "Un jeune homme qui parle de son TDAH en minuscules sur ses propres photos de téléphone, avec des listes relatables ou des conseils et parfois une appli placée en dernière slide.",
+   "preuves": [
+    "https://www.tiktok.com/@fraserparkinson0/photo/7699832504068640002",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7699483468140530966",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7705452028255931670",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7712866939499990294",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7710647818343468291",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7709915252565183746",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7706582495000677654",
+    "https://www.tiktok.com/@fraserparkinson0/photo/7705155997622488342"
+   ]
+  }
+ },
+ "64da4c3f-264f-4e32-922b-fbfa7353877b": {
+  "handle": "frontline.history1",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "archives noir et blanc, curiosités"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "dessin",
+     "photo_ia",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos d'archives historiques noir et blanc ou sépia avec une légende courte et sa date ; pour les dinosaures, illustrations paléo et rendus 3D. Fin quasi fixe sur la photo d'Einstein « Follow for more »."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "faits",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Historical photos that will change your perspective",
+    "modele": "« [Historical photos / Scary dinosaur facts] that will [change your perspective / make you lose your mind]… »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 7,
+    "max": 10
+   },
+   "cta": {
+    "slide": "Follow for more / If this interested you, I post daily slideshows and facts, follow to learn something new",
+    "legende": null,
+    "placement_produit": "appli EcoGPT en dernière slide du post marqué [AD]"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Photos historiques étonnantes et faits sur les dinosaures en anglais, légende blanche TikTok sur chaque image, et toujours la même slide finale Einstein « Follow for more ».",
+   "preuves": [
+    "https://www.tiktok.com/@frontline.history1/photo/7710835397726653727",
+    "https://www.tiktok.com/@frontline.history1/photo/7711343313596501262",
+    "https://www.tiktok.com/@frontline.history1/photo/7715287294600613150",
+    "https://www.tiktok.com/@frontline.history1/photo/7713063622611586318",
+    "https://www.tiktok.com/@frontline.history1/photo/7702642036742163743",
+    "https://www.tiktok.com/@frontline.history1/photo/7712989439760387359",
+    "https://www.tiktok.com/@frontline.history1/photo/7705194263398616350",
+    "https://www.tiktok.com/@frontline.history1/photo/7713377378017217823"
+   ]
+  }
+ },
+ "a35a6c3d-e856-4566-a6bd-c464e7a6c8e4": {
+  "handle": "geez.media3",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-07-19"
+  }
+ },
+ "7e056952-712a-465b-8206-4367ba233aa5": {
+  "handle": "gilmoreobssesed",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "Rory Gilmore, studieuse, chaleureuse"
+   },
+   "images": {
+    "types": [
+     "celebrite",
+     "vraie_photo"
+    ],
+    "principal": "celebrite",
+    "detail": "Captures de séries (surtout Rory Gilmore de Gilmore Girls, aussi Serena, Padmé, Jessica Alba) et photos Pinterest de filles qui étudient ou lisent, format carré ou 3:4."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Synonyms for words, to avoid repetition in writing",
+    "modele": "« Synonyms for words … » / « How to become [the girl / student] who … »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 8
+   },
+   "cta": {
+    "slide": "Follow for more daily videos like these!",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": false,
+   "resume": "Listes de vocabulaire anglais et de conseils de « fille studieuse » en texte blanc centré orné de petits kaomojis (୨ৎ, ☕, 🎀), sur des captures de Rory Gilmore, finies par « Follow for more daily videos ».",
+   "preuves": [
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7708414217208057110",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7710664641973652758",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7709168782169738518",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7706176680787709206",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7708783758564019478",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7705867258794347798",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7702870526997417238",
+    "https://www.tiktok.com/@gilmoreobssesed/photo/7703243535377550614"
+   ]
+  }
+ },
+ "6a6d1ea0-7b44-4c39-8f84-b275fc18428b": {
+  "handle": "giulia.lomb1",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-09-06"
+  }
+ },
+ "baba8d33-79b2-447e-ae32-f0fe362e1423": {
+  "handle": "glacis1",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "dramatique, culture, musée"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Un tableau célèbre (ici La Mort de Socrate de David) découpé en gros plans de détails ; la dernière slide est un appel à s'abonner avec le logo « G » et une main qui clique sur fond flouté."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse (type Open Sans Bold)",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif grasse (type Open Sans Bold)",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "histoire",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Dans quelques minutes il sera mort.",
+    "modele": "« Dans quelques minutes [il/elle] sera [sort dramatique]. »"
+   },
+   "nb_slides": {
+    "mediane": 10,
+    "min": 10,
+    "max": 10
+   },
+   "cta": {
+    "slide": "Abonne-toi pour découvrir d'autres peintres (logo G + main qui clique)",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "Chopin: Nocturne No. 20 in C-Sharp Minor, KK IVa/16",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Un tableau raconté en phrases courtes et dramatiques sur ses détails zoomés, avec une chute en question-réponse, et une fin « Abonne-toi pour découvrir d'autres peintres » avec le logo G.",
+   "preuves": [
+    "https://www.tiktok.com/@glacis1/photo/7700206752490442006"
+   ]
+  }
+ },
+ "71169fc8-eb5b-4570-bace-fb2e26585dbc": {
+  "handle": "grudgeshate",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "sombre, mélancolique, aesthetic asiatique"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "collage"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest sombres et granuleuses de filles aux cheveux noirs (visage caché, de profil, de dos), couverture en collage de 3 photos. Texte en petit paragraphe sur la photo."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "serif élégante",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "things that are better left unsaid",
+    "modele": "« things that are better [X] »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Liste numérotée « ୨ৎ 01 — … » de conseils de vie en petits paragraphes sur photos sombres de filles aesthetic, avec symboles décoratifs.",
+   "preuves": [
+    "https://www.tiktok.com/@grudgeshate/photo/7699680190888250631"
+   ]
+  }
+ },
+ "2d9bf6c2-32fa-4847-8f5f-1ddf4acb7a0f": {
+  "handle": "healthy_with_emma6",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "wellness, clean girl, Pinterest"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "texte_seul"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Deux formats : photos Pinterest plein cadre (filles « clean girl » en couverture, rue parisienne, métro face à la tour Eiffel, café, bol healthy), ou slides façon notes sur fond blanc avec une petite photo de fille à côté du texte."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic / sans-serif fine sur fond blanc",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "blanc ou noir",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "sans-serif fine façon notes",
+     "taille": "petite",
+     "position": "haut",
+     "couleur": "noir ou blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "6 habitudes wellness qui font leurs effets au bout d'une semaine",
+    "modele": "« [nombre] habitudes [wellness/healthy] qui … (validées par la science) » / « ces habitudes que j'ai volées aux filles toujours parfaites »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 7
+   },
+   "cta": {
+    "slide": "enregistre pour pas oublier :) abonne toi pour voir la suite <3",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": false,
+   "resume": "Listes d'habitudes wellness en français pour filles, soit en texte TikTok sur photos Pinterest, soit façon notes sur fond blanc avec titres soulignés, photo à côté et mention « (validées par la science) ».",
+   "preuves": [
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7695261782952185120",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7697144584186465569",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7698635890658151712",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7699770287994195232",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7699780066053606689",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7698622776617323808",
+    "https://www.tiktok.com/@healthy_with_emma6/photo/7698619728771681568"
+   ]
+  }
+ },
+ "fb264beb-85be-4601-8a40-ade11ce9f3a8": {
+  "handle": "heathywithsara",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "Pinterest, doux, féminin, glow-up"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest de jeunes femmes (selfies miroir, cafés, intérieurs chauds, nature), une par slide ; parfois des ciels et champs en fond, et une capture de l'appli Ora dans la slide du conseil nutrition."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou crème",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc ou crème",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "des comportements qui te rendent 10x plus attirant",
+    "modele": "« [des comportements / hobbies / signes] qui [te rendent 10x plus attirante / ont rendu mon copain obsédé par moi] »"
+   },
+   "nb_slides": {
+    "mediane": 5.5,
+    "min": 5,
+    "max": 9
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Ora (scan de calories) glissée en conseil de dernière slide (posts 1 et 4), avec sa capture"
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": true,
+   "resume": "Listes glow-up et attirance en français, en minuscules blanches sur des photos Pinterest de filles, avec l'appli Ora glissée comme dernier conseil.",
+   "preuves": [
+    "https://www.tiktok.com/@heathywithsara/photo/7706938020359900448",
+    "https://www.tiktok.com/@heathywithsara/photo/7708349827691629856",
+    "https://www.tiktok.com/@heathywithsara/photo/7710279881883454753",
+    "https://www.tiktok.com/@heathywithsara/photo/7711452794368167200",
+    "https://www.tiktok.com/@heathywithsara/photo/7710589824654167328",
+    "https://www.tiktok.com/@heathywithsara/photo/7712152912096447777",
+    "https://www.tiktok.com/@heathywithsara/photo/7711013973797244192",
+    "https://www.tiktok.com/@heathywithsara/photo/7709837591595568416"
+   ]
+  }
+ },
+ "8b8e5fb3-6138-46b9-bd3d-cfa287434c1c": {
+  "handle": "histoiresansfiltre7",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "histoire, tableaux, faits choquants"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art",
+     "vraie_photo"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Tableaux et portraits historiques (rois, Vikings, Moyen-Âge, gravures) ou photos d'archives et de lieux, plein cadre, avec le texte en bulles blanches au centre."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "serif grasse (TikTok serif)",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "noir",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "serif grasse (TikTok serif)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "noir",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "faits",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Les habitudes les plus dégoûtantes des rois 🤢",
+    "modele": "« Les [choses/habitudes] les plus [dégoûtantes] [des X] 🤢 » ou « [X] : [N] faits que l'école ne t'a jamais racontés 👇 »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 7
+   },
+   "cta": {
+    "slide": "Question en dernière slide : « Quelle … te choque le plus ? Dis-le en commentaire 👇 »",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.75,
+   "pub_probable": false,
+   "resume": "Faits historiques sombres ou dégoûtants en français, posés en bulles blanches à police serif sur des tableaux d'époque, avec une question en commentaire pour finir.",
+   "preuves": [
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7713368241237757223",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7710051178737962272",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7714120738529234209",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7707076780389092641",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7715544628275023143",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7715270481179331873",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7715639270366629153",
+    "https://www.tiktok.com/@histoiresansfiltre7/photo/7715545715707006241"
+   ]
+  }
+ },
+ "1d62b59b-683f-4d1f-9ebb-8d2579f3af54": {
+  "handle": "icedlattebrunette",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-09-15"
+  }
+ },
+ "c2c35006-eed2-48cb-bef4-f0cb2474a74d": {
+  "handle": "iheartliver",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-10-04"
+  }
+ },
+ "a4a5700b-cc60-4b77-af68-501288ff72d2": {
+  "handle": "ireneee.27",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "oui",
+    "visages_dans_slides": "createur",
+    "genre": "femme",
+    "age": "18-25",
+    "ambiance": "fitness, perte de poids, intime"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Selfies miroir à la salle d'une jeune femme blonde, photos de repas et de salle sombre ; pour les histoires, selfies en couple, en larmes et une fausse capture de message WhatsApp de rupture."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune-orange",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Así es como hice para perder +13kg en 4 meses:",
+    "modele": "« Así es como hice para perder +[X]kg en [Y] meses: » / « Todo lo que como en un día para … »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 10
+   },
+   "cta": {
+    "slide": "Todas las recetas las saco de esta app, que me da un plan personalizado para mí 😌 (carte d'appli NutriKado)",
+    "legende": "« ¿Tú qué habrías dicho? te leo en comentarios »",
+    "placement_produit": "appli NutriKado en dernière slide (carte App Store sur une photo de repas)"
+   },
+   "musique": "son original",
+   "regularite": 0.0,
+   "pub_probable": true,
+   "resume": "Une jeune femme blonde raconte sa perte de poids en espagnol (conseils numérotés, journée de repas, rupture par WhatsApp) en texte jaune contouré sur ses selfies de salle, avec l'appli NutriKado en fin de post.",
+   "preuves": [
+    "https://www.tiktok.com/@ireneee.27/photo/7711043223770238231",
+    "https://www.tiktok.com/@ireneee.27/photo/7707602448969387286",
+    "https://www.tiktok.com/@ireneee.27/photo/7708758734507494678",
+    "https://www.tiktok.com/@ireneee.27/photo/7708321150836788502",
+    "https://www.tiktok.com/@ireneee.27/photo/7706468289022627094",
+    "https://www.tiktok.com/@ireneee.27/photo/7709865186240302358",
+    "https://www.tiktok.com/@ireneee.27/photo/7710588140926356758",
+    "https://www.tiktok.com/@ireneee.27/photo/7709130862754843926"
+   ]
+  }
+ },
+ "91c8c67e-c297-4033-aa0b-d1921764c583": {
+  "handle": "jade.fit",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "fit girl, salle de sport, recettes healthy"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Couverture = selfie miroir ou photo d'une fille blonde fit à la salle ; puis photos en plongée d'un plat en verre où l'on ajoute les ingrédients un par un ; la dernière slide pose la capture de l'appli Countr (calories et macros) sur le plat fini."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "recette",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Dessert protéiné FACILE pour perdre du ventre sans frustration :",
+    "modele": "« [Plat] protéiné pour PERDRE du ventre SANS [privation] : »"
+   },
+   "nb_slides": {
+    "mediane": 9,
+    "min": 8,
+    "max": 9
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Countr (IA de suivi calories) en dernière slide : « Tracké avec Countr IA : X kcal, Y g de protéines »"
+   },
+   "musique": "varie",
+   "regularite": 1.0,
+   "pub_probable": true,
+   "resume": "Recettes protéinées minceur en français : une fit girl en couverture avec un mot en MAJUSCULES, les ingrédients ajoutés un par un dans un plat en verre, et la capture de l'appli Countr avec les macros en dernière slide.",
+   "preuves": [
+    "https://www.tiktok.com/@jade.fit/photo/7715493673420541206",
+    "https://www.tiktok.com/@jade.fit/photo/7715050289866312982",
+    "https://www.tiktok.com/@jade.fit/photo/7711844556421090582",
+    "https://www.tiktok.com/@jade.fit/photo/7715134323640306966",
+    "https://www.tiktok.com/@jade.fit/photo/7710700036820045078",
+    "https://www.tiktok.com/@jade.fit/photo/7710958961670786326",
+    "https://www.tiktok.com/@jade.fit/photo/7716100805828414742",
+    "https://www.tiktok.com/@jade.fit/photo/7711694483368201494"
+   ]
+  }
+ },
+ "0ec264f1-5297-42e2-9b69-abddbb94c3f4": {
+  "handle": "jaidenfitt_",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "beau gosse, lifestyle urbain, développement perso"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest de jeunes hommes séduisants (selfies, rue, voiture), appart de luxe le soir, ponton au coucher de soleil, plats. Une slide montre un iPhone posé avec écouteurs et l'écran « My Plan » de l'appli."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "How to attract instead of chase",
+    "modele": "« [nombre] [rules/behaviors/cheat codes] that [bénéfice] »"
+   },
+   "nb_slides": {
+    "mediane": 9.5,
+    "min": 6,
+    "max": 11
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Vanholt Fitness glissée dans une slide de la liste (iPhone + « I track my workouts, food… in Vanholt Fitness »)"
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": true,
+   "resume": "Listes numérotées de règles de vie et de charisme pour hommes (titre + sous-phrase) sur photos de beaux gosses Pinterest, avec l'appli Vanholt Fitness glissée dans une slide.",
+   "preuves": [
+    "https://www.tiktok.com/@jaidenfitt_/photo/7702265705843952904",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7701419935595072776",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7704130525736242438",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7700275297048087829",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7703253461156039954",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7700004620860525845",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7701210248551402758",
+    "https://www.tiktok.com/@jaidenfitt_/photo/7700823710298541313"
+   ]
+  }
+ },
+ "5adcac3e-4eab-473f-839f-7437270e702b": {
+  "handle": "jawpotential",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "looksmaxxing, mâchoire, pseudo-scientifique"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "collage",
+     "infographie"
+    ],
+    "principal": "collage",
+    "detail": "Couverture : portrait d'un mannequin masculin années 80-90 très beau ; intérieur : duos avant/après de profils de garçons anonymes sur fond blanc avec leurs âges, ou fiches conseil (schéma ou photo, titre jaune, ✅ astuce) et slide « Sources » avec liens PubMed."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "bas",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif grasse contourée",
+     "taille": "grande",
+     "position": "centre",
+     "couleur": "noir sur blanc, titres jaunes",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": true
+    }
+   },
+   "mecanique": "avant_apres",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Face transformations explained (Pt. 30)",
+    "modele": "« Face transformations explained (Pt. [n]) » / « How [habitude] improves your looks »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 4,
+    "max": 7
+   },
+   "cta": {
+    "slide": "Sources (liens PubMed) / (Follow to learn how)",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": false,
+   "resume": "Compte looksmaxxing : un beau mannequin masculin rétro en couverture puis des avant/après de profils de mâchoire avec « Ages: X-Y / What he did: mewing… », en série numérotée.",
+   "preuves": [
+    "https://www.tiktok.com/@jawpotential/photo/7712568832614960398",
+    "https://www.tiktok.com/@jawpotential/photo/7714707167076470030",
+    "https://www.tiktok.com/@jawpotential/photo/7716225946893815054",
+    "https://www.tiktok.com/@jawpotential/photo/7715795755692231966",
+    "https://www.tiktok.com/@jawpotential/photo/7713196933329734925",
+    "https://www.tiktok.com/@jawpotential/photo/7711306302147890445",
+    "https://www.tiktok.com/@jawpotential/photo/7711786881540754702",
+    "https://www.tiktok.com/@jawpotential/photo/7715219340127194399"
+   ]
+  }
+ },
+ "04b63e19-7b98-47a9-a897-ec650aab5617": {
+  "handle": "jean.shape",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "oui",
+    "visages_dans_slides": "createur",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "muscu, sèche, masqué, salle de sport"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Couverture : un bodybuilder musclé cagoulé avec lunettes rouges en selfie miroir à la salle ; intérieur : photos d'ingrédients étape par étape dans un bol, puis la capture de l'appli Countr avec calories et protéines en dernière slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "recette",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Le goûter à 63 g de protéines que je mange en SÈCHE :",
+    "modele": "« Le [plat] à [X] g de protéines que je mange en SÈCHE : »"
+   },
+   "nb_slides": {
+    "mediane": 9,
+    "min": 8,
+    "max": 9
+   },
+   "cta": {
+    "slide": "Tracké avec Countr IA : [kcal], [g] de protéines",
+    "legende": null,
+    "placement_produit": "appli Countr (suivi calories par IA) en capture à la dernière slide de chaque recette"
+   },
+   "musique": "son original",
+   "regularite": 0.75,
+   "pub_probable": true,
+   "resume": "Un bodybuilder cagoulé aux lunettes rouges présente des recettes protéinées « pour rester SEC » ingrédient par ingrédient, conclues par la capture de l'appli Countr.",
+   "preuves": [
+    "https://www.tiktok.com/@jean.shape/photo/7697665613170281761",
+    "https://www.tiktok.com/@jean.shape/photo/7715006187514678561",
+    "https://www.tiktok.com/@jean.shape/photo/7715135322446646561",
+    "https://www.tiktok.com/@jean.shape/photo/7716102093018271015",
+    "https://www.tiktok.com/@jean.shape/photo/7715751143208488225",
+    "https://www.tiktok.com/@jean.shape/photo/7715388856803101991",
+    "https://www.tiktok.com/@jean.shape/photo/7715817799335136545",
+    "https://www.tiktok.com/@jean.shape/photo/7714759081013071143"
+   ]
+  }
+ },
+ "95bed5a7-bfb8-488a-8c4a-4704c5cd0065": {
+  "handle": "jeena_study_tips",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-07-16"
+  }
+ },
+ "12357c5f-58d8-4a40-a3d5-2b0be0f248c9": {
+  "handle": "jensoulnotes",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "introspectif, sombre, Pinterest automne"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "dessin",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Formats variés : photos Pinterest d'automne et de filles de dos sans visage, illustration sombre de personnages masqués, ou fausse conversation ChatGPT sur fond noir."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Comportamientos que harán que la gente te respete más.",
+    "modele": "« [Comportamientos/Hábitos] que harán que [la gente] te [respete más] »"
+   },
+   "nb_slides": {
+    "mediane": 15,
+    "min": 4,
+    "max": 17
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.33,
+   "pub_probable": false,
+   "resume": "Petit compte espagnol de mentalité et d'introspection aux formats changeants (liste sur photos Pinterest, histoire illustrée, faux échange ChatGPT), texte blanc TikTok au centre.",
+   "preuves": [
+    "https://www.tiktok.com/@jensoulnotes/photo/7716173981941894407",
+    "https://www.tiktok.com/@jensoulnotes/photo/7705411509739916551",
+    "https://www.tiktok.com/@jensoulnotes/photo/7716914502851202312"
+   ]
+  }
+ },
+ "1487570d-ea9b-4eee-b05e-051f443bae26": {
+  "handle": "katy._.studies",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "studytok, cosy, bibliothèque, Pinterest"
+   },
+   "images": {
+    "types": [
+     "collage",
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "collage",
+    "detail": "Collages de 4 photos Pinterest d'étude (notes au stylo rouge, ordinateurs, cafés, bibliothèques, copies notées) ou photos sombres de chambre ; parfois un vieux professeur en couverture et une capture de l'appli Octo."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "study hacks i wish i knew earlier",
+    "modele": "« study hacks [i wish i knew earlier / that got me straight A's] » / « Toxic [exam advice / tips] my professor gave us… »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 3,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": "« save this before your next exam »",
+    "placement_produit": "appli Octo (capture en slide 2 ou dans « Apps/sites I recommend » en dernière slide)"
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": true,
+   "resume": "Astuces d'étude en texte TikTok blanc contouré avec « study hacks » en rose sur des collages de 4 photos Pinterest de bureau, et l'appli Octo glissée dans certains posts.",
+   "preuves": [
+    "https://www.tiktok.com/@katy._.studies/photo/7701092417193233670",
+    "https://www.tiktok.com/@katy._.studies/photo/7706693018270682375",
+    "https://www.tiktok.com/@katy._.studies/photo/7712612945628302600",
+    "https://www.tiktok.com/@katy._.studies/photo/7711575925065878792",
+    "https://www.tiktok.com/@katy._.studies/photo/7709930148807691526",
+    "https://www.tiktok.com/@katy._.studies/photo/7713377610843065607",
+    "https://www.tiktok.com/@katy._.studies/photo/7711076472751951111",
+    "https://www.tiktok.com/@katy._.studies/photo/7715586053582720264"
+   ]
+  }
+ },
+ "bf12832e-dc0e-4d0b-b85b-9d2e989e9822": {
+  "handle": "king.sokas",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, luxe, froid, virilité"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos sombres ou noir et blanc d'un même homme brun vu de dos ou de profil dans des décors de luxe (bureau de nuit, piscine, villa, Dubaï, tableau noir), visage rarement visible voire flouté ; les mêmes photos reviennent d'un post à l'autre."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne (type TikTok Classic)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "jaune pâle / blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "I'm About To Turn You Into The Coldest Person Ever",
+    "modele": "« How to become [cold/menace] [sans perdre X] » / « Things that make you lose aura around women »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 5,
+    "max": 9
+   },
+   "cta": {
+    "slide": "Follow for more – Want advice on a specific situation? Ask me privately through the link in my bio (sur un post)",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.75,
+   "pub_probable": false,
+   "resume": "Conseils de « mec froid » et de séduction pour hommes, en petit texte jaune pâle centré sur des photos sombres d'un même homme de dos dans des décors de luxe.",
+   "preuves": [
+    "https://www.tiktok.com/@king.sokas/photo/7696228518786583816",
+    "https://www.tiktok.com/@king.sokas/photo/7707032187039747346",
+    "https://www.tiktok.com/@king.sokas/photo/7715502307122613511",
+    "https://www.tiktok.com/@king.sokas/photo/7714065653384219912",
+    "https://www.tiktok.com/@king.sokas/photo/7715609696916360500",
+    "https://www.tiktok.com/@king.sokas/photo/7715672808822541575",
+    "https://www.tiktok.com/@king.sokas/photo/7716652341931314439",
+    "https://www.tiktok.com/@king.sokas/photo/7712570733389483271"
+   ]
+  }
+ },
+ "35affd07-2cf6-4efa-813b-3c7ed22d5e37": {
+  "handle": "lena.fitty",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-08-26"
+  }
+ },
+ "5bbb259e-efd1-4fdf-bba3-e622d36cc449": {
+  "handle": "lhistorien2852",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "culture générale, mystère, insolite"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "oeuvre_art",
+     "celebrite",
+     "stock"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Une image plein cadre par slide trouvée sur le web : photos de lieux ou d'objets historiques (pyramides, momies, violon du Titanic), photos de presse (Kim Jong-un) et tableaux ou gravures anciennes."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "faits",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 choses interdites en Corée du Nord",
+    "modele": "« [nombre] [choses/mystères/habitudes] [interdites/terrifiants/dégoûtantes] [sujet historique] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 9
+   },
+   "cta": {
+    "slide": "Abonne-toi pour plus de faits ! 📚 + « partie 2 ? » ou « Lequel t'a le plus surpris ? »",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.0,
+   "pub_probable": false,
+   "resume": "Faits historiques insolites et mystères en français, une photo ou un tableau plein cadre par fait avec texte blanc ombré, conclus par « Abonne-toi pour plus de faits ! 📚 » et des suites « partie N ».",
+   "preuves": [
+    "https://www.tiktok.com/@lhistorien2852/photo/7700576682964520225",
+    "https://www.tiktok.com/@lhistorien2852/photo/7703597640323222816",
+    "https://www.tiktok.com/@lhistorien2852/photo/7703971174765579552",
+    "https://www.tiktok.com/@lhistorien2852/photo/7702626936429890848",
+    "https://www.tiktok.com/@lhistorien2852/photo/7700225483937500448",
+    "https://www.tiktok.com/@lhistorien2852/photo/7709916481118620961",
+    "https://www.tiktok.com/@lhistorien2852/photo/7714954181748084007",
+    "https://www.tiktok.com/@lhistorien2852/photo/7711000494432472352"
+   ]
+  }
+ },
+ "f79ce344-af2d-4e40-a3d6-95b83eb52a90": {
+  "handle": "liamlanderr",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "oui",
+    "visages_dans_slides": "createur",
+    "genre": "homme",
+    "age": "18-25",
+    "ambiance": "gym bro, selfies miroir, rupture"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Selfies miroir torse nu et photos à la salle du même jeune homme blond musclé, plus quelques photos mèmes (nourriture, enfant à la plage) ; les posts « rupture » finissent sur une capture d'écran de verrouillage avec un message de l'ex et une notification d'appli."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "the day she left me",
+    "modele": "« the day she left me » → « 1 year after she left » / « Top exercises for [muscle] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 3,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Buffro (notification de coach muscu sur l'écran de verrouillage) en dernière slide des posts rupture"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Un jeune gym bro blond en selfies miroir torse nu : histoires de rupture-transformation qui finissent sur un écran de verrouillage avec notification Buffro, et listes d'exercices ou de hot takes muscu en texte TikTok.",
+   "preuves": [
+    "https://www.tiktok.com/@liamlanderr/photo/7709299880648297759",
+    "https://www.tiktok.com/@liamlanderr/photo/7714893688450616606",
+    "https://www.tiktok.com/@liamlanderr/photo/7708452380173454623",
+    "https://www.tiktok.com/@liamlanderr/photo/7708923037793504542",
+    "https://www.tiktok.com/@liamlanderr/photo/7710779838356802847",
+    "https://www.tiktok.com/@liamlanderr/photo/7709528245258997006",
+    "https://www.tiktok.com/@liamlanderr/photo/7714771150802259230",
+    "https://www.tiktok.com/@liamlanderr/photo/7710346576031468830"
+   ]
+  }
+ },
+ "3efcb284-89a6-4d92-9a6c-83f17ad1c198": {
+  "handle": "lorraine5931",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "clean girl, cosy, beige, Pinterest"
+   },
+   "images": {
+    "types": [
+     "collage",
+     "stock"
+    ],
+    "principal": "collage",
+    "detail": "Collages Pinterest de 2 à 4 photos par slide (chambres claires, douches, bougies, skincare, peluches, cafés), tons beiges et rosés, visages rares ou coupés."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "serif élégante",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou doré",
+     "contour_fond": "ombre",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "serif élégante",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "SCHOOL ROUTINES 6:30-8:00",
+    "modele": "« [SCHOOL / WINTER NIGHT] ROUTINE [heure début]-[heure fin] »"
+   },
+   "nb_slides": {
+    "mediane": 7.5,
+    "min": 6,
+    "max": 11
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.12,
+   "pub_probable": false,
+   "resume": "Routines et listes « clean girl » horodatées en collages Pinterest beiges, avec un titre serif élégant blanc au centre.",
+   "preuves": [
+    "https://www.tiktok.com/@lorraine5931/photo/7711976113253207335",
+    "https://www.tiktok.com/@lorraine5931/photo/7711073921092635937",
+    "https://www.tiktok.com/@lorraine5931/photo/7714689058340965671",
+    "https://www.tiktok.com/@lorraine5931/photo/7713660982484127015",
+    "https://www.tiktok.com/@lorraine5931/photo/7714715963660307751",
+    "https://www.tiktok.com/@lorraine5931/photo/7711309744597765409",
+    "https://www.tiktok.com/@lorraine5931/photo/7712134147363458337",
+    "https://www.tiktok.com/@lorraine5931/photo/7710648058127600928"
+   ]
+  }
+ },
+ "7da54e28-3821-495c-9571-3b57abb8d979": {
+  "handle": "masonmffvbf",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-10-03"
+  }
+ },
+ "d758407d-2b61-407d-9d06-532a4e2243e1": {
+  "handle": "maya.muscu",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "gym girl, rose poudré, clean"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "infographie_ia",
+     "capture"
+    ],
+    "principal": "infographie_ia",
+    "detail": "Couverture en selfie miroir de fille en salle (visage caché par le téléphone), puis planches roses poudrées : anatomie des fessiers, exercices illustrés numérotés en cartes, et une slide avec la capture d'une appli de calories."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "serif élégante (titres) + italique fine",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "bordeaux sur rose, grands numéros roses",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "POV : t'as trouvé LA séance qui a fait doubler tes fessiers de volume",
+    "modele": "« POV : t'as [enfin] [trouvé/compris] LA [séance] pour [résultat fessiers] » ou « Tes fessiers ne grossiront pas tant que tu n'auras pas compris ça »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 4,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": "oublie pas d'enregistrer pour ta prochaine séance",
+    "placement_produit": "appli Micron (suivi protéines/calories) en slide 3 « protéines » ou « déficit calorique »"
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": true,
+   "resume": "Séances fessiers pour filles en français : selfie miroir POV en couverture puis infographies rose poudré en serif élégante, avec l'appli Micron glissée en slide protéines.",
+   "preuves": [
+    "https://www.tiktok.com/@maya.muscu/photo/7715143247223360790",
+    "https://www.tiktok.com/@maya.muscu/photo/7716125014222703894",
+    "https://www.tiktok.com/@maya.muscu/photo/7712880602432802070",
+    "https://www.tiktok.com/@maya.muscu/photo/7713274887929957634",
+    "https://www.tiktok.com/@maya.muscu/photo/7714803083548593430",
+    "https://www.tiktok.com/@maya.muscu/photo/7712559785308228887",
+    "https://www.tiktok.com/@maya.muscu/photo/7713504222116941078",
+    "https://www.tiktok.com/@maya.muscu/photo/7713227202015333654"
+   ]
+  }
+ },
+ "4ae94485-e772-4351-949b-9556159e91a1": {
+  "handle": "mia.study5",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "sombre, chaud, dark academia cinéma"
+   },
+   "images": {
+    "types": [
+     "collage",
+     "vraie_photo"
+    ],
+    "principal": "collage",
+    "detail": "Chaque slide empile trois bandes horizontales de photos ou d'images de films aux tons chauds et sombres (filles qui étudient, lisent, chambres, bibliothèques) ; le texte est posé sur la bande du milieu."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "jaune doré + blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "jaune doré + blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": true
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "how to destroy yourself that keeps holding you back and rebuild into someone unrecognizable.",
+    "modele": "« how to [objectif] » + sous-titre blanc « [quand / even when] … »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.88,
+   "pub_probable": false,
+   "resume": "Guides d'étude et de discipline en minuscules, titre jaune doré et paragraphe blanc ornés de petits symboles (⋆˚୨ৎ), sur trois bandes empilées d'images de films aux tons chauds et sombres.",
+   "preuves": [
+    "https://www.tiktok.com/@mia.study5/photo/7704391341790334221",
+    "https://www.tiktok.com/@mia.study5/photo/7698079373953404173",
+    "https://www.tiktok.com/@mia.study5/photo/7711816648927268109",
+    "https://www.tiktok.com/@mia.study5/photo/7706240210715086093",
+    "https://www.tiktok.com/@mia.study5/photo/7704769963483155725",
+    "https://www.tiktok.com/@mia.study5/photo/7696968303000046861",
+    "https://www.tiktok.com/@mia.study5/photo/7713304662983625998",
+    "https://www.tiktok.com/@mia.study5/photo/7697345764082683149"
+   ]
+  }
+ },
+ "14b0afca-148f-4856-a0a1-6340e105c273": {
+  "handle": "mindreva.uk",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "sobre, psychologie amoureuse, noir et rouge"
+   },
+   "images": {
+    "types": [
+     "dessin",
+     "texte_seul"
+    ],
+    "principal": "texte_seul",
+    "detail": "Fond texturé noir (ou satin blanc) ; la couverture montre des pictogrammes rouges d'homme et de femme (bonhommes type signalétique) ; les slides intérieures sont du texte seul centré avec la signature « — MINDREVA — » rouge en bas."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif condensée",
+     "taille": "grande",
+     "position": "haut",
+     "couleur": "blanc (noir sur fond blanc)",
+     "contour_fond": "ombre",
+     "casse": "majuscules",
+     "mots_en_couleur": true,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc (noir sur fond blanc)",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "5 SIGNS YOU'RE LOVING THE WRONG PERSON",
+    "modele": "« [nombre] signs/tricks/texts [qui font que quelqu'un …] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 5,
+    "max": 8
+   },
+   "cta": {
+    "slide": "Follow MINDREVA for more… (+ « Want to see if they're stalking you, press share > others » au milieu)",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 0.75,
+   "pub_probable": false,
+   "resume": "Listes de psychologie amoureuse et de textos de séduction en texte blanc sur fond noir texturé (ou noir sur satin blanc), avec des pictogrammes rouges homme-femme en couverture et la signature MINDREVA en bas de chaque slide.",
+   "preuves": [
+    "https://www.tiktok.com/@mindreva.uk/photo/7709916089529945366",
+    "https://www.tiktok.com/@mindreva.uk/photo/7713720802327203094",
+    "https://www.tiktok.com/@mindreva.uk/photo/7706940291453947158",
+    "https://www.tiktok.com/@mindreva.uk/photo/7708066268930149654",
+    "https://www.tiktok.com/@mindreva.uk/photo/7707309946731384086",
+    "https://www.tiktok.com/@mindreva.uk/photo/7708808376326589718",
+    "https://www.tiktok.com/@mindreva.uk/photo/7710286622465559830",
+    "https://www.tiktok.com/@mindreva.uk/photo/7714362146263715094"
+   ]
+  }
+ },
+ "8a529fbb-fe5a-49a9-ad25-bf5448e1a84f": {
+  "handle": "mondorunning",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "running POV, piste, sobre"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos POV des pieds en baskets sur piste d'athlétisme, gazon ou pavés mouillés, et paysage de piste au coucher de soleil ; aucun visage."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif grasse",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": true,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Il Piano Settimanale Perfetto Per Iniziare a Correre (che funziona veramente pt.2)",
+    "modele": "« Il Piano [X] Perfetto Per [obiettivo] (che funziona veramente pt.N) »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 5,
+    "max": 5
+   },
+   "cta": {
+    "slide": "Unisciti alla COMMUNITY di RUNNER più grande d'Italia per non perderti nuove tip",
+    "legende": "SALVA questo contenuto",
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Plans d'entraînement running en italien, un jour par slide (titre en capitales + consigne) sur photos POV de baskets, avec un appel à rejoindre la communauté en fin.",
+   "preuves": [
+    "https://www.tiktok.com/@mondorunning/photo/7695007131883310369"
+   ]
+  }
+ },
+ "11403287-ff19-45cb-8ab4-3be94f0e8fa0": {
+  "handle": "mr.mindset12",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, psychologie, dark art"
+   },
+   "images": {
+    "types": [
+     "photo_ia"
+    ],
+    "principal": "photo_ia",
+    "detail": "Une seule image sombre d'art stylisé (silhouette rouge, statue éclairée en bleu par un téléphone) répétée en fond sur toutes les slides du post, texte dans la moitié haute."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif condensée grasse",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif condensée grasse (titre) + sans-serif normale (texte)",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "faits",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Ce que ton cerveau fait quand tu scrolles à 2h du matin",
+    "modele": "« Ce que ton cerveau fait quand [situation] » / « Le vrai signe qu'une personne [comportement] »"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 6,
+    "max": 7
+   },
+   "cta": {
+    "slide": "Envoie ça à quelqu'un qui scrolle encore Et enregistre pour ce soir.",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 0.5,
+   "pub_probable": false,
+   "resume": "Faits de psychologie en français, une phrase-titre condensée blanche et une explication par slide, sur une même image d'art sombre répétée en fond.",
+   "preuves": [
+    "https://www.tiktok.com/@mr.mindset12/photo/7712563885928156455",
+    "https://www.tiktok.com/@mr.mindset12/photo/7712519945069874465"
+   ]
+  }
+ },
+ "9b660e53-277e-4382-8a3c-38849add4bfe": {
+  "handle": "myquietadhd",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-06-15"
+  }
+ },
+ "12e43d2d-e7ab-4de0-80da-5af6bd96f779": {
+  "handle": "nakedthoughtss",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-09-20"
+  }
+ },
+ "fdbe2ce7-8099-42d6-b7d9-06d534143da4": {
+  "handle": "noahwalkerlifts",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, muscu, physique sec"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "texte_seul",
+     "capture",
+     "dessin"
+    ],
+    "principal": "stock",
+    "detail": "Photos sombres et léchées d'hommes torse nu musclés (dos, abdos, avant-bras veineux) en salle ou de nuit ; slides de texte sur fond noir pour les programmes, et un téléphone tenu en main montrant l'appli Lift X."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "tier_list",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Top 5 Gym Apps (Worst to best)",
+    "modele": "« [Top 5 / ranking] [gym apps / gym splits] (Worst to best) »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 3,
+    "max": 10
+   },
+   "cta": {
+    "slide": "Track your lifts, I use Lift X",
+    "legende": null,
+    "placement_produit": "appli Lift X en dernière slide de presque chaque post (téléphone en main, ou 11/10 en tête de classement)"
+   },
+   "musique": "son original",
+   "regularite": 0.38,
+   "pub_probable": true,
+   "resume": "Conseils et classements muscu notés « x/10 » sur des photos sombres d'hommes musclés, qui finissent toujours sur l'appli Lift X.",
+   "preuves": [
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7695767266968800544",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7701432093175303457",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7703930893450186016",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7694725566146120993",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7695455004647345440",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7695037175737503008",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7698460701299461409",
+    "https://www.tiktok.com/@noahwalkerlifts/photo/7700319959758507297"
+   ]
+  }
+ },
+ "64aa3214-b4da-461c-acea-43f153b89459": {
+  "handle": "noctorya",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "art sombre, dramatique, narratif"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Un seul tableau célèbre et sombre par post (Goya, Matejko, Millais), montré en entier puis en détails recadrés en 9:16, la dernière slide revenant au tableau entier."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif semi-grasse (type Montserrat)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif semi-grasse (type Montserrat)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "histoire",
+   "serie": false,
+   "couverture": false,
+   "accroche": {
+    "exemple": "The fool stopped laughing.",
+    "modele": "« [Personnage] [fait/ressent quelque chose]. » (une phrase courte au présent sur le tableau)"
+   },
+   "nb_slides": {
+    "mediane": 9,
+    "min": 6,
+    "max": 10
+   },
+   "cta": {
+    "slide": null,
+    "legende": "question finale en légende (« Who do you… ? », « Why does he… ? »)",
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Un tableau sombre raconté en anglais phrase par phrase, une courte phrase blanche au centre de chaque détail recadré, jusqu'à une chute qui retourne le sens de l'œuvre.",
+   "preuves": [
+    "https://www.tiktok.com/@noctorya/photo/7706658669697568022",
+    "https://www.tiktok.com/@noctorya/photo/7706249128652721430",
+    "https://www.tiktok.com/@noctorya/photo/7706247826992385302",
+    "https://www.tiktok.com/@noctorya/photo/7706248444192574742"
+   ]
+  }
+ },
+ "90668a74-8d2e-45a8-b3a4-19ec2485488c": {
+  "handle": "ogolpecerteiro",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2025-08-01"
+  }
+ },
+ "125dac99-432e-4a23-b6f1-f796382e9ef5": {
+  "handle": "olivia_corporate_tips",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "corporate chic, New York, Pinterest"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos Pinterest : blonde en selfie miroir d'ascenseur (visage caché par le téléphone) en couverture, puis bureaux vitrés, gratte-ciel, ordinateurs et matcha ; parfois une pochette de podcast et la carte App Store d'Actualize Daily en dernière slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Habits I stole from the top performer to look like my life is totally together",
+    "modele": "« [nombre] [habits / things] [I stole from / that got me] … »"
+   },
+   "nb_slides": {
+    "mediane": 5,
+    "min": 5,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Actualize Daily en dernière slide (« Spending 5 minutes on Actualize Daily… » + carte App Store)"
+   },
+   "musique": "varie",
+   "regularite": 0.75,
+   "pub_probable": true,
+   "resume": "Habitudes de « corporate girl » en petit texte blanc sur des photos Pinterest de bureaux new-yorkais, couverture en selfie miroir d'ascenseur, chaque post finissant par « 5 minutes on Actualize Daily ».",
+   "preuves": [
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7708423021073075489",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7705739009531710752",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7705063174604606753",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7703975294926900512",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7705931000756358433",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7705143801895013664",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7704629087154769185",
+    "https://www.tiktok.com/@olivia_corporate_tips/photo/7706477552981888289"
+   ]
+  }
+ },
+ "8dc8e430-38b7-41e3-a9d5-b3bd7b7dcd63": {
+  "handle": "paletteverses",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "romantique, musée, narratif, intrigant"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Un tableau du XIXe siècle par post (Hayez, Martin, Waterhouse, Millais, Monet…), raconté par gros plans successifs de ses détails ; la dernière slide montre le tableau entier, sans texte."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "histoire",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "You've seen this painting on a chocolate box",
+    "modele": "« [Détail intrigant] in this [année] painting » / « This painting is showing … »"
+   },
+   "nb_slides": {
+    "mediane": 13,
+    "min": 11,
+    "max": 16
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Un tableau du XIXe raconté en anglais comme une visite guidée (« We are in… », « A girl sits… ») sur ses détails zoomés, avec une accroche intrigante en couverture, le tableau entier sans texte à la fin et la légende « A painting by [peintre], [année] ».",
+   "preuves": [
+    "https://www.tiktok.com/@paletteverses/photo/7697877229077826838",
+    "https://www.tiktok.com/@paletteverses/photo/7707137540448357654",
+    "https://www.tiktok.com/@paletteverses/photo/7708103315950734614",
+    "https://www.tiktok.com/@paletteverses/photo/7707524566683274499",
+    "https://www.tiktok.com/@paletteverses/photo/7709753792933235990",
+    "https://www.tiktok.com/@paletteverses/photo/7706109432677141782",
+    "https://www.tiktok.com/@paletteverses/photo/7709024580857367830",
+    "https://www.tiktok.com/@paletteverses/photo/7708661398619950358"
+   ]
+  }
+ },
+ "7246f7ce-2ce0-4b16-b6a6-be11c231aafa": {
+  "handle": "renaraise",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "dark academia, chaud, tamisé"
+   },
+   "images": {
+    "types": [
+     "stock"
+    ],
+    "principal": "stock",
+    "detail": "Photos Pinterest sombres et chaudes (guirlandes lumineuses, librairie, fille aux cheveux bouclés, table de dîner) assombries pour porter un paragraphe de texte ; format paysage/carré."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "how to become disgustingly educated, effortlessly attractive",
+    "modele": "« how to become [adverbe] [qualité], [adverbe] [qualité] »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 8,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Guide « that girl » cultivée en minuscules : un titre de conseil puis un long paragraphe sur photo Pinterest sombre et chaude.",
+   "preuves": [
+    "https://www.tiktok.com/@renaraise/photo/7706265932959599886"
+   ]
+  }
+ },
+ "7a4a4dc8-7791-48e2-89db-1fb724a0adb4": {
+  "handle": "ritualrebecca",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "clean girl, debloat, Pinterest doux"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "collage",
+     "texte_seul",
+     "capture",
+     "oeuvre_art"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Formats très variés autour du visage gonflé et du calme : photos Pinterest de filles anonymes (souvent deux photos empilées), collages d'objets détourés sur fond blanc, et mises en page éditoriales blanches avec gravures/photos n&b ou miniatures YouTube."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif fine",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "rose, jaune, orange ou noir",
+     "contour_fond": "aucun",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc, rose ou noir",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "small habits i do at night to wake up with a less puffy face",
+    "modele": "« [small habits / things] that [effet sur le visage gonflé] »"
+   },
+   "nb_slides": {
+    "mediane": 5.5,
+    "min": 5,
+    "max": 6
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.12,
+   "pub_probable": false,
+   "resume": "Listes d'habitudes anti-visage gonflé et vie calme pour filles, en petit texte fin pastel, qui alternent photos Pinterest, collages d'objets détourés et pages éditoriales blanches.",
+   "preuves": [
+    "https://www.tiktok.com/@ritualrebecca/photo/7713824655106166046",
+    "https://www.tiktok.com/@ritualrebecca/photo/7713434020863937805",
+    "https://www.tiktok.com/@ritualrebecca/photo/7713794313687141646",
+    "https://www.tiktok.com/@ritualrebecca/photo/7713404688074296607",
+    "https://www.tiktok.com/@ritualrebecca/photo/7713371389394291999",
+    "https://www.tiktok.com/@ritualrebecca/photo/7716052486502583565",
+    "https://www.tiktok.com/@ritualrebecca/photo/7716019711384833311",
+    "https://www.tiktok.com/@ritualrebecca/photo/7715986317464571167"
+   ]
+  }
+ },
+ "9d5f102d-3c17-4db1-8dfd-7998c51dc9bb": {
+  "handle": "runclubgirl",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2025-09-20"
+  }
+ },
+ "0e9b3fa4-3e44-4c78-b76a-e733b4475c71": {
+  "handle": "sally.htg",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-05-27"
+  }
+ },
+ "a4d81299-28c3-49af-91a0-15b13264b326": {
+  "handle": "scaling.7",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, discipline, réussite masculine"
+   },
+   "images": {
+    "types": [
+     "collage",
+     "stock",
+     "texte_seul"
+    ],
+    "principal": "collage",
+    "detail": "Collages Pinterest de 4 photos sombres (salle de sport, voiture, costumes, repas, carnets, bureau d'étude) sous des listes à puces ; dernière slide en texte blanc sur fond noir."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif moyenne",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Cómo reconstruir tu vida en secreto estos últimos 2 meses del año",
+    "modele": "« Cómo [reconstruir tu vida] en secreto [période] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 7,
+    "max": 7
+   },
+   "cta": {
+    "slide": "Si quieres que te ayude a como crecer tu marca personal y vender más. SÍGUEME",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Guides de reconstruction de soi en espagnol, par catégories numérotées (« PARA TU CUERPO », « PARA TU MENTE ») en listes à puces sur des collages sombres, avec un appel à le suivre pour la marque personnelle.",
+   "preuves": [
+    "https://www.tiktok.com/@scaling.7/photo/7704427050471542024"
+   ]
+  }
+ },
+ "1709cd04-d842-48b8-b970-72c2fac724ad": {
+  "handle": "soci.apuntes",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "studygram, bureau, apuntes colorés"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture",
+     "infographie"
+    ],
+    "principal": "capture",
+    "detail": "Couverture en photo de bureau (feuilles surlignées, ordinateur, surligneurs), puis scans ou captures des fiches de révision (manuscrites sur quadrillé ou mises en page sur tablette), filigranées « apuntes completos en mi wuolah (soci_apuntes) »."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc, matière en rose",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": true,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "autre: fiches de révision",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "tooodas las fórmulas de Física 2BACH para la PAU 2027",
+    "modele": "« [todos los/apuntes/resumen] [MATIÈRE en rose] para [sacar un 10 en] la PAU 2027 »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 3,
+    "max": 9
+   },
+   "cta": {
+    "slide": "tenéis todos los temas completos en PDF en mi wuolah @soci_apuntes",
+    "legende": "los tenéis completos en mi wuolah (soci_apuntes)",
+    "placement_produit": "profil Wuolah de la créatrice en filigrane sur chaque fiche et en dernière slide"
+   },
+   "musique": "son original",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Fiches de révision espagnoles pour la PAU, photo de bureau avec la matière en rose en couverture puis scans des apuntes filigranés vers son Wuolah.",
+   "preuves": [
+    "https://www.tiktok.com/@soci.apuntes/photo/7703184076957666582",
+    "https://www.tiktok.com/@soci.apuntes/photo/7699161647834778912",
+    "https://www.tiktok.com/@soci.apuntes/photo/7713188976768683286",
+    "https://www.tiktok.com/@soci.apuntes/photo/7713196677427072258",
+    "https://www.tiktok.com/@soci.apuntes/photo/7715164200171048214",
+    "https://www.tiktok.com/@soci.apuntes/photo/7706108886142520598",
+    "https://www.tiktok.com/@soci.apuntes/photo/7715162262213905686"
+   ]
+  }
+ },
+ "ccbc5632-c710-46dc-af42-dad67ad3b839": {
+  "handle": "sofia.garcia.st",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "that girl, self-love, Pinterest doux"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos Pinterest au format paysage de filles (selfie en masque en tissu, casquette rouge et lunettes, bouquets, livres, voyages), visages souvent cachés ; logo SelfTalk collé en dernière slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "variable",
+     "couleur": "jaune pâle (parfois rouge ou rose)",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "jaune pâle + blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": true
+    }
+   },
+   "mecanique": "citations",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "8 sentences I wish I read earlier in life",
+    "modele": "« [nombre] [sentences / quotes / reminders] I wish I [had read earlier / saved] … » / « Toxic hobbies that made my boyfriend obsessed with me »"
+   },
+   "nb_slides": {
+    "mediane": 9,
+    "min": 5,
+    "max": 9
+   },
+   "cta": {
+    "slide": "If you ever need to vent, I suggest this online journal 🤍 (logo SelfTalk)",
+    "legende": null,
+    "placement_produit": "appli de journal SelfTalk en dernière slide (petite phrase + logo)"
+   },
+   "musique": "varie",
+   "regularite": 0.62,
+   "pub_probable": true,
+   "resume": "Phrases de développement personnel et conseils de couple en texte jaune pâle sur des photos Pinterest de filles en masque ou casquette rouge, avec le logo de l'appli SelfTalk en dernière slide.",
+   "preuves": [
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7705405423007862038",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7705807248164998422",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7712534022601166102",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7705756572944796950",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7715374055162924310",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7714094761354726678",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7715435193154161942",
+    "https://www.tiktok.com/@sofia.garcia.st/photo/7716869301763869974"
+   ]
+  }
+ },
+ "e64f0289-447b-469d-84c5-c451cfc91c4c": {
+  "handle": "sslowrisee",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "anime, paysages lumineux, lock in, grand frère"
+   },
+   "images": {
+    "types": [
+     "dessin",
+     "photo_ia",
+     "collage"
+    ],
+    "principal": "dessin",
+    "detail": "Personnages d'anime (surtout Vinland Saga : Thorfinn, Askeladd) détourés et collés sur des paysages ensoleillés de prairies, fleurs et couchers de soleil, souvent de style anime généré par IA (filigrane visible sur certaines)."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "STOP WASTING YOUR AFTER-SCHOOL HOURS",
+    "modele": "« THE ULTIMATE [durée] LOCK-IN PLAN » / « [nombre] THINGS YOU SHOULD LEARN [jeune] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 4,
+    "max": 11
+   },
+   "cta": {
+    "slide": "Message final motivant + « SAVE THIS » / « Have a good day brother »",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 0.5,
+   "pub_probable": false,
+   "resume": "Plans de « lock in » et compétences de vie pour ados garçons, en texte TikTok blanc à contour sur des personnages de Vinland Saga collés dans des paysages anime ensoleillés, finis par « SAVE THIS » ou « Have a good day brother ».",
+   "preuves": [
+    "https://www.tiktok.com/@sslowrisee/photo/7703271152507981087",
+    "https://www.tiktok.com/@sslowrisee/photo/7702875026722245919",
+    "https://www.tiktok.com/@sslowrisee/photo/7700745477158931742",
+    "https://www.tiktok.com/@sslowrisee/photo/7702996415122836767",
+    "https://www.tiktok.com/@sslowrisee/photo/7710661857802980621",
+    "https://www.tiktok.com/@sslowrisee/photo/7700638813168618783",
+    "https://www.tiktok.com/@sslowrisee/photo/7706291494000315678",
+    "https://www.tiktok.com/@sslowrisee/photo/7705457691795229982"
+   ]
+  }
+ },
+ "b87c78c6-d919-4534-8b4c-2cdf8dc15068": {
+  "handle": "studycraft.alevels",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "lycéenne britannique, révisions, cosy"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "stock",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Couverture en selfie de lycéennes britanniques en uniforme ou photo de bâtiment d'école ; intérieur en photos de bureau de révision (cahiers, calculatrice, laptop) et photos d'écran d'ordinateur montrant l'appli Plumi."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc ou noir",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc ou noir",
+     "contour_fond": "fond",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "things i wish someone told me before my GCSE mocks",
+    "modele": "« things i wish [I knew / someone told me] before [examen] »"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 5,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Plumi (révisions GCSE, flashcards) en photo d'écran dans une slide de la liste, souvent la dernière ou l'avant-dernière"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Conseils de révision GCSE/A-level « things i wish i knew » sur selfies de lycéennes britanniques et photos de bureau, avec l'appli Plumi photographiée sur l'écran de l'ordi.",
+   "preuves": [
+    "https://www.tiktok.com/@studycraft.alevels/photo/7710201928101154080",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7708848142266993952",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7709115963433618721",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7705372691720588576",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7706512825589566752",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7708378685769927968",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7705777908719111456",
+    "https://www.tiktok.com/@studycraft.alevels/photo/7707282489508662560"
+   ]
+  }
+ },
+ "3206909e-3fb8-45f2-93a0-1816cb578ac6": {
+  "handle": "studylab__",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "studygram, bibliothèque, cosy"
+   },
+   "images": {
+    "types": [
+     "vraie_photo"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos Pinterest de bureaux d'étude sans visage (livres, tablette, notes surlignées, copies notées 100 %, bibliothèque)."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "noir sur fond blanc + blanc",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc et noir sur fond blanc",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Stressing About Exams? Here's How I Got Straight A's in College...",
+    "modele": "« [Problème] ? Here's How I [résultat]... »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 6
+   },
+   "cta": {
+    "slide": "Follow To Ace Your Exams",
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "Keep On Winning",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Méthodes d'étude en anglais en texte TikTok Classic (Title Case, bandeaux blancs) sur photos Pinterest de bureaux d'étude, finissant par « Follow To Ace Your Exams ».",
+   "preuves": [
+    "https://www.tiktok.com/@studylab__/photo/7712936058089901330"
+   ]
+  }
+ },
+ "1b47823d-c2c8-45b2-973e-e1fdd7e3e65b": {
+  "handle": "studyy.hackz",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "bureau d'étude, soir, lampe, studytok"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Photos de bureaux d'étude sans visage (ordinateur, cahiers, lampe, souvent le soir), une capture de relevé de notes « 93% A » en slide 2, et le logo ou la capture d'une appli en dernière slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc (titre noir sur étiquette blanche)",
+     "contour_fond": "fond",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "“I don't know what study methods to use for each subject”",
+    "modele": "« “I don't know what [study methods] to use for each [subject]” » puis « I do. Trust me… »"
+   },
+   "nb_slides": {
+    "mediane": 6,
+    "min": 6,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": "Use code: [code] / link in bio",
+    "placement_produit": "une appli différente en dernière slide présentée comme méthode d'étude (Textsight.ai, Wilgo, Notk, Pausly ; Teamily AI dans le post 6)"
+   },
+   "musique": "son original",
+   "regularite": 0.88,
+   "pub_probable": true,
+   "resume": "Même gabarit répété « I don't know what study methods to use… / I do. Trust me… » puis méthodes « Best for: [matières] » sur photos de bureau, la dernière étant une appli sponsorisée qui change à chaque post.",
+   "preuves": [
+    "https://www.tiktok.com/@studyy.hackz/photo/7701456000129240340",
+    "https://www.tiktok.com/@studyy.hackz/photo/7704478597616094484",
+    "https://www.tiktok.com/@studyy.hackz/photo/7709250211813559572",
+    "https://www.tiktok.com/@studyy.hackz/photo/7702161069053119750",
+    "https://www.tiktok.com/@studyy.hackz/photo/7706771347044601108",
+    "https://www.tiktok.com/@studyy.hackz/photo/7706662987746020629",
+    "https://www.tiktok.com/@studyy.hackz/photo/7706731225804705045",
+    "https://www.tiktok.com/@studyy.hackz/photo/7710392342561164565"
+   ]
+  }
+ },
+ "038c2c17-cbf3-4b93-83e1-a136cad29c20": {
+  "handle": "sydneysynced",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-08-14"
+  }
+ },
+ "184d6370-8090-419f-ab04-d449eef1db99": {
+  "handle": "sztukaatrakcji",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2025-08-06"
+  }
+ },
+ "eba80d79-5d5d-40fd-98ed-4e20a223e65c": {
+  "handle": "the.glow_guide",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "aucun",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "gym girl, sombre, POV"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "infographie"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos sombres prises en POV à la salle (machines, haltères, pieds en baskets) avec le texte blanc au centre ; parfois des infographies sur fond marbre blanc (aliments, muscles des fessiers) ou un « what I eat » en photos de repas."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "aucun",
+     "casse": "majuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "your glutes will NOT grow until you understand this",
+    "modele": "« your [muscle] will NOT grow until you understand this » / « the ONLY [X] workout you need »"
+   },
+   "nb_slides": {
+    "mediane": 5.5,
+    "min": 5,
+    "max": 8
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": false,
+   "resume": "Séances fessiers et conseils nutrition en anglais sur photos POV sombres de salle, exercice en majuscules blanches avec séries et répétitions au centre.",
+   "preuves": [
+    "https://www.tiktok.com/@the.glow_guide/photo/7708948050093280533",
+    "https://www.tiktok.com/@the.glow_guide/photo/7695034594436877589",
+    "https://www.tiktok.com/@the.glow_guide/photo/7709253247415930132",
+    "https://www.tiktok.com/@the.glow_guide/photo/7711585751770746132"
+   ]
+  }
+ },
+ "b06fb2db-260f-467a-8e89-3e42215b6ee2": {
+  "handle": "tiramisuloveryay",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "glow up, années 2000, flash vintage"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "celebrite"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Couverture sur une photo de célébrité style années 2000 (Rihanna en cardigan rose, fille en foulard et lunettes en voiture), puis photos Pinterest floues au flash de filles de dos ou au visage caché."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif simple",
+     "taille": "moyenne",
+     "position": "haut",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif simple",
+     "taille": "petite",
+     "position": "variable",
+     "couleur": "jaune pâle",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "how to stop caring what others think",
+    "modele": "« how to [objectif de confiance en soi] »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 7,
+    "max": 7
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "varie",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Guides de confiance en soi en minuscules, long paragraphe jaune pâle numéroté par slide sur des photos Pinterest floues au flash, couverture sur une célébrité des années 2000.",
+   "preuves": [
+    "https://www.tiktok.com/@tiramisuloveryay/photo/7711621994424405255",
+    "https://www.tiktok.com/@tiramisuloveryay/photo/7710456012586683656"
+   ]
+  }
+ },
+ "80b972eb-86d8-4d83-acea-671c224425ec": {
+  "handle": "trusttheprocces1",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "aucun",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "sombre, luxe nocturne, discipline, lock in"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "celebrite"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Photos de luxe très sombres et brumeuses (Porsche aux feux rouges, jet privé et Rolls, penthouse sur la ville de nuit, piscine à débordement), souvent des silhouettes d'homme de dos ; parfois Christian Bale / Batman en couverture des posts « Bruce Wayne »."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif fine (type TikTok Classic)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif fine (type TikTok Classic)",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "How to properly \"LOCK IN\"",
+    "modele": "« How to [become/build] [objectif] » / « [nombre] Hard Truths You Need To Know »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 10
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "son original",
+   "regularite": 0.75,
+   "pub_probable": false,
+   "resume": "Listes de discipline et de mentalité masculine en tout petit texte blanc centré sur des photos de luxe nocturnes très sombres (Porsche, jet, penthouse), avec des posts « Bruce Wayne method ».",
+   "preuves": [
+    "https://www.tiktok.com/@trusttheprocces1/photo/7708513999519763742",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7710436037884923167",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7714129717372194079",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7709748441626250526",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7708151492158557471",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7711545285129833758",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7707507477394312478",
+    "https://www.tiktok.com/@trusttheprocces1/photo/7706742751798234398"
+   ]
+  }
+ },
+ "9eb93e15-77c6-4dad-8b18-d2cac4997b99": {
+  "handle": "user55616921537098",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "inconnu",
+    "visages_dans_slides": "modeles",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "gym girl latina, salle sombre, POV"
+   },
+   "images": {
+    "types": [
+     "stock",
+     "vraie_photo",
+     "infographie",
+     "capture"
+    ],
+    "principal": "stock",
+    "detail": "Couverture en selfie de fille brune sportive à la salle (style influenceuse), intérieur en photos POV (jambes sur tapis, assiettes, gourde, lit) avec une consigne par slide ; parfois une infographie de muscles ou un téléphone tenu en main."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": true
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Los consejos de una mujer que bajó 18 kilos en 4 meses:",
+    "modele": "« Los consejos de [quelqu'un qui a réussi X]: »"
+   },
+   "nb_slides": {
+    "mediane": 7,
+    "min": 6,
+    "max": 9
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": "appli Ora-calorías en slide « Bonus » finale (téléphone qui scanne une assiette), sur un post"
+   },
+   "musique": "son original",
+   "regularite": 0.62,
+   "pub_probable": true,
+   "resume": "Conseils fitness numérotés en espagnol argentin (« vos »), selfie de fille sportive à la salle en couverture puis photos POV de gym et de repas avec une phrase blanche au centre.",
+   "preuves": [
+    "https://www.tiktok.com/@user55616921537098/photo/7710719169523666182",
+    "https://www.tiktok.com/@user55616921537098/photo/7709988025542937863",
+    "https://www.tiktok.com/@user55616921537098/photo/7707679996017478920",
+    "https://www.tiktok.com/@user55616921537098/photo/7708489419161980168",
+    "https://www.tiktok.com/@user55616921537098/photo/7713304012967185672",
+    "https://www.tiktok.com/@user55616921537098/photo/7711465373517860103",
+    "https://www.tiktok.com/@user55616921537098/photo/7707361104296430855",
+    "https://www.tiktok.com/@user55616921537098/photo/7708818316458036488"
+   ]
+  }
+ },
+ "3cd00ebe-be22-48a2-8f85-148353f6a260": {
+  "handle": "vancedeltoid",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "createur",
+    "genre": "homme",
+    "age": "inconnu",
+    "ambiance": "gym bro anonyme cagoulé, salle"
+   },
+   "images": {
+    "types": [
+     "vraie_photo",
+     "capture"
+    ],
+    "principal": "vraie_photo",
+    "detail": "Selfies miroir et photos à la salle d'un bodybuilder toujours masqué par une cagoule pied-de-poule, plus photos d'objets mèmes (pot de créatine, pâtes) ; certains posts finissent sur un écran de verrouillage ou un téléphone qui montre l'appli Buffro."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "contour",
+     "casse": "normale",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "liste",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Gym hot takes from over 4 years of experience",
+    "modele": "« Gym hot takes [from … / as …] » / « Top exercises for [muscle] »"
+   },
+   "nb_slides": {
+    "mediane": 6.5,
+    "min": 3,
+    "max": 7
+   },
+   "cta": {
+    "slide": "PRO TIP Track your tricep workouts… \"Buffro\" app",
+    "legende": null,
+    "placement_produit": "appli Buffro en dernière slide (PRO TIP avec téléphone, ou notification sur l'écran de verrouillage du post rupture)"
+   },
+   "musique": "son original",
+   "regularite": 0.5,
+   "pub_probable": true,
+   "resume": "Un bodybuilder toujours cagoulé en selfies miroir à la salle, avec hot takes, classements et listes d'exercices en texte TikTok blanc, et l'appli Buffro glissée en fin de post.",
+   "preuves": [
+    "https://www.tiktok.com/@vancedeltoid/photo/7715909558245264660",
+    "https://www.tiktok.com/@vancedeltoid/photo/7708101317411081493",
+    "https://www.tiktok.com/@vancedeltoid/photo/7708444739464482068",
+    "https://www.tiktok.com/@vancedeltoid/photo/7707419578472893716",
+    "https://www.tiktok.com/@vancedeltoid/photo/7708831409464446228",
+    "https://www.tiktok.com/@vancedeltoid/photo/7714922389749976341",
+    "https://www.tiktok.com/@vancedeltoid/photo/7706586748268137748",
+    "https://www.tiktok.com/@vancedeltoid/photo/7706999843931082005"
+   ]
+  }
+ },
+ "c07bfb54-c47d-4ee2-ad9f-67a95ff3f504": {
+  "handle": "wellnesschlo",
+  "fiche": {
+   "inactif": true,
+   "dernier_slideshow": "2026-10-08"
+  }
+ },
+ "cafacbd5-7acf-4f5b-ae6f-338ecba6e00d": {
+  "handle": "wroteinpink",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "celebrites",
+    "genre": "femme",
+    "age": "inconnu",
+    "ambiance": "studytok, Gilmore Girls, cosy"
+   },
+   "images": {
+    "types": [
+     "celebrite"
+    ],
+    "principal": "celebrite",
+    "detail": "Captures de la série Gilmore Girls (Rory Gilmore qui étudie, lit, réagit), une par slide."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": true
+    },
+    "interieur": {
+     "police": "TikTok Classic",
+     "taille": "petite",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "minuscules",
+     "mots_en_couleur": false,
+     "emojis": false
+    }
+   },
+   "mecanique": "guide",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "☆ how to study for the spring sat 2027",
+    "modele": "« ☆ how to study for the [examen] »"
+   },
+   "nb_slides": {
+    "mediane": 14,
+    "min": 14,
+    "max": 14
+   },
+   "cta": {
+    "slide": null,
+    "legende": null,
+    "placement_produit": null
+   },
+   "musique": "Monster Mash",
+   "regularite": 1.0,
+   "pub_probable": false,
+   "resume": "Guide d'étude pour le SAT en minuscules blanches sur des captures de Rory dans Gilmore Girls, terminé par un « byee!! ».",
+   "preuves": [
+    "https://www.tiktok.com/@wroteinpink/photo/7702863374358564109"
+   ]
+  }
+ },
+ "ad3eed88-62c4-4c41-8fef-7739fce54da3": {
+  "handle": "zihin.felsefesi",
+  "fiche": {
+   "version": 2,
+   "releve_le": "2026-12-08",
+   "fenetre": {
+    "du": "2026-10-09",
+    "au": "2026-12-08"
+   },
+   "persona": {
+    "visage_createur": "non",
+    "visages_dans_slides": "ia",
+    "genre": "aucun",
+    "age": "inconnu",
+    "ambiance": "psychologie sombre, manipulation, classique"
+   },
+   "images": {
+    "types": [
+     "oeuvre_art",
+     "photo_ia",
+     "dessin",
+     "capture"
+    ],
+    "principal": "oeuvre_art",
+    "detail": "Tableaux et statues classiques (souvent à l'allure générée) ou pictogrammes noirs sur fond uni, puis slides de pub pour l'appli « Beden Dili Sözlüğü » avec captures App Store et « LİNK PROFİLDE! »."
+   },
+   "texte_image": {
+    "couverture": {
+     "police": "sans-serif grasse (Montserrat) ou condensée",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc, un mot en rouge",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    },
+    "interieur": {
+     "police": "sans-serif (Montserrat) ou condensée",
+     "taille": "moyenne",
+     "position": "centre",
+     "couleur": "blanc",
+     "contour_fond": "ombre",
+     "casse": "normale",
+     "mots_en_couleur": true,
+     "emojis": false
+    }
+   },
+   "mecanique": "faits",
+   "serie": false,
+   "couverture": true,
+   "accroche": {
+    "exemple": "Daha önce bilmediğin PSİKOLOJİK GERÇEKLER",
+    "modele": "« [Konu] Hakkında Psikolojik Gerçekler » / « [N] [Psikoloji Hilesi / Taktik] … »"
+   },
+   "nb_slides": {
+    "mediane": 8,
+    "min": 5,
+    "max": 9
+   },
+   "cta": {
+    "slide": "Daha fazlası için bizi takip et / yorum yaz « HOŞLANIYORUM »",
+    "legende": null,
+    "placement_produit": "appli Beden Dili Sözlüğü (langage corporel) en slides 3-4 ou en avant-dernière, avec « LİNK PROFİLDE! »"
+   },
+   "musique": "son original",
+   "regularite": 0.25,
+   "pub_probable": true,
+   "resume": "Faits de psychologie sombre et de langage corporel en turc sur tableaux classiques ou pictogrammes, entrecoupés de slides de pub pour l'appli Beden Dili Sözlüğü.",
+   "preuves": [
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7711376757550501172",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7710627392124964097",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7713881059816951058",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7716592795456113926",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7709177845838286081",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7714982550254488840",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7709906772403719431",
+    "https://www.tiktok.com/@zihin.felsefesi/photo/7714721907932826888"
+   ]
+  }
+ }
+}

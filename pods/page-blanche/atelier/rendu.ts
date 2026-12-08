@@ -54,6 +54,8 @@ export type TexteSlide = {
   couleur?: string;
   /** Pas / taille imposé (titres serrés), sinon mesuré et borné. */
   interligne?: number;
+  /** Largeur de colonne imposée (légende sous une vignette), en px. */
+  largeur?: number;
 };
 
 export type Transcription = {
@@ -397,10 +399,12 @@ function dessinerBloc(
   const droite = e.boite.x + e.boite.l;
   // Largeur permise pour la ligne i à la taille t (alignement à gauche :
   // jusqu'au prochain obstacle à droite de CETTE ligne).
+  const titreCondense = Boolean(t.police);
   const largeurPermise = (t: number, i: number) => {
     const base = premiereBase + i * t * ratioPas;
     if (alignement === "gauche") return bordDroit(e, geo, base - t * 0.8, base + t * 0.3) - e.boite.x;
     if (alignement === "droite") return uneLigne ? droite - 32 : largeurOrigine * 1.25;
+    if (titreCondense && !uneLigne) return Math.min(largeurOrigine * 1.25, 2 * Math.min(centre - 20, geo.largeur - 20 - centre));
     return uneLigne ? 2 * Math.min(centre - 32, geo.largeur - 32 - centre) : largeurOrigine * 1.25;
   };
 
@@ -408,9 +412,11 @@ function dessinerBloc(
   // l'auteur l'aurait fait. Bloc multi-lignes : d'abord la largeur de colonne
   // d'origine, puis plus large ; en dernier recours, police plus petite.
   const essais: { taille: number; largeurDe: (i: number) => number }[] = [];
+  // Colonne de coupe : celle d'origine, ou `largeur` si le bloc l'impose.
+  const colonne = t.largeur ?? largeurOrigine * 1.04;
   for (let k = 1; k >= RETRAIT_MAX - 1e-9; k -= 0.04) {
     const t = tailleOrigine * k;
-    if (!uneLigne) essais.push({ taille: t, largeurDe: (i) => Math.min(largeurOrigine * 1.04, largeurPermise(t, i)) });
+    if (!uneLigne) essais.push({ taille: t, largeurDe: (i) => Math.min(colonne, largeurPermise(t, i)) });
     essais.push({ taille: t, largeurDe: (i) => largeurPermise(t, i) });
   }
   let choix: { taille: number; lignes: LigneMise[] } | null = null;

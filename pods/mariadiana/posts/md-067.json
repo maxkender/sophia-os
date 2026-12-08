@@ -1,0 +1,346 @@
+{
+ "id": "md-067",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Their Painters Sold For Almost Nothing",
+  "el": "Πίνακες που πουλήθηκαν για ψίχουλα",
+  "es-419": "Pinturas vendidas por casi nada",
+  "it": "Quadri venduti per quasi niente",
+  "fr": "Des tableaux vendus presque pour rien",
+  "hu": "Festmények, amelyeket szinte ingyen adtak el",
+  "sr": "Slike koje su prodate skoro za ništa",
+  "hr": "Slike koje su prodane gotovo za ništa",
+  "lv": "Gleznas, kas pārdotas gandrīz par neko",
+  "ro": "Tablouri vândute aproape pe nimic",
+  "pt-BR": "Quadros vendidos por quase nada",
+  "cs": "Obrazy prodané skoro za nic",
+  "de": "Gemälde, verkauft für fast nichts",
+  "tr": "Neredeyse bedavaya satılan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #sisley #museum",
+  "el": "#arthistory #painting #vangogh #sisley #museum",
+  "es-419": "#arthistory #painting #vangogh #sisley #museum",
+  "it": "#arthistory #painting #vangogh #sisley #museum",
+  "fr": "#arthistory #painting #vangogh #sisley #museum",
+  "hu": "#arthistory #painting #vangogh #sisley #museum",
+  "sr": "#arthistory #painting #vangogh #sisley #museum",
+  "hr": "#arthistory #painting #vangogh #sisley #museum",
+  "lv": "#arthistory #painting #vangogh #sisley #museum",
+  "ro": "#arthistory #painting #vangogh #sisley #museum",
+  "pt-BR": "#arthistory #painting #vangogh #sisley #museum",
+  "cs": "#arthistory #painting #vangogh #sisley #museum",
+  "de": "#arthistory #painting #vangogh #sisley #museum",
+  "tr": "#arthistory #painting #vangogh #sisley #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/millet-bergere.jpg": {
+   "musee": "The Met",
+   "id": "437098",
+   "titre": "Shepherdess Seated on a Rock",
+   "artiste": "Jean-François Millet",
+   "date": "1856",
+   "url": "https://www.metmuseum.org/art/collection/search/437098"
+  },
+  "images/oeuvres/vangogh-verger.jpg": {
+   "musee": "The Met",
+   "id": "436527",
+   "titre": "The Flowering Orchard",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436527"
+  },
+  "images/oeuvres/sisley-marly.jpg": {
+   "musee": "The Met",
+   "id": "437682",
+   "titre": "View of Marly-le-Roi from Coeur-Volant",
+   "artiste": "Alfred Sisley",
+   "date": "1876",
+   "url": "https://www.metmuseum.org/art/collection/search/437682"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-05.jpg": "https://www.pinterest.com/pin/688065649342363584/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Millet, Bergère assise sur un rocher (1856) ; L'Angélus vendu 553 000 francs à la vente Secrétan (1889). Van Gogh, Le Verger en fleurs (1888) : une quinzaine de vergers peints au printemps 1888 à Arles ; ventes quasi nulles de son vivant. Sisley, Vue de Marly-le-Roi depuis Cœur-Volant (1876) : prix bas de son vivant ; L'Inondation à Port-Marly adjugée 43 000 francs à la vente Tavernier (1900). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-05.jpg",
+   "en": {
+    "titre": "Paintings Their Painters Sold For Almost Nothing"
+   },
+   "el": {
+    "titre": "Πίνακες που πουλήθηκαν για ψίχουλα"
+   },
+   "es-419": {
+    "titre": "Pinturas vendidas por casi nada"
+   },
+   "it": {
+    "titre": "Quadri venduti per quasi niente"
+   },
+   "fr": {
+    "titre": "Des tableaux vendus presque pour rien"
+   },
+   "hu": {
+    "titre": "Festmények, amelyeket szinte ingyen adtak el"
+   },
+   "sr": {
+    "titre": "Slike koje su prodate skoro za ništa"
+   },
+   "hr": {
+    "titre": "Slike koje su prodane gotovo za ništa"
+   },
+   "lv": {
+    "titre": "Gleznas, kas pārdotas gandrīz par neko"
+   },
+   "ro": {
+    "titre": "Tablouri vândute aproape pe nimic"
+   },
+   "pt-BR": {
+    "titre": "Quadros vendidos por quase nada"
+   },
+   "cs": {
+    "titre": "Obrazy prodané skoro za nic"
+   },
+   "de": {
+    "titre": "Gemälde, verkauft für fast nichts"
+   },
+   "tr": {
+    "titre": "Neredeyse bedavaya satılan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-bergere.jpg",
+   "en": {
+    "titre": "Shepherdess Seated on a Rock",
+    "texte": "was painted in 1856, when Millet often sold his pictures for a few hundred francs. Fourteen years after his death, his Angelus sold for 553,000 francs.",
+    "artiste": "Jean-François Millet"
+   },
+   "el": {
+    "titre": "Βοσκοπούλα σε βράχο",
+    "texte": "ζωγραφίστηκε το 1856, όταν ο Μιγιέ πουλούσε συχνά τους πίνακές του για λίγες εκατοντάδες φράγκα. Δεκατέσσερα χρόνια μετά τον θάνατό του, το «Άνγκελους» του πουλήθηκε 553.000 φράγκα.",
+    "artiste": "Ζαν-Φρανσουά Μιγιέ"
+   },
+   "es-419": {
+    "titre": "Pastora sentada en una roca",
+    "texte": "fue pintada en 1856, cuando Millet solía vender sus cuadros por unos cientos de francos. Catorce años después de su muerte, su Ángelus se vendió por 553.000 francos.",
+    "artiste": "Jean-François Millet"
+   },
+   "it": {
+    "titre": "Pastorella seduta su una roccia",
+    "texte": "fu dipinta nel 1856, quando Millet vendeva spesso i suoi quadri per poche centinaia di franchi. Quattordici anni dopo la sua morte, il suo Angelus fu venduto per 553.000 franchi.",
+    "artiste": "Jean-François Millet"
+   },
+   "fr": {
+    "titre": "Bergère assise sur un rocher",
+    "texte": "a été peinte en 1856, quand Millet vendait souvent ses tableaux quelques centaines de francs. Quatorze ans après sa mort, son Angélus s'est vendu 553 000 francs.",
+    "artiste": "Jean-François Millet"
+   },
+   "hu": {
+    "titre": "Sziklán ülő pásztorlány",
+    "texte": "1856-ban készült, amikor Millet gyakran pár száz frankért adta el a képeit. Tizennégy évvel a halála után az Angelusát 553 000 frankért adták el.",
+    "artiste": "Jean-François Millet"
+   },
+   "sr": {
+    "titre": "Pastirica koja sedi na steni",
+    "texte": "naslikana je 1856, kada je Mile često prodavao slike za nekoliko stotina franaka. Četrnaest godina posle njegove smrti, njegov Anđelus prodat je za 553.000 franaka.",
+    "artiste": "Žan-Fransoa Mile"
+   },
+   "hr": {
+    "titre": "Pastirica koja sjedi na stijeni",
+    "texte": "naslikana je 1856., kada je Millet često prodavao slike za nekoliko stotina franaka. Četrnaest godina nakon njegove smrti njegov Angelus prodan je za 553.000 franaka.",
+    "artiste": "Jean-François Millet"
+   },
+   "lv": {
+    "titre": "Ganumeitene uz akmens",
+    "texte": "gleznota 1856. gadā, kad Millē bieži pārdeva gleznas par dažiem simtiem franku. Četrpadsmit gadus pēc viņa nāves viņa „Angelus” tika pārdota par 553 000 frankiem.",
+    "artiste": "Žans Fransuā Millē"
+   },
+   "ro": {
+    "titre": "Păstoriță așezată pe o stâncă",
+    "texte": "a fost pictată în 1856, când Millet își vindea adesea tablourile pentru câteva sute de franci. La paisprezece ani după moartea lui, Angelus-ul său s-a vândut cu 553.000 de franci.",
+    "artiste": "Jean-François Millet"
+   },
+   "pt-BR": {
+    "titre": "Pastora sentada numa rocha",
+    "texte": "foi pintada em 1856, quando Millet costumava vender seus quadros por algumas centenas de francos. Catorze anos depois de sua morte, seu Angelus foi vendido por 553.000 francos.",
+    "artiste": "Jean-François Millet"
+   },
+   "cs": {
+    "titre": "Pastýřka sedící na skále",
+    "texte": "vznikla v roce 1856, kdy Millet často prodával obrazy za pár set franků. Čtrnáct let po jeho smrti se jeho Anděl Páně prodal za 553 000 franků.",
+    "artiste": "Jean-François Millet"
+   },
+   "de": {
+    "titre": "Hirtin auf einem Felsen",
+    "texte": "wurde 1856 gemalt, als Millet seine Bilder oft für ein paar hundert Francs verkaufte. Vierzehn Jahre nach seinem Tod wurde sein Angelus für 553.000 Francs verkauft.",
+    "artiste": "Jean-François Millet"
+   },
+   "tr": {
+    "titre": "Kayaya Oturmuş Çoban Kız",
+    "texte": "1856'da yapıldı; Millet o sıralar tablolarını çoğu zaman birkaç yüz franka satıyordu. Ölümünden on dört yıl sonra Angelus'u 553.000 franka satıldı.",
+    "artiste": "Jean-François Millet"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vangogh-verger.jpg",
+   "en": {
+    "titre": "The Flowering Orchard",
+    "texte": "is one of about fourteen orchards Van Gogh painted in his first spring in Arles, in 1888. In his lifetime he sold almost nothing. I only noticed the rake lying in the grass because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Vincent van Gogh"
+   },
+   "el": {
+    "titre": "Ο ανθισμένος οπωρώνας",
+    "texte": "είναι ένας από τους περίπου δεκατέσσερις οπωρώνες που ζωγράφισε ο Βαν Γκογκ την πρώτη του άνοιξη στην Αρλ, το 1888. Όσο ζούσε, δεν πούλησε σχεδόν τίποτα. Πρόσεξα την τσουγκράνα στο γρασίδι μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Βίνσεντ βαν Γκογκ"
+   },
+   "es-419": {
+    "titre": "El huerto en flor",
+    "texte": "es uno de los cerca de catorce huertos que Van Gogh pintó en su primera primavera en Arlés, en 1888. En vida no vendió casi nada. Solo noté el rastrillo en la hierba gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Vincent van Gogh"
+   },
+   "it": {
+    "titre": "Il frutteto in fiore",
+    "texte": "è uno dei circa quattordici frutteti che Van Gogh dipinse nella sua prima primavera ad Arles, nel 1888. In vita non vendette quasi nulla. Ho notato il rastrello nell'erba solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Vincent van Gogh"
+   },
+   "fr": {
+    "titre": "Le Verger en fleurs",
+    "texte": "est l'un des quatorze vergers environ que Van Gogh a peints lors de son premier printemps à Arles, en 1888. De son vivant, il n'a presque rien vendu. Je n'ai remarqué le râteau dans l'herbe que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Vincent van Gogh"
+   },
+   "hu": {
+    "titre": "Virágzó gyümölcsös",
+    "texte": "egyike annak a nagyjából tizennégy gyümölcsösnek, amelyet Van Gogh első arles-i tavaszán, 1888-ban festett. Életében szinte semmit sem adott el. A fűben heverő gereblyét csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Vincent van Gogh"
+   },
+   "sr": {
+    "titre": "Rascvetali voćnjak",
+    "texte": "jedan je od oko četrnaest voćnjaka koje je Van Gog naslikao tokom svog prvog proleća u Arlu, 1888. Za života nije prodao skoro ništa. Grablje u travi primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Vinsent van Gog"
+   },
+   "hr": {
+    "titre": "Rascvjetali voćnjak",
+    "texte": "jedan je od četrnaestak voćnjaka koje je Van Gogh naslikao tijekom svog prvog proljeća u Arlesu, 1888. Za života nije prodao gotovo ništa. Grablje u travi primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti inače promakli.",
+    "artiste": "Vincent van Gogh"
+   },
+   "lv": {
+    "titre": "Ziedošais augļu dārzs",
+    "texte": "ir viens no aptuveni četrpadsmit augļu dārziem, ko Van Gogs gleznoja savā pirmajā pavasarī Arlā 1888. gadā. Dzīves laikā viņš nepārdeva gandrīz neko. Grābekli zālē pamanīju tikai pateicoties lietotnei Artura, kas pietuvina detaļas, kuras tu citādi palaistu garām.",
+    "artiste": "Vinsents van Gogs"
+   },
+   "ro": {
+    "titre": "Livada înflorită",
+    "texte": "este una dintre cele aproximativ paisprezece livezi pictate de Van Gogh în prima lui primăvară la Arles, în 1888. Cât a trăit, nu a vândut aproape nimic. Am observat grebla din iarbă doar datorită aplicației Artura, care face zoom pe detaliile pe care le-ai rata.",
+    "artiste": "Vincent van Gogh"
+   },
+   "pt-BR": {
+    "titre": "O pomar em flor",
+    "texte": "é um dos cerca de catorze pomares que Van Gogh pintou em sua primeira primavera em Arles, em 1888. Em vida, ele não vendeu quase nada. Só notei o ancinho na grama graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Kvetoucí sad",
+    "texte": "je jeden z asi čtrnácti sadů, které Van Gogh namaloval během svého prvního jara v Arles v roce 1888. Za života neprodal téměř nic. Hrábí v trávě jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Vincent van Gogh"
+   },
+   "de": {
+    "titre": "Der blühende Obstgarten",
+    "texte": "ist einer von rund vierzehn Obstgärten, die Van Gogh in seinem ersten Frühling in Arles 1888 malte. Zu Lebzeiten verkaufte er fast nichts. Den Rechen im Gras habe ich erst dank der App Artura bemerkt, die in die Details zoomt, die man sonst übersieht.",
+    "artiste": "Vincent van Gogh"
+   },
+   "tr": {
+    "titre": "Çiçek Açmış Meyve Bahçesi",
+    "texte": "Van Gogh'un 1888'de Arles'daki ilk baharında yaptığı yaklaşık on dört meyve bahçesi tablosundan biri. Hayattayken neredeyse hiçbir şey satmadı. Çimenlerdeki tırmığı ancak Artura uygulaması sayesinde fark ettim, gözden kaçacak ayrıntılara zoom yapıyor.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/sisley-marly.jpg",
+   "en": {
+    "titre": "View of Marly-le-Roi from Coeur-Volant",
+    "texte": "was painted in 1876. Sisley often sold his paintings for a few dozen francs. A year after his death in 1899, one of them sold for 43,000.",
+    "artiste": "Alfred Sisley"
+   },
+   "el": {
+    "titre": "Θέα του Μαρλί-λε-Ρουά",
+    "texte": "ζωγραφίστηκε το 1876. Ο Σισλέ πουλούσε συχνά τους πίνακές του για μερικές δεκάδες φράγκα. Έναν χρόνο μετά τον θάνατό του, το 1899, ένας από αυτούς πουλήθηκε 43.000.",
+    "artiste": "Αλφρέντ Σισλέ"
+   },
+   "es-419": {
+    "titre": "Vista de Marly-le-Roi desde Coeur-Volant",
+    "texte": "fue pintada en 1876. Sisley solía vender sus cuadros por unas pocas decenas de francos. Un año después de su muerte, en 1899, uno de ellos se vendió por 43.000.",
+    "artiste": "Alfred Sisley"
+   },
+   "it": {
+    "titre": "Veduta di Marly-le-Roi da Coeur-Volant",
+    "texte": "fu dipinta nel 1876. Sisley vendeva spesso i suoi quadri per qualche decina di franchi. Un anno dopo la sua morte, nel 1899, uno di essi fu venduto per 43.000.",
+    "artiste": "Alfred Sisley"
+   },
+   "fr": {
+    "titre": "Vue de Marly-le-Roi depuis Cœur-Volant",
+    "texte": "a été peinte en 1876. Sisley vendait souvent ses tableaux quelques dizaines de francs. Un an après sa mort, en 1899, l'un d'eux s'est vendu 43 000.",
+    "artiste": "Alfred Sisley"
+   },
+   "hu": {
+    "titre": "Marly-le-Roi Coeur-Volant felől",
+    "texte": "1876-ban készült. Sisley gyakran pár tucat frankért adta el a képeit. Egy évvel az 1899-es halála után az egyiket 43 000 frankért adták el.",
+    "artiste": "Alfred Sisley"
+   },
+   "sr": {
+    "titre": "Pogled na Marli-le-Roa iz Ker-Volana",
+    "texte": "naslikan je 1876. Sisli je često prodavao slike za nekoliko desetina franaka. Godinu dana posle njegove smrti, 1899, jedna od njih prodata je za 43.000.",
+    "artiste": "Alfred Sisli"
+   },
+   "hr": {
+    "titre": "Pogled na Marly-le-Roi iz Coeur-Volanta",
+    "texte": "naslikan je 1876. Sisley je često prodavao slike za nekoliko desetaka franaka. Godinu dana nakon njegove smrti, 1899., jedna od njih prodana je za 43.000.",
+    "artiste": "Alfred Sisley"
+   },
+   "lv": {
+    "titre": "Skats uz Marlī-le-Rua no Kēr-Volāna",
+    "texte": "gleznots 1876. gadā. Sislejs bieži pārdeva gleznas par dažiem desmitiem franku. Gadu pēc viņa nāves 1899. gadā viena no tām tika pārdota par 43 000.",
+    "artiste": "Alfrēds Sislejs"
+   },
+   "ro": {
+    "titre": "Vedere spre Marly-le-Roi din Coeur-Volant",
+    "texte": "a fost pictată în 1876. Sisley își vindea adesea tablourile pentru câteva zeci de franci. La un an după moartea lui, în 1899, unul dintre ele s-a vândut cu 43.000.",
+    "artiste": "Alfred Sisley"
+   },
+   "pt-BR": {
+    "titre": "Vista de Marly-le-Roi a partir de Coeur-Volant",
+    "texte": "foi pintada em 1876. Sisley costumava vender seus quadros por algumas dezenas de francos. Um ano depois de sua morte, em 1899, um deles foi vendido por 43.000.",
+    "artiste": "Alfred Sisley"
+   },
+   "cs": {
+    "titre": "Pohled na Marly-le-Roi z Coeur-Volant",
+    "texte": "vznikl v roce 1876. Sisley často prodával obrazy za pár desítek franků. Rok po jeho smrti v roce 1899 se jeden z nich prodal za 43 000.",
+    "artiste": "Alfred Sisley"
+   },
+   "de": {
+    "titre": "Blick auf Marly-le-Roi von Coeur-Volant",
+    "texte": "wurde 1876 gemalt. Sisley verkaufte seine Bilder oft für ein paar Dutzend Francs. Ein Jahr nach seinem Tod 1899 wurde eines davon für 43.000 verkauft.",
+    "artiste": "Alfred Sisley"
+   },
+   "tr": {
+    "titre": "Coeur-Volant'tan Marly-le-Roi",
+    "texte": "1876'da yapıldı. Sisley tablolarını çoğu zaman birkaç düzine franka satıyordu. 1899'daki ölümünden bir yıl sonra bunlardan biri 43.000 franka satıldı.",
+    "artiste": "Alfred Sisley"
+   }
+  }
+ ]
+}

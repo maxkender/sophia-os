@@ -1,0 +1,538 @@
+{
+ "id": "cp-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+  "vues": 202500,
+  "publie_le": "2026-12-04",
+  "accroche": "simple ways to make life exciting"
+ },
+ "titre": {
+  "en": "simple ways to make life exciting",
+  "hu": "egyszerű módok, hogy izgalmassá tedd az életed",
+  "sr": "jednostavni načini da ti život bude uzbudljiv",
+  "it": "modi semplici per rendere la vita emozionante",
+  "pt-BR": "jeitos simples de deixar a vida emocionante",
+  "ro": "moduri simple să faci viața mai palpitantă",
+  "tr": "hayatı heyecanlı yapmanın basit yolları"
+ },
+ "legendes": {
+  "en": "which one are you trying this week?\n\n#inspiration #mindful #lifeisgood #passionproject #journaling",
+  "hu": "melyiket próbálod ki ezen a héten?\n\n#inspiráció #tudatosság #azéletszép #napló #hobbi",
+  "sr": "šta ćeš probati ove nedelje?\n\n#inspiracija #svesnost #životjelep #dnevnik #hobi",
+  "it": "quale provi questa settimana?\n\n#ispirazione #mindfulness #lavitaèbella #diario #hobby",
+  "pt-BR": "qual você vai testar essa semana?\n\n#inspiracao #mindfulness #avidaeboa #diario #hobby",
+  "ro": "pe care îl încerci săptămâna asta?\n\n#inspiratie #mindfulness #viataefrumoasa #jurnal #hobby",
+  "tr": "bu hafta hangisini deneyeceksin?\n\n#ilham #farkındalık #hayatgüzel #günlük #hobi"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7634520300423564052"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#55070a",
+  "sous": "#55070a"
+ },
+ "notes": "Preuve : « simple ways to make life exiting » (202,5 k vues en 4 jours, 04/12), deuxième de la liste des posts prouvés de la boîte du 08/12 (rangée par vues par jour). Son post rose (fond #FBF0F4), tout son texte en bordeaux #55070a, la deuxième ligne de couverture en gras (Arimo Bold, SIL OFL, réglée sur sa largeur). « exiting » corrigé en « exciting ». Remake SANS IA : 5 de ses 7 slides (1080 × 1268, complétées avec son fond), ses textes effacés et réécrits à ses tailles (mesurées par largeur, superposées). Slides sautées : 4 (une capture de tweet avec @ et nom) et 7 (un mur de photos avec visages). Retouches : slide 2, l'@ manuscrit et le nom du restaurant sur la carte floutés ; slide 3, le titre et l'éditeur du livre de sudoku floutés ; « journal », le titre du livre derrière le carnet flouté. La silhouette à contre-jour de la dernière slide n'est pas reconnaissable. Le guide « finding your lifes purpose » (229,6 k, premier de la liste) attend : ses listes à puces ne se mettent pas encore en page. Slide d'appli en 4 : Sophia sur son café sur son carnet (7708829194670574870, slide 2), « learn one new thing every day » ; Artura sur « Landscape at Sunset » d'Aert van der Neer (1650s, The Met 437191), « fall in love with one painting a day ». Traduit à la main.",
+ "images": {
+  "images/source/7715466634353233174/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 1
+  },
+  "images/source/7715466634353233174/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 2
+  },
+  "images/source/7715466634353233174/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 3
+  },
+  "images/source/7715466634353233174/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 5
+  },
+  "images/source/7715466634353233174/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 6
+  },
+  "images/source/7708829194670574870/2.jpg": {
+   "source": "sa slide (son café sur son carnet)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7708829194670574870",
+   "slide": 2
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/van-der-neer-coucher.jpg": {
+   "musee": "The Met",
+   "id": "437191",
+   "titre": "Landscape at Sunset",
+   "artiste": "Aert van der Neer",
+   "date": "1650s",
+   "url": "https://www.metmuseum.org/art/collection/search/437191"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7715466634353233174/1.jpg",
+   "efface": [
+    [
+     25,
+     615,
+     940,
+     250
+    ]
+   ],
+   "obstacles": [
+    [
+     662,
+     100,
+     425,
+     555
+    ],
+    [
+     540,
+     835,
+     550,
+     420
+    ]
+   ],
+   "bloc": {
+    "x": 29.7,
+    "base": 678,
+    "titre": 82.6,
+    "pas": 82,
+    "sous": 114.6,
+    "pasSous": 112,
+    "xSous": 30.3,
+    "ecart": 118,
+    "bas": 840,
+    "min": 0.6,
+    "sousGras": true,
+    "sousMin": 70
+   },
+   "en": {
+    "titre": "simple ways to",
+    "sous": "make life exciting"
+   },
+   "hu": {
+    "titre": "egyszerű módok, hogy",
+    "sous": "izgalmassá tedd az életed"
+   },
+   "sr": {
+    "titre": "jednostavni načini da",
+    "sous": "ti život bude uzbudljiv"
+   },
+   "it": {
+    "titre": "modi semplici per",
+    "sous": "rendere la vita emozionante"
+   },
+   "pt-BR": {
+    "titre": "jeitos simples de",
+    "sous": "deixar a vida emocionante"
+   },
+   "ro": {
+    "titre": "moduri simple să",
+    "sous": "faci viața mai palpitantă"
+   },
+   "tr": {
+    "titre": "hayatı heyecanlı",
+    "sous": "yapmanın basit yolları"
+   }
+  },
+  {
+   "image": "images/source/7715466634353233174/2.jpg",
+   "efface": [
+    [
+     55,
+     300,
+     900,
+     280
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      840,
+      960,
+      215,
+      40
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      750,
+      1160,
+      300,
+      35
+     ],
+     "rayon": 6
+    }
+   ],
+   "obstacles": [
+    [
+     540,
+     535,
+     550,
+     320
+    ],
+    [
+     528,
+     900,
+     530,
+     325
+    ]
+   ],
+   "bloc": {
+    "x": 59.5,
+    "base": 376,
+    "titre": 96.4,
+    "pas": 94,
+    "bas": 600,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "make acquaintance\ncards and hand\nthem out"
+   },
+   "hu": {
+    "titre": "készíts bemutatkozó kártyákat, és oszd szét őket"
+   },
+   "sr": {
+    "titre": "napravi kartice za upoznavanje i deli ih ljudima"
+   },
+   "it": {
+    "titre": "crea dei biglietti per fare conoscenza e distribuiscili"
+   },
+   "pt-BR": {
+    "titre": "faça cartões de apresentação e distribua por aí"
+   },
+   "ro": {
+    "titre": "fă-ți cărți de vizită de cunoștință și împarte-le"
+   },
+   "tr": {
+    "titre": "tanışma kartları hazırla ve insanlara dağıt"
+   }
+  },
+  {
+   "image": "images/source/7715466634353233174/3.jpg",
+   "efface": [
+    [
+     55,
+     170,
+     1010,
+     420
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      560,
+      650,
+      350,
+      135
+     ],
+     "rayon": 8
+    },
+    {
+     "type": "flou",
+     "box": [
+      720,
+      1095,
+      170,
+      60
+     ],
+     "rayon": 6
+    }
+   ],
+   "obstacles": [
+    [
+     190,
+     620,
+     820,
+     580
+    ]
+   ],
+   "bloc": {
+    "x": 60.6,
+    "base": 245,
+    "titre": 89.4,
+    "pas": 88,
+    "bas": 610,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "try out a new hobby\nevery week. even things\nyou know (think) you\nwould never like"
+   },
+   "hu": {
+    "titre": "próbálj ki minden héten egy új hobbit. még olyat is, amiről tudod (hiszed), hogy sosem tetszene"
+   },
+   "sr": {
+    "titre": "svake nedelje probaj novi hobi. čak i ono za šta znaš (misliš) da ti se nikad ne bi svidelo"
+   },
+   "it": {
+    "titre": "prova un hobby nuovo ogni settimana. anche cose che sai (pensi) che non ti piacerebbero mai"
+   },
+   "pt-BR": {
+    "titre": "teste um hobby novo toda semana. até coisas que você sabe (acha) que nunca iria gostar"
+   },
+   "ro": {
+    "titre": "încearcă un hobby nou în fiecare săptămână. chiar și lucruri despre care știi (crezi) că nu ți-ar plăcea"
+   },
+   "tr": {
+    "titre": "her hafta yeni bir hobi dene. asla sevmeyeceğini bildiğin (sandığın) şeyleri bile"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7708829194670574870/2.jpg",
+     "box": [
+      516,
+      144,
+      510,
+      354
+     ],
+     "a": [
+      520,
+      70
+     ]
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-der-neer-coucher.jpg",
+     "a": [
+      470,
+      60,
+      580,
+      409
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     460,
+     50,
+     600,
+     440
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 55,
+    "base": 640,
+    "titre": 89.4,
+    "pas": 88,
+    "sous": 58,
+    "pasSous": 58,
+    "xSous": 58,
+    "ecart": 76,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn one new\nthing every day",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "fall in love with\none painting a day",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj meg minden\nnap egy új dolgot",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "szeress bele napi\negy festménybe",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "svaki dan nauči\njednu novu stvar",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "zaljubi se u jednu\nsliku dnevno",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara una cosa\nnuova ogni giorno",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "innamorati di un\ndipinto al giorno",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda uma coisa\nnova todo dia",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "se apaixone por uma\npintura por dia",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață un lucru\nnou în fiecare zi",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "îndrăgostește-te de\nun tablou pe zi",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "her gün yeni bir\nşey öğren",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "her gün bir tabloya\nâşık ol",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7715466634353233174/5.jpg",
+   "efface": [
+    [
+     45,
+     115,
+     1010,
+     515
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      735,
+      610,
+      320,
+      130
+     ],
+     "rayon": 8
+    }
+   ],
+   "obstacles": [
+    [
+     610,
+     600,
+     460,
+     600
+    ]
+   ],
+   "bloc": {
+    "x": 47.6,
+    "base": 195,
+    "titre": 89.2,
+    "pas": 87,
+    "bas": 600,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "journal at the end of\nevery day to make your\nlife art and collect\nmaterial for your memoir\n(you can lie a little)"
+   },
+   "hu": {
+    "titre": "írj naplót minden este, hogy az életed művészet legyen, és gyűjts anyagot a memoárodhoz (füllenthetsz egy kicsit)"
+   },
+   "sr": {
+    "titre": "piši dnevnik na kraju svakog dana da ti život postane umetnost i skupljaj materijal za memoare (možeš malo da slažeš)"
+   },
+   "it": {
+    "titre": "scrivi un diario ogni sera per rendere la tua vita arte e raccogliere materiale per le tue memorie (puoi mentire un po')"
+   },
+   "pt-BR": {
+    "titre": "escreva no diário no fim de cada dia pra fazer da sua vida arte e juntar material pras suas memórias (pode mentir um pouquinho)"
+   },
+   "ro": {
+    "titre": "scrie în jurnal la final de zi ca să-ți faci viața artă și să strângi material pentru memoriile tale (poți minți puțin)"
+   },
+   "tr": {
+    "titre": "hayatını sanata çevirmek ve anıların için malzeme toplamak için her akşam günlük yaz (biraz yalan söyleyebilirsin)"
+   }
+  },
+  {
+   "image": "images/source/7715466634353233174/6.jpg",
+   "efface": [
+    [
+     50,
+     140,
+     900,
+     345
+    ]
+   ],
+   "obstacles": [
+    [
+     495,
+     480,
+     575,
+     725
+    ]
+   ],
+   "bloc": {
+    "x": 50.6,
+    "base": 215,
+    "titre": 89.7,
+    "pas": 88,
+    "bas": 470,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "look at the sunset or\nsunrise for ten minutes\nevery day (in silence)"
+   },
+   "hu": {
+    "titre": "nézd a naplementét vagy a napfelkeltét tíz percig minden nap (csendben)"
+   },
+   "sr": {
+    "titre": "gledaj zalazak ili izlazak sunca deset minuta svaki dan (u tišini)"
+   },
+   "it": {
+    "titre": "guarda il tramonto o l'alba per dieci minuti ogni giorno (in silenzio)"
+   },
+   "pt-BR": {
+    "titre": "olhe o pôr do sol ou o nascer do sol por dez minutos todo dia (em silêncio)"
+   },
+   "ro": {
+    "titre": "privește apusul sau răsăritul zece minute în fiecare zi (în liniște)"
+   },
+   "tr": {
+    "titre": "her gün on dakika gün batımını ya da doğuşunu izle (sessizce)"
+   }
+  }
+ ]
+}

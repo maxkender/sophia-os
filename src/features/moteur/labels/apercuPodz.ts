@@ -69,6 +69,32 @@ export function versApercuPodz(brut: unknown): ApercuPodz {
   };
 }
 
+// 8/12 : pour la page des labels, les comptes modèles de tous les podz du label.
+export interface ModeleDuLabel {
+  handle: string;
+  /** Faux : aucun de ses podz n'est actif. */
+  actif: boolean;
+  /** Les podz qui le refont. */
+  podz: string[];
+}
+
+/** Les comptes modèles des podz du label, une fois chacun (sans tenir compte de la casse), dans l'ordre des podz. */
+export function modelesDesPodz(podz: PodzDuLabel[]): ModeleDuLabel[] {
+  const parHandle = new Map<string, ModeleDuLabel>();
+  for (const p of podz) {
+    for (const h of p.modeles) {
+      const deja = parHandle.get(h.toLowerCase());
+      if (deja) {
+        deja.actif ||= p.actif;
+        if (!deja.podz.includes(p.nom)) deja.podz.push(p.nom);
+      } else {
+        parHandle.set(h.toLowerCase(), { handle: h, actif: p.actif, podz: [p.nom] });
+      }
+    }
+  }
+  return [...parHandle.values()];
+}
+
 export async function lireApercuPodz(labelId: string): Promise<ApercuPodz> {
   const { data, error } = await supabase.rpc("label_podz_apercu", { p_label: labelId });
   if (error) throw new Error(error.message);

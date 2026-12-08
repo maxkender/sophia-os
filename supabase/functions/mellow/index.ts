@@ -797,6 +797,18 @@ Deno.serve(async (request) => {
           : null;
         return json({ ok: true, freelancer_id: f.freelancerId ?? f.id ?? null, freelancer_uuid: f.uuid ?? null, lien });
       }
+      // 08/12 : lecture seule d'une tâche déjà créée (son statut chez Mellow), pour ne jamais payer deux fois.
+      // Plusieurs chemins essayés (non documentés) : rien n'est écrit, ni chez Mellow ni en base.
+      case "lire_tache": {
+        const uuid = String(corps.uuid ?? "").trim();
+        if (!/^[0-9a-f-]{36}$/i.test(uuid)) return json({ ok: false, error: "uuid invalide" }, 400);
+        const essais: Record<string, unknown> = {};
+        for (const chemin of [`/customer/tasks/${uuid}`, `/customer/tasks?uuid=${uuid}`, `/customer/tasks/view?uuid=${uuid}`]) {
+          const r = await lire<unknown>(chemin);
+          essais[chemin.replace(uuid, "{uuid}")] = r.ok ? r.data : { erreur: r.error };
+        }
+        return json({ ok: true, essais });
+      }
       case "reinviter":
         return json(await reinviter(corps));
       case "poster_sync":

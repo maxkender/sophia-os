@@ -208,7 +208,9 @@ python3 -I eclaireur/outils/apify.py chercher --pays DE --reste 11.40 "requête 
 ```
 
 Huit requêtes au plus par lancement. `--reste` est le `reste_usd` du budget,
-moins ce que tu as dépensé depuis. **L'unité est le compte, pas le post** :
+moins ce que tu as dépensé depuis. La recherche ne rend que les posts des trois
+derniers mois (`--periode 6months` pour une niche rare), vus depuis le pays de
+`--pays` ; si ce pays échoue, l'outil relance seul vu des États-Unis. **L'unité est le compte, pas le post** :
 trouver dix fois la même accroche n'apporte rien, l'outil rend donc la liste
 des comptes qui publient des slideshows.
 
@@ -382,13 +384,16 @@ bloque ta prochaine routine dessus.
 
 ## Ce qui a été mesuré
 
-- **Coût** : 0,0031 $ par post relevé. Une recherche de 8 mots-clés coûte
-  environ 0,30 $ à 0,50 $ ; 10 comptes à 12 posts, 0,40 $ ; un compte à 40
-  posts, 0,12 $. Un sujet large (l'art dans 17 langues, le 23/11) : 72 requêtes,
+- **Coût** : la recherche (deepmine~tiktok-video-search depuis le 08/12)
+  coûte 0,00025 $ par résultat : 8 mots-clés à 20 résultats, 0,04 $. Le relevé
+  des profils (clockworks) coûte 0,0031 $ par post : 10 comptes à 12 posts,
+  0,40 $ ; un compte à 40 posts, 0,12 $. Avant le 08/12, la recherche passait
+  aussi par clockworks : 0,30 $ à 0,50 $ les 8 mots-clés, et moins de slideshows. Un sujet large (l'art dans 17 langues, le 23/11) : 72 requêtes,
   87 profils à 25 posts, 37 cartes, 10,25 $.
 - **Proxy** : une requête est coupée après 30 secondes ; l'outil lance donc les
   runs en asynchrone et attend.
-- **Slideshow** : `isSlideshow` est le seul critère fiable. L'adresse à donner
+- **Slideshow** : `isSlideshow` est le seul critère fiable (la recherche le
+  tire de `isPhotoPost`, avec toutes les images des slides). L'adresse à donner
   est `https://www.tiktok.com/@compte/photo/<id>`.
 - **Langue** : `textLanguage` vaut souvent `un` quand la légende n'est faite que
   de hashtags. Juge sur les slides.

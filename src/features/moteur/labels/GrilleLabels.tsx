@@ -1,0 +1,297 @@
+import * as React from "react";
+import { Link } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
+import { useTranslation } from "react-i18next";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff } from "lucide-react";
+
+import { LogoApplication } from "@/components/brand/LogoApplication";
+import { abrege } from "@/components/charts/echelle";
+import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
+import { Segments } from "@/components/ui/segments";
+import { listerAnglesPlacement, listerLabels100Podz } from "@/features/moteur/apiAngles";
+import { nomApplication } from "@/features/moteur/applications";
+import { applicationsDuLabel } from "@/features/moteur/multiApp";
+import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
+import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApplications";
+import { SEUIL_STOCK_JOURS } from "@/features/moteur/pilotage";
+import type { Label as LabelMoteur } from "@/features/moteur/types";
+import { cn } from "@/lib/utils";
+import { localeDate } from "@/locales/localeDate";
+
+import {
+  aTester,
+  FENETRE_JOURS,
+  lireForme,
+  lireGrilleLabels,
+  lireStocksLabels,
+  recoltesRestantes,
+  type CarteLabel,
+  type Forme,
+  type StockLabel,
+  type Tendance,
+} from "./pageLabel";
+
+interface ApplicationGrille {
+  id: string;
+  slug: string;
+  nom?: string | null;
+  actif?: boolean;
+}
+
+const TON_TENDANCE: Record<Tendance, string> = {
+  hausse: "text-success-foreground",
+  stable: "text-muted-foreground",
+  baisse: "text-destructive",
+};
+const ICONE_TENDANCE = { hausse: ArrowUpRight, stable: ArrowRight, baisse: ArrowDownRight } as const;
+
+/** La forme d'un label : une flèche, le mot et l'écart. Sans assez de posts, un tiret. */
+export function FormeLabel({ forme, className }: { forme: Forme | null | undefined; className?: string }) {
+  const { t, i18n } = useTranslation();
+  const { tendance, ecart } = lireForme(forme);
+  if (!tendance) {
+    return (
+      <span className={cn("text-muted-foreground", className)} title={t("labelsPage.forme.sansAide")}>
+        {t("labelsPage.forme.sans")}
+      </span>
+    );
+  }
+  const Icone = ICONE_TENDANCE[tendance];
+  const pct =
+    ecart === null
+      ? null
+      : new Intl.NumberFormat(localeDate(i18n.language), { style: "percent", maximumFractionDigits: 0, signDisplay: "exceptZero" }).format(ecart);
+  return (
+    <span className={cn("inline-flex items-center gap-0.5 font-medium", TON_TENDANCE[tendance], className)} title={t("labelsPage.forme.aide")}>
+      <Icone className="size-3.5 shrink-0" aria-hidden />
+      {t(`labelsPage.forme.${tendance}`)}
+      {pct && <span className="tabular-nums">{pct}</span>}
+    </span>
+  );
+}
+
+type Tri = "vues" | "mediane" | "forme" | "stock" | "aTester" | "nom";
+
+/** Le stock le plus bas du label parmi les applications qu'il sert ; `null` : aucun stock connu. */
+function stockMin(labelId: string, servies: readonly string[], multi: LabelsApplications): number | null {
+  const parApp = multi.reservesParLabel?.get(labelId);
+  const jours = servies.map((a) => parApp?.get(a)?.reserve_jours).filter((j): j is number => typeof j === "number");
+  return jours.length ? Math.min(...jours) : null;
+}
+
+function CarteDuLabel({
+  label,
+  carte,
+  stock,
+  servies,
+  applications,
+  multi,
+  sansAngle,
+}: {
+  label: LabelMoteur;
+  carte: CarteLabel | undefined;
+  stock: StockLabel | undefined;
+  servies: string[];
+  applications: readonly ApplicationGrille[];
+  multi: LabelsApplications;
+  sansAngle: boolean;
+}) {
+  const { t, i18n } = useTranslation();
+  const langue = localeDate(i18n.language);
+  const appsServies = applications.filter((a) => servies.includes(a.id));
+  const parApp = multi.reservesParLabel?.get(label.id);
+  return (
+    <Link
+      to={`/admin/labels/${label.id}`}
+      data-testid={`carte-label-${label.nom}`}
+      className="group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+    >
+      <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden bg-muted">
+        {carte?.couverture ? (
+          <img src={carte.couverture} alt="" loading="lazy" className="absolute inset-0 size-full object-cover transition-transform group-hover:scale-[1.02]" />
+        ) : (
+          <div className="flex size-full flex-col items-center justify-center gap-1 text-muted-foreground">
+            <ImageOff className="size-5" aria-hidden />
+            <span className="text-[11px]">{t("labelsPage.grille.sansPost", { jours: FENETRE_JOURS })}</span>
+          </div>
+        )}
+        <div className="absolute left-2 top-2 flex flex-wrap gap-1">
+          {estLabelNeuf(label.created_at) && <Badge variant="destructive" size="sm">{t("labelsPage.neuf")}</Badge>}
+          {sansAngle && <Badge variant="destructive" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
+        </div>
+        {carte?.couvertureLangue && (
+          <span className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-medium uppercase text-white">
+            {carte.couvertureLangue}
+          </span>
+        )}
+      </div>
+      <div className="flex flex-1 flex-col gap-2 p-3">
+        <div className="flex items-center gap-2">
+          <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: label.couleur ?? "#888" }} aria-hidden />
+          <span className="min-w-0 flex-1 truncate font-mono text-xs font-medium" title={label.nom}>{label.nom}</span>
+          <span className="flex shrink-0 items-center gap-1">
+            {appsServies.map((a) => (
+              <LogoApplication key={a.id} slug={a.slug} taille="xs" />
+            ))}
+          </span>
+        </div>
+        <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs">
+          <div>
+            <p className="text-base font-semibold leading-tight tabular-nums">{carte ? abrege(carte.vues, langue) : "—"}</p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.vues", { jours: FENETRE_JOURS })}</p>
+          </div>
+          <div>
+            <p className="text-base font-semibold leading-tight tabular-nums">{carte?.mediane != null ? abrege(carte.mediane, langue) : "—"}</p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.mediane")}</p>
+          </div>
+        </div>
+        <div className="space-y-0.5 text-xs">
+          <FormeLabel forme={carte?.forme} className="whitespace-nowrap" />
+          <span className="block text-[11px] text-muted-foreground">
+            {t("labelsPage.grille.postsComptes", { posts: carte?.posts ?? 0, comptes: carte?.comptes ?? 0 })}
+          </span>
+        </div>
+        <div className="mt-auto grid grid-cols-2 gap-x-3 border-t pt-2 text-xs" data-testid={`stock-carte-${label.nom}`}>
+          <div>
+            <p className={cn("font-semibold tabular-nums", stock && recoltesRestantes(stock) === 0 && "text-destructive")}>
+              {stock ? abrege(recoltesRestantes(stock), langue) : "—"}
+            </p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.recoltes")}</p>
+          </div>
+          <div>
+            <p className={cn("font-semibold tabular-nums", stock && aTester(stock) === 0 && "text-destructive")}>
+              {stock ? abrege(aTester(stock), langue) : "—"}
+            </p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.aTester")}</p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+          <span className="text-[11px] text-muted-foreground">{t("labelsPage.grille.stock")}</span>
+          {appsServies.length === 0 && <span className="text-[11px] text-warning-foreground">{t("labelsPage.aucuneAppli")}</span>}
+          {appsServies.map((a) => {
+            const jours = parApp?.get(a.id)?.reserve_jours;
+            const bas = typeof jours === "number" && jours < SEUIL_STOCK_JOURS;
+            return (
+              <span key={a.id} className="inline-flex items-center gap-1" title={nomApplication(a)}>
+                <LogoApplication slug={a.slug} taille="xs" decoratif />
+                <span className={cn("tabular-nums", bas && "font-semibold text-destructive")}>
+                  {typeof jours === "number"
+                    ? t("labelsPage.grille.jours", { n: jours.toLocaleString(langue, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) })
+                    : "—"}
+                </span>
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    </Link>
+  );
+}
+
+/**
+ * 08/12 : les labels en grille, une carte par label (couverture de son post le plus vu, vues, forme, stock,
+ * applications, angle manquant). Une carte ouvre la page du label. Un label qui sert deux applications n'a
+ * qu'une carte, avec le stock de chacune.
+ */
+export function GrilleLabels({
+  labels,
+  multi,
+  applications,
+}: {
+  labels: readonly LabelMoteur[];
+  multi: LabelsApplications;
+  applications: readonly ApplicationGrille[];
+}) {
+  const { t } = useTranslation();
+  const cartes = useQuery({ queryKey: ["labels-grille"], queryFn: lireGrilleLabels, staleTime: 5 * 60_000 });
+  const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement });
+  const podz = useQuery({ queryKey: ["labels-100-podz"], queryFn: listerLabels100Podz });
+  const stocks = useQuery({ queryKey: ["labels-stock"], queryFn: () => lireStocksLabels(), staleTime: 5 * 60_000 });
+  const [filtre, setFiltre] = React.useState<string>("toutes");
+  const [tri, setTri] = React.useState<Tri>("vues");
+  const [recherche, setRecherche] = React.useState("");
+
+  const lignes = React.useMemo(() => {
+    const r = recherche.trim().toLowerCase();
+    const liste = labels
+      .map((label) => {
+        const servies = multi.liens ? applicationsDuLabel(label.id, multi.liens) : [];
+        const fini = podz.data?.find((l) => l.label_id === label.id)?.voie === 2;
+        const sansAngle =
+          Boolean(angles.data && podz.data) &&
+          servies.some((applicationId) =>
+            anglesManquants({ labelId: label.id, applicationId, sert: true, manuel: label.manuel, slidesFinies: fini, angles: angles.data ?? [] }),
+          );
+        return { label, servies, sansAngle, carte: cartes.data?.get(label.id), stock: stocks.data?.get(label.id) };
+      })
+      .filter((l) => (filtre === "toutes" ? true : filtre === "sans" ? l.servies.length === 0 : l.servies.includes(filtre)))
+      .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
+    const forme = (c: CarteLabel | undefined) => lireForme(c?.forme).ecart ?? -Infinity;
+    const stock = (l: (typeof liste)[number]) => stockMin(l.label.id, l.servies, multi) ?? Infinity;
+    return liste.sort((a, b) => {
+      const parNom = a.label.nom.localeCompare(b.label.nom);
+      if (tri === "nom") return parNom;
+      if (tri === "stock") return stock(a) - stock(b) || parNom;
+      if (tri === "aTester") return (a.stock ? aTester(a.stock) : Infinity) - (b.stock ? aTester(b.stock) : Infinity) || parNom;
+      if (tri === "forme") return forme(b.carte) - forme(a.carte) || parNom;
+      if (tri === "mediane") return (b.carte?.mediane ?? -1) - (a.carte?.mediane ?? -1) || parNom;
+      return (b.carte?.vues ?? -1) - (a.carte?.vues ?? -1) || parNom;
+    });
+  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, filtre, tri, recherche]);
+
+  const sansAppli = multi.liens ? labels.some((l) => applicationsDuLabel(l.id, multi.liens!).length === 0) : false;
+
+  return (
+    <div className="space-y-4" data-testid="grille-labels">
+      <div className="flex flex-wrap items-center gap-2">
+        {multi.liens && applications.length > 0 && (
+          <Segments
+            libelle={t("labelsPage.grille.filtreApp")}
+            actif={filtre}
+            onChange={setFiltre}
+            options={[
+              { cle: "toutes", contenu: t("labelsPage.grille.toutes") },
+              ...applications.map((a) => ({
+                cle: a.id,
+                contenu: (
+                  <>
+                    <LogoApplication slug={a.slug} taille="xs" decoratif />
+                    {nomApplication(a)}
+                  </>
+                ),
+              })),
+              ...(sansAppli ? [{ cle: "sans", contenu: t("labelsPage.grille.sansAppli") }] : []),
+            ]}
+          />
+        )}
+        <Segments
+          libelle={t("labelsPage.grille.tri")}
+          actif={tri}
+          onChange={setTri}
+          options={(["vues", "mediane", "forme", "stock", "aTester", "nom"] as const).map((cle) => ({ cle, contenu: t(`labelsPage.grille.tris.${cle}`) }))}
+        />
+        <Input
+          type="search"
+          className="h-8 w-44 text-xs"
+          placeholder={t("labelsPage.grille.chercher")}
+          aria-label={t("labelsPage.grille.chercher")}
+          value={recherche}
+          onChange={(e) => setRecherche(e.target.value)}
+        />
+      </div>
+      {cartes.isError && <p className="text-xs text-destructive">{(cartes.error as Error).message}</p>}
+      {stocks.isError && <p className="text-xs text-destructive">{(stocks.error as Error).message}</p>}
+      {lignes.length === 0 ? (
+        <p className="text-sm text-muted-foreground">{t("labelsPage.grille.aucun")}</p>
+      ) : (
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          {lignes.map((l) => (
+            <CarteDuLabel key={l.label.id} label={l.label} carte={l.carte} stock={l.stock} servies={l.servies} applications={applications} multi={multi} sansAngle={l.sansAngle} />
+          ))}
+        </div>
+      )}
+      <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.aide", { jours: FENETRE_JOURS })}</p>
+    </div>
+  );
+}

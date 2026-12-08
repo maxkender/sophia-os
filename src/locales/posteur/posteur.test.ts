@@ -29,8 +29,9 @@ function cleAnglaise(cle: string): string | null {
 
 const variables = (s: string) => [...new Set([...s.matchAll(/\{\{\s*([\w.]+)\s*\}\}/g)].map((m) => m[1]))].sort();
 // Ni bot, ni IA, ni « automatique » (sauf si l'anglais le dit déjà).
-const INTERDIT_MOTS = /\bbot\b|automat|automaat|αυτόματ|автомат/i;
-const INTERDIT_SIGLES = /\b(AI|A\.I\.|IA|KI|YZ)\b/;
+// Bornes Unicode : « botão » (bouton, en portugais) n'est pas « bot ».
+const INTERDIT_MOTS = /(?<!\p{L})(bot|бот)(?!\p{L})|automat|automaat|αυτόματ|автомат/iu;
+const INTERDIT_SIGLES = /(?<!\p{L})(AI|A\.I\.|IA|KI|YZ|ΤΝ|ИИ)(?!\p{L})/u;
 const interdit = (s: string) => INTERDIT_MOTS.test(s) || INTERDIT_SIGLES.test(s);
 
 describe("écrans posteur dans la langue des posteurs Mellow (08/12)", () => {

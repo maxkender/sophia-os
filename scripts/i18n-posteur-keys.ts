@@ -74,6 +74,7 @@ const DYNAMIQUES = [
   "type.", // PosterCalendrierPage, PosterPostPage : t(`type.${post.type}`)
   "statut.", // PosterPostPage
   "common.loading", // PosterPaiementsPage (pas suivie)
+  "mellow.etapes.", // ProchaineEtapeMellow : t(`mellow.etapes.${e}.court`)
   // FormIdentite (dans ChecklistRuul, pas suivi) : montré par ChecklistMellow.
   "ruulOnboarding.prenom",
   "ruulOnboarding.nom",

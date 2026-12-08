@@ -589,6 +589,15 @@ async function executerActionBrute(
         return t(r.cas === "reinvite" ? `fait par le bot : à réinviter dans Ruul (renvoi ${r.renvoi}/2)` : `invitation Ruul : ${r.cas}`);
       }
       case "arret": {
+        // 08/12 (audit) : avec l'arrêt immédiat, le « I want to stop » transmis revenait au bot, qui le renvoyait ici :
+        // 14 STOP n'ont jamais été exécutés. L'arrêt est donc créé directement (même chemin qu'apresDemande).
+        if (await reglageVrai(db, "arret_immediat")) {
+          const { data: deja } = await db.from("arrets").select("id").eq("poster_id", poster).is("annule_at", null).in("statut", ["a_faire", "fait"]).limit(1);
+          if (deja?.length) return t("arrêt : déjà fait");
+          const motif = `Demande du posteur : ${(message || d.raison || "arrêt demandé au support").slice(0, 300)}`;
+          const { error } = await db.from("arrets").insert({ poster_id: poster, source: "je_ne_veux_plus", motif });
+          return error ? t(`arrêt : ${error.message}`, false) : t("arrêt immédiat fait (OS, Slack, relances ; contrat fermé après la paie)");
+        }
         const { error } = await db.from("posteur_reponses").insert({ poster_id: poster, canal: "bouton", source_id: `support:${crypto.randomUUID()}`, texte: "I want to stop" });
         return error ? t(`arrêt : ${error.message}`, false) : t("arrêt transmis à la procédure d'arrêt");
       }

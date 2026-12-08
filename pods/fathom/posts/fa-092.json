@@ -1,0 +1,149 @@
+{
+ "id": "fa-092",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7712925685374848278",
+  "vues": 15700
+ },
+ "titre": {
+  "en": "10/10 Skills To Learn In Your 20's"
+ },
+ "legendes": {
+  "en": "10/10 Skills To Learn In Your 20's #learnontiktok #goviral #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta B, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Skills You Can Learn In Your 20s », 15,7 k vues, 27/11), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS TO LEARN",
+     "IN YOUR",
+     [
+      {
+       "t": "20'S",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BASIC",
+     "ELECTRONICS"
+    ],
+    "video": {
+     "id": "0ravzzdjVus",
+     "titre": "Beginner's Guide to Electronics in 20 minutes!",
+     "chaine": "The Tinkering Techie",
+     "vues": "23K views",
+     "date": "1 year ago",
+     "duree": "19:09",
+     "avatar": "https://yt3.ggpht.com/veQFPQqIvno8i-IdwjQotx0LG39eE6MZEzgQIhAX_7t-iojKPzjW3XGsemOeXAXJ60nV2CROjFk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO",
+     "SPOT A SCAM"
+    ],
+    "video": {
+     "id": "cyaUWTFLw3c",
+     "titre": "How to Spot a Scam",
+     "chaine": "U.S. Social Security Administration",
+     "vues": "28K views",
+     "date": "3 years ago",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m_1QJHEYAWq0nBbzAAKeW2rQNefH97DPVranSckWd777Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "READ BODY",
+     "LANGUAGE"
+    ],
+    "video": {
+     "id": "tn1stZCfF1M",
+     "titre": "Reading body language like an expert – the science of non-verbal communication (full documentary)",
+     "chaine": "wocomoDOCS",
+     "vues": "1.9M views",
+     "date": "1 year ago",
+     "duree": "52:02",
+     "avatar": "https://yt3.ggpht.com/Thm7StDDwK3hoAJejNDqlc576HX8aUVEz5UgMpT3AgFCAYnzUmDe9f6pxff9Eo3UZDd6r-GJ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPOT WHEN SOMEONE",
+     "IS LYING"
+    ],
+    "video": {
+     "id": "tFnPpjqdhVc",
+     "titre": "How to spot a liar INSTANTLY",
+     "chaine": "Mr No Plan A and MindsMeetSocial",
+     "vues": "2M views",
+     "date": "1 year ago",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/7UWLSnd1L8er8DutrHrehiskiM-Wu2Dm7kFiBmdg8S_wvtUDcaeJGKYWBVKBNZlhJxVJehhD6CU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HOW TO READ",
+     "THE WEATHER"
+    ],
+    "video": {
+     "id": "I00vcHLJXCc",
+     "titre": "How To Predict The Weather By Looking At The Clouds",
+     "chaine": "ZoneA",
+     "vues": "1.6M views",
+     "date": "9 years ago",
+     "duree": "6:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTFRoLT0pyRLNXVTgATr2_Hiasoc8K0xsyH6M9g4a4nZY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

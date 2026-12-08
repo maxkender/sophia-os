@@ -23,6 +23,7 @@ import {
   BAIL_BACKFILL_MS,
   CLE_BACKFILL_PERTINENCE,
   clePromptPertinenceApp,
+  consignePertinence,
   eligibiliteDepuisNote,
   estOriginalDePod,
   NOTE_ORIGINAL_POD,
@@ -1062,4 +1063,30 @@ Deno.test("rattrapage : source sans piste → terme de piste désactivé (la not
       vuesPlafond: 80_000,
     }),
   );
+});
+
+
+Deno.test("consignePertinence : sans angle, le prompt tel quel (undefined pour Sophia sans prompt)", async () => {
+  const sansAngle = async () => "";
+  const sophia = await consignePertinence({} as never, "c1", { id: ID_SOPHIA, nom: "Sophia" }, undefined, sansAngle);
+  assertStrictEquals(sophia.instructions, undefined);
+  assertStrictEquals(sophia.angle, null);
+  const calyra = await consignePertinence({} as never, "c1", { id: "app-calyra", nom: "Calyra" }, "Prompt Calyra", sansAngle);
+  assertStrictEquals(calyra.instructions, "Prompt Calyra");
+});
+
+Deno.test("consignePertinence : l'angle actif du label suit le prompt, pour toutes les applications", async () => {
+  const lus: string[] = [];
+  const angle = async (_s: unknown, contenuId: string, applicationId: string) => {
+    lus.push(`${contenuId}/${applicationId}`);
+    return "IF job search: general knowledge makes a candidate memorable.";
+  };
+  const sophia = await consignePertinence({} as never, "c1", { id: ID_SOPHIA, nom: "Sophia" }, undefined, angle);
+  assert(sophia.instructions!.startsWith("Sophia est une application de culture"));
+  assert(sophia.instructions!.includes("IF job search: general knowledge makes a candidate memorable."));
+  assertStrictEquals(sophia.angle, "IF job search: general knowledge makes a candidate memorable.");
+  const calyra = await consignePertinence({} as never, "c2", { id: "app-calyra", nom: "Calyra" }, "Prompt Calyra", angle);
+  assert(calyra.instructions!.startsWith("Prompt Calyra\n\n"));
+  assert(calyra.instructions!.includes("amener Calyra naturellement"));
+  assertEquals(lus, [`c1/${ID_SOPHIA}`, "c2/app-calyra"]);
 });

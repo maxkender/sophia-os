@@ -1,0 +1,2050 @@
+{
+ "id": "fg-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+  "vues": 303000,
+  "publie_le": "2026-10-14",
+  "accroche": "PRE-WORKOUT · BREAKFAST · LUNCH · DINNER by your goal"
+ },
+ "titre": {
+  "en": "what to eat by your goal: build muscle or lose fat",
+  "hu": "mit egyél a célod szerint: izomépítés vagy zsírégetés",
+  "sr": "šta da jedeš prema cilju: više mišića ili manje masti",
+  "it": "cosa mangiare in base al tuo obiettivo: massa o perdere grasso",
+  "ro": "ce să mănânci după obiectiv: masă musculară sau slăbit",
+  "pt-BR": "o que comer de acordo com seu objetivo: ganhar músculo ou perder gordura",
+  "tr": "hedefine göre ne yemeli: kas yapmak ya da yağ yakmak"
+ },
+ "legendes": {
+  "en": "save it for your next grocery run 🥗\n\n#mealideas #fitgirl #healthyeating #gymtok #womenwholift",
+  "hu": "mentsd el a következő bevásárláshoz 🥗\n\n#egészségesétkezés #fitness #edzés #receptek #fitlány",
+  "sr": "sačuvaj za sledeću kupovinu 🥗\n\n#zdravaishrana #fitness #trening #obroci #fitgirl",
+  "it": "salvalo per la prossima spesa 🥗\n\n#mangiaresano #fitness #allenamento #ricettesane #gymgirl",
+  "ro": "salvează pentru următoarele cumpărături 🥗\n\n#mancaresanatoasa #fitness #antrenament #retete #gymgirl",
+  "pt-BR": "salva pra próxima ida ao mercado 🥗\n\n#alimentacaosaudavel #fitness #treino #receitasfit #academia",
+  "tr": "bir sonraki market alışverişin için kaydet 🥗\n\n#sağlıklıbeslenme #fitness #antrenman #tarifler #gymgirl"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7202760005626415918"
+ },
+ "notes": "Son post le plus vu après fg-001 (303 k vues, 14/10) : ses repas « by your goal » (avant l'entraînement, petit-déjeuner, déjeuner, dîner ; prendre du muscle ou perdre du gras). Ses slides en 4:5 sont mises en 9:16 sans IA (`npm run reprendre -- 7696354087448612127 --etendre` : son fond uni prolongé en haut et en bas). Ses photos de plats au pixel près, ses textes effacés et réécrits dans les 7 langues (Archivo étroit, Nunito 900, Roboto Condensed). Sa slide Gymeo (une appli de calories et d'entraînement) devient la slide Calyra et passe en 4, avant le dîner : la vraie capture de l'appli à la place de son téléphone, ses quatre cases réécrites (photo, calories et macros, protéines, historique), son logo et « Free to download » effacés, le témoignage « tracking my plates with the Calyra app ».",
+ "images": {
+  "images/siennes/7696354087448612127/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+   "slide": 1
+  },
+  "images/siennes/7696354087448612127/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+   "slide": 2
+  },
+  "images/siennes/7696354087448612127/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+   "slide": 3
+  },
+  "images/siennes/7696354087448612127/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+   "slide": 5
+  },
+  "images/siennes/7696354087448612127/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7696354087448612127",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7696354087448612127/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "espacement": -0.01,
+     "couleur": "#033520",
+     "box": [
+      40,
+      356,
+      1000,
+      137
+     ],
+     "lignes": 1,
+     "taille": 157,
+     "masque": "#033520",
+     "efface": [
+      95,
+      352,
+      916,
+      147
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      60,
+      576,
+      440,
+      54
+     ],
+     "lignes": 1,
+     "taille": 65,
+     "masque": "#FFFFFF",
+     "efface": [
+      54,
+      572,
+      452,
+      62
+     ],
+     "dans": "#093D27"
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      580,
+      576,
+      440,
+      54
+     ],
+     "lignes": 1,
+     "taille": 65,
+     "masque": "#FFFFFF",
+     "efface": [
+      574,
+      572,
+      452,
+      62
+     ],
+     "dans": "#BE581A"
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      354,
+      689,
+      174,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      348,
+      728,
+      182,
+      71
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      356,
+      898,
+      172,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      350,
+      906,
+      184,
+      134
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      357,
+      1127,
+      171,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      351,
+      1151,
+      157,
+      102
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      370,
+      1352,
+      158,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      364,
+      1372,
+      143,
+      109
+     ]
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      882,
+      681,
+      162,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      876,
+      737,
+      106,
+      37
+     ]
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      883,
+      905,
+      161,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      877,
+      929,
+      168,
+      102
+     ]
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      895,
+      1130,
+      149,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      889,
+      1169,
+      137,
+      71
+     ]
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      892,
+      1335,
+      152,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      886,
+      1372,
+      156,
+      76
+     ]
+    }
+   ],
+   "en": {
+    "titre": "PRE-WORKOUT",
+    "p1": "BUILD MUSCLE",
+    "p2": "LOSE FAT",
+    "g1": "Oatmeal with\nbanana",
+    "g2": "Whole-grain\nbread with\npeanut butter\nand banana",
+    "g3": "Yogurt with\ngranola and\nfruit",
+    "g4": "Toast with\njam and\nyogurt",
+    "d1": "Banana",
+    "d2": "Plain yogurt\nwith\nstrawberries",
+    "d3": "Apple and\ncoffee",
+    "d4": "Rice cakes\nwith turkey"
+   },
+   "hu": {
+    "titre": "EDZÉS ELŐTT",
+    "p1": "IZOMÉPÍTÉS",
+    "p2": "ZSÍRÉGETÉS",
+    "g1": "Zabkása\nbanánnal",
+    "g2": "Teljes kiőrlésű\nkenyér\nmogyoróvajjal\nés banánnal",
+    "g3": "Joghurt\ngranolával és\ngyümölccsel",
+    "g4": "Pirítós\nlekvárral és\njoghurttal",
+    "d1": "Banán",
+    "d2": "Natúr joghurt\neperrel",
+    "d3": "Alma és\nkávé",
+    "d4": "Puffasztott\nrizs pulykával"
+   },
+   "sr": {
+    "titre": "PRE TRENINGA",
+    "p1": "VIŠE MIŠIĆA",
+    "p2": "MANJE MASTI",
+    "g1": "Ovsena kaša\nsa bananom",
+    "g2": "Integralni hleb\nsa kikiriki\nputerom i\nbananom",
+    "g3": "Jogurt sa\ngranolom i\nvoćem",
+    "g4": "Tost sa\ndžemom i\njogurtom",
+    "d1": "Banana",
+    "d2": "Običan jogurt\nsa jagodama",
+    "d3": "Jabuka i\nkafa",
+    "d4": "Pirinčani\nkrekeri sa\nćuretinom"
+   },
+   "it": {
+    "titre": "PRE-ALLENAMENTO",
+    "p1": "PIÙ MUSCOLI",
+    "p2": "MENO GRASSO",
+    "g1": "Porridge\ncon banana",
+    "g2": "Pane integrale\ncon burro di\narachidi e\nbanana",
+    "g3": "Yogurt con\ngranola e\nfrutta",
+    "g4": "Pane tostato\ncon marmellata\ne yogurt",
+    "d1": "Banana",
+    "d2": "Yogurt bianco\ncon fragole",
+    "d3": "Mela e\ncaffè",
+    "d4": "Gallette di\nriso con\ntacchino"
+   },
+   "ro": {
+    "titre": "ÎNAINTE DE SALĂ",
+    "p1": "MUȘCHI",
+    "p2": "SLĂBIT",
+    "g1": "Terci de ovăz\ncu banană",
+    "g2": "Pâine integrală\ncu unt de\narahide și\nbanană",
+    "g3": "Iaurt cu\ngranola și\nfructe",
+    "g4": "Pâine prăjită\ncu gem și\niaurt",
+    "d1": "Banană",
+    "d2": "Iaurt simplu\ncu căpșuni",
+    "d3": "Măr și\ncafea",
+    "d4": "Rondele de\norez cu\ncurcan"
+   },
+   "pt-BR": {
+    "titre": "PRÉ-TREINO",
+    "p1": "HIPERTROFIA",
+    "p2": "SECAR",
+    "g1": "Mingau de\naveia com\nbanana",
+    "g2": "Pão integral\ncom pasta de\namendoim e\nbanana",
+    "g3": "Iogurte com\ngranola e\nfruta",
+    "g4": "Torrada com\ngeleia e\niogurte",
+    "d1": "Banana",
+    "d2": "Iogurte natural\ncom morangos",
+    "d3": "Maçã e\ncafé",
+    "d4": "Biscoito de\narroz com\nperu"
+   },
+   "tr": {
+    "titre": "ANTRENMAN ÖNCESİ",
+    "p1": "KAS YAPMAK",
+    "p2": "YAĞ YAKMAK",
+    "g1": "Muzlu\nyulaf lapası",
+    "g2": "Fıstık ezmeli\nve muzlu tam\ntahıllı ekmek",
+    "g3": "Granola ve\nmeyveli\nyoğurt",
+    "g4": "Reçel ve\nyoğurtlu\ntost",
+    "d1": "Muz",
+    "d2": "Çilekli sade\nyoğurt",
+    "d3": "Elma ve\nkahve",
+    "d4": "Hindili\npirinç patlağı"
+   }
+  },
+  {
+   "image": "images/siennes/7696354087448612127/2.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "espacement": -0.01,
+     "couleur": "#033520",
+     "box": [
+      40,
+      305,
+      1000,
+      139
+     ],
+     "lignes": 1,
+     "taille": 155,
+     "masque": "#033520",
+     "efface": [
+      184,
+      301,
+      728,
+      149
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "noir",
+     "couleur": "#B45019",
+     "box": [
+      140,
+      442,
+      800,
+      70
+     ],
+     "lignes": 1,
+     "taille": 68.1,
+     "masque": "#B45019",
+     "efface": [
+      312,
+      442,
+      456,
+      70
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      60,
+      556,
+      440,
+      56
+     ],
+     "lignes": 1,
+     "taille": 68,
+     "masque": "#FFFFFF",
+     "efface": [
+      54,
+      552,
+      452,
+      64
+     ],
+     "dans": "#033520"
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      580,
+      556,
+      440,
+      56
+     ],
+     "lignes": 1,
+     "taille": 68,
+     "masque": "#FFFFFF",
+     "efface": [
+      574,
+      552,
+      452,
+      64
+     ],
+     "dans": "#BE5214"
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      356,
+      675,
+      172,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      350,
+      683,
+      177,
+      133
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      355,
+      878,
+      173,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      349,
+      918,
+      182,
+      70
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      356,
+      1105,
+      172,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      350,
+      1129,
+      181,
+      101
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      356,
+      1329,
+      172,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      350,
+      1353,
+      145,
+      102
+     ]
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      866,
+      668,
+      178,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      860,
+      708,
+      116,
+      70
+     ]
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      866,
+      886,
+      178,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      860,
+      911,
+      159,
+      100
+     ]
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      867,
+      1108,
+      177,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      861,
+      1129,
+      188,
+      107
+     ]
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      866,
+      1331,
+      178,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      860,
+      1353,
+      183,
+      106
+     ]
+    }
+   ],
+   "en": {
+    "titre": "BREAKFAST",
+    "sous": "by your goal",
+    "p1": "BUILD MUSCLE",
+    "p2": "LOSE FAT",
+    "g1": "Whole-grain\ntoast + turkey\n+ cottage\ncheese",
+    "g2": "Greek yogurt +\noats + banana",
+    "g3": "Scrambled eggs\n+ whole-grain\nbread",
+    "g4": "Oatmeal\npancakes +\nfruit",
+    "d1": "Omelet +\ntomato",
+    "d2": "Skyr or plain\nyogurt +\nberries",
+    "d3": "Whole-grain\ntoast + avocado\n+ egg",
+    "d4": "Cottage cheese\n+ cinnamon +\napple"
+   },
+   "hu": {
+    "titre": "REGGELI",
+    "sous": "a célod szerint",
+    "p1": "IZOMÉPÍTÉS",
+    "p2": "ZSÍRÉGETÉS",
+    "g1": "Teljes kiőrlésű\npirítós + pulyka\n+ túró",
+    "g2": "Görög joghurt\n+ zab + banán",
+    "g3": "Rántotta +\nteljes kiőrlésű\nkenyér",
+    "g4": "Zabpalacsinta\n+ gyümölcs",
+    "d1": "Omlett +\nparadicsom",
+    "d2": "Skyr vagy natúr\njoghurt +\nbogyós gyümölcs",
+    "d3": "Teljes kiőrlésű\npirítós + avokádó\n+ tojás",
+    "d4": "Túró + fahéj\n+ alma"
+   },
+   "sr": {
+    "titre": "DORUČAK",
+    "sous": "prema tvom cilju",
+    "p1": "VIŠE MIŠIĆA",
+    "p2": "MANJE MASTI",
+    "g1": "Integralni tost\n+ ćuretina +\nposni sir",
+    "g2": "Grčki jogurt\n+ ovas +\nbanana",
+    "g3": "Kajgana +\nintegralni hleb",
+    "g4": "Ovsene\npalačinke +\nvoće",
+    "d1": "Omlet +\nparadajz",
+    "d2": "Skyr ili običan\njogurt +\nbobičasto voće",
+    "d3": "Integralni tost\n+ avokado +\njaje",
+    "d4": "Posni sir +\ncimet +\njabuka"
+   },
+   "it": {
+    "titre": "COLAZIONE",
+    "sous": "in base al tuo obiettivo",
+    "p1": "PIÙ MUSCOLI",
+    "p2": "MENO GRASSO",
+    "g1": "Pane integrale\n+ tacchino +\nfiocchi di latte",
+    "g2": "Yogurt greco\n+ avena +\nbanana",
+    "g3": "Uova strapazzate\n+ pane\nintegrale",
+    "g4": "Pancake d'avena\n+ frutta",
+    "d1": "Omelette +\npomodoro",
+    "d2": "Skyr o yogurt\nbianco +\nfrutti di bosco",
+    "d3": "Pane integrale\n+ avocado +\nuovo",
+    "d4": "Fiocchi di latte\n+ cannella +\nmela"
+   },
+   "ro": {
+    "titre": "MIC DEJUN",
+    "sous": "după obiectivul tău",
+    "p1": "MUȘCHI",
+    "p2": "SLĂBIT",
+    "g1": "Pâine integrală\n+ curcan +\nbrânză cottage",
+    "g2": "Iaurt grecesc\n+ ovăz +\nbanană",
+    "g3": "Omletă scrob\n+ pâine\nintegrală",
+    "g4": "Clătite din\novăz + fructe",
+    "d1": "Omletă +\nroșie",
+    "d2": "Skyr sau iaurt\nsimplu +\nfructe de pădure",
+    "d3": "Pâine integrală\n+ avocado +\nou",
+    "d4": "Brânză cottage\n+ scorțișoară\n+ măr"
+   },
+   "pt-BR": {
+    "titre": "CAFÉ DA MANHÃ",
+    "sous": "de acordo com seu objetivo",
+    "p1": "HIPERTROFIA",
+    "p2": "SECAR",
+    "g1": "Torrada integral\n+ peito de peru\n+ cottage",
+    "g2": "Iogurte grego\n+ aveia +\nbanana",
+    "g3": "Ovos mexidos\n+ pão integral",
+    "g4": "Panqueca de\naveia + fruta",
+    "d1": "Omelete +\ntomate",
+    "d2": "Skyr ou iogurte\nnatural +\nfrutas vermelhas",
+    "d3": "Torrada integral\n+ abacate +\novo",
+    "d4": "Cottage +\ncanela +\nmaçã"
+   },
+   "tr": {
+    "titre": "KAHVALTI",
+    "sous": "hedefine göre",
+    "p1": "KAS YAPMAK",
+    "p2": "YAĞ YAKMAK",
+    "g1": "Tam tahıllı\ntost + hindi +\nlor peyniri",
+    "g2": "Yunan yoğurdu\n+ yulaf + muz",
+    "g3": "Çırpılmış yumurta\n+ tam tahıllı\nekmek",
+    "g4": "Yulaflı\npankek +\nmeyve",
+    "d1": "Omlet +\ndomates",
+    "d2": "Skyr ya da\nsade yoğurt +\norman meyvesi",
+    "d3": "Tam tahıllı tost\n+ avokado +\nyumurta",
+    "d4": "Lor peyniri +\ntarçın +\nelma"
+   }
+  },
+  {
+   "image": "images/siennes/7696354087448612127/3.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "espacement": -0.01,
+     "couleur": "#033520",
+     "box": [
+      40,
+      309,
+      1000,
+      141
+     ],
+     "lignes": 1,
+     "taille": 201,
+     "masque": "#033520",
+     "efface": [
+      273,
+      305,
+      540,
+      151
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "noir",
+     "couleur": "#AB3F10",
+     "box": [
+      140,
+      445,
+      800,
+      70
+     ],
+     "lignes": 1,
+     "taille": 68.1,
+     "masque": "#AB3F10",
+     "efface": [
+      312,
+      445,
+      456,
+      70
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      60,
+      557,
+      440,
+      52
+     ],
+     "lignes": 1,
+     "taille": 62,
+     "masque": "#FFFFFF",
+     "efface": [
+      54,
+      553,
+      452,
+      60
+     ],
+     "dans": "#033520"
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#FFFFFF",
+     "box": [
+      580,
+      557,
+      440,
+      52
+     ],
+     "lignes": 1,
+     "taille": 62,
+     "masque": "#FFFFFF",
+     "efface": [
+      574,
+      553,
+      452,
+      60
+     ],
+     "dans": "#BE5214"
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      359,
+      678,
+      169,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      353,
+      696,
+      158,
+      114
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      359,
+      898,
+      169,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      353,
+      920,
+      109,
+      106
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      362,
+      1117,
+      166,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      356,
+      1139,
+      174,
+      106
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      362,
+      1339,
+      166,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      356,
+      1360,
+      122,
+      108
+     ]
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      887,
+      676,
+      157,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      881,
+      697,
+      112,
+      107
+     ]
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      887,
+      899,
+      157,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      881,
+      934,
+      151,
+      80
+     ]
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      885,
+      1126,
+      159,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      879,
+      1146,
+      171,
+      110
+     ]
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      888,
+      1340,
+      156,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 29,
+     "masque": "#111111",
+     "efface": [
+      882,
+      1378,
+      133,
+      73
+     ]
+    }
+   ],
+   "en": {
+    "titre": "LUNCH",
+    "sous": "by your goal",
+    "p1": "BUILD MUSCLE",
+    "p2": "LOSE FAT",
+    "g1": "Rice +\nchicken +\nvegetables",
+    "g2": "Pasta +\ntuna +\ntomato",
+    "g3": "Baked potato +\nsteak +\nsalad",
+    "g4": "Lentils +\negg +\nrice",
+    "d1": "Salad +\ngrilled\nchicken",
+    "d2": "Cod +\nvegetables",
+    "d3": "Turkey +\nzucchini +\nboiled potato",
+    "d4": "Salmon +\nsalad"
+   },
+   "hu": {
+    "titre": "EBÉD",
+    "sous": "a célod szerint",
+    "p1": "IZOMÉPÍTÉS",
+    "p2": "ZSÍRÉGETÉS",
+    "g1": "Rizs +\ncsirke +\nzöldség",
+    "g2": "Tészta +\ntonhal +\nparadicsom",
+    "g3": "Sült krumpli +\nsteak +\nsaláta",
+    "g4": "Lencse +\ntojás +\nrizs",
+    "d1": "Saláta +\ngrillcsirke",
+    "d2": "Tőkehal +\nzöldség",
+    "d3": "Pulyka +\ncukkini +\nfőtt krumpli",
+    "d4": "Lazac +\nsaláta"
+   },
+   "sr": {
+    "titre": "RUČAK",
+    "sous": "prema tvom cilju",
+    "p1": "VIŠE MIŠIĆA",
+    "p2": "MANJE MASTI",
+    "g1": "Pirinač +\npiletina +\npovrće",
+    "g2": "Pasta +\ntunjevina +\nparadajz",
+    "g3": "Pečeni krompir\n+ biftek +\nsalata",
+    "g4": "Sočivo +\njaje +\npirinač",
+    "d1": "Salata +\npiletina\nsa roštilja",
+    "d2": "Bakalar +\npovrće",
+    "d3": "Ćuretina +\ntikvica +\nkuvani krompir",
+    "d4": "Losos +\nsalata"
+   },
+   "it": {
+    "titre": "PRANZO",
+    "sous": "in base al tuo obiettivo",
+    "p1": "PIÙ MUSCOLI",
+    "p2": "MENO GRASSO",
+    "g1": "Riso +\npollo +\nverdure",
+    "g2": "Pasta +\ntonno +\npomodoro",
+    "g3": "Patata al forno\n+ bistecca +\ninsalata",
+    "g4": "Lenticchie +\nuovo +\nriso",
+    "d1": "Insalata +\npollo alla\ngriglia",
+    "d2": "Merluzzo +\nverdure",
+    "d3": "Tacchino +\nzucchine +\npatate lesse",
+    "d4": "Salmone +\ninsalata"
+   },
+   "ro": {
+    "titre": "PRÂNZ",
+    "sous": "după obiectivul tău",
+    "p1": "MUȘCHI",
+    "p2": "SLĂBIT",
+    "g1": "Orez +\npui +\nlegume",
+    "g2": "Paste +\nton +\nroșii",
+    "g3": "Cartof copt +\nfriptură +\nsalată",
+    "g4": "Linte +\nou +\norez",
+    "d1": "Salată +\npui la grătar",
+    "d2": "Cod +\nlegume",
+    "d3": "Curcan +\ndovlecel +\ncartof fiert",
+    "d4": "Somon +\nsalată"
+   },
+   "pt-BR": {
+    "titre": "ALMOÇO",
+    "sous": "de acordo com seu objetivo",
+    "p1": "HIPERTROFIA",
+    "p2": "SECAR",
+    "g1": "Arroz +\nfrango +\nlegumes",
+    "g2": "Macarrão +\natum +\ntomate",
+    "g3": "Batata assada\n+ bife +\nsalada",
+    "g4": "Lentilha +\novo +\narroz",
+    "d1": "Salada +\nfrango\ngrelhado",
+    "d2": "Bacalhau +\nlegumes",
+    "d3": "Peru +\nabobrinha +\nbatata cozida",
+    "d4": "Salmão +\nsalada"
+   },
+   "tr": {
+    "titre": "ÖĞLE YEMEĞİ",
+    "sous": "hedefine göre",
+    "p1": "KAS YAPMAK",
+    "p2": "YAĞ YAKMAK",
+    "g1": "Pilav +\ntavuk +\nsebze",
+    "g2": "Makarna +\nton balığı +\ndomates",
+    "g3": "Fırın patates\n+ biftek +\nsalata",
+    "g4": "Mercimek +\nyumurta +\npilav",
+    "d1": "Salata +\nızgara tavuk",
+    "d2": "Morina +\nsebze",
+    "d3": "Hindi +\nkabak +\nhaşlanmış patates",
+    "d4": "Somon +\nsalata"
+   }
+  },
+  {
+   "image": "images/siennes/7696354087448612127/5.jpg",
+   "zones": [
+    {
+     "id": "pastille_fond",
+     "type": "efface",
+     "box": [
+      70,
+      346,
+      410,
+      40
+     ],
+     "lisse": true
+    },
+    {
+     "id": "pastille",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.12,
+     "couleur": "#1B1B1B",
+     "box": [
+      70,
+      346,
+      410,
+      40
+     ],
+     "lignes": 1,
+     "taille": 26
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      420,
+      560,
+      300
+     ],
+     "fond": "#FEFAF1"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": -0.06,
+     "couleur": "#111111",
+     "accent": "#F5791F",
+     "box": [
+      44,
+      436,
+      546,
+      266
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1,
+     "taille": 92
+    },
+    {
+     "id": "p_fond",
+     "type": "efface",
+     "box": [
+      30,
+      720,
+      560,
+      250
+     ],
+     "fond": "#FEFAF1"
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#1B1B1B",
+     "box": [
+      48,
+      728,
+      530,
+      236
+     ],
+     "lignes": 6,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.3,
+     "taille": 29
+    },
+    {
+     "id": "k1_fond",
+     "type": "efface",
+     "box": [
+      158,
+      1008,
+      380,
+      76
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.08,
+     "couleur": "#FFFFFF",
+     "box": [
+      176,
+      1008,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 26
+    },
+    {
+     "id": "k1s",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#FFF3E6",
+     "box": [
+      176,
+      1046,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 25
+    },
+    {
+     "id": "k2_fond",
+     "type": "efface",
+     "box": [
+      158,
+      1128,
+      380,
+      76
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.08,
+     "couleur": "#1B1B1B",
+     "box": [
+      176,
+      1128,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 26
+    },
+    {
+     "id": "k2s",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#2A2A2A",
+     "box": [
+      176,
+      1166,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 25
+    },
+    {
+     "id": "k3_fond",
+     "type": "efface",
+     "box": [
+      158,
+      1252,
+      380,
+      76
+     ]
+    },
+    {
+     "id": "k3t",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.08,
+     "couleur": "#FFFFFF",
+     "box": [
+      176,
+      1252,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 26
+    },
+    {
+     "id": "k3s",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#FFF3E6",
+     "box": [
+      176,
+      1290,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 25
+    },
+    {
+     "id": "k4_fond",
+     "type": "efface",
+     "box": [
+      158,
+      1374,
+      380,
+      76
+     ]
+    },
+    {
+     "id": "k4t",
+     "type": "texte",
+     "police": "sansGras",
+     "espacement": 0.08,
+     "couleur": "#1B1B1B",
+     "box": [
+      176,
+      1374,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 26
+    },
+    {
+     "id": "k4s",
+     "type": "texte",
+     "police": "sans",
+     "couleur": "#2A2A2A",
+     "box": [
+      176,
+      1412,
+      360,
+      36
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 25
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "box": [
+      586,
+      400,
+      474,
+      990
+     ],
+     "fond": "#FEFAF1"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      610,
+      420,
+      430,
+      950
+     ]
+    },
+    {
+     "id": "bas_fond",
+     "type": "efface",
+     "box": [
+      30,
+      1505,
+      1040,
+      130
+     ],
+     "lisse": true
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#FFFFFF",
+     "box": [
+      60,
+      1520,
+      960,
+      100
+     ],
+     "lignes": 1,
+     "taille": 64
+    }
+   ],
+   "en": {
+    "pastille": "HOW I TRACK IT",
+    "titre": "Your goal starts\non your *plate*",
+    "p": "Muscle or fat loss, the meals above only work if you eat the right amount. What actually changed things for me: tracking my plates with the Calyra app. One photo, and I see the calories and protein.",
+    "k1t": "SNAP YOUR PLATE",
+    "k1s": "one photo, no weighing",
+    "k2t": "CALORIES · MACROS",
+    "k2s": "estimated for every meal",
+    "k3t": "PROTEIN",
+    "k3s": "so I know if I ate enough",
+    "k4t": "HISTORY",
+    "k4s": "what I ate, day by day",
+    "bas": "FOOD IS PART OF THE PLAN.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "pastille": "ÍGY KÖVETEM",
+    "titre": "A célod a\n*tányérodon*\nkezdődik",
+    "p": "Izomépítés vagy fogyás: a fenti ételek csak akkor működnek, ha a megfelelő mennyiséget eszed. Ami nálam tényleg mindent megváltoztatott: a Calyra alkalmazással követem a tányéromat. Egy fotó, és látom a kalóriát és a fehérjét.",
+    "k1t": "FOTÓZD LE",
+    "k1s": "egy fotó, mérlegelés nélkül",
+    "k2t": "KALÓRIA · MAKRÓK",
+    "k2s": "minden étkezésre becsülve",
+    "k3t": "FEHÉRJE",
+    "k3s": "hogy tudjam, eleget ettem-e",
+    "k4t": "ELŐZMÉNYEK",
+    "k4s": "mit ettem, napról napra",
+    "bas": "AZ ÉTEL A TERV RÉSZE.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "pastille": "OVAKO PRATIM",
+    "titre": "Tvoj cilj\npočinje na\n*tanjiru*",
+    "p": "Mišići ili mršavljenje: obroci iznad rade samo ako jedeš pravu količinu. Ono što je meni zaista sve promenilo: pratim svoje obroke u aplikaciji Calyra. Jedna fotografija i vidim kalorije i proteine.",
+    "k1t": "SLIKAJ TANJIR",
+    "k1s": "jedna slika, bez merenja",
+    "k2t": "KALORIJE · MAKROI",
+    "k2s": "procena za svaki obrok",
+    "k3t": "PROTEINI",
+    "k3s": "da znam da li sam unela dovoljno",
+    "k4t": "ISTORIJA",
+    "k4s": "šta sam jela, dan po dan",
+    "bas": "HRANA JE DEO PLANA.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "pastille": "COME LO TRACCIO",
+    "titre": "Il tuo obiettivo\ninizia nel\n*piatto*",
+    "p": "Massa o dimagrimento, i pasti qui sopra funzionano solo se mangi la quantità giusta. Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con l’app Calyra. Una foto, e vedo calorie e proteine.",
+    "k1t": "FOTOGRAFA IL PIATTO",
+    "k1s": "una foto, senza pesare",
+    "k2t": "CALORIE · MACRO",
+    "k2s": "stimate per ogni pasto",
+    "k3t": "PROTEINE",
+    "k3s": "per sapere se ne mangio abbastanza",
+    "k4t": "CRONOLOGIA",
+    "k4s": "cosa ho mangiato, giorno per giorno",
+    "bas": "IL CIBO FA PARTE DEL PIANO.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "pastille": "CUM URMĂRESC",
+    "titre": "Obiectivul tău\nîncepe în\n*farfurie*",
+    "p": "Masă musculară sau slăbit, mesele de mai sus merg doar dacă mănânci cantitatea potrivită. Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în aplicația Calyra. O poză și văd caloriile și proteinele.",
+    "k1t": "FĂ O POZĂ",
+    "k1s": "o poză, fără cântărit",
+    "k2t": "CALORII · MACRO",
+    "k2s": "estimate la fiecare masă",
+    "k3t": "PROTEINE",
+    "k3s": "ca să știu dacă am mâncat destul",
+    "k4t": "ISTORIC",
+    "k4s": "ce am mâncat, zi de zi",
+    "bas": "MÂNCAREA FACE PARTE DIN PLAN.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "pastille": "COMO EU REGISTRO",
+    "titre": "Seu objetivo\ncomeça no\n*prato*",
+    "p": "Ganhar músculo ou perder gordura: as refeições acima só funcionam se você come a quantidade certa. O que realmente mudou tudo pra mim: registrar meus pratos no app Calyra. Uma foto e eu vejo as calorias e a proteína.",
+    "k1t": "FOTOGRAFE O PRATO",
+    "k1s": "uma foto, sem pesar",
+    "k2t": "CALORIAS · MACROS",
+    "k2s": "estimados em cada refeição",
+    "k3t": "PROTEÍNA",
+    "k3s": "pra saber se comi o suficiente",
+    "k4t": "HISTÓRICO",
+    "k4s": "o que comi, dia a dia",
+    "bas": "A COMIDA FAZ PARTE DO PLANO.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "pastille": "NASIL TAKİP EDİYORUM",
+    "titre": "Hedefin\n*tabağında*\nbaşlar",
+    "p": "Kas ya da yağ kaybı: yukarıdaki öğünler ancak doğru miktarda yersen işe yarar. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı Calyra uygulamasıyla takip etmek. Bir fotoğraf ve kaloriyi ve proteini görüyorum.",
+    "k1t": "TABAĞINI ÇEK",
+    "k1s": "tek fotoğraf, tartmadan",
+    "k2t": "KALORİ · MAKRO",
+    "k2s": "her öğün için tahmini",
+    "k3t": "PROTEİN",
+    "k3s": "yeterince yedim mi, bileyim diye",
+    "k4t": "GEÇMİŞ",
+    "k4s": "gün gün ne yediğim",
+    "bas": "YEMEK PLANIN BİR PARÇASI.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7696354087448612127/4.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "archivo",
+     "espacement": -0.01,
+     "couleur": "#033520",
+     "box": [
+      40,
+      319,
+      1000,
+      102
+     ],
+     "lignes": 1,
+     "taille": 127,
+     "masque": "#033520",
+     "efface": [
+      351,
+      315,
+      394,
+      112
+     ]
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "noir",
+     "couleur": "#ED6D1E",
+     "box": [
+      140,
+      422,
+      800,
+      58
+     ],
+     "lignes": 1,
+     "taille": 54.9,
+     "masque": "#ED6D1E",
+     "efface": [
+      391,
+      422,
+      302,
+      58
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#0B221A",
+     "box": [
+      60,
+      518,
+      440,
+      54
+     ],
+     "lignes": 1,
+     "taille": 65,
+     "masque": "#0B221A",
+     "efface": [
+      54,
+      514,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "nunito9",
+     "couleur": "#0B221A",
+     "box": [
+      580,
+      518,
+      440,
+      54
+     ],
+     "lignes": 1,
+     "taille": 65,
+     "masque": "#0B221A",
+     "efface": [
+      574,
+      514,
+      452,
+      62
+     ]
+    },
+    {
+     "id": "g1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      340,
+      650,
+      188,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      336,
+      674,
+      180,
+      101
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      343,
+      877,
+      185,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      339,
+      914,
+      177,
+      75
+     ]
+    },
+    {
+     "id": "g3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      351,
+      1113,
+      177,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      347,
+      1137,
+      169,
+      101
+     ]
+    },
+    {
+     "id": "g4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      348,
+      1345,
+      180,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      344,
+      1383,
+      172,
+      74
+     ]
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      858,
+      650,
+      182,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      854,
+      674,
+      186,
+      101
+     ]
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      875,
+      883,
+      165,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      871,
+      905,
+      169,
+      106
+     ]
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      887,
+      1111,
+      153,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      883,
+      1151,
+      157,
+      69
+     ]
+    },
+    {
+     "id": "d4",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#111111",
+     "box": [
+      868,
+      1336,
+      172,
+      150
+     ],
+     "lignes": 4,
+     "align": "gauche",
+     "pas": 1.12,
+     "taille": 27,
+     "efface": [
+      864,
+      1377,
+      176,
+      68
+     ]
+    }
+   ],
+   "en": {
+    "titre": "DINNER",
+    "sous": "by your goal",
+    "p1": "BUILD MUSCLE",
+    "p2": "LOSE FAT",
+    "g1": "Spanish omelet\n+ bread +\ncheese",
+    "g2": "Rice + salmon\n+ vegetables",
+    "g3": "Whole-grain\nchicken wrap\n+ hummus",
+    "g4": "Potato + tuna\n+ egg",
+    "d1": "Creamy\nvegetable soup\n+ chicken",
+    "d2": "Mushroom\nscramble\n+ turkey",
+    "d3": "White fish\n+ salad",
+    "d4": "Tomato + feta\n+ tuna"
+   },
+   "hu": {
+    "titre": "VACSORA",
+    "sous": "a célod szerint",
+    "p1": "IZOMÉPÍTÉS",
+    "p2": "ZSÍRÉGETÉS",
+    "g1": "Spanyol omlett\n+ kenyér +\nsajt",
+    "g2": "Rizs + lazac\n+ zöldség",
+    "g3": "Teljes kiőrlésű\ncsirkés tortilla\n+ humusz",
+    "g4": "Krumpli +\ntonhal + tojás",
+    "d1": "Krémes\nzöldségleves\n+ csirke",
+    "d2": "Gombás\ntojásrántotta\n+ pulyka",
+    "d3": "Fehér hal\n+ saláta",
+    "d4": "Paradicsom +\nfeta + tonhal"
+   },
+   "sr": {
+    "titre": "VEČERA",
+    "sous": "prema tvom cilju",
+    "p1": "VIŠE MIŠIĆA",
+    "p2": "MANJE MASTI",
+    "g1": "Španski omlet\n+ hleb +\nsir",
+    "g2": "Pirinač + losos\n+ povrće",
+    "g3": "Integralna\ntortilja sa\npiletinom\n+ humus",
+    "g4": "Krompir +\ntunjevina +\njaje",
+    "d1": "Krem čorba\nod povrća\n+ piletina",
+    "d2": "Kajgana sa\npečurkama\n+ ćuretina",
+    "d3": "Bela riba\n+ salata",
+    "d4": "Paradajz +\nfeta + tunjevina"
+   },
+   "it": {
+    "titre": "CENA",
+    "sous": "in base al tuo obiettivo",
+    "p1": "PIÙ MUSCOLI",
+    "p2": "MENO GRASSO",
+    "g1": "Tortilla di\npatate + pane\n+ formaggio",
+    "g2": "Riso + salmone\n+ verdure",
+    "g3": "Piadina integrale\ncon pollo\n+ hummus",
+    "g4": "Patate +\ntonno + uovo",
+    "d1": "Vellutata di\nverdure\n+ pollo",
+    "d2": "Uova strapazzate\nai funghi\n+ tacchino",
+    "d3": "Pesce bianco\n+ insalata",
+    "d4": "Pomodoro +\nfeta + tonno"
+   },
+   "ro": {
+    "titre": "CINĂ",
+    "sous": "după obiectivul tău",
+    "p1": "MUȘCHI",
+    "p2": "SLĂBIT",
+    "g1": "Omletă\nspaniolă +\npâine + brânză",
+    "g2": "Orez + somon\n+ legume",
+    "g3": "Wrap integral\ncu pui\n+ humus",
+    "g4": "Cartof + ton\n+ ou",
+    "d1": "Supă cremă\nde legume\n+ pui",
+    "d2": "Ouă cu\nciuperci\n+ curcan",
+    "d3": "Pește alb\n+ salată",
+    "d4": "Roșii + feta\n+ ton"
+   },
+   "pt-BR": {
+    "titre": "JANTAR",
+    "sous": "de acordo com seu objetivo",
+    "p1": "HIPERTROFIA",
+    "p2": "SECAR",
+    "g1": "Tortilha\nespanhola +\npão + queijo",
+    "g2": "Arroz + salmão\n+ legumes",
+    "g3": "Wrap integral\nde frango\n+ homus",
+    "g4": "Batata + atum\n+ ovo",
+    "d1": "Sopa cremosa\nde legumes\n+ frango",
+    "d2": "Ovos mexidos\ncom cogumelos\n+ peru",
+    "d3": "Peixe branco\n+ salada",
+    "d4": "Tomate + feta\n+ atum"
+   },
+   "tr": {
+    "titre": "AKŞAM YEMEĞİ",
+    "sous": "hedefine göre",
+    "p1": "KAS YAPMAK",
+    "p2": "YAĞ YAKMAK",
+    "g1": "İspanyol omleti\n+ ekmek +\npeynir",
+    "g2": "Pilav + somon\n+ sebze",
+    "g3": "Tam tahıllı\ntavuk dürüm\n+ humus",
+    "g4": "Patates + ton\n+ yumurta",
+    "d1": "Kremalı\nsebze çorbası\n+ tavuk",
+    "d2": "Mantarlı\nyumurta\n+ hindi",
+    "d3": "Beyaz balık\n+ salata",
+    "d4": "Domates + beyaz\npeynir + ton"
+   }
+  }
+ ]
+}

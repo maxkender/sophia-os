@@ -1,0 +1,658 @@
+{
+ "id": "my-016",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7708461070251248918",
+  "vues": 12600,
+  "publie_le": "2026-11-15",
+  "accroche": "POV : t’as trouvé LA séance pour tripler tes fessiers en débutant à la salle"
+ },
+ "titre": {
+  "fr": "POV : tu débutes à la salle et tu tombes enfin sur LA séance fessiers",
+  "en": "POV: you’re new to the gym and you finally find THE glute workout",
+  "sr": "POV: tek počinješ u teretani i konačno nađeš PRAVI trening gluteusa",
+  "hu": "POV: kezdő vagy a teremben, és végre megtalálod AZT a fenékedzést",
+  "it": "POV: hai appena iniziato in palestra e trovi finalmente IL workout glutei",
+  "ro": "POV: abia ai început la sală și găsești în sfârșit ANTRENAMENTUL de fesieri",
+  "de": "POV: du bist neu im Gym und findest endlich DAS Po-Training"
+ },
+ "legendes": {
+  "fr": "enregistre-la pour ta prochaine séance 🍑 #seancefessier #debutante #gymgirls",
+  "en": "save it for your next session 🍑 #gluteworkout #gymbeginner #gymgirls",
+  "sr": "sačuvaj za sledeći trening 🍑 #gluteusi #početnica #gymgirls",
+  "hu": "mentsd el a következő edzésedre 🍑 #fenekedzes #kezdo #gymgirls",
+  "it": "salvalo per il prossimo allenamento 🍑 #allenamentoglutei #principiante #gymgirls",
+  "ro": "salvează-l pentru următorul antrenament 🍑 #antrenamentfesieri #incepatoare #gymgirls",
+  "de": "speicher es dir für dein nächstes Training 🍑 #potraining #anfängerin #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound - Rêvernal",
+  "url": "https://www.tiktok.com/music/original-sound-7615292029123595021"
+ },
+ "notes": "Remake (07/12) de son post prouvé du 15/11 (12,6 k vues, « POV : t’as trouvé LA séance… »), dans la boîte des posts à refaire : son format liste (#1 quatre exercices, #2 la slide Calyra à la place de sa slide Micron, #3 quatre exercices), notre accroche sans promesse de résultat (pas de « tripler »), nos exercices et nos notes. Illustrations de la banque et 2 neuves (goblet squat, step-up, Seedream) ; couverture de la banque (my-008). 7 langues traduites à la main.",
+ "images": {
+  "images/exercices/goblet-squat-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a goblet squat holding one dumbbell vertically against her chest with both hands, feet shoulder-width apart, thighs parallel to the floor, back straight, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/step-up-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a step-up onto a low flat bench, one foot on the bench pushing up, holding light dumbbells at her sides, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/hip-thrust-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a barbell hip thrust, upper back resting on a flat bench, feet flat on the floor, a padded barbell across her hips, hips lifted level with the shoulders, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/kickback-sol-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, on all fours on a pink mat, hands under shoulders and knees under hips, ONE leg lifted behind her with the knee bent at 90 degrees and the sole of the foot pushing up toward the ceiling, the other knee stays on the mat, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/sdt-roumain-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a Romanian deadlift with a barbell, hips pushed back, back flat, knees slightly bent, the bar sliding down along the thighs to mid-shin, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/squat-bulgare-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a Bulgarian split squat holding two dumbbells, back foot resting on a flat bench behind her, front knee bent, torso slightly leaning forward, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/marche-laterale-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, in a half squat with knees bent and hands together at her chest, a small pink loop band around both legs just above the knees, taking a small step sideways, front view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/pont-fessier-illus.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, lying on her back on a pink mat doing a glute bridge, knees bent, feet flat, hips lifted high in a straight line from knees to shoulders, arms on the floor, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/photos/couverture-fessiers-e.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a bright minimalist gym with plain unbranded equipment, lots of empty space above her head, a young woman with long dark brown hair in a low bun, wearing a plain solid sage green sports bra and matching plain leggings, three-quarter back view showing her glutes and back: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "petite étiquette illisible sur une machine (à gauche) effacée au pinceau (01/12) ; haut de la photo assombri en dégradé pour que le texte blanc se lise (07/12)"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-fessiers-e.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "POV : tu débutes à la salle et tu tombes enfin sur LA séance fessiers :"
+   },
+   "en": {
+    "texte": "POV: you’re new to the gym and you finally find THE glute workout:"
+   },
+   "sr": {
+    "texte": "POV: tek počinješ u teretani i konačno nađeš PRAVI trening gluteusa:"
+   },
+   "hu": {
+    "texte": "POV: kezdő vagy a teremben, és végre megtalálod AZT a fenékedzést:"
+   },
+   "it": {
+    "texte": "POV: hai appena iniziato in palestra e trovi finalmente IL workout glutei:"
+   },
+   "ro": {
+    "texte": "POV: abia ai început la sală și găsești în sfârșit ANTRENAMENTUL de fesieri:"
+   },
+   "de": {
+    "texte": "POV: du bist neu im Gym und findest endlich DAS Po-Training:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/hip-thrust-illus.jpg"
+    },
+    {
+     "image": "images/exercices/goblet-squat-illus.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-sol-illus.jpg"
+    },
+    {
+     "image": "images/exercices/sdt-roumain-illus.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "jour 1 · 4 exercices",
+    "titre": [
+     "séance",
+     "fessiers"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 reps",
+      "note": "Serre les fessiers en haut"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12 reps",
+      "note": "Haltère contre la poitrine, talons au sol"
+     },
+     {
+      "nom": "Kickback au sol",
+      "badge": "3 × 12 reps / jambe",
+      "note": "Le dos reste plat"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "badge": "3 × 10 reps",
+      "note": "La barre glisse le long des jambes"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "day 1 · 4 exercises",
+    "titre": [
+     "glute",
+     "session"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 reps",
+      "note": "Squeeze your glutes at the top"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12 reps",
+      "note": "Dumbbell at your chest, heels down"
+     },
+     {
+      "nom": "Floor kickback",
+      "badge": "3 × 12 reps / leg",
+      "note": "Keep your back flat"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "badge": "3 × 10 reps",
+      "note": "The bar slides along your legs"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "dan 1 · 4 vežbe",
+    "titre": [
+     "trening",
+     "gluteusa"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 pon.",
+      "note": "Stegni gluteuse gore"
+     },
+     {
+      "nom": "Goblet čučanj",
+      "badge": "3 × 12 pon.",
+      "note": "Bučica uz grudi, pete na podu"
+     },
+     {
+      "nom": "Kickback na podu",
+      "badge": "3 × 12 pon. / nogu",
+      "note": "Leđa ostaju ravna"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "badge": "3 × 10 pon.",
+      "note": "Šipka klizi niz noge"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "1. nap · 4 gyakorlat",
+    "titre": [
+     "fenék",
+     "edzés"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 ism.",
+      "note": "Fent feszítsd meg a farizmod"
+     },
+     {
+      "nom": "Serleg guggolás",
+      "badge": "3 × 12 ism.",
+      "note": "Súlyzó a mellkasnál, sarok a földön"
+     },
+     {
+      "nom": "Hátrarúgás a földön",
+      "badge": "3 × 12 ism. / láb",
+      "note": "A hátad maradjon egyenes"
+     },
+     {
+      "nom": "Román felhúzás",
+      "badge": "3 × 10 ism.",
+      "note": "A rúd a lábad mentén csúszik"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "giorno 1 · 4 esercizi",
+    "titre": [
+     "allenamento",
+     "glutei"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 rip.",
+      "note": "Stringi i glutei in alto"
+     },
+     {
+      "nom": "Goblet squat",
+      "badge": "3 × 12 rip.",
+      "note": "Manubrio al petto, talloni a terra"
+     },
+     {
+      "nom": "Kickback a terra",
+      "badge": "3 × 12 rip. / gamba",
+      "note": "La schiena resta piatta"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "badge": "3 × 10 rip.",
+      "note": "Il bilanciere scorre lungo le gambe"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "ziua 1 · 4 exerciții",
+    "titre": [
+     "antrenament",
+     "fesieri"
+    ],
+    "items": [
+     {
+      "nom": "Hip thrust",
+      "badge": "4 × 10 rep.",
+      "note": "Strânge fesierii sus"
+     },
+     {
+      "nom": "Genuflexiuni goblet",
+      "badge": "3 × 12 rep.",
+      "note": "Ganteră la piept, călcâiele pe sol"
+     },
+     {
+      "nom": "Kickback pe sol",
+      "badge": "3 × 12 rep. / picior",
+      "note": "Spatele rămâne drept"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "badge": "3 × 10 rep.",
+      "note": "Bara alunecă pe lângă picioare"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Tag 1 · 4 Übungen",
+    "titre": [
+     "Po-",
+     "Training"
+    ],
+    "items": [
+     {
+      "nom": "Hip Thrust",
+      "badge": "4 × 10 Wdh.",
+      "note": "Oben den Po anspannen"
+     },
+     {
+      "nom": "Goblet Squat",
+      "badge": "3 × 12 Wdh.",
+      "note": "Kurzhantel an der Brust, Fersen am Boden"
+     },
+     {
+      "nom": "Kickback am Boden",
+      "badge": "3 × 12 Wdh. / Bein",
+      "note": "Der Rücken bleibt gerade"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "badge": "3 × 10 Wdh.",
+      "note": "Die Stange gleitet an den Beinen entlang"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Quand tu débutes, le plus simple, c’est de manger assez de protéines à chaque repas, sans te priver. Moi, je prends mon assiette en photo sur **l’appli Calyra** : elle m’estime les calories et les macros, et je sais où j’en suis.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "When you’re starting out, the easiest thing is eating enough protein at every meal, without depriving yourself. I snap my plate on **the Calyra app**: it estimates the calories and macros, so I know where I stand.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Kad tek počinješ, najlakše je jesti dovoljno proteina u svakom obroku, bez odricanja. Ja slikam tanjir u **aplikaciji Calyra**: proceni mi kalorije i makroe, pa znam gde sam.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Kezdőként a legegyszerűbb, ha minden étkezésnél elég fehérjét eszel, lemondás nélkül. Én lefotózom a tányérom a **Calyra alkalmazásban**: megbecsüli a kalóriákat és a makrókat, így tudom, hol tartok.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Quando inizi, la cosa più semplice è mangiare abbastanza proteine a ogni pasto, senza privarti di nulla. Io fotografo il piatto con **l’app Calyra**: mi stima calorie e macro, così so a che punto sono.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Când abia începi, cel mai simplu e să mănânci destule proteine la fiecare masă, fără să te privezi. Eu îmi fotografiez farfuria în **aplicația Calyra**: îmi estimează caloriile și macronutrienții, așa că știu unde mă aflu.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Wenn du anfängst, ist es am einfachsten, zu jeder Mahlzeit genug Protein zu essen, ohne Verzicht. Ich fotografiere meinen Teller in der **Calyra-App**: Sie schätzt mir Kalorien und Makros, so weiß ich, wo ich stehe.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/squat-bulgare-illus.jpg"
+    },
+    {
+     "image": "images/exercices/step-up-illus.jpg"
+    },
+    {
+     "image": "images/exercices/marche-laterale-illus.jpg"
+    },
+    {
+     "image": "images/exercices/pont-fessier-illus.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "jour 2 · 4 exercices",
+    "titre": [
+     "séance",
+     "fessiers"
+    ],
+    "items": [
+     {
+      "nom": "Squat bulgare",
+      "badge": "3 × 10 reps / jambe",
+      "note": "Buste légèrement penché"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 reps / jambe",
+      "note": "Pousse sur le talon du pied d’appui"
+     },
+     {
+      "nom": "Marche latérale",
+      "badge": "3 × 12 pas / côté",
+      "note": "Élastique au-dessus des genoux"
+     },
+     {
+      "nom": "Pont fessier",
+      "badge": "3 × 15 reps",
+      "note": "Pause 2 secondes en haut"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "day 2 · 4 exercises",
+    "titre": [
+     "glute",
+     "session"
+    ],
+    "items": [
+     {
+      "nom": "Bulgarian split squat",
+      "badge": "3 × 10 reps / leg",
+      "note": "Torso slightly forward"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 reps / leg",
+      "note": "Push through the heel of the front foot"
+     },
+     {
+      "nom": "Lateral band walk",
+      "badge": "3 × 12 steps / side",
+      "note": "Band above the knees"
+     },
+     {
+      "nom": "Glute bridge",
+      "badge": "3 × 15 reps",
+      "note": "Hold 2 seconds at the top"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "dan 2 · 4 vežbe",
+    "titre": [
+     "trening",
+     "gluteusa"
+    ],
+    "items": [
+     {
+      "nom": "Bugarski čučanj",
+      "badge": "3 × 10 pon. / nogu",
+      "note": "Trup blago nagnut"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 pon. / nogu",
+      "note": "Guraj kroz petu prednje noge"
+     },
+     {
+      "nom": "Bočni hod sa trakom",
+      "badge": "3 × 12 koraka / strana",
+      "note": "Traka iznad kolena"
+     },
+     {
+      "nom": "Most za gluteus",
+      "badge": "3 × 15 pon.",
+      "note": "Zadrži 2 sekunde gore"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "2. nap · 4 gyakorlat",
+    "titre": [
+     "fenék",
+     "edzés"
+    ],
+    "items": [
+     {
+      "nom": "Bolgár guggolás",
+      "badge": "3 × 10 ism. / láb",
+      "note": "Törzs kicsit előre"
+     },
+     {
+      "nom": "Fellépés",
+      "badge": "3 × 10 ism. / láb",
+      "note": "Az elöl lévő láb sarkával told el magad"
+     },
+     {
+      "nom": "Oldalazás gumiszalaggal",
+      "badge": "3 × 12 lépés / oldal",
+      "note": "Szalag a térd felett"
+     },
+     {
+      "nom": "Csípőemelés",
+      "badge": "3 × 15 ism.",
+      "note": "Tartsd 2 másodpercig fent"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "giorno 2 · 4 esercizi",
+    "titre": [
+     "allenamento",
+     "glutei"
+    ],
+    "items": [
+     {
+      "nom": "Squat bulgaro",
+      "badge": "3 × 10 rip. / gamba",
+      "note": "Busto leggermente inclinato"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 rip. / gamba",
+      "note": "Spingi sul tallone del piede davanti"
+     },
+     {
+      "nom": "Camminata laterale",
+      "badge": "3 × 12 passi / lato",
+      "note": "Elastico sopra le ginocchia"
+     },
+     {
+      "nom": "Ponte glutei",
+      "badge": "3 × 15 rip.",
+      "note": "Tieni 2 secondi in alto"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "ziua 2 · 4 exerciții",
+    "titre": [
+     "antrenament",
+     "fesieri"
+    ],
+    "items": [
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "badge": "3 × 10 rep. / picior",
+      "note": "Bustul ușor aplecat"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 rep. / picior",
+      "note": "Împinge prin călcâiul piciorului din față"
+     },
+     {
+      "nom": "Pași laterali cu bandă",
+      "badge": "3 × 12 pași / parte",
+      "note": "Banda deasupra genunchilor"
+     },
+     {
+      "nom": "Pod fesier",
+      "badge": "3 × 15 rep.",
+      "note": "Ține 2 secunde sus"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Tag 2 · 4 Übungen",
+    "titre": [
+     "Po-",
+     "Training"
+    ],
+    "items": [
+     {
+      "nom": "Bulgarische Kniebeuge",
+      "badge": "3 × 10 Wdh. / Bein",
+      "note": "Oberkörper leicht nach vorn"
+     },
+     {
+      "nom": "Step-up",
+      "badge": "3 × 10 Wdh. / Bein",
+      "note": "Drück dich über die Ferse des vorderen Fußes hoch"
+     },
+     {
+      "nom": "Seitwärtsgehen mit Band",
+      "badge": "3 × 12 Schritte / Seite",
+      "note": "Band über den Knien"
+     },
+     {
+      "nom": "Glute Bridge",
+      "badge": "3 × 15 Wdh.",
+      "note": "Oben 2 Sekunden halten"
+     }
+    ]
+   }
+  }
+ ]
+}

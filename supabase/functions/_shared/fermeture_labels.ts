@@ -52,7 +52,11 @@ import {
   type FermetureAuto,
   lireReglagesChoixLabel,
   normaliserStatLabel,
+  partDixKLissee,
   perfRelative,
+  placeLibrePod,
+  PODZ_LISSAGE_POSTS,
+  PODZ_PART_10K_MOYENNE,
   type ReglagesChoixLabel,
   type StatLabelCreation,
 } from "./choix_label_equilibre.ts";
@@ -255,7 +259,7 @@ export async function statsChoixLabel(
   const places = await placesPodzLangue(supabase, args.langue);
   const contenus = await contenusValidesLabels(supabase, args.labels, args.application);
   const stocks = await stockLangueLabels(supabase, args.labels, args.application, args.langue);
-  return stats.map((s) => ({
+  const complets: StatLabelCreation[] = stats.map((s) => ({
     ...s,
     ...(placeOuverte(places.get(s.label_id)) ? { langue_ouverte: true } : {}),
     ...(places.has(s.label_id)
@@ -264,6 +268,50 @@ export async function statsChoixLabel(
     ...(contenus.has(s.label_id) ? { contenus_valides: contenus.get(s.label_id) } : {}),
     ...(stocks.has(s.label_id) ? { stock_langue: stocks.get(s.label_id) } : {}),
   }));
+  // 08/12 (Max) : deux places de podz dans la langue se départagent par la
+  // performance du podz. Lue seulement quand il y a concurrence.
+  const enConcurrence = complets.filter(placeLibrePod).map((s) => s.label_id);
+  if (enConcurrence.length < 2) return complets;
+  const perfs = await perfPodzLabels(supabase, enConcurrence);
+  return complets.map((s) => (perfs.has(s.label_id) ? { ...s, perf_podz: perfs.get(s.label_id) } : s));
+}
+
+/**
+ * La performance de chaque podz (08/12) : sa part de posts à 10 k sur 14 jours
+ * (`podz_label_dix_k`, 0980), lissée vers la moyenne des labels 100 % podz
+ * (`partDixKLissee`, réglage `podz_paliers.dix_k` : `part_min` et `posts_min`).
+ * Ne lève jamais : un label sans réponse n'a pas de chiffre (la moyenne).
+ */
+export async function perfPodzLabels(supabase: Supabase, labels: string[]): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  if (labels.length === 0) return out;
+  let moyenne = PODZ_PART_10K_MOYENNE;
+  let lissage = PODZ_LISSAGE_POSTS;
+  try {
+    const { data } = await supabase.from("reglages").select("valeur").eq("cle", "podz_paliers").maybeSingle();
+    const dixK = ((data?.valeur ?? {}) as { dix_k?: { part_min?: unknown; posts_min?: unknown } }).dix_k ?? {};
+    const m = Number(dixK.part_min);
+    const l = Number(dixK.posts_min);
+    if (Number.isFinite(m) && m >= 0) moyenne = m;
+    if (Number.isFinite(l) && l > 0) lissage = l;
+  } catch (e) {
+    console.warn(`[choix label] podz_paliers illisible, défauts : ${e instanceof Error ? e.message : String(e)}`);
+  }
+  await Promise.all(labels.map(async (id) => {
+    try {
+      const { data, error } = await supabase.rpc("podz_label_dix_k", { p_label: id });
+      if (error) {
+        console.warn(`[choix label] podz_label_dix_k (${id}) : ${error.message}`);
+        return;
+      }
+      const ligne = (Array.isArray(data) ? data[0] : data) as { posts?: unknown; posts_10k?: unknown } | null;
+      if (!ligne) return;
+      out.set(id, partDixKLissee(Number(ligne.posts), Number(ligne.posts_10k), moyenne, lissage));
+    } catch (e) {
+      console.warn(`[choix label] podz_label_dix_k (${id}) : ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }));
+  return out;
 }
 
 /**

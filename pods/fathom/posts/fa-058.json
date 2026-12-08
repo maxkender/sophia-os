@@ -8,7 +8,21 @@
   "pt-BR": "3 perguntas que vão explodir sua mente",
   "es-419": "3 preguntas que te volarán la cabeza",
   "fr": "3 questions qui vont te retourner le cerveau",
-  "es": "3 preguntas que te volarán la cabeza"
+  "es": "3 preguntas que te volarán la cabeza",
+  "cs": "3 otázky, které ti vyrazí dech",
+  "et": "3 küsimust, mis panevad pea käima",
+  "fi": "3 kysymystä, jotka räjäyttävät tajuntasi",
+  "hr": "3 pitanja koja će ti raznijeti mozak",
+  "hu": "3 kérdés, ami felrobbantja az agyad",
+  "lt": "3 klausimai, kurie susprogdins tavo protą",
+  "nl": "3 vragen die je hoofd laten ontploffen",
+  "no": "3 spørsmål som vil sprenge hodet ditt",
+  "pl": "3 pytania, które rozsadzą ci głowę",
+  "ro": "3 întrebări care te vor lăsa fără cuvinte",
+  "sl": "3 vprašanja, ki ti bodo razstrelila možgane",
+  "sr": "3 pitanja koja će ti razneti mozak",
+  "sv": "3 frågor som kommer att spränga din hjärna",
+  "tr": "Aklını uçuracak 3 soru"
  },
  "legendes": {
   "en": "3 Questions That Will Blow Your Mind #science #learnontiktok #curiosity",
@@ -17,13 +31,27 @@
   "pt-BR": "3 perguntas que vão explodir sua mente #ciência #aprendanotiktok #curiosidades",
   "es-419": "3 preguntas que te volarán la cabeza #ciencia #aprendeentiktok #curiosidades",
   "fr": "3 questions qui vont te retourner le cerveau #science #apprendresurtiktok #curiosité",
-  "es": "3 preguntas que te volarán la cabeza #ciencia #aprendeentiktok #curiosidades"
+  "es": "3 preguntas que te volarán la cabeza #ciencia #aprendeentiktok #curiosidades",
+  "cs": "3 otázky, které ti vyrazí dech #věda #učenísenatiktoku #zvědavost",
+  "et": "3 küsimust, mis panevad pea käima #teadus #õpitiktokis #uudishimu",
+  "fi": "3 kysymystä, jotka räjäyttävät tajuntasi #tiede #opitiktokissa #uteliaisuus",
+  "hr": "3 pitanja koja će ti raznijeti mozak #znanost #učinatiktoku #znatiželja",
+  "hu": "3 kérdés, ami felrobbantja az agyad #tudomány #tanulástiktokon #kíváncsiság",
+  "lt": "3 klausimai, kurie susprogdins tavo protą #mokslas #mokykistiktok #smalsumas",
+  "nl": "3 vragen die je hoofd laten ontploffen #wetenschap #leerentiktok #nieuwsgierigheid",
+  "no": "3 spørsmål som vil sprenge hodet ditt #vitenskap #læringpåtiktok #nysgjerrighet",
+  "pl": "3 pytania, które rozsadzą ci głowę #nauka #uczsięnatiktoku #ciekawostki",
+  "ro": "3 întrebări care te vor lăsa fără cuvinte #știință #învațăpetiktok #curiozități",
+  "sl": "3 vprašanja, ki ti bodo razstrelila možgane #znanost #učisenatiktoku #radovednost",
+  "sr": "3 pitanja koja će ti razneti mozak #nauka #učinatiktoku #radoznalost",
+  "sv": "3 frågor som kommer att spränga din hjärna #vetenskap #lärdigpåtiktok #nyfikenhet",
+  "tr": "Aklını uçuracak 3 soru #bilim #tiktoktaöğren #merak"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta A. Full test (jauge BLEO du 08/11) : accroche neuve au format liste de @fathom0g (« 3 Questions That Will Blow Your Mind »), jamais faite chez nous. Étapes : vieillir, rêver, Sophia, trous noirs. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue.",
+ "notes": "cta A. Full test (jauge BLEO du 08/11) : accroche neuve au format liste de @fathom0g (« 3 Questions That Will Blow Your Mind »), jamais faite chez nous. Étapes : vieillir, rêver, Sophia, trous noirs. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 08/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv et tr (vidéos natives quand il y en a une au niveau, sinon TED-Ed et Kurzgesagt en anglais ; titres d'étape au sujet de la vidéo native).",
  "slides": [
   {
    "type": "couverture",
@@ -147,6 +175,244 @@
       }
      ]
     ]
+   },
+   "cs": {
+    "lignes": [
+     [
+      {
+       "t": "3 OTÁZKY",
+       "bronze": true
+      }
+     ],
+     "KTERÉ TI",
+     [
+      {
+       "t": "VYRAZÍ DECH",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "et": {
+    "lignes": [
+     [
+      {
+       "t": "3 KÜSIMUST",
+       "bronze": true
+      }
+     ],
+     "MIS PANEVAD",
+     [
+      {
+       "t": "PEA KÄIMA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 KYSYMYSTÄ",
+       "bronze": true
+      }
+     ],
+     "JOTKA RÄJÄYTTÄVÄT",
+     [
+      {
+       "t": "TAJUNTASI",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hr": {
+    "lignes": [
+     [
+      {
+       "t": "3 PITANJA",
+       "bronze": true
+      }
+     ],
+     "KOJA ĆE TI",
+     [
+      {
+       "t": "RAZNIJETI MOZAK",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "hu": {
+    "lignes": [
+     [
+      {
+       "t": "3 KÉRDÉS",
+       "bronze": true
+      }
+     ],
+     "AMI FELROBBANTJA",
+     [
+      {
+       "t": "AZ AGYAD",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "lt": {
+    "lignes": [
+     [
+      {
+       "t": "3 KLAUSIMAI",
+       "bronze": true
+      }
+     ],
+     "KURIE SUSPROGDINS",
+     [
+      {
+       "t": "TAVO PROTĄ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "nl": {
+    "lignes": [
+     [
+      {
+       "t": "3 VRAGEN",
+       "bronze": true
+      }
+     ],
+     "DIE JE HOOFD",
+     [
+      {
+       "t": "LATEN ONTPLOFFEN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 SPØRSMÅL",
+       "bronze": true
+      }
+     ],
+     "SOM VIL SPRENGE",
+     [
+      {
+       "t": "HODET DITT",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "pl": {
+    "lignes": [
+     [
+      {
+       "t": "3 PYTANIA",
+       "bronze": true
+      }
+     ],
+     "KTÓRE ROZSADZĄ",
+     [
+      {
+       "t": "CI GŁOWĘ",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "ro": {
+    "lignes": [
+     [
+      {
+       "t": "3 ÎNTREBĂRI",
+       "bronze": true
+      }
+     ],
+     "CARE TE VOR LĂSA",
+     [
+      {
+       "t": "FĂRĂ CUVINTE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sl": {
+    "lignes": [
+     [
+      {
+       "t": "3 VPRAŠANJA",
+       "bronze": true
+      }
+     ],
+     "KI TI BODO",
+     [
+      {
+       "t": "RAZSTRELILA MOŽGANE",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 PITANJA",
+       "bronze": true
+      }
+     ],
+     "KOJA ĆE TI",
+     [
+      {
+       "t": "RAZNETI MOZAK",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sv": {
+    "lignes": [
+     [
+      {
+       "t": "3 FRÅGOR",
+       "bronze": true
+      }
+     ],
+     "SOM SPRÄNGER",
+     [
+      {
+       "t": "DIN HJÄRNA",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "tr": {
+    "lignes": [
+     [
+      {
+       "t": "AKLINI",
+       "bronze": true
+      }
+     ],
+     "UÇURACAK",
+     [
+      {
+       "t": "3 SORU",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -254,6 +520,216 @@
      "date": "hace 7 años",
      "duree": "9:37",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nL3FDG1AgWzNM4OIAzIzF4mFUTP_qp2KyAGaP37yNm3KU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "PROČ",
+     "STÁRNEME?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mil. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIKS ME",
+     "VANANEME?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mln vaatamist",
+     "date": "10 aasta eest",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MIKSI",
+     "VANHENEMME?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 milj. katselukertaa",
+     "date": "10 vuotta sitten",
+     "duree": "5.10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ZAŠTO",
+     "STARIMO?"
+    ],
+    "video": {
+     "id": "JTrQLx_JKUM",
+     "titre": "Tomislav Terzin - ZAŠTO STARIMO?",
+     "chaine": "Bozidar Prgonjic",
+     "vues": "35 tis. pregleda",
+     "date": "prije 1 godinu",
+     "duree": "1:07:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvqEl844h9e3Z33nYR8kYPSGdAHMWLwiCwle6fz347SmuT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MEGÁLLÍTHATÓ AZ",
+     "ÖREGEDÉS?"
+    ],
+    "video": {
+     "id": "53KeRSlLtHk",
+     "titre": "Élhetünk, akár 200 évig? A tudomány megállítja az öregedést",
+     "chaine": "Tízes Lista",
+     "vues": "144 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "13:21",
+     "avatar": "https://yt3.ggpht.com/12vkFpTCsq3YpT8x_bDGh5-8akQdI-Fe35XSh2SyFr72fK6RrWimsdTAybvkuYcTsuMchnlW=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KODĖL MES",
+     "SENSTAME?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mln. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "05:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAAROM WORDEN",
+     "WE OUD?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mln. weergaven",
+     "date": "10 jaar geleden",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORFOR BLIR",
+     "VI GAMLE?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mill. avspillinger",
+     "date": "for 10 år siden",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "DLACZEGO SIĘ",
+     "STARZEJEMY?"
+    ],
+    "video": {
+     "id": "wa_D-gEnDUQ",
+     "titre": "Dlaczego się starzejemy?",
+     "chaine": "LifeStylePolska",
+     "vues": "70 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lHEk7FAllehkjqhMfvgjFEf7kWBXhnFUVqeMOKcf9kRg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "DE CE",
+     "ÎMBĂTRÂNIM?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mil. de vizionări",
+     "date": "acum 10 ani",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAKAJ SE",
+     "STARAMO?"
+    ],
+    "video": {
+     "id": "GASaqPv0t0g",
+     "titre": "Why do our bodies age? - Monica Menesini",
+     "chaine": "TED-Ed",
+     "vues": "3,1 mio. ogledov",
+     "date": "pred 10 leti",
+     "duree": "5:10",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZAŠTO",
+     "STARIMO?"
+    ],
+    "video": {
+     "id": "JTrQLx_JKUM",
+     "titre": "Tomislav Terzin - ZAŠTO STARIMO?",
+     "chaine": "Bozidar Prgonjic",
+     "vues": "35 hilj. pregleda",
+     "date": "pre 1 godinu",
+     "duree": "1.07.08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvqEl844h9e3Z33nYR8kYPSGdAHMWLwiCwle6fz347SmuT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "KAN VI ÅLDRAS",
+     "LÅNGSAMMARE?"
+    ],
+    "video": {
+     "id": "13HTGPKlVCQ",
+     "titre": "Konsten att åldras långsamt - Sverige forskar",
+     "chaine": "UR Play",
+     "vues": "29 937 visningar",
+     "date": "för 2 år sen",
+     "duree": "4:15",
+     "avatar": "https://yt3.ggpht.com/_XLikXNZ2zXkyB2RJthYaCdLaVBhixgZ5SnBACwWbjG1VK4ywQQT0mMkXrVT7cURsD6UXSMv=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "NEDEN",
+     "YAŞLANIYORUZ?"
+    ],
+    "video": {
+     "id": "LSe0ZxTSHhU",
+     "titre": "Neden Yaşlanıyoruz? | Yaşlılıkta Oluşan Sorunlar | Prof. Dr Oytun Erbaş ile Bilim Hafta Sonu 3.Bölüm",
+     "chaine": "Telenews TV",
+     "vues": "27 B görüntüleme",
+     "date": "3 ay önce",
+     "duree": "29:39",
+     "avatar": "https://yt3.ggpht.com/Mn5aSgJb1FKRqRJ1ESTbBAMFvXX3O_S_pL-F3paLdJuXFb56r8wAC1GPFQSLtbDWmyGkxLfMYw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -363,6 +839,216 @@
      "duree": "4:18",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRKSFKLP4EVb_FVwl2NB-g8hTpJW3DQTtiMrXbi-RTBdQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "cs": {
+    "titre": [
+     "PROČ SE NÁM",
+     "ZDAJÍ SNY?"
+    ],
+    "video": {
+     "id": "2W85Dwxx218",
+     "titre": "Why do we dream? - Amy Adkins",
+     "chaine": "TED-Ed",
+     "vues": "9,2 mil. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "5:38",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIKS ME",
+     "UNENÄGUSID NÄEME?"
+    ],
+    "video": {
+     "id": "2W85Dwxx218",
+     "titre": "Why do we dream? - Amy Adkins",
+     "chaine": "TED-Ed",
+     "vues": "9,2 mln vaatamist",
+     "date": "10 aasta eest",
+     "duree": "5:38",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MIKSI",
+     "NÄEMME UNIA?"
+    ],
+    "video": {
+     "id": "5-G-9gj5axk",
+     "titre": "MIKSI NÄEMME UNIA?",
+     "chaine": "Ville Mäkipelto",
+     "vues": "114 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "13.19",
+     "avatar": "https://yt3.ggpht.com/HJacDMz7WggkIvkqJKDpZjKwDsjHKbvxWhTGYSOKG5lzKnfIaZNt7_Lz0WABOj3rZ_JJRYatHg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ZAŠTO",
+     "SANJAMO?"
+    ],
+    "video": {
+     "id": "pWk5k3lxpOI",
+     "titre": "Doktor za spavanje tvrdi: Znanost još uvijek nema pojma zašto sanjamo!",
+     "chaine": "LOOD",
+     "vues": "12 tis. pregleda",
+     "date": "prije 3 mjeseca",
+     "duree": "7:52",
+     "avatar": "https://yt3.ggpht.com/90AjHEedkrPQVIMtHjE5gnkb9HgkUeQV8Vx1Z38wr-JK6tcjniSHSD7ibr0v25hMvrAdauyaOA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MIÉRT",
+     "ÁLMODUNK?"
+    ],
+    "video": {
+     "id": "c5Ra8tOlEjU",
+     "titre": "Miért álmodunk?",
+     "chaine": "Tanulom Magam",
+     "vues": "143 E megtekintés",
+     "date": "7 évvel ezelőtt",
+     "duree": "14:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KODĖL",
+     "SAPNUOJAME?"
+    ],
+    "video": {
+     "id": "2W85Dwxx218",
+     "titre": "Why do we dream? - Amy Adkins",
+     "chaine": "TED-Ed",
+     "vues": "9,2 mln. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "05:38",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAAROM",
+     "DROMEN WE?"
+    ],
+    "video": {
+     "id": "17-9K_NjdUo",
+     "titre": "Waarom dromen we? | Hoe zit dat",
+     "chaine": "Metro Nederland",
+     "vues": "10K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l5KeEEkcBiMWK5ml3nntEly68nt3gMlTUY7IPayz6Bz3WG=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVORFOR",
+     "DRØMMER VI?"
+    ],
+    "video": {
+     "id": "2W85Dwxx218",
+     "titre": "Why do we dream? - Amy Adkins",
+     "chaine": "TED-Ed",
+     "vues": "9,2 mill. avspillinger",
+     "date": "for 10 år siden",
+     "duree": "5:38",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "DLACZEGO",
+     "ŚNIMY?"
+    ],
+    "video": {
+     "id": "8czL09VPXBQ",
+     "titre": "Dlaczego śnimy? Wpływ snu na życie. Wyjaśnia neurobiolog dr Marek Kaczmarzyk",
+     "chaine": "Nie z tej Ziemi",
+     "vues": "711 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "37:14",
+     "avatar": "https://yt3.ggpht.com/YWO9EkuZn3GjrP9j6OB9zQQsO4kxVPL1hrLKWhcom0s0qRWtwSW9Ok6kV398W6hre0qvvSSVGA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "DE CE",
+     "VISĂM?"
+    ],
+    "video": {
+     "id": "o41poATaPJo",
+     "titre": "De ce Visăm?",
+     "chaine": "Zaiafet",
+     "vues": "164 K de vizionări",
+     "date": "acum 7 ani",
+     "duree": "17:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nT5M26_8AN9GZyCJxONHYqfli5Rm32zy9ppy-niD4OiA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "ZAKAJ",
+     "SANJAMO?"
+    ],
+    "video": {
+     "id": "2W85Dwxx218",
+     "titre": "Why do we dream? - Amy Adkins",
+     "chaine": "TED-Ed",
+     "vues": "9,2 mio. ogledov",
+     "date": "pred 10 leti",
+     "duree": "5:38",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "ZAŠTO",
+     "SANJAMO?"
+    ],
+    "video": {
+     "id": "pWk5k3lxpOI",
+     "titre": "Doktor za spavanje tvrdi: Znanost još uvijek nema pojma zašto sanjamo!",
+     "chaine": "LOOD",
+     "vues": "12 hilj. pregleda",
+     "date": "pre 3 meseca",
+     "duree": "7.52",
+     "avatar": "https://yt3.ggpht.com/90AjHEedkrPQVIMtHjE5gnkb9HgkUeQV8Vx1Z38wr-JK6tcjniSHSD7ibr0v25hMvrAdauyaOA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VAD HÄNDER NÄR",
+     "VI DRÖMMER?"
+    ],
+    "video": {
+     "id": "EyiXld5AtVM",
+     "titre": "Vad händer när vi drömmer?",
+     "chaine": "Kim Förklarar",
+     "vues": "7 031 visningar",
+     "date": "för 2 v. sedan",
+     "duree": "8:49",
+     "avatar": "https://yt3.ggpht.com/CaeEWJoVU21-RjA4unLZmMH3rx5DWf1XptrZmaoEK7qlBXy2DufkT2P9dX8r-LEGeFMJnffKBA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "NEDEN RÜYA",
+     "GÖRÜYORUZ?"
+    ],
+    "video": {
+     "id": "nU916ZJHIAI",
+     "titre": "Neden Rüya Görüyoruz? - Rüyaların Anlamı",
+     "chaine": "Bebar Bilim",
+     "vues": "439 B görüntüleme",
+     "date": "7 yıl önce",
+     "duree": "11:07",
+     "avatar": "https://yt3.ggpht.com/nfAC8V1mw7gX-IHILZlGTxvUBIHf76jZELOvwkCLTRjcK_boTNY1BKLdvFgMx1nazYS_GhyH52Y=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -456,6 +1142,188 @@
      "texte": [
       "aprende algo nuevo cada día,",
       "en 5 minutos."
+     ]
+    }
+   },
+   "cs": {
+    "titre": [
+     "KAŽDÝ DEN",
+     "NOVÁ ODPOVĚĎ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den něco nového,",
+      "za 5 minut."
+     ]
+    }
+   },
+   "et": {
+    "titre": [
+     "IGA PÄEV",
+     "UUS VASTUS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev midagi uut,",
+      "5 minutiga."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "JOKA PÄIVÄ",
+     "UUSI VASTAUS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi joka päivä jotain uutta,",
+      "5 minuutissa."
+     ]
+    }
+   },
+   "hr": {
+    "titre": [
+     "SVAKI DAN",
+     "NOVI ODGOVOR"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   },
+   "hu": {
+    "titre": [
+     "MINDEN NAP",
+     "EGY ÚJ VÁLASZ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat minden nap,",
+      "5 perc alatt."
+     ]
+    }
+   },
+   "lt": {
+    "titre": [
+     "KASDIEN",
+     "NAUJAS ATSAKYMAS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "kasdien išmok ką nors naujo,",
+      "per 5 minutes."
+     ]
+    }
+   },
+   "nl": {
+    "titre": [
+     "ELKE DAG EEN",
+     "NIEUW ANTWOORD"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag iets nieuws,",
+      "in 5 minuten."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "ET NYTT SVAR",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noe nytt hver dag,",
+      "på 5 minutter."
+     ]
+    }
+   },
+   "pl": {
+    "titre": [
+     "CODZIENNIE",
+     "NOWA ODPOWIEDŹ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ucz się czegoś nowego codziennie,",
+      "w 5 minut."
+     ]
+    }
+   },
+   "ro": {
+    "titre": [
+     "UN RĂSPUNS NOU",
+     "ÎN FIECARE ZI"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou în fiecare zi,",
+      "în 5 minute."
+     ]
+    }
+   },
+   "sl": {
+    "titre": [
+     "VSAK DAN",
+     "NOV ODGOVOR"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "vsak dan se nauči nekaj novega,",
+      "v 5 minutah."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "SVAKI DAN",
+     "NOVI ODGOVOR"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo svaki dan,",
+      "za 5 minuta."
+     ]
+    }
+   },
+   "sv": {
+    "titre": [
+     "ETT NYTT SVAR",
+     "VARJE DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt varje dag,",
+      "på 5 minuter."
+     ]
+    }
+   },
+   "tr": {
+    "titre": [
+     "HER GÜN",
+     "YENİ BİR CEVAP"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni bir şey öğren,",
+      "5 dakikada."
      ]
     }
    }
@@ -565,6 +1433,216 @@
      "date": "hace 3 años",
      "duree": "11:41",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBMZVFA7nkIFmtpBgbz0LE59y9wmj9AusPTlzeUhW3DA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "cs": {
+    "titre": [
+     "CO JE",
+     "ČERNÁ DÍRA?"
+    ],
+    "video": {
+     "id": "oBJfyKR6_yE",
+     "titre": "Co kdybychom vletěli do černé díry",
+     "chaine": "Jirka vysvětluje věci",
+     "vues": "2,2 mil. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "15:53",
+     "avatar": "https://yt3.ggpht.com/45TQhzumjQEpjfvFplXejdijXUKmKPyQLJEe9k3Z95VddEQJ-qJfuLi1V_car5tq74RSBN8uGg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MIS ON",
+     "MUST AUK?"
+    ],
+    "video": {
+     "id": "e-P5IFTqB98",
+     "titre": "Black Holes Explained – From Birth to Death",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "29 mln vaatamist",
+     "date": "10 aasta eest",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "MIKÄ ON",
+     "MUSTA AUKKO?"
+    ],
+    "video": {
+     "id": "PRVUDhaa4UQ",
+     "titre": "MIKÄ ON MUSTA AUKKO? | MYSTEERI AVARUUDESSA",
+     "chaine": "Petteri Mikkonen",
+     "vues": "45 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "12.45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOVwzdBQr-0n7hZHykWgcFSaVUBzIGI-gLpK4wrzuAX8io=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hr": {
+    "titre": [
+     "ŠTO JE",
+     "CRNA RUPA?"
+    ],
+    "video": {
+     "id": "XSheIYkM_Sw",
+     "titre": "Što je crna rupa?",
+     "chaine": "Astroučionica",
+     "vues": "3,3 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "1:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n_Khoy5XjN8UQ06XjI4svWOaepSUO6RxekFgcqfmvEbXk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "hu": {
+    "titre": [
+     "MI AZ A",
+     "FEKETE LYUK?"
+    ],
+    "video": {
+     "id": "IHVJa7NbKEQ",
+     "titre": "Fekete lyukak: világok teremtői és pusztítói",
+     "chaine": "Hogyan működik? Röviden - Tömören",
+     "vues": "910 E megtekintés",
+     "date": "3 évvel ezelőtt",
+     "duree": "17:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mZjJHsimRK4hKYxpVog02432bIh2nt1wJGpUp7XlQzxgQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "KAS YRA",
+     "JUODOJI SKYLĖ?"
+    ],
+    "video": {
+     "id": "e-P5IFTqB98",
+     "titre": "Black Holes Explained – From Birth to Death",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "29 mln. peržiūrų",
+     "date": "prieš 10 metų",
+     "duree": "05:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "WAT IS EEN",
+     "ZWART GAT?"
+    ],
+    "video": {
+     "id": "Lq8dV8FUlrM",
+     "titre": "Wat is een zwart gat?",
+     "chaine": "Clipphanger",
+     "vues": "168K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "1:40",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxxIwZDguWdNA0eOuAKrxr9WaAPS2CdDh77Sm868TP9A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "HVA ER ET",
+     "SVART HULL?"
+    ],
+    "video": {
+     "id": "e-P5IFTqB98",
+     "titre": "Sorte hull forklart - Fra fødsel til død",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "29 mill. avspillinger",
+     "date": "for 10 år siden",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pl": {
+    "titre": [
+     "JAK DZIAŁA",
+     "CZARNA DZIURA?"
+    ],
+    "video": {
+     "id": "tgewDHJsqvQ",
+     "titre": "Jak działa czarna dziura? / prof. dr hab. Andrzej Dragan",
+     "chaine": "Wszechnica FWW",
+     "vues": "1,5 mln wyświetleń",
+     "date": "6 lat temu",
+     "duree": "49:57",
+     "avatar": "https://yt3.ggpht.com/-2a02A4sQgdB_xONhCEa3sn1r4VbOH6JNn726QTd4JF96wF395zuyAFuPvff20JEvmnxh06ByA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "ro": {
+    "titre": [
+     "CE SE ÎNTÂMPLĂ ÎNTR-O",
+     "GAURĂ NEAGRĂ?"
+    ],
+    "video": {
+     "id": "O_fX20M9h0Q",
+     "titre": "Unde Ajungi Daca Esti Inghitit de o Gaura Neagra?",
+     "chaine": "Doza De Cultura Generala",
+     "vues": "142 K de vizionări",
+     "date": "acum 5 ani",
+     "duree": "9:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l6_ydKsOQ5mu_GdHMJc3FrWqJAxuO9AJ4KL0OgdFiFIQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sl": {
+    "titre": [
+     "KAJ JE",
+     "ČRNA LUKNJA?"
+    ],
+    "video": {
+     "id": "e-P5IFTqB98",
+     "titre": "Black Holes Explained – From Birth to Death",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "29 mio. ogledov",
+     "date": "pred 10 leti",
+     "duree": "5:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "KAKO IZGLEDAJU",
+     "CRNE RUPE?"
+    ],
+    "video": {
+     "id": "DMLbN2I9OgA",
+     "titre": "Kako izgledaju crne rupe i šta znamo o ovim misterioznim objektima?",
+     "chaine": "Gravitacioni manevar",
+     "vues": "79 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "12.22",
+     "avatar": "https://yt3.ggpht.com/l9XLzoQ94RirGTVnR_FnN_g7EBSXbsIwrmA8OefdPgPqAC-_4XtzLt6oey1IBAdVUuZucTIGfU0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sv": {
+    "titre": [
+     "VAD ÄR ETT",
+     "SVART HÅL?"
+    ],
+    "video": {
+     "id": "LsLhG_WzojI",
+     "titre": "VAD ÄR ETT SVART HÅL?",
+     "chaine": "Snabb Fakta",
+     "vues": "115 007 visningar",
+     "date": "för 3 år sen",
+     "duree": "5:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXuTvrL7G-6oIROTHMmpz3BucafAHW05UIWwouEf9hBQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "tr": {
+    "titre": [
+     "KARA DELİK",
+     "NEDİR?"
+    ],
+    "video": {
+     "id": "woQj7sKHvus",
+     "titre": "KARA DELİKLER - Evrenin en büyük sırrı!",
+     "chaine": "Holosen",
+     "vues": "747 B görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "10:47",
+     "avatar": "https://yt3.ggpht.com/275Ca2LuxU6ei-l0mu4DuZ8JtsaHgoINXG7uC-7GFtA4qf75lcF9OomJlBjBYIrmX5HtUmO2e_8=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

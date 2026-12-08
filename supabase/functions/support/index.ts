@@ -589,6 +589,15 @@ async function executerActionBrute(
         return t(r.cas === "reinvite" ? `fait par le bot : à réinviter dans Ruul (renvoi ${r.renvoi}/2)` : `invitation Ruul : ${r.cas}`);
       }
       case "arret": {
+        // 08/12 (audit) : avec l'arrêt immédiat, le « I want to stop » transmis revenait au bot, qui le renvoyait ici :
+        // 14 STOP n'ont jamais été exécutés. L'arrêt est donc créé directement (même chemin qu'apresDemande).
+        if (await reglageVrai(db, "arret_immediat")) {
+          const { data: deja } = await db.from("arrets").select("id").eq("poster_id", poster).is("annule_at", null).in("statut", ["a_faire", "fait"]).limit(1);
+          if (deja?.length) return t("arrêt : déjà fait");
+          const motif = `Demande du posteur : ${(message || d.raison || "arrêt demandé au support").slice(0, 300)}`;
+          const { error } = await db.from("arrets").insert({ poster_id: poster, source: "je_ne_veux_plus", motif });
+          return error ? t(`arrêt : ${error.message}`, false) : t("arrêt immédiat fait (OS, Slack, relances ; contrat fermé après la paie)");
+        }
         const { error } = await db.from("posteur_reponses").insert({ poster_id: poster, canal: "bouton", source_id: `support:${crypto.randomUUID()}`, texte: "I want to stop" });
         return error ? t(`arrêt : ${error.message}`, false) : t("arrêt transmis à la procédure d'arrêt");
       }
@@ -2305,8 +2314,7 @@ async function messagesTraiter(db: Db) {
   if (error) throw new Error(error.message);
   const cartes = (data ?? []) as { id: string; poster_id: string; sources: SourceProbleme[] | null }[];
   if (!cartes.length) return { ok: true, traites: 0 };
-  const { data: faits } = await db.from("support_demandes").select("probleme_id").in("probleme_id", cartes.map((c) => c.id));
-  const deja = new Set((faits ?? []).map((f) => f.probleme_id as string));
+  const deja = await cartesDejaTraitees(db, cartes.map((c) => c.id));
   const resultats: { probleme: string; niveau: string; envoi: string }[] = [];
   for (const c of cartes) {
     if (deja.has(c.id) || resultats.length >= 15) continue;
@@ -2332,8 +2340,7 @@ async function stopsCartes(db: Db) {
   if (error) throw new Error(error.message);
   const cartes = (data ?? []) as { id: string; poster_id: string; sources: SourceProbleme[] | null }[];
   if (!cartes.length) return { ok: true, traites: 0 };
-  const { data: faits } = await db.from("support_demandes").select("probleme_id").in("probleme_id", cartes.map((c) => c.id));
-  const deja = new Set((faits ?? []).map((f) => f.probleme_id as string));
+  const deja = await cartesDejaTraitees(db, cartes.map((c) => c.id));
   const resultats: { probleme: string; niveau: string; envoi: string }[] = [];
   for (const c of cartes) {
     if (deja.has(c.id) || resultats.length >= 10) continue;
@@ -2341,6 +2348,23 @@ async function stopsCartes(db: Db) {
     if (res) resultats.push(res);
   }
   return { ok: true, traites: resultats.length, resultats };
+}
+
+/**
+ * 08/12 (audit) : les cartes déjà traitées. Le lien support_demandes.probleme_id ne suffit pas : il se perdait quand la
+ * carte rouvrait une demande déjà reliée, ou quand support_ajouter la fusionnait (lien de la carte précédente écrasé),
+ * et la carte était reprise à chaque passage, avec la même réponse au posteur. Chaque carte est donc notée (1004).
+ */
+async function cartesDejaTraitees(db: Db, ids: string[]): Promise<Set<string>> {
+  const [{ data: faits }, { data: notees }] = await Promise.all([
+    db.from("support_demandes").select("probleme_id").in("probleme_id", ids),
+    db.from("support_cartes_traitees").select("probleme_id").in("probleme_id", ids),
+  ]);
+  return new Set([...(faits ?? []), ...(notees ?? [])].map((f) => f.probleme_id as string));
+}
+
+async function carteTraitee(db: Db, carte: string, demande: string | null, issue: string) {
+  await db.from("support_cartes_traitees").upsert({ probleme_id: carte, demande_id: demande, issue: issue.slice(0, 300) }, { onConflict: "probleme_id", ignoreDuplicates: true });
 }
 
 /** Une carte (un message du posteur) traitée par le support comme un message reçu ; null si rien à traiter. */
@@ -2359,11 +2383,13 @@ async function traiterCarteMessage(
     // 13/11 (Max) : un simple accusé (« thank you », « ok », « I'll do it tonight ») : pas de demande, « vu » dans le fil.
     if (accuseReception(texte)) {
       await noterVu(db, c.poster_id, canal, texte, `probleme:${c.id}`);
+      await carteTraitee(db, c.id, null, "accuse");
       return null;
     }
     const rouverte = await rouvrirSiPasRegle(db, c.poster_id, texte, canal);
     if (rouverte) {
       await db.from("support_demandes").update({ probleme_id: c.id }).eq("id", rouverte.id).is("probleme_id", null);
+      await carteTraitee(db, c.id, rouverte.id, "rouverte");
       const envoi = await envoyerAuPosteur(db, c.poster_id, rouverte.reponse);
       return { probleme: c.id, niveau: "rouverte", envoi };
     }
@@ -2371,6 +2397,7 @@ async function traiterCarteMessage(
     const d = r.decision;
     if (d.categorie === "salutation") {
       await noterVu(db, c.poster_id, canal, texte, `probleme:${c.id}`);
+      await carteTraitee(db, c.id, null, "salutation");
       return null;
     }
     const parBot = d.niveau === "bot" && d.reponse !== TEXTE_ON_VERIFIE;
@@ -2389,8 +2416,10 @@ async function traiterCarteMessage(
         bot_decision: d.niveau, brouillon: parBot ? null : brouillonDe(r), escalader: !parBot,
       },
     });
+    const id = e ? null : (aj as { id: string })?.id ?? null;
+    // 08/12 (audit) : la réponse est partie ; la carte ne doit plus jamais être reprise, même si l'ajout a échoué.
+    await carteTraitee(db, c.id, id, e ? `support_ajouter : ${e.message}` : parBot ? "bot" : String(d.niveau ?? "?"));
     if (e) return { probleme: c.id, niveau: d.niveau, envoi: `support_ajouter : ${e.message}` };
-    const id = (aj as { id: string })?.id ?? null;
     if (id) {
       await db.from("support_demandes").update({
         probleme_id: c.id, niveau: parBot ? "bot" : d.niveau, risque: d.risque, action_faite: action, regle: r.regle_utilisee,

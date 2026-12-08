@@ -1,0 +1,149 @@
+{
+ "id": "fa-089",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7715488635394477334",
+  "vues": 18000
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn Before Christmas"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn Before Christmas #selfmastery #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta B, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Skills You Can Learn Before Christmas », 18 k vues, 04/12), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN",
+     "LEARN BEFORE",
+     [
+      {
+       "t": "CHRISTMAS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD A",
+     "VIDEO GAME"
+    ],
+    "video": {
+     "id": "my8euq9bzFQ",
+     "titre": "How To Make A Game Alone",
+     "chaine": "Dog's Dream",
+     "vues": "568K views",
+     "date": "1 year ago",
+     "duree": "26:13",
+     "avatar": "https://yt3.ggpht.com/j4Epti_e_seCqKlxFbh6GX2dS9qim8I4o-g_OX193w5QQoeIptbqtFbv44hn54_tIkRiBzA8oQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "COOK A",
+     "PERFECT STEAK"
+    ],
+    "video": {
+     "id": "7EznFAfYVCg",
+     "titre": "How to make Sirloin Steak perfectly every time",
+     "chaine": "Kitchen Draft",
+     "vues": "217K views",
+     "date": "1 year ago",
+     "duree": "2:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m-NOpa7_HYnuKkcFnIxxe8HxXSjSQDDF6EhLSyGuU8fM8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER",
+     "AN ACCENT"
+    ],
+    "video": {
+     "id": "7ouDcXRU-rs",
+     "titre": "How To Do 12 Different Accents",
+     "chaine": "BuzzFeedVideo",
+     "vues": "3.1M views",
+     "date": "9 years ago",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/FQRjWCifwITpxpp4EvfHUEUjUwtS_wrDwGEHzvUA3NlzRlxqb-cUpfBKizDKSt-iiGW4mtFl3Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "MOONWALK"
+    ],
+    "video": {
+     "id": "DCjTsACIT1M",
+     "titre": "How to Moonwalk Backwards | MJ Dancing",
+     "chaine": "Howcast",
+     "vues": "1.3M views",
+     "date": "13 years ago",
+     "duree": "2:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNH2pDkz9-fE3Xkix_Vcz_ijlYXBIy-y03Ei1yaHhTujA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "SKIP ROCKS"
+    ],
+    "video": {
+     "id": "84SBYnkajWg",
+     "titre": "You Suck at Skipping Rocks",
+     "chaine": "SciShow",
+     "vues": "130K views",
+     "date": "3 years ago",
+     "duree": "6:36",
+     "avatar": "https://yt3.ggpht.com/PeTBgposs2PwFQ9w75vPgEzKGZqHQb6slgisyh3dcF61uLD3y-tczPRhaH0s_AOSovMjtiBy1A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

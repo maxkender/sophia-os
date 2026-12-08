@@ -77,6 +77,8 @@ export type Zone = {
   contour?: number[];
   /** « lettres » : le cerne est plus sombre que ce seuil (100 par défaut ; plus bas sur un fond sombre). */
   noir?: number;
+  /** Retouche : rend le grain de la photo aux pixels refaits (0 à 1). */
+  grain?: number;
   /** `tiktok` : en SemiBold. */
   gras?: boolean;
 };
@@ -161,7 +163,7 @@ function police(ctx: Ctx, nom: string, taille: number, espace = 0) {
 // --- Effacer un texte, sans IA ------------------------------------------------
 
 /** Retouche par diffusion : les pixels du texte (plus clairs, ou plus sombres, que le fond de la zone), élargis, refaits de leurs voisins. */
-function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "lettres" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion", noirMax = 100) {
+function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombre" | "cerne" | "lettres" = "clair", coupes?: [number, number], remplissage: "diffusion" | "miroir" = "diffusion", noirMax = 100, grain = 0) {
   // (En miroir, on refait le texte de la photo au-dessus et en dessous : on lit plus haut et plus bas.)
   const m = 8, mv = remplissage === "miroir" ? 130 : 8;
   const X = Math.max(0, x - m), Y = Math.max(0, y - mv);
@@ -348,23 +350,60 @@ function retoucher(ctx: Ctx, [x, y, l, h]: Zone["box"], teinte: "clair" | "sombr
         }
       }
   }
+  if (grain) {
+    // Le grain de la photo (une assiette mouchetée, un granit) : chaque pixel refait reçoit
+    // l'écart à sa moyenne locale d'un pixel intact tiré au hasard tout près (même photo).
+    const orig = new Uint8ClampedArray(d);
+    const moy = (i: number, j: number, c: number) => {
+      let s = 0, n = 0;
+      for (let dj = -3; dj <= 3; dj++)
+        for (let di = -3; di <= 3; di++) {
+          const ii = i + di, jj = j + dj;
+          if (ii < 0 || jj < 0 || ii >= W || jj >= Hh || rempli[jj * W + ii]) continue;
+          s += orig[(jj * W + ii) * 4 + c]; n++;
+        }
+      return n ? s / n : orig[(j * W + i) * 4 + c];
+    };
+    let graine = 12345;
+    const alea = () => ((graine = (graine * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+    for (let j = 0; j < Hh; j++)
+      for (let i = 0; i < W; i++) {
+        if (!rempli[j * W + i]) continue;
+        for (let essai = 0; essai < 40; essai++) {
+          const ii = Math.round(i + (alea() - 0.5) * 60), jj = Math.round(j + (alea() - 0.5) * 60);
+          if (ii < 3 || jj < 3 || ii >= W - 3 || jj >= Hh - 3 || rempli[jj * W + ii] || cellule(ii, jj) !== cellule(i, j)) continue;
+          const k = (jj * W + ii) * 4, q = (j * W + i) * 4;
+          for (let c = 0; c < 3; c++) d[q + c] = orig[q + c] + (orig[k + c] - moy(ii, jj, c)) * grain;
+          break;
+        }
+      }
+  }
   ctx.putImageData(img, X, Y);
 }
 /** Chaque rangée de la zone reprend la couleur de ses bords (un fond uni ou un dégradé). */
 function rangs(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  // Chaque point de la zone : le fond des quatre bords, mêlé selon sa distance à chacun
+  // (un fond uni ou en dégradé, sans bande visible ; les bords lus sur 4 px et lissés).
   const img = ctx.getImageData(x, y, l, h);
   const d = img.data;
-  for (let j = 0; j < h; j++) {
-    let r = 0, g = 0, b = 0, n = 0;
-    for (const i of [0, 1, 2, 3, 4, 5, l - 6, l - 5, l - 4, l - 3, l - 2, l - 1]) {
-      const k = (j * l + i) * 4;
-      r += d[k]; g += d[k + 1]; b += d[k + 2]; n++;
-    }
+  const lis = (i: number, j: number, c: number) => {
+    let s = 0, n = 0;
+    for (let dj = -3; dj <= 3; dj++)
+      for (let di = -3; di <= 3; di++) {
+        const ii = Math.min(l - 1, Math.max(0, i + di)), jj = Math.min(h - 1, Math.max(0, j + dj));
+        s += d[(jj * l + ii) * 4 + c]; n++;
+      }
+    return s / n;
+  };
+  const G: number[][] = [], D: number[][] = [], Hh: number[][] = [], B: number[][] = [];
+  for (let j = 0; j < h; j++) { G.push([0, 1, 2].map((c) => lis(2, j, c))); D.push([0, 1, 2].map((c) => lis(l - 3, j, c))); }
+  for (let i = 0; i < l; i++) { Hh.push([0, 1, 2].map((c) => lis(i, 2, c))); B.push([0, 1, 2].map((c) => lis(i, h - 3, c))); }
+  for (let j = 0; j < h; j++)
     for (let i = 0; i < l; i++) {
-      const k = (j * l + i) * 4;
-      d[k] = r / n; d[k + 1] = g / n; d[k + 2] = b / n;
+      const wg = 1 / (i + 1), wd = 1 / (l - i), wh = 1 / (j + 1), wb = 1 / (h - j);
+      const t = wg + wd + wh + wb, k = (j * l + i) * 4;
+      for (let c = 0; c < 3; c++) d[k + c] = (G[j][c] * wg + D[j][c] * wd + Hh[i][c] * wh + B[i][c] * wb) / t;
     }
-  }
   ctx.putImageData(img, x, y);
 }
 /**
@@ -665,7 +704,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const sombre = couleur === "sombre";
     if (z.type !== "calyra" && src && z.efface !== "aucun") {
       const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-      if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, couleur, z.coupes, methode === "miroir" ? "miroir" : "diffusion", z.noir ?? 100);
+      if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, couleur, z.coupes, methode === "miroir" ? "miroir" : "diffusion", z.noir ?? 100, z.grain ?? 0);
       else if (methode === "rangs") rangs(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode, z.contour);
     }

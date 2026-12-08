@@ -14,7 +14,8 @@
   "hu": "Az öregúr-hobbik jéghegye",
   "it": "Iceberg degli hobby da vecchietto",
   "nl": "IJsberg van ouwe-heer-hobby's",
-  "tr": "Yaşlı amca hobileri buzdağı"
+  "tr": "Yaşlı amca hobileri buzdağı",
+  "sr": "Ledeni breg hobija starih ljudi"
  },
  "legendes": {
   "en": "#iceberg #hobbies #grandpa #oldsoul #selfimprovement",
@@ -23,7 +24,8 @@
   "hu": "#jéghegy #hobbi #nagypapa #önfejlesztés",
   "it": "#iceberg #hobby #nonno #crescitapersonale",
   "nl": "#ijsberg #hobbys #opa #zelfontwikkeling",
-  "tr": "#buzdağı #hobi #dede #kişiselgelişim"
+  "tr": "#buzdağı #hobi #dede #kişiselgelişim",
+  "sr": "#hobi #staradusa #znanje #samorazvoj"
  },
  "musique": {
   "titre": "A Song of Ice and Fire - Ramin Djawadi",
@@ -67,6 +69,11 @@
     "haut": "Yaşlı amca",
     "bas": "hobileri buzdağı",
     "variante": 6
+   },
+   "sr": {
+    "haut": "Ledeni breg hobija",
+    "bas": "starih ljudi",
+    "variante": 5
    }
   },
   {
@@ -624,6 +631,85 @@
      ]
     ],
     "question": "katılmıyor musun?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "džez ploče",
+       "image": "images/objets/tourne-disque.png"
+      },
+      {
+       "t": "posmatranje ptica",
+       "image": "images/objets/jumelles.png"
+      },
+      {
+       "t": "pečenje hleba",
+       "image": "images/objets/pain.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "usna harmonika",
+       "image": "images/objets/harmonica.png"
+      },
+      {
+       "t": "pisanje pisama",
+       "image": "images/objets/machine-ecrire.png"
+      },
+      {
+       "t": "jahanje",
+       "image": "images/objets/selle.png"
+      }
+     ],
+     [
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      },
+      {
+       "t": "skupljanje novčića",
+       "image": "images/objets/pieces-antiques.png"
+      },
+      {
+       "t": "olovni vojnici",
+       "image": "images/objets/soldats-plomb.png"
+      },
+      {
+       "t": "analogna fotografija",
+       "image": "images/objets/appareil-argentique.png"
+      }
+     ],
+     [
+      {
+       "t": "morzeova azbuka",
+       "image": "images/objets/manipulateur-morse.png"
+      },
+      {
+       "t": "mornarski čvorovi",
+       "image": "images/objets/corde-noeud.png"
+      },
+      {
+       "t": "stare mape",
+       "image": "images/objets/globe-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "pisanje memoara",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ],

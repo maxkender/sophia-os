@@ -15,7 +15,8 @@
   "hu": "10/10 készség, ha könnyen unatkozol",
   "nl": "10/10 skills om te leren als je je snel verveelt",
   "pt-BR": "habilidades 10/10 pra aprender se você se entedia fácil",
-  "sv": "10/10 färdigheter att lära sig om du har lätt för att bli uttråkad"
+  "sv": "10/10 färdigheter att lära sig om du har lätt för att bli uttråkad",
+  "sr": "10/10 veštine ako ti brzo dosadi"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -25,7 +26,8 @@
   "hu": "#készségek #önfejlesztés #tanulás #hobbi",
   "nl": "#skills #zelfontwikkeling #leren #hobbys",
   "pt-BR": "#habilidades #autodesenvolvimento #aprender #hobbies",
-  "sv": "#färdigheter #självutveckling #lärande #hobby"
+  "sv": "#färdigheter #självutveckling #lärande #hobby",
+  "sr": "#veštine #samorazvoj #učenje #hobiji"
  },
  "musique": {
   "titre": "original sound - mel - mel",
@@ -74,6 +76,11 @@
     "titre": "10/10 färdigheter att lära sig om du har lätt för att bli uttråkad",
     "image": "images/cerveau-34.jpg",
     "legende": "(en kväll var)"
+   },
+   "sr": {
+    "titre": "10/10 veštine ako ti brzo dosadi",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(svaka za jedno veče)"
    }
   },
   {
@@ -117,6 +124,11 @@
     "titre": "Fem knopar",
     "texte": "åttaknop, pålstek, dubbelt halvslag, råbandsknop, skotstek. en kväll med ett rep och du använder dem hela livet",
     "image": "images/objets/corde-noeud.png"
+   },
+   "sr": {
+    "titre": "Pet čvorova",
+    "texte": "osmica, pramčani čvor, vezni uzao, ravni čvor, mrežni čvor. jedno veče s komadom konopca i koristićeš ih celog života",
+    "image": "images/objets/corde-noeud.png"
    }
   },
   {
@@ -159,6 +171,11 @@
    "sv": {
     "titre": "Ett korttrick",
     "texte": "börja med riffle-blandningen. kul fakta: matematiker har visat att sju riffle-blandningar räcker för att blanda en kortlek ordentligt",
+    "image": "images/objets/cartes.png"
+   },
+   "sr": {
+    "titre": "Jedan trik sa kartama",
+    "texte": "počni od mešanja na preskok. zanimljivost: matematičari su pokazali da je sedam takvih mešanja dovoljno da se špil zaista izmeša",
     "image": "images/objets/cartes.png"
    }
   },
@@ -204,6 +221,11 @@
     "titre": "En lektion om dagen på Sophia",
     "texte": "10 minuter, en lektion skriven av en riktig professor, sen ett quiz så att det fastnar. ett nytt ämne varje dag",
     "telephone": "cours"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da ostane u glavi. svaki dan nova tema",
+    "telephone": "cours"
    }
   },
   {
@@ -247,6 +269,11 @@
     "titre": "Schackproblem",
     "texte": "ett problem om dagen. starka spelare känner mest igen mönster de redan har sett, så varje problem är ett sparat mönster",
     "image": "images/echiquier.jpg"
+   },
+   "sr": {
+    "titre": "Šahovski problemi",
+    "texte": "jedan problem dnevno. jaki igrači uglavnom prepoznaju obrasce koje su već videli, pa je svaki problem jedan sačuvan obrazac",
+    "image": "images/echiquier.jpg"
    }
   },
   {
@@ -289,6 +316,11 @@
    "sv": {
     "titre": "Dyrka lås",
     "texte": "bara på lås du själv äger. ett enkelt stiftlås lär dig mer om mekanik på en timme än de flesta videor",
+    "image": "images/objets/cadenas.png"
+   },
+   "sr": {
+    "titre": "Otvaranje brava",
+    "texte": "samo na bravama koje su tvoje. obična cilindar brava ti za sat vremena nauči više o mehanici nego većina videa",
     "image": "images/objets/cadenas.png"
    }
   }

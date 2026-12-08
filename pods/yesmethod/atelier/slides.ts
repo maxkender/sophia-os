@@ -48,6 +48,10 @@ export type Zone = {
   pas?: number;
   /** `pastille` : largeur maximale d'une ligne (sinon 1000). */
   largeur?: number;
+  /** `pastille` : ses textes posés sans pastille sur un fond rose uni et alignés à gauche (« gauche ») : nos lignes partent du bord gauche de la zone. */
+  aligne?: "gauche";
+  /** `aligne: "gauche"` : le retrait du texte depuis le bord gauche de la zone (la zone déborde un peu de ses lettres pour toutes les effacer). */
+  retrait?: number;
   /** `efface` : le décalage de la photo recopiée ; sans décalage, chaque rangée passe en dégradé de la couleur à gauche de la zone à celle à droite (un fond d'assiette, du marbre). */
   decalage?: [number, number];
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -282,7 +286,7 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
   ctx.fillStyle = NOIR;
   const yc = (by0 + by1) / 2 - (lignes.length * pas) / 2;
   const mx = (bx0 + bx1) / 2;
-  for (const [i, s] of lignes.entries()) ctx.fillText(s, mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
+  for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
 }
 
 // --- La case Calyra ---------------------------------------------------------------

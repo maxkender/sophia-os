@@ -33,7 +33,9 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 >    livré dans les langues de ton label qui ne l'ont pas encore) ;
 > 3. **les remakes des posts prouvés de tes comptes modèles** (10 k vues ou plus
 >    chez eux), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
->    boite` : les récents qui ont marché d'abord, puis du plus vu au moins vu ;
+>    boite` : les récents qui ont marché d'abord, rangés par vues par jour (0992 :
+>    un post à 20 k vues en un jour passe devant un post à 50 k vues en trois
+>    semaines) ;
 > 4. les déclinaisons des familles gagnantes de ta boîte ;
 > 5. **les full tests, en dernier**, seulement quand il ne reste plus de post
 >    prouvé à refaire. Avant, le guichet les refuse (`remakes_a_faire`).
@@ -154,7 +156,8 @@ largement dans toute la banque.
   `par_jour`, et ce que tu as déjà déposé aujourd'hui ;
 - **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
   10 k vues ou plus que ni toi ni le label n'avez encore, les récents d'abord
-  (`RÉCENT`), avec leur lien ; et l'ALERTE quand il en reste peu ;
+  (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
+  quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte, son `parent_contenu_id`, les déclinaisons déjà faites (3 au plus par
   parent) et le post parent tel que posté (slides, vues, r).
@@ -299,7 +302,8 @@ posts neufs de ton compte modèle.
   compte modèle, déclinaisons, full tests) ;
 - **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
   10 k vues ou plus que tu n'as pas encore refaits, les récents d'abord
-  (`RÉCENT`), avec leur lien ; et l'ALERTE quand il en reste peu ;
+  (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
+  quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte (G1 ou G2), son parent (son id chez toi, `fa-014`, `yp-003`,
   `original-002`…, pour retrouver ses fichiers, et son `parent_contenu_id`),
@@ -318,7 +322,7 @@ posts neufs de ton compte modèle.
 3. **Le reste de ton rythme du jour**, dans cet ordre :
    1. **Les remakes des posts prouvés de tes comptes modèles** : la liste
       « Posts prouvés à refaire » de `npm run boite`, dans l'ordre (les récents
-      qui ont marché d'abord, puis du plus vu au moins vu). C'est ce qui fait
+      qui ont marché d'abord, rangés par vues par jour). C'est ce qui fait
       la voie 2. Un post que tu ne sais pas refaire aujourd'hui : passe au
       suivant et dis pourquoi dans le compte rendu (plus de « parfait ou
       rien » qui laisse la journée à zéro).

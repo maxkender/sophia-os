@@ -11,7 +11,8 @@
   "sl": "navade punc, ki brez truda zvenijo načitano",
   "de": "gewohnheiten von mädchen, die belesen klingen, ohne es zu versuchen",
   "sk": "zvyky dievčat, ktoré znejú sčítane bez námahy",
-  "sv": "vanor hos tjejer som låter belästa utan att försöka"
+  "sv": "vanor hos tjejer som låter belästa utan att försöka",
+  "hu": "olvasott lányok szokásai, akik erőlködés nélkül tűnnek műveltnek"
  },
  "legendes": {
   "en": "it's not about reading more, it's about little habits. steal one this week <3 #girlblogger #booktok #wellread #learning #thatgirl",
@@ -24,7 +25,8 @@
   "sl": "ne gre za več branja, ampak za majhne navade. ta teden ukradi eno <3 #girlblogger #booktok #branje #učenje #thatgirl",
   "de": "es geht nicht ums mehr lesen, sondern um kleine gewohnheiten. klau dir diese woche eine <3 #girlblogger #booktok #lesen #lernen #thatgirl",
   "sk": "nejde o to čítať viac, ale o malé zvyky. tento týždeň si jeden ukradni <3 #girlblogger #booktok #citanie #ucenie #thatgirl",
-  "sv": "det handlar inte om att läsa mer, utan om små vanor. sno en den här veckan <3 #girlblogger #booktok #läsning #lärande #thatgirl"
+  "sv": "det handlar inte om att läsa mer, utan om små vanor. sno en den här veckan <3 #girlblogger #booktok #läsning #lärande #thatgirl",
+  "hu": "nem arról szól, hogy többet olvass, hanem apró szokásokról. lopj el egyet ezen a héten <3 #girlblogger #booktok #olvasás #tanulás #thatgirl"
  },
  "musique": {
   "titre": "original sound",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "vanor hos tjejer\nsom låter belästa\nutan att försöka"
+   },
+   "hu": {
+    "titre": "olvasott lányok\nszokásai, akik\nerőlködés nélkül\ntűnnek műveltnek"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Hon har alltid en liten bok med sig. väntrum, tåg, köer: tio sidor här och där.",
      "Så läser hon ut tjugo böcker om året utan att någonsin 'hitta tid'"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy könyv a táskájában",
+    "paragraphes": [
+     "Mindig van nála egy kis könyv. várótermek, vonatok, sorok: itt is, ott is tíz oldal.",
+     "Így olvas el évente húsz könyvet anélkül, hogy valaha „időt találna” rá"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "I en bokaffär läser hon första sidan av tre klassiker hon inte läst. hon köper den som inte släpper henne.",
      "Hon vet hur hundra stora böcker börjar, och väljer alltid en hon faktiskt läser ut"
     ]
+   },
+   "hu": {
+    "titre": "2. az első oldal a könyvesboltban",
+    "paragraphes": [
+     "A könyvesboltban három olyan klasszikus első oldalát olvassa el, amit még nem olvasott. azt veszi meg, amelyik nem engedi el.",
+     "Száz nagy könyv kezdetét ismeri, és mindig olyat választ, amit tényleg végigolvas"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, litteratur, med ett litet quiz efteråt.",
      "Tio minuter, och de stora namnen slutar vara bara namn"
+    ]
+   },
+   "hu": {
+    "titre": "3. minden este egy lecke",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, irodalom, a végén egy kis kvízzel.",
+     "Tíz perc, és a nagy nevek többé nem csak nevek"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "På varje promenad lyssnar hon på tjugo minuter av en bok hon aldrig skulle sätta sig ner och läsa. historia, biografier, klassiker.",
      "Tio promenader, en bok. hennes steg gör henne bokstavligen klokare"
     ]
+   },
+   "hu": {
+    "titre": "4. hangoskönyvek sétán",
+    "paragraphes": [
+     "Minden sétán húsz percet hallgat egy könyvből, amit sosem ülne le elolvasni. történelem, életrajzok, klasszikusok.",
+     "Tíz séta, egy könyv. a léptei szó szerint okosabbá teszik"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Hon lär sig tre rader hon älskar, ur en dikt, en roman, från en filosof, och vet exakt vem som sa dem.",
      "En välplacerad rad, och alla tror att hon har läst allt"
     ]
+   },
+   "hu": {
+    "titre": "5. három idézet fejből",
+    "paragraphes": [
+     "Megtanul három sort, amit szeret, egy versből, egy regényből, egy filozófustól, és pontosan tudja, ki mondta.",
+     "Egy jól elhelyezett mondat, és mindenki azt hiszi, mindent olvasott"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

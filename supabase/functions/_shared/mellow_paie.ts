@@ -64,9 +64,19 @@ export function dateMellow(s: string | null | undefined): string | null {
 }
 
 /**
+ * 08/12 : un bonus que le passage automatique peut payer, sur une ligne lancée par Max : ni payé ni retiré.
+ * Depuis le 07/12 (migration 0990), un bonus Mellow n'a plus de « Valider » ligne par ligne : il reste « a_valider »
+ * et c'est le clic « Payer » de Max (mellow_paie_lancees) qui le valide. Exiger « a_payer » bloquait pour toujours
+ * les bonus lancés par Max dont le posteur n'était pas encore prêt.
+ */
+export function bonusPayableAuto(b: { statut?: string | null; paye_at?: string | null }): boolean {
+  return (b.statut === "a_valider" || b.statut === "a_payer") && !b.paye_at;
+}
+
+/**
  * 08/12 : ce que le passage automatique peut payer seul. Une ligne part seule seulement si Max en a lancé le paiement
- * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont validés (a_payer) : un bonus
- * « à valider » attend toujours le clic de l'admin.
+ * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont encore payables
+ * (bonusPayableAuto : ni payés ni retirés depuis).
  */
 export function filtrerAuto<T extends { cle: string; bonus_ids?: string[] | null }>(lignes: T[], lancees: Set<string>, bonusValides: Set<string>): T[] {
   return lignes.filter((l) => lancees.has(l.cle) && (l.bonus_ids ?? []).filter(Boolean).every((id) => bonusValides.has(id)));

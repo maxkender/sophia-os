@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 import {
-  controleSolde, corpsTache, dateMellow, filtrerAuto, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
+  bonusPayableAuto, controleSolde, corpsTache, dateMellow, filtrerAuto, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
   type PosteurMellow, rapprocher, SOURCE_DEJA_PAYEE, sourceDejaPayee, trierLignes,
 } from "./mellow_paie.ts";
 
@@ -491,4 +491,13 @@ Deno.test("filtrerAuto : seules les lignes lancées par Max ; un bonus pas valid
   const lancees = new Set(["semaine:a", "bonus:1", "bonus:2", "bonus:3"]);
   assertEquals(filtrerAuto(lignes, lancees, new Set(["1", "3"])).map((l) => l.cle), ["semaine:a", "bonus:1"]);
   assertEquals(filtrerAuto(lignes, new Set(), new Set(["1", "2", "3", "4"])), []);
+});
+
+Deno.test("bonusPayableAuto : un bonus lancé par Max part même « a_valider » (plus de Valider depuis le 07/12), jamais payé ni retiré", () => {
+  assertEquals(bonusPayableAuto({ statut: "a_valider", paye_at: null }), true);
+  assertEquals(bonusPayableAuto({ statut: "a_payer", paye_at: null }), true);
+  assertEquals(bonusPayableAuto({ statut: "paye", paye_at: "2026-12-08T10:00:00Z" }), false);
+  assertEquals(bonusPayableAuto({ statut: "a_payer", paye_at: "2026-12-08T10:00:00Z" }), false);
+  assertEquals(bonusPayableAuto({ statut: "retire", paye_at: null }), false);
+  assertEquals(bonusPayableAuto({ statut: null, paye_at: null }), false);
 });

@@ -18,7 +18,8 @@
   "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil",
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš",
   "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis",
-  "fi": "10/10-taidot, joita kadut, jos et opi niitä"
+  "fi": "10/10-taidot, joita kadut, jos et opi niitä",
+  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido"
  },
  "legendes": {
   "fr": "Compétences 10/10 que tu regretteras de ne pas avoir apprises #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -37,13 +38,14 @@
   "sk": "Zručnosti 10/10, ktoré budeš ľutovať, že si sa nenaučil #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #osobnirazvoj #vještine",
   "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis #mācītiestiktokā #pašattīstība #prasmes",
-  "fi": "10/10-taidot, joita kadut, jos et opi niitä #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot, joita kadut, jos et opi niitä #opitiktokissa #itsensäkehittäminen #taidot",
+  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
   "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
  },
- "notes": "Full test du 23/11 « Compétences 10/10 que tu regretteras de ne pas avoir apprises », en 11 langues (dont hu, el, sr). Étapes : conduire, parler une 2e langue, Sophia (cta C, « APPRENDRE / TANT QU'IL EST TEMPS »), épargner chaque mois, danser, lire plus de livres. Écartés faute de vidéo native correcte : belle écriture (hu, el, sr), autodéfense (de, hu, el). Vidéos de conduite choisies sans élève en miniature. Rattrapage du 30/11 : es-419, hr, lv, pl, sk (cta C) ; lv langue : vidéo sur l'apprentissage de l'allemand (Uzdevumi LV), faute de mieux en letton ; lv épargne : INDEXO (1,5 k vues) ; miniatures écartées : invités TV (sk danse, lv épargne), photos de banque d'images (hr danse, es-419 conduite) ; lv lecture : atbalstslulv (1,7 k vues).",
+ "notes": "Full test du 23/11 « Compétences 10/10 que tu regretteras de ne pas avoir apprises », en 11 langues (dont hu, el, sr). Étapes : conduire, parler une 2e langue, Sophia (cta C, « APPRENDRE / TANT QU'IL EST TEMPS »), épargner chaque mois, danser, lire plus de livres. Écartés faute de vidéo native correcte : belle écriture (hu, el, sr), autodéfense (de, hu, el). Vidéos de conduite choisies sans élève en miniature. Rattrapage du 30/11 : es-419, hr, lv, pl, sk (cta C) ; lv langue : vidéo sur l'apprentissage de l'allemand (Uzdevumi LV), faute de mieux en letton ; lv épargne : INDEXO (1,5 k vues) ; miniatures écartées : invités TV (sk danse, lv épargne), photos de banque d'images (hr danse, es-419 conduite) ; lv lecture : atbalstslulv (1,7 k vues). Deck es (08/12) : chaînes d'Espagne, autres vidéos que le deck es-419.",
  "slides": [
   {
    "type": "couverture",
@@ -417,6 +419,28 @@
      },
      {
       "t": "JOS ET OPI NIITÄ",
+      "cap": 93
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "QUE TE",
+      "cap": 110
+     },
+     {
+      "t": "ARREPENTIRÁS",
+      "couleur": "brun",
+      "cap": 170
+     },
+     {
+      "t": "DE NO HABER APRENDIDO",
       "cap": 93
      }
     ]
@@ -814,6 +838,29 @@
     "sous": [
      "≈ 30 tuntia opetteluun"
     ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A CONDUCIR",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xk47iVbUcPw",
+     "titre": "¡ESTO SÍ QUE ES APRENDER A CONDUCIR/manejar DESDE CERO! Primera Clase de Dander Cap 1",
+     "chaine": "Autoescuela Gala",
+     "vues": "9,6 M de visualizaciones",
+     "date": "hace 9 años",
+     "duree": "16:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nhaQ9XWN_OBK2rkMF8NE8LpKLKb08NFOr0gpH2b6cx7GA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 horas para aprender"
+    ]
    }
   },
   {
@@ -1208,6 +1255,29 @@
     "sous": [
      "≈ 6 kuukautta opetteluun"
     ]
+   },
+   "es": {
+    "titre": [
+     "HABLAR",
+     [
+      {
+       "t": "OTRO IDIOMA",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tFBXoUx5JEo",
+     "titre": "10 consejos para aprender idiomas fácilmente por tu cuenta",
+     "chaine": "Adrià Solà Pastor",
+     "vues": "378 K visualizaciones",
+     "date": "hace 3 años",
+     "duree": "15:04",
+     "avatar": "https://yt3.ggpht.com/teuevM7HuT6ap1FW50v80NmmwmuNJhyKiWhznSEmFleIqPES39v7MksSKi4sLDPTn2C0u87D_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 meses para aprender"
+    ]
    }
   },
   {
@@ -1568,6 +1638,27 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "MIENTRAS HAY TIEMPO",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lo que abro",
+      "en vez de hacer scroll."
+     ]
+    },
+    "sous": [
+     "5 min al día"
     ]
    }
   },
@@ -1963,6 +2054,29 @@
     "sous": [
      "1 tunti opetteluun"
     ]
+   },
+   "es": {
+    "titre": [
+     "AHORRAR",
+     [
+      {
+       "t": "CADA MES",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w72Ri377Wh8",
+     "titre": "Cómo ahorrar 10.000€ desde 0 (aunque ganes poco)",
+     "chaine": "Júlia Marva",
+     "vues": "34 K visualizaciones",
+     "date": "hace 8 meses",
+     "duree": "10:08",
+     "avatar": "https://yt3.ggpht.com/l1Q9gcRTrmBFnOqtfLIE6BexSX-9R1gdMekNIjcnqBMRLLFARndLWmxIV0JJV_K-qAMu_uhbs1s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
    }
   },
   {
@@ -2357,6 +2471,29 @@
     "sous": [
      "2-3 tuntia opetteluun"
     ]
+   },
+   "es": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "A BAILAR",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "azxnf3ScGts",
+     "titre": "10 PASOS BÁSICOS de SALSA para BAILAR SOLO (PASO A PASO) | Pau Andrea",
+     "chaine": "Pau Andrea",
+     "vues": "55 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "15:08",
+     "avatar": "https://yt3.ggpht.com/RisB19HBwoV5napP0BS4mZAQ3FaRH14FF1flI26q1qmUYtdh0BnJXeOsyRx0qlCpNzHHQVNVqQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
    }
   },
   {
@@ -2750,6 +2887,29 @@
     },
     "sous": [
      "20 min päivässä"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LEER MÁS",
+     [
+      {
+       "t": "LIBROS",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "szG8E2OwXoA",
+     "titre": "CÓMO leer más LIBROS",
+     "chaine": "Néstor Baruque",
+     "vues": "23 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "19:09",
+     "avatar": "https://yt3.ggpht.com/kvti-eSxgLAqiflAIMMSZl9ga2BqtgxfbeGYVf172Jh1QRfhKe1zDDjJtCCiYDHhWutd_DtG=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min al día"
     ]
    }
   }

@@ -464,6 +464,7 @@ const pt: Record<string, string> = {
   "mellow.phrasePaie.gainPosts_one": "Você ganha {{montant}} por semana postando {{count}} carrossel por dia.",
   "mellow.phrasePaie.gainPosts_other": "Você ganha {{montant}} por semana postando {{count}} carrosséis por dia.",
   "mellow.phrasePaie.gainLocal": "Você ganha {{montant}} por semana ({{local}}).",
+  "mellow.phrasePaie.environ": "≈ {{montant}} {{devise}}",
   "mellow.phrasePaie.gain": "Você ganha {{montant}} por semana.",
   "mellow.phrasePaie.quand": "Pago toda segunda-feira na Mellow, pela semana anterior.",
   "warmup.confirmerQuestion": "Ainda não vemos esta conta. Este é exatamente o seu nome do TikTok, letra por letra?",

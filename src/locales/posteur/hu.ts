@@ -464,6 +464,7 @@ const hu: Record<string, string> = {
   "mellow.phrasePaie.gainPosts_one": "Heti {{montant}} a fizetésed, ha naponta {{count}} diavetítést posztolsz.",
   "mellow.phrasePaie.gainPosts_other": "Heti {{montant}} a fizetésed, ha naponta {{count}} diavetítést posztolsz.",
   "mellow.phrasePaie.gainLocal": "Heti {{montant}} a fizetésed ({{local}}).",
+  "mellow.phrasePaie.environ": "≈ {{montant}} {{devise}}",
   "mellow.phrasePaie.gain": "Heti {{montant}} a fizetésed.",
   "mellow.phrasePaie.quand": "Minden hétfőn fizetünk a Mellow-n, az előző hétért.",
   "warmup.confirmerQuestion": "Ezt a fiókot még nem látjuk. Pontosan ez a TikTok-neved, betűre pontosan?",

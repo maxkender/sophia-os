@@ -480,6 +480,7 @@ const pl: Record<string, string> = {
   "mellow.phrasePaie.gainPosts_many": "Zarabiasz {{montant}} tygodniowo, publikując {{count}} karuzel dziennie.",
   "mellow.phrasePaie.gainPosts_other": "Zarabiasz {{montant}} tygodniowo, publikując karuzele ({{count}}) codziennie.",
   "mellow.phrasePaie.gainLocal": "Zarabiasz {{montant}} tygodniowo ({{local}}).",
+  "mellow.phrasePaie.environ": "≈ {{montant}} {{devise}}",
   "mellow.phrasePaie.gain": "Zarabiasz {{montant}} tygodniowo.",
   "mellow.phrasePaie.quand": "Wypłata w każdy poniedziałek przez Mellow, za poprzedni tydzień.",
   "warmup.confirmerQuestion": "Jeszcze nie widzimy tego konta. Czy to dokładnie twoja nazwa na TikToku, litera po literze?",

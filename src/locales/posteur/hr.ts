@@ -472,6 +472,7 @@ const hr: Record<string, string> = {
   "mellow.phrasePaie.gainPosts_few": "Zarađuješ {{montant}} tjedno kad objavljuješ {{count}} slideshowa dnevno.",
   "mellow.phrasePaie.gainPosts_other": "Zarađuješ {{montant}} tjedno kad objavljuješ {{count}} slideshowa dnevno.",
   "mellow.phrasePaie.gainLocal": "Zarađuješ {{montant}} tjedno ({{local}}).",
+  "mellow.phrasePaie.environ": "≈ {{montant}} {{devise}}",
   "mellow.phrasePaie.gain": "Zarađuješ {{montant}} tjedno.",
   "mellow.phrasePaie.quand": "Plaćeno svaki ponedjeljak na Mellow, za prethodni tjedan.",
   "warmup.confirmerQuestion": "Još ne vidimo ovaj račun. Je li ovo točno tvoje TikTok ime, slovo po slovo?",

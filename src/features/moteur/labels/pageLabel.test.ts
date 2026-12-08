@@ -1,0 +1,101 @@
+import { describe, expect, it } from "vitest";
+
+import { aTester, jourDeParis, languesDesExemples, languesDuStock, lireForme, recoltesRestantes, serieJours, versCartes, versPageLabel, versStocks, type ExempleLabel } from "./pageLabel";
+
+const forme = (recente: number | null, avant: number | null, n = 20) => ({ recente, nRecente: n, avant, nAvant: n });
+const ex = (langue: string, vues: number): ExempleLabel => ({
+  id: `${langue}-${vues}`, langue, vues, likes: null, partages: null, publieAt: null, publieUrl: null, applicationId: null, handle: null, titre: null, slides: [],
+});
+
+describe("lireForme", () => {
+  it("en hausse, stable ou en baisse selon l'écart des médianes à 3 jours", () => {
+    expect(lireForme(forme(1300, 1000))).toEqual({ tendance: "hausse", ecart: 0.3 });
+    expect(lireForme(forme(1100, 1000)).tendance).toBe("stable");
+    expect(lireForme(forme(700, 1000)).tendance).toBe("baisse");
+  });
+
+  it("ne dit rien sans assez de posts dans une des deux semaines", () => {
+    expect(lireForme({ recente: 5000, nRecente: 4, avant: 1000, nAvant: 30 })).toEqual({ tendance: null, ecart: null });
+    expect(lireForme(forme(null, 1000)).tendance).toBeNull();
+    expect(lireForme(null).tendance).toBeNull();
+  });
+
+  it("une semaine d'avant à zéro : hausse sans pourcentage", () => {
+    expect(lireForme(forme(200, 0))).toEqual({ tendance: "hausse", ecart: null });
+  });
+});
+
+describe("versCartes", () => {
+  it("une carte par label, les chiffres absents à zéro ou à nul", () => {
+    const cartes = versCartes([
+      { label_id: "l1", posts: 12, vues: "34000", mediane: 900, percees: 1, meilleure: 31000, comptes: 3, forme_recente: 800, forme_n_recente: 6, forme_avant: 600, forme_n_avant: 7, couverture: "https://x/1.jpg", couverture_langue: "en" },
+      { label_id: "l2", posts: 0, vues: 0, mediane: null, couverture: null },
+      { posts: 3 },
+    ]);
+    expect(cartes.size).toBe(2);
+    expect(cartes.get("l1")).toMatchObject({ vues: 34000, mediane: 900, couvertureLangue: "en", forme: { recente: 800, nRecente: 6, avant: 600, nAvant: 7 } });
+    expect(cartes.get("l2")).toMatchObject({ posts: 0, mediane: null, couverture: null, forme: { recente: null, nRecente: 0 } });
+    expect(versCartes(null).size).toBe(0);
+  });
+});
+
+describe("versPageLabel", () => {
+  it("les slides dans l'ordre, la slide de l'application marquée", () => {
+    const page = versPageLabel({
+      jours: [{ jour: "2026-12-01", posts: 2, vues: 500, mediane: 250 }],
+      langues: [{ langue: "fr", posts: 2, vues: 500, mediane: 250, percees: 0, comptes: 1 }],
+      forme: { recente: 100, n_recente: 9, avant: 80, n_avant: 8 },
+      exemples: [{ id: "p1", langue: "fr", vues: 4220, handle: "ana", slides: [
+        { position: 2, url: "u2", texte: "sophia", appli: true },
+        { position: 1, url: "u1", texte: "accroche", appli: false },
+      ] }],
+    });
+    expect(page.exemples[0]!.slides.map((s) => [s.position, s.appli])).toEqual([[1, false], [2, true]]);
+    expect(page.forme).toEqual({ recente: 100, nRecente: 9, avant: 80, nAvant: 8 });
+    expect(versPageLabel(null)).toMatchObject({ jours: [], langues: [], exemples: [] });
+  });
+});
+
+describe("languesDesExemples", () => {
+  it("anglais et français d'abord, puis les autres par meilleur post", () => {
+    expect(languesDesExemples([ex("tr", 900_000), ex("fr", 10), ex("de", 5000), ex("en", 20), ex("tr", 3)])).toEqual(["en", "fr", "tr", "de"]);
+    expect(languesDesExemples([ex("it", 1)])).toEqual(["it"]);
+  });
+});
+
+describe("serieJours", () => {
+  it("30 jours jusqu'à aujourd'hui, un jour sans post à zéro", () => {
+    const serie = serieJours([{ jour: "2026-12-07", posts: 3, vues: 900, mediane: 300 }], "2026-12-08");
+    expect(serie).toHaveLength(30);
+    expect(serie[0]!.jour).toBe("2026-11-09");
+    expect(serie[28]).toMatchObject({ jour: "2026-12-07", vues: 900 });
+    expect(serie[29]).toEqual({ jour: "2026-12-08", posts: 0, vues: 0, mediane: null });
+  });
+
+  it("le jour se compte à l'heure de Paris", () => {
+    expect(jourDeParis(new Date("2026-12-08T23:30:00Z"))).toBe("2026-12-09");
+  });
+});
+
+describe("versStocks", () => {
+  const stocks = versStocks([
+    { label_id: "l1", imports: 192, imports_frais: 58, imports_trop_vieux: 3, remakes: 0, full_tests: 2, autres_podz: 1, tests_restants: 367, langues: [
+      { langue: "bg", comptes: 2, gagnants: 55, a_prendre: 55 },
+      { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 },
+      { langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 },
+    ] },
+    { label_id: "l2" },
+  ]);
+
+  it("les posts à tester (imports et contenus de podz) et les récoltes restantes, toutes langues", () => {
+    const s = stocks.get("l1")!;
+    expect(aTester(s)).toBe(195);
+    expect(recoltesRestantes(s)).toBe(123);
+    expect(s).toMatchObject({ importsFrais: 58, importsTropVieux: 3, testsRestants: 367 });
+    expect(stocks.get("l2")).toMatchObject({ imports: 0, langues: [] });
+  });
+
+  it("les langues du stock : anglais et français d'abord, puis par récoltes restantes", () => {
+    expect(languesDuStock(stocks.get("l1")!).map((l) => l.langue)).toEqual(["en", "fr", "bg"]);
+  });
+});

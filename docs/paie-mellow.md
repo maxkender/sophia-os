@@ -55,7 +55,8 @@ bandeau (jamais de DM Slack), Kill par la désactivation Hub, jamais dans la pai
 1. Page Mellow (`/admin/auto/mellow`), « Préparer le lot » : appelle `mellow_lot_preparer(semaine)`. Le lot reprend
    les semaines validées, le reste Ruul d'avant et les bonus. Les bonus Mellow (`bonus.canal = 'mellow'`, ou
    `'ruul'` pour un posteur passé à Mellow) entrent dans ce lot.
-2. Les lignes « à vérifier » (au-dessus du plafond, etc.) ne partent qu'après « Valider » (`mellow_tache_valider`).
+2. Les lignes « à vérifier » (au-dessus du plafond, calcul à voir) ne partent qu'après « Valider » (`mellow_tache_valider`).
+   Les bonus entrent directement dans le lot, sans « Valider » (Max, 07/12, migration 0990).
 3. « Aperçu du paiement » ne fait partir rien.
 4. « Payer » part seulement après la confirmation de Max (total et nombre affichés). Rien ne paie tout seul.
 

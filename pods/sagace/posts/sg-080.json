@@ -1,0 +1,3878 @@
+{
+ "id": "sg-080",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "654e9cf0-007f-4030-8dca-a3000f4d9d09",
+ "musique": {
+  "titre": "son original - psycho - psycho",
+  "url": "https://www.tiktok.com/music/son-original-psycho-7668282687572462358"
+ },
+ "notes": "Déclinaison G2 de sg-050 (08/12) : même promesse (« … qui valent plus qu'un diplôme »), accroche reformulée « … qui rapportent plus que tes études », couverture neuve dans son style (4 lignes, brun 2 et 4), musique de sg-050 ; 5 autres compétences : objectifs SMART, diriger une équipe, marketing digital, intelligence émotionnelle, gérer un projet ; vraies vidéos natives dans les 24 langues ; Sophia en étape 4 sur 7, cta B, « PRENDRE / DE L'AVANCE ».",
+ "titre": {
+  "fr": "10 compétences 10/10 qui rapportent plus que tes études",
+  "en": "10 skills 10/10 that'll pay you more than college",
+  "de": "10 Skills 10/10, die dir mehr bringen als dein Studium",
+  "it": "10 competenze 10/10 che rendono più dei tuoi studi",
+  "pt-BR": "10 habilidades 10/10 que rendem mais que a faculdade",
+  "tr": "Okuldan daha çok kazandıran 10 beceri 10/10",
+  "ro": "10 abilități 10/10 care îți aduc mai mult decât studiile",
+  "cs": "10 dovedností 10/10, které vydělají víc než škola",
+  "hu": "10 készség 10/10, ami többet hoz, mint az egyetem",
+  "el": "10 δεξιότητες 10/10 που αποδίδουν περισσότερα από τις σπουδές σου",
+  "sr": "10 veština 10/10 koje donose više od studija",
+  "es": "10 habilidades 10/10 que te darán más que la carrera",
+  "es-419": "10 habilidades 10/10 que te dejan más que la universidad",
+  "pl": "10 umiejętności 10/10, które dadzą ci więcej niż studia",
+  "sk": "10 zručností 10/10, ktoré zarobia viac než škola",
+  "hr": "10 vještina 10/10 koje donose više od fakulteta",
+  "sv": "10 färdigheter 10/10 som ger mer än din utbildning",
+  "lv": "10 prasmes 10/10, kas dos vairāk nekā studijas",
+  "bg": "10 умения 10/10, които носят повече от следването",
+  "fi": "10 taitoa 10/10, jotka tuottavat enemmän kuin opinnot",
+  "lt": "10 įgūdžių 10/10, kurie atneš daugiau nei studijos",
+  "da": "10 færdigheder 10/10, der giver mere end din uddannelse",
+  "et": "10 oskust 10/10, mis toovad rohkem kui ülikool",
+  "nl": "10 skills 10/10 die meer opleveren dan je studie"
+ },
+ "legendes": {
+  "fr": "10 compétences 10/10 qui rapportent plus que tes études #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10 skills 10/10 that'll pay you more than college #learnontiktok #selfimprovement #skills",
+  "de": "10 Skills 10/10, die dir mehr bringen als dein Studium #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "10 competenze 10/10 che rendono più dei tuoi studi #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "10 habilidades 10/10 que rendem mais que a faculdade #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Okuldan daha çok kazandıran 10 beceri 10/10 #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "10 abilități 10/10 care îți aduc mai mult decât studiile #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "10 dovedností 10/10, které vydělají víc než škola #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "hu": "10 készség 10/10, ami többet hoz, mint az egyetem #tanuljtiktokon #önfejlesztés #készségek",
+  "el": "10 δεξιότητες 10/10 που αποδίδουν περισσότερα από τις σπουδές σου #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "sr": "10 veština 10/10 koje donose više od studija #učinatiktoku #samorazvoj #veštine",
+  "es": "10 habilidades 10/10 que te darán más que la carrera #aprendeentiktok #desarrollopersonal #habilidades",
+  "es-419": "10 habilidades 10/10 que te dejan más que la universidad #aprendeentiktok #desarrollopersonal #habilidades",
+  "pl": "10 umiejętności 10/10, które dadzą ci więcej niż studia #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "sk": "10 zručností 10/10, ktoré zarobia viac než škola #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "10 vještina 10/10 koje donose više od fakulteta #učinatiktoku #osobnirazvoj #vještine",
+  "sv": "10 färdigheter 10/10 som ger mer än din utbildning #lärdigpåtiktok #självutveckling #färdigheter",
+  "lv": "10 prasmes 10/10, kas dos vairāk nekā studijas #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "10 умения 10/10, които носят повече от следването #учисвтикток #саморазвитие #умения",
+  "fi": "10 taitoa 10/10, jotka tuottavat enemmän kuin opinnot #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "10 įgūdžių 10/10, kurie atneš daugiau nei studijos #mokykistiktoke #saviugda #įgūdžiai",
+  "da": "10 færdigheder 10/10, der giver mere end din uddannelse #lærpåtiktok #selvudvikling #færdigheder",
+  "et": "10 oskust 10/10, mis toovad rohkem kui ülikool #õpitiktokis #eneseareng #oskused",
+  "nl": "10 skills 10/10 die meer opleveren dan je studie #leerioptiktok #persoonlijkegroei #vaardigheden"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 122
+     },
+     {
+      "t": "QUI RAPPORTENT",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "PLUS QUE",
+      "cap": 150
+     },
+     {
+      "t": "TES ÉTUDES",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "THAT PAY MORE",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "THAN",
+      "cap": 150
+     },
+     {
+      "t": "COLLEGE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "DIE MEHR BRINGEN",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ALS DEIN",
+      "cap": 150
+     },
+     {
+      "t": "STUDIUM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 122
+     },
+     {
+      "t": "CHE RENDONO",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "PIÙ DEI",
+      "cap": 150
+     },
+     {
+      "t": "TUOI STUDI",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE RENDEM",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAIS QUE A",
+      "cap": 150
+     },
+     {
+      "t": "FACULDADE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "OKULDAN",
+      "cap": 122
+     },
+     {
+      "t": "DAHA ÇOK",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "KAZANDIRAN",
+      "cap": 150
+     },
+     {
+      "t": "BECERİLER",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 122
+     },
+     {
+      "t": "CARE ÎȚI ADUC",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAI MULT DECÂT",
+      "cap": 150
+     },
+     {
+      "t": "STUDIILE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTERÉ VYDĚLAJÍ",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VÍC NEŽ",
+      "cap": 150
+     },
+     {
+      "t": "ŠKOLA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 122
+     },
+     {
+      "t": "AMIK TÖBBET",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "HOZNAK, MINT",
+      "cap": 150
+     },
+     {
+      "t": "AZ EGYETEM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 122
+     },
+     {
+      "t": "ΠΟΥ ΑΠΟΔΙΔΟΥΝ",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΠΕΡΙΣΣΟΤΕΡΑ ΑΠΟ",
+      "cap": 150
+     },
+     {
+      "t": "ΤΙΣ ΣΠΟΥΔΕΣ ΣΟΥ",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sr": {
+    "lignes": [
+     {
+      "t": "VEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE DONOSE",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIŠE OD",
+      "cap": 150
+     },
+     {
+      "t": "STUDIJA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE TE DARÁN",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MÁS QUE",
+      "cap": 150
+     },
+     {
+      "t": "LA CARRERA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 122
+     },
+     {
+      "t": "QUE TE DEJAN",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MÁS QUE LA",
+      "cap": 150
+     },
+     {
+      "t": "UNIVERSIDAD",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 122
+     },
+     {
+      "t": "KTÓRE DADZĄ CI",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "WIĘCEJ NIŻ",
+      "cap": 150
+     },
+     {
+      "t": "STUDIA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 122
+     },
+     {
+      "t": "KTORÉ ZAROBIA",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIAC NEŽ",
+      "cap": 150
+     },
+     {
+      "t": "ŠKOLA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 122
+     },
+     {
+      "t": "KOJE DONOSE",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VIŠE OD",
+      "cap": 150
+     },
+     {
+      "t": "FAKULTETA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "sv": {
+    "lignes": [
+     {
+      "t": "FÄRDIGHETER",
+      "cap": 122
+     },
+     {
+      "t": "SOM GER MER",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÄN DIN",
+      "cap": 150
+     },
+     {
+      "t": "UTBILDNING",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 122
+     },
+     {
+      "t": "KAS DOS",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "VAIRĀK NEKĀ",
+      "cap": 150
+     },
+     {
+      "t": "STUDIJAS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 122
+     },
+     {
+      "t": "КОИТО НОСЯТ",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ПОВЕЧЕ ОТ",
+      "cap": 150
+     },
+     {
+      "t": "СЛЕДВАНЕТО",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 122
+     },
+     {
+      "t": "JOTKA TUOTTAVAT",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ENEMMÄN KUIN",
+      "cap": 150
+     },
+     {
+      "t": "OPINNOT",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 122
+     },
+     {
+      "t": "KURIE ATNEŠ",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "DAUGIAU NEI",
+      "cap": 150
+     },
+     {
+      "t": "STUDIJOS",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "da": {
+    "lignes": [
+     {
+      "t": "FÆRDIGHEDER,",
+      "cap": 122
+     },
+     {
+      "t": "DER GIVER",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "MERE END DIN",
+      "cap": 150
+     },
+     {
+      "t": "UDDANNELSE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 122
+     },
+     {
+      "t": "MIS TOOVAD",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ROHKEM KUI",
+      "cap": 150
+     },
+     {
+      "t": "ÜLIKOOL",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 122
+     },
+     {
+      "t": "DIE MEER",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "OPLEVEREN DAN",
+      "cap": 150
+     },
+     {
+      "t": "JE STUDIE",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "SE FIXER DES",
+     [
+      {
+       "t": "OBJECTIFS SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BYsCF0rj4rM",
+     "titre": "Objectifs SMART : 5 critères pour formuler efficacement un objectif",
+     "chaine": "Mind Of Steel",
+     "vues": "97 k vues",
+     "date": "il y a 9 ans",
+     "duree": "6:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kcWy9VIYwoO7mN2r_VwW-iLDABsohYSpQgyTRPLjdCOg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SET",
+     [
+      {
+       "t": "SMART GOALS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1-SvuFIQjK8",
+     "titre": "SMART Goals - Quick Overview",
+     "chaine": "DecisionSkills",
+     "vues": "3.6M views",
+     "date": "12 years ago",
+     "duree": "3:58",
+     "avatar": "https://yt3.ggpht.com/_CmimgmPF79k7CwtIRA--5nv8KUZyvzDPLGt0VP2CGcfhfJOgj_hCepc2cQKnHRxDJ3vnNhSzw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "SMART-ZIELE",
+       "couleur": "#d0a239"
+      }
+     ],
+     "SETZEN"
+    ],
+    "video": {
+     "id": "l5ld0SlNYEk",
+     "titre": "Die SMART-Methode | STARK erklärt",
+     "chaine": "STARK Verlag",
+     "vues": "97.717 Aufrufe",
+     "date": "vor 8 Jahren",
+     "duree": "3:10",
+     "avatar": "https://yt3.ggpht.com/31EDuZ2HgX9HUhPjM5KcLzeUEoxfiYVXmNxO4UoCRVG1bMQfhF9XWLsPmOok0nwbnEtVkIi4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FISSARE",
+     [
+      {
+       "t": "OBIETTIVI SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "esS8-zcUiII",
+     "titre": "Il METODO per raggiungere i tuoi OBIETTIVI (SMART)",
+     "chaine": "Alessandro de Concini - ADC",
+     "vues": "15K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "7:24",
+     "avatar": "https://yt3.ggpht.com/O7Guse7uMO170W2Dakwlc-rgyB5XEcYgeBUVDxVLdM494piW1YVfHSKsAX3IRx9xtG_648z1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "DEFINIR",
+     [
+      {
+       "t": "METAS SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xKquEgpqASY",
+     "titre": "SMART : Definindo metas MAIS EFICAZES | SejaUmaPessoaMelhor",
+     "chaine": "SejaUmaPessoaMelhor",
+     "vues": "270 mil visualizações",
+     "date": "há 3 anos",
+     "duree": "5:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBEKiwRwi0Fnd_43I8K9BP7JDviZrrCnjPcF2077o1K5M=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "SMART HEDEFLER",
+       "couleur": "#d0a239"
+      }
+     ],
+     "BELİRLEMEK"
+    ],
+    "video": {
+     "id": "9m8PTcM4So8",
+     "titre": "S.M.A.R.T Hedefler ne demek?",
+     "chaine": "Burcu Özyürek Alp, MCC",
+     "vues": "4,7 B görüntüleme",
+     "date": "8 yıl önce",
+     "duree": "4:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_knBgqzGJjxjQCZ2cpRRTJmQD8IrwPV4JDzoUrLvefrRBcW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ-ȚI SETEZI",
+     [
+      {
+       "t": "OBIECTIVE SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pN-FLkRw5T4",
+     "titre": "Cum să-ți setezi corect obiectivele pentru ca acestea să se realizeze?! Cea mai simplă instrucțiune!",
+     "chaine": "Alina Andriuta",
+     "vues": "15 K vizionări",
+     "date": "acum 1 an",
+     "duree": "11:15",
+     "avatar": "https://yt3.ggpht.com/m5uAT1R_dipgrQWH_PbbRFfEdlBIwECqQqSRn_w8qBfh4EuhgMWwJJ_QDva62B_WLaCuWhNAuA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "STANOVIT SI",
+     [
+      {
+       "t": "CÍLE SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "i4ic7RlM24M",
+     "titre": "Cíle (3/5) S.M.A.R.T.",
+     "chaine": "Mindset Academy s.r.o.",
+     "vues": "3,2 tis. zhlédnutí",
+     "date": "před 7 lety",
+     "duree": "3:03",
+     "avatar": "https://yt3.ggpht.com/TclGI7fs-qTc_OvdCbedMQ-HL9XhGuoyIhp6PLLWpce8jisRyUNiml8aWITAuf88WOmBlvr63rM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "SMART CÉLOK",
+       "couleur": "#d0a239"
+      }
+     ],
+     "KITŰZÉSE"
+    ],
+    "video": {
+     "id": "P_nzAS9Qz7Y",
+     "titre": "Célkitűzés hatékonyan - SMART CÉLOK",
+     "chaine": "Dallos Zoltán | BUSINESS",
+     "vues": "1,4 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "7:14",
+     "avatar": "https://yt3.ggpht.com/3KUEaLaa9ZQUkYylnEAsRj_xZdmUe0aq1YxMe-YjIabHIYrM5EJjmWEFfIuZMRxKOCXwimQSD78=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΒΑΖΕΙΣ",
+     [
+      {
+       "t": "ΣΤΟΧΟΥΣ SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MZXsr8wBEcM",
+     "titre": "Πως να πετύχεις τους στόχους σου - Μέθοδος S.M.A.R.T.",
+     "chaine": "Orientum",
+     "vues": "17 χιλ. προβολές",
+     "date": "πριν από 6 έτη",
+     "duree": "2:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nLXW8mwZwxWLW9iPwKhjdi2RjyoAiN08qd5zWk2BnOPg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "POSTAVITI",
+     [
+      {
+       "t": "SMART CILJEVE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9v27VJuN7qc",
+     "titre": "Šta su SMART ciljevi i šta ih čini tako SMART?",
+     "chaine": "Startuj Infostud",
+     "vues": "7,2 hilj. pregleda",
+     "date": "pre 4 godine",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/pFcAU-uWCq-QioNKUXm9FtO-0sfZi6Cuu9na0_hqDNz5LWmmdtzI-WiNvT9sdhV2ZezygihI7nc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "FIJAR",
+     [
+      {
+       "t": "OBJETIVOS SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fPU1zEPR1yY",
+     "titre": "Objetivos SMART • Cómo Fijar y Alcanzar tus Objetivos",
+     "chaine": "Full Perception",
+     "vues": "278 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moTdZ4QCQDh_Bn5cXarTpVMv-IUX602lfFc2TierecCMU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "PONERTE",
+     [
+      {
+       "t": "METAS SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aZhZJaCQnJ4",
+     "titre": "Como establecer METAS y OBJETIVOS (Metodo SMART 2022)",
+     "chaine": "Disciplina Constante X",
+     "vues": "568 k vistas",
+     "date": "hace 6 años",
+     "duree": "4:37",
+     "avatar": "https://yt3.ggpht.com/EeRkjPWDb4DXvoAdTL0wa-oHqfWCXoFdj5ovm7Gci5Nx6O1S_yoTNdG4u0L3BJsQXym95YcQeQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "WYZNACZAĆ",
+     [
+      {
+       "t": "CELE SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0oBgAQYVbuc",
+     "titre": "Model SMART - metoda określania prawidłowych celów projektowych 🎯🤓",
+     "chaine": "questus Polska",
+     "vues": "31 tys. wyświetleń",
+     "date": "6 lat temu",
+     "duree": "5:13",
+     "avatar": "https://yt3.ggpht.com/JA0otkcDutDekwVUjz7MFjFC9e3MzxsQJQcHLpE2geAYLGNYo064l7FqDFvaIMcq79kOYfip=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "STANOVIŤ SI",
+     [
+      {
+       "t": "CIELE SMART",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MVBlqFKIjq4",
+     "titre": "AKO SI STANOVIŤ CIELE K DOSIAHNUTIU ÚSPECHU",
+     "chaine": "Ladislav Lsaik Hofer",
+     "vues": "861 zhliadnutí",
+     "date": "pred 7 rokmi",
+     "duree": "9:12",
+     "avatar": "https://yt3.ggpht.com/hlqbz2gweeWsGTrR89wymJkLiBJ-CxiclC7N3UHmZUho7PqKOA2SITG2B17719arZHwaIQAFARQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "POSTAVITI",
+     [
+      {
+       "t": "SMART CILJEVE",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2NKfE2AThNQ",
+     "titre": "Principi postavljanja ciljeva - kako postaviti i ostvariti ciljeve",
+     "chaine": "Ivan Kosogor",
+     "vues": "8,5 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/9lSZeHClBupo-G5ruH1O6OH8MTAOzoeSPINiBa9O9txjiB4TFhWCoyKJGsXiu7tVLIolB2y8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "SÄTTA",
+     [
+      {
+       "t": "SMARTA MÅL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BzvbbDOM6wE",
+     "titre": "Smarta Mål - Så når du dina mål",
+     "chaine": "Organisation och Ledarskap Astrakan",
+     "vues": "86 tn visningar",
+     "date": "för 7 år sedan",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/AurCEQ9308h3J-b2W4iqfXSgB81tdSGx7GsZoth2WcOZZ3Ec8PTJavVph8_6EF0zpz0Py35DZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 timme att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZVIRZĪT",
+     [
+      {
+       "t": "SMART MĒRĶUS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "B6JKnrbHgPY",
+     "titre": "Kā sasniegt mērķus vieglāk?",
+     "chaine": "Dzīves Virsotne",
+     "vues": "533 skatījumi",
+     "date": "pirms 3 gadiem",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/ZDfVfleiUL6I2GK76jyc2BDSJSURSqMZDx7hBBPHJYgYZ4-bqWGVCIi6rriWnN3kv8QUEqAavQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПОСТАВЯШ",
+     [
+      {
+       "t": "SMART ЦЕЛИ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IZ9xvwxzhe8",
+     "titre": "Поставяне на цели – защо и как",
+     "chaine": "Edu Compass - компасът на модерния будител",
+     "vues": "1,8 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "9:34",
+     "avatar": "https://yt3.ggpht.com/bN4FVETn-RMdzKAZEjetrjSHkAOKaqF8tB-TdnuNJlIKyyXGL0EizSSUjWv5x8AusVAM-6FZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "ASETTAA",
+     [
+      {
+       "t": "SMART-TAVOITTEET",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8fQ-TGjoZB8",
+     "titre": "Opi asettamaan SMART-tavoitteet – Helppo ja tehokas työkalu",
+     "chaine": "Valtteri Tuokkola",
+     "vues": "82 katselukertaa",
+     "date": "1 vuosi sitten",
+     "duree": "6:56",
+     "avatar": "https://yt3.ggpht.com/ltkRXRYikKb9RB27msHKLv5_dtFXyD3onhqtLR3M_bXCBaCogQ1c1SkkRzOxBcHeLlXrOoSdZQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KELTI",
+     [
+      {
+       "t": "SMART TIKSLUS",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Nkv6Gu9FaKo",
+     "titre": "Kaip nusistatyti savo tikslus, kad juos pasiektum?",
+     "chaine": "MUSTer Academy",
+     "vues": "715 peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "1:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ntoSzrxHTo8dKbZfPSfgBMxnXECx7YtDqv5LdvbLmZLQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 valanda mokytis"
+    ]
+   },
+   "da": {
+    "titre": [
+     "SÆTTE",
+     [
+      {
+       "t": "SMART-MÅL",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4_LRhUbMjUw",
+     "titre": "Introduktion til SMART-mål",
+     "chaine": "Social & Sundhed Aabenraa Kommune",
+     "vues": "23 t. visninger",
+     "date": "10 år siden",
+     "duree": "7:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mtmdLb9AFaBBNSneLcHKhRQo1ckobIum_1l0kjWFA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 time at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "SEADA",
+     [
+      {
+       "t": "SMART-EESMÄRGID",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vKjtbQsbkyo",
+     "titre": "Kuidas seada eesmärke?",
+     "chaine": "Janno Seeder",
+     "vues": "1,1 tuh vaatamist",
+     "date": "13 aasta eest",
+     "duree": "6:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nBuS9SXLQYu_wbq8kThrBzld6_rL6nWrzYjK74PnWl1Qg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "SMART-DOELEN",
+       "couleur": "#d0a239"
+      }
+     ],
+     "STELLEN"
+    ],
+    "video": {
+     "id": "1gd9hgejHm0",
+     "titre": "Jouw SMART-doel in 3 minuten.",
+     "chaine": "LesLab, alles voor LOB en burgerschap",
+     "vues": "253K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/fV0C1ifXFDHAuYk4kn8ek-8EZ77Ce8UfmKEJQ8afhZ1MyqgAsBVnT01gVCD0Axk5pBhjl-y-Ag=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "DIRIGER",
+       "couleur": "#c2393d"
+      }
+     ],
+     "UNE ÉQUIPE"
+    ],
+    "video": {
+     "id": "TGKC7AqXzls",
+     "titre": "Comment bien diriger une équipe - Les 4 Outils du Bon Manager",
+     "chaine": "Outils du Manager",
+     "vues": "280 k vues",
+     "date": "il y a 7 ans",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/tXs4mIEL9BDmt_89-_RA-WI-2vtoyBDPCtjMBBXKOoETCoYaciAkctQESV8AZbkl09XiX_KcPA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Entraînement sur plusieurs semaines"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "LEAD",
+       "couleur": "#c2393d"
+      }
+     ],
+     "A TEAM"
+    ],
+    "video": {
+     "id": "LqKKH7V4O1w",
+     "titre": "Top Team Leader Skills - Tips For Being A Great New Team Leader #leadership",
+     "chaine": "Productivity ACE",
+     "vues": "334K views",
+     "date": "5 years ago",
+     "duree": "6:38",
+     "avatar": "https://yt3.ggpht.com/BxwfGx469acCaSRgiLjmg1pj6JeyBY7eCGd6xu-4XVZbDjlbxgiBRGkRLBSTpBL0qeAmwXIUaQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "practice over several weeks"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EIN TEAM",
+     [
+      {
+       "t": "FÜHREN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "IWUbcMET_8w",
+     "titre": "10 Anfängerfehler: Neu als Führungskraft (Vom Kollegen zur Führungskraft werden)",
+     "chaine": "Targetter: Mitarbeiterführung & Executive Coaching",
+     "vues": "108.639 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "11:14",
+     "avatar": "https://yt3.ggpht.com/xnamV1B3vJ7JIEL2AcAaSMfCqn84mavNdzXWHeQw-l-EZVPxHQKFJJxUQfCxJjNsvYjRC32izA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Übung über mehrere Wochen"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "GUIDARE",
+       "couleur": "#c2393d"
+      }
+     ],
+     "UN TEAM"
+    ],
+    "video": {
+     "id": "OApJNJNUHBY",
+     "titre": "Leadership: che cos'è, come diventare un vero leader e perché è fondamentale svilupparla",
+     "chaine": "Business Coaching Italia",
+     "vues": "34K visualizzazioni",
+     "date": "2 anni fa",
+     "duree": "29:09",
+     "avatar": "https://yt3.ggpht.com/FRkvkJPdK5gmbGkDHKqrhcTZkICt9uHqH4EzHbblLixGVB3ye9_XG1izFMmnEFK4BYJdgnz0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "allenamento in più settimane"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "LIDERAR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "UMA EQUIPE"
+    ],
+    "video": {
+     "id": "RU08AijE32w",
+     "titre": "Como Ser um Líder de Sucesso mesmo sendo Iniciante",
+     "chaine": "Murilo Manzano",
+     "vues": "1,3 mi visualizações",
+     "date": "há 8 anos",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/Jhk80_vvvtKQHC6K2945IthvpbXc1RUISwILBC3ox1TJ5cDlbPVXqBiaoATA_YDKnEKo9AY6OQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "treino ao longo de várias semanas"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİR EKİBİ",
+     [
+      {
+       "t": "YÖNETMEK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W4lYh45Lxjs",
+     "titre": "Lider Olmak İstiyorsan İzle! (Nasıl Cesur ve Kararlı Bir Lider Olunur?)",
+     "chaine": "Saadet Şen",
+     "vues": "61 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "6:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kmRgeOFrTGmlIPFFKf_LsP8TZybbB2tEh4gGtYUmCFX34=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "birkaç hafta pratik"
+    ]
+   },
+   "ro": {
+    "titre": [
+     [
+      {
+       "t": "SĂ CONDUCI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "O ECHIPĂ"
+    ],
+    "video": {
+     "id": "ogHTHR2g7h4",
+     "titre": "Ce Nu Îți Spune Nimeni Despre A Fi Lider",
+     "chaine": "Gomag și Cosmin Daraban",
+     "vues": "75 K vizionări",
+     "date": "acum 1 an",
+     "duree": "8:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lz0wW9QT8xpi0eTEY05-2HibIaN21UCF8wxyc-Hjm_Dg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "exercițiu câteva săptămâni"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "VÉST",
+       "couleur": "#c2393d"
+      }
+     ],
+     "TÝM"
+    ],
+    "video": {
+     "id": "VTuUYZiD3SU",
+     "titre": "Jak být Pozitivní Leader",
+     "chaine": "Jan Mühlfeit",
+     "vues": "7,7 tis. zhlédnutí",
+     "date": "před 6 lety",
+     "duree": "8:58",
+     "avatar": "https://yt3.ggpht.com/lFSGp1XKzc_ShMfOHLnhuYQxLSrytfQWDCOYoSgFZqN0bexTgzVC1PInw2PIK0Oq26yY8Jpr=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trénink několik týdnů"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "CSAPATOT",
+     [
+      {
+       "t": "VEZETNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Cze67zUXWM",
+     "titre": "Jó vezetői tízparancsolat | C.S. Lazzar Podcast",
+     "chaine": "C.S. Lazzar",
+     "vues": "9,5 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "2:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKZCEIJTImuigyhv7Vq3kLLzuhujEP_noz_pRKy0qi6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több hetes gyakorlás"
+    ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΝΑ ΗΓΕΙΣΑΙ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ΜΙΑΣ ΟΜΑΔΑΣ"
+    ],
+    "video": {
+     "id": "Hq3NyCouwU0",
+     "titre": "Ένας καλός ηγέτης μπορεί να ακολουθεί άλλους;",
+     "chaine": "Alex Vandoros",
+     "vues": "437 προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "1:26",
+     "avatar": "https://yt3.ggpht.com/UlMnHfj-5leXK_E0PQ_ux4CDeYMuqSIUifNjF5rH6FPT8QZQCda23e9hADemmpAdTdhdRJAR=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Προπόνηση πολλών εβδομάδων"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "VODITI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "TIM"
+    ],
+    "video": {
+     "id": "dBGrIE_pqfo",
+     "titre": "Kako biti lider bez autoritarnog ponašanja",
+     "chaine": "Boris Teodosijević",
+     "vues": "6,3 hilj. pregleda",
+     "date": "pre 2 meseca",
+     "duree": "32:30",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vežbanje nekoliko nedelja"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "LIDERAR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "UN EQUIPO"
+    ],
+    "video": {
+     "id": "dv8LdkjOpjU",
+     "titre": "PERSUADE Y LIDERA | Las Claves del LIDERAZGO CARISMÁTICO | Influencia y persuasión",
+     "chaine": "Xavier Pirla | Influencia y Persuasión Consciente",
+     "vues": "638 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "24:36",
+     "avatar": "https://yt3.ggpht.com/EK8VZS3lDWFLpa5a7wLNMKjIM560Fhei9Dv4Xg-q9r33T1l0dcipVwS6wpfAaXwpQk8d7jH6=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varias semanas"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "DIRIGIR",
+       "couleur": "#c2393d"
+      }
+     ],
+     "UN EQUIPO"
+    ],
+    "video": {
+     "id": "BSXyDMlMo_g",
+     "titre": "Cómo Tener un EQUIPO COMPROMETIDO y Ser un LÍDER de GRAN INFLUENCIA",
+     "chaine": "Margarita Pasos",
+     "vues": "1.1 M de vistas",
+     "date": "hace 2 años",
+     "duree": "11:55",
+     "avatar": "https://yt3.ggpht.com/3CgxSyMf0IbYiTRL7xFGxqp05uGgLO9lhFxmINV5EoHa8qPHVQpsf3g0AtiSRz9vv6kZaQ_Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "entrenamiento de varias semanas"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "KIEROWAĆ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ZESPOŁEM"
+    ],
+    "video": {
+     "id": "sa9MxgHaT4k",
+     "titre": "Jak być dobrym liderem? 6 RZECZY, o których musi pamiętać KAŻDY szef",
+     "chaine": "Firma z Głową",
+     "vues": "29 tys. wyświetleń",
+     "date": "4 lata temu",
+     "duree": "12:28",
+     "avatar": "https://yt3.ggpht.com/NW-zim6nM84YoqTroCn5Udh438oOvNYh2J73ou7RbEv432KsACN0IqFnUsFBmCqn7fIuw2TOwA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening przez kilka tygodni"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "VIESŤ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "TÍM"
+    ],
+    "video": {
+     "id": "EdGDsZTaMbI",
+     "titre": "4 základné piliere líderstva v tímových športoch | Zuzana Pšenáková, MSc.",
+     "chaine": "Bratislavia",
+     "vues": "79 zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "36:54",
+     "avatar": "https://yt3.ggpht.com/zs2YN0_tZ7OxDYWUW_m-iptBzFScV1KPTG5Y1DhcIZWdnlLCW4AdCALdbkX8MXwDrPfEZkvaSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "tréning niekoľko týždňov"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "VODITI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "TIM"
+    ],
+    "video": {
+     "id": "ZrZuLNQMvsk",
+     "titre": "Ako tvoj tim ne radi dobro, ti si loš lider / Temelji utjecaja 12",
+     "chaine": "Saša Tenodi | Moć komunikacije",
+     "vues": "4,2 tis. pregleda",
+     "date": "prije 8 mjeseci",
+     "duree": "8:16",
+     "avatar": "https://yt3.ggpht.com/OblT64s5i0fJ5WUA3v3McKCFNTkISEszMqradzxSTFCRbiZ5ukv_shwnAjMfuNILBEZOBAMv7xM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening nekoliko tjedana"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "LEDA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ETT TEAM"
+    ],
+    "video": {
+     "id": "WmLQmDMglyM",
+     "titre": "Ledarskapsutbildning - vad gör en bra ledare?",
+     "chaine": "Organisation och Ledarskap Astrakan",
+     "vues": "1,5 mn visningar",
+     "date": "för 4 år sedan",
+     "duree": "11:30",
+     "avatar": "https://yt3.ggpht.com/AurCEQ9308h3J-b2W4iqfXSgB81tdSGx7GsZoth2WcOZZ3Ec8PTJavVph8_6EF0zpz0Py35DZw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Träning i flera veckor"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "VADĪT",
+       "couleur": "#c2393d"
+      }
+     ],
+     "KOMANDU"
+    ],
+    "video": {
+     "id": "JEkfqpGCW4I",
+     "titre": "Līderība krīžu laikos",
+     "chaine": "Master Training",
+     "vues": "40 skatījumu",
+     "date": "pirms 3 gadiem",
+     "duree": "1:41",
+     "avatar": "https://yt3.ggpht.com/vz10xb0LCW23M_RCIvmULc2OU77uBmmoBulJ8GnP73nUV8dyAzKSrGugZRQkRP6KYTkr82-0pQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "vairāku nedēļu treniņš"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА ВОДИШ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ЕКИП"
+    ],
+    "video": {
+     "id": "I5fbTWLeDic",
+     "titre": "Кои са 3-те роли на лидера? | Теории за лидерство | Класически мениджмънт",
+     "chaine": "Ivaylo Kunev",
+     "vues": "3,4 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRB04IHNdG4GTJ9tGExXRrz_2q0ZkFyAPKbVsC3VnBhcw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "тренировка няколко седмици"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "JOHTAA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "TIIMIÄ"
+    ],
+    "video": {
+     "id": "Mbgln_TOOjA",
+     "titre": "Millainen on hyvä johtaja - rehellistä visiointia?",
+     "chaine": "Kaaosteoria",
+     "vues": "205 katselukertaa",
+     "date": "4 vuotta sitten",
+     "duree": "15:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6usfN9MxPw4If1gjVfedPumiOGCW-nqwj_2lkIlNvrq8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana viikkona"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "VADOVAUTI",
+       "couleur": "#c2393d"
+      }
+     ],
+     "KOMANDAI"
+    ],
+    "video": {
+     "id": "5sblKC2FffQ",
+     "titre": "Inga Minelgaitė - Lyderystė: būdai, kaip sutelkti kolektyvą (Trailer)",
+     "chaine": "Alma Master - Lyderių Meistriškumo klasės",
+     "vues": "7 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "1:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nHtdAD1Tq0KnIXYS5p-EPmAgJ-NQ9pssjw7eHhxf8G2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "kelių savaičių treniruotė"
+    ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "LEDE",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ET TEAM"
+    ],
+    "video": {
+     "id": "sXaLDirOWjk",
+     "titre": "Hvordan bliver man en god leder?",
+     "chaine": "Martin Buch Thorborg",
+     "vues": "4,9 t. visninger",
+     "date": "16 år siden",
+     "duree": "14:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nv_Ogo28naJz70dUT53M2o9mSrXNw1VHUx2Mvpcur84U7L=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "træning over flere uger"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "JUHTIDA",
+       "couleur": "#c2393d"
+      }
+     ],
+     "MEESKONDA"
+    ],
+    "video": {
+     "id": "spOhS_Sq14o",
+     "titre": "Elmo Puidet - Juhtimine ja hea juht | Noorte Liidrite juhtimisportaal",
+     "chaine": "Noored Liidrid",
+     "vues": "689 vaatamist",
+     "date": "15 aasta eest",
+     "duree": "1:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k0tMWRUmJnm45gBvlEqGdUjWgH2-4mATycqKcY4fp6cw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "mitu nädalat harjutamist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN TEAM",
+     [
+      {
+       "t": "LEIDEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "178tSOtd_lI",
+     "titre": "Wat is leiderschap? (en hoe word je er goed in?)",
+     "chaine": "Bart van den Belt (NL)",
+     "vues": "15K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "7:45",
+     "avatar": "https://yt3.ggpht.com/DGuzxnrH-phaNwZLuphTzwFNGv3rlR9gv0jPabNMRAlgdlCWU98eROwZpkiryyKCrYbshjteJA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "oefenen over meerdere weken"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "FAIRE DU",
+     [
+      {
+       "t": "MARKETING DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7q7depQBIqA",
+     "titre": "STRATÉGIE MARKETING DIGITAL : LE TUTO COMPLET POUR GAGNER DES CLIENTS",
+     "chaine": "Ludo Salenne",
+     "vues": "227 k vues",
+     "date": "il y a 4 ans",
+     "duree": "16:27",
+     "avatar": "https://yt3.ggpht.com/HP9oIpL42ufzvCEBTLzxAtpZae1rfLzdte8tnlh-Qi0yjIprNPDqHXiR-XvxMe5eyFUC5Fensl0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "LEARN",
+     [
+      {
+       "t": "DIGITAL MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "h95cQkEWBx0",
+     "titre": "Digital Marketing 101 (A Beginner’s Guide To Marketing)",
+     "chaine": "Adam Erhart",
+     "vues": "1.8M views",
+     "date": "5 years ago",
+     "duree": "17:32",
+     "avatar": "https://yt3.ggpht.com/wOJjRRzRrT84yNRrfkjX8urSSu3eroDvxBUv_77qTXsjMwJVE_cyCjzWQVGNHEAj_VuLOGcC=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "ONLINE-MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "LERNEN"
+    ],
+    "video": {
+     "id": "LaBpD011UDE",
+     "titre": "Online Marketing Grundlagen für Anfänger",
+     "chaine": "Moritz Ceglarek",
+     "vues": "144.675 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "11:35",
+     "avatar": "https://yt3.ggpht.com/6dM-Uf8vxan0IqSA-SeHGAixNMOaMpe7Jc_iEkQKfIf7feDV4uSWdQ1l6pxiK9g-Cu0nAa5QQXA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "FARE",
+     [
+      {
+       "t": "DIGITAL MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GlE-ugE91gM",
+     "titre": "Come imparerei il DIGITAL MARKETING (se dovessi ricominciare da zero)",
+     "chaine": "Matteo Tobia",
+     "vues": "21K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "15:05",
+     "avatar": "https://yt3.ggpht.com/WTWBS5ItJ5Gkn03nZi-t9JtceMwhXRhbW-Gg-qO6THSDmotymIk-I47HC-0CyvbhwC7Pv7QXCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "FAZER",
+     [
+      {
+       "t": "MARKETING DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KWtQk_uocXg",
+     "titre": "MARKETING DIGITAL PARA INICIANTES",
+     "chaine": "Nerds de Negócios",
+     "vues": "1,2 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "12:35",
+     "avatar": "https://yt3.ggpht.com/kWR6tINMMvP9J2_shYvBeojfWWdTW6Bs8Q1IBJ_TXU3_6ldt4MLvCWa6Ci3X5bjGhUW8GNrvZ3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DİJİTAL PAZARLAMA",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "YAPMAK"
+    ],
+    "video": {
+     "id": "UHgq1gNkNng",
+     "titre": "Dijital Pazarlama Nedir? - Bunu Bilmiyorsan Başlama!",
+     "chaine": "Berk Tunçer | Dijital Danışman",
+     "vues": "1,6 B görüntüleme",
+     "date": "1 yıl önce",
+     "duree": "5:51",
+     "avatar": "https://yt3.ggpht.com/RFL734pVvCozUmOLcqcCOZNyV1rX6SsqC3kMoWiLI1CoGClEm01HGa3CiPwF3I_ES9GowA_YIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FACI",
+     [
+      {
+       "t": "MARKETING DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9mIndJpcf54",
+     "titre": "Strategia de Marketing Online - pe înțelesul tuturor cu Cristian China Birta",
+     "chaine": "Life University",
+     "vues": "43 K vizionări",
+     "date": "acum 4 ani",
+     "duree": "19:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mO8UFISLVDZinOt5jofvnqE2LEDs3M496mAvV_BcMAaw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "DĚLAT",
+     [
+      {
+       "t": "ONLINE MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2nhf9VTvmaQ",
+     "titre": "Jak začít dělat online marketing?",
+     "chaine": "Honza z Inizia",
+     "vues": "30 tis. zhlédnutí",
+     "date": "před 3 lety",
+     "duree": "8:53",
+     "avatar": "https://yt3.ggpht.com/EJOxiPAuPVRGaNCG6qTP6N86N1xquZH7cuWqa6yc1BDvC3dA6pTXKAE549NGuRSnGRAy2VJzttY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "ONLINE MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "ALAPJAI"
+    ],
+    "video": {
+     "id": "RkDY58LIF84",
+     "titre": "Online marketing alapok - régi és új stratégiák a marketingben",
+     "chaine": "Vidi Rita",
+     "vues": "860 megtekintés",
+     "date": "Streamelve 6 évvel ezelőtt",
+     "duree": "27:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSYy5szCzcGM1uqzE20A8k5mGvAiIbPqqZiQGVZthsdMU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΚΑΝΕΙΣ",
+     [
+      {
+       "t": "DIGITAL MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZsNYGLnCydE",
+     "titre": "Digital Marketing για αρχάριους – Πως ξεκινάς",
+     "chaine": "dimisgrop",
+     "vues": "8,2 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "10:49",
+     "avatar": "https://yt3.ggpht.com/a3wis3qryP-3shjQuT0GrlgZ6Nd7qzGmFhE4URYG6pTmYsKmWzpfBIhQj8t1_y2850HXL1-biA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "RADITI",
+     [
+      {
+       "t": "DIGITALNI MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cWlAVBdvpXk",
+     "titre": "Digitalni marketing za početnike",
+     "chaine": "Ivan Mirovic Vlog",
+     "vues": "3,1 hilj. pregleda",
+     "date": "pre 1 godine",
+     "duree": "11:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kYdek6fmQlO6yxr28iq3ueHcine5d2hG9Y3US4nrPFIw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "MARKETING DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nACJLWCmzk8",
+     "titre": "¿Qué es Marketing Digital? Introducción, Tipos y Canales",
+     "chaine": "Cyberclick • Marketing Digital",
+     "vues": "483 K visualizaciones",
+     "date": "hace 5 años",
+     "duree": "9:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lNJ4rSC5gdXxFag-eSu2GTjlh7sn91p86C4VxPWJ0x6yY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "HACER",
+     [
+      {
+       "t": "MARKETING DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KT-if_pXE30",
+     "titre": "Cómo crear un plan de marketing desde cero (paso a paso real)",
+     "chaine": "Mica Alejandro",
+     "vues": "253 k vistas",
+     "date": "hace 1 año",
+     "duree": "19:14",
+     "avatar": "https://yt3.ggpht.com/Pdbi6nSrFEOWCXBA9Jj9ZIX3FCuPaKoVNM7Bv6uRWrkGpXcoTqgSuNS9vKxQNKzW55WfL0IlFg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "INTERNETOWY"
+    ],
+    "video": {
+     "id": "2a8Kg4QYVCI",
+     "titre": "Marketing internetowy Co To Jest i Jak Zacząć? Rodzaje Marketingu Internetowego",
+     "chaine": "NetGonet",
+     "vues": "13 tys. wyświetleń",
+     "date": "3 lata temu",
+     "duree": "20:45",
+     "avatar": "https://yt3.ggpht.com/Ibl1KqUKY1HFiMjZSWRBNudk-1AgjPCqEazUh30Sc_eakJe0pVOlGLnEl9dVlCWcDOvQPUJGHw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ROBIŤ",
+     [
+      {
+       "t": "ONLINE MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9h0QdIOrEqo",
+     "titre": "Kurz marketingu (1. Lekcia): Škôlka online podnikania  - Úvod do online podnikania",
+     "chaine": "Marek Petrovič (Marketing)",
+     "vues": "176 zhliadnutí",
+     "date": "pred 1 rokom",
+     "duree": "39:06",
+     "avatar": "https://yt3.ggpht.com/fSiDstW0H84WnjkDJH-Vm6N-606OJHiO1fNzZOj90HDzJrPX9xWDI76fZmaa9dznrjZGhZJbgA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "RADITI",
+     [
+      {
+       "t": "DIGITALNI MARKETING",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "h7sCctlFCsI",
+     "titre": "Što je  digitalni marketing i zašto je toliko efikasan",
+     "chaine": "Edita G",
+     "vues": "1,8 tis. pregleda",
+     "date": "prije 3 godine",
+     "duree": "13:09",
+     "avatar": "https://yt3.ggpht.com/JwhRVNFIwr4K9yQnKrFBx6dYy93x64RnACu8c3cd6SkpBfoc5TwSg7FuaZtcw8-KWCLdPV1Kjg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "MARKNADSFÖRING"
+    ],
+    "video": {
+     "id": "aUdc20j7gUQ",
+     "titre": "Vad är digital marknadsföring och var ska jag börja? - Martin svarar - digital marknadsföring",
+     "chaine": "Martin Sahlqvist",
+     "vues": "1,1 tn visningar",
+     "date": "för 6 år sedan",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mz3Gpem4xSg0EkFf-haT0fqGW4gImgeVimmBGfE9PkAT1j=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "DIGITĀLAIS",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "MĀRKETINGS"
+    ],
+    "video": {
+     "id": "Y4or1O2-2uo",
+     "titre": "Trīs svarīgākie digitālā mārketinga pīlāri jūsu uzņēmuma izaugsmei",
+     "chaine": "Digital Marketing - News and Education",
+     "vues": "861 skatījums",
+     "date": "pirms 2 gadiem",
+     "duree": "10:05",
+     "avatar": "https://yt3.ggpht.com/PCOii8erz4tTAZB8vQF5H18Gw2FPXXhgQdQyikR8_xdFon48RZ2buIWJb1Vs6UnmSLX0iNBRVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДИГИТАЛЕН",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "МАРКЕТИНГ"
+    ],
+    "video": {
+     "id": "GM2PrEjiugk",
+     "titre": "Дигитален Маркетинг 101 (всичко, което трябва на един бизнес)",
+     "chaine": "Daniel Rumenov",
+     "vues": "3,2 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "13:13",
+     "avatar": "https://yt3.ggpht.com/H_slHDFBsT-xefQYq2fQAx6Vb8Yd_XN0jWeoNm-HEsGp7CQIrLMYY5tjAc2UVENw8dDIwUpY4A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "DIGITAALINEN",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "MARKKINOINTI"
+    ],
+    "video": {
+     "id": "9q_F7yRWNFo",
+     "titre": "Mitä on digitaalinen markkinointi ja miten se toimii?",
+     "chaine": "Ymmärrä muutamassa minuutissa",
+     "vues": "101 katselukertaa",
+     "date": "11 kuukautta sitten",
+     "duree": "3:46",
+     "avatar": "https://yt3.ggpht.com/zMbYb3Gy-lJXJN3-wOgujg1DrdIO9bZVg1sy6hvVXQF5WSrl59fYf0Zh81FsAr6BI8YFcv3q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "SKAITMENINĖ",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "RINKODARA"
+    ],
+    "video": {
+     "id": "fARBpa2-HnQ",
+     "titre": "Netiesioginė reklama socialiniuose tinkluose | 1 dalis",
+     "chaine": "webakademija",
+     "vues": "450 peržiūrų",
+     "date": "prieš 16 metų",
+     "duree": "6:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_miXLKTR523OPk6CWqmv47GxF6mozKsHQc4WIfgUL0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "DIGITAL",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "MARKEDSFØRING"
+    ],
+    "video": {
+     "id": "Pg3RZeoJhqs",
+     "titre": "Begynderguide til online marketing - Forklaret så alle, forhåbentlig, kan forstå det",
+     "chaine": "Lær om digital marketing  fra Ombu",
+     "vues": "186 visninger",
+     "date": "6 år siden",
+     "duree": "14:04",
+     "avatar": "https://yt3.ggpht.com/bMqVNDcp0JRQPaWeakK_w8St6_6kwSrYWB_MQ6Fbr811FJgKzceHUleVZ6iE0RFUU7ionDYiyf8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 timer at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "DIGITAALNE",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "TURUNDUS"
+    ],
+    "video": {
+     "id": "sggD99hO64k",
+     "titre": "DIGITAALNE TURUNDUS Häkid YouTube'is rohkemate vaatamiste saamiseks!",
+     "chaine": "Grow with Dani",
+     "vues": "316 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "14:35",
+     "avatar": "https://yt3.ggpht.com/HKuTHq6S_JuFmmrxm4E7oqqxDxfYWYtZqPGnwyIqtoD6AkYauHqcd_y_V5iRcL9DWJyeHz8UYw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "ONLINE",
+       "couleur": "#1f5f9e"
+      }
+     ],
+     "MARKETING"
+    ],
+    "video": {
+     "id": "9iKrmuVJLhY",
+     "titre": "Wat is een marketingstrategie? [Online Marketing voor Beginners]",
+     "chaine": "Happy Talents",
+     "vues": "1,6K weergaven",
+     "date": "4 jaar geleden",
+     "duree": "2:24",
+     "avatar": "https://yt3.ggpht.com/ijB-Q5lEzpNykyoOQL606GLZim1P6Ebjq_Av7bYyjoBo5kLXUnrBbbrsxjteOIXFu9PbAd58=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "PRENDRE",
+     [
+      {
+       "t": "DE L'AVANCE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "GET",
+     [
+      {
+       "t": "A HEAD START",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "EINEN SCHRITT",
+     [
+      {
+       "t": "VORAUS SEIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "PORTARSI",
+     [
+      {
+       "t": "AVANTI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "SAIR NA",
+     [
+      {
+       "t": "FRENTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "BİR ADIM",
+     [
+      {
+       "t": "ÖNDE OLMAK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ FII CU",
+     [
+      {
+       "t": "UN PAS ÎNAINTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "MÍT",
+     [
+      {
+       "t": "NÁSKOK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "ELŐNYBE",
+     [
+      {
+       "t": "KERÜLNI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tanulj valami újat",
+      "minden nap."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΕΙΣΑΙ ΕΝΑ",
+     [
+      {
+       "t": "ΒΗΜΑ ΜΠΡΟΣΤΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "BITI KORAK",
+     [
+      {
+       "t": "ISPRED",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TOMAR",
+     [
+      {
+       "t": "VENTAJA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "LLEVAR LA",
+     [
+      {
+       "t": "DELANTERA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "todos los días."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MIEĆ",
+     [
+      {
+       "t": "PRZEWAGĘ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "naucz się czegoś",
+      "nowego każdego dnia."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "MAŤ",
+     [
+      {
+       "t": "NÁSKOK",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "BITI KORAK",
+     [
+      {
+       "t": "ISPRED",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "LIGGA",
+     [
+      {
+       "t": "STEGET FÖRE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lär dig något nytt",
+      "varje dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "BŪT SOLI",
+     [
+      {
+       "t": "PRIEKŠĀ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СИ",
+     [
+      {
+       "t": "КРАЧКА НАПРЕД",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PÄÄSTÄ",
+     [
+      {
+       "t": "EDELLE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "opi jotain uutta",
+      "joka päivä."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "BŪTI",
+     [
+      {
+       "t": "ŽINGSNIU PRIEKY",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "da": {
+    "titre": [
+     "VÆRE ET",
+     [
+      {
+       "t": "SKRIDT FORAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lær noget nyt",
+      "hver dag."
+     ]
+    },
+    "sous": [
+     "5 min om dagen"
+    ]
+   },
+   "et": {
+    "titre": [
+     "OLLA",
+     [
+      {
+       "t": "SAMM EES",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev",
+      "midagi uut."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN STAP",
+     [
+      {
+       "t": "VOOR ZIJN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag",
+      "iets nieuws."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "INTELLIGENCE",
+       "couleur": "#a9715d"
+      }
+     ],
+     "ÉMOTIONNELLE"
+    ],
+    "video": {
+     "id": "8My4IpDHDhY",
+     "titre": "Intelligence émotionnelle : 6 étapes pour gérer ses émotions de Daniel Goleman",
+     "chaine": "Mind Parachutes",
+     "vues": "253 k vues",
+     "date": "il y a 7 ans",
+     "duree": "10:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mg-fkeMcbr4kvHtkJp4WzyFP8h5QQnA_E5HKNKFwW-KTo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Entraînement sur plusieurs jours"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "EMOTIONAL",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENCE"
+    ],
+    "video": {
+     "id": "LgUCyWhJf6s",
+     "titre": "What is Emotional Intelligence?",
+     "chaine": "The School of Life",
+     "vues": "2.8M views",
+     "date": "9 years ago",
+     "duree": "5:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "practice over several days"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "EMOTIONALE",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENZ"
+    ],
+    "video": {
+     "id": "Q7y_X6SfqNg",
+     "titre": "Diese Sätze sagen Menschen, die emotional intelligent sind!",
+     "chaine": "Psychologie im Alltag",
+     "vues": "11.848 Aufrufe",
+     "date": "vor 1 Jahr",
+     "duree": "8:31",
+     "avatar": "https://yt3.ggpht.com/3-D_m676tmz8qx9Wa6KccJw938oyVMnL99pH9T890b2afTV5ld2MlQtRzfGe4Uy-JUwPR5LqkQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Übung über mehrere Tage"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "INTELLIGENZA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOTIVA"
+    ],
+    "video": {
+     "id": "m7zpD2XV6FY",
+     "titre": "5 cose che una persona emotivamente intelligente non fa",
+     "chaine": "Michele Mezzanotte",
+     "vues": "184K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "13:19",
+     "avatar": "https://yt3.ggpht.com/0WFGEVEXDFucklip2SFymT4t_bQjIFNEDFe9VTngfFakNYpnriS5mlZlC2PJmeADvNBag7Sq5hU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "allenamento in più giorni"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "INTELIGÊNCIA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOCIONAL"
+    ],
+    "video": {
+     "id": "ai6lelQdQxI",
+     "titre": "Como desenvolver inteligência emocional na prática: hábitos que mudam a forma como você reage a vida",
+     "chaine": "Psicologia na Prática por Alana Anijar",
+     "vues": "198 mil visualizações",
+     "date": "há 4 meses",
+     "duree": "25:57",
+     "avatar": "https://yt3.ggpht.com/srv_zqjwHIFITEdcwdzuRUdZtvy1UfstAsfDdW8hJrFrNCQQ9iqfz52s0QhTgpch-T3m5ovhR5E=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "treino ao longo de vários dias"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "DUYGUSAL",
+       "couleur": "#a9715d"
+      }
+     ],
+     "ZEKA"
+    ],
+    "video": {
+     "id": "FbOca9qtVnI",
+     "titre": "Duygusal Zeka (EQ) Neden IQ'dan Daha Önemli?",
+     "chaine": "Kl. Psk. Hüseyin Parlakyıldız",
+     "vues": "14 B görüntüleme",
+     "date": "11 ay önce",
+     "duree": "31:02",
+     "avatar": "https://yt3.ggpht.com/pB34FMwnekYlK-na7HifLVV-Qs8-N2_I6lNeyIbJY8mTz946pbY9Mv50_yPnHd9EyC3hmTWHFw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "birkaç gün pratik"
+    ]
+   },
+   "ro": {
+    "titre": [
+     [
+      {
+       "t": "INTELIGENȚĂ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOȚIONALĂ"
+    ],
+    "video": {
+     "id": "HyQRu78_0Jc",
+     "titre": "5 METODE PENTRU A-TI DEZVOLTA INTELIGENTA EMOTIONALA",
+     "chaine": "Semped",
+     "vues": "10 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "7:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9_fwGkEQpzArolWKY-tZg-IX4Qmdh8BxQH7fGeYnjmw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "exercițiu câteva zile"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "EMOČNÍ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELIGENCE"
+    ],
+    "video": {
+     "id": "OgGBzKWfZVI",
+     "titre": "Jak rozvíjet emoční inteligenci? 💡❤️ (E77)",
+     "chaine": "Škola Sebevědomí",
+     "vues": "1,3 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "30:17",
+     "avatar": "https://yt3.ggpht.com/4fkpROLjgMfWy-ubrcNqKKlwK2GFGllGwqVYB1jV2pQnrwHzYp7b90RJLen_nIshZB2AvvQoje8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trénink několik dní"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "ÉRZELMI",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENCIA"
+    ],
+    "video": {
+     "id": "mP8OLYnIIiE",
+     "titre": "13 Jel, hogy Alacsony az Érzelmi Intelligenciád!",
+     "chaine": "Tanulom Magam",
+     "vues": "202 E megtekintés",
+     "date": "6 évvel ezelőtt",
+     "duree": "15:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mk4-sIgdbmYJ9OxCU5-01xr8j-pdnrKsVK50fEZAft5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több napos gyakorlás"
+    ]
+   },
+   "el": {
+    "titre": [
+     [
+      {
+       "t": "ΣΥΝΑΙΣΘΗΜΑΤΙΚΗ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "ΝΟΗΜΟΣΥΝΗ"
+    ],
+    "video": {
+     "id": "0oGHdenErCU",
+     "titre": "8. Συναισθηματική Νοημοσύνη",
+     "chaine": "The Skeptic Theory",
+     "vues": "393 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "14:23",
+     "avatar": "https://yt3.ggpht.com/kExZFMIgQld0E2iemHVsnz3KvG3QV-FvtBtUJqvPBJduD2lmlKkdzQ-LBXghreFBTw2E6baSXQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "εξάσκηση για αρκετές μέρες"
+    ]
+   },
+   "sr": {
+    "titre": [
+     [
+      {
+       "t": "EMOCIONALNA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELIGENCIJA"
+    ],
+    "video": {
+     "id": "6Ny9LoGfo9s",
+     "titre": "15 znakova niske emocionalne inteligencije",
+     "chaine": "Boris Teodosijević",
+     "vues": "149 hilj. pregleda",
+     "date": "pre 7 godina",
+     "duree": "20:34",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vežbanje nekoliko dana"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "INTELIGENCIA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOCIONAL"
+    ],
+    "video": {
+     "id": "JAwUzXSIjCk",
+     "titre": "¿Qué es la Inteligencia Emocional de Daniel Goleman?",
+     "chaine": "Psicología Animada",
+     "vues": "244 K visualizaciones",
+     "date": "hace 6 años",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/Lfw_wdpPj13mYotGDmg_i1VAka7D43-rbl0nk8qs9omZZj2ZKynq9EW9iD1SzIPGj_Y1tuMgxA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varios días"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     [
+      {
+       "t": "INTELIGENCIA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOCIONAL"
+    ],
+    "video": {
+     "id": "ROiBB6v57r4",
+     "titre": "3 Claves para desarrollar la inteligencia emocional.",
+     "chaine": "Dr. Daniel López Rosetti",
+     "vues": "252 k vistas",
+     "date": "hace 2 años",
+     "duree": "5:24",
+     "avatar": "https://yt3.ggpht.com/QemzC3uYsyfASZoFIq6IhXog0vHRTJuJSlMwnHOsquzfsgglcUNneatkGaZnDI4WwZe7MQ11=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica de varios días"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "INTELIGENCJA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "EMOCJONALNA"
+    ],
+    "video": {
+     "id": "mjT3gXVhSy8",
+     "titre": "5 cech osób o DUŻEJ INTELIGENCJI EMOCJONALNEJ",
+     "chaine": "Nieprzeciętne Życie",
+     "vues": "122 tys. wyświetleń",
+     "date": "5 lat temu",
+     "duree": "7:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mCXIBRNek0fJpw899DDhvS7LSw-1uIHzAIbdDYvewSdfI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Trening przez kilka dni"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "EMOČNÁ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELIGENCIA"
+    ],
+    "video": {
+     "id": "jeEGVv7a_6g",
+     "titre": "Emocionálna inteligencia – čo to vlastne je? [EQ 1/6]",
+     "chaine": "EnjoyEmotions",
+     "vues": "9,8 tis. zhliadnutí",
+     "date": "pred 13 rokmi",
+     "duree": "10:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_khQDTldhrJLs0jmkIOlVeE9gt4cya2Z4ECjtjr7k1DKw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "tréning niekoľko dní"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "EMOCIONALNA",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELIGENCIJA"
+    ],
+    "video": {
+     "id": "ULslFIPL2KM",
+     "titre": "2. Kako vježbati emocionalnu inteligenciju?",
+     "chaine": "Zoran Salopek",
+     "vues": "5,8 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "8:59",
+     "avatar": "https://yt3.ggpht.com/0U_l99uL_qgfeuEvSy-7Ma9hN3md5WMSagKpeNc5dTqcadA_MwNJQg85DqTVhE1VmfGuymVmXQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Vježba kroz nekoliko dana"
+    ]
+   },
+   "sv": {
+    "titre": [
+     [
+      {
+       "t": "EMOTIONELL",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENS"
+    ],
+    "video": {
+     "id": "4jN0-paCT_Y",
+     "titre": "Kandidata Sweden – Emotionell intelligens, EQ",
+     "chaine": "Kandidata Sweden",
+     "vues": "1,9 tn visningar",
+     "date": "för 10 år sedan",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nYZVmCukD20i-UqNNBDWaqsfzaMfypK6JPfyd3djIrVQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "träning i flera dagar"
+    ]
+   },
+   "lv": {
+    "titre": [
+     [
+      {
+       "t": "EMOCIONĀLĀ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELIĢENCE"
+    ],
+    "video": {
+     "id": "R5wfdItmhCw",
+     "titre": "Emocionālā inteliģence | Icebreakers'22",
+     "chaine": "LU Inovāciju un akselerācijas centrs",
+     "vues": "137 skatījumi",
+     "date": "pirms 4 gadiem",
+     "duree": "26:08",
+     "avatar": "https://yt3.ggpht.com/aXKwPkLGkiL9iLuu5y1CkQ-lCwm34pKKw33DPSGzhZGLEts13OuEtFUuejQOgipilo24Jqi2=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "vairāku dienu prakse"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ЕМОЦИОНАЛНА",
+       "couleur": "#a9715d"
+      }
+     ],
+     "ИНТЕЛИГЕНТНОСТ"
+    ],
+    "video": {
+     "id": "gaJUzkC3zoA",
+     "titre": "Нечестното предимство на Емоционалната Интелигентност: НЛП стратегии за Емоционално Майсторство",
+     "chaine": "Ивета Николова | НЛП",
+     "vues": "4,5 хил. показвания",
+     "date": "преди 11 месеца",
+     "duree": "29:29",
+     "avatar": "https://yt3.ggpht.com/_805rAhV71m8FVY7NRhBEAZ7mHZYoEhgdIPE-vxk0rU3gJk6IfFxyt6MzsJSnU1knKPmC-871g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "тренировка няколко дни"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "KEHITTÄÄ",
+     [
+      {
+       "t": "TUNNEÄLYÄ",
+       "couleur": "#a9715d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yDoHMj2jFI4",
+     "titre": "Webinaari SuomiFinland100   Tunneäly johtajan työkaluna, 30  tammikuuta 2017",
+     "chaine": "Johtajuustaito Oy",
+     "vues": "392 katselukertaa",
+     "date": "9 vuotta sitten",
+     "duree": "35:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kysagYoU_fdG18eaHbYiKS5WE0XFIRmlh3BQXFcwPQ4g8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana päivänä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "EMOCINIS",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELEKTAS"
+    ],
+    "video": {
+     "id": "yi9oS9NZzyg",
+     "titre": "Emocinis intelektas. Kaip jį padidinti?",
+     "chaine": "Žmogaus institutas",
+     "vues": "9,4 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "18:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7lbwqerNDYLkUY3CboqP0nT5PvgtsGZ_rgijzNF_neg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "kelių dienų treniruotė"
+    ]
+   },
+   "da": {
+    "titre": [
+     [
+      {
+       "t": "FØLELSESMÆSSIG",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENS"
+    ],
+    "video": {
+     "id": "hQi1AxdFi_Y",
+     "titre": "HUMI - Hvad er Emotionel Intelligens og Følelsesmæssig Intelligens ?",
+     "chaine": "Per Poulsen",
+     "vues": "1,1 t. visninger",
+     "date": "10 år siden",
+     "duree": "2:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mbLtRpHwDYl3ooSyFwhVH4dgwA6yaeiKDyRxDQaYc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "træning over flere dage"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "EMOTSIONAALNE",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENTSUS"
+    ],
+    "video": {
+     "id": "bOKgJxaEIfI",
+     "titre": "Emotsionaalne intelligentsus – miks see määrab rohkem kui IQ?",
+     "chaine": "Sten Dubin",
+     "vues": "151 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/1wZ_ZsbFtJQga6dZQwtWMGVoJ3h3T_bHivyBZsuDVW3kUezx1pSuR8g87vFYIXFKf9IkkUrd=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "mitu päeva harjutamist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "EMOTIONELE",
+       "couleur": "#a9715d"
+      }
+     ],
+     "INTELLIGENTIE"
+    ],
+    "video": {
+     "id": "j6bgisNmol8",
+     "titre": "Wat is emotionele intelligentie?",
+     "chaine": "Lizet Bakker",
+     "vues": "680 weergaven",
+     "date": "4 jaar geleden",
+     "duree": "1:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l2HM0Bt53F47qRfGRaos-o-7WM5307XO3BGFJrIFqyab8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "oefenen over meerdere dagen"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "GÉRER",
+     [
+      {
+       "t": "UN PROJET",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8HcqbyHTbQg",
+     "titre": "Qu’est-ce que le management de projet ?",
+     "chaine": "SKOLAE Formation",
+     "vues": "125 k vues",
+     "date": "il y a 8 ans",
+     "duree": "4:05",
+     "avatar": "https://yt3.ggpht.com/YaUqOsq_7ifUdpkgYsBdoxRHzQIlPUFGSMfH0JWEzogiquy0qR9Plh3pi-6gmDDJGzrQNF9I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "MANAGE",
+     [
+      {
+       "t": "A PROJECT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bw-NvGvLHtM",
+     "titre": "What is Project Management? | Explained in 10 Minutes",
+     "chaine": "Max Mao",
+     "vues": "776K views",
+     "date": "2 years ago",
+     "duree": "9:31",
+     "avatar": "https://yt3.ggpht.com/4JuzLjy8DhKyiwzSLnm3CY29uijQ304Oj9KlN_0X5Csq55d5JNr1gzWEKoEmF0G6HMLsAwUlmg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "PROJEKTE",
+     [
+      {
+       "t": "MANAGEN",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2t4h6t4r0jc",
+     "titre": "Projektmanagement-Grundlagen: Hier wird Projektmanagement einfach erklärt!",
+     "chaine": "Projekte leicht gemacht",
+     "vues": "173.324 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "7:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_moM0jTnP8bE8HZgxWkpZ3l_GznBJBa9QCYAd3CoGlRopA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "GESTIRE",
+     [
+      {
+       "t": "UN PROGETTO",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8Qm5jtgVJqc",
+     "titre": "🧑‍💻 Cosa fa un Project Manager? [CASO REALE]",
+     "chaine": "Daniele Mogavero",
+     "vues": "22K visualizzazioni",
+     "date": "9 anni fa",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/TOw051p2MpojkP-ZrR7rkw5gop529mTE_SUD4d3sVGq4PAh2hS8jHp1QuqRjpyNy8PY-0U4J=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "GERENCIAR",
+     [
+      {
+       "t": "UM PROJETO",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cXSYwFongFU",
+     "titre": "O que é gestão de projetos? Definição simples, exemplos e como aplicar",
+     "chaine": "Mario Trentim | PMO & Gestão de Projetos com IA",
+     "vues": "169 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "8:05",
+     "avatar": "https://yt3.ggpht.com/LYwheAd4DlvbwWz756z5fdQxiJgX1HepDQK74kWd67dQuK9N6bWRe8zjIKyjxWOEcpdsLFPHSA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "PROJE",
+     [
+      {
+       "t": "YÖNETMEK",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GVV-1jQV94I",
+     "titre": "PROJE YÖNETİMİ - Ünite 1 Konu Anlatımı 1",
+     "chaine": "Açıköğretim Fakültesi - Anadolu Üniversitesi",
+     "vues": "96 B görüntüleme",
+     "date": "9 yıl önce",
+     "duree": "10:34",
+     "avatar": "https://yt3.ggpht.com/vSOd2T7UGirIoX_MteC1j3yNrpH-tVZ8j91GRdnhrVStVItzlkO6AuCyiIC8pm0neSzC_AUwYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 3-4 saat"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ GESTIONEZI",
+     [
+      {
+       "t": "UN PROIECT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "dU0aH5AcOUY",
+     "titre": "Managementul Proiectelor sau Project Management",
+     "chaine": "Eliade Rotariu",
+     "vues": "7,6 K vizionări",
+     "date": "acum 14 ani",
+     "duree": "3:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_liILX6ZecOfHpYBH96UfHnjD5d7DNRgiiR_hdbRITnMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ore ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ŘÍDIT",
+     [
+      {
+       "t": "PROJEKT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ogUlvQ03f-0",
+     "titre": "Projektový management v 15 minutách",
+     "chaine": "Jiri Benedikt",
+     "vues": "13 tis. zhlédnutí",
+     "date": "před 4 lety",
+     "duree": "13:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k7M3ywkCdf12g_Fgbo6jyIVKrfWcl41w8v9XT6oG-v0DUT=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hodiny na naučení"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "PROJEKTET",
+     [
+      {
+       "t": "MENEDZSELNI",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EHhRLIdjdjU",
+     "titre": "munka #1: Projektmenedzsment alapok, projekt módszertanok, legegyszerűbb összetettség elve",
+     "chaine": "Maxx véleménye",
+     "vues": "1,8 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "12:04",
+     "avatar": "https://yt3.ggpht.com/PPYz5oGrE5ShEF9FQbQy8k2u89nHpJ3i0MHlip5RFMb_M8cEpePcHfI0aktrZmHnF9QiW9V7vQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 óra a tanuláshoz"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΔΙΑΧΕΙΡΙΖΕΣΑΙ",
+     [
+      {
+       "t": "ΕΝΑ ΕΡΓΟ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VO30iTOJiX0",
+     "titre": "Εισαγωγή στη Διοίκηση Έργων",
+     "chaine": "E-learning Χρηματοοικονομικής Παν. Πειραιώς",
+     "vues": "1,8 χιλ. προβολές",
+     "date": "πριν από 10 έτη",
+     "duree": "6:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lYkGuKm9u7qcjxGYDIGF5Fjum-uWwWzwHnxxMEdgQXhlE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ώρες για να μάθεις"
+    ]
+   },
+   "sr": {
+    "titre": [
+     "UPRAVLJATI",
+     [
+      {
+       "t": "PROJEKTOM",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GEFN6h_Frz0",
+     "titre": "Biljana Dakić Đorđević: Upravljanje projektima",
+     "chaine": "Tim Superste",
+     "vues": "3,5 hilj. pregleda",
+     "date": "pre 9 godina",
+     "duree": "23:37",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n_bpTBT_pVWjRXUOdr57YTdc0-TNAOPK-kvKxEOuLWNUk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata za učenje"
+    ]
+   },
+   "es": {
+    "titre": [
+     "GESTIONAR",
+     [
+      {
+       "t": "UN PROYECTO",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ru6mmukL_6A",
+     "titre": "Introducción a la Gestión de Proyectos",
+     "chaine": "Dirección de Gestión del Talento Humano-Capacitación",
+     "vues": "229 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "12:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kEEJU8GROxscwiDVj8nshg7ZTg1LTKWZ3XIPtI9Bk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "es-419": {
+    "titre": [
+     "GESTIONAR",
+     [
+      {
+       "t": "UN PROYECTO",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yqOLdGif4R0",
+     "titre": "Gestión de proyectos EXPLICADO",
+     "chaine": "marco calle",
+     "vues": "76 k vistas",
+     "date": "hace 1 año",
+     "duree": "7:13",
+     "avatar": "https://yt3.ggpht.com/46YOMyGpUNeEiuX104QFMPWzVY0BZPCm435G80nuT_mDoh2yg5j465q-LfhN6l_Cm3Um_kLcfQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZARZĄDZAĆ",
+     [
+      {
+       "t": "PROJEKTEM",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3LuUm1fJFQc",
+     "titre": "Co to jest projekt? #1",
+     "chaine": "Zarządzanie Projektami - Mariusz Kapusta",
+     "vues": "42 tys. wyświetleń",
+     "date": "8 lat temu",
+     "duree": "15:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n253vzw0y4yDy6HBJqGTWVa1-ccRZgTcPS7jMEpSrtnEc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 godziny nauki"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "RIADIŤ",
+     [
+      {
+       "t": "PROJEKT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cfGSGKQsuCs",
+     "titre": "Úvod do projektového manažmentu - Projekt ako cesta (video #1)",
+     "chaine": "SMART Projekty - COMM-PASS",
+     "vues": "2,5 tis. zhliadnutí",
+     "date": "pred 11 rokmi",
+     "duree": "5:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn7iSTaEB6PeurRdG_htPw-C52XL0OJimz0sPCFJ-cMQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UPRAVLJATI",
+     [
+      {
+       "t": "PROJEKTOM",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "BLEMeLw-VJg",
+     "titre": "Uvod u upravljanje projektom",
+     "chaine": "FIT Mostar",
+     "vues": "2,1 tis. pregleda",
+     "date": "prije 11 godina",
+     "duree": "31:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mLpBY-U6o5pM7mYX5M63MEB85lC8AJxfNeY8mNnk10Bw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata učenja"
+    ]
+   },
+   "sv": {
+    "titre": [
+     "DRIVA",
+     [
+      {
+       "t": "ETT PROJEKT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0uz0HinY6QM",
+     "titre": "Projektledning: 3 tips för att lyckas - liten utbildning från Framfot",
+     "chaine": "Framfot företagsutbildning",
+     "vues": "58 tn visningar",
+     "date": "för 8 år sedan",
+     "duree": "2:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyOx4xCJIAR78ItPqlfhsDg-0vz7cIovdLI-LSG0CoNw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 timmar att lära sig"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PĀRVALDĪT",
+     [
+      {
+       "t": "PROJEKTU",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "0NbMf7L-kPA",
+     "titre": "5.RISKI UN ALTERNATĪVU ANALĪZE PROJEKTU VADĪBĀ",
+     "chaine": "Martins Menniks",
+     "vues": "12 skatījumu",
+     "date": "pirms 10 mēnešiem",
+     "duree": "10:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kuRtZ6no0mCuLzSmjJ0AdlmF3vJSfpNnZLeVn1GTFwwQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА УПРАВЛЯВАШ",
+     [
+      {
+       "t": "ПРОЕКТ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3N3OvNj9zmE",
+     "titre": "Управление на проекти",
+     "chaine": "Georgi Christov",
+     "vues": "1,2 хил. показвания",
+     "date": "преди 13 години",
+     "duree": "21:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mh6yuYjTax1YuHd5n5LqAlaS5tWo1GqwVFtkTFb8ibFmk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 часа за учене"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "VETÄÄ",
+     [
+      {
+       "t": "PROJEKTIA",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lpchMwRFQwk",
+     "titre": "1-8 Projektinhallinta, projektin sidosryhmät ja elinkaari",
+     "chaine": "Projektiliiketoiminta",
+     "vues": "8,7 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "8:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_la-4_bA7cgK6NBzNPFxHt-6TL1-x1Gr29LdQx-QYajtQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "VALDYTI",
+     [
+      {
+       "t": "PROJEKTĄ",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "75BeGBAbwLA",
+     "titre": "Projektų valdymas: nuo taktikos iki strategijos",
+     "chaine": "ISM University of Management and Economics",
+     "vues": "1,2 tūkst. peržiūrų",
+     "date": "prieš 13 metų",
+     "duree": "6:29",
+     "avatar": "https://yt3.ggpht.com/S6OtQX9HWx2E3SsdyevB1bXtLe7GtTagWl6KCwjKRpz16mXRQ3TB27FT9ZsZqhbKR1IRovXJOw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 val. mokymosi"
+    ]
+   },
+   "da": {
+    "titre": [
+     "STYRE",
+     [
+      {
+       "t": "ET PROJEKT",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s0EAZ77n7mE",
+     "titre": "Projekttrekanten",
+     "chaine": "Processus",
+     "vues": "12 t. visninger",
+     "date": "5 år siden",
+     "duree": "2:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ng2KVteUkJvYwRct0z7VH7YpCNgsSQZADCaRWC4bdEVA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 timer at lære"
+    ]
+   },
+   "et": {
+    "titre": [
+     "JUHTIDA",
+     [
+      {
+       "t": "PROJEKTI",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "nYqYj7GT8tM",
+     "titre": "Projektijuhtimise koolituse sari_1.osa: Paneme seemne mulda",
+     "chaine": "Noorte Ettevõtlikkuse Labor",
+     "vues": "296 vaatamist",
+     "date": "2 aasta eest",
+     "duree": "17:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k-OpHfzhxYB17i1Rxkz6IzIicRrSMV9M5HG_IA9pJyRP4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN PROJECT",
+     [
+      {
+       "t": "MANAGEN",
+       "couleur": "#3f8f3a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "VdHPX3BxpmA",
+     "titre": "Zo word je een goede projectmanager",
+     "chaine": "Intermediair",
+     "vues": "16K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nSakd-WTL4HYbzy86S_ZbunRov3o46vNU1AtFo3WGxdRc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 uur om te leren"
+    ]
+   }
+  }
+ ]
+}

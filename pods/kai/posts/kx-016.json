@@ -1,0 +1,817 @@
+{
+ "id": "kx-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+  "vues": 356000,
+  "publie_le": "2026-08-22",
+  "accroche": "7 THINGS KILLING YOUR ATTRACTIVENESS"
+ },
+ "titre": {
+  "en": "5 things killing your attractiveness",
+  "sr": "5 stvari koje ubijaju tvoju privlačnost",
+  "hu": "5 dolog, ami tönkreteszi a vonzerőd",
+  "it": "5 cose che uccidono il tuo fascino",
+  "ro": "5 lucruri care îți distrug farmecul",
+  "de": "5 Dinge, die deine Attraktivität zerstören",
+  "tr": "Çekiciliğini öldüren 5 şey"
+ },
+ "legendes": {
+  "en": "Fix these and level up 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Ispravi ovo i podigni nivo 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Javítsd ki ezeket, és lépj szintet 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Sistema queste cose e sali di livello 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Repară-le și urcă un nivel 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Behebe das und level up 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Bunları düzelt, seviye atla 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "الصوت الأصلي",
+  "url": "https://www.tiktok.com/music/-7433917780920994576"
+ },
+ "notes": "Remake de son post « 7 THINGS KILLING YOUR ATTRACTIVENESS » (22/8, 356 k vues au relevé du 7/12, hors manifeste : son 4e post le plus vu), sa musique (« son original », le son du post). SES 6 slides relevées au pixel près, son personnage compris ; la veille n'en rend que 6 (couverture et 5 points), et sa couverture montre justement 5 médaillons : le titre devient « 5 THINGS… ». Son gabarit « un défaut par slide » : titre serif ombré (Gelasio 500), deux puces et le « FIX : » vert (Bebas) puis la solution (Questrial épaissie et espacée, ses puces gardées), options `police` « gelasio », « questrial » et « bebas », `couleur`, `espace`, `gras`, `interligne` ajoutées à l'atelier le 7/12. Il n'a pas de case d'appli : la case Calyra est posée à droite du FIX de « High Body Fat » (un petit déficit calorique, assez de protéines, l'appli montre calories et protéines d'une photo, permis par pods/CALYRA.md). Textes traduits à la main dans les 7 langues (7/12).",
+ "images": {
+  "images/source/7676643022968425735/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 1
+  },
+  "images/source/7676643022968425735/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 2
+  },
+  "images/source/7676643022968425735/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 3
+  },
+  "images/source/7676643022968425735/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 4
+  },
+  "images/source/7676643022968425735/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 5
+  },
+  "images/source/7676643022968425735/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7676643022968425735",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7676643022968425735/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      180,
+      1320,
+      505
+     ],
+     "taille": 170
+    }
+   ],
+   "en": {
+    "t": "5 THINGS\n{KILLING} YOUR\nATTRACTIVENESS"
+   },
+   "sr": {
+    "t": "5 STVARI KOJE\n{UBIJAJU} TVOJU\nPRIVLAČNOST"
+   },
+   "hu": {
+    "t": "5 DOLOG, AMI\n{TÖNKRETESZI}\nA VONZERŐD"
+   },
+   "it": {
+    "t": "5 COSE CHE\n{UCCIDONO} IL TUO\nFASCINO"
+   },
+   "ro": {
+    "t": "5 LUCRURI CARE\nÎȚI {DISTRUG}\nFARMECUL"
+   },
+   "de": {
+    "t": "5 DINGE, DIE\nDEINE ATTRAKTIVITÄT\n{ZERSTÖREN}"
+   },
+   "tr": {
+    "t": "ÇEKİCİLİĞİNİ\n{ÖLDÜREN}\n5 ŞEY"
+   }
+  },
+  {
+   "image": "images/source/7676643022968425735/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      782,
+      1240,
+      150
+     ],
+     "taille": 150,
+     "police": "gelasio"
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b1",
+     "box": [
+      226,
+      982,
+      1080,
+      135
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b2",
+     "box": [
+      226,
+      1153,
+      1080,
+      135
+     ]
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "police": "bebas",
+     "align": "gauche",
+     "couleur": "#01BD62",
+     "taille": 118,
+     "lignes": 1,
+     "box": [
+      180,
+      1298,
+      640,
+      108
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "x",
+     "box": [
+      201,
+      1418,
+      1120,
+      140
+     ]
+    }
+   ],
+   "en": {
+    "t": "Bad Posture",
+    "b1": "Slouching can make you look less confident and less developed.",
+    "b2": "Forward head posture can make your jawline look weaker.",
+    "f": "FIX :",
+    "x": "Strengthen your upper back, keep your chest up, and chin neutral."
+   },
+   "sr": {
+    "t": "Loše držanje",
+    "b1": "Pogrbljenost te čini manje samouverenim i manje razvijenim.",
+    "b2": "Glava isturena napred čini vilicu slabijom.",
+    "f": "REŠENJE :",
+    "x": "Ojačaj gornji deo leđa, drži grudi gore i bradu u neutralnom položaju."
+   },
+   "hu": {
+    "t": "Rossz testtartás",
+    "b1": "A görnyedt tartás kevésbé magabiztossá és kevésbé fejletté tesz.",
+    "b2": "Az előreálló fej gyengébbnek mutatja az állkapcsot.",
+    "f": "MEGOLDÁS :",
+    "x": "Erősítsd a felső hátad, tartsd fel a mellkasod, az állad pedig egyenesen."
+   },
+   "it": {
+    "t": "Postura sbagliata",
+    "b1": "Stare curvo ti fa sembrare meno sicuro e meno sviluppato.",
+    "b2": "La testa in avanti fa sembrare la mascella più debole.",
+    "f": "SOLUZIONE :",
+    "x": "Rinforza la parte alta della schiena, petto in fuori e mento neutro."
+   },
+   "ro": {
+    "t": "Postură greșită",
+    "b1": "Când stai cocoșat pari mai puțin sigur pe tine și mai puțin dezvoltat.",
+    "b2": "Capul împins în față îți face maxilarul să pară mai slab.",
+    "f": "SOLUȚIE :",
+    "x": "Întărește-ți partea de sus a spatelui, ține pieptul sus și bărbia drept."
+   },
+   "de": {
+    "t": "Schlechte Haltung",
+    "b1": "Krumme Haltung lässt dich unsicherer und weniger trainiert wirken.",
+    "b2": "Ein nach vorn geschobener Kopf lässt die Kieferlinie schwächer wirken.",
+    "f": "LÖSUNG :",
+    "x": "Stärke deinen oberen Rücken, Brust raus und das Kinn neutral."
+   },
+   "tr": {
+    "t": "Kötü Duruş",
+    "b1": "Kambur durmak seni daha az özgüvenli ve daha az gelişmiş gösterir.",
+    "b2": "Öne eğik baş, çene hattını daha zayıf gösterir.",
+    "f": "ÇÖZÜM :",
+    "x": "Üst sırtını güçlendir, göğsünü dik ve çeneni düz tut."
+   }
+  },
+  {
+   "image": "images/source/7676643022968425735/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      782,
+      1240,
+      150
+     ],
+     "taille": 150,
+     "police": "gelasio"
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b1",
+     "box": [
+      226,
+      982,
+      1080,
+      135
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b2",
+     "box": [
+      226,
+      1153,
+      1080,
+      135
+     ]
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "police": "bebas",
+     "align": "gauche",
+     "couleur": "#01BD62",
+     "taille": 118,
+     "lignes": 1,
+     "box": [
+      180,
+      1298,
+      640,
+      108
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 46,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "x",
+     "box": [
+      201,
+      1412,
+      650,
+      380
+     ],
+     "lignes": 7
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      850,
+      1290,
+      580,
+      470
+     ]
+    }
+   ],
+   "en": {
+    "t": "High Body Fat",
+    "b1": "Reduces jawline definition and facial sharpness.",
+    "b2": "Hides muscle definition, giving a less athletic look.",
+    "f": "FIX :",
+    "x": "A small calorie deficit, enough protein and regular training. The Calyra app shows your calories and protein from one photo.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Previše masnoće",
+    "b1": "Vilica i crte lica izgledaju manje oštro.",
+    "b2": "Skriva mišiće, pa izgledaš manje atletski.",
+    "f": "REŠENJE :",
+    "x": "Mali kalorijski deficit, dovoljno proteina i redovan trening. Aplikacija Calyra ti sa jedne slike pokaže kalorije i proteine.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Sok testzsír",
+    "b1": "Kevésbé éles állkapocs és arcvonások.",
+    "b2": "Elrejti az izmokat, kevésbé sportos a külső.",
+    "f": "MEGOLDÁS :",
+    "x": "Kis kalóriadeficit, elég fehérje és rendszeres edzés. A Calyra alkalmazás egy fotóból mutatja a kalóriát és a fehérjét.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "Troppo grasso",
+    "b1": "Riduce la definizione della mascella e dei lineamenti.",
+    "b2": "Nasconde i muscoli e ti fa sembrare meno atletico.",
+    "f": "SOLUZIONE :",
+    "x": "Un piccolo deficit calorico, abbastanza proteine e allenamento costante. L'app Calyra ti mostra calorie e proteine da una foto.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Prea multă grăsime",
+    "b1": "Maxilarul și trăsăturile feței par mai puțin definite.",
+    "b2": "Ascunde mușchii și arăți mai puțin atletic.",
+    "f": "SOLUȚIE :",
+    "x": "Un mic deficit caloric, destule proteine și antrenament constant. Aplicația Calyra îți arată caloriile și proteinele dintr-o poză.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Hoher Körperfettanteil",
+    "b1": "Kieferlinie und Gesicht wirken weniger markant.",
+    "b2": "Versteckt die Muskeln, du wirkst weniger athletisch.",
+    "f": "LÖSUNG :",
+    "x": "Ein kleines Kaloriendefizit, genug Protein und regelmäßiges Training. Die Calyra-App zeigt dir Kalorien und Protein per Foto.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Yüksek Yağ Oranı",
+    "b1": "Çene hattı ve yüz hatları daha az belirgin olur.",
+    "b2": "Kasları gizler, daha az atletik görünürsün.",
+    "f": "ÇÖZÜM :",
+    "x": "Küçük bir kalori açığı, yeterli protein ve düzenli antrenman. Calyra uygulaması kaloriyi ve proteini tek fotoğraftan gösterir.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7676643022968425735/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      782,
+      1240,
+      150
+     ],
+     "taille": 150,
+     "police": "gelasio"
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b1",
+     "box": [
+      226,
+      982,
+      1080,
+      135
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b2",
+     "box": [
+      226,
+      1153,
+      1080,
+      135
+     ]
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "police": "bebas",
+     "align": "gauche",
+     "couleur": "#01BD62",
+     "taille": 118,
+     "lignes": 1,
+     "box": [
+      180,
+      1298,
+      640,
+      108
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "x",
+     "box": [
+      201,
+      1418,
+      1120,
+      140
+     ]
+    }
+   ],
+   "en": {
+    "t": "Bad Haircut",
+    "b1": "Can make your face look wider, longer, or less balanced.",
+    "b2": "Hides your strongest facial features instead of enhancing them.",
+    "f": "FIX :",
+    "x": "Choose a haircut that matches your face shape and hair type."
+   },
+   "sr": {
+    "t": "Loša frizura",
+    "b1": "Lice može da izgleda šire, duže ili neusklađeno.",
+    "b2": "Skriva tvoje najlepše crte lica umesto da ih ističe.",
+    "f": "REŠENJE :",
+    "x": "Izaberi frizuru koja odgovara obliku lica i tipu kose."
+   },
+   "hu": {
+    "t": "Rossz frizura",
+    "b1": "Az arcod szélesebbnek, hosszabbnak vagy aránytalannak tűnhet.",
+    "b2": "Elrejti a legjobb arcvonásaidat ahelyett, hogy kiemelné őket.",
+    "f": "MEGOLDÁS :",
+    "x": "Válassz az arcformádhoz és a hajtípusodhoz illő frizurát."
+   },
+   "it": {
+    "t": "Taglio sbagliato",
+    "b1": "Può far sembrare il viso più largo, più lungo o meno armonioso.",
+    "b2": "Nasconde i tuoi tratti migliori invece di valorizzarli.",
+    "f": "SOLUZIONE :",
+    "x": "Scegli un taglio adatto alla forma del viso e al tipo di capelli."
+   },
+   "ro": {
+    "t": "Tunsoare greșită",
+    "b1": "Fața poate părea mai lată, mai lungă sau mai puțin echilibrată.",
+    "b2": "Îți ascunde cele mai bune trăsături în loc să le scoată în evidență.",
+    "f": "SOLUȚIE :",
+    "x": "Alege o tunsoare potrivită formei feței și tipului de păr."
+   },
+   "de": {
+    "t": "Falscher Haarschnitt",
+    "b1": "Dein Gesicht kann breiter, länger oder unausgewogen wirken.",
+    "b2": "Versteckt deine stärksten Gesichtszüge, statt sie zu betonen.",
+    "f": "LÖSUNG :",
+    "x": "Wähle einen Haarschnitt, der zu Gesichtsform und Haartyp passt."
+   },
+   "tr": {
+    "t": "Kötü Saç Kesimi",
+    "b1": "Yüzünü daha geniş, daha uzun ya da orantısız gösterebilir.",
+    "b2": "En güçlü yüz hatlarını öne çıkarmak yerine gizler.",
+    "f": "ÇÖZÜM :",
+    "x": "Yüz şekline ve saç tipine uygun bir kesim seç."
+   }
+  },
+  {
+   "image": "images/source/7676643022968425735/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      782,
+      1240,
+      150
+     ],
+     "taille": 150,
+     "police": "gelasio"
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b1",
+     "box": [
+      226,
+      982,
+      1080,
+      135
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b2",
+     "box": [
+      226,
+      1153,
+      1080,
+      135
+     ]
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "police": "bebas",
+     "align": "gauche",
+     "couleur": "#01BD62",
+     "taille": 118,
+     "lignes": 1,
+     "box": [
+      180,
+      1298,
+      640,
+      108
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "x",
+     "box": [
+      201,
+      1418,
+      1120,
+      140
+     ]
+    }
+   ],
+   "en": {
+    "t": "Poor Dental Hygiene",
+    "b1": "Stains and buildup can make your smile less attractive.",
+    "b2": "Bad breath can also negatively affect your overall impression.",
+    "f": "FIX :",
+    "x": "Brush twice daily, floss regularly, and maintain dental care."
+   },
+   "sr": {
+    "t": "Loša higijena zuba",
+    "b1": "Mrlje i kamenac čine osmeh manje privlačnim.",
+    "b2": "Loš zadah takođe kvari utisak koji ostavljaš.",
+    "f": "REŠENJE :",
+    "x": "Peri zube dva puta dnevno, koristi konac i redovno brini o zubima."
+   },
+   "hu": {
+    "t": "Rossz szájhigiénia",
+    "b1": "Az elszíneződés és a lerakódás rontja a mosolyodat.",
+    "b2": "A rossz lehelet is rontja az összbenyomást.",
+    "f": "MEGOLDÁS :",
+    "x": "Moss fogat naponta kétszer, fogselyemezz, és járj rendszeresen fogászatra."
+   },
+   "it": {
+    "t": "Igiene dentale scarsa",
+    "b1": "Macchie e placca rendono il sorriso meno attraente.",
+    "b2": "Anche l'alito cattivo peggiora l'impressione che dai.",
+    "f": "SOLUZIONE :",
+    "x": "Lava i denti due volte al giorno, usa il filo e cura i denti con costanza."
+   },
+   "ro": {
+    "t": "Igienă dentară precară",
+    "b1": "Petele și depunerile îți fac zâmbetul mai puțin atrăgător.",
+    "b2": "Respirația urât mirositoare strică și ea impresia generală.",
+    "f": "SOLUȚIE :",
+    "x": "Spală-te pe dinți de două ori pe zi, folosește ața dentară și ai grijă de ei."
+   },
+   "de": {
+    "t": "Schlechte Zahnpflege",
+    "b1": "Verfärbungen und Beläge machen dein Lächeln weniger attraktiv.",
+    "b2": "Auch Mundgeruch verschlechtert deinen Gesamteindruck.",
+    "f": "LÖSUNG :",
+    "x": "Putz zweimal täglich, nutze Zahnseide und pflege deine Zähne regelmäßig."
+   },
+   "tr": {
+    "t": "Kötü Diş Bakımı",
+    "b1": "Lekeler ve birikintiler gülüşünü daha az çekici yapar.",
+    "b2": "Ağız kokusu da genel izlenimini olumsuz etkiler.",
+    "f": "ÇÖZÜM :",
+    "x": "Günde iki kez fırçala, düzenli diş ipi kullan ve diş bakımını aksatma."
+   }
+  },
+  {
+   "image": "images/source/7676643022968425735/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      782,
+      1240,
+      150
+     ],
+     "taille": 150,
+     "police": "gelasio"
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b1",
+     "box": [
+      226,
+      982,
+      1080,
+      135
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "b2",
+     "box": [
+      226,
+      1153,
+      1080,
+      135
+     ]
+    },
+    {
+     "id": "f",
+     "type": "texte",
+     "police": "bebas",
+     "align": "gauche",
+     "couleur": "#01BD62",
+     "taille": 118,
+     "lignes": 1,
+     "box": [
+      180,
+      1298,
+      640,
+      108
+     ]
+    },
+    {
+     "type": "texte",
+     "police": "questrial",
+     "align": "gauche",
+     "taille": 52,
+     "espace": 2.5,
+     "gras": 1.6,
+     "interligne": 1.3,
+     "ancre": "haut",
+     "id": "x",
+     "box": [
+      201,
+      1418,
+      1120,
+      140
+     ]
+    }
+   ],
+   "en": {
+    "t": "Poor Sleep",
+    "b1": "Makes your eyes look tired and your face less fresh.",
+    "b2": "Can increase facial puffiness and reduce overall sharpness.",
+    "f": "FIX :",
+    "x": "Get 7–9 hours of quality sleep and keep a consistent sleep schedule."
+   },
+   "sr": {
+    "t": "Loš san",
+    "b1": "Oči izgledaju umorno, a lice manje sveže.",
+    "b2": "Lice može biti natečenije i manje oštro.",
+    "f": "REŠENJE :",
+    "x": "Spavaj kvalitetno 7–9 sati i drži se stalnog rasporeda spavanja."
+   },
+   "hu": {
+    "t": "Kevés alvás",
+    "b1": "Fáradtnak tűnik a szemed, és kevésbé friss az arcod.",
+    "b2": "Duzzadtabbá és kevésbé élessé teheti az arcot.",
+    "f": "MEGOLDÁS :",
+    "x": "Aludj 7–9 órát jó minőségben, és tarts állandó alvásrendet."
+   },
+   "it": {
+    "t": "Sonno scarso",
+    "b1": "Gli occhi sembrano stanchi e il viso meno fresco.",
+    "b2": "Può gonfiare il viso e togliere definizione.",
+    "f": "SOLUZIONE :",
+    "x": "Dormi 7–9 ore di sonno di qualità e mantieni orari regolari."
+   },
+   "ro": {
+    "t": "Somn prost",
+    "b1": "Ochii par obosiți, iar fața mai puțin proaspătă.",
+    "b2": "Fața poate fi mai umflată și mai puțin definită.",
+    "f": "SOLUȚIE :",
+    "x": "Dormi 7–9 ore de somn bun și păstrează un program constant."
+   },
+   "de": {
+    "t": "Schlechter Schlaf",
+    "b1": "Deine Augen wirken müde und dein Gesicht weniger frisch.",
+    "b2": "Kann das Gesicht aufgedunsener und weniger markant machen.",
+    "f": "LÖSUNG :",
+    "x": "Schlaf 7–9 Stunden gut und halte feste Schlafenszeiten ein."
+   },
+   "tr": {
+    "t": "Kötü Uyku",
+    "b1": "Gözlerin yorgun, yüzün daha az dinç görünür.",
+    "b2": "Yüzde şişkinliği artırıp keskinliği azaltabilir.",
+    "f": "ÇÖZÜM :",
+    "x": "7–9 saat kaliteli uyu ve düzenli bir uyku saatin olsun."
+   }
+  }
+ ]
+}

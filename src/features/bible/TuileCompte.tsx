@@ -42,7 +42,7 @@ export interface ActionsTuile {
   onCompteModele?: (c: CompteBible) => void;
 }
 
-export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage, podzValide, source, modeleDe, selectionne, onSelectionner }: {
+export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage, podzValide, source, modeleDe, podzImport, selectionne, onSelectionner }: {
   c: CompteBible; aussi?: boolean; actions: ActionsTuile; occupe?: boolean;
   /** Cochée pour les actions groupées ; absente (`onSelectionner` non donné) : pas de case. */
   selectionne?: boolean;
@@ -57,6 +57,8 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
   source?: SourceDuCompte | null;
   /** Les podz dont ce compte est un compte modèle (leurs noms). */
   modeleDe?: string[];
+  /** 0996 : le label ne fait que du podz ; « Importer » fait du compte un compte modèle de ce podz (son nom). */
+  podzImport?: string | null;
 }) {
   const [edition, setEdition] = React.useState(false);
   const [note, setNote] = React.useState(c.note_import ?? "");
@@ -80,7 +82,15 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
   const principale = c.supprime_at
     ? <Principale icone={RotateCcw} libelle="Restaurer" onClick={() => actions.onRestaurer(c)} />
     : podzValide ? null
-    : pret ? <Principale icone={Rocket} libelle="Importer" fort onClick={() => actions.onImporter(c)} />
+    : pret ? (
+      <Principale
+        icone={Rocket}
+        libelle="Importer"
+        fort
+        titre={podzImport ? `Label 100 % podz : le compte devient un compte modèle du podz « ${podzImport} ». Rien n'est importé.` : undefined}
+        onClick={() => actions.onImporter(c)}
+      />
+    )
     : !dansBatch ? <Principale icone={ArrowRight} libelle="Prochain batch" onClick={() => actions.onEtape(c, "prochain_batch")} />
     : null;
   const menu: (EntreeMenu | false)[] = c.supprime_at
@@ -201,10 +211,11 @@ function texteErreur(erreur: string | null | undefined, post: boolean): string {
   return erreur;
 }
 
-function Principale({ icone: Icone, libelle, onClick, fort }: { icone: typeof Tags; libelle: string; onClick: () => void; fort?: boolean }) {
+function Principale({ icone: Icone, libelle, onClick, fort, titre }: { icone: typeof Tags; libelle: string; onClick: () => void; fort?: boolean; titre?: string }) {
   return (
     <button
       type="button"
+      title={titre}
       onClick={onClick}
       className={cn(
         "inline-flex h-7 w-full items-center justify-center gap-1 rounded-lg border text-[11px] font-medium transition",

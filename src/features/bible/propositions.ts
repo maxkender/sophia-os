@@ -36,16 +36,17 @@ export async function lirePropositions(): Promise<Proposition[]> {
 /**
  * La proposition devient un compte de la Bible, à l'étape demandée. Rend l'id du compte (pour ses miniatures).
  * `carte` absent : sous le label que l'agent proposait (un concept arrive sans label). `carte` donné : c'est le bloc
- * que l'admin a choisi (`null` : sans label), 0768.
+ * que l'admin a choisi (`null` : sans label), 0768. 7/12 (Max, 0997) : « À importer » arrive TOUJOURS sans label,
+ * et avec les miniatures déjà copiées de ses posts d'exemple : `miniatures` vaut « ok », rien à relever.
  */
-export async function passerDansLaBible(id: string, etape: EtapeManuelle, carte?: { id: string } | null): Promise<{ bibleId: string; handle: string; deja: boolean }> {
+export async function passerDansLaBible(id: string, etape: EtapeManuelle, carte?: { id: string } | null): Promise<{ bibleId: string; handle: string; deja: boolean; miniatures: string }> {
   const { data, error } = await supabase.rpc(
     "sources_candidats_vers_bible",
     carte === undefined ? { p_id: id, p_etape: etape } : { p_id: id, p_etape: etape, p_carte: carte?.id ?? null, p_choisir: true },
   );
   if (error) throw new Error(error.message);
-  const r = (data ?? {}) as { bible_id?: string; handle?: string; deja?: boolean };
-  return { bibleId: r.bible_id ?? "", handle: r.handle ?? "", deja: Boolean(r.deja) };
+  const r = (data ?? {}) as { bible_id?: string; handle?: string; deja?: boolean; miniatures?: string };
+  return { bibleId: r.bible_id ?? "", handle: r.handle ?? "", deja: Boolean(r.deja), miniatures: r.miniatures ?? "a_faire" };
 }
 
 /** Un vrai lien de post TikTok (comme `estLienPost` côté fonction). */

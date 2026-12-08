@@ -17,7 +17,8 @@
  *
  * Décision du 2026-10-13 (l'angle avait été retiré le 2026-10-08) :
  *  - placement seulement : la pertinence (le contenu entre-t-il dans la réserve
- *    de l'application ?) ne lit pas l'angle ;
+ *    de l'application ?) ne lit pas l'angle. REVU le 2026-12-07 (Max) : la
+ *    pertinence lit l'angle actif, voir `blocConsignePertinence` ;
  *  - toutes les applications, Sophia comprise ;
  *  - l'angle est celui du label du CONTENU (le cache des decks est par contenu ×
  *    langue × application, partagé entre comptes) ;
@@ -158,6 +159,30 @@ Cette consigne oriente le FOND de la slide ${nomApplication} : ce qu'elle met en
 Elle ne remplace aucune règle de forme (langue, longueur, préfixe, casse, ton,
 façon de mentionner ${nomApplication}). Les 3 variantes la suivent, chacune à sa
 façon. N'en recopie aucune formule telle quelle : tes variantes sont en ${langue}.`;
+}
+
+/**
+ * 7/12 (Max) : la pertinence lit aussi l'angle ACTIF du label, pour TOUTES les
+ * applications. Le prompt de pertinence d'une application est générique (« Sophia
+ * est une app de culture générale… notes basses : argent, productivité ») : sans
+ * l'angle, tout un label pensé pour un autre sujet (RH : entretiens, CV, premier
+ * CDI) était noté 10 à 25 et rejeté à l'import, alors que son angle dit justement
+ * comment y amener l'application. Essai à blanc sur 28 posts de @bonplancdi (RH) :
+ * pertinence moyenne 23 → 67, et les sujets que l'angle ne couvre pas (primes,
+ * télétravail) restent bas.
+ *
+ * Bloc ajouté APRÈS le prompt de pertinence de l'application. Chaîne VIDE quand
+ * l'angle est vide : le prompt ne bouge alors pas d'un octet.
+ */
+export function blocConsignePertinence(angle: string | null | undefined, nomApplication: string): string {
+  const consigne = normaliserAngle(angle);
+  if (!consigne) return "";
+  return `
+
+Ce post est destiné à un label où ${nomApplication} se glisse sous cet angle :
+${consigne}
+
+Juge la pertinence AU REGARD DE CET ANGLE : si l'angle permet d'amener ${nomApplication} naturellement dans ce post, la note doit être haute, même si le sujet n'est pas le cœur de ${nomApplication}.`;
 }
 
 /** Mots d'un texte, sans casse, sans accents ni ponctuation. */

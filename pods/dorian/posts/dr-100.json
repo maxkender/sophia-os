@@ -1,0 +1,191 @@
+{
+ "id": "dr-100",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7699996073984658709",
+  "vues": 70400,
+  "publie_le": "2026-10-23",
+  "accroche": "5 dumb mistakes people make when learning mathematics"
+ },
+ "titre": {
+  "en": "5 dumb mistakes people make when learning mathematics",
+  "it": "5 errori stupidi che si fanno studiando matematica",
+  "tr": "matematik öğrenirken yapılan 5 aptalca hata",
+  "pt-BR": "5 erros bobos de quem estuda matemática"
+ },
+ "legendes": {
+  "en": "#math #smarttok #college #studytips",
+  "it": "#matematica #studio #scuola #consigli",
+  "tr": "#matematik #ders #okul #tavsiye",
+  "pt-BR": "#matemática #estudos #dicasdeestudo #vestibular"
+ },
+ "musique": {
+  "titre": "original sound - ale",
+  "url": "https://www.tiktok.com/music/original-sound-7644418890860202765"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 5 dumb mistakes people make when learning mathematics », 70,4 k vues, 23/10) : même accroche, ses cinq erreurs réécrites ; sa slide d'appli (dernière) devient l'item Sophia au milieu (4e sur 6), angle « tips » (« Knowing more »). Images Seedream. En, it, tr, pt-BR.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 dumb mistakes people make when learning mathematics",
+    "image": "images/cerveau-25.jpg",
+    "legende": "(avoid them)"
+   },
+   "it": {
+    "titre": "5 errori stupidi che si fanno studiando matematica",
+    "image": "images/cerveau-29.jpg",
+    "legende": "(evitali)"
+   },
+   "tr": {
+    "titre": "matematik öğrenirken yapılan 5 aptalca hata",
+    "image": "images/cerveau-31.jpg",
+    "legende": "(bunlardan kaçın)"
+   },
+   "pt-BR": {
+    "titre": "5 erros bobos de quem estuda matemática",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(evita eles)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Solving the same problem set",
+    "texte": "ten questions with the same formula and you think you've mastered it. then a question needs a different formula and you're lost. learn when to use each one, not just how. mix them up",
+    "image": "images/roue-hamster.jpg"
+   },
+   "it": {
+    "titre": "Rifare sempre gli stessi esercizi",
+    "texte": "dieci esercizi con la stessa formula e pensi di averla capita. poi ne arriva uno che vuole un'altra formula e sei perso. impara quando usare ognuna, non solo come. mescolali",
+    "image": "images/roue-hamster.jpg"
+   },
+   "tr": {
+    "titre": "Hep aynı soruları çözmek",
+    "texte": "aynı formülle on soru çözüp konuyu bitirdiğini sanırsın. sonra farklı formül isteyen bir soru gelir ve kaybolursun. her formülün ne zaman kullanılacağını öğren, sadece nasıl değil. soruları karıştır",
+    "image": "images/roue-hamster.jpg"
+   },
+   "pt-BR": {
+    "titre": "Resolver sempre a mesma lista",
+    "texte": "dez questões com a mesma fórmula e você acha que dominou. aí vem uma que pede outra fórmula e você se perde. aprende quando usar cada uma, não só como. mistura as questões",
+    "image": "images/roue-hamster.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Treating mistakes like personal failures",
+    "texte": "a wrong answer doesn't mean you're bad at maths. it shows you exactly what you haven't understood yet. that's the most useful information you'll get all day",
+    "image": "images/tete-mains.jpg"
+   },
+   "it": {
+    "titre": "Prendere gli errori come fallimenti",
+    "texte": "una risposta sbagliata non vuol dire che sei negato in matematica. ti mostra esattamente cosa non hai ancora capito. è l'informazione più utile della giornata",
+    "image": "images/tete-mains.jpg"
+   },
+   "tr": {
+    "titre": "Hataları kişisel başarısızlık saymak",
+    "texte": "yanlış bir cevap matematikte kötü olduğun anlamına gelmez. henüz neyi anlamadığını tam olarak gösterir. günün en işe yarar bilgisi budur",
+    "image": "images/tete-mains.jpg"
+   },
+   "pt-BR": {
+    "titre": "Levar o erro pro lado pessoal",
+    "texte": "errar não quer dizer que você é ruim em matemática. mostra exatamente o que você ainda não entendeu. é a informação mais útil do seu dia",
+    "image": "images/tete-mains.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Memorising without understanding",
+    "texte": "yes, the area of a circle is πr². but why r squared? if you don't know where a formula comes from, you're stuck the moment a question looks slightly different",
+    "image": "images/statue-visage.jpg"
+   },
+   "it": {
+    "titre": "Memorizzare senza capire",
+    "texte": "sì, l'area del cerchio è πr². ma perché r al quadrato? se non sai da dove viene una formula, ti blocchi appena l'esercizio cambia un po'",
+    "image": "images/statue-visage.jpg"
+   },
+   "tr": {
+    "titre": "Anlamadan ezberlemek",
+    "texte": "evet, dairenin alanı πr². ama neden r'nin karesi? bir formülün nereden geldiğini bilmezsen, soru biraz farklı görünür görünmez takılırsın",
+    "image": "images/statue-visage.jpg"
+   },
+   "pt-BR": {
+    "titre": "Decorar sem entender",
+    "texte": "sim, a área do círculo é πr². mas por que r ao quadrado? se você não sabe de onde vem a fórmula, trava assim que a questão muda um pouquinho",
+    "image": "images/statue-visage.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "maths gets easier when you know why it was invented. there's no magic trick, but a few short courses on the general knowledge app sophia can help",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Saperne di più",
+    "texte": "la matematica diventa più facile quando sai perché è stata inventata. non c'è un trucco magico, ma qualche corso breve sull'app di cultura generale sophia può aiutare",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Daha çok bilmek",
+    "texte": "matematiğin neden icat edildiğini bilince işin kolaylaşıyor. sihirli bir yolu yok, ama genel kültür uygulaması sophia'daki birkaç kısa ders yardımcı olabilir",
+    "telephone": "cours"
+   },
+   "pt-BR": {
+    "titre": "Saber mais",
+    "texte": "a matemática fica mais fácil quando você sabe por que ela foi inventada. não tem truque mágico, mas uns cursos curtos no app de cultura geral sophia podem ajudar",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Looking at the solution too early",
+    "texte": "you stare at a hard question for six seconds, then check the answer. give yourself time to struggle. even if you get it wrong, trying teaches you more than reading the solution",
+    "image": "images/feuille-cachee.jpg"
+   },
+   "it": {
+    "titre": "Guardare la soluzione troppo presto",
+    "texte": "fissi un esercizio difficile per sei secondi, poi guardi la soluzione. datti il tempo di faticare. anche se sbagli, provarci ti insegna più che leggere la soluzione",
+    "image": "images/feuille-cachee.jpg"
+   },
+   "tr": {
+    "titre": "Çözüme fazla erken bakmak",
+    "texte": "zor bir soruya altı saniye bakıp hemen cevaba bakıyorsun. kendine uğraşacak zaman ver. yanlış bile yapsan, denemek çözümü okumaktan daha çok şey öğretir",
+    "image": "images/feuille-cachee.jpg"
+   },
+   "pt-BR": {
+    "titre": "Olhar a resposta cedo demais",
+    "texte": "você encara uma questão difícil por seis segundos e já vai na resposta. se dá tempo pra apanhar. mesmo errando, tentar ensina mais do que ler a solução",
+    "image": "images/feuille-cachee.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Skipping the basics",
+    "texte": "trying to learn calculus while fractions still bully you isn't the smart choice. maths builds on itself. go back and fix the gaps. it's not embarrassing",
+    "image": "images/premieres-marches.jpg"
+   },
+   "it": {
+    "titre": "Saltare le basi",
+    "texte": "studiare l'analisi mentre le frazioni ti mettono ancora in crisi non è una scelta furba. la matematica si costruisce su se stessa. torna indietro e chiudi i buchi. non è una vergogna",
+    "image": "images/premieres-marches.jpg"
+   },
+   "tr": {
+    "titre": "Temelleri atlamak",
+    "texte": "kesirler hâlâ seni zorlarken türev öğrenmeye çalışmak akıllıca değil. matematik üst üste kurulur. geri dön ve boşlukları kapat. bunda utanılacak bir şey yok",
+    "image": "images/premieres-marches.jpg"
+   },
+   "pt-BR": {
+    "titre": "Pular o básico",
+    "texte": "tentar aprender cálculo enquanto fração ainda te humilha não é a escolha esperta. a matemática se constrói em cima dela mesma. volta e tapa os buracos. não é vergonha nenhuma",
+    "image": "images/premieres-marches.jpg"
+   }
+  }
+ ]
+}

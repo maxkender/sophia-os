@@ -21,7 +21,8 @@
      "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
      "texte": "HABILIDADES\nMENTALES QUE\nAPRENDES EN 1 DÍA",
      "police": "Anton",
-     "interligne": 1.0119
+     "interligne": 1.0929,
+     "largeur": 1010
     }
    },
    "images": {
@@ -116,7 +117,8 @@
      "fr": "LIS UNE PARTITION",
      "texte": "LEE\n{{#2444d4|PARTITURAS}}",
      "police": "Anton",
-     "interligne": 1.0221
+     "interligne": 1.0221,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -251,7 +253,8 @@
      "fr": "CONSTRUIS UN PALAIS MENTAL",
      "texte": "CONSTRUYE UN\n{{#248c24|PALACIO MENTAL}}",
      "police": "Anton",
-     "interligne": 1.0223
+     "interligne": 1.0223,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -386,7 +389,8 @@
      "fr": "APPRENDS UN TRUC NOUVEAU",
      "texte": "APRENDE\n{{#248c24|ALGO NUEVO}}",
      "police": "Anton",
-     "interligne": 0.9585
+     "interligne": 0.9585,
+     "largeur": 1010
     },
     "T3": {
      "en": [
@@ -483,7 +487,8 @@
      "fr": "APPRENDS À LIRE LE GREC",
      "texte": "APRENDE A LEER\n{{#2444d4|GRIEGO}}",
      "police": "Anton",
-     "interligne": 1.0249
+     "interligne": 1.0249,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -627,7 +632,8 @@
      "fr": "TROUVE L'ÉTOILE POLAIRE",
      "texte": "ENCUENTRA LA\n{{#ec1c0c|ESTRELLA POLAR}}",
      "police": "Anton",
-     "interligne": 1.0259
+     "interligne": 1.0259,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -762,7 +768,8 @@
      "fr": "RÉSOUS UN SUDOKU",
      "texte": "RESUELVE\n{{#ec1c0c|SUDOKUS}}",
      "police": "Anton",
-     "interligne": 1.0319
+     "interligne": 1.0319,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -895,9 +902,10 @@
       "NUMBER"
      ],
      "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
-     "texte": "ELEVA AL CUADRADO\n{{#ec1c0c|CUALQUIER NÚMERO}}",
+     "texte": "CALCULA\n{{#ec1c0c|CUADRADOS}}",
      "police": "Anton",
-     "interligne": 1.0188
+     "interligne": 1.0188,
+     "largeur": 1010
     },
     "T2": {
      "en": [

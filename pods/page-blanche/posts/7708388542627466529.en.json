@@ -21,7 +21,8 @@
      "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
      "texte": "BRAIN SKILLS\nYOU CAN LEARN\nIN A DAY",
      "police": "Anton",
-     "interligne": 1.0119
+     "interligne": 1.0119,
+     "largeur": 1010
     }
    },
    "images": {
@@ -116,7 +117,8 @@
      "fr": "LIS UNE PARTITION",
      "texte": "READ\n{{#2444d4|SHEET MUSIC}}",
      "police": "Anton",
-     "interligne": 1.0221
+     "interligne": 1.0221,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -251,7 +253,8 @@
      "fr": "CONSTRUIS UN PALAIS MENTAL",
      "texte": "BUILD A\n{{#248c24|MEMORY PALACE}}",
      "police": "Anton",
-     "interligne": 1.0223
+     "interligne": 1.0223,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -386,7 +389,8 @@
      "fr": "APPRENDS UN TRUC NOUVEAU",
      "texte": "LEARN\n{{#248c24|SOMETHING NEW}}",
      "police": "Anton",
-     "interligne": 0.9585
+     "interligne": 0.9585,
+     "largeur": 1010
     },
     "T3": {
      "en": [
@@ -483,7 +487,8 @@
      "fr": "APPRENDS À LIRE LE GREC",
      "texte": "LEARN TO READ\n{{#2444d4|GREEK}}",
      "police": "Anton",
-     "interligne": 1.0249
+     "interligne": 1.0249,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -627,7 +632,8 @@
      "fr": "TROUVE L'ÉTOILE POLAIRE",
      "texte": "FIND THE\n{{#ec1c0c|NORTH STAR}}",
      "police": "Anton",
-     "interligne": 1.0259
+     "interligne": 1.0259,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -762,7 +768,8 @@
      "fr": "RÉSOUS UN SUDOKU",
      "texte": "SOLVE\n{{#ec1c0c|SUDOKU}}",
      "police": "Anton",
-     "interligne": 1.0319
+     "interligne": 1.0319,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -897,7 +904,8 @@
      "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
      "texte": "SQUARE ANY\n{{#ec1c0c|NUMBER}}",
      "police": "Anton",
-     "interligne": 1.0188
+     "interligne": 1.0188,
+     "largeur": 1010
     },
     "T2": {
      "en": [

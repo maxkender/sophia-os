@@ -21,7 +21,8 @@
      "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
      "texte": "BİR GÜNDE\nÖĞRENEBİLECEĞİN\nBEYİN BECERİSİ",
      "police": "Anton",
-     "interligne": 1.0119
+     "interligne": 1.1333,
+     "largeur": 1010
     }
    },
    "images": {
@@ -116,7 +117,8 @@
      "fr": "LIS UNE PARTITION",
      "texte": "{{#2444d4|NOTA}} OKUMAYI\nÖĞREN",
      "police": "Anton",
-     "interligne": 1.0221
+     "interligne": 1.1447,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -251,7 +253,8 @@
      "fr": "CONSTRUIS UN PALAIS MENTAL",
      "texte": "{{#248c24|HAFIZA SARAYI}}\nKUR",
      "police": "Anton",
-     "interligne": 1.0223
+     "interligne": 1.0223,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -384,9 +387,10 @@
       "BOOKS"
      ],
      "fr": "APPRENDS UN TRUC NOUVEAU",
-     "texte": "{{#248c24|YENİ BİR ŞEY}}\nÖĞREN",
+     "texte": "HER GÜN\n{{#248c24|YENİ BİR ŞEY}}",
      "police": "Anton",
-     "interligne": 0.9585
+     "interligne": 1.0735,
+     "largeur": 1010
     },
     "T3": {
      "en": [
@@ -483,7 +487,8 @@
      "fr": "APPRENDS À LIRE LE GREC",
      "texte": "{{#2444d4|YUNANCA}}\nOKUMAYI ÖĞREN",
      "police": "Anton",
-     "interligne": 1.0249
+     "interligne": 1.1479,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -627,7 +632,8 @@
      "fr": "TROUVE L'ÉTOILE POLAIRE",
      "texte": "{{#ec1c0c|KUTUP YILDIZINI}}\nBUL",
      "police": "Anton",
-     "interligne": 1.0259
+     "interligne": 1.0259,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -762,7 +768,8 @@
      "fr": "RÉSOUS UN SUDOKU",
      "texte": "{{#ec1c0c|SUDOKU}}\nÇÖZ",
      "police": "Anton",
-     "interligne": 1.0319
+     "interligne": 1.1557,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -897,7 +904,8 @@
      "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
      "texte": "{{#ec1c0c|HER SAYININ}}\nKARESİNİ AL",
      "police": "Anton",
-     "interligne": 1.0188
+     "interligne": 1.141,
+     "largeur": 1010
     },
     "T2": {
      "en": [

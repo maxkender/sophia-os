@@ -9,7 +9,7 @@
      ],
      "fr": "10/10",
      "texte": "10/10",
-     "police": "Fira XC Black",
+     "police": "Anton",
      "couleur": "#1d74e3"
     },
     "T2": {
@@ -21,7 +21,8 @@
      "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
      "texte": "ΔΕΞΙΟΤΗΤΕΣ ΜΥΑΛΟΥ\nΠΟΥ ΜΑΘΑΙΝΕΙΣ\nΣΕ ΜΙΑ ΜΕΡΑ",
      "police": "Fira XC Black",
-     "interligne": 1.0788
+     "interligne": 1.0788,
+     "largeur": 1010
     }
    },
    "images": {
@@ -116,7 +117,8 @@
      "fr": "LIS UNE PARTITION",
      "texte": "ΔΙΑΒΑΣΕ\n{{#2444d4|ΠΑΡΤΙΤΟΥΡΕΣ}}",
      "police": "Fira XC Black",
-     "interligne": 1.0647
+     "interligne": 1.0647,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -251,7 +253,8 @@
      "fr": "CONSTRUIS UN PALAIS MENTAL",
      "texte": "ΧΤΙΣΕ ΕΝΑ\n{{#248c24|ΠΑΛΑΤΙ ΜΝΗΜΗΣ}}",
      "police": "Fira XC Black",
-     "interligne": 1.0411
+     "interligne": 1.0411,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -386,7 +389,8 @@
      "fr": "APPRENDS UN TRUC NOUVEAU",
      "texte": "ΜΑΘΕ\n{{#248c24|ΚΑΤΙ ΚΑΙΝΟΥΡΓΙΟ}}",
      "police": "Fira XC Black",
-     "interligne": 1.016
+     "interligne": 1.016,
+     "largeur": 1010
     },
     "T3": {
      "en": [
@@ -483,7 +487,8 @@
      "fr": "TROUVE L'ÉTOILE POLAIRE",
      "texte": "ΒΡΕΣ ΤΟΝ\n{{#ec1c0c|ΠΟΛΙΚΟ ΑΣΤΕΡΑ}}",
      "police": "Fira XC Black",
-     "interligne": 1.1135
+     "interligne": 1.1135,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -618,7 +623,8 @@
      "fr": "RÉSOUS UN SUDOKU",
      "texte": "ΛΥΣΕ\n{{#ec1c0c|ΣΟΥΝΤΟΚΟΥ}}",
      "police": "Fira XC Black",
-     "interligne": 1.1816
+     "interligne": 1.1816,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -751,9 +757,10 @@
       "NUMBER"
      ],
      "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
-     "texte": "ΒΡΕΣ ΤΟ ΤΕΤΡΑΓΩΝΟ\n{{#ec1c0c|ΚΑΘΕ ΑΡΙΘΜΟΥ}}",
+     "texte": "ΥΨΩΣΕ\n{{#ec1c0c|ΣΤΟ ΤΕΤΡΑΓΩΝΟ}}",
      "police": "Fira XC Black",
-     "interligne": 1.1089
+     "interligne": 1.1089,
+     "largeur": 1010
     },
     "T2": {
      "en": [

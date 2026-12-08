@@ -399,12 +399,12 @@ function dessinerBloc(
   const droite = e.boite.x + e.boite.l;
   // Largeur permise pour la ligne i à la taille t (alignement à gauche :
   // jusqu'au prochain obstacle à droite de CETTE ligne).
-  const titreCondense = Boolean(t.police);
+  const titreCondense = t.police === "Anton" || t.police === "Fira XC Black";
   const largeurPermise = (t: number, i: number) => {
     const base = premiereBase + i * t * ratioPas;
     if (alignement === "gauche") return bordDroit(e, geo, base - t * 0.8, base + t * 0.3) - e.boite.x;
     if (alignement === "droite") return uneLigne ? droite - 32 : largeurOrigine * 1.25;
-    if (titreCondense && !uneLigne) return Math.min(largeurOrigine * 1.25, 2 * Math.min(centre - 20, geo.largeur - 20 - centre));
+    if (titreCondense && !uneLigne) return 2 * Math.min(centre - 20, geo.largeur - 20 - centre);
     return uneLigne ? 2 * Math.min(centre - 32, geo.largeur - 32 - centre) : largeurOrigine * 1.25;
   };
 
@@ -434,7 +434,9 @@ function dessinerBloc(
         : alignement === "droite"
           ? e.boite.x + e.boite.l - largeurUtile
           : e.boite.x + e.boite.l / 2 - largeurUtile / 2;
-    const tropLarge = lignes.some((l, i) => largeurLigne(ctx, l) > es.largeurDe(i) + 1);
+    // Titre condensé : ses lignes sont imposées (« \n ») ; plutôt rétrécir que couper en plus.
+    const tropLarge =
+      lignes.some((l, i) => largeurLigne(ctx, l) > es.largeurDe(i) + 1) || (titreCondense && lignes.length > paras.length);
     if (bas <= limiteBasse(e, geo, largeurUtile, x0) && !tropLarge) {
       choix = { taille: es.taille, lignes };
       break;

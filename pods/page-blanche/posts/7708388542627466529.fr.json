@@ -21,7 +21,8 @@
      "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
      "texte": "SKILLS DE CERVEAU\nÀ APPRENDRE\nEN UN JOUR",
      "police": "Anton",
-     "interligne": 1.0119
+     "interligne": 1.0929,
+     "largeur": 1010
     }
    },
    "images": {
@@ -116,7 +117,8 @@
      "fr": "LIS UNE PARTITION",
      "texte": "LIS UNE\n{{#2444d4|PARTITION}}",
      "police": "Anton",
-     "interligne": 1.0221
+     "interligne": 1.0221,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -251,7 +253,8 @@
      "fr": "CONSTRUIS UN PALAIS MENTAL",
      "texte": "CONSTRUIS UN\n{{#248c24|PALAIS MENTAL}}",
      "police": "Anton",
-     "interligne": 1.0223
+     "interligne": 1.0223,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -386,7 +389,8 @@
      "fr": "APPRENDS UN TRUC NOUVEAU",
      "texte": "APPRENDS UN\n{{#248c24|TRUC NOUVEAU}}",
      "police": "Anton",
-     "interligne": 0.9585
+     "interligne": 0.9585,
+     "largeur": 1010
     },
     "T3": {
      "en": [
@@ -483,7 +487,8 @@
      "fr": "APPRENDS À LIRE LE GREC",
      "texte": "APPRENDS À LIRE\n{{#2444d4|LE GREC}}",
      "police": "Anton",
-     "interligne": 1.0249
+     "interligne": 1.0249,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -627,7 +632,8 @@
      "fr": "TROUVE L'ÉTOILE POLAIRE",
      "texte": "TROUVE L'ÉTOILE\n{{#ec1c0c|POLAIRE}}",
      "police": "Anton",
-     "interligne": 1.0259
+     "interligne": 1.0259,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -762,7 +768,8 @@
      "fr": "RÉSOUS UN SUDOKU",
      "texte": "RÉSOUS\n{{#ec1c0c|UN SUDOKU}}",
      "police": "Anton",
-     "interligne": 1.0319
+     "interligne": 1.0319,
+     "largeur": 1010
     },
     "T2": {
      "en": [
@@ -897,7 +904,8 @@
      "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
      "texte": "ÉLÈVE AU CARRÉ\n{{#ec1c0c|TOUT NOMBRE}}",
      "police": "Anton",
-     "interligne": 1.0188
+     "interligne": 1.0188,
+     "largeur": 1010
     },
     "T2": {
      "en": [

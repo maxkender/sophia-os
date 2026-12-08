@@ -2314,8 +2314,7 @@ async function messagesTraiter(db: Db) {
   if (error) throw new Error(error.message);
   const cartes = (data ?? []) as { id: string; poster_id: string; sources: SourceProbleme[] | null }[];
   if (!cartes.length) return { ok: true, traites: 0 };
-  const { data: faits } = await db.from("support_demandes").select("probleme_id").in("probleme_id", cartes.map((c) => c.id));
-  const deja = new Set((faits ?? []).map((f) => f.probleme_id as string));
+  const deja = await cartesDejaTraitees(db, cartes.map((c) => c.id));
   const resultats: { probleme: string; niveau: string; envoi: string }[] = [];
   for (const c of cartes) {
     if (deja.has(c.id) || resultats.length >= 15) continue;
@@ -2341,8 +2340,7 @@ async function stopsCartes(db: Db) {
   if (error) throw new Error(error.message);
   const cartes = (data ?? []) as { id: string; poster_id: string; sources: SourceProbleme[] | null }[];
   if (!cartes.length) return { ok: true, traites: 0 };
-  const { data: faits } = await db.from("support_demandes").select("probleme_id").in("probleme_id", cartes.map((c) => c.id));
-  const deja = new Set((faits ?? []).map((f) => f.probleme_id as string));
+  const deja = await cartesDejaTraitees(db, cartes.map((c) => c.id));
   const resultats: { probleme: string; niveau: string; envoi: string }[] = [];
   for (const c of cartes) {
     if (deja.has(c.id) || resultats.length >= 10) continue;
@@ -2350,6 +2348,23 @@ async function stopsCartes(db: Db) {
     if (res) resultats.push(res);
   }
   return { ok: true, traites: resultats.length, resultats };
+}
+
+/**
+ * 08/12 (audit) : les cartes déjà traitées. Le lien support_demandes.probleme_id ne suffit pas : il se perdait quand la
+ * carte rouvrait une demande déjà reliée, ou quand support_ajouter la fusionnait (lien de la carte précédente écrasé),
+ * et la carte était reprise à chaque passage, avec la même réponse au posteur. Chaque carte est donc notée (1004).
+ */
+async function cartesDejaTraitees(db: Db, ids: string[]): Promise<Set<string>> {
+  const [{ data: faits }, { data: notees }] = await Promise.all([
+    db.from("support_demandes").select("probleme_id").in("probleme_id", ids),
+    db.from("support_cartes_traitees").select("probleme_id").in("probleme_id", ids),
+  ]);
+  return new Set([...(faits ?? []), ...(notees ?? [])].map((f) => f.probleme_id as string));
+}
+
+async function carteTraitee(db: Db, carte: string, demande: string | null, issue: string) {
+  await db.from("support_cartes_traitees").upsert({ probleme_id: carte, demande_id: demande, issue: issue.slice(0, 300) }, { onConflict: "probleme_id", ignoreDuplicates: true });
 }
 
 /** Une carte (un message du posteur) traitée par le support comme un message reçu ; null si rien à traiter. */
@@ -2368,11 +2383,13 @@ async function traiterCarteMessage(
     // 13/11 (Max) : un simple accusé (« thank you », « ok », « I'll do it tonight ») : pas de demande, « vu » dans le fil.
     if (accuseReception(texte)) {
       await noterVu(db, c.poster_id, canal, texte, `probleme:${c.id}`);
+      await carteTraitee(db, c.id, null, "accuse");
       return null;
     }
     const rouverte = await rouvrirSiPasRegle(db, c.poster_id, texte, canal);
     if (rouverte) {
       await db.from("support_demandes").update({ probleme_id: c.id }).eq("id", rouverte.id).is("probleme_id", null);
+      await carteTraitee(db, c.id, rouverte.id, "rouverte");
       const envoi = await envoyerAuPosteur(db, c.poster_id, rouverte.reponse);
       return { probleme: c.id, niveau: "rouverte", envoi };
     }
@@ -2380,6 +2397,7 @@ async function traiterCarteMessage(
     const d = r.decision;
     if (d.categorie === "salutation") {
       await noterVu(db, c.poster_id, canal, texte, `probleme:${c.id}`);
+      await carteTraitee(db, c.id, null, "salutation");
       return null;
     }
     const parBot = d.niveau === "bot" && d.reponse !== TEXTE_ON_VERIFIE;
@@ -2398,8 +2416,10 @@ async function traiterCarteMessage(
         bot_decision: d.niveau, brouillon: parBot ? null : brouillonDe(r), escalader: !parBot,
       },
     });
+    const id = e ? null : (aj as { id: string })?.id ?? null;
+    // 08/12 (audit) : la réponse est partie ; la carte ne doit plus jamais être reprise, même si l'ajout a échoué.
+    await carteTraitee(db, c.id, id, e ? `support_ajouter : ${e.message}` : parBot ? "bot" : String(d.niveau ?? "?"));
     if (e) return { probleme: c.id, niveau: d.niveau, envoi: `support_ajouter : ${e.message}` };
-    const id = (aj as { id: string })?.id ?? null;
     if (id) {
       await db.from("support_demandes").update({
         probleme_id: c.id, niveau: parBot ? "bot" : d.niveau, risque: d.risque, action_faite: action, regle: r.regle_utilisee,

@@ -1,0 +1,273 @@
+{
+ "post_id": "original-069",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "dangerously charismatic"
+     ],
+     "fr": "10/10 habitudes pour avoir un charisme de dingue",
+     "texte": "ideje za spoj bez mobitela koje su [[stvarno zabavne]]"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "fr": "(édition niche)",
+     "texte": "(bez neugodne tišine)",
+     "alignement": "droite"
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_171390b5.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop skipping slides"
+     ],
+     "fr": "choisis-lui [[un livre]]",
+     "texte": "izaberite jedno drugome [[knjigu]]"
+    },
+    "T2": {
+     "en": [
+      "YOU! most people swipe through slideshows like",
+      "this and never read the actual text"
+     ],
+     "fr": "allez en librairie, séparez-vous : 20 min pour trouver [[LE livre]] fait pour l'autre",
+     "texte": "odite u knjižaru, razdvojite se i svatko ima 20 minuta da nađe [[savršenu knjigu]] za ono drugo"
+    },
+    "T3": {
+     "en": [
+      "skimming",
+      "everything trains",
+      "your brain to grab",
+      "the headline and",
+      "move on"
+     ],
+     "fr": "interdit de demander, faut deviner [[ce qui va lui plaire]], pas ce qui te plaît",
+     "texte": "bez hintova. mora biti [[ono što misliš da će se svidjeti drugome]], ne tvoj ukus"
+    },
+    "T4": {
+     "en": [
+      "if you're still reading this, your attention span is",
+      "better than most"
+     ],
+     "fr": "après, échangez au café d'à côté et [[lisez la première page à voix haute]]",
+     "texte": "onda se zamijenite u kafiću do i [[pročitajte prvu stranicu naglas]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop waiting to feel motivated"
+     ],
+     "fr": "arrête [[d'attendre la motivation]]",
+     "texte": "muzej, ali [[kao igra]]"
+    },
+    "T2": {
+     "en": [
+      "motivation comes",
+      "after starting, not",
+      "before"
+     ],
+     "fr": "la motivation vient en faisant, pas avant",
+     "texte": "izaberite jedno djelo i [[izmislite mu cijelu priču]]"
+    },
+    "T3": {
+     "en": [
+      "make yourself do just 10 minutes of the thing you're",
+      "avoiding. once you've crossed the initial resistance,",
+      "continuing is dramatically easier than starting from",
+      "zero."
+     ],
+     "fr": "force-toi à faire [[juste 10 minutes]] du truc que tu repousses. une fois le plus dur passé, continuer est mille fois plus facile que de partir de zéro.",
+     "texte": "tko su ti ljudi, što se upravo dogodilo, zašto takav izraz lica? svatko ispriča svoju verziju, pa pročitate natpis pored. [[tko je bio najbliže, bira sljedeće]]."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/7696836327026724128_1.jpg",
+      "boite": [
+       94,
+       388,
+       779,
+       542
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "eat the frog"
+     ],
+     "fr": "cuisinez [[à 2]]",
+     "texte": "kuhajte [[zajedno]]"
+    },
+    "T2": {
+     "en": [
+      "the hardest part of anything is just starting, so you",
+      "keep putting it off. do the hardest thing first."
+     ],
+     "fr": "choisissez une recette [[que vous avez jamais faite]], d'un pays inconnu si possible, et faites les courses ensemble.",
+     "texte": "izaberite recept [[koji nitko od vas nikad nije radio]], najbolje iz zemlje u kojoj niste bili, i zajedno kupite namirnice."
+    },
+    "T3": {
+     "en": [
+      "tell yourself you’ll only",
+      "do it for 5 minutes"
+     ],
+     "fr": "lisez la recette à voix haute, [[une étape chacun]]",
+     "texte": "čitajte recept naglas, [[svatko po jedan korak]]"
+    },
+    "T4": {
+     "en": [
+      "once you start, your",
+      "brain wants to finish, so",
+      "you usually keep going"
+     ],
+     "fr": "ça va sûrement un peu foirer, et franchement [[c'est ça le meilleur]]",
+     "texte": "vjerojatno će malo poći po zlu, i iskreno [[to je najbolji dio]]"
+    },
+    "T5": {
+     "en": [
+      "eat the frog"
+     ],
+     "fr": "(pas ça hein)",
+     "texte": "(bez žabe)"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "scrolling whenever you're bored"
+     ],
+     "fr": "scroller [[dès que tu t'ennuies]]",
+     "texte": "duga šetnja [[s pravim pitanjima]]"
+    },
+    "T2": {
+     "en": [
+      "you can lose 2–3 hours a day without even noticing,",
+      "then wonder why you have no time for the things you",
+      "care about"
+     ],
+     "fr": "tu perds facile [[2–3 h par jour sans t'en rendre compte]], puis tu te demandes pourquoi t'as [[jamais le temps]] pour [[ce qui compte]]",
+     "texte": "bez cilja, bez glazbe. naizmjence pitate ono što nikad ne dođe na red za večerom: [[čega se bojiš, što vrijedi ponoviti]]"
+    },
+    "T3": {
+     "en": [
+      "be deliberate with your",
+      "time."
+     ],
+     "fr": "[[reprends la main]] sur ton temps.",
+     "texte": "svatko donese [[jedno pitanje]]."
+    },
+    "T4": {
+     "en": [
+      "i personally use readup to",
+      "block tiktok until i read for",
+      "20 minutes, which keeps",
+      "me from mindlessly scrolling"
+     ],
+     "fr": "perso j'ai remplacé mon scroll du soir par [[5 min sur l'appli Sophia]], du coup je scrolle plus dans le vide",
+     "texte": "jedno uz drugo, [[duboke teme izađu puno lakše]] nego licem u lice. moje najbolje pitanje ovog tjedna došlo je s mobitela, za promjenu:"
+    },
+    "T5": {
+     "en": [
+      "your phone can wait until",
+      "you have done one thing",
+      "you meant to do."
+     ],
+     "fr": "ton tel peut bien attendre que t'aies fait [[un truc que t'avais prévu]].",
+     "texte": "mojih 5 min danas u [[aplikaciji Sophia]]: zašto je renesansa počela u italiji."
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "take cold showers"
+     ],
+     "fr": "pique-nique + [[jeu]]",
+     "texte": "piknik + [[kartaška igra]]"
+    },
+    "T2": {
+     "en": [
+      "I KNOW everyone says this, but it's true. every part of",
+      "you wants to get out, and you have to stay in anyway"
+     ],
+     "fr": "trouvez un coin au bord de l'eau, prenez vos snacks préférés et un jeu de cartes. [[qui perd saute à l'eau en premier]].",
+     "texte": "nađite mjesto uz vodu, ponesite grickalice koje oboje volite i jedan špil karata. [[tko izgubi, prvi skače u vodu]]."
+    },
+    "T3": {
+     "en": [
+      "cold water is proven",
+      "to raise your",
+      "dopamine for hours,",
+      "without the crash you",
+      "get from scrolling"
+     ],
+     "fr": "un jeu tout bête avec un gage bat n'importe quel plan : on rit, on se chambre, on [[oublie l'heure]]",
+     "texte": "jednostavna igra s ulogom pobjeđuje svaki plan: smijete se, zafrkavate, [[zaboravite na vrijeme]]"
+    },
+    "T4": {
+     "en": [
+      "it trains your brain to do the hard thing even when",
+      "everything in you says no"
+     ],
+     "fr": "vous vous souviendrez de [[cet aprèm]] bien plus que de n'importe quelle soirée canapé",
+     "texte": "[[to popodne]] pamtit ćete puno dulje od bilo koje večeri na kauču"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

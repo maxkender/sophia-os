@@ -1,0 +1,683 @@
+{
+ "id": "th-030",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7698401560526589197",
+  "vues": 292700,
+  "publie_le": "2026-10-19",
+  "accroche": "7 niche habits of superintelligent people (variante : quietly intelligent people)"
+ },
+ "titre": {
+  "en": "6 niche habits of quietly intelligent people",
+  "sr": "6 neobičnih navika tiho inteligentnih ljudi",
+  "hu": "a csendesen intelligens emberek 6 különös szokása",
+  "it": "6 abitudini di nicchia delle persone silenziosamente intelligenti",
+  "ro": "6 obiceiuri de nișă ale oamenilor discret inteligenți",
+  "de": "6 ungewöhnliche Gewohnheiten leise intelligenter Menschen",
+  "tr": "sessizce zeki insanların 6 niş alışkanlığı",
+  "lv": "6 nišas ieradumi klusi gudriem cilvēkiem",
+  "pt-BR": "6 hábitos de nicho de pessoas discretamente inteligentes",
+  "sk": "6 netypických zvykov ticho inteligentných ľudí",
+  "cs": "6 netypických zvyků tiše inteligentních lidí",
+  "hr": "6 neobičnih navika tiho inteligentnih ljudi",
+  "lt": "6 neįprasti tyliai protingų žmonių įpročiai",
+  "pl": "6 niszowych nawyków cicho inteligentnych ludzi",
+  "fr": "6 habitudes de niche des gens discrètement intelligents",
+  "es": "6 hábitos de nicho de las personas discretamente inteligentes",
+  "es-419": "6 hábitos de nicho de las personas discretamente inteligentes",
+  "fi": "6 erikoista tapaa hiljaisesti älykkäillä ihmisillä",
+  "sv": "6 nischade vanor hos tyst intelligenta människor"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "fr": "#développementpersonnel #habitudes #confianceensoi #apprendre #loisirs",
+  "es": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "es-419": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "fi": "#itsensäkehittäminen #tavat #henkilökohtainenkasvu #oppiminen #harrastukset",
+  "sv": "#personligutveckling #vanor #självutveckling #lärande #hobbies"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+ },
+ "notes": "Déclinaison G1 (boîte du 7/12) de th-011 « 6 niche habits of quietly intelligent people » (ro 4,2 k, sr 3,8 k) : le titre du parent mot pour mot dans chaque langue, d'autres habitudes, d'autres tableaux. Habitudes à nous, sans fait chiffré à sourcer. Artura en dernière habitude (« a museum alone »). 19 langues traduites à la main (7/12) : les 14 du palier et fr, es, es-419, fi, sv ouvertes ce jour.",
+ "oeuvres": {
+  "images/oeuvres/femme-lisant-corot.jpg": {
+   "musee": "The Met",
+   "id": "435991",
+   "titre": "A Woman Reading",
+   "artiste": "Camille Corot",
+   "date": "1869 and 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/435991"
+  },
+  "images/oeuvres/la-mare.jpg": {
+   "musee": "The Met",
+   "id": "459115",
+   "titre": "The Pond (La Mare)",
+   "artiste": "Théodore Rousseau",
+   "date": "1855",
+   "url": "https://www.metmuseum.org/art/collection/search/459115"
+  },
+  "images/oeuvres/lavoisier.jpg": {
+   "musee": "The Met",
+   "id": "436106",
+   "titre": "Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)",
+   "artiste": "Jacques Louis David",
+   "date": "1788",
+   "url": "https://www.metmuseum.org/art/collection/search/436106"
+  },
+  "images/oeuvres/venise-bacino.jpg": {
+   "musee": "The Met",
+   "id": "436596",
+   "titre": "Venice from the Bacino di San Marco",
+   "artiste": "Francesco Guardi",
+   "date": "ca. 1765–75",
+   "url": "https://www.metmuseum.org/art/collection/search/436596"
+  },
+  "images/oeuvres/eplucheuse-pommes.jpg": {
+   "musee": "The Met",
+   "id": "436934",
+   "titre": "Young Woman Peeling Apples",
+   "artiste": "Nicolaes Maes",
+   "date": "ca. 1655",
+   "url": "https://www.metmuseum.org/art/collection/search/436934"
+  },
+  "images/oeuvres/famille-monet.jpg": {
+   "musee": "The Met",
+   "id": "436965",
+   "titre": "The Monet Family in Their Garden at Argenteuil",
+   "artiste": "Edouard Manet",
+   "date": "1874",
+   "url": "https://www.metmuseum.org/art/collection/search/436965"
+  },
+  "images/oeuvres/servante-endormie.jpg": {
+   "musee": "The Met",
+   "id": "437878",
+   "titre": "A Maid Asleep",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1656–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437878"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/femme-lisant-corot.jpg",
+   "en": {
+    "titre": "6 niche habits of\nquietly intelligent people",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "6 neobičnih navika\ntiho inteligentnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a csendesen intelligens emberek\n6 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "6 abitudini di nicchia\ndelle persone silenziosamente intelligenti",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri de nișă\nale oamenilor discret inteligenți",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "6 ungewöhnliche Gewohnheiten\nleise intelligenter Menschen",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "sessizce zeki insanların\n6 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "6 nišas ieradumi\nklusi gudriem cilvēkiem",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "6 hábitos de nicho\nde pessoas discretamente inteligentes",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "6 netypických zvykov\nticho inteligentných ľudí",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "6 netypických zvyků\ntiše inteligentních lidí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "6 neobičnih navika\ntiho inteligentnih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "6 neįprasti tyliai protingų\nžmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "6 niszowych nawyków\ncicho inteligentnych ludzi",
+    "legende": "(skopiuj je)"
+   },
+   "fr": {
+    "titre": "6 habitudes de niche\ndes gens discrètement intelligents",
+    "legende": "(copie-les)"
+   },
+   "es": {
+    "titre": "6 hábitos de nicho\nde las personas discretamente inteligentes",
+    "legende": "(cópialos)"
+   },
+   "es-419": {
+    "titre": "6 hábitos de nicho\nde las personas discretamente inteligentes",
+    "legende": "(cópialos)"
+   },
+   "fi": {
+    "titre": "6 erikoista tapaa\nhiljaisesti älykkäillä ihmisillä",
+    "legende": "(kopioi ne)"
+   },
+   "sv": {
+    "titre": "6 nischade vanor\nhos tyst intelligenta människor",
+    "legende": "(kopiera dem)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/la-mare.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a notebook nobody sees",
+    "texte": "they keep notes only for themselves: ideas, questions, half-finished thoughts. nothing in it is written to be posted or liked."
+   },
+   "sr": {
+    "titre": "sveska koju niko ne vidi",
+    "texte": "vode beleške samo za sebe: ideje, pitanja, nedovršene misli. ništa u njoj nije napisano da bi se objavilo ili lajkovalo."
+   },
+   "hu": {
+    "titre": "egy füzet, amit senki sem lát",
+    "texte": "csak maguknak jegyzetelnek: ötleteket, kérdéseket, félkész gondolatokat. semmi sincs benne, amit posztolásra vagy lájkokra írtak volna."
+   },
+   "it": {
+    "titre": "un quaderno che nessuno vede",
+    "texte": "prendono appunti solo per sé: idee, domande, pensieri a metà. niente lì dentro è scritto per essere pubblicato o piaciuto."
+   },
+   "ro": {
+    "titre": "un caiet pe care nu-l vede nimeni",
+    "texte": "își țin notițe doar pentru ei: idei, întrebări, gânduri neterminate. nimic din el nu e scris ca să fie postat sau apreciat."
+   },
+   "de": {
+    "titre": "ein Heft, das niemand sieht",
+    "texte": "sie machen sich Notizen nur für sich: Ideen, Fragen, halbe Gedanken. nichts darin ist geschrieben, um gepostet oder geliked zu werden."
+   },
+   "tr": {
+    "titre": "kimsenin görmediği bir defter",
+    "texte": "sadece kendileri için not tutarlar: fikirler, sorular, yarım kalmış düşünceler. içindeki hiçbir şey paylaşılmak ya da beğenilmek için yazılmaz."
+   },
+   "lv": {
+    "titre": "klade, ko neviens neredz",
+    "texte": "viņi pieraksta tikai sev: idejas, jautājumus, nepabeigtas domas. nekas tajā nav rakstīts, lai to publicētu vai saņemtu atzīmes."
+   },
+   "pt-BR": {
+    "titre": "um caderno que ninguém vê",
+    "texte": "eles anotam só para si mesmos: ideias, perguntas, pensamentos pela metade. nada ali é escrito para ser postado ou curtido."
+   },
+   "sk": {
+    "titre": "zošit, ktorý nikto nevidí",
+    "texte": "robia si poznámky len pre seba: nápady, otázky, nedokončené myšlienky. nič v ňom nie je napísané na zverejnenie ani pre lajky."
+   },
+   "cs": {
+    "titre": "sešit, který nikdo nevidí",
+    "texte": "dělají si poznámky jen pro sebe: nápady, otázky, nedokončené myšlenky. nic v něm není napsané ke zveřejnění ani pro lajky."
+   },
+   "hr": {
+    "titre": "bilježnica koju nitko ne vidi",
+    "texte": "vode bilješke samo za sebe: ideje, pitanja, nedovršene misli. ništa u njoj nije napisano da bi se objavilo ili lajkalo."
+   },
+   "lt": {
+    "titre": "sąsiuvinis, kurio niekas nemato",
+    "texte": "jie rašosi užrašus tik sau: idėjas, klausimus, nebaigtas mintis. niekas jame neparašyta tam, kad būtų paskelbta ar pamėgta."
+   },
+   "pl": {
+    "titre": "zeszyt, którego nikt nie widzi",
+    "texte": "robią notatki tylko dla siebie: pomysły, pytania, niedokończone myśli. nic w nim nie jest pisane po to, żeby to wrzucić albo zebrać lajki."
+   },
+   "fr": {
+    "titre": "un carnet que personne ne voit",
+    "texte": "ils prennent des notes rien que pour eux : des idées, des questions, des pensées à moitié finies. rien dedans n'est écrit pour être publié ou liké."
+   },
+   "es": {
+    "titre": "un cuaderno que nadie ve",
+    "texte": "toman notas solo para sí mismos: ideas, preguntas, pensamientos a medias. nada de lo que hay ahí está escrito para publicarlo o para que guste."
+   },
+   "es-419": {
+    "titre": "un cuaderno que nadie ve",
+    "texte": "toman notas solo para ellos mismos: ideas, preguntas, pensamientos a medias. nada de lo que hay ahí está escrito para publicarlo o para recibir likes."
+   },
+   "fi": {
+    "titre": "vihko, jota kukaan ei näe",
+    "texte": "he kirjoittavat muistiinpanoja vain itselleen: ideoita, kysymyksiä, keskeneräisiä ajatuksia. mitään siinä ei ole kirjoitettu julkaistavaksi tai tykättäväksi."
+   },
+   "sv": {
+    "titre": "en anteckningsbok ingen ser",
+    "texte": "de antecknar bara för sig själva: idéer, frågor, halvfärdiga tankar. inget i den är skrivet för att läggas upp eller gillas."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/lavoisier.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "learning in secret",
+    "texte": "when they start something new, a language, an instrument, they tell no one until they're actually decent. no pressure, no performance, just practice."
+   },
+   "sr": {
+    "titre": "učenje u tajnosti",
+    "texte": "kad počnu nešto novo, jezik, instrument, ne kažu nikome dok zaista ne postanu solidni. bez pritiska, bez predstave, samo vežba."
+   },
+   "hu": {
+    "titre": "titokban tanulni",
+    "texte": "ha belekezdenek valami újba, egy nyelvbe, egy hangszerbe, senkinek sem szólnak, amíg tényleg nem mennek vele valamire. nincs nyomás, nincs szereplés, csak gyakorlás."
+   },
+   "it": {
+    "titre": "imparare in segreto",
+    "texte": "quando iniziano qualcosa di nuovo, una lingua, uno strumento, non lo dicono a nessuno finché non sono davvero decenti. niente pressione, niente spettacolo, solo pratica."
+   },
+   "ro": {
+    "titre": "învățatul în secret",
+    "texte": "când încep ceva nou, o limbă, un instrument, nu spun nimănui până nu se descurcă cu adevărat. fără presiune, fără spectacol, doar exercițiu."
+   },
+   "de": {
+    "titre": "heimlich lernen",
+    "texte": "wenn sie etwas Neues anfangen, eine Sprache, ein Instrument, erzählen sie es niemandem, bis sie wirklich ordentlich sind. kein Druck, keine Show, nur Übung."
+   },
+   "tr": {
+    "titre": "gizlice öğrenmek",
+    "texte": "yeni bir şeye başladıklarında, bir dil, bir enstrüman, gerçekten idare eder hale gelene kadar kimseye söylemezler. baskı yok, gösteri yok, sadece pratik."
+   },
+   "lv": {
+    "titre": "mācīties slepeni",
+    "texte": "kad viņi sāk ko jaunu, valodu, instrumentu, viņi nevienam nestāsta, līdz tiešām prot to pieklājīgi. bez spiediena, bez izrādes, tikai prakse."
+   },
+   "pt-BR": {
+    "titre": "aprender em segredo",
+    "texte": "quando começam algo novo, um idioma, um instrumento, não contam para ninguém até ficarem bons de verdade. sem pressão, sem plateia, só prática."
+   },
+   "sk": {
+    "titre": "učiť sa potajomky",
+    "texte": "keď začnú niečo nové, jazyk, nástroj, nepovedia to nikomu, kým to naozaj slušne nevedia. žiadny tlak, žiadne divadlo, len cvičenie."
+   },
+   "cs": {
+    "titre": "učit se potají",
+    "texte": "když začnou něco nového, jazyk, nástroj, neřeknou to nikomu, dokud to opravdu slušně neumí. žádný tlak, žádné divadlo, jen cvičení."
+   },
+   "hr": {
+    "titre": "učenje u tajnosti",
+    "texte": "kad počnu nešto novo, jezik, instrument, nikome ne kažu dok zaista ne postanu solidni. bez pritiska, bez predstave, samo vježba."
+   },
+   "lt": {
+    "titre": "mokytis paslapčia",
+    "texte": "pradėję ką nors naujo, kalbą ar instrumentą, jie niekam nesako, kol iš tiesų neišmoksta padoriai. jokio spaudimo, jokio pasirodymo, tik praktika."
+   },
+   "pl": {
+    "titre": "nauka w sekrecie",
+    "texte": "kiedy zaczynają coś nowego, język, instrument, nie mówią nikomu, dopóki naprawdę nie są w tym nieźli. bez presji, bez występów, tylko ćwiczenie."
+   },
+   "fr": {
+    "titre": "apprendre en secret",
+    "texte": "quand ils commencent quelque chose, une langue, un instrument, ils ne le disent à personne avant d'être vraiment corrects. pas de pression, pas de spectacle, juste de la pratique."
+   },
+   "es": {
+    "titre": "aprender en secreto",
+    "texte": "cuando empiezan algo nuevo, un idioma, un instrumento, no se lo cuentan a nadie hasta que se les da bien de verdad. sin presión, sin espectáculo, solo práctica."
+   },
+   "es-419": {
+    "titre": "aprender en secreto",
+    "texte": "cuando empiezan algo nuevo, un idioma, un instrumento, no le cuentan a nadie hasta que de verdad les sale bien. sin presión, sin show, solo práctica."
+   },
+   "fi": {
+    "titre": "oppia salaa",
+    "texte": "kun he aloittavat jotain uutta, kielen tai soittimen, he eivät kerro kenellekään ennen kuin osaavat sen kunnolla. ei paineita, ei esittämistä, pelkkää harjoittelua."
+   },
+   "sv": {
+    "titre": "att lära sig i hemlighet",
+    "texte": "när de börjar med något nytt, ett språk, ett instrument, berättar de det inte för någon förrän de faktiskt är hyggliga. ingen press, ingen show, bara övning."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/venise-bacino.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "comfortable with silence",
+    "texte": "in a conversation, they let a pause last a few seconds instead of filling it. people often use that silence to say the interesting part."
+   },
+   "sr": {
+    "titre": "tišina im ne smeta",
+    "texte": "u razgovoru puste da pauza potraje nekoliko sekundi umesto da je popune. ljudi tu tišinu često iskoriste da kažu ono najzanimljivije."
+   },
+   "hu": {
+    "titre": "jól viselik a csendet",
+    "texte": "beszélgetés közben hagyják, hogy egy szünet eltartson néhány másodpercig, ahelyett hogy kitöltenék. az emberek gyakran ebben a csendben mondják el az érdekes részt."
+   },
+   "it": {
+    "titre": "a loro agio nel silenzio",
+    "texte": "in una conversazione lasciano durare una pausa qualche secondo invece di riempirla. spesso è proprio in quel silenzio che gli altri dicono la parte interessante."
+   },
+   "ro": {
+    "titre": "în largul lor cu tăcerea",
+    "texte": "într-o conversație, lasă o pauză să dureze câteva secunde în loc s-o umple. oamenii folosesc des tăcerea aceea ca să spună partea interesantă."
+   },
+   "de": {
+    "titre": "Stille aushalten",
+    "texte": "im Gespräch lassen sie eine Pause ein paar Sekunden stehen, statt sie zu füllen. oft sagen die anderen genau in dieser Stille das Interessante."
+   },
+   "tr": {
+    "titre": "sessizlikten rahatsız olmamak",
+    "texte": "sohbette bir duraklamayı doldurmak yerine birkaç saniye sürmesine izin verirler. insanlar çoğu zaman o sessizlikte asıl ilginç kısmı söyler."
+   },
+   "lv": {
+    "titre": "klusums viņus netraucē",
+    "texte": "sarunā viņi ļauj pauzei ilgt dažas sekundes, nevis to aizpilda. cilvēki bieži tieši šajā klusumā pasaka interesantāko."
+   },
+   "pt-BR": {
+    "titre": "à vontade com o silêncio",
+    "texte": "numa conversa, eles deixam uma pausa durar alguns segundos em vez de preenchê-la. muitas vezes é nesse silêncio que a outra pessoa conta a parte interessante."
+   },
+   "sk": {
+    "titre": "ticho im nevadí",
+    "texte": "v rozhovore nechajú pauzu trvať pár sekúnd namiesto toho, aby ju vyplnili. ľudia v tom tichu často povedia to najzaujímavejšie."
+   },
+   "cs": {
+    "titre": "ticho jim nevadí",
+    "texte": "v rozhovoru nechají pauzu trvat pár vteřin, místo aby ji vyplnili. lidé v tom tichu často řeknou to nejzajímavější."
+   },
+   "hr": {
+    "titre": "tišina im ne smeta",
+    "texte": "u razgovoru puste da stanka potraje nekoliko sekundi umjesto da je popune. ljudi tu tišinu često iskoriste da kažu ono najzanimljivije."
+   },
+   "lt": {
+    "titre": "tyla jiems netrukdo",
+    "texte": "pokalbyje jie leidžia pauzei trukti kelias sekundes, užuot ją užpildę. žmonės tą tylą dažnai išnaudoja pasakyti įdomiausią dalį."
+   },
+   "pl": {
+    "titre": "dobrze im z ciszą",
+    "texte": "w rozmowie pozwalają przerwie trwać kilka sekund, zamiast ją wypełniać. ludzie często właśnie w tej ciszy mówią najciekawszą część."
+   },
+   "fr": {
+    "titre": "à l'aise avec le silence",
+    "texte": "dans une conversation, ils laissent un blanc durer quelques secondes au lieu de le combler. c'est souvent dans ce silence que l'autre dit le plus intéressant."
+   },
+   "es": {
+    "titre": "cómodos con el silencio",
+    "texte": "en una conversación dejan que una pausa dure unos segundos en vez de rellenarla. muchas veces es en ese silencio cuando el otro cuenta lo interesante."
+   },
+   "es-419": {
+    "titre": "cómodos con el silencio",
+    "texte": "en una conversación dejan que una pausa dure unos segundos en lugar de llenarla. muchas veces es en ese silencio cuando la otra persona cuenta lo interesante."
+   },
+   "fi": {
+    "titre": "hiljaisuus ei haittaa",
+    "texte": "keskustelussa he antavat tauon kestää muutaman sekunnin sen sijaan, että täyttäisivät sen. ihmiset kertovat usein juuri siinä hiljaisuudessa sen kiinnostavimman osan."
+   },
+   "sv": {
+    "titre": "bekväma med tystnad",
+    "texte": "i ett samtal låter de en paus vara några sekunder i stället för att fylla den. ofta är det i den tystnaden som den andra säger det intressanta."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/eplucheuse-pommes.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a hobby with no audience",
+    "texte": "chess puzzles, birdwatching, building a ship in a bottle: one thing they do only because they enjoy it. nobody needs to know it exists."
+   },
+   "sr": {
+    "titre": "hobi bez publike",
+    "texte": "šahovski problemi, posmatranje ptica, brod u boci: jedna stvar koju rade samo zato što uživaju u njoj. niko ne mora ni da zna da postoji."
+   },
+   "hu": {
+    "titre": "egy hobbi közönség nélkül",
+    "texte": "sakkfeladványok, madármegfigyelés, hajó a palackban: egy dolog, amit csak azért csinálnak, mert élvezik. senkinek sem kell tudnia róla."
+   },
+   "it": {
+    "titre": "un hobby senza pubblico",
+    "texte": "problemi di scacchi, birdwatching, una nave in bottiglia: una cosa che fanno solo perché gli piace. nessuno ha bisogno di sapere che esiste."
+   },
+   "ro": {
+    "titre": "un hobby fără public",
+    "texte": "probleme de șah, observarea păsărilor, o corabie în sticlă: un lucru pe care îl fac doar pentru că le place. nimeni nu trebuie să știe că există."
+   },
+   "de": {
+    "titre": "ein Hobby ohne Publikum",
+    "texte": "Schachaufgaben, Vogelbeobachtung, ein Schiff in der Flasche: eine Sache, die sie nur machen, weil sie ihnen Freude macht. niemand muss davon wissen."
+   },
+   "tr": {
+    "titre": "seyircisi olmayan bir hobi",
+    "texte": "satranç problemleri, kuş gözlemi, şişede gemi yapmak: sadece keyif aldıkları için yaptıkları bir şey. kimsenin varlığından haberi olması gerekmez."
+   },
+   "lv": {
+    "titre": "hobijs bez skatītājiem",
+    "texte": "šaha uzdevumi, putnu vērošana, kuģis pudelē: viena lieta, ko viņi dara tikai tāpēc, ka tā sagādā prieku. nevienam nav jāzina, ka tā vispār ir."
+   },
+   "pt-BR": {
+    "titre": "um hobby sem plateia",
+    "texte": "problemas de xadrez, observar pássaros, montar um barco na garrafa: uma coisa que fazem só porque gostam. ninguém precisa saber que existe."
+   },
+   "sk": {
+    "titre": "hobby bez publika",
+    "texte": "šachové úlohy, pozorovanie vtákov, loď vo fľaši: jedna vec, ktorú robia len preto, že ich baví. nikto nemusí vedieť, že existuje."
+   },
+   "cs": {
+    "titre": "koníček bez publika",
+    "texte": "šachové úlohy, pozorování ptáků, loď v láhvi: jedna věc, kterou dělají jen proto, že je baví. nikdo nemusí vědět, že existuje."
+   },
+   "hr": {
+    "titre": "hobi bez publike",
+    "texte": "šahovski problemi, promatranje ptica, brod u boci: jedna stvar koju rade samo zato što u njoj uživaju. nitko ne mora ni znati da postoji."
+   },
+   "lt": {
+    "titre": "pomėgis be žiūrovų",
+    "texte": "šachmatų uždaviniai, paukščių stebėjimas, laivas butelyje: vienas dalykas, kurį jie daro tik todėl, kad patinka. niekam nereikia žinoti, kad jis yra."
+   },
+   "pl": {
+    "titre": "hobby bez widowni",
+    "texte": "zadania szachowe, obserwowanie ptaków, statek w butelce: jedna rzecz, którą robią tylko dlatego, że to lubią. nikt nie musi wiedzieć, że istnieje."
+   },
+   "fr": {
+    "titre": "un loisir sans public",
+    "texte": "problèmes d'échecs, observation des oiseaux, un bateau en bouteille : une chose qu'ils font seulement parce qu'ils aiment ça. personne n'a besoin de savoir que ça existe."
+   },
+   "es": {
+    "titre": "un hobby sin público",
+    "texte": "problemas de ajedrez, observar pájaros, montar un barco en una botella: algo que hacen solo porque les gusta. nadie tiene por qué saber que existe."
+   },
+   "es-419": {
+    "titre": "un hobby sin público",
+    "texte": "problemas de ajedrez, observar aves, armar un barco en una botella: algo que hacen solo porque lo disfrutan. nadie tiene que saber que existe."
+   },
+   "fi": {
+    "titre": "harrastus ilman yleisöä",
+    "texte": "shakkitehtävät, lintubongaus, pullolaiva: yksi asia, jota he tekevät vain siksi, että nauttivat siitä. kenenkään ei tarvitse tietää sen olemassaolosta."
+   },
+   "sv": {
+    "titre": "en hobby utan publik",
+    "texte": "schackproblem, fågelskådning, ett skepp i flaska: en sak de gör bara för att de tycker om det. ingen behöver veta att den finns."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/famille-monet.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "feedback in private",
+    "texte": "after a talk or a project, they quietly ask one person they trust what could have been better. no fishing for compliments, just the useful part."
+   },
+   "sr": {
+    "titre": "povratna informacija nasamo",
+    "texte": "posle izlaganja ili projekta, tiho pitaju jednu osobu kojoj veruju šta je moglo bolje. bez pecanja komplimenata, samo ono korisno."
+   },
+   "hu": {
+    "titre": "visszajelzés négyszemközt",
+    "texte": "egy előadás vagy projekt után csendben megkérdeznek valakit, akiben megbíznak, mi lehetett volna jobb. nem dicséretre vadásznak, csak a hasznos részre."
+   },
+   "it": {
+    "titre": "un parere in privato",
+    "texte": "dopo una presentazione o un progetto, chiedono in silenzio a una persona di fiducia cosa poteva andare meglio. niente caccia ai complimenti, solo la parte utile."
+   },
+   "ro": {
+    "titre": "părerea cuiva, între patru ochi",
+    "texte": "după o prezentare sau un proiect, întreabă discret o persoană de încredere ce ar fi putut fi mai bine. fără pescuit de complimente, doar partea utilă."
+   },
+   "de": {
+    "titre": "Feedback unter vier Augen",
+    "texte": "nach einem Vortrag oder Projekt fragen sie leise eine Person, der sie vertrauen, was besser hätte sein können. kein Fischen nach Komplimenten, nur das Nützliche."
+   },
+   "tr": {
+    "titre": "baş başa geri bildirim",
+    "texte": "bir sunumdan ya da projeden sonra güvendikleri tek bir kişiye sessizce neyin daha iyi olabileceğini sorarlar. iltifat avı yok, sadece işe yarayan kısım."
+   },
+   "lv": {
+    "titre": "atsauksme divatā",
+    "texte": "pēc runas vai projekta viņi klusi pajautā vienam cilvēkam, kuram uzticas, ko varēja izdarīt labāk. bez komplimentu zvejošanas, tikai noderīgais."
+   },
+   "pt-BR": {
+    "titre": "feedback em particular",
+    "texte": "depois de uma apresentação ou projeto, eles perguntam discretamente a uma pessoa de confiança o que poderia ter sido melhor. sem caçar elogios, só a parte útil."
+   },
+   "sk": {
+    "titre": "spätná väzba medzi štyrmi očami",
+    "texte": "po prednáške alebo projekte sa potichu spýtajú jedného človeka, ktorému veria, čo mohlo byť lepšie. žiadne lovenie komplimentov, len to užitočné."
+   },
+   "cs": {
+    "titre": "zpětná vazba mezi čtyřma očima",
+    "texte": "po přednášce nebo projektu se potichu zeptají jednoho člověka, kterému věří, co mohlo být lepší. žádné lovení komplimentů, jen to užitečné."
+   },
+   "hr": {
+    "titre": "povratna informacija nasamo",
+    "texte": "nakon izlaganja ili projekta tiho pitaju jednu osobu kojoj vjeruju što je moglo bolje. bez pecanja komplimenata, samo ono korisno."
+   },
+   "lt": {
+    "titre": "atsiliepimas akis į akį",
+    "texte": "po pranešimo ar projekto jie tyliai paklausia vieno žmogaus, kuriuo pasitiki, ką buvo galima padaryti geriau. jokio komplimentų žvejojimo, tik tai, kas naudinga."
+   },
+   "pl": {
+    "titre": "informacja zwrotna w cztery oczy",
+    "texte": "po wystąpieniu albo projekcie po cichu pytają jedną zaufaną osobę, co mogło wyjść lepiej. bez łowienia komplementów, tylko to, co przydatne."
+   },
+   "fr": {
+    "titre": "un avis en tête-à-tête",
+    "texte": "après une présentation ou un projet, ils demandent discrètement à une personne de confiance ce qui aurait pu être mieux. pas de pêche aux compliments, juste l'utile."
+   },
+   "es": {
+    "titre": "opiniones en privado",
+    "texte": "después de una charla o un proyecto, le preguntan en voz baja a una persona de confianza qué podría haber salido mejor. nada de buscar halagos, solo lo útil."
+   },
+   "es-419": {
+    "titre": "opiniones en privado",
+    "texte": "después de una presentación o un proyecto, le preguntan con discreción a una persona de confianza qué pudo salir mejor. nada de buscar halagos, solo lo útil."
+   },
+   "fi": {
+    "titre": "palaute kahden kesken",
+    "texte": "esityksen tai projektin jälkeen he kysyvät hiljaa yhdeltä luotetulta ihmiseltä, mikä olisi voinut mennä paremmin. ei kehujen kalastelua, vain hyödyllinen osa."
+   },
+   "sv": {
+    "titre": "feedback i enrum",
+    "texte": "efter en presentation eller ett projekt frågar de i lugn och ro en person de litar på vad som kunde ha varit bättre. inget fiskande efter komplimanger, bara det användbara."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/servante-endormie.jpg",
+   "en": {
+    "titre": "a museum alone",
+    "texte": "they go to museums alone, at their own pace, and stop wherever they like. in between visits: one masterpiece and its story every morning."
+   },
+   "sr": {
+    "titre": "muzej u samoći",
+    "texte": "u muzeje idu sami, svojim tempom, i zastaju gde god žele. između poseta: jedno remek-delo i njegova priča svakog jutra."
+   },
+   "hu": {
+    "titre": "egyedül a múzeumban",
+    "texte": "egyedül járnak múzeumba, a saját tempójukban, és ott állnak meg, ahol akarnak. a látogatások között: minden reggel egy mestermű és a története."
+   },
+   "it": {
+    "titre": "il museo da soli",
+    "texte": "vanno al museo da soli, con il loro ritmo, e si fermano dove vogliono. tra una visita e l'altra: un capolavoro e la sua storia ogni mattina."
+   },
+   "ro": {
+    "titre": "muzeul de unul singur",
+    "texte": "merg singuri la muzeu, în ritmul lor, și se opresc unde vor. între vizite: o capodoperă și povestea ei în fiecare dimineață."
+   },
+   "de": {
+    "titre": "allein ins Museum",
+    "texte": "sie gehen allein ins Museum, in ihrem Tempo, und bleiben stehen, wo sie wollen. zwischen den Besuchen: jeden Morgen ein Meisterwerk und seine Geschichte."
+   },
+   "tr": {
+    "titre": "müzeye tek başına",
+    "texte": "müzelere tek başlarına, kendi hızlarında giderler ve istedikleri yerde dururlar. ziyaretlerin arasında: her sabah bir şaheser ve hikâyesi."
+   },
+   "lv": {
+    "titre": "muzejā vienatnē",
+    "texte": "viņi iet uz muzejiem vieni, savā tempā, un apstājas, kur grib. starp apmeklējumiem: katru rītu viens šedevrs un tā stāsts."
+   },
+   "pt-BR": {
+    "titre": "o museu sozinho",
+    "texte": "eles vão ao museu sozinhos, no próprio ritmo, e param onde quiserem. entre uma visita e outra: uma obra-prima e a sua história toda manhã."
+   },
+   "sk": {
+    "titre": "v múzeu osamote",
+    "texte": "do múzeí chodia sami, vlastným tempom, a zastavia sa, kde chcú. medzi návštevami: každé ráno jedno majstrovské dielo a jeho príbeh."
+   },
+   "cs": {
+    "titre": "v muzeu o samotě",
+    "texte": "do muzeí chodí sami, vlastním tempem, a zastaví se, kde chtějí. mezi návštěvami: každé ráno jedno mistrovské dílo a jeho příběh."
+   },
+   "hr": {
+    "titre": "muzej u samoći",
+    "texte": "u muzeje idu sami, svojim tempom, i zastaju gdje god žele. između posjeta: jedno remek-djelo i njegova priča svako jutro."
+   },
+   "lt": {
+    "titre": "muziejuje vieniems",
+    "texte": "į muziejus jie eina vieni, savo tempu, ir sustoja, kur nori. tarp apsilankymų: kiekvieną rytą vienas šedevras ir jo istorija."
+   },
+   "pl": {
+    "titre": "muzeum w pojedynkę",
+    "texte": "chodzą do muzeów sami, we własnym tempie, i zatrzymują się, gdzie chcą. między wizytami: co rano jedno arcydzieło i jego historia."
+   },
+   "fr": {
+    "titre": "le musée en solo",
+    "texte": "ils vont au musée seuls, à leur rythme, et s'arrêtent où ils veulent. entre deux visites : un chef-d'œuvre et son histoire chaque matin."
+   },
+   "es": {
+    "titre": "el museo a solas",
+    "texte": "van a los museos solos, a su ritmo, y se paran donde quieren. entre visita y visita: una obra maestra y su historia cada mañana."
+   },
+   "es-419": {
+    "titre": "el museo a solas",
+    "texte": "van a los museos solos, a su ritmo, y se detienen donde quieren. entre una visita y otra: una obra maestra y su historia cada mañana."
+   },
+   "fi": {
+    "titre": "museossa yksin",
+    "texte": "he käyvät museoissa yksin, omaan tahtiinsa, ja pysähtyvät mihin haluavat. käyntien välillä: joka aamu yksi mestariteos ja sen tarina."
+   },
+   "sv": {
+    "titre": "museet på egen hand",
+    "texte": "de går på museum ensamma, i egen takt, och stannar var de vill. mellan besöken: ett mästerverk och dess historia varje morgon."
+   }
+  }
+ ],
+ "parent_contenu_id": "64608e3c-a0af-4735-aad8-7cc2fd9fcdb2"
+}

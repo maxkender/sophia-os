@@ -10,13 +10,21 @@
   "en": "good things happen when you try.",
   "sr": "dobre stvari se dešavaju kad pokušaš.",
   "el": "τα καλά πράγματα συμβαίνουν όταν προσπαθείς.",
-  "it": "le cose belle succedono quando ci provi."
+  "it": "le cose belle succedono quando ci provi.",
+  "de": "gute dinge passieren, wenn du es versuchst.",
+  "hu": "jó dolgok történnek, ha próbálkozol.",
+  "tr": "güzel şeyler denediğinde olur.",
+  "ro": "lucrurile bune se întâmplă când încerci."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-jetee-vagues.jpg": "https://www.pinterest.com/pin/e1_AfqPShwW9yh3jZdSSj46Ab9TnM4Emz81uhy0Ws6UZUJhIKq3q9CjoA/",
   "images/pinterest/pin-cheval-arbre.jpg": "https://www.pinterest.com/pin/e1_AfqPShwUrNpZfzE1do2NoO6n-CFqWfKQ3HOW8LnuPHVCC_L405mf/"
  },
- "notes": "Remake de son post du 19/08 « good things happen when you try. » (19 k vues ; son autre gabarit, non carré) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Ses photos (un randonneur sous un carré de couleur, des inconnus) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« if you show up everyday, the results won't even have a choice. ») : cta C. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage.",
+ "notes": "Remake de son post du 19/08 « good things happen when you try. » (19 k vues ; son autre gabarit, non carré) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Ses photos (un randonneur sous un carré de couleur, des inconnus) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« if you show up everyday, the results won't even have a choice. ») : cta C. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "le cose belle\nsuccedono",
     "droite": "quando\nci provi."
+   },
+   "de": {
+    "gauche": "gute dinge\npassieren,",
+    "droite": "wenn du es\nversuchst."
+   },
+   "hu": {
+    "gauche": "jó dolgok\ntörténnek,",
+    "droite": "ha\npróbálkozol."
+   },
+   "tr": {
+    "gauche": "güzel şeyler",
+    "droite": "denediğinde\nolur."
+   },
+   "ro": {
+    "gauche": "lucrurile bune\nse întâmplă",
+    "droite": "când\nîncerci."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "spero di continuare\na trovare cose che mi\nrendono felice di esserci,",
     "droite": "anche dopo\ntutto."
+   },
+   "de": {
+    "gauche": "ich hoffe, ich finde\nweiter dinge, die mich\nfroh machen, hier zu sein,",
+    "droite": "sogar nach\nallem."
+   },
+   "hu": {
+    "gauche": "remélem, továbbra is\ntalálok dolgokat, amiktől\njó itt lenni,",
+    "droite": "még mindezek\nután is."
+   },
+   "tr": {
+    "gauche": "burada olmaktan\nmutlu olmamı sağlayan\nşeyler bulmayı umuyorum,",
+    "droite": "her şeye\nrağmen."
+   },
+   "ro": {
+    "gauche": "sper să găsesc mereu\nlucruri care mă fac\nfericit că sunt aici,",
+    "droite": "chiar și după\ntoate."
    }
   },
   {
@@ -107,6 +147,22 @@
    "it": {
     "gauche": "dieci minuti\nal giorno su Sophia",
     "droite": "e finalmente sento\nche sto crescendo."
+   },
+   "de": {
+    "gauche": "zehn minuten am tag\nauf Sophia",
+    "droite": "und ich spüre\nendlich, wie ich\nwachse."
+   },
+   "hu": {
+    "gauche": "napi tíz perc\na Sophia\nalkalmazásban",
+    "droite": "és végre érzem,\nhogy fejlődöm."
+   },
+   "tr": {
+    "gauche": "Sophia'da\ngünde on dakika",
+    "droite": "ve sonunda\nbüyüdüğümü\nhissediyorum."
+   },
+   "ro": {
+    "gauche": "zece minute pe zi\npe Sophia",
+    "droite": "și în sfârșit simt\ncă cresc."
    }
   },
   {
@@ -133,6 +189,22 @@
    "it": {
     "gauche": "credi in\nte stesso,",
     "droite": "solo tu puoi\nfar succedere\nle cose."
+   },
+   "de": {
+    "gauche": "glaub an\ndich,",
+    "droite": "nur du kannst\ndinge passieren\nlassen."
+   },
+   "hu": {
+    "gauche": "higgy\nmagadban,",
+    "droite": "csak te tudod\nmegvalósítani\na dolgokat."
+   },
+   "tr": {
+    "gauche": "kendine\ninan,",
+    "droite": "bir şeyleri\nsadece sen\ngerçekleştirebilirsin."
+   },
+   "ro": {
+    "gauche": "crede în\ntine,",
+    "droite": "doar tu poți\nface lucrurile\nsă se întâmple."
    }
   },
   {
@@ -159,6 +231,22 @@
    "it": {
     "gauche": "la vita\nmigliora,",
     "droite": "quindi non\nandartene presto."
+   },
+   "de": {
+    "gauche": "das leben wird\nbesser,",
+    "droite": "also geh\nnicht früh."
+   },
+   "hu": {
+    "gauche": "az élet\njobb lesz,",
+    "droite": "úgyhogy ne menj\nel korán."
+   },
+   "tr": {
+    "gauche": "hayat\ngüzelleşir,",
+    "droite": "o yüzden erken\nayrılma."
+   },
+   "ro": {
+    "gauche": "viața devine\nmai bună,",
+    "droite": "așa că nu pleca\ndevreme."
    }
   }
  ]

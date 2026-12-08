@@ -10,13 +10,21 @@
   "en": "you have to trust that, the future will be a little sexy.",
   "sr": "moraš da veruješ da će budućnost biti malo seksi.",
   "el": "πρέπει να εμπιστευτείς ότι το μέλλον θα είναι λίγο σέξι.",
-  "it": "devi fidarti che il futuro sarà un po' sexy."
+  "it": "devi fidarti che il futuro sarà un po' sexy.",
+  "de": "du musst darauf vertrauen, dass die zukunft ein bisschen sexy wird.",
+  "hu": "bíznod kell abban, hogy a jövő kicsit szexi lesz.",
+  "tr": "geleceğin biraz seksi olacağına güvenmelisin.",
+  "ro": "trebuie să ai încredere că viitorul va fi puțin sexy."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-moutons-champ.jpg": "https://www.pinterest.com/pin/e1_AfqPShxI4tlE9FKeDwFbQWCk-GnKeUY3FMJykyv2xw17Xr6l_G7R/",
   "images/pinterest/pin-mer-orage.jpg": "https://www.pinterest.com/pin/e1_AfqPShykWBaN-GhNrytgCRHPjAh96M8F58CyqsWmFXiJC3AYzzOl/"
  },
- "notes": "Remake de « you have to trust that, the future will be a little sexy. » (17,4 k vues, 06/10 ; #fyp #venting, original sound - Matt) : ses phrases 1, 2, 4 et 5. Photos Pinterest (accord d'Adrien du 30/11), sans célébrité. Slide Sophia (3) à la place de sa phrase 3 (« lowkey i will always find a way. ») : cta A. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12 : comptes à sec) ; de, hu, tr, ro en rattrapage.",
+ "notes": "Remake de « you have to trust that, the future will be a little sexy. » (17,4 k vues, 06/10 ; #fyp #venting, original sound - Matt) : ses phrases 1, 2, 4 et 5. Photos Pinterest (accord d'Adrien du 30/11), sans célébrité. Slide Sophia (3) à la place de sa phrase 3 (« lowkey i will always find a way. ») : cta A. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12 : comptes à sec) ; de, hu, tr, ro en rattrapage. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "devi fidarti\nche",
     "droite": "il futuro sarà\nun po' sexy."
+   },
+   "de": {
+    "gauche": "du musst darauf\nvertrauen,",
+    "droite": "dass die zukunft\nein bisschen sexy wird."
+   },
+   "hu": {
+    "gauche": "bíznod kell\nabban,",
+    "droite": "hogy a jövő\nkicsit szexi lesz."
+   },
+   "tr": {
+    "gauche": "geleceğin biraz\nseksi olacağına",
+    "droite": "güvenmelisin."
+   },
+   "ro": {
+    "gauche": "trebuie să ai\nîncredere",
+    "droite": "că viitorul va fi\npuțin sexy."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "gli errori servono\na guidarti,",
     "droite": "non a\ndefinirti."
+   },
+   "de": {
+    "gauche": "fehler sollen\ndich leiten,",
+    "droite": "nicht\ndefinieren."
+   },
+   "hu": {
+    "gauche": "a hibák arra\nvannak, hogy vezessenek,",
+    "droite": "nem hogy\nmeghatározzanak."
+   },
+   "tr": {
+    "gauche": "hatalar sana yol\ngöstermek için var,",
+    "droite": "seni\ntanımlamak için değil."
+   },
+   "ro": {
+    "gauche": "greșelile sunt\nca să te ghideze,",
+    "droite": "nu ca să te\ndefinească."
    }
   },
   {
@@ -107,6 +147,22 @@
    "it": {
     "gauche": "una lezione\nal giorno\nsu Sophia,",
     "droite": "è così che sto\nmigliorando."
+   },
+   "de": {
+    "gauche": "jeden tag eine\nkleine lektion\nauf Sophia,",
+    "droite": "so werde ich\nbesser."
+   },
+   "hu": {
+    "gauche": "napi egy kis lecke\na Sophia\nalkalmazásban,",
+    "droite": "így leszek\negyre jobb."
+   },
+   "tr": {
+    "gauche": "Sophia'da\ngünde bir\nküçük ders,",
+    "droite": "böyle daha iyi\nbiri oluyorum."
+   },
+   "ro": {
+    "gauche": "o lecție mică\npe zi pe Sophia,",
+    "droite": "așa devin\nmai bun."
    }
   },
   {
@@ -133,6 +189,22 @@
    "it": {
     "gauche": "se credi\nin grandi\ncose,",
     "droite": "grandi cose\naccadranno."
+   },
+   "de": {
+    "gauche": "wenn du an\ngroße dinge\nglaubst,",
+    "droite": "werden große dinge\npassieren."
+   },
+   "hu": {
+    "gauche": "ha hiszel\nnagy\ndolgokban,",
+    "droite": "nagy dolgok\nfognak történni."
+   },
+   "tr": {
+    "gauche": "büyük şeylere\ninanırsan,",
+    "droite": "büyük şeyler\nolur."
+   },
+   "ro": {
+    "gauche": "dacă crezi\nîn lucruri\nmari,",
+    "droite": "lucruri mari\nse vor întâmpla."
    }
   },
   {
@@ -159,6 +231,22 @@
    "it": {
     "gauche": "anche la pace",
     "droite": "è una forma\ndi successo."
+   },
+   "de": {
+    "gauche": "frieden ist\nauch",
+    "droite": "eine art\nerfolg."
+   },
+   "hu": {
+    "gauche": "a béke\nis",
+    "droite": "egyfajta\nsiker."
+   },
+   "tr": {
+    "gauche": "huzur\nda",
+    "droite": "bir tür\nbaşarıdır."
+   },
+   "ro": {
+    "gauche": "pacea e\nși ea",
+    "droite": "un fel de\nsucces."
    }
   }
  ]

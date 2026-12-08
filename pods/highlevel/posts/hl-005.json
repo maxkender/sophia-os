@@ -14,7 +14,8 @@
     "hu": "Hogyan legyen kíváncsi rád.",
     "sr": "Kako da je zaintrigiraš.",
     "pt-BR": "Como deixar ela curiosa sobre você.",
-    "es": "Cómo hacer que sienta curiosidad por ti."
+    "es": "Cómo hacer que sienta curiosidad por ti.",
+    "sk": "Ako v nej prebudiť zvedavosť."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #attraction ",
@@ -24,7 +25,8 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "sk": "#vztahy #radyprechlapov #randenie "
   },
   "musique": {
     "titre": "original sound",
@@ -67,6 +69,9 @@
       },
       "es": {
         "titre": "CÓMO HACER QUE\nSIENTA CURIOSIDAD\nPOR TI."
+      },
+      "sk": {
+        "titre": "AKO V NEJ\nPREBUDIŤ\nZVEDAVOSŤ."
       }
     },
     {
@@ -126,6 +131,13 @@
           "No toda la historia de tu vida. Dale un capítulo.",
           "Deja que te pida el siguiente."
         ]
+      },
+      "sk": {
+        "titre": "Nehovor jej všetko.",
+        "paragraphes": [
+          "Nie celý svoj životný príbeh. Daj jej jednu kapitolu.",
+          "Nech sa spýta na ďalšiu."
+        ]
       }
     },
     {
@@ -184,6 +196,13 @@
         "paragraphes": [
           "“No sé, lo que tú quieras” se olvida.",
           "Elige un lado. Defiéndelo con una sonrisa."
+        ]
+      },
+      "sk": {
+        "titre": "Maj vlastný názor.",
+        "paragraphes": [
+          "„Neviem, ako chceš“ sa ľahko zabudne.",
+          "Vyber si stranu. Obháj ju s úsmevom."
         ]
       }
     },
@@ -269,6 +288,16 @@
           "Artura me da una obra al día y su historia.",
           "Diez minutos, y eres el hombre más interesante del lugar."
         ]
+      },
+      "sk": {
+        "titre": "Vedz jeden obraz naspamäť.",
+        "avant": [
+          "V roku 1961 sa tento Rembrandt predal za 2,3 milióna dolárov, vtedy rekord. Povedz jej to pred ním."
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
       }
     },
     {
@@ -327,6 +356,13 @@
         "paragraphes": [
           "Mismo bar, mismas preguntas, mismos chistes: esa cita ya la vivió.",
           "Llévala a un lugar donde nunca haya ido."
+        ]
+      },
+      "sk": {
+        "titre": "Buď trochu nepredvídateľný.",
+        "paragraphes": [
+          "Ten istý bar, tie isté otázky: takéto rande už zažila.",
+          "Vezmi ju niekam, kde ešte nebola."
         ]
       }
     },
@@ -387,6 +423,13 @@
           "No “¿Y a qué te dedicas?”",
           "Sino “¿En qué eres extrañamente buena?”"
         ]
+      },
+      "sk": {
+        "titre": "Klaď lepšie otázky.",
+        "paragraphes": [
+          "Nie „Tak čo robíš?“",
+          "Ale „V čom si nečakane dobrá?“"
+        ]
       }
     },
     {
@@ -446,6 +489,13 @@
           "La curiosidad se gana, no se pide.",
           "**Un niño se explica.**\n**Un hombre deja misterio.**"
         ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Zvedavosť si treba zaslúžiť, nie vypýtať.",
+          "**Chlapec všetko vysvetľuje.**\n**Muž nechá priestor na otázky.**"
+        ]
       }
     },
     {
@@ -488,6 +538,11 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
       }
     }
   ]

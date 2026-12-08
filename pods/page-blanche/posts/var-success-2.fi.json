@@ -1,0 +1,279 @@
+{
+ "post_id": "var-success-2",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 uncommon habits of",
+      "extremely successful people"
+     ],
+     "texte": "10/10 oikeesti huipulle päässeiden outoja tapoja"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(ei kliseitä)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_12d29855.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       1114
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "move your body every day"
+     ],
+     "texte": "varaa aikaa [[ajattelulle]]"
+    },
+    "T2": {
+     "en": [
+      "exercise does more than improve your physical health"
+     ],
+     "texte": "ei palavereja, ei sähköpostia, vain sinä ja vihko"
+    },
+    "T3": {
+     "en": [
+      "regular movement",
+      "supports brain health,",
+      "memory, and the",
+      "ability to learn"
+     ],
+     "texte": "bill gates vetäytyy kahdesti vuodessa [[viikoksi]] yksin lukemaan ja miettimään"
+    },
+    "T4": {
+     "en": [
+      "walk briskly, lift",
+      "weights, or cycle.",
+      "you don't need a",
+      "perfect routine. you",
+      "need one you can",
+      "actually maintain"
+     ],
+     "texte": "hän kutsuu sitä nimellä « think week ». mökkiä et tarvitse: tunti viikossa ilman ruutua on jo [[tosi paljon]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_68856b1d.jpg",
+      "boite": [
+       0,
+       40,
+       1760,
+       2286
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you can't read a book without",
+      "getting bored"
+     ],
+     "texte": "lue [[vähän]] joka päivä, vaikka 10 sivua"
+    },
+    "T2": {
+     "en": [
+      "if the idea of reading 20 pages seems daunting but",
+      "watching 100 tiktoks is easy, that's a serious issue"
+     ],
+     "texte": "charlie munger, buffettin kumppani, sanoi ettei ollut tavannut yhtään viisasta, joka ei lukenut [[koko ajan]]"
+    },
+    "T3": {
+     "en": [
+      "this is because your attention",
+      "span is damaged from all the",
+      "short-form content"
+     ],
+     "texte": "10 sivua päivässä on vuodessa noin [[tusina kirjaa]], ihan huomaamatta"
+    },
+    "T4": {
+     "en": [
+      "i personally use readup to",
+      "block tiktok until i read for 20",
+      "minutes, it keeps me",
+      "consistent"
+     ],
+     "texte": "skrollauksen tilalle tuli kirja sängyssä, podcastit kävelyllä ja [[Sophia-sovellus]] metrossa"
+    },
+    "T5": {
+     "en": [
+      "you can also try moving your",
+      "phone in a different room"
+     ],
+     "texte": "tänään: miksi renessanssi [[alkoi italiasta]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "ask why all the time"
+     ],
+     "texte": "suojele [[uniasi]]"
+    },
+    "T2": {
+     "en": [
+      "most people accept the",
+      "first answer they hear"
+     ],
+     "texte": "jeff bezos tähtää [[8 tunnin]] yöuniin"
+    },
+    "T3": {
+     "en": [
+      "kids ask why all day, then",
+      "we just stop"
+     ],
+     "texte": "levänneenä hän [[ajattelee paremmin]]"
+    },
+    "T4": {
+     "en": [
+      "curiosity is proven to help",
+      "your brain remember",
+      "what you learn"
+     ],
+     "texte": "univaje tuo lähinnä [[enemmän virheitä]] seuraavana päivänä"
+    },
+    "T5": {
+     "en": [
+      "next time you don't understand something, keep",
+      "asking until you do"
+     ],
+     "texte": "pitkään menestyvät ei kehuskele 4 tunnin yöunilla, ne [[nukkuu oikeesti]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_4045e9b9.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1530
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Turn off notifications"
+     ],
+     "texte": "pukeudu [[aina samoin]]"
+    },
+    "T2": {
+     "en": [
+      "5."
+     ],
+     "fr": "5.",
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      "Don't have",
+      "notifications on for",
+      "every event in every",
+      "app, you don't need to",
+      "respond instantly"
+     ],
+     "texte": "obama käytti vain harmaita tai sinisiä pukuja, jotta [[valintoja olisi vähemmän]] joka päivä"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_116167b0.jpg",
+      "boite": [
+       200,
+       0,
+       1326,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "be comfortable being",
+      "uncomfortable"
+     ],
+     "texte": "sano ei [[paljon useammin]]"
+    },
+    "T2": {
+     "en": [
+      "do things that make your",
+      "brain work:"
+     ],
+     "texte": "jokainen kyllä vie tilaa joltain muulta"
+    },
+    "T3": {
+     "en": [
+      "difficult books, hard",
+      "conversations, learning",
+      "unfamiliar skills, solving",
+      "problems without",
+      "immediately searching",
+      "the answer"
+     ],
+     "texte": "steve jobs sanoi vuonna 1997: keskittyminen on [[sitä, että sanoo ei]]. palattuaan appleen hän karsi suurimman osan tuotteista"
+    },
+    "T4": {
+     "en": [
+      "cognitive growth rarely happens while you're",
+      "doing what already feels easy"
+     ],
+     "texte": "aikasi on rajallista, suojele sitä [[kuin rahojasi]], tai vielä enemmän"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_14886a97.jpg",
+      "boite": [
+       0,
+       200,
+       1760,
+       1266
+      ]
+     }
+    }
+   }
+  }
+ }
+}

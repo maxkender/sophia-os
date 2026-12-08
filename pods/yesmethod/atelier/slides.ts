@@ -52,6 +52,8 @@ export type Zone = {
   aligne?: "gauche";
   /** `aligne: "gauche"` : le retrait du texte depuis le bord gauche de la zone (la zone déborde un peu de ses lettres pour toutes les effacer). */
   retrait?: number;
+  /** `pastille` : sa police quand ce n'est pas League Spartan (« glacial », « glacialFin ») : ses slides de texte en Glacial Indifference. */
+  police?: "glacial" | "glacialFin";
   /** `efface` : le décalage de la photo recopiée ; sans décalage, chaque rangée passe en dégradé de la couleur à gauche de la zone à celle à droite (un fond d'assiette, du marbre). */
   decalage?: [number, number];
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -191,7 +193,14 @@ function coupe(ctx: Ctx, texte: string, max: number): string[] {
   }
   return out;
 }
-function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: string) {
+// Glacial Indifference n'a pas les lettres de hu, sr, ro et tr : League Spartan pour ces langues.
+const SANS_GLACIAL = new Set(["hu", "sr", "ro", "tr"]);
+function policeDe(z: Zone, langue: string): string {
+  if (!z.police) return POLICE.gras;
+  if (SANS_GLACIAL.has(langue)) return z.police === "glacialFin" ? POLICE.moyen : POLICE.gras;
+  return POLICE[z.police];
+}
+function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: string, langue = "en") {
   const [x, y, l, h] = z.box;
   const depart = z.taille ?? 60;
   const pasK = z.pas ?? 1.4;
@@ -199,12 +208,12 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
   let t = depart;
   let lignes: string[] = [];
   for (; t >= depart * 0.7; t -= 1) {
-    police(ctx, POLICE.gras, t);
+    police(ctx, policeDe(z, langue), t);
     lignes = coupe(ctx, texte, max - t * 0.8);
     if (lignes.every((s) => ctx.measureText(s).width <= max - t * 0.8) && lignes.length * t * pasK <= Math.max(h, depart * pasK * 2) + depart * pasK) break;
   }
   if (t < depart * 0.7) throw new Error(`${ou} : « ${texte} » ne tient pas (${max} px de large)`);
-  police(ctx, POLICE.gras, t);
+  police(ctx, policeDe(z, langue), t);
   // Sa forme rose : ses rangées pleines, du haut au bas.
   const pleines = forme.rangs.flatMap((r, j) => (r ? [j] : []));
   const haut = y + (pleines[0] ?? 0), bas = y + (pleines.at(-1) ?? h - 1) + 1;
@@ -446,7 +455,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const texte = t[z.id];
       if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
       const forme = viderPastille(ctx, z.box);
-      ecrirePastilles(ctx, z, texte, forme, `${ou} ${z.id}`);
+      ecrirePastilles(ctx, z, texte, forme, `${ou} ${z.id}`, langue);
     }
   }
   // Qualité 86 : 7 langues × 7 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).

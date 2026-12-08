@@ -179,7 +179,9 @@
      ],
      "efface": "masque",
      "couleur": "lettres",
-     "gras": true
+     "gras": true,
+     "grain": 1,
+     "noir": 60
     }
    ],
    "es": {

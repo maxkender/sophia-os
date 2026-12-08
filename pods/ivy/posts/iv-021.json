@@ -1,0 +1,576 @@
+{
+ "id": "iv-021",
+ "theme": "amarillo",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7677772951059565832",
+  "vues": 15900,
+  "publie_le": "2026-08-25",
+  "accroche": "3 Hobbies que puedes aprender si estás aburrida"
+ },
+ "titre": {
+  "es": "3 Hobbies que puedes aprender si estás aburrida",
+  "en": "3 Hobbies you can learn when you're bored",
+  "sr": "3 hobija koje možeš da naučiš kad ti je dosadno",
+  "hu": "3 hobbi, amit megtanulhatsz, ha unatkozol",
+  "it": "3 hobby che puoi imparare quando ti annoi",
+  "ro": "3 hobby-uri pe care le poți învăța când te plictisești",
+  "de": "3 Hobbys, die du lernen kannst, wenn dir langweilig ist"
+ },
+ "legendes": {
+  "es": "Ideas para las tardes de aburrimiento 🧶🌸 #hobbies #aburrida #aprender #manualidades #fyp",
+  "en": "Ideas for bored afternoons 🧶🌸 #hobbies #bored #learning #crafts #fyp",
+  "sr": "Ideje za dosadna popodneva 🧶🌸 #hobiji #dosada #učenje #ručnirad #fyp",
+  "hu": "Ötletek unalmas délutánokra 🧶🌸 #hobbi #unalom #tanulás #kézművesség #fyp",
+  "it": "Idee per i pomeriggi di noia 🧶🌸 #hobby #noia #imparare #faidate #fyp",
+  "ro": "Idei pentru după-amiezile plictisitoare 🧶🌸 #hobby #plictiseala #invatare #handmade #fyp",
+  "de": "Ideen für langweilige Nachmittage 🧶🌸 #hobbys #langeweile #lernen #handarbeit #fyp"
+ },
+ "musique": {
+  "titre": "GASLIGHT",
+  "url": "https://www.tiktok.com/music/GASLIGHT-7086563693013518338"
+ },
+ "notes": "Remake (règle du 6/12) de son post prouvé du 25/8 (15,9 k vues) « 3 Hobbies que puedes aprender si estás aburrida » : son accroche et sa promesse, nos hobbies à nous, jamais les siens (dactylographie, morse, aquarelle) ni ceux d’iv-004. Artura au point 2, logo au rendu. Faits : The Musicians de Caravaggio (1597, Met 435844) : le joueur de cornet à l’arrière-plan est généralement tenu pour un autoportrait (notice du Met) ; la pyramide olfactive d’un parfum (notes de tête, de cœur, de fond). 7 langues traduites à la main (7/12).",
+ "oeuvres": {
+  "images/objets/eventail-plie.png": {
+   "musee": "The Met",
+   "id": "209729",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1775",
+   "url": "https://www.metmuseum.org/art/collection/search/209729"
+  },
+  "images/objets/violon.png": {
+   "musee": "The Met",
+   "id": "503057",
+   "titre": "Violin",
+   "artiste": "Nicolò Amati (Cremona 1596–1684 Cremona)",
+   "date": "1669",
+   "url": "https://www.metmuseum.org/art/collection/search/503057"
+  },
+  "images/objets/boite-couture.png": {
+   "musee": "The Met",
+   "id": "7404",
+   "titre": "Sewing Box",
+   "artiste": "",
+   "date": "ca. 1840",
+   "url": "https://www.metmuseum.org/art/collection/search/7404"
+  },
+  "images/objets/ciseaux-acier.png": {
+   "musee": "The Met",
+   "id": "188525",
+   "titre": "Scissors",
+   "artiste": "Pedro Diaz",
+   "date": "1738 (?)",
+   "url": "https://www.metmuseum.org/art/collection/search/188525"
+  },
+  "images/oeuvres/musiciens.jpg": {
+   "musee": "The Met",
+   "id": "435844",
+   "titre": "The Musicians",
+   "artiste": "Caravaggio (Michelangelo Merisi)",
+   "date": "1597",
+   "url": "https://www.metmuseum.org/art/collection/search/435844"
+  },
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/vase-tulipes.png": {
+   "musee": "The Met",
+   "id": "201790",
+   "titre": "Tulip vase from a garniture",
+   "artiste": "Vienna",
+   "date": "ca. 1725",
+   "url": "https://www.metmuseum.org/art/collection/search/201790"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/eventail-plie.png",
+     "x": -20,
+     "y": 10,
+     "l": 360,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/violon.png",
+     "x": 850,
+     "y": 960,
+     "l": 150,
+     "rot": 12
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies",
+     "que puedes",
+     "{aprender} si",
+     "estás {aburrida}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies you",
+     "can {learn}",
+     "when you're",
+     "{bored}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija koje",
+     "možeš da {naučiš}",
+     "kad ti je",
+     "{dosadno}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amit",
+     "{megtanulhatsz},",
+     "ha {unatkozol}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby che",
+     "puoi {imparare}",
+     "quando ti",
+     "{annoi}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri",
+     "pe care le poți",
+     "{învăța} când",
+     "te {plictisești}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys, die du",
+     "{lernen} kannst,",
+     "wenn dir",
+     "{langweilig} ist"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/boite-couture.png",
+     "x": 740,
+     "y": 400,
+     "l": 320,
+     "rot": 5
+    },
+    {
+     "image": "images/objets/ciseaux-acier.png",
+     "x": 820,
+     "y": 760,
+     "l": 420,
+     "rot": -62
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Tejer",
+    "texte": "¿Sabrías tejer tu propia **bufanda** con dos agujas?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Montar los puntos",
+     "Punto del derecho",
+     "Punto del revés",
+     "Tu primera bufanda"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Knit",
+    "texte": "Could you knit your own **scarf** with two needles?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Casting on",
+     "Knit stitch",
+     "Purl stitch",
+     "Your first scarf"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Pleteš",
+    "texte": "Da li bi umela da ispleteš svoj **šal** sa dve igle?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Nabacivanje očica",
+     "Pravo pletenje",
+     "Krivo pletenje",
+     "Tvoj prvi šal"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Kötni",
+    "texte": "Meg tudnád kötni a saját **sáladat** két tűvel?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Szemfelszedés",
+     "Simaszem",
+     "Fordított szem",
+     "Az első sálad"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Fare la maglia",
+    "texte": "Sapresti fare la tua **sciarpa** con due ferri?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Avviare le maglie",
+     "Il punto diritto",
+     "Il punto rovescio",
+     "La tua prima sciarpa"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Tricotezi",
+    "texte": "Ai ști să-ți tricotezi singură un **fular** cu două andrele?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Montarea ochiurilor",
+     "Ochiul pe față",
+     "Ochiul pe dos",
+     "Primul tău fular"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Stricken",
+    "texte": "Könntest du dir mit zwei Nadeln einen **Schal** stricken?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Maschen anschlagen",
+     "Rechte Maschen",
+     "Linke Maschen",
+     "Dein erster Schal"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/musiciens.jpg",
+     "x": 720,
+     "y": 920,
+     "l": 340,
+     "rot": 3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Descubre",
+    "titre": "Los secretos del arte",
+    "texte": "¿Sabías que **Caravaggio** probablemente se pintó a sí mismo en **Los músicos**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Autorretratos",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Discover",
+    "titre": "Art's secrets",
+    "texte": "Did you know **Caravaggio** probably painted himself into **The Musicians**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "Self-portraits",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Otkrij",
+    "titre": "Tajne umetnosti",
+    "texte": "Da li si znala da je **Karavađo** verovatno naslikao sebe u **Muzičarima**?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Autoportrete",
+     "Njihovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Fedezd fel",
+    "titre": "A művészet titkait",
+    "texte": "Tudtad, hogy **Caravaggio** valószínűleg önmagát is megfestette a **Zenészek** című képen?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Önarcképek",
+     "A története"
+    ]
+   },
+   "it": {
+    "surtitre": "Scopri",
+    "titre": "I segreti dell'arte",
+    "texte": "Sapevi che **Caravaggio** probabilmente ritrasse se stesso nei **Musici**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Autoritratti",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Descoperă",
+    "titre": "Secretele artei",
+    "texte": "Știai că **Caravaggio** probabil s-a pictat pe sine în **Muzicienii**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Autoportrete",
+     "Povestea ei"
+    ]
+   },
+   "de": {
+    "surtitre": "Entdecke",
+    "titre": "Geheimnisse der Kunst",
+    "texte": "Wusstest du, dass sich **Caravaggio** wohl selbst in **Die Musiker** gemalt hat?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Selbstporträts",
+     "Seine Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/flacon-parfum.png",
+     "x": 790,
+     "y": 380,
+     "l": 230,
+     "rot": 4
+    },
+    {
+     "image": "images/objets/vase-tulipes.png",
+     "x": 720,
+     "y": 980,
+     "l": 320,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Perfumería",
+    "texte": "¿Sabías que un perfume tiene **notas de salida**, de **corazón** y de **fondo**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Las familias olfativas",
+     "Notas y acordes",
+     "Aceites esenciales",
+     "Tu primer perfume"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "Perfumery",
+    "texte": "Did you know a perfume has **top**, **heart** and **base** notes?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Scent families",
+     "Notes and accords",
+     "Essential oils",
+     "Your first perfume"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Parfimeriju",
+    "texte": "Da li si znala da parfem ima **gornje**, **srednje** i **bazne** note?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Mirisne porodice",
+     "Note i akorde",
+     "Eterična ulja",
+     "Tvoj prvi parfem"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Parfümkészítést",
+    "texte": "Tudtad, hogy egy parfümnek **fej-**, **szív-** és **alapjegyei** vannak?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Illatcsaládok",
+     "Jegyek és akkordok",
+     "Illóolajok",
+     "Az első parfümöd"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "Profumeria",
+    "texte": "Sapevi che un profumo ha **note di testa**, di **cuore** e di **fondo**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Le famiglie olfattive",
+     "Note e accordi",
+     "Oli essenziali",
+     "Il tuo primo profumo"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Parfumerie",
+    "texte": "Știai că un parfum are **note de vârf**, de **inimă** și de **bază**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Familiile olfactive",
+     "Note și acorduri",
+     "Uleiuri esențiale",
+     "Primul tău parfum"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "Parfümkunde",
+    "texte": "Wusstest du, dass ein Parfüm **Kopf-**, **Herz-** und **Basisnoten** hat?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Duftfamilien",
+     "Noten und Akkorde",
+     "Ätherische Öle",
+     "Dein erstes Parfüm"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "El {aburrimiento} también puede ser el principio de algo {bonito}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "{Boredom} can be the start of something {beautiful}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "{Dosada} može da bude početak nečeg {lepog}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Az {unalom} is lehet valami {szép} kezdete"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Anche la {noia} può essere l'inizio di qualcosa di {bello}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "{Plictiseala} poate fi începutul a ceva {frumos}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Auch {Langeweile} kann der Anfang von etwas {Schönem} sein"
+    ]
+   }
+  }
+ ]
+}

@@ -7,12 +7,12 @@
  * applications notées — identique au score Sophia pour un contenu Sophia seul,
  * qui garde exactement un passage et un appel Gemini.
  *
- * La consigne passée à `scoreRelevance` est le prompt stocké TEL QUEL
- * (`undefined` pour Sophia sans prompt : le défaut de `scoreRelevance`) : aucun
- * angle de label injecté (l'angle de placement, `angles_placement`, ne
- * sert qu'au placement : angle_placement.ts). Le texte envoyé à Gemini pour un contenu Sophia
- * est octet pour octet celui d'avant le multi-app. La colonne
- * `contenu_pertinences.angles` reste en base, toujours écrite à `null`.
+ * La consigne passée à `scoreRelevance` est le prompt stocké (`undefined` pour
+ * Sophia sans prompt : le défaut de `scoreRelevance`), suivi depuis le 7/12 (Max)
+ * de l'angle ACTIF du label du contenu pour cette application (`angles_placement`,
+ * `blocConsignePertinence`), pour TOUTES les applications. Sans angle, le prompt
+ * est octet pour octet celui d'avant. L'angle lu est noté dans
+ * `contenu_pertinences.angles` (`null` sans angle).
  *
  * Les décisions pures (applications à noter, finalisation,
  * éligibilité, file du rattrapage) sont en tête de fichier et testées dans
@@ -23,14 +23,16 @@
  * d'import et les réglages de scoring arrivent par injection.
  */
 import { clePromptPertinence } from "./applications.ts";
+import { blocConsignePertinence } from "./angle_placement.ts";
 import {
+  chargerAnglePlacement,
   chargerApplicationsMoteur,
   chargerLabelsDuContenu,
   chargerLiensLabels,
   schemaMultiAppPret,
 } from "./applications_moteur.ts";
 import { baseDeTraduction, type LigneLangueBase } from "./deck_langue.ts";
-import { scoreRelevance } from "./gemini.ts";
+import { DEFAULT_RELEVANCE_PROMPT, scoreRelevance } from "./gemini.ts";
 import {
   applicationsServies,
   ID_SOPHIA,
@@ -476,6 +478,25 @@ interface ContextePertinence {
   applications: ApplicationMoteur[];
 }
 
+/**
+ * 7/12 (Max) : le prompt de pertinence d'une application, suivi de l'angle actif du
+ * label du contenu pour elle (`blocConsignePertinence`). Sans angle : le prompt tel
+ * quel (`undefined` pour Sophia sans prompt stocké, comme avant). Ne lève jamais :
+ * une lecture d'angle en panne vaut « pas d'angle » (`chargerAnglePlacement`).
+ */
+export async function consignePertinence(
+  supabase: Supabase,
+  contenuId: string,
+  app: { id: string; nom: string },
+  prompt: string | undefined,
+  lireAngle: (supabase: Supabase, contenuId: string, applicationId: string) => Promise<string> = chargerAnglePlacement,
+): Promise<{ instructions: string | undefined; angle: string | null }> {
+  const angle = (await lireAngle(supabase, contenuId, app.id)).trim();
+  const bloc = blocConsignePertinence(angle, app.nom);
+  if (!bloc) return { instructions: prompt, angle: null };
+  return { instructions: `${prompt ?? DEFAULT_RELEVANCE_PROMPT}${bloc}`, angle };
+}
+
 async function chargerContexte(
   supabase: Supabase,
   contenuId: string,
@@ -572,10 +593,11 @@ export async function noterPertinenceImport(
   const suivante = prochaineANoter(aNoter, notees);
 
   if (suivante) {
+    const consigne = await consignePertinence(supabase, contenu.id, suivante.app, suivante.prompt);
     const { score, reason } = await deps.scoreRelevance({
       caption: contenu.titre ?? "",
       hookText,
-      instructions: suivante.prompt,
+      instructions: consigne.instructions,
     });
     const { error } = await supabase.from("contenu_pertinences").upsert(
       {
@@ -583,8 +605,8 @@ export async function noterPertinenceImport(
         application_id: suivante.app.id,
         score: scoreStockable(score),
         raison: reason,
-        // Colonne héritée des angles de label (abandonnés) : plus alimentée.
-        angles: null,
+        // 7/12 : l'angle du label lu par la pertinence (null sans angle).
+        angles: consigne.angle,
         prompt_cle: suivante.cle,
         note: null,
         // Provisoire jusqu'à l'étape 4 (note d'import). Sophia : éligible —
@@ -903,10 +925,11 @@ export async function noterContenuBackfill(
     .maybeSingle();
   if (errLigne) throw new Error(`Deck source de ${contenuId} : ${messageErreur(errLigne)}`);
 
+  const consigne = await consignePertinence(supabase, contenuId, app, prompt);
   const { score, reason } = await deps.scoreRelevance({
     caption: c.titre ?? "",
     hookText: accrocheDepuisLigneSource(ligne as LigneLangueBase | null),
-    instructions: prompt,
+    instructions: consigne.instructions,
   });
   const stocke = scoreStockable(score);
   const forcee = Boolean(c.import_elo_force_seuil);
@@ -938,8 +961,8 @@ export async function noterContenuBackfill(
         score: stocke,
         minimum: (await chargerMinimumsPertinence(supabase, contenuId)).get(app.id),
       }),
-      // Colonne héritée des angles de label (abandonnés) : plus alimentée.
-      angles: null,
+      // 7/12 : l'angle du label lu par la pertinence (null sans angle).
+      angles: consigne.angle,
       prompt_cle: clePromptPertinenceApp(app),
       updated_at: new Date().toISOString(),
     },

@@ -1,0 +1,49 @@
+{
+  "source_id": "cs-o331",
+  "type_bleo": "full_test",
+  "titre": "how do you actually study for each subject #studytok #studytips #studymethod",
+  "musique_titre": "som original",
+  "musique_url": "https://www.tiktok.com/music/som-original-7320546915438430982",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @studyy.hackz (100,2 k vues, RÉCENT), règle du 6/12. Même structure (phrase entre guillemets, réponse, trois méthodes « best for », slide d'appli devenue la slide Sophia). Accroche reformulée et méthodes différentes de cs-o329 et cs-o330 : pomodoro, interleaving, notes Cornell. Angle examens. Sans émoji. Le label sert Sophia (20/11) : texte de base sans appli, une seule slide avec texte_sophia (« a micro-learning app like the Sophia app », culture générale, jamais de révision), sur un item de pause ou d'habitude, sur une photo sans personne. Angle de placement du label (ROUTINE §1.4, 30/11) appliqué à la slide Sophia. Images de toute la banque, son alterné. Règle du 6/12 : remakes des posts prouvés d abord.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "92b9f308",
+      "texte_overlay": "\"how do you actually study\nfor each subject?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "bb377411",
+      "texte_overlay": "this is what works for me.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "eb03ed0f",
+      "texte_overlay": "pomodoro\nbest for:\nmaths homework\nlong readings\nboring chapters",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "a7e12940",
+      "texte_overlay": "interleaving\nbest for:\nmaths\nphysics problems\nchemistry",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "17d63c3a",
+      "texte_overlay": "cornell notes\nbest for:\nhistory\nbiology\nlong lectures",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "cea45657",
+      "texte_overlay": "culture beyond the syllabus\nbest for:\nessays\norals\nstanding out",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg",
+      "texte_sophia": "short courses by university professors\non a micro-learning app like the Sophia app\nbest for:\nessays\norals\nstanding out"
+    }
+  ],
+  "remake_de": "https://www.tiktok.com/@studyy.hackz/photo/7709250211813559572"
+}

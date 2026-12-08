@@ -35,6 +35,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 	- `legende` (Open Sans Bold blanc, centré) : ses légendes posées sur la photo (« hobbies that will make you smarter » : 34 à 36 et 1,36 à 1,4 ; « if you start playing tennis at 28 »). `titre` avec `gras: true` : son titre en Playfair Display Bold. Une grande `taille` avec la `largeur` de son titre fait remplir à chaque langue la largeur du sien (sans trace de ses lettres aux bouts).
 	- `seuil` (zone effacée) : plus strict (230) sur un fond clair (pages, gobelet), pour ne prendre que le blanc de son texte ; `efface: "lignes"` : un filigrane gris sur un fond rayé à l'horizontale (« @l_reads », cg-003).
 	- `espace` (interlettrage, « well spoken » : -0,03 sur ses paragraphes) ; `aligne: "gauche"` (son paragraphe aligné à gauche).
+	- `carteC` : sa carte blanche CENTRÉE (« things you should NEVER tell people », cg-008) : titre Playfair Display Bold, puces « • » Open Sans centrées, `> ` conseil en gras ; `artura: true` pose le logo à droite du titre.
 	- `artura` : le logo seul, avec une ombre douce, dans une zone libre de la photo ; `flou` : une zone pixellisée (une célébrité, une marque) ; `image` (`src`), `masque` (efface sans rien écrire), `efface` (`"rangs"` ou `[dx, dy]`).
 5. Compare toujours ton rendu anglais à sa slide (recadre les deux côte à côte : la carte, le titre, le paragraphe) avant de traduire, puis chaque langue : la planche, la couverture, la slide Artura et la slide au texte le plus long en taille réelle.
 

@@ -12,7 +12,8 @@
  *   - par créneau : un créneau hors plan (contenu du plan plus servable à minuit,
  *     remplacement dans la journée une fois le plan du compte posé, compte absent
  *     du plan) est servi par BLEO lui-même : `bleo_remplacants` (0643, D49) rend
- *     les meilleurs candidats du compte, mêmes vivier et garde-fous que le tirage ;
+ *     les meilleurs candidats du compte, mêmes vivier et garde-fous que le tirage,
+ *     puis les remakes à juger de son label (0989), un compte par langue ;
  *   - si aucun ne passe, le créneau retombe sur la tierlist (`choisirContenu`),
  *     passage marqué `bras = 'temoin'` ;
  *   - global : `bleo.mode` repasse à `ombre` (interrupteur de l'OS), et la nuit
@@ -166,9 +167,12 @@ export function applicationsRemplacant(appVisee: string | null, appDuCreneau: st
 /**
  * Les candidats BLEO pour UN créneau hors plan (0643, D49), dans l'ordre où
  * les essayer : même vivier et mêmes garde-fous que le tirage (au thème),
- * relâchés au besoin, tirage pondéré par la valeur. Chaque candidat prend la
- * forme d'une ligne du plan (créneau 0, file `valeur`) pour passer par le même
- * service que le plan. Une lecture ratée rend [] : la tierlist reste le secours.
+ * relâchés au besoin, tirage pondéré par la valeur ; puis (0989) les remakes à
+ * juger du label, catégorie `juger`, pour qu'un compte absent du plan ne reçoive
+ * pas de la tierlist un full test quand son label a des remakes à juger. Chaque
+ * candidat prend la forme d'une ligne du plan (créneau 0) pour passer par le
+ * même service que le plan : file `juger` pour un remake à juger, `valeur` sinon.
+ * Une lecture ratée rend [] : la tierlist reste le secours.
  */
 export async function lireRemplacantsBleo(
   supabase: Supabase,
@@ -191,7 +195,7 @@ export async function lireRemplacantsBleo(
       contenuId: r.contenu_id as string,
       langue: r.langue as string,
       applicationId: (r.application_id as string | null) ?? null,
-      fileBleo: "valeur" as const,
+      fileBleo: r.categorie === "juger" ? "juger" as const : "valeur" as const,
       categorie: `remplacement · ${(r.categorie as string | null) ?? "valeur"}${r.relache ? ` · relâche ${r.relache}` : ""}`,
       valeurTirage: r.valeur == null ? null : Number(r.valeur),
     }));

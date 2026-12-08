@@ -148,96 +148,130 @@ Trois enseignements :
 2. **Notre « Prénom Nom » + « Prénom 24 » est presque absent du réel.** Les
    vrais comptes ont un nom affiché en un mot, souvent en minuscules ou avec un
    emoji, et une bio vide ou sans âge.
-3. **La moitié des vrais @ n'ont aucun chiffre, mais ils sont pris.** C'est la
-   tension à résoudre (lot 1, point 4) : les @ sans chiffre sont les plus
-   réalistes, et ce sont ceux qu'une recrue ne peut pas créer.
+3. **La moitié des vrais @ n'ont aucun chiffre, mais les plus simples sont
+   pris.** D'où le plan v2 : des @ tirés beaucoup plus au hasard (donc souvent
+   libres même sans chiffre), dont l'OS vérifie lui-même qu'ils sont libres
+   avant de les donner (lots 1 et 2).
 
 ---
 
-## 3. Le plan
+## 3. Le plan (v2, 08/12 : beaucoup plus de hasard, l'OS choisit et vérifie le @)
 
-Principe : **chaque proportion du générateur est réglée sur les chiffres du
-relevé (2.6)**, langue par langue quand elles diffèrent (la part de bios vides
-va de 11 % en allemand à 54 % en roumain). Les chantiers sont rangés par effet
-attendu pour le temps passé. Les cibles sont celles du relevé, à ± 5 points.
+Deux principes (Max, 08/12) :
 
-### Lot 1 : le @ (1 jour)
+- **C'est l'OS qui met le @, jamais la recrue.** Il donne un @ dont il a vérifié
+  lui-même qu'il est libre sur TikTok, et un @ de secours vérifié aussi.
+- **Le hasard partout.** Plus de formules : chaque identité est assemblée au
+  hasard à partir de grandes réserves de pièces, puis déformée au hasard, avec
+  les proportions du relevé (2.6) comme seul garde-fou. Deux comptes ne doivent
+  plus pouvoir se ressembler par construction.
 
-1. **Supprimer le format classique** : tous les thèmes passent par les @ variés
-   (`THEMES_VARIES` disparaît).
-2. **Ne plus mettre le thème dans le @** : le mot du thème passe de « toujours »
-   (classique) ou « une fois sur cinq » (variés) à **rare (≤ 5 %)**. Les mots
-   du quotidien restent, à petite dose.
-3. **Le nombre** : aujourd'hui 3 chiffres dans 74 % des @. Cible quand il y a
-   un nombre : 1 chiffre ~25 %, 2 chiffres ~30 %, 3 chiffres ~20 %,
-   4 chiffres ~10 % (presque jamais une année), 5 et plus ~15 %. Plus de
-   nombres au milieu (8 %).
-4. **Les @ sans chiffre** (51 % du réel, 0 % chez nous) : proposer à la recrue
-   le @ **sans chiffre** et lui dire d'ajouter un chiffre ou une lettre s'il est
-   pris. L'OS lit déjà le @ réellement créé (`handles_proposes`, 0444). On
-   obtient ainsi la forme du réel au lieu d'un nombre imposé. **Décision à prendre.**
-5. **Les silhouettes** : un seul mot sans séparateur en tête (~30 %), puis
-   `w.w`, `w_w`, `w` + nombre ; le point passe de 71 % à ~20 %, le tiret bas
-   reste ~20 %, sans séparateur ~60 %. Le @ ne commence par un prénom
-   qu'environ une fois sur quatre (surnom, nom de famille, mot quelconque).
-   Longueur moyenne visée : 12 caractères.
-6. **Tests** (`personaIdentite.test.ts`) : retourner « les autres labels
-   gardent le format classique », et ajouter les cibles ci-dessus.
+### Lot 1 : un générateur de @ par tirages en chaîne (2 jours)
 
-### Lot 2 : les noms (1 à 2 jours)
+Le @ n'est plus une formule (`prenom.mot123`) mais une suite de tirages, chacun
+au hasard :
 
-1. **Accorder le nom de famille au genre** : `nomFeminin(nom, langue)` pour pl,
-   cs, sk, bg, ru, lt, lv, el, sl, hr (-ski → -ska, -ov → -ova, -ák → -áková,
-   -as → -aitė…), avec un test par langue.
-2. **Les accents dans le nom affiché** (13 % des vrais noms en ont, 24 % en
-   hongrois) : une forme accentuée pour le nom affiché, la forme ASCII pour le @.
-3. **Le nom affiché**, cible du relevé : un seul mot ~65 % (prénom, surnom,
-   diminutif, ou le @ lui-même ~20 %), deux mots ~25 % (« Prénom Nom »
-   seulement ~5 %), trois mots ou plus ~10 % ; tout en minuscules ~30 %, emoji
-   ~25 %, ponctuation déco (`|`, `•`, `~`) ~15 %, chiffre ~10 %.
-4. **Agrandir les listes** à partir des statistiques officielles des naissances
-   1996-2008 : ~150 prénoms par genre et ~200 noms par langue, pondérés par
-   leur fréquence réelle, avec 5 à 10 % de prénoms d'origines présentes dans le
-   pays. (Le relevé ne sert pas ici : les noms affichés réels sont souvent des
-   surnoms, et on ne recopie aucun nom.)
+1. **La graine** (une seule par @), tirée parmi :
+   | Graine | Part | Exemples de forme |
+   | --- | --- | --- |
+   | Prénom | ~25 % | `lena`, `matteo` |
+   | Diminutif ou surnom | ~15 % | `magda`, `kiki`, `nico`, `lulu` |
+   | Prénom + nom (entier, abrégé, initiale) | ~15 % | `lenahorvath`, `lena.hrvt`, `lenah` |
+   | Nom de famille seul | ~5 % | `horvath`, `thehorvath` |
+   | Mot du quotidien (langue du compte ou anglais, **jamais le thème**) | ~15 % | `kavehaz`, `sunnyside` |
+   | Syllabes prononçables tirées au hasard | ~15 % | `zeyla`, `mirro`, `kxtie` |
+   | Deux mots | ~5 % | `slow.sunday` |
+   | Initiales + mot ou syllabes | ~5 % | `lh.nova` |
+2. **Zéro à trois déformations**, tirées au hasard : lettre doublée ou triplée
+   (`lenaaa`), voyelles retirées (`lna`), lettres changées (c→k, s→z, i→y,
+   ie→y), lettre ajoutée au début ou à la fin (`x`, `z`, `o`, `i`, `y`),
+   préfixe (`its`, `im`, `just`, `not`, `ur`, `the`, et ceux de la langue),
+   ordre inversé, mot coupé.
+3. **Les séparateurs**, au hasard : aucun (~60 %), `_` (~20 %), `.` (~20 %),
+   parfois deux, parfois un `_` final.
+4. **Le nombre**, d'après le relevé : **aucun dans ~50 % des @**, sinon 1 chiffre
+   ~25 %, 2 ~30 %, 3 ~20 %, 4 ~10 % (presque jamais une année), 5 et plus ~15 %,
+   à la fin ou au milieu.
+5. **Le thème du label n'apparaît presque plus** (≤ 5 %).
+6. **Pas de répétition côte à côte** : la graine, la silhouette et le nombre de
+   chiffres ne reprennent pas ceux des ~30 derniers comptes du même label et de
+   la même langue, ni ceux du même posteur.
 
-### Lot 3 : les bios (1 jour)
+Les réserves de pièces grossissent pour nourrir le hasard : ~150 prénoms par
+genre et ~200 noms de famille par langue (statistiques officielles des
+naissances 1996-2008, pondérés par leur fréquence), une table de diminutifs et
+surnoms par langue, ~100 mots du quotidien par langue (hors thème), un tirage de
+syllabes propre à chaque langue (les sons du hongrois ne sont pas ceux du
+turc).
 
-1. **Bio vide** à la part de la langue : de ~10 % (de) à ~50 % (ro), 32 % en
-   médiane.
-2. **L'âge et le prénom presque disparaissent** : âge ~5 % (53 % aujourd'hui),
-   année de naissance ~1 % (16 %), prénom ~5 % (55 %).
-3. **Des bios plus longues et plus variées** (médiane 39 caractères contre 19) :
-   plusieurs lignes ~20 %, drapeau ou 📍 + ville ~10 %, emojis seuls ~5 %,
-   centres d'intérêt séparés par `·` ou `|`, quelques bios en anglais dans les
-   comptes non anglophones (~5 %, jusqu'à 13 % en el et de).
-4. **10 à 15 phrases par famille et par langue** au lieu de 3 à 7, relues par
-   un natif (le circuit de relecture native existe déjà).
-5. Jamais de lien, d'autre réseau, de « follow » ni le nom de l'application,
-   même si 20 % des vrais comptes renvoient vers un autre réseau.
+Cible : plusieurs millions de @ possibles par langue et par genre, et les
+proportions du relevé (± 5 points) sur 2 000 tirages.
 
-### Lot 4 : pas deux fois la même chose côte à côte (1 jour)
+### Lot 2 : l'OS vérifie que le @ est libre (1 jour)
 
-1. Au tirage, lire les ~30 derniers comptes **du même label et de la même
-   langue** et ceux **du même posteur**, et écarter ce qui s'y trouve déjà :
-   même silhouette de @, même mot, même nom de famille, même forme de nom
-   affiché, même famille de bio. C'est ce qui empêche « pogon, pogon, pogon ».
-2. Photo de profil : jamais une photo déjà portée par un autre compte (contrôle
-   sur `avatar_url`, plus seulement `used_count`).
+1. Le générateur sort **8 candidats** différents. L'OS lit leur page TikTok
+   (`lireProfilTiktokFiable`, déjà utilisée pour le warm-up : `statusCode`
+   10221 = le compte n'existe pas) et garde **le premier libre**, et le suivant
+   comme **@ de secours**. Une page illisible ne compte jamais comme libre.
+2. Si aucun des 8 n'est libre, on garde leurs formes et on y ajoute un nombre
+   (toujours selon les proportions du relevé), puis on vérifie à nouveau.
+3. Si la recrue ne peut quand même pas créer le @ (TikTok réserve parfois un @
+   qui n'existe plus), l'OS lui donne **son @ de secours**, déjà vérifié : elle
+   ne choisit jamais. Le circuit 0444 reste pour lire ce qu'elle a vraiment créé.
+4. Coût : 30 à 60 comptes créés par jour (novembre, début décembre) × 8
+   lectures ≈ 250 à 500 lectures de plus par jour, à côté des 1 500 à 2 000 que fait déjà le warm-up (5 à 8 % de pages
+   illisibles ces 7 derniers jours). Si TikTok bloque davantage : une **réserve
+   de @ vérifiés** par langue et par genre, remplie la nuit par une tâche
+   planifiée, et revérifiée au moment de l'attribution.
 
-### Lot 5 : le relevé des vrais comptes (fait le 08/12)
+### Lot 3 : le nom affiché, tiré au hasard aussi (1 jour)
 
-Fait (section 2.6 et annexe). À refaire si on ouvre une langue nouvelle, avec
-le même protocole (~0,55 $ par langue).
+1. **Accorder le nom de famille au genre** (pl, cs, sk, bg, ru, lt, lv, el, sl,
+   hr : Dąbrowska, Růžičková, Georgieva, Jankauskaitė, Papadopoulou), avec un
+   test par langue.
+2. **La forme**, tirée selon le relevé : un mot ~65 % (prénom, prénom accentué,
+   diminutif, le @ lui-même ~20 %, prénom aux lettres doublées), deux mots ~25 %
+   (prénom + initiale, prénom + emoji, « Prénom Nom » ~5 %), trois mots ou
+   plus ~10 %.
+3. **La casse et la décoration**, tirées à part : minuscules ~30 %, capitales
+   ~55 %, majuscules ~3 % ; emoji ~25 % (grande réserve, sans thème) ;
+   `|`, `•`, `~`, `✦` ~15 % ; chiffre ~10 % ; accents dans le nom affiché.
+4. **Le lien avec le @ est lui aussi tiré** : le @ ne reprend le prénom affiché
+   qu'environ une fois sur deux.
 
-### Lot 6 : mesurer, pour ne pas revenir en arrière (½ journée)
+### Lot 4 : la bio, assemblée au hasard (1 jour)
 
-1. Un test vitest « empreinte » : 2 000 identités tirées par langue, comparées
-   aux cibles du relevé (± 5 points) ; aucune silhouette de @ > 35 %, aucun nom
-   de famille > 3 %.
-2. La même mesure sur la base chaque semaine, sur les comptes créés dans les
-   7 derniers jours (les requêtes de la section 2 et le script du relevé
-   servent de base).
+1. **Vide** dans la part de la langue (de ~10 % en allemand à ~50 % en roumain).
+2. Sinon, **1 à 3 blocs tirés au hasard** et reliés au hasard (retour à la
+   ligne, `|`, `·`, rien) : une phrase du quotidien, des centres d'intérêt, un
+   drapeau ou 📍 + une ville du pays (~10 %), une ligne d'emojis, des études ou
+   un métier, une courte citation. Âge ~5 %, année de naissance ~1 %, prénom
+   ~5 %.
+3. **10 à 15 phrases par famille et par langue**, relues par un natif ; ~5 %
+   de bios en anglais dans les comptes non anglophones.
+4. Toujours interdits : lien, autre réseau, « follow », nom de l'application.
+
+### Lot 5 : un style par compte (½ journée)
+
+Pour que les quatre pièces se tiennent sans se répéter, chaque compte tire
+d'abord un **style** au hasard (sobre : nom en minuscules, pas de bio ;
+« aesthetic » : `✦`, `☁️`, mots doux ; sportif ; classique : « Prénom Nom » et
+une phrase ; pseudo : un surnom partout…). Le style déplace les probabilités
+des lots 1, 3 et 4 sans rien imposer, et ne dépend pas du thème du label.
+
+### Lot 6 : photo de profil
+
+Jamais une photo déjà portée par un autre compte (contrôle sur `avatar_url`,
+plus seulement `used_count`).
+
+### Lot 7 : mesurer (½ journée)
+
+1. Test vitest « empreinte » : 2 000 identités par langue, comparées au relevé
+   (± 5 points) ; aucune silhouette de @ > 35 %, aucune graine > 1 %, aucun nom
+   de famille > 3 % ; deux tirages de suite ne partagent ni graine ni silhouette.
+2. La même mesure sur la base chaque semaine (comptes des 7 derniers jours).
+3. Le relevé des vrais comptes est refait pour toute langue nouvelle
+   (`scripts/releve-identites/`, ~0,55 $ par langue).
 
 ### Ce qui ne change pas
 
@@ -257,17 +291,14 @@ le même protocole (~0,55 $ par langue).
    affiché et la photo avant la vague (TikTok le permet, le @ seulement tous
    les 30 jours) ? Proposition : oui pour les photos partagées et la bio modèle,
    non pour le @.
-3. **@ sans chiffre (lot 1, point 4)** : proposer à la recrue un @ sans chiffre
-   et la laisser ajouter ce qu'il faut s'il est pris (l'OS lit le @ réel) ?
-   C'est le seul moyen d'avoir la forme du réel, au prix d'un peu plus de
-   @ à relire.
-4. **Bios vides** : d'accord pour un tiers de comptes sans bio, comme le réel ?
+3. **Bios vides** : d'accord pour un tiers de comptes sans bio, comme le réel ?
 
 ## 5. Ordre proposé
 
-Lot 1 → Lot 2 (accord au genre et accents d'abord) → Lot 3 → Lot 4 → Lot 6.
-Le relevé (lot 5) est fait : ses chiffres règlent directement les lots 1 à 3. Les lots 1 à 4 ne touchent que `_shared/persona*.ts` et leurs tests :
-un merge sur `main` redéploie `persona` et `manage-users`.
+Lot 1 + Lot 2 ensemble (le @ sans chiffre n'a de sens qu'avec la vérification),
+puis Lot 3 (accord au genre d'abord), Lot 4, Lot 5, Lot 6, et Lot 7 tout du
+long. Les lots 1 à 5 touchent `_shared/persona*.ts`, `profil_tiktok.ts` et
+leurs tests : un merge sur `main` redéploie `persona` et `manage-users`.
 
 ---
 

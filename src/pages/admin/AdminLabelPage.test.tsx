@@ -1,0 +1,125 @@
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { fireEvent, render, screen, within } from "@testing-library/react";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { versPageLabel } from "@/features/moteur/labels/pageLabel";
+import i18n from "@/locales";
+
+const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
+
+const api = vi.hoisted(() => ({ listerLabels: vi.fn(), majLabel: vi.fn(), lirePageLabel: vi.fn() }));
+vi.mock("@/features/moteur/api", () => ({ listerLabels: () => api.listerLabels(), majLabel: (id: string, patch: unknown) => api.majLabel(id, patch) }));
+vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
+  lirePageLabel: (id: string) => api.lirePageLabel(id),
+}));
+vi.mock("@/features/moteur/apiAngles", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
+  listerAnglesPlacement: async () => [],
+  listerLabels100Podz: async () => [],
+}));
+vi.mock("@/features/moteur/ApplicationContext", () => ({
+  useApplication: () => ({ applications: [{ id: ID_SOPHIA, slug: "sophia", nom: "Sophia", actif: true }] }),
+}));
+vi.mock("@/features/moteur/multiapp/useLabelsApplications", () => ({
+  useLabelsApplications: () => ({
+    liens: [{ label_id: "l1", application_id: ID_SOPHIA }],
+    multiDispo: true,
+    schemaAbsent: false,
+    erreurLiens: null,
+    reservesParLabel: new Map([["l1", new Map([[ID_SOPHIA, { label_id: "l1", application_id: ID_SOPHIA, contenus_prets: 40, passages_restants: 120, comptes: 8, demande_jour: 30, reserve_jours: 4 }]])]]),
+    reservesHistoriques: null,
+  }),
+}));
+// Les blocs repris de la page Labels ont leurs propres tests.
+vi.mock("@/features/moteur/labels/DetailLabel", () => ({ DetailLabel: () => <div data-testid="detail-label" /> }));
+vi.mock("@/features/moteur/labels/ReferencesLabel", () => ({ ReferencesLabel: () => <div data-testid="references-label" /> }));
+vi.mock("@/features/moteur/labels/AnglesDuLabel", () => ({ AnglesDuLabel: ({ nomApp }: { nomApp: string }) => <div data-testid="angles-du-label">{nomApp}</div> }));
+vi.mock("@/features/moteur/multiapp/LabelApplications", () => ({ LabelApplications: () => <div data-testid="label-applications" /> }));
+
+import { AdminLabelPage } from "./AdminLabelPage";
+
+const slides = (n: number, appli: number) =>
+  Array.from({ length: n }, (_, i) => ({ position: i + 1, url: `https://x/${i + 1}.jpg`, texte: i + 1 === appli ? "try the Sophia app" : `fact ${i + 1}`, appli: i + 1 === appli }));
+const PAGE = versPageLabel({
+  jours: [{ jour: "2026-12-01", posts: 4, vues: 52_000, mediane: 9000 }],
+  langues: [
+    { langue: "tr", posts: 2, vues: 40_000, mediane: 20_000, percees: 1, comptes: 1 },
+    { langue: "en", posts: 2, vues: 12_000, mediane: 6000, percees: 0, comptes: 2 },
+  ],
+  forme: { recente: 11_450, n_recente: 140, avant: 4633, n_avant: 113 },
+  exemples: [
+    { id: "en1", langue: "en", vues: 9000, handle: "ana.facts", publie_url: "https://www.tiktok.com/@ana.facts/photo/1", application_id: ID_SOPHIA, slides: slides(5, 4) },
+    { id: "tr1", langue: "tr", vues: 38_000, handle: "can", application_id: ID_SOPHIA, slides: slides(3, 3) },
+  ],
+});
+
+function rendre(id = "l1") {
+  const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+  return render(
+    <QueryClientProvider client={client}>
+      <MemoryRouter initialEntries={[`/admin/labels/${id}`]}>
+        <TooltipProvider>
+          <Routes>
+            <Route path="/admin/labels/:id" element={<AdminLabelPage />} />
+          </Routes>
+        </TooltipProvider>
+      </MemoryRouter>
+    </QueryClientProvider>,
+  );
+}
+
+describe("AdminLabelPage", () => {
+  beforeEach(async () => {
+    vi.clearAllMocks();
+    await i18n.changeLanguage("en");
+    api.listerLabels.mockResolvedValue([{ id: "l1", nom: "History", couleur: "#333", genre: "femme", created_at: "2026-01-01T00:00:00Z", manuel: false }]);
+    api.lirePageLabel.mockResolvedValue(PAGE);
+  });
+
+  it("les chiffres du label : la forme à âge égal, les percées, le stock en jours", async () => {
+    rendre();
+    const chiffres = within(await screen.findByTestId("chiffres-label"));
+    expect(chiffres.getByText("Rising")).toBeTruthy();
+    expect(chiffres.getByText("11,450 views at 3 days, against 4,633 the week before")).toBeTruthy();
+    const stock = screen.getByTestId("stock-sophia");
+    expect(stock.textContent).toContain("4.0 d");
+    expect(stock.textContent).toContain("40 contents ready · 120 passes left · 30 posts per day · 8 accounts");
+    expect(screen.getByTestId("angles-sophia").textContent).toContain("Sophia");
+  });
+
+  it("les exemples s'ouvrent sur l'anglais, slide par slide, la slide de l'appli encadrée", async () => {
+    rendre();
+    const exemple = await screen.findByTestId("exemple-en1");
+    expect(within(exemple).getAllByRole("listitem")).toHaveLength(5);
+    const appli = exemple.querySelector("[data-appli]")!;
+    expect(appli.textContent).toContain("try the Sophia app");
+    expect(appli.textContent).toContain("Sophia slide");
+    expect(exemple.textContent).toContain("Sophia on slide 4 of 5");
+    expect(within(exemple).getByRole("link", { name: /View on TikTok/ }).getAttribute("href")).toBe("https://www.tiktok.com/@ana.facts/photo/1");
+    expect(screen.queryByTestId("exemple-tr1")).toBeNull();
+  });
+
+  it("le français est proposé même sans post, et le dit ; une autre langue montre ses posts", async () => {
+    rendre();
+    await screen.findByTestId("exemple-en1");
+    fireEvent.click(screen.getByRole("button", { name: /French/ }));
+    expect(screen.getByTestId("exemples-vide").textContent).toBe("No post published in French in 90 days.");
+    fireEvent.click(screen.getByRole("button", { name: /Turkish/ }));
+    expect(screen.getByTestId("exemple-tr1")).toBeTruthy();
+  });
+
+  it("le tableau des langues : anglais d'abord, puis par vues", async () => {
+    rendre();
+    const lignes = (await screen.findAllByTestId(/^langue-/)).map((l) => l.getAttribute("data-testid"));
+    expect(lignes).toEqual(["langue-en", "langue-tr"]);
+  });
+
+  it("un label inconnu le dit, avec le retour à la liste", async () => {
+    rendre("inconnu");
+    expect(await screen.findByText("This label does not exist, or no longer does.")).toBeTruthy();
+    expect(screen.getByRole("link", { name: /Labels & apps/ }).getAttribute("href")).toBe("/admin/labels");
+  });
+});

@@ -69,6 +69,13 @@ describe("écrans posteur dans la langue des posteurs Mellow (08/12)", () => {
         expect(fautives).toEqual([]);
       });
 
+      it("chaque pluriel traduit a toutes les formes de la langue (sinon i18next repasse en anglais)", () => {
+        const formes = new Intl.PluralRules(l).resolvedOptions().pluralCategories;
+        const bases = new Set(Object.keys(textes).filter((k) => PLURIEL.test(k)).map((k) => k.replace(PLURIEL, "")));
+        const manquantes = [...bases].flatMap((b) => formes.filter((f) => textes[`${b}_${f}`] === undefined).map((f) => `${b}_${f}`));
+        expect(manquantes).toEqual([]);
+      });
+
       it("les clés traduites sont dans le périmètre posteur (scripts/i18n-posteur-keys.ts)", () => {
         const perimetre = new Set(CLES as string[]);
         const hors = Object.keys(textes).filter((k) => !perimetre.has(k) && !perimetre.has(`${k.replace(PLURIEL, "")}_other`));

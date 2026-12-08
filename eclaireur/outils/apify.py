@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Les outils TikTok de l'agent éclaireur (acteur Apify clockworks~tiktok-scraper).
+"""Les outils TikTok de l'agent éclaireur (acteurs Apify deepmine~tiktok-video-search
+pour la recherche, clockworks~tiktok-scraper pour les profils).
 
 Trois commandes, à lancer depuis la racine du dépôt :
 
   python3 -I eclaireur/outils/apify.py chercher --pays DE --reste 12.5 "Lernmethoden" "Abi Tipps"
-      Recherche par mots-clés (section Top). Rend les COMPTES qui publient des
+      Recherche par mots-clés, slideshows compris, sur les 3 derniers mois
+      (deepmine, 08/12 : 10 fois moins cher que clockworks et plus de
+      slideshows, avec toutes leurs images). Rend les COMPTES qui publient des
       slideshows, pas les posts : un compte trouvé dix fois compte une fois.
+      `--acteur clockworks` : l'ancienne recherche (section Top, sans date).
 
   python3 -I eclaireur/outils/apify.py profils --pays DE --reste 12.5 --posts 12 compte1 compte2
       Relève les derniers posts de chaque compte : part de slideshows, vues,
@@ -38,6 +42,12 @@ import time
 import urllib.request
 
 ACTEUR = "clockworks~tiktok-scraper"
+# 08/12 (veille 0a) : la recherche passe par deepmine~tiktok-video-search. Mesuré le 08/12 sur
+# 4 mots-clés × 15 : 16 slideshows sur 60 (clockworks : 11), toutes les images des slides
+# (`photos`), 0,0102 $ les 60 (clockworks : 0,103 $). Facturé au résultat : 0,00017 à
+# 0,00025 $ selon le palier ; on estime au plus haut.
+ACTEUR_RECHERCHE = "deepmine~tiktok-video-search"
+USD_PAR_RESULTAT_RECHERCHE = 0.00025
 API = "https://api.apify.com/v2"
 SORTIE = pathlib.Path(__file__).resolve().parents[1] / "sortie"
 # Mesuré le 12/11 sur 3 465 posts : 0,0031 $ le post. On estime un peu au-dessus.
@@ -60,13 +70,24 @@ def appel(url: str, corps: dict | None = None):
         return json.load(reponse)
 
 
-def lancer(entree: dict, attendus: int, reste: float) -> tuple[list[dict], float]:
+class RunEchoue(Exception):
+    pass
+
+
+def lancer(entree: dict, attendus: int, reste: float, acteur: str = ACTEUR, usd: float = USD_PAR_POST) -> tuple[list[dict], float]:
     """Lance un run, attend sa fin, rend (items, coût en $)."""
-    estime = attendus * USD_PAR_POST
+    try:
+        return executer(entree, attendus, reste, acteur, usd)
+    except RunEchoue as e:
+        sys.exit(str(e))
+
+
+def executer(entree: dict, attendus: int, reste: float, acteur: str, usd: float) -> tuple[list[dict], float]:
+    estime = attendus * usd
     if estime > reste:
         sys.exit(f"REFUS : environ {estime:.2f} $ pour {attendus} posts, il reste {reste:.2f} $ aujourd'hui.")
     # Asynchrone : le proxy de la session coupe une requête au bout de ~30 s.
-    run = appel(f"{API}/acts/{ACTEUR}/runs", entree)["data"]
+    run = appel(f"{API}/acts/{acteur}/runs", entree)["data"]
     debut = time.time()
     while run["status"] in ("READY", "RUNNING"):
         if time.time() - debut > 1500:
@@ -74,7 +95,7 @@ def lancer(entree: dict, attendus: int, reste: float) -> tuple[list[dict], float
         time.sleep(10)
         run = appel(f"{API}/actor-runs/{run['id']}")["data"]
     if run["status"] != "SUCCEEDED":
-        sys.exit(f"Run Apify {run['id']} : {run['status']}")
+        raise RunEchoue(f"Run Apify {run['id']} : {run['status']}")
     items, debut_lot = [], 0
     while True:
         lot = appel(f"{API}/datasets/{run['defaultDatasetId']}/items?clean=true&limit=1000&offset={debut_lot}")
@@ -92,8 +113,57 @@ def lancer(entree: dict, attendus: int, reste: float) -> tuple[list[dict], float
         time.sleep(5)
         cout = float(appel(f"{API}/actor-runs/{run['id']}")["data"].get("usageTotalUsd") or 0)
     if cout == 0 and items:
-        cout = len(items) * 0.0031
+        cout = len(items) * usd
     return items, cout
+
+
+def depuis_deepmine(item: dict) -> dict:
+    """Un résultat de deepmine~tiktok-video-search, aux noms de clockworks (le reste de l'outil,
+    `planche` compris, ne connaît que ceux-là)."""
+    photos = item.get("photos") or []
+    return {
+        "id": str(item.get("videoId") or ""),
+        "authorMeta": {
+            "name": item.get("authorUsername"),
+            "fans": item.get("authorFollowers"),
+            "signature": item.get("authorBio") or "",
+            "video": item.get("authorVideos"),
+        },
+        "isSlideshow": bool(item.get("isPhotoPost")),
+        "slideshowImageLinks": [{"downloadLink": u} for u in photos],
+        "playCount": item.get("plays"),
+        "diggCount": item.get("likes"),
+        "shareCount": item.get("shares"),
+        "collectCount": item.get("saves"),
+        "commentCount": item.get("comments"),
+        "createTimeISO": item.get("postedAt") or "",
+        "text": item.get("caption") or "",
+        "textLanguage": item.get("captionLanguage"),
+        "searchQuery": item.get("keyword"),
+        "webVideoUrl": item.get("videoUrl"),
+        "musicMeta": {"musicName": item.get("soundTitle")},
+        "source": ACTEUR_RECHERCHE,
+    }
+
+
+def rechercher(requetes: list[str], args) -> tuple[list[dict], float]:
+    """La recherche par mots-clés : deepmine (slideshows compris, 3 derniers mois), ou clockworks."""
+    if args.acteur == "clockworks":
+        return lancer(
+            {"searchQueries": requetes, "resultsPerPage": args.par, "proxyCountryCode": args.pays, **SANS_TELECHARGEMENT},
+            len(requetes) * args.par,
+            args.reste,
+        )
+    entree = {"keywords": requetes, "maxVideosPerKeyword": args.par, "datePosted": args.periode}
+    attendus = len(requetes) * args.par
+    # Proxy résidentiel du pays : les résultats locaux. S'il échoue, le proxy par défaut (résultats vus des États-Unis).
+    local = {"proxyConfiguration": {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"], "apifyProxyCountry": args.pays.upper()}}
+    try:
+        items, cout = executer({**entree, **local}, attendus, args.reste, ACTEUR_RECHERCHE, USD_PAR_RESULTAT_RECHERCHE)
+    except RunEchoue as e:
+        print(f"{e} avec le proxy {args.pays.upper()} : relance avec le proxy par défaut.")
+        items, cout = lancer(entree, attendus, args.reste, ACTEUR_RECHERCHE, USD_PAR_RESULTAT_RECHERCHE)
+    return [depuis_deepmine(i) for i in items], cout
 
 
 def garder(sorte: str, items: list[dict]) -> pathlib.Path:
@@ -138,11 +208,7 @@ def journal(sorte: str, pays: str, requete: str | None, items: list[dict], cout:
 
 def chercher(args) -> None:
     requetes = args.cibles
-    items, cout = lancer(
-        {"searchQueries": requetes, "resultsPerPage": args.par, "proxyCountryCode": args.pays, **SANS_TELECHARGEMENT},
-        len(requetes) * args.par,
-        args.reste,
-    )
+    items, cout = rechercher(requetes, args)
     chemin = garder("recherche", items)
     comptes: dict[str, dict] = {}
     for item in items:
@@ -156,7 +222,7 @@ def chercher(args) -> None:
         c["posts"].append(item)
         if item.get("searchQuery"):
             c["requetes"].add(item["searchQuery"])
-    print(f"{len(items)} posts, {sum(len(c['posts']) for c in comptes.values())} slideshows, {len(comptes)} comptes · {cout:.2f} $ · {chemin}")
+    print(f"{len(items)} posts, {sum(len(c['posts']) for c in comptes.values())} slideshows, {len(comptes)} comptes · {cout:.2f} $ · {args.acteur} · {chemin}")
     for nom, c in sorted(comptes.items(), key=lambda kv: -max(p.get("playCount") or 0 for p in kv[1]["posts"])):
         meilleur = max(c["posts"], key=lambda p: p.get("playCount") or 0)
         print(
@@ -307,6 +373,8 @@ def main() -> None:
         p.add_argument("--reste", type=float, required=True, help="ce qu'il reste du budget du jour, en $")
         p.set_defaults(fonction=fonction)
     sous.choices["chercher"].add_argument("--par", type=int, default=20, help="résultats par mot-clé (20 par défaut)")
+    sous.choices["chercher"].add_argument("--acteur", choices=["deepmine", "clockworks"], default="deepmine", help="deepmine (défaut, 08/12) : slideshows compris, 3 derniers mois ; clockworks : l'ancienne recherche")
+    sous.choices["chercher"].add_argument("--periode", default="3months", choices=["thisWeek", "thisMonth", "3months", "6months", "allTime"], help="deepmine : posts publiés sur cette période (3months par défaut)")
     sous.choices["profils"].add_argument("--posts", type=int, default=12, help="derniers posts par compte (12 par défaut, 40 pour un finaliste)")
     p = sous.add_parser("planche")
     p.add_argument("cibles", nargs="+")

@@ -7,10 +7,36 @@
   "accroche": "10/10 hobbies to make you dangerously present"
  },
  "titre": {
-  "en": "10/10 hobbies to make you dangerously present"
+  "en": "10/10 hobbies to make you dangerously present",
+  "bg": "10/10 хобита, които те правят опасно присъстващ",
+  "cs": "10/10 koníčků, se kterými budeš nebezpečně přítomný",
+  "de": "10/10 hobbys, die dich gefährlich präsent machen",
+  "el": "10/10 χόμπι για να είσαι επικίνδυνα παρών",
+  "es-419": "10/10 hobbies para estar peligrosamente presente",
+  "fr": "10/10 loisirs pour être dangereusement présent",
+  "hu": "10/10 hobbi, amitől veszélyesen jelen leszel",
+  "it": "10/10 hobby per diventare pericolosamente presente",
+  "lv": "10/10 hobiji, kas tevi padara bīstami klātesošu",
+  "pt-BR": "10/10 hobbies para ficar perigosamente presente",
+  "ro": "10/10 hobby-uri care te fac periculos de prezent",
+  "sr": "10/10 hobija da budeš opasno prisutan",
+  "tr": "seni tehlikeli derecede anda tutan 10/10 hobi"
  },
  "legendes": {
-  "en": "#hobbies #slowliving #focus #brain #selfimprovement"
+  "en": "#hobbies #slowliving #focus #brain #selfimprovement",
+  "bg": "#хобита #бавенживот #фокус #мозък #самоусъвършенстване",
+  "cs": "#konicky #slowliving #fokus #mozek #seberozvoj",
+  "de": "#hobbys #slowliving #fokus #gehirn #selbstverbesserung",
+  "el": "#χομπι #slowliving #συγκεντρωση #εγκεφαλος #αυτοβελτιωση",
+  "es-419": "#hobbies #slowliving #enfoque #cerebro #superacionpersonal",
+  "fr": "#loisirs #slowliving #concentration #cerveau #developpementpersonnel",
+  "hu": "#hobbi #lassúélet #fókusz #agy #önfejlesztés",
+  "it": "#hobby #slowliving #concentrazione #cervello #crescitapersonale",
+  "lv": "#hobiji #lēnadzīve #fokuss #smadzenes #pašattīstība",
+  "pt-BR": "#hobbies #vidadevagar #foco #cerebro #autodesenvolvimento",
+  "ro": "#hobbyuri #slowliving #focus #creier #dezvoltarepersonala",
+  "sr": "#hobiji #sporživot #fokus #mozak #samorazvoj",
+  "tr": "#hobiler #yavaşyaşam #odak #beyin #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "10/10 hobbies to make you\ndangerously present",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които те\nправят опасно присъстващ",
+    "note": "(доказано от неврологията)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, se kterými\nbudeš nebezpečně přítomný",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die dich\ngefährlich präsent machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι για να είσαι\nεπικίνδυνα παρών",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies para estar\npeligrosamente presente",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs pour être\ndangereusement présent",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi, amitől\nveszélyesen jelen leszel",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby per diventare\npericolosamente presente",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas tevi padara\nbīstami klātesošu",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies para ficar\nperigosamente presente",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri care te fac\npericulos de prezent",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija da budeš\nopasno prisutan",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "seni tehlikeli derecede\nanda tutan 10/10 hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +121,110 @@
      "slow, careful hand work quiets the part of the brain that plans and worries"
     ],
     "chute": "a starter kit and a card holder as a first project"
+   },
+   "bg": {
+    "nom": "работа с кожа",
+    "accroche": "всеки бод _на ръка_",
+    "colonne": [
+     "бавната, внимателна ръчна работа успокоява частта от мозъка, която планира и се тревожи"
+    ],
+    "chute": "стартов комплект и калъф за карти като първи проект"
+   },
+   "cs": {
+    "nom": "práce s kůží",
+    "accroche": "každý steh _ručně_",
+    "colonne": [
+     "pomalá, pečlivá ruční práce ztiší tu část mozku, která plánuje a dělá si starosti"
+    ],
+    "chute": "startovní sada a pouzdro na karty jako první projekt"
+   },
+   "de": {
+    "nom": "lederarbeit",
+    "accroche": "jeder stich _von hand_",
+    "colonne": [
+     "langsame, sorgfältige handarbeit beruhigt den teil des gehirns, der plant und sich sorgen macht"
+    ],
+    "chute": "ein starterset und ein kartenetui als erstes projekt"
+   },
+   "el": {
+    "nom": "δερματοτεχνία",
+    "accroche": "κάθε βελονιά _με το χέρι_",
+    "colonne": [
+     "η αργή και προσεκτική δουλειά με τα χέρια ηρεμεί το κομμάτι του εγκεφάλου που σχεδιάζει και ανησυχεί"
+    ],
+    "chute": "ένα κιτ αρχαρίων και μια θήκη καρτών για αρχή"
+   },
+   "es-419": {
+    "nom": "trabajar el cuero",
+    "accroche": "cada puntada _a mano_",
+    "colonne": [
+     "el trabajo manual lento y cuidadoso calma la parte del cerebro que planea y se preocupa"
+    ],
+    "chute": "un kit inicial y un tarjetero como primer proyecto"
+   },
+   "fr": {
+    "nom": "le travail du cuir",
+    "accroche": "chaque point _à la main_",
+    "colonne": [
+     "un travail lent et soigné des mains calme la partie du cerveau qui planifie et s'inquiète"
+    ],
+    "chute": "un kit de départ et un porte-cartes comme premier projet"
+   },
+   "hu": {
+    "nom": "bőrművesség",
+    "accroche": "minden öltés _kézzel_",
+    "colonne": [
+     "a lassú, gondos kézi munka elcsendesíti az agy tervező és aggódó részét"
+    ],
+    "chute": "egy kezdőkészlet, első projektnek kártyatartó"
+   },
+   "it": {
+    "nom": "lavorare il cuoio",
+    "accroche": "ogni punto _a mano_",
+    "colonne": [
+     "un lavoro manuale lento e preciso calma la parte del cervello che pianifica e si preoccupa"
+    ],
+    "chute": "un kit base e un porta carte come primo progetto"
+   },
+   "lv": {
+    "nom": "ādas apstrāde",
+    "accroche": "katrs dūriens _ar roku_",
+    "colonne": [
+     "lēns, rūpīgs roku darbs apklusina to smadzeņu daļu, kas plāno un uztraucas"
+    ],
+    "chute": "iesācēja komplekts un karšu maciņš kā pirmais projekts"
+   },
+   "pt-BR": {
+    "nom": "trabalho em couro",
+    "accroche": "cada ponto _à_ _mão_",
+    "colonne": [
+     "um trabalho manual lento e cuidadoso acalma a parte do cérebro que planeja e se preocupa"
+    ],
+    "chute": "um kit inicial e um porta-cartões como primeiro projeto"
+   },
+   "ro": {
+    "nom": "lucru cu pielea",
+    "accroche": "fiecare cusătură _de mână_",
+    "colonne": [
+     "lucrul de mână lent și atent liniștește partea din creier care plănuiește și își face griji"
+    ],
+    "chute": "un kit de început și un portcard ca prim proiect"
+   },
+   "sr": {
+    "nom": "rad sa kožom",
+    "accroche": "svaki bod _ručno_",
+    "colonne": [
+     "spor, pažljiv ručni rad utišava deo mozga koji planira i brine"
+    ],
+    "chute": "početni komplet i držač za kartice kao prvi projekat"
+   },
+   "tr": {
+    "nom": "deri işçiliği",
+    "accroche": "her dikiş _elle_",
+    "colonne": [
+     "yavaş ve dikkatli el işi beynin plan yapan ve endişelenen kısmını susturur"
+    ],
+    "chute": "bir başlangıç seti ve ilk proje olarak kartlık"
    }
   },
   {
@@ -59,6 +241,123 @@
      "i snap my plate with the calyra app first, then the phone goes away for the whole meal"
     ],
     "chute": "salmon, rice and broccoli, twenty minutes at the table"
+   },
+   "bg": {
+    "nom": "бавно хранене",
+    "accroche": "_вкуси_ всяка _хапка_",
+    "colonne": [
+     "храненето без екран те кара да усещаш вкусовете и кога наистина си сит",
+     "първо снимам чинията с приложението calyra, после телефонът стои далеч през цялото хранене"
+    ],
+    "chute": "сьомга, ориз и броколи, двадесет минути на масата"
+   },
+   "cs": {
+    "nom": "pomalé jídlo",
+    "accroche": "vychutnej _každé_ _sousto_",
+    "colonne": [
+     "jídlo bez obrazovky ti dovolí vnímat chutě a poznat, kdy jsi opravdu sytý",
+     "talíř nejdřív vyfotím v aplikaci calyra, pak telefon odložím na celé jídlo"
+    ],
+    "chute": "losos, rýže a brokolice, dvacet minut u stolu"
+   },
+   "de": {
+    "nom": "eine langsame mahlzeit",
+    "accroche": "_schmeck_ jeden _bissen_",
+    "colonne": [
+     "ohne bildschirm zu essen lässt dich aromen bemerken und spüren, wann du wirklich satt bist",
+     "ich fotografiere meinen teller zuerst mit der calyra-app, dann bleibt das handy das ganze essen weg"
+    ],
+    "chute": "lachs, reis und brokkoli, zwanzig minuten am tisch"
+   },
+   "el": {
+    "nom": "ένα αργό γεύμα",
+    "accroche": "γεύσου κάθε _μπουκιά_",
+    "colonne": [
+     "το φαγητό χωρίς οθόνη σε αφήνει να προσέξεις τις γεύσεις και πότε χόρτασες πραγματικά",
+     "βγάζω φωτό το πιάτο με την εφαρμογή calyra και μετά το κινητό φεύγει για όλο το γεύμα"
+    ],
+    "chute": "σολομός, ρύζι και μπρόκολο, είκοσι λεπτά στο τραπέζι"
+   },
+   "es-419": {
+    "nom": "una comida lenta",
+    "accroche": "saborea cada _bocado_",
+    "colonne": [
+     "comer sin pantalla te deja notar los sabores y cuándo ya estás lleno de verdad",
+     "le tomo foto a mi plato con la app calyra y luego el celular se va toda la comida"
+    ],
+    "chute": "salmón, arroz y brócoli, veinte minutos en la mesa"
+   },
+   "fr": {
+    "nom": "un repas lent",
+    "accroche": "goûter chaque _bouchée_",
+    "colonne": [
+     "manger sans écran te laisse remarquer les saveurs et le moment où tu as vraiment assez mangé",
+     "je prends mon assiette en photo avec l'appli calyra, puis le téléphone disparaît pour tout le repas"
+    ],
+    "chute": "saumon, riz et brocoli, vingt minutes à table"
+   },
+   "hu": {
+    "nom": "egy lassú étkezés",
+    "accroche": "ízleld meg _minden_ _falatot_",
+    "colonne": [
+     "képernyő nélkül evés közben észreveszed az ízeket, és azt is, mikor laktál jól",
+     "előbb lefotózom a tányért a calyra alkalmazással, aztán a telefon félremegy az egész étkezésre"
+    ],
+    "chute": "lazac, rizs és brokkoli, húsz perc az asztalnál"
+   },
+   "it": {
+    "nom": "un pasto lento",
+    "accroche": "assapora ogni _boccone_",
+    "colonne": [
+     "mangiare senza schermo ti fa notare i sapori e quando sei davvero sazio",
+     "fotografo il piatto con l'app calyra, poi il telefono sparisce per tutto il pasto"
+    ],
+    "chute": "salmone, riso e broccoli, venti minuti a tavola"
+   },
+   "lv": {
+    "nom": "lēna maltīte",
+    "accroche": "sajūti katru _kumosu_",
+    "colonne": [
+     "ēšana bez ekrāna ļauj pamanīt garšas un to, kad tiešām esi paēdis",
+     "vispirms nofotografēju šķīvi ar lietotni calyra, pēc tam telefons ir nost visu maltīti"
+    ],
+    "chute": "lasis, rīsi un brokoļi, divdesmit minūtes pie galda"
+   },
+   "pt-BR": {
+    "nom": "uma refeição sem pressa",
+    "accroche": "sinta _cada_ _garfada_",
+    "colonne": [
+     "comer sem tela te deixa notar os sabores e quando você está realmente satisfeito",
+     "eu fotografo o prato com o app calyra primeiro, depois o celular fica longe a refeição toda"
+    ],
+    "chute": "salmão, arroz e brócolis, vinte minutos à mesa"
+   },
+   "ro": {
+    "nom": "o masă lentă",
+    "accroche": "_gustă_ fiecare _îmbucătură_",
+    "colonne": [
+     "să mănânci fără ecran te lasă să simți gusturile și când ești sătul de-adevăratelea",
+     "fotografiez farfuria întâi cu aplicația calyra, apoi telefonul stă departe toată masa"
+    ],
+    "chute": "somon, orez și broccoli, douăzeci de minute la masă"
+   },
+   "sr": {
+    "nom": "spor obrok",
+    "accroche": "oseti _svaki_ _zalogaj_",
+    "colonne": [
+     "jelo bez ekrana te pušta da primetiš ukuse i kad si zaista sit",
+     "prvo slikam tanjir aplikacijom calyra, pa telefon ide u stranu do kraja obroka"
+    ],
+    "chute": "losos, pirinač i brokoli, dvadeset minuta za stolom"
+   },
+   "tr": {
+    "nom": "yavaş bir yemek",
+    "accroche": "her _lokmanın_ _tadına_ var",
+    "colonne": [
+     "ekransız yemek tatları fark etmeni ve gerçekten doyduğunu anlamanı sağlar",
+     "önce tabağımı calyra uygulamasıyla çekiyorum, sonra telefon yemek boyunca kenarda"
+    ],
+    "chute": "somon, pirinç ve brokoli, masada yirmi dakika"
    }
   },
   {
@@ -74,6 +373,110 @@
      "good archers release between heartbeats, so the whole sport lives in one calm second"
     ],
     "chute": "a beginner course lends you the bow"
+   },
+   "bg": {
+    "nom": "стрелба с лък",
+    "accroche": "издишай и _пусни_",
+    "colonne": [
+     "добрите стрелци пускат между два удара на сърцето, целият спорт е в една спокойна секунда"
+    ],
+    "chute": "начинаещият курс ти дава лък"
+   },
+   "cs": {
+    "nom": "lukostřelba",
+    "accroche": "vydechni a _pusť_",
+    "colonne": [
+     "dobří lukostřelci pouštějí mezi údery srdce, celý sport žije v jedné klidné vteřině"
+    ],
+    "chute": "kurz pro začátečníky ti půjčí luk"
+   },
+   "de": {
+    "nom": "bogenschießen",
+    "accroche": "ausatmen und _loslassen_",
+    "colonne": [
+     "gute schützen lösen zwischen zwei herzschlägen, der ganze sport lebt in einer ruhigen sekunde"
+    ],
+    "chute": "ein anfängerkurs leiht dir den bogen"
+   },
+   "el": {
+    "nom": "τοξοβολία",
+    "accroche": "εκπνέεις και _αφήνεις_",
+    "colonne": [
+     "οι καλοί τοξότες ρίχνουν ανάμεσα σε δύο χτύπους της καρδιάς, όλο το άθλημα είναι ένα ήρεμο δευτερόλεπτο"
+    ],
+    "chute": "ένα μάθημα αρχαρίων σου δανείζει το τόξο"
+   },
+   "es-419": {
+    "nom": "tiro con arco",
+    "accroche": "exhala y _suelta_",
+    "colonne": [
+     "los buenos arqueros disparan entre latidos, todo el deporte vive en un segundo de calma"
+    ],
+    "chute": "un curso para principiantes te presta el arco"
+   },
+   "fr": {
+    "nom": "le tir à l'arc",
+    "accroche": "expire et _lâche_",
+    "colonne": [
+     "les bons archers tirent entre deux battements de cœur, tout le sport tient dans une seconde calme"
+    ],
+    "chute": "un cours débutant te prête l'arc"
+   },
+   "hu": {
+    "nom": "íjászat",
+    "accroche": "fújd ki, és _engedd_ _el_",
+    "colonne": [
+     "a jó íjászok két szívverés között lőnek, így az egész sport egyetlen nyugodt másodpercben él"
+    ],
+    "chute": "a kezdő tanfolyamon adnak íjat"
+   },
+   "it": {
+    "nom": "tiro con l'arco",
+    "accroche": "espira e _lascia_",
+    "colonne": [
+     "i bravi arcieri scoccano tra un battito e l'altro, tutto lo sport sta in un secondo calmo"
+    ],
+    "chute": "un corso base ti presta l'arco"
+   },
+   "lv": {
+    "nom": "loka šaušana",
+    "accroche": "izelpo un _palaid_",
+    "colonne": [
+     "labi strēlnieki palaiž bultu starp sirdspukstiem, viss sports dzīvo vienā mierīgā sekundē"
+    ],
+    "chute": "iesācēju kurss tev aizdod loku"
+   },
+   "pt-BR": {
+    "nom": "arco e flecha",
+    "accroche": "solte o ar e _deixe_ _ir_",
+    "colonne": [
+     "bons arqueiros soltam entre batimentos, então o esporte todo vive num segundo calmo"
+    ],
+    "chute": "um curso iniciante empresta o arco"
+   },
+   "ro": {
+    "nom": "tir cu arcul",
+    "accroche": "expiră și _lasă_ să _plece_",
+    "colonne": [
+     "arcașii buni trag între două bătăi de inimă, tot sportul stă într-o secundă calmă"
+    ],
+    "chute": "un curs pentru începători îți împrumută arcul"
+   },
+   "sr": {
+    "nom": "streličarstvo",
+    "accroche": "izdahni i _pusti_",
+    "colonne": [
+     "dobri strelci odapinju između otkucaja srca, pa ceo sport živi u jednoj mirnoj sekundi"
+    ],
+    "chute": "početni kurs ti pozajmi luk"
+   },
+   "tr": {
+    "nom": "okçuluk",
+    "accroche": "nefes ver ve _bırak_",
+    "colonne": [
+     "iyi okçular iki kalp atışı arasında bırakır, bütün spor tek bir sakin saniyede yaşar"
+    ],
+    "chute": "başlangıç kursu yayı ödünç verir"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "set a timer and just look"
+   },
+   "bg": {
+    "nom": "една картина, пет минути",
+    "accroche": "намери _птицата_ в _снега_",
+    "colonne": [
+     "една тиха зимна картина те кара да забавиш и да гледаш, докато не се появят малките детайли",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "пусни таймер и просто гледай"
+   },
+   "cs": {
+    "nom": "jeden obraz, pět minut",
+    "accroche": "najdi _ptáka_ ve _sněhu_",
+    "colonne": [
+     "tichý zimní obraz tě zpomalí a nechá tě dívat se, dokud se neobjeví drobné detaily",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "nastav časovač a jen se dívej"
+   },
+   "de": {
+    "nom": "ein gemälde, fünf minuten",
+    "accroche": "finde den _vogel_ im _schnee_",
+    "colonne": [
+     "ein ruhiges winterbild bittet dich, langsam zu werden und zu schauen, bis die kleinen details auftauchen",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "stell einen timer und schau einfach"
+   },
+   "el": {
+    "nom": "ένας πίνακας, πέντε λεπτά",
+    "accroche": "βρες _το πουλί_ στο _χιόνι_",
+    "colonne": [
+     "ένας ήρεμος χειμωνιάτικος πίνακας σου ζητάει να επιβραδύνεις και να κοιτάς μέχρι να φανούν οι λεπτομέρειες",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "βάλε χρονόμετρο και απλώς κοίτα"
+   },
+   "es-419": {
+    "nom": "una pintura, cinco minutos",
+    "accroche": "encuentra _el pájaro_ en la _nieve_",
+    "colonne": [
+     "una pintura tranquila de invierno te pide bajar el ritmo y mirar hasta que aparecen los detalles",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "pon un temporizador y solo mira"
+   },
+   "fr": {
+    "nom": "un tableau, cinq minutes",
+    "accroche": "trouve _l'oiseau_ dans la _neige_",
+    "colonne": [
+     "un tableau d'hiver calme te demande de ralentir et de regarder jusqu'à ce que les petits détails apparaissent",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "lance un minuteur et regarde, c'est tout"
+   },
+   "hu": {
+    "nom": "egy festmény, öt perc",
+    "accroche": "keresd meg a _madarat_ a _hóban_",
+    "colonne": [
+     "egy csendes téli festmény lassításra kér, és addig nézed, amíg előjönnek az apró részletek",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "állíts be egy időzítőt, és csak nézd"
+   },
+   "it": {
+    "nom": "un quadro, cinque minuti",
+    "accroche": "trova _l'uccello_ nella _neve_",
+    "colonne": [
+     "un quadro invernale e tranquillo ti chiede di rallentare e guardare finché appaiono i piccoli dettagli",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "metti un timer e guarda, basta"
+   },
+   "lv": {
+    "nom": "viena glezna, piecas minūtes",
+    "accroche": "atrodi _putnu_ _sniegā_",
+    "colonne": [
+     "kluss ziemas attēls liek palēnināties un skatīties, līdz parādās sīkās detaļas",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "uzliec taimeri un vienkārši skaties"
+   },
+   "pt-BR": {
+    "nom": "uma pintura, cinco minutos",
+    "accroche": "ache o _pássaro_ na _neve_",
+    "colonne": [
+     "uma pintura calma de inverno pede para você desacelerar e olhar até os pequenos detalhes aparecerem",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "ligue um timer e só olhe"
+   },
+   "ro": {
+    "nom": "un tablou, cinci minute",
+    "accroche": "găsește _pasărea_ din _zăpadă_",
+    "colonne": [
+     "un tablou liniștit de iarnă te roagă să încetinești și să privești până apar detaliile mici",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "pune un cronometru și doar privește"
+   },
+   "sr": {
+    "nom": "jedna slika, pet minuta",
+    "accroche": "nađi _pticu_ u _snegu_",
+    "colonne": [
+     "mirna zimska slika traži da usporiš i gledaš dok se sitni detalji ne pojave",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "podesi tajmer i samo gledaj"
+   },
+   "tr": {
+    "nom": "bir tablo, beş dakika",
+    "accroche": "karda _kuşu_ _bul_",
+    "colonne": [
+     "sessiz bir kış tablosu seni yavaşlatır ve küçük detaylar görünene kadar bakmaya davet eder",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "bir zamanlayıcı kur ve sadece bak"
    }
   },
   {
@@ -105,6 +625,110 @@
      "birds only show up for people who stand still, and waiting quietly becomes the whole point"
     ],
     "chute": "a cheap pair of binoculars and the nearest park"
+   },
+   "bg": {
+    "nom": "наблюдение на птици",
+    "accroche": "_чуваш_ я, преди да я _видиш_",
+    "colonne": [
+     "птиците се показват само на тези, които стоят неподвижно, и тихото чакане става самата цел"
+    ],
+    "chute": "евтин бинокъл и най-близкият парк"
+   },
+   "cs": {
+    "nom": "pozorování ptáků",
+    "accroche": "_uslyšíš_ ho dřív, než ho _uvidíš_",
+    "colonne": [
+     "ptáci se ukážou jen těm, kdo stojí v klidu, a tiché čekání se stane celým smyslem"
+    ],
+    "chute": "levný dalekohled a nejbližší park"
+   },
+   "de": {
+    "nom": "vögel beobachten",
+    "accroche": "du _hörst_ ihn, bevor du ihn _siehst_",
+    "colonne": [
+     "vögel zeigen sich nur denen, die stillstehen, und das ruhige warten wird zum eigentlichen punkt"
+    ],
+    "chute": "ein günstiges fernglas und der nächste park"
+   },
+   "el": {
+    "nom": "παρατήρηση πουλιών",
+    "accroche": "το _ακούς_ πριν το _δεις_",
+    "colonne": [
+     "τα πουλιά εμφανίζονται μόνο σε όσους μένουν ακίνητοι, και η ήσυχη αναμονή γίνεται όλο το νόημα"
+    ],
+    "chute": "ένα φτηνό κιάλι και το κοντινότερο πάρκο"
+   },
+   "es-419": {
+    "nom": "observar aves",
+    "accroche": "lo _oyes_ antes de _verlo_",
+    "colonne": [
+     "las aves solo aparecen para quien se queda quieto, y esperar en silencio se vuelve el punto"
+    ],
+    "chute": "unos binoculares baratos y el parque más cercano"
+   },
+   "fr": {
+    "nom": "l'observation des oiseaux",
+    "accroche": "tu _l'entends_ avant de le _voir_",
+    "colonne": [
+     "les oiseaux ne se montrent qu'à ceux qui restent immobiles, et attendre en silence devient tout l'intérêt"
+    ],
+    "chute": "des jumelles pas chères et le parc le plus proche"
+   },
+   "hu": {
+    "nom": "madármegfigyelés",
+    "accroche": "előbb _hallod_, aztán _látod_",
+    "colonne": [
+     "a madarak csak annak mutatkoznak, aki mozdulatlan, és a csendes várakozás lesz a lényeg"
+    ],
+    "chute": "egy olcsó távcső és a legközelebbi park"
+   },
+   "it": {
+    "nom": "birdwatching",
+    "accroche": "lo _senti_ prima di _vederlo_",
+    "colonne": [
+     "gli uccelli si mostrano solo a chi sta fermo, e aspettare in silenzio diventa il punto"
+    ],
+    "chute": "un binocolo economico e il parco più vicino"
+   },
+   "lv": {
+    "nom": "putnu vērošana",
+    "accroche": "tu to _dzirdi_ pirms _redzi_",
+    "colonne": [
+     "putni parādās tikai tiem, kas stāv mierā, un klusa gaidīšana kļūst par visu jēgu"
+    ],
+    "chute": "lēts binoklis un tuvākais parks"
+   },
+   "pt-BR": {
+    "nom": "observar pássaros",
+    "accroche": "você _ouve_ antes de _ver_",
+    "colonne": [
+     "os pássaros só aparecem para quem fica parado, e esperar em silêncio vira o objetivo"
+    ],
+    "chute": "um binóculo barato e o parque mais perto"
+   },
+   "ro": {
+    "nom": "observarea păsărilor",
+    "accroche": "o _auzi_ înainte s-o _vezi_",
+    "colonne": [
+     "păsările apar doar celor care stau nemișcați, iar așteptarea liniștită devine tot rostul"
+    ],
+    "chute": "un binoclu ieftin și cel mai apropiat parc"
+   },
+   "sr": {
+    "nom": "posmatranje ptica",
+    "accroche": "_čuješ_ je pre nego što je _vidiš_",
+    "colonne": [
+     "ptice se pojavljuju samo onima koji stoje mirno, a tiho čekanje postane cela poenta"
+    ],
+    "chute": "jeftin dvogled i najbliži park"
+   },
+   "tr": {
+    "nom": "kuş gözlemi",
+    "accroche": "_görmeden_ önce _duyarsın_",
+    "colonne": [
+     "kuşlar sadece hareketsiz duranlara görünür ve sessizce beklemek işin kendisi olur"
+    ],
+    "chute": "ucuz bir dürbün ve en yakın park"
    }
   }
  ]

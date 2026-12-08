@@ -7,10 +7,36 @@
   "accroche": "5 weird hobbies to get smarter if you have adhd"
  },
  "titre": {
-  "en": "5 weird hobbies to get smarter if you have adhd"
+  "en": "5 weird hobbies to get smarter if you have adhd",
+  "bg": "5 странни хобита, които те правят по-умен при адхд",
+  "cs": "5 divných koníčků, díky kterým budeš chytřejší s adhd",
+  "de": "5 seltsame hobbys, die dich bei adhs schlauer machen",
+  "el": "5 περίεργα χόμπι για να γίνεις πιο έξυπνος αν έχεις ΔΕΠΥ",
+  "es-419": "5 hobbies raros para ser más inteligente si tienes tdah",
+  "fr": "5 loisirs bizarres pour devenir plus intelligent quand on a un tdah",
+  "hu": "5 fura hobbi, hogy okosabb legyél, ha adhd-s vagy",
+  "it": "5 hobby strani per diventare più intelligente se hai l'adhd",
+  "lv": "5 dīvaini hobiji, lai kļūtu gudrāks, ja tev ir adhd",
+  "pt-BR": "5 hobbies estranhos para ficar mais inteligente se você tem tdah",
+  "ro": "5 hobby-uri ciudate care te fac mai deștept dacă ai adhd",
+  "sr": "5 čudnih hobija da postaneš pametniji ako imaš adhd",
+  "tr": "dehbin varsa seni daha zeki yapan 5 tuhaf hobi"
  },
  "legendes": {
-  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience"
+  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience",
+  "bg": "#адхд #мозък #хобита #самоусъвършенстване #невронаука",
+  "cs": "#adhd #mozek #konicky #seberozvoj #neuroveda",
+  "de": "#adhs #gehirn #hobbys #selbstverbesserung #neurowissenschaft",
+  "el": "#δεπυ #εγκεφαλος #χομπι #αυτοβελτιωση #νευροεπιστημη",
+  "es-419": "#tdah #cerebro #hobbies #superacionpersonal #neurociencia",
+  "fr": "#tdah #cerveau #loisirs #developpementpersonnel #neurosciences",
+  "hu": "#adhd #agy #hobbi #önfejlesztés #idegtudomány",
+  "it": "#adhd #cervello #hobby #crescitapersonale #neuroscienze",
+  "lv": "#adhd #smadzenes #hobiji #pašattīstība #neirozinātne",
+  "pt-BR": "#tdah #cerebro #hobbies #autodesenvolvimento #neurociencia",
+  "ro": "#adhd #creier #hobbyuri #dezvoltarepersonala #neurostiinta",
+  "sr": "#adhd #mozak #hobiji #samorazvoj #neuronauka",
+  "tr": "#dehb #beyin #hobiler #kişiselgelişim #nörobilim"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "5 weird hobbies to get\nsmarter if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 странни хобита, които те\nправят по-умен при адхд",
+    "note": "(доказано от неврологията)"
+   },
+   "cs": {
+    "titre": "5 divných koníčků, díky kterým\nbudeš chytřejší s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 seltsame hobbys, die dich\nbei adhs schlauer machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 περίεργα χόμπι για να γίνεις\nπιο έξυπνος αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 hobbies raros para ser más\ninteligente si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 loisirs bizarres pour devenir\nplus malin quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 fura hobbi, hogy okosabb\nlegyél, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 hobby strani per diventare\npiù sveglio se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 dīvaini hobiji, lai kļūtu\ngudrāks, ja tev ir adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 hobbies estranhos para ficar\nmais esperto se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 hobby-uri ciudate care te\nfac mai deștept dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 čudnih hobija da postaneš\npametniji ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehbin varsa seni daha\nzeki yapan 5 tuhaf hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +121,110 @@
      "speed forces fast pattern spotting, and there's no time for your mind to wander off"
     ],
     "chute": "three quick games on your lunch break"
+   },
+   "bg": {
+    "nom": "бърз шах",
+    "accroche": "цяла партия за _една минута_",
+    "colonne": [
+     "скоростта те кара бързо да откриваш модели и не остава време умът да се разсее"
+    ],
+    "chute": "три бързи партии в обедната почивка"
+   },
+   "cs": {
+    "nom": "bleskové šachy",
+    "accroche": "celá partie za _minutu_",
+    "colonne": [
+     "rychlost tě nutí rychle hledat vzorce a na toulání myšlenek není čas"
+    ],
+    "chute": "tři rychlé partie o obědové pauze"
+   },
+   "de": {
+    "nom": "bullet-schach",
+    "accroche": "eine partie in _einer minute_",
+    "colonne": [
+     "das tempo zwingt zu schnellem mustererkennen, und für abschweifen bleibt keine zeit"
+    ],
+    "chute": "drei schnelle partien in der mittagspause"
+   },
+   "el": {
+    "nom": "bullet σκάκι",
+    "accroche": "μια παρτίδα σε _ένα λεπτό_",
+    "colonne": [
+     "η ταχύτητα σε αναγκάζει να βλέπεις μοτίβα γρήγορα, και το μυαλό δεν προλαβαίνει να ξεφύγει"
+    ],
+    "chute": "τρεις γρήγορες παρτίδες στο μεσημεριανό διάλειμμα"
+   },
+   "es-419": {
+    "nom": "ajedrez bala",
+    "accroche": "una partida en _un minuto_",
+    "colonne": [
+     "la velocidad te obliga a ver patrones rápido, y la mente no tiene tiempo de irse"
+    ],
+    "chute": "tres partidas rápidas en tu hora de almuerzo"
+   },
+   "fr": {
+    "nom": "les échecs en blitz",
+    "accroche": "une partie en _une minute_",
+    "colonne": [
+     "la vitesse force à repérer les motifs vite, et l'esprit n'a pas le temps de s'égarer"
+    ],
+    "chute": "trois parties rapides à la pause déjeuner"
+   },
+   "hu": {
+    "nom": "villámsakk",
+    "accroche": "egy egész parti _egy_ _perc_ alatt",
+    "colonne": [
+     "a sebesség gyors mintafelismerésre kényszerít, és nincs idő elkalandozni"
+    ],
+    "chute": "három gyors parti az ebédszünetben"
+   },
+   "it": {
+    "nom": "scacchi bullet",
+    "accroche": "una partita in _un minuto_",
+    "colonne": [
+     "la velocità ti costringe a vedere gli schemi in fretta, e la mente non ha tempo di vagare"
+    ],
+    "chute": "tre partite veloci in pausa pranzo"
+   },
+   "lv": {
+    "nom": "zibšahs",
+    "accroche": "vesela partija _vienā minūtē_",
+    "colonne": [
+     "ātrums liek ātri pamanīt rakstus, un domām nav laika aizklīst"
+    ],
+    "chute": "trīs ātras partijas pusdienu pārtraukumā"
+   },
+   "pt-BR": {
+    "nom": "xadrez relâmpago",
+    "accroche": "uma partida inteira em _um_ _minuto_",
+    "colonne": [
+     "a velocidade força a ver padrões rápido, e não sobra tempo para a mente vagar"
+    ],
+    "chute": "três partidas rápidas no almoço"
+   },
+   "ro": {
+    "nom": "șah bullet",
+    "accroche": "o partidă într-_un_ _minut_",
+    "colonne": [
+     "viteza te obligă să găsești tipare repede și nu rămâne timp ca mintea să plece"
+    ],
+    "chute": "trei partide rapide în pauza de prânz"
+   },
+   "sr": {
+    "nom": "brzi šah",
+    "accroche": "cela partija za _jedan_ _minut_",
+    "colonne": [
+     "brzina tera na brzo prepoznavanje obrazaca, i nema vremena da misli odlutaju"
+    ],
+    "chute": "tri brze partije na pauzi za ručak"
+   },
+   "tr": {
+    "nom": "bullet satranç",
+    "accroche": "_bir dakikada_ koca bir oyun",
+    "colonne": [
+     "hız seni hızlı örüntü bulmaya zorlar ve aklının dağılmasına zaman kalmaz"
+    ],
+    "chute": "öğle arasında üç hızlı oyun"
    }
   },
   {
@@ -59,6 +241,123 @@
      "i snap my meals with the calyra app and look at the nutrients like a daily quiz"
     ],
     "chute": "salmon, potatoes and greens: guess first"
+   },
+   "bg": {
+    "nom": "да знаеш какво има в чинията",
+    "accroche": "_наука_, която _ядеш_",
+    "colonne": [
+     "да разбираш протеина, въглехидратите и мазнините е странно пристрастяващо и го упражняваш на всяко хранене",
+     "снимам храната си с приложението calyra и гледам хранителните вещества като ежедневен тест"
+    ],
+    "chute": "сьомга, картофи и зеленчуци: първо познай"
+   },
+   "cs": {
+    "nom": "co máš na talíři",
+    "accroche": "_věda_, kterou _jíš_",
+    "colonne": [
+     "pochopit bílkoviny, sacharidy a tuky je zvláštně návykové téma a trénuješ ho u každého jídla",
+     "jídla fotím v aplikaci calyra a dívám se na živiny jako na denní kvíz"
+    ],
+    "chute": "losos, brambory a zelenina: nejdřív hádej"
+   },
+   "de": {
+    "nom": "wissen, was du isst",
+    "accroche": "eine _wissenschaft_ zum _essen_",
+    "colonne": [
+     "protein, kohlenhydrate und fett zu verstehen ist seltsam fesselnd, und du übst bei jeder mahlzeit",
+     "ich fotografiere meine mahlzeiten mit der calyra-app und schaue mir die nährstoffe an wie ein tägliches quiz"
+    ],
+    "chute": "lachs, kartoffeln und grünzeug: erst raten"
+   },
+   "el": {
+    "nom": "μάθε τι έχει το πιάτο σου",
+    "accroche": "μια _επιστήμη_ που _τρώγεται_",
+    "colonne": [
+     "να καταλαβαίνεις πρωτεΐνες, υδατάνθρακες και λίπη είναι περίεργα εθιστικό, και το εξασκείς σε κάθε γεύμα",
+     "βγάζω φωτό τα γεύματά μου με την εφαρμογή calyra και κοιτάζω τα θρεπτικά σαν καθημερινό κουίζ"
+    ],
+    "chute": "σολομός, πατάτες και πράσινα: μάντεψε πρώτα"
+   },
+   "es-419": {
+    "nom": "aprender qué hay en tu plato",
+    "accroche": "una _ciencia_ que se _come_",
+    "colonne": [
+     "entender proteína, carbos y grasa es un tema raramente adictivo que practicas en cada comida",
+     "le tomo foto a mis comidas con la app calyra y veo los nutrientes como un quiz diario"
+    ],
+    "chute": "salmón, papas y verduras: adivina primero"
+   },
+   "fr": {
+    "nom": "comprendre son assiette",
+    "accroche": "une _science_ qui se _mange_",
+    "colonne": [
+     "comprendre protéines, glucides et lipides, c'est un sujet étrangement addictif qu'on pratique à chaque repas",
+     "je prends mes repas en photo avec l'appli calyra et je regarde les nutriments comme un quiz du jour"
+    ],
+    "chute": "saumon, pommes de terre et légumes verts : devine d'abord"
+   },
+   "hu": {
+    "nom": "tanuld meg, mi van a tányéron",
+    "accroche": "egy _tudomány_, amit _megeszel_",
+    "colonne": [
+     "a fehérje, a szénhidrát és a zsír megértése furcsán függőséget okozó téma, és minden étkezésnél gyakorolod",
+     "lefotózom az ételeim a calyra alkalmazással, és napi kvízként nézem a tápanyagokat"
+    ],
+    "chute": "lazac, krumpli és zöldek: előbb tippelj"
+   },
+   "it": {
+    "nom": "capire cosa c'è nel piatto",
+    "accroche": "una _scienza_ che si _mangia_",
+    "colonne": [
+     "capire proteine, carboidrati e grassi è una materia stranamente avvincente che pratichi a ogni pasto",
+     "fotografo i pasti con l'app calyra e guardo i nutrienti come un quiz quotidiano"
+    ],
+    "chute": "salmone, patate e verdure: prima indovina"
+   },
+   "lv": {
+    "nom": "uzzināt, kas ir šķīvī",
+    "accroche": "_zinātne_, ko tu _ēd_",
+    "colonne": [
+     "saprast proteīnu, ogļhidrātus un taukus ir dīvaini aizraujoša tēma, ko tu trenē katrā maltītē",
+     "nofotografēju maltītes ar lietotni calyra un skatos uzturvielas kā ikdienas viktorīnu"
+    ],
+    "chute": "lasis, kartupeļi un zaļumi: vispirms uzmini"
+   },
+   "pt-BR": {
+    "nom": "aprender o que tem no prato",
+    "accroche": "uma _ciência_ que você _come_",
+    "colonne": [
+     "entender proteína, carboidrato e gordura é um assunto estranhamente viciante que você pratica em toda refeição",
+     "eu fotografo as refeições com o app calyra e vejo os nutrientes como um quiz diário"
+    ],
+    "chute": "salmão, batata e folhas: chute primeiro"
+   },
+   "ro": {
+    "nom": "să știi ce ai în farfurie",
+    "accroche": "o _știință_ pe care o _mănânci_",
+    "colonne": [
+     "să înțelegi proteinele, carbohidrații și grăsimile e ciudat de captivant și exersezi la fiecare masă",
+     "fotografiez mesele cu aplicația calyra și mă uit la nutrienți ca la un quiz zilnic"
+    ],
+    "chute": "somon, cartofi și verdețuri: ghicește întâi"
+   },
+   "sr": {
+    "nom": "nauči šta ti je na tanjiru",
+    "accroche": "_nauka_ koju _jedeš_",
+    "colonne": [
+     "razumevanje proteina, ugljenih hidrata i masti je čudno zarazna tema koju vežbaš na svakom obroku",
+     "slikam obroke aplikacijom calyra i gledam nutrijente kao dnevni kviz"
+    ],
+    "chute": "losos, krompir i zelenje: prvo pogodi"
+   },
+   "tr": {
+    "nom": "tabağında ne var öğrenmek",
+    "accroche": "_yediğin_ bir _bilim_",
+    "colonne": [
+     "protein, karbonhidrat ve yağı anlamak tuhaf derecede bağımlılık yapan bir konu ve her öğünde pratik yaparsın",
+     "öğünlerimi calyra uygulamasıyla çekip besinlere günlük bir test gibi bakıyorum"
+    ],
+    "chute": "somon, patates ve yeşillik: önce tahmin et"
    }
   },
   {
@@ -74,6 +373,110 @@
      "change one thing, taste, adjust: it's the scientific method in thirty seconds, with fast feedback"
     ],
     "chute": "a hand grinder and a small pot to start"
+   },
+   "bg": {
+    "nom": "настройка на еспресо",
+    "accroche": "всяко кафе е _малък експеримент_",
+    "colonne": [
+     "промени едно нещо, опитай, нагласи: научният метод за тридесет секунди, с бърза обратна връзка"
+    ],
+    "chute": "ръчна мелничка и малка кафеварка за начало"
+   },
+   "cs": {
+    "nom": "ladění espressa",
+    "accroche": "každý shot je _malý pokus_",
+    "colonne": [
+     "změň jednu věc, ochutnej, uprav: vědecká metoda za třicet vteřin s rychlou zpětnou vazbou"
+    ],
+    "chute": "ruční mlýnek a malá moka konvička na začátek"
+   },
+   "de": {
+    "nom": "espresso einstellen",
+    "accroche": "jeder shot ist ein _kleines experiment_",
+    "colonne": [
+     "eine sache ändern, probieren, anpassen: die wissenschaftliche methode in dreißig sekunden, mit schnellem feedback"
+    ],
+    "chute": "eine handmühle und eine kleine kanne zum start"
+   },
+   "el": {
+    "nom": "ρύθμιση εσπρέσο",
+    "accroche": "κάθε σφηνάκι είναι ένα _μικρό πείραμα_",
+    "colonne": [
+     "αλλάζεις κάτι, δοκιμάζεις, διορθώνεις: η επιστημονική μέθοδος σε τριάντα δευτερόλεπτα, με άμεση απάντηση"
+    ],
+    "chute": "ένας χειροκίνητος μύλος και ένα μπρίκι για αρχή"
+   },
+   "es-419": {
+    "nom": "calibrar tu espresso",
+    "accroche": "cada taza es un _pequeño experimento_",
+    "colonne": [
+     "cambias una cosa, pruebas, ajustas: el método científico en treinta segundos, con respuesta inmediata"
+    ],
+    "chute": "un molino manual y una cafetera chica para empezar"
+   },
+   "fr": {
+    "nom": "régler son espresso",
+    "accroche": "chaque tasse est une _petite expérience_",
+    "colonne": [
+     "changer une chose, goûter, ajuster : la méthode scientifique en trente secondes, avec un retour immédiat"
+    ],
+    "chute": "un moulin manuel et une petite cafetière pour commencer"
+   },
+   "hu": {
+    "nom": "az eszpresszó belövése",
+    "accroche": "minden shot egy _apró_ _kísérlet_",
+    "colonne": [
+     "változtass egy dolgot, kóstold, igazíts: ez a tudományos módszer harminc másodperc alatt, gyors visszajelzéssel"
+    ],
+    "chute": "egy kézi daráló és egy kis kotyogós kezdésnek"
+   },
+   "it": {
+    "nom": "regolare l'espresso",
+    "accroche": "ogni tazzina è un _piccolo esperimento_",
+    "colonne": [
+     "cambi una cosa, assaggi, correggi: il metodo scientifico in trenta secondi, con risposta immediata"
+    ],
+    "chute": "un macinino manuale e una moka per iniziare"
+   },
+   "lv": {
+    "nom": "espresso iestatīšana",
+    "accroche": "katrs šots ir _mazs eksperiments_",
+    "colonne": [
+     "maini vienu lietu, nogaršo, pielāgo: zinātniskā metode trīsdesmit sekundēs ar ātru atgriezenisko saiti"
+    ],
+    "chute": "rokas dzirnaviņas un mazs kafijas katliņš sākumam"
+   },
+   "pt-BR": {
+    "nom": "calibrar o espresso",
+    "accroche": "cada café é um _pequeno_ _experimento_",
+    "colonne": [
+     "mude uma coisa, prove, ajuste: o método científico em trinta segundos, com retorno rápido"
+    ],
+    "chute": "um moedor manual e uma cafeteira pequena para começar"
+   },
+   "ro": {
+    "nom": "reglarea unui espresso",
+    "accroche": "fiecare shot e un _mic experiment_",
+    "colonne": [
+     "schimbi un lucru, guști, ajustezi: metoda științifică în treizeci de secunde, cu feedback rapid"
+    ],
+    "chute": "o râșniță manuală și un ibric mic pentru început"
+   },
+   "sr": {
+    "nom": "podešavanje espresa",
+    "accroche": "svaki šot je _mali_ _eksperiment_",
+    "colonne": [
+     "promeni jednu stvar, probaj, podesi: naučni metod za trideset sekundi, sa brzom povratnom informacijom"
+    ],
+    "chute": "ručni mlin i mala džezva za početak"
+   },
+   "tr": {
+    "nom": "espresso ayarlamak",
+    "accroche": "her shot _küçük bir deney_",
+    "colonne": [
+     "bir şeyi değiştir, tat, ayarla: otuz saniyede bilimsel yöntem, hem de hızlı geri bildirimle"
+    ],
+    "chute": "başlamak için bir el öğütücü ve küçük bir cezve"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painting a day, five minutes"
+   },
+   "bg": {
+    "nom": "история на изкуството",
+    "accroche": "и _фонът_ има _история_",
+    "colonne": [
+     "всеки ъгъл на старата картина крие избор или символ, а разгадаването им е истинска тренировка за мозъка",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "по една картина на ден, пет минути"
+   },
+   "cs": {
+    "nom": "učit se dějiny umění",
+    "accroche": "i _pozadí_ má _příběh_",
+    "colonne": [
+     "každý kout starého obrazu skrývá volbu nebo symbol a jejich luštění je skutečný trénink mozku",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz denně, pět minut"
+   },
+   "de": {
+    "nom": "kunstgeschichte lernen",
+    "accroche": "auch der _hintergrund_ hat eine _geschichte_",
+    "colonne": [
+     "jede ecke eines alten gemäldes versteckt eine entscheidung oder ein symbol, und sie zu entschlüsseln trainiert das gehirn",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "jeden tag ein gemälde, fünf minuten"
+   },
+   "el": {
+    "nom": "ιστορία της τέχνης",
+    "accroche": "και το _φόντο_ έχει _ιστορία_",
+    "colonne": [
+     "κάθε γωνιά ενός παλιού πίνακα κρύβει μια επιλογή ή ένα σύμβολο, και η αποκωδικοποίηση είναι πραγματική άσκηση",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας τη μέρα, πέντε λεπτά"
+   },
+   "es-419": {
+    "nom": "historia del arte",
+    "accroche": "el _fondo_ también tiene _historia_",
+    "colonne": [
+     "cada rincón de una pintura antigua esconde una decisión o un símbolo, y descifrarlos es un buen ejercicio mental",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura al día, cinco minutos"
+   },
+   "fr": {
+    "nom": "l'histoire de l'art",
+    "accroche": "l'_arrière-plan_ a une _histoire_ aussi",
+    "colonne": [
+     "chaque coin d'un vieux tableau cache un choix ou un symbole, et les décoder est un vrai exercice pour le cerveau",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau par jour, cinq minutes"
+   },
+   "hu": {
+    "nom": "művészettörténet",
+    "accroche": "a _háttérnek_ is van _története_",
+    "colonne": [
+     "egy régi festmény minden sarka rejt egy döntést vagy szimbólumot, és megfejteni igazi agytorna",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "napi egy festmény, öt perc"
+   },
+   "it": {
+    "nom": "storia dell'arte",
+    "accroche": "anche lo _sfondo_ ha una _storia_",
+    "colonne": [
+     "ogni angolo di un quadro antico nasconde una scelta o un simbolo, e decifrarli è un vero allenamento mentale",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un quadro al giorno, cinque minuti"
+   },
+   "lv": {
+    "nom": "mākslas vēstures apgūšana",
+    "accroche": "arī _fonam_ ir _stāsts_",
+    "colonne": [
+     "katrs vecas gleznas stūrītis slēpj izvēli vai simbolu, un to atšifrēšana ir īsts smadzeņu treniņš",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna dienā, piecas minūtes"
+   },
+   "pt-BR": {
+    "nom": "história da arte",
+    "accroche": "o _fundo_ também tem _história_",
+    "colonne": [
+     "cada canto de uma pintura antiga esconde uma escolha ou um símbolo, e decifrar é um treino de verdade para o cérebro",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura por dia, cinco minutos"
+   },
+   "ro": {
+    "nom": "istoria artei",
+    "accroche": "și _fundalul_ are o _poveste_",
+    "colonne": [
+     "fiecare colț al unui tablou vechi ascunde o alegere sau un simbol, iar descifrarea lor e un antrenament real",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou pe zi, cinci minute"
+   },
+   "sr": {
+    "nom": "istorija umetnosti",
+    "accroche": "i _pozadina_ ima _priču_",
+    "colonne": [
+     "svaki ugao stare slike krije odluku ili simbol, a odgonetanje je pravi trening za mozak",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika dnevno, pet minuta"
+   },
+   "tr": {
+    "nom": "sanat tarihi öğrenmek",
+    "accroche": "_arka planın_ da bir _hikayesi_ var",
+    "colonne": [
+     "eski bir tablonun her köşesi bir seçim ya da sembol saklar ve onları çözmek gerçek bir beyin egzersizi",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "günde bir tablo, beş dakika"
    }
   },
   {
@@ -105,6 +625,110 @@
      "drawing makes your brain notice shapes and light it usually skips, and you start seeing more everywhere"
     ],
     "chute": "draw one object on your desk every day"
+   },
+   "bg": {
+    "nom": "скициране",
+    "accroche": "химикалка и _двадесет минути_ _гледане_",
+    "colonne": [
+     "рисуването кара мозъка да забелязва форми и светлина, които обикновено пропуска, и започваш да виждаш повече"
+    ],
+    "chute": "рисувай по един предмет от бюрото всеки ден"
+   },
+   "cs": {
+    "nom": "skicování",
+    "accroche": "pero a _dvacet minut_ _dívání_",
+    "colonne": [
+     "kreslení nutí mozek všímat si tvarů a světla, které obvykle přeskočí, a začneš vidět víc všude"
+    ],
+    "chute": "každý den nakresli jeden předmět na stole"
+   },
+   "de": {
+    "nom": "skizzieren",
+    "accroche": "ein stift und _zwanzig minuten_ _hinschauen_",
+    "colonne": [
+     "zeichnen lässt dein gehirn formen und licht bemerken, die es sonst übersieht, und du siehst überall mehr"
+    ],
+    "chute": "zeichne jeden tag einen gegenstand auf deinem tisch"
+   },
+   "el": {
+    "nom": "σκίτσο",
+    "accroche": "ένα στυλό και _είκοσι λεπτά_ _παρατήρησης_",
+    "colonne": [
+     "το σχέδιο κάνει τον εγκέφαλο να προσέχει σχήματα και φως που συνήθως προσπερνά, και αρχίζεις να βλέπεις περισσότερα"
+    ],
+    "chute": "σχεδίασε ένα αντικείμενο του γραφείου σου κάθε μέρα"
+   },
+   "es-419": {
+    "nom": "dibujar",
+    "accroche": "una pluma y _veinte minutos_ de _mirar_",
+    "colonne": [
+     "dibujar obliga a tu cerebro a notar formas y luz que suele saltarse, y empiezas a ver más en todas partes"
+    ],
+    "chute": "dibuja un objeto de tu escritorio cada día"
+   },
+   "fr": {
+    "nom": "le croquis",
+    "accroche": "un stylo et _vingt minutes_ à _regarder_",
+    "colonne": [
+     "dessiner oblige ton cerveau à voir les formes et la lumière qu'il saute d'habitude, et tu vois plus partout"
+    ],
+    "chute": "dessine un objet de ton bureau chaque jour"
+   },
+   "hu": {
+    "nom": "vázlatolás",
+    "accroche": "egy toll és _húsz_ _perc_ nézés",
+    "colonne": [
+     "a rajzolás észrevéteti az agyaddal a formákat és fényeket, amiket máskor átugrik"
+    ],
+    "chute": "rajzolj le minden nap egy tárgyat az asztalodról"
+   },
+   "it": {
+    "nom": "disegnare dal vero",
+    "accroche": "una penna e _venti minuti_ di _osservazione_",
+    "colonne": [
+     "disegnare costringe il cervello a notare forme e luce che di solito salta, e inizi a vedere di più ovunque"
+    ],
+    "chute": "disegna un oggetto della scrivania ogni giorno"
+   },
+   "lv": {
+    "nom": "skicēšana",
+    "accroche": "pildspalva un _divdesmit minūtes_ _skatīšanās_",
+    "colonne": [
+     "zīmēšana liek smadzenēm pamanīt formas un gaismu, ko tās parasti izlaiž, un tu sāc redzēt vairāk visur"
+    ],
+    "chute": "katru dienu uzzīmē vienu priekšmetu uz galda"
+   },
+   "pt-BR": {
+    "nom": "rabiscar",
+    "accroche": "uma caneta e _vinte_ _minutos_ olhando",
+    "colonne": [
+     "desenhar faz o cérebro notar formas e luz que costuma pular, e você passa a ver mais em todo lugar"
+    ],
+    "chute": "desenhe um objeto da sua mesa todo dia"
+   },
+   "ro": {
+    "nom": "schițe",
+    "accroche": "un pix și _douăzeci de minute_ de _privit_",
+    "colonne": [
+     "desenul îl face pe creier să observe forme și lumină pe care altfel le sare, și începi să vezi mai mult peste tot"
+    ],
+    "chute": "desenează în fiecare zi un obiect de pe birou"
+   },
+   "sr": {
+    "nom": "skiciranje",
+    "accroche": "olovka i _dvadeset_ _minuta_ gledanja",
+    "colonne": [
+     "crtanje tera mozak da primeti oblike i svetlo koje inače preskoči, i počneš svuda da vidiš više"
+    ],
+    "chute": "svaki dan nacrtaj jedan predmet sa stola"
+   },
+   "tr": {
+    "nom": "eskiz",
+    "accroche": "bir kalem ve _yirmi dakika_ _bakmak_",
+    "colonne": [
+     "çizim beyninin genelde atladığı şekilleri ve ışığı fark etmesini sağlar ve her yerde daha çok görmeye başlarsın"
+    ],
+    "chute": "her gün masandaki bir nesneyi çiz"
    }
   }
  ]

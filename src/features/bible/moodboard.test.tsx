@@ -26,6 +26,9 @@ const sujets = vi.hoisted(() => ({
   annulerSujet: vi.fn(async () => undefined),
 }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...sujets }));
+// La section « Twitter » (1019) aussi : aucun tweet.
+const tweets = vi.hoisted(() => ({ lireTweets: vi.fn(async () => []), deciderTweet: vi.fn(async () => undefined) }));
+vi.mock("./tweets", async (orig) => ({ ...(await orig<typeof import("./tweets")>()), ...tweets }));
 const suivi = vi.hoisted(() => ({ lireSuiviImport: vi.fn(async () => ({ suivis: [], journalDisponible: true, lu: Date.now() })) }));
 vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiviImport")>()), ...suivi }));
 // Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.

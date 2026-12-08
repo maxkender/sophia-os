@@ -40,3 +40,24 @@ milieu de la séance, dans son style (fond blanc, son texte, la vraie capture
 de l'appli à la place de l'illustration) : les muscles se construisent avec
 des protéines, et l'appli Calyra estime les calories et les macros de
 l'assiette en une photo.
+
+## Posts prouvés encore « à refaire » pour l'OS (08/12) : aucun ne se refait proprement
+
+La boîte en liste 12 ; aucun ne peut partir sans doublon ni défaut. À écarter avec
+`podz_ecarter('patricia', '<lien>', '<raison>')` (0986), ce que le podz ne peut pas faire lui-même :
+
+| Post (id) | Vues | Raison |
+| --- | --- | --- |
+| 7456134813108473110 (épaules) | 143,5 k | déjà livré en full test pa-004 (mêmes slides, sans lien source) |
+| 7456138891255500054 (biceps) | 118,7 k | déjà livré en full test pa-005 |
+| 7456854864732359958 (abdos) | 46,2 k | déjà livré en full test pa-006 |
+| 7465399321287068950 (pompes) | 82,1 k | déjà livré en full test pa-009 |
+| 7486652887733488918 (fessiers-abdos maison) | 51,9 k | déjà livré en full test pa-010 |
+| 7489049927125863702 (dos taille fine) | 16,3 k | déjà livré en full test pa-013 |
+| 7457556883663047958 (quadriceps) | 10 k | déjà livré en full test pa-014 |
+| 7490513643092708630 (fessiers) | 102 k | 2 exercices sur 4 seulement retouchables, sa couverture promet une séance complète |
+| 7456848427104652566 (trapèzes) | 42,9 k | ses titres touchent les dessins (3 slides sur 4) |
+| 7472154447410515222 (pecs) | 20 k | ses titres sont posés sur la Smith (2 slides), sa couverture = celle de pa-012 |
+| 7472149457698589974 (épaules) | 13,2 k | ses textes touchent les dessins (4 slides sur 5) |
+| 7464662355792678166 (taille fine) | 18 k | ses textes mordent le tapis et le dessin, le filigrane d'un autre compte |
+| 7458006196591627542 (push pull legs) | 14,9 k | une infographie en anglais aux polices que l'atelier n'a pas |

@@ -1,0 +1,87 @@
+{
+ "id": "md-066",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "36817de6-331e-4dbd-971c-f9a178dc6ab4",
+ "titre": {
+  "en": "Paintings With A Story Nobody Tells You"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #ghirlandaio #ingres #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ghirlandaio-sassetti.jpg": {
+   "musee": "The Met",
+   "id": "436489",
+   "titre": "Francesco Sassetti (1421–1490) and His Son Teodoro",
+   "artiste": "Domenico Ghirlandaio (Domenico Bigordi)",
+   "date": "ca. 1488",
+   "url": "https://www.metmuseum.org/art/collection/search/436489"
+  },
+  "images/oeuvres/ghirlandaio-selvaggia.jpg": {
+   "musee": "The Met",
+   "id": "436491",
+   "titre": "Selvaggia Sassetti (born 1470)",
+   "artiste": "Davide Ghirlandaio (David Bigordi)",
+   "date": "ca. 1487–88",
+   "url": "https://www.metmuseum.org/art/collection/search/436491"
+  },
+  "images/oeuvres/ingres-cave.jpg": {
+   "musee": "The Met",
+   "id": "436707",
+   "titre": "Madame Edmond Cavé (Marie-Elisabeth Blavot, ca. 1806–1883)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "ca. 1831–34",
+   "url": "https://www.metmuseum.org/art/collection/search/436707"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-03.jpg": "https://www.pinterest.com/pin/882001908310273783/"
+ },
+ "notes": "Déclinaison G1 de md-025 (« Paintings With A Story Nobody Tells You », 0/3 dans la boîte du 8/12 ; it 4,2 k, r 4,9) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Domenico Ghirlandaio, Francesco Sassetti et son fils Teodoro (vers 1488) : directeur général de la banque Médicis ; Teodoro II, nommé d'après un frère aîné mort ; pertes de la filiale de Lyon ; mort en 1490 (fiche du Met). Davide Ghirlandaio, Selvaggia Sassetti (vers 1487-88), née en 1470 ; collier de corail. Ingres, Madame Edmond Cavé (vers 1831-34) : Marie-Élisabeth Blavot (Mme Boulanger, puis Cavé), liée à Delacroix dans les années 1830 ; Le Dessin sans maître, salué par Delacroix (Revue des Deux Mondes, 1850). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-03.jpg",
+   "en": {
+    "titre": "Paintings With A Story Nobody Tells You"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ghirlandaio-sassetti.jpg",
+   "en": {
+    "titre": "Francesco Sassetti and His Son Teodoro",
+    "texte": "shows the manager of the Medici bank with his little boy. Teodoro was named after an older brother who had died, and losses at the bank's Lyon branch nearly ruined Sassetti before his death in 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ghirlandaio-selvaggia.jpg",
+   "en": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "is Francesco's daughter, painted at about seventeen by Davide Ghirlandaio, Domenico's younger brother. I learned to see what her coral necklace told everyone about her family on Artura, one artwork a day with its story.",
+    "artiste": "Davide Ghirlandaio"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ingres-cave.jpg",
+   "en": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "was painted by Ingres around 1831. In those years she was close to Delacroix, Ingres's great rival. Later she wrote a drawing manual, and Delacroix praised it in print.",
+    "artiste": "Ingres"
+   }
+  }
+ ]
+}

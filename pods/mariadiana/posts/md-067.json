@@ -1,0 +1,86 @@
+{
+ "id": "md-067",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Their Painters Sold For Almost Nothing"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vangogh #sisley #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/millet-bergere.jpg": {
+   "musee": "The Met",
+   "id": "437098",
+   "titre": "Shepherdess Seated on a Rock",
+   "artiste": "Jean-François Millet",
+   "date": "1856",
+   "url": "https://www.metmuseum.org/art/collection/search/437098"
+  },
+  "images/oeuvres/vangogh-verger.jpg": {
+   "musee": "The Met",
+   "id": "436527",
+   "titre": "The Flowering Orchard",
+   "artiste": "Vincent van Gogh",
+   "date": "1888",
+   "url": "https://www.metmuseum.org/art/collection/search/436527"
+  },
+  "images/oeuvres/sisley-marly.jpg": {
+   "musee": "The Met",
+   "id": "437682",
+   "titre": "View of Marly-le-Roi from Coeur-Volant",
+   "artiste": "Alfred Sisley",
+   "date": "1876",
+   "url": "https://www.metmuseum.org/art/collection/search/437682"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-05.jpg": "https://www.pinterest.com/pin/688065649342363584/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Millet, Bergère assise sur un rocher (1856) ; L'Angélus vendu 553 000 francs à la vente Secrétan (1889). Van Gogh, Le Verger en fleurs (1888) : une quinzaine de vergers peints au printemps 1888 à Arles ; ventes quasi nulles de son vivant. Sisley, Vue de Marly-le-Roi depuis Cœur-Volant (1876) : prix bas de son vivant ; L'Inondation à Port-Marly adjugée 43 000 francs à la vente Tavernier (1900). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-05.jpg",
+   "en": {
+    "titre": "Paintings Their Painters Sold For Almost Nothing"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/millet-bergere.jpg",
+   "en": {
+    "titre": "Shepherdess Seated on a Rock",
+    "texte": "was painted in 1856, when Millet often sold his pictures for a few hundred francs. Fourteen years after his death, his Angelus sold for 553,000 francs.",
+    "artiste": "Jean-François Millet"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vangogh-verger.jpg",
+   "en": {
+    "titre": "The Flowering Orchard",
+    "texte": "is one of about fourteen orchards Van Gogh painted in his first spring in Arles, in 1888. In his lifetime he sold almost nothing. I only noticed the rake lying in the grass because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Vincent van Gogh"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/sisley-marly.jpg",
+   "en": {
+    "titre": "View of Marly-le-Roi from Coeur-Volant",
+    "texte": "was painted in 1876. Sisley often sold his paintings for a few dozen francs. A year after his death in 1899, one of them sold for 43,000.",
+    "artiste": "Alfred Sisley"
+   }
+  }
+ ]
+}

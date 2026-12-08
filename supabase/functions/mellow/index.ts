@@ -610,13 +610,13 @@ async function relances(corps: Record<string, unknown>) {
   }
   // 1. Les suivis Mellow invités et pas encore prêts.
   let q = supabase.from("mellow_posteurs")
-    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur")
+    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, blocages")
     .not("invite_at", "is", null).eq("pret", false);
   const filtre = Array.isArray(corps.poster_ids) ? corps.poster_ids.map(String) : null;
   if (filtre) q = q.in("poster_id", filtre);
   const { data: suivis, error } = await q;
   if (error) throw new Error(error.message);
-  type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null };
+  type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null; blocages: unknown };
   const liste = (suivis ?? []) as Suivi[];
   const ids = liste.map((s) => s.poster_id);
 

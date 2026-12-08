@@ -23,9 +23,24 @@ export interface SuiviMellow {
   contrat_signe?: boolean | null;
   pret?: boolean | null;
   erreur?: string | null;
+  /** Les blocages lus chez Mellow (mellow_posteurs.blocages), dont « forced_update » : un nouvel accord à accepter. */
+  blocages?: unknown;
 }
 
-export type EtapeMellow = "pas_invite" | "invitation" | "profil" | "verification" | "carte" | "pret";
+export type EtapeMellow = "pas_invite" | "invitation" | "profil" | "verification" | "accord" | "carte" | "pret";
+
+/**
+ * 08/12 (soir) : Mellow bloque les tâches (donc la paie) tant que le posteur n'a pas accepté son NOUVEL accord
+ * d'utilisation (blocage « forced_update », lien my.mellow.io/agreement-template). 31 posteurs de la semaine du 30/11
+ * en étaient là ; le bot leur disait « ajoute ta carte » alors qu'elle y était.
+ */
+export function accordMellowAAccepter(blocages: unknown): boolean {
+  if (!Array.isArray(blocages)) return false;
+  return blocages.some((b) => {
+    const d = (b as { data?: { code?: unknown; url?: unknown } } | null)?.data;
+    return d?.code === "forced_update" || (typeof d?.url === "string" && d.url.includes("agreement-template"));
+  });
+}
 
 export const LIEN_MELLOW = "https://my.mellow.io";
 export const SUPPORT_MELLOW = "support@mellow.io";
@@ -45,6 +60,7 @@ export const TEXTES_MELLOW = {
   etape_invitation: "open the invitation email from Mellow (about joining Vik Studios), click the link and create your account with the email address already filled in{email} (don't change it). No email? Check your spam folder first; still nothing, tell us and we'll send it again.",
   etape_profil: "in Mellow, open the Tasks tab and click \"Complete Sign Up\": date of birth, citizenship, your phone number (with the SMS code), your country of tax residence with your tax number{fiscal} (in most countries it's your national ID number), and your home address.",
   etape_verification: "in your country, Mellow needs an identity check: in Mellow, Profile → \"Get verified\" (photo of your ID with the 4 corners visible, a short video selfie, and a proof of address less than 6 months old; about 20 minutes, without a VPN).",
+  etape_accord: "Mellow has updated its user agreement and holds payments until you accept it: log in on my.mellow.io (or open the Mellow app), accept the new agreement it shows you, and your pay goes through right after. Nothing else to do.",
   etape_carte: "in Mellow, open Finances and add your Visa or Mastercard debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer, Swedbank or a US-issued card).",
   pret: "Your Mellow account is ready: you're paid every Monday via Mellow.",
   invitation: "The invitation comes from Mellow (sender: Mellow, about joining Vik Studios){email}. Check your spam folder. If it's not there either, tell us here and we'll send you a new invitation.",
@@ -126,6 +142,7 @@ export function etapeMellow(s: SuiviMellow | null | undefined, pays: string | nu
   if (!s.inscrit) return "invitation";
   if (!s.profil_complet) return "profil";
   if (verificationNecessaire(pays) && !s.verifie) return "verification";
+  if (accordMellowAAccepter(s.blocages)) return "accord";
   return "carte";
 }
 
@@ -144,6 +161,8 @@ export function texteEtapeMellow(s: SuiviMellow | null | undefined, pays: string
     }
     case "verification":
       return TEXTES_MELLOW.etape_verification;
+    case "accord":
+      return TEXTES_MELLOW.etape_accord;
     case "carte":
       return TEXTES_MELLOW.etape_carte;
     case "pret":

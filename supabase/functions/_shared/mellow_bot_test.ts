@@ -1,6 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
+  accordMellowAAccepter,
   avecExcuses,
   detecterCasMellow,
   emailRefuseParMellow,
@@ -161,4 +162,25 @@ Deno.test("05/12 : plus de bonus de performance promis ; le seul bonus est le pa
     "For now, the only bonus is the referral bonus: $10 per friend you invite, paid once their first week has been paid. There's no bonus on views.",
   );
   assert(GUIDE_MELLOW.includes(TEXTES_MELLOW.bonus));
+});
+
+// ---- 08/12 (soir) : le nouvel accord Mellow à accepter (blocage « forced_update ») ----
+
+const BLOCAGE_ACCORD = [{
+  data: { url: "https://my.mellow.io/agreement-template?uuid=a091e3e8", code: "forced_update", reason: "<p>To continue working with tasks, you need to accept the new agreement</p>" },
+}];
+
+Deno.test("etapeMellow : un accord Mellow à accepter passe avant la carte (et le bot ne dit plus « ajoute ta carte »)", () => {
+  const s: SuiviMellow = { email: "x@gmail.com", invite_at: "2026-12-03T10:00:00Z", inscrit: true, profil_complet: true, verifie: true, pret: false, blocages: BLOCAGE_ACCORD };
+  assertEquals(etapeMellow(s, "RS"), "accord");
+  assertEquals(texteEtapeMellow(s, "RS"), TEXTES_MELLOW.etape_accord);
+  assert(textePaieMellow(s, "RS").includes("accept the new agreement"));
+  // Sans blocage : la carte, comme avant ; un compte prêt reste prêt.
+  assertEquals(etapeMellow({ ...s, blocages: [] }, "RS"), "carte");
+  assertEquals(etapeMellow({ ...s, blocages: null }, "RS"), "carte");
+  assertEquals(etapeMellow({ ...s, pret: true }, "RS"), "pret");
+  // Le profil incomplet passe d'abord.
+  assertEquals(etapeMellow({ ...s, profil_complet: false }, "RS"), "profil");
+  assertEquals(accordMellowAAccepter([{ data: { url: "https://my.mellow.io/agreement-template?uuid=1" } }]), true);
+  assertEquals(accordMellowAAccepter("forced_update"), false);
 });

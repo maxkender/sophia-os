@@ -1646,7 +1646,7 @@ async function paysRuulRefuse(db: Db, poster: string): Promise<boolean> {
 /** 03/12 : son avancée dans Mellow (mellow_posteurs) et son pays (numéro fiscal, vérification). Ne lève pas. */
 async function suiviMellow(db: Db, poster: string): Promise<{ suivi: SuiviMellow | null; pays: string | null }> {
   const [{ data: m }, { data: h }] = await Promise.all([
-    db.from("mellow_posteurs").select("email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur").eq("poster_id", poster).maybeSingle(),
+    db.from("mellow_posteurs").select("email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, blocages").eq("poster_id", poster).maybeSingle(),
     db.from("hub_posteurs").select("pays_code").eq("profile_id", poster).maybeSingle(),
   ]);
   return { suivi: (m ?? null) as SuiviMellow | null, pays: h?.pays_code ? String(h.pays_code).toUpperCase() : null };

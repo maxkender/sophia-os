@@ -1,0 +1,305 @@
+{
+ "id": "ym-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+  "vues": 16300,
+  "publie_le": "2025-12-26",
+  "accroche": "You’ve not gained a stone you probably just need a poo or two."
+ },
+ "titre": {
+  "en": "You’ve not gained a stone you probably just need a poo or two.",
+  "hu": "Nem híztál 6 kilót, valószínűleg csak el kell menned egyszer-kétszer a vécére.",
+  "sr": "Nisi se ugojila 6 kila, verovatno samo treba jednom-dvaput do toaleta.",
+  "it": "Non hai preso 6 chili, probabilmente devi solo andare in bagno una o due volte.",
+  "ro": "Nu te-ai îngrășat 6 kilograme, probabil trebuie doar să mergi la toaletă o dată sau de două ori.",
+  "pt-BR": "Você não engordou 6 quilos, provavelmente só precisa ir ao banheiro uma ou duas vezes.",
+  "tr": "6 kilo almadın, muhtemelen sadece bir iki kez tuvalete gitmen lazım."
+ },
+ "legendes": {
+  "en": "it’s maths, not fat 🧻\n\n#caloriedeficit #weightloss #fatloss #weightlosstips #december",
+  "hu": "ez matek, nem zsír 🧻\n\n#kaloriadeficit #fogyas #zsirvesztes #fogyastippek #december",
+  "sr": "to je matematika, ne mast 🧻\n\n#kalorijskideficit #mrsavljenje #gubitakmasti #saveti #decembar",
+  "it": "è matematica, non grasso 🧻\n\n#deficitcalorico #dimagrire #perderepeso #consigli #dicembre",
+  "ro": "e matematică, nu grăsime 🧻\n\n#deficitcaloric #slabire #pierdereagrasimii #sfaturi #decembrie",
+  "pt-BR": "é matemática, não gordura 🧻\n\n#deficitcalorico #emagrecimento #perdadegordura #dicas #dezembro",
+  "tr": "bu matematik, yağ değil 🧻\n\n#kaloriaçığı #zayıflama #yağyakımı #ipuçları #aralık"
+ },
+ "musique": {
+  "titre": "Merry Christmas Everyone",
+  "url": "https://www.tiktok.com/music/merry-christmas-everyone-6917365298341349377"
+ },
+ "notes": "Post prouvé (règle du 6/12) : « You’ve not gained a stone you probably just need a poo or two. » (16,3 k, 26/12/2025), ses slides de texte sur fond rose uni, sans marque. Remake SANS IA : ses 3 slides au pixel près, son texte effacé et réécrit en League Spartan, aligné à gauche comme le sien. « Research shows… 3500 cal » devient « It takes roughly 3500 cal… » (un ordre de grandeur, pas une étude citée) ; hors anglais 7700 kcal pour 1 kg. « It’s also still Christmas » devient « It’s also December » (publié en décembre). Ajoutée en 3e : la slide Calyra sur son fond. Hors anglais, « a stone » devient 6 kilos. La slide Calyra est posée sur une autre de ses slides au même rose uni (images/source/7579349808066907414/1.jpg, son texte effacé).",
+ "images": {
+  "images/source/7588124463682604310/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 1
+  },
+  "images/source/7588124463682604310/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 2
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  },
+  "images/source/7579349808066907414/1.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7579349808066907414",
+   "slide": 1
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7588124463682604310/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      12,
+      470,
+      1046,
+      410
+     ],
+     "taille": 89,
+     "pas": 1.19,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 26
+    }
+   ],
+   "en": {
+    "t": "You’ve not gained a\nstone you probably just\nneed a poo or two."
+   },
+   "hu": {
+    "t": "Nem híztál 6 kilót, valószínűleg csak el kell menned egyszer-kétszer a vécére."
+   },
+   "sr": {
+    "t": "Nisi se ugojila 6 kila, verovatno samo treba jednom-dvaput do toaleta."
+   },
+   "it": {
+    "t": "Non hai preso 6 chili, probabilmente devi solo andare in bagno una o due volte."
+   },
+   "ro": {
+    "t": "Nu te-ai îngrășat 6 kilograme, probabil trebuie doar să mergi la toaletă o dată sau de două ori."
+   },
+   "pt-BR": {
+    "t": "Você não engordou 6 quilos, provavelmente só precisa ir ao banheiro uma ou duas vezes."
+   },
+   "tr": {
+    "t": "6 kilo almadın, muhtemelen sadece bir iki kez tuvalete gitmen lazım."
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      12,
+      420,
+      1050,
+      510
+     ],
+     "taille": 89,
+     "pas": 1.19,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 30
+    }
+   ],
+   "en": {
+    "t": "It takes roughly 3500 cal\nover your maintenance\ncalories to gain 1lb of fat."
+   },
+   "hu": {
+    "t": "Nagyjából 7700 kalóriával kell többet enned a fenntartó szintednél, hogy 1 kiló zsírt hízz."
+   },
+   "sr": {
+    "t": "Treba ti otprilike 7700 kalorija preko tvog održavanja da dobiješ 1 kg masti."
+   },
+   "it": {
+    "t": "Servono circa 7700 calorie oltre il tuo fabbisogno per prendere 1 kg di grasso."
+   },
+   "ro": {
+    "t": "Ai nevoie de aproximativ 7700 de calorii peste necesarul tău ca să pui 1 kg de grăsime."
+   },
+   "pt-BR": {
+    "t": "São mais ou menos 7700 calorias acima da sua manutenção para ganhar 1 kg de gordura."
+   },
+   "tr": {
+    "t": "1 kilo yağ almak için koruma kalorinin üstüne yaklaşık 7700 kalori yemen gerekir."
+   }
+  },
+  {
+   "image": "images/source/7579349808066907414/1.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      480,
+      1048,
+      390
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      12,
+      120,
+      1030,
+      260
+     ],
+     "taille": 89,
+     "pas": 1.19,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 30
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      42,
+      430,
+      920,
+      380
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      12,
+      870,
+      1030,
+      280
+     ],
+     "taille": 58,
+     "pas": 1.36,
+     "largeur": 1000,
+     "aligne": "gauche",
+     "retrait": 30
+    }
+   ],
+   "en": {
+    "t": "What shows me how\nI’m doing: my plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Ami tényleg megmutatja, hol tartok: a tányérom",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ono što mi stvarno pokazuje kako napredujem: moji tanjiri",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Quello che mi dice davvero come sto andando: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Ce îmi arată cu adevărat cum mă descurc: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que me mostra de verdade como estou indo: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Nasıl gittiğimi gerçekten gösteren şey: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      12,
+      320,
+      1046,
+      690
+     ],
+     "taille": 89,
+     "pas": 1.19,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 26
+    }
+   ],
+   "en": {
+    "t": "It’s also December,\nso stop worrying,\nhydrate, enjoy your\nleftovers + don’t leave\nyour family toilet roll\nwith 1 sheet left."
+   },
+   "hu": {
+    "t": "És december van, szóval ne aggódj, igyál sok vizet, edd meg a maradékot + ne hagyd a családnak az egylapos vécépapírgurigát."
+   },
+   "sr": {
+    "t": "A i decembar je, zato se ne brini, pij vodu, uživaj u ostacima + ne ostavljaj porodici rolnu toalet papira sa jednim listom."
+   },
+   "it": {
+    "t": "Ed è dicembre, quindi smettila di preoccuparti, bevi, goditi gli avanzi + non lasciare alla famiglia il rotolo di carta igienica con un solo strappo."
+   },
+   "ro": {
+    "t": "Și e decembrie, așa că nu-ți mai face griji, hidratează-te, bucură-te de resturi + nu lăsa familiei sulul de hârtie igienică cu o singură foaie."
+   },
+   "pt-BR": {
+    "t": "E é dezembro, então relaxa, se hidrata, aproveita as sobras + não deixa pra família o rolo de papel higiênico com uma folha só."
+   },
+   "tr": {
+    "t": "Hem aralık ayı, o yüzden endişelenmeyi bırak, su iç, artan yemeklerin tadını çıkar + ailene tek yaprak kalmış tuvalet kâğıdı bırakma."
+   }
+  }
+ ]
+}

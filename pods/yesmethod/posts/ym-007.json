@@ -1,0 +1,318 @@
+{
+ "id": "ym-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7579349808066907414",
+  "vues": 11800,
+  "publie_le": "2025-12-02",
+  "accroche": "So what if it takes you a year to lose weight?"
+ },
+ "titre": {
+  "en": "So what if it takes you a year to lose weight?",
+  "hu": "És mi van, ha egy évig tart lefogyni?",
+  "sr": "Pa šta ako ti treba godinu dana da smršaš?",
+  "it": "E se ci metti un anno a dimagrire?",
+  "ro": "Și ce dacă îți ia un an să slăbești?",
+  "pt-BR": "E daí se você levar um ano pra emagrecer?",
+  "tr": "Kilo vermek bir yılını alsa ne olur?"
+ },
+ "legendes": {
+  "en": "the year will pass anyway 🗓️\n\n#weightlossjourney #caloriedeficit #consistency #healthyhabits #motivation",
+  "hu": "az év úgyis eltelik 🗓️\n\n#fogyas #kaloriadeficit #kitartas #egeszsegesszokasok #motivacio",
+  "sr": "godina će ionako proći 🗓️\n\n#mrsavljenje #kalorijskideficit #doslednost #zdravenavike #motivacija",
+  "it": "l’anno passerà comunque 🗓️\n\n#dimagrire #deficitcalorico #costanza #abitudinisane #motivazione",
+  "ro": "anul tot o să treacă 🗓️\n\n#slabire #deficitcaloric #consecventa #obiceiurisanatoase #motivatie",
+  "pt-BR": "o ano vai passar de qualquer jeito 🗓️\n\n#emagrecimento #deficitcalorico #constancia #habitossaudaveis #motivacao",
+  "tr": "o yıl zaten geçecek 🗓️\n\n#zayıflama #kaloriaçığı #istikrar #sağlıklıyaşam #motivasyon"
+ },
+ "musique": {
+  "titre": "BEST CHRISTMAS SONG EVER",
+  "url": "https://www.tiktok.com/music/best-christmas-song-ever-7308033430028176161"
+ },
+ "notes": "Post prouvé (règle du 6/12) : « So what if it takes you a year to lose weight? » (11,8 k, 02/12/2025), ses 2 slides de texte sur fond rose uni, sans marque. Remake SANS IA : ses slides au pixel près, son texte effacé et réécrit en Glacial Indifference (sa police, SIL OFL), gras et normal comme les siens. Ajoutée au milieu : la slide Calyra sur une autre de ses slides au même rose (images/source/7644478234352028950/4.jpg, son texte effacé) : « What helps me get there: knowing what’s on my plate », la carte de l’appli, « I snap my plate in the Calyra app… ». « Exactly where you are now » devient « Right where you are now » (le contrôle de pods/CALYRA.md refuse « exact »).",
+ "images": {
+  "images/source/7579349808066907414/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7579349808066907414",
+   "slide": 1
+  },
+  "images/source/7579349808066907414/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7579349808066907414",
+   "slide": 2
+  },
+  "images/source/7644478234352028950/4.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7579349808066907414/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      440,
+      1048,
+      470
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "So what if it takes you a\nyear to lose weight?\n\nThe year will pass anyway"
+   },
+   "hu": {
+    "t": "És mi van, ha egy évig tart lefogyni?\n\nAz év úgyis eltelik"
+   },
+   "sr": {
+    "t": "Pa šta ako ti treba godinu dana da smršaš?\n\nGodina će ionako proći"
+   },
+   "it": {
+    "t": "E se ci metti un anno a dimagrire?\n\nL’anno passerà comunque"
+   },
+   "ro": {
+    "t": "Și ce dacă îți ia un an să slăbești?\n\nAnul tot o să treacă"
+   },
+   "pt-BR": {
+    "t": "E daí se você levar um ano\npra emagrecer?\n\nO ano vai passar\nde qualquer jeito"
+   },
+   "tr": {
+    "t": "Kilo vermek bir yılını\nalsa ne olur?\n\nO yıl zaten geçecek"
+   }
+  },
+  {
+   "image": "images/source/7644478234352028950/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      520,
+      1048,
+      430
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "What helps me get there:\nknowing what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Ami segít odaérni: tudom, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ono što mi pomaže: znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Cosa mi aiuta ad arrivarci: sapere cosa c’è nel mio piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Ce mă ajută să ajung acolo: să știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que me ajuda a chegar lá: saber o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Oraya varmamı sağlayan: tabağımda ne olduğunu bilmek",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7579349808066907414/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      315,
+      1048,
+      110
+     ],
+     "taille": 63,
+     "pas": 1.3,
+     "largeur": 1040,
+     "police": "glacial"
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      478,
+      1048,
+      100
+     ],
+     "taille": 63,
+     "pas": 1.3,
+     "largeur": 1040,
+     "police": "glacialFin"
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      16,
+      640,
+      1048,
+      72
+     ],
+     "taille": 63,
+     "pas": 1.3,
+     "largeur": 1040,
+     "police": "glacial"
+    },
+    {
+     "id": "d",
+     "type": "pastille",
+     "box": [
+      16,
+      780,
+      1048,
+      180
+     ],
+     "taille": 63,
+     "pas": 1.3,
+     "largeur": 1040,
+     "police": "glacialFin"
+    }
+   ],
+   "en": {
+    "a": "In 12 months, you’ll either be:",
+    "b": "Right where you are now",
+    "c": "or",
+    "d": "Stronger, healthier, and closer to\nyour goal"
+   },
+   "hu": {
+    "a": "12 hónap múlva vagy:",
+    "b": "pontosan ott, ahol most",
+    "c": "vagy",
+    "d": "erősebb, egészségesebb és közelebb a célodhoz"
+   },
+   "sr": {
+    "a": "Za 12 meseci ćeš biti ili:",
+    "b": "tačno tu gde si sada",
+    "c": "ili",
+    "d": "jača, zdravija i bliža svom cilju"
+   },
+   "it": {
+    "a": "Tra 12 mesi sarai:",
+    "b": "esattamente dove sei ora",
+    "c": "oppure",
+    "d": "più forte, più in salute e più vicina al tuo obiettivo"
+   },
+   "ro": {
+    "a": "Peste 12 luni vei fi fie:",
+    "b": "fix unde ești acum",
+    "c": "fie",
+    "d": "mai puternică, mai sănătoasă și mai aproape de obiectivul tău"
+   },
+   "pt-BR": {
+    "a": "Daqui a 12 meses, você vai estar:",
+    "b": "exatamente onde está agora",
+    "c": "ou",
+    "d": "mais forte, mais saudável e mais perto do seu objetivo"
+   },
+   "tr": {
+    "a": "12 ay sonra ya:",
+    "b": "tam şu an olduğun yerde",
+    "c": "ya da",
+    "d": "daha güçlü, daha sağlıklı ve hedefine daha yakın olacaksın"
+   }
+  }
+ ]
+}

@@ -1,0 +1,889 @@
+{
+ "post_id": "7708388542627466529",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10"
+     ],
+     "fr": "10/10",
+     "texte": "10/10",
+     "police": "Anton",
+     "couleur": "#1d74e3"
+    },
+    "T2": {
+     "en": [
+      "BRAIN SKILLS",
+      "YOU CAN LEARN",
+      "IN A DAY"
+     ],
+     "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
+     "texte": "ΔΕΞΙΟΤΗΤΕΣ ΜΥΑΛΟΥ\nΠΟΥ ΜΑΘΑΙΝΕΙΣ\nΣΕ ΜΙΑ ΜΕΡΑ",
+     "police": "Fira XC Black",
+     "interligne": 1.0788,
+     "largeur": 1010
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0d7668bc.jpg",
+      "boite": [
+       0,
+       620,
+       832,
+       610
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 250,
+      "y": 290,
+      "l": 580,
+      "h": 425
+     }
+    },
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 736,
+      "l": 1000,
+      "h": 292
+     },
+     "lignes": [
+      {
+       "x": 198,
+       "y": 736,
+       "l": 676,
+       "h": 292,
+       "base": 1027
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 736,
+      "l": 1000,
+      "h": 711
+     },
+     "lignes": [
+      {
+       "x": 208,
+       "y": 1049,
+       "l": 662,
+       "h": 122,
+       "base": 1169
+      },
+      {
+       "x": 150,
+       "y": 1188,
+       "l": 772,
+       "h": 122,
+       "base": 1308
+      },
+      {
+       "x": 328,
+       "y": 1328,
+       "l": 423,
+       "h": 120,
+       "base": 1447
+      }
+     ],
+     "pas": 139,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "READ",
+      "SHEET MUSIC"
+     ],
+     "fr": "LIS UNE PARTITION",
+     "texte": "ΔΙΑΒΑΣΕ\n{{#2444d4|ΠΑΡΤΙΤΟΥΡΕΣ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.0647,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "HOW TO READ MUSIC IN 10 MINUTES! (For",
+      "Beginners)"
+     ],
+     "fr": "APPRENDRE À LIRE LA MUSIQUE EN 10 MINUTES ! (Débutants)",
+     "texte": "ΠΩΣ ΝΑ ΔΙΑΒΑΖΕΙΣ ΜΟΥΣΙΚΗ ΣΕ 10 ΛΕΠΤΑ! (Για αρχάριους)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "10 minutes. Then read the notes of any song."
+     ],
+     "fr": "10 minutes. Et tu lis les notes de n'importe quelle chanson.",
+     "texte": "10 λεπτά. Μετά διαβάζεις τις νότες κάθε τραγουδιού.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 391,
+       "y": 280,
+       "l": 287,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 140,
+       "y": 448,
+       "l": 760,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 744,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 744,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 184,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 356,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 88,
+       "y": 1455,
+       "l": 920,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "BUILD A",
+      "MEMORY PALACE"
+     ],
+     "fr": "CONSTRUIS UN PALAIS MENTAL",
+     "texte": "ΧΤΙΣΕ ΕΝΑ\n{{#248c24|ΠΑΛΑΤΙ ΜΝΗΜΗΣ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.0411,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "USA's Top Memory Champion Teaches the",
+      "Memory Palace Technique | Nelson Dellis"
+     ],
+     "fr": "Le meilleur champion de mémoire des USA t'apprend la technique du palais mental | Nelson Dellis",
+     "texte": "Ο κορυφαίος πρωταθλητής μνήμης των ΗΠΑ διδάσκει την τεχνική του παλατιού μνήμης | Nelson Dellis",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "One familiar room. Then memorise a whole list."
+     ],
+     "fr": "Une pièce que tu connais. Et tu retiens une liste entière.",
+     "texte": "Ένα γνώριμο δωμάτιο. Μετά απομνημονεύεις μια ολόκληρη λίστα.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 317,
+       "y": 280,
+       "l": 438,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 26,
+       "y": 448,
+       "l": 992,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 724,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 724,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 702,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 377,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 52,
+       "y": 1454,
+       "l": 965,
+       "h": 37,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "READ CLASSIC",
+      "BOOKS"
+     ],
+     "fr": "APPRENDS UN TRUC NOUVEAU",
+     "texte": "ΜΑΘΕ\n{{#248c24|ΚΑΤΙ ΚΑΙΝΟΥΡΓΙΟ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.016,
+     "largeur": 1010
+    },
+    "T3": {
+     "en": [
+      "Read for 20 minutes to unlock your apps."
+     ],
+     "fr": "Avant je scrollais H24. Maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]. Aujourd'hui : pourquoi Camus imagine Sisyphe heureux.",
+     "texte": "Παλιά έκανα ατελείωτο σκρολ. Τώρα κάνω ένα μάθημα 5 λεπτών στην [[εφαρμογή Sophia]]. Σήμερα: γιατί η Αναγέννηση γεννήθηκε στην Ιταλία.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 296
+     },
+     "lignes": [
+      {
+       "x": 157,
+       "y": 280,
+       "l": 795,
+       "h": 145,
+       "base": 421
+      },
+      {
+       "x": 352,
+       "y": 430,
+       "l": 372,
+       "h": 146,
+       "base": 571
+      }
+     ],
+     "pas": 150,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 300,
+      "y": 680,
+      "l": 480,
+      "h": 540
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 250,
+      "y": 1232,
+      "l": 580,
+      "h": 140
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1391,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 120,
+       "y": 1391,
+       "l": 842,
+       "h": 43,
+       "base": 1423
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "FIND THE",
+      "NORTH STAR"
+     ],
+     "fr": "TROUVE L'ÉTOILE POLAIRE",
+     "texte": "ΒΡΕΣ ΤΟΝ\n{{#ec1c0c|ΠΟΛΙΚΟ ΑΣΤΕΡΑ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.1135,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "How To ALWAYS Find The NORTH STAR (2 Easy",
+      "Methods)"
+     ],
+     "fr": "Comment TOUJOURS trouver l'ÉTOILE POLAIRE (2 méthodes simples)",
+     "texte": "Πώς να βρίσκεις ΠΑΝΤΑ τον ΠΟΛΙΚΟ ΑΣΤΕΡΑ (2 εύκολοι τρόποι)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "One night sky. Then find north with no phone."
+     ],
+     "fr": "Un ciel de nuit. Et tu trouves le nord sans téléphone.",
+     "texte": "Ένας νυχτερινός ουρανός. Μετά βρίσκεις τον βορρά χωρίς κινητό.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 287,
+       "y": 280,
+       "l": 497,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 175,
+       "y": 448,
+       "l": 694,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 822,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 822,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 156,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 333,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 82,
+       "y": 1455,
+       "l": 935,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "SOLVE",
+      "SUDOKU"
+     ],
+     "fr": "RÉSOUS UN SUDOKU",
+     "texte": "ΛΥΣΕ\n{{#ec1c0c|ΣΟΥΝΤΟΚΟΥ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.1816,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "How to Solve Sudoku Puzzles - Sudoku Beginner",
+      "Tutorial #1"
+     ],
+     "fr": "Comment résoudre un sudoku - Tuto pour débutants #1",
+     "texte": "Πώς να λύνεις σουντόκου - Οδηγός για αρχάριους #1",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "Three strategies. Then solve your first puzzle."
+     ],
+     "fr": "Trois stratégies. Et tu résous ta première grille.",
+     "texte": "Τρεις στρατηγικές. Μετά λύνεις το πρώτο σου σουντόκου.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 361,
+       "y": 280,
+       "l": 347,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 295,
+       "y": 448,
+       "l": 449,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 100,
+      "y": 1218,
+      "l": 840,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 839,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 100,
+       "y": 1258,
+       "l": 173,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 328,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 79,
+       "y": 1455,
+       "l": 933,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "8": {
+   "textes": {
+    "T1": {
+     "en": [
+      "SQUARE ANY",
+      "NUMBER"
+     ],
+     "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
+     "texte": "ΥΨΩΣΕ\n{{#ec1c0c|ΣΤΟ ΤΕΤΡΑΓΩΝΟ}}",
+     "police": "Fira XC Black",
+     "interligne": 1.1089,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "Square Any Number in 5 Seconds (NO",
+      "CALCULATOR)"
+     ],
+     "fr": "Élève n'importe quel nombre au carré en 5 secondes (SANS CALCULATRICE)",
+     "texte": "Ύψωσε οποιονδήποτε αριθμό στο τετράγωνο σε 5 δευτερόλεπτα (ΧΩΡΙΣ ΚΟΜΠΙΟΥΤΕΡΑΚΙ)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "5 seconds. Then square 87 in your head."
+     ],
+     "fr": "5 secondes. Et tu calcules 87 au carré de tête.",
+     "texte": "5 δευτερόλεπτα. Μετά βρίσκεις το 87 στο τετράγωνο με το μυαλό.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 180,
+       "y": 280,
+       "l": 710,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 279,
+       "y": 448,
+       "l": 485,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 100,
+      "y": 1218,
+      "l": 651,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 100,
+       "y": 1218,
+       "l": 651,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 100,
+       "y": 1258,
+       "l": 256,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 229,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 135,
+       "y": 1455,
+       "l": 829,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  }
+ }
+}

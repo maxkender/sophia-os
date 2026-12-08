@@ -1,0 +1,553 @@
+{
+ "id": "iv-023",
+ "theme": "elegante",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7689277465910545671",
+  "vues": 35100,
+  "publie_le": "2026-09-25",
+  "accroche": "5 Habilidades que pueden cambiar tus conversaciones"
+ },
+ "titre": {
+  "es": "5 Detalles que te hacen más interesante en una cita",
+  "en": "5 Details that make you more interesting on a date",
+  "sr": "5 detalja koji te čine zanimljivijom na sastanku",
+  "hu": "5 apróság, amitől érdekesebb leszel egy randin",
+  "it": "5 dettagli che ti rendono più interessante a un appuntamento",
+  "ro": "5 detalii care te fac mai interesantă la o întâlnire",
+  "de": "5 Details, die dich bei einem Date interessanter machen"
+ },
+ "legendes": {
+  "es": "Para tu próxima cita (o tu próxima conversación) 🍷✨ #cita #conversacion #personasinteresantes #arte #fyp",
+  "en": "For your next date (or your next conversation) 🍷✨ #date #conversation #interestingpeople #art #fyp",
+  "sr": "Za tvoj sledeći sastanak (ili razgovor) 🍷✨ #sastanak #razgovor #zanimljiviljudi #umetnost #fyp",
+  "hu": "A következő randidra (vagy beszélgetésedre) 🍷✨ #randi #beszélgetés #érdekesemberek #művészet #fyp",
+  "it": "Per il tuo prossimo appuntamento (o la prossima conversazione) 🍷✨ #appuntamento #conversazione #personeinteressanti #arte #fyp",
+  "ro": "Pentru următoarea ta întâlnire (sau conversație) 🍷✨ #intalnire #conversatie #oameniinteresanti #arta #fyp",
+  "de": "Für dein nächstes Date (oder dein nächstes Gespräch) 🍷✨ #date #gespräch #interessantemenschen #kunst #fyp"
+ },
+ "musique": {
+  "titre": "ecoute cherie",
+  "url": "https://www.tiktok.com/music/ecoute-cherie-7066841102959266566"
+ },
+ "notes": "Full test : accroche neuve « 5 Detalles que te hacen más interesante en una cita », format élégant bordeaux de sa famille « 5 Habilidades que pueden cambiar tus conversaciones ». Points à nous (questions ouvertes, une histoire, un tableau, un livre, une passion). Artura au point 3, logo au rendu. Fait : sous A Maid Asleep de Vermeer (Met 437878, vers 1656-57), la radiographie montre qu'il avait peint un chien dans l'embrasure et un homme dans la pièce du fond, puis les a recouverts (notice du Met). 7 langues traduites à la main (8/12).",
+ "oeuvres": {
+  "images/objets/flacon-parfum.png": {
+   "musee": "The Met",
+   "id": "204953",
+   "titre": "Perfume bottle",
+   "artiste": "Jasper Fysher",
+   "date": "foot 1577/78, body ca. 1585",
+   "url": "https://www.metmuseum.org/art/collection/search/204953"
+  },
+  "images/objets/eventail.png": {
+   "musee": "The Met",
+   "id": "209504",
+   "titre": "Folding fan",
+   "artiste": "",
+   "date": "ca. 1774–93",
+   "url": "https://www.metmuseum.org/art/collection/search/209504"
+  },
+  "images/objets/dame-echecs.png": {
+   "musee": "The Met",
+   "id": "201581",
+   "titre": "Chessman (Queen)",
+   "artiste": "Elkington & Co.",
+   "date": "ca. 1870",
+   "url": "https://www.metmuseum.org/art/collection/search/201581"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/servante-endormie.jpg": {
+   "musee": "The Met",
+   "id": "437878",
+   "titre": "A Maid Asleep",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1656–57",
+   "url": "https://www.metmuseum.org/art/collection/search/437878"
+  },
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/cle.png": {
+   "musee": "The Met",
+   "id": "206349",
+   "titre": "Key",
+   "artiste": "",
+   "date": "16th–17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/206349"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/flacon-parfum.png",
+     "x": 30,
+     "y": -20,
+     "l": 190,
+     "rot": -14
+    },
+    {
+     "image": "images/objets/eventail.png",
+     "x": 40,
+     "y": 990,
+     "l": 280,
+     "rot": -6
+    },
+    {
+     "image": "images/objets/dame-echecs.png",
+     "x": 800,
+     "y": 960,
+     "l": 210,
+     "rot": 6
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Detalles",
+     "que te hacen",
+     "~ más interesante",
+     "# En una cita"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Details",
+     "that make you",
+     "~ more interesting",
+     "# On a date"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Detalja",
+     "koji te čine",
+     "~ zanimljivijom",
+     "# Na sastanku"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Apróság,",
+     "amitől",
+     "~ érdekesebb leszel",
+     "# Egy randin"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Dettagli",
+     "che ti rendono",
+     "~ più interessante",
+     "# A un appuntamento"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Detalii",
+     "care te fac",
+     "~ mai interesantă",
+     "# La o întâlnire"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Details,",
+     "die dich",
+     "~ interessanter",
+     "# Beim Date machen"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 780,
+     "y": 700,
+     "l": 250,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Haces buenas\nPREGUNTAS",
+    "chapo": "Y escuchas la respuesta",
+    "texte": "No «¿a qué te dedicas?», sino **«¿qué te gusta de tu trabajo?»**. Las preguntas abiertas hacen hablar."
+   },
+   "en": {
+    "titre": "You ask good\nQUESTIONS",
+    "chapo": "And you listen to the answer",
+    "texte": "Not “what do you do?”, but **“what do you love about your job?”**. Open questions get people talking."
+   },
+   "sr": {
+    "titre": "Postavljaš dobra\nPITANJA",
+    "chapo": "I slušaš odgovor",
+    "texte": "Ne „čime se baviš?“, već **„šta voliš u svom poslu?“**. Otvorena pitanja teraju na razgovor."
+   },
+   "hu": {
+    "titre": "Jó kérdéseket\nTESZEL FEL",
+    "chapo": "És meghallgatod a választ",
+    "texte": "Nem az, hogy „mivel foglalkozol?”, hanem **„mit szeretsz a munkádban?”**. A nyitott kérdések beszélgetést indítanak."
+   },
+   "it": {
+    "titre": "Fai buone\nDOMANDE",
+    "chapo": "E ascolti la risposta",
+    "texte": "Non «che lavoro fai?», ma **«cosa ti piace del tuo lavoro?»**. Le domande aperte fanno parlare."
+   },
+   "ro": {
+    "titre": "Pui întrebări\nBUNE",
+    "chapo": "Și asculți răspunsul",
+    "texte": "Nu „cu ce te ocupi?”, ci **„ce îți place la munca ta?”**. Întrebările deschise îi fac pe oameni să vorbească."
+   },
+   "de": {
+    "titre": "Du stellst gute\nFRAGEN",
+    "chapo": "Und hörst die Antwort",
+    "texte": "Nicht „Was machst du beruflich?“, sondern **„Was magst du an deinem Job?“**. Offene Fragen bringen Menschen zum Reden."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 770,
+     "y": 700,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Cuentas una\nHISTORIA",
+    "chapo": "No tu currículum",
+    "texte": "Un viaje que salió mal, un plato que intentaste cocinar: lo que **te pasó** se recuerda más que lo que **haces**."
+   },
+   "en": {
+    "titre": "You tell a\nSTORY",
+    "chapo": "Not your résumé",
+    "texte": "A trip that went wrong, a dish you tried to cook: what **happened to you** sticks more than what you **do**."
+   },
+   "sr": {
+    "titre": "Pričaš\nPRIČU",
+    "chapo": "Ne svoju biografiju",
+    "texte": "Putovanje koje je pošlo naopako, jelo koje si pokušala da skuvaš: ono što ti se **desilo** pamti se više od onoga čime se **baviš**."
+   },
+   "hu": {
+    "titre": "Elmesélsz egy\nTÖRTÉNETET",
+    "chapo": "Nem az önéletrajzodat",
+    "texte": "Egy balul sikerült utazás, egy étel, amit megpróbáltál megfőzni: ami **veled történt**, jobban megmarad, mint az, amit **csinálsz**."
+   },
+   "it": {
+    "titre": "Racconti una\nSTORIA",
+    "chapo": "Non il tuo curriculum",
+    "texte": "Un viaggio andato storto, un piatto che hai provato a cucinare: ciò che **ti è successo** resta più di ciò che **fai**."
+   },
+   "ro": {
+    "titre": "Spui o\nPOVESTE",
+    "chapo": "Nu CV-ul tău",
+    "texte": "O călătorie care a mers prost, o rețetă pe care ai încercat-o: ce **ți s-a întâmplat** se ține minte mai mult decât ce **faci**."
+   },
+   "de": {
+    "titre": "Du erzählst eine\nGESCHICHTE",
+    "chapo": "Nicht deinen Lebenslauf",
+    "texte": "Eine Reise, die schiefging, ein Gericht, das du kochen wolltest: Was dir **passiert ist**, bleibt eher hängen als das, was du **machst**."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/servante-endormie.jpg",
+     "x": 710,
+     "y": 990,
+     "l": 270,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Sabes contar\nUN CUADRO",
+    "chapo": "Perfecto para una cita en un museo",
+    "texte": "Como saber que bajo **La criada dormida** de **Vermeer** hay un hombre y un perro que él mismo borró. Con **Artura** descubres una obra al día y su historia."
+   },
+   "en": {
+    "titre": "You can tell\nA PAINTING",
+    "chapo": "Perfect for a museum date",
+    "texte": "Like knowing that under **Vermeer**’s **A Maid Asleep** there’s a man and a dog he painted out himself. With **Artura** you discover one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Znaš da ispričaš\nSLIKU",
+    "chapo": "Savršeno za sastanak u muzeju",
+    "texte": "Kao da znaš da se ispod **Vermerove** **Usnule sluškinje** kriju muškarac i pas koje je sam izbrisao. Uz **Arturu** otkrivaš jedno delo dnevno i njegovu priču."
+   },
+   "hu": {
+    "titre": "Mesélsz\nEGY KÉPRŐL",
+    "chapo": "Tökéletes egy múzeumi randira",
+    "texte": "Például, hogy **Vermeer** **Alvó szolgálólány** című képe alatt egy férfi és egy kutya rejtőzik, akiket ő maga festett át. Az **Arturával** naponta egy műalkotást és a történetét fedezed fel."
+   },
+   "it": {
+    "titre": "Sai raccontare\nUN QUADRO",
+    "chapo": "Perfetto per un appuntamento al museo",
+    "texte": "Come sapere che sotto **La serva addormentata** di **Vermeer** ci sono un uomo e un cane che lui stesso ha cancellato. Con **Artura** scopri un’opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "Știi să povestești\nUN TABLOU",
+    "chapo": "Perfect pentru o întâlnire la muzeu",
+    "texte": "Ca să știi că sub **Servitoarea adormită** a lui **Vermeer** se ascund un bărbat și un câine pe care chiar el i-a acoperit. Cu **Artura** descoperi o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Du kannst ein\nBILD ERZÄHLEN",
+    "chapo": "Perfekt für ein Date im Museum",
+    "texte": "Zum Beispiel, dass unter **Vermeers** **Schlafendem Mädchen** ein Mann und ein Hund stecken, die er selbst übermalt hat. Mit **Artura** entdeckst du jeden Tag ein Kunstwerk und seine Geschichte."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/reliure.png",
+     "x": 780,
+     "y": 720,
+     "l": 250,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Recomiendas\nUN LIBRO",
+    "chapo": "Y sabes decir por qué",
+    "texte": "No hace falta que sea un clásico: basta con que **te haya cambiado algo**."
+   },
+   "en": {
+    "titre": "You recommend\nA BOOK",
+    "chapo": "And you can say why",
+    "texte": "It doesn’t have to be a classic: it just has to have **changed something** for you."
+   },
+   "sr": {
+    "titre": "Preporučuješ\nKNJIGU",
+    "chapo": "I znaš da kažeš zašto",
+    "texte": "Ne mora da bude klasik: dovoljno je da je **nešto promenila** u tebi."
+   },
+   "hu": {
+    "titre": "Ajánlasz\nEGY KÖNYVET",
+    "chapo": "És el tudod mondani, miért",
+    "texte": "Nem kell klasszikusnak lennie: elég, ha **változtatott valamin** benned."
+   },
+   "it": {
+    "titre": "Consigli\nUN LIBRO",
+    "chapo": "E sai dire perché",
+    "texte": "Non serve che sia un classico: basta che **ti abbia cambiato qualcosa**."
+   },
+   "ro": {
+    "titre": "Recomanzi\nO CARTE",
+    "chapo": "Și știi să spui de ce",
+    "texte": "Nu trebuie să fie un clasic: e de ajuns să **fi schimbat ceva** în tine."
+   },
+   "de": {
+    "titre": "Du empfiehlst\nEIN BUCH",
+    "chapo": "Und weißt, warum",
+    "texte": "Es muss kein Klassiker sein: Es reicht, wenn es **etwas in dir verändert** hat."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 780,
+     "y": 700,
+     "l": 240,
+     "rot": 8
+    }
+   ],
+   "es": {
+    "titre": "Hablas de lo que\nTE APASIONA",
+    "chapo": "Sin miedo a parecer friki",
+    "texte": "Las cerámicas, la astronomía o el **jazz**: cuando algo te encanta, **se nota en tu cara**."
+   },
+   "en": {
+    "titre": "You talk about\nYOUR PASSION",
+    "chapo": "Without fear of seeming nerdy",
+    "texte": "Pottery, astronomy or **jazz**: when you love something, **it shows on your face**."
+   },
+   "sr": {
+    "titre": "Pričaš o onome što\nTE POKREĆE",
+    "chapo": "Bez straha da ćeš delovati čudno",
+    "texte": "Keramika, astronomija ili **džez**: kad nešto voliš, **vidi se na tvom licu**."
+   },
+   "hu": {
+    "titre": "Lelkesen\nMESÉLSZ",
+    "chapo": "Anélkül, hogy félnél, hogy kockának tűnsz",
+    "texte": "Kerámia, csillagászat vagy **jazz**: ha valamit szeretsz, **az látszik az arcodon**."
+   },
+   "it": {
+    "titre": "Parli di ciò che\nTI APPASSIONA",
+    "chapo": "Senza paura di sembrare nerd",
+    "texte": "La ceramica, l’astronomia o il **jazz**: quando qualcosa ti piace, **si vede sul tuo viso**."
+   },
+   "ro": {
+    "titre": "Vorbești despre\nPASIUNEA TA",
+    "chapo": "Fără teamă că pari ciudată",
+    "texte": "Ceramica, astronomia sau **jazzul**: când iubești ceva, **se vede pe fața ta**."
+   },
+   "de": {
+    "titre": "Du redest über\nDEINE PASSION",
+    "chapo": "Ohne Angst, nerdig zu wirken",
+    "texte": "Töpfern, Astronomie oder **Jazz**: Wenn du etwas liebst, **sieht man es dir an**."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/cle.png",
+     "x": 800,
+     "y": 700,
+     "l": 200,
+     "rot": 10
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Lo que te hace {INOLVIDABLE} es lo que te apasiona"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "What makes you {UNFORGETTABLE} is what you love"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ono što te čini {NEZABORAVNOM} je ono što voliš"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Az tesz {FELEDHETETLENNÉ}, ami lelkesít"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Ciò che ti rende {INDIMENTICABILE} è ciò che ami"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Ce te face {DE NEUITAT} este ceea ce iubești"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Was dich {UNVERGESSLICH} macht, ist das, was du liebst"
+    ]
+   }
+  }
+ ]
+}

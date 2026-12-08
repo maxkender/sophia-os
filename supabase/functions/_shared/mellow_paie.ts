@@ -7,7 +7,7 @@
  * dans la même devise (controleSolde).
  * Rien ne part sans executer:true, demandé par l'admin après l'OK de Max.
  */
-import { appelMellow, type CoffreMellow } from "./mellow_api.ts";
+import { appelMellow, type CoffreMellow, ErreurMellow } from "./mellow_api.ts";
 import { calculerPret } from "./mellow_suivi.ts";
 
 type Supabase = { from: (t: string) => any }; // client service (même usage que les autres modules)
@@ -28,9 +28,98 @@ export interface LigneTache {
   source?: string | null;
   bonus_ids?: string[] | null;
   ruul_paiement_id?: string | null;
+  /** 08/12 (1008) : quand le quick-pay a été demandé (jamais redemandé). */
+  quick_pay_at?: string | null;
 }
 
 export const SOURCE_DEJA_PAYEE = "source déjà payée ailleurs";
+
+/**
+ * 08/12 : une tâche telle que Mellow la renvoie (GET /customer/tasks/{uuid}, ou un élément de GET /customer/tasks?page=).
+ * Relevé le 08/12 : états 1, 2, 3 = ouverte (ni acceptée ni payée) ; payée = state 5 avec datePaid ; heures en UTC
+ * au format « 2026-12-08 13:23:02 ».
+ */
+export interface TacheMellow {
+  uuid?: string;
+  state?: number | null;
+  datePaid?: string | null;
+  dateAccepted?: string | null;
+  dateCreated?: string | null;
+  priceInWorkerCurrency?: number | null;
+}
+
+/** payee : Mellow l'a payée ; ouverte : ni acceptée ni payée (états 1, 2, 3) ; a_verifier : tout le reste (rien ne part). */
+export function lectureTache(t: TacheMellow | null | undefined): "payee" | "ouverte" | "a_verifier" {
+  if (!t || typeof t !== "object") return "a_verifier";
+  if (t.datePaid) return "payee";
+  if (!t.dateAccepted && (t.state === 1 || t.state === 2 || t.state === 3)) return "ouverte";
+  return "a_verifier";
+}
+
+/** « 2026-12-08 13:23:02 » (UTC chez Mellow) en ISO ; null si absent ou illisible. */
+export function dateMellow(s: string | null | undefined): string | null {
+  if (!s) return null;
+  const d = new Date(/[zZ]$|[+-]\d\d:?\d\d$/.test(s) ? s : `${s.replace(" ", "T")}Z`);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
+/**
+ * 08/12 : ce que le passage automatique peut payer seul. Une ligne part seule seulement si Max en a lancé le paiement
+ * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont validés (a_payer) : un bonus
+ * « à valider » attend toujours le clic de l'admin.
+ */
+export function filtrerAuto<T extends { cle: string; bonus_ids?: string[] | null }>(lignes: T[], lancees: Set<string>, bonusValides: Set<string>): T[] {
+  return lignes.filter((l) => lancees.has(l.cle) && (l.bonus_ids ?? []).filter(Boolean).every((id) => bonusValides.has(id)));
+}
+
+interface LigneRapprochee { id: string; cle: string; statut: string; tache_uuid: string | null; montant?: number | null }
+
+/**
+ * 08/12 : rapprochement des tâches lues chez Mellow et de nos lignes (lecture seule, rien n'est écrit).
+ * `bloquants` compte ce qui empêche un paiement automatique : une tâche chez Mellow inconnue chez nous (créée ou payée
+ * à la main) ou une ligne payée chez nous que Mellow ne montre pas payée (notre état n'est plus sûr).
+ */
+export function rapprocher(taches: TacheMellow[], nos: LigneRapprochee[]) {
+  const parUuid = new Map(nos.filter((l) => l.tache_uuid).map((l) => [l.tache_uuid as string, l]));
+  const vus = new Set<string>();
+  const r = {
+    mellow: { total: taches.length, payees: 0, ouvertes: 0, a_verifier: 0, montant_paye: 0 },
+    nous: { avec_tache: parUuid.size, payees: 0, montant_paye: 0 },
+    payees_chez_mellow_pas_chez_nous: [] as { cle: string; statut: string; tache_uuid: string }[],
+    payees_chez_nous_pas_chez_mellow: [] as { cle: string; tache_uuid: string; state: number | null }[],
+    inconnues_chez_nous: [] as { tache_uuid: string | null; state: number | null; payee: boolean; montant: number | null; creee: string | null }[],
+    absentes_chez_mellow: [] as { cle: string; statut: string; tache_uuid: string }[],
+    a_verifier: [] as { cle: string; tache_uuid: string; state: number | null }[],
+  };
+  for (const t of taches) {
+    const lu = lectureTache(t);
+    if (lu === "payee") {
+      r.mellow.payees++;
+      r.mellow.montant_paye = arrondi(r.mellow.montant_paye + Number(t.priceInWorkerCurrency ?? 0));
+    } else if (lu === "ouverte") r.mellow.ouvertes++;
+    else r.mellow.a_verifier++;
+    const l = t.uuid ? parUuid.get(t.uuid) : undefined;
+    if (!l) {
+      r.inconnues_chez_nous.push({
+        tache_uuid: t.uuid ?? null, state: t.state ?? null, payee: lu === "payee",
+        montant: t.priceInWorkerCurrency ?? null, creee: t.dateCreated ?? null,
+      });
+      continue;
+    }
+    vus.add(l.tache_uuid as string);
+    if (lu === "payee" && l.statut !== "payee") r.payees_chez_mellow_pas_chez_nous.push({ cle: l.cle, statut: l.statut, tache_uuid: l.tache_uuid as string });
+    if (lu !== "payee" && l.statut === "payee") r.payees_chez_nous_pas_chez_mellow.push({ cle: l.cle, tache_uuid: l.tache_uuid as string, state: t.state ?? null });
+    if (lu === "a_verifier" && l.statut !== "payee") r.a_verifier.push({ cle: l.cle, tache_uuid: l.tache_uuid as string, state: t.state ?? null });
+  }
+  for (const l of parUuid.values()) {
+    if (l.statut === "payee") {
+      r.nous.payees++;
+      r.nous.montant_paye = arrondi(r.nous.montant_paye + Number(l.montant ?? 0));
+    }
+    if (!vus.has(l.tache_uuid as string)) r.absentes_chez_mellow.push({ cle: l.cle, statut: l.statut, tache_uuid: l.tache_uuid as string });
+  }
+  return { ...r, bloquants: r.inconnues_chez_nous.length + r.payees_chez_nous_pas_chez_mellow.length };
+}
 
 /**
  * La devise du solde de l'entreprise telle que Mellow la renvoie : celle de /customer/balance, sinon celle de la société
@@ -261,16 +350,29 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
   return null;
 }
 
+/**
+ * 08/12 : Mellow refuse un texte de tâche avec un autre signe que lettres, chiffres, espaces et
+ * « - , . : ; ( ) _ " № % # @ ^ « » » (HTTP 422 sur tout le 1er lot : le tiret long « — » du titre).
+ * Tirets longs, barres et apostrophes deviennent « - » ; tout autre signe est retiré.
+ */
+export function texteMellow(s: string): string {
+  return s
+    .replace(/[\u2010-\u2015\u2212/\\|'’‘`]/g, "-")
+    .replace(/[^\p{L}\p{N}\s\-,.:;()_"№%#@^«»]/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function corpsTache(l: LigneTache, workerId: number, serviceId: number, maintenant = new Date()) {
   const echeance = new Date(maintenant.getTime() + 7 * 86400_000).toISOString().slice(0, 19).replace("T", " ");
-  const titre = l.libelle?.trim() || `Vik Studios — ${l.cle}`;
+  const titre = texteMellow(l.libelle?.trim() || `Vik Studios - ${l.cle}`) || "Vik Studios";
   return {
     title: titre.slice(0, 120),
-    description: `TikTok content posting for Vik Studios (${l.cle}).`,
+    description: texteMellow(`TikTok content posting for Vik Studios (${l.cle}).`),
     categoryId: serviceId,
     attributes: [
       { id: ATTRIBUTS.quantite, value: "1 week" },
-      { id: ATTRIBUTS.periode, value: l.cle },
+      { id: ATTRIBUTS.periode, value: texteMellow(l.cle) },
       { id: ATTRIBUTS.nom, value: "TikTok content posting" },
     ],
     workerId,
@@ -291,12 +393,24 @@ export async function payerLignes(
     posteurs?: Map<string, PosteurMellow>;
     /** Ce qui peut partir au plus, dans la devise des lignes (controleSolde) : une ligne qui dépasse reste en attente. */
     budget?: number | null;
+    /**
+     * 08/12 : temps de travail d'un appel (le navigateur coupe à 150 s). Passé ce temps, les lignes pas encore vues
+     * sont rendues dans `restantes` : la page rappelle « payer » jusqu'à ce qu'il n'en reste plus.
+     */
+    limiteMs?: number;
   },
 ) {
   const res = {
     payees: 0, en_attente: 0, erreurs: 0, total: 0, pas_prets: 0, montant_pas_prets: 0,
+    /** 08/12 : tâches déjà payées chez Mellow (à la main, ou appel coupé) : écrites payées ici, jamais repayées. */
+    deja_payees: 0,
     details: [] as Record<string, unknown>[],
+    /** Les clés traitées par cet appel (payées, bloquées, en erreur…) : la page ne les renvoie pas au paquet suivant. */
+    vues: [] as string[],
+    /** Les lignes prêtes pas encore vues, faute de temps : à reprendre au paquet suivant. */
+    restantes: 0,
   };
+  const debut = Date.now();
   const posteurs = opts.posteurs ?? await lirePosteurs(supabase, lignes.map((l) => l.poster_id));
   const { pretes, attente } = trierLignes(lignes, posteurs);
   // Pas prêts : rien n'est créé chez Mellow ni écrit (statut inchangé) ; la ligne partira à un passage suivant.
@@ -307,6 +421,11 @@ export async function payerLignes(
   }
   let engage = 0;
   for (const { ligne: l, posteur: m, bloque } of pretes) {
+    if (opts.executer && opts.limiteMs != null && Date.now() - debut > opts.limiteMs) {
+      res.restantes++;
+      continue;
+    }
+    res.vues.push(l.cle);
     // Jamais deux paiements : la source est relue juste avant (aperçu : signalée seulement, rien n'est écrit).
     let dejaPayee: string | null;
     try {
@@ -337,12 +456,31 @@ export async function payerLignes(
       res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "solde_insuffisant", montant: l.montant });
       continue;
     }
+    let quickPayDemande = false;
     try {
       let uuid = l.tache_uuid;
       if (!uuid) {
         const r = await appelMellow<{ uuid: string }>("POST", "/customer/tasks", corpsTache(l, m.freelancer_id, opts.serviceId), coffre);
         uuid = r.uuid;
         await supabase.from("mellow_taches").update({ tache_uuid: uuid, statut: "creee", erreur: null }).eq("id", l.id);
+      } else {
+        // 08/12 : tâche déjà créée (clic précédent, appel coupé, paiement fait à la main chez Mellow) : son statut est
+        // relu chez Mellow avant tout. Payée : écrite payée ici, jamais repayée. Ni ouverte ni payée : rien ne part.
+        // Lecture impossible : erreur levée, rien ne part.
+        const t = await appelMellow<TacheMellow>("GET", `/customer/tasks/${uuid}`, undefined, coffre);
+        const lu = lectureTache(t);
+        if (lu === "payee") {
+          await supabase.from("mellow_taches")
+            .update({ statut: "payee", payee_at: dateMellow(t.datePaid) ?? new Date().toISOString(), erreur: null }).eq("id", l.id);
+          res.deja_payees++;
+          res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "deja_payee_chez_mellow", tache_uuid: uuid });
+          continue;
+        }
+        if (lu === "a_verifier") {
+          res.en_attente++;
+          res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "a_verifier_chez_mellow", tache_uuid: uuid, state: t?.state ?? null });
+          continue;
+        }
       }
       const blocages = await appelMellow<unknown[] | null>(
         "GET", `/customer/freelancers/check-task-requirements?taskUuid=${uuid}&freelancerUuid=${m.freelancer_uuid}`, undefined, coffre);
@@ -358,7 +496,16 @@ export async function payerLignes(
         await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", m.poster_id);
         m.blocages = null;
       }
+      // 08/12 : jamais deux quick-pay. Un quick-pay déjà demandé sans « payée » écrite (appel coupé entre les deux) n'est
+      // jamais relancé : la ligne est signalée, à vérifier chez Mellow à la main.
+      if (l.quick_pay_at) {
+        res.en_attente++;
+        res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "a_verifier_chez_mellow", tache_uuid: uuid });
+        continue;
+      }
+      await supabase.from("mellow_taches").update({ quick_pay_at: new Date().toISOString() }).eq("id", l.id);
       engage += Number(l.montant);
+      quickPayDemande = true;
       await appelMellow("POST", "/customer/tasks/quick-pay", { uuid }, coffre);
       const maintenant = new Date().toISOString();
       await supabase.from("mellow_taches").update({ statut: "payee", payee_at: maintenant, erreur: null }).eq("id", l.id);
@@ -369,7 +516,11 @@ export async function payerLignes(
       res.total = arrondi(res.total + Number(l.montant));
     } catch (e) {
       const m2 = e instanceof Error ? e.message : String(e);
-      await supabase.from("mellow_taches").update({ erreur: m2.slice(0, 500) }).eq("id", l.id);
+      // Mellow a répondu au quick-pay par une erreur HTTP : rien n'est parti, la ligne pourra repartir. Sans réponse
+      // (réseau, coupure), quick_pay_at reste : la ligne ne repart plus seule (à vérifier chez Mellow).
+      const refuse = quickPayDemande && e instanceof ErreurMellow && e.statut != null && e.statut >= 400 && e.statut < 500;
+      await supabase.from("mellow_taches").update({ erreur: m2.slice(0, 500), ...(refuse ? { quick_pay_at: null } : {}) })
+        .eq("id", l.id);
       res.erreurs++;
       res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "erreur", erreur: m2.slice(0, 200) });
     }

@@ -1,0 +1,1034 @@
+{
+ "post_id": "7708388542627466529",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10"
+     ],
+     "fr": "10/10",
+     "texte": "10/10",
+     "police": "Anton",
+     "couleur": "#1d74e3"
+    },
+    "T2": {
+     "en": [
+      "BRAIN SKILLS",
+      "YOU CAN LEARN",
+      "IN A DAY"
+     ],
+     "fr": "SKILLS DE CERVEAU À APPRENDRE EN UN JOUR",
+     "texte": "ABILITÀ MENTALI\nCHE IMPARI\nIN UN GIORNO",
+     "police": "Anton",
+     "interligne": 1.0119,
+     "largeur": 1010
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1c55c400.jpg",
+      "boite": [
+       0,
+       800,
+       1760,
+       1289
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 250,
+      "y": 290,
+      "l": 580,
+      "h": 425
+     }
+    },
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 736,
+      "l": 1000,
+      "h": 292
+     },
+     "lignes": [
+      {
+       "x": 198,
+       "y": 736,
+       "l": 676,
+       "h": 292,
+       "base": 1027
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 736,
+      "l": 1000,
+      "h": 711
+     },
+     "lignes": [
+      {
+       "x": 208,
+       "y": 1049,
+       "l": 662,
+       "h": 122,
+       "base": 1169
+      },
+      {
+       "x": 150,
+       "y": 1188,
+       "l": 772,
+       "h": 122,
+       "base": 1308
+      },
+      {
+       "x": 328,
+       "y": 1328,
+       "l": 423,
+       "h": 120,
+       "base": 1447
+      }
+     ],
+     "pas": 139,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "READ",
+      "SHEET MUSIC"
+     ],
+     "fr": "LIS UNE PARTITION",
+     "texte": "LEGGI\n{{#2444d4|GLI SPARTITI}}",
+     "police": "Anton",
+     "interligne": 1.0221,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "HOW TO READ MUSIC IN 10 MINUTES! (For",
+      "Beginners)"
+     ],
+     "fr": "APPRENDRE À LIRE LA MUSIQUE EN 10 MINUTES ! (Débutants)",
+     "texte": "COME LEGGERE LA MUSICA IN 10 MINUTI! (Per principianti)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "10 minutes. Then read the notes of any song."
+     ],
+     "fr": "10 minutes. Et tu lis les notes de n'importe quelle chanson.",
+     "texte": "10 minuti. Poi leggi le note di qualsiasi canzone.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 391,
+       "y": 280,
+       "l": 287,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 140,
+       "y": 448,
+       "l": 760,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 744,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 744,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 184,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 356,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 88,
+       "y": 1455,
+       "l": 920,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "BUILD A",
+      "MEMORY PALACE"
+     ],
+     "fr": "CONSTRUIS UN PALAIS MENTAL",
+     "texte": "COSTRUISCI UN\n{{#248c24|PALAZZO MENTALE}}",
+     "police": "Anton",
+     "interligne": 1.0223,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "USA's Top Memory Champion Teaches the",
+      "Memory Palace Technique | Nelson Dellis"
+     ],
+     "fr": "Le meilleur champion de mémoire des USA t'apprend la technique du palais mental | Nelson Dellis",
+     "texte": "Il miglior campione di memoria degli USA insegna la tecnica del palazzo mentale | Nelson Dellis",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "One familiar room. Then memorise a whole list."
+     ],
+     "fr": "Une pièce que tu connais. Et tu retiens une liste entière.",
+     "texte": "Una stanza che conosci. Poi memorizzi una lista intera.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 317,
+       "y": 280,
+       "l": 438,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 26,
+       "y": 448,
+       "l": 992,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 724,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 724,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 702,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 377,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 52,
+       "y": 1454,
+       "l": 965,
+       "h": 37,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "READ CLASSIC",
+      "BOOKS"
+     ],
+     "fr": "APPRENDS UN TRUC NOUVEAU",
+     "texte": "IMPARA\n{{#248c24|COSE NUOVE}}",
+     "police": "Anton",
+     "interligne": 0.9585,
+     "largeur": 1010
+    },
+    "T3": {
+     "en": [
+      "Read for 20 minutes to unlock your apps."
+     ],
+     "fr": "Avant je scrollais H24. Maintenant j'apprends un truc en 5 min sur [[l'appli Sophia]]. Aujourd'hui : pourquoi Camus imagine Sisyphe heureux.",
+     "texte": "Prima scrollavo h24. Ora imparo qualcosa in 5 minuti con [[l'app Sophia]]. Oggi: perché la porpora era il colore dei re.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 296
+     },
+     "lignes": [
+      {
+       "x": 157,
+       "y": 280,
+       "l": 795,
+       "h": 145,
+       "base": 421
+      },
+      {
+       "x": 352,
+       "y": 430,
+       "l": 372,
+       "h": 146,
+       "base": 571
+      }
+     ],
+     "pas": 150,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 300,
+      "y": 680,
+      "l": 480,
+      "h": 540
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 250,
+      "y": 1232,
+      "l": 580,
+      "h": 140
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1391,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 120,
+       "y": 1391,
+       "l": 842,
+       "h": 43,
+       "base": 1423
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "LEARN TO READ",
+      "GREEK"
+     ],
+     "fr": "APPRENDS À LIRE LE GREC",
+     "texte": "LEGGI IL\n{{#2444d4|GRECO}}",
+     "police": "Anton",
+     "interligne": 1.0249,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "Learn the Greek Alphabet in Less Than 10",
+      "Minutes"
+     ],
+     "fr": "Apprends l'alphabet grec en moins de 10 minutes",
+     "texte": "Impara l'alfabeto greco in meno di 10 minuti",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "10 minutes. Then read every maths",
+      "symbol."
+     ],
+     "fr": "10 minutes. Et tu lis tous les symboles des maths.",
+     "texte": "10 minuti. Poi leggi ogni simbolo della matematica.",
+     "police": "Arimo Bold",
+     "largeur": 900
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 280,
+       "l": 867,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 345,
+       "y": 448,
+       "l": 356,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 713,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 713,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 133,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 661,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 168,
+       "y": 1455,
+       "l": 717,
+       "h": 46,
+       "base": 1487
+      },
+      {
+       "x": 445,
+       "y": 1505,
+       "l": 160,
+       "h": 38,
+       "base": 1532
+      }
+     ],
+     "pas": 45,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "FIND THE",
+      "NORTH STAR"
+     ],
+     "fr": "TROUVE L'ÉTOILE POLAIRE",
+     "texte": "TROVA LA\n{{#ec1c0c|STELLA POLARE}}",
+     "police": "Anton",
+     "interligne": 1.0259,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "How To ALWAYS Find The NORTH STAR (2 Easy",
+      "Methods)"
+     ],
+     "fr": "Comment TOUJOURS trouver l'ÉTOILE POLAIRE (2 méthodes simples)",
+     "texte": "Come trovare SEMPRE la STELLA POLARE (2 metodi facili)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "One night sky. Then find north with no phone."
+     ],
+     "fr": "Un ciel de nuit. Et tu trouves le nord sans téléphone.",
+     "texte": "Un cielo notturno. Poi trovi il nord senza telefono.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 287,
+       "y": 280,
+       "l": 497,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 175,
+       "y": 448,
+       "l": 694,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 101,
+      "y": 1218,
+      "l": 822,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 822,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 101,
+       "y": 1258,
+       "l": 156,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 333,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 82,
+       "y": 1455,
+       "l": 935,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "SOLVE",
+      "SUDOKU"
+     ],
+     "fr": "RÉSOUS UN SUDOKU",
+     "texte": "RISOLVI\n{{#ec1c0c|UN SUDOKU}}",
+     "police": "Anton",
+     "interligne": 1.0319,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "How to Solve Sudoku Puzzles - Sudoku Beginner",
+      "Tutorial #1"
+     ],
+     "fr": "Comment résoudre un sudoku - Tuto pour débutants #1",
+     "texte": "Come risolvere i sudoku - Tutorial per principianti #1",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "Three strategies. Then solve your first puzzle."
+     ],
+     "fr": "Trois stratégies. Et tu résous ta première grille.",
+     "texte": "Tre strategie. Poi risolvi il tuo primo sudoku.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 361,
+       "y": 280,
+       "l": 347,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 295,
+       "y": 448,
+       "l": 449,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 100,
+      "y": 1218,
+      "l": 840,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 101,
+       "y": 1218,
+       "l": 839,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 100,
+       "y": 1258,
+       "l": 173,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 328,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 79,
+       "y": 1455,
+       "l": 933,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  },
+  "8": {
+   "textes": {
+    "T1": {
+     "en": [
+      "SQUARE ANY",
+      "NUMBER"
+     ],
+     "fr": "ÉLÈVE AU CARRÉ TOUT NOMBRE",
+     "texte": "CALCOLA\n{{#ec1c0c|I QUADRATI}}",
+     "police": "Anton",
+     "interligne": 1.0188,
+     "largeur": 1010
+    },
+    "T2": {
+     "en": [
+      "Square Any Number in 5 Seconds (NO",
+      "CALCULATOR)"
+     ],
+     "fr": "Élève n'importe quel nombre au carré en 5 secondes (SANS CALCULATRICE)",
+     "texte": "Eleva al quadrato qualsiasi numero in 5 secondi (SENZA CALCOLATRICE)",
+     "police": "Arimo Bold",
+     "largeur": 870
+    },
+    "T3": {
+     "en": [
+      "5 seconds. Then square 87 in your head."
+     ],
+     "fr": "5 secondes. Et tu calcules 87 au carré de tête.",
+     "texte": "5 secondi. Poi calcoli 87 al quadrato a mente.",
+     "police": "Arimo Bold"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 280,
+      "l": 1000,
+      "h": 313
+     },
+     "lignes": [
+      {
+       "x": 180,
+       "y": 280,
+       "l": 710,
+       "h": 166,
+       "base": 426
+      },
+      {
+       "x": 279,
+       "y": 448,
+       "l": 485,
+       "h": 145,
+       "base": 588
+      }
+     ],
+     "pas": 162,
+     "alignement": "centre"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 92,
+      "y": 685,
+      "l": 880,
+      "h": 496
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 100,
+      "y": 1218,
+      "l": 651,
+      "h": 75
+     },
+     "lignes": [
+      {
+       "x": 100,
+       "y": 1218,
+       "l": 651,
+       "h": 35,
+       "base": 1244
+      },
+      {
+       "x": 100,
+       "y": 1258,
+       "l": 256,
+       "h": 35,
+       "base": 1284
+      }
+     ],
+     "pas": 40,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 94,
+      "y": 1358,
+      "l": 229,
+      "h": 36
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 35,
+      "y": 1455,
+      "l": 1000,
+      "h": 43
+     },
+     "lignes": [
+      {
+       "x": 135,
+       "y": 1455,
+       "l": 829,
+       "h": 43,
+       "base": 1487
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    }
+   ]
+  }
+ }
+}

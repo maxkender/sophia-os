@@ -13,7 +13,9 @@
   "it": "cose che ti prosciugano l’energia, in classifica #energia #mentalmaxxing #tierlist #burnout",
   "pt-BR": "coisas que drenam sua energia, ranqueadas #energia #mentalmaxxing #tierlist #burnout",
   "ro": "lucruri care îți consumă energia, clasate #energie #mentalmaxxing #tierlist #burnout",
-  "tr": "enerjini emen şeyler, sıralandı #enerji #mentalmaxxing #tierlist #tükenmişlik"
+  "tr": "enerjini emen şeyler, sıralandı #enerji #mentalmaxxing #tierlist #tükenmişlik",
+  "hr": "stvari koje ti crpe energiju, rangirane #energija #mentalmaxxing #tierlist #burnout",
+  "sr": "stvari koje ti troše energiju, rangirano #energija #mentalmaxxing #tierlist #burnout"
  },
  "couverture": {
   "mise": "classique",
@@ -36,7 +38,9 @@
    "it": "cose che",
    "pt-BR": "coisas que",
    "ro": "lucruri care",
-   "tr": "enerjini"
+   "tr": "enerjini",
+   "hr": "stvari koje",
+   "sr": "stvari koje"
   },
   "gros": {
    "en": "drain",
@@ -48,7 +52,9 @@
    "it": "prosciugano",
    "pt-BR": "drenam",
    "ro": "consumă",
-   "tr": "emen"
+   "tr": "emen",
+   "hr": "crpe",
+   "sr": "troše"
   },
   "bas": {
    "en": "your energy",
@@ -60,7 +66,9 @@
    "it": "la tua energia",
    "pt-BR": "sua energia",
    "ro": "energia ta",
-   "tr": "şeyler"
+   "tr": "şeyler",
+   "hr": "tvoju energiju",
+   "sr": "tvoju energiju"
   },
   "edition": {
    "en": "low battery edition",
@@ -72,7 +80,9 @@
    "it": "edizione batteria scarica",
    "pt-BR": "edição bateria fraca",
    "ro": "ediția baterie descărcată",
-   "tr": "düşük şarj edisyonu"
+   "tr": "düşük şarj edisyonu",
+   "hr": "izdanje: prazna baterija",
+   "sr": "izdanje: prazna baterija"
   },
   "par_langue": {
    "fr": {
@@ -182,6 +192,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "hr": {
+    "image": {
+     "src": "7686696234672852232/1",
+     "boite": [
+      290,
+      310,
+      500,
+      520
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7697820355800370448/5",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -195,7 +229,9 @@
   "it": "dimostrami il contrario",
   "pt-BR": "me prova o contrário",
   "ro": "dovedește-mi contrariul",
-  "tr": "aksini kanıtla"
+  "tr": "aksini kanıtla",
+  "hr": "uvjeri me u suprotno",
+  "sr": "ubedi me u suprotno"
  },
  "pied": {
   "en": "what drained you today?",
@@ -207,7 +243,9 @@
   "it": "cosa ti ha prosciugato oggi?",
   "pt-BR": "o que te drenou hoje?",
   "ro": "ce te-a secat azi?",
-  "tr": "bugün seni ne tüketti?"
+  "tr": "bugün seni ne tüketti?",
+  "hr": "što te danas iscrpilo?",
+  "sr": "šta te danas iscrpelo?"
  },
  "rangs": [
   {
@@ -224,7 +262,9 @@
     "it": "ti ricarica",
     "pt-BR": "te recarrega",
     "ro": "te reîncarcă",
-    "tr": "şarj eder"
+    "tr": "şarj eder",
+    "hr": "puni te",
+    "sr": "puni te"
    },
    "cases": [
     {
@@ -245,7 +285,9 @@
       "it": "8 ore di sonno",
       "pt-BR": "8h de sono",
       "ro": "8h de somn",
-      "tr": "8 saat uyku"
+      "tr": "8 saat uyku",
+      "hr": "8h sna",
+      "sr": "8h sna"
      }
     },
     {
@@ -269,7 +311,9 @@
       "it": "una lunga|passeggiata fuori",
       "pt-BR": "uma caminhada|longa lá fora",
       "ro": "o plimbare lungă|afară",
-      "tr": "dışarıda|uzun yürüyüş"
+      "tr": "dışarıda|uzun yürüyüş",
+      "hr": "duga šetnja|vani",
+      "sr": "duga šetnja|napolju"
      }
     },
     {
@@ -290,7 +334,9 @@
       "it": "cibo vero",
       "pt-BR": "comida de verdade",
       "ro": "mâncare reală",
-      "tr": "gerçek yemek"
+      "tr": "gerçek yemek",
+      "hr": "prava hrana",
+      "sr": "prava hrana"
      }
     }
    ]
@@ -309,7 +355,9 @@
     "it": "dà energia",
     "pt-BR": "dá energia",
     "ro": "dă energie",
-    "tr": "enerji verir"
+    "tr": "enerji verir",
+    "hr": "daje energiju",
+    "sr": "daje energiju"
    },
    "cases": [
     {
@@ -330,7 +378,9 @@
       "it": "doccia fredda",
       "pt-BR": "banho gelado",
       "ro": "duș rece",
-      "tr": "soğuk duş"
+      "tr": "soğuk duş",
+      "hr": "hladan tuš",
+      "sr": "hladan tuš"
      }
     },
     {
@@ -351,7 +401,9 @@
       "it": "luce del sole",
       "pt-BR": "luz do sol",
       "ro": "lumina soarelui",
-      "tr": "güneş ışığı"
+      "tr": "güneş ışığı",
+      "hr": "sunce",
+      "sr": "sunce"
      }
     },
     {
@@ -372,7 +424,9 @@
       "it": "acqua",
       "pt-BR": "água",
       "ro": "apă",
-      "tr": "su"
+      "tr": "su",
+      "hr": "voda",
+      "sr": "voda"
      }
     },
     {
@@ -393,7 +447,9 @@
       "it": "pesi",
       "pt-BR": "musculação",
       "ro": "sală",
-      "tr": "ağırlık"
+      "tr": "ağırlık",
+      "hr": "teretana",
+      "sr": "teretana"
      }
     }
    ]
@@ -412,7 +468,9 @@
     "it": "neutro",
     "pt-BR": "neutro",
     "ro": "neutru",
-    "tr": "nötr"
+    "tr": "nötr",
+    "hr": "neutralno",
+    "sr": "neutralno"
    },
    "cases": [
     {
@@ -433,7 +491,9 @@
       "it": "musica",
       "pt-BR": "música",
       "ro": "muzică",
-      "tr": "müzik"
+      "tr": "müzik",
+      "hr": "glazba",
+      "sr": "muzika"
      }
     },
     {
@@ -454,7 +514,9 @@
       "it": "cucinare",
       "pt-BR": "cozinhar",
       "ro": "gătit",
-      "tr": "yemek yapmak"
+      "tr": "yemek yapmak",
+      "hr": "kuhanje",
+      "sr": "kuvanje"
      }
     },
     {
@@ -475,7 +537,9 @@
       "it": "un podcast",
       "pt-BR": "um podcast",
       "ro": "un podcast",
-      "tr": "bir podcast"
+      "tr": "bir podcast",
+      "hr": "podcast",
+      "sr": "podkast"
      }
     },
     {
@@ -496,7 +560,9 @@
       "it": "riordinare",
       "pt-BR": "arrumar",
       "ro": "făcut ordine",
-      "tr": "toparlanmak"
+      "tr": "toparlanmak",
+      "hr": "pospremanje",
+      "sr": "sređivanje"
      }
     }
    ]
@@ -515,7 +581,9 @@
     "it": "prosciuga piano",
     "pt-BR": "drena devagar",
     "ro": "consumă încet",
-    "tr": "yavaş tüketir"
+    "tr": "yavaş tüketir",
+    "hr": "polako crpi",
+    "sr": "polako troši"
    },
    "cases": [
     {
@@ -536,7 +604,9 @@
       "it": "caffè",
       "pt-BR": "café",
       "ro": "cafea",
-      "tr": "kahve"
+      "tr": "kahve",
+      "hr": "kava",
+      "sr": "kafa"
      }
     },
     {
@@ -557,7 +627,9 @@
       "it": "chat di gruppo",
       "pt-BR": "grupos de chat",
       "ro": "grupuri de chat",
-      "tr": "grup sohbetleri"
+      "tr": "grup sohbetleri",
+      "hr": "grupni chatovi",
+      "sr": "grupni četovi"
      }
     },
     {
@@ -578,7 +650,9 @@
       "it": "shopping|online",
       "pt-BR": "compras|online",
       "ro": "shopping|online",
-      "tr": "online|alışveriş"
+      "tr": "online|alışveriş",
+      "hr": "online|shopping",
+      "sr": "onlajn|kupovina"
      }
     },
     {
@@ -599,7 +673,9 @@
       "it": "una serie",
       "pt-BR": "uma série",
       "ro": "un serial",
-      "tr": "bir dizi"
+      "tr": "bir dizi",
+      "hr": "serija",
+      "sr": "serija"
      }
     }
    ]
@@ -618,7 +694,9 @@
     "it": "prosciuga subito",
     "pt-BR": "drena rápido",
     "ro": "consumă rapid",
-    "tr": "hızlı tüketir"
+    "tr": "hızlı tüketir",
+    "hr": "brzo crpi",
+    "sr": "brzo troši"
    },
    "cases": [
     {
@@ -639,7 +717,9 @@
       "it": "zucchero",
       "pt-BR": "açúcar",
       "ro": "zahăr",
-      "tr": "şeker"
+      "tr": "şeker",
+      "hr": "šećer",
+      "sr": "šećer"
      }
     },
     {
@@ -660,7 +740,9 @@
       "it": "giocare|tutta notte",
       "pt-BR": "jogar|a noite toda",
       "ro": "gaming|toată noaptea",
-      "tr": "sabaha kadar|oyun"
+      "tr": "sabaha kadar|oyun",
+      "hr": "gaming|cijelu noć",
+      "sr": "gejming|celu noć"
      }
     },
     {
@@ -681,7 +763,9 @@
       "it": "controllare i like",
       "pt-BR": "checar likes",
       "ro": "verificat like-uri",
-      "tr": "beğenilere bakmak"
+      "tr": "beğenilere bakmak",
+      "hr": "provjera lajkova",
+      "sr": "provera lajkova"
      }
     },
     {
@@ -702,7 +786,9 @@
       "it": "spuntino tardivo",
       "pt-BR": "lanchinho tarde",
       "ro": "gustare târzie",
-      "tr": "gece atıştırması"
+      "tr": "gece atıştırması",
+      "hr": "kasna grickalica",
+      "sr": "kasna grickalica"
      }
     }
    ]
@@ -722,7 +808,9 @@
    "it": "batteria a zero",
    "pt-BR": "bateria zerada",
    "ro": "baterie moartă",
-   "tr": "şarj bitti"
+   "tr": "şarj bitti",
+   "hr": "prazna baterija",
+   "sr": "prazna baterija"
   },
   "cases": [
    {
@@ -743,7 +831,9 @@
      "it": "doomscrolling",
      "pt-BR": "doomscrolling",
      "ro": "doomscrolling",
-     "tr": "doomscrolling"
+     "tr": "doomscrolling",
+     "hr": "doomscrolling",
+     "sr": "doomscrolling"
     }
    },
    {
@@ -764,7 +854,9 @@
      "it": "reel infiniti",
      "pt-BR": "reels sem fim",
      "ro": "reels la nesfârșit",
-     "tr": "bitmeyen reels"
+     "tr": "bitmeyen reels",
+     "hr": "beskrajni reelsi",
+     "sr": "beskrajni rilsovi"
     }
    },
    {
@@ -785,7 +877,9 @@
      "it": "app di scommesse",
      "pt-BR": "apps de aposta",
      "ro": "aplicații de pariuri",
-     "tr": "bahis uygulamaları"
+     "tr": "bahis uygulamaları",
+     "hr": "kladionice",
+     "sr": "kladionice"
     }
    },
    {
@@ -806,7 +900,9 @@
      "it": "la tua opzione|(commenta)",
      "pt-BR": "sua opção|(comenta)",
      "ro": "opțiunea ta|(comentează)",
-     "tr": "senin seçeneğin|(yorum yap)"
+     "tr": "senin seçeneğin|(yorum yap)",
+     "hr": "tvoja opcija|(komentar)",
+     "sr": "tvoja opcija|(komentar)"
     }
    }
   ]

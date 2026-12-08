@@ -140,6 +140,34 @@ souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
 
+**Un sujet qui a un `label_id` : chaque carte RESSEMBLE aux modèles du label**
+(08/12, Max : « smart_girl doit ressembler à smart_girl »). Les modèles sont
+les comptes que nomme la consigne, sinon ses meilleures sources :
+
+```sql
+select r.handle_tiktok, p.perf_moyenne
+  from public.compte_reference_labels crl
+  join public.comptes_reference r on r.id = crl.compte_reference_id and r.is_active
+  left join public.piste_comptes_reference p on p.compte_reference_id = r.id
+ where crl.label_id = 'le label_id du sujet'
+ order by p.perf_moyenne desc nulls last limit 5;
+```
+
+- **Avant de chercher**, lis au moins trois slides d'un modèle (sa planche,
+  étape 5) : son format de slides, son ton, son public.
+- Une carte se dépose seulement si le compte a **le même format de slides, le
+  même ton et le même public** que ces modèles. Un bon compte qui ne leur
+  ressemble pas (de la psychologie ou des règles d'homme pour un label qui n'en
+  est pas, un autre public) n'est pas une carte pour ce sujet.
+- La carte porte ce `label_id`, et `pourquoi` nomme le label et le modèle
+  auquel le compte ressemble (« pour smart_girl : même format que @b3tteryou »).
+
+Depuis le 08/12 (1027), `sources_sujets_du_jour` met chaque matin (5 h 40 UTC)
+huit sujets « Sources pour le label … » dans la file : les labels d'import les
+plus demandés, à réserve basse, avec peu de sources et peu de cartes récentes,
+à tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
+Chacun a 3 $ et 4 cartes : fais-le vite, rends-le, le suivant attend.
+
 **En recherche libre**, reste dans ton couloir :
 
 | Couloir | Ce que tu cherches | Pistes |

@@ -265,6 +265,37 @@ Deno.test("payerLignes : blocages toujours là chez Mellow → pas payé, ligne 
   }
 });
 
+Deno.test("payerLignes : quick-pay déjà demandé → jamais redemandé (08/12, pas de doublon)", async () => {
+  const mellow = fauxMellow([]);
+  try {
+    const { client, maj } = fauxClient({ mellow_posteurs: [pret("p1")], paie_semaines: [] });
+    const res = await payerLignes(client, coffrePlein,
+      [ligne({ tache_uuid: "tache-0", statut: "creee", quick_pay_at: "2026-12-08T13:20:00Z" })], { serviceId: 1, executer: true, budget: 100 });
+    assertEquals([res.payees, res.en_attente, res.details[0]?.etat], [0, 1, "a_verifier_chez_mellow"]);
+    assertEquals(mellow.appels.includes("POST /customer/tasks/quick-pay"), false);
+    assertEquals(maj.some((m) => m.table === "mellow_taches" && m.valeurs.statut === "payee"), false);
+  } finally {
+    mellow.retablir();
+  }
+});
+
+Deno.test("payerLignes : quick_pay_at posé avant le quick-pay ; temps écoulé → lignes restantes, rien d'appelé", async () => {
+  const mellow = fauxMellow([]);
+  try {
+    const { client, maj } = fauxClient({ mellow_posteurs: [pret("p1")], paie_semaines: [] });
+    const res = await payerLignes(client, coffrePlein, [ligne()], { serviceId: 1, executer: true, budget: 100 });
+    const ordre = maj.filter((m) => m.table === "mellow_taches").map((m) => Object.keys(m.valeurs).sort().join(","));
+    const iQp = ordre.indexOf("quick_pay_at");
+    assertEquals(iQp >= 0 && iQp < ordre.findIndex((o) => o.includes("statut") && o.includes("payee_at")), true);
+    assertEquals(res.vues, [ligne().cle]);
+    mellow.appels.length = 0;
+    const r2 = await payerLignes(client, coffrePlein, [ligne()], { serviceId: 1, executer: true, budget: 100, limiteMs: -1 });
+    assertEquals([r2.restantes, r2.vues.length, mellow.appels.length], [1, 0, 0]);
+  } finally {
+    mellow.retablir();
+  }
+});
+
 // ---- 05/12 : deux profils de la même personne payés sur un seul compte Mellow (mellow_paie_regroupee) ----
 
 Deno.test("lirePosteurs : un 2e profil regroupé lit le compte Mellow du profil qui le paie", async () => {

@@ -4463,6 +4463,9 @@ export const fr = {
       podzPlusVus_one: "son slideshow le plus vu chez nous",
       podzPlusVus_other: "ses {{count}} slideshows les plus vus chez nous",
       podzModele: "modèle du podz",
+      modelesTitre_one: "{{count}} compte modèle de podz",
+      modelesTitre_other: "{{count}} comptes modèles de podz",
+      modeleDetail: "Compte modèle du podz {{podz}} : ses posts qui ont marché sont ses remakes à faire.",
       podzSansModele: "Ce podz n’a pas de compte modèle.",
       podzAucunContenu: "Ce podz n’a pas encore de slideshow validé.",
       // 8/12 (1020) : ajouter un compte modèle depuis la page du label le relève tout de suite.
@@ -10438,6 +10441,71 @@ export const fr = {
     },
     // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
     mellow: {
+      // 08/12 (Max) : la paie en une phrase, en haut du dashboard d'un posteur Mellow.
+      phrasePaie: {
+        gainLocalPosts_one: "Tu gagnes {{montant}} par semaine ({{local}}) quand tu postes {{count}} slideshow par jour.",
+        gainLocalPosts_other: "Tu gagnes {{montant}} par semaine ({{local}}) quand tu postes {{count}} slideshows par jour.",
+        gainPosts_one: "Tu gagnes {{montant}} par semaine quand tu postes {{count}} slideshow par jour.",
+        gainPosts_other: "Tu gagnes {{montant}} par semaine quand tu postes {{count}} slideshows par jour.",
+        gainLocal: "Tu gagnes {{montant}} par semaine ({{local}}).",
+        gain: "Tu gagnes {{montant}} par semaine.",
+        environ: "≈ {{montant}} {{devise}}",
+        quand: "Payé chaque lundi sur Mellow, pour la semaine d'avant.",
+      },
+      // 08/12 (Max) : la carte « Ta prochaine étape » (une étape à la fois) d'un posteur Mellow.
+      etapes: {
+        prochaine: "Ta prochaine étape",
+        progression: "Étape {{n}} sur {{total}}",
+        faites_one: "{{count}} étape faite",
+        faites_other: "{{count}} étapes faites",
+        slackFacultatif: "Facultatif : rejoins notre Slack pour poser tes questions.",
+        slackLien: "Rejoindre Slack",
+        copier: "Copier",
+        copie: "Copié",
+        identite: {
+          court: "Ton nom légal",
+          titre: "Écris ton nom légal",
+          texte1: "Écris ton prénom et ton nom exactement comme sur ta pièce d'identité.",
+          texte2: "On en a besoin pour te payer.",
+        },
+        tiktok: {
+          court: "Ton compte TikTok",
+          titre: "Crée ton compte TikTok",
+          texte1: "Ouvre TikTok et crée un nouveau compte avec exactement ce nom :",
+          texte2: "Mêmes lettres, mêmes points, mêmes tirets bas.",
+          sansHandle: "Ouvre TikTok et crée un nouveau compte. Tu écriras son nom à l'étape suivante.",
+          bouton: "Je l'ai créé",
+        },
+        warmup: {
+          court: "Ton warm-up",
+          titre: "Lance ton warm-up",
+          texte1: "Écris ton nom TikTok ci-dessous, puis appuie sur « Commencer le warmup ».",
+          suivre: "Ensuite, suis 5 comptes de ta niche. Ne poste rien pour l'instant.",
+          suivreNiche: "Ensuite, suis 5 comptes sur : {{niche}}. Ne poste rien pour l'instant.",
+          titreSuivre: "Suis 5 comptes",
+          compte: "Tu suis {{n}} comptes sur 5 pour l'instant.",
+          bouton: "Je suis 5 comptes",
+        },
+        mellow: {
+          court: "Ton compte Mellow",
+          titreAttente: "Mellow : ton invitation arrive",
+          attente1: "On te paie avec Mellow. Tu vas recevoir un email de Mellow dans les 24 heures, à {{email}}.",
+          attente1SansEmail: "On te paie avec Mellow. Tu vas recevoir un email de Mellow dans les 24 heures.",
+          attente2: "Rien à faire pour l'instant. Tu n'as pas besoin de Mellow pour commencer.",
+          titre: "Crée ton compte Mellow",
+          texte1: "Ouvre l'email de Mellow (envoyé à {{email}}). Regarde aussi dans tes spams.",
+          texte1SansEmail: "Ouvre l'email de Mellow. Regarde aussi dans tes spams.",
+          texte2: "Crée ton compte avec le même email, puis ajoute ta carte Visa ou Mastercard. Ça prend environ 10 minutes.",
+        },
+        post: {
+          court: "Tes premiers posts",
+          titre: "Tes premiers posts : {{jour}}",
+          titreSansDate: "Tes premiers posts arrivent",
+          texte1: "Ton warm-up est en cours. Ne poste rien pour l'instant.",
+          texte2: "Le {{jour}}, tes posts apparaissent ici, sous « Aujourd'hui ». Poste-les sur TikTok le jour même.",
+          texte2SansDate: "À la fin de ton warm-up, tes posts apparaissent ici, sous « Aujourd'hui ». Poste-les sur TikTok le jour même.",
+        },
+      },
       excuse: "Nous sommes désolés : nous avons eu un grave problème avec notre prestataire de paiement, donc tous les paiements passent sur Mellow. Pour continuer d'être payé·e (dès ce lundi), configure ton compte Mellow ci-dessous (environ 10 minutes). Les semaines déjà faites sont gardées et payées sur Mellow.",
       bloc: {
         titre: "Pour être payé·e chaque lundi, configure Mellow (une fois, environ 10 minutes) :",
@@ -10746,6 +10814,11 @@ export const fr = {
       handleIllisible: "TikTok n'a pas répondu pour @{{handle}} : ton warm-up a démarré, on revérifie ton compte dans quelques heures.",
       handleIntrouvable: "On ne trouve pas ce compte (@{{handle}}), vérifie l'orthographe.",
       handleInvalide: "Ce n'est pas un @ TikTok (lettres, chiffres, points et tirets bas seulement).",
+      // 08/12 (Max) : posteur Mellow, @ introuvable : il confirme l'orthographe, le warm-up démarre quand même.
+      confirmerQuestion: "On ne voit pas encore ce compte. C'est exactement ton nom TikTok, lettre par lettre ?",
+      confirmerOui: "Oui, démarrer mon warm-up",
+      confirmerNon: "Non, corriger",
+      handleConfirme: "Ton warm-up a démarré. Un nouveau compte TikTok peut mettre un jour à apparaître chez nous. On revérifie, tu n'as rien à faire.",
     },
     recrutements: {
       title: "Recrutements",

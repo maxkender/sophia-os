@@ -13,9 +13,9 @@ import {
   estLabelSysteme,
 } from "../_shared/labels_file.ts";
 import { retirerContentCredentialsBytes } from "../_shared/c2pa.ts";
-import { normaliserHandle } from "../_shared/handle_tiktok.ts";
 import { baseLogin } from "../_shared/login_email.ts";
 import { lireProfilTiktokFiable } from "../_shared/profil_tiktok.ts";
+import { type StatutVerificationStart, verifierHandleStart } from "../_shared/start_warmup.ts";
 import { lireContactPoster } from "../_shared/contact_poster.ts";
 import { separerNomComplet } from "../_shared/nom_complet.ts";
 import {
@@ -230,22 +230,29 @@ async function gererRequete(request: Request): Promise<Response> {
     // Prompt 25 MAJ, point 7b : la recrue tape son @ exactement comme sur TikTok ; l'OS le lit tout de
     // suite (2 lectures si la page est illisible). Trouvé : le @ de l'OS est mis à jour s'il diffère.
     // Introuvable : le warm-up ne démarre pas. Illisible deux fois : le warm-up démarre (jamais bloqué
-    // par un relevé), le @ reste à vérifier par les relevés suivants.
-    let verification: { statut: "trouve" | "illisible"; handle: string } | null = null;
+    // par un relevé), le @ reste à vérifier par les relevés suivants. 08/12 : un posteur Mellow qui confirme
+    // son @ (`confirmer: true`) démarre aussi quand il est introuvable (voir _shared/start_warmup.ts).
+    let verification: { statut: StatutVerificationStart; handle: string } | null = null;
     if (body.handle !== undefined && !compte.warmup_started_at) {
-      const handle = normaliserHandle(String(body.handle ?? ""));
-      if (!handle) return json({ ok: false, error: "handle_invalide" });
-      const profil = await lireProfilTiktokFiable(handle);
-      await supabase.from("ckd_warmup_releves").insert({
-        compte_id: compteId, handle, existe: profil.existe, cree_tiktok_at: profil.creeLe,
-        abonnements: profil.abonnements, likes: profil.likes, abonnes: profil.abonnes, videos: profil.videos, erreur: profil.erreur,
-      });
-      if (profil.existe === false) return json({ ok: false, error: "compte_introuvable", handle });
-      if (handle !== String(compte.handle_tiktok ?? "").toLowerCase()) {
-        const { error: errH } = await supabase.from("comptes").update({ handle_tiktok: handle }).eq("id", compteId);
-        if (errH) return json({ error: errH.message }, 400);
+      const issue = await verifierHandleStart({
+        lire: (h) => lireProfilTiktokFiable(h),
+        canalPaie: async () => {
+          const { data } = await supabase.from("profiles").select("canal_paie").eq("id", compte.poster_id).maybeSingle();
+          return (data?.canal_paie as string | null | undefined) ?? null;
+        },
+        noterReleve: async (ligne) => {
+          await supabase.from("ckd_warmup_releves").insert(ligne);
+        },
+        majHandle: async (h) => {
+          const { error: errH } = await supabase.from("comptes").update({ handle_tiktok: h }).eq("id", compteId);
+          return errH ? errH.message : null;
+        },
+      }, compte, body);
+      if (!issue.ok) {
+        if ("erreurBase" in issue) return json({ error: issue.erreurBase }, 400);
+        return json({ ok: false, error: issue.error, ...(issue.handle ? { handle: issue.handle } : {}) });
       }
-      verification = { statut: profil.existe ? "trouve" : "illisible", handle };
+      verification = issue.verification;
     }
 
     if (compte.warmup_started_at && compte.warmup_ends_at) {

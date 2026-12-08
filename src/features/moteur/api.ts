@@ -2096,9 +2096,10 @@ export function creerPoster(input: {
  * Démarre le warmup d'un compte (créateur sur son compte, ou admin). Prompt 25
  * MAJ : avec `handle` (le @ tapé par la recrue), l'OS le lit d'abord sur
  * TikTok ; introuvable → `{ ok: false, error: "compte_introuvable" }` et le
- * warm-up ne démarre pas.
+ * warm-up ne démarre pas. 08/12 : `confirmer` (posteur Mellow qui confirme son @ lettre par lettre) : un
+ * introuvable démarre quand même (statut « confirme ») ; le serveur l'ignore pour tout autre canal de paie.
  */
-export function demarrerWarmup(compteId: string, handle?: string) {
+export function demarrerWarmup(compteId: string, handle?: string, options: { confirmer?: boolean } = {}) {
   return invoke<{
     ok: boolean;
     error?: "compte_introuvable" | "handle_invalide" | string;
@@ -2107,11 +2108,12 @@ export function demarrerWarmup(compteId: string, handle?: string) {
     warmup_started_at?: string;
     warmup_ends_at?: string;
     heures?: number;
-    verification?: { statut: "trouve" | "illisible"; handle: string };
+    verification?: { statut: "trouve" | "illisible" | "confirme"; handle: string };
   }>("manage-users", {
     action: "start_warmup",
     compteId,
     ...(handle !== undefined ? { handle } : {}),
+    ...(options.confirmer ? { confirmer: true } : {}),
   });
 }
 

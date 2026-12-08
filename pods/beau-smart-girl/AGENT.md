@@ -11,6 +11,17 @@ les originaux ? ». Tu fais la demande de bout en bout, puis tu rends compte.
 > affiche « podz sur BLEO : oui », `pods/ROUTINE.md` §4 prime sur ce fichier :
 > - la **boîte** (`npm run boite`) dit quelles familles gagnantes décliner, et
 >   la **jauge** combien de full tests déposer ;
+> - **tes posts prouvés à refaire passent avant le reste** (règle du 6/12,
+>   `pods/ROUTINE.md` §4, « Un remake ») : les posts qui ont marché chez
+>   @studyavec_lea, dans la liste « Posts prouvés à refaire » de la boîte
+>   (8 le 8/12). C'est à ça que servent tes comptes modèles. Refais chacun
+>   dans ton format : son accroche et sa promesse, sa structure, son nombre
+>   de slides, avec tes mots et tes images, en `"type_bleo": "full_test"`
+>   avec `"remake_de": "<le lien du post>"`. Tant qu'il en reste, le guichet
+>   refuse les full tests (`remakes_a_faire`) ; les déclinaisons viennent
+>   ensuite. Un post qui ne peut pas se refaire (hors sujet, une marque ou une
+>   célébrité au cœur du post, un conseil médical) : passe au suivant et
+>   dis-le dans ton compte rendu, Adrien ou Max l'écartent ;
 > - chaque original déclare `"type_bleo"` : `"declinaison"` avec
 >   `"parent_contenu_id"`, ou `"full_test"` ; ni `schema_id` ni preuve ;
 > - ce qui, plus bas, parle de **preuve**, de **veille** du lundi, de
@@ -34,7 +45,7 @@ validation** de l'OS (Pilotage → Pods), où un humain valide ou rejette.
 	- C'est la meilleure source du label : 8 contenus à r ≥ 2, dont les deux premiers à r 7,5.
 	- Les autres comptes de référence sont en anglais : @mia.study5 (571 k vues le 23/09) et @wagamamalover.
 	- Leurs slides citent parfois une appli (Bycat, Actualize, et même Sophia ou UnSwipe). Ne prends jamais une slide d'inspiration qui en montre une.
-- **Ton travail** : écrire des slideshows **ORIGINAUX en français**, seulement sur des **schémas d'accroche qui font des vues aujourd'hui**.
+- **Ton travail** : d'abord **refaire les posts prouvés de ton compte modèle** (« Posts prouvés à refaire » de la boîte, ci-dessus), puis écrire des slideshows **ORIGINAUX en français**, seulement sur des **schémas d'accroche qui font des vues aujourd'hui**.
 - **La règle de preuve**, contrôlée par l'OS au dépôt. Un schéma doit avoir au moins une de ces deux preuves :
 	- un post de la niche à **200 k vues ou plus**, publié il y a **30 jours au plus** ;
 	- un contenu du label à **r ≥ 2** sur nos comptes, au moins 3 passages (l'OS recalcule ce r).

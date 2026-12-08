@@ -32,6 +32,19 @@ export function filtrerPodzModeles(podz: PodzModeles[], recherche: string): Podz
   return podz.filter((p) => p.nom.toLowerCase().includes(q) || p.slug.toLowerCase().includes(q) || p.modeles.some((h) => handleModele(h).includes(q)));
 }
 
+/**
+ * 7/12 (0996) : le podz d'un label qui ne fait que du podz (`labels_100_podz`). « Importer » y ajoute le compte aux
+ * comptes modèles de ce podz, rien n'est importé. `null` : un label d'import, ou un label 100 % podz sans podz actif.
+ */
+export function podzDuLabel(labelId: string | null | undefined, centPodz: ReadonlySet<string>, podz: PodzModeles[]): PodzModeles | null {
+  if (!labelId || !centPodz.has(labelId)) return null;
+  return podz.find((p) => p.label_id === labelId) ?? null;
+}
+
+/** Ce compte est-il déjà un compte modèle de ce podz ? */
+export const estModeleDe = (handle: string, podz: PodzModeles | null | undefined): boolean =>
+  Boolean(podz?.modeles.some((h) => handleModele(h) === handleModele(handle)));
+
 /** La liste après un geste : le podz touché prend les comptes que la base a rendus, les autres ne bougent pas. */
 export function remplacerModeles(podz: PodzModeles[], slug: string, modeles: string[]): PodzModeles[] {
   return podz.map((p) => (p.slug === slug ? { ...p, modeles } : p));

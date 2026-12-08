@@ -1,0 +1,593 @@
+{
+ "id": "th-032",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : naturally organized people)"
+ },
+ "titre": {
+  "en": "5 niche habits of naturally organized people",
+  "sr": "5 neobičnih navika prirodno organizovanih ljudi",
+  "hu": "a született szervezők 5 különös szokása",
+  "it": "5 abitudini di nicchia delle persone naturalmente organizzate",
+  "ro": "5 obiceiuri de nișă ale oamenilor organizați din fire",
+  "de": "5 ungewöhnliche Gewohnheiten von Ordnungstalenten",
+  "tr": "doğuştan düzenli insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi dabiski organizētiem cilvēkiem",
+  "pt-BR": "5 hábitos de nicho de pessoas naturalmente organizadas",
+  "sk": "5 netypických zvykov prirodzene organizovaných ľudí",
+  "cs": "5 netypických zvyků přirozeně organizovaných lidí",
+  "hr": "5 neobičnih navika prirodno organiziranih ljudi",
+  "lt": "5 neįprasti natūraliai organizuotų žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi zorganizowanych z natury",
+  "fr": "5 habitudes de niche des gens naturellement organisés",
+  "es": "5 hábitos de nicho de las personas organizadas por naturaleza",
+  "es-419": "5 hábitos de nicho de las personas organizadas por naturaleza",
+  "fi": "5 erikoista tapaa luonnostaan järjestelmällisillä",
+  "sv": "5 nischade vanor hos naturligt organiserade människor"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "fr": "#développementpersonnel #habitudes #confianceensoi #apprendre #loisirs",
+  "es": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "es-419": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "fi": "#itsensäkehittäminen #tavat #henkilökohtainenkasvu #oppiminen #harrastukset",
+  "sv": "#personligutveckling #vanor #självutveckling #lärande #hobbies"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (7/12, quota du jour : 1) dans la famille prouvée « N niche habits of … », variante neuve « naturally organized people ». Habitudes à nous, sans fait chiffré à sourcer ; aucun conseil de santé. Artura en dernière habitude (« art at a fixed time »). 19 langues traduites à la main (7/12).",
+ "oeuvres": {
+  "images/oeuvres/joueurs-cartes-cezanne.jpg": {
+   "musee": "The Met",
+   "id": "435868",
+   "titre": "The Card Players",
+   "artiste": "Paul Cézanne",
+   "date": "1890–92",
+   "url": "https://www.metmuseum.org/art/collection/search/435868"
+  },
+  "images/oeuvres/madame-cezanne-rouge.jpg": {
+   "musee": "The Met",
+   "id": "435876",
+   "titre": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+   "artiste": "Paul Cézanne",
+   "date": "1888–90",
+   "url": "https://www.metmuseum.org/art/collection/search/435876"
+  },
+  "images/oeuvres/copie-delacroix.jpg": {
+   "musee": "The Met",
+   "id": "436949",
+   "titre": "Copy after Delacroix's \"Bark of Dante\"",
+   "artiste": "Edouard Manet",
+   "date": "ca. 1859",
+   "url": "https://www.metmuseum.org/art/collection/search/436949"
+  },
+  "images/oeuvres/etude-jeune-femme.jpg": {
+   "musee": "The Met",
+   "id": "437879",
+   "titre": "Study of a Young Woman",
+   "artiste": "Johannes Vermeer",
+   "date": "ca. 1665–67",
+   "url": "https://www.metmuseum.org/art/collection/search/437879"
+  },
+  "images/oeuvres/sainte-victoire-viaduc.jpg": {
+   "musee": "The Met",
+   "id": "435877",
+   "titre": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+   "artiste": "Paul Cézanne",
+   "date": "1882–85",
+   "url": "https://www.metmuseum.org/art/collection/search/435877"
+  },
+  "images/oeuvres/titus.jpg": {
+   "musee": "The Met",
+   "id": "437420",
+   "titre": "Rembrandt's Son Titus (1641–1668)",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437420"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/joueurs-cartes-cezanne.jpg",
+   "en": {
+    "titre": "5 niche habits of\nnaturally organized people",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika\nprirodno organizovanih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "a született szervezők\n5 különös szokása",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndelle persone naturalmente organizzate",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă\nale oamenilor organizați din fire",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 ungewöhnliche Gewohnheiten\nvon Ordnungstalenten",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "doğuştan düzenli\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi\ndabiski organizētiem cilvēkiem",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde pessoas naturalmente organizadas",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov\nprirodzene organizovaných ľudí",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků\npřirozeně organizovaných lidí",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika\nprirodno organiziranih ljudi",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti natūraliai\norganizuotų žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków\nludzi zorganizowanych z natury",
+    "legende": "(skopiuj je)"
+   },
+   "fr": {
+    "titre": "5 habitudes de niche\ndes gens naturellement organisés",
+    "legende": "(copie-les)"
+   },
+   "es": {
+    "titre": "5 hábitos de nicho\nde las personas organizadas por naturaleza",
+    "legende": "(cópialos)"
+   },
+   "es-419": {
+    "titre": "5 hábitos de nicho\nde las personas organizadas por naturaleza",
+    "legende": "(cópialos)"
+   },
+   "fi": {
+    "titre": "5 erikoista tapaa\nluonnostaan järjestelmällisillä",
+    "legende": "(kopioi ne)"
+   },
+   "sv": {
+    "titre": "5 nischade vanor\nhos naturligt organiserade människor",
+    "legende": "(kopiera dem)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/madame-cezanne-rouge.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "a home for everything",
+    "texte": "keys, charger, passport: each has one fixed place, always the same. they never spend a morning looking for something."
+   },
+   "sr": {
+    "titre": "svaka stvar ima svoje mesto",
+    "texte": "ključevi, punjač, pasoš: svako ima jedno stalno mesto, uvek isto. nikad ne potroše jutro tražeći nešto."
+   },
+   "hu": {
+    "titre": "mindennek megvan a helye",
+    "texte": "kulcsok, töltő, útlevél: mindegyiknek egy állandó helye van, mindig ugyanaz. sosem töltenek egy reggelt keresgéléssel."
+   },
+   "it": {
+    "titre": "un posto per ogni cosa",
+    "texte": "chiavi, caricatore, passaporto: ognuno ha un posto fisso, sempre lo stesso. non passano mai una mattina a cercare qualcosa."
+   },
+   "ro": {
+    "titre": "un loc pentru fiecare lucru",
+    "texte": "cheile, încărcătorul, pașaportul: fiecare are un loc fix, mereu același. nu pierd niciodată o dimineață căutând ceva."
+   },
+   "de": {
+    "titre": "ein fester Platz für alles",
+    "texte": "Schlüssel, Ladekabel, Reisepass: alles hat einen festen Platz, immer denselben. sie verbringen nie einen Morgen mit Suchen."
+   },
+   "tr": {
+    "titre": "her şeyin bir yeri var",
+    "texte": "anahtarlar, şarj aleti, pasaport: her birinin sabit, hep aynı bir yeri vardır. hiçbir sabahı bir şey arayarak geçirmezler."
+   },
+   "lv": {
+    "titre": "katrai lietai sava vieta",
+    "texte": "atslēgām, lādētājam, pasei: katrai ir viena pastāvīga vieta, vienmēr tā pati. viņi nekad nepavada rītu, kaut ko meklējot."
+   },
+   "pt-BR": {
+    "titre": "um lugar para cada coisa",
+    "texte": "chaves, carregador, passaporte: cada um tem um lugar fixo, sempre o mesmo. eles nunca perdem uma manhã procurando alguma coisa."
+   },
+   "sk": {
+    "titre": "každá vec má svoje miesto",
+    "texte": "kľúče, nabíjačka, pas: každá vec má jedno stále miesto, vždy to isté. nikdy nestrávia ráno hľadaním."
+   },
+   "cs": {
+    "titre": "každá věc má své místo",
+    "texte": "klíče, nabíječka, pas: každá věc má jedno stálé místo, vždycky stejné. nikdy nestráví ráno hledáním."
+   },
+   "hr": {
+    "titre": "svaka stvar ima svoje mjesto",
+    "texte": "ključevi, punjač, putovnica: svaka ima jedno stalno mjesto, uvijek isto. nikad ne potroše jutro tražeći nešto."
+   },
+   "lt": {
+    "titre": "kiekvienas daiktas turi savo vietą",
+    "texte": "raktai, įkroviklis, pasas: kiekvienas turi vieną nuolatinę vietą, visada tą pačią. jie niekada nepraleidžia ryto ko nors ieškodami."
+   },
+   "pl": {
+    "titre": "każda rzecz ma swoje miejsce",
+    "texte": "klucze, ładowarka, paszport: każda rzecz ma jedno stałe miejsce, zawsze to samo. nigdy nie tracą poranka na szukanie."
+   },
+   "fr": {
+    "titre": "une place pour chaque chose",
+    "texte": "clés, chargeur, passeport : chaque objet a une place fixe, toujours la même. ils ne perdent jamais une matinée à chercher quelque chose."
+   },
+   "es": {
+    "titre": "un sitio para cada cosa",
+    "texte": "llaves, cargador, pasaporte: cada cosa tiene un sitio fijo, siempre el mismo. nunca pierden una mañana buscando algo."
+   },
+   "es-419": {
+    "titre": "un lugar para cada cosa",
+    "texte": "llaves, cargador, pasaporte: cada cosa tiene un lugar fijo, siempre el mismo. nunca pierden una mañana buscando algo."
+   },
+   "fi": {
+    "titre": "kaikelle oma paikka",
+    "texte": "avaimet, laturi, passi: jokaisella on yksi vakiopaikka, aina sama. he eivät koskaan tuhlaa aamua etsimiseen."
+   },
+   "sv": {
+    "titre": "en plats för allt",
+    "texte": "nycklar, laddare, pass: allt har en fast plats, alltid samma. de lägger aldrig en morgon på att leta efter något."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/copie-delacroix.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "the sunday preview",
+    "texte": "twenty minutes on sunday to look at the week ahead: the busy days, the deadlines, the one thing that matters most."
+   },
+   "sr": {
+    "titre": "nedeljni pregled unapred",
+    "texte": "dvadeset minuta nedeljom da pogledaju nedelju pred sobom: gusti dani, rokovi, jedna stvar koja je najvažnija."
+   },
+   "hu": {
+    "titre": "a vasárnapi előzetes",
+    "texte": "vasárnap húsz perc arra, hogy átnézzék az előttük álló hetet: a zsúfolt napokat, a határidőket, azt az egy dolgot, ami a legfontosabb."
+   },
+   "it": {
+    "titre": "l'anteprima della domenica",
+    "texte": "venti minuti la domenica per guardare la settimana che arriva: i giorni pieni, le scadenze, l'unica cosa che conta di più."
+   },
+   "ro": {
+    "titre": "previzualizarea de duminică",
+    "texte": "douăzeci de minute duminica pentru săptămâna care vine: zilele aglomerate, termenele, singurul lucru care contează cel mai mult."
+   },
+   "de": {
+    "titre": "die Sonntagsvorschau",
+    "texte": "zwanzig Minuten am Sonntag für die kommende Woche: die vollen Tage, die Fristen, die eine Sache, die am meisten zählt."
+   },
+   "tr": {
+    "titre": "pazar ön izlemesi",
+    "texte": "pazar günü önlerindeki haftaya yirmi dakika ayırırlar: yoğun günler, son tarihler, en önemli olan tek şey."
+   },
+   "lv": {
+    "titre": "svētdienas priekšskatījums",
+    "texte": "svētdien divdesmit minūtes nākamajai nedēļai: noslogotās dienas, termiņi, tā viena lieta, kas ir vissvarīgākā."
+   },
+   "pt-BR": {
+    "titre": "a prévia de domingo",
+    "texte": "vinte minutos no domingo para olhar a semana que vem: os dias cheios, os prazos, a única coisa que mais importa."
+   },
+   "sk": {
+    "titre": "nedeľný náhľad",
+    "texte": "dvadsať minút v nedeľu na týždeň, ktorý príde: plné dni, termíny, tá jedna vec, na ktorej záleží najviac."
+   },
+   "cs": {
+    "titre": "nedělní náhled",
+    "texte": "dvacet minut v neděli na týden, který přijde: nabité dny, termíny, ta jedna věc, na které záleží nejvíc."
+   },
+   "hr": {
+    "titre": "nedjeljni pregled unaprijed",
+    "texte": "dvadeset minuta nedjeljom za tjedan pred njima: gusti dani, rokovi, ta jedna stvar koja je najvažnija."
+   },
+   "lt": {
+    "titre": "sekmadienio peržiūra",
+    "texte": "sekmadienį dvidešimt minučių ateinančiai savaitei: užimtos dienos, terminai, tas vienas svarbiausias dalykas."
+   },
+   "pl": {
+    "titre": "niedzielny podgląd",
+    "texte": "dwadzieścia minut w niedzielę na nadchodzący tydzień: zapchane dni, terminy, ta jedna rzecz, która liczy się najbardziej."
+   },
+   "fr": {
+    "titre": "l'aperçu du dimanche",
+    "texte": "vingt minutes le dimanche pour regarder la semaine qui vient : les jours chargés, les échéances, la seule chose qui compte le plus."
+   },
+   "es": {
+    "titre": "el vistazo del domingo",
+    "texte": "veinte minutos el domingo para mirar la semana que viene: los días cargados, los plazos, la única cosa que más importa."
+   },
+   "es-419": {
+    "titre": "el vistazo del domingo",
+    "texte": "veinte minutos el domingo para revisar la semana que viene: los días llenos, las fechas límite, lo único que más importa."
+   },
+   "fi": {
+    "titre": "sunnuntain esikatselu",
+    "texte": "sunnuntaina kaksikymmentä minuuttia tulevalle viikolle: kiireiset päivät, määräajat, se yksi tärkein asia."
+   },
+   "sv": {
+    "titre": "söndagens förhandstitt",
+    "texte": "tjugo minuter på söndagen för veckan som kommer: de fulla dagarna, deadlines, den enda sak som betyder mest."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/etude-jeune-femme.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "one list, written at once",
+    "texte": "the second a task appears, it goes on one single list. not on a sticky note, not in their head. nothing gets lost between places."
+   },
+   "sr": {
+    "titre": "jedan spisak, odmah",
+    "texte": "čim se pojavi zadatak, ide na jedan jedini spisak. ne na papirić, ne u glavu. ništa se ne izgubi usput."
+   },
+   "hu": {
+    "titre": "egy lista, azonnal",
+    "texte": "abban a pillanatban, ahogy feladat adódik, felkerül egyetlen listára. nem cetlire, nem a fejükbe. semmi sem vész el útközben."
+   },
+   "it": {
+    "titre": "una sola lista, subito",
+    "texte": "appena compare un compito, finisce su un'unica lista. non su un post-it, non in testa. niente si perde per strada."
+   },
+   "ro": {
+    "titre": "o singură listă, pe loc",
+    "texte": "în clipa în care apare o sarcină, ajunge pe o singură listă. nu pe un bilețel, nu în minte. nimic nu se pierde pe drum."
+   },
+   "de": {
+    "titre": "eine Liste, sofort",
+    "texte": "sobald eine Aufgabe auftaucht, kommt sie auf eine einzige Liste. nicht auf einen Zettel, nicht in den Kopf. nichts geht unterwegs verloren."
+   },
+   "tr": {
+    "titre": "tek liste, hemen",
+    "texte": "bir iş ortaya çıktığı anda tek bir listeye girer. yapışkan nota değil, akla değil. aradaki hiçbir şey kaybolmaz."
+   },
+   "lv": {
+    "titre": "viens saraksts, uzreiz",
+    "texte": "tiklīdz parādās uzdevums, tas nonāk vienā vienīgā sarakstā. ne uz lipīgās lapiņas, ne galvā. nekas nepazūd pa ceļam."
+   },
+   "pt-BR": {
+    "titre": "uma lista só, na hora",
+    "texte": "no segundo em que aparece uma tarefa, ela vai para uma lista única. nem post-it, nem cabeça. nada se perde no caminho."
+   },
+   "sk": {
+    "titre": "jeden zoznam, hneď",
+    "texte": "len čo sa objaví úloha, ide na jediný zoznam. nie na lepiaci papierik, nie do hlavy. nič sa po ceste nestratí."
+   },
+   "cs": {
+    "titre": "jeden seznam, hned",
+    "texte": "jakmile se objeví úkol, jde na jediný seznam. ne na lepicí papírek, ne do hlavy. nic se cestou neztratí."
+   },
+   "hr": {
+    "titre": "jedan popis, odmah",
+    "texte": "čim se pojavi zadatak, ide na jedan jedini popis. ne na ceduljicu, ne u glavu. ništa se ne izgubi usput."
+   },
+   "lt": {
+    "titre": "vienas sąrašas, iškart",
+    "texte": "vos tik atsiranda užduotis, ji keliauja į vienintelį sąrašą. ne ant lipnaus lapelio, ne į galvą. niekas nepasimeta pakeliui."
+   },
+   "pl": {
+    "titre": "jedna lista, od razu",
+    "texte": "w chwili, gdy pojawia się zadanie, trafia na jedną jedyną listę. nie na karteczkę, nie do głowy. nic nie ginie po drodze."
+   },
+   "fr": {
+    "titre": "une seule liste, tout de suite",
+    "texte": "dès qu'une tâche apparaît, elle va sur une seule liste. pas sur un post-it, pas dans la tête. rien ne se perd entre deux endroits."
+   },
+   "es": {
+    "titre": "una sola lista, al momento",
+    "texte": "en cuanto aparece una tarea, va a una única lista. ni en un pósit ni en la cabeza. nada se pierde por el camino."
+   },
+   "es-419": {
+    "titre": "una sola lista, al instante",
+    "texte": "en cuanto aparece una tarea, va a una única lista. ni en un post-it ni en la cabeza. nada se pierde en el camino."
+   },
+   "fi": {
+    "titre": "yksi lista, heti",
+    "texte": "heti kun tehtävä ilmaantuu, se menee yhteen ainoaan listaan. ei muistilapulle, ei päähän. mikään ei katoa matkalla."
+   },
+   "sv": {
+    "titre": "en lista, direkt",
+    "texte": "så fort en uppgift dyker upp hamnar den på en enda lista. inte på en lapp, inte i huvudet. inget försvinner på vägen."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/sainte-victoire-viaduc.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "ready the night before",
+    "texte": "bag packed, clothes chosen, keys by the door. the morning starts with no decisions left to make."
+   },
+   "sr": {
+    "titre": "spremno veče pre",
+    "texte": "torba spakovana, odeća izabrana, ključevi kod vrata. jutro počinje bez ijedne odluke koju treba doneti."
+   },
+   "hu": {
+    "titre": "előző este előkészítve",
+    "texte": "a táska bepakolva, a ruha kiválasztva, a kulcs az ajtó mellett. a reggel úgy kezdődik, hogy nem marad meghozandó döntés."
+   },
+   "it": {
+    "titre": "pronto la sera prima",
+    "texte": "borsa fatta, vestiti scelti, chiavi vicino alla porta. la mattina comincia senza più decisioni da prendere."
+   },
+   "ro": {
+    "titre": "pregătit de cu seară",
+    "texte": "geanta făcută, hainele alese, cheile lângă ușă. dimineața începe fără nicio decizie de luat."
+   },
+   "de": {
+    "titre": "am Vorabend bereit",
+    "texte": "Tasche gepackt, Kleidung ausgesucht, Schlüssel an der Tür. der Morgen beginnt ohne eine einzige Entscheidung."
+   },
+   "tr": {
+    "titre": "bir gece önceden hazır",
+    "texte": "çanta hazır, kıyafet seçilmiş, anahtarlar kapının yanında. sabah, verilecek hiçbir karar kalmadan başlar."
+   },
+   "lv": {
+    "titre": "gatavs jau vakarā",
+    "texte": "soma sakravāta, apģērbs izvēlēts, atslēgas pie durvīm. rīts sākas bez neviena lēmuma, kas vēl jāpieņem."
+   },
+   "pt-BR": {
+    "titre": "tudo pronto na véspera",
+    "texte": "mochila arrumada, roupa escolhida, chaves perto da porta. a manhã começa sem nenhuma decisão para tomar."
+   },
+   "sk": {
+    "titre": "pripravené večer predtým",
+    "texte": "taška zbalená, oblečenie vybraté, kľúče pri dverách. ráno začína bez jediného rozhodnutia."
+   },
+   "cs": {
+    "titre": "připraveno večer předem",
+    "texte": "taška sbalená, oblečení vybrané, klíče u dveří. ráno začíná bez jediného rozhodnutí."
+   },
+   "hr": {
+    "titre": "spremno večer prije",
+    "texte": "torba spakirana, odjeća odabrana, ključevi kraj vrata. jutro počinje bez ijedne odluke koju treba donijeti."
+   },
+   "lt": {
+    "titre": "pasiruošta iš vakaro",
+    "texte": "krepšys sukrautas, drabužiai išrinkti, raktai prie durų. rytas prasideda be jokio sprendimo, kurį dar reikėtų priimti."
+   },
+   "pl": {
+    "titre": "gotowe wieczór wcześniej",
+    "texte": "torba spakowana, ubrania wybrane, klucze przy drzwiach. poranek zaczyna się bez żadnej decyzji do podjęcia."
+   },
+   "fr": {
+    "titre": "prêt dès la veille",
+    "texte": "sac fait, vêtements choisis, clés près de la porte. le matin commence sans aucune décision à prendre."
+   },
+   "es": {
+    "titre": "listo la noche anterior",
+    "texte": "mochila hecha, ropa elegida, llaves junto a la puerta. la mañana empieza sin ninguna decisión pendiente."
+   },
+   "es-419": {
+    "titre": "listo la noche anterior",
+    "texte": "mochila lista, ropa elegida, llaves junto a la puerta. la mañana empieza sin ninguna decisión pendiente."
+   },
+   "fi": {
+    "titre": "valmiina edellisenä iltana",
+    "texte": "laukku pakattu, vaatteet valittu, avaimet oven vieressä. aamu alkaa ilman yhtään tehtävää päätöstä."
+   },
+   "sv": {
+    "titre": "klart kvällen innan",
+    "texte": "väskan packad, kläderna valda, nycklarna vid dörren. morgonen börjar utan ett enda beslut kvar att fatta."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/titus.jpg",
+   "en": {
+    "titre": "art at a fixed time",
+    "texte": "same chair, same coffee, same time: one masterpiece and its story every morning. it's the easiest habit to keep, because it has its own place in the day."
+   },
+   "sr": {
+    "titre": "umetnost u tačno vreme",
+    "texte": "ista stolica, ista kafa, isto vreme: jedno remek-delo i njegova priča svakog jutra. to je navika koju je najlakše održati, jer ima svoje mesto u danu."
+   },
+   "hu": {
+    "titre": "művészet fix időpontban",
+    "texte": "ugyanaz a szék, ugyanaz a kávé, ugyanaz az idő: minden reggel egy mestermű és a története. ezt a szokást a legkönnyebb megtartani, mert saját helye van a napban."
+   },
+   "it": {
+    "titre": "l'arte a orario fisso",
+    "texte": "stessa sedia, stesso caffè, stessa ora: un capolavoro e la sua storia ogni mattina. è l'abitudine più facile da tenere, perché ha il suo posto nella giornata."
+   },
+   "ro": {
+    "titre": "artă la oră fixă",
+    "texte": "același scaun, aceeași cafea, aceeași oră: o capodoperă și povestea ei în fiecare dimineață. e obiceiul cel mai ușor de păstrat, pentru că are locul lui în zi."
+   },
+   "de": {
+    "titre": "Kunst zur festen Zeit",
+    "texte": "derselbe Stuhl, derselbe Kaffee, dieselbe Uhrzeit: jeden Morgen ein Meisterwerk und seine Geschichte. die leichteste Gewohnheit, weil sie ihren festen Platz im Tag hat."
+   },
+   "tr": {
+    "titre": "sabit saatte sanat",
+    "texte": "aynı sandalye, aynı kahve, aynı saat: her sabah bir şaheser ve hikâyesi. sürdürmesi en kolay alışkanlık, çünkü günde kendi yeri var."
+   },
+   "lv": {
+    "titre": "māksla noteiktā laikā",
+    "texte": "tas pats krēsls, tā pati kafija, tas pats laiks: katru rītu viens šedevrs un tā stāsts. to ieradumu ir visvieglāk noturēt, jo tam ir sava vieta dienā."
+   },
+   "pt-BR": {
+    "titre": "arte em horário fixo",
+    "texte": "mesma cadeira, mesmo café, mesmo horário: uma obra-prima e a sua história toda manhã. é o hábito mais fácil de manter, porque tem o seu lugar no dia."
+   },
+   "sk": {
+    "titre": "umenie v pevný čas",
+    "texte": "tá istá stolička, tá istá káva, ten istý čas: každé ráno jedno majstrovské dielo a jeho príbeh. najľahší zvyk na udržanie, lebo má v dni svoje miesto."
+   },
+   "cs": {
+    "titre": "umění v pevný čas",
+    "texte": "stejná židle, stejná káva, stejný čas: každé ráno jedno mistrovské dílo a jeho příběh. nejsnazší zvyk na udržení, protože má ve dni své místo."
+   },
+   "hr": {
+    "titre": "umjetnost u točno vrijeme",
+    "texte": "ista stolica, ista kava, isto vrijeme: jedno remek-djelo i njegova priča svako jutro. to je navika koju je najlakše održati, jer ima svoje mjesto u danu."
+   },
+   "lt": {
+    "titre": "menas nustatytu laiku",
+    "texte": "ta pati kėdė, ta pati kava, tas pats laikas: kiekvieną rytą vienas šedevras ir jo istorija. lengviausia išlaikyti įprotį, nes jis turi savo vietą dienoje."
+   },
+   "pl": {
+    "titre": "sztuka o stałej porze",
+    "texte": "to samo krzesło, ta sama kawa, ta sama godzina: co rano jedno arcydzieło i jego historia. najłatwiejszy nawyk do utrzymania, bo ma swoje miejsce w dniu."
+   },
+   "fr": {
+    "titre": "l'art à heure fixe",
+    "texte": "même fauteuil, même café, même heure : un chef-d'œuvre et son histoire chaque matin. c'est l'habitude la plus facile à garder, parce qu'elle a sa place dans la journée."
+   },
+   "es": {
+    "titre": "arte a una hora fija",
+    "texte": "la misma silla, el mismo café, la misma hora: una obra maestra y su historia cada mañana. es el hábito más fácil de mantener, porque tiene su sitio en el día."
+   },
+   "es-419": {
+    "titre": "arte a una hora fija",
+    "texte": "la misma silla, el mismo café, la misma hora: una obra maestra y su historia cada mañana. es el hábito más fácil de mantener, porque tiene su lugar en el día."
+   },
+   "fi": {
+    "titre": "taidetta samaan aikaan",
+    "texte": "sama tuoli, sama kahvi, sama aika: joka aamu yksi mestariteos ja sen tarina. helpoin tapa pitää yllä, koska sillä on oma paikkansa päivässä."
+   },
+   "sv": {
+    "titre": "konst på en fast tid",
+    "texte": "samma stol, samma kaffe, samma tid: ett mästerverk och dess historia varje morgon. den lättaste vanan att hålla, eftersom den har sin plats i dagen."
+   }
+  }
+ ]
+}

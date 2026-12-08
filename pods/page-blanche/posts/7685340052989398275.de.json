@@ -16,12 +16,22 @@
       "(niche edition #2)"
      ],
      "fr": "(version niche #2)",
-     "alignement": "droite",
-     "texte": "(Nischen-Edition #2)"
+     "texte": "(Nischen-Edition #2)",
+     "alignement": "droite"
     }
    },
    "images": {
-    "I1": "garder"
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_12482a76.jpg",
+      "boite": [
+       0,
+       0,
+       2182,
+       1760
+      ]
+     }
+    }
    }
   },
   "2": {
@@ -53,13 +63,6 @@
      "fr": "à force de tout chercher ailleurs, t'as [[plus de mal]] à [[utiliser ce que tu sais déjà]]",
      "texte": "lagerst du dein Gedächtnis ständig aus, wirst du [[schlechter]] darin, [[dein Wissen]] zu nutzen"
     },
-    "T4": {
-     "en": [
-      ""
-     ],
-     "fr": "",
-     "garder": true
-    },
     "T5": {
      "en": [
       "struggle with the question first, remember,",
@@ -70,11 +73,163 @@
     }
    },
    "images": {
-    "I1": "garder",
-    "I2": "garder",
-    "I3": "garder",
-    "I4": "garder"
-   }
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_fbeb4f7d.jpg",
+      "boite": [
+       0,
+       270,
+       2368,
+       1490
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 240,
+      "l": 674,
+      "h": 135
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 240,
+       "l": 671,
+       "h": 59,
+       "base": 285
+      },
+      {
+       "x": 44,
+       "y": 313,
+       "l": 331,
+       "h": 62,
+       "base": 374
+      }
+     ],
+     "pas": 89,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 46,
+      "y": 434,
+      "l": 753,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 46,
+       "y": 434,
+       "l": 753,
+       "h": 42,
+       "base": 475
+      },
+      {
+       "x": 46,
+       "y": 472,
+       "l": 718,
+       "h": 52,
+       "base": 514
+      }
+     ],
+     "pas": 39,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 60,
+      "y": 592,
+      "l": 540,
+      "h": 340
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 646,
+      "y": 616,
+      "l": 321,
+      "h": 233
+     },
+     "lignes": [
+      {
+       "x": 648,
+       "y": 616,
+       "l": 188,
+       "h": 38,
+       "base": 645
+      },
+      {
+       "x": 648,
+       "y": 663,
+       "l": 317,
+       "h": 40,
+       "base": 693
+      },
+      {
+       "x": 649,
+       "y": 712,
+       "l": 314,
+       "h": 41,
+       "base": 751
+      },
+      {
+       "x": 648,
+       "y": 759,
+       "l": 319,
+       "h": 42,
+       "base": 800
+      },
+      {
+       "x": 646,
+       "y": 808,
+       "l": 243,
+       "h": 41,
+       "base": 848
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 962,
+      "l": 768,
+      "h": 93
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 962,
+       "l": 768,
+       "h": 45,
+       "base": 995
+      },
+      {
+       "x": 44,
+       "y": 1013,
+       "l": 370,
+       "h": 42,
+       "base": 1054
+      }
+     ],
+     "pas": 59,
+     "alignement": "gauche"
+    }
+   ]
   },
   "3": {
    "textes": {
@@ -111,7 +266,7 @@
       "something"
      ],
      "fr": "plus t'as de culture, plus ton cerveau a d'idées à relier le jour où tu dois vraiment régler un problème",
-     "texte": "je mehr du weißt, desto mehr Ideen kann dein Gehirn verknüpfen, wenn du mal ein Problem lösen musst"
+     "texte": "was mein Scrollen ersetzt hat: Spaziergänge, Bücher und [[die Sophia-App]]. heute: was der Urknall war"
     },
     "T5": {
      "en": [
@@ -122,8 +277,185 @@
     }
    },
    "images": {
-    "I1": "garder"
-   }
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 69,
+      "y": 233,
+      "l": 759,
+      "h": 138
+     },
+     "lignes": [
+      {
+       "x": 69,
+       "y": 233,
+       "l": 759,
+       "h": 65,
+       "base": 295
+      },
+      {
+       "x": 69,
+       "y": 308,
+       "l": 171,
+       "h": 63,
+       "base": 370
+      }
+     ],
+     "pas": 75,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 569,
+      "y": 374,
+      "l": 402,
+      "h": 574
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 65,
+      "y": 480,
+      "l": 415,
+      "h": 184
+     },
+     "lignes": [
+      {
+       "x": 66,
+       "y": 480,
+       "l": 345,
+       "h": 40,
+       "base": 510
+      },
+      {
+       "x": 66,
+       "y": 528,
+       "l": 362,
+       "h": 40,
+       "base": 558
+      },
+      {
+       "x": 66,
+       "y": 576,
+       "l": 374,
+       "h": 40,
+       "base": 606
+      },
+      {
+       "x": 65,
+       "y": 624,
+       "l": 415,
+       "h": 40,
+       "base": 654
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 62,
+      "y": 768,
+      "l": 435,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 62,
+       "y": 768,
+       "l": 435,
+       "h": 43,
+       "base": 809
+      },
+      {
+       "x": 62,
+       "y": 816,
+       "l": 234,
+       "h": 42,
+       "base": 857
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 66,
+      "y": 990,
+      "l": 823,
+      "h": 136
+     },
+     "lignes": [
+      {
+       "x": 68,
+       "y": 990,
+       "l": 821,
+       "h": 41,
+       "base": 1020
+      },
+      {
+       "x": 66,
+       "y": 1034,
+       "l": 785,
+       "h": 46,
+       "base": 1068
+      },
+      {
+       "x": 67,
+       "y": 1086,
+       "l": 188,
+       "h": 40,
+       "base": 1116
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 65,
+      "y": 1180,
+      "l": 691,
+      "h": 44
+     },
+     "lignes": [
+      {
+       "x": 65,
+       "y": 1180,
+       "l": 691,
+       "h": 44,
+       "base": 1223
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 58,
+      "y": 878,
+      "l": 290,
+      "h": 98
+     }
+    }
+   ]
   },
   "4": {
    "textes": {

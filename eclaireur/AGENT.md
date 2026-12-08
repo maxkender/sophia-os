@@ -227,12 +227,16 @@ with h(x) as (select unnest(string_to_array('pseudo1 pseudo2 pseudo3', ' ')))
 select h.x,
        (select statut from public.sources_candidats c where c.handle_tiktok = h.x) as candidat,
        exists (select 1 from public.comptes_reference r where lower(ltrim(btrim(r.handle_tiktok), '@')) = h.x) as source,
-       exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte
+       exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte,
+       (select b.etape from public.bible_comptes b
+         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible
   from h;
 ```
 
-Un compte qui a une ligne (`candidat` non nul), qui est une source ou un de nos
-comptes ne se relève pas une seconde fois.
+Un compte qui a une ligne (`candidat` non nul), qui est une source, un de nos
+comptes ou **déjà dans la Bible** (`bible` non nul : À importer, Prochain batch
+ou importé) ne se relève pas une seconde fois et ne devient jamais une carte.
+(08/12, Max : cinq cartes du test étaient déjà dans « À importer ».)
 
 Écris chaque ligne « JOURNAL » de l'outil, **tout de suite après le lancement**
 (c'est elle qui fait baisser le budget des autres éclaireurs), avec ton nom et

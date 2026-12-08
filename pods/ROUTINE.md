@@ -25,6 +25,15 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > ce fichier prime, il n'y en a plus. Si `npm run boite` affichait « pas
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
+> **Les célébrités sont permises depuis le 08/12 (Adrien).** Une photo de
+> célébrité (un sportif, un acteur, un entrepreneur…) de ton compte modèle se
+> reprend telle quelle, et un post n'est plus écarté parce qu'il en montre une.
+> Ce paragraphe prime sur ton `AGENT.md`, ton `SKILL.md` et les migrations qui
+> disent « sans célébrité » ou « ses célébrités remplacées ». Une seule
+> exception : jamais de célébrité sur la slide d'appli (la star aurait l'air de
+> recommander l'appli). Le reste ne change pas : ni marque lisible, ni pseudo
+> d'un autre compte, ni image générée là où ton podz est SANS IA.
+
 > **La règle du 6/12 (Max, 0986) : d'abord refaire ce qui a marché.** Reposter un
 > post récent qui a marché chez ton compte modèle est ce qui rapporte le plus de
 > vues. Chaque jour, dans cet ordre :

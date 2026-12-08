@@ -6,7 +6,10 @@
  * 30/11 (0888) : un label sans source mais nourri par un podz (les « 100 % podz ») montre le contenu de ce podz :
  * la 1re slide de ses slideshows validés les plus vus chez nous, et ses comptes modèles à la place des sources.
  *
- * 8/12 : les comptes modèles des podz du label s'affichent toujours, même quand il a des sources (corpse : sa source
+ * 8/12 (1020) : ces comptes modèles s'ajoutent et se retirent ici (`ModelesPodzLabel`) ; un compte ajouté est relevé
+ * tout de suite.
+ *
+ * 8/12 : les comptes modèles des podz du label s'affichent aussi quand il a des sources (corpse : sa source
  * @anngela830, arrêtée, cachait @corpseprize, d'où viennent ses remakes à faire), en violet, « modèle du podz ».
  * Un compte à la fois source et modèle n'apparaît qu'une fois, avec son étape.
  */
@@ -20,7 +23,8 @@ import { abrege } from "@/components/charts/echelle";
 import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 
-import { type ContenuPodz, lireApercuPodz, type ModeleDuLabel, modelesDesPodz } from "./apercuPodz";
+import { CLASSE_MODELE, type ContenuPodz, lireApercuPodz, type ModeleDuLabel, modelesDesPodz } from "./apercuPodz";
+import { ModelesPodzLabel } from "./ModelesPodzLabel";
 
 /** Miniatures de la DA : assez pour voir le style, pas plus. */
 const MAX_MINIATURES = 8;
@@ -33,10 +37,6 @@ function sourcesDuLabel(sources: SourceBible[], labelId: string): SourceBible[] 
     .filter((s) => s.labels.some((l) => l.id === labelId))
     .sort((a, b) => Number(b.actif) - Number(a.actif) || (b.perf?.vuesMediane ?? -1) - (a.perf?.vuesMediane ?? -1) || a.handle.localeCompare(b.handle));
 }
-
-/** Violet : un compte modèle de podz se distingue des sources du label. */
-const CLASSE_MODELE =
-  "border-violet-500/30 bg-violet-500/10 text-violet-800 hover:border-violet-500/60 dark:bg-violet-500/15 dark:text-violet-200";
 
 /** Un compte modèle d'un podz du label : « modèle du podz », et son étape s'il est aussi une source du label. */
 function PastilleModele({ modele, etape }: { modele: ModeleDuLabel; etape: string | null }) {
@@ -172,17 +172,8 @@ export function ReferencesLabel({ labelId }: { labelId: string }) {
             {t("labelsPage.podzTitre", { noms: apercu!.podz.map((p) => p.nom).join(", ") })}
             {apercu!.contenus.length > 0 && ` · ${t("labelsPage.podzPlusVus", { count: apercu!.contenus.length })}`}
           </p>
-          {modeles.length === 0 ? (
-            <p className="text-xs text-muted-foreground">{t("labelsPage.podzSansModele")}</p>
-          ) : (
-            <ul className="flex flex-wrap gap-1.5">
-              {modeles.map((m) => (
-                <li key={m.handle}>
-                  <PastilleModele modele={m} etape={null} />
-                </li>
-              ))}
-            </ul>
-          )}
+          {/* 8/12 (1020) : ajouter un compte modèle depuis la page du label le relève tout de suite. */}
+          <ModelesPodzLabel labelId={labelId} podz={apercu!.podz} />
         </div>
       ) : (
       <div className="space-y-1">

@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   aTester,
   dureeRemakes,
+  estLabelInactif,
   jourDeParis,
   languesDesExemples,
   languesDuStock,
@@ -50,6 +51,36 @@ describe("versCartes", () => {
     expect(cartes.get("l1")).toMatchObject({ vues: 34000, mediane: 900, couvertureLangue: "en", forme: { recente: 800, nRecente: 6, avant: 600, nAvant: 7 } });
     expect(cartes.get("l2")).toMatchObject({ posts: 0, mediane: null, couverture: null, forme: { recente: null, nRecente: 0 } });
     expect(versCartes(null).size).toBe(0);
+  });
+
+  it("1021 : la source de la couverture (post, bibliothèque, banque) ; sans source, une couverture vient d'un post", () => {
+    const cartes = versCartes([
+      { label_id: "l1", couverture: "https://x/1.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", couverture: "https://x/2.jpg", couverture_source: "banque" },
+      { label_id: "l3", couverture: "https://x/3.jpg" },
+      { label_id: "l4", couverture: null, couverture_source: null },
+      { label_id: "l5", couverture: "https://x/5.jpg", couverture_source: "autre" },
+    ]);
+    expect(cartes.get("l1")?.couvertureSource).toBe("bibliotheque");
+    expect(cartes.get("l2")?.couvertureSource).toBe("banque");
+    expect(cartes.get("l3")?.couvertureSource).toBe("post");
+    expect(cartes.get("l4")?.couvertureSource).toBeNull();
+    expect(cartes.get("l5")?.couvertureSource).toBe("post");
+  });
+});
+
+describe("estLabelInactif", () => {
+  const maintenant = Date.parse("2026-12-08T12:00:00Z");
+  const carte = (posts: number, comptes: number) => versCartes([{ label_id: "l", posts, comptes }]).get("l");
+  it("ni post sur 30 jours ni compte actif, et créé il y a plus de 7 jours : inactif", () => {
+    expect(estLabelInactif(carte(0, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(true);
+  });
+  it("un post, un compte actif, un label neuf ou une carte pas encore lue : pas inactif", () => {
+    expect(estLabelInactif(carte(3, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 1), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), "2026-12-04T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), null, maintenant)).toBe(false);
+    expect(estLabelInactif(undefined, "2026-11-06T00:00:00Z", maintenant)).toBe(false);
   });
 });
 

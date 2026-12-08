@@ -109,6 +109,24 @@ describe("GrilleLabels", () => {
     await waitFor(() => expect(art.textContent).toContain("angles missing"));
     expect(carte.textContent).not.toContain("angles missing");
     expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("No post in 30 days");
+    expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("Nothing in the library");
+    // Une couverture venue d'un post n'a pas de badge.
+    expect(screen.queryByTestId("couverture-bibliotheque-history")).toBeNull();
+  });
+
+  it("1021 : sans post en 30 jours, la carte montre une image de la bibliothèque, avec un badge", async () => {
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, couverture: "https://x/bib.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", posts: 0, vues: 0, couverture: "https://x/banque.jpg", couverture_source: "banque" },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("couverture-bibliotheque-history").textContent).toBe("library"));
+    expect(screen.getByTestId("carte-label-history").querySelector("img[src='https://x/bib.jpg']")).toBeTruthy();
+    expect(screen.getByTestId("couverture-bibliotheque-history").getAttribute("title")).toBe(
+      "No post in 30 days: image taken from the label’s library.",
+    );
+    expect(screen.getByTestId("couverture-bibliotheque-art_analyse").textContent).toBe("image bank");
+    expect(screen.queryByTestId("couverture-bibliotheque-orphelin")).toBeNull();
   });
 
   it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » surligné, avec sa phrase ; « Few remakes » les remonte", async () => {

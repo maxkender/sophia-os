@@ -4285,6 +4285,10 @@ export const fr = {
       },
       grille: {
         sansPost: "Aucun post sur {{jours}} jours",
+        bibliothequeVide: "Rien en bibliothèque",
+        bibliotheque: "bibliothèque",
+        banque: "banque d’images",
+        bibliothequeAide: "Aucun post sur {{jours}} jours : image prise dans la bibliothèque du label.",
         vues: "vues sur {{jours}} j",
         mediane: "médiane par post",
         postsComptes: "{{posts}} posts · {{comptes}} comptes",

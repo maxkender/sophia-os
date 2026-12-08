@@ -55,10 +55,18 @@ export interface CarteLabel {
   meilleure: number | null;
   comptes: number;
   forme: Forme;
-  /** 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). */
+  /**
+   * 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). 1021 : sans post en 30 jours,
+   * une image de la bibliothèque du label (1re slide d'un de ses contenus, sinon une image de sa banque).
+   */
   couverture: string | null;
   couvertureLangue: string | null;
+  /** D'où vient la couverture : un post des 30 jours, un contenu de la bibliothèque, ou la banque d'images. */
+  couvertureSource: SourceCouverture | null;
 }
+
+export type SourceCouverture = "post" | "bibliotheque" | "banque";
+const SOURCES_COUVERTURE: readonly SourceCouverture[] = ["post", "bibliotheque", "banque"];
 
 export interface JourLabel {
   /** AAAA-MM-JJ, jour de publication (heure de Paris). */
@@ -132,6 +140,7 @@ export function versCartes(brut: unknown): Map<string, CarteLabel> {
       forme: versForme(l.forme_recente, l.forme_n_recente, l.forme_avant, l.forme_n_avant),
       couverture: texte(l.couverture),
       couvertureLangue: texte(l.couverture_langue),
+      couvertureSource: SOURCES_COUVERTURE.find((x) => x === l.couverture_source) ?? (texte(l.couverture) ? "post" : null),
     });
   }
   return cartes;

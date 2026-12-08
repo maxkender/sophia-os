@@ -4275,6 +4275,10 @@ export const en = {
       },
       grille: {
         sansPost: "No post in {{jours}} days",
+        bibliothequeVide: "Nothing in the library",
+        bibliotheque: "library",
+        banque: "image bank",
+        bibliothequeAide: "No post in {{jours}} days: image taken from the label’s library.",
         vues: "views in {{jours}} d",
         mediane: "median per post",
         postsComptes: "{{posts}} posts · {{comptes}} accounts",

@@ -51,6 +51,21 @@ describe("versCartes", () => {
     expect(cartes.get("l2")).toMatchObject({ posts: 0, mediane: null, couverture: null, forme: { recente: null, nRecente: 0 } });
     expect(versCartes(null).size).toBe(0);
   });
+
+  it("1021 : la source de la couverture (post, bibliothèque, banque) ; sans source, une couverture vient d'un post", () => {
+    const cartes = versCartes([
+      { label_id: "l1", couverture: "https://x/1.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", couverture: "https://x/2.jpg", couverture_source: "banque" },
+      { label_id: "l3", couverture: "https://x/3.jpg" },
+      { label_id: "l4", couverture: null, couverture_source: null },
+      { label_id: "l5", couverture: "https://x/5.jpg", couverture_source: "autre" },
+    ]);
+    expect(cartes.get("l1")?.couvertureSource).toBe("bibliotheque");
+    expect(cartes.get("l2")?.couvertureSource).toBe("banque");
+    expect(cartes.get("l3")?.couvertureSource).toBe("post");
+    expect(cartes.get("l4")?.couvertureSource).toBeNull();
+    expect(cartes.get("l5")?.couvertureSource).toBe("post");
+  });
 });
 
 describe("versPageLabel", () => {

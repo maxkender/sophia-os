@@ -140,7 +140,18 @@ function CarteDuLabel({
           <div className="flex size-full flex-col items-center justify-center gap-1 text-muted-foreground">
             <ImageOff className="size-5" aria-hidden />
             <span className="text-[11px]">{t("labelsPage.grille.sansPost", { jours: FENETRE_JOURS })}</span>
+            <span className="text-[10px]">{t("labelsPage.grille.bibliothequeVide")}</span>
           </div>
+        )}
+        {/* 1021 : sans post en 30 jours, l'image vient de la bibliothèque du label ; le badge le dit. */}
+        {carte?.couverture && carte.couvertureSource && carte.couvertureSource !== "post" && (
+          <span
+            className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-medium text-white"
+            title={t("labelsPage.grille.bibliothequeAide", { jours: FENETRE_JOURS })}
+            data-testid={`couverture-bibliotheque-${label.nom}`}
+          >
+            {t(carte.couvertureSource === "banque" ? "labelsPage.grille.banque" : "labelsPage.grille.bibliotheque")}
+          </span>
         )}
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
           {estLabelNeuf(label.created_at) && <Badge variant="destructive" size="sm">{t("labelsPage.neuf")}</Badge>}

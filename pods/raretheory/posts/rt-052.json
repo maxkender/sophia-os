@@ -1,0 +1,107 @@
+{
+  "id": "rt-052",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7707627155374542101",
+    "vues": 14500,
+    "publie_le": "2026-11-13",
+    "accroche": "3 mindsets that saved my life"
+  },
+  "titre": {
+    "en": "3 mindsets that saved my life"
+  },
+  "legendes": {
+    "en": "how much of ur potential are u actually putting to use?\n\nit's easy to dream about a bigger life and believe we're meant for something greater. but belief without action won't take u anywhere.\n\nat some point, u have to stop waiting for the right moment and start.\n\nsave this for the days u need it.\n\n#mindset #selfimprovement #motivation #growth #studytok"
+  },
+  "musique": {
+    "titre": "som original - elvz",
+    "url": "https://www.tiktok.com/music/som-original-7580448464002157333"
+  },
+  "banque": {
+    "images/banque/ponton.jpg": "fd6899e2-6796-4fa2-a2c3-a648256e230e",
+    "images/banque/ciel.jpg": "5c68a899-481b-481e-a439-0836e74f061b"
+  },
+  "notes": "Remake du dernier post prouvé de @raretheory_ (16,1 k vues, 13/11, liste « Posts prouvés à refaire » de la boîte du 08/12) : son accroche et son sous-titre tels quels sur la couverture, ses trois mindsets dans le même ordre, réécrits sans référence religieuse. Pour tenir les 7 slides du gabarit sans casser le « 3 » : une slide d'intro « it's all just three » et la slide Sophia hors numérotation (nouveau champ `sans_numero` de l'atelier), les mindsets restent 01, 02, 03. Points sans photo, comme chez elle ; ses images de couverture (des citations en texte) remplacées par deux photos de la banque. Slide Sophia (5, entre le 2e et le 3e mindset) : son LOGO, jamais une capture ; cta A. Photos : ponton éclairé le soir, ciel depuis une voiture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/ponton.jpg",
+          "cadrage": {
+            "y": 0.6
+          }
+        },
+        {
+          "image": "images/banque/ciel.jpg",
+          "cadrage": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "3 mindsets that\nsaved my life",
+        "sous_titre": "it's all just three."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "it's all just three",
+        "paragraphes": [
+          "no 20-step routine, no 5am club. just three ways of thinking i keep coming back to.",
+          "read them slowly. then read them again on a bad day."
+        ]
+      },
+      "sans_numero": true
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "prove ur name is well written",
+        "paragraphes": [
+          "u're a good person and ur name means something. now prove it: dress up, look after urself, show up with a good attitude.",
+          "and wait for something big to come to u? no. make it big urself. all it takes is time and the will to keep going."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "believe u were born for more",
+        "paragraphes": [
+          "ad maiora natus sum: \"i was born for greater things.\"",
+          "u can change ur path, ur family's story, ur whole future. u won't get there by waiting. u'll get there by doing."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "on my worst days i still do one small thing for my future self. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "written by actual professors, with a little quiz after. small, but it keeps me moving."
+        ]
+      },
+      "sans_numero": true
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "be the hero of ur own life",
+        "paragraphes": [
+          "if u're at ur lowest point, it's okay to be sad. just don't let urself stay there. it's okay to keep going while crying.",
+          "imagine telling ur story one day and hearing, \"wow, u were so strong.\" now u see?"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "these three won't change ur life overnight. they change how u get up every single morning.",
+        "gras": "OR.. keep waiting for the right moment."
+      }
+    }
+  ]
+}

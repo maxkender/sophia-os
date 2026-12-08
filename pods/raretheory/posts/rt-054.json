@@ -1,0 +1,153 @@
+{
+  "id": "rt-054",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
+  "titre": {
+    "en": "topics that make museums way more interesting"
+  },
+  "legendes": {
+    "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/salle-sculptures.jpg": "501b051b-7275-42b4-9034-1ddd440b0908",
+    "images/banque/voute-etoilee.jpg": "0d887391-4fff-4702-945e-b7f511ad36d1"
+  },
+  "notes": "Déclinaison G1 de rt-013 (3e et dernière de la famille, après rt-044 et rt-051 ; boîte du 08/12). Titre du parent MOT POUR MOT, même coupe, sans sous-titre comme le parent. Autres catégories et œuvres (aucune reprise de rt-013, rt-035, rt-044 ni rt-051), autres photos, cta B (rt-013 avait A). Aucun nu mis en avant (statues de Riace écartées), rien de violent ni de politique (frises du Parthénon écartées). Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture. Photos : grande galerie de sculptures (501b051b, visiteurs minuscules sans visage), voûte étoilée d'une cathédrale (0d887391), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/salle-sculptures.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/voute-etoilee.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.4
+          }
+        }
+      ],
+      "en": {
+        "titre": "topics that make\nmuseums way more\ninteresting"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Paintings Worth Sitting With",
+        "sujets": [
+          "The School of Athens",
+          "The Sistine Chapel Ceiling",
+          "Primavera",
+          "The Calling of Saint Matthew",
+          "The Tempest by Giorgione",
+          "The Annunciation by Fra Angelico",
+          "The Wedding at Cana",
+          "Starry Night Over the Rhône",
+          "The Blue Boy",
+          "The Laughing Cavalier",
+          "Las Hilanderas",
+          "The Jewish Bride"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Ancient Wonders Behind Glass",
+        "sujets": [
+          "The Pergamon Altar",
+          "The Mask of Agamemnon",
+          "The Ife Heads",
+          "The Olmec Colossal Heads",
+          "The Aztec Sun Stone",
+          "The Charioteer of Delphi",
+          "The Sarcophagus of the Spouses",
+          "The Jade Mask of Pakal",
+          "The Gold of Varna",
+          "Wari Textiles"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. now i walk in already knowing what to look for."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Museum Tricks Nobody Tells U",
+        "sujets": [
+          "Start Where Everyone Isn't",
+          "Go in the Last Hour",
+          "Pick Three Works Only",
+          "Sit on the Benches",
+          "Read the Dates on the Labels",
+          "Follow One Theme",
+          "Sketch What U See",
+          "Use the Audio Guide",
+          "Check the Map First",
+          "Come Back Twice"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Strangest Collections",
+        "sujets": [
+          "The Museum of Bad Art",
+          "The Dog Collar Museum",
+          "The Paris Sewer Museum",
+          "The Museum of Salt and Pepper Shakers",
+          "The National Mustard Museum",
+          "The Museum of Bread Culture",
+          "The Museum of Witchcraft and Magic",
+          "The Museum of Underwater Art",
+          "The Clock Museum in Vienna"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Buildings That Are Art",
+        "sujets": [
+          "The Guggenheim in New York",
+          "The Louvre Pyramid",
+          "The Centre Pompidou",
+          "The Getty Center",
+          "The MuCEM",
+          "The Louvre Abu Dhabi",
+          "The Jewish Museum Berlin",
+          "The Royal Ontario Museum",
+          "The Neues Museum",
+          "The Milwaukee Art Museum",
+          "The MAXXI in Rome"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
+        "gras": "OR.. rush through it in an hour and remember nothing."
+      }
+    }
+  ]
+}

@@ -62,6 +62,9 @@ export function decisionRelanceMellow(e: EtatRelanceMellow, maintenant: Date): D
   return { envoyer: true, etape, numero: e.relances + 1 };
 }
 
+/** 07/12 (Max) : l'entrée de la 1re relance Mellow, à la place des excuses du 03/12. */
+export const INTRO_RELANCE_MELLOW = "Your pay is waiting for you on Mellow. To receive it, you just need to finish one step.";
+
 const OBJETS: Record<Exclude<EtapeMellow, "pas_invite" | "pret">, string> = {
   invitation: "Create your Mellow account to get paid",
   profil: "One step left on Mellow: complete your sign-up",
@@ -83,7 +86,8 @@ export function emailRelanceMellow(
   const prochaine = texteEtapeMellow(e, e.pays);
   const paragraphes = [
     prenom ? `Hi ${prenom},` : "Hi,",
-    ...((o.excuses ?? numero <= 1) ? [TEXTES_MELLOW.excuses] : []),
+    // 07/12 (Max) : plus d'excuses du 03/12 dans la relance (datées) ; la phrase d'entrée dit que la paie attend.
+    ...((o.excuses ?? numero <= 1) ? [INTRO_RELANCE_MELLOW] : []),
     `Your next step to get paid: ${prochaine}`,
     "The whole setup takes about 10 minutes: open the Mellow invitation email (check your spam), create your account with the email already filled in, complete your profile (your tax number is your national ID number in most countries) and add a Visa or Mastercard debit card (a card in your local currency works too, your bank converts). Once your Mellow account is ready, you're paid every Monday via Mellow, and the weeks you've already done are kept and paid on Mellow.",
     TEXTES_MELLOW.ligne_support,

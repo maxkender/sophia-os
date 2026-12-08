@@ -489,6 +489,7 @@ export function regleDeLaVue(vue: Vue, r: ReglesSources): string {
 export function ligneResultat(r: ResultatLancement, regles: ReglesSources): { texte: string; ok: boolean } {
   const qui = `@${r.handle ?? "?"}`;
   const combien = typeof r.essai_max === "number" ? `essai de ${r.essai_max} posts` : `ses ${regles.postsMaxParMaj} posts les plus vus`;
+  if (r.statut === "modele") return { texte: `${qui} : compte modèle du podz « ${r.pod_nom ?? r.pod ?? "?"} », rien d'importé`, ok: true };
   if (r.statut === "lancee") return { texte: `${qui} : import lancé, ${combien}`, ok: true };
   if (r.statut === "attente") return { texte: `${qui} : dans la file${r.prevu_le ? `, départ au plus tôt le ${jourCourt(r.prevu_le)}` : ""}, ${combien}`, ok: true };
   return { texte: `${qui} : pas lancé (${r.raison ?? "erreur"})`, ok: false };

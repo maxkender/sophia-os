@@ -121,6 +121,8 @@ export type Post = {
   /** La qualité JPEG du rendu (88 par défaut) : à baisser pour un long post, que le dépôt tienne. */
   qualite?: number;
   type_bleo?: "full_test" | "declinaison";
+  /** Le lien du post prouvé qu'il refait (pods/ROUTINE.md §4.4) : avec "type_bleo": "full_test". */
+  remake_de?: string;
   parent_contenu_id?: string;
 };
 

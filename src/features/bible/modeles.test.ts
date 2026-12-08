@@ -8,8 +8,8 @@ const sb = vi.hoisted(() => {
 });
 vi.mock("@/lib/supabase/client", () => ({ supabase: { from: sb.from, rpc: sb.rpc } }));
 
-import { changerModelePodz, lireModelesPodz, type PodzModeles } from "./api";
-import { filtrerPodzModeles, handleModele, podzParModele, remplacerModeles } from "./modeles";
+import { changerModelePodz, lireLabelsCentPodz, lireModelesPodz, type PodzModeles } from "./api";
+import { estModeleDe, filtrerPodzModeles, handleModele, podzDuLabel, podzParModele, remplacerModeles } from "./modeles";
 
 const PODZ: PodzModeles[] = [
   { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["fathom0g"] },
@@ -41,6 +41,28 @@ describe("comptes modèles des podz", () => {
     expect(slugs("personne")).toEqual([]);
   });
 
+  it("0996 : le podz d'un label qui ne fait que du podz ; rien pour un label d'import ou sans podz actif", () => {
+    const podz: PodzModeles[] = [
+      { slug: "remakes_corpse", nom: "Remakes @corpseprize (Sophia + Artura)", modeles: ["corpseprize"], label_id: "l-corpse" },
+      { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", modeles: [], label_id: "l-adhd" },
+    ];
+    const centPodz = new Set(["l-corpse", "l-arrete"]);
+    expect(podzDuLabel("l-corpse", centPodz, podz)?.slug).toBe("remakes_corpse");
+    // adhd a un podz d'originaux ET des imports : pas 100 % podz, « Importer » y reste un import.
+    expect(podzDuLabel("l-adhd", centPodz, podz)).toBeNull();
+    // 100 % podz, mais son podz n'est plus actif (absent de la liste des podz actifs).
+    expect(podzDuLabel("l-arrete", centPodz, podz)).toBeNull();
+    expect(podzDuLabel(null, centPodz, podz)).toBeNull();
+    expect(podzDuLabel(undefined, centPodz, podz)).toBeNull();
+  });
+
+  it("0996 : un compte est-il déjà un compte modèle du podz (sans @, sans majuscules) ?", () => {
+    const corpse: PodzModeles = { slug: "remakes_corpse", nom: "Remakes @corpseprize", modeles: ["corpseprize", "anngela830"] };
+    expect(estModeleDe("@Anngela830", corpse)).toBe(true);
+    expect(estModeleDe("autre", corpse)).toBe(false);
+    expect(estModeleDe("anngela830", null)).toBe(false);
+  });
+
   it("après un geste, le podz touché prend les comptes rendus par la base ; les autres ne bougent pas", () => {
     const apres = remplacerModeles(PODZ, "remakes_kaja", ["kaja.learn"]);
     expect(apres.map((p) => p.modeles)).toEqual([["fathom0g"], ["kaja.learn"], []]);
@@ -54,17 +76,30 @@ describe("lecture et écriture des comptes modèles", () => {
 
   it("lit les podz actifs par nom ; un podz sans compte modèle a une liste vide", async () => {
     sb.requete.order.mockResolvedValue({
-      data: [{ slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", actif: true, modeles: ["fathom0g"] }, { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", actif: true, modeles: null }],
+      data: [
+        { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", actif: true, modeles: ["fathom0g"], label_id: "l-fathom" },
+        { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", actif: true, modeles: null },
+      ],
       error: null,
     });
     expect(await lireModelesPodz()).toEqual([
-      { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["fathom0g"] },
-      { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", modeles: [] },
+      { slug: "remakes_fathom", nom: "Remakes @fathom0g (Sophia)", modeles: ["fathom0g"], label_id: "l-fathom" },
+      { slug: "originaux_adhd", nom: "Originaux adhd (Artura)", modeles: [], label_id: null },
     ]);
     expect(sb.from).toHaveBeenCalledWith("pods");
-    expect(sb.requete.select).toHaveBeenCalledWith("slug, nom, actif, modeles");
+    expect(sb.requete.select).toHaveBeenCalledWith("slug, nom, actif, modeles, label_id");
     expect(sb.requete.eq).toHaveBeenCalledWith("actif", true);
     expect(sb.requete.order).toHaveBeenCalledWith("nom");
+  });
+
+  it("0996 : lit les labels qui ne font que du podz dans labels_100_podz ; l'erreur de la base remonte telle quelle", async () => {
+    sb.requete.select.mockReturnValueOnce(Promise.resolve({ data: [{ label_id: "l-corpse" }, { label_id: "l-kaja" }], error: null }));
+    expect(await lireLabelsCentPodz()).toEqual(["l-corpse", "l-kaja"]);
+    expect(sb.from).toHaveBeenCalledWith("labels_100_podz");
+    expect(sb.requete.select).toHaveBeenCalledWith("label_id");
+
+    sb.requete.select.mockReturnValueOnce(Promise.resolve({ data: null, error: { message: "permission refusée" } }));
+    await expect(lireLabelsCentPodz()).rejects.toThrow("permission refusée");
   });
 
   it("ajoute ou retire par podz_modele et rend les comptes du podz ; l'erreur de la base remonte telle quelle", async () => {

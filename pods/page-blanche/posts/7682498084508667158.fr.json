@@ -1,0 +1,723 @@
+{
+ "post_id": "7682498084508667158",
+ "slides": {
+  "1": {
+   "textes": {
+    "T2": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T3": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T0": {
+     "en": [
+      "evening habits tier list"
+     ],
+     "fr": "tier list des habitudes du soir",
+     "texte": "tier list des habitudes du soir",
+     "alignement": "centre"
+    },
+    "T1": {
+     "en": [
+      "(neuroscience backed)"
+     ],
+     "fr": "(prouvé par les neurosciences)",
+     "texte": "(prouvé par les neurosciences)"
+    }
+   },
+   "images": {
+    "I5": {
+     "remplacer": {
+      "source": "sources/os_43ad1aee.jpg",
+      "boite": [
+       0,
+       0,
+       2368,
+       1760
+      ]
+     }
+    },
+    "I6": "garder",
+    "I7": "garder",
+    "I8": "garder",
+    "I9": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "T0",
+     "type": "texte",
+     "boite": {
+      "x": 120,
+      "y": 203,
+      "l": 839,
+      "h": 82
+     },
+     "lignes": [
+      {
+       "x": 120,
+       "y": 203,
+       "l": 839,
+       "h": 67,
+       "base": 270
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    },
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 233,
+      "y": 310,
+      "l": 613,
+      "h": 73
+     },
+     "lignes": [
+      {
+       "x": 233,
+       "y": 310,
+       "l": 613,
+       "h": 73,
+       "base": 369
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    },
+    {
+     "id": "I5",
+     "type": "image",
+     "boite": {
+      "x": 68,
+      "y": 529,
+      "l": 551,
+      "h": 374
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 773,
+      "y": 544,
+      "l": 30,
+      "h": 29
+     },
+     "lignes": [
+      {
+       "x": 773,
+       "y": 544,
+       "l": 30,
+       "h": 29,
+       "base": 553
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I6",
+     "type": "image",
+     "boite": {
+      "x": 893,
+      "y": 556,
+      "l": 43,
+      "h": 140
+     }
+    },
+    {
+     "id": "I7",
+     "type": "image",
+     "boite": {
+      "x": 723,
+      "y": 576,
+      "l": 141,
+      "h": 96
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 938,
+      "y": 666,
+      "l": 22,
+      "h": 30
+     },
+     "lignes": [
+      {
+       "x": 938,
+       "y": 666,
+       "l": 22,
+       "h": 30,
+       "base": 692
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I8",
+     "type": "image",
+     "boite": {
+      "x": 696,
+      "y": 696,
+      "l": 139,
+      "h": 144
+     }
+    },
+    {
+     "id": "I9",
+     "type": "image",
+     "boite": {
+      "x": 860,
+      "y": 714,
+      "l": 82,
+      "h": 151
+     }
+    }
+   ]
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T2": {
+     "en": [
+      "CAFFEINE & ALCOHOL"
+     ],
+     "fr": "CAFÉINE & ALCOOL",
+     "texte": "CAFÉINE & ALCOOL",
+     "alignement": "centre"
+    },
+    "T3": {
+     "en": [
+      "caffeine blocks adenosine, the chemical that",
+      "builds sleep pressure, and its half life can stretch",
+      "5 to 6 hours, meaning a 2 pm coffee can still",
+      "leave roughly 50% in your system by 7 to 8 pm"
+     ],
+     "fr": "la caféine bloque l'adénosine, la molécule qui fait monter l'envie de dormir, et sa demi-vie peut aller jusqu'à 5 ou 6 h : un café à 14 h, c'est encore [[environ 50 % dans ton corps]] vers 19-20 h",
+     "texte": "la caféine bloque l'adénosine, la molécule qui fait monter l'envie de dormir, et sa demi-vie peut aller jusqu'à 5 ou 6 h : un café à 14 h, c'est encore [[environ 50 % dans ton corps]] vers 19-20 h"
+    },
+    "T4": {
+     "en": [
+      "alcohol feels sedating but fragments sleep later",
+      "and suppresses REM, reducing sleep quality",
+      "when your body should be recovering and",
+      "restoring"
+     ],
+     "fr": "l'alcool a l'air de t'assommer, mais il hache ton sommeil en fin de nuit et réduit le sommeil paradoxal, pile quand ton corps devrait récupérer",
+     "texte": "l'alcool a l'air de t'assommer, mais il hache ton sommeil en fin de nuit et réduit le sommeil paradoxal, pile quand ton corps devrait récupérer"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder",
+    "I3": "garder",
+    "I4": "garder",
+    "I5": "garder"
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "WORKING OUT"
+     ],
+     "fr": "FAIRE DU SPORT",
+     "texte": "FAIRE DU SPORT",
+     "alignement": "centre"
+    },
+    "T2": {
+     "en": [
+      "intense workouts too close to bedtime can raise",
+      "your heart rate, body temperature, and",
+      "alertness, making it harder to wind down"
+     ],
+     "fr": "une grosse séance trop près du coucher fait grimper ton cœur, ta température et ta vigilance, et t'as plus de mal à redescendre",
+     "texte": "une grosse séance trop près du coucher fait grimper ton cœur, ta température et ta vigilance, et t'as plus de mal à redescendre"
+    },
+    "T3": {
+     "en": [
+      "aim to finish demanding exercise 3+ hours",
+      "before bed and keep late-night movement light",
+      "and relaxing"
+     ],
+     "fr": "essaie de finir les séances intenses [[au moins 3 h avant de dormir]] et garde le soir pour des mouvements doux et relaxants",
+     "texte": "essaie de finir les séances intenses [[au moins 3 h avant de dormir]] et garde le soir pour des mouvements doux et relaxants"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder",
+    "I3": "garder",
+    "I4": "garder",
+    "I5": "garder",
+    "I6": "garder"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "TO-DO-LIST + MAGENSIUM"
+     ],
+     "fr": "TO-DO LIST + MAGNÉSIUM",
+     "texte": "TO-DO LIST + MAGNÉSIUM",
+     "alignement": "centre"
+    },
+    "T3": {
+     "en": [
+      "mind racing in bed? spending just 5",
+      "minutes writing down tomorrow’s tasks gets",
+      "unfinished thoughts out of your head before bed"
+     ],
+     "fr": "le cerveau qui tourne à fond au lit ? 5 minutes à noter les tâches de demain, et tes pensées en vrac sortent de ta tête",
+     "texte": "le cerveau qui tourne à fond au lit ? 5 minutes à noter les tâches de demain, et tes pensées en vrac sortent de ta tête"
+    },
+    "T4": {
+     "en": [
+      "magnesium is also involved in normal nervous-",
+      "system function, with recommended daily",
+      "intakes of around 310–320 mg for",
+      "women and 400–420 mg for men"
+     ],
+     "fr": "le magnésium aide aussi au bon fonctionnement du système nerveux. apports conseillés aux USA : environ 310–320 mg par jour pour les femmes, 400–420 mg pour les hommes",
+     "texte": "le magnésium aide aussi au bon fonctionnement du système nerveux. apports conseillés aux USA : environ 310–320 mg par jour pour les femmes, 400–420 mg pour les hommes"
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder",
+    "I3": "garder",
+    "I4": "garder",
+    "I5": "garder",
+    "I6": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 399,
+      "y": 48,
+      "l": 81,
+      "h": 69
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 505,
+      "y": 48,
+      "l": 59,
+      "h": 71
+     }
+    },
+    {
+     "id": "I3",
+     "type": "image",
+     "boite": {
+      "x": 588,
+      "y": 48,
+      "l": 172,
+      "h": 70
+     }
+    },
+    {
+     "id": "I4",
+     "type": "image",
+     "boite": {
+      "x": 481,
+      "y": 105,
+      "l": 8,
+      "h": 17
+     }
+    },
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 196,
+      "y": 161,
+      "l": 763,
+      "h": 48
+     },
+     "lignes": [
+      {
+       "x": 196,
+       "y": 161,
+       "l": 763,
+       "h": 48,
+       "base": 207
+      }
+     ],
+     "pas": 0,
+     "alignement": "centre"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 109,
+      "y": 267,
+      "l": 875,
+      "h": 139
+     },
+     "lignes": [
+      {
+       "x": 228,
+       "y": 267,
+       "l": 639,
+       "h": 44,
+       "base": 298
+      },
+      {
+       "x": 151,
+       "y": 314,
+       "l": 793,
+       "h": 44,
+       "base": 346
+      },
+      {
+       "x": 109,
+       "y": 361,
+       "l": 875,
+       "h": 45,
+       "base": 394
+      }
+     ],
+     "pas": 48,
+     "alignement": "centre"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 126,
+      "y": 456,
+      "l": 841,
+      "h": 188
+     },
+     "lignes": [
+      {
+       "x": 126,
+       "y": 456,
+       "l": 841,
+       "h": 44,
+       "base": 490
+      },
+      {
+       "x": 168,
+       "y": 506,
+       "l": 757,
+       "h": 42,
+       "base": 538
+      },
+      {
+       "x": 240,
+       "y": 553,
+       "l": 613,
+       "h": 43,
+       "base": 586
+      },
+      {
+       "x": 244,
+       "y": 601,
+       "l": 603,
+       "h": 43,
+       "base": 634
+      }
+     ],
+     "pas": 48,
+     "alignement": "centre"
+    },
+    {
+     "id": "I5",
+     "type": "image",
+     "boite": {
+      "x": 655,
+      "y": 709,
+      "l": 168,
+      "h": 313
+     }
+    },
+    {
+     "id": "I6",
+     "type": "image",
+     "boite": {
+      "x": 283,
+      "y": 721,
+      "l": 264,
+      "h": 303
+     }
+    }
+   ]
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    },
+    "T2": {
+     "en": [
+      "COLD ROOM & LESS BLUE LIGHT"
+     ],
+     "fr": "CHAMBRE AU FRAIS & MOINS D'ÉCRANS",
+     "texte": "CHAMBRE AU FRAIS & MOINS D'ÉCRANS",
+     "alignement": "centre"
+    },
+    "T3": {
+     "en": [
+      "your body naturally cools down before sleep, so",
+      "keeping the bedroom around 16–19°C can create",
+      "a more sleep-friendly environment"
+     ],
+     "fr": "ton corps se refroidit tout seul avant de dormir, donc une chambre autour de 16–19 °C t'aide vraiment à trouver le sommeil",
+     "texte": "ton corps se refroidit tout seul avant de dormir, donc une chambre autour de 16–19 °C t'aide vraiment à trouver le sommeil"
+    },
+    "T4": {
+     "en": [
+      "bright screens in the 1–2 hours before bed can",
+      "also interfere with your normal melatonin rhythm,",
+      "so dimming lights and reducing screen exposure",
+      "can help."
+     ],
+     "fr": "les écrans lumineux [[1 à 2 h avant de dormir]] peuvent aussi dérégler ta mélatonine, alors baisse les lumières et lâche un peu les écrans.",
+     "texte": "les écrans lumineux [[1 à 2 h avant de dormir]] peuvent aussi dérégler ta mélatonine, alors baisse les lumières et lâche un peu les écrans."
+    }
+   },
+   "images": {
+    "I1": "garder",
+    "I2": "garder",
+    "I3": "garder",
+    "I4": "garder",
+    "I5": "garder",
+    "I6": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "READING CLASSIC BOOKS"
+     ],
+     "fr": "LIRE DES CLASSIQUES",
+     "texte": "LIRE DES CLASSIQUES",
+     "alignement": "centre"
+    },
+    "T2": {
+     "en": [
+      "one study found that just 6 minutes of",
+      "reading reduced stress levels by up to 68%,",
+      "making a few pages of a physical book a useful",
+      "part of a consistent wind-down routine"
+     ],
+     "fr": "un test du sussex de 2009, très cité mais jamais publié en revue : 6 min de lecture [[baisseraient le stress jusqu'à 68 %]]. quelques pages suffisent pour décompresser",
+     "texte": "un test du sussex de 2009, très cité mais jamais publié en revue : 6 min de lecture [[baisseraient le stress jusqu'à 68 %]]. quelques pages suffisent pour décompresser"
+    },
+    "T3": {
+     "en": [
+      "if you struggle getting off your phone and",
+      "reading books, i recommend ReadUp, it blocks",
+      "your doomscrolling apps until you read"
+     ],
+     "fr": "avant je scrollais au lit, maintenant je fais [[une leçon de 5 min sur l'appli Sophia]]. hier : pourquoi imaginer sisyphe heureux",
+     "texte": "avant je scrollais au lit, maintenant je fais [[une leçon de 5 min sur l'appli Sophia]]. hier : pourquoi imaginer sisyphe heureux"
+    }
+   },
+   "images": {
+    "I5": "sophia_capture",
+    "I1": "garder",
+    "I2": "garder",
+    "I3": "garder",
+    "I4": "garder",
+    "I6": "garder"
+   },
+   "geometrie": [
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 375,
+      "y": 42,
+      "l": 88,
+      "h": 87
+     }
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 564,
+      "y": 50,
+      "l": 170,
+      "h": 70
+     }
+    },
+    {
+     "id": "I3",
+     "type": "image",
+     "boite": {
+      "x": 481,
+      "y": 51,
+      "l": 59,
+      "h": 69
+     }
+    },
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 193,
+      "y": 160,
+      "l": 730,
+      "h": 49
+     },
+     "lignes": [
+      {
+       "x": 193,
+       "y": 160,
+       "l": 730,
+       "h": 49,
+       "base": 207
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 113,
+      "y": 265,
+      "l": 850,
+      "h": 187
+     },
+     "lignes": [
+      {
+       "x": 193,
+       "y": 265,
+       "l": 690,
+       "h": 45,
+       "base": 298
+      },
+      {
+       "x": 145,
+       "y": 313,
+       "l": 786,
+       "h": 45,
+       "base": 357
+      },
+      {
+       "x": 113,
+       "y": 360,
+       "l": 850,
+       "h": 48,
+       "base": 394
+      },
+      {
+       "x": 187,
+       "y": 410,
+       "l": 702,
+       "h": 42,
+       "base": 442
+      }
+     ],
+     "pas": 48,
+     "alignement": "centre"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 117,
+      "y": 505,
+      "l": 842,
+      "h": 141
+     },
+     "lignes": [
+      {
+       "x": 161,
+       "y": 505,
+       "l": 751,
+       "h": 46,
+       "base": 538
+      },
+      {
+       "x": 117,
+       "y": 555,
+       "l": 842,
+       "h": 42,
+       "base": 586
+      },
+      {
+       "x": 188,
+       "y": 602,
+       "l": 697,
+       "h": 44,
+       "base": 634
+      }
+     ],
+     "pas": 48,
+     "alignement": "centre"
+    },
+    {
+     "id": "I4",
+     "type": "image",
+     "boite": {
+      "x": 185,
+      "y": 702,
+      "l": 236,
+      "h": 231
+     }
+    },
+    {
+     "id": "I5",
+     "type": "image",
+     "boite": {
+      "x": 600,
+      "y": 690,
+      "l": 250,
+      "h": 370
+     }
+    },
+    {
+     "id": "I6",
+     "type": "image",
+     "boite": {
+      "x": 184,
+      "y": 935,
+      "l": 239,
+      "h": 116
+     }
+    }
+   ]
+  }
+ }
+}

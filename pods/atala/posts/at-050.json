@@ -1,0 +1,430 @@
+{
+ "id": "at-050",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7715114516870122785",
+  "vues": 33700,
+  "publie_le": "2026-12-03",
+  "accroche": "quelles baskets pour courir ? / quand tu débutes"
+ },
+ "titre": {
+  "en": "first running shoes do and don’ts",
+  "fr": "baskets débutante : les do & don’ts",
+  "de": "erste laufschuhe: die do & don’ts",
+  "it": "prime scarpe da corsa: i do & don’ts",
+  "es-419": "tus primeros tenis: los do & don’ts",
+  "hu": "első futócipő: a do & don’ts",
+  "ro": "primii pantofi: do & don’ts",
+  "tr": "ilk koşu ayakkabısı: do & don’ts",
+  "el": "τα πρώτα σου παπούτσια: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningshoes #beginnerrunner #girlswhorun #runningtips",
+  "fr": "#courseapied #chaussures #debutante #running #girlswhorun",
+  "de": "#laufen #running #lauftipps #girlswhorun #läuferin",
+  "it": "#corsa #running #consiglirunning #girlswhorun #correre",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #runner",
+  "hu": "#futás #running #futótippek #girlswhorun #futóedzés",
+  "ro": "#alergare #running #sfaturi #girlswhorun #alergat",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #koşucu",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #τρέχω"
+ },
+ "musique": {
+  "titre": "Housewife",
+  "url": "https://www.tiktok.com/music/housewife-7697010651306838068"
+ },
+ "notes": "Remake de « quelles baskets pour courir quand tu débutes » (@hannah.run5, 33,7 k) en do & don'ts, sans aucun modèle ni marque (les siens sont des marques). Objet neuf : chaussettes ; couverture : coureuse-longue. Carte Calyra au milieu des « Do » de la slide 3 (les premières sorties), jamais la dernière. Remake d'un post prouvé de la boîte (liste du 08/12), au format do & don'ts de leur tube, style `objets`, sans aucune marque. Vignette Calyra : la carte calories et macros et le logo en pastille, légende sur les macros. Pas d'angle de placement (relevé du 07/12). Livré dans les 9 langues.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "first running shoes\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "baskets débutante :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "erste laufschuhe:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "prime scarpe da corsa:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "tus primeros tenis:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "első futócipő:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "primii pantofi:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "ilk koşu ayakkabısı:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τα πρώτα σου παπούτσια:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/boite-chaussures.png",
+    "images/objets/chaussettes.png"
+   ],
+   "dont": [
+    "images/objets/baskets-plates.png",
+    "images/objets/chaussures-trail.png"
+   ],
+   "en": {
+    "titre": "choosing",
+    "do": [
+     "cushioned\nshoes",
+     "trying them\nin store",
+     "your running\nsocks on"
+    ],
+    "dont": [
+     "fashion\nsneakers",
+     "trail shoes\non the road"
+    ]
+   },
+   "fr": {
+    "titre": "le choix",
+    "do": [
+     "des baskets\namorties",
+     "essayer\nen magasin",
+     "avec tes\nchaussettes"
+    ],
+    "dont": [
+     "des baskets\nde ville",
+     "du trail\nsur bitume"
+    ]
+   },
+   "de": {
+    "titre": "die wahl",
+    "do": [
+     "gedämpfte\nschuhe",
+     "im laden\nanprobieren",
+     "mit lauf-\nsocken"
+    ],
+    "dont": [
+     "mode-\nsneaker",
+     "trailschuhe\nauf asphalt"
+    ]
+   },
+   "it": {
+    "titre": "la scelta",
+    "do": [
+     "scarpe\nammortizzate",
+     "provarle\nin negozio",
+     "con le calze\nda corsa"
+    ],
+    "dont": [
+     "sneaker\ndi moda",
+     "trail\nsull’asfalto"
+    ]
+   },
+   "es-419": {
+    "titre": "la elección",
+    "do": [
+     "tenis\namortiguados",
+     "probarlos\nen tienda",
+     "con calcetas\nde running"
+    ],
+    "dont": [
+     "tenis\nde moda",
+     "tenis de trail\nen asfalto"
+    ]
+   },
+   "hu": {
+    "titre": "a választás",
+    "do": [
+     "párnázott\ncipő",
+     "felpróbálni\nboltban",
+     "futózoknival"
+    ],
+    "dont": [
+     "divatcipő",
+     "terepcipő\naszfalton"
+    ]
+   },
+   "ro": {
+    "titre": "alegerea",
+    "do": [
+     "pantofi\ncu amortizare",
+     "probați\nîn magazin",
+     "cu șosete\nde alergare"
+    ],
+    "dont": [
+     "teniși\nde oraș",
+     "trail\npe asfalt"
+    ]
+   },
+   "tr": {
+    "titre": "seçim",
+    "do": [
+     "yastıklı\nayakkabı",
+     "mağazada\ndenemek",
+     "koşu çorabıyla\ndenemek"
+    ],
+    "dont": [
+     "moda\nspor ayakkabı",
+     "asfaltta\ntrail ayakkabı"
+    ]
+   },
+   "el": {
+    "titre": "η επιλογή",
+    "do": [
+     "παπούτσια\nμε απόσβεση",
+     "δοκιμή\nστο μαγαζί",
+     "με κάλτσες\nτρεξίματος"
+    ],
+    "dont": [
+     "παπούτσια\nμόδας",
+     "trail\nστην άσφαλτο"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/montre.png",
+    "calyra",
+    "images/objets/cone.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/reveil.png"
+   ],
+   "en": {
+    "titre": "the first runs",
+    "do": [
+     "20-30 min\nruns",
+     "your macros in\nthe calyra app",
+     "walk breaks\nare fine"
+    ],
+    "dont": [
+     "racing\nthe clock",
+     "running\nevery day"
+    ]
+   },
+   "fr": {
+    "titre": "les premières sorties",
+    "do": [
+     "20-30 min\npar sortie",
+     "tes macros via\nl’appli calyra",
+     "marcher,\nc’est permis"
+    ],
+    "dont": [
+     "battre\nle chrono",
+     "courir\ntous les jours"
+    ]
+   },
+   "de": {
+    "titre": "die ersten läufe",
+    "do": [
+     "20-30 min\npro lauf",
+     "makros in der\ncalyra-app",
+     "gehpausen\nsind ok"
+    ],
+    "dont": [
+     "gegen\ndie uhr",
+     "jeden tag\nlaufen"
+    ]
+   },
+   "it": {
+    "titre": "le prime corse",
+    "do": [
+     "20-30 minuti",
+     "i tuoi macro\nnell’app calyra",
+     "camminare\nva bene"
+    ],
+    "dont": [
+     "sfida\nal cronometro",
+     "correre\nogni giorno"
+    ]
+   },
+   "es-419": {
+    "titre": "las primeras salidas",
+    "do": [
+     "20-30 min",
+     "tus macros en\nla app calyra",
+     "caminar\nestá bien"
+    ],
+    "dont": [
+     "contra\nel reloj",
+     "correr\ntodos los días"
+    ]
+   },
+   "hu": {
+    "titre": "az első futások",
+    "do": [
+     "20-30 perc",
+     "makrók a\ncalyra\nalkalmazásban",
+     "séta\nbelefér"
+    ],
+    "dont": [
+     "versenyfutás\naz órával",
+     "futás\nminden nap"
+    ]
+   },
+   "ro": {
+    "titre": "primele ieșiri",
+    "do": [
+     "20-30 min",
+     "macro-urile în\naplicația\ncalyra",
+     "mersul\ne permis"
+    ],
+    "dont": [
+     "goana\ndupă timp",
+     "alergat\nîn fiecare zi"
+    ]
+   },
+   "tr": {
+    "titre": "ilk koşular",
+    "do": [
+     "20-30 dakika",
+     "makrolar\ncalyra\nuygulamasında",
+     "yürümek\nserbest"
+    ],
+    "dont": [
+     "saatle\nyarışmak",
+     "her gün\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "οι πρώτες έξοδοι",
+    "do": [
+     "20-30 λεπτά",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "το περπάτημα\nεπιτρέπεται"
+    ],
+    "dont": [
+     "κόντρα\nστο χρονόμετρο",
+     "τρέξιμο\nκάθε μέρα"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/rouleau.png",
+    "images/objets/tapis-yoga.png",
+    "images/objets/yaourt.png"
+   ],
+   "dont": [
+    "images/objets/vieilles-baskets.png",
+    "images/objets/seche-cheveux.png"
+   ],
+   "en": {
+    "titre": "after",
+    "do": [
+     "a foam roller",
+     "a rest day\nbetween",
+     "protein after"
+    ],
+    "dont": [
+     "the same pair\nfor years",
+     "a hair dryer\non your shoes"
+    ]
+   },
+   "fr": {
+    "titre": "après",
+    "do": [
+     "un rouleau\nde massage",
+     "du repos\nentre deux",
+     "des protéines"
+    ],
+    "dont": [
+     "la même paire\ndes années",
+     "sécher au\nsèche-cheveux"
+    ]
+   },
+   "de": {
+    "titre": "danach",
+    "do": [
+     "faszienrolle",
+     "ruhetag\ndazwischen",
+     "eiweiß danach"
+    ],
+    "dont": [
+     "dieselben\nschuhe ewig",
+     "schuhe\nföhnen"
+    ]
+   },
+   "it": {
+    "titre": "dopo",
+    "do": [
+     "un foam roller",
+     "riposo\ntra le corse",
+     "proteine dopo"
+    ],
+    "dont": [
+     "stesso paio\nper anni",
+     "asciugarle\ncol phon"
+    ]
+   },
+   "es-419": {
+    "titre": "después",
+    "do": [
+     "un rodillo",
+     "descanso\nentre salidas",
+     "proteína\ndespués"
+    ],
+    "dont": [
+     "el mismo par\npor años",
+     "secarlos\ncon secadora"
+    ]
+   },
+   "hu": {
+    "titre": "utána",
+    "do": [
+     "masszázshenger",
+     "pihenőnap\nközben",
+     "fehérje utána"
+    ],
+    "dont": [
+     "ugyanaz a cipő\névekig",
+     "cipő\nhajszárítóval"
+    ]
+   },
+   "ro": {
+    "titre": "după",
+    "do": [
+     "rola de masaj",
+     "pauză\nîntre ieșiri",
+     "proteine după"
+    ],
+    "dont": [
+     "pantofi\nvechi de ani",
+     "uscați\ncu föhnul"
+    ]
+   },
+   "tr": {
+    "titre": "sonra",
+    "do": [
+     "köpük rulo",
+     "koşular arası\ndinlenme",
+     "sonra protein"
+    ],
+    "dont": [
+     "yıllarca\naynı çift",
+     "fönle\nkurutmak"
+    ]
+   },
+   "el": {
+    "titre": "μετά",
+    "do": [
+     "ρολό μασάζ",
+     "ξεκούραση\nενδιάμεσα",
+     "πρωτεΐνη μετά"
+    ],
+    "dont": [
+     "ίδιο ζευγάρι\nγια χρόνια",
+     "στέγνωμα\nμε σεσουάρ"
+    ]
+   }
+  }
+ ]
+}

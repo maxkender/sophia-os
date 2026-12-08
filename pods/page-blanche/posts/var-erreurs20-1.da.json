@@ -1,0 +1,380 @@
+{
+ "post_id": "var-erreurs20-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4 mistakes in your 20s that",
+      "will ruin your life"
+     ],
+     "texte": "4 fejl i dine 20'ere, der vil ødelægge dit liv"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(hård sandhed)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_04f798d5.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1354
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming instead of creating"
+     ],
+     "texte": "at give [[alle andre]] skylden"
+    },
+    "T2": {
+     "en": [
+      "you watch people make music, start businesses and",
+      "build things, but never make anything yourself"
+     ],
+     "texte": "din chef, din ex, økonomien. så længe det er deres skyld, [[behøver du aldrig ændre dig]]"
+    },
+    "T3": {
+     "en": [
+      "your 20s are",
+      "when failing",
+      "costs the least"
+     ],
+     "texte": "uretfærdigt? måske. men [[det er stadig dit træk]]"
+    },
+    "T4": {
+     "en": [
+      "start something now, even if it’s bad, because",
+      "nobody is good at the start"
+     ],
+     "texte": "næste gang noget går galt, så spørg [[hvilken del der var din]], før du peger fingre"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1ea7b9e6.jpg",
+      "boite": [
+       150,
+       200,
+       1250,
+       845
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling all day"
+     ],
+     "texte": "[[at leve på autopilot]]"
+    },
+    "T2": {
+     "en": [
+      "tiktok when you wake up, youtube in bed"
+     ],
+     "texte": "samme vej, samme feed, [[samme aftener]]"
+    },
+    "T4": {
+     "en": [
+      "every spare minute goes to",
+      "your feed"
+     ],
+     "texte": "intet nyt kommer ind, dag efter dag"
+    },
+    "T5": {
+     "en": [
+      "until your attention span",
+      "shrinks and even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "indtil du ser tilbage på et helt år og [[ikke kan nævne én ny ting]]"
+    },
+    "T6": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "dagens 5 min i [[Sophia-appen]]: hvorfor renæssancen startede i italien. en dag jeg faktisk kan huske"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 206,
+      "l": 535,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 206,
+       "l": 535,
+       "h": 56,
+       "base": 258
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 57,
+      "y": 302,
+      "l": 670,
+      "h": 36
+     },
+     "lignes": [
+      {
+       "x": 57,
+       "y": 302,
+       "l": 670,
+       "h": 36,
+       "base": 335
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 43,
+      "y": 359,
+      "l": 435,
+      "h": 952
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 386,
+      "l": 441,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 499,
+       "y": 386,
+       "l": 441,
+       "h": 36,
+       "base": 414
+      },
+      {
+       "x": 499,
+       "y": 429,
+       "l": 151,
+       "h": 36,
+       "base": 457
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 497,
+      "y": 516,
+      "l": 455,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 500,
+       "y": 516,
+       "l": 392,
+       "h": 36,
+       "base": 545
+      },
+      {
+       "x": 499,
+       "y": 559,
+       "l": 453,
+       "h": 36,
+       "base": 588
+      },
+      {
+       "x": 497,
+       "y": 602,
+       "l": 320,
+       "h": 37,
+       "base": 631
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 706,
+      "l": 446,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 502,
+       "y": 706,
+       "l": 442,
+       "h": 36,
+       "base": 735
+      },
+      {
+       "x": 500,
+       "y": 749,
+       "l": 445,
+       "h": 37,
+       "base": 778
+      },
+      {
+       "x": 499,
+       "y": 792,
+       "l": 424,
+       "h": 37,
+       "base": 821
+      },
+      {
+       "x": 502,
+       "y": 836,
+       "l": 125,
+       "h": 36,
+       "base": 864
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "staying around people who don’t",
+      "want more"
+     ],
+     "texte": "at leve for [[hvad andre tænker]]"
+    },
+    "T2": {
+     "en": [
+      "if everyone around you spends every weekend",
+      "doing nothing, doing nothing starts to feel normal"
+     ],
+     "texte": "danseholdet, frisuren, karriereskiftet: alt droppet på grund af [[hvad folk måske siger]]"
+    },
+    "T3": {
+     "en": [
+      "you become the average of",
+      "the 5 people you spend the",
+      "most time with"
+     ],
+     "texte": "det hedder [[spotlight-effekten]]: du føler dig langt mere iagttaget, end du er"
+    },
+    "T4": {
+     "en": [
+      "find people who are building",
+      "something, and their habits",
+      "start to rub off on you"
+     ],
+     "texte": "de fleste har ærligt talt [[for travlt med sig selv]] til at lægge mærke til det"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_032da1b4.jpg",
+      "boite": [
+       0,
+       0,
+       1426,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spending every paycheck"
+     ],
+     "texte": "at glemme [[dine forældre]]"
+    },
+    "T2a": {
+     "en": [
+      "the clothes, the takeaway, the new phone, you only live",
+      "once right?"
+     ],
+     "texte": "du ringer kun for penge, et lift eller en opskrift, [[og det er det]]"
+    },
+    "T2b": {
+     "en": [
+      "but the money you",
+      "waste in your 20s is the",
+      "money that could give",
+      "you freedom in your 30s"
+     ],
+     "texte": "men årene, hvor du har for travlt til dem, er [[dem, du aldrig får igen]]"
+    },
+    "T3": {
+     "en": [
+      "save something from",
+      "every paycheck, even if",
+      "it’s small"
+     ],
+     "texte": "ring til dem i denne uge, [[bare for at snakke]], helt uden grund"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1811df19.jpg",
+      "boite": [
+       150,
+       0,
+       1883,
+       1760
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T2": 2
+   }
+  }
+ }
+}

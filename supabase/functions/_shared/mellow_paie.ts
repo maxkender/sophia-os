@@ -35,6 +35,84 @@ export interface LigneTache {
 export const SOURCE_DEJA_PAYEE = "source déjà payée ailleurs";
 
 /**
+ * 08/12 : une tâche telle que Mellow la renvoie (GET /customer/tasks/{uuid}, ou un élément de GET /customer/tasks?page=).
+ * Relevé le 08/12 : états 1, 2, 3 = ouverte (ni acceptée ni payée) ; payée = state 5 avec datePaid ; heures en UTC
+ * au format « 2026-12-08 13:23:02 ».
+ */
+export interface TacheMellow {
+  uuid?: string;
+  state?: number | null;
+  datePaid?: string | null;
+  dateAccepted?: string | null;
+  dateCreated?: string | null;
+  priceInWorkerCurrency?: number | null;
+}
+
+/** payee : Mellow l'a payée ; ouverte : ni acceptée ni payée (états 1, 2, 3) ; a_verifier : tout le reste (rien ne part). */
+export function lectureTache(t: TacheMellow | null | undefined): "payee" | "ouverte" | "a_verifier" {
+  if (!t || typeof t !== "object") return "a_verifier";
+  if (t.datePaid) return "payee";
+  if (!t.dateAccepted && (t.state === 1 || t.state === 2 || t.state === 3)) return "ouverte";
+  return "a_verifier";
+}
+
+/** « 2026-12-08 13:23:02 » (UTC chez Mellow) en ISO ; null si absent ou illisible. */
+export function dateMellow(s: string | null | undefined): string | null {
+  if (!s) return null;
+  const d = new Date(/[zZ]$|[+-]\d\d:?\d\d$/.test(s) ? s : `${s.replace(" ", "T")}Z`);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
+interface LigneRapprochee { id: string; cle: string; statut: string; tache_uuid: string | null; montant?: number | null }
+
+/**
+ * 08/12 : rapprochement des tâches lues chez Mellow et de nos lignes (lecture seule, rien n'est écrit).
+ * `bloquants` compte ce qui empêche un paiement automatique : une tâche chez Mellow inconnue chez nous (créée ou payée
+ * à la main) ou une ligne payée chez nous que Mellow ne montre pas payée (notre état n'est plus sûr).
+ */
+export function rapprocher(taches: TacheMellow[], nos: LigneRapprochee[]) {
+  const parUuid = new Map(nos.filter((l) => l.tache_uuid).map((l) => [l.tache_uuid as string, l]));
+  const vus = new Set<string>();
+  const r = {
+    mellow: { total: taches.length, payees: 0, ouvertes: 0, a_verifier: 0, montant_paye: 0 },
+    nous: { avec_tache: parUuid.size, payees: 0, montant_paye: 0 },
+    payees_chez_mellow_pas_chez_nous: [] as { cle: string; statut: string; tache_uuid: string }[],
+    payees_chez_nous_pas_chez_mellow: [] as { cle: string; tache_uuid: string; state: number | null }[],
+    inconnues_chez_nous: [] as { tache_uuid: string | null; state: number | null; payee: boolean; montant: number | null; creee: string | null }[],
+    absentes_chez_mellow: [] as { cle: string; statut: string; tache_uuid: string }[],
+    a_verifier: [] as { cle: string; tache_uuid: string; state: number | null }[],
+  };
+  for (const t of taches) {
+    const lu = lectureTache(t);
+    if (lu === "payee") {
+      r.mellow.payees++;
+      r.mellow.montant_paye = arrondi(r.mellow.montant_paye + Number(t.priceInWorkerCurrency ?? 0));
+    } else if (lu === "ouverte") r.mellow.ouvertes++;
+    else r.mellow.a_verifier++;
+    const l = t.uuid ? parUuid.get(t.uuid) : undefined;
+    if (!l) {
+      r.inconnues_chez_nous.push({
+        tache_uuid: t.uuid ?? null, state: t.state ?? null, payee: lu === "payee",
+        montant: t.priceInWorkerCurrency ?? null, creee: t.dateCreated ?? null,
+      });
+      continue;
+    }
+    vus.add(l.tache_uuid as string);
+    if (lu === "payee" && l.statut !== "payee") r.payees_chez_mellow_pas_chez_nous.push({ cle: l.cle, statut: l.statut, tache_uuid: l.tache_uuid as string });
+    if (lu !== "payee" && l.statut === "payee") r.payees_chez_nous_pas_chez_mellow.push({ cle: l.cle, tache_uuid: l.tache_uuid as string, state: t.state ?? null });
+    if (lu === "a_verifier" && l.statut !== "payee") r.a_verifier.push({ cle: l.cle, tache_uuid: l.tache_uuid as string, state: t.state ?? null });
+  }
+  for (const l of parUuid.values()) {
+    if (l.statut === "payee") {
+      r.nous.payees++;
+      r.nous.montant_paye = arrondi(r.nous.montant_paye + Number(l.montant ?? 0));
+    }
+    if (!vus.has(l.tache_uuid as string)) r.absentes_chez_mellow.push({ cle: l.cle, statut: l.statut, tache_uuid: l.tache_uuid as string });
+  }
+  return { ...r, bloquants: r.inconnues_chez_nous.length + r.payees_chez_nous_pas_chez_mellow.length };
+}
+
+/**
  * La devise du solde de l'entreprise telle que Mellow la renvoie : celle de /customer/balance, sinon celle de la société
  * (/customer/companies) ; null si aucune n'est donnée. Les noms de champ ne sont pas documentés : plusieurs sont essayés.
  */
@@ -315,6 +393,8 @@ export async function payerLignes(
 ) {
   const res = {
     payees: 0, en_attente: 0, erreurs: 0, total: 0, pas_prets: 0, montant_pas_prets: 0,
+    /** 08/12 : tâches déjà payées chez Mellow (à la main, ou appel coupé) : écrites payées ici, jamais repayées. */
+    deja_payees: 0,
     details: [] as Record<string, unknown>[],
     /** Les clés traitées par cet appel (payées, bloquées, en erreur…) : la page ne les renvoie pas au paquet suivant. */
     vues: [] as string[],
@@ -374,6 +454,24 @@ export async function payerLignes(
         const r = await appelMellow<{ uuid: string }>("POST", "/customer/tasks", corpsTache(l, m.freelancer_id, opts.serviceId), coffre);
         uuid = r.uuid;
         await supabase.from("mellow_taches").update({ tache_uuid: uuid, statut: "creee", erreur: null }).eq("id", l.id);
+      } else {
+        // 08/12 : tâche déjà créée (clic précédent, appel coupé, paiement fait à la main chez Mellow) : son statut est
+        // relu chez Mellow avant tout. Payée : écrite payée ici, jamais repayée. Ni ouverte ni payée : rien ne part.
+        // Lecture impossible : erreur levée, rien ne part.
+        const t = await appelMellow<TacheMellow>("GET", `/customer/tasks/${uuid}`, undefined, coffre);
+        const lu = lectureTache(t);
+        if (lu === "payee") {
+          await supabase.from("mellow_taches")
+            .update({ statut: "payee", payee_at: dateMellow(t.datePaid) ?? new Date().toISOString(), erreur: null }).eq("id", l.id);
+          res.deja_payees++;
+          res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "deja_payee_chez_mellow", tache_uuid: uuid });
+          continue;
+        }
+        if (lu === "a_verifier") {
+          res.en_attente++;
+          res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "a_verifier_chez_mellow", tache_uuid: uuid, state: t?.state ?? null });
+          continue;
+        }
       }
       const blocages = await appelMellow<unknown[] | null>(
         "GET", `/customer/freelancers/check-task-requirements?taskUuid=${uuid}&freelancerUuid=${m.freelancer_uuid}`, undefined, coffre);

@@ -50,7 +50,9 @@
  */
 import { ErreurMellow, peutEtreAdresseConnue } from "../_shared/mellow_api.ts";
 import { emailRefuseParMellow } from "../_shared/mellow_bot.ts";
-import { controleSolde, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, trierLignes } from "../_shared/mellow_paie.ts";
+import {
+  controleSolde, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, rapprocher, type TacheMellow, trierLignes,
+} from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow, testerRenouvellement } from "../_shared/mellow_api.ts";
 import {
   aChercherParEmail, aDesBlocages, champsListe, champsPret, compterPlusAnciens, detailsAFaire, type FreelanceMellow,
@@ -115,6 +117,30 @@ async function etat() {
       ? { ok: true, total: freelances.data?.total ?? freelances.data?.totalElements ?? null }
       : freelances,
   };
+}
+
+/**
+ * 08/12 : toutes les tâches de l'entreprise chez Mellow (GET /customer/tasks, page par page), puis rapprochées de nos
+ * lignes. Lecture seule. Lecture incomplète (une page en erreur) : levée, rien n'est conclu.
+ */
+async function etatTaches() {
+  const taches: TacheMellow[] = [];
+  let pages = 1;
+  for (let page = 1; page <= pages && page <= 200; page++) {
+    const r = await appelBrut<{ items?: TacheMellow[]; pagination?: { pages?: number } }>(
+      "GET", `/customer/tasks?page=${page}`, undefined, coffre);
+    taches.push(...(r?.items ?? []));
+    pages = Number(r?.pagination?.pages ?? 1);
+  }
+  const nos: { id: string; cle: string; statut: string; tache_uuid: string | null; montant: number }[] = [];
+  for (let de = 0; ; de += 1000) {
+    const { data, error } = await supabase.from("mellow_taches").select("id, cle, statut, tache_uuid, montant")
+      .not("tache_uuid", "is", null).order("id").range(de, de + 999);
+    if (error) throw new Error(error.message);
+    nos.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return { ok: true, ...rapprocher(taches, nos) };
 }
 
 async function reglage(): Promise<{ invitations_actives: boolean }> {
@@ -809,6 +835,9 @@ Deno.serve(async (request) => {
         }
         return json({ ok: true, essais });
       }
+      // 08/12 : rapprochement des tâches Mellow et de nos lignes (lecture seule) : payées des deux côtés, inconnues.
+      case "etat_taches":
+        return json(await etatTaches());
       case "reinviter":
         return json(await reinviter(corps));
       case "poster_sync":

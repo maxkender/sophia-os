@@ -1,4 +1,4 @@
--- 1013 (08/12, Adrien : « une vue grid des labels, et cliquer sur un label ouvre sa page en entier, avec des
+-- 1014 (08/12, Adrien : « une vue grid des labels, et cliquer sur un label ouvre sa page en entier, avec des
 -- exemples en anglais et en français, les slides où l'appli est placée, les vues, la forme, l'évolution ») :
 -- deux lectures pour la page Labels & applications.
 --
@@ -88,7 +88,7 @@ revoke all on function public.labels_grille() from public, anon;
 grant execute on function public.labels_grille() to authenticated, service_role;
 
 comment on function public.labels_grille() is
-  'Page Labels (1013) : par label, posts, vues, médiane et percées des 30 derniers jours, comptes actifs, forme (médiane des vues à 3 jours, 7 jours contre les 7 d''avant) et couverture du post le plus vu (en, fr d''abord). Admins seulement.';
+  'Page Labels (1014) : par label, posts, vues, médiane et percées des 30 derniers jours, comptes actifs, forme (médiane des vues à 3 jours, 7 jours contre les 7 d''avant) et couverture du post le plus vu (en, fr d''abord). Admins seulement.';
 
 create or replace function public.label_page(p_label uuid)
 returns jsonb
@@ -159,7 +159,7 @@ revoke all on function public.label_page(uuid) from public, anon;
 grant execute on function public.label_page(uuid) to authenticated, service_role;
 
 comment on function public.label_page(uuid) is
-  'Page d''un label (1013) : vues par jour de publication et par langue sur 30 jours, forme (médiane des vues à 3 jours, 7 jours contre les 7 d''avant), et ses posts les plus vus par langue sur 90 jours (6 en anglais et en français, 2 ailleurs) avec toutes leurs slides (image, texte, slide de l''application). Admins seulement.';
+  'Page d''un label (1014) : vues par jour de publication et par langue sur 30 jours, forme (médiane des vues à 3 jours, 7 jours contre les 7 d''avant), et ses posts les plus vus par langue sur 90 jours (6 en anglais et en français, 2 ailleurs) avec toutes leurs slides (image, texte, slide de l''application). Admins seulement.';
 
 -- ✅ Appliquée le 2026-12-08 (MCP). Vérifié sur la base : 85 labels rendus par la grille ; pour History, 21 jours
 -- de publication, 17 langues, 37 exemples (6 en anglais, 2 en français publiés), chacun avec sa slide d'appli.

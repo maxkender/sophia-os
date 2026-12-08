@@ -1,5 +1,5 @@
 /**
- * 08/12 (1013) : la grille des labels et la page d'un label.
+ * 08/12 (1014) : la grille des labels et la page d'un label.
  *
  * Deux lectures faites en base (`labels_grille`, `label_page`) : 26 000 posts par mois, trop pour les compter dans
  * le navigateur. Un post appartient au label de son contenu ; posts publiés et mesurés, hors rappels J+7.
@@ -208,7 +208,7 @@ export interface RecolteLangue {
   aPrendre: number;
 }
 
-/** 1014 : le stock d'un label, aux règles du tirage BLEO. */
+/** 1015 : le stock d'un label, aux règles du tirage BLEO. */
 export interface StockLabel {
   labelId: string;
   /** Imports encore à tester, dans leur limite d'âge ; `importsFrais` : ceux de moins de 10 jours. */

@@ -1,4 +1,4 @@
--- 1014 (08/12, Adrien : « le stock doit montrer le nombre de récoltes qu'il reste (dans chaque langue), le nombre
+-- 1015 (08/12, Adrien : « le stock doit montrer le nombre de récoltes qu'il reste (dans chaque langue), le nombre
 -- de posts encore à tester (imports ou remakes pour les 100 % podz) ») : labels_stock(p_label), le stock d'un
 -- label (ou de tous, sans argument) pour la grille et la page des labels. Lecture seule.
 --
@@ -99,7 +99,7 @@ revoke all on function public.labels_stock(uuid) from public, anon;
 grant execute on function public.labels_stock(uuid) to authenticated, service_role;
 
 comment on function public.labels_stock(uuid) is
-  'Page Labels (1014) : par label (ou pour un seul), les contenus encore à tester (imports, frais, trop vieux, remakes, full tests, autres contenus de podz, passages de test restants) et, par langue où il a un compte actif, les gagnants et la récolte à prendre. Règles du tirage BLEO. Admins seulement.';
+  'Page Labels (1015) : par label (ou pour un seul), les contenus encore à tester (imports, frais, trop vieux, remakes, full tests, autres contenus de podz, passages de test restants) et, par langue où il a un compte actif, les gagnants et la récolte à prendre. Règles du tirage BLEO. Admins seulement.';
 
 -- ✅ Appliquée le 2026-12-08 (MCP). Vérifié sur la base : History, 192 imports à tester (58 frais, 367 passages
 -- de test), 794 récoltes à prendre sur 20 langues ; les mêmes chiffres que la requête de 0997.

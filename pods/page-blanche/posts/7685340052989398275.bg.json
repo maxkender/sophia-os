@@ -1,0 +1,597 @@
+{
+ "post_id": "7685340052989398275",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to become smart",
+      "again"
+     ],
+     "fr": "10/10 habitudes pour retrouver ton cerveau",
+     "texte": "10/10 навика, за да си върнеш мозъка"
+    },
+    "T2": {
+     "en": [
+      "(niche edition #2)"
+     ],
+     "fr": "(version niche #2)",
+     "texte": "(нишово издание #2)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_23b38f8b.jpg",
+      "boite": [
+       400,
+       0,
+       1864,
+       1504
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop googling everything",
+      "immediately"
+     ],
+     "fr": "arrête de tout googler [[dans la seconde]]",
+     "texte": "спри да гуглиш всичко [[веднага]]"
+    },
+    "T2": {
+     "en": [
+      "give your brain 30–60 seconds to find the",
+      "answer before reaching for Google or AI"
+     ],
+     "fr": "laisse [[30 à 60 secondes]] à ton cerveau pour trouver avant de demander à Google ou à l'IA",
+     "texte": "дай на мозъка си [[30–60 секунди]] да намери отговора, преди да питаш Google или AI"
+    },
+    "T3": {
+     "en": [
+      "constantly",
+      "outsourcing recall",
+      "makes you worse",
+      "at using what you",
+      "already know"
+     ],
+     "fr": "à force de tout chercher ailleurs, t'as [[plus de mal]] à [[utiliser ce que tu sais déjà]]",
+     "texte": "ако постоянно търсиш навън, ти става [[по-трудно]] да ползваш [[това, което вече знаеш]]"
+    },
+    "T5": {
+     "en": [
+      "struggle with the question first, remember,",
+      "this is how you learn"
+     ],
+     "fr": "[[réfléchis]] d'abord, souviens-toi : c'est comme ça qu'on [[apprend]]",
+     "texte": "първо [[помъчи се]] с въпроса, запомни: така се [[учиш]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_fbeb4f7d.jpg",
+      "boite": [
+       0,
+       270,
+       2368,
+       1490
+      ]
+     }
+    }
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 240,
+      "l": 674,
+      "h": 135
+     },
+     "lignes": [
+      {
+       "x": 47,
+       "y": 240,
+       "l": 671,
+       "h": 59,
+       "base": 285
+      },
+      {
+       "x": 44,
+       "y": 313,
+       "l": 331,
+       "h": 62,
+       "base": 374
+      }
+     ],
+     "pas": 89,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 46,
+      "y": 434,
+      "l": 753,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 46,
+       "y": 434,
+       "l": 753,
+       "h": 42,
+       "base": 475
+      },
+      {
+       "x": 46,
+       "y": 472,
+       "l": 718,
+       "h": 52,
+       "base": 514
+      }
+     ],
+     "pas": 39,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 60,
+      "y": 592,
+      "l": 540,
+      "h": 340
+     }
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 646,
+      "y": 616,
+      "l": 321,
+      "h": 233
+     },
+     "lignes": [
+      {
+       "x": 648,
+       "y": 616,
+       "l": 188,
+       "h": 38,
+       "base": 645
+      },
+      {
+       "x": 648,
+       "y": 663,
+       "l": 317,
+       "h": 40,
+       "base": 693
+      },
+      {
+       "x": 649,
+       "y": 712,
+       "l": 314,
+       "h": 41,
+       "base": 751
+      },
+      {
+       "x": 648,
+       "y": 759,
+       "l": 319,
+       "h": 42,
+       "base": 800
+      },
+      {
+       "x": 646,
+       "y": 808,
+       "l": 243,
+       "h": 41,
+       "base": 848
+      }
+     ],
+     "pas": 49,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 44,
+      "y": 962,
+      "l": 768,
+      "h": 93
+     },
+     "lignes": [
+      {
+       "x": 44,
+       "y": 962,
+       "l": 768,
+       "h": 45,
+       "base": 995
+      },
+      {
+       "x": 44,
+       "y": 1013,
+       "l": 370,
+       "h": 42,
+       "base": 1054
+      }
+     ],
+     "pas": 59,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn things with no obvious",
+      "payoff"
+     ],
+     "fr": "apprends des trucs [[qui servent à rien]]",
+     "texte": "учи неща [[без очевидна полза]]"
+    },
+    "T2": {
+     "en": [
+      "history, philosophy,",
+      "physics, economics,",
+      "languages, whatever",
+      "genuinely interests you"
+     ],
+     "fr": "histoire, philo, physique, éco, langues, tout ce qui te passionne vraiment",
+     "texte": "история, философия, физика, икономика, езици, всичко, което наистина те вълнува"
+    },
+    "T3": {
+     "en": [
+      "not every hour needs to",
+      "make money"
+     ],
+     "fr": "[[pas besoin de rentabiliser chaque heure]]",
+     "texte": "[[не всеки час трябва да носи пари]]"
+    },
+    "T4": {
+     "en": [
+      "broad knowledge gives your brain more ideas",
+      "to connect when you actually need to solve",
+      "something"
+     ],
+     "fr": "plus t'as de culture, plus ton cerveau a d'idées à relier le jour où tu dois vraiment régler un problème",
+     "texte": "какво замени скролването ми: разходки, книги и [[приложението Sophia]]. днес: защо Ренесансът започва в Италия"
+    },
+    "T5": {
+     "en": [
+      "also, it is just fun to be knowledgable!!"
+     ],
+     "fr": "et puis, [[la culture, c'est trop cool !!]]",
+     "texte": "и честно, [[много е забавно да знаеш неща!!]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture",
+    "I2": "sophia_appstore"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 69,
+      "y": 233,
+      "l": 759,
+      "h": 138
+     },
+     "lignes": [
+      {
+       "x": 69,
+       "y": 233,
+       "l": 759,
+       "h": 65,
+       "base": 295
+      },
+      {
+       "x": 69,
+       "y": 308,
+       "l": 171,
+       "h": 63,
+       "base": 370
+      }
+     ],
+     "pas": 75,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 569,
+      "y": 374,
+      "l": 402,
+      "h": 574
+     }
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 65,
+      "y": 480,
+      "l": 415,
+      "h": 184
+     },
+     "lignes": [
+      {
+       "x": 66,
+       "y": 480,
+       "l": 345,
+       "h": 40,
+       "base": 510
+      },
+      {
+       "x": 66,
+       "y": 528,
+       "l": 362,
+       "h": 40,
+       "base": 558
+      },
+      {
+       "x": 66,
+       "y": 576,
+       "l": 374,
+       "h": 40,
+       "base": 606
+      },
+      {
+       "x": 65,
+       "y": 624,
+       "l": 415,
+       "h": 40,
+       "base": 654
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T3",
+     "type": "texte",
+     "boite": {
+      "x": 62,
+      "y": 768,
+      "l": 435,
+      "h": 90
+     },
+     "lignes": [
+      {
+       "x": 62,
+       "y": 768,
+       "l": 435,
+       "h": 43,
+       "base": 809
+      },
+      {
+       "x": 62,
+       "y": 816,
+       "l": 234,
+       "h": 42,
+       "base": 857
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 66,
+      "y": 990,
+      "l": 823,
+      "h": 136
+     },
+     "lignes": [
+      {
+       "x": 68,
+       "y": 990,
+       "l": 821,
+       "h": 41,
+       "base": 1020
+      },
+      {
+       "x": 66,
+       "y": 1034,
+       "l": 785,
+       "h": 46,
+       "base": 1068
+      },
+      {
+       "x": 67,
+       "y": 1086,
+       "l": 188,
+       "h": 40,
+       "base": 1116
+      }
+     ],
+     "pas": 48,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 65,
+      "y": 1180,
+      "l": 691,
+      "h": 44
+     },
+     "lignes": [
+      {
+       "x": 65,
+       "y": 1180,
+       "l": 691,
+       "h": 44,
+       "base": 1223
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I2",
+     "type": "image",
+     "boite": {
+      "x": 58,
+      "y": 878,
+      "l": 290,
+      "h": 98
+     }
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "let yourself be bored"
+     ],
+     "fr": "accepte de t'[[ennuyer]]",
+     "texte": "позволи си да [[скучаеш]]"
+    },
+    "T2": {
+     "en": [
+      "every queue, walk and",
+      "bathroom break gets filled",
+      "with input now"
+     ],
+     "fr": "[[chaque]] file d'attente, balade, pause pipi : on remplit tout",
+     "texte": "[[всяка]] опашка, разходка и ходене до тоалетна вече ги пълним с нещо"
+    },
+    "T3": {
+     "en": [
+      "that sounds harmless, but",
+      "you're removing every",
+      "chance your attention has",
+      "to sit still"
+     ],
+     "fr": "ça a l'air de rien, mais ton attention n'a [[plus jamais l'occasion]] de se poser",
+     "texte": "звучи безобидно, но отнемаш на вниманието си [[всеки шанс]] да спре за малко"
+    },
+    "T4": {
+     "en": [
+      "spend 20–30 minutes a day with no podcast,",
+      "music, scrolling or second screen"
+     ],
+     "fr": "chaque jour, [[20-30 minutes]] sans podcast, musique, scroll ni deuxième écran",
+     "texte": "прекарвай [[20–30 минути]] на ден без подкаст, музика, скролване или втори екран"
+    },
+    "T5": {
+     "en": [
+      "listen to your thoughts"
+     ],
+     "fr": "[[écoute tes pensées]]",
+     "texte": "[[слушай мислите си]]"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "explain what you learn out loud"
+     ],
+     "fr": "explique ce que t'apprends [[à voix haute]]",
+     "texte": "обяснявай наученото [[на глас]]"
+    },
+    "T2": {
+     "en": [
+      "if you can't explain an idea",
+      "simply, you probably don't",
+      "understand it yet"
+     ],
+     "fr": "si tu sais pas expliquer une idée simplement, [[tu l'as pas encore comprise]]",
+     "texte": "ако не можеш да обясниш идея просто, явно [[още не я разбираш]]"
+    },
+    "T3": {
+     "en": [
+      "after reading or studying,",
+      "spend 5 minutes teaching it",
+      "from memory"
+     ],
+     "fr": "après avoir lu ou révisé, prends [[5 minutes]] pour tout réexpliquer de tête",
+     "texte": "след четене или учене отдели [[5 минути]] да го обясниш по памет"
+    },
+    "T4": {
+     "en": [
+      "the gaps become painfully",
+      "obvious very quickly"
+     ],
+     "fr": "les trous te sautent aux yeux direct, et ça pique",
+     "texte": "пропуските лъсват болезнено бързо"
+    },
+    "T5": {
+     "en": [
+      "it's also scientifically proven to be one of the best",
+      "ways to learn!"
+     ],
+     "fr": "et c'est prouvé : c'est une des meilleures façons d'apprendre !",
+     "texte": "и е научно доказано, че е един от най-добрите начини да учиш!"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write things down by hand"
+     ],
+     "fr": "note tout [[à la main]]",
+     "texte": "записвай нещата [[на ръка]]"
+    },
+    "T2": {
+     "en": [
+      "typing is faster, but that's not always better"
+     ],
+     "fr": "taper, c'est plus rapide, mais pas forcément [[mieux]]",
+     "texte": "на клавиатура е по-бързо, но не винаги е [[по-добре]]"
+    },
+    "T3": {
+     "en": [
+      "handwriting forces you to",
+      "slow down, compress",
+      "ideas, and actually process",
+      "what matters"
+     ],
+     "fr": "écrire à la main te force à [[ralentir]], à résumer et à vraiment capter ce qui compte",
+     "texte": "писането на ръка те кара да [[забавиш темпото]], да сбиеш идеите и да осмислиш важното"
+    },
+    "T4": {
+     "en": [
+      "use a notebook for",
+      "anything you genuinely",
+      "want to remember"
+     ],
+     "fr": "garde un [[carnet]] pour tout ce que tu veux vraiment retenir",
+     "texte": "ползвай [[тетрадка]] за всичко, което наистина искаш да запомниш"
+    }
+   },
+   "images": {
+    "I1": "garder"
+   }
+  }
+ }
+}

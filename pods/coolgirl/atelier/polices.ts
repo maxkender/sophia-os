@@ -20,6 +20,7 @@ export const POLICE = {
   titreGras: "CG Playfair Display Bold",
   texte: "CG Open Sans",
   legende: "CG Open Sans Bold",
+  legendeItalique: "CG Open Sans Bold Italic",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Inter-400.ttf"), POLICE.carte);
@@ -28,3 +29,5 @@ GlobalFonts.registerFromPath(join(DOSSIER, "PlayfairDisplay-400.ttf"), POLICE.ti
 GlobalFonts.registerFromPath(join(DOSSIER, "PlayfairDisplay-700.ttf"), POLICE.titreGras);
 GlobalFonts.registerFromPath(join(DOSSIER, "OpenSans-400.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "OpenSans-700.ttf"), POLICE.legende);
+// Open Sans Bold Italic (Fontsource 5.0.28, latin + latin-ext fusionnés) : ses catégories (« cultural hobbies »).
+GlobalFonts.registerFromPath(join(DOSSIER, "OpenSans-700i.ttf"), POLICE.legendeItalique);

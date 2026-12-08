@@ -17,7 +17,8 @@
   "sl": "navade, zaradi katerih ti ni nikoli dolgčas",
   "de": "gewohnheiten, mit denen dir nie langweilig wird",
   "sk": "zvyky, vďaka ktorým sa nikdy nenudíš",
-  "sv": "vanor som gör att du aldrig blir uttråkad"
+  "sv": "vanor som gör att du aldrig blir uttråkad",
+  "hu": "szokások, amikkel lehetetlen unalmasnak lenned"
  },
  "legendes": {
   "en": "curiosity is a habit, not a personality trait. pick one for this week <3 #girlblogger #selfimprovement #learning #curiosity #booktok",
@@ -30,7 +31,8 @@
   "sl": "radovednost je navada, ne osebnostna lastnost. izberi eno za ta teden <3 #girlblogger #osebnirazvoj #učenje #radovednost #booktok",
   "de": "neugier ist eine gewohnheit, keine charaktereigenschaft. such dir eine für diese woche aus <3 #girlblogger #selbstverbesserung #lernen #neugier #booktokdeutschland",
   "sk": "zvedavosť je zvyk, nie povahová črta. vyber si jeden na tento týždeň <3 #girlblogger #osobnyrozvoj #ucenie #zvedavost #booktok",
-  "sv": "nyfikenhet är en vana, inte ett personlighetsdrag. välj en för den här veckan <3 #girlblogger #självutveckling #lärande #nyfikenhet #booktoksverige"
+  "sv": "nyfikenhet är en vana, inte ett personlighetsdrag. välj en för den här veckan <3 #girlblogger #självutveckling #lärande #nyfikenhet #booktoksverige",
+  "hu": "a kíváncsiság szokás, nem személyiségjegy. válassz egyet erre a hétre <3 #girlblogger #önfejlesztés #tanulás #kíváncsiság #booktok"
  },
  "musique": {
   "titre": "use your inner eyes x i was all over her",
@@ -111,6 +113,9 @@
    },
    "sv": {
     "titre": "vanor som gör att du\naldrig blir uttråkad"
+   },
+   "hu": {
+    "titre": "szokások, amikkel\nlehetetlen\nunalmasnak lenned"
    }
   },
   {
@@ -203,6 +208,13 @@
     "paragraphes": [
      "En gång i månaden, gå ensam till ett museum och stanna framför EN enda tavla i tio hela minuter. du börjar se händerna, ljuset, ansiktet som tittar bort.",
      "Du går därifrån med en historia i stället för femtio suddiga bilder. det är den alla frågar om"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy múzeum, egyedül",
+    "paragraphes": [
+     "Havonta egyszer menj el egyedül egy múzeumba, és maradj EGY festmény előtt tíz egész percig. elkezded látni a kezeket, a fényt, az egy elforduló arcot.",
+     "Egy történettel jössz ki ötven elmosódott fotó helyett. erről kérdeznek majd"
     ]
    }
   },
@@ -297,6 +309,13 @@
      "Varje gång du inte vet vad något heter, slå upp det. trädet på din gata, den där blå nyansen, stilen på huset du går förbi varje dag.",
      "Världen blir mer detaljerad. och dina meningar också"
     ]
+   },
+   "hu": {
+    "titre": "2. a dolgok nevei",
+    "paragraphes": [
+     "Valahányszor nem tudod, minek hívnak valamit, nézz utána. a fa az utcádon, az a kékárnyalat, az épület stílusa, amely mellett minden nap elmész.",
+     "A világ részletesebb lesz. és a mondataid is"
+    ]
    }
   },
   {
@@ -382,6 +401,13 @@
     "paragraphes": [
      "Jag gör en kort lektion på Sophia varje kväll i stället för att scrolla. historia, filosofi eller naturvetenskap, skriven av riktiga professorer, med ett litet quiz efteråt.",
      "Tio minuter, och nästa dag har jag alltid något nytt att berätta"
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke lefekvés előtt",
+    "paragraphes": [
+     "Minden este görgetés helyett csinálok egy rövid leckét a Sophia appban. történelem, filozófia vagy tudomány, valódi professzoroktól, a végén egy kis kvízzel.",
+     "Tíz perc, és másnap mindig van valami új, amit szóba hozhatok"
     ]
    }
   },
@@ -479,6 +505,13 @@
      "Skriv ner varje fråga som dyker upp i huvudet. varför gäspar vi, vem bestämde alfabetets ordning, vad finns under havsbotten.",
      "På söndag, svara på en. i december har du en hel bok med din egen nyfikenhet"
     ]
+   },
+   "hu": {
+    "titre": "4. egy kérdésfüzet",
+    "paragraphes": [
+     "Írj le minden kérdést, ami eszedbe jut. miért ásítunk, ki döntötte el az ábécé sorrendjét, mi van az óceán feneke alatt.",
+     "Vasárnap válaszolj meg egyet. decemberre egy egész könyved lesz a saját kíváncsiságodból"
+    ]
    }
   },
   {
@@ -572,6 +605,13 @@
      "Fråga din mormor vad hennes första jobb var, eller hur staden såg ut när hon var i din ålder. folk älskar när man frågar på riktigt.",
      "Det är historia du inte hittar någon annanstans, berättad av någon som var där"
     ]
+   },
+   "hu": {
+    "titre": "5. kérdezd az idősebbeket",
+    "paragraphes": [
+     "Kérdezd meg a nagymamádat, mi volt az első munkája, vagy milyen volt a város, amikor annyi idős volt, mint te. az emberek szeretik, ha rendesen kérdezik őket.",
+     "Olyan történelem, amit sehol máshol nem találsz, olyantól, aki ott volt"
+    ]
    }
   },
   {
@@ -635,6 +675,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

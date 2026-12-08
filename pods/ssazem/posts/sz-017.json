@@ -10,13 +10,21 @@
   "en": "break patterns, that no longer support you.",
   "sr": "prekini obrasce koji te više ne podržavaju.",
   "el": "σπάσε μοτίβα που δεν σε στηρίζουν πια.",
-  "it": "rompi gli schemi che non ti sostengono più."
+  "it": "rompi gli schemi che non ti sostengono più.",
+  "de": "brich mit mustern, die dich nicht mehr tragen.",
+  "hu": "törj meg mintákat, amik már nem támogatnak.",
+  "tr": "artık seni desteklemeyen kalıpları kır.",
+  "ro": "rupe tiparele care nu te mai susțin."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-chien-rocher.jpg": "https://www.pinterest.com/pin/e1_AfqPShyhUIRKXZIGcqmMtPUCOBo525GWH-gvomPoCuqBIY_gfplJ/",
   "images/pinterest/pin-marcheur-sapins.jpg": "https://www.pinterest.com/pin/e1_AfqPShzRDIvmCmEyIGU2ZL1heAxkluYijznGDLaBp-WcQUUl5uZk/"
  },
- "notes": "Remake de « break patterns, that no longer supports you. » (25,2 k vues, 11/09 ; son autre gabarit, carrés de couleur) : ses phrases 1 (« supports » corrigé), 2, 3 et 5, dans sa mise en page carrée habituelle. Ses photos (un personnage, des inconnus, un chien et une vache sous des carrés de couleur) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (4) à la place de sa phrase 4 (« the only way to thug it out, is to thug it through. ») : cta B. Livré en en, sr, el, it (langues à livrer du 05/12).",
+ "notes": "Remake de « break patterns, that no longer supports you. » (25,2 k vues, 11/09 ; son autre gabarit, carrés de couleur) : ses phrases 1 (« supports » corrigé), 2, 3 et 5, dans sa mise en page carrée habituelle. Ses photos (un personnage, des inconnus, un chien et une vache sous des carrés de couleur) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (4) à la place de sa phrase 4 (« the only way to thug it out, is to thug it through. ») : cta B. Livré en en, sr, el, it (langues à livrer du 05/12). Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "rompi\ngli schemi",
     "droite": "che non ti\nsostengono più."
+   },
+   "de": {
+    "gauche": "brich mit\nmustern,",
+    "droite": "die dich nicht\nmehr tragen."
+   },
+   "hu": {
+    "gauche": "törj meg\nmintákat,",
+    "droite": "amik már nem\ntámogatnak."
+   },
+   "tr": {
+    "gauche": "artık seni\ndesteklemeyen",
+    "droite": "kalıpları\nkır."
+   },
+   "ro": {
+    "gauche": "rupe\ntiparele",
+    "droite": "care nu te mai\nsusțin."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "non toccare\nmai niente",
     "droite": "con metà\ndel cuore."
+   },
+   "de": {
+    "gauche": "berühre nie\netwas",
+    "droite": "mit halbem\nherzen."
+   },
+   "hu": {
+    "gauche": "soha ne érints\nsemmit",
+    "droite": "fél\nszívvel."
+   },
+   "tr": {
+    "gauche": "hiçbir şeye\nyarım kalple",
+    "droite": "dokunma."
+   },
+   "ro": {
+    "gauche": "nu atinge\nniciodată nimic",
+    "droite": "cu jumătate\nde inimă."
    }
   },
   {
@@ -107,6 +147,22 @@
    "it": {
     "gauche": "sei più\ndei giorni\npiù duri",
     "droite": "che hai\nsuperato."
+   },
+   "de": {
+    "gauche": "du bist mehr\nals die härtesten\ntage,",
+    "droite": "die du\nüberstanden hast."
+   },
+   "hu": {
+    "gauche": "több vagy\na legnehezebb\nnapoknál,",
+    "droite": "amiket\ntúléltél."
+   },
+   "tr": {
+    "gauche": "atlattığın\nen zor\ngünlerden",
+    "droite": "daha\nfazlasısın."
+   },
+   "ro": {
+    "gauche": "ești mai mult\ndecât cele mai\ngrele zile",
+    "droite": "pe care\nle-ai trecut."
    }
   },
   {
@@ -133,6 +189,22 @@
    "it": {
     "gauche": "non scrollo più,\nora imparo\nsu Sophia,",
     "droite": "la mia mente\nè più tranquilla."
+   },
+   "de": {
+    "gauche": "statt zu scrollen\nlerne ich jetzt\nauf Sophia,",
+    "droite": "mein kopf ist\nruhiger geworden."
+   },
+   "hu": {
+    "gauche": "nem görgetek,\ntanulok a Sophia\nalkalmazásban,",
+    "droite": "a fejem\nlecsendesedett."
+   },
+   "tr": {
+    "gauche": "kaydırmayı bıraktım,\nSophia'da\nöğrenmeye başladım,",
+    "droite": "zihnim\nsakinleşti."
+   },
+   "ro": {
+    "gauche": "nu mai dau scroll,\nînvăț\npe Sophia,",
+    "droite": "mintea mea\ns-a liniștit."
    }
   },
   {
@@ -159,6 +231,22 @@
    "it": {
     "gauche": "stai andando\nmeglio",
     "droite": "di quanto\npensi."
+   },
+   "de": {
+    "gauche": "es geht dir\nbesser,",
+    "droite": "als du\ndenkst."
+   },
+   "hu": {
+    "gauche": "jobban\ncsinálod,",
+    "droite": "mint\ngondolod."
+   },
+   "tr": {
+    "gauche": "düşündüğünden",
+    "droite": "daha iyi\ngidiyorsun."
+   },
+   "ro": {
+    "gauche": "îți merge\nmai bine",
+    "droite": "decât\ncrezi."
    }
   }
  ]

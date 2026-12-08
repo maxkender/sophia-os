@@ -118,6 +118,8 @@ Deno.test("chaque langue a son corps, son bouton et les 3 lignes ; aucun mot int
         assert(!ligne.includes("{handle}"), `${l} ${e}`);
       }
       if (e === "connexion") assert(ligne.includes("vik-studios-creators.com"), `${l} : domaine de l'email`);
+      // 08/12 : une seule phrase, sans deux-points (le corps en a déjà un juste avant {{2}}).
+      if (e === "premier_post") assert(!ligne.includes(":"), `${l} : deux-points dans la ligne du premier post`);
     }
     assertEquals(motsInterdits(t.corps), [], l);
     assertEquals(motsInterdits(t.bouton), [], l);

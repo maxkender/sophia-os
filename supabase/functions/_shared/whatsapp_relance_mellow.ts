@@ -106,7 +106,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "log in to your dashboard with the email we sent you (vik-studios-creators.com)",
       tiktok_warmup: "create your TikTok account with the exact name @{handle}, then click \"Start warmup\" on your dashboard",
-      premier_post: "post your first slideshow: download it from your dashboard, post it on TikTok, then paste the link on your dashboard",
+      premier_post: "download your first slideshow from your dashboard, post it on TikTok, then paste the link on your dashboard",
     },
   },
   hu: {
@@ -116,7 +116,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "lépj be az irányítópultodba azzal az e-maillel, amit küldtünk neked (vik-studios-creators.com)",
       tiktok_warmup: "hozd létre a TikTok-fiókodat pontosan ezzel a névvel: @{handle}, majd kattints a \"Start warmup\" gombra az irányítópultodon",
-      premier_post: "posztold az első slideshow-dat: töltsd le az irányítópultodról, tedd ki TikTokra, majd illeszd be a linket az irányítópultodon",
+      premier_post: "töltsd le az első slideshow-dat az irányítópultodról, tedd ki TikTokra, majd illeszd be a linket az irányítópultodon",
     },
   },
   sr: {
@@ -126,7 +126,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "prijavi se na svoj dashboard preko mejla koji smo ti poslali (vik-studios-creators.com)",
       tiktok_warmup: "napravi TikTok nalog sa tačno ovim imenom: @{handle}, pa klikni na \"Start warmup\" na svom dashboardu",
-      premier_post: "objavi svoj prvi slideshow: preuzmi ga sa dashboarda, objavi ga na TikToku, pa nalepi link na svoj dashboard",
+      premier_post: "preuzmi svoj prvi slideshow sa dashboarda, objavi ga na TikToku, pa nalepi link na svoj dashboard",
     },
   },
   fi: {
@@ -136,7 +136,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "kirjaudu hallintapaneeliisi sähköpostilla, jonka lähetimme sinulle (vik-studios-creators.com)",
       tiktok_warmup: "luo TikTok-tili täsmälleen nimellä @{handle} ja klikkaa sitten \"Start warmup\" hallintapaneelissasi",
-      premier_post: "julkaise ensimmäinen diaesityksesi: lataa se hallintapaneelista, julkaise se TikTokissa ja liitä sitten linkki hallintapaneeliisi",
+      premier_post: "lataa ensimmäinen diaesityksesi hallintapaneelista, julkaise se TikTokissa ja liitä sitten linkki hallintapaneeliisi",
     },
   },
   hr: {
@@ -146,7 +146,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "prijavi se na svoj dashboard putem e-maila koji smo ti poslali (vik-studios-creators.com)",
       tiktok_warmup: "napravi TikTok račun s točno ovim imenom: @{handle}, zatim klikni na \"Start warmup\" na svom dashboardu",
-      premier_post: "objavi svoj prvi slideshow: preuzmi ga s dashboarda, objavi ga na TikToku, zatim zalijepi link na svoj dashboard",
+      premier_post: "preuzmi svoj prvi slideshow s dashboarda, objavi ga na TikToku, zatim zalijepi link na svoj dashboard",
     },
   },
   lt: {
@@ -156,7 +156,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "prisijunk prie savo skydelio per el. laišką, kurį tau atsiuntėme (vik-studios-creators.com)",
       tiktok_warmup: "susikurk TikTok paskyrą tiksliai tokiu vardu: @{handle}, tada savo skydelyje spustelėk \"Start warmup\"",
-      premier_post: "paskelbk savo pirmąjį skaidrių įrašą: atsisiųsk jį iš skydelio, paskelbk jį TikTok, tada įklijuok nuorodą savo skydelyje",
+      premier_post: "atsisiųsk savo pirmąjį skaidrių įrašą iš skydelio, paskelbk jį TikTok, tada įklijuok nuorodą savo skydelyje",
     },
   },
   pl: {
@@ -166,7 +166,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "zaloguj się do swojego panelu, korzystając z e-maila, który Ci wysłaliśmy (vik-studios-creators.com)",
       tiktok_warmup: "załóż konto na TikToku dokładnie o nazwie @{handle}, a potem kliknij \"Start warmup\" w swoim panelu",
-      premier_post: "opublikuj swój pierwszy slideshow: pobierz go z panelu, wrzuć na TikToka, a potem wklej link w swoim panelu",
+      premier_post: "pobierz swój pierwszy slideshow z panelu, wrzuć go na TikToka, a potem wklej link w swoim panelu",
     },
   },
   es: {
@@ -176,7 +176,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "inicia sesión en tu panel con el correo que te enviamos (vik-studios-creators.com)",
       tiktok_warmup: "crea tu cuenta de TikTok con el nombre exacto @{handle} y luego haz clic en \"Start warmup\" en tu panel",
-      premier_post: "publica tu primer slideshow: descárgalo desde tu panel, publícalo en TikTok y luego pega el enlace en tu panel",
+      premier_post: "descarga tu primer slideshow desde tu panel, publícalo en TikTok y luego pega el enlace en tu panel",
     },
   },
   it: {
@@ -186,7 +186,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "accedi alla tua dashboard con l'email che ti abbiamo inviato (vik-studios-creators.com)",
       tiktok_warmup: "crea il tuo account TikTok con esattamente il nome @{handle}, poi clicca su \"Start warmup\" nella tua dashboard",
-      premier_post: "pubblica il tuo primo slideshow: scaricalo dalla tua dashboard, pubblicalo su TikTok, poi incolla il link nella tua dashboard",
+      premier_post: "scarica il tuo primo slideshow dalla tua dashboard, pubblicalo su TikTok, poi incolla il link nella tua dashboard",
     },
   },
   sk: {
@@ -196,7 +196,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "prihlás sa do svojho dashboardu cez e-mail, ktorý sme ti poslali (vik-studios-creators.com)",
       tiktok_warmup: "vytvor si účet na TikToku presne s menom @{handle} a potom klikni na \"Start warmup\" vo svojom dashboarde",
-      premier_post: "zverejni svoj prvý slideshow: stiahni si ho z dashboardu, zverejni ho na TikToku a potom vlož odkaz do svojho dashboardu",
+      premier_post: "stiahni si svoj prvý slideshow z dashboardu, zverejni ho na TikToku a potom vlož odkaz do svojho dashboardu",
     },
   },
   pt_BR: {
@@ -206,7 +206,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "entre no seu painel com o e-mail que te enviamos (vik-studios-creators.com)",
       tiktok_warmup: "crie sua conta no TikTok com o nome exato @{handle} e depois clique em \"Start warmup\" no seu painel",
-      premier_post: "poste seu primeiro slideshow: baixe no seu painel, poste no TikTok e depois cole o link no seu painel",
+      premier_post: "baixe seu primeiro slideshow no seu painel, poste no TikTok e depois cole o link no seu painel",
     },
   },
   ro: {
@@ -216,7 +216,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "conectează-te la dashboardul tău cu emailul pe care ți l-am trimis (vik-studios-creators.com)",
       tiktok_warmup: "creează-ți contul de TikTok exact cu numele @{handle}, apoi apasă pe \"Start warmup\" în dashboardul tău",
-      premier_post: "postează primul tău slideshow: descarcă-l din dashboard, postează-l pe TikTok, apoi lipește linkul în dashboardul tău",
+      premier_post: "descarcă primul tău slideshow din dashboard, postează-l pe TikTok, apoi lipește linkul în dashboardul tău",
     },
   },
   lv: {
@@ -226,7 +226,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "pieslēdzies savam panelim ar e-pastu, ko mēs tev nosūtījām (vik-studios-creators.com)",
       tiktok_warmup: "izveido TikTok kontu tieši ar nosaukumu @{handle}, tad savā panelī noklikšķini uz \"Start warmup\"",
-      premier_post: "publicē savu pirmo slaidrādi: lejupielādē to no paneļa, publicē to TikTok, tad ielīmē saiti savā panelī",
+      premier_post: "lejupielādē savu pirmo slaidrādi no paneļa, publicē to TikTok, tad ielīmē saiti savā panelī",
     },
   },
   tr: {
@@ -236,7 +236,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "sana gönderdiğimiz e-postayla panelinde oturum aç (vik-studios-creators.com)",
       tiktok_warmup: "tam olarak @{handle} adıyla TikTok hesabını oluştur, sonra panelinde \"Start warmup\" butonuna tıkla",
-      premier_post: "ilk slayt gösterini paylaş: panelinden indir, TikTok'ta paylaş, sonra linki paneline yapıştır",
+      premier_post: "ilk slayt gösterini panelinden indir, TikTok'ta paylaş, sonra linki paneline yapıştır",
     },
   },
   fr: {
@@ -246,7 +246,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "connecte-toi à ton dashboard avec l'email qu'on t'a envoyé (vik-studios-creators.com)",
       tiktok_warmup: "crée ton compte TikTok avec exactement le nom @{handle}, puis clique sur \"Start warmup\" sur ton dashboard",
-      premier_post: "poste ton premier slideshow : télécharge-le depuis ton dashboard, publie-le sur TikTok, puis colle le lien sur ton dashboard",
+      premier_post: "télécharge ton premier slideshow depuis ton dashboard, publie-le sur TikTok, puis colle le lien sur ton dashboard",
     },
   },
   cs: {
@@ -256,7 +256,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "přihlas se do svého dashboardu přes e-mail, který jsme ti poslali (vik-studios-creators.com)",
       tiktok_warmup: "vytvoř si účet na TikToku přesně se jménem @{handle} a pak klikni na \"Start warmup\" ve svém dashboardu",
-      premier_post: "zveřejni svůj první slideshow: stáhni si ho z dashboardu, zveřejni ho na TikToku a pak vlož odkaz do svého dashboardu",
+      premier_post: "stáhni si svůj první slideshow z dashboardu, zveřejni ho na TikToku a pak vlož odkaz do svého dashboardu",
     },
   },
   el: {
@@ -266,7 +266,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "συνδέσου στο dashboard σου με το email που σου στείλαμε (vik-studios-creators.com)",
       tiktok_warmup: "φτιάξε τον λογαριασμό σου στο TikTok με ακριβώς το όνομα @{handle} και μετά πάτα \"Start warmup\" στο dashboard σου",
-      premier_post: "ανέβασε το πρώτο σου slideshow: κατέβασέ το από το dashboard σου, ανέβασέ το στο TikTok και μετά επικόλλησε το link στο dashboard σου",
+      premier_post: "κατέβασε το πρώτο σου slideshow από το dashboard σου, ανέβασέ το στο TikTok και μετά επικόλλησε το link στο dashboard σου",
     },
   },
   bg: {
@@ -276,7 +276,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "влез в таблото си с имейла, който ти изпратихме (vik-studios-creators.com)",
       tiktok_warmup: "създай профила си в TikTok точно с името @{handle}, след това натисни \"Start warmup\" в таблото си",
-      premier_post: "публикувай първото си слайдшоу: изтегли го от таблото си, публикувай го в TikTok, след това постави линка в таблото си",
+      premier_post: "изтегли първото си слайдшоу от таблото си, публикувай го в TikTok, след това постави линка в таблото си",
     },
   },
   de: {
@@ -286,7 +286,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "melde dich in deinem Dashboard mit der E-Mail an, die wir dir geschickt haben (vik-studios-creators.com)",
       tiktok_warmup: "erstelle dein TikTok-Konto mit genau dem Namen @{handle} und klicke dann in deinem Dashboard auf \"Start warmup\"",
-      premier_post: "poste deine erste Slideshow: lade sie in deinem Dashboard herunter, poste sie auf TikTok und füge dann den Link in deinem Dashboard ein",
+      premier_post: "lade deine erste Slideshow in deinem Dashboard herunter, poste sie auf TikTok und füge dann den Link in deinem Dashboard ein",
     },
   },
   nb: {
@@ -296,7 +296,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "logg inn på dashbordet ditt med e-posten vi sendte deg (vik-studios-creators.com)",
       tiktok_warmup: "lag TikTok-kontoen din med nøyaktig navnet @{handle}, og klikk deretter på \"Start warmup\" på dashbordet ditt",
-      premier_post: "post din første lysbildeserie: last den ned fra dashbordet ditt, post den på TikTok, og lim deretter inn lenken på dashbordet ditt",
+      premier_post: "last ned din første lysbildeserie fra dashbordet ditt, post den på TikTok, og lim deretter inn lenken på dashbordet ditt",
     },
   },
   ru: {
@@ -306,7 +306,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "войди в личный кабинет через письмо, которое мы тебе отправили (vik-studios-creators.com)",
       tiktok_warmup: "создай аккаунт в TikTok точно с именем @{handle}, затем нажми \"Start warmup\" в личном кабинете",
-      premier_post: "опубликуй своё первое слайд-шоу: скачай его в личном кабинете, опубликуй в TikTok, затем вставь ссылку в личном кабинете",
+      premier_post: "скачай своё первое слайд-шоу в личном кабинете, опубликуй его в TikTok, затем вставь ссылку в личном кабинете",
     },
   },
   nl: {
@@ -316,7 +316,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "log in op je dashboard met de e-mail die we je hebben gestuurd (vik-studios-creators.com)",
       tiktok_warmup: "maak je TikTok-account aan met precies de naam @{handle} en klik daarna op \"Start warmup\" in je dashboard",
-      premier_post: "post je eerste slideshow: download hem van je dashboard, post hem op TikTok en plak daarna de link in je dashboard",
+      premier_post: "download je eerste slideshow van je dashboard, post hem op TikTok en plak daarna de link in je dashboard",
     },
   },
   da: {
@@ -326,7 +326,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "log ind på dit dashboard med den e-mail, vi har sendt dig (vik-studios-creators.com)",
       tiktok_warmup: "opret din TikTok-konto med præcis navnet @{handle}, og klik derefter på \"Start warmup\" på dit dashboard",
-      premier_post: "post dit første slideshow: download det fra dit dashboard, post det på TikTok, og indsæt derefter linket på dit dashboard",
+      premier_post: "download dit første slideshow fra dit dashboard, post det på TikTok, og indsæt derefter linket på dit dashboard",
     },
   },
   sv: {
@@ -336,7 +336,7 @@ export const TEXTES_MELLOW: Record<LangueMellow, TexteMellow> = {
     lignes: {
       connexion: "logga in på din dashboard med mejlet vi skickade till dig (vik-studios-creators.com)",
       tiktok_warmup: "skapa ditt TikTok-konto med exakt namnet @{handle} och klicka sedan på \"Start warmup\" på din dashboard",
-      premier_post: "posta ditt första bildspel: ladda ner det från din dashboard, posta det på TikTok och klistra sedan in länken på din dashboard",
+      premier_post: "ladda ner ditt första bildspel från din dashboard, posta det på TikTok och klistra sedan in länken på din dashboard",
     },
   },
 };

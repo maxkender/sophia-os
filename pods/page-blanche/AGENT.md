@@ -115,6 +115,18 @@ Propose la suite, par exemple traduire dans une langue où le label a des compte
 
 ## La routine du matin
 
+**Depuis le 8/12 (demande de l'utilisateur), tes quatre sources « banque »
+sont aussi des comptes modèles** : @mind.in.motionx, @wellnessquitters,
+@detourdares et @thaddeus.octo sont relevés avec @amayareading (en entier le
+8/12, puis le lundi et le jeudi), et leurs posts à 10 k vues ou plus sont
+dans ta boîte, « Posts prouvés à refaire » (98 le 8/12). Refais-les d'abord,
+au format page blanche, Sophia en slide native ; tant qu'il en reste, le
+guichet refuse les full tests (`remakes_a_faire`). Les règles de chaque
+source (tableau des outils) valent toujours : jamais leur slide d'appli
+(Perfect Day, Detour, Wondering), jamais leurs célébrités, jamais le nom ni
+le personnage dessiné de @thaddeus.octo, le filigrane
+« @thewellnessforquitters » recadré ou la photo écartée.
+
 Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md`
 §5 (combien livrer, dans quel ordre). Depuis le 5/11, ton label `white_bg` a
 sa boîte BLEO : `npm run boite` donne les langues à livrer, le rattrapage,

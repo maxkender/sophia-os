@@ -51,7 +51,7 @@
 import { ErreurMellow, peutEtreAdresseConnue } from "../_shared/mellow_api.ts";
 import { emailRefuseParMellow } from "../_shared/mellow_bot.ts";
 import {
-  controleSolde, deviseSolde, deviseSoldeLue, filtrerAuto, type LigneTache, lirePosteurs, payerLignes, rapprocher, type TacheMellow,
+  bonusPayableAuto, controleSolde, deviseSolde, deviseSoldeLue, filtrerAuto, type LigneTache, lirePosteurs, payerLignes, rapprocher, type TacheMellow,
   trierLignes,
 } from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow, testerRenouvellement } from "../_shared/mellow_api.ts";
@@ -162,7 +162,7 @@ async function lignesAuto(lignes: LigneLot[]): Promise<LigneLot[]> {
   for (let i = 0; i < ids.length; i += 200) {
     const { data, error } = await supabase.from("bonus").select("id, statut, paye_at").in("id", ids.slice(i, i + 200));
     if (error) throw new Error(error.message);
-    for (const b of data ?? []) if (b.statut === "a_payer" && !b.paye_at) bonusValides.add(b.id);
+    for (const b of data ?? []) if (bonusPayableAuto(b)) bonusValides.add(b.id);
   }
   return filtrerAuto(lignes, lancees, bonusValides);
 }

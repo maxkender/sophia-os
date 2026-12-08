@@ -8,6 +8,7 @@
  * y a 3 à 10 jours) contre celle des 7 jours d'avant. Avec les vues du jour, tout label serait « en baisse » : un
  * post d'hier n'a pas fini de monter.
  */
+import { estLabelNeuf } from "@/features/moteur/multiapp/angles";
 import { supabase } from "@/lib/supabase/client";
 
 export const FENETRE_JOURS = 30;
@@ -55,10 +56,18 @@ export interface CarteLabel {
   meilleure: number | null;
   comptes: number;
   forme: Forme;
-  /** 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). */
+  /**
+   * 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). 1021 : sans post en 30 jours,
+   * une image de la bibliothèque du label (1re slide d'un de ses contenus, sinon une image de sa banque).
+   */
   couverture: string | null;
   couvertureLangue: string | null;
+  /** D'où vient la couverture : un post des 30 jours, un contenu de la bibliothèque, ou la banque d'images. */
+  couvertureSource: SourceCouverture | null;
 }
+
+export type SourceCouverture = "post" | "bibliotheque" | "banque";
+const SOURCES_COUVERTURE: readonly SourceCouverture[] = ["post", "bibliotheque", "banque"];
 
 export interface JourLabel {
   /** AAAA-MM-JJ, jour de publication (heure de Paris). */
@@ -116,6 +125,16 @@ function versForme(recente: unknown, nRecente: unknown, avant: unknown, nAvant: 
   return { recente: nombreOuNul(recente), nRecente: nombre(nRecente), avant: nombreOuNul(avant), nAvant: nombre(nAvant) };
 }
 
+/**
+ * 08/12 (Max : « met une couleur inactif » plutôt que supprimer) : un label abandonné, sans post sur 30 jours ni
+ * compte actif, et plus neuf (un label créé il y a moins de 7 jours n'a pas encore eu le temps de poster). On ne le
+ * supprime pas : la grille le grise et le range à la fin. Sans carte (pas encore lue), on ne dit rien.
+ */
+export function estLabelInactif(carte: CarteLabel | undefined, createdAt: string | null | undefined, maintenant: number = Date.now()): boolean {
+  if (!carte || carte.posts > 0 || carte.comptes > 0) return false;
+  return !estLabelNeuf(createdAt, maintenant) && Number.isFinite(Date.parse(createdAt ?? ""));
+}
+
 export function versCartes(brut: unknown): Map<string, CarteLabel> {
   const cartes = new Map<string, CarteLabel>();
   for (const l of liste(brut)) {
@@ -132,6 +151,7 @@ export function versCartes(brut: unknown): Map<string, CarteLabel> {
       forme: versForme(l.forme_recente, l.forme_n_recente, l.forme_avant, l.forme_n_avant),
       couverture: texte(l.couverture),
       couvertureLangue: texte(l.couverture_langue),
+      couvertureSource: SOURCES_COUVERTURE.find((x) => x === l.couverture_source) ?? (texte(l.couverture) ? "post" : null),
     });
   }
   return cartes;

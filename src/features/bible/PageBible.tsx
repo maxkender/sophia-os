@@ -32,7 +32,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-import { lireLabelsCentPodz, lireModelesPodz } from "./api";
+import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
 import { DialogueImportPost } from "./DialogueImportPost";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
@@ -235,7 +235,9 @@ export function PageBible() {
         const [r] = await lancerBatch([{ id: c.id, langue: c.langue ?? "", podz_seulement: true }]);
         void qc.invalidateQueries({ queryKey: ["pods"] });
         if (r?.statut !== "modele") throw new Error(`@${c.handle} : pas ajouté au podz (${r?.raison ?? "erreur"})`);
-        setInfo(`@${c.handle} est maintenant un compte modèle du podz « ${r.pod_nom ?? pod.nom} ». Rien n'est importé ; ses posts qui ont marché entrent dans la liste du podz au prochain relevé (lundi et jeudi).`);
+        // 1020 : la base a mis le compte dans la file des relevés ; on le lance sans attendre le cron.
+        void lancerRelevesModeles();
+        setInfo(`@${c.handle} est maintenant un compte modèle du podz « ${r.pod_nom ?? pod.nom} ». Rien n'est importé ; ses posts qui ont marché entrent dans la liste du podz dans quelques minutes (relevé lancé).`);
       });
       return;
     }

@@ -8,6 +8,7 @@ import {
   classerCompte,
   classerReponse,
   classerReponseMots,
+  dejaRecree,
   type EntreeVendredi,
   estSamedi18h,
   lireRentabilite,
@@ -267,6 +268,28 @@ Deno.test("rentabilité : sous le seuil, sans viral, 3 semaines ou plus → recr
   // Le résumé dit qu'ils attendent Max.
   const t = texteResume([{ handle: "x", categorie: r.categorie, decision_finale: r.decision, executable: true, drapeaux: r.drapeaux, decision_max: null }], LUNDI);
   assert(t.includes("💸 Pas rentables : 1 (0 à recréer, 1 au kill), 1 sans ta décision"), t);
+});
+
+Deno.test("doubles (08/12) : une recréation par compte, pas par posteur", () => {
+  const opts = { lundi: LUNDI, rentabilite: RENTAB };
+  // Le posteur a déjà eu une recréation sur son autre compte : celui-ci n'est pas recréé, il a droit à la sienne.
+  const autre = classerCompte(cher({ recreations: 1, compte_recree: false }), null, opts);
+  assertEquals([autre.categorie, autre.decision], ["rentabilite", "recreate"]);
+  // Ce compte est lui-même né d'une recréation : kill.
+  const recree = classerCompte(cher({ recreations: 1, compte_recree: true }), null, opts);
+  assertEquals([recree.categorie, recree.decision], ["rentabilite", "kill_pay"]);
+  assert(recree.drapeaux.includes("deja_recree"));
+  // Ancien cache sans le champ : la règle d'avant (le posteur a déjà eu une recréation).
+  assertEquals(classerCompte(cher({ recreations: 1 }), null, opts).decision, "kill_pay");
+  assertEquals(dejaRecree({ recreations: 0, compte_recree: true }), true);
+  // Pareil pour le shadowban récent d'un posteur fidèle.
+  const derniers = posts(
+    ["2026-12-04", "2026-12-03", "2026-12-03", "2026-12-02", "2026-12-02", "2026-12-01", "2026-11-27", "2026-11-26"],
+    [20, 30, 15, 50, 40, 25, 400, 350],
+  );
+  const sb = entree({ derniers, semaines_postees: 3, med28: 200, max28: 600, recreations: 1, compte_recree: false });
+  assertEquals(classerCompte(sb, null, { lundi: LUNDI }).decision, "recreate");
+  assertEquals(classerCompte({ ...sb, compte_recree: true }, null, { lundi: LUNDI }).decision !== "recreate", true);
 });
 
 Deno.test("rentabilité : on garde si rentable, viral, trop jeune, autre appli, chiffre manquant ou règle éteinte", () => {

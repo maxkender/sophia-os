@@ -1,266 +1,286 @@
 {
-  "id": "md-024",
-  "source": {
-    "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
-    "vues": 36900,
-    "publie_le": "2026-10-29",
-    "accroche": "Paintings That Devour My Soul"
+ "id": "md-024",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings That Stopped Me In My Tracks",
+  "el": "Πίνακες που με πάγωσαν",
+  "es-419": "Pinturas que me dejaron paralizada",
+  "it": "Quadri che mi hanno fermata di colpo",
+  "fr": "Les tableaux qui m'ont arrêtée net",
+  "hu": "Festmények, amelyek előtt megtorpantam",
+  "sr": "Slike koje su me zaustavile u mestu",
+  "hr": "Slike koje su me zaustavile u mjestu",
+  "lv": "Gleznas, kas lika man sastingt",
+  "ro": "Tablouri care m-au oprit în loc",
+  "pt-BR": "Pinturas que me fizeram parar na hora"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #franshals #memling #museum",
+  "el": "#ιστορίατηςτέχνης #ζωγραφική #franshals #memling #μουσείο",
+  "es-419": "#historiadelarte #pintura #franshals #memling #museo",
+  "it": "#storiadellarte #pittura #franshals #memling #museo",
+  "fr": "#histoiredelart #peinture #franshals #memling #musée",
+  "hu": "#művészettörténet #festészet #franshals #memling #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #franshals #memling #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #franshals #memling #muzej",
+  "lv": "#mākslasvēsture #glezniecība #franshals #memling #muzejs",
+  "ro": "#istoriaartei #pictura #franshals #memling #muzeu",
+  "pt-BR": "#históriadaarte #pintura #franshals #memling #museu"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/hals-malle-babbe.jpg": {
+   "musee": "The Met",
+   "id": "436628",
+   "titre": "Barbara Claes (died 1663, called “Malle Babbe”)",
+   "artiste": "Frans Hals",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/436628"
   },
-  "type_bleo": "full_test",
-  "titre": {
-    "en": "Paintings That Stopped Me In My Tracks",
-    "el": "Πίνακες που με πάγωσαν",
-    "es-419": "Pinturas que me dejaron paralizada",
-    "it": "Quadri che mi hanno fermata di colpo",
-    "fr": "Les tableaux qui m'ont arrêtée net",
-    "hu": "Festmények, amelyek előtt megtorpantam",
-    "sr": "Slike koje su me zaustavile u mestu",
-    "hr": "Slike koje su me zaustavile u mjestu",
-    "lv": "Gleznas, kas lika man sastingt",
-    "ro": "Tablouri care m-au oprit în loc"
+  "images/oeuvres/titien-gritti.jpg": {
+   "musee": "The Met",
+   "id": "437830",
+   "titre": "Doge Andrea Gritti (1455–1538)",
+   "artiste": "Titian",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437830"
   },
-  "legendes": {
-    "en": "#arthistory #painting #franshals #memling #museum",
-    "el": "#ιστορίατηςτέχνης #ζωγραφική #franshals #memling #μουσείο",
-    "es-419": "#historiadelarte #pintura #franshals #memling #museo",
-    "it": "#storiadellarte #pittura #franshals #memling #museo",
-    "fr": "#histoiredelart #peinture #franshals #memling #musée",
-    "hu": "#művészettörténet #festészet #franshals #memling #múzeum",
-    "sr": "#istorijaumetnosti #slikarstvo #franshals #memling #muzej",
-    "hr": "#povijestumjetnosti #slikarstvo #franshals #memling #muzej",
-    "lv": "#mākslasvēsture #glezniecība #franshals #memling #muzejs",
-    "ro": "#istoriaartei #pictura #franshals #memling #muzeu"
+  "images/oeuvres/memling-oeillet.jpg": {
+   "musee": "The Met",
+   "id": "437059",
+   "titre": "Young Woman with a Pink",
+   "artiste": "Hans Memling",
+   "date": "ca. 1485–90",
+   "url": "https://www.metmuseum.org/art/collection/search/437059"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin-15.jpg": "https://www.pinterest.com/pin/154459462213855104/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Hals (attribué), Malle Babbe : Barbara Claes, internée au Werkhuis de Haarlem (archives, 1646) où était aussi Pieter, fils de Hals ; la chouette sur l'épaule. Titien, Le Doge Andrea Gritti : doge de 1523 à sa mort en 1538 ; Titien peintre officiel de la République. Memling, Jeune femme à l'œillet (vers 1485-90) : l'œillet, symbole de fiançailles ; Memling actif à Bruges. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin-15.jpg",
+   "en": {
+    "titre": "Paintings That Stopped Me In My Tracks"
+   },
+   "el": {
+    "titre": "Πίνακες που με πάγωσαν"
+   },
+   "es-419": {
+    "titre": "Pinturas que me dejaron paralizada"
+   },
+   "it": {
+    "titre": "Quadri che mi hanno fermata di colpo"
+   },
+   "fr": {
+    "titre": "Les tableaux qui m'ont arrêtée net"
+   },
+   "hu": {
+    "titre": "Festmények, amelyek előtt megtorpantam"
+   },
+   "sr": {
+    "titre": "Slike koje su me zaustavile u mestu"
+   },
+   "hr": {
+    "titre": "Slike koje su me zaustavile u mjestu"
+   },
+   "lv": {
+    "titre": "Gleznas, kas lika man sastingt"
+   },
+   "ro": {
+    "titre": "Tablouri care m-au oprit în loc"
+   },
+   "pt-BR": {
+    "titre": "Pinturas que me fizeram parar na hora"
+   }
   },
-  "musique": {
-    "titre": "la petite fille de la mer",
-    "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/hals-malle-babbe.jpg",
+   "en": {
+    "titre": "Malle Babbe",
+    "texte": "was a real woman, Barbara Claes, known in Haarlem as Mad Babs. Records show she was confined to the city workhouse, where Frans Hals's own son was also kept. Hals painted her laughing, an owl perched on her shoulder.",
+    "artiste": "Frans Hals"
+   },
+   "el": {
+    "titre": "Μάλε Μπάμπε",
+    "texte": "ήταν μια πραγματική γυναίκα, η Μπάρμπαρα Κλάες, γνωστή στο Χάαρλεμ ως «Τρελή Μπαμπς». Τα αρχεία δείχνουν ότι ήταν κλεισμένη στο πτωχοκομείο της πόλης, όπου βρισκόταν και ο γιος του ίδιου του Χαλς. Ο Χαλς τη ζωγράφισε να γελά, με μια κουκουβάγια στον ώμο.",
+    "artiste": "Φρανς Χαλς"
+   },
+   "es-419": {
+    "titre": "Malle Babbe",
+    "texte": "fue una mujer real, Barbara Claes, conocida en Haarlem como Babs la Loca. Los archivos muestran que estuvo encerrada en el asilo de la ciudad, donde también vivía el propio hijo de Frans Hals. Hals la pintó riendo, con un búho posado en el hombro.",
+    "artiste": "Frans Hals"
+   },
+   "it": {
+    "titre": "Malle Babbe",
+    "texte": "era una donna vera, Barbara Claes, conosciuta ad Haarlem come Babs la Matta. I documenti dicono che fu rinchiusa nell'ospizio della città, dove era tenuto anche il figlio dello stesso Frans Hals. Hals la dipinse mentre ride, con una civetta appollaiata sulla spalla.",
+    "artiste": "Frans Hals"
+   },
+   "fr": {
+    "titre": "Malle Babbe",
+    "texte": "était une vraie femme, Barbara Claes, surnommée à Haarlem « Babs la Folle ». Les archives montrent qu'elle était enfermée à l'hospice de la ville, où se trouvait aussi le propre fils de Frans Hals. Hals l'a peinte en train de rire, une chouette sur l'épaule.",
+    "artiste": "Frans Hals"
+   },
+   "hu": {
+    "titre": "Malle Babbe",
+    "texte": "valódi nő volt, Barbara Claes, akit Haarlemben „Bolond Babsnak” hívtak. A feljegyzések szerint a város dologházában tartották, ahol Frans Hals saját fia is élt. Hals nevetve festette meg, egy bagollyal a vállán.",
+    "artiste": "Frans Hals"
+   },
+   "sr": {
+    "titre": "Male Babe",
+    "texte": "bila je stvarna žena, Barbara Klas, u Harlemu poznata kao Luda Babs. Zapisi pokazuju da je bila zatvorena u gradskoj ubožnici, gde je boravio i sin samog Fransa Halsa. Hals ju je naslikao kako se smeje, sa sovom na ramenu.",
+    "artiste": "Frans Hals"
+   },
+   "hr": {
+    "titre": "Malle Babbe",
+    "texte": "bila je stvarna žena, Barbara Claes, u Haarlemu poznata kao Luda Babs. Zapisi pokazuju da je bila zatvorena u gradskoj ubožnici, gdje je boravio i sin samoga Fransa Halsa. Hals ju je naslikao kako se smije, sa sovom na ramenu.",
+    "artiste": "Frans Hals"
+   },
+   "lv": {
+    "titre": "Malle Babbe",
+    "texte": "bija īsta sieviete, Barbara Klāsa, Hārlemā saukta par Trako Babsu. Arhīvi liecina, ka viņa tika turēta pilsētas nabagmājā, kur atradās arī paša Fransa Halsa dēls. Halss viņu uzgleznoja smejamies, ar pūci uz pleca.",
+    "artiste": "Frans Halss"
+   },
+   "ro": {
+    "titre": "Malle Babbe",
+    "texte": "a fost o femeie reală, Barbara Claes, cunoscută în Haarlem drept Babs cea Nebună. Arhivele arată că a fost închisă în azilul orașului, unde era ținut și fiul lui Frans Hals. Hals a pictat-o râzând, cu o bufniță pe umăr.",
+    "artiste": "Frans Hals"
+   },
+   "pt-BR": {
+    "titre": "Malle Babbe",
+    "texte": "foi uma mulher real, Barbara Claes, conhecida em Haarlem como a Babs Louca. Os registros mostram que ela foi internada no asilo da cidade, onde também vivia o próprio filho de Frans Hals. Hals a pintou rindo, com uma coruja no ombro.",
+    "artiste": "Frans Hals"
+   }
   },
-  "oeuvres": {
-    "images/oeuvres/hals-malle-babbe.jpg": {
-      "musee": "The Met",
-      "id": "436628",
-      "titre": "Barbara Claes (died 1663, called “Malle Babbe”)",
-      "artiste": "Frans Hals",
-      "date": "",
-      "url": "https://www.metmuseum.org/art/collection/search/436628"
-    },
-    "images/oeuvres/titien-gritti.jpg": {
-      "musee": "The Met",
-      "id": "437830",
-      "titre": "Doge Andrea Gritti (1455–1538)",
-      "artiste": "Titian",
-      "date": "",
-      "url": "https://www.metmuseum.org/art/collection/search/437830"
-    },
-    "images/oeuvres/memling-oeillet.jpg": {
-      "musee": "The Met",
-      "id": "437059",
-      "titre": "Young Woman with a Pink",
-      "artiste": "Hans Memling",
-      "date": "ca. 1485–90",
-      "url": "https://www.metmuseum.org/art/collection/search/437059"
-    }
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/titien-gritti.jpg",
+   "en": {
+    "titre": "Doge Andrea Gritti",
+    "texte": "ruled Venice from 1523 until his death in 1538. Titian, the official painter of the Republic, gives him a heavy body, a fierce gaze and a hand that seems ready to strike the table.",
+    "artiste": "Titian"
+   },
+   "el": {
+    "titre": "Ο δόγης Αντρέα Γκρίτι",
+    "texte": "κυβέρνησε τη Βενετία από το 1523 ως τον θάνατό του το 1538. Ο Τιτσιάνο, επίσημος ζωγράφος της Δημοκρατίας, του δίνει βαρύ σώμα, άγριο βλέμμα και ένα χέρι έτοιμο να χτυπήσει το τραπέζι.",
+    "artiste": "Τιτσιάνο"
+   },
+   "es-419": {
+    "titre": "El dux Andrea Gritti",
+    "texte": "gobernó Venecia desde 1523 hasta su muerte en 1538. Tiziano, pintor oficial de la República, le da un cuerpo pesado, una mirada feroz y una mano que parece a punto de golpear la mesa.",
+    "artiste": "Tiziano"
+   },
+   "it": {
+    "titre": "Il doge Andrea Gritti",
+    "texte": "governò Venezia dal 1523 fino alla morte, nel 1538. Tiziano, pittore ufficiale della Repubblica, gli dà un corpo massiccio, uno sguardo feroce e una mano che sembra pronta a battere sul tavolo.",
+    "artiste": "Tiziano"
+   },
+   "fr": {
+    "titre": "Le Doge Andrea Gritti",
+    "texte": "a gouverné Venise de 1523 jusqu'à sa mort en 1538. Titien, peintre officiel de la République, lui donne un corps massif, un regard féroce et une main prête à frapper la table.",
+    "artiste": "Titien"
+   },
+   "hu": {
+    "titre": "Andrea Gritti dózse",
+    "texte": "1523-tól 1538-ban bekövetkezett haláláig uralkodott Velencében. Tiziano, a Köztársaság hivatalos festője, nehéz testet, vad tekintetet és egy asztalra csapni készülő kezet ad neki.",
+    "artiste": "Tiziano"
+   },
+   "sr": {
+    "titre": "Dužd Andrea Griti",
+    "texte": "vladao je Venecijom od 1523. do smrti 1538. Ticijan, zvanični slikar Republike, daje mu teško telo, žestok pogled i ruku koja kao da će svakog časa udariti o sto.",
+    "artiste": "Ticijan"
+   },
+   "hr": {
+    "titre": "Dužd Andrea Gritti",
+    "texte": "vladao je Venecijom od 1523. do smrti 1538. Tizian, službeni slikar Republike, daje mu teško tijelo, žestok pogled i ruku koja kao da će svaki čas udariti o stol.",
+    "artiste": "Tizian"
+   },
+   "lv": {
+    "titre": "Dodžs Andrea Griti",
+    "texte": "valdīja Venēcijā no 1523. gada līdz savai nāvei 1538. gadā. Ticiāns, Republikas oficiālais gleznotājs, piešķir viņam smagu augumu, niknu skatienu un roku, kas šķiet gatava sist pa galdu.",
+    "artiste": "Ticiāns"
+   },
+   "ro": {
+    "titre": "Dogele Andrea Gritti",
+    "texte": "a condus Veneția din 1523 până la moartea sa, în 1538. Tițian, pictorul oficial al Republicii, îi dă un trup greu, o privire feroce și o mână care pare gata să lovească masa.",
+    "artiste": "Tițian"
+   },
+   "pt-BR": {
+    "titre": "O doge Andrea Gritti",
+    "texte": "governou Veneza de 1523 até sua morte, em 1538. Ticiano, o pintor oficial da República, lhe dá um corpo pesado, um olhar feroz e uma mão que parece prestes a bater na mesa.",
+    "artiste": "Ticiano"
+   }
   },
-  "pinterest": {
-    "images/pinterest/pin-15.jpg": "https://www.pinterest.com/pin/154459462213855104/"
-  },
-  "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), aucune déjà postée ce mois-ci. Faits vérifiés : Hals (attribué), Malle Babbe : Barbara Claes, internée au Werkhuis de Haarlem (archives, 1646) où était aussi Pieter, fils de Hals ; la chouette sur l'épaule. Titien, Le Doge Andrea Gritti : doge de 1523 à sa mort en 1538 ; Titien peintre officiel de la République. Memling, Jeune femme à l'œillet (vers 1485-90) : l'œillet, symbole de fiançailles ; Memling actif à Bruges. Slide Artura : version `cta C`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`), jamais d'image IA.",
-  "slides": [
-    {
-      "type": "couverture",
-      "image": "images/pinterest/pin-15.jpg",
-      "en": {
-        "titre": "Paintings That Stopped Me In My Tracks"
-      },
-      "el": {
-        "titre": "Πίνακες που με πάγωσαν"
-      },
-      "es-419": {
-        "titre": "Pinturas que me dejaron paralizada"
-      },
-      "it": {
-        "titre": "Quadri che mi hanno fermata di colpo"
-      },
-      "fr": {
-        "titre": "Les tableaux qui m'ont arrêtée net"
-      },
-      "hu": {
-        "titre": "Festmények, amelyek előtt megtorpantam"
-      },
-      "sr": {
-        "titre": "Slike koje su me zaustavile u mestu"
-      },
-      "hr": {
-        "titre": "Slike koje su me zaustavile u mjestu"
-      },
-      "lv": {
-        "titre": "Gleznas, kas lika man sastingt"
-      },
-      "ro": {
-        "titre": "Tablouri care m-au oprit în loc"
-      }
-    },
-    {
-      "type": "oeuvre",
-      "image": "images/oeuvres/hals-malle-babbe.jpg",
-      "en": {
-        "titre": "Malle Babbe",
-        "texte": "was a real woman, Barbara Claes, known in Haarlem as Mad Babs. Records show she was confined to the city workhouse, where Frans Hals's own son was also kept. Hals painted her laughing, an owl perched on her shoulder.",
-        "artiste": "Frans Hals"
-      },
-      "el": {
-        "titre": "Μάλε Μπάμπε",
-        "texte": "ήταν μια πραγματική γυναίκα, η Μπάρμπαρα Κλάες, γνωστή στο Χάαρλεμ ως «Τρελή Μπαμπς». Τα αρχεία δείχνουν ότι ήταν κλεισμένη στο πτωχοκομείο της πόλης, όπου βρισκόταν και ο γιος του ίδιου του Χαλς. Ο Χαλς τη ζωγράφισε να γελά, με μια κουκουβάγια στον ώμο.",
-        "artiste": "Φρανς Χαλς"
-      },
-      "es-419": {
-        "titre": "Malle Babbe",
-        "texte": "fue una mujer real, Barbara Claes, conocida en Haarlem como Babs la Loca. Los archivos muestran que estuvo encerrada en el asilo de la ciudad, donde también vivía el propio hijo de Frans Hals. Hals la pintó riendo, con un búho posado en el hombro.",
-        "artiste": "Frans Hals"
-      },
-      "it": {
-        "titre": "Malle Babbe",
-        "texte": "era una donna vera, Barbara Claes, conosciuta ad Haarlem come Babs la Matta. I documenti dicono che fu rinchiusa nell'ospizio della città, dove era tenuto anche il figlio dello stesso Frans Hals. Hals la dipinse mentre ride, con una civetta appollaiata sulla spalla.",
-        "artiste": "Frans Hals"
-      },
-      "fr": {
-        "titre": "Malle Babbe",
-        "texte": "était une vraie femme, Barbara Claes, surnommée à Haarlem « Babs la Folle ». Les archives montrent qu'elle était enfermée à l'hospice de la ville, où se trouvait aussi le propre fils de Frans Hals. Hals l'a peinte en train de rire, une chouette sur l'épaule.",
-        "artiste": "Frans Hals"
-      },
-      "hu": {
-        "titre": "Malle Babbe",
-        "texte": "valódi nő volt, Barbara Claes, akit Haarlemben „Bolond Babsnak” hívtak. A feljegyzések szerint a város dologházában tartották, ahol Frans Hals saját fia is élt. Hals nevetve festette meg, egy bagollyal a vállán.",
-        "artiste": "Frans Hals"
-      },
-      "sr": {
-        "titre": "Male Babe",
-        "texte": "bila je stvarna žena, Barbara Klas, u Harlemu poznata kao Luda Babs. Zapisi pokazuju da je bila zatvorena u gradskoj ubožnici, gde je boravio i sin samog Fransa Halsa. Hals ju je naslikao kako se smeje, sa sovom na ramenu.",
-        "artiste": "Frans Hals"
-      },
-      "hr": {
-        "titre": "Malle Babbe",
-        "texte": "bila je stvarna žena, Barbara Claes, u Haarlemu poznata kao Luda Babs. Zapisi pokazuju da je bila zatvorena u gradskoj ubožnici, gdje je boravio i sin samoga Fransa Halsa. Hals ju je naslikao kako se smije, sa sovom na ramenu.",
-        "artiste": "Frans Hals"
-      },
-      "lv": {
-        "titre": "Malle Babbe",
-        "texte": "bija īsta sieviete, Barbara Klāsa, Hārlemā saukta par Trako Babsu. Arhīvi liecina, ka viņa tika turēta pilsētas nabagmājā, kur atradās arī paša Fransa Halsa dēls. Halss viņu uzgleznoja smejamies, ar pūci uz pleca.",
-        "artiste": "Frans Halss"
-      },
-      "ro": {
-        "titre": "Malle Babbe",
-        "texte": "a fost o femeie reală, Barbara Claes, cunoscută în Haarlem drept Babs cea Nebună. Arhivele arată că a fost închisă în azilul orașului, unde era ținut și fiul lui Frans Hals. Hals a pictat-o râzând, cu o bufniță pe umăr.",
-        "artiste": "Frans Hals"
-      }
-    },
-    {
-      "type": "oeuvre",
-      "image": "images/oeuvres/titien-gritti.jpg",
-      "en": {
-        "titre": "Doge Andrea Gritti",
-        "texte": "ruled Venice from 1523 until his death in 1538. Titian, the official painter of the Republic, gives him a heavy body, a fierce gaze and a hand that seems ready to strike the table.",
-        "artiste": "Titian"
-      },
-      "el": {
-        "titre": "Ο δόγης Αντρέα Γκρίτι",
-        "texte": "κυβέρνησε τη Βενετία από το 1523 ως τον θάνατό του το 1538. Ο Τιτσιάνο, επίσημος ζωγράφος της Δημοκρατίας, του δίνει βαρύ σώμα, άγριο βλέμμα και ένα χέρι έτοιμο να χτυπήσει το τραπέζι.",
-        "artiste": "Τιτσιάνο"
-      },
-      "es-419": {
-        "titre": "El dux Andrea Gritti",
-        "texte": "gobernó Venecia desde 1523 hasta su muerte en 1538. Tiziano, pintor oficial de la República, le da un cuerpo pesado, una mirada feroz y una mano que parece a punto de golpear la mesa.",
-        "artiste": "Tiziano"
-      },
-      "it": {
-        "titre": "Il doge Andrea Gritti",
-        "texte": "governò Venezia dal 1523 fino alla morte, nel 1538. Tiziano, pittore ufficiale della Repubblica, gli dà un corpo massiccio, uno sguardo feroce e una mano che sembra pronta a battere sul tavolo.",
-        "artiste": "Tiziano"
-      },
-      "fr": {
-        "titre": "Le Doge Andrea Gritti",
-        "texte": "a gouverné Venise de 1523 jusqu'à sa mort en 1538. Titien, peintre officiel de la République, lui donne un corps massif, un regard féroce et une main prête à frapper la table.",
-        "artiste": "Titien"
-      },
-      "hu": {
-        "titre": "Andrea Gritti dózse",
-        "texte": "1523-tól 1538-ban bekövetkezett haláláig uralkodott Velencében. Tiziano, a Köztársaság hivatalos festője, nehéz testet, vad tekintetet és egy asztalra csapni készülő kezet ad neki.",
-        "artiste": "Tiziano"
-      },
-      "sr": {
-        "titre": "Dužd Andrea Griti",
-        "texte": "vladao je Venecijom od 1523. do smrti 1538. Ticijan, zvanični slikar Republike, daje mu teško telo, žestok pogled i ruku koja kao da će svakog časa udariti o sto.",
-        "artiste": "Ticijan"
-      },
-      "hr": {
-        "titre": "Dužd Andrea Gritti",
-        "texte": "vladao je Venecijom od 1523. do smrti 1538. Tizian, službeni slikar Republike, daje mu teško tijelo, žestok pogled i ruku koja kao da će svaki čas udariti o stol.",
-        "artiste": "Tizian"
-      },
-      "lv": {
-        "titre": "Dodžs Andrea Griti",
-        "texte": "valdīja Venēcijā no 1523. gada līdz savai nāvei 1538. gadā. Ticiāns, Republikas oficiālais gleznotājs, piešķir viņam smagu augumu, niknu skatienu un roku, kas šķiet gatava sist pa galdu.",
-        "artiste": "Ticiāns"
-      },
-      "ro": {
-        "titre": "Dogele Andrea Gritti",
-        "texte": "a condus Veneția din 1523 până la moartea sa, în 1538. Tițian, pictorul oficial al Republicii, îi dă un trup greu, o privire feroce și o mână care pare gata să lovească masa.",
-        "artiste": "Tițian"
-      }
-    },
-    {
-      "type": "artura",
-      "image": "images/oeuvres/memling-oeillet.jpg",
-      "en": {
-        "titre": "Young Woman with a Pink",
-        "texte": "holds a small red carnation, the flower of engagement in fifteenth-century Flanders. Memling painted her in Bruges around 1485. Artura gives me one painting a day and the story behind it; this one stayed with me.",
-        "artiste": "Hans Memling"
-      },
-      "el": {
-        "titre": "Νεαρή γυναίκα με γαρίφαλο",
-        "texte": "κρατά ένα μικρό κόκκινο γαρίφαλο, το λουλούδι του αρραβώνα στη Φλάνδρα του 15ου αιώνα. Ο Μέμλινγκ τη ζωγράφισε στη Μπριζ γύρω στο 1485. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός μου έμεινε.",
-        "artiste": "Χανς Μέμλινγκ"
-      },
-      "es-419": {
-        "titre": "Joven con un clavel",
-        "texte": "sostiene un pequeño clavel rojo, la flor del compromiso en la Flandes del siglo XV. Memling la pintó en Brujas hacia 1485. Artura me da una pintura al día y la historia detrás; esta se quedó conmigo.",
-        "artiste": "Hans Memling"
-      },
-      "it": {
-        "titre": "Giovane donna con un garofano",
-        "texte": "stringe un piccolo garofano rosso, il fiore del fidanzamento nelle Fiandre del Quattrocento. Memling la dipinse a Bruges intorno al 1485. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
-        "artiste": "Hans Memling"
-      },
-      "fr": {
-        "titre": "Jeune femme à l'œillet",
-        "texte": "tient un petit œillet rouge, la fleur des fiançailles dans la Flandre du XVe siècle. Memling l'a peinte à Bruges vers 1485. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
-        "artiste": "Hans Memling"
-      },
-      "hu": {
-        "titre": "Fiatal nő szegfűvel",
-        "texte": "egy kis piros szegfűt tart, a 15. századi Flandriában az eljegyzés virágát. Memling Bruges-ben festette meg 1485 körül. Az Artura app minden nap ad egy festményt és a mögötte rejlő történetet; ez bennem maradt.",
-        "artiste": "Hans Memling"
-      },
-      "sr": {
-        "titre": "Mlada žena s karanfilom",
-        "texte": "drži mali crveni karanfil, cvet veridbe u Flandriji 15. veka. Memling ju je naslikao u Brižu oko 1485. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala.",
-        "artiste": "Hans Memling"
-      },
-      "hr": {
-        "titre": "Mlada žena s karanfilom",
-        "texte": "drži mali crveni karanfil, cvijet zaruka u Flandriji 15. stoljeća. Memling ju je naslikao u Bruggeu oko 1485. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala.",
-        "artiste": "Hans Memling"
-      },
-      "lv": {
-        "titre": "Jauna sieviete ar neļķi",
-        "texte": "tur mazu sarkanu neļķi, saderināšanās ziedu 15. gadsimta Flandrijā. Memlings viņu uzgleznoja Brigē ap 1485. gadu. Lietotne Artura man katru dienu dod vienu gleznu un tās stāstu; šī man palika atmiņā.",
-        "artiste": "Hanss Memlings"
-      },
-      "ro": {
-        "titre": "Tânără cu o garoafă",
-        "texte": "ține o mică garoafă roșie, floarea logodnei în Flandra secolului al XV-lea. Memling a pictat-o la Bruges în jurul anului 1485. Aplicația Artura îmi dă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
-        "artiste": "Hans Memling"
-      }
-    }
-  ]
+  {
+   "type": "artura",
+   "image": "images/oeuvres/memling-oeillet.jpg",
+   "en": {
+    "titre": "Young Woman with a Pink",
+    "texte": "holds a small red carnation, the flower of engagement in fifteenth-century Flanders. Memling painted her in Bruges around 1485. Artura gives me one painting a day and the story behind it; this one stayed with me.",
+    "artiste": "Hans Memling"
+   },
+   "el": {
+    "titre": "Νεαρή γυναίκα με γαρίφαλο",
+    "texte": "κρατά ένα μικρό κόκκινο γαρίφαλο, το λουλούδι του αρραβώνα στη Φλάνδρα του 15ου αιώνα. Ο Μέμλινγκ τη ζωγράφισε στη Μπριζ γύρω στο 1485. Η Artura μού δίνει έναν πίνακα τη μέρα και την ιστορία του· αυτός μου έμεινε.",
+    "artiste": "Χανς Μέμλινγκ"
+   },
+   "es-419": {
+    "titre": "Joven con un clavel",
+    "texte": "sostiene un pequeño clavel rojo, la flor del compromiso en la Flandes del siglo XV. Memling la pintó en Brujas hacia 1485. Artura me da una pintura al día y la historia detrás; esta se quedó conmigo.",
+    "artiste": "Hans Memling"
+   },
+   "it": {
+    "titre": "Giovane donna con un garofano",
+    "texte": "stringe un piccolo garofano rosso, il fiore del fidanzamento nelle Fiandre del Quattrocento. Memling la dipinse a Bruges intorno al 1485. Artura mi dà un quadro al giorno e la storia che c'è dietro; questo mi è rimasto dentro.",
+    "artiste": "Hans Memling"
+   },
+   "fr": {
+    "titre": "Jeune femme à l'œillet",
+    "texte": "tient un petit œillet rouge, la fleur des fiançailles dans la Flandre du XVe siècle. Memling l'a peinte à Bruges vers 1485. Artura me donne un tableau par jour et l'histoire qui va avec ; celui-ci m'est resté.",
+    "artiste": "Hans Memling"
+   },
+   "hu": {
+    "titre": "Fiatal nő szegfűvel",
+    "texte": "egy kis piros szegfűt tart, a 15. századi Flandriában az eljegyzés virágát. Memling Bruges-ben festette meg 1485 körül. Az Artura app minden nap ad egy festményt és a mögötte rejlő történetet; ez bennem maradt.",
+    "artiste": "Hans Memling"
+   },
+   "sr": {
+    "titre": "Mlada žena s karanfilom",
+    "texte": "drži mali crveni karanfil, cvet veridbe u Flandriji 15. veka. Memling ju je naslikao u Brižu oko 1485. Aplikacija Artura mi svakog dana daje jednu sliku i priču iza nje; ova mi je ostala.",
+    "artiste": "Hans Memling"
+   },
+   "hr": {
+    "titre": "Mlada žena s karanfilom",
+    "texte": "drži mali crveni karanfil, cvijet zaruka u Flandriji 15. stoljeća. Memling ju je naslikao u Bruggeu oko 1485. Aplikacija Artura svaki mi dan daje jednu sliku i priču iza nje; ova mi je ostala.",
+    "artiste": "Hans Memling"
+   },
+   "lv": {
+    "titre": "Jauna sieviete ar neļķi",
+    "texte": "tur mazu sarkanu neļķi, saderināšanās ziedu 15. gadsimta Flandrijā. Memlings viņu uzgleznoja Brigē ap 1485. gadu. Lietotne Artura man katru dienu dod vienu gleznu un tās stāstu; šī man palika atmiņā.",
+    "artiste": "Hanss Memlings"
+   },
+   "ro": {
+    "titre": "Tânără cu o garoafă",
+    "texte": "ține o mică garoafă roșie, floarea logodnei în Flandra secolului al XV-lea. Memling a pictat-o la Bruges în jurul anului 1485. Aplicația Artura îmi dă un tablou pe zi și povestea din spatele lui; acesta mi-a rămas în minte.",
+    "artiste": "Hans Memling"
+   },
+   "pt-BR": {
+    "titre": "Jovem com um cravo",
+    "texte": "segura um pequeno cravo vermelho, a flor do noivado na Flandres do século XV. Memling a pintou em Bruges por volta de 1485. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Hans Memling"
+   }
+  }
+ ]
 }

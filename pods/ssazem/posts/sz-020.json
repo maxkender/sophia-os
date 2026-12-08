@@ -10,13 +10,21 @@
   "en": "there is no need to rush life.",
   "sr": "nema potrebe da žuriš kroz život.",
   "el": "δεν υπάρχει λόγος να βιάζεσαι στη ζωή.",
-  "it": "non c'è bisogno di correre nella vita."
+  "it": "non c'è bisogno di correre nella vita.",
+  "de": "es gibt keinen grund, das leben zu hetzen.",
+  "hu": "nem kell sietni az élettel.",
+  "tr": "hayatı aceleye getirmeye gerek yok.",
+  "ro": "nu e nevoie să grăbești viața."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-cheval-brume-soleil.jpg": "https://www.pinterest.com/pin/e1_AfqPShwhpgaZXEKN__zaDLbAzvjLC4t4rBBYZwqPTTbzrO9mcBDP/",
   "images/pinterest/pin-plage-blanche.jpg": "https://www.pinterest.com/pin/e1_AfqPShwS_FjYqqDog62q4MYYKhmLjoagtk2uFursk6q_OR6yHJcj/"
  },
- "notes": "Remake de son post du 21/08 « there is no need to rush life. » (20,4 k vues ; son autre gabarit, carrés de couleur) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« the less you care, the more you live. », déjà dans sz-007) : cta B. Livré en en, sr, el, it.",
+ "notes": "Remake de son post du 21/08 « there is no need to rush life. » (20,4 k vues ; son autre gabarit, carrés de couleur) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« the less you care, the more you live. », déjà dans sz-007) : cta B. Livré en en, sr, el, it. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "non c'è\nbisogno di",
     "droite": "correre\nnella vita."
+   },
+   "de": {
+    "gauche": "es gibt keinen\ngrund,",
+    "droite": "das leben\nzu hetzen."
+   },
+   "hu": {
+    "gauche": "nem kell",
+    "droite": "sietni\naz élettel."
+   },
+   "tr": {
+    "gauche": "hayatı",
+    "droite": "aceleye getirmeye\ngerek yok."
+   },
+   "ro": {
+    "gauche": "nu e\nnevoie",
+    "droite": "să grăbești\nviața."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "cerca dentro\nte stesso,",
     "droite": "non su\ninternet."
+   },
+   "de": {
+    "gauche": "such in\ndir selbst,",
+    "droite": "nicht im\ninternet."
+   },
+   "hu": {
+    "gauche": "keress\nmagadban,",
+    "droite": "ne az\ninterneten."
+   },
+   "tr": {
+    "gauche": "kendi içinde\nara,",
+    "droite": "internette\ndeğil."
+   },
+   "ro": {
+    "gauche": "caută în\ntine,",
+    "droite": "nu pe\ninternet."
    }
   },
   {
@@ -110,6 +150,22 @@
    "it": {
     "gauche": "non scrollo più,\nora imparo\nsu Sophia,",
     "droite": "la mia mente\nè più tranquilla."
+   },
+   "de": {
+    "gauche": "statt zu scrollen\nlerne ich jetzt\nauf Sophia,",
+    "droite": "mein kopf ist\nruhiger geworden."
+   },
+   "hu": {
+    "gauche": "nem görgetek,\ntanulok a Sophia\nalkalmazásban,",
+    "droite": "a fejem\nlecsendesedett."
+   },
+   "tr": {
+    "gauche": "kaydırmayı bıraktım,\nSophia'da\nöğrenmeye başladım,",
+    "droite": "zihnim\nsakinleşti."
+   },
+   "ro": {
+    "gauche": "nu mai dau scroll,\nînvăț\npe Sophia,",
+    "droite": "mintea mea\ns-a liniștit."
    }
   },
   {
@@ -136,6 +192,22 @@
    "it": {
     "gauche": "non sprecare tempo\ne giorni a pensare\na",
     "droite": "ciò che\npoteva essere."
+   },
+   "de": {
+    "gauche": "verschwende deine zeit\nund tage nicht mit\ngedanken daran,",
+    "droite": "was hätte\nsein können."
+   },
+   "hu": {
+    "gauche": "ne pazarold az időd\nés a napjaid arra,\nhogy azon gondolkodsz,",
+    "droite": "mi lehetett\nvolna."
+   },
+   "tr": {
+    "gauche": "zamanını ve\ngünlerini",
+    "droite": "neler olabilirdi diye\ndüşünerek harcama."
+   },
+   "ro": {
+    "gauche": "nu-ți irosi timpul\nși zilele gândindu-te\nla",
+    "droite": "ce ar fi\nputut fi."
    }
   },
   {
@@ -165,6 +237,22 @@
    "it": {
     "gauche": "sentire\nil calore",
     "droite": "del sole\nsulla pelle."
+   },
+   "de": {
+    "gauche": "die wärme\nder",
+    "droite": "sonne auf der\nhaut spüren."
+   },
+   "hu": {
+    "gauche": "érezni\na nap",
+    "droite": "melegét\na bőrödön."
+   },
+   "tr": {
+    "gauche": "güneşin\nsıcaklığını",
+    "droite": "teninde\nhissetmek."
+   },
+   "ro": {
+    "gauche": "să simți\ncăldura",
+    "droite": "soarelui pe\npiele."
    }
   }
  ]

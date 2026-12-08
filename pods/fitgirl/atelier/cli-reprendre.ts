@@ -3,6 +3,9 @@
 // `--remplir 1,…` : ces slides-là (ses couvertures photo en 2:3, 828 × 1270), qui ne
 // sont pas en 9:16, sont mises à la hauteur de la slide et recadrées au centre
 // (sa photo, rognée sur les côtés ; son texte au centre reste entier).
+// `--etendre` : ses slides en 4:5 (ses plannings, ses listes d'exercices, 1086 × 1448)
+// sont mises à la largeur de la slide, centrées, et son fond uni est prolongé en
+// haut et en bas (chaque colonne reprend la couleur de son bord, lissée), sans IA.
 //
 // Reprend SES slides d'un post (sans IA, comme les podz 40 à 44 : « l'idée
 // est de scrape », Adrien, 30/11) : copie donnees/cache/tt_<post>_<n>.jpg
@@ -23,6 +26,7 @@ import { H, L, RACINE } from "./slides.ts";
 
 const id = process.argv[2];
 const iR = process.argv.indexOf("--remplir");
+const etendre = process.argv.includes("--etendre");
 const remplir = new Set(iR > 0 ? process.argv[iR + 1].split(",").map(Number) : []);
 if (!id || !/^\d{15,22}$/.test(id)) throw new Error("usage : npm run reprendre -- <id de son post> (les chiffres de https://www.tiktok.com/@fitgirlglowup/photo/<id>)");
 const cache = join(RACINE, "donnees", "cache");
@@ -35,20 +39,47 @@ for (const f of fichiers.sort((a, b) => num(a) - num(b))) {
   const n = num(f);
   const img = await loadImage(readFileSync(join(cache, f)));
   const recadre = remplir.has(n) && img.width / img.height > L / H;
-  if (Math.abs(img.width / img.height - L / H) > 0.01 && !recadre) {
+  const etend = etendre && img.width / img.height > L / H + 0.01;
+  if (Math.abs(img.width / img.height - L / H) > 0.01 && !recadre && !etend) {
     console.warn(`slide ${n} : ${img.width} × ${img.height}, pas en 9:16 : ignorée`);
     continue;
   }
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
   ctx.imageSmoothingQuality = "high";
-  if (recadre) {
+  if (etend) {
+    const h = Math.round((img.height * L) / img.width);
+    const y0 = Math.round((H - h) / 2);
+    ctx.drawImage(img, 0, y0, L, h);
+    // Son fond prolongé : chaque colonne reprend la médiane de ses 6 premières (ou dernières) rangées,
+    // lissée sur 41 colonnes ; puis un fondu de 24 px sur la jointure.
+    const bord = (y: number, sens: number) => {
+      const d = ctx.getImageData(0, y, L, 6).data;
+      const col = Array.from({ length: L }, (_, x) => [0, 1, 2].map((c) => [0, 1, 2, 3, 4, 5].map((j) => d[(j * L + x) * 4 + c]).sort((a, b) => a - b)[3]));
+      const lisse = col.map((_, x) => [0, 1, 2].map((c) => { const v = col.slice(Math.max(0, x - 20), x + 21).map((p) => p[c]).sort((a, b) => a - b); return v[v.length >> 1]; }));
+      void sens;
+      return lisse;
+    };
+    for (const [haut, yb] of [[true, y0 + 2], [false, y0 + h - 8]] as const) {
+      const c = bord(yb, haut ? 1 : -1);
+      const ya = haut ? 0 : y0 + h, hh = haut ? y0 : H - (y0 + h);
+      const zone = ctx.getImageData(0, ya, L, hh);
+      // Son fond : la couleur la plus fréquente du bord (son crème). Ses coins décorés s'y fondent en 60 px.
+      const fond = [0, 1, 2].map((q) => c.map((p) => p[q]).sort((u, v) => u - v)[L >> 1]);
+      for (let j = 0; j < hh; j++) {
+        const dist = haut ? hh - 1 - j : j;
+        const a = Math.max(0, 1 - dist / 60);
+        for (let x = 0; x < L; x++) { for (let q = 0; q < 3; q++) zone.data[(j * L + x) * 4 + q] = Math.round(fond[q] + (c[x][q] - fond[q]) * a); zone.data[(j * L + x) * 4 + 3] = 255; }
+      }
+      ctx.putImageData(zone, 0, ya);
+    }
+  } else if (recadre) {
     // À la hauteur de la slide, rognée à gauche et à droite.
     const k = H / img.height;
     const l = img.width * k;
     ctx.drawImage(img, (L - l) / 2, 0, l, H);
   } else ctx.drawImage(img, 0, 0, L, H);
   writeFileSync(join(dossier, `${n}.jpg`), retirerMetadonnees(c.toBuffer("image/jpeg", 95)));
-  console.log(`images/siennes/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ${recadre ? "recadrée" : "ramenée"} à ${L} × ${H})` : ""}`);
+  console.log(`images/siennes/${id}/${n}.jpg${img.width !== L ? ` (${img.width} × ${img.height} ${etend ? "étendue" : recadre ? "recadrée" : "ramenée"} à ${L} × ${H})` : ""}`);
 }
 console.log(`\nPuis, pour chaque slide : npm run zones -- images/siennes/${id}/<n>.jpg (et regarde l'aperçu).`);

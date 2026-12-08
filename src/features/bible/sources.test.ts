@@ -389,5 +389,9 @@ describe("les règles, avec les vrais seuils", () => {
       "@deux : dans la file, départ au plus tôt le 20/11, ses 100 posts les plus vus",
     );
     expect(ligneResultat({ id: "c3", handle: "trois", statut: "refuse", raison: "label à créer" }, REGLES)).toEqual({ texte: "@trois : pas lancé (label à créer)", ok: false });
+    // 0996 : un label qui ne fait que du podz n'importe rien, le compte devient un compte modèle du podz.
+    expect(ligneResultat({ id: "c4", handle: "anngela830", statut: "modele", pod: "remakes_corpse", pod_nom: "Remakes @corpseprize (Sophia + Artura)" }, REGLES)).toEqual({
+      texte: "@anngela830 : compte modèle du podz « Remakes @corpseprize (Sophia + Artura) », rien d'importé", ok: true,
+    });
   });
 });

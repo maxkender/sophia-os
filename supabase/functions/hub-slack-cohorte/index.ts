@@ -61,6 +61,7 @@ const ACCES_REFUSE =
  *   { croises: true } → posteurs dans le salon de l'autre plateforme (lecture seule)
  *   { croises: true, retirer: ["U…"] } → et retire ces IDs Slack du salon croisé
  *   { max: 60 }       → au plus 60 invitations dans ce passage
+ *   { inviter: { salon: "C…", users: ["U…"] } } → invite ces IDs Slack dans ce salon (admin, ex. HM dans #managers-hq)
  */
 Deno.serve(async (request) => {
   const denied = await assertAuthorised(request);
@@ -71,11 +72,17 @@ Deno.serve(async (request) => {
   let croises = false;
   let retirer: string[] = [];
   let max = MAX_INVITATIONS;
+  let inviter: { salon: string; users: string[] } | null = null;
   try {
     const corps = await request.json();
     apercu = Boolean(corps?.apercu);
     compter = Boolean(corps?.compter);
     croises = Boolean(corps?.croises);
+    const inv = corps?.inviter;
+    if (inv && typeof inv.salon === "string" && /^[CG][A-Z0-9]+$/.test(inv.salon) && Array.isArray(inv.users)) {
+      const users = inv.users.filter((x: unknown): x is string => typeof x === "string" && /^U[A-Z0-9]+$/.test(x)).slice(0, 30);
+      if (users.length) inviter = { salon: inv.salon, users };
+    }
     retirer = Array.isArray(corps?.retirer) ? corps.retirer.filter((x: unknown) => typeof x === "string" && /^U[A-Z0-9]+$/.test(x)) : [];
     if (Number.isFinite(Number(corps?.max)) && Number(corps.max) > 0) {
       max = Math.min(200, Number(corps.max));
@@ -127,6 +134,20 @@ Deno.serve(async (request) => {
     const jetons = [jetonSlackFaq(), token].filter((j, i, l): j is string =>
       !!j && l.indexOf(j) === i
     );
+    if (inviter) {
+      // Le premier bot membre du salon invite ; un bot absent du salon passe la main à l'autre.
+      const resultats: Record<string, string> = {};
+      for (const u of inviter.users) {
+        let issue = "";
+        for (const j of jetons) {
+          const r = await inviterDansSalon(j, inviter.salon, u);
+          issue = r.cas === "erreur" ? r.erreur : r.cas;
+          if (r.cas !== "erreur" || !/not_in_channel|channel_not_found|missing_scope/.test(r.erreur)) break;
+        }
+        resultats[u] = issue;
+      }
+      return json({ ok: true, salon: inviter.salon, resultats });
+    }
     if (compter) {
       return json({ ok: true, salons: await compterSalons(supabase, jetons) });
     }

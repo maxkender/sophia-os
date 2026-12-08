@@ -199,24 +199,34 @@ export async function changerEtape(ids: string[], etape: EtapeManuelle): Promise
   if (error) throw new Error(error.message);
 }
 
-/** Ce que le lancement a fait d'un compte : parti, refusé (avec la raison) ou en erreur. « attente » ne revient plus depuis 0772. */
+/**
+ * Ce que le lancement a fait d'un compte : parti, refusé (avec la raison) ou en erreur. « attente » ne revient plus
+ * depuis 0772. « modele » (0996) : le label ne fait que du podz, rien n'est importé, le compte est devenu un compte
+ * modèle du podz du label (`pod`, `pod_nom`).
+ */
 export interface ResultatLancement {
   id: string;
   handle: string | null;
-  statut: "lancee" | "attente" | "refuse" | "erreur";
+  statut: "lancee" | "attente" | "refuse" | "erreur" | "modele";
   raison?: string | null;
   label?: string | null;
   /** Posé : la source démarre par un essai de tant de posts. Nul : ses 100 posts les plus vus. */
   essai_max?: number | null;
   /** En attente : le jour au plus tôt (AAAA-MM-JJ). */
   prevu_le?: string | null;
+  /** « modele » : le podz (slug) et son nom. */
+  pod?: string | null;
+  pod_nom?: string | null;
 }
 
 /**
  * « Lancer l'import » : crée la source de chaque compte (label de sa carte, langue donnée) et lance son import
  * tout de suite, chacune de son côté (0763, 0772). Le serveur revérifie tout et rend un résultat par compte.
+ * 0996 : un compte d'un label qui ne fait que du podz devient un compte modèle du podz, sans import ni langue.
+ * `podz_seulement` : la page le croit dans ce cas ; si le label n'est plus 100 % podz, le serveur refuse au lieu
+ * d'importer.
  */
-export async function lancerBatch(comptes: { id: string; langue: string }[]): Promise<ResultatLancement[]> {
+export async function lancerBatch(comptes: { id: string; langue: string; podz_seulement?: boolean }[]): Promise<ResultatLancement[]> {
   const { data, error } = await supabase.rpc("bible_lancer_batch", { p_comptes: comptes });
   if (error) throw new Error(error.message);
   return ((data as { resultats?: ResultatLancement[] } | null)?.resultats ?? []) as ResultatLancement[];

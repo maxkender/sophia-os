@@ -1,0 +1,1487 @@
+{
+ "id": "mx-007",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+  "vues": 22000,
+  "publie_le": "2026-11-14",
+  "accroche": "HOW TO LOOK HEALTHIER THAN A TAN (you eat it, you don't tan it)"
+ },
+ "papier": "images/source/7708102669411421462/papier.jpg",
+ "titre": {
+  "en": "How to look healthier than a tan",
+  "hu": "Így nézel ki egészségesebben, mint barnán",
+  "sr": "Kako da izgledaš zdravije nego od sunca",
+  "it": "Come sembrare più in salute che abbronzato",
+  "pt-BR": "Como parecer mais saudável que bronzeado",
+  "tr": "Bronz tenden daha sağlıklı görünmek",
+  "de": "So siehst du gesünder aus als gebräunt"
+ },
+ "legendes": {
+  "en": "You eat it, you don't tan it 🥕 #glowup #skin #healthyfood #selfimprovement #mensgrooming",
+  "hu": "Megeszed, nem napozod 🥕 #glowup #bor #egeszsegeskaja #onfejlesztes #ferfiapolas",
+  "sr": "Pojedeš ga, ne sunčaš se 🥕 #glowup #koza #zdravahrana #samorazvoj #muskanega",
+  "it": "Lo mangi, non lo prendi al sole 🥕 #glowup #pelle #ciboSano #crescitapersonale #curauomo",
+  "pt-BR": "Você come, não pega sol 🥕 #glowup #pele #comidasaudavel #autocuidado #cuidadosmasculinos",
+  "tr": "Güneşte değil, tabakta 🥕 #glowup #cilt #sağlıklıbeslenme #kişiselgelişim #erkekbakımı",
+  "de": "Du isst es, statt dich zu bräunen 🥕 #glowup #haut #gesundessen #selbstverbesserung #maennerpflege"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7653336947972197134"
+ },
+ "notes": "Son post du 14/11 (22 k vues), 5 slides : couverture, BEFORE | AFTER, WHAT MAKES SKIN GLOW?, HOW TO EAT IT, fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« YOUR PLATE », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli, son bouton repris de sa slide 4 ; sa slide 4 dit « SLIDE FOR YOUR PLATE »). Son @ blanc sur le t-shirt de la couverture retouché (masque). Conseils gardés prudents : « Fat can multiply absorption several times » devenu « le gras aide le pigment » ; « GIVE IT 6 WEEKS » retiré (aucune promesse de délai). Aucune marque lisible.",
+ "images": {
+  "images/source/7708102669411421462/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slide": 1
+  },
+  "images/source/7708102669411421462/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slide": 2
+  },
+  "images/source/7708102669411421462/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slide": 3
+  },
+  "images/source/7708102669411421462/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slide": 4
+  },
+  "images/source/7708102669411421462/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slide": 5
+  },
+  "images/source/7708102669411421462/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7708102669411421462",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708102669411421462/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      178,
+      272,
+      726,
+      498
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      150,
+      810,
+      780,
+      66
+     ]
+    },
+    {
+     "id": "e_at",
+     "type": "efface",
+     "box": [
+      376,
+      1716,
+      330,
+      70
+     ],
+     "efface": [
+      0,
+      90
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      283,
+      940,
+      500
+     ],
+     "taille": 157,
+     "espace": 0.04,
+     "pas": 1.18,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      819,
+      960,
+      60
+     ],
+     "taille": 44,
+     "espace": 0.105,
+     "pas": 1.27,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO LOOK\nHEALTHIER\n*THAN A TAN*",
+    "s": "(you eat it, you don't tan it)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY NÉZEL KI\nEGÉSZSÉGESEBBEN,\n*MINT BARNÁN*",
+    "s": "(megeszed, nem napozod)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA IZGLEDAŠ\nZDRAVIJE\n*NEGO OD SUNCA*",
+    "s": "(pojedeš ga, ne sunčaš se)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SEMBRARE\nPIÙ IN SALUTE\n*CHE ABBRONZATO*",
+    "s": "(lo mangi, non lo prendi al sole)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO PARECER\nMAIS SAUDÁVEL\n*QUE BRONZEADO*",
+    "s": "(você come, não pega sol)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "BRONZ TENDEN\nDAHA SAĞLIKLI\n*GÖRÜNMEK*",
+    "s": "(güneşte değil, tabakta)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO SIEHST DU\nGESÜNDER AUS\n*ALS GEBRÄUNT*",
+    "s": "(du isst es, statt dich zu bräunen)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708102669411421462/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      32,
+      384,
+      498,
+      152
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      550,
+      384,
+      470,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      288,
+      1528,
+      394,
+      58
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE FOR WHY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ: MIÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI ZA RAZLOG",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER IL PERCHÉ",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA SABER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "NEDENİ İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM WARUM",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708102669411421462/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      222,
+      274,
+      636,
+      274
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      88,
+      1054,
+      904,
+      490
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      218,
+      1638,
+      590,
+      64
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      283,
+      900,
+      270
+     ],
+     "taille": 136,
+     "espace": 0.055,
+     "pas": 1.16,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      85,
+      1064,
+      910,
+      500
+     ],
+     "taille": 47,
+     "espace": 0.105,
+     "pas": 1.26,
+     "lignes": 8,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": true,
+     "accent2": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      40,
+      1648,
+      645,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHAT MAKES\nSKIN *GLOW*?",
+    "p": "Skin colour is three pigments: melanin, blood and ~carotenoids~. These plant pigments build up in skin fat and tint it gold, a colour people rate healthier than a tan. Most men eat them and *absorb very little*.",
+    "f": "SLIDE TO ABSORB IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MITŐL\n*RAGYOG* A BŐR?",
+    "p": "A bőr színét három pigment adja: melanin, vér és ~karotinoidok~. Ezek a bőr zsírjában gyűlnek, és aranyos tónust adnak, amit egészségesebbnek látunk a barnaságnál. A legtöbb férfi eszik belőlük, de *alig szív fel*.",
+    "f": "LAPOZZ: ÍGY SZÍVOD FEL",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA DAJE\nKOŽI *SJAJ*?",
+    "p": "Boju kože daju tri pigmenta: melanin, krv i ~karotenoidi~. Ovi biljni pigmenti se skupljaju u masti kože i daju joj zlatni ton, koji ljudi ocenjuju kao zdraviji od preplanulosti. Većina muškaraca ih jede, ali *apsorbuje vrlo malo*.",
+    "f": "PREVUCI DA GA APSORBUJEŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COSA FA\n*BRILLARE* LA PELLE?",
+    "p": "Il colore della pelle viene da tre pigmenti: melanina, sangue e ~carotenoidi~. Si accumulano nel grasso della pelle e la dorano, un colore che sembra più sano dell'abbronzatura. Molti uomini li mangiano ma *ne assorbono pochi*.",
+    "f": "SCORRI PER ASSORBIRLI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE FAZ A\nPELE *BRILHAR*?",
+    "p": "A cor da pele vem de três pigmentos: melanina, sangue e ~carotenoides~. Eles se acumulam na gordura da pele e a douram, uma cor que parece mais saudável que o bronzeado. Muitos homens comem e *absorvem pouco*.",
+    "f": "ARRASTE PARA ABSORVER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "CİLDE IŞILTIYI\nNE *VERİR*?",
+    "p": "Cilt rengi üç pigmentten gelir: melanin, kan ve ~karotenoidler~. Bu bitkisel pigmentler cildin yağında birikir ve ona altın bir ton verir; insanlar bu rengi bronz tenden daha sağlıklı bulur. Çoğu erkek bunları yer ama *çok azını emer*.",
+    "f": "EMMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS LÄSST\nHAUT *STRAHLEN*?",
+    "p": "Hautfarbe kommt von drei Pigmenten: Melanin, Blut und ~Carotinoiden~. Sie lagern sich im Hautfett ab und färben golden, was gesünder wirkt als Bräune. Die meisten Männer essen sie, *nehmen aber kaum etwas auf*.",
+    "f": "WISCH WEITER ZUM AUFNEHMEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7708102669411421462/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      198,
+      272,
+      690,
+      114
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      48,
+      452,
+      664,
+      994
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      281,
+      840,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      58,
+      462,
+      640,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      58,
+      545,
+      640,
+      175
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      58,
+      832,
+      640,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      58,
+      915,
+      640,
+      175
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      58,
+      1202,
+      640,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      58,
+      1285,
+      640,
+      175
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *EAT* IT",
+    "h1": "01 / *Butter tomatoes*",
+    "b1": "Slow-cook them in butter. Heat frees the pigment and the fat helps you absorb it",
+    "h2": "02 / *Whole eggs*",
+    "b2": "Yolk lutein absorbs better than spinach lutein, because the yolk fat carries it",
+    "h3": "03 / *Fruit with fat*",
+    "b3": "Mango, apricot or melon with cream or avocado. The fat helps the pigment in",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *EDD*",
+    "h1": "01 / *Vajas paradicsom*",
+    "b1": "Párold lassan vajon. A hő felszabadítja a pigmentet, a zsír pedig segít felszívni",
+    "h2": "02 / *Egész tojás*",
+    "b2": "A sárgája luteinje jobban felszívódik a spenóténál, mert a sárgája zsírja viszi",
+    "h3": "03 / *Gyümölcs zsírral*",
+    "b3": "Mangó, sárgabarack vagy dinnye tejszínnel vagy avokádóval. A zsír segít felszívni",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA GA *JEDEŠ*",
+    "h1": "01 / *Paradajz na puteru*",
+    "b1": "Kuvaj ga polako na puteru. Toplota oslobađa pigment, a mast pomaže da ga upiješ",
+    "h2": "02 / *Cela jaja*",
+    "b2": "Lutein iz žumanca se upija bolje od luteina iz spanaća, jer ga nosi mast žumanca",
+    "h3": "03 / *Voće sa masnoćom*",
+    "b3": "Mango, kajsija ili dinja sa pavlakom ili avokadom. Mast pomaže da se pigment upije",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *MANGIARLI*",
+    "h1": "01 / *Pomodori al burro*",
+    "b1": "Cuocili piano nel burro. Il calore libera il pigmento e il grasso ti aiuta ad assorbirlo",
+    "h2": "02 / *Uova intere*",
+    "b2": "La luteina del tuorlo si assorbe meglio di quella degli spinaci, perché la porta il grasso del tuorlo",
+    "h3": "03 / *Frutta con grasso*",
+    "b3": "Mango, albicocca o melone con panna o avocado. Il grasso aiuta il pigmento a entrare",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *COMER*",
+    "h1": "01 / *Tomate na manteiga*",
+    "b1": "Cozinhe devagar na manteiga. O calor libera o pigmento e a gordura ajuda a absorver",
+    "h2": "02 / *Ovos inteiros*",
+    "b2": "A luteína da gema é absorvida melhor que a do espinafre, porque a gordura da gema a leva",
+    "h3": "03 / *Fruta com gordura*",
+    "b3": "Manga, damasco ou melão com creme ou abacate. A gordura ajuda a absorver o pigmento",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *YENİR*",
+    "h1": "01 / *Tereyağlı domates*",
+    "b1": "Tereyağında yavaşça pişir. Isı pigmenti açığa çıkarır, yağ da emilmesine yardım eder",
+    "h2": "02 / *Bütün yumurta*",
+    "b2": "Sarısındaki lutein ıspanaktakinden daha iyi emilir, çünkü onu sarının yağı taşır",
+    "h3": "03 / *Yağlı meyve*",
+    "b3": "Mango, kayısı ya da kavun, krema ya da avokadoyla. Yağ pigmentin emilmesine yardım eder",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *ISST* DU ES",
+    "h1": "01 / *Butter-Tomaten*",
+    "b1": "Gare sie langsam in Butter. Hitze löst das Pigment, und das Fett hilft bei der Aufnahme",
+    "h2": "02 / *Ganze Eier*",
+    "b2": "Lutein aus dem Eigelb wird besser aufgenommen als aus Spinat, weil das Fett im Eigelb es trägt",
+    "h3": "03 / *Obst mit Fett*",
+    "b3": "Mango, Aprikose oder Melone mit Sahne oder Avocado. Das Fett hilft dem Pigment",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7708102669411421462/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      281,
+      840,
+      110
+     ],
+     "taille": 136,
+     "espace": 0.04,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      58,
+      462,
+      590,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      58,
+      545,
+      570,
+      280
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      58,
+      800,
+      590,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      58,
+      883,
+      570,
+      460
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 8,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      650,
+      470,
+      410,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7708102669411421462/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "01 / *Colour every meal*",
+    "b1": "Orange, red and green on the plate, with a little fat each time",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "btn": "SAVE THIS FOR YOUR NEXT SHOP",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "01 / *Színes tányér*",
+    "b1": "Narancs, piros és zöld a tányéron, mindig egy kis zsírral",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "btn": "MENTSD EL A KÖVETKEZŐ BEVÁSÁRLÁSHOZ",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "01 / *Jedi u bojama*",
+    "b1": "Narandžasto, crveno i zeleno na tanjiru, svaki put uz malo masti",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "btn": "SAČUVAJ ZA SLEDEĆU KUPOVINU",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "01 / *Colore a ogni pasto*",
+    "b1": "Arancione, rosso e verde nel piatto, sempre con un po' di grasso",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "btn": "SALVALO PER LA PROSSIMA SPESA",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "01 / *Prato colorido*",
+    "b1": "Laranja, vermelho e verde no prato, sempre com um pouco de gordura",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "btn": "SALVE PARA A PRÓXIMA COMPRA",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "*TABAĞIN*",
+    "h1": "01 / *Her öğünde renk*",
+    "b1": "Tabakta turuncu, kırmızı ve yeşil, her seferinde biraz yağla",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "btn": "SONRAKİ ALIŞVERİŞ İÇİN KAYDET",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "01 / *Bunt essen*",
+    "b1": "Orange, Rot und Grün auf dem Teller, immer mit etwas Fett",
+    "h2": "02 / *Kenne deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "btn": "SPEICHERN FÜR DEINEN NÄCHSTEN EINKAUF",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708102669411421462/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      158,
+      570,
+      744,
+      274
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      116,
+      1040,
+      834,
+      130
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      128,
+      1418,
+      822,
+      254
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1708,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      579,
+      880,
+      450
+     ],
+     "taille": 136,
+     "espace": 0.01,
+     "pas": 1.17,
+     "lignes": 3,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      100,
+      1049,
+      880,
+      140
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 2,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1425,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "YOUR GLOW IS ON\nYOUR PLATE.",
+    "r": "(SAVE THIS AND TRY IT THIS WEEK)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "A RAGYOGÁSOD\nA TÁNYÉRODON VAN.",
+    "r": "(MENTSD EL, ÉS PRÓBÁLD KI A HÉTEN)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "TVOJ SJAJ JE\nNA TVOM TANJIRU.",
+    "r": "(SAČUVAJ I PROBAJ OVE NEDELJE)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "IL TUO COLORITO\nÈ NEL TUO PIATTO.",
+    "r": "(SALVALO E PROVALO QUESTA SETTIMANA)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "SEU BRILHO ESTÁ\nNO SEU PRATO.",
+    "r": "(SALVE E TESTE ESTA SEMANA)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "IŞILTIN\nTABAĞINDA.",
+    "r": "(KAYDET VE BU HAFTA DENE)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "DEIN GLOW LIEGT\nAUF DEINEM TELLER.",
+    "r": "(SPEICHERN UND DIESE WOCHE TESTEN)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

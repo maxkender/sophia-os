@@ -1,0 +1,736 @@
+{
+ "id": "cg-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+  "vues": 43100,
+  "publie_le": "2026-04-22",
+  "accroche": "hobbies for elegant women"
+ },
+ "titre": {
+  "en": "hobbies for elegant women",
+  "hu": "hobbik elegáns nőknek",
+  "sr": "hobiji za elegantne žene",
+  "it": "hobby per donne eleganti",
+  "ro": "hobby-uri pentru femei elegante",
+  "pt-BR": "hobbies para mulheres elegantes",
+  "tr": "zarif kadınlar için hobiler"
+ },
+ "legendes": {
+  "en": "hobbies for the quietly elegant 🤍\n\n#itgirl #elegance #hobbies #oldmoney #darkacademia",
+  "hu": "hobbik a csendesen elegánsaknak 🤍\n\n#itgirl #elegancia #hobbik #oldmoney #kultúra",
+  "sr": "hobiji za tiho elegantne 🤍\n\n#itgirl #elegancija #hobiji #oldmoney #kultura",
+  "it": "hobby per chi è elegante in silenzio 🤍\n\n#itgirl #eleganza #hobby #oldmoney #cultura",
+  "ro": "hobby-uri pentru cele discret elegante 🤍\n\n#itgirl #eleganta #hobby #oldmoney #cultura",
+  "pt-BR": "hobbies para as discretamente elegantes 🤍\n\n#itgirl #elegancia #hobbies #oldmoney #cultura",
+  "tr": "sessizce zarif olanlar için hobiler 🤍\n\n#itgirl #zarafet #hobiler #oldmoney #kültür"
+ },
+ "musique": {
+  "titre": "suara asli",
+  "url": "https://www.tiktok.com/music/suara-asli-7425224534448966405"
+ },
+ "notes": "Remake d'un post prouvé (« Posts prouvés à refaire », 43 k) : « hobbies for elegant women » (22/04, 6 slides : la couverture et cinq grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (reconstruction FSR d'OpenCV, sans modèle appris) puis réécrits (Playfair Display, Open Sans Bold, Open Sans Bold Italic) dans les 7 langues. Slide 4 (au milieu) : sa case « reading philosophy » devient le conseil Artura (« reading philosophy and art history, with an app like Artura »), le LOGO d'Artura dessous ; jamais une capture. Pixellisés : le logo Apple d'un portable (slide 4) et l'écran d'une rencontre littéraire avec le nom d'une autrice et une couverture (slide 5).",
+ "images": {
+  "images/source/7631673627586399510/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 1
+  },
+  "images/source/7631673627586399510/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 2
+  },
+  "images/source/7631673627586399510/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 3
+  },
+  "images/source/7631673627586399510/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 4
+  },
+  "images/source/7631673627586399510/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 5
+  },
+  "images/source/7631673627586399510/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7631673627586399510",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7631673627586399510/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      355,
+      840,
+      265
+     ],
+     "taille": 122,
+     "pas": 0.98,
+     "largeur": 920
+    }
+   ],
+   "en": {
+    "t": "hobbies for\nelegant women"
+   },
+   "hu": {
+    "t": "hobbik elegáns\nnőknek"
+   },
+   "sr": {
+    "t": "hobiji za\nelegantne žene"
+   },
+   "it": {
+    "t": "hobby per donne\neleganti"
+   },
+   "ro": {
+    "t": "hobby-uri pentru\nfemei elegante"
+   },
+   "pt-BR": {
+    "t": "hobbies para mulheres\nelegantes"
+   },
+   "tr": {
+    "t": "zarif kadınlar\niçin hobiler"
+   }
+  },
+  {
+   "image": "images/source/7631673627586399510/2.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      40,
+      450,
+      470,
+      135
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      590,
+      450,
+      460,
+      135
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      40,
+      1035,
+      470,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      545,
+      1050,
+      525,
+      135
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      320,
+      636,
+      480,
+      100
+     ],
+     "taille": 53,
+     "pas": 1.2,
+     "largeur": 720
+    }
+   ],
+   "en": {
+    "tl": "long walks through quiet, tree-lined streets",
+    "tr": "journaling with a fountain pen",
+    "bl": "reading in a sunlit corner of a café",
+    "br": "sketching or watercolour painting",
+    "cat": "solitary hobbies"
+   },
+   "hu": {
+    "tl": "hosszú séták csendes, fasoros utcákon",
+    "tr": "naplóírás töltőtollal",
+    "bl": "olvasás egy napfényes kávézó sarkában",
+    "br": "rajzolás vagy akvarellfestés",
+    "cat": "magányos hobbik"
+   },
+   "sr": {
+    "tl": "duge šetnje mirnim ulicama sa drvoredima",
+    "tr": "pisanje dnevnika naliv-perom",
+    "bl": "čitanje u sunčanom uglu kafića",
+    "br": "crtanje ili slikanje akvarelom",
+    "cat": "hobiji u samoći"
+   },
+   "it": {
+    "tl": "lunghe passeggiate in viali tranquilli e alberati",
+    "tr": "scrivere un diario con la stilografica",
+    "bl": "leggere nell’angolo soleggiato di un caffè",
+    "br": "disegnare o dipingere ad acquerello",
+    "cat": "hobby solitari"
+   },
+   "ro": {
+    "tl": "plimbări lungi pe străzi liniștite, cu copaci",
+    "tr": "jurnal scris cu stiloul",
+    "bl": "cititul într-un colț însorit de cafenea",
+    "br": "desen sau pictură în acuarelă",
+    "cat": "hobby-uri solitare"
+   },
+   "pt-BR": {
+    "tl": "longas caminhadas por ruas calmas e arborizadas",
+    "tr": "escrever um diário com caneta-tinteiro",
+    "bl": "ler num canto ensolarado de um café",
+    "br": "desenhar ou pintar em aquarela",
+    "cat": "hobbies solitários"
+   },
+   "tr": {
+    "tl": "sakin, ağaçlı sokaklarda uzun yürüyüşler",
+    "tr": "dolma kalemle günlük tutmak",
+    "bl": "bir kafenin güneşli köşesinde okumak",
+    "br": "eskiz ya da suluboya resim",
+    "cat": "yalnız hobiler"
+   }
+  },
+  {
+   "image": "images/source/7631673627586399510/3.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      50,
+      362,
+      430,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      565,
+      362,
+      470,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      25,
+      975,
+      480,
+      145
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      590,
+      962,
+      440,
+      190
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      290,
+      628,
+      520,
+      95
+     ],
+     "taille": 53,
+     "pas": 1.2,
+     "largeur": 720
+    }
+   ],
+   "en": {
+    "tl": "playing chess in a quiet setting",
+    "tr": "reading biographies of influential people",
+    "bl": "studying negotiation and diplomacy",
+    "br": "observing social dynamics in formal settings",
+    "cat": "strategic hobbies"
+   },
+   "hu": {
+    "tl": "sakkozás csendes környezetben",
+    "tr": "befolyásos emberek életrajzainak olvasása",
+    "bl": "tárgyalástechnika és diplomácia tanulása",
+    "br": "társas dinamikák figyelése formális helyzetekben",
+    "cat": "stratégiai hobbik"
+   },
+   "sr": {
+    "tl": "šah u mirnom okruženju",
+    "tr": "čitanje biografija uticajnih ljudi",
+    "bl": "učenje pregovaranja i diplomatije",
+    "br": "posmatranje društvene dinamike u formalnom okruženju",
+    "cat": "strateški hobiji"
+   },
+   "it": {
+    "tl": "giocare a scacchi in un posto tranquillo",
+    "tr": "leggere biografie di persone influenti",
+    "bl": "studiare negoziazione e diplomazia",
+    "br": "osservare le dinamiche sociali negli ambienti formali",
+    "cat": "hobby strategici"
+   },
+   "ro": {
+    "tl": "șah într-un loc liniștit",
+    "tr": "biografii ale oamenilor influenți",
+    "bl": "studiul negocierii și al diplomației",
+    "br": "observarea dinamicii sociale în medii formale",
+    "cat": "hobby-uri strategice"
+   },
+   "pt-BR": {
+    "tl": "jogar xadrez em um lugar tranquilo",
+    "tr": "ler biografias de pessoas influentes",
+    "bl": "estudar negociação e diplomacia",
+    "br": "observar dinâmicas sociais em ambientes formais",
+    "cat": "hobbies estratégicos"
+   },
+   "tr": {
+    "tl": "sakin bir ortamda satranç",
+    "tr": "etkili insanların biyografilerini okumak",
+    "bl": "müzakere ve diplomasi çalışmak",
+    "br": "resmî ortamlarda sosyal dinamikleri gözlemlemek",
+    "cat": "stratejik hobiler"
+   }
+  },
+  {
+   "image": "images/source/7631673627586399510/4.jpg",
+   "zones": [
+    {
+     "id": "pomme",
+     "type": "flou",
+     "box": [
+      285,
+      625,
+      70,
+      70
+     ]
+    },
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      40,
+      400,
+      460,
+      165
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      590,
+      442,
+      460,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      30,
+      930,
+      470,
+      190
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      610,
+      930,
+      420,
+      190
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 400
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      270,
+      628,
+      560,
+      90
+     ],
+     "taille": 53,
+     "pas": 1.2,
+     "largeur": 720
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      238,
+      566,
+      60,
+      60
+     ]
+    }
+   ],
+   "en": {
+    "tl": "reading philosophy and art history, with an app like Artura",
+    "tr": "following long form essays and lectures",
+    "bl": "studying international relations and history",
+    "br": "learning a second language with intention",
+    "cat": "intellectual hobbies"
+   },
+   "hu": {
+    "tl": "filozófia és művészettörténet olvasása, egy olyan appal, mint az Artura",
+    "tr": "hosszú esszék és előadások követése",
+    "bl": "nemzetközi kapcsolatok és történelem tanulása",
+    "br": "tudatos nyelvtanulás",
+    "cat": "intellektuális hobbik"
+   },
+   "sr": {
+    "tl": "čitanje filozofije i istorije umetnosti, uz aplikaciju kao što je Artura",
+    "tr": "praćenje dugih eseja i predavanja",
+    "bl": "proučavanje međunarodnih odnosa i istorije",
+    "br": "učenje drugog jezika sa namerom",
+    "cat": "intelektualni hobiji"
+   },
+   "it": {
+    "tl": "leggere filosofia e storia dell’arte, con un’app come Artura",
+    "tr": "seguire saggi lunghi e lezioni",
+    "bl": "studiare relazioni internazionali e storia",
+    "br": "imparare una seconda lingua con intenzione",
+    "cat": "hobby intellettuali"
+   },
+   "ro": {
+    "tl": "filozofie și istoria artei, cu o aplicație ca Artura",
+    "tr": "eseuri lungi și prelegeri",
+    "bl": "studiul relațiilor internaționale și al istoriei",
+    "br": "o a doua limbă, învățată cu intenție",
+    "cat": "hobby-uri intelectuale"
+   },
+   "pt-BR": {
+    "tl": "ler filosofia e história da arte, com um app como o Artura",
+    "tr": "acompanhar ensaios longos e palestras",
+    "bl": "estudar relações internacionais e história",
+    "br": "aprender um segundo idioma com intenção",
+    "cat": "hobbies intelectuais"
+   },
+   "tr": {
+    "tl": "Artura gibi bir uygulamayla felsefe ve sanat tarihi okumak",
+    "tr": "uzun denemeleri ve dersleri takip etmek",
+    "bl": "uluslararası ilişkiler ve tarih çalışmak",
+    "br": "bilinçli olarak ikinci bir dil öğrenmek",
+    "cat": "entelektüel hobiler"
+   }
+  },
+  {
+   "image": "images/source/7631673627586399510/5.jpg",
+   "zones": [
+    {
+     "id": "ecran",
+     "type": "flou",
+     "box": [
+      230,
+      895,
+      310,
+      195
+     ]
+    },
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      70,
+      370,
+      390,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      580,
+      362,
+      460,
+      200
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      45,
+      930,
+      440,
+      200
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      520,
+      930,
+      530,
+      140
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 440
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      330,
+      628,
+      450,
+      85
+     ],
+     "taille": 53,
+     "pas": 1.2,
+     "largeur": 720
+    }
+   ],
+   "en": {
+    "tl": "hosting small, intimate dinners",
+    "tr": "attending private events or members-only spaces",
+    "bl": "joining a book or salon-style discussion group",
+    "br": "engaging in thoughtful, unhurried conversation",
+    "cat": "social hobbies"
+   },
+   "hu": {
+    "tl": "kis, meghitt vacsorák rendezése",
+    "tr": "zártkörű események és klubok",
+    "bl": "könyv- vagy szalonbeszélgetős csoport",
+    "br": "elmélyült, ráérős beszélgetések",
+    "cat": "társasági hobbik"
+   },
+   "sr": {
+    "tl": "male, intimne večere",
+    "tr": "privatni događaji i klubovi za članove",
+    "bl": "grupa za razgovor o knjigama",
+    "br": "promišljeni, neužurbani razgovori",
+    "cat": "društveni hobiji"
+   },
+   "it": {
+    "tl": "organizzare piccole cene intime",
+    "tr": "eventi privati e club esclusivi",
+    "bl": "un gruppo di lettura o un salotto letterario",
+    "br": "conversazioni profonde e senza fretta",
+    "cat": "hobby sociali"
+   },
+   "ro": {
+    "tl": "cine mici și intime",
+    "tr": "evenimente private și cluburi exclusiviste",
+    "bl": "un club de carte sau un salon de discuții",
+    "br": "conversații profunde, fără grabă",
+    "cat": "hobby-uri sociale"
+   },
+   "pt-BR": {
+    "tl": "receber para jantares pequenos e íntimos",
+    "tr": "eventos privados e clubes exclusivos",
+    "bl": "um clube do livro ou um salão de conversa",
+    "br": "conversas profundas e sem pressa",
+    "cat": "hobbies sociais"
+   },
+   "tr": {
+    "tl": "küçük, samimi akşam yemekleri vermek",
+    "tr": "özel etkinlikler ve üyelere özel kulüpler",
+    "bl": "bir kitap ya da sohbet grubuna katılmak",
+    "br": "derin, acelesiz sohbetler",
+    "cat": "sosyal hobiler"
+   }
+  },
+  {
+   "image": "images/source/7631673627586399510/6.jpg",
+   "zones": [
+    {
+     "id": "tl",
+     "type": "legende",
+     "box": [
+      50,
+      400,
+      430,
+      200
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "tr",
+     "type": "legende",
+     "box": [
+      620,
+      440,
+      440,
+      180
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "bl",
+     "type": "legende",
+     "box": [
+      50,
+      975,
+      440,
+      200
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "br",
+     "type": "legende",
+     "box": [
+      580,
+      970,
+      440,
+      200
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 420
+    },
+    {
+     "id": "cat",
+     "type": "legende",
+     "italique": true,
+     "box": [
+      310,
+      628,
+      500,
+      90
+     ],
+     "taille": 53,
+     "pas": 1.2,
+     "largeur": 720
+    }
+   ],
+   "en": {
+    "tl": "attending opera, ballet, or chamber music evenings",
+    "tr": "visiting galleries and smaller, lesser-known museums",
+    "bl": "collecting first editions or vintage books",
+    "br": "browsing antique shops and estate sales",
+    "cat": "cultural hobbies"
+   },
+   "hu": {
+    "tl": "opera, balett vagy kamarazene esték",
+    "tr": "galériák és kisebb, kevésbé ismert múzeumok",
+    "bl": "első kiadások és régi könyvek gyűjtése",
+    "br": "antikváriumok és hagyatéki vásárok böngészése",
+    "cat": "kulturális hobbik"
+   },
+   "sr": {
+    "tl": "večeri opere, baleta ili kamerne muzike",
+    "tr": "galerije i manji, manje poznati muzeji",
+    "bl": "skupljanje prvih izdanja i starih knjiga",
+    "br": "obilazak antikvarnica i rasprodaja",
+    "cat": "kulturni hobiji"
+   },
+   "it": {
+    "tl": "serate all’opera, al balletto o di musica da camera",
+    "tr": "gallerie e piccoli musei meno conosciuti",
+    "bl": "collezionare prime edizioni o libri d’epoca",
+    "br": "curiosare tra antiquari e svendite",
+    "cat": "hobby culturali"
+   },
+   "ro": {
+    "tl": "seri de operă, balet sau muzică de cameră",
+    "tr": "galerii și muzee mici, mai puțin cunoscute",
+    "bl": "colecții de prime ediții sau cărți vechi",
+    "br": "anticariate și vânzări de moșteniri",
+    "cat": "hobby-uri culturale"
+   },
+   "pt-BR": {
+    "tl": "noites de ópera, balé ou música de câmara",
+    "tr": "galerias e museus menores e pouco conhecidos",
+    "bl": "colecionar primeiras edições ou livros antigos",
+    "br": "garimpar antiquários e bazares",
+    "cat": "hobbies culturais"
+   },
+   "tr": {
+    "tl": "opera, bale ya da oda müziği geceleri",
+    "tr": "galeriler ve küçük, az bilinen müzeler",
+    "bl": "ilk baskıları ya da eski kitapları toplamak",
+    "br": "antikacıları ve eşya satışlarını gezmek",
+    "cat": "kültürel hobiler"
+   }
+  }
+ ]
+}

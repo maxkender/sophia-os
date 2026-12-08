@@ -19,7 +19,19 @@ Trois commandes, à lancer depuis la racine du dépôt :
       Gratuit. Assemble les 5 premières slides du meilleur slideshow de chaque
       compte (déjà relevé) en une image à lire. `--rang 2` prend le deuxième.
 
-`--reste` est obligatoire pour les deux commandes payantes : c'est ce qu'il reste
+  python3 -I eclaireur/outils/apify.py x --reste 0.80 --depuis 2 "tiktok slideshow" @meetshukla_
+      La piste Twitter (X), acteur kaitoeasyapi. Une cible avec @ (ou from:)
+      est un compte suivi : ses tweets, réponses comprises ; sinon c'est une
+      recherche (réponses exclues, `--reponses` pour les garder). Rend les
+      tweets UTILES (un lien TikTok, un lien Google Sheets ou des images),
+      puis les lignes PSEUDOS (comptes TikTok), SHEETS et AUTEURS (comptes X à
+      suivre peut-être). `--planche` assemble aussi leurs images en JPEG.
+
+  python3 -I eclaireur/outils/apify.py xplanche
+      Gratuit. Refait la planche des images du dernier relevé X (`--fichier`
+      pour un autre).
+
+`--reste` est obligatoire pour les commandes payantes : c'est ce qu'il reste
 du budget du jour (`select public.sources_eclaireur_budget();`). La commande
 estime son coût et refuse de partir s'il dépasse le reste.
 
@@ -36,9 +48,11 @@ import datetime as dt
 import io
 import json
 import pathlib
+import re
 import statistics
 import sys
 import time
+import urllib.error
 import urllib.request
 
 ACTEUR = "clockworks~tiktok-scraper"
@@ -48,6 +62,13 @@ ACTEUR = "clockworks~tiktok-scraper"
 # 0,00025 $ selon le palier ; on estime au plus haut.
 ACTEUR_RECHERCHE = "deepmine~tiktok-video-search"
 USD_PAR_RESULTAT_RECHERCHE = 0.00025
+# 08/12 (piste Twitter, plan 2b) : kaitoeasyapi, le moins cher du store qui fasse à la fois la
+# recherche (syntaxe X : since:, from:, tri Latest) et les comptes (from:), avec les médias et les
+# liens dépliés. 0,0001 $ le tweet au palier GOLD (le nôtre), 0,00014 $ en dessous ; apidojo~tweet-
+# scraper : 0,0004 $. Au moins 20 tweets par requête, parfois un peu plus : on estime à 0,00014 $
+# et 25 % de marge. Plafond X : 30 $ par mois (AGENT.md, « La piste Twitter (X) »).
+ACTEUR_X = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"
+USD_PAR_TWEET = 0.00014
 API = "https://api.apify.com/v2"
 SORTIE = pathlib.Path(__file__).resolve().parents[1] / "sortie"
 # Mesuré le 12/11 sur 3 465 posts : 0,0031 $ le post. On estime un peu au-dessus.
@@ -74,20 +95,22 @@ class RunEchoue(Exception):
     pass
 
 
-def lancer(entree: dict, attendus: int, reste: float, acteur: str = ACTEUR, usd: float = USD_PAR_POST) -> tuple[list[dict], float]:
+def lancer(entree: dict, attendus: int, reste: float, acteur: str = ACTEUR, usd: float = USD_PAR_POST, plafond: float | None = None) -> tuple[list[dict], float]:
     """Lance un run, attend sa fin, rend (items, coût en $)."""
     try:
-        return executer(entree, attendus, reste, acteur, usd)
+        return executer(entree, attendus, reste, acteur, usd, plafond)
     except RunEchoue as e:
         sys.exit(str(e))
 
 
-def executer(entree: dict, attendus: int, reste: float, acteur: str, usd: float) -> tuple[list[dict], float]:
+def executer(entree: dict, attendus: int, reste: float, acteur: str, usd: float, plafond: float | None = None) -> tuple[list[dict], float]:
     estime = attendus * usd
     if estime > reste:
         sys.exit(f"REFUS : environ {estime:.2f} $ pour {attendus} posts, il reste {reste:.2f} $ aujourd'hui.")
+    # `plafond` : Apify arrête lui-même le run à ce montant (acteurs facturés au résultat).
+    options = f"?maxTotalChargeUsd={plafond:.4f}" if plafond else ""
     # Asynchrone : le proxy de la session coupe une requête au bout de ~30 s.
-    run = appel(f"{API}/acts/{acteur}/runs", entree)["data"]
+    run = appel(f"{API}/acts/{acteur}/runs{options}", entree)["data"]
     debut = time.time()
     while run["status"] in ("READY", "RUNNING"):
         if time.time() - debut > 1500:
@@ -363,6 +386,225 @@ def planche(args) -> None:
     print(chemin)
 
 
+RE_TIKTOK = re.compile(r"(?:www\.|m\.)?tiktok\.com/@([A-Za-z0-9_.]+)", re.I)
+RE_TIKTOK_COURT = re.compile(r"(?:https?://)?(?:vm|vt)\.tiktok\.com/[A-Za-z0-9]+/?|(?:https?://)?(?:www\.)?tiktok\.com/t/[A-Za-z0-9]+/?", re.I)
+RE_SHEETS = re.compile(r"https?://docs\.google\.com/spreadsheets/d/[A-Za-z0-9_-]+[^\s\"'<>)]*", re.I)
+
+
+def date_x(t: dict) -> str:
+    try:
+        return dt.datetime.strptime(t.get("createdAt") or "", "%a %b %d %H:%M:%S %z %Y").date().isoformat()
+    except ValueError:
+        return "?"
+
+
+def emboites(t: dict) -> list[dict]:
+    """Le tweet, plus celui qu'il cite ou repartage (leurs liens et images comptent aussi)."""
+    tous = [t]
+    for cle in ("quoted_tweet", "retweeted_tweet"):
+        if isinstance(t.get(cle), dict):
+            tous.append(t[cle])
+    return tous
+
+
+def textes_x(t: dict) -> list[str]:
+    """Où chercher les liens : le texte, les liens dépliés et la carte d'aperçu, sans la bio de l'auteur."""
+    morceaux = []
+    for u in emboites(t):
+        morceaux.append(u.get("text") or "")
+        morceaux += [x.get("expanded_url") or "" for x in (u.get("entities") or {}).get("urls") or []]
+        if u.get("card"):
+            morceaux.append(json.dumps(u["card"]))
+    return morceaux
+
+
+def images_x(t: dict) -> list[str]:
+    liens = []
+    for u in emboites(t):
+        for m in (u.get("extendedEntities") or {}).get("media") or []:
+            if m.get("type") == "photo" and m.get("media_url_https") and m["media_url_https"] not in liens:
+                liens.append(m["media_url_https"])
+    return liens
+
+
+def deplier(court: str) -> str | None:
+    """Un lien court vm./vt.tiktok.com vers son compte, par la redirection. None si le lien ne répond
+    pas (vu le 08/12 : le proxy des sessions bloque vm.tiktok.com) : on le garde brut."""
+
+    class SansSuivre(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+
+    lien = court if court.startswith("http") else "https://" + court
+    try:
+        requete = urllib.request.Request(lien, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        urllib.request.build_opener(SansSuivre).open(requete, timeout=10)
+        return None
+    except urllib.error.HTTPError as e:
+        trouve = RE_TIKTOK.search(e.headers.get("Location") or "")
+        return trouve.group(1).rstrip(".").lower() if trouve else None
+    except Exception:
+        return None
+
+
+def cible_x(cible: str, depuis: str, reponses: bool) -> str:
+    """Une cible de la ligne de commande vers une requête X."""
+    nom = cible.strip()
+    if nom.startswith("@") or nom.lower().startswith("from:"):
+        return f"from:{nom.lstrip('@').split(':', 1)[-1].strip()} since:{depuis}"
+    return f"{nom} since:{depuis}" + ("" if reponses else " -filter:replies")
+
+
+def x(args) -> None:
+    depuis = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=args.depuis)).strftime("%Y-%m-%d_%H:%M:%S_UTC")
+    requetes = [cible_x(c, depuis, args.reponses) for c in args.cibles]
+    par = max(args.par, 20)  # l'acteur rend au moins 20 tweets par requête
+    attendus = int(len(requetes) * par * 1.25)
+    brut, cout = lancer(
+        {"searchTerms": requetes, "maxItems": par, "queryType": "Top" if args.top else "Latest"},
+        attendus,
+        args.reste,
+        ACTEUR_X,
+        USD_PAR_TWEET,
+        plafond=min(args.reste, attendus * USD_PAR_TWEET),
+    )
+    chemin = garder("twitter", brut)
+    # Sans résultat, l'acteur rend une ligne factice (`type` autre que « tweet ») : on l'écarte.
+    tweets: dict[str, dict] = {}
+    for t in brut:
+        if t.get("type") == "tweet" and t.get("id"):
+            tweets.setdefault(t["id"], t)
+    courts_vus: dict[str, str | None] = {}
+    utiles = []
+    for t in sorted(tweets.values(), key=lambda t: -(t.get("likeCount") or 0)):
+        morceaux = textes_x(t)
+        pseudos = sorted({h.rstrip(".").lower() for m in morceaux for h in RE_TIKTOK.findall(m)})
+        courts = sorted({c.rstrip("/") for m in morceaux for c in RE_TIKTOK_COURT.findall(m)})
+        sheets = sorted({s.rstrip(".,") for m in morceaux for s in RE_SHEETS.findall(m)})
+        images = images_x(t)
+        if pseudos or courts or sheets or images:
+            utiles.append({"t": t, "pseudos": pseudos, "courts": courts, "sheets": sheets, "images": images})
+            for c in courts:
+                courts_vus.setdefault(c, None)
+    with cf.ThreadPoolExecutor(8) as ex:
+        for c, h in zip(list(courts_vus), ex.map(deplier, list(courts_vus))):
+            courts_vus[c] = h
+    tous_pseudos: set[str] = set()
+    tous_sheets: set[str] = set()
+    auteurs: dict[str, int] = {}
+    print(f"{len(tweets)} tweets, {len(utiles)} utiles · {cout:.3f} $ · {ACTEUR_X} · {chemin}")
+    for u in utiles:
+        t = u["t"]
+        auteur = ((t.get("author") or {}).get("userName") or "?").lower()
+        deplies = [courts_vus[c] for c in u["courts"] if courts_vus[c]]
+        bruts = [c for c in u["courts"] if not courts_vus[c]]
+        tous_pseudos.update(u["pseudos"], deplies)
+        tous_sheets.update(u["sheets"])
+        for v in emboites(t):
+            nom = ((v.get("author") or {}).get("userName") or "").lower()
+            if nom:
+                auteurs[nom] = auteurs.get(nom, 0) + 1
+            for m in (v.get("entities") or {}).get("user_mentions") or []:
+                if m.get("screen_name"):
+                    auteurs[m["screen_name"].lower()] = auteurs.get(m["screen_name"].lower(), 0) + 1
+        cite = " · cite @" + t["quoted_tweet"]["author"]["userName"] if (t.get("quoted_tweet") or {}).get("author") else ""
+        print(f"@{auteur} | {date_x(t)} | {vues(t.get('likeCount'))} likes | {vues(t.get('viewCount'))} vues | {t.get('url')}{cite}")
+        print(f"    {(t.get('text') or '').replace(chr(10), ' / ')[:400]}")
+        if (t.get("quoted_tweet") or {}).get("text"):
+            print(f"    > {t['quoted_tweet']['text'].replace(chr(10), ' / ')[:300]}")
+        if u["pseudos"] or deplies or bruts:
+            print("    TikTok : " + " ".join([f"@{p}" for p in sorted(set(u["pseudos"]) | set(deplies))] + [f"{c} (non déplié)" for c in bruts]))
+        if u["sheets"]:
+            print("    Sheets : " + " ".join(u["sheets"]))
+        if u["images"]:
+            print(f"    Images ({len(u['images'])}) : " + " ".join(u["images"]))
+    bruts_restants = sorted(c for c, h in courts_vus.items() if not h)
+    # À coller dans la requête des comptes déjà connus (AGENT.md, étape 3).
+    print("PSEUDOS " + " ".join(sorted(tous_pseudos)))
+    if bruts_restants:
+        print("LIENS_COURTS " + " ".join(bruts_restants))
+    print("SHEETS " + " ".join(sorted(tous_sheets)))
+    print("AUTEURS " + " ".join(n for n, _ in sorted(auteurs.items(), key=lambda kv: (-kv[1], kv[0]))))
+    ligne = {
+        "sorte": "twitter",
+        "pays": None,
+        "requete": "x: " + " ; ".join(args.cibles),
+        "posts": len(tweets),
+        "slideshows": 0,
+        "tweets_utiles": len(utiles),
+        "comptes": len(tous_pseudos),
+        "sheets": len(tous_sheets),
+        "cout_usd": round(cout, 2),
+        "cout_exact_usd": round(cout, 4),
+    }
+    print("JOURNAL " + json.dumps(ligne, ensure_ascii=False))
+    if args.planche:
+        planche_x(chemin, args.max)
+
+
+def planche_x(chemin: pathlib.Path, maximum: int = 48) -> None:
+    """Assemble les images des tweets utiles d'un relevé X, numérotées, en une ou plusieurs planches."""
+    from PIL import Image, ImageDraw
+
+    cote, par_ligne, par_feuille = 400, 4, 24
+    cases = []
+    vus = set()
+    # Dans l'ordre de la liste de `x` (les plus aimés d'abord).
+    for t in sorted(json.loads(chemin.read_text()), key=lambda t: -(t.get("likeCount") or 0)):
+        if t.get("type") != "tweet" or t.get("id") in vus:
+            continue
+        vus.add(t.get("id"))
+        for lien in images_x(t):
+            cases.append((lien, f"@{(t.get('author') or {}).get('userName')} {date_x(t)} {vues(t.get('likeCount'))} likes", t.get("url")))
+    cases = cases[:maximum]
+    if not cases:
+        sys.exit("Aucune image dans ce relevé.")
+
+    def image(lien: str):
+        try:
+            requete = urllib.request.Request(lien + ("&" if "?" in lien else "?") + "name=medium", headers={"User-Agent": "Mozilla/5.0"})
+            im = Image.open(io.BytesIO(urllib.request.urlopen(requete, timeout=40).read())).convert("RGB")
+            im.thumbnail((cote, cote))
+            return im
+        except Exception:  # hôte bloqué ou image retirée : la case reste blanche
+            return None
+
+    with cf.ThreadPoolExecutor(8) as ex:
+        images = list(ex.map(image, [c[0] for c in cases]))
+    ratees = sum(im is None for im in images)
+    dossier = SORTIE / dt.date.today().isoformat()
+    dossier.mkdir(parents=True, exist_ok=True)
+    for debut in range(0, len(cases), par_feuille):
+        lot = list(enumerate(zip(cases, images)))[debut:debut + par_feuille]
+        lignes = (len(lot) + par_ligne - 1) // par_ligne
+        feuille = Image.new("RGB", (cote * par_ligne, (cote + 22) * lignes), "white")
+        dessin = ImageDraw.Draw(feuille)
+        for k, (n, ((lien, titre, url), im)) in enumerate(lot):
+            x0, y0 = (k % par_ligne) * cote, (k // par_ligne) * (cote + 22)
+            dessin.text((x0 + 4, y0 + 4), f"{n + 1}. {titre}", fill="black")
+            if im:
+                feuille.paste(im, (x0, y0 + 22))
+            else:
+                dessin.text((x0 + 4, y0 + 40), "(image non chargée)", fill="red")
+            print(f"{n + 1}. {url} · {lien}")
+        sortie = dossier / f"planche_x_{dt.datetime.now():%H%M%S}_{debut // par_feuille + 1}.jpg"
+        feuille.save(sortie, quality=82)
+        print(sortie)
+    if ratees:
+        print(f"{ratees} image(s) sur {len(cases)} non chargée(s) : pbs.twimg.com doit être autorisé dans le réseau de la session.")
+
+
+def xplanche(args) -> None:
+    if args.fichier:
+        chemin = pathlib.Path(args.fichier)
+    else:
+        releves = sorted(SORTIE.glob("*/*_twitter.json"))
+        if not releves:
+            sys.exit("Aucun relevé X dans eclaireur/sortie/ (lance d'abord `x`).")
+        chemin = releves[-1]
+    planche_x(chemin, args.max)
+
+
 def main() -> None:
     parseur = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sous = parseur.add_subparsers(dest="commande", required=True)
@@ -380,6 +622,20 @@ def main() -> None:
     p.add_argument("cibles", nargs="+")
     p.add_argument("--rang", type=int, default=1, help="1 = le meilleur slideshow du compte, 2 = le deuxième…")
     p.set_defaults(fonction=planche)
+    p = sous.add_parser("x")
+    p.add_argument("cibles", nargs="+", help="des recherches (« tiktok slideshow ») et des comptes (@meetshukla_)")
+    p.add_argument("--reste", type=float, required=True, help="ce qu'il reste pour X aujourd'hui, en $ (1 $ au plus par jour)")
+    p.add_argument("--depuis", type=int, default=2, help="les tweets des N derniers jours (2 par défaut)")
+    p.add_argument("--par", type=int, default=40, help="tweets au plus par requête (40 par défaut, 20 au moins)")
+    p.add_argument("--top", action="store_true", help="les tweets les plus vus au lieu des plus récents")
+    p.add_argument("--reponses", action="store_true", help="garder les réponses dans les recherches")
+    p.add_argument("--planche", action="store_true", help="assembler aussi les images des tweets utiles")
+    p.add_argument("--max", type=int, default=48, help="images au plus sur les planches (48 par défaut)")
+    p.set_defaults(fonction=x)
+    p = sous.add_parser("xplanche")
+    p.add_argument("--fichier", help="un relevé X précis (par défaut le dernier)")
+    p.add_argument("--max", type=int, default=48, help="images au plus (48 par défaut)")
+    p.set_defaults(fonction=xplanche)
     args = parseur.parse_args()
     args.fonction(args)
 

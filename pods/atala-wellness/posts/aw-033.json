@@ -1,0 +1,115 @@
+{
+ "id": "aw-033",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7689415573947616545",
+  "vues": 27600,
+  "publie_le": "2026-09-25",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who always look perfect"
+ },
+ "legendes": {
+  "en": "save it so you don't forget 🤍 #wellness #healthyhabits #thatgirl #selfcare #habits"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « ces habitudes que j'ai volées aux filles toujours parfaites » (27,6 k, 25/09), la même liste que son post à 175,9 k refait en aw-031 (marche après les repas, électrolytes, arrêter de commander n'importe quoi avec une appli, étirements) sous une autre couverture : sa slide d'appli devient la slide Calyra en 5e, sa fin une habitude (lumière tamisée le soir). Aucune promesse santé. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/hs-couv-a.jpg": "1aeed81e-8323-47ae-be88-aa49fa01e153",
+  "images/banque/hs-couv-b.jpg": "04f798d5-7eac-4ac9-8254-6a50404b6615",
+  "images/banque/hs-marche.jpg": "8b1ec3b5-9b49-4932-818d-a9e25e171176",
+  "images/banque/hs-eau.jpg": "46a04a21-4b7c-4059-b520-f1241ce655ce",
+  "images/banque/hs-etirement.jpg": "18369f4e-d21a-4aa3-9b26-7cd584e2dad1",
+  "images/banque/repas-33.jpg": "2388abb4-6409-46bc-8baa-51905cc6f1b3",
+  "images/banque/hs-bougie.jpg": "1f7d2fb7-507c-4880-9bd6-d5b67781ff3b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/hs-couv-a.jpg",
+    "images/banque/hs-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who always look perfect",
+    "note": "<3"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hs-marche.jpg",
+   "en": {
+    "titre": "1. a walk _after every meal_",
+    "intro": "10 minutes, _that's it_",
+    "paragraphes": [
+     "the most worth-it habit here: you come back _lighter, not sleepy_",
+     "you can _start tonight_"
+    ],
+    "chute": "dinner, _then a lap_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hs-eau.jpg",
+   "en": {
+    "titre": "2. electrolytes _in their water_",
+    "intro": "salt, lemon, _cucumber_",
+    "paragraphes": [
+     "a pinch of salt and a squeeze of lemon make water _easier to drink all day_",
+     "try it _for 3 days_"
+    ],
+    "chute": "upgrade _your glass_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hs-etirement.jpg",
+   "en": {
+    "titre": "3. a 5-minute stretch _every day_",
+    "intro": "posture, _a looser back_",
+    "paragraphes": [
+     "five slow minutes undo _a day hunched over a desk_",
+     "do it _during an episode_"
+    ],
+    "chute": "bend, _breathe, repeat_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-33.jpg",
+   "en": {
+    "titre": "4. no more _random orders_",
+    "intro": "hungry = _the worst pick on the menu_",
+    "paragraphes": [
+     "they plan a real plate instead, so the _4pm slump_ never hits",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ in seconds"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/hs-bougie.jpg",
+   "en": {
+    "titre": "5. _lights low_ after 9pm",
+    "intro": "one candle, _no ceiling light_",
+    "paragraphes": [
+     "a dim room tells your body _the day is winding down_",
+     "phone face down, _too_"
+    ],
+    "chute": "soft light, _soft sleep_"
+   }
+  }
+ ]
+}

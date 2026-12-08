@@ -1,0 +1,115 @@
+{
+ "id": "aw-032",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7694942319987952928",
+  "vues": 12000,
+  "publie_le": "2026-10-10",
+  "accroche": "ces secrets des parisiennes toujours parfaites <3"
+ },
+ "titre": {
+  "en": "secrets of parisian girls who always look perfect"
+ },
+ "legendes": {
+  "en": "which one are you trying first? 🤍 #wellness #healthyhabits #thatgirl #parisiangirl #frenchgirl"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « ces secrets des parisiennes toujours parfaites <3 » (12 k, 10/10). Elle repose la même liste avec d'autres couvertures (série avec le post à 156,3 k refait en aw-030) : ici sa couverture « secrets des parisiennes », ses 4 habitudes numérotées réécrites, sa slide d'appli devenue la slide Calyra en 5e, sa fin devenue une habitude (les fleurs, sa propre photo d'habitude 1). Les posts à 14 k (même couverture qu'aw-030, mêmes slides), 49,3 k et 39 k sont des doublons exacts de cette série : passés. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/ps-couv-a.jpg": "18da5132-9a7d-4d64-9144-29e2372d5b34",
+  "images/banque/ps-couv-b.jpg": "0bb14dcd-34ab-4f28-9ce7-b9ee3affc5cb",
+  "images/banque/ps-rue.jpg": "3555a182-4ae4-45ba-85e0-73fc9ef5e882",
+  "images/banque/ps-balcon.jpg": "040accaf-8856-4217-8b20-f7a904930fa9",
+  "images/banque/ps-matin.jpg": "0370f8ba-1507-453b-86fb-019516adaa3d",
+  "images/banque/repas-32.jpg": "1196ee28-4caa-49b9-b0d9-35c81d01047a",
+  "images/banque/ps-fleurs.jpg": "05813528-b415-48b0-97f1-c20e30cbfe45"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/ps-couv-a.jpg",
+    "images/banque/ps-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "secrets of parisian girls who always look perfect",
+    "note": "<3"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ps-rue.jpg",
+   "en": {
+    "titre": "1. they go _everywhere on foot_",
+    "intro": "under 25 minutes? _no metro_",
+    "paragraphes": [
+     "10,000 steps a day happen on their way _to the bakery, the office, the bar_",
+     "walking is the workout, _no gym after_"
+    ],
+    "chute": "paris is _their treadmill_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ps-balcon.jpg",
+   "en": {
+    "titre": "2. spf, _every morning_",
+    "intro": "winter, rain, _cloudy days too_",
+    "paragraphes": [
+     "daily sunscreen keeps your skin _more even_, with fewer dark spots over the years",
+     "the step _they never skip_"
+    ],
+    "chute": "sunscreen, _then everything else_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ps-matin.jpg",
+   "en": {
+    "titre": "3. light _right after waking up_",
+    "intro": "within 30 minutes, _curtains open_",
+    "paragraphes": [
+     "bright morning light helps set your body clock, so you feel _awake when you need to be_",
+     "or a walk _for a fresh baguette_"
+    ],
+    "chute": "open the window, _wake up_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-32.jpg",
+   "en": {
+    "titre": "4. they always know _where to eat_",
+    "intro": "no more _lunch panic_",
+    "paragraphes": [
+     "a good plate, not too pricey, that _fits what they want_",
+     "my tip: i snap my plate with the Calyra app and see _its calories and macros_ right away"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/ps-fleurs.jpg",
+   "en": {
+    "titre": "5. flowers _on the table_",
+    "intro": "a small bunch _from the market_",
+    "paragraphes": [
+     "fresh flowers make even a tiny flat feel _cared for_",
+     "they last a week, _so does the mood_"
+    ],
+    "chute": "pretty table, _pretty day_"
+   }
+  }
+ ]
+}

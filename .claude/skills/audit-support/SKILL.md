@@ -76,6 +76,12 @@ Réponds dans le fil : « ok 1 3 », « non 2 », « 4 : plutôt … ».
 Un point = qui, preuve courte, action proposée (texte exact du message au posteur s'il y en a un, en anglais). Les liens
 d'argent sont groupés à la fin. Pas de secret, pas de mot de passe, pas de nom complet inutile.
 
+**Prévenir Max (08/12, obligatoire)** : le récap part avec le compte Slack de Max, et Slack ne le notifie jamais de ses
+propres messages (il ne le voyait pas). Juste après l'avoir posté, le bot lui envoie un DM avec le lien du fil : fonction
+`support`, action `audit_ping` `{ date: "JJ/MM", points: N, ts: "<ts du récap>", resume: ["Paie Mellow pas partie", …] }`
+(5 titres courts au plus), appelée comme les crons (`net.http_post` avec `x-cron-secret: public.cron_secret_lire()`).
+Vérifier la réponse (`net._http_response`) ; si le DM n'est pas parti, le dire en tête du récap suivant.
+
 ## Exécution des OK
 
 - **Sans demander** (règles validées par Max le 2/12) : répondre aux questions simples déjà couvertes par une règle ; fermer

@@ -7,7 +7,7 @@
  * dans la même devise (controleSolde).
  * Rien ne part sans executer:true, demandé par l'admin après l'OK de Max.
  */
-import { appelMellow, type CoffreMellow } from "./mellow_api.ts";
+import { appelMellow, type CoffreMellow, ErreurMellow } from "./mellow_api.ts";
 import { calculerPret } from "./mellow_suivi.ts";
 
 type Supabase = { from: (t: string) => any }; // client service (même usage que les autres modules)
@@ -28,6 +28,8 @@ export interface LigneTache {
   source?: string | null;
   bonus_ids?: string[] | null;
   ruul_paiement_id?: string | null;
+  /** 08/12 (1008) : quand le quick-pay a été demandé (jamais redemandé). */
+  quick_pay_at?: string | null;
 }
 
 export const SOURCE_DEJA_PAYEE = "source déjà payée ailleurs";
@@ -304,12 +306,22 @@ export async function payerLignes(
     posteurs?: Map<string, PosteurMellow>;
     /** Ce qui peut partir au plus, dans la devise des lignes (controleSolde) : une ligne qui dépasse reste en attente. */
     budget?: number | null;
+    /**
+     * 08/12 : temps de travail d'un appel (le navigateur coupe à 150 s). Passé ce temps, les lignes pas encore vues
+     * sont rendues dans `restantes` : la page rappelle « payer » jusqu'à ce qu'il n'en reste plus.
+     */
+    limiteMs?: number;
   },
 ) {
   const res = {
     payees: 0, en_attente: 0, erreurs: 0, total: 0, pas_prets: 0, montant_pas_prets: 0,
     details: [] as Record<string, unknown>[],
+    /** Les clés traitées par cet appel (payées, bloquées, en erreur…) : la page ne les renvoie pas au paquet suivant. */
+    vues: [] as string[],
+    /** Les lignes prêtes pas encore vues, faute de temps : à reprendre au paquet suivant. */
+    restantes: 0,
   };
+  const debut = Date.now();
   const posteurs = opts.posteurs ?? await lirePosteurs(supabase, lignes.map((l) => l.poster_id));
   const { pretes, attente } = trierLignes(lignes, posteurs);
   // Pas prêts : rien n'est créé chez Mellow ni écrit (statut inchangé) ; la ligne partira à un passage suivant.
@@ -320,6 +332,11 @@ export async function payerLignes(
   }
   let engage = 0;
   for (const { ligne: l, posteur: m, bloque } of pretes) {
+    if (opts.executer && opts.limiteMs != null && Date.now() - debut > opts.limiteMs) {
+      res.restantes++;
+      continue;
+    }
+    res.vues.push(l.cle);
     // Jamais deux paiements : la source est relue juste avant (aperçu : signalée seulement, rien n'est écrit).
     let dejaPayee: string | null;
     try {
@@ -350,6 +367,7 @@ export async function payerLignes(
       res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "solde_insuffisant", montant: l.montant });
       continue;
     }
+    let quickPayDemande = false;
     try {
       let uuid = l.tache_uuid;
       if (!uuid) {
@@ -371,7 +389,16 @@ export async function payerLignes(
         await supabase.from("mellow_posteurs").update({ blocages: null, pret: true }).eq("poster_id", m.poster_id);
         m.blocages = null;
       }
+      // 08/12 : jamais deux quick-pay. Un quick-pay déjà demandé sans « payée » écrite (appel coupé entre les deux) n'est
+      // jamais relancé : la ligne est signalée, à vérifier chez Mellow à la main.
+      if (l.quick_pay_at) {
+        res.en_attente++;
+        res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "a_verifier_chez_mellow", tache_uuid: uuid });
+        continue;
+      }
+      await supabase.from("mellow_taches").update({ quick_pay_at: new Date().toISOString() }).eq("id", l.id);
       engage += Number(l.montant);
+      quickPayDemande = true;
       await appelMellow("POST", "/customer/tasks/quick-pay", { uuid }, coffre);
       const maintenant = new Date().toISOString();
       await supabase.from("mellow_taches").update({ statut: "payee", payee_at: maintenant, erreur: null }).eq("id", l.id);
@@ -382,7 +409,11 @@ export async function payerLignes(
       res.total = arrondi(res.total + Number(l.montant));
     } catch (e) {
       const m2 = e instanceof Error ? e.message : String(e);
-      await supabase.from("mellow_taches").update({ erreur: m2.slice(0, 500) }).eq("id", l.id);
+      // Mellow a répondu au quick-pay par une erreur HTTP : rien n'est parti, la ligne pourra repartir. Sans réponse
+      // (réseau, coupure), quick_pay_at reste : la ligne ne repart plus seule (à vérifier chez Mellow).
+      const refuse = quickPayDemande && e instanceof ErreurMellow && e.statut != null && e.statut >= 400 && e.statut < 500;
+      await supabase.from("mellow_taches").update({ erreur: m2.slice(0, 500), ...(refuse ? { quick_pay_at: null } : {}) })
+        .eq("id", l.id);
       res.erreurs++;
       res.details.push({ cle: l.cle, poster_id: l.poster_id, etat: "erreur", erreur: m2.slice(0, 200) });
     }

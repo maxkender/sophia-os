@@ -814,15 +814,28 @@ Deno.serve(async (request) => {
       case "relances":
         return json(await relances(corps));
       case "payer": {
-        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id")
+        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id, quick_pay_at")
           .in("statut", ["a_creer", "creee"]);
+        // 08/12 : par paquets. `exclure` = les clés déjà vues par les paquets précédents du même clic.
+        const exclure = new Set(Array.isArray(corps.exclure) ? corps.exclure.map(String) : []);
         if (Array.isArray(corps.cles)) q = q.in("cle", corps.cles.map(String));
         const { data: brutes, error } = await q.limit(1000);
         if (error) throw new Error(error.message);
         // Une ligne « à vérifier » (plafond, calcul, bonus à valider) ne part qu'une fois validée par Max.
-        const lignes = (brutes ?? []).filter((l: { a_verifier?: string[] | null; valide_at?: string | null }) =>
-          !(l.a_verifier?.length) || l.valide_at);
+        const lignes = (brutes ?? []).filter((l: { cle: string; a_verifier?: string[] | null; valide_at?: string | null }) =>
+          !exclure.has(l.cle) && (!(l.a_verifier?.length) || l.valide_at));
         const executer = corps.executer === true;
+        // 08/12 : un seul paiement à la fois (deux clics ou deux onglets ne paient jamais deux fois la même ligne).
+        let verrou: string | null = null;
+        if (executer) {
+          verrou = new Date().toISOString();
+          const libre = new Date(Date.now() - 4 * 60_000).toISOString();
+          const { data: pris, error: ev } = await supabase.from("mellow_paie_verrou").update({ pris_at: verrou })
+            .eq("id", 1).or(`pris_at.is.null,pris_at.lt.${libre}`).select("id");
+          if (ev) throw new Error(ev.message);
+          if (!pris?.length) return json({ ok: false, error: "un paiement Mellow est déjà en cours : réessaie dans quelques minutes" });
+        }
+        try {
         const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
         const reglageMellow = (r?.valeur ?? null) as Record<string, unknown> | null;
         const serviceId = Number(reglageMellow?.service_id ?? 3086);
@@ -848,8 +861,11 @@ Deno.serve(async (request) => {
         }
         return json({
           ok: true, executer, controle_solde: controle,
-          ...(await payerLignes(supabase, coffre, aPayer, { serviceId, executer, posteurs, budget })),
+          ...(await payerLignes(supabase, coffre, aPayer, { serviceId, executer, posteurs, budget, limiteMs: executer ? 90_000 : undefined })),
         });
+        } finally {
+          if (verrou) await supabase.from("mellow_paie_verrou").update({ pris_at: null }).eq("id", 1).eq("pris_at", verrou);
+        }
       }
       // 03/12 : vérifie que la session tient sans code SMS (jamais de /login ici).
       case "tester_renouvellement": return json(await testerRenouvellement(coffre));

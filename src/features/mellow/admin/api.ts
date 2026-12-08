@@ -99,6 +99,34 @@ export interface ResultatPayer {
 export const apercuPaiementMellow = (cles: string[]): Promise<ResultatPayer> =>
   invoke<ResultatPayer>("mellow", { action: "payer", cles });
 
-/** Paiement réel : appelé seulement après la confirmation de Max (dialogue « Payer »). */
-export const payerMellow = (cles: string[]): Promise<ResultatPayer> =>
-  invoke<ResultatPayer>("mellow", { action: "payer", cles, executer: true });
+type PaquetPayer = ResultatPayer & { vues?: string[]; restantes?: number };
+
+/**
+ * Paiement réel : appelé seulement après la confirmation de Max (dialogue « Payer »).
+ * 08/12 : par paquets d'environ 90 s (le navigateur coupait à 150 s et le lot n'était pas lu en entier) : chaque paquet
+ * renvoie les clés vues, le suivant les exclut, jusqu'à ce qu'il ne reste plus de ligne prête à voir. Un seul paiement
+ * à la fois côté serveur (verrou) ; une ligne payée ou au quick-pay déjà demandé ne repart jamais.
+ */
+export async function payerMellow(cles: string[], invoquer = invoke): Promise<ResultatPayer> {
+  const somme: ResultatPayer = { ok: true, executer: true, payees: 0, en_attente: 0, erreurs: 0, total: 0, details: [] };
+  const vues: string[] = [];
+  for (let paquet = 0; paquet < 40; paquet++) {
+    const r = await invoquer<PaquetPayer>("mellow", { action: "payer", cles, executer: true, exclure: [...vues] });
+    if (!r.ok) return paquet === 0 ? r : { ...somme, ok: false, error: r.error };
+    somme.payees += r.payees ?? 0;
+    somme.en_attente += r.en_attente ?? 0;
+    somme.erreurs += r.erreurs ?? 0;
+    somme.total = Math.round((somme.total + (r.total ?? 0)) * 100) / 100;
+    if (paquet === 0) {
+      somme.pas_prets = r.pas_prets;
+      somme.montant_pas_prets = r.montant_pas_prets;
+      somme.details.push(...(r.details ?? []));
+    } else {
+      // Les « pas prêts » reviennent à chaque paquet : comptés une fois.
+      somme.details.push(...(r.details ?? []).filter((d) => d.etat !== "pas_pret" && d.etat !== "pas_sur_mellow"));
+    }
+    vues.push(...(r.vues ?? []));
+    if (!r.restantes || !(r.vues?.length)) break;
+  }
+  return somme;
+}

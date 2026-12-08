@@ -8,6 +8,7 @@
  * y a 3 à 10 jours) contre celle des 7 jours d'avant. Avec les vues du jour, tout label serait « en baisse » : un
  * post d'hier n'a pas fini de monter.
  */
+import { estLabelNeuf } from "@/features/moteur/multiapp/angles";
 import { supabase } from "@/lib/supabase/client";
 
 export const FENETRE_JOURS = 30;
@@ -122,6 +123,16 @@ const texte = (x: unknown): string | null => (typeof x === "string" && x.trim() 
 
 function versForme(recente: unknown, nRecente: unknown, avant: unknown, nAvant: unknown): Forme {
   return { recente: nombreOuNul(recente), nRecente: nombre(nRecente), avant: nombreOuNul(avant), nAvant: nombre(nAvant) };
+}
+
+/**
+ * 08/12 (Max : « met une couleur inactif » plutôt que supprimer) : un label abandonné, sans post sur 30 jours ni
+ * compte actif, et plus neuf (un label créé il y a moins de 7 jours n'a pas encore eu le temps de poster). On ne le
+ * supprime pas : la grille le grise et le range à la fin. Sans carte (pas encore lue), on ne dit rien.
+ */
+export function estLabelInactif(carte: CarteLabel | undefined, createdAt: string | null | undefined, maintenant: number = Date.now()): boolean {
+  if (!carte || carte.posts > 0 || carte.comptes > 0) return false;
+  return !estLabelNeuf(createdAt, maintenant) && Number.isFinite(Date.parse(createdAt ?? ""));
 }
 
 export function versCartes(brut: unknown): Map<string, CarteLabel> {

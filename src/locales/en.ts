@@ -4279,6 +4279,8 @@ export const en = {
         bibliotheque: "library",
         banque: "image bank",
         bibliothequeAide: "No post in {{jours}} days: image taken from the label’s library.",
+        inactif: "inactive",
+        inactifAide: "Inactive label: no post in {{jours}} days and no active account. It isn’t deleted; it goes to the end of the grid.",
         vues: "views in {{jours}} d",
         mediane: "median per post",
         postsComptes: "{{posts}} posts · {{comptes}} accounts",

@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   aTester,
   dureeRemakes,
+  estLabelInactif,
   jourDeParis,
   languesDesExemples,
   languesDuStock,
@@ -65,6 +66,21 @@ describe("versCartes", () => {
     expect(cartes.get("l3")?.couvertureSource).toBe("post");
     expect(cartes.get("l4")?.couvertureSource).toBeNull();
     expect(cartes.get("l5")?.couvertureSource).toBe("post");
+  });
+});
+
+describe("estLabelInactif", () => {
+  const maintenant = Date.parse("2026-12-08T12:00:00Z");
+  const carte = (posts: number, comptes: number) => versCartes([{ label_id: "l", posts, comptes }]).get("l");
+  it("ni post sur 30 jours ni compte actif, et créé il y a plus de 7 jours : inactif", () => {
+    expect(estLabelInactif(carte(0, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(true);
+  });
+  it("un post, un compte actif, un label neuf ou une carte pas encore lue : pas inactif", () => {
+    expect(estLabelInactif(carte(3, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 1), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), "2026-12-04T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), null, maintenant)).toBe(false);
+    expect(estLabelInactif(undefined, "2026-11-06T00:00:00Z", maintenant)).toBe(false);
   });
 });
 

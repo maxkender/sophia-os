@@ -4289,6 +4289,8 @@ export const fr = {
         bibliotheque: "bibliothèque",
         banque: "banque d’images",
         bibliothequeAide: "Aucun post sur {{jours}} jours : image prise dans la bibliothèque du label.",
+        inactif: "inactif",
+        inactifAide: "Label inactif : aucun post sur {{jours}} jours et aucun compte actif. Il n’est pas supprimé ; il passe en fin de grille.",
         vues: "vues sur {{jours}} j",
         mediane: "médiane par post",
         postsComptes: "{{posts}} posts · {{comptes}} comptes",

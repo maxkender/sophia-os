@@ -1,0 +1,347 @@
+{
+ "id": "md-066",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "36817de6-331e-4dbd-971c-f9a178dc6ab4",
+ "titre": {
+  "en": "Paintings With A Story Nobody Tells You",
+  "el": "Πίνακες με ιστορίες που δεν ξέρεις",
+  "es-419": "Pinturas con una historia que nadie te cuenta",
+  "it": "Quadri con una storia che nessuno ti racconta",
+  "fr": "Des tableaux à l'histoire qu'on ne raconte jamais",
+  "hu": "Festmények titkolt történettel",
+  "sr": "Slike s pričom koju vam niko ne priča",
+  "hr": "Slike s pričom koju vam nitko ne priča",
+  "lv": "Gleznas ar stāstu, ko neviens nestāsta",
+  "ro": "Tablouri cu o poveste pe care nu ți-o spune nimeni",
+  "pt-BR": "Quadros com histórias que ninguém conta",
+  "cs": "Obrazy s příběhem, který ti nikdo neřekne",
+  "de": "Gemälde, deren Geschichte keiner erzählt",
+  "tr": "Kimsenin anlatmadığı hikâyeleri olan tablolar"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #ghirlandaio #ingres #museum",
+  "el": "#ιστορίατέχνης #ζωγραφική #ghirlandaio #ingres #μουσείο",
+  "es-419": "#historiadelarte #pintura #ghirlandaio #ingres #museo",
+  "it": "#storiadellarte #pittura #ghirlandaio #ingres #museo",
+  "fr": "#histoiredelart #peinture #ghirlandaio #ingres #musée",
+  "hu": "#művészettörténet #festészet #ghirlandaio #ingres #múzeum",
+  "sr": "#istorijaumetnosti #slikarstvo #ghirlandaio #ingres #muzej",
+  "hr": "#povijestumjetnosti #slikarstvo #ghirlandaio #ingres #muzej",
+  "lv": "#mākslasvēsture #glezniecība #ghirlandaio #ingres #muzejs",
+  "ro": "#istoriaartei #pictură #ghirlandaio #ingres #muzeu",
+  "pt-BR": "#historiadaarte #pintura #ghirlandaio #ingres #museu",
+  "cs": "#dějinyumění #malířství #ghirlandaio #ingres #muzeum",
+  "de": "#kunstgeschichte #malerei #ghirlandaio #ingres #museum",
+  "tr": "#sanattarihi #resim #ghirlandaio #ingres #müze"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/ghirlandaio-sassetti.jpg": {
+   "musee": "The Met",
+   "id": "436489",
+   "titre": "Francesco Sassetti (1421–1490) and His Son Teodoro",
+   "artiste": "Domenico Ghirlandaio (Domenico Bigordi)",
+   "date": "ca. 1488",
+   "url": "https://www.metmuseum.org/art/collection/search/436489"
+  },
+  "images/oeuvres/ghirlandaio-selvaggia.jpg": {
+   "musee": "The Met",
+   "id": "436491",
+   "titre": "Selvaggia Sassetti (born 1470)",
+   "artiste": "Davide Ghirlandaio (David Bigordi)",
+   "date": "ca. 1487–88",
+   "url": "https://www.metmuseum.org/art/collection/search/436491"
+  },
+  "images/oeuvres/ingres-cave.jpg": {
+   "musee": "The Met",
+   "id": "436707",
+   "titre": "Madame Edmond Cavé (Marie-Elisabeth Blavot, ca. 1806–1883)",
+   "artiste": "Jean Auguste Dominique Ingres",
+   "date": "ca. 1831–34",
+   "url": "https://www.metmuseum.org/art/collection/search/436707"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin11-03.jpg": "https://www.pinterest.com/pin/882001908310273783/"
+ },
+ "notes": "Déclinaison G1 de md-025 (« Paintings With A Story Nobody Tells You », 0/3 dans la boîte du 8/12 ; it 4,2 k, r 4,9) : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts : aucune déjà postée. Faits vérifiés : Domenico Ghirlandaio, Francesco Sassetti et son fils Teodoro (vers 1488) : directeur général de la banque Médicis ; Teodoro II, nommé d'après un frère aîné mort ; pertes de la filiale de Lyon ; mort en 1490 (fiche du Met). Davide Ghirlandaio, Selvaggia Sassetti (vers 1487-88), née en 1470 ; collier de corail. Ingres, Madame Edmond Cavé (vers 1831-34) : Marie-Élisabeth Blavot (Mme Boulanger, puis Cavé), liée à Delacroix dans les années 1830 ; Le Dessin sans maître, salué par Delacroix (Revue des Deux Mondes, 1850). Slide Artura : version `cta A`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify du 7/12), jamais d'image IA. EN ATTENTE (8/12) : prête et traduite, refusée le 8/12 (accroche_voisine : rattrapage pt-BR de md-025 le même jour) ; à livrer un jour suivant.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin11-03.jpg",
+   "en": {
+    "titre": "Paintings With A Story Nobody Tells You"
+   },
+   "el": {
+    "titre": "Πίνακες με ιστορίες που δεν ξέρεις"
+   },
+   "es-419": {
+    "titre": "Pinturas con una historia que nadie te cuenta"
+   },
+   "it": {
+    "titre": "Quadri con una storia che nessuno ti racconta"
+   },
+   "fr": {
+    "titre": "Des tableaux à l'histoire qu'on ne raconte jamais"
+   },
+   "hu": {
+    "titre": "Festmények titkolt történettel"
+   },
+   "sr": {
+    "titre": "Slike s pričom koju vam niko ne priča"
+   },
+   "hr": {
+    "titre": "Slike s pričom koju vam nitko ne priča"
+   },
+   "lv": {
+    "titre": "Gleznas ar stāstu, ko neviens nestāsta"
+   },
+   "ro": {
+    "titre": "Tablouri cu o poveste pe care nu ți-o spune nimeni"
+   },
+   "pt-BR": {
+    "titre": "Quadros com histórias que ninguém conta"
+   },
+   "cs": {
+    "titre": "Obrazy s příběhem, který ti nikdo neřekne"
+   },
+   "de": {
+    "titre": "Gemälde, deren Geschichte keiner erzählt"
+   },
+   "tr": {
+    "titre": "Kimsenin anlatmadığı hikâyeleri olan tablolar"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ghirlandaio-sassetti.jpg",
+   "en": {
+    "titre": "Francesco Sassetti and His Son Teodoro",
+    "texte": "shows the manager of the Medici bank with his little boy. Teodoro was named after an older brother who had died, and losses at the bank's Lyon branch nearly ruined Sassetti before his death in 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "el": {
+    "titre": "Ο Φραντσέσκο Σασέτι και ο γιος του Θεόδωρος",
+    "texte": "δείχνει τον διευθυντή της τράπεζας των Μεδίκων με το μικρό του αγόρι. Ο Θεόδωρος πήρε το όνομα ενός μεγαλύτερου αδελφού που είχε πεθάνει, και οι ζημιές του υποκαταστήματος της Λυών παραλίγο να καταστρέψουν τον Σασέτι πριν πεθάνει το 1490.",
+    "artiste": "Ντομένικο Γκιρλαντάιο"
+   },
+   "es-419": {
+    "titre": "Francesco Sassetti y su hijo Teodoro",
+    "texte": "muestra al director del banco de los Médici con su hijo pequeño. Teodoro recibió el nombre de un hermano mayor que había muerto, y las pérdidas de la sucursal de Lyon casi arruinaron a Sassetti antes de su muerte en 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "it": {
+    "titre": "Francesco Sassetti e il figlio Teodoro",
+    "texte": "mostra il direttore del banco dei Medici con il suo bambino. Teodoro porta il nome di un fratello maggiore morto, e le perdite della filiale di Lione quasi rovinarono Sassetti prima della sua morte nel 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "fr": {
+    "titre": "Francesco Sassetti et son fils Teodoro",
+    "texte": "montre le directeur de la banque des Médicis avec son petit garçon. Teodoro porte le prénom d'un frère aîné mort avant lui, et les pertes de la filiale de Lyon ont failli ruiner Sassetti avant sa mort en 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "hu": {
+    "titre": "Francesco Sassetti és fia, Teodoro",
+    "texte": "a Medici-bank igazgatóját mutatja kisfiával. Teodoro egy meghalt bátyja nevét kapta, a bank lyoni fiókjának veszteségei pedig 1490-es halála előtt majdnem tönkretették Sassettit.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "sr": {
+    "titre": "Frančesko Saseti i sin Teodoro",
+    "texte": "prikazuje direktora banke Medičijevih sa malim sinom. Teodoro je dobio ime po starijem bratu koji je umro, a gubici filijale u Lionu umalo su upropastili Sasetija pre njegove smrti 1490.",
+    "artiste": "Domeniko Girlandajo"
+   },
+   "hr": {
+    "titre": "Francesco Sassetti i sin Teodoro",
+    "texte": "prikazuje ravnatelja banke Medicijevih s malim sinom. Teodoro je dobio ime po starijem bratu koji je umro, a gubici podružnice u Lyonu umalo su upropastili Sassettija prije njegove smrti 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "lv": {
+    "titre": "Frančesko Saseti ar dēlu Teodoro",
+    "texte": "attēlo Mediči bankas vadītāju ar mazo dēlu. Teodoro tika nosaukts mirušā vecākā brāļa vārdā, un bankas Lionas filiāles zaudējumi gandrīz izputināja Saseti pirms viņa nāves 1490. gadā.",
+    "artiste": "Domeniko Girlandajo"
+   },
+   "ro": {
+    "titre": "Francesco Sassetti și fiul său Teodoro",
+    "texte": "îl arată pe directorul băncii Medici cu băiețelul său. Teodoro a primit numele unui frate mai mare care murise, iar pierderile filialei din Lyon aproape l-au ruinat pe Sassetti înainte de moartea sa, în 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "pt-BR": {
+    "titre": "Francesco Sassetti e seu filho Teodoro",
+    "texte": "mostra o diretor do banco dos Médici com o filho pequeno. Teodoro recebeu o nome de um irmão mais velho que tinha morrido, e as perdas da filial de Lyon quase arruinaram Sassetti antes de sua morte, em 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "cs": {
+    "titre": "Francesco Sassetti se synem Teodorem",
+    "texte": "zachycuje ředitele banky Medicejských s malým synem. Teodoro dostal jméno po starším bratrovi, který zemřel, a ztráty lyonské pobočky Sassettiho málem zruinovaly ještě před jeho smrtí v roce 1490.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "de": {
+    "titre": "Francesco Sassetti und sein Sohn Teodoro",
+    "texte": "zeigt den Leiter der Medici-Bank mit seinem kleinen Sohn. Teodoro wurde nach einem verstorbenen älteren Bruder benannt, und die Verluste der Filiale in Lyon ruinierten Sassetti fast, bevor er 1490 starb.",
+    "artiste": "Domenico Ghirlandaio"
+   },
+   "tr": {
+    "titre": "Francesco Sassetti ve oğlu Teodoro",
+    "texte": "Medici bankasının müdürünü küçük oğluyla gösteriyor. Teodoro'ya ölen ağabeyinin adı verildi; bankanın Lyon şubesinin zararları Sassetti'yi 1490'daki ölümünden önce neredeyse batırdı.",
+    "artiste": "Domenico Ghirlandaio"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ghirlandaio-selvaggia.jpg",
+   "en": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "is Francesco's daughter, painted at about seventeen by Davide Ghirlandaio, Domenico's younger brother. I learned to see what her coral necklace told everyone about her family on Artura, one artwork a day with its story.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "el": {
+    "titre": "Σελβάτζα Σασέτι",
+    "texte": "είναι η κόρη του Φραντσέσκο, ζωγραφισμένη γύρω στα δεκαεπτά της από τον Νταβίντε Γκιρλαντάιο, μικρότερο αδελφό του Ντομένικο. Έμαθα να βλέπω τι έλεγε σε όλους το κοραλλένιο κολιέ της για την οικογένειά της στην εφαρμογή Artura, ένα έργο τη μέρα με την ιστορία του.",
+    "artiste": "Νταβίντε Γκιρλαντάιο"
+   },
+   "es-419": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "es la hija de Francesco, pintada hacia los diecisiete años por Davide Ghirlandaio, el hermano menor de Domenico. Aprendí a ver lo que su collar de coral les decía a todos sobre su familia en la app Artura, una obra al día con su historia.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "it": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "è la figlia di Francesco, ritratta verso i diciassette anni da Davide Ghirlandaio, il fratello minore di Domenico. Ho imparato a vedere cosa diceva a tutti della sua famiglia la collana di corallo sull'app Artura, un'opera al giorno con la sua storia.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "fr": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "est la fille de Francesco, peinte vers dix-sept ans par Davide Ghirlandaio, le frère cadet de Domenico. J'ai appris à voir ce que son collier de corail disait de sa famille dans l'appli Artura, une œuvre par jour avec son histoire.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "hu": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "Francesco lánya, akit tizenhét éves kora körül festett meg Davide Ghirlandaio, Domenico öccse. Az Artura appban tanultam meg látni, mit árult el mindenkinek a családjáról a korallnyaklánca, napi egy műalkotás a történetével.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "sr": {
+    "titre": "Selvađa Saseti",
+    "texte": "je Frančeskova ćerka, naslikana sa oko sedamnaest godina, delo Davidea Girlandaja, Domenikovog mlađeg brata. U aplikaciji Artura naučila sam da vidim šta je njena koralna ogrlica svima govorila o njenoj porodici, jedno delo dnevno sa svojom pričom.",
+    "artiste": "Davide Girlandajo"
+   },
+   "hr": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "je Francescova kći, naslikana sa sedamnaestak godina, djelo Davidea Ghirlandaja, Domenicova mlađeg brata. U aplikaciji Artura naučila sam vidjeti što je njezina koraljna ogrlica svima govorila o njezinoj obitelji, jedno djelo dnevno sa svojom pričom.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "lv": {
+    "titre": "Selvadža Saseti",
+    "texte": "ir Frančesko meita, ap septiņpadsmit gadu vecumā gleznota; to gleznoja Davide Girlandajo, Domeniko jaunākais brālis. Lietotnē Artura iemācījos redzēt, ko viņas koraļļu kaklarota visiem stāstīja par viņas ģimeni, viens mākslas darbs dienā ar savu stāstu.",
+    "artiste": "Davide Girlandajo"
+   },
+   "ro": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "este fiica lui Francesco, pictată pe la șaptesprezece ani de Davide Ghirlandaio, fratele mai mic al lui Domenico. Am învățat să văd ce le spunea tuturor colierul ei de coral despre familia ei în aplicația Artura, o operă pe zi cu povestea ei.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "pt-BR": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "é a filha de Francesco, pintada por volta dos dezessete anos por Davide Ghirlandaio, irmão mais novo de Domenico. Aprendi a ver o que o colar de coral dela dizia a todos sobre a família no app Artura, uma obra por dia com a sua história.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "cs": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "je Francescova dcera, kterou kolem sedmnácti let namaloval Davide Ghirlandaio, Domenicův mladší bratr. V aplikaci Artura jsem se naučila vidět, co její korálový náhrdelník všem říkal o její rodině, jedno dílo denně s jeho příběhem.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "de": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "ist Francescos Tochter, gemalt mit etwa siebzehn von Davide Ghirlandaio, Domenicos jüngerem Bruder. In der App Artura habe ich gelernt zu sehen, was ihre Korallenkette allen über ihre Familie verriet, ein Kunstwerk am Tag mit seiner Geschichte.",
+    "artiste": "Davide Ghirlandaio"
+   },
+   "tr": {
+    "titre": "Selvaggia Sassetti",
+    "texte": "Francesco'nun kızı; onu on yedi yaşlarındayken Domenico'nun küçük kardeşi Davide Ghirlandaio resmetti. Mercan kolyesinin herkese ailesi hakkında ne söylediğini görmeyi Artura uygulamasında öğrendim, her gün bir eser ve hikâyesi.",
+    "artiste": "Davide Ghirlandaio"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/ingres-cave.jpg",
+   "en": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "was painted by Ingres around 1831. In those years she was close to Delacroix, Ingres's great rival. Later she wrote a drawing manual, and Delacroix praised it in print.",
+    "artiste": "Ingres"
+   },
+   "el": {
+    "titre": "Η κυρία Εντμόν Καβέ",
+    "texte": "ζωγραφίστηκε από τον Ενγκρ γύρω στο 1831. Εκείνα τα χρόνια ήταν κοντά στον Ντελακρουά, τον μεγάλο αντίπαλο του Ενγκρ. Αργότερα έγραψε ένα εγχειρίδιο σχεδίου, και ο Ντελακρουά το επαίνεσε δημόσια.",
+    "artiste": "Ενγκρ"
+   },
+   "es-419": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "fue pintada por Ingres hacia 1831. En esos años era cercana a Delacroix, el gran rival de Ingres. Más tarde escribió un manual de dibujo, y Delacroix lo elogió por escrito.",
+    "artiste": "Ingres"
+   },
+   "it": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "fu dipinta da Ingres verso il 1831. In quegli anni era legata a Delacroix, il grande rivale di Ingres. Più tardi scrisse un manuale di disegno, e Delacroix lo lodò in un articolo.",
+    "artiste": "Ingres"
+   },
+   "fr": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "a été peinte par Ingres vers 1831. À cette époque, elle était proche de Delacroix, le grand rival d'Ingres. Plus tard, elle a écrit un manuel de dessin, et Delacroix en a fait l'éloge dans un article.",
+    "artiste": "Ingres"
+   },
+   "hu": {
+    "titre": "Edmond Cavé asszony",
+    "texte": "portréját Ingres festette 1831 körül. Ezekben az években közel állt Delacroix-hoz, Ingres nagy riválisához. Később rajzkézikönyvet írt, és Delacroix nyomtatásban dicsérte meg.",
+    "artiste": "Ingres"
+   },
+   "sr": {
+    "titre": "Gospođa Edmon Kave",
+    "texte": "je naslikao Engr oko 1831. Tih godina bila je bliska sa Delakroom, Engrovim velikim rivalom. Kasnije je napisala priručnik za crtanje, a Delakroa ga je javno pohvalio u štampi.",
+    "artiste": "Engr"
+   },
+   "hr": {
+    "titre": "Gospođa Edmond Cavé",
+    "texte": "naslikao je Ingres oko 1831. Tih je godina bila bliska s Delacroixom, Ingresovim velikim suparnikom. Kasnije je napisala priručnik za crtanje, a Delacroix ga je pohvalio u tisku.",
+    "artiste": "Ingres"
+   },
+   "lv": {
+    "titre": "Madame Edmona Kavē",
+    "texte": "Engrs gleznoja ap 1831. gadu. Tajos gados viņa bija tuva Delakruā, Engra lielajam sāncensim. Vēlāk viņa uzrakstīja zīmēšanas rokasgrāmatu, un Delakruā to presē uzslavēja.",
+    "artiste": "Engrs"
+   },
+   "ro": {
+    "titre": "Doamna Edmond Cavé",
+    "texte": "a fost pictată de Ingres în jurul anului 1831. În acei ani era apropiată de Delacroix, marele rival al lui Ingres. Mai târziu a scris un manual de desen, iar Delacroix l-a lăudat într-un articol.",
+    "artiste": "Ingres"
+   },
+   "pt-BR": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "foi pintada por Ingres por volta de 1831. Naqueles anos, ela era próxima de Delacroix, o grande rival de Ingres. Mais tarde escreveu um manual de desenho, e Delacroix o elogiou num artigo.",
+    "artiste": "Ingres"
+   },
+   "cs": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "namaloval Ingres kolem roku 1831. V těch letech měla blízko k Delacroixovi, Ingresovu velkému rivalovi. Později napsala příručku kreslení a Delacroix ji veřejně pochválil v tisku.",
+    "artiste": "Ingres"
+   },
+   "de": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "wurde um 1831 von Ingres gemalt. In jenen Jahren stand sie Delacroix nahe, dem großen Rivalen von Ingres. Später schrieb sie ein Zeichenlehrbuch, und Delacroix lobte es öffentlich.",
+    "artiste": "Ingres"
+   },
+   "tr": {
+    "titre": "Madame Edmond Cavé",
+    "texte": "1831 civarında Ingres tarafından yapıldı. O yıllarda Ingres'in büyük rakibi Delacroix'ya yakındı. Daha sonra bir çizim kitabı yazdı ve Delacroix onu bir makalede övdü.",
+    "artiste": "Ingres"
+   }
+  }
+ ]
+}

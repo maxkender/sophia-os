@@ -1,0 +1,573 @@
+{
+ "id": "iv-020",
+ "theme": "amarillo",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7679270272150654226",
+  "vues": 23600,
+  "publie_le": "2026-08-29",
+  "accroche": "3 Hobbies que puedes hacer si estás aburrida"
+ },
+ "titre": {
+  "es": "3 Hobbies que puedes hacer si estás aburrida",
+  "en": "3 Hobbies you can do when you're bored",
+  "sr": "3 hobija za kad ti je dosadno",
+  "hu": "3 hobbi, amibe belekezdhetsz, ha unatkozol",
+  "it": "3 hobby da fare quando ti annoi",
+  "ro": "3 hobby-uri de făcut când te plictisești",
+  "de": "3 Hobbys für Tage, an denen dir langweilig ist"
+ },
+ "legendes": {
+  "es": "Para cuando el móvil ya no te entretiene ☀️🍵 #hobbies #aburrida #aprender #ideas #fyp",
+  "en": "For when your phone just isn't fun anymore ☀️🍵 #hobbies #bored #learning #ideas #fyp",
+  "sr": "Za kad ti ni telefon više nije zanimljiv ☀️🍵 #hobiji #dosada #učenje #ideje #fyp",
+  "hu": "Amikor már a telefon sem szórakoztat ☀️🍵 #hobbi #unalom #tanulás #ötletek #fyp",
+  "it": "Per quando il telefono non ti diverte più ☀️🍵 #hobby #noia #imparare #idee #fyp",
+  "ro": "Pentru când nici telefonul nu te mai distrează ☀️🍵 #hobby #plictiseala #invatare #idei #fyp",
+  "de": "Für Tage, an denen das Handy auch nicht mehr hilft ☀️🍵 #hobbys #langeweile #lernen #ideen #fyp"
+ },
+ "musique": {
+  "titre": "swing lynn",
+  "url": "https://www.tiktok.com/music/swing-lynn-6805307191386557190"
+ },
+ "notes": "Remake (règle du 6/12) de son post prouvé du 29/8 (23,6 k vues) « 3 Hobbies que puedes hacer si estás aburrida » : son accroche, sa promesse et ses 5 slides, nos hobbies à nous, jamais les siens (cryptographie Atbash, lettering, photographie) ni sa fin. Artura au point 2, logo au rendu. Faits : Under the Wave off Kanagawa (La Grande Vague) de Hokusai, vers 1830–32, fait partie de la série Trente-six vues du mont Fuji (Met 45434) ; chanoyu, le nom japonais de la cérémonie du thé. 7 langues traduites à la main (7/12).",
+ "oeuvres": {
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/objets/bol-the-2.png": {
+   "musee": "The Met",
+   "id": "39564",
+   "titre": "Tea bowl",
+   "artiste": "",
+   "date": "13th–14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/39564"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/objets/encrier-plumier.png": {
+   "musee": "The Met",
+   "id": "443578",
+   "titre": "Pen Case and Inkwell",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/443578"
+  },
+  "images/oeuvres/grande-vague.jpg": {
+   "musee": "The Met",
+   "id": "45434",
+   "titre": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "artiste": "Katsushika Hokusai",
+   "date": "ca. 1830–32",
+   "url": "https://www.metmuseum.org/art/collection/search/45434"
+  },
+  "images/objets/theiere.png": {
+   "musee": "The Met",
+   "id": "687439",
+   "titre": "Teapot",
+   "artiste": "Saint-Cloud factory",
+   "date": "ca. 1720–30",
+   "url": "https://www.metmuseum.org/art/collection/search/687439"
+  },
+  "images/objets/bol-the.png": {
+   "musee": "The Met",
+   "id": "51226",
+   "titre": "Tea bowl",
+   "artiste": "",
+   "date": "13th century",
+   "url": "https://www.metmuseum.org/art/collection/search/51226"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": -10,
+     "y": -30,
+     "l": 230,
+     "rot": -8
+    },
+    {
+     "image": "images/objets/bol-the-2.png",
+     "x": 740,
+     "y": 1020,
+     "l": 300,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 840,
+     "y": 170
+    },
+    {
+     "type": "spirale",
+     "x": 170,
+     "y": 1110
+    }
+   ],
+   "es": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies que",
+     "puedes {hacer}",
+     "si estás",
+     "{aburrida}"
+    ]
+   },
+   "en": {
+    "numero": "3",
+    "lignes": [
+     "Hobbies you",
+     "can {do} when",
+     "you're",
+     "{bored}"
+    ]
+   },
+   "sr": {
+    "numero": "3",
+    "lignes": [
+     "Hobija",
+     "za kad ti je",
+     "{dosadno}"
+    ]
+   },
+   "hu": {
+    "numero": "3",
+    "lignes": [
+     "Hobbi, amibe",
+     "{belekezdhetsz},",
+     "ha {unatkozol}"
+    ]
+   },
+   "it": {
+    "numero": "3",
+    "lignes": [
+     "Hobby da",
+     "{fare} quando",
+     "ti {annoi}"
+    ]
+   },
+   "ro": {
+    "numero": "3",
+    "lignes": [
+     "Hobby-uri",
+     "de {făcut} când",
+     "te {plictisești}"
+    ]
+   },
+   "de": {
+    "numero": "3",
+    "lignes": [
+     "Hobbys für",
+     "Tage, an denen",
+     "dir {langweilig}",
+     "ist"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 780,
+     "y": 380,
+     "l": 250,
+     "rot": 5
+    },
+    {
+     "image": "images/objets/encrier-plumier.png",
+     "x": 820,
+     "y": 760,
+     "l": 420,
+     "rot": -72
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 900,
+     "y": 120,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Escribir cartas",
+    "texte": "¿Cuándo fue la última vez que escribiste una **carta a mano**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Papel y sobres bonitos",
+     "Sellos y lacre",
+     "Amigos por carta",
+     "Una carta a tu futuro"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Write letters",
+    "texte": "When did you last write a **handwritten letter**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Pretty paper",
+     "Stamps and wax",
+     "Pen pals",
+     "A letter to future you"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Pišeš pisma",
+    "texte": "Kada si poslednji put napisala **pismo rukom**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Lep papir i koverte",
+     "Marke i pečatni vosak",
+     "Prijatelje za dopisivanje",
+     "Pismo za budućnost"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Levelet írni",
+    "texte": "Mikor írtál utoljára **kézzel levelet**?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Szép papír és boríték",
+     "Bélyeg és pecsétviasz",
+     "Levelezőtársak",
+     "Levél a jövődnek"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Scrivere lettere",
+    "texte": "Quand'è l'ultima volta che hai scritto una **lettera a mano**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Carta e buste belle",
+     "Francobolli e ceralacca",
+     "Amici di penna",
+     "Una lettera al futuro"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Scrii scrisori",
+    "texte": "Când ai scris ultima oară o **scrisoare de mână**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Hârtie și plicuri",
+     "Timbre și ceară",
+     "Prieteni prin poștă",
+     "Scrisori pentru viitor"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "Briefe zu schreiben",
+    "texte": "Wann hast du zuletzt einen **Brief von Hand** geschrieben?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Schönes Briefpapier",
+     "Marken und Siegellack",
+     "Brieffreundschaften",
+     "Ein Brief an dich später"
+    ]
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/grande-vague.jpg",
+     "x": 700,
+     "y": 930,
+     "l": 360,
+     "rot": 3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 800,
+     "y": 540,
+     "l": 220
+    }
+   ],
+   "deco": [
+    {
+     "type": "spirale",
+     "x": 960,
+     "y": 180,
+     "taille": 0.6
+    }
+   ],
+   "largeur": {
+    "liste": 540
+   },
+   "es": {
+    "surtitre": "Aprende a",
+    "titre": "Copiar a los maestros",
+    "texte": "¿Sabías que **La gran ola** de **Hokusai** es un grabado de una serie de 36 vistas del **monte Fuji**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Una obra al día en **Artura**",
+     "Copiar a lápiz",
+     "Su historia"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn to",
+    "titre": "Copy the masters",
+    "texte": "Did you know **Hokusai**'s **Great Wave** is a print from a series of 36 views of **Mount Fuji**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "One artwork a day on **Artura**",
+     "Copying in pencil",
+     "Its story"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči da",
+    "titre": "Kopiraš majstore",
+    "texte": "Da li si znala da je **Veliki talas** od **Hokusaija** grafika iz serije 36 pogleda na **Fuđi**?",
+    "liste_titre": "Za početak upoznaj",
+    "liste": [
+     "Jedno delo dnevno u aplikaciji **Artura**",
+     "Kopiranje olovkom",
+     "Njegovu priču"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj meg",
+    "titre": "Mestereket másolni",
+    "texte": "Tudtad, hogy **Hokuszai** **Nagy hullám** című metszete egy 36 részes **Fudzsi**-sorozat része?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Napi egy műalkotás az **Artura** appban",
+     "Ceruzás másolás",
+     "A története"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara a",
+    "titre": "Copiare i maestri",
+    "texte": "Sapevi che **La grande onda** di **Hokusai** è una stampa di una serie di 36 vedute del **monte Fuji**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Un'opera al giorno su **Artura**",
+     "Copiare a matita",
+     "La sua storia"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață să",
+    "titre": "Copiezi maeștrii",
+    "texte": "Știai că **Marele val** al lui **Hokusai** e o gravură dintr-o serie de 36 de priveliști ale **muntelui Fuji**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "O operă pe zi în **Artura**",
+     "Copierea în creion",
+     "Povestea ei"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne,",
+    "titre": "Meister zu kopieren",
+    "texte": "Wusstest du, dass **Hokusais** **Große Welle** ein Druck aus einer Serie mit 36 Ansichten des **Fuji** ist?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Ein Kunstwerk pro Tag mit **Artura**",
+     "Mit Bleistift kopieren",
+     "Seine Geschichte"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/theiere.png",
+     "x": 800,
+     "y": 540,
+     "l": 220,
+     "rot": 6
+    },
+    {
+     "image": "images/objets/bol-the.png",
+     "x": 700,
+     "y": 980,
+     "l": 340,
+     "rot": -4
+    }
+   ],
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 880,
+     "y": 110,
+     "taille": 0.7
+    }
+   ],
+   "largeur": {
+    "liste": 600
+   },
+   "es": {
+    "surtitre": "Aprende",
+    "titre": "Ceremonia del té",
+    "texte": "¿Sabías que en Japón preparar el té es todo un arte llamado **chanoyu**?",
+    "liste_titre": "Empieza aprendiendo",
+    "liste": [
+     "Tipos de té",
+     "Preparar un matcha",
+     "Los cuencos de té",
+     "El ritual japonés"
+    ]
+   },
+   "en": {
+    "surtitre": "Learn",
+    "titre": "The tea ceremony",
+    "texte": "Did you know that in Japan making tea is an art called **chanoyu**?",
+    "liste_titre": "Start by learning",
+    "liste": [
+     "Types of tea",
+     "Making matcha",
+     "Tea bowls",
+     "The Japanese ritual"
+    ]
+   },
+   "sr": {
+    "surtitre": "Nauči",
+    "titre": "Ceremoniju čaja",
+    "texte": "Da li si znala da je u Japanu priprema čaja umetnost koja se zove **čanoju**?",
+    "liste_titre": "Za početak nauči",
+    "liste": [
+     "Vrste čaja",
+     "Pripremu matče",
+     "Činije za čaj",
+     "Japanski ritual"
+    ]
+   },
+   "hu": {
+    "surtitre": "Tanulj",
+    "titre": "Teaceremóniát",
+    "texte": "Tudtad, hogy Japánban a teakészítés művészet, a neve **csanoju**?",
+    "liste_titre": "Kezdd ezekkel",
+    "liste": [
+     "Teafajták",
+     "A matcha elkészítése",
+     "Teástálak",
+     "A japán szertartás"
+    ]
+   },
+   "it": {
+    "surtitre": "Impara",
+    "titre": "La cerimonia del tè",
+    "texte": "Sapevi che in Giappone preparare il tè è un'arte chiamata **chanoyu**?",
+    "liste_titre": "Inizia imparando",
+    "liste": [
+     "Tipi di tè",
+     "Preparare un matcha",
+     "Le ciotole da tè",
+     "Il rituale giapponese"
+    ]
+   },
+   "ro": {
+    "surtitre": "Învață",
+    "titre": "Ceremonia ceaiului",
+    "texte": "Știai că în Japonia prepararea ceaiului e o artă numită **chanoyu**?",
+    "liste_titre": "Începe cu",
+    "liste": [
+     "Tipuri de ceai",
+     "Prepararea unui matcha",
+     "Bolurile de ceai",
+     "Ritualul japonez"
+    ]
+   },
+   "de": {
+    "surtitre": "Lerne",
+    "titre": "die Teezeremonie",
+    "texte": "Wusstest du, dass Teezubereitung in Japan eine Kunst namens **Chanoyu** ist?",
+    "liste_titre": "Fang damit an",
+    "liste": [
+     "Teesorten",
+     "Matcha zubereiten",
+     "Teeschalen",
+     "Das japanische Ritual"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "deco": [
+    {
+     "type": "etoiles",
+     "x": 800,
+     "y": 140
+    },
+    {
+     "type": "coeur",
+     "x": 860,
+     "y": 930
+    },
+    {
+     "type": "traits",
+     "x": 90,
+     "y": 1240
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Que el {aburrimiento} te lleve a algo {nuevo}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Let {boredom} lead you to something {new}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Neka te {dosada} odvede do nečeg {novog}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Vigyen az {unalom} valami {új} felé"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Lascia che la {noia} ti porti a qualcosa di {nuovo}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Lasă {plictiseala} să te ducă spre ceva {nou}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lass dich von {Langeweile} zu etwas {Neuem} führen"
+    ]
+   }
+  }
+ ]
+}

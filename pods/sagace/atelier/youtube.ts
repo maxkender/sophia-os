@@ -208,6 +208,9 @@ const REGION: Record<string, { hl: string; gl: string }> = {
   bg: { hl: "bg", gl: "BG" },
   fi: { hl: "fi", gl: "FI" },
   lt: { hl: "lt", gl: "LT" },
+  da: { hl: "da", gl: "DK" },
+  et: { hl: "et", gl: "EE" },
+  nl: { hl: "nl", gl: "NL" },
 };
 
 const ENTETES = {
@@ -348,6 +351,12 @@ export function dateAppli(date: string, langue = "en"): string {
     const mot = { "m.": f("metus", "metus", "metų"), "mėn.": f("mėnesį", "mėnesius", "mėnesių"), "sav.": f("savaitę", "savaites", "savaičių"), "d.": f("dieną", "dienas", "dienų"), "val.": f("valandą", "valandas", "valandų"), "min.": f("minutę", "minutes", "minučių") }[lt[2]];
     return `prieš ${k} ${mot}`;
   }
+  // et : la page abrège (« 5 a eest ») ; l'appli écrit « 5 aasta eest ».
+  const et = date.match(/^(\d+)\s*(a|kuu|näd\.|p|t|min)\s+eest$/);
+  if (langue === "et" && et) {
+    const mot = { a: "aasta", kuu: "kuu", "näd.": "nädala", p: "päeva", t: "tunni", min: "minuti" }[et[2]];
+    return `${et[1]} ${mot} eest`;
+  }
   const sk = date.match(/^pred (\d+)\s*(r\.|mes\.|týž\.|d\.|hod\.|min\.)$/);
   if (langue === "sk" && sk) {
     const un = sk[1] === "1";
@@ -397,7 +406,7 @@ export async function details(id: string, langue = "en", recherche?: string): Pr
     titre: r.titre,
     chaine: r.chaine,
     // Sans unité (moins de 1 000 vues), la page écrit déjà le mot accordé au nombre : on le garde.
-    vues: langue === "sv" && r.vues_exactes !== null ? vuesSuedoises(r.vues_exactes) : langue === "lt" && r.vues_exactes !== null && r.vues_exactes < 1000 ? vuesLituaniennes(r.vues_exactes) : ["pl", "sk", "hr", "lv", "bg", "fi"].includes(langue) && !/[^\d\s.,]/.test(r.vues_courtes ?? "") ? r.vues : VUES_LOCALES[langue] && r.vues_courtes ? VUES_LOCALES[langue](r.vues_courtes) : r.vues_exactes !== null ? formatVues(r.vues_exactes, langue) : r.vues,
+    vues: langue === "da" && r.vues_exactes !== null ? vuesDanoises(r.vues_exactes) : langue === "sv" && r.vues_exactes !== null ? vuesSuedoises(r.vues_exactes) : langue === "lt" && r.vues_exactes !== null && r.vues_exactes < 1000 ? vuesLituaniennes(r.vues_exactes) : ["pl", "sk", "hr", "lv", "bg", "fi", "et", "nl"].includes(langue) && !/[^\d\s.,]/.test(r.vues_courtes ?? "") ? r.vues : VUES_LOCALES[langue] && r.vues_courtes ? VUES_LOCALES[langue](r.vues_courtes) : r.vues_exactes !== null ? formatVues(r.vues_exactes, langue) : r.vues,
     date: dateAppli(r.date, langue),
     // En serbe, YouTube écrit « 9.48 » : la miniature affiche toujours « 9:48 ».
     duree: (/^\d+(\.\d\d)+$/.test(r.duree) ? r.duree.replace(/\./g, ":") : r.duree).replace(/^0(\d:)/, "$1"),
@@ -431,7 +440,15 @@ const VUES_LOCALES: Record<string, (court: string) => string> = {
   bg: (c) => `${c} показвания`,
   fi: (c) => `${c} katselukertaa`,
   lt: (c) => `${c} peržiūrų`,
+  et: (c) => `${c} vaatamist`,
+  nl: (c) => `${c} weergaven`,
 };
+
+/** Vues en da : la page n'abrège pas, l'appli écrit « 22 t. visninger », « 1,2 mio. visninger ». */
+function vuesDanoises(n: number): string {
+  const tronque = (x: number) => String(x < 10 ? Math.floor(x * 10) / 10 : Math.floor(x)).replace(".", ",");
+  return n >= 1e9 ? `${tronque(n / 1e9)} mia. visninger` : n >= 1e6 ? `${tronque(n / 1e6)} mio. visninger` : n >= 1e3 ? `${tronque(n / 1e3)} t. visninger` : `${n} visninger`;
+}
 
 /** Vues en lt sous 1 000 : la page répond « 176 views », l'appli accorde « 176 peržiūros ». */
 function vuesLituaniennes(n: number): string {

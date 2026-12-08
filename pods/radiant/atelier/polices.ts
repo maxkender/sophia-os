@@ -6,6 +6,8 @@
 //   vignettes : Figtree ExtraBold (800), la plus proche de ses lettres ;
 // - Figtree Bold (700, zone `graisse: 700`) : ses plats sous « Breakfast: » et
 //   ses étiquettes plus fines de certains posts (02/12) ;
+// - Arrondie (Quicksand modifiée, OFL, polices/OFL-Arrondie.txt ; zone
+//   `police: "arrondie"`) : la police arrondie de ses posts de décembre ;
 // - la phrase du plat (« Rye bread with greens and a fried egg… ») : Figtree Medium (500) ;
 // - le titre blanc de la couverture (« healthy meals ideas ») : TikTok Sans,
 //   la police « Classic » de TikTok qu'elle y pose ;
@@ -20,6 +22,7 @@ const DOSSIER = join(import.meta.dirname, "..", "polices");
 export const POLICE = {
   gras: "RN Figtree ExtraBold",
   bold: "RN Figtree Bold",
+  arrondie: "RN Arrondie Bold",
   texte: "RN Figtree Medium",
   couverture: "RN TikTok Sans",
   appli: "RN TikTok Sans SemiBold",
@@ -29,5 +32,6 @@ export const POLICE = {
 GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-800.ttf"), POLICE.gras);
 GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-500.ttf"), POLICE.texte);
 GlobalFonts.registerFromPath(join(DOSSIER, "Figtree-700.ttf"), POLICE.bold);
+GlobalFonts.registerFromPath(join(DOSSIER, "Arrondie-700.ttf"), POLICE.arrondie);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-Regular.ttf"), POLICE.couverture);
 GlobalFonts.registerFromPath(join(DOSSIER, "TikTokSans-SemiBold.ttf"), POLICE.appli);

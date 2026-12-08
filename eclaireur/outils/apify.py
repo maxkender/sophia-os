@@ -78,6 +78,14 @@ SANS_TELECHARGEMENT = {
     "shouldDownloadCovers": False,
     "shouldDownloadSlideshowImages": False,
 }
+# 08/12 : le réseau des sessions refuse les hôtes tiktokcdn. Pour `profils`, Apify garde les images des slideshows
+# et les couvertures dans le stockage du run (`downloadLink` sur api.apify.com, autorisé) ; `planche` les lit là.
+# Mesuré le 08/12 : aucun événement facturé en plus (≈ 0,03 $ le compte à 12 posts, comme avant). Jamais les vidéos.
+IMAGES_CHEZ_APIFY = {
+    "shouldDownloadVideos": False,
+    "shouldDownloadCovers": True,
+    "shouldDownloadSlideshowImages": True,
+}
 
 
 def appel(url: str, corps: dict | None = None):
@@ -302,7 +310,7 @@ def fiche(nom: str, posts: list[dict]) -> dict:
 def profils(args) -> None:
     comptes = [c.lstrip("@").lower() for c in args.cibles]
     items, cout = lancer(
-        {"profiles": comptes, "resultsPerPage": args.posts, "profileSorting": "latest", "proxyCountryCode": args.pays, **SANS_TELECHARGEMENT},
+        {"profiles": comptes, "resultsPerPage": args.posts, "profileSorting": "latest", "proxyCountryCode": args.pays, **IMAGES_CHEZ_APIFY},
         len(comptes) * args.posts,
         args.reste,
     )
@@ -342,24 +350,31 @@ def planche(args) -> None:
             if nom and item.get("isSlideshow"):
                 posts.setdefault(nom, {})[item["id"]] = item
 
-    def image(lien: str):
-        try:
-            requete = urllib.request.Request(lien, headers={"User-Agent": "Mozilla/5.0"})
-            im = Image.open(io.BytesIO(urllib.request.urlopen(requete, timeout=40).read())).convert("RGB")
-            im.thumbnail((largeur, hauteur))
-            return im
-        except Exception:  # un lien signé expire : la case reste blanche
-            return None
+    def image(liens: list[str]):
+        # D'abord la copie chez Apify (api.apify.com), puis le lien TikTok (souvent refusé par le réseau).
+        for lien in liens:
+            try:
+                requete = urllib.request.Request(lien, headers={"User-Agent": "Mozilla/5.0"})
+                im = Image.open(io.BytesIO(urllib.request.urlopen(requete, timeout=40).read())).convert("RGB")
+                im.thumbnail((largeur, hauteur))
+                return im
+            except Exception:  # un lien signé expire, un hôte refusé : on essaie le suivant, sinon la case reste blanche
+                continue
+        return None
+
+    def chez_apify(post: dict) -> bool:
+        return any(x.get("downloadLink") for x in (post.get("slideshowImageLinks") or []))
 
     bandes = []
     for cible in args.cibles:
         nom = cible.lstrip("@").lower()
-        classes = sorted(posts.get(nom, {}).values(), key=lambda p: -(p.get("playCount") or 0))
+        # Les posts dont les images sont chez Apify d'abord (ceux de la recherche n'en ont pas), puis par vues.
+        classes = sorted(posts.get(nom, {}).values(), key=lambda p: (not chez_apify(p), -(p.get("playCount") or 0)))
         if len(classes) < args.rang:
             print(f"@{nom} : pas de slideshow relevé à ce rang (lance d'abord `profils`).")
             continue
         post = classes[args.rang - 1]
-        liens = [(x.get("downloadLink") or x.get("tiktokLink")) for x in (post.get("slideshowImageLinks") or [])][:par_bande]
+        liens = [[l for l in (x.get("downloadLink"), x.get("tiktokLink")) if l] for x in (post.get("slideshowImageLinks") or [])][:par_bande]
         with cf.ThreadPoolExecutor(par_bande) as ex:
             images = list(ex.map(image, liens))
         bande = Image.new("RGB", (largeur * par_bande, hauteur + 22), "white")

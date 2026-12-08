@@ -311,15 +311,21 @@ Sur un sujet, `cartes_max` cartes au plus ; en recherche libre, cinq par jour
 (`libre.cartes_max`). Les meilleures : mieux vaut trois cartes solides que cinq
 moyennes, et zéro carte un jour sans rien de bon est une bonne journée.
 
+Chaque carte porte sa **fiche de style** (`style_profile`, depuis le 08/12) :
+la grille visuelle du compte, remplie d'après les planches (voir « La fiche de
+style » plus bas). Elle remplace le concept en texte libre : `concept` n'est
+plus qu'une ligne, la même que le `resume` de la fiche. Elle suit la carte dans
+la Bible quand Max la valide (« Fiche de style » dans le menu de la tuile).
+
 ```sql
 insert into public.sources_candidats
-  (handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, requete, agent, sujet_id)
+  (handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, requete, agent, sujet_id, style_profile)
 values (
   'pseudo',                      -- en minuscules, sans @
   'de',                          -- la langue des slides
   'label',                       -- ou 'concept'
   (select id from public.labels where nom = 'weird_alpha'),  -- null pour un concept
-  'faits au hasard, une phrase par slide',                    -- le format en quelques mots
+  'faits au hasard, une phrase par slide',                    -- une ligne : le `resume` de la fiche
   'Ce que le compte apporte, en deux ou trois phrases, avec ses chiffres.',
   'Ce qu''il faut savoir avant de valider. Null s''il n''y a rien.',
   78,
@@ -329,7 +335,8 @@ values (
   'accroches',                   -- la piste
   'la requête qui l''a trouvé',
   'eclaireur-1',                 -- ton nom
-  null                           -- l'id du sujet que tu tiens, null en recherche libre
+  null,                          -- l'id du sujet que tu tiens, null en recherche libre
+  '{"version": 2, "releve_le": "2026-12-08", ...}'::jsonb      -- la fiche de style (ci-dessous)
 );
 ```
 
@@ -348,6 +355,49 @@ values (
   réserve ; 60 à 69 pour un pari. En dessous de 60, ne propose pas.
 - Un concept qui ne s'importe pas le dit en toutes lettres dans `risques`
   (« un modèle pour un podz, pas une source à importer »).
+
+#### La fiche de style
+
+Remplie en français, d'après les slides lues sur les planches (rangs 1 à 3 au
+moins) et les légendes. Elle ne reprend **rien de ce que la Bible a déjà**
+(abonnés, vues, bio, langue, pays, posts) : seulement le style.
+
+```json
+{
+  "version": 2, "releve_le": "AAAA-MM-JJ", "fenetre": {"du": "AAAA-MM-JJ", "au": "AAAA-MM-JJ"},
+  "persona": {"visage_createur": "oui|non|inconnu", "visages_dans_slides": "aucun|createur|celebrites|modeles|ia",
+              "genre": "femme|homme|mixte|aucun", "age": "13-17|18-25|25-35|35+|inconnu", "ambiance": "en quelques mots"},
+  "images": {"types": ["vraie_photo|stock|capture|carte|infographie|infographie_ia|photo_ia|dessin|celebrite|oeuvre_art|texte_seul|collage"],
+             "principal": "un des types", "detail": "une ou deux phrases"},
+  "texte_image": {"couverture": T, "interieur": T},
+  "mecanique": "liste|guide|pays_ou_x|tier_list|avant_apres|comparaison|histoire|faits|citations|quiz|recette|autre: …",
+  "serie": false, "couverture": true,
+  "accroche": {"exemple": "le texte exact d'une couverture", "modele": "« [X] … »"},
+  "nb_slides": {"mediane": 8, "min": 6, "max": 10},
+  "cta": {"slide": null, "legende": null, "placement_produit": null},
+  "musique": "varie",
+  "regularite": 0.9,
+  "pub_probable": false,
+  "resume": "une phrase : ce qui rend le compte reconnaissable",
+  "preuves": ["https://www.tiktok.com/@pseudo/photo/123"]
+}
+```
+
+`T` = `{"police", "taille": "petite|moyenne|grande", "position": "haut|centre|bas|variable", "couleur",
+"contour_fond": "aucun|contour|ombre|fond", "casse": "minuscules|normale|majuscules", "mots_en_couleur", "emojis"}`.
+
+- `age` : seulement si le créateur se montre ; sinon « inconnu ».
+- `couverture` : `false` quand la slide 1 est déjà le premier point de la liste.
+- `cta` : `slide` (écrit sur une slide), `legende` (dans la légende),
+  `placement_produit` (une appli ou un produit glissé dans le post : ce n'est
+  pas un appel à l'action).
+- `musique` : « varie », ou le titre qui revient (toutes les langues de
+  « original sound » comptent pour un seul titre).
+- `regularite` : la part des slideshows lus qui ont **à la fois** la mécanique
+  et le style de couverture dominants. C'est un compte, pas une impression.
+- `pub_probable` : un placement déguisé d'appli ou de produit, ou moins de
+  0,5 % de likes par vue sur la plupart des posts.
+- `preuves` : les slideshows lus (adresses `/photo/`).
 
 Une insertion refusée (« est déjà une source », « est un de nos comptes ») est
 normale : passe au suivant.

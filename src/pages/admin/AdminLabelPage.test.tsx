@@ -4,17 +4,25 @@ import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { versPageLabel, versStocks } from "@/features/moteur/labels/pageLabel";
+import { versPageLabel, versRemakesLabels, versStocks } from "@/features/moteur/labels/pageLabel";
 import i18n from "@/locales";
 
 const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
 
-const api = vi.hoisted(() => ({ listerLabels: vi.fn(), majLabel: vi.fn(), lirePageLabel: vi.fn(), lireStocksLabels: vi.fn(), listerLabels100Podz: vi.fn() }));
+const api = vi.hoisted(() => ({
+  listerLabels: vi.fn(),
+  majLabel: vi.fn(),
+  lirePageLabel: vi.fn(),
+  lireStocksLabels: vi.fn(),
+  lireRemakesLabels: vi.fn(),
+  listerLabels100Podz: vi.fn(),
+}));
 vi.mock("@/features/moteur/api", () => ({ listerLabels: () => api.listerLabels(), majLabel: (id: string, patch: unknown) => api.majLabel(id, patch) }));
 vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
   lirePageLabel: (id: string) => api.lirePageLabel(id),
   lireStocksLabels: (id?: string) => api.lireStocksLabels(id),
+  lireRemakesLabels: () => api.lireRemakesLabels(),
 }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
@@ -79,6 +87,7 @@ describe("AdminLabelPage", () => {
     api.listerLabels.mockResolvedValue([{ id: "l1", nom: "History", couleur: "#333", genre: "femme", created_at: "2026-01-01T00:00:00Z", manuel: false }]);
     api.lirePageLabel.mockResolvedValue(PAGE);
     api.listerLabels100Podz.mockResolvedValue([]);
+    api.lireRemakesLabels.mockResolvedValue([]);
     api.lireStocksLabels.mockResolvedValue(versStocks([{ label_id: "l1", imports: 192, imports_frais: 58, imports_trop_vieux: 3, tests_restants: 367, langues: [
       { langue: "bg", comptes: 2, gagnants: 55, a_prendre: 55 },
       { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 0 },
@@ -106,6 +115,63 @@ describe("AdminLabelPage", () => {
     await waitFor(() => expect(aTester.textContent).toContain("30 remakes · 12 full tests"));
     expect(aTester.textContent).toContain("42");
     expect(aTester.textContent).not.toContain("imports");
+  });
+
+  // 1017 (Adrien, 08/12, sur corpse_sophia_art) : « 770 à refaire, dont 128 récents ; à un par jour, environ 2 ans ».
+  const CORPSE = {
+    label_id: "l1",
+    pod: "remakes_corpse",
+    modeles: ["corpseprize", "anngela830"],
+    restants: 770,
+    recents: 128,
+    paliers: [
+      { seuil: 10000, restants: 508, recents: 102 },
+      { seuil: 5000, restants: 226, recents: 18 },
+      { seuil: 3000, restants: 36, recents: 8 },
+    ],
+    par_jour: 1,
+    jours_restants: 770,
+    etat: "remakes",
+    familles_en_boite: 0,
+    semaines_gagnants: 0,
+    a_agir: false,
+    a_agir_raison: null,
+  };
+
+  it("un label 100 % podz : ses remakes à faire, par palier, au rythme de son podz", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l1", voie: 2 }]);
+    api.lireStocksLabels.mockResolvedValue(versStocks([{ label_id: "l1", remakes: 2, tests_restants: 3, langues: [] }]));
+    api.lireRemakesLabels.mockResolvedValue(versRemakesLabels([CORPSE]));
+    rendre();
+    const tuile = await screen.findByTestId("stock-remakes");
+    await waitFor(() => expect(tuile.textContent).toContain("770"));
+    expect(tuile.textContent).toContain("128 recent · 10 k+: 508 · 5–10 k: 226 · 3–5 k: 36");
+    expect(within(tuile).getByTestId("remakes-rythme").textContent).toBe(
+      "At the podz’s pace (1 a day over 7 days): about 2.1 years of remakes (770 days).",
+    );
+    expect(tuile.textContent).toContain("Winners to decline: 0 families");
+    expect(within(tuile).queryByTestId("remakes-a-agir")).toBeNull();
+  });
+
+  it("un podz à agir : plus assez de remakes ni de gagnants, la phrase de l'OS en rouge", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l1", voie: 2 }]);
+    api.lireStocksLabels.mockResolvedValue(versStocks([{ label_id: "l1", remakes: 1, tests_restants: 2, langues: [] }]));
+    const raison = "plus que 4 remakes à faire (environ 1,5 jour à son rythme) et aucune famille gagnante à décliner : il va passer en full test.";
+    api.lireRemakesLabels.mockResolvedValue(
+      versRemakesLabels([{ ...CORPSE, restants: 4, recents: 1, paliers: [{ seuil: 10000, restants: 4, recents: 1 }], par_jour: 2.7, jours_restants: 1.5, etat: "alerte", a_agir: true, a_agir_raison: raison }]),
+    );
+    rendre();
+    const tuile = await screen.findByTestId("stock-remakes");
+    await waitFor(() => expect(within(tuile).getByTestId("remakes-a-agir").textContent).toBe("action needed"));
+    expect(within(tuile).getByTestId("remakes-a-agir-raison").textContent).toBe(raison);
+    expect(within(tuile).getByTestId("remakes-rythme").textContent).toBe("At the podz’s pace (2.7 a day over 7 days): about 2 days of remakes (2 days).");
+  });
+
+  it("un label à imports : pas de tuile de remakes", async () => {
+    api.lireRemakesLabels.mockResolvedValue(versRemakesLabels([CORPSE]));
+    rendre();
+    await screen.findByTestId("stock-a-tester");
+    expect(screen.queryByTestId("stock-remakes")).toBeNull();
   });
 
   it("les chiffres du label : la forme à âge égal, les percées, le stock en jours", async () => {

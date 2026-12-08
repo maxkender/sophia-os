@@ -7,17 +7,28 @@ import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApp
 import type { Label } from "@/features/moteur/types";
 import i18n from "@/locales";
 
-import { versCartes, versStocks } from "./pageLabel";
+import { versCartes, versRemakesLabels, versStocks } from "./pageLabel";
 
 const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
 const ID_ARTURA = "00000000-0000-4000-8000-000000000005";
 
-const api = vi.hoisted(() => ({ lireGrilleLabels: vi.fn(), lireStocksLabels: vi.fn(), listerAnglesPlacement: vi.fn() }));
-vi.mock("./pageLabel", async (orig) => ({ ...(await orig<typeof import("./pageLabel")>()), lireGrilleLabels: () => api.lireGrilleLabels(), lireStocksLabels: () => api.lireStocksLabels() }));
+const api = vi.hoisted(() => ({
+  lireGrilleLabels: vi.fn(),
+  lireStocksLabels: vi.fn(),
+  lireRemakesLabels: vi.fn(),
+  listerAnglesPlacement: vi.fn(),
+  listerLabels100Podz: vi.fn(),
+}));
+vi.mock("./pageLabel", async (orig) => ({
+  ...(await orig<typeof import("./pageLabel")>()),
+  lireGrilleLabels: () => api.lireGrilleLabels(),
+  lireStocksLabels: () => api.lireStocksLabels(),
+  lireRemakesLabels: () => api.lireRemakesLabels(),
+}));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => api.listerAnglesPlacement(),
-  listerLabels100Podz: async () => [],
+  listerLabels100Podz: () => api.listerLabels100Podz(),
 }));
 
 import { GrilleLabels } from "./GrilleLabels";
@@ -61,6 +72,8 @@ const ordre = () => screen.getAllByTestId(/^carte-label-/).map((c) => c.getAttri
 describe("GrilleLabels", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("en");
+    api.listerLabels100Podz.mockResolvedValue([]);
+    api.lireRemakesLabels.mockResolvedValue([]);
     api.listerAnglesPlacement.mockResolvedValue([{ id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "x", statut: "actif", created_at: "", updated_at: "" }]);
     api.lireStocksLabels.mockResolvedValue(versStocks([
       { label_id: "l1", imports: 192, imports_frais: 58, langues: [{ langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 }, { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 }] },
@@ -91,6 +104,23 @@ describe("GrilleLabels", () => {
     await waitFor(() => expect(art.textContent).toContain("angles missing"));
     expect(carte.textContent).not.toContain("angles missing");
     expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("No post in 30 days");
+  });
+
+  it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » en badge ; « Few remakes » les remonte", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    api.lireRemakesLabels.mockResolvedValue(versRemakesLabels([
+      { label_id: "l1", pod: "originaux_history", originaux: true, restants: 50, etat: "remakes", a_agir: false },
+      { label_id: "l2", pod: "remakes_art", restants: 4, etat: "alerte", a_agir: true, a_agir_raison: "plus que 4 remakes à faire" },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("stock-carte-art_analyse").textContent).toBe("0harvests left4posts to test4remakes to do"));
+    // history a un podz mais n'est pas 100 % podz : pas de colonne de remakes, pas de badge.
+    expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test");
+    expect(screen.getByTestId("a-agir-art_analyse").textContent).toBe("action needed");
+    expect(screen.getByTestId("a-agir-art_analyse").getAttribute("title")).toBe("plus que 4 remakes à faire");
+    expect(screen.queryByTestId("a-agir-history")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Few remakes" }));
+    expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
   });
 
   it("tri par vues d'abord ; « Low stock » remonte le stock le plus bas ; le filtre garde une application", async () => {

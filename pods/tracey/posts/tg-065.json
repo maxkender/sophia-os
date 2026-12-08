@@ -1,0 +1,111 @@
+{
+ "id": "tg-065",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7715540959232019743",
+  "vues": 14900,
+  "publie_le": "2026-12-04",
+  "accroche": "10/10 hobbies to make you dangerously present"
+ },
+ "titre": {
+  "en": "10/10 hobbies to make you dangerously present"
+ },
+ "legendes": {
+  "en": "#hobbies #slowliving #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 hobbies to make you dangerously present », 14900 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 9480e99a ; Artura : La Pie de Monet (047fc237, domaine public), cta A.",
+ "banque": {
+  "images/banque/repas-065.jpg": "9480e99a-20b0-499d-aeee-5aebed383e80",
+  "images/banque/a-pie.jpg": "047fc237-f056-4264-a34c-828738257755"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-065.jpg",
+   "en": {
+    "titre": "10/10 hobbies to make you\ndangerously present",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "leatherwork",
+    "accroche": "every stitch _by hand_",
+    "colonne": [
+     "slow, careful hand work quiets the part of the brain that plans and worries"
+    ],
+    "chute": "a starter kit and a card holder as a first project"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-065.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a slow meal",
+    "accroche": "_taste_ every _bite_",
+    "colonne": [
+     "eating without a screen lets you notice flavors and when you're actually full",
+     "i snap my plate with the calyra app first, then the phone goes away for the whole meal"
+    ],
+    "chute": "salmon, rice and broccoli, twenty minutes at the table"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tir-arc.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "archery",
+    "accroche": "breathe out and _let go_",
+    "colonne": [
+     "good archers release between heartbeats, so the whole sport lives in one calm second"
+    ],
+    "chute": "a beginner course lends you the bow"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-pie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting, five minutes",
+    "accroche": "find the _bird_ in the _snow_",
+    "colonne": [
+     "a quiet winter painting asks you to slow down and look until the small details appear",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "set a timer and just look"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/oiseaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "birdwatching",
+    "accroche": "you _hear_ it before you _see_ it",
+    "colonne": [
+     "birds only show up for people who stand still, and waiting quietly becomes the whole point"
+    ],
+    "chute": "a cheap pair of binoculars and the nearest park"
+   }
+  }
+ ]
+}

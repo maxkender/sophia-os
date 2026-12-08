@@ -1,0 +1,112 @@
+{
+ "id": "tg-064",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7716203731959811359",
+  "vues": 17800,
+  "publie_le": "2026-12-06",
+  "accroche": "10/10 niche hobbies that make you instantly likeable"
+ },
+ "titre": {
+  "en": "10/10 niche hobbies that make you instantly likeable"
+ },
+ "legendes": {
+  "en": "#hobbies #selfimprovement #20s #brain #niche"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 niche hobbies that make you instantly likeable », 17800 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 234582ad ; Artura : paysage de la banque (337afc88), cta B ; club de course : photo de la banque.",
+ "banque": {
+  "images/banque/repas-064.jpg": "234582ad-c356-4600-ad42-15f9c466b990",
+  "images/banque/a-foret.jpg": "337afc88-335f-48a2-83dc-ee85f921302b",
+  "images/banque/c-club.jpg": "3955cda1-90eb-458e-baae-1fc4ff4a1dfa"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-064.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that make\nyou instantly likeable",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/banque/c-club.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a run club",
+    "accroche": "same route, _same faces_",
+    "colonne": [
+     "seeing the same people every week is how your brain decides who it likes, it's called the mere exposure effect"
+    ],
+    "chute": "most run clubs are free, run at a chatty pace"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-064.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "bringing lunch to share",
+    "accroche": "the _coworker_ with the _good food_",
+    "colonne": [
+     "a homemade lunch you can share starts more conversations than any small talk",
+     "i snap my lunch with the calyra app so i know it's balanced before i share it"
+    ],
+    "chute": "salmon, rice and a big salad box"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/pain.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "baking sourdough",
+    "accroche": "a loaf you _can't eat_ _alone_",
+    "colonne": [
+     "giving people something you made with your hands reads as care, and they remember how you made them feel"
+    ],
+    "chute": "the spare loaf goes to whoever lives next door"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-foret.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting to talk about",
+    "accroche": "the _best_ _opener_",
+    "colonne": [
+     "knowing the story behind one painting gives you something real to share, and people love a good story",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "learn one story a day, tell one a week"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/chorale.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "choir",
+    "accroche": "forty voices, _one_ _note_",
+    "colonne": [
+     "singing together syncs breathing and makes everyone leave feeling closer than when they came in"
+    ],
+    "chute": "most choirs take beginners without an audition"
+   }
+  }
+ ]
+}

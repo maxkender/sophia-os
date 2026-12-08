@@ -1,0 +1,111 @@
+{
+ "id": "tg-066",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7713657633265224990",
+  "vues": 20600,
+  "publie_le": "2026-11-29",
+  "accroche": "10/10 rare hobbies that actually work if you have adhd"
+ },
+ "titre": {
+  "en": "10/10 rare hobbies that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #hobbies #niche #focus #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 rare hobbies that actually work if you have adhd », 20600 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : sa slide (repas ce6e4dd3) ; Artura : paysage de montagne de la banque (3c0331f5), cta B.",
+ "banque": {
+  "images/banque/repas-066.jpg": "ce6e4dd3-5396-45ec-89ea-b138668b8122",
+  "images/banque/a-sommet.jpg": "3c0331f5-5588-47c7-9a45-c5639474724a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-066.jpg",
+   "en": {
+    "titre": "10/10 rare hobbies that actually\nwork if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/escrime.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "fencing",
+    "accroche": "a point won in _under a second_",
+    "colonne": [
+     "an adhd brain wakes up when the stakes are instant, and nobody daydreams with a blade pointed at them"
+    ],
+    "chute": "most clubs lend the mask and jacket at first"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-066.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "eating like an athlete",
+    "accroche": "_fuel_ for _training days_",
+    "colonne": [
+     "sports with fast reactions burn energy, and a plate with protein and carbs helps you recover",
+     "i snap my post-training bowl with the calyra app to check the protein"
+    ],
+    "chute": "salmon, rice and cucumber after practice"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/judo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "judo",
+    "accroche": "a throw lands in _half a second_",
+    "colonne": [
+     "reacting fast is something an adhd brain is good at, and on the mat there's no gap for your mind to drift"
+    ],
+    "chute": "most clubs let you try a few classes free"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-sommet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "mountains in old paintings",
+    "accroche": "a _summit_ in every _stroke_",
+    "colonne": [
+     "painters climbed for days to capture one peak, and spotting the details trains a restless eye",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "look at one mountain painting before training"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/surf.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "surfing",
+    "accroche": "an hour of waiting, _8 seconds_ of _focus_",
+    "colonne": [
+     "the ocean keeps changing, so an adhd brain stays switched on the whole session"
+    ],
+    "chute": "book one beginner lesson with a soft board"
+   }
+  }
+ ]
+}

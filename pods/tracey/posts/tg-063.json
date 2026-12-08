@@ -1,0 +1,111 @@
+{
+ "id": "tg-063",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7716150572511939871",
+  "vues": 21700,
+  "publie_le": "2026-12-06",
+  "accroche": "10/10 niche hobbies that make people comfortable around you"
+ },
+ "titre": {
+  "en": "10/10 niche hobbies that make people comfortable around you"
+ },
+ "legendes": {
+  "en": "#hobbies #selfimprovement #20s #brain #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 niche hobbies that make people comfortable around you », 21700 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : sa slide « cooking for friends » (repas e8fd2a37) ; Artura : paysage de la banque (2cd5b7fe), cta A.",
+ "banque": {
+  "images/banque/repas-063.jpg": "e8fd2a37-7e31-4704-bacc-a03a1aec4ca6",
+  "images/banque/a-lac-fleurs.jpg": "2cd5b7fe-fd5c-4941-928c-142d4fc38626"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-063.jpg",
+   "en": {
+    "titre": "10/10 niche hobbies that make\npeople comfortable around you",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "board game nights",
+    "accroche": "a _reason_ to _stay_",
+    "colonne": [
+     "a game gives everyone something to look at besides each other, so nobody has to fill the silence"
+    ],
+    "chute": "one easy game and a bowl of snacks"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-063.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cooking for friends",
+    "accroche": "a _seat_ for _everyone_",
+    "colonne": [
+     "a home-cooked meal is one of the oldest ways people show trust, and guests relax before they sit down",
+     "i snap the big dish with the calyra app so i know the protein each plate gets"
+    ],
+    "chute": "one big pasta salad with chicken feeds six"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/etoiles.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "nom": "stargazing for two",
+    "accroche": "a _dark sky_, no _need_ to talk",
+    "colonne": [
+     "comfortable silence is a skill, and people who can sit quietly with you feel like they don't have to perform"
+    ],
+    "chute": "a field an hour from the city and a blanket"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lac-fleurs.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a gallery date",
+    "accroche": "something _to look at_ _together_",
+    "colonne": [
+     "standing side by side in front of a painting takes the pressure off talking, and the art gives you the first line",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting each and explain why"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/clublivre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a silent book club",
+    "accroche": "an hour of reading _in the same room_",
+    "colonne": [
+     "being quiet together tells your brain these people are safe, and the talk afterwards comes easy"
+    ],
+    "chute": "bring any book, nobody asks until the hour is up"
+   }
+  }
+ ]
+}

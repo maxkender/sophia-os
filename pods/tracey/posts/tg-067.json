@@ -1,0 +1,111 @@
+{
+ "id": "tg-067",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7714417644413177119",
+  "vues": 14900,
+  "publie_le": "2026-12-01",
+  "accroche": "10/10 weird hobbies to make you dangerously confident"
+ },
+ "titre": {
+  "en": "10/10 weird hobbies to make you dangerously confident"
+ },
+ "legendes": {
+  "en": "#hobbies #20s #selfimprovement #lockedin #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 weird hobbies to make you dangerously confident », 14900 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : sa slide « eating alone at a restaurant » (repas baf1c6ea) ; Artura : paysage de glacier de la banque (2413117d), cta A.",
+ "banque": {
+  "images/banque/repas-067.jpg": "baf1c6ea-5710-44bb-bc88-148c12da6e8a",
+  "images/banque/a-glacier.jpg": "2413117d-c91a-4553-acc7-3e1d02addcaf"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-067.jpg",
+   "en": {
+    "titre": "10/10 weird hobbies to make\nyou dangerously confident",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/micro.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "karaoke",
+    "accroche": "singing badly _in front of_ _strangers_",
+    "colonne": [
+     "your brain overestimates how much people notice you, and every song you survive proves it wrong"
+    ],
+    "chute": "go with friends, pick a song everyone knows"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-067.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "eating alone at a restaurant",
+    "accroche": "a _table for one_, no _phone_ to _hide_ behind",
+    "colonne": [
+     "sitting alone with a good plate and nothing to hide behind is a quiet confidence rep",
+     "i snap my plate with the calyra app, then i put the phone away and enjoy it"
+    ],
+    "chute": "start with lunch, it feels easier than dinner"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/salsa.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "salsa",
+    "accroche": "the stranger _is_ the _lesson_",
+    "colonne": [
+     "every class is a small, safe step outside your comfort zone, and that's how confidence grows"
+    ],
+    "chute": "one beginner class a week, no partner needed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-glacier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "having opinions about art",
+    "accroche": "_your_ taste, _out loud_",
+    "colonne": [
+     "saying what you like in a painting and why is a small way to practice trusting your own taste",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "pick one painting a day and say one thing about it"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/train.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "travelling alone",
+    "accroche": "a city where _nobody_ _knows_ you",
+    "colonne": [
+     "every small problem you solve on your own is proof to your brain that you can handle things"
+    ],
+    "chute": "one night in a city two hours away"
+   }
+  }
+ ]
+}

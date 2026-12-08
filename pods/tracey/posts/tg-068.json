@@ -1,0 +1,111 @@
+{
+ "id": "tg-068",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7714018762722151693",
+  "vues": 13500,
+  "publie_le": "2026-11-30",
+  "accroche": "5 weird hobbies to get smarter if you have adhd"
+ },
+ "titre": {
+  "en": "5 weird hobbies to get smarter if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 5 weird hobbies to get smarter if you have adhd », 13500 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas fb4c4c83 ; Artura : détail de tableau de la banque (33b1a1d3), cta B.",
+ "banque": {
+  "images/banque/repas-068.jpg": "fb4c4c83-55bd-4a36-82ca-02d5ba5f9858",
+  "images/banque/a-arbre.jpg": "33b1a1d3-60a4-460b-b0e8-791c86a211ba"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-068.jpg",
+   "en": {
+    "titre": "5 weird hobbies to get\nsmarter if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/echecs.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "nom": "bullet chess",
+    "accroche": "a whole game in _one minute_",
+    "colonne": [
+     "speed forces fast pattern spotting, and there's no time for your mind to wander off"
+    ],
+    "chute": "three quick games on your lunch break"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-068.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning what's on your plate",
+    "accroche": "a _science_ you _eat_",
+    "colonne": [
+     "understanding protein, carbs and fat is a weirdly addictive subject, and you practice it every meal",
+     "i snap my meals with the calyra app and look at the nutrients like a daily quiz"
+    ],
+    "chute": "salmon, potatoes and greens: guess first"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/espresso.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "dialling in espresso",
+    "accroche": "every shot is a _tiny experiment_",
+    "colonne": [
+     "change one thing, taste, adjust: it's the scientific method in thirty seconds, with fast feedback"
+    ],
+    "chute": "a hand grinder and a small pot to start"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-arbre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "learning art history",
+    "accroche": "the _background_ has a _story_ too",
+    "colonne": [
+     "every corner of an old painting hides a choice or a symbol, and decoding them is a real brain workout",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting a day, five minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/croquis.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "sketching",
+    "accroche": "a pen and _twenty minutes_ of _looking_",
+    "colonne": [
+     "drawing makes your brain notice shapes and light it usually skips, and you start seeing more everywhere"
+    ],
+    "chute": "draw one object on your desk every day"
+   }
+  }
+ ]
+}

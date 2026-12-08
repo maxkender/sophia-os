@@ -63,6 +63,15 @@ export function dateMellow(s: string | null | undefined): string | null {
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
 }
 
+/**
+ * 08/12 : ce que le passage automatique peut payer seul. Une ligne part seule seulement si Max en a lancé le paiement
+ * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont validés (a_payer) : un bonus
+ * « à valider » attend toujours le clic de l'admin.
+ */
+export function filtrerAuto<T extends { cle: string; bonus_ids?: string[] | null }>(lignes: T[], lancees: Set<string>, bonusValides: Set<string>): T[] {
+  return lignes.filter((l) => lancees.has(l.cle) && (l.bonus_ids ?? []).filter(Boolean).every((id) => bonusValides.has(id)));
+}
+
 interface LigneRapprochee { id: string; cle: string; statut: string; tache_uuid: string | null; montant?: number | null }
 
 /**

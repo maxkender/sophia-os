@@ -14,7 +14,8 @@
   "pt-BR": "como parar de ter preguiça, ranqueado pelo que funciona de verdade #disciplina #mentalmaxxing #tierlist #motivacao",
   "ro": "cum să nu mai fii leneș, clasat după ce funcționează de fapt #disciplina #mentalmaxxing #tierlist #motivatie",
   "tr": "tembelliği bırakmanın yolları, gerçekten işe yarayana göre sıralı #disiplin #mentalmaxxing #tierlist #motivasyon",
-  "sr": "kako da prestaneš da budeš lenj, rangirano po onome što stvarno radi #disciplina #mentalmaxxing #tierlist #motivacija"
+  "sr": "kako da prestaneš da budeš lenj, rangirano po onome što stvarno radi #disciplina #mentalmaxxing #tierlist #motivacija",
+  "hr": "kako prestati biti lijen, rangirano po onome što stvarno radi #disciplina #mentalmaxxing #tierlist #motivacija"
  },
  "couverture": {
   "mise": "classique",
@@ -38,7 +39,8 @@
    "pt-BR": "como vencer a",
    "ro": "cum să nu mai",
    "tr": "tembelliği",
-   "sr": "kako da prestaneš"
+   "sr": "kako da prestaneš",
+   "hr": "kako prestati"
   },
   "gros": {
    "en": "being lazy",
@@ -51,7 +53,8 @@
    "pt-BR": "preguiça",
    "ro": "fii leneș",
    "tr": "bitirmek",
-   "sr": "da budeš lenj"
+   "sr": "da budeš lenj",
+   "hr": "biti lijen"
   },
   "bas": {
    "en": "(no excuses)",
@@ -64,7 +67,8 @@
    "pt-BR": "(sem desculpas)",
    "ro": "(fără scuze)",
    "tr": "(bahane yok)",
-   "sr": "(bez izgovora)"
+   "sr": "(bez izgovora)",
+   "hr": "(bez izgovora)"
   },
   "edition": {
    "en": "off the couch edition",
@@ -77,7 +81,8 @@
    "pt-BR": "edição saindo do sofá",
    "ro": "ediția jos de pe canapea",
    "tr": "kanepeden kalk edisyonu",
-   "sr": "izdanje: ustaj sa kauča"
+   "sr": "izdanje: ustaj sa kauča",
+   "hr": "izdanje: ustani s kauča"
   },
   "par_langue": {
    "fr": {
@@ -225,7 +230,8 @@
   "pt-BR": "avalia meu sistema",
   "ro": "evaluează-mi sistemul",
   "tr": "sistemimi puanla",
-  "sr": "oceni moj sistem"
+  "sr": "oceni moj sistem",
+  "hr": "ocijeni moj sustav"
  },
  "pied": {
   "en": "what gets you off the couch?",
@@ -238,7 +244,8 @@
   "pt-BR": "o que te tira do sofá?",
   "ro": "ce te ridică de pe canapea?",
   "tr": "seni kanepeden ne kaldırır?",
-  "sr": "šta te diže sa kauča?"
+  "sr": "šta te diže sa kauča?",
+  "hr": "što te diže s kauča?"
  },
  "rangs": [
   {
@@ -256,7 +263,8 @@
     "pt-BR": "mata a preguiça",
     "ro": "omoară lenea",
     "tr": "tembelliği öldürür",
-    "sr": "ubija lenjost"
+    "sr": "ubija lenjost",
+    "hr": "ubija lijenost"
    },
    "cases": [
     {
@@ -278,7 +286,8 @@
       "pt-BR": "celular|na gaveta",
       "ro": "telefonul|în sertar",
       "tr": "telefon|çekmecede",
-      "sr": "telefon|u fioci"
+      "sr": "telefon|u fioci",
+      "hr": "mobitel|u ladici"
      }
     },
     {
@@ -300,7 +309,8 @@
       "pt-BR": "caminhada|curta",
       "ro": "o plimbare|scurtă",
       "tr": "kısa bir|yürüyüş",
-      "sr": "kratka šetnja"
+      "sr": "kratka šetnja",
+      "hr": "kratka šetnja"
      }
     },
     {
@@ -325,7 +335,8 @@
       "pt-BR": "fazer|um plano",
       "ro": "să-ți faci|un plan",
       "tr": "plan yapmak",
-      "sr": "napraviti plan"
+      "sr": "napraviti plan",
+      "hr": "napraviti plan"
      }
     }
    ]
@@ -345,7 +356,8 @@
     "pt-BR": "funciona",
     "ro": "merge",
     "tr": "işe yarar",
-    "sr": "radi"
+    "sr": "radi",
+    "hr": "radi"
    },
    "cases": [
     {
@@ -367,7 +379,8 @@
       "pt-BR": "banho gelado",
       "ro": "duș rece",
       "tr": "soğuk duş",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "hr": "hladan tuš"
      }
     },
     {
@@ -389,7 +402,8 @@
       "pt-BR": "trabalho|focado",
       "ro": "muncă|concentrată",
       "tr": "derin|çalışma",
-      "sr": "duboki rad"
+      "sr": "duboki rad",
+      "hr": "duboki rad"
      }
     },
     {
@@ -411,7 +425,8 @@
       "pt-BR": "um treino|pesado",
       "ro": "antrenament|greu",
       "tr": "zor bir|antrenman",
-      "sr": "težak|trening"
+      "sr": "težak|trening",
+      "hr": "težak|trening"
      }
     },
     {
@@ -433,7 +448,8 @@
       "pt-BR": "musculação",
       "ro": "sala",
       "tr": "spor salonu",
-      "sr": "teretana"
+      "sr": "teretana",
+      "hr": "teretana"
      }
     }
    ]
@@ -453,7 +469,8 @@
     "pt-BR": "ajuda",
     "ro": "ajută",
     "tr": "yardımcı olur",
-    "sr": "pomaže"
+    "sr": "pomaže",
+    "hr": "pomaže"
    },
    "cases": [
     {
@@ -475,7 +492,8 @@
       "pt-BR": "um café",
       "ro": "o cafea",
       "tr": "bir kahve",
-      "sr": "jedna kafa"
+      "sr": "jedna kafa",
+      "hr": "jedna kava"
      }
     },
     {
@@ -497,7 +515,8 @@
       "pt-BR": "música",
       "ro": "muzică",
       "tr": "müzik",
-      "sr": "muzika"
+      "sr": "muzika",
+      "hr": "glazba"
      }
     },
     {
@@ -519,7 +538,8 @@
       "pt-BR": "modo foco",
       "ro": "modul focus",
       "tr": "odak modu",
-      "sr": "režim fokusa"
+      "sr": "režim fokusa",
+      "hr": "način fokusa"
      }
     },
     {
@@ -541,7 +561,8 @@
       "pt-BR": "beber|água",
       "ro": "să bei|apă",
       "tr": "su|içmek",
-      "sr": "piti|vodu"
+      "sr": "piti|vodu",
+      "hr": "piti|vodu"
      }
     }
    ]
@@ -561,7 +582,8 @@
     "pt-BR": "quase nada",
     "ro": "abia",
     "tr": "zar zor",
-    "sr": "jedva"
+    "sr": "jedva",
+    "hr": "jedva"
    },
    "cases": [
     {
@@ -583,7 +605,8 @@
       "pt-BR": "vídeos de|motivação",
       "ro": "clipuri|motivaționale",
       "tr": "motivasyon|videoları",
-      "sr": "motivacioni|videi"
+      "sr": "motivacioni|videi",
+      "hr": "motivacijski|videi"
      }
     },
     {
@@ -605,7 +628,8 @@
       "pt-BR": "comprar|uma agenda",
       "ro": "să cumperi|o agendă",
       "tr": "ajanda|almak",
-      "sr": "kupiti planer"
+      "sr": "kupiti planer",
+      "hr": "kupiti planer"
      }
     },
     {
@@ -627,7 +651,8 @@
       "pt-BR": "playlist|motivacional",
       "ro": "playlist|motivant",
       "tr": "gaz veren|playlist",
-      "sr": "hype plejlista"
+      "sr": "hype plejlista",
+      "hr": "hype playlista"
      }
     },
     {
@@ -649,7 +674,8 @@
       "pt-BR": "uma série",
       "ro": "un serial",
       "tr": "bir dizi",
-      "sr": "serija"
+      "sr": "serija",
+      "hr": "serija"
      }
     }
    ]
@@ -669,7 +695,8 @@
     "pt-BR": "só alimenta",
     "ro": "o hrănește",
     "tr": "besler",
-    "sr": "hrani je"
+    "sr": "hrani je",
+    "hr": "hrani je"
    },
    "cases": [
     {
@@ -691,7 +718,8 @@
       "pt-BR": "dormir|até tarde",
       "ro": "să dormi|până târziu",
       "tr": "geç|kalkmak",
-      "sr": "spavanje do podne"
+      "sr": "spavanje do podne",
+      "hr": "spavanje do podne"
      }
     },
     {
@@ -713,7 +741,8 @@
       "pt-BR": "beliscar",
       "ro": "ronțăit",
       "tr": "abur cubur",
-      "sr": "grickalice"
+      "sr": "grickalice",
+      "hr": "grickalice"
      }
     },
     {
@@ -735,7 +764,8 @@
       "pt-BR": "gaming|o dia todo",
       "ro": "gaming|toată ziua",
       "tr": "gün boyu|gaming",
-      "sr": "gejming|ceo dan"
+      "sr": "gejming|ceo dan",
+      "hr": "gaming|cijeli dan"
      }
     },
     {
@@ -757,7 +787,8 @@
       "pt-BR": "grupos|do zap",
       "ro": "grupurile|de chat",
       "tr": "grup|sohbetleri",
-      "sr": "grupni četovi"
+      "sr": "grupni četovi",
+      "hr": "grupni chatovi"
      }
     }
    ]
@@ -778,7 +809,8 @@
    "pt-BR": "modo sofá",
    "ro": "modul canapea",
    "tr": "kanepe modu",
-   "sr": "kauč mod"
+   "sr": "kauč mod",
+   "hr": "kauč mod"
   },
   "cases": [
    {
@@ -800,7 +832,8 @@
      "pt-BR": "doomscrolling",
      "ro": "doomscrolling",
      "tr": "doomscrolling",
-     "sr": "doomscrolling"
+     "sr": "doomscrolling",
+     "hr": "doomscrolling"
     }
    },
    {
@@ -822,7 +855,8 @@
      "pt-BR": "“só um reel”",
      "ro": "„doar un reel”",
      "tr": "“tek bir reel”",
-     "sr": "“samo jedan rils”"
+     "sr": "“samo jedan rils”",
+     "hr": "“samo jedan reel”"
     }
    },
    {
@@ -844,7 +878,8 @@
      "pt-BR": "apps de|aposta",
      "ro": "aplicații|de pariuri",
      "tr": "bahis|uygulamaları",
-     "sr": "kladioničke apke"
+     "sr": "kladioničke apke",
+     "hr": "kladionice"
     }
    },
    {
@@ -866,7 +901,8 @@
      "pt-BR": "sua opção|(comenta)",
      "ro": "varianta ta|(comentează)",
      "tr": "senin seçimin|(yorum yap)",
-     "sr": "tvoj izbor|(komentariši)"
+     "sr": "tvoj izbor|(komentariši)",
+     "hr": "tvoj izbor|(komentiraj)"
     }
    }
   ]

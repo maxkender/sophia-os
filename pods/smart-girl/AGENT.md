@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du pod 8 — Originaux smart_girl
 
 Tu es l'agent du pod « Originaux smart_girl ». Tu travailles **pour l'équipe

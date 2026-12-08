@@ -1,0 +1,346 @@
+{
+  "source_id": "fb-001",
+  "compte": "filbateman",
+  "source": {
+    "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+    "vues": 288400,
+    "publie_le": "2026-11-28",
+    "accroche": "Day 26 Lock-in maxxing"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+  "titre": "Day 26 #lockin #productivity #studentlife #finance #selfimprovement",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7617158339729885966",
+  "inspirations": [],
+  "notes": "Pilote du podz 61 en MODE TEXTE (Adrien, 08/12 : pas de texte gravé, texte fourni à part et traduit dans toutes les langues). Son Day 26 (288,4 k, 28/11, 8 slides). Images propres sans IA : ses photos recadrées en 9:16 (le seul format de la banque de l'OS), son texte jaune effacé (masque jaune). Sa couverture (Nadal au vestiaire) et sa fin (McConaughey) sont REPRISES : les célébrités sont permises depuis le 08/12 (Adrien), seulement pas sur la slide d'appli. Sa slide 2 (son texte sur le clavier de son laptop) et sa slide 7 (son stylo abîmé par l'effacement) : sur l'image propre seulement, une photo de la banque (057091a3 ; 02b9abc1). Ne sont pas reprises : sa slide chess.com (son pseudo et sa photo de profil) et sa capture de calcul mental (le nom du site, son texte sur l'écran noir). Le roman, son éditeur, la marque du surligneur et le logo du tapis de gym sont floutés. Slide 4, au milieu de sa journée juste après la gym : la slide Calyra (slide_app), une activité comme les autres, sur un bol riz, poulet, brocoli de la banque (41800364), SANS logo ni capture ; son texte pont « Tracked my macros! » est réécrit par l'OS dans chaque langue, guidé par l'angle actif du label (« tracked my macros! (i use the Calyra app but there are other ones for it!!) »). Sa référence est sa propre image.",
+  "images": {
+    "images/source/7713307014302027041/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 1
+    },
+    "images/source/7713307014302027041/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 2
+    },
+    "images/source/7713307014302027041/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 3
+    },
+    "images/source/7713307014302027041/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 5
+    },
+    "images/source/7713307014302027041/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 7
+    },
+    "images/source/7713307014302027041/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@filbateman/photo/7713307014302027041",
+      "slide": 8
+    },
+    "images/banque/bol-poulet-riz-brocoli.jpg": {
+      "source": "banque",
+      "banque": "41800364-e997-4fd9-bf60-6ed8f9cea40e"
+    },
+    "images/banque/laptop-calculatrice-cahier.jpg": {
+      "source": "banque",
+      "banque": "057091a3-ac96-468b-ae88-c0c6a49ce4b4"
+    },
+    "images/banque/bureau-livres-cahier.jpg": {
+      "source": "banque",
+      "banque": "02b9abc1-af8d-466b-bd49-6e150c7844de"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7713307014302027041/1.jpg",
+      "zones": [
+        {
+          "id": "jour",
+          "type": "masque",
+          "box": [
+            40,
+            650,
+            320,
+            110
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "titre",
+          "type": "masque",
+          "box": [
+            0,
+            740,
+            1080,
+            170
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "sous-titre",
+          "type": "masque",
+          "box": [
+            80,
+            900,
+            910,
+            105
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Day 26\nLock-in maxxing\nAs a 19 yo uni student targeting finance",
+      "legende_banque": "a young tennis player with curly hair sitting on a wooden bench in a locker room, a big silver trophy beside him",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/1.jpg",
+      "media_id": "f3569bef-990e-4817-af2b-b0a444ca384c"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7713307014302027041/2.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/laptop-calculatrice-cahier.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "Microeconomics\n( reviewed game theories )\n+ 1 hrs",
+      "legende_banque": "a laptop, a scientific calculator and an open notebook full of handwritten math on a desk",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/2.jpg",
+      "media_id": "268e174e-f9ca-4c81-b502-b1bd7f39050c"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7713307014302027041/3.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "masque",
+          "box": [
+            407,
+            416,
+            240,
+            203
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "d",
+          "type": "masque",
+          "box": [
+            600,
+            1149,
+            283,
+            77
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "point",
+          "type": "efface",
+          "efface": "motif",
+          "box": [
+            449,
+            477,
+            37,
+            37
+          ],
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "tapis",
+          "type": "flou",
+          "box": [
+            530,
+            1120,
+            250,
+            280
+          ],
+          "doux": 3
+        }
+      ],
+      "texte_overlay": "Gym\nArms\n+ 1.10 hrs",
+      "legende_banque": "a gym bench and two dumbbells on a black mat, seen from above, with sneakers at the bottom",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/3.jpg",
+      "media_id": "525c2b37-9d81-4385-94a7-aad5de8ab023"
+    },
+    {
+      "position": 4,
+      "image": "images/banque/bol-poulet-riz-brocoli.jpg",
+      "zones": [],
+      "slide_app": true,
+      "texte_overlay": "Tracked my macros!",
+      "legende_banque": "a hand holding a black bowl of white rice, grilled chicken and broccoli above a kitchen counter",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/4.jpg",
+      "media_id": "94d6f511-d2c0-4849-aca9-e224e47ff09e"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7713307014302027041/5.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "masque",
+          "box": [
+            360,
+            357,
+            453,
+            320
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "livre",
+          "type": "flou",
+          "box": [
+            20,
+            690,
+            860,
+            820
+          ],
+          "doux": 12
+        },
+        {
+          "id": "editeur-bas",
+          "type": "flou",
+          "box": [
+            100,
+            1255,
+            190,
+            120
+          ],
+          "doux": 8
+        },
+        {
+          "id": "editeur-haut",
+          "type": "flou",
+          "box": [
+            530,
+            740,
+            140,
+            100
+          ],
+          "doux": 8
+        }
+      ],
+      "texte_overlay": "Reading\n2 chapters\n+ 40 mins",
+      "legende_banque": "a paperback novel lying on a light grey sofa next to a green cushion",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/5.jpg",
+      "media_id": "9d697a10-2841-417d-9542-e06f9575ded7"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7713307014302027041/7.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/bureau-livres-cahier.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "surligneur",
+          "type": "flou",
+          "box": [
+            913,
+            747,
+            167,
+            293
+          ],
+          "doux": 7,
+          "seulement": [
+            "reference"
+          ]
+        }
+      ],
+      "texte_overlay": "Microeconomics exercise\n+ 2 hrs",
+      "legende_banque": "a white desk with a row of books, a black notebook and an open notebook of handwritten notes",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/6.jpg",
+      "media_id": "ebf95221-8908-4b65-aade-a858deafd04b"
+    },
+    {
+      "position": 7,
+      "image": "images/source/7713307014302027041/8.jpg",
+      "zones": [
+        {
+          "id": "texte",
+          "type": "masque",
+          "box": [
+            0,
+            970,
+            1020,
+            180
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "fin",
+          "type": "masque",
+          "box": [
+            270,
+            1205,
+            640,
+            125
+          ],
+          "jaune": true,
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "All for day 26, today didn't do much, I had to make up for lessons I had missed\nSee y'all tomorrow!",
+      "legende_banque": "an actor with wavy hair lying back on a black leather sofa, hands crossed, in a dark pinstripe shirt",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_filbateman/references/fb-001/7.jpg",
+      "media_id": "f2312c27-3b56-4d32-9221-42a82e6ff71d"
+    }
+  ]
+}

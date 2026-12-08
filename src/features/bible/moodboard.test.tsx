@@ -877,9 +877,9 @@ describe("ajout de comptes", () => {
     expect(screen.getByLabelText("Label à podzer")).toBeDisabled();
     fireEvent.change(screen.getByLabelText("Remarque pour @deux"), { target: { value: "photos à refaire" } });
     fireEvent.click(screen.getAllByRole("button", { name: "UGC" })[0]!);
-    fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
+    fireEvent.click(screen.getByRole("button", { name: "Ajouter 2 comptes" }));
     await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un", "deux"], null, ["atala", "sophia"], {
-      remarques: { un: REMARQUE_UGC, deux: "photos à refaire" },
+      remarques: { un: REMARQUE_UGC, deux: "photos à refaire" }, note: "",
     }));
     expect(api.marquerPodz).not.toHaveBeenCalled();
   });
@@ -892,7 +892,22 @@ describe("ajout de comptes", () => {
     fireEvent.change(screen.getByLabelText("Label"), { target: { value: "k2" } });
     fireEvent.click(screen.getByLabelText("Label à podzer"));
     fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
-    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], expect.objectContaining({ id: "k2" }), ["sophia"], { remarques: {} }));
+    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], expect.objectContaining({ id: "k2" }), ["sophia"], { remarques: {}, note: "" }));
     await waitFor(() => expect(api.marquerPodz).toHaveBeenCalledWith("k2", true));
+  });
+
+  it("08/12 : compte par compte (le prendre ou pas, son app) et une consigne pour tout l'import", async () => {
+    api.ajouterComptes.mockClear();
+    api.ajouterComptes.mockResolvedValue({ crees: ["un"], deja: [], ids: [] });
+    render(<DialogueAjout ouvert cartes={CARTES} onFermer={() => {}} onFini={() => {}} />);
+    fireEvent.change(screen.getByPlaceholderText(/compte1/), { target: { value: "@un\n@deux\n@trois" } });
+    fireEvent.click(screen.getByRole("button", { name: "Sophia" }));
+    fireEvent.click(screen.getByLabelText("Prendre @deux"));
+    fireEvent.change(screen.getByLabelText("App de @trois"), { target: { value: "atala" } });
+    fireEvent.change(screen.getByLabelText("Consigne de l'import"), { target: { value: "placer l'app comme une aide" } });
+    fireEvent.click(screen.getByRole("button", { name: "Ajouter 2 comptes" }));
+    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledTimes(2));
+    expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], null, ["sophia"], { remarques: {}, note: "placer l'app comme une aide" });
+    expect(api.ajouterComptes).toHaveBeenCalledWith(["trois"], null, ["atala"], { remarques: {}, note: "placer l'app comme une aide" });
   });
 });

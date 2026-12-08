@@ -1,0 +1,390 @@
+{
+ "id": "ym-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+  "vues": 10800,
+  "publie_le": "2025-12-30",
+  "accroche": "You don’t need a weight loss New Year’s Resolution"
+ },
+ "titre": {
+  "en": "You don’t need a weight loss New Year’s Resolution",
+  "hu": "Nem újévi fogyós fogadalomra van szükséged",
+  "sr": "Ne treba ti novogodišnja odluka da smršaš",
+  "it": "Non ti serve un buon proposito per dimagrire a Capodanno",
+  "ro": "Nu ai nevoie de o rezoluție de Anul Nou ca să slăbești",
+  "pt-BR": "Você não precisa de uma resolução de Ano Novo pra emagrecer",
+  "tr": "Kilo vermek için bir yeni yıl kararına ihtiyacın yok"
+ },
+ "legendes": {
+  "en": "realisation > resolution ✨\n\n#newyear #weightlossjourney #caloriedeficit #healthyhabits #consistency",
+  "hu": "felismerés > fogadalom ✨\n\n#ujev #fogyas #kaloriadeficit #egeszsegesszokasok #kitartas",
+  "sr": "spoznaja > odluka ✨\n\n#novagodina #mrsavljenje #kalorijskideficit #zdravenavike #doslednost",
+  "it": "presa di coscienza > buoni propositi ✨\n\n#capodanno #dimagrire #deficitcalorico #abitudinisane #costanza",
+  "ro": "conștientizare > rezoluție ✨\n\n#anulnou #slabire #deficitcaloric #obiceiurisanatoase #consecventa",
+  "pt-BR": "percepção > resolução ✨\n\n#anonovo #emagrecimento #deficitcalorico #habitossaudaveis #constancia",
+  "tr": "farkındalık > karar ✨\n\n#yeniyıl #zayıflama #kaloriaçığı #sağlıklıyaşam #istikrar"
+ },
+ "musique": {
+  "titre": "7 years",
+  "url": "https://www.tiktok.com/music/7-years-7530799943896943390"
+ },
+ "notes": "Post prouvé (règle du 6/12) : « You don’t need a weight loss New Year’s Resolution » (10,8 k, 30/12/2025), ses 5 slides de texte sur fond rose uni, sans marque. Remake SANS IA : ses slides au pixel près, son texte effacé et réécrit en Glacial Indifference (sa police, SIL OFL). Ajoutée en 4e : la slide Calyra sur une autre de ses slides au même rose (images/source/7588124463682604310/3.jpg, son texte effacé) : « My one realisation: I need to know what’s on my plate », la carte de l’appli, « I snap my plate in the Calyra app… ».",
+ "images": {
+  "images/source/7589766474735193367/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 1
+  },
+  "images/source/7589766474735193367/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 2
+  },
+  "images/source/7589766474735193367/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 3
+  },
+  "images/source/7589766474735193367/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 4
+  },
+  "images/source/7589766474735193367/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 5
+  },
+  "images/source/7588124463682604310/3.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7588124463682604310",
+   "slide": 3
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7589766474735193367/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      470,
+      1048,
+      480
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "You don’t need a weight\nloss New Year’s Resolution\n\nYou do need a weight loss\nNew Year’s Realisation"
+   },
+   "hu": {
+    "t": "Nem újévi fogyós fogadalomra van szükséged\n\nHanem újévi fogyós felismerésre"
+   },
+   "sr": {
+    "t": "Ne treba ti novogodišnja odluka da smršaš\n\nTreba ti novogodišnja spoznaja"
+   },
+   "it": {
+    "t": "Non ti serve un buon proposito per dimagrire a Capodanno\n\nTi serve una presa di coscienza"
+   },
+   "ro": {
+    "t": "Nu ai nevoie de o rezoluție de Anul Nou ca să slăbești\n\nAi nevoie de o conștientizare de Anul Nou"
+   },
+   "pt-BR": {
+    "t": "Você não precisa de uma resolução de Ano Novo pra emagrecer\n\nVocê precisa de uma percepção de Ano Novo"
+   },
+   "tr": {
+    "t": "Kilo vermek için bir yeni yıl kararına ihtiyacın yok\n\nBir yeni yıl farkındalığına ihtiyacın var"
+   }
+  },
+  {
+   "image": "images/source/7589766474735193367/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      560,
+      1048,
+      300
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "Your New Year’s, newborn\nmotivation won’t last, but\nhealthier habits will"
+   },
+   "hu": {
+    "t": "Az újévi, frissen született motivációd nem tart ki, de az egészségesebb szokások igen"
+   },
+   "sr": {
+    "t": "Tvoja novogodišnja, tek rođena motivacija neće potrajati, ali zdravije navike hoće"
+   },
+   "it": {
+    "t": "La tua motivazione appena nata a Capodanno non durerà, mentre le abitudini sane sì"
+   },
+   "ro": {
+    "t": "Motivația ta proaspătă de Anul Nou nu va ține, dar obiceiurile mai sănătoase da"
+   },
+   "pt-BR": {
+    "t": "Sua motivação recém-nascida de Ano Novo não vai durar, mas hábitos mais saudáveis vão"
+   },
+   "tr": {
+    "t": "Yeni yılda doğan motivasyonun kalıcı olmayacak ama daha sağlıklı alışkanlıklar kalacak"
+   }
+  },
+  {
+   "image": "images/source/7589766474735193367/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      340,
+      1048,
+      670
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "You don’t have to be\nperfect, you just need to be\nconsistent\n\nIf your diet plan feels hard\nto stay consistent with, it’s\nthe wrong plan"
+   },
+   "hu": {
+    "t": "Nem kell tökéletesnek lenned, csak kitartónak\n\nHa nehéz kitartani a diétád mellett, rossz a terv"
+   },
+   "sr": {
+    "t": "Ne moraš da budeš savršena, samo dosledna\n\nAko ti je teško da se držiš\nsvog plana ishrane, to je\npogrešan plan"
+   },
+   "it": {
+    "t": "Non devi essere perfetta, devi solo essere costante\n\nSe ti è difficile essere costante con la tua dieta, è la dieta sbagliata"
+   },
+   "ro": {
+    "t": "Nu trebuie să fii perfectă, doar consecventă\n\nDacă îți e greu să rămâi\nconsecventă cu dieta ta,\ne dieta greșită"
+   },
+   "pt-BR": {
+    "t": "Você não precisa ser perfeita, só precisa ser constante\n\nSe é difícil manter sua dieta com constância, é o plano errado"
+   },
+   "tr": {
+    "t": "Mükemmel olmak zorunda değilsin, sadece istikrarlı olman yeter\n\nDiyetinde istikrarlı kalmak zor geliyorsa, yanlış plan o"
+   }
+  },
+  {
+   "image": "images/source/7588124463682604310/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      330,
+      1048,
+      700
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "My one realisation: I need\nto know what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Az én felismerésem: tudnom kell, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Moja spoznaja: moram da znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "La mia presa di coscienza:\nsapere cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Conștientizarea mea: trebuie să știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Minha percepção: preciso saber o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Benim farkındalığım: tabağımda ne olduğunu bilmeliyim",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7589766474735193367/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      380,
+      1048,
+      570
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "And stop saying “just one\nlittle treat” if you say it\nevery day\n\nThat’s not a treat, that’s a\nhabit"
+   },
+   "hu": {
+    "t": "És ne mondd, hogy „csak egy kis nasi”, ha minden nap mondod\n\nAz nem nasi, hanem szokás"
+   },
+   "sr": {
+    "t": "I prestani da govoriš „samo jedna mala poslastica” ako to kažeš svaki dan\n\nTo nije poslastica, to je navika"
+   },
+   "it": {
+    "t": "E smettila di dire “solo un\npiccolo sfizio” se lo dici\nogni giorno\n\nNon è uno sfizio, è un’abitudine"
+   },
+   "ro": {
+    "t": "Și nu mai spune „doar o mică răsfățare” dacă o spui în fiecare zi\n\nNu e o răsfățare, e un obicei"
+   },
+   "pt-BR": {
+    "t": "E para de dizer “só um mimozinho” se você diz isso todo dia\n\nIsso não é um mimo, é um hábito"
+   },
+   "tr": {
+    "t": "Her gün söylüyorsan “sadece küçük bir ödül” demeyi bırak\n\nO ödül değil, alışkanlık"
+   }
+  },
+  {
+   "image": "images/source/7589766474735193367/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      380,
+      1048,
+      670
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040,
+     "police": "glacial"
+    }
+   ],
+   "en": {
+    "t": "The hardest conversation\nyou’ll have is with yourself\n\nSelf-love is admitting\nwhere you’re struggling\nand choosing to show up\nanyway"
+   },
+   "hu": {
+    "t": "A legnehezebb beszélgetés magaddal lesz\n\nAz önszeretet az, hogy beismered, hol nehéz, és mégis megjelensz"
+   },
+   "sr": {
+    "t": "Najteži razgovor imaćeš sa sobom\n\nLjubav prema sebi znači priznati gde ti je teško i ipak se pojaviti"
+   },
+   "it": {
+    "t": "La conversazione più difficile è quella con te stessa\n\nVolersi bene è ammettere dove fai fatica e scegliere di esserci comunque"
+   },
+   "ro": {
+    "t": "Cea mai grea conversație o vei avea cu tine\n\nIubirea de sine înseamnă să recunoști unde îți e greu și să alegi să fii acolo oricum"
+   },
+   "pt-BR": {
+    "t": "A conversa mais difícil é com você mesma\n\nAmor-próprio é admitir onde\nvocê está com dificuldade\ne escolher aparecer\nmesmo assim"
+   },
+   "tr": {
+    "t": "En zor konuşmayı kendinle yapacaksın\n\nKendini sevmek, zorlandığın yeri kabul edip yine de orada olmayı seçmektir"
+   }
+  }
+ ]
+}

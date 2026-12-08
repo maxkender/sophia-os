@@ -76,6 +76,8 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Son sous-titre en gras (sa couverture « simple ways to / make life exiting »). */
+  sousGras?: boolean;
   /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
   sousMin?: number;
 };
@@ -161,8 +163,8 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
-function police(ctx: Ctx, taille: number, approche = 0) {
-  ctx.font = `${taille}px "${POLICE.texte}"`;
+function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
+  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
@@ -229,7 +231,7 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
 
 // --- Le bloc de texte : titre puis sous-titre, qui coulent entre ses images --
 
-type Ligne = { texte: string; taille: number; base: number; x: number; approche: number };
+type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean };
 /** La largeur libre d'une ligne qui part de `x` et occupe [haut, bas] : jusqu'à la première de ses images à droite. */
 function largeurLibre(s: Slide, x: number, haut: number, bas: number, sous = false): number {
   let droite = (sous ? s.bloc.droiteSous : s.bloc.droite) ?? L - MARGE_DROITE;
@@ -301,13 +303,14 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       const sousLeJambage = [...der.texte].some(
         (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
       );
-      police(ctx, ts, APPROCHE.sous);
+      police(ctx, ts, APPROCHE.sous, b.sousGras);
       const jambage = sousLeJambage ? (b.jambage ?? 0) : 0;
       // Un sous-titre gardé plus grand que le bloc réduit (`sousMin`) descend d'autant que sa hauteur en plus.
       let bs = lignes[nTitre - 1].base + ((b.ecart ?? b.sous * 1.3) + jambage) * k + (ks - k) * ASC * b.sous;
       for (const para of t.sous.split("\n")) {
         const ls = couler(ctx, s, para, ts, APPROCHE.sous, b.xSous ?? b.x, bs, pasS, true);
         if (!ls) { ok = false; break; }
+        if (b.sousGras) for (const l of ls) l.gras = true;
         lignes.push(...ls);
         bs = (ls.at(-1)?.base ?? bs) + pasS;
       }
@@ -434,7 +437,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
   for (const [i, ln] of lignes.entries()) {
     ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
-    police(ctx, ln.taille, ln.approche);
+    police(ctx, ln.taille, ln.approche, ln.gras);
     ctx.fillText(ln.texte, ln.x, ln.base);
   }
   if (decor && s.decor) {

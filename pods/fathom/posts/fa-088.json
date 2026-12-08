@@ -1,0 +1,149 @@
+{
+ "id": "fa-088",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7714676823325445398",
+  "vues": 44900
+ },
+ "titre": {
+  "en": "10/10 Brain Skills You Can Learn This Week"
+ },
+ "legendes": {
+  "en": "10/10 Brain Skills You Can Learn This Week #selfmastery #learnontiktok #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta A, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Brain Skills », 44,9 k vues, 02/12), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BRAIN SKILLS",
+     "YOU CAN LEARN",
+     [
+      {
+       "t": "THIS WEEK",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "REMEMBER",
+     "LOST MEMORIES"
+    ],
+    "video": {
+     "id": "A-dgigQd_S8",
+     "titre": "How to Remember Seemingly lost Memories",
+     "chaine": "David Gold",
+     "vues": "41K views",
+     "date": "10 years ago",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/IpSn4ObUVVVmmmdSw9d5W09JEnzNREIgYcLhgPCNS5ZPs2TqSbG4h5kX4mpsJW83Ed6OBf4i4Q=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SLOW DOWN",
+     "YOUR TIME"
+    ],
+    "video": {
+     "id": "vuueRRdbi1w",
+     "titre": "How To Slow Down Time - The Holiday Paradox",
+     "chaine": "Ali Abdaal",
+     "vues": "672K views",
+     "date": "2 years ago",
+     "duree": "15:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "TRAIN YOUR BRAIN",
+     "EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FALL ASLEEP",
+     "IN 2 MINUTES"
+    ],
+    "video": {
+     "id": "EiYm20F9WXU",
+     "titre": "How To Fall Asleep In 2 Minutes",
+     "chaine": "AsapSCIENCE",
+     "vues": "32M views",
+     "date": "7 years ago",
+     "duree": "7:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kNsIkKkqyNZp2IEAcBxbULIIHDDBi49kvEk2mRmOHwjF0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "NAME EVERY",
+     "COUNTRY"
+    ],
+    "video": {
+     "id": "b9x9RcDwgxg",
+     "titre": "Guess All the 195 Flags of the World 🚩 | Guess the Country Flag Quiz 2024",
+     "chaine": "Quiz Blitz",
+     "vues": "13M views",
+     "date": "2 years ago",
+     "duree": "29:06",
+     "avatar": "https://yt3.ggpht.com/F_8RGdoB9qjTBYB3dXRajEACt2er43804Y9Ag4lGpcogN_xx7ud2ONcVyd-N8YviItE_jtHI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "READ",
+     "RUSSIAN"
+    ],
+    "video": {
+     "id": "m8NXjc5tcyc",
+     "titre": "How to read Russian",
+     "chaine": "RussianLearnsYou",
+     "vues": "3.2M views",
+     "date": "9 years ago",
+     "duree": "29:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mel0XuYvNa2UzFOqkwQ4RuLf7PeJga_f5YKcKn0502wrs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

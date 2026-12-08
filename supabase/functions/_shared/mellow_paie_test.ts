@@ -101,7 +101,7 @@ Deno.test("sourceDejaPayee : rien de payé ailleurs → null", async () => {
 Deno.test("sourceDejaPayee : bonus, Ruul, Upwork, autre ligne Mellow", async () => {
   const { client } = fauxClient({
     bonus: [{ id: "b1", statut: "paye", paye_at: "x" }, { id: "b2", statut: "a_payer", paye_at: null }],
-    ruul_paiements: [{ id: "r1", poster_id: "p2", semaine: "2026-11-09", statut: "paye", paye_at: "x" }],
+    ruul_paiements: [{ id: "r1", poster_id: "p2", semaine: "2026-11-09", statut: "paye", paye_at: "x", montant: 10 }],
     paie_semaines: [{ poster_id: "p3", semaine: "2026-11-23", paye_at: "x" }],
     mellow_taches: [{ id: "autre", poster_id: "p4", semaine: "2026-11-23", source: "reste_ruul", statut: "payee" }],
   });
@@ -116,6 +116,15 @@ Deno.test("sourceDejaPayee : bonus, Ruul, Upwork, autre ligne Mellow", async () 
   assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p4" })), "semaine déjà payée via Mellow");
   // La ligne elle-même ne compte pas.
   assertEquals(await sourceDejaPayee(client, ligne({ id: "autre", poster_id: "p4" })), null);
+});
+
+Deno.test("sourceDejaPayee : une ligne Ruul « bonus seul » ne paie pas la semaine (08/12)", async () => {
+  // Cas réel : bonus manuel de 6,50 $ rangé dans une ligne Ruul de la semaine (part semaine 0 $), repris et payé sur Mellow.
+  const { client } = fauxClient({
+    ruul_paiements: [{ id: "rb", poster_id: "p5", semaine: "2026-11-30", statut: "paye", paye_at: "x", montant: 0 }],
+    mellow_taches: [{ id: "reste", poster_id: "p5", semaine: "2026-11-30", source: "reste_ruul", statut: "payee", ruul_paiement_id: "rb" }],
+  });
+  assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p5", semaine: "2026-11-30" })), null);
 });
 
 Deno.test("payerLignes : source payée ailleurs → annulée et sautée, sans appel à Mellow", async () => {

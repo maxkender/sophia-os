@@ -349,13 +349,18 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
   if (l.semaine && (l.source === "semaine" || l.source === "reste_ruul")) {
     const ps = await lignes(supabase.from("paie_semaines").select("paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
     if (ps.some((x) => x.paye_at)) return "semaine déjà payée sur Upwork";
-    if (l.source === "semaine") {
-      const rp = await lignes(supabase.from("ruul_paiements").select("statut, paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
-      if (rp.some((x) => x.statut === "paye" || x.paye_at)) return "semaine déjà payée via Ruul";
+    // 08/12 : une ligne Ruul « bonus seul » (part semaine à 0, bonus > 0) ne paie pas la semaine (même règle que
+    // mellow_lot_preparer, migration 1018). Un vieux bonus de 6,50 $ rangé sur la semaine du 30/11 annulait la paie.
+    const rp = await lignes(supabase.from("ruul_paiements").select("id, statut, paye_at, montant").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
+    const bonusSeul = new Set(rp.filter((x) => !(Number(x.montant ?? 0) > 0)).map((x) => x.id));
+    if (l.source === "semaine" && rp.some((x) => (x.statut === "paye" || x.paye_at) && !bonusSeul.has(x.id))) {
+      return "semaine déjà payée via Ruul";
     }
-    const m = await lignes(supabase.from("mellow_taches").select("id, source, statut")
+    const m = await lignes(supabase.from("mellow_taches").select("id, source, statut, ruul_paiement_id")
       .eq("poster_id", l.poster_id).eq("semaine", l.semaine).eq("statut", "payee"));
-    if (m.some((x) => x.id !== l.id && (x.source === "semaine" || x.source === "reste_ruul"))) return "semaine déjà payée via Mellow";
+    const semainePayee = (x: Record<string, unknown>) =>
+      x.source === "semaine" || (x.source === "reste_ruul" && !bonusSeul.has(x.ruul_paiement_id as string));
+    if (m.some((x) => x.id !== l.id && semainePayee(x))) return "semaine déjà payée via Mellow";
   }
   return null;
 }

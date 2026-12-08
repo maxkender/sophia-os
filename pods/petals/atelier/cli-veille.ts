@@ -1,6 +1,7 @@
 // Usage :
 //   node atelier/cli-veille.ts [--comptes a,b] [--posts 60] [--jours 400] [--top 20]
 //   node atelier/cli-veille.ts --decouvrir "skills in your 20s" "#lifemaxxing" [--posts 30] [--top 10]
+//   node atelier/cli-veille.ts --urls <lien1>,<lien2> [--jours 2000]  (seulement ces posts : les posts prouvés plus anciens de « Posts prouvés à refaire », de n'importe lequel de tes comptes modèles, au prix de quelques items)
 //   (+ --hors-budget, seulement avec l'accord de l'humain)
 //
 // CE QUI FAIT DES VUES AUJOURD'HUI, relevé en direct sur TikTok (Apify,
@@ -64,7 +65,10 @@ const comptesVeille = (): string[] => {
   const liste = opt("--comptes")?.split(",") ?? (JSON.parse(readFileSync("veille/comptes.json", "utf8")) as { comptes: string[] }).comptes;
   return liste.map((c) => c.trim().replace(/^@/, "")).filter(Boolean);
 };
-const entree = decouverte
+const urls = opt("--urls")?.split(",").map((u) => u.trim()).filter(Boolean) ?? [];
+const entree = urls.length
+  ? { postURLs: urls, resultsPerPage: urls.length }
+  : decouverte
   ? {
       ...(requetes.some((q) => !q.startsWith("#")) ? { searchQueries: requetes.filter((q) => !q.startsWith("#")) } : {}),
       ...(requetes.some((q) => q.startsWith("#")) ? { hashtags: requetes.filter((q) => q.startsWith("#")).map((q) => q.slice(1)) } : {}),

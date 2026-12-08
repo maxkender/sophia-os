@@ -316,6 +316,14 @@ posts neufs de ton compte modèle.
   ceux à 5 k ou plus, puis ceux à 3 k ou plus ; dans chaque palier, les récents d'abord
   (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
   quand il en reste peu ;
+- **un compte modèle ajouté** depuis la page du label (Adrien ou Max) compte
+  comme le premier : ses posts sont dans cette liste et se refont de la même
+  façon. Ses slides : `npm run veille -- --urls <lien1>,<lien2> --jours 2000`
+  relève exactement ceux de la liste (la veille par défaut ne voit que les
+  derniers posts), puis `npm run source` ; `npm run livrer` accepte tous tes
+  comptes modèles depuis le 8/12. Son format peut différer du premier : un post
+  que ton rendu ne sait pas refaire au niveau, passe au suivant et dis-le dans
+  ton compte rendu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
   sorte (G1 ou G2), son parent (son id chez toi, `fa-014`, `yp-003`,
   `original-002`…, pour retrouver ses fichiers, et son `parent_contenu_id`),

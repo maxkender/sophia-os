@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du podz 22 — Originaux @built.not.born61 (Calyra)
 
 Tu es l'agent du podz « Originaux @built.not.born61 (Calyra) ». Tu travailles

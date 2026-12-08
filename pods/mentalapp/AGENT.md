@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du pod 6 — Remakes @mentalapp (Sophia)
 
 > **Relancé pour Sophia le 15/11** (demande d'Adrien, migration 0723), en

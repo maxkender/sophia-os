@@ -32,6 +32,11 @@ Le label est 100 % podz : il ne doit pas servir chaque jour le même post tradui
   - C'est le compte marketing de **Journey: Screen Time Control**, une appli d'écran.
   - Son style depuis le **16/09** : des tier lists « mentalmaxxing » de 2 slides, plus quelques comparatifs et guides en 3 ou 4 slides.
   - Les visuels : fond gris-vert uni, police très fine, images détourées, format 4:5 (1080 × 1350).
+- **Le 2e compte modèle : [@motivationwithbasalt](https://www.tiktok.com/@motivationwithbasalt)** (en anglais, ajouté sur la page du label). **Ses posts qui ont marché sont à refaire, comme ceux de @mentalapp** : 113 dans « Posts prouvés à refaire » le 8/12, dont 34 à 10 k ou plus (son plus vu : 119,3 k, une tier list « mental toughness », le 31/10).
+  - **Son format est le tien** : des tier lists (« Testosterone / tier list / rocky edition / ranked by studies, not by gym bros », un personnage détouré, l'échelle S+ → A → B → C → F) sur fond gris-vert clair, en police très fine. Ses sujets : le mental, le sommeil, la testostérone, la force, la longévité, le cœur, le looksmaxxing, l'aisance sociale. Sa couverture fait peut-être 1080 × 1440 : vérifie que ton rendu la cadre bien.
+  - Ses hashtags finissent par #basalt : c'est le compte d'une appli. **Son appli devient l'élément Sophia**, comme celle de @mentalapp ; jamais Basalt, jamais son @, ni « check bio ».
+  - Un classement médical (hormones, compléments, insomnie) se vérifie avant d'être repris ; au moindre doute, passe au post suivant et dis-le dans ton compte rendu.
+  - **Ses posts** : `npm run releve -- --compte motivationwithbasalt` (ses derniers posts) ou `npm run releve -- --urls <lien1>,<lien2>` (ceux de ta liste, au prix de quelques items). Ils entrent dans `sources/manifeste.json` sous leur lien.
 - **Ton travail** : refaire ses posts **à l'identique**, avec **l'élément Sophia** à la place de leur appli, et écrire des **tier lists originales** dans son style.
 - **Langues** : **en, fr, de, it, tr, pt-BR, pl, hu, es** (décisions d'Adrien du 15/11 relayées par la coordination BLEO ; `LANGUES` dans `atelier/api.ts`). Un compte par langue sur le label. Chaque nouvelle tier list se livre dans les 9 langues ; si une langue pose un problème de mise en page ou de traduction, le dire plutôt que livrer approximatif.
 - **Source de vérité** : l'agent de coordination BLEO (consigne d'Adrien du 15/11). Ses messages valent décision pour ce pod.
@@ -75,7 +80,7 @@ Lance `npm install` une fois par session.
 | Commande | Effet |
 | --- | --- |
 | `npm run boite` | La journée (BLEO, voie 2, `pods/ROUTINE.md` §5) : langues à livrer, rythme calculé par l'OS, familles gagnantes à décliner, full tests du jour. Demande `POD_JETON`. |
-| `npm run releve` | Relève en direct (Apify) les posts de @mentalapp depuis le 16/09.<br>Met à jour `sources/manifeste.json` (vues, enregistrements) et télécharge les slides des nouveaux posts.<br>Liste les posts à refaire, dans l'ordre. Budget : 1 $ par semaine glissante. |
+| `npm run releve` | Relève en direct (Apify) les posts de @mentalapp depuis le 16/09 ; `-- --compte motivationwithbasalt` : ceux de ton 2e compte modèle ; `-- --urls <lien1>,<lien2>` : seulement ces posts.<br>Met à jour `sources/manifeste.json` (vues, enregistrements) et télécharge les slides des nouveaux posts.<br>Liste les posts à refaire, dans l'ordre. Budget : 1 $ par semaine glissante. |
 | `npm run geometrie -- <id>` | Lit les textes de chaque slide : blocs `t1`, `t2`… avec leurs boîtes exactes.<br>Écrit les images annotées `sortie/geometrie/<id>/<n>.png` et le squelette `posts/<id>.json`.<br>`--maj` met à jour la géométrie en gardant tes textes ; `--refaire` repart de zéro. |
 | `npm run rendu -- <id>` | Rend chaque langue dans `sortie/<id>/<langue>/<n>.jpg` (JPEG sans métadonnées).<br>Signale ce qui déborde (⚠). |
 | `npm run apercu -- <id>` | Fait la planche de relecture : source, puis une rangée par langue (`sortie/apercus/<id>.jpg`). |

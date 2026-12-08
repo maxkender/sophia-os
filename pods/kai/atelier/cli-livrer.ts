@@ -63,7 +63,8 @@ const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
   if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
   const o = post.images?.[s.image];
-  if (!o?.source || !o.url || !/^https:\/\/www\.tiktok\.com\/@kai\.maxed\/photo\/\d+$/.test(o.url)) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);
+  // Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+  if (!o?.source || !o.url || !/^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/.test(o.url)) throw new Error(`${id} slide ${i + 1} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${s.image}`);
 }
 if (new Set(images).size !== images.length) throw new Error(`${id} : une de ses slides sert deux fois`);
 // Calyra n'est écrite que sur sa slide, toujours avec le mot « appli » de la langue ;

@@ -58,7 +58,8 @@ if (app[0] === 0 || app[0] === post.slides.length - 1) throw new Error(`${id} : 
 if (post.slides.length < 3 || post.slides.length > 15) throw new Error(`${id} : 3 à 15 slides, comme les siennes (trouvé ${post.slides.length})`);
 for (const s of post.slides) if (s.zones.filter((z) => z.type === "calyra").length > 1) throw new Error(`${id} : une seule capture de Calyra par slide`);
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@patricia_iz1\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 // La page ajoutée (sans image, sur `fond`) : seulement la page Calyra.
 const ajoutees = post.slides.flatMap((s, i) => (s.image ? [] : [i]));
 if (ajoutees.length !== 1 || ajoutees[0] !== app[0]) throw new Error(`${id} : une seule page ajoutée (sans image), et c'est la page Calyra`);

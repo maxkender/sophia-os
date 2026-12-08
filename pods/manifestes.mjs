@@ -15,7 +15,9 @@
 //   2. les écrit dans la base (`podz_posts_modeles`, migrations 0982 et 0984),
 //      d'où le compteur de la page Podz : posts prouvés qui restent à refaire ;
 //   3. ajoute au manifeste (`sources/manifeste.json`) les posts à 10 k ou plus
-//      qui n'y sont pas encore, là où il range déjà les siens (`posts`, ou
+//      qui n'y sont pas encore (ceux de ce relevé, et ceux que l'OS a relevés
+//      depuis le dernier passage : 1020, un compte ajouté est relevé tout de
+//      suite par la fonction pods), là où il range déjà les siens (`posts`, ou
 //      `comptes[].posts`), au format de ses posts (`ajoute_par` dit quel relevé
 //      les a trouvés). Les posts déjà dans le manifeste ne changent pas. Un podz
 //      sans manifeste (alpha_male, rh…) n'a que la base.
@@ -541,14 +543,38 @@ if (!sansBase) {
   if (ecartes) console.log(`Écartés (exclus de leur manifeste) : ${ecartes} post(s).`);
 }
 
+// 1020 (8/12) : un compte ajouté depuis la page d'un label ou la Bible est relevé en entier tout de suite par l'OS
+// (fonction pods, `podz_releves_modeles`). Il n'est donc plus « jamais relevé » ici, et ce passage ne lit que ses
+// derniers posts : ses posts à 10 k ou plus que l'OS a relevés depuis le dernier passage du script entrent aussi au
+// manifeste (sans musique ni nombre de slides, que la base ne garde pas).
+async function postsRelevesParLOS(p) {
+  const depuis = p.manifeste?.posts_prouves?.releve_lundi_le ?? p.manifeste?.posts_prouves?.releve_complet_le;
+  if (sansBase || !p.manifeste || !/^\d{4}-\d{2}-\d{2}$/.test(String(depuis ?? ""))) return [];
+  const lignes = await rest(
+    `podz_posts_modeles?select=tiktok_id,compte,publie_le,diaporama,vues,likes,partages,enregistrements,commentaires,legende` +
+      `&pod=eq.${encodeURIComponent(p.pod)}&vues=gte.${SEUIL}&ecarte=is.null&premier_releve_le=gte.${depuis}&limit=1000`,
+  );
+  return lignes
+    .filter((l) => p.comptes.includes(l.compte))
+    .map((l) => ({
+      tiktok_id: String(l.tiktok_id), compte: l.compte, publie_le: l.publie_le, diaporama: Boolean(l.diaporama),
+      vues: Number(l.vues ?? 0), likes: Number(l.likes ?? 0), partages: Number(l.partages ?? 0),
+      enregistrements: Number(l.enregistrements ?? 0), commentaires: Number(l.commentaires ?? 0),
+      legende: legendeDe(l.legende), slides: null, musique: null,
+    }));
+}
+
 // 2. Les manifestes, et le compteur.
 const compteur = sansBase ? new Map() : new Map((await rest("rpc/podz_posts_prouves", { method: "POST", body: "{}" })).map((r) => [r.pod, r]));
 console.log("\npodz                          relevés  à 10 k+  retenus 10 k+  ajoutés au manifeste  prouvés  refaits  à refaire");
 for (const p of podz) {
   const posts = p.comptes.flatMap((c) => parCompte.get(c) ?? []);
-  if (!posts.length) continue;
+  // Les posts de ce relevé d'abord ; ceux que l'OS a relevés entre-temps comblent (1020).
+  const ids = new Set(posts.map((x) => x.tiktok_id));
+  const parLOS = (await postsRelevesParLOS(p)).filter((x) => !ids.has(x.tiktok_id));
+  if (!posts.length && !parLOS.length) continue;
   const videos = videosDe.get(p.pod);
-  const ajoutes = p.manifeste ? completerManifeste(p, posts, videos).ajoutes : "(sans manifeste)";
+  const ajoutes = p.manifeste ? completerManifeste(p, [...posts, ...parLOS], videos).ajoutes : "(sans manifeste)";
   const k = compteur.get(p.pod);
   const dix = posts.filter((x) => x.vues >= SEUIL);
   console.log(

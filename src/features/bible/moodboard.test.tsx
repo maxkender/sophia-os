@@ -34,6 +34,7 @@ vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiv
 // Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.
 const modeles = vi.hoisted(() => ({
   lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn(), lireLabelsCentPodz: vi.fn(async (): Promise<string[]> => []),
+  lancerRelevesModeles: vi.fn(async () => {}),
 }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
 
@@ -672,7 +673,7 @@ describe("page Bible", () => {
     fireEvent.change(within(fenetre).getByLabelText("Podz"), { target: { value: "remakes_kaja" } });
     fireEvent.click(within(fenetre).getByRole("button", { name: "Ajouter" }));
     await waitFor(() => expect(modeles.changerModelePodz).toHaveBeenCalledWith("remakes_kaja", "compte.deux", "ajouter"));
-    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts seront relevés en entier au relevé suivant.");
+    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts sont relevés en entier, dans quelques minutes.");
     expect(await screen.findByTestId("modele-compte.deux")).toHaveTextContent("modèle de Remakes @kaja.learn (Sophia)");
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
 

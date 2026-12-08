@@ -354,9 +354,12 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
  * 08/12 : Mellow refuse un texte de tâche avec un autre signe que lettres, chiffres, espaces et
  * « - , . : ; ( ) _ " № % # @ ^ « » » (HTTP 422 sur tout le 1er lot : le tiret long « — » du titre).
  * Tirets longs, barres et apostrophes deviennent « - » ; tout autre signe est retiré.
+ * 08/12 (soir) : Mellow refuse aussi le MOT « bonus » (HTTP 422 « can't contain the following words: bonus » sur
+ * toutes les lignes de parrainage, clé « bonus:<id> ») : il devient « reward », partout (titre, description, attributs).
  */
 export function texteMellow(s: string): string {
   return s
+    .replace(/bonus(es)?/gi, "reward")
     .replace(/[\u2010-\u2015\u2212/\\|'’‘`]/g, "-")
     .replace(/[^\p{L}\p{N}\s\-,.:;()_"№%#@^«»]/gu, "")
     .replace(/\s+/g, " ")

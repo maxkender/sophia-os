@@ -26,7 +26,16 @@ Deno.test("corpsTache : que des signes acceptés par Mellow (08/12, HTTP 422 sur
     { id: "y", poster_id: "p", cle: "bonus:1", montant: 5, devise: "USD", tache_uuid: null, statut: "a_creer", libelle: "Week 30/11 – 06/12 ($14) & bonus!" },
     42, 3086);
   assertEquals(permis.test(b.title), true, b.title);
-  assertEquals(texteMellow("Week 30/11 – 06/12 ($14) & bonus!"), "Week 30-11 - 06-12 (14) bonus");
+  assertEquals(texteMellow("Week 30/11 – 06/12 ($14) & bonus!"), "Week 30-11 - 06-12 (14) reward");
+});
+
+Deno.test("corpsTache : jamais le mot « bonus », refusé par Mellow (08/12, HTTP 422 sur les parrainages)", () => {
+  const c = corpsTache(
+    { id: "z", poster_id: "p", cle: "bonus:236efd11-3cab-4151-ab24-773123d4b014", montant: 3, devise: "USD", tache_uuid: null, statut: "a_creer" },
+    42, 3086, new Date("2026-12-08T18:00:00Z"));
+  for (const v of [c.title, c.description, ...c.attributes.map((a) => a.value)]) assertEquals(/bonus/i.test(v), false, v);
+  assertEquals(c.title, "Vik Studios - reward:236efd11-3cab-4151-ab24-773123d4b014");
+  assertEquals(texteMellow("Referral BONUSES"), "Referral reward");
 });
 
 // ---- 03/12 : la source relue juste avant de payer (jamais deux paiements) ----

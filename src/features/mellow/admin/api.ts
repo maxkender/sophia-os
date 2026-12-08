@@ -89,6 +89,8 @@ export interface ResultatPayer {
   en_attente: number;
   erreurs: number;
   total: number;
+  /** 08/12 : tâches trouvées déjà payées chez Mellow (relues avant tout paiement) : écrites payées, jamais repayées. */
+  deja_payees?: number;
   /** 04/12 : lignes de posteurs pas encore prêts chez Mellow, laissées telles quelles pour un passage suivant. */
   pas_prets?: number;
   montant_pas_prets?: number;
@@ -116,6 +118,7 @@ export async function payerMellow(cles: string[], invoquer = invoke): Promise<Re
     somme.payees += r.payees ?? 0;
     somme.en_attente += r.en_attente ?? 0;
     somme.erreurs += r.erreurs ?? 0;
+    if (r.deja_payees) somme.deja_payees = (somme.deja_payees ?? 0) + r.deja_payees;
     somme.total = Math.round((somme.total + (r.total ?? 0)) * 100) / 100;
     if (paquet === 0) {
       somme.pas_prets = r.pas_prets;

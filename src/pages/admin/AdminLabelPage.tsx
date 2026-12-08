@@ -29,13 +29,16 @@ import {
   jourDeParis,
   languesDesExemples,
   LANGUES_PRIORITAIRES,
+  dureeRemakes,
   lirePageLabel,
+  lireRemakesLabels,
   lireStocksLabels,
   languesDuStock,
   recoltesRestantes,
   serieJours,
   type ExempleLabel,
   type PageLabel,
+  type RemakesLabel,
 } from "@/features/moteur/labels/pageLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -292,9 +295,106 @@ function Langues({ page }: { page: PageLabel }) {
   );
 }
 
+/** Un seuil de vues en clair : 10 000 → « 10 k ». */
+const seuilCourt = (v: number, langue: string) => (v % 1000 === 0 ? `${v / 1000} k` : exact(v, langue));
+
+/**
+ * 1017 (Adrien, 08/12) : pour un label 100 % podz, les remakes qu'il reste à son podz (« 770, dont 128 récents ;
+ * les 36 à 3 k tout au bout ; à un par jour, environ 2 ans »), ses gagnants à décliner, et « à agir » quand il n'a
+ * plus assez des deux.
+ */
+function RemakesDuLabel({ labelId }: { labelId: string }) {
+  const { t, i18n } = useTranslation();
+  const langue = localeDate(i18n.language);
+  const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
+  const n = (v: number) => exact(v, langue);
+  // « 10 k+ : 508 · 5–10 k : 226 · 3–5 k : 36 » : les posts à refaire par palier, du plus haut au plus bas.
+  const paliersEnClair = (r: RemakesLabel) =>
+    r.paliers
+      .map((p, i) =>
+        i === 0
+          ? t("labelsPage.page.remakesPalierHaut", { seuil: seuilCourt(p.seuil, langue), n: n(p.restants) })
+          : t("labelsPage.page.remakesPalier", {
+              bas: seuilCourt(p.seuil, langue).replace(" k", ""),
+              haut: seuilCourt(r.paliers[i - 1].seuil, langue),
+              n: n(p.restants),
+            }),
+      )
+      .join(" · ");
+  const titre = (
+    <p className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+      {t("labelsPage.page.remakesTitre")}
+      <Aide libelle={t("labelsPage.page.remakesTitre")}>{t("labelsPage.page.remakesAide")}</Aide>
+    </p>
+  );
+  if (remakes.isPending)
+    return (
+      <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-remakes">
+        {titre}
+        <p className="text-sm text-muted-foreground">{t("common.loading")}</p>
+      </div>
+    );
+  if (remakes.isError)
+    return (
+      <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-remakes">
+        {titre}
+        <p className="text-xs text-destructive">{(remakes.error as Error).message}</p>
+      </div>
+    );
+  const r = remakes.data.find((x) => x.labelId === labelId);
+  if (!r) return null;
+  const duree = r.joursRestants === null ? null : dureeRemakes(r.joursRestants);
+  const parJour = r.parJour.toLocaleString(langue === "fr" ? "fr-FR" : "en-US", { maximumFractionDigits: 1 });
+  const semaines = r.semainesGagnants?.toLocaleString(langue === "fr" ? "fr-FR" : "en-US", { maximumFractionDigits: 1 });
+  return (
+    <div className={cn("space-y-1 bg-card px-4 py-3", r.aAgir && "bg-destructive/5")} data-testid="stock-remakes">
+      <div className="flex items-center justify-between gap-2">
+        {titre}
+        {r.aAgir && (
+          <Badge variant="destructive" size="sm" data-testid="remakes-a-agir">
+            {t("labelsPage.aAgir")}
+          </Badge>
+        )}
+      </div>
+      <p className={cn("text-2xl font-semibold tabular-nums", r.restants === 0 && "text-destructive")}>{n(r.restants)}</p>
+      {r.etat === "sans_modele" ? (
+        <p className="text-xs text-muted-foreground">{t("labelsPage.page.remakesSansModele")}</p>
+      ) : (
+        <p className="text-xs text-muted-foreground">
+          {[t("labelsPage.page.remakesRecents", { count: r.recents, n: n(r.recents) }), r.restants > 0 ? paliersEnClair(r) : null].filter(Boolean).join(" · ")}
+        </p>
+      )}
+      <p className="text-xs text-muted-foreground" data-testid="remakes-rythme">
+        {r.parJour > 0 && duree && r.restants > 0
+          ? t("labelsPage.page.remakesRythme", {
+              parJour,
+              duree: t(`labelsPage.page.duree.${duree.unite}`, {
+                count: duree.n,
+                n: duree.n.toLocaleString(langue === "fr" ? "fr-FR" : "en-US", { maximumFractionDigits: 1 }),
+              }),
+              jours: n(r.joursRestants ?? 0),
+            })
+          : r.parJour > 0
+            ? t("labelsPage.page.remakesRythmeSeul", { parJour })
+            : t("labelsPage.page.remakesSansRythme")}
+      </p>
+      <p className="text-xs text-muted-foreground">
+        {t("labelsPage.page.remakesGagnants", { count: r.famillesEnBoite, n: n(r.famillesEnBoite) })}
+        {semaines !== undefined && r.famillesEnBoite > 0 && ` · ${t("labelsPage.page.remakesSemaines", { n: semaines })}`}
+      </p>
+      {r.aAgir && r.aAgirRaison && (
+        <p className="text-xs font-medium text-destructive" data-testid="remakes-a-agir-raison">
+          {r.aAgirRaison}
+        </p>
+      )}
+    </div>
+  );
+}
+
 /**
  * Ce qu'il reste au label, aux règles du tirage : les posts encore à tester (imports, ou remakes et full tests
- * pour un label de podz) et, par langue, les récoltes qu'il reste (gagnants jamais postés dans la langue).
+ * pour un label de podz), pour un label 100 % podz les remakes qu'il reste à son podz (1017) et, par langue, les
+ * récoltes qu'il reste (gagnants jamais postés dans la langue).
  */
 function StockTirage({ labelId, centPodz }: { labelId: string; centPodz: boolean }) {
   const { t, i18n } = useTranslation();
@@ -318,7 +418,7 @@ function StockTirage({ labelId, centPodz }: { labelId: string; centPodz: boolean
   ].filter(Boolean);
   return (
     <div className="space-y-4">
-      <div className="grid gap-px overflow-hidden rounded-lg border bg-border/70 sm:grid-cols-2">
+      <div className={cn("grid gap-px overflow-hidden rounded-lg border bg-border/70 sm:grid-cols-2", centPodz && "lg:grid-cols-3")}>
         <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-a-tester">
           <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{t("labelsPage.page.stockATester")}</p>
           <p className={cn("text-2xl font-semibold tabular-nums", total === 0 && "text-destructive")}>{n(total)}</p>
@@ -328,6 +428,7 @@ function StockTirage({ labelId, centPodz }: { labelId: string; centPodz: boolean
             {s.importsTropVieux > 0 && ` · ${t("labelsPage.page.stockTropVieux", { n: n(s.importsTropVieux) })}`}
           </p>
         </div>
+        {centPodz && <RemakesDuLabel labelId={labelId} />}
         <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-recoltes">
           <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{t("labelsPage.page.stockRecoltes")}</p>
           <p className={cn("text-2xl font-semibold tabular-nums", recoltes === 0 && "text-destructive")}>{n(recoltes)}</p>

@@ -1394,7 +1394,7 @@ type RemakeDeclare = { tiktok_id: string; url: string; compte: string; vues: num
 
 /**
  * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé d'un compte modèle du
- * podz (au moins le palier de vues le plus bas, 5 k depuis 1014), ni déjà refait, ni déjà dans le
+ * podz (au moins le palier de vues le plus bas, 3 k depuis 1016), ni déjà refait, ni déjà dans le
  * label, ni écarté (`podz_remake_valide`).
  */
 async function remakeDeclare(

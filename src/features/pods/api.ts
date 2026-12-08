@@ -776,7 +776,7 @@ export interface RemakesPod {
   /** 1 : podz d'originaux (texte + banque) ; 2 : podz de remakes (images finies). */
   voie: number;
   modeles: string[];
-  /** Les posts de ses comptes modèles à refaire (au moins le palier le plus bas : 5 k depuis 1014), du genre que le podz refait. */
+  /** Les posts de ses comptes modèles à refaire (au moins le palier le plus bas : 3 k depuis 1016), du genre que le podz refait. */
   prouves: number;
   /** Déjà refaits par le podz. */
   refaits: number;

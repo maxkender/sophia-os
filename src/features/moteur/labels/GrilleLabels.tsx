@@ -24,10 +24,12 @@ import {
   FENETRE_JOURS,
   lireForme,
   lireGrilleLabels,
+  lireRemakesLabels,
   lireStocksLabels,
   recoltesRestantes,
   type CarteLabel,
   type Forme,
+  type RemakesLabel,
   type StockLabel,
   type Tendance,
 } from "./pageLabel";
@@ -71,7 +73,7 @@ export function FormeLabel({ forme, className }: { forme: Forme | null | undefin
   );
 }
 
-type Tri = "vues" | "mediane" | "forme" | "stock" | "aTester" | "nom";
+type Tri = "vues" | "mediane" | "forme" | "stock" | "aTester" | "remakes" | "nom";
 
 /** Le stock le plus bas du label parmi les applications qu'il sert ; `null` : aucun stock connu. */
 function stockMin(labelId: string, servies: readonly string[], multi: LabelsApplications): number | null {
@@ -84,6 +86,8 @@ function CarteDuLabel({
   label,
   carte,
   stock,
+  remakes,
+  centPodz,
   servies,
   applications,
   multi,
@@ -92,6 +96,10 @@ function CarteDuLabel({
   label: LabelMoteur;
   carte: CarteLabel | undefined;
   stock: StockLabel | undefined;
+  /** 1017 : les remakes de son podz (rien pour un label sans podz actif). */
+  remakes: RemakesLabel | undefined;
+  /** Un label 100 % podz : ses remakes à faire s'affichent avec son stock. */
+  centPodz: boolean;
   servies: string[];
   applications: readonly ApplicationGrille[];
   multi: LabelsApplications;
@@ -119,6 +127,11 @@ function CarteDuLabel({
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
           {estLabelNeuf(label.created_at) && <Badge variant="destructive" size="sm">{t("labelsPage.neuf")}</Badge>}
           {sansAngle && <Badge variant="destructive" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
+          {remakes?.aAgir && (
+            <Badge variant="destructive" size="sm" title={remakes.aAgirRaison ?? t("labelsPage.aAgirAide")} data-testid={`a-agir-${label.nom}`}>
+              {t("labelsPage.aAgir")}
+            </Badge>
+          )}
         </div>
         {carte?.couvertureLangue && (
           <span className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-medium uppercase text-white">
@@ -152,7 +165,7 @@ function CarteDuLabel({
             {t("labelsPage.grille.postsComptes", { posts: carte?.posts ?? 0, comptes: carte?.comptes ?? 0 })}
           </span>
         </div>
-        <div className="mt-auto grid grid-cols-2 gap-x-3 border-t pt-2 text-xs" data-testid={`stock-carte-${label.nom}`}>
+        <div className={cn("mt-auto grid gap-x-3 border-t pt-2 text-xs", centPodz && remakes ? "grid-cols-3" : "grid-cols-2")} data-testid={`stock-carte-${label.nom}`}>
           <div>
             <p className={cn("font-semibold tabular-nums", stock && recoltesRestantes(stock) === 0 && "text-destructive")}>
               {stock ? abrege(recoltesRestantes(stock), langue) : "—"}
@@ -165,6 +178,14 @@ function CarteDuLabel({
             </p>
             <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.aTester")}</p>
           </div>
+          {centPodz && remakes && (
+            <div title={remakes.aAgirRaison ?? undefined}>
+              <p className={cn("font-semibold tabular-nums", (remakes.aAgir || remakes.restants === 0) && "text-destructive")}>
+                {abrege(remakes.restants, langue)}
+              </p>
+              <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.remakes")}</p>
+            </div>
+          )}
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
           <span className="text-[11px] text-muted-foreground">{t("labelsPage.grille.stock")}</span>
@@ -208,6 +229,8 @@ export function GrilleLabels({
   const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement });
   const podz = useQuery({ queryKey: ["labels-100-podz"], queryFn: listerLabels100Podz });
   const stocks = useQuery({ queryKey: ["labels-stock"], queryFn: () => lireStocksLabels(), staleTime: 5 * 60_000 });
+  // 1017 : les remakes des podz, lus à part (une seconde ou deux) ; sans eux, la grille reste telle quelle.
+  const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
   const [filtre, setFiltre] = React.useState<string>("toutes");
   const [tri, setTri] = React.useState<Tri>("vues");
   const [recherche, setRecherche] = React.useState("");
@@ -223,7 +246,9 @@ export function GrilleLabels({
           servies.some((applicationId) =>
             anglesManquants({ labelId: label.id, applicationId, sert: true, manuel: label.manuel, slidesFinies: fini, angles: angles.data ?? [] }),
           );
-        return { label, servies, sansAngle, carte: cartes.data?.get(label.id), stock: stocks.data?.get(label.id) };
+        const centPodz = Boolean(podz.data?.some((l) => l.label_id === label.id));
+        const rm = remakes.data?.find((x) => x.labelId === label.id);
+        return { label, servies, sansAngle, centPodz, carte: cartes.data?.get(label.id), stock: stocks.data?.get(label.id), remakes: rm };
       })
       .filter((l) => (filtre === "toutes" ? true : filtre === "sans" ? l.servies.length === 0 : l.servies.includes(filtre)))
       .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
@@ -234,11 +259,18 @@ export function GrilleLabels({
       if (tri === "nom") return parNom;
       if (tri === "stock") return stock(a) - stock(b) || parNom;
       if (tri === "aTester") return (a.stock ? aTester(a.stock) : Infinity) - (b.stock ? aTester(b.stock) : Infinity) || parNom;
+      // Les podz à agir d'abord, puis les moins de remakes ; les labels sans podz à la fin.
+      if (tri === "remakes")
+        return (
+          Number(Boolean(b.remakes?.aAgir)) - Number(Boolean(a.remakes?.aAgir)) ||
+          (a.remakes ? a.remakes.restants : Infinity) - (b.remakes ? b.remakes.restants : Infinity) ||
+          parNom
+        );
       if (tri === "forme") return forme(b.carte) - forme(a.carte) || parNom;
       if (tri === "mediane") return (b.carte?.mediane ?? -1) - (a.carte?.mediane ?? -1) || parNom;
       return (b.carte?.vues ?? -1) - (a.carte?.vues ?? -1) || parNom;
     });
-  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, filtre, tri, recherche]);
+  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, remakes.data, filtre, tri, recherche]);
 
   const sansAppli = multi.liens ? labels.some((l) => applicationsDuLabel(l.id, multi.liens!).length === 0) : false;
 
@@ -269,7 +301,7 @@ export function GrilleLabels({
           libelle={t("labelsPage.grille.tri")}
           actif={tri}
           onChange={setTri}
-          options={(["vues", "mediane", "forme", "stock", "aTester", "nom"] as const).map((cle) => ({ cle, contenu: t(`labelsPage.grille.tris.${cle}`) }))}
+          options={(["vues", "mediane", "forme", "stock", "aTester", "remakes", "nom"] as const).map((cle) => ({ cle, contenu: t(`labelsPage.grille.tris.${cle}`) }))}
         />
         <Input
           type="search"
@@ -287,7 +319,18 @@ export function GrilleLabels({
       ) : (
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
           {lignes.map((l) => (
-            <CarteDuLabel key={l.label.id} label={l.label} carte={l.carte} stock={l.stock} servies={l.servies} applications={applications} multi={multi} sansAngle={l.sansAngle} />
+            <CarteDuLabel
+              key={l.label.id}
+              label={l.label}
+              carte={l.carte}
+              stock={l.stock}
+              remakes={l.remakes}
+              centPodz={l.centPodz}
+              servies={l.servies}
+              applications={applications}
+              multi={multi}
+              sansAngle={l.sansAngle}
+            />
           ))}
         </div>
       )}

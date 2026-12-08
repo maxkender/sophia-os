@@ -1,6 +1,20 @@
 import { describe, expect, it } from "vitest";
 
-import { aTester, jourDeParis, languesDesExemples, languesDuStock, lireForme, recoltesRestantes, serieJours, versCartes, versPageLabel, versStocks, type ExempleLabel } from "./pageLabel";
+import {
+  aTester,
+  dureeRemakes,
+  jourDeParis,
+  languesDesExemples,
+  languesDuStock,
+  lireForme,
+  recoltesRestantes,
+  serieJours,
+  versCartes,
+  versPageLabel,
+  versRemakesLabels,
+  versStocks,
+  type ExempleLabel,
+} from "./pageLabel";
 
 const forme = (recente: number | null, avant: number | null, n = 20) => ({ recente, nRecente: n, avant, nAvant: n });
 const ex = (langue: string, vues: number): ExempleLabel => ({
@@ -97,5 +111,47 @@ describe("versStocks", () => {
 
   it("les langues du stock : anglais et français d'abord, puis par récoltes restantes", () => {
     expect(languesDuStock(stocks.get("l1")!).map((l) => l.langue)).toEqual(["en", "fr", "bg"]);
+  });
+});
+
+describe("les remakes d'un label (1017)", () => {
+  it("lit la réponse de labels_remakes : paliers du plus haut au plus bas, état inconnu nul, lignes sans podz écartées", () => {
+    const r = versRemakesLabels([
+      {
+        label_id: "l1",
+        pod: "remakes_corpse",
+        originaux: false,
+        modeles: ["corpseprize"],
+        restants: 770,
+        recents: 128,
+        paliers: [
+          { seuil: 10000, restants: 508, recents: 90 },
+          { seuil: 5000, restants: 226, recents: 30 },
+          { seuil: 3000, restants: 36, recents: 8 },
+        ],
+        par_jour: 1,
+        jours_restants: 770,
+        etat: "remakes",
+        familles_en_boite: 0,
+        semaines_gagnants: 0,
+        a_agir: false,
+        a_agir_raison: null,
+      },
+      { label_id: "l2", pod: "originaux_x", originaux: true, etat: "nouveau_etat", a_agir: "oui" },
+      { label_id: null, pod: "sans_label" },
+      { label_id: "l3", pod: "" },
+    ]);
+    expect(r.map((x) => x.pod)).toEqual(["remakes_corpse", "originaux_x"]);
+    expect(r[0]).toMatchObject({ restants: 770, recents: 128, parJour: 1, joursRestants: 770, etat: "remakes", aAgir: false, aAgirRaison: null });
+    expect(r[0]!.paliers.map((p) => [p.seuil, p.restants])).toEqual([[10000, 508], [5000, 226], [3000, 36]]);
+    expect(r[1]).toMatchObject({ originaux: true, etat: null, aAgir: false, joursRestants: null, paliers: [], modeles: [] });
+  });
+
+  it("dit la durée en jours, en mois puis en années", () => {
+    expect(dureeRemakes(2)).toEqual({ unite: "jours", n: 2 });
+    expect(dureeRemakes(59)).toEqual({ unite: "jours", n: 59 });
+    expect(dureeRemakes(90)).toEqual({ unite: "mois", n: 3 });
+    expect(dureeRemakes(364)).toEqual({ unite: "mois", n: 12 });
+    expect(dureeRemakes(770)).toEqual({ unite: "ans", n: 2.1 });
   });
 });

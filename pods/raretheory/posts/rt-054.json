@@ -3,10 +3,22 @@
   "type_bleo": "declinaison",
   "parent_contenu_id": "0db06687-ef4f-4ed8-99ea-18723999c9a3",
   "titre": {
-    "en": "topics that make museums way more interesting"
+    "en": "topics that make museums way more interesting",
+    "it": "cose che rendono i musei molto più interessanti",
+    "de": "so werden museen viel spannender",
+    "fr": "sujets qui rendent les musées vraiment plus intéressants",
+    "hu": "így lesz a múzeum sokkal izgalmasabb",
+    "sv": "ämnen som gör att museer blir mycket roligare",
+    "tr": "müzeleri çok daha ilginç yapan konular"
   },
   "legendes": {
-    "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok"
+    "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
+    "it": "non ti serve una laurea in arte per amare i musei. ti basta sapere dove guardare.\n\nquadri davanti a cui sedersi, meraviglie antiche dietro il vetro, trucchi da museo che nessuno ti dice, le collezioni più strane e edifici che sono arte loro stessi.\n\nsalvalo prima del tuo prossimo giorno al museo.\n\n#museum #arthistory #learning #curiosity #studytok #musei #storiadellarte #perte",
+    "de": "du brauchst kein kunststudium, um museen zu lieben. du musst nur wissen, wo du hinschauen sollst.\n\ngemälde zum verweilen, antike wunder hinter glas, museumstricks, die dir keiner verrät, die seltsamsten sammlungen und gebäude, die selbst kunst sind.\n\nspeicher dir das vor deinem nächsten museumstag.\n\n#studytok #learning #museum #kunstgeschichte #allgemeinwissen",
+    "fr": "pas besoin d'un diplôme d'art pour aimer les musées. il faut juste savoir où regarder.\n\ndes tableaux devant lesquels ça vaut le coup de s'asseoir, des merveilles antiques derrière les vitrines, des astuces de musée que personne te dit, les collections les plus bizarres, et des bâtiments qui sont eux-mêmes des œuvres.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning",
+    "hu": "nem kell művészeti diploma ahhoz, hogy szeresd a múzeumokat. csak tudnod kell, hova nézz.\n\nfestmények, amik előtt megéri leülni, ókori csodák üveg mögött, múzeumi trükkök, amiket senki nem mond el, a legfurább gyűjtemények, és épületek, amik maguk is művészet.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
+    "sv": "du behöver ingen konstexamen för att älska museer. du behöver bara veta var du ska titta.\n\nmålningar värda att sitta framför, antika underverk bakom glas, museitrick som ingen berättar, de konstigaste samlingarna och byggnader som är konst i sig.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
+    "tr": "müzeleri sevmek için sanat diploması gerekmiyor. sadece nereye bakacağını bilmen yeterli.\n\nönünde oturmaya değer tablolar, camın ardındaki antik harikalar, kimsenin söylemediği müze taktikleri, en tuhaf koleksiyonlar ve kendisi sanat olan binalar.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +50,24 @@
       ],
       "en": {
         "titre": "topics that make\nmuseums way more\ninteresting"
+      },
+      "it": {
+        "titre": "cose che rendono\ni musei molto più\ninteressanti"
+      },
+      "de": {
+        "titre": "so werden museen\nviel spannender"
+      },
+      "fr": {
+        "titre": "sujets qui rendent\nles musées vraiment\nplus intéressants"
+      },
+      "hu": {
+        "titre": "így lesz a múzeum\nsokkal izgalmasabb"
+      },
+      "sv": {
+        "titre": "ämnen som gör att\nmuseer blir mycket\nroligare"
+      },
+      "tr": {
+        "titre": "müzeleri çok daha\nilginç yapan konular"
       }
     },
     {
@@ -58,6 +88,108 @@
           "Las Hilanderas",
           "The Jewish Bride"
         ]
+      },
+      "it": {
+        "titre": "Quadri davanti a cui sedersi",
+        "sujets": [
+          "La Scuola di Atene",
+          "La volta della Cappella Sistina",
+          "La Primavera",
+          "La vocazione di san Matteo",
+          "La Tempesta di Giorgione",
+          "L'Annunciazione del Beato Angelico",
+          "Le nozze di Cana",
+          "Notte stellata sul Rodano",
+          "Il ragazzo in blu",
+          "Il cavaliere sorridente",
+          "Le filatrici",
+          "La sposa ebrea"
+        ]
+      },
+      "de": {
+        "titre": "Gemälde zum Verweilen",
+        "sujets": [
+          "Die Schule von Athen",
+          "Die Decke der Sixtinischen Kapelle",
+          "Primavera",
+          "Die Berufung des Matthäus",
+          "Das Gewitter von Giorgione",
+          "Die Verkündigung von Fra Angelico",
+          "Die Hochzeit zu Kana",
+          "Sternennacht über der Rhône",
+          "The Blue Boy",
+          "Der lachende Kavalier",
+          "Die Spinnerinnen",
+          "Die Judenbraut"
+        ]
+      },
+      "fr": {
+        "titre": "Tableaux devant lesquels s'asseoir",
+        "sujets": [
+          "L'École d'Athènes",
+          "Plafond de la chapelle Sixtine",
+          "Le Printemps de Botticelli",
+          "La Vocation de saint Matthieu",
+          "La Tempête de Giorgione",
+          "L'Annonciation de Fra Angelico",
+          "Les Noces de Cana",
+          "La Nuit étoilée sur le Rhône",
+          "The Blue Boy",
+          "Le Cavalier riant",
+          "Les Fileuses",
+          "La Fiancée juive"
+        ]
+      },
+      "hu": {
+        "titre": "Festmények, amik előtt megéri leülni",
+        "sujets": [
+          "Az athéni iskola",
+          "A Sixtus-kápolna mennyezete",
+          "Primavera",
+          "Szent Máté elhívása",
+          "Giorgione: A vihar",
+          "Fra Angelico: Angyali üdvözlet",
+          "A kánai menyegző",
+          "Csillagos éj a Rhône felett",
+          "A kék fiú",
+          "A nevető lovag",
+          "A fonónők",
+          "A zsidó menyasszony"
+        ]
+      },
+      "sv": {
+        "titre": "Målningar värda att sitta framför",
+        "sujets": [
+          "Skolan i Aten",
+          "Sixtinska kapellets tak",
+          "Primavera",
+          "Kallelsen av Matteus",
+          "Giorgiones Ovädret",
+          "Fra Angelicos Bebådelsen",
+          "Bröllopet i Kana",
+          "Stjärnenatt över Rhône",
+          "The Blue Boy",
+          "Den skrattande kavaljeren",
+          "Spinnerskorna",
+          "Den judiska bruden"
+        ]
+      },
+      "tr": {
+        "titre": "Önünde oturmaya değer tablolar",
+        "sujets": [
+          "Atina Okulu",
+          "Sistina Şapeli tavanı",
+          "Primavera",
+          "Aziz Matta'nın Çağrılışı",
+          "Giorgione'nin Fırtına'sı",
+          "Fra Angelico'nun Müjde'si",
+          "Kana'daki Düğün",
+          "Rhône Üzerinde Yıldızlı Gece",
+          "Mavi Oğlan",
+          "Gülen Süvari",
+          "Las Hilanderas",
+          "Yahudi Gelin"
+        ]
       }
     },
     {
@@ -76,6 +208,96 @@
           "The Gold of Varna",
           "Wari Textiles"
         ]
+      },
+      "it": {
+        "titre": "Meraviglie antiche dietro il vetro",
+        "sujets": [
+          "L'altare di Pergamo",
+          "La maschera di Agamennone",
+          "Le teste di Ife",
+          "Le teste colossali olmeche",
+          "La Pietra del Sole azteca",
+          "L'auriga di Delfi",
+          "Il sarcofago degli sposi",
+          "La maschera di giada di Pakal",
+          "L'oro di Varna",
+          "I tessuti wari"
+        ]
+      },
+      "de": {
+        "titre": "Antike Wunder hinter Glas",
+        "sujets": [
+          "Der Pergamonaltar",
+          "Die Goldmaske des Agamemnon",
+          "Die Köpfe von Ife",
+          "Die Kolossalköpfe der Olmeken",
+          "Der Sonnenstein der Azteken",
+          "Der Wagenlenker von Delphi",
+          "Der Sarkophag der Eheleute",
+          "Die Jademaske des Pakal",
+          "Das Gold von Warna",
+          "Textilien der Wari"
+        ]
+      },
+      "fr": {
+        "titre": "Merveilles antiques sous vitrine",
+        "sujets": [
+          "Autel de Pergame",
+          "Masque d'Agamemnon",
+          "Têtes d'Ife",
+          "Têtes colossales olmèques",
+          "Pierre du Soleil aztèque",
+          "Aurige de Delphes",
+          "Sarcophage des Époux",
+          "Masque de jade de Pakal",
+          "L'or de Varna",
+          "Textiles wari"
+        ]
+      },
+      "hu": {
+        "titre": "Ókori csodák üveg mögött",
+        "sujets": [
+          "A pergamoni oltár",
+          "Agamemnón maszkja",
+          "Az ifei fejek",
+          "Az olmék kolosszális fejek",
+          "Az azték naptárkő",
+          "A delphoi kocsihajtó",
+          "A házaspár szarkofágja",
+          "Pakal jádemaszkja",
+          "A várnai arany",
+          "Wari textíliák"
+        ]
+      },
+      "sv": {
+        "titre": "Antika underverk bakom glas",
+        "sujets": [
+          "Pergamonaltaret",
+          "Agamemnons mask",
+          "Ifehuvudena",
+          "Olmekernas kolossalhuvuden",
+          "Aztekernas solsten",
+          "Delfiskusken",
+          "Makarnas sarkofag",
+          "Pakals jademask",
+          "Varnaguldet",
+          "Waritextilier"
+        ]
+      },
+      "tr": {
+        "titre": "Camın ardındaki antik harikalar",
+        "sujets": [
+          "Bergama Sunağı",
+          "Agamemnon'un Maskesi",
+          "İfe başları",
+          "Olmek dev başları",
+          "Aztek Güneş Taşı",
+          "Delfi Arabacısı",
+          "Eşlerin Lahdi",
+          "Pakal'ın yeşim maskesi",
+          "Varna altınları",
+          "Wari dokumaları"
+        ]
       }
     },
     {
@@ -85,6 +307,48 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. now i walk in already knowing what to look for."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. ora entro sapendo già cosa cercare."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. jetzt gehe ich rein und weiß schon, worauf ich achten muss."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je lis d'abord",
+        "paragraphes": [
+          "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. maintenant j'arrive en sachant déjà quoi regarder."
+        ]
+      },
+      "hu": {
+        "titre": "amit először olvasok",
+        "paragraphes": [
+          "mielőtt lemegyek egy nyúlüregbe, megcsinálom a 10 perces leckét a Sophia appban. napi egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és a végén van egy kis kvíz. most már úgy lépek be, hogy tudom, mit keressek."
+        ]
+      },
+      "sv": {
+        "titre": "det jag läser först",
+        "paragraphes": [
+          "innan jag går ner i ett kaninhål gör jag 10-minuterslektionen på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. nu går jag in och vet redan vad jag ska titta efter."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. artık içeri neye bakacağımı bilerek giriyorum."
         ]
       }
     },
@@ -104,6 +368,96 @@
           "Check the Map First",
           "Come Back Twice"
         ]
+      },
+      "it": {
+        "titre": "Trucchi da museo che nessuno ti dice",
+        "sujets": [
+          "Inizia dove non c'è nessuno",
+          "Vai nell'ultima ora",
+          "Scegli solo tre opere",
+          "Siediti sulle panchine",
+          "Leggi le date sui cartellini",
+          "Segui un solo tema",
+          "Disegna quello che vedi",
+          "Usa l'audioguida",
+          "Guarda prima la mappa",
+          "Torna una seconda volta"
+        ]
+      },
+      "de": {
+        "titre": "Museumstricks, die dir keiner verrät",
+        "sujets": [
+          "Fang da an, wo keiner ist",
+          "Geh in der letzten Stunde",
+          "Such dir nur drei Werke aus",
+          "Setz dich auf die Bänke",
+          "Lies die Jahreszahlen auf den Schildern",
+          "Folge einem Thema",
+          "Zeichne, was du siehst",
+          "Nimm den Audioguide",
+          "Schau zuerst auf den Plan",
+          "Komm zweimal wieder"
+        ]
+      },
+      "fr": {
+        "titre": "Astuces que personne te dit",
+        "sujets": [
+          "Commence là où il y a personne",
+          "Vas-y la dernière heure",
+          "Choisis trois œuvres seulement",
+          "Assieds-toi sur les bancs",
+          "Lis les dates sur les cartels",
+          "Suis un seul thème",
+          "Dessine ce que tu vois",
+          "Prends l'audioguide",
+          "Regarde le plan d'abord",
+          "Reviens une deuxième fois"
+        ]
+      },
+      "hu": {
+        "titre": "Múzeumi trükkök, amiket senki nem mond el",
+        "sujets": [
+          "Kezdd ott, ahol senki sincs",
+          "Menj az utolsó órában",
+          "Csak három művet válassz",
+          "Ülj le a padokra",
+          "Olvasd el a dátumokat a táblákon",
+          "Kövess egy témát",
+          "Rajzold le, amit látsz",
+          "Használd az audioguide-ot",
+          "Előbb nézd meg a térképet",
+          "Gyere vissza még egyszer"
+        ]
+      },
+      "sv": {
+        "titre": "Museitrick ingen berättar",
+        "sujets": [
+          "Börja där ingen annan är",
+          "Gå den sista timmen",
+          "Välj bara tre verk",
+          "Sätt dig på bänkarna",
+          "Läs årtalen på skyltarna",
+          "Följ ett tema",
+          "Skissa det du ser",
+          "Använd audioguiden",
+          "Kolla kartan först",
+          "Kom tillbaka två gånger"
+        ]
+      },
+      "tr": {
+        "titre": "Kimsenin söylemediği müze taktikleri",
+        "sujets": [
+          "Herkesin olmadığı yerden başla",
+          "Son saatte git",
+          "Sadece üç eser seç",
+          "Banklara otur",
+          "Etiketlerdeki tarihleri oku",
+          "Tek bir temayı takip et",
+          "Gördüğünü çiz",
+          "Sesli rehberi kullan",
+          "Önce haritaya bak",
+          "İki kez gel"
+        ]
       }
     },
     {
@@ -120,6 +474,90 @@
           "The Museum of Witchcraft and Magic",
           "The Museum of Underwater Art",
           "The Clock Museum in Vienna"
+        ]
+      },
+      "it": {
+        "titre": "Le collezioni più strane",
+        "sujets": [
+          "Il Museum of Bad Art",
+          "Il museo dei collari per cani",
+          "Il museo delle fogne di Parigi",
+          "Il museo delle saliere e pepiere",
+          "Il National Mustard Museum",
+          "Il museo della cultura del pane",
+          "Il museo della stregoneria e della magia",
+          "Il museo di arte subacquea",
+          "Il museo degli orologi di Vienna"
+        ]
+      },
+      "de": {
+        "titre": "Die seltsamsten Sammlungen",
+        "sujets": [
+          "Das Museum of Bad Art",
+          "Das Hundehalsband-Museum",
+          "Das Pariser Kanalisationsmuseum",
+          "Das Salz- und Pfefferstreuer-Museum",
+          "Das National Mustard Museum",
+          "Das Museum der Brotkultur in Ulm",
+          "Das Museum of Witchcraft and Magic",
+          "Das Unterwassermuseum",
+          "Das Uhrenmuseum in Wien"
+        ]
+      },
+      "fr": {
+        "titre": "Les collections les plus bizarres",
+        "sujets": [
+          "Museum of Bad Art",
+          "Musée des colliers de chien",
+          "Musée des Égouts de Paris",
+          "Musée des salières et poivrières",
+          "Musée national de la moutarde",
+          "Musée de la culture du pain",
+          "Musée de la sorcellerie et de la magie",
+          "Musée d'art sous-marin",
+          "Musée de l'horlogerie de Vienne"
+        ]
+      },
+      "hu": {
+        "titre": "A legfurább gyűjtemények",
+        "sujets": [
+          "A Rossz Művészet Múzeuma",
+          "A Kutyanyakörv Múzeum",
+          "A párizsi Csatornamúzeum",
+          "A Só- és Borsszóró Múzeum",
+          "A Nemzeti Mustármúzeum",
+          "A Kenyérkultúra Múzeuma",
+          "A Boszorkányság és Mágia Múzeuma",
+          "A Víz Alatti Művészet Múzeuma",
+          "A bécsi Óramúzeum"
+        ]
+      },
+      "sv": {
+        "titre": "De konstigaste samlingarna",
+        "sujets": [
+          "Museum of Bad Art",
+          "Hundhalsbandsmuseet",
+          "Kloakmuseet i Paris",
+          "Museet för salt- och pepparkar",
+          "Senapsmuseet i Wisconsin",
+          "Brödkulturmuseet",
+          "Museet för häxkonst och magi",
+          "Undervattenskonstmuseet",
+          "Klockmuseet i Wien"
+        ]
+      },
+      "tr": {
+        "titre": "En tuhaf koleksiyonlar",
+        "sujets": [
+          "Kötü Sanat Müzesi",
+          "Köpek Tasması Müzesi",
+          "Paris Kanalizasyon Müzesi",
+          "Tuzluk ve Biberlik Müzesi",
+          "Ulusal Hardal Müzesi",
+          "Ekmek Kültürü Müzesi",
+          "Büyücülük ve Sihir Müzesi",
+          "Su Altı Sanat Müzesi",
+          "Viyana Saat Müzesi"
         ]
       }
     },
@@ -140,6 +578,102 @@
           "The Milwaukee Art Museum",
           "The MAXXI in Rome"
         ]
+      },
+      "it": {
+        "titre": "Edifici che sono arte",
+        "sujets": [
+          "Il Guggenheim di New York",
+          "La piramide del Louvre",
+          "Il Centre Pompidou",
+          "Il Getty Center",
+          "Il MuCEM",
+          "Il Louvre Abu Dhabi",
+          "Il Museo ebraico di Berlino",
+          "Il Royal Ontario Museum",
+          "Il Neues Museum",
+          "Il Milwaukee Art Museum",
+          "Il MAXXI di Roma"
+        ]
+      },
+      "de": {
+        "titre": "Gebäude, die Kunst sind",
+        "sujets": [
+          "Das Guggenheim in New York",
+          "Die Louvre-Pyramide",
+          "Das Centre Pompidou",
+          "Das Getty Center",
+          "Das MuCEM",
+          "Der Louvre Abu Dhabi",
+          "Das Jüdische Museum Berlin",
+          "Das Royal Ontario Museum",
+          "Das Neue Museum",
+          "Das Milwaukee Art Museum",
+          "Das MAXXI in Rom"
+        ]
+      },
+      "fr": {
+        "titre": "Des bâtiments qui sont des œuvres",
+        "sujets": [
+          "Guggenheim de New York",
+          "Pyramide du Louvre",
+          "Centre Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Louvre Abu Dhabi",
+          "Musée juif de Berlin",
+          "Musée royal de l'Ontario",
+          "Neues Museum",
+          "Musée d'art de Milwaukee",
+          "MAXXI à Rome"
+        ]
+      },
+      "hu": {
+        "titre": "Épületek, amik maguk is művészet",
+        "sujets": [
+          "A New York-i Guggenheim",
+          "A Louvre piramisa",
+          "A Centre Pompidou",
+          "A Getty Center",
+          "A MuCEM",
+          "A Louvre Abu Dhabi",
+          "A berlini Zsidó Múzeum",
+          "A Királyi Ontariói Múzeum",
+          "A Neues Museum",
+          "A Milwaukee-i Művészeti Múzeum",
+          "A római MAXXI"
+        ]
+      },
+      "sv": {
+        "titre": "Byggnader som är konst",
+        "sujets": [
+          "Guggenheim i New York",
+          "Louvrens pyramid",
+          "Centre Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Louvre Abu Dhabi",
+          "Judiska museet i Berlin",
+          "Royal Ontario Museum",
+          "Neues Museum",
+          "Milwaukee Art Museum",
+          "MAXXI i Rom"
+        ]
+      },
+      "tr": {
+        "titre": "Kendisi sanat olan binalar",
+        "sujets": [
+          "New York Guggenheim",
+          "Louvre Piramidi",
+          "Centre Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Louvre Abu Dabi",
+          "Berlin Yahudi Müzesi",
+          "Kraliyet Ontario Müzesi",
+          "Neues Museum",
+          "Milwaukee Sanat Müzesi",
+          "Roma'daki MAXXI"
+        ]
       }
     },
     {
@@ -147,6 +681,30 @@
       "en": {
         "texte": "save this and take it to ur next museum day. pick three things from this list and go find them in person.",
         "gras": "OR.. rush through it in an hour and remember nothing."
+      },
+      "it": {
+        "texte": "salvalo e portalo al museo la prossima volta. scegli tre cose da questa lista e vai a cercarle di persona.",
+        "gras": "O.. giralo in un'ora e non ricordarti niente."
+      },
+      "de": {
+        "texte": "speicher dir das und nimm es mit ins nächste museum. such dir drei dinge von der liste aus und finde sie vor ort.",
+        "gras": "ODER.. hetz in einer stunde durch und merk dir nichts."
+      },
+      "fr": {
+        "texte": "enregistre ça pour ta prochaine journée au musée. choisis trois trucs de cette liste et va les voir en vrai.",
+        "gras": "OU.. traverse tout en une heure et retiens rien."
+      },
+      "hu": {
+        "texte": "mentsd el, és vidd magaddal a következő múzeumos napodra. válassz ki hármat erről a listáról, és keresd meg őket élőben.",
+        "gras": "VAGY.. rohanj végig rajta egy óra alatt, és ne emlékezz semmire."
+      },
+      "sv": {
+        "texte": "spara det här och ta med det till nästa museidag. välj tre saker från listan och leta upp dem på riktigt.",
+        "gras": "ELLER.. spring igenom på en timme och kom inte ihåg något."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir sonraki müze gününde yanına al. bu listeden üç şey seç ve git onları kendi gözünle bul.",
+        "gras": "YA DA.. bir saatte koştur ve hiçbir şey hatırlama."
       }
     }
   ]

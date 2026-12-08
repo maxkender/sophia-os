@@ -7,10 +7,22 @@
     "accroche": "3 mindsets that saved my life"
   },
   "titre": {
-    "en": "3 mindsets that saved my life"
+    "en": "3 mindsets that saved my life",
+    "it": "3 mentalità che mi hanno salvato la vita",
+    "de": "3 mindsets, die mein leben gerettet haben",
+    "fr": "3 états d'esprit qui m'ont sauvé la vie",
+    "hu": "3 szemlélet, ami megmentette az életem",
+    "sv": "3 tankesätt som har räddat mitt liv",
+    "tr": "hayatımı kurtaran 3 düşünce tarzı"
   },
   "legendes": {
-    "en": "how much of ur potential are u actually putting to use?\n\nit's easy to dream about a bigger life and believe we're meant for something greater. but belief without action won't take u anywhere.\n\nat some point, u have to stop waiting for the right moment and start.\n\nsave this for the days u need it.\n\n#mindset #selfimprovement #motivation #growth #studytok"
+    "en": "how much of ur potential are u actually putting to use?\n\nit's easy to dream about a bigger life and believe we're meant for something greater. but belief without action won't take u anywhere.\n\nat some point, u have to stop waiting for the right moment and start.\n\nsave this for the days u need it.\n\n#mindset #selfimprovement #motivation #growth #studytok",
+    "it": "quanto del tuo potenziale stai davvero usando?\n\nè facile sognare una vita più grande e credere di essere fatti per qualcosa di più. ma credere senza agire non ti porta da nessuna parte.\n\na un certo punto devi smettere di aspettare il momento giusto e iniziare.\n\nsalvalo per i giorni in cui ne hai bisogno.\n\n#mindset #selfimprovement #motivation #growth #studytok #crescitapersonale #motivazione #perte",
+    "de": "wie viel von deinem potenzial nutzt du eigentlich wirklich?\n\nes ist leicht, von einem größeren leben zu träumen und zu glauben, dass wir für etwas größeres bestimmt sind. aber glaube ohne handeln bringt dich nirgendwohin.\n\nirgendwann musst du aufhören, auf den richtigen moment zu warten, und anfangen.\n\nspeicher dir das für die tage, an denen du es brauchst.\n\n#studytok #mindset #motivation #selbstverbesserung #persönlichkeitsentwicklung",
+    "fr": "tu utilises vraiment quelle part de ton potentiel ?\n\nc'est facile de rêver d'une vie plus grande et de croire qu'on est fait pour quelque chose de plus grand. mais croire sans agir, ça mène nulle part.\n\nà un moment, faut arrêter d'attendre le bon moment et commencer.\n\nenregistre ça pour les jours où t'en as besoin.\n\n#mindset #developpementpersonnel #motivation #studytok #learning",
+    "hu": "a benned rejlő lehetőségek mekkora részét használod ki valójában?\n\nkönnyű egy nagyobb életről álmodni, és elhinni, hogy valami nagyobbra vagyunk hivatva. de cselekvés nélkül a hit sehova nem visz.\n\negy ponton abba kell hagynod a megfelelő pillanatra várást, és el kell kezdened.\n\nmentsd el azokra a napokra, amikor szükséged van rá.\n\n#mindset #önfejlesztés #magyartiktok #studytok #learning",
+    "sv": "hur mycket av din potential använder du faktiskt?\n\ndet är lätt att drömma om ett större liv och tro att vi är menade för något mer. men tro utan handling tar dig ingenstans.\n\nnån gång måste du sluta vänta på rätt läge och börja.\n\nspara det här till dagarna när du behöver det.\n\n#mindset #självutveckling #motivation #learning #studytok",
+    "tr": "potansiyelinin ne kadarını gerçekten kullanıyorsun?\n\ndaha büyük bir hayatın hayalini kurmak ve daha büyük bir şey için yaratıldığımıza inanmak kolay. ama harekete geçmeyen bir inanç seni hiçbir yere götürmez.\n\nbir noktada doğru anı beklemeyi bırakıp başlaman gerekiyor.\n\nihtiyacın olan günler için kaydet.\n\n#studytok #learning #motivasyon #kendinigeliştir #keşfet"
   },
   "musique": {
     "titre": "som original - elvz",
@@ -42,6 +54,30 @@
       "en": {
         "titre": "3 mindsets that\nsaved my life",
         "sous_titre": "it's all just three."
+      },
+      "it": {
+        "titre": "3 mentalità che mi\nhanno salvato la vita",
+        "sous_titre": "sono solo tre."
+      },
+      "de": {
+        "titre": "3 mindsets, die mein\nleben gerettet haben",
+        "sous_titre": "es sind nur drei."
+      },
+      "fr": {
+        "titre": "3 états d'esprit qui\nm'ont sauvé la vie",
+        "sous_titre": "tout tient en trois."
+      },
+      "hu": {
+        "titre": "3 szemlélet, ami\nmegmentett engem",
+        "sous_titre": "csak három az egész."
+      },
+      "sv": {
+        "titre": "3 tankesätt som har\nräddat mitt liv",
+        "sous_titre": "det är bara tre."
+      },
+      "tr": {
+        "titre": "hayatımı kurtaran 3\ndüşünce tarzı",
+        "sous_titre": "hepsi sadece üç tane."
       }
     },
     {
@@ -53,7 +89,49 @@
           "read them slowly. then read them again on a bad day."
         ]
       },
-      "sans_numero": true
+      "sans_numero": true,
+      "it": {
+        "titre": "sono solo tre",
+        "paragraphes": [
+          "niente routine in 20 passaggi, niente club delle 5 del mattino. solo tre modi di pensare a cui torno sempre.",
+          "leggile con calma. poi rileggile in una giornata no."
+        ]
+      },
+      "de": {
+        "titre": "es sind nur drei",
+        "paragraphes": [
+          "keine 20-schritte-routine, kein 5-uhr-club. nur drei denkweisen, zu denen ich immer wieder zurückkomme.",
+          "lies sie langsam. und dann nochmal an einem schlechten tag."
+        ]
+      },
+      "fr": {
+        "titre": "tout tient en trois",
+        "paragraphes": [
+          "pas de routine en 20 étapes, pas de club de 5h du mat. juste trois façons de penser auxquelles je reviens tout le temps.",
+          "lis-les lentement. puis relis-les un jour où ça va pas."
+        ]
+      },
+      "hu": {
+        "titre": "csak három az egész",
+        "paragraphes": [
+          "nincs 20 lépéses rutin, nincs hajnali 5-ös klub. csak három gondolkodásmód, amikhez mindig visszatérek.",
+          "olvasd el lassan. aztán egy rossz napon olvasd el újra."
+        ]
+      },
+      "sv": {
+        "titre": "det är bara tre",
+        "paragraphes": [
+          "ingen rutin i 20 steg, ingen 5am-klubb. bara tre sätt att tänka som jag hela tiden återvänder till.",
+          "läs dem långsamt. läs dem sen igen en dålig dag."
+        ]
+      },
+      "tr": {
+        "titre": "sadece üç tane",
+        "paragraphes": [
+          "20 adımlık rutin yok, sabah 5 kulübü yok. sadece hep geri döndüğüm üç düşünme biçimi.",
+          "yavaşça oku. sonra kötü bir günde tekrar oku."
+        ]
+      }
     },
     {
       "type": "point",
@@ -62,6 +140,48 @@
         "paragraphes": [
           "u're a good person and ur name means something. now prove it: dress up, look after urself, show up with a good attitude.",
           "and wait for something big to come to u? no. make it big urself. all it takes is time and the will to keep going."
+        ]
+      },
+      "it": {
+        "titre": "dimostra che il tuo nome è scritto bene",
+        "paragraphes": [
+          "sei una brava persona e il tuo nome significa qualcosa. ora dimostralo: vestiti bene, prenditi cura di te e presentati con un buon atteggiamento.",
+          "e aspettare che qualcosa di grande arrivi da te? no. rendila grande tu. ci vogliono solo tempo e la voglia di andare avanti."
+        ]
+      },
+      "de": {
+        "titre": "werde deinem namen gerecht",
+        "paragraphes": [
+          "du bist ein guter mensch und dein name bedeutet etwas. jetzt beweis es: zieh dich gut an, kümmer dich um dich und komm mit einer guten einstellung.",
+          "und darauf warten, dass dir etwas großes passiert? nein. mach es selbst groß. alles, was es braucht, ist zeit und der wille, weiterzumachen."
+        ]
+      },
+      "fr": {
+        "titre": "prouve que ton nom est bien écrit",
+        "paragraphes": [
+          "t'es quelqu'un de bien et ton nom a un sens. maintenant prouve-le: habille-toi bien, prends soin de toi, arrive avec une bonne attitude.",
+          "et attendre que quelque chose de grand vienne à toi ? non. rends-le grand toi-même. il faut juste du temps et l'envie de continuer."
+        ]
+      },
+      "hu": {
+        "titre": "bizonyítsd, hogy jól írták a neved",
+        "paragraphes": [
+          "jó ember vagy, és a nevednek jelentése van. most bizonyítsd be: öltözz fel szépen, vigyázz magadra, és jó hozzáállással jelenj meg.",
+          "és várod, hogy valami nagy jöjjön hozzád? nem. tedd nagyra te magad. csak idő kell hozzá és az akarat, hogy folytasd."
+        ]
+      },
+      "sv": {
+        "titre": "lev upp till ditt namn",
+        "paragraphes": [
+          "du är en bra människa och ditt namn betyder något. bevisa det nu: klä upp dig, ta hand om dig själv, dyk upp med bra attityd.",
+          "och vänta på att något stort ska komma till dig? nej. gör det stort själv. allt som krävs är tid och viljan att fortsätta."
+        ]
+      },
+      "tr": {
+        "titre": "adına yakışır ol",
+        "paragraphes": [
+          "iyi birisin ve adının bir anlamı var. şimdi bunu kanıtla: güzel giyin, kendine iyi bak, iyi bir tavırla ortaya çık.",
+          "büyük bir şeyin sana gelmesini mi bekleyeceksin? hayır. onu kendin büyüt. tek gereken zaman ve devam etme isteği."
         ]
       }
     },
@@ -72,6 +192,48 @@
         "paragraphes": [
           "ad maiora natus sum: \"i was born for greater things.\"",
           "u can change ur path, ur family's story, ur whole future. u won't get there by waiting. u'll get there by doing."
+        ]
+      },
+      "it": {
+        "titre": "credi di essere qui per qualcosa di più",
+        "paragraphes": [
+          "ad maiora natus sum: \"sono nato per cose più grandi.\"",
+          "puoi cambiare la tua strada, la storia della tua famiglia, tutto il tuo futuro. non ci arriverai aspettando. ci arriverai facendo."
+        ]
+      },
+      "de": {
+        "titre": "du bist für mehr geboren",
+        "paragraphes": [
+          "ad maiora natus sum: \"ich bin für größere dinge geboren.\"",
+          "du kannst deinen weg ändern, die geschichte deiner familie, deine ganze zukunft. dahin kommst du nicht durch warten. dahin kommst du durch machen."
+        ]
+      },
+      "fr": {
+        "titre": "crois que tu es là pour plus",
+        "paragraphes": [
+          "ad maiora natus sum: « je suis né pour de plus grandes choses. »",
+          "tu peux changer ton chemin, l'histoire de ta famille, tout ton avenir. t'y arriveras pas en attendant. t'y arriveras en agissant."
+        ]
+      },
+      "hu": {
+        "titre": "hidd el, hogy többre születtél",
+        "paragraphes": [
+          "ad maiora natus sum: „nagyobb dolgokra születtem.”",
+          "megváltoztathatod az utadat, a családod történetét, az egész jövődet. nem várakozással jutsz el oda, hanem cselekvéssel."
+        ]
+      },
+      "sv": {
+        "titre": "tro att du föddes för mer",
+        "paragraphes": [
+          "ad maiora natus sum: \"jag föddes för större saker.\"",
+          "du kan ändra din väg, din familjs historia, hela din framtid. du kommer inte dit genom att vänta. du kommer dit genom att göra."
+        ]
+      },
+      "tr": {
+        "titre": "daha fazlası için doğduğuna inan",
+        "paragraphes": [
+          "ad maiora natus sum: \"ben daha büyük şeyler için doğdum.\"",
+          "yolunu, ailenin hikâyesini, bütün geleceğini değiştirebilirsin. oraya bekleyerek varmayacaksın. yaparak varacaksın."
         ]
       }
     },
@@ -84,7 +246,49 @@
           "written by actual professors, with a little quiz after. small, but it keeps me moving."
         ]
       },
-      "sans_numero": true
+      "sans_numero": true,
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "anche nei giorni peggiori faccio una piccola cosa per la me del futuro. ogni sera faccio una lezione breve su Sophia: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "scritta da veri professori, con un piccolo quiz alla fine. è poco, ma mi fa andare avanti."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "auch an meinen schlimmsten tagen mache ich eine kleine sache für mein zukünftiges ich. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "geschrieben von echten professoren, mit einem kleinen quiz danach. klein, aber es hält mich in bewegung."
+        ]
+      },
+      "fr": {
+        "titre": "une leçon par soir",
+        "paragraphes": [
+          "même les pires jours, je fais quand même un petit truc pour mon moi du futur. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "écrite par de vrais profs, avec un petit quiz après. c'est petit, mais ça me fait avancer."
+        ]
+      },
+      "hu": {
+        "titre": "esténként egy lecke",
+        "paragraphes": [
+          "a legrosszabb napjaimon is csinálok egy apróságot a jövőbeli énemért. minden este megcsinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "igazi professzorok írják, és utána van egy kis kvíz. apróság, de mozgásban tart."
+        ]
+      },
+      "sv": {
+        "titre": "en lektion varje kväll",
+        "paragraphes": [
+          "även mina sämsta dagar gör jag en liten sak för mitt framtida jag. i stället för att scrolla gör jag en kort lektion på Sophia varje kväll: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "skriven av riktiga professorer, med ett litet quiz efteråt. litet, men det håller mig i rörelse."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "en kötü günlerimde bile gelecekteki kendim için küçük bir şey yapıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. küçük ama beni yolda tutuyor."
+        ]
+      }
     },
     {
       "type": "point",
@@ -94,6 +298,48 @@
           "if u're at ur lowest point, it's okay to be sad. just don't let urself stay there. it's okay to keep going while crying.",
           "imagine telling ur story one day and hearing, \"wow, u were so strong.\" now u see?"
         ]
+      },
+      "it": {
+        "titre": "sii l'eroe della tua vita",
+        "paragraphes": [
+          "se sei nel tuo momento più basso, va bene essere tristi. solo non restarci. va bene andare avanti piangendo.",
+          "immagina di raccontare la tua storia un giorno e sentirti dire: \"wow, che forza che hai avuto.\" ora capisci?"
+        ]
+      },
+      "de": {
+        "titre": "sei der held deines lebens",
+        "paragraphes": [
+          "wenn du gerade ganz unten bist, ist es okay, traurig zu sein. bleib nur nicht dort. es ist okay, weinend weiterzumachen.",
+          "stell dir vor, du erzählst irgendwann deine geschichte und hörst: \"wow, du warst so stark.\" verstehst du jetzt?"
+        ]
+      },
+      "fr": {
+        "titre": "sois le héros de ta propre vie",
+        "paragraphes": [
+          "si t'es au plus bas, c'est ok d'être triste. laisse-toi juste pas y rester. c'est ok d'avancer en pleurant.",
+          "imagine raconter ton histoire un jour et entendre « waouh, quelle force t'as eue. » tu vois ?"
+        ]
+      },
+      "hu": {
+        "titre": "légy a saját életed hőse",
+        "paragraphes": [
+          "ha a mélyponton vagy, szabad szomorúnak lenned. csak ne hagyd, hogy ott ragadj. sírva is lehet továbbmenni.",
+          "képzeld el, hogy egyszer elmeséled a történeted, és azt hallod: „hű, de erős voltál.” most már érted?"
+        ]
+      },
+      "sv": {
+        "titre": "var hjälten i ditt eget liv",
+        "paragraphes": [
+          "om du är på din lägsta punkt är det okej att vara ledsen. låt bara inte dig själv stanna där. det är okej att fortsätta medan du gråter.",
+          "tänk dig att du berättar din historia en dag och hör: \"wow, vad stark du var.\" ser du nu?"
+        ]
+      },
+      "tr": {
+        "titre": "kendi hayatının kahramanı ol",
+        "paragraphes": [
+          "en dipteysen üzgün olman normal. sadece orada kalmana izin verme. ağlarken devam etmek de normal.",
+          "bir gün hikâyeni anlattığını ve \"vay, ne kadar güçlüymüşsün\" dendiğini hayal et. şimdi anladın mı?"
+        ]
       }
     },
     {
@@ -101,6 +347,30 @@
       "en": {
         "texte": "these three won't change ur life overnight. they change how u get up every single morning.",
         "gras": "OR.. keep waiting for the right moment."
+      },
+      "it": {
+        "texte": "queste tre non ti cambieranno la vita in una notte. ma cambiano il modo in cui ti alzi ogni mattina.",
+        "gras": "O.. continua ad aspettare il momento giusto."
+      },
+      "de": {
+        "texte": "diese drei verändern dein leben nicht über nacht. sie verändern, wie du jeden morgen aufstehst.",
+        "gras": "ODER.. warte weiter auf den richtigen moment."
+      },
+      "fr": {
+        "texte": "ces trois-là vont pas changer ta vie du jour au lendemain. ils changent ta façon de te lever chaque matin.",
+        "gras": "OU.. continue d'attendre le bon moment."
+      },
+      "hu": {
+        "texte": "ez a három nem változtatja meg egyik napról a másikra az életed. azt változtatja meg, hogyan kelsz fel minden egyes reggel.",
+        "gras": "VAGY.. várj tovább a megfelelő pillanatra."
+      },
+      "sv": {
+        "texte": "de här tre ändrar inte ditt liv över en natt. men de ändrar hur du kliver upp varje morgon.",
+        "gras": "ELLER.. fortsätt att vänta på rätt läge."
+      },
+      "tr": {
+        "texte": "bu üç fikir hayatını bir gecede değiştirmez. her sabah nasıl kalktığını değiştirir.",
+        "gras": "YA DA.. hep doğru anı beklemeye devam et."
       }
     }
   ]

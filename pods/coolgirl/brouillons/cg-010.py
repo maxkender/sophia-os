@@ -123,7 +123,7 @@ for n in range(1,15):
         zones.append({"id":"m"+k,"type":"masque","box":[max(0,x-14),max(0,y-12),min(1080,w+28),h+26]})
     for k,(x,y,w,h) in zip(("a","b"),B[n]):
         cy=y+h/2
-        zones.append({"id":k,"type":"legende","efface":"rien","box":[40,int(cy-70),1000,140],"taille":39.6,"pas":1.36,"largeur":900})
+        zones.append({"id":k,"type":"legende","efface":"rien","box":[40,int(cy-70),1000,140],"taille":39.6,"pas":1.36,"largeur":940})
     if n==4: zones.append({"id":"logo","type":"artura","box":[480,1150,120,120]})
     s={"image":f"images/source/{P}/{n}.jpg","zones":zones}
     for l in L: s[l]={"a":T[l][n-1][0],"b":T[l][n-1][1]}

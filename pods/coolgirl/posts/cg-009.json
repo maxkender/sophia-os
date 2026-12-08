@@ -29,7 +29,7 @@
   "titre": "suara asli",
   "url": "https://www.tiktok.com/music/suara-asli-7425224534448966405"
  },
- "notes": "Remake d'un post prouvé (« Posts prouvés à refaire », 43 k) : « hobbies for elegant women » (22/04, 6 slides : la couverture et cinq grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (reconstruction FSR d'OpenCV, sans modèle appris) puis réécrits (Playfair Display, Open Sans Bold, Open Sans Bold Italic) dans les 7 langues. Slide 4 (au milieu) : sa case « reading philosophy » devient le conseil Artura (« reading philosophy and art history, with an app like Artura »), le LOGO d'Artura dessous ; jamais une capture. Pixellisés : le logo Apple d'un portable (slide 4) et l'écran d'une rencontre littéraire avec le nom d'une autrice et une couverture (slide 5).",
+ "notes": "Remake d'un post prouvé (« Posts prouvés à refaire », 43 k) : « hobbies for elegant women » (22/04, 6 slides : la couverture et cinq grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (reconstruction FSR d'OpenCV, sans modèle appris) puis réécrits (Playfair Display, Open Sans Bold, Open Sans Bold Italic) dans les 7 langues. Slide 4 (au milieu) : sa case « reading philosophy » devient le conseil Artura (« reading philosophy and art history, with an app like Artura »), le LOGO d'Artura dessous ; jamais une capture. Pixellisés : le logo Apple d’un portable (slide 4, en haut à droite) et l'écran d'une rencontre littéraire avec le nom d'une autrice et une couverture (slide 5).",
  "images": {
   "images/source/7631673627586399510/1.jpg": {
    "source": "sa slide",
@@ -100,7 +100,8 @@
    },
    "tr": {
     "t": "zarif kadınlar\niçin hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/1.jpg"
   },
   {
    "image": "images/source/7631673627586399510/2.jpg",
@@ -220,7 +221,8 @@
     "bl": "bir kafenin güneşli köşesinde okumak",
     "br": "eskiz ya da suluboya resim",
     "cat": "yalnız hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/2.jpg"
   },
   {
    "image": "images/source/7631673627586399510/3.jpg",
@@ -340,7 +342,8 @@
     "bl": "müzakere ve diplomasi çalışmak",
     "br": "resmî ortamlarda sosyal dinamikleri gözlemlemek",
     "cat": "stratejik hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/3.jpg"
   },
   {
    "image": "images/source/7631673627586399510/4.jpg",
@@ -349,24 +352,24 @@
      "id": "pomme",
      "type": "flou",
      "box": [
-      285,
-      625,
-      70,
-      70
+      826,
+      638,
+      52,
+      50
      ]
     },
     {
      "id": "tl",
      "type": "legende",
      "box": [
-      40,
-      400,
-      460,
-      165
+      30,
+      310,
+      480,
+      260
      ],
      "taille": 40,
      "pas": 1.4,
-     "largeur": 420
+     "largeur": 440
     },
     {
      "id": "tr",
@@ -425,10 +428,10 @@
      "id": "logo",
      "type": "artura",
      "box": [
-      238,
+      232,
       566,
-      60,
-      60
+      62,
+      62
      ]
     }
    ],
@@ -480,7 +483,8 @@
     "bl": "uluslararası ilişkiler ve tarih çalışmak",
     "br": "bilinçli olarak ikinci bir dil öğrenmek",
     "cat": "entelektüel hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/4.jpg"
   },
   {
    "image": "images/source/7631673627586399510/5.jpg",
@@ -610,7 +614,8 @@
     "bl": "bir kitap ya da sohbet grubuna katılmak",
     "br": "derin, acelesiz sohbetler",
     "cat": "sosyal hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/5.jpg"
   },
   {
    "image": "images/source/7631673627586399510/6.jpg",
@@ -730,7 +735,8 @@
     "bl": "ilk baskıları ya da eski kitapları toplamak",
     "br": "antikacıları ve eşya satışlarını gezmek",
     "cat": "kültürel hobiler"
-   }
+   },
+   "fond": "images/fond/7631673627586399510/6.jpg"
   }
  ]
 }

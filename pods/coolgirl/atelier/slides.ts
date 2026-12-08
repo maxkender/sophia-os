@@ -597,6 +597,6 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     ctx.letterSpacing = "0px";
   }
-  // Qualité 84 : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 84));
+  // Qualité 84 (QUALITE_JPEG=76 pour un post de 14 slides, cg-010) : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE_JPEG ?? 84)));
 }

@@ -11,10 +11,12 @@ import { useTranslation } from "react-i18next";
 import { X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { CLE_RELEVES, handleModele, useChangerModele } from "@/features/bible/modeles";
 
 import {
   type ApercuPodz,
+  CLASSE_MODELE,
   cleReleve,
   derniersReleves,
   lireRelevesPodz,
@@ -91,7 +93,7 @@ function LigneModeles({ labelId, podz, releves, avecNom }: {
           <span
             key={h}
             data-modele={h}
-            className="inline-flex items-center gap-1.5 rounded-full border bg-background py-0.5 pl-2 pr-0.5 text-xs"
+            className={cn("inline-flex items-center gap-1.5 rounded-full border py-0.5 pl-2 pr-0.5 text-xs", CLASSE_MODELE)}
           >
             <a href={`https://www.tiktok.com/@${h}`} target="_blank" rel="noreferrer" className="hover:underline">@{h}</a>
             <EtatReleve releve={releves.get(cleReleve(podz.slug, h))} />

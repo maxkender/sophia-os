@@ -40,6 +40,8 @@ export type Slide = {
   type: TypeSlide;
   /** La couverture : [haut (paysage), bas (carrée)] ; un point : [la petite photo], facultative. */
   photos?: Photo[];
+  /** Un point ou la slide Sophia hors numérotation (« 3 mindsets » : l'intro et la slide Sophia ne prennent pas de numéro). */
+  sans_numero?: boolean;
   [langue: string]: unknown;
 };
 
@@ -75,9 +77,10 @@ export function languesCompletes(post: Post): string[] {
 /** La slide de l'appli, que l'OS marque `position_sophia`. */
 export const estSlideSophia = (s: Slide) => s.type === "sophia";
 export const photosSlide = (s: Slide): string[] => (s.photos ?? []).map((p) => p.image);
-const numerotee = (s: Slide) => s.type === "categorie" || s.type === "point" || s.type === "sophia";
+const numerotee = (s: Slide) => !s.sans_numero && (s.type === "categorie" || s.type === "point" || s.type === "sophia");
 /** « 01 », « 02 »… : le rang de la slide parmi les catégories, les points et la slide Sophia. */
 export function numero(post: Post, s: Slide): string {
+  if (s.sans_numero) return "";
   const n = post.slides.filter(numerotee).indexOf(s) + 1;
   return String(n).padStart(2, "0");
 }
@@ -242,7 +245,7 @@ const CAT = {
 
 function categorie(ctx: Ctx, n: string, c: TexteCategorie) {
   ctx.fillStyle = ENCRE;
-  const titre = `${n} — ${c.titre}`;
+  const titre = n ? `${n} — ${c.titre}` : c.titre;
   if (CAT.titre.x + largeur(ctx, titre, CAT.titre.taille) > CAT.sujets.droite) throw new Error(`« ${titre} » : titre trop long`);
   ecrire(ctx, titre, CAT.titre.x, CAT.titre.base, CAT.titre.taille);
   if (c.sujets.length < 6 || c.sujets.length > CAT.sujets.max) throw new Error(`« ${c.titre} » : 6 à ${CAT.sujets.max} sujets (trouvé ${c.sujets.length})`);
@@ -280,7 +283,7 @@ async function point(ctx: Ctx, n: string, s: Slide, c: TextePoint, sophia: boole
     remplir(ctx, await image(photos[0].image), p.x, p.y, p.l, p.h, photos[0].cadrage);
   }
   ctx.fillStyle = ENCRE;
-  const titre = `${n} — ${c.titre}`;
+  const titre = n ? `${n} — ${c.titre}` : c.titre;
   const droite = sophia || photos.length ? POINT.titre.droite : POINT.titre.droiteSansPhoto;
   if (POINT.titre.x + largeur(ctx, titre, POINT.titre.taille) > droite) throw new Error(`« ${titre} » : titre trop long (il touche la photo)`);
   ecrire(ctx, titre, POINT.titre.x, POINT.titre.base, POINT.titre.taille);

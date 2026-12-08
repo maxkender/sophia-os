@@ -39,7 +39,7 @@ import {
   valeurFileLabels,
 } from "../_shared/file_labels_comptes.ts";
 import { filtrerPoolParApplication } from "../_shared/labels_repli.ts";
-import { choisirLabel, labelsFermesConnus } from "../_shared/choix_label_equilibre.ts";
+import { choisirLabel, classerLabels, labelsFermesConnus } from "../_shared/choix_label_equilibre.ts";
 import {
   type ApplicationCandidate,
   candidatsAllumes,
@@ -49,6 +49,7 @@ import {
   lireCibleApplications,
   type MarcheApplications,
   partsPourApplication,
+  premiereApplicationAvecPlacePodz,
 } from "../_shared/choix_application.ts";
 import { chargerReglagesChoixLabel, statsChoixLabel } from "../_shared/fermeture_labels.ts";
 import { canoniserLangue } from "../_shared/langues_cibles.ts";
@@ -1497,6 +1498,16 @@ function fileAUneEntree(
  * aurait préféré une autre. Une entrée de File est une décision humaine
  * explicite ; le classement n'est qu'un équilibrage.
  *
+ * PUIS LES PODZ (08/12, décision de Max). Sans entrée de File, une application
+ * qui a une PLACE DE PODZ libre dans la langue du compte (langue ouverte par un
+ * podz actif de l'un de ses labels 100 % podz, sous la cible de son palier) prend
+ * le compte avant le classement par cible. Si plusieurs applications en ont
+ * une, la plus en retard sur sa cible passe d'abord (l'ordre du classement).
+ * Aucune limite de part : une appli peut dépasser sa cible le temps de remplir
+ * ses podz. Le label est ensuite choisi comme d'habitude, où les places de podz
+ * passent avant tout, le podz le plus performant d'abord
+ * (`choix_label_equilibre.ts`). Une appli imposée à la main ne passe pas par ici.
+ *
  * Toute erreur de lecture rend l'application par défaut. Une recrue n'est
  * jamais bloquée par le moteur, c'est la même règle que `jamaisSansLabel`.
  */
@@ -1552,6 +1563,7 @@ async function choisirApplicationPourCompte(
 
     // La File d'abord : le premier du classement qui en a une utilisable.
     let gagnant = classement[0];
+    let parFile = false;
     try {
       const file = await lireFileLabels(supabase);
       const reglagesChoix = await chargerReglagesChoixLabel(supabase);
@@ -1564,6 +1576,7 @@ async function choisirApplicationPourCompte(
         );
         if (fileAUneEntree(file, candidat.slug, args.langue, eligibles)) {
           gagnant = candidat;
+          parFile = true;
           break;
         }
       }
@@ -1574,6 +1587,16 @@ async function choisirApplicationPourCompte(
           e instanceof Error ? e.message : String(e)
         }`,
       );
+    }
+
+    // 08/12 (Max) : puis les podz. La première application du classement (la
+    // plus en retard sur sa cible) qui a une place de podz dans la langue.
+    if (!parFile) {
+      const podz = await premiereApplicationAvecPlacePodz(
+        classement,
+        (applicationId) => applicationAPlacePodz(supabase, { ...args, applicationId }),
+      );
+      if (podz) gagnant = podz;
     }
 
     const row = await applicationParId(supabase, gagnant.application_id);
@@ -1587,6 +1610,45 @@ async function choisirApplicationPourCompte(
     );
     return rien;
   }
+}
+
+/**
+ * PODZ D'ABORD (08/12) : l'application a-t-elle une place de podz libre dans
+ * la langue du compte ? Exactement la question que se posera le choix de label
+ * juste après (`labelMoinsUtiliseParLangue`) : mêmes labels (slideshow, qui
+ * servent l'application), mêmes chiffres (`statsChoixLabel`), même classement
+ * (`classerLabels`, qui écarte les labels fermés et les paliers pleins). Oui si
+ * le premier label classé est une place de podz. Lève en cas de lecture ratée
+ * (`premiereApplicationAvecPlacePodz` la compte comme « pas de place »).
+ */
+async function applicationAPlacePodz(
+  supabase: Supabase,
+  args: { langue: string; pays: string | null; applicationId: string },
+): Promise<boolean> {
+  const langue = String(args.langue ?? "").trim().toLowerCase();
+  if (!langue) return false;
+  const pool = await filtrerPoolParApplication(
+    supabase,
+    [...await idsLabelsFileSlideshow(supabase)],
+    args.applicationId,
+  );
+  if (pool.length === 0) return false;
+  const [stats, reglages] = await Promise.all([
+    statsChoixLabel(supabase, {
+      labels: pool,
+      application: args.applicationId,
+      langue,
+      pays: String(args.pays ?? "").trim().toUpperCase() || null,
+      recents: RECENTS_LABEL_LANGUE,
+    }),
+    chargerReglagesChoixLabel(supabase),
+  ]);
+  const premier = classerLabels(
+    stats.filter((st) => pool.includes(st.label_id)),
+    reglages,
+    { applicationId: args.applicationId },
+  )[0];
+  return premier?.placeLibre === true;
 }
 
 /**

@@ -93,6 +93,11 @@ describe("GrilleLabels", () => {
     expect(carte.getAttribute("href")).toBe("/admin/labels/l1");
     expect(carte.textContent).toContain("372 posts · 35 accounts");
     expect(carte.textContent).toContain("21.0 d");
+    // 08/12 : ce que compte le stock, au survol (Sophia : les posts forts seulement).
+    expect(screen.getByTestId("stock-history-sophia").getAttribute("title")).toBe(
+      "Sophia: 1 strong posts (BLEO value of at least 3) for 1 posts a day, i.e. 21.0 d. Weaker harvests and remakes to do don’t count.",
+    );
+    expect(screen.getByTestId("stock-art_analyse-artura").getAttribute("title")).toBe("Artura: 1 passages left for 1 posts a day, i.e. 2.5 d.");
     // Le stock : les récoltes restantes (toutes langues) et les posts encore à tester.
     await waitFor(() => expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test"));
     expect(screen.getByTestId("stock-carte-art_analyse").textContent).toBe("0harvests left4posts to test");
@@ -106,7 +111,7 @@ describe("GrilleLabels", () => {
     expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("No post in 30 days");
   });
 
-  it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » en badge ; « Few remakes » les remonte", async () => {
+  it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » surligné, avec sa phrase ; « Few remakes » les remonte", async () => {
     api.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     api.lireRemakesLabels.mockResolvedValue(versRemakesLabels([
       { label_id: "l1", pod: "originaux_history", originaux: true, restants: 50, etat: "remakes", a_agir: false },
@@ -118,7 +123,11 @@ describe("GrilleLabels", () => {
     expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test");
     expect(screen.getByTestId("a-agir-art_analyse").textContent).toBe("action needed");
     expect(screen.getByTestId("a-agir-art_analyse").getAttribute("title")).toBe("plus que 4 remakes à faire");
+    // La carte est surlignée et la phrase de l'OS se lit sur la carte, pas seulement au survol.
+    expect(screen.getByTestId("carte-label-art_analyse").hasAttribute("data-a-agir")).toBe(true);
+    expect(screen.getByTestId("a-agir-raison-art_analyse").textContent).toBe("plus que 4 remakes à faire");
     expect(screen.queryByTestId("a-agir-history")).toBeNull();
+    expect(screen.getByTestId("carte-label-history").hasAttribute("data-a-agir")).toBe(false);
     fireEvent.click(screen.getByRole("button", { name: "Few remakes" }));
     expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
   });

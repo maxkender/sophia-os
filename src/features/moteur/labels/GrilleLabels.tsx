@@ -2,10 +2,10 @@ import * as React from "react";
 import { Link } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff } from "lucide-react";
+import { AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight, ImageOff } from "lucide-react";
 
 import { LogoApplication } from "@/components/brand/LogoApplication";
-import { abrege } from "@/components/charts/echelle";
+import { abrege, exact } from "@/components/charts/echelle";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Segments } from "@/components/ui/segments";
@@ -109,12 +109,30 @@ function CarteDuLabel({
   const langue = localeDate(i18n.language);
   const appsServies = applications.filter((a) => servies.includes(a.id));
   const parApp = multi.reservesParLabel?.get(label.id);
+  // 08/12 (Adrien : « mets-le davantage en avant ») : une carte à agir est surlignée en rouge, un bandeau en tête
+  // et la phrase de l'OS lisible sur la carte, pas seulement un badge.
+  const aAgir = Boolean(remakes?.aAgir);
+  const raison = remakes?.aAgirRaison ?? t("labelsPage.aAgirAide");
   return (
     <Link
       to={`/admin/labels/${label.id}`}
       data-testid={`carte-label-${label.nom}`}
-      className="group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      data-a-agir={aAgir ? "" : undefined}
+      className={cn(
+        "group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        aAgir && "border-2 border-destructive bg-destructive/5 shadow-md ring-4 ring-destructive/20",
+      )}
     >
+      {aAgir && (
+        <div
+          className="flex items-center gap-1.5 bg-destructive px-2.5 py-1.5 text-xs font-bold uppercase tracking-wide text-white"
+          title={raison}
+          data-testid={`a-agir-${label.nom}`}
+        >
+          <AlertTriangle className="size-3.5 shrink-0" aria-hidden />
+          {t("labelsPage.aAgir")}
+        </div>
+      )}
       <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden bg-muted">
         {carte?.couverture ? (
           <img src={carte.couverture} alt="" loading="lazy" className="absolute inset-0 size-full object-cover transition-transform group-hover:scale-[1.02]" />
@@ -127,11 +145,6 @@ function CarteDuLabel({
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
           {estLabelNeuf(label.created_at) && <Badge variant="destructive" size="sm">{t("labelsPage.neuf")}</Badge>}
           {sansAngle && <Badge variant="destructive" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
-          {remakes?.aAgir && (
-            <Badge variant="destructive" size="sm" title={remakes.aAgirRaison ?? t("labelsPage.aAgirAide")} data-testid={`a-agir-${label.nom}`}>
-              {t("labelsPage.aAgir")}
-            </Badge>
-          )}
         </div>
         {carte?.couvertureLangue && (
           <span className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-medium uppercase text-white">
@@ -149,6 +162,11 @@ function CarteDuLabel({
             ))}
           </span>
         </div>
+        {aAgir && (
+          <p className="line-clamp-4 text-[11px] font-medium leading-snug text-destructive" title={raison} data-testid={`a-agir-raison-${label.nom}`}>
+            {raison}
+          </p>
+        )}
         <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs">
           <div>
             <p className="text-base font-semibold leading-tight tabular-nums">{carte ? abrege(carte.vues, langue) : "—"}</p>
@@ -188,13 +206,26 @@ function CarteDuLabel({
           )}
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
-          <span className="text-[11px] text-muted-foreground">{t("labelsPage.grille.stock")}</span>
+          <span className="text-[11px] text-muted-foreground" title={t("labelsPage.grille.stockAide")}>
+            {t("labelsPage.grille.stock")}
+          </span>
           {appsServies.length === 0 && <span className="text-[11px] text-warning-foreground">{t("labelsPage.aucuneAppli")}</span>}
           {appsServies.map((a) => {
-            const jours = parApp?.get(a.id)?.reserve_jours;
+            const reserve = parApp?.get(a.id);
+            const jours = reserve?.reserve_jours;
             const bas = typeof jours === "number" && jours < SEUIL_STOCK_JOURS;
+            // 08/12 : ce que le stock compte, en clair (Fathomly : 379 récoltes, 190 remakes à faire, et 0,0 j).
+            const aide =
+              reserve && typeof jours === "number"
+                ? t(a.slug === "sophia" ? "labelsPage.grille.stockDetailSophia" : "labelsPage.grille.stockDetail", {
+                    app: nomApplication(a),
+                    n: exact(reserve.passages_restants, langue),
+                    demande: reserve.demande_jour.toLocaleString(langue, { maximumFractionDigits: 1 }),
+                    jours: jours.toLocaleString(langue, { minimumFractionDigits: 1, maximumFractionDigits: 1 }),
+                  })
+                : nomApplication(a);
             return (
-              <span key={a.id} className="inline-flex items-center gap-1" title={nomApplication(a)}>
+              <span key={a.id} className="inline-flex items-center gap-1" title={aide} data-testid={`stock-${label.nom}-${a.slug}`}>
                 <LogoApplication slug={a.slug} taille="xs" decoratif />
                 <span className={cn("tabular-nums", bas && "font-semibold text-destructive")}>
                   {typeof jours === "number"

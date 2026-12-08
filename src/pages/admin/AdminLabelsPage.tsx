@@ -23,6 +23,8 @@ import { listerAnglesPlacement, listerLabels100Podz, listerPodzDesLabels } from 
 import { AnglesDuLabel } from "@/features/moteur/labels/AnglesDuLabel";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { GrilleLabels } from "@/features/moteur/labels/GrilleLabels";
+import { LabelsAAgir } from "@/features/moteur/labels/LabelsAAgir";
+import { lireRemakesLabels } from "@/features/moteur/labels/pageLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
 import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
@@ -124,6 +126,9 @@ function LigneLabel({
     ? t("labelsPage.aussiPodzAide", { noms: sesPodz.map((p) => (p.actif ? p.nom : t("labelsPage.podzEnPause", { nom: p.nom }))).join(", ") })
     : undefined;
   const neuf = estLabelNeuf(label.created_at);
+  // 1017 : son podz n'a plus assez de remakes ni de gagnants (même lecture que la grille et le bandeau).
+  const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
+  const aAgir = remakes.data?.find((r) => r.labelId === label.id && r.aAgir);
   // Label livré par un podz en slides finies : ses angles sont « à blanc » (écrits, pas encore lus par personne).
   const podzFini = ligne100Podz?.voie === 2;
   const sansAngle = Boolean(angles.data && podz.data && servies !== null) && anglesManquants({
@@ -143,14 +148,24 @@ function LigneLabel({
   return (
     <>
       <tr
-        className={cn("cursor-pointer border-b border-border/40 hover:bg-muted/50", ouvert && "bg-muted/40")}
+        className={cn(
+          "cursor-pointer border-b border-border/40 hover:bg-muted/50",
+          ouvert && "bg-muted/40",
+          aAgir && "bg-destructive/10 hover:bg-destructive/15",
+        )}
         onClick={() => setOuvert(!ouvert)}
+        data-a-agir={aAgir ? "" : undefined}
       >
-        <td className={TD}>
+        <td className={cn(TD, aAgir && "border-l-4 border-l-destructive")}>
           <span className="flex min-w-0 items-center gap-2">
             <Chevron className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
             <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: label.couleur ?? "#888" }} aria-hidden />
             <span className="truncate font-mono text-xs">{label.nom}</span>
+            {aAgir && (
+              <Badge variant="destructive" size="sm" title={aAgir.aAgirRaison ?? t("labelsPage.aAgirAide")}>
+                {t("labelsPage.aAgir")}
+              </Badge>
+            )}
             {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
             {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
@@ -712,9 +727,12 @@ function LabelsCard() {
  */
 export function AdminLabelsPage() {
   const { t } = useTranslation();
+  // 08/12 : les labels à agir en tête de page (la même lecture que la carte des labels, partagée).
+  const labels = useQuery({ queryKey: CLE_TOUS_LABELS, queryFn: () => listerLabels() });
   return (
     <div className="space-y-6">
       <PageHeader title={t("labelsPage.title")} description={t("labelsPage.description")} />
+      <LabelsAAgir labels={labels.data} />
       <LabelsCard />
       <ApplicationsCard />
       <ReplisCard />

@@ -345,6 +345,13 @@ export async function lireRemakesLabels(): Promise<RemakesLabel[]> {
   return versRemakesLabels(data);
 }
 
+/** Les labels à agir, les plus pressés d'abord : le moins de remakes, puis le moins de gagnants. */
+export function trierAAgir(lignes: readonly RemakesLabel[]): RemakesLabel[] {
+  return lignes
+    .filter((r) => r.aAgir)
+    .sort((a, b) => a.restants - b.restants || a.famillesEnBoite - b.famillesEnBoite || a.pod.localeCompare(b.pod));
+}
+
 /** La durée de remakes qu'il reste, en jours, mois ou années, pour la dire en clair. */
 export function dureeRemakes(jours: number): { unite: "jours" | "mois" | "ans"; n: number } {
   if (jours < 60) return { unite: "jours", n: Math.round(jours) };

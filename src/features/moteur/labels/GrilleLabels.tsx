@@ -19,7 +19,18 @@ import type { Label as LabelMoteur } from "@/features/moteur/types";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
 
-import { FENETRE_JOURS, lireForme, lireGrilleLabels, type CarteLabel, type Forme, type Tendance } from "./pageLabel";
+import {
+  aTester,
+  FENETRE_JOURS,
+  lireForme,
+  lireGrilleLabels,
+  lireStocksLabels,
+  recoltesRestantes,
+  type CarteLabel,
+  type Forme,
+  type StockLabel,
+  type Tendance,
+} from "./pageLabel";
 
 interface ApplicationGrille {
   id: string;
@@ -60,7 +71,7 @@ export function FormeLabel({ forme, className }: { forme: Forme | null | undefin
   );
 }
 
-type Tri = "vues" | "mediane" | "forme" | "stock" | "nom";
+type Tri = "vues" | "mediane" | "forme" | "stock" | "aTester" | "nom";
 
 /** Le stock le plus bas du label parmi les applications qu'il sert ; `null` : aucun stock connu. */
 function stockMin(labelId: string, servies: readonly string[], multi: LabelsApplications): number | null {
@@ -72,6 +83,7 @@ function stockMin(labelId: string, servies: readonly string[], multi: LabelsAppl
 function CarteDuLabel({
   label,
   carte,
+  stock,
   servies,
   applications,
   multi,
@@ -79,6 +91,7 @@ function CarteDuLabel({
 }: {
   label: LabelMoteur;
   carte: CarteLabel | undefined;
+  stock: StockLabel | undefined;
   servies: string[];
   applications: readonly ApplicationGrille[];
   multi: LabelsApplications;
@@ -139,7 +152,21 @@ function CarteDuLabel({
             {t("labelsPage.grille.postsComptes", { posts: carte?.posts ?? 0, comptes: carte?.comptes ?? 0 })}
           </span>
         </div>
-        <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 border-t pt-2 text-xs">
+        <div className="mt-auto grid grid-cols-2 gap-x-3 border-t pt-2 text-xs" data-testid={`stock-carte-${label.nom}`}>
+          <div>
+            <p className={cn("font-semibold tabular-nums", stock && recoltesRestantes(stock) === 0 && "text-destructive")}>
+              {stock ? abrege(recoltesRestantes(stock), langue) : "—"}
+            </p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.recoltes")}</p>
+          </div>
+          <div>
+            <p className={cn("font-semibold tabular-nums", stock && aTester(stock) === 0 && "text-destructive")}>
+              {stock ? abrege(aTester(stock), langue) : "—"}
+            </p>
+            <p className="text-[11px] text-muted-foreground">{t("labelsPage.grille.aTester")}</p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
           <span className="text-[11px] text-muted-foreground">{t("labelsPage.grille.stock")}</span>
           {appsServies.length === 0 && <span className="text-[11px] text-warning-foreground">{t("labelsPage.aucuneAppli")}</span>}
           {appsServies.map((a) => {
@@ -180,6 +207,7 @@ export function GrilleLabels({
   const cartes = useQuery({ queryKey: ["labels-grille"], queryFn: lireGrilleLabels, staleTime: 5 * 60_000 });
   const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement });
   const podz = useQuery({ queryKey: ["labels-100-podz"], queryFn: listerLabels100Podz });
+  const stocks = useQuery({ queryKey: ["labels-stock"], queryFn: () => lireStocksLabels(), staleTime: 5 * 60_000 });
   const [filtre, setFiltre] = React.useState<string>("toutes");
   const [tri, setTri] = React.useState<Tri>("vues");
   const [recherche, setRecherche] = React.useState("");
@@ -195,7 +223,7 @@ export function GrilleLabels({
           servies.some((applicationId) =>
             anglesManquants({ labelId: label.id, applicationId, sert: true, manuel: label.manuel, slidesFinies: fini, angles: angles.data ?? [] }),
           );
-        return { label, servies, sansAngle, carte: cartes.data?.get(label.id) };
+        return { label, servies, sansAngle, carte: cartes.data?.get(label.id), stock: stocks.data?.get(label.id) };
       })
       .filter((l) => (filtre === "toutes" ? true : filtre === "sans" ? l.servies.length === 0 : l.servies.includes(filtre)))
       .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
@@ -205,11 +233,12 @@ export function GrilleLabels({
       const parNom = a.label.nom.localeCompare(b.label.nom);
       if (tri === "nom") return parNom;
       if (tri === "stock") return stock(a) - stock(b) || parNom;
+      if (tri === "aTester") return (a.stock ? aTester(a.stock) : Infinity) - (b.stock ? aTester(b.stock) : Infinity) || parNom;
       if (tri === "forme") return forme(b.carte) - forme(a.carte) || parNom;
       if (tri === "mediane") return (b.carte?.mediane ?? -1) - (a.carte?.mediane ?? -1) || parNom;
       return (b.carte?.vues ?? -1) - (a.carte?.vues ?? -1) || parNom;
     });
-  }, [labels, multi, podz.data, angles.data, cartes.data, filtre, tri, recherche]);
+  }, [labels, multi, podz.data, angles.data, cartes.data, stocks.data, filtre, tri, recherche]);
 
   const sansAppli = multi.liens ? labels.some((l) => applicationsDuLabel(l.id, multi.liens!).length === 0) : false;
 
@@ -240,7 +269,7 @@ export function GrilleLabels({
           libelle={t("labelsPage.grille.tri")}
           actif={tri}
           onChange={setTri}
-          options={(["vues", "mediane", "forme", "stock", "nom"] as const).map((cle) => ({ cle, contenu: t(`labelsPage.grille.tris.${cle}`) }))}
+          options={(["vues", "mediane", "forme", "stock", "aTester", "nom"] as const).map((cle) => ({ cle, contenu: t(`labelsPage.grille.tris.${cle}`) }))}
         />
         <Input
           type="search"
@@ -252,12 +281,13 @@ export function GrilleLabels({
         />
       </div>
       {cartes.isError && <p className="text-xs text-destructive">{(cartes.error as Error).message}</p>}
+      {stocks.isError && <p className="text-xs text-destructive">{(stocks.error as Error).message}</p>}
       {lignes.length === 0 ? (
         <p className="text-sm text-muted-foreground">{t("labelsPage.grille.aucun")}</p>
       ) : (
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
           {lignes.map((l) => (
-            <CarteDuLabel key={l.label.id} label={l.label} carte={l.carte} servies={l.servies} applications={applications} multi={multi} sansAngle={l.sansAngle} />
+            <CarteDuLabel key={l.label.id} label={l.label} carte={l.carte} stock={l.stock} servies={l.servies} applications={applications} multi={multi} sansAngle={l.sansAngle} />
           ))}
         </div>
       )}

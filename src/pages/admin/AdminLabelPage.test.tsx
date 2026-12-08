@@ -1,24 +1,25 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { versPageLabel } from "@/features/moteur/labels/pageLabel";
+import { versPageLabel, versStocks } from "@/features/moteur/labels/pageLabel";
 import i18n from "@/locales";
 
 const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
 
-const api = vi.hoisted(() => ({ listerLabels: vi.fn(), majLabel: vi.fn(), lirePageLabel: vi.fn() }));
+const api = vi.hoisted(() => ({ listerLabels: vi.fn(), majLabel: vi.fn(), lirePageLabel: vi.fn(), lireStocksLabels: vi.fn(), listerLabels100Podz: vi.fn() }));
 vi.mock("@/features/moteur/api", () => ({ listerLabels: () => api.listerLabels(), majLabel: (id: string, patch: unknown) => api.majLabel(id, patch) }));
 vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
   lirePageLabel: (id: string) => api.lirePageLabel(id),
+  lireStocksLabels: (id?: string) => api.lireStocksLabels(id),
 }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: async () => [],
-  listerLabels100Podz: async () => [],
+  listerLabels100Podz: () => api.listerLabels100Podz(),
 }));
 vi.mock("@/features/moteur/ApplicationContext", () => ({
   useApplication: () => ({ applications: [{ id: ID_SOPHIA, slug: "sophia", nom: "Sophia", actif: true }] }),
@@ -77,6 +78,34 @@ describe("AdminLabelPage", () => {
     await i18n.changeLanguage("en");
     api.listerLabels.mockResolvedValue([{ id: "l1", nom: "History", couleur: "#333", genre: "femme", created_at: "2026-01-01T00:00:00Z", manuel: false }]);
     api.lirePageLabel.mockResolvedValue(PAGE);
+    api.listerLabels100Podz.mockResolvedValue([]);
+    api.lireStocksLabels.mockResolvedValue(versStocks([{ label_id: "l1", imports: 192, imports_frais: 58, imports_trop_vieux: 3, tests_restants: 367, langues: [
+      { langue: "bg", comptes: 2, gagnants: 55, a_prendre: 55 },
+      { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 0 },
+      { langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 },
+    ] }]));
+  });
+
+  it("le stock : les posts encore à tester (imports) et les récoltes restantes par langue, anglais et français d'abord", async () => {
+    rendre();
+    const aTester = await screen.findByTestId("stock-a-tester");
+    expect(aTester.textContent).toContain("192");
+    expect(aTester.textContent).toContain("192 imports, 58 under 10 days old");
+    expect(aTester.textContent).toContain("367 test passes to place · 3 imports too old, no longer tested");
+    expect(screen.getByTestId("stock-recoltes").textContent).toContain("72");
+    expect(screen.getAllByTestId(/^recolte-/).map((l) => l.getAttribute("data-testid"))).toEqual(["recolte-en", "recolte-fr", "recolte-bg"]);
+    expect(screen.getByTestId("recolte-en").textContent).toContain("English75517");
+    expect(api.lireStocksLabels).toHaveBeenCalledWith("l1");
+  });
+
+  it("un label 100 % podz : ses remakes et ses full tests à la place des imports", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l1", voie: 2 }]);
+    api.lireStocksLabels.mockResolvedValue(versStocks([{ label_id: "l1", remakes: 30, full_tests: 12, tests_restants: 79, langues: [] }]));
+    rendre();
+    const aTester = await screen.findByTestId("stock-a-tester");
+    await waitFor(() => expect(aTester.textContent).toContain("30 remakes · 12 full tests"));
+    expect(aTester.textContent).toContain("42");
+    expect(aTester.textContent).not.toContain("imports");
   });
 
   it("les chiffres du label : la forme à âge égal, les percées, le stock en jours", async () => {

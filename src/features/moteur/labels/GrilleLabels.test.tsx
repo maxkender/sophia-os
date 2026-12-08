@@ -7,13 +7,13 @@ import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApp
 import type { Label } from "@/features/moteur/types";
 import i18n from "@/locales";
 
-import { versCartes } from "./pageLabel";
+import { versCartes, versStocks } from "./pageLabel";
 
 const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
 const ID_ARTURA = "00000000-0000-4000-8000-000000000005";
 
-const api = vi.hoisted(() => ({ lireGrilleLabels: vi.fn(), listerAnglesPlacement: vi.fn() }));
-vi.mock("./pageLabel", async (orig) => ({ ...(await orig<typeof import("./pageLabel")>()), lireGrilleLabels: () => api.lireGrilleLabels() }));
+const api = vi.hoisted(() => ({ lireGrilleLabels: vi.fn(), lireStocksLabels: vi.fn(), listerAnglesPlacement: vi.fn() }));
+vi.mock("./pageLabel", async (orig) => ({ ...(await orig<typeof import("./pageLabel")>()), lireGrilleLabels: () => api.lireGrilleLabels(), lireStocksLabels: () => api.lireStocksLabels() }));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => api.listerAnglesPlacement(),
@@ -62,6 +62,11 @@ describe("GrilleLabels", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("en");
     api.listerAnglesPlacement.mockResolvedValue([{ id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "x", statut: "actif", created_at: "", updated_at: "" }]);
+    api.lireStocksLabels.mockResolvedValue(versStocks([
+      { label_id: "l1", imports: 192, imports_frais: 58, langues: [{ langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 }, { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 }] },
+      { label_id: "l2", remakes: 3, full_tests: 1, langues: [{ langue: "en", comptes: 1, gagnants: 4, a_prendre: 0 }] },
+      { label_id: "l3" },
+    ]));
     api.lireGrilleLabels.mockResolvedValue(versCartes([
       { label_id: "l1", posts: 372, vues: 16_660_398, mediane: 6448, comptes: 35, forme_recente: 11_450, forme_n_recente: 140, forme_avant: 4633, forme_n_avant: 113, couverture: "https://x/h.jpg", couverture_langue: "en" },
       { label_id: "l2", posts: 40, vues: 90_000, mediane: 8000, comptes: 4, forme_recente: 500, forme_n_recente: 12, forme_avant: 1000, forme_n_avant: 12, couverture: "https://x/a.jpg", couverture_langue: "fr" },
@@ -75,6 +80,9 @@ describe("GrilleLabels", () => {
     expect(carte.getAttribute("href")).toBe("/admin/labels/l1");
     expect(carte.textContent).toContain("372 posts · 35 accounts");
     expect(carte.textContent).toContain("21.0 d");
+    // Le stock : les récoltes restantes (toutes langues) et les posts encore à tester.
+    await waitFor(() => expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test"));
+    expect(screen.getByTestId("stock-carte-art_analyse").textContent).toBe("0harvests left4posts to test");
     expect(carte.querySelector("img[src='https://x/h.jpg']")).toBeTruthy();
     const art = screen.getByTestId("carte-label-art_analyse");
     expect(art.textContent).toContain("Falling");
@@ -90,6 +98,8 @@ describe("GrilleLabels", () => {
     await waitFor(() => expect(ordre()).toEqual(["history", "art_analyse", "orphelin"]));
     fireEvent.click(screen.getByRole("button", { name: "Low stock" }));
     expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
+    fireEvent.click(screen.getByRole("button", { name: "Few to test" }));
+    await waitFor(() => expect(ordre()).toEqual(["orphelin", "art_analyse", "history"]));
     fireEvent.click(screen.getByRole("button", { name: /Artura/ }));
     expect(ordre()).toEqual(["art_analyse"]);
     fireEvent.click(screen.getByRole("button", { name: "No app" }));

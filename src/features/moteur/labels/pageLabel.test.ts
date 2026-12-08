@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { jourDeParis, languesDesExemples, lireForme, serieJours, versCartes, versPageLabel, type ExempleLabel } from "./pageLabel";
+import { aTester, jourDeParis, languesDesExemples, languesDuStock, lireForme, recoltesRestantes, serieJours, versCartes, versPageLabel, versStocks, type ExempleLabel } from "./pageLabel";
 
 const forme = (recente: number | null, avant: number | null, n = 20) => ({ recente, nRecente: n, avant, nAvant: n });
 const ex = (langue: string, vues: number): ExempleLabel => ({
@@ -74,5 +74,28 @@ describe("serieJours", () => {
 
   it("le jour se compte à l'heure de Paris", () => {
     expect(jourDeParis(new Date("2026-12-08T23:30:00Z"))).toBe("2026-12-09");
+  });
+});
+
+describe("versStocks", () => {
+  const stocks = versStocks([
+    { label_id: "l1", imports: 192, imports_frais: 58, imports_trop_vieux: 3, remakes: 0, full_tests: 2, autres_podz: 1, tests_restants: 367, langues: [
+      { langue: "bg", comptes: 2, gagnants: 55, a_prendre: 55 },
+      { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 },
+      { langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 },
+    ] },
+    { label_id: "l2" },
+  ]);
+
+  it("les posts à tester (imports et contenus de podz) et les récoltes restantes, toutes langues", () => {
+    const s = stocks.get("l1")!;
+    expect(aTester(s)).toBe(195);
+    expect(recoltesRestantes(s)).toBe(123);
+    expect(s).toMatchObject({ importsFrais: 58, importsTropVieux: 3, testsRestants: 367 });
+    expect(stocks.get("l2")).toMatchObject({ imports: 0, langues: [] });
+  });
+
+  it("les langues du stock : anglais et français d'abord, puis par récoltes restantes", () => {
+    expect(languesDuStock(stocks.get("l1")!).map((l) => l.langue)).toEqual(["en", "fr", "bg"]);
   });
 });

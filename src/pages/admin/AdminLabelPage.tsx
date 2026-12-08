@@ -23,12 +23,16 @@ import { AnglesDuLabel } from "@/features/moteur/labels/AnglesDuLabel";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { FormeLabel } from "@/features/moteur/labels/GrilleLabels";
 import {
+  aTester,
   FENETRE_EXEMPLES_JOURS,
   FENETRE_JOURS,
   jourDeParis,
   languesDesExemples,
   LANGUES_PRIORITAIRES,
   lirePageLabel,
+  lireStocksLabels,
+  languesDuStock,
+  recoltesRestantes,
   serieJours,
   type ExempleLabel,
   type PageLabel,
@@ -288,7 +292,81 @@ function Langues({ page }: { page: PageLabel }) {
   );
 }
 
-function Stock({ label, servies, applications }: { label: LabelMoteur; servies: ApplicationListee[]; applications: ApplicationListee[] }) {
+/**
+ * Ce qu'il reste au label, aux règles du tirage : les posts encore à tester (imports, ou remakes et full tests
+ * pour un label de podz) et, par langue, les récoltes qu'il reste (gagnants jamais postés dans la langue).
+ */
+function StockTirage({ labelId, centPodz }: { labelId: string; centPodz: boolean }) {
+  const { t, i18n } = useTranslation();
+  const langue = localeDate(i18n.language);
+  const stocks = useQuery({ queryKey: ["labels-stock", labelId], queryFn: () => lireStocksLabels(labelId), staleTime: 5 * 60_000 });
+  if (stocks.isPending) return <p className="text-sm text-muted-foreground">{t("common.loading")}</p>;
+  if (stocks.isError) return <p className="text-sm text-destructive">{(stocks.error as Error).message}</p>;
+  const s = stocks.data.get(labelId);
+  if (!s) return null;
+  const n = (v: number) => exact(v, langue);
+  const total = aTester(s);
+  const recoltes = recoltesRestantes(s);
+  const langues = languesDuStock(s);
+  const max = Math.max(0, ...langues.map((l) => l.aPrendre));
+  // Un label 100 % podz n'a pas d'import : on détaille ses contenus de podz. Un label mixte montre les deux.
+  const detail = [
+    !centPodz || s.imports > 0 ? t("labelsPage.page.stockImports", { n: n(s.imports), frais: n(s.importsFrais) }) : null,
+    centPodz || s.remakes > 0 ? t("labelsPage.page.stockRemakes", { n: n(s.remakes) }) : null,
+    centPodz || s.fullTests > 0 ? t("labelsPage.page.stockFullTests", { n: n(s.fullTests) }) : null,
+    s.autresPodz > 0 ? t("labelsPage.page.stockAutresPodz", { n: n(s.autresPodz) }) : null,
+  ].filter(Boolean);
+  return (
+    <div className="space-y-4">
+      <div className="grid gap-px overflow-hidden rounded-lg border bg-border/70 sm:grid-cols-2">
+        <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-a-tester">
+          <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{t("labelsPage.page.stockATester")}</p>
+          <p className={cn("text-2xl font-semibold tabular-nums", total === 0 && "text-destructive")}>{n(total)}</p>
+          <p className="text-xs text-muted-foreground">{detail.join(" · ")}</p>
+          <p className="text-xs text-muted-foreground">
+            {t("labelsPage.page.stockTestsRestants", { n: n(s.testsRestants) })}
+            {s.importsTropVieux > 0 && ` · ${t("labelsPage.page.stockTropVieux", { n: n(s.importsTropVieux) })}`}
+          </p>
+        </div>
+        <div className="space-y-1 bg-card px-4 py-3" data-testid="stock-recoltes">
+          <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{t("labelsPage.page.stockRecoltes")}</p>
+          <p className={cn("text-2xl font-semibold tabular-nums", recoltes === 0 && "text-destructive")}>{n(recoltes)}</p>
+          <p className="text-xs text-muted-foreground">{t("labelsPage.page.stockRecoltesDetail", { langues: langues.length })}</p>
+        </div>
+      </div>
+      {langues.length === 0 ? (
+        <p className="text-sm text-muted-foreground">{t("labelsPage.page.stockSansCompte")}</p>
+      ) : (
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[520px] border-collapse text-sm">
+            <thead>
+              <tr className="border-b">
+                <th scope="col" className={TH}>{t("labelsPage.page.colLangue")}</th>
+                <th scope="col" className={cn(TH, "text-right")}>{t("labelsPage.page.colComptes")}</th>
+                <th scope="col" className={cn(TH, "text-right")}>{t("labelsPage.page.colGagnants")}</th>
+                <th scope="col" className={cn(TH, "text-right")}>{t("labelsPage.page.colRecoltes")}</th>
+                <th scope="col" className={cn(TH, "w-[36%]")}><span className="sr-only">{t("labelsPage.page.colRecoltes")}</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              {langues.map((l) => (
+                <tr key={l.langue} className="border-b border-border/40" data-testid={`recolte-${l.langue}`}>
+                  <td className={TD}>{drapeauLangue(l.langue)} {nomLangue(l.langue)}</td>
+                  <td className={cn(TD, "text-right tabular-nums")}>{n(l.comptes)}</td>
+                  <td className={cn(TD, "text-right tabular-nums text-muted-foreground")}>{n(l.gagnants)}</td>
+                  <td className={cn(TD, "text-right font-medium tabular-nums", l.aPrendre === 0 && "text-destructive")}>{n(l.aPrendre)}</td>
+                  <td className={TD}><InlineBar value={l.aPrendre} max={max} /></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Stock({ label, servies, applications, centPodz }: { label: LabelMoteur; servies: ApplicationListee[]; applications: ApplicationListee[]; centPodz: boolean }) {
   const { t, i18n } = useTranslation();
   const langue = localeDate(i18n.language);
   const multi = useLabelsApplications(null);
@@ -303,6 +381,8 @@ function Stock({ label, servies, applications }: { label: LabelMoteur; servies: 
         <CardDescription>{t("labelsPage.page.stockDesc")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
+        <StockTirage labelId={label.id} centPodz={centPodz} />
+        <p className="border-t pt-3 text-[11px] font-medium text-muted-foreground">{t("labelsPage.page.stockJoursTitre")}</p>
         {servies.length === 0 && <p className="text-sm text-warning-foreground">{t("labelsPage.aucuneAppli")}</p>}
         {servies.map((a) => {
           const r = reserves?.get(a.id);
@@ -478,7 +558,13 @@ export function AdminLabelPage() {
               detail={t("labelsPage.page.comptesDetail", { langues: d.langues.length })}
             />
           </StatGroup>
+        </>
+      )}
 
+      <Stock label={label} servies={servies} applications={applications} centPodz={Boolean(ligne100Podz)} />
+
+      {d && (
+        <>
           <Evolution page={d} />
           <Exemples page={d} applications={applications} />
         </>
@@ -503,7 +589,6 @@ export function AdminLabelPage() {
         </CardContent>
       </Card>
 
-      <Stock label={label} servies={servies} applications={applications} />
       {d && <Langues page={d} />}
 
       <Card>

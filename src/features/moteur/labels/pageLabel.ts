@@ -198,6 +198,81 @@ export function jourDeParis(maintenant = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(maintenant);
 }
 
+/** La récolte d'un label dans une langue où il a un compte actif. */
+export interface RecolteLangue {
+  langue: string;
+  comptes: number;
+  /** Contenus gagnants jugés, servables dans la langue. */
+  gagnants: number;
+  /** Ceux qui n'y ont jamais été postés : les récoltes qu'il reste. */
+  aPrendre: number;
+}
+
+/** 1014 : le stock d'un label, aux règles du tirage BLEO. */
+export interface StockLabel {
+  labelId: string;
+  /** Imports encore à tester, dans leur limite d'âge ; `importsFrais` : ceux de moins de 10 jours. */
+  imports: number;
+  importsFrais: number;
+  /** Imports jamais testés et trop vieux pour l'être : perdus pour la file à juger. */
+  importsTropVieux: number;
+  /** Contenus de podz encore à tester, par type. */
+  remakes: number;
+  fullTests: number;
+  autresPodz: number;
+  /** Passages de test qu'il reste à poser (2 par contenu, moins ceux déjà faits). */
+  testsRestants: number;
+  langues: RecolteLangue[];
+}
+
+/** Les posts encore à tester : imports et contenus de podz. */
+export function aTester(s: StockLabel): number {
+  return s.imports + s.remakes + s.fullTests + s.autresPodz;
+}
+
+/** Les récoltes qu'il reste, toutes langues réunies. */
+export function recoltesRestantes(s: StockLabel): number {
+  return s.langues.reduce((n, l) => n + l.aPrendre, 0);
+}
+
+/** L'anglais et le français d'abord, puis par récoltes restantes. */
+export function languesDuStock(s: StockLabel): RecolteLangue[] {
+  const rang = (l: RecolteLangue) => {
+    const i = (LANGUES_PRIORITAIRES as readonly string[]).indexOf(l.langue.toLowerCase());
+    return i === -1 ? LANGUES_PRIORITAIRES.length : i;
+  };
+  return [...s.langues].sort((a, b) => rang(a) - rang(b) || b.aPrendre - a.aPrendre || a.langue.localeCompare(b.langue));
+}
+
+export function versStocks(brut: unknown): Map<string, StockLabel> {
+  const stocks = new Map<string, StockLabel>();
+  for (const l of liste(brut)) {
+    const labelId = String(l.label_id ?? "");
+    if (!labelId) continue;
+    stocks.set(labelId, {
+      labelId,
+      imports: nombre(l.imports),
+      importsFrais: nombre(l.imports_frais),
+      importsTropVieux: nombre(l.imports_trop_vieux),
+      remakes: nombre(l.remakes),
+      fullTests: nombre(l.full_tests),
+      autresPodz: nombre(l.autres_podz),
+      testsRestants: nombre(l.tests_restants),
+      langues: liste(l.langues)
+        .filter((g) => typeof g.langue === "string" && g.langue)
+        .map((g) => ({ langue: String(g.langue), comptes: nombre(g.comptes), gagnants: nombre(g.gagnants), aPrendre: nombre(g.a_prendre) })),
+    });
+  }
+  return stocks;
+}
+
+/** Le stock de tous les labels, ou d'un seul. */
+export async function lireStocksLabels(labelId?: string): Promise<Map<string, StockLabel>> {
+  const { data, error } = await supabase.rpc("labels_stock", labelId ? { p_label: labelId } : {});
+  if (error) throw new Error(error.message);
+  return versStocks(data);
+}
+
 export async function lireGrilleLabels(): Promise<Map<string, CarteLabel>> {
   const { data, error } = await supabase.rpc("labels_grille");
   if (error) throw new Error(error.message);

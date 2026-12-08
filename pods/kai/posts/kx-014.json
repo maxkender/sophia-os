@@ -1,0 +1,704 @@
+{
+ "id": "kx-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7712596362784754962",
+  "vues": 59100,
+  "publie_le": "2026-11-26",
+  "accroche": "HOW TO BECOME HANDSOME AS F**K"
+ },
+ "titre": {
+  "en": "How to become handsome as f**k",
+  "sr": "Kako da postaneš naočit",
+  "hu": "Hogyan legyél baromira helyes",
+  "it": "Come diventare un bel tipo da paura",
+  "ro": "Cum să devii un tip chipeș rău de tot",
+  "de": "Wie du ein bildschöner Typ wirst",
+  "tr": "Nasıl deli gibi yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Upgrade your appearance step by step 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips #attractiveness",
+  "sr": "Unapredi svoj izgled korak po korak 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Fejleszd a megjelenésed lépésről lépésre 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Migliora il tuo aspetto passo dopo passo 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Îmbunătățește-ți aspectul pas cu pas 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Verbessere dein Aussehen Schritt für Schritt 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Görünümünü adım adım geliştir 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/original-sound-7548836097326729989"
+ },
+ "notes": "Remake de son post « HOW TO BECOME HANDSOME AS F**K » du 2026-11-26 (59,1 k vues au relevé du 7/12, posts prouvés de la boîte ; autre post que celui de kx-004, autre traduction du titre), même musique. SES slides 1, 2, 4 et 5 au pixel près, son personnage compris, dans son gabarit de grilles 2 × 2 à pastilles (zones de kx-005). Retirées : sa slide 3 (« ATTRACTIVE NOSE » : nose taping, nose exercise) et sa slide 6 (« EYEBROW » : Vaseline, eyebrow slit, « grows eyebrow »). Légendes rendues sûres : « 10K Steps Daily (reduces fluid retention) » → « (Keeps You Moving) », « Banana Daily (reduces bloating) » → « (Rich In Potassium) », « Lemon Balm (flushes sodium) » → « (A Calming Herbal Tea) », « Derma Roller (Thicken Your Hair) » → « (Gently, Keep It Clean) », « Rice Wash (Glowing Skin) » → « (Gentle On Your Skin) », « Eat Carrots (Gives Natural Glow) » → « (Full Of Beta-Carotene) ». Sa case LooksLab (« Hair Analysis », « LINK IN MY BIO ») devient la case Calyra, comme kx-005 : « Eat Enough Protein », la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (7/12).",
+ "images": {
+  "images/source/7712596362784754962/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712596362784754962",
+   "slide": 1
+  },
+  "images/source/7712596362784754962/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712596362784754962",
+   "slide": 2
+  },
+  "images/source/7712596362784754962/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712596362784754962",
+   "slide": 4
+  },
+  "images/source/7712596362784754962/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7712596362784754962",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7712596362784754962/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      190,
+      1320,
+      585
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO BECOME\n{HANDSOME}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ\n{NAOČIT}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nBAROMIRA\n{HELYES}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\nUN {BEL TIPO}\nDA PAURA"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\nUN {TIP CHIPEȘ}\nRĂU DE TOT"
+   },
+   "de": {
+    "t": "WIE DU EIN\n{BILDSCHÖNER}\nTYP WIRST"
+   },
+   "tr": {
+    "t": "NASIL\nDELİ GİBİ\n{YAKIŞIKLI} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7712596362784754962/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    }
+   ],
+   "en": {
+    "t": "DEBLOAT",
+    "p1": "10K Steps Daily",
+    "l1": "(Keeps You Moving)",
+    "p2": "Avoid Salty Foods",
+    "l2": "(Less Water Retention)",
+    "p3": "Bananas",
+    "l3": "(Rich In Potassium)",
+    "p4": "Lemon Balm",
+    "l4": "(A Calming Herbal Tea)"
+   },
+   "sr": {
+    "t": "BEZ NADUTOSTI",
+    "p1": "10K koraka dnevno",
+    "l1": "(Drži te u pokretu)",
+    "p2": "Manje slane hrane",
+    "l2": "(Manje zadržavanja vode)",
+    "p3": "Banane",
+    "l3": "(Bogate kalijumom)",
+    "p4": "Matičnjak",
+    "l4": "(Umirujući biljni čaj)"
+   },
+   "hu": {
+    "t": "PUFFADÁS ELLEN",
+    "p1": "Napi 10 ezer lépés",
+    "l1": "(Mozgásban tart)",
+    "p2": "Kevesebb sós étel",
+    "l2": "(Kevesebb vízvisszatartás)",
+    "p3": "Banán",
+    "l3": "(Sok benne a kálium)",
+    "p4": "Citromfű",
+    "l4": "(Nyugtató gyógytea)"
+   },
+   "it": {
+    "t": "SGONFIATI",
+    "p1": "10K passi al giorno",
+    "l1": "(Ti tiene in movimento)",
+    "p2": "Meno cibi salati",
+    "l2": "(Meno ritenzione idrica)",
+    "p3": "Banane",
+    "l3": "(Ricche di potassio)",
+    "p4": "Melissa",
+    "l4": "(Tisana rilassante)"
+   },
+   "ro": {
+    "t": "FĂRĂ BALONARE",
+    "p1": "10K pași pe zi",
+    "l1": "(Te ține în mișcare)",
+    "p2": "Mai puțină sare",
+    "l2": "(Mai puțină retenție de apă)",
+    "p3": "Banane",
+    "l3": "(Bogate în potasiu)",
+    "p4": "Roiniță",
+    "l4": "(Ceai de plante liniștitor)"
+   },
+   "de": {
+    "t": "ABSCHWELLEN",
+    "p1": "10K Schritte am Tag",
+    "l1": "(Hält dich in Bewegung)",
+    "p2": "Weniger Salziges",
+    "l2": "(Weniger Einlagerungen)",
+    "p3": "Bananen",
+    "l3": "(Reich an Kalium)",
+    "p4": "Zitronenmelisse",
+    "l4": "(Beruhigender Kräutertee)"
+   },
+   "tr": {
+    "t": "ŞİŞKİNLİĞİ AT",
+    "p1": "Günde 10 Bin Adım",
+    "l1": "(Seni hareketli tutar)",
+    "p2": "Daha Az Tuzlu Yemek",
+    "l2": "(Daha az su tutma)",
+    "p3": "Muz",
+    "l3": "(Bol potasyumlu)",
+    "p4": "Melisa",
+    "l4": "(Rahatlatıcı bitki çayı)"
+   }
+  },
+  {
+   "image": "images/source/7712596362784754962/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      8,
+      296,
+      706,
+      506
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      8,
+      800,
+      700,
+      42
+     ],
+     "taille": 34
+    }
+   ],
+   "en": {
+    "t": "HEALTHY HAIR",
+    "x": "Hair is made of keratin, a protein.",
+    "p1": "Eat Enough Protein",
+    "l1": "(Track it with the Calyra app)",
+    "p2": "Derma Roller",
+    "l2": "(Gently, Keep It Clean)",
+    "p3": "Less Shampoo",
+    "l3": "(Use It 3× A Week)",
+    "p4": "Grow Your Hair",
+    "l4": "(Try A Longer Style)",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZDRAVA KOSA",
+    "x": "Kosa je građena od keratina, proteina.",
+    "p1": "Jedi dovoljno proteina",
+    "l1": "(Prati ih u aplikaciji Calyra)",
+    "p2": "Derma roler",
+    "l2": "(Nežno i uvek čist)",
+    "p3": "Manje šampona",
+    "l3": "(Koristi ga 3× nedeljno)",
+    "p4": "Pusti kosu",
+    "l4": "(Probaj dužu frizuru)",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "EGÉSZSÉGES HAJ",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "p1": "Egyél elég fehérjét",
+    "l1": "(A Calyra alkalmazással)",
+    "p2": "Dermaroller",
+    "l2": "(Óvatosan, mindig tisztán)",
+    "p3": "Kevesebb sampon",
+    "l3": "(Hetente 3×)",
+    "p4": "Növeszd meg a hajad",
+    "l4": "(Próbálj hosszabb frizurát)",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "CAPELLI SANI",
+    "x": "I capelli sono cheratina, una proteina.",
+    "p1": "Mangia abbastanza proteine",
+    "l1": "(Segui con l'app Calyra)",
+    "p2": "Derma roller",
+    "l2": "(Delicato e sempre pulito)",
+    "p3": "Meno shampoo",
+    "l3": "(Usalo 3 volte a settimana)",
+    "p4": "Fatti crescere i capelli",
+    "l4": "(Prova un taglio più lungo)",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "PĂR SĂNĂTOS",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "p1": "Mănâncă destule proteine",
+    "l1": "(Vezi-le în aplicația Calyra)",
+    "p2": "Derma roller",
+    "l2": "(Cu grijă, mereu curat)",
+    "p3": "Mai puțin șampon",
+    "l3": "(De 3× pe săptămână)",
+    "p4": "Lasă-ți părul să crească",
+    "l4": "(Poartă-l mai lung)",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "GESUNDE HAARE",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "p1": "Iss genug Protein",
+    "l1": "(Mit der Calyra-App im Blick)",
+    "p2": "Dermaroller",
+    "l2": "(Sanft und immer sauber)",
+    "p3": "Weniger Shampoo",
+    "l3": "(3× pro Woche)",
+    "p4": "Lass die Haare wachsen",
+    "l4": "(Probier eine längere Frisur)",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "SAĞLIKLI SAÇ",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "p1": "Yeterli Protein Ye",
+    "l1": "(Calyra uygulamasıyla izle)",
+    "p2": "Derma Roller",
+    "l2": "(Nazikçe, hep temiz tut)",
+    "p3": "Daha Az Şampuan",
+    "l3": "(Haftada 3 kez kullan)",
+    "p4": "Saçını Uzat",
+    "l4": "(Daha uzun bir model dene)",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7712596362784754962/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "entete",
+     "box": [
+      0,
+      130,
+      1440,
+      165
+     ],
+     "taille": 164,
+     "base": 263,
+     "ecart": 7,
+     "epais": 15
+    },
+    {
+     "id": "p1",
+     "type": "pastille",
+     "box": [
+      33,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "legende",
+     "box": [
+      10,
+      922,
+      676,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p2",
+     "type": "pastille",
+     "box": [
+      769,
+      832,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "legende",
+     "box": [
+      752,
+      922,
+      670,
+      92
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p3",
+     "type": "pastille",
+     "box": [
+      38,
+      1585,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l3",
+     "type": "legende",
+     "box": [
+      10,
+      1676,
+      676,
+      90
+     ],
+     "taille": 42
+    },
+    {
+     "id": "p4",
+     "type": "pastille",
+     "box": [
+      771,
+      1587,
+      630,
+      100
+     ]
+    },
+    {
+     "id": "l4",
+     "type": "legende",
+     "box": [
+      752,
+      1676,
+      670,
+      90
+     ],
+     "taille": 42
+    }
+   ],
+   "en": {
+    "t": "SMOOTH SKIN",
+    "p1": "Rice Wash",
+    "l1": "(Gentle On Your Skin)",
+    "p2": "Carrots",
+    "l2": "(Full Of Beta-Carotene)",
+    "p3": "Silk Pillowcase",
+    "l3": "(Gentle On Your Skin)",
+    "p4": "Drink Water",
+    "l4": "(Keeps Skin Hydrated)"
+   },
+   "sr": {
+    "t": "GLATKA KOŽA",
+    "p1": "Pirinčana voda",
+    "l1": "(Nežna prema koži)",
+    "p2": "Šargarepa",
+    "l2": "(Puna beta-karotena)",
+    "p3": "Svilena jastučnica",
+    "l3": "(Nežna prema koži)",
+    "p4": "Pij vodu",
+    "l4": "(Koža ostaje hidrirana)"
+   },
+   "hu": {
+    "t": "SIMA BŐR",
+    "p1": "Rizsvizes arcmosás",
+    "l1": "(Kíméli a bőröd)",
+    "p2": "Sárgarépa",
+    "l2": "(Sok béta-karotin)",
+    "p3": "Selyem párnahuzat",
+    "l3": "(Kíméli a bőröd)",
+    "p4": "Igyál vizet",
+    "l4": "(Hidratálja a bőrt)"
+   },
+   "it": {
+    "t": "PELLE LISCIA",
+    "p1": "Acqua di riso",
+    "l1": "(Delicata sulla pelle)",
+    "p2": "Carote",
+    "l2": "(Ricche di betacarotene)",
+    "p3": "Federa di seta",
+    "l3": "(Delicata sulla pelle)",
+    "p4": "Bevi acqua",
+    "l4": "(Pelle idratata)"
+   },
+   "ro": {
+    "t": "PIELE NETEDĂ",
+    "p1": "Apă de orez",
+    "l1": "(Blândă cu pielea)",
+    "p2": "Morcovi",
+    "l2": "(Pline de beta-caroten)",
+    "p3": "Față de pernă de mătase",
+    "l3": "(Blândă cu pielea)",
+    "p4": "Bea apă",
+    "l4": "(Piele hidratată)"
+   },
+   "de": {
+    "t": "GLATTE HAUT",
+    "p1": "Reiswasser",
+    "l1": "(Sanft zur Haut)",
+    "p2": "Karotten",
+    "l2": "(Voller Beta-Carotin)",
+    "p3": "Seidenkissenbezug",
+    "l3": "(Sanft zur Haut)",
+    "p4": "Trink Wasser",
+    "l4": "(Haut bleibt hydriert)"
+   },
+   "tr": {
+    "t": "PÜRÜZSÜZ CİLT",
+    "p1": "Pirinç Suyu",
+    "l1": "(Cildine nazik)",
+    "p2": "Havuç",
+    "l2": "(Beta karoten dolu)",
+    "p3": "İpek Yastık Kılıfı",
+    "l3": "(Cildine nazik)",
+    "p4": "Su İç",
+    "l4": "(Cildi nemli tutar)"
+   }
+  }
+ ]
+}

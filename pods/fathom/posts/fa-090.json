@@ -1,0 +1,146 @@
+{
+ "id": "fa-090",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7715127745210092822",
+  "vues": 11300
+ },
+ "titre": {
+  "en": "5 Hobbies That Make You More Attractive"
+ },
+ "legendes": {
+  "en": "5 Hobbies That Make You More Attractive #selfmastery #learnontiktok #hobbies"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta C, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Hobbies That Make You More Attractive », 11,3 k vues, 03/12 ; leur stand-up à visage de célébrité (Nate Bargatze) remplacé par la leçon TED-Ed sur l'écriture comique), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 HOBBIES",
+       "bronze": true
+      }
+     ],
+     "THAT MAKE YOU",
+     [
+      {
+       "t": "MORE ATTRACTIVE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MOTORCYCLE",
+     "RIDING"
+    ],
+    "video": {
+     "id": "U5x6EHS_cV4",
+     "titre": "Why Riding a Motorbike will Change your Life",
+     "chaine": "Luther Clayton",
+     "vues": "1M views",
+     "date": "1 year ago",
+     "duree": "13:31",
+     "avatar": "https://yt3.ggpht.com/bH2Wnrd9vMyj2vTS806ybK593Sqp5sETHL_OjruaVG-G7O8dyli6r9cWfbTSuf8Uiwend7y_kA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARNING",
+     "LANGUAGES"
+    ],
+    "video": {
+     "id": "SyjDHe1LVbI",
+     "titre": "How Polyglots Learn Languages So Fast It's Almost Unfair",
+     "chaine": "BetterU",
+     "vues": "378K views",
+     "date": "3 weeks ago",
+     "duree": "11:54",
+     "avatar": "https://yt3.ggpht.com/7JuPupRho5XDFUFNHyQQIaO7CwHR5yjeYdq5k7Lu3f_2yxkkiXD4ff7DL7qATXLlROYnUvui=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOWING A BIT",
+     "ABOUT EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BJJ / COMBAT",
+     "SPORTS"
+    ],
+    "video": {
+     "id": "Pr6i0tsfbR4",
+     "titre": "I trained BJJ in BRAZIL for 5 Weeks -  Heres what Happened",
+     "chaine": "Evolve Now",
+     "vues": "96K views",
+     "date": "1 year ago",
+     "duree": "14:37",
+     "avatar": "https://yt3.ggpht.com/ZVu_zs1lr9YfHQVACd4HnqnuxEBG2m3NQkczIKRzb9r9qJ-QavqP_ZzNHEpdFBg4Cm6gVeGHng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CALISTHENICS"
+    ],
+    "video": {
+     "id": "lbXrBCxHA1s",
+     "titre": "If I Started Calisthenics Again, I'd Just Do These 5 Exercises",
+     "chaine": "Jacob Juul Hansen",
+     "vues": "1.3M views",
+     "date": "2 months ago",
+     "duree": "6:34",
+     "avatar": "https://yt3.ggpht.com/Bz8YDBB6mTlh1pEMp5yf18jU7llPrvLX2JrAk-tHa9CS30nBTqcFKHk2R-Afp66I9kN8I9OTOQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "STAND UP"
+    ],
+    "video": {
+     "id": "K6r2ikSjnUo",
+     "titre": "How to write comedy - Jodie Houlston-Lau",
+     "chaine": "TED-Ed",
+     "vues": "465K views",
+     "date": "5 years ago",
+     "duree": "4:39",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

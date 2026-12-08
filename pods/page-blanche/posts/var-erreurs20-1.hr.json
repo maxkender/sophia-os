@@ -1,0 +1,380 @@
+{
+ "post_id": "var-erreurs20-1",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4 mistakes in your 20s that",
+      "will ruin your life"
+     ],
+     "texte": "4 greške u dvadesetima koje će ti uništiti život"
+    },
+    "T2": {
+     "en": [
+      "(harsh truth)"
+     ],
+     "texte": "(surova istina)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_050b7aa4.jpg",
+      "boite": [
+       0,
+       550,
+       1504,
+       1157
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "consuming instead of creating"
+     ],
+     "texte": "kriviti [[sve ostale]]"
+    },
+    "T2": {
+     "en": [
+      "you watch people make music, start businesses and",
+      "build things, but never make anything yourself"
+     ],
+     "texte": "šefa, roditelje, ekonomiju. dok je kriv netko drugi, [[ti se nikad ne moraš mijenjati]]"
+    },
+    "T3": {
+     "en": [
+      "your 20s are",
+      "when failing",
+      "costs the least"
+     ],
+     "texte": "nepravedno? možda. ali [[potez je i dalje tvoj]]"
+    },
+    "T4": {
+     "en": [
+      "start something now, even if it’s bad, because",
+      "nobody is good at the start"
+     ],
+     "texte": "kad sljedeći put nešto pođe po zlu, pitaj se [[koji je dio bio tvoj]] prije nego upreš prstom"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1ea7b9e6.jpg",
+      "boite": [
+       150,
+       200,
+       1250,
+       845
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "doomscrolling all day"
+     ],
+     "texte": "[[život na autopilotu]]"
+    },
+    "T2": {
+     "en": [
+      "tiktok when you wake up, youtube in bed"
+     ],
+     "texte": "isti put, isti feed, [[iste večeri]]"
+    },
+    "T4": {
+     "en": [
+      "every spare minute goes to",
+      "your feed"
+     ],
+     "texte": "ništa novo ne ulazi, dan za danom"
+    },
+    "T5": {
+     "en": [
+      "until your attention span",
+      "shrinks and even a 2 minute",
+      "video feels too long"
+     ],
+     "texte": "dok ne pogledaš unatrag cijelu godinu i [[ne možeš se sjetiti ničeg novog]]"
+    },
+    "T6": {
+     "en": [
+      "i used to be the same until i",
+      "found this thing that blocks",
+      "my apps until i read for 20",
+      "minutes"
+     ],
+     "texte": "mojih 5 min danas u [[aplikaciji Sophia]]: zašto je renesansa počela u italiji. dan koji ću stvarno pamtiti"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   },
+   "geometrie": [
+    {
+     "id": "T1",
+     "type": "texte",
+     "boite": {
+      "x": 40,
+      "y": 206,
+      "l": 535,
+      "h": 56
+     },
+     "lignes": [
+      {
+       "x": 40,
+       "y": 206,
+       "l": 535,
+       "h": 56,
+       "base": 258
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T2",
+     "type": "texte",
+     "boite": {
+      "x": 57,
+      "y": 302,
+      "l": 670,
+      "h": 36
+     },
+     "lignes": [
+      {
+       "x": 57,
+       "y": 302,
+       "l": 670,
+       "h": 36,
+       "base": 335
+      }
+     ],
+     "pas": 0,
+     "alignement": "gauche"
+    },
+    {
+     "id": "I1",
+     "type": "image",
+     "boite": {
+      "x": 43,
+      "y": 359,
+      "l": 435,
+      "h": 952
+     }
+    },
+    {
+     "id": "T4",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 386,
+      "l": 441,
+      "h": 79
+     },
+     "lignes": [
+      {
+       "x": 499,
+       "y": 386,
+       "l": 441,
+       "h": 36,
+       "base": 414
+      },
+      {
+       "x": 499,
+       "y": 429,
+       "l": 151,
+       "h": 36,
+       "base": 457
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T5",
+     "type": "texte",
+     "boite": {
+      "x": 497,
+      "y": 516,
+      "l": 455,
+      "h": 123
+     },
+     "lignes": [
+      {
+       "x": 500,
+       "y": 516,
+       "l": 392,
+       "h": 36,
+       "base": 545
+      },
+      {
+       "x": 499,
+       "y": 559,
+       "l": 453,
+       "h": 36,
+       "base": 588
+      },
+      {
+       "x": 497,
+       "y": 602,
+       "l": 320,
+       "h": 37,
+       "base": 631
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    },
+    {
+     "id": "T6",
+     "type": "texte",
+     "boite": {
+      "x": 499,
+      "y": 706,
+      "l": 446,
+      "h": 166
+     },
+     "lignes": [
+      {
+       "x": 502,
+       "y": 706,
+       "l": 442,
+       "h": 36,
+       "base": 735
+      },
+      {
+       "x": 500,
+       "y": 749,
+       "l": 445,
+       "h": 37,
+       "base": 778
+      },
+      {
+       "x": 499,
+       "y": 792,
+       "l": 424,
+       "h": 37,
+       "base": 821
+      },
+      {
+       "x": 502,
+       "y": 836,
+       "l": 125,
+       "h": 36,
+       "base": 864
+      }
+     ],
+     "pas": 43,
+     "alignement": "gauche"
+    }
+   ]
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "staying around people who don’t",
+      "want more"
+     ],
+     "texte": "živjeti za [[ono što će drugi misliti]]"
+    },
+    "T2": {
+     "en": [
+      "if everyone around you spends every weekend",
+      "doing nothing, doing nothing starts to feel normal"
+     ],
+     "texte": "plesni tečaj, nova frizura, promjena karijere: sve preskočeno zbog [[onoga što će ljudi reći]]"
+    },
+    "T3": {
+     "en": [
+      "you become the average of",
+      "the 5 people you spend the",
+      "most time with"
+     ],
+     "texte": "to se zove [[efekt reflektora]]: misliš da te gledaju puno više nego što stvarno gledaju"
+    },
+    "T4": {
+     "en": [
+      "find people who are building",
+      "something, and their habits",
+      "start to rub off on you"
+     ],
+     "texte": "istina je da je većina [[prezauzeta sobom]] da bi to uopće primijetila"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_032da1b4.jpg",
+      "boite": [
+       0,
+       0,
+       1426,
+       1760
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "spending every paycheck"
+     ],
+     "texte": "zanemarivati [[roditelje]]"
+    },
+    "T2a": {
+     "en": [
+      "the clothes, the takeaway, the new phone, you only live",
+      "once right?"
+     ],
+     "texte": "zoveš samo kad trebaš novac, prijevoz ili recept, [[i to je to]]"
+    },
+    "T2b": {
+     "en": [
+      "but the money you",
+      "waste in your 20s is the",
+      "money that could give",
+      "you freedom in your 30s"
+     ],
+     "texte": "ali godine kad nemaš vremena za njih su [[one koje ne vraćaš]]"
+    },
+    "T3": {
+     "en": [
+      "save something from",
+      "every paycheck, even if",
+      "it’s small"
+     ],
+     "texte": "nazovi ih ovaj tjedan, [[samo da popričate]], bez razloga"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_1811df19.jpg",
+      "boite": [
+       150,
+       0,
+       1883,
+       1760
+      ]
+     }
+    }
+   },
+   "scissions": {
+    "T2": 2
+   }
+  }
+ }
+}

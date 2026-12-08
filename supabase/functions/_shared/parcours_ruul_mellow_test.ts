@@ -15,7 +15,7 @@ import {
   rappelJoinAujourdhui,
   type TypeEmailParcours,
 } from "./parcours_ruul.ts";
-import { MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
+import { INTRO_RELANCE_MELLOW, MAX_RELANCES_MELLOW } from "./parcours_mellow.ts";
 import { TEXTES_MELLOW } from "./mellow_bot.ts";
 import { motsInterdits } from "./whatsapp_modeles_v2.ts";
 
@@ -215,7 +215,7 @@ Deno.test("Mellow : la relance dit l'Ã©tape qui manque ; les excuses seulement Ã
   assertStringIncludes(r1.corps, "Complete Sign Up");
   assert(!r1.corps.includes(TEXTES_MELLOW.excuses));
   assertEquals(r1.bouton?.lien, "https://my.mellow.io");
-  assertStringIncludes(emailParcours("mellow", donnees({ numero: 1, vient_de_ruul: true }), "x").corps, TEXTES_MELLOW.excuses);
+  assertStringIncludes(emailParcours("mellow", donnees({ numero: 1, vient_de_ruul: true }), "x").corps, INTRO_RELANCE_MELLOW);
   assert(!emailParcours("mellow", donnees({ numero: 2, vient_de_ruul: true }), "x").corps.includes(TEXTES_MELLOW.excuses));
 });
 

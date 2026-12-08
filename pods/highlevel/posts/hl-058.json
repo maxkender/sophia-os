@@ -1,0 +1,681 @@
+{
+  "id": "hl-058",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7695739763701091586",
+    "vues": 15400,
+    "publie_le": "2026-10-12",
+    "accroche": "7 HIDDEN SIGNS YOU'RE WAY MORE ATTRACTIVE."
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7550106788709534494"
+  },
+  "notes": "Remake du post prouvé (15,4 k vues, 12/10, récent). Même accroche, 7 signes numérotés, un par carte. Carte Artura (5) : Winslow Homer, Northeaster (The Met 11130), LOGO d'Artura ; cta A. Fait vérifié (fiche du Met) : Homer a peint la mer de Prouts Neck, sur la côte du Maine, où il vivait. Routine du 07/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/homer-northeaster.jpg": {
+      "musee": "The Met",
+      "id": "11130",
+      "titre": "Northeaster",
+      "artiste": "Winslow Homer",
+      "date": "1895; reworked by 1901",
+      "url": "https://www.metmuseum.org/art/collection/search/11130"
+    }
+  },
+  "titre": {
+    "en": "7 hidden signs you're way more attractive.",
+    "el": "7 κρυφά σημάδια ότι είσαι πολύ πιο ελκυστικός.",
+    "es-419": "7 señales ocultas de que eres mucho más atractivo.",
+    "it": "7 segnali nascosti che sei molto più attraente.",
+    "hu": "7 rejtett jel, hogy sokkal vonzóbb vagy.",
+    "sr": "7 skrivenih znakova da si mnogo privlačniji.",
+    "pt-BR": "7 sinais ocultos de que você é muito mais atraente.",
+    "sk": "7 skrytých znakov, že si oveľa príťažlivejší.",
+    "es": "7 señales ocultas de que eres mucho más atractivo."
+  },
+  "legendes": {
+    "en": "#lifeadvice #adviceformen #datingtips ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "7 HIDDEN SIGNS\nYOU'RE WAY MORE\nATTRACTIVE."
+      },
+      "el": {
+        "titre": "7 ΚΡΥΦΑ\nΣΗΜΑΔΙΑ ΟΤΙ\nΕΙΣΑΙ ΠΟΛΥ ΠΙΟ\nΕΛΚΥΣΤΙΚΟΣ."
+      },
+      "es-419": {
+        "titre": "7 SEÑALES\nOCULTAS DE QUE\nERES MUCHO MÁS\nATRACTIVO."
+      },
+      "it": {
+        "titre": "7 SEGNALI\nNASCOSTI CHE SEI\nMOLTO PIÙ\nATTRAENTE."
+      },
+      "hu": {
+        "titre": "7 REJTETT JEL,\nHOGY SOKKAL\nVONZÓBB VAGY."
+      },
+      "sr": {
+        "titre": "7 SKRIVENIH\nZNAKOVA DA SI\nMNOGO\nPRIVLAČNIJI."
+      },
+      "pt-BR": {
+        "titre": "7 SINAIS\nOCULTOS DE QUE\nVOCÊ É MUITO\nMAIS ATRAENTE."
+      },
+      "sk": {
+        "titre": "7 SKRYTÝCH\nZNAKOV, ŽE SI\nOVEĽA\nPRÍŤAŽLIVEJŠÍ."
+      },
+      "es": {
+        "titre": "7 SEÑALES\nOCULTAS DE QUE\nERES MUCHO MÁS\nATRACTIVO."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "1. People hold your gaze",
+        "paragraphes": [
+          "Strangers don't look away.\nSome smile before you do.",
+          "They like what they see."
+        ]
+      },
+      "el": {
+        "titre": "1. Σε κοιτάνε στα μάτια",
+        "paragraphes": [
+          "Οι άγνωστοι δεν κοιτάζουν αλλού. Κάποιοι χαμογελούν πρώτοι.",
+          "Τους αρέσει αυτό που βλέπουν."
+        ]
+      },
+      "es-419": {
+        "titre": "1. Te sostienen la mirada",
+        "paragraphes": [
+          "Los desconocidos no apartan la vista. Algunos sonríen antes que tú.",
+          "Les gusta lo que ven."
+        ]
+      },
+      "it": {
+        "titre": "1. Reggono il tuo sguardo",
+        "paragraphes": [
+          "Gli sconosciuti non distolgono lo sguardo. Alcuni sorridono prima di te.",
+          "Gli piace quello che vedono."
+        ]
+      },
+      "hu": {
+        "titre": "1. Állják a tekinteted",
+        "paragraphes": [
+          "Az idegenek nem néznek el. Van, aki előbb mosolyog.",
+          "Tetszik nekik, amit látnak."
+        ]
+      },
+      "sr": {
+        "titre": "1. Drže tvoj pogled",
+        "paragraphes": [
+          "Stranci ne skreću pogled. Neki se nasmeše pre tebe.",
+          "Sviđa im se ono što vide."
+        ]
+      },
+      "pt-BR": {
+        "titre": "1. As pessoas sustentam seu olhar",
+        "paragraphes": [
+          "Estranhos não desviam. Alguns sorriem antes de você.",
+          "Eles gostam do que veem."
+        ]
+      },
+      "sk": {
+        "titre": "1. Ľudia ti opätujú pohľad",
+        "paragraphes": [
+          "Cudzí neuhnú pohľadom. Niektorí sa usmejú skôr než ty.",
+          "Páči sa im, čo vidia."
+        ]
+      },
+      "es": {
+        "titre": "1. Te sostienen la mirada",
+        "paragraphes": [
+          "Los desconocidos no apartan la vista. Algunos sonríen antes que tú.",
+          "Les gusta lo que ven."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "2. Strangers talk to you",
+        "paragraphes": [
+          "Asking for directions.\nSmall talk in line.",
+          "You look easy to talk to."
+        ]
+      },
+      "el": {
+        "titre": "2. Σου μιλάνε άγνωστοι",
+        "paragraphes": [
+          "Σε ρωτάνε για κατευθύνσεις. Κουβέντα στην ουρά.",
+          "Φαίνεσαι προσιτός."
+        ]
+      },
+      "es-419": {
+        "titre": "2. Los desconocidos te hablan",
+        "paragraphes": [
+          "Te preguntan direcciones. Charlas en la fila.",
+          "Pareces fácil de hablar."
+        ]
+      },
+      "it": {
+        "titre": "2. Gli sconosciuti ti parlano",
+        "paragraphes": [
+          "Ti chiedono indicazioni. Due chiacchiere in fila.",
+          "Sembri una persona con cui è facile parlare."
+        ]
+      },
+      "hu": {
+        "titre": "2. Idegenek szólnak hozzád",
+        "paragraphes": [
+          "Útbaigazítást kérnek. Csevegnek a sorban.",
+          "Könnyű veled szóba állni."
+        ]
+      },
+      "sr": {
+        "titre": "2. Stranci ti se obraćaju",
+        "paragraphes": [
+          "Pitaju za put. Ćaskanje u redu.",
+          "Deluješ pristupačno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "2. Estranhos puxam papo",
+        "paragraphes": [
+          "Pedem informação. Conversam na fila.",
+          "Você parece fácil de conversar."
+        ]
+      },
+      "sk": {
+        "titre": "2. Cudzí sa ti prihovárajú",
+        "paragraphes": [
+          "Pýtajú sa na cestu. Pokec v rade.",
+          "Pôsobíš prístupne."
+        ]
+      },
+      "es": {
+        "titre": "2. Los desconocidos te hablan",
+        "paragraphes": [
+          "Te preguntan direcciones. Charlas en la cola.",
+          "Pareces fácil de hablar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "3. Your friends roast you",
+        "paragraphes": [
+          "About your style, your dating life.",
+          "They only joke with people\nthey respect."
+        ]
+      },
+      "el": {
+        "titre": "3. Οι φίλοι σου σε πειράζουν",
+        "paragraphes": [
+          "Για το στιλ σου, για τα ραντεβού σου.",
+          "Πειράζουν μόνο όσους σέβονται."
+        ]
+      },
+      "es-419": {
+        "titre": "3. Tus amigos te molestan",
+        "paragraphes": [
+          "Por tu estilo, por tus citas.",
+          "Solo bromean con quien respetan."
+        ]
+      },
+      "it": {
+        "titre": "3. I tuoi amici ti prendono in giro",
+        "paragraphes": [
+          "Per il tuo stile, per i tuoi appuntamenti.",
+          "Si scherza solo con chi si rispetta."
+        ]
+      },
+      "hu": {
+        "titre": "3. A barátaid ugratnak",
+        "paragraphes": [
+          "A stílusod, a randijaid miatt.",
+          "Csak azzal viccelődnek, akit tisztelnek."
+        ]
+      },
+      "sr": {
+        "titre": "3. Prijatelji te zadirkuju",
+        "paragraphes": [
+          "Zbog stila, zbog sastanaka.",
+          "Šale se samo s onima koje poštuju."
+        ]
+      },
+      "pt-BR": {
+        "titre": "3. Seus amigos te zoam",
+        "paragraphes": [
+          "Pelo seu estilo, pelos seus encontros.",
+          "Só se zoa quem se respeita."
+        ]
+      },
+      "sk": {
+        "titre": "3. Kamaráti si ťa doberajú",
+        "paragraphes": [
+          "Kvôli štýlu, kvôli randeniu.",
+          "Doberajú si len tých, ktorých rešpektujú."
+        ]
+      },
+      "es": {
+        "titre": "3. Tus amigos te molestan",
+        "paragraphes": [
+          "Por tu estilo, por tus citas.",
+          "Solo bromean con quien respetan."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "4. People remember you",
+        "paragraphes": [
+          "Your name after one meeting.\nSomething you said weeks ago.",
+          "You left a mark."
+        ]
+      },
+      "el": {
+        "titre": "4. Σε θυμούνται",
+        "paragraphes": [
+          "Το όνομά σου μετά από μία συνάντηση. Κάτι που είπες πριν από εβδομάδες.",
+          "Άφησες σημάδι."
+        ]
+      },
+      "es-419": {
+        "titre": "4. La gente te recuerda",
+        "paragraphes": [
+          "Tu nombre tras un solo encuentro. Algo que dijiste hace semanas.",
+          "Dejaste huella."
+        ]
+      },
+      "it": {
+        "titre": "4. La gente si ricorda di te",
+        "paragraphes": [
+          "Il tuo nome dopo un incontro. Qualcosa che hai detto settimane fa.",
+          "Hai lasciato il segno."
+        ]
+      },
+      "hu": {
+        "titre": "4. Emlékeznek rád",
+        "paragraphes": [
+          "A nevedre egy találkozás után. Valamire, amit hetekkel ezelőtt mondtál.",
+          "Nyomot hagytál."
+        ]
+      },
+      "sr": {
+        "titre": "4. Ljudi te pamte",
+        "paragraphes": [
+          "Tvoje ime posle jednog susreta. Nešto što si rekao pre nekoliko nedelja.",
+          "Ostavio si trag."
+        ]
+      },
+      "pt-BR": {
+        "titre": "4. As pessoas lembram de você",
+        "paragraphes": [
+          "Seu nome depois de um encontro. Algo que você disse semanas atrás.",
+          "Você deixou marca."
+        ]
+      },
+      "sk": {
+        "titre": "4. Ľudia si ťa pamätajú",
+        "paragraphes": [
+          "Tvoje meno po jednom stretnutí. Niečo, čo si povedal pred týždňami.",
+          "Zanechal si stopu."
+        ]
+      },
+      "es": {
+        "titre": "4. La gente te recuerda",
+        "paragraphes": [
+          "Tu nombre tras un solo encuentro. Algo que dijiste hace semanas.",
+          "Dejaste huella."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/homer-northeaster.jpg",
+      "en": {
+        "titre": "5. People ask about your interests",
+        "avant": [
+          "They want your opinion.\nYou always have a story.",
+          "Homer painted the sea from his\nhouse on the Maine coast.\nYou know why it matters."
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "5. Σε ρωτάνε για τα ενδιαφέροντά σου",
+        "avant": [
+          "Θέλουν τη γνώμη σου. Έχεις πάντα μια ιστορία.",
+          "Ο Χόμερ ζωγράφιζε τη θάλασσα από το σπίτι του στις ακτές του Μέιν."
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "5. Te preguntan por tus intereses",
+        "avant": [
+          "Quieren tu opinión. Siempre tienes una historia.",
+          "Homer pintaba el mar desde su casa en la costa de Maine."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "5. Ti chiedono delle tue passioni",
+        "avant": [
+          "Vogliono la tua opinione. Hai sempre una storia.",
+          "Homer dipingeva il mare dalla sua casa sulla costa del Maine."
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "5. Az érdeklődési köreidről kérdeznek",
+        "avant": [
+          "Kíváncsiak a véleményedre. Mindig van egy történeted.",
+          "Homer a Maine-i partra néző házából festette a tengert."
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "5. Pitaju te za interesovanja",
+        "avant": [
+          "Žele tvoje mišljenje. Uvek imaš priču.",
+          "Homer je slikao more iz svoje kuće na obali Mejna."
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "5. Perguntam dos seus interesses",
+        "avant": [
+          "Querem sua opinião. Você sempre tem uma história.",
+          "Homer pintava o mar da casa dele na costa do Maine."
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "5. Pýtajú sa na tvoje záujmy",
+        "avant": [
+          "Chcú tvoj názor. Vždy máš príbeh.",
+          "Homer maľoval more zo svojho domu na pobreží Maine."
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "5. Te preguntan por tus intereses",
+        "avant": [
+          "Quieren tu opinión. Siempre tienes una historia.",
+          "Homer pintaba el mar desde su casa en la costa de Maine."
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "6. People copy you",
+        "paragraphes": [
+          "How you stand. Your phrases.\nYour style.",
+          "People copy who they admire."
+        ]
+      },
+      "el": {
+        "titre": "6. Σε αντιγράφουν",
+        "paragraphes": [
+          "Πώς στέκεσαι. Τις φράσεις σου. Το στιλ σου.",
+          "Αντιγράφουμε όσους θαυμάζουμε."
+        ]
+      },
+      "es-419": {
+        "titre": "6. Te imitan",
+        "paragraphes": [
+          "Tu postura. Tus frases. Tu estilo.",
+          "Imitamos a quien admiramos."
+        ]
+      },
+      "it": {
+        "titre": "6. Ti imitano",
+        "paragraphes": [
+          "Come stai in piedi. Le tue frasi. Il tuo stile.",
+          "Si imita chi si ammira."
+        ]
+      },
+      "hu": {
+        "titre": "6. Utánoznak",
+        "paragraphes": [
+          "A tartásod. A mondásaid. A stílusod.",
+          "Azt utánozzuk, akit csodálunk."
+        ]
+      },
+      "sr": {
+        "titre": "6. Kopiraju te",
+        "paragraphes": [
+          "Kako stojiš. Tvoje fraze. Tvoj stil.",
+          "Kopiramo one kojima se divimo."
+        ]
+      },
+      "pt-BR": {
+        "titre": "6. Te imitam",
+        "paragraphes": [
+          "Sua postura. Suas frases. Seu estilo.",
+          "A gente imita quem admira."
+        ]
+      },
+      "sk": {
+        "titre": "6. Kopírujú ťa",
+        "paragraphes": [
+          "Ako stojíš. Tvoje frázy. Tvoj štýl.",
+          "Kopírujeme tých, ktorých obdivujeme."
+        ]
+      },
+      "es": {
+        "titre": "6. Te imitan",
+        "paragraphes": [
+          "Tu postura. Tus frases. Tu estilo.",
+          "Imitamos a quien admiramos."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "7. Random compliments",
+        "paragraphes": [
+          "Your style. Your laugh.\nPeople don't say that for nothing.",
+          "**You're more attractive**\n**than you think.**"
+        ]
+      },
+      "el": {
+        "titre": "7. Απρόσμενα κομπλιμέντα",
+        "paragraphes": [
+          "Το στιλ σου. Το γέλιο σου. Δεν τα λένε τυχαία.",
+          "**Είσαι πιο ελκυστικός απ' όσο νομίζεις.**"
+        ]
+      },
+      "es-419": {
+        "titre": "7. Halagos inesperados",
+        "paragraphes": [
+          "Tu estilo. Tu risa. No lo dicen porque sí.",
+          "**Eres más atractivo de lo que crees.**"
+        ]
+      },
+      "it": {
+        "titre": "7. Complimenti inaspettati",
+        "paragraphes": [
+          "Il tuo stile. La tua risata. Non lo dicono per caso.",
+          "**Sei più attraente di quanto pensi.**"
+        ]
+      },
+      "hu": {
+        "titre": "7. Váratlan bókok",
+        "paragraphes": [
+          "A stílusod. A nevetésed. Nem véletlenül mondják.",
+          "**Vonzóbb vagy, mint gondolnád.**"
+        ]
+      },
+      "sr": {
+        "titre": "7. Iznenadni komplimenti",
+        "paragraphes": [
+          "Tvoj stil. Tvoj smeh. Ne kažu to bez razloga.",
+          "**Privlačniji si nego što misliš.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "7. Elogios do nada",
+        "paragraphes": [
+          "Seu estilo. Sua risada. Ninguém fala isso à toa.",
+          "**Você é mais atraente do que pensa.**"
+        ]
+      },
+      "sk": {
+        "titre": "7. Nečakané komplimenty",
+        "paragraphes": [
+          "Tvoj štýl. Tvoj smiech. Nehovoria to len tak.",
+          "**Si príťažlivejší, než si myslíš.**"
+        ]
+      },
+      "es": {
+        "titre": "7. Halagos inesperados",
+        "paragraphes": [
+          "Tu estilo. Tu risa. No lo dicen porque sí.",
+          "**Eres más atractivo de lo que crees.**"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Attraction isn't only looks.\nIt's how people feel around you.",
+          "**A boy waits to be noticed.**\n**A man is worth noticing.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Η έλξη δεν είναι μόνο εμφάνιση. Είναι πώς νιώθουν οι άλλοι κοντά σου.",
+          "**Το αγόρι περιμένει να το προσέξουν.**\n**Ο άντρας αξίζει την προσοχή.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La atracción no es solo físico. Es cómo se sienten los demás contigo.",
+          "**Un niño espera que lo noten.**\n**Un hombre vale la pena notarlo.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "L'attrazione non è solo aspetto. È come si sentono gli altri con te.",
+          "**Un ragazzino aspetta di essere notato.**\n**Un uomo merita di essere notato.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A vonzerő nem csak a külső. Hanem hogy mások hogyan érzik magukat melletted.",
+          "**A kisfiú arra vár, hogy észrevegyék.**\n**A férfit érdemes észrevenni.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Privlačnost nije samo izgled. To je kako se drugi osećaju pored tebe.",
+          "**Dečak čeka da ga primete.**\n**Muškarca vredi primetiti.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Atração não é só aparência. É como as pessoas se sentem perto de você.",
+          "**O garoto espera ser notado.**\n**O homem vale ser notado.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Príťažlivosť nie je len výzor. Je to, ako sa pri tebe ostatní cítia.",
+          "**Chlapec čaká, kým si ho všimnú.**\n**Muž stojí za povšimnutie.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "La atracción no es solo físico. Es cómo se sienten los demás contigo.",
+          "**Un niño espera que lo noten.**\n**Un hombre vale la pena notarlo.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

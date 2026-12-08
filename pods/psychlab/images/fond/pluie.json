@@ -1,0 +1,18 @@
+{
+ "nom": "pluie",
+ "slides": [
+  "images/source/7570296051882593558/2.jpg",
+  "images/source/7570296051882593558/3.jpg",
+  "images/source/7570296051882593558/4.jpg"
+ ],
+ "secours": [],
+ "zone": [
+  0,
+  0,
+  1080,
+  1920
+ ],
+ "pixels_secours": 0,
+ "pixels_refaits": 9440,
+ "le": "2026-12-07"
+}

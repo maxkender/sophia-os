@@ -1,7 +1,7 @@
 import { assertEquals } from "jsr:@std/assert@1";
 import {
-  controleSolde, corpsTache, deviseSolde, deviseSoldeLue, type LigneTache, payerLignes, type PosteurMellow, SOURCE_DEJA_PAYEE,
-  sourceDejaPayee, trierLignes,
+  controleSolde, corpsTache, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, type PosteurMellow,
+  SOURCE_DEJA_PAYEE, sourceDejaPayee, trierLignes,
 } from "./mellow_paie.ts";
 
 Deno.test("corpsTache : 3 attributs, prix, devise, échéance à 7 jours", () => {
@@ -247,6 +247,51 @@ Deno.test("payerLignes : blocages toujours là chez Mellow → pas payé, ligne 
     assertEquals(mellow.appels.includes("POST /customer/tasks/quick-pay"), false);
     assertEquals(maj.some((m) => m.table === "mellow_taches" && m.valeurs.statut === "payee"), false);
   } finally {
+    mellow.retablir();
+  }
+});
+
+// ---- 05/12 : deux profils de la même personne payés sur un seul compte Mellow (mellow_paie_regroupee) ----
+
+Deno.test("lirePosteurs : un 2e profil regroupé lit le compte Mellow du profil qui le paie", async () => {
+  const { client } = fauxClient({
+    mellow_paie_regroupee: [{ poster_id: "p2", payeur_id: "p1" }],
+    mellow_posteurs: [pret("p1", { freelancer_id: 11 }), pret("p2", { freelancer_id: 22, inscrit: false, pret: false }), pret("p3", { freelancer_id: 33 })],
+  });
+  const m = await lirePosteurs(client, ["p1", "p2", "p3", "p2"]);
+  assertEquals([m.get("p1")?.freelancer_id, m.get("p2")?.freelancer_id, m.get("p3")?.freelancer_id], [11, 11, 33]);
+  // Le compte lu pour p2 est celui de p1 (c'est lui qu'on met à jour).
+  assertEquals(m.get("p2")?.poster_id, "p1");
+  // Payeur sans compte Mellow : le 2e profil n'a pas de compte (jamais celui du 2e profil à la place).
+  const { client: c2 } = fauxClient({ mellow_paie_regroupee: [{ poster_id: "p2", payeur_id: "p9" }], mellow_posteurs: [pret("p2")] });
+  assertEquals((await lirePosteurs(c2, ["p2"])).has("p2"), false);
+});
+
+Deno.test("payerLignes : 2e profil regroupé → une tâche à son nom, payée au freelance du payeur", async () => {
+  const mellow = fauxMellow([]);
+  const corps: Record<string, unknown>[] = [];
+  const avant = globalThis.fetch;
+  globalThis.fetch = ((url: string | URL, init?: RequestInit) => {
+    if (String(url).endsWith("/customer/tasks") && init?.method === "POST") corps.push(JSON.parse(String(init.body)));
+    return avant(url, init);
+  }) as typeof fetch;
+  try {
+    const { client, maj } = fauxClient({
+      mellow_paie_regroupee: [{ poster_id: "p2", payeur_id: "p1" }],
+      mellow_posteurs: [pret("p1", { freelancer_id: 11 }), pret("p2", { freelancer_id: 22, inscrit: false, pret: false })],
+      paie_semaines: [],
+    });
+    const l2 = ligne({ id: "t2", poster_id: "p2", cle: "semaine:2026-11-30:p2", semaine: "2026-11-30" });
+    const apercu = await payerLignes(client, coffrePlein, [l2], { serviceId: 1, executer: false });
+    assertEquals([apercu.details[0]?.etat, apercu.details[0]?.compte_mellow_de, apercu.total], ["apercu", "p1", 20]);
+    const res = await payerLignes(client, coffrePlein, [l2], { serviceId: 1, executer: true, budget: 100 });
+    assertEquals([res.payees, res.erreurs], [1, 0]);
+    assertEquals(corps.map((c) => c.workerId), [11]);
+    // La ligne payée reste celle du 2e profil ; le suivi Mellow mis à jour est celui du payeur.
+    assertEquals(maj.filter((m) => m.table === "mellow_taches" && m.valeurs.statut === "payee").map((m) => m.id), ["t2"]);
+    assertEquals([...new Set(maj.filter((m) => m.table === "mellow_posteurs").map((m) => m.id))], ["p1"]);
+  } finally {
+    globalThis.fetch = avant;
     mellow.retablir();
   }
 });

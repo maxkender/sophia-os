@@ -1,0 +1,148 @@
+{
+ "id": "fa-095",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7709888959651859734",
+  "vues": 17400
+ },
+ "titre": {
+  "en": "10/10 Brain Skills You Can Learn This Month"
+ },
+ "legendes": {
+  "en": "10/10 Brain Skills You Can Learn This Month #selfmastery #learnontiktok #brain"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta B, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Brain Skills », 17,4 k vues, 19/11 ; « This Week » devient « This Month » pour ne pas doubler fa-088 du même jour), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "BRAIN SKILLS",
+     "YOU CAN LEARN",
+     [
+      {
+       "t": "THIS MONTH",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CALCULATE ANY",
+     "DAY AND DATE"
+    ],
+    "video": {
+     "id": "714LTMNJy5M",
+     "titre": "How to Figure Out the Day of the Week For Any Date Ever",
+     "chaine": "Be Smart",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/vZZ2-IB7QjYxt-VQPzQyMVqxBQZVWaL-hYu1WsZLsMCtqH0ECwhCWfeMmMP-kPiQsNgES2nglA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPEED",
+     "READING"
+    ],
+    "video": {
+     "id": "NdKcDPBQ-Lw",
+     "titre": "How Fast Can You Read? - Speed Reading Challenge",
+     "chaine": "Neurobuff",
+     "vues": "6.2M views",
+     "date": "1 year ago",
+     "duree": "2:46",
+     "avatar": "https://yt3.ggpht.com/X97fv27dRkcwDbgeo7yTfgI7uxgTXg71kx47x_mHxXY-0NF_rIzzj3ayDViKAAV0A-dJNvWdU7c=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "TRAIN YOUR BRAIN",
+     "IN 5 MINUTES"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CHUNKING"
+    ],
+    "video": {
+     "id": "SaALUGpjPsY",
+     "titre": "Fluency in 5 minutes a day (with the chunking method)",
+     "chaine": "English Speaking Success",
+     "vues": "1.2M views",
+     "date": "11 months ago",
+     "duree": "12:39",
+     "avatar": "https://yt3.ggpht.com/1DwJByOfDzMa4k8tDjisyyThZj8nwvtj2rW4xetFpcxmPGqMiO9XZdVwj6LaXfT1GHZxgSe4U4Y=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MEMORY",
+     "PALACE"
+    ],
+    "video": {
+     "id": "PIbz_gKw0XY",
+     "titre": "Mind Palace (Simple Guide) - 5 Steps to Remember Things With a Memory Palace",
+     "chaine": "Practical Psychology",
+     "vues": "622K views",
+     "date": "7 years ago",
+     "duree": "10:02",
+     "avatar": "https://yt3.ggpht.com/C-POj_q22w8Zux8FCpDUq_RhP9ct0cyAj4r-nfuNgALqSAWdImYv0qCzG6uOmYwSF5UKQ72_aNg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FEYNMAN",
+     "TECHNIQUE"
+    ],
+    "video": {
+     "id": "tkm0TNFzIeg",
+     "titre": "The Feynman Technique",
+     "chaine": "Sprouts",
+     "vues": "7.7M views",
+     "date": "11 years ago",
+     "duree": "2:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

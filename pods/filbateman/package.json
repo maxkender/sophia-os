@@ -1,0 +1,25 @@
+{
+  "name": "pod-filbateman",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 61 — remakes en MODE TEXTE d'après @filbateman (journal « Day N » d'un étudiant de 19 ans) pour Calyra : SES photos nettoyées sans IA (son texte jaune effacé), des photos de la banque à la place de ses célébrités et de ses photos abîmées, une slide « Tracked my macros! » au milieu sur un plat de la banque (slide_app), le texte en anglais à part ; l'OS traduit dans toutes les langues, le créateur pose le texte et l'OS écrit la phrase Calyra honnête.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "banque": "NODE_USE_ENV_PROXY=1 node atelier/cli-banque.ts",
+    "deposer": "NODE_USE_ENV_PROXY=1 node atelier/cli-deposer.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

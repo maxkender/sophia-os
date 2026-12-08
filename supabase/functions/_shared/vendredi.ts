@@ -18,8 +18,8 @@
  *      posteur Upwork sans contrat relié.
  *   g. Pas rentable (Max, 08/12) : un compte de 3 semaines ou plus qui, sur 28 jours, rapporte moins que ce qu'il
  *      coûte (vues par semaine × revenu pour 1 000 vues de sa langue, contre le tarif de sa zone) et n'a fait aucun
- *      post au-dessus du seuil viral de son pays : premier compte du posteur (jamais recréé) → Recréer ; déjà recréé
- *      une fois → Kill & pay. Proposé, jamais exécuté sans la décision de Max. Un vrai shadowban reste au a (kill direct).
+ *      post au-dessus du seuil viral de son pays : compte jamais recréé → Recréer ; compte déjà né d'une recréation
+ *      → Kill & pay (une recréation par compte : chaque compte d'un double a la sienne). Proposé, jamais exécuté sans la décision de Max. Un vrai shadowban reste au a (kill direct).
  */
 
 export type Decision = "kill_pay" | "kill_np" | "recreate" | "keep";
@@ -64,6 +64,8 @@ export interface EntreeVendredi {
   semaines_postees: number;
   semaines_payees: number;
   recreations: number;
+  /** 08/12 (Max, « pareil pour les doubles ») : ce compte est-il lui-même un compte recréé ? Absent : ancien cache. */
+  compte_recree?: boolean | null;
   contestations: number;
   contestations_ouvertes: number;
   support_ouvert: boolean;
@@ -167,6 +169,15 @@ const fmt = (n: number) => Math.round(n).toLocaleString("fr-FR").replace(/\u202f
  * La raison du kill pour rentabilité, ou null si le compte se paie, est trop jeune, a fait un viral, ou si un chiffre
  * manque (jamais de kill sur une donnée absente).
  */
+/**
+ * 08/12 (Max, « pareil pour les doubles ») : une recréation par compte, plus une par posteur. Un compte est « déjà
+ * recréé » s'il est lui-même né d'une recréation ; l'autre compte d'un double garde droit à la sienne. Sans le champ
+ * (ancien cache), on garde la règle d'avant : le posteur a déjà eu une recréation.
+ */
+export function dejaRecree(e: Pick<EntreeVendredi, "recreations" | "compte_recree">): boolean {
+  return typeof e.compte_recree === "boolean" ? e.compte_recree : e.recreations > 0;
+}
+
 export function pasRentable(
   e: Pick<EntreeVendredi, "application_id" | "debut" | "tarif" | "seuil_viral" | "metriques" | "max28" | "langue">,
   r: Rentabilite,
@@ -372,7 +383,7 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
       };
     }
     if (estFidele(e, s) && chuteRecente(e, s.shadowban_vues, lundi)) {
-      if (e.recreations === 0) {
+      if (!dejaRecree(e)) {
         return { categorie: "shadowban", decision: "recreate", raison: `Shadowban récent (4 derniers posts : ${vues} vues) chez un posteur fidèle : nouveau compte`, drapeaux };
       }
       drapeaux.push("deja_recree");
@@ -381,7 +392,7 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
     return {
       categorie: "shadowban",
       decision: k.decision,
-      raison: `Shadowban : 4 derniers posts sous ${s.shadowban_vues} vues (${vues})${e.recreations > 0 ? " · déjà recréé une fois" : ""}`,
+      raison: `Shadowban : 4 derniers posts sous ${s.shadowban_vues} vues (${vues})${dejaRecree(e) ? " · compte déjà recréé une fois" : ""}`,
       drapeaux: [...drapeaux, ...k.drapeaux],
     };
   }
@@ -443,9 +454,9 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
   // compte qui est en dessous du seuil, là on va vraiment le kill ». Jamais exécuté sans Max.
   const cher = pasRentable(e, rentab, lundi);
   if (cher) {
-    return e.recreations === 0
-      ? { categorie: "rentabilite", decision: "recreate", raison: `${cher} · premier compte : on le recrée`, drapeaux: [...drapeaux, "rentabilite"] }
-      : { categorie: "rentabilite", decision: "kill_pay", raison: `${cher} · déjà recréé une fois : kill`, drapeaux: [...drapeaux, "rentabilite", "deja_recree"] };
+    return !dejaRecree(e)
+      ? { categorie: "rentabilite", decision: "recreate", raison: `${cher} · compte jamais recréé : on le recrée`, drapeaux: [...drapeaux, "rentabilite"] }
+      : { categorie: "rentabilite", decision: "kill_pay", raison: `${cher} · compte déjà recréé une fois : kill`, drapeaux: [...drapeaux, "rentabilite", "deja_recree"] };
   }
 
   // d. Ventre mou : globalement faible, même avec quelques bons posts. Sans décision de Max, il reste.
@@ -469,6 +480,7 @@ export function historique(e: EntreeVendredi) {
     semaines_postees: e.semaines_postees,
     semaines_payees: e.semaines_payees,
     recreations: e.recreations,
+    compte_recree: e.compte_recree ?? null,
     contestations: e.contestations,
     contestations_ouvertes: e.contestations_ouvertes,
     support_ouvert: e.support_ouvert,

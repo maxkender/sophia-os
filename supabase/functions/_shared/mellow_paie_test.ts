@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 import {
-  controleSolde, corpsTache, dateMellow, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
+  controleSolde, corpsTache, dateMellow, filtrerAuto, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
   type PosteurMellow, rapprocher, SOURCE_DEJA_PAYEE, sourceDejaPayee, trierLignes,
 } from "./mellow_paie.ts";
 
@@ -469,4 +469,17 @@ Deno.test("rapprocher : payées des deux côtés, inconnues, absentes ; bloquant
   // Payée chez nous, pas chez Mellow : bloquant aussi.
   assertEquals(rapprocher([{ uuid: "a", state: 2 }], [nos[0]]).bloquants, 1);
   assertEquals(rapprocher([{ uuid: "a", state: 5, datePaid: "x" }], [nos[0]]).bloquants, 0);
+});
+
+Deno.test("filtrerAuto : seules les lignes lancées par Max ; un bonus pas validé attend le clic", () => {
+  const lignes = [
+    { cle: "semaine:a", bonus_ids: null },
+    { cle: "semaine:b", bonus_ids: null },
+    { cle: "bonus:1", bonus_ids: ["1"] },
+    { cle: "bonus:2", bonus_ids: ["2"] },
+    { cle: "bonus:3", bonus_ids: ["3", "4"] },
+  ];
+  const lancees = new Set(["semaine:a", "bonus:1", "bonus:2", "bonus:3"]);
+  assertEquals(filtrerAuto(lignes, lancees, new Set(["1", "3"])).map((l) => l.cle), ["semaine:a", "bonus:1"]);
+  assertEquals(filtrerAuto(lignes, new Set(), new Set(["1", "2", "3", "4"])), []);
 });

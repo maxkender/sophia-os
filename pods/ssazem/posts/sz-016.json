@@ -10,13 +10,21 @@
   "en": "give yourself permission to become somebody new.",
   "sr": "dozvoli sebi da postaneš neko nov.",
   "el": "δώσε στον εαυτό σου την άδεια να γίνεις κάποιος καινούριος.",
-  "it": "datti il permesso di diventare qualcuno di nuovo."
+  "it": "datti il permesso di diventare qualcuno di nuovo.",
+  "de": "gib dir die erlaubnis, jemand neues zu werden.",
+  "hu": "adj magadnak engedélyt, hogy valaki más légy.",
+  "tr": "yeni biri olmana izin ver.",
+  "ro": "dă-ți voie să devii altcineva."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-chat-orange.jpg": "https://www.pinterest.com/pin/e1_AfqPShx1J7By4NzBQ00orSxcwSlsdNkXeERWXbaBtW0aIlvPf_Vt/",
   "images/pinterest/pin-barque-montagne.jpg": "https://www.pinterest.com/pin/e1_AfqPShz64HikyBcjdPWs7Sc60igjXLp2p63KUqopq-_ufheNgh-Q-Q/"
  },
- "notes": "Remake de son post du 24/08 « give yourself permission to become somebody new. » (33,9 k vues ; son autre gabarit, non carré, carrés de couleur sur les visages) : ses phrases 1, 3, 4 et 5, dans sa mise en page carrée habituelle. Ses photos (un acteur, un motard, des inconnus) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 2 (« got some bad news twin… ») : cta A. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage.",
+ "notes": "Remake de son post du 24/08 « give yourself permission to become somebody new. » (33,9 k vues ; son autre gabarit, non carré, carrés de couleur sur les visages) : ses phrases 1, 3, 4 et 5, dans sa mise en page carrée habituelle. Ses photos (un acteur, un motard, des inconnus) écartées : photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 2 (« got some bad news twin… ») : cta A. Livré d'abord en en, sr, el, it (demande d'Adrien du 04/12) ; de, hu, tr, ro en rattrapage. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "datti il\npermesso",
     "droite": "di diventare\nqualcuno di nuovo."
+   },
+   "de": {
+    "gauche": "gib dir die\nerlaubnis,",
+    "droite": "jemand neues\nzu werden."
+   },
+   "hu": {
+    "gauche": "adj magadnak\nengedélyt,",
+    "droite": "hogy valaki\nmás légy."
+   },
+   "tr": {
+    "gauche": "yeni biri\nolmana",
+    "droite": "izin ver."
+   },
+   "ro": {
+    "gauche": "dă-ți\nvoie",
+    "droite": "să devii\naltcineva."
    }
   },
   {
@@ -81,6 +105,22 @@
    "it": {
     "gauche": "nessuna vendetta,\nperché finalmente amo\nla vita",
     "droite": "che sto costruendo\nper me."
+   },
+   "de": {
+    "gauche": "keine rache,\nweil ich das leben\nendlich mag,",
+    "droite": "das ich mir\naufbaue."
+   },
+   "hu": {
+    "gauche": "semmi bosszú,\nmert végre szeretem\naz életet,",
+    "droite": "amit\nmagamnak építek."
+   },
+   "tr": {
+    "gauche": "intikam yok,\nçünkü sonunda\nkendime kurduğum",
+    "droite": "hayatı\nseviyorum."
+   },
+   "ro": {
+    "gauche": "nicio răzbunare,\npentru că în sfârșit\nîmi place viața",
+    "droite": "pe care mi-o\nconstruiesc."
    }
   },
   {
@@ -107,6 +147,22 @@
    "it": {
     "gauche": "una lezione\nal giorno\nsu Sophia,",
     "droite": "è così che sto\nmigliorando."
+   },
+   "de": {
+    "gauche": "jeden tag eine\nkleine lektion\nauf Sophia,",
+    "droite": "so werde ich\nbesser."
+   },
+   "hu": {
+    "gauche": "napi egy kis lecke\na Sophia\nalkalmazásban,",
+    "droite": "így leszek\negyre jobb."
+   },
+   "tr": {
+    "gauche": "Sophia'da\ngünde bir\nküçük ders,",
+    "droite": "böyle daha iyi\nbiri oluyorum."
+   },
+   "ro": {
+    "gauche": "o lecție mică\npe zi pe Sophia,",
+    "droite": "așa devin\nmai bun."
    }
   },
   {
@@ -133,6 +189,22 @@
    "it": {
     "gauche": "più ti piaci,",
     "droite": "meno avrai bisogno\ndi piacere agli altri."
+   },
+   "de": {
+    "gauche": "je mehr du\ndich magst,",
+    "droite": "desto weniger brauchst\ndu, dass andere\ndich mögen."
+   },
+   "hu": {
+    "gauche": "minél jobban\nszereted magad,",
+    "droite": "annál kevésbé kell,\nhogy mások\nszeressenek."
+   },
+   "tr": {
+    "gauche": "kendini ne kadar\nseversen,",
+    "droite": "başkalarının seni\nsevmesine o kadar\naz ihtiyaç duyarsın."
+   },
+   "ro": {
+    "gauche": "cu cât te placi\nmai mult,",
+    "droite": "cu atât ai nevoie\nmai puțin să te\nplacă alții."
    }
   },
   {
@@ -159,6 +231,22 @@
    "it": {
     "gauche": "accetta ciò che\nnon puoi cambiare,",
     "droite": "e cambia ciò\nche puoi."
+   },
+   "de": {
+    "gauche": "akzeptier, was du\nnicht ändern kannst,",
+    "droite": "und ändere, was\ndu kannst."
+   },
+   "hu": {
+    "gauche": "fogadd el, amin\nnem változtathatsz,",
+    "droite": "és változtass azon,\namin tudsz."
+   },
+   "tr": {
+    "gauche": "değiştiremediğini\nkabul et,",
+    "droite": "değiştirebileceğini\ndeğiştir."
+   },
+   "ro": {
+    "gauche": "acceptă ce nu\npoți schimba,",
+    "droite": "și schimbă ce\npoți."
    }
   }
  ]

@@ -31,6 +31,9 @@ rien :
   ne lis pas la mémoire, tu réponds « Rien à prendre. » en une ligne et tu
   t'arrêtes.
 
+`eclaireur-1` seulement : à ton premier réveil du jour, avant tout le reste, tu
+fais la piste Twitter (voir « La piste Twitter (X) » plus bas).
+
 Le bouton « Lancer une recherche libre » de la Bible met dans la file un sujet
 nommé « Recherche libre » : celui qui le prend cherche librement dans son
 couloir, avec le budget et les cartes de ce sujet (et son `sujet_id` sur le
@@ -431,6 +434,67 @@ select public.sources_sujet_rendre('l''id du sujet', 'Le compte rendu, en quelqu
 Un sujet se rend toujours, même sans carte (« rien de bon : voilà pourquoi »),
 même si Apify ou la base t'ont arrêté en route : un sujet qui reste « en cours »
 bloque ta prochaine routine dessus.
+
+## La piste Twitter (X)
+
+**En attente d'un changement de base** : la valeur `twitter` de `sorte` (journal)
+et de `piste` (cartes) n'existe pas encore. Tant qu'elle n'est pas ajoutée, le
+journal X s'écrit avec `sorte = 'recherche'`, `piste = 'exploration'` et une
+`requete` qui commence par `x: `, et les cartes avec `piste = 'exploration'`.
+
+**Qui et quand** : `eclaireur-1` seul, une fois par jour, à son premier réveil,
+avant tout le reste (sujet ou recherche libre ensuite, dans le même passage).
+1 $ au plus par jour, 30 $ par mois pour X. Le total du mois est la somme des
+`cout_usd` des lignes X de `sources_recherches` :
+
+```sql
+select coalesce(sum(cout_usd), 0) as x_mois,
+       coalesce(sum(cout_usd) filter (where jour = current_date), 0) as x_jour
+  from public.sources_recherches
+ where (sorte = 'twitter' or requete like 'x: %')
+   and jour >= date_trunc('month', current_date)::date;
+```
+
+`--reste` = le plus petit de : 1 $ − `x_jour`, 30 $ − `x_mois`, et le reste du
+budget du jour. S'il est sous 0,05 $, pas de X aujourd'hui. La ligne X compte
+dans ta dépense libre du budget : elle ne vaut pas recherche libre faite (c'est
+`chercher` qui la fait).
+
+**Comptes suivis** : @meetshukla_ et ceux qu'il cite sur le sujet, plus les
+fondateurs d'applis qui parlent de slideshows TikTok. La liste grandit : la
+ligne `AUTEURS` de l'outil donne les comptes cités dans les tweets utiles ;
+propose les bons dans le compte rendu, Max ou Adrien les ajoutent ici.
+Aujourd'hui : `@meetshukla_`.
+
+**Recherches** : « tiktok slideshow », « slideshow hooks », « viral slideshow
+app », « organic tiktok app growth ».
+
+```bash
+python3 -I eclaireur/outils/apify.py x --reste 0.80 --depuis 2 --planche \
+  "tiktok slideshow" "slideshow hooks" "viral slideshow app" "organic tiktok app growth" @meetshukla_
+```
+
+L'outil (acteur kaitoeasyapi, 0,0001 $ le tweet : environ 0,02 $ pour ces cinq
+requêtes à 40 tweets) rend les tweets utiles (un lien TikTok, un lien Google
+Sheets ou des images), puis `PSEUDOS` (comptes TikTok des liens), `SHEETS`,
+`AUTEURS` et la ligne `JOURNAL`. Écris le journal tout de suite, comme pour une
+recherche (`posts` = tweets, `slideshows` = 0).
+
+Ce qui compte, ce sont les **comptes TikTok**, pas les tweets. Mesuré le 08/12
+sur 7 jours : 164 tweets, 36 utiles, aucun lien TikTok ni Sheets. Les pseudos
+sont écrits dans le texte (« 1) heyloganr 2) testo . cat ») ou sur les captures
+(tableaux de comptes, de hooks) : lis le texte, puis la planche
+(`--planche`, ou `xplanche` après coup), et relève les pseudos que tu lis. Un
+pseudo lu sur une capture n'existe qu'une fois vu dans une réponse Apify : c'est
+`profils` qui le confirme. Les images viennent de pbs.twimg.com : si la planche
+dit « non chargée », l'hôte n'est pas ouvert dans ta session, travaille sur le
+texte et dis-le dans le compte rendu. Un lien court vm.tiktok.com qui ne se
+déplie pas (`LIENS_COURTS`) est noté tel quel dans le compte rendu.
+
+Puis les étapes habituelles 3 à 6 : retrait des comptes connus, `profils`,
+`planche`, cartes avec `piste = 'twitter'` (`'exploration'` en attendant) et
+`requete` = l'adresse du tweet où tu as trouvé le compte. Une Google Sheet
+publique se lit comme une capture : ses pseudos passent par les mêmes étapes.
 
 ## Ce qui a été mesuré
 

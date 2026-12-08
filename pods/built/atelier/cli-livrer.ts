@@ -109,6 +109,8 @@ const corps = {
   musique_titre: post.musique.titre,
   textes,
   decks,
+  // Remake d'un post prouvé du compte modèle (0986, la règle du 6/12) : son lien, pris dans « Posts prouvés à refaire » de npm run boite.
+  ...((post as { remake_de?: string }).remake_de ? { remake_de: (post as { remake_de?: string }).remake_de } : {}),
   // BLEO (pods/ROUTINE.md §5) : jugé au guichet sur la boîte du label ; refusé avec un code sinon.
   ...(post.type_bleo ? { type_bleo: post.type_bleo, ...(post.parent_contenu_id ? { parent_contenu_id: post.parent_contenu_id } : {}) } : {}),
 };

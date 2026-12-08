@@ -15,7 +15,8 @@
   "nl": "5 wetenschappelijke feiten die je brein breken",
   "pt-BR": "5 fatos da ciência que bugam seu cérebro",
   "sv": "5 vetenskapliga fakta som får hjärnan att krascha",
-  "tr": "beynini yakacak 5 bilim gerçeği"
+  "tr": "beynini yakacak 5 bilim gerçeği",
+  "sr": "5 naučnih činjenica koje ti stvarno lome mozak"
  },
  "legendes": {
   "en": "#science #physics #math #smarttok",
@@ -25,7 +26,8 @@
   "nl": "#wetenschap #natuurkunde #wiskunde #weetjes",
   "pt-BR": "#ciência #física #matemática #curiosidades",
   "sv": "#vetenskap #fysik #matte #kunskap",
-  "tr": "#bilim #fizik #matematik #bilgi"
+  "tr": "#bilim #fizik #matematik #bilgi",
+  "sr": "#nauka #fizika #matematika #zanimljivosti"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -74,6 +76,11 @@
     "titre": "beynini yakacak 5 bilim gerçeği",
     "image": "images/cerveau-35.jpg",
     "legende": "(araştır)"
+   },
+   "sr": {
+    "titre": "5 naučnih činjenica koje ti stvarno lome mozak",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(proveri ih)"
    }
   },
   {
@@ -125,6 +132,12 @@
     "difficulte": "26/50",
     "texte": "olası satranç oyunlarının sayısı gözlemlenebilir evrendeki atomlardan fazla. claude shannon 1'in yanında 120 sıfır tahmin etti, atomlar ise yaklaşık 1'in yanında 80 sıfır",
     "image": "images/echecs-nuit.jpg"
+   },
+   "sr": {
+    "titre": "Više partija šaha nego atoma",
+    "difficulte": "26/50",
+    "texte": "postoji više mogućih partija šaha nego atoma u vidljivom svemiru. klod šenon je procenio jedinicu sa 120 nula, naspram otprilike jedinice sa 80 nula za atome",
+    "image": "images/echecs-nuit.jpg"
    }
   },
   {
@@ -175,6 +188,12 @@
     "titre": "Doğum günü paradoksu",
     "difficulte": "30/50",
     "texte": "bir odada 23 kişi varsa, ikisinin aynı gün doğmuş olma ihtimali %50'nin üstünde. 70 kişide %99,9",
+    "image": "images/gateau-bougies.jpg"
+   },
+   "sr": {
+    "titre": "Paradoks rođendana",
+    "difficulte": "30/50",
+    "texte": "stavi 23 osobe u sobu i šansa da dve imaju isti rođendan je veća od 50 %. sa 70 osoba je 99,9 %",
     "image": "images/gateau-bougies.jpg"
    }
   },
@@ -228,6 +247,12 @@
     "difficulte": "4/50",
     "texte": "ekranı kaydırmak yerine açtığım şey: bir ders, bir quiz, bitti. bilim sonunda oturacak şekilde anlatılmış",
     "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "difficulte": "4/50",
+    "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. nauka objašnjena tako da konačno klikne",
+    "telephone": "accueil"
    }
   },
   {
@@ -278,6 +303,12 @@
     "titre": "0,999… = 1",
     "difficulte": "36/50",
     "texte": "sonsuza kadar dokuzlarla devam eden 0,999… tam olarak 1'e eşit. neredeyse değil: eşit. iki farklı sayının arasında hep bir sayı vardır. burada yok",
+    "image": "images/escalier-spirale.jpg"
+   },
+   "sr": {
+    "titre": "0,999… = 1",
+    "difficulte": "36/50",
+    "texte": "0,999… sa beskonačno devetki je tačno jednako 1. ne skoro: jednako. između dva različita broja uvek postoji treći. ovde ne postoji",
     "image": "images/escalier-spirale.jpg"
    }
   },
@@ -330,6 +361,12 @@
     "difficulte": "40/50",
     "texte": "bir atom stadyum büyüklüğünde olsaydı, çekirdeği orta noktada duran bir bilye olurdu. geri kalanı neredeyse tamamen boşluk",
     "image": "images/stade-nuit.jpg"
+   },
+   "sr": {
+    "titre": "Atomi su skoro prazni",
+    "difficulte": "40/50",
+    "texte": "da je atom veličine stadiona, njegovo jezgro bi bilo kliker na centru terena. sve ostalo je skoro potpuno prazan prostor",
+    "image": "images/stade-nuit.jpg"
    }
   },
   {
@@ -380,6 +417,12 @@
     "titre": "Kuantum tünelleme",
     "difficulte": "46/50",
     "texte": "parçacıklar bazen aşamamaları gereken engellerin içinden geçer. güneş buna muhtaç: tünelleme olmasa çekirdeği füzyon için fazla soğuk kalırdı",
+    "image": "images/soleil-surface.jpg"
+   },
+   "sr": {
+    "titre": "Kvantno tunelovanje",
+    "difficulte": "46/50",
+    "texte": "čestice ponekad prođu kroz prepreke koje ne bi smele da pređu. sunce zavisi od toga: bez tunelovanja, njegovo jezgro bi bilo previše hladno za fuziju",
     "image": "images/soleil-surface.jpg"
    }
   }

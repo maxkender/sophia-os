@@ -1,0 +1,399 @@
+{
+ "id": "ps-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+  "vues": 24700,
+  "publie_le": "2025-11-08",
+  "accroche": "psychology topics to explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology topics to explore when you're bored",
+  "hu": "pszichológiai témák, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološke teme za istraživanje kad ti je dosadno",
+  "it": "argomenti di psicologia da esplorare quando ti annoi",
+  "ro": "subiecte de psihologie de explorat când te plictisești",
+  "pt-BR": "temas de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfedecek psikoloji konuları"
+ },
+ "legendes": {
+  "en": "which one surprised you?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik lepett meg?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "koji te je iznenadio?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale ti ha sorpreso?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "care te-a surprins?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "qual deles te surpreendeu?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "hangisi seni şaşırttı?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Echo Sax No.9 (sa musique du 8/11/2025)",
+  "url": "https://www.tiktok.com/music/echo-sax-no-9-7519915405457360913"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/pluie.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7570296051882593558/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 2
+  },
+  "images/source/7570296051882593558/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 3
+  },
+  "images/source/7570296051882593558/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 4
+  }
+ },
+ "notes": "Remake de son post du 8/11/2025 (24,7 k vues), même format que son tube (« psychology topics to explore when you're bored ») : un remake du compte modèle, sans type_bleo. SANS IA : sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés) et ses trois slides de rue sous la pluie au pixel près (images/source/7570296051882593558), son fond propre `pluie` (fait de ses trois slides) ; l'enseigne Coca-Cola et l'enseigne rouge de la rue floutées. Ses trois points ne sont pas repris (Folie à deux et syndrome de Fregoli : des troubles psychiatriques ; « Call of the Void » : des comportements autodestructeurs) : deux effets sans risque à la place (Peak-End Rule, Paradox of Choice). Slide Sophia en 3e sur 4, comme son post de 4 slides (cta E, le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology topics to explore\nwhen you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai témák, amiket\nfelfedezhetsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološke teme za istraživanje\nkad ti je dosadno"
+   },
+   "it": {
+    "c": "argomenti di psicologia da\nesplorare quando ti annoi"
+   },
+   "ro": {
+    "c": "subiecte de psihologie de\nexplorat când te plictisești"
+   },
+   "pt-BR": {
+    "c": "temas de psicologia para\nexplorar quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında keşfedecek\npsikoloji konuları"
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/2.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      690,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      880,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Peak-End Rule:",
+    "d": "We judge an experience mostly by how it felt at its most intense moment and at its end, not by the whole."
+   },
+   "hu": {
+    "t": "A csúcs–vég szabály:",
+    "d": "Egy élményt főként aszerint ítélünk meg, milyen volt a legintenzívebb pillanatában és a végén, nem az egész alapján."
+   },
+   "sr": {
+    "t": "Pravilo vrhunca i kraja:",
+    "d": "Neko iskustvo procenjujemo uglavnom po tome kako je bilo u najintenzivnijem trenutku i na kraju, a ne u celini."
+   },
+   "it": {
+    "t": "La regola del picco e della fine:",
+    "d": "Giudichiamo un'esperienza soprattutto da come ci siamo sentiti nel momento più intenso e alla fine, non nel suo insieme."
+   },
+   "ro": {
+    "t": "Regula vârfului și a finalului:",
+    "d": "Judecăm o experiență mai ales după cum ne-am simțit în momentul ei cel mai intens și la final, nu după întregul ei."
+   },
+   "pt-BR": {
+    "t": "A regra do pico e do fim:",
+    "d": "Julgamos uma experiência principalmente pelo seu momento mais intenso e pelo seu final, e não pelo todo."
+   },
+   "tr": {
+    "t": "Zirve-Son Kuralı:",
+    "d": "Bir deneyimi bütününe göre değil, çoğunlukla en yoğun anına ve sonuna göre değerlendiririz."
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/3.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      500,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      690,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      880,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "My ten-minute habit:",
+    "d": "Short lessons in the Sophia app, written by teachers (history, philosophy, science), with a quiz after each one."
+   },
+   "hu": {
+    "t": "A napi tízperces szokásom:",
+    "d": "Rövid leckék a Sophia alkalmazásban, amelyeket tanárok írtak (történelem, filozófia, tudomány), minden lecke után egy kvízzel."
+   },
+   "sr": {
+    "t": "Moja navika od deset minuta:",
+    "d": "Kratke lekcije u aplikaciji Sophia koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+   },
+   "it": {
+    "t": "La mia abitudine da dieci minuti:",
+    "d": "Brevi lezioni nell'app Sophia, scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+   },
+   "ro": {
+    "t": "Obiceiul meu de zece minute:",
+    "d": "Lecții scurte în aplicația Sophia, scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+   },
+   "pt-BR": {
+    "t": "Meu hábito de dez minutos:",
+    "d": "Aulas curtas no app Sophia, escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+   },
+   "tr": {
+    "t": "On dakikalık alışkanlığım:",
+    "d": "Sophia uygulamasında öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+   }
+  },
+  {
+   "image": "images/source/7570296051882593558/4.jpg",
+   "fond": "images/fond/pluie.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      680,
+      880,
+      700
+     ]
+    },
+    {
+     "id": "coca",
+     "type": "flou",
+     "box": [
+      880,
+      700,
+      200,
+      120
+     ]
+    },
+    {
+     "id": "enseigne2",
+     "type": "flou",
+     "box": [
+      600,
+      660,
+      150,
+      120
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      690,
+      840,
+      170
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      880,
+      840,
+      420
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Paradox of Choice:",
+    "d": "Having too many options can make it harder to decide and leave us less satisfied with what we choose."
+   },
+   "hu": {
+    "t": "A választás paradoxona:",
+    "d": "A túl sok lehetőség megnehezítheti a döntést, és kevésbé leszünk elégedettek azzal, amit választunk."
+   },
+   "sr": {
+    "t": "Paradoks izbora:",
+    "d": "Previše opcija može da oteža odluku i učini nas manje zadovoljnim onim što izaberemo."
+   },
+   "it": {
+    "t": "Il paradosso della scelta:",
+    "d": "Avere troppe opzioni può rendere più difficile decidere e lasciarci meno soddisfatti di ciò che scegliamo."
+   },
+   "ro": {
+    "t": "Paradoxul alegerii:",
+    "d": "Prea multe opțiuni pot face decizia mai grea și ne pot lăsa mai puțin mulțumiți de ce alegem."
+   },
+   "pt-BR": {
+    "t": "O paradoxo da escolha:",
+    "d": "Ter opções demais pode dificultar a decisão e deixar a gente menos satisfeito com o que escolhe."
+   },
+   "tr": {
+    "t": "Seçim Paradoksu:",
+    "d": "Çok fazla seçenek olması karar vermeyi zorlaştırabilir ve seçtiğimizden daha az memnun kalmamıza yol açabilir."
+   }
+  }
+ ]
+}

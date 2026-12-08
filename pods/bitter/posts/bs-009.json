@@ -1,0 +1,475 @@
+{
+ "id": "bs-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7471110828150934830",
+  "vues": 322500,
+  "publie_le": "2025-02-14",
+  "accroche": "passion project ideas for high schoolers"
+ },
+ "titre": {
+  "en": "passion project ideas for high schoolers",
+  "hu": "szenvedélyprojekt-ötletek középiskolásoknak",
+  "sr": "ideje za lične projekte za srednjoškolce",
+  "it": "idee di progetti personali per studenti delle superiori",
+  "pt-BR": "ideias de projetos pessoais pra quem tá no ensino médio",
+  "ro": "idei de proiecte personale pentru liceeni",
+  "tr": "liseliler için tutku projesi fikirleri"
+ },
+ "legendes": {
+  "en": "for the ones who want to do something real 🍎\n\n#passionproject #highschool #studytok #academicweapon #niche",
+  "hu": "azoknak, akik valami igazit akarnak csinálni 🍎\n\n#szenvedélyprojekt #középiskola #tanulás #gimi #ötletek",
+  "sr": "za one koji žele da urade nešto pravo 🍎\n\n#licniprojekat #srednjaskola #ucenje #studytok #ideje",
+  "it": "per chi vuole fare qualcosa di vero 🍎\n\n#progettopersonale #superiori #studytok #studio #idee",
+  "pt-BR": "pra quem quer fazer algo de verdade 🍎\n\n#projetopessoal #ensinomedio #studytok #estudos #ideias",
+  "ro": "pentru cei care vor să facă ceva adevărat 🍎\n\n#proiectpersonal #liceu #studytok #invatare #idei",
+  "tr": "gerçek bir şey yapmak isteyenler için 🍎\n\n#tutkuprojesi #lise #studytok #ders #fikirler"
+ },
+ "musique": {
+  "titre": "peaches and vcrs by dj d0mcab (le son de son post)",
+  "url": "https://www.tiktok.com/music/peaches-and-vcrs-7467402515227675438"
+ },
+ "notes": "Preuve : son post « passion project ideas for high schoolers » (322,5 k vues, 20,8 k enregistrements, 14/02/2025), le 1er de la liste « Posts prouvés à refaire » (règle du 6/12). Remake SANS IA : ses 4 slides au pixel près (images/siennes/7471110828150934830), ses textes effacés et réécrits en Archivo Narrow dans les 7 langues du palier 1, son titre brun de couverture gardé ; ses photos génériques (pommes, chats, pains, tartelette, melonpan) gardées. « create insta account » devient « create an account ». Ses personnages sous licence remplacés par des netsuke du Met : Korilakkuma (couverture) par un chiot, son poisson rouge par un tanuki, sa figurine Sylvanian Families par un tanuki dans une feuille de lotus ; sa rangée d'émoticônes bleues effacée. Elle n'a pas de slide d'appli : la slide Sophia est un point AJOUTÉ en 4e (« a one-lesson-a-day challenge »), sur le fond blanc de la 6e slide de son post politique sur les droits de douane (qui ne se refait pas), tout effacé : la phrase vraie (de courtes leçons écrites par des profs, un quiz après chacune, dix minutes par jour) et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7471110828150934830/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7471110828150934830",
+   "slide": 1
+  },
+  "images/siennes/7471110828150934830/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7471110828150934830",
+   "slide": 2
+  },
+  "images/siennes/7471110828150934830/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7471110828150934830",
+   "slide": 3
+  },
+  "images/siennes/7471110828150934830/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7471110828150934830",
+   "slide": 4
+  },
+  "images/siennes/7478522686503783723/6.jpg": {
+   "source": "sa slide (son fond blanc seulement, pour la slide Sophia ; son post politique ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 6
+  },
+  "images/objets/chiot3-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59761,
+   "titre": "Netsuke of puppy, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59761"
+  },
+  "images/objets/tanuki-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59232,
+   "titre": "Netsuke: Tanuki no Hara Tsutsumi, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59232"
+  },
+  "images/objets/tanuki2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59281,
+   "titre": "Tanuki in a Lotus Leaf (netsuke), 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59281"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7471110828150934830/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      99,
+      113,
+      900,
+      240
+     ],
+     "taille": 96,
+     "pas": 1.4,
+     "couleur": "#3A251F"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      230,
+      520,
+      620,
+      420
+     ],
+     "src": "images/objets/chiot3-netsuke.png",
+     "pose": "centre"
+    }
+   ],
+   "en": {
+    "t": "passion project ideas for high schoolers"
+   },
+   "hu": {
+    "t": "szenvedélyprojekt-ötletek középiskolásoknak"
+   },
+   "sr": {
+    "t": "ideje za lične projekte za srednjoškolce"
+   },
+   "it": {
+    "t": "idee di progetti personali per studenti delle superiori"
+   },
+   "pt-BR": {
+    "t": "ideias de projetos pessoais pra quem tá no ensino médio"
+   },
+   "ro": {
+    "t": "idei de proiecte personale pentru liceeni"
+   },
+   "tr": {
+    "t": "liseliler için tutku projesi fikirleri"
+   }
+  },
+  {
+   "image": "images/siennes/7471110828150934830/2.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      105,
+      940,
+      215
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      440,
+      985,
+      640
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      96,
+      108,
+      950,
+      200
+     ],
+     "taille": 88,
+     "pas": 1.26,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      455,
+      650,
+      560
+     ],
+     "taille": 46,
+     "pas": 1.45
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      800,
+      800,
+      260,
+      260
+     ],
+     "src": "images/objets/tanuki-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "neurodivergence awareness program",
+    "n": "grab a group of friends, create meaningful and educational presentations about neurodivergence and how important inclusivity is in learning environments! propose to local middle and elementary schools to present (and create an account to keep a record of the project)."
+   },
+   "hu": {
+    "t": "neurodiverzitás-tudatosító program",
+    "n": "szedj össze pár barátot, és készítsetek tartalmas, tanulságos előadásokat a neurodiverzitásról és arról, mennyire fontos a befogadás a tanulásban! ajánljátok fel a helyi általános iskoláknak, hogy előadjátok (és indítsatok egy fiókot, ahol dokumentáljátok a projektet)."
+   },
+   "sr": {
+    "t": "program podizanja svesti o neurodivergentnosti",
+    "n": "okupi grupu prijatelja i napravite smislene i edukativne prezentacije o neurodivergentnosti i o tome koliko je inkluzija važna u učenju! ponudite lokalnim osnovnim školama da ih održite (i otvorite nalog na kom ćete beležiti projekat)."
+   },
+   "it": {
+    "t": "programma di sensibilizzazione sulla neurodivergenza",
+    "n": "riunisci un gruppo di amici e create presentazioni significative ed educative sulla neurodivergenza e su quanto sia importante l’inclusione nei luoghi di apprendimento! proponetevi alle scuole elementari e medie della zona (e aprite un account per documentare il progetto)."
+   },
+   "pt-BR": {
+    "t": "programa de conscientização sobre neurodivergência",
+    "n": "junte um grupo de amigos e criem apresentações significativas e educativas sobre neurodivergência e sobre a importância da inclusão nos ambientes de aprendizagem! ofereçam pra apresentar em escolas de ensino fundamental da cidade (e criem uma conta pra registrar o projeto)."
+   },
+   "ro": {
+    "t": "program de conștientizare despre neurodivergență",
+    "n": "adună un grup de prieteni și faceți prezentări educative și pline de sens despre neurodivergență și despre cât de importantă e incluziunea în școală! propuneți-le școlilor generale din zonă să le prezentați (și faceți un cont ca să documentați proiectul)."
+   },
+   "tr": {
+    "t": "nöroçeşitlilik farkındalık programı",
+    "n": "bir grup arkadaşını topla ve nöroçeşitlilik ile öğrenme ortamlarında kapsayıcılığın önemi üzerine anlamlı ve öğretici sunumlar hazırlayın! yakınlardaki ilk ve ortaokullara sunum yapmayı teklif edin (ve projeyi kaydetmek için bir hesap açın)."
+   }
+  },
+  {
+   "image": "images/siennes/7471110828150934830/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      900,
+      240
+     ],
+     "taille": 96,
+     "pas": 1.36,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      108,
+      375,
+      660,
+      700
+     ],
+     "taille": 34,
+     "pas": 1.42
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      780,
+      660,
+      260,
+      400
+     ],
+     "src": "images/objets/tanuki2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "messy mock trial competition",
+    "n": "basically a mock trial but the “cases” are less serious and more related to issues at your school (ex. a student complaint against another student, kinda messy). everyone who participates or watches pays an entry fee that all gets donated to a local charity (attendance-based, so spread the word!). host it during lunch, preferably in a conference room, with a dressed up judge (a teacher/sponsor), plaintiffs, defendants, attorneys, etc. also film it and post it on social media!\n~good for schools with lots of drama…~ still a creative way of helping your community!"
+   },
+   "hu": {
+    "t": "kaotikus tárgyalásszimulációs verseny",
+    "n": "lényegében egy tárgyalásszimuláció, csak az „ügyek” kevésbé komolyak, inkább iskolai dolgokról szólnak (pl. egy diák panasza egy másik ellen, kicsit kaotikus). aki részt vesz vagy nézi, belépőt fizet, ami mind egy helyi jótékony szervezethez kerül (a nézőszámon múlik, szóval szóljatok mindenkinek!). tartsátok ebédszünetben, lehetőleg egy tárgyalóteremben, beöltözött bíróval (egy tanár), felperesekkel, alperesekkel, ügyvédekkel stb. vegyétek fel, és tegyétek ki a közösségi médiába!\n~jó azoknak az iskoláknak, ahol sok a dráma…~ és közben kreatívan segítitek a közösséget!"
+   },
+   "sr": {
+    "t": "haotično takmičenje u simulaciji suđenja",
+    "n": "u suštini simulacija suđenja, ali „slučajevi” su manje ozbiljni i više vezani za tvoju školu (npr. žalba jednog učenika na drugog, malo haotično). svi koji učestvuju ili gledaju plaćaju ulaz koji ide u lokalnu humanitarnu organizaciju (zavisi od posete, zato raširite vest!). organizujte ga za vreme velikog odmora, najbolje u sali za sastanke, sa obučenim sudijom (nastavnik), tužiocima, tuženima, advokatima itd. snimite ga i objavite na društvenim mrežama!\n~dobro za škole sa puno drame…~ a i dalje kreativan način da pomognete zajednici!"
+   },
+   "it": {
+    "t": "processo simulato (un po’ caotico)",
+    "n": "in pratica un processo simulato, ma i “casi” sono meno seri e riguardano la tua scuola (es. il reclamo di uno studente contro un altro, un po’ caotico). chi partecipa o guarda paga un ingresso che va tutto in beneficenza (dipende da quanti vengono, quindi spargete la voce!). fatelo durante la pausa pranzo, magari in un’aula riunioni, con un giudice in costume (un prof), querelanti, imputati, avvocati, ecc. riprendete tutto e pubblicatelo sui social!\n~perfetto per le scuole con tanto drama…~ e comunque un modo creativo di aiutare la comunità!"
+   },
+   "pt-BR": {
+    "t": "tribunal simulado meio caótico",
+    "n": "basicamente um tribunal simulado, mas os “casos” são menos sérios e mais ligados à sua escola (ex. a reclamação de um aluno contra outro, meio caótico). todo mundo que participa ou assiste paga uma entrada que vai toda pra uma instituição de caridade local (depende do público, então espalhem!). façam no intervalo do almoço, de preferência numa sala de reunião, com um juiz fantasiado (um professor), autores, réus, advogados etc. gravem e postem nas redes!\n~bom pra escolas com muito drama…~ e ainda é um jeito criativo de ajudar a comunidade!"
+   },
+   "ro": {
+    "t": "concurs de proces simulat (puțin haotic)",
+    "n": "practic un proces simulat, dar „cazurile” sunt mai puțin serioase și țin de școala ta (ex. plângerea unui elev împotriva altuia, puțin haotic). cine participă sau se uită plătește o taxă care merge toată la o organizație caritabilă locală (depinde de câți vin, așa că spuneți tuturor!). organizați-l în pauza de prânz, ideal într-o sală de ședințe, cu un judecător costumat (un profesor), reclamanți, pârâți, avocați etc. filmați-l și postați-l pe rețele!\n~bun pentru școlile cu multă dramă…~ și tot un mod creativ de a ajuta comunitatea!"
+   },
+   "tr": {
+    "t": "biraz kaotik canlandırma mahkeme yarışması",
+    "n": "kısacası bir canlandırma mahkemesi ama “davalar” daha az ciddi ve okulunla ilgili (örn. bir öğrencinin başka bir öğrenciden şikâyeti, biraz kaotik). katılan ya da izleyen herkes bir giriş ücreti öder ve hepsi yerel bir hayır kurumuna bağışlanır (katılıma bağlı, o yüzden herkese duyurun!). öğle arasında, mümkünse bir toplantı salonunda yapın; kostümlü bir hâkim (bir öğretmen), davacılar, davalılar, avukatlar vb. olsun. bir de çekip sosyal medyada paylaşın!\n~dramanın bol olduğu okullar için ideal…~ yine de topluma yardım etmenin yaratıcı bir yolu!"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/6.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 86,
+     "pas": 1.32,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      410,
+      540,
+      620
+     ],
+     "taille": 44,
+     "pas": 1.45,
+     "accent": "#C23B3B"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "a one-lesson-a-day challenge",
+    "n": "get your friends to learn one new thing a day for a month and share what you found. i do mine in the *Sophia* app: short lessons written by teachers (history, philosophy, science…), with a quiz after each one. ten minutes a day!"
+   },
+   "hu": {
+    "t": "napi egy lecke kihívás",
+    "n": "vedd rá a barátaidat, hogy egy hónapig minden nap tanuljanak valami újat, és osszátok meg egymással. én a *Sophia* appban csinálom: rövid leckék, amiket tanárok írnak (történelem, filozófia, tudomány…), és minden lecke után egy kvíz. napi tíz perc!"
+   },
+   "sr": {
+    "t": "izazov: jedna lekcija dnevno",
+    "n": "nagovori prijatelje da mesec dana svaki dan nauče nešto novo i podele šta su otkrili. ja to radim u aplikaciji *Sophia*: kratke lekcije koje pišu profesori (istorija, filozofija, nauka…), sa kvizom posle svake. deset minuta dnevno!"
+   },
+   "it": {
+    "t": "la sfida di una lezione al giorno",
+    "n": "convinci i tuoi amici a imparare una cosa nuova al giorno per un mese e a condividere cosa hanno scoperto. io lo faccio nell’app *Sophia*: brevi lezioni scritte da professori (storia, filosofia, scienze…), con un quiz dopo ognuna. dieci minuti al giorno!"
+   },
+   "pt-BR": {
+    "t": "desafio de uma lição por dia",
+    "n": "chame seus amigos pra aprender uma coisa nova por dia durante um mês e compartilhar o que descobriram. eu faço no app *Sophia*: lições curtas escritas por professores (história, filosofia, ciência…), com um quiz depois de cada uma. dez minutos por dia!"
+   },
+   "ro": {
+    "t": "provocarea unei lecții pe zi",
+    "n": "convinge-ți prietenii să învețe ceva nou în fiecare zi timp de o lună și să împărtășiți ce ați descoperit. eu fac asta în aplicația *Sophia*: lecții scurte scrise de profesori (istorie, filozofie, științe…), cu un quiz după fiecare. zece minute pe zi!"
+   },
+   "tr": {
+    "t": "günde bir ders meydan okuması",
+    "n": "arkadaşlarını bir ay boyunca her gün yeni bir şey öğrenmeye ve bulduklarını paylaşmaya davet et. ben bunu *Sophia* uygulamasında yapıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim…) ve her dersin ardından bir quiz. günde on dakika!"
+   }
+  },
+  {
+   "image": "images/siennes/7471110828150934830/4.jpg",
+   "zones": [
+    {
+     "id": "sien",
+     "type": "efface",
+     "box": [
+      90,
+      110,
+      760,
+      250
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "txt",
+     "type": "efface",
+     "box": [
+      95,
+      500,
+      740,
+      330
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      96,
+      115,
+      860,
+      230
+     ],
+     "taille": 100,
+     "pas": 1.32,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      102,
+      505,
+      720,
+      320
+     ],
+     "taille": 46,
+     "pas": 1.45
+    }
+   ],
+   "en": {
+    "t": "monthly bake sale fundraiser",
+    "n": "get permission from your school to hold a monthly bake sale during lunch periods to raise money for any local organization with your friends! fun and very effective."
+   },
+   "hu": {
+    "t": "havi süteményvásár jótékony célra",
+    "n": "kérj engedélyt az iskoládtól, hogy havonta süteményvásárt tarts ebédszünetben a barátaiddal, és gyűjts pénzt egy helyi szervezetnek! szórakoztató és nagyon hatásos."
+   },
+   "sr": {
+    "t": "mesečna humanitarna prodaja kolača",
+    "n": "traži dozvolu od škole da jednom mesečno sa prijateljima za vreme odmora prodajete kolače i skupljate novac za neku lokalnu organizaciju! zabavno i veoma delotvorno."
+   },
+   "it": {
+    "t": "vendita di dolci mensile per beneficenza",
+    "n": "chiedi il permesso alla tua scuola di organizzare con i tuoi amici una vendita di dolci ogni mese durante la pausa pranzo per raccogliere fondi per un’associazione locale! divertente e molto efficace."
+   },
+   "pt-BR": {
+    "t": "venda de doces mensal pra arrecadar fundos",
+    "n": "peça permissão pra sua escola pra fazer uma venda de doces por mês no intervalo do almoço com seus amigos e arrecadar dinheiro pra alguma organização local! divertido e muito eficaz."
+   },
+   "ro": {
+    "t": "vânzare lunară de prăjituri caritabilă",
+    "n": "cere-i școlii voie să organizezi lunar, cu prietenii, o vânzare de prăjituri în pauza de prânz ca să strângeți bani pentru o organizație locală! distractiv și foarte eficient."
+   },
+   "tr": {
+    "t": "aylık yardım amaçlı kek satışı",
+    "n": "okulundan izin al ve arkadaşlarınla her ay öğle arasında kek satışı yaparak yerel bir kuruluş için para toplayın! hem eğlenceli hem de çok etkili."
+   }
+  }
+ ]
+}

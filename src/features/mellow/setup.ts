@@ -119,6 +119,26 @@ async function monId(): Promise<string | null> {
   return data.session?.user.id ?? null;
 }
 
+/**
+ * Son suivi Mellow. 05/12 : par mellow_mon_suivi (0977), qui rend le compte Mellow qui le paie : le sien, ou, pour le
+ * 2e profil d'une même personne, celui de son profil principal (on ne lui demande pas un 2e compte Mellow). Si la
+ * fonction ne répond pas, sa propre ligne de mellow_posteurs, comme avant.
+ */
+async function lireSuiviMellow(id: string): Promise<SuiviMellow | null> {
+  const colonnes = "email, freelancer_uuid, invite_at, inscrit, profil_complet, pret, pret_at";
+  try {
+    const { data, error } = await supabase.rpc("mellow_mon_suivi");
+    if (!error) {
+      const ligne = (Array.isArray(data) ? data[0] : data) as SuiviMellow | undefined;
+      return ligne ?? null;
+    }
+  } catch {
+    // ligne directe ci-dessous
+  }
+  const { data } = await supabase.from("mellow_posteurs").select(colonnes).eq("poster_id", id).maybeSingle();
+  return (data ?? null) as SuiviMellow | null;
+}
+
 /** Le canal de paie du posteur connecté, et, pour un posteur Mellow, son suivi, le lien et son pays. */
 export async function lireMonMellow(): Promise<MonMellow | null> {
   const id = await monId();
@@ -138,12 +158,12 @@ export async function lireMonMellow(): Promise<MonMellow | null> {
   if (canal !== "mellow") return base;
   // Chaque lecture est facultative : une erreur ne cache jamais le bloc (le lien retombe sur my.mellow.io).
   const [suivi, reglage, compte] = await Promise.all([
-    supabase.from("mellow_posteurs").select("email, freelancer_uuid, invite_at, inscrit, profil_complet, pret, pret_at").eq("poster_id", id).maybeSingle(),
+    lireSuiviMellow(id),
     supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle(),
     supabase.from("comptes").select("pays").eq("poster_id", id).eq("type_compte", "perso").not("pays", "is", null)
       .order("created_at").limit(1).maybeSingle(),
   ]);
-  const s = (suivi.data ?? null) as SuiviMellow | null;
+  const s = suivi;
   const companyId = (reglage.data as { valeur?: { company_id?: string | number | null } } | null)?.valeur?.company_id;
   const pays = (compte.data as { pays?: string | null } | null)?.pays;
   return {

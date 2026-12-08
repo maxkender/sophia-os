@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { runOfficiel, type RunBleo } from "./api";
-import { formaterJour, formaterPart, formaterValeur, formaterVues, part } from "./format";
+import { formaterJour, formaterJourCourt, formaterPart, formaterValeur, formaterVues, part } from "./format";
 
 describe("BLEO, mise en forme", () => {
   it("vues en court", () => {
@@ -30,6 +30,8 @@ describe("BLEO, mise en forme", () => {
   it("jour lisible", () => {
     expect(formaterJour("2026-10-30", "fr")).toMatch(/30/);
     expect(formaterJour(null)).toBe("—");
+    expect(formaterJourCourt("2026-11-30", "fr")).toBe("30 nov.");
+    expect(formaterJourCourt(undefined)).toBe("—");
   });
 
   it("le plan officiel est le dernier tirage fini sans erreur", () => {

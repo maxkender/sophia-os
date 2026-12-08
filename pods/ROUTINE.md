@@ -13,7 +13,7 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 
 - **Voie 1**, les podz d'originaux (2, 4, 5, 7, 8, 9, 12, 14, 35 et 36) : ils déclinent
   les familles gagnantes de leur boîte BLEO et ajoutent des full tests (§4).
-- **Voie 2**, les podz de remakes (1, 10, 11 et 13 ; le 6 est arrêté) : ils
+- **Voie 2**, les podz de remakes (1, 6, 10, 11 et 13 ; le 6 a été relancé pour Sophia le 15/11) : ils
   refont les posts neufs de leur compte modèle, déclinent les familles
   gagnantes de leur boîte BLEO et ajoutent des full tests (§5, depuis le 5/11).
 

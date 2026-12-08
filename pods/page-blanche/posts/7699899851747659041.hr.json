@@ -23,12 +23,12 @@
    "images": {
     "I1": {
      "remplacer": {
-      "source": "sources/os_016999d6.jpg",
+      "source": "sources/os_007fe02d.jpg",
       "boite": [
        0,
-       0,
-       2368,
-       1760
+       150,
+       1760,
+       1297
       ]
      }
     }
@@ -49,7 +49,7 @@
       "you wants to get out, and you have to stay in anyway"
      ],
      "fr": "JE SAIS, tout le monde le dit, mais c'est vrai. tout ton corps [[veut sortir]], et tu restes quand même",
-     "texte": "ZNAM, svi to govore, ali istina je. svaki dio tebe [[želi van]], a ti ipak ostaješ unutra"
+     "texte": "ZNAM, svi to govore, ali je istina. tijelo ti [[želi van]], a ti ipak ostaješ unutra"
     },
     "T3": {
      "en": [

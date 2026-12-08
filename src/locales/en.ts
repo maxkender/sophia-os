@@ -4467,7 +4467,7 @@ export const en = {
       modeleDeja: "@{{handle}} is already a model account of this podz.",
       modeleRetirer: "Remove @{{handle}} from {{podz}}",
       modeleRetirerConfirmer: "Remove @{{handle}} from {{podz}}? Its posts will no longer count for this podz.",
-      modelesAide: "The TikTok accounts whose successful posts this podz remakes. An added account is fetched in full right away; its successful posts join the remakes to do.",
+      modelesAide: "The TikTok accounts whose successful posts this podz remakes. An added account is fetched in full right away; its successful posts join the remakes to do. An account that is already a model of another active podz is refused.",
       podzMiniature: "Podz slide: {{titre}}",
       podzSansTitre: "untitled",
       podzOuvrir: "Open the slideshow: {{titre}}",

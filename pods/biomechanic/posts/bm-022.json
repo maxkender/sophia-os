@@ -1,0 +1,667 @@
+{
+ "id": "bm-022",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695383642104761622",
+  "vues": 94000,
+  "publie_le": "2026-10-11",
+  "accroche": "Sleep Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "sleep tierlist for optimal health",
+  "it": "tierlist del sonno per la salute",
+  "hu": "alvás tierlist az egészségért",
+  "sr": "tierlista sna za zdravlje",
+  "ro": "tierlist somn pentru sănătate",
+  "de": "schlaf tierlist für deine gesundheit",
+  "tr": "sağlık için uyku tier listesi"
+ },
+ "legendes": {
+  "en": "how did you sleep last night? 🌙 #sleep #health #biohacking #biology #wellness",
+  "it": "come hai dormito stanotte? 🌙 #sonno #salute #biohacking #biologia #benessere",
+  "hu": "hogy aludtál az éjjel? 🌙 #alvás #egészség #biohacking #biológia #wellness",
+  "sr": "kako si spavao sinoć? 🌙 #san #zdravlje #biohacking #biologija #wellness",
+  "ro": "cum ai dormit azi-noapte? 🌙 #somn #sănătate #biohacking #biologie #wellness",
+  "de": "wie hast du letzte nacht geschlafen? 🌙 #schlaf #gesundheit #biohacking #biologie #wellness",
+  "tr": "dün gece nasıl uyudun? 🌙 #uyku #sağlık #biohacking #biyoloji #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 08/12 (règle du 6/12, ROUTINE 4.4) du post prouvé de @thebiomechanic « Sleep Tierlist For Optimal Health (Science based) » (94 k vues, 11/10, 13 slides). Pas de type_bleo : c'est un remake, le lien du post en source. Même accroche et même couverture que bmc-006 (tête, croquis sommeil, jauge CORTISOL) ; habitudes, textes et photos à nous, toutes différentes de bmc-006. 10 slides au lieu de 13 : la banque n'avait pas d'autre photo propre (sieste déjà dans bmc-003, carnet avec des photomatons de visages, écartés). Élément Calyra (slide 9, second A tier) « Dinner Done Early, And Enough » : photo de repas de la banque, sans logo, l'appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : l'alcool raccourcit l'endormissement mais fragmente la seconde moitié de la nuit et réduit le sommeil paradoxal (Ebrahim et al. 2013) ; douche ou bain chaud 1 à 2 h avant le coucher (Haghayegh et al. 2019, méta-analyse) ; l'activité physique régulière améliore le sommeil (Kredlow 2015) ; 7 à 9 h pour l'adulte (AASM, National Sleep Foundation) ; le manque de sommeil touche l'attention, l'humeur et l'appétit (ghréline, leptine). Rien de médical, aucun chiffre promis. Livre au lit : un livre ouvert sur des draps (la photo d'une lectrice au lit, couchée sur le côté, écartée).",
+ "banque": {
+  "images/banque/sl-vin.jpg": "13211b26-145e-477a-b6a7-981243c829bb",
+  "images/banque/sl-messages.jpg": "26aa8a1c-6140-4d7e-a5f0-a50b9c9a40d1",
+  "images/banque/sl-tard.jpg": "135eb53c-d796-4a4b-81cc-84aca6e42693",
+  "images/banque/sl-tisane.jpg": "ebfa2407-0834-49d4-b9e6-05e1ed795d37",
+  "images/banque/sl-douche.jpg": "091b128b-487f-477a-b434-c78d51009bf4",
+  "images/banque/sl-course.jpg": "07f7704f-6052-4c33-a62e-76cbb5e6b858",
+  "images/banque/di-saumon-poele.jpg": "c54d775b-2c13-4076-9552-2231ff816415",
+  "images/banque/sl-dormir.jpg": "27077d15-9754-4a1f-9002-2431ea623930",
+  "images/banque/sl-livre.jpg": "1611c235-b5ca-4735-a072-6914bae67d71"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/sommeil.jpg",
+   "en": {
+    "lignes": [
+     "Sleep Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist del Sonno",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Alvás Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Sna",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Somn",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Schlaf Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Uyku Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-vin.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "F",
+    "nom": "A Glass Of Wine Before Bed",
+    "paragraphes": [
+     "Alcohol helps you fall asleep faster, but it breaks up the second half of the night and cuts deep, restful sleep.",
+     "Have it earlier with dinner, and keep the last hours before bed without alcohol."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Un Bicchiere di Vino Prima di Dormire",
+    "paragraphes": [
+     "L'alcol ti fa addormentare prima, ma spezza la seconda metà della notte e riduce il sonno profondo.",
+     "Bevilo prima, a cena, e tieni le ultime ore prima di dormire senza alcol."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Egy Pohár Bor Lefekvés Előtt",
+    "paragraphes": [
+     "Az alkohol segít gyorsabban elaludni, de szétszabdalja az éjszaka második felét és csökkenti a mély alvást.",
+     "Idd inkább korábban, vacsorához, és a lefekvés előtti órák legyenek alkoholmentesek."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Čaša Vina Pred Spavanje",
+    "paragraphes": [
+     "Alkohol pomaže da brže zaspiš, ali kida drugu polovinu noći i smanjuje dubok san.",
+     "Popij ga ranije uz večeru, a poslednje sate pred spavanje ostavi bez alkohola."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Un Pahar de Vin Înainte de Culcare",
+    "paragraphes": [
+     "Alcoolul te ajută să adormi mai repede, dar îți fragmentează a doua jumătate a nopții și reduce somnul profund.",
+     "Bea-l mai devreme, la cină, și lasă ultimele ore dinainte de culcare fără alcool."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Ein Glas Wein vor dem Schlafen",
+    "paragraphes": [
+     "Alkohol lässt dich schneller einschlafen, zerstückelt aber die zweite Nachthälfte und kürzt den Tiefschlaf.",
+     "Trink ihn lieber früher zum Essen und lass die letzten Stunden vor dem Schlaf alkoholfrei."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Yatmadan Önce Bir Kadeh Şarap",
+    "paragraphes": [
+     "Alkol daha hızlı uyumana yardım eder ama gecenin ikinci yarısını böler ve derin uykuyu azaltır.",
+     "Onu daha erken, akşam yemeğinde iç ve yatmadan önceki son saatleri alkolsüz geçir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-messages.jpg",
+   "cadrage": {
+    "y": 0.35
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Work Messages In Bed",
+    "paragraphes": [
+     "Checking work at 11 PM keeps your brain in problem-solving mode right when it should be winding down.",
+     "Set a cut-off time, and leave the phone charging outside the bedroom."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Messaggi di Lavoro a Letto",
+    "paragraphes": [
+     "Controllare il lavoro alle 23 tiene il cervello in modalità problemi proprio quando dovrebbe rallentare.",
+     "Fissa un orario limite e lascia il telefono in carica fuori dalla camera."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Munkahelyi Üzenetek az Ágyban",
+    "paragraphes": [
+     "Ha este 11-kor a munkát nézed, az agyad problémamegoldó módban marad, amikor épp le kellene lassulnia.",
+     "Húzz egy határidőt, és a telefon a hálószobán kívül töltsön."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Poslovne Poruke u Krevetu",
+    "paragraphes": [
+     "Proveravanje posla u 23h drži mozak u režimu rešavanja problema baš kad bi trebalo da se smiruje.",
+     "Odredi vreme posle kog ne gledaš, i telefon puni van spavaće sobe."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Mesaje de Serviciu în Pat",
+    "paragraphes": [
+     "Să verifici serviciul la 23:00 îți ține creierul în modul de rezolvat probleme exact când ar trebui să se liniștească.",
+     "Stabilește o oră limită și lasă telefonul la încărcat în afara dormitorului."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Arbeitsnachrichten im Bett",
+    "paragraphes": [
+     "Um 23 Uhr noch Arbeit zu checken hält dein Gehirn im Problemlöse-Modus, genau wenn es runterfahren sollte.",
+     "Setz dir eine feste Grenze und lass das Handy außerhalb des Schlafzimmers laden."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Yatakta İş Mesajları",
+    "paragraphes": [
+     "Saat 23'te işe bakmak, beynini tam yavaşlaması gerekirken problem çözme modunda tutar.",
+     "Bir bitiş saati koy ve telefonu yatak odasının dışında şarj et."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-tard.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Working Until Bedtime",
+    "paragraphes": [
+     "Going straight from the laptop to the pillow leaves no time for your mind to switch off.",
+     "Give yourself thirty to sixty minutes of something calm between work and sleep."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Lavorare Fino all'Ora di Dormire",
+    "paragraphes": [
+     "Passare dal portatile al cuscino non lascia alla mente il tempo di spegnersi.",
+     "Concediti da trenta a sessanta minuti di qualcosa di calmo tra lavoro e sonno."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Munka Egészen Lefekvésig",
+    "paragraphes": [
+     "Ha a laptoptól egyenesen a párnára mész, az elmédnek nincs ideje kikapcsolni.",
+     "Hagyj harminc-hatvan perc nyugodt időt a munka és az alvás között."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Rad Sve do Spavanja",
+    "paragraphes": [
+     "Kad sa laptopa ideš pravo na jastuk, um nema vremena da se isključi.",
+     "Daj sebi trideset do šezdeset minuta nečeg mirnog između posla i sna."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Muncă Până la Culcare",
+    "paragraphes": [
+     "Să treci direct de la laptop la pernă nu-i lasă minții timp să se oprească.",
+     "Oferă-ți între treizeci și șaizeci de minute de ceva liniștit între muncă și somn."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Arbeiten bis zum Schlafengehen",
+    "paragraphes": [
+     "Direkt vom Laptop aufs Kissen lässt deinem Kopf keine Zeit abzuschalten.",
+     "Gönn dir dreißig bis sechzig ruhige Minuten zwischen Arbeit und Schlaf."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Yatana Kadar Çalışmak",
+    "paragraphes": [
+     "Dizüstünden doğrudan yastığa geçmek zihnine kapanmak için zaman bırakmaz.",
+     "İş ile uyku arasına otuz ila altmış dakika sakin bir şey koy."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-livre.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "tier": "C",
+    "nom": "A Gripping Book In Bed",
+    "paragraphes": [
+     "A paper book beats a phone, but a page-turner can keep you reading long past your bedtime.",
+     "Pick something calm for the evening, and stop at a set time."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Un Libro Avvincente a Letto",
+    "paragraphes": [
+     "Un libro di carta batte il telefono, ma un libro che non riesci a mollare può farti leggere ben oltre l'ora di dormire.",
+     "Scegli qualcosa di tranquillo per la sera e fermati a un orario fisso."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Egy Letehetetlen Könyv az Ágyban",
+    "paragraphes": [
+     "A papírkönyv jobb a telefonnál, de egy letehetetlen könyv jóval lefekvés utánig olvastathat.",
+     "Estére válassz valami nyugodtat, és állj meg egy adott időpontban."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Napeta Knjiga u Krevetu",
+    "paragraphes": [
+     "Papirna knjiga je bolja od telefona, ali knjiga koju ne možeš da ispustiš drži te budnim dugo posle vremena za spavanje.",
+     "Za veče izaberi nešto mirno i stani u tačno određeno vreme."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "O Carte Captivantă în Pat",
+    "paragraphes": [
+     "O carte de hârtie e mai bună decât telefonul, dar una captivantă te poate ține treaz mult după ora de culcare.",
+     "Alege ceva liniștit pentru seară și oprește-te la o oră fixă."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Ein Spannendes Buch im Bett",
+    "paragraphes": [
+     "Ein Papierbuch schlägt das Handy, aber ein Pageturner hält dich lange über die Schlafenszeit wach.",
+     "Nimm abends etwas Ruhiges und hör zu einer festen Zeit auf."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yatakta Sürükleyici Bir Kitap",
+    "paragraphes": [
+     "Kâğıt kitap telefondan iyidir ama elinden bırakamadığın bir kitap seni yatma saatinden çok sonrasına kadar okutabilir.",
+     "Akşam için sakin bir şey seç ve belli bir saatte bırak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-tisane.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Herbal Tea With No Caffeine",
+    "paragraphes": [
+     "A warm drink with no caffeine is an easy signal to your body that the day is over.",
+     "Have it an hour before bed, not right before, so you are not up at 3 AM."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Tisana Senza Caffeina",
+    "paragraphes": [
+     "Una bevanda calda senza caffeina è un segnale facile per dire al corpo che la giornata è finita.",
+     "Bevila un'ora prima di dormire, non subito prima, così non ti svegli alle 3."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Koffeinmentes Gyógytea",
+    "paragraphes": [
+     "Egy meleg, koffeinmentes ital egyszerű jel a testednek, hogy vége a napnak.",
+     "Idd egy órával lefekvés előtt, ne közvetlenül előtte, hogy ne ébredj fel hajnali háromkor."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Biljni Čaj Bez Kofeina",
+    "paragraphes": [
+     "Topao napitak bez kofeina je lak znak telu da je dan gotov.",
+     "Popij ga sat pred spavanje, ne neposredno pre, da se ne budiš u 3 ujutru."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Ceai de Plante Fără Cofeină",
+    "paragraphes": [
+     "O băutură caldă fără cofeină e un semnal ușor pentru corp că ziua s-a terminat.",
+     "Bea-l cu o oră înainte de culcare, nu chiar înainte, ca să nu te trezești la 3 noaptea."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Koffeinfreier Kräutertee",
+    "paragraphes": [
+     "Ein warmes, koffeinfreies Getränk ist ein einfaches Signal an deinen Körper, dass der Tag vorbei ist.",
+     "Trink ihn eine Stunde vor dem Schlafen, nicht direkt davor, damit du nicht um 3 Uhr aufwachst."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Kafeinsiz Bitki Çayı",
+    "paragraphes": [
+     "Sıcak ve kafeinsiz bir içecek, vücuduna günün bittiğini söyleyen kolay bir işarettir.",
+     "Gece 3'te kalkmamak için onu yatmadan hemen önce değil, bir saat önce iç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-douche.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "B",
+    "nom": "A Warm Shower In The Evening",
+    "paragraphes": [
+     "A warm shower one to two hours before bed helps your body cool down afterwards, which is a signal for sleep.",
+     "Keep it short and not too hot, then dim the lights."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Una Doccia Calda la Sera",
+    "paragraphes": [
+     "Una doccia calda una o due ore prima di dormire aiuta il corpo a raffreddarsi dopo, e questo è un segnale per il sonno.",
+     "Falla breve e non troppo calda, poi abbassa le luci."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Meleg Zuhany Este",
+    "paragraphes": [
+     "Egy meleg zuhany egy-két órával lefekvés előtt segít a testnek utána lehűlni, ami jelzés az alvásra.",
+     "Legyen rövid és ne túl forró, utána tompítsd a fényeket."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Topao Tuš Uveče",
+    "paragraphes": [
+     "Topao tuš sat ili dva pred spavanje pomaže telu da se posle ohladi, što je signal za san.",
+     "Neka bude kratak i ne prevruć, pa onda prigušite svetla."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Un Duș Cald Seara",
+    "paragraphes": [
+     "Un duș cald cu una-două ore înainte de culcare ajută corpul să se răcească apoi, iar asta e un semnal pentru somn.",
+     "Fă-l scurt și nu prea fierbinte, apoi micșorează luminile."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Eine Warme Dusche am Abend",
+    "paragraphes": [
+     "Eine warme Dusche ein bis zwei Stunden vor dem Schlafen hilft dem Körper, danach abzukühlen, ein Signal für Schlaf.",
+     "Kurz und nicht zu heiß, danach das Licht dimmen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Akşam Ilık Bir Duş",
+    "paragraphes": [
+     "Yatmadan bir iki saat önce ılık bir duş, vücudunun ardından soğumasına yardım eder ve bu uyku için bir işarettir.",
+     "Kısa tut, çok sıcak olmasın, sonra ışıkları kıs."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-course.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A Run Earlier In The Day",
+    "paragraphes": [
+     "Regular exercise is one of the most reliable ways to fall asleep faster and sleep more deeply.",
+     "Morning or afternoon is best; a hard session right before bed can keep some people wired."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Corsa Nel Corso della Giornata",
+    "paragraphes": [
+     "L'esercizio regolare è uno dei modi più affidabili per addormentarsi prima e dormire più profondamente.",
+     "Mattina o pomeriggio è meglio; un allenamento duro subito prima di dormire tiene sveglie alcune persone."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Futás Napközben",
+    "paragraphes": [
+     "A rendszeres mozgás az egyik legbiztosabb módja, hogy gyorsabban elaludj és mélyebben aludj.",
+     "Reggel vagy délután a legjobb; egy kemény edzés közvetlenül lefekvés előtt egyeseket felpörget."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Trčanje Ranije Tokom Dana",
+    "paragraphes": [
+     "Redovno vežbanje je jedan od najpouzdanijih načina da brže zaspiš i dublje spavaš.",
+     "Najbolje je ujutru ili popodne; težak trening neposredno pred spavanje neke drži budnim."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Alergare Mai Devreme în Zi",
+    "paragraphes": [
+     "Mișcarea regulată e unul dintre cele mai sigure moduri de a adormi mai repede și de a dormi mai profund.",
+     "Cel mai bine dimineața sau după-amiaza; un antrenament greu chiar înainte de culcare îi ține pe unii treji."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Lauf Früher am Tag",
+    "paragraphes": [
+     "Regelmäßige Bewegung ist einer der zuverlässigsten Wege, schneller einzuschlafen und tiefer zu schlafen.",
+     "Morgens oder nachmittags ist ideal; ein hartes Training direkt vor dem Schlafen hält manche wach."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Günün Erken Saatinde Koşu",
+    "paragraphes": [
+     "Düzenli egzersiz, daha hızlı uykuya dalmanın ve daha derin uyumanın en güvenilir yollarından biridir.",
+     "En iyisi sabah ya da öğleden sonra; yatmadan hemen önce ağır bir antrenman bazılarını uyanık tutar."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/di-saumon-poele.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Dinner Done Early, And Enough",
+    "paragraphes": [
+     "A huge meal right before bed keeps your body busy digesting, but going to bed hungry wakes you up too.",
+     "I snap my dinner with the Calyra app: it estimates the calories and protein, so I eat enough early and skip the 11 PM snack."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Cena Presto, e Abbastanza",
+    "paragraphes": [
+     "Un pasto enorme subito prima di dormire tiene il corpo impegnato a digerire, ma anche andare a letto affamati ti sveglia.",
+     "Fotografo la cena con l'app Calyra: stima calorie e proteine, così mangio abbastanza presto e salto lo spuntino delle 23."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Korai Vacsora, Elég Ételből",
+    "paragraphes": [
+     "Egy hatalmas étel közvetlenül lefekvés előtt emésztéssel foglalja le a testet, de éhesen lefeküdni is felébreszt.",
+     "Lefotózom a vacsorám a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így korán eleget eszem, és kimarad az esti nasi."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Večera Rano, i Dovoljno",
+    "paragraphes": [
+     "Ogroman obrok pred spavanje drži telo zauzetim varenjem, ali i odlazak u krevet gladan te budi.",
+     "Slikam večeru aplikacijom Calyra: proceni kalorije i proteine, pa pojedem dovoljno rano i preskočim užinu u 23h."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Cina Devreme, și Destulă",
+    "paragraphes": [
+     "O masă uriașă chiar înainte de culcare ține corpul ocupat cu digestia, dar și să te culci flămând te trezește.",
+     "Îmi fotografiez cina cu aplicația Calyra: estimează caloriile și proteinele, așa mănânc destul devreme și sar peste gustarea de la 23."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Früh Gegessen, und Genug",
+    "paragraphes": [
+     "Eine riesige Mahlzeit direkt vor dem Schlafen hält den Körper mit Verdauen beschäftigt, aber hungrig ins Bett weckt dich auch.",
+     "Ich fotografiere mein Abendessen mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so esse ich früh genug und lasse den Snack um 23 Uhr weg."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Erken ve Yeterli Akşam Yemeği",
+    "paragraphes": [
+     "Yatmadan hemen önce dev bir öğün vücudunu sindirimle meşgul eder, ama aç yatmak da seni uyandırır.",
+     "Akşam yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, erken ve yeterli yerim, gece 23 atıştırmasını atlarım."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sl-dormir.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Seven To Nine Hours",
+    "paragraphes": [
+     "Most adults need seven to nine hours. Below seven, focus, mood and appetite control all start to slip.",
+     "Count back from your alarm and protect that window like an appointment."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Dalle Sette alle Nove Ore",
+    "paragraphes": [
+     "La maggior parte degli adulti ha bisogno di sette-nove ore. Sotto le sette, concentrazione, umore e controllo della fame iniziano a peggiorare.",
+     "Conta all'indietro dalla sveglia e proteggi quella fascia come un appuntamento."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Hét-Kilenc Óra",
+    "paragraphes": [
+     "A legtöbb felnőttnek hét-kilenc óra kell. Hét alatt romlik a figyelem, a hangulat és az étvágy kontrollja.",
+     "Számolj vissza az ébresztődtől, és védd ezt az idősávot, mint egy találkozót."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Sedam do Devet Sati",
+    "paragraphes": [
+     "Većini odraslih treba sedam do devet sati. Ispod sedam počinju da slabe pažnja, raspoloženje i kontrola apetita.",
+     "Računaj unazad od alarma i čuvaj taj period kao dogovoren sastanak."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Șapte până la Nouă Ore",
+    "paragraphes": [
+     "Majoritatea adulților au nevoie de șapte până la nouă ore. Sub șapte, atenția, starea și controlul poftei încep să scadă.",
+     "Numără înapoi de la alarmă și protejează intervalul ca pe o întâlnire."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Sieben bis Neun Stunden",
+    "paragraphes": [
+     "Die meisten Erwachsenen brauchen sieben bis neun Stunden. Unter sieben leiden Konzentration, Laune und Appetitkontrolle.",
+     "Rechne vom Wecker zurück und schütze dieses Fenster wie einen Termin."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yedi ile Dokuz Saat",
+    "paragraphes": [
+     "Çoğu yetişkinin yedi ile dokuz saate ihtiyacı vardır. Yedinin altında odak, ruh hali ve iştah kontrolü bozulmaya başlar.",
+     "Alarmından geriye say ve o aralığı bir randevu gibi koru."
+    ]
+   }
+  }
+ ]
+}

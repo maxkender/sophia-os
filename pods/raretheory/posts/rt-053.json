@@ -9,7 +9,8 @@
     "fr": "mythes plus dingues que tous les films",
     "hu": "ősi mítoszok, amik jobbak bármi filmnél",
     "sv": "myter som är bättre än alla filmer",
-    "tr": "her filmden daha iyi olan mitler"
+    "tr": "her filmden daha iyi olan mitler",
+    "ro": "mituri mai tari decât orice film"
   },
   "legendes": {
     "en": "long before cinema, people told stories this good around a fire.\n\nchinese legends, tales from across africa, the kalevala and the far north, polynesian myths and the epics of persia.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -18,7 +19,8 @@
     "fr": "bien avant le cinéma, les gens racontaient des histoires aussi bonnes autour d'un feu.\n\nles légendes chinoises, des contes de toute l'afrique, le kalevala et le grand nord, les mythes polynésiens et les épopées de perse.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning",
     "hu": "jóval a mozi előtt az emberek ilyen jó történeteket meséltek a tűz körül.\n\nkínai legendák, mesék afrika minden tájáról, a kalevala és a messzi észak, polinéz mítoszok és perzsia eposzai.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
     "sv": "långt före bion berättade folk lika bra historier runt en eld.\n\nkinesiska legender, berättelser från hela afrika, kalevala och den höga norden, polynesiska myter och persiens epos.\n\nvälj en och läs originalet i kväll.\n\nspara det här till nästa sena kaninhål.\n\n#mytologi #folktro #historia #learning #studytok",
-    "tr": "sinemadan çok önce insanlar ateşin başında bu kadar güzel hikâyeler anlatıyordu.\n\nçin efsaneleri, afrika'nın dört bir yanından hikâyeler, kalevala ve uzak kuzey, polinezya mitleri ve pers destanları.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet"
+    "tr": "sinemadan çok önce insanlar ateşin başında bu kadar güzel hikâyeler anlatıyordu.\n\nçin efsaneleri, afrika'nın dört bir yanından hikâyeler, kalevala ve uzak kuzey, polinezya mitleri ve pers destanları.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
+    "ro": "cu mult înainte de cinema, oamenii spuneau povești la fel de bune în jurul focului.\n\nlegende chinezești, povești din toată africa, kalevala și nordul îndepărtat, mituri polineziene și epopeile persiei.\n\nalege una și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -75,6 +77,10 @@
       "tr": {
         "titre": "her filmden daha iyi\nolan mitler",
         "sous_titre": "sinemadan çok önce"
+      },
+      "ro": {
+        "titre": "mituri mai tari decât\norice film",
+        "sous_titre": "spuse înainte de cinema"
       }
     },
     {
@@ -183,6 +189,21 @@
           "Beyaz Yılan Efsanesi",
           "Denizi dolduran Jingwei"
         ]
+      },
+      "ro": {
+        "titre": "Legende chinezești",
+        "sujets": [
+          "Pangu",
+          "Nüwa",
+          "Hou Yi și cei zece sori",
+          "Chang'e și Luna",
+          "Văcarul și Țesătoarea",
+          "Împăratul de Jad",
+          "Regii Dragoni",
+          "Cei Opt Nemuritori",
+          "Legenda Șarpelui Alb",
+          "Jingwei umple marea"
+        ]
       }
     },
     {
@@ -283,6 +304,20 @@
           "Nyame'nin hikâye kutusu",
           "Gökyüzü neden uzakta",
           "Kaplumbağa ve kuşlar"
+        ]
+      },
+      "ro": {
+        "titre": "Povești din Africa",
+        "sujets": [
+          "Epopeea lui Sundiata",
+          "Kintu și Nambi",
+          "Mami Wata",
+          "Unkulunkulu",
+          "Mbombo",
+          "Aido-Hwedo",
+          "Cutia cu povești a lui Nyame",
+          "De ce e cerul atât de departe",
+          "Broasca țestoasă și păsările"
         ]
       }
     },
@@ -392,6 +427,21 @@
           "Beaivi, Sami güneşi",
           "Saulė, Baltık güneşi"
         ]
+      },
+      "ro": {
+        "titre": "Kalevala și Nordul",
+        "sujets": [
+          "Kalevala",
+          "Väinämöinen",
+          "Sampo",
+          "Louhi",
+          "Ilmarinen",
+          "Lemminkäinen",
+          "Ukko",
+          "Revontulet, focurile vulpii",
+          "Beaivi, soarele sami",
+          "Saulė, soarele baltic"
+        ]
       }
     },
     {
@@ -443,6 +493,13 @@
         "paragraphes": [
           "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "günde 10 dakika, ve artık her mit tarihiyle birlikte geliyor."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă o lecție pe zi, scrisă de profesori adevărați, cu un mic quiz la final. istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, și acum fiecare mit vine cu istoria lui."
         ]
       }
     },
@@ -542,6 +599,21 @@
         "titre": "Polinezya mitleri",
         "sujets": [
           "Rangi ve Papa",
+          "Tāne",
+          "Tangaroa",
+          "Hina",
+          "Hawaiki",
+          "Kamapuaʻa",
+          "Menehune",
+          "Tiki",
+          "Rongo",
+          "Taʻaroa"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri polineziene",
+        "sujets": [
+          "Rangi și Papa",
           "Tāne",
           "Tangaroa",
           "Hina",
@@ -660,6 +732,21 @@
           "Denizci Sinbad",
           "Binbir Gece Masalları"
         ]
+      },
+      "ro": {
+        "titre": "Epopeile Persiei",
+        "sujets": [
+          "Șahname",
+          "Rostam",
+          "Simurg",
+          "Zal",
+          "Cupa lui Jamșid",
+          "Pasărea Huma",
+          "Periile",
+          "Șeherezada",
+          "Sindbad Marinarul",
+          "O mie și una de nopți"
+        ]
       }
     },
     {
@@ -691,6 +778,10 @@
       "tr": {
         "texte": "bunu kaydet ve bu gece için bir mit seç. çizgi filmdekini değil, bulabileceğin en eski hâlini oku.",
         "gras": "YA DA.. anlatılmış en güzel hikâyeleri kaydırıp geç."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un mit pt diseară. caută cea mai veche versiune a lui, nu pe cea din desene animate.",
+        "gras": "SAU.. treci mai departe pe lângă cele mai bune povești din lume."
       }
     }
   ]

@@ -11,9 +11,10 @@
     "it": "3 mentalità che mi hanno salvato la vita",
     "de": "3 mindsets, die mein leben gerettet haben",
     "fr": "3 états d'esprit qui m'ont sauvé la vie",
-    "hu": "3 szemlélet, ami megmentette az életem",
+    "hu": "3 gondolkodásmód, ami megmentette az életem",
     "sv": "3 tankesätt som har räddat mitt liv",
-    "tr": "hayatımı kurtaran 3 düşünce tarzı"
+    "tr": "hayatımı kurtaran 3 düşünce tarzı",
+    "ro": "3 mentalități care mi-au salvat viața"
   },
   "legendes": {
     "en": "how much of ur potential are u actually putting to use?\n\nit's easy to dream about a bigger life and believe we're meant for something greater. but belief without action won't take u anywhere.\n\nat some point, u have to stop waiting for the right moment and start.\n\nsave this for the days u need it.\n\n#mindset #selfimprovement #motivation #growth #studytok",
@@ -22,7 +23,8 @@
     "fr": "tu utilises vraiment quelle part de ton potentiel ?\n\nc'est facile de rêver d'une vie plus grande et de croire qu'on est fait pour quelque chose de plus grand. mais croire sans agir, ça mène nulle part.\n\nà un moment, faut arrêter d'attendre le bon moment et commencer.\n\nenregistre ça pour les jours où t'en as besoin.\n\n#mindset #developpementpersonnel #motivation #studytok #learning",
     "hu": "a benned rejlő lehetőségek mekkora részét használod ki valójában?\n\nkönnyű egy nagyobb életről álmodni, és elhinni, hogy valami nagyobbra vagyunk hivatva. de cselekvés nélkül a hit sehova nem visz.\n\negy ponton abba kell hagynod a megfelelő pillanatra várást, és el kell kezdened.\n\nmentsd el azokra a napokra, amikor szükséged van rá.\n\n#mindset #önfejlesztés #magyartiktok #studytok #learning",
     "sv": "hur mycket av din potential använder du faktiskt?\n\ndet är lätt att drömma om ett större liv och tro att vi är menade för något mer. men tro utan handling tar dig ingenstans.\n\nnån gång måste du sluta vänta på rätt läge och börja.\n\nspara det här till dagarna när du behöver det.\n\n#mindset #självutveckling #motivation #learning #studytok",
-    "tr": "potansiyelinin ne kadarını gerçekten kullanıyorsun?\n\ndaha büyük bir hayatın hayalini kurmak ve daha büyük bir şey için yaratıldığımıza inanmak kolay. ama harekete geçmeyen bir inanç seni hiçbir yere götürmez.\n\nbir noktada doğru anı beklemeyi bırakıp başlaman gerekiyor.\n\nihtiyacın olan günler için kaydet.\n\n#studytok #learning #motivasyon #kendinigeliştir #keşfet"
+    "tr": "potansiyelinin ne kadarını gerçekten kullanıyorsun?\n\ndaha büyük bir hayatın hayalini kurmak ve daha büyük bir şey için yaratıldığımıza inanmak kolay. ama harekete geçmeyen bir inanç seni hiçbir yere götürmez.\n\nbir noktada doğru anı beklemeyi bırakıp başlaman gerekiyor.\n\nihtiyacın olan günler için kaydet.\n\n#studytok #learning #motivasyon #kendinigeliştir #keşfet",
+    "ro": "cât din potențialul tău folosești de fapt?\n\ne ușor să visezi la o viață mai mare și să crezi că ne e scris ceva mai mult. dar credința fără acțiune nu te duce nicăieri.\n\nla un moment dat trebuie să nu mai aștepți momentul potrivit și să începi.\n\nsalvează asta pt zilele în care ai nevoie.\n\n#studytok #learning #mindset #motivatie #romania"
   },
   "musique": {
     "titre": "som original - elvz",
@@ -68,7 +70,7 @@
         "sous_titre": "tout tient en trois."
       },
       "hu": {
-        "titre": "3 szemlélet, ami\nmegmentett engem",
+        "titre": "3 gondolkodásmód,\nami megmentett",
         "sous_titre": "csak három az egész."
       },
       "sv": {
@@ -78,6 +80,10 @@
       "tr": {
         "titre": "hayatımı kurtaran 3\ndüşünce tarzı",
         "sous_titre": "hepsi sadece üç tane."
+      },
+      "ro": {
+        "titre": "3 mentalități care\nmi-au salvat viața",
+        "sous_titre": "totul se rezumă la trei."
       }
     },
     {
@@ -131,6 +137,13 @@
           "20 adımlık rutin yok, sabah 5 kulübü yok. sadece hep geri döndüğüm üç düşünme biçimi.",
           "yavaşça oku. sonra kötü bir günde tekrar oku."
         ]
+      },
+      "ro": {
+        "titre": "totul se rezumă la trei",
+        "paragraphes": [
+          "fără rutină în 20 de pași, fără clubul de la 5 dimineața. doar trei feluri de a gândi la care tot revin.",
+          "citește-le încet. apoi citește-le iar într-o zi proastă."
+        ]
       }
     },
     {
@@ -183,6 +196,13 @@
           "iyi birisin ve adının bir anlamı var. şimdi bunu kanıtla: güzel giyin, kendine iyi bak, iyi bir tavırla ortaya çık.",
           "büyük bir şeyin sana gelmesini mi bekleyeceksin? hayır. onu kendin büyüt. tek gereken zaman ve devam etme isteği."
         ]
+      },
+      "ro": {
+        "titre": "fă-ți numele să conteze",
+        "paragraphes": [
+          "ești un om bun și numele tău înseamnă ceva. acum dovedește-o: îmbracă-te frumos, ai grijă de tine, vino cu o atitudine bună.",
+          "și să aștepți să-ți vină ceva mare? nu. fă-l tu mare. îți trebuie doar timp și voința de a merge mai departe."
+        ]
       }
     },
     {
@@ -233,7 +253,14 @@
         "titre": "daha fazlası için doğduğuna inan",
         "paragraphes": [
           "ad maiora natus sum: \"ben daha büyük şeyler için doğdum.\"",
-          "yolunu, ailenin hikâyesini, bütün geleceğini değiştirebilirsin. oraya bekleyerek varmayacaksın. yaparak varacaksın."
+          "yolunu, ailenin hikâyesini, hatta bütün geleceğini değiştirebilirsin. ama oraya bekleyerek değil, yaparak varırsın."
+        ]
+      },
+      "ro": {
+        "titre": "crede că te-ai născut pt mai mult",
+        "paragraphes": [
+          "ad maiora natus sum: „m-am născut pentru lucruri mai mari.”",
+          "îți poți schimba drumul, povestea familiei, tot viitorul. n-o să ajungi acolo așteptând. o să ajungi făcând."
         ]
       }
     },
@@ -288,6 +315,13 @@
           "en kötü günlerimde bile gelecekteki kendim için küçük bir şey yapıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. küçük ama beni yolda tutuyor."
         ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "chiar și în cele mai proaste zile fac un lucru mic pt viitorul meu. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "scrisă de profesori adevărați, cu un mic quiz la final. e puțin, dar mă ține în mișcare."
+        ]
       }
     },
     {
@@ -340,6 +374,13 @@
           "en dipteysen üzgün olman normal. sadece orada kalmana izin verme. ağlarken devam etmek de normal.",
           "bir gün hikâyeni anlattığını ve \"vay, ne kadar güçlüymüşsün\" dendiğini hayal et. şimdi anladın mı?"
         ]
+      },
+      "ro": {
+        "titre": "fii eroul propriei vieți",
+        "paragraphes": [
+          "dacă ești în cel mai jos punct, e ok să-ți fie greu. doar nu te lăsa să rămâi acolo. e ok să mergi mai departe plângând.",
+          "imaginează-ți că-ți spui povestea într-o zi și auzi: „wow, ce putere ai avut.” acum înțelegi?"
+        ]
       }
     },
     {
@@ -371,6 +412,10 @@
       "tr": {
         "texte": "bu üç fikir hayatını bir gecede değiştirmez. her sabah nasıl kalktığını değiştirir.",
         "gras": "YA DA.. hep doğru anı beklemeye devam et."
+      },
+      "ro": {
+        "texte": "astea trei nu-ți schimbă viața peste noapte. dar schimbă felul în care te trezești în fiecare dimineață.",
+        "gras": "SAU.. tot aștepți momentul potrivit."
       }
     }
   ]

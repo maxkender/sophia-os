@@ -2,6 +2,9 @@ import * as React from "react";
 import { BlocGetPaid } from "@/features/ruul/BlocGetPaid";
 import { BlocGetPaidMellow } from "@/features/mellow/BlocGetPaidMellow";
 import { ChecklistMellow } from "@/features/mellow/ChecklistMellow";
+import { PhrasePaieMellow } from "@/features/mellow/PhrasePaieMellow";
+import { ProchaineEtapeMellow } from "@/features/mellow/ProchaineEtapeMellow";
+import { modeAccueilMellow } from "@/features/mellow/prochaineEtape";
 import { useMonMellow } from "@/features/mellow/setup";
 import { FriseRuul } from "@/features/ruulRythme/FriseRuul";
 import { OffreDouble } from "@/features/ckd/doublesJeudi/OffreDouble";
@@ -55,14 +58,14 @@ import { BandeauRecreation } from "@/features/ckd/recreation/BandeauRecreation";
 import { VideosAPoster } from "@/features/pods/VideosAPoster";
 import { statutWarmup } from "@/features/moteur/warmup";
 import { lireMesComptesGeles } from "@/features/moteur/gel";
-import { useMaNiche } from "@/features/onboarding/maNiche";
+import { useMaNiche, useNicheComptePrincipal } from "@/features/onboarding/maNiche";
 import { calendrierWarmup, lundiApres, premierJourPosts } from "@/features/moteur/premiersPosts";
 import { useAuth } from "@/features/auth/AuthContext";
 import { cn } from "@/lib/utils";
 import { localeDate } from "@/locales/localeDate";
 import { useParrainageActif } from "@/features/bonus/parrainageActif";
 import { ChecklistRuul } from "@/features/ruul/ChecklistRuul";
-import { lireMonEmailRuul } from "@/features/ruul/api";
+import { lireMonEmailRuul, lireMonOnboardingRuul } from "@/features/ruul/api";
 
 interface PostCalendrier {
   id: string;
@@ -333,6 +336,23 @@ export function PosterCalendrierPage() {
   const estMellow = monMellow.data?.canal === "mellow";
   const estRuul = Boolean(cohorte.data?.cohorteRuul || monRuul.data?.ruul || estMellow);
   const ruulConnu = (monRuul.isSuccess || monRuul.isError) && (monMellow.isSuccess || monMellow.isError);
+  // 08/12 (Max) : posteur Mellow pas encore prêt : une étape à la fois (« Your next step »), à la place de
+  // l'empilement des blocs d'onboarding. Rien ne change pour les autres (mode « autre »).
+  const onboardingMellow = useQuery({ queryKey: ["ruul-mon-onboarding"], queryFn: lireMonOnboardingRuul, staleTime: 60_000, enabled: estMellow });
+  const principalMellow = estMellow ? (comptePrincipal(comptes ?? []) ?? null) : null;
+  const warmupFiniMellow = Boolean(principalMellow && statutWarmup(principalMellow) === "termine");
+  const modeMellow = modeAccueilMellow(
+    estMellow,
+    onboardingMellow.data,
+    monMellow.data,
+    warmupFiniMellow,
+    onboardingMellow.isError || (onboardingMellow.isSuccess && !onboardingMellow.data),
+  );
+  const carteMellow = modeMellow === "debut" || modeMellow === "posts";
+  // Avant les premiers posts : la carte seule ; en lecture : rien de l'ancien empilement (pas de clignotement).
+  const sansBlocsOnboarding = modeMellow === "debut" || modeMellow === "chargement";
+  const sansGetPaidMellow = carteMellow || modeMellow === "chargement";
+  const nicheMellow = useNicheComptePrincipal(carteMellow);
 
   React.useEffect(() => {
     if (!user?.id || !comptes?.length) return;
@@ -443,6 +463,9 @@ export function PosterCalendrierPage() {
 
   return (
     <div className="space-y-8">
+      {/* 08/12 (Max) : posteur MELLOW : sa paie en une phrase, tout en haut (rien pour les autres). */}
+      <PhrasePaieMellow />
+
       {/* 2/12 (Max) : posteur payé par Ruul toutes les N semaines : sa période de paie, tout en haut (rien sinon). */}
       <FriseRuul />
 
@@ -452,11 +475,22 @@ export function PosterCalendrierPage() {
       {/* 21/11 (Max) : posteur RUUL pas prêt : le bloc « Get paid » tout en haut (impossible à fermer). */}
       <BlocGetPaid />
       {/* 03/12 (Max) : posteur MELLOW pas prêt : le même bloc, version Mellow (rien pour les autres). */}
-      <BlocGetPaidMellow />
+      {!sansGetPaidMellow && <BlocGetPaidMellow />}
       <OffreDouble />
 
       {/* 0592 : posteur Ruul : la checklist avant de commencer (03/12 : version Mellow pour un posteur Mellow). */}
-      {estRuul && (estMellow ? <ChecklistMellow /> : <ChecklistRuul />)}
+      {estRuul && (estMellow ? !sansGetPaidMellow && <ChecklistMellow /> : <ChecklistRuul />)}
+      {/* 08/12 (Max) : à la place, pour un posteur Mellow pas prêt, la carte « Your next step ». */}
+      {carteMellow && onboardingMellow.data && (
+        <ProchaineEtapeMellow
+          o={onboardingMellow.data}
+          m={monMellow.data ?? null}
+          compte={principalMellow}
+          warmupFini={warmupFiniMellow}
+          premiersPostsLe={principalMellow?.warmup_started_at && principalMellow.warmup_ends_at ? premierJourPosts(principalMellow.warmup_ends_at) : null}
+          niche={nicheMellow}
+        />
+      )}
 
       {/* Prompt 15, point 6a : « Today » tout en haut. */}
       {!ugc && (
@@ -499,7 +533,7 @@ export function PosterCalendrierPage() {
       )}
 
       {/* Cohorte Ruul : sa première semaine en quatre étapes datées, juste au-dessus du bouton. */}
-      {debutRuul && compte && !estCm && !ugc && (
+      {debutRuul && compte && !estCm && !ugc && !sansBlocsOnboarding && (
         <FriseCohorteRuul
           debutLe={debutRuul}
           warmupStartedAt={compte.warmup_started_at}
@@ -521,7 +555,7 @@ export function PosterCalendrierPage() {
 
       {/* Warmup : le créateur démarre le timer ici (plus côté HM). Pas pour les CM.
           Prompt 15, point 6b : seulement pendant le warm-up (à lancer, en cours). */}
-      {compte && !estCm && warmupStatut !== "termine" && (
+      {compte && !estCm && warmupStatut !== "termine" && !sansBlocsOnboarding && (
       <div
         className={cn(
           "flex flex-col gap-3 rounded-lg border p-3 sm:flex-row sm:items-center sm:justify-between",
@@ -575,18 +609,18 @@ export function PosterCalendrierPage() {
       )}
 
       {/* Prompt 25 MAJ, 7a : relier son Slack (l'étape 0 n'est cochée qu'une fois relié). */}
-      {!debutRuul && <ConnecterSlack masquer={Boolean(debutUpwork && compte)} />}
+      {!debutRuul && !sansBlocsOnboarding && <ConnecterSlack masquer={Boolean(debutUpwork && compte)} />}
 
       {/* « Ask for @ » : une fenêtre bloquante tant que le posteur n'a pas donné son @. */}
-      {!debutRuul && <DemandeHandle />}
+      {!debutRuul && !sansBlocsOnboarding && <DemandeHandle />}
 
       {/* Prompt 27 : « I'll be away » (l'OS note l'absence ; rien ne part, rien n'est mis en pause). */}
       {!debutRuul && <BoutonAbsence />}
 
-      {debutRuul && <BandeauCohorteRuul mellow={estMellow} />}
+      {debutRuul && !sansBlocsOnboarding && <BandeauCohorteRuul mellow={estMellow} />}
 
       {/* Prompt 15, point 6b : la carte identité se replie une fois le warm-up fini. */}
-      {compte &&
+      {compte && !sansBlocsOnboarding &&
         (warmupStatut === "termine" ? (
           <details className="group rounded-lg border" data-testid="identite-repliee">
             <summary className="cursor-pointer list-none px-4 py-3 text-sm font-medium">

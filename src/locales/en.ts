@@ -10428,6 +10428,71 @@ export const en = {
     },
     // 03/12 (Max) : Mellow remplace Ruul pour la paie (sauf les posteurs US, qui restent sur Ruul).
     mellow: {
+      // 08/12 (Max) : la paie en une phrase, en haut du dashboard d'un posteur Mellow.
+      phrasePaie: {
+        gainLocalPosts_one: "You earn {{montant}} a week ({{local}}) when you post {{count}} slideshow a day.",
+        gainLocalPosts_other: "You earn {{montant}} a week ({{local}}) when you post {{count}} slideshows a day.",
+        gainPosts_one: "You earn {{montant}} a week when you post {{count}} slideshow a day.",
+        gainPosts_other: "You earn {{montant}} a week when you post {{count}} slideshows a day.",
+        gainLocal: "You earn {{montant}} a week ({{local}}).",
+        gain: "You earn {{montant}} a week.",
+        environ: "≈ {{montant}} {{devise}}",
+        quand: "Paid every Monday on Mellow, for the week before.",
+      },
+      // 08/12 (Max) : la carte « Your next step » (une étape à la fois) d'un posteur Mellow.
+      etapes: {
+        prochaine: "Your next step",
+        progression: "Step {{n}} of {{total}}",
+        faites_one: "{{count}} step done",
+        faites_other: "{{count}} steps done",
+        slackFacultatif: "Optional: join our Slack to ask questions.",
+        slackLien: "Join Slack",
+        copier: "Copy",
+        copie: "Copied",
+        identite: {
+          court: "Your legal name",
+          titre: "Write your legal name",
+          texte1: "Write your first name and last name exactly as on your ID.",
+          texte2: "We need it to pay you.",
+        },
+        tiktok: {
+          court: "Your TikTok account",
+          titre: "Create your TikTok account",
+          texte1: "Open TikTok and create a new account with this exact name:",
+          texte2: "Same letters, same dots, same underscores.",
+          sansHandle: "Open TikTok and create a new account. You will write its name in the next step.",
+          bouton: "I created it",
+        },
+        warmup: {
+          court: "Your warm-up",
+          titre: "Start your warm-up",
+          texte1: "Write your TikTok name below, then tap « Start warmup ».",
+          suivre: "Then follow 5 accounts in your niche. Do not post anything yet.",
+          suivreNiche: "Then follow 5 accounts about: {{niche}}. Do not post anything yet.",
+          titreSuivre: "Follow 5 accounts",
+          compte: "You follow {{n}} of 5 accounts for now.",
+          bouton: "I follow 5 accounts",
+        },
+        mellow: {
+          court: "Your Mellow account",
+          titreAttente: "Mellow: your invitation is coming",
+          attente1: "We pay you with Mellow. You will get an email from Mellow in the next 24 hours, at {{email}}.",
+          attente1SansEmail: "We pay you with Mellow. You will get an email from Mellow in the next 24 hours.",
+          attente2: "Nothing to do now. You don't need Mellow to start.",
+          titre: "Create your Mellow account",
+          texte1: "Open the email from Mellow (sent to {{email}}). Check your spam folder too.",
+          texte1SansEmail: "Open the email from Mellow. Check your spam folder too.",
+          texte2: "Create your account with the same email, then add your Visa or Mastercard. It takes about 10 minutes.",
+        },
+        post: {
+          court: "Your first posts",
+          titre: "Your first posts: {{jour}}",
+          titreSansDate: "Your first posts are coming",
+          texte1: "Your warm-up is running. Do not post anything yet.",
+          texte2: "On {{jour}}, your posts appear here, under « Today ». Post them on TikTok the same day.",
+          texte2SansDate: "When your warm-up ends, your posts appear here, under « Today ». Post them on TikTok the same day.",
+        },
+      },
       excuse: "We're sorry: we had a serious problem with our payment contractor, so all payments are moving to Mellow. To keep getting paid (from this Monday), set up your Mellow account below (about 10 minutes). The weeks you've already done are kept and paid on Mellow.",
       bloc: {
         titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
@@ -10736,6 +10801,11 @@ export const en = {
       handleIllisible: "TikTok didn't answer for @{{handle}}: your warm-up has started, we'll check your account again within a few hours.",
       handleIntrouvable: "We can't find this account (@{{handle}}), check the spelling.",
       handleInvalide: "This doesn't look like a TikTok @ (letters, numbers, dots and underscores only).",
+      // 08/12 (Max) : posteur Mellow, @ introuvable : il confirme l'orthographe, le warm-up démarre quand même.
+      confirmerQuestion: "We can't see this account yet. Is this exactly your TikTok name, letter by letter?",
+      confirmerOui: "Yes, start my warm-up",
+      confirmerNon: "No, fix it",
+      handleConfirme: "Your warm-up has started. New TikTok accounts can take a day to appear on our side. We check again, you have nothing to do.",
     },
     recrutements: {
       title: "Recruiting",

@@ -65,6 +65,11 @@ export type Bloc = {
   ancre?: "haut" | "centre";
   /** Rien ne s'écrit sous cette ligne (le logo de Sophia, le bas de la page). */
   limite?: number;
+  /** Puces (« • » en début de ligne) : leur décalage et le retrait de leur texte, en multiples de la taille. */
+  decalagePuce?: number;
+  retraitPuce?: number;
+  /** Espace ajouté entre deux puces d'un même paragraphe (px). */
+  ecartPuce?: number;
   couleur?: string;
 };
 export type Sophia = {
@@ -334,7 +339,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
 // --- Le texte ---------------------------------------------------------------
 
 type Mot = { mot: string; gras: boolean; colle?: boolean };
-type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean };
+type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; retrait?: number; puce?: boolean };
 
 const fonte = (gras: boolean, taille: number) => `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
 
@@ -370,12 +375,17 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
     const titre = p.startsWith("## ");
     const taille = (titre ? (bloc.tailleTitre ?? bloc.taille) : bloc.taille) * k;
     const forcees = mots(titre ? p.slice(3) : p);
-    for (const [fi, ms] of forcees.entries()) {
+    for (const [fi, ms0] of forcees.entries()) {
+      // Une ligne qui commence par « • » : une puce, ses lignes suivantes en retrait (comme les siennes).
+      const puce = ms0[0]?.mot === "•";
+      const ms = puce ? ms0.slice(1) : ms0;
+      const retrait = puce ? (bloc.retraitPuce ?? 1.75) * taille : 0;
+      const largeur = bloc.largeur - retrait;
       const coupees: Mot[][] = [];
       let cur: Mot[] = [];
       for (const m of ms) {
         const essai = [...cur, m];
-        if (cur.length && largeurMots(ctx, essai, taille) > bloc.largeur) {
+        if (cur.length && largeurMots(ctx, essai, taille) > largeur) {
           coupees.push(cur);
           cur = [m];
         } else cur = essai;
@@ -385,14 +395,14 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       const n = coupees.length;
       if (n > 1 && coupees[n - 1].length === 1 && coupees[n - 2].length >= 3) {
         const essai = [coupees[n - 2][coupees[n - 2].length - 1], ...coupees[n - 1]];
-        if (largeurMots(ctx, essai, taille) <= bloc.largeur) {
+        if (largeurMots(ctx, essai, taille) <= largeur) {
           coupees[n - 1] = essai;
           coupees[n - 2] = coupees[n - 2].slice(0, -1);
         }
       }
       for (const [ci, c] of coupees.entries()) {
-        if (largeurMots(ctx, c, taille) > bloc.largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${bloc.largeur} px)`);
-        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1 });
+        if (largeurMots(ctx, c, taille) > largeur) throw new Error(`${ou} : « ${c.map((m) => m.mot).join(" ")} » est plus large que sa largeur (${largeur} px)`);
+        lignes.push({ mots: c, taille, titre, finPara: ci === coupees.length - 1 && fi === forcees.length - 1, retrait, puce: puce && ci === 0 });
       }
     }
   }
@@ -455,7 +465,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const pos: number[] = [];
     let base = 0;
     for (const [i, li] of lignes.entries()) {
-      if (i > 0) base += li.taille * (li.titre && !lignes[i - 1].finPara ? (b.pasTitre ?? b.pas) : b.pas) + (lignes[i - 1].finPara ? b.para * k : 0);
+      if (i > 0) base += li.taille * (li.titre && !lignes[i - 1].finPara ? (b.pasTitre ?? b.pas) : b.pas) + (lignes[i - 1].finPara ? b.para * k : li.puce ? (b.ecartPuce ?? 0) * k : 0);
       pos.push(base);
     }
     ctx.font = fonte(lignes[0].mots[0]?.gras ?? false, lignes[0].taille);
@@ -472,8 +482,12 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (k < 0.995) console.warn(`  ${ou} : texte réduit à ${Math.round(k * 100)} %`);
     ctx.fillStyle = couleur;
     for (const [i, li] of lignes.entries()) {
-      let x = b.x;
+      let x = b.x + (li.retrait ?? 0);
       const y = haut + asc0 + pos[i];
+      if (li.puce) {
+        ctx.font = fonte(false, li.taille);
+        ctx.fillText("•", b.x + (b.decalagePuce ?? 0.8) * li.taille, y);
+      }
       for (const [j, m] of li.mots.entries()) {
         ctx.font = fonte(m.gras, li.taille);
         if (j > 0 && !li.mots[j - 1].colle) x += ctx.measureText(" ").width;

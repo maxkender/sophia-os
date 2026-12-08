@@ -1,0 +1,279 @@
+{
+ "post_id": "var-success-2",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 uncommon habits of",
+      "extremely successful people"
+     ],
+     "texte": "10/10 manías raras de la gente que de verdad ha triunfado"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(nada de clichés)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0b4e91f7.jpg",
+      "boite": [
+       0,
+       150,
+       1760,
+       1304
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "move your body every day"
+     ],
+     "texte": "reserva tiempo [[para pensar]]"
+    },
+    "T2": {
+     "en": [
+      "exercise does more than improve your physical health"
+     ],
+     "texte": "sin reuniones, sin correos, solo tú y una libreta"
+    },
+    "T3": {
+     "en": [
+      "regular movement",
+      "supports brain health,",
+      "memory, and the",
+      "ability to learn"
+     ],
+     "texte": "bill gates se retira [[una semana]], dos veces al año, solo a leer y pensar"
+    },
+    "T4": {
+     "en": [
+      "walk briskly, lift",
+      "weights, or cycle.",
+      "you don't need a",
+      "perfect routine. you",
+      "need one you can",
+      "actually maintain"
+     ],
+     "texte": "la llama « think week ». no necesitas una cabaña: una hora a la semana sin pantallas ya es [[muchísimo]]"
+    },
+    "T5": {
+     "en": [
+      ""
+     ],
+     "fr": "",
+     "texte": "",
+     "garder": true
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_68856b1d.jpg",
+      "boite": [
+       0,
+       40,
+       1760,
+       2286
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "you can't read a book without",
+      "getting bored"
+     ],
+     "texte": "lee [[un poco]] cada día, aunque sean 10 páginas"
+    },
+    "T2": {
+     "en": [
+      "if the idea of reading 20 pages seems daunting but",
+      "watching 100 tiktoks is easy, that's a serious issue"
+     ],
+     "texte": "charlie munger, el socio de buffett, decía que no conocía a ningún sabio que no leyera [[todo el rato]]"
+    },
+    "T3": {
+     "en": [
+      "this is because your attention",
+      "span is damaged from all the",
+      "short-form content"
+     ],
+     "texte": "10 páginas al día son más o menos [[una docena de libros]] al año, sin esfuerzo"
+    },
+    "T4": {
+     "en": [
+      "i personally use readup to",
+      "block tiktok until i read for 20",
+      "minutes, it keeps me",
+      "consistent"
+     ],
+     "texte": "lo que reemplazó mi scroll: un libro en la cama, podcasts al caminar y [[la app Sophia]] en el metro"
+    },
+    "T5": {
+     "en": [
+      "you can also try moving your",
+      "phone in a different room"
+     ],
+     "texte": "la de hoy: por qué [[el cielo es azul]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "ask why all the time"
+     ],
+     "texte": "cuida [[tu sueño]]"
+    },
+    "T2": {
+     "en": [
+      "most people accept the",
+      "first answer they hear"
+     ],
+     "texte": "jeff bezos dice que apunta a [[8 horas]] por noche"
+    },
+    "T3": {
+     "en": [
+      "kids ask why all day, then",
+      "we just stop"
+     ],
+     "texte": "dice que descansado [[piensa mejor]]"
+    },
+    "T4": {
+     "en": [
+      "curiosity is proven to help",
+      "your brain remember",
+      "what you learn"
+     ],
+     "texte": "robarle horas a la noche es sobre todo [[más errores]] al día siguiente"
+    },
+    "T5": {
+     "en": [
+      "next time you don't understand something, keep",
+      "asking until you do"
+     ],
+     "texte": "los que duran no presumen de dormir 4 h, [[duermen de verdad]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_4045e9b9.jpg",
+      "boite": [
+       0,
+       700,
+       1760,
+       1530
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "Turn off notifications"
+     ],
+     "texte": "usa [[la misma ropa]]"
+    },
+    "T2": {
+     "en": [
+      "5."
+     ],
+     "fr": "5.",
+     "texte": ""
+    },
+    "T3": {
+     "en": [
+      "Don't have",
+      "notifications on for",
+      "every event in every",
+      "app, you don't need to",
+      "respond instantly"
+     ],
+     "texte": "obama solo usaba trajes grises o azules para tener [[menos decisiones]] que tomar cada día"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_116167b0.jpg",
+      "boite": [
+       200,
+       0,
+       1326,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "be comfortable being",
+      "uncomfortable"
+     ],
+     "texte": "di que no [[mucho más]] seguido"
+    },
+    "T2": {
+     "en": [
+      "do things that make your",
+      "brain work:"
+     ],
+     "texte": "cada sí le quita sitio a otra cosa"
+    },
+    "T3": {
+     "en": [
+      "difficult books, hard",
+      "conversations, learning",
+      "unfamiliar skills, solving",
+      "problems without",
+      "immediately searching",
+      "the answer"
+     ],
+     "texte": "steve jobs lo dijo en 1997: enfocarse es [[saber decir que no]]. al volver a apple, recortó la mayoría de los productos"
+    },
+    "T4": {
+     "en": [
+      "cognitive growth rarely happens while you're",
+      "doing what already feels easy"
+     ],
+     "texte": "tu tiempo es limitado, protégelo [[como tu dinero]], o incluso más"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_14886a97.jpg",
+      "boite": [
+       0,
+       200,
+       1760,
+       1266
+      ]
+     }
+    }
+   }
+  }
+ }
+}

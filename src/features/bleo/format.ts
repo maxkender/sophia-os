@@ -63,6 +63,14 @@ export function formaterJour(jour: string | null | undefined, langue?: string): 
   return new Date(y, m - 1, d).toLocaleDateString(localeDate(langue), { weekday: "short", day: "numeric", month: "short" });
 }
 
+/** Un jour « AAAA-MM-JJ » en court, sans le jour de la semaine : « 30 nov. ». */
+export function formaterJourCourt(jour: string | null | undefined, langue?: string): string {
+  if (!jour) return "—";
+  const [y, m, d] = jour.split("-").map(Number);
+  if (!y || !m || !d) return jour;
+  return new Date(y, m - 1, d).toLocaleDateString(localeDate(langue), { day: "numeric", month: "short" });
+}
+
 /** Le message d'une erreur Supabase ou JavaScript. */
 export function messageErreur(err: unknown): string {
   if (err instanceof Error) return err.message;

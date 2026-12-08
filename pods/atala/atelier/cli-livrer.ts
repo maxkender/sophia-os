@@ -58,6 +58,7 @@ const sa = post.slides[app[0]];
 if (sa.type === "couverture" || (sa.dont ?? []).includes(APP) || (sa.type === "grille" && !sa.bon)) {
   throw new Error(`${id} : le logo de Calyra va parmi les « Do » (ou dans une grille « bonne »), jamais en couverture ni dans les « Don't »`);
 }
+if (app[0] === post.slides.length - 1) throw new Error(`${id} : la slide Calyra n'est jamais la dernière (pods/CALYRA.md)`);
 if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couverture d'abord`);
 if (post.slides.length < 4 || post.slides.length > 7) throw new Error(`${id} : 4 à 7 slides (trouvé ${post.slides.length})`);
 // Calyra n'est écrite que dans la légende de son logo ; nulle part ailleurs, ni une autre appli (pods/CALYRA.md).

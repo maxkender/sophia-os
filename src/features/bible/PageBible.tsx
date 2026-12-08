@@ -26,7 +26,7 @@
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Star, Tags, Trash2, Undo2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, GitMerge, Info, Link2, Pencil, Plus, RotateCcw, Rocket, Search, Sparkles, Star, Tags, Trash2, Undo2, X } from "lucide-react";
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
@@ -34,6 +34,7 @@ import { cn } from "@/lib/utils";
 
 import { lireLabelsCentPodz, lireModelesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
+import { DialogueImportPost } from "./DialogueImportPost";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
   type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
@@ -84,6 +85,8 @@ export function PageBible() {
   const [section, setSection] = React.useState<Section | "sans" | "">("");
   const [podzer, setPodzer] = React.useState(false);
   const [ajout, setAjout] = React.useState(false);
+  /** 08/12 : « Importer un post » (un post seul, avec une note). */
+  const [importPost, setImportPost] = React.useState(false);
   const [aRanger, setARanger] = React.useState<CompteBible | null>(null);
   const [lancement, setLancement] = React.useState<ComptePret[] | null>(null);
   const [blocAModifier, setBlocAModifier] = React.useState<CarteLabel | null>(null);
@@ -406,6 +409,9 @@ export function PageBible() {
             <Button variant="outline" onClick={() => setModelesOuverts(true)} title="Les comptes TikTok dont chaque podz refait les posts qui ont marché.">
               <Star className="size-4" /> Comptes modèles
             </Button>
+            <Button variant="outline" onClick={() => setImportPost(true)} title="Un post TikTok seul, avec une note : ses slides sont lues et gardées.">
+              <Link2 className="size-4" /> Importer un post
+            </Button>
             <Button onClick={() => setAjout(true)}><Plus className="size-4" /> Ajouter des comptes</Button>
           </>
         )}
@@ -674,6 +680,7 @@ export function PageBible() {
         onChoisir={async (carte) => { if (carte) await agirGroupe((ids) => changerCarte(ids, carte), `${nComptes(choisis.length)} rangé(s) sous « ${nomCarte(carte)} ».`); }}
       />
       <DialogueLabel compte={aRanger} cartes={toutes} labels={labelsOs} onFermer={() => setARanger(null)} onChoisir={async (carte) => { if (aRanger) await agir(aRanger, () => changerCarte(aRanger.id, carte)); }} />
+      <DialogueImportPost ouvert={importPost} labels={labelsOs} onFermer={() => setImportPost(false)} />
       <DialogueAjout
         ouvert={ajout} cartes={toutes} labels={labelsOs} onFermer={() => setAjout(false)} onFini={rafraichir}
         ouEstLaSource={(h) => {

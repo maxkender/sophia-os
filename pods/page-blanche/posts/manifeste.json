@@ -1,6 +1,6 @@
 {
  "compte": "amayareading",
- "scrape_le": "2026-12-07",
+ "scrape_le": "2026-12-08",
  "posts": [
   {
    "post_id": "original-003",
@@ -258,7 +258,7 @@
    "post_id": "7685340052989398275",
    "url": "https://www.tiktok.com/@amayareading/video/7685340052989398275",
    "publie_le": "2026-09-14",
-   "vues": 284700,
+   "vues": 285100,
    "likes": 37200,
    "partages": 2388,
    "enregistrements": 17146,
@@ -272,7 +272,8 @@
     "url_tiktok": "https://www.tiktok.com/music/x-7636876081187588097"
    },
    "statut": "rendu_fr",
-   "raison_exclusion": null
+   "raison_exclusion": null,
+   "notes": "cta C"
   },
   {
    "post_id": "7685071416466607382",
@@ -391,8 +392,9 @@
     "id": "7663399196724169485",
     "url_tiktok": "https://www.tiktok.com/music/x-7663399196724169485"
    },
-   "statut": "exclu",
-   "raison_exclusion": "tier list : gabarit différent (titres colorés en gras, centré, emojis)"
+   "statut": "rendu_fr",
+   "raison_exclusion": "tier list : gabarit différent (titres colorés en gras, centré, emojis)",
+   "notes": "cta A (remake prouvé, tier list)"
   },
   {
    "post_id": "7681048823824649494",
@@ -1000,7 +1002,8 @@
     "id": "7323527063020619777",
     "url_tiktok": "https://www.tiktok.com/music/x-7323527063020619777"
    },
-   "statut": "nouveau"
+   "statut": "rendu_fr",
+   "notes": "cta B"
   },
   {
    "post_id": "7699523873712164128",
@@ -2943,7 +2946,7 @@
    "post_id": "7705377890921205025",
    "url": "https://www.tiktok.com/@amayareading/video/7705377890921205025",
    "publie_le": "2026-11-07",
-   "vues": 7195,
+   "vues": 7197,
    "likes": 659,
    "partages": 12,
    "enregistrements": 191,
@@ -2963,7 +2966,7 @@
    "post_id": "7705815524244081953",
    "url": "https://www.tiktok.com/@amayareading/video/7705815524244081953",
    "publie_le": "2026-11-08",
-   "vues": 19500,
+   "vues": 19700,
    "likes": 952,
    "partages": 42,
    "enregistrements": 479,
@@ -3108,7 +3111,7 @@
    "post_id": "7707007603754290464",
    "url": "https://www.tiktok.com/@amayareading/video/7707007603754290464",
    "publie_le": "2026-11-11",
-   "vues": 14800,
+   "vues": 14900,
    "likes": 1099,
    "partages": 43,
    "enregistrements": 438,
@@ -3154,7 +3157,7 @@
    "post_id": "7707332670765813025",
    "url": "https://www.tiktok.com/@amayareading/video/7707332670765813025",
    "publie_le": "2026-11-12",
-   "vues": 10300,
+   "vues": 10400,
    "likes": 600,
    "partages": 20,
    "enregistrements": 221,
@@ -3254,7 +3257,7 @@
    "post_id": "7708068157784591649",
    "url": "https://www.tiktok.com/@amayareading/video/7708068157784591649",
    "publie_le": "2026-11-14",
-   "vues": 4054,
+   "vues": 4068,
    "likes": 375,
    "partages": 19,
    "enregistrements": 126,
@@ -3542,7 +3545,7 @@
    "post_id": "7708456205689113889",
    "url": "https://www.tiktok.com/@amayareading/video/7708456205689113889",
    "publie_le": "2026-11-15",
-   "vues": 31100,
+   "vues": 31400,
    "likes": 1172,
    "partages": 32,
    "enregistrements": 443,
@@ -3562,7 +3565,7 @@
    "post_id": "7708388542627466529",
    "url": "https://www.tiktok.com/@amayareading/video/7708388542627466529",
    "publie_le": "2026-11-15",
-   "vues": 11800,
+   "vues": 11900,
    "likes": 673,
    "partages": 43,
    "enregistrements": 438,
@@ -3575,7 +3578,8 @@
     "id": "7673106455768419105",
     "url_tiktok": "https://www.tiktok.com/music/x-7673106455768419105"
    },
-   "statut": "nouveau"
+   "statut": "rendu_fr",
+   "notes": "cta A (format brain skills : Anton/Arimo, rendu.ts)"
   },
   {
    "post_id": "var-greenflags-1",
@@ -5487,7 +5491,7 @@
    "post_id": "7710320863865851158",
    "url": "https://www.tiktok.com/@amayareading/video/7710320863865851158",
    "publie_le": "2026-11-20",
-   "vues": 7897,
+   "vues": 7952,
    "likes": 637,
    "partages": 27,
    "enregistrements": 188,
@@ -5507,7 +5511,7 @@
    "post_id": "7709839238006607136",
    "url": "https://www.tiktok.com/@amayareading/video/7709839238006607136",
    "publie_le": "2026-11-19",
-   "vues": 11900,
+   "vues": 12000,
    "likes": 772,
    "partages": 42,
    "enregistrements": 269,
@@ -5714,7 +5718,7 @@
    "post_id": "7710658274160430358",
    "url": "https://www.tiktok.com/@amayareading/video/7710658274160430358",
    "publie_le": "2026-11-21",
-   "vues": 8711,
+   "vues": 8781,
    "likes": 596,
    "partages": 17,
    "enregistrements": 199,
@@ -5950,7 +5954,7 @@
    "post_id": "7711113402717867286",
    "url": "https://www.tiktok.com/@amayareading/video/7711113402717867286",
    "publie_le": "2026-11-22",
-   "vues": 7970,
+   "vues": 8007,
    "likes": 582,
    "partages": 12,
    "enregistrements": 229,
@@ -5970,7 +5974,7 @@
    "post_id": "7711075226846563606",
    "url": "https://www.tiktok.com/@amayareading/video/7711075226846563606",
    "publie_le": "2026-11-22",
-   "vues": 14100,
+   "vues": 14400,
    "likes": 1178,
    "partages": 43,
    "enregistrements": 430,
@@ -6338,7 +6342,7 @@
    "post_id": "7711812169930657046",
    "url": "https://www.tiktok.com/@amayareading/video/7711812169930657046",
    "publie_le": "2026-11-24",
-   "vues": 9358,
+   "vues": 9426,
    "likes": 579,
    "partages": 21,
    "enregistrements": 183,
@@ -6520,7 +6524,7 @@
    "post_id": "7712142199261154582",
    "url": "https://www.tiktok.com/@amayareading/video/7712142199261154582",
    "publie_le": "2026-11-25",
-   "vues": 8208,
+   "vues": 8311,
    "likes": 630,
    "partages": 30,
    "enregistrements": 225,
@@ -6540,7 +6544,7 @@
    "post_id": "7712084997800332567",
    "url": "https://www.tiktok.com/@amayareading/video/7712084997800332567",
    "publie_le": "2026-11-25",
-   "vues": 76100,
+   "vues": 76500,
    "likes": 2027,
    "partages": 124,
    "enregistrements": 550,
@@ -6748,7 +6752,7 @@
    "post_id": "7712420866306346262",
    "url": "https://www.tiktok.com/@amayareading/video/7712420866306346262",
    "publie_le": "2026-11-26",
-   "vues": 7207,
+   "vues": 7264,
    "likes": 511,
    "partages": 23,
    "enregistrements": 164,
@@ -8225,7 +8229,7 @@
    "post_id": "7713290012690779414",
    "url": "https://www.tiktok.com/@amayareading/video/7713290012690779414",
    "publie_le": "2026-11-28",
-   "vues": 8566,
+   "vues": 8656,
    "likes": 443,
    "partages": 20,
    "enregistrements": 145,
@@ -8245,7 +8249,7 @@
    "post_id": "7713176173794053398",
    "url": "https://www.tiktok.com/@amayareading/video/7713176173794053398",
    "publie_le": "2026-11-28",
-   "vues": 3267,
+   "vues": 3307,
    "likes": 323,
    "partages": 21,
    "enregistrements": 114,
@@ -8399,7 +8403,7 @@
    "post_id": "7713684331582999830",
    "url": "https://www.tiktok.com/@amayareading/video/7713684331582999830",
    "publie_le": "2026-11-29",
-   "vues": 6086,
+   "vues": 6166,
    "likes": 503,
    "partages": 11,
    "enregistrements": 180,
@@ -8553,7 +8557,7 @@
    "post_id": "7713944787996511510",
    "url": "https://www.tiktok.com/@amayareading/video/7713944787996511510",
    "publie_le": "2026-11-30",
-   "vues": 152600,
+   "vues": 153600,
    "likes": 11300,
    "partages": 1032,
    "enregistrements": 2868,
@@ -9307,7 +9311,7 @@
    "post_id": "7714413030242553110",
    "url": "https://www.tiktok.com/@amayareading/video/7714413030242553110",
    "publie_le": "2026-12-01",
-   "vues": 7446,
+   "vues": 7960,
    "likes": 491,
    "partages": 10,
    "enregistrements": 152,
@@ -9327,7 +9331,7 @@
    "post_id": "7714316349211806998",
    "url": "https://www.tiktok.com/@amayareading/video/7714316349211806998",
    "publie_le": "2026-12-01",
-   "vues": 1491,
+   "vues": 1626,
    "likes": 95,
    "partages": 6,
    "enregistrements": 49,
@@ -9479,7 +9483,7 @@
    "post_id": "7714750141558836502",
    "url": "https://www.tiktok.com/@amayareading/video/7714750141558836502",
    "publie_le": "2026-12-02",
-   "vues": 14000,
+   "vues": 17900,
    "likes": 627,
    "partages": 22,
    "enregistrements": 204,
@@ -10200,7 +10204,7 @@
    "post_id": "7716320487185517847",
    "url": "https://www.tiktok.com/@amayareading/video/7716320487185517847",
    "publie_le": "2026-12-06",
-   "vues": 19700,
+   "vues": 65700,
    "likes": 1282,
    "partages": 36,
    "enregistrements": 415,
@@ -10242,6 +10246,132 @@
    "notes": "declinaison G1 de original-116, cta C",
    "type_bleo": "declinaison",
    "parent_contenu_id": "3371bc98-b353-46d8-a7cb-e169aeac4cdf"
+  },
+  {
+   "post_id": "7716612184133881110",
+   "url": "https://www.tiktok.com/@amayareading/video/7716612184133881110",
+   "publie_le": "2026-12-07",
+   "vues": 4576,
+   "likes": 644,
+   "partages": 21,
+   "enregistrements": 184,
+   "slides": 6,
+   "legende": "#phoneaddiction #screentimehacks #burnout",
+   "musique": {
+    "titre": "original sound",
+    "auteur": "levxpiano",
+    "original": true,
+    "id": "7636068211729599264",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
+   },
+   "statut": "nouveau"
+  },
+  {
+   "post_id": "var-erreurs20-1",
+   "url": "https://www.tiktok.com/@amayareading/video/7714413030242553110?variante=var-erreurs20-1",
+   "publie_le": null,
+   "vues": null,
+   "slides": 5,
+   "legende": "#vingtaine #veritedure #conseilsdevie",
+   "musique": {
+    "titre": "Safe In Your Skin",
+    "auteur": "Title Fight",
+    "original": false,
+    "id": "6930727292118009857",
+    "url_tiktok": "https://www.tiktok.com/music/x-6930727292118009857"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7714413030242553110_1",
+    "2": "7714413030242553110_3",
+    "3": "7714413030242553110_4",
+    "4": "7714413030242553110_2",
+    "5": "7714413030242553110_5"
+   },
+   "notes": "declinaison G1 de 7714413030242553110, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "4db7f7e6-06db-4eaa-a2b2-46fe2b229117"
+  },
+  {
+   "post_id": "var-success-2",
+   "url": "https://www.tiktok.com/@amayareading/video/7705457734870699296?variante=var-success-1?variante=var-success-2",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#habitudesdesucces #developpementpersonnel #discipline",
+   "musique": {
+    "titre": "hold the line",
+    "auteur": "drifting.",
+    "original": false,
+    "id": "7694570671943534599",
+    "url_tiktok": "https://www.tiktok.com/music/x-7694570671943534599"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7705457734870699296_1",
+    "2": "7696836327026724128_6",
+    "3": "7685736268617059616_5",
+    "4": "7703619977630190881_6",
+    "5": "7680975889932225814_6",
+    "6": "7686189452963712288_3"
+   },
+   "notes": "declinaison G2 de var-success-1, cta C",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c8742ff4-67e0-4381-8bc4-9998757b5099"
+  },
+  {
+   "post_id": "var-soirees-2",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#routinedusoir #astucesduquotidien #slowliving",
+   "musique": {
+    "titre": "Love is in the Air, Pt. 2",
+    "auteur": "Rock Burwell",
+    "original": false,
+    "id": "7636876081187588097",
+    "url_tiktok": "https://www.tiktok.com/music/x-7636876081187588097"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7685340052989398275_1",
+    "2": "7699939278847085857_2",
+    "3": "7694340359056313632_3",
+    "4": "7696527080426655009_4",
+    "5": "7699939278847085857_4",
+    "6": "7699939278847085857_6"
+   },
+   "notes": "declinaison G2 de var-soirees-1, cta A",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "a70a81fd-11c2-45d6-b265-0d65f6d08c1f"
+  },
+  {
+   "post_id": "original-125",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#partiels #revisions #astucesetudiant",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7699523873712164128_4",
+    "5": "7702412215902571809_5",
+    "6": "7712142199261154582_6",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
   }
  ]
 }

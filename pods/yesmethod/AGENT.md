@@ -29,6 +29,10 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 3. Écris le post : `format: "remake"`, `source`, `titre` et `legendes` par langue (sans Calyra ni @, des hashtags de la langue), `musique` (la sienne, le manifeste donne son id), `images` (chaque slide : `{ source, url de son post, slide }`), `notes`, puis `slides` : `{ image, zones: [{ id, type, box, taille, pas, largeur }], en: { <id>: "texte" }, … }` ; sa slide de méthode passe au milieu avec la zone `calyra` et `carte` (calories, protéines, lipides, glucides) dans chaque langue. En anglais, `\n` reprend ses retours à la ligne.
 4. Types de zones : `pastille` (ses pastilles : `taille` du texte, `pas` entre deux lignes, `largeur` d'une ligne au plus), `calyra` (le panneau blanc, la carte et le logo), `efface` (une zone rendue à son fond), `image` (une photo de la banque, `src`), `flou`. Nos pastilles couvrent toujours les siennes : plus larges sur les mêmes rangées, réparties sur toute sa hauteur.
 
+## Ses slides de texte (depuis le 07/12)
+
+La règle du 6/12 fait refaire ses posts prouvés (`npm run boite`). Presque tous sont à écarter (marques, enseignes, sa méthode, médical : `sources/ecarter.md`). Restent ses **slides de texte noir sur fond rose uni** (ym-005, ym-006) : une zone `pastille` sur son texte l'efface (son rose uni) et pose le nôtre en League Spartan, centré ou `"aligne": "gauche"` avec `retrait` (la zone déborde un peu de ses lettres) ; la slide Calyra est **ajoutée** au milieu sur une autre de ses slides au même rose (`efface` sur son texte, puis titre, carte et phrase). Ses posts plus anciens : `npm run veille -- --urls <liens> --jours 3000` (quelques centimes), puis `npm run source`. Ses posts de texte en police Glacial (ses « New Year's Realisation », « So what if it takes you a year ») attendent cette police.
+
 ## Tes outils (dans `pods/yesmethod/`)
 
 Lance `npm install` une fois par session. `livrer`, `etat`, `boite` et `photos` demandent `POD_JETON`.

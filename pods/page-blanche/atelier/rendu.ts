@@ -8,11 +8,23 @@
 import { GlobalFonts, createCanvas, loadImage, type SKRSContext2D, type Image } from "@napi-rs/canvas";
 import { fileURLToPath } from "node:url";
 import { dirname, isAbsolute, join } from "node:path";
+import { existsSync } from "node:fs";
 import type { Boite, ElementGeo, GeometrieSlide } from "./geometrie.ts";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
 GlobalFonts.registerFromPath(join(ICI, "..", "polices", "Inter-Regular.ttf"), "Inter");
 GlobalFonts.registerFromPath(join(ICI, "..", "polices", "Inter-Medium.ttf"), "Inter Medium");
+// Polices des formats à gros titres condensés (« 10/10 brain skills ») : Anton
+// pour les titres (sans grec : Fira Sans Extra Condensed Black en grec), Arimo
+// Bold (métrique d'Arial) pour les légendes. Choisies par `police` dans le bloc.
+for (const [fichier, nom] of [
+  ["Anton-Regular.ttf", "Anton"],
+  ["FiraSansExtraCondensed-Black.ttf", "Fira XC Black"],
+  ["Arimo-Bold.ttf", "Arimo Bold"],
+] as const) {
+  const chemin = join(ICI, "..", "polices", fichier);
+  if (existsSync(chemin)) GlobalFonts.registerFromPath(chemin, nom);
+}
 
 const POLICE = "Inter";
 const INTERLIGNE_DEFAUT = 1.21; // pas / taille, mesuré sur les blocs multi-lignes d'amaya
@@ -36,6 +48,12 @@ export type TexteSlide = {
   /** Le bloc n'est pas du texte à traduire (barre de recherche, logo pris pour du
    * texte) : on le recopie tel quel depuis la source. */
   garder?: boolean;
+  /** Police du bloc (défaut Inter) : "Anton", "Fira XC Black", "Arimo Bold"… */
+  police?: string;
+  /** Couleur du bloc (défaut noir). Un passage peut avoir la sienne : {{#1f6fe0|mots}}. */
+  couleur?: string;
+  /** Pas / taille imposé (titres serrés), sinon mesuré et borné. */
+  interligne?: number;
 };
 
 export type Transcription = {
@@ -76,7 +94,7 @@ export function appliquerScissions(geo: GeometrieSlide, tr: Transcription): Geom
 
 export type RapportSlide = { avertissements: string[] };
 
-type Segment = { mot: string; souligne: boolean };
+type Segment = { mot: string; souligne: boolean; couleur?: string };
 
 /** Visuels de l'app à poser à la place de ceux du concurrent. */
 export type RessourcesApp = { captures: Image[]; appstore: Image | null };
@@ -260,10 +278,10 @@ function dessinerEmplacement(ctx: SKRSContext2D, b: Boite, libelle: string, arro
 }
 
 /** Taille de police telle que la ligne d'origine la plus longue a la même largeur d'encre. */
-function calibrerTaille(ctx: SKRSContext2D, e: Extract<ElementGeo, { type: "texte" }>, en: string[]): number {
+function calibrerTaille(ctx: SKRSContext2D, e: Extract<ElementGeo, { type: "texte" }>, en: string[], police = POLICE): number {
   // On calibre sur la ligne d'origine la plus longue : c'est la mesure la plus précise.
   const mesures: { taille: number; poids: number }[] = [];
-  ctx.font = `100px ${POLICE}`;
+  ctx.font = `100px "${police}"`;
   e.lignes.forEach((li, i) => {
     const texte = en[i];
     if (!texte || texte.length < 6) return;
@@ -289,12 +307,13 @@ function segmenter(texte: string): Segment[][] {
   // Paragraphes forcés par "\n" ; chaque mot garde son état souligné.
   return texte.split("\n").map((para) => {
     const segs: Segment[] = [];
-    const re = /\[\[(.+?)\]\]|([^[]+|\[)/g;
+    const re = /\[\[(.+?)\]\]|\{\{(#[0-9a-fA-F]{3,8})\|(.+?)\}\}|([^[{]+|\[|\{)/g;
     let m: RegExpExecArray | null;
     while ((m = re.exec(para))) {
       const souligne = m[1] !== undefined;
-      const morceau = souligne ? m[1] : m[2];
-      for (const mot of morceau.split(/(\s+)/)) if (mot) segs.push({ mot, souligne });
+      const couleur = m[2];
+      const morceau = souligne ? m[1] : couleur ? m[3] : m[4];
+      for (const mot of morceau.split(/(\s+)/)) if (mot) segs.push(couleur ? { mot, souligne, couleur } : { mot, souligne });
     }
     return segs;
   });
@@ -363,11 +382,12 @@ function dessinerBloc(
   geo: GeometrieSlide,
   avert: string[],
 ) {
-  const tailleOrigine = calibrerTaille(ctx, e, t.en);
+  const POLICE = `"${t.police ?? "Inter"}"`;
+  const tailleOrigine = calibrerTaille(ctx, e, t.en, t.police ?? "Inter");
   // Interligne mesuré, borné : un soulignement mal attribué à une ligne fausse
   // la ligne de base mesurée ; amaya reste toujours entre ~1,15 et ~1,4.
   const mesure = e.lignes.length > 1 && e.pas > 0 ? e.pas / tailleOrigine : INTERLIGNE_DEFAUT;
-  const ratioPas = Math.min(1.45, Math.max(1.12, mesure));
+  const ratioPas = t.interligne ?? Math.min(1.45, Math.max(1.12, mesure));
   const alignement = t.alignement ?? e.alignement;
   const paras = segmenter(t.texte ?? t.fr);
   const premiereBase = e.lignes[0].base;
@@ -424,7 +444,7 @@ function dessinerBloc(
   const { taille, lignes } = choix;
   const pas = taille * ratioPas;
   ctx.font = `${taille}px ${POLICE}`;
-  ctx.fillStyle = "#000000";
+  ctx.fillStyle = t.couleur ?? "#000000";
   ctx.textBaseline = "alphabetic";
   ctx.textAlign = "left";
   const epaisseur = Math.max(1.6, taille * 0.052);
@@ -446,6 +466,7 @@ function dessinerBloc(
     ligne.forEach((s, j) => {
       const ws = ctx.measureText(s.mot).width;
       const espace = /^\s+$/.test(s.mot);
+      ctx.fillStyle = s.couleur ?? t.couleur ?? "#000000";
       ctx.fillText(s.mot, x, base);
       const suivantSouligne = ligne.slice(j + 1).find((n) => !/^\s+$/.test(n.mot))?.souligne ?? false;
       if (s.souligne && !espace) {

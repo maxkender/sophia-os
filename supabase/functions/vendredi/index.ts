@@ -2,6 +2,7 @@ import { maintenantParis } from "../_shared/ckd.ts";
 import { listerPostsProfil } from "../_shared/apify.ts";
 import { generateTextFast } from "../_shared/gemini.ts";
 import { normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
+import { ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { assertRole, corsHeaders, json, messageErreur, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import {
   attendMax,
@@ -232,6 +233,7 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
 interface LigneDecision {
   id: string;
   compte_id: string | null;
+  poster_id: string | null;
   handle: string | null;
   categorie: string;
   decision_proposee: Decision;
@@ -246,7 +248,7 @@ async function lireLignes(supabase: Supabase, lundi: string): Promise<LigneDecis
   const lignes: LigneDecision[] = [];
   for (let de = 0; ; de += PAGE) {
     const { data, error } = await supabase.from("vendredi_decisions")
-      .select("id, compte_id, handle, categorie, decision_proposee, decision_max, executable, execution_statut, drapeaux, calcule_at")
+      .select("id, compte_id, poster_id, handle, categorie, decision_proposee, decision_max, executable, execution_statut, drapeaux, calcule_at")
       .eq("lundi", lundi).order("id").range(de, de + PAGE - 1);
     if (error) throw error;
     lignes.push(...((data ?? []) as LigneDecision[]));
@@ -284,6 +286,36 @@ async function noter(supabase: Supabase, id: string, statut: string, detail: str
   await supabase.from("vendredi_decisions").update({ execution_statut: statut, execution_detail: detail?.slice(0, 500) ?? null }).eq("id", id);
 }
 
+/**
+ * 08/12 (Max) : le message au posteur après ses Kills de la liste (bandeau du dashboard + DM Slack). Le texte vient de
+ * vendredi_kill_message_creer (1012) : fin de collaboration, ou un compte coupé quand un autre continue. Rien si
+ * l'interrupteur est sur « off » ou si le message de la semaine existe déjà. Ne fait jamais échouer le Kill, qui est fait.
+ */
+async function prevenirKill(
+  supabase: Supabase,
+  posterId: string,
+  lundi: string,
+  k: { handles: string[]; sansPaie: boolean },
+): Promise<string | null> {
+  try {
+    const { data, error } = await supabase.rpc("vendredi_kill_message_creer", {
+      p_poster: posterId, p_lundi: lundi, p_handles: k.handles, p_sans_paie: k.sansPaie,
+    });
+    if (error) throw error;
+    const message = ((data ?? []) as { id: string; texte: string }[])[0];
+    if (!message) return null;
+    const issue = await ecrireAuPosteur(supabase, posterId, message.texte, fetch, undefined, { malgreStop: "message_fin" });
+    await supabase.from("posteur_messages").update({
+      slack_statut: issue.statut,
+      slack_at: new Date().toISOString(),
+      slack_erreur: issue.statut === "erreur" ? issue.erreur : null,
+    }).eq("id", message.id);
+    return issue.statut === "erreur" ? `erreur Slack (${issue.erreur})` : issue.statut;
+  } catch (e) {
+    return `erreur (${messageErreur(e).slice(0, 120)})`;
+  }
+}
+
 async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean }) {
   const debut = Date.now();
   const lignes = (await lireLignes(supabase, o.lundi))
@@ -298,9 +330,12 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
     return { ok: true, simulation: true, lundi: o.lundi, a_faire: lignes.map((l) => ({ id: l.id, handle: l.handle, categorie: l.categorie, decision: l.finale })) };
   }
   const bilan = { ok: true, lundi: o.lundi, faits: 0, bloques: 0, sans_objet: 0, erreurs: 0, restants: 0, details: [] as string[] };
+  const coupes = new Map<string, { handles: string[]; sansPaie: boolean }>();
+  const reportes = new Set<string>(); // une ligne du posteur reste pour le passage suivant : son message attend
   for (const l of lignes) {
     if (Date.now() - debut > 220_000) {
       bilan.restants++;
+      if (l.poster_id) reportes.add(l.poster_id);
       continue;
     }
     // Réserver la ligne : une seule exécution, même si deux passages se croisent.
@@ -335,6 +370,19 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
     else if (statut === "sans_objet") bilan.sans_objet++;
     else bilan.erreurs++;
     if (statut !== "fait") bilan.details.push(`@${l.handle ?? "?"} : ${statut}${detail ? ` (${detail})` : ""}`);
+    else if ((l.finale === "kill_pay" || l.finale === "kill_np") && l.poster_id) {
+      const k = coupes.get(l.poster_id) ?? { handles: [], sansPaie: false };
+      k.handles.push(l.handle ?? "");
+      k.sansPaie ||= l.finale === "kill_np";
+      coupes.set(l.poster_id, k);
+    }
+  }
+  // 08/12 (Max) : un message quand on coupe, un par posteur, une fois tous ses Kills faits (s'il garde un compte, le
+  // texte le dit). Interrupteur vendredi_kill_message (0 message tant qu'il n'est pas sur « on »).
+  for (const [posterId, k] of coupes) {
+    if (reportes.has(posterId)) continue;
+    const issue = await prevenirKill(supabase, posterId, o.lundi, k);
+    if (issue && issue !== "envoye") bilan.details.push(`message de fin (${k.handles.map((h) => `@${h}`).join(", ")}) : ${issue}`);
   }
   // Comme Validate : les arrêts de contrat (lundi après la paie, si arret_auto est sur « on »).
   if (bilan.faits > 0) await appelerFonction("upwork", { action: "arrets" }, 60_000).catch(() => undefined);

@@ -1,0 +1,364 @@
+{
+ "id": "iv-024",
+ "theme": "cuaderno",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7674683022356040967",
+  "vues": 33000,
+  "publie_le": "2026-08-16",
+  "accroche": "¿Cansado de estudiar y no aprender nada?"
+ },
+ "titre": {
+  "es": "¿Lees y no entiendes nada?",
+  "en": "Do you read and understand nothing?",
+  "sr": "Čitaš, a ništa ne razumeš?",
+  "hu": "Olvasol, de semmit sem értesz?",
+  "it": "Leggi e non capisci niente?",
+  "ro": "Citești și nu înțelegi nimic?",
+  "de": "Du liest und verstehst nichts?"
+ },
+ "legendes": {
+  "es": "Guárdalo para tu próxima sesión de estudio 📖✏️ #estudiar #tipsdeestudio #lectura #estudiante #fyp",
+  "en": "Save it for your next study session 📖✏️ #study #studytips #reading #student #fyp",
+  "sr": "Sačuvaj za sledeće učenje 📖✏️ #učenje #savetizaučenje #čitanje #student #fyp",
+  "hu": "Mentsd el a következő tanuláshoz 📖✏️ #tanulás #tanulásitippek #olvasás #diák #fyp",
+  "it": "Salvalo per la prossima sessione di studio 📖✏️ #studio #consiglidistudio #lettura #studente #fyp",
+  "ro": "Salvează-l pentru următoarea sesiune de studiu 📖✏️ #invatare #sfaturidestudiu #citit #student #fyp",
+  "de": "Speicher es für deine nächste Lernsession 📖✏️ #lernen #lerntipps #lesen #schule #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7627692912205187861"
+ },
+ "notes": "Full test : accroche neuve « ¿Lees y no entiendes nada? », format cahier quadrillé de sa famille « ¿Olvidas todo lo que estudias? ». Méthodes à nous (survol avant lecture, une image par époque, résumé en deux phrases). Artura au point 2, logo au rendu. Fait : The Harvesters de Pieter Bruegel l'Ancien (Met 19.164) est daté de 1565 et montre des paysans qui moissonnent, mangent et se reposent (notice du Met). 7 langues traduites à la main (8/12).",
+ "oeuvres": {
+  "images/objets/reliure.png": {
+   "musee": "The Met",
+   "id": "198007",
+   "titre": "Book cover",
+   "artiste": "",
+   "date": "ca. 1610–20",
+   "url": "https://www.metmuseum.org/art/collection/search/198007"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/moissonneurs.jpg": {
+   "musee": "The Met",
+   "id": "435809",
+   "titre": "The Harvesters",
+   "artiste": "Pieter Bruegel the Elder",
+   "date": "1565",
+   "url": "https://www.metmuseum.org/art/collection/search/435809"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/sablier-verre.png": {
+   "musee": "The Met",
+   "id": "202374",
+   "titre": "Hourglass",
+   "artiste": "",
+   "date": "18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/202374"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 830,
+     "y": 50,
+     "l": 160,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/reliure.png",
+     "x": 680,
+     "y": 980,
+     "l": 300,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 40,
+     "y": 1040,
+     "l": 280,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Lees y no",
+     "entiendes",
+     "nada?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Do you read and",
+     "understand",
+     "nothing?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Čitaš, a",
+     "ništa ne",
+     "razumeš?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Olvasol, de",
+     "semmit sem",
+     "értesz?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Leggi e non",
+     "capisci",
+     "niente?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Citești și",
+     "nu înțelegi",
+     "nimic?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Du liest und",
+     "verstehst",
+     "nichts?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 100,
+     "y": 860,
+     "l": 270,
+     "rot": -5
+    }
+   ],
+   "es": {
+    "titre": "Mira primero el mapa",
+    "texte": "Antes de leer, hojea los títulos, las negritas y el resumen del capítulo",
+    "encadre": "Así sabes **adónde va** cada idea antes de leerla"
+   },
+   "en": {
+    "titre": "Look at the map first",
+    "texte": "Before reading, skim the headings, the bold words and the chapter summary",
+    "encadre": "That way you know **where each idea goes** before you read it"
+   },
+   "sr": {
+    "titre": "Prvo pogledaj mapu",
+    "texte": "Pre čitanja preleti naslove, podebljane reči i rezime poglavlja",
+    "encadre": "Tako znaš **gde ide** svaka ideja pre nego što je pročitaš"
+   },
+   "hu": {
+    "titre": "Először nézd meg a térképet",
+    "texte": "Olvasás előtt fusd át a címeket, a kiemelt szavakat és a fejezet összefoglalóját",
+    "encadre": "Így tudod, **hová tartozik** minden gondolat, mielőtt elolvasnád"
+   },
+   "it": {
+    "titre": "Guarda prima la mappa",
+    "texte": "Prima di leggere, scorri i titoli, il grassetto e il riassunto del capitolo",
+    "encadre": "Così sai **dove va** ogni idea prima di leggerla"
+   },
+   "ro": {
+    "titre": "Uită-te întâi la hartă",
+    "texte": "Înainte să citești, răsfoiește titlurile, cuvintele îngroșate și rezumatul capitolului",
+    "encadre": "Așa știi **unde se încadrează** fiecare idee înainte s-o citești"
+   },
+   "de": {
+    "titre": "Schau zuerst auf die Karte",
+    "texte": "Überfliege vor dem Lesen die Überschriften, das Fettgedruckte und die Zusammenfassung",
+    "encadre": "So weißt du, **wohin jede Idee gehört**, bevor du sie liest"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/moissonneurs.jpg",
+     "x": 50,
+     "y": 820,
+     "l": 340,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 860,
+     "y": 60,
+     "l": 150
+    }
+   ],
+   "es": {
+    "titre": "Ponle una imagen",
+    "texte": "Si estudias el siglo XVI, mira Los cosechadores de Bruegel (1565)",
+    "encadre": "Ves cómo comían y descansaban los campesinos. Con **Artura** descubres cada día una obra y su época"
+   },
+   "en": {
+    "titre": "Give it a picture",
+    "texte": "If you study the 16th century, look at Bruegel's The Harvesters (1565)",
+    "encadre": "You see how peasants ate and rested. With **Artura** you discover an artwork and its era every day"
+   },
+   "sr": {
+    "titre": "Daj mu sliku",
+    "texte": "Ako učiš 16. vek, pogledaj Bregelove Žeteoce (1565)",
+    "encadre": "Vidiš kako su seljaci jeli i odmarali. Uz **Arturu** svakog dana otkrivaš jedno delo i njegovo doba"
+   },
+   "hu": {
+    "titre": "Adj neki képet",
+    "texte": "Ha a 16. századot tanulod, nézd meg Bruegel Aratók című képét (1565)",
+    "encadre": "Látod, hogyan ettek és pihentek a parasztok. Az **Arturával** minden nap felfedezel egy művet és a korát"
+   },
+   "it": {
+    "titre": "Dagli un'immagine",
+    "texte": "Se studi il Cinquecento, guarda I mietitori di Bruegel (1565)",
+    "encadre": "Vedi come mangiavano e riposavano i contadini. Con **Artura** scopri ogni giorno un'opera e la sua epoca"
+   },
+   "ro": {
+    "titre": "Pune-i o imagine",
+    "texte": "Dacă studiezi secolul al XVI-lea, privește Secerătorii lui Bruegel (1565)",
+    "encadre": "Vezi cum mâncau și se odihneau țăranii. Cu **Artura** descoperi în fiecare zi o operă și epoca ei"
+   },
+   "de": {
+    "titre": "Gib ihm ein Bild",
+    "texte": "Lernst du das 16. Jahrhundert, schau dir Bruegels Kornernte (1565) an",
+    "encadre": "Du siehst, wie Bauern aßen und ruhten. Mit **Artura** entdeckst du jeden Tag ein Werk und seine Epoche"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/sablier-verre.png",
+     "x": 130,
+     "y": 850,
+     "l": 200,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Resúmelo con tus palabras",
+    "texte": "Al terminar cada página, cierra el libro y di en dos frases lo que decía",
+    "encadre": "Si no puedes, es que **aún no lo has entendido**: vuelve a leer solo esa parte"
+   },
+   "en": {
+    "titre": "Sum it up in your own words",
+    "texte": "After each page, close the book and say in two sentences what it said",
+    "encadre": "If you can't, you **haven't understood it yet**: reread just that part"
+   },
+   "sr": {
+    "titre": "Sažmi svojim rečima",
+    "texte": "Posle svake strane zatvori knjigu i u dve rečenice reci šta je pisalo",
+    "encadre": "Ako ne možeš, **još nisi razumela**: ponovo pročitaj samo taj deo"
+   },
+   "hu": {
+    "titre": "Foglald össze a saját szavaiddal",
+    "texte": "Minden oldal után csukd be a könyvet, és mondd el két mondatban, miről szólt",
+    "encadre": "Ha nem megy, **még nem értetted meg**: csak azt a részt olvasd újra"
+   },
+   "it": {
+    "titre": "Riassumi con parole tue",
+    "texte": "Finita ogni pagina, chiudi il libro e di' in due frasi cosa diceva",
+    "encadre": "Se non ci riesci, **non l'hai ancora capito**: rileggi solo quella parte"
+   },
+   "ro": {
+    "titre": "Rezumă cu cuvintele tale",
+    "texte": "După fiecare pagină, închide cartea și spune în două propoziții ce scria",
+    "encadre": "Dacă nu poți, **încă n-ai înțeles**: recitește doar partea aceea"
+   },
+   "de": {
+    "titre": "Fass es selbst zusammen",
+    "texte": "Klapp nach jeder Seite das Buch zu und sag in zwei Sätzen, was drinstand",
+    "encadre": "Wenn das nicht klappt, **hast du es noch nicht verstanden**: lies nur diesen Teil nochmal"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 750,
+     "y": 720,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Leer no es pasar páginas, es entender"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Reading isn't turning pages, it's understanding"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Čitanje nije okretanje strana, već razumevanje"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Az olvasás nem lapozás, hanem megértés"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Leggere non è girare pagine, è capire"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "A citi nu înseamnă a da pagini, ci a înțelege"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lesen heißt nicht Seiten umblättern, sondern verstehen"
+    ]
+   }
+  }
+ ]
+}

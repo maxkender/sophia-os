@@ -2,7 +2,9 @@
 
 *Demande de Max (08/12) : « plus de réalisme dans les noms, handles, etc. :
 c'est tout le temps la même chose ». Ce document est l'état des lieux (code et
-base de prod, en lecture seule) et le plan proposé. Rien n'est encore changé.*
+base de prod, en lecture seule), la comparaison avec ~5 300 vrais comptes
+TikTok de neuf langues (relevé Apify du 08/12) et le plan proposé. Le
+générateur n'est pas encore changé.*
 
 Une identité de compte, c'est quatre choses : le **@**, le **nom affiché**, la
 **bio** et la **photo de profil**. Ce document les couvre toutes, plus deux
@@ -105,93 +107,141 @@ Un seul modèle pour tous : nom affiché = prénom seul, @ = `prenom.nom123`, bi
 « 🇬🇷 Kavala Fitness & Lifestyle » traduit (87 bios sur 102). Avec les photos
 partagées, ce sont les comptes les plus faciles à relier entre eux.
 
+### 2.6 Ce que font les vrais comptes (relevé Apify du 08/12)
+
+Pour neuf langues (en, hu, sr, it, pt-BR, tr, el, ro, de), ~590 comptes
+ordinaires par langue, relevés parmi les auteurs de commentaires sous des
+vidéos populaires de sujets 18-30 ans. Le nom affiché et la bio sont mesurés
+sur les ~65 profils actifs par langue (3 vidéos ou plus). Coût : 4,84 $. Rien
+d'identifiant n'est gardé, seulement des proportions (détail dans l'annexe,
+chiffres bruts dans `docs/releve-identites-0812.json`).
+
+Médianes des neuf langues, en % :
+
+| | Vrais comptes | Nos comptes |
+| --- | --- | --- |
+| **@ sans aucun chiffre** | **51** | **0** |
+| @ qui finit par 3 chiffres | 9 | **74** |
+| @ qui finit par une année sur 4 chiffres (2003) | 0,3 | 11 |
+| @ sans point ni tiret bas | 62 | 13 |
+| @ avec un point | 21 | 71 |
+| @ qui commence par un prénom | 27 | 86 |
+| Silhouette la plus fréquente | un seul mot (`w`) : 23 à 36 % | `prenom.mot123` (`w.wn3`) : 46 à 68 % |
+| Longueur moyenne du @ | 12 caractères | 15 |
+| **Nom affiché en un seul mot** | **66** | **0** |
+| Nom affiché « Prénom Nom » | ~5 | **100** |
+| Nom affiché tout en minuscules | 29 | 0 |
+| Nom affiché avec emoji | 27 | 0 |
+| Nom affiché avec accent | 13 | 0 |
+| Nom affiché identique au @ | 20 | 0 |
+| **Bio vide** | **32** (11 à 54 selon la langue) | **0** |
+| Bio avec un âge | 4 | **53** |
+| Bio qui répète le prénom | 6 | **55** |
+| Bio avec drapeau ou 📍 | 10 | 0 |
+| Longueur médiane d'une bio non vide | 39 caractères | 19 |
+
+Trois enseignements :
+
+1. **Le vrai @ ne parle d'aucun sujet.** Sur ~5 300 @, aucun mot autre qu'un
+   prénom ou un nom de famille ne revient chez quatre comptes différents d'une
+   même langue. Le mot du thème du label est notre signature principale.
+2. **Notre « Prénom Nom » + « Prénom 24 » est presque absent du réel.** Les
+   vrais comptes ont un nom affiché en un mot, souvent en minuscules ou avec un
+   emoji, et une bio vide ou sans âge.
+3. **La moitié des vrais @ n'ont aucun chiffre, mais ils sont pris.** C'est la
+   tension à résoudre (lot 1, point 4) : les @ sans chiffre sont les plus
+   réalistes, et ce sont ceux qu'une recrue ne peut pas créer.
+
 ---
 
 ## 3. Le plan
 
-Principe : **on n'invente plus une forme et on ne la répète pas ; on tire dans
-des distributions réelles, et on mesure.** Les chantiers sont rangés par effet
-attendu pour le temps passé.
+Principe : **chaque proportion du générateur est réglée sur les chiffres du
+relevé (2.6)**, langue par langue quand elles diffèrent (la part de bios vides
+va de 11 % en allemand à 54 % en roumain). Les chantiers sont rangés par effet
+attendu pour le temps passé. Les cibles sont celles du relevé, à ± 5 points.
 
-### Lot 1 : tout le monde sur les @ variés (½ journée)
+### Lot 1 : le @ (1 jour)
 
-1. Supprimer le format classique : `composerIdentite` passe par
-   `composerIdentiteVariee` pour **tous** les thèmes (`THEMES_VARIES` disparaît).
-   Les thèmes gardent leurs mots, mais à moins d'un @ sur cinq.
-2. Donner à chaque thème ses `FINS_SANS_NOM_PAR_THEME` (aujourd'hui seulement
-   art et nutrition : un compte alpha_male n'a pas à s'appeler `slow.miles`).
-3. Revoir le nombre : aujourd'hui 80 % des @ finissent par 3 chiffres.
-   Plus d'années de naissance (`2003`, `03`), plus de chiffres au milieu
-   (`emma04.mrtn`), des répétitions (`777`, `22`), et des lettres en plus
-   à la place d'un nombre quand la forme le permet (`emmaaa`, `emma.x.o`).
-4. Tests : retourner « les autres labels gardent le format classique »
-   (`personaIdentite.test.ts`) ; la règle « au moins 900 racines par langue,
-   genre et thème » s'applique à toutes.
-
-Effet : la signature `prenom.mot123` tombe de 52 % à ~0 sur les nouveaux comptes.
+1. **Supprimer le format classique** : tous les thèmes passent par les @ variés
+   (`THEMES_VARIES` disparaît).
+2. **Ne plus mettre le thème dans le @** : le mot du thème passe de « toujours »
+   (classique) ou « une fois sur cinq » (variés) à **rare (≤ 5 %)**. Les mots
+   du quotidien restent, à petite dose.
+3. **Le nombre** : aujourd'hui 3 chiffres dans 74 % des @. Cible quand il y a
+   un nombre : 1 chiffre ~25 %, 2 chiffres ~30 %, 3 chiffres ~20 %,
+   4 chiffres ~10 % (presque jamais une année), 5 et plus ~15 %. Plus de
+   nombres au milieu (8 %).
+4. **Les @ sans chiffre** (51 % du réel, 0 % chez nous) : proposer à la recrue
+   le @ **sans chiffre** et lui dire d'ajouter un chiffre ou une lettre s'il est
+   pris. L'OS lit déjà le @ réellement créé (`handles_proposes`, 0444). On
+   obtient ainsi la forme du réel au lieu d'un nombre imposé. **Décision à prendre.**
+5. **Les silhouettes** : un seul mot sans séparateur en tête (~30 %), puis
+   `w.w`, `w_w`, `w` + nombre ; le point passe de 71 % à ~20 %, le tiret bas
+   reste ~20 %, sans séparateur ~60 %. Le @ ne commence par un prénom
+   qu'environ une fois sur quatre (surnom, nom de famille, mot quelconque).
+   Longueur moyenne visée : 12 caractères.
+6. **Tests** (`personaIdentite.test.ts`) : retourner « les autres labels
+   gardent le format classique », et ajouter les cibles ci-dessus.
 
 ### Lot 2 : les noms (1 à 2 jours)
 
-1. **Agrandir les listes** à partir de statistiques officielles (prénoms donnés
-   en 1996-2008, noms de famille les plus portés) : ~150 prénoms par genre et
-   ~200 noms par langue, **pondérés par leur fréquence réelle**, plus une part
-   (5 à 10 %) de prénoms d'origines présentes dans le pays (Yanis, Inès en
-   France ; Elif, Can en Allemagne).
-2. **Accorder le nom au genre** : `nomFeminin(nom, langue)` pour pl, cs, sk, bg,
-   ru, lt, lv, el, sl, hr (-ski → -ska, -ov → -ova, -ák → -áková, -as → -aitė…),
-   avec un test par langue. Le @ peut garder la forme sans accent.
-3. **Deux versions de chaque nom** : la forme ASCII pour le @, la forme
-   accentuée pour le nom affiché (Léa, Zoé, Dąbrowska, Růžičková).
-4. **Varier le nom affiché** (poids à régler sur le corpus du lot 5) : prénom
-   seul, prénom + initiale, diminutif (Alexandre → Alex, Magdalena → Magda),
-   tout en minuscules, prénom + emoji, surnom sans rapport. « Prénom Nom »
-   devient une forme parmi d'autres, plus la règle.
-5. **Découpler** : le @ ne reprend le prénom affiché qu'une fois sur deux
-   environ (surnom, nom de famille seul, deux mots).
+1. **Accorder le nom de famille au genre** : `nomFeminin(nom, langue)` pour pl,
+   cs, sk, bg, ru, lt, lv, el, sl, hr (-ski → -ska, -ov → -ova, -ák → -áková,
+   -as → -aitė…), avec un test par langue.
+2. **Les accents dans le nom affiché** (13 % des vrais noms en ont, 24 % en
+   hongrois) : une forme accentuée pour le nom affiché, la forme ASCII pour le @.
+3. **Le nom affiché**, cible du relevé : un seul mot ~65 % (prénom, surnom,
+   diminutif, ou le @ lui-même ~20 %), deux mots ~25 % (« Prénom Nom »
+   seulement ~5 %), trois mots ou plus ~10 % ; tout en minuscules ~30 %, emoji
+   ~25 %, ponctuation déco (`|`, `•`, `~`) ~15 %, chiffre ~10 %.
+4. **Agrandir les listes** à partir des statistiques officielles des naissances
+   1996-2008 : ~150 prénoms par genre et ~200 noms par langue, pondérés par
+   leur fréquence réelle, avec 5 à 10 % de prénoms d'origines présentes dans le
+   pays. (Le relevé ne sert pas ici : les noms affichés réels sont souvent des
+   surnoms, et on ne recopie aucun nom.)
 
 ### Lot 3 : les bios (1 jour)
 
-1. **Bio vide** pour une part des comptes (à régler sur le corpus, ~25-35 %).
-2. Les formes « prénom + âge » passent de 6 sur 14 à une minorité ; le prénom
-   n'apparaît plus dans la bio quand il est déjà dans le @ et le nom.
-3. Nouvelles formes : liste de centres d'intérêt (`📚 · 🎧 · ☕`), ville ou pays
-   seul (`📍 lyon`), signe astro, études (`psycho student`), phrase en anglais
-   dans un compte non anglophone (courant chez les 18-25 ans), juste des emojis.
+1. **Bio vide** à la part de la langue : de ~10 % (de) à ~50 % (ro), 32 % en
+   médiane.
+2. **L'âge et le prénom presque disparaissent** : âge ~5 % (53 % aujourd'hui),
+   année de naissance ~1 % (16 %), prénom ~5 % (55 %).
+3. **Des bios plus longues et plus variées** (médiane 39 caractères contre 19) :
+   plusieurs lignes ~20 %, drapeau ou 📍 + ville ~10 %, emojis seuls ~5 %,
+   centres d'intérêt séparés par `·` ou `|`, quelques bios en anglais dans les
+   comptes non anglophones (~5 %, jusqu'à 13 % en el et de).
 4. **10 à 15 phrases par famille et par langue** au lieu de 3 à 7, relues par
    un natif (le circuit de relecture native existe déjà).
-5. Jamais de lien, de « follow », ni le nom de l'application (inchangé).
+5. Jamais de lien, d'autre réseau, de « follow » ni le nom de l'application,
+   même si 20 % des vrais comptes renvoient vers un autre réseau.
 
 ### Lot 4 : pas deux fois la même chose côte à côte (1 jour)
 
 1. Au tirage, lire les ~30 derniers comptes **du même label et de la même
-   langue** et ceux **du même posteur**, et écarter ce qui s'y trouve déjà : même
-   forme de @, même mot, même nombre de chiffres, même nom de famille, même
-   famille de bio. C'est ce qui empêche « pogon, pogon, pogon ».
+   langue** et ceux **du même posteur**, et écarter ce qui s'y trouve déjà :
+   même silhouette de @, même mot, même nom de famille, même forme de nom
+   affiché, même famille de bio. C'est ce qui empêche « pogon, pogon, pogon ».
 2. Photo de profil : jamais une photo déjà portée par un autre compte (contrôle
    sur `avatar_url`, plus seulement `used_count`).
 
-### Lot 5 : apprendre des vrais comptes (1 à 2 jours, Apify)
+### Lot 5 : le relevé des vrais comptes (fait le 08/12)
 
-Pour régler les poids ailleurs qu'au jugé : relever avec Apify les **comptes
-ordinaires** (auteurs de commentaires sous des vidéos locales populaires, pas
-des créateurs) dans nos principales langues (en, hu, sr, it, pt-BR, tr, el, ro,
-de), quelques centaines par langue. On n'en garde que des **statistiques de
-forme** (part de @ avec point, tiret bas, nombre, année, longueur ; part de noms
-affichés en prénom seul, minuscules, emoji ; part de bios vides), **jamais les @
-eux-mêmes**. Ces chiffres deviennent les poids des lots 1 à 3, par langue.
+Fait (section 2.6 et annexe). À refaire si on ouvre une langue nouvelle, avec
+le même protocole (~0,55 $ par langue).
 
 ### Lot 6 : mesurer, pour ne pas revenir en arrière (½ journée)
 
-1. Un test vitest « empreinte » : 2 000 identités tirées par langue, avec des
-   plafonds (aucune forme de @ > 15 %, aucun nom de famille > 3 %, bios
-   « prénom + âge » < 15 %, part de bios vides dans une fourchette).
-2. La même mesure sur la base, chaque semaine, sur les comptes créés dans les
-   7 derniers jours (les requêtes de la section 2 servent de base).
+1. Un test vitest « empreinte » : 2 000 identités tirées par langue, comparées
+   aux cibles du relevé (± 5 points) ; aucune silhouette de @ > 35 %, aucun nom
+   de famille > 3 %.
+2. La même mesure sur la base chaque semaine, sur les comptes créés dans les
+   7 derniers jours (les requêtes de la section 2 et le script du relevé
+   servent de base).
 
 ### Ce qui ne change pas
 
-- Le @ reste en ASCII, 24 caractères au plus, avec un nombre quand la forme
-  est trop nue (sinon il est déjà pris et la recrue bloque).
+- Le @ reste en ASCII, 24 caractères au plus.
 - Rien ne change pour les comptes déjà créés sur TikTok : seuls les nouveaux
   comptes sont concernés, sauf décision ci-dessous.
 
@@ -207,13 +257,119 @@ eux-mêmes**. Ces chiffres deviennent les poids des lots 1 à 3, par langue.
    affiché et la photo avant la vague (TikTok le permet, le @ seulement tous
    les 30 jours) ? Proposition : oui pour les photos partagées et la bio modèle,
    non pour le @.
-3. **Bios vides** : d'accord pour qu'une part des comptes n'en ait pas ?
-4. **Budget Apify du lot 5** : quelques centaines de profils par langue, une
-   seule fois.
+3. **@ sans chiffre (lot 1, point 4)** : proposer à la recrue un @ sans chiffre
+   et la laisser ajouter ce qu'il faut s'il est pris (l'OS lit le @ réel) ?
+   C'est le seul moyen d'avoir la forme du réel, au prix d'un peu plus de
+   @ à relire.
+4. **Bios vides** : d'accord pour un tiers de comptes sans bio, comme le réel ?
 
 ## 5. Ordre proposé
 
-Lot 1 → Lot 2 (points 2 et 3 d'abord : accord au genre et accents) → Lot 3 →
-Lot 4 → Lot 6, et le lot 5 en parallèle dès qu'il est validé, pour régler les
-poids. Les lots 1 à 4 ne touchent que `_shared/persona*.ts` et leurs tests :
+Lot 1 → Lot 2 (accord au genre et accents d'abord) → Lot 3 → Lot 4 → Lot 6.
+Le relevé (lot 5) est fait : ses chiffres règlent directement les lots 1 à 3. Les lots 1 à 4 ne touchent que `_shared/persona*.ts` et leurs tests :
 un merge sur `main` redéploie `persona` et `manage-users`.
+
+---
+
+## Annexe : le relevé des vrais comptes (08/12)
+
+Relevé Apify du 08/12, 4,84 $ en tout. Pour chaque langue : 4 recherches TikTok de sujets 18-30 ans (études, salle, recettes, couple) depuis le pays, les 20 vidéos les plus commentées (créateurs différents), 30 commentaires par vidéo ; les auteurs des commentaires sont les « vrais comptes ». 150 d'entre eux tirés au hasard sont lus en entier (nom affiché, bio). Un profil sans vidéo ne rend ni nom ni bio : les mesures de nom et de bio portent sur les profils **actifs** (3 vidéos ou plus), les plus proches de nos comptes. « Nous » : nos comptes de la même langue créés depuis le 15/11, hors import Calyra.
+
+**Rien d'identifiant n'est gardé** : ni @, ni nom, ni bio. Seulement des proportions, et des mots vus chez plusieurs comptes différents. Le brut a été effacé après le calcul.
+
+| Langue | Pays | Vidéos | Commentateurs (@) | Profils lus | Profils actifs (≥ 3 vidéos) | Nos comptes comparés |
+| --- | --- | --- | --- | --- | --- | --- |
+| en | US | 20 | 600 | 146 | 64 | 121 |
+| hu | HU | 20 | 563 | 147 | 70 | 98 |
+| sr | RS | 20 | 575 | 146 | 56 | 104 |
+| it | IT | 20 | 598 | 149 | 77 | 68 |
+| pt-BR | BR | 20 | 597 | 147 | 66 | 74 |
+| tr | TR | 20 | 595 | 150 | 56 | 35 |
+| el | GR | 20 | 595 | 147 | 67 | 42 |
+| ro | RO | 20 | 587 | 146 | 85 | 45 |
+| de | DE | 20 | 598 | 147 | 65 | 35 |
+
+### Le @ (tous les commentateurs)
+
+Médiane des langues, puis par langue « vrais / nous » (en %).
+
+| Mesure | Vrais | Nous | en | hu | sr | it | pt-BR | tr | el | ro | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sans aucun chiffre | **51.3** | **0** | 57.7 / 1.7 | 40.7 / 0 | 42.8 / 0 | 61.5 / 0 | 52.4 / 0 | 40.8 / 0 | 53.4 / 2.4 | 43.6 / 2.2 | 51.3 / 0 |
+| Finit par 1 chiffre | **11** | **0** | 7.3 / 0 | 11 / 2 | 12.5 / 1 | 7.2 / 0 | 11.7 / 0 | 11.3 / 0 | 10.4 / 4.8 | 14.1 / 0 | 10.4 / 0 |
+| Finit par 2 chiffres | **13.9** | **6.7** | 10.7 / 5 | 16.3 / 5.1 | 14.1 / 6.7 | 13.9 / 4.4 | 11.7 / 6.8 | 16 / 14.3 | 9.9 / 9.5 | 14.7 / 8.9 | 10.9 / 5.7 |
+| Finit par 3 chiffres | **9.4** | **74.4** | 8.3 / 74.4 | 9.4 / 79.6 | 9.7 / 77.9 | 6.5 / 82.4 | 10.4 / 74.3 | 10.1 / 62.9 | 4.5 / 66.7 | 9.7 / 75.6 | 7.5 / 71.4 |
+| Finit par 4 chiffres | **6.7** | **13.2** | 3.7 / 13.2 | 7.6 / 11.2 | 8.2 / 11.5 | 4.2 / 10.3 | 6.7 / 13.5 | 5.5 / 14.3 | 5.7 / 14.3 | 7.3 / 11.1 | 6.9 / 17.1 |
+| Finit par 5 chiffres ou plus | **6.6** | **0** | 4.8 / 0.8 | 8.2 / 1 | 8.2 / 0 | 4.2 / 0 | 3 / 0 | 9.9 / 0 | 10.4 / 0 | 6.6 / 0 | 6.5 / 0 |
+| Année sur 4 chiffres (1985-2012) | **0.3** | **10.7** | 0 / 10.7 | 0.9 / 9.2 | 0.3 / 9.6 | 0.7 / 8.8 | 1 / 10.8 | 0.3 / 5.7 | 1.3 / 14.3 | 0.3 / 11.1 | 0.3 / 14.3 |
+| Année sur 2 chiffres | **5.1** | **4.8** | 3.3 / 5 | 7.5 / 2 | 7.5 / 4.8 | 6.4 / 2.9 | 5 / 6.8 | 6.4 / 5.7 | 4 / 4.8 | 5.1 / 4.4 | 3.5 / 2.9 |
+| Chiffres au milieu | **7.6** | **2.9** | 8.3 / 5 | 8.5 / 1 | 6.1 / 2.9 | 3.5 / 2.9 | 5.2 / 5.4 | 8.7 / 8.6 | 7.6 / 2.4 | 5.5 / 2.2 | 9.9 / 5.7 |
+| Contient un point | **20.8** | **71.4** | 15 / 68.6 | 17.9 / 74.5 | 21.9 / 82.7 | 21.4 / 76.5 | 20.8 / 67.6 | 16.3 / 71.4 | 18.8 / 73.8 | 24.7 / 68.9 | 27.8 / 60 |
+| Contient un tiret bas | **21.5** | **16.7** | 21.5 / 19 | 20.6 / 11.2 | 14.1 / 8.7 | 26.1 / 14.7 | 26.1 / 23 | 19.3 / 20 | 28.2 / 16.7 | 16.4 / 20 | 24.2 / 14.3 |
+| Aucun séparateur | **61.7** | **13.2** | 65.7 / 13.2 | 65.7 / 15.3 | 65.4 / 9.6 | 57 / 8.8 | 56.3 / 9.5 | 66.9 / 17.1 | 59.8 / 9.5 | 61.7 / 13.3 | 52.3 / 25.7 |
+| Deux séparateurs ou plus | **11.4** | **2.9** | 8 / 4.1 | 11.7 / 2 | 7.8 / 2.9 | 13.7 / 2.9 | 11.6 / 1.4 | 6.2 / 11.4 | 14.3 / 0 | 8.5 / 2.2 | 11.4 / 5.7 |
+| Finit par un tiret bas | **4.2** | **3.3** | 3 / 3.3 | 5.3 / 5.1 | 3.5 / 1.9 | 8 / 1.5 | 6.7 / 4.1 | 4.2 / 11.4 | 9.1 / 0 | 2.7 / 4.4 | 4 / 2.9 |
+| Lettre doublée à la fin | **10.2** | **5** | 11.7 / 5 | 9.8 / 4.1 | 8 / 2.9 | 12.2 / 10.3 | 10.2 / 4.1 | 17.5 / 5.7 | 9.9 / 2.4 | 3.9 / 6.7 | 11.7 / 8.6 |
+| Préfixe its/im/the/just… | **1.2** | **2.9** | 2.3 / 4.1 | 1.4 / 2 | 0.7 / 1 | 1.2 / 2.9 | 0.8 / 1.4 | 0.5 / 11.4 | 1.8 / 2.4 | 1 / 4.4 | 1.7 / 5.7 |
+| Commence par un prénom de nos listes | **26.7** | **86** | 14.8 / 86 | 19.2 / 81.6 | 28.3 / 87.5 | 31.4 / 89.7 | 27 / 93.2 | 13.8 / 77.1 | 26.7 / 83.3 | 36.3 / 91.1 | 24.9 / 85.7 |
+| Contient un nom de famille de nos listes | **6.2** | **11.5** | 3.2 / 9.9 | 8.3 / 8.2 | 8.5 / 11.5 | 6.2 / 19.1 | 13.6 / 10.8 | 5.4 / 2.9 | 3.9 / 11.9 | 7.5 / 15.6 | 2.5 / 14.3 |
+| @ par défaut « user123… » | **2.2** | **0** | 1.7 / 0 | 2.7 / 0 | 3.7 / 0 | 1.5 / 0 | 0.3 / 0 | 5.2 / 0 | 6.7 / 0 | 2 / 0 | 2.2 / 0 |
+| Longueur moyenne (caractères) | **11.9** | **15.2** | 11.8 / 13.9 | 11.1 / 15 | 11.9 / 15.2 | 12.4 / 15.7 | 12 / 15.8 | 11.2 / 13.8 | 12.2 / 16.9 | 12.6 / 15.9 | 11.1 / 14.4 |
+
+### Les silhouettes de @ les plus fréquentes
+
+`w` = un mot (lettres), `n3` = un nombre de 3 chiffres, séparateurs gardés : `emma.mrtn482` → `w.wn3`.
+
+| Langue | Vrais (commentateurs) | Nous |
+| --- | --- | --- |
+| en | `w` 36, `w_w` 7.7, `wn3` 6.2, `w.w` 6.2, `wn2` 6.2, `wn1` 3.7 | `w.wn3` 57, `w_wn3` 9.9, `wn3` 5.8, `wn4` 5, `w.wn4` 3.3, `w_wn4` 3.3 |
+| hu | `w` 23.4, `wn2` 9.9, `wn3` 6.9, `wn4` 6, `wn1` 6, `w.w` 5.5 | `w.wn3` 60.2, `wn3` 11.2, `w.wn4` 8.2, `w_wn3` 5.1, `w.wn1` 2, `wn4` 2 |
+| sr | `w` 24.3, `w.w` 8.7, `wn2` 8.3, `wn3` 7.7, `wn1` 6.6, `wn4` 6.3 | `w.wn3` 68.3, `w.wn4` 5.8, `wn3` 4.8, `w_wn3` 2.9, `wn4` 2.9, `w.wn2` 1.9 |
+| it | `w` 32.8, `w.w` 10, `wn2` 6.9, `w_w` 6.7, `wn3` 4.3, `wn4` 4 | `w.wn3` 61.8, `w_wn3` 10.3, `wn3` 8.8, `w.wn4` 7.4, `w.wn2` 2.9, `wn2.w` 1.5 |
+| pt-BR | `w` 25.6, `w.w` 8, `wn2` 6.9, `wn3` 6.9, `w_w` 6.5, `wn1` 5.7 | `w.wn3` 51.4, `w_wn3` 10.8, `w.wn4` 6.8, `wn3` 5.4, `wn4` 4.1, `w_wn2` 4.1 |
+| tr | `w` 27.9, `wn2` 7.9, `wn1` 5.9, `wn3` 5.9, `w.w` 4.9, `w_w` 3.7 | `w.wn3` 45.7, `w.wn2` 8.6, `wn3` 8.6, `wn4` 5.7, `w.wn2_` 2.9, `wn2` 2.9 |
+| el | `w` 26.6, `w_w` 7.4, `w.w` 6.9, `wn1` 6.9, `wn2` 5.2, `wn13` 4.7 | `w.wn3` 54.8, `w_wn3` 7.1, `w.wn1` 4.8, `w.wn2` 4.8, `w_wn4` 4.8, `w_wn2` 4.8 |
+| ro | `w` 22.5, `w.w` 9.5, `wn2` 9.2, `wn1` 8.9, `wn3` 6, `wn4` 5.8 | `w.wn3` 55.6, `wn3` 13.3, `w_wn4` 6.7, `w_wn3` 6.7, `w.wn2` 4.4, `wn3.w` 2.2 |
+| de | `w` 24.7, `w.w` 11.7, `w_w` 7.2, `wn2` 4.7, `wn4` 3.7, `wn1` 3.7 | `w.wn3` 54.3, `wn3` 14.3, `wn4` 8.6, `w_wn4` 5.7, `wn4_` 2.9, `w.w.wn3` 2.9 |
+
+### Le nom affiché (profils actifs)
+
+Médiane des langues, puis par langue « vrais / nous » (en %).
+
+| Mesure | Vrais | Nous | en | hu | sr | it | pt-BR | tr | el | ro | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Un seul mot | **66.2** | **0** | 73.4 / 0 | 70 / 0 | 60.7 / 0 | 66.2 / 0 | 56.1 / 0 | 71.4 / 0 | 62.7 / 0 | 49.4 / 0 | 67.7 / 0 |
+| Deux mots | **25.8** | **100** | 14.1 / 100 | 27.1 / 100 | 23.2 / 100 | 27.3 / 100 | 25.8 / 100 | 23.2 / 100 | 26.9 / 100 | 37.6 / 100 | 13.8 / 100 |
+| Trois mots ou plus | **9.4** | **0** | 9.4 / 0 | 0 / 0 | 16.1 / 0 | 6.5 / 0 | 13.6 / 0 | 3.6 / 0 | 7.5 / 0 | 11.8 / 0 | 10.8 / 0 |
+| Tout en minuscules | **28.6** | **0** | 29.7 / 0 | 28.6 / 0 | 28.6 / 0 | 28.6 / 0 | 36.4 / 0 | 33.9 / 0 | 25.4 / 0 | 18.8 / 0 | 36.9 / 0 |
+| Tout en majuscules | **3** | **0** | 4.7 / 0 | 1.4 / 0 | 5.4 / 0 | 2.6 / 0 | 0 / 0 | 0 / 0 | 3 / 0 | 5.9 / 0 | 3.1 / 0 |
+| Chaque mot capitalisé | **53.6** | **100** | 46.9 / 100 | 54.3 / 100 | 53.6 / 100 | 58.4 / 100 | 50 / 100 | 53.6 / 100 | 52.2 / 100 | 62.4 / 100 | 41.5 / 100 |
+| Avec emoji | **27.1** | **0** | 23.4 / 0 | 27.1 / 0 | 25 / 0 | 28.6 / 0 | 42.4 / 0 | 28.6 / 0 | 17.9 / 0 | 14.1 / 0 | 36.9 / 0 |
+| Avec accent | **12.9** | **0** | 6.2 / 0 | 24.3 / 0 | 10.7 / 0 | 7.8 / 0 | 15.2 / 0 | 21.4 / 0 | 14.9 / 0 | 12.9 / 0 | 10.8 / 0 |
+| Avec chiffre | **9.4** | **0** | 7.8 / 0 | 10 / 0 | 12.5 / 0 | 10.4 / 0 | 9.1 / 0 | 8.9 / 0 | 13.4 / 0 | 9.4 / 0 | 7.7 / 0 |
+| Ponctuation déco (| • ✦ ~ . _) | **15.6** | **0** | 15.6 / 0 | 14.3 / 0 | 16.1 / 0 | 13 / 0 | 18.2 / 0 | 19.6 / 0 | 9 / 0 | 12.9 / 0 | 20 / 0 |
+| Égal au @ | **20** | **0** | 25 / 0 | 20 / 0 | 16.1 / 0 | 16.9 / 0 | 21.2 / 0 | 1.8 / 0 | 20.9 / 0 | 24.7 / 0 | 16.9 / 0 |
+| « Prénom Nom » d'après nos listes | **4.5** | **100** | 0 / 100 | 7.1 / 100 | 10.7 / 100 | 6.5 / 100 | 4.5 / 100 | 0 / 97.1 | 4.5 / 100 | 15.3 / 100 | 0 / 100 |
+| Le @ commence par le 1er mot du nom | **49.4** | **85.6** | 43.8 / 84.3 | 45.7 / 80.6 | 51.8 / 85.6 | 49.4 / 88.2 | 50 / 91.9 | 30.4 / 77.1 | 55.2 / 83.3 | 67.1 / 88.9 | 40 / 85.7 |
+
+### La bio (profils actifs)
+
+Médiane des langues, puis par langue « vrais / nous » (en %).
+
+| Mesure | Vrais | Nous | en | hu | sr | it | pt-BR | tr | el | ro | de |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bio vide | **32.1** | **0** | 17.2 / 0 | 40 / 0 | 32.1 / 0 | 16.9 / 0 | 16.7 / 0 | 33.9 / 0 | 44.8 / 0 | 54.1 / 0 | 10.8 / 0 |
+| Emojis seulement | **4.5** | **0** | 3.1 / 0 | 5.7 / 0 | 8.9 / 0 | 2.6 / 0 | 4.5 / 0 | 7.1 / 0 | 4.5 / 0 | 2.4 / 0 | 9.2 / 0 |
+| Avec emoji | **39.3** | **59.5** | 45.3 / 60.3 | 37.1 / 55.1 | 39.3 / 61.5 | 51.9 / 52.9 | 54.5 / 59.5 | 33.9 / 51.4 | 29.9 / 61.9 | 22.4 / 51.1 | 63.1 / 60 |
+| Plusieurs lignes | **22.4** | **22.1** | 43.8 / 22.3 | 21.4 / 24.5 | 21.4 / 22.1 | 53.2 / 22.1 | 31.8 / 18.9 | 19.6 / 28.6 | 22.4 / 23.8 | 20 / 20 | 44.6 / 17.1 |
+| Avec un âge | **4.3** | **52.9** | 3.1 / 52.9 | 4.3 / 52 | 3.6 / 50 | 13 / 63.2 | 6.1 / 51.4 | 3.6 / 57.1 | 1.5 / 59.5 | 4.7 / 48.9 | 15.4 / 54.3 |
+| Avec une année de naissance | **1.4** | **16.3** | 1.6 / 14.9 | 1.4 / 16.3 | 1.8 / 17.3 | 0 / 8.8 | 4.5 / 21.6 | 0 / 11.4 | 0 / 11.9 | 0 / 17.8 | 3.1 / 20 |
+| Drapeau ou 📍 | **10.4** | **0** | 18.8 / 0 | 8.6 / 0 | 5.4 / 0 | 18.2 / 0 | 13.6 / 0 | 7.1 / 0 | 10.4 / 0 | 8.2 / 0 | 10.8 / 0 |
+| Autre réseau ou contact (ig, snap, @…) | **19.6** | **0** | 21.9 / 0 | 15.7 / 0 | 19.6 / 0 | 31.2 / 0 | 16.7 / 0 | 23.2 / 0 | 14.9 / 0 | 11.8 / 0 | 21.5 / 0 |
+| Répète le prénom du nom affiché | **6.2** | **55.1** | 6.2 / 53.7 | 7.1 / 55.1 | 10.7 / 53.8 | 19.5 / 63.2 | 4.5 / 56.8 | 3.6 / 48.6 | 3 / 64.3 | 5.9 / 51.1 | 13.8 / 60 |
+| En anglais (comptes non anglophones) | **3.6** | **0** | 0 / 0 | 2.9 / 1 | 3.6 / 0 | 6.5 / 0 | 1.5 / 0 | 5.4 / 0 | 13.4 / 0 | 3.5 / 0 | 13.8 / 0 |
+| Longueur médiane (bios non vides) | **39** | **19** | 51 / 21 | 24 / 22 | 25 / 20 | 41 / 13 | 39 / 13 | 19 / 21 | 34 / 15 | 47 / 19 | 41 / 11 |
+
+### Pas de vocabulaire commun
+
+Sur ~5 300 vrais @, aucun mot autre qu'un prénom ou un nom de famille ne revient chez 4 comptes différents d'une même langue. Un vrai @ ne parle pas d'un sujet ; une grande partie des nôtres porte un mot du thème du label.

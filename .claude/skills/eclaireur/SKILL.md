@@ -18,9 +18,10 @@ Depuis le 30/11, les éclaireurs passent chaque heure de 8 h à 21 h (Paris) :
 un sujet en attente est pris tout de suite ; sans sujet, la recherche libre se
 fait une fois par jour, et les autres passages s'arrêtent en une ligne.
 
-Depuis le 08/12, la file reçoit chaque matin huit sujets automatiques
-« Sources pour le label … » (`sources_sujets_du_jour`, 3 $ et 4 cartes chacun),
-choisis par la demande et à tour de rôle entre les labels d'import. Sur un
+Depuis le 08/12, la file reçoit chaque matin dix sujets automatiques
+« Sources pour le label … » (`sources_sujets_du_jour`, 2,50 $ et 3 cartes
+chacun), au moins deux par application, choisis par la demande et à tour de
+rôle entre les labels d'import. Sur un
 sujet qui a un `label_id`, chaque carte ressemble aux modèles du label (même
 format, même ton, même public) et nomme le label : lis trois slides d'un modèle
 avant de chercher (`eclaireur/AGENT.md`, « Choisir où chercher »).

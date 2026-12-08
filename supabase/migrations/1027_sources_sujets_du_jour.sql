@@ -15,13 +15,17 @@
 --     Un label qui a déjà un sujet en attente ou pris est sauté. Pour chaque label choisi, un sujet
 --     « Sources pour le label <nom> (<slug>) », une consigne qui nomme 3 à 5 modèles (ses sources, les meilleures
 --     perf_moyenne d'abord, complétées par ses comptes de la Bible s'il en a moins de trois), les langues de nos
---     comptes actifs sur le label (sinon {en}), 3 $ et 4 cartes.
+--     comptes actifs sur le label (sinon {en}), 2,50 $ et 3 cartes : 25 $ par jour pour 10 sujets.
+--   * Une part par appli : chaque application qui a des labels choisissables (Sophia, Calyra, Artura, Atala…) en
+--     reçoit au moins 2, les meilleurs scores de l'appli ; les places qui restent vont aux meilleurs scores, toutes
+--     applis confondues. Sans ça, les labels Calyra et Artura (réserve à 0) prenaient toutes les places.
 --   * p_executer = false (par défaut) : rend les lignes qu'elle créerait, avec les parts du score, sans rien écrire.
 --     p_executer = true : les crée par `sources_sujet_ajouter`. Idempotente par jour : les sujets automatiques déjà
 --     créés pour p_jour (marqués « (auto:sujets_du_jour) » à la fin de la consigne, `cree_par` étant un uuid) sont
 --     décomptés de p_nb, et un label qui a déjà un sujet ce jour-là n'en reçoit pas un deuxième : un deuxième
 --     appel le même jour ne crée rien (au plus, il complète jusqu'à p_nb avec d'autres labels).
---   * Tâche planifiée `sources-sujets-du-jour` à 5 h 40 UTC, avant le premier réveil des éclaireurs (8 h Paris).
+--   * Tâche planifiée `sources-sujets-du-jour` à 5 h 40 UTC (10 sujets), avant le premier réveil des éclaireurs
+--     (8 h Paris).
 --
 -- Rien d'existant ne change : une fonction et une tâche planifiée en plus.
 --
@@ -32,7 +36,7 @@ set lock_timeout = '5s';
 
 create or replace function public.sources_sujets_du_jour(
   p_jour date default current_date,
-  p_nb integer default 8,
+  p_nb integer default 10,
   p_executer boolean default false)
 returns jsonb
 language plpgsql
@@ -42,7 +46,7 @@ as $function$
 declare
   v_marque constant text := '(auto:sujets_du_jour)';
   v_jour date := coalesce(p_jour, current_date);
-  v_nb integer := least(greatest(coalesce(p_nb, 8), 0), 30);
+  v_nb integer := least(greatest(coalesce(p_nb, 10), 0), 30);
   v_deja integer;
   v_reste integer;
   v_lignes jsonb;
@@ -66,7 +70,9 @@ begin
     select compte_reference_id, perf_moyenne from piste_comptes_reference
   ),
   base as (
-    select l.id as label_id, l.nom, l.slug, l.genre, lr.demande_jour, lr.reserve_jours,
+    select l.id as label_id, l.nom, l.slug, l.genre, l.application_id,
+           (select a.nom from applications a where a.id = l.application_id) as application,
+           lr.demande_jour, lr.reserve_jours,
            (select count(*) from compte_reference_labels crl
               join comptes_reference r on r.id = crl.compte_reference_id and r.is_active
              where crl.label_id = l.id) as sources,
@@ -130,19 +136,31 @@ begin
       from base b
      where jsonb_array_length(b.modeles) > 0
   ),
+  total as (
+    select sc.*,
+           sc.p_demande + sc.p_reserve + sc.p_sources + sc.p_propositions + sc.p_rotation as score
+      from score sc
+  ),
+  rang as (
+    select t.*,
+           -- Le rang du label dans son appli : les 2 premiers de chaque appli passent d'abord.
+           row_number() over (partition by t.application_id
+                              order by t.score desc, t.demande_jour desc, t.slug) as rang_appli
+      from total t
+  ),
   choix as (
     select sc.*,
-           sc.p_demande + sc.p_reserve + sc.p_sources + sc.p_propositions + sc.p_rotation as score,
            coalesce(sc.langues, array['en']) as langues_sujet,
            (select string_agg('@' || h, ', ' order by o) from jsonb_array_elements_text(sc.modeles) with ordinality t(h, o)) as modeles_txt
-      from score sc
-     order by sc.p_demande + sc.p_reserve + sc.p_sources + sc.p_propositions + sc.p_rotation desc,
-              sc.demande_jour desc, sc.slug
+      from rang sc
+     order by (sc.rang_appli <= 2) desc, sc.score desc, sc.demande_jour desc, sc.slug
      limit v_reste
   )
   select coalesce(jsonb_agg(jsonb_build_object(
            'label_id', c.label_id,
            'slug', c.slug,
+           'application', c.application,
+           'part_appli', c.rang_appli <= 2,
            'score', c.score,
            'parts', jsonb_build_object(
              'p_demande', c.p_demande, 'p_reserve', c.p_reserve, 'p_sources', c.p_sources,
@@ -170,8 +188,8 @@ begin
              round(c.demande_jour)::int, coalesce(c.reserve_jours::text, '?'), c.sources, c.propositions_7j,
              v_marque),
            'langues', to_jsonb(c.langues_sujet),
-           'budget_usd', 3,
-           'cartes_max', 4,
+           'budget_usd', 2.5,
+           'cartes_max', 3,
            'jour', v_jour)
          order by c.score desc, c.demande_jour desc, c.slug), '[]'::jsonb)
     into v_lignes
@@ -184,8 +202,8 @@ begin
              v_ligne->>'consigne',
              array(select jsonb_array_elements_text(v_ligne->'langues')),
              (v_ligne->>'label_id')::uuid,
+             2.5,
              3,
-             4,
              v_jour);
       v_crees := v_crees || jsonb_build_object('id', s.id, 'slug', v_ligne->>'slug', 'jour', s.jour);
     end loop;
@@ -202,7 +220,7 @@ end;
 $function$;
 
 comment on function public.sources_sujets_du_jour(date, integer, boolean) is
-  'Sources (1027) : choisit jusqu''à p_nb labels d''import (demande, réserve basse, peu de sources, peu de cartes récentes, rotation sur 3 jours) et leur prépare un sujet d''éclaireur qui nomme leurs modèles. p_executer = false : rend les lignes sans rien écrire ; true : les crée par sources_sujet_ajouter (3 $, 4 cartes), idempotente par jour. Tâche planifiée sources-sujets-du-jour à 5 h 40 UTC.';
+  'Sources (1027) : choisit jusqu''à p_nb labels d''import (demande, réserve basse, peu de sources, peu de cartes récentes, rotation sur 3 jours) et leur prépare un sujet d''éclaireur qui nomme leurs modèles. au moins 2 par appli, puis les meilleurs scores. p_executer = false : rend les lignes sans rien écrire ; true : les crée par sources_sujet_ajouter (2,50 $, 3 cartes), idempotente par jour. Tâche planifiée sources-sujets-du-jour à 5 h 40 UTC.';
 
 revoke all on function public.sources_sujets_du_jour(date, integer, boolean) from public, anon, authenticated;
 grant execute on function public.sources_sujets_du_jour(date, integer, boolean) to service_role, postgres;
@@ -213,6 +231,6 @@ begin
     perform cron.unschedule('sources-sujets-du-jour');
   end if;
   perform cron.schedule('sources-sujets-du-jour', '40 5 * * *', $c$
-    select public.sources_sujets_du_jour(current_date, 8, true)
+    select public.sources_sujets_du_jour(current_date, 10, true)
   $c$);
 end $$;

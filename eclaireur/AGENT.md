@@ -163,10 +163,11 @@ select r.handle_tiktok, p.perf_moyenne
   auquel le compte ressemble (« pour smart_girl : même format que @b3tteryou »).
 
 Depuis le 08/12 (1027), `sources_sujets_du_jour` met chaque matin (5 h 40 UTC)
-huit sujets « Sources pour le label … » dans la file : les labels d'import les
-plus demandés, à réserve basse, avec peu de sources et peu de cartes récentes,
-à tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
-Chacun a 3 $ et 4 cartes : fais-le vite, rends-le, le suivant attend.
+dix sujets « Sources pour le label … » dans la file : au moins deux par
+application (Sophia, Calyra, Artura…), puis les labels d'import les plus
+demandés, à réserve basse, avec peu de sources et peu de cartes récentes, à
+tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
+Chacun a 2,50 $ et 3 cartes : fais-le vite, rends-le, le suivant attend.
 
 **En recherche libre**, reste dans ton couloir :
 

@@ -7,10 +7,36 @@
   "accroche": "(4 slides ; légende #survivalmode)"
  },
  "titre": {
-  "en": "What a painting tells you based on where the path goes"
+  "en": "What a painting tells you based on where the path goes",
+  "de": "Was ein Gemälde verrät, je nachdem wohin der Weg führt",
+  "fr": "Ce qu'un tableau révèle selon où mène le chemin",
+  "it": "Cosa ti dice un quadro in base a dove porta il sentiero",
+  "es": "Lo que dice un cuadro según adónde lleva el camino",
+  "pt-BR": "O que uma pintura te diz pelo rumo do caminho",
+  "nl": "Wat een schilderij je vertelt aan de hand van waar het pad heen gaat",
+  "pl": "Co mówi obraz w zależności od tego, dokąd prowadzi ścieżka",
+  "tr": "Bir tablo, yolun nereye gittiğine göre sana ne anlatır",
+  "sr": "Šta ti slika govori po tome kuda vodi staza",
+  "hu": "Mit árul el egy festmény abból, merre vezet az ösvény",
+  "ro": "Ce îți spune un tablou după locul unde duce drumul",
+  "lv": "Ko glezna atklāj par to, kurp ved taka",
+  "cs": "Co ti řekne obraz podle toho, kam vede cesta"
  },
  "legendes": {
-  "en": "which path would you take? 🌳\n#art #paintings #arthistory #slowliving #landscape"
+  "en": "which path would you take? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "de": "welchen Weg würdest du nehmen? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "fr": "tu prendrais quel chemin ? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "it": "tu che sentiero prenderesti? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "es": "¿qué camino tomarías tú? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "pt-BR": "que caminho você seguiria? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "nl": "welk pad zou jij nemen? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "pl": "która ścieżka jest twoja? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "tr": "sen hangi yolu seçerdin? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "sr": "koji put je tvoj? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "hu": "te melyik ösvényt választanád? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "ro": "tu ce drum ai alege? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "lv": "kuru taku tu izvēlētos? 🌳\n#art #paintings #arthistory #slowliving #landscape",
+  "cs": "kterou cestu si vybereš? 🌳\n#art #paintings #arthistory #slowliving #landscape"
  },
  "musique": {
   "titre": "original sound",
@@ -68,6 +94,45 @@
    },
    "en": {
     "titre": "What a painting tells you based on {where the path goes}"
+   },
+   "de": {
+    "titre": "Was ein Gemälde verrät, je nachdem {wohin der Weg führt}"
+   },
+   "fr": {
+    "titre": "Ce qu'un tableau révèle selon {où mène le chemin}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un quadro in base a {dove porta il sentiero}"
+   },
+   "es": {
+    "titre": "Lo que dice un cuadro según {adónde lleva el camino}"
+   },
+   "pt-BR": {
+    "titre": "O que uma pintura te diz {pelo rumo do caminho}"
+   },
+   "nl": {
+    "titre": "Wat een schilderij je vertelt aan de hand van {waar het pad heen gaat}"
+   },
+   "pl": {
+    "titre": "Co mówi obraz w zależności od tego, {dokąd prowadzi ścieżka}"
+   },
+   "tr": {
+    "titre": "Bir tablo, {yolun nereye gittiğine} göre sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti slika govori po tome {kuda vodi staza}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy festmény abból, {merre vezet az ösvény}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un tablou după {locul unde duce drumul}"
+   },
+   "lv": {
+    "titre": "Ko glezna atklāj par to, {kurp ved taka}"
+   },
+   "cs": {
+    "titre": "Co ti řekne obraz podle toho, {kam vede cesta}"
    }
   },
   {
@@ -76,6 +141,58 @@
    "en": {
     "titre": "Straight ahead",
     "texte": "A long road under tall trees and one person walking it. Troyon painted the kind of path you trust."
+   },
+   "de": {
+    "titre": "Geradeaus",
+    "texte": "Eine lange Straße unter hohen Bäumen und ein einziger Mensch darauf. Troyon malte einen Weg, dem man vertraut."
+   },
+   "fr": {
+    "titre": "Tout droit",
+    "texte": "Une longue route sous de grands arbres, et une seule personne dessus. Troyon a peint le genre de chemin auquel on fait confiance."
+   },
+   "it": {
+    "titre": "Sempre dritto",
+    "texte": "Una lunga strada sotto alberi alti e una sola persona che la percorre. Troyon ha dipinto il tipo di sentiero di cui ti fidi."
+   },
+   "es": {
+    "titre": "Todo recto",
+    "texte": "Un camino largo bajo árboles altos y una sola persona recorriéndolo. Troyon pintó el tipo de camino en el que confías."
+   },
+   "pt-BR": {
+    "titre": "Em frente",
+    "texte": "Uma estrada longa sob árvores altas e uma pessoa caminhando por ela. Troyon pintou o tipo de caminho em que dá para confiar."
+   },
+   "nl": {
+    "titre": "Rechtdoor",
+    "texte": "Een lange weg onder hoge bomen en één persoon die erover loopt. Troyon schilderde het soort pad dat je vertrouwt."
+   },
+   "pl": {
+    "titre": "Prosto przed siebie",
+    "texte": "Długa droga pod wysokimi drzewami i jedna idąca nią osoba. Troyon namalował ścieżkę, której można zaufać."
+   },
+   "tr": {
+    "titre": "Dümdüz ileri",
+    "texte": "Uzun ağaçların altında uzun bir yol ve üzerinde yürüyen tek bir kişi. Troyon güvenebileceğin türden bir yolu resmetti."
+   },
+   "sr": {
+    "titre": "Pravo napred",
+    "texte": "Dug put ispod visokog drveća i jedna osoba koja njime hoda. Troyon je naslikao stazu kojoj veruješ."
+   },
+   "hu": {
+    "titre": "Egyenesen előre",
+    "texte": "Hosszú út magas fák alatt, rajta egyetlen ember. Troyon olyan ösvényt festett, amiben megbízol."
+   },
+   "ro": {
+    "titre": "Drept înainte",
+    "texte": "Un drum lung sub copaci înalți și un singur om pe el. Troyon a pictat genul de drum în care ai încredere."
+   },
+   "lv": {
+    "titre": "Taisni uz priekšu",
+    "texte": "Garš ceļš zem augstiem kokiem un viens cilvēks uz tā. Troyon uzgleznoja taku, kurai var uzticēties."
+   },
+   "cs": {
+    "titre": "Rovně",
+    "texte": "Dlouhá cesta pod vysokými stromy a jeden člověk na ní. Troyon namaloval cestu, které věříš."
    }
   },
   {
@@ -84,6 +201,58 @@
    "en": {
     "titre": "Toward the light",
     "texte": "Corot made the lane dark and the end of it bright, so your eye walks there on its own. I look at one painting a day on Artura, and now I catch details everywhere."
+   },
+   "de": {
+    "titre": "Zum Licht",
+    "texte": "Corot machte den Weg dunkel und sein Ende hell, also läuft dein Blick ganz von selbst dorthin. Ich schaue mir auf Artura jeden Tag ein Gemälde an, und jetzt sehe ich überall Details."
+   },
+   "fr": {
+    "titre": "Vers la lumière",
+    "texte": "Corot a rendu l'allée sombre et son bout lumineux, alors ton œil y va tout seul. Je regarde un tableau par jour sur Artura, et maintenant je remarque des détails partout."
+   },
+   "it": {
+    "titre": "Verso la luce",
+    "texte": "Corot ha reso scuro il viottolo e luminosa la fine, così il tuo occhio ci arriva da solo. Guardo un quadro al giorno su Artura, e ora noto dettagli ovunque."
+   },
+   "es": {
+    "titre": "Hacia la luz",
+    "texte": "Corot hizo oscuro el sendero y luminoso su final, así que tu mirada va sola hasta allí. Miro un cuadro al día en Artura, y ahora veo detalles por todas partes."
+   },
+   "pt-BR": {
+    "titre": "Rumo à luz",
+    "texte": "Corot deixou a trilha escura e o fim dela claro, então seu olhar vai até lá sozinho. Vejo uma pintura por dia no app Artura, e agora noto detalhes em todo lugar."
+   },
+   "nl": {
+    "titre": "Naar het licht",
+    "texte": "Corot maakte het laantje donker en het einde ervan licht, zodat je oog er vanzelf heen loopt. Ik bekijk elke dag één schilderij in de app Artura, en nu zie ik overal details."
+   },
+   "pl": {
+    "titre": "Ku światłu",
+    "texte": "Corot zrobił aleję ciemną, a jej koniec jasny, więc wzrok sam tam idzie. Codziennie oglądam jeden obraz w aplikacji Artura i teraz wszędzie wyłapuję szczegóły."
+   },
+   "tr": {
+    "titre": "Işığa doğru",
+    "texte": "Corot patikayı karanlık, sonunu aydınlık yaptı; gözün oraya kendiliğinden gidiyor. Artura uygulamasında her gün bir tabloya bakıyorum ve artık her yerde detay yakalıyorum."
+   },
+   "sr": {
+    "titre": "Ka svetlu",
+    "texte": "Corot je stazu učinio tamnom, a njen kraj svetlim, pa ti pogled sam ide tamo. Svaki dan gledam jednu sliku u aplikaciji Artura i sad svuda primećujem detalje."
+   },
+   "hu": {
+    "titre": "A fény felé",
+    "texte": "Corot sötétre festette az utat, a végét pedig világosra, így a szemed magától odasétál. Az Artura alkalmazásban minden nap megnézek egy festményt, és most már mindenhol észreveszem a részleteket."
+   },
+   "ro": {
+    "titre": "Spre lumină",
+    "texte": "Corot a făcut aleea întunecată și capătul ei luminos, așa că ochiul tău ajunge singur acolo. În aplicația Artura mă uit la un tablou pe zi, iar acum observ detalii peste tot."
+   },
+   "lv": {
+    "titre": "Pretī gaismai",
+    "texte": "Corot aleju padarīja tumšu, bet tās galu gaišu, tāpēc tava acs pati aizklīst turp. Lietotnē Artura es katru dienu aplūkoju vienu gleznu, un tagad pamanu detaļas visur."
+   },
+   "cs": {
+    "titre": "Ke světlu",
+    "texte": "Corot nechal alej tmavou a její konec světlý, takže tam tvé oko dojde samo. V aplikaci Artura si každý den prohlížím jeden obraz a teď si všímám detailů všude."
    }
   },
   {
@@ -92,6 +261,58 @@
    "en": {
     "titre": "Over the rocks",
     "texte": "A rough path through stones and trees, water somewhere below. Harpignies painted the long way round."
+   },
+   "de": {
+    "titre": "Über die Felsen",
+    "texte": "Ein holpriger Pfad zwischen Steinen und Bäumen, irgendwo unten Wasser. Harpignies malte den langen Umweg."
+   },
+   "fr": {
+    "titre": "Par les rochers",
+    "texte": "Un sentier rugueux entre pierres et arbres, de l'eau quelque part en contrebas. Harpignies a peint le chemin le plus long."
+   },
+   "it": {
+    "titre": "Tra le rocce",
+    "texte": "Un sentiero accidentato tra pietre e alberi, l'acqua da qualche parte più in basso. Harpignies ha dipinto la strada più lunga."
+   },
+   "es": {
+    "titre": "Por las rocas",
+    "texte": "Un sendero áspero entre piedras y árboles, agua en algún lugar más abajo. Harpignies pintó el camino largo."
+   },
+   "pt-BR": {
+    "titre": "Pelas pedras",
+    "texte": "Um caminho áspero entre pedras e árvores, com água em algum lugar lá embaixo. Harpignies pintou o caminho mais longo."
+   },
+   "nl": {
+    "titre": "Over de rotsen",
+    "texte": "Een ruw pad tussen stenen en bomen, ergens beneden water. Harpignies schilderde de lange omweg."
+   },
+   "pl": {
+    "titre": "Przez skały",
+    "texte": "Wyboista ścieżka wśród kamieni i drzew, gdzieś w dole woda. Harpignies namalował dłuższą drogę."
+   },
+   "tr": {
+    "titre": "Kayaların üstünden",
+    "texte": "Taşlar ve ağaçlar arasından geçen engebeli bir yol, aşağıda bir yerde su. Harpignies uzun yolu resmetti."
+   },
+   "sr": {
+    "titre": "Preko stena",
+    "texte": "Neravna staza kroz kamenje i drveće, negde dole voda. Harpignies je naslikao duži put."
+   },
+   "hu": {
+    "titre": "A sziklákon át",
+    "texte": "Göröngyös ösvény kövek és fák között, valahol lent víz. Harpignies a hosszabb kerülőutat festette meg."
+   },
+   "ro": {
+    "titre": "Peste stânci",
+    "texte": "O potecă aspră printre pietre și copaci, cu apă undeva dedesubt. Harpignies a pictat drumul cel lung."
+   },
+   "lv": {
+    "titre": "Pāri akmeņiem",
+    "texte": "Nelīdzena taka starp akmeņiem un kokiem, kaut kur lejā ūdens. Harpignies uzgleznoja garo ceļu apkārt."
+   },
+   "cs": {
+    "titre": "Přes skály",
+    "texte": "Hrbolatá stezka mezi kameny a stromy, někde dole voda. Harpignies namaloval delší cestu oklikou."
    }
   },
   {
@@ -100,6 +321,58 @@
    "en": {
     "titre": "Into a village",
     "texte": "A sunny street, a wooden staircase, a woman in a doorway. Corot painted a path that ends at someone's home."
+   },
+   "de": {
+    "titre": "In ein Dorf",
+    "texte": "Eine sonnige Straße, eine Holztreppe, eine Frau in einer Tür. Corot malte einen Weg, der bei jemandem zu Hause endet."
+   },
+   "fr": {
+    "titre": "Vers un village",
+    "texte": "Une rue ensoleillée, un escalier en bois, une femme sur le pas d'une porte. Corot a peint un chemin qui finit chez quelqu'un."
+   },
+   "it": {
+    "titre": "Verso un villaggio",
+    "texte": "Una strada assolata, una scala di legno, una donna sulla soglia. Corot ha dipinto un sentiero che finisce a casa di qualcuno."
+   },
+   "es": {
+    "titre": "Hacia un pueblo",
+    "texte": "Una calle soleada, una escalera de madera, una mujer en una puerta. Corot pintó un camino que termina en casa de alguien."
+   },
+   "pt-BR": {
+    "titre": "Rumo a uma vila",
+    "texte": "Uma rua ensolarada, uma escada de madeira, uma mulher na porta. Corot pintou um caminho que termina na casa de alguém."
+   },
+   "nl": {
+    "titre": "Een dorp in",
+    "texte": "Een zonnige straat, een houten trap, een vrouw in een deuropening. Corot schilderde een pad dat eindigt bij iemands huis."
+   },
+   "pl": {
+    "titre": "Do wioski",
+    "texte": "Słoneczna ulica, drewniane schody, kobieta w drzwiach. Corot namalował ścieżkę, która kończy się u kogoś w domu."
+   },
+   "tr": {
+    "titre": "Bir köye doğru",
+    "texte": "Güneşli bir sokak, ahşap bir merdiven, kapıda bir kadın. Corot birinin evinde biten bir yolu resmetti."
+   },
+   "sr": {
+    "titre": "Ka selu",
+    "texte": "Sunčana ulica, drvene stepenice, žena na vratima. Corot je naslikao stazu koja se završava kod nečije kuće."
+   },
+   "hu": {
+    "titre": "Be a faluba",
+    "texte": "Napos utca, falépcső, egy nő az ajtóban. Corot olyan ösvényt festett, ami valakinek az otthonánál ér véget."
+   },
+   "ro": {
+    "titre": "Spre un sat",
+    "texte": "O stradă însorită, o scară de lemn, o femeie în prag. Corot a pictat un drum care se termină la casa cuiva."
+   },
+   "lv": {
+    "titre": "Uz ciematu",
+    "texte": "Saulaina iela, koka kāpnes, sieviete durvīs. Corot uzgleznoja taku, kas beidzas pie kāda mājām."
+   },
+   "cs": {
+    "titre": "Do vesnice",
+    "texte": "Slunná ulice, dřevěné schody, žena ve dveřích. Corot namaloval cestu, která končí u někoho doma."
    }
   }
  ]

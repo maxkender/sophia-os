@@ -7,10 +7,36 @@
   "accroche": "(6 slides ; légende #innervoice)"
  },
  "titre": {
-  "en": "What a self-portrait tells you based on where the artist is looking"
+  "en": "What a self-portrait tells you based on where the artist is looking",
+  "de": "Was ein Selbstporträt verrät, je nachdem wohin der Künstler schaut",
+  "fr": "Ce qu'un autoportrait révèle selon où regarde l'artiste",
+  "it": "Cosa ti dice un autoritratto in base a dove guarda l'artista",
+  "es": "Lo que dice un autorretrato según hacia dónde mira el artista",
+  "pt-BR": "O que um autorretrato te diz pelo lugar para onde o artista olha",
+  "nl": "Wat een zelfportret je vertelt aan de hand van waar de schilder kijkt",
+  "pl": "Co mówi autoportret w zależności od tego, gdzie patrzy artysta",
+  "tr": "Bir otoportre, sanatçının nereye baktığına göre sana ne anlatır",
+  "sr": "Šta ti autoportret govori po tome gde umetnik gleda",
+  "hu": "Mit árul el egy önarckép abból, hová néz a festő",
+  "ro": "Ce îți spune un autoportret după direcția în care privește pictorul",
+  "lv": "Ko pašportrets atklāj par to, kurp skatās mākslinieks",
+  "cs": "Co ti řekne autoportrét podle toho, kam se malíř dívá"
  },
  "legendes": {
-  "en": "how would you paint yourself? 🪞\n#art #paintings #selfportrait #arthistory #slowliving"
+  "en": "how would you paint yourself? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "de": "wie würdest du dich malen? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "fr": "et toi, tu te peindrais comment ? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "it": "tu come ti dipingeresti? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "es": "¿cómo te pintarías tú? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "pt-BR": "como você se pintaria? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "nl": "hoe zou jij jezelf schilderen? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "pl": "jak wyglądałby twój autoportret? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "tr": "sen kendini nasıl resmederdin? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "sr": "kako bi izgledao tvoj autoportret? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "hu": "te hogyan festenéd meg magad? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "ro": "tu cum te-ai picta? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "lv": "kā tu uzgleznotu sevi? 🪞\n#art #paintings #selfportrait #arthistory #slowliving",
+  "cs": "jak by vypadal tvůj autoportrét? 🪞\n#art #paintings #selfportrait #arthistory #slowliving"
  },
  "musique": {
   "titre": "Always The Same",
@@ -68,6 +94,45 @@
    },
    "en": {
     "titre": "What a self-portrait tells you based on {where the artist is looking}"
+   },
+   "de": {
+    "titre": "Was ein Selbstporträt verrät, je nachdem {wohin der Künstler schaut}"
+   },
+   "fr": {
+    "titre": "Ce qu'un autoportrait révèle selon {où regarde l'artiste}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un autoritratto in base a {dove guarda l'artista}"
+   },
+   "es": {
+    "titre": "Lo que dice un autorretrato según {hacia dónde mira el artista}"
+   },
+   "pt-BR": {
+    "titre": "O que um autorretrato te diz {pelo lugar para onde o artista olha}"
+   },
+   "nl": {
+    "titre": "Wat een zelfportret je vertelt aan de hand van {waar de schilder kijkt}"
+   },
+   "pl": {
+    "titre": "Co mówi autoportret w zależności od tego, {gdzie patrzy artysta}"
+   },
+   "tr": {
+    "titre": "Bir otoportre, sanatçının {nereye baktığına} göre sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti autoportret govori po tome {gde umetnik gleda}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy önarckép abból, {hová néz a festő}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un autoportret după {direcția în care privește pictorul}"
+   },
+   "lv": {
+    "titre": "Ko pašportrets atklāj par to, {kurp skatās mākslinieks}"
+   },
+   "cs": {
+    "titre": "Co ti řekne autoportrét podle toho, {kam se malíř dívá}"
    }
   },
   {
@@ -76,6 +141,58 @@
    "en": {
     "titre": "Over the shoulder",
     "texte": "Van Dyck was about twenty-one when he painted this. He turns and catches your eye, like someone who knows he's good."
+   },
+   "de": {
+    "titre": "Über die Schulter",
+    "texte": "Van Dyck war etwa einundzwanzig, als er das malte. Er dreht sich um und fängt deinen Blick, wie jemand, der weiß, dass er gut ist."
+   },
+   "fr": {
+    "titre": "Par-dessus l'épaule",
+    "texte": "Van Dyck avait environ vingt et un ans quand il l'a peint. Il se retourne et accroche ton regard, comme quelqu'un qui sait qu'il est doué."
+   },
+   "it": {
+    "titre": "Da sopra la spalla",
+    "texte": "Van Dyck aveva circa ventun anni quando lo dipinse. Si gira e incrocia il tuo sguardo, come uno che sa di essere bravo."
+   },
+   "es": {
+    "titre": "Por encima del hombro",
+    "texte": "Van Dyck tenía unos veintiún años cuando lo pintó. Se gira y te sostiene la mirada, como alguien que sabe que es bueno."
+   },
+   "pt-BR": {
+    "titre": "Por cima do ombro",
+    "texte": "Van Dyck tinha uns vinte e um anos quando pintou isto. Ele se vira e te encara, como quem sabe que é bom."
+   },
+   "nl": {
+    "titre": "Over de schouder",
+    "texte": "Van Dyck was een jaar of eenentwintig toen hij dit schilderde. Hij draait zich om en vangt je blik, als iemand die weet dat hij goed is."
+   },
+   "pl": {
+    "titre": "Przez ramię",
+    "texte": "Van Dyck miał jakieś dwadzieścia jeden lat, kiedy to namalował. Odwraca się i łapie twój wzrok, jak ktoś, kto wie, że jest dobry."
+   },
+   "tr": {
+    "titre": "Omzunun üstünden",
+    "texte": "Van Dyck bunu yaptığında yirmi bir yaşlarındaydı. Dönüp gözünü yakalıyor, iyi olduğunu bilen biri gibi."
+   },
+   "sr": {
+    "titre": "Preko ramena",
+    "texte": "Van Dyck je imao oko dvadeset jednu godinu kad je ovo naslikao. Okreće se i hvata tvoj pogled, kao neko ko zna da je dobar."
+   },
+   "hu": {
+    "titre": "A válla fölött",
+    "texte": "Van Dyck nagyjából huszonegy éves volt, amikor ezt festette. Megfordul, és elkapja a tekinteted, mint aki tudja, hogy jó."
+   },
+   "ro": {
+    "titre": "Peste umăr",
+    "texte": "Van Dyck avea cam douăzeci și unu de ani când l-a pictat. Se întoarce și îți prinde privirea, ca cineva care știe că e bun."
+   },
+   "lv": {
+    "titre": "Pār plecu",
+    "texte": "Van Dyck bija ap divdesmit vienu gadu vecs, kad to uzgleznoja. Viņš pagriežas un notver tavu skatienu kā cilvēks, kurš zina, ka ir labs."
+   },
+   "cs": {
+    "titre": "Přes rameno",
+    "texte": "Van Dyck to namaloval zhruba v jednadvaceti. Otočí se a chytí tvůj pohled, jako někdo, kdo ví, že je dobrý."
    }
   },
   {
@@ -84,6 +201,58 @@
    "en": {
     "titre": "Away from you",
     "texte": "Fantin-Latour painted himself in profile, half in shadow, looking somewhere else. It feels like a thought, not a pose."
+   },
+   "de": {
+    "titre": "Am Betrachter vorbei",
+    "texte": "Fantin-Latour malte sich im Profil, halb im Schatten, den Blick woanders. Das wirkt wie ein Gedanke, nicht wie eine Pose."
+   },
+   "fr": {
+    "titre": "Ailleurs",
+    "texte": "Fantin-Latour s'est peint de profil, à moitié dans l'ombre, le regard ailleurs. On dirait une pensée, pas une pose."
+   },
+   "it": {
+    "titre": "Altrove",
+    "texte": "Fantin-Latour si è dipinto di profilo, mezzo in ombra, con lo sguardo altrove. Sembra un pensiero, non una posa."
+   },
+   "es": {
+    "titre": "Hacia otro lado",
+    "texte": "Fantin-Latour se pintó de perfil, medio en sombra, mirando a otra parte. Parece un pensamiento, no una pose."
+   },
+   "pt-BR": {
+    "titre": "Para longe de você",
+    "texte": "Fantin-Latour se pintou de perfil, meio na sombra, olhando para outro lugar. Parece um pensamento, não uma pose."
+   },
+   "nl": {
+    "titre": "Van je weg",
+    "texte": "Fantin-Latour schilderde zichzelf en profil, half in de schaduw, met zijn blik ergens anders. Het voelt als een gedachte, niet als een pose."
+   },
+   "pl": {
+    "titre": "Gdzieś obok",
+    "texte": "Fantin-Latour namalował siebie z profilu, w półcieniu, z wzrokiem gdzie indziej. To wygląda jak myśl, nie jak poza."
+   },
+   "tr": {
+    "titre": "Senden uzağa",
+    "texte": "Fantin-Latour kendini profilden, yarı gölgede, başka bir yere bakarken resmetti. Bir poz değil, bir düşünce gibi."
+   },
+   "sr": {
+    "titre": "Pogled u stranu",
+    "texte": "Fantin-Latour se naslikao iz profila, napola u senci, s pogledom negde drugde. Deluje kao misao, a ne kao poza."
+   },
+   "hu": {
+    "titre": "Máshová néz",
+    "texte": "Fantin-Latour profilból festette meg magát, félig árnyékban, valahová máshová nézve. Inkább egy gondolat, mint egy póz."
+   },
+   "ro": {
+    "titre": "În altă parte",
+    "texte": "Fantin-Latour s-a pictat din profil, pe jumătate în umbră, privind în altă parte. Pare un gând, nu o poză."
+   },
+   "lv": {
+    "titre": "Prom no tevis",
+    "texte": "Fantin-Latour uzgleznoja sevi profilā, pa pusei ēnā, skatoties kaut kur citur. Tas šķiet kā doma, nevis poza."
+   },
+   "cs": {
+    "titre": "Jinam",
+    "texte": "Fantin-Latour se namaloval z profilu, napůl ve stínu, s pohledem někam jinam. Působí to jako myšlenka, ne póza."
    }
   },
   {
@@ -92,6 +261,58 @@
    "en": {
     "titre": "Straight at you",
     "texte": "Carrière painted his face coming out of a brown mist, eyes fixed on you, nothing to hide behind. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Direkt zu dir",
+    "texte": "Carrière malte sein Gesicht, wie es aus einem braunen Nebel auftaucht, die Augen fest auf dich gerichtet, nichts, wohinter er sich verstecken kann. Artura zeigt mir jeden Tag ein Gemälde und die Geschichte dahinter. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Droit dans les yeux",
+    "texte": "Carrière a peint son visage qui sort d'une brume brune, les yeux fixés sur toi, rien derrière quoi se cacher. Artura me montre un tableau par jour et l'histoire derrière. Dix minutes de calme."
+   },
+   "it": {
+    "titre": "Dritto verso di te",
+    "texte": "Carrière ha dipinto il suo volto che emerge da una nebbia marrone, gli occhi fissi su di te, niente dietro cui nascondersi. Artura mi dà un quadro al giorno e la storia che c'è dietro. Dieci minuti tranquilli."
+   },
+   "es": {
+    "titre": "Directo a ti",
+    "texte": "Carrière pintó su cara saliendo de una niebla marrón, con los ojos clavados en ti, sin nada detrás de lo que esconderse. Artura me da un cuadro al día y la historia que hay detrás. Diez minutos tranquilos."
+   },
+   "pt-BR": {
+    "titre": "Direto para você",
+    "texte": "Carrière pintou o próprio rosto saindo de uma névoa marrom, os olhos fixos em você, sem nada para se esconder. O app Artura me mostra uma pintura por dia e a história por trás dela. Dez minutos tranquilos."
+   },
+   "nl": {
+    "titre": "Recht naar jou",
+    "texte": "Carrière schilderde zijn gezicht dat opdoemt uit een bruine mist, ogen strak op jou, nergens om zich achter te verschuilen. De app Artura geeft me elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Prosto na ciebie",
+    "texte": "Carrière namalował swoją twarz wyłaniającą się z brązowej mgły, z oczami utkwionymi w tobie, bez żadnej zasłony. W aplikacji Artura dostaję jeden obraz dziennie i historię, która za nim stoi. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Tam sana",
+    "texte": "Carrière yüzünü kahverengi bir sisin içinden çıkarken resmetti, gözleri sende, saklanacak hiçbir yer yok. Artura uygulamasında her gün bir tablo ve arkasındaki hikâye var. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Pravo u tebe",
+    "texte": "Carrière je naslikao svoje lice kako izranja iz smeđe magle, očiju uprtih u tebe, bez ičega iza čega bi se sakrio. U aplikaciji Artura dobijam jednu sliku dnevno i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Egyenesen rád",
+    "texte": "Carrière arca egy barna ködből bukkan elő, a szeme rád szegeződik, nincs mi mögé bújnia. Az Artura alkalmazásban minden nap kapok egy festményt és a mögötte lévő történetet. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "Direct la tine",
+    "texte": "Carrière și-a pictat chipul ieșind dintr-o ceață maronie, cu ochii ațintiți asupra ta, fără nimic după care să se ascundă. În aplicația Artura primesc câte un tablou pe zi și povestea din spatele lui. Zece minute de liniște."
+   },
+   "lv": {
+    "titre": "Tieši tevī",
+    "texte": "Carrière uzgleznoja savu seju, kas iznirst no brūnas miglas, acis vērstas tieši uz tevi, nav kur paslēpties. Lietotnē Artura es katru dienu saņemu vienu gleznu un stāstu aiz tās. Desmit klusas minūtes."
+   },
+   "cs": {
+    "titre": "Přímo na tebe",
+    "texte": "Carrière namaloval svou tvář, jak vystupuje z hnědé mlhy, oči upřené na tebe, není se za co schovat. V aplikaci Artura dostávám každý den jeden obraz a příběh za ním. Deset klidných minut."
    }
   },
   {
@@ -100,6 +321,58 @@
    "en": {
     "titre": "Half in the room",
     "texte": "Hammershøi stands in front of a glass door, all greys, as if he's about to step out of his own painting."
+   },
+   "de": {
+    "titre": "Halb im Raum",
+    "texte": "Hammershøi steht vor einer Glastür, ganz in Grau, als würde er gleich aus seinem eigenen Bild treten."
+   },
+   "fr": {
+    "titre": "À moitié dans la pièce",
+    "texte": "Hammershøi se tient devant une porte vitrée, tout en gris, comme s'il allait sortir de son propre tableau."
+   },
+   "it": {
+    "titre": "Mezzo nella stanza",
+    "texte": "Hammershøi sta davanti a una porta a vetri, tutto grigio, come se stesse per uscire dal suo stesso quadro."
+   },
+   "es": {
+    "titre": "Medio en la habitación",
+    "texte": "Hammershøi está frente a una puerta de cristal, todo en grises, como si estuviera a punto de salir de su propio cuadro."
+   },
+   "pt-BR": {
+    "titre": "Meio dentro da sala",
+    "texte": "Hammershøi está diante de uma porta de vidro, tudo em cinza, como se fosse sair do próprio quadro."
+   },
+   "nl": {
+    "titre": "Half in de kamer",
+    "texte": "Hammershøi staat voor een glazen deur, alles in grijs, alsof hij zo uit zijn eigen schilderij stapt."
+   },
+   "pl": {
+    "titre": "Jedną nogą w pokoju",
+    "texte": "Hammershøi stoi przed szklanymi drzwiami, cały w szarościach, jakby miał zaraz wyjść z własnego obrazu."
+   },
+   "tr": {
+    "titre": "Yarısı odada",
+    "texte": "Hammershøi cam bir kapının önünde duruyor, her şey gri, sanki kendi tablosundan çıkmak üzere."
+   },
+   "sr": {
+    "titre": "Napola u sobi",
+    "texte": "Hammershøi stoji ispred staklenih vrata, sve u sivim tonovima, kao da će upravo izaći iz sopstvene slike."
+   },
+   "hu": {
+    "titre": "Félig a szobában",
+    "texte": "Hammershøi egy üvegajtó előtt áll, csupa szürkében, mintha épp kilépne a saját festményéből."
+   },
+   "ro": {
+    "titre": "Pe jumătate în cameră",
+    "texte": "Hammershøi stă în fața unei uși de sticlă, numai în nuanțe de gri, de parcă ar fi gata să iasă din propriul tablou."
+   },
+   "lv": {
+    "titre": "Pa pusei istabā",
+    "texte": "Hammershøi stāv pie stikla durvīm, viss pelēkos toņos, it kā tūlīt izkāptu no savas gleznas."
+   },
+   "cs": {
+    "titre": "Napůl v místnosti",
+    "texte": "Hammershøi stojí před prosklenými dveřmi, celý v šedých tónech, jako by se chystal vykročit ze svého vlastního obrazu."
    }
   }
  ]

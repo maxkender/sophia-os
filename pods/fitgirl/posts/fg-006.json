@@ -1,0 +1,2113 @@
+{
+ "id": "fg-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+  "vues": 3297,
+  "publie_le": "2026-10-28",
+  "accroche": "MAKE LEGS & GLUTES YOUR NEXT FOCUS"
+ },
+ "titre": {
+  "en": "make legs & glutes your next focus",
+  "hu": "láb és farizom: ez legyen a következő",
+  "sr": "noge i gluteus neka budu sledeći cilj",
+  "it": "gambe e glutei: il tuo prossimo focus",
+  "ro": "picioare și fesieri: următorul tău focus",
+  "pt-BR": "pernas e glúteos: seu próximo foco",
+  "tr": "bacak ve kalça: sıradaki hedefin"
+ },
+ "legendes": {
+  "en": "7 moves for your next leg day 🧡 save it\n\n#legday #gluteworkout #fitgirl #gymtok #womenwholift",
+  "hu": "7 gyakorlat a következő lábnapra 🧡 mentsd el\n\n#lábnap #farizom #edzés #fitness #fitlány",
+  "sr": "7 vežbi za sledeći dan nogu 🧡 sačuvaj\n\n#dannogu #gluteus #trening #teretana #fitgirl",
+  "it": "7 esercizi per il prossimo leg day 🧡 salvalo\n\n#legday #glutei #allenamento #palestra #gymgirl",
+  "ro": "7 exerciții pentru următoarea zi de picioare 🧡 salvează\n\n#picioare #fesieri #antrenament #sala #gymgirl",
+  "pt-BR": "7 exercícios pro próximo treino de perna 🧡 salva\n\n#treinodeperna #gluteo #treinofeminino #academia #fitness",
+  "tr": "bir sonraki bacak günü için 7 hareket 🧡 kaydet\n\n#bacakgünü #kalça #antrenman #spor #gymgirl"
+ },
+ "musique": {
+  "titre": "original sound - SWAE",
+  "url": "https://www.tiktok.com/music/original-sound-swae-7662092076468701970"
+ },
+ "notes": "Son post « MAKE LEGS & GLUTES YOUR NEXT FOCUS » (3297 vues, 2026-10-28), 9 slides en 9:16 sur fond blanc : ses dessins au pixel près, ses textes effacés et réécrits dans les 7 langues en Anton (ses titres et ses séries) et Roboto Condensed (ses annotations, ses pastilles), ses pastilles « n/9 » renumérotées. Sa dernière slide (Gymeo) devient la slide Calyra et passe en 6, après l'exercice 4 : « MUSCLE IS BUILT ON YOUR PLATE TOO », la vraie capture de l'appli à la place de son téléphone, ses deux cases réécrites, son logo et son bouton de téléchargement effacés, le témoignage « tracking my plates with the Calyra app ». Ses séries et ses exercices sont les siens.",
+ "images": {
+  "images/siennes/7701561280930352414/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 1
+  },
+  "images/siennes/7701561280930352414/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 2
+  },
+  "images/siennes/7701561280930352414/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 3
+  },
+  "images/siennes/7701561280930352414/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 4
+  },
+  "images/siennes/7701561280930352414/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 5
+  },
+  "images/siennes/7701561280930352414/9.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 9
+  },
+  "images/siennes/7701561280930352414/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 6
+  },
+  "images/siennes/7701561280930352414/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 7
+  },
+  "images/siennes/7701561280930352414/8.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701561280930352414",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7701561280930352414/1.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      915,
+      71,
+      115,
+      60
+     ],
+     "lignes": 1,
+     "taille": 49,
+     "lisse": true,
+     "efface": [
+      931,
+      71,
+      82,
+      60
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      174,
+      1020,
+      307
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      481,
+      1020,
+      3
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      184,
+      1000,
+      296
+     ],
+     "lignes": 2,
+     "pas": 1.12,
+     "taille": 156
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#1B1B22",
+     "box": [
+      60,
+      530,
+      960,
+      58
+     ],
+     "lignes": 1,
+     "taille": 60,
+     "masque": "#0A0A0C",
+     "efface": [
+      130,
+      528,
+      830,
+      62
+     ]
+    },
+    {
+     "id": "p1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      120,
+      640,
+      400,
+      60
+     ],
+     "lignes": 1,
+     "taille": 51,
+     "masque": "#0A0A0C",
+     "efface": [
+      160,
+      636,
+      300,
+      66
+     ]
+    },
+    {
+     "id": "p2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      578,
+      640,
+      436,
+      60
+     ],
+     "lignes": 1,
+     "taille": 51,
+     "masque": "#0A0A0C",
+     "efface": [
+      596,
+      636,
+      404,
+      66
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      41,
+      1041,
+      183,
+      72
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 38,
+     "masque": "#0A0A0C",
+     "efface": [
+      36,
+      1034,
+      200,
+      86
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      39,
+      1302,
+      171,
+      71
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 37,
+     "masque": "#0A0A0C",
+     "efface": [
+      34,
+      1296,
+      186,
+      82
+     ]
+    },
+    {
+     "id": "n3",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      949,
+      1089,
+      94,
+      75
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 39,
+     "masque": "#0A0A0C",
+     "efface": [
+      944,
+      1083,
+      110,
+      86
+     ]
+    },
+    {
+     "id": "n4",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      947,
+      1311,
+      119,
+      107
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 38,
+     "masque": "#0A0A0C",
+     "efface": [
+      942,
+      1305,
+      126,
+      118
+     ]
+    },
+    {
+     "id": "n5",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      950,
+      1521,
+      102,
+      98
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 35,
+     "masque": "#0A0A0C",
+     "efface": [
+      945,
+      1515,
+      118,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "titre": "MAKE LEGS & GLUTES\nYOUR NEXT FOCUS",
+    "sous": "Seven exercises to build your training plan",
+    "p1": "STARTING POINT",
+    "p2": "MUSCLE-BUILDING GOAL",
+    "n1": "Less\nmuscle size",
+    "n2": "Less visible\ndefinition",
+    "n3": "Fuller\nglutes",
+    "n4": "More\ndeveloped\nthighs",
+    "n5": "More\ndefined\ncalves",
+    "badge": "1/9"
+   },
+   "hu": {
+    "titre": "LÁB ÉS FARIZOM:\nEZ LEGYEN A KÖVETKEZŐ",
+    "sous": "Hét gyakorlat az edzéstervedhez",
+    "p1": "KIINDULÓPONT",
+    "p2": "IZOMÉPÍTÉSI CÉL",
+    "n1": "Kisebb\nizomtömeg",
+    "n2": "Kevésbé\nkidolgozott",
+    "n3": "Teltebb\nfarizom",
+    "n4": "Erősebb\ncombok",
+    "n5": "Formásabb\nvádli",
+    "badge": "1/9"
+   },
+   "sr": {
+    "titre": "NOGE I GLUTEUS\nNEKA BUDU SLEDEĆI CILJ",
+    "sous": "Sedam vežbi za tvoj plan treninga",
+    "p1": "POČETAK",
+    "p2": "CILJ: VIŠE MIŠIĆA",
+    "n1": "Manje\nmišića",
+    "n2": "Manje\ndefinisano",
+    "n3": "Puniji\ngluteus",
+    "n4": "Razvijenije\nbutine",
+    "n5": "Jači\nlistovi",
+    "badge": "1/9"
+   },
+   "it": {
+    "titre": "GAMBE E GLUTEI:\nIL TUO PROSSIMO FOCUS",
+    "sous": "Sette esercizi per il tuo piano di allenamento",
+    "p1": "PUNTO DI PARTENZA",
+    "p2": "OBIETTIVO MUSCOLI",
+    "n1": "Meno\nmassa",
+    "n2": "Meno\ndefinizione",
+    "n3": "Glutei\npiù pieni",
+    "n4": "Cosce più\nsviluppate",
+    "n5": "Polpacci\npiù definiti",
+    "badge": "1/9"
+   },
+   "ro": {
+    "titre": "PICIOARE ȘI FESIERI:\nURMĂTORUL TĂU FOCUS",
+    "sous": "Șapte exerciții pentru planul tău de antrenament",
+    "p1": "PUNCT DE PORNIRE",
+    "p2": "OBIECTIV: MASĂ MUSCULARĂ",
+    "n1": "Mai puțin\nmușchi",
+    "n2": "Mai puțin\ndefinit",
+    "n3": "Fesieri\nmai plini",
+    "n4": "Coapse\nmai\ndezvoltate",
+    "n5": "Gambe\nmai\ndefinite",
+    "badge": "1/9"
+   },
+   "pt-BR": {
+    "titre": "PERNAS E GLÚTEOS:\nSEU PRÓXIMO FOCO",
+    "sous": "Sete exercícios para montar seu treino",
+    "p1": "PONTO DE PARTIDA",
+    "p2": "META: GANHAR MÚSCULO",
+    "n1": "Menos\nmúsculo",
+    "n2": "Menos\ndefinição",
+    "n3": "Glúteo\nmaior",
+    "n4": "Coxas\nmais\nfortes",
+    "n5": "Perna\nmais\ndefinida",
+    "badge": "1/9"
+   },
+   "tr": {
+    "titre": "BACAK VE KALÇA:\nSIRADAKİ HEDEFİN",
+    "sous": "Antrenman planın için yedi egzersiz",
+    "p1": "BAŞLANGIÇ",
+    "p2": "HEDEF: KAS YAPMAK",
+    "n1": "Daha az\nkas",
+    "n2": "Daha az\nbelirgin",
+    "n3": "Dolgun\nkalça",
+    "n4": "Daha\ngelişmiş\nbacaklar",
+    "n5": "Daha\nbelirgin\nbaldırlar",
+    "badge": "1/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/2.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      894,
+      102,
+      135,
+      70
+     ],
+     "lignes": 1,
+     "taille": 56,
+     "lisse": true,
+     "efface": [
+      914,
+      102,
+      94,
+      70
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      228,
+      1020,
+      191
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      419,
+      1020,
+      15
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      200,
+      1000,
+      226
+     ],
+     "lignes": 2,
+     "pas": 1,
+     "taille": 215,
+     "tailles": {
+      "ro": 121,
+      "pt-BR": 121
+     }
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1553,
+      1000,
+      277
+     ],
+     "lignes": 2,
+     "pas": 1.0595384615384615,
+     "taille": 151,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1547,
+      1020,
+      291
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      790,
+      893,
+      269,
+      90
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 48,
+     "masque": "#0A0A0C",
+     "efface": [
+      788,
+      889,
+      273,
+      98
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      30,
+      1227,
+      177,
+      130
+     ],
+     "lignes": 3,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 47,
+     "masque": "#0A0A0C",
+     "efface": [
+      28,
+      1223,
+      181,
+      138
+     ]
+    }
+   ],
+   "en": {
+    "titre": "1. SUMO SQUAT",
+    "series": "3 SETS\n12–15 REPS",
+    "n1": "Lower between\nyour hips",
+    "n2": "Keep your\nfeet firmly\nplanted",
+    "badge": "2/9"
+   },
+   "hu": {
+    "titre": "1. SZUMÓ GUGGOLÁS",
+    "series": "3 SOROZAT\n12–15 ISMÉTLÉS",
+    "n1": "Ereszkedj\na csípőd közé",
+    "n2": "A talpad\nmaradjon\nstabilan lent",
+    "badge": "2/9"
+   },
+   "sr": {
+    "titre": "1. SUMO ČUČANJ",
+    "series": "3 SERIJE\n12–15 PONAVLJANJA",
+    "n1": "Spuštaj se\nizmeđu kukova",
+    "n2": "Stopala\nčvrsto\nna podu",
+    "badge": "2/9"
+   },
+   "it": {
+    "titre": "1. SUMO SQUAT",
+    "series": "3 SERIE\n12–15 RIPETIZIONI",
+    "n1": "Scendi tra\nle anche",
+    "n2": "Piedi ben\npiantati\na terra",
+    "badge": "2/9"
+   },
+   "ro": {
+    "titre": "1. GENUFLEXIUNI\nSUMO",
+    "series": "3 SERII\n12–15 REPETĂRI",
+    "n1": "Coboară\nprintre șolduri",
+    "n2": "Tălpile\nbine fixate\npe sol",
+    "badge": "2/9"
+   },
+   "pt-BR": {
+    "titre": "1. AGACHAMENTO\nSUMÔ",
+    "series": "3 SÉRIES\n12–15 REPETIÇÕES",
+    "n1": "Desça entre\no quadril",
+    "n2": "Pés bem\nfirmes\nno chão",
+    "badge": "2/9"
+   },
+   "tr": {
+    "titre": "1. SUMO SQUAT",
+    "series": "3 SET\n12–15 TEKRAR",
+    "n1": "Kalçalarının\narasına in",
+    "n2": "Ayakların\nyere sağlam\nbassın",
+    "badge": "2/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/3.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      912,
+      104,
+      122,
+      66
+     ],
+     "lignes": 1,
+     "taille": 53,
+     "lisse": true,
+     "efface": [
+      931,
+      104,
+      84,
+      66
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      213,
+      1020,
+      358
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      571,
+      1020,
+      19
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      223,
+      1000,
+      363
+     ],
+     "lignes": 2,
+     "pas": 1.176273291925466,
+     "taille": 187
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1556,
+      1000,
+      250
+     ],
+     "lignes": 2,
+     "pas": 1.0741379310344827,
+     "taille": 135,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1550,
+      1020,
+      264
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      856,
+      994,
+      193,
+      80
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 42,
+     "masque": "#0A0A0C",
+     "efface": [
+      854,
+      990,
+      197,
+      88
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      881,
+      1328,
+      182,
+      70
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 37,
+     "masque": "#0A0A0C",
+     "efface": [
+      879,
+      1324,
+      186,
+      78
+     ]
+    }
+   ],
+   "en": {
+    "titre": "2. BULGARIAN\nSPLIT SQUAT",
+    "series": "3 SETS\n12 REPS PER LEG",
+    "n1": "Control\nyour descent",
+    "n2": "Keep your\nfront foot flat",
+    "badge": "3/9"
+   },
+   "hu": {
+    "titre": "2. BOLGÁR\nGUGGOLÁS",
+    "series": "3 SOROZAT\n12 ISMÉTLÉS LÁBANKÉNT",
+    "n1": "Lassan\nereszkedj",
+    "n2": "Az első talpad\nlegyen lent",
+    "badge": "3/9"
+   },
+   "sr": {
+    "titre": "2. BUGARSKI\nČUČANJ",
+    "series": "3 SERIJE\n12 PONAVLJANJA PO NOZI",
+    "n1": "Kontroliši\nspuštanje",
+    "n2": "Prednje stopalo\nravno na podu",
+    "badge": "3/9"
+   },
+   "it": {
+    "titre": "2. AFFONDI\nBULGARI",
+    "series": "3 SERIE\n12 RIPETIZIONI PER GAMBA",
+    "n1": "Controlla\nla discesa",
+    "n2": "Piede davanti\nben appoggiato",
+    "badge": "3/9"
+   },
+   "ro": {
+    "titre": "2. FANDĂRI\nBULGĂREȘTI",
+    "series": "3 SERII\n12 REPETĂRI PE PICIOR",
+    "n1": "Controlează\ncoborârea",
+    "n2": "Talpa din față\nbine pe sol",
+    "badge": "3/9"
+   },
+   "pt-BR": {
+    "titre": "2. AGACHAMENTO\nBÚLGARO",
+    "series": "3 SÉRIES\n12 REPETIÇÕES POR PERNA",
+    "n1": "Controle\na descida",
+    "n2": "Pé da frente\nbem apoiado",
+    "badge": "3/9"
+   },
+   "tr": {
+    "titre": "2. BULGARIAN\nSPLIT SQUAT",
+    "series": "3 SET\nBACAK BAŞINA 12 TEKRAR",
+    "n1": "İnişi\nkontrol et",
+    "n2": "Öndeki ayak\ntam bassın",
+    "badge": "3/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/4.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      885,
+      123,
+      141,
+      62
+     ],
+     "lignes": 1,
+     "taille": 51,
+     "lisse": true,
+     "efface": [
+      902,
+      123,
+      107,
+      62
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      236,
+      1020,
+      378
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      614,
+      1020,
+      5
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      246,
+      1000,
+      369
+     ],
+     "lignes": 2,
+     "pas": 1.0955555555555556,
+     "taille": 199
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1476,
+      1000,
+      303
+     ],
+     "lignes": 2,
+     "pas": 1.092142857142857,
+     "taille": 163,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1470,
+      1020,
+      317
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      451,
+      733,
+      230,
+      85
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 45,
+     "masque": "#0A0A0C",
+     "efface": [
+      449,
+      729,
+      234,
+      93
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      471,
+      1342,
+      322,
+      83
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 44,
+     "masque": "#0A0A0C",
+     "efface": [
+      469,
+      1338,
+      326,
+      91
+     ]
+    }
+   ],
+   "en": {
+    "titre": "3. BARBELL\nHIP THRUST",
+    "series": "3 SETS\n15 REPS",
+    "n1": "Keep your chin\ngently tucked",
+    "n2": "Finish with your hips,\nnot your lower back",
+    "badge": "4/9"
+   },
+   "hu": {
+    "titre": "3. CSÍPŐTOLÁS\nRÚDDAL",
+    "series": "3 SOROZAT\n15 ISMÉTLÉS",
+    "n1": "Az állad\nkicsit húzd be",
+    "n2": "A csípőddel zárj,\nne a derekaddal",
+    "badge": "4/9"
+   },
+   "sr": {
+    "titre": "3. HIP THRUST\nSA ŠIPKOM",
+    "series": "3 SERIJE\n15 PONAVLJANJA",
+    "n1": "Bradu blago\nuvuci",
+    "n2": "Završi kukovima,\na ne donjim leđima",
+    "badge": "4/9"
+   },
+   "it": {
+    "titre": "3. HIP THRUST\nCON BILANCIERE",
+    "series": "3 SERIE\n15 RIPETIZIONI",
+    "n1": "Mento\nin dentro",
+    "n2": "Chiudi con le anche,\nnon con la schiena",
+    "badge": "4/9"
+   },
+   "ro": {
+    "titre": "3. HIP THRUST\nCU HALTERA",
+    "series": "3 SERII\n15 REPETĂRI",
+    "n1": "Bărbia ușor\nlipită de piept",
+    "n2": "Termină din șolduri,\nnu din zona lombară",
+    "badge": "4/9"
+   },
+   "pt-BR": {
+    "titre": "3. ELEVAÇÃO\nPÉLVICA",
+    "series": "3 SÉRIES\n15 REPETIÇÕES",
+    "n1": "Queixo\nrecolhido",
+    "n2": "Termine com o quadril,\nnão com a lombar",
+    "badge": "4/9"
+   },
+   "tr": {
+    "titre": "3. BARBELL\nHIP THRUST",
+    "series": "3 SET\n15 TEKRAR",
+    "n1": "Çeneni hafifçe\niçeri al",
+    "n2": "Hareketi kalçayla bitir,\nbelinle değil",
+    "badge": "4/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/5.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      896,
+      79,
+      138,
+      72
+     ],
+     "lignes": 1,
+     "taille": 57,
+     "lisse": true,
+     "efface": [
+      917,
+      79,
+      96,
+      72
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      197,
+      1020,
+      348
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      545,
+      1020,
+      3
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      207,
+      1000,
+      337
+     ],
+     "lignes": 2,
+     "pas": 1.1662666666666666,
+     "taille": 174
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1593,
+      1000,
+      243
+     ],
+     "lignes": 2,
+     "pas": 1.0844642857142857,
+     "taille": 130,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1587,
+      1020,
+      257
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      361,
+      813,
+      171,
+      80
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 42,
+     "masque": "#0A0A0C",
+     "efface": [
+      359,
+      809,
+      175,
+      88
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      37,
+      1343,
+      217,
+      89
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 47,
+     "masque": "#0A0A0C",
+     "efface": [
+      34,
+      1336,
+      240,
+      104
+     ]
+    }
+   ],
+   "en": {
+    "titre": "4. CABLE GLUTE\nKICKBACK",
+    "series": "3 SETS\n15 REPS PER LEG",
+    "n1": "Keep your\ntorso still",
+    "n2": "Bring your leg\nback slowly",
+    "badge": "5/9"
+   },
+   "hu": {
+    "titre": "4. KÁBELES\nHÁTRARÚGÁS",
+    "series": "3 SOROZAT\n15 ISMÉTLÉS LÁBANKÉNT",
+    "n1": "A törzsed\nmaradjon stabil",
+    "n2": "Lassan hozd\nvissza a lábad",
+    "badge": "5/9"
+   },
+   "sr": {
+    "titre": "4. ZAMAH UNAZAD\nNA SAJLI",
+    "series": "3 SERIJE\n15 PONAVLJANJA PO NOZI",
+    "n1": "Trup\nmiruje",
+    "n2": "Polako vrati\nnogu nazad",
+    "badge": "5/9"
+   },
+   "it": {
+    "titre": "4. KICKBACK\nAL CAVO",
+    "series": "3 SERIE\n15 RIPETIZIONI PER GAMBA",
+    "n1": "Busto\nfermo",
+    "n2": "Riporta la gamba\nlentamente",
+    "badge": "5/9"
+   },
+   "ro": {
+    "titre": "4. KICKBACK\nLA CABLU",
+    "series": "3 SERII\n15 REPETĂRI PE PICIOR",
+    "n1": "Trunchiul\nnemișcat",
+    "n2": "Adu piciorul\nînapoi încet",
+    "badge": "5/9"
+   },
+   "pt-BR": {
+    "titre": "4. COICE\nNA POLIA",
+    "series": "3 SÉRIES\n15 REPETIÇÕES POR PERNA",
+    "n1": "Tronco\nparado",
+    "n2": "Volte a perna\ndevagar",
+    "badge": "5/9"
+   },
+   "tr": {
+    "titre": "4. KABLO\nKICKBACK",
+    "series": "3 SET\nBACAK BAŞINA 15 TEKRAR",
+    "n1": "Gövden\nsabit kalsın",
+    "n2": "Bacağını yavaşça\ngeri getir",
+    "badge": "5/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/9.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      917,
+      42,
+      115,
+      57
+     ],
+     "lignes": 1,
+     "taille": 48,
+     "lisse": true,
+     "efface": [
+      932,
+      42,
+      85,
+      57
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      112,
+      1020,
+      245
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      126,
+      1000,
+      228
+     ],
+     "lignes": 2,
+     "pas": 1.08,
+     "taille": 123
+    },
+    {
+     "id": "sous",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#1B1B22",
+     "box": [
+      70,
+      400,
+      940,
+      100
+     ],
+     "lignes": 2,
+     "pas": 1.2,
+     "taille": 51,
+     "masque": "#0A0A0C",
+     "efface": [
+      100,
+      398,
+      880,
+      102
+     ]
+    },
+    {
+     "id": "telephone",
+     "type": "efface",
+     "box": [
+      508,
+      516,
+      430,
+      866
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      532,
+      530,
+      384,
+      840
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#0A0A0C",
+     "box": [
+      352,
+      1420,
+      248,
+      44
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 40,
+     "masque": "#0A0A0C",
+     "efface": [
+      350,
+      1416,
+      250,
+      52
+     ]
+    },
+    {
+     "id": "c1b",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#2A2A2A",
+     "box": [
+      352,
+      1466,
+      250,
+      62
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.1,
+     "taille": 31,
+     "masque": "#0A0A0C",
+     "efface": [
+      350,
+      1466,
+      252,
+      64
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#0A0A0C",
+     "box": [
+      762,
+      1420,
+      268,
+      44
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 40,
+     "masque": "#0A0A0C",
+     "efface": [
+      760,
+      1416,
+      272,
+      52
+     ]
+    },
+    {
+     "id": "c2b",
+     "type": "texte",
+     "police": "condDemi",
+     "couleur": "#2A2A2A",
+     "box": [
+      762,
+      1466,
+      268,
+      62
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.1,
+     "taille": 31,
+     "masque": "#0A0A0C",
+     "efface": [
+      760,
+      1466,
+      272,
+      64
+     ]
+    },
+    {
+     "id": "bas_fond",
+     "type": "efface",
+     "box": [
+      0,
+      1550,
+      1080,
+      370
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "bas",
+     "type": "texte",
+     "police": "condDemi",
+     "policeAccent": "cond",
+     "couleur": "#1B1B22",
+     "accent": "#F7780A",
+     "box": [
+      70,
+      1600,
+      940,
+      210
+     ],
+     "lignes": 3,
+     "pas": 1.18,
+     "taille": 56
+    }
+   ],
+   "en": {
+    "titre": "MUSCLE IS BUILT\nON YOUR PLATE TOO",
+    "sous": "Seven exercises train your legs and glutes.\nEnough protein is what lets them grow.",
+    "c1": "SNAP YOUR PLATE",
+    "c1b": "One photo,\nno weighing",
+    "c2": "CALORIES & PROTEIN",
+    "c2b": "Estimated for\nevery meal",
+    "bas": "What actually changed things for me: tracking my plates with the *Calyra app.*",
+    "badge": "6/9",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "titre": "AZ IZOM A TÁNYÉRODON\nIS ÉPÜL",
+    "sous": "A hét gyakorlat edzi a lábad és a farizmod.\nAz elég fehérje engedi, hogy nőjenek.",
+    "c1": "FOTÓZD LE",
+    "c1b": "Egy fotó,\nmérlegelés nélkül",
+    "c2": "KALÓRIA ÉS FEHÉRJE",
+    "c2b": "Minden étkezésre\nbecsülve",
+    "bas": "Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat.",
+    "badge": "6/9",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "titre": "MIŠIĆ SE GRADI\nI NA TANJIRU",
+    "sous": "Sedam vežbi trenira noge i gluteus.\nDovoljno proteina im omogućava da rastu.",
+    "c1": "SLIKAJ TANJIR",
+    "c1b": "Jedna fotografija,\nbez merenja",
+    "c2": "KALORIJE I PROTEINI",
+    "c2b": "Procena za\nsvaki obrok",
+    "bas": "Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.*",
+    "badge": "6/9",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "titre": "IL MUSCOLO SI COSTRUISCE\nANCHE NEL PIATTO",
+    "sous": "Sette esercizi allenano gambe e glutei.\nSono le proteine a farli crescere.",
+    "c1": "FOTOGRAFA IL PIATTO",
+    "c1b": "Una foto,\nsenza pesare",
+    "c2": "CALORIE E PROTEINE",
+    "c2b": "Stimate per\nogni pasto",
+    "bas": "Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.*",
+    "badge": "6/9",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "titre": "MUȘCHIUL SE CONSTRUIEȘTE\nȘI DIN FARFURIE",
+    "sous": "Șapte exerciții îți lucrează picioarele și fesierii.\nDestule proteine îi lasă să crească.",
+    "c1": "FĂ O POZĂ",
+    "c1b": "O poză,\nfără cântărit",
+    "c2": "CALORII ȘI PROTEINE",
+    "c2b": "Estimate pentru\nfiecare masă",
+    "bas": "Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.*",
+    "badge": "6/9",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "titre": "O MÚSCULO TAMBÉM\nSE CONSTRÓI NO PRATO",
+    "sous": "Sete exercícios treinam pernas e glúteos.\nProteína suficiente é o que faz crescer.",
+    "c1": "FOTOGRAFE O PRATO",
+    "c1b": "Uma foto,\nsem pesar",
+    "c2": "CALORIAS E PROTEÍNA",
+    "c2b": "Estimadas em\ncada refeição",
+    "bas": "O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.*",
+    "badge": "6/9",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "titre": "KAS TABAKTA DA\nYAPILIR",
+    "sous": "Yedi egzersiz bacaklarını ve kalçanı çalıştırır.\nOnları büyüten, yeterli proteindir.",
+    "c1": "TABAĞINI ÇEK",
+    "c1b": "Tek fotoğraf,\ntartmadan",
+    "c2": "KALORİ VE PROTEİN",
+    "c2b": "Her öğün için\ntahmini",
+    "bas": "Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek.",
+    "badge": "6/9",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/6.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      900,
+      72,
+      128,
+      66
+     ],
+     "lignes": 1,
+     "taille": 53,
+     "lisse": true,
+     "efface": [
+      919,
+      72,
+      90,
+      66
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      195,
+      1020,
+      380
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      205,
+      1000,
+      365
+     ],
+     "lignes": 2,
+     "pas": 1.1407272727272728,
+     "taille": 192
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1555,
+      1000,
+      274
+     ],
+     "lignes": 2,
+     "pas": 1.0671875,
+     "taille": 149,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1549,
+      1020,
+      288
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      361,
+      1083,
+      193,
+      75
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 39,
+     "masque": "#0A0A0C",
+     "efface": [
+      359,
+      1079,
+      197,
+      83
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      829,
+      1281,
+      224,
+      76
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 40,
+     "masque": "#0A0A0C",
+     "efface": [
+      827,
+      1277,
+      228,
+      84
+     ]
+    }
+   ],
+   "en": {
+    "titre": "5. SIDE-LYING\nLEG RAISE",
+    "series": "3 SETS\n15 REPS PER SIDE",
+    "n1": "Keep your\npelvis stacked",
+    "n2": "Lift without\nrolling backward",
+    "badge": "7/9"
+   },
+   "hu": {
+    "titre": "5. OLDALFEKVŐ\nLÁBEMELÉS",
+    "series": "3 SOROZAT\n15 ISMÉTLÉS OLDALANKÉNT",
+    "n1": "Csípő\negy vonalban",
+    "n2": "Emeld anélkül,\nhogy hátradőlnél",
+    "badge": "7/9"
+   },
+   "sr": {
+    "titre": "5. PODIZANJE NOGE\nU BOČNOM LEŽANJU",
+    "series": "3 SERIJE\n15 PONAVLJANJA PO STRANI",
+    "n1": "Karlica\nostaje poravnata",
+    "n2": "Podiži bez\nzabacivanja",
+    "badge": "7/9"
+   },
+   "it": {
+    "titre": "5. SLANCI LATERALI\nDA SDRAIATA",
+    "series": "3 SERIE\n15 RIPETIZIONI PER LATO",
+    "n1": "Bacino\nallineato",
+    "n2": "Solleva senza\nruotare indietro",
+    "badge": "7/9"
+   },
+   "ro": {
+    "titre": "5. RIDICĂRI LATERALE\nDIN CULCAT",
+    "series": "3 SERII\n15 REPETĂRI PE PARTE",
+    "n1": "Bazinul\naliniat",
+    "n2": "Ridică fără\nsă te rostogolești",
+    "badge": "7/9"
+   },
+   "pt-BR": {
+    "titre": "5. ABDUÇÃO\nDEITADA",
+    "series": "3 SÉRIES\n15 REPETIÇÕES POR LADO",
+    "n1": "Quadril\nalinhado",
+    "n2": "Suba sem\ntombar para trás",
+    "badge": "7/9"
+   },
+   "tr": {
+    "titre": "5. YAN YATARAK\nBACAK KALDIRMA",
+    "series": "3 SET\nTARAF BAŞINA 15 TEKRAR",
+    "n1": "Leğenin\nhizalı kalsın",
+    "n2": "Geriye\ndevrilmeden kaldır",
+    "badge": "7/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/7.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      886,
+      81,
+      145,
+      72
+     ],
+     "lignes": 1,
+     "taille": 57,
+     "lisse": true,
+     "efface": [
+      907,
+      81,
+      103,
+      72
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      204,
+      1020,
+      305
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      213,
+      1000,
+      288
+     ],
+     "lignes": 2,
+     "pas": 1.0637037037037036,
+     "taille": 157
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1594,
+      1000,
+      239
+     ],
+     "lignes": 2,
+     "pas": 1.086,
+     "taille": 128,
+     "efface": [
+      30,
+      1588,
+      10,
+      10
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "series_fond",
+     "type": "efface",
+     "box": [
+      30,
+      1586,
+      1020,
+      250
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      455,
+      788,
+      160,
+      88
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 47,
+     "masque": "#0A0A0C",
+     "efface": [
+      453,
+      784,
+      164,
+      96
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      867,
+      1353,
+      194,
+      120
+     ],
+     "lignes": 3,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 43,
+     "masque": "#0A0A0C",
+     "efface": [
+      865,
+      1349,
+      198,
+      128
+     ]
+    }
+   ],
+   "en": {
+    "titre": "6. DUMBBELL\nROMANIAN DEADLIFT",
+    "series": "3 SETS\n12–15 REPS",
+    "n1": "Hinge at\nyour hips",
+    "n2": "Keep the\nweights near\nyour legs",
+    "badge": "8/9"
+   },
+   "hu": {
+    "titre": "6. ROMÁN FELHÚZÁS\nKÉZISÚLYZÓVAL",
+    "series": "3 SOROZAT\n12–15 ISMÉTLÉS",
+    "n1": "Csípőből\nhajolj",
+    "n2": "A súly\nmaradjon\na lábadnál",
+    "badge": "8/9"
+   },
+   "sr": {
+    "titre": "6. RUMUNSKO MRTVO\nS BUČICAMA",
+    "series": "3 SERIJE\n12–15 PONAVLJANJA",
+    "n1": "Savij se\nu kukovima",
+    "n2": "Tegovi\nblizu\nnogu",
+    "badge": "8/9"
+   },
+   "it": {
+    "titre": "6. STACCO RUMENO\nCON MANUBRI",
+    "series": "3 SERIE\n12–15 RIPETIZIONI",
+    "n1": "Piegati\ndalle anche",
+    "n2": "Pesi\nvicini\nalle gambe",
+    "badge": "8/9"
+   },
+   "ro": {
+    "titre": "6. ÎNDREPTĂRI ROMÂNEȘTI\nCU GANTERE",
+    "series": "3 SERII\n12–15 REPETĂRI",
+    "n1": "Îndoaie-te\ndin șolduri",
+    "n2": "Greutățile\naproape\nde picioare",
+    "badge": "8/9"
+   },
+   "pt-BR": {
+    "titre": "6. STIFF\nCOM HALTERES",
+    "series": "3 SÉRIES\n12–15 REPETIÇÕES",
+    "n1": "Dobre\no quadril",
+    "n2": "Pesos\nperto das\npernas",
+    "badge": "8/9"
+   },
+   "tr": {
+    "titre": "6. DAMBIL\nROMANIAN DEADLIFT",
+    "series": "3 SET\n12–15 TEKRAR",
+    "n1": "Kalçadan\nkatlan",
+    "n2": "Ağırlıklar\nbacaklarına\nyakın",
+    "badge": "8/9"
+   }
+  },
+  {
+   "image": "images/siennes/7701561280930352414/8.jpg",
+   "zones": [
+    {
+     "id": "badge",
+     "type": "texte",
+     "police": "anton",
+     "couleur": "#FFFFFF",
+     "box": [
+      908,
+      61,
+      122,
+      62
+     ],
+     "lignes": 1,
+     "taille": 51,
+     "lisse": true,
+     "efface": [
+      925,
+      61,
+      88,
+      62
+     ]
+    },
+    {
+     "id": "titre_fond",
+     "type": "efface",
+     "box": [
+      30,
+      152,
+      1020,
+      329
+     ],
+     "fond": "#FEFEFE"
+    },
+    {
+     "id": "titre_bande",
+     "type": "efface",
+     "box": [
+      30,
+      481,
+      1020,
+      7
+     ],
+     "masque": "#0A0A0C"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      166,
+      1000,
+      318
+     ],
+     "lignes": 2,
+     "pas": 1.0813513513513513,
+     "taille": 172
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "anton",
+     "espacement": -0.02,
+     "couleur": "#0A0A0C",
+     "box": [
+      40,
+      1591,
+      1000,
+      237
+     ],
+     "lignes": 2,
+     "pas": 1.0703636363636364,
+     "taille": 128,
+     "masque": "#0A0A0C",
+     "efface": [
+      30,
+      1585,
+      1020,
+      251
+     ]
+    },
+    {
+     "id": "n1",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      948,
+      1018,
+      118,
+      61
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 32,
+     "masque": "#0A0A0C",
+     "efface": [
+      944,
+      1012,
+      126,
+      72
+     ]
+    },
+    {
+     "id": "n2",
+     "type": "texte",
+     "police": "cond",
+     "couleur": "#0A0A0C",
+     "box": [
+      941,
+      1316,
+      120,
+      61
+     ],
+     "lignes": 2,
+     "align": "centre",
+     "vertical": "centre",
+     "pas": 1.12,
+     "taille": 32,
+     "masque": "#0A0A0C",
+     "efface": [
+      940,
+      1310,
+      130,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "titre": "7. STANDING\nCALF RAISE",
+    "series": "3 SETS\n20 REPS",
+    "n1": "Rise with\ncontrol",
+    "n2": "Avoid\nbouncing",
+    "badge": "9/9"
+   },
+   "hu": {
+    "titre": "7. ÁLLÓ\nVÁDLIEMELÉS",
+    "series": "3 SOROZAT\n20 ISMÉTLÉS",
+    "n1": "Emelkedj\nlassan",
+    "n2": "Ne\nruganyozz",
+    "badge": "9/9"
+   },
+   "sr": {
+    "titre": "7. PODIZANJE\nNA PRSTE",
+    "series": "3 SERIJE\n20 PONAVLJANJA",
+    "n1": "Podiži se\nkontrolisano",
+    "n2": "Bez\nodskakanja",
+    "badge": "9/9"
+   },
+   "it": {
+    "titre": "7. CALF RAISE\nIN PIEDI",
+    "series": "3 SERIE\n20 RIPETIZIONI",
+    "n1": "Sali\ncon controllo",
+    "n2": "Niente\nrimbalzi",
+    "badge": "9/9"
+   },
+   "ro": {
+    "titre": "7. RIDICĂRI\nPE VÂRFURI",
+    "series": "3 SERII\n20 REPETĂRI",
+    "n1": "Urcă\ncontrolat",
+    "n2": "Fără\nsărituri",
+    "badge": "9/9"
+   },
+   "pt-BR": {
+    "titre": "7. PANTURRILHA\nEM PÉ",
+    "series": "3 SÉRIES\n20 REPETIÇÕES",
+    "n1": "Suba com\ncontrole",
+    "n2": "Sem\nquicar",
+    "badge": "9/9"
+   },
+   "tr": {
+    "titre": "7. AYAKTA\nBALDIR KALDIRMA",
+    "series": "3 SET\n20 TEKRAR",
+    "n1": "Kontrollü\nyüksel",
+    "n2": "Zıplama\nyapma",
+    "badge": "9/9"
+   }
+  }
+ ]
+}

@@ -15,7 +15,8 @@
   "tr": "Üstün yeteneklilerin hobi buzdağı",
   "sv": "Isberget av särbegåvade hobbyer",
   "nl": "IJsberg van hoogbegaafde hobby's",
-  "hu": "A tehetséges gyerekek hobbijainak jéghegye"
+  "hu": "A tehetséges gyerekek hobbijainak jéghegye",
+  "sr": "Ledeni breg hobija čudo od deteta"
  },
  "legendes": {
   "en": "#iceberg #hobbies #giftedkid #lockedin #selfimprovement",
@@ -25,7 +26,8 @@
   "tr": "#buzdağı #hobi #üstünyetenekli #kişiselgelişim",
   "sv": "#isberg #hobbyer #särbegåvad #självutveckling",
   "nl": "#ijsberg #hobbys #hoogbegaafd #zelfontwikkeling",
-  "hu": "#jéghegy #hobbi #tehetséges #önfejlesztés"
+  "hu": "#jéghegy #hobbi #tehetséges #önfejlesztés",
+  "sr": "#hobi #čudooddeteta #znanje #samorazvoj"
  },
  "musique": {
   "titre": "original sound - 432pa.hp",
@@ -67,6 +69,11 @@
     "haut": "A tehetséges gyerek",
     "bas": "hobbik jéghegye",
     "variante": 6
+   },
+   "sr": {
+    "haut": "Ledeni breg hobija",
+    "bas": "čudo od deteta",
+    "variante": 4
    }
   },
   {
@@ -703,6 +710,85 @@
      ]
     ],
     "question": "nem értesz egyet?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "čitanje knjiga",
+       "image": "images/objets/pile-livres.png"
+      },
+      {
+       "t": "skiciranje",
+       "image": "images/objets/carnet-croquis.png"
+      },
+      {
+       "t": "klavir",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "dokumentarci",
+       "image": "images/objets/tele-vintage.png"
+      }
+     ],
+     [
+      {
+       "t": "šah",
+       "image": "images/objets/pion-echecs.png"
+      },
+      {
+       "t": "debatni klub",
+       "image": "images/objets/pupitre.png"
+      },
+      {
+       "t": "sophia svaki dan",
+       "image": "sophia"
+      },
+      {
+       "t": "grčka mitologija",
+       "image": "images/objets/amphore.png"
+      }
+     ],
+     [
+      {
+       "t": "programiranje",
+       "image": "images/objets/ordinateur.png"
+      },
+      {
+       "t": "astronomija",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "učenje latinskog",
+       "image": "images/objets/buste-romain.png"
+      },
+      {
+       "t": "pisanje poezije",
+       "image": "images/objets/plume.png"
+      }
+     ],
+     [
+      {
+       "t": "srednjovekovna istorija",
+       "image": "images/objets/heaume.png"
+      },
+      {
+       "t": "filozofija u 3 ujutru",
+       "image": "images/objets/bougie.png"
+      },
+      {
+       "t": "čitanje enciklopedija",
+       "image": "images/objets/livre-ancien.png"
+      }
+     ],
+     [
+      {
+       "t": "nedovršeni projekti",
+       "image": "images/objets/papiers-froisses.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
    }
   }
  ]

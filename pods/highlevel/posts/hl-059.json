@@ -1,0 +1,756 @@
+{
+  "id": "hl-059",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7694333615018347799",
+    "vues": 14300,
+    "publie_le": "2026-10-08",
+    "accroche": "HOW TO BE A 10/10 MAN."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/m83-solitude-7116098620134394625"
+  },
+  "notes": "Remake du post prouvé (14,3 k vues, 08/10, récent). Même accroche, étapes numérotées dans l'ordre (11 étapes). Son étape 5 réécrite sans drogue ni porno. Carte Artura (étape 6) : Van Gogh, Shoes (The Met 436533), LOGO d'Artura ; cta B. Fait (fiche du Met) : Van Gogh a peint une paire de souliers usés, en 1888. Routine du 07/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-souliers.jpg": {
+      "musee": "The Met",
+      "id": "436533",
+      "titre": "Shoes",
+      "artiste": "Vincent van Gogh",
+      "date": "1888",
+      "url": "https://www.metmuseum.org/art/collection/search/436533"
+    }
+  },
+  "titre": {
+    "en": "How to be a 10/10 man.",
+    "el": "Πώς να γίνεις άντρας 10/10.",
+    "es-419": "Cómo ser un hombre 10/10.",
+    "it": "Come essere un uomo da 10.",
+    "hu": "Hogyan legyél 10/10-es férfi.",
+    "sr": "Kako da budeš muškarac 10/10.",
+    "pt-BR": "Como ser um homem 10/10.",
+    "sk": "Ako byť muž na 10/10.",
+    "es": "Cómo ser un hombre 10/10."
+  },
+  "legendes": {
+    "en": "#adviceformen #lifelessons #lifeadvice ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO BE\nA 10/10 MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΓΙΝΕΙΣ\nΑΝΤΡΑΣ 10/10."
+      },
+      "es-419": {
+        "titre": "CÓMO SER\nUN HOMBRE 10/10."
+      },
+      "it": {
+        "titre": "COME ESSERE\nUN UOMO DA 10."
+      },
+      "hu": {
+        "titre": "HOGYAN LEGYÉL\n10/10-ES FÉRFI."
+      },
+      "sr": {
+        "titre": "KAKO DA BUDEŠ\nMUŠKARAC 10/10."
+      },
+      "pt-BR": {
+        "titre": "COMO SER\nUM HOMEM 10/10."
+      },
+      "sk": {
+        "titre": "AKO BYŤ\nMUŽ NA 10/10."
+      },
+      "es": {
+        "titre": "CÓMO SER\nUN HOMBRE 10/10."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 1: Build your body",
+        "paragraphes": [
+          "Lift 3 to 4 times a week.\nSleep 7+ hours. Eat real food.",
+          "You'll feel it in 90 days."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 1: Χτίσε το σώμα σου",
+        "paragraphes": [
+          "Βάρη 3 με 4 φορές την εβδομάδα. 7+ ώρες ύπνο. Αληθινό φαγητό.",
+          "Θα το νιώσεις σε 90 μέρες."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 1: Construye tu cuerpo",
+        "paragraphes": [
+          "Pesas 3 o 4 veces por semana. Duerme 7+ horas. Come comida de verdad.",
+          "Lo notarás en 90 días."
+        ]
+      },
+      "it": {
+        "titre": "Passo 1: Costruisci il tuo corpo",
+        "paragraphes": [
+          "Pesi 3-4 volte a settimana. Dormi 7+ ore. Mangia cibo vero.",
+          "Lo sentirai in 90 giorni."
+        ]
+      },
+      "hu": {
+        "titre": "1. lépés: Építsd a tested",
+        "paragraphes": [
+          "Heti 3-4 edzés. 7+ óra alvás. Igazi étel.",
+          "90 nap alatt érezni fogod."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 1: Izgradi telo",
+        "paragraphes": [
+          "Tegovi 3-4 puta nedeljno. Spavaj 7+ sati. Jedi pravu hranu.",
+          "Osetićeš to za 90 dana."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 1: Construa seu corpo",
+        "paragraphes": [
+          "Treine 3 a 4 vezes por semana. Durma 7+ horas. Coma comida de verdade.",
+          "Você vai sentir em 90 dias."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 1: Vybuduj si telo",
+        "paragraphes": [
+          "Činky 3 až 4-krát týždenne. Spánok 7+ hodín. Skutočné jedlo.",
+          "Pocítiš to do 90 dní."
+        ]
+      },
+      "es": {
+        "titre": "Paso 1: Construye tu cuerpo",
+        "paragraphes": [
+          "Pesas 3 o 4 veces por semana. Duerme 7+ horas. Come comida de verdad.",
+          "Lo notarás en 90 días."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 2: Upgrade your look",
+        "paragraphes": [
+          "Clothes that fit. One good scent.\nA fresh haircut every 3 weeks.",
+          "**Step 3: Fix your voice**",
+          "Talk slower. Drop the filler words."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 2: Αναβάθμισε την εμφάνιση",
+        "paragraphes": [
+          "Ρούχα που σου κάθονται. Ένα καλό άρωμα. Κούρεμα κάθε 3 εβδομάδες.",
+          "**Βήμα 3: Δούλεψε τη φωνή σου**",
+          "Μίλα πιο αργά. Κόψε τα «ε» και τα «λοιπόν»."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 2: Mejora tu imagen",
+        "paragraphes": [
+          "Ropa a tu medida. Un buen perfume. Corte cada 3 semanas.",
+          "**Paso 3: Cuida tu voz**",
+          "Habla más despacio. Deja las muletillas."
+        ]
+      },
+      "it": {
+        "titre": "Passo 2: Migliora il tuo look",
+        "paragraphes": [
+          "Vestiti della tua taglia. Un buon profumo. Taglio ogni 3 settimane.",
+          "**Passo 3: Cura la voce**",
+          "Parla più lentamente. Elimina gli intercalari."
+        ]
+      },
+      "hu": {
+        "titre": "2. lépés: Frissítsd a stílusod",
+        "paragraphes": [
+          "Jól álló ruhák. Egy jó illat. Hajvágás 3 hetente.",
+          "**3. lépés: Dolgozz a hangodon**",
+          "Beszélj lassabban. Hagyd el a töltelékszavakat."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 2: Sredi izgled",
+        "paragraphes": [
+          "Odeća koja ti stoji. Jedan dobar parfem. Šišanje na 3 nedelje.",
+          "**Korak 3: Popravi glas**",
+          "Pričaj sporije. Izbaci poštapalice."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 2: Melhore o visual",
+        "paragraphes": [
+          "Roupa que veste bem. Um bom perfume. Corte a cada 3 semanas.",
+          "**Passo 3: Ajuste a voz**",
+          "Fale mais devagar. Corte os vícios de linguagem."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 2: Vylepši si výzor",
+        "paragraphes": [
+          "Oblečenie, ktoré sedí. Jedna dobrá vôňa. Strih každé 3 týždne.",
+          "**Krok 3: Zapracuj na hlase**",
+          "Hovor pomalšie. Vynechaj vatové slová."
+        ]
+      },
+      "es": {
+        "titre": "Paso 2: Mejora tu imagen",
+        "paragraphes": [
+          "Ropa a tu medida. Un buen perfume. Corte cada 3 semanas.",
+          "**Paso 3: Cuida tu voz**",
+          "Habla más despacio. Deja las muletillas."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 4: Get your money right",
+        "paragraphes": [
+          "Learn a skill people pay for.\nSave before you spend."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 4: Τακτοποίησε τα οικονομικά",
+        "paragraphes": [
+          "Μάθε μια δεξιότητα που πληρώνεται. Αποταμίευσε πριν ξοδέψεις."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 4: Ordena tu dinero",
+        "paragraphes": [
+          "Aprende una habilidad por la que paguen. Ahorra antes de gastar."
+        ]
+      },
+      "it": {
+        "titre": "Passo 4: Sistema i soldi",
+        "paragraphes": [
+          "Impara una competenza pagata. Risparmia prima di spendere."
+        ]
+      },
+      "hu": {
+        "titre": "4. lépés: Rendezd a pénzügyeid",
+        "paragraphes": [
+          "Tanulj egy jól fizető készséget. Előbb tegyél félre, aztán költs."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 4: Sredi novac",
+        "paragraphes": [
+          "Nauči veštinu koju ljudi plaćaju. Štedi pre nego što potrošiš."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 4: Arrume suas finanças",
+        "paragraphes": [
+          "Aprenda uma habilidade que pagam bem. Guarde antes de gastar."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 4: Daj do poriadku peniaze",
+        "paragraphes": [
+          "Nauč sa zručnosť, za ktorú ľudia platia. Šetri skôr, než minieš."
+        ]
+      },
+      "es": {
+        "titre": "Paso 4: Ordena tu dinero",
+        "paragraphes": [
+          "Aprende una habilidad por la que paguen. Ahorra antes de gastar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 5: Cut what drains you",
+        "paragraphes": [
+          "Doomscrolling. Late nights.\nDrop one this week.",
+          "Watch your energy come back."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 5: Κόψε ό,τι σε στραγγίζει",
+        "paragraphes": [
+          "Ατελείωτο σκρολάρισμα. Ξενύχτια. Κόψε ένα αυτή την εβδομάδα.",
+          "Δες την ενέργειά σου να επιστρέφει."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 5: Corta lo que te agota",
+        "paragraphes": [
+          "Scroll infinito. Desvelos. Deja uno esta semana.",
+          "Verás volver tu energía."
+        ]
+      },
+      "it": {
+        "titre": "Passo 5: Taglia ciò che ti svuota",
+        "paragraphes": [
+          "Scroll infinito. Notti in bianco. Eliminane uno questa settimana.",
+          "Vedrai tornare l'energia."
+        ]
+      },
+      "hu": {
+        "titre": "5. lépés: Hagyd el, ami lemerít",
+        "paragraphes": [
+          "Végtelen görgetés. Késő éjszakák. Ezen a héten hagyj el egyet.",
+          "Visszajön az energiád."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 5: Izbaci ono što te iscrpljuje",
+        "paragraphes": [
+          "Beskrajno skrolovanje. Kasne noći. Izbaci jedno ove nedelje.",
+          "Videćeš da ti se energija vraća."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 5: Corte o que te drena",
+        "paragraphes": [
+          "Rolagem infinita. Noites viradas. Largue um nesta semana.",
+          "Veja sua energia voltar."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 5: Vyhoď, čo ťa vyčerpáva",
+        "paragraphes": [
+          "Nekonečné scrollovanie. Ponocovanie. Tento týždeň vyhoď jedno.",
+          "Uvidíš, ako sa ti vráti energia."
+        ]
+      },
+      "es": {
+        "titre": "Paso 5: Corta lo que te agota",
+        "paragraphes": [
+          "Scroll infinito. Trasnochar. Deja uno esta semana.",
+          "Verás volver tu energía."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-souliers.jpg",
+      "en": {
+        "titre": "Step 6: Feed your mind",
+        "avant": [
+          "Van Gogh painted a pair of\nworn-out shoes like they mattered.\nLearn to see like that."
+        ],
+        "apres": [
+          "Artura gives me one artwork a day\nand the story behind it.",
+          "Ten minutes, and you're the most\ninteresting man in the room."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 6: Τάισε το μυαλό σου",
+        "avant": [
+          "Ο Βαν Γκογκ ζωγράφισε ένα ζευγάρι φθαρμένα παπούτσια σαν να ήταν σημαντικά. Μάθε να βλέπεις έτσι."
+        ],
+        "apres": [
+          "Το Artura μου δίνει ένα έργο τη μέρα και την ιστορία του.",
+          "Δέκα λεπτά, και είσαι ο πιο ενδιαφέρων άντρας στο δωμάτιο."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 6: Alimenta tu mente",
+        "avant": [
+          "Van Gogh pintó un par de zapatos gastados como si importaran. Aprende a mirar así."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      },
+      "it": {
+        "titre": "Passo 6: Nutri la mente",
+        "avant": [
+          "Van Gogh dipinse un paio di scarpe consumate come se contassero. Impara a guardare così."
+        ],
+        "apres": [
+          "Artura mi dà un'opera al giorno e la sua storia.",
+          "Dieci minuti, e sei l'uomo più interessante della stanza."
+        ]
+      },
+      "hu": {
+        "titre": "6. lépés: Tápláld az elméd",
+        "avant": [
+          "Van Gogh egy pár kopott cipőt úgy festett meg, mintha fontos volna. Tanulj meg így látni."
+        ],
+        "apres": [
+          "Az Artura naponta ad egy műalkotást és a történetét.",
+          "Tíz perc, és te vagy a legérdekesebb férfi a teremben."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 6: Hrani um",
+        "avant": [
+          "Van Gog je naslikao par pohabanih cipela kao da su važne. Nauči da gledaš tako."
+        ],
+        "apres": [
+          "Artura mi daje jedno delo dnevno i njegovu priču.",
+          "Deset minuta, i ti si najzanimljiviji muškarac u sobi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 6: Alimente a mente",
+        "avant": [
+          "Van Gogh pintou um par de sapatos gastos como se importassem. Aprenda a ver assim."
+        ],
+        "apres": [
+          "O Artura me dá uma obra por dia e a história dela.",
+          "Dez minutos, e você é o homem mais interessante da sala."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 6: Živ svoju myseľ",
+        "avant": [
+          "Van Gogh namaľoval pár ošúchaných topánok, akoby na nich záležalo. Nauč sa takto pozerať."
+        ],
+        "apres": [
+          "Artura mi každý deň dá jedno umelecké dielo a jeho príbeh.",
+          "Desať minút, a si najzaujímavejší chlap v miestnosti."
+        ]
+      },
+      "es": {
+        "titre": "Paso 6: Alimenta tu mente",
+        "avant": [
+          "Van Gogh pintó un par de zapatos gastados como si importaran. Aprende a mirar así."
+        ],
+        "apres": [
+          "Artura me da una obra al día y su historia.",
+          "Diez minutos, y eres el hombre más interesante del lugar."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 7: Hold eye contact",
+        "paragraphes": [
+          "Look at people when they talk.",
+          "**Step 8: Talk to people daily**",
+          "The barista, a neighbor, the cashier.\nSmall reps kill the nerves."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 7: Κράτα το βλέμμα",
+        "paragraphes": [
+          "Κοίτα τους ανθρώπους όταν μιλάνε.",
+          "**Βήμα 8: Μίλα σε κόσμο κάθε μέρα**",
+          "Στον μπαρίστα, στον γείτονα, στον ταμία. Οι μικρές επαναλήψεις διώχνουν το άγχος."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 7: Sostén la mirada",
+        "paragraphes": [
+          "Mira a la gente cuando habla.",
+          "**Paso 8: Habla con gente a diario**",
+          "El barista, un vecino, el cajero. Las repeticiones pequeñas quitan los nervios."
+        ]
+      },
+      "it": {
+        "titre": "Passo 7: Reggi lo sguardo",
+        "paragraphes": [
+          "Guarda le persone quando parlano.",
+          "**Passo 8: Parla con qualcuno ogni giorno**",
+          "Il barista, un vicino, il cassiere. Piccole ripetizioni, meno ansia."
+        ]
+      },
+      "hu": {
+        "titre": "7. lépés: Tartsd a szemkontaktust",
+        "paragraphes": [
+          "Nézz az emberekre, amikor beszélnek.",
+          "**8. lépés: Beszélj emberekkel naponta**",
+          "A baristával, a szomszéddal, a pénztárossal. A kis gyakorlás elűzi az izgalmat."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 7: Drži kontakt očima",
+        "paragraphes": [
+          "Gledaj ljude dok pričaju.",
+          "**Korak 8: Pričaj sa ljudima svaki dan**",
+          "Barista, komšija, kasirka. Male vežbe ubijaju tremu."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 7: Sustente o olhar",
+        "paragraphes": [
+          "Olhe as pessoas quando falam.",
+          "**Passo 8: Fale com gente todo dia**",
+          "O barista, um vizinho, o caixa. Pequenas repetições acabam com o nervoso."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 7: Udrž očný kontakt",
+        "paragraphes": [
+          "Pozeraj na ľudí, keď hovoria.",
+          "**Krok 8: Hovor s ľuďmi každý deň**",
+          "Barista, sused, pokladník. Malé opakovania zaženú nervozitu."
+        ]
+      },
+      "es": {
+        "titre": "Paso 7: Sostén la mirada",
+        "paragraphes": [
+          "Mira a la gente cuando habla.",
+          "**Paso 8: Habla con gente a diario**",
+          "El camarero, un vecino, el cajero. Las repeticiones pequeñas quitan los nervios."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 9: Build a real social life",
+        "paragraphes": [
+          "Friends you actually see.\nSay yes to plans. Host some too."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 9: Χτίσε αληθινή κοινωνική ζωή",
+        "paragraphes": [
+          "Φίλοι που βλέπεις στ' αλήθεια. Λέγε ναι στα σχέδια. Κάνε και κάλεσμα."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 9: Ten una vida social real",
+        "paragraphes": [
+          "Amigos que de verdad ves. Di que sí a los planes. Organiza algunos."
+        ]
+      },
+      "it": {
+        "titre": "Passo 9: Costruisci una vera vita sociale",
+        "paragraphes": [
+          "Amici che vedi davvero. Di' sì ai piani. Organizzane qualcuno."
+        ]
+      },
+      "hu": {
+        "titre": "9. lépés: Legyen igazi társasági életed",
+        "paragraphes": [
+          "Barátok, akikkel tényleg találkozol. Mondj igent a programokra. Szervezz is."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 9: Izgradi pravi društveni život",
+        "paragraphes": [
+          "Prijatelji koje zaista viđaš. Pristani na planove. Organizuj i ti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 9: Tenha vida social real",
+        "paragraphes": [
+          "Amigos que você realmente vê. Diga sim aos planos. Organize alguns."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 9: Maj skutočných priateľov",
+        "paragraphes": [
+          "Kamaráti, s ktorými sa naozaj vídaš. Hovor áno plánom. Aj niečo zorganizuj."
+        ]
+      },
+      "es": {
+        "titre": "Paso 9: Ten una vida social real",
+        "paragraphes": [
+          "Amigos que de verdad ves. Di que sí a los planes. Organiza algunos."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Step 10: Have a mission",
+        "paragraphes": [
+          "Something you're chasing\nthat has nothing to do with dating.",
+          "**Step 11: Keep your word**",
+          "If you say it, you do it."
+        ]
+      },
+      "el": {
+        "titre": "Βήμα 10: Να έχεις αποστολή",
+        "paragraphes": [
+          "Κάτι που κυνηγάς και δεν έχει σχέση με τα ραντεβού.",
+          "**Βήμα 11: Κράτα τον λόγο σου**",
+          "Αν το λες, το κάνεις."
+        ]
+      },
+      "es-419": {
+        "titre": "Paso 10: Ten una misión",
+        "paragraphes": [
+          "Algo que persigues y que no tiene nada que ver con las citas.",
+          "**Paso 11: Cumple tu palabra**",
+          "Si lo dices, lo haces."
+        ]
+      },
+      "it": {
+        "titre": "Passo 10: Abbi una missione",
+        "paragraphes": [
+          "Qualcosa che insegui e che non c'entra con gli appuntamenti.",
+          "**Passo 11: Mantieni la parola**",
+          "Se lo dici, lo fai."
+        ]
+      },
+      "hu": {
+        "titre": "10. lépés: Legyen küldetésed",
+        "paragraphes": [
+          "Valami, amiért hajtasz, és semmi köze a randizáshoz.",
+          "**11. lépés: Tartsd a szavad**",
+          "Ha mondod, megteszed."
+        ]
+      },
+      "sr": {
+        "titre": "Korak 10: Imaj misiju",
+        "paragraphes": [
+          "Nešto za čim juriš, a nema veze sa sastancima.",
+          "**Korak 11: Drži reč**",
+          "Ako kažeš, uradiš."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Passo 10: Tenha uma missão",
+        "paragraphes": [
+          "Algo que você persegue e não tem nada a ver com namoro.",
+          "**Passo 11: Cumpra sua palavra**",
+          "Se disse, faz."
+        ]
+      },
+      "sk": {
+        "titre": "Krok 10: Maj poslanie",
+        "paragraphes": [
+          "Niečo, za čím ideš a nesúvisí to s randením.",
+          "**Krok 11: Dodrž slovo**",
+          "Ak to povieš, urobíš to."
+        ]
+      },
+      "es": {
+        "titre": "Paso 10: Ten una misión",
+        "paragraphes": [
+          "Algo que persigues y que no tiene nada que ver con las citas.",
+          "**Paso 11: Cumple tu palabra**",
+          "Si lo dices, lo haces."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Nobody becomes a 10/10 overnight.\nOne step at a time.",
+          "**A boy waits to be ready.**\n**A man starts today.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Κανείς δεν γίνεται 10/10 σε μια νύχτα. Ένα βήμα τη φορά.",
+          "**Το αγόρι περιμένει να είναι έτοιμο.**\n**Ο άντρας ξεκινά σήμερα.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Nadie se vuelve 10/10 de la noche a la mañana. Paso a paso.",
+          "**Un niño espera estar listo.**\n**Un hombre empieza hoy.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Nessuno diventa da 10 in una notte. Un passo alla volta.",
+          "**Un ragazzino aspetta di essere pronto.**\n**Un uomo inizia oggi.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Senki sem lesz 10/10 egyik napról a másikra. Lépésről lépésre.",
+          "**A kisfiú vár, hogy kész legyen.**\n**A férfi ma elkezdi.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Niko ne postane 10/10 preko noći. Korak po korak.",
+          "**Dečak čeka da bude spreman.**\n**Muškarac počinje danas.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Ninguém vira 10/10 da noite pro dia. Um passo de cada vez.",
+          "**O garoto espera estar pronto.**\n**O homem começa hoje.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nikto sa nestane mužom na 10/10 cez noc. Krok za krokom.",
+          "**Chlapec čaká, kým bude pripravený.**\n**Muž začne dnes.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Nadie se vuelve 10/10 de la noche a la mañana. Paso a paso.",
+          "**Un niño espera estar listo.**\n**Un hombre empieza hoy.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

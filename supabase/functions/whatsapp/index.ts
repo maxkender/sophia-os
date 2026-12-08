@@ -66,7 +66,8 @@ import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
 import {
-  dansLaFenetreMellow, deciderRelanceMellow, type FaitsMellow, langueMellow, NOM_MODELE_MELLOW_ETAPE, relanceMellowAllumee, rienAPoster,
+  dansLaFenetreMellow, deciderRelanceMellow, type FaitsMellow, LANGUES_MELLOW, langueMellow, modeleMellowEtape, NOM_MODELE_MELLOW_ETAPE,
+  relanceMellowAllumee, rienAPoster,
 } from "../_shared/whatsapp_relance_mellow.ts";
 import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
@@ -118,6 +119,8 @@ Deno.serve(async (request) => {
       case "relances": return json(await relances(db, body.simuler === true, body.simuler === true && body.comme_live === true));
       // 08/12 (Max) : la relance « étape bloquante » des posteurs Mellow, derrière whatsapp_relance_mellow (éteint).
       case "relance_mellow": return json(await relanceMellow(db, body.simuler !== false, body.comme_live === true));
+      // 08/12 (OK de Max) : soumet à Meta le modèle mellow_next_step dans ses 24 langues (rien n'est envoyé à personne).
+      case "soumettre_modele_mellow_etape": return json(await soumettreModeleMellowEtape(db, body.simuler === true, body.categorie === "MARKETING" ? "MARKETING" : "UTILITY"));
       case "envoyer": {
         const numero = e164(String(body.e164 ?? ""));
         if (!numero) return json({ ok: false, error: "e164 invalide" }, 400);
@@ -518,6 +521,39 @@ async function soumettreModelesV2(db: Db, liste: ModeleV2[] = MODELES_V2) {
   }
   await modelesSync(db);
   return { ok: true, resultats };
+}
+
+/**
+ * 08/12 (OK de Max) : le modèle mellow_next_step (relance « étape bloquante » des posteurs Mellow), traduit à la main
+ * dans whatsapp_relance_mellow.ts, soumis à Meta dans chaque langue (UTILITY). Ce qui existe déjà chez Meta (même nom,
+ * même langue, quel que soit son statut) est sauté ; arrêt à la première erreur de limite. Rien n'est envoyé à personne.
+ */
+async function soumettreModeleMellowEtape(db: Db, simuler: boolean, categorieVoulue: "UTILITY" | "MARKETING" = "UTILITY") {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_MELLOW) {
+    const m = modeleMellowEtape(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    // 08/12 : Meta a reclassé une langue en MARKETING ; les langues suivantes doivent avoir la même catégorie.
+    const requete = requeteModele(m, langue, categorieVoulue);
+    const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+    if (limiteMeta(r.erreur)) limite = true;
+    await db.from("whatsapp_modeles_soumissions").insert({
+      nom: m.nom, langue, categorie: categorieVoulue, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+    }).then(() => null, () => null);
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? null, erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
 }
 
 /** N à la fois, dans l'ordre. */

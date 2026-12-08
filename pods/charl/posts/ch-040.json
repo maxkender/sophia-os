@@ -1,0 +1,478 @@
+{
+  "id": "ch-040",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7714015958041365782",
+    "vues": 46000,
+    "publie_le": "2026-11-30",
+    "accroche": "por qué NO TE RESPETAN (ni siquiera tus amigos)"
+  },
+  "titre": {
+    "es": "por qué no te respetan (ni siquiera tus amigos)",
+    "fr": "pourquoi on ne te respecte pas (même pas tes potes)",
+    "it": "perché non ti rispettano (nemmeno i tuoi amici)",
+    "pt-BR": "por que não te respeitam (nem seus amigos)",
+    "de": "warum dich keiner respektiert (nicht mal deine freunde)",
+    "ro": "de ce nu te respectă (nici prietenii tăi)",
+    "hu": "miért nem tisztelnek (még a barátaid sem)",
+    "es-419": "por qué no te respetan (ni siquiera tus amigos)"
+  },
+  "legendes": {
+    "es": "#respeto #confianza #comunicacion #cerebro #disciplina",
+    "fr": "#respect #confiance #communication #cerveau #discipline",
+    "it": "#rispetto #fiducia #comunicazione #cervello #disciplina",
+    "pt-BR": "#respeito #confianca #comunicacao #cerebro #disciplina",
+    "de": "#respekt #selbstvertrauen #kommunikation #gehirn #disziplin",
+    "ro": "#respect #incredere #comunicare #creier #disciplina",
+    "hu": "#tisztelet #onbizalom #kommunikacio #agy #fegyelem",
+    "es-419": "#respeto #confianza #comunicacion #cerebro #disciplina"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7678141492707347232"
+  },
+  "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12, liste « Posts prouvés à refaire ») : « por qué NO TE RESPETAN (ni siquiera tus amigos) » de @charl.focus (46 k vues, 30/11), son accroche, sa promesse (le respect passe par la voix, la mirada et l'attention) et sa musique, dans notre gabarit ; nos mots, nos images, nos faits (pas sa margaret thatcher, pas son étude de Klofstad, pas sa slide d'appli concurrente). Faits vérifiés : Tigue, Borak, O'Connor, Schandl et Feinberg (2012, Evolution and Human Behavior, université McMaster) : des électeurs préfèrent les versions un peu plus graves des voix de présidents américains ; Dovidio et Ellyson (1982, Social Psychology Quarterly) : regarder l'autre en parlant (et pas seulement en écoutant) fait paraître plus puissant ; Vanden Abeele, Antheunis et Schouten (2016, Computers in Human Behavior, université de Tilburg) : celui qui regarde son téléphone pendant une conversation est jugé moins poli et moins attentif. Rien de médical. Slide Sophia (4) : LOGO, cta C. Images : 14 Seedream (IRM, silhouettes, objets) ; la slide Sophia sans visage (une silhouette de dos sur la ville).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s40-irm.jpg"
+        },
+        {
+          "image": "images/photos/s40-sombra.jpg"
+        },
+        {
+          "image": "images/photos/s40-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s40-ondas.jpg"
+        },
+        {
+          "image": "images/photos/s40-escalera.jpg"
+        },
+        {
+          "image": "images/photos/s40-grupo.jpg"
+        }
+      ],
+      "es": {
+        "haut": "por qué",
+        "mot": "NO TE RESPETAN",
+        "note": "(ni siquiera tus amigos)"
+      },
+      "fr": {
+        "haut": "pourquoi on ne te",
+        "mot": "RESPECTE PAS",
+        "note": "(même pas tes potes)"
+      },
+      "it": {
+        "haut": "perché non ti",
+        "mot": "RISPETTANO",
+        "note": "(nemmeno i tuoi amici)"
+      },
+      "pt-BR": {
+        "haut": "por que não te",
+        "mot": "RESPEITAM",
+        "note": "(nem seus amigos)"
+      },
+      "de": {
+        "haut": "warum dich keiner",
+        "mot": "RESPEKTIERT",
+        "note": "(nicht mal deine freunde)"
+      },
+      "ro": {
+        "haut": "de ce",
+        "mot": "NU TE RESPECTĂ",
+        "note": "(nici prietenii tăi)"
+      },
+      "hu": {
+        "haut": "miért",
+        "mot": "NEM TISZTELNEK",
+        "note": "(még a barátaid sem)"
+      },
+      "es-419": {
+        "haut": "por qué",
+        "mot": "NO TE RESPETAN",
+        "note": "(ni siquiera tus amigos)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s40-mar.jpg"
+        },
+        {
+          "image": "images/photos/s40-microfono.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no es lo que dices.",
+        "paragraphes": [
+          "dices algo en el grupo y nadie te hace caso. **dos minutos después**, otro dice lo mismo… y **todos le dan la razón**.",
+          "en un estudio de 2012, unos votantes escucharon voces de presidentes de estados unidos **un poco más graves o más agudas**: eligieron más **las graves**.",
+          "**cómo suena** pesa tanto como **lo que dices**."
+        ]
+      },
+      "fr": {
+        "titre": "pas ce que tu dis.",
+        "paragraphes": [
+          "tu dis un truc dans le groupe et personne ne réagit. **deux minutes après**, quelqu'un dit la même chose… et **tout le monde est d'accord**.",
+          "dans une étude de 2012, des électeurs ont écouté des voix de présidents américains **un peu plus graves ou plus aiguës**: ils ont plus choisi **les graves**.",
+          "**comment ça sonne** compte autant que **ce que tu dis**."
+        ]
+      },
+      "it": {
+        "titre": "non è ciò che dici.",
+        "paragraphes": [
+          "dici qualcosa nel gruppo e nessuno ti considera. **due minuti dopo**, un altro dice la stessa cosa… e **tutti gli danno ragione**.",
+          "in uno studio del 2012, alcuni elettori ascoltarono voci di presidenti americani **un po' più gravi o più acute**: scelsero di più **quelle gravi**.",
+          "**come suona** conta quanto **quello che dici**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não é o que você diz.",
+        "paragraphes": [
+          "você fala algo no grupo e ninguém liga. **dois minutos depois**, outro fala a mesma coisa… e **todo mundo concorda**.",
+          "num estudo de 2012, eleitores ouviram vozes de presidentes americanos **um pouco mais graves ou mais agudas**: escolheram mais **as graves**.",
+          "**como soa** pesa tanto quanto **o que você diz**."
+        ]
+      },
+      "de": {
+        "titre": "es ist der klang.",
+        "paragraphes": [
+          "du sagst etwas in der gruppe und keiner reagiert. **zwei minuten später** sagt jemand dasselbe… und **alle stimmen zu**.",
+          "in einer studie von 2012 hörten wähler stimmen von us-präsidenten **etwas tiefer oder etwas höher**: sie wählten öfter **die tieferen**.",
+          "**wie es klingt**, zählt so viel wie **das, was du sagst**."
+        ]
+      },
+      "ro": {
+        "titre": "nu e ce spui.",
+        "paragraphes": [
+          "spui ceva în grup și nimeni nu te bagă în seamă. **două minute mai târziu**, altul spune același lucru… și **toți îi dau dreptate**.",
+          "într-un studiu din 2012, niște alegători au ascultat voci de președinți americani **puțin mai grave sau mai ascuțite**: le-au ales mai des **pe cele grave**.",
+          "**cum sună** contează cât **ce spui**."
+        ]
+      },
+      "hu": {
+        "titre": "a hangod számít.",
+        "paragraphes": [
+          "mondasz valamit a társaságban, és senki sem figyel. **két perccel később** valaki ugyanezt mondja… és **mindenki egyetért vele**.",
+          "egy 2012-es kutatásban szavazók amerikai elnökök hangját hallgatták **kicsit mélyebben vagy magasabban**: gyakrabban **a mélyebbet** választották.",
+          "**ahogy szól**, annyit számít, mint **amit mondasz**."
+        ]
+      },
+      "es-419": {
+        "titre": "no es lo que dices.",
+        "paragraphes": [
+          "dices algo en el grupo y nadie te hace caso. **dos minutos después**, otro dice lo mismo… y **todos le dan la razón**.",
+          "en un estudio de 2012, unos votantes escucharon voces de presidentes de estados unidos **un poco más graves o más agudas**: eligieron más **las graves**.",
+          "**cómo suena** pesa tanto como **lo que dices**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s40-mirada.jpg"
+        },
+        {
+          "image": "images/photos/s40-luz.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mira cuando hablas",
+        "paragraphes": [
+          "mucha gente mira a los ojos **cuando escucha**, pero **la baja al hablar**.",
+          "en un estudio de 1982, quienes **miraban al otro mientras hablaban** parecían **más seguros y con más poder**.",
+          "no hace falta clavar la mirada: **no la bajes cuando te toca hablar**."
+        ]
+      },
+      "fr": {
+        "titre": "regarde en parlant",
+        "paragraphes": [
+          "beaucoup de gens regardent dans les yeux **en écoutant**, mais **baissent les yeux en parlant**.",
+          "dans une étude de 1982, ceux qui **regardaient l'autre en parlant** paraissaient **plus sûrs et plus puissants**.",
+          "pas besoin de fixer: **ne baisse pas les yeux quand c'est ton tour**."
+        ]
+      },
+      "it": {
+        "titre": "guarda mentre parli",
+        "paragraphes": [
+          "molti guardano negli occhi **quando ascoltano**, ma **abbassano lo sguardo quando parlano**.",
+          "in uno studio del 1982, chi **guardava l'altro mentre parlava** sembrava **più sicuro e con più potere**.",
+          "non serve fissare: **non abbassare lo sguardo quando tocca a te**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "olha enquanto fala",
+        "paragraphes": [
+          "muita gente olha nos olhos **quando escuta**, mas **abaixa o olhar quando fala**.",
+          "num estudo de 1982, quem **olhava o outro enquanto falava** parecia **mais seguro e com mais poder**.",
+          "não precisa encarar: **não abaixa o olhar quando é sua vez**."
+        ]
+      },
+      "de": {
+        "titre": "schau beim reden",
+        "paragraphes": [
+          "viele schauen in die augen, **wenn sie zuhören**, aber **senken den blick, wenn sie reden**.",
+          "in einer studie von 1982 wirkten menschen, die **beim reden hinschauten**, **sicherer und mächtiger**.",
+          "du musst nicht starren: **senk den blick nicht, wenn du dran bist**."
+        ]
+      },
+      "ro": {
+        "titre": "privește-l în ochi",
+        "paragraphes": [
+          "mulți privesc în ochi **când ascultă**, dar **lasă privirea în jos când vorbesc**.",
+          "într-un studiu din 1982, cei care **îl priveau pe celălalt în timp ce vorbeau** păreau **mai siguri și mai puternici**.",
+          "nu trebuie să fixezi: **nu lăsa privirea în jos când e rândul tău**."
+        ]
+      },
+      "hu": {
+        "titre": "nézz rá beszéd közben",
+        "paragraphes": [
+          "sokan a szemedbe néznek, **amikor hallgatnak**, de **lesütik a szemüket, amikor beszélnek**.",
+          "egy 1982-es kutatásban akik **beszéd közben is a másikra néztek**, **magabiztosabbnak és erősebbnek** tűntek.",
+          "nem kell bámulni: **ne süsd le a szemed, amikor te jössz**."
+        ]
+      },
+      "es-419": {
+        "titre": "mira cuando hablas",
+        "paragraphes": [
+          "mucha gente mira a los ojos **cuando escucha**, pero **la baja al hablar**.",
+          "en un estudio de 1982, quienes **miraban al otro mientras hablaban** parecían **más seguros y con más poder**.",
+          "no hace falta clavar la mirada: **no la bajes cuando te toca hablar**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s40-ciudad.jpg"
+        }
+      ],
+      "es": {
+        "titre": "ten algo que aportar",
+        "paragraphes": [
+          "te escuchan más cuando **sabes de lo que hablas**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la conversación tengo **algo que aportar**, no solo opiniones."
+        ]
+      },
+      "fr": {
+        "titre": "apporte quelque chose",
+        "paragraphes": [
+          "on t'écoute plus quand **tu sais de quoi tu parles**.",
+          "dans le métro, je fais **une leçon de 10 minutes sur Sophia**, avec un quiz à la fin: histoire, philosophie, sciences ou économie.",
+          "et dans la conversation, j'ai **quelque chose à apporter**, pas juste des avis."
+        ]
+      },
+      "it": {
+        "titre": "abbi qualcosa da dare",
+        "paragraphes": [
+          "ti ascoltano di più quando **sai di cosa parli**.",
+          "in metro faccio **una lezione di 10 minuti su Sophia**, con un quiz alla fine: storia, filosofia, scienza o economia.",
+          "e nella conversazione ho **qualcosa da aggiungere**, non solo opinioni."
+        ]
+      },
+      "pt-BR": {
+        "titre": "tenha algo pra somar",
+        "paragraphes": [
+          "te escutam mais quando **você sabe do que fala**.",
+          "no metrô faço **uma lição de 10 minutos no Sophia**, com um quiz no final: história, filosofia, ciência ou economia.",
+          "e na conversa tenho **algo pra somar**, não só opinião."
+        ]
+      },
+      "de": {
+        "titre": "hab etwas beizutragen",
+        "paragraphes": [
+          "man hört dir mehr zu, wenn **du weißt, wovon du redest**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in Sophia**, mit einem quiz am ende: geschichte, philosophie, wissenschaft oder wirtschaft.",
+          "und im gespräch habe ich **etwas beizutragen**, nicht nur meinungen."
+        ]
+      },
+      "ro": {
+        "titre": "ai ceva de adăugat",
+        "paragraphes": [
+          "ești ascultat mai mult când **știi despre ce vorbești**.",
+          "în metrou fac **o lecție de 10 minute în Sophia**, cu un quiz la final: istorie, filozofie, știință sau economie.",
+          "și în conversație am **ceva de adăugat**, nu doar păreri."
+        ]
+      },
+      "hu": {
+        "titre": "legyen mit hozzátenned",
+        "paragraphes": [
+          "jobban figyelnek rád, ha **tudod, miről beszélsz**.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: történelem, filozófia, tudomány vagy közgazdaságtan.",
+          "és a beszélgetésben **van mit hozzátennem**, nem csak vélemény."
+        ]
+      },
+      "es-419": {
+        "titre": "ten algo que aportar",
+        "paragraphes": [
+          "te escuchan más cuando **sabes de lo que hablas**.",
+          "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
+          "y en la conversación tengo **algo que aportar**, no solo opiniones."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s40-movil.jpg"
+        },
+        {
+          "image": "images/photos/s40-pasillo.jpg"
+        }
+      ],
+      "es": {
+        "titre": "suelta el móvil.",
+        "paragraphes": [
+          "mirar el móvil mientras alguien te habla le dice **«no me importas»**.",
+          "en un estudio de 2016, a quien miraba el móvil en una conversación lo vieron **menos educado** y **menos atento**.",
+          "guárdalo cuando te hablen: **el respeto se devuelve**."
+        ]
+      },
+      "fr": {
+        "titre": "lâche ton tel.",
+        "paragraphes": [
+          "regarder ton tel quand quelqu'un te parle, ça lui dit **«tu ne m'intéresses pas»**.",
+          "dans une étude de 2016, celui qui regardait son tel pendant une conversation était vu **moins poli** et **moins attentif**.",
+          "range-le quand on te parle: **le respect, ça se rend**."
+        ]
+      },
+      "it": {
+        "titre": "molla il telefono.",
+        "paragraphes": [
+          "guardare il telefono mentre qualcuno ti parla gli dice **«non mi importa di te»**.",
+          "in uno studio del 2016, chi guardava il telefono durante una conversazione sembrava **meno educato** e **meno attento**.",
+          "mettilo via quando ti parlano: **il rispetto si restituisce**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "larga o celular.",
+        "paragraphes": [
+          "olhar o celular enquanto alguém fala com você diz **«você não me importa»**.",
+          "num estudo de 2016, quem olhava o celular durante a conversa foi visto como **menos educado** e **menos atento**.",
+          "guarda quando falarem com você: **respeito se devolve**."
+        ]
+      },
+      "de": {
+        "titre": "leg das handy weg.",
+        "paragraphes": [
+          "aufs handy schauen, während jemand mit dir redet, sagt **«du bist mir egal»**.",
+          "in einer studie von 2016 wirkte, wer im gespräch aufs handy schaute, **unhöflicher** und **weniger aufmerksam**.",
+          "steck es weg, wenn man mit dir redet: **respekt kommt zurück**."
+        ]
+      },
+      "ro": {
+        "titre": "lasă telefonul.",
+        "paragraphes": [
+          "să te uiți în telefon când cineva îți vorbește îi spune **«nu-mi pasă de tine»**.",
+          "într-un studiu din 2016, cel care se uita în telefon într-o conversație părea **mai puțin politicos** și **mai puțin atent**.",
+          "pune-l deoparte când ți se vorbește: **respectul se întoarce**."
+        ]
+      },
+      "hu": {
+        "titre": "tedd le a telefont.",
+        "paragraphes": [
+          "ha a telefonodat nézed, miközben hozzád beszélnek, azt üzened: **«nem érdekelsz»**.",
+          "egy 2016-os kutatásban aki beszélgetés közben a telefonját nézte, **udvariatlanabbnak** és **kevésbé figyelmesnek** tűnt.",
+          "tedd el, ha hozzád szólnak: **a tisztelet visszajár**."
+        ]
+      },
+      "es-419": {
+        "titre": "suelta el celular.",
+        "paragraphes": [
+          "mirar el celular mientras alguien te habla le dice **«no me importas»**.",
+          "en un estudio de 2016, a quien miraba el celular en una conversación lo vieron **menos educado** y **menos atento**.",
+          "guárdalo cuando te hablen: **el respeto se devuelve**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s40-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "el respeto no se pide.",
+        "paragraphes": [
+          "**se transmite**: con tu voz, tu mirada y tu atención.",
+          "habla con calma, **mira cuando hablas** y deja el móvil.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima reunión**."
+        ]
+      },
+      "fr": {
+        "titre": "le respect se dégage.",
+        "paragraphes": [
+          "**il se dégage**: par ta voix, ton regard et ton attention.",
+          "parle calmement, **regarde en parlant** et lâche ton tel.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **ta prochaine réunion**."
+        ]
+      },
+      "it": {
+        "titre": "il rispetto non si chiede.",
+        "paragraphes": [
+          "**si trasmette**: con la voce, lo sguardo e l'attenzione.",
+          "parla con calma, **guarda mentre parli** e molla il telefono.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **la tua prossima riunione**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "respeito não se pede.",
+        "paragraphes": [
+          "**se transmite**: com a voz, o olhar e a atenção.",
+          "fala com calma, **olha enquanto fala** e larga o celular.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **sua próxima reunião**."
+        ]
+      },
+      "de": {
+        "titre": "respekt fordert man nicht.",
+        "paragraphes": [
+          "**man strahlt ihn aus**: mit stimme, blick und aufmerksamkeit.",
+          "sprich ruhig, **schau beim reden hin** und leg das handy weg.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **dein nächstes meeting**."
+        ]
+      },
+      "ro": {
+        "titre": "respectul nu se cere.",
+        "paragraphes": [
+          "**se transmite**: prin voce, privire și atenție.",
+          "vorbește calm, **privește când vorbești** și lasă telefonul.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **următoarea ședință**."
+        ]
+      },
+      "hu": {
+        "titre": "a tiszteletet nem kérik.",
+        "paragraphes": [
+          "**sugározni kell**: a hangoddal, a tekinteteddel, a figyelmeddel.",
+          "beszélj nyugodtan, **nézz rá, amikor beszélsz**, és tedd le a telefont.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **a következő megbeszélésedre**."
+        ]
+      },
+      "es-419": {
+        "titre": "el respeto no se pide.",
+        "paragraphes": [
+          "**se transmite**: con tu voz, tu mirada y tu atención.",
+          "habla con calma, **mira cuando hablas** y deja el celular.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **tu próxima reunión**."
+        ]
+      }
+    }
+  ]
+}

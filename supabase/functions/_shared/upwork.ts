@@ -257,6 +257,18 @@ export function orgDeLOs(id: string | null | undefined): boolean {
   return Boolean(id) && ORGS_OS.includes(String(id));
 }
 
+/**
+ * 07/12 (Max, Calyra) : l'OS LIT aussi « Maximilien Kender » (contrats, offres, milestones,
+ * conversations) et peut y écrire un message à la main. Il n'y AGIT pas encore : ni accueil,
+ * ni relance, ni paie, ni kill, ni liaison automatique (tout cela reste sur ORGS_OS).
+ */
+export const ORG_MK = "1908160914854122444";
+export const ORGS_LECTURE: readonly string[] = [ORG_VIK, ORG_MK];
+
+export function orgLue(id: string | null | undefined): boolean {
+  return Boolean(id) && ORGS_LECTURE.includes(String(id));
+}
+
 /** Fin d'un contrat : la date et qui l'a terminé (le freelance ou nous). Lecture seule. */
 export const REQUETE_FIN_CONTRAT = `query FinContrat($id: ID!) {
   contractDetails(id: $id) { id status endDate freelancer { id } endedBy { id name } }

@@ -160,12 +160,25 @@ export interface PodzModeles {
   slug: string;
   nom: string;
   modeles: string[];
+  /** 7/12 (0996) : le label de l'OS dont le podz fait les contenus. */
+  label_id?: string | null;
 }
 
 export async function lireModelesPodz(): Promise<PodzModeles[]> {
-  const { data, error } = await supabase.from("pods").select("slug, nom, actif, modeles").eq("actif", true).order("nom");
+  const { data, error } = await supabase.from("pods").select("slug, nom, actif, modeles, label_id").eq("actif", true).order("nom");
   if (error) throw new Error(error.message);
-  return ((data ?? []) as { slug: string; nom: string; modeles: string[] | null }[]).map((p) => ({ slug: p.slug, nom: p.nom, modeles: p.modeles ?? [] }));
+  return ((data ?? []) as { slug: string; nom: string; modeles: string[] | null; label_id?: string | null }[])
+    .map((p) => ({ slug: p.slug, nom: p.nom, modeles: p.modeles ?? [], label_id: p.label_id ?? null }));
+}
+
+/**
+ * 7/12 (0996) : les labels qui ne font que du podz (`labels_100_podz` : un podz, aucun contenu importé, aucune source
+ * d'import active). « Importer » n'y importe rien : le compte devient un compte modèle du podz du label.
+ */
+export async function lireLabelsCentPodz(): Promise<string[]> {
+  const { data, error } = await supabase.from("labels_100_podz").select("label_id");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { label_id: string }[]).map((l) => l.label_id);
 }
 
 /**

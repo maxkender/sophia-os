@@ -11,7 +11,8 @@
   "sl": "hobiji za možgane, ki jim ni nikoli dolgčas",
   "de": "hobbys für ein gehirn, das sich nie langweilt",
   "sk": "hobby pre mozog, ktorý sa nikdy nenudí",
-  "sv": "hobbys för en hjärna som aldrig blir uttråkad"
+  "sv": "hobbys för en hjärna som aldrig blir uttråkad",
+  "hu": "hobbik egy agynak, ami sosem unatkozik"
  },
  "legendes": {
   "en": "a busy brain just needs better things to chew on. save one for tonight <3 #girlblogger #hobbies #learning #cozy #booktok",
@@ -24,7 +25,8 @@
   "sl": "zaposlena glava potrebuje le boljše stvari za premlevanje. eno shrani za nocoj <3 #girlblogger #hobiji #učenje #cozy #booktok",
   "de": "ein unruhiger kopf braucht nur bessere dinge zum nachdenken. speicher dir eins für heute abend <3 #girlblogger #hobbys #lernen #cozy #booktok",
   "sk": "zaneprázdnený mozog len potrebuje lepšie veci na premýšľanie. jeden si ulož na dnes večer <3 #girlblogger #hobby #ucenie #cozy #booktok",
-  "sv": "en upptagen hjärna behöver bara bättre saker att tugga på. spara en till ikväll <3 #girlblogger #hobbys #lärande #cozy #booktok"
+  "sv": "en upptagen hjärna behöver bara bättre saker att tugga på. spara en till ikväll <3 #girlblogger #hobbys #lärande #cozy #booktok",
+  "hu": "egy pörgő agynak csak jobb rágnivaló kell. ments el egyet ma estére <3 #girlblogger #hobbik #tanulás #cozy #booktok"
  },
  "musique": {
   "titre": "bleu de nuit",
@@ -99,6 +101,9 @@
    },
    "sv": {
     "titre": "hobbys för en hjärna\nsom aldrig blir\nuttråkad"
+   },
+   "hu": {
+    "titre": "hobbik egy agynak,\nami sosem\nunatkozik"
    }
   },
   {
@@ -188,6 +193,13 @@
     "paragraphes": [
      "Lär dig en öppning ordentligt, som italienskt parti, och spela den i varje parti i en månad.",
      "Du slutar flytta pjäser på måfå, och hjärnan börjar tänka tre drag framåt"
+    ]
+   },
+   "hu": {
+    "titre": "1. egy sakkmegnyitás",
+    "paragraphes": [
+     "Tanulj meg rendesen egy megnyitást, például az olasz játékot, és egy hónapig játszd minden partiban.",
+     "Többé nem véletlenszerűen tologatod a bábukat, és az agyad három lépéssel előre kezd gondolkodni"
     ]
    }
   },
@@ -279,6 +291,13 @@
      "Ha ett pussel med tusen bitar på bordet hela månaden och lägg tio minuter varje gång du går förbi.",
      "Det lugnar huvudet, och ögonen börjar se mönster överallt"
     ]
+   },
+   "hu": {
+    "titre": "2. kirakó az asztalon",
+    "paragraphes": [
+     "Tarts egy ezerdarabos kirakót az asztalon egész hónapban, és rakj tíz percet, valahányszor elmész mellette.",
+     "Megnyugtatja a fejedet, és a szemed mindenhol mintázatokat kezd látni"
+    ]
    }
   },
   {
@@ -364,6 +383,13 @@
     "paragraphes": [
      "Sophia ger mig en lektion om dagen, skriven av riktiga professorer. historia, filosofi, vetenskap, med ett litet quiz efteråt.",
      "Tio minuter, och hjärnan har äntligen något bättre att tänka på än telefonen"
+    ]
+   },
+   "hu": {
+    "titre": "3. minden este egy lecke",
+    "paragraphes": [
+     "A Sophia minden nap ad egy leckét, valódi professzorok írják. történelem, filozófia, tudomány, a végén egy kis kvízzel.",
+     "Tíz perc, és az agyamnak végre van jobb gondolnivalója, mint a telefonom"
     ]
    }
   },
@@ -455,6 +481,13 @@
      "Välj en enorm klassiker för vintern, som krig och fred, och läs tjugo sidor varje kväll.",
      "Tjugo sidor per kväll, och du läser ut en jätte före våren"
     ]
+   },
+   "hu": {
+    "titre": "4. egy óriás klasszikus",
+    "paragraphes": [
+     "Válassz egy hatalmas klasszikust télre, például a háború és békét, és olvass belőle esténként húsz oldalt.",
+     "Esténként húsz oldal, és tavaszra végzel egy óriással"
+    ]
    }
   },
   {
@@ -545,6 +578,13 @@
      "Varje gång du undrar något, skriv det i en liten anteckningsbok. på söndagen slår du upp tre av dem.",
      "Nyfikenheten försvinner inte längre, och du vet alltid vad du ska läsa härnäst"
     ]
+   },
+   "hu": {
+    "titre": "5. egy kérdésfüzet",
+    "paragraphes": [
+     "Valahányszor eltűnődsz valamin, írd be egy kis füzetbe. vasárnap nézz utána háromnak.",
+     "A kíváncsiságod többé nem tűnik el, és mindig tudod, mit olvass legközelebb"
+    ]
    }
   },
   {
@@ -608,6 +648,12 @@
     "lignes": [
      "tack för att du tittade",
      "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
     ]
    }
   }

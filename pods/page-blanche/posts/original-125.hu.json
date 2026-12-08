@@ -1,0 +1,312 @@
+{
+ "post_id": "original-125",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits to make you",
+      "extremely disciplined"
+     ],
+     "texte": "10/10 trükk a [[teljes fókuszhoz]] vizsgaidőszakban"
+    },
+    "T2": {
+     "en": [
+      "(niche edition)"
+     ],
+     "texte": "(bizonyítottan)",
+     "alignement": "droite"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_2ccd96f4.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "try body doubling"
+     ],
+     "texte": "[[keverd az anyagot]]"
+    },
+    "T2": {
+     "en": [
+      "work next to someone else, a friend on facetime,",
+      "a library, a café full of people"
+     ],
+     "texte": "ne ülj 2 órát egy fejezeten. keverd a feladattípusokat, így módszert kell választanod"
+    },
+    "T3": {
+     "en": [
+      "just having another",
+      "person there makes it",
+      "way easier to start",
+      "and stay on task"
+     ],
+     "texte": "elsőre kaotikusabbnak és lassabbnak érződik, de [[pont ettől marad meg]]"
+    },
+    "T4": {
+     "en": [
+      "it's one of the most",
+      "popular adhd tricks",
+      "for a reason,",
+      "especially when you",
+      "can't make yourself",
+      "start"
+     ],
+     "texte": "egy 2007-es matekkutatásban a keverők [[63%-ot értek el 20% helyett]] egy héttel később"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_057091a3.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "stop checking your phone first thing",
+      "in the morning"
+     ],
+     "texte": "kapcsold ki [[az összes értesítést]], amíg tanulsz"
+    },
+    "T2": {
+     "en": [
+      "the first thing you see sets the tone, and right",
+      "now it’s notifications and other people’s lives"
+     ],
+     "texte": "nem csak a hangot. se banner, se rezgés, semmi ne villanjon fel az asztalon a következő órában"
+    },
+    "T3": {
+     "en": [
+      "give yourself the",
+      "first 30 minutes",
+      "without your phone"
+     ],
+     "texte": "a figyelmen kívül hagyott értesítés is [[elvisz valamit]]"
+    },
+    "T4": {
+     "en": [
+      "you start the day doing what you chose, instead of",
+      "reacting to whatever your phone throws at you"
+     ],
+     "texte": "egy 2015-ös kutatásban már egy értesítés is majdnem [[annyira rontotta a figyelmet, mint a telefonálás]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_30148fe8.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "read books instead of scrolling"
+     ],
+     "texte": "a szünetekben [[ne a feedet]] görgesd"
+    },
+    "T2": {
+     "en": [
+      "short form content is",
+      "frying your attention span"
+     ],
+     "texte": "10 perc reels két fejezet közt, és eltelt egy óra"
+    },
+    "T3": {
+     "en": [
+      "books are proven to make",
+      "you smarter, more",
+      "empathetic and more",
+      "successful"
+     ],
+     "texte": "régen minden szünetben görgettem, most ha úgyis telefonozom, csinálok"
+    },
+    "T4": {
+     "en": [
+      "i used to doomscroll but",
+      "now use this thing that",
+      "blocks my apps until i",
+      "read for 20 minutes"
+     ],
+     "texte": "[[egy 5 perces leckét a Sophia appban]]. a mai: miért olaszországban indult a reneszánsz"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "learn a second language"
+     ],
+     "texte": "tanulj [[két külön helyen]]"
+    },
+    "T2": {
+     "en": [
+      "hearing someone switch into another language",
+      "is instantly attractive"
+     ],
+     "texte": "ugyanaz a jegyzet: egyszer az asztalnál, egyszer a konyhában vagy könyvtárban"
+    },
+    "T3": {
+     "en": [
+      "duolingo, shows",
+      "with subtitles,",
+      "talking to people,",
+      "whatever works",
+      "for you"
+     ],
+     "texte": "egy 1978-as kutatásban, aki két teremben tanult, [[több szóra emlékezett]]"
+    },
+    "T4": {
+     "en": [
+      "and you get to talk to more people, which makes",
+      "you way more interesting"
+     ],
+     "texte": "az emlékezet a helyiséghez is kapaszkodik: [[több hely, több kapaszkodó]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_05389a52.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "write it down the second you think of it"
+     ],
+     "texte": "írd le a félelmeidet [[közvetlenül a vizsga előtt]]"
+    },
+    "T2": {
+     "en": [
+      "a task, an idea, something you need to buy. if you",
+      "don't write it down right away, it's gone in 30",
+      "seconds"
+     ],
+     "texte": "kezdés előtt írj le mindent, amitől félsz: hogy leblokkolsz, megbuksz, csalódást okozol. aztán csukd be a füzetet"
+    },
+    "T3": {
+     "en": [
+      "your brain can only hold",
+      "a few things at once."
+     ],
+     "texte": "haszontalannak tűnik, de [[kitisztítja a fejed]]"
+    },
+    "T4": {
+     "en": [
+      "so give it a notebook and",
+      "stop trying to remember",
+      "everything."
+     ],
+     "texte": "2011-es kutatás: [[jobb vizsgaeredmények]], főleg a szorongóknál"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02b9abc1.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "train a martial art"
+     ],
+     "texte": "vigyázz az [[alvásodra]]"
+    },
+    "T2": {
+     "en": [
+      "boxing, jiu jitsu, muay thai, whatever is closest to",
+      "you"
+     ],
+     "texte": "egy óra plusz tanulás nem ér annyit, mint egy óra alvás"
+    },
+    "T3": {
+     "en": [
+      "you get corrected",
+      "constantly and have to",
+      "keep going when you're",
+      "exhausted"
+     ],
+     "texte": "egy 2013-as kutatásban, aki alvás helyett tanult, [[másnap többet küszködött]]"
+    },
+    "T4": {
+     "en": [
+      "it teaches you to stay",
+      "calm under pressure",
+      "instead of quitting the",
+      "second it gets",
+      "uncomfortable"
+     ],
+     "texte": "kevesebbet értettek az órán, és rosszabbul ment a dolgozat. [[küldd el a tanulótársadnak]]"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_9e2a76ab.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  }
+ }
+}

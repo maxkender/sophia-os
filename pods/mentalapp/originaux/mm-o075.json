@@ -15,7 +15,8 @@
   "pl": "strzały dopaminy według tego, co po nich zostaje #dopamina #mentalmaxxing #tierlist #rozwojosobisty",
   "pt-BR": "doses de dopamina, pelo que deixam em você #dopamina #mentalmaxxing #tierlist #desenvolvimentopessoal",
   "ro": "doze de dopamină, clasate după ce-ți lasă #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "dopamin hitovi, rangirani po tome šta ti ostave #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "dopamin hitovi, rangirani po tome šta ti ostave #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "hr": "dopaminski hitovi, rangirani po tome što ti ostave #dopamin #mentalmaxxing #tierlist #samorazvoj"
  },
  "couverture": {
   "mise": "classique",
@@ -39,7 +40,8 @@
    "pl": "tier list:",
    "pt-BR": "tier list das",
    "ro": "tier list cu",
-   "sr": "tier lista"
+   "sr": "tier lista",
+   "hr": "tier lista"
   },
   "gros": {
    "en": "Dopamine",
@@ -52,7 +54,8 @@
    "pl": "strzały",
    "pt-BR": "doses de",
    "ro": "doze de",
-   "sr": "Dopamin"
+   "sr": "Dopamin",
+   "hr": "Dopamin"
   },
   "bas": {
    "en": "hits",
@@ -65,7 +68,8 @@
    "pl": "dopaminy",
    "pt-BR": "dopamina",
    "ro": "dopamină",
-   "sr": "hitova"
+   "sr": "hitova",
+   "hr": "hitova"
   },
   "edition": {
    "en": "earned edition",
@@ -78,7 +82,8 @@
    "pl": "edycja zasłużona",
    "pt-BR": "edição merecida",
    "ro": "ediția meritată",
-   "sr": "zasluženo izdanje"
+   "sr": "zasluženo izdanje",
+   "hr": "zasluženo izdanje"
   },
   "par_langue": {
    "fr": {
@@ -200,6 +205,18 @@
      ]
     },
     "mise": "classique"
+   },
+   "hr": {
+    "image": {
+     "src": "7690401294120389889/1",
+     "boite": [
+      280,
+      50,
+      520,
+      430
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -214,7 +231,8 @@
   "pl": "bądź szczery",
   "pt-BR": "seja sincero",
   "ro": "fii sincer",
-  "sr": "budi iskren"
+  "sr": "budi iskren",
+  "hr": "budi iskren"
  },
  "pied": {
   "en": "which one did you get today?",
@@ -227,7 +245,8 @@
   "pl": "który miałeś dziś?",
   "pt-BR": "qual você teve hoje?",
   "ro": "ce doză ai prins azi?",
-  "sr": "koji si dobio danas?"
+  "sr": "koji si dobio danas?",
+  "hr": "koji si dobio danas?"
  },
  "rangs": [
   {
@@ -245,7 +264,8 @@
     "pl": "zasłużone, trwałe",
     "pt-BR": "merecido, dura",
     "ro": "meritat, durează",
-    "sr": "zasluženo, traje"
+    "sr": "zasluženo, traje",
+    "hr": "zasluženo, traje"
    },
    "cases": [
     {
@@ -267,7 +287,8 @@
       "pl": "kończenie|tego, co zaczynasz",
       "pt-BR": "terminar o que|você começa",
       "ro": "să termini|ce începi",
-      "sr": "završiti|što počneš"
+      "sr": "završiti|što počneš",
+      "hr": "završiti|što započneš"
      }
     },
     {
@@ -292,7 +313,8 @@
       "pl": "dzień|w naturze",
       "pt-BR": "um dia na|natureza",
       "ro": "o zi|în natură",
-      "sr": "dan|u prirodi"
+      "sr": "dan|u prirodi",
+      "hr": "dan|u prirodi"
      }
     },
     {
@@ -314,7 +336,8 @@
       "pl": "opanować|umiejętność",
       "pt-BR": "dominar uma|habilidade",
       "ro": "să stăpânești|un skill",
-      "sr": "savladati|veštinu"
+      "sr": "savladati|veštinu",
+      "hr": "svladati|vještinu"
      }
     }
    ]
@@ -334,7 +357,8 @@
     "pl": "mocne",
     "pt-BR": "forte",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "hr": "jako"
    },
    "cases": [
     {
@@ -356,7 +380,8 @@
       "pl": "poranne|słońce",
       "pt-BR": "sol|da manhã",
       "ro": "soare|de dimineață",
-      "sr": "jutarnje|sunce"
+      "sr": "jutarnje|sunce",
+      "hr": "jutarnje|sunce"
      }
     },
     {
@@ -378,7 +403,8 @@
       "pl": "zimna woda|na twarz",
       "pt-BR": "água fria|no rosto",
       "ro": "apă rece|pe față",
-      "sr": "hladna voda|na lice"
+      "sr": "hladna voda|na lice",
+      "hr": "hladna voda|na lice"
      }
     },
     {
@@ -400,7 +426,8 @@
       "pl": "partia|szachów",
       "pt-BR": "uma partida|de xadrez",
       "ro": "o partidă|de șah",
-      "sr": "partija|šaha"
+      "sr": "partija|šaha",
+      "hr": "partija|šaha"
      }
     },
     {
@@ -422,7 +449,8 @@
       "pl": "gotowanie|dla znajomych",
       "pt-BR": "cozinhar|pros amigos",
       "ro": "gătit|pentru amici",
-      "sr": "kuvanje|za drugare"
+      "sr": "kuvanje|za drugare",
+      "hr": "kuhanje|za frendove"
      }
     }
    ]
@@ -442,7 +470,8 @@
     "pl": "solidne",
     "pt-BR": "sólido",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "hr": "solidno"
    },
    "cases": [
     {
@@ -464,7 +493,8 @@
       "pl": "przespana|cała noc",
       "pt-BR": "uma noite|inteira de sono",
       "ro": "somn bun|toată noaptea",
-      "sr": "cela noć|sna"
+      "sr": "cela noć|sna",
+      "hr": "cijela noć|sna"
      }
     },
     {
@@ -486,7 +516,8 @@
       "pl": "nowy album",
       "pt-BR": "álbum novo",
       "ro": "album nou",
-      "sr": "novi album"
+      "sr": "novi album",
+      "hr": "novi album"
      }
     },
     {
@@ -508,7 +539,8 @@
       "pl": "przytulanie|zwierzaka",
       "pt-BR": "carinho|no pet",
       "ro": "îmbrățișări|cu animalul",
-      "sr": "maženje ljubimca"
+      "sr": "maženje ljubimca",
+      "hr": "maženje ljubimca"
      }
     },
     {
@@ -530,7 +562,8 @@
       "pl": "spacer|po kolacji",
       "pt-BR": "caminhar|pós-janta",
       "ro": "o plimbare|după cină",
-      "sr": "šetnja|posle večere"
+      "sr": "šetnja|posle večere",
+      "hr": "šetnja|nakon večere"
      }
     }
    ]
@@ -550,7 +583,8 @@
     "pl": "pożyczone",
     "pt-BR": "emprestado",
     "ro": "împrumutat",
-    "sr": "pozajmljeno"
+    "sr": "pozajmljeno",
+    "hr": "posuđeno"
    },
    "cases": [
     {
@@ -572,7 +606,8 @@
       "pl": "jedna kawa",
       "pt-BR": "um café",
       "ro": "o singură|cafea",
-      "sr": "jedna kafa"
+      "sr": "jedna kafa",
+      "hr": "jedna kava"
      }
     },
     {
@@ -594,7 +629,8 @@
       "pl": "wieczór filmowy",
       "pt-BR": "noite de filme",
       "ro": "seară|de film",
-      "sr": "filmsko veče"
+      "sr": "filmsko veče",
+      "hr": "filmska večer"
      }
     },
     {
@@ -616,7 +652,8 @@
       "pl": "zakupy|online",
       "pt-BR": "compras|online",
       "ro": "shopping|online",
-      "sr": "onlajn|kupovina"
+      "sr": "onlajn|kupovina",
+      "hr": "online|shopping"
      }
     },
     {
@@ -638,7 +675,8 @@
       "pl": "stare playlisty",
       "pt-BR": "playlists|antigas",
       "ro": "playlisturi|vechi",
-      "sr": "stare plejliste"
+      "sr": "stare plejliste",
+      "hr": "stare playliste"
      }
     }
    ]
@@ -658,7 +696,8 @@
     "pl": "tanie",
     "pt-BR": "barato",
     "ro": "ieftin",
-    "sr": "jeftino"
+    "sr": "jeftino",
+    "hr": "jeftino"
    },
    "cases": [
     {
@@ -680,7 +719,8 @@
       "pl": "cukrowy|haj",
       "pt-BR": "pico de|açúcar",
       "ro": "val de zahăr",
-      "sr": "nalet šećera"
+      "sr": "nalet šećera",
+      "hr": "nalet šećera"
      }
     },
     {
@@ -702,7 +742,8 @@
       "pl": "lajki|pod postami",
       "pt-BR": "likes nos|seus posts",
       "ro": "like-uri|la postări",
-      "sr": "lajkovi na|objave"
+      "sr": "lajkovi na|objave",
+      "hr": "lajkovi na|objave"
      }
     },
     {
@@ -724,7 +765,8 @@
       "pl": "rankedy",
       "pt-BR": "partidas|ranqueadas",
       "ro": "meciuri|ranked",
-      "sr": "rankovane partije"
+      "sr": "rankovane partije",
+      "hr": "rankirane partije"
      }
     },
     {
@@ -746,7 +788,8 @@
       "pl": "youtube|w łóżku",
       "pt-BR": "youtube|na cama",
       "ro": "youtube|în pat",
-      "sr": "youtube|u krevetu"
+      "sr": "youtube|u krevetu",
+      "hr": "youtube|u krevetu"
      }
     }
    ]
@@ -767,7 +810,8 @@
    "pl": "drenuje cię",
    "pt-BR": "te esgota",
    "ro": "te golește",
-   "sr": "isisava te"
+   "sr": "isisava te",
+   "hr": "iscrpljuje te"
   },
   "cases": [
    {
@@ -789,7 +833,8 @@
      "pl": "„tylko jeden reel”",
      "pt-BR": "“só um reel”",
      "ro": "„doar un reel”",
-     "sr": "“samo jedan rils”"
+     "sr": "“samo jedan rils”",
+     "hr": "“samo jedan reel”"
     }
    },
    {
@@ -811,7 +856,8 @@
      "pl": "bukmacherka",
      "pt-BR": "apps de aposta",
      "ro": "aplicații|de pariuri",
-     "sr": "kladionice"
+     "sr": "kladionice",
+     "hr": "kladionice"
     }
    },
    {
@@ -833,7 +879,8 @@
      "pl": "granie|do 2 w nocy",
      "pt-BR": "games|até as 2h",
      "ro": "gaming|până la 2",
-     "sr": "gejming|do 2h"
+     "sr": "gejming|do 2h",
+     "hr": "gaming|do 2h"
     }
    },
    {
@@ -855,7 +902,8 @@
      "pl": "twój typ|(skomentuj)",
      "pt-BR": "sua opção|(comenta)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoja opcija|(komentar)"
+     "sr": "tvoja opcija|(komentar)",
+     "hr": "tvoja opcija|(komentar)"
     }
    }
   ]

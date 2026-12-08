@@ -93,3 +93,9 @@ Regarde **toujours** la planche de chaque langue, puis les slides en taille rée
 - **Slide Artura : un tableau vertical**, sinon la carte App Store chevauche un tableau en largeur.
 - **La Met bloque (403) après une rafale de recherches** : `npm run oeuvre -- --chercher` lit jusqu'à 120 fiches. Cherche peu, espace les appels (30 s ou plus), et télécharge par id connu.
 - **Les filtres de `livrer` lisent toutes les langues** : le turc « hataları » contient « atala » (une autre appli de l'OS) ; l'anglais « cure » est pris pour une promesse de soin. Reformule.
+
+## Leçons (7/12)
+
+- **19 langues depuis le 7/12** : fr, es, es-419, fi et sv ouvertes par l'OS et ajoutées à `LANGUES` (mots de l'App Store dans `atelier/slides.ts`, légendes et « (copy them) » traduits). Chaque original s'écrit désormais dans les 19.
+- **Dépôt par lots** : à 19 langues, un dépôt entier dépasse la limite. Livre en lots de 9 langues au plus, chacun avec `en` (`npm run livrer -- <id> --langues en,sr,…`) : chaque lot retombe sur la même livraison et s'y ajoute. Un lot refusé (546, ou 520 au stockage) se relance seul, ou coupé en deux.
+- **el et bg pas préparées** : Google Sans Flex n'a ni le grec ni le cyrillique (rendu en carrés), et une autre police sortirait du gabarit du compte modèle. Elles restent « à préparer » ; à Adrien de les fermer ou de choisir une police.

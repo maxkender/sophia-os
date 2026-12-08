@@ -23,7 +23,8 @@
   "sk": "Zručnosti 10/10, ktoré z teba urobia génia",
   "hr": "Vještine 10/10 koje te pretvaraju u genija",
   "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju",
-  "fi": "10/10-taidot, jotka tekevät sinusta neron"
+  "fi": "10/10-taidot, jotka tekevät sinusta neron",
+  "es": "Habilidades 10/10 que te convierten en un genio"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te transforment en génie #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -42,7 +43,8 @@
   "sk": "Zručnosti 10/10, ktoré z teba urobia génia #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "hr": "Vještine 10/10 koje te pretvaraju u genija #učinatiktoku #osobnirazvoj #vještine",
   "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju #mācītiestiktokā #pašattīstība #prasmes",
-  "fi": "10/10-taidot, jotka tekevät sinusta neron #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot, jotka tekevät sinusta neron #opitiktokissa #itsensäkehittäminen #taidot",
+  "es": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades"
  },
  "musique": {
   "titre": "original sound - T07",
@@ -50,7 +52,7 @@
  },
  "type_bleo": "declinaison",
  "parent_contenu_id": "672cab45-fb5b-4f9a-972a-86fe1d775c3d",
- "notes": "Déclinaison G1 de sg-019 (24/11) : titre, légende et couverture de sg-019 mot pour mot, hu/el/sr traduits. 5 autres compétences « de génie » : compter en binaire, lire le langage corporel, maîtriser Excel, comprendre le tableau périodique, la règle de trois ; vraies vidéos natives. Sophia en étape 4 sur 7 (cta A : « DEVENIR UNE / ENCYCLOPÉDIE »). Pas de ligne de temps, comme sg-019. Rattrapage 05/12 : es-419, fi, hr, lv, pl, sk ajoutés (cta A, vidéos natives) ; en lv, le tableau périodique devient « IZPRAST ATOMA UZBŪVI » (structure de l'atome, delitis1), faute de vidéo lettone sur le tableau.",
+ "notes": "Déclinaison G1 de sg-019 (24/11) : titre, légende et couverture de sg-019 mot pour mot, hu/el/sr traduits. 5 autres compétences « de génie » : compter en binaire, lire le langage corporel, maîtriser Excel, comprendre le tableau périodique, la règle de trois ; vraies vidéos natives. Sophia en étape 4 sur 7 (cta A : « DEVENIR UNE / ENCYCLOPÉDIE »). Pas de ligne de temps, comme sg-019. Rattrapage 05/12 : es-419, fi, hr, lv, pl, sk ajoutés (cta A, vidéos natives) ; en lv, le tableau périodique devient « IZPRAST ATOMA UZBŪVI » (structure de l'atome, delitis1), faute de vidéo lettone sur le tableau. Deck es (08/12) : chaînes d'Espagne, autres vidéos que le deck es-419.",
  "slides": [
   {
    "type": "couverture",
@@ -461,6 +463,30 @@
       "cap": 182
      }
     ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "QUE TE",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "CONVIERTEN EN",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "UN GENIO",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
    }
   },
   {
@@ -804,6 +830,26 @@
      "duree": "13:40",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m66I-loUIkEyKzvbFVv0cZSSXWeJbAVbvN3Ayq6Sq0gw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "CONTAR",
+     [
+      {
+       "t": "EN BINARIO",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f9b0wwhTmeU",
+     "titre": "Todo lo que tienes que saber del CÓDIGO BINARIO | Explicación",
+     "chaine": "Derivando",
+     "vues": "2,1 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "3:36",
+     "avatar": "https://yt3.ggpht.com/7CCM84pByNC1Y4xSKvbmZlk9DcBF1Bjiw3Bww0_Qmxg1G1CZfmmwKfENYh4n0pUUyVnI49o6=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1146,6 +1192,26 @@
      "date": "3 vuotta sitten",
      "duree": "7:02",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kedlxAby9tBfPJkXZ8EQhn6bmlgHTDhb0RGpWJWrn_Xk7rZowkOmPXdaOCOCTpsF7fXg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "LEER EL",
+     [
+      {
+       "t": "LENGUAJE CORPORAL",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U_Yo6NCcc4c",
+     "titre": "Comunicación No Verbal: 10 Gestos de Poder (impactantes)",
+     "chaine": "Fernando Miralles",
+     "vues": "299 K visualizaciones",
+     "date": "hace 2 años",
+     "duree": "9:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKRxIBJIfdJogx8ZfaWord-96w2CQvJiv1Z_At6ZN3iS4=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1508,6 +1574,27 @@
     "sous": [
      "5 min päivässä"
     ]
+   },
+   "es": {
+    "titre": [
+     "SER UNA",
+     [
+      {
+       "t": "ENCICLOPEDIA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "cursos cortos escritos",
+      "por profesores de verdad."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
    }
   },
   {
@@ -1850,6 +1937,26 @@
      "date": "8 vuotta sitten",
      "duree": "9:53",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQklSIf_RBrayHkRiVolj5FGYsbgLcGoVAHdSzdSxdIGI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "DOMINAR",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "T9EXplaptnY",
+     "titre": "Excel - 1/3 Iniciación, básico, principiantes. Tutorial en español HD",
+     "chaine": "Saber Programas",
+     "vues": "342 K visualizaciones",
+     "date": "hace 12 años",
+     "duree": "9:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7joQLWH2yYJAiBpOABKbvEtunho3qhlSbykMjPf6kjNQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -2194,6 +2301,26 @@
      "duree": "3:57",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kwZCbNN_wDNyinv69p6TZJpNMx55XhEopCBy4JkobLSw=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "es": {
+    "titre": [
+     "ENTENDER LA",
+     [
+      {
+       "t": "TABLA PERIÓDICA",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FqZ3BSeu1d0",
+     "titre": "Entendiendo la tabla periódica",
+     "chaine": "UBUinvestiga y El electrón perdido",
+     "vues": "2,4 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "6:00",
+     "avatar": "https://yt3.ggpht.com/95HT5QSzrKJcOpDmNZi3__MpTmPrWs2-4APgpfTXqUE1vnwoKzMyBQ3t2kHGcw1sIsnT32DpUWA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2536,6 +2663,26 @@
      "date": "9 vuotta sitten",
      "duree": "8:01",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m66I-loUIkEyKzvbFVv0cZSSXWeJbAVbvN3Ayq6Sq0gw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "es": {
+    "titre": [
+     "DOMINAR LA",
+     [
+      {
+       "t": "REGLA DE TRES",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n9hBk3IVdyg",
+     "titre": "PROBLEMA de Proporcionalidad DIRECTA ✅ REGLA DE TRES Simple Directa",
+     "chaine": "Susi Profe",
+     "vues": "1,4 M de visualizaciones",
+     "date": "hace 8 años",
+     "duree": "6:12",
+     "avatar": "https://yt3.ggpht.com/oR9sPa72Ly8N0pGFNtzFLLu3fej1M1UbingnLyJrpQOiU1ooz9iSzDUXSEc3Hu7c2nfk1o3GFA=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

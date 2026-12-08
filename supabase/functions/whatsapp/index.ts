@@ -120,7 +120,7 @@ Deno.serve(async (request) => {
       // 08/12 (Max) : la relance « étape bloquante » des posteurs Mellow, derrière whatsapp_relance_mellow (éteint).
       case "relance_mellow": return json(await relanceMellow(db, body.simuler !== false, body.comme_live === true));
       // 08/12 (OK de Max) : soumet à Meta le modèle mellow_next_step dans ses 24 langues (rien n'est envoyé à personne).
-      case "soumettre_modele_mellow_etape": return json(await soumettreModeleMellowEtape(db, body.simuler === true));
+      case "soumettre_modele_mellow_etape": return json(await soumettreModeleMellowEtape(db, body.simuler === true, body.categorie === "MARKETING" ? "MARKETING" : "UTILITY"));
       case "envoyer": {
         const numero = e164(String(body.e164 ?? ""));
         if (!numero) return json({ ok: false, error: "e164 invalide" }, 400);
@@ -528,7 +528,7 @@ async function soumettreModelesV2(db: Db, liste: ModeleV2[] = MODELES_V2) {
  * dans whatsapp_relance_mellow.ts, soumis à Meta dans chaque langue (UTILITY). Ce qui existe déjà chez Meta (même nom,
  * même langue, quel que soit son statut) est sauté ; arrêt à la première erreur de limite. Rien n'est envoyé à personne.
  */
-async function soumettreModeleMellowEtape(db: Db, simuler: boolean) {
+async function soumettreModeleMellowEtape(db: Db, simuler: boolean, categorieVoulue: "UTILITY" | "MARKETING" = "UTILITY") {
   const waba = await wabaId(db);
   if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
   const sync = await modelesSync(db);
@@ -543,11 +543,12 @@ async function soumettreModeleMellowEtape(db: Db, simuler: boolean) {
     if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
     if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
     if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
-    const requete = requeteModele(m, langue, "UTILITY");
+    // 08/12 : Meta a reclassé une langue en MARKETING ; les langues suivantes doivent avoir la même catégorie.
+    const requete = requeteModele(m, langue, categorieVoulue);
     const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
     if (limiteMeta(r.erreur)) limite = true;
     await db.from("whatsapp_modeles_soumissions").insert({
-      nom: m.nom, langue, categorie: "UTILITY", requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+      nom: m.nom, langue, categorie: categorieVoulue, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
     }).then(() => null, () => null);
     resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? null, erreur: r.erreur });
   }

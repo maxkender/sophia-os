@@ -390,6 +390,14 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
   // ajout de langues. Sans déclaration : un remake, comme avant.
   const declaration = lireDeclarationBleo(body);
   if ("erreur" in declaration) return json({ ok: false, code: "declaration_invalide", error: declaration.erreur }, 400);
+  // 0986 : un remake déclare le post prouvé du compte modèle qu'il refait (`remake_de`),
+  // comme dans deposerOriginal : il passe avant les full tests (quota du jour, remakes à faire).
+  const remakeDe = complement ? null : lireRemakeDe(body, declaration.typeBleo);
+  if (remakeDe !== null && typeof remakeDe === "object") {
+    return json({ ok: false, code: "declaration_invalide", error: remakeDe.erreur }, 400);
+  }
+  const remake = remakeDe ? await remakeDeclare(supabase, slug, remakeDe, existante?.id ?? null) : null;
+  if (remake && "code" in remake) return json({ ok: false, code: remake.code, error: `${remake.code} : ${remake.message}` }, remake.statut);
   let bleo: Record<string, unknown> | null = null;
   if (declaration.typeBleo && !complement) {
     const jugement = await jugerDepotBleo(
@@ -399,8 +407,18 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
       accrocheDuTitre(body.titre ? String(body.titre) : null),
       existante?.id ?? null,
     );
-    if (!jugement.ok) return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
-    bleo = jugement.bleo;
+    if (!jugement.ok && remake && (jugement.code === "remakes_a_faire" || jugement.code === "quota_full_tests")) {
+      // Un remake passe avant les full tests : le quota du jour ne le retient pas.
+      bleo = { type_bleo: "full_test", parent_contenu_id: null, famille_id: null, generation: 0, remake: true };
+    } else if (!jugement.ok) {
+      // Son accroche ou son thème est déjà dans le label : le post sort de la liste à refaire.
+      if (remake && (jugement.code === "accroche_existante" || jugement.code === "theme_gagnant")) {
+        await ecarterPostModele(supabase, slug, remake.tiktok_id, `${jugement.code} : ${jugement.message}`);
+      }
+      return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
+    } else {
+      bleo = jugement.bleo;
+    }
   }
 
   // Livraison « langues » de ce post (complément), lue avant les contrôles :
@@ -649,6 +667,8 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
     transcription: {
       textes: Array.isArray(body.textes) ? body.textes.map(String) : [],
       ...(bleo ? { bleo } : {}),
+      // 0986 : le post du compte modèle refait (compté au compteur de la page Podz).
+      ...(remake ? { remake_de: remake } : {}),
     },
     statut: "a_valider",
     depose_le: new Date().toISOString(),
@@ -670,6 +690,7 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
     langues: Object.keys(ligne.decks),
     applications: resumeDecksApps(decksAppsFinal ?? existante?.decks_applications ?? null),
     ...(bleo ? { bleo } : {}),
+    ...(remake ? { remake_de: remake } : {}),
   });
 }
 

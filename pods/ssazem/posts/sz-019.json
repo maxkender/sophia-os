@@ -10,13 +10,21 @@
   "en": "i know that, the sun will shine on me again.",
   "sr": "znam da će sunce ponovo sijati na mene.",
   "el": "ξέρω ότι ο ήλιος θα λάμψει ξανά πάνω μου.",
-  "it": "so che il sole tornerà a splendere su di me."
+  "it": "so che il sole tornerà a splendere su di me.",
+  "de": "ich weiß, dass die sonne wieder auf mich scheinen wird.",
+  "hu": "tudom, hogy a nap újra rám fog sütni.",
+  "tr": "biliyorum, güneş yine üzerime parlayacak.",
+  "ro": "știu că soarele va străluci iar peste mine."
  },
  "legendes": {
   "en": "#fyp #venting",
   "sr": "#fyp #venting",
   "el": "#fyp #venting",
-  "it": "#fyp #venting"
+  "it": "#fyp #venting",
+  "de": "#fyp #venting",
+  "hu": "#fyp #venting",
+  "tr": "#fyp #venting",
+  "ro": "#fyp #venting"
  },
  "musique": {
   "titre": "original sound - Matt",
@@ -29,7 +37,7 @@
   "images/pinterest/pin-ble-montagnes.jpg": "https://www.pinterest.com/pin/e1_AfqPShyzooJqiGD6AqYzDPGjFv7ut79AlBMs--1Ldngs8p2QWA7E/",
   "images/pinterest/pin-champ-mer.jpg": "https://www.pinterest.com/pin/e1_AfqPShyBCk7v0rJ4GAp3vvIWm2fa4FHOerJ0SMRS7mLYn2ZjttGmug/"
  },
- "notes": "Remake de son post du 23/08 « i know that, the sun will shine on me again. » (23 k vues ; son autre gabarit, carrés de couleur) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« the coolest thing in the world is being yourself. », déjà dans sz-001) : cta A. Livré en en, sr, el, it.",
+ "notes": "Remake de son post du 23/08 « i know that, the sun will shine on me again. » (23 k vues ; son autre gabarit, carrés de couleur) : ses phrases 1, 2, 4 et 5, dans sa mise en page carrée habituelle. Photos Pinterest (accord d'Adrien du 30/11). Slide Sophia (3) à la place de sa phrase 3 (« the coolest thing in the world is being yourself. », déjà dans sz-001) : cta A. Livré en en, sr, el, it. Rattrapage du 07/12 : de, hu, tr, ro traduits à la main.",
  "slides": [
   {
    "type": "citation",
@@ -55,6 +63,22 @@
    "it": {
     "gauche": "so\nche",
     "droite": "il sole tornerà\na splendere su di me."
+   },
+   "de": {
+    "gauche": "ich weiß,",
+    "droite": "dass die sonne\nwieder auf mich\nscheinen wird."
+   },
+   "hu": {
+    "gauche": "tudom,",
+    "droite": "hogy a nap\nújra rám\nfog sütni."
+   },
+   "tr": {
+    "gauche": "biliyorum,",
+    "droite": "güneş yine\nüzerime\nparlayacak."
+   },
+   "ro": {
+    "gauche": "știu",
+    "droite": "că soarele\nva străluci iar\npeste mine."
    }
   },
   {
@@ -86,6 +110,22 @@
     "zoom": 1.12,
     "x": 0.4,
     "y": 0.4
+   },
+   "de": {
+    "gauche": "und lebe einmal\nnur für\ndich,",
+    "droite": "auch wenn du denkst,\ndas ist egoistisch."
+   },
+   "hu": {
+    "gauche": "és most az egyszer\nélj csak\nmagadnak,",
+    "droite": "még ha önzőnek\nis gondolod."
+   },
+   "tr": {
+    "gauche": "ve bir kez olsun\nsadece kendin\niçin yaşa,",
+    "droite": "bencilce olduğunu\ndüşünsen bile."
+   },
+   "ro": {
+    "gauche": "și măcar o dată\ntrăiește doar\npentru tine,",
+    "droite": "chiar dacă crezi\ncă e egoist."
    }
   },
   {
@@ -112,6 +152,22 @@
    "it": {
     "gauche": "una lezione\nal giorno\nsu Sophia,",
     "droite": "è così che sto\nmigliorando."
+   },
+   "de": {
+    "gauche": "jeden tag eine\nkleine lektion\nauf Sophia,",
+    "droite": "so werde ich\nbesser."
+   },
+   "hu": {
+    "gauche": "napi egy kis lecke\na Sophia\nalkalmazásban,",
+    "droite": "így leszek\negyre jobb."
+   },
+   "tr": {
+    "gauche": "Sophia'da\ngünde bir\nküçük ders,",
+    "droite": "böyle daha iyi\nbiri oluyorum."
+   },
+   "ro": {
+    "gauche": "o lecție mică\npe zi pe Sophia,",
+    "droite": "așa devin\nmai bun."
    }
   },
   {
@@ -138,6 +194,22 @@
    "it": {
     "gauche": "sto ancora\nlavorando\nsu me stesso",
     "droite": "per diventare\nuna persona migliore."
+   },
+   "de": {
+    "gauche": "ich arbeite\nimmer noch\ndaran,",
+    "droite": "ein besserer\nmensch zu werden."
+   },
+   "hu": {
+    "gauche": "még mindig\ndolgozom\nmagamon,",
+    "droite": "hogy jobb ember\nlegyek."
+   },
+   "tr": {
+    "gauche": "hâlâ daha iyi\nbir insan olmak\niçin",
+    "droite": "kendimi\ngeliştiriyorum."
+   },
+   "ro": {
+    "gauche": "încă lucrez\nla mine",
+    "droite": "ca să devin\no persoană mai bună."
    }
   },
   {
@@ -164,6 +236,22 @@
    "it": {
     "gauche": "meno ti\nimporta,",
     "droite": "più\nvivi."
+   },
+   "de": {
+    "gauche": "je weniger es\ndich kümmert,",
+    "droite": "desto mehr\nlebst du."
+   },
+   "hu": {
+    "gauche": "minél kevésbé\nérdekel,",
+    "droite": "annál többet\nélsz."
+   },
+   "tr": {
+    "gauche": "ne kadar az\nönemsersen,",
+    "droite": "o kadar çok\nyaşarsın."
+   },
+   "ro": {
+    "gauche": "cu cât îți pasă\nmai puțin,",
+    "droite": "cu atât trăiești\nmai mult."
    }
   }
  ]

@@ -109,3 +109,31 @@ Deno.test("remplaçant BLEO : les candidats deviennent des lignes du plan (file 
     bleo_run_id: "run",
   });
 });
+
+Deno.test("remplaçant BLEO : un remake à juger (0989) devient une ligne de la file juger", async () => {
+  const supabase = {
+    rpc: () =>
+      Promise.resolve({
+        data: [
+          { contenu_id: "jugé", langue: "tr", application_id: "app", valeur: "4.1", categorie: "gagnant_servi", relache: null },
+          { contenu_id: "remake", langue: "tr", application_id: "app", valeur: "2.3", categorie: "juger", relache: null },
+        ],
+        error: null,
+      }),
+  } as unknown as Parameters<typeof lireRemplacantsBleo>[0];
+  const lignes = await lireRemplacantsBleo(supabase, { runId: "run", jourVise: "2026-12-08" }, {
+    compteId: "compte",
+    jour: "2026-12-08",
+    applicationId: "app",
+    exclure: [],
+  });
+  // L'ordre de la fonction est gardé : les contenus jugés d'abord, puis les remakes à juger.
+  assertEquals(lignes.map((l) => [l.contenuId, l.fileBleo]), [["jugé", "valeur"], ["remake", "juger"]]);
+  assertEquals(lignes[1].categorie, "remplacement · juger");
+  assertEquals(colonnesBleoPassage(lignes[1], true), {
+    bras: "bleo",
+    file_bleo: "juger",
+    valeur_tirage: 2.3,
+    bleo_run_id: "run",
+  });
+});

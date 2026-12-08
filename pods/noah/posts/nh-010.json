@@ -1,0 +1,641 @@
+{
+ "id": "nh-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+  "vues": 61200,
+  "publie_le": "2026-12-01",
+  "accroche": "7 types of people you should avoid at all costs (no exceptions)"
+ },
+ "titre": {
+  "en": "7 types of people you should avoid at all costs (no exceptions)",
+  "hu": "7 típusú ember, akit mindenáron kerülj el (kivétel nélkül)",
+  "sr": "7 tipova ljudi koje treba da izbegavaš po svaku cenu (bez izuzetka)",
+  "it": "7 tipi di persone da evitare a ogni costo (nessuna eccezione)",
+  "ro": "7 tipuri de oameni de care să te ferești cu orice preț (fără excepții)",
+  "pt-BR": "7 tipos de pessoas que você deve evitar a todo custo (sem exceções)",
+  "tr": "Ne pahasına olursa olsun uzak durman gereken 7 tip insan (istisnasız)"
+ },
+ "legendes": {
+  "en": "no exceptions. save it for later.\n\n#clarity #selfimprovement #mindset #boundaries #lockedin",
+  "hu": "kivétel nélkül. mentsd el későbbre.\n\n#önfejlesztés #határok #férfiak #mindset #fejlődés",
+  "sr": "bez izuzetka. sačuvaj za kasnije.\n\n#samorazvoj #granice #muškarci #mindset #napredak",
+  "it": "nessuna eccezione. salvalo per dopo.\n\n#crescitapersonale #confini #uomini #mindset #miglioramento",
+  "ro": "fără excepții. salvează-l pentru mai târziu.\n\n#dezvoltarepersonala #limite #barbati #mindset #progres",
+  "pt-BR": "sem exceções. salva pra depois.\n\n#autodesenvolvimento #limites #masculinidade #mindset #foco",
+  "tr": "istisnasız. sonra bakmak için kaydet.\n\n#kişiselgelişim #sınırlar #erkek #mindset #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7639227028306561822"
+ },
+ "images": {
+  "images/source/7714373713952591156/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 1
+  },
+  "images/source/7714373713952591156/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 2
+  },
+  "images/source/7714373713952591156/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 3
+  },
+  "images/source/7714373713952591156/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 4
+  },
+  "images/source/7714373713952591156/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 5
+  },
+  "images/source/7714373713952591156/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 6
+  },
+  "images/source/7714373713952591156/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 7
+  },
+  "images/source/7714373713952591156/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7714373713952591156",
+   "slide": 8
+  },
+  "images/banque/tempete-navire.jpg": {
+   "source": "banque",
+   "banque": "478d5107-2af0-4d39-8255-28ccb4934e51"
+  },
+  "images/banque/tempete-vague.jpg": {
+   "source": "banque",
+   "banque": "3cbdbdfa-db27-4a8e-8617-831067d668c8"
+  }
+ },
+ "notes": "Remake d'un post prouvé récent (npm run boite, règle du 6/12) : « 7 types of people you should avoid at all costs (no exceptions) » (61,2 k vues, 01/12), son post le plus vu. SANS IA : ses 8 slides au pixel près (images/source/7714373713952591156), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture et slide 8 : Jim de The Office (une célébrité, une scène de série) remplacé par deux marines de tempête (banque) ; ses chauves-souris, son tableau abstrait, sa cour d'immeuble, sa prairie et son dessin restent. Slide 6 (sa slide Wondering, au milieu) : sa capture et sa carte App Store effacées, le logo de Sophia à la place ; sa phrase sur Wondering (et Duolingo) devient une phrase vraie sur Sophia (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7714373713952591156/1.jpg",
+   "zones": [
+    {
+     "id": "g",
+     "type": "image",
+     "src": "images/banque/tempete-vague.jpg",
+     "box": [
+      708,
+      126,
+      234,
+      234
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 66,
+     "box": [
+      40,
+      400,
+      1000,
+      186
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      200,
+      586,
+      680,
+      58
+     ]
+    }
+   ],
+   "en": {
+    "t": "7 types of people you should\navoid at all costs",
+    "p": "(no exceptions)"
+   },
+   "hu": {
+    "t": "7 típusú ember, akit mindenáron kerülj el",
+    "p": "(kivétel nélkül)"
+   },
+   "sr": {
+    "t": "7 tipova ljudi koje treba da izbegavaš po svaku cenu",
+    "p": "(bez izuzetka)"
+   },
+   "it": {
+    "t": "7 tipi di persone da evitare a ogni costo",
+    "p": "(nessuna eccezione)"
+   },
+   "ro": {
+    "t": "7 tipuri de oameni de care să te ferești cu orice preț",
+    "p": "(fără excepții)"
+   },
+   "pt-BR": {
+    "t": "7 tipos de pessoas que você deve evitar a todo custo",
+    "p": "(sem exceções)"
+   },
+   "tr": {
+    "t": "Ne pahasına olursa olsun uzak durman gereken 7 tip insan",
+    "p": "(istisnasız)"
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      260,
+      1000,
+      239
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      260,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      60,
+      497,
+      510,
+      640
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "The time vampires",
+    "c": "They demand your attention, interrupt your plans and expect you to be available whenever they need something. Your time is never as valuable as theirs, and a \"quick call\" is never quick."
+   },
+   "hu": {
+    "t": "Az időrablók",
+    "c": "Követelik a figyelmedet, felborítják a terveidet, és elvárják, hogy ráérj, amikor nekik kell valami. A te időd sosem olyan értékes, mint az övék, és egy „gyors hívás” sosem gyors."
+   },
+   "sr": {
+    "t": "Kradljivci vremena",
+    "c": "Traže tvoju pažnju, prekidaju ti planove i očekuju da si slobodan kad god im nešto treba. Tvoje vreme nikad nije vredno kao njihovo, a „kratak poziv” nikad nije kratak."
+   },
+   "it": {
+    "t": "I vampiri del tempo",
+    "c": "Pretendono la tua attenzione, interrompono i tuoi piani e si aspettano che tu sia libero ogni volta che serve loro qualcosa. Il tuo tempo non vale mai quanto il loro, e una «chiamata veloce» non è mai veloce."
+   },
+   "ro": {
+    "t": "Vampirii de timp",
+    "c": "Îți cer atenția, îți strică planurile și se așteaptă să fii liber oricând au nevoie de ceva. Timpul tău nu e niciodată la fel de valoros ca al lor, iar un „apel scurt” nu e niciodată scurt."
+   },
+   "pt-BR": {
+    "t": "Os vampiros de tempo",
+    "c": "Exigem sua atenção, atrapalham seus planos e esperam que você esteja livre sempre que precisam de algo. O seu tempo nunca vale tanto quanto o deles, e uma “ligação rápida” nunca é rápida."
+   },
+   "tr": {
+    "t": "Zaman vampirleri",
+    "c": "Dikkatini isterler, planlarını bozarlar ve bir şeye ihtiyaçları olduğunda hep boş olmanı beklerler. Senin zamanın asla onlarınki kadar değerli değildir ve “kısa bir telefon” asla kısa sürmez."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      260,
+      1000,
+      239
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      260,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      60,
+      497,
+      510,
+      640
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "The one-uppers",
+    "c": "Every conversation turns into a competition. You share good news, they have better news. You mention a cold, they've apparently had pneumonia. They can't let anyone else have the spotlight."
+   },
+   "hu": {
+    "t": "A mindenkit túllicitálók",
+    "c": "Minden beszélgetésből verseny lesz. Elmondasz egy jó hírt, nekik jobb van. Megemlíted, hogy megfáztál, ők állítólag tüdőgyulladáson voltak túl. Nem tudják elviselni, hogy valaki más legyen a középpontban."
+   },
+   "sr": {
+    "t": "Oni koji uvek moraju bolje",
+    "c": "Svaki razgovor se pretvara u takmičenje. Podeliš dobru vest, oni imaju bolju. Pomeneš prehladu, oni su navodno imali upalu pluća. Ne mogu da dozvole da neko drugi bude u centru pažnje."
+   },
+   "it": {
+    "t": "Quelli che devono sempre superarti",
+    "c": "Ogni conversazione diventa una gara. Dai una bella notizia, loro ne hanno una migliore. Dici di avere il raffreddore, loro a quanto pare hanno avuto la polmonite. Non riescono a lasciare la scena a nessun altro."
+   },
+   "ro": {
+    "t": "Cei care te întrec mereu",
+    "c": "Orice conversație devine o competiție. Spui o veste bună, ei au una mai bună. Pomenești de o răceală, ei se pare că au avut pneumonie. Nu pot lăsa pe nimeni altcineva în centrul atenției."
+   },
+   "pt-BR": {
+    "t": "Os que sempre têm uma melhor",
+    "c": "Toda conversa vira uma competição. Você conta uma boa notícia, eles têm uma melhor. Você fala de um resfriado, eles aparentemente tiveram pneumonia. Não conseguem deixar ninguém mais ser o centro das atenções."
+   },
+   "tr": {
+    "t": "Her şeyin daha iyisini yaşayanlar",
+    "c": "Her sohbet bir yarışa dönüşür. İyi bir haber verirsin, onların daha iyisi vardır. Soğuk algınlığından bahsedersin, onlar güya zatürre geçirmiştir. Başkasının ilgi odağı olmasına dayanamazlar."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      260,
+      1000,
+      239
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      260,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      61,
+      497,
+      960,
+      380
+     ],
+     "largeur": 860
+    }
+   ],
+   "en": {
+    "t": "The blame shifters",
+    "c": "Nothing is ever their fault. Every failed relationship, missed opportunity and setback is somehow someone else's doing. They'd rather come up with ten excuses than admit one mistake."
+   },
+   "hu": {
+    "t": "A felelősséghárítók",
+    "c": "Soha semmi nem az ő hibájuk. Minden kudarcba fulladt kapcsolat, elszalasztott lehetőség és visszaesés valahogy valaki más műve. Inkább kitalálnak tíz kifogást, mint hogy beismerjenek egy hibát."
+   },
+   "sr": {
+    "t": "Oni koji prebacuju krivicu",
+    "c": "Ništa nikad nije njihova krivica. Svaka propala veza, propuštena prilika i neuspeh je nekako tuđe delo. Radije će smisliti deset izgovora nego priznati jednu grešku."
+   },
+   "it": {
+    "t": "Quelli che danno la colpa agli altri",
+    "c": "Niente è mai colpa loro. Ogni relazione finita male, occasione persa o battuta d'arresto è in qualche modo opera di qualcun altro. Preferiscono inventare dieci scuse piuttosto che ammettere un errore."
+   },
+   "ro": {
+    "t": "Cei care dau vina pe alții",
+    "c": "Nimic nu e niciodată vina lor. Fiecare relație eșuată, oportunitate ratată sau eșec e cumva fapta altcuiva. Mai degrabă inventează zece scuze decât să recunoască o greșeală."
+   },
+   "pt-BR": {
+    "t": "Os que jogam a culpa nos outros",
+    "c": "Nada nunca é culpa deles. Todo relacionamento que deu errado, toda oportunidade perdida e todo tropeço é, de algum jeito, culpa de outra pessoa. Preferem inventar dez desculpas a admitir um erro."
+   },
+   "tr": {
+    "t": "Suçu başkasına atanlar",
+    "c": "Hiçbir şey asla onların suçu değildir. Her başarısız ilişki, kaçırılan fırsat ve aksilik bir şekilde başkasının marifetidir. Bir hatayı kabul etmektense on bahane uydurmayı tercih ederler."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      260,
+      1000,
+      238
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      260,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      60,
+      496,
+      960,
+      380
+     ],
+     "largeur": 860
+    }
+   ],
+   "en": {
+    "t": "The fair-weather friends",
+    "c": "They're around when things are going well and mysteriously gone when you need support. Their friendship comes with a terms and conditions page nobody told you about."
+   },
+   "hu": {
+    "t": "A csak jóban barátok",
+    "c": "Ott vannak, amikor jól mennek a dolgok, és rejtélyes módon eltűnnek, amikor támogatásra lenne szükséged. A barátságukhoz tartozik egy apró betűs rész, amiről senki nem szólt neked."
+   },
+   "sr": {
+    "t": "Prijatelji samo u dobru",
+    "c": "Tu su kad stvari idu dobro, a misteriozno nestanu kad ti treba podrška. Njihovo prijateljstvo dolazi sa uslovima korišćenja o kojima ti niko nije rekao."
+   },
+   "it": {
+    "t": "Gli amici solo nei momenti belli",
+    "c": "Ci sono quando le cose vanno bene e spariscono misteriosamente quando hai bisogno di supporto. La loro amicizia ha dei termini e condizioni di cui nessuno ti ha parlato."
+   },
+   "ro": {
+    "t": "Prietenii doar la bine",
+    "c": "Sunt prin preajmă când lucrurile merg bine și dispar misterios când ai nevoie de sprijin. Prietenia lor vine cu niște termeni și condiții despre care nu ți-a spus nimeni."
+   },
+   "pt-BR": {
+    "t": "Os amigos só nas horas boas",
+    "c": "Estão por perto quando tudo vai bem e somem misteriosamente quando você precisa de apoio. A amizade deles vem com uma página de termos e condições que ninguém te mostrou."
+   },
+   "tr": {
+    "t": "Sadece iyi günde dostlar",
+    "c": "İşler iyi giderken yanındadırlar, desteğe ihtiyacın olduğunda gizemli bir şekilde ortadan kaybolurlar. Arkadaşlıklarının, kimsenin sana söylemediği bir kullanım koşulları sayfası vardır."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      115,
+      1000,
+      217
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      115,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      60,
+      330,
+      545,
+      960
+     ],
+     "largeur": 495
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      595,
+      370,
+      455,
+      940
+     ]
+    }
+   ],
+   "en": {
+    "t": "The know-it-alls",
+    "c": "They've already made up their minds about everything. Challenge a belief and they'll change the subject or just get louder. Nothing you say will teach them something new, because they're not listening for it.\n\nThe world is way too interesting to stop being curious about it. i use Sophia: short lessons written by teachers, with a quiz after each one. Ten minutes a day, and there's always something new to learn."
+   },
+   "hu": {
+    "t": "A mindentudók",
+    "c": "Már mindenről kialakították a véleményüket. Ha megkérdőjelezel valamit, témát váltanak, vagy csak hangosabbak lesznek. Semmivel nem tudsz nekik újat mondani, mert nem is figyelnek.\n\nA világ túl érdekes ahhoz, hogy ne legyél kíváncsi rá. Én a Sophia alkalmazást használom: rövid leckék, tanárok írják őket, mindegyik után egy kvíz. Napi tíz perc, és mindig van mit tanulni."
+   },
+   "sr": {
+    "t": "Sveznalice",
+    "c": "Već su o svemu doneli mišljenje. Dovedeš u pitanje neko uverenje, a oni promene temu ili samo postanu glasniji. Ništa što kažeš neće ih naučiti nečem novom, jer i ne slušaju.\n\nSvet je previše zanimljiv da bi prestao da budeš radoznao. Ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, sa kvizom posle svake. Deset minuta dnevno, i uvek ima nešto novo da se nauči."
+   },
+   "it": {
+    "t": "I so-tutto-io",
+    "c": "Hanno già un'opinione su tutto. Metti in dubbio una loro convinzione e cambiano argomento o alzano la voce. Niente di quello che dici insegnerà loro qualcosa di nuovo, perché non stanno ascoltando.\n\nIl mondo è troppo interessante per smettere di essere curiosi. Io uso Sophia: lezioni brevi scritte da professori, con un quiz dopo ognuna. Dieci minuti al giorno, e c'è sempre qualcosa di nuovo da imparare."
+   },
+   "ro": {
+    "t": "Atotștiutorii",
+    "c": "Și-au făcut deja o părere despre orice. Le contești o convingere și schimbă subiectul sau doar ridică vocea. Nimic din ce spui nu-i va învăța ceva nou, pentru că nici nu ascultă.\n\nLumea e mult prea interesantă ca să nu mai fii curios. Eu folosesc Sophia: lecții scurte scrise de profesori, cu un quiz după fiecare. Zece minute pe zi și mereu ai ceva nou de învățat."
+   },
+   "pt-BR": {
+    "t": "Os sabe-tudo",
+    "c": "Eles já têm opinião formada sobre tudo. Questione uma crença e eles mudam de assunto ou só falam mais alto. Nada que você diga vai ensinar algo novo pra eles, porque eles nem estão ouvindo.\n\nO mundo é interessante demais pra parar de ter curiosidade. Eu uso o Sophia: lições curtas escritas por professores, com um quiz depois de cada uma. Dez minutos por dia, e sempre tem algo novo pra aprender."
+   },
+   "tr": {
+    "t": "Her şeyi bilenler",
+    "c": "Her konuda fikirlerini çoktan oluşturmuşlardır. Bir inançlarını sorgula, konuyu değiştirirler ya da sadece seslerini yükseltirler. Söylediğin hiçbir şey onlara yeni bir şey öğretmez, çünkü dinlemiyorlardır.\n\nDünya, merak etmeyi bırakmak için fazla ilginç. Ben Sophia'yı kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersin ardından kısa bir test. Günde on dakika ve her zaman öğrenecek yeni bir şey var."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      224,
+      1000,
+      196
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      224,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      38,
+      418,
+      535,
+      770
+     ],
+     "largeur": 500
+    }
+   ],
+   "en": {
+    "t": "The dream killers",
+    "c": "You start working on something and they have a dozen reasons why it won't work. They mock the plan, shrug off your progress and make you feel silly for trying something different."
+   },
+   "hu": {
+    "t": "Az álomgyilkosok",
+    "c": "Belekezdesz valamibe, és nekik rögtön van egy tucat okuk, miért nem fog működni. Kigúnyolják a tervet, legyintenek a fejlődésedre, és hülyének éreztetnek, amiért valami mást próbálsz."
+   },
+   "sr": {
+    "t": "Ubice snova",
+    "c": "Počneš da radiš na nečemu, a oni imaju desetak razloga zašto to neće uspeti. Ismevaju plan, odmahuju rukom na tvoj napredak i teraju te da se osećaš glupo što pokušavaš nešto drugačije."
+   },
+   "it": {
+    "t": "Gli ammazza-sogni",
+    "c": "Inizi a lavorare su qualcosa e loro hanno una dozzina di motivi per cui non funzionerà. Prendono in giro il piano, sminuiscono i tuoi progressi e ti fanno sentire stupido per aver provato qualcosa di diverso."
+   },
+   "ro": {
+    "t": "Ucigașii de vise",
+    "c": "Începi să lucrezi la ceva și ei au o duzină de motive pentru care n-o să meargă. Își bat joc de plan, ignoră progresul tău și te fac să te simți ridicol că încerci ceva diferit."
+   },
+   "pt-BR": {
+    "t": "Os matadores de sonhos",
+    "c": "Você começa a trabalhar em algo e eles têm uma dúzia de motivos pra não dar certo. Zombam do plano, desdenham do seu progresso e fazem você se sentir bobo por tentar algo diferente."
+   },
+   "tr": {
+    "t": "Hayal katilleri",
+    "c": "Bir şey üzerinde çalışmaya başlarsın, onların neden işe yaramayacağına dair bir düzine sebebi vardır. Planla dalga geçerler, ilerlemeni önemsemezler ve farklı bir şey denediğin için kendini aptal gibi hissettirirler."
+   }
+  },
+  {
+   "image": "images/source/7714373713952591156/8.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      280,
+      1000,
+      224
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      280,
+      1000,
+      190
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      43,
+      502,
+      960,
+      350
+     ],
+     "largeur": 850
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "src": "images/banque/tempete-navire.jpg",
+     "box": [
+      534,
+      870,
+      498,
+      432
+     ]
+    }
+   ],
+   "en": {
+    "t": "The drama magnets",
+    "c": "Every minor inconvenience is a catastrophe. They're always in some argument or conflict, and somehow you're expected to pick a side."
+   },
+   "hu": {
+    "t": "A drámamágnesek",
+    "c": "Minden apró kellemetlenség katasztrófa. Mindig valami vitában vagy konfliktusban vannak, és valahogy tőled várják, hogy állj valamelyik oldalra."
+   },
+   "sr": {
+    "t": "Magneti za dramu",
+    "c": "Svaka sitna neprijatnost je katastrofa. Uvek su u nekoj svađi ili sukobu, a od tebe se nekako očekuje da izabereš stranu."
+   },
+   "it": {
+    "t": "I calamite di drammi",
+    "c": "Ogni piccolo inconveniente è una catastrofe. Sono sempre in qualche litigio o conflitto, e in qualche modo tu dovresti schierarti."
+   },
+   "ro": {
+    "t": "Magneții de dramă",
+    "c": "Orice mic inconvenient e o catastrofă. Sunt mereu într-o ceartă sau într-un conflict și, cumva, se așteaptă să alegi o tabără."
+   },
+   "pt-BR": {
+    "t": "Os ímãs de drama",
+    "c": "Todo pequeno contratempo é uma catástrofe. Estão sempre em alguma briga ou conflito, e de algum jeito esperam que você escolha um lado."
+   },
+   "tr": {
+    "t": "Drama mıknatısları",
+    "c": "En küçük aksilik bir felakettir. Hep bir tartışmanın ya da çatışmanın içindedirler ve bir şekilde senden taraf tutman beklenir."
+   }
+  }
+ ]
+}

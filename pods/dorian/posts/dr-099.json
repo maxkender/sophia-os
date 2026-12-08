@@ -1,0 +1,145 @@
+{
+ "id": "dr-099",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7701790073112546580",
+  "vues": 65600,
+  "publie_le": "2026-10-28",
+  "accroche": "4 niche ways to get scary good at chemistry"
+ },
+ "titre": {
+  "en": "4 niche ways to get scary good at chemistry",
+  "de": "4 nischige wege, krass gut in chemie zu werden",
+  "nl": "4 niche manieren om eng goed te worden in scheikunde",
+  "hu": "4 niche módszer, hogy ijesztően jó legyél kémiából"
+ },
+ "legendes": {
+  "en": "#chemistry #smarttok #college #lockedin #studytips",
+  "de": "#chemie #lernen #schule #lerntipps",
+  "nl": "#scheikunde #studeren #school #studietips",
+  "hu": "#kémia #tanulás #iskola #tippek"
+ },
+ "musique": {
+  "titre": "original sound - 432pa.hp",
+  "url": "https://www.tiktok.com/music/original-sound-7603872322981874462"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 4 niche ways to get scary good at chemistry », 65,6 k vues, 28/10) : même accroche, ses méthodes réécrites ; « keep old topics alive » laisse la place à l'item Sophia au milieu (3e sur 4), angle « tips » (« Knowing more »). Pas de slide de fin « what topic should I do next? » (l'atelier n'a pas ce gabarit). Images Seedream. En, de, nl, hu.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "4 niche ways to get scary good at chemistry",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(save this)"
+   },
+   "de": {
+    "titre": "4 nischige wege, krass gut in chemie zu werden",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(speicher dir das)"
+   },
+   "nl": {
+    "titre": "4 niche manieren om eng goed te worden in scheikunde",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(sla dit op)"
+   },
+   "hu": {
+    "titre": "4 niche módszer, hogy ijesztően jó legyél kémiából",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(mentsd el)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Learn backwards",
+    "texte": "when you get a question wrong, go back until you find what tripped you up. can't balance an equation? maybe it's conservation of mass. keep digging until you're not confused anymore",
+    "image": "images/dos-costume.jpg"
+   },
+   "de": {
+    "titre": "Rückwärts lernen",
+    "texte": "wenn du eine aufgabe falsch hast, geh zurück, bis du findest, woran es lag. du kannst keine gleichung ausgleichen? vielleicht liegt's an der massenerhaltung. grab weiter, bis nichts mehr unklar ist",
+    "image": "images/dos-costume.jpg"
+   },
+   "nl": {
+    "titre": "Achterstevoren leren",
+    "texte": "heb je een vraag fout, ga dan terug tot je vindt waar het misging. lukt het niet om een vergelijking kloppend te maken? misschien is het de wet van behoud van massa. blijf graven tot je het snapt",
+    "image": "images/dos-costume.jpg"
+   },
+   "hu": {
+    "titre": "Tanulj visszafelé",
+    "texte": "ha elrontasz egy feladatot, menj vissza addig, amíg meg nem találod, hol csúszott el. nem megy egy egyenlet rendezése? lehet, hogy a tömegmegmaradás a gond. áss tovább, amíg minden világos",
+    "image": "images/dos-costume.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Split theory from practice",
+    "texte": "chemistry has two jobs: knowing what things mean, and knowing what to do with them. learn your definitions first, then practise using them on real questions",
+    "image": "images/fioles-cahier.jpg"
+   },
+   "de": {
+    "titre": "Theorie und Praxis trennen",
+    "texte": "chemie hat zwei jobs: wissen, was die dinge bedeuten, und wissen, was man damit macht. lern zuerst die definitionen, dann übe, sie an echten aufgaben anzuwenden",
+    "image": "images/fioles-cahier.jpg"
+   },
+   "nl": {
+    "titre": "Theorie en praktijk scheiden",
+    "texte": "scheikunde heeft twee taken: weten wat dingen betekenen, en weten wat je ermee doet. leer eerst je definities, oefen ze daarna op echte vragen",
+    "image": "images/fioles-cahier.jpg"
+   },
+   "hu": {
+    "titre": "Válaszd szét az elméletet és a gyakorlatot",
+    "texte": "a kémiának két dolga van: tudni, mit jelentenek a dolgok, és tudni, mit kezdj velük. először a definíciókat tanuld meg, aztán gyakorold őket valódi feladatokon",
+    "image": "images/fioles-cahier.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "Knowing more",
+    "texte": "chemistry sticks better when you know the story behind it. there's no magic trick, but a few short courses on the general knowledge app sophia can help",
+    "telephone": "quiz"
+   },
+   "de": {
+    "titre": "Mehr wissen",
+    "texte": "chemie bleibt besser hängen, wenn du die geschichte dahinter kennst. es gibt keinen zaubertrick, aber ein paar kurze kurse in der allgemeinwissen-app sophia können helfen",
+    "telephone": "quiz"
+   },
+   "nl": {
+    "titre": "Meer weten",
+    "texte": "scheikunde blijft beter hangen als je het verhaal erachter kent. er is geen magische truc, maar een paar korte cursussen in de algemene-kennisapp sophia kunnen helpen",
+    "telephone": "quiz"
+   },
+   "hu": {
+    "titre": "Többet tudni",
+    "texte": "a kémia jobban megmarad, ha ismered a mögötte lévő történetet. nincs varázstrükk, de pár rövid kurzus a sophia általános műveltségi appban segíthet",
+    "telephone": "quiz"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Build an error log",
+    "texte": "every time you get something wrong, write down what you did, why you did it, and how to spot it next time. after a while you'll see patterns in your mistakes",
+    "image": "images/cahier-rouge.jpg"
+   },
+   "de": {
+    "titre": "Führ ein Fehlerheft",
+    "texte": "jedes mal, wenn du etwas falsch machst, schreib auf, was du gemacht hast, warum, und wie du es nächstes mal erkennst. nach einer weile siehst du muster in deinen fehlern",
+    "image": "images/cahier-rouge.jpg"
+   },
+   "nl": {
+    "titre": "Houd een foutenlog bij",
+    "texte": "elke keer dat je iets fout doet, schrijf je op wat je deed, waarom, en hoe je het de volgende keer herkent. na een tijdje zie je patronen in je fouten",
+    "image": "images/cahier-rouge.jpg"
+   },
+   "hu": {
+    "titre": "Vezess hibanaplót",
+    "texte": "minden alkalommal, amikor hibázol, írd le, mit csináltál, miért, és hogyan veszed észre legközelebb. egy idő után mintákat fogsz látni a hibáidban",
+    "image": "images/cahier-rouge.jpg"
+   }
+  }
+ ]
+}

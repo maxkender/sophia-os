@@ -1,0 +1,339 @@
+{
+ "id": "ym-005",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+  "vues": 542900,
+  "publie_le": "2026-05-27",
+  "accroche": "Yes, you’ve probably gained half a stone this week"
+ },
+ "titre": {
+  "en": "Yes, you’ve probably gained half a stone this week",
+  "hu": "Igen, valószínűleg 3 kilót híztál ezen a héten",
+  "sr": "Da, verovatno si se ugojila 3 kila ove nedelje",
+  "it": "Sì, probabilmente hai preso 3 chili questa settimana",
+  "ro": "Da, probabil ai pus 3 kilograme săptămâna asta",
+  "pt-BR": "Sim, você provavelmente ganhou 3 quilos esta semana",
+  "tr": "Evet, bu hafta muhtemelen 3 kilo aldın"
+ },
+ "legendes": {
+  "en": "it’s water, not fat 💧\n\n#caloriedeficit #weightloss #waterweight #weightlosstips #healthyhabits",
+  "hu": "ez víz, nem zsír 💧\n\n#kaloriadeficit #fogyas #egeszseg #fogyastippek #egeszsegesszokasok",
+  "sr": "to je voda, ne mast 💧\n\n#kalorijskideficit #mrsavljenje #zdravlje #saveti #zdravenavike",
+  "it": "è acqua, non grasso 💧\n\n#deficitcalorico #dimagrire #ritenzioneidrica #consigli #abitudinisane",
+  "ro": "e apă, nu grăsime 💧\n\n#deficitcaloric #slabire #retentiedeapa #sfaturi #obiceiurisanatoase",
+  "pt-BR": "é água, não gordura 💧\n\n#deficitcalorico #emagrecimento #retencaodeliquido #dicas #habitossaudaveis",
+  "tr": "bu su, yağ değil 💧\n\n#kaloriaçığı #zayıflama #ödem #sağlıklıyaşam #ipuçları"
+ },
+ "musique": {
+  "titre": "Midnight Sun (Girls Trip)",
+  "url": "https://www.tiktok.com/music/midnight-sun-girls-trip-7630905266859345921"
+ },
+ "notes": "Post prouvé (règle du 6/12) : « Yes, you’ve probably gained half a stone this week » (542,9 k vues, 27/05), ses slides de texte sur fond rose uni, sans marque. Remake SANS IA : ses 4 slides au pixel près, son texte effacé (son rose uni) et réécrit en League Spartan, centré comme le sien. Sa slide 2 d’été (« 2 iced lattes + a BBQ ») passe à l’hiver (« 2 hot chocolates + a roast ») et la 3 dit la même chose vraie (l’eau retenue après des repas salés et riches en glucides, pas de la graisse). Ajoutée en 4e (avant sa dernière) : la slide Calyra sur son fond (« What I watch instead: my plates », la carte de l’appli, « I snap my plate in the Calyra app… »). Hors anglais, « half a stone » devient 3 kilos. La slide Calyra est posée sur une autre de ses slides au même rose uni (images/source/7589766474735193367/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7644478234352028950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+   "slide": 1
+  },
+  "images/source/7644478234352028950/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+   "slide": 2
+  },
+  "images/source/7644478234352028950/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+   "slide": 3
+  },
+  "images/source/7644478234352028950/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7644478234352028950",
+   "slide": 4
+  },
+  "images/source/7589766474735193367/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7589766474735193367",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7644478234352028950/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      460,
+      1048,
+      410
+     ],
+     "taille": 108,
+     "pas": 1.14,
+     "largeur": 1080
+    }
+   ],
+   "en": {
+    "t": "Yes, you’ve probably\ngained half a stone\nthis week"
+   },
+   "hu": {
+    "t": "Igen, valószínűleg 3 kilót híztál ezen a héten"
+   },
+   "sr": {
+    "t": "Da, verovatno si se ugojila 3 kila ove nedelje"
+   },
+   "it": {
+    "t": "Sì, probabilmente hai preso 3 chili questa settimana"
+   },
+   "ro": {
+    "t": "Da, probabil ai pus 3 kilograme săptămâna asta"
+   },
+   "pt-BR": {
+    "t": "Sim, você provavelmente ganhou 3 quilos esta semana"
+   },
+   "tr": {
+    "t": "Evet, bu hafta muhtemelen 3 kilo aldın"
+   }
+  },
+  {
+   "image": "images/source/7644478234352028950/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      500,
+      1048,
+      340
+     ],
+     "taille": 108,
+     "pas": 1.14,
+     "largeur": 1080
+    }
+   ],
+   "en": {
+    "t": "But it’s not from\n2 hot chocolates\n+ a roast"
+   },
+   "hu": {
+    "t": "De nem 2 forró csokitól + egy sült vacsorától"
+   },
+   "sr": {
+    "t": "Ali nije od 2 tople čokolade + jedne pečenke"
+   },
+   "it": {
+    "t": "Ma non per 2 cioccolate calde + un arrosto"
+   },
+   "ro": {
+    "t": "Dar nu din 2 ciocolate calde + o friptură"
+   },
+   "pt-BR": {
+    "t": "Mas não foi por 2 chocolates quentes + um assado"
+   },
+   "tr": {
+    "t": "Ama bu 2 sıcak çikolata + bir kızartmadan değil"
+   }
+  },
+  {
+   "image": "images/source/7644478234352028950/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      280,
+      1048,
+      770
+     ],
+     "taille": 108,
+     "pas": 1.14,
+     "largeur": 1080
+    }
+   ],
+   "en": {
+    "t": "Your body holds more water after salty, carb-heavy meals: it’s water, not fat"
+   },
+   "hu": {
+    "t": "A tested több vizet tart vissza sós, szénhidrátdús étkezések után: ez víz, nem zsír"
+   },
+   "sr": {
+    "t": "Tvoje telo zadržava više vode posle slanih obroka punih ugljenih hidrata: to je voda, ne mast"
+   },
+   "it": {
+    "t": "Il tuo corpo trattiene più acqua dopo pasti salati e ricchi di carboidrati: è acqua, non grasso"
+   },
+   "ro": {
+    "t": "Corpul tău reține mai multă apă după mesele sărate și bogate în carbohidrați: e apă, nu grăsime"
+   },
+   "pt-BR": {
+    "t": "Seu corpo retém mais água depois de refeições salgadas e cheias de carboidrato: é água, não gordura"
+   },
+   "tr": {
+    "t": "Vücudun tuzlu ve karbonhidratı bol öğünlerden sonra daha çok su tutar: bu su, yağ değil"
+   }
+  },
+  {
+   "image": "images/source/7589766474735193367/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      560,
+      1048,
+      300
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 96,
+     "pas": 1.14,
+     "largeur": 1060
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 60,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "What I watch instead: my plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Amit helyette figyelek: a tányéromat",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Umesto toga pratim svoje tanjire",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Quello che guardo invece: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Ce urmăresc în schimb: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que eu olho no lugar: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Onun yerine tabaklarıma bakıyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7644478234352028950/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      520,
+      1048,
+      430
+     ],
+     "taille": 108,
+     "pas": 1.14,
+     "largeur": 1080
+    }
+   ],
+   "en": {
+    "t": "Probs best to put down the scales for a few days"
+   },
+   "hu": {
+    "t": "Szerintem tedd el a mérleget pár napra"
+   },
+   "sr": {
+    "t": "Najbolje da skloniš vagu na par dana"
+   },
+   "it": {
+    "t": "Meglio mettere via la bilancia per qualche giorno"
+   },
+   "ro": {
+    "t": "Mai bine pune cântarul deoparte câteva zile"
+   },
+   "pt-BR": {
+    "t": "Melhor deixar a balança de lado por uns dias"
+   },
+   "tr": {
+    "t": "En iyisi birkaç gün tartıyı bir kenara koy"
+   }
+  }
+ ]
+}

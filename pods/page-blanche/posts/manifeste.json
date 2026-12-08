@@ -10345,6 +10345,33 @@
    "notes": "declinaison G2 de var-soirees-1, cta A",
    "type_bleo": "declinaison",
    "parent_contenu_id": "a70a81fd-11c2-45d6-b265-0d65f6d08c1f"
+  },
+  {
+   "post_id": "original-125",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#partiels #revisions #astucesetudiant",
+   "musique": {
+    "titre": "som original - strange",
+    "auteur": "strange",
+    "original": true,
+    "id": "7650637490231708437",
+    "url_tiktok": "https://www.tiktok.com/music/x-7650637490231708437"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7699523873712164128_4",
+    "5": "7702412215902571809_5",
+    "6": "7712142199261154582_6",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
   }
  ]
 }

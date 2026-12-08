@@ -76,6 +76,7 @@ import {
 } from "../_shared/bot_support.ts";
 import { assertRole, json, messageErreur, secretCron, secretCronConnu, serviceClient } from "../_shared/supabase.ts";
 import { executerActionSupport } from "../_shared/support_actions.ts";
+import { lirePingAudit, texteAuditPing } from "../_shared/audit_ping.ts";
 import { type DepsOn, type DepsV2, lireModeV2, type MessageV2, repondreV2, simulerV2 } from "../_shared/support_v2.ts";
 import { ACTIONS_V2, executeurV2 } from "../_shared/support_v2_actions.ts";
 import { portSupabase } from "../_shared/support_actions_port.ts";
@@ -354,6 +355,17 @@ Deno.serve(async (request) => {
         if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
         if (!body.forcer && heureParis() !== 18) return json({ ok: true, ignore: "pas 18 h à Paris" });
         return json(await aujourdhuiResume(db, body.envoyer !== false));
+      case "audit_ping": {
+        // 08/12 (Max) : le récap d'audit est posté dans #os-audit avec le compte de Max, qui n'en est jamais notifié :
+        // le bot lui envoie un DM court avec le lien du fil. { date: "JJ/MM", points, ts?, resume?: string[] }.
+        if (acces.role !== "admin") return json({ ok: false, error: "forbidden" }, 403);
+        const ping = lirePingAudit(body ?? {});
+        if ("erreur" in ping) return json({ ok: false, error: ping.erreur }, 400);
+        const jeton = jetonSlackFaq();
+        if (!jeton) return json({ ok: false, error: "jeton Slack absent" });
+        const r = await posterSlack(jeton, MAX_SLACK, texteAuditPing(ping));
+        return json(r.ok ? { ok: true, ts: r.ts ?? null } : { ok: false, error: r.error ?? "Slack" });
+      }
       case "grok_paie":
         // 05/12 (Max, 0970) : demandes paiement pas réglées par le bot → #grok-paie (une fois par demande), cron */15.
         // Derrière support_grok_paie (éteint par défaut) ; { simuler: true } : les textes seulement, rien n'est écrit ni posté.

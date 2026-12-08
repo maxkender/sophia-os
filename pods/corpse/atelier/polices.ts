@@ -12,6 +12,8 @@ const DOSSIER = join(import.meta.dirname, "..", "polices");
 
 export const POLICE = {
   texte: "CP Arimo",
+  gras: "CP Arimo Gras",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Regular.ttf"), POLICE.texte);
+GlobalFonts.registerFromPath(join(DOSSIER, "Arimo-Bold.ttf"), POLICE.gras);

@@ -32,7 +32,7 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > 2. voie 2 : la récolte, le rattrapage de `npm run boite` (un post gagnant
 >    livré dans les langues de ton label qui ne l'ont pas encore) ;
 > 3. **les remakes des posts prouvés de tes comptes modèles** (10 k vues ou plus
->    chez eux), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
+>    chez eux, puis 5 k ou plus quand il n'y en a plus : 1014), dans l'ordre de la liste « Posts prouvés à refaire » de `npm run
 >    boite` : les récents qui ont marché d'abord, rangés par vues par jour (0992 :
 >    un post à 20 k vues en un jour passe devant un post à 50 k vues en trois
 >    semaines) ;
@@ -154,8 +154,9 @@ largement dans toute la banque.
 - **le besoin du label** (0986) : pourquoi tu livres aujourd'hui, et combien ;
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
   `par_jour`, et ce que tu as déjà déposé aujourd'hui ;
-- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
-  10 k vues ou plus que ni toi ni le label n'avez encore, les récents d'abord
+- **les posts prouvés à refaire** (0986, 1014) : les posts de tes comptes modèles à
+  10 k vues ou plus que ni toi ni le label n'avez encore, puis, quand il n'y en a
+  plus, ceux à 5 k ou plus ; dans chaque palier, les récents d'abord
   (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
   quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa
@@ -219,7 +220,8 @@ angle, autres images, autre CTA. Deux posts ne sont jamais identiques.
 ### 4.4 Écrire un remake, puis un full test
 
 **Un remake (0986, la règle du 6/12)** : un post prouvé d'un de tes comptes
-modèles (10 k vues ou plus chez lui), pris dans la liste « Posts prouvés à
+modèles (10 k vues ou plus chez lui, puis 5 k ou plus quand il n'y en a plus :
+1014), pris dans la liste « Posts prouvés à
 refaire » de `npm run boite`, dans l'ordre (les récents qui ont marché d'abord).
 - Refais-le dans ton format (ton `AGENT.md`) : son accroche et sa promesse, sa
   structure, son nombre de slides ; tes images, tes mots, ta slide d'appli.
@@ -271,7 +273,7 @@ prends la ligne suivante de la boîte.
 | `famille_close`, `famille_non_gagnante` | La famille n'est plus dans la boîte | Relance `npm run boite`, la ligne suivante |
 | `famille_inconnue` | Le parent vient d'être validé, pas encore rattaché | Le décliner demain |
 | `remakes_a_faire` | 0986 : il reste des posts prouvés de tes comptes modèles à refaire : pas de full test avant | Un remake de la liste « Posts prouvés à refaire » (4.4, `"remake_de"`), ou une déclinaison |
-| `remake_inconnu` | 0986 : `remake_de` n'est pas un post prouvé (10 k ou plus) d'un de tes comptes modèles | Copie le lien depuis `npm run boite` |
+| `remake_inconnu` | 0986 : `remake_de` n'est pas un post à refaire d'un de tes comptes modèles (5 k vues ou plus depuis 1014) | Copie le lien depuis `npm run boite` |
 | `remake_deja_fait` | 0986 : ce post est déjà refait, déjà dans le label (importé) ou écarté | Le post suivant de la liste |
 | `quota_full_tests` | BLEO V2 : le quota de full tests du jour de ton label est fait (les imports remplissent la file à juger, ou tes derniers full tests n'ont pas fait 10 k) | Une déclinaison de la boîte à la place ; boîte vide : arrête-toi pour le jour |
 | `famille_sans_10k`, `parent_sans_10k` | BLEO V2 : dans un label mixte, on ne décline que les familles qui ont fait 10 k, et une G2 part d'une G1 qui a fait 10 k | La ligne suivante de la boîte (relance `npm run boite`) |
@@ -300,8 +302,9 @@ posts neufs de ton compte modèle.
 - **la jauge** : combien de full tests déposer aujourd'hui sur tes
   `par_jour`, et ce que tu as déjà déposé aujourd'hui (rattrapages, remakes du
   compte modèle, déclinaisons, full tests) ;
-- **les posts prouvés à refaire** (0986) : les posts de tes comptes modèles à
-  10 k vues ou plus que tu n'as pas encore refaits, les récents d'abord
+- **les posts prouvés à refaire** (0986, 1014) : les posts de tes comptes modèles à
+  10 k vues ou plus que tu n'as pas encore refaits, puis, quand il n'y en a plus,
+  ceux à 5 k ou plus ; dans chaque palier, les récents d'abord
   (`RÉCENT`), rangés par vues par jour (0992), avec leur lien ; et l'ALERTE
   quand il en reste peu ;
 - **les lignes de la boîte**, dans l'ordre où les décliner. Chaque ligne a sa

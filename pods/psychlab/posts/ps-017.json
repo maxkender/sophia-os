@@ -1,0 +1,409 @@
+{
+ "id": "ps-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@psychlab0/photo/7562870516273483030",
+  "vues": 511600,
+  "publie_le": "2025-10-19",
+  "accroche": "Psychology cases you should explore when you're bored"
+ },
+ "titre": {
+  "en": "psychology cases you should explore when you're bored",
+  "hu": "pszichológiai esetek, amiket felfedezhetsz, ha unatkozol",
+  "sr": "psihološki slučajevi koje treba da istražiš kad ti je dosadno",
+  "it": "casi di psicologia da scoprire quando ti annoi",
+  "ro": "cazuri de psihologie de explorat când te plictisești",
+  "pt-BR": "casos de psicologia para explorar quando bater o tédio",
+  "tr": "canın sıkıldığında keşfetmen gereken psikoloji vakaları"
+ },
+ "legendes": {
+  "en": "which case would you read about first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+  "hu": "melyik esetről olvasnál először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+  "sr": "o kom slučaju bi prvo čitao/la?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+  "it": "quale caso leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+  "ro": "despre ce caz ai citi primul?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+  "pt-BR": "sobre qual caso você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+  "tr": "ilk hangi vakayı okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+ },
+ "musique": {
+  "titre": "Dove Doll ver. (sa musique du 16/10/2025)",
+  "url": "https://www.tiktok.com/music/dove-doll-ver-7394979456869501742"
+ },
+ "images": {
+  "images/source/7570296051882593558/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/couverture-oct8.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+   "slide": 1
+  },
+  "images/fond/baroque.jpg": {
+   "source": "son fond propre (npm run fond)",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 2
+  },
+  "images/source/7558113111946038551/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 3
+  },
+  "images/source/7558113111946038551/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 4
+  },
+  "images/source/7558113111946038551/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+   "slide": 5
+  }
+ },
+ "notes": "Remake de son post du 19/10/2025 (511,6 k vues, son 2e post le plus vu), le post prouvé en tête de la liste de npm run boite : sans type_bleo, son lien en source (ps-002, le même post refait en full test le 2/12, était parti sans source). Ses cas ne sont pas repris (Genie : une enfant maltraitée ; Gage et H.M. déjà dans ps-002) : trois autres cas classiques sans cruauté (Anna O., la patiente S.M., K.C.), faits vérifiés, sans années. SANS IA : ses slides baroques du 6/10 (son étagère du 19/10 ne se nettoie pas sans trace) sur son fond propre `baroque`, sa couverture du 8/11 (même collage que la sienne ; fond propre couverture-oct8, l'enseigne de soda et les élèves floutés). Slide Sophia en 4e sur 5 (cta A, le LOGO, la phrase vraie).",
+ "slides": [
+  {
+   "image": "images/source/7570296051882593558/1.jpg",
+   "fond": "images/fond/couverture-oct8.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "couverture",
+     "box": [
+      150,
+      925,
+      790,
+      180
+     ]
+    },
+    {
+     "id": "marque",
+     "type": "flou",
+     "box": [
+      995,
+      95,
+      85,
+      115
+     ]
+    },
+    {
+     "id": "enseigne",
+     "type": "flou",
+     "box": [
+      855,
+      115,
+      70,
+      60
+     ]
+    },
+    {
+     "id": "eleves",
+     "type": "flou",
+     "box": [
+      120,
+      1810,
+      200,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "c": "psychology cases you should\nexplore when you’re bored"
+   },
+   "hu": {
+    "c": "pszichológiai esetek, amiket\nfelfedezhetsz, ha unatkozol"
+   },
+   "sr": {
+    "c": "psihološki slučajevi koje treba\nda istražiš kad ti je dosadno"
+   },
+   "it": {
+    "c": "casi di psicologia da\nscoprire quando ti annoi"
+   },
+   "ro": {
+    "c": "cazuri de psihologie de\nexplorat când te plictisești"
+   },
+   "pt-BR": {
+    "c": "casos de psicologia para\nexplorar quando bater o tédio"
+   },
+   "tr": {
+    "c": "canın sıkıldığında keşfetmen\ngereken psikoloji vakaları"
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/2.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of Anna O.:",
+    "d": "Bertha Pappenheim, treated by Josef Breuer, called talking about her symptoms a “talking cure”, an idea that shaped psychoanalysis."
+   },
+   "hu": {
+    "t": "Anna O. esete:",
+    "d": "Bertha Pappenheim, akit Josef Breuer kezelt, „beszélgetőkúrának” nevezte, amikor a tüneteiről beszélt. Ez az ötlet formálta a pszichoanalízist."
+   },
+   "sr": {
+    "t": "Slučaj Ana O.:",
+    "d": "Berta Papenhajm, koju je lečio Jozef Brojer, razgovor o svojim simptomima nazvala je „lečenjem razgovorom”, a ta ideja je oblikovala psihoanalizu."
+   },
+   "it": {
+    "t": "Il caso di Anna O.:",
+    "d": "Bertha Pappenheim, curata da Josef Breuer, chiamò “cura parlata” il raccontare i propri sintomi: un'idea che ha plasmato la psicoanalisi."
+   },
+   "ro": {
+    "t": "Cazul Anna O.:",
+    "d": "Bertha Pappenheim, tratată de Josef Breuer, a numit „cura prin vorbire” faptul că își povestea simptomele, o idee care a modelat psihanaliza."
+   },
+   "pt-BR": {
+    "t": "O caso de Anna O.:",
+    "d": "Bertha Pappenheim, tratada por Josef Breuer, chamou de “cura pela fala” o ato de falar sobre seus sintomas, uma ideia que moldou a psicanálise."
+   },
+   "tr": {
+    "t": "Anna O. Vakası:",
+    "d": "Josef Breuer'in tedavi ettiği Bertha Pappenheim, belirtileri hakkında konuşmayı “konuşma tedavisi” diye adlandırdı; bu fikir psikanalizi şekillendirdi."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/3.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of S.M.:",
+    "d": "Patient S.M. has damage to both amygdalae and does not seem to feel fear, which showed how important the amygdala is for fear."
+   },
+   "hu": {
+    "t": "S.M. esete:",
+    "d": "S.M. páciensnek mindkét amigdalája sérült, és úgy tűnik, nem érez félelmet, ami megmutatta, mennyire fontos az amigdala a félelemben."
+   },
+   "sr": {
+    "t": "Slučaj S.M.:",
+    "d": "Pacijentkinja S.M. ima oštećene obe amigdale i izgleda da ne oseća strah, što je pokazalo koliko je amigdala važna za strah."
+   },
+   "it": {
+    "t": "Il caso di S.M.:",
+    "d": "La paziente S.M. ha entrambe le amigdale danneggiate e sembra non provare paura: ha mostrato quanto l'amigdala sia importante per la paura."
+   },
+   "ro": {
+    "t": "Cazul S.M.:",
+    "d": "Pacienta S.M. are ambele amigdale afectate și pare să nu simtă frică, ceea ce a arătat cât de importantă e amigdala pentru frică."
+   },
+   "pt-BR": {
+    "t": "O caso de S.M.:",
+    "d": "A paciente S.M. tem lesões nas duas amígdalas e parece não sentir medo, o que mostrou como a amígdala é importante para o medo."
+   },
+   "tr": {
+    "t": "S.M. Vakası:",
+    "d": "S.M. adlı hastanın iki amigdalası da hasarlı ve korku hissetmiyor gibi görünüyor; bu, amigdalanın korkudaki önemini gösterdi."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/4.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      455,
+      530,
+      170,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "Where I find more topics:",
+    "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, literature), with a quiz after each one. Ten minutes a day."
+   },
+   "hu": {
+    "t": "Ahol még több témát találok:",
+    "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, irodalom), minden lecke után egy kvízzel. Napi tíz perc."
+   },
+   "sr": {
+    "t": "Gde nalazim još tema:",
+    "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, književnost), sa kvizom posle svake lekcije. Deset minuta dnevno."
+   },
+   "it": {
+    "t": "Dove trovo altri argomenti:",
+    "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, letteratura), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+   },
+   "ro": {
+    "t": "Unde găsesc și alte subiecte:",
+    "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, literatură), cu un test scurt după fiecare lecție. Zece minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Onde eu encontro mais temas:",
+    "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, literatura), com um quiz depois de cada aula. Dez minutos por dia."
+   },
+   "tr": {
+    "t": "Daha fazla konu bulduğum yer:",
+    "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, edebiyat) ve her dersin ardından kısa bir test. Günde on dakika."
+   }
+  },
+  {
+   "image": "images/source/7558113111946038551/5.jpg",
+   "fond": "images/fond/baroque.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      100,
+      700,
+      880,
+      600
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      725,
+      840,
+      162
+     ]
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      120,
+      890,
+      840,
+      560
+     ],
+     "ancre": "haut"
+    }
+   ],
+   "en": {
+    "t": "The Case of K.C.:",
+    "d": "After a motorcycle accident, Kent Cochrane could no longer recall events from his own life, yet kept his general knowledge, showing that we have different kinds of memory."
+   },
+   "hu": {
+    "t": "K.C. esete:",
+    "d": "Egy motorbaleset után Kent Cochrane nem tudta felidézni saját életének eseményeit, az általános tudása viszont megmaradt, ami megmutatta, hogy az emlékezetnek különböző fajtái vannak."
+   },
+   "sr": {
+    "t": "Slučaj K.C.:",
+    "d": "Posle nesreće na motociklu, Kent Kokren više nije mogao da se seti događaja iz sopstvenog života, ali je zadržao opšte znanje, što pokazuje da imamo različite vrste pamćenja."
+   },
+   "it": {
+    "t": "Il caso di K.C.:",
+    "d": "Dopo un incidente in moto, Kent Cochrane non riusciva più a ricordare gli eventi della propria vita, ma conservava le conoscenze generali: abbiamo diversi tipi di memoria."
+   },
+   "ro": {
+    "t": "Cazul K.C.:",
+    "d": "După un accident de motocicletă, Kent Cochrane nu își mai amintea întâmplările din propria viață, dar și-a păstrat cunoștințele generale, ceea ce arată că avem mai multe tipuri de memorie."
+   },
+   "pt-BR": {
+    "t": "O caso de K.C.:",
+    "d": "Depois de um acidente de moto, Kent Cochrane não conseguia mais lembrar fatos da própria vida, mas manteve o conhecimento geral, mostrando que temos tipos diferentes de memória."
+   },
+   "tr": {
+    "t": "K.C. Vakası:",
+    "d": "Bir motosiklet kazasından sonra Kent Cochrane kendi hayatındaki olayları hatırlayamaz oldu ama genel bilgisini korudu; bu da farklı bellek türlerimiz olduğunu gösterdi."
+   }
+  }
+ ]
+}

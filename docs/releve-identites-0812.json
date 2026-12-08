@@ -1,0 +1,2736 @@
+[
+ {
+  "langue": "en",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 57.7,
+    "chiffres_fin_1": 7.3,
+    "chiffres_fin_2": 10.7,
+    "chiffres_fin_3": 8.3,
+    "chiffres_fin_4": 3.7,
+    "chiffres_fin_5plus": 4.8,
+    "chiffres_au_milieu": 8.3,
+    "point": 15.0,
+    "tiret_bas": 21.5,
+    "deux_separateurs_ou_plus": 8.0,
+    "sans_separateur": 65.7,
+    "finit_par_tiret_bas": 3.0,
+    "user_par_defaut": 1.7,
+    "lettre_doublee_fin": 11.7,
+    "suffixe_x_xo": 1.5,
+    "prefixe_its_im_the": 2.3,
+    "commence_par_prenom_connu": 14.8,
+    "contient_nom_famille_connu": 3.2,
+    "annee_4": 0.0,
+    "annee_2": 3.3,
+    "longueur_moyenne": 11.8,
+    "formes_top": [
+     [
+      "w",
+      36.0
+     ],
+     [
+      "w_w",
+      7.7
+     ],
+     [
+      "wn3",
+      6.2
+     ],
+     [
+      "w.w",
+      6.2
+     ],
+     [
+      "wn2",
+      6.2
+     ],
+     [
+      "wn1",
+      3.7
+     ],
+     [
+      "wn4",
+      3.2
+     ],
+     [
+      "wn1w",
+      3.2
+     ],
+     [
+      "w.wn2",
+      1.5
+     ],
+     [
+      "w_",
+      1.5
+     ],
+     [
+      "wn5",
+      1.3
+     ],
+     [
+      "w_w_w",
+      1.3
+     ]
+    ],
+    "formes_distinctes_pour_100": 15.3,
+    "n": 600
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 67.2,
+    "chiffres_fin_1": 4.7,
+    "chiffres_fin_2": 9.4,
+    "chiffres_fin_3": 7.8,
+    "chiffres_fin_4": 3.1,
+    "chiffres_fin_5plus": 3.1,
+    "chiffres_au_milieu": 6.2,
+    "point": 15.6,
+    "tiret_bas": 17.2,
+    "deux_separateurs_ou_plus": 3.1,
+    "sans_separateur": 67.2,
+    "finit_par_tiret_bas": 0.0,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 14.1,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 14.1,
+    "contient_nom_famille_connu": 1.6,
+    "annee_4": 0.0,
+    "annee_2": 0.0,
+    "longueur_moyenne": 11.9,
+    "formes_top": [
+     [
+      "w",
+      45.3
+     ],
+     [
+      "w.w",
+      9.4
+     ],
+     [
+      "w_w",
+      9.4
+     ],
+     [
+      "wn3",
+      6.2
+     ],
+     [
+      "wn2",
+      4.7
+     ],
+     [
+      "wn1",
+      3.1
+     ],
+     [
+      "w.wn2",
+      3.1
+     ],
+     [
+      "wn4",
+      3.1
+     ],
+     [
+      "wn5",
+      3.1
+     ],
+     [
+      "n1w_w",
+      1.6
+     ],
+     [
+      "wn1_w",
+      1.6
+     ],
+     [
+      "w_wn3",
+      1.6
+     ]
+    ],
+    "formes_distinctes_pour_100": 26.6,
+    "n": 64
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 25.0,
+    "un_mot": 73.4,
+    "deux_mots": 14.1,
+    "trois_mots_plus": 9.4,
+    "tout_minuscules": 29.7,
+    "tout_majuscules": 4.7,
+    "mots_capitalises": 46.9,
+    "avec_emoji": 23.4,
+    "avec_accent": 6.2,
+    "avec_chiffre": 7.8,
+    "avec_ponctuation_deco": 15.6,
+    "ecriture_non_latine": 1.6,
+    "premier_mot_prenom_connu": 7.8,
+    "prenom_nom_forme": 0.0,
+    "handle_commence_par_premier_mot": 43.8,
+    "n": 64
+   },
+   "bios_actifs": {
+    "vide": 17.2,
+    "emojis_seulement": 3.1,
+    "avec_emoji": 45.3,
+    "plusieurs_lignes": 43.8,
+    "avec_age": 3.1,
+    "avec_annee_naissance": 1.6,
+    "avec_drapeau_ou_lieu": 18.8,
+    "avec_reseau_ou_contact": 21.9,
+    "avec_lien": 10.9,
+    "avec_separateurs": 15.6,
+    "anglais": 0.0,
+    "phrase_courte_sans_emoji": 18.8,
+    "repete_le_prenom": 6.2,
+    "longueur_mediane_non_vide": 51,
+    "n": 64
+   },
+   "profils_lus": 146,
+   "profils_actifs_3_videos_plus": 64
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 1.7,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 5.0,
+    "chiffres_fin_3": 74.4,
+    "chiffres_fin_4": 13.2,
+    "chiffres_fin_5plus": 0.8,
+    "chiffres_au_milieu": 5.0,
+    "annee_4": 10.7,
+    "annee_2": 5.0,
+    "point": 68.6,
+    "tiret_bas": 19.0,
+    "deux_separateurs_ou_plus": 4.1,
+    "sans_separateur": 13.2,
+    "finit_par_tiret_bas": 3.3,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 5.0,
+    "suffixe_x_xo": 0.8,
+    "prefixe_its_im_the": 4.1,
+    "commence_par_prenom_connu": 86.0,
+    "contient_nom_famille_connu": 9.9,
+    "longueur_moyenne": 13.9,
+    "formes_top": [
+     [
+      "w.wn3",
+      57.0
+     ],
+     [
+      "w_wn3",
+      9.9
+     ],
+     [
+      "wn3",
+      5.8
+     ],
+     [
+      "wn4",
+      5.0
+     ],
+     [
+      "w.wn4",
+      3.3
+     ],
+     [
+      "w_wn4",
+      3.3
+     ],
+     [
+      "w.wn2",
+      2.5
+     ],
+     [
+      "wn2.w",
+      1.7
+     ],
+     [
+      "wn4__",
+      1.7
+     ],
+     [
+      "wn3.w",
+      1.7
+     ],
+     [
+      "w_wn2",
+      1.7
+     ],
+     [
+      "wn2_w",
+      0.8
+     ]
+    ],
+    "formes_distinctes_pour_100": 15.7,
+    "n": 121
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 84.3,
+    "n": 121
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 60.3,
+    "plusieurs_lignes": 22.3,
+    "avec_age": 52.9,
+    "avec_annee_naissance": 14.9,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 20.7,
+    "anglais": 0.0,
+    "repete_le_prenom": 53.7,
+    "phrase_courte_sans_emoji": 39.7,
+    "longueur_mediane_non_vide": 21,
+    "n": 121
+   }
+  }
+ },
+ {
+  "langue": "hu",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 40.7,
+    "chiffres_fin_1": 11.0,
+    "chiffres_fin_2": 16.3,
+    "chiffres_fin_3": 9.4,
+    "chiffres_fin_4": 7.6,
+    "chiffres_fin_5plus": 8.2,
+    "chiffres_au_milieu": 8.5,
+    "point": 17.9,
+    "tiret_bas": 20.6,
+    "deux_separateurs_ou_plus": 11.7,
+    "sans_separateur": 65.7,
+    "finit_par_tiret_bas": 5.3,
+    "user_par_defaut": 2.7,
+    "lettre_doublee_fin": 9.8,
+    "suffixe_x_xo": 0.9,
+    "prefixe_its_im_the": 1.4,
+    "commence_par_prenom_connu": 19.2,
+    "contient_nom_famille_connu": 8.3,
+    "annee_4": 0.9,
+    "annee_2": 7.5,
+    "longueur_moyenne": 11.1,
+    "formes_top": [
+     [
+      "w",
+      23.4
+     ],
+     [
+      "wn2",
+      9.9
+     ],
+     [
+      "wn3",
+      6.9
+     ],
+     [
+      "wn4",
+      6.0
+     ],
+     [
+      "wn1",
+      6.0
+     ],
+     [
+      "w.w",
+      5.5
+     ],
+     [
+      "w_w",
+      3.9
+     ],
+     [
+      "wn6",
+      2.1
+     ],
+     [
+      "wn5",
+      2.1
+     ],
+     [
+      "w.wn2",
+      1.8
+     ],
+     [
+      "w.w.w",
+      1.4
+     ],
+     [
+      "wn13",
+      1.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 19.7,
+    "n": 563
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 47.1,
+    "chiffres_fin_1": 18.6,
+    "chiffres_fin_2": 12.9,
+    "chiffres_fin_3": 8.6,
+    "chiffres_fin_4": 4.3,
+    "chiffres_fin_5plus": 2.9,
+    "chiffres_au_milieu": 5.7,
+    "annee_4": 2.9,
+    "annee_2": 1.4,
+    "point": 24.3,
+    "tiret_bas": 20.0,
+    "deux_separateurs_ou_plus": 10.0,
+    "sans_separateur": 62.9,
+    "finit_par_tiret_bas": 4.3,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 8.6,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 14.3,
+    "contient_nom_famille_connu": 11.4,
+    "longueur_moyenne": 11.5,
+    "formes_top": [
+     [
+      "w",
+      30.0
+     ],
+     [
+      "wn1",
+      10.0
+     ],
+     [
+      "wn2",
+      8.6
+     ],
+     [
+      "w.w",
+      7.1
+     ],
+     [
+      "wn3",
+      4.3
+     ],
+     [
+      "w_w",
+      4.3
+     ],
+     [
+      "w.wn1",
+      2.9
+     ],
+     [
+      "w_wn1",
+      2.9
+     ],
+     [
+      "wn4",
+      2.9
+     ],
+     [
+      "w_w_w_",
+      1.4
+     ],
+     [
+      "wn2w",
+      1.4
+     ],
+     [
+      "w.w.w.w.wn1",
+      1.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 40.0,
+    "n": 70
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 20.0,
+    "un_mot": 70.0,
+    "deux_mots": 27.1,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 28.6,
+    "tout_majuscules": 1.4,
+    "mots_capitalises": 54.3,
+    "avec_emoji": 27.1,
+    "avec_accent": 24.3,
+    "avec_chiffre": 10.0,
+    "avec_ponctuation_deco": 14.3,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 14.3,
+    "prenom_nom_forme": 7.1,
+    "handle_commence_par_premier_mot": 45.7,
+    "n": 70
+   },
+   "bios_actifs": {
+    "vide": 40.0,
+    "emojis_seulement": 5.7,
+    "avec_emoji": 37.1,
+    "plusieurs_lignes": 21.4,
+    "avec_age": 4.3,
+    "avec_annee_naissance": 1.4,
+    "avec_drapeau_ou_lieu": 8.6,
+    "avec_reseau_ou_contact": 15.7,
+    "avec_lien": 2.9,
+    "avec_separateurs": 1.4,
+    "anglais": 2.9,
+    "repete_le_prenom": 7.1,
+    "phrase_courte_sans_emoji": 20.0,
+    "longueur_mediane_non_vide": 24,
+    "n": 70
+   },
+   "profils_lus": 147,
+   "profils_actifs_3_videos_plus": 70
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 2.0,
+    "chiffres_fin_2": 5.1,
+    "chiffres_fin_3": 79.6,
+    "chiffres_fin_4": 11.2,
+    "chiffres_fin_5plus": 1.0,
+    "chiffres_au_milieu": 1.0,
+    "annee_4": 9.2,
+    "annee_2": 2.0,
+    "point": 74.5,
+    "tiret_bas": 11.2,
+    "deux_separateurs_ou_plus": 2.0,
+    "sans_separateur": 15.3,
+    "finit_par_tiret_bas": 5.1,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 4.1,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 2.0,
+    "commence_par_prenom_connu": 81.6,
+    "contient_nom_famille_connu": 8.2,
+    "longueur_moyenne": 15.0,
+    "formes_top": [
+     [
+      "w.wn3",
+      60.2
+     ],
+     [
+      "wn3",
+      11.2
+     ],
+     [
+      "w.wn4",
+      8.2
+     ],
+     [
+      "w_wn3",
+      5.1
+     ],
+     [
+      "w.wn1",
+      2.0
+     ],
+     [
+      "wn4",
+      2.0
+     ],
+     [
+      "w.wn2",
+      2.0
+     ],
+     [
+      "wn3_",
+      2.0
+     ],
+     [
+      "w_wn2",
+      1.0
+     ],
+     [
+      "wn2",
+      1.0
+     ],
+     [
+      "wn4.w",
+      1.0
+     ],
+     [
+      "wn2_",
+      1.0
+     ]
+    ],
+    "formes_distinctes_pour_100": 15.3,
+    "n": 98
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 80.6,
+    "n": 98
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 55.1,
+    "plusieurs_lignes": 24.5,
+    "avec_age": 52.0,
+    "avec_annee_naissance": 16.3,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 27.6,
+    "anglais": 1.0,
+    "repete_le_prenom": 55.1,
+    "phrase_courte_sans_emoji": 44.9,
+    "longueur_mediane_non_vide": 22,
+    "n": 98
+   }
+  }
+ },
+ {
+  "langue": "sr",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 42.8,
+    "chiffres_fin_1": 12.5,
+    "chiffres_fin_2": 14.1,
+    "chiffres_fin_3": 9.7,
+    "chiffres_fin_4": 8.2,
+    "chiffres_fin_5plus": 8.2,
+    "chiffres_au_milieu": 6.1,
+    "annee_4": 0.3,
+    "annee_2": 7.5,
+    "point": 21.9,
+    "tiret_bas": 14.1,
+    "deux_separateurs_ou_plus": 7.8,
+    "sans_separateur": 65.4,
+    "finit_par_tiret_bas": 3.5,
+    "user_par_defaut": 3.7,
+    "lettre_doublee_fin": 8.0,
+    "suffixe_x_xo": 0.9,
+    "prefixe_its_im_the": 0.7,
+    "commence_par_prenom_connu": 28.3,
+    "contient_nom_famille_connu": 8.5,
+    "longueur_moyenne": 11.9,
+    "formes_top": [
+     [
+      "w",
+      24.3
+     ],
+     [
+      "w.w",
+      8.7
+     ],
+     [
+      "wn2",
+      8.3
+     ],
+     [
+      "wn3",
+      7.7
+     ],
+     [
+      "wn1",
+      6.6
+     ],
+     [
+      "wn4",
+      6.3
+     ],
+     [
+      "w.wn1",
+      3.3
+     ],
+     [
+      "w_w",
+      3.0
+     ],
+     [
+      "wn5",
+      2.6
+     ],
+     [
+      "wn13",
+      2.6
+     ],
+     [
+      "w.wn2",
+      1.7
+     ],
+     [
+      "w.w.w",
+      1.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 16.9,
+    "n": 575
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 53.6,
+    "chiffres_fin_1": 14.3,
+    "chiffres_fin_2": 16.1,
+    "chiffres_fin_3": 1.8,
+    "chiffres_fin_4": 7.1,
+    "chiffres_fin_5plus": 1.8,
+    "chiffres_au_milieu": 5.4,
+    "point": 19.6,
+    "tiret_bas": 30.4,
+    "deux_separateurs_ou_plus": 14.3,
+    "sans_separateur": 53.6,
+    "finit_par_tiret_bas": 7.1,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 7.1,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 35.7,
+    "contient_nom_famille_connu": 8.9,
+    "annee_4": 0.0,
+    "annee_2": 8.9,
+    "longueur_moyenne": 12.6,
+    "formes_top": [
+     [
+      "w",
+      26.8
+     ],
+     [
+      "w.w",
+      8.9
+     ],
+     [
+      "wn2",
+      8.9
+     ],
+     [
+      "wn1",
+      8.9
+     ],
+     [
+      "w_w",
+      7.1
+     ],
+     [
+      "wn4",
+      5.4
+     ],
+     [
+      "w_w_w",
+      3.6
+     ],
+     [
+      "w.wn2",
+      3.6
+     ],
+     [
+      "w_",
+      1.8
+     ],
+     [
+      "w.wn1",
+      1.8
+     ],
+     [
+      "w_n2.n1",
+      1.8
+     ],
+     [
+      "n4w",
+      1.8
+     ]
+    ],
+    "formes_distinctes_pour_100": 41.1,
+    "n": 56
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 16.1,
+    "un_mot": 60.7,
+    "deux_mots": 23.2,
+    "trois_mots_plus": 16.1,
+    "tout_minuscules": 28.6,
+    "tout_majuscules": 5.4,
+    "mots_capitalises": 53.6,
+    "avec_emoji": 25.0,
+    "avec_accent": 10.7,
+    "avec_chiffre": 12.5,
+    "avec_ponctuation_deco": 16.1,
+    "ecriture_non_latine": 3.6,
+    "premier_mot_prenom_connu": 21.4,
+    "prenom_nom_forme": 10.7,
+    "handle_commence_par_premier_mot": 51.8,
+    "n": 56
+   },
+   "bios_actifs": {
+    "vide": 32.1,
+    "emojis_seulement": 8.9,
+    "avec_emoji": 39.3,
+    "plusieurs_lignes": 21.4,
+    "avec_age": 3.6,
+    "avec_annee_naissance": 1.8,
+    "avec_drapeau_ou_lieu": 5.4,
+    "avec_reseau_ou_contact": 19.6,
+    "avec_lien": 5.4,
+    "avec_separateurs": 8.9,
+    "anglais": 3.6,
+    "repete_le_prenom": 10.7,
+    "phrase_courte_sans_emoji": 21.4,
+    "longueur_mediane_non_vide": 25,
+    "n": 56
+   },
+   "profils_lus": 146,
+   "profils_actifs_3_videos_plus": 56
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 1.0,
+    "chiffres_fin_2": 6.7,
+    "chiffres_fin_3": 77.9,
+    "chiffres_fin_4": 11.5,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 2.9,
+    "annee_4": 9.6,
+    "annee_2": 4.8,
+    "point": 82.7,
+    "tiret_bas": 8.7,
+    "deux_separateurs_ou_plus": 2.9,
+    "sans_separateur": 9.6,
+    "finit_par_tiret_bas": 1.9,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 2.9,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 1.0,
+    "commence_par_prenom_connu": 87.5,
+    "contient_nom_famille_connu": 11.5,
+    "longueur_moyenne": 15.2,
+    "formes_top": [
+     [
+      "w.wn3",
+      68.3
+     ],
+     [
+      "w.wn4",
+      5.8
+     ],
+     [
+      "wn3",
+      4.8
+     ],
+     [
+      "w_wn3",
+      2.9
+     ],
+     [
+      "wn4",
+      2.9
+     ],
+     [
+      "w.wn2",
+      1.9
+     ],
+     [
+      "w_wn4",
+      1.9
+     ],
+     [
+      "wn2.w",
+      1.9
+     ],
+     [
+      "w_wn2",
+      1.9
+     ],
+     [
+      "wn2",
+      1.9
+     ],
+     [
+      "w.w.wn2",
+      1.0
+     ],
+     [
+      "wn3.w",
+      1.0
+     ]
+    ],
+    "formes_distinctes_pour_100": 15.4,
+    "n": 104
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 85.6,
+    "n": 104
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 61.5,
+    "plusieurs_lignes": 22.1,
+    "avec_age": 50.0,
+    "avec_annee_naissance": 17.3,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 26.9,
+    "anglais": 0.0,
+    "repete_le_prenom": 53.8,
+    "phrase_courte_sans_emoji": 38.5,
+    "longueur_mediane_non_vide": 20,
+    "n": 104
+   }
+  }
+ },
+ {
+  "langue": "it",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 61.5,
+    "chiffres_fin_1": 7.2,
+    "chiffres_fin_2": 13.9,
+    "chiffres_fin_3": 6.5,
+    "chiffres_fin_4": 4.2,
+    "chiffres_fin_5plus": 4.2,
+    "chiffres_au_milieu": 3.5,
+    "point": 21.4,
+    "tiret_bas": 26.1,
+    "deux_separateurs_ou_plus": 13.7,
+    "sans_separateur": 57.0,
+    "finit_par_tiret_bas": 8.0,
+    "user_par_defaut": 1.5,
+    "lettre_doublee_fin": 12.2,
+    "suffixe_x_xo": 0.7,
+    "prefixe_its_im_the": 1.2,
+    "commence_par_prenom_connu": 31.4,
+    "contient_nom_famille_connu": 6.2,
+    "annee_4": 0.7,
+    "annee_2": 6.4,
+    "longueur_moyenne": 12.4,
+    "formes_top": [
+     [
+      "w",
+      32.8
+     ],
+     [
+      "w.w",
+      10.0
+     ],
+     [
+      "wn2",
+      6.9
+     ],
+     [
+      "w_w",
+      6.7
+     ],
+     [
+      "wn3",
+      4.3
+     ],
+     [
+      "wn4",
+      4.0
+     ],
+     [
+      "wn1",
+      4.0
+     ],
+     [
+      "w_",
+      2.0
+     ],
+     [
+      "w_wn2",
+      1.8
+     ],
+     [
+      "wn5",
+      1.5
+     ],
+     [
+      "w.w.w",
+      1.3
+     ],
+     [
+      "w.wn2",
+      1.3
+     ]
+    ],
+    "formes_distinctes_pour_100": 16.2,
+    "n": 598
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 68.8,
+    "chiffres_fin_1": 3.9,
+    "chiffres_fin_2": 15.6,
+    "chiffres_fin_3": 5.2,
+    "chiffres_fin_4": 3.9,
+    "chiffres_fin_5plus": 1.3,
+    "chiffres_au_milieu": 1.3,
+    "point": 20.8,
+    "tiret_bas": 28.6,
+    "deux_separateurs_ou_plus": 16.9,
+    "sans_separateur": 54.5,
+    "finit_par_tiret_bas": 11.7,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 10.4,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 2.6,
+    "commence_par_prenom_connu": 31.2,
+    "contient_nom_famille_connu": 6.5,
+    "annee_4": 1.3,
+    "annee_2": 6.5,
+    "longueur_moyenne": 12.4,
+    "formes_top": [
+     [
+      "w",
+      35.1
+     ],
+     [
+      "w.w",
+      9.1
+     ],
+     [
+      "wn2",
+      7.8
+     ],
+     [
+      "w_w",
+      6.5
+     ],
+     [
+      "wn4",
+      3.9
+     ],
+     [
+      "w_",
+      3.9
+     ],
+     [
+      "wn3",
+      2.6
+     ],
+     [
+      "w__w",
+      2.6
+     ],
+     [
+      "wn1",
+      2.6
+     ],
+     [
+      "wn6",
+      1.3
+     ],
+     [
+      "w.wn3",
+      1.3
+     ],
+     [
+      "_.w",
+      1.3
+     ]
+    ],
+    "formes_distinctes_pour_100": 37.7,
+    "n": 77
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 16.9,
+    "un_mot": 66.2,
+    "deux_mots": 27.3,
+    "trois_mots_plus": 6.5,
+    "tout_minuscules": 28.6,
+    "tout_majuscules": 2.6,
+    "mots_capitalises": 58.4,
+    "avec_emoji": 28.6,
+    "avec_accent": 7.8,
+    "avec_chiffre": 10.4,
+    "avec_ponctuation_deco": 13.0,
+    "ecriture_non_latine": 1.3,
+    "premier_mot_prenom_connu": 23.4,
+    "prenom_nom_forme": 6.5,
+    "handle_commence_par_premier_mot": 49.4,
+    "n": 77
+   },
+   "bios_actifs": {
+    "vide": 16.9,
+    "emojis_seulement": 2.6,
+    "avec_emoji": 51.9,
+    "plusieurs_lignes": 53.2,
+    "avec_age": 13.0,
+    "avec_annee_naissance": 0.0,
+    "avec_drapeau_ou_lieu": 18.2,
+    "avec_reseau_ou_contact": 31.2,
+    "avec_lien": 2.6,
+    "avec_separateurs": 3.9,
+    "anglais": 6.5,
+    "repete_le_prenom": 19.5,
+    "phrase_courte_sans_emoji": 16.9,
+    "longueur_mediane_non_vide": 41,
+    "n": 77
+   },
+   "profils_lus": 149,
+   "profils_actifs_3_videos_plus": 77
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 4.4,
+    "chiffres_fin_3": 82.4,
+    "chiffres_fin_4": 10.3,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 2.9,
+    "annee_4": 8.8,
+    "annee_2": 2.9,
+    "point": 76.5,
+    "tiret_bas": 14.7,
+    "deux_separateurs_ou_plus": 2.9,
+    "sans_separateur": 8.8,
+    "finit_par_tiret_bas": 1.5,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 10.3,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 2.9,
+    "commence_par_prenom_connu": 89.7,
+    "contient_nom_famille_connu": 19.1,
+    "longueur_moyenne": 15.7,
+    "formes_top": [
+     [
+      "w.wn3",
+      61.8
+     ],
+     [
+      "w_wn3",
+      10.3
+     ],
+     [
+      "wn3",
+      8.8
+     ],
+     [
+      "w.wn4",
+      7.4
+     ],
+     [
+      "w.wn2",
+      2.9
+     ],
+     [
+      "wn2.w",
+      1.5
+     ],
+     [
+      "w_wn4",
+      1.5
+     ],
+     [
+      "w_wn2",
+      1.5
+     ],
+     [
+      "wn3.w",
+      1.5
+     ],
+     [
+      "w.w.n4",
+      1.5
+     ],
+     [
+      "w_wn3_",
+      1.5
+     ]
+    ],
+    "formes_distinctes_pour_100": 16.2,
+    "n": 68
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 88.2,
+    "n": 68
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 52.9,
+    "plusieurs_lignes": 22.1,
+    "avec_age": 63.2,
+    "avec_annee_naissance": 8.8,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 22.1,
+    "anglais": 0.0,
+    "repete_le_prenom": 63.2,
+    "phrase_courte_sans_emoji": 47.1,
+    "longueur_mediane_non_vide": 13,
+    "n": 68
+   }
+  }
+ },
+ {
+  "langue": "pt-BR",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 52.4,
+    "chiffres_fin_1": 11.7,
+    "chiffres_fin_2": 11.7,
+    "chiffres_fin_3": 10.4,
+    "chiffres_fin_4": 6.7,
+    "chiffres_fin_5plus": 3.0,
+    "chiffres_au_milieu": 5.2,
+    "annee_4": 1.0,
+    "annee_2": 5.0,
+    "point": 20.8,
+    "tiret_bas": 26.1,
+    "deux_separateurs_ou_plus": 11.6,
+    "sans_separateur": 56.3,
+    "finit_par_tiret_bas": 6.7,
+    "user_par_defaut": 0.3,
+    "lettre_doublee_fin": 10.2,
+    "suffixe_x_xo": 3.0,
+    "prefixe_its_im_the": 0.8,
+    "commence_par_prenom_connu": 27.0,
+    "contient_nom_famille_connu": 13.6,
+    "longueur_moyenne": 12.0,
+    "formes_top": [
+     [
+      "w",
+      25.6
+     ],
+     [
+      "w.w",
+      8.0
+     ],
+     [
+      "wn2",
+      6.9
+     ],
+     [
+      "wn3",
+      6.9
+     ],
+     [
+      "w_w",
+      6.5
+     ],
+     [
+      "wn1",
+      5.7
+     ],
+     [
+      "wn4",
+      4.5
+     ],
+     [
+      "w_",
+      3.0
+     ],
+     [
+      "w.wn2",
+      1.8
+     ],
+     [
+      "_w",
+      1.5
+     ],
+     [
+      "wn6",
+      1.2
+     ],
+     [
+      "w.wn1",
+      1.2
+     ]
+    ],
+    "formes_distinctes_pour_100": 16.8,
+    "n": 597
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 62.1,
+    "chiffres_fin_1": 12.1,
+    "chiffres_fin_2": 6.1,
+    "chiffres_fin_3": 9.1,
+    "chiffres_fin_4": 4.5,
+    "chiffres_fin_5plus": 1.5,
+    "chiffres_au_milieu": 6.1,
+    "point": 16.7,
+    "tiret_bas": 25.8,
+    "deux_separateurs_ou_plus": 10.6,
+    "sans_separateur": 59.1,
+    "finit_par_tiret_bas": 10.6,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 16.7,
+    "suffixe_x_xo": 6.1,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 22.7,
+    "contient_nom_famille_connu": 13.6,
+    "annee_4": 0.0,
+    "annee_2": 0.0,
+    "longueur_moyenne": 11.6,
+    "formes_top": [
+     [
+      "w",
+      39.4
+     ],
+     [
+      "wn3",
+      7.6
+     ],
+     [
+      "w_",
+      7.6
+     ],
+     [
+      "w.w",
+      6.1
+     ],
+     [
+      "w_wn1",
+      4.5
+     ],
+     [
+      "wn4",
+      4.5
+     ],
+     [
+      "wn1",
+      3.0
+     ],
+     [
+      "n2_w",
+      1.5
+     ],
+     [
+      ".w",
+      1.5
+     ],
+     [
+      "w.w.w",
+      1.5
+     ],
+     [
+      "w._",
+      1.5
+     ],
+     [
+      "_w_w_n1",
+      1.5
+     ]
+    ],
+    "formes_distinctes_pour_100": 37.9,
+    "n": 66
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 21.2,
+    "un_mot": 56.1,
+    "deux_mots": 25.8,
+    "trois_mots_plus": 13.6,
+    "tout_minuscules": 36.4,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 50.0,
+    "avec_emoji": 42.4,
+    "avec_accent": 15.2,
+    "avec_chiffre": 9.1,
+    "avec_ponctuation_deco": 18.2,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 9.1,
+    "prenom_nom_forme": 4.5,
+    "handle_commence_par_premier_mot": 50.0,
+    "n": 66
+   },
+   "bios_actifs": {
+    "vide": 16.7,
+    "emojis_seulement": 4.5,
+    "avec_emoji": 54.5,
+    "plusieurs_lignes": 31.8,
+    "avec_age": 6.1,
+    "avec_annee_naissance": 4.5,
+    "avec_drapeau_ou_lieu": 13.6,
+    "avec_reseau_ou_contact": 16.7,
+    "avec_lien": 1.5,
+    "avec_separateurs": 13.6,
+    "anglais": 1.5,
+    "repete_le_prenom": 4.5,
+    "phrase_courte_sans_emoji": 19.7,
+    "longueur_mediane_non_vide": 39,
+    "n": 66
+   },
+   "profils_lus": 147,
+   "profils_actifs_3_videos_plus": 66
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 6.8,
+    "chiffres_fin_3": 74.3,
+    "chiffres_fin_4": 13.5,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 5.4,
+    "annee_4": 10.8,
+    "annee_2": 6.8,
+    "point": 67.6,
+    "tiret_bas": 23.0,
+    "deux_separateurs_ou_plus": 1.4,
+    "sans_separateur": 9.5,
+    "finit_par_tiret_bas": 4.1,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 4.1,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 1.4,
+    "commence_par_prenom_connu": 93.2,
+    "contient_nom_famille_connu": 10.8,
+    "longueur_moyenne": 15.8,
+    "formes_top": [
+     [
+      "w.wn3",
+      51.4
+     ],
+     [
+      "w_wn3",
+      10.8
+     ],
+     [
+      "w.wn4",
+      6.8
+     ],
+     [
+      "wn3",
+      5.4
+     ],
+     [
+      "wn4",
+      4.1
+     ],
+     [
+      "w_wn2",
+      4.1
+     ],
+     [
+      "wn3_",
+      4.1
+     ],
+     [
+      "wn3.w",
+      2.7
+     ],
+     [
+      "w_wn4",
+      2.7
+     ],
+     [
+      "w.wn2",
+      2.7
+     ],
+     [
+      "wn3_w",
+      1.4
+     ],
+     [
+      "w.w.wn3",
+      1.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 18.9,
+    "n": 74
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 91.9,
+    "n": 74
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 59.5,
+    "plusieurs_lignes": 18.9,
+    "avec_age": 51.4,
+    "avec_annee_naissance": 21.6,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 25.7,
+    "anglais": 0.0,
+    "repete_le_prenom": 56.8,
+    "phrase_courte_sans_emoji": 40.5,
+    "longueur_mediane_non_vide": 13,
+    "n": 74
+   }
+  }
+ },
+ {
+  "langue": "tr",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 40.8,
+    "chiffres_fin_1": 11.3,
+    "chiffres_fin_2": 16.0,
+    "chiffres_fin_3": 10.1,
+    "chiffres_fin_4": 5.5,
+    "chiffres_fin_5plus": 9.9,
+    "chiffres_au_milieu": 8.7,
+    "point": 16.3,
+    "tiret_bas": 19.3,
+    "deux_separateurs_ou_plus": 6.2,
+    "sans_separateur": 66.9,
+    "finit_par_tiret_bas": 4.2,
+    "user_par_defaut": 5.2,
+    "lettre_doublee_fin": 17.5,
+    "suffixe_x_xo": 0.7,
+    "prefixe_its_im_the": 0.5,
+    "commence_par_prenom_connu": 13.8,
+    "contient_nom_famille_connu": 5.4,
+    "annee_4": 0.3,
+    "annee_2": 6.4,
+    "longueur_moyenne": 11.2,
+    "formes_top": [
+     [
+      "w",
+      27.9
+     ],
+     [
+      "wn2",
+      7.9
+     ],
+     [
+      "wn1",
+      5.9
+     ],
+     [
+      "wn3",
+      5.9
+     ],
+     [
+      "w.w",
+      4.9
+     ],
+     [
+      "w_w",
+      3.7
+     ],
+     [
+      "wn4",
+      3.7
+     ],
+     [
+      "wn1w",
+      2.4
+     ],
+     [
+      "wn13",
+      2.4
+     ],
+     [
+      "w.wn1",
+      2.0
+     ],
+     [
+      "wn5",
+      2.0
+     ],
+     [
+      "w_wn2",
+      2.0
+     ]
+    ],
+    "formes_distinctes_pour_100": 18.5,
+    "n": 595
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 53.6,
+    "chiffres_fin_1": 8.9,
+    "chiffres_fin_2": 12.5,
+    "chiffres_fin_3": 7.1,
+    "chiffres_fin_4": 3.6,
+    "chiffres_fin_5plus": 8.9,
+    "chiffres_au_milieu": 5.4,
+    "point": 17.9,
+    "tiret_bas": 19.6,
+    "deux_separateurs_ou_plus": 3.6,
+    "sans_separateur": 62.5,
+    "finit_par_tiret_bas": 1.8,
+    "user_par_defaut": 1.8,
+    "lettre_doublee_fin": 19.6,
+    "suffixe_x_xo": 3.6,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 7.1,
+    "contient_nom_famille_connu": 8.9,
+    "annee_4": 0.0,
+    "annee_2": 3.6,
+    "longueur_moyenne": 11.0,
+    "formes_top": [
+     [
+      "w",
+      33.9
+     ],
+     [
+      "w.w",
+      10.7
+     ],
+     [
+      "wn2",
+      7.1
+     ],
+     [
+      "wn3",
+      5.4
+     ],
+     [
+      "wn5",
+      5.4
+     ],
+     [
+      "w_w",
+      5.4
+     ],
+     [
+      "wn1",
+      3.6
+     ],
+     [
+      "wn1w",
+      3.6
+     ],
+     [
+      "w_wn4",
+      3.6
+     ],
+     [
+      "w_n1",
+      3.6
+     ],
+     [
+      "wn6",
+      1.8
+     ],
+     [
+      "w.w.w",
+      1.8
+     ]
+    ],
+    "formes_distinctes_pour_100": 35.7,
+    "n": 56
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 1.8,
+    "un_mot": 71.4,
+    "deux_mots": 23.2,
+    "trois_mots_plus": 3.6,
+    "tout_minuscules": 33.9,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 53.6,
+    "avec_emoji": 28.6,
+    "avec_accent": 21.4,
+    "avec_chiffre": 8.9,
+    "avec_ponctuation_deco": 19.6,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 0.0,
+    "prenom_nom_forme": 0.0,
+    "handle_commence_par_premier_mot": 30.4,
+    "n": 56
+   },
+   "bios_actifs": {
+    "vide": 33.9,
+    "emojis_seulement": 7.1,
+    "avec_emoji": 33.9,
+    "plusieurs_lignes": 19.6,
+    "avec_age": 3.6,
+    "avec_annee_naissance": 0.0,
+    "avec_drapeau_ou_lieu": 7.1,
+    "avec_reseau_ou_contact": 23.2,
+    "avec_lien": 1.8,
+    "avec_separateurs": 3.6,
+    "anglais": 5.4,
+    "repete_le_prenom": 3.6,
+    "phrase_courte_sans_emoji": 26.8,
+    "longueur_mediane_non_vide": 19,
+    "n": 56
+   },
+   "profils_lus": 150,
+   "profils_actifs_3_videos_plus": 56
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 14.3,
+    "chiffres_fin_3": 62.9,
+    "chiffres_fin_4": 14.3,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 8.6,
+    "annee_4": 5.7,
+    "annee_2": 5.7,
+    "point": 71.4,
+    "tiret_bas": 20.0,
+    "deux_separateurs_ou_plus": 11.4,
+    "sans_separateur": 17.1,
+    "finit_par_tiret_bas": 11.4,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 5.7,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 11.4,
+    "commence_par_prenom_connu": 77.1,
+    "contient_nom_famille_connu": 2.9,
+    "longueur_moyenne": 13.8,
+    "formes_top": [
+     [
+      "w.wn3",
+      45.7
+     ],
+     [
+      "w.wn2",
+      8.6
+     ],
+     [
+      "wn3",
+      8.6
+     ],
+     [
+      "wn4",
+      5.7
+     ],
+     [
+      "w.wn2_",
+      2.9
+     ],
+     [
+      "wn2",
+      2.9
+     ],
+     [
+      "wn3_w",
+      2.9
+     ],
+     [
+      "w_wn3",
+      2.9
+     ],
+     [
+      "w.w.wn4",
+      2.9
+     ],
+     [
+      "w.wn4_",
+      2.9
+     ],
+     [
+      "wn4_w",
+      2.9
+     ],
+     [
+      "w.wn4",
+      2.9
+     ]
+    ],
+    "formes_distinctes_pour_100": 42.9,
+    "n": 35
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 97.1,
+    "prenom_nom_forme": 97.1,
+    "handle_commence_par_premier_mot": 77.1,
+    "n": 35
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 51.4,
+    "plusieurs_lignes": 28.6,
+    "avec_age": 57.1,
+    "avec_annee_naissance": 11.4,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 22.9,
+    "anglais": 0.0,
+    "repete_le_prenom": 48.6,
+    "phrase_courte_sans_emoji": 45.7,
+    "longueur_mediane_non_vide": 21,
+    "n": 35
+   }
+  }
+ },
+ {
+  "langue": "el",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 53.4,
+    "chiffres_fin_1": 10.4,
+    "chiffres_fin_2": 9.9,
+    "chiffres_fin_3": 4.5,
+    "chiffres_fin_4": 5.7,
+    "chiffres_fin_5plus": 10.4,
+    "chiffres_au_milieu": 7.6,
+    "point": 18.8,
+    "tiret_bas": 28.2,
+    "deux_separateurs_ou_plus": 14.3,
+    "sans_separateur": 59.8,
+    "finit_par_tiret_bas": 9.1,
+    "user_par_defaut": 6.7,
+    "lettre_doublee_fin": 9.9,
+    "suffixe_x_xo": 0.5,
+    "prefixe_its_im_the": 1.8,
+    "commence_par_prenom_connu": 26.7,
+    "contient_nom_famille_connu": 3.9,
+    "annee_4": 1.3,
+    "annee_2": 4.0,
+    "longueur_moyenne": 12.2,
+    "formes_top": [
+     [
+      "w",
+      26.6
+     ],
+     [
+      "w_w",
+      7.4
+     ],
+     [
+      "w.w",
+      6.9
+     ],
+     [
+      "wn1",
+      6.9
+     ],
+     [
+      "wn2",
+      5.2
+     ],
+     [
+      "wn13",
+      4.7
+     ],
+     [
+      "wn3",
+      3.7
+     ],
+     [
+      "wn4",
+      2.7
+     ],
+     [
+      "wn5",
+      2.2
+     ],
+     [
+      "w_wn2",
+      2.0
+     ],
+     [
+      "w_",
+      1.8
+     ],
+     [
+      "w_w_w",
+      1.3
+     ]
+    ],
+    "formes_distinctes_pour_100": 21.0,
+    "n": 595
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 62.7,
+    "chiffres_fin_1": 7.5,
+    "chiffres_fin_2": 10.4,
+    "chiffres_fin_3": 4.5,
+    "chiffres_fin_4": 1.5,
+    "chiffres_fin_5plus": 7.5,
+    "chiffres_au_milieu": 6.0,
+    "annee_4": 0.0,
+    "annee_2": 4.5,
+    "point": 20.9,
+    "tiret_bas": 26.9,
+    "deux_separateurs_ou_plus": 13.4,
+    "sans_separateur": 59.7,
+    "finit_par_tiret_bas": 11.9,
+    "user_par_defaut": 4.5,
+    "lettre_doublee_fin": 13.4,
+    "suffixe_x_xo": 3.0,
+    "prefixe_its_im_the": 6.0,
+    "commence_par_prenom_connu": 32.8,
+    "contient_nom_famille_connu": 1.5,
+    "longueur_moyenne": 12.8,
+    "formes_top": [
+     [
+      "w",
+      32.8
+     ],
+     [
+      "w_w",
+      10.4
+     ],
+     [
+      "w.w",
+      6.0
+     ],
+     [
+      "wn2",
+      6.0
+     ],
+     [
+      "wn1",
+      4.5
+     ],
+     [
+      "w_",
+      4.5
+     ],
+     [
+      "wn3",
+      4.5
+     ],
+     [
+      "wn13",
+      4.5
+     ],
+     [
+      "wn5",
+      3.0
+     ],
+     [
+      "wn1wn1wn2w",
+      1.5
+     ],
+     [
+      "w.w.wn1",
+      1.5
+     ],
+     [
+      "w.wn2",
+      1.5
+     ]
+    ],
+    "formes_distinctes_pour_100": 37.3,
+    "n": 67
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 20.9,
+    "un_mot": 62.7,
+    "deux_mots": 26.9,
+    "trois_mots_plus": 7.5,
+    "tout_minuscules": 25.4,
+    "tout_majuscules": 3.0,
+    "mots_capitalises": 52.2,
+    "avec_emoji": 17.9,
+    "avec_accent": 14.9,
+    "avec_chiffre": 13.4,
+    "avec_ponctuation_deco": 9.0,
+    "ecriture_non_latine": 14.9,
+    "premier_mot_prenom_connu": 14.9,
+    "prenom_nom_forme": 4.5,
+    "handle_commence_par_premier_mot": 55.2,
+    "n": 67
+   },
+   "bios_actifs": {
+    "vide": 44.8,
+    "emojis_seulement": 4.5,
+    "avec_emoji": 29.9,
+    "plusieurs_lignes": 22.4,
+    "avec_age": 1.5,
+    "avec_annee_naissance": 0.0,
+    "avec_drapeau_ou_lieu": 10.4,
+    "avec_reseau_ou_contact": 14.9,
+    "avec_lien": 3.0,
+    "avec_separateurs": 6.0,
+    "anglais": 13.4,
+    "repete_le_prenom": 3.0,
+    "phrase_courte_sans_emoji": 17.9,
+    "longueur_mediane_non_vide": 34,
+    "n": 67
+   },
+   "profils_lus": 147,
+   "profils_actifs_3_videos_plus": 67
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 2.4,
+    "chiffres_fin_1": 4.8,
+    "chiffres_fin_2": 9.5,
+    "chiffres_fin_3": 66.7,
+    "chiffres_fin_4": 14.3,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 2.4,
+    "annee_4": 14.3,
+    "annee_2": 4.8,
+    "point": 73.8,
+    "tiret_bas": 16.7,
+    "deux_separateurs_ou_plus": 0.0,
+    "sans_separateur": 9.5,
+    "finit_par_tiret_bas": 0.0,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 2.4,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 2.4,
+    "commence_par_prenom_connu": 83.3,
+    "contient_nom_famille_connu": 11.9,
+    "longueur_moyenne": 16.9,
+    "formes_top": [
+     [
+      "w.wn3",
+      54.8
+     ],
+     [
+      "w_wn3",
+      7.1
+     ],
+     [
+      "w.wn1",
+      4.8
+     ],
+     [
+      "w.wn2",
+      4.8
+     ],
+     [
+      "w_wn4",
+      4.8
+     ],
+     [
+      "w_wn2",
+      4.8
+     ],
+     [
+      "w.wn4",
+      4.8
+     ],
+     [
+      "wn4",
+      4.8
+     ],
+     [
+      "wn3",
+      4.8
+     ],
+     [
+      "wn2.w",
+      2.4
+     ],
+     [
+      "w.w",
+      2.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 26.2,
+    "n": 42
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 83.3,
+    "n": 42
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 61.9,
+    "plusieurs_lignes": 23.8,
+    "avec_age": 59.5,
+    "avec_annee_naissance": 11.9,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 31.0,
+    "anglais": 0.0,
+    "repete_le_prenom": 64.3,
+    "phrase_courte_sans_emoji": 35.7,
+    "longueur_mediane_non_vide": 15,
+    "n": 42
+   }
+  }
+ },
+ {
+  "langue": "ro",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 43.6,
+    "chiffres_fin_1": 14.1,
+    "chiffres_fin_2": 14.7,
+    "chiffres_fin_3": 9.7,
+    "chiffres_fin_4": 7.3,
+    "chiffres_fin_5plus": 6.6,
+    "chiffres_au_milieu": 5.5,
+    "point": 24.7,
+    "tiret_bas": 16.4,
+    "deux_separateurs_ou_plus": 8.5,
+    "sans_separateur": 61.7,
+    "finit_par_tiret_bas": 2.7,
+    "user_par_defaut": 2.0,
+    "lettre_doublee_fin": 3.9,
+    "suffixe_x_xo": 0.9,
+    "prefixe_its_im_the": 1.0,
+    "commence_par_prenom_connu": 36.3,
+    "contient_nom_famille_connu": 7.5,
+    "annee_4": 0.3,
+    "annee_2": 5.1,
+    "longueur_moyenne": 12.6,
+    "formes_top": [
+     [
+      "w",
+      22.5
+     ],
+     [
+      "w.w",
+      9.5
+     ],
+     [
+      "wn2",
+      9.2
+     ],
+     [
+      "wn1",
+      8.9
+     ],
+     [
+      "wn3",
+      6.0
+     ],
+     [
+      "wn4",
+      5.8
+     ],
+     [
+      "w_w",
+      5.5
+     ],
+     [
+      "w.wn1",
+      3.2
+     ],
+     [
+      "wn5",
+      2.4
+     ],
+     [
+      "w.wn2",
+      2.0
+     ],
+     [
+      "wn6",
+      1.7
+     ],
+     [
+      "wn13",
+      1.7
+     ]
+    ],
+    "formes_distinctes_pour_100": 15.7,
+    "n": 587
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 47.1,
+    "chiffres_fin_1": 11.8,
+    "chiffres_fin_2": 17.6,
+    "chiffres_fin_3": 9.4,
+    "chiffres_fin_4": 7.1,
+    "chiffres_fin_5plus": 3.5,
+    "chiffres_au_milieu": 3.5,
+    "point": 25.9,
+    "tiret_bas": 18.8,
+    "deux_separateurs_ou_plus": 5.9,
+    "sans_separateur": 57.6,
+    "finit_par_tiret_bas": 3.5,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 1.2,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 42.4,
+    "contient_nom_famille_connu": 9.4,
+    "annee_4": 0.0,
+    "annee_2": 7.1,
+    "longueur_moyenne": 13.0,
+    "formes_top": [
+     [
+      "w",
+      24.7
+     ],
+     [
+      "w.w",
+      11.8
+     ],
+     [
+      "wn2",
+      9.4
+     ],
+     [
+      "wn1",
+      9.4
+     ],
+     [
+      "w_w",
+      4.7
+     ],
+     [
+      "wn4",
+      4.7
+     ],
+     [
+      "wn3",
+      3.5
+     ],
+     [
+      "w_wn2",
+      2.4
+     ],
+     [
+      "w.n3",
+      2.4
+     ],
+     [
+      "w.wn2",
+      2.4
+     ],
+     [
+      "w.wn3",
+      2.4
+     ],
+     [
+      "wn6",
+      2.4
+     ]
+    ],
+    "formes_distinctes_pour_100": 34.1,
+    "n": 85
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 24.7,
+    "un_mot": 49.4,
+    "deux_mots": 37.6,
+    "trois_mots_plus": 11.8,
+    "tout_minuscules": 18.8,
+    "tout_majuscules": 5.9,
+    "mots_capitalises": 62.4,
+    "avec_emoji": 14.1,
+    "avec_accent": 12.9,
+    "avec_chiffre": 9.4,
+    "avec_ponctuation_deco": 12.9,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 29.4,
+    "prenom_nom_forme": 15.3,
+    "handle_commence_par_premier_mot": 67.1,
+    "n": 85
+   },
+   "bios_actifs": {
+    "vide": 54.1,
+    "emojis_seulement": 2.4,
+    "avec_emoji": 22.4,
+    "plusieurs_lignes": 20.0,
+    "avec_age": 4.7,
+    "avec_annee_naissance": 0.0,
+    "avec_drapeau_ou_lieu": 8.2,
+    "avec_reseau_ou_contact": 11.8,
+    "avec_lien": 3.5,
+    "avec_separateurs": 9.4,
+    "anglais": 3.5,
+    "repete_le_prenom": 5.9,
+    "phrase_courte_sans_emoji": 12.9,
+    "longueur_mediane_non_vide": 47,
+    "n": 85
+   },
+   "profils_lus": 146,
+   "profils_actifs_3_videos_plus": 85
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 2.2,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 8.9,
+    "chiffres_fin_3": 75.6,
+    "chiffres_fin_4": 11.1,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 2.2,
+    "annee_4": 11.1,
+    "annee_2": 4.4,
+    "point": 68.9,
+    "tiret_bas": 20.0,
+    "deux_separateurs_ou_plus": 2.2,
+    "sans_separateur": 13.3,
+    "finit_par_tiret_bas": 4.4,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 6.7,
+    "suffixe_x_xo": 2.2,
+    "prefixe_its_im_the": 4.4,
+    "commence_par_prenom_connu": 91.1,
+    "contient_nom_famille_connu": 15.6,
+    "longueur_moyenne": 15.9,
+    "formes_top": [
+     [
+      "w.wn3",
+      55.6
+     ],
+     [
+      "wn3",
+      13.3
+     ],
+     [
+      "w_wn4",
+      6.7
+     ],
+     [
+      "w_wn3",
+      6.7
+     ],
+     [
+      "w.wn2",
+      4.4
+     ],
+     [
+      "wn3.w",
+      2.2
+     ],
+     [
+      "w.wn4",
+      2.2
+     ],
+     [
+      "wn2_",
+      2.2
+     ],
+     [
+      "w.wn4_",
+      2.2
+     ],
+     [
+      "w.w",
+      2.2
+     ],
+     [
+      "w_wn2",
+      2.2
+     ]
+    ],
+    "formes_distinctes_pour_100": 24.4,
+    "n": 45
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 88.9,
+    "n": 45
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 51.1,
+    "plusieurs_lignes": 20.0,
+    "avec_age": 48.9,
+    "avec_annee_naissance": 17.8,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 31.1,
+    "anglais": 0.0,
+    "repete_le_prenom": 51.1,
+    "phrase_courte_sans_emoji": 48.9,
+    "longueur_mediane_non_vide": 19,
+    "n": 45
+   }
+  }
+ },
+ {
+  "langue": "de",
+  "reel": {
+   "handles": {
+    "sans_chiffre": 51.3,
+    "chiffres_fin_1": 10.4,
+    "chiffres_fin_2": 10.9,
+    "chiffres_fin_3": 7.5,
+    "chiffres_fin_4": 6.9,
+    "chiffres_fin_5plus": 6.5,
+    "chiffres_au_milieu": 9.9,
+    "annee_4": 0.3,
+    "annee_2": 3.5,
+    "point": 27.8,
+    "tiret_bas": 24.2,
+    "deux_separateurs_ou_plus": 11.4,
+    "sans_separateur": 52.3,
+    "finit_par_tiret_bas": 4.0,
+    "user_par_defaut": 2.2,
+    "lettre_doublee_fin": 11.7,
+    "suffixe_x_xo": 3.2,
+    "prefixe_its_im_the": 1.7,
+    "commence_par_prenom_connu": 24.9,
+    "contient_nom_famille_connu": 2.5,
+    "longueur_moyenne": 11.1,
+    "formes_top": [
+     [
+      "w",
+      24.7
+     ],
+     [
+      "w.w",
+      11.7
+     ],
+     [
+      "w_w",
+      7.2
+     ],
+     [
+      "wn2",
+      4.7
+     ],
+     [
+      "wn4",
+      3.7
+     ],
+     [
+      "wn1",
+      3.7
+     ],
+     [
+      "wn3",
+      3.5
+     ],
+     [
+      "wn5",
+      2.3
+     ],
+     [
+      "wn1w",
+      2.2
+     ],
+     [
+      "w_wn2",
+      1.8
+     ],
+     [
+      "w.wn1",
+      1.5
+     ],
+     [
+      "w.wn2",
+      1.3
+     ]
+    ],
+    "formes_distinctes_pour_100": 21.2,
+    "n": 598
+   },
+   "handles_profils_actifs": {
+    "sans_chiffre": 70.8,
+    "chiffres_fin_1": 9.2,
+    "chiffres_fin_2": 4.6,
+    "chiffres_fin_3": 1.5,
+    "chiffres_fin_4": 4.6,
+    "chiffres_fin_5plus": 1.5,
+    "chiffres_au_milieu": 7.7,
+    "point": 35.4,
+    "tiret_bas": 32.3,
+    "deux_separateurs_ou_plus": 10.8,
+    "sans_separateur": 41.5,
+    "finit_par_tiret_bas": 3.1,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 15.4,
+    "suffixe_x_xo": 4.6,
+    "prefixe_its_im_the": 0.0,
+    "commence_par_prenom_connu": 27.7,
+    "contient_nom_famille_connu": 3.1,
+    "annee_4": 1.5,
+    "annee_2": 0.0,
+    "longueur_moyenne": 11.9,
+    "formes_top": [
+     [
+      "w",
+      29.2
+     ],
+     [
+      "w.w",
+      20.0
+     ],
+     [
+      "w_w",
+      13.8
+     ],
+     [
+      "wn1",
+      3.1
+     ],
+     [
+      "w_wn1",
+      3.1
+     ],
+     [
+      "w_wn2",
+      3.1
+     ],
+     [
+      "wn4",
+      3.1
+     ],
+     [
+      "wn1w",
+      3.1
+     ],
+     [
+      "w.__....w.._w",
+      1.5
+     ],
+     [
+      "w.n1",
+      1.5
+     ],
+     [
+      "w.wn4",
+      1.5
+     ],
+     [
+      "w.w_",
+      1.5
+     ]
+    ],
+    "formes_distinctes_pour_100": 33.8,
+    "n": 65
+   },
+   "noms_affiches_actifs": {
+    "vide": 0.0,
+    "egal_au_handle": 16.9,
+    "un_mot": 67.7,
+    "deux_mots": 13.8,
+    "trois_mots_plus": 10.8,
+    "tout_minuscules": 36.9,
+    "tout_majuscules": 3.1,
+    "mots_capitalises": 41.5,
+    "avec_emoji": 36.9,
+    "avec_accent": 10.8,
+    "avec_chiffre": 7.7,
+    "avec_ponctuation_deco": 20.0,
+    "ecriture_non_latine": 1.5,
+    "premier_mot_prenom_connu": 15.4,
+    "prenom_nom_forme": 0.0,
+    "handle_commence_par_premier_mot": 40.0,
+    "n": 65
+   },
+   "bios_actifs": {
+    "vide": 10.8,
+    "emojis_seulement": 9.2,
+    "avec_emoji": 63.1,
+    "plusieurs_lignes": 44.6,
+    "avec_age": 15.4,
+    "avec_annee_naissance": 3.1,
+    "avec_drapeau_ou_lieu": 10.8,
+    "avec_reseau_ou_contact": 21.5,
+    "avec_lien": 10.8,
+    "avec_separateurs": 13.8,
+    "anglais": 13.8,
+    "repete_le_prenom": 13.8,
+    "phrase_courte_sans_emoji": 16.9,
+    "longueur_mediane_non_vide": 41,
+    "n": 65
+   },
+   "profils_lus": 147,
+   "profils_actifs_3_videos_plus": 65
+  },
+  "nous": {
+   "handles": {
+    "sans_chiffre": 0.0,
+    "chiffres_fin_1": 0.0,
+    "chiffres_fin_2": 5.7,
+    "chiffres_fin_3": 71.4,
+    "chiffres_fin_4": 17.1,
+    "chiffres_fin_5plus": 0.0,
+    "chiffres_au_milieu": 5.7,
+    "annee_4": 14.3,
+    "annee_2": 2.9,
+    "point": 60.0,
+    "tiret_bas": 14.3,
+    "deux_separateurs_ou_plus": 5.7,
+    "sans_separateur": 25.7,
+    "finit_par_tiret_bas": 2.9,
+    "user_par_defaut": 0.0,
+    "lettre_doublee_fin": 8.6,
+    "suffixe_x_xo": 0.0,
+    "prefixe_its_im_the": 5.7,
+    "commence_par_prenom_connu": 85.7,
+    "contient_nom_famille_connu": 14.3,
+    "longueur_moyenne": 14.4,
+    "formes_top": [
+     [
+      "w.wn3",
+      54.3
+     ],
+     [
+      "wn3",
+      14.3
+     ],
+     [
+      "wn4",
+      8.6
+     ],
+     [
+      "w_wn4",
+      5.7
+     ],
+     [
+      "wn4_",
+      2.9
+     ],
+     [
+      "w.w.wn3",
+      2.9
+     ],
+     [
+      "wn2",
+      2.9
+     ],
+     [
+      "wn3_w",
+      2.9
+     ],
+     [
+      "wn4_w",
+      2.9
+     ],
+     [
+      "w.w.wn2",
+      2.9
+     ]
+    ],
+    "formes_distinctes_pour_100": 28.6,
+    "n": 35
+   },
+   "noms_affiches": {
+    "vide": 0.0,
+    "egal_au_handle": 0.0,
+    "un_mot": 0.0,
+    "deux_mots": 100.0,
+    "trois_mots_plus": 0.0,
+    "tout_minuscules": 0.0,
+    "tout_majuscules": 0.0,
+    "mots_capitalises": 100.0,
+    "avec_emoji": 0.0,
+    "avec_accent": 0.0,
+    "avec_chiffre": 0.0,
+    "avec_ponctuation_deco": 0.0,
+    "ecriture_non_latine": 0.0,
+    "premier_mot_prenom_connu": 100.0,
+    "prenom_nom_forme": 100.0,
+    "handle_commence_par_premier_mot": 85.7,
+    "n": 35
+   },
+   "bios": {
+    "vide": 0.0,
+    "emojis_seulement": 0.0,
+    "avec_emoji": 60.0,
+    "plusieurs_lignes": 17.1,
+    "avec_age": 54.3,
+    "avec_annee_naissance": 20.0,
+    "avec_drapeau_ou_lieu": 0.0,
+    "avec_reseau_ou_contact": 0.0,
+    "avec_lien": 0.0,
+    "avec_separateurs": 25.7,
+    "anglais": 0.0,
+    "repete_le_prenom": 60.0,
+    "phrase_courte_sans_emoji": 40.0,
+    "longueur_mediane_non_vide": 11,
+    "n": 35
+   }
+  }
+ }
+]

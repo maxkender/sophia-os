@@ -1,11 +1,14 @@
 -- 1020 : fusionner deux podz (demande du 8/12 : « merge deux podz », pas seulement déplacer leurs comptes).
 --
 -- ✅ Appliquée le 8/12 vers 21:40 UTC (MCP), après un essai annulé (noah dans alpha_male, fusion puis
--- annulation : tout revenu à l'identique). Fusions faites le même soir (podz_fusions 1 à 7) : inkform et
--- patricia dans fitgirl, ivy dans coolgirl, psychlab dans msclzz, raretheory dans polytay, mariadiana dans
--- art_analyse, noah dans alpha_male. noah → alpha_male ANNULÉE à 21:44 (podz_fusion_annuler(1)) : alpha_male
--- est un label d'import de 212 comptes, pas un label 100 % podz, ça n'avait pas de sens ; mariadiana →
--- art_analyse est le même cas, en attente de la décision de l'utilisateur.
+-- annulation : tout revenu à l'identique). Sept fusions faites ensuite (podz_fusions 1 à 7) puis TOUTES
+-- ANNULÉES entre 21:44 et 21:48 (podz_fusion_annuler) : l'utilisateur ne voulait qu'une PROPOSITION de
+-- fusions, pas qu'on les fasse. Chaque podz est revenu sur son label avec ses comptes, ses contenus, ses
+-- familles et ses applications ; aucune fusion en cours. Ne rien fusionner sans son accord explicite, paire
+-- par paire. Leçons pour une proposition : une cible est un label 100 % podz du même genre (pas un label
+-- d'import comme alpha_male ou art_analyse), et un podz à l'arrêt (polytay le 8/12) n'en est pas une.
+-- Les fonctions et le journal restent ; aucun label n'ayant deux podz actifs, labels_remakes rend la même
+-- chose qu'en 1017.
 --
 -- LE BESOIN. Sept podz étaient « à agir » le 8/12 (1017) : plus assez de remakes ni de gagnants. Plutôt
 -- qu'un nouveau compte modèle pour chacun, on les fusionne dans un podz de la même appli et de la même niche

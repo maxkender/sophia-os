@@ -498,6 +498,12 @@ publique se lit comme une capture : ses pseudos passent par les mêmes étapes.
 
 ## Ce qui a été mesuré
 
+- **Les images des slides passent par Apify** (08/12) : le réseau de ta session refuse les hôtes tiktokcdn. `profils`
+  demande à Apify de garder les images des slideshows et les couvertures (`downloadLink` sur api.apify.com, sans
+  surcoût : ≈ 0,03 $ le compte à 12 posts) et `planche` les lit là, en prenant d'abord les posts relevés par `profils`.
+  Une planche blanche veut dire que le compte n'a pas été relevé par `profils` : relève-le, puis refais la planche.
+  Aucune carte sans avoir lu ses slides.
+
 - **Coût** : la recherche (deepmine~tiktok-video-search depuis le 08/12)
   coûte 0,00025 $ par résultat : 8 mots-clés à 20 résultats, 0,04 $. Le relevé
   des profils (clockworks) coûte 0,0031 $ par post : 10 comptes à 12 posts,

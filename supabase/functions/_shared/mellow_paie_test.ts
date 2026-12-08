@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 import {
-  controleSolde, corpsTache, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, type PosteurMellow,
+  controleSolde, corpsTache, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, type PosteurMellow,
   SOURCE_DEJA_PAYEE, sourceDejaPayee, trierLignes,
 } from "./mellow_paie.ts";
 
@@ -13,6 +13,20 @@ Deno.test("corpsTache : 3 attributs, prix, devise, échéance à 7 jours", () =>
   assertEquals(c.workerCurrency, "USD");
   assertEquals(c.workerId, 42);
   assertEquals(c.deadline, "2026-12-14 08:00:00");
+});
+
+Deno.test("corpsTache : que des signes acceptés par Mellow (08/12, HTTP 422 sur « — »)", () => {
+  const permis = /^[\p{L}\p{N}\s\-,.:;()_"№%#@^«»]*$/u;
+  const c = corpsTache(
+    { id: "x", poster_id: "p", cle: "semaine:2026-11-30:104b31f3-25d7-4b9b", montant: 10, devise: "USD", tache_uuid: null, statut: "a_creer" },
+    42, 3086, new Date("2026-12-07T08:00:00Z"));
+  assertEquals(c.title, "Vik Studios - semaine:2026-11-30:104b31f3-25d7-4b9b");
+  for (const v of [c.title, c.description, ...c.attributes.map((a) => a.value)]) assertEquals(permis.test(v), true, v);
+  const b = corpsTache(
+    { id: "y", poster_id: "p", cle: "bonus:1", montant: 5, devise: "USD", tache_uuid: null, statut: "a_creer", libelle: "Week 30/11 – 06/12 ($14) & bonus!" },
+    42, 3086);
+  assertEquals(permis.test(b.title), true, b.title);
+  assertEquals(texteMellow("Week 30/11 – 06/12 ($14) & bonus!"), "Week 30-11 - 06-12 (14) bonus");
 });
 
 // ---- 03/12 : la source relue juste avant de payer (jamais deux paiements) ----

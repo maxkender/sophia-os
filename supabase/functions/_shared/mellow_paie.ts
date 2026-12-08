@@ -261,16 +261,29 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
   return null;
 }
 
+/**
+ * 08/12 : Mellow refuse un texte de tâche avec un autre signe que lettres, chiffres, espaces et
+ * « - , . : ; ( ) _ " № % # @ ^ « » » (HTTP 422 sur tout le 1er lot : le tiret long « — » du titre).
+ * Tirets longs, barres et apostrophes deviennent « - » ; tout autre signe est retiré.
+ */
+export function texteMellow(s: string): string {
+  return s
+    .replace(/[\u2010-\u2015\u2212/\\|'’‘`]/g, "-")
+    .replace(/[^\p{L}\p{N}\s\-,.:;()_"№%#@^«»]/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function corpsTache(l: LigneTache, workerId: number, serviceId: number, maintenant = new Date()) {
   const echeance = new Date(maintenant.getTime() + 7 * 86400_000).toISOString().slice(0, 19).replace("T", " ");
-  const titre = l.libelle?.trim() || `Vik Studios — ${l.cle}`;
+  const titre = texteMellow(l.libelle?.trim() || `Vik Studios - ${l.cle}`) || "Vik Studios";
   return {
     title: titre.slice(0, 120),
-    description: `TikTok content posting for Vik Studios (${l.cle}).`,
+    description: texteMellow(`TikTok content posting for Vik Studios (${l.cle}).`),
     categoryId: serviceId,
     attributes: [
       { id: ATTRIBUTS.quantite, value: "1 week" },
-      { id: ATTRIBUTS.periode, value: l.cle },
+      { id: ATTRIBUTS.periode, value: texteMellow(l.cle) },
       { id: ATTRIBUTS.nom, value: "TikTok content posting" },
     ],
     workerId,

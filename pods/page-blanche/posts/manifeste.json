@@ -10261,6 +10261,32 @@
     "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
    },
    "statut": "nouveau"
+  },
+  {
+   "post_id": "var-erreurs20-1",
+   "url": "https://www.tiktok.com/@amayareading/video/7714413030242553110?variante=var-erreurs20-1",
+   "publie_le": null,
+   "vues": null,
+   "slides": 5,
+   "legende": "#vingtaine #veritedure #conseilsdevie",
+   "musique": {
+    "titre": "Safe In Your Skin",
+    "auteur": "Title Fight",
+    "original": false,
+    "id": "6930727292118009857",
+    "url_tiktok": "https://www.tiktok.com/music/x-6930727292118009857"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7714413030242553110_1",
+    "2": "7714413030242553110_3",
+    "3": "7714413030242553110_4",
+    "4": "7714413030242553110_2",
+    "5": "7714413030242553110_5"
+   },
+   "notes": "declinaison G1 de 7714413030242553110, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "4db7f7e6-06db-4eaa-a2b2-46fe2b229117"
   }
  ]
 }

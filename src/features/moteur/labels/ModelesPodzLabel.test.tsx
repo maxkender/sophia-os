@@ -32,6 +32,10 @@ let releves: ReleveModele[] = [];
 async function podzModele(_pod: string, compte: string, action: "ajouter" | "retirer"): Promise<string[]> {
   const h = compte.trim().replace(/^https?:\/\/(www\.)?tiktok\.com\//, "").replace(/^@+/, "").split(/[/?]/)[0]!.toLowerCase();
   if (!/^[a-z0-9._]{2,24}$/.test(h)) throw new Error(`compte TikTok invalide : « ${compte} »`);
+  // 1022 : un compte modèle d'un autre podz actif est refusé.
+  if (action === "ajouter" && h === "fraserparkinson0" && !modeles.includes(h)) {
+    throw new Error("@fraserparkinson0 est déjà référencé dans le podz « Originaux adhd (Artura) » (originaux_adhd) : retire-le de ce podz d'abord.");
+  }
   if (action === "retirer") {
     modeles = modeles.filter((x) => x !== h);
   } else if (!modeles.includes(h)) {
@@ -106,6 +110,18 @@ describe("Comptes modèles du podz sur la page d'un label (1020)", () => {
     fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
     expect(await screen.findByRole("alert")).toHaveTextContent("compte TikTok invalide : « pas un compte ! »");
     expect(champ).toHaveValue("pas un compte !");
+  });
+
+  it("1022 : un compte déjà modèle d'un autre podz est refusé, la page dit lequel ; aucun relevé n'est lancé", async () => {
+    rendre();
+    const champ = screen.getByLabelText("Compte modèle à ajouter à Page blanche");
+    fireEvent.change(champ, { target: { value: "https://www.tiktok.com/@fraserparkinson0" } });
+    fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent(
+      "@fraserparkinson0 est déjà référencé dans le podz « Originaux adhd (Artura) » (originaux_adhd) : retire-le de ce podz d'abord.",
+    );
+    expect(document.querySelector('[data-modele="fraserparkinson0"]')).toBeNull();
+    expect(api.lancerRelevesModeles).not.toHaveBeenCalled();
   });
 
   it("✕ retire un compte après confirmation, sans lancer de relevé", async () => {

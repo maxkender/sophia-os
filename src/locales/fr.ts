@@ -4477,7 +4477,7 @@ export const fr = {
       modeleDeja: "@{{handle}} est déjà un compte modèle de ce podz.",
       modeleRetirer: "Retirer @{{handle}} de {{podz}}",
       modeleRetirerConfirmer: "Retirer @{{handle}} de {{podz}} ? Ses posts ne compteront plus pour ce podz.",
-      modelesAide: "Les comptes TikTok dont le podz refait les posts qui ont marché. Un compte ajouté est relevé en entier tout de suite ; ses posts qui ont marché entrent dans les remakes à faire.",
+      modelesAide: "Les comptes TikTok dont le podz refait les posts qui ont marché. Un compte ajouté est relevé en entier tout de suite ; ses posts qui ont marché entrent dans les remakes à faire. Un compte déjà modèle d’un autre podz actif est refusé.",
       podzMiniature: "Slide du podz : {{titre}}",
       podzSansTitre: "sans titre",
       podzOuvrir: "Ouvrir le slideshow : {{titre}}",

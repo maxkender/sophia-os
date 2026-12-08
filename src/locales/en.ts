@@ -4353,9 +4353,8 @@ export const en = {
           "Pick the app this label serves. One label, one app: another one can be ticked later on its row, but that is rare.",
         creerPour: "Create for {{app}}",
         fermer: "Close",
-        identite: "Accounts of this label: {{genre}}, @ and bio on the “{{theme}}” theme (e.g. @{{exemple}}).",
-        identiteVariee:
-          "Accounts of this label: {{genre}}, @s that all differ (first name, surname, initials, everyday words; a “{{theme}}” word less than one time in five), always with a number. E.g. {{exemples}}.",
+        identite:
+          "Accounts of this label: {{genre}}, @s that all differ, drawn at random (first name, nickname, surname, everyday words, syllables; a number one time in two), a bio never empty on the “{{theme}}” theme. E.g. {{exemples}}.",
         themeAttendu:
           "For {{app}}, end the name with “{{suffixe}}”: its accounts will take the “{{theme}}” identity.",
         cree: "Label “{{nom}}” created for {{app}}. Next:",

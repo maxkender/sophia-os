@@ -4363,9 +4363,8 @@ export const fr = {
           "Choisis l’application que ce label sert. Un label, une application : une autre se coche ensuite sur sa ligne, mais c’est rare.",
         creerPour: "Créer pour {{app}}",
         fermer: "Fermer",
-        identite: "Comptes de ce label : {{genre}}, @ et bio sur le thème « {{theme}} » (ex. @{{exemple}}).",
-        identiteVariee:
-          "Comptes de ce label : {{genre}}, des @ tous différents (prénom, nom, initiales, mots de tous les jours ; un mot « {{theme}} » moins d'une fois sur cinq), toujours avec un nombre. Ex. {{exemples}}.",
+        identite:
+          "Comptes de ce label : {{genre}}, des @ tous différents, tirés au hasard (prénom, surnom, nom, mots de tous les jours, syllabes ; un nombre une fois sur deux), une bio jamais vide sur le thème « {{theme}} ». Ex. {{exemples}}.",
         themeAttendu:
           "Pour {{app}}, termine le nom par « {{suffixe}} » : ses comptes prendront l'identité « {{theme}} ».",
         cree: "Label « {{nom}} » créé pour {{app}}. La suite :",

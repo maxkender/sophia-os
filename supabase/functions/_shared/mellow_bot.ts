@@ -25,6 +25,24 @@ export interface SuiviMellow {
   erreur?: string | null;
   /** Les blocages lus chez Mellow (mellow_posteurs.blocages), dont « forced_update » : un nouvel accord à accepter. */
   blocages?: unknown;
+  /** 08/12 : une carte, ou un autre moyen de retrait, déjà ajouté chez Mellow (mellow_posteurs). */
+  carte?: boolean | null;
+  moyen_paiement?: boolean | null;
+}
+
+/** 08/12 : une tâche de paie Mellow (mellow_taches) : a_creer → creee → payee. */
+export interface TacheMellow {
+  semaine: string | null;
+  montant: number | null;
+  devise?: string | null;
+  statut: string | null;
+  payee_at?: string | null;
+  source?: string | null;
+}
+
+/** 08/12 (Max) : il a déjà une carte (ou un moyen de retrait) chez Mellow : on ne lui dit plus jamais « ajoute ta carte ». */
+export function aMoyenPaiement(s: SuiviMellow | null | undefined): boolean {
+  return !!s && (s.carte === true || s.moyen_paiement === true);
 }
 
 export type EtapeMellow = "pas_invite" | "invitation" | "profil" | "verification" | "accord" | "carte" | "pret";
@@ -170,10 +188,53 @@ export function texteEtapeMellow(s: SuiviMellow | null | undefined, pays: string
   }
 }
 
-/** « Quand suis-je payé ? » pour un posteur Mellow, d'après son avancée dans Mellow. */
-export function textePaieMellow(s: SuiviMellow | null | undefined, pays: string | null = null): string {
-  if (etapeMellow(s, pays) === "pret") return TEXTES_MELLOW.paie;
-  const etape = texteEtapeMellow(s, pays);
+/**
+ * 08/12 (Max) : l'étape qui compte pour la réponse : la carte déjà là (moyen de paiement lu chez Mellow), il ne lui
+ * manque rien de notre côté, c'est la paie. L'accord à accepter (forced_update) passe toujours avant, même prêt :
+ * Mellow retient la paie tant qu'il n'est pas accepté ; le profil ou la vérification aussi.
+ */
+function etapeReponse(s: SuiviMellow | null | undefined, pays: string | null): EtapeMellow {
+  const e = etapeMellow(s, pays);
+  if (e === "pret" && accordMellowAAccepter(s?.blocages)) return "accord";
+  return e === "carte" && aMoyenPaiement(s) ? "pret" : e;
+}
+
+const jourEn = (iso: string, jour = false) =>
+  new Date(iso.length <= 10 ? `${iso}T12:00:00Z` : iso).toLocaleDateString("en-US", {
+    ...(jour ? { weekday: "long" as const } : {}), month: "long", day: "numeric", timeZone: "Europe/Paris",
+  });
+
+/**
+ * 08/12 (Max) : le vrai statut de sa dernière semaine chez Mellow (mellow_taches) : « paid on … », « created, on its
+ * way », « being prepared ». Les bonus à part ne décident pas du statut de la semaine. null : aucune tâche connue.
+ */
+export function texteTachesMellow(taches: TacheMellow[] | null | undefined): string | null {
+  const toutes = (taches ?? []).filter((t) => t.semaine && t.statut);
+  const semaine = toutes.map((t) => t.semaine!).sort().at(-1);
+  if (!semaine) return null;
+  const lot0 = toutes.filter((t) => t.semaine === semaine);
+  const lot = lot0.some((t) => t.source !== "bonus") ? lot0.filter((t) => t.source !== "bonus") : lot0;
+  const total = Math.round(lot.reduce((x, t) => x + Number(t.montant ?? 0), 0) * 100) / 100;
+  const montant = total > 0 ? ` (${lot[0]?.devise === "EUR" ? `€${total}` : `$${total}`})` : "";
+  const de = `Your pay for the week of ${jourEn(semaine)}${montant}`;
+  const payee = (t: TacheMellow) => t.statut === "payee" || !!t.payee_at;
+  if (lot.every(payee)) {
+    const le = lot.map((t) => t.payee_at ?? "").sort().at(-1);
+    return `${de} was paid${le ? ` on ${jourEn(le, true)}` : ""} to your Mellow balance.`;
+  }
+  if (lot.every((t) => payee(t) || t.statut === "creee")) return `${de} has been created in Mellow and is on its way to your Mellow balance.`;
+  return `${de} is being prepared and will be sent to your Mellow balance.`;
+}
+
+/** « Quand suis-je payé ? » pour un posteur Mellow, d'après son avancée dans Mellow (et ses tâches de paie, 08/12). */
+export function textePaieMellow(s: SuiviMellow | null | undefined, pays: string | null = null, taches: TacheMellow[] = []): string {
+  // 08/12 (Max) : prêt, ou sa carte déjà là : la paie (et le statut réel de sa dernière semaine), jamais « ajoute ta carte ».
+  const e = etapeReponse(s, pays);
+  if (e === "pret") {
+    const statut = texteTachesMellow(taches);
+    return statut ? `${statut} ${TEXTES_MELLOW.paie}` : TEXTES_MELLOW.paie;
+  }
+  const etape = e === "accord" ? TEXTES_MELLOW.etape_accord : texteEtapeMellow(s, pays);
   return TEXTES_MELLOW.paie_pas_pret.replace("{etape}", `${etape.charAt(0).toUpperCase()}${etape.slice(1)}`);
 }
 
@@ -197,7 +258,10 @@ const NUMERO_FISCAL = /\b(tax|tin|fiscal|fiscale|steuer|adó|pesel|cnp|cpf|oib|j
 const VERIFICATION = /(verif(y|ication|ied)|get\s+verified|kyc|identity|\bid\b\s+(check|verification)|passport|selfie|proof\s+of\s+address)/i;
 const CARTE_REFUSEE = /(card|withdraw(al)?)[^.?!]{0,40}(refused|declined|rejected|failed|not\s+(accepted|working|go\s+through)|didn'?t\s+(work|go|arrive))|(refused|declined|rejected)[^.?!]{0,20}(card|withdraw)/i;
 const CARTE = /\b(card|cards|visa|mastercard|maestro|unionpay|payoneer|revolut|debit|iban|bank\s+account|withdraw(al)?)\b|carte\s+bancaire|tarjeta|carta\s+(di\s+credito|prepagata)|karte|kart(ı|im)|kártya|karta/i;
-const SMS = /\b(sms|text\s+message|phone\s+(code|number))\b[^.?!]{0,40}(not|never|didn'?t|doesn'?t|no|isn'?t|arriv|receiv|come|work)|(no|never|(didn'?t|don'?t|do\s+not|can'?t)\s+(get|receive))\s[^.?!]{0,20}\bsms\b/i;
+/** 08/12 (Max) : « card already added », « I added my card, done » : la carte est là, sa question est la paie. */
+const CARTE_FAITE = /\b(added|already|done|linked|connected|finished|completed)\b|\bset\s+up\b/i;
+// 08/12 (Max) : « Too many verification attempts » (le code SMS de Mellow) partait en « vérification d'identité ».
+const SMS = /\b(sms|text\s+message|phone\s+(code|number))\b[^.?!]{0,40}(not|never|didn'?t|doesn'?t|no|isn'?t|arriv|receiv|come|work)|(no|never|(didn'?t|don'?t|do\s+not|can'?t)\s+(get|receive))\s[^.?!]{0,20}\bsms\b|too\s+many\s+(\w+\s+){0,2}(attempts|tries|requests)|\b(sms|phone)\s+(verification\s+)?code\b/i;
 const MOT_DE_PASSE = /password[^.?!]{0,40}(not\s+(accepted|valid|working)|invalid|requirements?|rules?|weak|refused|error)|(which|what)\s+password/i;
 const FRAIS = /(fees?|commission|charges?|costs?|deduct|kezelési|költség|komisyon|comisi[oó]n|commissione|gebühr|prowizj|taxa|frais)/i;
 const DEUX_COMPTES = /(second|2nd|another|two|2|both|separate|new|other)\s+(different\s+|separate\s+|new\s+)?(mellow\s+)?(accounts?|profiles?|sign[\s-]?ups?|e-?mails?)\b[^.?!]{0,40}(mellow|tiktok|paid|pay)|(paid|payments?|pay)\s+for\s+(both|two|2|my\s+(second|2nd|other))\s+accounts?/i;
@@ -230,9 +294,15 @@ export function detecterCasMellow(message: string, o: { categorie?: string | nul
   if (FRAIS.test(t) && mellow) return "frais";
   if (INVITATION.test(t) && (mellow || /invit/i.test(t))) return "invitation";
   if (VERIFICATION.test(t) && (mellow || /verif|kyc|selfie|passport|proof\s+of\s+address/i.test(t))) return "verification";
-  if (CARTE.test(t) && (mellow || /visa|mastercard|maestro|unionpay|payoneer|card/i.test(t))) return "carte";
+  if (CARTE.test(t) && !CARTE_FAITE.test(t) && (mellow || /visa|mastercard|maestro|unionpay|payoneer|card/i.test(t))) return "carte";
   if (BUG.test(t) && mellow) return "bug";
   return o.categorie ? CATEGORIES[o.categorie] ?? null : null;
+}
+
+/** 08/12 (Max) : il dit avoir déjà ajouté sa carte : ce n'est plus une question de carte (on lui répond sur sa paie). */
+export function carteDejaAjoutee(message: string): boolean {
+  const t = n(message);
+  return CARTE.test(t) && CARTE_FAITE.test(t) && !CARTE_REFUSEE.test(t);
 }
 
 /** Une adresse email dans le message. */
@@ -280,7 +350,7 @@ function contientEmailPerso(texte: string): boolean {
 /** La réponse à un cas connu (avant escalade). `demandesAvant` : réponses déjà faites au même problème. */
 export function reponseCasMellow(
   cas: CasMellow,
-  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean; taches?: TacheMellow[] },
 ): ReponseMellow {
   const brute = reponseBruteMellow(cas, o);
   const personnel = brute.personnel || CAS_MELLOW_PERSONNELS.has(cas) || !!brute.nouvelle_adresse || contientEmailPerso(brute.texte);
@@ -289,7 +359,7 @@ export function reponseCasMellow(
 
 function reponseBruteMellow(
   cas: CasMellow,
-  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean },
+  o: { message: string; suivi: SuiviMellow | null; pays: string | null; demandesAvant: number; nouveau?: boolean; enPublic?: boolean; taches?: TacheMellow[] },
 ): ReponseMellow {
   const r = (texte: string, extra: Partial<ReponseMellow> = {}): ReponseMellow => ({ texte, nouvelle_adresse: null, support_mellow: false, personnel: false, ...extra });
   // 05/12 : dans un salon Slack (tout le monde lit), jamais son adresse ni son étape à lui dans une réponse générale.
@@ -318,9 +388,15 @@ function reponseBruteMellow(
     case "numero_fiscal":
       return r(TEXTES_MELLOW.numero_fiscal.replace("{fiscal}", texteNumeroFiscal(o.pays)));
     case "verification":
-      return r(verificationNecessaire(o.pays) ? TEXTES_MELLOW.verification_besoin : TEXTES_MELLOW.verification_pas_besoin);
-    case "carte":
+    case "carte": {
+      // 08/12 (Max) : prêt, ou sa carte déjà là : on lui répond sur sa paie (en privé), jamais « ajoute une carte » ;
+      // un accord Mellow à accepter passe avant (forced_update). Dans un salon Slack, la réponse générale reste.
+      const etape = o.enPublic ? null : etapeReponse(o.suivi, o.pays);
+      if (etape === "pret") return r(textePaieMellow(o.suivi, o.pays, o.taches ?? []), { personnel: true });
+      if (etape === "accord") return r(TEXTES_MELLOW.etape_accord, { personnel: true });
+      if (cas === "verification") return r(verificationNecessaire(o.pays) ? TEXTES_MELLOW.verification_besoin : TEXTES_MELLOW.verification_pas_besoin);
       return r(TEXTES_MELLOW.carte);
+    }
     case "carte_refusee":
       return r(TEXTES_MELLOW.carte_refusee);
     case "sms":
@@ -348,6 +424,14 @@ export function texteCodeMellow(email: string | null): string {
 /** Le bot a déjà répondu 2 fois au même problème : escalade (la 3e fois). */
 export function escaladerMellow(demandesAvant: number): boolean {
   return demandesAvant >= 2;
+}
+
+/**
+ * 08/12 (Max) : jamais d'excuses pour le changement à un posteur déjà prêt chez Mellow ou déjà payé par Mellow (elles
+ * partaient encore à des posteurs payés le 08/12).
+ */
+export function excusesInutiles(s: SuiviMellow | null | undefined, taches: TacheMellow[] | null | undefined = []): boolean {
+  return !!s?.pret || (taches ?? []).some((t) => t.statut === "payee" || !!t.payee_at);
 }
 
 /** Les excuses devant la réponse, une seule fois par posteur (et jamais deux fois dans le même texte). */

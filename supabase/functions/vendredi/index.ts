@@ -7,6 +7,7 @@ import {
   attendMax,
   besoinApify,
   classerCompte,
+  lireRentabilite,
   classerReponse,
   type Decision,
   type EntreeVendredi,
@@ -115,6 +116,9 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
   const seuils = lireSeuils(sReg?.valeur);
+  // 08/12 (Max) : la règle de rentabilité (1010) ; sans réglage, elle ne s'applique pas.
+  const { data: rReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_rentabilite").maybeSingle();
+  const rentabilite = lireRentabilite(rReg?.valeur);
 
   const exist: LigneExistante[] = [];
   for (let de = 0; ; de += PAGE) {
@@ -167,6 +171,7 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
       donnees: {
         prevus: e.prevus_semaine, echus: e.echus_semaine, faits: e.faits_semaine, credites: e.credites_semaine,
         derniers: e.derniers, med28: e.med28, n28: e.n28, max28: e.max28, med_ref: e.med_ref, regle_ckd: e.regle_ckd,
+        tarif: e.tarif ?? null, seuil_viral: e.seuil_viral ?? null, metriques: e.metriques ?? null,
       },
       calcule_at: maintenant,
     };
@@ -180,7 +185,7 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
       });
       continue;
     }
-    const c = classerCompte(e, preuve, { lundi: o.lundi, seuils });
+    const c = classerCompte(e, preuve, { lundi: o.lundi, seuils, rentabilite });
     lignes.push({ ...commun, categorie: c.categorie, decision_proposee: c.decision, raison: c.raison, drapeaux: c.drapeaux, executable: true });
   }
   for (let k = 0; k < lignes.length; k += 200) {
@@ -285,7 +290,7 @@ async function executer(supabase: Supabase, o: { lundi: string; simuler: boolean
     .filter((l) => l.executable && !l.execution_statut && l.compte_id)
     .map((l) => ({ ...l, finale: l.decision_max ?? l.decision_proposee }))
     .filter((l) => l.finale !== "keep")
-    // 05/12 (Max) : un compte américain n'est exécuté que sur sa décision à lui.
+    // 05/12 (Max) : un compte américain n'est exécuté que sur sa décision à lui ; 08/12 : un « pas rentable » aussi.
     .filter((l) => !attendMax(l));
   // Les Kills d'abord (rapides), puis les recréations.
   lignes.sort((a, b) => Number(a.finale === "recreate") - Number(b.finale === "recreate"));

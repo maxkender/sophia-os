@@ -62,6 +62,9 @@ verify_jwt = false
 [functions.bruler-texte-test]
 verify_jwt = true
 
+[functions.calyra-fiches]
+verify_jwt = false
+
 [functions.caption-media]
 verify_jwt = false
 

@@ -1,0 +1,148 @@
+{
+ "id": "fa-097",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7709892148149177622",
+  "vues": 10800
+ },
+ "titre": {
+  "en": "10/10 Things You Can Do This Saturday"
+ },
+ "legendes": {
+  "en": "10/10 Things You Can Do This Saturday #selfmastery #learnontiktok #weekend"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta A, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Things You Can Do This Saturday », 10,8 k vues, 19/11 ; leur 6e slide sans titre reçoit « LEARN TO DRAW »), mêmes étapes et mêmes vraies vidéos YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10 THINGS",
+       "bronze": true
+      }
+     ],
+     "YOU CAN DO",
+     [
+      {
+       "t": "THIS SATURDAY",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FILLET",
+     "A FISH"
+    ],
+    "video": {
+     "id": "wcueSXGueJs",
+     "titre": "How To Fillet Every Fish | Method Mastery | Epicurious",
+     "chaine": "Epicurious",
+     "vues": "45M views",
+     "date": "6 years ago",
+     "duree": "34:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lZx80-3cTYmxKt9xeXzUUkAP9RuDcDT6J0u_5RSRBYHQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "MAKE SOAP"
+    ],
+    "video": {
+     "id": "QbQCBaxQIfQ",
+     "titre": "Making Soap with Only 3 Ingredients!",
+     "chaine": "Riverbell Cottage",
+     "vues": "1.2M views",
+     "date": "5 years ago",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kr2KbelIbxJgAZKVRAu3Ipy5Hnvod0yd-5YydpGdfmnw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN THE PHONETIC",
+     "ALPHABET"
+    ],
+    "video": {
+     "id": "j7GLe1XDSAE",
+     "titre": "Memorize NATO Phonetic Alphabet in 7 minutes (EASY!)",
+     "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
+     "vues": "144K views",
+     "date": "6 years ago",
+     "duree": "7:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "WHEELIE"
+    ],
+    "video": {
+     "id": "H_RFW4UXtIA",
+     "titre": "HOW TO WHEELIE (THE EASY WAY)",
+     "chaine": "Tom Cardy",
+     "vues": "45K views",
+     "date": "6 months ago",
+     "duree": "8:42",
+     "avatar": "https://yt3.ggpht.com/HZjlgNzoFOp6-gK1PcZXcPXPf1yWKqjubD9GgPSytevdbDxfftWrjcnbaC96iyr27Hlaz87Y-A=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN TO",
+     "DRAW"
+    ],
+    "video": {
+     "id": "1jjmOF1hQqI",
+     "titre": "LEARN TO DRAW FROM 0 to 100! | Roadmap| DrawlikeaSir",
+     "chaine": "Draw like a Sir",
+     "vues": "8.7M views",
+     "date": "3 years ago",
+     "duree": "22:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF7OI1EyJ-nQKUxgLfzuzBDKFV8O1suy5I25nL9LbYEA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

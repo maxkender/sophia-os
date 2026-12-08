@@ -21,7 +21,10 @@
   "sv": "3 vanor som lönar sig hela livet",
   "tr": "Ömür boyu karşılığını veren 3 alışkanlık",
   "et": "3 harjumust, mis tasuvad end ära kogu elu",
-  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą"
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą",
+  "fi": "3 tottumusta, jotka kannattavat koko elämän",
+  "no": "3 vaner som lønner seg hele livet",
+  "sr": "3 navike koje se isplate za ceo život"
  },
  "legendes": {
   "en": "3 Habits That Pay Off For Life #selfimprovement #learnontiktok #selfmastery",
@@ -42,13 +45,16 @@
   "sv": "3 vanor som lönar sig hela livet #vanor #självutveckling #lärande",
   "tr": "Ömür boyu karşılığını veren 3 alışkanlık #alışkanlıklar #kişiselgelişim #öğrenme",
   "et": "3 harjumust, mis tasuvad end ära kogu elu #harjumused #eneseareng #õppimine",
-  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą #įpročiai #saviugda #mokymasis"
+  "lt": "3 įpročiai, kurie atsiperka visą gyvenimą #įpročiai #saviugda #mokymasis",
+  "fi": "3 tottumusta, jotka kannattavat koko elämän #tavat #itsensäkehittäminen #oppiminen",
+  "no": "3 vaner som lønner seg hele livet #vaner #selvutvikling #læring",
+  "sr": "3 navike koje se isplate za ceo život #navike #ličnirazvoj #učenje"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
  },
- "notes": "cta C. Déclinaison G1 de fa-056 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Habits That Pay Off For Life »), traductions du parent ; autres étapes (course, Sophia, journal), autre CTA, autre son (0671). Sophia à l'étape 2 comme le parent. Langues des comptes du label (7), vidéos natives par langue. 17/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (en sl, l'étape journal devient le journal de gratitude, faute de vidéo native sur le journal). 29/11 : ajouté en et et lt.",
+ "notes": "cta C. Déclinaison G1 de fa-056 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Habits That Pay Off For Life »), traductions du parent ; autres étapes (course, Sophia, journal), autre CTA, autre son (0671). Sophia à l'étape 2 comme le parent. Langues des comptes du label (7), vidéos natives par langue. 17/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (en sl, l'étape journal devient le journal de gratitude, faute de vidéo native sur le journal). 29/11 : ajouté en et et lt. 08/12 : ajouté en fi, no et sr (journal en anglais en fi et no, faute de vidéo native au niveau).",
  "slides": [
   {
    "type": "couverture",
@@ -375,6 +381,57 @@
       }
      ]
     ]
+   },
+   "fi": {
+    "lignes": [
+     [
+      {
+       "t": "3 TOTTUMUSTA",
+       "bronze": true
+      }
+     ],
+     "JOTKA KANNATTAVAT",
+     [
+      {
+       "t": "KOKO ELÄMÄN",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "no": {
+    "lignes": [
+     [
+      {
+       "t": "3 VANER",
+       "bronze": true
+      }
+     ],
+     "SOM LØNNER SEG",
+     [
+      {
+       "t": "HELE LIVET",
+       "bronze": true
+      }
+     ]
+    ]
+   },
+   "sr": {
+    "lignes": [
+     [
+      {
+       "t": "3 NAVIKE",
+       "bronze": true
+      }
+     ],
+     "KOJE SE ISPLATE",
+     [
+      {
+       "t": "ZA CEO ŽIVOT",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -663,6 +720,51 @@
      "duree": "25:52",
      "avatar": "https://yt3.ggpht.com/TjzV8scUSDE1xaNcysBQBQOoHFufQi9UxuGP9sfgEjALa2A5xCnsAFynx2cG3lxptDjrR0R2UNU=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "fi": {
+    "titre": [
+     "ALOITA",
+     "JUOKSEMINEN"
+    ],
+    "video": {
+     "id": "nt_Dh3fhUfo",
+     "titre": "Miten aloittaa lenkkeily  – Näin juokset ensimmäisen kilometrisi!",
+     "chaine": "Maikki Marjaniemi",
+     "vues": "12 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "6.28",
+     "avatar": "https://yt3.ggpht.com/vPJKf7f7-XvoQ1QjU3fc6SdyCM_hIfA2pOia-OGk5T-Ig_IE5Sq9PoH4fJHYx52UE0Hun87X=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "BEGYNN",
+     "Å LØPE"
+    ],
+    "video": {
+     "id": "eNHZikDgw-0",
+     "titre": "Nybegynner i løping: Fem tips for å komme i gang med løping",
+     "chaine": "Løpecoach Veronica",
+     "vues": "12k avspillinger",
+     "date": "for 5 år siden",
+     "duree": "2:03",
+     "avatar": "https://yt3.ggpht.com/xtCIzvziqAHU_bdGrx_xkWud9Slfl7nzt1DxTEwrM2_wX0z80BcKPbGaJEJHx35bMAJqN1J2gw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "POČNI",
+     "DA TRČIŠ"
+    ],
+    "video": {
+     "id": "TP_R6Wu8HE8",
+     "titre": "Osnovna tehnika trčanja & najčešće trkačke greške",
+     "chaine": "Runnmore",
+     "vues": "111 hilj. pregleda",
+     "date": "pre 6 godina",
+     "duree": "3.38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_njj2Eb9GPtwVW9Ot4XsCQ6t95Hg03jDAxsg74f2FCSvA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -912,6 +1014,45 @@
      "texte": [
       "ką atidarau",
       "vietoj naršymo."
+     ]
+    }
+   },
+   "fi": {
+    "titre": [
+     "OPI",
+     "JOKA PÄIVÄ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "mitä avaan",
+      "scrollaamisen sijaan."
+     ]
+    }
+   },
+   "no": {
+    "titre": [
+     "LÆR NOE",
+     "HVER DAG"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "det jeg åpner",
+      "i stedet for å scrolle."
+     ]
+    }
+   },
+   "sr": {
+    "titre": [
+     "UČI",
+     "SVAKI DAN"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "ono što otvaram",
+      "umesto skrolovanja."
      ]
     }
    }
@@ -1201,6 +1342,51 @@
      "date": "prieš 2 metus",
      "duree": "15:22",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWxs76FWK3zH4OnQKAfU05BzT8Ao-KUCqwhdh5X6s4POOHta4ToH0skn4tyf_yydneLw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "fi": {
+    "titre": [
+     "PIDÄ",
+     "PÄIVÄKIRJAA"
+    ],
+    "video": {
+     "id": "MXITTbeLDfA",
+     "titre": "JOURNALING FOR BEGINNERS ✨» Easy + Effortless \"How To\" Guide for Starting A Journal Today",
+     "chaine": "Nae's Laugh",
+     "vues": "697 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "9.53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBy89UKXylbkVbNAMVGp3uMBS5ikzEWBxJKWqbEYVvSzY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "no": {
+    "titre": [
+     "SKRIV",
+     "DAGBOK"
+    ],
+    "video": {
+     "id": "MXITTbeLDfA",
+     "titre": "JOURNALING FOR BEGINNERS ✨» Easy + Effortless \"How To\" Guide for Starting A Journal Today",
+     "chaine": "Nae's Laugh",
+     "vues": "697k avspillinger",
+     "date": "for 6 år siden",
+     "duree": "9:53",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBy89UKXylbkVbNAMVGp3uMBS5ikzEWBxJKWqbEYVvSzY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "sr": {
+    "titre": [
+     "PIŠI",
+     "DNEVNIK"
+    ],
+    "video": {
+     "id": "Vx3k5bmHcQc",
+     "titre": "5 najboljih tehnika za pisanje dnevnika - Marija Hadžović",
+     "chaine": "HARMONIJA DUŠE",
+     "vues": "15 hilj. pregleda",
+     "date": "pre 5 godina",
+     "duree": "16.50",
+     "avatar": "https://yt3.ggpht.com/L_MS3JQzj7tjQKgsF7IYbd4-jeShNJGbOWwZ6dLCFiB0UlqhP-ycBcXEhYPRbFVKJSciPqpfDg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -47,9 +47,10 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"gras" | "titre" | "serie" | "pilule" | "grand", Style> = {
+const STYLE: Record<"gras" | "titre" | "fin" | "serie" | "pilule" | "grand", Style> = {
   gras: { police: POLICE.inter, taille: 100, espace: -0.02, pas: 1.08, min: 0.45, lignes: 3 },
   titre: { police: POLICE.noir, taille: 160, espace: -0.03, pas: 1.05, min: 0.4, lignes: 2 },
+  fin: { police: POLICE.texte, taille: 38, espace: 0, pas: 1.15, min: 0.55, lignes: 1 },
   serie: { police: POLICE.inter, taille: 40, espace: 0, pas: 1.15, min: 0.6, lignes: 2 },
   pilule: { police: POLICE.inter, taille: 46, espace: -0.01, pas: 1.1, min: 0.55, lignes: 1 },
   grand: { police: POLICE.grand, taille: 160, espace: 0, pas: 1.0, min: 0.4, lignes: 2, casse: "majuscules" },
@@ -64,7 +65,7 @@ const VERT = "#137F21";
 export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number] | "grain" | "gauche";
 export type Zone = {
   id: string;
-  type: "gras" | "titre" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
+  type: "gras" | "titre" | "fin" | "serie" | "pilule" | "grand" | "calyra" | "logo" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -121,7 +122,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["gras", "titre", "serie", "pilule", "grand"]);
+const AVEC_TEXTE = new Set(["gras", "titre", "fin", "serie", "pilule", "grand"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");

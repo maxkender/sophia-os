@@ -96,8 +96,8 @@ if (medical.length) throw new Error(`${id} : rien de médical (médicament, dosa
 const APPLI_CALYRA: Record<string, RegExp> = {
   en: /\bthe calyra app\b/i, fr: /\bl['’]appli calyra\b/i, de: /\bcalyra-app/i, it: /\bl['’]app calyra\b/i,
   "es-419": /\bla app calyra\b/i, "pt-BR": /\bo app calyra\b/i, el: /εφαρμογή calyra/i, hu: /\bcalyra alkalmazás/i,
-  sr: /\baplikacij\w* calyra\b/i, bg: /приложението calyra/i, ro: /\baplicați\w* calyra\b/i, tr: /\bcalyra uygulama/i,
-  lv: /\blietotn\w* calyra\b/i, cs: /\baplikac\w* calyra\b/i,
+  sr: /\baplikacij\p{L}* calyra\b/iu, bg: /приложението calyra/i, ro: /\baplicați\p{L}* calyra\b/iu, tr: /\bcalyra uygulama/i,
+  lv: /\blietotn\p{L}* calyra\b/iu, cs: /\baplikac\p{L}* calyra\b/iu,
 };
 const sansAppli = langues.filter((l) => !(APPLI_CALYRA[l] ?? /$^/).test(textesSlide(post.slides[slideDe.calyra!], l)));
 if (sansAppli.length) throw new Error(`${id} : la slide Calyra la nomme avec le mot « appli » de la langue (« the calyra app », « l'appli calyra »…) : ${sansAppli.join(", ")}`);

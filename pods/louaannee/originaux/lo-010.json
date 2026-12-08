@@ -1,0 +1,300 @@
+{
+  "source_id": "lo-010",
+  "compte": "thatgirlvaultco",
+  "remake_de": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+  "source": {
+    "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+    "vues": 61900,
+    "publie_le": "2026-11-07",
+    "accroche": "foods that support healthy digestion"
+  },
+  "type_bleo": "full_test",
+  "titre": "foods that support healthy digestion 🥝\n\n#healthyfood #healthyeating #guthealth #nutrition #wellness",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7439066142784310047",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @thatgirlvaultco « foods that support healthy digestion » (61,9 k vues, 07/11, 6 slides) : deux aliments par slide, chacun son mot « Classique » de TikTok au milieu de sa photo. Images PROPRES sans IA : ses lettres recalées et refaites par retouche par exemples. Couverture : sa photo du milieu (une femme, son titre et ses émojis) remplacée sur l'image propre par la banque de l'OS (kiwis, 1ba3c9c0). Aucune marque, aucune célébrité, rien de médical. Slide 7, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa (5b5c288b) et la vraie capture de Calyra ; son texte pont sans appli. Slide 2 : sa photo du yaourt (son texte blanc sur du blanc ne se refait pas) remplacée sur l image propre par la banque (0ad8cf7b). Slide 5 : sa photo des avocats (une ombre de lettres restait) remplacée sur l image propre par la banque (un demi-avocat, 30ca65dd).",
+  "images": {
+    "images/source/7705500098511375623/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 1
+    },
+    "images/source/7705500098511375623/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 2
+    },
+    "images/source/7705500098511375623/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 3
+    },
+    "images/source/7705500098511375623/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 4
+    },
+    "images/source/7705500098511375623/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 5
+    },
+    "images/source/7705500098511375623/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@thatgirlvaultco/photo/7705500098511375623",
+      "slide": 6
+    },
+    "images/banque/kiwis.jpg": {
+      "source": "banque",
+      "banque": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    },
+    "images/banque/yaourt-fraises.jpg": {
+      "source": "banque",
+      "banque": "0ad8cf7b-a220-45d6-80cf-b80ddf886f4c"
+    },
+    "images/banque/demi-avocat.jpg": {
+      "source": "banque",
+      "banque": "30ca65dd-3804-4ac5-906a-c3a535192444"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7705500098511375623/1.jpg",
+      "zones": [
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            640,
+            1080,
+            640
+          ],
+          "src": "images/banque/kiwis.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "foods that support healthy digestion",
+      "legende_banque": "collage of three photos: an oatmeal bowl with peanut butter, kiwi and nuts, a white bowl of sliced kiwi, a cutting board with celery, greens, apple, blueberries and lemon",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/1.jpg",
+      "media_id": "b741ff4c-0410-4a6e-b71e-4e16f5c965a4"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7705500098511375623/2.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            454,
+            490,
+            172,
+            92
+          ],
+          "ancien": "kiwi"
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/yaourt-fraises.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "kiwi\ngreek yogurt",
+      "legende_banque": "a white plate of sliced kiwi above a bowl of greek yogurt with strawberries and chia seeds",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/2.jpg",
+      "media_id": "7bc39ef0-fd0f-4b05-b4c2-b27da2eda00f"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7705500098511375623/3.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            414,
+            522,
+            252,
+            92
+          ],
+          "ancien": "berries"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            358,
+            1308,
+            412,
+            92
+          ],
+          "ancien": "chia seeds"
+        }
+      ],
+      "texte_overlay": "berries\nchia seeds",
+      "legende_banque": "a white bowl of strawberries, blackberries, raspberries and blueberries above a glass of water with chia seeds and a straw",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/3.jpg",
+      "media_id": "36804adc-7865-4935-b077-4962951a2df7"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7705500098511375623/4.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            446,
+            506,
+            180,
+            92
+          ],
+          "ancien": "oats"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            422,
+            1286,
+            236,
+            92
+          ],
+          "ancien": "kimchi"
+        }
+      ],
+      "texte_overlay": "oats\nkimchi",
+      "legende_banque": "a bowl of cooked oatmeal with a spoon above a white bowl of kimchi with chopsticks",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/4.jpg",
+      "media_id": "e0af1fb5-bc01-4b1a-ac90-20a27247a02d"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7705500098511375623/5.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            960
+          ],
+          "src": "images/banque/demi-avocat.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            310,
+            1278,
+            452,
+            92
+          ],
+          "ancien": "beans + lentils"
+        }
+      ],
+      "texte_overlay": "avocado\nbeans + lentils",
+      "legende_banque": "an avocado half on a white background above a bowl of white bean and lentil stew",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/5.jpg",
+      "media_id": "c0ca4fd6-fbec-4cf7-97d3-1f956ef6904b"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7705500098511375623/6.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            406,
+            550,
+            268,
+            92
+          ],
+          "ancien": "papaya"
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            430,
+            1370,
+            204,
+            92
+          ],
+          "ancien": "water"
+        }
+      ],
+      "texte_overlay": "papaya\nwater",
+      "legende_banque": "a halved papaya on a white plate above a tall glass of iced water",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/6.jpg",
+      "media_id": "292b3e3f-2755-4404-a775-b7832012f565"
+    },
+    {
+      "position": 7,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: know what's on your plate every day",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-010/7.jpg",
+      "media_id": "0c5a50ae-423b-4bd2-899b-754856333a57"
+    }
+  ]
+}

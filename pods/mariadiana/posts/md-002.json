@@ -17,7 +17,8 @@
   "hr": "Slike koje mi proždiru dušu",
   "lv": "Gleznas, kas aprij manu dvēseli",
   "ro": "Tablouri care îmi devorează sufletul",
-  "pt-BR": "Pinturas que devoram minha alma"
+  "pt-BR": "Pinturas que devoram minha alma",
+  "cs": "Obrazy, které mi pohlcují duši"
  },
  "legendes": {
   "en": "#arthistory #painting #velazquez #rembrandt #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #velazquez #rembrandt #muzej",
   "lv": "#mākslasvēsture #glezniecība #velaskess #rembrants #muzejs",
   "ro": "#istoriaartei #pictura #velazquez #rembrandt #muzeu",
-  "pt-BR": "#históriadaarte #pintura #velazquez #rembrandt #museu"
+  "pt-BR": "#históriadaarte #pintura #velazquez #rembrandt #museu",
+  "cs": "#dejinyumeni #malirstvi #velazquez #rembrandt #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que devoram minha alma"
+   },
+   "cs": {
+    "titre": "Obrazy, které mi pohlcují duši"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "Juan de Pareja",
     "texte": "foi pintado em Roma em 1650 pelo homem que era seu dono. Velázquez o expôs no Panteão, e diziam que todo o resto parecia pintura e só este parecia verdade. No mesmo ano, ele assinou a carta de alforria de Pareja.",
+    "artiste": "Diego Velázquez"
+   },
+   "cs": {
+    "titre": "Juan de Pareja",
+    "texte": "byl namalován v Římě roku 1650 mužem, který ho vlastnil. Velázquez ho vystavil v Pantheonu a lidé říkali, že všechno ostatní vypadá jako malba, zatímco tohle vypadá jako pravda. Téhož roku podepsal Parejovi propouštěcí listiny.",
     "artiste": "Diego Velázquez"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "Aristóteles com um busto de Homero",
     "texte": "é um filósofo pousando a mão na cabeça de um poeta morto séculos antes dele. Rembrandt o pintou em 1653 para um nobre siciliano. Em 1961, o Met pagou 2,3 milhões de dólares por ele, um recorde para uma pintura vendida em leilão.",
     "artiste": "Rembrandt"
+   },
+   "cs": {
+    "titre": "Aristotelés s bustou Homéra",
+    "texte": "je filozof, který opírá ruku o hlavu básníka zemřelého před staletími. Rembrandt ho namaloval roku 1653 pro sicilského šlechtice. V roce 1961 za něj Met zaplatil 2,3 milionu dolarů, což byl rekord pro jakýkoli obraz prodaný v aukci.",
+    "artiste": "Rembrandt"
    }
   },
   {
@@ -284,6 +299,11 @@
     "titre": "A feira de cavalos",
     "texte": "custou a Rosa Bonheur um ano e meio de esboços no mercado de cavalos de Paris, vestida de homem para que ninguém a incomodasse. O quadro a tornou famosa no Salão de 1853. Só notei a poeira subindo sob os cascos graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Rosa Bonheur"
+   },
+   "cs": {
+    "titre": "Koňský trh",
+    "texte": "stál Rosu Bonheur rok a půl skicování na pařížském koňském trhu, kde chodila v mužském oblečení, aby ji nikdo neobtěžoval. Proslavil ji na Salonu roku 1853. Prach zvedající se pod kopyty jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Rosa Bonheur"
    }
   },
   {
@@ -342,6 +362,11 @@
    "pt-BR": {
     "titre": "Dois homens contemplando a lua",
     "texte": "são dois amigos em silêncio sob um carvalho morto, vendo nascer uma lua fina. Friedrich pintou várias versões desta cena. Samuel Beckett disse que uma delas foi a origem de Esperando Godot.",
+    "artiste": "Caspar David Friedrich"
+   },
+   "cs": {
+    "titre": "Dva muži hledící na měsíc",
+    "texte": "jsou dva přátelé, kteří mlčky stojí pod mrtvým dubem a sledují, jak vychází tenký měsíc. Friedrich namaloval několik verzí této scény. Samuel Beckett řekl, že jedna z nich byla zdrojem Čekání na Godota.",
     "artiste": "Caspar David Friedrich"
    }
   }

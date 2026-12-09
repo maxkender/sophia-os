@@ -18,7 +18,8 @@
   "hr": "Slike koje djeluju kao grozničav san",
   "lv": "Gleznas, kas šķiet kā drudža sapnis",
   "ro": "Picturi care par un vis febril",
-  "pt-BR": "Pinturas que parecem um sonho febril"
+  "pt-BR": "Pinturas que parecem um sonho febril",
+  "cs": "Obrazy jako horečnatý sen"
  },
  "legendes": {
   "en": "#arthistory #painting #odilonredon #surreal #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #odilonredon #nadrealno #muzej",
   "lv": "#mākslasvēsture #glezniecība #odilonredon #sirreāli #muzejs",
   "ro": "#istoriaartei #pictura #odilonredon #suprarealism #muzeu",
-  "pt-BR": "#históriadaarte #pintura #odilonredon #surreal #museu"
+  "pt-BR": "#históriadaarte #pintura #odilonredon #surreal #museu",
+  "cs": "#dejinyumeni #malirstvi #odilonredon #surreal #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem um sonho febril"
+   },
+   "cs": {
+    "titre": "Obrazy jako horečnatý sen"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "A tentação de Santo Antão",
     "texte": "é um santo tentando rezar enquanto o mundo arde à sua volta: cidades em chamas, torres estranhas, criaturas saindo da terra. Herri met de Bles trabalhou na esteira de Bosch e escondia uma corujinha em muitos dos seus quadros, como uma assinatura.",
+    "artiste": "Herri met de Bles"
+   },
+   "cs": {
+    "titre": "Pokušení svatého Antonína",
+    "texte": "je svatý, který se snaží modlit, zatímco kolem něj hoří svět: města v plamenech, podivné věže, tvorové lezoucí ze země. Herri met de Bles pracoval ve stopách Bosche a v mnoha obrazech ukryl malou sovu jako podpis.",
     "artiste": "Herri met de Bles"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "A meditação sobre a Paixão",
     "texte": "coloca o Cristo morto num trono quebrado entre dois velhos eremitas, Jó e São Jerônimo, numa paisagem rochosa cheia de animais. Carpaccio a pintou em Veneza por volta de 1490. Ainda parece um sonho que ninguém conseguiu explicar.",
     "artiste": "Vittore Carpaccio"
+   },
+   "cs": {
+    "titre": "Rozjímání o Umučení",
+    "texte": "posazuje mrtvého Krista na rozbitý trůn mezi dva staré poustevníky, Joba a svatého Jeronýma, ve skalnaté krajině plné zvířat. Carpaccio ho namaloval v Benátkách kolem roku 1490. Pořád působí jako sen, který nikdo úplně nevysvětlil.",
+    "artiste": "Vittore Carpaccio"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "A penitência de São Jerônimo",
     "texte": "mostra o santo ajoelhado entre rochas que parecem ter crescido num sonho. Dürer chamava Patinir de o bom pintor de paisagens. Só notei os camelinhos atrás das rochas graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Joachim Patinir"
+   },
+   "cs": {
+    "titre": "Pokání svatého Jeronýma",
+    "texte": "ukazuje světce klečícího mezi skalami, které vypadají, jako by vyrostly ve snu. Dürer nazval Patinira dobrým malířem krajin. Drobné velbloudy za skalami jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Joachim Patinir"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "O carro de Apolo",
     "texte": "é o carro do deus sol flutuando num céu rosa e azul. Redon passou a primeira metade da carreira desenhando quase só em preto, os seus noirs. Depois, passados os cinquenta, a cor explodiu.",
+    "artiste": "Odilon Redon"
+   },
+   "cs": {
+    "titre": "Apollónův vůz",
+    "texte": "je vůz boha slunce plující oblohou růžové a modré. Redon strávil první polovinu kariéry kresbou téměř výhradně černou, svými noirs. Pak, po padesátce, barva explodovala.",
     "artiste": "Odilon Redon"
    }
   }

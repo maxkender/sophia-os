@@ -18,7 +18,8 @@
   "hr": "Slike umjetnika koji su umrli premladi",
   "lv": "Gleznas, kuru autori nomira jauni",
   "ro": "Tablouri de artiști morți prea tineri",
-  "pt-BR": "Pinturas de artistas que morreram jovens demais"
+  "pt-BR": "Pinturas de artistas que morreram jovens demais",
+  "cs": "Obrazy malířů, kteří zemřeli příliš mladí"
  },
  "legendes": {
   "en": "#arthistory #painting #raphael #seurat #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #raphael #seurat #muzej",
   "lv": "#mākslasvēsture #glezniecība #raphael #seurat #muzejs",
   "ro": "#istoriaartei #pictura #raphael #seurat #muzeu",
-  "pt-BR": "#históriadaarte #pintura #raphael #seurat #museu"
+  "pt-BR": "#históriadaarte #pintura #raphael #seurat #museu",
+  "cs": "#dejinyumeni #malirstvi #raphael #seurat #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas de artistas que morreram jovens demais"
+   },
+   "cs": {
+    "titre": "Obrazy malířů, kteří zemřeli příliš mladí"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "A Porta da Rainha em Aigues-Mortes",
     "texte": "foi pintada em 1867 por Frédéric Bazille, que ajudou a pagar o ateliê onde Monet e Renoir trabalhavam. Em 1870 ele se alistou no exército e morreu em combate aos 28 anos.",
+    "artiste": "Frédéric Bazille"
+   },
+   "cs": {
+    "titre": "Brána Porte de la Reine v Aigues-Mortes",
+    "texte": "namaloval roku 1867 Frédéric Bazille, který pomáhal platit ateliér, v němž pracovali Monet a Renoir. V roce 1870 vstoupil do armády a v bitvě padl v 28 letech.",
     "artiste": "Frédéric Bazille"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Alfred Dedreux criança",
     "texte": "foi pintado por Géricault, que amava os cavalos mais do que tudo. O menino cresceu e virou um pintor famoso de cavalos. Géricault morreu em 1824, aos 32, depois de uma série de quedas a cavalo.",
     "artiste": "Théodore Géricault"
+   },
+   "cs": {
+    "titre": "Alfred Dedreux jako dítě",
+    "texte": "namaloval Géricault, který miloval koně nade vše. Z malého chlapce vyrostl slavný malíř koní. Géricault zemřel roku 1824, ve 32 letech, po sérii jezdeckých nehod.",
+    "artiste": "Théodore Géricault"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Giuliano de' Medici",
     "texte": "mostra o irmão do papa Leão X, o duque que morreu em 1516. O próprio Rafael morreu quatro anos depois, no dia do seu 37º aniversário. Aprendi a ver como a porta atrás dele se abre para o Castelo de Santo Ângelo, em Roma, no app Artura, uma obra por dia com a sua história.",
     "artiste": "Rafael"
+   },
+   "cs": {
+    "titre": "Giuliano de' Medici",
+    "texte": "ukazuje bratra papeže Lva X., vévodu, který zemřel roku 1516. Sám Raffael zemřel o čtyři roky později, v den svých 37. narozenin. V aplikaci Artura jsem se naučila vidět, jak se dveře za ním otevírají na římský Andělský hrad, jedno dílo denně s jeho příběhem.",
+    "artiste": "Raffael"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "A floresta em Pontaubert",
     "texte": "é uma das primeiras pinturas de Seurat, de 1881, antes de ele inventar seus famosos pontinhos. Dez anos depois ele estava morto, aos 31, depois de uma doença repentina.",
+    "artiste": "Georges Seurat"
+   },
+   "cs": {
+    "titre": "Les v Pontaubert",
+    "texte": "je jeden z nejranějších Seuratových obrazů z roku 1881, než vynalezl své slavné tečky. O deset let později byl mrtvý, ve 31 letech, po náhlé nemoci.",
     "artiste": "Georges Seurat"
    }
   }

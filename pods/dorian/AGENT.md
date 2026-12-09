@@ -84,6 +84,12 @@ Lance `npm install` une fois par session. `livrer`, `etat` et `boite` demandent 
 
 Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'outil Read, avant de livrer.
 
+## Format `tier` (ses tier lists, depuis le 09/12)
+
+- 2 slides : `tier_couverture` `{ haut: "tier list of", image: "images/objets/….png", titre: "Linux", sous: "distros", coins: [objet, objet], variante }` (fond gris clair, la variante change le fond et met le décor en miroir), puis `tier` (`"app": "sophia"`) `{ entete, rangs: [{ r: "S+", items: [4 noms] }, …, { r: "F", … }], sophia: "<1 phrase pourquoi + 1 recommandation>" }`.
+- Des noms dans les cases, jamais de logos ; la recommandation de Sophia avec son icône sous le F (l'angle « OTHERWISE »).
+- dr-107 (Linux) et dr-108 (langages de programmation) sont prêts au 09/12 : à livrer en tête de la routine du 10/12 (`npm run livrer -- dr-107 --langues en,lt,de,pl,cs,hu`, `npm run livrer -- dr-108 --langues en,lt,tr,it,pt-BR,sr,nl`), puis le post de code suivant (« 5 niche ways to become a disgustingly bad coder », 47,6 k, sa slide d'appli en 4e).
+
 ## Écrire un original (`posts/<id>.json`)
 
 `posts/dr-001.json` (une liste, « 5 niche habits of disgustingly well-read people ») est l'exemple complet. Les ids : `dr-001`, `dr-002`…
@@ -119,4 +125,4 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 
 - **09/12** : `npm run boite` renvoyait `remakes: null` (pas de liste « Posts prouvés à refaire ») alors que le guichet refusait un full test avec `remakes_a_faire` (26 posts prouvés). Remake = `source` du post prouvé, sans `type_bleo` (dr-099, dr-100). Les posts prouvés non refaits sont dans `donnees/veille/<date>.json` (`npm run veille`) : la plupart sont du code (Linux, TypeScript), hors du thème de Sophia ; le 1er dans le thème est `7695896376005184789` (46,9 k, #superintelligence). Ce jour-là, les slides TikTok ne se téléchargeaient pas (« fetch failed » sur les planches) : pas de remake possible sans voir ses slides.
 - **dr-102** (« 5 ancient cities that were genuinely ahead of their time », full test, en, hu, pt-BR, cs) est prêt mais refusé (`remakes_a_faire`) : à déposer tel quel quand il n'y a plus de post prouvé à refaire.
-- **09/12, après le déblocage** (PR #2860 et #2881) : la boîte liste de nouveau les posts prouvés, et la veille lit les slides par Apify. Remakes : dr-104 (« 7 niche ways to become terrifyingly intelligent »), dr-105 (« 10/10 traits of highly successful billionaires » : ses photos de milliardaires remplacées par des images sans visage) et dr-106 (« 5 toxic (and dumb) things people do when arguing »). Ses tier lists de code (Linux, TypeScript, projets de code) restent en tête de liste : hors du thème de Sophia, je ne les refais pas et je passe au suivant. `npm run boite` tombe parfois en timeout (`bleo_boite_posts … 57014`) : relance-le.
+- **09/12, après le déblocage** (PR #2860 et #2881) : la boîte liste de nouveau les posts prouvés, et la veille lit les slides par Apify. Remakes : dr-104 (« 7 niche ways to become terrifyingly intelligent »), dr-105 (« 10/10 traits of highly successful billionaires » : ses photos de milliardaires remplacées par des images sans visage) et dr-106 (« 5 toxic (and dumb) things people do when arguing »). Ses tier lists de code étaient laissées de côté ; consigne d'Adrien du 09/12 (relayée par le chef) : **on refait tous les posts prouvés, dans l'ordre de la boîte, on n'écarte rien**, code compris, avec l'élément Sophia dedans. `npm run boite` tombe parfois en timeout (`bleo_boite_posts … 57014`) : relance-le.

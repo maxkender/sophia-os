@@ -294,9 +294,15 @@ select h.x,
        exists (select 1 from public.comptes_reference r where lower(ltrim(btrim(r.handle_tiktok), '@')) = h.x) as source,
        exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte,
        (select b.etape from public.bible_comptes b
-         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible
+         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible,
+       public.sources_compte_connu(h.x) as connu
   from h;
 ```
+
+`connu` (09/12, migration 1039) dit pourquoi un compte est déjà chez nous : `source`, `notre_compte`, `bible`,
+`podz` (modèle d'un podz, `pods.modeles`) ou `posts_importes` (on a déjà importé des posts de ce compte). Un
+compte avec `connu` non nul ne se relève pas et ne devient jamais une carte : la base refuse de toute façon son
+dépôt. (09/12, Max : « tu reprends des comptes qu'on a déjà importés ».)
 
 Un compte qui a une ligne (`candidat` non nul), qui est une source, un de nos
 comptes ou **déjà dans la Bible** (`bible` non nul : À importer, Prochain batch

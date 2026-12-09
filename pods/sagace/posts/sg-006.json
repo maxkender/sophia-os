@@ -24,7 +24,9 @@
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
   "fi": "10/10-taidot, jotka opit yhdessä päivässä",
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα",
-  "es": "Habilidades 10/10 que puedes aprender en un día"
+  "es": "Habilidades 10/10 que puedes aprender en un día",
+  "bg": "Умения 10/10, които можеш да научиш за един ден",
+  "et": "Oskused 10/10, mida saad õppida ühe päevaga"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -44,7 +46,9 @@
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
   "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot",
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
-  "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
+  "bg": "Умения 10/10, които можеш да научиш за един ден #учисвтикток #саморазвитие #умения",
+  "et": "Oskused 10/10, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -420,6 +424,48 @@
      },
      {
       "t": "EN UN DÍA",
+      "cap": 118
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 138
+     },
+     {
+      "t": "КОИТО МОЖЕШ",
+      "cap": 120
+     },
+     {
+      "t": "ДА НАУЧИШ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ЗА ЕДИН ДЕН",
+      "cap": 118
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 138
+     },
+     {
+      "t": "MIDA SAAD",
+      "cap": 120
+     },
+     {
+      "t": "ÕPPIDA",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ÜHE PÄEVAGA",
       "cap": 118
      }
     ]
@@ -839,6 +885,52 @@
     },
     "sous": [
      "2-3 horas para aprender"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗЧИТАШ",
+     [
+      {
+       "t": "ОБЛАЦИТЕ",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "05bHFkJZHcA",
+     "titre": "Видовете ОБЛАЦИ",
+     "chaine": "ГЕОГРАФИЯ за ВСИЧКИ",
+     "vues": "1,5 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "9:13",
+     "avatar": "https://yt3.ggpht.com/tV6sfzfPmm4QayFO221xMPl4y9V1GIEgQ0_p-Ji6vv9zsUI2mQbH1zZtnqBUJNq0CK2MP8jk6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "MÕISTA",
+     [
+      {
+       "t": "PILVI",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "G5loyCt4AVU",
+     "titre": "Ilmaelemendid  Pilved",
+     "chaine": "Julia Nikolina",
+     "vues": "160 vaatamist",
+     "date": "8 kuu eest",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l64QZT6C7kSc9_xpuDnB1G8m2AdCGwvIhaoSINwVFU-3Fz=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
     ]
    }
   },
@@ -1275,6 +1367,54 @@
     "sous": [
      "3-4 horas para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СМЯТАШ",
+     [
+      {
+       "t": "СВЕТКАВИЧНО",
+       "couleur": "#e0262b"
+      }
+     ],
+     "НАУМ"
+    ],
+    "video": {
+     "id": "j5JJ1W0ruNg",
+     "titre": "БЪРЗ МЕТОД ЗА УМНОЖЕНИЕ НА ДВУЦИФРЕНИ ЧИСЛА",
+     "chaine": "МЪНИЧЕТА",
+     "vues": "20 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "4:03",
+     "avatar": "https://yt3.ggpht.com/IY16RRnEKkh7STq9Y98VluLOBp6TVFYOTK8s_Sjlonhs2moNWCBM68lsGSvuZd7xsnZUtiw-=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ARVUTADA",
+     [
+      {
+       "t": "VÄLKKIIRELT",
+       "couleur": "#e0262b"
+      }
+     ],
+     "PEAST"
+    ],
+    "video": {
+     "id": "WFpTQ6-Bb4o",
+     "titre": "1 Minuti Loeng - Kuidas arvutada peast nagu mustkunstnik?",
+     "chaine": "Tallinna Ülikool I Tallinn University",
+     "vues": "2,9 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "1:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nn0G8LxQ24F4XeCh-AR-wfK19W27hoWz5_2aUoLQ3T7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tundi õppimist"
+    ]
    }
   },
   {
@@ -1656,6 +1796,48 @@
     },
     "sous": [
      "5 min al día"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ХРАНИШ",
+     [
+      {
+       "t": "МОЗЪКА СИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TOITA",
+     [
+      {
+       "t": "OMA AJU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "seda ma avan",
+      "kerimise asemel."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2074,6 +2256,52 @@
     "sous": [
      "1 hora para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СЕ ОРИЕНТИРАШ",
+     [
+      {
+       "t": "В ГОРАТА",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EhmhfzvN9aM",
+     "titre": "Основи на оцеляването, еп. 6 \"Ориентиране в природата\"",
+     "chaine": "bgnauka",
+     "vues": "2,8 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "51:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k8D8B5prXVLgn2C2xYEqBJZ0MJTMyrPgV0x_0z37rE0A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "LEIDA TEE",
+     [
+      {
+       "t": "METSAS",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Hbm0-pJhALs",
+     "titre": "Kompass ja kaart",
+     "chaine": "Metslased",
+     "vues": "2,6 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "25:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lw7TAzmThzMe2bUS84qqYFQtdh97p5ICGfYBSPw35EIg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
    }
   },
   {
@@ -2490,6 +2718,52 @@
     },
     "sous": [
      "30 min para aprender"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПРАВИШ ОМЛЕТ",
+     [
+      {
+       "t": "КАТО ГОТВАЧ",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "khoqZaJ7mtc",
+     "titre": "КАК СЕ ПРАВИ ОМЛЕТ",
+     "chaine": "ГОТВЕНЕ ЗА НАЧИНАЕЩИ",
+     "vues": "282 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMhP_n-NxyxzzKi-YvT8VQLb7XgDbp0x2JN4EUWv2lyKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEHA OMLETTI",
+     [
+      {
+       "t": "NAGU KOKK",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "fyo3Dzbpr4g",
+     "titre": "Kuidas teha parimat omletti?",
+     "chaine": "Eesti Rahvusringhääling",
+     "vues": "29 tuh vaatamist",
+     "date": "11 aasta eest",
+     "duree": "18:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mF85r8dMMJ3s8xAbus085FZ8pOOcuDjX2ZRZGf1zDquw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppimist"
     ]
    }
   },
@@ -2914,6 +3188,52 @@
     },
     "sous": [
      "15 min para aprender"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ВЪРЖЕШ",
+     [
+      {
+       "t": "ВРАТОВРЪЗКА",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w2PgIC_JifA",
+     "titre": "Как да направим възел за вратовръзка бързо и лесно | Lazarini - Мъжка Мода",
+     "chaine": "LAZARINI",
+     "vues": "287 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "3:32",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nkmjRuHDeTbE9FPzDC96612kGfXLRwh54-I7eSHSbahA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "SIDUDA",
+     [
+      {
+       "t": "LIPSU",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_JSp1Ktbg7c",
+     "titre": "kuidas siduda lipsu. lihtne ja kiire ja elegantne. Windsor sõlm.",
+     "chaine": "krawatomania",
+     "vues": "24 tuh vaatamist",
+     "date": "9 aasta eest",
+     "duree": "2:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lftlgO-9SP9ptd0wyjD_o1KqcL3BwDd6ITAAZxSJoLxQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min õppimist"
     ]
    }
   }

@@ -7,6 +7,8 @@ import { assert, assertEquals, assertThrows } from "jsr:@std/assert@1";
 import {
   lireFinContrat,
   orgDeLOs,
+  accueilOs,
+  lireMkDepuis,
   abregerPourJournal,
   aRenouveler,
   avecRetry,
@@ -168,4 +170,26 @@ Deno.test("10/11 : un 429 est réessayé 3 fois, avec un délai qui augmente", a
   let m = 0;
   const echec = await avecRetry(() => Promise.resolve({ statut: 429, valeur: ++m, retryAfter: "30" }), { dormir });
   assertEquals([echec.statut, echec.essais, attentes], [429, 4, [30_000, 30_000, 30_000]]);
+});
+
+Deno.test("09/12 : accueil OS — VIk toujours, MK seulement les nouveaux contrats à prix fixe", () => {
+  const depuis = "2026-12-09T13:33:31.977664+00:00";
+  const vik = "2074065383597823773";
+  const mk = "1908160914854122444";
+  // VIk : toujours, quels que soient la date et le type (rien ne change).
+  assert(accueilOs({ organisation_id: vik, debut_at: "2026-01-01T00:00:00Z", type: "Hourly" }, null));
+  // MK : nouveau contrat à prix fixe → oui.
+  assert(accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  // MK : contrat commencé avant le réglage (créateurs Calyra en place) → non.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-03T09:00:00Z", type: "FixedPrice" }, depuis));
+  // MK : contrat à l'heure (HM) → non, même nouveau.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "Hourly" }, depuis));
+  // MK sans réglage, sans date, ou date illisible → non.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, null));
+  assert(!accueilOs({ organisation_id: mk, debut_at: null, type: "FixedPrice" }, depuis));
+  assert(!accueilOs({ organisation_id: mk, debut_at: "pas une date", type: "FixedPrice" }, depuis));
+  // Autres organisations (Micabo, Louis Kender) et sans organisation → non.
+  assert(!accueilOs({ organisation_id: "1990051114607612379", debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  assert(!accueilOs({ organisation_id: null, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  assertEquals([lireMkDepuis(depuis), lireMkDepuis(null), lireMkDepuis(""), lireMkDepuis({ a: 1 })], [depuis, null, null, null]);
 });

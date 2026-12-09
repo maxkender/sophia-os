@@ -140,9 +140,12 @@ souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
 
-**Un sujet qui a un `label_id` : chaque carte RESSEMBLE aux modèles du label**
-(08/12, Max : « smart_girl doit ressembler à smart_girl »). Les modèles sont
-les comptes que nomme la consigne, sinon ses meilleures sources :
+**Un sujet qui a un `label_id` : RÈGLE D'OR, la carte colle à l'app du label**
+(09/12, Max : « pas besoin d'exactement ressembler », « l'idée c'est surtout
+que ça colle pour l'app, c'est le plus important » ; remplace la règle du 08/12
+« chaque carte ressemble aux modèles »). L'app est celle que sert le label
+(Sophia, Artura, Calyra…), nommée dans la consigne. Les modèles sont les
+comptes que nomme la consigne, sinon ses meilleures sources :
 
 ```sql
 select r.handle_tiktok, p.perf_moyenne
@@ -154,13 +157,21 @@ select r.handle_tiktok, p.perf_moyenne
 ```
 
 - **Avant de chercher**, lis au moins trois slides d'un modèle (sa planche,
-  étape 5) : son format de slides, son ton, son public.
-- Une carte se dépose seulement si le compte a **le même format de slides, le
-  même ton et le même public** que ces modèles. Un bon compte qui ne leur
-  ressemble pas (de la psychologie ou des règles d'homme pour un label qui n'en
-  est pas, un autre public) n'est pas une carte pour ce sujet.
-- La carte porte ce `label_id`, et `pourquoi` nomme le label et le modèle
-  auquel le compte ressemble (« pour smart_girl : même format que @b3tteryou »).
+  étape 5) : ses sujets et son public. Ils servent de point de départ, pas de
+  gabarit.
+- Une carte se dépose si les sujets du compte **mènent naturellement vers
+  l'app** : un public qui pourrait la télécharger, des thèmes où la slide de
+  l'app a du sens. **Pas besoin de ressembler exactement aux modèles** : des
+  sujets proches et le même public suffisent, même si le format de slides ou
+  le ton diffèrent.
+- Un compte qui fait des vues mais **ne colle pas à l'app** n'est pas une carte
+  (ex. « how to look rich » pour smart_girl ; de la psychologie ou des règles
+  d'homme pour un label qui n'en est pas).
+- Le reste ne change pas : slideshows seulement, jamais un compte déjà connu,
+  le budget du sujet.
+- La carte porte ce `label_id`, et `pourquoi` nomme le label et dit pourquoi le
+  compte colle à l'app (« pour smart_girl : culture générale pour étudiantes,
+  la slide Sophia y a sa place »).
 
 Depuis le 08/12 (1027), `sources_sujets_du_jour` met chaque matin (5 h 40 UTC)
 dix sujets « Sources pour le label … » dans la file : au moins deux par
@@ -183,11 +194,11 @@ commun de 50 $ reste la limite, un sujet pas fini attend le lendemain.
    **au moins 2 $ ou déposé 3 cartes**. À mi-chemin (1 $ dépensé sans carte),
    **change de méthode** : hashtags → sons → comptes cités → accroches de BLEO
    → mots-clés du pays, dans cet ordre.
-3. **Une carte « proche » au plus par sujet** : un compte très bon dont le
-   format diffère un peu des modèles mais qui garde le même public et le même
-   label. `pourquoi` commence par « proche : » et dit la différence.
+3. **Format ou ton différents : ça passe** (09/12, règle d'or ci-dessus) tant
+   que les sujets sont proches, le public le même et que le compte colle à
+   l'app. `pourquoi` dit la différence en une phrase.
 4. **Toujours cohérent avec un label existant** (Max, 09/12) : chaque carte
-   d'un sujet porte le `label_id` du sujet et ressemble à ses modèles. Pas de
+   d'un sujet porte le `label_id` du sujet et colle à l'app de ce label. Pas de
    nouveau concept, ni de compte pour un autre label, dans un sujet de label :
    un tel compte va dans le compte rendu, pas en carte.
 5. **Un compte écarté garde sa raison** : `note` (« 3 slideshows sur 12 »,

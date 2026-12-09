@@ -1,0 +1,343 @@
+{
+  "source_id": "lo-012",
+  "compte": "louaannee_healthy",
+  "remake_de": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+  "source": {
+    "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+    "vues": 70600,
+    "publie_le": "2026-11-18",
+    "accroche": "mêmes aliments... résultats différents"
+  },
+  "type_bleo": "full_test",
+  "titre": "same foods, different results 🥚\n\n#healthyfood #healthyeating #healthyswaps #nutrition #wellness",
+  "langue_source": "en",
+  "musique_titre": "Levent - orijinal ses",
+  "musique_url": "https://www.tiktok.com/music/orijinal-ses-7228652265563802373",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @louaannee_healthy du 18/11 (70,6 k vues, 7 slides) « mêmes aliments... résultats différents » : une couverture en quatre photos, puis deux photos par slide (« ça c'est healthy » en haut, « pas ça » en bas, texte Classique de TikTok). Couverture : son texte est posé sur la jointure de ses quatre photos (la retouche y laissait des traces, comme lo-005) : ses quatre photos remplacées sur l’image propre seulement par la banque (poulet grillé, salade avocat, steak pommes de terre, bol saumon), sa référence les garde. Images PROPRES sans IA : son texte recalé et refait par retouche par exemples (zones tiktok). Notre texte : le même aliment préparé autrement (œufs durs / au plat dans l'huile…), sans jugement, des faits vrais. Sa slide 5 (yaourt de marque alpro) n'est pas reprise ; slide 6 : sa photo du bas (frites dans un sac de marque, sachets de ketchup) remplacée sur les deux rendus par la banque (frites dans l'huile, 61c79f89). Sa slide 7 (pub Ora) ne se reprend pas. Slide 6, la DERNIÈRE : la slide Calyra (slide_app), comme lo-011, texte pont sans appli (angle de placement : « bonus: track what you eat too »). Remake (type full_test + remake_de). Slides 2 et 4 : leur photo du haut (le texte sur le blanc d’œuf, sur le poulet grillé) ne se rendait pas propre : remplacée sur l’image propre seulement par la banque (œufs durs 72e21f17, poulet grillé tranché f6df2445), la référence la garde. Slide 5 : patates douces refaites de la photo décalée.",
+  "images": {
+    "images/source/7709557972590021920/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+      "slide": 1
+    },
+    "images/source/7709557972590021920/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+      "slide": 2
+    },
+    "images/source/7709557972590021920/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+      "slide": 3
+    },
+    "images/source/7709557972590021920/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+      "slide": 4
+    },
+    "images/source/7709557972590021920/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@louaannee_healthy/photo/7709557972590021920",
+      "slide": 6
+    },
+    "images/banque/frites-friteuse.jpg": {
+      "source": "banque",
+      "banque": "61c79f89-1140-42e5-b7b6-f5c4134b10e4"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    },
+    "images/banque/poulet-grille.jpg": {
+      "source": "banque",
+      "banque": "24777677-dbf0-40c3-9044-9b67d908c320"
+    },
+    "images/banque/salade-avocat.jpg": {
+      "source": "banque",
+      "banque": "0f6480b4-0a1a-4018-b4e7-d47f73083ac1"
+    },
+    "images/banque/pommes-de-terre-steak.jpg": {
+      "source": "banque",
+      "banque": "644716bb-4674-4798-8aba-e7720a7cfe50"
+    },
+    "images/banque/bol-saumon.jpg": {
+      "source": "banque",
+      "banque": "118fd63a-ebed-4575-9bd2-ab8285fbd8f6"
+    },
+    "images/banque/oeufs-durs-assiette.jpg": {
+      "source": "banque",
+      "banque": "72e21f17-a9c2-4d8e-9fcb-0e0be5e95573"
+    },
+    "images/banque/poulet-grille-planche.jpg": {
+      "source": "banque",
+      "banque": "f6df2445-c2bb-48ff-960c-90346bbbc4c2"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7709557972590021920/1.jpg",
+      "zones": [
+        {
+          "id": "q1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            960
+          ],
+          "src": "images/banque/poulet-grille.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "image",
+          "box": [
+            540,
+            0,
+            540,
+            960
+          ],
+          "src": "images/banque/salade-avocat.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "q3",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            540,
+            960
+          ],
+          "src": "images/banque/pommes-de-terre-steak.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "q4",
+          "type": "image",
+          "box": [
+            540,
+            960,
+            540,
+            960
+          ],
+          "src": "images/banque/bol-saumon.jpg",
+          "seulement": [
+            "propre"
+          ]
+        }
+      ],
+      "texte_overlay": "same foods... different results",
+      "legende_banque": "collage of four meals: grilled chicken breasts on a white plate, a spinach salad with sliced avocado and tomatoes, steak with roasted potato wedges and asparagus, a bowl of salmon, rice, avocado and cucumber",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/1.jpg",
+      "media_id": "75e03f13-6e1d-4e5a-96c7-6742e15e8f52"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7709557972590021920/2.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            960
+          ],
+          "src": "images/banque/oeufs-durs-assiette.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            440,
+            1400,
+            200,
+            84
+          ],
+          "ancien": "pas ça",
+          "fixe": {
+            "taille": 54,
+            "cx": 540
+          },
+          "marge": 6
+        }
+      ],
+      "texte_overlay": "boiled eggs\neggs fried in oil",
+      "legende_banque": "a white plate of halved hard boiled eggs with sliced ham and a small bowl of yogurt above a fried egg sizzling in oil in a black pan",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/2.jpg",
+      "media_id": "02d2835a-3d47-4bdf-93d1-0fa4b74cc128"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7709557972590021920/3.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            330,
+            452,
+            420,
+            100
+          ],
+          "ancien": "ça c’est healthy",
+          "marge": 6
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            440,
+            1400,
+            200,
+            84
+          ],
+          "ancien": "pas ça",
+          "fixe": {
+            "taille": 54,
+            "cx": 540
+          },
+          "marge": 6
+        }
+      ],
+      "texte_overlay": "avocado toast\na thick layer of peanut butter",
+      "legende_banque": "two slices of toast with mashed avocado and sesame seeds above two slices of toast thickly spread with peanut butter",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/3.jpg",
+      "media_id": "26627c93-54fd-47e5-b434-de9853144807"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7709557972590021920/4.jpg",
+      "zones": [
+        {
+          "id": "photo1",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            960
+          ],
+          "src": "images/banque/poulet-grille-planche.jpg",
+          "seulement": [
+            "propre"
+          ]
+        },
+        {
+          "id": "b",
+          "type": "tiktok",
+          "box": [
+            440,
+            1400,
+            200,
+            84
+          ],
+          "ancien": "pas ça",
+          "fixe": {
+            "taille": 54,
+            "cx": 540
+          },
+          "marge": 6
+        }
+      ],
+      "texte_overlay": "grilled chicken\nfried chicken",
+      "legende_banque": "sliced grilled chicken breast on a wooden cutting board above a pile of crispy deep fried chicken pieces",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/4.jpg",
+      "media_id": "4b380e96-e027-438d-b421-df01239575f0"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7709557972590021920/6.jpg",
+      "zones": [
+        {
+          "id": "a",
+          "type": "tiktok",
+          "box": [
+            330,
+            440,
+            420,
+            100
+          ],
+          "ancien": "ça c’est healthy",
+          "marge": 6,
+          "decalage": [
+            0,
+            -95
+          ],
+          "copie": true
+        },
+        {
+          "id": "photo2",
+          "type": "image",
+          "box": [
+            0,
+            960,
+            1080,
+            960
+          ],
+          "src": "images/banque/frites-friteuse.jpg"
+        }
+      ],
+      "texte_overlay": "baked sweet potato fries\ndeep fried fries",
+      "legende_banque": "a white bowl of baked sweet potato fries above french fries frying in hot oil",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/5.jpg",
+      "media_id": "b723e4ce-3193-4ab8-a83f-0ca0c38d3abf"
+    },
+    {
+      "position": 6,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: track what you eat too",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-012/6.jpg",
+      "media_id": "5c034161-f8cf-40cf-9f6d-e8c8780870a3"
+    }
+  ]
+}

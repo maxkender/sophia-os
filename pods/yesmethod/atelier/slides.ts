@@ -54,6 +54,12 @@ export type Zone = {
   retrait?: number;
   /** `pastille` : sa police quand ce n'est pas League Spartan (« glacial », « glacialFin ») : ses slides de texte en Glacial Indifference. */
   police?: "glacial" | "glacialFin";
+  /** `pastille` : la couleur de son texte quand il n'est pas noir (sa ligne crème, « #FFF3B0 »). */
+  couleur?: string;
+  /** `pastille` : la couleur de ses mots surlignés, écrits `*mot*` dans le texte. */
+  accent?: string;
+  /** `efface` : seulement son encre noire, repeinte au rose du coin haut gauche de la zone ; la photo voisine (son donut) reste intacte. */
+  encre?: boolean;
   /** `efface` : le décalage de la photo recopiée ; sans décalage, chaque rangée passe en dégradé de la couleur à gauche de la zone à celle à droite (un fond d'assiette, du marbre). */
   decalage?: [number, number];
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -200,7 +206,35 @@ function policeDe(z: Zone, langue: string): string {
   if (SANS_GLACIAL.has(langue)) return z.police === "glacialFin" ? POLICE.moyen : POLICE.gras;
   return POLICE[z.police];
 }
+/** `*mot*` dans un texte : ce mot dans la couleur `accent` de la zone (ses mots surlignés en crème). */
 function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: string, langue = "en") {
+  if (!texte.includes("*")) return ecrirePastilles0(ctx, z, texte, forme, ou, langue);
+  const c = ctx as unknown as { measureText: (s: string) => TextMetrics; fillText: (s: string, x: number, y: number) => void; fillStyle: unknown };
+  const mesure = c.measureText.bind(ctx), ecrire = c.fillText.bind(ctx);
+  let accent = false;
+  c.measureText = (s: string) => mesure(s.replaceAll("*", ""));
+  c.fillText = (s: string, x0: number, y0: number) => {
+    const base = c.fillStyle;
+    if (base !== z.accent) {
+      let xx = x0;
+      for (const [k, morceau] of s.split("*").entries()) {
+        if (k > 0) accent = !accent;
+        if (!morceau) continue;
+        c.fillStyle = accent ? (z.accent ?? "#FFF6A8") : base;
+        ecrire(morceau, xx, y0);
+        xx += mesure(morceau).width;
+      }
+      c.fillStyle = base;
+    } else ecrire(s, x0, y0);
+  };
+  try {
+    ecrirePastilles0(ctx, z, texte, forme, ou, langue);
+  } finally {
+    c.measureText = mesure as never;
+    c.fillText = ecrire as never;
+  }
+}
+function ecrirePastilles0(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: string, langue = "en") {
   const [x, y, l, h] = z.box;
   const depart = z.taille ?? 60;
   const pasK = z.pas ?? 1.4;
@@ -281,8 +315,8 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
       rectArrondi(ctx, q.x0, q.y0, q.x1 - q.x0, q.y1 - q.y0 + 1, r);
       ctx.fill();
     }
-    ctx.fillStyle = NOIR;
-    for (const [i, s] of lignes.entries()) ctx.fillText(s, cx - ctx.measureText(s).width / 2, (boites[i].y0 + boites[i].y1) / 2 + t * 0.36);
+    ctx.fillStyle = z.couleur ?? NOIR;
+    for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : cx - ctx.measureText(s).width / 2, (boites[i].y0 + boites[i].y1) / 2 + t * 0.36);
     return;
   }
   // 3. Sinon, un seul bloc arrondi qui contient sa forme et tout notre texte : propre, sans reste de la sienne.
@@ -292,7 +326,7 @@ function ecrirePastilles(ctx: Ctx, z: Zone, texte: string, forme: Forme, ou: str
   const by0 = Math.max(4, Math.min(boites[0].y0 - t * 0.18, haut - 1)), by1 = Math.min(H - 4, Math.max(boites.at(-1)!.y1 + t * 0.18, bas + 1));
   rectArrondi(ctx, bx0, by0, bx1 - bx0, by1 - by0, Math.min(t * 0.45, 34));
   ctx.fill();
-  ctx.fillStyle = NOIR;
+  ctx.fillStyle = z.couleur ?? NOIR;
   const yc = (by0 + by1) / 2 - (lignes.length * pas) / 2;
   const mx = (bx0 + bx1) / 2;
   for (const [i, s] of lignes.entries()) ctx.fillText(s, z.aligne === "gauche" ? x + (z.retrait ?? 0) : mx - ctx.measureText(s).width / 2, yc + i * pas + pas / 2 + t * 0.36);
@@ -385,6 +419,33 @@ function rangs(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   }
   ctx.putImageData(img, x, y);
 }
+/** Repeint au rose du fond ses pixels d'encre (noir, et le noir fondu dans le rose), pas le reste. */
+function encre(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
+  const img = ctx.getImageData(x, y, l, h);
+  const d = img.data;
+  const P = [d[0], d[1], d[2]];
+  const n2 = P[0] ** 2 + P[1] ** 2 + P[2] ** 2;
+  const n = l * h, m = new Uint8Array(n);
+  for (let q = 0; q < n; q++) {
+    const k = q * 4;
+    const t = (d[k] * P[0] + d[k + 1] * P[1] + d[k + 2] * P[2]) / n2;
+    const r = Math.hypot(d[k] - t * P[0], d[k + 1] - t * P[1], d[k + 2] - t * P[2]);
+    if (r < 22 && t < 0.97) m[q] = 1;
+  }
+  // Son halo (le JPEG éclaircit le bord des lettres) : à 3 px de l'encre, ce qui reste proche du rose.
+  for (let q = 0; q < n; q++) {
+    const k = q * 4, i = q % l, j = (q - i) / l;
+    let pres = m[q] === 1;
+    for (let dj = -3; dj <= 3 && !pres; dj++) for (let di = -3; di <= 3 && !pres; di++) {
+      const ii = i + di, jj = j + dj;
+      if (ii >= 0 && jj >= 0 && ii < l && jj < h && m[jj * l + ii] === 1) pres = true;
+    }
+    const t = (d[k] * P[0] + d[k + 1] * P[1] + d[k + 2] * P[2]) / n2;
+    const r = Math.hypot(d[k] - t * P[0], d[k + 1] - t * P[1], d[k + 2] - t * P[2]);
+    if (pres && (m[q] === 1 || (r < 60 && t < 0.99) || Math.hypot(d[k] - P[0], d[k + 1] - P[1], d[k + 2] - P[2]) < 60)) for (let c = 0; c < 3; c++) d[k + c] = P[c];
+  }
+  ctx.putImageData(img, x, y);
+}
 /** Recopie la photo décalée de (dx, dy) sur la zone, bords fondus sur 14 px. */
 function rapiecer(ctx: Ctx, src: Image, [x, y, l, h]: Zone["box"], [dx, dy]: [number, number]) {
   const f = 14;
@@ -446,6 +507,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       await remplacer(ctx, z.box, z.src);
     } else if (z.type === "efface") {
       if (z.decalage) rapiecer(ctx, src, z.box, z.decalage);
+      else if (z.encre) encre(ctx, z.box);
       else rangs(ctx, z.box);
     }
     else if (z.type === "calyra") {

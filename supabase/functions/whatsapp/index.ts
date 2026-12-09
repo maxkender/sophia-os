@@ -45,6 +45,9 @@
  *                          support_metriques_max éteint par défaut ; { simuler: true } : le texte seulement ; { forcer: true } :
  *                          hors de l'heure ; { jour: "AAAA-MM-JJ" } : un autre jour que la veille.
  *        soumettre_modele_max soumet à Meta le modèle os_new_issue (hors fenêtre de 24 h) ; ne change rien aux envois.
+ *        soumettre_modele_bienvenue_courte (09/12, OK de Max) soumet à Meta welcome_start_short dans ses 12 langues
+ *                          (whatsapp_bienvenue_courte.ts) ; ce qui existe déjà chez Meta est sauté ; { simuler: true } :
+ *                          rien n'est soumis. Rien n'est envoyé à personne ; les bienvenues y passent une fois APPROVED.
  *        Webhook : une réponse de Max (son numéro seulement) qui cite un problème ou commence par son code est traitée
  *        là (réponse au posteur, « règle: », analyse) ; tout autre message suit son chemin habituel.
  *
@@ -63,6 +66,7 @@ import { relancesBloquees } from "../_shared/stop.ts";
 import { ligneCaptureWhatsApp } from "../_shared/support_captures.ts";
 import { analyseRepondre, maxMetriques, maxProblemes, maxRecap, maxVendredi, reponseMax } from "./max.ts";
 import { MODELE_MAX_PROBLEME } from "../_shared/whatsapp_max.ts";
+import { LANGUES_BIENVENUE_COURTE, modeleBienvenueCourte } from "../_shared/whatsapp_bienvenue_courte.ts";
 import { deciderRelance, type FaitsRelance, paysRelance } from "../_shared/whatsapp_relances.ts";
 import { refusWhatsAppV2, v2Actif } from "../_shared/relances_v2.ts";
 import {
@@ -113,6 +117,8 @@ Deno.serve(async (request) => {
       // 05/12 (Max, 0975) : les métriques du support de la veille, derrière support_metriques_max (éteint par défaut).
       case "max_metriques": return json(await maxMetriques(db, { simuler: body.simuler === true, forcer: body.forcer === true, jour: body.jour }));
       case "soumettre_modele_max": return json(await soumettreModelesV2(db, [MODELE_MAX_PROBLEME]));
+      // 09/12 (OK de Max) : la bienvenue courte (erreur 132005 de welcome_start traduit), dans ses 12 langues.
+      case "soumettre_modele_bienvenue_courte": return json(await soumettreBienvenueCourte(db, body.simuler === true));
       case "abonner": return json(await abonner(db));
       case "profil": return json(await profil(db, body));
       case "test_modeles": return json(await testModeles(db));
@@ -551,6 +557,49 @@ async function soumettreModeleMellowEtape(db: Db, simuler: boolean, categorieVou
       nom: m.nom, langue, categorie: categorieVoulue, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
     }).then(() => null, () => null);
     resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? null, erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
+/**
+ * 09/12 (OK de Max) : welcome_start_short, traduit à la main (whatsapp_bienvenue_courte.ts), soumis à Meta dans chaque
+ * langue (UTILITY), l'anglais d'abord. Ce qui existe déjà chez Meta (même nom, même langue, quel que soit son statut)
+ * est sauté ; arrêt à la première erreur de limite ; si Meta impose une autre catégorie (il a reclassé une langue), un
+ * nouvel essai dans celle-là. Chaque soumission est gardée dans whatsapp_modeles_soumissions. Rien n'est envoyé.
+ */
+async function soumettreBienvenueCourte(db: Db, simuler: boolean) {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_BIENVENUE_COURTE) {
+    const m = modeleBienvenueCourte(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    const soumettre = async (categorie: string) => {
+      const requete = requeteModele(m, langue, categorie);
+      const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+      if (limiteMeta(r.erreur)) limite = true;
+      await db.from("whatsapp_modeles_soumissions").insert({
+        nom: m.nom, langue, categorie, requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+      }).then(() => null, () => null);
+      return r;
+    };
+    let categorie = "UTILITY";
+    let r = await soumettre(categorie);
+    const imposee = !r.ok && !limite ? categorieImposeeParMeta(r.erreur, categorie) : null;
+    if (imposee) {
+      categorie = imposee;
+      r = await soumettre(categorie);
+    }
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? categorie, erreur: r.erreur });
   }
   if (!simuler) await modelesSync(db);
   return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };

@@ -9,6 +9,7 @@ import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.t
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
 import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
 import { cleBienvenue, dateLocale, echeanceTexte, joursEntre, jourSemaineLocal, type TypeRelance } from "./whatsapp_relances.ts";
+import { nomBienvenue, VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 
 /** 23/11 (Max) : l'identité légale de la société, affichée sur le site, en tête du contrat et dans les mentions légales. */
 export const SOCIETE = {
@@ -910,6 +911,34 @@ export function texteRappel(
   };
 }
 
+/**
+ * 09/12 (Max, « oui pour 8 ») : le rappel J+1 d'un posteur signé qui ne s'est jamais connecté (étape « dashboard » due
+ * à J+1) porte un lien « Set my password » NEUF, créé à l'envoi (mot_de_passe_lien_creer : usage unique, 14 jours) :
+ * celui de la bienvenue a pu être perdu, déjà ouvert, ou rester dans les spams. Court, en anglais (traduit à l'envoi
+ * dans la langue du candidat) ; les autres étapes dues le même jour sont sur la checklist, qu'il voit une fois connecté.
+ */
+export function rappelJ1SansConnexion(dus: readonly RappelDu[]): boolean {
+  return dus.some((d) => d.etape === "dashboard" && d.rang === "j1");
+}
+
+export function texteRappelMotDePasse(v: {
+  prenom: string; lien: string; login?: string | null; lundi: string; limite: string; avantDepart: boolean; checklist: string;
+}): { objet: string; corps: string; bouton: string } {
+  return {
+    objet: "Your new link to set your password",
+    corps: [
+      `Hi ${v.prenom},`,
+      "You haven't logged in to your Vik Studios dashboard yet. Here is a new personal link to choose your password " +
+      `(it works once, for 14 days): ${v.lien}`,
+      ...(v.login ? [`Your login: ${v.login}`] : []),
+      `Then log in to your dashboard (${LIEN_DASHBOARD_OS}): your next steps are there` +
+      (v.avantDepart ? `, to do before ${v.limite} so you can start on ${v.lundi}.` : "."),
+      `Link expired or already used? Open your checklist (${v.checklist}) to get a new one.`,
+    ].join("\n\n"),
+    bouton: "Set my password",
+  };
+}
+
 export type TypeMessageJoin =
   | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee";
 export const TYPES_MESSAGE_JOIN: readonly TypeMessageJoin[] = [
@@ -1075,10 +1104,12 @@ export function whatsappsBienvenue(o: {
   const prenom = (o.prenom ?? "").trim().split(/\s+/)[0] || "there";
   const handle = (o.handle ?? "").replace(/^@+/, "").trim();
   const cle = o.profileId ? cleBienvenue(o.profileId) : `join_acces:${o.candidatureId}`;
-  const bienvenue: WhatsAppJoin | null = handle && o.approuves.has("welcome_start")
+  // 09/12 : welcome_start_short dès qu'il est APPROVED (sinon welcome_start), la vidéo en lien court (erreur 132005).
+  const nomWelcome = nomBienvenue(o.approuves);
+  const bienvenue: WhatsAppJoin | null = handle && nomWelcome
     ? {
-      nom: "welcome_start", cle, motif: "relance:welcome_start",
-      variables: [prenom, lundiLisible(o.lundi), echeanceTexte(o.lundi), handle, VIDEO_GUIDE_URL],
+      nom: nomWelcome, cle, motif: "relance:welcome_start",
+      variables: [prenom, lundiLisible(o.lundi), echeanceTexte(o.lundi), handle, VIDEO_GUIDE_COURT],
     }
     : null;
   if (o.lienPersonnel && o.profileId) {

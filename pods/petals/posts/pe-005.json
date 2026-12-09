@@ -1,0 +1,662 @@
+{
+  "id": "pe-005",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+    "vues": 12500,
+    "publie_le": "2026-11-28",
+    "accroche": "how to protect your energy as a highly sensitive person (small daily habits that keep you from burning out)"
+  },
+  "titre": {
+    "en": "how to protect your energy as a highly sensitive person",
+    "hu": "így védd az energiádat érzékeny emberként",
+    "sr": "kako da zaštitiš energiju kao visoko osetljiva osoba",
+    "it": "come proteggere la tua energia da persona altamente sensibile",
+    "pt-BR": "como proteger sua energia sendo uma pessoa altamente sensível",
+    "ro": "cum să-ți protejezi energia ca persoană foarte sensibilă",
+    "el": "προστάτεψε την ενέργειά σου ως πολύ ευαίσθητο άτομο"
+  },
+  "legendes": {
+    "en": "small daily habits that keep you from burning out #highlysensitiveperson #hsp #protectyourenergy #journaling #selfcare",
+    "hu": "apró napi szokások, amelyek megóvnak a kiégéstől\n\n#érzékenyember #hsp #energia #önismeret #öngondoskodás",
+    "sr": "male svakodnevne navike koje te čuvaju od izgaranja\n\n#visokoosetljivaosoba #hsp #energija #mir #brigaosebi",
+    "it": "piccole abitudini quotidiane che ti evitano di bruciarti\n\n#personaaltamentesensibile #hsp #proteggilatuaenergia #benessere #curadisé",
+    "pt-BR": "pequenos hábitos diários que te impedem de se esgotar\n\n#pessoaaltamentesensivel #hsp #protejasuaenergia #autocuidado #bemestar",
+    "ro": "mici obiceiuri zilnice care te feresc de epuizare\n\n#persoanăfoartesensibilă #hsp #energie #liniște #grijădesine",
+    "el": "μικρές συνήθειες που σε γλιτώνουν από την εξουθένωση\n\n#ευαισθησία #hsp #ενέργεια #ηρεμία #αυτοφροντίδα"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7242352903993985818"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7713056639561043213/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 1
+    },
+    "images/source/7713056639561043213/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 2
+    },
+    "images/source/7713056639561043213/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 3
+    },
+    "images/source/7713056639561043213/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 4
+    },
+    "images/source/7713056639561043213/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 5
+    },
+    "images/source/7713056639561043213/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 6
+    },
+    "images/source/7713056639561043213/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7713056639561043213",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/vermeer-luth.jpg": {
+      "musee": "The Met",
+      "id": "437880",
+      "titre": "Young Woman with a Lute",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1662–63",
+      "url": "https://www.metmuseum.org/art/collection/search/437880"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          95,
+          560,
+          890,
+          345
+        ]
+      ],
+      "obstacles": [
+        [
+          78,
+          126,
+          300,
+          384
+        ],
+        [
+          678,
+          948,
+          324,
+          396
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 541,
+          "base": 629.3,
+          "taille": 70.2,
+          "pas": 91,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 51.8,
+          "pas": 66,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.7,
+          "base": 816.1,
+          "align": "centre",
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7713056639561043213/1.jpg",
+      "en": {
+        "t": "how to protect your energy\nas a _highly sensitive person_",
+        "s": "(small daily habits that keep you _from_\n_burning out_)"
+      },
+      "hu": {
+        "t": "így védd az energiádat\n_érzékeny emberként_",
+        "s": "(apró napi szokások, amelyek _megóvnak_\n_a kiégéstől_)"
+      },
+      "sr": {
+        "t": "kako da zaštitiš energiju\nkao _visoko osetljiva osoba_",
+        "s": "(male svakodnevne navike koje te _čuvaju_\n_od izgaranja_)"
+      },
+      "it": {
+        "t": "come proteggere la tua energia\nda _persona altamente sensibile_",
+        "s": "(piccole abitudini quotidiane che ti _evitano_\n_di bruciarti_)"
+      },
+      "pt-BR": {
+        "t": "como proteger sua energia\nsendo uma _pessoa altamente sensível_",
+        "s": "(pequenos hábitos diários que te _impedem_\n_de se esgotar_)"
+      },
+      "ro": {
+        "t": "cum să-ți protejezi energia\nca _persoană foarte sensibilă_",
+        "s": "(mici obiceiuri zilnice care te _feresc_\n_de epuizare_)"
+      },
+      "el": {
+        "t": "προστάτεψε την ενέργειά σου\nως _πολύ ευαίσθητο άτομο_",
+        "s": "(μικρές συνήθειες που σε _γλιτώνουν_\n_από την εξουθένωση_)"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          115,
+          900,
+          380
+        ]
+      ],
+      "obstacles": [
+        [
+          360,
+          552,
+          642,
+          522
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 169.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45.2,
+          "largeur": 870,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 247.3
+        }
+      ],
+      "image": "images/source/7713056639561043213/2.jpg",
+      "en": {
+        "t": "build quiet into your day",
+        "c": "don't wait until you're overwhelmed to look for silence. schedule it like an appointment: ten minutes in the car before going inside, a walk without headphones, your phone face down during lunch. _small pockets of quiet keep your nervous system from overflowing_, so you have energy left for the people and things you love."
+      },
+      "hu": {
+        "t": "építs csendet a napodba",
+        "c": "ne várd meg, amíg túlterhelt leszel, hogy csendet keress. ütemezd be, mint egy találkozót: tíz perc az autóban, mielőtt bemész, egy séta fülhallgató nélkül, a telefonod lefordítva ebéd közben. _a csend apró szigetei megóvják az idegrendszeredet a túlcsordulástól_, így marad energiád azokra, akiket és amiket szeretsz."
+      },
+      "sr": {
+        "t": "ugradi tišinu u svoj dan",
+        "c": "ne čekaj da budeš preopterećena da bi tražila tišinu. zakaži je kao sastanak: deset minuta u kolima pre nego što uđeš, šetnja bez slušalica, telefon okrenut naopako tokom ručka. _mali džepovi tišine čuvaju tvoj nervni sistem od prelivanja_, pa ti ostane energije za ljude i stvari koje voliš."
+      },
+      "it": {
+        "t": "costruisci il silenzio nella tua giornata",
+        "c": "non aspettare di essere sopraffatta per cercare il silenzio. programmalo come un appuntamento: dieci minuti in macchina prima di entrare, una passeggiata senza cuffie, il telefono a faccia in giù a pranzo. _piccole tasche di quiete evitano che il tuo sistema nervoso trabocchi_, così ti resta energia per le persone e le cose che ami."
+      },
+      "pt-BR": {
+        "t": "coloque silêncio no seu dia",
+        "c": "não espere ficar sobrecarregada para procurar silêncio. marque como um compromisso: dez minutos no carro antes de entrar, uma caminhada sem fone, o celular virado para baixo no almoço. _pequenos momentos de quietude impedem seu sistema nervoso de transbordar_, e sobra energia para as pessoas e coisas que você ama."
+      },
+      "ro": {
+        "t": "construiește liniște în ziua ta",
+        "c": "nu aștepta să fii copleșită ca să cauți liniștea. programeaz-o ca pe o întâlnire: zece minute în mașină înainte să intri, o plimbare fără căști, telefonul cu fața în jos la prânz. _micile buzunare de liniște îți feresc sistemul nervos de revărsare_, așa că îți rămâne energie pentru oamenii și lucrurile pe care le iubești."
+      },
+      "el": {
+        "t": "χτίσε ησυχία μέσα στη μέρα σου",
+        "c": "μην περιμένεις να πνιγείς για να ψάξεις ησυχία. βάλ' τη στο πρόγραμμα σαν ραντεβού: δέκα λεπτά στο αυτοκίνητο πριν μπεις μέσα, μια βόλτα χωρίς ακουστικά, το κινητό ανάποδα στο μεσημεριανό. _μικρές στιγμές ησυχίας κρατούν το νευρικό σου σύστημα από το να ξεχειλίσει_, και σου μένει ενέργεια για όσους και όσα αγαπάς."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          900,
+          905,
+          320
+        ]
+      ],
+      "obstacles": [
+        [
+          78,
+          504,
+          456,
+          342
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 954.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 880,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 1033.3
+        },
+        {
+          "id": "d",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 880,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 73
+        }
+      ],
+      "image": "images/source/7713056639561043213/3.jpg",
+      "en": {
+        "t": "leave _before you're drained_",
+        "c": "you don't have to stay until the very end of every party, dinner or call. highly sensitive people simply get tired sooner.",
+        "d": "_leaving early is not rude, it's maintenance_. a kind \"i'm heading home, this was lovely\" is enough."
+      },
+      "hu": {
+        "t": "menj el, _mielőtt kimerülsz_",
+        "c": "nem kell maradnod minden buli, vacsora vagy hívás legvégéig. az érzékeny emberek egyszerűen hamarabb elfáradnak.",
+        "d": "_korán elmenni nem udvariatlanság, hanem karbantartás_. egy kedves „megyek haza, jó volt” elég."
+      },
+      "sr": {
+        "t": "idi _pre nego što se iscrpiš_",
+        "c": "ne moraš da ostaneš do samog kraja svake žurke, večere ili poziva. visoko osetljivi ljudi se jednostavno brže umore.",
+        "d": "_rani odlazak nije nepristojan, to je održavanje_. ljubazno \"idem kući, bilo je divno\" je dovoljno."
+      },
+      "it": {
+        "t": "vai via _prima di svuotarti_",
+        "c": "non devi restare fino alla fine di ogni festa, cena o chiamata. le persone altamente sensibili semplicemente si stancano prima.",
+        "d": "_andare via presto non è maleducato, è manutenzione_. un gentile \"vado a casa, è stato bello\" basta."
+      },
+      "pt-BR": {
+        "t": "saia _antes de se esgotar_",
+        "c": "você não precisa ficar até o fim de toda festa, jantar ou ligação. pessoas altamente sensíveis simplesmente se cansam mais cedo.",
+        "d": "_sair cedo não é falta de educação, é manutenção_. um gentil \"vou pra casa, foi ótimo\" já basta."
+      },
+      "ro": {
+        "t": "pleacă _înainte să te golești_",
+        "c": "nu trebuie să rămâi până la capătul fiecărei petreceri, cine sau apel. oamenii foarte sensibili pur și simplu obosesc mai repede.",
+        "d": "_să pleci devreme nu e nepoliticos, e întreținere_. un „plec acasă, a fost minunat” spus cu drag e de ajuns."
+      },
+      "el": {
+        "t": "φύγε _πριν αδειάσεις_",
+        "c": "δεν χρειάζεται να μένεις μέχρι το τέλος κάθε πάρτι, δείπνου ή τηλεφωνήματος. οι πολύ ευαίσθητοι άνθρωποι απλώς κουράζονται πιο γρήγορα.",
+        "d": "_το να φεύγεις νωρίς δεν είναι αγένεια, είναι συντήρηση_. ένα ευγενικό «πάω σπίτι, ήταν υπέροχα» αρκεί."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          115,
+          900,
+          335
+        ]
+      ],
+      "obstacles": [
+        [
+          150,
+          510,
+          402,
+          402
+        ],
+        [
+          612,
+          726,
+          306,
+          312
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 168.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 880,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 248.3
+        }
+      ],
+      "image": "images/source/7713056639561043213/4.jpg",
+      "en": {
+        "t": "ask yourself whose feeling this is",
+        "c": "when your mood suddenly drops, pause and check: did something happen to me, or did i just absorb someone else's day? naming it creates distance. _you can care about their feelings without carrying them home_. a quick walk, a shower or changing rooms helps your body let it go."
+      },
+      "hu": {
+        "t": "kérdezd meg, kinek az érzése ez",
+        "c": "amikor hirtelen leesik a hangulatod, állj meg és nézd meg: történt velem valami, vagy csak magamba szívtam valaki más napját? ha megnevezed, távolságot teremtesz. _törődhetsz az érzéseivel anélkül, hogy hazavinnéd őket_. egy rövid séta, egy zuhany vagy egy másik szoba segít a testednek elengedni."
+      },
+      "sr": {
+        "t": "pitaj se čije je ovo osećanje",
+        "c": "kad ti raspoloženje naglo padne, zastani i proveri: da li se meni nešto desilo, ili sam samo upila nečiji tuđi dan? kad to imenuješ, stvaraš distancu. _možeš da brineš o njihovim osećanjima, a da ih ne nosiš kući_. kratka šetnja, tuš ili promena sobe pomažu telu da to pusti."
+      },
+      "it": {
+        "t": "chiediti di chi è questa emozione",
+        "c": "quando il tuo umore crolla all'improvviso, fermati e controlla: è successo qualcosa a me, o ho solo assorbito la giornata di qualcun altro? dargli un nome crea distanza. _puoi avere a cuore i suoi sentimenti senza portarteli a casa_. una passeggiata, una doccia o cambiare stanza aiuta il tuo corpo a lasciarli andare."
+      },
+      "pt-BR": {
+        "t": "pergunte de quem é esse sentimento",
+        "c": "quando seu humor cai de repente, pare e confira: aconteceu algo comigo, ou só absorvi o dia de outra pessoa? dar nome a isso cria distância. _você pode se importar com o que ela sente sem levar isso para casa_. uma caminhada rápida, um banho ou trocar de cômodo ajuda seu corpo a soltar."
+      },
+      "ro": {
+        "t": "întreabă-te al cui e sentimentul ăsta",
+        "c": "când starea ți se prăbușește brusc, oprește-te și verifică: mi s-a întâmplat ceva, sau doar am absorbit ziua altcuiva? când îl numești, creezi distanță. _poți să-ți pese de ce simte fără să iei asta acasă_. o plimbare scurtă, un duș sau altă cameră îți ajută corpul să lase totul să plece."
+      },
+      "el": {
+        "t": "ρώτα: τίνος συναίσθημα είναι αυτό;",
+        "c": "όταν η διάθεσή σου πέφτει ξαφνικά, σταμάτα και έλεγξε: συνέβη κάτι σε μένα ή απλώς ρούφηξα τη μέρα κάποιου άλλου; όταν το ονομάζεις, παίρνεις απόσταση. _μπορείς να νοιάζεσαι για όσα νιώθει χωρίς να τα κουβαλάς σπίτι_. μια βόλτα, ένα ντους ή ένα άλλο δωμάτιο βοηθά το σώμα σου να τα αφήσει."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          835,
+          880,
+          360
+        ]
+      ],
+      "obstacles": [
+        [
+          450,
+          120,
+          552,
+          660
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 889.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 850,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 968.3
+        },
+        {
+          "id": "d",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 850,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 73
+        }
+      ],
+      "image": "images/source/7713056639561043213/5.jpg",
+      "en": {
+        "t": "make your space soft on purpose",
+        "c": "light, noise and clutter affect you more than most. that's not being dramatic, it's how your senses work.",
+        "d": "dim the lights at night, keep a corner that feels calm, use earplugs when you need them. _your space can either drain you or refill you_."
+      },
+      "hu": {
+        "t": "tedd puhává a tered, szándékosan",
+        "c": "a fény, a zaj és a rendetlenség jobban hat rád, mint a legtöbb emberre. ez nem drámázás, így működnek az érzékeid.",
+        "d": "este tompítsd a fényeket, legyen egy sarok, ami nyugalmat ad, és használj füldugót, ha kell. _a tered vagy lemerít, vagy feltölt_."
+      },
+      "sr": {
+        "t": "neka tvoj prostor bude mekan, namerno",
+        "c": "svetlo, buka i nered utiču na tebe više nego na većinu. to nije dramatizovanje, tako rade tvoja čula.",
+        "d": "priguši svetla noću, imaj kutak koji deluje mirno, koristi čepiće za uši kad ti trebaju. _tvoj prostor može ili da te isprazni ili da te napuni_."
+      },
+      "it": {
+        "t": "rendi morbido il tuo spazio, di proposito",
+        "c": "luci, rumori e disordine ti colpiscono più che alla maggior parte delle persone. non è esagerare, è così che funzionano i tuoi sensi.",
+        "d": "abbassa le luci la sera, tieni un angolo che ti dia calma, usa i tappi per le orecchie quando servono. _il tuo spazio può svuotarti o ricaricarti_."
+      },
+      "pt-BR": {
+        "t": "deixe seu espaço macio de propósito",
+        "c": "luz, barulho e bagunça te afetam mais do que à maioria. isso não é drama, é como seus sentidos funcionam.",
+        "d": "diminua as luzes à noite, tenha um cantinho que te acalme, use protetor de ouvido quando precisar. _seu espaço pode te esgotar ou te recarregar_."
+      },
+      "ro": {
+        "t": "fă-ți spațiul moale, intenționat",
+        "c": "lumina, zgomotul și dezordinea te afectează mai mult decât pe majoritatea. nu e dramatism, așa funcționează simțurile tale.",
+        "d": "estompează luminile seara, păstrează un colț care te liniștește, folosește dopuri de urechi când ai nevoie. _spațiul tău te poate goli sau te poate reîncărca_."
+      },
+      "el": {
+        "t": "κάνε τον χώρο σου απαλό, επίτηδες",
+        "c": "το φως, ο θόρυβος και η ακαταστασία σε επηρεάζουν περισσότερο απ' ό,τι τους περισσότερους. δεν είναι δράμα, έτσι λειτουργούν οι αισθήσεις σου.",
+        "d": "χαμήλωσε τα φώτα το βράδυ, κράτα μια γωνιά που σε ηρεμεί, φόρα ωτοασπίδες όταν τις χρειάζεσαι. _ο χώρος σου μπορεί να σε αδειάζει ή να σε γεμίζει_."
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/vermeer-luth.jpg",
+        "a": [
+          110,
+          525,
+          420,
+          480
+        ],
+        "cadrage": [
+          0.5,
+          0.45
+        ]
+      },
+      "efface": [
+        [
+          60,
+          95,
+          900,
+          335
+        ],
+        [
+          75,
+          465,
+          535,
+          525
+        ]
+      ],
+      "obstacles": [
+        [
+          636,
+          774,
+          378,
+          510
+        ],
+        [
+          110,
+          525,
+          420,
+          480
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 148.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 860,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 228.3
+        }
+      ],
+      "image": "images/source/7713056639561043213/6.jpg",
+      "en": {
+        "t": "learn something beautiful before bed",
+        "c": "everything you noticed during the day tends to replay the moment you lie down. i give it a softer place to go than my pillow: every night i open the Artura app and learn one painting before i sleep. it helps me set down what i picked up from others, and slowly i'm becoming an expert in something that is only mine."
+      },
+      "hu": {
+        "t": "tanulj valami szépet lefekvés előtt",
+        "c": "minden, amit napközben észrevettél, újra lejátszódik, amint lefekszel. adok neki egy puhább helyet, mint a párnám: minden este megnyitom az Artura appot, és elalvás előtt megtanulok egy festményt. segít letenni, amit másoktól szedtem fel, és lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "nauči nešto lepo pre spavanja",
+        "c": "sve što si primetila tokom dana obično se ponovo odvrti čim legneš. dajem tome mekše mesto od jastuka: svake večeri otvorim aplikaciju Artura i naučim jednu sliku pre nego što zaspim. pomaže mi da spustim ono što sam pokupila od drugih, i polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "impara qualcosa di bello prima di dormire",
+        "c": "tutto quello che hai notato durante il giorno tende a ripartire appena ti sdrai. io gli do un posto più morbido del cuscino: ogni sera apro l'app Artura e imparo un dipinto prima di dormire. mi aiuta a posare ciò che ho raccolto dagli altri, e piano piano sto diventando esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "aprenda algo bonito antes de dormir",
+        "c": "tudo o que você notou durante o dia costuma voltar a passar na cabeça assim que você deita. eu dou a isso um lugar mais macio que o travesseiro: toda noite abro o app Artura e aprendo uma pintura antes de dormir. me ajuda a largar o que peguei dos outros, e aos poucos estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "învață ceva frumos înainte de culcare",
+        "c": "tot ce ai observat peste zi tinde să se reia în minte imediat ce te întinzi. eu îi dau un loc mai moale decât perna: în fiecare seară deschid aplicația Artura și învăț un tablou înainte să adorm. mă ajută să las jos ce am adunat de la alții și, încet, devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "μάθε κάτι όμορφο πριν τον ύπνο",
+        "c": "ό,τι πρόσεξες μέσα στη μέρα τείνει να ξαναπαίζει μόλις ξαπλώσεις. του δίνω ένα πιο απαλό μέρος από το μαξιλάρι μου: κάθε βράδυ ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα πριν κοιμηθώ. με βοηθά να αφήνω κάτω ό,τι μάζεψα από τους άλλους, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου."
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          405,
+          900,
+          325
+        ]
+      ],
+      "obstacles": [
+        [
+          78,
+          120,
+          300,
+          228
+        ],
+        [
+          558,
+          786,
+          444,
+          354
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 80,
+          "base": 459.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 80,
+          "taille": 36.7,
+          "pas": 45,
+          "largeur": 875,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 536.3
+        }
+      ],
+      "image": "images/source/7713056639561043213/7.jpg",
+      "en": {
+        "t": "_protect your yes_",
+        "c": "every plan, favor and conversation costs you more energy than it costs others. so be choosy. say yes to what fills you up and let \"not this time\" be enough. _protecting your energy isn't selfish_, it's how you keep showing up as the caring person you are."
+      },
+      "hu": {
+        "t": "_védd az igenjeidet_",
+        "c": "minden terv, szívesség és beszélgetés több energiádba kerül, mint másokéba. szóval válogass. mondj igent arra, ami feltölt, és legyen elég a „most nem”. _az energiád védelme nem önzés_, így tudsz továbbra is az a gondoskodó ember lenni, aki vagy."
+      },
+      "sr": {
+        "t": "_čuvaj svoje da_",
+        "c": "svaki plan, usluga i razgovor košta te više energije nego druge. zato biraj. reci da onome što te puni i neka \"ne ovaj put\" bude dovoljno. _čuvanje svoje energije nije sebičnost_, tako nastavljaš da budeš brižna osoba koja jesi."
+      },
+      "it": {
+        "t": "_proteggi i tuoi sì_",
+        "c": "ogni piano, favore e conversazione ti costa più energia di quanta ne costi agli altri. quindi scegli. di' sì a ciò che ti riempie e lascia che \"non questa volta\" basti. _proteggere la tua energia non è egoismo_, è il modo in cui continui a esserci come la persona premurosa che sei."
+      },
+      "pt-BR": {
+        "t": "_proteja o seu sim_",
+        "c": "cada plano, favor e conversa custa mais energia para você do que para os outros. então escolha. diga sim ao que te enche e deixe \"dessa vez não\" bastar. _proteger sua energia não é egoísmo_, é como você continua aparecendo como a pessoa cuidadosa que é."
+      },
+      "ro": {
+        "t": "_păzește-ți da-urile_",
+        "c": "fiecare plan, favoare și conversație te costă mai multă energie decât pe alții. așa că alege. spune da la ce te umple și lasă „nu de data asta” să fie de ajuns. _să-ți protejezi energia nu e egoism_, e felul în care continui să fii omul grijuliu care ești."
+      },
+      "el": {
+        "t": "_προστάτεψε τα ναι σου_",
+        "c": "κάθε σχέδιο, χάρη και κουβέντα σού κοστίζει περισσότερη ενέργεια απ' ό,τι στους άλλους. οπότε διάλεγε. πες ναι σε ό,τι σε γεμίζει και άσε το «όχι αυτή τη φορά» να αρκεί. _το να προστατεύεις την ενέργειά σου δεν είναι εγωισμός_, είναι ο τρόπος να μένεις ο τρυφερός άνθρωπος που είσαι."
+      }
+    }
+  ]
+}

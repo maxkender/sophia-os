@@ -1,0 +1,731 @@
+{
+ "id": "tg-071",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "29ccb029-5208-4f2d-bfde-5145684345fc",
+ "titre": {
+  "en": "5 things to do instead of scrolling in bed",
+  "bg": "5 неща вместо скролване в леглото",
+  "cs": "5 věcí, co dělat v posteli místo scrollování",
+  "de": "5 dinge statt im bett zu scrollen",
+  "el": "5 πράγματα να κάνεις αντί για σκρολ στο κρεβάτι",
+  "es-419": "5 cosas para hacer en vez de scrollear en la cama",
+  "fr": "5 choses à faire au lieu de scroller au lit",
+  "hu": "5 dolog görgetés helyett az ágyban",
+  "it": "5 cose da fare invece di scrollare a letto",
+  "lv": "5 lietas, ko darīt gultā skrollēšanas vietā",
+  "pt-BR": "5 coisas para fazer em vez de rolar o feed na cama",
+  "ro": "5 lucruri de făcut în loc să dai scroll în pat",
+  "sr": "5 stvari umesto skrolovanja u krevetu",
+  "tr": "yatakta kaydırmak yerine yapılacak 5 şey"
+ },
+ "legendes": {
+  "en": "#adhd #screentime #sleep #brain #focus",
+  "bg": "#адхд #екранновреме #сън #мозък #фокус",
+  "cs": "#adhd #screentime #spanek #mozek #fokus",
+  "de": "#adhs #bildschirmzeit #schlaf #gehirn #fokus",
+  "el": "#δεπυ #οθονη #υπνος #εγκεφαλος #συγκεντρωση",
+  "es-419": "#tdah #tiempodepantalla #sueño #cerebro #enfoque",
+  "fr": "#tdah #tempsdécran #sommeil #cerveau #concentration",
+  "hu": "#adhd #képernyőidő #alvás #agy #fókusz",
+  "it": "#adhd #tempodischermo #sonno #cervello #concentrazione",
+  "lv": "#adhd #ekrānalaiks #miegs #smadzenes #fokuss",
+  "pt-BR": "#tdah #tempodetela #sono #cerebro #foco",
+  "ro": "#adhd #timpecran #somn #creier #focus",
+  "sr": "#adhd #vremeekrana #san #mozak #fokus",
+  "tr": "#dehb #ekransüresi #uyku #beyin #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-043 (famille gagnante de la boîte du 09/12 : pt-BR 1,4 k, fr 269), titre du parent mot pour mot, autres idées. Couverture : IRM neuve (irm-071). Slide Calyra (« a light evening plate », repas 5234e03d, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0af24fcd), cta Artura A. Les autres : images existantes et Seedream.",
+ "banque": {
+  "images/banque/repas-071.jpg": "5234e03d-c227-4074-a2ae-558081891228",
+  "images/banque/a-marche-cathedrale.jpg": "0af24fcd-686f-4c5a-8928-21cb6d49869e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-071.jpg",
+   "en": {
+    "titre": "5 things to do instead of\nscrolling in bed",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща вместо скролване\nв леглото",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, co dělat v posteli\nmísto scrollování",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge statt\nim bett zu scrollen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα αντί για\nσκρολ στο κρεβάτι",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas para hacer en vez de\nscrollear en la cama",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses à faire au lieu\nde scroller au lit",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog görgetés helyett\naz ágyban",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose da fare invece di\nscrollare a letto",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, ko darīt gultā\nskrollēšanas vietā",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas para fazer em vez\nde rolar o feed na cama",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri de făcut în loc\nsă dai scroll în pat",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari umesto\nskrolovanja u krevetu",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "yatakta kaydırmak yerine\nyapılacak 5 şey",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "knit a few rows",
+    "accroche": "_hands busy_, mind _quiet_",
+    "colonne": [
+     "repetitive hand movements give a restless brain something steady to do, and the row count is a built in finish line"
+    ],
+    "chute": "five rows before you turn off the light"
+   },
+   "bg": {
+    "nom": "изплети няколко реда",
+    "accroche": "_заети ръце_, _тих_ ум",
+    "colonne": [
+     "повтарящите се движения на ръцете дават на неспокойния мозък нещо постоянно за вършене, а броят редове е вградена финална линия"
+    ],
+    "chute": "пет реда, преди да угасиш лампата"
+   },
+   "cs": {
+    "nom": "upleť pár řad",
+    "accroche": "_ruce zaměstnané_, mysl _tichá_",
+    "colonne": [
+     "opakované pohyby rukou dají neklidnému mozku něco stálého a počet řad je vestavěná cílová čára"
+    ],
+    "chute": "pět řad, než zhasneš"
+   },
+   "de": {
+    "nom": "ein paar reihen stricken",
+    "accroche": "_hände beschäftigt_, kopf _ruhig_",
+    "colonne": [
+     "wiederholte handbewegungen geben einem unruhigen gehirn etwas stetiges zu tun, und die reihenzahl ist eine eingebaute ziellinie"
+    ],
+    "chute": "fünf reihen, bevor du das licht ausmachst"
+   },
+   "el": {
+    "nom": "πλέξε μερικές σειρές",
+    "accroche": "_χέρια απασχολημένα_, μυαλό _ήσυχο_",
+    "colonne": [
+     "οι επαναλαμβανόμενες κινήσεις δίνουν σε έναν ανήσυχο εγκέφαλο κάτι σταθερό να κάνει, και το μέτρημα των σειρών είναι έτοιμος τερματισμός"
+    ],
+    "chute": "πέντε σειρές πριν σβήσεις το φως"
+   },
+   "es-419": {
+    "nom": "teje unas cuantas filas",
+    "accroche": "_manos ocupadas_, mente _tranquila_",
+    "colonne": [
+     "los movimientos repetitivos le dan a un cerebro inquieto algo constante que hacer, y contar las filas es una meta incluida"
+    ],
+    "chute": "cinco filas antes de apagar la luz"
+   },
+   "fr": {
+    "nom": "tricoter quelques rangs",
+    "accroche": "_mains occupées_, esprit _calme_",
+    "colonne": [
+     "les gestes répétitifs donnent à un cerveau agité quelque chose de stable à faire, et le compte des rangs est une ligne d'arrivée intégrée"
+    ],
+    "chute": "cinq rangs avant d'éteindre la lumière"
+   },
+   "hu": {
+    "nom": "kössél pár sort",
+    "accroche": "_elfoglalt kéz_, _csendes_ elme",
+    "colonne": [
+     "az ismétlődő kézmozdulatok egyenletes teendőt adnak a nyugtalan agynak, a sorok száma pedig beépített célvonal"
+    ],
+    "chute": "öt sor, mielőtt lekapcsolod a lámpát"
+   },
+   "it": {
+    "nom": "qualche giro a maglia",
+    "accroche": "_mani occupate_, mente _quieta_",
+    "colonne": [
+     "i movimenti ripetitivi danno a un cervello agitato qualcosa di stabile da fare, e il conteggio dei giri è un traguardo già incluso"
+    ],
+    "chute": "cinque giri prima di spegnere la luce"
+   },
+   "lv": {
+    "nom": "noadi pāris rindas",
+    "accroche": "_rokas aizņemtas_, prāts _mierīgs_",
+    "colonne": [
+     "atkārtotas rokas kustības dod nemierīgām smadzenēm kaut ko stabilu, un rindu skaits ir iebūvēta finiša līnija"
+    ],
+    "chute": "piecas rindas pirms gaismas izslēgšanas"
+   },
+   "pt-BR": {
+    "nom": "tricote algumas carreiras",
+    "accroche": "_mãos ocupadas_, mente _quieta_",
+    "colonne": [
+     "movimentos repetitivos das mãos dão ao cérebro inquieto algo constante para fazer, e a contagem de carreiras já é uma linha de chegada"
+    ],
+    "chute": "cinco carreiras antes de apagar a luz"
+   },
+   "ro": {
+    "nom": "tricotează câteva rânduri",
+    "accroche": "_mâini ocupate_, minte _liniștită_",
+    "colonne": [
+     "mișcările repetitive ale mâinilor îi dau unui creier neliniștit ceva constant de făcut, iar numărul de rânduri e o linie de sosire încorporată"
+    ],
+    "chute": "cinci rânduri înainte să stingi lumina"
+   },
+   "sr": {
+    "nom": "pleti nekoliko redova",
+    "accroche": "_zauzete ruke_, _tih_ um",
+    "colonne": [
+     "ponavljajući pokreti ruku daju nemirnom mozgu nešto ravnomerno da radi, a broj redova je ugrađena završna linija"
+    ],
+    "chute": "pet redova pre nego što ugasiš svetlo"
+   },
+   "tr": {
+    "nom": "birkaç sıra örgü",
+    "accroche": "_eller meşgul_, zihin _sakin_",
+    "colonne": [
+     "tekrarlayan el hareketleri huzursuz bir beyne sabit bir iş verir, sıra sayısı da hazır bir bitiş çizgisidir"
+    ],
+    "chute": "ışığı kapatmadan önce beş sıra"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-071.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a light evening plate",
+    "accroche": "fruit _instead of_ the _feed_",
+    "colonne": [
+     "a plate of fruit in the evening is a calm ritual, and eating it slowly keeps your hands away from the phone",
+     "i snap my evening plate with the calyra app to see what's actually in it"
+    ],
+    "chute": "berries, mango and kiwi on one plate"
+   },
+   "bg": {
+    "nom": "лека вечеря",
+    "accroche": "плодове _вместо_ _фийда_",
+    "colonne": [
+     "чиния с плодове вечер е спокоен ритуал, а бавното ѝ ядене държи ръцете ти далеч от телефона",
+     "снимам вечерята си с приложението calyra, за да видя какво има в нея всъщност"
+    ],
+    "chute": "горски плодове, манго и киви в една чиния"
+   },
+   "cs": {
+    "nom": "lehký večerní talíř",
+    "accroche": "ovoce _místo_ feedu",
+    "colonne": [
+     "talíř ovoce večer je klidný rituál a pomalé jedení drží ruce dál od telefonu",
+     "večerní talíř vyfotím v aplikaci calyra, abych viděl, co v něm opravdu je"
+    ],
+    "chute": "bobule, mango a kiwi na jednom talíři"
+   },
+   "de": {
+    "nom": "ein leichter abendteller",
+    "accroche": "obst _statt_ _feed_",
+    "colonne": [
+     "ein teller obst am abend ist ein ruhiges ritual, und langsames essen hält deine hände vom handy fern",
+     "ich fotografiere meinen abendteller mit der calyra-app, um zu sehen, was wirklich drin ist"
+    ],
+    "chute": "beeren, mango und kiwi auf einem teller"
+   },
+   "el": {
+    "nom": "ένα ελαφρύ βραδινό πιάτο",
+    "accroche": "φρούτα _αντί για_ το _feed_",
+    "colonne": [
+     "ένα πιάτο φρούτα το βράδυ είναι ένα ήρεμο τελετουργικό, και αν το φας αργά κρατάς τα χέρια σου μακριά από το κινητό",
+     "φωτογραφίζω το βραδινό μου πιάτο με την εφαρμογή calyra για να δω τι έχει πραγματικά"
+    ],
+    "chute": "κόκκινα φρούτα, μάνγκο και ακτινίδιο σε ένα πιάτο"
+   },
+   "es-419": {
+    "nom": "un plato ligero de noche",
+    "accroche": "fruta _en vez del_ _feed_",
+    "colonne": [
+     "un plato de fruta de noche es un ritual tranquilo, y comerlo despacio mantiene tus manos lejos del celular",
+     "le tomo foto a mi plato de la noche con la app calyra para ver qué tiene realmente"
+    ],
+    "chute": "frutos rojos, mango y kiwi en un plato"
+   },
+   "fr": {
+    "nom": "une assiette légère le soir",
+    "accroche": "des fruits _à la place_ du _fil_",
+    "colonne": [
+     "une assiette de fruits le soir est un rituel calme, et la manger lentement éloigne tes mains du téléphone",
+     "je prends mon assiette du soir en photo avec l'appli calyra pour voir ce qu'il y a vraiment dedans"
+    ],
+    "chute": "fruits rouges, mangue et kiwi dans une assiette"
+   },
+   "hu": {
+    "nom": "könnyű esti tányér",
+    "accroche": "_gyümölcs_ a feed _helyett_",
+    "colonne": [
+     "az esti gyümölcstányér nyugodt rituálé, és ha lassan eszed, a kezed távol marad a telefontól",
+     "az esti tányért lefotózom a calyra alkalmazással, hogy lássam, mi van benne valójában"
+    ],
+    "chute": "bogyók, mangó és kivi egy tányéron"
+   },
+   "it": {
+    "nom": "un piatto leggero la sera",
+    "accroche": "frutta _al posto del_ _feed_",
+    "colonne": [
+     "un piatto di frutta la sera è un rituale calmo, e mangiarlo lentamente tiene le mani lontane dal telefono",
+     "fotografo il piatto della sera con l'app calyra per vedere cosa c'è davvero dentro"
+    ],
+    "chute": "frutti di bosco, mango e kiwi in un piatto"
+   },
+   "lv": {
+    "nom": "viegls vakara šķīvis",
+    "accroche": "augļi _lentes_ vietā",
+    "colonne": [
+     "šķīvis ar augļiem vakarā ir mierīgs rituāls, un lēna ēšana notur rokas tālāk no telefona",
+     "es nofotografēju vakara šķīvi ar lietotni calyra, lai redzētu, kas tajā patiesībā ir"
+    ],
+    "chute": "ogas, mango un kivi uz viena šķīvja"
+   },
+   "pt-BR": {
+    "nom": "um prato leve à noite",
+    "accroche": "_fruta_ no lugar do _feed_",
+    "colonne": [
+     "um prato de frutas à noite é um ritual calmo, e comer devagar mantém suas mãos longe do celular",
+     "eu fotografo meu prato da noite com o app calyra para ver o que realmente tem nele"
+    ],
+    "chute": "frutas vermelhas, manga e kiwi num prato"
+   },
+   "ro": {
+    "nom": "o farfurie ușoară de seară",
+    "accroche": "fructe _în loc de_ _feed_",
+    "colonne": [
+     "o farfurie de fructe seara e un ritual calm, iar mâncatul lent îți ține mâinile departe de telefon",
+     "îmi fotografiez farfuria de seară cu aplicația calyra ca să văd ce e de fapt în ea"
+    ],
+    "chute": "fructe de pădure, mango și kiwi într-o farfurie"
+   },
+   "sr": {
+    "nom": "lagan večernji tanjir",
+    "accroche": "_voće_ umesto _feeda_",
+    "colonne": [
+     "tanjir voća uveče je miran ritual, a sporo jedenje drži ruke daleko od telefona",
+     "večernji tanjir slikam aplikacijom calyra da vidim šta je zapravo u njemu"
+    ],
+    "chute": "bobice, mango i kivi na jednom tanjiru"
+   },
+   "tr": {
+    "nom": "hafif bir akşam tabağı",
+    "accroche": "akış _yerine_ meyve",
+    "colonne": [
+     "akşam bir tabak meyve sakin bir ritüeldir ve yavaş yemek ellerini telefondan uzak tutar",
+     "akşam tabağımı içinde gerçekte ne olduğunu görmek için calyra uygulamasıyla çekiyorum"
+    ],
+    "chute": "bir tabakta çilek, mango ve kivi"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/nuit-fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "watch the city lights",
+    "accroche": "_nothing_ to scroll, _everything_ to see",
+    "colonne": [
+     "looking out a window at night lets your eyes rest on something far away, which is much gentler than a bright screen"
+    ],
+    "chute": "two minutes at the window before bed"
+   },
+   "bg": {
+    "nom": "гледай светлините на града",
+    "accroche": "_нищо_ за скролване, _всичко_ за гледане",
+    "colonne": [
+     "поглед през прозореца през нощта оставя очите ти да почиват върху нещо далечно, много по-нежно от ярък екран"
+    ],
+    "chute": "две минути на прозореца преди сън"
+   },
+   "cs": {
+    "nom": "dívej se na světla města",
+    "accroche": "_není_ co scrollovat, je _na co_ _koukat_",
+    "colonne": [
+     "pohled z okna v noci nechá oči spočinout na něčem vzdáleném, což je mnohem šetrnější než jasná obrazovka"
+    ],
+    "chute": "dvě minuty u okna před spaním"
+   },
+   "de": {
+    "nom": "stadtlichter beobachten",
+    "accroche": "_nichts_ zum scrollen, _alles_ zum sehen",
+    "colonne": [
+     "nachts aus dem fenster zu schauen lässt deine augen auf etwas weit entferntem ruhen, viel sanfter als ein heller bildschirm"
+    ],
+    "chute": "zwei minuten am fenster vor dem schlafen"
+   },
+   "el": {
+    "nom": "κοίτα τα φώτα της πόλης",
+    "accroche": "_τίποτα_ να σκρολάρεις, _τα πάντα_ να δεις",
+    "colonne": [
+     "το να κοιτάς έξω από το παράθυρο τη νύχτα αφήνει τα μάτια σου να ξεκουραστούν σε κάτι μακρινό, πολύ πιο απαλό από μια φωτεινή οθόνη"
+    ],
+    "chute": "δύο λεπτά στο παράθυρο πριν κοιμηθείς"
+   },
+   "es-419": {
+    "nom": "mira las luces de la ciudad",
+    "accroche": "_nada_ que scrollear, _todo_ por ver",
+    "colonne": [
+     "mirar por la ventana de noche deja descansar tus ojos en algo lejano, mucho más suave que una pantalla brillante"
+    ],
+    "chute": "dos minutos en la ventana antes de dormir"
+   },
+   "fr": {
+    "nom": "les lumières de la ville",
+    "accroche": "_rien_ à scroller, _tout_ à voir",
+    "colonne": [
+     "regarder par la fenêtre la nuit laisse tes yeux se poser au loin, bien plus doux qu'un écran lumineux"
+    ],
+    "chute": "deux minutes à la fenêtre avant de dormir"
+   },
+   "hu": {
+    "nom": "nézd a város fényeit",
+    "accroche": "_semmi_ görgetnivaló, _minden_ látnivaló",
+    "colonne": [
+     "ha éjjel kinézel az ablakon, a szemed valami távoli dolgon pihen, ami sokkal kíméletesebb, mint egy erős képernyő"
+    ],
+    "chute": "két perc az ablaknál lefekvés előtt"
+   },
+   "it": {
+    "nom": "guarda le luci della città",
+    "accroche": "_niente_ da scrollare, _tutto_ da vedere",
+    "colonne": [
+     "guardare fuori dalla finestra di notte lascia riposare gli occhi su qualcosa di lontano, molto più dolce di uno schermo luminoso"
+    ],
+    "chute": "due minuti alla finestra prima di dormire"
+   },
+   "lv": {
+    "nom": "skaties pilsētas gaismas",
+    "accroche": "_nav_ ko ritināt, _ir_ ko redzēt",
+    "colonne": [
+     "naktī skatīties pa logu dod acīm atpūtu uz kaut ko tālu, tas ir daudz saudzīgāk nekā spilgts ekrāns"
+    ],
+    "chute": "divas minūtes pie loga pirms gulētiešanas"
+   },
+   "pt-BR": {
+    "nom": "olhe as luzes da cidade",
+    "accroche": "_nada_ para rolar, _tudo_ para ver",
+    "colonne": [
+     "olhar pela janela à noite deixa os olhos descansarem em algo distante, bem mais suave que uma tela brilhante"
+    ],
+    "chute": "dois minutos na janela antes de dormir"
+   },
+   "ro": {
+    "nom": "privește luminile orașului",
+    "accroche": "_nimic_ de dat scroll, _totul_ de privit",
+    "colonne": [
+     "să te uiți pe fereastră noaptea îți lasă ochii să se odihnească pe ceva îndepărtat, mult mai blând decât un ecran luminos"
+    ],
+    "chute": "două minute la fereastră înainte de somn"
+   },
+   "sr": {
+    "nom": "gledaj svetla grada",
+    "accroche": "_ništa_ za skrol, _sve_ za gledanje",
+    "colonne": [
+     "pogled kroz prozor noću daje očima da se odmore na nečem udaljenom, što je mnogo nežnije od jakog ekrana"
+    ],
+    "chute": "dva minuta na prozoru pre spavanja"
+   },
+   "tr": {
+    "nom": "şehir ışıklarını izle",
+    "accroche": "kaydıracak _şey_ yok, bakacak _çok şey_ var",
+    "colonne": [
+     "geceleri pencereden dışarı bakmak gözlerini uzaktaki bir şeye dinlendirir, parlak bir ekrandan çok daha yumuşaktır"
+    ],
+    "chute": "yatmadan önce pencerede iki dakika"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-marche-cathedrale.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting for the night",
+    "accroche": "a _market_ to wander",
+    "colonne": [
+     "a busy old market painting is full of tiny scenes, and wandering through it slows your thoughts down",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "find three people doing three different things"
+   },
+   "bg": {
+    "nom": "една картина за нощта",
+    "accroche": "един _пазар_ за _разходка_",
+    "colonne": [
+     "оживената картина на стар пазар е пълна с малки сцени, а разглеждането ѝ забавя мислите ти",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "намери трима души, които правят три различни неща"
+   },
+   "cs": {
+    "nom": "obraz na dobrou noc",
+    "accroche": "_trh_, kterým se dá procházet",
+    "colonne": [
+     "rušný starý obraz trhu je plný drobných scének a procházení jím zpomalí myšlenky",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "najdi tři lidi, kteří dělají tři různé věci"
+   },
+   "de": {
+    "nom": "ein gemälde für die nacht",
+    "accroche": "ein _markt_ zum _bummeln_",
+    "colonne": [
+     "ein belebtes altes marktgemälde ist voller winziger szenen, und das durchwandern verlangsamt deine gedanken",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "finde drei menschen bei drei verschiedenen dingen"
+   },
+   "el": {
+    "nom": "ένας πίνακας για τη νύχτα",
+    "accroche": "μια _αγορά_ να _περιπλανηθείς_",
+    "colonne": [
+     "μια πολυσύχναστη παλιά αγορά είναι γεμάτη μικρές σκηνές, και η περιπλάνηση μέσα της επιβραδύνει τις σκέψεις σου",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "βρες τρεις ανθρώπους που κάνουν τρία διαφορετικά πράγματα"
+   },
+   "es-419": {
+    "nom": "una pintura para la noche",
+    "accroche": "un _mercado_ para _pasear_",
+    "colonne": [
+     "un viejo mercado concurrido está lleno de escenas diminutas, y recorrerlo hace más lentos tus pensamientos",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "encuentra a tres personas haciendo tres cosas distintas"
+   },
+   "fr": {
+    "nom": "un tableau pour la nuit",
+    "accroche": "un _marché_ où _flâner_",
+    "colonne": [
+     "un vieux marché animé est plein de petites scènes, et s'y promener ralentit tes pensées",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "trouve trois personnes qui font trois choses différentes"
+   },
+   "hu": {
+    "nom": "egy festmény éjszakára",
+    "accroche": "egy _piac_, ahol bolyonghatsz",
+    "colonne": [
+     "egy nyüzsgő régi piacot ábrázoló festmény tele van apró jelenetekkel, és ha végigsétálsz rajta, lelassulnak a gondolataid",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "keress három embert, akik három különböző dolgot csinálnak"
+   },
+   "it": {
+    "nom": "un dipinto per la notte",
+    "accroche": "un _mercato_ in cui _vagare_",
+    "colonne": [
+     "un vecchio mercato affollato è pieno di piccole scene, e aggirarsi tra di esse rallenta i tuoi pensieri",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "trova tre persone che fanno tre cose diverse"
+   },
+   "lv": {
+    "nom": "glezna šim vakaram",
+    "accroche": "_tirgus_, pa kuru pastaigāties",
+    "colonne": [
+     "rosīga sena tirgus glezna ir pilna ar sīkām ainiņām, un pastaiga pa to palēnina domas",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "atrodi trīs cilvēkus, kas dara trīs dažādas lietas"
+   },
+   "pt-BR": {
+    "nom": "uma pintura para a noite",
+    "accroche": "uma _feira_ para vagar",
+    "colonne": [
+     "uma pintura de feira antiga movimentada é cheia de cenas minúsculas, e vagar por ela desacelera seus pensamentos",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "ache três pessoas fazendo três coisas diferentes"
+   },
+   "ro": {
+    "nom": "un tablou pentru noapte",
+    "accroche": "o _piață_ de _hoinărit_",
+    "colonne": [
+     "un tablou cu o piață veche aglomerată e plin de scene mici, iar plimbarea prin el îți încetinește gândurile",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "găsește trei oameni care fac trei lucruri diferite"
+   },
+   "sr": {
+    "nom": "jedna slika za noć",
+    "accroche": "_pijaca_ za lutanje",
+    "colonne": [
+     "slika stare užurbane pijace puna je sitnih scena, a lutanje kroz nju usporava misli",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "nađi troje ljudi koji rade tri različite stvari"
+   },
+   "tr": {
+    "nom": "gece için bir tablo",
+    "accroche": "dolaşılacak bir _pazar_",
+    "colonne": [
+     "kalabalık eski bir pazar tablosu küçük sahnelerle doludur ve içinde gezinmek düşüncelerini yavaşlatır",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "üç farklı işle uğraşan üç kişi bul"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/the.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make tomorrow's tea",
+    "accroche": "a _small_ ritual _for later_",
+    "colonne": [
+     "setting out tomorrow's cup before bed gives tonight a clear ending and tomorrow an easy start"
+    ],
+    "chute": "cup, tea bag, kettle filled, done"
+   },
+   "bg": {
+    "nom": "приготви утрешния чай",
+    "accroche": "един _малък_ ритуал _за после_",
+    "colonne": [
+     "подготвената вечерта чаша за утре дава на тази вечер ясен край, а на утрешния ден лесен старт"
+    ],
+    "chute": "чаша, пакетче чай, чайникът пълен, готово"
+   },
+   "cs": {
+    "nom": "připrav zítřejší čaj",
+    "accroche": "_malý_ rituál _na potom_",
+    "colonne": [
+     "připravit zítřejší hrnek před spaním dá dnešku jasný konec a zítřku snadný začátek"
+    ],
+    "chute": "hrnek, sáček čaje, konvice naplněná, hotovo"
+   },
+   "de": {
+    "nom": "den tee für morgen vorbereiten",
+    "accroche": "ein _kleines_ ritual _für später_",
+    "colonne": [
+     "die tasse für morgen bereitzustellen gibt dem abend ein klares ende und dem morgen einen leichten start"
+    ],
+    "chute": "tasse, teebeutel, wasserkocher gefüllt, fertig"
+   },
+   "el": {
+    "nom": "ετοίμασε το τσάι της αύριο",
+    "accroche": "ένα _μικρό_ τελετουργικό _για αργότερα_",
+    "colonne": [
+     "το να ετοιμάσεις το φλιτζάνι της αύριο πριν κοιμηθείς δίνει στο απόψε ένα καθαρό τέλος και στο αύριο μια εύκολη αρχή"
+    ],
+    "chute": "φλιτζάνι, φακελάκι, γεμάτος βραστήρας, έτοιμο"
+   },
+   "es-419": {
+    "nom": "prepara el té de mañana",
+    "accroche": "un _pequeño_ ritual _para después_",
+    "colonne": [
+     "dejar lista la taza de mañana antes de dormir le da a esta noche un cierre claro y a mañana un comienzo fácil"
+    ],
+    "chute": "taza, bolsita de té, hervidor lleno, listo"
+   },
+   "fr": {
+    "nom": "prépare le thé de demain",
+    "accroche": "un _petit_ rituel _pour plus tard_",
+    "colonne": [
+     "sortir la tasse de demain avant de dormir donne à ce soir une vraie fin et à demain un départ facile"
+    ],
+    "chute": "tasse, sachet de thé, bouilloire remplie, terminé"
+   },
+   "hu": {
+    "nom": "készítsd elő a holnapi teát",
+    "accroche": "egy _apró_ rituálé a _holnapra_",
+    "colonne": [
+     "ha lefekvés előtt kikészíted a holnapi csészét, a mai este tiszta lezárást kap, a holnap pedig könnyű kezdést"
+    ],
+    "chute": "csésze, tea, feltöltött kanna, kész"
+   },
+   "it": {
+    "nom": "prepara il tè di domani",
+    "accroche": "un _piccolo_ rituale _per dopo_",
+    "colonne": [
+     "preparare la tazza di domani prima di dormire dà a stasera una vera fine e a domani un inizio facile"
+    ],
+    "chute": "tazza, bustina, bollitore pieno, fatto"
+   },
+   "lv": {
+    "nom": "sagatavo rītdienas tēju",
+    "accroche": "_maza_ rutīna _vēlākam_",
+    "colonne": [
+     "rītdienas krūzes sagatavošana pirms miega dod šim vakaram skaidru beigu punktu un rītdienai vieglu sākumu"
+    ],
+    "chute": "krūze, tējas maisiņš, tējkanna pilna, gatavs"
+   },
+   "pt-BR": {
+    "nom": "deixe o chá de amanhã pronto",
+    "accroche": "um _pequeno_ ritual _para depois_",
+    "colonne": [
+     "deixar a xícara de amanhã separada antes de dormir dá um fim claro à noite e um começo fácil ao dia seguinte"
+    ],
+    "chute": "xícara, saquinho, chaleira cheia, pronto"
+   },
+   "ro": {
+    "nom": "pregătește ceaiul de mâine",
+    "accroche": "un ritual _mic_ _pentru mai târziu_",
+    "colonne": [
+     "să pui cana de mâine la vedere înainte de culcare dă serii de azi un final clar și zilei de mâine un start ușor"
+    ],
+    "chute": "cană, pliculeț, fierbătorul umplut, gata"
+   },
+   "sr": {
+    "nom": "pripremi sutrašnji čaj",
+    "accroche": "_mali_ ritual za _sutra_",
+    "colonne": [
+     "kad pre spavanja pripremiš sutrašnju šolju, večeras dobija jasan kraj, a sutra lak početak"
+    ],
+    "chute": "šolja, čaj, napunjen čajnik, gotovo"
+   },
+   "tr": {
+    "nom": "yarının çayını hazırla",
+    "accroche": "_küçük_ bir ritüel, _sonrası_ için",
+    "colonne": [
+     "yarının fincanını yatmadan önce hazırlamak bu geceye net bir son, yarına kolay bir başlangıç verir"
+    ],
+    "chute": "fincan, çay poşeti, su dolu su ısıtıcı, bitti"
+   }
+  }
+ ]
+}

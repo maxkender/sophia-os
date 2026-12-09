@@ -1,7 +1,6 @@
 {
  "id": "cg-007",
  "format": "remake",
- "type_bleo": "full_test",
  "source": {
   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7625710184270269718",
   "vues": 4880,
@@ -30,7 +29,7 @@
   "titre": "Cinnamon Girl",
   "url": "https://www.tiktok.com/music/Cinnamon-Girl-6750949092106438658"
  },
- "notes": "Full test du 06/12 (accroche jamais faite chez nous). Son post « hobbies for mysterious women » (6/04, 4,9 k vues, 5 slides : la couverture et quatre grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près (images/source/7625710184270269718), son titre (Playfair Display), ses légendes (Open Sans Bold) et ses catégories (Open Sans Bold Italic, ajoutée à l'atelier : Fontsource 5.0.28, OFL) effacées par retouche et réécrites dans les 7 langues. Slide 3 (au milieu) : sa légende « studying art history » devient le conseil Artura (« studying art history with an app like Artura »), le LOGO d'Artura posé dessous ; jamais une capture. Slide 4 : l'écran du téléphone (une appli de poker) et l'étiquette d'une bouteille de vin (une marque) pixellisés.",
+ "notes": "Remake d'un post à 4,9 k vues (post à refaire depuis 1016 : 3 k ou plus ; refusé en full test le 06/12, livré le 09/12). Son post « hobbies for mysterious women » (6/04, 4,9 k vues, 5 slides : la couverture et quatre grilles de quatre photos légendées) refait SANS IA : ses photos au pixel près (images/source/7625710184270269718), son titre (Playfair Display), ses légendes (Open Sans Bold) et ses catégories (Open Sans Bold Italic, ajoutée à l'atelier : Fontsource 5.0.28, OFL) effacées par retouche et réécrites dans les 7 langues. Slide 3 (au milieu) : sa légende « studying art history » devient le conseil Artura (« studying art history with an app like Artura »), le LOGO d'Artura posé dessous ; jamais une capture. Slide 4 : l'écran du téléphone (une appli de poker) et l'étiquette d'une bouteille de vin (une marque) pixellisés.",
  "images": {
   "images/source/7625710184270269718/1.jpg": {
    "source": "sa slide",
@@ -355,7 +354,7 @@
    "tr": {
     "tl": "felsefe ya da klasik edebiyat okumak",
     "tr": "sessizce yeni bir dil öğrenmek",
-    "bl": "Artura gibi bir uygulamayla sanat tarihi",
+    "bl": "Artura gibi bir uygulamayla sanat tarihi çalışmak",
     "br": "şiir ya da deneme yazmak",
     "cat": "entelektüel hobiler"
    },

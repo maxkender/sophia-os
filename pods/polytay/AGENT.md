@@ -64,6 +64,15 @@ Lance `npm install` une fois par session. `photos`, `livrer`, `etat` et `boite` 
 
 Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'outil Read, avant de livrer.
 
+**Leçons du 09/12** (première routine sur le nouveau compte) :
+- **Livre en deux fois.** 13 langues × 7 slides font environ 23 Mo, et la fonction `pods` répond HTTP 546. Lance `npm run livrer -- <id> --langues en,fr,es,es-419,it,tr,sl`, puis `--complement --langues pt-BR,de,sk`, puis `--complement --langues sv,hu,sr`. Les compléments vont dans la même livraison. Une coupure réseau (`fetch failed`) ou un `statement timeout` du guichet : relance la même commande.
+- **Le filtre des concurrentes** cherche des sous-chaînes, sans limite de mot : « forest » bloque aussi « kelp forest » et l'italien « foresta ». Écris « kelp », « bosco ».
+- **Titres d'élément** : deux lignes au plus, dans **chaque** langue (le rendu s'arrête à la première qui déborde). En de, hu, tr, sl, sk, écris court dès le départ (« 4. kein doppeltes tempo mehr »).
+- **Couverture** : les dos de livres lisibles (un titre, un nom d'auteur, « Pulitzer Prize ») sont du texte net. Écarte ces photos, et regarde aussi le bas de la photo du dessous.
+- **Pas deux fois la même scène** dans un post, même avec deux ids différents (la même tasse sur les mêmes draps).
+- **`remakes_a_faire` sans liste** : le 09/12, le guichet a refusé le full test (« 202 posts prouvés à refaire ») alors que `npm run boite` n'en montrait aucun (`remakes: null` dans la réponse). Sans lien, pas de `remake_de` possible. J'ai repris le post en déclinaison d'une ligne de la boîte (§4.6) et je l'ai signalé.
+- **Versions CTA** : pt-061 `cta B`, pt-062 `cta C`, pt-063 `cta A`, toutes sur l'angle de placement du label (« the Sophia app »).
+
 ## Écrire un original (`posts/<id>.json`)
 
 `posts/pt-001.json` (« habits that make you impossible to bore ») est l'exemple complet. Les ids : `pt-001`, `pt-002`…

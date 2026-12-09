@@ -8,7 +8,12 @@ import {
   lireFinContrat,
   orgDeLOs,
   accueilOs,
+  ecritureDePaie,
   lireMkDepuis,
+  lirePaieMkActive,
+  ORG_MK,
+  ORG_VIK,
+  orgPaieOs,
   abregerPourJournal,
   aRenouveler,
   avecRetry,
@@ -192,4 +197,20 @@ Deno.test("09/12 : accueil OS — VIk toujours, MK seulement les nouveaux contra
   assert(!accueilOs({ organisation_id: "1990051114607612379", debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
   assert(!accueilOs({ organisation_id: null, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
   assertEquals([lireMkDepuis(depuis), lireMkDepuis(null), lireMkDepuis(""), lireMkDepuis({ a: 1 })], [depuis, null, null, null]);
+});
+
+Deno.test("09/12 : paie OS — VIk toujours, MK seulement avec paie_mk_active, jamais une autre organisation", () => {
+  assert(orgPaieOs(ORG_VIK, false));
+  assert(orgPaieOs(ORG_VIK, true));
+  assert(!orgPaieOs(ORG_MK, false));
+  assert(orgPaieOs(ORG_MK, true));
+  assert(!orgPaieOs("1990051114607612379", true));
+  assert(!orgPaieOs(null, true));
+  // Le réglage : allumé seulement à true (jsonb), éteint sinon (absent, false, texte, nombre).
+  assertEquals([true, "true", false, "false", null, undefined, 1, "on"].map(lirePaieMkActive), [true, true, false, false, false, false, false, false]);
+  // Écritures de paie bloquées sur MK quand c'est éteint ; messages et milestone créée à la main : jamais bloqués.
+  for (const a of ["paie_approuver", "paie_creer_jalon", "paie_approuver_jours", "paie_mk_preparer_semaine", "plan_paie_liberer", "kill_fermer", "fermer_contrat", "aligner_jalon", "decalage_renommer_jalon", "bonus_parrainage", "paie_rattrapage_direct"]) {
+    assert(ecritureDePaie(a), a);
+  }
+  for (const a of ["message_ajout_secours", "jalon_creer", "message"]) assert(!ecritureDePaie(a), a);
 });

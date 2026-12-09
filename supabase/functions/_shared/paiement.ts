@@ -90,6 +90,21 @@ export function nomJalonSemaine(lundi: string, comptes: number): string {
   return `Week ${semaineIso(lundi)} · ${jj(l)}–${jj(dim)} · ${n} account${n > 1 ? "s" : ""}`;
 }
 
+/**
+ * 09/12 (Max, Calyra sur MK) : les jours entre la fin du forfait mensuel et le 1er lundi payé
+ * par l'OS : « Days 06–13/12 » (« Days 28/11–06/12 » sur deux mois), payé avec la 1re semaine.
+ */
+export function nomJalonJours(debut: string, fin: string): string {
+  const [, m1, j1] = debut.split("-");
+  const [, m2, j2] = fin.split("-");
+  return m1 === m2 ? `Days ${j1}–${j2}/${m2}` : `Days ${j1}/${m1}–${j2}/${m2}`;
+}
+
+/** Un milestone « Days … » (jours au prorata) : jamais pris pour celui d'une semaine. */
+export function estJalonJours(nom: string | null | undefined): boolean {
+  return /^days\s+\d/i.test(String(nom ?? "").trim());
+}
+
 /** Le milestone « complément 2e compte » d'une semaine déjà financée au tarif d'un compte. */
 export function nomJalonComplement(lundi: string): string {
   return `${nomJalonSemaine(lundi, 2).replace(/ · 2 accounts$/, "")} · 2nd account top-up`;
@@ -178,6 +193,8 @@ export interface LignePaieApi {
    * la semaine due. On ne bloque plus un paiement à cause du nom de la semaine.
    */
   decalage?: { ecart: number } | null;
+  /** 09/12 (Calyra sur MK) : les jours au prorata à payer avec cette semaine (milestone « Days … »). */
+  jours?: { nom: string; montant: number } | null;
 }
 
 /**
@@ -224,6 +241,11 @@ export interface PlanPaiement {
    * milestone de complément, créée, financée puis approuvée.
    */
   complement?: { nom: string; montant: number } | null;
+  /**
+   * 09/12 (Calyra sur MK) : les jours au prorata entre la fin du mensuel et la 1re semaine,
+   * payés avec elle : milestone « Days … » créé, financé à la main, puis approuvé (comme B9).
+   */
+  jours?: { nom: string; montant: number } | null;
   /** Le montant engagé (approbation + financement), compté dans le plafond du jour. */
   total: number;
   /** Déjà payée à la main : le montant trouvé sur Upwork. */
@@ -272,7 +294,8 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
   if (!l.contrat_id) return vide("refuse", "contrat Upwork non relié");
   if (l.montant <= 0) return vide("rien", "montant nul");
 
-  const finances = jalons.filter((j) => ETATS_FINANCES.includes(j.etat));
+  // 09/12 : un milestone « Days … » (Calyra sur MK) n'est jamais celui d'une semaine : il part à part (avecJours).
+  const finances = jalons.filter((j) => ETATS_FINANCES.includes(j.etat) && !estJalonJours(j.nom));
   if (finances.length === 0) {
     const payee = [...jalons].reverse().find((j) => PAYEES.includes(j.etat) && semaineDe(j) === w);
     if (payee) {
@@ -396,6 +419,17 @@ export function planPaiement(l: LignePaieApi, jalons: JalonUpwork[], semaine: st
   };
 }
 
+
+/**
+ * 09/12 (Calyra sur MK) : les jours au prorata partent avec la semaine, seulement si elle part
+ * (plan « pret ») ; au-dessus du plafond par ligne : à vérifier, rien ne part.
+ */
+export function avecJours(plan: PlanPaiement, jours: LignePaieApi["jours"], r: Pick<ReglagesPaieApi, "plafond_ligne">): PlanPaiement {
+  if (!jours || !(jours.montant > 0) || plan.statut !== "pret") return plan;
+  const montant = arrondi(jours.montant);
+  if (montant > r.plafond_ligne) return vide("refuse", `${jours.nom} : ${montant} $ au-dessus du plafond par ligne (${r.plafond_ligne} $)`);
+  return { ...plan, jours: { nom: jours.nom, montant }, total: arrondi(plan.total + montant) };
+}
 
 /**
  * Prompt 26 : 0 post dans la semaine, gardé le samedi. Rien n'est payé ni

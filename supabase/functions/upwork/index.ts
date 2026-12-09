@@ -20,6 +20,10 @@ import {
   orgLue,
   accueilOs,
   lireMkDepuis,
+  ecritureDePaie,
+  lirePaieMkActive,
+  orgPaieOs,
+  RAISON_PAIE_MK_ETEINTE,
   ORG_MK,
   ORG_VIK,
   ORGS_OS,
@@ -132,13 +136,16 @@ import {
   type TypeErreur,
 } from "../_shared/paie_auto.ts";
 import {
+  avecJours,
   avecSemainesFixees,
   centimes,
   ecartComptes,
   estHorsUpwork,
+  estJalonJours,
   type JalonUpwork,
   lireJalonsContrat,
   lireReglagesPaieApi,
+  nomJalonJours,
   nomJalonSemaine,
   PAYEES,
   type PlanPaiement,
@@ -245,6 +252,7 @@ const COMPTE = "principal";
  *   { action: "accueil_creer", contrat_id, pays, hm_id, langue?, tarif?, confirmer }  admin
  *       0470 : carte « Contract to link » : posteur créé, relié, bienvenue envoyée.
  *       Profil déjà créé par la HM (même contrat) : HM et tarif posés, bienvenue envoyée.
+ *   { action: "paie_mk_preparer", semaine, confirmer? }  admin (09/12 : 1re semaine et jours Calyra sur MK, non financés)
  *   { action: "jalon_creer", contrat_id, nom, montant, confirmer }  admin
  *       31/10 : une milestone créée sans être financée, notée dans « To fund by hand ».
  *   { action: "welcomes_envoyer", poster_ids, confirmer }  admin
@@ -466,6 +474,10 @@ Deno.serve(async (request) => {
       case "deuxieme_contrat_fermer":
         // 7/11 : « Fermer le 2e contrat » (carte samedi, après le clic de Max) : ferme ce contrat seulement.
         return json(await deuxiemeContratFermer(supabase, par, String(body.id ?? "")));
+      case "paie_mk_preparer":
+        // 09/12 (Calyra sur MK) : la 1re semaine OS et les jours au prorata, en milestones non financés
+        // (« To fund by hand ») ; seulement avec paie_mk_active allumé et `confirmer` ; sinon la liste seule.
+        return json(await paieMkPreparer(supabase, par, String(body.semaine ?? ""), body.confirmer === true));
       case "jalon_creer":
         // 31/10 : créer une milestone sans la financer (confirmer explicite, aucun cron ne l'envoie) ; elle va dans « To fund by hand ».
         if (body.confirmer !== true) return json({ ok: false, error: "confirmation manquante" }, 400);
@@ -1269,12 +1281,30 @@ async function reglagesPaieApi(supabase: Supabase) {
   const { data, error } = await supabase
     .from("reglages")
     .select("cle, valeur")
-    .in("cle", ["paie_api", "paie_plafond_ligne", "paie_plafond_jour"]);
+    .in("cle", ["paie_api", "paie_plafond_ligne", "paie_plafond_jour", "paie_mk_active"]);
   if (error) throw error;
-  const r = lireReglagesPaieApi(Object.fromEntries((data ?? []).map((x) => [x.cle as string, x.valeur])));
+  const valeurs = Object.fromEntries((data ?? []).map((x) => [x.cle as string, x.valeur]));
+  const r = lireReglagesPaieApi(valeurs);
   // Prompt 26 : les contrats de la liste « Test contracts » (0440) sont des contrats de test pour la paie aussi.
   const { data: tests } = await supabase.from("contrats_test").select("contrat_id").is("retire_at", null);
-  return { ...r, contrats_test: [...new Set([...r.contrats_test, ...(tests ?? []).map((t) => String(t.contrat_id))])] };
+  return {
+    ...r,
+    contrats_test: [...new Set([...r.contrats_test, ...(tests ?? []).map((t) => String(t.contrat_id))])],
+    // 09/12 : la paie sur MK, seulement quand Max l'allume (éteinte par défaut).
+    mk_active: lirePaieMkActive(valeurs.paie_mk_active),
+  };
+}
+
+/** 09/12 : la paie OS sur le compte MK est-elle allumée (réglage paie_mk_active, éteint par défaut) ? */
+async function paieMkActive(supabase: Supabase): Promise<boolean> {
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", "paie_mk_active").maybeSingle();
+  return lirePaieMkActive(data?.valeur);
+}
+
+/** L'organisation où l'OS paie : VIk Studios, et MK seulement quand paie_mk_active est allumé. */
+async function orgPayable(supabase: Supabase, tenant: string | null | undefined): Promise<boolean> {
+  if (orgPaieOs(tenant, false)) return true;
+  return tenant === ORG_MK && await paieMkActive(supabase);
 }
 
 /** Des réglages simples (nombre ou texte), lus en une fois. */
@@ -1345,7 +1375,39 @@ async function chargerLignes(
     // deno-lint-ignore no-explicit-any
     douteux: (Array.isArray(brute.detail_comptes) ? brute.detail_comptes : []).reduce((n: number, d: any) => n + Number(d?.douteux ?? 0), 0),
   })));
+  // 09/12 (Calyra sur MK) : les jours entre la fin du mensuel et la 1re semaine OS, payés avec elle.
+  const jours = await joursMk(supabase, semaine);
+  if (jours.size) {
+    for (const l of lignes) {
+      const js = l.posteurs.map((p) => jours.get(p)).filter((x): x is JoursMk => Boolean(x));
+      if (!js.length) continue;
+      const debut = js.map((x) => x.debut).sort()[0];
+      const fin = js.map((x) => x.fin).sort().reverse()[0];
+      l.jours = { nom: nomJalonJours(debut, fin), montant: Math.round(js.reduce((s, x) => s + x.montant, 0) * 100) / 100 };
+    }
+  }
   return { lignes, tenantDe, raisonDe, comptesDe };
+}
+
+interface JoursMk {
+  poster_id: string;
+  contrat_id: string | null;
+  debut: string;
+  fin: string;
+  comptes: number;
+  montant: number;
+  detail: unknown;
+}
+
+/** 09/12 : les jours au prorata (paie_mk_jours) des fiches Calyra dont la 1re semaine OS est `semaine`. */
+async function joursMk(supabase: Supabase, semaine: string): Promise<Map<string, JoursMk>> {
+  const { data, error } = await supabase.rpc("paie_mk_jours", { p_lundi: semaine });
+  if (error) throw new Error(`paie : jours Calyra : ${error.message}`);
+  // deno-lint-ignore no-explicit-any
+  return new Map(((data ?? []) as any[]).map((x) => [String(x.poster_id), {
+    poster_id: String(x.poster_id), contrat_id: (x.contrat_id as string | null) ?? null, debut: String(x.debut), fin: String(x.fin),
+    comptes: Number(x.comptes ?? 0), montant: Number(x.montant ?? 0), detail: x.detail ?? null,
+  }]));
 }
 
 /**
@@ -1372,7 +1434,7 @@ async function planLigne(
   semaine: string,
   ligne: LigneAuto,
   tenant: string | null,
-  r: ReglagesPaieApi,
+  r: ReglagesPaieApi & { mk_active?: boolean },
 ): Promise<LignePlan> {
   if (ligne.refus) return { ligne, tenant, jalons: [], plan: { ...planPaiement(ligne, [], semaine, r), statut: "refuse", raison: ligne.refus }, bloque: null };
   const aLire = (ACTIONS_PAYEES.includes(ligne.action) || aRenommer(ligne)) && ligne.contrat_id && !ligne.paye_at && !ligne.exclu;
@@ -1384,11 +1446,11 @@ async function planLigne(
       bloque: null,
     };
   }
-  // 2/11 (0510) : jamais de paie sur un contrat hors VIk Studios (Calyra, Micabo…).
-  if (!orgDeLOs(tenant)) {
+  // 2/11 (0510) : jamais de paie hors VIk Studios ; 09/12 : MK aussi (plan toujours, envoi seulement si paie_mk_active).
+  if (!orgPaieOs(tenant, true)) {
     return {
       ligne, tenant, jalons: [],
-      plan: { ...planPaiement(ligne, [], semaine, r), statut: "refuse", raison: `contrat hors VIk Studios (organisation ${tenant}) : jamais payé par l'OS` },
+      plan: { ...planPaiement(ligne, [], semaine, r), statut: "refuse", raison: `contrat hors VIk Studios et MK (organisation ${tenant}) : jamais payé par l'OS` },
       bloque: null,
     };
   }
@@ -1401,9 +1463,11 @@ async function planLigne(
     };
   }
   const jalons = avecSemainesFixees(lireJalonsContrat(lu.data.contractDetails), await semainesFixees(supabase, [ligne.contrat_id!]));
-  const plan = planPaiement(ligne, jalons, semaine, r);
-  // Le mode (off / test / on) ne bloque que ce qui partirait vraiment.
-  const bloque = ["pret", "deja_payee", "renommer"].includes(plan.statut) ? refusMode(r, ligne.contrat_id!, aujourdhuiParis()) : null;
+  const plan = avecJours(planPaiement(ligne, jalons, semaine, r), ligne.jours, r);
+  // Le mode (off / test / on) ne bloque que ce qui partirait vraiment ; MK : aussi le réglage paie_mk_active.
+  const part = ["pret", "deja_payee", "renommer"].includes(plan.statut);
+  const mkEteinte = tenant === ORG_MK && !(r.mk_active ?? await paieMkActive(supabase));
+  const bloque = part ? (mkEteinte ? RAISON_PAIE_MK_ETEINTE : refusMode(r, ligne.contrat_id!, aujourdhuiParis())) : null;
   return { ligne, tenant, jalons, plan, bloque };
 }
 
@@ -1920,10 +1984,14 @@ async function rattrapageExecuter(supabase: Supabase, par: string, semaine: stri
         const montant = Number(x.du);
         const contrat = x.contrat_id ?? "";
         const { data: uc } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", contrat).maybeSingle();
-        if (!contrat || uc?.organisation_id !== ORG_VIK) throw new Error(`contrat ${contrat || "absent"} hors VIk Studios : rien n'est payé`);
+        // 09/12 : le tenant du contrat (VIk, ou MK quand paie_mk_active est allumé).
+        const tenantRattrapage = (uc?.organisation_id as string | null) ?? null;
+        if (!contrat || !(await orgPayable(supabase, tenantRattrapage))) {
+          throw new Error(`contrat ${contrat || "absent"} hors VIk Studios${tenantRattrapage === ORG_MK ? " (paie MK éteinte)" : ""} : rien n'est payé`);
+        }
         await maj(x.id, { ...decide, statut: "erreur", resultat: "paiement envoyé à Upwork, réponse pas encore reçue (ne pas relancer sans vérifier)" });
         const envoi = await ecrire(supabase, {
-          par, action: "paie_rattrapage_direct", query: MUTATION_BONUS, tenant: ORG_VIK, contrat, montant, compte: COMPTE,
+          par, action: "paie_rattrapage_direct", query: MUTATION_BONUS, tenant: tenantRattrapage, contrat, montant, compte: COMPTE,
           variables: { input: { contractId: contrat, amount: montant, comment: `Weekly posting - week of ${jourCourt(x.semaine)}`, notes: `rattrapage ${x.id}`, type: "BONUS" } },
         });
         if (envoi.erreur) {
@@ -2047,8 +2115,9 @@ async function decalagesAppliquer(supabase: Supabase, par: string | null, simule
     if (Date.now() - debut > 200_000) break;
     const { data: org } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", d.contrat_id).maybeSingle();
     const tenant = (org?.organisation_id as string | null) ?? null;
-    if (!orgDeLOs(tenant)) {
-      bilan.push({ poster: d.poster_id, contrat: d.contrat_id, ignore: "contrat hors VIk Studios" });
+    // 09/12 : le tenant du contrat (VIk, ou MK quand paie_mk_active est allumé).
+    if (!orgPaieOs(tenant, r.mk_active)) {
+      bilan.push({ poster: d.poster_id, contrat: d.contrat_id, ignore: tenant === ORG_MK ? RAISON_PAIE_MK_ETEINTE : "contrat hors VIk Studios" });
       continue;
     }
     const relu = await relireJalons(supabase, par, d.contrat_id, tenant, "decalage_relire");
@@ -2135,7 +2204,10 @@ async function jalonsAligner(supabase: Supabase, par: string | null, simulerDema
       continue;
     }
     if (simuler) { resultats.push({ ...base, actuel, action: bonMontant ? "renommer" : "renommer_et_montant", simulation: true }); continue; }
-    if (!orgDeLOs(l.organisation_id)) { resultats.push({ ...base, actuel, action: "ignore", detail: "contrat hors VIk Studios" }); continue; }
+    if (!orgPaieOs(l.organisation_id, r.mk_active)) {
+      resultats.push({ ...base, actuel, action: "ignore", detail: l.organisation_id === ORG_MK ? RAISON_PAIE_MK_ETEINTE : "contrat hors VIk Studios" });
+      continue;
+    }
     const edite = await ecrire(supabase, {
       par, action: "aligner_jalon", query: MUTATION_EDITER_JALON, tenant: l.organisation_id, contrat: l.contrat_id, montant,
       variables: { input: { id: j.id, description: nom, depositAmount: centimes(montant) } },
@@ -2318,6 +2390,8 @@ async function prenomPosteur(supabase: Supabase, posterId: string): Promise<stri
  */
 async function executer(supabase: Supabase, par: string | null, semaine: string, p: LignePlan, repriseLue: PaiementApi | null): Promise<Issue> {
   const { ligne, tenant } = p;
+  // 09/12 : sur MK, rien ne part tant que paie_mk_active est éteint (reprises et verrous compris).
+  if (tenant === ORG_MK && !(await paieMkActive(supabase))) return { resultat: "refuse", raison: RAISON_PAIE_MK_ETEINTE };
   let reprise = repriseLue;
   if (reprise && !reprise.plan) {
     // Refusée au plan (rien de payé) : on la reprend comme neuve, avec le verrou et le plafond.
@@ -2475,6 +2549,47 @@ async function executer(supabase: Supabase, par: string | null, semaine: string,
     }
   }
 
+  // 3 bis. 09/12 (Calyra sur MK) : les jours au prorata (« Days … »), payés avec la 1re semaine. Créé s'il manque,
+  // financé à la main (Who to fund), approuvé au montant exact ; jamais deux fois (relu par son nom).
+  const dj = plan.jours;
+  if (dj) {
+    const parNom = (js: JalonUpwork[]) => js.filter((j) => estJalonJours(j.nom) && j.nom === dj.nom);
+    let candidats = parNom(jalons);
+    if (candidats.length > 1) return await echec(`payée ; ${candidats.length} milestones « ${dj.nom} » : à vérifier`, null, "autre");
+    let jj: JalonUpwork | undefined = candidats[0];
+    if (!jj) {
+      const cree = await ecrire(supabase, {
+        par, action: "paie_creer_jours", query: MUTATION_CREER_JALON, tenant, contrat, montant: dj.montant,
+        variables: { input: { contractId: contrat, description: dj.nom, depositAmount: centimes(dj.montant), ...(await echeanceJalon(supabase, par, tenant, dj.nom)) } },
+      });
+      const id = cree.data?.createMilestoneV2?.id ? String(cree.data.createMilestoneV2.id) : null;
+      etapes.push({ etape: "creer_jours", jalon: id, montant: dj.montant, erreur: cree.erreur });
+      if (cree.erreur || !id) return await echec(`payée ; ${dj.nom} : ${cree.erreur ?? "réponse vide"}`, cree.erreur);
+      const relu = await relireJalons(supabase, par, contrat, tenant, "paie_relire_jours");
+      if (!relu.jalons) return await echec(`payée ; ${dj.nom} illisible : ${relu.erreur}`, relu.erreur);
+      jalons = relu.jalons;
+      candidats = parNom(jalons);
+      jj = candidats.find((j) => j.id === id);
+      if (!jj) return await echec(`payée ; ${dj.nom} introuvable à la relecture`, "état inattendu");
+    }
+    if (!PAYEES.includes(jj.etat)) {
+      if (jj.etat === "NotFunded") {
+        if (!montantConforme(jj, dj.montant)) return await echec(`payée ; ${dj.nom} vaut ${jj.depot ?? "?"} $, attendu ${dj.montant} $ : pas financée`, null, "autre");
+        etapes.push({ etape: "financer_jours", jalon: jj.id, erreur: null, etat: jj.etat, a_financer: true });
+        await aFinancerALaMain(supabase, { ligne, contrat, semaine, jalon: jj, montant: dj.montant, raison: "Calyra: days before the 1st week, fund then approve" });
+        return await echec(`payée ; ${dj.nom} : à financer à la main (Who to fund), puis à approuver`, null, "autre");
+      }
+      if (!ETATS_FINANCES.includes(jj.etat)) return await echec(`payée ; ${dj.nom} : état ${jj.etat}, inattendu`, "état inattendu");
+      if (!montantConforme(jj, dj.montant)) return await echec(`payée ; ${dj.nom} financée à ${jj.depot ?? "?"} $, attendu ${dj.montant} $`, null, "autre");
+      const ok = await ecrire(supabase, {
+        par, action: "paie_approuver_jours", query: MUTATION_APPROUVER, tenant, contrat, montant: dj.montant,
+        variables: { input: { id: jj.id, paidAmount: centimes(dj.montant), paymentComment: dj.nom } },
+      });
+      etapes.push({ etape: "approuver_jours", jalon: jj.id, montant: dj.montant, erreur: ok.erreur });
+      if (ok.erreur || !ok.data?.approveMilestone) return await echec(`payée ; approbation de ${dj.nom} : ${ok.erreur ?? "réponse vide"}`, ok.erreur);
+    }
+  }
+
   // 4. Kill (partie F) : payée, rien de financé, puis le contrat fermé (états connus, B7).
   if (plan.lien === "fermer") {
     const fin = await fermerApresPaiement(supabase, par, semaine, ligne.poster_id, contrat, tenant);
@@ -2589,8 +2704,11 @@ async function paieAuto(supabase: Supabase, par: string | null, o: { lancer?: bo
       plafondSeul = true;
     }
     if (etat.statut === "arrete") return { ok: true, ignore: `arrêtée après le canari : ${etat.arret_raison ?? "voir Payroll"}` };
-    const { lignes, tenantDe } = await chargerLignes(supabase, semaine);
+    const { lignes: toutes, tenantDe } = await chargerLignes(supabase, semaine);
     const tenant = (l: LigneAuto) => (l.contrat_id ? (tenantDe.get(l.contrat_id) ?? null) : null);
+    // 09/12 : les lignes MK n'entrent dans la paie automatique que quand Max a allumé paie_mk_active
+    // (sinon : ni canari, ni carte To do, ni refus noté ; elles restent visibles dans Payroll).
+    const lignes = r.mk_active ? toutes : toutes.filter((l) => tenant(l) !== ORG_MK);
     await jetonValide(supabase, par);
 
     // Décisions finales : plus de Kill automatique sous les 6 posts (le samedi, Max décide).
@@ -2600,7 +2718,8 @@ async function paieAuto(supabase: Supabase, par: string | null, o: { lancer?: bo
 
     // 1. Le canari (B4) : un seul contrat, relu en entier avant d'aller plus loin.
     if (!etat.canari_ok && !plafondSeul) {
-      const libres = lignes.filter((l) => !verrouDe.has(l.ids[0]) && !horsPaieAuto(l) && l.contrat_id);
+      // 09/12 : le canari est toujours une ligne VIk Studios (le chemin connu).
+      const libres = lignes.filter((l) => !verrouDe.has(l.ids[0]) && !horsPaieAuto(l) && l.contrat_id && tenant(l) !== ORG_MK);
       // Le canari : une ligne simple ; à défaut, la 1re ligne « Payer » d'un seul profil.
       const c = choisirCanari(libres) ?? libres.find((l) => l.action === "payer" && l.ids.length === 1) ?? null;
       if (!c) {
@@ -3129,6 +3248,12 @@ async function ecrire(
 ): Promise<{ data: any; erreur: string | null }> {
   // Prompt 22 : le grand interrupteur passe avant tout (rien n'est écrit sur Upwork).
   if (await bloquer(supabase, { fonction: "upwork", action: o.action, cible: o.contrat })) return { data: null, erreur: PAUSE };
+  // 09/12 : sur MK, aucune écriture de paie (milestone, paiement, kill, fermeture) tant que paie_mk_active est éteint.
+  if (o.tenant === ORG_MK && ecritureDePaie(o.action) && !(await paieMkActive(supabase))) {
+    await noter(supabase, { par: o.par, action: o.action, contrat: o.contrat, montant: o.montant ?? null,
+      requete: { refuse: "paie MK éteinte" }, reponse: null, erreur: RAISON_PAIE_MK_ETEINTE, statut: null, duree: 0 });
+    return { data: null, erreur: RAISON_PAIE_MK_ETEINTE };
+  }
   // 21/11 (Max) : une plateforme par posteur ; un posteur RUUL n'a jamais de contrat, de milestone ni de message Upwork.
   if (await contratDePosteurRuul(supabase, o.contrat)) {
     await noter(supabase, { par: o.par, action: o.action, contrat: o.contrat, montant: o.montant ?? null,
@@ -3306,8 +3431,9 @@ async function planPaieLire(supabase: Supabase, par: string | null, plan: string
       continue;
     }
     const tenant = await tenantDe(supabase, l.contrat_id);
-    if (tenant !== ORG_VIK) {
-      sortie.push({ ...l, etat: "a_voir", raison: "contrat hors VIk Studios ou non lu" });
+    // 09/12 : MK se lit toujours (plan) ; il ne s'exécute que quand paie_mk_active est allumé.
+    if (!orgPaieOs(tenant, true)) {
+      sortie.push({ ...l, etat: "a_voir", raison: "contrat hors VIk Studios et MK, ou non lu" });
       continue;
     }
     // Toujours relu chez Upwork (jamais le cache) : le cache peut dater de plusieurs jours.
@@ -3343,8 +3469,8 @@ async function planPaieExecuter(supabase: Supabase, par: string, plan: string, i
       continue;
     }
     const tenant = await tenantDe(supabase, l.contrat_id);
-    if (tenant !== ORG_VIK) {
-      await noter(l, { statut: "erreur", resultat: "contrat hors VIk Studios : jamais touché" });
+    if (!(await orgPayable(supabase, tenant))) {
+      await noter(l, { statut: "erreur", resultat: tenant === ORG_MK ? `${RAISON_PAIE_MK_ETEINTE} : jamais touché` : "contrat hors VIk Studios : jamais touché" });
       continue;
     }
 
@@ -4456,6 +4582,76 @@ async function creerJalonSeul(supabase: Supabase, par: string | null, contrat: s
     raison: "créée sans financement (31/10, demande de Max)", etat_lu: cree.data?.createMilestoneV2?.state ?? null,
   }, { onConflict: "contrat_id,jalon_id" });
   return { ok: true, jalon_id: id, etat: cree.data?.createMilestoneV2?.state ?? null };
+}
+
+/**
+ * 09/12 (Calyra sur MK) : avant la 1re semaine payée par l'OS, ses milestones, créés NON financés et notés
+ * dans « To fund by hand » (Max les finance à la main) : « Week NN · … » au tarif × comptes (1re semaine du
+ * posteur seulement) et « Days DD–DD/MM » (jours au prorata depuis la fin du mensuel). Jamais en double (relu
+ * chez Upwork par le nom). Paie MK éteinte ou sans `confirmer` : la liste seule, rien n'est créé.
+ */
+async function paieMkPreparer(supabase: Supabase, par: string | null, semaine: string, confirmer: boolean) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(semaine) || new Date(`${semaine}T12:00:00Z`).getUTCDay() !== 1) return { ok: false, error: "semaine : un lundi AAAA-MM-JJ" };
+  const actif = await paieMkActive(supabase);
+  const creer = actif && confirmer;
+  const [{ data: premieres, error: e1 }, jours] = await Promise.all([
+    supabase.rpc("paie_mk_premiere_semaine", { p_lundi: semaine }),
+    joursMk(supabase, semaine),
+  ]);
+  if (e1) throw new Error(`1re semaine MK : ${e1.message}`);
+  type Premiere = { poster_id: string; contrat_id: string; comptes: number; tarif: number; montant: number };
+  const parPosteur = new Map<string, { contrat: string; semaine?: Premiere; jours?: JoursMk }>();
+  for (const p of (premieres ?? []) as Premiere[]) parPosteur.set(String(p.poster_id), { contrat: String(p.contrat_id), semaine: p });
+  for (const j of jours.values()) {
+    if (!j.contrat_id) continue;
+    const x = parPosteur.get(j.poster_id) ?? { contrat: j.contrat_id };
+    parPosteur.set(j.poster_id, { ...x, jours: j });
+  }
+  const r = await reglagesPaieApi(supabase);
+  if (creer) await jetonValide(supabase, par);
+  const lignes: Record<string, unknown>[] = [];
+  for (const [posterId, x] of parPosteur) {
+    const { data: uc } = await supabase.from("upwork_contrats").select("organisation_id").eq("contrat_id", x.contrat).limit(1).maybeSingle();
+    if (uc?.organisation_id !== ORG_MK) { lignes.push({ poster_id: posterId, contrat: x.contrat, ignore: "contrat hors MK" }); continue; }
+    const voulus: { nom: string; montant: number; raison: string }[] = [];
+    if (x.semaine && Number(x.semaine.montant) > 0) {
+      voulus.push({ nom: nomJalonSemaine(semaine, Number(x.semaine.comptes) || 1), montant: Math.round(Number(x.semaine.montant) * 100) / 100, raison: "Calyra: 1st weekly milestone on the OS" });
+    }
+    if (x.jours && x.jours.montant > 0) {
+      voulus.push({ nom: nomJalonJours(x.jours.debut, x.jours.fin), montant: Math.round(x.jours.montant * 100) / 100, raison: "Calyra: days before the 1st week" });
+    }
+    const ligne: Record<string, unknown> = { poster_id: posterId, contrat: x.contrat, voulus, jours_detail: x.jours?.detail ?? null };
+    const trop = voulus.find((v) => v.montant > r.plafond_ligne);
+    if (trop) { lignes.push({ ...ligne, refus: `${trop.nom} : ${trop.montant} $ au-dessus du plafond par ligne (${r.plafond_ligne} $)` }); continue; }
+    if (!creer) { lignes.push({ ...ligne, simulation: true }); continue; }
+    const relu = await relireJalons(supabase, par, x.contrat, ORG_MK, "paie_mk_preparer_lire");
+    if (!relu.jalons) { lignes.push({ ...ligne, erreur: `milestones illisibles : ${relu.erreur}` }); continue; }
+    const w = semaineIsoDe(semaine);
+    const faits: Record<string, unknown>[] = [];
+    for (const v of voulus) {
+      const existe = estJalonJours(v.nom)
+        ? relu.jalons.find((j) => j.nom === v.nom)
+        : relu.jalons.find((j) => semaineDe(j) === w && !estJalonJours(j.nom));
+      if (existe) { faits.push({ nom: v.nom, deja: existe.etat, jalon: existe.id }); continue; }
+      const cree = await ecrire(supabase, {
+        par, action: estJalonJours(v.nom) ? "paie_mk_preparer_jours" : "paie_mk_preparer_semaine", query: MUTATION_CREER_JALON, tenant: ORG_MK, contrat: x.contrat, montant: v.montant,
+        variables: { input: { contractId: x.contrat, description: v.nom, depositAmount: centimes(v.montant), ...(await echeanceJalon(supabase, par, ORG_MK, v.nom)) } },
+      });
+      const id = cree.data?.createMilestoneV2?.id ? String(cree.data.createMilestoneV2.id) : null;
+      if (cree.erreur || !id) { faits.push({ nom: v.nom, erreur: cree.erreur ?? "réponse vide" }); continue; }
+      await supabase.from("paie_a_financer").upsert({
+        poster_id: posterId, contrat_id: x.contrat, jalon_id: id, nom: v.nom, montant: v.montant, semaine,
+        raison: v.raison, etat_lu: cree.data?.createMilestoneV2?.state ?? null,
+      }, { onConflict: "contrat_id,jalon_id", ignoreDuplicates: true });
+      faits.push({ nom: v.nom, cree: id, montant: v.montant });
+    }
+    lignes.push({ ...ligne, faits });
+  }
+  const total = Math.round(lignes.reduce((s, l) => s + ((l.voulus as { montant: number }[] | undefined) ?? []).reduce((t, v) => t + v.montant, 0), 0) * 100) / 100;
+  return {
+    ok: true, semaine, simulation: !creer, ...(actif ? {} : { raison: RAISON_PAIE_MK_ETEINTE }),
+    posteurs: lignes.length, total_a_financer: total, lignes,
+  };
 }
 
 /** Prompt 13 : le @ TikTok que la recrue doit créer (son 1er compte perso, généré à la création). */
@@ -6089,7 +6285,8 @@ async function infoKill(supabase: Supabase, par: string | null, contratId: strin
     ? await supabase.from("upwork_contrats").select("organisation_id, organisation_nom, titre").eq("contrat_id", contratId).maybeSingle()
     : { data: null };
   const tenant = (uc?.organisation_id as string | null) ?? null;
-  const vik = orgDeLOs(tenant);
+  // 09/12 : MK compte comme VIk quand paie_mk_active est allumé (payer avant de fermer : planKill attend la paie).
+  const vik = await orgPayable(supabase, tenant);
   const { data: conn } = await supabase.from("upwork_connexion").select("utilisateur").eq("compte", COMPTE).maybeSingle();
   const compteMax = estCompteDeMax(conn?.utilisateur);
   let partage = false;

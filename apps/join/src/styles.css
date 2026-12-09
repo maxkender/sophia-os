@@ -415,6 +415,10 @@ legend { font-weight: 600; font-size: .95rem; padding: 0; margin-bottom: 8px; }
 .sous-etapes li.fait { color: var(--muted); }
 .sous-etapes li.fait span { background: var(--ok); border-color: var(--ok); }
 .sous-etapes li.attente span { border-color: var(--amber); background: var(--amber); color: var(--navy); }
+/* 09/12 : les étapes numérotées de la création du compte TikTok (le numéro visible, une étape sur plusieurs lignes). */
+.sous-etapes--numeros li { align-items: flex-start; }
+.sous-etapes--numeros li span { color: var(--muted); font-weight: 600; }
+.sous-etapes--numeros li > div { display: grid; gap: 6px; justify-items: start; min-width: 0; }
 .connexion dd a { font-weight: 600; overflow-wrap: anywhere; }
 .pastille { display: inline-block; font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; background: #f1f4fb; color: var(--muted); border-radius: 999px; padding: 3px 10px; }
 

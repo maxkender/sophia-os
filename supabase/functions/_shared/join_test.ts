@@ -30,6 +30,8 @@ import {
   signatureVendrediDue,
   texteRappel,
   typeWhatsappRappel,
+  etapesDuRappel,
+  LIEN_TIKTOK,
   decisionsAdminPossibles,
   emailAutorise,
   estEtapeJoin,
@@ -670,11 +672,13 @@ Deno.test("rappels : un email par jour (toutes les étapes, se connecter en prem
     login: "max.k@sophia.com",
   });
   assertEquals(m.objet, "Next step: log in to your dashboard");
-  for (const x of ["@max.daily123", "Start warmup", LIEN_SLACK, "Sunday 29 November", "Monday 30 November", "max.k@sophia.com", "Set my password", "spam"]) {
+  // 09/12 : le compte TikTok manque : ses étapes concrètes, jusqu'au « Start warmup » (dit une seule fois).
+  for (const x of ["@max.daily123", "I created it", "Start warmup", "own SIM card", "no VPN", LIEN_SLACK, "Sunday 29 November", "Monday 30 November", "max.k@sophia.com", "Set my password", "spam"]) {
     assert(m.corps.includes(x), x);
   }
   // L'étape « se connecter » en premier dans l'email groupé ; Ruul n'y est pas (avant le départ).
   assert(m.corps.includes("1. Log in to your dashboard"));
+  assertEquals(m.corps.split("Start warmup").length, 2);
   assert(!m.corps.includes("Ruul") && !m.corps.includes("x@example.invalid"));
   assert(!/\b(bot|AI|automatic|automated)\b/i.test(`${m.objet} ${m.corps} ${m.bouton}`));
   // Le WhatsApp d'avant le départ : la connexion (account_ready) ou le warm-up, jamais Ruul.
@@ -701,6 +705,40 @@ Deno.test("rappels : un email par jour (toutes les étapes, se connecter en prem
   const ruul = texteRappel([{ etape: "ruul", rang: "jeudi:2026-12-03", cle: "" }], { prenom: "Max", lundi: "", limite: "", avantDepart: false, ruulEmail: "x@example.invalid" });
   assertEquals(ruul.objet, "Reminder: set up Ruul to get paid");
   assert(ruul.corps.includes("x@example.invalid"));
+});
+
+Deno.test("rappels (09/12) : compte TikTok pas trouvé, l'email parle du compte à créer avec le @ exact", () => {
+  const dus = rappelsDus({
+    signeAt: "2026-12-07T18:00:00Z", lundi: "2026-12-14", pays: "FR", deja: [], maintenant: new Date("2026-12-08T09:00:00Z"),
+    faites: { contrat: true, dashboard: true, ruul: false, tiktok: false, warmup: false, slack: true, premier_post: false },
+  });
+  // Les clés des rappels ne changent pas (le warm-up reste noté dû), seul le texte change.
+  assertEquals(dus.map((d) => d.cle), ["rappel:tiktok:j1", "rappel:warmup:j1"]);
+  assertEquals(etapesDuRappel(dus), ["tiktok"]);
+  const v = { prenom: "Ana", lundi: "Monday 14 December", limite: "Sunday 13 December", avantDepart: true, handle: "ana.daily42" };
+  const m = texteRappel(dus, v);
+  assertEquals(m.objet, "Next step: create your TikTok account @ana.daily42");
+  for (const x of ["@ana.daily42", LIEN_TIKTOK, "own SIM card", "no VPN", "letter by letter", "I created it", "Start warmup"]) {
+    assert(m.corps.includes(x), x);
+  }
+  // Une seule étape : le warm-up n'est pas répété en 2e point.
+  assert(!m.corps.includes("follow at least 5") && !m.corps.includes("\n2. "));
+  assertEquals(m.corps.split("Start warmup").length, 2);
+  assert(!/\b(bot|AI|automatic|automatically|automated|automation)\b/i.test(`${m.objet} ${m.corps} ${m.bouton}`));
+  // J+3 : le même contenu.
+  const j3 = rappelsDus({ ...{ signeAt: "2026-12-07T18:00:00Z", lundi: "2026-12-14", pays: "FR" }, deja: dus.map((d) => d.cle),
+    maintenant: new Date("2026-12-10T09:00:00Z"),
+    faites: { contrat: true, dashboard: true, ruul: false, tiktok: false, warmup: false, slack: true, premier_post: false } });
+  assertEquals(etapesDuRappel(j3), ["tiktok"]);
+  assertEquals(texteRappel(j3, v).objet, m.objet);
+  // Compte trouvé, warm-up pas démarré : le rappel du warm-up reste tel quel.
+  const warmup = texteRappel([{ etape: "warmup", rang: "j1", cle: "rappel:warmup:j1" }], v);
+  assertEquals(warmup.objet, "Next step: start your TikTok warm-up");
+  assert(warmup.corps.includes("Start warmup"));
+  // Sans @ de l'OS : l'objet général, aucun @ inventé.
+  const sans = texteRappel(dus, { ...v, handle: null });
+  assertEquals(sans.objet, "Next step: create your TikTok account");
+  assert(!/@[a-z0-9._]{2,}/.test(sans.corps.replace(/https?:\/\/\S+/g, "")));
 });
 
 Deno.test("contrat : rappel du vendredi avant le lundi offert, une fois, pas le jour de l'acceptation", () => {

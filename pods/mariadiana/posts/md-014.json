@@ -18,7 +18,8 @@
   "hr": "Slike koje djeluju kao tišina",
   "lv": "Gleznas, kas ir kā klusums",
   "ro": "Tablouri care par a fi liniște",
-  "pt-BR": "Pinturas que parecem silêncio"
+  "pt-BR": "Pinturas que parecem silêncio",
+  "cs": "Obrazy jako ticho"
  },
  "legendes": {
   "en": "#arthistory #painting #vermeer #corot #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vermeer #corot #muzej",
   "lv": "#mākslasvēsture #glezniecība #vermeer #corot #muzejs",
   "ro": "#istoriaartei #pictura #vermeer #corot #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vermeer #corot #museu"
+  "pt-BR": "#históriadaarte #pintura #vermeer #corot #museu",
+  "cs": "#dejinyumeni #malirstvi #vermeer #corot #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem silêncio"
+   },
+   "cs": {
+    "titre": "Obrazy jako ticho"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Ville-d'Avray",
     "texte": "é o lago perto de Paris onde a família de Corot tinha uma casa de campo. Ele pintou essas árvores cinzentas e essa água parada por quase cinquenta anos, até que parecesse menos um lugar do que uma lembrança. Esta é de 1870.",
+    "artiste": "Camille Corot"
+   },
+   "cs": {
+    "titre": "Ville-d'Avray",
+    "texte": "je rybník u Paříže, kde měla Corotova rodina venkovský dům. Tyto šedé stromy a stojatou vodu maloval téměř padesát let, až působily méně jako místo než jako vzpomínka. Tento obraz pochází z roku 1870.",
     "artiste": "Camille Corot"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Jovem com um jarro de água",
     "texte": "é uma mulher abrindo uma janela, com uma mão num jarro, num quarto onde nada mais se move. Foi o primeiro Vermeer a chegar aos Estados Unidos, em 1887. Só notei o mapa brilhando na parede atrás dela graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Johannes Vermeer"
+   },
+   "cs": {
+    "titre": "Mladá žena s džbánem na vodu",
+    "texte": "je žena otevírající okno s jednou rukou na džbánu, v pokoji, kde se nic dalšího nehýbe. Byl to první Vermeer, který se dostal do Ameriky, roku 1887. Mapu zářící na zdi za ní jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Johannes Vermeer"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Flores de verão",
     "texte": "foi pintado por Fantin-Latour em 1880. Ele vendia a maior parte dos seus quadros de flores na Inglaterra, onde os colecionadores não se cansavam deles. Sua esposa, Victoria Dubourg, também pintava flores.",
     "artiste": "Henri Fantin-Latour"
+   },
+   "cs": {
+    "titre": "Letní květiny",
+    "texte": "namaloval Fantin-Latour roku 1880. Většinu svých květinových obrazů prodával v Anglii, kde jich sběratelé nemohli mít dost. Jeho žena, Victoria Dubourgová, byla také malířka květin.",
+    "artiste": "Henri Fantin-Latour"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "As Tulherias numa tarde de inverno",
     "texte": "foi pintado da janela de um apartamento na rue de Rivoli, em 1899. Uma infecção nos olhos impedia Pissarro de trabalhar ao ar livre, então ele pintava Paris do alto. O jardim está vazio, e a cidade parece prender a respiração.",
+    "artiste": "Camille Pissarro"
+   },
+   "cs": {
+    "titre": "Tuilerijské zahrady v zimním odpoledni",
+    "texte": "namaloval Pissarro roku 1899 z okna bytu v rue de Rivoli. Oční infekce mu bránila pracovat venku, a tak maloval Paříž shora. Zahrada je prázdná a město jako by zadržovalo dech.",
     "artiste": "Camille Pissarro"
    }
   }

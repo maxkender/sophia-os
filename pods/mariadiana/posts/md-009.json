@@ -18,7 +18,8 @@
   "hr": "Slike uz koje se osjećam tako malenom",
   "lv": "Gleznas, kuru priekšā jūtos tik maza",
   "ro": "Tablouri în fața cărora mă simt atât de mică",
-  "pt-BR": "Pinturas que me fazem sentir tão pequena"
+  "pt-BR": "Pinturas que me fazem sentir tão pequena",
+  "cs": "Obrazy, před kterými si připadám tak malá"
  },
  "legendes": {
   "en": "#arthistory #painting #turner #courbet #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #turner #courbet #muzej",
   "lv": "#mākslasvēsture #glezniecība #turner #courbet #muzejs",
   "ro": "#istoriaartei #pictura #turner #courbet #muzeu",
-  "pt-BR": "#históriadaarte #pintura #turner #courbet #museu"
+  "pt-BR": "#históriadaarte #pintura #turner #courbet #museu",
+  "cs": "#dejinyumeni #malirstvi #turner #courbet #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que me fazem sentir tão pequena"
+   },
+   "cs": {
+    "titre": "Obrazy, před kterými si připadám tak malá"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Baleeiros",
     "texte": "foi pintado quando Turner tinha setenta anos, e ele nunca tinha caçado baleias. Tirou a cena de um livro sobre cachalotes, para um mecenas cuja fortuna vinha do óleo de baleia. O navio quase se dissolve na tempestade.",
+    "artiste": "J. M. W. Turner"
+   },
+   "cs": {
+    "titre": "Velrybáři",
+    "texte": "vznikli, když bylo Turnerovi sedmdesát, a na lovu velryb nikdy nebyl. Scénu převzal z knihy o vorvaních pro mecenáše, jehož jmění pocházelo z velrybího tuku. Loď se v bouři téměř rozplývá.",
     "artiste": "J. M. W. Turner"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Dois homens diante de uma cachoeira ao pôr do sol",
     "texte": "mostra duas figurinhas diante de uma cachoeira enquanto a luz vai embora. Dahl, um norueguês que vivia em Dresden, o pintou em 1823, o ano em que se mudou para a mesma casa que Caspar David Friedrich. Dá para sentir o amigo em cada árvore.",
     "artiste": "Johan Christian Dahl"
+   },
+   "cs": {
+    "titre": "Dva muži před vodopádem při západu slunce",
+    "texte": "ukazuje dvě drobné postavy před vodopádem, zatímco mizí světlo. Dahl, Nor žijící v Drážďanech, ho namaloval roku 1823, v roce, kdy se nastěhoval do stejného domu jako Caspar David Friedrich. V každém stromě je cítit jeho přítele.",
+    "artiste": "Johan Christian Dahl"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "A nascente do Loue",
     "texte": "é um rio jorrando de uma caverna negra nas colinas perto de Ornans, onde Courbet nasceu. Ele voltou para pintar essa caverna várias vezes em 1864. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
     "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Pramen Loue",
+    "texte": "je řeka tryskající z černé jeskyně v kopcích u Ornans, kde se Courbet narodil. Roku 1864 se k této jeskyni vracel a maloval ji znovu a znovu. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Gustave Courbet"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "Campos de trigo",
     "texte": "entrega quase toda a tela ao céu. Algumas figurinhas andam pela estrada entre o trigo enquanto nuvens do tamanho de montanhas passam sobre elas. Ruisdael o pintou em Amsterdã por volta de 1670.",
+    "artiste": "Jacob van Ruisdael"
+   },
+   "cs": {
+    "titre": "Pšeničná pole",
+    "texte": "dávají většinu plátna obloze. Několik malých postav kráčí po cestě mezi obilím, zatímco nad nimi plují mraky velké jako hory. Ruisdael ho namaloval v Amsterdamu kolem roku 1670.",
     "artiste": "Jacob van Ruisdael"
    }
   }

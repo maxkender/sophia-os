@@ -1,0 +1,239 @@
+{
+ "post_id": "7708926837610630420",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "10/10 habits of people who",
+      "always have the best stories"
+     ],
+     "texte": "10/10 habitudes des gens qui ont toujours les meilleures histoires"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01dfd86f.jpg",
+      "boite": [
+       0,
+       500,
+       1888,
+       1408
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "1. they say yes first."
+     ],
+     "texte": "1. ils disent [[oui]] d'abord."
+    },
+    "T1b": {
+     "en": [
+      "the late swim, the last-minute trip, the",
+      "“one drink”. decide after."
+     ],
+     "texte": "la baignade de minuit, le week-end improvisé, le « juste un verre ». ils réfléchissent après."
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_144673c5.jpg",
+      "boite": [
+       0,
+       1450,
+       1504,
+       1120
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "2. they talk to strangers."
+     ],
+     "texte": "2. ils parlent [[aux inconnus]]."
+    },
+    "T1b": {
+     "en": [
+      "the bus driver, the waiter, the barista. ask",
+      "them “where would you go tonight?”"
+     ],
+     "texte": "le chauffeur de bus, le serveur, la barista. ils demandent « vous iriez où, ce soir ? »"
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02830765.jpg",
+      "boite": [
+       0,
+       0,
+       2496,
+       1664
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "3. they ditch the uber and",
+      "walk the long way home."
+     ],
+     "texte": "3. ils zappent le uber et [[rentrent à pied]]."
+    },
+    "T1b": {
+     "en": [
+      "get off one stop early. walk a street you’ve",
+      "never been down."
+     ],
+     "texte": "ils descendent un arrêt plus tôt. ils prennent une rue où ils sont jamais passés."
+    }
+   },
+   "scissions": {
+    "T1": 2
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_001f9af2.jpg",
+      "boite": [
+       0,
+       900,
+       1760,
+       1310
+      ]
+     }
+    }
+   }
+  },
+  "5": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "4. they find the restaurant",
+      "where an 8 year old takes",
+      "your order."
+     ],
+     "texte": "4. ils trouvent le resto où [[un gamin de 8 ans]] prend ta commande."
+    },
+    "T1b": {
+     "en": [
+      "handwritten menu, no website, a kid",
+      "doing homework in the corner. that’s the",
+      "one."
+     ],
+     "texte": "menu écrit à la main, pas de site, un gosse qui fait ses devoirs dans un coin. c'est celui-là."
+    }
+   },
+   "scissions": {
+    "T1": 3
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0092d872.jpg",
+      "boite": [
+       0,
+       400,
+       1888,
+       1408
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "5. they go alone sometimes."
+     ],
+     "texte": "5. ils sortent [[seuls]], parfois."
+    },
+    "T1b": {
+     "en": [
+      "a movie, a gig, a park with a book. solo",
+      "plans always happen."
+     ],
+     "texte": "un ciné, un concert, un parc avec un livre. les plans en solo, eux, tombent jamais à l'eau."
+    }
+   },
+   "scissions": {
+    "T1": 1
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_01dbabca.jpg",
+      "boite": [
+       0,
+       1000,
+       1504,
+       1120
+      ]
+     }
+    }
+   }
+  },
+  "7": {
+   "textes": {
+    "T1a": {
+     "en": [
+      "6. they do one new thing a",
+      "day."
+     ],
+     "texte": "6. ils apprennent [[un truc nouveau]] par jour."
+    },
+    "T1b": {
+     "en": [
+      "mine comes from the detour app. i just",
+      "say yes to whatever it sends."
+     ],
+     "texte": "le mien vient de [[l'appli Sophia]] : 5 min d'histoire ou d'art, et j'ai toujours un truc à raconter."
+    },
+    "T2": {
+     "en": [
+      "it’s free and launches in melbourne 22.11.",
+      "waitlist in bio xoxo"
+     ],
+     "texte": ""
+    }
+   },
+   "scissions": {
+    "T1": 2
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "assets/sophia/fr/lecon.jpg",
+      "boite": [
+       72,
+       255,
+       596,
+       445
+      ]
+     }
+    }
+   }
+  }
+ }
+}

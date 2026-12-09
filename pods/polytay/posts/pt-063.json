@@ -1,0 +1,710 @@
+{
+ "id": "pt-063",
+ "source": null,
+ "titre": {
+  "en": "documentaries that quietly made me smarter",
+  "fr": "des documentaires qui m'ont rendue plus intelligente sans effort",
+  "es": "documentales que me hicieron más lista sin darme cuenta",
+  "es-419": "documentales que me hicieron más lista sin darme cuenta",
+  "it": "documentari che mi hanno resa più intelligente senza fatica",
+  "tr": "fark etmeden beni daha zeki yapan belgeseller",
+  "pt-BR": "documentários que me deixaram mais inteligente sem esforço",
+  "sl": "dokumentarci, ki so me brez truda naredili pametnejšo",
+  "de": "dokus, die mich ganz nebenbei klüger gemacht haben",
+  "sk": "dokumenty, vďaka ktorým som bez námahy múdrejšia",
+  "sv": "dokumentärer som gjorde mig smartare utan att jag märkte det",
+  "hu": "dokumentumfilmek, amiktől észrevétlenül okosabb lettem",
+  "sr": "dokumentarci zbog kojih sam bez muke postala pametnija"
+ },
+ "legendes": {
+  "en": "one episode a week and the winter turns into a whole course. which one are you starting with? <3 #girlblogger #selfimprovement #learning #documentary #booktok",
+  "fr": "un épisode par semaine et l'hiver devient un vrai cours. tu commences par lequel ? <3 #girlblogger #developpementpersonnel #apprendre #documentaire #booktok",
+  "es": "un episodio por semana y el invierno se vuelve un curso entero. ¿con cuál empiezas? <3 #girlblogger #desarrollopersonal #aprender #documental #booktok",
+  "es-419": "un episodio por semana y el invierno se vuelve un curso completo. ¿con cuál empiezas? <3 #girlblogger #desarrollopersonal #aprender #documental #booktok",
+  "it": "un episodio a settimana e l'inverno diventa un corso intero. da quale inizi? <3 #girlblogger #crescitapersonale #imparare #documentario #booktok",
+  "tr": "haftada bir bölüm ve kış koca bir derse dönüşüyor. hangisiyle başlıyorsun? <3 #girlblogger #kişiselgelişim #öğrenmek #belgesel #booktok",
+  "pt-BR": "um episódio por semana e o inverno vira um curso inteiro. por qual você começa? <3 #girlblogger #autodesenvolvimento #aprender #documentario #booktok",
+  "sl": "ena epizoda na teden in zima postane cel tečaj. s katerim začneš? <3 #girlblogger #osebnirazvoj #učenje #dokumentarec #booktok",
+  "de": "eine folge pro woche und der winter wird zu einem ganzen kurs. mit welcher fängst du an? <3 #girlblogger #selbstverbesserung #lernen #doku #booktok",
+  "sk": "jedna epizóda týždenne a zima sa zmení na celý kurz. ktorým začneš? <3 #girlblogger #osobnyrozvoj #ucenie #dokument #booktok",
+  "sv": "ett avsnitt i veckan och vintern blir en hel kurs. vilken börjar du med? <3 #girlblogger #självutveckling #lärande #dokumentär #booktok",
+  "hu": "heti egy rész, és a tél egy egész kurzussá válik. melyikkel kezded? <3 #girlblogger #önfejlesztés #tanulás #dokumentumfilm #booktok",
+  "sr": "jedna epizoda nedeljno i zima postaje ceo kurs. sa kojim počinješ? <3 #girlblogger #licnirazvoj #ucenje #dokumentarac #booktok"
+ },
+ "musique": {
+  "titre": "Solace",
+  "url": "https://www.tiktok.com/music/Solace-7629352188019509265"
+ },
+ "notes": "Déclinaison G2 (BLEO, 09/12) de pt-031 « things that made me smarter without trying » (G1 gagnante : es-419 4,6 k r 6,85 ; fr 1,7 k r 1,57) : même promesse (devenir plus intelligente sans effort), autres mots, des documentaires comme éléments. Écrit d'abord en full test (« documentaries that feel like a free semester »), refusé au guichet (remakes_a_faire : 202 posts prouvés à refaire, alors que npm run boite les montre à 0, remakes null dans la réponse) : repris en déclinaison, comme le prévoit pods/ROUTINE.md §4.6. Ressources vérifiées : Planet Earth II (BBC, 2016, six épisodes : Islands, Mountains, Jungles, Deserts, Grasslands, Cities) ; Cosmos: A Spacetime Odyssey (2014, 13 épisodes, Neil deGrasse Tyson, suite de Cosmos de Carl Sagan, 1980) ; Civilisation (BBC, 1969, Kenneth Clark, 13 épisodes sur l'art occidental depuis la fin de l'Antiquité) ; My Octopus Teacher (2020, Craig Foster suit une pieuvre pendant environ un an dans une forêt de kelp en Afrique du Sud ; Oscar du meilleur documentaire, cérémonie d'avril 2021). Titres gardés en anglais dans toutes les langues. Slide Sophia : cta A (« one short lesson on Sophia … instead of scrolling »), selon l'angle de placement du label. Photos de la banque : un tableau du domaine public (Van Gogh, La Nuit étoilée ; Monet, La Pie), paysages, espace, fonds marins ; aucune personne mise en avant ni marque.",
+ "banque": {
+  "images/banque/couv-nuit-etoilee.jpg": "0385e92f-6af1-4c57-96e6-cbbe250fce6a",
+  "images/banque/couv-montagne-fenetre-lac.jpg": "02e09376-fd95-4619-91de-d26de8b55b22",
+  "images/banque/collines-desert-couchant.jpg": "1fd34e88-2401-48be-a567-0544f63e415a",
+  "images/banque/sommet-neige-nuages.jpg": "1ac266d7-1bcf-470c-8bc4-cc0584937c49",
+  "images/banque/galaxie-planetes.jpg": "6f68d674-aeda-4633-8d60-8bbb4bf73d05",
+  "images/banque/champ-galaxies.jpg": "ae30651a-fd2f-42e1-a327-f1a37ee36fff",
+  "images/banque/tableau-lys-bougie.jpg": "05053822-02ab-473a-a17e-72474206fce6",
+  "images/banque/galerie-sombre-tableaux.jpg": "03059ce2-fdd8-4e1f-b9ff-981d791c2523",
+  "images/banque/monet-pie-neige.jpg": "0a503ae0-a17a-4c46-a8af-b47767e202c4",
+  "images/banque/rayons-sous-marins.jpg": "20e6f00f-a475-4755-b99c-40f37ca2edf2",
+  "images/banque/poissons-bleu-profond.jpg": "86210d0c-9efa-4934-95bb-3f7ba9e5935b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    {
+     "image": "images/banque/couv-nuit-etoilee.jpg",
+     "x": 560,
+     "y": 94,
+     "l": 520,
+     "h": 800
+    },
+    {
+     "image": "images/banque/couv-montagne-fenetre-lac.jpg",
+     "x": 0,
+     "y": 850,
+     "l": 660,
+     "h": 560
+    }
+   ],
+   "titre": {
+    "cx": 282,
+    "base": 530
+   },
+   "en": {
+    "titre": "documentaries\nthat quietly made\nme smarter"
+   },
+   "fr": {
+    "titre": "des documentaires\nqui m'ont rendue\nplus intelligente\nsans effort"
+   },
+   "es": {
+    "titre": "documentales\nque me hicieron\nmás lista sin\ndarme cuenta"
+   },
+   "es-419": {
+    "titre": "documentales\nque me hicieron\nmás lista sin\ndarme cuenta"
+   },
+   "it": {
+    "titre": "documentari che\nmi hanno resa più\nintelligente\nsenza fatica"
+   },
+   "tr": {
+    "titre": "fark etmeden\nbeni daha zeki\nyapan belgeseller"
+   },
+   "pt-BR": {
+    "titre": "documentários que\nme deixaram mais\ninteligente\nsem esforço"
+   },
+   "sl": {
+    "titre": "dokumentarci,\nki so me brez\ntruda naredili\npametnejšo"
+   },
+   "de": {
+    "titre": "dokus, die mich\nganz nebenbei\nklüger gemacht\nhaben"
+   },
+   "sk": {
+    "titre": "dokumenty, vďaka\nktorým som bez\nnámahy múdrejšia"
+   },
+   "sv": {
+    "titre": "dokumentärer som\ngjorde mig smartare\nutan att jag\nmärkte det"
+   },
+   "hu": {
+    "titre": "dokumentumfilmek,\namiktől\nészrevétlenül\nokosabb lettem"
+   },
+   "sr": {
+    "titre": "dokumentarci\nzbog kojih sam\nbez muke postala\npametnija"
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/collines-desert-couchant.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/sommet-neige-nuages.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Six episodes, six worlds: islands, mountains, jungles, deserts, grasslands, cities. watch one every sunday.",
+     "Six weeks later, every park and every hill looks different to you"
+    ]
+   },
+   "fr": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Six épisodes, six mondes : les îles, les montagnes, les jungles, les déserts, les prairies, les villes. regardes-en un chaque dimanche.",
+     "Six semaines plus tard, chaque parc et chaque colline te paraissent différents"
+    ]
+   },
+   "es": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Seis episodios, seis mundos: islas, montañas, selvas, desiertos, praderas, ciudades. mira uno cada domingo.",
+     "Seis semanas después, cada parque y cada colina te parecen distintos"
+    ]
+   },
+   "es-419": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Seis episodios, seis mundos: islas, montañas, selvas, desiertos, praderas, ciudades. mira uno cada domingo.",
+     "Seis semanas después, cada parque y cada cerro te parecen distintos"
+    ]
+   },
+   "it": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Sei episodi, sei mondi: isole, montagne, giungle, deserti, praterie, città. guardane uno ogni domenica.",
+     "Sei settimane dopo, ogni parco e ogni collina ti sembrano diversi"
+    ]
+   },
+   "tr": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Altı bölüm, altı dünya: adalar, dağlar, ormanlar, çöller, çayırlar, şehirler. her pazar birini izle.",
+     "Altı hafta sonra her park ve her tepe sana farklı görünür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Seis episódios, seis mundos: ilhas, montanhas, selvas, desertos, campos, cidades. assista a um todo domingo.",
+     "Seis semanas depois, cada parque e cada morro parecem diferentes"
+    ]
+   },
+   "sl": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Šest epizod, šest svetov: otoki, gore, džungle, puščave, travišča, mesta. vsako nedeljo poglej eno.",
+     "Šest tednov pozneje se ti vsak park in vsak hrib zdita drugačna"
+    ]
+   },
+   "de": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Sechs folgen, sechs welten: inseln, berge, dschungel, wüsten, graslandschaften, städte. schau jeden sonntag eine.",
+     "Sechs wochen später sieht jeder park und jeder hügel für dich anders aus"
+    ]
+   },
+   "sk": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Šesť epizód, šesť svetov: ostrovy, hory, džungle, púšte, pláne, mestá. každú nedeľu si pozri jednu.",
+     "O šesť týždňov sa ti každý park a každý kopec zdá iný"
+    ]
+   },
+   "sv": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Sex avsnitt, sex världar: öar, berg, djungler, öknar, gräsmarker, städer. se ett varje söndag.",
+     "Sex veckor senare ser varje park och varje kulle annorlunda ut"
+    ]
+   },
+   "hu": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Hat rész, hat világ: szigetek, hegyek, dzsungelek, sivatagok, füves puszták, városok. minden vasárnap nézz meg egyet.",
+     "Hat hét múlva minden park és minden domb másnak tűnik"
+    ]
+   },
+   "sr": {
+    "titre": "1. planet earth ii",
+    "paragraphes": [
+     "Šest epizoda, šest svetova: ostrva, planine, džungle, pustinje, travnjaci, gradovi. svake nedelje pogledaj jednu.",
+     "Šest nedelja kasnije svaki park i svako brdo ti izgledaju drugačije"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/galaxie-planetes.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/champ-galaxies.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Thirteen episodes with neil degrasse tyson, picking up carl sagan's 1980 series. pause whenever you're lost.",
+     "The night sky stops being decoration and turns into a story"
+    ]
+   },
+   "fr": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Treize épisodes avec neil degrasse tyson, qui reprend la série de carl sagan de 1980. mets pause dès que tu es perdue.",
+     "Le ciel de nuit cesse d'être un décor et devient une histoire"
+    ]
+   },
+   "es": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Trece episodios con neil degrasse tyson, que retoma la serie de carl sagan de 1980. pausa cuando te pierdas.",
+     "El cielo de noche deja de ser decorado y se vuelve una historia"
+    ]
+   },
+   "es-419": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Trece episodios con neil degrasse tyson, que retoma la serie de carl sagan de 1980. pausa cuando te pierdas.",
+     "El cielo de noche deja de ser decorado y se vuelve una historia"
+    ]
+   },
+   "it": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Tredici episodi con neil degrasse tyson, che riprende la serie di carl sagan del 1980. metti in pausa quando ti perdi.",
+     "Il cielo di notte smette di essere un fondale e diventa una storia"
+    ]
+   },
+   "tr": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Neil degrasse tyson'la on üç bölüm, carl sagan'ın 1980 dizisinin devamı. kaybolduğunda durdur.",
+     "Gece gökyüzü bir dekor olmaktan çıkıp bir hikâyeye dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Treze episódios com neil degrasse tyson, retomando a série de carl sagan de 1980. pause sempre que se perder.",
+     "O céu à noite deixa de ser cenário e vira uma história"
+    ]
+   },
+   "sl": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Trinajst epizod z neilom degrassom tysonom, ki nadaljuje serijo carla sagana iz leta 1980. ustavi, ko se izgubiš.",
+     "Nočno nebo ni več okras, ampak postane zgodba"
+    ]
+   },
+   "de": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Dreizehn folgen mit neil degrasse tyson, der carl sagans serie von 1980 fortsetzt. drück pause, wenn du nicht mehr mitkommst.",
+     "Der nachthimmel ist keine kulisse mehr, sondern eine geschichte"
+    ]
+   },
+   "sk": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Trinásť epizód s neilom degrasse tysonom, ktorý nadväzuje na sériu carla sagana z roku 1980. zastav, keď sa stratíš.",
+     "Nočná obloha prestane byť kulisou a stane sa príbehom"
+    ]
+   },
+   "sv": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Tretton avsnitt med neil degrasse tyson, som tar vid efter carl sagans serie från 1980. pausa när du tappar tråden.",
+     "Natthimlen slutar vara en kuliss och blir en berättelse"
+    ]
+   },
+   "hu": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Tizenhárom rész neil degrasse tysonnal, aki carl sagan 1980-as sorozatát folytatja. állítsd meg, ha elveszted a fonalat.",
+     "Az éjszakai égbolt már nem díszlet, hanem egy történet"
+    ]
+   },
+   "sr": {
+    "titre": "2. cosmos: a spacetime odyssey",
+    "paragraphes": [
+     "Trinaest epizoda sa nilom degrasom tajsonom, koji nastavlja seriju karla sejgana iz 1980. pauziraj kad se izgubiš.",
+     "Noćno nebo prestaje da bude dekor i postaje priča"
+    ]
+   }
+  },
+  {
+   "type": "sophia",
+   "photos": [
+    {
+     "image": "images/banque/tableau-lys-bougie.jpg",
+     "format": "paysage"
+    }
+   ],
+   "en": {
+    "titre": "3. a lesson on the nights in between",
+    "paragraphes": [
+     "People love talking to someone who always has a weird fact or a story.",
+     "On nights without an episode, I do one short lesson on the Sophia app instead of scrolling. written by real professors, ten minutes."
+    ]
+   },
+   "fr": {
+    "titre": "3. une leçon les autres soirs",
+    "paragraphes": [
+     "On adore parler avec quelqu'un qui a toujours une anecdote bizarre ou une histoire.",
+     "Les soirs sans épisode, je fais une petite leçon sur l'appli Sophia au lieu de scroller. écrite par de vrais profs, dix minutes."
+    ]
+   },
+   "es": {
+    "titre": "3. una lección las otras noches",
+    "paragraphes": [
+     "A la gente le encanta hablar con alguien que siempre tiene un dato raro o una historia.",
+     "Las noches sin episodio hago una lección corta en la app Sophia en vez de hacer scroll. escrita por profesores de verdad, diez minutos."
+    ]
+   },
+   "es-419": {
+    "titre": "3. una lección las otras noches",
+    "paragraphes": [
+     "A la gente le encanta platicar con alguien que siempre tiene un dato raro o una historia.",
+     "Las noches sin episodio hago una lección corta en la app Sophia en vez de scrollear. escrita por profesores de verdad, diez minutos."
+    ]
+   },
+   "it": {
+    "titre": "3. una lezione le altre sere",
+    "paragraphes": [
+     "Tutti amano parlare con chi ha sempre una curiosità strana o una storia.",
+     "Le sere senza episodio faccio una breve lezione sull'app Sophia invece di scrollare. scritta da veri professori, dieci minuti."
+    ]
+   },
+   "tr": {
+    "titre": "3. aradaki gecelerde bir ders",
+    "paragraphes": [
+     "İnsanlar her zaman tuhaf bir bilgisi ya da bir hikâyesi olan biriyle konuşmayı sever.",
+     "Bölüm izlemediğim gecelerde ekranı kaydırmak yerine Sophia uygulamasında kısa bir ders yapıyorum. gerçek profesörler yazıyor, on dakika."
+    ]
+   },
+   "pt-BR": {
+    "titre": "3. uma lição nas outras noites",
+    "paragraphes": [
+     "Todo mundo adora conversar com quem sempre tem uma curiosidade estranha ou uma história.",
+     "Nas noites sem episódio, faço uma lição curtinha no app Sophia em vez de rolar o feed. escrita por professores de verdade, dez minutos."
+    ]
+   },
+   "sl": {
+    "titre": "3. lekcija ob vmesnih večerih",
+    "paragraphes": [
+     "Ljudje se radi pogovarjajo z nekom, ki ima vedno kakšno čudno zanimivost ali zgodbo.",
+     "Ob večerih brez epizode namesto brskanja naredim kratko lekcijo v aplikaciji Sophia. napišejo jo pravi profesorji, deset minut."
+    ]
+   },
+   "de": {
+    "titre": "3. eine lektion für die anderen abende",
+    "paragraphes": [
+     "Alle reden gern mit jemandem, der immer einen seltsamen fakt oder eine geschichte hat.",
+     "An abenden ohne folge mache ich statt zu scrollen eine kurze lektion in der Sophia app. geschrieben von echten professoren, zehn minuten."
+    ]
+   },
+   "sk": {
+    "titre": "3. lekcia na večery medzi tým",
+    "paragraphes": [
+     "Ľudia sa radi rozprávajú s niekým, kto má vždy zvláštnu zaujímavosť alebo príbeh.",
+     "Večer bez epizódy si namiesto scrollovania dám krátku lekciu v aplikácii Sophia. píšu ju skutoční profesori, desať minút."
+    ]
+   },
+   "sv": {
+    "titre": "3. en lektion kvällarna emellan",
+    "paragraphes": [
+     "Alla gillar att prata med någon som alltid har ett konstigt faktum eller en historia.",
+     "Kvällar utan avsnitt gör jag en kort lektion i appen Sophia i stället för att scrolla. skriven av riktiga professorer, tio minuter."
+    ]
+   },
+   "hu": {
+    "titre": "3. egy lecke a köztes estékre",
+    "paragraphes": [
+     "Mindenki szeret beszélgetni valakivel, akinek mindig van egy furcsa ténye vagy egy története.",
+     "Azokon az estéken, amikor nincs epizód, görgetés helyett egy rövid leckét veszek a Sophia appban. igazi professzorok írják, tíz perc."
+    ]
+   },
+   "sr": {
+    "titre": "3. lekcija za večeri između",
+    "paragraphes": [
+     "Ljudi vole da pričaju sa nekim ko uvek ima neku čudnu zanimljivost ili priču.",
+     "Večeri bez epizode umesto skrolovanja uradim kratku lekciju u aplikaciji Sophia. pišu je pravi profesori, deset minuta."
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/galerie-sombre-tableaux.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/monet-pie-neige.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Kenneth clark's 1969 bbc series walks through more than a thousand years of western art in thirteen episodes. keep a notebook next to you.",
+     "Museums stop being rooms of old paintings and become one long story"
+    ]
+   },
+   "fr": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "La série bbc de kenneth clark, en 1969, traverse plus de mille ans d'art occidental en treize épisodes. garde un carnet à côté de toi.",
+     "Les musées ne sont plus des salles de vieux tableaux mais une seule longue histoire"
+    ]
+   },
+   "es": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "La serie de la bbc de kenneth clark, de 1969, recorre más de mil años de arte occidental en trece episodios. ten un cuaderno al lado.",
+     "Los museos dejan de ser salas de cuadros viejos y se vuelven una sola historia larga"
+    ]
+   },
+   "es-419": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "La serie de la bbc de kenneth clark, de 1969, recorre más de mil años de arte occidental en trece episodios. ten un cuaderno al lado.",
+     "Los museos dejan de ser salas de cuadros viejos y se vuelven una sola historia larga"
+    ]
+   },
+   "it": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "La serie bbc di kenneth clark del 1969 attraversa più di mille anni di arte occidentale in tredici episodi. tieni un quaderno accanto.",
+     "I musei smettono di essere sale di quadri vecchi e diventano un'unica lunga storia"
+    ]
+   },
+   "tr": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Kenneth clark'ın 1969 tarihli bbc dizisi, on üç bölümde bin yılı aşkın batı sanatını dolaşıyor. yanında bir defter olsun.",
+     "Müzeler eski tablolarla dolu odalar olmaktan çıkıp tek uzun bir hikâyeye dönüşür"
+    ]
+   },
+   "pt-BR": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "A série da bbc de kenneth clark, de 1969, percorre mais de mil anos de arte ocidental em treze episódios. deixe um caderno do lado.",
+     "Os museus deixam de ser salas de quadros velhos e viram uma única história longa"
+    ]
+   },
+   "sl": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Bbc-jeva serija kennetha clarka iz leta 1969 v trinajstih epizodah prehodi več kot tisoč let zahodne umetnosti. imej zvezek ob sebi.",
+     "Muzeji niso več sobe s starimi slikami, ampak ena dolga zgodba"
+    ]
+   },
+   "de": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Kenneth clarks bbc-serie von 1969 geht in dreizehn folgen durch mehr als tausend jahre westliche kunst. leg dir ein notizbuch daneben.",
+     "Museen sind keine räume mit alten bildern mehr, sondern eine lange geschichte"
+    ]
+   },
+   "sk": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Seriál bbc kennetha clarka z roku 1969 prejde v trinástich epizódach viac než tisíc rokov západného umenia. maj pri sebe zošit.",
+     "Múzeá prestanú byť sálami starých obrazov a stanú sa jedným dlhým príbehom"
+    ]
+   },
+   "sv": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Kenneth clarks bbc-serie från 1969 går igenom mer än tusen år av västerländsk konst i tretton avsnitt. ha en anteckningsbok bredvid dig.",
+     "Museer slutar vara rum med gamla tavlor och blir en enda lång berättelse"
+    ]
+   },
+   "hu": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Kenneth clark 1969-es bbc-sorozata tizenhárom részben jár végig több mint ezer év nyugati művészetén. legyen melletted egy füzet.",
+     "A múzeumok nem régi képekkel teli termek többé, hanem egyetlen hosszú történet"
+    ]
+   },
+   "sr": {
+    "titre": "4. civilisation",
+    "paragraphes": [
+     "Bbc serija kenneta klarka iz 1969. u trinaest epizoda prolazi kroz više od hiljadu godina zapadne umetnosti. drži svesku pored sebe.",
+     "Muzeji prestaju da budu sale sa starim slikama i postaju jedna duga priča"
+    ]
+   }
+  },
+  {
+   "type": "element",
+   "photos": [
+    {
+     "image": "images/banque/rayons-sous-marins.jpg",
+     "format": "paysage"
+    },
+    {
+     "image": "images/banque/poissons-bleu-profond.jpg",
+     "format": "portrait"
+    }
+   ],
+   "en": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "A diver visits the same octopus in the kelp off south africa for about a year. it won the oscar for best documentary in 2021.",
+     "It's the gentlest biology lesson you'll ever get"
+    ]
+   },
+   "fr": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Un plongeur rend visite à la même pieuvre dans une forêt de kelp en afrique du sud pendant près d'un an. il a gagné l'oscar du meilleur documentaire en 2021.",
+     "C'est le cours de biologie le plus doux que tu auras jamais"
+    ]
+   },
+   "es": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Un buzo visita al mismo pulpo en un bosque de kelp de sudáfrica durante casi un año. ganó el óscar al mejor documental en 2021.",
+     "Es la clase de biología más tierna que vas a tener"
+    ]
+   },
+   "es-419": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Un buzo visita al mismo pulpo en un bosque de kelp de sudáfrica durante casi un año. ganó el óscar al mejor documental en 2021.",
+     "Es la clase de biología más tierna que vas a tener"
+    ]
+   },
+   "it": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Un sub va a trovare lo stesso polpo in un bosco di kelp in sudafrica per circa un anno. ha vinto l'oscar come miglior documentario nel 2021.",
+     "È la lezione di biologia più dolce che avrai mai"
+    ]
+   },
+   "tr": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Bir dalgıç, güney afrika'daki bir kelp ormanında yaklaşık bir yıl boyunca aynı ahtapotu ziyaret ediyor. 2021'de en iyi belgesel oscar'ını kazandı.",
+     "Alabileceğin en yumuşak biyoloji dersi"
+    ]
+   },
+   "pt-BR": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Um mergulhador visita o mesmo polvo numa floresta de kelp na áfrica do sul por cerca de um ano. ganhou o oscar de melhor documentário em 2021.",
+     "É a aula de biologia mais delicada que você vai ter"
+    ]
+   },
+   "sl": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Potapljač skoraj leto dni obiskuje isto hobotnico v gozdu kelpa v južni afriki. leta 2021 je dobil oskarja za najboljši dokumentarec.",
+     "To je najnežnejša ura biologije, kar jih boš kdaj imela"
+    ]
+   },
+   "de": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Ein taucher besucht etwa ein jahr lang denselben oktopus in einem kelpwald in südafrika. er gewann 2021 den oscar als bester dokumentarfilm.",
+     "Die sanfteste biologiestunde, die du je haben wirst"
+    ]
+   },
+   "sk": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Potápač takmer rok navštevuje tú istú chobotnicu v kelpovom lese v južnej afrike. v roku 2021 vyhral oscara za najlepší dokument.",
+     "Je to najnežnejšia hodina biológie, akú kedy zažiješ"
+    ]
+   },
+   "sv": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "En dykare besöker samma bläckfisk i en kelpskog i sydafrika i ungefär ett år. den vann oscar för bästa dokumentär 2021.",
+     "Det är den mjukaste biologilektionen du någonsin får"
+    ]
+   },
+   "hu": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Egy búvár nagyjából egy évig látogatja ugyanazt a polipot egy dél-afrikai moszaterdőben. 2021-ben elnyerte a legjobb dokumentumfilmnek járó oscart.",
+     "Ez a legszelídebb biológiaóra, amit valaha kapsz"
+    ]
+   },
+   "sr": {
+    "titre": "5. my octopus teacher",
+    "paragraphes": [
+     "Ronilac skoro godinu dana posećuje istu hobotnicu u šumi kelpa u južnoj africi. 2021. je osvojio oskara za najbolji dokumentarac.",
+     "To je najnežniji čas biologije koji ćeš ikad imati"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "en": {},
+   "fr": {
+    "lignes": [
+     "merci d'avoir regardé",
+     "enregistre & abonne-toi"
+    ]
+   },
+   "es": {
+    "lignes": [
+     "gracias por ver",
+     "guarda y sígueme"
+    ]
+   },
+   "es-419": {
+    "lignes": [
+     "gracias por ver",
+     "guárdalo y sígueme"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "grazie per aver guardato",
+     "salva e seguimi"
+    ]
+   },
+   "tr": {
+    "lignes": [
+     "izlediğin için teşekkürler",
+     "kaydet & takip et"
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     "obrigada por assistir",
+     "salva e me segue"
+    ]
+   },
+   "sl": {
+    "lignes": [
+     "hvala za ogled",
+     "shrani in sledi"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "danke fürs anschauen",
+     "speichern & folgen"
+    ]
+   },
+   "sk": {
+    "lignes": [
+     "ďakujem za pozretie",
+     "ulož si & sleduj"
+    ]
+   },
+   "sv": {
+    "lignes": [
+     "tack för att du tittade",
+     "spara & följ"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "köszönöm, hogy megnézted",
+     "mentsd el & kövess"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "hvala što si pogledala",
+     "sačuvaj i zaprati"
+    ]
+   }
+  }
+ ],
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "449487fe-fd52-4a3d-8905-1c830a8ee9c5"
+}

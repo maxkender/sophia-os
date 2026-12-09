@@ -304,7 +304,7 @@ Avant de tirer, `bleo-assignation` calcule A2, A4 et A5 pour les contenus valid�
 
 La graine est dérivée de (date visée, `compte_id`) : rejouer un jour donne le même résultat, ce qui sert à l'à blanc.
 
-*9/12 (1046), flux tendu étape 1 (docs/flux-tendu.md) :* `bleo_tirage_cron` repère d'abord les contenus chauds dans les relevés des 30 dernières heures (7 000 vues avant 12 h, ou 10 000 entre 12 et 24 h ; table `bleo_chauds`). Après le tirage, si `reglages.bleo.flux_tendu.reservation.actif`, chaque chaud des 10 derniers jours prend dans le plan le créneau valeur le plus faible d'un compte de son label dans ses langues neuves : au plus 5 langues neuves par contenu et par jour, au plus 25 % des créneaux du label, jamais un test, un rappel ou un chaud déjà en langue neuve (`bleo_chauds_reserver`, trace dans `bleo_chauds_places`, bilan `bleo_chauds_bilan`). Chacun dans un bloc protégé : une erreur ne touche jamais au tirage.
+*9/12 (1046), flux tendu étape 1 (docs/flux-tendu.md) :* `bleo_tirage_cron` repère d'abord les contenus chauds dans les relevés des 30 dernières heures (7 000 vues avant 12 h, ou 10 000 entre 12 et 24 h ; table `bleo_chauds`). Après le tirage, si `reglages.bleo.flux_tendu.reservation.actif`, chaque chaud des 10 derniers jours prend dans le plan le créneau valeur le plus faible d'un compte de son label dans ses langues neuves : au plus 5 langues neuves par contenu et par jour, au plus 25 % des créneaux du label, jamais un test, un rappel ou un chaud déjà en langue neuve (`bleo_chauds_reserver`, trace dans `bleo_chauds_places`, bilan `bleo_chauds_bilan`). Chacun dans un bloc protégé : une erreur ne touche jamais au tirage. Allumée le 9/12 au soir, sur go d'Adrien (premier plan : le 10/12).
 
 Trois cas particuliers :
 

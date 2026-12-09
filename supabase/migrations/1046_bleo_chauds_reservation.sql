@@ -43,6 +43,11 @@
 -- 220 contenus chauds (186 texte + banque, 34 livrés). À blanc sur le plan du 10/12 : 166 créneaux
 -- pour 64 contenus, valeur remplacée médiane 1,69 (118 récoltes et 28 gagnants servis à valeur
 -- basse, qui finissent à 25 k dans 1,3 % et 0,7 % des cas), plafond de label atteint 41 fois.
+--
+-- ✅ Allumée le 9/12 vers 19 h 45 (heure de Paris), sur go d'Adrien : `reservation.actif = true`, et
+-- appliquée à la main au plan du 10/12 (run 1a4d7bb9 : 167 créneaux pour 65 contenus, trace dans
+-- bleo_runs.resume.reservation). Juste avant, les 11 comptes sortis de Fathomly après le tirage ont eu
+-- leurs créneaux refaits dans leur nouveau label par bleo_remplacants (resume.retouche_labels).
 
 -- 1. Réglage.
 update public.reglages

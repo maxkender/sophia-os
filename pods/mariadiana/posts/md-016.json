@@ -18,7 +18,8 @@
   "hr": "Slike koje djeluju kao more",
   "lv": "Gleznas, kas atgādina jūru",
   "ro": "Tablouri care seamănă cu marea",
-  "pt-BR": "Pinturas que parecem o mar"
+  "pt-BR": "Pinturas que parecem o mar",
+  "cs": "Obrazy jako moře"
  },
  "legendes": {
   "en": "#arthistory #painting #courbet #renoir #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #courbet #renoir #muzej",
   "lv": "#mākslasvēsture #glezniecība #courbet #renoir #muzejs",
   "ro": "#istoriaartei #pictura #courbet #renoir #muzeu",
-  "pt-BR": "#históriadaarte #pintura #courbet #renoir #museu"
+  "pt-BR": "#históriadaarte #pintura #courbet #renoir #museu",
+  "cs": "#dejinyumeni #malirstvi #courbet #renoir #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem o mar"
+   },
+   "cs": {
+    "titre": "Obrazy jako moře"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "O mar calmo",
     "texte": "foi pintado em Étretat no verão de 1869, quando Courbet passou semanas pintando o Canal da Mancha sem parar. Quase nada acontece: uma faixa de areia, dois barcos e um céu que ocupa quase a tela inteira.",
+    "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Klidné moře",
+    "texte": "bylo namalováno v Étretat v létě 1869, kdy Courbet týdny maloval Lamanšský průliv znovu a znovu. Téměř nic se neděje: pruh písku, dvě lodě a obloha, která zabírá téměř celé plátno.",
     "artiste": "Gustave Courbet"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Na praia em Trouville",
     "texte": "mostra a gente elegante de 1863 à beira-mar, com suas melhores roupas, sob um céu imenso. Boudin pintava ao ar livre, no local, e ensinou um Claude Monet adolescente a fazer o mesmo.",
     "artiste": "Eugène Boudin"
+   },
+   "cs": {
+    "titre": "Na pláži v Trouville",
+    "texte": "ukazuje módní společnost roku 1863 u moře, v nejlepších šatech, pod obrovskou oblohou. Boudin maloval venku, na místě, a naučil to i dospívajícího Clauda Moneta.",
+    "artiste": "Eugène Boudin"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Mar calmo",
     "texte": "foi pintado por Simon de Vlieger, o mestre holandês das águas tranquilas, que provavelmente formou Willem van de Velde, o Jovem. Aprendi a ver como cada vela se duplica na água parada no app Artura, uma obra por dia com a sua história.",
     "artiste": "Simon de Vlieger"
+   },
+   "cs": {
+    "titre": "Klidné moře",
+    "texte": "namaloval Simon de Vlieger, nizozemský mistr tichých vod, který pravděpodobně vyškolil Willema van de Velde mladšího. V aplikaci Artura jsem se naučila vidět, jak se každá plachta zdvojuje v klidné vodě, jedno dílo denně s jeho příběhem.",
+    "artiste": "Simon de Vlieger"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Costa perto de Wargemont",
     "texte": "foi pintada em 1880, quando Renoir estava perto de Dieppe com Paul Bérard, um banqueiro que se tornou seu amigo e mecenas. As falésias, a relva e o mar se fundem num só brilho de cor.",
+    "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Pobřeží u Wargemontu",
+    "texte": "bylo namalováno roku 1880, když Renoir pobýval poblíž Dieppe u Paula Bérarda, bankéře, který se stal jeho přítelem a mecenášem. Útesy, tráva a moře se slévají v jedno třpytivé barevné chvění.",
     "artiste": "Auguste Renoir"
    }
   }

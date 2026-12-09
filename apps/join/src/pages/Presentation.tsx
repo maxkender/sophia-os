@@ -1,25 +1,20 @@
 import { type MouseEvent, useEffect, useRef, useState } from "react";
 
 import type { PaysPaie } from "../api";
+import Frise from "../Frise";
 import { estRtl, type T } from "../i18n";
+import MaPaie from "../MaPaie";
 import {
-  decouperCorps, type LigneCorps, ligneTapee, longueurTape, mouvementReduit, NB_ECRANS, pasEcriture, texteTape,
+  decouperCorps, ECRAN_FRISE, ECRAN_PAIE, type LigneCorps, ligneTapee, longueurTape, mouvementReduit, NB_ECRANS, pasEcriture,
+  texteTape,
 } from "../presentation";
 import { VideoGuide } from "../video";
-import { VoirPaie } from "./Arrivee";
-
-/**
- * Les écrans qui portent un complément sous le texte (24/11) : la paie, les liens, la vidéo guide. 09/12 : les trois
- * sur le dernier écran (la paie et la suite).
- */
-const ECRAN_PAIE = 3;
-const ECRAN_LIENS = 3;
 
 /** Un pas d'écriture toutes les 30 ms (le nombre de caractères par pas : pasEcriture). */
 const INTERVALLE = 30;
 
 /**
- * La présentation avant le formulaire, façon appli mobile (24/11, Max) : 3 écrans plein cadre (8 avant le 09/12) dont le texte
+ * La présentation avant le formulaire, façon appli mobile (24/11, Max) : 4 écrans plein cadre (8 avant le 09/12) dont le texte
  * s'écrit progressivement, ligne après ligne (les lignes « 1. … » forment une vraie liste), une barre de progression,
  * « Continuer » et « Passer ». Les lecteurs d'écran lisent le texte complet (région aria-live polie), jamais les
  * lettres une à une ; avec prefers-reduced-motion, le texte s'affiche d'un coup.
@@ -28,6 +23,10 @@ const INTERVALLE = 30;
  * l'affiche en entier ; le premier tap sur « Continuer » pendant l'écriture affiche tout le texte (le second passe à
  * l'écran suivant) ; la ligne en cours reste visible au-dessus du bouton collé en bas. Chaque écran a son entrée dans
  * l'historique (App) : le bouton « retour » du téléphone revient à l'écran d'avant.
+ *
+ * 09/12 (Max) : l'écran 3 (la paie et la suite) montre la suite en frise verticale qui apparaît étape par étape en
+ * faisant défiler, jusqu'au lundi de départ ; l'écran 4, le dernier, la paie par semaine du pays du visiteur (MaPaie,
+ * avec le choix du pays), puis les liens, la vidéo guide et « Postuler ».
  */
 export default function Presentation({ t, langue, pays, etape, onEtape, onFini }: {
   t: T;
@@ -39,8 +38,6 @@ export default function Presentation({ t, langue, pays, etape, onEtape, onFini }
 }) {
   const ecran = Math.min(Math.max(etape, 1), NB_ECRANS);
   const [n, setN] = useState(0);
-  const [paie, setPaie] = useState(false);
-  const [paysPaie, setPaysPaie] = useState("");
   const continuer = useRef<HTMLButtonElement>(null);
   const curseur = useRef<HTMLElement | null>(null);
 
@@ -64,7 +61,6 @@ export default function Presentation({ t, langue, pays, etape, onEtape, onFini }
   };
 
   useEffect(() => {
-    setPaie(false);
     if (mouvementReduit()) {
       setN(Number.POSITIVE_INFINITY);
       return;
@@ -88,11 +84,14 @@ export default function Presentation({ t, langue, pays, etape, onEtape, onFini }
     if (bas > barre - 12) globalThis.scrollBy({ top: bas - barre + 48, behavior: "auto" });
   }, [n, tape.fini]);
 
-  /** Tout le texte d'un coup, puis la fin du texte amenée au-dessus du bouton si elle est cachée. */
+  /**
+   * Tout le texte d'un coup, puis la fin du texte amenée au-dessus du bouton si elle est cachée (sur l'écran de la
+   * frise, la fin du texte seulement : la frise apparaît ensuite étape par étape, en faisant défiler).
+   */
   const toutAfficher = () => {
     setN(Number.POSITIVE_INFINITY);
     requestAnimationFrame(() => {
-      const fin = document.querySelector(".onb__corps")?.getBoundingClientRect().bottom ?? 0;
+      const fin = document.querySelector(ecran === ECRAN_FRISE ? ".onb__textes" : ".onb__corps")?.getBoundingClientRect().bottom ?? 0;
       const barre = document.querySelector(".onb__bas")?.getBoundingClientRect().top ?? innerHeight;
       if (fin > barre) globalThis.scrollBy({ top: fin - barre + 16, behavior: "smooth" });
     });
@@ -109,7 +108,7 @@ export default function Presentation({ t, langue, pays, etape, onEtape, onFini }
 
   return (
     // Un tap n'importe où pendant l'écriture affiche le texte en entier.
-    <main className={`halo onb${dernier ? " onb--fin" : ""}${total > 420 ? " onb--long" : ""}`}
+    <main className={`halo onb${dernier ? " onb--fin" : ""}${ecran === ECRAN_FRISE ? " onb--frise" : ""}${total > 420 ? " onb--long" : ""}`}
       onClick={() => !tape.fini && toutAfficher()}>
       <div className="wrap etroite onb__cadre">
         <div className="onb__haut">
@@ -143,18 +142,18 @@ export default function Presentation({ t, langue, pays, etape, onEtape, onFini }
             </div>
           </div>
 
-          {ecran === ECRAN_PAIE && (
-            <div className={`onb__plus${tape.fini ? " visible" : ""}`}>
-              {paie ? (
-                <div className="carte onb__paie"><VoirPaie t={t} langue={langue} pays={pays} valeur={paysPaie} onChoix={setPaysPaie} /></div>
-              ) : (
-                <button type="button" className="btn btn--ghost btn--sm" onClick={() => setPaie(true)}>
-                  {t("onb.pay")}
-                </button>
-              )}
+          {ecran === ECRAN_FRISE && (
+            <div className={`onb__plus onb__frise${tape.fini ? " visible" : ""}`}>
+              <Frise t={t} langue={langue} actif={tape.fini} />
+              <p className="onb__engagement">{t("onb.3.end")}</p>
             </div>
           )}
-          {ecran === ECRAN_LIENS && (
+          {ecran === ECRAN_PAIE && (
+            <div className={`onb__plus${tape.fini ? " visible" : ""}`}>
+              <div className="carte onb__paie"><MaPaie t={t} langue={langue} pays={pays} /></div>
+            </div>
+          )}
+          {dernier && (
             <div className={`onb__plus${tape.fini ? " visible" : ""}`}>
               <div className="onb__liens">
                 <a className="lien" href="/contract" target="_blank" rel="noopener">{t("faq.contract")}</a>

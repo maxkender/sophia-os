@@ -1,0 +1,1098 @@
+{
+ "id": "da-030",
+ "type_bleo": "declinaison",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7698126851037875477",
+  "vues": 2100000,
+  "publie_le": "2026-10-18",
+  "accroche": "Iceberg of Autistic hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of Autistic hobbies (for collectors)",
+  "es-419": "Iceberg de hobbies autistas (para coleccionistas)",
+  "tr": "Otistik hobiler buzdağı (koleksiyonerler için)",
+  "hu": "Autista hobbik jéghegye (gyűjtőknek)",
+  "ro": "Icebergul hobby-urilor autiste (pentru colecționari)",
+  "cs": "Ledovec autistických koníčků (pro sběratele)",
+  "sr": "Santa leda autističnih hobija (za kolekcionare)",
+  "el": "Το παγόβουνο των αυτιστικών χόμπι (για συλλέκτες)",
+  "it": "Iceberg degli hobby autistici (per collezionisti)",
+  "de": "Eisberg der autistischen Hobbys (für Sammler)",
+  "lv": "Aisbergs: autistu hobiji (kolekcionāriem)",
+  "pt-BR": "Iceberg de hobbies autistas (para colecionadores)",
+  "sk": "Ľadovec autistických koníčkov (pre zberateľov)",
+  "hr": "Santa leda autističnih hobija (za kolekcionare)"
+ },
+ "legendes": {
+  "en": "#autismtok #iceberg #hobbies #lockedin #selfimprovement",
+  "es-419": "#autismo #hobbies #iceberg #superacionpersonal #lockedin",
+  "tr": "#otizm #hobiler #buzdağı #kişiselgelişim #lockedin",
+  "hu": "#autizmus #hobbik #jéghegy #önfejlesztés #lockedin",
+  "ro": "#autism #hobby #iceberg #dezvoltarepersonala #lockedin",
+  "cs": "#autismus #konicky #ledovec #seberozvoj #lockedin",
+  "sr": "#autizam #hobi #santaleda #samorazvoj #lockedin",
+  "el": "#αυτισμός #χόμπι #παγόβουνο #αυτοβελτίωση #lockedin",
+  "it": "#autismo #hobby #iceberg #crescitapersonale #lockedin",
+  "de": "#autismus #hobbys #eisberg #selbstverbesserung #lockedin",
+  "lv": "#autisms #hobiji #aisbergs #pašattīstība #lockedin",
+  "pt-BR": "#autismo #hobbies #iceberg #desenvolvimentopessoal #lockedin",
+  "sk": "#autizmus #konicky #ladovec #sebarozvoj #lockedin",
+  "hr": "#autizam #hobiji #santaleda #samorazvoj #lockedin"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7695439871377722133"
+ },
+ "oeuvres": {
+  "images/objets/montre-gousset.png": {
+   "musee": "The Met",
+   "id": "199408",
+   "titre": "Pocket watch",
+   "artiste": "Robert Roskell",
+   "date": "1820–21",
+   "url": "https://www.metmuseum.org/art/collection/search/199408"
+  },
+  "images/objets/casque-1550.png": {
+   "musee": "The Met",
+   "id": "34339",
+   "titre": "Helmet",
+   "artiste": "",
+   "date": "ca. 1550 and ca. 1875",
+   "url": "https://www.metmuseum.org/art/collection/search/34339"
+  },
+  "images/objets/theiere-argent.png": {
+   "musee": "The Met",
+   "id": "200114",
+   "titre": "Teapot",
+   "artiste": "I. C.",
+   "date": "1699–1700",
+   "url": "https://www.metmuseum.org/art/collection/search/200114"
+  },
+  "images/objets/pistolet-rouet.png": {
+   "musee": "The Met",
+   "id": "811916",
+   "titre": "Wheellock Pistol",
+   "artiste": "Pierre Cisteron",
+   "date": "ca. 1630–40",
+   "url": "https://www.metmuseum.org/art/collection/search/811916"
+  },
+  "images/objets/tabatiere-or-2.png": {
+   "musee": "The Met",
+   "id": "205213",
+   "titre": "Snuffbox",
+   "artiste": "",
+   "date": "1710–20",
+   "url": "https://www.metmuseum.org/art/collection/search/205213"
+  },
+  "images/objets/arbalete.png": {
+   "musee": "The Met",
+   "id": "23336",
+   "titre": "Crossbow",
+   "artiste": "",
+   "date": "ca. 1425–75",
+   "url": "https://www.metmuseum.org/art/collection/search/23336"
+  },
+  "images/objets/cadran-solaire-2.png": {
+   "musee": "The Met",
+   "id": "202011",
+   "titre": "Sundial",
+   "artiste": "",
+   "date": "probably ca. 1860–90",
+   "url": "https://www.metmuseum.org/art/collection/search/202011"
+  },
+  "images/objets/dague.png": {
+   "musee": "The Met",
+   "id": "24299",
+   "titre": "Dagger",
+   "artiste": "",
+   "date": "grip and blade, 16th century; guard, hallmarked for 1774–89",
+   "url": "https://www.metmuseum.org/art/collection/search/24299"
+  },
+  "images/objets/jeu-echecs.png": {
+   "musee": "The Met",
+   "id": "202506",
+   "titre": "Chess set",
+   "artiste": "",
+   "date": "late 18th–early 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/202506"
+  },
+  "images/objets/ciseaux-1738.png": {
+   "musee": "The Met",
+   "id": "188525",
+   "titre": "Scissors",
+   "artiste": "Pedro Diaz",
+   "date": "1738 (?)",
+   "url": "https://www.metmuseum.org/art/collection/search/188525"
+  },
+  "images/objets/tsuba.png": {
+   "musee": "The Met",
+   "id": "30056",
+   "titre": "Sword Guard (Tsuba)",
+   "artiste": "",
+   "date": "late 17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/30056"
+  }
+ },
+ "notes": "Déclinaison G2 de da-004 « Iceberg of Autistic hobbies (part 2) » (famille gagnante) : même promesse, accroche reformulée « (for collectors) », 11 objets de collection du Met jamais montrés chez nous. Artura au 3e étage : « one artura painting a day », cta B. Sans IA, 14 langues.",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "Autistic hobbies",
+    "note": "*for collectors"
+   },
+   "es-419": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*para coleccionistas"
+   },
+   "tr": {
+    "haut": "Buzdağı:",
+    "bas": "Otistik hobiler",
+    "note": "*koleksiyonerler için"
+   },
+   "hu": {
+    "haut": "Jéghegy:",
+    "bas": "Autista hobbik",
+    "note": "*gyűjtőknek"
+   },
+   "ro": {
+    "haut": "Icebergul",
+    "bas": "hobby-urilor autiste",
+    "note": "*pentru colecționari"
+   },
+   "cs": {
+    "haut": "Ledovec",
+    "bas": "autistických koníčků",
+    "note": "*pro sběratele"
+   },
+   "sr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*za kolekcionare"
+   },
+   "el": {
+    "haut": "Παγόβουνο:",
+    "bas": "αυτιστικά χόμπι",
+    "note": "*για συλλέκτες"
+   },
+   "it": {
+    "haut": "Iceberg degli",
+    "bas": "hobby autistici",
+    "note": "*per collezionisti"
+   },
+   "de": {
+    "haut": "Eisberg der",
+    "bas": "autistischen Hobbys",
+    "note": "*für Sammler"
+   },
+   "lv": {
+    "haut": "Aisbergs:",
+    "bas": "autistu hobiji",
+    "note": "*kolekcionāriem"
+   },
+   "pt-BR": {
+    "haut": "Iceberg de",
+    "bas": "hobbies autistas",
+    "note": "*para colecionadores"
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "autistických koníčkov",
+    "note": "*pre zberateľov"
+   },
+   "hr": {
+    "haut": "Santa leda",
+    "bas": "autističnih hobija",
+    "note": "*za kolekcionare"
+   }
+  },
+  {
+   "type": "iceberg",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "pocket watches",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "helmets",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "teapots",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "antique pistols",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "snuff boxes",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "crossbows",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "sundials",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "daggers",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "one artura painting a day",
+       "image": "artura"
+      },
+      {
+       "t": "chess sets",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "antique scissors",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "sword guards",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "es-419": {
+    "etages": [
+     [
+      {
+       "t": "relojes de bolsillo",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "cascos",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "teteras",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "pistolas antiguas",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabaqueras",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "ballestas",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "relojes de sol",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "dagas",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "un cuadro de artura al día",
+       "image": "artura"
+      },
+      {
+       "t": "juegos de ajedrez",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "tijeras antiguas",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsubas",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "¿en desacuerdo?"
+   },
+   "tr": {
+    "etages": [
+     [
+      {
+       "t": "cep saatleri",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "miğferler",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "demlikler",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "antika tabancalar",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "enfiye kutuları",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "tatar yayları",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "güneş saatleri",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "hançerler",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "günlük tablo (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "satranç takımları",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "antika makaslar",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuba",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "katılmıyor musun?"
+   },
+   "hu": {
+    "etages": [
+     [
+      {
+       "t": "zsebórák",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "sisakok",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "teáskannák",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "antik pisztolyok",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tubákos dobozok",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "számszeríjak",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "napórák",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "tőrök",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "napi festmény (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "sakk-készletek",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "antik ollók",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsubák",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "nem értesz egyet?"
+   },
+   "ro": {
+    "etages": [
+     [
+      {
+       "t": "ceasuri de buzunar",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "coifuri",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "ceainice",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "pistoale vechi",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabachere",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "arbalete",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "cadrane solare",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "pumnale",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "un tablou pe zi pe artura",
+       "image": "artura"
+      },
+      {
+       "t": "seturi de șah",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "foarfece vechi",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuba",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "nu ești de acord?"
+   },
+   "cs": {
+    "etages": [
+     [
+      {
+       "t": "kapesní hodinky",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "helmy",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "čajové konvice",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "starožitné pistole",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabatěrky",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "kuše",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "sluneční hodiny",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "dýky",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "jeden obraz denně (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "šachové sady",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "starožitné nůžky",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuby",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "nesouhlasíš?"
+   },
+   "sr": {
+    "etages": [
+     [
+      {
+       "t": "džepni satovi",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "šlemovi",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "čajnici",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "starinski pištolji",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "burmutice",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "samostreli",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "bodeži",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "šahovski kompleti",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "starinske makaze",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsube",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   },
+   "el": {
+    "etages": [
+     [
+      {
+       "t": "ρολόγια τσέπης",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "κράνη",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "τσαγιέρες",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "αντίκες πιστόλια",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "ταμπακιέρες",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "βαλλίστρες",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "ηλιακά ρολόγια",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "στιλέτα",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "πίνακας τη μέρα (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "σετ σκακιού",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "αντίκες ψαλίδια",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "τσούμπα",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "διαφωνείς;"
+   },
+   "it": {
+    "etages": [
+     [
+      {
+       "t": "orologi da tasca",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "elmi",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "teiere",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "pistole antiche",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabacchiere",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "balestre",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "meridiane",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "pugnali",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "quadro del giorno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "scacchiere",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "forbici antiche",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuba",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "non sei d'accordo?"
+   },
+   "de": {
+    "etages": [
+     [
+      {
+       "t": "Taschenuhren",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "Helme",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "Teekannen",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "antike Pistolen",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "Schnupftabakdosen",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "Armbrüste",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "Sonnenuhren",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "Dolche",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "ein Bild am Tag (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "Schachspiele",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "antike Scheren",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "Tsuba",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "Einspruch?"
+   },
+   "lv": {
+    "etages": [
+     [
+      {
+       "t": "kabatas pulksteņi",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "ķiveres",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "tējkannas",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "senie pistoles",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabakdozes",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "arbaleti",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "saules pulksteņi",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "dunči",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "glezna dienā (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "šaha komplekti",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "senas šķēres",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuba",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "nepiekrīti?"
+   },
+   "pt-BR": {
+    "etages": [
+     [
+      {
+       "t": "relógios de bolso",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "elmos",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "bules",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "pistolas antigas",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabaqueiras",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "bestas",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "relógios de sol",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "adagas",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "pintura do dia (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "jogos de xadrez",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "tesouras antigas",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsubas",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "discorda?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "vreckové hodinky",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "prilby",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "čajníky",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "starožitné pištole",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "tabatierky",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "kuše",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "slnečné hodiny",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "dýky",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "obraz denne (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "šachové súpravy",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "starožitné nožnice",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsuby",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   },
+   "hr": {
+    "etages": [
+     [
+      {
+       "t": "džepni satovi",
+       "image": "images/objets/montre-gousset.png"
+      },
+      {
+       "t": "kacige",
+       "image": "images/objets/casque-1550.png"
+      },
+      {
+       "t": "čajnici",
+       "image": "images/objets/theiere-argent.png"
+      },
+      {
+       "t": "starinski pištolji",
+       "image": "images/objets/pistolet-rouet.png"
+      }
+     ],
+     [
+      {
+       "t": "burmutice",
+       "image": "images/objets/tabatiere-or-2.png"
+      },
+      {
+       "t": "samostreli",
+       "image": "images/objets/arbalete.png"
+      },
+      {
+       "t": "sunčani satovi",
+       "image": "images/objets/cadran-solaire-2.png"
+      },
+      {
+       "t": "bodeži",
+       "image": "images/objets/dague.png"
+      }
+     ],
+     [
+      {
+       "t": "slika dnevno (artura)",
+       "image": "artura"
+      },
+      {
+       "t": "šahovski setovi",
+       "image": "images/objets/jeu-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "starinske škare",
+       "image": "images/objets/ciseaux-1738.png"
+      }
+     ],
+     [
+      {
+       "t": "tsube",
+       "image": "images/objets/tsuba.png"
+      }
+     ]
+    ],
+    "question": "ne slažeš se?"
+   }
+  }
+ ],
+ "parent_contenu_id": "19da3219-e512-4eaa-8c69-1a1d84b1237a"
+}

@@ -1566,7 +1566,9 @@ async function reglageVrai(db: Db, cle: string): Promise<boolean> {
   return data?.valeur === true || data?.valeur === "on";
 }
 
-const TEXTE_HANDLE_INCONNU = "Could you send us your TikTok handle so we can find your account?";
+// 09/12 (Max) : les emails écrits à support@vikstudios.com viennent aussi de gens qui posent des questions sur le job :
+// une seule réponse qui sert aux deux (un posteur donne son @, un curieux a le job et le lien pour postuler).
+const TEXTE_HANDLE_INCONNU = "If you already post for us, send us your TikTok handle so we can find your account. If you're interested in the job: you post ready-made TikTok slideshows on an account you create yourself, about 10 minutes a day (around 12 posts a week), and you're paid every week. To apply, sign up here: https://join.vikstudios.com (you'll see the weekly pay for your country before you start).";
 
 /** 21/11 : « envoyée par email » sur le dernier message du bot (ou de l'équipe) d'une demande. */
 async function noterEnvoiEmail(db: Db, demande: string, statut: string) {
@@ -3066,9 +3068,11 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
       continue;
     }
     const r = await poserQuestion(db, poster, texte, null, "email");
+    let arret = false;
     if (r.id) {
       // Rien ne va à Adrien : ce que le bot ne règle pas va à Max.
-      const { data: d } = await db.from("support_demandes").select("niveau").eq("id", r.id).maybeSingle();
+      const { data: d } = await db.from("support_demandes").select("niveau, categorie").eq("id", r.id).maybeSingle();
+      arret = d?.categorie === "arret";
       await db.from("support_demandes").update({ email_message_id: e.messageId, email_de: e.de, ...(d?.niveau === "adrien" ? { niveau: "max" } : {}) }).eq("id", r.id);
     }
     let envoi = "pas de réponse";
@@ -3081,7 +3085,12 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
       const m = rendreEmailRuul({ objet, corps, bouton: { texte: "Open Help", lien: `${OS_URL}/createur/help` }, lienStop });
       // 21/11 (Max) : la réponse est reliée à la demande (tag demande:<id> sur l'email, pour son statut Brevo) et notée
       // « envoyée par email » sur le message du bot.
-      const s = await envoyerEmailSite(e.de, objet, m.html, m.texte, lienStop, ["support", "reponse_email", ...(r.id ? [`demande:${r.id}`] : [])]);
+      const s = await envoyerEmailSite(e.de, objet, m.html, m.texte, lienStop, [
+        "support", "reponse_email", ...(r.id ? [`demande:${r.id}`] : []),
+        // 09/12 : la réponse à son STOP est son message de fin : il vient d'être mis en « ne plus contacter » par cet arrêt,
+        // et la confirmation était refusée (2 posteurs sans réponse le 08 et le 09/12).
+        ...(arret ? ["message_fin"] : []),
+      ]);
       envoi = s.ok ? "envoyée" : `erreur : ${s.erreur}`;
       if (r.id) await noterEnvoiEmail(db, r.id, s.ok ? "ok" : `erreur : ${s.erreur ?? "?"}`);
     }

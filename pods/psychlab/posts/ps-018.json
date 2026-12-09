@@ -1,0 +1,409 @@
+{
+  "id": "ps-018",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7561448083117182230",
+    "vues": 9703,
+    "publie_le": "2025-10-15",
+    "accroche": "psychology topics to explore when you're bored"
+  },
+  "titre": {
+    "en": "psychology topics to explore when you're bored",
+    "hu": "pszichológiai témák, amiket felfedezhetsz, ha unatkozol",
+    "sr": "psihološke teme koje vredi istražiti kad ti je dosadno",
+    "it": "argomenti di psicologia da esplorare quando ti annoi",
+    "ro": "subiecte de psihologie de explorat când te plictisești",
+    "pt-BR": "temas de psicologia para explorar quando bater o tédio",
+    "tr": "canın sıkıldığında keşfedebileceğin psikoloji konuları"
+  },
+  "legendes": {
+    "en": "which one would you read about first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "melyikről olvasnál először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "o kojoj bi prvo čitao?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "di quale leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "despre care ai citi prima dată?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "sobre qual você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "ilk hangisini okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "sa musique (son post du 15/10/2025, le même son que son tube du 13/10)",
+    "url": "https://www.tiktok.com/music/original-sound-7473809427460836151"
+  },
+  "images": {
+    "images/source/7570296051882593558/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/couverture-oct8.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/livres.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 2
+    },
+    "images/source/7556716656752397590/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 3
+    },
+    "images/source/7556716656752397590/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 5
+    },
+    "images/source/7556716656752397590/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 6
+    },
+    "images/source/7556716656752397590/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 7
+    }
+  },
+  "notes": "Remake de son post du 15/10/2025 (9,7 k vues, « psychology topics to explore when you're bored », 3 études), de la liste des posts prouvés de npm run boite (palier 5 k), sans type_bleo, son lien en source. Les posts au-dessus dans la liste sont sautés : ses vidéos YouTube, ses films, ses livres (titres et affiches lisibles), ses « media i have consumed » (captures d'articles et de YouTube). Ses études gardées ou remplacées avec soin : Seligman (impuissance apprise) gardé ; le cas David Reimer (fin par un suicide) et la « Monster Study » (des orphelins) remplacés par les études de Hawthorne et du bon samaritain (Darley et Batson), faits vérifiés, sans années (chiffres elzéviriens). SANS IA : sa couverture du 8/11, au même titre que la sienne (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés ; sa couverture du 15/10 a un collage qu'aucune autre de ses couvertures ne partage : son titre ne s'efface pas sans trace, essayé le 09/12) ; son étagère du 15/10 ne se nettoie pas sans couture (essayé) : ses slides de vieux livres du 2/10 sur son fond propre `livres`. Slide Sophia en 4e sur 5 (cta A, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7570296051882593558/1.jpg",
+      "fond": "images/fond/couverture-oct8.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            925,
+            790,
+            180
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            995,
+            95,
+            85,
+            115
+          ]
+        },
+        {
+          "id": "enseigne",
+          "type": "flou",
+          "box": [
+            855,
+            115,
+            70,
+            60
+          ]
+        },
+        {
+          "id": "eleves",
+          "type": "flou",
+          "box": [
+            120,
+            1810,
+            200,
+            110
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychology topics to explore\nwhen you’re bored"
+      },
+      "hu": {
+        "c": "pszichológiai témák, amiket\nfelfedezhetsz, ha unatkozol"
+      },
+      "sr": {
+        "c": "psihološke teme koje vredi istražiti\nkad ti je dosadno"
+      },
+      "it": {
+        "c": "argomenti di psicologia da esplorare\nquando ti annoi"
+      },
+      "ro": {
+        "c": "subiecte de psihologie de explorat\ncând te plictisești"
+      },
+      "pt-BR": {
+        "c": "temas de psicologia para explorar\nquando bater o tédio"
+      },
+      "tr": {
+        "c": "canın sıkıldığında keşfedebileceğin\npsikoloji konuları"
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/3.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Hawthorne Studies:",
+        "d": "Workers at a factory near Chicago seemed to work better after almost every change the researchers tried. Many explained it by the simple fact of being observed: the Hawthorne effect."
+      },
+      "hu": {
+        "t": "A Hawthorne-vizsgálatok:",
+        "d": "Egy Chicago melletti gyár munkásai szinte minden változtatás után jobban dolgoztak. Sokan ezt azzal magyarázták, hogy egyszerűen megfigyelték őket: ez a Hawthorne-hatás."
+      },
+      "sr": {
+        "t": "Hotorn studije:",
+        "d": "Radnici jedne fabrike kod Čikaga radili su bolje posle gotovo svake promene koju su istraživači uveli. Mnogi su to objasnili samom činjenicom da su ih posmatrali: Hotorn efekat."
+      },
+      "it": {
+        "t": "Gli studi di Hawthorne:",
+        "d": "Gli operai di una fabbrica vicino a Chicago sembravano lavorare meglio dopo quasi ogni cambiamento provato dai ricercatori. Molti lo spiegarono con il semplice fatto di essere osservati: l'effetto Hawthorne."
+      },
+      "ro": {
+        "t": "Studiile Hawthorne:",
+        "d": "Muncitorii unei fabrici de lângă Chicago păreau să lucreze mai bine după aproape orice schimbare încercată de cercetători. Mulți au explicat asta prin simplul fapt că erau observați: efectul Hawthorne."
+      },
+      "pt-BR": {
+        "t": "Os estudos de Hawthorne:",
+        "d": "Os operários de uma fábrica perto de Chicago pareciam trabalhar melhor depois de quase qualquer mudança que os pesquisadores testavam. Muitos explicaram isso pelo simples fato de serem observados: o efeito Hawthorne."
+      },
+      "tr": {
+        "t": "Hawthorne Çalışmaları:",
+        "d": "Chicago yakınlarındaki bir fabrikanın işçileri, araştırmacıların denediği neredeyse her değişiklikten sonra daha iyi çalışıyor gibiydi. Birçok kişi bunu yalnızca gözlemlenmelerine bağladı: Hawthorne etkisi."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/5.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Good Samaritan Study:",
+        "d": "John Darley and Daniel Batson sent seminary students to give a talk, some on the Good Samaritan. Those in a hurry were far less likely to stop for a man slumped in a doorway."
+      },
+      "hu": {
+        "t": "Az irgalmas szamaritánus kísérlet:",
+        "d": "John Darley és Daniel Batson teológushallgatókat küldött előadást tartani, néhányukat az irgalmas szamaritánusról. Akik siettek, sokkal ritkábban álltak meg egy összegörnyedt férfinál."
+      },
+      "sr": {
+        "t": "Studija o dobrom Samarićaninu:",
+        "d": "Džon Darli i Danijel Batson poslali su studente teologije da održe govor, neke o dobrom Samarićaninu. Oni koji su žurili mnogo ređe su stajali kod sklupčanog čoveka."
+      },
+      "it": {
+        "t": "Lo studio del buon samaritano:",
+        "d": "John Darley e Daniel Batson mandarono studenti di seminario a tenere un discorso, alcuni sul buon samaritano. Chi aveva fretta si fermava molto meno per un uomo accasciato a terra."
+      },
+      "ro": {
+        "t": "Studiul bunului samaritean:",
+        "d": "John Darley și Daniel Batson au trimis studenți la teologie să țină un discurs, unii despre bunul samaritean. Cei grăbiți s-au oprit mult mai rar lângă un bărbat prăbușit."
+      },
+      "pt-BR": {
+        "t": "O estudo do bom samaritano:",
+        "d": "John Darley e Daniel Batson mandaram seminaristas dar uma palestra, alguns sobre o bom samaritano. Os que estavam com pressa pararam bem menos para ajudar um homem caído."
+      },
+      "tr": {
+        "t": "İyi Samiriyeli Çalışması:",
+        "d": "John Darley ve Daniel Batson, ilahiyat öğrencilerini bir konuşma yapmaya gönderdi; bazılarını İyi Samiriyeli üzerine. Acele edenler, yere çökmüş bir adam için çok daha az durdu."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/6.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            530,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Where I find more topics:",
+        "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, geopolitics, literature, economics), with a quiz after each one. Ten minutes a day."
+      },
+      "hu": {
+        "t": "Ahol még több témát találok:",
+        "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc."
+      },
+      "sr": {
+        "t": "Gde nalazim još tema:",
+        "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, geopolitika, književnost, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno."
+      },
+      "it": {
+        "t": "Dove trovo altri argomenti:",
+        "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, geopolitica, letteratura, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+      },
+      "ro": {
+        "t": "Unde găsesc mai multe subiecte:",
+        "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, geopolitică, literatură, economie), cu un test scurt după fiecare lecție. Zece minute pe zi."
+      },
+      "pt-BR": {
+        "t": "Onde eu encontro mais temas:",
+        "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, geopolítica, literatura, economia), com um quiz depois de cada aula. Dez minutos por dia."
+      },
+      "tr": {
+        "t": "Daha fazla konu bulduğum yer:",
+        "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/7.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Learned Helplessness:",
+        "d": "Martin Seligman and Steven Maier saw that dogs exposed to shocks they could not avoid later stopped trying to escape, even when they easily could. They called it “learned helplessness”."
+      },
+      "hu": {
+        "t": "Tanult tehetetlenség:",
+        "d": "Martin Seligman és Steven Maier látta, hogy a kikerülhetetlen áramütéseket kapó kutyák később akkor sem próbáltak menekülni, amikor könnyen megtehették. Ezt „tanult tehetetlenségnek” nevezték."
+      },
+      "sr": {
+        "t": "Naučena bespomoćnost:",
+        "d": "Martin Seligman i Stiven Majer primetili su da psi izloženi šokovima koje nisu mogli da izbegnu kasnije više nisu ni pokušavali da pobegnu, čak ni kada su lako mogli. Nazvali su to „naučena bespomoćnost”."
+      },
+      "it": {
+        "t": "L'impotenza appresa:",
+        "d": "Martin Seligman e Steven Maier videro che i cani esposti a scosse inevitabili poi smettevano di provare a fuggire, anche quando era facile. La chiamarono “impotenza appresa”."
+      },
+      "ro": {
+        "t": "Neajutorarea învățată:",
+        "d": "Martin Seligman și Steven Maier au văzut că acei câini expuși la șocuri inevitabile nu mai încercau apoi să scape, chiar și când era ușor. Au numit-o „neajutorare învățată”."
+      },
+      "pt-BR": {
+        "t": "Desamparo aprendido:",
+        "d": "Martin Seligman e Steven Maier viram que cães expostos a choques que não podiam evitar depois paravam de tentar fugir, mesmo quando podiam fazer isso facilmente. Chamaram isso de “desamparo aprendido”."
+      },
+      "tr": {
+        "t": "Öğrenilmiş Çaresizlik:",
+        "d": "Martin Seligman ve Steven Maier, kaçınamadıkları şoklara maruz kalan köpeklerin daha sonra kolayca kaçabilecekken bile kaçmayı denemediğini gördü. Buna “öğrenilmiş çaresizlik” dediler."
+      }
+    }
+  ]
+}

@@ -68,6 +68,8 @@ export type Zone = {
   interligne?: number;
   /** `texte` : « haut » pour caler la première ligne en haut de la boîte (ses puces gardées) ; centré sinon. */
   ancre?: "haut";
+  /** `texte` / `legende` : texte incliné (degrés, négatif = monte vers la droite), comme ses annotations « patchy & messy » ; la boîte est effacée droite, le texte tourne autour de son centre. */
+  angle?: number;
   /** `titre` : sans ombre. */
   ombre?: boolean;
   /** `entete` : ligne de base imposée (repère 1440), sur une ligne. */
@@ -77,7 +79,7 @@ export type Zone = {
   souligne?: boolean;
   /** `entete` : son trait de séparation gris qui passe sous l'en-tête (y, épaisseur, gris), redessiné autour du texte. */
   trait?: { y: number; h: number; gris: number };
-  /** `pastille` : hauteur (76 par défaut), rayon (fraction de la hauteur, 0,4) et marge du texte de chaque côté (40). */
+  /** `pastille` : hauteur (76 par défaut), rayon (fraction de la hauteur, 0,4) et marge du texte de chaque côté (40) ; `texte` / `legende` : marge de chaque côté (25 par défaut). */
   haut?: number;
   rayon?: number;
   marge?: number;
@@ -528,28 +530,36 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const align = z.align ?? "centre";
       const nomL = z.police === "fin" ? POLICE.fin : z.police === "questrial" ? POLICE.geo : z.police === "bebas" ? POLICE.entete : POLICE.legende;
       const pas = z.interligne ?? 1.12;
+      // `marge` : retrait du texte de chaque côté (25 par défaut) ; 0 pour ses petites annotations.
+      const mg = z.marge ?? 25;
       ctx.letterSpacing = `${z.espace ?? 0}px`;
       // Deux lignes d'abord (jusqu'à 78 %), comme les siennes ; trois seulement si le texte est long.
       let r: { taille: number; lignes: string[] };
       try {
         // `lignes: 1` : une seule ligne, réduite jusqu'à 70 % (ses points numérotés).
-        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, 1, `${ou} ${z.id}`, 0.7) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, 2, `${ou} ${z.id}`, 0.78);
+        r = z.lignes === 1 ? ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 1, `${ou} ${z.id}`, 0.7) : ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, 2, `${ou} ${z.id}`, 0.78);
       } catch {
-        r = ajuste(ctx, nomL, texte, z.taille ?? 36, l - 50, h, pas, Math.max(4, z.lignes ?? 4), `${ou} ${z.id}`);
+        r = ajuste(ctx, nomL, texte, z.taille ?? 36, l - 2 * mg, h, pas, Math.max(4, z.lignes ?? 4), `${ou} ${z.id}`);
       }
       police(ctx, nomL, r.taille);
       const pasL = r.taille * pas;
       const y0 = z.ancre === "haut" ? y + r.taille * 0.8 : y + (h - r.lignes.length * pasL) / 2 + r.taille * 0.8;
       const coul = z.couleur ?? NOIR;
+      ctx.save();
+      if (z.angle) {
+        ctx.translate(cx, y + h / 2);
+        ctx.rotate((z.angle * Math.PI) / 180);
+        ctx.translate(-cx, -(y + h / 2));
+      }
       r.lignes.forEach((ln, i) => {
-        ecrireLigne(ctx, ln, cx, y0 + i * pasL, coul, align, x + 25);
+        ecrireLigne(ctx, ln, cx, y0 + i * pasL, coul, align, x + mg);
         if (z.gras) {
           // Épaissi : le même texte, tracé au contour.
           ctx.save();
           ctx.lineWidth = z.gras;
           ctx.strokeStyle = coul;
           const m = morceaux(ln);
-          let xx = align === "centre" ? cx - largeurLigne(ctx, m) / 2 : x + 25;
+          let xx = align === "centre" ? cx - largeurLigne(ctx, m) / 2 : x + mg;
           for (const p of m) {
             ctx.strokeText(p.t, xx, y0 + i * pasL);
             xx += ctx.measureText(p.t).width;
@@ -557,6 +567,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
           ctx.restore();
         }
       });
+      ctx.restore();
       ctx.letterSpacing = "0px";
     }
   }

@@ -86,6 +86,9 @@ T={
 'bg':dict(foryou='За теб',following='Следвани',science='Наука',titre='Защо сънуваме?',sous='Прекарваш около шест години от живота си в сънища. И забравяш почти всичко.',team='Екипът на Sophia',
    cat='НАУКА · ВЪПРОС 6 ОТ 8',q=['Кой елемент, натрупващ се','в ядрото на масивна звезда,','предвещава нейния колапс?'],opts=['Въглерод','Водород','Хелий','Желязо'],
    fini='Курсът е завършен!',sci='Наука',xp='· 62 до LVL 5',earned='+10 XP спечелени',like='Харесва ми',follow='Следвай Muhamm...'),
+'lt':dict(foryou='Tau',following='Sekami',science='Mokslas',titre='Kodėl sapnuojame?',sous='Sapnuodamas praleidi apie šešerius gyvenimo metus. Ir beveik viską pamiršti.',team='Sophia komanda',
+   cat='MOKSLAS · 6 KLAUSIMAS IŠ 8',q=['Kuris elementas, kaupdamasis','masyvios žvaigždės branduolyje,','praneša apie jos griūtį?'],opts=['Anglis','Vandenilis','Helis','Geležis'],
+   fini='Kursas baigtas!',sci='Mokslas',xp='· 62 iki LVL 5',earned='+10 XP uždirbta',like='Patinka',follow='Sekti Muhamm...'),
 }
 EN=T['en']
 def accueil(l):

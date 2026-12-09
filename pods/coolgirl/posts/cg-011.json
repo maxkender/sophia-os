@@ -1,0 +1,1075 @@
+{
+ "id": "cg-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+  "vues": 20400,
+  "publie_le": "2026-04-11",
+  "accroche": "solo date ideas for mysterious women"
+ },
+ "titre": {
+  "en": "solo date ideas for mysterious women",
+  "hu": "egyszemélyes randiötletek titokzatos nőknek",
+  "sr": "ideje za solo izlaske za misteriozne žene",
+  "it": "idee per uscire da sola per donne misteriose",
+  "ro": "idei de întâlniri cu tine pentru femei misterioase",
+  "pt-BR": "ideias de date sozinha para mulheres misteriosas",
+  "tr": "gizemli kadınlar için tek başına buluşma fikirleri"
+ },
+ "legendes": {
+  "en": "solo date ideas for the mysterious girl 🤍\n\n#itgirl #solodate #mysterious #selfcare #coolgirl",
+  "hu": "egyszemélyes randiötletek a titokzatos lányoknak 🤍\n\n#itgirl #énidő #titokzatos #önszeretet #hobbik",
+  "sr": "ideje za solo izlaske za misteriozne devojke 🤍\n\n#itgirl #vremezasebe #misteriozno #brigaosebi #hobiji",
+  "it": "idee per uscire da sola, per ragazze misteriose 🤍\n\n#itgirl #tempopersé #misteriosa #selfcare #hobby",
+  "ro": "idei de întâlniri cu tine, pentru fetele misterioase 🤍\n\n#itgirl #timppentrumine #misterioasa #selfcare #hobby",
+  "pt-BR": "ideias de date sozinha para a garota misteriosa 🤍\n\n#itgirl #datesozinha #misteriosa #autocuidado #hobbies",
+  "tr": "gizemli kızlar için tek başına buluşma fikirleri 🤍\n\n#itgirl #kendinezaman #gizemli #özbakım #hobiler"
+ },
+ "musique": {
+  "titre": "Being a Girl",
+  "url": "https://www.tiktok.com/music/Being-a-Girl-7346137389485688833"
+ },
+ "notes": "Remake d'un post prouvé (20,4 k) : « solo date ideas for mysterious women » (11/04, 11 slides : la couverture et dix idées, chacune un titre en Playfair Display Bold et un paragraphe en Open Sans Bold sur quatre photos) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV, sans modèle appris) et réécrits dans les 7 langues. Sa slide 10 (« solo shopping date » : yaourts, eaux, fromage frais et sac de marque partout) est laissée : 10 slides. Slide 7 (au milieu) : « solo gallery hopping » devient le conseil Artura (« learn the story behind each painting with an app like Artura »), le LOGO d'Artura dessous ; jamais une capture. Pixellisés : les deux écrans de télé (un film, une plateforme), une canette, un gobelet de cinéma et l'écran de la salle (slide 4), les couvertures lisibles d'auteurs (slide 5), l'écran de la tablette (slide 9).",
+ "images": {
+  "images/source/7627392412041760022/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 1
+  },
+  "images/source/7627392412041760022/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 2
+  },
+  "images/source/7627392412041760022/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 3
+  },
+  "images/source/7627392412041760022/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 4
+  },
+  "images/source/7627392412041760022/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 5
+  },
+  "images/source/7627392412041760022/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 6
+  },
+  "images/source/7627392412041760022/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 7
+  },
+  "images/source/7627392412041760022/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 8
+  },
+  "images/source/7627392412041760022/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 9
+  },
+  "images/source/7627392412041760022/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7627392412041760022",
+   "slide": 11
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7627392412041760022/1.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      213,
+      588,
+      656,
+      72
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      200,
+      672,
+      680,
+      73
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "efface": "rien",
+     "box": [
+      40,
+      551,
+      1000,
+      230
+     ],
+     "taille": 84,
+     "pas": 1.02,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "solo date ideas for\nmysterious women"
+   },
+   "hu": {
+    "t": "egyszemélyes randiötletek\ntitokzatos nőknek"
+   },
+   "sr": {
+    "t": "ideje za solo izlaske\nza misteriozne žene"
+   },
+   "it": {
+    "t": "idee per uscire da sola\nper donne misteriose"
+   },
+   "ro": {
+    "t": "idei de întâlniri cu tine\npentru femei misterioase"
+   },
+   "pt-BR": {
+    "t": "ideias de date sozinha\npara mulheres misteriosas"
+   },
+   "tr": {
+    "t": "gizemli kadınlar için\ntek başına buluşma fikirleri"
+   },
+   "fond": "images/fond/7627392412041760022/1.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/2.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      309,
+      596,
+      422,
+      64
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      184,
+      676,
+      697,
+      42
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      248,
+      722,
+      563,
+      46
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      583,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      644,
+      1000,
+      150
+     ],
+     "taille": 33.5,
+     "pas": 1.4,
+     "largeur": 700
+    }
+   ],
+   "en": {
+    "t": "solo museum",
+    "p": "Walk at your own pace, linger where you want, leave when you feel ready"
+   },
+   "hu": {
+    "t": "egyedül a múzeumban",
+    "p": "Haladj a saját tempódban, időzz, ahol szeretnél, és indulj, amikor készen állsz"
+   },
+   "sr": {
+    "t": "sama u muzeju",
+    "p": "Šetaj svojim tempom, zadrži se gde želiš, idi kad budeš spremna"
+   },
+   "it": {
+    "t": "museo da sola",
+    "p": "Cammina al tuo ritmo, fermati dove vuoi, vai via quando ti senti pronta"
+   },
+   "ro": {
+    "t": "muzeu de una singură",
+    "p": "Mergi în ritmul tău, zăbovește unde vrei, pleacă atunci când te simți pregătită"
+   },
+   "pt-BR": {
+    "t": "museu sozinha",
+    "p": "Ande no seu ritmo, fique onde quiser, vá embora quando se sentir pronta"
+   },
+   "tr": {
+    "t": "tek başına müze",
+    "p": "Kendi hızında gez, istediğin yerde oyalan, hazır hissettiğinde çık"
+   },
+   "fond": "images/fond/7627392412041760022/2.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/3.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      327,
+      550,
+      426,
+      66
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      194,
+      647,
+      692,
+      45
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      200,
+      698,
+      683,
+      44
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      538,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      618,
+      1000,
+      150
+     ],
+     "taille": 35,
+     "pas": 1.4,
+     "largeur": 720
+    }
+   ],
+   "en": {
+    "t": "solo café date",
+    "p": "Order something comforting, sit by the window, and enjoy your own company"
+   },
+   "hu": {
+    "t": "egyedül egy kávézóban",
+    "p": "Rendelj valami megnyugtatót, ülj az ablak mellé, és élvezd a saját társaságodat"
+   },
+   "sr": {
+    "t": "sama u kafiću",
+    "p": "Naruči nešto što te greje, sedi pored prozora i uživaj u svom društvu"
+   },
+   "it": {
+    "t": "caffè da sola",
+    "p": "Ordina qualcosa di confortante, siediti vicino alla finestra e goditi la tua compagnia"
+   },
+   "ro": {
+    "t": "cafenea de una singură",
+    "p": "Comandă ceva reconfortant, stai lângă fereastră și bucură-te de propria companie"
+   },
+   "pt-BR": {
+    "t": "café sozinha",
+    "p": "Peça algo reconfortante, sente perto da janela e aproveite a sua própria companhia"
+   },
+   "tr": {
+    "t": "tek başına kafe",
+    "p": "İçini ısıtan bir şey sipariş et, pencere kenarına otur ve kendi arkadaşlığının tadını çıkar"
+   },
+   "fond": "images/fond/7627392412041760022/3.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/4.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      272,
+      600,
+      519,
+      76
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      262,
+      692,
+      568,
+      43
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      321,
+      741,
+      452,
+      44
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      588,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      662,
+      1000,
+      150
+     ],
+     "taille": 34,
+     "pas": 1.4,
+     "largeur": 600
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      58,
+      92,
+      352,
+      216
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      705,
+      92,
+      272,
+      168
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      428,
+      452,
+      58,
+      134
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      848,
+      965,
+      84,
+      140
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      672,
+      908,
+      186,
+      96
+     ]
+    }
+   ],
+   "en": {
+    "t": "solo movie night",
+    "p": "Watch what you actually like, no compromising, no talking"
+   },
+   "hu": {
+    "t": "egyszemélyes filmest",
+    "p": "Azt nézd, amit tényleg szeretsz, kompromisszumok és beszélgetés nélkül"
+   },
+   "sr": {
+    "t": "filmsko veče za jednu",
+    "p": "Gledaj ono što stvarno voliš, bez kompromisa, bez pričanja"
+   },
+   "it": {
+    "t": "serata film da sola",
+    "p": "Guarda quello che ti piace davvero, senza compromessi, senza chiacchiere"
+   },
+   "ro": {
+    "t": "seară de film de una singură",
+    "p": "Uită-te la ce îți place cu adevărat, fără compromisuri, fără vorbă"
+   },
+   "pt-BR": {
+    "t": "noite de cinema sozinha",
+    "p": "Assista ao que você realmente gosta, sem concessões, sem conversa"
+   },
+   "tr": {
+    "t": "tek başına film gecesi",
+    "p": "Gerçekten sevdiğin şeyi izle, taviz yok, konuşma yok"
+   },
+   "fond": "images/fond/7627392412041760022/4.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/5.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      233,
+      600,
+      611,
+      64
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      141,
+      696,
+      797,
+      46
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      325,
+      747,
+      431,
+      46
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      588,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      668,
+      1000,
+      150
+     ],
+     "taille": 36,
+     "pas": 1.4,
+     "largeur": 800
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      543,
+      928,
+      330,
+      80
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      668,
+      1022,
+      64,
+      112
+     ]
+    }
+   ],
+   "en": {
+    "t": "solo bookstore visit",
+    "p": "Pick up random books, read first pages, and buy something you like"
+   },
+   "hu": {
+    "t": "egyedül a könyvesboltban",
+    "p": "Vegyél le találomra könyveket, olvasd el az első oldalakat, és vedd meg, ami tetszik"
+   },
+   "sr": {
+    "t": "sama u knjižari",
+    "p": "Uzimaj nasumične knjige, pročitaj prve stranice i kupi nešto što ti se dopada"
+   },
+   "it": {
+    "t": "libreria da sola",
+    "p": "Prendi libri a caso, leggi le prime pagine e compra qualcosa che ti piace"
+   },
+   "ro": {
+    "t": "librărie de una singură",
+    "p": "Ia cărți la întâmplare, citește primele pagini și cumpără ceva ce îți place"
+   },
+   "pt-BR": {
+    "t": "livraria sozinha",
+    "p": "Pegue livros aleatórios, leia as primeiras páginas e compre algo de que goste"
+   },
+   "tr": {
+    "t": "tek başına kitapçı",
+    "p": "Rastgele kitaplar al, ilk sayfaları oku ve hoşuna giden bir şey satın al"
+   },
+   "fond": "images/fond/7627392412041760022/5.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/6.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      279,
+      594,
+      510,
+      84
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      140,
+      687,
+      788,
+      47
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      392,
+      741,
+      283,
+      47
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      582,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      660,
+      1000,
+      150
+     ],
+     "taille": 37,
+     "pas": 1.4,
+     "largeur": 780
+    }
+   ],
+   "en": {
+    "t": "solo long walk",
+    "p": "No destination, no pressure, just you and your thoughts"
+   },
+   "hu": {
+    "t": "hosszú séta egyedül",
+    "p": "Nincs úti cél, nincs nyomás, csak te és a gondolataid"
+   },
+   "sr": {
+    "t": "duga šetnja u samoći",
+    "p": "Bez cilja, bez pritiska, samo ti i tvoje misli"
+   },
+   "it": {
+    "t": "lunga passeggiata da sola",
+    "p": "Nessuna meta, nessuna pressione, solo tu e i tuoi pensieri"
+   },
+   "ro": {
+    "t": "plimbare lungă de una singură",
+    "p": "Fără destinație, fără presiune, doar tu și gândurile tale"
+   },
+   "pt-BR": {
+    "t": "caminhada longa sozinha",
+    "p": "Sem destino, sem pressão, só você e seus pensamentos"
+   },
+   "tr": {
+    "t": "tek başına uzun yürüyüş",
+    "p": "Varış noktası yok, baskı yok, sadece sen ve düşüncelerin"
+   },
+   "fond": "images/fond/7627392412041760022/6.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/7.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      221,
+      600,
+      640,
+      76
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      145,
+      698,
+      775,
+      47
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      332,
+      753,
+      400,
+      46
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      588,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      671,
+      1000,
+      150
+     ],
+     "taille": 37,
+     "pas": 1.4,
+     "largeur": 780
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      485,
+      860,
+      110,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "t": "solo gallery hopping",
+    "p": "Wander from room to room and learn the story behind each painting with an app like Artura"
+   },
+   "hu": {
+    "t": "galériázás egyedül",
+    "p": "Barangolj teremről teremre, és ismerd meg minden festmény történetét egy olyan appal, mint az Artura"
+   },
+   "sr": {
+    "t": "obilazak galerija u samoći",
+    "p": "Lutaj iz sale u salu i saznaj priču iza svake slike uz aplikaciju kao što je Artura"
+   },
+   "it": {
+    "t": "giro per gallerie da sola",
+    "p": "Passa da una sala all’altra e scopri la storia dietro ogni quadro con un’app come Artura"
+   },
+   "ro": {
+    "t": "prin galerii de una singură",
+    "p": "Treci din sală în sală și află povestea din spatele fiecărui tablou cu o aplicație ca Artura"
+   },
+   "pt-BR": {
+    "t": "galerias sozinha",
+    "p": "Passe de sala em sala e descubra a história por trás de cada quadro com um app como o Artura"
+   },
+   "tr": {
+    "t": "tek başına galeri gezmek",
+    "p": "Salondan salona dolaş ve Artura gibi bir uygulamayla her tablonun arkasındaki hikâyeyi öğren"
+   },
+   "fond": "images/fond/7627392412041760022/7.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/8.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      179,
+      605,
+      721,
+      76
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      159,
+      704,
+      774,
+      42
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      399,
+      758,
+      292,
+      42
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      593,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      671,
+      1000,
+      150
+     ],
+     "taille": 35,
+     "pas": 1.4,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "t": "solo journaling session",
+    "p": "Sit somewhere quiet and write whatever comes to mind"
+   },
+   "hu": {
+    "t": "naplóírás egyedül",
+    "p": "Ülj le valahol csendben, és írd le, ami eszedbe jut"
+   },
+   "sr": {
+    "t": "pisanje dnevnika u samoći",
+    "p": "Sedi negde u tišini i piši šta god ti padne na pamet"
+   },
+   "it": {
+    "t": "diario da sola",
+    "p": "Siediti in un posto tranquillo e scrivi qualunque cosa ti venga in mente"
+   },
+   "ro": {
+    "t": "jurnal de una singură",
+    "p": "Stai undeva în liniște și scrie orice îți trece prin minte"
+   },
+   "pt-BR": {
+    "t": "diário sozinha",
+    "p": "Sente em algum lugar tranquilo e escreva o que vier à cabeça"
+   },
+   "tr": {
+    "t": "tek başına günlük yazmak",
+    "p": "Sessiz bir yere otur ve aklına ne gelirse yaz"
+   },
+   "fond": "images/fond/7627392412041760022/8.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/9.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      162,
+      581,
+      761,
+      73
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      105,
+      688,
+      866,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      351,
+      749,
+      373,
+      53
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      568,
+      1020,
+      100
+     ],
+     "taille": 65,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      665,
+      1000,
+      150
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "largeur": 860
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      328,
+      242,
+      210,
+      148
+     ]
+    }
+   ],
+   "en": {
+    "t": "solo spa evening at home",
+    "p": "Take a long bath, light candles, and slow everything down"
+   },
+   "hu": {
+    "t": "egyszemélyes spa-este otthon",
+    "p": "Vegyél egy hosszú fürdőt, gyújts gyertyát, és lassíts le mindent"
+   },
+   "sr": {
+    "t": "spa veče kod kuće za jednu",
+    "p": "Okupaj se na duže, upali sveće i uspori sve"
+   },
+   "it": {
+    "t": "serata spa a casa da sola",
+    "p": "Fai un lungo bagno, accendi le candele e rallenta tutto"
+   },
+   "ro": {
+    "t": "spa acasă, de una singură",
+    "p": "Fă o baie lungă, aprinde lumânări și încetinește totul"
+   },
+   "pt-BR": {
+    "t": "noite de spa em casa sozinha",
+    "p": "Tome um banho demorado, acenda velas e desacelere tudo"
+   },
+   "tr": {
+    "t": "evde tek başına spa akşamı",
+    "p": "Uzun bir banyo yap, mumları yak ve her şeyi yavaşlat"
+   },
+   "fond": "images/fond/7627392412041760022/9.jpg"
+  },
+  {
+   "image": "images/source/7627392412041760022/11.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      260,
+      600,
+      557,
+      64
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      83,
+      700,
+      959,
+      54
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      430,
+      763,
+      266,
+      54
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      30,
+      588,
+      1020,
+      100
+     ],
+     "taille": 68,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      681,
+      1000,
+      150
+     ],
+     "taille": 44,
+     "pas": 1.36,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "solo sunset watch",
+    "p": "Sit still, no phone, and just let the moment pass slowly"
+   },
+   "hu": {
+    "t": "naplemente egyedül",
+    "p": "Ülj csendben, telefon nélkül, és hagyd, hogy a pillanat lassan elmúljon"
+   },
+   "sr": {
+    "t": "zalazak sunca u samoći",
+    "p": "Sedi mirno, bez telefona, i pusti da trenutak polako prođe"
+   },
+   "it": {
+    "t": "tramonto da sola",
+    "p": "Stai ferma, senza telefono, e lascia che il momento passi piano"
+   },
+   "ro": {
+    "t": "apus de una singură",
+    "p": "Stai liniștită, fără telefon, și lasă momentul să treacă încet"
+   },
+   "pt-BR": {
+    "t": "pôr do sol sozinha",
+    "p": "Fique parada, sem celular, e deixe o momento passar devagar"
+   },
+   "tr": {
+    "t": "tek başına gün batımı",
+    "p": "Kıpırdamadan otur, telefon yok, anın yavaşça geçmesine izin ver"
+   },
+   "fond": "images/fond/7627392412041760022/11.jpg"
+  }
+ ]
+}

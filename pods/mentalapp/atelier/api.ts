@@ -13,7 +13,7 @@ export const DEPUIS = "2026-09-16";
 export const VUES_MIN_DEPART = 20_000;
 export const LANGUE_SOURCE = "en";
 /** Les langues dont les textes existent (celles d'UnSwipe jusqu'au 4/11), l'anglais d'abord. */
-export const TOUTES_LANGUES = ["en", "fr", "de", "es", "it", "tr", "pt-BR", "pl", "hu", "hr", "ro", "sr", "lv", "sk", "el", "cs", "fi"] as const;
+export const TOUTES_LANGUES = ["en", "fr", "de", "es", "it", "tr", "pt-BR", "pl", "hu", "hr", "ro", "sr", "lv", "sk", "el", "cs", "fi", "bg", "nl", "lt", "sv"] as const;
 export type Langue = (typeof TOUTES_LANGUES)[number];
 /**
  * Les langues livrées (décisions d'Adrien relayées par la coordination BLEO,
@@ -22,9 +22,10 @@ export type Langue = (typeof TOUTES_LANGUES)[number];
  * l'OS le 24/11 (« langues à préparer », ROUTINE.md §5.6), préparées le jour même ;
  * sr (serbe, en alphabet latin comme sur TikTok) ouverte par l'OS le 04/12, préparée le jour même ;
  * lv (letton) et sk (slovaque) ouvertes par l'OS le 06/12, préparées le jour même ;
- * el (grec), cs (tchèque) et fi (finnois) ouvertes par l'OS le 07/12, préparées le jour même.
+ * el (grec), cs (tchèque) et fi (finnois) ouvertes par l'OS le 07/12, préparées le jour même ;
+ * bg (bulgare, en cyrillique), nl (néerlandais), lt (lituanien) et sv (suédois) ouvertes par l'OS, préparées le 09/12.
  */
-export const LANGUES: readonly Langue[] = ["en", "fr", "de", "it", "tr", "pt-BR", "pl", "hu", "es", "hr", "ro", "sr", "lv", "sk", "el", "cs", "fi"];
+export const LANGUES: readonly Langue[] = ["en", "fr", "de", "it", "tr", "pt-BR", "pl", "hu", "es", "hr", "ro", "sr", "lv", "sk", "el", "cs", "fi", "bg", "nl", "lt", "sv"];
 
 /**
  * Les versions Sophia (relance du 15/11) se déposent sous un autre id que

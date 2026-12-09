@@ -60,7 +60,8 @@ if (post.slides.length < 3 || post.slides.length > 18) throw new Error(`${id} : 
 // Ni logo ni capture de l'appli sur la slide Sophia (Adrien, 02/12) : la phrase vraie seule.
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance,
 // son texte effacé (une zone `efface` qui couvre son `bloc`) et réécrit.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@pagine\.disciplina\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
   if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image) || !existsSync(join(RACINE, s.image))) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);

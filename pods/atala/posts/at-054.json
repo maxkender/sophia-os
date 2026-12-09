@@ -1,0 +1,550 @@
+{
+ "id": "at-054",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7713276738561641767",
+  "vues": 33500,
+  "publie_le": "2026-11-28",
+  "accroche": "si je reprenais la / course à zéro"
+ },
+ "titre": {
+  "en": "running from zero do and don’ts",
+  "fr": "reprendre la course à zéro : les do & don’ts",
+  "de": "laufen von null an: die do & don’ts",
+  "it": "ricominciare da zero: i do & don’ts",
+  "es-419": "correr desde cero: los do & don’ts",
+  "hu": "futás nulláról: a do & don’ts",
+  "ro": "alergat de la zero: do & don’ts",
+  "tr": "sıfırdan koşu: do & don’ts",
+  "el": "τρέξιμο από το μηδέν: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #beginnerrunner #runnergirl #girlswhorun #runningtips",
+  "fr": "#courseapied #running #runnergirl #debutante #runneuse",
+  "de": "#laufen #running #laufanfänger #girlswhorun #lauftipps",
+  "it": "#corsa #running #principiante #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #principiante #girlswhorun #tipsderunning",
+  "hu": "#futás #running #kezdőfutó #girlswhorun #futótippek",
+  "ro": "#alergare #running #incepator #girlswhorun #sfaturi",
+  "tr": "#koşu #running #yenibaşlayan #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #αρχάριοι #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « si je reprenais la course à zéro » (@hannah.run5, 33,5 k, 28/11), le post prouvé le plus vu par jour pas encore refait : ses trois moments (le kit, la 1re semaine, après chaque sortie) en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Hoka, Salomon, Chobani). La liste « Posts prouvés à refaire » de npm run boite est revenue vide le 09/12 alors que le guichet en compte 53 : post relevé avec Apify pour lire ses slides. Carte Calyra au milieu des « Do » de la slide 4 (après chaque sortie : récupérer), à côté d'un yaourt protéiné comme le sien ; une slide « les semaines d'après » ferme le post (à la place de sa page Pacewell), pour que Calyra ne soit ni la couverture ni la dernière. Pas d'angle de placement (relevé du 09/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-longue.png",
+   "en": {
+    "titre": "running from zero\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "reprendre la course à zéro :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "laufen von null an:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "ricominciare da zero:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "correr desde cero:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "futás nulláról:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "alergat de la zero:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "sıfırdan koşu:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο από το μηδέν:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/gourde.png",
+    "images/objets/legging.png"
+   ],
+   "dont": [
+    "images/objets/montre.png",
+    "images/objets/tshirt-coton.png"
+   ],
+   "en": {
+    "titre": "the kit",
+    "do": [
+     "real running\nshoes",
+     "a water\nbottle",
+     "leggings that\nstay put"
+    ],
+    "dont": [
+     "a pricey\nwatch",
+     "cotton\neverything"
+    ]
+   },
+   "fr": {
+    "titre": "le kit",
+    "do": [
+     "de vraies\nbaskets",
+     "une gourde",
+     "un legging\nqui tient"
+    ],
+    "dont": [
+     "une montre\nhors de prix",
+     "tout en\ncoton"
+    ]
+   },
+   "de": {
+    "titre": "das set",
+    "do": [
+     "echte\nlaufschuhe",
+     "eine\ntrinkflasche",
+     "leggings,\ndie sitzen"
+    ],
+    "dont": [
+     "eine teure\nuhr",
+     "alles aus\nbaumwolle"
+    ]
+   },
+   "it": {
+    "titre": "il kit",
+    "do": [
+     "vere scarpe\nda corsa",
+     "una\nborraccia",
+     "leggings che\nstanno su"
+    ],
+    "dont": [
+     "un orologio\ncostoso",
+     "tutto in\ncotone"
+    ]
+   },
+   "es-419": {
+    "titre": "el kit",
+    "do": [
+     "tenis para\ncorrer",
+     "una botella\nde agua",
+     "leggings que\nno se bajan"
+    ],
+    "dont": [
+     "un reloj\ncarísimo",
+     "todo de\nalgodón"
+    ]
+   },
+   "hu": {
+    "titre": "a felszerelés",
+    "do": [
+     "igazi\nfutócipő",
+     "egy kulacs",
+     "jól tartó\nleggings"
+    ],
+    "dont": [
+     "drága\nóra",
+     "minden\npamutból"
+    ]
+   },
+   "ro": {
+    "titre": "echipamentul",
+    "do": [
+     "pantofi\nde alergare",
+     "o sticlă\nde apă",
+     "colanți care\nstau pe loc"
+    ],
+    "dont": [
+     "un ceas\nscump",
+     "totul din\nbumbac"
+    ]
+   },
+   "tr": {
+    "titre": "ekipman",
+    "do": [
+     "gerçek koşu\nayakkabısı",
+     "bir matara",
+     "yerinde duran\ntayt"
+    ],
+    "dont": [
+     "pahalı\nbir saat",
+     "her şey\npamuklu"
+    ]
+   },
+   "el": {
+    "titre": "ο εξοπλισμός",
+    "do": [
+     "κανονικά\nπαπούτσια",
+     "ένα μπουκάλι\nνερό",
+     "κολάν που\nδεν γλιστράει"
+    ],
+    "dont": [
+     "ακριβό\nρολόι",
+     "όλα\nβαμβακερά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/ecouteurs.png",
+    "images/objets/chrono.png",
+    "images/objets/carnet.png"
+   ],
+   "dont": [
+    "images/objets/reveil.png",
+    "images/objets/cone.png"
+   ],
+   "en": {
+    "titre": "the first week",
+    "do": [
+     "5 min walk\nto start",
+     "1 min run,\n2 min walk",
+     "3 times\na week"
+    ],
+    "dont": [
+     "running\nevery day",
+     "too fast,\ntoo soon"
+    ]
+   },
+   "fr": {
+    "titre": "la 1re semaine",
+    "do": [
+     "5 min de\nmarche d’abord",
+     "1 min course,\n2 min marche",
+     "3 fois dans\nla semaine"
+    ],
+    "dont": [
+     "courir tous\nles jours",
+     "trop vite,\ntrop tôt"
+    ]
+   },
+   "de": {
+    "titre": "die erste woche",
+    "do": [
+     "erst 5 min\ngehen",
+     "1 min laufen,\n2 min gehen",
+     "3-mal pro\nwoche"
+    ],
+    "dont": [
+     "jeden tag\nlaufen",
+     "zu schnell,\nzu früh"
+    ]
+   },
+   "it": {
+    "titre": "la prima settimana",
+    "do": [
+     "5 min di\ncamminata",
+     "1 min corsa,\n2 min passo",
+     "3 volte a\nsettimana"
+    ],
+    "dont": [
+     "correre ogni\ngiorno",
+     "troppo veloce,\ntroppo presto"
+    ]
+   },
+   "es-419": {
+    "titre": "la 1ª semana",
+    "do": [
+     "5 min de\ncaminata",
+     "1 min trote,\n2 min caminar",
+     "3 veces por\nsemana"
+    ],
+    "dont": [
+     "correr todos\nlos días",
+     "muy rápido,\nmuy pronto"
+    ]
+   },
+   "hu": {
+    "titre": "az első hét",
+    "do": [
+     "először\n5 perc séta",
+     "1 perc futás,\n2 perc séta",
+     "hetente\nháromszor"
+    ],
+    "dont": [
+     "futás minden\nnap",
+     "túl gyorsan,\ntúl korán"
+    ]
+   },
+   "ro": {
+    "titre": "prima săptămână",
+    "do": [
+     "5 min de\nmers la start",
+     "1 min alergat,\n2 min mers",
+     "de 3 ori pe\nsăptămână"
+    ],
+    "dont": [
+     "alergat\nzilnic",
+     "prea repede,\nprea devreme"
+    ]
+   },
+   "tr": {
+    "titre": "ilk hafta",
+    "do": [
+     "önce 5 dk\nyürüyüş",
+     "1 dk koşu,\n2 dk yürüyüş",
+     "haftada\n3 kez"
+    ],
+    "dont": [
+     "her gün\nkoşmak",
+     "çok hızlı,\nçok erken"
+    ]
+   },
+   "el": {
+    "titre": "η 1η εβδομάδα",
+    "do": [
+     "5 λεπτά\nπερπάτημα",
+     "1′ τρέξιμο,\n2′ περπάτημα",
+     "3 φορές την\nεβδομάδα"
+    ],
+    "dont": [
+     "τρέξιμο\nκάθε μέρα",
+     "πολύ γρήγορα,\nπολύ νωρίς"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/yaourt.png",
+    "calyra",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "after each run",
+    "do": [
+     "a yogurt\nfor protein",
+     "your macros in\nthe calyra app",
+     "a little\nstretching"
+    ],
+    "dont": [
+     "skipping the\nmeal after",
+     "wine instead\nof water"
+    ]
+   },
+   "fr": {
+    "titre": "après chaque sortie",
+    "do": [
+     "un yaourt\nprotéiné",
+     "tes macros via\nl’appli calyra",
+     "un peu\nd’étirements"
+    ],
+    "dont": [
+     "sauter le\nrepas d’après",
+     "du vin au\nlieu de l’eau"
+    ]
+   },
+   "de": {
+    "titre": "nach jedem lauf",
+    "do": [
+     "joghurt für\nprotein",
+     "makros in der\ncalyra-app",
+     "ein bisschen\ndehnen"
+    ],
+    "dont": [
+     "das essen\nauslassen",
+     "wein statt\nwasser"
+    ]
+   },
+   "it": {
+    "titre": "dopo ogni corsa",
+    "do": [
+     "uno yogurt\nproteico",
+     "i tuoi macro\nnell’app calyra",
+     "un po’ di\nstretching"
+    ],
+    "dont": [
+     "saltare il\npasto dopo",
+     "vino invece\ndell’acqua"
+    ]
+   },
+   "es-419": {
+    "titre": "después de correr",
+    "do": [
+     "un yogur\ncon proteína",
+     "tus macros en\nla app calyra",
+     "un poco de\nestiramiento"
+    ],
+    "dont": [
+     "saltarte la\ncomida",
+     "vino en vez\nde agua"
+    ]
+   },
+   "hu": {
+    "titre": "minden futás után",
+    "do": [
+     "joghurt a\nfehérjéért",
+     "makrók a\ncalyra\nalkalmazásban",
+     "egy kis\nnyújtás"
+    ],
+    "dont": [
+     "kihagyni\naz evést",
+     "bor víz\nhelyett"
+    ]
+   },
+   "ro": {
+    "titre": "după fiecare tură",
+    "do": [
+     "un iaurt\nproteic",
+     "macro-urile în\naplicația\ncalyra",
+     "puțin\nstretching"
+    ],
+    "dont": [
+     "să sari\npeste masă",
+     "vin în loc\nde apă"
+    ]
+   },
+   "tr": {
+    "titre": "her koşudan sonra",
+    "do": [
+     "protein için\nyoğurt",
+     "makrolar\ncalyra\nuygulamasında",
+     "biraz\nesneme"
+    ],
+    "dont": [
+     "sonraki öğünü\natlamak",
+     "su yerine\nşarap"
+    ]
+   },
+   "el": {
+    "titre": "μετά από κάθε τρέξιμο",
+    "do": [
+     "γιαούρτι\nγια πρωτεΐνη",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "λίγες\nδιατάσεις"
+    ],
+    "dont": [
+     "να μην\nτρως μετά",
+     "κρασί αντί\nγια νερό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/rouleau.png",
+    "images/objets/frontale.png",
+    "images/objets/elastique.png"
+   ],
+   "dont": [
+    "images/objets/vieilles-baskets.png",
+    "images/objets/medaille.png"
+   ],
+   "en": {
+    "titre": "the next weeks",
+    "do": [
+     "a foam roller\non rest days",
+     "a headlamp\nfor dark runs",
+     "a band for\nyour glutes"
+    ],
+    "dont": [
+     "worn-out\nshoes",
+     "a race in\nweek 2"
+    ]
+   },
+   "fr": {
+    "titre": "les semaines d’après",
+    "do": [
+     "un rouleau\nles jours off",
+     "une frontale\nla nuit",
+     "un élastique\nfessiers"
+    ],
+    "dont": [
+     "des baskets\nusées",
+     "une course\ndès la sem. 2"
+    ]
+   },
+   "de": {
+    "titre": "die wochen danach",
+    "do": [
+     "faszienrolle\nan ruhetagen",
+     "stirnlampe\nim dunkeln",
+     "ein band für\nden po"
+    ],
+    "dont": [
+     "durchgelaufene\nschuhe",
+     "ein rennen\nin woche 2"
+    ]
+   },
+   "it": {
+    "titre": "le settimane dopo",
+    "do": [
+     "un rullo a\nriposo",
+     "una frontale\ncol buio",
+     "un elastico\nper i glutei"
+    ],
+    "dont": [
+     "scarpe\nconsumate",
+     "una gara alla\n2ª settimana"
+    ]
+   },
+   "es-419": {
+    "titre": "las semanas después",
+    "do": [
+     "un rodillo en\ntus descansos",
+     "una lámpara\nde noche",
+     "una banda para\nlos glúteos"
+    ],
+    "dont": [
+     "tenis\ngastados",
+     "una carrera\nen la semana 2"
+    ]
+   },
+   "hu": {
+    "titre": "a következő hetek",
+    "do": [
+     "henger a\npihenőnapokon",
+     "fejlámpa\nsötétben",
+     "gumiszalag\na farizomnak"
+    ],
+    "dont": [
+     "elkopott\ncipő",
+     "verseny a\n2. héten"
+    ]
+   },
+   "ro": {
+    "titre": "săptămânile următoare",
+    "do": [
+     "un rulou în\nzilele libere",
+     "o frontală\npe întuneric",
+     "o bandă\npentru fesieri"
+    ],
+    "dont": [
+     "pantofi\nuzați",
+     "o cursă în\nsăptămâna 2"
+    ]
+   },
+   "tr": {
+    "titre": "sonraki haftalar",
+    "do": [
+     "dinlenme\ngününde rulo",
+     "karanlıkta\nkafa lambası",
+     "kalça için\nbant"
+    ],
+    "dont": [
+     "eskimiş\nayakkabı",
+     "2. haftada\nyarış"
+    ]
+   },
+   "el": {
+    "titre": "οι επόμενες εβδομάδες",
+    "do": [
+     "foam roller\nστις ρεπό",
+     "φακός κεφαλής\nστο σκοτάδι",
+     "λάστιχο για\nτους γλουτούς"
+    ],
+    "dont": [
+     "φθαρμένα\nπαπούτσια",
+     "αγώνας τη\n2η εβδομάδα"
+    ]
+   }
+  }
+ ]
+}

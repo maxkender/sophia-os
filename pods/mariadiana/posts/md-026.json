@@ -18,7 +18,8 @@
   "hr": "Slike koje bih mogla gledati satima",
   "lv": "Gleznas, uz kurām varētu skatīties stundām",
   "ro": "Tablouri la care m-aș putea uita ore întregi",
-  "pt-BR": "Pinturas que eu poderia olhar por horas"
+  "pt-BR": "Pinturas que eu poderia olhar por horas",
+  "cs": "Obrazy, na které bych se mohla dívat celé hodiny"
  },
  "legendes": {
   "en": "#arthistory #painting #vangogh #vermeer #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vangogh #vermeer #muzej",
   "lv": "#mākslasvēsture #glezniecība #vangogh #vermeer #muzejs",
   "ro": "#istoriaartei #pictura #vangogh #vermeer #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vangogh #vermeer #museu"
+  "pt-BR": "#históriadaarte #pintura #vangogh #vermeer #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #vermeer #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que eu poderia olhar por horas"
+   },
+   "cs": {
+    "titre": "Obrazy, na které bych se mohla dívat celé hodiny"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Ciprestes",
     "texte": "foi pintado em junho de 1889, poucas semanas depois que Van Gogh entrou no asilo de Saint-Rémy. A tinta é tão grossa que salta da tela, e a árvore inteira se torce para cima como uma chama escura.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Cypřiše",
+    "texte": "byly namalovány v červnu 1889, jen několik týdnů poté, co Van Gogh nastoupil do ústavu v Saint-Rémy. Barva je tak hustá, že se vypíná z plátna, a celý strom se kroutí vzhůru jako temný plamen.",
     "artiste": "Vincent van Gogh"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "As troianas incendiando a frota",
     "texte": "conta uma história da Eneida: cansadas de anos no mar, as mulheres de Troia põem fogo nos próprios navios para que a viagem enfim termine. Claude a pintou por volta de 1643.",
     "artiste": "Claude Lorrain"
+   },
+   "cs": {
+    "titre": "Trójské ženy zapalují své lodě",
+    "texte": "vypráví příběh z Aeneidy: unavené z let na moři zapálily trójské ženy vlastní lodě, aby cesta konečně skončila. Claude ji namaloval kolem roku 1643.",
+    "artiste": "Claude Lorrain"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Jovem com um alaúde",
     "texte": "afina o instrumento olhando pela janela, como se esperasse alguém. Só notei o mapa da Europa na parede atrás dela graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Johannes Vermeer"
+   },
+   "cs": {
+    "titre": "Mladá žena s loutnou",
+    "texte": "ladí svůj nástroj a dívá se z okna, jako by na někoho čekala. Mapu Evropy na zdi za ní jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Johannes Vermeer"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "O Grande Canal, Veneza",
     "texte": "foi pintado por Canaletto, tão amado pelos colecionadores ingleses que se mudou para Londres em 1746 e ficou lá quase dez anos. Cada janela, gôndola e ondinha está ali.",
+    "artiste": "Canaletto"
+   },
+   "cs": {
+    "titre": "Canal Grande, Benátky",
+    "texte": "namaloval Canaletto, kterého angličtí sběratelé tak milovali, že se roku 1746 přestěhoval do Londýna a zůstal tam téměř deset let. Je tu každé okno, každá gondola i každá vlnka.",
     "artiste": "Canaletto"
    }
   }

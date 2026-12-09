@@ -109,6 +109,44 @@ describe("GrilleLabels", () => {
     await waitFor(() => expect(art.textContent).toContain("angles missing"));
     expect(carte.textContent).not.toContain("angles missing");
     expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("No post in 30 days");
+    expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("Nothing in the library");
+    // Une couverture venue d'un post n'a pas de badge.
+    expect(screen.queryByTestId("couverture-bibliotheque-history")).toBeNull();
+  });
+
+  it("un label sans post sur 30 jours ni compte actif est grisé « inactive » et passe en fin de grille", async () => {
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, comptes: 0 },
+      { label_id: "l2", posts: 40, vues: 90_000, mediane: 8000, comptes: 4 },
+      { label_id: "l3", posts: 0, vues: 0, comptes: 1 },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("inactif-history").textContent).toBe("inactive"));
+    expect(screen.getByTestId("carte-label-history").hasAttribute("data-inactif")).toBe(true);
+    expect(screen.getByTestId("inactif-history").getAttribute("title")).toBe(
+      "Inactive label: no post in 30 days and no active account. It isn’t deleted; it goes to the end of the grid.",
+    );
+    // orphelin a encore un compte actif : il n'est pas inactif.
+    expect(screen.queryByTestId("inactif-orphelin")).toBeNull();
+    expect(ordre()).toEqual(["art_analyse", "orphelin", "history"]);
+    // Trié par nom, l'ordre alphabétique reste.
+    fireEvent.click(screen.getByRole("button", { name: "Name" }));
+    expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
+  });
+
+  it("1021 : sans post en 30 jours, la carte montre une image de la bibliothèque, avec un badge", async () => {
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, couverture: "https://x/bib.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", posts: 0, vues: 0, couverture: "https://x/banque.jpg", couverture_source: "banque" },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("couverture-bibliotheque-history").textContent).toBe("library"));
+    expect(screen.getByTestId("carte-label-history").querySelector("img[src='https://x/bib.jpg']")).toBeTruthy();
+    expect(screen.getByTestId("couverture-bibliotheque-history").getAttribute("title")).toBe(
+      "No post in 30 days: image taken from the label’s library.",
+    );
+    expect(screen.getByTestId("couverture-bibliotheque-art_analyse").textContent).toBe("image bank");
+    expect(screen.queryByTestId("couverture-bibliotheque-orphelin")).toBeNull();
   });
 
   it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » surligné, avec sa phrase ; « Few remakes » les remonte", async () => {

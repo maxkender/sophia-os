@@ -305,6 +305,49 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
   });
 
+  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, en violet, « modèle du podz »", async () => {
+    const src = (o: Record<string, unknown>) => ({
+      id: "s1", handle: "une.source", langue: "fr", actif: true, labels: [{ id: "l1", nom: "RH" }], slides: [], importes: 10, valides: 5,
+      perf: { posts: 10, r: 1, vuesMediane: 1000, rVsLabel: 1, labelNom: "RH" }, essaiMax: null, essaiVerdict: null, dernierImport: null,
+      neuve: null, attente: null, sequence: null, restant: 0, semaine: null, etape: "weekly", ...o,
+    });
+    bible.lireSources.mockResolvedValue({
+      sources: [
+        src({ id: "s1", handle: "careers.emma", perf: { vuesMediane: 9000 } }),
+        src({ id: "s2", handle: "vieux.compte", actif: false, etape: "arretees" }),
+      ],
+      file: null, semaine: null, regles: null, labels: [],
+    });
+    // Deux podz sur le label : un modèle en commun (casse différente) n'apparaît qu'une fois ; un compte à la fois
+    // source et modèle n'apparaît qu'une fois, en modèle, avec son étape de source.
+    podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
+      id === "l1"
+        ? {
+            podz: [
+              { slug: "originaux_rh", nom: "Originaux RH", actif: true, modeles: ["careerswemma", "Careers.Emma"] },
+              { slug: "rh_bis", nom: "RH bis", actif: false, modeles: ["CAREERSWEMMA"] },
+            ],
+            contenus: [],
+          }
+        : { podz: [], contenus: [] });
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(groupe("sophia").getByText("RH"));
+    const refs = await screen.findByTestId("references-label");
+    const modeles = await within(refs).findAllByTestId("modele-podz");
+    expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l1");
+    expect(within(refs).getByText("2 comptes de référence · 2 comptes modèles de podz")).toBeInTheDocument();
+    expect(modeles.map((a) => a.textContent)).toEqual(["@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo"]);
+    expect(modeles[0]).toHaveAttribute("href", "https://www.tiktok.com/@careerswemma");
+    expect(modeles[0]).toHaveAttribute("title", "Compte modèle du podz Originaux RH, RH bis : ses posts qui ont marché sont ses remakes à faire.");
+    expect(modeles[0].className).toMatch(/violet/);
+    expect(modeles[0].className).not.toMatch(/opacity-60/);
+    expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual([
+      "@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo", "@vieux.compteArrêtées",
+    ]);
+    expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
+  });
+
   it("« + podz » sur un label normal dont le stock vient aussi d'un podz ; un 100 % podz garde son seul badge", async () => {
     angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     angles.listerPodzDesLabels.mockResolvedValue([

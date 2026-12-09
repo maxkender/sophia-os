@@ -21,6 +21,7 @@ import { localeDate } from "@/locales/localeDate";
 
 import {
   aTester,
+  estLabelInactif,
   FENETRE_JOURS,
   lireForme,
   lireGrilleLabels,
@@ -92,6 +93,7 @@ function CarteDuLabel({
   applications,
   multi,
   sansAngle,
+  inactif,
 }: {
   label: LabelMoteur;
   carte: CarteLabel | undefined;
@@ -104,6 +106,8 @@ function CarteDuLabel({
   applications: readonly ApplicationGrille[];
   multi: LabelsApplications;
   sansAngle: boolean;
+  /** Ni post sur 30 jours ni compte actif : la carte est grisée et passe en fin de grille. */
+  inactif: boolean;
 }) {
   const { t, i18n } = useTranslation();
   const langue = localeDate(i18n.language);
@@ -118,9 +122,11 @@ function CarteDuLabel({
       to={`/admin/labels/${label.id}`}
       data-testid={`carte-label-${label.nom}`}
       data-a-agir={aAgir ? "" : undefined}
+      data-inactif={inactif ? "" : undefined}
       className={cn(
         "group flex flex-col overflow-hidden rounded-lg border bg-card transition-shadow hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
         aAgir && "border-2 border-destructive bg-destructive/5 shadow-md ring-4 ring-destructive/20",
+        inactif && "border-dashed bg-muted/40 opacity-60 grayscale transition-opacity hover:opacity-100",
       )}
     >
       {aAgir && (
@@ -140,9 +146,25 @@ function CarteDuLabel({
           <div className="flex size-full flex-col items-center justify-center gap-1 text-muted-foreground">
             <ImageOff className="size-5" aria-hidden />
             <span className="text-[11px]">{t("labelsPage.grille.sansPost", { jours: FENETRE_JOURS })}</span>
+            <span className="text-[10px]">{t("labelsPage.grille.bibliothequeVide")}</span>
           </div>
         )}
+        {/* 1021 : sans post en 30 jours, l'image vient de la bibliothèque du label ; le badge le dit. */}
+        {carte?.couverture && carte.couvertureSource && carte.couvertureSource !== "post" && (
+          <span
+            className="absolute bottom-2 right-2 rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-medium text-white"
+            title={t("labelsPage.grille.bibliothequeAide", { jours: FENETRE_JOURS })}
+            data-testid={`couverture-bibliotheque-${label.nom}`}
+          >
+            {t(carte.couvertureSource === "banque" ? "labelsPage.grille.banque" : "labelsPage.grille.bibliotheque")}
+          </span>
+        )}
         <div className="absolute left-2 top-2 flex flex-wrap gap-1">
+          {inactif && (
+            <Badge variant="neutral" size="sm" title={t("labelsPage.grille.inactifAide", { jours: FENETRE_JOURS })} data-testid={`inactif-${label.nom}`}>
+              {t("labelsPage.grille.inactif")}
+            </Badge>
+          )}
           {estLabelNeuf(label.created_at) && <Badge variant="destructive" size="sm">{t("labelsPage.neuf")}</Badge>}
           {sansAngle && <Badge variant="destructive" size="sm" title={t("labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}
         </div>
@@ -279,7 +301,9 @@ export function GrilleLabels({
           );
         const centPodz = Boolean(podz.data?.some((l) => l.label_id === label.id));
         const rm = remakes.data?.find((x) => x.labelId === label.id);
-        return { label, servies, sansAngle, centPodz, carte: cartes.data?.get(label.id), stock: stocks.data?.get(label.id), remakes: rm };
+        const carte = cartes.data?.get(label.id);
+        const inactif = estLabelInactif(carte, label.created_at);
+        return { label, servies, sansAngle, centPodz, carte, inactif, stock: stocks.data?.get(label.id), remakes: rm };
       })
       .filter((l) => (filtre === "toutes" ? true : filtre === "sans" ? l.servies.length === 0 : l.servies.includes(filtre)))
       .filter((l) => !r || l.label.nom.toLowerCase().includes(r));
@@ -288,6 +312,8 @@ export function GrilleLabels({
     return liste.sort((a, b) => {
       const parNom = a.label.nom.localeCompare(b.label.nom);
       if (tri === "nom") return parNom;
+      // Les labels inactifs à la fin, quel que soit le tri (sauf par nom).
+      if (a.inactif !== b.inactif) return a.inactif ? 1 : -1;
       if (tri === "stock") return stock(a) - stock(b) || parNom;
       if (tri === "aTester") return (a.stock ? aTester(a.stock) : Infinity) - (b.stock ? aTester(b.stock) : Infinity) || parNom;
       // Les podz à agir d'abord, puis les moins de remakes ; les labels sans podz à la fin.
@@ -361,6 +387,7 @@ export function GrilleLabels({
               applications={applications}
               multi={multi}
               sansAngle={l.sansAngle}
+              inactif={l.inactif}
             />
           ))}
         </div>

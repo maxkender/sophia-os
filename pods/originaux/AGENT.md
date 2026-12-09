@@ -171,6 +171,15 @@ tourne (wa-o031 : 37 700 vues en pl, invisible dans `etat` le 26/10). Vérifie
 les vues max par original dans la table `passages` (via `pod_livraisons`) avant
 de conclure qu'aucun post n'a passé 30 k.
 
+**09/12 : la boîte peut taire les remakes.** `npm run boite` a affiché
+« 0 remake » (champ `remakes` nul dans `donnees/boite.json`) alors que le
+guichet refusait les full tests (`remakes_a_faire` : 4 posts prouvés, et un
+premier dépôt en `statement timeout`). Sans la liste, impossible de refaire ces
+posts : livrer des déclinaisons G1 de la boîte (acceptées), garder les full
+tests écrits (wa-o433 à wa-o436) pour le jour où la liste revient, et le
+signaler en PR « Bloqué ». Une image d'accroche reprise 7 fois : prendre plutôt
+dans `sortie/accroches-libres.txt` (`npm run accroches`).
+
 Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md`
 (combien livrer, dans quel ordre). Ta livraison : d'abord les posts prouvés
 à refaire de @mentoridaily que liste la boîte, puis un original, comme

@@ -168,6 +168,14 @@ describe("accueil standard", () => {
     expect(texte(sans, "compte")).toContain("Monday 23 November at the earliest");
   });
 
+  it("08/12 : le compte TikTok, créé par le posteur lui-même avec son email, et un compte exemple", () => {
+    const t = texte(ecransPour({ cohorteRuul: false, emailRuul: null, handle: "ana.studies" }), "compte");
+    expect(t).toContain("You create it yourself");
+    expect(t).toContain("your own email address");
+    expect(t).toContain("@studyavec_lea");
+    expect(t).not.toContain("of your choice");
+  });
+
   it("28 oct., G : le @ et le lundi du posteur quand on les connaît", () => {
     const ecrans = ecransPour({ cohorteRuul: false, emailRuul: null, handle: "@ana.studies", premierPost: "Monday 2 November" });
     expect(ecrans.map((e) => e.cle)).toEqual(ECRANS.map((e) => e.cle));

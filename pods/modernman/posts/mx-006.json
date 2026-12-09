@@ -1,0 +1,1584 @@
+{
+ "id": "mx-006",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+  "vues": 48500,
+  "publie_le": "2026-10-21",
+  "accroche": "HOW TO FIX YOUR LOWER THIRD (The jaw is only half of it)"
+ },
+ "papier": "images/source/7699187002977045793/papier.jpg",
+ "titre": {
+  "en": "How to fix your lower third",
+  "hu": "Így javítsd az arcod alsó harmadát",
+  "sr": "Kako da središ donju trećinu lica",
+  "it": "Come sistemare il terzo inferiore del viso",
+  "pt-BR": "Como melhorar o terço inferior do rosto",
+  "tr": "Yüzünün alt üçte birini düzelt",
+  "de": "So verbesserst du dein unteres Gesichtsdrittel"
+ },
+ "legendes": {
+  "en": "The jaw is only half of it 🗿 #jawline #lowerthird #glowup #selfimprovement #mensgrooming",
+  "hu": "Az állkapocs csak a fele 🗿 #allkapocs #arc #glowup #onfejlesztes #ferfiapolas",
+  "sr": "Vilica je samo pola priče 🗿 #vilica #lice #glowup #samorazvoj #muskanega",
+  "it": "La mascella è solo metà 🗿 #mascella #viso #glowup #crescitapersonale #curauomo",
+  "pt-BR": "A mandíbula é só metade 🗿 #mandibula #rosto #glowup #autocuidado #cuidadosmasculinos",
+  "tr": "Çene işin sadece yarısı 🗿 #çenehattı #yüz #glowup #kişiselgelişim #erkekbakımı",
+  "de": "Der Kiefer ist nur die Hälfte 🗿 #kieferlinie #gesicht #glowup #selbstverbesserung #maennerpflege"
+ },
+ "musique": {
+  "titre": "Alors on danse - Radio Edit",
+  "url": "https://www.tiktok.com/music/alors-on-danse-radio-edit-256486495312650240"
+ },
+ "notes": "Son post du 21/10 (48,5 k vues), 5 slides : couverture, BEFORE | AFTER, WHAT ACTUALLY IS THE LOWER THIRD?, HOW TO FIX IT, fin. Le point Calyra est AJOUTÉ en 5e, sur son papier recomposé, dans le gabarit de sa slide 4 (« YOUR PLATE », 01 / 02, la vraie capture de l'appli à droite, SANS logo ni nom de l'appli, son bouton repris de sa slide 4 ; sa slide 4 dit « SLIDE FOR YOUR PLATE »). Sa liste numérotée de la slide 3 en Montserrat Regular avec ses termes en gras (type `liste`, `^gras^`, `retrait`). Conseils gardés prudents : « Hard mewing » devenu « Tongue posture » (sans forcer) ; ses mâchoires « arrêter au moindre clic ou douleur » gardé ; « Straight, white front teeth » devenu des dents propres ; « More load, more width » retiré. Aucune marque lisible.",
+ "images": {
+  "images/source/7699187002977045793/1.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slide": 1
+  },
+  "images/source/7699187002977045793/2.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slide": 2
+  },
+  "images/source/7699187002977045793/3.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slide": 3
+  },
+  "images/source/7699187002977045793/4.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slide": 4
+  },
+  "images/source/7699187002977045793/5.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slide": 5
+  },
+  "images/source/7699187002977045793/papier.jpg": {
+   "source": "@the.modern.man",
+   "url": "https://www.tiktok.com/@the.modern.man/photo/7699187002977045793",
+   "slides": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699187002977045793/1.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      196,
+      260,
+      720,
+      504
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      168,
+      790,
+      720,
+      66
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      16,
+      1496,
+      330,
+      48
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      271,
+      940,
+      520
+     ],
+     "taille": 158,
+     "espace": 0.04,
+     "pas": 1.187,
+     "lignes": 3,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      60,
+      799,
+      960,
+      60
+     ],
+     "taille": 44,
+     "espace": 0.105,
+     "pas": 1.27,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "HOW TO FIX\nYOUR *LOWER*\n*THIRD*",
+    "s": "(The jaw is only half of it)",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY JAVÍTSD\nAZ ARCOD\n*ALSÓ HARMADÁT*",
+    "s": "(Az állkapocs csak a fele)",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA SREDIŠ\n*DONJU TREĆINU*\nLICA",
+    "s": "(Vilica je samo pola priče)",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME SISTEMARE\nIL TUO *TERZO*\n*INFERIORE*",
+    "s": "(La mascella è solo metà)",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO MELHORAR\nO SEU *TERÇO*\n*INFERIOR*",
+    "s": "(A mandíbula é só metade)",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "YÜZÜNÜN\n*ALT ÜÇTE*\n*BİRİNİ* DÜZELT",
+    "s": "(Çene işin sadece yarısı)",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO VERBESSERST\nDU DEIN *UNTERES*\n*GESICHTSDRITTEL*",
+    "s": "(Der Kiefer ist nur die Hälfte)",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699187002977045793/2.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      280,
+      1528,
+      386,
+      58
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "e_w",
+     "type": "efface",
+     "box": [
+      34,
+      364,
+      494,
+      176
+     ]
+    },
+    {
+     "id": "e_r",
+     "type": "efface",
+     "box": [
+      552,
+      364,
+      422,
+      176
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "w",
+     "type": "titre",
+     "box": [
+      40,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "rouge"
+    },
+    {
+     "id": "r",
+     "type": "titre",
+     "box": [
+      578,
+      398,
+      480,
+      135
+     ],
+     "taille": 190,
+     "espace": 0.02,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "gauche",
+     "couleur": "vert"
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      60,
+      1540,
+      595,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "grisfonce"
+    }
+   ],
+   "en": {
+    "w": "BEFORE",
+    "r": "AFTER",
+    "f": "SLIDE TO LEARN",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "w": "ELŐTTE",
+    "r": "UTÁNA",
+    "f": "LAPOZZ, ÉS MEGTUDOD",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "w": "PRE",
+    "r": "POSLE",
+    "f": "PREVUCI DA SAZNAŠ",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "w": "PRIMA",
+    "r": "DOPO",
+    "f": "SCORRI PER SCOPRIRLO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "w": "ANTES",
+    "r": "DEPOIS",
+    "f": "ARRASTE PARA APRENDER",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "w": "ÖNCE",
+    "r": "SONRA",
+    "f": "ÖĞRENMEK İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "w": "VORHER",
+    "r": "NACHHER",
+    "f": "WISCH WEITER ZUM LERNEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699187002977045793/3.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      96,
+      268,
+      892,
+      222
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      88,
+      540,
+      912,
+      152
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      36,
+      688,
+      664,
+      896
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      128,
+      1638,
+      700,
+      64
+     ]
+    },
+    {
+     "id": "e6",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "e_reste",
+     "type": "efface",
+     "box": [
+      698,
+      1328,
+      32,
+      64
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      277,
+      900,
+      215
+     ],
+     "taille": 110,
+     "espace": 0.04,
+     "pas": 1.164,
+     "lignes": 2,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "p",
+     "type": "sous",
+     "box": [
+      70,
+      550,
+      940,
+      150
+     ],
+     "taille": 46.5,
+     "espace": 0.015,
+     "pas": 1.097,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "l",
+     "type": "liste",
+     "box": [
+      46,
+      699,
+      652,
+      915
+     ],
+     "taille": 41,
+     "espace": 0.06,
+     "pas": 1.24,
+     "lignes": 18,
+     "valign": "haut",
+     "couleur": "noir",
+     "retrait": 44
+    },
+    {
+     "id": "f",
+     "type": "pied",
+     "box": [
+      40,
+      1648,
+      735,
+      52
+     ],
+     "taille": 47,
+     "espace": 0.03,
+     "lignes": 1,
+     "valign": "haut",
+     "align": "droite",
+     "couleur": "encre"
+    }
+   ],
+   "en": {
+    "t": "WHAT ACTUALLY IS THE\n*LOWER THIRD*?",
+    "p": "It runs ~from the nose base to the chin~, and five structures set it.",
+    "l": "1. ^Mandibular body and gonial angle:^ the horizontal bone and its corner. They set your jawline.\n2. ^Masseter and medial pterygoid:^ the chewing muscles that sit on the bone.\n3. ^Mentum (chin):^ how far the chin projects, and how the lip sits above it.\n4. ^Lips, tooth show and philtrum:^ how much teeth and upper lip you show at rest.\n5. ^Submental fat:^ soft tissue that hides all of it.",
+    "f": "SLIDE TO SEE HOW TO FIX IT",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "MI IS VALÓJÁBAN AZ\n*ALSÓ HARMAD*?",
+    "p": "Az alsó harmad ~az orr tövétől az állig tart~. Öt dolog határozza meg.",
+    "l": "1. ^Az állkapocs teste és szöglete:^ a vízszintes csont és a sarka. Ezek adják az állkapocs vonalát.\n2. ^A rágóizmok:^ a csonton ülő izmok, amelyekkel rágsz.\n3. ^Az áll:^ mennyire áll előre, és hogyan ül fölötte az ajak.\n4. ^Ajkak, fogak és ajakbarázda:^ mennyi látszik a fogadból és a felső ajkadból nyugalomban.\n5. ^Az áll alatti zsír:^ a lágy szövet, amely mindezt eltakarja.",
+    "f": "LAPOZZ A MEGOLDÁSÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ŠTA JE ZAPRAVO\n*DONJA TREĆINA*?",
+    "p": "Donja trećina ide ~od osnove nosa do brade~. Određuje je pet struktura.",
+    "l": "1. ^Telo i ugao donje vilice:^ vodoravna kost i njen ugao. Oni daju liniju vilice.\n2. ^Žvačni mišići:^ mišići na kosti kojima žvaćeš.\n3. ^Brada:^ koliko je isturena i kako usna stoji iznad nje.\n4. ^Usne, zubi i filtrum:^ koliko zuba i gornje usne pokazuješ u miru.\n5. ^Mast ispod brade:^ meko tkivo koje sve to krije.",
+    "f": "PREVUCI DA VIDIŠ REŠENJE",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COS'È DAVVERO IL\n*TERZO INFERIORE*?",
+    "p": "Va ~dalla base del naso al mento~, e lo definiscono cinque strutture.",
+    "l": "1. ^Corpo e angolo della mandibola:^ l'osso orizzontale e il suo angolo. Danno la linea della mascella.\n2. ^Massetere e pterigoideo mediale:^ i muscoli della masticazione sull'osso.\n3. ^Mento:^ quanto sporge, e come ci sta sopra il labbro.\n4. ^Labbra, denti e filtro:^ quanto mostri dei denti e del labbro superiore a riposo.\n5. ^Grasso sottomentoniero:^ il tessuto molle che nasconde tutto.",
+    "f": "SCORRI PER LA SOLUZIONE",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "O QUE É DE VERDADE O\n*TERÇO INFERIOR*?",
+    "p": "O terço inferior vai ~do nariz ao queixo~. Cinco estruturas o definem.",
+    "l": "1. ^Corpo e ângulo da mandíbula:^ o osso horizontal e o seu canto. Eles definem a linha do maxilar.\n2. ^Masseter e pterigoide medial:^ os músculos da mastigação sobre o osso.\n3. ^Mento (queixo):^ o quanto ele se projeta, e como o lábio fica acima dele.\n4. ^Lábios, dentes e filtro:^ o quanto dos dentes e do lábio de cima aparece em repouso.\n5. ^Gordura submentoniana:^ o tecido mole que esconde tudo isso.",
+    "f": "ARRASTE PARA VER A SOLUÇÃO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "ALT ÜÇTE BİR\n*TAM OLARAK NEDİR*?",
+    "p": "Alt üçte bir ~burun dibinden çeneye kadar~ uzanır. Onu beş yapı belirler.",
+    "l": "1. ^Alt çene gövdesi ve açısı:^ yatay kemik ve köşesi. Çene hattını bunlar belirler.\n2. ^Çiğneme kasları:^ kemiğin üstünde duran, çiğnediğin kaslar.\n3. ^Çene ucu:^ ne kadar öne çıktığı ve dudağın üstünde nasıl durduğu.\n4. ^Dudaklar, dişler ve filtrum:^ dinlenirken dişlerinin ve üst dudağının ne kadarı görünüyor.\n5. ^Çene altı yağı:^ hepsini gizleyen yumuşak doku.",
+    "f": "ÇÖZÜM İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "WAS IST EIGENTLICH DAS\n*UNTERE DRITTEL*?",
+    "p": "Es reicht ~vom Nasenansatz bis zum Kinn~. Fünf Strukturen bestimmen es.",
+    "l": "1. ^Unterkieferkörper und -winkel:^ der waagrechte Knochen und seine Ecke. Sie bilden deine Kieferlinie.\n2. ^Kaumuskeln:^ die Muskeln auf dem Knochen, mit denen du kaust.\n3. ^Kinn:^ wie weit es vorsteht und wie die Lippe darüber sitzt.\n4. ^Lippen, Zähne und Philtrum:^ wie viel Zähne und Oberlippe du in Ruhe zeigst.\n5. ^Fett unter dem Kinn:^ weiches Gewebe, das alles verdeckt.",
+    "f": "WISCH WEITER ZUR LÖSUNG",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "image": "images/source/7699187002977045793/4.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      206,
+      270,
+      664,
+      114
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      58,
+      424,
+      700,
+      1156
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "e_reste",
+     "type": "efface",
+     "box": [
+      752,
+      1345,
+      28,
+      60
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      279,
+      840,
+      110
+     ],
+     "taille": 137,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      70,
+      431,
+      680,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      70,
+      503,
+      690,
+      235
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 4,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      70,
+      747,
+      680,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      70,
+      818,
+      690,
+      120
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 2,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h3",
+     "type": "sous",
+     "box": [
+      70,
+      948,
+      680,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b3",
+     "type": "corps",
+     "box": [
+      70,
+      1021,
+      690,
+      178
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 3,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h4",
+     "type": "sous",
+     "box": [
+      70,
+      1215,
+      680,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b4",
+     "type": "corps",
+     "box": [
+      70,
+      1288,
+      690,
+      290
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "HOW TO *FIX* IT",
+    "h1": "01 / *Hard chewing*",
+    "b1": "15-20 minutes a day of mastic gum or tough food, chewing on both sides equally. Stop at any jaw click or pain.",
+    "h2": "02 / *Incisor chewing*",
+    "b2": "Tear tough food (jerky, steak, crusty bread) with the front teeth.",
+    "h3": "03 / *Tongue posture*",
+    "b3": "Rest the whole tongue on the roof of your mouth, gently, without forcing it.",
+    "h4": "04 / *Lips & teeth*",
+    "b4": "Seal the lips without strain. Exfoliate weekly and use SPF balm. Keep the front teeth clean. Groom the area above the lip.",
+    "btn": "SLIDE FOR YOUR PLATE",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "ÍGY *JAVÍTSD*",
+    "h1": "01 / *Kemény rágás*",
+    "b1": "Napi 15-20 perc rágógumi vagy rágós étel, mindkét oldalon egyformán. Állj le, ha kattan vagy fáj az állkapcsod.",
+    "h2": "02 / *Harapás elöl*",
+    "b2": "Rágós ételt (szárított hús, steak, kenyérhéj) az első fogaiddal tépj.",
+    "h3": "03 / *Nyelvtartás*",
+    "b3": "A teljes nyelved finoman pihenjen a szájpadlásodon, erőltetés nélkül.",
+    "h4": "04 / *Ajkak és fogak*",
+    "b4": "Zárd az ajkad erőlködés nélkül. Hetente radírozz, és használj fényvédős ajakbalzsamot. Tartsd tisztán az első fogaidat. Ápold az ajkad fölötti részt.",
+    "btn": "LAPOZZ A TÁNYÉRODÉRT",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "KAKO DA JE *SREDIŠ*",
+    "h1": "01 / *Tvrdo žvakanje*",
+    "b1": "15-20 minuta dnevno žvake od mastike ili žilave hrane, podjednako na obe strane. Stani na svaki klik ili bol u vilici.",
+    "h2": "02 / *Sekutićima*",
+    "b2": "Kidaj žilavu hranu (suvo meso, stejk, koru hleba) prednjim zubima.",
+    "h3": "03 / *Položaj jezika*",
+    "b3": "Ceo jezik neka nežno leži na nepcu, bez forsiranja.",
+    "h4": "04 / *Usne i zubi*",
+    "b4": "Zatvori usne bez napora. Pilinguj ih jednom nedeljno i koristi balzam sa SPF-om. Drži prednje zube čistim. Neguj deo iznad usne.",
+    "btn": "PREVUCI ZA SVOJ TANJIR",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "COME *SISTEMARLO*",
+    "h1": "01 / *Masticazione dura*",
+    "b1": "15-20 minuti al giorno di gomma al mastice o cibi duri, su entrambi i lati allo stesso modo. Fermati a ogni scatto o dolore alla mascella.",
+    "h2": "02 / *Con gli incisivi*",
+    "b2": "Strappa i cibi duri (carne secca, bistecca, pane) con gli incisivi.",
+    "h3": "03 / *Postura della lingua*",
+    "b3": "Appoggia tutta la lingua sul palato, con delicatezza, senza forzare.",
+    "h4": "04 / *Labbra e denti*",
+    "b4": "Chiudi le labbra senza sforzo. Fai uno scrub ogni settimana e usa un balsamo con SPF. Tieni puliti i denti davanti. Cura la zona sopra il labbro.",
+    "btn": "SCORRI PER IL TUO PIATTO",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "COMO *MELHORAR*",
+    "h1": "01 / *Mastigação firme*",
+    "b1": "15-20 minutos por dia de goma de mastique ou comida dura, dos dois lados por igual. Pare se a mandíbula estalar ou doer.",
+    "h2": "02 / *Com os incisivos*",
+    "b2": "Rasgue comida dura (carne seca, bife, pão) com os dentes da frente.",
+    "h3": "03 / *Postura da língua*",
+    "b3": "Deixe a língua inteira apoiada no céu da boca, de leve, sem forçar.",
+    "h4": "04 / *Lábios e dentes*",
+    "b4": "Feche os lábios sem esforço. Esfolie toda semana e use protetor labial com FPS. Mantenha os dentes da frente limpos. Cuide da área acima do lábio.",
+    "btn": "ARRASTE PARA O SEU PRATO",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "NASIL *DÜZELTİLİR*",
+    "h1": "01 / *Sert çiğneme*",
+    "b1": "Günde 15-20 dakika damla sakızı ya da sert yiyecek, iki tarafta eşit. Çenende tık sesi ya da ağrı olursa dur.",
+    "h2": "02 / *Ön dişlerle*",
+    "b2": "Sert yiyecekleri (kuru et, biftek, ekmek kabuğu) ön dişlerinle kopar.",
+    "h3": "03 / *Dil duruşu*",
+    "b3": "Dilinin tamamı damağında hafifçe dursun, zorlamadan.",
+    "h4": "04 / *Dudaklar ve dişler*",
+    "b4": "Dudaklarını zorlamadan kapat. Haftada bir peeling yap ve SPF'li dudak balmı kullan. Ön dişlerini temiz tut. Dudağının üstünü bakımlı tut.",
+    "btn": "TABAĞIN İÇİN KAYDIR",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "SO *VERBESSERST* DU ES",
+    "h1": "01 / *Festes Kauen*",
+    "b1": "15-20 Minuten am Tag Mastix-Kaugummi oder festes Essen, beidseitig gleich. Hör bei Knacken oder Schmerz im Kiefer auf.",
+    "h2": "02 / *Schneidezähne*",
+    "b2": "Reiß Festes (Trockenfleisch, Steak, Brot) mit den Vorderzähnen ab.",
+    "h3": "03 / *Zungenhaltung*",
+    "b3": "Lass die ganze Zunge sanft am Gaumen liegen, ohne Druck.",
+    "h4": "04 / *Lippen und Zähne*",
+    "b4": "Schließ die Lippen locker. Peele sie wöchentlich und nutze Lippenbalsam mit LSF. Halte die Vorderzähne sauber. Pflege die Partie über der Lippe.",
+    "btn": "WISCH WEITER ZU DEINEM TELLER",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  },
+  {
+   "ajoutee": true,
+   "fond": "images/source/7699187002977045793/papier.jpg",
+   "zones": [
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      120,
+      279,
+      840,
+      110
+     ],
+     "taille": 137,
+     "espace": 0.035,
+     "lignes": 1,
+     "valign": "haut",
+     "accent": "rouge"
+    },
+    {
+     "id": "h1",
+     "type": "sous",
+     "box": [
+      70,
+      431,
+      580,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b1",
+     "type": "corps",
+     "box": [
+      70,
+      503,
+      560,
+      280
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 5,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "h2",
+     "type": "sous",
+     "box": [
+      70,
+      760,
+      580,
+      66
+     ],
+     "taille": 49,
+     "espace": 0,
+     "pas": 1.2,
+     "lignes": 1,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "gauche",
+     "valign": "haut",
+     "remplir": true
+    },
+    {
+     "id": "b2",
+     "type": "corps",
+     "box": [
+      70,
+      832,
+      560,
+      460
+     ],
+     "taille": 43.5,
+     "pas": 1.3,
+     "lignes": 8,
+     "valign": "haut",
+     "couleur": "noir"
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      650,
+      470,
+      410,
+      1040
+     ],
+     "rotation": -3
+    },
+    {
+     "id": "pbtn",
+     "type": "piece",
+     "box": [
+      243,
+      1590,
+      594,
+      109
+     ],
+     "de": "images/source/7699187002977045793/4.jpg"
+    },
+    {
+     "id": "e_btn",
+     "type": "efface",
+     "box": [
+      243,
+      1590,
+      594,
+      108
+     ],
+     "efface": "rangs"
+    },
+    {
+     "id": "btn",
+     "type": "sous",
+     "box": [
+      252,
+      1595,
+      576,
+      98
+     ],
+     "taille": 42,
+     "espace": 0.03,
+     "pas": 1.25,
+     "lignes": 2,
+     "couleur": "blanc",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "centre",
+     "remplir": false,
+     "souligne": true
+    }
+   ],
+   "en": {
+    "t": "YOUR *PLATE*",
+    "h1": "01 / *A small deficit*",
+    "b1": "Lose fat slowly: you keep your muscle and the jawline shows",
+    "h2": "02 / *Know your plate*",
+    "b2": "I snap my meals in the Calyra app: it estimates the calories, protein, carbs and fat from the photo",
+    "btn": "SAVE THIS AND START TODAY",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "A *TÁNYÉROD*",
+    "h1": "01 / *Kis deficit*",
+    "b1": "Fogyj lassan: megtartod az izmot, és kirajzolódik az állkapcsod",
+    "h2": "02 / *Tudd, mit eszel*",
+    "b2": "Lefotózom az ételeimet a Calyra alkalmazásban: a fotóból megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt",
+    "btn": "MENTSD EL, ÉS KEZDD EL MA",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "TVOJ *TANJIR*",
+    "h1": "01 / *Mali deficit*",
+    "b1": "Mršavi polako: čuvaš mišiće, a linija vilice se vidi",
+    "h2": "02 / *Znaj šta jedeš*",
+    "b2": "Slikam obroke u aplikaciji Calyra: sa fotografije procenjuje kalorije, proteine, ugljene hidrate i masti",
+    "btn": "SAČUVAJ I POČNI DANAS",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "IL TUO *PIATTO*",
+    "h1": "01 / *Un piccolo deficit*",
+    "b1": "Dimagrisci piano: tieni il muscolo e la mascella si vede",
+    "h2": "02 / *Sappi cosa mangi*",
+    "b2": "Fotografo i miei pasti con l'app Calyra: dalla foto stima calorie, proteine, carboidrati e grassi",
+    "btn": "SALVALO E INIZIA OGGI",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "SEU *PRATO*",
+    "h1": "01 / *Déficit pequeno*",
+    "b1": "Emagreça devagar: você mantém o músculo e a mandíbula aparece",
+    "h2": "02 / *Saiba o que come*",
+    "b2": "Fotografo minhas refeições no app Calyra: pela foto, ele estima as calorias, proteínas, carboidratos e gorduras",
+    "btn": "SALVE E COMECE HOJE",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "t": "*TABAĞIN*",
+    "h1": "01 / *Küçük bir açık*",
+    "b1": "Yavaş zayıfla: kasını korursun ve çene hattın ortaya çıkar",
+    "h2": "02 / *Tabağını bil*",
+    "b2": "Öğünlerimi Calyra uygulamasıyla fotoğraflıyorum: fotoğraftan kaloriyi, proteini, karbonhidratı ve yağı tahmin ediyor",
+    "btn": "KAYDET VE BUGÜN BAŞLA",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   },
+   "de": {
+    "t": "DEIN *TELLER*",
+    "h1": "01 / *Ein kleines Defizit*",
+    "b1": "Nimm langsam ab: Du behältst deine Muskeln und die Kieferlinie zeigt sich",
+    "h2": "02 / *Kenn deinen Teller*",
+    "b2": "Ich fotografiere meine Mahlzeiten mit der Calyra-App: Sie schätzt anhand des Fotos Kalorien, Protein, Kohlenhydrate und Fett",
+    "btn": "SPEICHERN UND HEUTE STARTEN",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER",
+    "carte": {
+     "mois": "Februar 2026",
+     "jours": [
+      "MO",
+      "DI",
+      "MI",
+      "DO",
+      "FR",
+      "SA",
+      "SO"
+     ],
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate",
+     "micronutriments": "Mikronährstoffe",
+     "voir_tout": "Alle",
+     "calcium": "Calcium"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699187002977045793/5.jpg",
+   "zones": [
+    {
+     "id": "e0",
+     "type": "efface",
+     "box": [
+      88,
+      158,
+      232,
+      72
+     ]
+    },
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      676,
+      158,
+      292,
+      40
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      118,
+      310,
+      844,
+      750
+     ]
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      146,
+      1134,
+      768,
+      200
+     ]
+    },
+    {
+     "id": "e4",
+     "type": "efface",
+     "box": [
+      128,
+      1416,
+      822,
+      254
+     ]
+    },
+    {
+     "id": "e5",
+     "type": "efface",
+     "box": [
+      376,
+      1704,
+      330,
+      46
+     ]
+    },
+    {
+     "id": "hl",
+     "type": "entete",
+     "box": [
+      96,
+      167,
+      240,
+      58
+     ],
+     "align": "gauche",
+     "valign": "haut"
+    },
+    {
+     "id": "hr",
+     "type": "entete",
+     "box": [
+      560,
+      167,
+      400,
+      30
+     ],
+     "align": "droite",
+     "valign": "haut",
+     "lignes": 1
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      320,
+      880,
+      740
+     ],
+     "taille": 134,
+     "espace": 0.01,
+     "pas": 1.187,
+     "lignes": 5,
+     "valign": "haut"
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      140,
+      1143,
+      800,
+      200
+     ],
+     "taille": 40,
+     "espace": 0.08,
+     "pas": 1.75,
+     "lignes": 3,
+     "couleur": "rouge",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    },
+    {
+     "id": "fo",
+     "type": "sous",
+     "box": [
+      100,
+      1425,
+      880,
+      260
+     ],
+     "taille": 56,
+     "espace": 0.07,
+     "pas": 1.7,
+     "lignes": 3,
+     "couleur": "noir",
+     "accent": "rouge",
+     "align": "centre",
+     "valign": "haut",
+     "remplir": false
+    }
+   ],
+   "en": {
+    "t": "BUT REMEMBER:\nYOUR LOWER THIRD\nWILL NEVER\nIMPROVE IF IT'S\nHIDDEN BEHIND FAT",
+    "r": "(COMMENT IF YOU THINK YOUR LOWER THIRD IS LACKING BEHIND)",
+    "fo": "FOLLOW\n*FOR MORE*",
+    "hl": "IMPROVE ALL ASPECTS",
+    "hr": "MEN'S GUIDE"
+   },
+   "hu": {
+    "t": "DE NE FELEDD:\nAZ ALSÓ HARMAD\nSOSEM LESZ JOBB,\nHA ZSÍR\nTAKARJA EL",
+    "r": "(ÍRD MEG, HA SZERINTED LEMARAD AZ ALSÓ HARMADOD)",
+    "fo": "KÖVESS\n*TÖBBÉRT*",
+    "hl": "FEJLESZD MAGAD MINDENBEN",
+    "hr": "FÉRFI ÚTMUTATÓ"
+   },
+   "sr": {
+    "t": "ALI ZAPAMTI:\nDONJA TREĆINA\nSE NIKAD NEĆE\nPOPRAVITI AKO\nJE KRIJE MAST",
+    "r": "(NAPIŠI AKO MISLIŠ DA TI DONJA TREĆINA ZAOSTAJE)",
+    "fo": "ZAPRATI\n*ZA JOŠ*",
+    "hl": "UNAPREDI SVAKI ASPEKT",
+    "hr": "VODIČ ZA MUŠKARCE"
+   },
+   "it": {
+    "t": "MA RICORDA:\nIL TERZO INFERIORE\nNON MIGLIORERÀ\nMAI SE È NASCOSTO\nDAL GRASSO",
+    "r": "(COMMENTA SE PENSI CHE IL TUO TERZO INFERIORE SIA INDIETRO)",
+    "fo": "SEGUI\n*PER ALTRO*",
+    "hl": "MIGLIORA OGNI ASPETTO",
+    "hr": "GUIDA PER UOMINI"
+   },
+   "pt-BR": {
+    "t": "MAS LEMBRE:\nO SEU TERÇO\nINFERIOR NUNCA\nVAI MELHORAR SE\nA GORDURA O ESCONDE",
+    "r": "(COMENTE SE ACHA QUE O SEU TERÇO INFERIOR ESTÁ FICANDO PARA TRÁS)",
+    "fo": "SIGA\n*PARA MAIS*",
+    "hl": "MELHORE TODOS OS ASPECTOS",
+    "hr": "GUIA MASCULINO"
+   },
+   "tr": {
+    "t": "AMA UNUTMA:\nALT ÜÇTE BİR\nYAĞIN ARKASINDA\nSAKLIYSA ASLA\nDAHA İYİ OLMAZ",
+    "r": "(ALT ÜÇTE BİRİNİN GERİDE KALDIĞINI DÜŞÜNÜYORSAN YORUM YAP)",
+    "fo": "DAHA FAZLASI İÇİN\n*TAKİP ET*",
+    "hl": "HER YÖNÜNÜ GELİŞTİR",
+    "hr": "ERKEK REHBERİ"
+   },
+   "de": {
+    "t": "ABER DENK DRAN:\nDEIN UNTERES DRITTEL\nWIRD NIE BESSER,\nWENN ES HINTER\nFETT VERSTECKT IST",
+    "r": "(KOMMENTIERE, WENN DU FINDEST, DASS DEIN UNTERES DRITTEL ZURÜCKBLEIBT)",
+    "fo": "FOLG MIR\n*FÜR MEHR*",
+    "hl": "VERBESSERE JEDEN BEREICH",
+    "hr": "GUIDE FÜR MÄNNER"
+   }
+  }
+ ]
+}

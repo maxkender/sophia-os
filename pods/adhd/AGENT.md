@@ -33,6 +33,17 @@ rejette est validée toute seule 5 h après son dépôt.
   `"type_bleo"` (`"full_test"`, ou `"declinaison"` avec `"parent_contenu_id"`).
   `npm run boite` dit combien de full tests et quelles familles décliner.
   Pas de preuve à joindre.
+- **Tes posts prouvés à refaire passent avant le reste** (règle du 6/12,
+  `pods/ROUTINE.md` §4, « Un remake ») : les posts qui ont marché chez
+  @fraserparkinson0, dans la liste « Posts prouvés à refaire » de
+  `npm run boite` (11 le 8/12). C'est à ça que sert ton compte modèle.
+  Refais chacun en texte, aux règles d'un original (en anglais, en
+  minuscules, la banque du label, aucune appli) : son accroche, sa
+  structure, son nombre de slides, avec tes mots ; un remake est un
+  `"full_test"` avec `"remake_de"` (le lien de son post). Tant qu'il en
+  reste, le guichet refuse les full tests (`remakes_a_faire`). Un post qui
+  ne peut pas se refaire (un avis sur les médicaments, un conseil médical) :
+  passe au suivant et dis-le dans ton compte rendu, Adrien ou Max l'écartent.
 
 ## Les formats qui marchent chez lui (à tourner)
 
@@ -78,7 +89,7 @@ Lance `npm install` une fois par session. Toutes les commandes demandent
 
 | Commande | Effet |
 | --- | --- |
-| `npm run boite` | La journée BLEO : jauge, full tests, familles à décliner. |
+| `npm run boite` | La journée BLEO : posts prouvés à refaire, jauge, full tests, familles à décliner. |
 | `npm run label -- --top 20 --texte` | Les contenus du label classés par r chez nous ; `--slides <id8>` : les slides d'un contenu (media_id, reference_url). |
 | `npm run images [-- --cherche "mots"]` | Planches de la banque propre du label, chaque vignette avec son id. |
 | `npm run top-posts` | Nos posts publiés les plus vus, tels que postés. |
@@ -97,7 +108,9 @@ source des faits, les accroches écartées.
 
 ## L'ordre de travail
 
-1. `npm run boite` : les déclinaisons et les full tests du jour (§4).
+1. `npm run boite` : d'abord les posts prouvés à refaire de @fraserparkinson0,
+   puis les déclinaisons ; les full tests seulement quand il n'y a plus de post
+   à refaire (§4).
 2. Puis ses formats, en alternance (jamais deux fois le même de suite).
 3. `npm run apercu`, relecture, `npm run deposer`.
 4. Compte rendu en 5 lignes, avec l'aperçu.

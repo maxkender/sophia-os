@@ -15,7 +15,9 @@
   "sr": "stvari koje traće tvoje 20-e, rangirano #dvadesete #mentalmaxxing #tierlist #samorazvoj",
   "tr": "20'lerini harcayan şeyler, sıralı #20ler #mentalmaxxing #tierlist #kisiselgelisim",
   "hr": "stvari koje troše tvoje 20-e, rangirano #dvadesete #mentalmaxxing #tierlist #samorazvoj",
-  "de": "dinge, die deine 20er verschwenden, gerankt #20er #mentalmaxxing #tierlist #selbstverbesserung"
+  "de": "dinge, die deine 20er verschwenden, gerankt #20er #mentalmaxxing #tierlist #selbstverbesserung",
+  "bg": "неща, които пропиляват 20-те ти, класирани #20те #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "dingen die je twintiger jaren verspillen, gerankt #twintigers #mentalmaxxing #tierlist #zelfontwikkeling"
  },
  "couverture": {
   "mise": "classique",
@@ -40,7 +42,9 @@
    "sr": "stvari koje",
    "tr": "20'lerini",
    "hr": "stvari koje",
-   "de": "dinge, die"
+   "de": "dinge, die",
+   "bg": "неща, които",
+   "nl": "dingen die je"
   },
   "gros": {
    "en": "waste",
@@ -54,7 +58,9 @@
    "sr": "traće",
    "tr": "çöpe atan",
    "hr": "troše",
-   "de": "verschwenden"
+   "de": "verschwenden",
+   "bg": "пропиляват",
+   "nl": "twintigers"
   },
   "bas": {
    "en": "your 20s",
@@ -68,7 +74,9 @@
    "sr": "tvoje 20-e",
    "tr": "şeyler",
    "hr": "tvoje 20-e",
-   "de": "deine 20er"
+   "de": "deine 20er",
+   "bg": "20-те ти",
+   "nl": "verspillen"
   },
   "edition": {
    "en": "no regrets edition",
@@ -82,7 +90,9 @@
    "sr": "izdanje: bez kajanja",
    "tr": "pişmanlık yok serisi",
    "hr": "izdanje: bez žaljenja",
-   "de": "keine-reue-edition"
+   "de": "keine-reue-edition",
+   "bg": "издание: без съжаления",
+   "nl": "geen spijt editie"
   },
   "par_langue": {
    "fr": {
@@ -216,6 +226,30 @@
      ]
     },
     "mise": "collage"
+   },
+   "bg": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -231,7 +265,9 @@
   "sr": "dokaži da grešim",
   "tr": "aksini kanıtla",
   "hr": "dokaži da griješim",
-  "de": "beweis mir das gegenteil"
+  "de": "beweis mir das gegenteil",
+  "bg": "докажи, че греша",
+  "nl": "bewijs maar dat ik fout zit"
  },
  "pied": {
   "en": "what are you doing with your 20s?",
@@ -245,7 +281,9 @@
   "sr": "šta radiš sa svojim 20-im?",
   "tr": "20'lerinle ne yapıyorsun?",
   "hr": "što radiš sa svojim 20-ima?",
-  "de": "was machst du mit deinen 20ern?"
+  "de": "was machst du mit deinen 20ern?",
+  "bg": "какво правиш с 20-те си?",
+  "nl": "wat doe jij met je twintigers?"
  },
  "rangs": [
   {
@@ -264,7 +302,9 @@
     "sr": "najbolja investicija",
     "tr": "en iyi yatırım",
     "hr": "najbolja investicija",
-    "de": "beste investition"
+    "de": "beste investition",
+    "bg": "най-добра инвестиция",
+    "nl": "beste investering"
    },
    "cases": [
     {
@@ -287,7 +327,9 @@
       "sr": "učenje|veštine",
       "tr": "bir beceri|öğrenmek",
       "hr": "učenje|vještine",
-      "de": "einen skill|lernen"
+      "de": "einen skill|lernen",
+      "bg": "да учиш|умение",
+      "nl": "een skill|leren"
      }
     },
     {
@@ -313,7 +355,9 @@
       "sr": "road trip",
       "tr": "yol tripi",
       "hr": "road trip",
-      "de": "roadtrip"
+      "de": "roadtrip",
+      "bg": "пътешествие",
+      "nl": "roadtrip"
      }
     },
     {
@@ -336,7 +380,9 @@
       "sr": "teretana",
       "tr": "ağırlık",
       "hr": "teretana",
-      "de": "pumpen"
+      "de": "pumpen",
+      "bg": "тежести",
+      "nl": "krachttraining"
      }
     }
    ]
@@ -357,7 +403,9 @@
     "sr": "pametno",
     "tr": "akıllıca",
     "hr": "pametno",
-    "de": "smart"
+    "de": "smart",
+    "bg": "умно",
+    "nl": "slim"
    },
    "cases": [
     {
@@ -380,7 +428,9 @@
       "sr": "čitanje",
       "tr": "okumak",
       "hr": "čitanje",
-      "de": "lesen"
+      "de": "lesen",
+      "bg": "четене",
+      "nl": "lezen"
      }
     },
     {
@@ -403,7 +453,9 @@
       "sr": "kuvanje",
       "tr": "yemek yapmak",
       "hr": "kuhanje",
-      "de": "kochen"
+      "de": "kochen",
+      "bg": "готвене",
+      "nl": "koken"
      }
     },
     {
@@ -426,7 +478,9 @@
       "sr": "planinarenje",
       "tr": "doğa yürüyüşü",
       "hr": "planinarenje",
-      "de": "wandern"
+      "de": "wandern",
+      "bg": "преходи",
+      "nl": "hiken"
      }
     },
     {
@@ -449,7 +503,9 @@
       "sr": "držanje|reči",
       "tr": "sözünü|tutmak",
       "hr": "držanje|riječi",
-      "de": "sein wort|halten"
+      "de": "sein wort|halten",
+      "bg": "да държиш|на думата си",
+      "nl": "je woord|houden"
      }
     }
    ]
@@ -470,7 +526,9 @@
     "sr": "okej",
     "tr": "idare eder",
     "hr": "okej",
-    "de": "okay"
+    "de": "okay",
+    "bg": "окей",
+    "nl": "prima"
    },
    "cases": [
     {
@@ -493,7 +551,9 @@
       "sr": "šah",
       "tr": "satranç",
       "hr": "šah",
-      "de": "schach"
+      "de": "schach",
+      "bg": "шах",
+      "nl": "schaken"
      }
     },
     {
@@ -516,7 +576,9 @@
       "sr": "sklapanje pc-ja",
       "tr": "pc toplamak",
       "hr": "sklapanje pc-ja",
-      "de": "pc bauen"
+      "de": "pc bauen",
+      "bg": "сглобяване на pc",
+      "nl": "pc bouwen"
      }
     },
     {
@@ -539,7 +601,9 @@
       "sr": "podkast",
       "tr": "bir podcast",
       "hr": "podcast",
-      "de": "ein podcast"
+      "de": "ein podcast",
+      "bg": "подкаст",
+      "nl": "een podcast"
      }
     },
     {
@@ -562,7 +626,9 @@
       "sr": "joga",
       "tr": "yoga",
       "hr": "joga",
-      "de": "yoga"
+      "de": "yoga",
+      "bg": "йога",
+      "nl": "yoga"
      }
     }
    ]
@@ -583,7 +649,9 @@
     "sr": "meh",
     "tr": "meh",
     "hr": "meh",
-    "de": "meh"
+    "de": "meh",
+    "bg": "мда",
+    "nl": "meh"
    },
    "cases": [
     {
@@ -606,7 +674,9 @@
       "sr": "serija",
       "tr": "bir dizi",
       "hr": "serija",
-      "de": "eine serie"
+      "de": "eine serie",
+      "bg": "сериал",
+      "nl": "een serie"
      }
     },
     {
@@ -629,7 +699,9 @@
       "sr": "kafa",
       "tr": "kahve",
       "hr": "kava",
-      "de": "kaffee"
+      "de": "kaffee",
+      "bg": "кафе",
+      "nl": "koffie"
      }
     },
     {
@@ -652,7 +724,9 @@
       "sr": "nova garderoba",
       "tr": "yeni kombin",
       "hr": "nova odjeća",
-      "de": "neues outfit"
+      "de": "neues outfit",
+      "bg": "нов тоалет",
+      "nl": "nieuwe outfit"
      }
     },
     {
@@ -675,7 +749,9 @@
       "sr": "prodavnica ploča",
       "tr": "plakçı",
       "hr": "trgovina ploča",
-      "de": "plattenladen"
+      "de": "plattenladen",
+      "bg": "магазин за плочи",
+      "nl": "platenzaak"
      }
     }
    ]
@@ -696,7 +772,9 @@
     "sr": "bačeno vreme",
     "tr": "boşa zaman",
     "hr": "bačeno vrijeme",
-    "de": "verschwendete zeit"
+    "de": "verschwendete zeit",
+    "bg": "загубено време",
+    "nl": "verspilde tijd"
    },
    "cases": [
     {
@@ -719,7 +797,9 @@
       "sr": "gejming|ceo dan",
       "tr": "bütün gün|oyun",
       "hr": "gaming|cijeli dan",
-      "de": "zocken|den ganzen tag"
+      "de": "zocken|den ganzen tag",
+      "bg": "игри|цял ден",
+      "nl": "de hele dag|gamen"
      }
     },
     {
@@ -742,7 +822,9 @@
       "sr": "provera lajkova",
       "tr": "beğeni kontrolü",
       "hr": "provjera lajkova",
-      "de": "likes checken"
+      "de": "likes checken",
+      "bg": "проверка на лайкове",
+      "nl": "likes checken"
      }
     },
     {
@@ -765,7 +847,9 @@
       "sr": "spavanje do podne",
       "tr": "öğlene kadar uyku",
       "hr": "spavanje do podne",
-      "de": "ausschlafen"
+      "de": "ausschlafen",
+      "bg": "излежаване",
+      "nl": "uitslapen"
      }
     },
     {
@@ -788,7 +872,9 @@
       "sr": "youtube|maraton",
       "tr": "youtube|maratonu",
       "hr": "youtube|maraton",
-      "de": "youtube-|marathon"
+      "de": "youtube-|marathon",
+      "bg": "youtube|маратон",
+      "nl": "youtube-|marathon"
      }
     }
    ]
@@ -810,7 +896,9 @@
    "sr": "bačena decenija",
    "tr": "kayıp on yıl",
    "hr": "bačeno desetljeće",
-   "de": "verlorenes jahrzehnt"
+   "de": "verlorenes jahrzehnt",
+   "bg": "пропиляно десетилетие",
+   "nl": "verspild decennium"
   },
   "cases": [
    {
@@ -833,7 +921,9 @@
      "sr": "doomscrolling",
      "tr": "doomscrolling",
      "hr": "doomscrolling",
-     "de": "doomscrolling"
+     "de": "doomscrolling",
+     "bg": "думскролинг",
+     "nl": "doomscrollen"
     }
    },
    {
@@ -856,7 +946,9 @@
      "sr": "aplikacije za klađenje",
      "tr": "bahis uygulamaları",
      "hr": "kladionice",
-     "de": "wett-apps"
+     "de": "wett-apps",
+     "bg": "апове за залози",
+     "nl": "gok-apps"
     }
    },
    {
@@ -879,7 +971,9 @@
      "sr": "beskrajni rilsi",
      "tr": "bitmeyen reels",
      "hr": "beskrajni reelsi",
-     "de": "endlose reels"
+     "de": "endlose reels",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels"
     }
    },
    {
@@ -902,7 +996,9 @@
      "sr": "tvoj izbor|(komentar)",
      "tr": "senin seçimin|(yorum yap)",
      "hr": "tvoj izbor|(komentar)",
-     "de": "deine option|(kommentar)"
+     "de": "deine option|(kommentar)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

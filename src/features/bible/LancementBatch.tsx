@@ -78,7 +78,7 @@ function Contenu({ prets, regles, onFermer, onFini, onVoir }: {
           })}
         </ul>
         {partis > 0 && <p className="text-xs text-stone-500">Les sources passent une par une. Elles sont dans l'onglet « En import », puis avancent toutes seules.</p>}
-        {modeles > 0 && <p className="text-xs text-stone-500">Un compte modèle n'importe rien : son podz refait ses posts qui ont marché. Ses posts entrent dans la liste du podz au prochain relevé (lundi et jeudi).</p>}
+        {modeles > 0 && <p className="text-xs text-stone-500">Un compte modèle n'importe rien : son podz refait ses posts qui ont marché. Ses posts entrent dans la liste du podz dans quelques minutes (relevé lancé à l'ajout).</p>}
         <div className="flex justify-end gap-2">
           <Button variant="outline" onClick={onFermer}>Fermer</Button>
           {partis > 0 && <Button onClick={onVoir}>Voir « En import »</Button>}

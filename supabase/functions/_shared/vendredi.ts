@@ -16,6 +16,10 @@
  *      → « pas sûr » (jamais un Kill sur la seule absence de liens).
  *   f. Jamais « kill & don't pay » avec une demande support ouverte ou une absence excusée ; jamais de Kill pour un
  *      posteur Upwork sans contrat relié.
+ *   g. Pas rentable (Max, 08/12) : un compte de 3 semaines ou plus qui, sur 28 jours, rapporte moins que ce qu'il
+ *      coûte (vues par semaine × revenu pour 1 000 vues de sa langue, contre le tarif de sa zone) et n'a fait aucun
+ *      post au-dessus du seuil viral de son pays : compte jamais recréé → Recréer ; compte déjà né d'une recréation
+ *      → Kill & pay (une recréation par compte : chaque compte d'un double a la sienne). Proposé, jamais exécuté sans la décision de Max. Un vrai shadowban reste au a (kill direct).
  */
 
 export type Decision = "kill_pay" | "kill_np" | "recreate" | "keep";
@@ -27,6 +31,7 @@ export type Categorie =
   | "regle_ckd"
   | "absence"
   | "inactif"
+  | "rentabilite"
   | "ok";
 
 export interface PostReleve {
@@ -59,6 +64,8 @@ export interface EntreeVendredi {
   semaines_postees: number;
   semaines_payees: number;
   recreations: number;
+  /** 08/12 (Max, « pareil pour les doubles ») : ce compte est-il lui-même un compte recréé ? Absent : ancien cache. */
+  compte_recree?: boolean | null;
   contestations: number;
   contestations_ouvertes: number;
   support_ouvert: boolean;
@@ -67,6 +74,16 @@ export interface EntreeVendredi {
   jours_credites: number;
   autres_comptes: number;
   regle_ckd: { regle: string; action: string } | null;
+  /** 08/12 (1010) : de quoi juger la rentabilité. Absents des anciens caches : la règle ne s'applique pas. */
+  application_id?: string | null;
+  /** Début du compte (premiers posts, sinon démarrage). */
+  debut?: string | null;
+  /** Tarif de la zone du pays, en $ par semaine. */
+  tarif?: number | null;
+  /** Seuil viral du pays (comment_master_pays). */
+  seuil_viral?: number | null;
+  /** 1011 : les posts avec lien des 28 jours qui finissent le mercredi : vues (au dernier relevé), nombre, meilleur. */
+  metriques?: { vues: number; posts: number; max: number | null } | null;
 }
 
 /** Le relevé Apify du profil TikTok, pour un zéro post. */
@@ -98,6 +115,96 @@ export const SEUILS_DEFAUT: Seuils = {
   shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5,
   moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6,
 };
+
+/**
+ * 08/12 (Max) : « en fonction des comptes […] trouve un système cohérent pour économiser de l'argent, avec le RPM […]
+ * calcule ça par pays et fais une règle en fonction ». Réglage `vendredi_rentabilite` (1010) : le revenu pour 1 000 vues
+ * de chaque langue (RevenueCat ÷ vues de nos comptes, plafonné à 6 $), pour l'application concernée.
+ */
+export interface Rentabilite {
+  actif: boolean;
+  application_id: string | null;
+  rpm: Record<string, number>;
+  rpm_defaut: number;
+  /** Part du seuil de rentabilité sous laquelle le compte est proposé (1 = sous le seuil). */
+  part: number;
+  age_min_jours: number;
+  /** Posts avec lien minimum sur les 28 jours pour juger (sinon : pas assez de liens, d'autres règles s'en chargent). */
+  posts_min: number;
+  seuil_viral_defaut: number;
+}
+
+export const RENTABILITE_DEFAUT: Rentabilite = {
+  actif: false, application_id: null, rpm: {}, rpm_defaut: 0.96, part: 1, age_min_jours: 21, posts_min: 8, seuil_viral_defaut: 5000,
+};
+
+export function lireRentabilite(v: unknown): Rentabilite {
+  const o = (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
+  const pos = (k: keyof Rentabilite) => {
+    const x = Number(o[k]);
+    return Number.isFinite(x) && x > 0 ? x : (RENTABILITE_DEFAUT[k] as number);
+  };
+  const rpm: Record<string, number> = {};
+  if (o.rpm && typeof o.rpm === "object") {
+    for (const [k, x] of Object.entries(o.rpm as Record<string, unknown>)) {
+      const n = Number(x);
+      if (Number.isFinite(n) && n > 0) rpm[k] = n;
+    }
+  }
+  return {
+    actif: o.actif === true,
+    application_id: typeof o.application_id === "string" ? o.application_id : null,
+    rpm,
+    rpm_defaut: pos("rpm_defaut"),
+    part: pos("part"),
+    age_min_jours: pos("age_min_jours"),
+    posts_min: pos("posts_min"),
+    seuil_viral_defaut: pos("seuil_viral_defaut"),
+  };
+}
+
+const fmt = (n: number) => Math.round(n).toLocaleString("fr-FR").replace(/\u202f|\u00a0/g, " ");
+
+/**
+ * La raison du kill pour rentabilité, ou null si le compte se paie, est trop jeune, a fait un viral, ou si un chiffre
+ * manque (jamais de kill sur une donnée absente).
+ */
+/**
+ * 08/12 (Max, « pareil pour les doubles ») : une recréation par compte, plus une par posteur. Un compte est « déjà
+ * recréé » s'il est lui-même né d'une recréation ; l'autre compte d'un double garde droit à la sienne. Sans le champ
+ * (ancien cache), on garde la règle d'avant : le posteur a déjà eu une recréation.
+ */
+export function dejaRecree(e: Pick<EntreeVendredi, "recreations" | "compte_recree">): boolean {
+  return typeof e.compte_recree === "boolean" ? e.compte_recree : e.recreations > 0;
+}
+
+export function pasRentable(
+  e: Pick<EntreeVendredi, "application_id" | "debut" | "tarif" | "seuil_viral" | "metriques" | "max28" | "langue">,
+  r: Rentabilite,
+  lundi: string,
+): string | null {
+  if (!r.actif || !r.application_id || e.application_id !== r.application_id) return null;
+  const tarif = Number(e.tarif);
+  if (!Number.isFinite(tarif) || tarif <= 0) return null;
+  if (!e.debut) return null;
+  const vendredi = ajouterJours(lundi, 4);
+  const age = (Date.parse(`${vendredi}T12:00:00Z`) - Date.parse(`${e.debut}T12:00:00Z`)) / 86_400_000;
+  if (!Number.isFinite(age) || age < r.age_min_jours) return null;
+  const m = e.metriques;
+  const posts = Number(m?.posts);
+  if (!m || !Number.isFinite(posts) || posts < r.posts_min || !Number.isFinite(Number(m.vues))) return null;
+  const vuesSemaine = Math.max(Number(m.vues), 0) / 4;
+  const rpm = r.rpm[e.langue ?? ""] ?? r.rpm_defaut;
+  const seuil = (tarif * 1000) / rpm;
+  if (vuesSemaine >= r.part * seuil) return null;
+  const viral = Number(e.seuil_viral) > 0 ? Number(e.seuil_viral) : r.seuil_viral_defaut;
+  // Un post au seuil viral du pays dans les 28 jours : on garde.
+  const meilleur = Math.max(Number(e.max28 ?? 0), Number(m.max ?? 0));
+  if (meilleur >= viral) return null;
+  return `Pas rentable : ${fmt(vuesSemaine)} vues/sem (${posts} posts sur 4 semaines) pour un seuil de ${fmt(seuil)} ` +
+    `(${Math.round((vuesSemaine / seuil) * 100)} %) ; meilleur post ${fmt(meilleur)}, sous le seuil viral ${fmt(viral)} ; ` +
+    `coût ${tarif} $/sem, ${rpm} $ pour 1 000 vues (${e.langue ?? "?"})`;
+}
 
 export interface Classement {
   categorie: Categorie;
@@ -229,19 +336,28 @@ export function estAmericain(e: Pick<EntreeVendredi, "pays">): boolean {
   return (e.pays ?? "").trim().toUpperCase() === "US";
 }
 
-export function classerCompte(e: EntreeVendredi, apify: PreuveApify | null, o: { lundi: string; seuils?: Seuils }): Classement {
+export interface OptionsClassement {
+  lundi: string;
+  seuils?: Seuils;
+  rentabilite?: Rentabilite;
+}
+
+export function classerCompte(e: EntreeVendredi, apify: PreuveApify | null, o: OptionsClassement): Classement {
   const r = classerSansPays(e, apify, o);
   return estAmericain(e) ? { ...r, drapeaux: [...r.drapeaux, "us"] } : r;
 }
 
-/** Une ligne américaine sans décision de Max n'est jamais exécutée (le compte reste). */
+/** Les drapeaux qui attendent Max : américain (05/12), pas rentable (08/12). */
+export const DRAPEAUX_MAX = ["us", "rentabilite"];
+
+/** Une ligne américaine ou « pas rentable » sans décision de Max n'est jamais exécutée (le compte reste). */
 export function attendMax(l: { drapeaux?: string[] | null; decision_max?: string | null }): boolean {
-  return (l.drapeaux ?? []).includes("us") && !l.decision_max;
+  return (l.drapeaux ?? []).some((d) => DRAPEAUX_MAX.includes(d)) && !l.decision_max;
 }
 
-function classerSansPays(e: EntreeVendredi, apify: PreuveApify | null, o: { lundi: string; seuils?: Seuils }): Classement {
+function classerSansPays(e: EntreeVendredi, apify: PreuveApify | null, o: OptionsClassement): Classement {
   const s = o.seuils ?? SEUILS_DEFAUT;
-  const r = classerBrut(e, apify, o.lundi, s);
+  const r = classerBrut(e, apify, o.lundi, s, o.rentabilite ?? RENTABILITE_DEFAUT);
   // Upwork sans contrat relié : jamais de Kill (Max décide).
   if ((r.decision === "kill_pay" || r.decision === "kill_np") && e.canal === "upwork" && !e.contrat) {
     return { categorie: "pas_sur", decision: "keep", raison: `${r.raison} — mais contrat Upwork non relié`, drapeaux: [...r.drapeaux, "sans_contrat"] };
@@ -249,7 +365,7 @@ function classerSansPays(e: EntreeVendredi, apify: PreuveApify | null, o: { lund
   return r;
 }
 
-function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string, s: Seuils): Classement {
+function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string, s: Seuils, rentab: Rentabilite): Classement {
   const drapeaux: string[] = [];
   if (e.support_ouvert) drapeaux.push("support_ouvert");
   if (e.contestations_ouvertes > 0) drapeaux.push("contestation");
@@ -267,7 +383,7 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
       };
     }
     if (estFidele(e, s) && chuteRecente(e, s.shadowban_vues, lundi)) {
-      if (e.recreations === 0) {
+      if (!dejaRecree(e)) {
         return { categorie: "shadowban", decision: "recreate", raison: `Shadowban récent (4 derniers posts : ${vues} vues) chez un posteur fidèle : nouveau compte`, drapeaux };
       }
       drapeaux.push("deja_recree");
@@ -276,7 +392,7 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
     return {
       categorie: "shadowban",
       decision: k.decision,
-      raison: `Shadowban : 4 derniers posts sous ${s.shadowban_vues} vues (${vues})${e.recreations > 0 ? " · déjà recréé une fois" : ""}`,
+      raison: `Shadowban : 4 derniers posts sous ${s.shadowban_vues} vues (${vues})${dejaRecree(e) ? " · compte déjà recréé une fois" : ""}`,
       drapeaux: [...drapeaux, ...k.drapeaux],
     };
   }
@@ -334,6 +450,15 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
     return { categorie: "regle_ckd", decision: "kill_pay", raison: `Règle du samedi « ${e.regle_ckd.regle} »`, drapeaux };
   }
 
+  // g. Pas rentable (08/12, Max) : « si c'est le premier compte de la personne […] on le recreate ; si c'est le deuxième
+  // compte qui est en dessous du seuil, là on va vraiment le kill ». Jamais exécuté sans Max.
+  const cher = pasRentable(e, rentab, lundi);
+  if (cher) {
+    return !dejaRecree(e)
+      ? { categorie: "rentabilite", decision: "recreate", raison: `${cher} · compte jamais recréé : on le recrée`, drapeaux: [...drapeaux, "rentabilite"] }
+      : { categorie: "rentabilite", decision: "kill_pay", raison: `${cher} · compte déjà recréé une fois : kill`, drapeaux: [...drapeaux, "rentabilite", "deja_recree"] };
+  }
+
   // d. Ventre mou : globalement faible, même avec quelques bons posts. Sans décision de Max, il reste.
   if (e.n28 >= s.ventre_mou_posts_min && e.med28 !== null && e.med_ref && e.med28 < s.ventre_mou_part * e.med_ref) {
     return {
@@ -355,6 +480,7 @@ export function historique(e: EntreeVendredi) {
     semaines_postees: e.semaines_postees,
     semaines_payees: e.semaines_payees,
     recreations: e.recreations,
+    compte_recree: e.compte_recree ?? null,
     contestations: e.contestations,
     contestations_ouvertes: e.contestations_ouvertes,
     support_ouvert: e.support_ouvert,
@@ -449,6 +575,16 @@ export function texteResume(lignes: readonly LigneResume[], lundi: string, lien 
   ];
   if (inactifs) morceaux.push(`Inactifs (arrêtés par les inactifs automatiques) : ${inactifs}`);
   const us = ex.filter((l) => (l.drapeaux ?? []).includes("us"));
+  const cher = ex.filter((l) => (l.drapeaux ?? []).includes("rentabilite") && !(l.drapeaux ?? []).includes("us"));
+  if (cher.length) {
+    const aTrancher = cher.filter((l) => attendMax(l));
+    morceaux.push(
+      `💸 Pas rentables : ${cher.length} (${cher.filter((l) => l.decision_finale === "recreate").length} à recréer, ` +
+        `${cher.filter((l) => l.decision_finale === "kill_pay" || l.decision_finale === "kill_np").length} au kill), ${aTrancher.length} sans ta décision` +
+        (aTrancher.length ? ` (${aTrancher.map((l) => `@${l.handle ?? "?"}`).slice(0, 15).join(", ")}${aTrancher.length > 15 ? ` +${aTrancher.length - 15}` : ""})` : "") +
+        ". Sans décision de ta part, rien n'est exécuté pour eux.",
+    );
+  }
   if (us.length) {
     const aTrancher = us.filter((l) => attendMax(l));
     const proposes = aTrancher.filter((l) => l.decision_finale !== "keep");

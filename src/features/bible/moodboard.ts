@@ -13,6 +13,7 @@
 import { CATALOGUE_APPLICATIONS } from "@/features/moteur/catalogueApplications";
 import { supabase } from "@/lib/supabase/client";
 
+import type { FicheStyle } from "./ficheStyle";
 import { handleDe } from "./parse";
 
 /** L'étape enregistrée sur le compte. « importe » est posée par le lancement ; l'onglet, lui, vient de la source. */
@@ -133,6 +134,8 @@ export interface CompteBible {
   meilleur_post_vues: number | null;
   abonnes: number | null;
   ajoute_at: string;
+  /** 08/12 (veille 0b) : sa fiche de style (grille visuelle), null tant qu'elle n'est pas relevée. */
+  style_profile?: FicheStyle | null;
 }
 
 export interface CarteLabel {
@@ -171,7 +174,7 @@ export interface CarteLabel {
 export const blocsVersesDans = (carte: CarteLabel, cartes: CarteLabel[]): CarteLabel[] =>
   cartes.filter((c) => c.rattachement?.fusion && c.rattachement.vers === carte.id && c.rattachement.comptes.length > 0);
 
-const COLONNES = "id, handle, etape, label_propose_id, autres_cartes, note_import, remarque, supprime_at, langue, posts, miniatures_statut, miniatures_erreur, vues_mediane, meilleur_post_vues, abonnes, ajoute_at";
+const COLONNES = "id, handle, etape, label_propose_id, autres_cartes, note_import, remarque, supprime_at, langue, posts, miniatures_statut, miniatures_erreur, vues_mediane, meilleur_post_vues, abonnes, ajoute_at, style_profile";
 const COLONNES_CARTE = "id, nom, titre, section, badge, description_da, label_id, ordre, statut, a_podzer, podz_valide_at, genre";
 
 /** Le genre des comptes d'un label. */
@@ -431,25 +434,27 @@ export async function supprimerDefinitivement(id: string | string[]): Promise<vo
  */
 export async function ajouterComptes(
   handles: string[], carte: CarteLabel | null, sections: Section[],
-  opts: { remarques?: Record<string, string> } = {},
+  opts: { remarques?: Record<string, string>; note?: string } = {},
 ): Promise<{ crees: string[]; deja: string[]; ids: string[]; dejaImportes?: string[]; sortisCorbeille?: string[] }> {
   const apps = sections.length ? appsDe(sections) : null;
   const lien = carte ? { label_propose_id: carte.id, label_id: carte.label_id } : {};
   const remarque = (h: string) => opts.remarques?.[h]?.trim() || null;
+  // 08/12 : la consigne de tout l'import va dans la note d'import de chaque compte (celle du compte, dans sa remarque).
+  const note = opts.note?.trim() ? { note_import: opts.note.trim() } : {};
   const { data: existants, error: e1 } = await supabase.from("bible_comptes").select("id, handle, compte_reference_id, supprime_at").in("handle", handles);
   if (e1) throw new Error(e1.message);
   const deja = (existants ?? []) as { id: string; handle: string; compte_reference_id: string | null; supprime_at: string | null }[];
   const nouveaux = handles.filter((h) => !deja.some((d) => d.handle === h));
   const ids: string[] = deja.map((d) => d.id);
   for (const d of deja) {
-    const maj = { supprime_at: null, ...lien, ...(apps ?? {}), ...(remarque(d.handle) ? { remarque: remarque(d.handle) } : {}) };
+    const maj = { supprime_at: null, ...lien, ...(apps ?? {}), ...note, ...(remarque(d.handle) ? { remarque: remarque(d.handle) } : {}) };
     const { error } = await supabase.from("bible_comptes").update(maj).eq("id", d.id);
     if (error) throw new Error(error.message);
   }
   if (nouveaux.length) {
     const { data, error } = await supabase.from("bible_comptes").insert(nouveaux.map((h) => ({
       handle: h, profil_url: `https://www.tiktok.com/@${h}`, statut: "a_trier", etape: "a_importer", miniatures_statut: "a_faire",
-      remarque: remarque(h), ...lien, ...(apps ?? { application_ids: [], apps_attente: [] }),
+      remarque: remarque(h), ...note, ...lien, ...(apps ?? { application_ids: [], apps_attente: [] }),
     }))).select("id");
     if (error) throw new Error(error.message);
     ids.push(...((data ?? []) as { id: string }[]).map((r) => r.id));

@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du podz 24 — Originaux @thebiomechanic (Calyra, avant : Atala)
 
 Tu es l'agent du podz « Originaux @thebiomechanic » (Calyra depuis le 01/12, Atala avant). Tu travailles

@@ -1,0 +1,217 @@
+{
+ "id": "dr-103",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7694034602935012628",
+  "vues": 1200000,
+  "publie_le": "2026-10-07",
+  "accroche": "8 coding projects that are genuinely f*cking difficult"
+ },
+ "titre": {
+  "en": "5 math problems that took centuries to solve",
+  "tr": "çözülmesi yüzyıllar süren 5 matematik problemi",
+  "it": "5 problemi di matematica risolti dopo secoli",
+  "de": "5 matheprobleme, für die man jahrhunderte gebraucht hat"
+ },
+ "legendes": {
+  "en": "#math #niche #smarttok #lockedin",
+  "tr": "#matematik #bilim #bilgi #öğrenmek",
+  "it": "#matematica #scienza #curiosità #imparare",
+  "de": "#mathe #wissenschaft #wissen #lernen"
+ },
+ "musique": {
+  "titre": "three tabs by chromas - thisischromas",
+  "url": "https://www.tiktok.com/music/original-sound-7370815708128496416"
+ },
+ "notes": "Déclinaison G2 de dr-025 (« 5 math problems that are genuinely f*cking difficult », tr 34 k, r 10,5) : même promesse (des problèmes de maths très durs), accroche reformulée, problèmes résolus cette fois (dr-085 a fait les non résolus). Images Seedream. Sophia en 3e item (téléphone « cours »), cta A. Faits : Lindemann 1882, quatre couleurs 1852-1976 (Appel et Haken), Kepler 1611, Hales 1998, Flyspeck 2014, Fermat 1637, Wiles 1994, Poincaré 1904, Perelman 2003 (refus de la médaille Fields en 2006 et du prix Clay en 2010). En, tr, it, de.",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "ae2e4e79-ecbc-449b-b417-164a467b49d6",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 math problems that took centuries to solve",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(all finally solved)"
+   },
+   "tr": {
+    "titre": "çözülmesi yüzyıllar süren 5 matematik problemi",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(hepsi sonunda çözüldü)"
+   },
+   "it": {
+    "titre": "5 problemi di matematica risolti dopo secoli",
+    "image": "images/cerveau-39.jpg",
+    "legende": "(alla fine risolti tutti)"
+   },
+   "de": {
+    "titre": "5 matheprobleme, für die man jahrhunderte gebraucht hat",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(am ende alle gelöst)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Squaring the circle",
+    "difficulte": "38/50",
+    "texte": "draw a square with the same area as a circle, using only a compass and a straightedge. the greeks tried. in 1882 lindemann proved it's impossible: pi is transcendental",
+    "image": "images/compas-cercle.jpg"
+   },
+   "tr": {
+    "titre": "Daireyi kareleştirmek",
+    "difficulte": "38/50",
+    "texte": "sadece pergel ve cetvelle, bir daireyle aynı alana sahip bir kare çiz. yunanlılar denedi. 1882'de lindemann bunun imkânsız olduğunu kanıtladı: pi aşkın bir sayı",
+    "image": "images/compas-cercle.jpg"
+   },
+   "it": {
+    "titre": "La quadratura del cerchio",
+    "difficulte": "38/50",
+    "texte": "disegna un quadrato con la stessa area di un cerchio, solo con compasso e riga. i greci ci provarono. nel 1882 lindemann dimostrò che è impossibile: pi è trascendente",
+    "image": "images/compas-cercle.jpg"
+   },
+   "de": {
+    "titre": "Die Quadratur des Kreises",
+    "difficulte": "38/50",
+    "texte": "zeichne nur mit zirkel und lineal ein quadrat mit derselben fläche wie ein kreis. die griechen versuchten es. 1882 bewies lindemann, dass es unmöglich ist: pi ist transzendent",
+    "image": "images/compas-cercle.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The four colour theorem",
+    "difficulte": "42/50",
+    "texte": "any map can be coloured with four colours so no two neighbours match. asked in 1852, proved in 1976, one of the first big proofs that needed a computer",
+    "image": "images/carte-quatre-couleurs.jpg"
+   },
+   "tr": {
+    "titre": "Dört renk teoremi",
+    "difficulte": "42/50",
+    "texte": "her harita, komşu iki bölge aynı renk olmadan dört renkle boyanabilir. 1852'de soruldu, 1976'da kanıtlandı. bilgisayar gerektiren ilk büyük ispatlardan biri",
+    "image": "images/carte-quatre-couleurs.jpg"
+   },
+   "it": {
+    "titre": "Il teorema dei quattro colori",
+    "difficulte": "42/50",
+    "texte": "ogni mappa si può colorare con quattro colori senza che due vicini abbiano lo stesso. posto nel 1852, dimostrato nel 1976: una delle prime grandi dimostrazioni fatte col computer",
+    "image": "images/carte-quatre-couleurs.jpg"
+   },
+   "de": {
+    "titre": "Der Vier-Farben-Satz",
+    "difficulte": "42/50",
+    "texte": "jede landkarte lässt sich mit vier farben färben, ohne dass zwei nachbarn gleich sind. 1852 gefragt, 1976 bewiesen: einer der ersten großen beweise mit computer",
+    "image": "images/carte-quatre-couleurs.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "difficulte": "5/50",
+    "texte": "10 minutes, a lesson written by an actual professor, then a quiz so it sticks. math and science are part of it",
+    "telephone": "cours"
+   },
+   "tr": {
+    "titre": "Sophia'da günde bir ders",
+    "difficulte": "5/50",
+    "texte": "10 dakika, gerçek bir profesörün yazdığı bir ders, sonra akılda kalsın diye bir quiz. matematik ve bilim de var",
+    "telephone": "cours"
+   },
+   "it": {
+    "titre": "Una lezione al giorno su Sophia",
+    "difficulte": "5/50",
+    "texte": "10 minuti, una lezione scritta da un vero professore, poi un quiz perché resti in testa. c'è anche matematica e scienza",
+    "telephone": "cours"
+   },
+   "de": {
+    "titre": "Eine Lektion am Tag auf Sophia",
+    "difficulte": "5/50",
+    "texte": "10 minuten, eine lektion von einem echten professor, dann ein quiz, damit es hängen bleibt. mathe und naturwissenschaft sind auch dabei",
+    "telephone": "cours"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Kepler's conjecture",
+    "difficulte": "44/50",
+    "texte": "in 1611 kepler guessed that the grocer's pyramid is the densest way to stack oranges. thomas hales proved it in 1998. the computer check took until 2014",
+    "image": "images/pyramide-oranges.jpg"
+   },
+   "tr": {
+    "titre": "Kepler sanısı",
+    "difficulte": "44/50",
+    "texte": "kepler 1611'de portakalları istiflemenin en sıkı yolunun manavdaki piramit olduğunu tahmin etti. thomas hales 1998'de kanıtladı. bilgisayar kontrolü 2014'e kadar sürdü",
+    "image": "images/pyramide-oranges.jpg"
+   },
+   "it": {
+    "titre": "La congettura di Keplero",
+    "difficulte": "44/50",
+    "texte": "nel 1611 keplero ipotizzò che la piramide del fruttivendolo fosse il modo più compatto di impilare le arance. thomas hales lo dimostrò nel 1998. la verifica al computer è finita nel 2014",
+    "image": "images/pyramide-oranges.jpg"
+   },
+   "de": {
+    "titre": "Die Keplersche Vermutung",
+    "difficulte": "44/50",
+    "texte": "kepler vermutete 1611, dass die pyramide beim obsthändler die dichteste art ist, orangen zu stapeln. thomas hales bewies es 1998. die prüfung per computer dauerte bis 2014",
+    "image": "images/pyramide-oranges.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Fermat's last theorem",
+    "difficulte": "46/50",
+    "texte": "in 1637 fermat wrote in a margin that he had a proof but no room for it. andrew wiles finally proved it in 1994, 357 years later",
+    "image": "images/marge-fermat.jpg"
+   },
+   "tr": {
+    "titre": "Fermat'nın son teoremi",
+    "difficulte": "46/50",
+    "texte": "fermat 1637'de bir kitabın kenarına ispatı olduğunu ama yerinin yetmediğini yazdı. andrew wiles sonunda 1994'te, 357 yıl sonra kanıtladı",
+    "image": "images/marge-fermat.jpg"
+   },
+   "it": {
+    "titre": "L'ultimo teorema di Fermat",
+    "difficulte": "46/50",
+    "texte": "nel 1637 fermat scrisse a margine di avere una dimostrazione, ma non lo spazio per scriverla. andrew wiles la trovò nel 1994, 357 anni dopo",
+    "image": "images/marge-fermat.jpg"
+   },
+   "de": {
+    "titre": "Fermats letzter Satz",
+    "difficulte": "46/50",
+    "texte": "fermat schrieb 1637 an einen buchrand, er habe einen beweis, aber keinen platz dafür. andrew wiles bewies ihn 1994, 357 jahre später",
+    "image": "images/marge-fermat.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "The Poincaré conjecture",
+    "difficulte": "49/50",
+    "texte": "posed in 1904, solved by grigori perelman in 2003. he turned down the fields medal and a $1 million prize",
+    "image": "images/sphere-marbre.jpg"
+   },
+   "tr": {
+    "titre": "Poincaré sanısı",
+    "difficulte": "49/50",
+    "texte": "1904'te ortaya atıldı, 2003'te grigori perelman çözdü. fields madalyasını da 1 milyon dolarlık ödülü de reddetti",
+    "image": "images/sphere-marbre.jpg"
+   },
+   "it": {
+    "titre": "La congettura di Poincaré",
+    "difficulte": "49/50",
+    "texte": "proposta nel 1904, risolta da grigori perelman nel 2003. rifiutò sia la medaglia fields sia un premio da 1 milione di dollari",
+    "image": "images/sphere-marbre.jpg"
+   },
+   "de": {
+    "titre": "Die Poincaré-Vermutung",
+    "difficulte": "49/50",
+    "texte": "1904 aufgestellt, 2003 von grigori perelman gelöst. er lehnte die fields-medaille und ein preisgeld von 1 million dollar ab",
+    "image": "images/sphere-marbre.jpg"
+   }
+  }
+ ]
+}

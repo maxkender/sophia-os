@@ -1,0 +1,57 @@
+{
+ "source_id": "sg-o848",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "f0bb3f26-7945-4888-b4cf-4e3abb353220",
+ "titre": "5 words to help expand your vocabulary #vocabulary #words #wordoftheday #smartgirl #english",
+ "musique_titre": "original sound",
+ "musique_url": "https://www.tiktok.com/music/original-sound-7242352903993985818",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta A. Déclinaison G1 de la ligne 14 de la boîte (parent f0bb3f26, langue source en, r 3,4) : accroche du parent mot pour mot ; items neufs face au parent. Mots absents du label (vérifiés dans donnees/label.json) : lacuna, clandestine, verdant, ubiquitous, penchant. Sens et prononciations du dictionnaire. Sophia sur le dernier mot (cta A). Angle de placement appliqué. Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "38eb93df",
+   "texte_overlay": "5 words to help expand\nyour vocabulary",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "df91e534",
+   "texte_overlay": "Lacuna – a gap or\nmissing part\n(luh-KOO-nuh)\n\nExample:\nThere's a lacuna in the old manuscript.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "caf67646",
+   "texte_overlay": "Clandestine – done\nin secret\n(klan-DES-tin)\n\nExample:\nThey had clandestine meetings at night.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "d7d24be9",
+   "texte_overlay": "Verdant – green with\ngrass or plants\n(VUR-dnt)\n\nExample:\nWe walked through the verdant hills.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "a1facc98",
+   "texte_overlay": "Ubiquitous – found\neverywhere\n(yoo-BIK-wi-tus)\n\nExample:\nCoffee shops are ubiquitous in this city.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "b9f4a153",
+   "texte_overlay": "Penchant – a strong liking\nfor something\n(PEN-chunt)\n\nExample:\nShe has a penchant for learning\none new thing every day.",
+   "texte_sophia": "Penchant – a strong liking\nfor something\n(PEN-chunt)\n\nExample:\nShe has a penchant for learning,\nso she uses an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "05813528",
+   "texte_overlay": "Follow for more words!",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  }
+ ]
+}

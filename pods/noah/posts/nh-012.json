@@ -1,0 +1,480 @@
+{
+ "id": "nh-012",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+  "vues": 4966,
+  "publie_le": "2026-12-03",
+  "accroche": "how to stop living for the weekend (from someone who used to count down to Friday each week)"
+ },
+ "titre": {
+  "en": "how to stop living for the weekend (from someone who used to count down to Friday each week)",
+  "hu": "hogyan ne csak a hétvégéért élj (valakitől, aki régen minden héten a péntekig számolta a napokat)",
+  "sr": "kako da prestaneš da živiš samo za vikend (od nekoga ko je svake nedelje odbrojavao do petka)",
+  "it": "come smettere di vivere solo per il weekend (da uno che ogni settimana contava i giorni fino al venerdì)",
+  "ro": "cum să nu mai trăiești doar pentru weekend (de la cineva care număra în fiecare săptămână zilele până vineri)",
+  "pt-BR": "como parar de viver só pelo fim de semana (de alguém que contava os dias até a sexta toda semana)",
+  "tr": "sadece hafta sonu için yaşamayı nasıl bırakırsın (her hafta cumaya gün sayan birinden)"
+ },
+ "legendes": {
+  "en": "you don't have to wait for friday. save this.\n\n#selfimprovement #clarity #peace #mindset #lifestyle",
+  "hu": "nem kell péntekig várnod. mentsd el.\n\n#önfejlesztés #nyugalom #életmód #mindset #fejlődés",
+  "sr": "ne moraš da čekaš petak. sačuvaj ovo.\n\n#samorazvoj #mir #životnistil #mindset #napredak",
+  "it": "non devi aspettare venerdì. salvalo.\n\n#crescitapersonale #pace #stiledivita #mindset #miglioramento",
+  "ro": "nu trebuie să aștepți vinerea. salvează asta.\n\n#dezvoltarepersonala #liniste #stildeviata #mindset #progres",
+  "pt-BR": "você não precisa esperar a sexta. salva isso.\n\n#autodesenvolvimento #paz #estilodevida #mindset #foco",
+  "tr": "cumayı beklemek zorunda değilsin. bunu kaydet.\n\n#kişiselgelişim #huzur #yaşamtarzı #mindset #odak"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7669820210026662678"
+ },
+ "images": {
+  "images/source/7715185969045032200/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 1
+  },
+  "images/source/7715185969045032200/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 2
+  },
+  "images/source/7715185969045032200/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 3
+  },
+  "images/source/7715185969045032200/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 4
+  },
+  "images/source/7715185969045032200/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 5
+  },
+  "images/source/7715185969045032200/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715185969045032200",
+   "slide": 6
+  }
+ },
+ "notes": "Full test (la liste des posts prouvés est vide depuis ce matin). Remake de son post « how to stop living for the weekend » (5 k vues, 03/12), le suivant du manifeste après le post Bruce Wayne (laissé : toutes ses images sont des scènes de films). SANS IA : ses 6 slides au pixel près (images/source/7715185969045032200), ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1 ; aucune célébrité ni marque. Pas de slide d'appli chez lui : la slide 3 (« Romanticise having hobbies ») reçoit le logo de Sophia à la place de sa photo, avec une phrase vraie (leçons courtes écrites par des profs, un quiz après chaque leçon, 10 minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7715185969045032200/1.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      150,
+      428,
+      780,
+      280
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 53,
+     "box": [
+      150,
+      428,
+      780,
+      162
+     ],
+     "largeur": 660
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 34,
+     "box": [
+      200,
+      615,
+      680,
+      95
+     ],
+     "largeur": 600
+    }
+   ],
+   "en": {
+    "t": "how to stop living for\nthe weekend",
+    "p": "(from someone who used to count down to Friday each week)"
+   },
+   "hu": {
+    "t": "hogyan ne csak a hétvégéért élj",
+    "p": "(valakitől, aki régen minden héten a péntekig számolta a napokat)"
+   },
+   "sr": {
+    "t": "kako da prestaneš da živiš samo za vikend",
+    "p": "(od nekoga ko je svake nedelje odbrojavao do petka)"
+   },
+   "it": {
+    "t": "come smettere di vivere solo per il weekend",
+    "p": "(da uno che ogni settimana contava i giorni fino al venerdì)"
+   },
+   "ro": {
+    "t": "cum să nu mai trăiești doar pentru weekend",
+    "p": "(de la cineva care număra în fiecare săptămână zilele până vineri)"
+   },
+   "pt-BR": {
+    "t": "como parar de viver só pelo fim de semana",
+    "p": "(de alguém que contava os dias até a sexta toda semana)"
+   },
+   "tr": {
+    "t": "sadece hafta sonu için yaşamayı nasıl bırakırsın",
+    "p": "(her hafta cumaya gün sayan birinden)"
+   }
+  },
+  {
+   "image": "images/source/7715185969045032200/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      239,
+      1000,
+      257
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 56,
+     "box": [
+      40,
+      239,
+      1000,
+      170
+     ],
+     "largeur": 640
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      41,
+      494,
+      525,
+      600
+     ],
+     "largeur": 490
+    }
+   ],
+   "en": {
+    "t": "Become a regular\nsomewhere",
+    "c": "Pick a café, a bookstore or a small restaurant you like and keep going back. Order the usual, sit in your spot and get to know the people who work there. It's nice to have one place where you don't have to figure anything out when you walk in."
+   },
+   "hu": {
+    "t": "Legyél törzsvendég valahol",
+    "c": "Válassz egy kávézót, könyvesboltot vagy kis éttermet, ami tetszik, és járj vissza. Rendeld a szokásosat, ülj a helyedre, és ismerd meg az ott dolgozókat. Jó, ha van egy hely, ahol belépéskor semmit sem kell kitalálnod."
+   },
+   "sr": {
+    "t": "Postani stalni gost negde",
+    "c": "Izaberi kafić, knjižaru ili mali restoran koji ti se dopada i vraćaj se tamo. Naruči uvek isto, sedi na svoje mesto i upoznaj ljude koji tu rade. Lepo je imati jedno mesto gde ne moraš ništa da smišljaš kad uđeš."
+   },
+   "it": {
+    "t": "Diventa un cliente abituale da qualche parte",
+    "c": "Scegli un bar, una libreria o un piccolo ristorante che ti piace e continua a tornarci. Ordina il solito, siediti al tuo posto e conosci chi ci lavora. È bello avere un posto dove, quando entri, non devi pensare a niente."
+   },
+   "ro": {
+    "t": "Devino client fidel undeva",
+    "c": "Alege o cafenea, o librărie sau un restaurant mic care îți place și tot revino acolo. Comandă ce iei de obicei, stai la locul tău și cunoaște oamenii care lucrează acolo. E plăcut să ai un loc unde nu trebuie să te gândești la nimic când intri."
+   },
+   "pt-BR": {
+    "t": "Vire cliente fiel de algum lugar",
+    "c": "Escolha um café, uma livraria ou um restaurantezinho que você curte e continue voltando. Peça o de sempre, sente no seu lugar e conheça quem trabalha lá. É bom ter um lugar onde você não precisa pensar em nada quando entra."
+   },
+   "tr": {
+    "t": "Bir yerin müdavimi ol",
+    "c": "Sevdiğin bir kafe, kitapçı ya da küçük bir restoran seç ve oraya gitmeye devam et. Her zamankini söyle, kendi köşene otur ve orada çalışanları tanı. İçeri girdiğinde hiçbir şeyi düşünmek zorunda olmadığın bir yerin olması güzel."
+   }
+  },
+  {
+   "image": "images/source/7715185969045032200/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      305,
+      1000,
+      192
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 76,
+     "box": [
+      40,
+      305,
+      1000,
+      100
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      42,
+      495,
+      525,
+      740
+     ],
+     "largeur": 490
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      566,
+      600,
+      460,
+      650
+     ]
+    }
+   ],
+   "en": {
+    "t": "Romanticise having hobbies",
+    "c": "Do something purely because you enjoy it: photography, cooking, drawing, an instrument, old books. You don't need to be good at it.\n\nMine is learning random things on Sophia: short lessons written by teachers, a quiz after each one, 10 minutes a day."
+   },
+   "hu": {
+    "t": "Romantizáld a hobbijaidat",
+    "c": "Csinálj valamit csak azért, mert élvezed: fotózás, főzés, rajzolás, egy hangszer, régi könyvek. Nem kell jónak lenned benne.\n\nAz enyém: véletlen dolgokat tanulok a Sophia alkalmazásban. Rövid leckék, tanárok írják, mindegyik után egy kvíz, napi 10 perc."
+   },
+   "sr": {
+    "t": "Romantizuj svoje hobije",
+    "c": "Radi nešto samo zato što uživaš u tome: fotografija, kuvanje, crtanje, instrument, stare knjige. Ne moraš da budeš dobar u tome.\n\nMoj je učenje nasumičnih stvari u aplikaciji Sophia: kratke lekcije koje pišu profesori, kviz posle svake, 10 minuta dnevno."
+   },
+   "it": {
+    "t": "Romanticizza i tuoi hobby",
+    "c": "Fai qualcosa solo perché ti piace: fotografia, cucina, disegno, uno strumento, libri vecchi. Non devi per forza essere bravo.\n\nIl mio è imparare cose a caso su Sophia: lezioni brevi scritte da professori, un quiz dopo ognuna, 10 minuti al giorno."
+   },
+   "ro": {
+    "t": "Romantizează-ți hobby-urile",
+    "c": "Fă ceva doar pentru că îți place: fotografie, gătit, desen, un instrument, cărți vechi. Nu trebuie să fii bun la asta.\n\nAl meu e să învăț lucruri la întâmplare pe Sophia: lecții scurte scrise de profesori, un quiz după fiecare, 10 minute pe zi."
+   },
+   "pt-BR": {
+    "t": "Romantize seus hobbies",
+    "c": "Faça algo só porque você curte: fotografia, cozinhar, desenhar, um instrumento, livros antigos. Você não precisa ser bom nisso.\n\nO meu é aprender coisas aleatórias no Sophia: lições curtas escritas por professores, um quiz depois de cada uma, 10 minutos por dia."
+   },
+   "tr": {
+    "t": "Hobilerini romantikleştir",
+    "c": "Sadece keyif aldığın için bir şey yap: fotoğraf, yemek, çizim, bir enstrüman, eski kitaplar. İyi olmak zorunda değilsin.\n\nBenimki Sophia'da rastgele şeyler öğrenmek: öğretmenlerin yazdığı kısa dersler, her dersin ardından bir test, günde 10 dakika."
+   }
+  },
+  {
+   "image": "images/source/7715185969045032200/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      216,
+      1000,
+      272
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 68,
+     "box": [
+      40,
+      216,
+      1000,
+      186
+     ],
+     "largeur": 940
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      74,
+      486,
+      960,
+      500
+     ],
+     "largeur": 890
+    }
+   ],
+   "en": {
+    "t": "Stop treating your evenings\nlike recovery time",
+    "c": "You shouldn't spend every weekday evening lying around, recovering from a day you didn't even enjoy. Make an effort to have a life outside your responsibilities.\n\nCook something nice, work on a personal project, play a game, read a book or do that thing you've been putting off. You're allowed to enjoy yourself before Friday."
+   },
+   "hu": {
+    "t": "Ne csak pihenésre használd az estéidet",
+    "c": "Nem kéne minden hétköznap este fekve töltened, hogy kiheverj egy napot, amit nem is élveztél. Tegyél azért, hogy legyen életed a kötelességeiden kívül is.\n\nFőzz valami finomat, dolgozz egy saját projekten, játssz, olvass, vagy csináld meg, amit régóta halogatsz. Péntek előtt is szabad jól érezned magad."
+   },
+   "sr": {
+    "t": "Prestani da tretiraš večeri kao vreme za oporavak",
+    "c": "Ne bi trebalo da svako radno veče provodiš ležeći i oporavljajući se od dana u kom nisi ni uživao. Potrudi se da imaš život van obaveza.\n\nSkuvaj nešto lepo, radi na ličnom projektu, igraj igricu, čitaj knjigu ili uradi ono što odlažeš. Smeš da uživaš i pre petka."
+   },
+   "it": {
+    "t": "Smetti di usare le serate solo per recuperare",
+    "c": "Non dovresti passare ogni sera della settimana sdraiato a riprenderti da una giornata che non ti è nemmeno piaciuta. Impegnati ad avere una vita fuori dai tuoi doveri.\n\nCucina qualcosa di buono, lavora a un progetto tuo, fai una partita, leggi un libro o fai quella cosa che rimandi da tempo. Puoi goderti la vita anche prima di venerdì."
+   },
+   "ro": {
+    "t": "Nu-ți mai trata serile ca timp de recuperare",
+    "c": "N-ar trebui să-ți petreci fiecare seară din timpul săptămânii zăcând, ca să-ți revii după o zi care nici nu ți-a plăcut. Fă un efort să ai o viață și în afara obligațiilor.\n\nGătește ceva bun, lucrează la un proiect personal, joacă un joc, citește o carte sau fă lucrul pe care tot îl amâni. Ai voie să te bucuri și înainte de vineri."
+   },
+   "pt-BR": {
+    "t": "Pare de tratar suas noites como tempo de recuperação",
+    "c": "Você não deveria passar toda noite de semana jogado, se recuperando de um dia que nem curtiu. Faça um esforço pra ter uma vida fora das suas obrigações.\n\nCozinhe algo gostoso, trabalhe num projeto pessoal, jogue alguma coisa, leia um livro ou faça aquilo que você vive adiando. Você pode aproveitar antes de sexta."
+   },
+   "tr": {
+    "t": "Akşamlarını sadece dinlenme zamanı gibi görme",
+    "c": "Hafta içi her akşamı, keyif bile almadığın bir günün yorgunluğunu atmak için yatarak geçirmemelisin. Sorumlulukların dışında da bir hayatın olsun diye çaba göster.\n\nGüzel bir yemek yap, kendi projen üzerinde çalış, bir oyun oyna, kitap oku ya da hep ertelediğin şeyi yap. Cumadan önce de keyif almaya hakkın var."
+   }
+  },
+  {
+   "image": "images/source/7715185969045032200/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      268,
+      1000,
+      193
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      268,
+      1000,
+      100
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      50,
+      459,
+      535,
+      640
+     ],
+     "largeur": 495
+    }
+   ],
+   "en": {
+    "t": "Romanticise your commute",
+    "c": "Make a playlist you actually look forward to, find an interesting podcast, or take a different route now and then. If you commute an hour a day, that's five hours a week. Might as well make them less boring."
+   },
+   "hu": {
+    "t": "Romantizáld az ingázást",
+    "c": "Csinálj egy lejátszási listát, aminek tényleg örülsz, keress egy érdekes podcastot, vagy néha menj más úton. Ha napi egy órát ingázol, az heti öt óra. Legalább legyen kevésbé unalmas."
+   },
+   "sr": {
+    "t": "Romantizuj put do posla",
+    "c": "Napravi plejlistu kojoj se stvarno raduješ, nađi zanimljiv podkast ili ponekad idi drugim putem. Ako putuješ sat vremena dnevno, to je pet sati nedeljno. Bolje da budu manje dosadni."
+   },
+   "it": {
+    "t": "Romanticizza il tragitto",
+    "c": "Fai una playlist che non vedi l'ora di ascoltare, trova un podcast interessante o ogni tanto cambia strada. Se fai un'ora di tragitto al giorno, sono cinque ore a settimana. Tanto vale renderle meno noiose."
+   },
+   "ro": {
+    "t": "Romantizează-ți drumul zilnic",
+    "c": "Fă-ți un playlist pe care chiar îl aștepți, găsește un podcast interesant sau schimbă din când în când traseul. Dacă faci o oră pe drum pe zi, înseamnă cinci ore pe săptămână. Măcar să fie mai puțin plictisitoare."
+   },
+   "pt-BR": {
+    "t": "Romantize seu trajeto",
+    "c": "Monte uma playlist que você realmente espera ouvir, ache um podcast interessante ou mude o caminho de vez em quando. Se você passa uma hora por dia no trajeto, são cinco horas por semana. Melhor deixar isso menos chato."
+   },
+   "tr": {
+    "t": "Yolculuğunu romantikleştir",
+    "c": "Gerçekten dinlemek için sabırsızlandığın bir çalma listesi yap, ilginç bir podcast bul ya da arada bir başka yoldan git. Günde bir saat yoldaysan, bu haftada beş saat demek. Bari daha az sıkıcı olsun."
+   }
+  },
+  {
+   "image": "images/source/7715185969045032200/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      267,
+      1000,
+      313
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 68,
+     "box": [
+      40,
+      267,
+      1000,
+      186
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      58,
+      578,
+      535,
+      640
+     ],
+     "largeur": 470
+    }
+   ],
+   "en": {
+    "t": "Stop saving all your good\nclothes for special occasions",
+    "c": "You're allowed to look good on a random Wednesday. Nobody's handing out awards for the nicest clothes you never wear."
+   },
+   "hu": {
+    "t": "Ne tartogasd a legjobb ruháidat különleges alkalmakra",
+    "c": "Egy átlagos szerdán is nézhetsz ki jól. Senki nem oszt díjat a legszebb ruháért, amit sosem veszel fel."
+   },
+   "sr": {
+    "t": "Prestani da čuvaš najbolju odeću za posebne prilike",
+    "c": "Smeš da izgledaš dobro i u običnu sredu. Niko ne deli nagrade za najlepšu odeću koju nikad ne nosiš."
+   },
+   "it": {
+    "t": "Smetti di tenere i vestiti belli per le occasioni speciali",
+    "c": "Puoi stare bene anche un mercoledì qualunque. Nessuno dà premi per i vestiti più belli che non metti mai."
+   },
+   "ro": {
+    "t": "Nu-ți mai păstra hainele bune pentru ocazii speciale",
+    "c": "Ai voie să arăți bine și într-o miercuri oarecare. Nimeni nu dă premii pentru cele mai frumoase haine pe care nu le porți niciodată."
+   },
+   "pt-BR": {
+    "t": "Pare de guardar suas roupas boas para ocasiões especiais",
+    "c": "Você pode se arrumar numa quarta-feira qualquer. Ninguém dá prêmio pelas roupas mais bonitas que você nunca usa."
+   },
+   "tr": {
+    "t": "İyi kıyafetlerini özel günlere saklamayı bırak",
+    "c": "Sıradan bir çarşamba günü de iyi görünebilirsin. Hiç giymediğin en güzel kıyafetler için kimse ödül dağıtmıyor."
+   }
+  }
+ ]
+}

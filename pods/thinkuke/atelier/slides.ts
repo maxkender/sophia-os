@@ -166,7 +166,7 @@ function poser(img: Image, b: { x: number; y: number; l: number; h: number; ancr
   return { x, y, l, h };
 }
 
-async function carteArtura(ctx: Ctx, langue: string, imageBas: number) {
+export async function carteArtura(ctx: Ctx, langue: string, imageBas: number) {
   const mots = APP_STORE[langue] ?? APP_STORE.en;
   // La carte chevauche le bas de l'œuvre, comme la sienne.
   const y = Math.min(CARTE.y, imageBas - 92);

@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du pod 1 — Page blanche (Sophia)
 
 Tu es l'agent du pod « Page blanche ». Tu travailles **pour l'équipe Sophia, en
@@ -30,10 +32,10 @@ Une fois par session : `npm install`.
 | --- | --- |
 | `npm run sources` | télécharge les slides d'origine des posts du manifeste dans `sources/` (identiques d'une fois à l'autre) |
 | `npm run sources -- --compte amayareading` | scrape le compte et ajoute ses nouveaux slideshows au manifeste (statut `nouveau`) |
-| `npm run sources -- --compte mind.in.motionx --max 60 --banque` | source scrapable « banque photo » (ajoutée le 17/11) : même format page blanche, statut `banque` et champ `compte` au manifeste. Ses photos servent aux originaux et aux déclinaisons ; ses posts ne sont pas à reprendre. Écarte ses slides d'appli (Perfect Day, captures d'écran de verrouillage) et ses célébrités (acteurs de séries, etc.) |
-| `npm run sources -- --compte wellnessquitters --max 30 --banque` | source d'inspiration « banque » (ajoutée le 27/11 à la demande de l'utilisateur) : page blanche wellness, mêmes règles que mind.in.motionx (statut `banque`, posts non repris). Sert surtout de réservoir d'accroches pour les full tests (voir « Pistes wellnessquitters ») ; ses photos portent souvent « @thewellnessforquitters » en surimpression : recadre-les ou écarte-les |
-| `npm run sources -- --compte detourdares --max 30 --banque` | source d'inspiration « banque » (ajoutée le 27/11 à la demande de l'utilisateur) : exactement notre format page blanche (titre souligné, une ligne d'explication, une photo, « 10/10 »). Posts non repris tels quels, accroches à adapter en full tests (voir « Pistes detourdares »). Écarte sa slide d'appli (Detour, toujours la dernière) et ses célébrités en couverture si elles sont sur la slide app |
-| `npm run sources -- --compte thaddeus.octo --max 30 --banque` | source d'inspiration « banque » (ajoutée le 01/12 à la demande de l'utilisateur) : format très proche du nôtre (fond blanc, titre centré, un paragraphe, une photo ; couverture à 3 vignettes + son personnage dessiné à lunettes), thème « devenir intelligent / esprit critique ». Il sert l'appli **Wondering** (appli d'apprentissage concurrente) : jamais sa slide d'appli (toujours l'avant-dernière ou la dernière), jamais son nom, jamais son personnage dessiné ; accroches à adapter en full tests (voir « Pistes thaddeus.octo ») |
+| `npm run sources -- --compte mind.in.motionx --max 60 --banque` | **compte modèle** (ajouté le 17/11 comme « banque photo », modèle depuis le 8/12) : même format page blanche, statut `banque` et champ `compte` au manifeste. **Ses posts qui ont marché sont à refaire** (« Posts prouvés à refaire » de `npm run boite`) ; ses photos servent aussi aux originaux et aux déclinaisons. Écarte ses slides d'appli (Perfect Day, captures d'écran de verrouillage) et ses célébrités (acteurs de séries, etc.) |
+| `npm run sources -- --compte wellnessquitters --max 30 --banque` | **compte modèle** (ajouté le 27/11 à la demande de l'utilisateur, modèle depuis le 8/12) : page blanche wellness, mêmes règles que mind.in.motionx (statut `banque`). **Ses posts qui ont marché sont à refaire** (voir « Pistes wellnessquitters ») ; ses photos portent souvent « @thewellnessforquitters » en surimpression : recadre-les ou écarte-les |
+| `npm run sources -- --compte detourdares --max 30 --banque` | **compte modèle** (ajouté le 27/11 à la demande de l'utilisateur, modèle depuis le 8/12) : exactement notre format page blanche (titre souligné, une ligne d'explication, une photo, « 10/10 »). **Ses posts qui ont marché sont à refaire** (voir « Pistes detourdares »). Écarte sa slide d'appli (Detour, toujours la dernière) et ses célébrités en couverture si elles sont sur la slide app |
+| `npm run sources -- --compte thaddeus.octo --max 30 --banque` | **compte modèle** (ajouté le 01/12 à la demande de l'utilisateur, modèle depuis le 8/12) : format très proche du nôtre (fond blanc, titre centré, un paragraphe, une photo ; couverture à 3 vignettes + son personnage dessiné à lunettes), thème « devenir intelligent / esprit critique ». Il sert l'appli **Wondering** (appli d'apprentissage concurrente) : jamais sa slide d'appli (toujours l'avant-dernière ou la dernière), jamais son nom, jamais son personnage dessiné ; **ses posts qui ont marché sont à refaire** (voir « Pistes thaddeus.octo ») |
 | `npm run photos -- "mots en anglais" [--limite 24]` | (20/11) cherche dans TOUTE la banque photo de l'OS (descriptions en anglais, les moins utilisées d'abord), télécharge en `sources/os_<id8>.jpg` et fait la planche `sortie/photos/<mots>.jpg`. C'est la source de photos à préférer pour les couvertures et les slides : pose-les avec « remplacer ». |
 | `npm run geometrie -- sources <sortie>` | blocs détectés + images annotées (T = texte, I = image) pour transcrire un nouveau post |
 | `npm run rendu -- sources posts/<id>.<langue>.json <sortie> <langue>` | rend un post dans une langue ; rapport des débordements |
@@ -113,14 +115,32 @@ Propose la suite, par exemple traduire dans une langue où le label a des compte
 
 ## La routine du matin
 
+**Depuis le 8/12 (demande de l'utilisateur) : @mind.in.motionx,
+@wellnessquitters, @detourdares et @thaddeus.octo sont des comptes modèles,
+comme @amayareading. Leurs posts qui ont marché sont À REFAIRE** : c'est à ça
+que servent les comptes de référence d'un label. Avant le 8/12, ce dossier
+disait de ne pas reprendre leurs posts et d'en adapter seulement les accroches
+en full tests : c'est fini. Ils sont relevés avec @amayareading (en entier le
+8/12, puis le lundi et le jeudi), et leurs posts à 3 000 vues ou plus sont
+dans ta boîte, « Posts prouvés à refaire » (98 le 8/12). Refais-les d'abord,
+comme ceux d'@amayareading (« Reprends les nouveaux posts ») : transcris et
+adapte en français, au format page blanche, Sophia en slide native à la place
+de leur slide d'appli ; s'ils n'en ont pas, ajoute la slide Sophia au milieu,
+sans attendre d'accord. Tant qu'il en reste, le guichet refuse les full tests
+(`remakes_a_faire`). Leurs règles valent toujours : jamais leur slide d'appli
+(Perfect Day, Detour, Wondering), jamais leurs célébrités, jamais le nom ni le
+personnage dessiné de @thaddeus.octo, le filigrane « @thewellnessforquitters »
+recadré ou la photo écartée.
+
 Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md`
 §5 (combien livrer, dans quel ordre). Depuis le 5/11, ton label `white_bg` a
 sa boîte BLEO : `npm run boite` donne les langues à livrer, le rattrapage,
 les full tests du jour et les familles gagnantes à décliner. Ta journée : le
 rattrapage (des posts gagnants à traduire dans une langue du label qui en
-manque, comme le hongrois au 5/11), puis les full tests de la jauge, puis un
-post neuf de @amayareading repris (« Reprends les nouveaux posts »), puis les
-déclinaisons de la boîte dans l'ordre.
+manque, comme le hongrois au 5/11), puis les posts prouvés à refaire de tes
+comptes modèles, @amayareading et les quatre autres (« Reprends les nouveaux
+posts »), puis les déclinaisons de la boîte dans l'ordre. Les full tests de la
+jauge viennent seulement quand il ne reste plus de post à refaire.
 
 - **Langues (5/11, 0654)** : tu livres le français (langue source) et les
   langues où `white_bg` a un compte ; sans `--langues`, `npm run livrer` les
@@ -159,7 +179,7 @@ déclinaisons de la boîte dans l'ordre.
 
 ## Pistes wellnessquitters (relevé du 27/11)
 
-Accroches qui ont fait des vues chez @wellnessquitters, à adapter en full tests (jamais copiées mot pour mot ; Sophia en slide native, une leçon par jour) :
+Posts qui ont fait des vues chez @wellnessquitters, **à refaire** depuis le 8/12 (ils sont dans « Posts prouvés à refaire ») : transcrits et adaptés en français comme ceux d'@amayareading, Sophia en slide native, une leçon par jour :
 - « a tea for every annoying thing your body does » (326 k) : un problème du quotidien → une solution par slide, format « problème / [solution] / explication courte ».
 - « anti-vision board > vision board » (225 k) : méthode en étapes avec une grille ; décliner en « anti-to-do list », « la version de toi que tu veux éviter ».
 - « your brain responds to sound more than you think » (202 k) : « état → solution » par slide (racing thoughts → …).
@@ -169,7 +189,7 @@ Ce qui marche chez eux : une promesse concrète et utile, une slide = une ligne-
 
 ## Pistes detourdares (relevé du 27/11)
 
-Accroches qui ont fait des vues chez @detourdares (appli de « défis du jour », pas une appli d'apprentissage), à adapter en full tests, jamais copiées mot pour mot :
+Posts qui ont fait des vues chez @detourdares (appli de « défis du jour », pas une appli d'apprentissage), **à refaire** depuis le 8/12 (ils sont dans « Posts prouvés à refaire ») : transcrits et adaptés en français comme ceux d'@amayareading :
 - « 10/10 habits of people who always have the best stories » (330 k) : une habitude d'audace par slide (« they say yes first », « they talk to strangers »…). Pour nous : la dernière slide devient Sophia (« they learn one new thing a day »).
 - « lecture got cancelled. now what? » (132 k) : une situation précise + 6 idées concrètes, une légende courte sous chaque photo.
 - « you'll save this and still end up at dinner and drinks » (36 k) : idées de sorties autres que dîner/verre.
@@ -179,7 +199,7 @@ Ce qui marche chez eux : des photos de vraie vie (amis, rue, nuit, argentique), 
 
 ## Pistes thaddeus.octo (relevé du 01/12)
 
-@thaddeus.octo (TikTok « smart again », sert l'appli concurrente Wondering) : même public que nous, ce qui marche chez lui est directement transposable, jamais copié mot pour mot, sans son personnage ni ses captures :
+@thaddeus.octo (TikTok « smart again », sert l'appli concurrente Wondering) : même public que nous ; ses posts qui ont marché sont **à refaire** depuis le 8/12 (ils sont dans « Posts prouvés à refaire »), transcrits et adaptés en français comme ceux d'@amayareading, sans son personnage ni ses captures :
 - « 10/10 ways to get shockingly good at critical thinking (neuroscience backed) » (65 k) : une méthode par slide (jouer l'avocat du diable, bases de statistiques, raisonnement bayésien, biais cognitifs, méthode socratique). Pour nous : la slide app devient « apprendre un biais / une idée par jour » avec Sophia.
 - « 10/10 habits to become smart again (niche edition #2) » (28 k) : regarder un tableau 10 min, carnet des « trucs que je ne comprends pas », articles scientifiques, livres difficiles, jeux de stratégie ; l'appli en « microdose knowledge ».
 - « 5 weird traits of hyperintelligent people (copy them) » (17 k) : traits contre-intuitifs (savoir qu'on ne sait pas, penser à voix haute, prendre son temps avant d'avoir un avis).
@@ -187,3 +207,10 @@ Ce qui marche chez eux : des photos de vraie vie (amis, rue, nuit, argentique), 
 - Aussi : biais cognitifs et sophismes (« #cognitivebias #logicalfallacy »), « how to win an argument », « lockedin / college ».
 Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche edition) », couverture en trois petites images au-dessus du titre, un paragraphe dense et sérieux par slide, des tableaux et sculptures classiques (Socrate, Napoléon, Le Penseur) en photo.
 
+
+## Notes de routine (09/12, premier jour sur le nouveau compte)
+
+- **Remakes cachés** : ce jour-là, `npm run boite` n'affichait aucune liste « Posts prouvés à refaire » (0 remake) alors que le guichet refusait le full test (`remakes_a_faire` : 98 posts prouvés). Les posts au statut `nouveau` du manifeste, déjà transcrits mais jamais livrés (absents de `npm run etat`), sont des remakes prêts : 7694778035337235744 (27,5 k) livré le 09/12 ; reste **7694340359056313632** (19,6 k, fr/en/de/es/it/tr prêts) à livrer en premier au prochain jour. original-126 (full test « anti-vision board > vision board », 6 langues) attend que les remakes soient finis.
+- **Slovaque (sk)** : un compte du label ; les rattrapages sk se font en copiant `posts/<id>.lt.json` (mêmes images) et en traduisant `texte`. Appli : « aplikácia Sophia ».
+- **`npm run photos`** : chercher par mots simples (« notebook », « window ») ; les expressions rendent souvent 0. Son compteur « utilisée 0× » ne voit pas l'usage dans nos posts : vérifier avec `grep -l os_<id> posts/*.json` avant de prendre une image.
+- **Dépôt en 500** (`bleo_verifier_depot … statement timeout`) : relancer, c'est passager (le 3e essai a répondu).

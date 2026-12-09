@@ -13,9 +13,9 @@ import {
   estLabelSysteme,
 } from "../_shared/labels_file.ts";
 import { retirerContentCredentialsBytes } from "../_shared/c2pa.ts";
-import { normaliserHandle } from "../_shared/handle_tiktok.ts";
 import { baseLogin } from "../_shared/login_email.ts";
 import { lireProfilTiktokFiable } from "../_shared/profil_tiktok.ts";
+import { type StatutVerificationStart, verifierHandleStart } from "../_shared/start_warmup.ts";
 import { lireContactPoster } from "../_shared/contact_poster.ts";
 import { separerNomComplet } from "../_shared/nom_complet.ts";
 import {
@@ -39,7 +39,7 @@ import {
   valeurFileLabels,
 } from "../_shared/file_labels_comptes.ts";
 import { filtrerPoolParApplication } from "../_shared/labels_repli.ts";
-import { choisirLabel, labelsFermesConnus } from "../_shared/choix_label_equilibre.ts";
+import { choisirLabel, classerLabels, labelsFermesConnus } from "../_shared/choix_label_equilibre.ts";
 import {
   type ApplicationCandidate,
   candidatsAllumes,
@@ -49,6 +49,7 @@ import {
   lireCibleApplications,
   type MarcheApplications,
   partsPourApplication,
+  premiereApplicationAvecPlacePodz,
 } from "../_shared/choix_application.ts";
 import { chargerReglagesChoixLabel, statsChoixLabel } from "../_shared/fermeture_labels.ts";
 import { canoniserLangue } from "../_shared/langues_cibles.ts";
@@ -229,22 +230,29 @@ async function gererRequete(request: Request): Promise<Response> {
     // Prompt 25 MAJ, point 7b : la recrue tape son @ exactement comme sur TikTok ; l'OS le lit tout de
     // suite (2 lectures si la page est illisible). Trouvé : le @ de l'OS est mis à jour s'il diffère.
     // Introuvable : le warm-up ne démarre pas. Illisible deux fois : le warm-up démarre (jamais bloqué
-    // par un relevé), le @ reste à vérifier par les relevés suivants.
-    let verification: { statut: "trouve" | "illisible"; handle: string } | null = null;
+    // par un relevé), le @ reste à vérifier par les relevés suivants. 08/12 : un posteur Mellow qui confirme
+    // son @ (`confirmer: true`) démarre aussi quand il est introuvable (voir _shared/start_warmup.ts).
+    let verification: { statut: StatutVerificationStart; handle: string } | null = null;
     if (body.handle !== undefined && !compte.warmup_started_at) {
-      const handle = normaliserHandle(String(body.handle ?? ""));
-      if (!handle) return json({ ok: false, error: "handle_invalide" });
-      const profil = await lireProfilTiktokFiable(handle);
-      await supabase.from("ckd_warmup_releves").insert({
-        compte_id: compteId, handle, existe: profil.existe, cree_tiktok_at: profil.creeLe,
-        abonnements: profil.abonnements, likes: profil.likes, abonnes: profil.abonnes, videos: profil.videos, erreur: profil.erreur,
-      });
-      if (profil.existe === false) return json({ ok: false, error: "compte_introuvable", handle });
-      if (handle !== String(compte.handle_tiktok ?? "").toLowerCase()) {
-        const { error: errH } = await supabase.from("comptes").update({ handle_tiktok: handle }).eq("id", compteId);
-        if (errH) return json({ error: errH.message }, 400);
+      const issue = await verifierHandleStart({
+        lire: (h) => lireProfilTiktokFiable(h),
+        canalPaie: async () => {
+          const { data } = await supabase.from("profiles").select("canal_paie").eq("id", compte.poster_id).maybeSingle();
+          return (data?.canal_paie as string | null | undefined) ?? null;
+        },
+        noterReleve: async (ligne) => {
+          await supabase.from("ckd_warmup_releves").insert(ligne);
+        },
+        majHandle: async (h) => {
+          const { error: errH } = await supabase.from("comptes").update({ handle_tiktok: h }).eq("id", compteId);
+          return errH ? errH.message : null;
+        },
+      }, compte, body);
+      if (!issue.ok) {
+        if ("erreurBase" in issue) return json({ error: issue.erreurBase }, 400);
+        return json({ ok: false, error: issue.error, ...(issue.handle ? { handle: issue.handle } : {}) });
       }
-      verification = { statut: profil.existe ? "trouve" : "illisible", handle };
+      verification = issue.verification;
     }
 
     if (compte.warmup_started_at && compte.warmup_ends_at) {
@@ -1497,6 +1505,16 @@ function fileAUneEntree(
  * aurait préféré une autre. Une entrée de File est une décision humaine
  * explicite ; le classement n'est qu'un équilibrage.
  *
+ * PUIS LES PODZ (08/12, décision de Max). Sans entrée de File, une application
+ * qui a une PLACE DE PODZ libre dans la langue du compte (langue ouverte par un
+ * podz actif de l'un de ses labels 100 % podz, sous la cible de son palier) prend
+ * le compte avant le classement par cible. Si plusieurs applications en ont
+ * une, la plus en retard sur sa cible passe d'abord (l'ordre du classement).
+ * Aucune limite de part : une appli peut dépasser sa cible le temps de remplir
+ * ses podz. Le label est ensuite choisi comme d'habitude, où les places de podz
+ * passent avant tout, le podz le plus performant d'abord
+ * (`choix_label_equilibre.ts`). Une appli imposée à la main ne passe pas par ici.
+ *
  * Toute erreur de lecture rend l'application par défaut. Une recrue n'est
  * jamais bloquée par le moteur, c'est la même règle que `jamaisSansLabel`.
  */
@@ -1552,6 +1570,7 @@ async function choisirApplicationPourCompte(
 
     // La File d'abord : le premier du classement qui en a une utilisable.
     let gagnant = classement[0];
+    let parFile = false;
     try {
       const file = await lireFileLabels(supabase);
       const reglagesChoix = await chargerReglagesChoixLabel(supabase);
@@ -1564,6 +1583,7 @@ async function choisirApplicationPourCompte(
         );
         if (fileAUneEntree(file, candidat.slug, args.langue, eligibles)) {
           gagnant = candidat;
+          parFile = true;
           break;
         }
       }
@@ -1574,6 +1594,16 @@ async function choisirApplicationPourCompte(
           e instanceof Error ? e.message : String(e)
         }`,
       );
+    }
+
+    // 08/12 (Max) : puis les podz. La première application du classement (la
+    // plus en retard sur sa cible) qui a une place de podz dans la langue.
+    if (!parFile) {
+      const podz = await premiereApplicationAvecPlacePodz(
+        classement,
+        (applicationId) => applicationAPlacePodz(supabase, { ...args, applicationId }),
+      );
+      if (podz) gagnant = podz;
     }
 
     const row = await applicationParId(supabase, gagnant.application_id);
@@ -1587,6 +1617,45 @@ async function choisirApplicationPourCompte(
     );
     return rien;
   }
+}
+
+/**
+ * PODZ D'ABORD (08/12) : l'application a-t-elle une place de podz libre dans
+ * la langue du compte ? Exactement la question que se posera le choix de label
+ * juste après (`labelMoinsUtiliseParLangue`) : mêmes labels (slideshow, qui
+ * servent l'application), mêmes chiffres (`statsChoixLabel`), même classement
+ * (`classerLabels`, qui écarte les labels fermés et les paliers pleins). Oui si
+ * le premier label classé est une place de podz. Lève en cas de lecture ratée
+ * (`premiereApplicationAvecPlacePodz` la compte comme « pas de place »).
+ */
+async function applicationAPlacePodz(
+  supabase: Supabase,
+  args: { langue: string; pays: string | null; applicationId: string },
+): Promise<boolean> {
+  const langue = String(args.langue ?? "").trim().toLowerCase();
+  if (!langue) return false;
+  const pool = await filtrerPoolParApplication(
+    supabase,
+    [...await idsLabelsFileSlideshow(supabase)],
+    args.applicationId,
+  );
+  if (pool.length === 0) return false;
+  const [stats, reglages] = await Promise.all([
+    statsChoixLabel(supabase, {
+      labels: pool,
+      application: args.applicationId,
+      langue,
+      pays: String(args.pays ?? "").trim().toUpperCase() || null,
+      recents: RECENTS_LABEL_LANGUE,
+    }),
+    chargerReglagesChoixLabel(supabase),
+  ]);
+  const premier = classerLabels(
+    stats.filter((st) => pool.includes(st.label_id)),
+    reglages,
+    { applicationId: args.applicationId },
+  )[0];
+  return premier?.placeLibre === true;
 }
 
 /**

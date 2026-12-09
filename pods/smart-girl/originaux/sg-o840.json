@@ -1,0 +1,50 @@
+{
+ "source_id": "sg-o840",
+ "type_bleo": "full_test",
+ "titre": "what your favourite season says about you #seasons #personality #autumn #smartgirl #aesthetic",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 19/20 du 9/12 (jauge : 100 % de full tests, 20 sur 20 ; boîte sans famille à décliner, aucun post prouvé à refaire). Accroche neuve (« season » absent). Format personnalité léger, sans fait à vérifier. Sophia au milieu, sur l'automne (rentrée, apprendre ; cta B). Angle « smart without showing off ». Angle de placement appliqué. Images : jamais livrées, choisies par légende dans toute la banque ; slide Sophia sans personne. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b6ae7d16",
+   "texte_overlay": "what your favourite season\nsays about you",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "4e043aac",
+   "texte_overlay": "spring\n\nyou love new beginnings\nand fresh starts",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "f47144b4",
+   "texte_overlay": "summer\n\nyou live for long evenings\nand spontaneous plans",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "2a91deb5",
+   "texte_overlay": "autumn\n\nyou're a lifelong learner\nwho loves a cosy routine",
+   "texte_sophia": "autumn · a lifelong learner\n\nmy cosy routine: five minutes a day\non an app like Sophia.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "9427cb6c",
+   "texte_overlay": "winter\n\nyou're calm, deep\nand a little mysterious",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "46ce5085",
+   "texte_overlay": "which one are you?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  }
+ ]
+}

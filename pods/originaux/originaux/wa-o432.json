@@ -1,18 +1,18 @@
 {
  "source_id": "wa-o432",
- "type_bleo": "full_test",
- "titre": "rules i follow to keep my mind my own #mindset #focus #brain #selfimprovement #psychology",
+ "type_bleo": "declinaison",
+ "titre": "hobbies to protect your brain from aging in the age of ai #brain #brainhealth #ai #mindset #selfimprovement",
  "musique_titre": "win again - slowed",
  "musique_url": "https://www.tiktok.com/music/win-again-slowed-7601410032115681297",
  "inspirations": [
   "b3df0deb-11c0-49cb-a3d1-4d6b7629b3d1"
  ],
- "notes": "Inspiré d'un contenu du label weird_alpha qui a marché chez nous (@mentoridaily, b3df0deb). full test BLEO : accroche jamais faite chez nous (boîte du 09/12 : 0 remake, 0 déclinaison, 5 full tests). cta A (slide Sophia en position 5). Angle de placement du label appliqué.",
+ "notes": "Déclinaison G1 (boîte du 09/12, ligne #5, parent 37bc8e02, es 18.1 k) : accroche de la famille mot pour mot (la boîte prime sur « pas de in the age of ai »), items neufs sur garder un esprit à soi. Écrit d'abord en full test « rules i follow to keep my mind my own », converti car le guichet refuse les full tests (remakes_a_faire). cta A (slide Sophia en position 5), angle « keeping a mind of her own ».",
  "slides": [
   {
    "position": 1,
    "media_id": "132ec643-07c1-45f8-a38f-ac2129adbc80",
-   "texte_overlay": "rules i follow to keep\nmy mind my own",
+   "texte_overlay": "hobbies to protect your brain\nfrom aging in the age of ai",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664974915556101398/1.jpg"
   },
   {
@@ -46,5 +46,6 @@
    "texte_overlay": "boredom on purpose\n\nonce a day, sit for 10 minutes with no music, no screen and no input at all. the best ideas you will ever have are hiding in the silence you keep filling.",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7664974915556101398/6.jpg"
   }
- ]
+ ],
+ "parent_contenu_id": "37bc8e02-6459-4487-b347-26f81beef334"
 }

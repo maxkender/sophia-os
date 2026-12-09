@@ -67,7 +67,7 @@ export function planKill(e: EntreeKill): PlanKill {
   const base = { montant: financeNonPaye(jalons), en_cours: milestoneEnCours(jalons) };
   const aLaMain = (raison: string): PlanKill => ({ ...base, decision: "a_la_main", raison });
   if (!e.contrat_id) return aLaMain("contrat Upwork non relié");
-  if (!e.vik) return aLaMain("contrat hors VIk Studios : jamais touché par l'OS");
+  if (!e.vik) return aLaMain("contrat hors VIk Studios (ou MK, paie MK éteinte) : jamais touché par l'OS");
   if (!e.compte_max) return aLaMain("Upwork n'est pas connecté avec le compte de Maximilien Kender");
   if (e.partage) return aLaMain("contrat partagé avec un autre profil actif du posteur");
   if (e.statut === null || e.jalons === null) return aLaMain("contrat introuvable ou illisible chez Upwork");

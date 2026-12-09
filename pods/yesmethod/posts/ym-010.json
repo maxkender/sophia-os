@@ -1,0 +1,331 @@
+{
+ "id": "ym-010",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+  "vues": 5859,
+  "publie_le": "2026-04-06",
+  "accroche": "It doesn’t matter if you ate enough to feed the 5000 yesterday."
+ },
+ "titre": {
+  "en": "It doesn’t matter if you ate enough to feed the 5000 yesterday",
+  "hu": "Nem számít, ha tegnap egy egész sereget jóllakattál volna",
+  "sr": "Nije važno ako si juče pojela za celu vojsku",
+  "it": "Non importa se ieri hai mangiato per un esercito",
+  "ro": "Nu contează dacă ieri ai mâncat cât pentru o armată",
+  "pt-BR": "Não importa se ontem você comeu por um batalhão",
+  "tr": "Dün bir orduyu doyuracak kadar yemiş olman fark etmez"
+ },
+ "legendes": {
+  "en": "One big day doesn’t need a punishment day 💕\n\n#caloriedeficit #healthyhabits #balance #foodfreedom #mindset",
+  "hu": "Egy nagy evés után nem jár büntetőnap 💕\n\n#kaloriadeficit #egeszsegesszokasok #egyensuly #gondolkodasmod #fogyas",
+  "sr": "Posle jednog obilnog dana ne treba dan kazne 💕\n\n#kalorijskideficit #zdravenavike #balans #nacinrazmisljanja #mrsavljenje",
+  "it": "Dopo una giornata abbondante non serve una giornata di punizione 💕\n\n#deficitcalorico #abitudinisane #equilibrio #mentalita #dimagrire",
+  "ro": "După o zi îmbelșugată nu ai nevoie de o zi de pedeapsă 💕\n\n#deficitcaloric #obiceiurisanatoase #echilibru #mentalitate #slabire",
+  "pt-BR": "Um dia de exagero não pede um dia de castigo 💕\n\n#deficitcalorico #habitossaudaveis #equilibrio #mentalidade #emagrecimento",
+  "tr": "Bol bir günün ardından ceza gününe gerek yok 💕\n\n#kaloriaçığı #sağlıklıyaşam #denge #zihniyet #zayıflama"
+ },
+ "musique": {
+  "titre": "Sorry Not Sorry",
+  "url": "https://www.tiktok.com/music/sorry-not-sorry-251891747423649792"
+ },
+ "notes": "Post prouvé (règle du 6/12, palier 5 k) : « It doesn’t matter if you ate enough to feed the 5000 yesterday. » (5,9 k, 06/04/2026), ses 2 slides de texte sur fond rose uni, sans marque, sa flèche gardée. Remake SANS IA : ses slides au pixel près, son texte effacé et réécrit en League Spartan, aligné à gauche comme le sien. Pour garder sa chute (« You still need to → Eat something today. ») d’un seul tenant, la slide Calyra vient en 3e, puis une 4e slide reprend l’idée de sa légende (« Your body doesn’t reset by starving ») sur une autre de ses slides au même rose. Fonds : images/source/7601460886108114198/1.jpg et 2.jpg, leur texte effacé. Hors anglais, « feed the 5000 » devient « nourrir une armée ».",
+ "images": {
+  "images/source/7625580173139643670/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+   "slide": 1
+  },
+  "images/source/7625580173139643670/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7625580173139643670",
+   "slide": 2
+  },
+  "images/source/7601460886108114198/1.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7601460886108114198",
+   "slide": 1
+  },
+  "images/source/7601460886108114198/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la dernière slide)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7601460886108114198",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7625580173139643670/1.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      400,
+      1056,
+      330
+     ],
+     "taille": 92,
+     "pas": 1.17,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 52
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      12,
+      830,
+      1056,
+      110
+     ],
+     "taille": 92,
+     "pas": 1.17,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 52
+    }
+   ],
+   "en": {
+    "a": "It doesn’t matter if you\nate enough to feed the\n5000 yesterday.",
+    "b": "You still need to"
+   },
+   "hu": {
+    "a": "Nem számít, ha tegnap egy egész sereget jóllakattál volna.",
+    "b": "Ma is muszáj"
+   },
+   "sr": {
+    "a": "Nije važno ako si juče pojela za celu vojsku.",
+    "b": "I dalje moraš da"
+   },
+   "it": {
+    "a": "Non importa se ieri hai mangiato per un esercito.",
+    "b": "Devi comunque"
+   },
+   "ro": {
+    "a": "Nu contează dacă ieri ai mâncat cât pentru o armată.",
+    "b": "Tot trebuie să"
+   },
+   "pt-BR": {
+    "a": "Não importa se ontem você comeu por um batalhão.",
+    "b": "Você ainda precisa"
+   },
+   "tr": {
+    "a": "Dün bir orduyu doyuracak kadar yemiş olman fark etmez.",
+    "b": "Yine de bugün"
+   }
+  },
+  {
+   "image": "images/source/7625580173139643670/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      610,
+      1056,
+      130
+     ],
+     "taille": 92,
+     "pas": 1.17,
+     "largeur": 1068,
+     "aligne": "gauche",
+     "retrait": 52
+    }
+   ],
+   "en": {
+    "a": "Eat something today."
+   },
+   "hu": {
+    "a": "enned valamit."
+   },
+   "sr": {
+    "a": "pojedeš nešto danas."
+   },
+   "it": {
+    "a": "mangiare qualcosa oggi."
+   },
+   "ro": {
+    "a": "mănânci ceva azi."
+   },
+   "pt-BR": {
+    "a": "comer alguma coisa hoje."
+   },
+   "tr": {
+    "a": "bir şeyler yemelisin."
+   }
+  },
+  {
+   "image": "images/source/7601460886108114198/1.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      550,
+      1048,
+      250
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "What keeps me steady the\nday after: my plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Ami másnap egyensúlyban tart: a tányérjaim",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Šta me sutradan drži u ravnoteži: moji tanjiri",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Cosa mi tiene in equilibrio il giorno dopo: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Ce mă ține echilibrată a doua zi: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "O que me mantém no eixo no dia seguinte: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Ertesi gün beni dengede tutan şey: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7601460886108114198/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      580,
+      1048,
+      190
+     ]
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      520,
+      1056,
+      300
+     ],
+     "taille": 92,
+     "pas": 1.17,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "a": "Your body doesn’t reset\nby starving. It resets\nwith balanced meals."
+   },
+   "hu": {
+    "a": "A tested nem éhezéstől áll helyre, hanem kiegyensúlyozott étkezésektől."
+   },
+   "sr": {
+    "a": "Tvoje telo se ne resetuje gladovanjem, nego uravnoteženim obrocima."
+   },
+   "it": {
+    "a": "Il tuo corpo non si resetta digiunando, ma con pasti equilibrati."
+   },
+   "ro": {
+    "a": "Corpul tău nu se resetează prin înfometare, ci prin mese echilibrate."
+   },
+   "pt-BR": {
+    "a": "Seu corpo não se reseta passando fome, e sim com refeições equilibradas."
+   },
+   "tr": {
+    "a": "Vücudun aç kalarak sıfırlanmaz, dengeli öğünlerle sıfırlanır."
+   }
+  }
+ ]
+}

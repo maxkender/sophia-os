@@ -1,0 +1,548 @@
+{
+ "id": "nh-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+  "vues": 58200,
+  "publie_le": "2026-11-27",
+  "accroche": "5 weird things that are quietly making you lazy (neuroscience backed)"
+ },
+ "titre": {
+  "en": "5 weird things that are quietly making you lazy (neuroscience backed)",
+  "hu": "5 furcsa dolog, ami csendben lustává tesz (idegtudományi alapon)",
+  "sr": "5 čudnih stvari koje te tiho čine lenjim (potvrđeno neuronaukom)",
+  "it": "5 cose strane che ti stanno silenziosamente rendendo pigro (basato sulle neuroscienze)",
+  "ro": "5 lucruri ciudate care te fac leneș pe nesimțite (susținut de neuroștiință)",
+  "pt-BR": "5 coisas estranhas que estão silenciosamente te deixando preguiçoso (com base na neurociência)",
+  "tr": "seni sessizce tembelleştiren 5 tuhaf şey (nörobilime dayalı)"
+ },
+ "legendes": {
+  "en": "it's not laziness, it's your setup. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "nem lustaság, hanem a környezeted. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "nije lenjost, nego tvoje okruženje. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "non è pigrizia, è il tuo ambiente. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "nu e lene, e mediul tău. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "não é preguiça, é o seu ambiente. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "tembellik değil, düzenin. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "b3rryyx ✦ - orijinal ses",
+  "url": "https://www.tiktok.com/music/original-sound-7695500636263041799"
+ },
+ "images": {
+  "images/source/7712923302808784142/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 1
+  },
+  "images/source/7712923302808784142/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 2
+  },
+  "images/source/7712923302808784142/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 3
+  },
+  "images/source/7712923302808784142/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 4
+  },
+  "images/source/7712923302808784142/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 5
+  },
+  "images/source/7712923302808784142/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7712923302808784142",
+   "slide": 6
+  },
+  "images/banque/homme-lit.jpg": {
+   "source": "banque",
+   "banque": "04352c26-c571-40f1-b03a-671d62ee7d86"
+  },
+  "images/banque/homme-casque-profil.jpg": {
+   "source": "banque",
+   "banque": "583ea36c-f7c0-478a-af31-fafc2e0e45d6"
+  },
+  "images/banque/homme-course-foret.jpg": {
+   "source": "banque",
+   "banque": "0d84b899-157e-482b-aadd-274abd74b6f4"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 weird things that are quietly making you lazy » (58,2 k vues, 27/11). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses trois photos de femmes (slides 2, 3 et 4) remplacées par des photos d'hommes de la banque (04352c26, 583ea36c, 0d84b899), recadrées. Couverture (une célébrité) gardée, permis depuis le 08/12. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte par jour, écrite par des profs, un quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7712923302808784142/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      235,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 34,
+     "box": [
+      290,
+      1122,
+      440,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 weird things that are\nquietly _making you lazy_",
+    "p": "(neuroscience backed)"
+   },
+   "hu": {
+    "t": "5 furcsa dolog, ami\ncsendben _lustává tesz_",
+    "p": "(idegtudományi alapon)"
+   },
+   "sr": {
+    "t": "5 čudnih stvari koje te\ntiho _čine lenjim_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "5 cose strane che ti stanno\nsilenziosamente _rendendo pigro_",
+    "p": "(basato sulle neuroscienze)"
+   },
+   "ro": {
+    "t": "5 lucruri ciudate care te\n_fac leneș_ pe nesimțite",
+    "p": "(susținut de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "5 coisas estranhas que estão\nsilenciosamente _te deixando preguiçoso_",
+    "p": "(com base na neurociência)"
+   },
+   "tr": {
+    "t": "seni sessizce _tembelleştiren_\n5 tuhaf şey",
+    "p": "(nörobilime dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7712923302808784142/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      432,
+      430
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      440
+     ],
+     "src": "images/banque/homme-lit.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. a _messy room_",
+    "s": "clothes on the chair, dishes by the bed. your brain reads every mess as one more thing to do, so _you do nothing_",
+    "c": "make your bed first"
+   },
+   "hu": {
+    "t": "1. _rendetlen szoba_",
+    "s": "ruhák a széken, edények az ágy mellett. az agyad minden rendetlenséget egy újabb teendőnek lát, így _nem csinálsz semmit_",
+    "c": "először vesd be az ágyad"
+   },
+   "sr": {
+    "t": "1. _neuredna soba_",
+    "s": "odeća na stolici, sudovi pored kreveta. tvoj mozak svaki nered čita kao još jednu obavezu, pa _ne radiš ništa_",
+    "c": "prvo namesti krevet"
+   },
+   "it": {
+    "t": "1. una _stanza disordinata_",
+    "s": "vestiti sulla sedia, piatti vicino al letto. il tuo cervello legge ogni disordine come un'altra cosa da fare, così _non fai niente_",
+    "c": "rifai prima il letto"
+   },
+   "ro": {
+    "t": "1. o _cameră dezordonată_",
+    "s": "haine pe scaun, vase lângă pat. creierul tău citește fiecare dezordine ca încă un lucru de făcut, așa că _nu faci nimic_",
+    "c": "fă-ți mai întâi patul"
+   },
+   "pt-BR": {
+    "t": "1. um _quarto bagunçado_",
+    "s": "roupa na cadeira, louça do lado da cama. seu cérebro lê cada bagunça como mais uma coisa pra fazer, então _você não faz nada_",
+    "c": "arrume a cama primeiro"
+   },
+   "tr": {
+    "t": "1. _dağınık oda_",
+    "s": "sandalyede kıyafetler, yatağın yanında bulaşıklar. beynin her dağınıklığı yapılacak bir iş daha olarak okur, sen de _hiçbir şey yapmazsın_",
+    "c": "önce yatağını topla"
+   }
+  },
+  {
+   "image": "images/source/7712923302808784142/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      44,
+      488,
+      566,
+      380
+     ],
+     "src": "images/banque/homme-casque-profil.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      618,
+      488,
+      440,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _background noise_ all day",
+    "s": "a podcast, a show, music. your brain never gets bored enough to _want to do something_",
+    "c": "do one chore in silence"
+   },
+   "hu": {
+    "t": "2. _háttérzaj_ egész nap",
+    "s": "podcast, sorozat, zene. az agyad sosem unatkozik annyira, hogy _csinálni akarjon valamit_",
+    "c": "végezz el egy házimunkát csendben"
+   },
+   "sr": {
+    "t": "2. _pozadinska buka_ ceo dan",
+    "s": "podkast, serija, muzika. tvom mozgu nikad nije dovoljno dosadno da _poželi da nešto uradi_",
+    "c": "uradi jedan kućni posao u tišini"
+   },
+   "it": {
+    "t": "2. _rumore di fondo_ tutto il giorno",
+    "s": "un podcast, una serie, musica. il tuo cervello non si annoia mai abbastanza da _voler fare qualcosa_",
+    "c": "fai una faccenda in silenzio"
+   },
+   "ro": {
+    "t": "2. _zgomot de fundal_ toată ziua",
+    "s": "un podcast, un serial, muzică. creierul tău nu se plictisește niciodată destul cât _să vrea să facă ceva_",
+    "c": "fă o treabă prin casă în liniște"
+   },
+   "pt-BR": {
+    "t": "2. _barulho de fundo_ o dia todo",
+    "s": "um podcast, uma série, música. seu cérebro nunca fica entediado o suficiente pra _querer fazer alguma coisa_",
+    "c": "faça uma tarefa de casa em silêncio"
+   },
+   "tr": {
+    "t": "2. bütün gün _arka plan sesi_",
+    "s": "bir podcast, bir dizi, müzik. beynin _bir şey yapmak isteyecek_ kadar hiç sıkılmaz",
+    "c": "bir ev işini sessizce yap"
+   }
+  },
+  {
+   "image": "images/source/7712923302808784142/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      432,
+      430
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      488,
+      572,
+      410
+     ],
+     "src": "images/banque/homme-course-foret.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. _not moving_ before noon",
+    "s": "bed to desk to couch. a body that doesn't move tells your brain _it's a slow day_",
+    "c": "10 push ups or a short walk when you wake up"
+   },
+   "hu": {
+    "t": "3. _nem mozdulsz_ délig",
+    "s": "ágyból az asztalhoz, onnan a kanapéra. a test, ami nem mozog, azt üzeni az agynak, hogy _lassú nap van_",
+    "c": "10 fekvőtámasz vagy egy rövid séta ébredés után"
+   },
+   "sr": {
+    "t": "3. _nema kretanja_ pre podneva",
+    "s": "iz kreveta za sto, pa na kauč. telo koje se ne kreće govori mozgu da je _spor dan_",
+    "c": "10 sklekova ili kratka šetnja kad se probudiš"
+   },
+   "it": {
+    "t": "3. _stare fermo_ fino a mezzogiorno",
+    "s": "dal letto alla scrivania al divano. un corpo che non si muove dice al cervello che _è una giornata lenta_",
+    "c": "10 flessioni o una breve passeggiata appena sveglio"
+   },
+   "ro": {
+    "t": "3. _nu te miști_ până la prânz",
+    "s": "din pat la birou, apoi pe canapea. un corp care nu se mișcă îi spune creierului că _e o zi lentă_",
+    "c": "10 flotări sau o plimbare scurtă când te trezești"
+   },
+   "pt-BR": {
+    "t": "3. _não se mexer_ antes do meio-dia",
+    "s": "da cama pra mesa, da mesa pro sofá. um corpo que não se mexe diz pro cérebro que _o dia é lento_",
+    "c": "10 flexões ou uma caminhada curta quando acordar"
+   },
+   "tr": {
+    "t": "3. öğlene kadar _hareketsizlik_",
+    "s": "yataktan masaya, masadan koltuğa. hareket etmeyen bir vücut beynine _yavaş bir gün_ olduğunu söyler",
+    "c": "uyanınca 10 şınav ya da kısa bir yürüyüş"
+   }
+  },
+  {
+   "image": "images/source/7712923302808784142/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      30,
+      486,
+      490,
+      650
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      526,
+      500,
+      534,
+      660
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. watching _productivity videos_",
+    "s": "you watch someone's 5am routine from bed. your brain gets the reward of doing something, so _you don't_",
+    "c": "now i trade one video a day for one short lesson on the Sophia app: history, philosophy, science, written by teachers, with a quiz after each one\n\npro tip: _learn something real_ instead of watching someone else do it"
+   },
+   "hu": {
+    "t": "4. _produktivitási videók_ nézése",
+    "s": "ágyból nézed valaki hajnali 5-ös rutinját. az agyad megkapja a jutalmat azért, hogy csinált valamit, így _te nem csinálod_",
+    "c": "most napi egy videót egy rövid leckére cserélek a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, minden lecke után kvíz\n\npro tipp: _tanulj valami valódit_, ahelyett hogy nézed, ahogy más csinálja"
+   },
+   "sr": {
+    "t": "4. gledanje _videa o produktivnosti_",
+    "s": "iz kreveta gledaš nečiju jutarnju rutinu u 5. tvoj mozak dobije nagradu kao da je nešto uradio, pa _ti ne uradiš_",
+    "c": "sada jedan video dnevno menjam za jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, pišu ih profesori, a posle svake lekcije ide kviz\n\npro savet: _nauči nešto stvarno_ umesto da gledaš kako to neko drugi radi"
+   },
+   "it": {
+    "t": "4. guardare _video sulla produttività_",
+    "s": "guardi dal letto la routine delle 5 di qualcun altro. il tuo cervello riceve la ricompensa di aver fatto qualcosa, così _tu non lo fai_",
+    "c": "ora scambio un video al giorno con una breve lezione sull'app Sophia: storia, filosofia, scienze, scritte da insegnanti, con un quiz dopo ognuna\n\nconsiglio: _impara qualcosa di vero_ invece di guardare qualcun altro farlo"
+   },
+   "ro": {
+    "t": "4. _videoclipuri despre productivitate_",
+    "s": "te uiți din pat la rutina de la 5 dimineața a altcuiva. creierul tău primește recompensa că a făcut ceva, așa că _tu nu mai faci_",
+    "c": "acum schimb un video pe zi pe o lecție scurtă în aplicația Sophia: istorie, filozofie, știință, scrise de profesori, cu un quiz după fiecare\n\nsfat: _învață ceva real_ în loc să te uiți cum o face altcineva"
+   },
+   "pt-BR": {
+    "t": "4. assistir _vídeos de produtividade_",
+    "s": "você assiste da cama à rotina das 5 da manhã de alguém. seu cérebro ganha a recompensa de ter feito algo, então _você não faz_",
+    "c": "agora eu troco um vídeo por dia por uma lição curta no app Sophia: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma\n\ndica: _aprenda algo de verdade_ em vez de ver outra pessoa fazendo"
+   },
+   "tr": {
+    "t": "4. _verimlilik videoları_ izlemek",
+    "s": "yataktan birinin sabah 5 rutinini izliyorsun. beynin bir şey yapmış olmanın ödülünü alıyor, sen de _yapmıyorsun_",
+    "c": "artık günde bir videoyu Sophia uygulamasında kısa bir derse çeviriyorum: tarih, felsefe, bilim; dersleri öğretmenler yazıyor ve her dersten sonra bir quiz var\n\nipucu: başkasının yaptığını izlemek yerine _gerçek bir şey öğren_"
+   }
+  },
+  {
+   "image": "images/source/7712923302808784142/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      530,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. _too many goals_",
+    "s": "gym, reading, a side hustle, a new language. when everything matters your brain _picks nothing_",
+    "c": "pick one thing for this month"
+   },
+   "hu": {
+    "t": "5. _túl sok cél_",
+    "s": "edzés, olvasás, mellékállás, egy új nyelv. ha minden fontos, az agyad _semmit sem választ_",
+    "c": "válassz egy dolgot erre a hónapra"
+   },
+   "sr": {
+    "t": "5. _previše ciljeva_",
+    "s": "teretana, čitanje, posao sa strane, novi jezik. kad je sve važno, tvoj mozak _ne izabere ništa_",
+    "c": "izaberi jednu stvar za ovaj mesec"
+   },
+   "it": {
+    "t": "5. _troppi obiettivi_",
+    "s": "palestra, lettura, un progetto extra, una nuova lingua. quando tutto conta, il tuo cervello _non sceglie niente_",
+    "c": "scegli una sola cosa per questo mese"
+   },
+   "ro": {
+    "t": "5. _prea multe obiective_",
+    "s": "sală, citit, un proiect pe lângă, o limbă nouă. când totul contează, creierul tău _nu alege nimic_",
+    "c": "alege un singur lucru pentru luna asta"
+   },
+   "pt-BR": {
+    "t": "5. _metas demais_",
+    "s": "academia, leitura, um trampo extra, um idioma novo. quando tudo importa, seu cérebro _não escolhe nada_",
+    "c": "escolha uma coisa só para este mês"
+   },
+   "tr": {
+    "t": "5. _çok fazla hedef_",
+    "s": "spor salonu, okuma, yan iş, yeni bir dil. her şey önemli olunca beynin _hiçbirini seçmez_",
+    "c": "bu ay için tek bir şey seç"
+   }
+  }
+ ]
+}

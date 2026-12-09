@@ -3740,6 +3740,11 @@ async function messagePosteur(supabase: Supabase, par: string | null, posterId: 
   const manuel = !!par && par !== "cron";
   // 0913 : une réponse du support (« support_reponse »…) n'est pas une relance : pas de garde relances_bloquees.
   const reponse = typeof type === "string" && type.includes("reponse");
+  // 09/12 (Max, relance Calyra « pas connectés ») : {lien_mot_de_passe} devient un lien personnel neuf
+  // (usage unique, 14 jours), créé à l'envoi ; sans lui, le garde-fou refuse le message.
+  const lien = await avecLienMotDePasse(supabase, posterId, texte.trim(), OS_URL, `message_posteur:${String(type ?? "manuel")}`);
+  if (lien.erreur) return { ok: false, error: lien.erreur };
+  texte = lien.texte;
   const envoi = await envoyerMessage(supabase, par, contrat, texte.trim(), {
     ...(typeUpworkPermisMalgreStop(type, manuel) ? { malgreStop: String(type ?? "").includes("stop") ? "confirmation_arret" : type === "paie" ? "paie" : "manuel" } as const : {}),
     ...(reponse ? { reponse: true } : {}),

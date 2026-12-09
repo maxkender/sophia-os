@@ -65,6 +65,7 @@ import { boutonRuul, emailParcours } from "../_shared/parcours_ruul.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
 import { langueTraduite, traduireChamps } from "../_shared/traduction_email.ts";
 import { lireProfilTiktok } from "../_shared/profil_tiktok.ts";
+import { envoyerLeadCapi, leadDu } from "../_shared/meta_capi.ts";
 import {
   type CandidatureJoin,
   CODE_DUREE_MIN,
@@ -1468,7 +1469,21 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
         else c.whatsapp_verifie_at = maintenant;
         if (codesVerifies(c, mode)) await evenement(db, "verifiee", c.id, c.test);
       }
-      return json({ ok: true, email_verifie: !!c.email_verifie_at, whatsapp_verifie: !!c.whatsapp_verifie_at || !codeWhatsappActif(mode) });
+      // 09/12 (Max) : le Lead Meta seulement quand le code email est vérifié, pour une vraie candidature d'un pays
+      // ouvert. Le navigateur le déclenche avec le même event_id (l'id de la candidature) ; le serveur l'envoie aussi
+      // par l'API Conversions, sans attendre (un échec ne bloque jamais le candidat).
+      const lead = leadDu(c, canal, etat);
+      if (lead) {
+        const envoi = envoyerLeadCapi(c as Candidature & { source?: Record<string, string> }, {
+          ip: ipDe(request), userAgent: request.headers.get("user-agent"), fbp: b.fbp, fbc: b.fbc, page: b.page,
+          joinUrl: JOIN_URL(), testEventCode: Deno.env.get("META_CAPI_TEST_EVENT_CODE") ?? null,
+        });
+        if (typeof EdgeRuntime !== "undefined" && EdgeRuntime?.waitUntil) EdgeRuntime.waitUntil(envoi);
+      }
+      return json({
+        ok: true, email_verifie: !!c.email_verifie_at, whatsapp_verifie: !!c.whatsapp_verifie_at || !codeWhatsappActif(mode),
+        ...(lead ? { lead: { event_id: c.id, pays: c.pays } } : {}),
+      });
     }
 
     case "decision": {

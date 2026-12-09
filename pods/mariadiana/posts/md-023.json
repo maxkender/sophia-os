@@ -18,7 +18,8 @@
   "hr": "Slike djece koje mi slamaju srce",
   "lv": "Bērnu gleznas, kas salauž man sirdi",
   "ro": "Tablouri cu copii care îmi frâng inima",
-  "pt-BR": "Pinturas de crianças que partem meu coração"
+  "pt-BR": "Pinturas de crianças que partem meu coração",
+  "cs": "Obrazy dětí, které mi lámou srdce"
  },
  "legendes": {
   "en": "#arthistory #painting #goya #vangogh #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #goya #vangogh #muzej",
   "lv": "#mākslasvēsture #glezniecība #goya #vangogh #muzejs",
   "ro": "#istoriaartei #pictură #goya #vangogh #muzeu",
-  "pt-BR": "#históriadaarte #pintura #goya #vangogh #museu"
+  "pt-BR": "#históriadaarte #pintura #goya #vangogh #museu",
+  "cs": "#dejinyumeni #malirstvi #goya #vangogh #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas de crianças que partem meu coração"
+   },
+   "cs": {
+    "titre": "Obrazy dětí, které mi lámou srdce"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "A condessa de Altamira e sua filha",
     "texte": "mostra a mãe do pequeno Manuel Osorio, o menino que Goya pintou de vermelho. Aqui ela segura a filhinha, María Agustina, numa nuvem de seda rosa. Goya pintou a família inteira em 1787 e 1788.",
+    "artiste": "Francisco Goya"
+   },
+   "cs": {
+    "titre": "Hraběnka z Altamiry s dcerou",
+    "texte": "ukazuje matku malého Manuela Osoria, chlapce, kterého Goya namaloval v červeném. Zde drží svou dceru, nemluvně Marii Agustinu, v oblaku růžového hedvábí. Goya namaloval celou rodinu v letech 1787 a 1788.",
     "artiste": "Francisco Goya"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Crianças do campo",
     "texte": "são três crianças pobres juntando lenha ao entardecer, pintadas em 1787. Foi um dos últimos quadros de Gainsborough: ele morreu no ano seguinte.",
     "artiste": "Thomas Gainsborough"
+   },
+   "cs": {
+    "titre": "Děti z chaloupky",
+    "texte": "jsou tři chudé děti sbírající dříví za soumraku, namalované roku 1787. Byl to jeden z posledních obrazů, které Gainsborough vytvořil: zemřel následujícího roku.",
+    "artiste": "Thomas Gainsborough"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "A Virgem menina",
     "texte": "é Maria ainda pequena, rezando com a costura largada no colo. Zurbarán a pintou por volta de 1632, num quarto iluminado como um palco. Só notei os pequenos lírios e rosas ao lado dela graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Francisco de Zurbarán"
+   },
+   "cs": {
+    "titre": "Mladá Panna",
+    "texte": "je Marie jako malá holčička, modlící se, s šitím odloženým na klíně. Zurbarán ji namaloval kolem roku 1632 v pokoji osvětleném jako jeviště. Malé lilie a růže vedle ní jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Francisco de Zurbarán"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "Madame Roulin e seu bebê",
     "texte": "mostra a esposa do amigo de Van Gogh, o carteiro Joseph Roulin, segurando a filha Marcelle em Arles, em 1888. Van Gogh pintou todos da família. Eles estavam entre as poucas pessoas que foram gentis com ele ali.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Madame Roulinová s dítětem",
+    "texte": "ukazuje manželku Van Goghova přítele, listonoše Josepha Roulina, jak drží dceru Marcelle v Arles roku 1888. Van Gogh namaloval každého člena rodiny. Byli jedni z mála lidí, kteří k němu byli tam laskaví.",
     "artiste": "Vincent van Gogh"
    }
   }

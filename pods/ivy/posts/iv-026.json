@@ -1,0 +1,473 @@
+{
+ "id": "iv-026",
+ "theme": "cuaderno",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7677362701663849736",
+  "vues": 6148,
+  "publie_le": "2026-08-23",
+  "accroche": "Llevas años tomando apuntes MAL y no lo sabías"
+ },
+ "titre": {
+  "es": "5 Formas de tomar apuntes inteligentes",
+  "en": "5 smart ways to take notes",
+  "sr": "5 pametnih načina da pišeš beleške",
+  "hu": "5 okos módszer a jegyzeteléshez",
+  "it": "5 modi intelligenti di prendere appunti",
+  "ro": "5 moduri inteligente de a lua notițe",
+  "de": "5 clevere Arten, Notizen zu machen"
+ },
+ "legendes": {
+  "es": "Guárdalo antes de tu próxima clase 📝✨ #apuntes #estudiar #tipsdeestudio #estudiante #fyp",
+  "en": "Save it before your next class 📝✨ #notes #study #studytips #student #fyp",
+  "sr": "Sačuvaj pre sledećeg časa 📝✨ #beleške #učenje #savetizaučenje #student #fyp",
+  "hu": "Mentsd el a következő óra előtt 📝✨ #jegyzet #tanulás #tanulásitippek #diák #fyp",
+  "it": "Salvalo prima della prossima lezione 📝✨ #appunti #studio #consiglidistudio #studente #fyp",
+  "ro": "Salvează-l înainte de următoarea oră 📝✨ #notite #invatare #sfaturidestudiu #student #fyp",
+  "de": "Speicher es vor deiner nächsten Stunde 📝✨ #notizen #lernen #lerntipps #schule #fyp"
+ },
+ "musique": {
+  "titre": "Say So",
+  "url": "https://www.tiktok.com/music/say-so-6763054442704145158"
+ },
+ "notes": "Remake du post à 6 k vues (23/8/2026) : même accroche et même promesse, une méthode par slide ; ses méthodes reformulées par nous (charting, Cornell, mapas mentales, 80/20) avec Artura en méthode du milieu et son logo. Fait : la méthode Cornell divise la page en idées clés, notes et résumé (Learning Strategies Center, Cornell University) ; Still Life with a Skull and a Writing Quill de Pieter Claesz date de 1628 (notice du Met). Images : objets et tableaux du Met sans IA. 7 langues traduites à la main (9/12).",
+ "oeuvres": {
+  "images/objets/crayon.png": {
+   "musee": "The Met",
+   "id": "210039",
+   "titre": "Pencil with eraser and lead holder (part of a set)",
+   "artiste": "S. Mordan & Co., England",
+   "date": "1848–49",
+   "url": "https://www.metmuseum.org/art/collection/search/210039"
+  },
+  "images/objets/pliages.png": {
+   "musee": "The Met",
+   "id": "78428",
+   "titre": "Models of Paper Folding (Origata tehon)",
+   "artiste": "",
+   "date": "1697",
+   "url": "https://www.metmuseum.org/art/collection/search/78428"
+  },
+  "images/objets/ciseaux-acier.png": {
+   "musee": "The Met",
+   "id": "188525",
+   "titre": "Scissors",
+   "artiste": "Pedro Diaz",
+   "date": "1738 (?)",
+   "url": "https://www.metmuseum.org/art/collection/search/188525"
+  },
+  "images/objets/calendrier.png": {
+   "musee": "The Met",
+   "id": "188867",
+   "titre": "Perpetual calendar",
+   "artiste": "",
+   "date": "possibly 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/188867"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/nature-morte-plume.jpg": {
+   "musee": "The Met",
+   "id": "435904",
+   "titre": "Still Life with a Skull and a Writing Quill",
+   "artiste": "Pieter Claesz",
+   "date": "1628",
+   "url": "https://www.metmuseum.org/art/collection/search/435904"
+  },
+  "images/objets/instruments-dessin.png": {
+   "musee": "The Met",
+   "id": "198857",
+   "titre": "Pocket set of drawing instruments",
+   "artiste": "Peter Dollond",
+   "date": "ca. 1755–60",
+   "url": "https://www.metmuseum.org/art/collection/search/198857"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/objets/chouette-2.png": {
+   "musee": "The Met",
+   "id": "202557",
+   "titre": "Owl",
+   "artiste": "Chelsea Porcelain Manufactory",
+   "date": "1753–58",
+   "url": "https://www.metmuseum.org/art/collection/search/202557"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/crayon.png",
+     "x": 800,
+     "y": 50,
+     "l": 220,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/pliages.png",
+     "x": 680,
+     "y": 980,
+     "l": 300,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/ciseaux-acier.png",
+     "x": 40,
+     "y": 1040,
+     "l": 260,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Llevas años",
+     "tomando apuntes",
+     "MAL?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Have you been",
+     "taking notes",
+     "WRONG for years?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Godinama",
+     "pišeš beleške",
+     "POGREŠNO?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Évek óta",
+     "ROSSZUL",
+     "jegyzetelsz?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Prendi appunti",
+     "MALE",
+     "da anni?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Iei notițe",
+     "GREȘIT",
+     "de ani de zile?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Machst du seit",
+     "Jahren FALSCHE",
+     "Notizen?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/calendrier.png",
+     "x": 100,
+     "y": 870,
+     "l": 270,
+     "rot": -5
+    }
+   ],
+   "es": {
+    "titre": "Charting: cuadros",
+    "texte": "Divide la página en columnas según las categorías de tu tema",
+    "encadre": "Excelente para **comparar información** y aprender en poco tiempo"
+   },
+   "en": {
+    "titre": "Charting: tables",
+    "texte": "Split the page into columns by the categories of your topic",
+    "encadre": "Great for **comparing information** and learning fast"
+   },
+   "sr": {
+    "titre": "Charting: tabele",
+    "texte": "Podeli stranu na kolone prema kategorijama teme",
+    "encadre": "Odlično za **poređenje podataka** i brzo učenje"
+   },
+   "hu": {
+    "titre": "Charting: táblázat",
+    "texte": "Oszd oszlopokra az oldalt a téma kategóriái szerint",
+    "encadre": "Remek az **információk összehasonlítására** és a gyors tanulásra"
+   },
+   "it": {
+    "titre": "Charting: tabelle",
+    "texte": "Dividi la pagina in colonne secondo le categorie del tema",
+    "encadre": "Ottimo per **confrontare le informazioni** e imparare in poco tempo"
+   },
+   "ro": {
+    "titre": "Charting: tabele",
+    "texte": "Împarte pagina în coloane după categoriile temei",
+    "encadre": "Excelent pentru **a compara informații** și a învăța repede"
+   },
+   "de": {
+    "titre": "Charting: Tabellen",
+    "texte": "Teile die Seite nach den Kategorien deines Themas in Spalten",
+    "encadre": "Ideal, um **Informationen zu vergleichen** und schnell zu lernen"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 90,
+     "y": 850,
+     "l": 280,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "El método Cornell",
+    "texte": "Divide la hoja en tres zonas: ideas clave, notas completas y resumen",
+    "encadre": "Te obliga a **procesar** la información, no solo a copiarla"
+   },
+   "en": {
+    "titre": "The Cornell method",
+    "texte": "Split the sheet into three zones: key ideas, full notes and summary",
+    "encadre": "It makes you **process** the information, not just copy it"
+   },
+   "sr": {
+    "titre": "Kornel metod",
+    "texte": "Podeli list na tri zone: ključne ideje, beleške i rezime",
+    "encadre": "Teraju te da **obradiš** informacije, a ne samo da ih prepišeš"
+   },
+   "hu": {
+    "titre": "A Cornell-módszer",
+    "texte": "Oszd három részre a lapot: kulcsötletek, jegyzetek és összefoglaló",
+    "encadre": "Arra kényszerít, hogy **feldolgozd** az információt, ne csak lemásold"
+   },
+   "it": {
+    "titre": "Il metodo Cornell",
+    "texte": "Dividi il foglio in tre zone: idee chiave, appunti completi e riassunto",
+    "encadre": "Ti obbliga a **elaborare** le informazioni, non solo a copiarle"
+   },
+   "ro": {
+    "titre": "Metoda Cornell",
+    "texte": "Împarte foaia în trei zone: idei-cheie, notițe complete și rezumat",
+    "encadre": "Te obligă să **procesezi** informația, nu doar s-o copiezi"
+   },
+   "de": {
+    "titre": "Die Cornell-Methode",
+    "texte": "Teile das Blatt in drei Zonen: Kernideen, ausführliche Notizen und Zusammenfassung",
+    "encadre": "Sie zwingt dich, die Informationen zu **verarbeiten**, statt sie nur abzuschreiben"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/nature-morte-plume.jpg",
+     "x": 50,
+     "y": 820,
+     "l": 340,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 860,
+     "y": 60,
+     "l": 150
+    }
+   ],
+   "es": {
+    "titre": "Mira antes de anotar",
+    "texte": "Practica tus apuntes con una obra al día",
+    "encadre": "Con **Artura** descubres una obra al día, como Naturaleza muerta con una calavera y una pluma de Pieter Claesz (1628)"
+   },
+   "en": {
+    "titre": "Look before you write",
+    "texte": "Practise your notes with one artwork a day",
+    "encadre": "With **Artura** you discover one artwork a day, like Pieter Claesz's Still Life with a Skull and a Writing Quill (1628)"
+   },
+   "sr": {
+    "titre": "Pogledaj pre nego što zapišeš",
+    "texte": "Vežbaj beleške uz jedno delo dnevno",
+    "encadre": "Uz **Arturu** svakog dana otkrivaš jedno delo, poput Pitera Klasa Mrtve prirode sa lobanjom i perom (1628)"
+   },
+   "hu": {
+    "titre": "Nézz, mielőtt írsz",
+    "texte": "Gyakorold a jegyzetelést napi egy műalkotással",
+    "encadre": "Az **Arturával** minden nap felfedezel egy művet, például Pieter Claesz Csendélet koponyával és lúdtollal című képét (1628)"
+   },
+   "it": {
+    "titre": "Guarda prima di scrivere",
+    "texte": "Allena i tuoi appunti con un'opera al giorno",
+    "encadre": "Con **Artura** scopri un'opera al giorno, come Natura morta con teschio e penna d'oca di Pieter Claesz (1628)"
+   },
+   "ro": {
+    "titre": "Privește înainte să scrii",
+    "texte": "Exersează-ți notițele cu o operă pe zi",
+    "encadre": "Cu **Artura** descoperi o operă pe zi, precum Natură moartă cu un craniu și o pană de Pieter Claesz (1628)"
+   },
+   "de": {
+    "titre": "Schau hin, bevor du schreibst",
+    "texte": "Übe das Mitschreiben mit einem Kunstwerk pro Tag",
+    "encadre": "Mit **Artura** entdeckst du jeden Tag ein Werk, etwa Pieter Claesz' Stillleben mit Totenkopf und Schreibfeder (1628)"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/instruments-dessin.png",
+     "x": 100,
+     "y": 870,
+     "l": 280,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Mapas mentales",
+    "texte": "Ideal para temas con muchas conexiones",
+    "encadre": "Ver las conexiones te ayuda a **recordar** más"
+   },
+   "en": {
+    "titre": "Mind maps",
+    "texte": "Ideal for topics with many connections",
+    "encadre": "Seeing the links helps you **remember** more"
+   },
+   "sr": {
+    "titre": "Mentalne mape",
+    "texte": "Idealno za teme sa mnogo veza",
+    "encadre": "Kad vidiš veze, lakše **pamtiš**"
+   },
+   "hu": {
+    "titre": "Gondolattérképek",
+    "texte": "Ideális sok összefüggést tartalmazó témákhoz",
+    "encadre": "Ha látod a kapcsolatokat, könnyebben **emlékszel**"
+   },
+   "it": {
+    "titre": "Mappe mentali",
+    "texte": "Ideali per argomenti con molti collegamenti",
+    "encadre": "Vedere i collegamenti ti aiuta a **ricordare** di più"
+   },
+   "ro": {
+    "titre": "Hărți mentale",
+    "texte": "Ideale pentru teme cu multe legături",
+    "encadre": "Când vezi legăturile, **îți amintești** mai ușor"
+   },
+   "de": {
+    "titre": "Mindmaps",
+    "texte": "Ideal für Themen mit vielen Verbindungen",
+    "encadre": "Wenn du die Zusammenhänge siehst, **merkst du dir** mehr"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 110,
+     "y": 880,
+     "l": 260,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "La regla 80/20",
+    "texte": "No apuntes todo: anota lo que el profe repite, enfatiza o escribe en la pizarra",
+    "encadre": "Así captas **lo esencial** sin perder el hilo de la clase"
+   },
+   "en": {
+    "titre": "The 80/20 rule",
+    "texte": "Don't write everything down: note what the teacher repeats, stresses or writes on the board",
+    "encadre": "That way you catch **the essentials** without losing the thread"
+   },
+   "sr": {
+    "titre": "Pravilo 80/20",
+    "texte": "Ne zapisuj sve: zapiši ono što profesor ponavlja, naglašava ili piše na tabli",
+    "encadre": "Tako hvataš **suštinu** bez gubljenja niti"
+   },
+   "hu": {
+    "titre": "A 80/20-as szabály",
+    "texte": "Ne írj le mindent: azt jegyezd fel, amit a tanár ismétel, hangsúlyoz vagy a táblára ír",
+    "encadre": "Így **a lényeget** kapod el, és nem veszíted el a fonalat"
+   },
+   "it": {
+    "titre": "La regola 80/20",
+    "texte": "Non scrivere tutto: annota ciò che il prof ripete, sottolinea o scrive alla lavagna",
+    "encadre": "Così cogli **l'essenziale** senza perdere il filo"
+   },
+   "ro": {
+    "titre": "Regula 80/20",
+    "texte": "Nu nota tot: notează ce repetă profesorul, ce subliniază sau scrie pe tablă",
+    "encadre": "Așa prinzi **esențialul** fără să pierzi firul"
+   },
+   "de": {
+    "titre": "Die 80/20-Regel",
+    "texte": "Schreib nicht alles auf: notiere, was die Lehrkraft wiederholt, betont oder an die Tafel schreibt",
+    "encadre": "So erfasst du **das Wesentliche**, ohne den Faden zu verlieren"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/chouette-2.png",
+     "x": 750,
+     "y": 720,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "Estudia inteligente, no improvisado"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Study smart, don't improvise"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Uči pametno, ne improvizuj"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Tanulj okosan, ne rögtönözz"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Studia con metodo, non improvvisare"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Învață inteligent, nu improviza"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Lerne klug, statt zu improvisieren"
+    ]
+   }
+  }
+ ]
+}

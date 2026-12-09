@@ -18,7 +18,8 @@
   "hr": "Slike koje nalikuju samoći",
   "lv": "Gleznas, kas atgādina vientulību",
   "ro": "Tablouri care seamănă cu singurătatea",
-  "pt-BR": "Pinturas que parecem solidão"
+  "pt-BR": "Pinturas que parecem solidão",
+  "cs": "Obrazy jako samota"
  },
  "legendes": {
   "en": "#arthistory #painting #degas #vangogh #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #degas #vangogh #muzej",
   "lv": "#mākslasvēsture #glezniecība #degas #vangogh #muzejs",
   "ro": "#istoriaartei #pictura #degas #vangogh #muzeu",
-  "pt-BR": "#históriadaarte #pintura #degas #vangogh #museu"
+  "pt-BR": "#históriadaarte #pintura #degas #vangogh #museu",
+  "cs": "#dejinyumeni #malirstvi #degas #vangogh #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem solidão"
+   },
+   "cs": {
+    "titre": "Obrazy jako samota"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Mulher sentada ao lado de um vaso de flores",
     "texte": "empurra a modelo para a beirada, enquanto um buquê enorme ocupa o centro. Ela desvia o olhar de tudo, perdida em pensamentos. Degas o assinou em 1865, e talvez seja Madame Valpinçon, esposa de um grande amigo.",
+    "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Žena sedící u vázy s květinami",
+    "texte": "tlačí svou modelku na samý okraj, zatímco střed zabírá obrovská kytice. Dívá se pryč od všeho, ztracená v myšlenkách. Degas ho podepsal roku 1865 a může zobrazovat paní Valpinçonovou, manželku blízkého přítele.",
     "artiste": "Edgar Degas"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Sapatos",
     "texte": "foi pintado em Arles em 1888: só um par de botas gastas num chão de ladrilhos. Van Gogh pintou sapatos várias vezes, como se eles pudessem contar a história de quem andou com eles.",
     "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Boty",
+    "texte": "byly namalovány v Arles roku 1888: jen pár ošoupaných bot na dlážděné podlaze. Van Gogh maloval boty znovu a znovu, jako by mohly vyprávět příběh lidí, kteří v nich chodili.",
+    "artiste": "Vincent van Gogh"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Rua Eugène Moussoir em Moret: inverno",
     "texte": "é uma rua quase vazia da cidadezinha onde Sisley viveu seus últimos anos. Ele a pintou sob a neve em 1891, com apenas algumas figurinhas se afastando.",
     "artiste": "Alfred Sisley"
+   },
+   "cs": {
+    "titre": "Rue Eugène Moussoir v Moretu: zima",
+    "texte": "je téměř prázdná ulice v městečku, kde Sisley prožil poslední léta. Namaloval ji pod sněhem roku 1891, jen s několika drobnými postavami, které odcházejí.",
+    "artiste": "Alfred Sisley"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Lachrymae",
     "texte": "quer dizer lágrimas. Uma mulher de preto se apoia numa coluna ao lado de um túmulo, segurando uma coroa de flores. Leighton a pintou nos seus últimos anos; ele morreu em 1896, um dia depois de receber o título de lorde. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Frederic Leighton"
+   },
+   "cs": {
+    "titre": "Lachrymae",
+    "texte": "znamená slzy. Žena v černém se opírá o sloup vedle hrobky a drží věnec. Leighton ho namaloval v posledních letech; zemřel roku 1896, den poté, co byl povýšen do šlechtického stavu. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
     "artiste": "Frederic Leighton"
    }
   }

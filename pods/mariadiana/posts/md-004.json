@@ -17,7 +17,8 @@
   "hr": "Slike koje mi slamaju srce",
   "lv": "Gleznas, kas man salauž sirdi",
   "ro": "Picturi care îmi frâng inima",
-  "pt-BR": "Pinturas que parecem um coração partido"
+  "pt-BR": "Pinturas que parecem um coração partido",
+  "cs": "Obrazy, které působí jako zlomené srdce"
  },
  "legendes": {
   "en": "#arthistory #painting #goya #jacqueslouisdavid #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #umjetnost #goya #muzej",
   "lv": "#mākslasvēsture #glezniecība #māksla #goija #muzejs",
   "ro": "#istoriaartei #pictura #arta #goya #muzeu",
-  "pt-BR": "#históriadaarte #pintura #goya #jacqueslouisdavid #museu"
+  "pt-BR": "#históriadaarte #pintura #goya #jacqueslouisdavid #museu",
+  "cs": "#dejinyumeni #malirstvi #goya #jacqueslouisdavid #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem um coração partido"
+   },
+   "cs": {
+    "titre": "Obrazy, které působí jako zlomené srdce"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "Joana d'Arc",
     "texte": "ouve suas vozes no jardim dos pais, enquanto três santos flutuam meio transparentes atrás dela. Bastien-Lepage, que era da Lorena como Joana, a pintou em 1879. A mão esquerda dela se estende e parece se dissolver nas folhas.",
+    "artiste": "Jules Bastien-Lepage"
+   },
+   "cs": {
+    "titre": "Jana z Arku",
+    "texte": "slyší své hlasy v zahradě svých rodičů, zatímco za ní se vznášejí tři poloprůhlední svatí. Bastien-Lepage, který pocházel z Lotrinska jako Jana, ji namaloval roku 1879. Její levá ruka se natahuje a zdá se, že se rozpouští v listí.",
     "artiste": "Jules Bastien-Lepage"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "Manuel Osorio",
     "texte": "tinha uns quatro anos quando Goya o pintou de vermelho, com uma pega presa a um barbante e três gatos encarando o pássaro. A pega leva no bico o próprio cartão de visita de Goya. Manuel morreu em 1792, aos oito anos.",
     "artiste": "Francisco Goya"
+   },
+   "cs": {
+    "titre": "Manuel Osorio",
+    "texte": "měl asi čtyři roky, když ho Goya namaloval v červeném, se strakou na provázku a třemi kočkami, které na ptáka zírají. Straka drží v zobáku Goyovu vlastní navštívenku. Manuel zemřel roku 1792 ve věku osmi let.",
+    "artiste": "Francisco Goya"
    }
   },
   {
@@ -284,6 +299,11 @@
     "titre": "Lavoisier e sua esposa",
     "texte": "mostra o pai da química moderna com Marie-Anne, que estudou com David e desenhou as pranchas dos livros dele. Seis anos depois, Lavoisier foi guilhotinado. Aprendi a ver que ela, e não ele, é o centro do quadro no app Artura, uma obra por dia com a sua história.",
     "artiste": "Jacques-Louis David"
+   },
+   "cs": {
+    "titre": "Lavoisier s manželkou",
+    "texte": "ukazuje otce moderní chemie s Marií-Anne, která studovala u Davida a kreslila ilustrace k jeho knihám. O šest let později byl Lavoisier gilotinován. V aplikaci Artura jsem se naučila vidět, že středem obrazu je ona, ne on, jedno dílo denně s jeho příběhem.",
+    "artiste": "Jacques-Louis David"
    }
   },
   {
@@ -342,6 +362,11 @@
    "pt-BR": {
     "titre": "A ilha dos mortos",
     "texte": "foi pintada em 1880 para uma viúva, Marie Berna, que pediu a Böcklin que acrescentasse um caixão e a figura branca de pé no barco. Ele pintou cinco versões. Rachmaninoff depois a transformou em música.",
+    "artiste": "Arnold Böcklin"
+   },
+   "cs": {
+    "titre": "Ostrov mrtvých",
+    "texte": "byl namalován roku 1880 pro vdovu Marii Bernaovou, která Böcklina požádala, aby přidal rakev a bílou postavu stojící v lodi. Namaloval pět verzí. Rachmaninov z něj později udělal hudbu.",
     "artiste": "Arnold Böcklin"
    }
   }

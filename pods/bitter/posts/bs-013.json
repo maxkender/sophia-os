@@ -1,0 +1,560 @@
+{
+ "id": "bs-013",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+  "vues": 131300,
+  "publie_le": "2025-02-17",
+  "accroche": "how roblox games can help you stand out on college apps (son fond seulement)"
+ },
+ "titre": {
+  "en": "skills to learn in high school that will save you in college",
+  "hu": "készségek, amiket érdemes a gimiben megtanulni, mert megmentenek az egyetemen",
+  "sr": "veštine koje treba da naučiš u srednjoj jer će te spasiti na faksu",
+  "it": "abilità da imparare al liceo che ti salveranno all’università",
+  "pt-BR": "habilidades pra aprender no ensino médio que vão te salvar na faculdade",
+  "ro": "abilități de învățat în liceu care te vor salva la facultate",
+  "tr": "lisede öğrenmen gereken, üniversitede hayat kurtaran beceriler"
+ },
+ "legendes": {
+  "en": "save this for later 📌\n\n#highschool #lifeskills #studytok #collegeprep #studentlife",
+  "hu": "mentsd el későbbre 📌\n\n#gimi #középiskola #tanulás #egyetem #diákélet",
+  "sr": "sačuvaj za kasnije 📌\n\n#srednjaskola #vestine #studytok #fakultet #djackizivot",
+  "it": "salvalo per dopo 📌\n\n#liceo #studytok #università #consigli #vitadastudente",
+  "pt-BR": "salva pra depois 📌\n\n#ensinomedio #studytok #faculdade #dicas #vidadeestudante",
+  "ro": "salvează pentru mai târziu 📌\n\n#liceu #studytok #facultate #sfaturi #viatadeelev",
+  "tr": "sonrası için kaydet 📌\n\n#lise #studytok #üniversite #tavsiyeler #öğrencihayatı"
+ },
+ "musique": {
+  "titre": "I Don't Like (un son de ses posts)",
+  "url": "https://www.tiktok.com/music/i-dont-like-7215158167452256258"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4, boîte vide et plus de post prouvé à refaire au 09/12) : une accroche jamais faite chez nous, au format de @bittersheeps (ses listes pour lycéens, son « great for … » en italique sous chaque point). SANS IA : les 5 slides de son post Roblox (7472242238077013291), qui ne se refait pas (des marques), tout leur texte et leurs images effacés sur leur fond blanc. Ses images remplacées par des netsuke du Met déjà détourés (le Met n'était pas joignable le 09/12 : proxy 403) : un lapin, des chats, une carpe, une tortue. Point Sophia en 3e sur 5 (cta A : « i do one short lesson a day », 1re personne) : la phrase vraie et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7472242238077013291/1.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 1
+  },
+  "images/objets/lapin-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59689,
+   "titre": "Rabbit (netsuke), Ōhara Mitsuhiro, mid-19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59689"
+  },
+  "images/siennes/7472242238077013291/2.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 2
+  },
+  "images/objets/chats-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59249,
+   "titre": "Netsuke of Two Cats, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59249"
+  },
+  "images/siennes/7472242238077013291/3.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 3
+  },
+  "images/siennes/7472242238077013291/4.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 4
+  },
+  "images/objets/carpe-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59694,
+   "titre": "Netsuke of Fish on a Seal, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59694"
+  },
+  "images/siennes/7472242238077013291/5.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472242238077013291",
+   "slide": 5
+  },
+  "images/objets/tortue-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59863,
+   "titre": "Netsuke of Boy with Tortoise, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59863"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7472242238077013291/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      430
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#000000",
+     "accent": "#4865A6"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      300,
+      600,
+      480,
+      420
+     ],
+     "src": "images/objets/lapin-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "skills to learn in high school that will *save you* in college"
+   },
+   "hu": {
+    "t": "készségek, amiket érdemes a gimiben megtanulni, mert *megmentenek* az egyetemen"
+   },
+   "sr": {
+    "t": "veštine koje treba da naučiš u srednjoj jer će te *spasiti* na faksu"
+   },
+   "it": {
+    "t": "abilità da imparare al liceo che ti *salveranno* all’università"
+   },
+   "pt-BR": {
+    "t": "habilidades pra aprender no ensino médio que vão te *salvar* na faculdade"
+   },
+   "ro": {
+    "t": "abilități de învățat în liceu care te vor *salva* la facultate"
+   },
+   "tr": {
+    "t": "lisede öğrenmen gereken, üniversitede *hayat kurtaran* beceriler"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#A02C2C"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#A02C2C"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      600,
+      360,
+      420
+     ],
+     "src": "images/objets/chats-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "how to write an email",
+    "n": "to a teacher, a coach, your first boss. a clear subject, one polite line, then what you need. *nobody teaches this* and everyone needs it",
+    "p": "great for *shy* people"
+   },
+   "hu": {
+    "t": "hogyan írj e-mailt",
+    "n": "egy tanárnak, edzőnek, az első főnöködnek. világos tárgy, egy udvarias mondat, aztán az, amire szükséged van. *senki nem tanítja*, pedig mindenkinek kell",
+    "p": "remek a *félénkeknek*"
+   },
+   "sr": {
+    "t": "kako da napišeš mejl",
+    "n": "profesoru, treneru, prvom šefu. jasan naslov, jedna ljubazna rečenica, pa ono što ti treba. *niko ovo ne uči*, a svima treba",
+    "p": "odlično za *stidljive*"
+   },
+   "it": {
+    "t": "come scrivere un’email",
+    "n": "a un prof, a un allenatore, al tuo primo capo. un oggetto chiaro, una frase gentile, poi quello che ti serve. *nessuno lo insegna* e serve a tutti",
+    "p": "perfetto per i *timidi*"
+   },
+   "pt-BR": {
+    "t": "como escrever um e-mail",
+    "n": "pra um professor, um técnico, seu primeiro chefe. um assunto claro, uma frase educada e depois o que você precisa. *ninguém ensina isso* e todo mundo precisa",
+    "p": "ótimo pra quem é *tímido*"
+   },
+   "ro": {
+    "t": "cum să scrii un e-mail",
+    "n": "unui profesor, unui antrenor, primului tău șef. un subiect clar, o frază politicoasă, apoi de ce ai nevoie. *nimeni nu te învață asta* și toată lumea are nevoie",
+    "p": "perfect pentru cei *timizi*"
+   },
+   "tr": {
+    "t": "e-posta nasıl yazılır",
+    "n": "bir öğretmene, bir koça, ilk patronuna. net bir konu, kibar bir cümle, sonra ne istediğin. *bunu kimse öğretmiyor* ama herkesin işine yarıyor",
+    "p": "*utangaçlar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      520,
+      470
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#4865A6"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      890,
+      520,
+      110
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#4865A6"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "learning on your own",
+    "n": "i do one short lesson a day in the *Sophia* app: history, philosophy, science… written by teachers, with a quiz after each one. ten minutes a day!",
+    "p": "great for *curious* people"
+   },
+   "hu": {
+    "t": "tanulj magadtól",
+    "n": "naponta elvégzek egy rövid leckét a *Sophia* appban: történelem, filozófia, tudomány… tanárok írják, és mindegyik után van egy kvíz. napi tíz perc!",
+    "p": "remek a *kíváncsiaknak*"
+   },
+   "sr": {
+    "t": "uči na svoju ruku",
+    "n": "svaki dan uradim jednu kratku lekciju u aplikaciji *Sophia*: istorija, filozofija, nauka… pišu ih profesori, a posle svake ide kviz. deset minuta dnevno!",
+    "p": "odlično za *radoznale*"
+   },
+   "it": {
+    "t": "imparare per conto tuo",
+    "n": "faccio una breve lezione al giorno sull’app *Sophia*: storia, filosofia, scienze… scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno!",
+    "p": "perfetto per i *curiosi*"
+   },
+   "pt-BR": {
+    "t": "aprender por conta própria",
+    "n": "faço uma lição curtinha por dia no app *Sophia*: história, filosofia, ciência… escritas por professores, com um quiz depois de cada uma. dez minutos por dia!",
+    "p": "ótimo pra quem é *curioso*"
+   },
+   "ro": {
+    "t": "să înveți pe cont propriu",
+    "n": "fac o lecție scurtă pe zi în aplicația *Sophia*: istorie, filozofie, științe… scrise de profesori, cu un quiz după fiecare. zece minute pe zi!",
+    "p": "perfect pentru cei *curioși*"
+   },
+   "tr": {
+    "t": "kendi kendine öğrenmek",
+    "n": "*Sophia* uygulamasında her gün kısa bir ders yapıyorum: tarih, felsefe, bilim… öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika!",
+    "p": "*meraklılar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#E49548"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#E49548"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      640,
+      660,
+      400,
+      360
+     ],
+     "src": "images/objets/carpe-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "cooking 3 real meals",
+    "n": "pasta, eggs, a stir-fry. if you can cook *three things*, you’ll never have to live on instant noodles",
+    "p": "great for *future roommates*"
+   },
+   "hu": {
+    "t": "3 igazi étel főzése",
+    "n": "tészta, tojás, serpenyős zöldség. ha *három dolgot* meg tudsz főzni, sosem kell instant tésztán élned",
+    "p": "remek a *leendő lakótársaknak*"
+   },
+   "sr": {
+    "t": "kuvanje 3 prava jela",
+    "n": "pasta, jaja, povrće iz tiganja. ako znaš da skuvaš *tri stvari*, nikad nećeš morati da živiš na instant rezancima",
+    "p": "odlično za *buduće cimere*"
+   },
+   "it": {
+    "t": "cucinare 3 piatti veri",
+    "n": "pasta, uova, verdure saltate. se sai cucinare *tre cose*, non dovrai mai vivere di noodles istantanei",
+    "p": "perfetto per i *futuri coinquilini*"
+   },
+   "pt-BR": {
+    "t": "cozinhar 3 pratos de verdade",
+    "n": "macarrão, ovos, legumes refogados. se você sabe fazer *três coisas*, nunca vai precisar viver de macarrão instantâneo",
+    "p": "ótimo pra *futuros colegas de quarto*"
+   },
+   "ro": {
+    "t": "să gătești 3 mâncăruri adevărate",
+    "n": "paste, ouă, legume la tigaie. dacă știi să gătești *trei lucruri*, n-o să mai trăiești niciodată din tăiței instant",
+    "p": "perfect pentru *viitorii colegi de cameră*"
+   },
+   "tr": {
+    "t": "3 gerçek yemek pişirmek",
+    "n": "makarna, yumurta, sebze sote. *üç şey* pişirebiliyorsan, asla hazır erişteyle yaşamak zorunda kalmazsın",
+    "p": "*gelecekteki ev arkadaşları* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472242238077013291/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#497E51"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#497E51"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      620,
+      360,
+      400
+     ],
+     "src": "images/objets/tortue-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "managing your money",
+    "n": "write down everything you spend for one month. you’ll be *shocked* where it all goes",
+    "p": "great for *first jobs*"
+   },
+   "hu": {
+    "t": "bánni a pénzzel",
+    "n": "egy hónapig írj fel mindent, amit elköltesz. *meg fogsz lepődni*, hová megy el",
+    "p": "remek az *első munkahelyhez*"
+   },
+   "sr": {
+    "t": "upravljanje novcem",
+    "n": "mesec dana zapisuj sve što potrošiš. *iznenadićeš se* gde sve ode",
+    "p": "odlično za *prvi posao*"
+   },
+   "it": {
+    "t": "gestire i soldi",
+    "n": "per un mese scrivi tutto quello che spendi. non crederai a *dove finiscono*",
+    "p": "perfetto per il *primo lavoro*"
+   },
+   "pt-BR": {
+    "t": "cuidar do seu dinheiro",
+    "n": "anota tudo o que você gasta durante um mês. você não vai acreditar *pra onde vai*",
+    "p": "ótimo pro *primeiro emprego*"
+   },
+   "ro": {
+    "t": "să-ți gestionezi banii",
+    "n": "timp de o lună, notează tot ce cheltuiești. *o să te șocheze* unde se duc",
+    "p": "perfect pentru *primul job*"
+   },
+   "tr": {
+    "t": "paranı yönetmek",
+    "n": "bir ay boyunca harcadığın her şeyi yaz. paranın nereye gittiğini görünce *şok olacaksın*",
+    "p": "*ilk iş* için harika"
+   }
+  }
+ ]
+}

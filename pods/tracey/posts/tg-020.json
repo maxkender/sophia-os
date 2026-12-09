@@ -11,7 +11,9 @@
   "hu": "10/10 hobbi, amitől okosabb leszel, ha adhd-s vagy",
   "it": "10/10 hobby che ti rendono più intelligente se hai l'adhd",
   "pt-BR": "10/10 hobbies que te deixam mais inteligente se você tem tdah",
-  "sr": "10/10 hobija od kojih postaješ pametniji ako imaš adhd"
+  "sr": "10/10 hobija od kojih postaješ pametniji ako imaš adhd",
+  "cs": "10/10 koníčků, díky kterým budeš chytřejší s adhd",
+  "lv": "10/10 hobiji, kas tevi padara gudrāku, ja tev ir adhd"
  },
  "legendes": {
   "en": "#adhd #hobbies #learning #focus #brain",
@@ -23,7 +25,9 @@
   "hu": "#adhd #hobbi #tanulás #fókusz #agy",
   "it": "#adhd #hobby #imparare #concentrazione #cervello",
   "pt-BR": "#tdah #hobbies #aprender #foco #cerebro",
-  "sr": "#adhd #hobi #učenje #fokus #mozak"
+  "sr": "#adhd #hobi #učenje #fokus #mozak",
+  "cs": "#adhd #konicky #uceni #fokus #mozek",
+  "lv": "#adhd #hobiji #mācīšanās #fokuss #smadzenes"
  },
  "musique": {
   "titre": "original sound",
@@ -77,6 +81,14 @@
    "sr": {
     "titre": "10/10 hobija od kojih postaješ\npametniji ako imaš adhd",
     "note": "(potvrđeno neuronaukom)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, díky kterým\nbudeš chytřejší s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas tevi padara\ngudrāku, ja tev ir adhd",
+    "note": "(balstīts neirozinātnē)"
    }
   },
   {
@@ -164,6 +176,22 @@
      "odmah čuješ kad je nota pogrešna, a svaka naučena pesma je jasan _nivo više_"
     ],
     "chute": "jedna pesma, deset minuta dnevno"
+   },
+   "cs": {
+    "nom": "učení na klavír",
+    "accroche": "obě ruce, _nové noty_, _okamžitý zvuk_",
+    "colonne": [
+     "hned slyšíš, když je nota špatně, a každá naučená písnička je jasný _level up_"
+    ],
+    "chute": "jedna písnička, deset minut denně"
+   },
+   "lv": {
+    "nom": "klavieru spēle",
+    "accroche": "abas rokas, _jaunas notis_, _skaņa uzreiz_",
+    "colonne": [
+     "uzreiz dzirdi, ja nots ir nepareiza, un katra apgūtā dziesma ir skaidrs _līmenis augšup_"
+    ],
+    "chute": "viena dziesma, desmit minūtes dienā"
    }
   },
   {
@@ -261,6 +289,24 @@
      "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
     ],
     "chute": "počni sa jednom slikom dnevno"
+   },
+   "cs": {
+    "nom": "učení dějin umění",
+    "accroche": "po jednom obraze, po _jednom příběhu_",
+    "colonne": [
+     "každý obraz tě naučí kus historie, jednu techniku a jeden skrytý detail",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "začni jedním obrazem denně"
+   },
+   "lv": {
+    "nom": "mākslas vēstures mācīšanās",
+    "accroche": "pa vienai gleznai, pa _vienam stāstam_",
+    "colonne": [
+     "katra glezna iemāca nedaudz vēstures, vienu tehniku un vienu slēptu detaļu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "sāc ar vienu gleznu dienā"
    }
   },
   {
@@ -348,6 +394,22 @@
      "pronaći jednu novu zvezdu ili planetu svake noći daje radoznalom mozgu malu _misiju_"
     ],
     "chute": "idi negde u mrak i potraži jedno sazvežđe"
+   },
+   "cs": {
+    "nom": "pozorování hvězd",
+    "accroche": "obloha je _mapa_, kterou se můžeš _naučit_",
+    "colonne": [
+     "najít každou noc jednu novou hvězdu nebo planetu dá zvídavému mozku malou _misi_"
+    ],
+    "chute": "jeď někam do tmy a najdi jedno souhvězdí"
+   },
+   "lv": {
+    "nom": "zvaigžņu vērošana",
+    "accroche": "debesis ir _karte_, ko vari _apgūt_",
+    "colonne": [
+     "atrast katru nakti vienu jaunu zvaigzni vai planētu dod zinātkārām smadzenēm nelielu _misiju_"
+    ],
+    "chute": "dodies uz tumšu vietu un atrodi vienu zvaigznāju"
    }
   },
   {
@@ -568,6 +630,22 @@
      "svaki upisan broj je mala pobeda, i uvek tačno znaš _šta je ostalo_"
     ],
     "chute": "počni sa lakim, teški dolaze brzo"
+   },
+   "cs": {
+    "nom": "sudoku",
+    "accroche": "devět polí, _jedno pravidlo_, _žádné hádání_",
+    "colonne": [
+     "každé vložené číslo je malé vítězství a vždy přesně víš, _co zbývá_"
+    ],
+    "chute": "začni těmi lehkými, těžké půjdou rychle"
+   },
+   "lv": {
+    "nom": "sudoku",
+    "accroche": "deviņas rūtiņas, _viens noteikums_, _bez minēšanas_",
+    "colonne": [
+     "katrs ievietotais cipars ir neliela uzvara, un tu vienmēr precīzi zini, _kas vēl atlicis_"
+    ],
+    "chute": "sāc ar vieglajiem, grūtie nāk ātri"
    }
   }
  ]

@@ -11,7 +11,7 @@
  *
  * Renvoie aussi `logs` (trace) + `brief` (résumé UI).
  */
-import { scrapePost, scrapeStats, type ScrapedPost } from "./apify.ts";
+import { scrapeStats, scrapeStatsPosts, type ScrapedPost } from "./apify.ts";
 import { requalifierClassementComptes } from "./classement_comptes.ts";
 import { lireParLots, lireTout } from "./lots.ts";
 import { enregistrerProfil } from "./profil_compte.ts";
@@ -33,6 +33,15 @@ const MAX_DELTA_LANGUE = 18;
 const COHERENCE_HEURES = 36;
 /** Max d’entrées détaillées dans le brief (UI). */
 const BRIEF_TOP = 12;
+/**
+ * Bornes de temps d'un compte, sous l'idle Edge de 150 s (9/12 : deux liens
+ * vm.tiktok.com mal collés faisaient tourner le repli Apify ~5 min ; l'Edge
+ * coupait le worker avant qu'il écrive le curseur, et la file de nuit est
+ * restée sur @martina.lee348 de 01h à 10h, 724 comptes jamais relevés).
+ */
+const RESOLUTION_LIEN_MS = 10_000;
+const REPLI_POST_MS = 40_000;
+const BUDGET_COMPTE_MS = 90_000;
 
 /**
  * L'ELO par langue d'un contenu ne bouge plus : le placement d'un post se joue
@@ -156,11 +165,40 @@ function idDuLien(url: string): string {
   return url.match(/\/(?:photo|video)\/(\d+)/)?.[1] ?? url;
 }
 
+/**
+ * L'ID TikTok d'un lien de post (`/photo/<id>` ou `/video/<id>`), sinon null :
+ * texte de slides collé à la place du lien, lien court cassé
+ * (`vm.tiktok.com/ZN8QsMspD/www.tiktok.com/@…`). Sans ID, le repli post par
+ * post ne peut rien trouver, et Apify met des minutes à le dire.
+ */
+export function idPostTikTok(url: string | null | undefined): string | null {
+  return url?.match(/\/(?:photo|video)\/(\d{8,})/)?.[1] ?? null;
+}
+
+/** Rejette si `p` dépasse `ms` (la promesse d'origine continue, sans effet). */
+async function avantDelai<T>(p: Promise<T>, ms: number, quoi: string): Promise<T> {
+  let minuteur: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([
+      p,
+      new Promise<never>((_, rejeter) => {
+        minuteur = setTimeout(
+          () => rejeter(new Error(`${quoi} : plus de ${Math.round(ms / 1000)} s`)),
+          ms,
+        );
+      }),
+    ]);
+  } finally {
+    clearTimeout(minuteur);
+  }
+}
+
 async function resoudreLien(url: string): Promise<string> {
   if (!/\/\/(?:vm|vt)\.tiktok\.com/i.test(url)) return url;
   try {
     const res = await fetch(url, {
       redirect: "follow",
+      signal: AbortSignal.timeout(RESOLUTION_LIEN_MS),
       headers: {
         "user-agent":
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36",
@@ -352,6 +390,7 @@ async function releverStatsFenetre(
   for (const compte of comptes ?? []) {
     const handle = compte.handle_tiktok as string;
     const liste = parCompte.get(compte.id) ?? [];
+    const debutCompte = Date.now();
     let relevesCompte = 0;
     let sansMatchCompte = 0;
     try {
@@ -383,18 +422,38 @@ async function releverStatsFenetre(
         let via: "url" | "fallbackUrl" | "coherence" | null = match ? "url" : null;
 
         if (!match) {
-          try {
-            const seuls = await scrapePost(passage.publie_url);
-            if (seuls[0]?.stats) {
-              match = seuls[0];
-              via = "fallbackUrl";
-            }
-          } catch (e) {
+          // Repli post par post : seulement sur un vrai lien de post, borné en
+          // temps, compteurs seuls (sans télécharger les images du slideshow).
+          const idPost = idPostTikTok(complet);
+          if (!idPost) {
             journal.push(
               "warn",
-              `@${handle} — scrapePost échoué`,
-              e instanceof Error ? e.message : String(e),
+              `@${handle} — lien sans ID de post, pas de repli`,
+              `${passage.id.slice(0, 8)} · ${passage.publie_url.slice(0, 80)}`,
             );
+          } else if (Date.now() - debutCompte > BUDGET_COMPTE_MS) {
+            journal.push(
+              "warn",
+              `@${handle} — temps du compte épuisé, pas de repli`,
+              passage.id.slice(0, 8),
+            );
+          } else {
+            try {
+              const seuls = await avantDelai(scrapeStatsPosts([complet]), REPLI_POST_MS, "repli Apify");
+              const trouve =
+                seuls.find((p) => p.postId === idPost || idDuLien(p.webVideoUrl) === idPost) ??
+                (seuls.length === 1 ? seuls[0] : null);
+              if (trouve?.stats) {
+                match = trouve;
+                via = "fallbackUrl";
+              }
+            } catch (e) {
+              journal.push(
+                "warn",
+                `@${handle} — scrapePost échoué`,
+                e instanceof Error ? e.message : String(e),
+              );
+            }
           }
         }
 
@@ -1052,9 +1111,38 @@ export type EloDernierRun = {
   comptesLot?: string[];
   erreurs?: Array<{ compteId: string; handle: string; erreur: string }>;
   snapshot?: unknown;
+  classement?: unknown;
   idle?: boolean;
   detail?: string;
+  /** Numéro de la tentative en cours sur `offset` (1 = première). */
+  essais?: number;
+  /** Comptes sautés pendant ce drain, après des coupures répétées. */
+  sautes?: Array<{ offset: number; handle: string | null; at: string; coupures: number }>;
 };
+
+/** Coupures tolérées sur un même compte avant de le sauter. */
+export const DRAIN_COUPURES_MAX = 2;
+
+/**
+ * Où reprendre le drain. Un heartbeat resté `busy` sur ce même offset veut
+ * dire que le worker précédent est mort dessus (coupure Edge à 150 s, avant
+ * d'avoir écrit le curseur). Après DRAIN_COUPURES_MAX coupures sur le même
+ * compte, on le saute : un seul compte ne doit plus geler toute la file
+ * (9/12 : @martina.lee348, file arrêtée 9 h à l'offset 165 sur 889).
+ */
+export function repriseDrainElo(
+  prev: EloDernierRun | null,
+  offset: number,
+  restart: boolean,
+): { offset: number; essais: number; saute: number | null; coupures: number } {
+  const coupures = !restart && prev?.busy === true && prev.offset === offset
+    ? Math.max(1, Math.floor(Number(prev.essais) || 1))
+    : 0;
+  if (coupures >= DRAIN_COUPURES_MAX) {
+    return { offset: offset + 1, essais: 1, saute: offset, coupures };
+  }
+  return { offset, essais: coupures + 1, saute: null, coupures };
+}
 
 export async function lireEloDernierRunReglage(
   supabase: Supabase,

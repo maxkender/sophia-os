@@ -4,6 +4,7 @@
  * Actions (secret cron) :
  *   - passage (toutes les 10 min) : relève les crédits Brevo ; réessaie les emails en file (sauf si Brevo est
  *     sans crédit) ; vérifie auprès de Brevo que les emails acceptés ont bien été délivrés.
+ *     09/12 : alerte Slack à Max si Brevo est sans crédit ou presque, ou si la file déborde (./alerte.ts).
  *   - etat : clé Brevo présente, crédits, compteurs du journal.
  *   - verifier_rattrapage { cle, jour } : pour chaque destinataire de l'email de rattrapage, délivré ou non
  *     (événements Brevo). Écrit le résultat dans le journal. N'envoie rien.
@@ -27,6 +28,8 @@ import {
   texteDepuisHtml,
 } from "../_shared/emails.ts";
 import { emailMessageFin, NE_PLUS_CONTACTER, nePlusContacterEmail } from "../_shared/stop.ts";
+import { jetonSlackFaq, posterSlack } from "../_shared/faq_moteur.ts";
+import { decider, type EtatAlerte } from "./alerte.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 
 type Supabase = ReturnType<typeof serviceClient>;
@@ -172,7 +175,27 @@ async function passage(supabase: Supabase) {
       await supabase.from("emails_envois").update(maj).eq("id", l.id);
     }
   }
+  await alerter(supabase, brevo).catch((e) => console.error(`alerte emails : ${messageErreur(e)}`));
   return { ok: true, ...bilan };
+}
+
+/** Max de l'OS sur Slack (message privé du bot). */
+const MAX_SLACK = "U0BL5FRLBEU";
+
+/** 09/12 : prévient Max (Slack privé) quand Brevo n'a plus de crédit ou presque, ou quand la file déborde. */
+async function alerter(supabase: Supabase, brevo: EtatBrevo) {
+  if (brevo.cle_absente) return;
+  const { count } = await supabase.from("emails_envois").select("id", { count: "exact", head: true })
+    .eq("statut", "en_file").lte("prochain_essai_at", new Date().toISOString());
+  const { data } = await supabase.from("reglages").select("valeur").eq("cle", "emails_alerte").maybeSingle();
+  const d = decider({ credits: brevo.credits ?? null, sansCredit: !!brevo.sans_credit, enFileDus: count ?? 0 }, (data?.valeur ?? null) as EtatAlerte | null);
+  if (d.texte) {
+    const jeton = jetonSlackFaq();
+    if (!jeton) return console.error("alerte emails : jeton Slack absent");
+    const r = await posterSlack(jeton, MAX_SLACK, d.texte);
+    if (!r.ok) return console.error(`alerte emails : Slack ${r.error}`);
+  }
+  await supabase.from("reglages").upsert({ cle: "emails_alerte", valeur: d.etat, updated_at: new Date().toISOString() }, { onConflict: "cle" });
 }
 
 async function etat(supabase: Supabase) {

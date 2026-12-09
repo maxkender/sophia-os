@@ -4802,23 +4802,30 @@ async function paieMkJoursBonus(supabase: Supabase, par: string | null, contrat:
   if (j.etat !== "NotFunded" || (j.paye ?? 0) > 0) return { ok: false, error: `${j.nom} : ${j.etat}, pas un bonus (à libérer)` };
   const devant = relu.jalons.find((x) => semaineDe(x) !== null && ETATS_FINANCES.includes(x.etat) && !((x.paye ?? 0) > 0) && x.sequence < j.sequence);
   if (!devant) return { ok: false, error: "aucune semaine financée devant : les jours passent par le financement normal" };
-  const p = periodeJalonJours(j.nom, maintenantParis().jour);
-  if (!p) return { ok: false, error: `${j.nom} : période illisible` };
+  const pj = periodeJalonJours(j.nom, maintenantParis().jour);
+  if (!pj) return { ok: false, error: `${j.nom} : période illisible` };
   const garde = echeancePassee(j, new Date());
   if (!garde.ok) return { ok: false, etat: "pas_fini", error: garde.raison };
-  const montant = j.depot ?? 0;
-  if (!(montant > 0) || montant > r.plafond_ligne) return { ok: false, error: `${j.nom} : montant ${montant} $ hors bornes (plafond ${r.plafond_ligne} $)` };
+  // Le montant et la période recalculés aujourd'hui (paie_mk_jours), jamais ceux d'un « Days » créé sur des dates
+  // devenues fausses : ni trop, ni trop peu.
+  const calc = await joursMk(supabase, ajouterJours(pj.fin, 1));
+  const mien = calc.get(posteur.id);
+  if (!mien || !(mien.montant > 0)) return { ok: false, error: `jours jusqu'au ${pj.fin} introuvables (déjà réglés ?)` };
+  const p = { debut: mien.debut, fin: mien.fin };
+  const nom = nomJalonJours(p.debut, p.fin);
+  const montant = Math.round(mien.montant * 100) / 100;
+  if (montant > r.plafond_ligne) return { ok: false, error: `${nom} : montant ${montant} $ au-dessus du plafond (${r.plafond_ligne} $)` };
   const { data: deja } = await supabase.from("paie_mk_jours_regles").select("statut, mode").eq("poster_id", posteur.id).eq("fin", p.fin).maybeSingle();
   if (deja) return { ok: false, deja: true, error: `jours jusqu'au ${p.fin} déjà réglés (${deja.mode}, ${deja.statut})` };
-  if (!confirmer) return { ok: true, simulation: true, contrat, nom: j.nom, montant, semaine_devant: devant.nom };
+  if (!confirmer) return { ok: true, simulation: true, contrat, nom, montant, days_actuel: `${j.nom} (${j.depot ?? "?"} $)`, semaine_devant: devant.nom };
   // Noté AVANT l'envoi : jamais deux fois, même si la réponse d'Upwork se perd.
   const { error: e1 } = await supabase.from("paie_mk_jours_regles").insert({
-    poster_id: posteur.id, contrat_id: contrat, nom: j.nom, debut: p.debut, fin: p.fin, montant, mode: "bonus", statut: "envoi", ref: j.id,
+    poster_id: posteur.id, contrat_id: contrat, nom, debut: p.debut, fin: p.fin, montant, mode: "bonus", statut: "envoi", ref: j.id, detail: mien.detail ?? null,
   });
   if (e1) return { ok: false, error: `déjà en cours ou réglé : ${e1.message}` };
   const envoi = await ecrire(supabase, {
     par, action: "paie_mk_jours_bonus", query: MUTATION_BONUS, tenant: ORG_MK, contrat, montant, compte: COMPTE,
-    variables: { input: { contractId: contrat, amount: montant, comment: `${j.nom} (days before your weekly pay)`, notes: `jours ${j.id}`, type: "BONUS" } },
+    variables: { input: { contractId: contrat, amount: montant, comment: `${nom} (days before your weekly pay)`, notes: `jours ${j.id}`, type: "BONUS" } },
   });
   if (envoi.erreur) {
     await supabase.from("paie_mk_jours_regles").update({ statut: "erreur" }).eq("poster_id", posteur.id).eq("fin", p.fin);
@@ -4827,7 +4834,7 @@ async function paieMkJoursBonus(supabase: Supabase, par: string | null, contrat:
   const invoice = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
   await supabase.from("paie_mk_jours_regles").update({ statut: "fait", ref: invoice ? `${j.id} · facture ${invoice}` : j.id }).eq("poster_id", posteur.id).eq("fin", p.fin);
   const sup = await ecrire(supabase, { par, action: "paie_mk_jours_supprimer", query: MUTATION_SUPPRIMER_JALON, variables: { input: { id: j.id } }, tenant: ORG_MK, contrat });
-  return { ok: true, contrat, nom: j.nom, montant, invoice, days_supprime: !sup.erreur && sup.data?.deleteMilestone === true, ...(sup.erreur ? { erreur_suppression: sup.erreur } : {}) };
+  return { ok: true, contrat, nom, montant, invoice, days_supprime: !sup.erreur && sup.data?.deleteMilestone === true, ...(sup.erreur ? { erreur_suppression: sup.erreur } : {}) };
 }
 
 /** 09/12 (soir) : supprime UN milestone jamais financé (VIk ou MK), relu avant et après. Aucun argent ne bouge. */

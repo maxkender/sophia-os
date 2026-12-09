@@ -1,8 +1,8 @@
 import * as React from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { ChevronDown, ChevronRight, Plus, Trash2 } from "lucide-react";
+import { ChevronDown, ChevronRight, LayoutGrid, Plus, Rows3, Trash2 } from "lucide-react";
 
 import { trierApplications } from "@/components/brand/identiteApplications";
 import { LogoApplication } from "@/components/brand/LogoApplication";
@@ -13,18 +13,22 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { MicroLabel } from "@/components/ui/micro-label";
+import { Segments } from "@/components/ui/segments";
 import { creerLabel, listerLabels, majLabel, supprimerLabel } from "@/features/moteur/api";
 import { definirApplicationsLabel } from "@/features/moteur/apiMultiApp";
 import { useApplication } from "@/features/moteur/ApplicationContext";
 import { nomApplication } from "@/features/moteur/applications";
 import { ficheApplication } from "@/features/moteur/catalogueApplications";
-import { type AnglePlacement, listerAnglesPlacement, listerLabels100Podz, listerPodzDesLabels } from "@/features/moteur/apiAngles";
+import { listerAnglesPlacement, listerLabels100Podz, listerPodzDesLabels } from "@/features/moteur/apiAngles";
+import { AnglesDuLabel } from "@/features/moteur/labels/AnglesDuLabel";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
+import { GrilleLabels } from "@/features/moteur/labels/GrilleLabels";
+import { LabelsAAgir } from "@/features/moteur/labels/LabelsAAgir";
+import { lireRemakesLabels } from "@/features/moteur/labels/pageLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
-import { anglesManquants, estLabelNeuf, type GroupeAngles } from "@/features/moteur/multiapp/angles";
+import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
 import { ApplicationsCard } from "@/features/moteur/multiapp/ApplicationsCard";
-import { CarteAnglesLabel } from "@/features/moteur/multiapp/CarteAnglesLabel";
 import { grouperLabelsParApplication, identiteDuNom } from "@/features/moteur/multiapp/groupesLabels";
 import { LabelApplications } from "@/features/moteur/multiapp/LabelApplications";
 import { ReplisCard } from "@/features/moteur/multiapp/ReplisCard";
@@ -53,29 +57,6 @@ const TD = "py-2 pr-4 align-middle last:pr-0";
 const CLE_TOUS_LABELS = ["labels", "tous"] as const;
 
 type ApplicationListee = ReturnType<typeof useApplication>["applications"][number];
-
-/**
- * 23/11 : les angles du label pour l'application de son groupe (actif, en test, ajout), à la place de l'ancien style
- * d'écriture (thème, prompt, feed). Les mêmes cartes que dans Chaîne → Placement.
- */
-function AnglesDuLabel({ label, applicationId, nomApp, sert, aBlanc }: { label: LabelMoteur; applicationId: string | null; nomApp: string; sert: boolean; aBlanc: boolean }) {
-  const { t } = useTranslation();
-  const angles = useQuery({ queryKey: ["angles-placement"], queryFn: listerAnglesPlacement, enabled: Boolean(applicationId) });
-  if (!applicationId) return <p className="text-xs text-muted-foreground">{t("labelsPage.anglesSansApp")}</p>;
-  if (angles.isError) return <p className="text-xs text-destructive">{(angles.error as Error).message}</p>;
-  if (!angles.data) return <p className="text-xs text-muted-foreground">{t("common.loading")}</p>;
-  const siens = angles.data
-    .filter((a) => a.label_id === label.id && a.application_id === applicationId)
-    .sort((a, b) => a.created_at.localeCompare(b.created_at));
-  const groupe: GroupeAngles<AnglePlacement> = {
-    labelId: label.id,
-    nom: label.nom,
-    sert,
-    actif: siens.find((a) => a.statut === "actif") ?? null,
-    tests: siens.filter((a) => a.statut === "test"),
-  };
-  return <CarteAnglesLabel groupe={groupe} applicationId={applicationId} nomApplication={nomApp} aBlanc={aBlanc} />;
-}
 
 /** Le stock du label pour l'application de son groupe, avec la barre de l'Allocation. */
 function StockLabel({ jours, sert }: { jours: number | null | undefined; sert: boolean }) {
@@ -145,6 +126,9 @@ function LigneLabel({
     ? t("labelsPage.aussiPodzAide", { noms: sesPodz.map((p) => (p.actif ? p.nom : t("labelsPage.podzEnPause", { nom: p.nom }))).join(", ") })
     : undefined;
   const neuf = estLabelNeuf(label.created_at);
+  // 1017 : son podz n'a plus assez de remakes ni de gagnants (même lecture que la grille et le bandeau).
+  const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
+  const aAgir = remakes.data?.find((r) => r.labelId === label.id && r.aAgir);
   // Label livré par un podz en slides finies : ses angles sont « à blanc » (écrits, pas encore lus par personne).
   const podzFini = ligne100Podz?.voie === 2;
   const sansAngle = Boolean(angles.data && podz.data && servies !== null) && anglesManquants({
@@ -164,14 +148,24 @@ function LigneLabel({
   return (
     <>
       <tr
-        className={cn("cursor-pointer border-b border-border/40 hover:bg-muted/50", ouvert && "bg-muted/40")}
+        className={cn(
+          "cursor-pointer border-b border-border/40 hover:bg-muted/50",
+          ouvert && "bg-muted/40",
+          aAgir && "bg-destructive/10 hover:bg-destructive/15",
+        )}
         onClick={() => setOuvert(!ouvert)}
+        data-a-agir={aAgir ? "" : undefined}
       >
-        <td className={TD}>
+        <td className={cn(TD, aAgir && "border-l-4 border-l-destructive")}>
           <span className="flex min-w-0 items-center gap-2">
             <Chevron className="size-3.5 shrink-0 text-muted-foreground" aria-hidden />
             <span className="size-2.5 shrink-0 rounded-full" style={{ backgroundColor: label.couleur ?? "#888" }} aria-hidden />
             <span className="truncate font-mono text-xs">{label.nom}</span>
+            {aAgir && (
+              <Badge variant="destructive" size="sm" title={aAgir.aAgirRaison ?? t("labelsPage.aAgirAide")}>
+                {t("labelsPage.aAgir")}
+              </Badge>
+            )}
             {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
             {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
@@ -211,6 +205,9 @@ function LigneLabel({
           <StockLabel jours={reserve === undefined ? undefined : reserve.reserve_jours} sert={sertChoisie} />
         </td>
         <td className={cn(TD, "whitespace-nowrap text-right")} onClick={arreter}>
+          <Button size="xs" variant="ghost" className="mr-1" render={<Link to={`/admin/labels/${label.id}`} />}>
+            {t("labelsPage.ouvrirPage")}
+          </Button>
           <Button size="xs" variant="outline" render={<Link to={`/admin/creation?label=${label.id}`} />}>
             {t("labels.creerPost")}
           </Button>
@@ -437,10 +434,9 @@ function FormulaireLabel({
       </div>
       {nom.trim() && (
         <p className="text-[11px] text-muted-foreground" data-testid="identite-label">
-          {t(identite.varies ? "labelsPage.form.identiteVariee" : "labelsPage.form.identite", {
+          {t("labelsPage.form.identite", {
             theme: t(`labelsPage.themes.${identite.theme}`),
-            exemple: identite.exemple,
-            exemples: (identite.varies ?? []).map((h) => `@${h}`).join(", "),
+            exemples: identite.exemples.map((h) => `@${h}`).join(", "),
             genre: genre === "homme" ? t("labels.genreHomme").toLowerCase() : t("labels.genreFemme").toLowerCase(),
           })}
           {identite.attendu && application && (
@@ -585,6 +581,7 @@ function TableLabels({
 
 /** Où le formulaire est ouvert : en haut de la carte (application à choisir) ou dans le groupe d'une application. */
 type FormulaireOuvert = { applicationId: string | null } | null;
+type Vue = "grille" | "tableau";
 
 function LabelsCard() {
   const { t } = useTranslation();
@@ -601,6 +598,16 @@ function LabelsCard() {
   // badge manquant n'empêche pas de créer un label.
   const multi = useLabelsApplications(null);
   const [formulaire, setFormulaire] = React.useState<FormulaireOuvert>(null);
+  // 08/12 : la grille d'abord, le tableau derrière un bouton. Dans l'adresse : revenir de la page d'un label
+  // retrouve la vue qu'on avait.
+  const [params, setParams] = useSearchParams();
+  const vue: Vue = params.get("vue") === "tableau" ? "tableau" : "grille";
+  const changerVue = (v: Vue) => {
+    const suite = new URLSearchParams(params);
+    if (v === "tableau") suite.set("vue", "tableau");
+    else suite.delete("vue");
+    setParams(suite, { replace: true });
+  };
 
   // Sans les liens (0256 absente, ou pas encore lus), une seule liste, comme avant.
   const groupes = React.useMemo(
@@ -610,7 +617,7 @@ function LabelsCard() {
         : null,
     [labels.data, multi.liens, applications],
   );
-  const formulaireEnHaut = formulaire !== null && (formulaire.applicationId === null || groupes === null);
+  const formulaireEnHaut = formulaire !== null && (formulaire.applicationId === null || groupes === null || vue === "grille");
 
   return (
     <Card>
@@ -623,14 +630,27 @@ function LabelsCard() {
                 {t("labelsPage.labelsAide")} {multi.multiDispo ? t("multiApp.labels.aide") : ""}
               </Aide>
             </CardTitle>
-            <CardDescription>{t("labelsPage.labelsDesc", { n: labels.data?.length ?? 0 })}</CardDescription>
+            <CardDescription>
+              {t(vue === "grille" ? "labelsPage.labelsDescGrille" : "labelsPage.labelsDesc", { n: labels.data?.length ?? 0 })}
+            </CardDescription>
           </div>
-          {formulaire === null && (
-            <Button size="sm" variant="outline" onClick={() => setFormulaire({ applicationId: null })}>
-              <Plus />
-              {t("labelsPage.nouveauLabel")}
-            </Button>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            <Segments
+              libelle={t("labelsPage.vue.libelle")}
+              actif={vue}
+              onChange={changerVue}
+              options={[
+                { cle: "grille", contenu: <><LayoutGrid className="size-3.5" aria-hidden />{t("labelsPage.vue.grille")}</> },
+                { cle: "tableau", contenu: <><Rows3 className="size-3.5" aria-hidden />{t("labelsPage.vue.tableau")}</> },
+              ]}
+            />
+            {formulaire === null && (
+              <Button size="sm" variant="outline" onClick={() => setFormulaire({ applicationId: null })}>
+                <Plus />
+                {t("labelsPage.nouveauLabel")}
+              </Button>
+            )}
+          </div>
         </div>
       </CardHeader>
       <CardContent className="space-y-6">
@@ -653,7 +673,10 @@ function LabelsCard() {
         {labels.isPending && <p className="text-sm text-muted-foreground">{t("common.loading")}</p>}
         {labels.isError && <p className="text-xs text-destructive">{(labels.error as Error).message}</p>}
         {labels.data && labels.data.length === 0 && <p className="text-sm text-muted-foreground">{t("labels.aucunIci")}</p>}
-        {groupes?.map((g) => (
+        {vue === "grille" && labels.data && labels.data.length > 0 && (
+          <GrilleLabels labels={labels.data} multi={multi} applications={applications} />
+        )}
+        {vue === "tableau" && groupes?.map((g) => (
           <section
             key={g.application?.id ?? "sans"}
             className="space-y-2"
@@ -687,7 +710,7 @@ function LabelsCard() {
             )}
           </section>
         ))}
-        {!groupes && labels.data && labels.data.length > 0 && (
+        {vue === "tableau" && !groupes && labels.data && labels.data.length > 0 && (
           <TableLabels labels={labels.data} multi={multi} applications={applications} application={null} />
         )}
       </CardContent>
@@ -704,9 +727,12 @@ function LabelsCard() {
  */
 export function AdminLabelsPage() {
   const { t } = useTranslation();
+  // 08/12 : les labels à agir en tête de page (la même lecture que la carte des labels, partagée).
+  const labels = useQuery({ queryKey: CLE_TOUS_LABELS, queryFn: () => listerLabels() });
   return (
     <div className="space-y-6">
       <PageHeader title={t("labelsPage.title")} description={t("labelsPage.description")} />
+      <LabelsAAgir labels={labels.data} />
       <LabelsCard />
       <ApplicationsCard />
       <ReplisCard />

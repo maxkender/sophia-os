@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { SujetRecherche } from "./sujets";
 
-const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn(), lancerRechercheLibre: vi.fn() }));
+const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn(), lancerRechercheLibre: vi.fn(), lireBilanSujet: vi.fn() }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...api }));
 
 import { PanneauSujets } from "./PanneauSujets";
@@ -92,5 +92,30 @@ describe("le panneau des sujets de recherche", () => {
     fireEvent.click(within(ligne).getByRole("button", { name: /Annuler/ }));
     await waitFor(() => expect(api.annulerSujet).toHaveBeenCalledWith("b"));
     confirmer.mockRestore();
+  });
+
+  it("« Améliorer la recherche » relance le sujet en v2, avec la demande et le bilan des cartes", async () => {
+    api.lireSujets.mockResolvedValue([
+      sujet({ id: "c", sujet: "le running pour hommes", consigne: "Des coureurs.", langues: ["es"], budgetUsd: 8, cartesMax: 10, statut: "fait", faitLe: "2026-11-23T10:00:00Z", compteRendu: "4 cartes." }),
+    ]);
+    api.lireBilanSujet.mockResolvedValue({ total: 2, valides: ["bon.coureur"], refuses: [{ handle: "une.marque", raison: "compte de marque" }], ouverts: [] });
+    rendre();
+    const ligne = (await screen.findByText("le running pour hommes")).closest("[data-sujet]") as HTMLElement;
+    fireEvent.click(within(ligne).getByRole("button", { name: /Améliorer la recherche/ }));
+    const dialogue = await screen.findByRole("dialog");
+    expect(dialogue).toHaveTextContent("« le running pour hommes (v2) »");
+    const relancer = within(dialogue).getByRole("button", { name: /Relancer/ });
+    expect(relancer).toBeDisabled();
+    fireEvent.change(within(dialogue).getByLabelText("Ce qu'il faut changer"), { target: { value: "Moins de comptes de marque." } });
+    fireEvent.click(relancer);
+
+    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledTimes(1));
+    expect(api.lireBilanSujet).toHaveBeenCalledWith("c");
+    const envoye = api.ajouterSujet.mock.calls[0][0];
+    expect(envoye).toMatchObject({ sujet: "le running pour hommes (v2)", langues: "es", budgetUsd: 8, cartesMax: 10 });
+    expect(envoye.consigne).toMatch(/^Des coureurs\.\n\n— Itération du \d\d\/\d\d \(demandée dans la Bible\) —\nMoins de comptes de marque\.\n/);
+    expect(envoye.consigne).toContain("Validées : @bon.coureur. Refusées : @une.marque (compte de marque). Ne repropose aucun de ces comptes.");
+    expect(await screen.findByTestId("sujets-info")).toHaveTextContent("Relancé : les éclaireurs le prennent au prochain passage");
+    expect(api.lireSujets).toHaveBeenCalledTimes(2);
   });
 });

@@ -20,6 +20,7 @@ import {
 } from "./moodboard";
 import { genreDuLabel } from "@/features/moteur/themeLabel";
 
+import { CHOIX_DEFAUT, COMME_IMPORT, type ChoixCompte, groupesImport, nombrePris, SANS_LABEL } from "./importParCompte";
 import { lienCompte, nomLabelValide } from "./parse";
 
 const CHAMP = "h-9 w-full rounded-lg border border-stone-200 bg-white px-3 text-sm dark:border-stone-700 dark:bg-stone-900";
@@ -34,13 +35,17 @@ async function carteChoisie(valeur: string, cartes: CarteLabel[]): Promise<Carte
 }
 
 /** Le choix d'une carte, groupé par app, puis les labels de l'OS sans bloc, avec « + nouveau label ». */
-function ChoixCarte({ cartes, valeur, onChange, sections: filtre, labelsLibres = [] }: {
+function ChoixCarte({ cartes, valeur, onChange, sections: filtre, labelsLibres = [], parCompte, className, ariaLabel = "Label" }: {
   cartes: CarteLabel[]; valeur: string; onChange: (v: string) => void; sections?: Section[]; labelsLibres?: LabelOs[];
+  /** 08/12 : le choix d'un seul compte de l'ajout : « label de l'import » d'abord, pas de nouveau label. */
+  parCompte?: boolean; className?: string; ariaLabel?: string;
 }) {
   const sections = SECTIONS.filter((s) => s.cle !== "sans" && (!filtre?.length || filtre.includes(s.cle as Section) || s.cle === "idees"));
   return (
-    <select className={CHAMP} value={valeur} onChange={(e) => onChange(e.target.value)} aria-label="Label">
-      <option value="">Sans label</option>
+    <select className={className ?? CHAMP} value={valeur} onChange={(e) => onChange(e.target.value)} aria-label={ariaLabel}>
+      {parCompte
+        ? <><option value={COMME_IMPORT}>Label de l'import</option><option value={SANS_LABEL}>Sans label</option></>
+        : <option value="">Sans label</option>}
       {sections.map((s) => (
         <optgroup key={s.cle} label={s.libelle}>
           {cartes.filter((c) => c.section === s.cle).map((c) => <option key={c.id} value={c.id}>{nomCarte(c)} · {LIBELLE_BADGE[c.badge]}</option>)}
@@ -51,7 +56,7 @@ function ChoixCarte({ cartes, valeur, onChange, sections: filtre, labelsLibres =
           {labelsLibres.map((l) => <option key={l.id} value={LABEL + l.id}>{l.nom} · existe</option>)}
         </optgroup>
       )}
-      <option value={NOUVEAU}>+ nouveau label</option>
+      {!parCompte && <option value={NOUVEAU}>+ nouveau label</option>}
     </select>
   );
 }
@@ -402,11 +407,15 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
   const genre = genreDe(genreChoisi, nom);
   const [podzer, setPodzer] = React.useState(false);
   const [remarques, setRemarques] = React.useState<Record<string, string>>({});
+  // 08/12 (Max) : compte par compte (le prendre ou pas, son app, son label) et une consigne pour tout l'import.
+  const [choix, setChoix] = React.useState<Record<string, ChoixCompte>>({});
+  const [consigne, setConsigne] = React.useState("");
   const [bilan, setBilan] = React.useState<string | null>(null);
   const [occupe, setOccupe] = React.useState(false);
   const lus = handlesDuTexte(texte);
   const basculer = (a: Section) => { setApps((x) => (x.includes(a) ? x.filter((y) => y !== a) : [...x, a])); setValeur(""); };
   const remarquer = (h: string, r: string) => setRemarques((x) => ({ ...x, [h]: r }));
+  const regler = (h: string, p: Partial<ChoixCompte>) => setChoix((x) => ({ ...x, [h]: { ...CHOIX_DEFAUT, ...x[h], ...p } }));
   const ajouter = async () => {
     setOccupe(true);
     setBilan(null);
@@ -414,19 +423,44 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
       const resolus = lus.courts.length ? await resoudreLiens(lus.courts) : {};
       const handles = [...lus.handles];
       const rem = { ...remarques };
+      const regles: Record<string, ChoixCompte | undefined> = { ...choix };
       for (const u of lus.courts) {
         const h = resolus[u] ? handlesDuTexte(resolus[u]!).handles[0] : null;
-        if (h && !handles.includes(h)) { handles.push(h); if (remarques[u]) rem[h] = remarques[u]!; }
+        if (h && !handles.includes(h)) {
+          handles.push(h);
+          if (remarques[u]) rem[h] = remarques[u]!;
+          if (choix[u]) regles[h] = choix[u];
+        }
       }
       if (!handles.length) throw new Error("Aucun lien TikTok reconnu.");
-      const carte = valeur === NOUVEAU ? await creerCarte({ nom, section: apps[0] ?? "sophia", description, genre }) : await carteChoisie(valeur, cartes);
-      const sections = apps.length ? apps : carte && carte.section !== "idees" ? [carte.section] : [];
-      const r = await ajouterComptes(handles, carte, sections, { remarques: rem });
-      // « À podzer » se marque sur le label choisi (0786), plus sur chaque compte.
-      if (podzer && carte && !carte.a_podzer) await marquerPodz(carte.id, true);
+      const groupes = groupesImport(handles, regles, { carte: valeur, apps });
+      if (!groupes.length) throw new Error("Aucun compte pris : coche au moins un compte.");
+      // Une carte par valeur choisie, créée une seule fois (le nouveau label, le bloc d'un label de l'OS).
+      const vues = new Map<string, Promise<CarteLabel | null>>();
+      const carteDe = (v: string) => {
+        if (!vues.has(v)) {
+          vues.set(v, !v ? Promise.resolve(null)
+            : v === NOUVEAU ? creerCarte({ nom, section: apps[0] ?? "sophia", description, genre })
+            : carteChoisie(v, cartes));
+        }
+        return vues.get(v)!;
+      };
+      const r = { crees: [] as string[], deja: [] as string[], ids: [] as string[], dejaImportes: [] as string[], sortisCorbeille: [] as string[] };
+      for (const g of groupes) {
+        const carte = await carteDe(g.carte);
+        const sections = g.apps.length ? g.apps : carte && carte.section !== "idees" ? [carte.section] : [];
+        const x = await ajouterComptes(g.handles, carte, sections, { remarques: rem, note: consigne });
+        r.crees.push(...x.crees); r.deja.push(...x.deja); r.ids.push(...x.ids);
+        r.dejaImportes.push(...(x.dejaImportes ?? [])); r.sortisCorbeille.push(...(x.sortisCorbeille ?? []));
+      }
+      // « À podzer » se marque sur le label choisi pour l'import (0786), plus sur chaque compte.
+      const carteImport = valeur ? await carteDe(valeur) : null;
+      if (podzer && carteImport && !carteImport.a_podzer) await marquerPodz(carteImport.id, true);
       setBilan(bilanAjout(r, ouEstLaSource));
       setTexte("");
       setRemarques({});
+      setChoix({});
+      setConsigne("");
       onFini();
       // Les 3 derniers TikToks, un compte après l'autre (en arrière-plan).
       void (async () => { for (const id of r.ids) { await rafraichirMiniatures(id).catch(() => null); onFini(); } })();
@@ -437,6 +471,8 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
     }
   };
   const comptes = [...lus.handles.map((h) => ({ cle: h, libelle: `@${h}` })), ...lus.courts.map((u) => ({ cle: u, libelle: u.replace(/^https?:\/\//, "") }))];
+  const pris = nombrePris(comptes.map((c) => c.cle), choix);
+  const PETIT = "h-7 min-w-0 rounded-md border border-stone-200 bg-transparent px-1.5 text-xs dark:border-stone-700";
   return (
     <Dialog open={ouvert} onOpenChange={(o) => !o && onFermer()}>
       <DialogPopup className="max-w-xl">
@@ -479,25 +515,57 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
           </div>
           {valeur === NOUVEAU && <NouveauLabel section={apps[0] ?? "sophia"} onSection={(s) => setApps([s])} nom={nom} onNom={setNom} description={description} onDescription={setDescription} genre={genre} onGenre={setGenreChoisi} />}
 
+          <Textarea
+            rows={2}
+            value={consigne}
+            onChange={(e) => setConsigne(e.target.value)}
+            placeholder="Consigne de l'import, pour tous ces comptes (facultatif) : ex. placer Sophia comme une appli de révision"
+            aria-label="Consigne de l'import"
+            className="text-sm"
+          />
+
           {comptes.length > 0 && (
             <div className="space-y-1.5">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-xs font-medium text-stone-500">
-                  {comptes.length} compte{comptes.length > 1 ? "s" : ""} reconnu{comptes.length > 1 ? "s" : ""} · une remarque par compte (facultatif)
+                  {comptes.length} compte{comptes.length > 1 ? "s" : ""} reconnu{comptes.length > 1 ? "s" : ""} · par compte : le prendre, son app, son label, sa consigne
                   {lus.ignores.length ? ` · ${lus.ignores.length} ligne${lus.ignores.length > 1 ? "s" : ""} ignorée${lus.ignores.length > 1 ? "s" : ""}` : ""}
                 </p>
                 <button type="button" className="shrink-0 text-xs text-stone-500 underline-offset-2 hover:underline" onClick={() => setRemarques(Object.fromEntries(comptes.map((c) => [c.cle, REMARQUE_UGC])))}>
                   UGC pour tous
                 </button>
               </div>
-              <ul className="max-h-56 space-y-1 overflow-y-auto rounded-xl border border-stone-200 bg-stone-50 p-1.5 dark:border-stone-800 dark:bg-stone-900/40">
-                {comptes.map((c) => (
-                  <li key={c.cle} className="flex items-center gap-2 rounded-lg bg-white px-2 py-1 dark:bg-stone-900">
-                    <span className="w-36 shrink-0 truncate text-xs font-medium" title={c.libelle}>{c.libelle}</span>
+              <ul className="max-h-72 space-y-1 overflow-y-auto rounded-xl border border-stone-200 bg-stone-50 p-1.5 dark:border-stone-800 dark:bg-stone-900/40">
+                {comptes.map((c) => {
+                  const ch = { ...CHOIX_DEFAUT, ...choix[c.cle] };
+                  return (
+                  <li key={c.cle} className={cn("space-y-1 rounded-lg bg-white px-2 py-1.5 dark:bg-stone-900", !ch.prendre && "opacity-50")}>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <label className="flex w-36 shrink-0 cursor-pointer items-center gap-1.5" title={ch.prendre ? "Pris dans l'import" : "Écarté : il ne sera pas ajouté"}>
+                        <input type="checkbox" checked={ch.prendre} onChange={(e) => regler(c.cle, { prendre: e.target.checked })} className="size-3.5 accent-teal-600" aria-label={`Prendre ${c.libelle}`} />
+                        <span className="truncate text-xs font-medium" title={c.libelle}>{c.libelle}</span>
+                      </label>
+                      <select value={ch.app} disabled={!ch.prendre} onChange={(e) => regler(c.cle, { app: e.target.value })} aria-label={`App de ${c.libelle}`} className={cn(PETIT, "w-28")}>
+                        <option value={COMME_IMPORT}>App de l'import</option>
+                        {sectionsApps().map((a) => <option key={a.cle} value={a.cle}>{a.libelle}</option>)}
+                      </select>
+                      <ChoixCarte
+                        parCompte
+                        cartes={cartes}
+                        valeur={ch.carte}
+                        onChange={(v) => regler(c.cle, { carte: v })}
+                        sections={ch.app ? [ch.app] : apps}
+                        labelsLibres={labelsSansBloc(labels, cartes)}
+                        className={cn(PETIT, "min-w-0 flex-1")}
+                        ariaLabel={`Label de ${c.libelle}`}
+                      />
+                    </div>
+                    <div className="flex items-center gap-1.5">
                     <input
                       value={remarques[c.cle] ?? ""}
                       onChange={(e) => remarquer(c.cle, e.target.value)}
-                      placeholder="Remarque (ex. changer les images)"
+                      disabled={!ch.prendre}
+                      placeholder="Consigne pour ce compte (ex. bien pour Sophia, la placer comme ça)"
                       aria-label={`Remarque pour ${c.libelle}`}
                       className="h-7 min-w-0 flex-1 rounded-md border border-stone-200 bg-transparent px-2 text-xs dark:border-stone-700"
                     />
@@ -509,8 +577,10 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
                     >
                       UGC
                     </button>
+                    </div>
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </div>
           )}
@@ -518,8 +588,8 @@ export function DialogueAjout({ ouvert, cartes, labels = [], ouEstLaSource, onFe
           {bilan && <p className="rounded-lg bg-stone-100 px-3 py-2 text-sm dark:bg-stone-800">{bilan}</p>}
           <div className="flex justify-end gap-2">
             <Button variant="outline" onClick={onFermer}>Fermer</Button>
-            <Button onClick={ajouter} disabled={occupe || !comptes.length || (valeur === NOUVEAU && (!nomLabelValide(nom) || !genre))}>
-              {occupe ? "Ajout…" : "Ajouter"}
+            <Button onClick={ajouter} disabled={occupe || !pris || (valeur === NOUVEAU && (!nomLabelValide(nom) || !genre))}>
+              {occupe ? "Ajout…" : comptes.length > 1 ? `Ajouter ${pris} compte${pris > 1 ? "s" : ""}` : "Ajouter"}
             </Button>
           </div>
         </DialogPanel>

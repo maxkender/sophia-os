@@ -267,7 +267,11 @@ export function plainteSansDonnees(message: string, plateforme: PlateformeBot, a
 
 export function appliquerGardeFous(
   d: DecisionBot,
-  o: { source: SourceBot; plateforme: PlateformeBot; lienHelp: string; nbMemeSujet: number; connu?: boolean; message?: string | null },
+  o: {
+    source: SourceBot; plateforme: PlateformeBot; lienHelp: string; nbMemeSujet: number; connu?: boolean; message?: string | null;
+    /** 08/12 (Max) : « We're checking » déjà envoyé à cette demande (ou à ce posteur dans les 24 h) : pas de 2e. */
+    onVerifieDeja?: boolean;
+  },
 ): DecisionBot {
   const r: DecisionBot = { ...d, risque: [...d.risque] };
   if (o.nbMemeSujet >= 2 && !r.risque.includes("repetition")) r.risque.push("repetition");
@@ -278,9 +282,17 @@ export function appliquerGardeFous(
   // 03/12 : un posteur Mellow : ni Upwork ni Ruul (les excuses pour le changement sont ajoutées par le code, après).
   const autre = o.plateforme === "ruul" ? /\bup\s?work\b/i : o.plateforme === "upwork" ? /\bruul\b/i : o.plateforme === "mellow" ? /\bup\s?work\b|\bruul\b/i : null;
   if (autre && autre.test(r.reponse)) {
-    r.reponse = TEXTE_ON_VERIFIE;
-    if (r.niveau === "bot") r.niveau = "adrien";
-    r.raison = `${r.raison} (réponse retenue : elle citait l'autre plateforme)`.trim();
+    // 08/12 (Max) : seules les phrases qui citent l'autre plateforme sont retirées (comme « bot » plus bas), pas toute la
+    // réponse ; « We're checking » seulement s'il ne reste rien d'utile (une réponse Mellow juste devenait « on vérifie »).
+    const gardees = r.reponse.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+/).filter((p) => !autre.test(p));
+    if (gardees.some((p) => !POLITESSE_SEULE.test(p))) {
+      r.reponse = gardees.join(" ").trim();
+      r.raison = `${r.raison} (phrase sur l'autre plateforme retirée)`.trim();
+    } else {
+      r.reponse = TEXTE_ON_VERIFIE;
+      if (r.niveau === "bot") r.niveau = "adrien";
+      r.raison = `${r.raison} (réponse retenue : elle citait l'autre plateforme)`.trim();
+    }
   }
   // Jamais « bot » ni « IA ».
   if (PARLE_DE_BOT.test(r.reponse)) {
@@ -303,7 +315,61 @@ export function appliquerGardeFous(
   if (o.source !== "slack_salon") r.reponse = sansRenvoiSlack(r.reponse, { message: o.message, categorie: r.categorie, action: r.action });
   if (!r.reponse || (r.niveau !== "bot" && r.reponse.length < 3)) r.reponse = TEXTE_ON_VERIFIE;
   r.reponse = troisPhrases(r.reponse);
+  taireOnVerifieRepete(r, !!o.onVerifieDeja);
   return r;
+}
+
+/** 08/12 : une phrase qui n'est qu'une politesse (« Hi Anna! », « Thank you. ») : pas une réponse utile à elle seule. */
+const POLITESSE_SEULE = /^(hi|hello|hey|dear|good\s+(morning|afternoon|evening)|thanks?(\s+you)?|thank\s+you|sorry|we('|’)re\s+sorry)\b[\s\p{L},'’-]{0,30}[.!?]*$/iu;
+
+/** 08/12 (Max) : un message qui contient « We're checking », tel quel ou traduit par le modèle (ON_VERIFIE plus bas). */
+export function estOnVerifie(texte: string | null | undefined): boolean {
+  const t = (texte ?? "").trim();
+  return !!t && (t.includes(TEXTE_ON_VERIFIE) || ON_VERIFIE.test(t));
+}
+
+/** 08/12 : la réponse n'est qu'un « We're checking » (rien d'autre d'utile autour, signature et politesse à part). */
+export function seulementOnVerifie(texte: string | null | undefined): boolean {
+  const phrases = (texte ?? "").replace(/[—–-]\s*[^\n]*Vik Studios[^\n]*$/, "").replace(/\s+/g, " ").trim()
+    .split(/(?<=[.!?])\s+/).filter((p) => p.trim());
+  return phrases.some((p) => estOnVerifie(p)) && phrases.every((p) => estOnVerifie(p) || POLITESSE_SEULE.test(p));
+}
+
+/** 08/12 : un message déjà parti au posteur (support_messages du bot, bot_reponse de ses demandes). */
+export interface EnvoiBot {
+  texte: string | null;
+  cree_at: string | null;
+  demande_id?: string | null;
+  /** La catégorie de la demande (« flou », « statut »…) : reconnaît un texte fixe même traduit. */
+  categorie?: string | null;
+}
+
+/** Les envois de la même demande, ou de ce posteur depuis moins de 24 h. */
+export function envoisRecents(envois: EnvoiBot[], o: { demande?: string | null; maintenant?: Date } = {}): EnvoiBot[] {
+  const depuis = (o.maintenant ?? new Date()).getTime() - 24 * 3_600_000;
+  return envois.filter((e) => (!!o.demande && e.demande_id === o.demande) || Date.parse(e.cree_at ?? "") >= depuis);
+}
+
+/**
+ * 08/12 (Max) : « We're checking » déjà envoyé à cette demande, ou à ce posteur dans les 24 h. L'audit du 08/12 : 83
+ * « on vérifie » pour 57 demandes en 72 h, presque jamais suivis d'une vraie réponse.
+ */
+export function onVerifieDejaEnvoye(envois: EnvoiBot[], o: { demande?: string | null; maintenant?: Date } = {}): boolean {
+  return envoisRecents(envois, o).some((e) => estOnVerifie(e.texte));
+}
+
+/**
+ * 08/12 (Max) : pas de 2e « We're checking » : la réponse est vidée (rien ne part au posteur) et la demande reste au
+ * niveau de l'équipe. Modifie `d` ; rend true si la réponse a été retenue.
+ */
+export function taireOnVerifieRepete(d: DecisionBot, dejaEnvoye: boolean): boolean {
+  if (!dejaEnvoye) return false;
+  if (!seulementOnVerifie(d.reponse) && !(!d.reponse.trim() && d.niveau !== "bot")) return false;
+  d.reponse = "";
+  if (d.niveau === "bot") d.niveau = "adrien";
+  const note = "(« We're checking » déjà envoyé : pas de nouvelle réponse, la demande reste à l'équipe)";
+  if (!d.raison.includes(note)) d.raison = `${d.raison} ${note}`.trim();
+  return true;
 }
 
 /**
@@ -382,20 +448,40 @@ export function testOk(d: Pick<DecisionBot, "niveau" | "reponse" | "action">, t:
 /** 2/12 (Max) : « j'ai compris » (plusieurs langues) : un accusé de réception, pas une question. */
 const ACCUSE_COMPRIS = /^((now )?i (get|got|understand|see) (it|now)?|(now )?i (understand|get it|got it)( now)?|(it'?s )?(all )?clear( now)?|makes sense( now)?|that makes sense|understood( now)?|i get it now|ich verstehe( jetzt)?|verstanden|alles klar|je comprends|compris|c'?est clair|d'?accord|entiendo|entendido|vale|capito|ho capito|va bene|entendi|anlad[ıi]m|tamam|értem|rozumiem|razumem|razumijem|în[țţt]eleg|am în[țţt]eles|ok(ay)? (now )?(i )?(get|got|understand) (it)?)$/u;
 
+/**
+ * 08/12 (Max) : merci et « ok » dans les langues courantes des posteurs (le message « flou » partait 63 fois en 72 h sur
+ * « Ok thanks 🙏🏻 », « Rendben », « [reaction] », « _Thanks_ »…).
+ */
+const MERCI = "thanks?|thank you|thank u|thanx|thx|ty|tysm|cheers|merci|mersi|danke|grazie|gracias|obrigad[oa]|hvala|k[öo]sz[öo]n[öo]m|k[öo]szi|te[şs]ekk[üu]rler|te[şs]ekk[üu]r ederim|sa[ğg] ?ol|dzi[ęe]kuj[ęe]|dzi[ęe]ki|mul[țţt]umesc|ευχαριστώ|спасибо";
+const OK_MOTS = "ok(ay|ey|e|é)?|k|kk|alright|all right|rendben|tamam|d'accord|va bene|vale|perfect|perfecto|perfetto|great|good|very good|cool|nice|super|awesome|got it|noted|sure|yes|yep|yeah|done|understood";
+const SUITE_MERCI = "you|a lot|so much|very much|again|beaucoup|mille|sch[öo]n|sehr|bardzo|lijepa|puno|sz[ée]pen|ederim";
+const ACCUSE_COURT = new RegExp(`^(${OK_MOTS}|${MERCI})( (${OK_MOTS}|${MERCI}|${SUITE_MERCI}))*$`, "u");
+const MERCI_FINAL = new RegExp(`( (${MERCI})( (${SUITE_MERCI}))*)+$`, "u");
+
 /** Un simple accusé de réception (« ok », « thanks », un emoji) : rien à répondre. */
 export function accuseReception(texte: string): boolean {
-  const t = texte.trim().toLowerCase().replace(/[!.\s]+$/gu, "");
+  // 08/12 (Max) : une réaction (WhatsApp, Slack) arrive comme « [reaction] » : vue, sans réponse.
+  if (/^\s*\[reaction\]/i.test(texte) && texte.trim().length <= 40) return true;
+  // 08/12 : les emojis (tons de peau compris), les :codes: Slack et l'italique « _Thanks_ » ne comptent pas.
+  const t = texte.trim().toLowerCase().replace(/[’‘`]/g, "'")
+    .replace(/:[a-z0-9_+-]+:/g, " ").replace(/[\p{Extended_Pictographic}\p{Emoji_Modifier}\u200d\ufe0f\u20e3]/gu, " ")
+    .replace(/[_*~…]+/g, " ").replace(/\s+/g, " ").trim().replace(/[!.\s]+$/gu, "");
   if (t.length < 2) return true;
-  if (/^(:[a-z0-9_+-]+:\s*)+$/.test(t)) return true;
-  if (/^[\p{Extended_Pictographic}\s\u200d\ufe0f]+$/u.test(t)) return true;
-  if (/^(ok(ay)?|k|thanks?|thank you|thank u|thx|ty|merci|danke|grazie|gracias|obrigad[oa]|dzięki|perfect|great|cool|nice|got it|noted|alright|sure|yes|yep|done)( (thanks?|thank you|you|a lot|so much))*$/u.test(t)) return true;
+  if (ACCUSE_COURT.test(t.replace(/[,;:!.]+/g, " ").replace(/\s+/g, " ").trim())) return true;
+  // 08/12 (Max) : « same for me », « me too » seuls : rien à répondre (le message « flou » ne les aidait pas).
+  if (/^(same( here| for me| to me| with me)?|me too|me 2|\+1)$/u.test(t)) return true;
   // 13/11 (Max) : « I'll do it tonight », « will do », « on it », « understood »… : pas de demande, « vu » dans le fil.
   if (t.length > 90 || /\?/.test(t)) return false;
   const u = t.replace(/[,.!;:]+/g, " ").replace(/\s+/g, " ").trim()
-    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|noted|got it|thx|ty|hi|hello|dear \w+|oh|ah|aha|ahh|ohh|now|i see|ok now|okay now) )+/u, "");
+    .replace(/^((thank you( so much| a lot)?|thanks?|ok(ay)?|alright|sure|yes|yep|perfect|great|good|noted|got it|thx|ty|hi|hello|dear \w+|oh|ah|aha|ahh|ohh|now|i see|ok now|okay now) )+/u, "")
+    // 08/12 : « OK, that makes sense. Thank you » : le merci final ne change rien.
+    .replace(MERCI_FINAL, "").trim();
   // 2/12 (Max) : « Oh now I understand », « ok I got it », « ich verstehe »… : on ne répond pas.
   if (ACCUSE_COMPRIS.test(u)) return true;
-  if (/^(will do|on it|noted|understood|i understand|no problem|no worries|sounds good|all good|of course|for sure|with pleasure|you're welcome|have a (nice|good) (day|evening|night|weekend)|see you)( (thanks?|thank you|you))*$/u.test(u)) return true;
+  if (/^(will do|on it|noted|understood|i understand|no problem|no worries|sounds good|all good|of course|for sure|with pleasure|you're welcome|have a (nice|good) (day|evening|night|weekend)|see you|i hope so|looking forward( to it)?)( (thanks?|thank you|you))*$/u.test(u)) return true;
+  // 08/12 : « Hi Maximilien, I don't have any question for now. »
+  if (/^(\p{L}+ ){0,2}i (don't|do not) have (any )?(more |other )?questions?( (for now|at the moment|anymore|right now))?$/u.test(u)) return true;
+  if (/^(i('ll| will)|will) give it a (try|go|shot)( (now|today|tonight|tomorrow|later))?$/u.test(u)) return true;
   return /^(i('ll| will| am going to|'m going to)|i'm|i am|will|gonna) (do(ing)?|finish(ing)?|complet(e|ing)|start(ing)?|check(ing)?|try(ing)?|fix(ing)?|set(ting)?|send(ing)?|join(ing)?|creat(e|ing)|post(ing)?|mak(e|ing)|work(ing)? on)( it| that| this| them| everything| all| up| the rest)?( (now|today|tonight|tomorrow|later|soon|asap|right away|this evening|this weekend|in a (few|couple of) (minutes|hours)|in the evening|in the morning))?( (thanks?|thank you|you))*$/u.test(u);
 }
 

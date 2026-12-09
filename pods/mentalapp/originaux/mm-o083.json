@@ -15,7 +15,9 @@
   "pt-BR": "soluções pra névoa mental, ranqueadas por quão rápido limpam a mente #névoamental #mentalmaxxing #tierlist #foco",
   "ro": "remedii pentru ceața mentală, după cât de repede îți limpezesc mintea #ceatamentala #mentalmaxxing #tierlist #concentrare",
   "sr": "rešenja za moždanu maglu, po tome koliko brzo razbistre glavu #mozdanamagla #mentalmaxxing #tierlist #fokus",
-  "hr": "rješenja za moždanu maglu, po tome koliko brzo razbistre glavu #mozdanamagla #mentalmaxxing #tierlist #fokus"
+  "hr": "rješenja za moždanu maglu, po tome koliko brzo razbistre glavu #mozdanamagla #mentalmaxxing #tierlist #fokus",
+  "bg": "лекове за мозъчна мъгла, по това колко бързо прочистват главата #мозъчнамъгла #mentalmaxxing #tierlist #фокус",
+  "nl": "fixes voor brain fog, gerankt op hoe snel ze je hoofd helder maken #brainfog #mentalmaxxing #tierlist #focus"
  },
  "couverture": {
   "mise": "collage",
@@ -40,7 +42,9 @@
    "pt-BR": "como acabar com sua",
    "ro": "cum scapi de",
    "sr": "kako da središ",
-   "hr": "kako srediti"
+   "hr": "kako srediti",
+   "bg": "как да махнеш",
+   "nl": "zo fix je je"
   },
   "gros": {
    "en": "brain fog",
@@ -54,7 +58,9 @@
    "pt-BR": "névoa mental",
    "ro": "ceața mentală",
    "sr": "moždanu maglu",
-   "hr": "moždanu maglu"
+   "hr": "moždanu maglu",
+   "bg": "мозъчната мъгла",
+   "nl": "brain fog"
   },
   "bas": {
    "en": "(for good)",
@@ -68,7 +74,9 @@
    "pt-BR": "(de vez)",
    "ro": "(definitiv)",
    "sr": "(zauvek)",
-   "hr": "(zauvijek)"
+   "hr": "(zauvijek)",
+   "bg": "(завинаги)",
+   "nl": "(voorgoed)"
   },
   "edition": {
    "en": "clear head edition",
@@ -82,7 +90,9 @@
    "pt-BR": "edição mente limpa",
    "ro": "ediția minte limpede",
    "sr": "izdanje bistre glave",
-   "hr": "izdanje bistre glave"
+   "hr": "izdanje bistre glave",
+   "bg": "издание: ясна глава",
+   "nl": "helder hoofd editie"
   },
   "par_langue": {
    "it": {
@@ -216,6 +226,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "bg": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7701153376846826760/1",
+     "boite": [
+      320,
+      345,
+      455,
+      545
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -231,7 +265,9 @@
   "pt-BR": "ranqueia minhas dicas",
   "ro": "clasează-mi remediile",
   "sr": "rangiraj moja rešenja",
-  "hr": "rangiraj moja rješenja"
+  "hr": "rangiraj moja rješenja",
+  "bg": "оцени моите лекове",
+  "nl": "rank mijn fixes"
  },
  "pied": {
   "en": "how foggy is your brain today?",
@@ -245,7 +281,9 @@
   "pt-BR": "quão nublada tá sua mente hoje?",
   "ro": "cât de încețoșat e creierul tău azi?",
   "sr": "koliko ti je mozak u magli danas?",
-  "hr": "koliko ti je mozak u magli danas?"
+  "hr": "koliko ti je mozak u magli danas?",
+  "bg": "колко мъгливо ти е днес?",
+  "nl": "hoe mistig is je hoofd vandaag?"
  },
  "rangs": [
   {
@@ -264,7 +302,9 @@
     "pt-BR": "limpa rápido",
     "ro": "limpezește rapid",
     "sr": "brzo razbistri",
-    "hr": "brzo razbistri"
+    "hr": "brzo razbistri",
+    "bg": "маха я бързо",
+    "nl": "helpt snel"
    },
    "cases": [
     {
@@ -290,7 +330,9 @@
       "pt-BR": "8h de sono",
       "ro": "8h de somn",
       "sr": "8h sna",
-      "hr": "8h sna"
+      "hr": "8h sna",
+      "bg": "8 ч. сън",
+      "nl": "8u slaap"
      }
     },
     {
@@ -313,7 +355,9 @@
       "pt-BR": "água",
       "ro": "apă",
       "sr": "voda",
-      "hr": "voda"
+      "hr": "voda",
+      "bg": "вода",
+      "nl": "water"
      }
     },
     {
@@ -336,7 +380,9 @@
       "pt-BR": "uma caminhada longa",
       "ro": "o plimbare lungă",
       "sr": "duga šetnja",
-      "hr": "duga šetnja"
+      "hr": "duga šetnja",
+      "bg": "дълга разходка",
+      "nl": "lange wandeling"
      }
     }
    ]
@@ -357,7 +403,9 @@
     "pt-BR": "funciona",
     "ro": "merge",
     "sr": "radi",
-    "hr": "radi"
+    "hr": "radi",
+    "bg": "работи",
+    "nl": "werkt"
    },
    "cases": [
     {
@@ -380,7 +428,9 @@
       "pt-BR": "banho gelado",
       "ro": "duș rece",
       "sr": "hladan tuš",
-      "hr": "hladan tuš"
+      "hr": "hladan tuš",
+      "bg": "студен душ",
+      "nl": "koude douche"
      }
     },
     {
@@ -403,7 +453,9 @@
       "pt-BR": "luz do sol",
       "ro": "lumina soarelui",
       "sr": "sunce",
-      "hr": "sunce"
+      "hr": "sunce",
+      "bg": "слънце",
+      "nl": "zonlicht"
      }
     },
     {
@@ -426,7 +478,9 @@
       "pt-BR": "comida de verdade",
       "ro": "mâncare reală",
       "sr": "prava hrana",
-      "hr": "prava hrana"
+      "hr": "prava hrana",
+      "bg": "истинска храна",
+      "nl": "echt eten"
      }
     },
     {
@@ -449,7 +503,9 @@
       "pt-BR": "treino|pesado",
       "ro": "antrenament|intens",
       "sr": "težak|trening",
-      "hr": "težak|trening"
+      "hr": "težak|trening",
+      "bg": "тежка|тренировка",
+      "nl": "een zware|workout"
      }
     }
    ]
@@ -470,7 +526,9 @@
     "pt-BR": "ajuda",
     "ro": "ajută",
     "sr": "pomaže",
-    "hr": "pomaže"
+    "hr": "pomaže",
+    "bg": "помага",
+    "nl": "helpt"
    },
    "cases": [
     {
@@ -493,7 +551,9 @@
       "pt-BR": "chá",
       "ro": "ceai",
       "sr": "čaj",
-      "hr": "čaj"
+      "hr": "čaj",
+      "bg": "чай",
+      "nl": "thee"
      }
     },
     {
@@ -516,7 +576,9 @@
       "pt-BR": "um café",
       "ro": "o cafea",
       "sr": "jedna kafa",
-      "hr": "jedna kava"
+      "hr": "jedna kava",
+      "bg": "едно кафе",
+      "nl": "één koffie"
      }
     },
     {
@@ -539,7 +601,9 @@
       "pt-BR": "caminhar|primeiro",
       "ro": "întâi|o plimbare",
       "sr": "prvo|šetnja",
-      "hr": "prvo|šetnja"
+      "hr": "prvo|šetnja",
+      "bg": "първо|разходка",
+      "nl": "eerst|een wandeling"
      }
     },
     {
@@ -562,7 +626,9 @@
       "pt-BR": "meditação",
       "ro": "meditație",
       "sr": "meditacija",
-      "hr": "meditacija"
+      "hr": "meditacija",
+      "bg": "медитация",
+      "nl": "mediteren"
      }
     }
    ]
@@ -583,7 +649,9 @@
     "pt-BR": "quase nada",
     "ro": "abia",
     "sr": "jedva",
-    "hr": "jedva"
+    "hr": "jedva",
+    "bg": "едва-едва",
+    "nl": "nauwelijks"
    },
    "cases": [
     {
@@ -606,7 +674,9 @@
       "pt-BR": "espresso",
       "ro": "espresso",
       "sr": "espreso",
-      "hr": "espresso"
+      "hr": "espresso",
+      "bg": "еспресо",
+      "nl": "espresso"
      }
     },
     {
@@ -629,7 +699,9 @@
       "pt-BR": "suplementos",
       "ro": "suplimente",
       "sr": "suplementi",
-      "hr": "suplementi"
+      "hr": "suplementi",
+      "bg": "добавки",
+      "nl": "supplementen"
      }
     },
     {
@@ -652,7 +724,9 @@
       "pt-BR": "um cochilo",
       "ro": "un pui de somn",
       "sr": "dremka",
-      "hr": "drijemež"
+      "hr": "drijemež",
+      "bg": "дрямка",
+      "nl": "een dutje"
      }
     },
     {
@@ -675,7 +749,9 @@
       "pt-BR": "música",
       "ro": "muzică",
       "sr": "muzika",
-      "hr": "glazba"
+      "hr": "glazba",
+      "bg": "музика",
+      "nl": "muziek"
      }
     }
    ]
@@ -696,7 +772,9 @@
     "pt-BR": "piora",
     "ro": "înrăutățește",
     "sr": "pogoršava",
-    "hr": "pogoršava"
+    "hr": "pogoršava",
+    "bg": "влошава я",
+    "nl": "maakt het erger"
    },
    "cases": [
     {
@@ -719,7 +797,9 @@
       "pt-BR": "açúcar",
       "ro": "zahăr",
       "sr": "šećer",
-      "hr": "šećer"
+      "hr": "šećer",
+      "bg": "захар",
+      "nl": "suiker"
      }
     },
     {
@@ -742,7 +822,9 @@
       "pt-BR": "junk food",
       "ro": "junk food",
       "sr": "brza hrana",
-      "hr": "junk food"
+      "hr": "junk food",
+      "bg": "боклучава храна",
+      "nl": "junkfood"
      }
     },
     {
@@ -765,7 +847,9 @@
       "pt-BR": "lanchinho tarde",
       "ro": "gustare târzie",
       "sr": "kasna užina",
-      "hr": "kasni snack"
+      "hr": "kasni snack",
+      "bg": "късна закуска",
+      "nl": "late snack"
      }
     },
     {
@@ -788,7 +872,9 @@
       "pt-BR": "likes",
       "ro": "like-uri",
       "sr": "lajkovi",
-      "hr": "lajkovi"
+      "hr": "lajkovi",
+      "bg": "лайкове",
+      "nl": "likes"
      }
     }
    ]
@@ -810,7 +896,9 @@
    "pt-BR": "névoa total",
    "ro": "ceață totală",
    "sr": "totalna magla",
-   "hr": "totalna magla"
+   "hr": "totalna magla",
+   "bg": "пълна мъгла",
+   "nl": "totale mist"
   },
   "cases": [
    {
@@ -833,7 +921,9 @@
      "pt-BR": "scrollar às 3h",
      "ro": "scroll la 3 noaptea",
      "sr": "skrolovanje u 3h",
-     "hr": "skrolanje u 3h"
+     "hr": "skrolanje u 3h",
+     "bg": "скролване|в 3 ч.",
+     "nl": "scrollen om 3u"
     }
    },
    {
@@ -856,7 +946,9 @@
      "pt-BR": "reels sem fim",
      "ro": "reels la nesfârșit",
      "sr": "beskrajni rilsovi",
-     "hr": "beskrajni reelsi"
+     "hr": "beskrajni reelsi",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels"
     }
    },
    {
@@ -879,7 +971,9 @@
      "pt-BR": "jogar|a noite toda",
      "ro": "gaming|toată noaptea",
      "sr": "gejming|cele noći",
-     "hr": "gaming|cijelu noć"
+     "hr": "gaming|cijelu noć",
+     "bg": "игри|цяла нощ",
+     "nl": "de hele nacht|gamen"
     }
    },
    {
@@ -902,7 +996,9 @@
      "pt-BR": "sua opção|(comenta)",
      "ro": "opțiunea ta|(comentează)",
      "sr": "tvoja opcija|(komentar)",
-     "hr": "tvoj izbor|(komentar)"
+     "hr": "tvoj izbor|(komentar)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

@@ -18,7 +18,8 @@
   "hr": "Slike zbog kojih želim putovati",
   "lv": "Gleznas, kas liek man gribēt ceļot",
   "ro": "Tablouri care îmi fac poftă de călătorii",
-  "pt-BR": "Pinturas que me dão vontade de viajar"
+  "pt-BR": "Pinturas que me dão vontade de viajar",
+  "cs": "Obrazy, kvůli kterým chci cestovat"
  },
  "legendes": {
   "en": "#arthistory #painting #canaletto #venice #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #canaletto #venecija #muzej",
   "lv": "#mākslasvēsture #glezniecība #canaletto #venēcija #muzejs",
   "ro": "#istoriaartei #pictură #canaletto #veneția #muzeu",
-  "pt-BR": "#históriadaarte #pintura #canaletto #venice #museu"
+  "pt-BR": "#históriadaarte #pintura #canaletto #venice #museu",
+  "cs": "#dejinyumeni #malirstvi #canaletto #venice #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -100,6 +102,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que me dão vontade de viajar"
+   },
+   "cs": {
+    "titre": "Obrazy, kvůli kterým chci cestovat"
    }
   },
   {
@@ -158,6 +163,11 @@
    "pt-BR": {
     "titre": "Praça de São Marcos",
     "texte": "é Veneza no fim dos anos 1720, ensolarada e quase perfeita demais. Canaletto a pintou para jovens viajantes ricos em seu Grand Tour, que queriam levar Veneza para casa.",
+    "artiste": "Canaletto"
+   },
+   "cs": {
+    "titre": "Náměstí svatého Marka",
+    "texte": "je Benátky na konci 20. let 18. století, zalité sluncem a téměř příliš dokonalé. Canaletto je maloval pro bohaté mladé cestovatele na Grand Tour, kteří si chtěli Benátky odvézt domů.",
     "artiste": "Canaletto"
    }
   },
@@ -218,6 +228,11 @@
     "titre": "Veneza vista do Bacino di San Marco",
     "texte": "é a mesma cidade vista por Francesco Guardi: mais solta, mais enevoada, viva. Em vida, ele era considerado um Canaletto menor. Aprendi a ver como seus gondoleiros são feitos de poucas pinceladas rápidas no app Artura, uma obra por dia com a sua história.",
     "artiste": "Francesco Guardi"
+   },
+   "cs": {
+    "titre": "Benátky z Bacina di San Marco",
+    "texte": "je totéž město viděné Francescem Guardim: uvolněnější, mlhavější, živé. Za jeho života byl považován za menšího Canaletta. V aplikaci Artura jsem se naučila vidět, jak jsou jeho gondoliéři vytvořeni z několika rychlých dotyků barvy, jedno dílo denně s jeho příběhem.",
+    "artiste": "Francesco Guardi"
    }
   },
   {
@@ -276,6 +291,11 @@
    "pt-BR": {
     "titre": "Vista de Saint-Valéry-sur-Somme",
     "texte": "é uma das últimas pinturas de Degas, do fim dos anos 1890, quando sua visão estava falhando. A cidadezinha à beira-mar se dissolve em manchas de cor.",
+    "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Pohled na Saint-Valéry-sur-Somme",
+    "texte": "je jedním z posledních obrazů, které Degas namaloval koncem 90. let 19. století, kdy mu selhával zrak. Městečko u moře se rozplývá v barevných skvrnách.",
     "artiste": "Edgar Degas"
    }
   }

@@ -1,0 +1,560 @@
+{
+ "id": "bs-016",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+  "vues": 748800,
+  "publie_le": "2025-02-17",
+  "accroche": "passion project ideas for high schoolers (for the independent ones) (son fond seulement)"
+ },
+ "titre": {
+  "en": "small habits that make high school so much easier",
+  "hu": "apró szokások, amikkel a gimi sokkal könnyebb",
+  "sr": "male navike zbog kojih je srednja škola mnogo lakša",
+  "it": "piccole abitudini che rendono il liceo molto più facile",
+  "pt-BR": "pequenos hábitos que deixam o ensino médio muito mais fácil",
+  "ro": "obiceiuri mici care fac liceul mult mai ușor",
+  "tr": "liseyi çok daha kolay hale getiren küçük alışkanlıklar"
+ },
+ "legendes": {
+  "en": "start these tomorrow ✏️\n\n#highschool #studytips #studytok #schoolhacks #studentlife",
+  "hu": "kezdd el holnap ✏️\n\n#gimi #tanulás #tippek #iskola #diákélet",
+  "sr": "počni od sutra ✏️\n\n#srednjaskola #saveti #studytok #skola #djackizivot",
+  "it": "inizia da domani ✏️\n\n#liceo #consigli #studytok #scuola #vitadastudente",
+  "pt-BR": "começa amanhã ✏️\n\n#ensinomedio #dicas #studytok #escola #vidadeestudante",
+  "ro": "începe de mâine ✏️\n\n#liceu #sfaturi #studytok #scoala #viatadeelev",
+  "tr": "yarından itibaren başla ✏️\n\n#lise #tavsiyeler #studytok #okul #öğrencihayatı"
+ },
+ "musique": {
+  "titre": "little dark age (un son de ses posts)",
+  "url": "https://www.tiktok.com/music/little-dark-age-7362595863719430955"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4, boîte vide et plus de post prouvé à refaire au 09/12) : une accroche jamais faite chez nous, au format de @bittersheeps. SANS IA : les 5 premières slides de son tube « passion project ideas for high schoolers » (7472214486145830186, déjà refait en bs-001), comme simple fond blanc, tout leur texte et leurs images effacés. Ses images remplacées par des netsuke du Met déjà détourés (le Met n'était pas joignable le 09/12) : un poisson, un garçon et son chien, une théière, une grenouille. Point Sophia en 4e sur 5 (cta A' : « ten minutes a day on Sophia », l'appli comme habitude de la liste, à l'impératif) : la phrase vraie et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7472214486145830186/1.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+   "slide": 1
+  },
+  "images/objets/poisson-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59654,
+   "titre": "Netsuke of Fish on Bamboo Leaves, late 19th century (sa cordelette retirée)",
+   "url": "https://www.metmuseum.org/art/collection/search/59654"
+  },
+  "images/siennes/7472214486145830186/2.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+   "slide": 2
+  },
+  "images/objets/garcon-chien-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59968,
+   "titre": "Netsuke of Boy with a Dog, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59968"
+  },
+  "images/siennes/7472214486145830186/3.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+   "slide": 3
+  },
+  "images/objets/the-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59812,
+   "titre": "Tea Utensils (netsuke), second half 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59812"
+  },
+  "images/siennes/7472214486145830186/4.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+   "slide": 4
+  },
+  "images/siennes/7472214486145830186/5.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7472214486145830186",
+   "slide": 5
+  },
+  "images/objets/grenouille2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59229,
+   "titre": "Netsuke of Frog, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59229"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7472214486145830186/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      430
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#000000",
+     "accent": "#BB58A7"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      300,
+      600,
+      480,
+      420
+     ],
+     "src": "images/objets/poisson-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "small habits that make high school *so much easier*"
+   },
+   "hu": {
+    "t": "apró szokások, amikkel a gimi *sokkal könnyebb*"
+   },
+   "sr": {
+    "t": "male navike zbog kojih je srednja škola *mnogo lakša*"
+   },
+   "it": {
+    "t": "piccole abitudini che rendono il liceo *molto più facile*"
+   },
+   "pt-BR": {
+    "t": "pequenos hábitos que deixam o ensino médio *muito mais fácil*"
+   },
+   "ro": {
+    "t": "obiceiuri mici care fac liceul *mult mai ușor*"
+   },
+   "tr": {
+    "t": "liseyi *çok daha kolay* hale getiren küçük alışkanlıklar"
+   }
+  },
+  {
+   "image": "images/siennes/7472214486145830186/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#E3AE7D"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#E3AE7D"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      700,
+      600,
+      340,
+      420
+     ],
+     "src": "images/objets/garcon-chien-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "write it down right away",
+    "n": "homework, dates, deadlines: in your planner *the second* you get them. not “later”",
+    "p": "great for *forgetful* people"
+   },
+   "hu": {
+    "t": "írd le azonnal",
+    "n": "házi, dátumok, határidők: a naptáradba, *abban a pillanatban*, ahogy megkapod őket. nem „majd később”",
+    "p": "remek a *feledékenyeknek*"
+   },
+   "sr": {
+    "t": "zapiši odmah",
+    "n": "domaći, datumi, rokovi: u planer *istog trenutka* kad ih dobiješ. ne „kasnije”",
+    "p": "odlično za *zaboravne*"
+   },
+   "it": {
+    "t": "scrivilo subito",
+    "n": "compiti, date, scadenze: sul diario *nel momento esatto* in cui te li danno. non “dopo”",
+    "p": "perfetto per chi *dimentica tutto*"
+   },
+   "pt-BR": {
+    "t": "anota na hora",
+    "n": "dever de casa, datas, prazos: na agenda *no mesmo segundo* em que você recebe. não “depois”",
+    "p": "ótimo pra quem *esquece tudo*"
+   },
+   "ro": {
+    "t": "notează imediat",
+    "n": "teme, date, termene: în agendă *în secunda* în care le primești. nu „mai târziu”",
+    "p": "perfect pentru cei *uituci*"
+   },
+   "tr": {
+    "t": "hemen yaz",
+    "n": "ödevler, tarihler, teslim günleri: ajandana, *verildikleri anda*. “sonra” değil",
+    "p": "*unutkanlar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472214486145830186/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#8A4FA0"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#8A4FA0"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      660,
+      680,
+      380,
+      340
+     ],
+     "src": "images/objets/the-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "sit near the front",
+    "n": "you’ll *focus more*, and your teacher will actually remember your name",
+    "p": "great for *easily distracted* people"
+   },
+   "hu": {
+    "t": "ülj elöl",
+    "n": "*jobban figyelsz*, és a tanár tényleg megjegyzi a neved",
+    "p": "remek, ha *könnyen elkalandozol*"
+   },
+   "sr": {
+    "t": "sedi napred",
+    "n": "*bolje ćeš se fokusirati*, a profesor će stvarno zapamtiti kako se zoveš",
+    "p": "odlično ako se *lako ometeš*"
+   },
+   "it": {
+    "t": "siediti davanti",
+    "n": "ti *concentrerai di più* e il prof si ricorderà davvero il tuo nome",
+    "p": "perfetto per chi si *distrae facilmente*"
+   },
+   "pt-BR": {
+    "t": "senta mais na frente",
+    "n": "você vai *prestar mais atenção*, e o professor vai lembrar do seu nome de verdade",
+    "p": "ótimo pra quem se *distrai fácil*"
+   },
+   "ro": {
+    "t": "stai în primele bănci",
+    "n": "o să te *concentrezi mai bine*, iar profesorul chiar o să-ți rețină numele",
+    "p": "perfect dacă te *distragi ușor*"
+   },
+   "tr": {
+    "t": "öne otur",
+    "n": "*daha iyi odaklanırsın* ve öğretmenin adını gerçekten aklında tutar",
+    "p": "*dikkati kolay dağılanlar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472214486145830186/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      520,
+      470
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#BB58A7"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      890,
+      520,
+      110
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#BB58A7"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn beyond class",
+    "n": "ten minutes a day on *Sophia*: short lessons on history, art, science… written by teachers, with a quiz after each one. you’ll have so much more to say in class",
+    "p": "great for *quiet* students"
+   },
+   "hu": {
+    "t": "tanulj az órán túl is",
+    "n": "napi tíz perc a *Sophia* appban: rövid leckék történelemről, művészetről, tudományról… tanárok írják, és mindegyik után van egy kvíz. sokkal több mondanivalód lesz az órán",
+    "p": "remek a *csendes* diákoknak"
+   },
+   "sr": {
+    "t": "uči i van časa",
+    "n": "deset minuta dnevno u aplikaciji *Sophia*: kratke lekcije iz istorije, umetnosti, nauke… pišu ih profesori, a posle svake ide kviz. imaćeš mnogo više da kažeš na času",
+    "p": "odlično za *tihe* učenike"
+   },
+   "it": {
+    "t": "impara oltre la lezione",
+    "n": "dieci minuti al giorno su *Sophia*: brevi lezioni di storia, arte, scienze… scritte da professori, con un quiz dopo ognuna. in classe avrai molto più da dire",
+    "p": "perfetto per chi parla *poco*"
+   },
+   "pt-BR": {
+    "t": "aprende além da aula",
+    "n": "dez minutos por dia no *Sophia*: lições curtas de história, arte, ciência… escritas por professores, com um quiz depois de cada uma. você vai ter muito mais pra falar na aula",
+    "p": "ótimo pra quem fala *pouco*"
+   },
+   "ro": {
+    "t": "învață și dincolo de oră",
+    "n": "zece minute pe zi pe *Sophia*: lecții scurte de istorie, artă, științe… scrise de profesori, cu un quiz după fiecare. o să ai mult mai multe de spus la oră",
+    "p": "perfect pentru cei *tăcuți*"
+   },
+   "tr": {
+    "t": "dersin ötesinde öğren",
+    "n": "*Sophia* uygulamasında günde on dakika: tarih, sanat, bilim üzerine kısa dersler… öğretmenler yazıyor ve her dersin ardından bir quiz var. derste söyleyecek çok daha fazla şeyin olur",
+    "p": "*sessiz* öğrenciler için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7472214486145830186/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#C23B3B"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#C23B3B"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      640,
+      360,
+      380
+     ],
+     "src": "images/objets/grenouille2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "ask the question",
+    "n": "if you’re confused, *someone else is too*. raising your hand helps the whole class",
+    "p": "great for *math* class"
+   },
+   "hu": {
+    "t": "kérdezz bátran",
+    "n": "ha te nem érted, *valószínűleg más sem*. ha felteszed a kezed, az egész osztálynak segítesz",
+    "p": "remek *matekórán*"
+   },
+   "sr": {
+    "t": "postavi pitanje",
+    "n": "ako tebi nije jasno, *verovatno nije ni drugima*. kad podigneš ruku, pomažeš celom odeljenju",
+    "p": "odlično za čas *matematike*"
+   },
+   "it": {
+    "t": "fai la domanda",
+    "n": "se tu non hai capito, *probabilmente nemmeno altri*. alzare la mano aiuta tutta la classe",
+    "p": "perfetto per l’ora di *matematica*"
+   },
+   "pt-BR": {
+    "t": "faz a pergunta",
+    "n": "se você ficou com dúvida, *alguém mais ficou também*. levantar a mão ajuda a turma toda",
+    "p": "ótimo pra aula de *matemática*"
+   },
+   "ro": {
+    "t": "pune întrebarea",
+    "n": "dacă tu nu înțelegi, *probabil nici alții*. când ridici mâna, ajuți toată clasa",
+    "p": "perfect pentru ora de *mate*"
+   },
+   "tr": {
+    "t": "soruyu sor",
+    "n": "sen anlamadıysan, *muhtemelen başkası da anlamamıştır*. elini kaldırmak bütün sınıfa yardım eder",
+    "p": "*matematik* dersi için harika"
+   }
+  }
+ ]
+}

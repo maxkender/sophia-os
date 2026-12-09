@@ -1,0 +1,408 @@
+{
+  "id": "hl-067",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7685749515068132611",
+    "vues": 304700,
+    "publie_le": "2026-09-15",
+    "accroche": "IF HER REPLIES LOOK LIKE THIS:"
+  },
+  "musique": {
+    "titre": "cardigan",
+    "url": "https://www.tiktok.com/music/cardigan-7117836545108888326"
+  },
+  "notes": "Remake du post prouvé (304,7 k vues, 15/09). Même accroche, la liste de réponses sèches, puis la conclusion « it's not worth fighting for someone who doesn't want you » ; son « leave her on seen » devient un arrêt calme, sans dernier mot. Carte Artura (3) : Manet, Young Lady in 1866 (The Met 436964), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Manet l'a peinte en réponse à la Femme au perroquet de Courbet. Routine du 08/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/manet-jeune-dame.jpg": {
+      "musee": "The Met",
+      "id": "436964",
+      "titre": "Young Lady in 1866",
+      "artiste": "Edouard Manet",
+      "date": "1866",
+      "url": "https://www.metmuseum.org/art/collection/search/436964"
+    }
+  },
+  "titre": {
+    "en": "If her replies look like this:",
+    "el": "Αν οι απαντήσεις της μοιάζουν έτσι:",
+    "es-419": "Si sus respuestas se ven así:",
+    "it": "Se le sue risposte sono così:",
+    "hu": "Ha így néznek ki a válaszai:",
+    "sr": "Ako njeni odgovori izgledaju ovako:",
+    "pt-BR": "Se as respostas dela são assim:",
+    "sk": "Ak jej odpovede vyzerajú takto:",
+    "es": "Si sus respuestas se ven así:"
+  },
+  "legendes": {
+    "en": "#adviceformen #texting #breakup #selfgrowth #textingadvice ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "IF HER REPLIES\nLOOK LIKE THIS:"
+      },
+      "el": {
+        "titre": "ΑΝ ΟΙ\nΑΠΑΝΤΗΣΕΙΣ ΤΗΣ\nΜΟΙΑΖΟΥΝ\nΕΤΣΙ:"
+      },
+      "es-419": {
+        "titre": "SI SUS\nRESPUESTAS SE\nVEN ASÍ:"
+      },
+      "it": {
+        "titre": "SE LE SUE\nRISPOSTE SONO\nCOSÌ:"
+      },
+      "hu": {
+        "titre": "HA ÍGY\nNÉZNEK KI\nA VÁLASZAI:"
+      },
+      "sr": {
+        "titre": "AKO NJENI\nODGOVORI\nIZGLEDAJU OVAKO:"
+      },
+      "pt-BR": {
+        "titre": "SE AS\nRESPOSTAS DELA\nSÃO ASSIM:"
+      },
+      "sk": {
+        "titre": "AK JEJ\nODPOVEDE\nVYZERAJÚ TAKTO:"
+      },
+      "es": {
+        "titre": "SI SUS\nRESPUESTAS SE\nVEN ASÍ:"
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "If her replies look like this:",
+        "paragraphes": [
+          "“K.” “ok.” “lol.”\n“haha.” “cool.” “was busy.”",
+          "Every day, for weeks."
+        ]
+      },
+      "el": {
+        "titre": "Αν οι απαντήσεις της είναι έτσι:",
+        "paragraphes": [
+          "«Κ.» «οκ.» «χαχα.» «ωραία.» «είχα δουλειά.»",
+          "Κάθε μέρα, για εβδομάδες."
+        ]
+      },
+      "es-419": {
+        "titre": "Si sus respuestas son así:",
+        "paragraphes": [
+          "“K.” “ok.” “jaja.” “genial.” “estaba ocupada.”",
+          "Todos los días, durante semanas."
+        ]
+      },
+      "it": {
+        "titre": "Se le sue risposte sono così:",
+        "paragraphes": [
+          "“K.” “ok.” “ahah.” “bello.” “ero impegnata.”",
+          "Ogni giorno, per settimane."
+        ]
+      },
+      "hu": {
+        "titre": "Ha ilyenek a válaszai:",
+        "paragraphes": [
+          "„K.” „ok.” „haha.” „király.” „nem értem rá.”",
+          "Minden nap, hetekig."
+        ]
+      },
+      "sr": {
+        "titre": "Ako su joj odgovori ovakvi:",
+        "paragraphes": [
+          "„K.” „ok.” „haha.” „kul.” „bila sam zauzeta.”",
+          "Svaki dan, nedeljama."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se as respostas dela são assim:",
+        "paragraphes": [
+          "“K.” “ok.” “kkk.” “legal.” “tava ocupada.”",
+          "Todo dia, por semanas."
+        ]
+      },
+      "sk": {
+        "titre": "Ak sú jej odpovede takéto:",
+        "paragraphes": [
+          "„K.“ „ok.“ „haha.“ „fajn.“ „nemala som čas.“",
+          "Každý deň, celé týždne."
+        ]
+      },
+      "es": {
+        "titre": "Si sus respuestas son así:",
+        "paragraphes": [
+          "“K.” “ok.” “jaja.” “genial.” “estaba ocupada.”",
+          "Todos los días, durante semanas."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "Stop texting.",
+        "paragraphes": [
+          "No anger. No last word.\nNo “wow, okay.”",
+          "Just let it go."
+        ]
+      },
+      "el": {
+        "titre": "Σταμάτα να γράφεις.",
+        "paragraphes": [
+          "Χωρίς θυμό. Χωρίς τελευταία λέξη. Χωρίς «α, οκ».",
+          "Απλώς άφησέ το."
+        ]
+      },
+      "es-419": {
+        "titre": "Deja de escribirle.",
+        "paragraphes": [
+          "Sin enojo. Sin la última palabra. Sin “vaya, ok”.",
+          "Solo déjalo ir."
+        ]
+      },
+      "it": {
+        "titre": "Smetti di scriverle.",
+        "paragraphes": [
+          "Niente rabbia. Niente ultima parola. Niente “ah, ok”.",
+          "Lascia andare."
+        ]
+      },
+      "hu": {
+        "titre": "Ne írj neki többet.",
+        "paragraphes": [
+          "Semmi düh. Semmi utolsó szó. Semmi „hát, oké”.",
+          "Csak engedd el."
+        ]
+      },
+      "sr": {
+        "titre": "Prestani da joj pišeš.",
+        "paragraphes": [
+          "Bez besa. Bez poslednje reči. Bez „aha, ok”.",
+          "Samo pusti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Pare de mandar mensagem.",
+        "paragraphes": [
+          "Sem raiva. Sem a última palavra. Sem “nossa, ok”.",
+          "Só deixa ir."
+        ]
+      },
+      "sk": {
+        "titre": "Prestaň jej písať.",
+        "paragraphes": [
+          "Žiadny hnev. Žiadne posledné slovo. Žiadne „aha, ok“.",
+          "Jednoducho to nechaj tak."
+        ]
+      },
+      "es": {
+        "titre": "Deja de escribirle.",
+        "paragraphes": [
+          "Sin enfado. Sin la última palabra. Sin “vaya, ok”.",
+          "Solo déjalo ir."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/manet-jeune-dame.jpg",
+      "en": {
+        "titre": "Put your energy where it's returned.",
+        "avant": [
+          "Manet painted this as an answer\nto a painting by Courbet.\nFind people who answer you."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "Δώσε ενέργεια εκεί που επιστρέφει.",
+        "avant": [
+          "Ο Μανέ ζωγράφισε αυτόν τον πίνακα ως απάντηση σε έναν πίνακα του Κουρμπέ. Βρες ανθρώπους που σου απαντούν."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "Pon tu energía donde te la devuelven.",
+        "avant": [
+          "Manet pintó esto como respuesta a un cuadro de Courbet. Busca gente que te responda."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "Metti energia dove torna indietro.",
+        "avant": [
+          "Manet lo dipinse come risposta a un quadro di Courbet. Cerca persone che ti rispondono."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "Oda tedd az energiád, ahol viszonozzák.",
+        "avant": [
+          "Manet ezt Courbet egyik képére válaszul festette. Keress olyanokat, akik válaszolnak neked."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "Uloži energiju tamo gde se vraća.",
+        "avant": [
+          "Mane je ovo naslikao kao odgovor na Kurbeovu sliku. Traži ljude koji ti odgovaraju."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Coloque energia onde ela volta.",
+        "avant": [
+          "Manet pintou isto como resposta a um quadro de Courbet. Procure gente que te responde."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "Investuj energiu tam, kde sa vracia.",
+        "avant": [
+          "Manet to namaľoval ako odpoveď na Courbetov obraz. Hľadaj ľudí, ktorí ti odpovedajú."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "Pon tu energía donde te la devuelven.",
+        "avant": [
+          "Manet pintó esto como respuesta a un cuadro de Courbet. Busca gente que te responda."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "It's not worth fighting for someone\nwho doesn't want to talk to you.",
+          "**Respect her answer.**\n**Respect yourself.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Δεν αξίζει να παλεύεις για κάποια που δεν θέλει να σου μιλήσει.",
+          "**Σεβάσου την απάντησή της.**\n**Σεβάσου τον εαυτό σου.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No vale la pena luchar por alguien que no quiere hablarte.",
+          "**Respeta su respuesta.**\n**Respétate a ti.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Non vale la pena lottare per qualcuno che non vuole parlarti.",
+          "**Rispetta la sua risposta.**\n**Rispetta te stesso.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Nem éri meg harcolni valakiért, aki nem akar beszélni veled.",
+          "**Tiszteld a válaszát.**\n**Tiszteld magad.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Ne vredi se boriti za nekoga ko ne želi da priča s tobom.",
+          "**Poštuj njen odgovor.**\n**Poštuj sebe.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Não vale a pena lutar por alguém que não quer falar com você.",
+          "**Respeite a resposta dela.**\n**Respeite a si mesmo.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nestojí za to bojovať o niekoho, kto sa s tebou nechce rozprávať.",
+          "**Rešpektuj jej odpoveď.**\n**Rešpektuj seba.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "No vale la pena luchar por alguien que no quiere hablarte.",
+          "**Respeta su respuesta.**\n**Respétate a ti.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

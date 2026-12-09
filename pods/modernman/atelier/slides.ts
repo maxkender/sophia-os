@@ -62,6 +62,8 @@ type Style = {
   casse?: "majuscules";
   /** Le soulignement : [décalage sous la ligne de base, épaisseur], en em. */
   trait: [number, number];
+  /** La police des `^mots^` (son gras au fil d'une ligne regular). */
+  gras?: string;
 };
 /** Ses réglages, mesurés sur ses slides (02/12, `donnees/calibre.mjs`). */
 const STYLE: Record<TypeTexte, Style> = {
@@ -73,6 +75,7 @@ const STYLE: Record<TypeTexte, Style> = {
   intertitre: { police: POLICE.arimo, taille: 51, espace: 0, pas: 1.2, min: 0.6, lignes: 2, cap: 0.69, trait: [0.065, 0.065] },
   texte: { police: POLICE.arimo, taille: 37.5, espace: 0, pas: 1.21, min: 0.7, lignes: 5, cap: 0.69, trait: [0.065, 0.065] },
   corps: { police: POLICE.lato, taille: 38, espace: 0, pas: 1.4, min: 0.7, lignes: 6, cap: 0.72, trait: [0.08, 0.06] },
+  liste: { police: POLICE.entete, gras: POLICE.sous, taille: 40, espace: 0.04, pas: 1.22, min: 0.7, lignes: 6, cap: 0.7, trait: [0.08, 0.06] },
 };
 /** Ses couleurs (cœur des lettres, relevé du 02/12). */
 export const COULEURS = {
@@ -86,8 +89,8 @@ export const COULEURS = {
 } as const;
 export type Couleur = keyof typeof COULEURS;
 
-type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte" | "corps";
-const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte", "corps"]);
+type TypeTexte = "titre" | "entete" | "sous" | "pied" | "blanc" | "intertitre" | "texte" | "corps" | "liste";
+const TEXTES = new Set<string>(["titre", "entete", "sous", "pied", "blanc", "intertitre", "texte", "corps", "liste"]);
 export type Effacement = "papier" | "masque" | "miroir" | "rangs" | "aucun" | [number, number];
 export type Partie = {
   cle: string;
@@ -132,6 +135,8 @@ export type Zone = {
   rotation?: number;
   /** `titre`, `sous` : lignes pleines (coupe au plus long, comme ses paragraphes centrés) au lieu de lignes égales. */
   remplir?: boolean;
+  /** Liste numérotée (« 1. … ») : le numéro de chaque paragraphe à gauche, son texte en retrait de tant de px (lignes suivantes comprises). */
+  retrait?: number;
   /** Une pièce ([dx, dy]) ou un `papier` posés seulement dans ce polygone (x1, y1, x2, y2, …). */
   contour?: number[];
 };
@@ -197,7 +202,7 @@ export function textesSlide(s: Slide, langue: string): string {
   return s.zones
     .flatMap((z) => cles(z).map((k) => t[k] ?? ""))
     .join(" — ")
-    .replace(/[*~]/g, "")
+    .replace(/[*~^]/g, "")
     .replace(/\n/g, " ");
 }
 
@@ -411,11 +416,12 @@ async function effacer(ctx: Ctx, z: Zone, src: Image | null, papier: Image | nul
 
 // --- Le texte ---------------------------------------------------------------
 
-type Morceau = { t: string; accent: 0 | 1 | 2 };
+type Morceau = { t: string; accent: 0 | 1 | 2; gras?: boolean };
 type Mot = { morceaux: Morceau[]; texte: string };
-/** Les mots d'un texte, paragraphe par paragraphe ; `*…*` passe en couleur d'accent, `~…~` en seconde couleur d'accent (`accent2`), y compris sur plusieurs mots. */
+/** Les mots d'un texte, paragraphe par paragraphe ; `*…*` passe en couleur d'accent, `~…~` en seconde couleur d'accent (`accent2`), `^…^` dans la police grasse du style (`liste`), y compris sur plusieurs mots. */
 function paragraphes(texte: string): Mot[][] {
   let accent: 0 | 1 | 2 = 0;
+  let gras = false;
   return texte.split("\n").map((para) => {
     const out: Mot[] = [];
     // Seulement les espaces ordinaires : l'espace insécable garde la ponctuation avec son mot.
@@ -423,8 +429,14 @@ function paragraphes(texte: string): Mot[][] {
       const m: Mot = { morceaux: [], texte: "" };
       let cur = "";
       for (const ch of brut) {
+        if (ch === "^") {
+          if (cur) m.morceaux.push({ t: cur, accent, gras });
+          cur = "";
+          gras = !gras;
+          continue;
+        }
         if (ch === "*" || ch === "~") {
-          if (cur) m.morceaux.push({ t: cur, accent });
+          if (cur) m.morceaux.push({ t: cur, accent, gras });
           cur = "";
           const a = ch === "*" ? 1 : 2;
           accent = accent === a ? 0 : a;
@@ -432,7 +444,7 @@ function paragraphes(texte: string): Mot[][] {
         }
         cur += ch;
       }
-      if (cur) m.morceaux.push({ t: cur, accent });
+      if (cur) m.morceaux.push({ t: cur, accent, gras });
       m.texte = m.morceaux.map((x) => x.t).join("");
       if (m.texte) out.push(m);
     }
@@ -440,13 +452,26 @@ function paragraphes(texte: string): Mot[][] {
   });
 }
 const texteLigne = (ln: Mot[]) => ln.map((m) => m.texte).join(" ");
+/** La police en cours, quand le style a un gras (`liste`) : pour mesurer et poser les `^mots^`. */
+let G: { police: string; gras: string; taille: number; espace: number } | null = null;
+/** La largeur d'une ligne (morceau par morceau s'il y a du gras). */
+function largeur(ctx: Ctx, ln: Mot[]): number {
+  if (!G || !ln.some((m) => m.morceaux.some((x) => x.gras))) return ctx.measureText(texteLigne(ln)).width;
+  let w = 0;
+  for (const m of ln) for (const x of m.morceaux) {
+    police(ctx, x.gras ? G.gras : G.police, G.taille, G.espace);
+    w += ctx.measureText(x.t).width;
+  }
+  police(ctx, G.police, G.taille, G.espace);
+  return w + ctx.measureText(" ").width * (ln.length - 1);
+}
 function coupe(ctx: Ctx, paras: Mot[][], max: number): Mot[][] {
   const out: Mot[][] = [];
   for (const para of paras) {
     let cur: Mot[] = [];
     for (const mot of para) {
       const essai = [...cur, mot];
-      if (cur.length && ctx.measureText(texteLigne(essai)).width > max) {
+      if (cur.length && largeur(ctx, essai) > max) {
         out.push(cur);
         cur = [mot];
       } else cur = essai;
@@ -463,7 +488,7 @@ function coupeEgale(ctx: Ctx, paras: Mot[][], max: number): Mot[][] {
   while (haut - bas > 2) {
     const m = (bas + haut) / 2;
     const c = coupe(ctx, paras, m);
-    if (c.length <= ls.length && !c.some((x) => ctx.measureText(texteLigne(x)).width > m)) haut = m;
+    if (c.length <= ls.length && !c.some((x) => largeur(ctx, x) > m)) haut = m;
     else bas = m;
   }
   return coupe(ctx, paras, haut);
@@ -471,7 +496,7 @@ function coupeEgale(ctx: Ctx, paras: Mot[][], max: number): Mot[][] {
 type Regle = Style & { couleur: string; accent: string; accent2: string; souligne: boolean; align: "centre" | "gauche" | "droite" };
 /** Une ligne : ses morceaux dans leur couleur, puis son soulignement. Rend sa largeur. */
 function poserLigne(ctx: Ctx, r: Regle, taille: number, ln: Mot[], x: number, l: number, base: number, superposer: boolean) {
-  const w = ctx.measureText(texteLigne(ln)).width;
+  const w = largeur(ctx, ln);
   // (La largeur mesurée compte l'interlettrage après la dernière lettre : on centre sur l'encre.)
   const we = w - r.espace * taille;
   let lx = r.align === "centre" ? x + (l - we) / 2 : r.align === "droite" ? x + l - we : x;
@@ -480,8 +505,10 @@ function poserLigne(ctx: Ctx, r: Regle, taille: number, ln: Mot[], x: number, l:
   for (const [i, mot] of ln.entries()) {
     for (const m of mot.morceaux) {
       ctx.fillStyle = superposer ? "rgba(255,0,255,0.55)" : m.accent === 1 ? r.accent : m.accent === 2 ? r.accent2 : r.couleur;
+      if (G) police(ctx, m.gras ? G.gras : G.police, G.taille, G.espace);
       ctx.fillText(m.t, lx, base);
       lx += ctx.measureText(m.t).width;
+      if (G && m.gras) police(ctx, G.police, G.taille, G.espace);
     }
     if (i < ln.length - 1) lx += espaceMot;
   }
@@ -503,7 +530,7 @@ function regle(z: Zone | Partie, type: TypeTexte, base?: Zone): Regle {
     accent: COULEURS[zz.accent ?? base?.accent ?? "rouge"],
     accent2: COULEURS[zz.accent2 ?? base?.accent2 ?? "vert"],
     souligne: !!z.souligne,
-    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" || type === "corps" ? "gauche" : "centre"),
+    align: zz.align ?? base?.align ?? (type === "intertitre" || type === "texte" || type === "corps" || type === "liste" ? "gauche" : "centre"),
   };
 }
 const casse = (r: Regle, texte: string, langue: string) => (r.casse === "majuscules" ? texte.toLocaleUpperCase(langue === "sr" ? "sr-Latn" : langue) : texte);
@@ -515,16 +542,32 @@ function ecrire(ctx: Ctx, z: Zone, texte: string, langue: string, ou: string, su
   const paras = paragraphes(casse(r, texte, langue));
   for (let t = r.taille; t >= r.taille * r.min; t -= Math.max(0.5, r.taille * 0.01)) {
     police(ctx, r.police, t, r.espace);
-    const ls = (type === "titre" || type === "sous") && !z.remplir ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
+    G = r.gras ? { police: r.police, gras: r.gras, taille: t, espace: r.espace } : null;
+    const ret = z.retrait ?? 0;
+    const marques: (Mot | null)[] = [];
+    let ls: Mot[][];
+    if (ret) {
+      ls = [];
+      for (const p of paras) {
+        const lab = /^\d+[.)]$/.test(p[0]?.texte ?? "") ? p[0] : null;
+        coupe(ctx, [lab ? p.slice(1) : p], l - ret).forEach((x, j) => { ls.push(x); marques.push(j === 0 ? lab : null); });
+      }
+    } else ls = (type === "titre" || type === "sous") && !z.remplir ? coupeEgale(ctx, paras, l) : coupe(ctx, paras, l);
     const bloc = (ls.length - 1) * t * r.pas + r.cap * t;
-    if (ls.some((x) => ctx.measureText(texteLigne(x)).width - r.espace * t > l) || ls.length > r.lignes || bloc > h) continue;
-    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous" || type === "corps") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
+    if (ls.some((x) => largeur(ctx, x) - r.espace * t > l - ret) || ls.length > r.lignes || bloc > h) continue;
+    if (t < r.taille * 0.9 && (type === "texte" || type === "intertitre" || type === "sous" || type === "corps" || type === "liste") && !superposer) console.warn(`${ou} ${z.id} : réduit à ${Math.round((t / r.taille) * 100)} %`);
     const valign = z.valign ?? "centre";
     const haut = valign === "haut" ? y : valign === "bas" ? y + h - bloc : y + (h - bloc) / 2;
-    for (const [i, ln] of ls.entries()) poserLigne(ctx, r, t, ln, x, l, haut + r.cap * t + i * t * r.pas, superposer);
+    for (const [i, ln] of ls.entries()) {
+      const base = haut + r.cap * t + i * t * r.pas;
+      if (marques[i]) poserLigne(ctx, { ...r, align: "gauche" }, t, [marques[i]!], x, ret, base, superposer);
+      poserLigne(ctx, r, t, ln, x + ret, l - ret, base, superposer);
+    }
     ctx.letterSpacing = "0px";
+    G = null;
     return;
   }
+  G = null;
   throw new Error(`${ou} ${z.id} : « ${texte.slice(0, 80)} » ne tient pas dans sa zone (${l} × ${h}), même réduit à ${Math.round(r.min * 100)} %`);
 }
 /** Un de ses points : intertitre, paragraphe, « Plan: », de ligne de base en ligne de base, réduits ensemble s'ils débordent. */
@@ -540,7 +583,7 @@ function ecrireBloc(ctx: Ctx, z: Zone, t: Textes, langue: string, ou: string, su
       const taille = r.taille * k;
       police(ctx, r.police, taille, r.espace);
       const ls = coupe(ctx, paragraphes(casse(r, t[`${z.id}.${p.cle}`] ?? "", langue)), l);
-      if (ls.length > (p.lignes ?? r.lignes) || ls.some((x) => ctx.measureText(texteLigne(x)).width > l + 1)) { ok = false; break; }
+      if (ls.length > (p.lignes ?? r.lignes) || ls.some((x) => largeur(ctx, x) > l + 1)) { ok = false; break; }
       const premiere = i === 0 ? y + r.cap * taille : base + (p.ecart ?? 60) * k;
       const bases = ls.map((_, j) => premiere + j * taille * r.pas);
       base = bases[bases.length - 1];

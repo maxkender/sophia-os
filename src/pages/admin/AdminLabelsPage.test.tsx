@@ -89,6 +89,11 @@ vi.mock("@/features/moteur/multiapp/useLabelsApplications", () => ({
     ]),
   }),
 }));
+const remakes = vi.hoisted(() => ({ lireRemakesLabels: vi.fn() }));
+vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
+  lireRemakesLabels: () => remakes.lireRemakesLabels(),
+}));
 // Ces deux cartes ont leurs propres tests.
 vi.mock("@/features/moteur/multiapp/ApplicationsCard", () => ({ ApplicationsCard: () => null }));
 vi.mock("@/features/moteur/multiapp/ReplisCard", () => ({ ReplisCard: () => null }));
@@ -104,7 +109,7 @@ function renderPage() {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
     <QueryClientProvider client={client}>
-      <MemoryRouter>
+      <MemoryRouter initialEntries={["/admin/labels?vue=tableau"]}>
         <TooltipProvider>
           <AdminLabelsPage />
         </TooltipProvider>
@@ -128,6 +133,8 @@ describe("AdminLabelsPage", () => {
     podzApercu.lireApercuPodz.mockResolvedValue({ podz: [], contenus: [] });
     bible.lireSources.mockResolvedValue({ sources: [], file: null, semaine: null, regles: null, labels: [] });
     bible.lireCartes.mockResolvedValue([]);
+    remakes.lireRemakesLabels.mockReset();
+    remakes.lireRemakesLabels.mockResolvedValue([]);
     Object.values(api).forEach((f) => f.mockReset());
     api.listerLabels.mockResolvedValue(LABELS);
     api.majLabel.mockResolvedValue(undefined);
@@ -152,6 +159,28 @@ describe("AdminLabelsPage", () => {
     expect(within(ligne("white_bg")).getByText("18,0")).not.toHaveClass("text-destructive");
     // Aucun label sans application ici : pas de groupe « Sans application ».
     expect(screen.queryByTestId("groupe-labels-sans")).not.toBeInTheDocument();
+  });
+
+  it("08/12 : les labels à agir en tête de page, et leur ligne surlignée avec le badge et la phrase de l'OS", async () => {
+    const { versRemakesLabels } = await import("@/features/moteur/labels/pageLabel");
+    const raison = "plus que 4 remakes à faire (environ 1,5 jour à son rythme) et aucune famille gagnante à décliner : il va passer en full test.";
+    remakes.lireRemakesLabels.mockResolvedValue(
+      versRemakesLabels([
+        { label_id: "l2", pod: "page_blanche", restants: 4, jours_restants: 1.5, etat: "alerte", a_agir: true, a_agir_raison: raison },
+        { label_id: "l1", pod: "originaux_rh", restants: 300, etat: "remakes", a_agir: false },
+      ]),
+    );
+    renderPage();
+    const bandeau = await screen.findByTestId("labels-a-agir");
+    expect(within(bandeau).getByRole("heading", { name: "1 label à agir" })).toBeInTheDocument();
+    expect(within(bandeau).getByTestId("a-agir-ligne-white_bg")).toHaveTextContent("4 remakes à faire · ≈ 1,5 j à son rythme · aucun gagnant");
+    expect(within(bandeau).queryByText("RH")).not.toBeInTheDocument();
+    // Le bandeau est au-dessus de la carte des labels.
+    const groupeSophia = await screen.findByTestId("groupe-labels-sophia");
+    expect(bandeau.compareDocumentPosition(groupeSophia) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    await waitFor(() => expect(ligne("white_bg").hasAttribute("data-a-agir")).toBe(true));
+    expect(within(ligne("white_bg")).getByText("à agir")).toHaveAttribute("title", raison);
+    expect(ligne("RH").hasAttribute("data-a-agir")).toBe(false);
   });
 
   it("une ligne se déplie sur les angles du label pour l'application de son groupe (plus de style d'écriture)", async () => {
@@ -276,6 +305,49 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
   });
 
+  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, en violet, « modèle du podz »", async () => {
+    const src = (o: Record<string, unknown>) => ({
+      id: "s1", handle: "une.source", langue: "fr", actif: true, labels: [{ id: "l1", nom: "RH" }], slides: [], importes: 10, valides: 5,
+      perf: { posts: 10, r: 1, vuesMediane: 1000, rVsLabel: 1, labelNom: "RH" }, essaiMax: null, essaiVerdict: null, dernierImport: null,
+      neuve: null, attente: null, sequence: null, restant: 0, semaine: null, etape: "weekly", ...o,
+    });
+    bible.lireSources.mockResolvedValue({
+      sources: [
+        src({ id: "s1", handle: "careers.emma", perf: { vuesMediane: 9000 } }),
+        src({ id: "s2", handle: "vieux.compte", actif: false, etape: "arretees" }),
+      ],
+      file: null, semaine: null, regles: null, labels: [],
+    });
+    // Deux podz sur le label : un modèle en commun (casse différente) n'apparaît qu'une fois ; un compte à la fois
+    // source et modèle n'apparaît qu'une fois, en modèle, avec son étape de source.
+    podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
+      id === "l1"
+        ? {
+            podz: [
+              { slug: "originaux_rh", nom: "Originaux RH", actif: true, modeles: ["careerswemma", "Careers.Emma"] },
+              { slug: "rh_bis", nom: "RH bis", actif: false, modeles: ["CAREERSWEMMA"] },
+            ],
+            contenus: [],
+          }
+        : { podz: [], contenus: [] });
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    fireEvent.click(groupe("sophia").getByText("RH"));
+    const refs = await screen.findByTestId("references-label");
+    const modeles = await within(refs).findAllByTestId("modele-podz");
+    expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l1");
+    expect(within(refs).getByText("2 comptes de référence · 2 comptes modèles de podz")).toBeInTheDocument();
+    expect(modeles.map((a) => a.textContent)).toEqual(["@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo"]);
+    expect(modeles[0]).toHaveAttribute("href", "https://www.tiktok.com/@careerswemma");
+    expect(modeles[0]).toHaveAttribute("title", "Compte modèle du podz Originaux RH, RH bis : ses posts qui ont marché sont ses remakes à faire.");
+    expect(modeles[0].className).toMatch(/violet/);
+    expect(modeles[0].className).not.toMatch(/opacity-60/);
+    expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual([
+      "@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo", "@vieux.compteArrêtées",
+    ]);
+    expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
+  });
+
   it("« + podz » sur un label normal dont le stock vient aussi d'un podz ; un 100 % podz garde son seul badge", async () => {
     angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
     angles.listerPodzDesLabels.mockResolvedValue([
@@ -366,7 +438,7 @@ describe("AdminLabelsPage", () => {
     // « male_run » : genre homme proposé, et des @ tous différents (plus de « prenom.mot123 »).
     expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("homme");
     expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("des @ tous différents");
-    expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("Ex. @emma.mrtn04, @itsleaa217");
+    expect(groupe("unswipe").getByTestId("identite-label")).toHaveTextContent("Ex. @lenaaa, @magda.k");
     fireEvent.click(groupe("unswipe").getByRole("button", { name: "Créer pour Unswipe" }));
     await waitFor(() => expect(api.creerLabel).toHaveBeenCalledWith("male_run", "#2f6f4e", { genre: "homme" }));
     await waitFor(() => expect(api.definirApplicationsLabel).toHaveBeenCalledWith("l4", [ID_UNSWIPE]));

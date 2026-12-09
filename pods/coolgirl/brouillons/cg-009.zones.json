@@ -1,0 +1,387 @@
+{
+ "1": [
+  {
+   "id": "t",
+   "type": "titre",
+   "box": [
+    120,
+    355,
+    840,
+    265
+   ],
+   "taille": 122,
+   "pas": 0.98,
+   "largeur": 920
+  }
+ ],
+ "2": [
+  {
+   "id": "tl",
+   "type": "legende",
+   "box": [
+    40,
+    450,
+    470,
+    135
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "tr",
+   "type": "legende",
+   "box": [
+    590,
+    450,
+    460,
+    135
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "bl",
+   "type": "legende",
+   "box": [
+    40,
+    1035,
+    470,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "br",
+   "type": "legende",
+   "box": [
+    545,
+    1050,
+    525,
+    135
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "cat",
+   "type": "legende",
+   "italique": true,
+   "box": [
+    320,
+    636,
+    480,
+    100
+   ],
+   "taille": 53,
+   "pas": 1.2,
+   "largeur": 720
+  }
+ ],
+ "3": [
+  {
+   "id": "tl",
+   "type": "legende",
+   "box": [
+    50,
+    362,
+    430,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "tr",
+   "type": "legende",
+   "box": [
+    565,
+    362,
+    470,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "bl",
+   "type": "legende",
+   "box": [
+    25,
+    975,
+    480,
+    145
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "br",
+   "type": "legende",
+   "box": [
+    590,
+    962,
+    440,
+    190
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "cat",
+   "type": "legende",
+   "italique": true,
+   "box": [
+    290,
+    628,
+    520,
+    95
+   ],
+   "taille": 53,
+   "pas": 1.2,
+   "largeur": 720
+  }
+ ],
+ "4": [
+  {
+   "id": "pomme",
+   "type": "flou",
+   "box": [
+    826,
+    638,
+    52,
+    50
+   ]
+  },
+  {
+   "id": "tl",
+   "type": "legende",
+   "box": [
+    40,
+    400,
+    460,
+    165
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "tr",
+   "type": "legende",
+   "box": [
+    590,
+    442,
+    460,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "bl",
+   "type": "legende",
+   "box": [
+    30,
+    930,
+    470,
+    190
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "br",
+   "type": "legende",
+   "box": [
+    610,
+    930,
+    420,
+    190
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 400
+  },
+  {
+   "id": "cat",
+   "type": "legende",
+   "italique": true,
+   "box": [
+    270,
+    628,
+    560,
+    90
+   ],
+   "taille": 53,
+   "pas": 1.2,
+   "largeur": 720
+  },
+  {
+   "id": "logo",
+   "type": "artura",
+   "box": [
+    238,
+    566,
+    60,
+    60
+   ]
+  }
+ ],
+ "5": [
+  {
+   "id": "ecran",
+   "type": "flou",
+   "box": [
+    230,
+    895,
+    310,
+    195
+   ]
+  },
+  {
+   "id": "tl",
+   "type": "legende",
+   "box": [
+    70,
+    370,
+    390,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "tr",
+   "type": "legende",
+   "box": [
+    580,
+    362,
+    460,
+    200
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "bl",
+   "type": "legende",
+   "box": [
+    45,
+    930,
+    440,
+    200
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "br",
+   "type": "legende",
+   "box": [
+    520,
+    930,
+    530,
+    140
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 440
+  },
+  {
+   "id": "cat",
+   "type": "legende",
+   "italique": true,
+   "box": [
+    330,
+    628,
+    450,
+    85
+   ],
+   "taille": 53,
+   "pas": 1.2,
+   "largeur": 720
+  }
+ ],
+ "6": [
+  {
+   "id": "tl",
+   "type": "legende",
+   "box": [
+    50,
+    400,
+    430,
+    200
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "tr",
+   "type": "legende",
+   "box": [
+    620,
+    440,
+    440,
+    180
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "bl",
+   "type": "legende",
+   "box": [
+    50,
+    975,
+    440,
+    200
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "br",
+   "type": "legende",
+   "box": [
+    580,
+    970,
+    440,
+    200
+   ],
+   "taille": 40,
+   "pas": 1.4,
+   "largeur": 420
+  },
+  {
+   "id": "cat",
+   "type": "legende",
+   "italique": true,
+   "box": [
+    310,
+    628,
+    500,
+    90
+   ],
+   "taille": 53,
+   "pas": 1.2,
+   "largeur": 720
+  }
+ ]
+}

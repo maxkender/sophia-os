@@ -295,6 +295,35 @@ par le moteur (`stats_choix_application`) et par la page
 (`lireApplicationsEnPreparation`, `candidates.ts`) : les deux ne peuvent pas se
 contredire.
 
+### Podz d'abord (08/12)
+
+Décision de Max du 08/12 : remplir les podz passe avant le choix de
+l'application. Pour une recrue dont personne n'a choisi l'application à la main,
+le moteur (`choisirApplicationPourCompte`, manage-users) suit cet ordre :
+
+1. **La File des créateurs** : une application qui a une entrée utilisable pour
+   le marché prend le compte (décision humaine, comme avant).
+2. **Les places de podz** : sinon, une application qui a une place de podz libre
+   dans la langue du compte prend le compte. Une place, c'est une langue ouverte
+   par un podz actif d'un label 100 % podz, sous la cible de son palier, pour un
+   label ni fermé ni vide (`placeLibrePod`). Si plusieurs applications en ont
+   une, **la plus en retard sur sa cible** passe d'abord (l'ordre de
+   Sainte-Laguë). Aucune limite de part : une application peut dépasser sa
+   cible le temps de remplir ses podz.
+3. **La cible** : sinon, l'application la plus en retard sur sa cible, comme
+   avant.
+
+Puis le label : entre deux places de podz d'une même application, **le podz le
+plus performant** prend le compte, c'est-à-dire sa part de posts à 10 k sur 14
+jours (`podz_label_dix_k`), lissée par 30 posts fictifs à la moyenne
+(`partDixKLissee`, réglage `podz_paliers.dix_k`), puis le palier le plus haut.
+Un podz neuf vaut la moyenne (2,3 %).
+
+Ce qui ne change pas : une application imposée à la main ne passe pas par là ;
+une application gelée, coupée ou à 0 % dans la cible n'est jamais choisie, même
+avec des places ; l'interrupteur « Le moteur choisit l'application » éteint, le
+compte part sur Sophia.
+
 ### Geler le lancement (0793, 20/11)
 
 Quand une application a déjà des comptes mais qu'on ne veut encore aucun post

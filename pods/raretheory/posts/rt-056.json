@@ -1,0 +1,152 @@
+{
+  "id": "rt-056",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0f2faa63-2a22-4384-a880-0981dac36e0d",
+  "titre": {
+    "en": "myths that are better than any movie"
+  },
+  "legendes": {
+    "en": "some stories are so old that nobody knows who told them first. they're still better than most movies.\n\nlegends from the andes, from siberia and the arctic, from the pacific islands, from ancient india and from the british isles.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pyramide-pagode.jpg": "4d1b7b73-8442-41a4-83fa-2b71ec76af8c",
+    "images/banque/temple-peint.jpg": "2fdf2398-4d71-4a43-b57a-894d0bf41b20"
+  },
+  "notes": "Déclinaison G1 de rt-031 (3e et dernière de la famille, après rt-050 et rt-053 ; boîte du 09/12). Titre du parent MOT POUR MOT, même coupe de couverture, autre sous-titre. Autres traditions et sujets (aucune reprise de rt-031, rt-050 ni rt-053), autres photos, cta C (rt-031 avait A, rt-050 B, rt-053 C : la rotation reprend à C faute de mieux). Rien de violent ; aucune divinité d'une religion vivante présentée comme un simple mythe (les récits hindous sont des épopées et des contes, pas des dieux invoqués). Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture. Photos : pyramide et pharaon, illustration (4d1b7b73), temple grec peint (2fdf2398), sans visage réel ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pyramide-pagode.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/temple-peint.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "passed down for ages"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of the Andes",
+        "sujets": [
+          "Viracocha and the Creation",
+          "Manco Cápac and Mama Ocllo",
+          "Inti, the Sun God",
+          "Mama Quilla",
+          "Pachamama",
+          "The Legend of Lake Titicaca",
+          "Illapa, the Thunder God",
+          "Supay",
+          "Ekeko",
+          "The Amaru Serpent"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Siberian and Arctic Legends",
+        "sujets": [
+          "The Raven Who Made the World",
+          "Sedna",
+          "Nanook the Polar Bear",
+          "The Legend of the Northern Lights",
+          "Tulugaaq",
+          "Yakut Olonkho Epics",
+          "Ulgen and Erlik",
+          "Mother Earth Umay",
+          "The Sami Drum Spirits",
+          "The Legend of the Midnight Sun"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Pacific Island Myths",
+        "sujets": [
+          "Maui Fishing Up the Islands",
+          "Pele and Hi'iaka",
+          "Hina and the Moon",
+          "Tangaroa",
+          "Tāwhaki Climbs to Heaven",
+          "Rata and the Canoe",
+          "Lono and the Makahiki",
+          "Ku and the Breadfruit Tree",
+          "The Legend of Aitutaki",
+          "Nafanua"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the myths come with their history."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of Ancient India",
+        "sujets": [
+          "The Churning of the Ocean",
+          "Savitri and Satyavan",
+          "Nala and Damayanti",
+          "Shakuntala",
+          "The Legend of Ganga's Descent",
+          "Hanuman Leaps the Ocean",
+          "Prahlada and Narasimha",
+          "The Story of Markandeya",
+          "The Panchatantra Tales",
+          "The Jataka Tales"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of the British Isles",
+        "sujets": [
+          "King Arthur and Excalibur",
+          "The Legend of Tristan and Iseult",
+          "Beowulf",
+          "Robin Hood",
+          "The Green Knight",
+          "Lady Godiva",
+          "The Legend of Brân the Blessed",
+          "The Mabinogion",
+          "Herne the Hunter",
+          "The Loch Ness Monster"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth for tonight. find the oldest version u can, not the cartoon one.",
+        "gras": "OR.. keep scrolling past the best stories ever told."
+      }
+    }
+  ]
+}

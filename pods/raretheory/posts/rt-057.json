@@ -1,0 +1,152 @@
+{
+  "id": "rt-057",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "bridges that gave us new ways to travel"
+  },
+  "legendes": {
+    "en": "every bridge is a problem somebody refused to accept.\n\nthe oldest bridges, bridges that broke records, bridges that look like art, bridges with a strange story and the engineers behind them.\n\npick one and look up how it was built.\n\nsave this for ur next road trip.\n\n#bridges #engineering #history #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pont-construction-nb.jpg": "9ea10bbd-aa56-4317-bd7f-102465b51e01",
+    "images/banque/pont-brooklyn-ciel.jpg": "b8aed3d2-4f01-48ba-bcb7-9889ca5c6ecb"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Ponts et ingénieurs réels, vérifiés ; aucun pont d'un événement tragique mis en avant (écartés : les effondrements). Plusieurs entrées de « Strange Stories » sont des anecdotes à vérifier avant livraison. Slide Sophia (3, « 02 — one lesson a night ») : son LOGO, jamais une capture ; cta A. Photos : pont en construction, photo noir et blanc (9ea10bbd), passerelle d'un grand pont sous un ciel bleu (b8aed3d2, un drapeau au loin, personne en gros plan), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pont-construction-nb.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/pont-brooklyn-ciel.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "bridges that gave us\nnew ways to travel",
+        "sous_titre": "cross every river"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Oldest Bridges",
+        "sujets": [
+          "The Arkadiko Bridge",
+          "The Caravan Bridge in Izmir",
+          "The Pons Fabricius",
+          "The Pont du Gard",
+          "The Alcántara Bridge",
+          "The Zhaozhou Bridge",
+          "The Stari Most",
+          "The Ponte Vecchio",
+          "The Charles Bridge",
+          "The Rialto Bridge",
+          "The Khaju Bridge"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Record Breakers",
+        "sujets": [
+          "The Millau Viaduct",
+          "The Akashi Kaikyō Bridge",
+          "The Danyang–Kunshan Grand Bridge",
+          "The Øresund Bridge",
+          "The Golden Gate Bridge",
+          "The Sunshine Skyway",
+          "The Confederation Bridge",
+          "The Rio–Niterói Bridge",
+          "The King Fahd Causeway",
+          "The Vasco da Gama Bridge"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i didn't start noticing bridges by accident. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. now every crossing feels different."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Bridges That Look Like Art",
+        "sujets": [
+          "The Gateshead Millennium Bridge",
+          "The Henderson Waves",
+          "The Helix Bridge",
+          "The Rolling Bridge",
+          "The Sundial Bridge",
+          "The Dragon Bridge",
+          "The Python Bridge",
+          "The Seri Wawasan Bridge",
+          "The Zubizuri",
+          "The Margaret Hunt Hill Bridge"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Strange Stories",
+        "sujets": [
+          "The Bridge of Sighs",
+          "The Living Root Bridges",
+          "The Legends of Devil's Bridges",
+          "The Pont Valentré",
+          "The Chapel Bridge in Lucerne",
+          "The Rakotzbrücke",
+          "The Seven Bridges of Königsberg",
+          "The Pont d'Avignon",
+          "Rainbow Bridge in Utah",
+          "The Bridge of the Gods"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Engineers",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Leonardo da Vinci's Bridge Design",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one bridge. look up how it was built and who had the idea first.",
+        "gras": "OR.. keep crossing them without noticing."
+      }
+    }
+  ]
+}

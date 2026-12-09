@@ -1,0 +1,153 @@
+{
+  "id": "rt-058",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "time topics that mess with ur head"
+  },
+  "legendes": {
+    "en": "we measure time all day and almost never ask what it actually is.\n\nclocks and calendars, ancient ways of keeping time, time zones, the physics of time and how our brains feel it.\n\npick one and look at ur watch differently.\n\nsave this for ur next late night.\n\n#time #science #history #curiosity #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/bureau-sablier2.jpg": "68a72c8c-3db4-48d9-b80f-eb45d1458936",
+    "images/banque/big-ben-nuit.jpg": "18b67c2d-f592-45a2-9d89-1c96a414ba56"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de chronologie, de calendriers et de physique, vérifiées ; rien de religieux ni de médical (le rythme circadien est cité comme notion de biologie générale, pas comme conseil de sommeil). Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : bureau avec sablier et carnet ouvert (68a72c8c, sans visage ni texte lisible), Big Ben illuminé la nuit (18b67c2d), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/bureau-sablier2.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.65
+          }
+        },
+        {
+          "image": "images/banque/big-ben-nuit.jpg",
+          "cadrage": {
+            "x": 0.7,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "time topics that\nmess with ur head",
+        "sous_titre": "it's weirder than u think"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Clocks and Calendars",
+        "sujets": [
+          "Sundials",
+          "Water Clocks",
+          "Mechanical Clocks",
+          "The Pendulum Clock",
+          "Atomic Clocks",
+          "The Gregorian Calendar",
+          "The Julian Calendar",
+          "The Mayan Long Count",
+          "The Islamic Hijri Calendar",
+          "The Chinese Zodiac Cycle",
+          "Leap Years",
+          "The Calendar of the French Revolution"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Ancient People Told Time",
+        "sujets": [
+          "Stonehenge as a Calendar",
+          "The Egyptian Decans",
+          "The Antikythera Mechanism",
+          "Shadow Sticks",
+          "Incense Clocks",
+          "Candle Clocks",
+          "Hourglasses",
+          "The Tower of the Winds",
+          "Babylonian Sexagesimal Time",
+          "Star Clocks"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it made me notice how i spend my own."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Time Zones and Standards",
+        "sujets": [
+          "Greenwich Mean Time",
+          "The Prime Meridian",
+          "Railway Time",
+          "The International Date Line",
+          "Daylight Saving Time",
+          "Coordinated Universal Time",
+          "Leap Seconds",
+          "The Half-Hour Time Zones",
+          "Nepal's Quarter-Hour Offset",
+          "Why China Has One Time Zone"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Physics of Time",
+        "sujets": [
+          "Time Dilation",
+          "The Arrow of Time",
+          "Entropy",
+          "Spacetime",
+          "The Twin Paradox",
+          "The Block Universe",
+          "Planck Time",
+          "The Big Bang and the Start of Time",
+          "Gravitational Time Dilation",
+          "Closed Timelike Curves"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How the Brain Feels Time",
+        "sujets": [
+          "Why Time Speeds Up as We Age",
+          "Chronostasis",
+          "The Oddball Effect",
+          "Time Perception",
+          "Circadian Rhythms",
+          "Flow and Lost Time",
+          "Why Boredom Slows Time",
+          "Memory and Time",
+          "The Stopped Clock Illusion",
+          "Internal Clocks"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. look it up tonight and notice how long ten minutes really feels.",
+        "gras": "OR.. keep saying u have no time."
+      }
+    }
+  ]
+}

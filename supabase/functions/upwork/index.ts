@@ -3932,7 +3932,7 @@ async function accueillir(supabase: Supabase, par: string | null) {
   const { data: regl } = await supabase
     .from("reglages")
     .select("cle, valeur")
-    .in("cle", ["accueil_auto", "accueil_contrats_depuis", "accueil_message_texte", "slack_lien_invitation"]);
+    .in("cle", ["accueil_auto", "accueil_contrats_depuis", "accueil_mk_depuis", "accueil_message_texte", "slack_lien_invitation"]);
   const v = Object.fromEntries((regl ?? []).map((r) => [r.cle as string, r.valeur]));
   // Prompt 25 MAJ : plus de mode Approve (un ancien « approve » se lit comme test).
   const mode = lireModeAuto(v.accueil_auto);
@@ -3958,7 +3958,7 @@ async function accueillir(supabase: Supabase, par: string | null) {
   // 1/11 : sur On, les recrues créées sans welcome (accueil_auto était sur Off) le reçoivent d'abord.
   const enAttente = mode === "on" ? await envoyerBienvenuesEnAttente(supabase, par, modele, slack) : null;
 
-  const { data: nouveaux, error } = await supabase
+  const { data: nouveauxVik, error } = await supabase
     .from("upwork_contrats")
     .select("contrat_id, organisation_id, offre_id, debut_at")
     .eq("actif", true)
@@ -3966,6 +3966,21 @@ async function accueillir(supabase: Supabase, par: string | null) {
     .not("contrat_id", "is", null)
     .gte("debut_at", depuis);
   if (error) throw error;
+  // 09/12 (Max) : les NOUVEAUX contrats Maximilien Kender (Calyra) reçoivent l'accueil comme ceux de VIk Studios
+  // (posteur créé, bienvenue Upwork). Seulement ceux qui commencent après accueil_mk_depuis : les créateurs Calyra
+  // déjà en place ne reçoivent rien. Sans ce réglage, rien sur Maximilien Kender.
+  const depuisMk = typeof v.accueil_mk_depuis === "string" && v.accueil_mk_depuis ? v.accueil_mk_depuis : null;
+  const { data: nouveauxMk, error: errMk } = depuisMk
+    ? await supabase
+      .from("upwork_contrats")
+      .select("contrat_id, organisation_id, offre_id, debut_at")
+      .eq("actif", true)
+      .eq("organisation_id", ORG_MK)
+      .not("contrat_id", "is", null)
+      .gte("debut_at", depuisMk)
+    : { data: [], error: null };
+  if (errMk) throw errMk;
+  const nouveaux = [...(nouveauxVik ?? []), ...(nouveauxMk ?? [])];
   const ids = (nouveaux ?? []).map((c) => String(c.contrat_id));
   const { data: connus } = ids.length
     ? await supabase.from("accueils").select("*").in("contrat_id", ids)

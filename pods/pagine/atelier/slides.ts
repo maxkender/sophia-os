@@ -63,6 +63,8 @@ export type Bloc = {
   /** Espace ajouté entre deux paragraphes (px). */
   para: number;
   ancre?: "haut" | "centre";
+  /** Lignes centrées sur la largeur du bloc (sa couverture centrée, 09/12) ; à gauche par défaut. */
+  align?: "gauche" | "centre";
   /** Rien ne s'écrit sous cette ligne (le logo de Sophia, le bas de la page). */
   limite?: number;
   /** Puces (« • » en début de ligne) : leur décalage et le retrait de leur texte, en multiples de la taille. */
@@ -483,6 +485,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     ctx.fillStyle = couleur;
     for (const [i, li] of lignes.entries()) {
       let x = b.x + (li.retrait ?? 0);
+      if (b.align === "centre") {
+        let w = 0;
+        for (const [j, m] of li.mots.entries()) {
+          ctx.font = fonte(m.gras, li.taille);
+          if (j > 0 && !li.mots[j - 1].colle) w += ctx.measureText(" ").width;
+          w += ctx.measureText(m.mot).width;
+        }
+        x = b.x + (b.largeur - w) / 2;
+      }
       const y = haut + asc0 + pos[i];
       if (li.puce) {
         ctx.font = fonte(false, li.taille);

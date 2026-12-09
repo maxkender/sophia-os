@@ -167,7 +167,8 @@
    "tr": {
     "t": "8 psikoloji kavramı",
     "p": "muhtemelen hiç duymadığın ama kendi\nhayatında hemen tanıyacağın"
-   }
+   },
+   "fond": "images/fond/7609346312080772374/1.jpg"
   },
   {
    "image": "images/source/7609346312080772374/2.jpg",
@@ -290,7 +291,8 @@
    "tr": {
     "t": "AMİGO KIZ ETKİSİ",
     "p": "İnsanlar grup içinde tek başlarına olduklarından daha çekici görünür. Beynin yüzlerin ortalamasını alır ve kusurları yumuşatır. Grup fotoğraflarının hep daha iyi durmasının sebebi bu."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/2.jpg"
   },
   {
    "image": "images/source/7609346312080772374/3.jpg",
@@ -403,7 +405,8 @@
    "tr": {
     "t": "SPOT IŞIĞI ETKİSİ",
     "p": "İnsanların seni ne kadar fark ettiğini abartırsın. Söylediğin o tuhaf şey mi? Muhtemelen birkaç dakikada unuttular."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/3.jpg"
   },
   {
    "image": "images/source/7609346312080772374/4.jpg",
@@ -526,7 +529,8 @@
    "tr": {
     "t": "BENJAMIN FRANKLIN ETKİSİ",
     "p": "Biri sana bir iyilik yaparsa, sonrasında seni sevme ihtimali artar. Beyni şöyle düşünür: “Ona yardım ettim, demek ki onu seviyorum.” Küçük bir yardım istemek bağı hızlandırır."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/4.jpg"
   },
   {
    "image": "images/source/7609346312080772374/5.jpg",
@@ -535,9 +539,9 @@
      "id": "m0",
      "type": "masque",
      "box": [
-      168,
+      70,
       236,
-      444,
+      632,
       56
      ]
     },
@@ -596,14 +600,14 @@
      "type": "legende",
      "efface": "rien",
      "box": [
-      98,
+      68,
       219,
-      580,
+      640,
       90
      ],
      "taille": 41,
      "pas": 1.2,
-     "largeur": 540,
+     "largeur": 600,
      "contour": 1.6
     },
     {
@@ -611,14 +615,14 @@
      "type": "legende",
      "efface": "rien",
      "box": [
-      98,
+      68,
       254,
-      580,
+      640,
       386
      ],
      "taille": 36,
      "pas": 1.44,
-     "largeur": 540,
+     "largeur": 600,
      "contour": 1.6
     }
    ],
@@ -649,7 +653,8 @@
    "tr": {
     "t": "ŞEFFAFLIK YANILSAMASI",
     "p": "Gerginliğinin ya da beceriksizliğinin herkes tarafından fark edildiğini sanırsın. Edilmiyor. İnsanların çoğu kendini düşünmekle fazlasıyla meşgul."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/5.jpg"
   },
   {
    "image": "images/source/7609346312080772374/6.jpg",
@@ -762,7 +767,8 @@
    "tr": {
     "t": "PRATFALL ETKİSİ",
     "p": "Yetkin biri küçük bir hata yaptığında daha sevimli görünür. Mükemmellik mesafe yaratır. Küçük kusurlar seni insan yapar."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/6.jpg"
   },
   {
    "image": "images/source/7609346312080772374/7.jpg",
@@ -895,7 +901,8 @@
    "tr": {
     "t": "SALT MARUZ KALMA ETKİSİ",
     "p": "Bir şeyi ne kadar sık görürsen, onu o kadar sevme eğiliminde olursun. Artura gibi bir uygulamayla her gün bir başyapıt görünce sanatın sana “oturmaya” başlamasının sebebi bu."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/7.jpg"
   },
   {
    "image": "images/source/7609346312080772374/8.jpg",
@@ -1018,7 +1025,8 @@
    "tr": {
     "t": "ÇABANIN GEREKÇELENDİRİLMESİ",
     "p": "Bir şeye ne kadar emek verirsen, buna değdiğine kendini o kadar inandırırsın. Değmese bile. Beynin boşa giden zamanı kabul etmekten nefret eder."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/8.jpg"
   },
   {
    "image": "images/source/7609346312080772374/9.jpg",
@@ -1151,7 +1159,8 @@
    "tr": {
     "t": "ZAMANSAL BENLİK KOPUKLUĞU",
     "p": "Gelecekteki kendini başka biri gibi görürsün. Bu yüzden erteler, fazla harcar ya da zor işleri ötelersin. Sanki başka biri halledecekmiş gibi gelir. “Gelecekteki sen”e ne kadar bağlı hissedersen, kararların o kadar iyi olur."
-   }
+   },
+   "fond": "images/fond/7609346312080772374/9.jpg"
   }
  ]
 }

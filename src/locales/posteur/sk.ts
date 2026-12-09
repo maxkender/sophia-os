@@ -345,7 +345,7 @@ const sk: Record<string, string> = {
   "posts.texteSlide": "Text na fotku",
   "posts.title": "Posty",
   "recreationPosteur.texte": "Tvoj účet @{{ancien}} bol {{le}} nahradený účtom @{{nouveau}}. Vytvor si @{{nouveau}} na TikToku a spusti zahrievanie do nedele do polnoci: tvoje posty pokračujú {{lundi}}.",
-  "referral.dashCorps": "Odporuč niekoho ako tvorcu. Ak dokončí svoj prvý týždeň postovania, dostaneš 10 $. 10 ľudí = 100 $.",
+  "referral.dashCorps": "Odporuč niekoho ako tvorcu. Ak dokončí svoj prvý týždeň postovania, dostaneš 5 $. 10 ľudí = 50 $.",
   "referral.dashLien": "Otvoriť odporúčania →",
   "referral.dashTitre": "Odporuč tvorcu",
   "retour.aideComparer": "Prejdi oba, slide po slide. Spätná väzba je na ďalšej strane.",

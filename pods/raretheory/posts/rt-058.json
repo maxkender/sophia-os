@@ -2,10 +2,18 @@
   "id": "rt-058",
   "type_bleo": "full_test",
   "titre": {
-    "en": "time topics that mess with ur head"
+    "en": "time topics that mess with ur head",
+    "it": "argomenti sul tempo che ti mandano in tilt",
+    "de": "zeitthemen, die dich verrückt machen",
+    "ro": "chestii despre timp ce te zăpăcesc",
+    "tr": "kafanı karıştıran zaman konuları"
   },
   "legendes": {
-    "en": "we measure time all day and almost never ask what it actually is.\n\nclocks and calendars, ancient ways of keeping time, time zones, the physics of time and how our brains feel it.\n\npick one and look at ur watch differently.\n\nsave this for ur next late night.\n\n#time #science #history #curiosity #studytok"
+    "en": "we measure time all day and almost never ask what it actually is.\n\nclocks and calendars, ancient ways of keeping time, time zones, the physics of time and how our brains feel it.\n\npick one and look at ur watch differently.\n\nsave this for ur next late night.\n\n#time #science #history #curiosity #studytok",
+    "it": "misuriamo il tempo tutto il giorno e non ci chiediamo quasi mai cosa sia davvero.\n\norologi e calendari, i modi antichi di misurare il tempo, i fusi orari, la fisica del tempo e come il nostro cervello lo sente.\n\nscegline uno e guarda l'orologio in modo diverso.\n\nsalvalo per la tua prossima notte in bianco.\n\n#time #science #history #curiosity #studytok #tempo #scienza #perte",
+    "de": "wir messen den ganzen tag die zeit und fragen fast nie, was sie eigentlich ist.\n\nuhren und kalender, uralte arten, die zeit zu messen, zeitzonen, die physik der zeit und wie unser gehirn sie fühlt.\n\nsuch dir eins aus und schau danach anders auf deine uhr.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #zeit #wissenschaft #allgemeinwissen",
+    "ro": "măsurăm timpul toată ziua și aproape niciodată nu ne întrebăm ce este de fapt.\n\nceasuri și calendare, moduri străvechi de a măsura timpul, fusuri orare, fizica timpului și cum îl simte creierul nostru.\n\nalege unul și uită-te altfel la ceas.\n\nsalvează asta pt următoarea ta noapte târzie.\n\n#studytok #learning #timp #stiinta #romania",
+    "tr": "gün boyu zamanı ölçüyoruz ama gerçekte ne olduğunu neredeyse hiç sormuyoruz.\n\nsaatler ve takvimler, zamanı ölçmenin antik yolları, saat dilimleri, zamanın fiziği ve beynimizin zamanı nasıl hissettiği.\n\nbirini seç ve saatine farklı bak.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #bilim #tarih #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +46,22 @@
       "en": {
         "titre": "time topics that\nmess with ur head",
         "sous_titre": "it's weirder than u think"
+      },
+      "it": {
+        "titre": "argomenti sul tempo\nche ti mandano in tilt",
+        "sous_titre": "è più strano di quanto pensi"
+      },
+      "de": {
+        "titre": "zeitthemen, die dich\nverrückt machen",
+        "sous_titre": "seltsamer, als du denkst"
+      },
+      "ro": {
+        "titre": "chestii despre timp\nce te zăpăcesc",
+        "sous_titre": "e mai ciudat decât crezi"
+      },
+      "tr": {
+        "titre": "kafanı çok karıştıran\nzaman konuları",
+        "sous_titre": "sandığından daha garip"
       }
     },
     {
@@ -58,6 +82,74 @@
           "Leap Years",
           "The Calendar of the French Revolution"
         ]
+      },
+      "it": {
+        "titre": "Orologi e calendari",
+        "sujets": [
+          "Le meridiane",
+          "Gli orologi ad acqua",
+          "Gli orologi meccanici",
+          "L'orologio a pendolo",
+          "Gli orologi atomici",
+          "Il calendario gregoriano",
+          "Il calendario giuliano",
+          "Il Lungo Computo maya",
+          "Il calendario islamico hijri",
+          "Il ciclo dello zodiaco cinese",
+          "Gli anni bisestili",
+          "Il calendario rivoluzionario francese"
+        ]
+      },
+      "de": {
+        "titre": "Uhren und Kalender",
+        "sujets": [
+          "Sonnenuhren",
+          "Wasseruhren",
+          "Mechanische Uhren",
+          "Die Pendeluhr",
+          "Atomuhren",
+          "Der Gregorianische Kalender",
+          "Der Julianische Kalender",
+          "Die Lange Zählung der Maya",
+          "Der islamische Hidschri-Kalender",
+          "Der chinesische Tierkreiszyklus",
+          "Schaltjahre",
+          "Der Kalender der Französischen Revolution"
+        ]
+      },
+      "ro": {
+        "titre": "Ceasuri și calendare",
+        "sujets": [
+          "Cadranele solare",
+          "Ceasurile cu apă",
+          "Ceasurile mecanice",
+          "Ceasul cu pendul",
+          "Ceasurile atomice",
+          "Calendarul gregorian",
+          "Calendarul iulian",
+          "Numărătoarea lungă maiașă",
+          "Calendarul islamic Hijri",
+          "Ciclul zodiacului chinezesc",
+          "Anii bisecți",
+          "Calendarul Revoluției Franceze"
+        ]
+      },
+      "tr": {
+        "titre": "Saatler ve Takvimler",
+        "sujets": [
+          "Güneş Saatleri",
+          "Su Saatleri",
+          "Mekanik Saatler",
+          "Sarkaçlı Saat",
+          "Atom Saatleri",
+          "Gregoryen Takvimi",
+          "Jülyen Takvimi",
+          "Maya Uzun Sayımı",
+          "İslami Hicri Takvim",
+          "Çin Zodyak Döngüsü",
+          "Artık Yıllar",
+          "Fransız Devrimi Takvimi"
+        ]
       }
     },
     {
@@ -76,6 +168,66 @@
           "Babylonian Sexagesimal Time",
           "Star Clocks"
         ]
+      },
+      "it": {
+        "titre": "Come gli antichi misuravano il tempo",
+        "sujets": [
+          "Stonehenge come calendario",
+          "I decani egizi",
+          "Il meccanismo di Anticitera",
+          "I bastoni d'ombra",
+          "Gli orologi a incenso",
+          "Gli orologi a candela",
+          "Le clessidre",
+          "La Torre dei Venti",
+          "Il tempo sessagesimale babilonese",
+          "Gli orologi stellari"
+        ]
+      },
+      "de": {
+        "titre": "Wie die Menschen früher die Zeit maßen",
+        "sujets": [
+          "Stonehenge als Kalender",
+          "Die ägyptischen Dekane",
+          "Der Antikythera-Mechanismus",
+          "Schattenstäbe",
+          "Räucheruhren",
+          "Kerzenuhren",
+          "Sanduhren",
+          "Der Turm der Winde",
+          "Die babylonische Sexagesimalzeit",
+          "Sternuhren"
+        ]
+      },
+      "ro": {
+        "titre": "Cum măsurau timpul oamenii din vechime",
+        "sujets": [
+          "Stonehenge ca un calendar",
+          "Decanii egipteni",
+          "Mecanismul din Antikythera",
+          "Bețele cu umbră",
+          "Ceasurile cu tămâie",
+          "Ceasurile cu lumânare",
+          "Clepsidrele",
+          "Turnul Vânturilor",
+          "Timpul sexagesimal babilonian",
+          "Ceasurile stelare"
+        ]
+      },
+      "tr": {
+        "titre": "Eski İnsanlar Zamanı Nasıl Ölçtü",
+        "sujets": [
+          "Takvim Olarak Stonehenge",
+          "Mısır Dekanları",
+          "Antikythera Mekanizması",
+          "Gölge Çubukları",
+          "Tütsü Saatleri",
+          "Mum Saatleri",
+          "Kum Saatleri",
+          "Rüzgârlar Kulesi",
+          "Babil Altmışlık Zaman Sistemi",
+          "Yıldız Saatleri"
+        ]
       }
     },
     {
@@ -85,6 +237,34 @@
         "paragraphes": [
           "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it made me notice how i spend my own."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. mi ha fatto notare come passo il mio."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. dadurch merke ich, wie ich meine eigene zeit verbringe."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. câte o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. m-a făcut să observ cum îmi petrec propriul timp."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. kendi zamanımı nasıl harcadığımı fark etmemi sağladı."
         ]
       }
     },
@@ -104,6 +284,66 @@
           "Nepal's Quarter-Hour Offset",
           "Why China Has One Time Zone"
         ]
+      },
+      "it": {
+        "titre": "Fusi orari e standard",
+        "sujets": [
+          "L'ora di Greenwich",
+          "Il meridiano fondamentale",
+          "L'ora ferroviaria",
+          "La linea del cambio di data",
+          "L'ora legale",
+          "Il tempo coordinato universale",
+          "I secondi intercalari",
+          "I fusi orari di mezz'ora",
+          "Lo scarto di un quarto d'ora del Nepal",
+          "Perché la Cina ha un solo fuso orario"
+        ]
+      },
+      "de": {
+        "titre": "Zeitzonen und Standards",
+        "sujets": [
+          "Greenwich Mean Time",
+          "Der Nullmeridian",
+          "Die Eisenbahnzeit",
+          "Die Datumsgrenze",
+          "Die Sommerzeit",
+          "Die koordinierte Weltzeit",
+          "Schaltsekunden",
+          "Die Zeitzonen mit halber Stunde",
+          "Nepals Viertelstunden-Abweichung",
+          "Warum China nur eine Zeitzone hat"
+        ]
+      },
+      "ro": {
+        "titre": "Fusuri orare și standarde",
+        "sujets": [
+          "Ora medie Greenwich",
+          "Meridianul zero",
+          "Ora căilor ferate",
+          "Linia internațională de schimbare a datei",
+          "Ora de vară",
+          "Timpul universal coordonat",
+          "Secundele intercalare",
+          "Fusurile orare la jumătate de oră",
+          "Decalajul de un sfert de oră din Nepal",
+          "De ce China are un singur fus orar"
+        ]
+      },
+      "tr": {
+        "titre": "Saat Dilimleri ve Standartlar",
+        "sujets": [
+          "Greenwich Ortalama Zamanı",
+          "Başlangıç Meridyeni",
+          "Demiryolu Saati",
+          "Uluslararası Tarih Değiştirme Çizgisi",
+          "Yaz Saati Uygulaması",
+          "Eş Güdümlü Evrensel Zaman",
+          "Artık Saniyeler",
+          "Yarım Saatlik Saat Dilimleri",
+          "Nepal'in Çeyrek Saatlik Farkı",
+          "Çin Neden Tek Saat Dilimi Kullanıyor"
+        ]
       }
     },
     {
@@ -121,6 +361,66 @@
           "The Big Bang and the Start of Time",
           "Gravitational Time Dilation",
           "Closed Timelike Curves"
+        ]
+      },
+      "it": {
+        "titre": "La fisica del tempo",
+        "sujets": [
+          "La dilatazione del tempo",
+          "La freccia del tempo",
+          "L'entropia",
+          "Lo spaziotempo",
+          "Il paradosso dei gemelli",
+          "L'universo a blocco",
+          "Il tempo di Planck",
+          "Il Big Bang e l'inizio del tempo",
+          "La dilatazione gravitazionale del tempo",
+          "Le curve di tipo tempo chiuse"
+        ]
+      },
+      "de": {
+        "titre": "Die Physik der Zeit",
+        "sujets": [
+          "Zeitdilatation",
+          "Der Zeitpfeil",
+          "Entropie",
+          "Raumzeit",
+          "Das Zwillingsparadoxon",
+          "Das Blockuniversum",
+          "Die Planck-Zeit",
+          "Der Urknall und der Beginn der Zeit",
+          "Gravitative Zeitdilatation",
+          "Geschlossene zeitartige Kurven"
+        ]
+      },
+      "ro": {
+        "titre": "Fizica timpului",
+        "sujets": [
+          "Dilatarea timpului",
+          "Săgeata timpului",
+          "Entropia",
+          "Spațiu-timpul",
+          "Paradoxul gemenilor",
+          "Universul bloc",
+          "Timpul Planck",
+          "Big Bang-ul și începutul timpului",
+          "Dilatarea gravitațională a timpului",
+          "Curbele temporale închise"
+        ]
+      },
+      "tr": {
+        "titre": "Zamanın Fiziği",
+        "sujets": [
+          "Zaman Genişlemesi",
+          "Zamanın Oku",
+          "Entropi",
+          "Uzay-Zaman",
+          "İkizler Paradoksu",
+          "Blok Evren",
+          "Planck Zamanı",
+          "Büyük Patlama ve Zamanın Başlangıcı",
+          "Kütleçekimsel Zaman Genişlemesi",
+          "Kapalı Zaman Benzeri Eğriler"
         ]
       }
     },
@@ -140,6 +440,66 @@
           "The Stopped Clock Illusion",
           "Internal Clocks"
         ]
+      },
+      "it": {
+        "titre": "Come il cervello sente il tempo",
+        "sujets": [
+          "Perché il tempo accelera con l'età",
+          "La cronostasi",
+          "L'effetto oddball",
+          "La percezione del tempo",
+          "I ritmi circadiani",
+          "Il flow e il tempo perso",
+          "Perché la noia rallenta il tempo",
+          "Memoria e tempo",
+          "L'illusione dell'orologio fermo",
+          "Gli orologi interni"
+        ]
+      },
+      "de": {
+        "titre": "Wie das Gehirn Zeit fühlt",
+        "sujets": [
+          "Warum die Zeit mit dem Alter schneller vergeht",
+          "Chronostase",
+          "Der Oddball-Effekt",
+          "Zeitwahrnehmung",
+          "Zirkadiane Rhythmen",
+          "Flow und verlorene Zeit",
+          "Warum Langeweile die Zeit dehnt",
+          "Gedächtnis und Zeit",
+          "Die Illusion der stehenden Uhr",
+          "Innere Uhren"
+        ]
+      },
+      "ro": {
+        "titre": "Cum simte creierul timpul",
+        "sujets": [
+          "De ce trece timpul mai repede cu vârsta",
+          "Cronostaza",
+          "Efectul oddball",
+          "Percepția timpului",
+          "Ritmurile circadiene",
+          "Fluxul și timpul pierdut",
+          "De ce plictiseala încetinește timpul",
+          "Memoria și timpul",
+          "Iluzia ceasului oprit",
+          "Ceasurile interne"
+        ]
+      },
+      "tr": {
+        "titre": "Beyin Zamanı Nasıl Hisseder",
+        "sujets": [
+          "Yaşlandıkça Zaman Neden Hızlanır",
+          "Kronostaz",
+          "Oddball Etkisi",
+          "Zaman Algısı",
+          "Sirkadiyen Ritim",
+          "Akış ve Kaybolan Zaman",
+          "Can Sıkıntısı Zamanı Neden Yavaşlatır",
+          "Bellek ve Zaman",
+          "Durmuş Saat Yanılsaması",
+          "İç Saatler"
+        ]
       }
     },
     {
@@ -147,6 +507,22 @@
       "en": {
         "texte": "save this and pick one topic. look it up tonight and notice how long ten minutes really feels.",
         "gras": "OR.. keep saying u have no time."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. cercalo stasera e nota quanto durano davvero dieci minuti.",
+        "gras": "O.. continua a dire che non hai tempo."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. schau es heute abend nach und merk, wie lang sich zehn minuten wirklich anfühlen.",
+        "gras": "ODER.. sag weiter, du hättest keine zeit."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. caută-l diseară și observă cât de lungi se simt, de fapt, zece minute.",
+        "gras": "SAU.. continuă să zici că n-ai timp."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bu gece araştır, on dakikanın uzunluğuna bak.",
+        "gras": "YA DA.. zamanım yok deyip dur."
       }
     }
   ]

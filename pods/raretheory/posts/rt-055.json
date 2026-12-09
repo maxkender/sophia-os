@@ -10,7 +10,8 @@
     "hu": "wikipédia-oldalak hajnali 2-re",
     "sv": "wikipediaartiklar att läsa kl. 2 på natten",
     "tr": "gece 2'de okunacak wikipedia sayfaları",
-    "ro": "pagini de wikipedia de citit la 2 noaptea"
+    "ro": "pagini de wikipedia de citit la 2 noaptea",
+    "pl": "strony z wikipedii do czytania o 2 w nocy"
   },
   "legendes": {
     "en": "u're not getting to sleep anytime soon. might as well learn something weird.\n\nsounds nobody can explain, places that look fictional, the strangest units of measurement, ancient mysteries and space records.\n\nall real pages. all worth one more tab.\n\nsave this for ur next late night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -20,7 +21,8 @@
     "hu": "egyhamar úgysem fogsz elaludni. akár valami furát is tanulhatsz.\n\nhangok, amiket senki nem tud megmagyarázni, helyek, amik kitaláltnak tűnnek, a legfurább mértékegységek, ősi rejtélyek és űrrekordok.\n\nmind valódi oldal. mind megér még egy lapot.\n\nmentsd el a következő késő estére.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning",
     "sv": "du kommer inte somna på ett tag. då kan du lika gärna lära dig något konstigt.\n\nljud som ingen kan förklara, platser som ser påhittade ut, de konstigaste måttenheterna, forntida mysterier och rymdrekord.\n\nallt är riktiga sidor. allt är värt en flik till.\n\nspara det här till nästa sena kväll.\n\n#learning #studytok #plugga #allmänbildning #fördig",
     "tr": "yakında uyuyacağın yok. bari tuhaf bir şey öğren.\n\nkimsenin açıklayamadığı sesler, kurgu gibi görünen yerler, en tuhaf ölçü birimleri, antik gizemler ve uzay rekorları.\n\nhepsi gerçek sayfalar. hepsi bir sekme daha açmaya değer.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak",
-    "ro": "n-o să adormi prea curând. măcar învață ceva ciudat.\n\nsunete pe care nu le explică nimeni, locuri care par inventate, cele mai ciudate unități de măsură, mistere antice și recorduri din spațiu.\n\ntoate sunt pagini reale. toate merită încă un tab.\n\nsalvează asta pt următoarea noapte târzie.\n\n#studytok #learning #invatare #curiozitati #romania"
+    "ro": "n-o să adormi prea curând. măcar învață ceva ciudat.\n\nsunete pe care nu le explică nimeni, locuri care par inventate, cele mai ciudate unități de măsură, mistere antice și recorduri din spațiu.\n\ntoate sunt pagini reale. toate merită încă un tab.\n\nsalvează asta pt următoarea noapte târzie.\n\n#studytok #learning #invatare #curiozitati #romania",
+    "pl": "i tak szybko nie zaśniesz. równie dobrze możesz dowiedzieć się czegoś dziwnego.\n\ndźwięki, których nikt nie umie wyjaśnić, miejsca jak z fikcji, najdziwniejsze jednostki miary, starożytne zagadki i kosmiczne rekordy.\n\nsame prawdziwe strony. wszystkie warte jeszcze jednej karty.\n\nzapisz to na następną późną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -80,6 +82,10 @@
       "ro": {
         "titre": "pagini de wikipedia\nde citit la 2 noaptea",
         "sous_titre": "cele cu adevărat ciudate"
+      },
+      "pl": {
+        "titre": "strony z wikipedii do\nczytania o 2 w nocy",
+        "sous_titre": "te naprawdę dziwne"
       }
     },
     {
@@ -186,6 +192,19 @@
           "Dunele care cântă",
           "Fluierătorii",
           "Infrasunetele"
+        ]
+      },
+      "pl": {
+        "titre": "Dźwięki, których nikt nie umie wyjaśnić",
+        "sujets": [
+          "Tajemnicze brzęczenie",
+          "Skyquakes",
+          "Strzały z Seneca",
+          "Upsweep",
+          "Slow Down",
+          "Śpiewające wydmy",
+          "Gwizdy atmosferyczne",
+          "Infradźwięki"
         ]
       }
     },
@@ -310,6 +329,21 @@
           "Lacul Pătat",
           "Craterul Darvaza"
         ]
+      },
+      "pl": {
+        "titre": "Miejsca jak z fikcji",
+        "sujets": [
+          "Sokotra",
+          "Jezioro Hillier",
+          "Pamukkale",
+          "Salar de Uyuni",
+          "Jaskinia Fingala",
+          "Zhangjiajie",
+          "Czekoladowe Wzgórza",
+          "Wave w Arizonie",
+          "Jezioro Plamiste",
+          "Krater Darvaza"
+        ]
       }
     },
     {
@@ -368,6 +402,13 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. de obicei de acolo încep taburile de la 2 noaptea."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. zwykle to od niej zaczynają się nocne karty."
         ]
       }
     },
@@ -492,6 +533,21 @@
           "Yardul megalitic",
           "Anul-lumină"
         ]
+      },
+      "pl": {
+        "titre": "Najdziwniejsze jednostki",
+        "sujets": [
+          "Smoot",
+          "Barn",
+          "Beard-second",
+          "Jiffy",
+          "Shake",
+          "Sheppey",
+          "Ekwiwalent dawki bananowej",
+          "Długość Plancka",
+          "Megalityczny jard",
+          "Rok świetlny"
+        ]
       }
     },
     {
@@ -614,6 +670,21 @@
           "Harta lui Piri Reis",
           "Newgrange",
           "Piatra runică de la Kensington"
+        ]
+      },
+      "pl": {
+        "titre": "Starożytne zagadki",
+        "sujets": [
+          "Linie z Nazca",
+          "Stonehenge",
+          "Równina Dzbanów",
+          "Jaskinie Longyou",
+          "Puma Punku",
+          "Sacsayhuamán",
+          "Menhiry z Carnac",
+          "Mapa Piri Reisa",
+          "Newgrange",
+          "Kamień runiczny z Kensington"
         ]
       }
     },
@@ -746,6 +817,22 @@
           "Steaua Matusalem",
           "Voyager 1"
         ]
+      },
+      "pl": {
+        "titre": "Kosmiczne rekordy",
+        "sujets": [
+          "Stephenson 2-18",
+          "Mgławica Bumerang",
+          "Earendel",
+          "Ikar, najdalsza gwiazda",
+          "TON 618",
+          "Phoenix A",
+          "Wielki Mur Herkulesa–Północnej Korony",
+          "Olympus Mons",
+          "Valles Marineris",
+          "Gwiazda Matuzalem",
+          "Voyager 1"
+        ]
       }
     },
     {
@@ -781,6 +868,10 @@
       "ro": {
         "texte": "salvează asta pt nopțile târzii. deschide o pagină, intră pe fiecare link care pare interesant și vezi unde ajungi.",
         "gras": "SAU.. scrollează același feed până răsare soarele."
+      },
+      "pl": {
+        "texte": "zapisz to na następną późną noc. otwórz jedną stronę, klikaj w każdy ciekawy link i zobacz, dokąd cię to zaprowadzi.",
+        "gras": "ALBO.. scrolluj ten sam feed do wschodu słońca."
       }
     }
   ]

@@ -10,7 +10,8 @@
     "hu": "így lesz a múzeum sokkal izgalmasabb",
     "sv": "ämnen som gör att museer blir mycket roligare",
     "tr": "müzeleri çok daha ilginç yapan konular",
-    "ro": "subiecte care fac muzeele mult mai interesante"
+    "ro": "subiecte care fac muzeele mult mai interesante",
+    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze"
   },
   "legendes": {
     "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -20,7 +21,8 @@
     "hu": "nem kell művészeti diploma ahhoz, hogy szeresd a múzeumokat. csak tudnod kell, hova nézz.\n\nfestmények, amik előtt megéri leülni, ókori csodák üveg mögött, múzeumi trükkök, amiket senki nem mond el, a legfurább gyűjtemények, és épületek, amik maguk is művészet.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
     "sv": "du behöver ingen konstexamen för att älska museer. du behöver bara veta var du ska titta.\n\nmålningar värda att sitta framför, antika underverk bakom glas, museitrick som ingen berättar, de konstigaste samlingarna och byggnader som är konst i sig.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
     "tr": "müzeleri sevmek için sanat diploması gerekmiyor. sadece nereye bakacağını bilmen yeterli.\n\nönünde oturmaya değer tablolar, camın ardındaki antik harikalar, kimsenin söylemediği müze taktikleri, en tuhaf koleksiyonlar ve kendisi sanat olan binalar.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
-    "ro": "nu-ți trebuie o diplomă în artă ca să iubești muzeele. trebuie doar să știi unde să te uiți.\n\ntablouri în fața cărora merită să stai, minuni antice după geam, trucuri de muzeu pe care nu ți le spune nimeni, cele mai ciudate colecții și clădiri care sunt ele însele artă.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania"
+    "ro": "nu-ți trebuie o diplomă în artă ca să iubești muzeele. trebuie doar să știi unde să te uiți.\n\ntablouri în fața cărora merită să stai, minuni antice după geam, trucuri de muzeu pe care nu ți le spune nimeni, cele mai ciudate colecții și clădiri care sunt ele însele artă.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
+    "pl": "nie potrzebujesz dyplomu z historii sztuki, żeby kochać muzea. wystarczy, że wiesz, gdzie patrzeć.\n\nobrazy, przy których warto posiedzieć, starożytne cuda za szkłem, muzealne triki, o których nikt ci nie mówi, najdziwniejsze kolekcje i budynki, które same są sztuką.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -73,6 +75,9 @@
       },
       "ro": {
         "titre": "subiecte care fac\nmuzeele mult mai\ninteresante"
+      },
+      "pl": {
+        "titre": "tematy, przez które\nkażde muzeum jest\ndużo ciekawsze"
       }
     },
     {
@@ -212,6 +217,23 @@
           "Torcătoarele",
           "Mireasa evreică"
         ]
+      },
+      "pl": {
+        "titre": "Obrazy, przy których warto posiedzieć",
+        "sujets": [
+          "Szkoła ateńska",
+          "Strop Kaplicy Sykstyńskiej",
+          "Primavera",
+          "Powołanie świętego Mateusza",
+          "Burza Giorgionego",
+          "Zwiastowanie Fra Angelica",
+          "Wesele w Kanie",
+          "Gwiaździsta noc nad Rodanem",
+          "Błękitny chłopiec",
+          "Śmiejący się kawaler",
+          "Prządki",
+          "Żydowska narzeczona"
+        ]
       }
     },
     {
@@ -335,6 +357,21 @@
           "Tezaurul de la Varna",
           "Textilele Wari"
         ]
+      },
+      "pl": {
+        "titre": "Starożytne cuda za szkłem",
+        "sujets": [
+          "Ołtarz pergamoński",
+          "Maska Agamemnona",
+          "Głowy z Ife",
+          "Kolosalne głowy Olmeków",
+          "Kamień Słońca",
+          "Woźnica z Delf",
+          "Sarkofag Małżonków",
+          "Jadeitowa maska Pakala",
+          "Złoto z Warny",
+          "Tkaniny Wari"
+        ]
       }
     },
     {
@@ -393,6 +430,13 @@
         "paragraphes": [
           "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. acum intru știind deja ce să caut."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. teraz wchodzę już wiedząc, na co patrzeć."
         ]
       }
     },
@@ -517,6 +561,21 @@
           "Uită-te întâi pe hartă",
           "Revino de două ori"
         ]
+      },
+      "pl": {
+        "titre": "Muzealne triki, o których nikt ci nie mówi",
+        "sujets": [
+          "Zacznij tam, gdzie nikogo nie ma",
+          "Wejdź w ostatniej godzinie",
+          "Wybierz tylko trzy dzieła",
+          "Siadaj na ławkach",
+          "Czytaj daty na tabliczkach",
+          "Idź za jednym tematem",
+          "Szkicuj to, co widzisz",
+          "Korzystaj z audioprzewodnika",
+          "Najpierw sprawdź mapę",
+          "Wróć dwa razy"
+        ]
       }
     },
     {
@@ -631,6 +690,20 @@
           "Muzeul Vrăjitoriei și Magiei",
           "Muzeul de Artă Subacvatică",
           "Muzeul Ceasurilor din Viena"
+        ]
+      },
+      "pl": {
+        "titre": "Najdziwniejsze kolekcje",
+        "sujets": [
+          "Muzeum Złej Sztuki",
+          "Muzeum Obroży dla Psów",
+          "Muzeum Paryskich Kanałów",
+          "Muzeum Solniczek i Pieprzniczek",
+          "Narodowe Muzeum Musztardy",
+          "Muzeum Kultury Chleba",
+          "Muzeum Czarów i Magii",
+          "Muzeum Sztuki Podwodnej",
+          "Muzeum Zegarów w Wiedniu"
         ]
       }
     },
@@ -763,6 +836,22 @@
           "Muzeul de Artă din Milwaukee",
           "MAXXI din Roma"
         ]
+      },
+      "pl": {
+        "titre": "Budynki, które są sztuką",
+        "sujets": [
+          "Guggenheim w Nowym Jorku",
+          "Piramida Luwru",
+          "Centrum Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Luwr Abu Zabi",
+          "Muzeum Żydowskie w Berlinie",
+          "Royal Ontario Museum",
+          "Neues Museum",
+          "Milwaukee Art Museum",
+          "MAXXI w Rzymie"
+        ]
       }
     },
     {
@@ -798,6 +887,10 @@
       "ro": {
         "texte": "salvează asta și ia-o cu tine la următoarea vizită la muzeu. alege trei lucruri din lista asta și caută-le pe viu.",
         "gras": "SAU.. treci prin el într-o oră și nu-ți amintești nimic."
+      },
+      "pl": {
+        "texte": "zapisz to i zabierz ze sobą na następną wizytę w muzeum. wybierz z tej listy trzy rzeczy i znajdź je na żywo.",
+        "gras": "ALBO.. przebiegnij przez muzeum w godzinę i nic nie zapamiętaj."
       }
     }
   ]

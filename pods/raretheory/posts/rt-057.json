@@ -2,10 +2,18 @@
   "id": "rt-057",
   "type_bleo": "full_test",
   "titre": {
-    "en": "bridges that gave us new ways to travel"
+    "en": "bridges that gave us new ways to travel",
+    "it": "ponti che ci hanno dato nuove strade",
+    "de": "brücken, die uns die welt geöffnet haben",
+    "ro": "poduri ce ne-au dat noi căi de trecere",
+    "tr": "yeni yolculuk yolları sunan köprüler"
   },
   "legendes": {
-    "en": "every bridge is a problem somebody refused to accept.\n\nthe oldest bridges, bridges that broke records, bridges that look like art, bridges with a strange story and the engineers behind them.\n\npick one and look up how it was built.\n\nsave this for ur next road trip.\n\n#bridges #engineering #history #curiosity #studytok"
+    "en": "every bridge is a problem somebody refused to accept.\n\nthe oldest bridges, bridges that broke records, bridges that look like art, bridges with a strange story and the engineers behind them.\n\npick one and look up how it was built.\n\nsave this for ur next road trip.\n\n#bridges #engineering #history #curiosity #studytok",
+    "it": "ogni ponte è un problema che qualcuno si è rifiutato di accettare.\n\ni ponti più antichi, i ponti da record, i ponti che sembrano arte, i ponti con una storia strana e gli ingegneri dietro di loro.\n\nscegline uno e scopri come è stato costruito.\n\nsalvalo per il tuo prossimo viaggio in macchina.\n\n#bridges #engineering #history #curiosity #studytok #ponti #ingegneria #perte",
+    "de": "jede brücke ist ein problem, das jemand nicht hinnehmen wollte.\n\ndie ältesten brücken, brücken, die rekorde gebrochen haben, brücken wie kunstwerke, brücken mit einer seltsamen geschichte und die ingenieure dahinter.\n\nsuch dir eine aus und schau nach, wie sie gebaut wurde.\n\nspeicher dir das für deinen nächsten roadtrip.\n\n#studytok #learning #brücken #technik #allgemeinwissen",
+    "ro": "fiecare pod e o problemă pe care cineva a refuzat s-o accepte.\n\ncele mai vechi poduri, poduri care au doborât recorduri, poduri care arată ca niște opere de artă, poduri cu o poveste ciudată și inginerii din spatele lor.\n\nalege unul și caută cum a fost construit.\n\nsalvează asta pt următorul tău drum cu mașina.\n\n#studytok #learning #poduri #inginerie #romania",
+    "tr": "her köprü, birinin kabul etmeyi reddettiği bir sorun.\n\nen eski köprüler, rekor kıran köprüler, sanat gibi görünen köprüler, garip hikâyeleri olan köprüler ve arkalarındaki mühendisler.\n\nbirini seç ve nasıl yapıldığına bak.\n\nbir sonraki yol gezin için kaydet.\n\n#studytok #learning #mühendislik #tarih #keşfet"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -38,6 +46,22 @@
       "en": {
         "titre": "bridges that gave us\nnew ways to travel",
         "sous_titre": "cross every river"
+      },
+      "it": {
+        "titre": "ponti che ci hanno\ndato nuove strade",
+        "sous_titre": "attraversa ogni fiume"
+      },
+      "de": {
+        "titre": "brücken, die uns die\nwelt geöffnet haben",
+        "sous_titre": "über jeden fluss"
+      },
+      "ro": {
+        "titre": "poduri ce ne-au dat\nnoi căi de trecere",
+        "sous_titre": "peste orice râu"
+      },
+      "tr": {
+        "titre": "yeni yolculuk yolları\nsunan köprüler",
+        "sous_titre": "her nehri geç"
       }
     },
     {
@@ -57,6 +81,70 @@
           "The Rialto Bridge",
           "The Khaju Bridge"
         ]
+      },
+      "it": {
+        "titre": "I ponti più antichi",
+        "sujets": [
+          "Il ponte di Arkadiko",
+          "Il ponte delle Carovane a Smirne",
+          "Il ponte Fabricio",
+          "Il Pont du Gard",
+          "Il ponte di Alcántara",
+          "Il ponte di Zhaozhou",
+          "Il ponte di Mostar",
+          "Ponte Vecchio",
+          "Il ponte Carlo",
+          "Il ponte di Rialto",
+          "Il ponte Khaju"
+        ]
+      },
+      "de": {
+        "titre": "Die ältesten Brücken",
+        "sujets": [
+          "Die Arkadiko-Brücke",
+          "Die Karawanenbrücke in Izmir",
+          "Der Pons Fabricius",
+          "Der Pont du Gard",
+          "Die Brücke von Alcántara",
+          "Die Zhaozhou-Brücke",
+          "Die Stari Most",
+          "Die Ponte Vecchio",
+          "Die Karlsbrücke",
+          "Die Rialtobrücke",
+          "Die Khaju-Brücke"
+        ]
+      },
+      "ro": {
+        "titre": "Cele mai vechi poduri",
+        "sujets": [
+          "Podul Arkadiko",
+          "Podul caravanelor din Izmir",
+          "Podul Fabricius",
+          "Pont du Gard",
+          "Podul Alcántara",
+          "Podul Zhaozhou",
+          "Stari Most",
+          "Ponte Vecchio",
+          "Podul Carol",
+          "Podul Rialto",
+          "Podul Khaju"
+        ]
+      },
+      "tr": {
+        "titre": "En Eski Köprüler",
+        "sujets": [
+          "Arkadiko Köprüsü",
+          "İzmir Kervan Köprüsü",
+          "Fabricius Köprüsü",
+          "Pont du Gard",
+          "Alcántara Köprüsü",
+          "Zhaozhou Köprüsü",
+          "Mostar Köprüsü",
+          "Ponte Vecchio",
+          "Karl Köprüsü",
+          "Rialto Köprüsü",
+          "Hacu Köprüsü"
+        ]
       }
     },
     {
@@ -75,6 +163,66 @@
           "The King Fahd Causeway",
           "The Vasco da Gama Bridge"
         ]
+      },
+      "it": {
+        "titre": "Ponti da record",
+        "sujets": [
+          "Il viadotto di Millau",
+          "Il ponte Akashi Kaikyō",
+          "Il Grande ponte Danyang-Kunshan",
+          "Il ponte dell'Øresund",
+          "Il Golden Gate",
+          "Il Sunshine Skyway",
+          "Il ponte della Confederazione",
+          "Il ponte Rio-Niterói",
+          "Il ponte King Fahd",
+          "Il ponte Vasco da Gama"
+        ]
+      },
+      "de": {
+        "titre": "Rekordbrücken",
+        "sujets": [
+          "Das Viadukt von Millau",
+          "Die Akashi-Kaikyō-Brücke",
+          "Die Große Brücke Danyang–Kunshan",
+          "Die Öresundbrücke",
+          "Die Golden Gate Bridge",
+          "Die Sunshine Skyway Bridge",
+          "Die Confederation Bridge",
+          "Die Rio-Niterói-Brücke",
+          "Der King-Fahd-Damm",
+          "Die Vasco-da-Gama-Brücke"
+        ]
+      },
+      "ro": {
+        "titre": "Poduri record",
+        "sujets": [
+          "Viaductul Millau",
+          "Podul Akashi Kaikyō",
+          "Marele Pod Danyang–Kunshan",
+          "Podul Øresund",
+          "Podul Golden Gate",
+          "Podul Sunshine Skyway",
+          "Podul Confederației",
+          "Podul Rio–Niterói",
+          "Digul King Fahd",
+          "Podul Vasco da Gama"
+        ]
+      },
+      "tr": {
+        "titre": "Rekor Kıranlar",
+        "sujets": [
+          "Millau Viyadüğü",
+          "Akashi Kaikyō Köprüsü",
+          "Danyang–Kunshan Büyük Köprüsü",
+          "Øresund Köprüsü",
+          "Golden Gate Köprüsü",
+          "Sunshine Skyway Köprüsü",
+          "Konfederasyon Köprüsü",
+          "Rio–Niterói Köprüsü",
+          "Kral Fahd Köprüsü",
+          "Vasco da Gama Köprüsü"
+        ]
       }
     },
     {
@@ -84,6 +232,34 @@
         "paragraphes": [
           "i didn't start noticing bridges by accident. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
           "they're written by actual professors, with a little quiz after. now every crossing feels different."
+        ]
+      },
+      "it": {
+        "titre": "una lezione ogni sera",
+        "paragraphes": [
+          "non ho iniziato a notare i ponti per caso. ogni sera faccio una lezione breve su Sophia, di storia, filosofia, scienze, geopolitica, letteratura o economia.",
+          "sono scritte da veri professori, con un piccolo quiz alla fine. ora ogni attraversamento mi sembra diverso."
+        ]
+      },
+      "de": {
+        "titre": "eine lektion pro abend",
+        "paragraphes": [
+          "dass mir brücken auffallen, ist kein zufall. jeden abend mache ich eine kurze lektion bei Sophia: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "sie sind von echten professoren geschrieben, mit einem kleinen quiz danach. jetzt fühlt sich jede überquerung anders an."
+        ]
+      },
+      "ro": {
+        "titre": "o lecție pe seară",
+        "paragraphes": [
+          "n-am început să observ podurile din întâmplare. în fiecare seară fac câte o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "sunt scrise de profesori adevărați, cu un mic quiz la final. acum fiecare traversare a unui pod mi se pare diferită."
+        ]
+      },
+      "tr": {
+        "titre": "her gece bir ders",
+        "paragraphes": [
+          "köprülere tesadüfen dikkat etmeye başlamadım. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. artık her geçiş bana farklı geliyor."
         ]
       }
     },
@@ -103,6 +279,66 @@
           "The Zubizuri",
           "The Margaret Hunt Hill Bridge"
         ]
+      },
+      "it": {
+        "titre": "Ponti che sembrano arte",
+        "sujets": [
+          "Il Gateshead Millennium Bridge",
+          "Le Henderson Waves",
+          "L'Helix Bridge",
+          "Il Rolling Bridge",
+          "Il Sundial Bridge",
+          "Il Ponte del Drago",
+          "Il Python Bridge",
+          "Il ponte Seri Wawasan",
+          "Lo Zubizuri",
+          "Il Margaret Hunt Hill Bridge"
+        ]
+      },
+      "de": {
+        "titre": "Brücken wie Kunstwerke",
+        "sujets": [
+          "Die Gateshead Millennium Bridge",
+          "Die Henderson Waves",
+          "Die Helix-Brücke",
+          "Die Rolling Bridge",
+          "Die Sundial Bridge",
+          "Die Drachenbrücke",
+          "Die Python-Brücke",
+          "Die Seri-Wawasan-Brücke",
+          "Die Zubizuri",
+          "Die Margaret Hunt Hill Bridge"
+        ]
+      },
+      "ro": {
+        "titre": "Poduri ca niște opere de artă",
+        "sujets": [
+          "Podul Gateshead Millennium",
+          "Henderson Waves",
+          "Podul Helix",
+          "Podul Rolling",
+          "Podul Sundial",
+          "Podul Dragon",
+          "Podul Python",
+          "Podul Seri Wawasan",
+          "Zubizuri",
+          "Podul Margaret Hunt Hill"
+        ]
+      },
+      "tr": {
+        "titre": "Sanat Gibi Görünen Köprüler",
+        "sujets": [
+          "Gateshead Millennium Köprüsü",
+          "Henderson Waves",
+          "Helix Köprüsü",
+          "Rolling Bridge",
+          "Sundial Köprüsü",
+          "Ejderha Köprüsü",
+          "Python Köprüsü",
+          "Seri Wawasan Köprüsü",
+          "Zubizuri",
+          "Margaret Hunt Hill Köprüsü"
+        ]
       }
     },
     {
@@ -120,6 +356,66 @@
           "The Pont d'Avignon",
           "Rainbow Bridge in Utah",
           "The Bridge of the Gods"
+        ]
+      },
+      "it": {
+        "titre": "Storie strane",
+        "sujets": [
+          "Il ponte dei Sospiri",
+          "I ponti di radici viventi",
+          "Le leggende dei ponti del Diavolo",
+          "Il Pont Valentré",
+          "Il ponte della Cappella a Lucerna",
+          "Il Rakotzbrücke",
+          "I sette ponti di Königsberg",
+          "Il ponte di Avignone",
+          "Il Rainbow Bridge nello Utah",
+          "Il Ponte degli Dei"
+        ]
+      },
+      "de": {
+        "titre": "Seltsame Geschichten",
+        "sujets": [
+          "Die Seufzerbrücke",
+          "Die lebenden Wurzelbrücken",
+          "Die Legenden der Teufelsbrücken",
+          "Der Pont Valentré",
+          "Die Kapellbrücke in Luzern",
+          "Die Rakotzbrücke",
+          "Die sieben Brücken von Königsberg",
+          "Die Brücke von Avignon",
+          "Die Rainbow Bridge in Utah",
+          "Die Brücke der Götter"
+        ]
+      },
+      "ro": {
+        "titre": "Povești ciudate",
+        "sujets": [
+          "Podul Suspinelor",
+          "Podurile din rădăcini vii",
+          "Legendele podurilor diavolului",
+          "Pont Valentré",
+          "Podul Capelei din Lucerna",
+          "Rakotzbrücke",
+          "Cele șapte poduri din Königsberg",
+          "Podul din Avignon",
+          "Rainbow Bridge din Utah",
+          "Podul Zeilor"
+        ]
+      },
+      "tr": {
+        "titre": "Garip Hikâyeler",
+        "sujets": [
+          "İç Çekişler Köprüsü",
+          "Yaşayan Kök Köprüleri",
+          "Şeytan Köprüleri Efsaneleri",
+          "Pont Valentré",
+          "Luzern'deki Kapel Köprüsü",
+          "Rakotzbrücke",
+          "Königsberg'in Yedi Köprüsü",
+          "Avignon Köprüsü",
+          "Utah'taki Gökkuşağı Köprüsü",
+          "Tanrılar Köprüsü"
         ]
       }
     },
@@ -139,6 +435,66 @@
           "Ove Arup",
           "Emily Warren Roebling"
         ]
+      },
+      "it": {
+        "titre": "Gli ingegneri",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Il progetto di ponte di Leonardo da Vinci",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
+      },
+      "de": {
+        "titre": "Die Ingenieure",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Leonardo da Vincis Brückenentwurf",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
+      },
+      "ro": {
+        "titre": "Inginerii",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Proiectul de pod al lui Leonardo da Vinci",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
+      },
+      "tr": {
+        "titre": "Mühendisler",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Leonardo da Vinci'nin Köprü Tasarımı",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
       }
     },
     {
@@ -146,6 +502,22 @@
       "en": {
         "texte": "save this and pick one bridge. look up how it was built and who had the idea first.",
         "gras": "OR.. keep crossing them without noticing."
+      },
+      "it": {
+        "texte": "salvalo e scegli un ponte. scopri come è stato costruito e a chi è venuta l'idea per primo.",
+        "gras": "O.. continua ad attraversarli senza notarli."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eine brücke aus. find heraus, wie sie gebaut wurde und wer zuerst die idee hatte.",
+        "gras": "ODER.. überquer sie weiter, ohne sie zu bemerken."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un pod. caută cum a fost construit și cine a avut ideea prima dată.",
+        "gras": "SAU.. continuă să le treci fără să le observi."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir köprü seç. nasıl yapıldığına ve fikrin ilk kimden çıktığına bak.",
+        "gras": "YA DA.. geçip gitmeye devam et."
       }
     }
   ]

@@ -10,7 +10,9 @@
     "ro": "subiecte care fac muzeele mult mai interesante",
     "tr": "müzeleri çok daha ilginç yapan konular",
     "hu": "így lesz a múzeum sokkal izgalmasabb",
-    "fr": "sujets qui rendent les musées vraiment plus intéressants"
+    "fr": "sujets qui rendent les musées vraiment plus intéressants",
+    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
+    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie"
   },
   "legendes": {
     "en": "a museum is so much better when u know what u're looking at.\n\nmasterpieces up close, treasures behind glass, how to actually look at a painting, the stories of museums themselves, and small museums worth a detour.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -20,7 +22,9 @@
     "ro": "un muzeu e mult mai fain când știi la ce te uiți.\n\ncapodopere de aproape, comori după geam, cum să te uiți cu adevărat la un tablou, poveștile muzeelor înseși și muzee mici care merită un ocol.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
     "tr": "neye baktığını bilince bir müze çok daha güzel.\n\nyakından başyapıtlar, camın ardındaki hazineler, bir tabloya gerçekten nasıl bakılır, müzelerin kendi hikâyeleri ve yolunu değiştirmeye değer küçük müzeler.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
     "hu": "egy múzeum sokkal jobb, ha tudod, mit nézel.\n\nremekművek közelről, kincsek üveg mögött, hogyan nézz meg igazán egy festményt, maguknak a múzeumoknak a története, és kis múzeumok, amikért megéri kitérőt tenni.\n\nmentsd el a következő múzeumos napod előtt.\n\n#múzeum #művészettörténet #magyartiktok #studytok #learning",
-    "fr": "un musée, c'est tellement mieux quand tu sais ce que tu regardes.\n\ndes chefs-d'œuvre de près, des trésors derrière les vitrines, comment vraiment regarder un tableau, l'histoire des musées eux-mêmes, et des petits musées qui valent le détour.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning"
+    "fr": "un musée, c'est tellement mieux quand tu sais ce que tu regardes.\n\ndes chefs-d'œuvre de près, des trésors derrière les vitrines, comment vraiment regarder un tableau, l'histoire des musées eux-mêmes, et des petits musées qui valent le détour.\n\nenregistre ça avant ta prochaine journée au musée.\n\n#musee #histoiredelart #apprendresurtiktok #studytok #learning",
+    "pl": "muzeum jest o wiele lepsze, kiedy wiesz, na co patrzysz.\n\narcydzieła z bliska, skarby za szkłem, jak naprawdę patrzeć na obraz, historie samych muzeów i małe muzea warte objazdu.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
+    "sk": "múzeum je oveľa lepšie, keď vieš, na čo sa pozeráš.\n\nmajstrovské diela zblízka, poklady za sklom, ako sa naozaj pozerať na obraz, príbehy samotných múzeí a malé múzeá, ktoré stoja za zachádzku.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -73,6 +77,12 @@
       },
       "fr": {
         "titre": "sujets qui rendent\nles musées vraiment\nplus intéressants"
+      },
+      "pl": {
+        "titre": "tematy, przez które\nkażde muzeum jest\ndużo ciekawsze"
+      },
+      "sk": {
+        "titre": "témy, vďaka ktorým\nsú múzeá fakt oveľa\nzaujímavejšie"
       }
     },
     {
@@ -204,6 +214,38 @@
           "Le Fils de l'homme",
           "Composition en rouge, bleu et jaune"
         ]
+      },
+      "pl": {
+        "titre": "Arcydzieła z bliska",
+        "sujets": [
+          "Mleczarka",
+          "Widok Delft",
+          "Koronczarka",
+          "Wieża Babel",
+          "Zbieraczki kłosów",
+          "Impresja, wschód słońca",
+          "Taras kawiarni w nocy",
+          "Gracze w karty",
+          "Świat Christiny",
+          "Syn człowieczy",
+          "Kompozycja z czerwienią, błękitem i żółcią"
+        ]
+      },
+      "sk": {
+        "titre": "Majstrovské diela zblízka",
+        "sujets": [
+          "Mliekarka",
+          "Pohľad na Delft",
+          "Čipkárka",
+          "Babylonská veža",
+          "Zberačky klasov",
+          "Dojem, východ slnka",
+          "Nočná terasa kaviarne",
+          "Hráči v karty",
+          "Christinin svet",
+          "Syn človeka",
+          "Kompozícia s červenou, modrou a žltou"
+        ]
       }
     },
     {
@@ -326,6 +368,36 @@
           "La Chasse à la licorne",
           "Couronne de la princesse Blanche",
           "Coupe royale d'or"
+        ]
+      },
+      "pl": {
+        "titre": "Skarby za szkłem",
+        "sujets": [
+          "Papirus Hunefera",
+          "Kości z Nimrud",
+          "Kielich z Ardagh",
+          "Broszka z Tary",
+          "Skarb z Hoxne",
+          "Skarb z Mildenhall",
+          "Dyptyk z Wilton",
+          "Tapiserie z jednorożcem",
+          "Korona księżniczki Blanche",
+          "Królewski Złoty Puchar"
+        ]
+      },
+      "sk": {
+        "titre": "Poklady za sklom",
+        "sujets": [
+          "Hunefrov papyrus",
+          "Nimrudské slonoviny",
+          "Ardaghský kalich",
+          "Brošňa z Tary",
+          "Poklad z Hoxne",
+          "Poklad z Mildenhallu",
+          "Wiltonský diptych",
+          "Tapiserie s jednorožcom",
+          "Koruna princeznej Blanky",
+          "Kráľovský zlatý pohár"
         ]
       }
     },
@@ -450,6 +522,36 @@
           "Iconographie",
           "Échelle"
         ]
+      },
+      "pl": {
+        "titre": "Jak patrzeć na obraz",
+        "sujets": [
+          "Kompozycja",
+          "Punkty ogniskowe",
+          "Linie prowadzące",
+          "Zasada trójpodziału",
+          "Temperatura barw",
+          "Przestrzeń negatywna",
+          "Prowadzenie pędzla",
+          "Źródła światła",
+          "Ikonografia",
+          "Skala"
+        ]
+      },
+      "sk": {
+        "titre": "Ako sa pozerať na obraz",
+        "sujets": [
+          "Kompozícia",
+          "Ústredné body",
+          "Vodiace línie",
+          "Pravidlo tretín",
+          "Farebná teplota",
+          "Negatívny priestor",
+          "Rukopis štetca",
+          "Zdroje svetla",
+          "Ikonografia",
+          "Mierka"
+        ]
       }
     },
     {
@@ -508,6 +610,20 @@
         "paragraphes": [
           "Sophia me donne une leçon par jour, écrite par de vrais profs, avec un petit quiz après. histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "10 minutes par jour, et maintenant je sais vraiment ce que je regarde."
+        ]
+      },
+      "pl": {
+        "titre": "gdzie się tego uczę",
+        "paragraphes": [
+          "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na końcu. historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "10 minut dziennie i teraz naprawdę wiem, na co patrzę."
+        ]
+      },
+      "sk": {
+        "titre": "tu sa to učím",
+        "paragraphes": [
+          "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
+          "10 minút denne a teraz fakt viem, na čo sa v múzeu pozerám."
         ]
       }
     },
@@ -615,6 +731,32 @@
           "La chambre d'ambre disparue",
           "Nuits des musées",
           "Jours d'entrée libre"
+        ]
+      },
+      "pl": {
+        "titre": "Historie muzeów",
+        "sujets": [
+          "Ashmolean, pierwsze muzeum publiczne",
+          "Jak Luwr stał się muzeum",
+          "Założenie Muzeum Brytyjskiego",
+          "Napad na Gardner Museum",
+          "Operacja Straż Nocna",
+          "Zaginiona Bursztynowa Komnata",
+          "Noc Muzeów",
+          "Dni z bezpłatnym wstępem"
+        ]
+      },
+      "sk": {
+        "titre": "Príbehy múzeí",
+        "sujets": [
+          "Ashmolean, prvé verejné múzeum",
+          "Ako sa Louvre stal múzeom",
+          "Založenie Britského múzea",
+          "Lúpež v Gardner Museum",
+          "Operácia Nočná hliadka",
+          "Stratená Jantárová komnata",
+          "Noc v múzeách",
+          "Dni bez vstupného"
         ]
       }
     },
@@ -739,6 +881,36 @@
           "Musée Vasa",
           "Musée des relations brisées"
         ]
+      },
+      "pl": {
+        "titre": "Małe muzea warte objazdu",
+        "sujets": [
+          "Muzeum Sir Johna Soane'a",
+          "Pitt Rivers Museum",
+          "Kolekcja Wallace'a",
+          "Kolekcja Fricka",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "Teylers Museum",
+          "Muzeum Vasa",
+          "Muzeum Zerwanych Związków"
+        ]
+      },
+      "sk": {
+        "titre": "Malé múzeá, ktoré stoja za zachádzku",
+        "sujets": [
+          "Múzeum sira Johna Soanea",
+          "Pitt Rivers Museum",
+          "Wallaceova zbierka",
+          "Frickova zbierka",
+          "Musée Rodin",
+          "Musée Jacquemart-André",
+          "Museo Sorolla",
+          "Teylers Museum",
+          "Múzeum Vasa",
+          "Múzeum zlomených vzťahov"
+        ]
       }
     },
     {
@@ -774,6 +946,14 @@
       "fr": {
         "texte": "enregistre ça pour ta prochaine journée au musée. choisis trois trucs de cette liste et va les voir en vrai.",
         "gras": "OU.. traverse tout en une heure et retiens rien."
+      },
+      "pl": {
+        "texte": "zapisz to i zabierz ze sobą na następną wizytę w muzeum. wybierz z tej listy trzy rzeczy i znajdź je na żywo.",
+        "gras": "ALBO.. przebiegnij przez muzeum w godzinę i nic nie zapamiętaj."
+      },
+      "sk": {
+        "texte": "ulož si to a vezmi so sebou na ďalší deň v múzeu. vyber si tri veci zo zoznamu a choď ich nájsť naživo.",
+        "gras": "ALEBO.. prejdi to za hodinu a nezapamätaj si nič."
       }
     }
   ]

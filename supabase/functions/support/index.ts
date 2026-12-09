@@ -1566,7 +1566,9 @@ async function reglageVrai(db: Db, cle: string): Promise<boolean> {
   return data?.valeur === true || data?.valeur === "on";
 }
 
-const TEXTE_HANDLE_INCONNU = "Could you send us your TikTok handle so we can find your account?";
+// 09/12 (Max) : les emails écrits à support@vikstudios.com viennent aussi de gens qui posent des questions sur le job :
+// une seule réponse qui sert aux deux (un posteur donne son @, un curieux a le job et le lien pour postuler).
+const TEXTE_HANDLE_INCONNU = "If you already post for us, send us your TikTok handle so we can find your account. If you're interested in the job: you post ready-made TikTok slideshows on an account you create yourself, about 10 minutes a day (around 12 posts a week), and you're paid every week. To apply, sign up here: https://join.vikstudios.com (you'll see the weekly pay for your country before you start).";
 
 /** 21/11 : « envoyée par email » sur le dernier message du bot (ou de l'équipe) d'une demande. */
 async function noterEnvoiEmail(db: Db, demande: string, statut: string) {

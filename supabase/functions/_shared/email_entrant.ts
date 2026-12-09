@@ -64,6 +64,9 @@ export function sansCitation(texte: string): string {
 
 function estAutomatique(de: string, sujet: string, entetes: unknown): boolean {
   if (/(no-?reply|mailer-daemon|postmaster|bounce)/i.test(de)) return true;
+  // 09/12 : la boîte support@vikstudios.com transférée ici reçoit aussi nos propres envois (liste du jour, Brevo) et les
+  // notifications des plateformes : jamais une demande (sinon l'OS se répondrait à lui-même).
+  if (/@([a-z0-9-]+\.)*(vikstudios\.com|sophia-culture\.com|vik-studios-creators\.com|brevo\.com|sendinblue\.com|upwork\.com|mellow\.io|ruul\.io|tiktok\.com|slack\.com|google\.com|facebookmail\.com|meta\.com)$/i.test(de)) return true;
   if (/^(automatic reply|auto(matic)?[- ]?reply|out of (the )?office|réponse automatique|abwesenheit|respuesta automática)/i.test(sujet)) return true;
   const h = (entetes && typeof entetes === "object") ? entetes as Record<string, unknown> : {};
   const auto = String(h["Auto-Submitted"] ?? h["auto-submitted"] ?? "").toLowerCase();

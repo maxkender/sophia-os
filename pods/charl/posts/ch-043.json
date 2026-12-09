@@ -1,0 +1,719 @@
+{
+  "id": "ch-043",
+  "type_bleo": "full_test",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "por qué eres tan despistado (y cómo arreglarlo)",
+    "fr": "pourquoi tu es si distrait (et comment l'arranger)",
+    "it": "perché sei così distratto (e come rimediare)",
+    "pt-BR": "por que você é tão distraído (e como resolver)",
+    "de": "warum du so zerstreut bist (und was hilft)",
+    "ro": "de ce ești atât de distrat (și cum remediezi)",
+    "hu": "miért vagy ennyire szórakozott (és mit tehetsz)",
+    "en": "why you're so absent-minded (and how to fix it)",
+    "pl": "dlaczego jesteś tak roztargniony (i jak to naprawić)",
+    "cs": "proč jsi tak zapomnětlivý (a jak to napravit)",
+    "sr": "zašto si tako rasejan (i kako to da popraviš)",
+    "tr": "neden bu kadar dalgınsın (ve nasıl düzeltirsin)",
+    "es-419": "por qué eres tan despistado (y cómo arreglarlo)"
+  },
+  "legendes": {
+    "es": "#memoria #despistado #habitos #concentracion #estudiar",
+    "fr": "#memoire #distrait #habitudes #concentration #etudier",
+    "it": "#memoria #distratto #abitudini #concentrazione #studiare",
+    "pt-BR": "#memoria #distraido #habitos #concentracao #estudar",
+    "de": "#gedaechtnis #zerstreut #gewohnheiten #konzentration #lernen",
+    "ro": "#memorie #distrat #obiceiuri #concentrare #invatat",
+    "hu": "#memoria #szorakozott #szokasok #koncentracio #tanulas",
+    "en": "#memory #absentminded #habits #focus #studying",
+    "pl": "#pamiec #roztargniony #nawyki #koncentracja #nauka",
+    "cs": "#pamet #roztrzity #navyky #soustredeni #uceni",
+    "sr": "#pamcenje #rasejan #navike #koncentracija #ucenje",
+    "tr": "#hafiza #dalgin #aliskanliklar #odaklanma #calisma",
+    "es-419": "#memoria #despistado #habitos #concentracion #estudiar"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+  },
+  "notes": "Full test (jauge du 09/12 : 1 full test sur 3) : accroche jamais faite chez nous, sa famille « cómo … tu / MOT CLÉ » (son « cómo arreglar tu DOPAMINA », 403,9 k vues), sans « según la ciencia » ni « dejar de ser » pour ne pas tomber dans un thème gagnant (le guichet a refusé « cómo dejar de ser tan despistado » : thème de « mediocre »). Faits vérifiés : Radvansky, Krawietz et Tamplin (2011, Quarterly Journal of Experimental Psychology, University of Notre Dame) : on oublie plus après avoir franchi une porte qu'après avoir marché la même distance dans une pièce ; Dresler et al. (2017, Neuron, Radboud University Nijmegen) : six semaines d'entraînement à la méthode des lieux, une trentaine de minutes par jour, font passer des personnes sans expérience d'environ 26 à environ 62 mots rappelés ; MacLeod, Gopie, Hourihan, Neary et Ozubko (2010, Journal of Experimental Psychology: Learning, Memory, and Cognition, University of Waterloo) : les mots lus à voix haute sont mieux rappelés que ceux lus en silence (effet de production). Rien de médical (« despistado », jamais un trouble). Angle de placement (angles.json, 02/12, appliqué dès aujourd'hui) : « la curiosité grandit avec des sujets qu'on ne connaît pas, un cours à la fois », « the Sophia app » traduit. Slide Sophia (4) : LOGO, cta C. Images : 9 Seedream (IRM, objets, silhouettes), 2 IRM et 1 image de la banque, 2 images de la banque ; la slide Sophia sans visage (un carnet à la lampe, écriture floue).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s43-irm.jpg"
+        },
+        {
+          "image": "images/photos/s43-puerta.jpg"
+        },
+        {
+          "image": "images/photos/s43-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s39-irm.jpg"
+        },
+        {
+          "image": "images/photos/s43-ciudad.jpg"
+        },
+        {
+          "image": "images/photos/s35-irm.jpg"
+        }
+      ],
+      "es": {
+        "haut": "por qué eres tan",
+        "mot": "DESPISTADO",
+        "note": "(y cómo arreglarlo)"
+      },
+      "fr": {
+        "haut": "pourquoi tu es si",
+        "mot": "DISTRAIT",
+        "note": "(et comment l'arranger)"
+      },
+      "it": {
+        "haut": "perché sei così",
+        "mot": "DISTRATTO",
+        "note": "(e come rimediare)"
+      },
+      "pt-BR": {
+        "haut": "por que você é tão",
+        "mot": "DISTRAÍDO",
+        "note": "(e como resolver)"
+      },
+      "de": {
+        "haut": "warum du so",
+        "mot": "ZERSTREUT",
+        "note": "bist (und was hilft)"
+      },
+      "ro": {
+        "haut": "de ce ești atât de",
+        "mot": "DISTRAT",
+        "note": "(și cum remediezi)"
+      },
+      "hu": {
+        "haut": "miért vagy ennyire",
+        "mot": "SZÓRAKOZOTT",
+        "note": "(és mit tehetsz)"
+      },
+      "en": {
+        "haut": "why you're so",
+        "mot": "ABSENT-MINDED",
+        "note": "(and how to fix it)"
+      },
+      "pl": {
+        "haut": "dlaczego jesteś tak",
+        "mot": "ROZTARGNIONY",
+        "note": "(i jak to naprawić)"
+      },
+      "cs": {
+        "haut": "proč jsi tak",
+        "mot": "ZAPOMNĚTLIVÝ",
+        "note": "(a jak to napravit)"
+      },
+      "sr": {
+        "haut": "zašto si tako",
+        "mot": "RASEJAN",
+        "note": "(i kako to da popraviš)"
+      },
+      "tr": {
+        "haut": "neden bu kadar",
+        "mot": "DALGINSIN",
+        "note": "(ve nasıl düzeltirsin)"
+      },
+      "es-419": {
+        "haut": "por qué eres tan",
+        "mot": "DESPISTADO",
+        "note": "(y cómo arreglarlo)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s43-cruce.jpg"
+        },
+        {
+          "image": "images/photos/s43-llaves.jpg"
+        }
+      ],
+      "es": {
+        "titre": "cruzar una puerta",
+        "paragraphes": [
+          "entras en una habitación y **no recuerdas a qué ibas**. no es despiste: es **la puerta**.",
+          "en 2011, unos investigadores de notre dame vieron que la gente **olvidaba más tras cruzar una puerta** que tras caminar la misma distancia dentro de una sala.",
+          "tu cerebro **cierra un capítulo** al cambiar de sala: antes de entrar, **repite en voz baja** a qué vas."
+        ]
+      },
+      "fr": {
+        "titre": "franchir une porte",
+        "paragraphes": [
+          "tu entres dans une pièce et **tu ne sais plus pourquoi**. ce n'est pas de la distraction: c'est **la porte**.",
+          "en 2011, des chercheurs de notre dame ont vu que les gens **oubliaient plus après avoir franchi une porte** qu'après avoir marché la même distance dans une pièce.",
+          "ton cerveau **ferme un chapitre** en changeant de pièce: avant d'entrer, **répète à voix basse** ce que tu viens faire."
+        ]
+      },
+      "it": {
+        "titre": "varcare una porta",
+        "paragraphes": [
+          "entri in una stanza e **non ricordi più cosa dovevi fare**. non è distrazione: è **la porta**.",
+          "nel 2011, alcuni ricercatori di notre dame videro che la gente **dimenticava di più dopo aver varcato una porta** che dopo aver camminato la stessa distanza dentro una stanza.",
+          "il cervello **chiude un capitolo** quando cambi stanza: prima di entrare, **ripeti a bassa voce** cosa vai a fare."
+        ]
+      },
+      "pt-BR": {
+        "titre": "cruzar uma porta",
+        "paragraphes": [
+          "você entra num cômodo e **não lembra o que ia fazer**. não é distração: é **a porta**.",
+          "em 2011, pesquisadores de notre dame viram que as pessoas **esqueciam mais depois de cruzar uma porta** do que depois de andar a mesma distância dentro de uma sala.",
+          "seu cérebro **fecha um capítulo** quando você muda de cômodo: antes de entrar, **repete baixinho** o que vai fazer."
+        ]
+      },
+      "de": {
+        "titre": "durch eine tür gehen",
+        "paragraphes": [
+          "du kommst in ein zimmer und **weißt nicht mehr, was du wolltest**. das ist keine zerstreutheit: das ist **die tür**.",
+          "2011 sahen forschende der notre dame: menschen **vergaßen mehr nach dem durchqueren einer tür** als nach derselben strecke innerhalb eines raums.",
+          "dein gehirn **schließt ein kapitel**, wenn du den raum wechselst: sag dir vorher **leise vor**, was du vorhast."
+        ]
+      },
+      "ro": {
+        "titre": "să treci pe o ușă",
+        "paragraphes": [
+          "intri într-o cameră și **nu-ți mai amintești ce voiai**. nu e neatenție: e **ușa**.",
+          "în 2011, niște cercetători de la notre dame au văzut că oamenii **uitau mai mult după ce treceau printr-o ușă** decât după ce mergeau aceeași distanță în interiorul unei camere.",
+          "creierul **închide un capitol** când schimbi camera: înainte să intri, **repetă încet** ce ai de făcut."
+        ]
+      },
+      "hu": {
+        "titre": "átmenni egy ajtón",
+        "paragraphes": [
+          "belépsz egy szobába, és **nem tudod, mit akartál**. nem szórakozottság: **az ajtó** az oka.",
+          "2011-ben a notre dame kutatói azt látták, hogy az emberek **többet felejtettek egy ajtón való átlépés után**, mint ugyanakkora távolság megtétele után egy szobán belül.",
+          "az agyad **lezár egy fejezetet**, ha szobát váltasz: belépés előtt **ismételd el halkan**, mit akarsz."
+        ]
+      },
+      "en": {
+        "titre": "through a door",
+        "paragraphes": [
+          "you walk into a room and **forget what you came for**. it's not absent-mindedness: it's **the door**.",
+          "in 2011, researchers at notre dame found that people **forgot more after walking through a doorway** than after walking the same distance inside a room.",
+          "your brain **closes a chapter** when you change rooms: before going in, **repeat under your breath** what you're going for."
+        ]
+      },
+      "pl": {
+        "titre": "przejście przez drzwi",
+        "paragraphes": [
+          "wchodzisz do pokoju i **nie pamiętasz, po co**. to nie roztargnienie: to **drzwi**.",
+          "w 2011 roku badacze z notre dame zauważyli, że ludzie **zapominali więcej po przejściu przez drzwi** niż po przejściu tej samej odległości w jednym pokoju.",
+          "twój mózg **zamyka rozdział**, gdy zmieniasz pokój: zanim wejdziesz, **powtórz półgłosem**, po co idziesz."
+        ]
+      },
+      "cs": {
+        "titre": "projít dveřmi",
+        "paragraphes": [
+          "vejdeš do místnosti a **nevíš, pro co jsi šel**. není to roztržitost: je to **ten práh**.",
+          "v roce 2011 vědci z notre dame zjistili, že lidé **zapomínali víc po průchodu dveřmi** než po stejné vzdálenosti v jedné místnosti.",
+          "tvůj mozek **zavírá kapitolu**, když změníš místnost: než vejdeš, **řekni si polohlasem**, pro co jdeš."
+        ]
+      },
+      "sr": {
+        "titre": "proći kroz vrata",
+        "paragraphes": [
+          "uđeš u sobu i **ne sećaš se zašto si došao**. nije rasejanost: to su **vrata**.",
+          "2011. su istraživači sa notr dama videli da ljudi **zaboravljaju više posle prolaska kroz vrata** nego posle istog rastojanja unutar jedne sobe.",
+          "tvoj mozak **zatvara poglavlje** kad promeniš sobu: pre ulaska **ponovi tiho** zašto ideš."
+        ]
+      },
+      "tr": {
+        "titre": "bir kapıdan geçmek",
+        "paragraphes": [
+          "bir odaya giriyorsun ve **ne için geldiğini hatırlamıyorsun**. dalgınlık değil: **kapı**.",
+          "2011'de notre dame'daki araştırmacılar, insanların **bir kapıdan geçtikten sonra daha çok unuttuğunu** gördü; aynı mesafeyi bir oda içinde yürüyenler daha az unuttu.",
+          "beynin oda değiştirince **bir bölümü kapatır**: girmeden önce **ne için gittiğini kısık sesle tekrarla**."
+        ]
+      },
+      "es-419": {
+        "titre": "cruzar una puerta",
+        "paragraphes": [
+          "entras en una habitación y **no recuerdas a qué ibas**. no es despiste: es **la puerta**.",
+          "en 2011, unos investigadores de notre dame vieron que la gente **olvidaba más tras cruzar una puerta** que tras caminar la misma distancia dentro de una sala.",
+          "tu cerebro **cierra un capítulo** al cambiar de sala: antes de entrar, **repite en voz baja** a qué vas."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s43-columnas.jpg"
+        },
+        {
+          "image": "images/photos/s33-ventana.jpg"
+        }
+      ],
+      "es": {
+        "titre": "construye un palacio",
+        "paragraphes": [
+          "los campeones de memoria no tienen un cerebro especial: usan **el método de los lugares**.",
+          "en 2017, en holanda, unas personas sin experiencia **practicaron unos 30 minutos al día durante seis semanas**: pasaron de recordar **26 a 62 palabras**.",
+          "imagina cada cosa en **un sitio de tu casa**: la recorres y **la recuerdas**."
+        ]
+      },
+      "fr": {
+        "titre": "construis un palais",
+        "paragraphes": [
+          "les champions de mémoire n'ont pas un cerveau spécial: ils utilisent **la méthode des lieux**.",
+          "en 2017, aux pays-bas, des gens sans expérience **se sont entraînés environ 30 minutes par jour pendant six semaines**: ils sont passés de **26 à 62 mots** rappelés.",
+          "imagine chaque chose dans **un endroit de ta maison**: tu le parcours et **tu t'en souviens**."
+        ]
+      },
+      "it": {
+        "titre": "costruisci un palazzo",
+        "paragraphes": [
+          "i campioni di memoria non hanno un cervello speciale: usano **il metodo dei luoghi**.",
+          "nel 2017, nei paesi bassi, alcune persone senza esperienza **si allenarono circa 30 minuti al giorno per sei settimane**: passarono da ricordare **26 a 62 parole**.",
+          "immagina ogni cosa in **un posto di casa tua**: lo percorri e **te lo ricordi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "constrói um palácio",
+        "paragraphes": [
+          "os campeões de memória não têm um cérebro especial: usam **o método dos lugares**.",
+          "em 2017, na holanda, pessoas sem experiência **treinaram uns 30 minutos por dia durante seis semanas**: passaram de lembrar **26 para 62 palavras**.",
+          "imagina cada coisa em **um lugar da sua casa**: você percorre e **lembra**."
+        ]
+      },
+      "de": {
+        "titre": "bau einen palast",
+        "paragraphes": [
+          "gedächtnismeister haben kein besonderes gehirn: sie nutzen **die methode der orte**.",
+          "2017 übten in den niederlanden menschen ohne erfahrung **etwa 30 minuten täglich sechs wochen lang**: sie steigerten sich von **26 auf 62 wörter**.",
+          "stell dir jede sache an **einem ort deines hauses** vor: du gehst ihn ab und **erinnerst dich**."
+        ]
+      },
+      "ro": {
+        "titre": "construiește un palat",
+        "paragraphes": [
+          "campionii memoriei nu au un creier special: folosesc **metoda locurilor**.",
+          "în 2017, în țările de jos, niște oameni fără experiență **au exersat cam 30 de minute pe zi timp de șase săptămâni**: au ajuns de la **26 la 62 de cuvinte** reținute.",
+          "imaginează-ți fiecare lucru **într-un loc din casa ta**: îl parcurgi și **îți amintești**."
+        ]
+      },
+      "hu": {
+        "titre": "építs palotát",
+        "paragraphes": [
+          "a memóriabajnokoknak nincs különleges agyuk: **a helyek módszerét** használják.",
+          "2017-ben hollandiában tapasztalatlan emberek **hat héten át naponta kb. 30 percet gyakoroltak**: **26-ról 62 szóra** nőtt, amire emlékeztek.",
+          "képzeld el mindent **a házad egy pontján**: végigjárod, és **eszedbe jut**."
+        ]
+      },
+      "en": {
+        "titre": "build a palace",
+        "paragraphes": [
+          "memory champions don't have a special brain: they use **the method of loci**.",
+          "in 2017, in the netherlands, people with no experience **practiced about 30 minutes a day for six weeks**: they went from recalling **26 to 62 words**.",
+          "imagine each thing in **a spot in your home**: you walk through it and **remember it**."
+        ]
+      },
+      "pl": {
+        "titre": "zbuduj pałac",
+        "paragraphes": [
+          "mistrzowie pamięci nie mają specjalnego mózgu: używają **metody miejsc**.",
+          "w 2017 roku w holandii ludzie bez doświadczenia **ćwiczyli około 30 minut dziennie przez sześć tygodni**: z **26 do 62 słów** zapamiętanych.",
+          "wyobraź sobie każdą rzecz w **jednym miejscu twojego domu**: przechodzisz je i **pamiętasz**."
+        ]
+      },
+      "cs": {
+        "titre": "postav palác",
+        "paragraphes": [
+          "mistři paměti nemají zvláštní mozek: používají **metodu míst**.",
+          "v roce 2017 v nizozemsku lidé bez zkušeností **cvičili asi 30 minut denně šest týdnů**: z **26 na 62 slov** zapamatovaných.",
+          "představ si každou věc na **jednom místě svého domova**: projdeš ho a **vybavíš si ji**."
+        ]
+      },
+      "sr": {
+        "titre": "sagradi palatu",
+        "paragraphes": [
+          "šampioni pamćenja nemaju poseban mozak: koriste **metodu mesta**.",
+          "2017. u holandiji su ljudi bez iskustva **vežbali oko 30 minuta dnevno šest nedelja**: sa **26 na 62 reči** zapamćenih.",
+          "zamisli svaku stvar na **jednom mestu u svojoj kući**: prođeš kroz nju i **setiš se**."
+        ]
+      },
+      "tr": {
+        "titre": "bir saray kur",
+        "paragraphes": [
+          "hafıza şampiyonlarının özel bir beyni yok: **yerler yöntemini** kullanıyorlar.",
+          "2017'de hollanda'da deneyimsiz insanlar **altı hafta boyunca günde yaklaşık 30 dakika çalıştı**: hatırladıkları kelime **26'dan 62'ye** çıktı.",
+          "her şeyi **evinde bir yerde** hayal et: dolaşırsın ve **hatırlarsın**."
+        ]
+      },
+      "es-419": {
+        "titre": "construye un palacio",
+        "paragraphes": [
+          "los campeones de memoria no tienen un cerebro especial: usan **el método de los lugares**.",
+          "en 2017, en holanda, unas personas sin experiencia **practicaron unos 30 minutos al día durante seis semanas**: pasaron de recordar **26 a 62 palabras**.",
+          "imagina cada cosa en **un sitio de tu casa**: la recorres y **la recuerdas**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s43-cuaderno.jpg"
+        }
+      ],
+      "es": {
+        "titre": "un sitio donde colgarlo",
+        "paragraphes": [
+          "recordar es más fácil cuando **ya tienes dónde colgarlo**.",
+          "en el metro hago **una lección de 10 minutos en la app Sophia**, con un quiz al final: un tema que no conozco, de historia, filosofía o geopolítica.",
+          "**un curso corto cada vez**: así siempre tengo **dónde colgar lo nuevo**."
+        ]
+      },
+      "fr": {
+        "titre": "un endroit où l'accrocher",
+        "paragraphes": [
+          "se souvenir est plus facile quand **tu as déjà où accrocher** l'info.",
+          "dans le métro, je fais **une leçon de 10 minutes sur l'app Sophia**, avec un quiz à la fin: un sujet que je ne connais pas, d'histoire, de philosophie ou de géopolitique.",
+          "**un cours court à la fois**: comme ça, j'ai toujours **où accrocher le nouveau**."
+        ]
+      },
+      "it": {
+        "titre": "un posto dove appenderlo",
+        "paragraphes": [
+          "ricordare è più facile quando **hai già dove appenderlo**.",
+          "in metro faccio **una lezione di 10 minuti sull'app Sophia**, con un quiz alla fine: un tema che non conosco, di storia, filosofia o geopolitica.",
+          "**un corso breve alla volta**: così ho sempre **dove appendere il nuovo**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "um lugar pra pendurar",
+        "paragraphes": [
+          "lembrar é mais fácil quando **você já tem onde pendurar**.",
+          "no metrô faço **uma lição de 10 minutos no app Sophia**, com um quiz no final: um tema que não conheço, de história, filosofia ou geopolítica.",
+          "**um curso curto de cada vez**: assim sempre tenho **onde pendurar o novo**."
+        ]
+      },
+      "de": {
+        "titre": "ein ort zum aufhängen",
+        "paragraphes": [
+          "erinnern fällt leichter, wenn **du schon einen platz hast, an den du es hängst**.",
+          "in der u-bahn mache ich **eine 10-minuten-lektion in der app Sophia**, mit einem quiz am ende: ein thema, das ich nicht kenne, aus geschichte, philosophie oder geopolitik.",
+          "**ein kurzer kurs nach dem anderen**: so habe ich immer **einen platz für neues**."
+        ]
+      },
+      "ro": {
+        "titre": "un loc unde să-l agăți",
+        "paragraphes": [
+          "a-ți aminti e mai ușor când **ai deja unde să agăți** informația.",
+          "în metrou fac **o lecție de 10 minute în aplicația Sophia**, cu un quiz la final: o temă pe care n-o cunosc, de istorie, filozofie sau geopolitică.",
+          "**un curs scurt pe rând**: așa am mereu **unde să agăț ce e nou**."
+        ]
+      },
+      "hu": {
+        "titre": "egy hely a tudásnak",
+        "paragraphes": [
+          "könnyebb emlékezni, ha **már van, hová felakasztani**.",
+          "a metrón **csinálok egy 10 perces leckét a Sophia appban**, a végén egy kvízzel: egy téma, amit nem ismerek, történelem, filozófia vagy geopolitika.",
+          "**egyszerre egy rövid kurzus**: így mindig van, **hová akasszam az újat**."
+        ]
+      },
+      "en": {
+        "titre": "a place to hang it",
+        "paragraphes": [
+          "remembering is easier when **you already have somewhere to hang it**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: a topic i don't know, from history, philosophy or geopolitics.",
+          "**one short course at a time**: that way i always have **somewhere to hang the new**."
+        ]
+      },
+      "pl": {
+        "titre": "miejsce, gdzie to powiesić",
+        "paragraphes": [
+          "łatwiej zapamiętać, gdy **masz już, gdzie to powiesić**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: temat, którego nie znam, z historii, filozofii albo geopolityki.",
+          "**jeden krótki kurs naraz**: tak zawsze mam **gdzie powiesić nowe**."
+        ]
+      },
+      "cs": {
+        "titre": "místo, kam to pověsit",
+        "paragraphes": [
+          "pamatovat si je snazší, když **už máš, kam to pověsit**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: téma, které neznám, z historie, filozofie nebo geopolitiky.",
+          "**jeden krátký kurz po druhém**: tak mám vždy **kam pověsit nové**."
+        ]
+      },
+      "sr": {
+        "titre": "mesto gde da to okačiš",
+        "paragraphes": [
+          "lakše je pamtiti kad **već imaš gde da okačiš**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: tema koju ne znam, iz istorije, filozofije ili geopolitike.",
+          "**jedan kratak kurs odjednom**: tako uvek imam **gde da okačim novo**."
+        ]
+      },
+      "tr": {
+        "titre": "asacak bir yer",
+        "paragraphes": [
+          "hatırlamak, **asacak bir yerin olduğunda** kolaylaşır.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir testle: bilmediğim bir konu, tarih, felsefe ya da jeopolitik.",
+          "**her seferinde kısa bir ders**: böylece yeni şeyi **asacak bir yerim** hep var."
+        ]
+      },
+      "es-419": {
+        "titre": "un sitio donde colgarlo",
+        "paragraphes": [
+          "recordar es más fácil cuando **ya tienes dónde colgarlo**.",
+          "en el metro hago **una lección de 10 minutos en la app Sophia**, con un quiz al final: un tema que no conozco, de historia, filosofía o geopolítica.",
+          "**un curso corto cada vez**: así siempre tengo **dónde colgar lo nuevo**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s43-libro.jpg"
+        },
+        {
+          "image": "images/photos/s43-microfono.jpg"
+        }
+      ],
+      "es": {
+        "titre": "dilo en voz alta.",
+        "paragraphes": [
+          "en un estudio de 2010 en waterloo, unas personas leyeron palabras **en voz alta** o **en silencio**.",
+          "recordaron **muchas más** las que **habían dicho en voz alta**.",
+          "cuando estudies algo, **léelo en voz alta**, aunque suene raro."
+        ]
+      },
+      "fr": {
+        "titre": "dis-le à voix haute.",
+        "paragraphes": [
+          "dans une étude de 2010 à waterloo, des gens ont lu des mots **à voix haute** ou **en silence**.",
+          "ils se sont rappelé **bien plus** ceux qu'ils avaient **dits à voix haute**.",
+          "quand tu étudies, **lis à voix haute**, même si ça fait bizarre."
+        ]
+      },
+      "it": {
+        "titre": "dillo ad alta voce.",
+        "paragraphes": [
+          "in uno studio del 2010 a waterloo, alcune persone lessero parole **ad alta voce** o **in silenzio**.",
+          "ricordarono **molte di più** quelle che avevano **detto ad alta voce**.",
+          "quando studi, **leggi ad alta voce**, anche se suona strano."
+        ]
+      },
+      "pt-BR": {
+        "titre": "fala em voz alta.",
+        "paragraphes": [
+          "num estudo de 2010 em waterloo, pessoas leram palavras **em voz alta** ou **em silêncio**.",
+          "lembraram **muito mais** das que **disseram em voz alta**.",
+          "quando for estudar, **lê em voz alta**, mesmo que pareça estranho."
+        ]
+      },
+      "de": {
+        "titre": "sag es laut.",
+        "paragraphes": [
+          "in einer studie von 2010 in waterloo lasen menschen wörter **laut** oder **leise**.",
+          "sie erinnerten sich **an viel mehr** von denen, die sie **laut gesagt hatten**.",
+          "wenn du lernst, **lies laut**, auch wenn es komisch klingt."
+        ]
+      },
+      "ro": {
+        "titre": "spune-l cu voce tare.",
+        "paragraphes": [
+          "într-un studiu din 2010 la waterloo, niște oameni au citit cuvinte **cu voce tare** sau **în gând**.",
+          "și-au amintit **mult mai multe** dintre cele pe care **le-au spus cu voce tare**.",
+          "când înveți, **citește cu voce tare**, chiar dacă sună ciudat."
+        ]
+      },
+      "hu": {
+        "titre": "mondd hangosan.",
+        "paragraphes": [
+          "egy 2010-es waterlooi kutatásban emberek szavakat olvastak **hangosan** vagy **némán**.",
+          "**sokkal többre** emlékeztek abból, amit **hangosan mondtak**.",
+          "ha tanulsz, **olvasd hangosan**, még ha furcsán hangzik is."
+        ]
+      },
+      "en": {
+        "titre": "say it out loud.",
+        "paragraphes": [
+          "in a 2010 study in waterloo, people read words **aloud** or **silently**.",
+          "they remembered **many more** of the ones they had **said aloud**.",
+          "when you study something, **read it aloud**, even if it sounds odd."
+        ]
+      },
+      "pl": {
+        "titre": "powiedz to na głos.",
+        "paragraphes": [
+          "w badaniu z 2010 roku w waterloo ludzie czytali słowa **na głos** albo **po cichu**.",
+          "zapamiętali **o wiele więcej** tych, które **powiedzieli na głos**.",
+          "gdy się uczysz, **czytaj na głos**, nawet jeśli brzmi to dziwnie."
+        ]
+      },
+      "cs": {
+        "titre": "řekni to nahlas.",
+        "paragraphes": [
+          "ve studii z roku 2010 ve waterloo lidé četli slova **nahlas** nebo **potichu**.",
+          "zapamatovali si **mnohem víc** těch, která **řekli nahlas**.",
+          "když se učíš, **čti nahlas**, i když to zní divně."
+        ]
+      },
+      "sr": {
+        "titre": "reci to naglas.",
+        "paragraphes": [
+          "u studiji iz 2010. u voterlou ljudi su čitali reči **naglas** ili **u sebi**.",
+          "zapamtili su **mnogo više** onih koje su **rekli naglas**.",
+          "kad učiš, **čitaj naglas**, čak i ako zvuči čudno."
+        ]
+      },
+      "tr": {
+        "titre": "sesli söyle.",
+        "paragraphes": [
+          "2010'da waterloo'da bir çalışmada insanlar kelimeleri **sesli** ya da **içinden** okudu.",
+          "**sesli söyledikleri** kelimelerin **çok daha fazlasını** hatırladılar.",
+          "bir şey çalışırken **sesli oku**, garip gelse bile."
+        ]
+      },
+      "es-419": {
+        "titre": "dilo en voz alta.",
+        "paragraphes": [
+          "en un estudio de 2010 en waterloo, unas personas leyeron palabras **en voz alta** o **en silencio**.",
+          "recordaron **muchas más** las que **habían dicho en voz alta**.",
+          "cuando estudies algo, **léelo en voz alta**, aunque suene raro."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s32-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no eres despistado.",
+        "paragraphes": [
+          "tu cerebro **solo cambia de capítulo**.",
+          "repite antes de cruzar, **usa tu casa como palacio** y lee en voz alta.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **la próxima vez que se te olvide algo**."
+        ]
+      },
+      "fr": {
+        "titre": "tu n'es pas distrait.",
+        "paragraphes": [
+          "ton cerveau **change juste de chapitre**.",
+          "répète avant de franchir, **utilise ta maison comme palais** et lis à voix haute.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le pour **la prochaine fois que tu oublies un truc**."
+        ]
+      },
+      "it": {
+        "titre": "non sei distratto.",
+        "paragraphes": [
+          "il cervello **cambia solo capitolo**.",
+          "ripeti prima di varcare, **usa casa tua come palazzo** e leggi ad alta voce.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo per **la prossima volta che dimentichi qualcosa**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "você não é distraído.",
+        "paragraphes": [
+          "seu cérebro **só muda de capítulo**.",
+          "repete antes de cruzar, **usa sua casa como palácio** e lê em voz alta.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva pra **próxima vez que esquecer algo**."
+        ]
+      },
+      "de": {
+        "titre": "du bist nicht zerstreut.",
+        "paragraphes": [
+          "dein gehirn **wechselt nur das kapitel**.",
+          "sag es vor der tür, **nutz dein haus als palast** und lies laut.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es für **das nächste mal, wenn dir etwas entfällt**."
+        ]
+      },
+      "ro": {
+        "titre": "nu ești distrat.",
+        "paragraphes": [
+          "creierul tău **doar schimbă capitolul**.",
+          "repetă înainte să treci, **folosește-ți casa ca palat** și citește cu voce tare.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l pentru **data viitoare când uiți ceva**."
+        ]
+      },
+      "hu": {
+        "titre": "nem vagy szórakozott.",
+        "paragraphes": [
+          "az agyad **csak fejezetet vált**.",
+          "ismételd át az ajtó előtt, **használd a házad palotának**, és olvass hangosan.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el **arra az esetre, amikor legközelebb elfelejtesz valamit**."
+        ]
+      },
+      "en": {
+        "titre": "you're not absent-minded.",
+        "paragraphes": [
+          "your brain **just changes chapter**.",
+          "repeat before you cross, **use your home as a palace** and read aloud.",
+          "which one will you try first? comment the number.",
+          "save it for **the next time you forget something**."
+        ]
+      },
+      "pl": {
+        "titre": "nie jesteś roztargniony.",
+        "paragraphes": [
+          "twój mózg **po prostu zmienia rozdział**.",
+          "powtórz przed progiem, **użyj domu jak pałacu** i czytaj na głos.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na **następny raz, gdy coś zapomnisz**."
+        ]
+      },
+      "cs": {
+        "titre": "nejsi roztržitý.",
+        "paragraphes": [
+          "tvůj mozek **jen mění kapitolu**.",
+          "opakuj před prahem, **využij dům jako palác** a čti nahlas.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na **příště, až něco zapomeneš**."
+        ]
+      },
+      "sr": {
+        "titre": "nisi rasejan.",
+        "paragraphes": [
+          "tvoj mozak **samo menja poglavlje**.",
+          "ponovi pre nego što pređeš, **koristi kuću kao palatu** i čitaj naglas.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za **sledeći put kad nešto zaboraviš**."
+        ]
+      },
+      "tr": {
+        "titre": "dalgın değilsin.",
+        "paragraphes": [
+          "beynin **sadece bölüm değiştiriyor**.",
+          "kapıdan önce tekrarla, **evini saray gibi kullan** ve sesli oku.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet: **bir dahaki sefere bir şey unuttuğunda**."
+        ]
+      },
+      "es-419": {
+        "titre": "no eres despistado.",
+        "paragraphes": [
+          "tu cerebro **solo cambia de capítulo**.",
+          "repite antes de cruzar, **usa tu casa como palacio** y lee en voz alta.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo para **la próxima vez que se te olvide algo**."
+        ]
+      }
+    }
+  ]
+}

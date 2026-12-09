@@ -1,0 +1,719 @@
+{
+  "id": "ch-044",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7708438221717294358",
+    "vues": 39300,
+    "publie_le": "2026-11-15",
+    "accroche": "cómo volverte ADICTO (a trabajar en lo tuyo)"
+  },
+  "titre": {
+    "es": "cómo volverte adicto (a trabajar en lo tuyo)",
+    "fr": "comment devenir accro (à bosser sur ton truc)",
+    "it": "come diventare dipendente (dal lavorare al tuo progetto)",
+    "pt-BR": "como ficar viciado (em trabalhar no que é seu)",
+    "de": "so wirst du süchtig (nach deiner eigenen arbeit)",
+    "ro": "cum să devii dependent (de munca ta)",
+    "hu": "hogyan légy függő (a saját munkádtól)",
+    "en": "how to get hooked (on working on your own thing)",
+    "pl": "jak się uzależnić (od pracy nad swoim)",
+    "cs": "jak se stát závislým (na práci na svém)",
+    "sr": "kako da postaneš zavisan (od rada na svom)",
+    "tr": "kendi işine bağımlı (nasıl olursun)",
+    "es-419": "cómo volverte adicto (a trabajar en lo tuyo)"
+  },
+  "legendes": {
+    "es": "#disciplina #productividad #habitos #foco #exito",
+    "fr": "#discipline #productivite #habitudes #focus #reussite",
+    "it": "#disciplina #produttivita #abitudini #focus #successo",
+    "pt-BR": "#disciplina #produtividade #habitos #foco #sucesso",
+    "de": "#disziplin #produktivitaet #gewohnheiten #fokus #erfolg",
+    "ro": "#disciplina #productivitate #obiceiuri #focus #succes",
+    "hu": "#fegyelem #produktivitas #szokasok #fokusz #siker",
+    "en": "#discipline #productivity #habits #focus #success",
+    "pl": "#dyscyplina #produktywnosc #nawyki #fokus #sukces",
+    "cs": "#disciplina #produktivita #navyky #fokus #uspech",
+    "sr": "#disciplina #produktivnost #navike #fokus #uspeh",
+    "tr": "#disiplin #verimlilik #aliskanliklar #odak #basari",
+    "es-419": "#disciplina #productividad #habitos #foco #exito"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7493877814769355542"
+  },
+  "notes": "Remake d'un post prouvé du compte modèle (règle du 6/12, liste « Posts prouvés à refaire » : le guichet en compte 32, la boîte du 09/12 ne renvoie pas la liste, j'ai pris le post à 50 k ou plus le plus haut dans ses relevés, parmi ceux dont j'ai les slides) : « cómo volverte ADICTO (a trabajar en lo tuyo) » de @charl.focus (39,3 k vues, 15/11), sa promesse (concevoir son travail comme un jeu), sa structure et sa musique, dans notre gabarit ; nos mots, nos images, nos faits (pas son Hemingway, pas son flow en tant que tel, pas sa slide d'appli concurrente). Faits vérifiés : Nakamura et Csikszentmihalyi (2002, Handbook of Positive Psychology) : l'état de flow demande un but clair, un retour immédiat et un défi à sa mesure ; Kivetz, Urminsky et Zheng (2006, Journal of Marketing Research) : avec des cartes de fidélité d'un café, les clients accélèrent à mesure qu'ils approchent de la récompense, et ceux dont la carte a deux tampons offerts la remplissent plus vite ; Ericsson, Krampe et Tesch-Römer (1993, Psychological Review) : les meilleurs violonistes s'entraînent en séances de moins d'une heure et demie, avec des pauses. Rien de médical. Angle de placement (angles.json, 02/12) : « une petite chose finie (un court cours) comme première victoire de la journée », « the Sophia app » traduit. Slide Sophia (4) : LOGO, cta A. Images : 2 Seedream (une main sur une manette, sans visage ; une carte à tampons écartée pour du texte parasite) et 12 images de la banque du podz ; la slide Sophia sans personne (une chambre rangée).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s36-irm.jpg"
+        },
+        {
+          "image": "images/photos/s36-escritorio.jpg"
+        },
+        {
+          "image": "images/photos/s37-bateria.jpg"
+        },
+        {
+          "image": "images/photos/s26-pesas.jpg"
+        },
+        {
+          "image": "images/photos/s34-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s19-coupes.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo volverte",
+        "mot": "ADICTO",
+        "note": "(a trabajar en lo tuyo)"
+      },
+      "fr": {
+        "haut": "comment devenir",
+        "mot": "ACCRO",
+        "note": "(à bosser sur ton truc)"
+      },
+      "it": {
+        "haut": "come diventare",
+        "mot": "DIPENDENTE",
+        "note": "(dal lavorare al tuo progetto)"
+      },
+      "pt-BR": {
+        "haut": "como ficar",
+        "mot": "VICIADO",
+        "note": "(em trabalhar no que é seu)"
+      },
+      "de": {
+        "haut": "so wirst du",
+        "mot": "SÜCHTIG",
+        "note": "(nach deiner eigenen arbeit)"
+      },
+      "ro": {
+        "haut": "cum să devii",
+        "mot": "DEPENDENT",
+        "note": "(de munca ta)"
+      },
+      "hu": {
+        "haut": "hogyan légy",
+        "mot": "FÜGGŐ",
+        "note": "(a saját munkádtól)"
+      },
+      "en": {
+        "haut": "how to get",
+        "mot": "HOOKED",
+        "note": "(on working on your own thing)"
+      },
+      "pl": {
+        "haut": "jak się",
+        "mot": "UZALEŻNIĆ",
+        "note": "(od pracy nad swoim)"
+      },
+      "cs": {
+        "haut": "jak se stát",
+        "mot": "ZÁVISLÝM",
+        "note": "(na práci na svém)"
+      },
+      "sr": {
+        "haut": "kako da postaneš",
+        "mot": "ZAVISAN",
+        "note": "(od rada na svom)"
+      },
+      "tr": {
+        "haut": "kendi işine",
+        "mot": "BAĞIMLI",
+        "note": "(nasıl olursun)"
+      },
+      "es-419": {
+        "haut": "cómo volverte",
+        "mot": "ADICTO",
+        "note": "(a trabajar en lo tuyo)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s44-mando.jpg"
+        },
+        {
+          "image": "images/photos/s34-ajedrez.jpg"
+        }
+      ],
+      "es": {
+        "titre": "no es pereza.",
+        "paragraphes": [
+          "una hora con tu proyecto se hace eterna, pero **pasas cinco horas con un juego** sin mirar el reloj.",
+          "el juego **está diseñado** para engancharte: tiene **un objetivo claro**, **respuesta inmediata** y **un reto a tu medida**.",
+          "tu trabajo casi nunca lo tiene, pero **puedes diseñárselo**."
+        ]
+      },
+      "fr": {
+        "titre": "pas de la flemme.",
+        "paragraphes": [
+          "une heure sur ton projet paraît interminable, mais **tu passes cinq heures sur un jeu** sans regarder l'heure.",
+          "le jeu **est conçu** pour t'accrocher: **un objectif clair**, **un retour immédiat** et **un défi à ta mesure**.",
+          "ton travail ne l'a presque jamais, mais **tu peux le lui donner**."
+        ]
+      },
+      "it": {
+        "titre": "non è pigrizia.",
+        "paragraphes": [
+          "un'ora sul tuo progetto sembra eterna, ma **passi cinque ore su un gioco** senza guardare l'orologio.",
+          "il gioco **è progettato** per agganciarti: ha **un obiettivo chiaro**, **risposta immediata** e **una sfida alla tua misura**.",
+          "il tuo lavoro quasi mai ce l'ha, ma **puoi darglielo tu**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "não é preguiça.",
+        "paragraphes": [
+          "uma hora no seu projeto parece eterna, mas **você passa cinco horas num jogo** sem olhar o relógio.",
+          "o jogo **é projetado** pra te prender: tem **um objetivo claro**, **resposta imediata** e **um desafio na sua medida**.",
+          "seu trabalho quase nunca tem isso, mas **você pode dar a ele**."
+        ]
+      },
+      "de": {
+        "titre": "es ist keine faulheit.",
+        "paragraphes": [
+          "eine stunde an deinem projekt kommt dir endlos vor, aber **fünf stunden beim spielen** merkst du nicht.",
+          "das spiel **ist so gebaut**, dass es dich hält: **ein klares ziel**, **sofortige rückmeldung** und **eine herausforderung nach maß**.",
+          "deine arbeit hat das fast nie, aber **du kannst es ihr geben**."
+        ]
+      },
+      "ro": {
+        "titre": "nu e lene.",
+        "paragraphes": [
+          "o oră cu proiectul tău pare veșnică, dar **petreci cinci ore cu un joc** fără să te uiți la ceas.",
+          "jocul **e făcut** să te țină: are **un obiectiv clar**, **răspuns imediat** și **o provocare pe măsura ta**.",
+          "munca ta aproape niciodată nu are asta, dar **poți să i-o dai tu**."
+        ]
+      },
+      "hu": {
+        "titre": "nem lustaság.",
+        "paragraphes": [
+          "egy óra a projekteddel végtelennek tűnik, de **öt órát eltöltesz egy játékkal**, anélkül hogy az órára néznél.",
+          "a játékot **úgy tervezték**, hogy lekössön: **világos cél**, **azonnali visszajelzés** és **rád szabott kihívás**.",
+          "a munkádban ez szinte soha nincs meg, de **megadhatod neki**."
+        ]
+      },
+      "en": {
+        "titre": "it's not laziness.",
+        "paragraphes": [
+          "an hour on your project feels endless, but **you spend five hours on a game** without looking at the clock.",
+          "the game **is designed** to hook you: **a clear goal**, **immediate feedback** and **a challenge that fits you**.",
+          "your work almost never has that, but **you can give it that**."
+        ]
+      },
+      "pl": {
+        "titre": "to nie lenistwo.",
+        "paragraphes": [
+          "godzina z twoim projektem wydaje się wiecznością, ale **pięć godzin z grą** mijają bez patrzenia na zegar.",
+          "gra **jest zaprojektowana**, żeby cię wciągnąć: **jasny cel**, **natychmiastowa informacja zwrotna** i **wyzwanie na twoją miarę**.",
+          "twoja praca prawie nigdy tego nie ma, ale **możesz jej to dać**."
+        ]
+      },
+      "cs": {
+        "titre": "není to lenost.",
+        "paragraphes": [
+          "hodina s tvým projektem se zdá nekonečná, ale **pět hodin u hry** strávíš bez pohledu na hodiny.",
+          "hra **je navržená**, aby tě chytila: **jasný cíl**, **okamžitá zpětná vazba** a **výzva na tvou míru**.",
+          "tvoje práce to skoro nikdy nemá, ale **můžeš jí to dát**."
+        ]
+      },
+      "sr": {
+        "titre": "nije lenjost.",
+        "paragraphes": [
+          "sat vremena sa tvojim projektom deluje beskonačno, ali **pet sati uz igricu** prođe a da ne pogledaš na sat.",
+          "igrica **je osmišljena** da te uhvati: **jasan cilj**, **trenutna povratna informacija** i **izazov po tvojoj meri**.",
+          "tvoj posao to skoro nikad nema, ali **možeš mu to dati**."
+        ]
+      },
+      "tr": {
+        "titre": "tembellik değil.",
+        "paragraphes": [
+          "projenle bir saat sonsuz gibi gelir, ama **bir oyunla beş saati** saate bakmadan geçirirsin.",
+          "oyun seni tutmak için **tasarlanmıştır**: **net bir hedef**, **anında geri bildirim** ve **sana uygun bir zorluk**.",
+          "işinde bu neredeyse hiç yoktur, ama **ona bunu sen verebilirsin**."
+        ]
+      },
+      "es-419": {
+        "titre": "no es pereza.",
+        "paragraphes": [
+          "una hora con tu proyecto se hace eterna, pero **pasas cinco horas con un juego** sin mirar el reloj.",
+          "el juego **está diseñado** para engancharte: tiene **un objetivo claro**, **respuesta inmediata** y **un reto a tu medida**.",
+          "tu trabajo casi nunca lo tiene, pero **puedes diseñárselo**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s37-lista.jpg"
+        },
+        {
+          "image": "images/photos/s34-hoja.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mide tu avance",
+        "paragraphes": [
+          "en un estudio con tarjetas de café, los clientes **compraban más rápido** a medida que se acercaban al café gratis.",
+          "y a quienes les dieron **dos sellos de regalo** en la tarjeta, **la completaron antes**.",
+          "haz lo mismo: **divide tu proyecto en pasos** y **ve tachando**."
+        ]
+      },
+      "fr": {
+        "titre": "mesure ton avancée",
+        "paragraphes": [
+          "dans une étude avec des cartes de fidélité d'un café, les clients **achetaient plus vite** à mesure qu'ils approchaient du café gratuit.",
+          "et ceux à qui on a offert **deux tampons d'avance** sur la carte **l'ont remplie plus vite**.",
+          "fais pareil: **découpe ton projet en étapes** et **coche au fur et à mesure**."
+        ]
+      },
+      "it": {
+        "titre": "misura i progressi",
+        "paragraphes": [
+          "in uno studio con le carte fedeltà di un caffè, i clienti **compravano più in fretta** man mano che si avvicinavano al caffè gratis.",
+          "e a chi diedero **due timbri in regalo** sulla carta, **la completò prima**.",
+          "fai lo stesso: **dividi il progetto in passi** e **spunta man mano**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "mede seu avanço",
+        "paragraphes": [
+          "num estudo com cartões de fidelidade de uma cafeteria, os clientes **compravam mais rápido** conforme chegavam perto do café grátis.",
+          "e quem ganhou **dois carimbos de brinde** no cartão **completou mais cedo**.",
+          "faz igual: **divide o projeto em passos** e **vai riscando**."
+        ]
+      },
+      "de": {
+        "titre": "miss den fortschritt",
+        "paragraphes": [
+          "in einer studie mit stempelkarten eines cafés kauften kunden **schneller**, je näher sie dem gratis-kaffee kamen.",
+          "und wer **zwei stempel geschenkt** bekam, **füllte die karte früher**.",
+          "mach es genauso: **teil dein projekt in schritte** und **hak sie ab**."
+        ]
+      },
+      "ro": {
+        "titre": "măsoară-ți progresul",
+        "paragraphes": [
+          "într-un studiu cu cartele de fidelitate de la o cafenea, clienții **cumpărau mai repede** pe măsură ce se apropiau de cafeaua gratuită.",
+          "iar cei cărora li s-au dat **două ștampile cadou** pe cartelă **au completat-o mai devreme**.",
+          "fă la fel: **împarte proiectul în pași** și **bifează pe rând**."
+        ]
+      },
+      "hu": {
+        "titre": "mérd a haladásodat",
+        "paragraphes": [
+          "egy kávézó hűségkártyáival végzett kutatásban a vásárlók **gyorsabban vásároltak**, ahogy közeledtek az ingyen kávéhoz.",
+          "akik **két bélyeget ajándékba** kaptak a kártyára, **hamarabb teljesítették**.",
+          "csináld te is: **bontsd lépésekre a projektet**, és **pipáld ki őket**."
+        ]
+      },
+      "en": {
+        "titre": "track your progress",
+        "paragraphes": [
+          "in a study with coffee shop loyalty cards, customers **bought faster** as they got closer to the free coffee.",
+          "and those who got **two free stamps** on the card **completed it sooner**.",
+          "do the same: **split your project into steps** and **tick them off**."
+        ]
+      },
+      "pl": {
+        "titre": "mierz postępy",
+        "paragraphes": [
+          "w badaniu z kartami lojalnościowymi kawiarni klienci **kupowali szybciej**, im bliżej byli darmowej kawy.",
+          "a ci, którzy dostali **dwa pieczątki gratis** na karcie, **wypełnili ją wcześniej**.",
+          "zrób to samo: **podziel projekt na kroki** i **odhaczaj je**."
+        ]
+      },
+      "cs": {
+        "titre": "měř svůj pokrok",
+        "paragraphes": [
+          "ve studii s věrnostními kartami kavárny zákazníci **nakupovali rychleji**, čím blíž byli kávě zdarma.",
+          "a ti, kdo dostali na kartu **dvě razítka navíc**, **ji vyplnili dřív**.",
+          "udělej to samé: **rozděl projekt na kroky** a **odškrtávej**."
+        ]
+      },
+      "sr": {
+        "titre": "meri napredak",
+        "paragraphes": [
+          "u studiji sa karticama lojalnosti jedne kafeterije kupci su **kupovali brže** što su bili bliže besplatnoj kafi.",
+          "a oni koji su dobili **dva žiga na poklon** na kartici, **popunili su je ranije**.",
+          "uradi isto: **podeli projekat na korake** i **štikliraj ih**."
+        ]
+      },
+      "tr": {
+        "titre": "ilerlemeni ölç",
+        "paragraphes": [
+          "bir kafenin sadakat kartlarıyla yapılan çalışmada müşteriler bedava kahveye yaklaştıkça **daha hızlı alışveriş yaptı**.",
+          "kartına **iki damga hediye** edilenler **kartı daha erken doldurdu**.",
+          "sen de aynısını yap: **projeni adımlara böl** ve **tek tek işaretle**."
+        ]
+      },
+      "es-419": {
+        "titre": "mide tu avance",
+        "paragraphes": [
+          "en un estudio con tarjetas de café, los clientes **compraban más rápido** a medida que se acercaban al café gratis.",
+          "y a quienes les dieron **dos sellos de regalo** en la tarjeta, **la completaron antes**.",
+          "haz lo mismo: **divide tu proyecto en pasos** y **ve tachando**."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s39-cuarto.jpg"
+        }
+      ],
+      "es": {
+        "titre": "empieza ganando",
+        "paragraphes": [
+          "una victoria pequeña **te engancha a la siguiente**.",
+          "yo empiezo el día con **una lección corta en la app Sophia**: 10 minutos y un quiz, **mi primera victoria del día**.",
+          "y con esa racha, **trabajar en lo mío** me cuesta menos."
+        ]
+      },
+      "fr": {
+        "titre": "commence par gagner",
+        "paragraphes": [
+          "une petite victoire **t'accroche à la suivante**.",
+          "je commence la journée par **une courte leçon sur l'app Sophia**: 10 minutes et un quiz, **ma première victoire du jour**.",
+          "et avec cette série, **bosser sur mon truc** me coûte moins."
+        ]
+      },
+      "it": {
+        "titre": "inizia vincendo",
+        "paragraphes": [
+          "una piccola vittoria **ti aggancia alla successiva**.",
+          "io inizio la giornata con **una lezione breve sull'app Sophia**: 10 minuti e un quiz, **la mia prima vittoria del giorno**.",
+          "e con questa serie, **lavorare al mio progetto** mi costa meno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "começa ganhando",
+        "paragraphes": [
+          "uma vitória pequena **te prende na próxima**.",
+          "eu começo o dia com **uma lição curta no app Sophia**: 10 minutos e um quiz, **minha primeira vitória do dia**.",
+          "e com essa sequência, **trabalhar no meu projeto** custa menos."
+        ]
+      },
+      "de": {
+        "titre": "fang mit einem sieg an",
+        "paragraphes": [
+          "ein kleiner sieg **hält dich beim nächsten**.",
+          "ich starte den tag mit **einer kurzen lektion in der app Sophia**: 10 minuten und ein quiz, **mein erster sieg des tages**.",
+          "und mit dieser serie **fällt mir meine eigene arbeit** leichter."
+        ]
+      },
+      "ro": {
+        "titre": "începe cu o victorie",
+        "paragraphes": [
+          "o victorie mică **te ține la următoarea**.",
+          "încep ziua cu **o lecție scurtă în aplicația Sophia**: 10 minute și un quiz, **prima mea victorie a zilei**.",
+          "și cu seria asta, **munca mea** mă costă mai puțin."
+        ]
+      },
+      "hu": {
+        "titre": "kezdj győzelemmel",
+        "paragraphes": [
+          "egy kis győzelem **a következőhöz is leköt**.",
+          "a napot **egy rövid leckével kezdem a Sophia appban**: 10 perc és egy kvíz, **a nap első győzelme**.",
+          "és ezzel a sorozattal **a saját munkám** kevésbé nehéz."
+        ]
+      },
+      "en": {
+        "titre": "start with a win",
+        "paragraphes": [
+          "one small win **hooks you to the next**.",
+          "i start the day with **a short lesson in the Sophia app**: 10 minutes and a quiz, **my first win of the day**.",
+          "and with that streak, **working on my own thing** costs me less."
+        ]
+      },
+      "pl": {
+        "titre": "zacznij od wygranej",
+        "paragraphes": [
+          "jedna mała wygrana **wciąga cię w następną**.",
+          "dzień zaczynam od **krótkiej lekcji w aplikacji Sophia**: 10 minut i quiz, **moja pierwsza wygrana dnia**.",
+          "a z tą serią **praca nad moim** kosztuje mnie mniej."
+        ]
+      },
+      "cs": {
+        "titre": "začni výhrou",
+        "paragraphes": [
+          "jedna malá výhra **tě přitáhne k další**.",
+          "den začínám **krátkou lekcí v aplikaci Sophia**: 10 minut a kvíz, **moje první vítězství dne**.",
+          "a s touto sérií **práce na mém** stojí míň sil."
+        ]
+      },
+      "sr": {
+        "titre": "počni pobedom",
+        "paragraphes": [
+          "jedna mala pobeda **te veže za sledeću**.",
+          "dan počinjem **kratkom lekcijom u aplikaciji Sophia**: 10 minuta i kviz, **moja prva pobeda dana**.",
+          "a sa tim nizom **rad na mom** me košta manje."
+        ]
+      },
+      "tr": {
+        "titre": "kazanarak başla",
+        "paragraphes": [
+          "küçük bir galibiyet **seni bir sonrakine bağlar**.",
+          "güne **Sophia uygulamasında kısa bir dersle** başlıyorum: 10 dakika ve bir test, **günün ilk galibiyeti**.",
+          "bu seriyle **kendi işim** beni daha az yoruyor."
+        ]
+      },
+      "es-419": {
+        "titre": "empieza ganando",
+        "paragraphes": [
+          "una victoria pequeña **te engancha a la siguiente**.",
+          "yo empiezo el día con **una lección corta en la app Sophia**: 10 minutos y un quiz, **mi primera victoria del día**.",
+          "y con esa racha, **trabajar en lo mío** me cuesta menos."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s42-violin.jpg"
+        },
+        {
+          "image": "images/photos/s37-taller.jpg"
+        }
+      ],
+      "es": {
+        "titre": "mejor en bloques",
+        "paragraphes": [
+          "en un estudio de 1993, los mejores violinistas **practicaban en sesiones de menos de hora y media**, con pausas.",
+          "no eran los que más aguantaban: eran los que **entrenaban con foco**.",
+          "trabaja en **bloques cortos** y **para cuando aún quieres seguir**."
+        ]
+      },
+      "fr": {
+        "titre": "mieux par blocs",
+        "paragraphes": [
+          "dans une étude de 1993, les meilleurs violonistes **s'entraînaient par séances de moins d'une heure et demie**, avec des pauses.",
+          "ce n'étaient pas ceux qui tenaient le plus longtemps: c'étaient ceux qui **s'entraînaient avec focus**.",
+          "travaille par **blocs courts** et **arrête-toi quand tu as encore envie de continuer**."
+        ]
+      },
+      "it": {
+        "titre": "meglio a blocchi",
+        "paragraphes": [
+          "in uno studio del 1993, i migliori violinisti **si allenavano in sessioni di meno di un'ora e mezza**, con pause.",
+          "non erano quelli che reggevano di più: erano quelli che **si allenavano con focus**.",
+          "lavora a **blocchi brevi** e **fermati quando hai ancora voglia di continuare**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "melhor em blocos",
+        "paragraphes": [
+          "num estudo de 1993, os melhores violinistas **praticavam em sessões de menos de uma hora e meia**, com pausas.",
+          "não eram os que aguentavam mais: eram os que **treinavam com foco**.",
+          "trabalha em **blocos curtos** e **para quando ainda quer continuar**."
+        ]
+      },
+      "de": {
+        "titre": "besser in blöcken",
+        "paragraphes": [
+          "in einer studie von 1993 **übten die besten geiger in einheiten von unter anderthalb stunden**, mit pausen.",
+          "sie hielten nicht am längsten durch: sie **übten mit fokus**.",
+          "arbeite in **kurzen blöcken** und **hör auf, wenn du noch weitermachen willst**."
+        ]
+      },
+      "ro": {
+        "titre": "mai bine în blocuri",
+        "paragraphes": [
+          "într-un studiu din 1993, cei mai buni violoniști **exersau în sesiuni de sub o oră și jumătate**, cu pauze.",
+          "nu erau cei care rezistau cel mai mult: erau cei care **exersau cu focus**.",
+          "lucrează în **blocuri scurte** și **oprește-te când încă vrei să continui**."
+        ]
+      },
+      "hu": {
+        "titre": "jobb blokkokban",
+        "paragraphes": [
+          "egy 1993-as kutatásban a legjobb hegedűsök **másfél óránál rövidebb szakaszokban gyakoroltak**, szünetekkel.",
+          "nem azok voltak, akik a legtovább bírták: hanem akik **fókusszal gyakoroltak**.",
+          "dolgozz **rövid blokkokban**, és **állj le, amikor még folytatnád**."
+        ]
+      },
+      "en": {
+        "titre": "better in blocks",
+        "paragraphes": [
+          "in a 1993 study, the best violinists **practiced in sessions of under an hour and a half**, with breaks.",
+          "they weren't the ones who lasted longest: they were the ones who **trained with focus**.",
+          "work in **short blocks** and **stop while you still want to keep going**."
+        ]
+      },
+      "pl": {
+        "titre": "lepiej w blokach",
+        "paragraphes": [
+          "w badaniu z 1993 roku najlepsi skrzypkowie **ćwiczyli w sesjach krótszych niż półtorej godziny**, z przerwami.",
+          "nie byli tymi, którzy wytrzymywali najdłużej: **ćwiczyli z fokusem**.",
+          "pracuj w **krótkich blokach** i **przerywaj, gdy jeszcze chcesz kontynuować**."
+        ]
+      },
+      "cs": {
+        "titre": "lépe v blocích",
+        "paragraphes": [
+          "ve studii z roku 1993 nejlepší houslisté **cvičili v sezeních kratších než hodinu a půl**, s přestávkami.",
+          "nebyli to ti, kdo vydrželi nejdéle: byli to ti, kdo **cvičili soustředěně**.",
+          "pracuj v **krátkých blocích** a **skonči, dokud ještě chceš pokračovat**."
+        ]
+      },
+      "sr": {
+        "titre": "bolje u blokovima",
+        "paragraphes": [
+          "u studiji iz 1993. najbolji violinisti **vežbali su u sesijama kraćim od sat i po**, uz pauze.",
+          "nisu bili oni koji su najduže izdržali: bili su oni koji **su vežbali sa fokusom**.",
+          "radi u **kratkim blokovima** i **stani dok još želiš da nastaviš**."
+        ]
+      },
+      "tr": {
+        "titre": "bloklarla daha iyi",
+        "paragraphes": [
+          "1993'te bir çalışmada en iyi kemancılar **bir buçuk saatten kısa seanslarla çalıştı**, aralar vererek.",
+          "en uzun dayananlar değillerdi: **odakla çalışanlardı**.",
+          "**kısa bloklarla** çalış ve **devam etmek isterken bırak**."
+        ]
+      },
+      "es-419": {
+        "titre": "mejor en bloques",
+        "paragraphes": [
+          "en un estudio de 1993, los mejores violinistas **practicaban en sesiones de menos de hora y media**, con pausas.",
+          "no eran los que más aguantaban: eran los que **entrenaban con foco**.",
+          "trabaja en **bloques cortos** y **para cuando aún quieres seguir**."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s40-amanecer.jpg"
+        }
+      ],
+      "es": {
+        "titre": "nadie nace adicto.",
+        "paragraphes": [
+          "pero puedes **diseñar un trabajo** del que no quieras despegarte.",
+          "un objetivo claro, **una lista que tachar** y bloques cortos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **define hoy tu primer paso**."
+        ]
+      },
+      "fr": {
+        "titre": "personne ne naît accro.",
+        "paragraphes": [
+          "mais tu peux **concevoir un travail** dont tu ne veux plus te détacher.",
+          "un objectif clair, **une liste à cocher** et des blocs courts.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **définis aujourd'hui ta première étape**."
+        ]
+      },
+      "it": {
+        "titre": "nessuno nasce dipendente.",
+        "paragraphes": [
+          "ma puoi **progettare un lavoro** da cui non vuoi staccarti.",
+          "un obiettivo chiaro, **una lista da spuntare** e blocchi brevi.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **definisci oggi il tuo primo passo**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "ninguém nasce viciado.",
+        "paragraphes": [
+          "mas você pode **projetar um trabalho** do qual não queira se desgrudar.",
+          "um objetivo claro, **uma lista pra riscar** e blocos curtos.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **define hoje seu primeiro passo**."
+        ]
+      },
+      "de": {
+        "titre": "keiner wird süchtig.",
+        "paragraphes": [
+          "aber du kannst **eine arbeit gestalten**, von der du nicht loskommst.",
+          "ein klares ziel, **eine liste zum abhaken** und kurze blöcke.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **leg heute deinen ersten schritt fest**."
+        ]
+      },
+      "ro": {
+        "titre": "nimeni nu se naște așa.",
+        "paragraphes": [
+          "dar poți **să-ți proiectezi o muncă** de care să nu te poți dezlipi.",
+          "un obiectiv clar, **o listă de bifat** și blocuri scurte.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **stabilește azi primul pas**."
+        ]
+      },
+      "hu": {
+        "titre": "senki sem születik függőnek.",
+        "paragraphes": [
+          "de **megtervezhetsz egy munkát**, amitől nem tudsz elszakadni.",
+          "világos cél, **egy lista, amit kipipálhatsz**, és rövid blokkok.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **ma határozd meg az első lépést**."
+        ]
+      },
+      "en": {
+        "titre": "nobody is born hooked.",
+        "paragraphes": [
+          "but you can **design work** you don't want to put down.",
+          "a clear goal, **a list to tick off** and short blocks.",
+          "which one will you try first? comment the number.",
+          "save it and **define your first step today**."
+        ]
+      },
+      "pl": {
+        "titre": "nikt nie rodzi się uzależniony.",
+        "paragraphes": [
+          "ale możesz **zaprojektować pracę**, od której nie chcesz się oderwać.",
+          "jasny cel, **lista do odhaczania** i krótkie bloki.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **wyznacz dziś pierwszy krok**."
+        ]
+      },
+      "cs": {
+        "titre": "nikdo se nerodí závislý.",
+        "paragraphes": [
+          "ale můžeš **navrhnout práci**, od které se nechceš odtrhnout.",
+          "jasný cíl, **seznam k odškrtávání** a krátké bloky.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **stanov dnes první krok**."
+        ]
+      },
+      "sr": {
+        "titre": "niko se ne rađa zavisan.",
+        "paragraphes": [
+          "ali možeš **da osmisliš posao** od kog ne želiš da se odvojiš.",
+          "jasan cilj, **lista za štikliranje** i kratki blokovi.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **odredi danas prvi korak**."
+        ]
+      },
+      "tr": {
+        "titre": "kimse bağımlı doğmaz.",
+        "paragraphes": [
+          "ama **bırakmak istemeyeceğin bir iş** tasarlayabilirsin.",
+          "net bir hedef, **işaretlenecek bir liste** ve kısa bloklar.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün ilk adımını belirle**."
+        ]
+      },
+      "es-419": {
+        "titre": "nadie nace adicto.",
+        "paragraphes": [
+          "pero puedes **diseñar un trabajo** del que no quieras despegarte.",
+          "un objetivo claro, **una lista que tachar** y bloques cortos.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **define hoy tu primer paso**."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+ "id": "bs-015",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+  "vues": 478200,
+  "publie_le": "2025-02-22",
+  "accroche": "clubs to start at your school (son fond seulement)"
+ },
+ "titre": {
+  "en": "hobbies to pick up this winter break instead of rotting in bed",
+  "hu": "hobbik a téli szünetre, ahelyett hogy egész nap az ágyban rostokolnál",
+  "sr": "hobiji za zimski raspust umesto da truneš u krevetu",
+  "it": "hobby da iniziare in queste vacanze invece di marcire a letto",
+  "pt-BR": "hobbies pra começar nessas férias em vez de mofar na cama",
+  "ro": "hobby-uri pentru vacanța de iarnă în loc să lâncezești în pat",
+  "tr": "kış tatilinde yatakta çürümek yerine başlayabileceğin hobiler"
+ },
+ "legendes": {
+  "en": "your winter break plan ❄️\n\n#winterbreak #hobbies #highschool #studytok #productive",
+  "hu": "a téli szüneted terve ❄️\n\n#téliszünet #hobbi #gimi #ötletek #diákélet",
+  "sr": "plan za zimski raspust ❄️\n\n#zimskiraspust #hobi #srednjaskola #ideje #djackizivot",
+  "it": "il piano per le vacanze ❄️\n\n#vacanze #hobby #liceo #idee #vitadastudente",
+  "pt-BR": "o plano pras férias ✨\n\n#ferias #hobbies #ensinomedio #ideias #vidadeestudante",
+  "ro": "planul pentru vacanța de iarnă ❄️\n\n#vacanta #hobby #liceu #idei #viatadeelev",
+  "tr": "kış tatili planın ❄️\n\n#kıştatili #hobi #lise #fikirler #öğrencihayatı"
+ },
+ "musique": {
+  "titre": "tv off (un son de ses posts)",
+  "url": "https://www.tiktok.com/music/tv-off-7439295455840897040"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4, boîte vide et plus de post prouvé à refaire au 09/12) : une accroche jamais faite chez nous, au format de @bittersheeps. SANS IA : les 5 premières slides de son post « clubs to start at your school » (7474130411120037163, déjà refait en bs-004), comme simple fond blanc, tout leur texte et leurs images effacés. Ses images remplacées par des netsuke du Met déjà détourés (le Met n'était pas joignable le 09/12) : deux personnages, un chat dans un bol, des cerfs, une liseuse. En pt-BR, l'hiver devient « férias » (décembre est l'été au Brésil) : un carré au tricot, les jours de pluie. Point Sophia en 3e sur 5 (cta C : « devenir une mini experte », la deuxième personne) : la phrase vraie et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7474130411120037163/1.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 1
+  },
+  "images/objets/deux-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 60295,
+   "titre": "Netsuke of Two Male Figures, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60295"
+  },
+  "images/siennes/7474130411120037163/2.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 2
+  },
+  "images/objets/chat-bol-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59248,
+   "titre": "Netsuke of Cat Lying on a Bowl, underneath which is a Fish, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59248"
+  },
+  "images/siennes/7474130411120037163/3.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 3
+  },
+  "images/siennes/7474130411120037163/4.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 4
+  },
+  "images/objets/cerfs-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59782,
+   "titre": "Netsuke of Two Deer, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59782"
+  },
+  "images/siennes/7474130411120037163/5.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 5
+  },
+  "images/objets/liseuse-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59951,
+   "titre": "Netsuke of Woman Reading from a Scroll, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59951"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7474130411120037163/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      430
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#000000",
+     "accent": "#4E7288"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      300,
+      600,
+      480,
+      420
+     ],
+     "src": "images/objets/deux-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "hobbies to pick up this winter break instead of *rotting in bed*"
+   },
+   "hu": {
+    "t": "hobbik a téli szünetre, ahelyett hogy egész nap *az ágyban rostokolnál*"
+   },
+   "sr": {
+    "t": "hobiji za zimski raspust umesto da *truneš u krevetu*"
+   },
+   "it": {
+    "t": "hobby da iniziare in queste vacanze invece di *marcire a letto*"
+   },
+   "pt-BR": {
+    "t": "hobbies pra começar nessas férias em vez de *mofar na cama*"
+   },
+   "ro": {
+    "t": "hobby-uri pentru vacanța de iarnă în loc să *lâncezești în pat*"
+   },
+   "tr": {
+    "t": "kış tatilinde *yatakta çürümek* yerine başlayabileceğin hobiler"
+   }
+  },
+  {
+   "image": "images/siennes/7474130411120037163/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#DB9AAF"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DB9AAF"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      660,
+      640,
+      380,
+      380
+     ],
+     "src": "images/objets/chat-bol-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "learn to knit",
+    "n": "start with a scarf. it’s just *one stitch* over and over, and you’ll have a gift before break is over",
+    "p": "great for *cozy* nights"
+   },
+   "hu": {
+    "t": "tanulj meg kötni",
+    "n": "kezdd egy sállal. csak *egyetlen öltés* újra és újra, és a szünet végére kész is egy ajándék",
+    "p": "remek a *meghitt* estékre"
+   },
+   "sr": {
+    "t": "nauči da pleteš",
+    "n": "počni sa šalom. to je samo *jedan bod* iznova i iznova, i do kraja raspusta imaš poklon",
+    "p": "odlično za *ušuškane* večeri"
+   },
+   "it": {
+    "t": "impara a lavorare a maglia",
+    "n": "inizia con una sciarpa. è solo *un punto* ripetuto all’infinito, e prima della fine delle vacanze avrai un regalo",
+    "p": "perfetto per le serate *sul divano*"
+   },
+   "pt-BR": {
+    "t": "aprende a tricotar",
+    "n": "começa com um quadradinho. é só *um ponto* repetido várias vezes, e antes das férias acabarem você já tem um presente",
+    "p": "ótimo pra noites *tranquilas*"
+   },
+   "ro": {
+    "t": "învață să tricotezi",
+    "n": "începe cu un fular. e doar *un singur punct*, iar și iar, și până la final de vacanță ai un cadou",
+    "p": "perfect pentru serile *liniștite*"
+   },
+   "tr": {
+    "t": "örgü örmeyi öğren",
+    "n": "bir atkıyla başla. sadece *tek bir ilmek*, tekrar tekrar; tatil bitmeden elinde bir hediye olur",
+    "p": "*sıcacık* akşamlar için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7474130411120037163/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      520,
+      470
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#4E7288"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      890,
+      520,
+      110
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#4E7288"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "become a mini expert",
+    "n": "pick a topic you know nothing about. on *Sophia*, the lessons are short, written by teachers, with a quiz after each one. ten minutes a day and you go back to school knowing something new",
+    "p": "great for *know-it-alls*"
+   },
+   "hu": {
+    "t": "légy mini szakértő",
+    "n": "válassz egy témát, amiről semmit sem tudsz. a *Sophia* appban rövidek a leckék, tanárok írják, és mindegyik után van egy kvíz. napi tíz perc, és valami újjal mész vissza a suliba",
+    "p": "remek a *mindentudóknak*"
+   },
+   "sr": {
+    "t": "postani mala stručnjakinja",
+    "n": "izaberi temu o kojoj ne znaš ništa. u aplikaciji *Sophia* lekcije su kratke, pišu ih profesori, a posle svake ide kviz. deset minuta dnevno i vraćaš se u školu sa nečim novim",
+    "p": "odlično za *sveznalice*"
+   },
+   "it": {
+    "t": "diventa una mini esperta",
+    "n": "scegli un argomento di cui non sai niente. su *Sophia* le lezioni sono brevi, scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno e torni a scuola sapendo qualcosa di nuovo",
+    "p": "perfetto per le *sapientone*"
+   },
+   "pt-BR": {
+    "t": "vira uma mini especialista",
+    "n": "escolhe um assunto sobre o qual você não sabe nada. no *Sophia*, as lições são curtas, escritas por professores, com um quiz depois de cada uma. dez minutos por dia e você volta pra escola sabendo algo novo",
+    "p": "ótimo pras *sabichonas*"
+   },
+   "ro": {
+    "t": "devino o mini expertă",
+    "n": "alege un subiect despre care nu știi nimic. pe *Sophia*, lecțiile sunt scurte, scrise de profesori, cu un quiz după fiecare. zece minute pe zi și te întorci la școală știind ceva nou",
+    "p": "perfect pentru cele care *știu tot*"
+   },
+   "tr": {
+    "t": "mini bir uzman ol",
+    "n": "hakkında hiçbir şey bilmediğin bir konu seç. *Sophia* uygulamasında dersler kısa, öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika ve okula yeni bir şey öğrenmiş olarak dönersin",
+    "p": "*her şeyi bilenler* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7474130411120037163/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#C8945E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#C8945E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      640,
+      660,
+      400,
+      360
+     ],
+     "src": "images/objets/cerfs-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "bake bread",
+    "n": "flour, water, salt, yeast and a lot of *patience*. the whole house will smell amazing",
+    "p": "great for *snow days*"
+   },
+   "hu": {
+    "t": "süss kenyeret",
+    "n": "liszt, víz, só, élesztő és sok *türelem*. az egész ház csodás illatú lesz",
+    "p": "remek a *havas napokra*"
+   },
+   "sr": {
+    "t": "ispeci hleb",
+    "n": "brašno, voda, so, kvasac i mnogo *strpljenja*. cela kuća će divno mirisati",
+    "p": "odlično za *snežne dane*"
+   },
+   "it": {
+    "t": "fai il pane",
+    "n": "farina, acqua, sale, lievito e tanta *pazienza*. tutta la casa avrà un profumo incredibile",
+    "p": "perfetto per i giorni di *neve*"
+   },
+   "pt-BR": {
+    "t": "faz pão caseiro",
+    "n": "farinha, água, sal, fermento e muita *paciência*. a casa inteira vai ficar cheirosa",
+    "p": "ótimo pra dias de *chuva*"
+   },
+   "ro": {
+    "t": "fă pâine",
+    "n": "făină, apă, sare, drojdie și multă *răbdare*. toată casa o să miroasă minunat",
+    "p": "perfect pentru zilele cu *zăpadă*"
+   },
+   "tr": {
+    "t": "ekmek yap",
+    "n": "un, su, tuz, maya ve bolca *sabır*. bütün ev mis gibi kokacak",
+    "p": "*karlı* günler için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7474130411120037163/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#95BB60"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#95BB60"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      700,
+      620,
+      340,
+      400
+     ],
+     "src": "images/objets/liseuse-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "start a reading list",
+    "n": "one book for every week of break. pick *fiction*, it totally counts",
+    "p": "great for a *screen break*"
+   },
+   "hu": {
+    "t": "kezdj olvasólistát",
+    "n": "a szünet minden hetére egy könyv. válassz *regényt*, az is számít",
+    "p": "remek egy kis *képernyőszünetre*"
+   },
+   "sr": {
+    "t": "napravi listu za čitanje",
+    "n": "jedna knjiga za svaku nedelju raspusta. uzmi *roman*, i to se računa",
+    "p": "odlično za *pauzu od ekrana*"
+   },
+   "it": {
+    "t": "inizia una lista di letture",
+    "n": "un libro per ogni settimana di vacanza. scegli un *romanzo*, conta eccome",
+    "p": "perfetto per una *pausa dagli schermi*"
+   },
+   "pt-BR": {
+    "t": "começa uma lista de leitura",
+    "n": "um livro pra cada semana de férias. escolhe um *romance*, conta sim",
+    "p": "ótimo pra dar uma *pausa das telas*"
+   },
+   "ro": {
+    "t": "fă-ți o listă de lecturi",
+    "n": "o carte pentru fiecare săptămână de vacanță. alege un *roman*, se pune și asta",
+    "p": "perfect pentru o *pauză de la ecrane*"
+   },
+   "tr": {
+    "t": "bir okuma listesi başlat",
+    "n": "tatilin her haftasına bir kitap. *roman* seç, o da sayılır",
+    "p": "*ekran molası* için harika"
+   }
+  }
+ ]
+}

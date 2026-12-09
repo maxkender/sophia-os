@@ -1,4 +1,4 @@
--- 1032 : les podz ne refont que des diaporamas (09/12, Adrien).
+-- 1032 : les podz ne refont que des diaporamas (09/12, Adrien). ✅ Appliquée le 2026-12-09.
 --
 -- Depuis 0984, un podz dont le manifeste disait `posts_prouves.videos: true` (coolgirl, inkform,
 -- recetas) comptait aussi les VIDÉOS de ses comptes modèles parmi ses posts prouvés à refaire. Or

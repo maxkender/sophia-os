@@ -1,0 +1,109 @@
+{
+ "id": "fa-103",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Confidence Skills Nobody Teaches You"
+ },
+ "legendes": {
+  "en": "3 Confidence Skills Nobody Teaches You #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta A, Sophia en 3e étape. Full test (BLEO V2, plus aucun post prouvé à refaire) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 CONFIDENCE",
+       "bronze": true
+      }
+     ],
+     "SKILLS NOBODY",
+     [
+      {
+       "t": "TEACHES YOU",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MAKE EYE",
+     "CONTACT"
+    ],
+    "video": {
+     "id": "8OGDhlUvSK4",
+     "titre": "Eye Contact Tips for Showing Confidence",
+     "chaine": "Alexander Lyon Communication Coach",
+     "vues": "393K views",
+     "date": "5 years ago",
+     "duree": "6:08",
+     "avatar": "https://yt3.ggpht.com/QtXlJNplGP3Z4r_NSbIJIjFTbipZD7dYoZYcjq5Jr7-SrTFwvzHEQmmCozBeRUOK5vTHt--HlLw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "STAY CALM",
+     "UNDER PRESSURE"
+    ],
+    "video": {
+     "id": "CqgmozFr_GM",
+     "titre": "How to stay calm under pressure - Noa Kageyama and Pen-Pen Chen",
+     "chaine": "TED-Ed",
+     "vues": "10M views",
+     "date": "8 years ago",
+     "duree": "4:29",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW WHAT TO",
+     "TALK ABOUT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPEAK",
+     "CLEARLY"
+    ],
+    "video": {
+     "id": "PBUMOJ3M0DQ",
+     "titre": "How to Speak Better Than 99% of People: #1 Communication Expert’s Complete Framework",
+     "chaine": "Mel Robbins and Vinh Giang",
+     "vues": "1M views",
+     "date": "2 weeks ago",
+     "duree": "1:02:25",
+     "avatar": "https://yt3.ggpht.com/sm8GKwZofCFSRaLxzujjjEsBG_C0cRqJ_vBqi1MciZ-I0Z7_kpFmvKNJGEqgoyEwVnBoS0ayHus=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

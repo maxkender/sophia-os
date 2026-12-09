@@ -168,6 +168,31 @@ application (Sophia, Calyra, Artura…), puis les labels d'import les plus
 demandés, à réserve basse, avec peu de sources et peu de cartes récentes, à
 tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
 Chacun a 2,50 $ et 3 cartes : fais-le vite, rends-le, le suivant attend.
+Depuis le 09/12 (Max : « lance pour tous les labels »), c'est **un sujet par
+label éligible chaque jour** (30 au plus), plus seulement dix : le plafond
+commun de 50 $ reste la limite, un sujet pas fini attend le lendemain.
+
+**La méthode d'un sujet de label (09/12, validée par Max)** :
+
+1. **Partir des modèles, pas de mots-clés inventés.** Relève les modèles
+   (`profils`, 12 posts) : la sortie finit par des lignes `PISTES` (hashtags
+   et sons de leurs slideshows au-dessus de leur médiane, comptes qu'ils
+   citent). Tes premières requêtes `chercher` sont ces hashtags (« #studytok »)
+   et ces noms de sons ; les comptes cités se relèvent directement.
+2. **Ne conclus pas trop tôt** : pas de « rien trouvé » avant d'avoir dépensé
+   **au moins 2 $ ou déposé 3 cartes**. À mi-chemin (1 $ dépensé sans carte),
+   **change de méthode** : hashtags → sons → comptes cités → accroches de BLEO
+   → mots-clés du pays, dans cet ordre.
+3. **Une carte « proche » au plus par sujet** : un compte très bon dont le
+   format diffère un peu des modèles mais qui garde le même public et le même
+   label. `pourquoi` commence par « proche : » et dit la différence.
+4. **Toujours cohérent avec un label existant** (Max, 09/12) : chaque carte
+   d'un sujet porte le `label_id` du sujet et ressemble à ses modèles. Pas de
+   nouveau concept, ni de compte pour un autre label, dans un sujet de label :
+   un tel compte va dans le compte rendu, pas en carte.
+5. **Un compte écarté garde sa raison** : `note` (« 3 slideshows sur 12 »,
+   « médiane 800 vues », « autre public ») et ses `chiffres`. Un écarté sans
+   raison ne sert à personne.
 
 **En recherche libre**, reste dans ton couloir :
 

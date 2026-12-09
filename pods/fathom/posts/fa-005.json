@@ -27,7 +27,8 @@
   "no": "5 ferdigheter 99 % av folk ikke har",
   "sr": "5 veština koje 99 % ljudi nema",
   "et": "5 oskust, mida 99 % inimestest ei oska",
-  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi"
+  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi",
+  "bg": "5 умения, които 99% от хората нямат"
  },
  "legendes": {
   "en": "5 Skills 99% Of People Don’t Have #selfimprovement #learnontiktok #selfmastery",
@@ -50,13 +51,14 @@
   "no": "5 ferdigheter 99 % av folk ikke har #ferdigheter #selvutvikling #læring",
   "sr": "5 veština koje 99 % ljudi nema #veštine #ličnirazvoj #učenje",
   "et": "5 oskust, mida 99 % inimestest ei oska #oskused #eneseareng #õppimine",
-  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi #įgūdžiai #saviugda #mokymasis"
+  "lt": "5 įgūdžiai, kurių 99 % žmonių neturi #įgūdžiai #saviugda #mokymasis",
+  "bg": "5 умения, които 99% от хората нямат #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7513258213266279199"
  },
- "notes": "cta B (« 5 minutes a day to know a bit about everything. ») sur toutes les langues. Sophia en carte d'appli à l'étape 3 « KNOW A BIT ABOUT EVERYTHING », au milieu des 5 compétences (leur slide Fathomly de fin disparaît). Pas d'UnSwipe. Ses titres en bandeau ; quatre compétences à nous, une vraie vidéo par langue. 25/11 : ajouté en fi et no ; faute de vidéo native, le palais de mémoire devient le jonglage en fi, et la frappe sans regarder devient le Rubik's cube en no. 26/11 : ajouté en sr ; faute de vidéo native, le palais de mémoire devient le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et le palais de mémoire devient les échecs et la frappe la valse lente ; en lt la frappe devient les échecs et le calcul mental le tour de lévitation.",
+ "notes": "cta B (« 5 minutes a day to know a bit about everything. ») sur toutes les langues. Sophia en carte d'appli à l'étape 3 « KNOW A BIT ABOUT EVERYTHING », au milieu des 5 compétences (leur slide Fathomly de fin disparaît). Pas d'UnSwipe. Ses titres en bandeau ; quatre compétences à nous, une vraie vidéo par langue. 25/11 : ajouté en fi et no ; faute de vidéo native, le palais de mémoire devient le jonglage en fi, et la frappe sans regarder devient le Rubik's cube en no. 26/11 : ajouté en sr ; faute de vidéo native, le palais de mémoire devient le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et le palais de mémoire devient les échecs et la frappe la valse lente ; en lt la frappe devient les échecs et le calcul mental le tour de lévitation. 09/12 : ajouté en bg ; vidéos natives sauf, en anglais : palais de mémoire et frappe sans regarder (pas de vidéo bulgare au niveau).",
  "slides": [
   {
    "type": "couverture",
@@ -311,6 +313,18 @@
      ],
      "KURIŲ 99 % ŽMONIŲ",
      "NETURI"
+    ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "5 УМЕНИЯ",
+       "bronze": true
+      }
+     ],
+     "КОИТО 99% ОТ ХОРАТА",
+     "НЯМАТ"
     ]
    }
   },
@@ -615,6 +629,21 @@
      "duree": "09:48",
      "avatar": "https://yt3.ggpht.com/KYX-XdymgDcMxxeLiG20VFF4sgghehibwBmGNkLpaaaX8aBssZO-wB5pAkuXSBWgMER1NJYKRg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ПОСТРОЙ ДВОРЕЦ НА ПАМЕТТА"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "p9IOqd1LpkA",
+     "titre": "The Memory Palace : Can You Do It?",
+     "chaine": "Sprouts",
+     "vues": "692K views",
+     "date": "9 years ago",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -918,6 +947,21 @@
      "duree": "02:18",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mpfF-jxiPB_JLKQfKGzWeOulKCiJ4LOUhgW_H_Xlyb3pA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ПИШИ, БЕЗ ДА ГЛЕДАШ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "gfFHkqJZ7so",
+     "titre": "Touch Typing: Home Row Essentials (Lesson 1)",
+     "chaine": "Anson Alexander",
+     "vues": "633K views",
+     "date": "3 years ago",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/pDdeplfgeL1Vo6CYam0B_s-_XLyTz594lhzrK9_wKzUwYPGzdCpLKlP2snVDrJifNq-vqbi4PQ=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1178,6 +1222,19 @@
      "texte": [
       "5 minutės per dieną,",
       "kad žinotum po truputį apie viską."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "ЗНАЙ ПО МАЛКО ЗА ВСИЧКО"
+    ],
+    "bandeau": true,
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 минути на ден",
+      "за да знаеш по малко за всичко."
      ]
     }
    }
@@ -1483,6 +1540,21 @@
      "duree": "03:11",
      "avatar": "https://yt3.ggpht.com/wDwx_tqNVq5lO5-OTv1BPzCxL0K-HqECMSSr6FBxCkfxuaUtWTmKck7D5K9RDR6WMtMM_VB6=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "СМЯТАЙ НАУМ"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "SsLbvFuthwo",
+     "titre": "Научих се да смятам НАУМ по-бързо от калкулатор!",
+     "chaine": "Krisi",
+     "vues": "8,3 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "21:26",
+     "avatar": "https://yt3.ggpht.com/9xEdMAZd4KqYbtsw4VvY3m_hejYrEdWp8rLETMemTe7TBUKPznp3epWgzhdAx_OHAejWfqte6dc=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1785,6 +1857,21 @@
      "date": "prieš 10 mėnesių",
      "duree": "08:07",
      "avatar": "https://yt3.ggpht.com/rA3R30yiS8mxUbrv-PfNG47Tkmf1MF_HuM5c-lW5F0WOaF_REDznosInWPoFMeMKd-1b2Hxews4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ЧЕТИ ЕЗИКА НА ТЯЛОТО"
+    ],
+    "bandeau": true,
+    "video": {
+     "id": "oFJcD9V3Cvo",
+     "titre": "🤫 10 жеста с ръце, които те издават без да знаеш",
+     "chaine": "Maria Lozanova",
+     "vues": "234 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "13:41",
+     "avatar": "https://yt3.ggpht.com/shhZcz291oOF-BIPnhQb_NLGtEtp-5B8Os0SfBTg8R9NxPTAKEFv8sVY5CxgzShyo0XphyhIabQ=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

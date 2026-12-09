@@ -29,7 +29,20 @@
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
  "notes": "Remake du 09/12 (règle du 6/12, ROUTINE 4.4) de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10, 13 slides), jamais refait en remake (seulement en full tests : bmc-002, bm-017 à bm-020…). Pas de type_bleo : le lien du post en source. 13 slides comme lui ; éléments, textes et photos à nous, tous différents de bmc-002 (morning habits). Couverture tête, croquis reveil, jauge CORTISOL. Élément Calyra (slide 11, second A tier) « A High-Protein Breakfast » : photo de repas de la banque (œufs sur tartines), sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : jet lag social lié à une humeur moins bonne et à un IMC plus élevé (Roenneberg et al., Current Biology 2012 ; Levandovski et al. 2011) ; réponse cortisolique du réveil, forte hausse dans les 30 à 45 min (Fries et al. 2009) ; chronotype en partie génétique, 7 à 9 h de sommeil pour l’adulte (AASM, National Sleep Foundation) ; mails consultés trois fois par jour, moins de stress (Kushlev et Dunn, Computers in Human Behavior 2015) ; listes de gratitude hebdomadaires (Emmons et McCullough 2003) ; intentions de mise en œuvre (Gollwitzer et Sheeran, méta-analyse 2006) ; cinq minutes de respiration (soupir cyclique) par jour, meilleure humeur que la méditation (Balban et al., Cell Reports Medicine 2023) ; repas distraits, plus d’apport plus tard (Robinson et al., AJCN 2013) ; activité régulière et sommeil (Kredlow et al. 2015) ; petit déjeuner riche en protéines, moins de grignotage le soir (Leidy et al. 2013) ; trajet à vélo, −46 % de maladie cardiovasculaire, bénéfices aussi à pied (Celis-Morales et al., BMJ 2017, UK Biobank, 263 450 personnes). Écartés : boisson énergisante (toutes les canettes de la banque montrent leur marque), un cycliste en costume (scène de film), un petit déjeuner devant un livre au titre lisible. Rien de médical, aucun chiffre promis.",
- "banque": {},
+ "banque": {
+  "images/banque/mo-grasse.jpg": "6b621671-62f3-4336-9a14-bd4ed93d7aa6",
+  "images/banque/mo-retard.jpg": "28763d8e-ecb5-4c3f-928c-1c00c457a23f",
+  "images/banque/mo-reveil.jpg": "4045e9b9-000b-46bf-8190-c6cff0e212af",
+  "images/banque/mo-mails.jpg": "1c8f0e7f-c4b2-4488-aa1a-5026d3af704f",
+  "images/banque/mo-journal.jpg": "d7002977-940b-42e9-bb74-ed5bac9a78dc",
+  "images/banque/mo-plan.jpg": "9340ebca-72b2-4c65-b76a-2fd73f9ffbb2",
+  "images/banque/mo-souffle.jpg": "88602f3d-f7b5-4fe5-8b07-b013af64d887",
+  "images/banque/mo-table.jpg": "605b8545-48ee-4818-ae69-1b8bdd7a6793",
+  "images/banque/mo-sport.jpg": "4b88f93a-47ba-4eed-a9c2-4ece5c47eb9b",
+  "images/banque/mo-repas.jpg": "a77fa488-f7a1-4b63-a7c2-323e9bd6bd14",
+  "images/banque/mo-trajet.jpg": "937fda15-fe2c-41ad-a900-9956d909cb29",
+  "images/banque/mo-sommeil.jpg": "81323bee-6245-49dd-987d-9f45fcf3d96e"
+ },
  "slides": [
   {
    "type": "couverture",
@@ -65,7 +78,7 @@
    },
    "ro": {
     "lignes": [
-     "Tierlist de Dimineață",
+     "Tierlist Dimineață",
      "Sănătate *Optimă*"
     ],
     "note": "(Bazat pe știință)"
@@ -467,7 +480,7 @@
    "type": "tier",
    "photo": "images/banque/mo-souffle.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.45
    },
    "en": {
     "tier": "B",
@@ -524,7 +537,8 @@
      "Uzun ve yavaş nefes vermek sinir sistemini sakinleştirir ve birkaç dakikada nabzını düşürür.",
      "2023'te Stanford'da yapılan bir çalışmada günde beş dakika nefes, aynı süre meditasyondan daha çok ruh halini iyileştirdi."
     ]
-   }
+   },
+   "format": "carre"
   },
   {
    "type": "tier",
@@ -664,7 +678,7 @@
     "nom": "A High-Protein Breakfast",
     "paragraphes": [
      "Protein keeps you full longer than sugar and white flour, and a protein-rich breakfast cuts cravings later in the day.",
-     "I snap my breakfast with the Calyra app: it estimates the calories and protein, so I know if I got close to 30 g."
+     "I snap my breakfast with the Calyra app: it estimates the calories and protein, so I can aim for about 30 g of protein."
     ]
    },
    "it": {
@@ -720,7 +734,7 @@
    "type": "tier",
    "photo": "images/banque/mo-trajet.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.55
    },
    "en": {
     "tier": "S",

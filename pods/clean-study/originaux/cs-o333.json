@@ -1,0 +1,55 @@
+{
+  "source_id": "cs-o333",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "a489d192-5d92-4539-848a-52f1de2e2ea2",
+  "titre": "my last 10 minutes before every exam (the reason i walk in calm) #studytok #studytips #exams",
+  "musique_titre": "white mustang instrumental lana del rey",
+  "musique_url": "https://www.tiktok.com/music/white-mustang-instrumental-lana-del-rey-7459581558995929889",
+  "inspirations": [],
+  "notes": "Déclinaison G2 de la ligne 1 de la boîte du 9/12 (famille « what i do in the 10 minutes before a test starts », parent cs-o145, sr 13,8 k vues, r 8,62), en anglais (langue source du parent). Routine du 9/12 : `npm run boite` n'a rendu ni la liste des posts prouvés à refaire ni le besoin du label (même blocage que smart-girl, PR #2840), donc pas de remake possible sans lien : une déclinaison, qui n'est pas soumise à remakes_a_faire. Accroches écrites : « my last 10 minutes before every exam (the reason i walk in calm) » (retenue : même moment, autre promesse), « the 10 minutes before an exam that decide how calm i am » (écartée : longue), « how i spend the final minutes before a test » (écartée : plate). Items neufs, ni ceux du parent (stylos, toilettes, 3 rappels, loin de la porte, phrase calme) ni ceux de cs-o145 : rangement des notes, arrivée tôt à la même place, épaules et mains, une pensée sans rapport (slide Sophia), noter dès que c'est permis les 3 choses qu'on oublie, phrase de fin. Slide Sophia en 5 sur une photo sans personne, angle examens et motivation (une histoire courte lue le matin), sans révision. Images de toute la banque, jamais utilisées. Son alterné (white mustang après Vibin).",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "34f8bfa0",
+      "texte_overlay": "my last 10 minutes before every exam\n(the reason i walk in calm)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "04454a82",
+      "texte_overlay": "my notes go back in my bag.\nwhat i don't know now, i won't learn in 10 minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/2.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "22df0690",
+      "texte_overlay": "i get there early and take the same seat i always use.\nfamiliar spot, calmer brain.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/3.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "02d246a1",
+      "texte_overlay": "i roll my shoulders and shake out my hands.\nthe stress sits in my body first.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/4.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "06e4eb95",
+      "texte_overlay": "i think about something that has nothing to do with the exam.\none curious story i read that morning.",
+      "texte_sophia": "i think about something that has nothing to do with the exam.\none short story from history i read that morning on a micro-learning app like the Sophia app.\nmy brain feels curious, not scared.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/5.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "00b3be1d",
+      "texte_overlay": "the second we're allowed to write,\ni note the 3 things i always forget.\nthen they're out of my head.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/6.jpg"
+    },
+    {
+      "position": 7,
+      "media_id": "0023cd6f",
+      "texte_overlay": "and i tell myself:\ni already did the work. now i just show it.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7681737168292678945/7.jpg"
+    }
+  ]
+}

@@ -4,7 +4,9 @@
 //   node atelier/cli-sources.ts --compte <handle> [--max 30] [--banque]
 //                                               --banque : compte « banque photo » (statut
 //                                               « banque », champ compte) : ses photos servent
-//                                               aux originaux, ses posts ne sont pas à reprendre
+//                                               aux originaux ; depuis le 8/12, les quatre
+//                                               comptes « banque » sont aussi des comptes
+//                                               modèles : leurs posts prouvés sont à refaire
 //                                               scrape un compte, ajoute ses nouveaux posts
 //                                               slideshows au manifeste (statut « nouveau »)
 //

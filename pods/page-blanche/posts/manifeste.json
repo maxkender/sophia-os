@@ -453,7 +453,8 @@
     "id": "7670141900171217672",
     "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
    },
-   "statut": "nouveau"
+   "statut": "nouveau",
+   "notes": "remake d'un post prouvé (27,5 k), livré le 09/12 (fr,en,de,es,it,tr)"
   },
   {
    "post_id": "7694340359056313632",
@@ -10371,6 +10372,60 @@
     "7": "7710658274160430358_6"
    },
    "notes": "full test BLEO, cta A",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-success-3",
+   "url": "https://www.tiktok.com/@amayareading/video/7705457734870699296?variante=var-success-1?variante=var-success-3",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#habitudes #reussite #developpementpersonnel",
+   "musique": {
+    "titre": "Bliss",
+    "auteur": "Klsr",
+    "original": false,
+    "id": "7346226879747917826",
+    "url_tiktok": "https://www.tiktok.com/music/x-7346226879747917826"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7705457734870699296_1",
+    "2": "7696836327026724128_6",
+    "3": "7685736268617059616_5",
+    "4": "7703619977630190881_6",
+    "5": "7680975889932225814_6",
+    "6": "7686189452963712288_3"
+   },
+   "notes": "declinaison G2 de var-success-1, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c8742ff4-67e0-4381-8bc4-9998757b5099"
+  },
+  {
+   "post_id": "original-126",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#antivisionboard #visionboard #2027goals",
+   "musique": {
+    "titre": "deftones",
+    "auteur": "shmeswon",
+    "original": true,
+    "id": "7373989994559556385",
+    "url_tiktok": "https://www.tiktok.com/music/x-7373989994559556385"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7702412215902571809_5",
+    "5": "7699523873712164128_4",
+    "6": "7712142199261154582_6",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta C (slide 5) ; refusé le 09/12 (remakes_a_faire : 98 posts prouvés à refaire selon le guichet), à redéposer quand il n'en reste plus",
    "type_bleo": "full_test"
   }
  ]

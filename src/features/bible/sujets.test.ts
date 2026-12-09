@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 
-import { dansCombien, engageUsd, erreurSujet, lireLangues, minutesAvantPassage, rangerSujets, RECHERCHE_LIBRE, type SujetRecherche } from "./sujets";
+import {
+  bilanDesCartes, consigneIteration, dansCombien, engageUsd, erreurSujet, lireLangues, minutesAvantPassage, rangerSujets, RECHERCHE_LIBRE, sujetIteration,
+  type SujetRecherche, sujetVersionSuivante,
+} from "./sujets";
 
 const sujet = (o: Partial<SujetRecherche>): SujetRecherche => ({
   id: "s1", sujet: "l'art : tableaux, sculptures", consigne: null, langues: [], labelNom: null, budgetUsd: 12, cartesMax: 15, jour: "2026-11-24",
@@ -58,5 +61,67 @@ describe("les sujets de recherche des éclaireurs", () => {
 
   it("la recherche libre d'un clic est un sujet valable", () => {
     expect(erreurSujet(RECHERCHE_LIBRE)).toBeNull();
+  });
+});
+
+describe("« Améliorer la recherche » : la nouvelle version d'un sujet", () => {
+  const LE = new Date("2026-12-08T10:00:00Z");
+  const bilan = bilanDesCartes([
+    { handle_tiktok: "a.compte", statut: "valide", raison_refus: null },
+    { handle_tiktok: "@b.compte", statut: "valide", raison_refus: null },
+    { handle_tiktok: "c.compte", statut: "refuse", raison_refus: "compte de marque" },
+    { handle_tiktok: "d.compte", statut: "ecarte", raison_refus: null },
+    { handle_tiktok: "e.compte", statut: "propose", raison_refus: null },
+    { handle_tiktok: "f.compte", statut: "plus_tard", raison_refus: null },
+  ]);
+
+  it("range les cartes : validées, refusées (avec la raison), encore à décider", () => {
+    expect(bilan).toEqual({
+      total: 6,
+      valides: ["a.compte", "b.compte"],
+      refuses: [{ handle: "c.compte", raison: "compte de marque" }, { handle: "d.compte", raison: null }],
+      ouverts: ["e.compte", "f.compte"],
+    });
+  });
+
+  it("le suffixe de version : v2, puis v3, et le sujet tient en 200 caractères", () => {
+    expect(sujetVersionSuivante("weight loss, gym")).toBe("weight loss, gym (v2)");
+    expect(sujetVersionSuivante("weight loss, gym (v2)")).toBe("weight loss, gym (v3)");
+    expect(sujetVersionSuivante("art (V9) ")).toBe("art (v10)");
+    const long = sujetVersionSuivante("x".repeat(200));
+    expect(long).toHaveLength(200);
+    expect(long.endsWith(" (v2)")).toBe(true);
+  });
+
+  it("la consigne : celle d'origine, puis l'itération du jour avec la demande et les comptes déjà vus", () => {
+    expect(consigneIteration("Des comptes de recettes.", "  Plus de comptes en espagnol.  ", bilan, LE)).toBe(
+      "Des comptes de recettes.\n\n"
+      + "— Itération du 08/12 (demandée dans la Bible) —\n"
+      + "Plus de comptes en espagnol.\n"
+      + "Version précédente : 6 cartes proposées. Validées : @a.compte, @b.compte. Refusées : @c.compte (compte de marque), @d.compte. "
+      + "Déjà proposés : @e.compte, @f.compte. Ne repropose aucun de ces comptes.",
+    );
+  });
+
+  it("sans consigne d'origine ni carte, le bloc seul", () => {
+    expect(consigneIteration(null, "Moins de marques.", bilanDesCartes([]), LE)).toBe(
+      "— Itération du 08/12 (demandée dans la Bible) —\nMoins de marques.\nVersion précédente : 0 carte proposée. Validées : aucune. Refusées : aucune.",
+    );
+  });
+
+  it("trop long : les raisons sautent, les comptes restent", () => {
+    const beaucoup = bilanDesCartes(Array.from({ length: 40 }, (_, i) => ({ handle_tiktok: `compte${i}`, statut: "refuse", raison_refus: "r".repeat(150) })));
+    const c = consigneIteration("x".repeat(500), "Plus de comptes en espagnol.", beaucoup, LE);
+    expect(c.length).toBeLessThanOrEqual(4000);
+    expect(c).toContain("@compte39");
+    expect(c).not.toContain("rrr");
+  });
+
+  it("le nouveau sujet garde langues, budget et cartes, et passe la validation", () => {
+    const s = sujet({ sujet: "recettes (v2)", consigne: "Des comptes de recettes.", langues: ["es", "pt"], budgetUsd: 8, cartesMax: 10 });
+    const n = sujetIteration(s, "Plus de comptes en espagnol.", bilan, LE);
+    expect(n).toMatchObject({ sujet: "recettes (v3)", langues: "es, pt", budgetUsd: 8, cartesMax: 10 });
+    expect(n.consigne).toContain("— Itération du 08/12 (demandée dans la Bible) —");
+    expect(erreurSujet(n)).toBeNull();
   });
 });

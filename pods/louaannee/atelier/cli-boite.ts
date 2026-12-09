@@ -13,6 +13,7 @@
 // (les posts gagnants à livrer dans une langue qui en manque, au plus la moitié
 // du jour), puis la jauge. 0986 (décision de Max du 6/12) : le reste du jour
 // va d'abord aux remakes des posts prouvés des comptes modèles (10 k ou plus,
+// puis 5 k, puis 3 k quand il n'y en a plus : 1014, 1016 ; dans chaque palier,
 // les récents qui ont marché d'abord : la liste « Posts prouvés à refaire »),
 // puis aux déclinaisons de la boîte dans l'ordre ; le full test ne revient que
 // quand il n'y a plus de post à refaire (l'alerte prévient avant).
@@ -158,7 +159,7 @@ if (rm) {
     full_test: "plus de remake à faire",
     sans_modele: "aucun compte modèle relevé",
   }[rm.etat] ?? rm.etat;
-  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à 10 k ou plus de ` +
+  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à refaire (par paliers de vues, le plus haut d'abord) de ` +
     `${rm.modeles.map((c) => `@${c}`).join(", ") || "aucun compte modèle"}, dont ${rm.restants_recents} récent(s) ` +
     `et ${rm.restants_50k} à 50 k ou plus ; ${rm.refaits} refait(s), ${rm.importes} déjà dans le label, ${rm.ecartes} écarté(s).`);
   console.log(`   ${rm.message}.`);

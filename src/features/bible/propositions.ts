@@ -7,6 +7,7 @@
 import { type CandidatSource, deciderCandidatSource, versCandidat } from "@/features/moteur/candidatsSources";
 import { supabase } from "@/lib/supabase/client";
 
+import type { FicheStyle } from "./ficheStyle";
 import type { EtapeManuelle, Section } from "./moodboard";
 
 export interface Proposition extends CandidatSource {
@@ -18,19 +19,24 @@ export interface Proposition extends CandidatSource {
   sujetId: string | null;
   /** Le sujet tel que l'admin l'a écrit : « weight loss, gym, fitness ». */
   sujetNom: string | null;
+  /** 08/12 (veille 0b) : la fiche de style relevée par l'éclaireur (`sources_candidats.style_profile`), même grille que la Bible. */
+  ficheStyle?: FicheStyle | null;
 }
+
+/** La fiche telle que la base la rend : un objet, sinon rien. */
+const ficheDe = (v: unknown): FicheStyle | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as FicheStyle) : null);
 
 export async function lirePropositions(): Promise<Proposition[]> {
   const { data, error } = await supabase
     .from("sources_candidats")
-    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, labels(nom), sources_sujets(sujet)")
+    .select("id, handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, statut, raison_refus, note, created_at, sujet_id, style_profile, labels(nom), sources_sujets(sujet)")
     .in("statut", ["propose", "plus_tard"])
     .order("created_at", { ascending: false })
     .limit(2000);
   if (error) throw new Error(error.message);
-  type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string } | null; sources_sujets: { sujet: string } | null };
+  type Ligne = Record<string, unknown> & { created_at: string; sujet_id: string | null; labels: { nom: string } | null; sources_sujets: { sujet: string } | null; style_profile?: FicheStyle | null };
   return ((data ?? []) as unknown as Ligne[])
-    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null }));
+    .map((l) => ({ ...versCandidat(l), creeLe: l.created_at, labelNom: l.labels?.nom ?? null, sujetId: l.sujet_id ?? null, sujetNom: l.sources_sujets?.sujet ?? null, ficheStyle: ficheDe(l.style_profile) }));
 }
 
 /**

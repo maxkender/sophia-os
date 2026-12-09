@@ -10,7 +10,9 @@
     "ro": "pagini de wikipedia de citit la 2 noaptea",
     "sv": "wikipediaartiklar att läsa kl. 2 på natten",
     "de": "wikipedia-artikel für 2 uhr nachts",
-    "tr": "gece 2'de okunacak wikipedia sayfaları"
+    "tr": "gece 2'de okunacak wikipedia sayfaları",
+    "pl": "strony z wikipedii do czytania o 2 w nocy",
+    "sk": "wikipédia stránky na čítanie o 2 v noci"
   },
   "legendes": {
     "en": "for the nights when ur brain refuses to switch off.\n\nocean mysteries, forgotten inventions, physics that sounds wrong, lists u'll scroll forever, and animals that break every rule.\n\nall real pages. all worth one more tab.\n\nsave this for ur next late night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -20,7 +22,9 @@
     "ro": "pt nopțile în care creierul refuză să se oprească.\n\nmistere din ocean, invenții uitate, fizică ce sună greșit, liste pe care le scrollezi la nesfârșit și animale care încalcă toate regulile.\n\ntoate sunt pagini reale. toate merită încă un tab.\n\nsalvează asta pt următoarea noapte târzie.\n\n#studytok #learning #invatare #curiozitati #romania",
     "sv": "för nätterna när hjärnan vägrar stänga av.\n\nhavets mysterier, bortglömda uppfinningar, fysik som låter fel, listor du kan scrolla i evighet och djur som bryter mot alla regler.\n\nallt är riktiga sidor. allt är värt en flik till.\n\nspara det här till nästa sena kväll.\n\n#learning #studytok #plugga #allmänbildning #fördig",
     "de": "für die nächte, in denen dein hirn einfach nicht abschalten will.\n\nrätsel des ozeans, vergessene erfindungen, physik, die falsch klingt, listen, durch die du ewig scrollst, und tiere, die jede regel brechen.\n\nalles echte seiten. alles einen tab mehr wert.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #wikipedia #allgemeinwissen #wissen",
-    "tr": "beyninin kapanmayı reddettiği geceler için.\n\nokyanus gizemleri, unutulmuş icatlar, yanlış gibi duran fizik, sonsuza kadar kaydıracağın listeler ve her kuralı yıkan hayvanlar.\n\nhepsi gerçek sayfalar. hepsi bir sekme daha açmaya değer.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak"
+    "tr": "beyninin kapanmayı reddettiği geceler için.\n\nokyanus gizemleri, unutulmuş icatlar, yanlış gibi duran fizik, sonsuza kadar kaydıracağın listeler ve her kuralı yıkan hayvanlar.\n\nhepsi gerçek sayfalar. hepsi bir sekme daha açmaya değer.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak",
+    "pl": "na noce, kiedy twój mózg nie chce się wyłączyć.\n\ntajemnice oceanów, zapomniane wynalazki, fizyka, która brzmi jak błąd, listy, które będziesz przewijać w nieskończoność, i zwierzęta łamiące wszystkie zasady.\n\nsame prawdziwe strony. wszystkie warte jeszcze jednej karty.\n\nzapisz to na następną późną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka",
+    "sk": "na noci, keď ti mozog odmieta vypnúť.\n\nzáhady oceánov, zabudnuté vynálezy, fyzika, čo znie zle, zoznamy na scrollovanie donekonečna a zvieratá, ktoré porušujú všetky pravidlá.\n\nvšetko sú to skutočné stránky. všetky stoja za jednu kartu navyše.\n\nulož si to na najbližšiu neskorú noc.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #slovensko #skola"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -80,6 +84,14 @@
       "tr": {
         "titre": "gece 2'de okunacak\nwikipedia sayfaları",
         "sous_titre": "bir tık daha, sonra uyku"
+      },
+      "pl": {
+        "titre": "strony z wikipedii do\nczytania o 2 w nocy",
+        "sous_titre": "jeszcze jeden link i spać"
+      },
+      "sk": {
+        "titre": "wikipédia stránky na\nčítanie o 2 v noci",
+        "sous_titre": "ešte jeden odkaz a spánok"
       }
     },
     {
@@ -211,6 +223,38 @@
           "Su altı gölleri",
           "Baltık Denizi anomalisi"
         ]
+      },
+      "pl": {
+        "titre": "Tajemnice oceanów",
+        "sujets": [
+          "Bloop",
+          "Rów Mariański",
+          "Wieloryb 52 herców",
+          "Mleczne morza",
+          "Lodowy palec śmierci",
+          "Kominy hydrotermalne",
+          "Padliny wielorybów",
+          "Morze Sargassowe",
+          "Fale-zabójcy",
+          "Podwodne jeziora",
+          "Anomalia na Bałtyku"
+        ]
+      },
+      "sk": {
+        "titre": "Záhady oceánov",
+        "sujets": [
+          "Bloop",
+          "Marianska priekopa",
+          "52-hertzová veľryba",
+          "Mliečne moria",
+          "Brinicle",
+          "Hydrotermálne komíny",
+          "Pád veľryby",
+          "Sargasové more",
+          "Vlny zabijaci",
+          "Podmorské jazerá",
+          "Anomália v Baltskom mori"
+        ]
       }
     },
     {
@@ -333,6 +377,36 @@
           "Tek tekerlekli araç",
           "Mekanik televizyon",
           "Güvercinle fotoğrafçılık"
+        ]
+      },
+      "pl": {
+        "titre": "Zapomniane wynalazki",
+        "sujets": [
+          "Telharmonium",
+          "Poczta pneumatyczna",
+          "Théâtrophone",
+          "Telegraf optyczny",
+          "Kolej atmosferyczna",
+          "Fonautograf",
+          "Maszyny do przewidywania pływów",
+          "Pojazd jednokołowy",
+          "Telewizja mechaniczna",
+          "Fotografia z gołębi"
+        ]
+      },
+      "sk": {
+        "titre": "Zabudnuté vynálezy",
+        "sujets": [
+          "Telharmónium",
+          "Rúrková pošta",
+          "Théâtrophone",
+          "Optický telegraf",
+          "Atmosférická železnica",
+          "Fonautograf",
+          "Prístroje na predpoveď prílivu",
+          "Monowheel",
+          "Mechanická televízia",
+          "Holubia fotografia"
         ]
       }
     },
@@ -465,6 +539,38 @@
           "Leidenfrost etkisi",
           "Dalga-parçacık ikiliği"
         ]
+      },
+      "pl": {
+        "titre": "Fizyka, która brzmi jak błąd",
+        "sujets": [
+          "Tunelowanie kwantowe",
+          "Splątanie kwantowe",
+          "Dylatacja czasu",
+          "Doświadczenie z dwiema szczelinami",
+          "Kot Schrödingera",
+          "Paradoks bliźniąt",
+          "Efekt Casimira",
+          "Nadciekłość",
+          "Zero absolutne",
+          "Efekt Leidenfrosta",
+          "Dualizm korpuskularno-falowy"
+        ]
+      },
+      "sk": {
+        "titre": "Fyzika, čo znie zle",
+        "sujets": [
+          "Kvantové tunelovanie",
+          "Kvantové previazanie",
+          "Dilatácia času",
+          "Experiment s dvoma štrbinami",
+          "Schrödingerova mačka",
+          "Paradox dvojčiat",
+          "Casimirov jav",
+          "Supratekutosť",
+          "Absolútna nula",
+          "Leidenfrostov jav",
+          "Dualita vlna–častica"
+        ]
       }
     },
     {
@@ -523,6 +629,20 @@
         "paragraphes": [
           "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "günde 10 dakika, ve geceleri beni on sekme daha açmaya iten şey hâlâ o."
+        ]
+      },
+      "pl": {
+        "titre": "gdzie się tego uczę",
+        "paragraphes": [
+          "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na końcu. historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "10 minut dziennie i właśnie od tego lecę potem w kolejne dziesięć kart."
+        ]
+      },
+      "sk": {
+        "titre": "tu sa to učím",
+        "paragraphes": [
+          "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
+          "10 minút denne a stále ma to večer pošle do ďalších desiatich kariet."
         ]
       }
     },
@@ -646,6 +766,36 @@
           "Evcil hayvanlar listesi",
           "Tarihin en büyük şehirleri",
           "En eski sürekli yerleşimler"
+        ]
+      },
+      "pl": {
+        "titre": "Listy warte przewijania",
+        "sujets": [
+          "Wikipedia: Nietypowe artykuły",
+          "Lista zwierząt narodowych",
+          "Lista najwyższych posągów",
+          "Lista najdłuższych mostów",
+          "Lista rzek według długości",
+          "Lista jezior według głębokości",
+          "Lista najwyższych gór Ziemi",
+          "Lista zwierząt udomowionych",
+          "Lista największych miast w historii",
+          "Lista najstarszych stale zamieszkanych miast"
+        ]
+      },
+      "sk": {
+        "titre": "Zoznamy na hodiny čítania",
+        "sujets": [
+          "Wikipédia: Nezvyčajné články",
+          "Zoznam národných zvierat",
+          "Zoznam najvyšších sôch",
+          "Zoznam najdlhších mostov",
+          "Zoznam riek podľa dĺžky",
+          "Zoznam jazier podľa hĺbky",
+          "Zoznam najvyšších hôr sveta",
+          "Zoznam domestikovaných zvierat",
+          "Najväčšie mestá v histórii",
+          "Najstaršie nepretržite obývané mestá"
         ]
       }
     },
@@ -786,6 +936,40 @@
           "Hoatzin",
           "Balon balığının kum çemberleri"
         ]
+      },
+      "pl": {
+        "titre": "Zwierzęta łamiące zasady",
+        "sujets": [
+          "Dziobak",
+          "Golec",
+          "Ośmiornica naśladowcza",
+          "Strzelczak",
+          "Węgorz elektryczny",
+          "Kamuflaż mątw",
+          "Inteligencja krukowatych",
+          "Torpor u kolibrów",
+          "Żaby zamarzające na kamień",
+          "Wydry morskie trzymające się za łapki",
+          "Hoacyn",
+          "Kręgi na piasku robione przez rozdymki"
+        ]
+      },
+      "sk": {
+        "titre": "Zvieratá, čo porušujú pravidlá",
+        "sujets": [
+          "Ptakopysk",
+          "Rypoš lysý",
+          "Chobotnica mimická",
+          "Ryba strielač",
+          "Elektrický úhor",
+          "Maskovanie sépií",
+          "Inteligencia krkavcovitých",
+          "Letargia kolibríkov",
+          "Žaby, čo zamrznú na kosť",
+          "Vydry, čo sa držia za ruky",
+          "Hoacín",
+          "Piesočné kruhy napuchlíkov"
+        ]
       }
     },
     {
@@ -821,6 +1005,14 @@
       "tr": {
         "texte": "bir dahaki uykusuz gecen için bunu kaydet. bir sayfa aç, ilginç görünen her bağlantıya tıkla ve nereye vardığına bak.",
         "gras": "YA DA.. gün doğana kadar aynı akışı kaydır dur."
+      },
+      "pl": {
+        "texte": "zapisz to na następną późną noc. otwórz jedną stronę, klikaj w każdy ciekawy link i zobacz, dokąd cię to zaprowadzi.",
+        "gras": "ALBO.. scrolluj ten sam feed do wschodu słońca."
+      },
+      "sk": {
+        "texte": "ulož si to na ďalšiu neskorú noc. otvor jednu stránku, klikaj na každý zaujímavý odkaz a uvidíš, kde skončíš.",
+        "gras": "ALEBO.. scrolluj ten istý feed až do východu slnka."
       }
     }
   ]

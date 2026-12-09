@@ -26,11 +26,15 @@ const sujets = vi.hoisted(() => ({
   annulerSujet: vi.fn(async () => undefined),
 }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...sujets }));
+// La section « Twitter » (1019) aussi : aucun tweet.
+const tweets = vi.hoisted(() => ({ lireTweets: vi.fn(async () => []), deciderTweet: vi.fn(async () => undefined) }));
+vi.mock("./tweets", async (orig) => ({ ...(await orig<typeof import("./tweets")>()), ...tweets }));
 const suivi = vi.hoisted(() => ({ lireSuiviImport: vi.fn(async () => ({ suivis: [], journalDisponible: true, lu: Date.now() })) }));
 vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiviImport")>()), ...suivi }));
 // Les comptes modèles des podz (0985) se lisent à part : ici, aucun, sauf dans le test qui les montre.
 const modeles = vi.hoisted(() => ({
   lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn(), lireLabelsCentPodz: vi.fn(async (): Promise<string[]> => []),
+  lancerRelevesModeles: vi.fn(async () => {}),
 }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
 
@@ -669,7 +673,7 @@ describe("page Bible", () => {
     fireEvent.change(within(fenetre).getByLabelText("Podz"), { target: { value: "remakes_kaja" } });
     fireEvent.click(within(fenetre).getByRole("button", { name: "Ajouter" }));
     await waitFor(() => expect(modeles.changerModelePodz).toHaveBeenCalledWith("remakes_kaja", "compte.deux", "ajouter"));
-    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts seront relevés en entier au relevé suivant.");
+    expect(await screen.findByTestId("info")).toHaveTextContent("@compte.deux est un compte modèle de Remakes @kaja.learn (Sophia) : ses posts sont relevés en entier, dans quelques minutes.");
     expect(await screen.findByTestId("modele-compte.deux")).toHaveTextContent("modèle de Remakes @kaja.learn (Sophia)");
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
 
@@ -877,9 +881,9 @@ describe("ajout de comptes", () => {
     expect(screen.getByLabelText("Label à podzer")).toBeDisabled();
     fireEvent.change(screen.getByLabelText("Remarque pour @deux"), { target: { value: "photos à refaire" } });
     fireEvent.click(screen.getAllByRole("button", { name: "UGC" })[0]!);
-    fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
+    fireEvent.click(screen.getByRole("button", { name: "Ajouter 2 comptes" }));
     await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un", "deux"], null, ["atala", "sophia"], {
-      remarques: { un: REMARQUE_UGC, deux: "photos à refaire" },
+      remarques: { un: REMARQUE_UGC, deux: "photos à refaire" }, note: "",
     }));
     expect(api.marquerPodz).not.toHaveBeenCalled();
   });
@@ -892,7 +896,22 @@ describe("ajout de comptes", () => {
     fireEvent.change(screen.getByLabelText("Label"), { target: { value: "k2" } });
     fireEvent.click(screen.getByLabelText("Label à podzer"));
     fireEvent.click(screen.getByRole("button", { name: "Ajouter" }));
-    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], expect.objectContaining({ id: "k2" }), ["sophia"], { remarques: {} }));
+    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], expect.objectContaining({ id: "k2" }), ["sophia"], { remarques: {}, note: "" }));
     await waitFor(() => expect(api.marquerPodz).toHaveBeenCalledWith("k2", true));
+  });
+
+  it("08/12 : compte par compte (le prendre ou pas, son app) et une consigne pour tout l'import", async () => {
+    api.ajouterComptes.mockClear();
+    api.ajouterComptes.mockResolvedValue({ crees: ["un"], deja: [], ids: [] });
+    render(<DialogueAjout ouvert cartes={CARTES} onFermer={() => {}} onFini={() => {}} />);
+    fireEvent.change(screen.getByPlaceholderText(/compte1/), { target: { value: "@un\n@deux\n@trois" } });
+    fireEvent.click(screen.getByRole("button", { name: "Sophia" }));
+    fireEvent.click(screen.getByLabelText("Prendre @deux"));
+    fireEvent.change(screen.getByLabelText("App de @trois"), { target: { value: "atala" } });
+    fireEvent.change(screen.getByLabelText("Consigne de l'import"), { target: { value: "placer l'app comme une aide" } });
+    fireEvent.click(screen.getByRole("button", { name: "Ajouter 2 comptes" }));
+    await waitFor(() => expect(api.ajouterComptes).toHaveBeenCalledTimes(2));
+    expect(api.ajouterComptes).toHaveBeenCalledWith(["un"], null, ["sophia"], { remarques: {}, note: "placer l'app comme une aide" });
+    expect(api.ajouterComptes).toHaveBeenCalledWith(["trois"], null, ["atala"], { remarques: {}, note: "placer l'app comme une aide" });
   });
 });

@@ -1,0 +1,730 @@
+{
+ "id": "tg-074",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 ways to make a boring week feel lighter with adhd",
+  "bg": "5 начина да облекчиш скучната седмица с адхд",
+  "cs": "5 způsobů, jak zlehčit nudný týden s adhd",
+  "de": "5 wege, eine langweilige woche mit adhs leichter zu machen",
+  "el": "5 τρόποι να κάνεις μια βαρετή εβδομάδα πιο ελαφριά με ΔΕΠΥ",
+  "es-419": "5 formas de aligerar una semana aburrida con tdah",
+  "fr": "5 façons d'alléger une semaine ennuyeuse quand on a un tdah",
+  "hu": "5 módszer, hogy könnyebb legyen az unalmas hét adhd-val",
+  "it": "5 modi per alleggerire una settimana noiosa con l'adhd",
+  "lv": "5 veidi, kā padarīt garlaicīgu nedēļu vieglāku ar adhd",
+  "pt-BR": "5 jeitos de deixar uma semana chata mais leve com tdah",
+  "ro": "5 moduri să ușurezi o săptămână plictisitoare cu adhd",
+  "sr": "5 načina da dosadna nedelja bude lakša sa adhd",
+  "tr": "dehb ile sıkıcı bir haftayı hafifletmenin 5 yolu"
+ },
+ "legendes": {
+  "en": "#adhd #routine #brain #selfcare #weeklyreset",
+  "bg": "#адхд #рутина #мозък #грижазасебе #седмиченрестарт",
+  "cs": "#adhd #rutina #mozek #peceosebe #tydennireset",
+  "de": "#adhs #routine #gehirn #selbstfürsorge #wochenreset",
+  "el": "#δεπυ #ρουτίνα #εγκέφαλος #αυτοφροντίδα #εβδομάδα",
+  "es-419": "#tdah #rutina #cerebro #autocuidado #resetsemanal",
+  "fr": "#tdah #routine #cerveau #soindesoi #bilansemaine",
+  "hu": "#adhd #rutin #agy #önápolás #hetireset",
+  "it": "#adhd #routine #cervello #curadise #resetsettimanale",
+  "lv": "#adhd #rutīna #smadzenes #pašaprūpe #nedēļasreset",
+  "pt-BR": "#tdah #rotina #cerebro #autocuidado #resetsemanal",
+  "ro": "#adhd #rutina #creier #grijadesine #resetsaptamanal",
+  "sr": "#adhd #rutina #mozak #samopomoc #nedeljnireset",
+  "tr": "#dehb #rutin #beyin #kendinebakım #haftalıkreset"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 ways to make a boring week feel lighter with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-074). Slide Calyra (« cook one new thing », repas e42ebddc, sans logo ni « pro tip »), slide Artura sur un intérieur de la banque (0c34c758), cta Artura B. Les autres : Seedream et images existantes. · 09/12 : refusé au guichet (remakes_a_faire : 44 posts prouvés du compte modèle à refaire, alors que npm run boite n'affiche aucune liste ; remakes null) ; prêt dans les 14 langues, à livrer quand le guichet le permet.",
+ "banque": {
+  "images/banque/repas-074.jpg": "e42ebddc-ed84-42c1-9010-9acca6c729ab",
+  "images/banque/a-interieur-lampe.jpg": "0c34c758-791a-4bd4-95df-7f0f5ec40be2"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-074.jpg",
+   "en": {
+    "titre": "5 ways to make a boring week\nfeel lighter with adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 начина да облекчиш\nскучната седмица с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 způsobů, jak zlehčit nudný\ntýden s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 wege, eine langweilige woche\nmit adhs leichter zu machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 τρόποι να κάνεις μια βαρετή\nεβδομάδα πιο ελαφριά με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 formas de aligerar una\nsemana aburrida con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 façons d'alléger une semaine\nennuyeuse quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 módszer, hogy könnyebb\nlegyen az unalmas hét adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 modi per alleggerire una\nsettimana noiosa con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 veidi, kā padarīt garlaicīgu\nnedēļu vieglāku ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos de deixar uma semana\nchata mais leve com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 moduri să ușurezi o\nsăptămână plictisitoare",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 načina da dosadna nedelja\nbude lakša sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile sıkıcı bir haftayı\nhafifletmenin 5 yolu",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ligne-bus.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "take a different route",
+    "accroche": "_new_ streets, _new_ thoughts",
+    "colonne": [
+     "one small change to your route breaks the autopilot, and your brain pays attention again for the whole way"
+    ],
+    "chute": "get off one stop early on wednesday"
+   },
+   "bg": {
+    "nom": "тръгни по друг маршрут",
+    "accroche": "_нови_ улици, _нови_ мисли",
+    "colonne": [
+     "една малка промяна в маршрута чупи автопилота и мозъкът ти отново обръща внимание през целия път"
+    ],
+    "chute": "слез една спирка по-рано в сряда"
+   },
+   "cs": {
+    "nom": "jdi jinou cestou",
+    "accroche": "_nové_ ulice, _nové_ myšlenky",
+    "colonne": [
+     "malá změna trasy rozbije autopilota a mozek zase celou cestu dává pozor"
+    ],
+    "chute": "ve středu vystup o zastávku dřív"
+   },
+   "de": {
+    "nom": "nimm einen anderen weg",
+    "accroche": "_neue_ straßen, _neue_ gedanken",
+    "colonne": [
+     "eine kleine änderung der route bricht den autopiloten, und dein gehirn passt wieder den ganzen weg auf"
+    ],
+    "chute": "steig am mittwoch eine haltestelle früher aus"
+   },
+   "el": {
+    "nom": "πάρε άλλη διαδρομή",
+    "accroche": "_νέοι_ δρόμοι, _νέες_ σκέψεις",
+    "colonne": [
+     "μια μικρή αλλαγή στη διαδρομή σπάει τον αυτόματο πιλότο, και ο εγκέφαλος προσέχει ξανά σε όλο το δρόμο"
+    ],
+    "chute": "κατέβα μια στάση νωρίτερα την τετάρτη"
+   },
+   "es-419": {
+    "nom": "toma otra ruta",
+    "accroche": "_calles_ nuevas, _ideas_ nuevas",
+    "colonne": [
+     "un pequeño cambio de ruta rompe el piloto automático, y tu cerebro vuelve a prestar atención todo el camino"
+    ],
+    "chute": "bájate una parada antes el miércoles"
+   },
+   "fr": {
+    "nom": "prends un autre chemin",
+    "accroche": "de _nouvelles_ rues, de _nouvelles_ pensées",
+    "colonne": [
+     "un petit changement de trajet brise le pilote automatique, et ton cerveau refait attention tout le long"
+    ],
+    "chute": "descends un arrêt plus tôt mercredi"
+   },
+   "hu": {
+    "nom": "válassz másik útvonalat",
+    "accroche": "_új_ utcák, _új_ gondolatok",
+    "colonne": [
+     "egy apró változtatás az útvonaladon megtöri az automata üzemmódot, és az agyad az egész út alatt újra figyel"
+    ],
+    "chute": "szerdán szállj le egy megállóval korábban"
+   },
+   "it": {
+    "nom": "cambia strada",
+    "accroche": "_nuove_ strade, _nuovi_ pensieri",
+    "colonne": [
+     "un piccolo cambio di percorso spezza il pilota automatico, e il cervello torna a fare attenzione per tutto il tragitto"
+    ],
+    "chute": "scendi una fermata prima mercoledì"
+   },
+   "lv": {
+    "nom": "izej citu ceļu",
+    "accroche": "_jaunas_ ielas, _jaunas_ domas",
+    "colonne": [
+     "neliela ceļa maiņa pārtrauc autopilotu, un smadzenes atkal pievērš uzmanību visu ceļu"
+    ],
+    "chute": "trešdien izkāp vienu pieturu agrāk"
+   },
+   "pt-BR": {
+    "nom": "faça outro caminho",
+    "accroche": "ruas _novas_, pensamentos _novos_",
+    "colonne": [
+     "uma pequena mudança de rota quebra o piloto automático, e o cérebro volta a prestar atenção o caminho todo"
+    ],
+    "chute": "na quarta, desça um ponto antes"
+   },
+   "ro": {
+    "nom": "alege alt drum",
+    "accroche": "străzi _noi_, gânduri _noi_",
+    "colonne": [
+     "o mică schimbare a traseului rupe pilotul automat, iar creierul tău e din nou atent tot drumul"
+    ],
+    "chute": "coboară miercuri o stație mai devreme"
+   },
+   "sr": {
+    "nom": "idi drugom rutom",
+    "accroche": "_nove_ ulice, _nove_ misli",
+    "colonne": [
+     "mala promena rute prekida autopilot, i mozak ponovo obraća pažnju celim putem"
+    ],
+    "chute": "u sredu siđi jednu stanicu ranije"
+   },
+   "tr": {
+    "nom": "farklı bir yoldan git",
+    "accroche": "_yeni_ sokaklar, _yeni_ düşünceler",
+    "colonne": [
+     "yolunda küçük bir değişiklik otomatik pilotu bozar ve beynin tüm yol boyunca yeniden dikkat verir"
+    ],
+    "chute": "çarşamba bir durak erken in"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-074.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cook one new thing",
+    "accroche": "a _midweek_ recipe",
+    "colonne": [
+     "trying a new dish halfway through the week gives you something to look forward to, and you learn what's in it",
+     "i snap the finished plate with the calyra app and look at the protein and carbs"
+    ],
+    "chute": "a crispy chicken salad is ready in twenty minutes"
+   },
+   "bg": {
+    "nom": "сготви нещо ново",
+    "accroche": "рецепта за _средата_ на седмицата",
+    "colonne": [
+     "ново ястие по средата на седмицата ти дава нещо, което да очакваш с нетърпение, и научаваш какво има в него",
+     "снимам готовата чиния с приложението calyra и гледам протеина и въглехидратите"
+    ],
+    "chute": "хрупкава салата с пилешко е готова за двайсет минути"
+   },
+   "cs": {
+    "nom": "uvař něco nového",
+    "accroche": "_středeční_ recept",
+    "colonne": [
+     "zkusit uprostřed týdne nové jídlo ti dá něco, na co se těšit, a zjistíš, co v něm je",
+     "hotový talíř vyfotím v aplikaci calyra a podívám se na bílkoviny a sacharidy"
+    ],
+    "chute": "křupavý kuřecí salát je hotový za dvacet minut"
+   },
+   "de": {
+    "nom": "koch etwas neues",
+    "accroche": "ein _mittwochs_-rezept",
+    "colonne": [
+     "ein neues gericht mitten in der woche gibt dir etwas, worauf du dich freuen kannst, und du lernst, was drin ist",
+     "ich fotografiere den fertigen teller mit der calyra-app und schaue auf protein und kohlenhydrate"
+    ],
+    "chute": "ein knuspriger hähnchensalat ist in zwanzig minuten fertig"
+   },
+   "el": {
+    "nom": "μαγείρεψε κάτι καινούργιο",
+    "accroche": "μια συνταγή _μέσα_ στην _εβδομάδα_",
+    "colonne": [
+     "το να δοκιμάσεις ένα καινούργιο πιάτο στα μισά της εβδομάδας σου δίνει κάτι να περιμένεις, και μαθαίνεις τι έχει μέσα",
+     "φωτογραφίζω το έτοιμο πιάτο με την εφαρμογή calyra και κοιτάζω την πρωτεΐνη και τους υδατάνθρακες"
+    ],
+    "chute": "μια τραγανή σαλάτα με κοτόπουλο είναι έτοιμη σε είκοσι λεπτά"
+   },
+   "es-419": {
+    "nom": "cocina algo nuevo",
+    "accroche": "una receta _de mitad_ de _semana_",
+    "colonne": [
+     "probar un plato nuevo a mitad de semana te da algo que esperar, y aprendes qué lleva",
+     "le tomo foto al plato terminado con la app calyra y miro la proteína y los carbohidratos"
+    ],
+    "chute": "una ensalada de pollo crujiente está lista en veinte minutos"
+   },
+   "fr": {
+    "nom": "cuisine un truc nouveau",
+    "accroche": "une recette _de milieu_ de _semaine_",
+    "colonne": [
+     "tester un nouveau plat en milieu de semaine donne quelque chose à attendre, et tu apprends ce qu'il contient",
+     "je prends l'assiette finie en photo avec l'appli calyra et je regarde les protéines et les glucides"
+    ],
+    "chute": "une salade de poulet croustillant est prête en vingt minutes"
+   },
+   "hu": {
+    "nom": "főzz valami újat",
+    "accroche": "egy _hét közepi_ recept",
+    "colonne": [
+     "ha a hét felénél új ételt próbálsz, lesz minek örülnöd, és megtudod, mi van benne",
+     "az elkészült tányért lefotózom a calyra alkalmazással, és megnézem a fehérjét és a szénhidrátot"
+    ],
+    "chute": "egy ropogós csirkesaláta húsz perc alatt kész"
+   },
+   "it": {
+    "nom": "cucina qualcosa di nuovo",
+    "accroche": "una ricetta _di metà_ _settimana_",
+    "colonne": [
+     "provare un piatto nuovo a metà settimana ti dà qualcosa da aspettare, e scopri cosa c'è dentro",
+     "fotografo il piatto finito con l'app calyra e guardo proteine e carboidrati"
+    ],
+    "chute": "un'insalata di pollo croccante è pronta in venti minuti"
+   },
+   "lv": {
+    "nom": "pagatavo ko jaunu",
+    "accroche": "_nedēļas vidus_ recepte",
+    "colonne": [
+     "nedēļas vidū izmēģināt jaunu ēdienu dod ko gaidīt, un tu uzzini, kas tajā ir",
+     "es nofotografēju gatavo šķīvi ar lietotni calyra un paskatos uz olbaltumvielām un ogļhidrātiem"
+    ],
+    "chute": "kraukšķīgu vistas salātu pagatavo divdesmit minūtēs"
+   },
+   "pt-BR": {
+    "nom": "cozinhe algo novo",
+    "accroche": "uma receita de _meio de semana_",
+    "colonne": [
+     "experimentar um prato novo no meio da semana dá algo pelo que esperar, e você aprende o que tem nele",
+     "eu fotografo o prato pronto com o app calyra e olho a proteína e os carboidratos"
+    ],
+    "chute": "uma salada de frango crocante fica pronta em vinte minutos"
+   },
+   "ro": {
+    "nom": "gătește ceva nou",
+    "accroche": "o rețetă de _mijlocul_ săptămânii",
+    "colonne": [
+     "un fel nou de mâncare la mijlocul săptămânii îți dă ceva la care să te aștepți, și afli ce e în el",
+     "îmi fotografiez farfuria gata cu aplicația calyra și mă uit la proteine și carbohidrați"
+    ],
+    "chute": "o salată cu pui crocant e gata în douăzeci de minute"
+   },
+   "sr": {
+    "nom": "skuvaj nešto novo",
+    "accroche": "_recept_ usred _nedelje_",
+    "colonne": [
+     "kad usred nedelje probaš novo jelo, imaš čemu da se raduješ i naučiš šta je u njemu",
+     "gotov tanjir slikam aplikacijom calyra i gledam proteine i ugljene hidrate"
+    ],
+    "chute": "hrskava salata sa piletinom je gotova za dvadeset minuta"
+   },
+   "tr": {
+    "nom": "yeni bir şey pişir",
+    "accroche": "_hafta ortası_ tarifi",
+    "colonne": [
+     "haftanın ortasında yeni bir yemek denemek sana bekleyecek bir şey verir ve içinde ne olduğunu öğrenirsin",
+     "bitmiş tabağı calyra uygulamasıyla çekip protein ve karbonhidrata bakıyorum"
+    ],
+    "chute": "çıtır tavuk salatası yirmi dakikada hazır"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-duo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a midweek coffee date",
+    "accroche": "a plan on _wednesday_ changes _everything_",
+    "colonne": [
+     "a plan in the middle of the week stops the days from blurring, and seeing someone resets your mood"
+    ],
+    "chute": "fifteen minutes, one friend, one coffee"
+   },
+   "bg": {
+    "nom": "кафе в средата на седмицата",
+    "accroche": "планът в _сряда_ променя _всичко_",
+    "colonne": [
+     "план по средата на седмицата не позволява на дните да се сливат, а срещата с някого освежава настроението ти"
+    ],
+    "chute": "петнайсет минути, един приятел, едно кафе"
+   },
+   "cs": {
+    "nom": "středeční káva s kamarádem",
+    "accroche": "plán ve _středu_ změní _všechno_",
+    "colonne": [
+     "plán uprostřed týdne zabrání tomu, aby se dny slévaly, a setkání s někým ti vrátí náladu"
+    ],
+    "chute": "patnáct minut, jeden kamarád, jedna káva"
+   },
+   "de": {
+    "nom": "ein kaffee mitten in der woche",
+    "accroche": "ein plan am _mittwoch_ ändert _alles_",
+    "colonne": [
+     "ein plan mitten in der woche verhindert, dass die tage verschwimmen, und jemanden zu sehen setzt deine stimmung zurück"
+    ],
+    "chute": "fünfzehn minuten, ein freund, ein kaffee"
+   },
+   "el": {
+    "nom": "καφές στα μισά της εβδομάδας",
+    "accroche": "ένα πλάνο την _τετάρτη_ αλλάζει _τα πάντα_",
+    "colonne": [
+     "ένα πλάνο στα μισά της εβδομάδας εμποδίζει τις μέρες να θολώνουν, και το να δεις κάποιον ξαναφτιάχνει τη διάθεσή σου"
+    ],
+    "chute": "δεκαπέντε λεπτά, ένας φίλος, ένας καφές"
+   },
+   "es-419": {
+    "nom": "un café a mitad de semana",
+    "accroche": "un plan el _miércoles_ cambia _todo_",
+    "colonne": [
+     "un plan a mitad de semana evita que los días se mezclen, y ver a alguien reinicia tu ánimo"
+    ],
+    "chute": "quince minutos, un amigo, un café"
+   },
+   "fr": {
+    "nom": "un café en milieu de semaine",
+    "accroche": "un plan un _mercredi_ change _tout_",
+    "colonne": [
+     "un rendez-vous au milieu de la semaine empêche les jours de se mélanger, et voir quelqu'un remet ton humeur à zéro"
+    ],
+    "chute": "quinze minutes, un ami, un café"
+   },
+   "hu": {
+    "nom": "hét közepi kávézás",
+    "accroche": "egy _szerdai_ terv _mindent_ megváltoztat",
+    "colonne": [
+     "a hét közepén egy terv megakadályozza, hogy összemosódjanak a napok, és ha látsz valakit, az újraindítja a kedved"
+    ],
+    "chute": "tizenöt perc, egy barát, egy kávé"
+   },
+   "it": {
+    "nom": "un caffè a metà settimana",
+    "accroche": "un impegno di _mercoledì_ cambia _tutto_",
+    "colonne": [
+     "un appuntamento a metà settimana evita che i giorni si confondano, e vedere qualcuno rimette a posto l'umore"
+    ],
+    "chute": "quindici minuti, un amico, un caffè"
+   },
+   "lv": {
+    "nom": "kafija trešdienas vidū",
+    "accroche": "plāns _trešdienā_ maina _visu_",
+    "colonne": [
+     "plāns nedēļas vidū neļauj dienām saplūst, un tikšanās ar kādu atjauno garastāvokli"
+    ],
+    "chute": "piecpadsmit minūtes, viens draugs, viena kafija"
+   },
+   "pt-BR": {
+    "nom": "um café no meio da semana",
+    "accroche": "um plano na _quarta_ muda _tudo_",
+    "colonne": [
+     "um plano no meio da semana impede que os dias se misturem, e ver alguém reinicia o seu humor"
+    ],
+    "chute": "quinze minutos, um amigo, um café"
+   },
+   "ro": {
+    "nom": "o cafea la mijlocul săptămânii",
+    "accroche": "un plan de _miercuri_ schimbă _totul_",
+    "colonne": [
+     "un plan la mijlocul săptămânii oprește zilele să se estompeze, iar să vezi pe cineva îți resetează dispoziția"
+    ],
+    "chute": "cincisprezece minute, un prieten, o cafea"
+   },
+   "sr": {
+    "nom": "kafa usred nedelje",
+    "accroche": "plan u _sredu_ menja _sve_",
+    "colonne": [
+     "plan usred nedelje sprečava da se dani slivaju, a viđenje nekoga resetuje raspoloženje"
+    ],
+    "chute": "petnaest minuta, jedan prijatelj, jedna kafa"
+   },
+   "tr": {
+    "nom": "hafta ortası kahve randevusu",
+    "accroche": "_çarşamba_ günü bir plan _her şeyi_ değiştirir",
+    "colonne": [
+     "haftanın ortasındaki bir plan günlerin birbirine karışmasını önler ve birini görmek ruh halini sıfırlar"
+    ],
+    "chute": "on beş dakika, bir arkadaş, bir kahve"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-interieur-lampe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a dark painting by lamp light",
+    "accroche": "a _quiet_ corner in _a loud week_",
+    "colonne": [
+     "a dark, calm interior painting is a small pause in a busy week, and looking at it slows your breathing down",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "two minutes with one painting at lunch"
+   },
+   "bg": {
+    "nom": "тъмна картина на лампа",
+    "accroche": "един _тих_ ъгъл в _шумна седмица_",
+    "colonne": [
+     "тъмна, спокойна картина на интериор е малка пауза в натоварената седмица и гледането ѝ забавя дишането ти",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "две минути с една картина по обяд"
+   },
+   "cs": {
+    "nom": "tmavý obraz při lampě",
+    "accroche": "_tiché_ místo v hlučném týdnu",
+    "colonne": [
+     "tmavý klidný obraz interiéru je malá pauza v rušném týdnu a pohled na něj zpomalí dech",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "dvě minuty s jedním obrazem v poledne"
+   },
+   "de": {
+    "nom": "ein dunkles bild, lampenlicht",
+    "accroche": "eine _stille_ ecke in einer _lauten woche_",
+    "colonne": [
+     "ein dunkles, ruhiges interieurgemälde ist eine kleine pause in einer vollen woche, und beim betrachten wird dein atem langsamer",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "zwei minuten mit einem gemälde in der mittagspause"
+   },
+   "el": {
+    "nom": "σκοτεινός πίνακας με λάμπα",
+    "accroche": "μια _ήσυχη_ γωνιά σε μια _θορυβώδη_ εβδομάδα",
+    "colonne": [
+     "ένα σκοτεινό ήρεμο εσωτερικό είναι μια μικρή παύση σε μια γεμάτη εβδομάδα, και το να το κοιτάς επιβραδύνει την αναπνοή σου",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "δύο λεπτά με έναν πίνακα το μεσημέρι"
+   },
+   "es-419": {
+    "nom": "pintura oscura con lámpara",
+    "accroche": "un rincón _tranquilo_ en una semana _ruidosa_",
+    "colonne": [
+     "un interior oscuro y calmado es una pequeña pausa en una semana agitada, y mirarlo hace más lenta tu respiración",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "dos minutos con una pintura a la hora de almuerzo"
+   },
+   "fr": {
+    "nom": "un tableau sombre à la lampe",
+    "accroche": "un coin _calme_ dans une semaine _bruyante_",
+    "colonne": [
+     "un intérieur sombre et calme est une petite pause dans une semaine chargée, et le regarder ralentit ta respiration",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "deux minutes avec un tableau à midi"
+   },
+   "hu": {
+    "nom": "sötét festmény lámpafényben",
+    "accroche": "egy _csendes_ sarok egy _zajos_ hétben",
+    "colonne": [
+     "egy sötét, nyugodt belső tér festménye apró szünet egy zsúfolt héten, és ha nézed, lelassul a lélegzeted",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "két perc egy festménnyel ebédidőben"
+   },
+   "it": {
+    "nom": "un quadro scuro e una lampada",
+    "accroche": "un angolo _tranquillo_ in una settimana _rumorosa_",
+    "colonne": [
+     "un interno scuro e calmo è una piccola pausa in una settimana piena, e guardarlo rallenta il respiro",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "due minuti con un dipinto a pranzo"
+   },
+   "lv": {
+    "nom": "tumša glezna lampas gaismā",
+    "accroche": "_kluss_ stūrītis skaļā nedēļā",
+    "colonne": [
+     "tumša, mierīga interjera glezna ir neliela pauze saspringtā nedēļā, un skatīšanās uz to palēnina elpu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "divas minūtes ar vienu gleznu pusdienlaikā"
+   },
+   "pt-BR": {
+    "nom": "uma pintura à luz de lâmpada",
+    "accroche": "um canto _quieto_ numa semana _barulhenta_",
+    "colonne": [
+     "uma pintura escura e calma de interior é uma pequena pausa numa semana cheia, e olhar para ela desacelera sua respiração",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "dois minutos com uma pintura no almoço"
+   },
+   "ro": {
+    "nom": "un tablou la lumina lămpii",
+    "accroche": "un colț _liniștit_ într-o _săptămână zgomotoasă_",
+    "colonne": [
+     "un tablou întunecat și calm cu interior e o mică pauză într-o săptămână aglomerată, iar privitul lui îți încetinește respirația",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "două minute cu un tablou la prânz"
+   },
+   "sr": {
+    "nom": "tamna slika uz svetlo lampe",
+    "accroche": "_tih_ kutak u _bučnoj_ nedelji",
+    "colonne": [
+     "tamna, mirna slika enterijera je mala pauza u užurbanoj nedelji, a gledanje usporava disanje",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "dva minuta sa jednom slikom za ručkom"
+   },
+   "tr": {
+    "nom": "lamba ışığında koyu bir tablo",
+    "accroche": "gürültülü bir haftada _sessiz_ bir köşe",
+    "colonne": [
+     "koyu ve sakin bir iç mekan tablosu yoğun bir haftada küçük bir moladır ve ona bakmak nefesini yavaşlatır",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "öğle arasında bir tabloyla iki dakika"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marchenuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one new place a week",
+    "accroche": "a _night market_ for the _curious_",
+    "colonne": [
+     "a place you've never been is new input for a bored brain, and it makes the week feel longer in a good way"
+    ],
+    "chute": "pick one spot on friday and go"
+   },
+   "bg": {
+    "nom": "ново място всяка седмица",
+    "accroche": "един _нощен пазар_ за _любопитните_",
+    "colonne": [
+     "място, което още не познаваш, е нова храна за отегчения мозък и кара седмицата да се усеща по-дълга в добрия смисъл"
+    ],
+    "chute": "избери едно място в петък и иди"
+   },
+   "cs": {
+    "nom": "každý týden nové místo",
+    "accroche": "_noční trh_ pro zvídavé",
+    "colonne": [
+     "místo, kde jsi nikdy nebyl, je nový vstup pro znuděný mozek a týden se v dobrém zdá delší"
+    ],
+    "chute": "v pátek vyber místo a jdi"
+   },
+   "de": {
+    "nom": "jede woche ein neuer ort",
+    "accroche": "ein _nachtmarkt_ für die _neugierigen_",
+    "colonne": [
+     "ein ort, an dem du noch nie warst, ist neuer input für ein gelangweiltes gehirn und lässt die woche im guten sinn länger wirken"
+    ],
+    "chute": "such dir am freitag einen ort aus und geh hin"
+   },
+   "el": {
+    "nom": "ένα νέο μέρος κάθε εβδομάδα",
+    "accroche": "μια _νυχτερινή αγορά_ για τους _περίεργους_",
+    "colonne": [
+     "ένα μέρος που δεν έχεις πάει ποτέ είναι νέο ερέθισμα για έναν εγκέφαλο που βαριέται, και η εβδομάδα φαίνεται πιο μεγάλη με καλό τρόπο"
+    ],
+    "chute": "διάλεξε ένα μέρος την παρασκευή και πήγαινε"
+   },
+   "es-419": {
+    "nom": "un lugar nuevo cada semana",
+    "accroche": "un _mercado nocturno_ para los _curiosos_",
+    "colonne": [
+     "un lugar donde nunca has estado es algo nuevo para un cerebro aburrido, y la semana se siente más larga, pero para bien"
+    ],
+    "chute": "elige un sitio el viernes y ve"
+   },
+   "fr": {
+    "nom": "un nouveau lieu par semaine",
+    "accroche": "un _marché de nuit_ pour les _curieux_",
+    "colonne": [
+     "un endroit où tu n'es jamais allé est une nouveauté pour un cerveau qui s'ennuie, et la semaine paraît plus longue dans le bon sens"
+    ],
+    "chute": "choisis un endroit vendredi et vas-y"
+   },
+   "hu": {
+    "nom": "minden héten egy új hely",
+    "accroche": "egy _éjszakai piac_ a _kíváncsiaknak_",
+    "colonne": [
+     "egy hely, ahol még nem jártál, új inger az unatkozó agynak, és a hét jó értelemben hosszabbnak tűnik"
+    ],
+    "chute": "péntekre válassz egy helyet, és menj el"
+   },
+   "it": {
+    "nom": "un posto nuovo a settimana",
+    "accroche": "un _mercato notturno_ per i _curiosi_",
+    "colonne": [
+     "un posto dove non sei mai stato è un nuovo stimolo per un cervello annoiato, e la settimana sembra più lunga nel modo giusto"
+    ],
+    "chute": "scegli un posto venerdì e vai"
+   },
+   "lv": {
+    "nom": "katru nedēļu jauna vieta",
+    "accroche": "_nakts tirgus_ zinātkārajiem",
+    "colonne": [
+     "vieta, kur neesi bijis, ir jauna ievade garlaikotām smadzenēm, un nedēļa šķiet garāka labā nozīmē"
+    ],
+    "chute": "piektdien izvēlies vietu un dodies"
+   },
+   "pt-BR": {
+    "nom": "um lugar novo por semana",
+    "accroche": "uma _feira noturna_ para os _curiosos_",
+    "colonne": [
+     "um lugar onde você nunca esteve é estímulo novo para um cérebro entediado, e a semana parece mais longa no bom sentido"
+    ],
+    "chute": "escolha um lugar na sexta e vá"
+   },
+   "ro": {
+    "nom": "un loc nou pe săptămână",
+    "accroche": "o _piață de noapte_ pentru _curioși_",
+    "colonne": [
+     "un loc unde nu ai mai fost e informație nouă pentru un creier plictisit și face săptămâna să pară mai lungă, în sens bun"
+    ],
+    "chute": "alege vineri un loc și du-te"
+   },
+   "sr": {
+    "nom": "jedno novo mesto nedeljno",
+    "accroche": "_noćna pijaca_ za _radoznale_",
+    "colonne": [
+     "mesto na kom nikad nisi bio je nov podsticaj za dosadan mozak, a nedelja deluje duže na dobar način"
+    ],
+    "chute": "izaberi jedno mesto u petak i idi"
+   },
+   "tr": {
+    "nom": "haftada bir yeni yer",
+    "accroche": "meraklılar için bir _gece pazarı_",
+    "colonne": [
+     "hiç gitmediğin bir yer sıkılmış beyin için yeni girdidir ve haftayı iyi anlamda uzun hissettirir"
+    ],
+    "chute": "cuma günü bir yer seç ve git"
+   }
+  }
+ ]
+}

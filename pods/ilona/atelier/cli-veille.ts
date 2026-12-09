@@ -14,7 +14,8 @@
 // (sortie/veille/<date>/…) à LIRE avec Read : c'est là qu'est l'accroche.
 // Podz 60 : @ilona.pdt (espagnol, 6,2 k abonnés au 08/12, 118 diaporamas sur 120 posts) est un compte
 // UGC d'une appli de skincare (Adermio) : la plupart de ses posts sont des avant/après d'acné en gros plan
-// de visage (jamais repris) ; ses listes d'habitudes glow-up (2,6 M le 02/10) sont le format du podz. Chaque
+// de visage (jamais repris) ; ses listes d'habitudes glow-up (2,6 M le 02/10) sont le format du podz. Le réseau
+// des sessions bloque le CDN de TikTok : Apify garde les slides (`shouldDownloadSlideshowImages`). Chaque
 // slide est gardée en taille réelle dans donnees/cache/tt_<id du post>_<n>.jpg : c'est là qu'on la mesure.
 // Liste enfin les posts qui valent PREUVE (≥ 30 k vues, publiés il y a
 // 30 jours au plus), prêts à coller dans playbook.json.
@@ -80,7 +81,7 @@ type Run = { id: string; status: string; defaultDatasetId: string; usageTotalUsd
 let run = (
   await appel<{ data: Run }>(`${API}/acts/clockworks~tiktok-scraper/runs`, {
     ...entree,
-    shouldDownloadSlideshowImages: false,
+    shouldDownloadSlideshowImages: true,
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
     proxyCountryCode: "None",

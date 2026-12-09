@@ -23,8 +23,6 @@ Sur les passages publiés avant le 29/11 (les vues finales sont acquises), selon
 
 La règle retenue, **chaud = 5 000 vues avant 12 h, ou 10 000 vues entre 12 et 24 h** : 1 041 passages, dont 57 % finissent à 25 k et 87 % à 10 k ou plus ; elle repère 79 % des passages qui finiront à 25 k. Pour comparaison, 4,5 % des passages finissent à 25 k.
 
-Après 24 h, les vues ne bougent presque plus : un passage à 5 000 vues ou plus au relevé de 48 à 72 h finit en médiane à 1,00 fois ce chiffre. Entre 12 et 24 h, × 1,53 en médiane (× 1,26 au premier quart) ; avant 12 h, × 2,39 (× 1,60).
-
 **Volume.** Sur les 21 derniers jours : 292 contenus chauds en texte + banque (14 par jour) et 53 en images finies, les livrés (2 à 3 par jour).
 
 **Ce que vaut une langue neuve.** Les posts d'un contenu chaud dans une langue où il n'avait jamais été publié, dans les 7 jours :
@@ -35,6 +33,17 @@ Après 24 h, les vues ne bougent presque plus : un passage à 5 000 vues ou plus
 | Texte + banque, langue déjà servie | 292 | 161 | 5,1 % | 11,3 % | 2 506 |
 | Livré, langue neuve | 89 | 25 | 5,6 % | 13,5 % | 1 129 |
 | Livré, langue déjà servie | 29 | 6 | 0 % | 0 % | 694 |
+
+**Le compte qui a fait le post ne change rien.** Un chaud sur dix est sur un compte dont la médiane dépasse 36 400 vues : rapporté à cette médiane, il paraît moyen. Pourtant ses posts en langue neuve font aussi bien :
+
+| Vues du post chaud ÷ médiane de son compte | Contenus | Posts en langue neuve | Finissent à 25 k | Finissent à 10 k |
+|---|---|---|---|---|
+| moins de 1 | 32 | 82 | 11,0 % | 28,0 % |
+| 1 à 2 | 47 | 157 | 14,0 % | 19,1 % |
+| 2 à 5 | 132 | 539 | 10,0 % | 17,8 % |
+| 5 ou plus | 292 | 2 299 | 16,8 % | 28,4 % |
+
+Le seuil en vues fait donc tout le travail. Diviser par la médiane du compte pénaliserait un chaud sur cinq (218 sur 1 041 sous 2), et en ferait même baisser la valeur d'un sur dix (100 sous 1).
 
 Langue par langue, en texte + banque, la langue neuve fait 2,5 à 6 fois le taux de 25 k de la langue (sauf le japonais et le russe, à peine au-dessus) : néerlandais 38,5 % (11,5 % en moyenne dans la langue), arabe 35 % (13 %), serbe 34 % (11 %), polonais 27 % (6 %), hongrois 26,5 % (9 %), finnois 26 % (8 %) ; en bas, slovaque 4,3 % (0,7 %), slovène 3,4 % (0,7 %), estonien 1,5 % (0,5 %). Un deuxième post dans une langue déjà servie ne rapporte presque rien. Les livrés sont un petit échantillon, plus faible : à mesurer avant d'y investir (voir l'ordre en 4).
 
@@ -67,12 +76,12 @@ Nouvelle table `bleo_chauds` : `passage_id` (clé), `contenu_id`, `detecte_le`, 
 
 Dans `bleo_nuit`, avant le calcul des formes (A5) :
 
-1. **Repérage.** Pour chaque passage publié, hors rappel, pas encore mûr, dont les vues ont été relevées depuis 12 h ou moins : âge = `stats_maj_at` − `publie_at`. Chaud si âge < 12 h et vues ≥ 5 000, ou 12 h ≤ âge < 24 h et vues ≥ 10 000. Un passage repéré reste dans la table ; son r provisoire est recalculé chaque nuit jusqu'à sa maturité.
-2. **r provisoire** = min(vues × m(âge) ÷ médiane du compte, 20), avec m = 2 avant 12 h, 1,4 de 12 à 24 h, 1 ensuite. Multiplicateurs prudents : entre le premier quart et la médiane mesurés (1). Compte sans médiane : la médiane des comptes du label dans la langue, sinon du label.
+1. **Repérage.** Pour chaque passage publié, hors rappel, pas encore mûr, dont les vues ont été relevées depuis 12 h ou moins : âge = `stats_maj_at` − `publie_at`. Chaud si âge < 12 h et vues ≥ 5 000, ou 12 h ≤ âge < 24 h et vues ≥ 10 000. Un passage repéré reste dans la table, avec son r provisoire, jusqu'à sa maturité.
+2. **r provisoire** = 6 pour tout passage chaud (`flux_tendu.r_chaud`), quel que soit son compte : c'est le r médian qu'ont fini par avoir les passages chauds une fois mûrs (5,9). Pas de division par la médiane du compte, qui ne prédit rien ici (1).
 3. **Forme (A5).** Le r provisoire d'un passage chaud compte comme un r tant que le passage n'est pas mûr ; à maturité, son vrai r le remplace. Les passages qui ne sont pas chauds ne comptent toujours qu'à maturité.
 4. **État et verdict.** Le contenu d'un passage chaud passe `juge` (comme la sortie à 10 000 vues de la file à juger, A4) et compte comme `gagnant` au tirage (facteur 1 au lieu de `facteur_non_gagnant` 0,35) jusqu'au verdict de sa famille. Il compte aussi parmi les contenus « 10 k » pour la fatigue (`fatigue_post_10k`).
 
-Exemple : un post à 6 000 vues à 8 h, sur un compte de médiane 1 500. r provisoire = 6 000 × 2 ÷ 1 500 = 8. Forme d'un import (défaut 2,0) : (2 × 2 + 8) ÷ 3 = 4 au lieu de 2 ; avec l'exposant 3 du tirage, son poids est multiplié par 8 dans chaque langue où il n'a jamais été publié.
+Exemple : un import (forme par défaut 2,0) dont un post a 6 000 vues à 8 h. Sa forme passe à (2 × 2 + 6) ÷ 3 = 3,3 ; avec l'exposant 3 du tirage, son poids est multiplié par 4,6 dans chaque langue où il n'a jamais été publié. Pour un livré (défaut 2,3) : forme 3,5, poids × 3,6. Si ce n'est pas assez pour qu'il soit tiré, on monte `r_chaud`.
 
 Ce que ça donne sans rien d'autre : en texte + banque, le tirage de 14 h place le contenu dans les langues de son label dès le lendemain de sa détection, au lieu du jour 4. Pour les livrés, dans les langues où le deck existe déjà (12,3 langues en moyenne, 6,5 publiées).
 
@@ -125,7 +134,7 @@ Un contenu chaud de texte + banque devient candidat sur les comptes des autres l
 {
   "actif": false,
   "chaud": { "age_h_1": 12, "vues_1": 5000, "age_h_2": 24, "vues_2": 10000 },
-  "multiplicateurs": { "moins_12h": 2, "moins_24h": 1.4, "apres": 1 },
+  "r_chaud": 6,
   "promesses": { "actif": false, "podz": [], "max_jour": 20, "max_par_contenu": 6, "echeance": "22:00" },
   "tribus": { "actif": false, "facteur": 0.8 }
 }

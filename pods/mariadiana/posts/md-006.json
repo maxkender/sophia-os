@@ -17,7 +17,8 @@
   "hr": "Slike koje me progone",
   "lv": "Gleznas, kas mani vajā",
   "ro": "Picturi care mă bântuie",
-  "pt-BR": "Pinturas que me assombram"
+  "pt-BR": "Pinturas que me assombram",
+  "cs": "Obrazy, které mě pronásledují"
  },
  "legendes": {
   "en": "#arthistory #painting #klimt #elgreco #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #klimt #elgreco #muzej",
   "lv": "#mākslasvēsture #glezniecība #klimt #elgreco #muzejs",
   "ro": "#istoriaartei #pictura #klimt #elgreco #muzeu",
-  "pt-BR": "#históriadaarte #pintura #klimt #elgreco #museu"
+  "pt-BR": "#históriadaarte #pintura #klimt #elgreco #museu",
+  "cs": "#dejinyumeni #malirstvi #klimt #elgreco #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que me assombram"
+   },
+   "cs": {
+    "titre": "Obrazy, které mě pronásledují"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "Vista de Toledo",
     "texte": "é uma das duas únicas paisagens que El Greco deixou. Nascido em Creta, ele viveu em Toledo por quase quarenta anos e pintou a cidade sob um céu verde e tempestuoso. Parece menos uma vista do que um pressentimento.",
+    "artiste": "El Greco"
+   },
+   "cs": {
+    "titre": "Pohled na Toledo",
+    "texte": "je jednou ze dvou krajin, které El Greco zanechal. Narodil se na Krétě, v Toledu žil téměř čtyřicet let a město maloval pod zelenou, bouřkovou oblohou. Působí méně jako pohled než jako předtucha.",
     "artiste": "El Greco"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "Luar, Strandgade 30",
     "texte": "é um cômodo vazio do próprio apartamento de Hammershøi em Copenhague. Ele pintou esses cômodos dezenas de vezes, muitas vezes com a esposa, Ida, de costas para nós. Aqui até ela sumiu, e só o luar atravessa o chão.",
     "artiste": "Vilhelm Hammershøi"
+   },
+   "cs": {
+    "titre": "Měsíční svit, Strandgade 30",
+    "texte": "je prázdný pokoj v Hammershøiově vlastním bytě v Kodani. Tyto pokoje maloval desítkykrát, často s manželkou Idou odvrácenou od nás. Tady chybí i ona a podlahou prochází jen měsíční světlo.",
+    "artiste": "Vilhelm Hammershøi"
    }
   },
   {
@@ -283,6 +298,11 @@
    "pt-BR": {
     "titre": "Serena Lederer",
     "texte": "foi uma das maiores mecenas de Klimt. Os nazistas confiscaram a coleção da família, e muitos dos seus Klimts queimaram num castelo em 1945; o retrato dela sobreviveu. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Gustav Klimt"
+   },
+   "cs": {
+    "titre": "Serena Lederer",
+    "texte": "byla jednou z největších Klimtových mecenášek. Nacisté zabavili sbírku její rodiny a mnoho jejich Klimtů shořelo roku 1945 na zámku; její portrét přežil. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
     "artiste": "Gustav Klimt"
    }
   },
@@ -343,6 +363,11 @@
     "titre": "Os ceifeiros",
     "texte": "é uma das seis pinturas das estações que Bruegel fez para um comerciante de Antuérpia em 1565. Só cinco sobreviveram. No calor do fim do verão, um homem dorme sob uma pereira enquanto os outros comem à sombra.",
     "artiste": "Pieter Bruegel, o Velho"
+   },
+   "cs": {
+    "titre": "Žence",
+    "texte": "je jedním ze šesti obrazů ročních dob, které Bruegel namaloval roku 1565 pro antverpského kupce. Přežilo jich jen pět. V pozdním letním žáru spí jeden muž pod hruškou, zatímco ostatní jedí ve stínu.",
+    "artiste": "Pieter Bruegel starší"
    }
   }
  ],

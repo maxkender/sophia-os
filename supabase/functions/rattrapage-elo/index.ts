@@ -6,8 +6,10 @@ import {
   eloDrainEstVerrouille,
   kickRattrapageElo,
   lireEloDernierRunReglage,
+  listerComptesRattrapageElo,
   rattrapageElo,
   rattrapageEloDrainLot,
+  repriseDrainElo,
   type EloDernierRun,
 } from "../_shared/rattrapage_elo.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
@@ -95,12 +97,30 @@ Deno.serve(async (request) => {
         });
       }
 
-      const offset =
+      const demande =
         typeof body?.offset === "number"
           ? Math.max(0, Math.floor(body.offset))
           : restart
             ? 0
             : Math.max(0, Math.floor(prev?.offset ?? 0));
+      // Worker mort deux fois sur ce compte → on le saute (voir repriseDrainElo).
+      const reprise = repriseDrainElo(prev, demande, restart);
+      const offset = reprise.offset;
+      const sautes = restart ? [] : [...(prev?.sautes ?? [])];
+      if (reprise.saute != null) {
+        const tous = await listerComptesRattrapageElo(supabase).catch(() => []);
+        const handle = tous[reprise.saute]?.handle_tiktok ?? null;
+        sautes.push({
+          offset: reprise.saute,
+          handle,
+          at: new Date().toISOString(),
+          coupures: reprise.coupures,
+        });
+        console.error(
+          `[rattrapage-elo] compte sauté — offset=${reprise.saute} @${handle ?? "?"} ` +
+            `après ${reprise.coupures} coupure(s)`,
+        );
+      }
       const drainGen = Math.max(0, Math.floor(Number(body?.drainGen) || 0));
       const jours = joursBody ?? (typeof prev?.jours === "number" ? prev.jours : 4);
       const source = String(body?.source ?? prev?.source ?? "cron");
@@ -113,11 +133,13 @@ Deno.serve(async (request) => {
         drain: true,
         drainGen,
         offset,
+        essais: reprise.essais,
+        sautes,
         done: false,
         jours,
         source,
         kick: Boolean(prev?.kick),
-        detail: `busy offset=${offset}`,
+        detail: `busy offset=${offset}` + (reprise.essais > 1 ? ` (essai ${reprise.essais})` : ""),
       };
       await ecrireEloDernierRun(supabase, heartbeat);
 
@@ -154,6 +176,7 @@ Deno.serve(async (request) => {
         done,
         comptesLot: lot.comptes,
         erreurs: lot.erreurs,
+        sautes,
         snapshot: lot.snapshot ?? null,
         classement: lot.classement
           ? {
@@ -166,9 +189,11 @@ Deno.serve(async (request) => {
         jours,
         source,
         kick: Boolean(prev?.kick),
-        detail: done
-          ? "drain terminé"
-          : `ok · next=${lot.nextOffset}/${lot.total}`,
+        detail: (done ? "drain terminé" : `ok · next=${lot.nextOffset}/${lot.total}`) +
+          (sautes.length
+            ? ` · ${sautes.length} compte(s) sauté(s) : ` +
+              sautes.map((s) => `@${s.handle ?? `#${s.offset}`}`).join(", ")
+            : ""),
       });
 
       // Auto-chaîne rapide (filet = cron minute si waitUntil meurt).

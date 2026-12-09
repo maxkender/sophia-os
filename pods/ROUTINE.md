@@ -25,6 +25,8 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > ce fichier prime, il n'y en a plus. Si `npm run boite` affichait « pas
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
+> **Un podz refait TOUS les posts qu'il a en remake (Adrien, 09/12).** Dans l'ordre de la boîte, sans en sauter ni en faire écarter : un post à marques, à célébrités ou d'un format que ton atelier ne sait pas encore faire (schémas, tableaux, carrousels) se refait aussi : tu ajoutes à ton atelier ce qu'il faut. Seuls les diaporamas comptent : les vidéos de tes comptes modèles ne sont jamais à refaire (la base les retire, 1032).
+
 > **Les célébrités sont permises depuis le 08/12 (Adrien).** Une photo de
 > célébrité (un sportif, un acteur, un entrepreneur…) de ton compte modèle se
 > reprend telle quelle, et un post n'est plus écarté parce qu'il en montre une.

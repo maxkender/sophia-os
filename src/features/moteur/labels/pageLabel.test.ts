@@ -1,6 +1,21 @@
 import { describe, expect, it } from "vitest";
 
-import { aTester, jourDeParis, languesDesExemples, languesDuStock, lireForme, recoltesRestantes, serieJours, versCartes, versPageLabel, versStocks, type ExempleLabel } from "./pageLabel";
+import {
+  aTester,
+  dureeRemakes,
+  estLabelInactif,
+  jourDeParis,
+  languesDesExemples,
+  languesDuStock,
+  lireForme,
+  recoltesRestantes,
+  serieJours,
+  versCartes,
+  versPageLabel,
+  versRemakesLabels,
+  versStocks,
+  type ExempleLabel,
+} from "./pageLabel";
 
 const forme = (recente: number | null, avant: number | null, n = 20) => ({ recente, nRecente: n, avant, nAvant: n });
 const ex = (langue: string, vues: number): ExempleLabel => ({
@@ -36,6 +51,36 @@ describe("versCartes", () => {
     expect(cartes.get("l1")).toMatchObject({ vues: 34000, mediane: 900, couvertureLangue: "en", forme: { recente: 800, nRecente: 6, avant: 600, nAvant: 7 } });
     expect(cartes.get("l2")).toMatchObject({ posts: 0, mediane: null, couverture: null, forme: { recente: null, nRecente: 0 } });
     expect(versCartes(null).size).toBe(0);
+  });
+
+  it("1021 : la source de la couverture (post, bibliothèque, banque) ; sans source, une couverture vient d'un post", () => {
+    const cartes = versCartes([
+      { label_id: "l1", couverture: "https://x/1.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", couverture: "https://x/2.jpg", couverture_source: "banque" },
+      { label_id: "l3", couverture: "https://x/3.jpg" },
+      { label_id: "l4", couverture: null, couverture_source: null },
+      { label_id: "l5", couverture: "https://x/5.jpg", couverture_source: "autre" },
+    ]);
+    expect(cartes.get("l1")?.couvertureSource).toBe("bibliotheque");
+    expect(cartes.get("l2")?.couvertureSource).toBe("banque");
+    expect(cartes.get("l3")?.couvertureSource).toBe("post");
+    expect(cartes.get("l4")?.couvertureSource).toBeNull();
+    expect(cartes.get("l5")?.couvertureSource).toBe("post");
+  });
+});
+
+describe("estLabelInactif", () => {
+  const maintenant = Date.parse("2026-12-08T12:00:00Z");
+  const carte = (posts: number, comptes: number) => versCartes([{ label_id: "l", posts, comptes }]).get("l");
+  it("ni post sur 30 jours ni compte actif, et créé il y a plus de 7 jours : inactif", () => {
+    expect(estLabelInactif(carte(0, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(true);
+  });
+  it("un post, un compte actif, un label neuf ou une carte pas encore lue : pas inactif", () => {
+    expect(estLabelInactif(carte(3, 0), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 1), "2026-11-06T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), "2026-12-04T00:00:00Z", maintenant)).toBe(false);
+    expect(estLabelInactif(carte(0, 0), null, maintenant)).toBe(false);
+    expect(estLabelInactif(undefined, "2026-11-06T00:00:00Z", maintenant)).toBe(false);
   });
 });
 
@@ -97,5 +142,47 @@ describe("versStocks", () => {
 
   it("les langues du stock : anglais et français d'abord, puis par récoltes restantes", () => {
     expect(languesDuStock(stocks.get("l1")!).map((l) => l.langue)).toEqual(["en", "fr", "bg"]);
+  });
+});
+
+describe("les remakes d'un label (1017)", () => {
+  it("lit la réponse de labels_remakes : paliers du plus haut au plus bas, état inconnu nul, lignes sans podz écartées", () => {
+    const r = versRemakesLabels([
+      {
+        label_id: "l1",
+        pod: "remakes_corpse",
+        originaux: false,
+        modeles: ["corpseprize"],
+        restants: 770,
+        recents: 128,
+        paliers: [
+          { seuil: 10000, restants: 508, recents: 90 },
+          { seuil: 5000, restants: 226, recents: 30 },
+          { seuil: 3000, restants: 36, recents: 8 },
+        ],
+        par_jour: 1,
+        jours_restants: 770,
+        etat: "remakes",
+        familles_en_boite: 0,
+        semaines_gagnants: 0,
+        a_agir: false,
+        a_agir_raison: null,
+      },
+      { label_id: "l2", pod: "originaux_x", originaux: true, etat: "nouveau_etat", a_agir: "oui" },
+      { label_id: null, pod: "sans_label" },
+      { label_id: "l3", pod: "" },
+    ]);
+    expect(r.map((x) => x.pod)).toEqual(["remakes_corpse", "originaux_x"]);
+    expect(r[0]).toMatchObject({ restants: 770, recents: 128, parJour: 1, joursRestants: 770, etat: "remakes", aAgir: false, aAgirRaison: null });
+    expect(r[0]!.paliers.map((p) => [p.seuil, p.restants])).toEqual([[10000, 508], [5000, 226], [3000, 36]]);
+    expect(r[1]).toMatchObject({ originaux: true, etat: null, aAgir: false, joursRestants: null, paliers: [], modeles: [] });
+  });
+
+  it("dit la durée en jours, en mois puis en années", () => {
+    expect(dureeRemakes(2)).toEqual({ unite: "jours", n: 2 });
+    expect(dureeRemakes(59)).toEqual({ unite: "jours", n: 59 });
+    expect(dureeRemakes(90)).toEqual({ unite: "mois", n: 3 });
+    expect(dureeRemakes(364)).toEqual({ unite: "mois", n: 12 });
+    expect(dureeRemakes(770)).toEqual({ unite: "ans", n: 2.1 });
   });
 });

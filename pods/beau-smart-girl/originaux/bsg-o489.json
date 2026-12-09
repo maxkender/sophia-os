@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o489",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "375ec54a-c305-4083-bf9c-2a47f0957e40",
+  "titre": "how i became the girl people describe as actually interesting to be around (without ever being popular) #interesting #confidence #thatgirl",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [
+    "375ec54a-c305-4083-bf9c-2a47f0957e40"
+  ],
+  "notes": "G1, déclinaison de 375ec54a (ligne 15 de la boîte, « how i became the girl people describe as actually interesting to be around without ever being popular », génération 0, en ; meilleur passage tr 22600 vues, r 8.9), écrite dans la langue du parent. items neufs (le parent : se taire sur soi, intérêts au hasard, petits détails, ne plus s'adapter, compliments sincères). Sophia en 6e slide comme le parent. Routine du 9/12 : les 9 full tests prêts (bsg-o475 à o483) ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite renvoie remakes: null, donc aucun lien à refaire) ; le jour se fait en déclinaisons de la boîte, une par thème. Aucun fait daté ni promesse scientifique (Wikipédia bloqué par le réseau de la session). Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "00f0d1fb",
+      "texte_overlay": "how i became the girl people describe as\n\"actually interesting to be around\"\n(without ever being popular)",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "142f8d0d",
+      "texte_overlay": "i ask better questions\n\nnot \"what do you do?\"\nbut \"what are you obsessed with lately?\"",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "0f439f5a",
+      "texte_overlay": "i collect niche passions\n\nold maps, opera, the history of perfume.\npeople love a niche topic.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "03549bb7",
+      "texte_overlay": "i tell stories, not facts\n\nthe weird detail, the twist.\nthat's what people remember.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0b36c16b",
+      "texte_overlay": "i'm okay with silence\n\ni don't fill every pause.\ncalm is interesting too.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "08d88581",
+      "texte_overlay": "i always have something new to share\n\ni used to say \"i don't know much about that\".\nnow i learn one thing about the world every morning, and i always have a story.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "i always have something new to share\n\ni used to say \"i don't know much about that\".\nnow i open the Sophia app every morning, and i always have a story."
+    },
+    {
+      "position": 7,
+      "media_id": "177acd55",
+      "texte_overlay": "i say \"tell me more\"\n\nthree little words.\npeople open up instantly.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "1012960f",
+      "texte_overlay": "still not the most popular girl in the room.\nand that's completely fine.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -14,7 +14,9 @@
   "hu": "dopamin detox lépések, újra rangsorolva #dopamindetox #mentalmaxxing #tierlist #önfejlesztés",
   "hr": "dopaminski detoks potezi, opet rangirani #dopaminskidetoks #mentalmaxxing #tierlist #samorazvoj",
   "ro": "mișcări de detox de dopamină, clasate din nou #detoxdopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "potezi za dopamin detoks, opet rangirani #dopamindetoks #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "potezi za dopamin detoks, opet rangirani #dopamindetoks #mentalmaxxing #tierlist #samorazvoj",
+  "bg": "ходове за допаминов детокс, класирани отново #допаминовдетокс #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "dopamine-detox moves, opnieuw gerankt #dopaminedetox #mentalmaxxing #tierlist #zelfontwikkeling"
  },
  "couverture": {
   "image": {
@@ -38,7 +40,9 @@
    "hu": "tier list:",
    "hr": "tier list:",
    "ro": "tier list:",
-   "sr": "tier lista:"
+   "sr": "tier lista:",
+   "bg": "tier list:",
+   "nl": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -52,7 +56,9 @@
    "hu": "dopamin",
    "hr": "Dopaminski",
    "ro": "Detox",
-   "sr": "Dopamin"
+   "sr": "Dopamin",
+   "bg": "Допаминов",
+   "nl": "Dopamine"
   },
   "bas": {
    "en": "detox moves pt2",
@@ -66,7 +72,9 @@
    "hu": "detox lépések pt2",
    "hr": "detoks pt2",
    "ro": "de dopamină pt2",
-   "sr": "detoks pt2"
+   "sr": "detoks pt2",
+   "bg": "детокс, част 2",
+   "nl": "detox moves deel 2"
   },
   "par_langue": {
    "hr": {
@@ -104,6 +112,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "bg": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -119,7 +151,9 @@
   "hu": "cáfolj meg",
   "hr": "dokaži da griješim",
   "ro": "dovedește că greșesc",
-  "sr": "dokaži da grešim"
+  "sr": "dokaži da grešim",
+  "bg": "докажи, че греша",
+  "nl": "bewijs maar dat ik fout zit"
  },
  "pied": {
   "en": "which one actually worked for you?",
@@ -133,7 +167,9 @@
   "hu": "melyik vált be neked tényleg?",
   "hr": "što ti je stvarno pomoglo?",
   "ro": "care chiar ți-a mers?",
-  "sr": "šta ti je stvarno pomoglo?"
+  "sr": "šta ti je stvarno pomoglo?",
+  "bg": "кое наистина проработи при теб?",
+  "nl": "wat werkte echt voor jou?"
  },
  "rangs": [
   {
@@ -152,7 +188,9 @@
     "hu": "lenulláz",
     "hr": "resetira te",
     "ro": "te resetează",
-    "sr": "resetuje te"
+    "sr": "resetuje te",
+    "bg": "рестартира те",
+    "nl": "reset je"
    },
    "cases": [
     {
@@ -175,7 +213,9 @@
       "hu": "egy nap|telefon nélkül",
       "hr": "dan|bez mobitela",
       "ro": "o zi|fără telefon",
-      "sr": "dan|bez telefona"
+      "sr": "dan|bez telefona",
+      "bg": "ден|без телефон",
+      "nl": "een dag|zonder telefoon"
      }
     },
     {
@@ -198,7 +238,9 @@
       "hu": "hosszú séta|a szabadban",
       "hr": "duga šetnja|vani",
       "ro": "o plimbare|lungă afară",
-      "sr": "duga šetnja|napolju"
+      "sr": "duga šetnja|napolju",
+      "bg": "дълга разходка|навън",
+      "nl": "lange wandeling|buiten"
      }
     },
     {
@@ -221,7 +263,9 @@
       "hu": "egy igazi könyv",
       "hr": "prava knjiga",
       "ro": "o carte|adevărată",
-      "sr": "prava knjiga"
+      "sr": "prava knjiga",
+      "bg": "истинска книга",
+      "nl": "een echt boek"
      }
     },
     {
@@ -245,7 +289,9 @@
     "hu": "erős",
     "hr": "jako",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "bg": "силно",
+    "nl": "sterk"
    },
    "cases": [
     {
@@ -268,7 +314,9 @@
       "hu": "hideg zuhany",
       "hr": "hladni tuš",
       "ro": "duș rece",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "bg": "студен душ",
+      "nl": "koude douche"
      }
     },
     {
@@ -291,7 +339,9 @@
       "hu": "súlyzózás",
       "hr": "teretana",
       "ro": "sală",
-      "sr": "teretana"
+      "sr": "teretana",
+      "bg": "тежести",
+      "nl": "krachttraining"
      }
     },
     {
@@ -314,7 +364,9 @@
       "hu": "10 perc|csend",
       "hr": "10 min|tišine",
       "ro": "10 min|de liniște",
-      "sr": "10 min|tišine"
+      "sr": "10 min|tišine",
+      "bg": "10 мин|тишина",
+      "nl": "10 min|stilte"
      }
     },
     {
@@ -337,7 +389,9 @@
       "hu": "reggeli|napfény",
       "hr": "jutarnje|sunce",
       "ro": "soare|dimineața",
-      "sr": "jutarnje|sunce"
+      "sr": "jutarnje|sunce",
+      "bg": "сутрешно|слънце",
+      "nl": "ochtend-|zonlicht"
      }
     }
    ]
@@ -358,7 +412,9 @@
     "hu": "stabil",
     "hr": "solidno",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "bg": "солидно",
+    "nl": "solide"
    },
    "cases": [
     {
@@ -381,7 +437,9 @@
       "hu": "főzés",
       "hr": "kuhanje",
       "ro": "gătit",
-      "sr": "kuvanje"
+      "sr": "kuvanje",
+      "bg": "готвене",
+      "nl": "koken"
      }
     },
     {
@@ -404,7 +462,9 @@
       "hu": "sakk",
       "hr": "šah",
       "ro": "șah",
-      "sr": "šah"
+      "sr": "šah",
+      "bg": "шах",
+      "nl": "schaken"
      }
     },
     {
@@ -427,7 +487,9 @@
       "hu": "korai lefekvés",
       "hr": "rano|u krevet",
       "ro": "culcat|devreme",
-      "sr": "rano u krevet"
+      "sr": "rano u krevet",
+      "bg": "ранно лягане",
+      "nl": "vroeg naar bed"
      }
     },
     {
@@ -450,7 +512,9 @@
       "hu": "vizet|inni",
       "hr": "piti|vodu",
       "ro": "să bei|apă",
-      "sr": "piti|vodu"
+      "sr": "piti|vodu",
+      "bg": "да пиеш|вода",
+      "nl": "water|drinken"
      }
     }
    ]
@@ -471,7 +535,9 @@
     "hu": "félmegoldás",
     "hr": "pola rješenja",
     "ro": "doar pe jumătate",
-    "sr": "pola rešenja"
+    "sr": "pola rešenja",
+    "bg": "наполовина",
+    "nl": "half werk"
    },
    "cases": [
     {
@@ -494,7 +560,9 @@
       "hu": "képernyőidő-|limit",
       "hr": "limit|za ekran",
       "ro": "limite de|screen time",
-      "sr": "limit|za ekran"
+      "sr": "limit|za ekran",
+      "bg": "лимит на|екранното време",
+      "nl": "schermtijd-|limieten"
      }
     },
     {
@@ -517,7 +585,9 @@
       "hu": "zene|munka közben",
       "hr": "glazba|dok radiš",
       "ro": "muzică|la muncă",
-      "sr": "muzika|dok radiš"
+      "sr": "muzika|dok radiš",
+      "bg": "музика|докато работиш",
+      "nl": "muziek|tijdens werk"
      }
     },
     {
@@ -540,7 +610,9 @@
       "hu": "csak egy|kávé",
       "hr": "samo|jedna kava",
       "ro": "doar|o cafea",
-      "sr": "samo|jedna kafa"
+      "sr": "samo|jedna kafa",
+      "bg": "само едно|кафе",
+      "nl": "maar één|koffie"
      }
     },
     {
@@ -563,7 +635,9 @@
       "hu": "telefon|a fiókban",
       "hr": "mobitel|u ladici",
       "ro": "telefonul|în sertar",
-      "sr": "telefon|u fioci"
+      "sr": "telefon|u fioci",
+      "bg": "телефонът|в чекмедже",
+      "nl": "telefoon in|een la"
      }
     }
    ]
@@ -584,7 +658,9 @@
     "hu": "alig segít",
     "hr": "jedva pomaže",
     "ro": "abia ajută",
-    "sr": "jedva pomaže"
+    "sr": "jedva pomaže",
+    "bg": "почти не помага",
+    "nl": "helpt amper"
    },
    "cases": [
     {
@@ -607,7 +683,9 @@
       "hu": "sokáig alvás",
       "hr": "spavanje|do podne",
       "ro": "dormit|până târziu",
-      "sr": "spavanje do podne"
+      "sr": "spavanje do podne",
+      "bg": "излежаване",
+      "nl": "uitslapen"
      }
     },
     {
@@ -630,7 +708,9 @@
       "hu": "cheat mealek",
       "hr": "cheat obroci",
       "ro": "cheat meal-uri",
-      "sr": "cheat obroci"
+      "sr": "cheat obroci",
+      "bg": "чийт мийл",
+      "nl": "cheat meals"
      }
     },
     {
@@ -653,7 +733,9 @@
       "hu": "„csak egy óra”|gaming",
       "hr": "“samo sat”|gaminga",
       "ro": "“doar o oră”|de gaming",
-      "sr": "“samo sat”|gejminga"
+      "sr": "“samo sat”|gejminga",
+      "bg": "„само един час“|игри",
+      "nl": "“maar één uurtje”|gamen"
      }
     },
     {
@@ -676,7 +758,9 @@
       "hu": "hosszú videók|helyette",
       "hr": "duga videa|umjesto toga",
       "ro": "clipuri lungi|în schimb",
-      "sr": "duga videa|umesto toga"
+      "sr": "duga videa|umesto toga",
+      "bg": "дълги видеа|вместо това",
+      "nl": "lange video’s|in plaats daarvan"
      }
     }
    ]
@@ -698,7 +782,9 @@
    "hu": "kamu detox",
    "hr": "lažni detoks",
    "ro": "detox fals",
-   "sr": "lažni detoks"
+   "sr": "lažni detoks",
+   "bg": "фалшив детокс",
+   "nl": "nep-detox"
   },
   "cases": [
    {
@@ -721,7 +807,9 @@
      "hu": "detox,|aztán visszaesés",
      "hr": "detoks,|pa binge",
      "ro": "detox,|apoi binge",
-     "sr": "detoks,|pa binge"
+     "sr": "detoks,|pa binge",
+     "bg": "детокс,|после преяждане",
+     "nl": "detox,|dan bingen"
     }
    },
    {
@@ -744,7 +832,9 @@
      "hu": "scrollozás|egy másik appon",
      "hr": "skrol|na drugoj apki",
      "ro": "scroll pe|altă app",
-     "sr": "skrol|na drugoj apki"
+     "sr": "skrol|na drugoj apki",
+     "bg": "скролване|в друг ап",
+     "nl": "scrollen in|een andere app"
     }
    },
    {
@@ -767,7 +857,9 @@
      "hu": "doomscrolling|„a hírek miatt”",
      "hr": "doomscroll|“zbog vijesti”",
      "ro": "doomscroll|“pentru știri”",
-     "sr": "doomscroll|“zbog vesti”"
+     "sr": "doomscroll|“zbog vesti”",
+     "bg": "думскролинг|„за новините“",
+     "nl": "doomscrollen|“voor het nieuws”"
     }
    },
    {
@@ -790,7 +882,9 @@
      "hu": "a te tipped|(kommenteld)",
      "hr": "tvoj izbor|(komentiraj)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoj izbor|(komentariši)"
+     "sr": "tvoj izbor|(komentariši)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

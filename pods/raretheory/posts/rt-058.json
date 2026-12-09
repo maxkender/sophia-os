@@ -1,0 +1,717 @@
+{
+  "id": "rt-058",
+  "type_bleo": "full_test",
+  "titre": {
+    "en": "time topics that mess with ur head",
+    "it": "argomenti sul tempo che ti mandano in tilt",
+    "de": "zeitthemen, die dich verrückt machen",
+    "ro": "chestii despre timp ce te zăpăcesc",
+    "tr": "kafanı karıştıran zaman konuları",
+    "sk": "témy o čase, ktoré ti zamotajú hlavu",
+    "pl": "tematy o czasie, co mieszają w głowie"
+  },
+  "legendes": {
+    "en": "we measure time all day and almost never ask what it actually is.\n\nclocks and calendars, ancient ways of keeping time, time zones, the physics of time and how our brains feel it.\n\npick one and look at ur watch differently.\n\nsave this for ur next late night.\n\n#time #science #history #curiosity #studytok",
+    "it": "misuriamo il tempo tutto il giorno e non ci chiediamo quasi mai cosa sia davvero.\n\norologi e calendari, i modi antichi di misurare il tempo, i fusi orari, la fisica del tempo e come il nostro cervello lo sente.\n\nscegline uno e guarda l'orologio in modo diverso.\n\nsalvalo per la tua prossima notte in bianco.\n\n#time #science #history #curiosity #studytok #tempo #scienza #perte",
+    "de": "wir messen den ganzen tag die zeit und fragen fast nie, was sie eigentlich ist.\n\nuhren und kalender, uralte arten, die zeit zu messen, zeitzonen, die physik der zeit und wie unser gehirn sie fühlt.\n\nsuch dir eins aus und schau danach anders auf deine uhr.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #zeit #wissenschaft #allgemeinwissen",
+    "ro": "măsurăm timpul toată ziua și aproape niciodată nu ne întrebăm ce este de fapt.\n\nceasuri și calendare, moduri străvechi de a măsura timpul, fusuri orare, fizica timpului și cum îl simte creierul nostru.\n\nalege unul și uită-te altfel la ceas.\n\nsalvează asta pt următoarea ta noapte târzie.\n\n#studytok #learning #timp #stiinta #romania",
+    "tr": "gün boyu zamanı ölçüyoruz ama gerçekte ne olduğunu neredeyse hiç sormuyoruz.\n\nsaatler ve takvimler, zamanı ölçmenin antik yolları, saat dilimleri, zamanın fiziği ve beynimizin zamanı nasıl hissettiği.\n\nbirini seç ve saatine farklı bak.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #bilim #tarih #keşfet",
+    "sk": "čas meriame celý deň a skoro nikdy sa nepýtame, čo vlastne je.\n\nhodiny a kalendáre, staroveké spôsoby merania času, časové pásma, fyzika času a ako ho vníma náš mozog.\n\nvyber si jednu a pozri sa na hodinky inak.\n\nulož si to na ďalšiu dlhú noc.\n\n#time #science #history #curiosity #studytok #slovensko #skola",
+    "pl": "mierzymy czas cały dzień i prawie nigdy nie pytamy, czym tak naprawdę jest.\n\nzegary i kalendarze, dawne sposoby mierzenia czasu, strefy czasowe, fizyka czasu i to, jak odczuwa go nasz mózg.\n\nwybierz jeden temat i spójrz inaczej na swój zegarek.\n\nzapisz to na kolejną nocną sesję.\n\n#studytok #learning #czas #nauka #ciekawostki"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/bureau-sablier2.jpg": "68a72c8c-3db4-48d9-b80f-eb45d1458936",
+    "images/banque/big-ben-nuit.jpg": "18b67c2d-f592-45a2-9d89-1c96a414ba56"
+  },
+  "notes": "Full test, sans post source : format et famille de @raretheory_ (« topic to research when u're bored », 652,5 k et 151,1 k), même gabarit, même musique. Accroche neuve. Notions réelles de chronologie, de calendriers et de physique, vérifiées ; rien de religieux ni de médical (le rythme circadien est cité comme notion de biologie générale, pas comme conseil de sommeil). Slide Sophia (3, « 02 — what i read first ») : son LOGO, jamais une capture ; cta B. Photos : bureau avec sablier et carnet ouvert (68a72c8c, sans visage ni texte lisible), Big Ben illuminé la nuit (18b67c2d), sans marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/bureau-sablier2.jpg",
+          "cadrage": {
+            "x": 0.55,
+            "y": 0.65
+          }
+        },
+        {
+          "image": "images/banque/big-ben-nuit.jpg",
+          "cadrage": {
+            "x": 0.7,
+            "y": 0.55
+          }
+        }
+      ],
+      "en": {
+        "titre": "time topics that\nmess with ur head",
+        "sous_titre": "it's weirder than u think"
+      },
+      "it": {
+        "titre": "argomenti sul tempo\nche ti mandano in tilt",
+        "sous_titre": "è più strano di quanto pensi"
+      },
+      "de": {
+        "titre": "zeitthemen, die dich\nverrückt machen",
+        "sous_titre": "seltsamer, als du denkst"
+      },
+      "ro": {
+        "titre": "chestii despre timp\nce te zăpăcesc",
+        "sous_titre": "e mai ciudat decât crezi"
+      },
+      "tr": {
+        "titre": "kafanı çok karıştıran\nzaman konuları",
+        "sous_titre": "sandığından daha garip"
+      },
+      "sk": {
+        "titre": "témy o čase, ktoré ti\nzamotajú hlavu",
+        "sous_titre": "je to divnejšie, než si myslíš"
+      },
+      "pl": {
+        "titre": "tematy o czasie, co\nmieszają w głowie",
+        "sous_titre": "dziwniejsze, niż myślisz"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Clocks and Calendars",
+        "sujets": [
+          "Sundials",
+          "Water Clocks",
+          "Mechanical Clocks",
+          "The Pendulum Clock",
+          "Atomic Clocks",
+          "The Gregorian Calendar",
+          "The Julian Calendar",
+          "The Mayan Long Count",
+          "The Islamic Hijri Calendar",
+          "The Chinese Zodiac Cycle",
+          "Leap Years",
+          "The Calendar of the French Revolution"
+        ]
+      },
+      "it": {
+        "titre": "Orologi e calendari",
+        "sujets": [
+          "Le meridiane",
+          "Gli orologi ad acqua",
+          "Gli orologi meccanici",
+          "L'orologio a pendolo",
+          "Gli orologi atomici",
+          "Il calendario gregoriano",
+          "Il calendario giuliano",
+          "Il Lungo Computo maya",
+          "Il calendario islamico hijri",
+          "Il ciclo dello zodiaco cinese",
+          "Gli anni bisestili",
+          "Il calendario rivoluzionario francese"
+        ]
+      },
+      "de": {
+        "titre": "Uhren und Kalender",
+        "sujets": [
+          "Sonnenuhren",
+          "Wasseruhren",
+          "Mechanische Uhren",
+          "Die Pendeluhr",
+          "Atomuhren",
+          "Der Gregorianische Kalender",
+          "Der Julianische Kalender",
+          "Die Lange Zählung der Maya",
+          "Der islamische Hidschri-Kalender",
+          "Der chinesische Tierkreiszyklus",
+          "Schaltjahre",
+          "Der Kalender der Französischen Revolution"
+        ]
+      },
+      "ro": {
+        "titre": "Ceasuri și calendare",
+        "sujets": [
+          "Cadranele solare",
+          "Ceasurile cu apă",
+          "Ceasurile mecanice",
+          "Ceasul cu pendul",
+          "Ceasurile atomice",
+          "Calendarul gregorian",
+          "Calendarul iulian",
+          "Numărătoarea lungă maiașă",
+          "Calendarul islamic Hijri",
+          "Ciclul zodiacului chinezesc",
+          "Anii bisecți",
+          "Calendarul Revoluției Franceze"
+        ]
+      },
+      "tr": {
+        "titre": "Saatler ve Takvimler",
+        "sujets": [
+          "Güneş Saatleri",
+          "Su Saatleri",
+          "Mekanik Saatler",
+          "Sarkaçlı Saat",
+          "Atom Saatleri",
+          "Gregoryen Takvimi",
+          "Jülyen Takvimi",
+          "Maya Uzun Sayımı",
+          "İslami Hicri Takvim",
+          "Çin Zodyak Döngüsü",
+          "Artık Yıllar",
+          "Fransız Devrimi Takvimi"
+        ]
+      },
+      "sk": {
+        "titre": "Hodiny a kalendáre",
+        "sujets": [
+          "Slnečné hodiny",
+          "Vodné hodiny",
+          "Mechanické hodiny",
+          "Kyvadlové hodiny",
+          "Atómové hodiny",
+          "Gregoriánsky kalendár",
+          "Juliánsky kalendár",
+          "Mayský dlhý počet",
+          "Islamský hidžrí kalendár",
+          "Čínsky zverokruh",
+          "Priestupné roky",
+          "Kalendár Francúzskej revolúcie"
+        ]
+      },
+      "pl": {
+        "titre": "Zegary i kalendarze",
+        "sujets": [
+          "Zegary słoneczne",
+          "Zegary wodne",
+          "Zegary mechaniczne",
+          "Zegar wahadłowy",
+          "Zegary atomowe",
+          "Kalendarz gregoriański",
+          "Kalendarz juliański",
+          "Długa Rachuba Majów",
+          "Islamski kalendarz hidżry",
+          "Chiński cykl zodiakalny",
+          "Lata przestępne",
+          "Kalendarz rewolucji francuskiej"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How Ancient People Told Time",
+        "sujets": [
+          "Stonehenge as a Calendar",
+          "The Egyptian Decans",
+          "The Antikythera Mechanism",
+          "Shadow Sticks",
+          "Incense Clocks",
+          "Candle Clocks",
+          "Hourglasses",
+          "The Tower of the Winds",
+          "Babylonian Sexagesimal Time",
+          "Star Clocks"
+        ]
+      },
+      "it": {
+        "titre": "Come gli antichi misuravano il tempo",
+        "sujets": [
+          "Stonehenge come calendario",
+          "I decani egizi",
+          "Il meccanismo di Anticitera",
+          "I bastoni d'ombra",
+          "Gli orologi a incenso",
+          "Gli orologi a candela",
+          "Le clessidre",
+          "La Torre dei Venti",
+          "Il tempo sessagesimale babilonese",
+          "Gli orologi stellari"
+        ]
+      },
+      "de": {
+        "titre": "Wie die Menschen früher die Zeit maßen",
+        "sujets": [
+          "Stonehenge als Kalender",
+          "Die ägyptischen Dekane",
+          "Der Antikythera-Mechanismus",
+          "Schattenstäbe",
+          "Räucheruhren",
+          "Kerzenuhren",
+          "Sanduhren",
+          "Der Turm der Winde",
+          "Die babylonische Sexagesimalzeit",
+          "Sternuhren"
+        ]
+      },
+      "ro": {
+        "titre": "Cum măsurau timpul oamenii din vechime",
+        "sujets": [
+          "Stonehenge ca un calendar",
+          "Decanii egipteni",
+          "Mecanismul din Antikythera",
+          "Bețele cu umbră",
+          "Ceasurile cu tămâie",
+          "Ceasurile cu lumânare",
+          "Clepsidrele",
+          "Turnul Vânturilor",
+          "Timpul sexagesimal babilonian",
+          "Ceasurile stelare"
+        ]
+      },
+      "tr": {
+        "titre": "Eski İnsanlar Zamanı Nasıl Ölçtü",
+        "sujets": [
+          "Takvim Olarak Stonehenge",
+          "Mısır Dekanları",
+          "Antikythera Mekanizması",
+          "Gölge Çubukları",
+          "Tütsü Saatleri",
+          "Mum Saatleri",
+          "Kum Saatleri",
+          "Rüzgârlar Kulesi",
+          "Babil Altmışlık Zaman Sistemi",
+          "Yıldız Saatleri"
+        ]
+      },
+      "sk": {
+        "titre": "Ako ľudia v dávnoveku merali čas",
+        "sujets": [
+          "Stonehenge ako kalendár",
+          "Egyptské dekany",
+          "Mechanizmus z Antikythéry",
+          "Tieňové tyče",
+          "Kadidlové hodiny",
+          "Sviečkové hodiny",
+          "Presýpacie hodiny",
+          "Veža vetrov",
+          "Babylonský šesťdesiatkový čas",
+          "Hviezdne hodiny"
+        ]
+      },
+      "pl": {
+        "titre": "Jak dawni ludzie mierzyli czas",
+        "sujets": [
+          "Stonehenge jako kalendarz",
+          "Egipskie dekany",
+          "Mechanizm z Antykithiry",
+          "Kije rzucające cień",
+          "Zegary kadzidłowe",
+          "Zegary świecowe",
+          "Klepsydry",
+          "Wieża Wiatrów",
+          "Babilońskie liczenie sześćdziesiątkowe",
+          "Zegary gwiezdne"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "what i read first",
+        "paragraphes": [
+          "before i go down a rabbit hole, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it made me notice how i spend my own."
+        ]
+      },
+      "it": {
+        "titre": "cosa leggo prima",
+        "paragraphes": [
+          "prima di perdermi in un rabbit hole, faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. mi ha fatto notare come passo il mio."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst lese",
+        "paragraphes": [
+          "bevor ich in ein rabbit hole abtauche, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. dadurch merke ich, wie ich meine eigene zeit verbringe."
+        ]
+      },
+      "ro": {
+        "titre": "ce citesc mai întâi",
+        "paragraphes": [
+          "înainte să intru într-un rabbit hole, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi, despre istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. m-a făcut să observ cum îmi petrec propriul timp."
+        ]
+      },
+      "tr": {
+        "titre": "önce okuduğum şey",
+        "paragraphes": [
+          "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. kendi zamanımı nasıl harcadığımı fark etmemi sağladı."
+        ]
+      },
+      "sk": {
+        "titre": "čo čítam ako prvé",
+        "paragraphes": [
+          "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. vďaka tomu si všímam, ako trávim ten svoj."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każdą piszą prawdziwi profesorowie i kończy ją mały quiz. przez to zauważam, na co idzie mój własny czas."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Time Zones and Standards",
+        "sujets": [
+          "Greenwich Mean Time",
+          "The Prime Meridian",
+          "Railway Time",
+          "The International Date Line",
+          "Daylight Saving Time",
+          "Coordinated Universal Time",
+          "Leap Seconds",
+          "The Half-Hour Time Zones",
+          "Nepal's Quarter-Hour Offset",
+          "Why China Has One Time Zone"
+        ]
+      },
+      "it": {
+        "titre": "Fusi orari e standard",
+        "sujets": [
+          "L'ora di Greenwich",
+          "Il meridiano fondamentale",
+          "L'ora ferroviaria",
+          "La linea del cambio di data",
+          "L'ora legale",
+          "Il tempo coordinato universale",
+          "I secondi intercalari",
+          "I fusi orari di mezz'ora",
+          "Lo scarto di un quarto d'ora del Nepal",
+          "Perché la Cina ha un solo fuso orario"
+        ]
+      },
+      "de": {
+        "titre": "Zeitzonen und Standards",
+        "sujets": [
+          "Greenwich Mean Time",
+          "Der Nullmeridian",
+          "Die Eisenbahnzeit",
+          "Die Datumsgrenze",
+          "Die Sommerzeit",
+          "Die koordinierte Weltzeit",
+          "Schaltsekunden",
+          "Die Zeitzonen mit halber Stunde",
+          "Nepals Viertelstunden-Abweichung",
+          "Warum China nur eine Zeitzone hat"
+        ]
+      },
+      "ro": {
+        "titre": "Fusuri orare și standarde",
+        "sujets": [
+          "Ora medie Greenwich",
+          "Meridianul zero",
+          "Ora căilor ferate",
+          "Linia internațională de schimbare a datei",
+          "Ora de vară",
+          "Timpul universal coordonat",
+          "Secundele intercalare",
+          "Fusurile orare la jumătate de oră",
+          "Decalajul de un sfert de oră din Nepal",
+          "De ce China are un singur fus orar"
+        ]
+      },
+      "tr": {
+        "titre": "Saat Dilimleri ve Standartlar",
+        "sujets": [
+          "Greenwich Ortalama Zamanı",
+          "Başlangıç Meridyeni",
+          "Demiryolu Saati",
+          "Uluslararası Tarih Değiştirme Çizgisi",
+          "Yaz Saati Uygulaması",
+          "Eş Güdümlü Evrensel Zaman",
+          "Artık Saniyeler",
+          "Yarım Saatlik Saat Dilimleri",
+          "Nepal'in Çeyrek Saatlik Farkı",
+          "Çin Neden Tek Saat Dilimi Kullanıyor"
+        ]
+      },
+      "sk": {
+        "titre": "Časové pásma a normy",
+        "sujets": [
+          "Greenwichský čas",
+          "Nultý poludník",
+          "Železničný čas",
+          "Medzinárodná dátumová hranica",
+          "Letný čas",
+          "Koordinovaný svetový čas",
+          "Priestupné sekundy",
+          "Polhodinové časové pásma",
+          "Nepálsky posun o štvrťhodinu",
+          "Prečo má Čína jedno časové pásmo"
+        ]
+      },
+      "pl": {
+        "titre": "Strefy czasowe i standardy",
+        "sujets": [
+          "Czas średni Greenwich",
+          "Południk zerowy",
+          "Czas kolejowy",
+          "Międzynarodowa linia zmiany daty",
+          "Czas letni",
+          "Uniwersalny czas koordynowany",
+          "Sekundy przestępne",
+          "Strefy z półgodzinnym przesunięciem",
+          "Piętnastominutowe przesunięcie Nepalu",
+          "Dlaczego Chiny mają jedną strefę czasową"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "The Physics of Time",
+        "sujets": [
+          "Time Dilation",
+          "The Arrow of Time",
+          "Entropy",
+          "Spacetime",
+          "The Twin Paradox",
+          "The Block Universe",
+          "Planck Time",
+          "The Big Bang and the Start of Time",
+          "Gravitational Time Dilation",
+          "Closed Timelike Curves"
+        ]
+      },
+      "it": {
+        "titre": "La fisica del tempo",
+        "sujets": [
+          "La dilatazione del tempo",
+          "La freccia del tempo",
+          "L'entropia",
+          "Lo spaziotempo",
+          "Il paradosso dei gemelli",
+          "L'universo a blocco",
+          "Il tempo di Planck",
+          "Il Big Bang e l'inizio del tempo",
+          "La dilatazione gravitazionale del tempo",
+          "Le curve di tipo tempo chiuse"
+        ]
+      },
+      "de": {
+        "titre": "Die Physik der Zeit",
+        "sujets": [
+          "Zeitdilatation",
+          "Der Zeitpfeil",
+          "Entropie",
+          "Raumzeit",
+          "Das Zwillingsparadoxon",
+          "Das Blockuniversum",
+          "Die Planck-Zeit",
+          "Der Urknall und der Beginn der Zeit",
+          "Gravitative Zeitdilatation",
+          "Geschlossene zeitartige Kurven"
+        ]
+      },
+      "ro": {
+        "titre": "Fizica timpului",
+        "sujets": [
+          "Dilatarea timpului",
+          "Săgeata timpului",
+          "Entropia",
+          "Spațiu-timpul",
+          "Paradoxul gemenilor",
+          "Universul bloc",
+          "Timpul Planck",
+          "Big Bang-ul și începutul timpului",
+          "Dilatarea gravitațională a timpului",
+          "Curbele temporale închise"
+        ]
+      },
+      "tr": {
+        "titre": "Zamanın Fiziği",
+        "sujets": [
+          "Zaman Genişlemesi",
+          "Zamanın Oku",
+          "Entropi",
+          "Uzay-Zaman",
+          "İkizler Paradoksu",
+          "Blok Evren",
+          "Planck Zamanı",
+          "Büyük Patlama ve Zamanın Başlangıcı",
+          "Kütleçekimsel Zaman Genişlemesi",
+          "Kapalı Zaman Benzeri Eğriler"
+        ]
+      },
+      "sk": {
+        "titre": "Fyzika času",
+        "sujets": [
+          "Dilatácia času",
+          "Šíp času",
+          "Entropia",
+          "Časopriestor",
+          "Paradox dvojčiat",
+          "Blokový vesmír",
+          "Planckov čas",
+          "Veľký tresk a začiatok času",
+          "Gravitačná dilatácia času",
+          "Uzavreté časupodobné krivky"
+        ]
+      },
+      "pl": {
+        "titre": "Fizyka czasu",
+        "sujets": [
+          "Dylatacja czasu",
+          "Strzałka czasu",
+          "Entropia",
+          "Czasoprzestrzeń",
+          "Paradoks bliźniąt",
+          "Wszechświat blokowy",
+          "Czas Plancka",
+          "Wielki Wybuch i początek czasu",
+          "Grawitacyjna dylatacja czasu",
+          "Zamknięte krzywe czasopodobne"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "How the Brain Feels Time",
+        "sujets": [
+          "Why Time Speeds Up as We Age",
+          "Chronostasis",
+          "The Oddball Effect",
+          "Time Perception",
+          "Circadian Rhythms",
+          "Flow and Lost Time",
+          "Why Boredom Slows Time",
+          "Memory and Time",
+          "The Stopped Clock Illusion",
+          "Internal Clocks"
+        ]
+      },
+      "it": {
+        "titre": "Come il cervello sente il tempo",
+        "sujets": [
+          "Perché il tempo accelera con l'età",
+          "La cronostasi",
+          "L'effetto oddball",
+          "La percezione del tempo",
+          "I ritmi circadiani",
+          "Il flow e il tempo perso",
+          "Perché la noia rallenta il tempo",
+          "Memoria e tempo",
+          "L'illusione dell'orologio fermo",
+          "Gli orologi interni"
+        ]
+      },
+      "de": {
+        "titre": "Wie das Gehirn Zeit fühlt",
+        "sujets": [
+          "Warum die Zeit mit dem Alter schneller vergeht",
+          "Chronostase",
+          "Der Oddball-Effekt",
+          "Zeitwahrnehmung",
+          "Zirkadiane Rhythmen",
+          "Flow und verlorene Zeit",
+          "Warum Langeweile die Zeit dehnt",
+          "Gedächtnis und Zeit",
+          "Die Illusion der stehenden Uhr",
+          "Innere Uhren"
+        ]
+      },
+      "ro": {
+        "titre": "Cum simte creierul timpul",
+        "sujets": [
+          "De ce trece timpul mai repede cu vârsta",
+          "Cronostaza",
+          "Efectul oddball",
+          "Percepția timpului",
+          "Ritmurile circadiene",
+          "Fluxul și timpul pierdut",
+          "De ce plictiseala încetinește timpul",
+          "Memoria și timpul",
+          "Iluzia ceasului oprit",
+          "Ceasurile interne"
+        ]
+      },
+      "tr": {
+        "titre": "Beyin Zamanı Nasıl Hisseder",
+        "sujets": [
+          "Yaşlandıkça Zaman Neden Hızlanır",
+          "Kronostaz",
+          "Oddball Etkisi",
+          "Zaman Algısı",
+          "Sirkadiyen Ritim",
+          "Akış ve Kaybolan Zaman",
+          "Can Sıkıntısı Zamanı Neden Yavaşlatır",
+          "Bellek ve Zaman",
+          "Durmuş Saat Yanılsaması",
+          "İç Saatler"
+        ]
+      },
+      "sk": {
+        "titre": "Ako mozog vníma čas",
+        "sujets": [
+          "Prečo čas s vekom letí",
+          "Chronostáza",
+          "Oddball efekt",
+          "Vnímanie času",
+          "Cirkadiánne rytmy",
+          "Flow a stratený čas",
+          "Prečo nuda spomaľuje čas",
+          "Pamäť a čas",
+          "Ilúzia zastavených hodín",
+          "Vnútorné hodiny"
+        ]
+      },
+      "pl": {
+        "titre": "Jak mózg odczuwa czas",
+        "sujets": [
+          "Dlaczego czas przyspiesza z wiekiem",
+          "Chronostaza",
+          "Efekt oddball",
+          "Percepcja czasu",
+          "Rytmy dobowe",
+          "Flow i utracony czas",
+          "Dlaczego nuda spowalnia czas",
+          "Pamięć i czas",
+          "Iluzja zatrzymanego zegara",
+          "Zegary wewnętrzne"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one topic. look it up tonight and notice how long ten minutes really feels.",
+        "gras": "OR.. keep saying u have no time."
+      },
+      "it": {
+        "texte": "salvalo e scegli un argomento. cercalo stasera e nota quanto durano davvero dieci minuti.",
+        "gras": "O.. continua a dire che non hai tempo."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir ein thema aus. schau es heute abend nach und merk, wie lang sich zehn minuten wirklich anfühlen.",
+        "gras": "ODER.. sag weiter, du hättest keine zeit."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un subiect. caută-l diseară și observă cât de lungi se simt, de fapt, zece minute.",
+        "gras": "SAU.. continuă să zici că n-ai timp."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bir konu seç. bu gece araştır, on dakikanın uzunluğuna bak.",
+        "gras": "YA DA.. zamanım yok deyip dur."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jednu tému. pozri si ju dnes večer a všimni si, ako dlho trvá desať minút.",
+        "gras": "ALEBO.. ďalej si len hovor, že nemáš čas."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden temat. poszukaj o nim dziś wieczorem i poczuj, jak długo naprawdę trwa dziesięć minut.",
+        "gras": "ALBO.. dalej mów, że nie masz czasu."
+      }
+    }
+  ]
+}

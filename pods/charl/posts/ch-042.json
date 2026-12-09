@@ -1,0 +1,720 @@
+{
+  "id": "ch-042",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "cd97713c-612a-4867-9fac-ac038319e49c",
+  "source": {
+    "url": "https://www.tiktok.com/@charl.focus/photo/7706621727106682144",
+    "vues": 403900,
+    "publie_le": "2026-11-10",
+    "accroche": "cómo arreglar tu DOPAMINA"
+  },
+  "titre": {
+    "es": "cómo fortalecer tu cerebro (en 10 minutos al día)",
+    "fr": "comment muscler ton cerveau (en 10 minutes par jour)",
+    "it": "come rafforzare il tuo cervello (in 10 minuti al giorno)",
+    "pt-BR": "como fortalecer seu cérebro (em 10 minutos por dia)",
+    "de": "so stärkst du dein gehirn (in 10 minuten am tag)",
+    "ro": "cum să-ți întărești creierul (în 10 minute pe zi)",
+    "hu": "hogyan erősítsd az agyad (napi 10 perccel)",
+    "en": "how to strengthen your brain (in 10 minutes a day)",
+    "pl": "jak wzmocnić swój mózg (w 10 minut dziennie)",
+    "cs": "jak posílit svůj mozek (za 10 minut denně)",
+    "sr": "kako da ojačaš svoj mozak (za 10 minuta dnevno)",
+    "tr": "beynini güçlendir (günde 10 dakikayla)",
+    "es-419": "cómo fortalecer tu cerebro (en 10 minutos al día)"
+  },
+  "legendes": {
+    "es": "#cerebro #neurociencia #aprender #habitos #concentracion",
+    "fr": "#cerveau #neurosciences #apprendre #habitudes #concentration",
+    "it": "#cervello #neuroscienze #imparare #abitudini #concentrazione",
+    "pt-BR": "#cerebro #neurociencia #aprender #habitos #concentracao",
+    "de": "#gehirn #neurowissenschaft #lernen #gewohnheiten #konzentration",
+    "ro": "#creier #neurostiinta #invatare #obiceiuri #concentrare",
+    "hu": "#agy #idegtudomany #tanulas #szokasok #koncentracio",
+    "en": "#brain #neuroscience #learning #habits #focus",
+    "pl": "#mozg #neuronauka #nauka #nawyki #koncentracja",
+    "cs": "#mozek #neurovedy #uceni #navyky #soustredeni",
+    "sr": "#mozak #neuronauka #ucenje #navike #koncentracija",
+    "tr": "#beyin #norobilim #ogrenme #aliskanliklar #odaklanma",
+    "es-419": "#cerebro #neurociencia #aprender #habitos #concentracion"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7634280557904661255"
+  },
+  "notes": "Déclinaison G2 de ch-011 (boîte du 09/12 : famille gagnante, « cómo entrenar tu cerebro (según la neurociencia) », 3,9 k vues en pt-BR chez @nicole.aprende860) : même promesse (muscler son cerveau), autres mots (« fortalecer » au lieu de « entrenar », « en 10 minutos al día » au lieu de « según la neurociencia ») ; tout le reste change (autres points, faits, images, musique, cta). Faits vérifiés : Park, Lodi-Smith, Drew et al. (2014, Psychological Science, University of Texas at Dallas, « Synapse Project ») : des adultes âgés qui apprennent pendant trois mois une activité exigeante (photographie numérique, couture) améliorent leur mémoire, pas ceux qui font des activités sociales ou faciles ; Hyde, Lerch, Norton, Forgeard, Winner, Evans et Schlaug (2009, Journal of Neuroscience, Harvard et Beth Israel Deaconess) : 15 mois de cours d'instrument chez des enfants d'environ six ans changent des régions du cerveau liées à l'audition et à la motricité des mains ; Moser, Schroder, Heeter, Moran et Lee (2011, Psychological Science, Michigan State University) : ceux qui croient que l'intelligence se développe portent plus d'attention à leurs erreurs et réussissent mieux après. Rien de médical. Angle de placement (angles.json, 02/12, appliqué dès aujourd'hui) : « la curiosité grandit avec des sujets qu'on ne connaît pas (histoire, philosophie, géopolitique), un cours à la fois », « the Sophia app » traduit. Slide Sophia (4) : LOGO, cta B. Images : 9 Seedream (IRM, objets, mains sans visage) et 5 de la banque ; la slide Sophia sans personne (une lampe sur un livre ouvert).",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/photos/s42-irm.jpg"
+        },
+        {
+          "image": "images/photos/s26-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s42-cerebro.jpg"
+        },
+        {
+          "image": "images/photos/s36-irm.jpg"
+        },
+        {
+          "image": "images/photos/s24-coupes.jpg"
+        },
+        {
+          "image": "images/photos/s37-irm.jpg"
+        }
+      ],
+      "es": {
+        "haut": "cómo fortalecer tu",
+        "mot": "CEREBRO",
+        "note": "(en 10 minutos al día)"
+      },
+      "fr": {
+        "haut": "comment muscler ton",
+        "mot": "CERVEAU",
+        "note": "(en 10 minutes par jour)"
+      },
+      "it": {
+        "haut": "come rafforzare il tuo",
+        "mot": "CERVELLO",
+        "note": "(in 10 minuti al giorno)"
+      },
+      "pt-BR": {
+        "haut": "como fortalecer seu",
+        "mot": "CÉREBRO",
+        "note": "(em 10 minutos por dia)"
+      },
+      "de": {
+        "haut": "so stärkst du dein",
+        "mot": "GEHIRN",
+        "note": "(in 10 minuten am tag)"
+      },
+      "ro": {
+        "haut": "cum să-ți întărești",
+        "mot": "CREIERUL",
+        "note": "(în 10 minute pe zi)"
+      },
+      "hu": {
+        "haut": "hogyan erősítsd az",
+        "mot": "AGYAD",
+        "note": "(napi 10 perccel)"
+      },
+      "en": {
+        "haut": "how to strengthen your",
+        "mot": "BRAIN",
+        "note": "(in 10 minutes a day)"
+      },
+      "pl": {
+        "haut": "jak wzmocnić swój",
+        "mot": "MÓZG",
+        "note": "(w 10 minut dziennie)"
+      },
+      "cs": {
+        "haut": "jak posílit svůj",
+        "mot": "MOZEK",
+        "note": "(za 10 minut denně)"
+      },
+      "sr": {
+        "haut": "kako da ojačaš svoj",
+        "mot": "MOZAK",
+        "note": "(za 10 minuta dnevno)"
+      },
+      "tr": {
+        "haut": "beynini",
+        "mot": "GÜÇLENDİR",
+        "note": "(günde 10 dakikayla)"
+      },
+      "es-419": {
+        "haut": "cómo fortalecer tu",
+        "mot": "CEREBRO",
+        "note": "(en 10 minutos al día)"
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s42-camara.jpg"
+        },
+        {
+          "image": "images/photos/s42-costura.jpg"
+        }
+      ],
+      "es": {
+        "titre": "aprende algo difícil",
+        "paragraphes": [
+          "para que tu cerebro **se active de verdad**, tiene que costarte un poco.",
+          "en un estudio de 2014 en texas, unos adultos mayores **aprendieron fotografía digital o costura** durante tres meses. otros hacían solo **actividades sociales o fáciles**.",
+          "los que aprendieron algo difícil **mejoraron su memoria**. los demás, **no**."
+        ]
+      },
+      "fr": {
+        "titre": "choisis le difficile",
+        "paragraphes": [
+          "pour que ton cerveau **s'active vraiment**, ça doit te demander un effort.",
+          "dans une étude de 2014 au texas, des adultes âgés ont **appris la photo numérique ou la couture** pendant trois mois. d'autres faisaient seulement **des activités sociales ou faciles**.",
+          "ceux qui ont appris un truc difficile **ont amélioré leur mémoire**. les autres, **non**."
+        ]
+      },
+      "it": {
+        "titre": "sfida il cervello",
+        "paragraphes": [
+          "perché il cervello **si attivi davvero**, deve costarti un po' di fatica.",
+          "in uno studio del 2014 in texas, alcuni adulti anziani **impararono fotografia digitale o cucito** per tre mesi. altri facevano solo **attività sociali o facili**.",
+          "chi imparò qualcosa di difficile **migliorò la memoria**. gli altri, **no**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "aprende algo difícil",
+        "paragraphes": [
+          "pra seu cérebro **se ativar de verdade**, precisa dar um pouco de trabalho.",
+          "num estudo de 2014 no texas, adultos mais velhos **aprenderam fotografia digital ou costura** durante três meses. outros faziam só **atividades sociais ou fáceis**.",
+          "quem aprendeu algo difícil **melhorou a memória**. os outros, **não**."
+        ]
+      },
+      "de": {
+        "titre": "lern etwas schweres",
+        "paragraphes": [
+          "damit dein gehirn **wirklich anspringt**, muss es dich etwas kosten.",
+          "in einer studie von 2014 in texas **lernten ältere erwachsene drei monate lang digitale fotografie oder nähen**. andere machten nur **soziale oder leichte aktivitäten**.",
+          "wer etwas schweres lernte, **verbesserte sein gedächtnis**. die anderen, **nicht**."
+        ]
+      },
+      "ro": {
+        "titre": "învață ceva dificil",
+        "paragraphes": [
+          "ca să se activeze **cu adevărat**, creierul trebuie să facă un efort.",
+          "într-un studiu din 2014, în texas, niște adulți în vârstă au **învățat fotografie digitală sau croitorie** timp de trei luni. alții făceau doar **activități sociale sau ușoare**.",
+          "cei care au învățat ceva dificil **și-au îmbunătățit memoria**. ceilalți, **nu**."
+        ]
+      },
+      "hu": {
+        "titre": "tanulj valami nehezet",
+        "paragraphes": [
+          "hogy az agyad **igazán beinduljon**, kell, hogy egy kicsit megerőltessen.",
+          "egy 2014-es texasi kutatásban idősebb felnőttek három hónapig **digitális fotózást vagy varrást tanultak**. mások csak **társas vagy könnyű tevékenységeket** végeztek.",
+          "akik valami nehezet tanultak, **javult a memóriájuk**. a többieké **nem**."
+        ]
+      },
+      "en": {
+        "titre": "learn something hard",
+        "paragraphes": [
+          "for your brain to **really switch on**, it has to cost you a little effort.",
+          "in a 2014 study in texas, older adults **learned digital photography or quilting** for three months. others did only **social or easy activities**.",
+          "those who learned something hard **improved their memory**. the others, **didn't**."
+        ]
+      },
+      "pl": {
+        "titre": "naucz się trudnego",
+        "paragraphes": [
+          "żeby twój mózg **naprawdę ruszył**, musi cię to trochę kosztować.",
+          "w badaniu z 2014 roku w teksasie starsi dorośli przez trzy miesiące **uczyli się fotografii cyfrowej albo szycia**. inni robili tylko **rzeczy towarzyskie lub łatwe**.",
+          "ci, którzy nauczyli się czegoś trudnego, **poprawili pamięć**. pozostali, **nie**."
+        ]
+      },
+      "cs": {
+        "titre": "nauč se něco těžkého",
+        "paragraphes": [
+          "aby se tvůj mozek **opravdu rozjel**, musí tě to trochu stát.",
+          "ve studii z roku 2014 v texasu se starší dospělí tři měsíce **učili digitální fotografii nebo šití**. jiní dělali jen **společenské nebo snadné činnosti**.",
+          "ti, kdo se naučili něco těžkého, **zlepšili paměť**. ostatní **ne**."
+        ]
+      },
+      "sr": {
+        "titre": "nauči nešto teško",
+        "paragraphes": [
+          "da bi se tvoj mozak **zaista pokrenuo**, mora malo da te košta.",
+          "u studiji iz 2014. u teksasu stariji odrasli su tri meseca **učili digitalnu fotografiju ili šivenje**. drugi su radili samo **društvene ili lake aktivnosti**.",
+          "oni koji su naučili nešto teško **poboljšali su pamćenje**. ostali, **nisu**."
+        ]
+      },
+      "tr": {
+        "titre": "zor bir şey öğren",
+        "paragraphes": [
+          "beyninin **gerçekten devreye girmesi** için seni biraz zorlaması gerekir.",
+          "2014'te teksas'ta yapılan bir çalışmada yaşlı yetişkinler üç ay boyunca **dijital fotoğrafçılık veya dikiş öğrendi**. diğerleri yalnızca **sosyal ya da kolay etkinlikler** yaptı.",
+          "zor bir şey öğrenenlerin **hafızası gelişti**. diğerlerinin **gelişmedi**."
+        ]
+      },
+      "es-419": {
+        "titre": "aprende algo difícil",
+        "paragraphes": [
+          "para que tu cerebro **se active de verdad**, tiene que costarte un poco.",
+          "en un estudio de 2014 en texas, unos adultos mayores **aprendieron fotografía digital o costura** durante tres meses. otros hacían solo **actividades sociales o fáciles**.",
+          "los que aprendieron algo difícil **mejoraron su memoria**. los demás, **no**."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/photos/s42-piano.jpg"
+        },
+        {
+          "image": "images/photos/s42-violin.jpg"
+        }
+      ],
+      "es": {
+        "titre": "toca un instrumento",
+        "paragraphes": [
+          "en boston, unos niños de seis años empezaron **clases de música**. otros no.",
+          "tras **quince meses**, los que tocaban tenían **cambios en el cerebro**, en zonas del oído y del movimiento de las manos.",
+          "no hace falta ser un genio: **practicar cada día** ya cambia cosas."
+        ]
+      },
+      "fr": {
+        "titre": "joue d'un instrument",
+        "paragraphes": [
+          "à boston, des enfants de six ans ont commencé **des cours de musique**. d'autres non.",
+          "au bout de **quinze mois**, ceux qui jouaient avaient **des changements dans le cerveau**, dans des zones de l'ouïe et du mouvement des mains.",
+          "pas besoin d'être un génie: **pratiquer chaque jour** change déjà des choses."
+        ]
+      },
+      "it": {
+        "titre": "suona uno strumento",
+        "paragraphes": [
+          "a boston, alcuni bambini di sei anni iniziarono **lezioni di musica**. altri no.",
+          "dopo **quindici mesi**, chi suonava aveva **cambiamenti nel cervello**, in aree dell'udito e del movimento delle mani.",
+          "non serve essere un genio: **esercitarsi ogni giorno** cambia già qualcosa."
+        ]
+      },
+      "pt-BR": {
+        "titre": "toca um instrumento",
+        "paragraphes": [
+          "em boston, crianças de seis anos começaram **aulas de música**. outras não.",
+          "depois de **quinze meses**, quem tocava tinha **mudanças no cérebro**, em áreas da audição e do movimento das mãos.",
+          "não precisa ser um gênio: **praticar todo dia** já muda coisas."
+        ]
+      },
+      "de": {
+        "titre": "spiel ein instrument",
+        "paragraphes": [
+          "in boston begannen sechsjährige kinder **musikunterricht**. andere nicht.",
+          "nach **fünfzehn monaten** hatten die musizierenden kinder **veränderungen im gehirn**, in bereichen für hören und handbewegung.",
+          "du musst kein genie sein: **täglich üben** verändert schon etwas."
+        ]
+      },
+      "ro": {
+        "titre": "cântă la un instrument",
+        "paragraphes": [
+          "la boston, niște copii de șase ani au început **lecții de muzică**. alții nu.",
+          "după **cincisprezece luni**, cei care cântau aveau **schimbări în creier**, în zonele auzului și ale mișcării mâinilor.",
+          "nu trebuie să fii geniu: **să exersezi zilnic** schimbă deja ceva."
+        ]
+      },
+      "hu": {
+        "titre": "játssz hangszeren",
+        "paragraphes": [
+          "bostonban hatéves gyerekek **zeneórákat** kezdtek. mások nem.",
+          "**tizenöt hónap** után akik játszottak, **az agyuk megváltozott**, a hallásért és a kézmozgásért felelős területeken.",
+          "nem kell zseninek lenned: **a napi gyakorlás** is változtat."
+        ]
+      },
+      "en": {
+        "titre": "play an instrument",
+        "paragraphes": [
+          "in boston, six-year-old children started **music lessons**. others didn't.",
+          "after **fifteen months**, the ones who played had **changes in the brain**, in areas for hearing and hand movement.",
+          "you don't need to be a genius: **practicing every day** already changes things."
+        ]
+      },
+      "pl": {
+        "titre": "graj na instrumencie",
+        "paragraphes": [
+          "w bostonie sześcioletnie dzieci zaczęły **lekcje muzyki**. inne nie.",
+          "po **piętnastu miesiącach** te, które grały, miały **zmiany w mózgu**, w obszarach słuchu i ruchu rąk.",
+          "nie musisz być geniuszem: **ćwiczenie codziennie** już coś zmienia."
+        ]
+      },
+      "cs": {
+        "titre": "hraj na nástroj",
+        "paragraphes": [
+          "v bostonu začaly šestileté děti **hudební lekce**. jiné ne.",
+          "po **patnácti měsících** měly ty, které hrály, **změny v mozku** v oblastech sluchu a pohybu rukou.",
+          "nemusíš být génius: **cvičit každý den** už něco změní."
+        ]
+      },
+      "sr": {
+        "titre": "sviraj instrument",
+        "paragraphes": [
+          "u bostonu su šestogodišnja deca počela **časove muzike**. druga nisu.",
+          "posle **petnaest meseci** ona koja su svirala imala su **promene u mozgu**, u oblastima sluha i pokreta ruku.",
+          "ne moraš biti genije: **vežbanje svaki dan** već nešto menja."
+        ]
+      },
+      "tr": {
+        "titre": "bir enstrüman çal",
+        "paragraphes": [
+          "boston'da altı yaşındaki çocuklar **müzik derslerine** başladı. diğerleri başlamadı.",
+          "**on beş ay** sonra çalanların beyninde, işitme ve el hareketi bölgelerinde **değişiklikler** vardı.",
+          "dahi olman gerekmez: **her gün çalışmak** bile bir şeyleri değiştirir."
+        ]
+      },
+      "es-419": {
+        "titre": "toca un instrumento",
+        "paragraphes": [
+          "en boston, unos niños de seis años empezaron **clases de música**. otros no.",
+          "tras **quince meses**, los que tocaban tenían **cambios en el cerebro**, en zonas del oído y del movimiento de las manos.",
+          "no hace falta ser un genio: **practicar cada día** ya cambia cosas."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "photos": [
+        {
+          "image": "images/photos/s42-lampara.jpg"
+        }
+      ],
+      "es": {
+        "titre": "un tema nuevo cada día",
+        "paragraphes": [
+          "tu cerebro se despierta con **lo que no conoce**.",
+          "por la noche, en vez de abrir tiktok, elijo un tema que no sé en **la app Sophia**: historia, filosofía, geopolítica. **un curso corto cada vez**.",
+          "**10 minutos y un quiz**: así entreno la curiosidad."
+        ]
+      },
+      "fr": {
+        "titre": "un sujet nouveau par jour",
+        "paragraphes": [
+          "ton cerveau se réveille avec **ce qu'il ne connaît pas**.",
+          "le soir, au lieu d'ouvrir tiktok, je choisis un sujet que je ne connais pas sur **l'app Sophia**: histoire, philosophie, géopolitique. **un cours court à la fois**.",
+          "**10 minutes et un quiz**: c'est comme ça que j'entraîne ma curiosité."
+        ]
+      },
+      "it": {
+        "titre": "un tema nuovo al giorno",
+        "paragraphes": [
+          "il cervello si sveglia con **ciò che non conosce**.",
+          "la sera, invece di aprire tiktok, scelgo un tema che non conosco sull'**app Sophia**: storia, filosofia, geopolitica. **un corso breve alla volta**.",
+          "**10 minuti e un quiz**: così alleno la curiosità."
+        ]
+      },
+      "pt-BR": {
+        "titre": "um tema novo por dia",
+        "paragraphes": [
+          "seu cérebro acorda com **o que não conhece**.",
+          "à noite, em vez de abrir o tiktok, escolho um tema que não sei no **app Sophia**: história, filosofia, geopolítica. **um curso curto de cada vez**.",
+          "**10 minutos e um quiz**: é assim que treino a curiosidade."
+        ]
+      },
+      "de": {
+        "titre": "jeden tag was neues",
+        "paragraphes": [
+          "dein gehirn wird wach von **dem, was es nicht kennt**.",
+          "abends wähle ich statt tiktok ein thema, das ich nicht kenne, in der **app Sophia**: geschichte, philosophie, geopolitik. **ein kurzer kurs nach dem anderen**.",
+          "**10 minuten und ein quiz**: so trainiere ich meine neugier."
+        ]
+      },
+      "ro": {
+        "titre": "o temă nouă în fiecare zi",
+        "paragraphes": [
+          "creierul tău se trezește cu **ce nu cunoaște**.",
+          "seara, în loc să deschid tiktok, aleg o temă pe care n-o știu în **aplicația Sophia**: istorie, filozofie, geopolitică. **un curs scurt pe rând**.",
+          "**10 minute și un quiz**: așa îmi antrenez curiozitatea."
+        ]
+      },
+      "hu": {
+        "titre": "minden nap egy új téma",
+        "paragraphes": [
+          "az agyad **attól ébred fel, amit nem ismer**.",
+          "este a tiktok helyett választok egy témát, amit nem ismerek, a **Sophia appban**: történelem, filozófia, geopolitika. **egyszerre egy rövid kurzus**.",
+          "**10 perc és egy kvíz**: így edzem a kíváncsiságot."
+        ]
+      },
+      "en": {
+        "titre": "a new topic every day",
+        "paragraphes": [
+          "your brain wakes up with **what it doesn't know**.",
+          "at night, instead of opening tiktok, i pick a topic i don't know in **the Sophia app**: history, philosophy, geopolitics. **one short course at a time**.",
+          "**10 minutes and a quiz**: that's how i train curiosity."
+        ]
+      },
+      "pl": {
+        "titre": "nowy temat codziennie",
+        "paragraphes": [
+          "twój mózg budzi się od **tego, czego nie zna**.",
+          "wieczorem zamiast otwierać tiktoka wybieram temat, którego nie znam, w **aplikacji Sophia**: historia, filozofia, geopolityka. **jeden krótki kurs naraz**.",
+          "**10 minut i quiz**: tak trenuję ciekawość."
+        ]
+      },
+      "cs": {
+        "titre": "nové téma každý den",
+        "paragraphes": [
+          "tvůj mozek se probouzí z **toho, co nezná**.",
+          "večer místo otevírání tiktoku vybírám téma, které neznám, v **aplikaci Sophia**: historie, filozofie, geopolitika. **jeden krátký kurz po druhém**.",
+          "**10 minut a kvíz**: tak trénuji zvědavost."
+        ]
+      },
+      "sr": {
+        "titre": "nova tema svaki dan",
+        "paragraphes": [
+          "tvoj mozak se budi od **onoga što ne poznaje**.",
+          "uveče umesto da otvorim tiktok biram temu koju ne znam u **aplikaciji Sophia**: istorija, filozofija, geopolitika. **jedan kratak kurs odjednom**.",
+          "**10 minuta i kviz**: tako treniram radoznalost."
+        ]
+      },
+      "tr": {
+        "titre": "her gün yeni bir konu",
+        "paragraphes": [
+          "beynin **bilmediği şeyle** uyanır.",
+          "akşam tiktok açmak yerine **Sophia uygulamasında** bilmediğim bir konu seçiyorum: tarih, felsefe, jeopolitik. **her seferinde kısa bir ders**.",
+          "**10 dakika ve bir test**: merakı böyle eğitiyorum."
+        ]
+      },
+      "es-419": {
+        "titre": "un tema nuevo cada día",
+        "paragraphes": [
+          "tu cerebro se despierta con **lo que no conoce**.",
+          "por la noche, en vez de abrir tiktok, elijo un tema que no sé en **la app Sophia**: historia, filosofía, geopolítica. **un curso corto cada vez**.",
+          "**10 minutos y un quiz**: así entreno la curiosidad."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "mise": "bas",
+      "photos": [
+        {
+          "image": "images/photos/s42-papel.jpg"
+        },
+        {
+          "image": "images/photos/s42-pizarra.jpg"
+        }
+      ],
+      "es": {
+        "titre": "equivócate.",
+        "paragraphes": [
+          "en un estudio de 2011, unos estudiantes que creían que **la inteligencia se puede desarrollar** prestaron **más atención a sus errores**.",
+          "y después de equivocarse, **acertaban más**.",
+          "un error es **cuando más aprendes**: no huyas de él."
+        ]
+      },
+      "fr": {
+        "titre": "trompe-toi.",
+        "paragraphes": [
+          "dans une étude de 2011, des étudiants qui croyaient que **l'intelligence peut se développer** ont prêté **plus d'attention à leurs erreurs**.",
+          "et après s'être trompés, **ils réussissaient mieux**.",
+          "une erreur, c'est **le moment où tu apprends le plus**: ne la fuis pas."
+        ]
+      },
+      "it": {
+        "titre": "sbaglia.",
+        "paragraphes": [
+          "in uno studio del 2011, alcuni studenti che credevano che **l'intelligenza si possa sviluppare** prestarono **più attenzione ai propri errori**.",
+          "e dopo aver sbagliato, **rispondevano meglio**.",
+          "un errore è **quando impari di più**: non scappare."
+        ]
+      },
+      "pt-BR": {
+        "titre": "erra.",
+        "paragraphes": [
+          "num estudo de 2011, estudantes que acreditavam que **a inteligência pode ser desenvolvida** prestaram **mais atenção aos próprios erros**.",
+          "e depois de errar, **acertavam mais**.",
+          "um erro é **quando você mais aprende**: não foge dele."
+        ]
+      },
+      "de": {
+        "titre": "mach fehler.",
+        "paragraphes": [
+          "in einer studie von 2011 achteten studierende, die glaubten, dass **intelligenz sich entwickeln lässt**, **mehr auf ihre fehler**.",
+          "und nach einem fehler **lagen sie öfter richtig**.",
+          "ein fehler ist **der moment, in dem du am meisten lernst**: lauf nicht davor weg."
+        ]
+      },
+      "ro": {
+        "titre": "greșește.",
+        "paragraphes": [
+          "într-un studiu din 2011, niște studenți care credeau că **inteligența se poate dezvolta** au fost **mai atenți la greșelile lor**.",
+          "iar după ce greșeau, **răspundeau mai bine**.",
+          "o greșeală e **momentul în care înveți cel mai mult**: nu fugi de ea."
+        ]
+      },
+      "hu": {
+        "titre": "hibázz.",
+        "paragraphes": [
+          "egy 2011-es kutatásban azok a diákok, akik hitték, hogy **az intelligencia fejleszthető**, **jobban figyeltek a hibáikra**.",
+          "és hibázás után **pontosabban válaszoltak**.",
+          "a hiba az, **amikor a legtöbbet tanulsz**: ne fuss el előle."
+        ]
+      },
+      "en": {
+        "titre": "make mistakes.",
+        "paragraphes": [
+          "in a 2011 study, students who believed **intelligence can be developed** paid **more attention to their mistakes**.",
+          "and after making a mistake, **they did better**.",
+          "a mistake is **when you learn the most**: don't run from it."
+        ]
+      },
+      "pl": {
+        "titre": "popełniaj błędy.",
+        "paragraphes": [
+          "w badaniu z 2011 roku studenci, którzy wierzyli, że **inteligencję można rozwijać**, zwracali **więcej uwagi na własne błędy**.",
+          "a po błędzie **radzili sobie lepiej**.",
+          "błąd to **moment, w którym uczysz się najwięcej**: nie uciekaj od niego."
+        ]
+      },
+      "cs": {
+        "titre": "dělej chyby.",
+        "paragraphes": [
+          "ve studii z roku 2011 studenti, kteří věřili, že **inteligenci lze rozvíjet**, věnovali **víc pozornosti svým chybám**.",
+          "a po chybě **odpovídali líp**.",
+          "chyba je **chvíle, kdy se učíš nejvíc**: neutíkej před ní."
+        ]
+      },
+      "sr": {
+        "titre": "greši.",
+        "paragraphes": [
+          "u studiji iz 2011. studenti koji su verovali da se **inteligencija može razvijati** obraćali su **više pažnje na svoje greške**.",
+          "a posle greške **bolje su odgovarali**.",
+          "greška je **trenutak kad najviše učiš**: ne beži od nje."
+        ]
+      },
+      "tr": {
+        "titre": "hata yap.",
+        "paragraphes": [
+          "2011'de bir çalışmada **zekânın geliştirilebileceğine** inanan öğrenciler **hatalarına daha çok dikkat etti**.",
+          "ve hata yaptıktan sonra **daha iyi cevap verdiler**.",
+          "hata **en çok öğrendiğin andır**: ondan kaçma."
+        ]
+      },
+      "es-419": {
+        "titre": "equivócate.",
+        "paragraphes": [
+          "en un estudio de 2011, unos estudiantes que creían que **la inteligencia se puede desarrollar** prestaron **más atención a sus errores**.",
+          "y después de equivocarse, **acertaban más**.",
+          "un error es **cuando más aprendes**: no huyas de él."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "photos": [
+        {
+          "image": "images/photos/s42-bosque.jpg"
+        }
+      ],
+      "es": {
+        "titre": "tu cerebro se entrena.",
+        "paragraphes": [
+          "no es fijo: **cambia con lo que haces**.",
+          "aprende algo difícil, **practica cada día** y equivócate sin miedo.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **aprende algo difícil hoy**."
+        ]
+      },
+      "fr": {
+        "titre": "ton cerveau s'entraîne.",
+        "paragraphes": [
+          "il n'est pas figé: **il change avec ce que tu fais**.",
+          "apprends un truc difficile, **pratique chaque jour** et trompe-toi sans peur.",
+          "laquelle tu vas tester en premier? commente le numéro.",
+          "enregistre-le et **apprends un truc difficile aujourd'hui**."
+        ]
+      },
+      "it": {
+        "titre": "il cervello si allena.",
+        "paragraphes": [
+          "non è fisso: **cambia con quello che fai**.",
+          "impara qualcosa di difficile, **esercitati ogni giorno** e sbaglia senza paura.",
+          "quale provi per primo? scrivi il numero nei commenti.",
+          "salvalo e **impara qualcosa di difficile oggi**."
+        ]
+      },
+      "pt-BR": {
+        "titre": "seu cérebro se treina.",
+        "paragraphes": [
+          "ele não é fixo: **muda com o que você faz**.",
+          "aprende algo difícil, **pratica todo dia** e erra sem medo.",
+          "qual você vai testar primeiro? comenta o número.",
+          "salva e **aprende algo difícil hoje**."
+        ]
+      },
+      "de": {
+        "titre": "dein gehirn ist trainierbar.",
+        "paragraphes": [
+          "es ist nicht festgelegt: **es verändert sich mit dem, was du tust**.",
+          "lern etwas schweres, **üb täglich** und mach fehler ohne angst.",
+          "welchen probierst du zuerst? kommentier die nummer.",
+          "speicher es und **lern heute etwas schweres**."
+        ]
+      },
+      "ro": {
+        "titre": "creierul se antrenează.",
+        "paragraphes": [
+          "nu e fix: **se schimbă cu ce faci**.",
+          "învață ceva dificil, **exersează zilnic** și greșește fără frică.",
+          "pe care îl încerci primul? scrie numărul în comentarii.",
+          "salvează-l și **învață azi ceva dificil**."
+        ]
+      },
+      "hu": {
+        "titre": "az agyad edzhető.",
+        "paragraphes": [
+          "nem rögzített: **azzal változik, amit csinálsz**.",
+          "tanulj valami nehezet, **gyakorolj naponta**, és hibázz félelem nélkül.",
+          "melyiket próbálod ki először? írd meg kommentben a számot.",
+          "mentsd el, és **tanulj ma valami nehezet**."
+        ]
+      },
+      "en": {
+        "titre": "your brain can be trained.",
+        "paragraphes": [
+          "it's not fixed: **it changes with what you do**.",
+          "learn something hard, **practice every day** and make mistakes without fear.",
+          "which one will you try first? comment the number.",
+          "save it and **learn something hard today**."
+        ]
+      },
+      "pl": {
+        "titre": "mózg można trenować.",
+        "paragraphes": [
+          "nie jest stały: **zmienia się przez to, co robisz**.",
+          "naucz się czegoś trudnego, **ćwicz codziennie** i błądź bez strachu.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **naucz się dziś czegoś trudnego**."
+        ]
+      },
+      "cs": {
+        "titre": "mozek se dá trénovat.",
+        "paragraphes": [
+          "není pevně daný: **mění se tím, co děláš**.",
+          "nauč se něco těžkého, **cvič každý den** a chyb se beze strachu.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **nauč se dnes něco těžkého**."
+        ]
+      },
+      "sr": {
+        "titre": "mozak se može trenirati.",
+        "paragraphes": [
+          "nije nepromenljiv: **menja se onim što radiš**.",
+          "nauči nešto teško, **vežbaj svaki dan** i greši bez straha.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **nauči danas nešto teško**."
+        ]
+      },
+      "tr": {
+        "titre": "beyin eğitilir.",
+        "paragraphes": [
+          "sabit değil: **yaptıklarınla değişir**.",
+          "zor bir şey öğren, **her gün çalış** ve korkmadan hata yap.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün zor bir şey öğren**."
+        ]
+      },
+      "es-419": {
+        "titre": "tu cerebro se entrena.",
+        "paragraphes": [
+          "no es fijo: **cambia con lo que haces**.",
+          "aprende algo difícil, **practica cada día** y equivócate sin miedo.",
+          "¿cuál vas a probar primero? comenta el número.",
+          "guárdalo y **aprende algo difícil hoy**."
+        ]
+      }
+    }
+  ]
+}

@@ -47,16 +47,18 @@ export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type Style = { police: string; taille: number; espace: number; pas: number; min: number; lignes: number; casse?: "majuscules" };
 /** Leurs réglages, mesurés sur leurs slides (01/12). */
-const STYLE: Record<"titre" | "serif" | "tiktok", Style> = {
+const STYLE: Record<"titre" | "serif" | "tiktok" | "etiquette", Style> = {
   titre: { police: POLICE.titre, taille: 72, espace: 0.01, pas: 1.35, min: 0.7, lignes: 4, casse: "majuscules" },
   serif: { police: POLICE.serif, taille: 40, espace: 0, pas: 1.12, min: 0.7, lignes: 4 },
   tiktok: { police: POLICE.tiktok, taille: 42, espace: 0, pas: 1.22, min: 0.7, lignes: 6 },
+  // Leurs jours (@recetassaludables_3, 24/06) : l'étiquette blanche de TikTok, texte noir.
+  etiquette: { police: POLICE.tiktok, taille: 58, espace: 0, pas: 1.2, min: 0.7, lignes: 1 },
 };
 
 export type Effacement = "masque" | "miroir" | "rangs" | "aucun" | [number, number];
 export type Zone = {
   id: string;
-  type: "titre" | "serif" | "tiktok" | "calyra" | "image" | "masque" | "efface" | "flou";
+  type: "titre" | "serif" | "tiktok" | "etiquette" | "calyra" | "image" | "masque" | "efface" | "flou";
   /** x, y, largeur, hauteur, dans sa slide ramenée à 1080 px de large. */
   box: [number, number, number, number];
   /** Taille de départ ; sinon celle du type. */
@@ -81,6 +83,8 @@ export type Zone = {
   grain?: number;
   /** `tiktok` : en SemiBold. */
   gras?: boolean;
+  /** `tiktok` : l'épaisseur du cerne noir, en part de la taille (0,09 par défaut ; leurs légendes épaisses : 0,15). */
+  cerne?: number;
 };
 /** Les libellés de la capture de Calyra, dans la langue du compte. */
 export type TexteCalyra = {
@@ -115,7 +119,7 @@ export type Post = {
 export function lirePost(id: string): Post {
   return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
 }
-const AVEC_TEXTE = new Set(["titre", "serif", "tiktok"]);
+const AVEC_TEXTE = new Set(["titre", "serif", "tiktok", "etiquette"]);
 type Textes = Record<string, string> & { carte?: TexteCalyra };
 export const textes = (s: Slide, langue: string) => s[langue] as Textes | undefined;
 const carteComplete = (c?: TexteCalyra) => !!c && c.jours?.length === 7 && [c.mois, c.calories, c.proteines, c.lipides, c.glucides, c.micronutriments, c.voir_tout, c.calcium, ...c.jours].every((v) => typeof v === "string" && v.trim() !== "");
@@ -701,6 +705,52 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     const couleur = z.couleur ?? (z.type === "tiktok" ? "cerne" : "sombre");
+    if (z.type === "etiquette") {
+      // Leur étiquette effacée en entier (sa box la serre, 4 px autour), puis la nôtre,
+      // à sa hauteur, centrée au même endroit, à la largeur du texte de la langue.
+      const methode: Effacement = z.efface ?? "rangs";
+      if (src && methode !== "aucun") {
+        if (methode === "rangs") rangs(ctx, z.box);
+        else if (methode === "masque" || methode === "miroir") retoucher(ctx, z.box, "clair", z.coupes, methode === "miroir" ? "miroir" : "diffusion", 100, z.grain ?? 0);
+        else rapiecer(ctx, src, z.box, methode, z.contour);
+      }
+      const texte = t[z.id];
+      if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
+      const st = STYLE.etiquette;
+      const marge = 4, pad = 29; // marge : leur étiquette dans sa box
+      let taille = z.taille ?? st.taille;
+      let lignes = [texte];
+      if (src) {
+        // Sur leur slide : une ligne, à leur hauteur d'étiquette.
+        police(ctx, st.police, taille, 0);
+        while (ctx.measureText(texte).width + 2 * pad > L - 120 && taille > st.taille * st.min) police(ctx, st.police, --taille, 0);
+      } else {
+        // Sur la slide ajoutée : le bloc tient dans sa box, sur plusieurs lignes au besoin.
+        const r = ajuste(ctx, { ...st, lignes: 5 }, texte, taille, l - 2 * pad, h - 2 * marge - 30, `${ou} ${z.id}`);
+        taille = r.taille;
+        lignes = r.lignes;
+        police(ctx, st.police, taille, 0);
+      }
+      const cap = ctx.measureText("H").actualBoundingBoxAscent;
+      const pasL = taille * 1.22;
+      // Sur leur slide, la nôtre couvre toute la leur (sa box moins 1 px) : rien de la leur
+      // ni de la retouche ne dépasse ; un mot plus long l'élargit, à leurs marges.
+      const nat = Math.round(Math.max(...lignes.map((x) => ctx.measureText(x).width)) + 2 * pad);
+      const lw = src ? Math.max(nat, l - 2) : nat;
+      const hl = src ? h - 2 : Math.round((lignes.length - 1) * pasL + cap + taille * 0.78);
+      const cx = x + l / 2, cy = y + h / 2;
+      ctx.save();
+      ctx.fillStyle = "#FFFFFF";
+      ctx.beginPath();
+      ctx.roundRect(Math.round(cx - lw / 2), Math.round(cy - hl / 2), lw, hl, 11);
+      ctx.fill();
+      ctx.fillStyle = "#000000";
+      // Les capitales centrées dans l'étiquette, comme les leurs (accents et jambages débordent).
+      const base0 = cy - ((lignes.length - 1) * pasL) / 2 + cap / 2;
+      for (const [i, ln] of lignes.entries()) ctx.fillText(ln, cx - ctx.measureText(ln).width / 2, base0 + i * pasL);
+      ctx.restore();
+      continue;
+    }
     const sombre = couleur === "sombre";
     if (z.type !== "calyra" && src && z.efface !== "aucun") {
       const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
@@ -732,7 +782,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       if (z.type === "tiktok") {
         // Leur texte TikTok : blanc, cerné de noir.
         ctx.lineJoin = "round";
-        ctx.lineWidth = r.taille * 0.09;
+        ctx.lineWidth = r.taille * (z.cerne ?? 0.09);
         ctx.strokeStyle = "rgba(0,0,0,0.85)";
         ctx.strokeText(ln, lx, ly);
         ctx.fillStyle = "#FFFFFF";

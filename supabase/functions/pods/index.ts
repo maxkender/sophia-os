@@ -86,6 +86,12 @@
  *       Ouvre les originaux déjà validés aux applications de leur label autres
  *       que Sophia (UnSwipe, Micabo), comme le fait désormais la validation.
  *
+ *   { action: "releves_modeles" }   — admin (la page, à l'ajout d'un compte
+ *       modèle) ou cron `podz-releves-modeles` (chaque minute, s'il y a un
+ *       relevé en attente, 1020) : lance les runs Apify des comptes modèles
+ *       à relever (`podz_releves_modeles`) et écrit les posts des runs finis
+ *       dans `podz_posts_modeles`. Voir `releves_modeles.ts`.
+ *
  *   { action: "etat", pod }   — agent du pod (lecture seule) : file, rangs et
  *       vues des contenus en ligne (avec le r de chaque passage mûr), comptes
  *       du label par langue.
@@ -172,6 +178,7 @@ import {
 import { assertRole, aujourdhuiParis, chargerPrompt, corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 import { effetDeclaration } from "../_shared/podz_langues.ts";
 import { passagesPourTier, tierImport } from "../_shared/tierlist.ts";
+import { relevesModeles } from "./releves_modeles.ts";
 
 const BUCKET = "medias";
 
@@ -223,6 +230,12 @@ Deno.serve(async (request) => {
       if (acces instanceof Response) return acces;
       return body.action === "auto_valider" ? await autoValider(supabase) : await ouvrirApplicationsOriginaux(supabase);
     }
+    if (body?.action === "releves_modeles") {
+      // 1020 : les relevés des comptes modèles ajoutés (page d'un label, Bible), lancés et ramassés.
+      const acces = await assertRole(request, ["admin"]);
+      if (acces instanceof Response) return acces;
+      return await relevesModeles(supabase);
+    }
     if (body?.action === "valider" || body?.action === "rejeter") {
       const acces = await assertRole(request, ["admin"]);
       if (acces instanceof Response) return acces;
@@ -234,7 +247,7 @@ Deno.serve(async (request) => {
         ? await valider(supabase, String(body.id ?? ""), userId, tierForce)
         : await rejeter(supabase, String(body.id ?? ""), userId, body.motif ? String(body.motif) : null);
     }
-    return json({ ok: false, error: "action inconnue (deposer | etat | boite | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona)" }, 400);
+    return json({ ok: false, error: "action inconnue (deposer | etat | boite | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona | releves_modeles)" }, 400);
   } catch (e) {
     return json({ ok: false, error: messageErreur(e) }, 500);
   }
@@ -1393,8 +1406,9 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
 type RemakeDeclare = { tiktok_id: string; url: string; compte: string; vues: number; publie_le: string | null };
 
 /**
- * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé (10 k ou plus) d'un
- * compte modèle du podz, ni déjà refait, ni déjà dans le label, ni écarté (`podz_remake_valide`).
+ * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé d'un compte modèle du
+ * podz (au moins le palier de vues le plus bas, 3 k depuis 1016), ni déjà refait, ni déjà dans le
+ * label, ni écarté (`podz_remake_valide`).
  */
 async function remakeDeclare(
   supabase: Supabase,
@@ -1407,7 +1421,7 @@ async function remakeDeclare(
   if (!data) {
     return {
       code: "remake_inconnu",
-      message: "ce post n'est pas un post prouvé (10 k ou plus) d'un compte modèle du podz : prends-le dans npm run boite, « Posts prouvés à refaire »",
+      message: "ce post n'est pas un post à refaire d'un compte modèle du podz (pas assez de vues, ou pas un de ses comptes modèles) : prends-le dans npm run boite, « Posts prouvés à refaire »",
       statut: 400,
     };
   }

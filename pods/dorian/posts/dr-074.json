@@ -10,7 +10,11 @@
   "it": "5 invenzioni scoperte davvero per caso",
   "nl": "5 uitvindingen die echt per toeval zijn ontdekt",
   "pt-BR": "5 invenções descobertas totalmente por acaso",
-  "sr": "5 izuma koji su stvarno otkriveni slučajno"
+  "sr": "5 izuma koji su stvarno otkriveni slučajno",
+  "pl": "5 wynalazków, które naprawdę odkryto przypadkiem",
+  "cs": "5 vynálezů, které fakt vznikly náhodou",
+  "sk": "5 vynálezov, ktoré fakt vznikli náhodou",
+  "bg": "5 изобретения, открити наистина случайно"
  },
  "legendes": {
   "en": "#history #science #inventions #smarttok",
@@ -21,7 +25,11 @@
   "it": "#storia #scienza #invenzioni #curiosità",
   "nl": "#geschiedenis #wetenschap #uitvindingen #weetjes",
   "pt-BR": "#história #ciência #invenções #curiosidades",
-  "sr": "#istorija #nauka #izumi #zanimljivosti"
+  "sr": "#istorija #nauka #izumi #zanimljivosti",
+  "pl": "#historia #nauka #wynalazki #ciekawostki",
+  "cs": "#historie #věda #vynálezy #fakta",
+  "sk": "#história #veda #vynálezy #fakty",
+  "bg": "#история #наука #изобретения #факти"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -75,6 +83,26 @@
     "titre": "5 izuma koji su stvarno otkriveni slučajno",
     "image": "images/cerveau-24.jpg",
     "legende": "(sve je istina)"
+   },
+   "pl": {
+    "titre": "5 wynalazków, które naprawdę odkryto przypadkiem",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(wszystko prawda)"
+   },
+   "cs": {
+    "titre": "5 vynálezů, které fakt vznikly náhodou",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(všechno pravda)"
+   },
+   "sk": {
+    "titre": "5 vynálezov, ktoré fakt vznikli náhodou",
+    "image": "images/cerveau-37.jpg",
+    "legende": "(všetko pravda)"
+   },
+   "bg": {
+    "titre": "5 изобретения, открити наистина случайно",
+    "image": "images/cerveau-40.jpg",
+    "legende": "(всичко е вярно)"
    }
   },
   {
@@ -123,6 +151,26 @@
     "titre": "Penicilin",
     "texte": "1928. alexander fleming se vratio s odmora i video da je buđ ubila bakterije u jednoj od njegovih posuda. od te buđi nastao je penicilin",
     "image": "images/boite-petri.jpg"
+   },
+   "pl": {
+    "titre": "Penicylina",
+    "texte": "w 1928 alexander fleming wrócił z urlopu i zobaczył, że pleśń zabiła bakterie na jednej z jego szalek. ta pleśń stała się penicyliną",
+    "image": "images/boite-petri.jpg"
+   },
+   "cs": {
+    "titre": "Penicilin",
+    "texte": "v roce 1928 se alexander fleming vrátil z dovolené a zjistil, že plíseň zabila bakterie v jedné z jeho misek. z té plísně se stal penicilin",
+    "image": "images/boite-petri.jpg"
+   },
+   "sk": {
+    "titre": "Penicilín",
+    "texte": "v roku 1928 sa alexander fleming vrátil z dovolenky a zistil, že pleseň zabila baktérie v jednej z jeho misiek. z tej plesne sa stal penicilín",
+    "image": "images/boite-petri.jpg"
+   },
+   "bg": {
+    "titre": "Пеницилин",
+    "texte": "през 1928 г. александър флеминг се връща от отпуска и вижда, че мухъл е убил бактериите в една от паничките му. този мухъл става пеницилин",
+    "image": "images/boite-petri.jpg"
    }
   },
   {
@@ -170,6 +218,26 @@
    "sr": {
     "titre": "Rendgenski zraci",
     "texte": "1895. wilhelm röntgen je, dok je testirao katodnu cev, primetio da svetli ekran na drugom kraju laboratorije. nekoliko nedelja kasnije snimio je ruku svoje žene",
+    "image": "images/radiographie.jpg"
+   },
+   "pl": {
+    "titre": "Promienie X",
+    "texte": "w 1895 wilhelm röntgen, testując lampę katodową, zauważył świecący ekran po drugiej stronie laboratorium. kilka tygodni później prześwietlił dłoń żony",
+    "image": "images/radiographie.jpg"
+   },
+   "cs": {
+    "titre": "Rentgenové paprsky",
+    "texte": "v roce 1895 si wilhelm röntgen při testování katodové trubice všiml, že na druhé straně laboratoře svítí stínítko. o pár týdnů později zrentgenoval ruku své ženy",
+    "image": "images/radiographie.jpg"
+   },
+   "sk": {
+    "titre": "Röntgenové lúče",
+    "texte": "v roku 1895 si wilhelm röntgen pri testovaní katódovej trubice všimol, že na druhej strane laboratória svieti tienidlo. o pár týždňov neskôr zrentgenoval ruku svojej ženy",
+    "image": "images/radiographie.jpg"
+   },
+   "bg": {
+    "titre": "Рентгеновите лъчи",
+    "texte": "през 1895 г. вилхелм рьонтген тества катодна тръба и забелязва, че екран в другия край на лабораторията свети. седмици по-късно снима с лъчите ръката на жена си",
     "image": "images/radiographie.jpg"
    }
   },
@@ -220,6 +288,26 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. istorija nauke je puna ovakvih priča",
     "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut dziennie, lekcja napisana przez prawdziwego profesora, potem quiz. historia nauki jest pełna takich historii",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut denně, lekce od skutečného profesora a pak kvíz. dějiny vědy jsou plné takových příběhů",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút denne, lekcia od skutočného profesora a potom kvíz. dejiny vedy sú plné takýchto príbehov",
+    "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути на ден, урок, написан от истински професор, после куиз. историята на науката е пълна с такива истории",
+    "telephone": "cours"
    }
   },
   {
@@ -267,6 +355,26 @@
    "sr": {
     "titre": "Čičak traka",
     "texte": "1941. george de mestral se vratio iz šetnje sa čičkovima zalepljenim za psa. pod mikroskopom je video sićušne kukice. čičak traka je patentirana 1955.",
+    "image": "images/bardane.jpg"
+   },
+   "pl": {
+    "titre": "Rzep",
+    "texte": "w 1941 george de mestral wrócił ze spaceru z rzepami przyczepionymi do psa. pod mikroskopem zobaczył malutkie haczyki. rzep opatentowano w 1955",
+    "image": "images/bardane.jpg"
+   },
+   "cs": {
+    "titre": "Suchý zip",
+    "texte": "v roce 1941 se george de mestral vrátil z procházky se psem obaleným lopuchem. pod mikroskopem uviděl drobné háčky. suchý zip byl patentován v roce 1955",
+    "image": "images/bardane.jpg"
+   },
+   "sk": {
+    "titre": "Suchý zips",
+    "texte": "v roku 1941 sa george de mestral vrátil z prechádzky so psom obaleným lopúchom. pod mikroskopom uvidel drobné háčiky. suchý zips patentovali v roku 1955",
+    "image": "images/bardane.jpg"
+   },
+   "bg": {
+    "titre": "Велкро",
+    "texte": "през 1941 г. жорж дьо местрал се връща от разходка с репеи, полепнали по кучето му. под микроскоп вижда мънички кукички. велкрото е патентовано през 1955 г.",
     "image": "images/bardane.jpg"
    }
   },
@@ -316,6 +424,26 @@
     "titre": "Mikrotalasna",
     "texte": "1945. percy spencer je radio na radarima i primetio da mu se u džepu otopila čokoladica. iste godine podneta je prijava za patent",
     "image": "images/chocolat-fondu.jpg"
+   },
+   "pl": {
+    "titre": "Kuchenka mikrofalowa",
+    "texte": "w 1945 percy spencer pracował przy sprzęcie radarowym i zauważył, że w kieszeni topi mu się czekolada. patent zgłoszono jeszcze tego samego roku",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "cs": {
+    "titre": "Mikrovlnná trouba",
+    "texte": "v roce 1945 percy spencer pracoval na radarovém zařízení a všiml si, že se mu v kapse rozpouští čokoláda. patent podal ještě ten rok",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "sk": {
+    "titre": "Mikrovlnná rúra",
+    "texte": "v roku 1945 percy spencer pracoval na radarovom zariadení a všimol si, že sa mu vo vrecku topí čokoláda. patent podal ešte v ten rok",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "bg": {
+    "titre": "Микровълновата печка",
+    "texte": "през 1945 г. пърси спенсър работи по радарно оборудване и забелязва, че шоколадът в джоба му се топи. патентът е подаден същата година",
+    "image": "images/chocolat-fondu.jpg"
    }
   },
   {
@@ -363,6 +491,26 @@
    "sr": {
     "titre": "Saharin",
     "texte": "1879. constantin fahlberg je posle dana u laboratoriji zaboravio da opere ruke i primetio da mu je hleb sladak",
+    "image": "images/objets/pain.png"
+   },
+   "pl": {
+    "titre": "Sacharyna",
+    "texte": "w 1879 constantin fahlberg zapomniał umyć ręce po dniu w laboratorium i zauważył, że jego chleb jest słodki",
+    "image": "images/objets/pain.png"
+   },
+   "cs": {
+    "titre": "Sacharin",
+    "texte": "v roce 1879 constantin fahlberg zapomněl po dni v laboratoři umýt ruce a všiml si, že jeho chleba je sladký",
+    "image": "images/objets/pain.png"
+   },
+   "sk": {
+    "titre": "Sacharín",
+    "texte": "v roku 1879 constantin fahlberg zabudol po dni v laboratóriu umyť ruky a všimol si, že jeho chlieb je sladký",
+    "image": "images/objets/pain.png"
+   },
+   "bg": {
+    "titre": "Захарин",
+    "texte": "през 1879 г. константин фалберг забравя да си измие ръцете след ден в лабораторията и забелязва, че хлябът му е сладък",
     "image": "images/objets/pain.png"
    }
   }

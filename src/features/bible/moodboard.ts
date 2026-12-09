@@ -13,6 +13,7 @@
 import { CATALOGUE_APPLICATIONS } from "@/features/moteur/catalogueApplications";
 import { supabase } from "@/lib/supabase/client";
 
+import type { FicheStyle } from "./ficheStyle";
 import { handleDe } from "./parse";
 
 /** L'étape enregistrée sur le compte. « importe » est posée par le lancement ; l'onglet, lui, vient de la source. */
@@ -133,6 +134,8 @@ export interface CompteBible {
   meilleur_post_vues: number | null;
   abonnes: number | null;
   ajoute_at: string;
+  /** 08/12 (veille 0b) : sa fiche de style (grille visuelle), null tant qu'elle n'est pas relevée. */
+  style_profile?: FicheStyle | null;
 }
 
 export interface CarteLabel {
@@ -171,7 +174,7 @@ export interface CarteLabel {
 export const blocsVersesDans = (carte: CarteLabel, cartes: CarteLabel[]): CarteLabel[] =>
   cartes.filter((c) => c.rattachement?.fusion && c.rattachement.vers === carte.id && c.rattachement.comptes.length > 0);
 
-const COLONNES = "id, handle, etape, label_propose_id, autres_cartes, note_import, remarque, supprime_at, langue, posts, miniatures_statut, miniatures_erreur, vues_mediane, meilleur_post_vues, abonnes, ajoute_at";
+const COLONNES = "id, handle, etape, label_propose_id, autres_cartes, note_import, remarque, supprime_at, langue, posts, miniatures_statut, miniatures_erreur, vues_mediane, meilleur_post_vues, abonnes, ajoute_at, style_profile";
 const COLONNES_CARTE = "id, nom, titre, section, badge, description_da, label_id, ordre, statut, a_podzer, podz_valide_at, genre";
 
 /** Le genre des comptes d'un label. */

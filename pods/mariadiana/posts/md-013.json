@@ -18,7 +18,8 @@
   "hr": "Slike kojima su se smijali",
   "lv": "Gleznas, par kurām smējās",
   "ro": "Tablouri de care lumea a râs",
-  "pt-BR": "Pinturas de que as pessoas riam"
+  "pt-BR": "Pinturas de que as pessoas riam",
+  "cs": "Obrazy, kterým se lidé smáli"
  },
  "legendes": {
   "en": "#arthistory #painting #cezanne #manet #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #cezanne #manet #muzej",
   "lv": "#mākslasvēsture #glezniecība #cezanne #manet #muzejs",
   "ro": "#istoriaartei #pictura #cezanne #manet #muzeu",
-  "pt-BR": "#históriadaarte #pintura #cezanne #manet #museu"
+  "pt-BR": "#históriadaarte #pintura #cezanne #manet #museu",
+  "cs": "#dejinyumeni #malirstvi #cezanne #manet #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas de que as pessoas riam"
+   },
+   "cs": {
+    "titre": "Obrazy, kterým se lidé smáli"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "As moças da aldeia",
     "texte": "mostra as três irmãs de Courbet dando esmola a uma pequena vaqueira perto de Ornans. No Salão de 1852, os críticos riram das vacas minúsculas e chamaram as irmãs de vulgares. Courbet respondeu pintando ainda maior.",
+    "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Slečny z vesnice",
+    "texte": "ukazuje tři Courbetovy sestry, jak dávají almužnu malému pasáčkovi poblíž Ornans. Na Salonu roku 1852 se kritici smáli drobným kravám a sestry označili za vulgární. Courbet odpověděl tím, že maloval ještě větší.",
     "artiste": "Gustave Courbet"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Mademoiselle V. vestida de toureiro",
     "texte": "é a modelo Victorine Meurent vestida de matador. Exposto no Salão dos Recusados em 1863, ao lado do Almoço na relva de Manet, foi ridicularizado pelas cores chapadas e pela tourada flutuando ao fundo.",
     "artiste": "Édouard Manet"
+   },
+   "cs": {
+    "titre": "Slečna V. jako toreadorka",
+    "texte": "je modelka Victorine Meurentová převlečená za matadora. Obraz vystavený roku 1863 v Salonu odmítnutých vedle Manetovy Snídaně v trávě byl vysmíván pro své ploché barvy a býčí zápas vznášející se v pozadí.",
+    "artiste": "Édouard Manet"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Montanha Sainte-Victoire",
     "texte": "é a montanha que Cézanne pintou sem parar no fim da vida, depois de décadas sendo ridicularizado em Paris. Ele queria tornar a pintura tão sólida quanto a arte dos museus. Aprendi a ver como a montanha inteira é feita de pequenos blocos de cor no app Artura, uma obra por dia com a sua história.",
     "artiste": "Paul Cézanne"
+   },
+   "cs": {
+    "titre": "Hora Sainte-Victoire",
+    "texte": "je hora, kterou Cézanne maloval znovu a znovu na konci života, po desetiletích posměchu v Paříži. Chtěl, aby malba byla stejně pevná jako umění v muzeích. V aplikaci Artura jsem se naučila vidět, jak je celá hora postavena z malých bloků barvy, jedno dílo denně s jeho příběhem.",
+    "artiste": "Paul Cézanne"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "As margens do Bièvre",
     "texte": "foi pintado por um ex-cobrador de pedágio que aprendeu a pintar sozinho. Durante anos, Henri Rousseau foi motivo de piada para os críticos. Em 1908, Picasso ofereceu um banquete em sua homenagem, meio tributo, meio brincadeira.",
+    "artiste": "Henri Rousseau"
+   },
+   "cs": {
+    "titre": "Břehy Bièvry",
+    "texte": "namaloval bývalý celník, který se naučil malovat sám. Henri Rousseau byl po léta pro kritiky vtip. V roce 1908 mu Picasso uspořádal banket, napůl poctu, napůl žert.",
     "artiste": "Henri Rousseau"
    }
   }

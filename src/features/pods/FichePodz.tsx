@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 
 import { type FichePod, libelleChangement } from "./api";
-import { EtiquetteRemakes } from "./Etiquettes";
-import { besoinDuJour, chiffresRemakes, useRemakes } from "./remakes";
+import { EtiquetteAAgir, EtiquetteRemakes } from "./Etiquettes";
+import { besoinDuJour, chiffresRemakes, useAAgir, useRemakes } from "./remakes";
 import { parJourVoie1 } from "./rythme";
 
 const pourcent = (x: number | null | undefined) => (x === null || x === undefined ? "—" : `${Math.round(x * 100)} %`);
@@ -24,6 +24,7 @@ export function LigneFiche({ libelle, children }: { libelle: ReactNode; children
  */
 function LigneRemakes({ slug }: { slug: string }) {
   const { data } = useRemakes();
+  const aAgir = useAAgir().get(slug);
   const r = data?.find((x) => x.pod === slug);
   if (!r) return null;
   const chiffres = chiffresRemakes(r);
@@ -35,6 +36,12 @@ function LigneRemakes({ slug }: { slug: string }) {
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
             {r.etat && <EtiquetteRemakes etat={r.etat} />}
             {r.message && <span className="text-muted-foreground">{r.message}</span>}
+          </p>
+        )}
+        {aAgir !== undefined && (
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <EtiquetteAAgir />
+            <span className="font-medium text-destructive">{aAgir}</span>
           </p>
         )}
         {chiffres && <p className="tabular-nums">{chiffres.join(" · ")}</p>}

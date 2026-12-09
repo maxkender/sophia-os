@@ -7,17 +7,28 @@ import type { LabelsApplications } from "@/features/moteur/multiapp/useLabelsApp
 import type { Label } from "@/features/moteur/types";
 import i18n from "@/locales";
 
-import { versCartes, versStocks } from "./pageLabel";
+import { versCartes, versRemakesLabels, versStocks } from "./pageLabel";
 
 const ID_SOPHIA = "00000000-0000-4000-8000-000000000001";
 const ID_ARTURA = "00000000-0000-4000-8000-000000000005";
 
-const api = vi.hoisted(() => ({ lireGrilleLabels: vi.fn(), lireStocksLabels: vi.fn(), listerAnglesPlacement: vi.fn() }));
-vi.mock("./pageLabel", async (orig) => ({ ...(await orig<typeof import("./pageLabel")>()), lireGrilleLabels: () => api.lireGrilleLabels(), lireStocksLabels: () => api.lireStocksLabels() }));
+const api = vi.hoisted(() => ({
+  lireGrilleLabels: vi.fn(),
+  lireStocksLabels: vi.fn(),
+  lireRemakesLabels: vi.fn(),
+  listerAnglesPlacement: vi.fn(),
+  listerLabels100Podz: vi.fn(),
+}));
+vi.mock("./pageLabel", async (orig) => ({
+  ...(await orig<typeof import("./pageLabel")>()),
+  lireGrilleLabels: () => api.lireGrilleLabels(),
+  lireStocksLabels: () => api.lireStocksLabels(),
+  lireRemakesLabels: () => api.lireRemakesLabels(),
+}));
 vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => api.listerAnglesPlacement(),
-  listerLabels100Podz: async () => [],
+  listerLabels100Podz: () => api.listerLabels100Podz(),
 }));
 
 import { GrilleLabels } from "./GrilleLabels";
@@ -61,6 +72,8 @@ const ordre = () => screen.getAllByTestId(/^carte-label-/).map((c) => c.getAttri
 describe("GrilleLabels", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("en");
+    api.listerLabels100Podz.mockResolvedValue([]);
+    api.lireRemakesLabels.mockResolvedValue([]);
     api.listerAnglesPlacement.mockResolvedValue([{ id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "x", statut: "actif", created_at: "", updated_at: "" }]);
     api.lireStocksLabels.mockResolvedValue(versStocks([
       { label_id: "l1", imports: 192, imports_frais: 58, langues: [{ langue: "en", comptes: 7, gagnants: 55, a_prendre: 17 }, { langue: "fr", comptes: 1, gagnants: 55, a_prendre: 51 }] },
@@ -80,6 +93,11 @@ describe("GrilleLabels", () => {
     expect(carte.getAttribute("href")).toBe("/admin/labels/l1");
     expect(carte.textContent).toContain("372 posts · 35 accounts");
     expect(carte.textContent).toContain("21.0 d");
+    // 08/12 : ce que compte le stock, au survol (Sophia : les posts forts seulement).
+    expect(screen.getByTestId("stock-history-sophia").getAttribute("title")).toBe(
+      "Sophia: 1 strong posts (BLEO value of at least 3) for 1 posts a day, i.e. 21.0 d. Weaker harvests and remakes to do don’t count.",
+    );
+    expect(screen.getByTestId("stock-art_analyse-artura").getAttribute("title")).toBe("Artura: 1 passages left for 1 posts a day, i.e. 2.5 d.");
     // Le stock : les récoltes restantes (toutes langues) et les posts encore à tester.
     await waitFor(() => expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test"));
     expect(screen.getByTestId("stock-carte-art_analyse").textContent).toBe("0harvests left4posts to test");
@@ -91,6 +109,65 @@ describe("GrilleLabels", () => {
     await waitFor(() => expect(art.textContent).toContain("angles missing"));
     expect(carte.textContent).not.toContain("angles missing");
     expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("No post in 30 days");
+    expect(screen.getByTestId("carte-label-orphelin").textContent).toContain("Nothing in the library");
+    // Une couverture venue d'un post n'a pas de badge.
+    expect(screen.queryByTestId("couverture-bibliotheque-history")).toBeNull();
+  });
+
+  it("un label sans post sur 30 jours ni compte actif est grisé « inactive » et passe en fin de grille", async () => {
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, comptes: 0 },
+      { label_id: "l2", posts: 40, vues: 90_000, mediane: 8000, comptes: 4 },
+      { label_id: "l3", posts: 0, vues: 0, comptes: 1 },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("inactif-history").textContent).toBe("inactive"));
+    expect(screen.getByTestId("carte-label-history").hasAttribute("data-inactif")).toBe(true);
+    expect(screen.getByTestId("inactif-history").getAttribute("title")).toBe(
+      "Inactive label: no post in 30 days and no active account. It isn’t deleted; it goes to the end of the grid.",
+    );
+    // orphelin a encore un compte actif : il n'est pas inactif.
+    expect(screen.queryByTestId("inactif-orphelin")).toBeNull();
+    expect(ordre()).toEqual(["art_analyse", "orphelin", "history"]);
+    // Trié par nom, l'ordre alphabétique reste.
+    fireEvent.click(screen.getByRole("button", { name: "Name" }));
+    expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
+  });
+
+  it("1021 : sans post en 30 jours, la carte montre une image de la bibliothèque, avec un badge", async () => {
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, couverture: "https://x/bib.jpg", couverture_source: "bibliotheque" },
+      { label_id: "l2", posts: 0, vues: 0, couverture: "https://x/banque.jpg", couverture_source: "banque" },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("couverture-bibliotheque-history").textContent).toBe("library"));
+    expect(screen.getByTestId("carte-label-history").querySelector("img[src='https://x/bib.jpg']")).toBeTruthy();
+    expect(screen.getByTestId("couverture-bibliotheque-history").getAttribute("title")).toBe(
+      "No post in 30 days: image taken from the label’s library.",
+    );
+    expect(screen.getByTestId("couverture-bibliotheque-art_analyse").textContent).toBe("image bank");
+    expect(screen.queryByTestId("couverture-bibliotheque-orphelin")).toBeNull();
+  });
+
+  it("1017 : un label 100 % podz montre ses remakes à faire ; « à agir » surligné, avec sa phrase ; « Few remakes » les remonte", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 2 }]);
+    api.lireRemakesLabels.mockResolvedValue(versRemakesLabels([
+      { label_id: "l1", pod: "originaux_history", originaux: true, restants: 50, etat: "remakes", a_agir: false },
+      { label_id: "l2", pod: "remakes_art", restants: 4, etat: "alerte", a_agir: true, a_agir_raison: "plus que 4 remakes à faire" },
+    ]));
+    rendre();
+    await waitFor(() => expect(screen.getByTestId("stock-carte-art_analyse").textContent).toBe("0harvests left4posts to test4remakes to do"));
+    // history a un podz mais n'est pas 100 % podz : pas de colonne de remakes, pas de badge.
+    expect(screen.getByTestId("stock-carte-history").textContent).toBe("68harvests left192posts to test");
+    expect(screen.getByTestId("a-agir-art_analyse").textContent).toBe("action needed");
+    expect(screen.getByTestId("a-agir-art_analyse").getAttribute("title")).toBe("plus que 4 remakes à faire");
+    // La carte est surlignée et la phrase de l'OS se lit sur la carte, pas seulement au survol.
+    expect(screen.getByTestId("carte-label-art_analyse").hasAttribute("data-a-agir")).toBe(true);
+    expect(screen.getByTestId("a-agir-raison-art_analyse").textContent).toBe("plus que 4 remakes à faire");
+    expect(screen.queryByTestId("a-agir-history")).toBeNull();
+    expect(screen.getByTestId("carte-label-history").hasAttribute("data-a-agir")).toBe(false);
+    fireEvent.click(screen.getByRole("button", { name: "Few remakes" }));
+    expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
   });
 
   it("tri par vues d'abord ; « Low stock » remonte le stock le plus bas ; le filtre garde une application", async () => {

@@ -69,6 +69,7 @@ const OBJETS: Record<Exclude<EtapeMellow, "pas_invite" | "pret">, string> = {
   invitation: "Create your Mellow account to get paid",
   profil: "One step left on Mellow: complete your sign-up",
   verification: "Mellow: verify your identity to get paid",
+  accord: "Mellow: accept the new agreement to get paid",
   carte: "Mellow: add your card to get paid",
 };
 

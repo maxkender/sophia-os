@@ -8,6 +8,7 @@
  * y a 3 à 10 jours) contre celle des 7 jours d'avant. Avec les vues du jour, tout label serait « en baisse » : un
  * post d'hier n'a pas fini de monter.
  */
+import { estLabelNeuf } from "@/features/moteur/multiapp/angles";
 import { supabase } from "@/lib/supabase/client";
 
 export const FENETRE_JOURS = 30;
@@ -55,10 +56,18 @@ export interface CarteLabel {
   meilleure: number | null;
   comptes: number;
   forme: Forme;
-  /** 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). */
+  /**
+   * 1re slide du post le plus vu (anglais, puis français, sinon la langue la plus vue). 1021 : sans post en 30 jours,
+   * une image de la bibliothèque du label (1re slide d'un de ses contenus, sinon une image de sa banque).
+   */
   couverture: string | null;
   couvertureLangue: string | null;
+  /** D'où vient la couverture : un post des 30 jours, un contenu de la bibliothèque, ou la banque d'images. */
+  couvertureSource: SourceCouverture | null;
 }
+
+export type SourceCouverture = "post" | "bibliotheque" | "banque";
+const SOURCES_COUVERTURE: readonly SourceCouverture[] = ["post", "bibliotheque", "banque"];
 
 export interface JourLabel {
   /** AAAA-MM-JJ, jour de publication (heure de Paris). */
@@ -116,6 +125,16 @@ function versForme(recente: unknown, nRecente: unknown, avant: unknown, nAvant: 
   return { recente: nombreOuNul(recente), nRecente: nombre(nRecente), avant: nombreOuNul(avant), nAvant: nombre(nAvant) };
 }
 
+/**
+ * 08/12 (Max : « met une couleur inactif » plutôt que supprimer) : un label abandonné, sans post sur 30 jours ni
+ * compte actif, et plus neuf (un label créé il y a moins de 7 jours n'a pas encore eu le temps de poster). On ne le
+ * supprime pas : la grille le grise et le range à la fin. Sans carte (pas encore lue), on ne dit rien.
+ */
+export function estLabelInactif(carte: CarteLabel | undefined, createdAt: string | null | undefined, maintenant: number = Date.now()): boolean {
+  if (!carte || carte.posts > 0 || carte.comptes > 0) return false;
+  return !estLabelNeuf(createdAt, maintenant) && Number.isFinite(Date.parse(createdAt ?? ""));
+}
+
 export function versCartes(brut: unknown): Map<string, CarteLabel> {
   const cartes = new Map<string, CarteLabel>();
   for (const l of liste(brut)) {
@@ -132,6 +151,7 @@ export function versCartes(brut: unknown): Map<string, CarteLabel> {
       forme: versForme(l.forme_recente, l.forme_n_recente, l.forme_avant, l.forme_n_avant),
       couverture: texte(l.couverture),
       couvertureLangue: texte(l.couverture_langue),
+      couvertureSource: SOURCES_COUVERTURE.find((x) => x === l.couverture_source) ?? (texte(l.couverture) ? "post" : null),
     });
   }
   return cartes;
@@ -271,6 +291,92 @@ export async function lireStocksLabels(labelId?: string): Promise<Map<string, St
   const { data, error } = await supabase.rpc("labels_stock", labelId ? { p_label: labelId } : {});
   if (error) throw new Error(error.message);
   return versStocks(data);
+}
+
+/** L'état des remakes d'un podz, comme `podz_remakes` (0986). */
+export type EtatRemakesLabel = "remakes" | "alerte" | "full_test" | "sans_modele";
+
+const ETATS_REMAKES_LABEL: readonly EtatRemakesLabel[] = ["remakes", "alerte", "full_test", "sans_modele"];
+
+/** Un palier de vues (1014, 1016) et ses posts à refaire. */
+export interface PalierRemakes {
+  /** Le seuil du palier : 10 000, 5 000, 3 000. */
+  seuil: number;
+  restants: number;
+  recents: number;
+}
+
+/**
+ * 1017 : les remakes d'un label à podz (`labels_remakes`), aux règles de la liste « Posts prouvés à refaire » : les
+ * posts de ses comptes modèles à refaire, par palier du plus haut au plus bas, le rythme du podz et les jours qu'il
+ * lui reste ; et « à agir » quand il n'a plus assez de remakes ni de gagnants à décliner.
+ */
+export interface RemakesLabel {
+  labelId: string;
+  pod: string;
+  /** Un podz d'originaux (le filet d'un label à imports) livre selon le besoin du jour : pas de jours restants. */
+  originaux: boolean;
+  modeles: string[];
+  restants: number;
+  /** Dont publiés ces 60 derniers jours. */
+  recents: number;
+  paliers: PalierRemakes[];
+  /** Ses livraisons par jour sur 7 jours. */
+  parJour: number;
+  /** restants / parJour ; nul sans rythme (ou pour un podz d'originaux). */
+  joursRestants: number | null;
+  /** Nul : un état que la page ne connaît pas encore. */
+  etat: EtatRemakesLabel | null;
+  /** Les familles gagnantes de sa boîte, à décliner, et les semaines qu'elles font à son rythme. */
+  famillesEnBoite: number;
+  semainesGagnants: number | null;
+  aAgir: boolean;
+  /** La phrase de l'OS, à montrer telle quelle. */
+  aAgirRaison: string | null;
+}
+
+export function versRemakesLabels(brut: unknown): RemakesLabel[] {
+  return liste(brut)
+    .filter((l) => typeof l.label_id === "string" && l.label_id && typeof l.pod === "string" && l.pod)
+    .map((l) => ({
+      labelId: String(l.label_id),
+      pod: String(l.pod),
+      originaux: l.originaux === true,
+      modeles: Array.isArray(l.modeles) ? l.modeles.map(String) : [],
+      restants: nombre(l.restants),
+      recents: nombre(l.recents),
+      paliers: liste(l.paliers)
+        .map((p) => ({ seuil: nombre(p.seuil), restants: nombre(p.restants), recents: nombre(p.recents) }))
+        .filter((p) => p.seuil > 0),
+      parJour: nombre(l.par_jour),
+      joursRestants: nombreOuNul(l.jours_restants),
+      etat: ETATS_REMAKES_LABEL.find((e) => e === l.etat) ?? null,
+      famillesEnBoite: nombre(l.familles_en_boite),
+      semainesGagnants: nombreOuNul(l.semaines_gagnants),
+      aAgir: l.a_agir === true,
+      aAgirRaison: texte(l.a_agir_raison),
+    }));
+}
+
+/** Les remakes des labels qui ont un podz actif (admins : rien pour les autres). */
+export async function lireRemakesLabels(): Promise<RemakesLabel[]> {
+  const { data, error } = await supabase.rpc("labels_remakes", {});
+  if (error) throw new Error(error.message);
+  return versRemakesLabels(data);
+}
+
+/** Les labels à agir, les plus pressés d'abord : le moins de remakes, puis le moins de gagnants. */
+export function trierAAgir(lignes: readonly RemakesLabel[]): RemakesLabel[] {
+  return lignes
+    .filter((r) => r.aAgir)
+    .sort((a, b) => a.restants - b.restants || a.famillesEnBoite - b.famillesEnBoite || a.pod.localeCompare(b.pod));
+}
+
+/** La durée de remakes qu'il reste, en jours, mois ou années, pour la dire en clair. */
+export function dureeRemakes(jours: number): { unite: "jours" | "mois" | "ans"; n: number } {
+  if (jours < 60) return { unite: "jours", n: Math.round(jours) };
+  if (jours < 365) return { unite: "mois", n: Math.round(jours / 30.4) };
+  return { unite: "ans", n: Math.round((jours / 365) * 10) / 10 };
 }
 
 export async function lireGrilleLabels(): Promise<Map<string, CarteLabel>> {

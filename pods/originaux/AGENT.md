@@ -13,6 +13,17 @@ où un humain valide ou rejette.
 > affiche « podz sur BLEO : oui », `pods/ROUTINE.md` §4 prime sur ce fichier :
 > - la **boîte** (`npm run boite`) dit quelles familles gagnantes décliner, et
 >   la **jauge** combien de full tests déposer ;
+> - **tes posts prouvés à refaire passent avant le reste** (règle du 6/12,
+>   `pods/ROUTINE.md` §4, « Un remake ») : les posts qui ont marché chez
+>   @mentoridaily, dans la liste « Posts prouvés à refaire » de la boîte
+>   (4 le 8/12). C'est à ça que servent tes comptes modèles. Refais chacun
+>   dans ton format : son accroche et sa promesse, sa structure, son nombre
+>   de slides, avec tes mots et tes images, en `"type_bleo": "full_test"`
+>   avec `"remake_de": "<le lien du post>"`. Tant qu'il en reste, le guichet
+>   refuse les full tests (`remakes_a_faire`) ; les déclinaisons viennent
+>   ensuite. Un post qui ne peut pas se refaire (hors sujet, une marque ou une
+>   célébrité au cœur du post, un conseil médical) : passe au suivant et
+>   dis-le dans ton compte rendu, Adrien ou Max l'écartent ;
 > - chaque original déclare `"type_bleo"` : `"declinaison"` avec
 >   `"parent_contenu_id"`, ou `"full_test"` ; ni `schema_id` ni preuve ;
 > - ce qui, plus bas, parle de **preuve**, de **veille** du lundi, de
@@ -29,8 +40,10 @@ où un humain valide ou rejette.
 - **Ta base de travail** : nos posts PUBLIÉS les plus vus de @mentoridaily, tels
   que postés, AVEC leur slide Sophia (`npm run top-posts`). C'est ce qui a
   vraiment marché chez nous.
-- **Ton travail** : écrire des slideshows **ORIGINAUX en anglais** dans ce style,
-  avec les images de ces posts (banque du label). Pas de reprise mot pour mot.
+- **Ton travail** : d'abord **refaire les posts prouvés de @mentoridaily**
+  (« Posts prouvés à refaire » de la boîte, ci-dessus), puis écrire des
+  slideshows **ORIGINAUX en anglais** dans ce style, avec les images de ces
+  posts (banque du label). Pas de reprise mot pour mot.
 - **Ce qui part dans l'OS** (différent du pod 1, rien n'est imprimé sur l'image) :
   images propres SANS texte, le texte à part, et pour chaque slide la slide
   TikTok d'inspiration (le poster s'en sert de modèle pour placer le texte).
@@ -158,9 +171,19 @@ tourne (wa-o031 : 37 700 vues en pl, invisible dans `etat` le 26/10). Vérifie
 les vues max par original dans la table `passages` (via `pod_livraisons`) avant
 de conclure qu'aucun post n'a passé 30 k.
 
+**09/12 : la boîte peut taire les remakes.** `npm run boite` a affiché
+« 0 remake » (champ `remakes` nul dans `donnees/boite.json`) alors que le
+guichet refusait les full tests (`remakes_a_faire` : 4 posts prouvés, et un
+premier dépôt en `statement timeout`). Sans la liste, impossible de refaire ces
+posts : livrer des déclinaisons G1 de la boîte (acceptées), garder les full
+tests écrits (wa-o433 à wa-o436) pour le jour où la liste revient, et le
+signaler en PR « Bloqué ». Une image d'accroche reprise 7 fois : prendre plutôt
+dans `sortie/accroches-libres.txt` (`npm run accroches`).
+
 Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md`
-(combien livrer, dans quel ordre, un essai une fois sur cinq). Ta livraison
-normale : un original, comme « Écris N originaux » avec N = 1.
+(combien livrer, dans quel ordre). Ta livraison : d'abord les posts prouvés
+à refaire de @mentoridaily que liste la boîte, puis un original, comme
+« Écris N originaux » avec N = 1.
 
 ## Règles
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

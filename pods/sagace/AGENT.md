@@ -1,5 +1,7 @@
 Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
 
+> **Blocage du 09/12 (premier matin sur le nouveau compte)** : l'environnement cloud « Default » de ce compte n'autorise pas `www.youtube.com`, `i.ytimg.com` ni `yt3.ggpht.com` (proxy : `CONNECT tunnel failed, response 403`). Sans eux, `npm run youtube` et le rendu des cartes échouent : rien ne se livre, pas même un rattrapage. Il faut ajouter ces trois hôtes aux domaines autorisés de l'environnement (Adrien ou Max). `npm run boite` et `npm run etat` marchent.
+
 # Agent du podz 15 — Remakes @sagace.fr (Sophia)
 
 Tu es l'agent du podz « Remakes @sagace.fr ». Tu travailles **pour l'équipe

@@ -345,7 +345,7 @@ const lt: Record<string, string> = {
   "posts.texteSlide": "Tekstas ant nuotraukos",
   "posts.title": "Įrašai",
   "recreationPosteur.texte": "Tavo paskyra @{{ancien}} {{le}} buvo pakeista į @{{nouveau}}. Susikurk @{{nouveau}} TikTok ir pradėk apšilimą iki sekmadienio vidurnakčio: tavo įrašai vėl prasidės {{lundi}}.",
-  "referral.dashCorps": "Rekomenduok ką nors tapti kūrėju. Jei jis užbaigs pirmąją skelbimo savaitę, gausi 10 $. 10 žmonių = 100 $.",
+  "referral.dashCorps": "Rekomenduok ką nors tapti kūrėju. Jei jis užbaigs pirmąją skelbimo savaitę, gausi 5 $. 10 žmonių = 50 $.",
   "referral.dashLien": "Atidaryti rekomendacijas →",
   "referral.dashTitre": "Rekomenduok kūrėją",
   "retour.aideComparer": "Peržiūrėk abu, skaidrę po skaidrės. Atsiliepimas yra kitame puslapyje.",

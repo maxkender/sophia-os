@@ -164,7 +164,7 @@ Deno.test("05/12 : plus de bonus de performance promis ; le seul bonus est le pa
   assert(!/bonus de performance \(s'il y a droit\)/.test(GUIDE_MELLOW));
   assertEquals(
     TEXTES_MELLOW.bonus,
-    "For now, the only bonus is the referral bonus: $10 per friend you invite, paid once their first week has been paid. There's no bonus on views.",
+    "For now, the only bonus is the referral bonus: $5 per friend you invite ($10 for friends invited before December 9), paid once their first week has been paid. There's no bonus on views.",
   );
   assert(GUIDE_MELLOW.includes(TEXTES_MELLOW.bonus));
 });

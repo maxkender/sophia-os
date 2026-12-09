@@ -331,7 +331,7 @@ const de: Record<string, string> = {
   "posts.texteSlide": "Text für das Foto",
   "posts.title": "Posts",
   "recreationPosteur.texte": "Dein Konto @{{ancien}} wurde am {{le}} durch @{{nouveau}} ersetzt. Erstelle @{{nouveau}} auf TikTok und starte das Aufwärmen vor Sonntag Mitternacht: deine Posts gehen am {{lundi}} weiter.",
-  "referral.dashCorps": "Empfiehl jemanden als Creator. Wenn die Person ihre erste Woche Posten schafft, bekommst du 10 $. 10 Personen = 100 $.",
+  "referral.dashCorps": "Empfiehl jemanden als Creator. Wenn die Person ihre erste Woche Posten schafft, bekommst du 5 $. 10 Personen = 50 $.",
   "referral.dashLien": "Empfehlungen öffnen →",
   "referral.dashTitre": "Creator empfehlen",
   "retour.aideComparer": "Sieh dir beide an, Slide für Slide. Das Feedback ist auf der nächsten Seite.",

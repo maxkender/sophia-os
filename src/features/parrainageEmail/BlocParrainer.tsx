@@ -44,29 +44,34 @@ const COULEUR: Record<StatutFilleul, string> = {
   arrete: "bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300",
 };
 
+/** 09/12 (Max) : le bonus passe de 10 $ à 5 $ ; les amis invités avant le 9 décembre gardent 10 $. */
+export const AVANT_9_DECEMBRE = "Friends you invited before December 9 still earn you $10.";
+
 /** 9/11 : « How it works », toujours visible (le texte de Max, mot pour mot). */
 export const COMMENT_CA_MARCHE = [
   "Your friend doesn't need Upwork or any freelancing account: they apply directly with the link we email them.",
   "Same job as yours: 2 posts a day, 7 days a week, warm-up first, start on a Monday, ongoing week after week.",
   "Your friend will see their weekly rate on their dashboard.",
-  "Your $10 bonus is paid on Upwork, as a bonus on your current contract, the Monday after your friend completes their first full week of posts. Nothing to do.",
+  "Your $5 bonus is paid on Upwork, as a bonus on your current contract, the Monday after your friend completes their first full week of posts. Nothing to do.",
   "Tell your friend to watch their inbox (and spam folder): the email comes from Sophia.",
   "You can follow each referral's status here: invited → applied → accepted → started → bonus paid.",
+  // 09/12 (Max) : 5 $ par ami invité à partir du 09/12 ; les amis invités avant gardent 10 $.
+  AVANT_9_DECEMBRE,
 ];
 
 /** 0592 : pour un posteur payé par Ruul, le bonus part avec sa paie Ruul (jamais Upwork). */
 // 02/12 (Max) : plus de paie Ruul chaque lundi (minimum de 50 € par paiement) : le bonus part avec le paiement suivant.
-export const BONUS_RUUL = "Your $10 bonus is added to your next Ruul payment once your friend completes their first full week of posts. Nothing to do.";
+export const BONUS_RUUL = "Your $5 bonus is added to your next Ruul payment once your friend completes their first full week of posts. Nothing to do.";
 
 export const AMI_RUUL = "Your friend doesn't need any freelancing account: they apply directly with the link we email them.";
 
 /** 03/12 (Max) : un parrain payé par Mellow (chaque lundi) : le bonus part avec son paiement Mellow. */
-export const BONUS_MELLOW = "Your $10 bonus is added to your Mellow payment the Monday after your friend completes their first full week of posts. Nothing to do.";
+export const BONUS_MELLOW = "Your $5 bonus is added to your Mellow payment the Monday after your friend completes their first full week of posts. Nothing to do.";
 
 export function commentCaMarche(ruul: boolean, mellow = false): string[] {
   if (!ruul && !mellow) return COMMENT_CA_MARCHE;
   return COMMENT_CA_MARCHE.map((l) =>
-    l.startsWith("Your $10 bonus is paid on Upwork") ? (mellow ? BONUS_MELLOW : BONUS_RUUL)
+    l.startsWith("Your $5 bonus is paid on Upwork") ? (mellow ? BONUS_MELLOW : BONUS_RUUL)
     : l.startsWith("Your friend doesn't need Upwork") ? AMI_RUUL
     : l);
 }
@@ -129,7 +134,7 @@ export function BlocParrainer({ pays, filleuls, ceMois, envoyer, ruul = false, m
           <div>
             <h2 className="text-base font-semibold">Refer a friend</h2>
             <p className="text-sm text-muted-foreground">
-              Know someone who'd like this job? Add them here. You get a <b>$10 bonus</b> once they complete their first full week of posts.
+              Know someone who'd like this job? Add them here. You get a <b>$5 bonus</b> once they complete their first full week of posts.
             </p>
           </div>
         </div>

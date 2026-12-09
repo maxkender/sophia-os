@@ -338,7 +338,7 @@ const lv: Record<string, string> = {
   "posts.texteSlide": "Teksts, ko likt uz foto",
   "posts.title": "Ieraksti",
   "recreationPosteur.texte": "Tavs konts @{{ancien}} {{le}} tika aizstāts ar @{{nouveau}}. Izveido @{{nouveau}} TikTok un sāc iesildīšanu līdz svētdienas pusnaktij: tavi ieraksti atsāksies {{lundi}}.",
-  "referral.dashCorps": "Iesaki kādu kļūt par satura veidotāju. Ja viņš pabeigs savu pirmo publicēšanas nedēļu, tu saņemsi 10 $. 10 cilvēki = 100 $.",
+  "referral.dashCorps": "Iesaki kādu kļūt par satura veidotāju. Ja viņš pabeigs savu pirmo publicēšanas nedēļu, tu saņemsi 5 $. 10 cilvēki = 50 $.",
   "referral.dashLien": "Atvērt ieteikumus →",
   "referral.dashTitre": "Iesaki satura veidotāju",
   "retour.aideComparer": "Pāršķir abus, slaidu pa slaidam. Atsauksme ir nākamajā lapā.",

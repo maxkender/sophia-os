@@ -290,7 +290,7 @@ const pl: Record<string, string> = {
   "posts.texteSlide": "Tekst do umieszczenia na zdjęciu",
   "posts.title": "Posty",
   "recreationPosteur.texte": "Twoje konto @{{ancien}} zostało zastąpione kontem @{{nouveau}} ({{le}}). Załóż @{{nouveau}} na TikToku i rozpocznij rozgrzewkę przed niedzielą o północy: posty wracają {{lundi}}.",
-  "referral.dashCorps": "Poleć kogoś, kto chce zostać twórcą. Jeśli ta osoba skończy swój pierwszy tydzień publikowania, dostajesz 10 $. 10 osób = 100 $.",
+  "referral.dashCorps": "Poleć kogoś, kto chce zostać twórcą. Jeśli ta osoba skończy swój pierwszy tydzień publikowania, dostajesz 5 $. 10 osób = 50 $.",
   "referral.dashLien": "Otwórz polecenia →",
   "referral.dashTitre": "Polecenie twórcy",
   "retour.aideComparer": "Przejrzyj oba, slajd po slajdzie. Uwagi są na następnej stronie.",

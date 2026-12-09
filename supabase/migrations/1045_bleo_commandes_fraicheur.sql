@@ -1,5 +1,5 @@
--- 1044 : BLEO, les commandes de rattrapage des podz triées par fraîcheur ET par taille (entre-deux).
--- ✅ Appliquée le 2026-12-09 à 18 h 35 (heure de Paris, MCP), sur go de Max. Vérifié : reglages.bleo.rattrapage = {"demi_vie_jours": 20} ; page blanche, 182 commandes, la famille à 137 k de 48 jours au 3e rang.
+-- 1045 (déposée en 1044, renumérotée : 1044 est déjà pod_remakes_dailyfit) : BLEO, les commandes de rattrapage des podz triées par fraîcheur ET par taille (entre-deux).
+-- ✅ Appliquée le 2026-12-09 à 18 h 35 (heure de Paris, MCP), sur go de Max. Enregistrée en base sous le nom « 1044_bleo_commandes_fraicheur ». Vérifié : reglages.bleo.rattrapage = {"demi_vie_jours": 20} ; page blanche, 182 commandes, la famille à 137 k de 48 jours au 3e rang.
 --
 -- Avant (0654) : dans chaque famille le contenu qui a fait le plus de vues, puis les familles par
 -- vues totales. L'âge n'entrait pas : le 9/12, la commande n° 1 de page blanche était une famille à
@@ -52,7 +52,7 @@ as $function$
     select c.*, ct.titre, ct.famille_id, f.accroche_norm,
            (select max(p.vues) from passages p join contenus c2 on c2.id = p.contenu_id
              where c2.famille_id = ct.famille_id) as vues_famille,
-           -- 1044 : vues × 0,5^(âge / demi-vie), le meilleur passage publié de la famille.
+           -- 1045 : vues × 0,5^(âge / demi-vie), le meilleur passage publié de la famille.
            (select max(p.vues * power(0.5, extract(epoch from now() - p.publie_at) / 86400 / cfg.demi_vie))
               from passages p join contenus c2 on c2.id = p.contenu_id
              where c2.famille_id = ct.famille_id and p.statut = 'publie'
@@ -93,4 +93,4 @@ $function$;
 revoke execute on function public.bleo_rattrapage_du_pod(text) from public, anon;
 
 comment on function public.bleo_rattrapage_du_pod(text) is
-  'BLEO (0654, ordre 1044) : les commandes de rattrapage ouvertes d''un podz, dans l''ordre où les faire : un contenu par famille d''abord, puis les familles par score = vues × 0,5^(âge / reglages.bleo.rattrapage.demi_vie_jours) de leur meilleur passage publié.';
+  'BLEO (0654, ordre 1045) : les commandes de rattrapage ouvertes d''un podz, dans l''ordre où les faire : un contenu par famille d''abord, puis les familles par score = vues × 0,5^(âge / reglages.bleo.rattrapage.demi_vie_jours) de leur meilleur passage publié.';

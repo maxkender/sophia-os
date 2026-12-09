@@ -109,6 +109,23 @@ tenais un, un admin l'a annulé : arrête-toi, garde ce qui est déposé, et dis
 S'il te reste moins de 1 $, ne lance rien : rends le sujet avec ce que tu as
 (étape 7), ou fais seulement le compte rendu.
 
+**Un sujet donné par un humain (09/12, Max : « on peut dire exactement ce qu'on
+veut et le nombre de comptes »).** Regarde `cree_par` du sujet
+(`select cree_par from sources_sujets where id = '<sujet_id>'`) : s'il est
+rempli, quelqu'un l'a écrit dans la Bible et attend **`cartes_max` cartes**,
+pas cinq. Lis ce nombre dans le budget, recopie-le dans ton compte rendu
+(« 2 cartes sur les 15 demandées »), et ne rends pas le sujet avant d'avoir
+soit tes `cartes_max` cartes, soit dépensé **au moins les deux tiers de son
+budget**. Quand une piste est vide, élargis : d'autres langues (toutes les
+grandes langues si la consigne dit « toutes les langues »), les comptes que
+citent ou suivent les comptes déjà trouvés, les hashtags et les sons de leurs
+slideshows. Si le sujet cite un compte modèle (« dans ce style @… ») et qu'un
+compte a presque le même style mais reste un peu sous les seuils, dépose-le
+quand même, score sous 60, avec « À savoir : sous les seuils (médiane …) » :
+l'humain tranche, il ne voit pas ce qui est écarté. (Le 09/12, un sujet de
+15 cartes et 15 $ a été rendu avec 2 cartes et 1,6 $ dépensés, et deux comptes
+au style quasi identique écartés.)
+
 Un sujet se fait en une routine. S'il est trop large pour son budget, traite ce
 qui rend le plus et écris dans le compte rendu ce qui reste à chercher : l'admin
 redonnera un sujet s'il veut la suite.

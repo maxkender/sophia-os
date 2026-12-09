@@ -269,6 +269,30 @@ export function orgLue(id: string | null | undefined): boolean {
   return Boolean(id) && ORGS_LECTURE.includes(String(id));
 }
 
+/**
+ * 09/12 (Max) : l'ACCUEIL (posteur, bienvenue, cohorte, étapes et relances de recrue) se fait sur VIk Studios
+ * et, sur « Maximilien Kender », seulement pour les NOUVEAUX contrats à prix fixe qui commencent à partir du
+ * réglage accueil_mk_depuis (les HM recrutent sur ce compte depuis le 09/12). Les contrats MK déjà en place
+ * (HM à l'heure, créateurs Calyra migrés) ne sont jamais accueillis ni relancés. Paie, bonus, kill : inchangés
+ * (ORGS_OS). Même règle que la fonction SQL org_os_accueil (migration 1038).
+ */
+export function accueilOs(
+  c: { organisation_id: string | null | undefined; debut_at: string | null | undefined; type: string | null | undefined },
+  mkDepuis: string | null | undefined,
+): boolean {
+  if (orgDeLOs(c.organisation_id)) return true;
+  if (String(c.organisation_id ?? "") !== ORG_MK) return false;
+  if (c.type === "Hourly" || !mkDepuis || !c.debut_at) return false;
+  const debut = Date.parse(c.debut_at);
+  const depuis = Date.parse(mkDepuis);
+  return Number.isFinite(debut) && Number.isFinite(depuis) && debut >= depuis;
+}
+
+/** La date du réglage accueil_mk_depuis (jsonb : une chaîne ISO), null s'il n'est pas posé. */
+export function lireMkDepuis(valeur: unknown): string | null {
+  return typeof valeur === "string" && valeur ? valeur : null;
+}
+
 /** Fin d'un contrat : la date et qui l'a terminé (le freelance ou nous). Lecture seule. */
 export const REQUETE_FIN_CONTRAT = `query FinContrat($id: ID!) {
   contractDetails(id: $id) { id status endDate freelancer { id } endedBy { id name } }

@@ -18,6 +18,8 @@ import {
   lireFinContrat,
   orgDeLOs,
   orgLue,
+  accueilOs,
+  lireMkDepuis,
   ORG_MK,
   ORG_VIK,
   ORGS_OS,
@@ -3969,18 +3971,22 @@ async function accueillir(supabase: Supabase, par: string | null) {
   // 09/12 (Max) : les NOUVEAUX contrats Maximilien Kender (Calyra) reçoivent l'accueil comme ceux de VIk Studios
   // (posteur créé, bienvenue Upwork). Seulement ceux qui commencent après accueil_mk_depuis : les créateurs Calyra
   // déjà en place ne reçoivent rien. Sans ce réglage, rien sur Maximilien Kender.
-  const depuisMk = typeof v.accueil_mk_depuis === "string" && v.accueil_mk_depuis ? v.accueil_mk_depuis : null;
+  // 09/12 : seulement les contrats à prix fixe (un contrat MK à l'heure est une HM, jamais un posteur) : accueilOs.
+  const depuisMk = lireMkDepuis(v.accueil_mk_depuis);
   const { data: nouveauxMk, error: errMk } = depuisMk
     ? await supabase
       .from("upwork_contrats")
-      .select("contrat_id, organisation_id, offre_id, debut_at")
+      .select("contrat_id, organisation_id, offre_id, debut_at, type")
       .eq("actif", true)
       .eq("organisation_id", ORG_MK)
       .not("contrat_id", "is", null)
       .gte("debut_at", depuisMk)
     : { data: [], error: null };
   if (errMk) throw errMk;
-  const nouveaux = [...(nouveauxVik ?? []), ...(nouveauxMk ?? [])];
+  const nouveaux = [
+    ...(nouveauxVik ?? []),
+    ...(nouveauxMk ?? []).filter((c) => accueilOs(c, depuisMk)).map(({ type: _type, ...c }) => c),
+  ];
   const ids = (nouveaux ?? []).map((c) => String(c.contrat_id));
   const { data: connus } = ids.length
     ? await supabase.from("accueils").select("*").in("contrat_id", ids)

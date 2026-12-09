@@ -15,7 +15,10 @@
     "de": "so wirst du interessanter (laut neurowissenschaft)",
     "ro": "cum să fii mai interesant (după neuroștiință)",
     "hu": "hogyan legyél érdekesebb (az idegtudomány szerint)",
-    "es-419": "cómo ser más interesante (según la neurociencia)"
+    "es-419": "cómo ser más interesante (según la neurociencia)",
+    "en": "how to be more interesting (according to neuroscience)",
+    "cs": "jak být víc zajímavý (podle neurovědy)",
+    "pl": "jak być ciekawszym (według neuronauki)"
   },
   "legendes": {
     "es": "#conversacion #carisma #confianza #habitos #exito",
@@ -25,7 +28,10 @@
     "de": "#gespraech #charisma #selbstvertrauen #gewohnheiten #erfolg",
     "ro": "#conversatie #carisma #incredere #obiceiuri #succes",
     "hu": "#beszelgetes #karizma #onbizalom #szokasok #siker",
-    "es-419": "#conversacion #carisma #confianza #habitos #exito"
+    "es-419": "#conversacion #carisma #confianza #habitos #exito",
+    "en": "#conversation #charisma #confidence #habits #success",
+    "cs": "#konverzace #charisma #sebevedomi #navyky #uspech",
+    "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -94,6 +100,21 @@
         "haut": "cómo ser más",
         "mot": "INTERESANTE",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to be more",
+        "mot": "INTERESTING",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak být víc",
+        "mot": "ZAJÍMAVÝ",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak być",
+        "mot": "CIEKAWSZYM",
+        "note": "(według neuronauki)"
       }
     },
     {
@@ -170,6 +191,30 @@
           "en harvard analizaron miles de conversaciones y citas rápidas: quien hacía **más preguntas**, sobre todo **de seguimiento**, caía mejor.",
           "lo interesante es **interesarse**."
         ]
+      },
+      "en": {
+        "titre": "not what you say.",
+        "paragraphes": [
+          "you think to be liked you have to **have impressive things to say**.",
+          "at harvard they analyzed thousands of conversations and speed dates: people who asked **more questions**, especially **follow-up ones**, were liked more.",
+          "being interesting means **being interested**."
+        ]
+      },
+      "cs": {
+        "titre": "není to o vyprávění.",
+        "paragraphes": [
+          "myslíš si, že aby tě měli rádi, musíš **vyprávět skvělé věci**.",
+          "na harvardu analyzovali tisíce rozhovorů a speed datingů: kdo kladl **víc otázek**, hlavně **doplňujících**, byl oblíbenější.",
+          "být zajímavý znamená **zajímat se**."
+        ]
+      },
+      "pl": {
+        "titre": "nie o to, co mówisz.",
+        "paragraphes": [
+          "myślisz, że żeby cię lubiano, musisz **mieć błyskotliwe historie**.",
+          "na harvardzie przeanalizowano tysiące rozmów i speed datingów: kto zadawał **więcej pytań**, zwłaszcza **dopytujących**, był bardziej lubiany.",
+          "być ciekawym to **interesować się**."
+        ]
       }
     },
     {
@@ -245,6 +290,30 @@
           "algunos incluso **renunciaban a un poco de dinero** a cambio de hablar de sí mismos.",
           "deja hablar al otro: **le estás dando un premio**."
         ]
+      },
+      "en": {
+        "titre": "everyone loves it",
+        "paragraphes": [
+          "in another harvard study, talking about yourself activated **the reward circuit**, like food or money.",
+          "some even **gave up a little money** in exchange for talking about themselves.",
+          "let the other person talk: **you're giving them a prize**."
+        ]
+      },
+      "cs": {
+        "titre": "všichni to milují",
+        "paragraphes": [
+          "v další harvardské studii mluvení o sobě aktivovalo **okruh odměny**, jako jídlo nebo peníze.",
+          "někteří se dokonce **vzdali trochy peněz**, jen aby mohli mluvit o sobě.",
+          "nech mluvit druhého: **dáváš mu odměnu**."
+        ]
+      },
+      "pl": {
+        "titre": "wszyscy to kochają",
+        "paragraphes": [
+          "w innym badaniu z harvardu mówienie o sobie aktywowało **układ nagrody**, jak jedzenie czy pieniądze.",
+          "niektórzy nawet **rezygnowali z odrobiny pieniędzy**, by móc mówić o sobie.",
+          "pozwól mówić drugiej osobie: **dajesz jej nagrodę**."
+        ]
       }
     },
     {
@@ -316,6 +385,30 @@
           "y cuando te toca hablar, ayuda **saber de muchas cosas**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
           "así siempre tengo **una historia nueva** para la próxima conversación."
+        ]
+      },
+      "en": {
+        "titre": "have something to say",
+        "paragraphes": [
+          "and when it's your turn, it helps to **know about many things**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history, philosophy, science or economics.",
+          "that way i always have **a new story** for the next conversation."
+        ]
+      },
+      "cs": {
+        "titre": "měj, co říct",
+        "paragraphes": [
+          "a když jsi na řadě, pomáhá **znát hodně věcí**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: historie, filozofie, věda nebo ekonomie.",
+          "díky tomu mám vždy **nový příběh** na další rozhovor."
+        ]
+      },
+      "pl": {
+        "titre": "miej co opowiadać",
+        "paragraphes": [
+          "a gdy przychodzi twoja kolej, pomaga **wiedzieć dużo o różnych rzeczach**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka albo ekonomia.",
+          "dzięki temu zawsze mam **nową historię** na kolejną rozmowę."
         ]
       }
     },
@@ -392,6 +485,30 @@
           "en 1997, en nueva york, unas parejas de desconocidos se hicieron **36 preguntas** cada vez más personales, por turnos, durante 45 minutos.",
           "acabaron sintiéndose **mucho más cerca** que los que solo hablaron de cosas superficiales.",
           "cambia «¿qué tal?» por **«¿qué es lo mejor de tu semana?»**."
+        ]
+      },
+      "en": {
+        "titre": "ask deeper questions.",
+        "paragraphes": [
+          "in 1997, in new york, pairs of strangers asked each other **36 increasingly personal questions**, in turns, for 45 minutes.",
+          "they ended up feeling **much closer** than those who only talked about superficial things.",
+          "swap \"how are you?\" for **\"what's the best part of your week?\"**."
+        ]
+      },
+      "cs": {
+        "titre": "ptej se hlouběji.",
+        "paragraphes": [
+          "v roce 1997 si v new yorku dvojice cizích lidí střídavě kladly **36 stále osobnějších otázek** po dobu 45 minut.",
+          "skončili pocitem, že jsou si **mnohem blíž** než ti, kdo mluvili jen o povrchních věcech.",
+          "vyměň „jak se máš?“ za **„co bylo nejlepší na tvém týdnu?“**."
+        ]
+      },
+      "pl": {
+        "titre": "pytaj głębiej.",
+        "paragraphes": [
+          "w 1997 roku w nowym jorku pary nieznajomych zadawały sobie na zmianę **36 coraz bardziej osobistych pytań** przez 45 minut.",
+          "poczuli się **dużo bliżej** niż ci, którzy rozmawiali tylko o rzeczach powierzchownych.",
+          "zamień „co słychać?” na **„co było najlepsze w twoim tygodniu?”**."
         ]
       }
     },
@@ -472,6 +589,33 @@
           "haz una pregunta más, y **deja que te cuenten**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para **tu próxima conversación**."
+        ]
+      },
+      "en": {
+        "titre": "ask and listen.",
+        "paragraphes": [
+          "people don't remember what you said: **they remember how you listened**.",
+          "ask one more question, and **let them tell you**.",
+          "which one will you try first? comment the number.",
+          "save it for **your next conversation**."
+        ]
+      },
+      "cs": {
+        "titre": "ptej se a poslouchej.",
+        "paragraphes": [
+          "lidé si nepamatují slova: **pamatují si, jak je někdo poslouchal**.",
+          "polož ještě jednu otázku a **nech je vyprávět**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na **svůj další rozhovor**."
+        ]
+      },
+      "pl": {
+        "titre": "pytaj i słuchaj.",
+        "paragraphes": [
+          "ludzie nie pamiętają słów: **pamiętają, jak byli słuchani**.",
+          "zadaj jeszcze jedno pytanie i **pozwól im opowiadać**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na **następną rozmowę**."
         ]
       }
     }

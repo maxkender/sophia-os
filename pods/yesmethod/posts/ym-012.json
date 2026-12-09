@@ -1,0 +1,315 @@
+{
+ "id": "ym-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7565059891962858755",
+  "vues": 3192,
+  "publie_le": "2025-10-25",
+  "accroche": "The cake isn’t a treat if you’re eating it everyday."
+ },
+ "titre": {
+  "en": "The cake isn’t a treat if you’re eating it everyday",
+  "hu": "A süti nem jutalom, ha minden nap eszed",
+  "sr": "Kolač nije poslastica ako ga jedeš svaki dan",
+  "it": "La torta non è uno sfizio se la mangi tutti i giorni",
+  "ro": "Prăjitura nu e un răsfăț dacă o mănânci zilnic",
+  "pt-BR": "O bolo não é um mimo se você come todo dia",
+  "tr": "Her gün yiyorsan pasta bir ödül değildir"
+ },
+ "legendes": {
+  "en": "Keep the treats special 🧁\n\n#caloriedeficit #weightlossjourney #healthyhabits #balance #mindset",
+  "hu": "Maradjon különleges a jutalom 🧁\n\n#kaloriadeficit #fogyas #egeszsegesszokasok #egyensuly #gondolkodasmod",
+  "sr": "Neka poslastice ostanu posebne 🧁\n\n#kalorijskideficit #mrsavljenje #zdravenavike #balans #nacinrazmisljanja",
+  "it": "Lascia che gli sfizi restino speciali 🧁\n\n#deficitcalorico #dimagrire #abitudinisane #equilibrio #mentalita",
+  "ro": "Lasă răsfățurile să rămână speciale 🧁\n\n#deficitcaloric #slabire #obiceiurisanatoase #echilibru #mentalitate",
+  "pt-BR": "Deixe os mimos continuarem especiais 🧁\n\n#deficitcalorico #emagrecimento #habitossaudaveis #equilibrio #mentalidade",
+  "tr": "Ödüller özel kalsın 🧁\n\n#kaloriaçığı #zayıflama #sağlıklıyaşam #denge #zihniyet"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7155587911512148782"
+ },
+ "notes": "Post prouvé (règle du 6/12, palier 3 k) : « The cake isn’t a treat if you’re eating it everyday. » (3,2 k, 25/10/2025), ses 3 slides de texte sur fond rose uni (son cupcake, ses flèches), sans marque. Remake SANS IA : ses slides au pixel près, son texte effacé et réécrit en League Spartan serré, aligné à gauche, ses mots surlignés en crème gardés (`*mot*`, `accent`). Ajoutée en 3e : la slide Calyra sur une autre de ses slides au même rose (images/source/7623701564095515926/2.jpg, son texte effacé). Slides relevées par la veille --images-apify.",
+ "images": {
+  "images/source/7565059891962858755/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7565059891962858755",
+   "slide": 1
+  },
+  "images/source/7565059891962858755/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7565059891962858755",
+   "slide": 2
+  },
+  "images/source/7565059891962858755/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7565059891962858755",
+   "slide": 3
+  },
+  "images/source/7623701564095515926/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7623701564095515926",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7565059891962858755/1.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      385,
+      1056,
+      530
+     ],
+     "taille": 128,
+     "pas": 0.98,
+     "largeur": 1050,
+     "aligne": "gauche",
+     "retrait": 30,
+     "accent": "#FFF6A8"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      290,
+      905,
+      780,
+      45
+     ],
+     "encre": true
+    }
+   ],
+   "en": {
+    "a": "The cake isn’t\na *treat* if\nyou’re eating\nit everyday."
+   },
+   "hu": {
+    "a": "A süti nem *jutalom*, ha minden nap eszed."
+   },
+   "sr": {
+    "a": "Kolač nije *poslastica* ako ga jedeš svaki dan."
+   },
+   "it": {
+    "a": "La torta non è uno *sfizio* se la mangi tutti i giorni."
+   },
+   "ro": {
+    "a": "Prăjitura nu e un *răsfăț* dacă o mănânci zilnic."
+   },
+   "pt-BR": {
+    "a": "O bolo não é um *mimo* se você come todo dia."
+   },
+   "tr": {
+    "a": "Her gün yiyorsan pasta bir *ödül* değildir."
+   }
+  },
+  {
+   "image": "images/source/7565059891962858755/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      575,
+      1056,
+      165
+     ],
+     "taille": 128,
+     "pas": 0.98,
+     "largeur": 1050,
+     "aligne": "gauche",
+     "retrait": 28,
+     "accent": "#FFF6A8"
+    }
+   ],
+   "en": {
+    "a": "It’s a *habit.*"
+   },
+   "hu": {
+    "a": "Ez *szokás.*"
+   },
+   "sr": {
+    "a": "To je *navika.*"
+   },
+   "it": {
+    "a": "È un’*abitudine.*"
+   },
+   "ro": {
+    "a": "E un *obicei.*"
+   },
+   "pt-BR": {
+    "a": "É um *hábito.*"
+   },
+   "tr": {
+    "a": "Bu bir *alışkanlık.*"
+   }
+  },
+  {
+   "image": "images/source/7623701564095515926/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      560,
+      1048,
+      230
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I keep treats special:\nI know what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így marad különleges a jutalom: tudom, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako poslastice ostaju posebne: znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così gli sfizi restano speciali: so cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa rămân răsfățurile speciale: știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim os mimos continuam especiais: sei o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Ödüller böyle özel kalıyor: tabağımda ne olduğunu biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7565059891962858755/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      12,
+      270,
+      1066,
+      800
+     ],
+     "taille": 128,
+     "pas": 0.98,
+     "largeur": 1050,
+     "aligne": "gauche",
+     "retrait": 30,
+     "accent": "#FFF6A8"
+    }
+   ],
+   "en": {
+    "a": "You’re\nblurring the\nlines between\nspecial\noccasions +\neveryday life."
+   },
+   "hu": {
+    "a": "Elmosod a határt a különleges alkalmak és a hétköznapok között."
+   },
+   "sr": {
+    "a": "Brišeš granicu između posebnih prilika i svakodnevnog života."
+   },
+   "it": {
+    "a": "Stai confondendo le occasioni speciali con la vita di tutti i giorni."
+   },
+   "ro": {
+    "a": "Ștergi granița dintre ocaziile speciale și viața de zi cu zi."
+   },
+   "pt-BR": {
+    "a": "Você está misturando ocasiões especiais com o dia a dia."
+   },
+   "tr": {
+    "a": "Özel günlerle sıradan hayat arasındaki çizgiyi bulanıklaştırıyorsun."
+   }
+  }
+ ]
+}

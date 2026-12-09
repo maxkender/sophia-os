@@ -292,7 +292,7 @@ function ResultatPaiement({ r, lignes, titre }: { r: ResultatPayer; lignes: Lign
   return (
     <div className="space-y-2 text-sm">
       <p className="font-medium">
-        {titre} : {montant(r.total)} · {r.payees} payée{r.payees > 1 ? "s" : ""} · {r.en_attente} en attente · {r.erreurs} erreur{r.erreurs > 1 ? "s" : ""}
+        {titre} : {montant(r.total)} · {r.payees} payée{r.payees > 1 ? "s" : ""} · {r.en_attente} en attente · {r.erreurs} erreur{r.erreurs > 1 ? "s" : ""}{r.deja_payees ? ` · ${r.deja_payees} déjà payée${r.deja_payees > 1 ? "s" : ""} chez Mellow` : ""}
         {r.pas_prets ? ` · ${r.pas_prets} pas prêt${r.pas_prets > 1 ? "s" : ""} (${montant(r.montant_pas_prets ?? 0)}, lundi suivant)` : ""}
       </p>
       {r.details.length > 0 && (

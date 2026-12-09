@@ -10,7 +10,9 @@
     "hu": "wikipédia-oldalak hajnali 2-re",
     "tr": "gece 2'de okunacak wikipedia sayfaları",
     "sv": "wikipediaartiklar att läsa kl. 2 på natten",
-    "fr": "des pages wikipédia à lire à 2h du mat"
+    "fr": "des pages wikipédia à lire à 2h du mat",
+    "sk": "wikipédia stránky na čítanie o 2 v noci",
+    "pl": "strony z wikipedii do czytania o 2 w nocy"
   },
   "legendes": {
     "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -20,7 +22,9 @@
     "hu": "ha már úgyis fent vagy hajnali 2-kor, legyen értelme.\n\nűr, ami kamunak tűnik, történelem, amit senki nem hisz el, listák, amiket napfelkeltéig görgethetsz, hibák a saját agyadban, és a természet, ahogy lehetetlen dolgokat csinál.\n\nmindegyik valódi oldal.\n\nmentsd el a következő álmatlan éjszakára.\n\n#tanulás #önfejlesztés #magyartiktok #studytok #learning",
     "tr": "nasılsa gece 2'de uyanıksan, bari değsin.\n\nuydurma gibi duran uzay, kimsenin inanmadığı tarih, sabaha kadar kaydıracağın listeler, kendi beynindeki hatalar ve imkânsızı yapan doğa.\n\nher biri gerçek bir sayfa.\n\nbir sonraki uykusuz gecen için kaydet.\n\n#studytok #learning #keşfet #bilgi #merak",
     "sv": "om du ändå är vaken kl. 2 på natten kan du lika gärna få ut något av det.\n\nrymden som känns fejk, historia som ingen tror på, listor du scrollar till soluppgången, buggar i din egen hjärna och naturen som gör det omöjliga.\n\nvarenda en är en riktig sida.\n\nspara det här till nästa sömnlösa natt.\n\n#learning #studytok #plugga #allmänbildning #fördig",
-    "fr": "quitte à être debout à 2h du mat, autant que ça serve.\n\nde l'espace qui a l'air faux, de l'histoire que personne croit, des listes que tu vas scroller jusqu'au lever du soleil, des bugs dans ton propre cerveau, et la nature qui fait l'impossible.\n\nchaque page existe vraiment.\n\nenregistre ça pour ta prochaine nuit blanche.\n\n#culturegenerale #apprendresurtiktok #curiosite #studytok #learning"
+    "fr": "quitte à être debout à 2h du mat, autant que ça serve.\n\nde l'espace qui a l'air faux, de l'histoire que personne croit, des listes que tu vas scroller jusqu'au lever du soleil, des bugs dans ton propre cerveau, et la nature qui fait l'impossible.\n\nchaque page existe vraiment.\n\nenregistre ça pour ta prochaine nuit blanche.\n\n#culturegenerale #apprendresurtiktok #curiosite #studytok #learning",
+    "sk": "ak už aj tak nespíš o 2 v noci, nech to aspoň za niečo stojí.\n\nvesmír, ktorý pôsobí vymyslene, dejiny, ktorým nikto neverí, zoznamy na scrollovanie do východu slnka, chyby v tvojom vlastnom mozgu a príroda, ktorá robí nemožné.\n\nkaždá jedna je skutočná stránka.\n\nulož si to na najbližšiu bezsennú noc.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #slovensko #skola",
+    "pl": "skoro i tak nie śpisz o 2 w nocy, niech to coś da.\n\nkosmos, który wygląda na zmyślony, historia, w którą nikt nie wierzy, listy, które będziesz przewijać do świtu, błędy w twoim własnym mózgu i natura robiąca rzeczy niemożliwe.\n\nkażda z tych stron jest prawdziwa.\n\nzapisz to na następną nieprzespaną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -80,6 +84,14 @@
       "fr": {
         "titre": "des pages wikipédia\nà lire à 2h du mat",
         "sous_titre": "juste une page de plus"
+      },
+      "sk": {
+        "titre": "wikipédia stránky na\nčítanie o 2 v noci",
+        "sous_titre": "ešte len jedna stránka"
+      },
+      "pl": {
+        "titre": "strony z wikipedii do\nczytania o 2 w nocy",
+        "sous_titre": "jeszcze tylko jedna strona"
       }
     },
     {
@@ -219,6 +231,40 @@
           "Sursauts radio rapides",
           "Fond diffus cosmologique"
         ]
+      },
+      "sk": {
+        "titre": "Vesmír, ktorý pôsobí vymyslene",
+        "sujets": [
+          "Signál Wow!",
+          "Tabbyina hviezda",
+          "Fermiho paradox",
+          "Sagittarius B2",
+          "Magnetary",
+          "Planéta Deväť",
+          "Bledá modrá bodka",
+          "Hubblovo hlboké pole",
+          "Kvazary",
+          "Kardashevova stupnica",
+          "Rýchle rádiové záblesky",
+          "Reliktné žiarenie"
+        ]
+      },
+      "pl": {
+        "titre": "Kosmos, który wygląda na zmyślony",
+        "sujets": [
+          "Sygnał Wow!",
+          "Gwiazda Tabby",
+          "Paradoks Fermiego",
+          "Sagittarius B2",
+          "Magnetary",
+          "Planeta Dziewiąta",
+          "Blady Niebieski Punkt",
+          "Głębokie Pole Hubble'a",
+          "Kwazary",
+          "Skala Kardaszewa",
+          "Szybkie błyski radiowe",
+          "Mikrofalowe promieniowanie tła"
+        ]
       }
     },
     {
@@ -350,6 +396,38 @@
           "Guerre du cochon",
           "Paternité des œuvres de Shakespeare"
         ]
+      },
+      "sk": {
+        "titre": "História, ktorej nikto neverí",
+        "sujets": [
+          "Tanečný mor z roku 1518",
+          "Voynichov rukopis",
+          "Codex Seraphinianus",
+          "Krádež Mony Lisy",
+          "Hypotéza fantómového času",
+          "Taoský hukot",
+          "Veľká výstava",
+          "Kameň zo Scone",
+          "Timothy Dexter",
+          "Prasacia vojna",
+          "Otázka autorstva Shakespeara"
+        ]
+      },
+      "pl": {
+        "titre": "Historia, w którą nikt nie wierzy",
+        "sujets": [
+          "Plaga tańca z 1518",
+          "Rękopis Voynicha",
+          "Codex Seraphinianus",
+          "Kradzież Mony Lisy",
+          "Hipoteza czasu widmowego",
+          "Brzęczenie z Taos",
+          "Wielka Wystawa",
+          "Kamień z Scone",
+          "Timothy Dexter",
+          "Wojna o świnię",
+          "Spór o autorstwo dzieł Szekspira"
+        ]
       }
     },
     {
@@ -408,6 +486,20 @@
         "paragraphes": [
           "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "chacune est écrite par de vrais profs et finit par un petit quiz. c'est souvent ce qui lance mes onglets de 2h du mat."
+        ]
+      },
+      "sk": {
+        "titre": "čo čítam ako prvé",
+        "paragraphes": [
+          "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. zvyčajne práve ona rozbehne moje nočné karty o 2."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. zwykle to od niej zaczynają się moje nocne karty."
         ]
       }
     },
@@ -532,6 +624,36 @@
           "Liste de phénomènes naturels",
           "Liste d'éponymes"
         ]
+      },
+      "sk": {
+        "titre": "Zoznamy na hodiny čítania",
+        "sujets": [
+          "Zoznam stratených filmov",
+          "Zoznam zvierat s falošnými diplomami",
+          "Najdlhšie žijúce organizmy",
+          "Zoznam gest",
+          "Najstaršie fungujúce univerzity",
+          "Zoznam ostrovov podľa rozlohy",
+          "Zoznam miest podľa nadmorskej výšky",
+          "Najväčšie optické ďalekohľady",
+          "Zoznam prírodných javov",
+          "Zoznam eponymov"
+        ]
+      },
+      "pl": {
+        "titre": "Listy warte przewijania",
+        "sujets": [
+          "Lista filmów zaginionych",
+          "Lista zwierząt z fałszywymi dyplomami",
+          "Lista najdłużej żyjących organizmów",
+          "Lista gestów",
+          "Lista najstarszych działających uniwersytetów",
+          "Lista wysp według powierzchni",
+          "Lista miast według wysokości",
+          "Lista największych teleskopów optycznych",
+          "Lista zjawisk naturalnych",
+          "Lista eponimów"
+        ]
       }
     },
     {
@@ -654,6 +776,36 @@
           "Chromesthésie",
           "Effet projecteur",
           "Effet cheerleader"
+        ]
+      },
+      "sk": {
+        "titre": "Chyby v tvojom mozgu",
+        "sujets": [
+          "Jamais vu",
+          "Frekvenčná ilúzia",
+          "Ganzfeldov efekt",
+          "Hypnagógia",
+          "Efekt dverí",
+          "Apofénia",
+          "Mandelov efekt",
+          "Chromestézia",
+          "Efekt reflektora",
+          "Efekt roztlieskavačky"
+        ]
+      },
+      "pl": {
+        "titre": "Błędy w twoim mózgu",
+        "sujets": [
+          "Jamais vu",
+          "Złudzenie częstotliwości",
+          "Efekt Ganzfelda",
+          "Stan hipnagogiczny",
+          "Efekt przejścia przez drzwi",
+          "Apofenia",
+          "Efekt Mandeli",
+          "Chromestezja",
+          "Efekt reflektora",
+          "Efekt cheerleaderek"
         ]
       }
     },
@@ -794,6 +946,40 @@
           "Cercles de fées",
           "Arcs-en-ciel lunaires"
         ]
+      },
+      "sk": {
+        "titre": "Príroda robí nemožné",
+        "sujets": [
+          "Nesmrteľná medúza",
+          "Medvedíky vodné",
+          "Axolotly",
+          "Pištoľová kreveta",
+          "Bioluminiscenčné zálivy",
+          "Oblaky mammatus",
+          "Putujúce kamene",
+          "Guľový blesk",
+          "Krvavý vodopád",
+          "Dúhový eukalyptus",
+          "Kruhy víl",
+          "Mesačné dúhy"
+        ]
+      },
+      "pl": {
+        "titre": "Natura robi rzeczy niemożliwe",
+        "sujets": [
+          "Nieśmiertelna meduza",
+          "Niesporczaki",
+          "Aksolotle",
+          "Krewetka pistoletowa",
+          "Bioluminescencyjne zatoki",
+          "Chmury Mammatus",
+          "Wędrujące kamienie",
+          "Piorun kulisty",
+          "Krwawy Wodospad",
+          "Tęczowy eukaliptus",
+          "Kręgi wróżek",
+          "Księżycowe tęcze"
+        ]
       }
     },
     {
@@ -829,6 +1015,14 @@
       "fr": {
         "texte": "enregistre ça pour ta prochaine nuit blanche. ouvre une page, clique sur chaque lien qui a l'air intéressant et regarde où tu finis.",
         "gras": "OU.. reste sur le même feed jusqu'à 4h."
+      },
+      "sk": {
+        "texte": "ulož si to na ďalšiu bezsennú noc. otvor jednu stránku, klikaj na každý zaujímavý odkaz a uvidíš, kde skončíš.",
+        "gras": "ALEBO.. ostaň na tom istom feede do 4 ráno."
+      },
+      "pl": {
+        "texte": "zapisz to na następną noc bez snu. otwórz jedną stronę, klikaj w każdy ciekawy link i zobacz, dokąd cię to zaprowadzi.",
+        "gras": "ALBO.. siedź na tym samym feedzie do 4 nad ranem."
       }
     }
   ]

@@ -11,7 +11,7 @@ import type { CompteWarmup, DonneesPaieStatut, LigneJournal, LigneMellow, PortAc
 // deno-lint-ignore no-explicit-any
 type Db = any;
 
-const COLONNES_MELLOW = "poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, freelancer_uuid, moyen_paiement";
+const COLONNES_MELLOW = "poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, freelancer_uuid, moyen_paiement, blocages";
 
 export function portSupabase(db: Db, o: { fetchFn?: typeof fetch } = {}): PortActions {
   const fetchFn = o.fetchFn ?? fetch;

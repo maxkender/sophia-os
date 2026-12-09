@@ -93,7 +93,10 @@ function police(ctx: SKRSContext2D, taille: number, graisse: number, approche = 
 }
 function largeur(ctx: SKRSContext2D, t: string) {
   const m = ctx.measureText(t);
-  return m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+  const boite = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+  // La boîte d'encre sous-mesure les lignes en cyrillique ou en grec (124 px
+  // pour 212 px dessinés, 09/12) : on prend alors l'avance.
+  return boite < 0.9 * m.width ? m.width : boite;
 }
 /** Une ligne centrée sur `cx`, réduite pour tenir dans `max`. */
 function centree(ctx: SKRSContext2D, t: string, cx: number, base: number, taille: number, graisse: number, max: number, couleur = ENCRE, approche = 0) {

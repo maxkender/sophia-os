@@ -64,11 +64,14 @@ export function AppShell({
   groups,
   children,
   sidebarExtra,
+  headerExtra,
 }: {
   navLabel: string;
   groups: NavGroup[];
   children: React.ReactNode;
   sidebarExtra?: React.ReactNode;
+  /** En haut à droite, avant « Log out » (08/12 : le bouton de langue d'un posteur Mellow). */
+  headerExtra?: React.ReactNode;
 }) {
   const { t, i18n } = useTranslation();
   const { roleReel, apercuHo, basculerApercuHo } = useAuth();
@@ -125,6 +128,7 @@ export function AppShell({
             </div>
 
             <div className="flex items-center gap-2">
+              {headerExtra}
               {/* Prompt 15, point 6d : un posteur voit toujours l'anglais, sans sélecteur. */}
               {SUPPORTED_LANGUAGES.length > 1 && roleReel !== "poster" && (
                 <Select

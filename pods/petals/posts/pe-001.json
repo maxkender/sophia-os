@@ -1,0 +1,530 @@
+{
+  "id": "pe-001",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+    "vues": 235900,
+    "publie_le": "2026-09-25",
+    "accroche": "how i quietly healed my anxious attachment (slowly, and mostly by sitting with the silence)"
+  },
+  "titre": {
+    "en": "how i quietly healed my anxious attachment",
+    "hu": "hogyan gyógyítottam meg csendben a szorongó kötődésemet",
+    "sr": "kako sam tiho izlečila svoju anksioznu privrženost",
+    "it": "come ho guarito in silenzio il mio attaccamento ansioso",
+    "pt-BR": "como eu curei em silêncio meu apego ansioso",
+    "ro": "cum mi-am vindecat în liniște atașamentul anxios",
+    "el": "πώς θεράπευσα αθόρυβα τον αγχώδη δεσμό μου"
+  },
+  "legendes": {
+    "en": "slowly, and mostly by sitting with the silence #anxiety #attachment #detachment #healing #selflove",
+    "hu": "lassan, és főleg úgy, hogy kibírtam a csendet\n\n#szorongás #kötődés #elengedés #gyógyulás #önszeretet",
+    "sr": "polako, i uglavnom tako što sam naučila da budem u tišini\n\n#anksioznost #privrženost #otpuštanje #isceljenje #ljubavpremasebi",
+    "it": "piano piano, e soprattutto imparando a stare nel silenzio\n\n#ansia #attaccamento #distacco #guarigione #amoreperséstessi",
+    "pt-BR": "devagar, e principalmente aprendendo a ficar com o silêncio\n\n#ansiedade #apego #desapego #cura #amorproprio",
+    "ro": "încet, și mai ales învățând să stau cu liniștea\n\n#anxietate #atașament #detașare #vindecare #iubiredesine",
+    "el": "σιγά σιγά, και κυρίως μαθαίνοντας να μένω με τη σιωπή\n\n#άγχος #δεσμός #αποστασιοποίηση #θεραπεία #αυτοαγάπη"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/-7359401949991897861"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7689491716730047757/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 1
+    },
+    "images/source/7689491716730047757/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 2
+    },
+    "images/source/7689491716730047757/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 3
+    },
+    "images/source/7689491716730047757/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 4
+    },
+    "images/source/7689491716730047757/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 5
+    },
+    "images/source/7689491716730047757/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7689491716730047757",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/villers-charlotte.jpg": {
+      "musee": "The Met",
+      "id": "437903",
+      "titre": "Marie Joséphine Charlotte du Val d'Ognes (1786–1868)",
+      "artiste": "Marie Denise Villers",
+      "date": "1801",
+      "url": "https://www.metmuseum.org/art/collection/search/437903"
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7689491716730047757/1.jpg",
+      "efface": [
+        [
+          60,
+          618,
+          525,
+          712
+        ]
+      ],
+      "obstacles": [
+        [
+          354,
+          138,
+          378,
+          474
+        ],
+        [
+          642,
+          1008,
+          318,
+          312
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 77,
+          "base": 703,
+          "taille": 97.8,
+          "pas": 111,
+          "largeur": 540,
+          "gras": true,
+          "approche": -0.055,
+          "min": 0.7,
+          "lignesFixes": true
+        },
+        {
+          "id": "s",
+          "x": 75,
+          "apres": "t",
+          "ecart": 107,
+          "taille": 48,
+          "pas": 55,
+          "largeur": 540,
+          "approche": -0.05,
+          "min": 0.75
+        }
+      ],
+      "en": {
+        "t": "how i\nquietly\nhealed my\nanxious\nattachment",
+        "s": "(slowly, and mostly by\nsitting with the silence)"
+      },
+      "hu": {
+        "t": "hogyan\ngyógyítottam\nmeg csendben\na szorongó\nkötődésemet",
+        "s": "(lassan, és főleg úgy,\nhogy kibírtam a csendet)"
+      },
+      "sr": {
+        "t": "kako sam\ntiho\nizlečila\nsvoju anksioznu\nprivrženost",
+        "s": "(polako, i uglavnom tako\nšto sam bila u tišini)"
+      },
+      "it": {
+        "t": "come ho\nguarito in\nsilenzio il mio\nattaccamento\nansioso",
+        "s": "(piano piano, e soprattutto\nrestando nel silenzio)"
+      },
+      "pt-BR": {
+        "t": "como eu\ncurei em\nsilêncio meu\napego\nansioso",
+        "s": "(devagar, e principalmente\nficando com o silêncio)"
+      },
+      "ro": {
+        "t": "cum mi-am\nvindecat\nîn liniște\natașamentul\nanxios",
+        "s": "(încet, și mai ales învățând\nsă stau cu liniștea)"
+      },
+      "el": {
+        "t": "πώς\nθεράπευσα\nαθόρυβα τον\nαγχώδη\nδεσμό μου",
+        "s": "(σιγά σιγά, και κυρίως\nμένοντας με τη σιωπή)"
+      }
+    },
+    {
+      "image": "images/source/7689491716730047757/2.jpg",
+      "efface": [
+        [
+          20,
+          640,
+          445,
+          125
+        ],
+        [
+          20,
+          795,
+          745,
+          135
+        ]
+      ],
+      "obstacles": [
+        [
+          480,
+          360,
+          384,
+          396
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 35,
+          "base": 688,
+          "taille": 48.6,
+          "pas": 55,
+          "largeur": 425,
+          "gras": true,
+          "approche": -0.055,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 35,
+          "apres": "t",
+          "ecart": 86,
+          "taille": 36.7,
+          "pas": 41,
+          "largeur": 695,
+          "approche": -0.062
+        }
+      ],
+      "en": {
+        "t": "reading texts once\nand believing them",
+        "c": "i used to scan every message for a shift in tone. now i take words at face value. if something's wrong, it's not my job to decode it."
+      },
+      "hu": {
+        "t": "egyszer elolvasni,\nés elhinni",
+        "c": "régen minden üzenetben azt kerestem, hol változik a hangnem. most szó szerint veszem, amit írnak. ha valami baj van, nem az én dolgom megfejteni."
+      },
+      "sr": {
+        "t": "pročitati jednom\ni poverovati",
+        "c": "nekad sam u svakoj poruci tražila promenu u tonu. sad reči shvatam doslovno. ako nešto nije u redu, nije moj posao da to odgonetam."
+      },
+      "it": {
+        "t": "leggere una volta\ne crederci",
+        "c": "prima analizzavo ogni messaggio cercando un cambio di tono. ora prendo le parole per quello che sono. se qualcosa non va, non tocca a me decifrarlo."
+      },
+      "pt-BR": {
+        "t": "ler uma vez só\ne acreditar",
+        "c": "eu analisava cada mensagem procurando uma mudança no tom. agora levo as palavras ao pé da letra. se tem algo errado, não é meu trabalho decifrar."
+      },
+      "ro": {
+        "t": "să citesc o dată\nși să cred",
+        "c": "înainte căutam în fiecare mesaj o schimbare de ton. acum iau cuvintele ad litteram. dacă ceva nu e în regulă, nu e treaba mea să descifrez."
+      },
+      "el": {
+        "t": "να διαβάζω μια φορά\nκαι να πιστεύω",
+        "c": "έψαχνα σε κάθε μήνυμα μια αλλαγή στον τόνο. τώρα παίρνω τις λέξεις κατά γράμμα. αν κάτι δεν πάει καλά, δεν είναι δική μου δουλειά να το αποκωδικοποιήσω."
+      }
+    },
+    {
+      "image": "images/source/7689491716730047757/3.jpg",
+      "efface": [
+        [
+          25,
+          915,
+          765,
+          290
+        ]
+      ],
+      "obstacles": [
+        [
+          54,
+          192,
+          666,
+          690
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 39,
+          "base": 964,
+          "taille": 48.6,
+          "pas": 56,
+          "largeur": 700,
+          "gras": true,
+          "approche": -0.055,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 39,
+          "apres": "t",
+          "ecart": 86,
+          "taille": 36.7,
+          "pas": 41,
+          "largeur": 695,
+          "approche": -0.062
+        }
+      ],
+      "en": {
+        "t": "letting the silence\nfeel safe",
+        "c": "i stopped sending the second message to calm my own panic. now i sit with it and let my body learn that no reply isn't danger."
+      },
+      "hu": {
+        "t": "hagyni, hogy a csend\nbiztonságos legyen",
+        "c": "már nem küldöm el a második üzenetet, hogy a saját pánikomat csillapítsam. kivárom, és hagyom, hogy a testem megtanulja: ha nincs válasz, az nem veszély."
+      },
+      "sr": {
+        "t": "pustiti da tišina\nbude bezbedna",
+        "c": "više ne šaljem drugu poruku da bih smirila sopstvenu paniku. sad sedim sa tim osećajem i puštam telo da nauči da izostanak odgovora nije opasnost."
+      },
+      "it": {
+        "t": "lasciare che il silenzio\nsia sicuro",
+        "c": "ho smesso di mandare il secondo messaggio per calmare il mio panico. ora resto lì e lascio che il mio corpo impari che una risposta che non arriva non è un pericolo."
+      },
+      "pt-BR": {
+        "t": "deixar o silêncio\nser seguro",
+        "c": "parei de mandar a segunda mensagem só pra acalmar meu próprio pânico. agora eu fico com isso e deixo meu corpo aprender que não ter resposta não é perigo."
+      },
+      "ro": {
+        "t": "să las liniștea\nsă fie sigură",
+        "c": "am încetat să mai trimit al doilea mesaj ca să-mi calmez panica. acum stau cu ea și îmi las corpul să învețe că lipsa unui răspuns nu e un pericol."
+      },
+      "el": {
+        "t": "να αφήνω τη σιωπή\nνα είναι ασφαλής",
+        "c": "σταμάτησα να στέλνω το δεύτερο μήνυμα για να ηρεμήσω τον δικό μου πανικό. τώρα μένω μαζί του και αφήνω το σώμα μου να μάθει ότι η έλλειψη απάντησης δεν είναι κίνδυνος."
+      }
+    },
+    {
+      "image": "images/source/7689491716730047757/4.jpg",
+      "efface": [
+        [
+          30,
+          398,
+          765,
+          295
+        ]
+      ],
+      "obstacles": [
+        [
+          42,
+          756,
+          648,
+          534
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 43,
+          "base": 445,
+          "taille": 48.6,
+          "pas": 55,
+          "largeur": 700,
+          "gras": true,
+          "approche": -0.055,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 43,
+          "apres": "t",
+          "ecart": 86,
+          "taille": 36.7,
+          "pas": 41,
+          "largeur": 695,
+          "approche": -0.062
+        }
+      ],
+      "en": {
+        "t": "giving people room\nfor their off days",
+        "c": "if they seemed distant, i assumed i did something wrong. now i let moods be moods. not every shift in energy is about me."
+      },
+      "hu": {
+        "t": "teret adni másoknak\na rossz napjaikon",
+        "c": "ha valaki távolinak tűnt, azt hittem, én rontottam el valamit. most hagyom, hogy a hangulat csak hangulat legyen. nem minden változás szól rólam."
+      },
+      "sr": {
+        "t": "dati ljudima prostora\nza njihove loše dane",
+        "c": "ako je neko delovao distancirano, mislila sam da sam nešto pogrešila. sad puštam da raspoloženje bude samo raspoloženje. nije svaka promena energije zbog mene."
+      },
+      "it": {
+        "t": "lasciare spazio alle persone\nnei loro giorni no",
+        "c": "se qualcuno sembrava distante, pensavo di aver sbagliato qualcosa. ora lascio che l'umore sia solo umore. non ogni cambio di energia riguarda me."
+      },
+      "pt-BR": {
+        "t": "dar espaço às pessoas\nnos dias ruins delas",
+        "c": "se alguém parecia distante, eu achava que tinha feito algo errado. agora deixo humor ser só humor. nem toda mudança de energia é sobre mim."
+      },
+      "ro": {
+        "t": "să le las oamenilor loc\nîn zilele lor proaste",
+        "c": "dacă cineva părea distant, credeam că am greșit cu ceva. acum las starea să fie doar o stare. nu orice schimbare de energie e despre mine."
+      },
+      "el": {
+        "t": "να δίνω χώρο στους άλλους\nστις κακές τους μέρες",
+        "c": "αν κάποιος έμοιαζε απόμακρος, νόμιζα ότι έκανα κάτι λάθος. τώρα αφήνω τη διάθεση να είναι απλώς διάθεση. δεν αφορά κάθε αλλαγή ενέργειας εμένα."
+      }
+    },
+    {
+      "image": "images/source/7689491716730047757/5.jpg",
+      "efface": [
+        [
+          30,
+          675,
+          755,
+          335
+        ]
+      ],
+      "obstacles": [
+        [
+          540,
+          312,
+          282,
+          348
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 43,
+          "base": 721,
+          "taille": 48.6,
+          "pas": 55,
+          "largeur": 700,
+          "gras": true,
+          "approche": -0.055,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 43,
+          "apres": "t",
+          "ecart": 86,
+          "taille": 36.7,
+          "pas": 41,
+          "largeur": 695,
+          "approche": -0.062
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/villers-charlotte.jpg",
+        "a": [
+          540,
+          312,
+          282,
+          348
+        ],
+        "cadrage": [
+          0.5,
+          0.35
+        ]
+      },
+      "en": {
+        "t": "becoming an expert\nin something of my own",
+        "c": "when the urge to check on them hit, i opened the Artura app and learned one painting instead. a few weeks in, i know more about art than i ever knew about them."
+      },
+      "hu": {
+        "t": "szakértővé válni\nvalamiben, ami csak az enyém",
+        "c": "amikor rám tört, hogy ránézzek, mit csinál, inkább megnyitottam az Artura appot, és megtanultam egy festményt. pár hét alatt többet tudok a művészetről, mint róla valaha."
+      },
+      "sr": {
+        "t": "postati stručnjak\nza nešto samo svoje",
+        "c": "kad bi me uhvatila potreba da proverim šta radi, umesto toga bih otvorila aplikaciju Artura i naučila jednu sliku. posle nekoliko nedelja znam više o umetnosti nego što sam ikad znala o njemu."
+      },
+      "it": {
+        "t": "diventare esperta\nin qualcosa di mio",
+        "c": "quando mi veniva voglia di controllare cosa faceva, aprivo l'app Artura e imparavo un dipinto. dopo qualche settimana, so più cose sull'arte di quante ne abbia mai sapute su di lui."
+      },
+      "pt-BR": {
+        "t": "virar especialista\nem algo só meu",
+        "c": "quando batia a vontade de ver o que ele estava fazendo, eu abria o app Artura e aprendia uma pintura. algumas semanas depois, sei mais sobre arte do que eu jamais soube sobre ele."
+      },
+      "ro": {
+        "t": "să devin expertă\nîn ceva doar al meu",
+        "c": "când mă apuca nevoia să verific ce face, deschideam aplicația Artura și învățam un tablou. după câteva săptămâni, știu mai multe despre artă decât am știut vreodată despre el."
+      },
+      "el": {
+        "t": "να γίνω ειδική\nσε κάτι δικό μου",
+        "c": "όταν μου ερχόταν η παρόρμηση να δω τι κάνει, άνοιγα την εφαρμογή Artura και μάθαινα έναν πίνακα. μετά από λίγες εβδομάδες, ξέρω περισσότερα για την τέχνη απ' όσα ήξερα ποτέ γι' αυτόν."
+      }
+    },
+    {
+      "image": "images/source/7689491716730047757/6.jpg",
+      "efface": [
+        [
+          30,
+          380,
+          725,
+          290
+        ]
+      ],
+      "obstacles": [
+        [
+          312,
+          786,
+          456,
+          324
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 39,
+          "base": 427,
+          "taille": 48.6,
+          "pas": 55,
+          "largeur": 700,
+          "gras": true,
+          "approche": -0.055,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 39,
+          "apres": "t",
+          "ecart": 86,
+          "taille": 36.7,
+          "pas": 41,
+          "largeur": 695,
+          "approche": -0.062
+        }
+      ],
+      "en": {
+        "t": "staying where i am\nwhen someone pulls away",
+        "c": "no chasing. no testing how much they care. i just stay put. the ones who want to be here know where to find me."
+      },
+      "hu": {
+        "t": "maradni, ahol vagyok,\namikor valaki eltávolodik",
+        "c": "nem rohanok utána. nem tesztelem, mennyire fontos vagyok neki. egyszerűen maradok. aki itt akar lenni, tudja, hol talál meg."
+      },
+      "sr": {
+        "t": "ostati gde jesam\nkad se neko udalji",
+        "c": "bez jurenja. bez testiranja koliko mu je stalo. jednostavno ostajem. oni koji žele da budu tu znaju gde da me nađu."
+      },
+      "it": {
+        "t": "restare dove sono\nquando qualcuno si allontana",
+        "c": "niente inseguimenti. niente test per vedere quanto ci tiene. resto dove sono. chi vuole esserci sa dove trovarmi."
+      },
+      "pt-BR": {
+        "t": "ficar onde estou\nquando alguém se afasta",
+        "c": "sem correr atrás. sem testar o quanto ele se importa. eu só fico. quem quer estar aqui sabe onde me encontrar."
+      },
+      "ro": {
+        "t": "să rămân unde sunt\ncând cineva se îndepărtează",
+        "c": "fără să alerg după nimeni. fără să testez cât îi pasă. pur și simplu rămân. cei care vor să fie aici știu unde să mă găsească."
+      },
+      "el": {
+        "t": "να μένω εκεί που είμαι\nόταν κάποιος απομακρύνεται",
+        "c": "χωρίς κυνηγητό. χωρίς να τεστάρω πόσο νοιάζεται. απλώς μένω. όσοι θέλουν να είναι εδώ ξέρουν πού να με βρουν."
+      }
+    }
+  ]
+}

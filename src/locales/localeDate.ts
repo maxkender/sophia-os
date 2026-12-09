@@ -11,8 +11,12 @@ import i18next from "i18next";
  */
 export function localeDate(langue: string | undefined = i18next.language): string {
   if (!langue) return "fr-FR";
-  return langue.startsWith("en") ? "en-GB" : langue;
+  if (langue.startsWith("en")) return "en-GB";
+  // 08/12 : langues des écrans posteur (Mellow) : le serbe en alphabet latin, le portugais du Brésil, le bokmål.
+  return LOCALES_POSTEUR[langue] ?? langue;
 }
+
+const LOCALES_POSTEUR: Readonly<Record<string, string>> = { sr: "sr-Latn", pt: "pt-BR", no: "nb" };
 
 /**
  * Aujourd'hui en toutes lettres (heure de Paris) : « mercredi 28 octobre ».

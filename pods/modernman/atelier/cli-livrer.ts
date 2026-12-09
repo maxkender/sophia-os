@@ -60,7 +60,8 @@ if (post.slides.length < 2 || post.slides.length > 16) throw new Error(`${id} : 
 for (const s of post.slides) if (s.zones.filter((z) => z.type === "calyra").length > 1) throw new Error(`${id} : une seule capture de Calyra par slide`);
 // Chaque slide : une de SES slides (images/source/<post>/<n>.jpg), jamais deux fois, avec sa provenance ;
 // seule la slide Calyra peut être ajoutée, sur son papier recomposé (images/source/<post>/papier.jpg, npm run papier).
-const SES_POSTS = /^https:\/\/www\.tiktok\.com\/@the\.modern\.man\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SES_POSTS = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 const provenance = (f: string, ou: string) => {
   const o = post.images?.[f];
   if (!o?.source || !o.url || !SES_POSTS.test(o.url)) throw new Error(`${id} ${ou} : provenance manquante (\`images\` du post : source, url de son post, slide) pour ${f}`);

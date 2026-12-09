@@ -1,0 +1,593 @@
+{
+ "id": "th-035",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@thinkuke/photo/7697139700313754894",
+  "vues": 50500,
+  "publie_le": "2026-10-16",
+  "accroche": "5 niche habits of superintelligent people (variante : people who explain things well)"
+ },
+ "titre": {
+  "en": "5 niche habits of people who explain things well",
+  "sr": "5 neobičnih navika ljudi koji dobro objašnjavaju",
+  "hu": "azok 5 különös szokása, akik jól magyaráznak",
+  "it": "5 abitudini di nicchia di chi spiega bene le cose",
+  "ro": "5 obiceiuri de nișă ale celor care explică bine",
+  "de": "5 Gewohnheiten von Menschen, die gut erklären",
+  "tr": "iyi açıklayan insanların 5 niş alışkanlığı",
+  "lv": "5 nišas ieradumi cilvēkiem, kas labi izskaidro",
+  "pt-BR": "5 hábitos de nicho de quem explica bem as coisas",
+  "sk": "5 netypických zvykov ľudí, ktorí dobre vysvetľujú",
+  "cs": "5 netypických zvyků lidí, kteří dobře vysvětlují",
+  "hr": "5 neobičnih navika ljudi koji dobro objašnjavaju",
+  "lt": "5 neįprasti gerai paaiškinančių žmonių įpročiai",
+  "pl": "5 niszowych nawyków ludzi, którzy dobrze tłumaczą",
+  "fr": "5 habitudes de niche des gens qui expliquent bien",
+  "es": "5 hábitos de nicho de quienes explican bien",
+  "es-419": "5 hábitos de nicho de quienes explican bien",
+  "fi": "5 erikoista tapaa hyvillä selittäjillä",
+  "sv": "5 nischade vanor hos dem som förklarar bra"
+ },
+ "legendes": {
+  "en": "#personaldevelopment #brainreset #superintelligence #habits #selfimprovement",
+  "sr": "#licnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "hu": "#önfejlesztés #szokások #személyiségfejlesztés #tanulás #hobbi",
+  "it": "#crescitapersonale #abitudini #miglioramentopersonale #imparare #hobby",
+  "ro": "#dezvoltarepersonala #obiceiuri #autodezvoltare #invatare #hobby",
+  "de": "#persönlichkeitsentwicklung #gewohnheiten #selbstverbesserung #lernen #hobbies",
+  "tr": "#kişiselgelişim #alışkanlıklar #kendinigeliştir #öğrenme #hobi",
+  "lv": "#pašattīstība #ieradumi #personībasizaugsme #mācīšanās #hobiji",
+  "pt-BR": "#desenvolvimentopessoal #habitos #autoconhecimento #aprendizado #hobbies",
+  "sk": "#osobnyrozvoj #zvyky #sebazdokonalovanie #ucenie #hobby",
+  "cs": "#osobnirozvoj #zvyky #seberozvoj #uceni #konicky",
+  "hr": "#osobnirazvoj #navike #samorazvoj #ucenje #hobi",
+  "lt": "#asmeninistobulejimas #iprociai #saviugda #mokymasis #hobis",
+  "pl": "#rozwojosobisty #nawyki #samorozwoj #nauka #hobby",
+  "fr": "#développementpersonnel #habitudes #confianceensoi #apprendre #loisirs",
+  "es": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "es-419": "#desarrollopersonal #habitos #superacionpersonal #aprender #hobbies",
+  "fi": "#itsensäkehittäminen #tavat #henkilökohtainenkasvu #oppiminen #harrastukset",
+  "sv": "#personligutveckling #vanor #självutveckling #lärande #hobbies"
+ },
+ "musique": {
+  "titre": "WISTED - Slowed",
+  "url": "https://www.tiktok.com/music/WISTED-Slowed-7498688645760944129"
+ },
+ "notes": "Full test (8/12, quota du jour : 1) dans la famille prouvée « N niche habits of … », variante neuve « people who explain things well ». Habitudes à nous, sans fait chiffré à sourcer. Artura en dernière habitude (« stories told in one image »). 19 langues traduites à la main (8/12).",
+ "oeuvres": {
+  "images/oeuvres/arbres-jas-de-bouffan.jpg": {
+   "musee": "The Met",
+   "id": "459092",
+   "titre": "Trees and Houses Near the Jas de Bouffan",
+   "artiste": "Paul Cézanne",
+   "date": "1885–86",
+   "url": "https://www.metmuseum.org/art/collection/search/459092"
+  },
+  "images/oeuvres/caffieri-greuze.jpg": {
+   "musee": "The Met",
+   "id": "436587",
+   "titre": "Jean Jacques Caffiéri (1725–1792)",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "ca. 1765",
+   "url": "https://www.metmuseum.org/art/collection/search/436587"
+  },
+  "images/oeuvres/traversee-delaware.jpg": {
+   "musee": "The Met",
+   "id": "11417",
+   "titre": "Washington Crossing the Delaware",
+   "artiste": "Emanuel Leutze",
+   "date": "1851",
+   "url": "https://www.metmuseum.org/art/collection/search/11417"
+  },
+  "images/oeuvres/flahaut-greuze.jpg": {
+   "musee": "The Met",
+   "id": "436581",
+   "titre": "Charles Claude de Flahaut (1730–1809), Comte d'Angiviller",
+   "artiste": "Jean-Baptiste Greuze",
+   "date": "1763",
+   "url": "https://www.metmuseum.org/art/collection/search/436581"
+  },
+  "images/oeuvres/tuileries-hiver.jpg": {
+   "musee": "The Met",
+   "id": "437312",
+   "titre": "The Garden of the Tuileries on a Winter Afternoon",
+   "artiste": "Camille Pissarro",
+   "date": "1899",
+   "url": "https://www.metmuseum.org/art/collection/search/437312"
+  },
+  "images/oeuvres/peupliers-eragny.jpg": {
+   "musee": "The Met",
+   "id": "437307",
+   "titre": "Poplars, Eragny",
+   "artiste": "Camille Pissarro",
+   "date": "1895",
+   "url": "https://www.metmuseum.org/art/collection/search/437307"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/arbres-jas-de-bouffan.jpg",
+   "en": {
+    "titre": "5 niche habits of people\nwho explain things well",
+    "legende": "(copy them)"
+   },
+   "sr": {
+    "titre": "5 neobičnih navika ljudi\nkoji dobro objašnjavaju",
+    "legende": "(kopiraj ih)"
+   },
+   "hu": {
+    "titre": "azok 5 különös szokása,\nakik jól magyaráznak",
+    "legende": "(másold le őket)"
+   },
+   "it": {
+    "titre": "5 abitudini di nicchia\ndi chi spiega bene le cose",
+    "legende": "(copiale)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri de nișă ale celor\ncare explică bine",
+    "legende": "(copiază-le)"
+   },
+   "de": {
+    "titre": "5 Gewohnheiten von Menschen,\ndie gut erklären",
+    "legende": "(kopier sie)"
+   },
+   "tr": {
+    "titre": "iyi açıklayan\ninsanların 5 niş alışkanlığı",
+    "legende": "(kopyala)"
+   },
+   "lv": {
+    "titre": "5 nišas ieradumi cilvēkiem,\nkas labi izskaidro",
+    "legende": "(nokopē tos)"
+   },
+   "pt-BR": {
+    "titre": "5 hábitos de nicho\nde quem explica bem as coisas",
+    "legende": "(copie)"
+   },
+   "sk": {
+    "titre": "5 netypických zvykov ľudí,\nktorí dobre vysvetľujú",
+    "legende": "(skopíruj ich)"
+   },
+   "cs": {
+    "titre": "5 netypických zvyků lidí,\nkteří dobře vysvětlují",
+    "legende": "(zkopíruj je)"
+   },
+   "hr": {
+    "titre": "5 neobičnih navika ljudi\nkoji dobro objašnjavaju",
+    "legende": "(kopiraj ih)"
+   },
+   "lt": {
+    "titre": "5 neįprasti gerai\npaaiškinančių žmonių įpročiai",
+    "legende": "(nusikopijuok)"
+   },
+   "pl": {
+    "titre": "5 niszowych nawyków ludzi,\nktórzy dobrze tłumaczą",
+    "legende": "(skopiuj je)"
+   },
+   "fr": {
+    "titre": "5 habitudes de niche\ndes gens qui expliquent bien",
+    "legende": "(copie-les)"
+   },
+   "es": {
+    "titre": "5 hábitos de nicho\nde quienes explican bien",
+    "legende": "(cópialos)"
+   },
+   "es-419": {
+    "titre": "5 hábitos de nicho\nde quienes explican bien",
+    "legende": "(cópialos)"
+   },
+   "fi": {
+    "titre": "5 erikoista tapaa\nhyvillä selittäjillä",
+    "legende": "(kopioi ne)"
+   },
+   "sv": {
+    "titre": "5 nischade vanor\nhos dem som förklarar bra",
+    "legende": "(kopiera dem)"
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/caffieri-greuze.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "the example before the rule",
+    "texte": "they start with a story or an example, then give the idea. people grab the example first, and the rule sticks to it."
+   },
+   "sr": {
+    "titre": "primer pre pravila",
+    "texte": "počnu pričom ili primerom, pa tek onda daju ideju. ljudi prvo uhvate primer, a pravilo se zalepi za njega."
+   },
+   "hu": {
+    "titre": "példa a szabály előtt",
+    "texte": "egy történettel vagy példával kezdenek, és csak utána mondják ki a gondolatot. az emberek először a példát fogják meg, és a szabály hozzátapad."
+   },
+   "it": {
+    "titre": "l'esempio prima della regola",
+    "texte": "partono da una storia o da un esempio, poi danno l'idea. la gente afferra prima l'esempio, e la regola ci resta attaccata."
+   },
+   "ro": {
+    "titre": "exemplul înaintea regulii",
+    "texte": "încep cu o poveste sau un exemplu, apoi dau ideea. oamenii prind întâi exemplul, iar regula se lipește de el."
+   },
+   "de": {
+    "titre": "das Beispiel vor der Regel",
+    "texte": "sie beginnen mit einer Geschichte oder einem Beispiel und bringen dann die Idee. Menschen greifen zuerst das Beispiel auf, und die Regel bleibt daran hängen."
+   },
+   "tr": {
+    "titre": "kuraldan önce örnek",
+    "texte": "bir hikâye ya da örnekle başlar, sonra fikri verirler. insanlar önce örneği kavrar, kural da ona yapışır."
+   },
+   "lv": {
+    "titre": "piemērs pirms noteikuma",
+    "texte": "viņi sāk ar stāstu vai piemēru un tikai tad dod ideju. cilvēki vispirms satver piemēru, un noteikums pie tā pielīp."
+   },
+   "pt-BR": {
+    "titre": "o exemplo antes da regra",
+    "texte": "eles começam com uma história ou um exemplo e só depois dão a ideia. as pessoas pegam o exemplo primeiro, e a regra gruda nele."
+   },
+   "sk": {
+    "titre": "príklad pred pravidlom",
+    "texte": "začnú príbehom alebo príkladom a až potom podajú myšlienku. ľudia najprv pochopia príklad a pravidlo sa naň prilepí."
+   },
+   "cs": {
+    "titre": "příklad před pravidlem",
+    "texte": "začnou příběhem nebo příkladem a teprve pak podají myšlenku. lidé nejdřív pochopí příklad a pravidlo se na něj přilepí."
+   },
+   "hr": {
+    "titre": "primjer prije pravila",
+    "texte": "počnu pričom ili primjerom, a tek onda daju ideju. ljudi prvo uhvate primjer, a pravilo se zalijepi za njega."
+   },
+   "lt": {
+    "titre": "pavyzdys prieš taisyklę",
+    "texte": "jie pradeda nuo istorijos ar pavyzdžio, o tik paskui pateikia idėją. žmonės pirmiausia pagauna pavyzdį, o taisyklė prie jo prilimpa."
+   },
+   "pl": {
+    "titre": "przykład przed regułą",
+    "texte": "zaczynają od historii albo przykładu, a dopiero potem podają ideę. ludzie najpierw łapią przykład, a reguła się do niego przykleja."
+   },
+   "fr": {
+    "titre": "l'exemple avant la règle",
+    "texte": "ils commencent par une histoire ou un exemple, puis donnent l'idée. les gens attrapent d'abord l'exemple, et la règle s'y accroche."
+   },
+   "es": {
+    "titre": "el ejemplo antes de la regla",
+    "texte": "empiezan con una historia o un ejemplo y luego dan la idea. la gente agarra primero el ejemplo, y la regla se le queda pegada."
+   },
+   "es-419": {
+    "titre": "el ejemplo antes de la regla",
+    "texte": "empiezan con una historia o un ejemplo y después dan la idea. la gente capta primero el ejemplo, y la regla se le queda pegada."
+   },
+   "fi": {
+    "titre": "esimerkki ennen sääntöä",
+    "texte": "he aloittavat tarinalla tai esimerkillä ja kertovat idean vasta sitten. ihmiset tarttuvat ensin esimerkkiin, ja sääntö jää kiinni siihen."
+   },
+   "sv": {
+    "titre": "exemplet före regeln",
+    "texte": "de börjar med en berättelse eller ett exempel och ger sedan idén. folk greppar exemplet först, och regeln fastnar på det."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/traversee-delaware.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "one idea per sentence",
+    "texte": "they keep sentences short, one idea each. long sentences make listeners hold too much at once."
+   },
+   "sr": {
+    "titre": "jedna ideja po rečenici",
+    "texte": "rečenice su im kratke, svaka sa jednom idejom. duge rečenice teraju slušaoce da drže previše odjednom."
+   },
+   "hu": {
+    "titre": "mondatonként egy gondolat",
+    "texte": "rövid mondatokban beszélnek, mindegyikben egy gondolattal. a hosszú mondatok túl sokat terhelnek egyszerre a hallgatóra."
+   },
+   "it": {
+    "titre": "un'idea per frase",
+    "texte": "tengono le frasi brevi, un'idea ciascuna. le frasi lunghe costringono chi ascolta a tenere troppo in testa insieme."
+   },
+   "ro": {
+    "titre": "o idee pe propoziție",
+    "texte": "își țin propozițiile scurte, câte o idee fiecare. propozițiile lungi îi obligă pe ascultători să țină prea multe deodată."
+   },
+   "de": {
+    "titre": "ein Gedanke pro Satz",
+    "texte": "sie halten ihre Sätze kurz, mit je einem Gedanken. lange Sätze zwingen Zuhörer, zu viel auf einmal festzuhalten."
+   },
+   "tr": {
+    "titre": "cümle başına bir fikir",
+    "texte": "cümlelerini kısa tutarlar, her birinde bir fikir. uzun cümleler dinleyeni aynı anda çok şey akılda tutmaya zorlar."
+   },
+   "lv": {
+    "titre": "viena ideja teikumā",
+    "texte": "viņi runā īsos teikumos, katrā viena ideja. gari teikumi liek klausītājiem paturēt prātā par daudz uzreiz."
+   },
+   "pt-BR": {
+    "titre": "uma ideia por frase",
+    "texte": "eles usam frases curtas, uma ideia em cada. frases longas obrigam quem escuta a segurar coisa demais de uma vez."
+   },
+   "sk": {
+    "titre": "jedna myšlienka na vetu",
+    "texte": "vety majú krátke, každú s jednou myšlienkou. dlhé vety nútia poslucháčov držať v hlave priveľa naraz."
+   },
+   "cs": {
+    "titre": "jedna myšlenka na větu",
+    "texte": "věty mají krátké, každou s jednou myšlenkou. dlouhé věty nutí posluchače držet v hlavě moc věcí najednou."
+   },
+   "hr": {
+    "titre": "jedna ideja po rečenici",
+    "texte": "rečenice su im kratke, svaka s jednom idejom. duge rečenice tjeraju slušatelje da drže previše odjednom."
+   },
+   "lt": {
+    "titre": "viena mintis sakinyje",
+    "texte": "jie kalba trumpais sakiniais, kiekviename po vieną mintį. ilgi sakiniai verčia klausytojus vienu metu laikyti per daug."
+   },
+   "pl": {
+    "titre": "jedna myśl na zdanie",
+    "texte": "mówią krótkimi zdaniami, w każdym jedna myśl. długie zdania zmuszają słuchaczy do trzymania za dużo naraz."
+   },
+   "fr": {
+    "titre": "une idée par phrase",
+    "texte": "ils font des phrases courtes, une idée chacune. les longues phrases obligent ceux qui écoutent à retenir trop de choses à la fois."
+   },
+   "es": {
+    "titre": "una idea por frase",
+    "texte": "usan frases cortas, una idea cada una. las frases largas obligan a quien escucha a sostener demasiado a la vez."
+   },
+   "es-419": {
+    "titre": "una idea por frase",
+    "texte": "usan frases cortas, una idea en cada una. las frases largas obligan a quien escucha a retener demasiado a la vez."
+   },
+   "fi": {
+    "titre": "yksi ajatus lauseessa",
+    "texte": "he puhuvat lyhyin lausein, yksi ajatus kussakin. pitkät lauseet pakottavat kuulijan pitämään liikaa mielessä kerralla."
+   },
+   "sv": {
+    "titre": "en idé per mening",
+    "texte": "de håller meningarna korta, en idé i varje. långa meningar tvingar lyssnarna att hålla för mycket i huvudet på en gång."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/flahaut-greuze.jpg",
+   "mise": "colonne",
+   "en": {
+    "titre": "watching faces, not notes",
+    "texte": "while they explain, they watch the listener. a frown means try another way, right now, not at the end."
+   },
+   "sr": {
+    "titre": "gledaju lica, ne beleške",
+    "texte": "dok objašnjavaju, posmatraju slušaoca. namršteno lice znači: probaj drugačije, odmah, a ne na kraju."
+   },
+   "hu": {
+    "titre": "arcokat néznek, nem jegyzetet",
+    "texte": "magyarázás közben a hallgatót figyelik. egy összeráncolt homlok azt jelenti: próbáld máshogy, most rögtön, nem a végén."
+   },
+   "it": {
+    "titre": "guardare le facce, non gli appunti",
+    "texte": "mentre spiegano guardano chi ascolta. una fronte aggrottata vuol dire: prova in un altro modo, subito, non alla fine."
+   },
+   "ro": {
+    "titre": "se uită la fețe, nu la notițe",
+    "texte": "cât explică, urmăresc ascultătorul. o încruntare înseamnă: încearcă altfel, acum, nu la final."
+   },
+   "de": {
+    "titre": "Gesichter statt Notizen",
+    "texte": "während sie erklären, beobachten sie die Zuhörer. ein Stirnrunzeln heißt: anders versuchen, sofort, nicht erst am Ende."
+   },
+   "tr": {
+    "titre": "notlara değil yüzlere bakmak",
+    "texte": "açıklarken dinleyeni izlerler. kaşlarını çatması, başka bir yol dene demektir, sonunda değil, hemen şimdi."
+   },
+   "lv": {
+    "titre": "skatās sejās, nevis piezīmēs",
+    "texte": "skaidrojot viņi vēro klausītāju. sarauktas uzacis nozīmē: mēģini citādi, tūlīt, nevis beigās."
+   },
+   "pt-BR": {
+    "titre": "olhar rostos, não anotações",
+    "texte": "enquanto explicam, eles observam quem escuta. uma testa franzida quer dizer: tenta de outro jeito, agora, não no final."
+   },
+   "sk": {
+    "titre": "sledujú tváre, nie poznámky",
+    "texte": "keď vysvetľujú, sledujú poslucháča. zamračené čelo znamená: skús to inak, hneď, nie až na konci."
+   },
+   "cs": {
+    "titre": "sledují tváře, ne poznámky",
+    "texte": "když vysvětlují, sledují posluchače. zamračené čelo znamená: zkus to jinak, hned, ne až na konci."
+   },
+   "hr": {
+    "titre": "gledaju lica, ne bilješke",
+    "texte": "dok objašnjavaju, promatraju slušatelja. namršteno lice znači: probaj drukčije, odmah, a ne na kraju."
+   },
+   "lt": {
+    "titre": "žiūri į veidus, ne į užrašus",
+    "texte": "aiškindami jie stebi klausytoją. suraukta kakta reiškia: bandyk kitaip, dabar pat, ne pabaigoje."
+   },
+   "pl": {
+    "titre": "patrzą na twarze, nie w notatki",
+    "texte": "kiedy tłumaczą, obserwują słuchacza. zmarszczone czoło znaczy: spróbuj inaczej, od razu, a nie na końcu."
+   },
+   "fr": {
+    "titre": "regarder les visages, pas les notes",
+    "texte": "pendant qu'ils expliquent, ils regardent celui qui écoute. un froncement de sourcils veut dire : essaie autrement, tout de suite, pas à la fin."
+   },
+   "es": {
+    "titre": "mirar caras, no apuntes",
+    "texte": "mientras explican, observan a quien escucha. un ceño fruncido significa: prueba de otra forma, ya, no al final."
+   },
+   "es-419": {
+    "titre": "mirar caras, no apuntes",
+    "texte": "mientras explican, observan a quien escucha. un ceño fruncido significa: intenta de otra forma, ahora, no al final."
+   },
+   "fi": {
+    "titre": "kasvot, ei muistiinpanot",
+    "texte": "selittäessään he katsovat kuulijaa. rypistetty otsa tarkoittaa: kokeile toisin, heti, ei vasta lopussa."
+   },
+   "sv": {
+    "titre": "ansikten, inte anteckningar",
+    "texte": "medan de förklarar tittar de på lyssnaren. en rynkad panna betyder: försök på ett annat sätt, nu direkt, inte i slutet."
+   }
+  },
+  {
+   "type": "habitude",
+   "image": "images/oeuvres/tuileries-hiver.jpg",
+   "mise": "large",
+   "en": {
+    "titre": "a collection of comparisons",
+    "texte": "whenever they hear a great comparison, like the brain as a muscle or the internet as roads, they save it. the right image does half the explaining."
+   },
+   "sr": {
+    "titre": "zbirka poređenja",
+    "texte": "kad god čuju sjajno poređenje, recimo mozak kao mišić ili internet kao putevi, sačuvaju ga. prava slika odradi pola objašnjenja."
+   },
+   "hu": {
+    "titre": "hasonlatgyűjtemény",
+    "texte": "valahányszor jó hasonlatot hallanak, mondjuk az agy mint izom vagy az internet mint úthálózat, elteszik. a jó kép elvégzi a magyarázat felét."
+   },
+   "it": {
+    "titre": "una collezione di paragoni",
+    "texte": "ogni volta che sentono un bel paragone, il cervello come un muscolo, internet come una rete di strade, lo conservano. l'immagine giusta fa metà della spiegazione."
+   },
+   "ro": {
+    "titre": "o colecție de comparații",
+    "texte": "de fiecare dată când aud o comparație bună, creierul ca un mușchi sau internetul ca o rețea de drumuri, o păstrează. imaginea potrivită face jumătate din explicație."
+   },
+   "de": {
+    "titre": "eine Sammlung von Vergleichen",
+    "texte": "immer wenn sie einen guten Vergleich hören, das Gehirn als Muskel, das Internet als Straßennetz, heben sie ihn auf. das richtige Bild erledigt die halbe Erklärung."
+   },
+   "tr": {
+    "titre": "benzetme koleksiyonu",
+    "texte": "harika bir benzetme duyduklarında, kas gibi beyin ya da yollar gibi internet, onu saklarlar. doğru imge açıklamanın yarısını yapar."
+   },
+   "lv": {
+    "titre": "salīdzinājumu kolekcija",
+    "texte": "kad vien viņi dzird lielisku salīdzinājumu, smadzenes kā muskulis vai internets kā ceļi, viņi to saglabā. pareizais tēls paveic pusi no skaidrojuma."
+   },
+   "pt-BR": {
+    "titre": "uma coleção de comparações",
+    "texte": "sempre que ouvem uma comparação ótima, o cérebro como um músculo, a internet como estradas, eles guardam. a imagem certa faz metade da explicação."
+   },
+   "sk": {
+    "titre": "zbierka prirovnaní",
+    "texte": "vždy, keď počujú skvelé prirovnanie, mozog ako sval alebo internet ako cesty, uložia si ho. správny obraz urobí polovicu vysvetlenia."
+   },
+   "cs": {
+    "titre": "sbírka přirovnání",
+    "texte": "pokaždé, když uslyší skvělé přirovnání, mozek jako sval nebo internet jako silnice, uloží si ho. správný obraz udělá polovinu vysvětlení."
+   },
+   "hr": {
+    "titre": "zbirka usporedbi",
+    "texte": "kad god čuju sjajnu usporedbu, mozak kao mišić ili internet kao ceste, spreme je. prava slika odradi pola objašnjenja."
+   },
+   "lt": {
+    "titre": "palyginimų kolekcija",
+    "texte": "kaskart išgirdę puikų palyginimą, smegenys kaip raumuo ar internetas kaip keliai, jie jį išsaugo. tinkamas vaizdas atlieka pusę paaiškinimo."
+   },
+   "pl": {
+    "titre": "kolekcja porównań",
+    "texte": "za każdym razem, gdy usłyszą świetne porównanie, mózg jak mięsień albo internet jak drogi, zachowują je. właściwy obraz robi połowę wyjaśnienia."
+   },
+   "fr": {
+    "titre": "une collection de comparaisons",
+    "texte": "chaque fois qu'ils entendent une bonne comparaison, le cerveau comme un muscle, internet comme des routes, ils la gardent. la bonne image fait la moitié de l'explication."
+   },
+   "es": {
+    "titre": "una colección de comparaciones",
+    "texte": "cada vez que oyen una buena comparación, el cerebro como un músculo, internet como carreteras, la guardan. la imagen adecuada hace la mitad de la explicación."
+   },
+   "es-419": {
+    "titre": "una colección de comparaciones",
+    "texte": "cada vez que escuchan una buena comparación, el cerebro como un músculo, internet como carreteras, la guardan. la imagen correcta hace la mitad de la explicación."
+   },
+   "fi": {
+    "titre": "vertausten kokoelma",
+    "texte": "aina kun he kuulevat hyvän vertauksen, aivot lihaksena tai internet teinä, he tallentavat sen. oikea mielikuva hoitaa puolet selittämisestä."
+   },
+   "sv": {
+    "titre": "en samling liknelser",
+    "texte": "varje gång de hör en bra liknelse, hjärnan som en muskel, internet som vägar, sparar de den. rätt bild gör halva förklaringen."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/peupliers-eragny.jpg",
+   "en": {
+    "titre": "stories told in one image",
+    "texte": "a great painting explains a whole story without a single word. one masterpiece and its story every morning, and they learn how much one picture can say."
+   },
+   "sr": {
+    "titre": "priča u jednoj slici",
+    "texte": "velika slika ispriča celu priču bez ijedne reči. jedno remek-delo i njegova priča svakog jutra, i nauče koliko jedna slika može da kaže."
+   },
+   "hu": {
+    "titre": "egy képben elmesélt történet",
+    "texte": "egy nagy festmény egyetlen szó nélkül elmesél egy egész történetet. minden reggel egy mestermű és a története, és megtanulják, mennyit mondhat egy kép."
+   },
+   "it": {
+    "titre": "storie raccontate in un'immagine",
+    "texte": "un grande quadro racconta un'intera storia senza una parola. un capolavoro e la sua storia ogni mattina, e imparano quanto può dire un'immagine."
+   },
+   "ro": {
+    "titre": "povești spuse într-o imagine",
+    "texte": "un tablou mare spune o poveste întreagă fără niciun cuvânt. o capodoperă și povestea ei în fiecare dimineață, și învață cât de mult poate spune o imagine."
+   },
+   "de": {
+    "titre": "Geschichten in einem Bild",
+    "texte": "ein großes Gemälde erzählt eine ganze Geschichte ohne ein einziges Wort. jeden Morgen ein Meisterwerk und seine Geschichte, und sie lernen, wie viel ein Bild sagen kann."
+   },
+   "tr": {
+    "titre": "tek resimde anlatılan hikâyeler",
+    "texte": "büyük bir tablo tek bir kelime olmadan koca bir hikâye anlatır. her sabah bir şaheser ve hikâyesi, ve tek bir resmin ne kadar çok şey söyleyebildiğini öğrenirler."
+   },
+   "lv": {
+    "titre": "stāsti vienā attēlā",
+    "texte": "liela glezna izstāsta veselu stāstu bez neviena vārda. katru rītu viens šedevrs un tā stāsts, un viņi uzzina, cik daudz var pateikt viens attēls."
+   },
+   "pt-BR": {
+    "titre": "histórias contadas numa imagem",
+    "texte": "uma grande pintura conta uma história inteira sem uma palavra. uma obra-prima e a sua história toda manhã, e eles aprendem o quanto uma imagem pode dizer."
+   },
+   "sk": {
+    "titre": "príbehy v jednom obraze",
+    "texte": "veľký obraz vyrozpráva celý príbeh bez jediného slova. každé ráno jedno majstrovské dielo a jeho príbeh a naučia sa, koľko dokáže povedať jeden obraz."
+   },
+   "cs": {
+    "titre": "příběhy v jednom obraze",
+    "texte": "velký obraz vypráví celý příběh bez jediného slova. každé ráno jedno mistrovské dílo a jeho příběh a naučí se, kolik dokáže říct jeden obraz."
+   },
+   "hr": {
+    "titre": "priča u jednoj slici",
+    "texte": "velika slika ispriča cijelu priču bez ijedne riječi. jedno remek-djelo i njegova priča svako jutro, i nauče koliko jedna slika može reći."
+   },
+   "lt": {
+    "titre": "istorijos viename vaizde",
+    "texte": "didis paveikslas papasakoja visą istoriją be vieno žodžio. kiekvieną rytą vienas šedevras ir jo istorija, ir jie išmoksta, kiek daug gali pasakyti vienas vaizdas."
+   },
+   "pl": {
+    "titre": "historie opowiedziane jednym obrazem",
+    "texte": "wielki obraz opowiada całą historię bez jednego słowa. co rano jedno arcydzieło i jego historia, i uczą się, ile może powiedzieć jeden obraz."
+   },
+   "fr": {
+    "titre": "des histoires en une image",
+    "texte": "un grand tableau raconte toute une histoire sans un seul mot. un chef-d'œuvre et son histoire chaque matin, et ils apprennent tout ce qu'une image peut dire."
+   },
+   "es": {
+    "titre": "historias contadas en una imagen",
+    "texte": "un gran cuadro cuenta una historia entera sin una sola palabra. una obra maestra y su historia cada mañana, y aprenden cuánto puede decir una imagen."
+   },
+   "es-419": {
+    "titre": "historias contadas en una imagen",
+    "texte": "un gran cuadro cuenta toda una historia sin una sola palabra. una obra maestra y su historia cada mañana, y aprenden cuánto puede decir una imagen."
+   },
+   "fi": {
+    "titre": "tarinoita yhdessä kuvassa",
+    "texte": "suuri maalaus kertoo kokonaisen tarinan ilman yhtään sanaa. joka aamu yksi mestariteos ja sen tarina, ja he oppivat, kuinka paljon yksi kuva voi sanoa."
+   },
+   "sv": {
+    "titre": "berättelser i en enda bild",
+    "texte": "en stor målning berättar en hel historia utan ett enda ord. ett mästerverk och dess historia varje morgon, och de lär sig hur mycket en bild kan säga."
+   }
+  }
+ ]
+}

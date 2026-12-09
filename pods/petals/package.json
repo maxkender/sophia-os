@@ -1,0 +1,26 @@
+{
+  "name": "pod-petals",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 59 — remakes de @petalsofemily (listes de détachement et de guérison sur fond blanc pur, 3:4 : « how i quietly healed my anxious attachment ») pour Artura seule, sans logo, au palier 1 (7 langues) : SES slides au pixel près, ses textes effacés et réécrits dans chaque langue ; sa slide d'appli de journal devenue la slide Artura (un tableau du Met, « the Artura app » dans sa voix).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts",
+    "oeuvre": "NODE_USE_ENV_PROXY=1 node atelier/cli-oeuvre.ts"
+  }
+}

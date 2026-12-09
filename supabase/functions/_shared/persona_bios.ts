@@ -1,13 +1,14 @@
 /**
- * Bio d'un compte : courte, à la première personne, comme celle d'une vraie
- * personne (jamais « abonne-toi »). Elle se compose d'un prénom, d'un âge ou
- * d'une année de naissance, d'un emoji et d'une phrase dans la langue du
- * compte, assemblés selon une forme tirée au hasard.
+ * Bio d'un compte : courte, comme celle d'une vraie personne (jamais
+ * « abonne-toi »), jamais vide. Elle assemble au hasard un à trois morceaux :
+ * une phrase dans la langue du compte, des centres d'intérêt, une ville, des
+ * emojis, des études (voir `composerBio` et persona_bio_pieces.ts).
  *
  * Les phrases n'accordent ni adjectif ni verbe au genre : la même sert aux
  * comptes homme et femme.
  */
 import type { ThemeMots } from "./label_theme.ts";
+import { EMOJIS_DECO, EMOJIS_INTERETS, ETUDES, VILLES } from "./persona_bio_pieces.ts";
 
 export type FamilleBio = "savoir" | "discipline" | "etude" | "carriere" | "running" | "art" | "nutrition" | "quotidien";
 
@@ -389,48 +390,113 @@ export const PHRASES_BIO: Record<string, Record<FamilleBio, string[]>> = {
 
 type Hasard = () => number;
 
-function tirer<T>(liste: T[], hasard: Hasard): T {
+function tirer<T>(liste: readonly T[], hasard: Hasard): T {
   return liste[Math.floor(hasard() * liste.length)]!;
 }
 
-function capitaliser(s: string): string {
-  return s.charAt(0).toUpperCase() + s.slice(1);
+function tirerPondere<T>(choix: readonly (readonly [number, T])[], hasard: Hasard): T {
+  const total = choix.reduce((s, [p]) => s + p, 0);
+  let r = hasard() * total;
+  for (const [p, v] of choix) {
+    r -= p;
+    if (r < 0) return v;
+  }
+  return choix[choix.length - 1]![1];
+}
+
+/** Plusieurs emojis distincts tirés dans une liste. */
+function emojis(liste: readonly string[], n: number, hasard: Hasard): string[] {
+  const out: string[] = [];
+  for (let essai = 0; essai < 20 && out.length < n; essai += 1) {
+    const e = tirer(liste, hasard);
+    if (!out.includes(e)) out.push(e);
+  }
+  return out;
+}
+
+type Morceau = "phrase" | "interets" | "ville" | "emojis" | "etudes";
+
+function ecrireMorceau(
+  sorte: Morceau,
+  entree: { langue: string; famille: FamilleBio },
+  hasard: Hasard,
+): string {
+  switch (sorte) {
+    case "phrase": {
+      const phrases = (PHRASES_BIO[entree.langue] ?? PHRASES_BIO.en!)[entree.famille];
+      const t = tirer(phrases, hasard);
+      const phrase = hasard() < 0.35 ? t.toLowerCase() : t;
+      if (hasard() < 0.4) return phrase;
+      const e = tirer(EMOJIS_BIO[entree.famille], hasard);
+      return hasard() < 0.8 ? `${phrase} ${e}` : `${e} ${phrase}`;
+    }
+    case "interets": {
+      const n = tirerPondere<number>([[3, 2], [4, 3], [2, 4]], hasard);
+      const sep = tirer([" · ", " | ", " ", "", " / "], hasard);
+      return emojis([...EMOJIS_INTERETS, ...EMOJIS_BIO[entree.famille]], n, hasard).join(sep);
+    }
+    case "ville": {
+      const villes = VILLES[entree.langue] ?? VILLES.en!;
+      const [ville, drapeau] = tirer(villes, hasard);
+      const v = hasard() < 0.25 ? ville.toLowerCase() : ville;
+      return tirerPondere<() => string>([
+        [4, () => `📍 ${v}`],
+        [3, () => (drapeau ? `${v} ${drapeau}` : `📍${v}`)],
+        [2, () => (drapeau ? `${drapeau} ${v}` : v)],
+        [2, () => v],
+        [1, () => (drapeau ?? `📍 ${v}`)],
+      ], hasard)();
+    }
+    case "emojis":
+      return emojis(EMOJIS_DECO, tirerPondere<number>([[4, 1], [3, 2], [2, 3]], hasard), hasard).join(hasard() < 0.7 ? "" : " ");
+    case "etudes": {
+      const etude = tirer(ETUDES[entree.langue] ?? ETUDES.en!, hasard);
+      return tirerPondere<() => string>([
+        [3, () => etude],
+        [2, () => `📚 ${etude}`],
+        [2, () => `🎓 ${etude}`],
+        [1, () => `${etude} 📖`],
+      ], hasard)();
+    }
+  }
 }
 
 /**
- * Compose une bio. `annee` est l'année en cours : elle sert à écrire l'année
- * de naissance (« '99 ») à la place de l'âge dans certaines formes.
+ * Compose une bio (lot 4, 08/12) : jamais vide. Un à trois morceaux tirés au
+ * hasard parmi une phrase, des centres d'intérêt en emojis, une ville, des
+ * emojis seuls et des études, chacun au plus une fois, dans un ordre et avec
+ * un séparateur tirés eux aussi. Ni âge ni prénom. 80 caractères au plus : un
+ * morceau de trop est retiré.
+ *
+ * `prenom` et `annee` ne servent plus ; la signature reste pour les appelants.
  */
 export function composerBio(
   entree: { prenom: string; langue: string; theme: ThemeMots; annee: number },
   hasard: Hasard = Math.random,
 ): string {
   const famille = familleBio(entree.theme, hasard);
-  const phrases = (PHRASES_BIO[entree.langue] ?? PHRASES_BIO.en!)[famille];
-  const N = capitaliser(entree.prenom);
-  const n = entree.prenom.toLowerCase();
-  const age = Math.floor(hasard() * 11) + 20;
-  const A = String(age);
-  const Y = `'${String((entree.annee - age) % 100).padStart(2, "0")}`;
-  const E = tirer(EMOJIS_BIO[famille], hasard);
-  const T = tirer(phrases, hasard);
-
-  const formes = [
-    `${N} ${A}`,
-    `${n}, ${A}`,
-    `${N} · ${A}`,
-    `${N} ${E} ${A}`,
-    `${n} ✦ ${Y}`,
-    `${A} ${E}`,
-    `${N} ${E}`,
-    T,
-    `${T} ${E}`,
-    `${E} ${T}`,
-    `${A} | ${T}`,
-    `${N}, ${A}\n${T}`,
-    `${n} · ${A} ${E}\n${T}`,
-    `${Y} ${E}\n${T}`,
-  ];
-  const bio = tirer(formes, hasard);
-  return [...bio].length <= BIO_MAX ? bio : `${N} ${A}`;
+  const combien = tirerPondere<number>([[45, 1], [40, 2], [15, 3]], hasard);
+  const sortes: Morceau[] = [];
+  for (let essai = 0; essai < 20 && sortes.length < combien; essai += 1) {
+    const s = tirerPondere<Morceau>([
+      [40, "phrase"],
+      [16, "interets"],
+      [16, "ville"],
+      [16, "emojis"],
+      [12, "etudes"],
+    ], hasard);
+    // Deux morceaux d'emojis seuls côte à côte ne font qu'un tas d'emojis.
+    if (sortes.includes(s) || (s === "emojis" && sortes.includes("interets")) || (s === "interets" && sortes.includes("emojis"))) continue;
+    sortes.push(s);
+  }
+  const morceaux = sortes.map((s) => ecrireMorceau(s, { langue: entree.langue, famille }, hasard));
+  const sep = tirerPondere<string>([[35, "\n"], [20, " | "], [15, " · "], [12, " "], [8, " ✦ "], [10, ", "]], hasard);
+  const joindre = (m: string[]) => m.join(sep);
+  let bio = joindre(morceaux);
+  while ([...bio].length > BIO_MAX && morceaux.length > 1) {
+    morceaux.pop();
+    bio = joindre(morceaux);
+  }
+  if ([...bio].length > BIO_MAX || bio.trim() === "") bio = emojis(EMOJIS_DECO, 2, hasard).join("");
+  return bio;
 }

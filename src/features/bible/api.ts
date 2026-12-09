@@ -192,6 +192,20 @@ export async function changerModelePodz(pod: string, compte: string, action: "aj
   return (data ?? []) as string[];
 }
 
+/**
+ * 8/12 (1020) : lance tout de suite les relevés des comptes modèles en attente (`podz_modele` met un compte ajouté
+ * dans la file) : la fonction `pods` lance le run Apify, puis le cron `podz-releves-modeles` écrit ses posts. Ne
+ * lève pas : sans cet appel, le cron lance le relevé dans la minute.
+ */
+export async function lancerRelevesModeles(): Promise<void> {
+  try {
+    const { error } = await supabase.functions.invoke("pods", { body: { action: "releves_modeles" } });
+    if (error) console.warn(`relevé des comptes modèles : ${error.message}`);
+  } catch (e) {
+    console.warn(`relevé des comptes modèles : ${(e as Error).message}`);
+  }
+}
+
 /** Les liens courts (vm.tiktok.com…) suivis jusqu'au vrai lien, côté serveur. */
 export async function resoudreLiens(urls: string[]): Promise<Record<string, string | null>> {
   if (!urls.length) return {};

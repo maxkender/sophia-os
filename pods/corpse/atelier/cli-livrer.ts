@@ -70,7 +70,8 @@ if (pApp === 0) throw new Error(`${id} : la slide d'appli n'est jamais la couver
 if (pApp === post.slides.length - 1) throw new Error(`${id} : la slide d'appli n'est jamais la dernière`);
 
 // Chaque image : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@corpseprize\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 const SA_SLIDE = /^images\/source\/\d+\/\d+\.jpg$/;
 const vues = new Set<string>();
 for (const [i, s] of post.slides.entries()) {

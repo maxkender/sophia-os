@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o485",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "83ef5e79-d95d-4928-b0c3-b2b3b1169f25",
+  "titre": "les habitudes insolites que j'ai volé à ma prof de fac pour se cultiver sans s'en rendre compte #culture #pourtoi #apprentissage",
+  "musique_titre": "Touch daft punk",
+  "musique_url": "https://www.tiktok.com/music/touch-daft-punk-6933882638743063297",
+  "inspirations": [
+    "83ef5e79-d95d-4928-b0c3-b2b3b1169f25"
+  ],
+  "notes": "G1, déclinaison de 83ef5e79 (ligne 28 de la boîte, « les habitudes insolites que j ai vole a ma prof de fac pour se cultiver sans s en rendre compte », génération 0, fr ; meilleur passage ar 230000 vues, r 2738.1), écrite dans la langue du parent. récit « elle », cta A (place : dernier item). Routine du 9/12 : les 9 full tests prêts (bsg-o475 à o483) ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite renvoie remakes: null, donc aucun lien à refaire) ; le jour se fait en déclinaisons de la boîte, une par thème. Aucun fait daté ni promesse scientifique (Wikipédia bloqué par le réseau de la session). Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "b3857a1c",
+      "texte_overlay": "les habitudes insolites que\nj'ai volé à ma prof de fac\npour se cultiver sans s'en\nrendre compte",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "7382a32a",
+      "texte_overlay": "1. elle lisait les notes de bas de page en premier.\n\nc'est là que se cachent les vraies histoires.\nles anecdotes que personne ne raconte.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "c1e5148e",
+      "texte_overlay": "2. elle choisissait ses romans selon la ville où elle partait.\n\nun livre qui se passe là-bas,\nlu sur place.\nla ville n'a plus jamais la même tête.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "119e608d",
+      "texte_overlay": "3. elle posait une question à chaque guide de musée.\n\nune seule.\net elle repartait avec une histoire en plus.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0e119479",
+      "texte_overlay": "4. elle lisait le résumé d'un opéra avant d'y aller.\n\ncinq minutes de lecture,\net elle suivait tout le spectacle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "99987c7e",
+      "texte_overlay": "5. elle apprenait un truc sur le monde chaque matin.\n\navec son café, avant ses mails.\net elle avait toujours une histoire à glisser en cours.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "5. elle ouvrait l'appli Sophia chaque matin.\n\navec son café, avant ses mails.\net elle avait toujours une histoire à glisser en cours."
+    },
+    {
+      "position": 7,
+      "media_id": "0531b483",
+      "texte_overlay": "vole-lui une habitude,\nenregistre.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

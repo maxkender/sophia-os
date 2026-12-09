@@ -16,7 +16,9 @@
   "ro": "de unde vine de fapt dopamina ta, în clasament. ultima parte #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
   "tr": "dopaminin aslında nereden geliyor, sıralı. son bölüm #dopamin #mentalmaxxing #tierlist #kişiselgelişim",
   "sr": "odakle ti zaista dolazi dopamin, rangirano. poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj",
-  "hr": "odakle ti zapravo dolazi dopamin, rangirano. zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "hr": "odakle ti zapravo dolazi dopamin, rangirano. zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "bg": "откъде наистина идва допаминът ти, класирано. последна част #допамин #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "waar je dopamine echt vandaan komt, gerankt. laatste deel #dopamine #mentalmaxxing #tierlist #zelfontwikkeling"
  },
  "couverture": {
   "mise": "classique",
@@ -41,7 +43,9 @@
    "ro": "de unde vine",
    "tr": "senin",
    "sr": "odakle ti",
-   "hr": "odakle ti"
+   "hr": "odakle ti",
+   "bg": "откъде идва",
+   "nl": "waar je"
   },
   "gros": {
    "en": "dopamine",
@@ -55,7 +59,9 @@
    "ro": "dopamina",
    "tr": "dopaminin",
    "sr": "dopamin",
-   "hr": "dopamin"
+   "hr": "dopamin",
+   "bg": "допаминът",
+   "nl": "dopamine"
   },
   "bas": {
    "en": "comes from (final)",
@@ -69,7 +75,9 @@
    "ro": "ta (finalul)",
    "tr": "kaynağı (final)",
    "sr": "dolazi (finale)",
-   "hr": "dolazi (finale)"
+   "hr": "dolazi (finale)",
+   "bg": "ти (финал)",
+   "nl": "vandaan komt (finale)"
   },
   "edition": {
    "en": "final part",
@@ -83,7 +91,9 @@
    "ro": "ultima parte",
    "tr": "son bölüm",
    "sr": "poslednji deo",
-   "hr": "zadnji dio"
+   "hr": "zadnji dio",
+   "bg": "последна част",
+   "nl": "laatste deel"
   },
   "par_langue": {
    "pt-BR": {
@@ -217,6 +227,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "bg": {
+    "image": {
+     "src": "7689862426627525906/1",
+     "boite": [
+      330,
+      300,
+      420,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -232,7 +266,9 @@
   "ro": "clasamentul final",
   "tr": "final sıralaması",
   "sr": "konačni poredak",
-  "hr": "konačni poredak"
+  "hr": "konačni poredak",
+  "bg": "финалното класиране",
+  "nl": "de eindranking"
  },
  "pied": {
   "en": "what did all 3 parts miss?",
@@ -246,7 +282,9 @@
   "ro": "ce le-a scăpat tuturor celor 3 părți?",
   "tr": "3 bölümün hepsinde ne eksikti?",
   "sr": "šta su sva 3 dela propustila?",
-  "hr": "što su sva 3 dijela propustila?"
+  "hr": "što su sva 3 dijela propustila?",
+  "bg": "какво пропуснаха и 3-те части?",
+  "nl": "wat misten alle 3 de delen?"
  },
  "rangs": [
   {
@@ -265,7 +303,9 @@
     "ro": "reală, meritată",
     "tr": "gerçek, emekle",
     "sr": "pravo, zarađeno",
-    "hr": "pravo, zarađeno"
+    "hr": "pravo, zarađeno",
+    "bg": "истинско, заслужено",
+    "nl": "echt, verdiend"
    },
    "cases": [
     {
@@ -288,7 +328,9 @@
       "ro": "să stăpânești|un skill",
       "tr": "bir beceride|ustalaşmak",
       "sr": "savladana|veština",
-      "hr": "savladana|vještina"
+      "hr": "savladana|vještina",
+      "bg": "да овладееш|умение",
+      "nl": "een skill|beheersen"
      }
     },
     {
@@ -314,7 +356,9 @@
       "ro": "un nou|record",
       "tr": "yeni rekor",
       "sr": "novi PR",
-      "hr": "novi PR"
+      "hr": "novi PR",
+      "bg": "нов рекорд",
+      "nl": "een nieuw PR"
      }
     },
     {
@@ -337,7 +381,9 @@
       "ro": "o zi|în natură",
       "tr": "doğada|bir gün",
       "sr": "dan|u prirodi",
-      "hr": "dan|u prirodi"
+      "hr": "dan|u prirodi",
+      "bg": "ден сред|природата",
+      "nl": "een dag|in de natuur"
      }
     }
    ]
@@ -358,7 +404,9 @@
     "ro": "puternică",
     "tr": "güçlü",
     "sr": "jako",
-    "hr": "jako"
+    "hr": "jako",
+    "bg": "силно",
+    "nl": "sterk"
    },
    "cases": [
     {
@@ -381,7 +429,9 @@
       "ro": "somn profund",
       "tr": "derin uyku",
       "sr": "dubok san",
-      "hr": "dubok san"
+      "hr": "dubok san",
+      "bg": "дълбок сън",
+      "nl": "diepe slaap"
      }
     },
     {
@@ -404,7 +454,9 @@
       "ro": "plimbări",
       "tr": "yürüyüş",
       "sr": "šetnja",
-      "hr": "šetnja"
+      "hr": "šetnja",
+      "bg": "разходка",
+      "nl": "wandelen"
      }
     },
     {
@@ -427,7 +479,9 @@
       "ro": "meditație",
       "tr": "meditasyon",
       "sr": "meditacija",
-      "hr": "meditacija"
+      "hr": "meditacija",
+      "bg": "медитация",
+      "nl": "mediteren"
      }
     },
     {
@@ -450,7 +504,9 @@
       "ro": "duș rece",
       "tr": "soğuk duş",
       "sr": "hladan tuš",
-      "hr": "hladan tuš"
+      "hr": "hladan tuš",
+      "bg": "студен душ",
+      "nl": "koude douche"
      }
     }
    ]
@@ -471,7 +527,9 @@
     "ro": "solidă",
     "tr": "sağlam",
     "sr": "solidno",
-    "hr": "solidno"
+    "hr": "solidno",
+    "bg": "солидно",
+    "nl": "solide"
    },
    "cases": [
     {
@@ -494,7 +552,9 @@
       "ro": "mâncare bună",
       "tr": "iyi yemek",
       "sr": "dobra hrana",
-      "hr": "dobra hrana"
+      "hr": "dobra hrana",
+      "bg": "хубава храна",
+      "nl": "goed eten"
      }
     },
     {
@@ -517,7 +577,9 @@
       "ro": "viniluri",
       "tr": "plak",
       "sr": "vinil",
-      "hr": "vinil"
+      "hr": "vinil",
+      "bg": "винил",
+      "nl": "vinyl"
      }
     },
     {
@@ -540,7 +602,9 @@
       "ro": "gătit",
       "tr": "yemek yapmak",
       "sr": "kuvanje",
-      "hr": "kuhanje"
+      "hr": "kuhanje",
+      "bg": "готвене",
+      "nl": "koken"
      }
     },
     {
@@ -563,7 +627,9 @@
       "ro": "timp cu|animalul",
       "tr": "evcil hayvanla|vakit",
       "sr": "vreme s ljubimcem",
-      "hr": "vrijeme s ljubimcem"
+      "hr": "vrijeme s ljubimcem",
+      "bg": "време с любимец",
+      "nl": "tijd met je huisdier"
      }
     }
    ]
@@ -584,7 +650,9 @@
     "ro": "neutră",
     "tr": "nötr",
     "sr": "neutralno",
-    "hr": "neutralno"
+    "hr": "neutralno",
+    "bg": "неутрално",
+    "nl": "neutraal"
    },
    "cases": [
     {
@@ -607,7 +675,9 @@
       "ro": "filme",
       "tr": "filmler",
       "sr": "filmovi",
-      "hr": "filmovi"
+      "hr": "filmovi",
+      "bg": "филми",
+      "nl": "films"
      }
     },
     {
@@ -630,7 +700,9 @@
       "ro": "cafea",
       "tr": "kahve",
       "sr": "kafa",
-      "hr": "kava"
+      "hr": "kava",
+      "bg": "кафе",
+      "nl": "koffie"
      }
     },
     {
@@ -653,7 +725,9 @@
       "ro": "shopping",
       "tr": "alışveriş",
       "sr": "šoping",
-      "hr": "šoping"
+      "hr": "šoping",
+      "bg": "пазаруване",
+      "nl": "shoppen"
      }
     },
     {
@@ -676,7 +750,9 @@
       "ro": "espresso",
       "tr": "espresso",
       "sr": "espreso",
-      "hr": "espresso"
+      "hr": "espresso",
+      "bg": "еспресо",
+      "nl": "espresso"
      }
     }
    ]
@@ -697,7 +773,9 @@
     "ro": "ieftină",
     "tr": "ucuz",
     "sr": "jeftino",
-    "hr": "jeftino"
+    "hr": "jeftino",
+    "bg": "евтино",
+    "nl": "goedkoop"
    },
    "cases": [
     {
@@ -720,7 +798,9 @@
       "ro": "youtube",
       "tr": "youtube",
       "sr": "youtube",
-      "hr": "youtube"
+      "hr": "youtube",
+      "bg": "youtube",
+      "nl": "youtube"
      }
     },
     {
@@ -743,7 +823,9 @@
       "ro": "like-uri",
       "tr": "beğeniler",
       "sr": "lajkovi",
-      "hr": "lajkovi"
+      "hr": "lajkovi",
+      "bg": "лайкове",
+      "nl": "likes"
      }
     },
     {
@@ -766,7 +848,9 @@
       "ro": "mâncare|nesănătoasă",
       "tr": "abur cubur",
       "sr": "brza hrana",
-      "hr": "junk food"
+      "hr": "junk food",
+      "bg": "боклучава храна",
+      "nl": "junkfood"
      }
     },
     {
@@ -789,7 +873,9 @@
       "ro": "gaming",
       "tr": "oyun",
       "sr": "gejming",
-      "hr": "gaming"
+      "hr": "gaming",
+      "bg": "гейминг",
+      "nl": "gamen"
      }
     }
    ]
@@ -811,7 +897,9 @@
    "ro": "inutilă",
    "tr": "işe yaramaz",
    "sr": "beskorisno",
-   "hr": "beskorisno"
+   "hr": "beskorisno",
+   "bg": "безполезно",
+   "nl": "nutteloos"
   },
   "cases": [
    {
@@ -834,7 +922,9 @@
      "ro": "reels la|nesfârșit",
      "tr": "sonsuz reels",
      "sr": "beskrajni rilsi",
-     "hr": "beskrajni reelsi"
+     "hr": "beskrajni reelsi",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels"
     }
    },
    {
@@ -857,7 +947,9 @@
      "ro": "aplicații|de pariuri",
      "tr": "bahis|uygulamaları",
      "sr": "aplikacije za klađenje",
-     "hr": "kladionice"
+     "hr": "kladionice",
+     "bg": "апове за залози",
+     "nl": "gok-apps"
     }
    },
    {
@@ -880,7 +972,9 @@
      "ro": "scroll|la 3 noaptea",
      "tr": "gece 3’te|scroll",
      "sr": "skrolovanje u 3h",
-     "hr": "skrolanje u 3h"
+     "hr": "skrolanje u 3h",
+     "bg": "скролване|в 3 ч.",
+     "nl": "scrollen om 3u"
     }
    },
    {
@@ -903,7 +997,9 @@
      "ro": "alegerea ta|(comentează)",
      "tr": "senin seçimin|(yorum yap)",
      "sr": "tvoj izbor|(komentar)",
-     "hr": "tvoj izbor|(komentar)"
+     "hr": "tvoj izbor|(komentar)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

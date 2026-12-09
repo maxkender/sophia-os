@@ -91,6 +91,11 @@ export interface EnvoiWhatsApp {
   sauterSiInjoignable?: boolean;
   /** 04/12 : texte libre envoyé en réponse à ce message (wamid cité), dans le même fil. */
   repondreA?: string | null;
+  /**
+   * 08/12 : pas de nouvel essai en anglais sur l'erreur 132005 (relance Mellow : la ligne {{2}} est déjà traduite, un
+   * corps anglais avec une ligne traduite serait illisible). Absent : comme avant.
+   */
+  sansRepliAnglais?: boolean;
 }
 
 /**
@@ -187,7 +192,7 @@ export async function envoyerWhatsApp(db: Db, envoi: EnvoiWhatsApp): Promise<{ o
   let r = await graph(`${phoneId}/messages`, { method: "POST", body: corps });
   // 30/11 : Meta refuse la version traduite quand le texte rempli dépasse sa limite (132005) : le même modèle part
   // en anglais, sur la même ligne (même clé, compté une seule fois), et la langue notée devient l'anglais.
-  if (o.modele && repliAnglais(o.modele.langue, r.ok, r.erreur)) {
+  if (o.modele && !o.sansRepliAnglais && repliAnglais(o.modele.langue, r.ok, r.erreur)) {
     r = await graph(`${phoneId}/messages`, { method: "POST", body: corpsModele(numero, o.modele.nom, "en", o.modele.variables) });
     await db.from("whatsapp_envois").update({ langue: "en" }).eq("id", id);
   }

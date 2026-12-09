@@ -98,7 +98,7 @@ export function DialogueModeles({ ouvert, podz, chargement, erreur, onFermer }: 
         <DialogHeader>
           <DialogTitle className="text-base">Comptes modèles des podz</DialogTitle>
           <DialogDescription>
-            Les comptes TikTok dont chaque podz refait les posts qui ont marché. Leurs posts sont relevés chaque lundi et jeudi ; un compte ajouté est relevé en entier au relevé suivant.
+            Les comptes TikTok dont chaque podz refait les posts qui ont marché. Leurs posts sont relevés chaque lundi et jeudi ; un compte ajouté est relevé en entier tout de suite (quelques minutes).
           </DialogDescription>
         </DialogHeader>
         <DialogPanel className="space-y-2 pb-5">
@@ -156,7 +156,7 @@ export function DialogueCompteModele({ compte, podz, onFermer, onFini }: {
     setErreur(null);
     try {
       await changer(choisi.slug, compte.handle, "ajouter");
-      onFini(`@${handle} est un compte modèle de ${choisi.nom} : ses posts seront relevés en entier au relevé suivant.`);
+      onFini(`@${handle} est un compte modèle de ${choisi.nom} : ses posts sont relevés en entier, dans quelques minutes.`);
       onFermer();
     } catch (e) {
       setErreur((e as Error).message);

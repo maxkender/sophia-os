@@ -1,4 +1,3 @@
-import * as React from "react";
 import { PageSure } from "@/components/erreurs/PageSure";
 import { SectionSure } from "@/components/erreurs/SectionSure";
 import { useQuery } from "@tanstack/react-query";
@@ -17,21 +16,20 @@ import { OnboardingPopup } from "@/features/onboarding/OnboardingPopup";
 import { useEspaceRelecteur } from "@/features/relectureNative/useEspaceRelecteur";
 import { AppShell } from "./AppShell";
 import { useParrainageActif } from "@/features/bonus/parrainageActif";
-import { useAuth } from "@/features/auth/AuthContext";
 import { BandeauEmailRuul } from "@/features/ruul/BandeauEmailRuul";
 import { BandeauCompteArrete } from "@/features/fin/BandeauCompteArrete";
 import { BanniereWhatsApp } from "@/features/whatsapp/BanniereWhatsApp";
 import { BoutonHelp } from "@/features/support/BoutonHelp";
 import { QuestionnairePopup } from "@/features/questionnaire/QuestionnairePopup";
 import { OffreCommentMasterPopup } from "@/features/commentMasters/OffreCommentMasterPopup";
+import { BoutonLangue } from "@/features/posteurLangue/BoutonLangue";
+import { useLanguePosteur } from "@/features/posteurLangue/useLanguePosteur";
 
 export function PosterLayout() {
-  const { t, i18n } = useTranslation();
-  const { roleReel } = useAuth();
-  // Prompt 15, point 6d : l'interface du posteur est toujours en anglais.
-  React.useEffect(() => {
-    if (roleReel === "poster" && i18n.resolvedLanguage !== "en") void i18n.changeLanguage("en");
-  }, [i18n, i18n.resolvedLanguage, roleReel]);
+  const { t } = useTranslation();
+  // Prompt 15, point 6d : l'interface du posteur est en anglais. 08/12 (Max) : sauf un posteur payé par Mellow, dans
+  // sa langue (celle de sa candidature Join), avec le bouton « English / <sa langue> » (useLanguePosteur).
+  const langue = useLanguePosteur();
   // Cohorte Ruul (venus du site) : une page Payments en plus.
   const cohorte = useQuery({ queryKey: ["accueil-cohorte"], queryFn: lireCohorteAccueil, staleTime: Infinity });
   // Relecteur natif désigné, espace ouvert par l'admin : un onglet en plus.
@@ -55,6 +53,7 @@ export function PosterLayout() {
     <AppShell
       navLabel={t("nav.poster")}
       groups={[{ items }]}
+      headerExtra={<BoutonLangue etat={langue} />}
       sidebarExtra={
         <BoutonGuideNotion url={GUIDE_NOTION_POSTER} titre={t("documents.voirRegles")} sousTitre={t("documents.guideNotionPoster")} />
       }

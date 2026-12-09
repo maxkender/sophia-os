@@ -28,6 +28,10 @@ export const LEGENDE_APP: Record<Langue, { texte: string; appli: string }> = {
   el: { texte: "μάθε, μετά σκρόλα", appli: "(apps σαν τη Sophia)" },
   cs: { texte: "uč se, pak scrolluj", appli: "(appky jako Sophia)" },
   fi: { texte: "opi, sitten skrollaa", appli: "(appit kuten Sophia)" },
+  bg: { texte: "учи, после скролвай", appli: "(апове като Sophia)" },
+  nl: { texte: "eerst leren, dan scrollen", appli: "(apps zoals Sophia)" },
+  lt: { texte: "mokykis, tada skrolink", appli: "(programėlės kaip Sophia)" },
+  sv: { texte: "plugga, sen scrolla", appli: "(appar som Sophia)" },
 };
 
 /** Icône App Store de Sophia (1024 px), arrondie au rendu comme sur iOS. */

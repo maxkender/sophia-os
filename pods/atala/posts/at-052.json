@@ -1,0 +1,431 @@
+{
+ "id": "at-052",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "carb loading do and don’ts",
+  "fr": "la recharge en glucides : les do & don’ts",
+  "hu": "szénhidrát-töltés: a do & don’ts",
+  "it": "carico di carboidrati: i do & don’ts",
+  "el": "φόρτωση υδατανθράκων: τα do & don’ts",
+  "tr": "karbonhidrat yükleme: do & don’ts",
+  "es-419": "carga de carbohidratos: los do & don’ts",
+  "de": "carb loading: die do & don’ts",
+  "ro": "încărcarea cu carbo: do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #carbloading #marathon #girlswhorun #runningtips",
+  "fr": "#courseapied #marathon #running #conseil #girlswhorun",
+  "hu": "#futás #maraton #running #futótippek #girlswhorun",
+  "it": "#corsa #maratona #running #consiglirunning #girlswhorun",
+  "el": "#τρέξιμο #μαραθώνιος #running #runningtips #girlswhorun",
+  "tr": "#koşu #maraton #running #koşuipuçları #girlswhorun",
+  "es-419": "#correr #maraton #running #tipsderunning #girlswhorun",
+  "de": "#laufen #marathon #running #girlswhorun #lauftipps",
+  "ro": "#alergare #maraton #running #girlswhorun #sfaturi"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : la recharge en glucides avant une course longue, semi ou marathon), au format de leur tube (@hannah.run5, 296 k), style `objets`, objets de la banque déjà détourés. Couverture : coureuse-profil-1. Carte Calyra au milieu des « Do » de la slide 2 (les 3 jours d'avant, là où manger compte le plus). Vignette Calyra : la carte calories et macros et le logo en pastille, légende sur les macros. Conseils prudents, sans chiffre de grammes par kilo. Son : La Mentira, pour alterner. Pas d'angle de placement (relevé du 09/12). Livré dans les 9 langues de l'atelier. EN ATTENTE : refusé par le guichet le 09/12 (remakes_a_faire, 53 posts prouvés à refaire) ; à déposer tel quel quand la liste des posts prouvés sera vide.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "carb loading\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "la recharge en glucides :\nles do & don’ts"
+   },
+   "hu": {
+    "titre": "szénhidrát-töltés:\na do & don’ts"
+   },
+   "it": {
+    "titre": "carico di carboidrati:\ni do & don’ts"
+   },
+   "el": {
+    "titre": "φόρτωση υδατανθράκων:\nτα do & don’ts"
+   },
+   "tr": {
+    "titre": "karbonhidrat yükleme:\ndo & don’ts"
+   },
+   "es-419": {
+    "titre": "carga de carbohidratos:\nlos do & don’ts"
+   },
+   "de": {
+    "titre": "carb loading:\ndie do & don’ts"
+   },
+   "ro": {
+    "titre": "încărcarea cu carbo:\ndo & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/pates.png",
+    "calyra",
+    "images/objets/verre-eau.png"
+   ],
+   "dont": [
+    "images/objets/salade.png",
+    "images/objets/vin.png"
+   ],
+   "en": {
+    "titre": "3 days before",
+    "do": [
+     "more carbs\nevery meal",
+     "your macros in\nthe calyra app",
+     "water\nall day"
+    ],
+    "dont": [
+     "huge salads\nand beans",
+     "alcohol\nthat week"
+    ]
+   },
+   "fr": {
+    "titre": "3 jours avant",
+    "do": [
+     "des glucides\nà chaque repas",
+     "tes macros via\nl’appli calyra",
+     "de l’eau du\nmatin au soir"
+    ],
+    "dont": [
+     "salades XXL\net lentilles",
+     "l’alcool\ncette semaine"
+    ]
+   },
+   "hu": {
+    "titre": "3 nappal előtte",
+    "do": [
+     "szénhidrát\nminden ételhez",
+     "makrók a\ncalyra\nalkalmazásban",
+     "víz\negész nap"
+    ],
+    "dont": [
+     "óriás saláták\nés bab",
+     "alkohol\nazon a héten"
+    ]
+   },
+   "it": {
+    "titre": "3 giorni prima",
+    "do": [
+     "carboidrati\na ogni pasto",
+     "i tuoi macro\nnell’app calyra",
+     "acqua tutto\nil giorno"
+    ],
+    "dont": [
+     "insalatone\ne legumi",
+     "alcol in\nquei giorni"
+    ]
+   },
+   "el": {
+    "titre": "3 μέρες πριν",
+    "do": [
+     "περισσότεροι\nυδατάνθρακες",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "νερό\nόλη μέρα"
+    ],
+    "dont": [
+     "σαλάτες\nκαι όσπρια",
+     "αλκοόλ τις\nμέρες αυτές"
+    ]
+   },
+   "tr": {
+    "titre": "3 gün önce",
+    "do": [
+     "her öğünde\ndaha çok karb",
+     "makrolar\ncalyra\nuygulamasında",
+     "gün boyu\nsu"
+    ],
+    "dont": [
+     "dev salata\nve baklagil",
+     "o hafta\nalkol"
+    ]
+   },
+   "es-419": {
+    "titre": "3 días antes",
+    "do": [
+     "más carbos\nen cada comida",
+     "tus macros en\nla app calyra",
+     "agua\ntodo el día"
+    ],
+    "dont": [
+     "ensaladotas\ny frijoles",
+     "alcohol\nesa semana"
+    ]
+   },
+   "de": {
+    "titre": "3 tage vorher",
+    "do": [
+     "carbs zu\njeder mahlzeit",
+     "makros in der\ncalyra-app",
+     "wasser über\nden tag"
+    ],
+    "dont": [
+     "riesensalate\nund bohnen",
+     "alkohol in\ndieser woche"
+    ]
+   },
+   "ro": {
+    "titre": "cu 3 zile înainte",
+    "do": [
+     "carbo la\nfiecare masă",
+     "macro-urile în\naplicația\ncalyra",
+     "apă toată\nziua"
+    ],
+    "dont": [
+     "salate uriașe\nși fasole",
+     "alcool în\nacea săptămână"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/bol-riz-poulet.png",
+    "images/objets/gourde.png",
+    "images/objets/tenue.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/cafes.png"
+   ],
+   "en": {
+    "titre": "the night before",
+    "do": [
+     "a dinner you\nknow well",
+     "a bottle\nby your bed",
+     "your kit laid\nout tonight"
+    ],
+    "dont": [
+     "greasy\nfast food",
+     "too much\ncoffee late"
+    ]
+   },
+   "fr": {
+    "titre": "la veille",
+    "do": [
+     "un dîner que\ntu connais",
+     "une gourde\nprès du lit",
+     "ta tenue\nprête ce soir"
+    ],
+    "dont": [
+     "un fast-food\nbien gras",
+     "trop de café\nle soir"
+    ]
+   },
+   "hu": {
+    "titre": "előző este",
+    "do": [
+     "ismerős\nvacsora",
+     "kulacs\naz ágy mellett",
+     "a szerelés\nkikészítve"
+    ],
+    "dont": [
+     "zsíros\ngyorskaja",
+     "túl sok kávé\nkésőn"
+    ]
+   },
+   "it": {
+    "titre": "la sera prima",
+    "do": [
+     "una cena che\nconosci bene",
+     "acqua vicino\nal letto",
+     "il completo\npronto stasera"
+    ],
+    "dont": [
+     "fast food\nunto",
+     "troppo caffè\nla sera"
+    ]
+   },
+   "el": {
+    "titre": "το βράδυ πριν",
+    "do": [
+     "ένα βραδινό\nπου ξέρεις",
+     "νερό δίπλα\nστο κρεβάτι",
+     "τα ρούχα σου\nέτοιμα απόψε"
+    ],
+    "dont": [
+     "λιπαρό\nfast food",
+     "πολύς καφές\nαργά"
+    ]
+   },
+   "tr": {
+    "titre": "önceki akşam",
+    "do": [
+     "alıştığın\nbir yemek",
+     "yatağın\nyanında su",
+     "kıyafetin\nhazır olsun"
+    ],
+    "dont": [
+     "yağlı\nfast food",
+     "geç saatte\nçok kahve"
+    ]
+   },
+   "es-419": {
+    "titre": "la noche antes",
+    "do": [
+     "una cena que\nya conoces",
+     "agua junto\na la cama",
+     "tu ropa lista\ndesde hoy"
+    ],
+    "dont": [
+     "comida rápida\ngrasosa",
+     "mucho café\nen la noche"
+    ]
+   },
+   "de": {
+    "titre": "der abend davor",
+    "do": [
+     "ein essen, das\ndu kennst",
+     "wasser\nam bett",
+     "outfit schon\nbereitlegen"
+    ],
+    "dont": [
+     "fettiges\nfast food",
+     "spät noch\nviel kaffee"
+    ]
+   },
+   "ro": {
+    "titre": "seara dinainte",
+    "do": [
+     "o cină pe\ncare o știi",
+     "apă lângă\npat",
+     "echipamentul\npregătit"
+    ],
+    "dont": [
+     "fast food\ngras",
+     "multă cafea\nseara"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "images/objets/gel.png",
+    "images/objets/gobelet.png"
+   ],
+   "dont": [
+    "images/objets/oeufs.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "race morning",
+    "do": [
+     "breakfast\n3 hours before",
+     "gels you\ntrained with",
+     "sips at\neach station"
+    ],
+    "dont": [
+     "trying a new\nbreakfast",
+     "racing on\nan empty belly"
+    ]
+   },
+   "fr": {
+    "titre": "le matin de la course",
+    "do": [
+     "petit-déj\n3 h avant",
+     "les gels\ndéjà testés",
+     "boire à\nchaque ravito"
+    ],
+    "dont": [
+     "un petit-déj\njamais testé",
+     "courir\nle ventre vide"
+    ]
+   },
+   "hu": {
+    "titre": "a verseny reggelén",
+    "do": [
+     "reggeli 3\nórával előtte",
+     "kipróbált\nzselék",
+     "pár korty\nfrissítőnként"
+    ],
+    "dont": [
+     "új reggeli\nkipróbálása",
+     "verseny\néhgyomorra"
+    ]
+   },
+   "it": {
+    "titre": "la mattina della gara",
+    "do": [
+     "colazione\n3 ore prima",
+     "i gel già\nprovati",
+     "qualche sorso\na ogni ristoro"
+    ],
+    "dont": [
+     "colazione\nmai provata",
+     "gara a\nstomaco vuoto"
+    ]
+   },
+   "el": {
+    "titre": "το πρωί του αγώνα",
+    "do": [
+     "πρωινό\n3 ώρες πριν",
+     "τζελ που\nήδη δοκίμασες",
+     "γουλιές σε\nκάθε σταθμό"
+    ],
+    "dont": [
+     "καινούργιο\nπρωινό",
+     "αγώνας\nνηστική"
+    ]
+   },
+   "tr": {
+    "titre": "yarış sabahı",
+    "do": [
+     "3 saat önce\nkahvaltı",
+     "denediğin\njeller",
+     "her istasyonda\nbirkaç yudum"
+    ],
+    "dont": [
+     "yeni bir\nkahvaltı",
+     "aç karnına\nyarışmak"
+    ]
+   },
+   "es-419": {
+    "titre": "la mañana de la carrera",
+    "do": [
+     "desayuno\n3 horas antes",
+     "geles que\nya probaste",
+     "sorbos en\ncada abasto"
+    ],
+    "dont": [
+     "probar un\ndesayuno nuevo",
+     "correr sin\ndesayunar"
+    ]
+   },
+   "de": {
+    "titre": "der rennmorgen",
+    "do": [
+     "frühstück\n3 std vorher",
+     "gels, die du\nkennst",
+     "schlucke an\njeder station"
+    ],
+    "dont": [
+     "ein neues\nfrühstück",
+     "rennen mit\nleerem magen"
+    ]
+   },
+   "ro": {
+    "titre": "dimineața cursei",
+    "do": [
+     "mic dejun\n3 ore înainte",
+     "geluri deja\ntestate",
+     "apă la\nfiecare punct"
+    ],
+    "dont": [
+     "un mic dejun\nnou",
+     "cursă pe\nstomacul gol"
+    ]
+   }
+  }
+ ]
+}

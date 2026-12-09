@@ -10372,6 +10372,33 @@
    },
    "notes": "full test BLEO, cta A",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-success-3",
+   "url": "https://www.tiktok.com/@amayareading/video/7705457734870699296?variante=var-success-1?variante=var-success-3",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#habitudes #reussite #developpementpersonnel",
+   "musique": {
+    "titre": "Bliss",
+    "auteur": "Klsr",
+    "original": false,
+    "id": "7346226879747917826",
+    "url_tiktok": "https://www.tiktok.com/music/x-7346226879747917826"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7705457734870699296_1",
+    "2": "7696836327026724128_6",
+    "3": "7685736268617059616_5",
+    "4": "7703619977630190881_6",
+    "5": "7680975889932225814_6",
+    "6": "7686189452963712288_3"
+   },
+   "notes": "declinaison G2 de var-success-1, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c8742ff4-67e0-4381-8bc4-9998757b5099"
   }
  ]
 }

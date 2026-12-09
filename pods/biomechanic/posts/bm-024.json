@@ -1,0 +1,846 @@
+{
+ "id": "bm-024",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7698426564106554646",
+  "vues": 717600,
+  "publie_le": "2026-10-19",
+  "accroche": "Morning Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "morning tierlist for optimal health",
+  "it": "tierlist del mattino per la salute",
+  "hu": "reggeli rutin tierlist az egészségért",
+  "sr": "jutarnja tierlista za zdravlje",
+  "ro": "tierlist de dimineață pentru sănătate",
+  "de": "morgen tierlist für deine gesundheit",
+  "tr": "sağlık için sabah tier listesi"
+ },
+ "legendes": {
+  "en": "what's the first thing you do in the morning? ☀️ #morningroutine #health #biohacking #biology #wellness",
+  "it": "qual è la prima cosa che fai al mattino? ☀️ #routinemattutina #salute #biohacking #biologia #benessere",
+  "hu": "mi az első, amit reggel csinálsz? ☀️ #reggelirutin #egészség #biohacking #biológia #wellness",
+  "sr": "šta prvo radiš ujutru? ☀️ #jutarnjarutina #zdravlje #biohacking #biologija #wellness",
+  "ro": "care e primul lucru pe care îl faci dimineața? ☀️ #rutinadedimineata #sănătate #biohacking #biologie #wellness",
+  "de": "was machst du morgens als erstes? ☀️ #morgenroutine #gesundheit #biohacking #biologie #wellness",
+  "tr": "sabah ilk ne yapıyorsun? ☀️ #sabahrutini #sağlık #biohacking #biyoloji #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 09/12 (règle du 6/12, ROUTINE 4.4) de son tube « Morning Tierlist For Optimal Health (Science based) » (717,6 k vues, 19/10, 13 slides), jamais refait en remake (seulement en full tests : bmc-002, bm-017 à bm-020…). Pas de type_bleo : le lien du post en source. 13 slides comme lui ; éléments, textes et photos à nous, tous différents de bmc-002 (morning habits). Couverture tête, croquis reveil, jauge CORTISOL. Élément Calyra (slide 11, second A tier) « A High-Protein Breakfast » : photo de repas de la banque (œufs sur tartines), sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : jet lag social lié à une humeur moins bonne et à un IMC plus élevé (Roenneberg et al., Current Biology 2012 ; Levandovski et al. 2011) ; réponse cortisolique du réveil, forte hausse dans les 30 à 45 min (Fries et al. 2009) ; chronotype en partie génétique, 7 à 9 h de sommeil pour l’adulte (AASM, National Sleep Foundation) ; mails consultés trois fois par jour, moins de stress (Kushlev et Dunn, Computers in Human Behavior 2015) ; listes de gratitude hebdomadaires (Emmons et McCullough 2003) ; intentions de mise en œuvre (Gollwitzer et Sheeran, méta-analyse 2006) ; cinq minutes de respiration (soupir cyclique) par jour, meilleure humeur que la méditation (Balban et al., Cell Reports Medicine 2023) ; repas distraits, plus d’apport plus tard (Robinson et al., AJCN 2013) ; activité régulière et sommeil (Kredlow et al. 2015) ; petit déjeuner riche en protéines, moins de grignotage le soir (Leidy et al. 2013) ; trajet à vélo, −46 % de maladie cardiovasculaire, bénéfices aussi à pied (Celis-Morales et al., BMJ 2017, UK Biobank, 263 450 personnes). Écartés : boisson énergisante (toutes les canettes de la banque montrent leur marque), un cycliste en costume (scène de film), un petit déjeuner devant un livre au titre lisible. Rien de médical, aucun chiffre promis.",
+ "banque": {},
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/reveil.jpg",
+   "en": {
+    "lignes": [
+     "Morning Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist del Mattino",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Reggeli Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Jutarnja Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist de Dimineață",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Morgen Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Sabah Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-grasse.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Sleeping In 3 Hours On Weekends",
+    "paragraphes": [
+     "Shifting your wake-up time by hours every weekend gives your body clock a mini jet lag, every single Monday.",
+     "Researchers call it social jetlag and link it to worse mood and higher weight. Keep weekends within an hour."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Dormire 3 Ore in Più nel Weekend",
+    "paragraphes": [
+     "Spostare la sveglia di ore ogni weekend dà al tuo orologio interno un piccolo jet lag, ogni lunedì.",
+     "I ricercatori lo chiamano jet lag sociale e lo collegano a umore peggiore e peso più alto. Nel weekend resta entro un’ora."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Hétvégén 3 Órával Tovább Alvás",
+    "paragraphes": [
+     "Ha minden hétvégén órákkal tolod el az ébredést, a belső órád minden hétfőn mini jetleget kap.",
+     "A kutatók ezt társas jetlagnek hívják, és rosszabb hangulattal és magasabb testsúllyal kötik össze. Hétvégén is maradj egy órán belül."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Spavanje 3 Sata Duže Vikendom",
+    "paragraphes": [
+     "Kad svakog vikenda pomeriš buđenje za par sati, unutrašnji sat dobije mali džet-leg, svakog ponedeljka.",
+     "Istraživači to zovu društveni džet-leg i povezuju ga sa lošijim raspoloženjem i većom težinom. Vikendom ostani u okviru sat vremena."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Dormit cu 3 Ore Mai Mult în Weekend",
+    "paragraphes": [
+     "Să-ți muți trezirea cu ore întregi în fiecare weekend îi dă ceasului intern un mic jet lag, în fiecare luni.",
+     "Cercetătorii îi spun jet lag social și îl leagă de o stare mai proastă și o greutate mai mare. În weekend, rămâi în limita unei ore."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Am Wochenende 3 Stunden Länger Schlafen",
+    "paragraphes": [
+     "Wer jedes Wochenende stundenlang später aufwacht, verpasst seiner inneren Uhr jeden Montag einen kleinen Jetlag.",
+     "Forscher nennen das sozialen Jetlag und bringen ihn mit schlechterer Laune und höherem Gewicht in Verbindung. Bleib am Wochenende innerhalb einer Stunde."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Hafta Sonu 3 Saat Fazla Uyumak",
+    "paragraphes": [
+     "Her hafta sonu uyanma saatini saatlerce kaydırmak, iç saatine her pazartesi küçük bir jet lag yaşatır.",
+     "Araştırmacılar buna sosyal jet lag diyor ve daha kötü ruh hali ile daha yüksek kiloyla ilişkilendiriyor. Hafta sonu da bir saat içinde kal."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-retard.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Rushing Out The Door",
+    "paragraphes": [
+     "Your cortisol already climbs sharply in the first 30 to 45 minutes after waking: that's how your body gets you going.",
+     "Adding a sprint for the bus keeps you in alarm mode. Ten spare minutes change the whole morning."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Uscire di Casa di Corsa",
+    "paragraphes": [
+     "Il cortisolo sale già molto nei primi 30-45 minuti dopo il risveglio: è così che il corpo si mette in moto.",
+     "Aggiungerci una corsa per il bus ti tiene in modalità allarme. Dieci minuti in più cambiano tutta la mattina."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Rohanás Ki az Ajtón",
+    "paragraphes": [
+     "A kortizolszinted már magától meredeken emelkedik az ébredés utáni 30–45 percben: így indít be a tested.",
+     "Ha erre még egy buszért futás is jön, riadó üzemmódban maradsz. Tíz perc tartalék az egész reggelt megváltoztatja."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Jurenje Kroz Vrata",
+    "paragraphes": [
+     "Kortizol ti i sam naglo raste u prvih 30 do 45 minuta posle buđenja: tako te telo pokreće.",
+     "Kad na to dodaš trk za autobus, ostaješ u režimu uzbune. Deset minuta rezerve menja celo jutro."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Ieșit pe Ușă în Fugă",
+    "paragraphes": [
+     "Cortizolul îți crește oricum brusc în primele 30–45 de minute după trezire: așa te pune corpul în mișcare.",
+     "Dacă mai adaugi și un sprint după autobuz, rămâi în modul de alarmă. Zece minute în plus schimbă toată dimineața."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Hektisch aus der Tür",
+    "paragraphes": [
+     "Dein Cortisol steigt in den ersten 30 bis 45 Minuten nach dem Aufwachen sowieso stark an: So bringt dich dein Körper in Gang.",
+     "Ein Sprint zum Bus obendrauf hält dich im Alarmmodus. Zehn Minuten Puffer verändern den ganzen Morgen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Kapıdan Koşarak Çıkmak",
+    "paragraphes": [
+     "Kortizolün uyandıktan sonraki 30-45 dakikada zaten hızla yükselir: vücudun seni böyle harekete geçirir.",
+     "Üstüne otobüse koşmak eklenince alarm modunda kalırsın. On dakikalık pay bütün sabahı değiştirir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-reveil.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Forcing A 5 AM Alarm",
+    "paragraphes": [
+     "Waking early only helps if you go to bed early too, and your natural rhythm is partly written in your genes.",
+     "A 5 AM alarm after a midnight bedtime is just sleep loss with good marketing."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "La Sveglia alle 5 a Tutti i Costi",
+    "paragraphes": [
+     "Svegliarsi presto aiuta solo se vai a letto presto, e il tuo ritmo naturale è in parte scritto nei geni.",
+     "Una sveglia alle 5 dopo essere andato a letto a mezzanotte è solo sonno perso con un bel marketing."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Hajnali 5-ös Ébresztő Bármi Áron",
+    "paragraphes": [
+     "A korai kelés csak akkor segít, ha korán is fekszel, és a természetes ritmusod részben a génjeidben van.",
+     "Egy hajnali 5-ös ébresztő éjféli lefekvés után csak alváshiány, jó marketinggel."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Budilnik u 5 Pod Svaku Cenu",
+    "paragraphes": [
+     "Rano ustajanje pomaže samo ako i rano ležeš, a tvoj prirodni ritam je delom zapisan u genima.",
+     "Budilnik u 5 posle odlaska u krevet u ponoć je samo manjak sna sa dobrim marketingom."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Alarma de la 5 cu Orice Preț",
+    "paragraphes": [
+     "Trezitul devreme ajută doar dacă te și culci devreme, iar ritmul tău natural e scris parțial în gene.",
+     "O alarmă la 5 după ce te-ai culcat la miezul nopții e doar somn pierdut cu marketing bun."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Der 5-Uhr-Wecker um Jeden Preis",
+    "paragraphes": [
+     "Früh aufstehen hilft nur, wenn du auch früh schlafen gehst, und dein natürlicher Rhythmus steckt zum Teil in deinen Genen.",
+     "Ein Wecker um 5 nach dem Zubettgehen um Mitternacht ist nur Schlafmangel mit gutem Marketing."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Ne Pahasına Olursa 5'te Kalkmak",
+    "paragraphes": [
+     "Erken kalkmak ancak erken de yatarsan işe yarar, doğal ritmin de kısmen genlerinde yazılı.",
+     "Gece yarısı yatıp 5'te çalan alarm, iyi pazarlanmış uykusuzluktan ibarettir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-mails.jpg",
+   "cadrage": {
+    "y": 0.26
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Work Emails In Bed",
+    "paragraphes": [
+     "Starting the day in your inbox puts you in reaction mode before your feet touch the floor.",
+     "In one study, people who checked email only three times a day felt less stressed. Open it at your desk, not in bed."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Email di Lavoro a Letto",
+    "paragraphes": [
+     "Iniziare la giornata nella casella di posta ti mette in modalità reazione prima ancora di alzarti.",
+     "In uno studio, chi controllava le email solo tre volte al giorno era meno stressato. Aprila alla scrivania, non a letto."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Munkahelyi E-mailek az Ágyban",
+    "paragraphes": [
+     "Ha a postafiókkal kezded a napot, reagáló üzemmódba kerülsz, mielőtt a lábad a földet érné.",
+     "Egy kutatásban, akik naponta csak háromszor nézték az e-mailjeiket, kevésbé stresszeltek. Az íróasztalnál nyisd meg, ne az ágyban."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Poslovni Mejlovi u Krevetu",
+    "paragraphes": [
+     "Kad dan počneš u inboksu, prelaziš u režim reagovanja pre nego što ustaneš.",
+     "U jednoj studiji, oni koji su mejl proveravali samo tri puta dnevno bili su manje pod stresom. Otvori ga za stolom, ne u krevetu."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Mailuri de Serviciu în Pat",
+    "paragraphes": [
+     "Să începi ziua în inbox te pune în modul de reacție înainte să pui piciorul pe jos.",
+     "Într-un studiu, cei care își verificau mailul doar de trei ori pe zi erau mai puțin stresați. Deschide-l la birou, nu în pat."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Arbeitsmails im Bett",
+    "paragraphes": [
+     "Wer den Tag im Posteingang beginnt, ist im Reaktionsmodus, bevor die Füße den Boden berühren.",
+     "In einer Studie waren Menschen, die nur dreimal am Tag Mails checkten, weniger gestresst. Öffne sie am Schreibtisch, nicht im Bett."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Yatakta İş E-postaları",
+    "paragraphes": [
+     "Güne gelen kutusuyla başlamak, ayağın yere değmeden seni tepki moduna sokar.",
+     "Bir araştırmada e-postasını günde sadece üç kez kontrol edenler daha az stresliydi. Masada aç, yatakta değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-journal.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Gratitude Journaling",
+    "paragraphes": [
+     "Writing down a few things you're grateful for takes two minutes and shifts where your attention goes.",
+     "In a classic study, people who wrote weekly gratitude lists felt better about their lives. Small, but real."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Diario della Gratitudine",
+    "paragraphes": [
+     "Scrivere alcune cose per cui sei grato richiede due minuti e sposta la tua attenzione.",
+     "In uno studio classico, chi scriveva liste di gratitudine ogni settimana si sentiva meglio con la propria vita. Piccolo, ma reale."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Hálanapló",
+    "paragraphes": [
+     "Leírni néhány dolgot, amiért hálás vagy, két perc, és máshová tereli a figyelmed.",
+     "Egy klasszikus kutatásban, akik hetente hálalistát írtak, elégedettebbek voltak az életükkel. Kicsi, de valódi."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Dnevnik Zahvalnosti",
+    "paragraphes": [
+     "Da zapišeš nekoliko stvari na kojima si zahvalan treba dva minuta, a menja gde ti ide pažnja.",
+     "U jednoj klasičnoj studiji, oni koji su svake nedelje pisali liste zahvalnosti bili su zadovoljniji životom. Malo, ali stvarno."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Jurnal de Recunoștință",
+    "paragraphes": [
+     "Să scrii câteva lucruri pentru care ești recunoscător durează două minute și îți mută atenția.",
+     "Într-un studiu clasic, cei care scriau săptămânal liste de recunoștință se simțeau mai bine cu viața lor. Mic, dar real."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Dankbarkeitstagebuch",
+    "paragraphes": [
+     "Ein paar Dinge aufzuschreiben, für die du dankbar bist, dauert zwei Minuten und lenkt deine Aufmerksamkeit um.",
+     "In einer klassischen Studie waren Menschen mit wöchentlichen Dankbarkeitslisten zufriedener mit ihrem Leben. Klein, aber echt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Şükran Günlüğü",
+    "paragraphes": [
+     "Minnettar olduğun birkaç şeyi yazmak iki dakika sürer ve dikkatinin yönünü değiştirir.",
+     "Klasik bir araştırmada her hafta şükran listesi yazanlar hayatlarından daha memnundu. Küçük ama gerçek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-plan.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Planning Your Day",
+    "paragraphes": [
+     "Deciding when and where you'll do your three main tasks makes you far more likely to actually do them.",
+     "Psychologists call it an implementation intention. It works, it just won't change your body on its own."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Pianificare la Giornata",
+    "paragraphes": [
+     "Decidere quando e dove farai i tuoi tre compiti principali aumenta di molto le probabilità di farli davvero.",
+     "Gli psicologi la chiamano intenzione di attuazione. Funziona, ma da sola non cambia il tuo corpo."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "A Nap Megtervezése",
+    "paragraphes": [
+     "Ha eldöntöd, mikor és hol csinálod meg a három fő feladatod, sokkal nagyobb eséllyel meg is csinálod.",
+     "A pszichológusok ezt megvalósítási szándéknak hívják. Működik, csak egymagában nem változtat a testeden."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Planiranje Dana",
+    "paragraphes": [
+     "Kad odlučiš kada i gde ćeš uraditi tri glavna zadatka, mnogo je veća šansa da ih stvarno uradiš.",
+     "Psiholozi to zovu namera primene. Radi, samo sama po sebi ne menja tvoje telo."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Planificarea Zilei",
+    "paragraphes": [
+     "Când decizi când și unde faci cele trei sarcini principale, cresc mult șansele să le faci chiar.",
+     "Psihologii îi spun intenție de implementare. Funcționează, doar că singură nu-ți schimbă corpul."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Den Tag Planen",
+    "paragraphes": [
+     "Wenn du festlegst, wann und wo du deine drei wichtigsten Aufgaben erledigst, erledigst du sie viel eher wirklich.",
+     "Psychologen nennen das Durchführungsintention. Es wirkt, verändert deinen Körper aber nicht allein."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Günü Planlamak",
+    "paragraphes": [
+     "Üç ana işini ne zaman ve nerede yapacağına karar vermek, onları gerçekten yapma ihtimalini çok artırır.",
+     "Psikologlar buna uygulama niyeti der. İşe yarar, ama tek başına bedenini değiştirmez."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-souffle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Five Minutes Of Slow Breathing",
+    "paragraphes": [
+     "Long, slow exhales calm your nervous system and lower your heart rate within minutes.",
+     "In a 2023 Stanford study, five minutes of breathing a day lifted mood more than the same time spent meditating."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Cinque Minuti di Respiro Lento",
+    "paragraphes": [
+     "Espirazioni lunghe e lente calmano il sistema nervoso e abbassano il battito in pochi minuti.",
+     "In uno studio di Stanford del 2023, cinque minuti di respirazione al giorno hanno migliorato l'umore più della stessa durata di meditazione."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Öt Perc Lassú Légzés",
+    "paragraphes": [
+     "A hosszú, lassú kilégzések perceken belül megnyugtatják az idegrendszert és lassítják a szívverést.",
+     "Egy 2023-as stanfordi kutatásban napi öt perc légzés jobban javította a hangulatot, mint ugyanannyi meditáció."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Pet Minuta Sporog Disanja",
+    "paragraphes": [
+     "Dugi, spori izdisaji smiruju nervni sistem i usporavaju puls za nekoliko minuta.",
+     "U studiji sa Stenforda iz 2023, pet minuta disanja dnevno popravilo je raspoloženje više od isto toliko meditacije."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Cinci Minute de Respirație Lentă",
+    "paragraphes": [
+     "Expirațiile lungi și lente îți calmează sistemul nervos și îți scad pulsul în câteva minute.",
+     "Într-un studiu Stanford din 2023, cinci minute de respirație pe zi au îmbunătățit starea mai mult decât același timp de meditație."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Fünf Minuten Langsam Atmen",
+    "paragraphes": [
+     "Lange, langsame Ausatmer beruhigen dein Nervensystem und senken deinen Puls in wenigen Minuten.",
+     "In einer Stanford-Studie von 2023 hob Atmen fünf Minuten am Tag die Stimmung stärker als gleich lange Meditation."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Beş Dakika Yavaş Nefes",
+    "paragraphes": [
+     "Uzun ve yavaş nefes vermek sinir sistemini sakinleştirir ve birkaç dakikada nabzını düşürür.",
+     "2023'te Stanford'da yapılan bir çalışmada günde beş dakika nefes, aynı süre meditasyondan daha çok ruh halini iyileştirdi."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-table.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Breakfast Without A Screen",
+    "paragraphes": [
+     "Eating while scrolling makes it harder to notice you're full, and research links distracted meals to eating more later.",
+     "Sit down, look at your plate, taste the food. Your lunch will thank you."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Colazione Senza Schermi",
+    "paragraphes": [
+     "Mangiare scrollando rende più difficile accorgersi di essere sazi, e la ricerca collega i pasti distratti al mangiare di più dopo.",
+     "Siediti, guarda il piatto, senti il sapore. Il tuo pranzo ti ringrazierà."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Reggeli Képernyő Nélkül",
+    "paragraphes": [
+     "Ha görgetés közben eszel, nehezebben veszed észre, hogy jóllaktál, és a kutatások szerint a figyelmetlen étkezés után később többet eszünk.",
+     "Ülj le, nézd a tányért, ízleld az ételt. Az ebéded hálás lesz."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Doručak Bez Ekrana",
+    "paragraphes": [
+     "Kad jedeš uz skrolovanje, teže primetiš da si sit, a istraživanja povezuju rastresene obroke sa više jela kasnije.",
+     "Sedi, pogledaj tanjir, oseti ukus. Ručak će ti biti zahvalan."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Mic Dejun Fără Ecrane",
+    "paragraphes": [
+     "Când mănânci cu telefonul în mână, observi mai greu că te-ai săturat, iar cercetările leagă mesele distrase de mâncat mai mult mai târziu.",
+     "Stai jos, uită-te în farfurie, simte gustul. Prânzul îți va mulțumi."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Frühstück Ohne Bildschirm",
+    "paragraphes": [
+     "Wer beim Essen scrollt, merkt schlechter, wann er satt ist, und Studien verbinden abgelenkte Mahlzeiten mit mehr Essen später.",
+     "Setz dich hin, schau auf den Teller, schmeck das Essen. Dein Mittagessen dankt es dir."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Ekransız Kahvaltı",
+    "paragraphes": [
+     "Telefon kaydırarak yemek, doyduğunu fark etmeyi zorlaştırır; araştırmalar dikkati dağınık öğünleri sonra daha çok yemekle ilişkilendiriyor.",
+     "Otur, tabağına bak, tadını çıkar. Öğle yemeğin sana teşekkür edecek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-sport.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A Morning Workout",
+    "paragraphes": [
+     "Training in the morning gets it done before the day takes over, and regular exercise helps you sleep better at night.",
+     "Weights, a run or a class: what counts is doing it most mornings, not the perfect plan."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Allenamento al Mattino",
+    "paragraphes": [
+     "Allenarti al mattino lo toglie di mezzo prima che la giornata prenda il sopravvento, e l'esercizio regolare ti aiuta a dormire meglio.",
+     "Pesi, corsa o un corso: conta farlo quasi ogni mattina, non il piano perfetto."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Reggeli Edzés",
+    "paragraphes": [
+     "Reggel edzeni azt jelenti, hogy letudod, mielőtt a nap átveszi az irányítást, és a rendszeres mozgás jobb alvást hoz.",
+     "Súlyzó, futás vagy egy óra: az számít, hogy szinte minden reggel megcsináld, nem a tökéletes terv."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Jutarnji Trening",
+    "paragraphes": [
+     "Trening ujutru završiš pre nego što dan preuzme kontrolu, a redovno vežbanje pomaže da bolje spavaš.",
+     "Tegovi, trčanje ili grupni čas: važno je da ga radiš skoro svako jutro, ne savršen plan."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Antrenament Dimineața",
+    "paragraphes": [
+     "Să te antrenezi dimineața înseamnă că îl bifezi înainte ca ziua să preia controlul, iar mișcarea regulată te ajută să dormi mai bine.",
+     "Greutăți, alergare sau o clasă: contează să-l faci aproape în fiecare dimineață, nu planul perfect."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Training am Morgen",
+    "paragraphes": [
+     "Wer morgens trainiert, hat es erledigt, bevor der Tag übernimmt, und regelmäßige Bewegung hilft dir, nachts besser zu schlafen.",
+     "Kraft, Laufen oder ein Kurs: Entscheidend ist, es an den meisten Morgen zu tun, nicht der perfekte Plan."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Sabah Antrenmanı",
+    "paragraphes": [
+     "Sabah antrenman yapmak, gün kontrolü ele almadan işi bitirmek demek; düzenli egzersiz de geceleri daha iyi uyumana yardım eder.",
+     "Ağırlık, koşu ya da bir ders: önemli olan çoğu sabah yapmak, mükemmel plan değil."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/mo-repas.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A High-Protein Breakfast",
+    "paragraphes": [
+     "Protein keeps you full longer than sugar and white flour, and a protein-rich breakfast cuts cravings later in the day.",
+     "I snap my breakfast with the Calyra app: it estimates the calories and protein, so I know if I got close to 30 g."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Colazione Ricca di Proteine",
+    "paragraphes": [
+     "Le proteine saziano più a lungo dello zucchero e della farina bianca, e una colazione proteica riduce le voglie più tardi nella giornata.",
+     "Fotografo la colazione con l'app Calyra: stima calorie e proteine, così so se mi sono avvicinato ai 30 g."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Fehérjedús Reggeli",
+    "paragraphes": [
+     "A fehérje tovább tart jól, mint a cukor és a fehér liszt, és egy fehérjedús reggeli később csökkenti a sóvárgást.",
+     "Lefotózom a reggelim a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, közel jártam-e a 30 g-hoz."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Doručak Bogat Proteinima",
+    "paragraphes": [
+     "Proteini duže drže sitost od šećera i belog brašna, a doručak bogat proteinima smanjuje žudnje kasnije tokom dana.",
+     "Slikam doručak aplikacijom Calyra: proceni kalorije i proteine, pa znam da li sam blizu 30 g."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Mic Dejun Bogat în Proteine",
+    "paragraphes": [
+     "Proteinele te țin sătul mai mult decât zahărul și făina albă, iar un mic dejun bogat în proteine reduce poftele de mai târziu.",
+     "Îmi fotografiez micul dejun cu aplicația Calyra: estimează caloriile și proteinele, așa știu dacă m-am apropiat de 30 g."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Eiweißreiches Frühstück",
+    "paragraphes": [
+     "Eiweiß hält länger satt als Zucker und Weißmehl, und ein eiweißreiches Frühstück dämpft Heißhunger später am Tag.",
+     "Ich fotografiere mein Frühstück mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, ob ich nah an 30 g bin."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Proteinli Kahvaltı",
+    "paragraphes": [
+     "Protein, şeker ve beyaz undan daha uzun süre tok tutar; proteinli bir kahvaltı günün ilerleyen saatlerindeki aşermeleri azaltır.",
+     "Kahvaltımı Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, 30 g'a yaklaşıp yaklaşmadığımı bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-trajet.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Walking Or Cycling To Work",
+    "paragraphes": [
+     "In a UK study of 260,000 people, cycling to work was linked to a 46% lower risk of heart disease.",
+     "Walking commuters saw benefits too. Your workout is already on your way to the office."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "A Piedi o in Bici al Lavoro",
+    "paragraphes": [
+     "In uno studio britannico su 260.000 persone, andare al lavoro in bici era legato a un rischio di malattie cardiache più basso del 46%.",
+     "Anche chi andava a piedi ne traeva benefici. Il tuo allenamento è già sulla strada per l'ufficio."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Gyalog vagy Biciklivel Munkába",
+    "paragraphes": [
+     "Egy 260 000 fős brit kutatásban a biciklivel munkába járás 46%-kal alacsonyabb szívbetegség-kockázattal járt.",
+     "A gyalog járók is profitáltak. Az edzésed már ott van az irodába vezető úton."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Peške ili Biciklom na Posao",
+    "paragraphes": [
+     "U britanskoj studiji na 260.000 ljudi, odlazak na posao biciklom bio je povezan sa 46% nižim rizikom od srčanih bolesti.",
+     "I oni koji su išli peške imali su koristi. Tvoj trening je već na putu do kancelarije."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Pe Jos sau cu Bicicleta la Muncă",
+    "paragraphes": [
+     "Într-un studiu britanic pe 260.000 de oameni, mersul la muncă cu bicicleta a fost legat de un risc de boli de inimă cu 46% mai mic.",
+     "Și cei care mergeau pe jos au avut beneficii. Antrenamentul tău e deja pe drumul spre birou."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Zu Fuß oder mit dem Rad zur Arbeit",
+    "paragraphes": [
+     "In einer britischen Studie mit 260.000 Menschen ging Radfahren zur Arbeit mit einem um 46 % geringeren Risiko für Herzkrankheiten einher.",
+     "Auch wer zu Fuß ging, profitierte. Dein Training liegt schon auf dem Weg ins Büro."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "İşe Yürüyerek ya da Bisikletle",
+    "paragraphes": [
+     "260.000 kişilik bir İngiliz araştırmasında işe bisikletle gitmek, kalp hastalığı riskinde %46 düşüşle ilişkiliydi.",
+     "Yürüyerek gidenler de fayda gördü. Antrenmanın zaten ofis yolunda."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/mo-sommeil.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Waking Up After 7+ Hours",
+    "paragraphes": [
+     "The best morning routine starts the night before: adults need 7 to 9 hours of sleep.",
+     "Short sleep hits your focus, your mood and your appetite. No habit on this list beats a full night."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Svegliarsi Dopo 7+ Ore",
+    "paragraphes": [
+     "La migliore routine mattutina inizia la sera prima: un adulto ha bisogno di 7-9 ore di sonno.",
+     "Dormire poco colpisce concentrazione, umore e appetito. Nessuna abitudine di questa lista batte una notte intera."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Ébredés 7+ Óra Alvás Után",
+    "paragraphes": [
+     "A legjobb reggeli rutin előző este kezdődik: egy felnőttnek 7–9 óra alvás kell.",
+     "A kevés alvás rontja a fókuszt, a hangulatot és az étvágyat. Ezen a listán semmi sem ér fel egy teljes éjszakával."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Buđenje Posle 7+ Sati Sna",
+    "paragraphes": [
+     "Najbolja jutarnja rutina počinje veče pre: odraslima treba 7 do 9 sati sna.",
+     "Malo sna pogađa fokus, raspoloženje i apetit. Nijedna navika sa ove liste ne pobeđuje celu noć sna."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Trezit După 7+ Ore de Somn",
+    "paragraphes": [
+     "Cea mai bună rutină de dimineață începe cu o seară înainte: un adult are nevoie de 7–9 ore de somn.",
+     "Somnul scurt îți lovește concentrarea, starea și pofta de mâncare. Niciun obicei de pe listă nu bate o noapte întreagă."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Aufwachen nach 7+ Stunden",
+    "paragraphes": [
+     "Die beste Morgenroutine beginnt am Abend davor: Erwachsene brauchen 7 bis 9 Stunden Schlaf.",
+     "Zu wenig Schlaf trifft Fokus, Laune und Appetit. Keine Gewohnheit auf dieser Liste schlägt eine volle Nacht."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "7+ Saat Uykudan Sonra Uyanmak",
+    "paragraphes": [
+     "En iyi sabah rutini bir önceki akşam başlar: yetişkinlerin 7-9 saat uykuya ihtiyacı var.",
+     "Az uyku odaklanmayı, ruh halini ve iştahı vurur. Bu listedeki hiçbir alışkanlık tam bir geceyi yenemez."
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # BLEO · le flux tendu des posts chauds
 
-Spec du 9/12/2026, décidée avec Max. Pas encore implémentée.
+Spec du 9/12/2026, décidée par Adrien. Pas encore implémentée.
 
 Le principe : **la demande crée l'offre**. Un post qui démarre fort est repéré dès la nuit. Le tirage de 14 h le place dans les langues qui lui manquent, même là où sa traduction n'existe pas encore. Chaque créneau ainsi placé devient une commande, fabriquée l'après-midi et livrée avant minuit. Si elle n'est pas livrée, le système de remplacement qui existe déjà met un autre contenu sur le créneau : une promesse ratée ne coûte presque rien.
 

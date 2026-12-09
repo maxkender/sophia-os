@@ -62,7 +62,7 @@ export type Bloc = {
   pasTitre?: number;
   /** Espace ajouté entre deux paragraphes (px). */
   para: number;
-  ancre?: "haut" | "centre";
+  ancre?: "haut" | "centre" | "bas";
   /** Lignes centrées sur la largeur du bloc (sa couverture centrée, 09/12) ; à gauche par défaut. */
   align?: "gauche" | "centre";
   /** Rien ne s'écrit sous cette ligne (le logo de Sophia, le bas de la page). */
@@ -476,6 +476,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const hauteur = asc0 + pos[pos.length - 1] + der.taille * 0.05;
     let haut = b.y;
     if (b.ancre === "centre" && b.bas !== undefined) haut = (b.y + b.bas) / 2 - hauteur / 2;
+    // Son texte posé en bas de page (09/12) : notre dernière ligne à la place de la sienne, le bloc grandit vers le haut.
+    if (b.ancre === "bas" && b.bas !== undefined) haut = b.bas - hauteur - der.taille * 0.17;
     const basBloc = haut + hauteur + der.taille * 0.22;
     if (basBloc > limite || haut < 24) {
       if (k > 0.86) continue;

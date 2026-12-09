@@ -1,8 +1,8 @@
 # BLEO · le flux tendu des posts chauds
 
-Spec du 9/12/2026, décidée par Adrien. Pas encore implémentée.
+Spec du 9/12/2026, décidée par Adrien. **Étape 1 construite le 9/12 (migration 1046)** : le repérage tourne, la réservation attend le go d'Adrien pour s'allumer. Étapes 2 et 3 pas encore construites.
 
-Le principe : **la demande crée l'offre**. Un post qui démarre fort est repéré dès la nuit. Le tirage de 14 h le place dans les langues qui lui manquent, même là où sa traduction n'existe pas encore. Chaque créneau ainsi placé devient une commande, fabriquée l'après-midi et livrée avant minuit. Si elle n'est pas livrée, le système de remplacement qui existe déjà met un autre contenu sur le créneau : une promesse ratée ne coûte presque rien.
+Le principe : **la demande crée l'offre**. Un post qui démarre fort est repéré grâce au relevé de la nuit. Au tirage de 14 h, son contenu réserve des créneaux dans les langues qui lui manquent, avant la loterie ; plus tard (étape 2), même là où sa traduction n'existe pas encore. Chaque créneau ainsi placé devient une commande, fabriquée l'après-midi et livrée avant minuit. Si elle n'est pas livrée, le système de remplacement qui existe déjà met un autre contenu sur le créneau : une promesse ratée ne coûte presque rien.
 
 Origine : les messages d'Adrien du 9/12 (« un gagnant est une patate chaude, il faut le redistribuer sous 5 jours dans le plus de langues possible »), et la proposition « familles de labels » (Claude Doc du 9/12, étape 6 : « les commandes chaudes »).
 
@@ -21,9 +21,19 @@ Sur les passages publiés avant le 29/11 (les vues finales sont acquises), selon
 | 12 à 24 h (médiane 16 h) | 5 000 ou plus | 856 | 34 % | 70 % | 96 % |
 | 12 à 24 h | 10 000 ou plus | 378 | 73 % | 100 % | 90 % |
 
-La règle retenue, **chaud = 5 000 vues avant 12 h, ou 10 000 vues entre 12 et 24 h** : 1 041 passages, dont 57 % finissent à 25 k et 87 % à 10 k ou plus ; elle repère 79 % des passages qui finiront à 25 k. Pour comparaison, 4,5 % des passages finissent à 25 k.
+Les règles essayées, sur les mêmes passages :
 
-**Volume.** Sur les 21 derniers jours : 292 contenus chauds en texte + banque (14 par jour) et 53 en images finies, les livrés (2 à 3 par jour).
+| Avant 12 h | Entre 12 et 24 h | Passages repérés | Finissent à 25 k | Finissent à 10 k | Part des 25 k repérés |
+|---|---|---|---|---|---|
+| 5 000 | 10 000 | 1 041 | 57 % | 87 % | 79 % |
+| 6 000 | 12 000 | – | 69 % | 96 % | 75 % |
+| **7 000** | **10 000** | **788** | **71 %** | **99 %** | **74 %** |
+| 8 000 | 12 000 | – | 79 % | 100 % | 68 % |
+| 10 000 | 15 000 | – | 90 % | 100 % | 60 % |
+
+La règle retenue par Adrien, **chaud = 7 000 vues avant 12 h, ou 10 000 vues entre 12 et 24 h** : 71 % finissent à 25 k, 99 % à 10 k ou plus ; elle repère 74 % des passages qui finiront à 25 k. Pour comparaison, 4,5 % des passages finissent à 25 k.
+
+**Volume.** Avec cette règle, sur les 21 derniers jours : environ 14 contenus chauds par jour en texte + banque, et 1 à 2 en images finies, les livrés. Sur les 10 jours avant le 9/12 : 220 contenus (186 texte + banque, 34 livrés), soit 15 à 20 par jour.
 
 **Ce que vaut une langue neuve.** Les posts d'un contenu chaud dans une langue où il n'avait jamais été publié, dans les 7 jours :
 
@@ -43,9 +53,9 @@ La règle retenue, **chaud = 5 000 vues avant 12 h, ou 10 000 vues entre 12 et 2
 | 2 à 5 | 132 | 539 | 10,0 % | 17,8 % |
 | 5 ou plus | 292 | 2 299 | 16,8 % | 28,4 % |
 
-Le seuil en vues fait donc tout le travail. Diviser par la médiane du compte pénaliserait un chaud sur cinq (218 sur 1 041 sous 2), et en ferait même baisser la valeur d'un sur dix (100 sous 1).
+(Mesuré avec la première règle, 5 000 / 10 000.) Le seuil en vues fait donc tout le travail. Diviser par la médiane du compte pénaliserait un chaud sur cinq (218 sur 1 041 sous 2), et en ferait même baisser la valeur d'un sur dix (100 sous 1).
 
-Langue par langue, en texte + banque, la langue neuve fait 2,5 à 6 fois le taux de 25 k de la langue (sauf le japonais et le russe, à peine au-dessus) : néerlandais 38,5 % (11,5 % en moyenne dans la langue), arabe 35 % (13 %), serbe 34 % (11 %), polonais 27 % (6 %), hongrois 26,5 % (9 %), finnois 26 % (8 %) ; en bas, slovaque 4,3 % (0,7 %), slovène 3,4 % (0,7 %), estonien 1,5 % (0,5 %). Un deuxième post dans une langue déjà servie ne rapporte presque rien. Les livrés sont un petit échantillon, plus faible : à mesurer avant d'y investir (voir l'ordre en 4).
+Langue par langue, en texte + banque, la langue neuve fait 2,5 à 6 fois le taux de 25 k de la langue (sauf le japonais et le russe, à peine au-dessus) : néerlandais 38,5 % (11,5 % en moyenne dans la langue), arabe 35 % (13 %), serbe 34 % (11 %), polonais 27 % (6 %), hongrois 26,5 % (9 %), finnois 26 % (8 %) ; en bas, slovaque 4,3 % (0,7 %), slovène 3,4 % (0,7 %), estonien 1,5 % (0,5 %). Un deuxième post dans une langue déjà servie ne rapporte presque rien. Avec la règle 7 000 / 10 000, sur les posts publiés dans les 10 jours après la détection (contenus détectés avant le 26/11) : langue neuve 19,1 % de 25 k (1 966 posts), langue déjà publiée 6,3 % (652 posts). Les livrés sont un petit échantillon, plus faible : à mesurer avant d'y investir (voir l'ordre en 4).
 
 **L'urgence compte moins que la couverture.** Le taux de 25 k d'une langue neuve est plat sur les 10 premiers jours après la détection (16,5 %, 19,2 %, 15,0 %, 18,3 %, 16,9 %, 16,1 %, 12,6 %, 14,9 %, 14,1 %, 18,5 % du jour 0 au jour 9). Il baisse ensuite lentement (demi-vie d'environ 20 jours, mesurée pour 1045). Ce qui manque, c'est le nombre de langues :
 
@@ -54,7 +64,12 @@ Langue par langue, en texte + banque, la langue neuve fait 2,5 à 6 fois le taux
 | Texte + banque (352 contenus) | 5,0 | 6,2 | 10,0 | 24,5 |
 | Livré (22 contenus) | 4,0 | 5,7 | 8,4 | 16,7 |
 
-Un contenu chaud n'atteint que 40 % des langues de son label en 10 jours. Pourquoi : le tirage ne connaît un post que par son r, calculé à 72 h (maturité). Avant, la forme du contenu reste sa valeur par défaut, et la file à juger le traite comme les autres. D'où le pic de publication des langues neuves au jour 4 (478 posts, contre 153 à 213 les jours 0 à 3).
+Un contenu chaud n'atteint que 40 % des langues de son label en 10 jours. Deux raisons :
+
+- le tirage ne connaît un post que par son r, calculé à 72 h (maturité). Avant, la forme du contenu reste sa valeur par défaut, et la file à juger le traite comme les autres. D'où le pic de publication des langues neuves au jour 4 (478 posts, contre 153 à 213 les jours 0 à 3) ;
+- même quand sa valeur monte, le tirage reste une loterie (poids = valeur³) entre environ 450 contenus par label sur 10 jours, pour environ 100 créneaux du label par jour, répartis sur 57 comptes et 24 langues. Un contenu chaud y gagne un ou deux créneaux par jour, rarement dans ses langues neuves. Monter son poids ne suffit pas : il faut lui réserver ses langues.
+
+**Ce que coûtent les créneaux qu'il prend.** Sur les plans du 15/11 au 5/12, les créneaux de la file valeur à valeur basse (moins de 2,2) finissent rarement à 25 k : récolte (gagnant jamais publié dans la langue) 1,3 % (5 895 posts), gagnant déjà servi 0,7 % (1 072), non-gagnant 3,3 à 3,9 %. Au-dessus de 2,2 : 7 à 10 %.
 
 Pour les livrés, deux trous s'ajoutent : leurs decks existent dans 12,3 langues en moyenne mais ils ne sont publiés que dans 6,5 ; et 48 des 53 livrés chauds des 21 derniers jours manquent d'au moins une langue de leur podz (19,9 langues en moyenne).
 
@@ -63,40 +78,45 @@ Pour les livrés, deux trous s'ajoutent : leurs decks existent dans 12,3 langues
 | Heure (Paris) | Qui | Quoi |
 |---|---|---|
 | 4 h | relevé de nuit (existe) | Les vues de tous les posts récents |
-| 5 h | nuit BLEO (`bleo_nuit`, à modifier) | Les posts chauds sont repérés ; leur contenu reçoit un r provisoire, sort de la file à juger et compte comme gagnant |
-| 14 h | tirage (`bleo_tirage`, à modifier pour les livrés) | Les contenus chauds montent d'eux-mêmes (valeur³) dans les langues de leur label. Un livré chaud est aussi placé dans les langues de son podz où son deck manque : chaque créneau ainsi placé est une **promesse**, et devient une **commande ferme** |
+| 14 h | `bleo_tirage_cron` (1046) | 1. **Repérage** des posts chauds dans les relevés des 30 dernières heures. 2. Le tirage, inchangé. 3. **Réservation** : dans le plan qui vient d'être tiré, chaque contenu chaud prend des créneaux dans les langues neuves de son label. (Étape 2 : un livré chaud sera aussi placé dans les langues de son podz où son deck manque ; chaque créneau ainsi placé sera une **promesse**, et deviendra une **commande ferme**.) |
 | 14 h 30 à 22 h | agent des commandes (à créer) | Fabrique les langues des commandes fermes ; validation automatique en 1 h environ |
 | 23 h, minuit | minuit (existe) | Le deck est prêt : le post part. Sinon `bleo_remplacants` met un autre contenu sur le créneau, et la commande reste ouverte comme commande de rattrapage |
 
 ## 3. Les pièces
 
-### 3.1 Le signal chaud (nuit BLEO, 5 h)
+### 3.1 Le signal chaud et la réservation (étape 1, construite : 1046)
 
-Nouvelle table `bleo_chauds` : `passage_id` (clé), `contenu_id`, `detecte_le`, `vues`, `age_heures`, `r_provisoire`, `confirme` (null tant que le passage n'est pas mûr ; puis vrai s'il finit à 10 k ou plus).
+Tout se passe dans `bleo_tirage_cron`, à 14 h. Le repérage pourrait tourner dès 5 h, mais rien ne s'en sert avant le tirage : il lit le relevé de 4 h, juste avant que le tirage en ait besoin. Le tirage lui-même (`bleo_tirage`) n'est pas touché.
 
-Dans `bleo_nuit`, avant le calcul des formes (A5) :
+**1. Repérage** (`bleo_chauds_reperer`, avant le tirage). Un passage publié, hors rappel, est chaud si un relevé des 30 dernières heures (`passage_vues_jalons`) lui donne 7 000 vues ou plus avant 12 h d'âge (âge = relevé − `publie_at`), ou 10 000 ou plus entre 12 et 24 h. Son contenu entre dans la table `bleo_chauds` : une ligne par contenu (`premier_releve` : le relevé qui l'a repéré, gardé ; `dernier_releve` : le dernier relevé chaud ; vues, âge, livré ou non, label, langues publiées à la détection). Pas de r provisoire ni de division par la médiane du compte (1) : la règle en vues suffit à dire « chaud », et c'est la réservation qui agit.
 
-1. **Repérage.** Pour chaque passage publié, hors rappel, pas encore mûr, dont les vues ont été relevées depuis 12 h ou moins : âge = `stats_maj_at` − `publie_at`. Chaud si âge < 12 h et vues ≥ 5 000, ou 12 h ≤ âge < 24 h et vues ≥ 10 000. Un passage repéré reste dans la table, avec son r provisoire, jusqu'à sa maturité.
-2. **r provisoire** = 6 pour tout passage chaud (`flux_tendu.r_chaud`), quel que soit son compte : c'est le r médian qu'ont fini par avoir les passages chauds une fois mûrs (5,9). Pas de division par la médiane du compte, qui ne prédit rien ici (1).
-3. **Forme (A5).** Le r provisoire d'un passage chaud compte comme un r tant que le passage n'est pas mûr ; à maturité, son vrai r le remplace. Les passages qui ne sont pas chauds ne comptent toujours qu'à maturité.
-4. **État et verdict.** Le contenu d'un passage chaud passe `juge` (comme la sortie à 10 000 vues de la file à juger, A4) et compte comme `gagnant` au tirage (facteur 1 au lieu de `facteur_non_gagnant` 0,35) jusqu'au verdict de sa famille. Il compte aussi parmi les contenus « 10 k » pour la fatigue (`fatigue_post_10k`).
+**2. Réservation** (`bleo_chauds_reserver`, juste après le tirage, dans le plan du lendemain). Pour chaque contenu chaud repéré depuis moins de 10 jours (`fenetre_jours`), du plus vu au moins vu :
 
-Exemple : un import (forme par défaut 2,0) dont un post a 6 000 vues à 8 h. Sa forme passe à (2 × 2 + 6) ÷ 3 = 3,3 ; avec l'exposant 3 du tirage, son poids est multiplié par 4,6 dans chaque langue où il n'a jamais été publié. Pour un livré (défaut 2,3) : forme 3,5, poids × 3,6. Si ce n'est pas assez pour qu'il soit tiré, on monte `r_chaud`.
+- **ses langues neuves** : les langues des comptes actifs de son label où il n'a jamais eu de passage (assigné, validé ou publié, rappels exclus) et où le plan ne le met pas déjà ; les langues au meilleur taux de 25 k (45 derniers jours) d'abord ;
+- **au plus 5 langues neuves par contenu et par jour** (`langues_par_jour`), en comptant celles que la loterie lui a déjà données dans ce plan ;
+- dans chaque langue, il prend **le créneau de la file valeur au plus faible `valeur_tirage`** d'un compte de son label dans cette langue ;
+- jamais à la place d'un test (file à juger), d'un rappel, ou d'un autre chaud placé dans une langue neuve pour lui. Un chaud que la loterie a mis dans une langue déjà publiée peut céder sa place (6,3 % de 25 k contre 19,1 %) ;
+- mêmes règles d'éligibilité que le vivier du tirage (`bleo_chaud_servable` : appli, UGC, pertinence, decks ; un livré seulement dans les langues où son deck est prêt) ; jamais deux fois le même contenu sur un compte ; pas la même accroche (thème) sur le compte à moins de 10 jours (6 pour les labels de podz), ni ailleurs dans son plan ;
+- **au plus 25 % des créneaux du label dans le plan** (`part_label_max`) pris par des chauds.
 
-Ce que ça donne sans rien d'autre : en texte + banque, le tirage de 14 h place le contenu dans les langues de son label dès le lendemain de sa détection, au lieu du jour 4. Pour les livrés, dans les langues où le deck existe déjà (12,3 langues en moyenne, 6,5 publiées).
+Le créneau garde `file_bleo = valeur`, prend `categorie = recolte` et la valeur du chaud dans cette langue. Chaque réservation est tracée dans `bleo_chauds_places` (créneau, contenu remplacé, sa valeur). À minuit, rien ne change : si le contenu n'est pas servable, `bleo_remplacants` remplit le créneau comme pour tout créneau du plan.
 
-Garde-fous inchangés : une famille par compte en 10 jours (6 pour les labels de podz), budget de la famille (20 % des créneaux du label sur 7 jours, au moins 2), même couverture, un compte par langue pour un contenu de podz. Si le budget de famille bride les chauds, on le relèvera pour eux seulement ; à décider sur la mesure.
+Pas vérifiés à la réservation : le budget de la famille (20 % des créneaux du label sur 7 jours), remplacé par le plafond de 25 % du label ; la même couverture, rare hors de la même accroche ; la règle « un compte par langue » des contenus de podz, tenue d'elle-même (une seule place par langue et par contenu).
+
+**3. Protégé.** Le repérage et la réservation tournent chacun dans un bloc à part : une erreur n'arrête jamais le tirage, et une réservation ratée laisse le plan du tirage intact. Les deux résultats sont écrits dans `bleo_runs.resume` (`chauds`, `reservation`).
+
+**Essai à blanc sur le plan du 10/12** (tiré le 9/12 à 14 h, 1 772 créneaux), avec les 220 chauds des 10 derniers jours : 166 créneaux réservés pour 64 contenus, dans 32 langues. Créneaux pris : 118 récoltes et 28 gagnants déjà servis, à valeur basse (médiane 1,69), 15 chauds dans une langue déjà publiée, 8 non-gagnants. Le plafond de 25 % du label a joué 41 fois (alpha_male 38 créneaux, smart_girl 31). Sur 2 321 couples (chaud, langue neuve), 998 n'avaient aucun créneau de leur label dans cette langue au plan du lendemain : la réservation ne crée pas de créneaux, elle prend ceux qui existent.
 
 ### 3.2 Les promesses des livrés (tirage de 14 h)
 
-Dans `bleo_tirage` (patch par `bleo_patcher`, comme 0998) : un contenu livré chaud devient candidat sur un compte de son label dans une langue L même sans deck dans L, si :
+Dans `bleo_chauds_reserver` : un contenu livré chaud peut aussi réserver un créneau d'un compte de son label dans une langue L même sans deck dans L, si :
 
 - L fait partie des langues de son podz (`pods.langues`) : on reste dans le palier, les traductions restent faites à la main par les règles du podz ;
 - le podz est en flux tendu (`flux_tendu.promesses.podz`, vide = tous) ;
 - le plafond du jour n'est pas atteint : `max_jour` langues promises en tout (départ 20), `max_par_contenu` par contenu (départ 6), les langues au meilleur taux de 25 k d'abord (1) ;
 - la règle « un compte par langue » des contenus de podz est respectée.
 
-Le créneau est écrit au plan avec la catégorie `promesse`. Après le tirage, chaque promesse devient une commande ferme dans `bleo_commandes_langue` : nouvelles colonnes `ferme` (booléen), `echeance` (le jour même, 22 h), `run_id`. Une commande de rattrapage déjà ouverte pour ce contenu est reprise : ses langues sont complétées et elle passe ferme.
+Le créneau est marqué promesse dans `bleo_chauds_places`. Après le tirage, chaque promesse devient une commande ferme dans `bleo_commandes_langue` : nouvelles colonnes `ferme` (booléen), `echeance` (le jour même, 22 h), `run_id`. Une commande de rattrapage déjà ouverte pour ce contenu est reprise : ses langues sont complétées et elle passe ferme.
 
 ### 3.3 L'agent des commandes (14 h 30 à 22 h)
 
@@ -114,7 +134,7 @@ Les podz ne changent pas de routine : les commandes de rattrapage restent dans l
 
 ### 3.4 Minuit
 
-Rien à construire. Un créneau `promesse` dont le deck n'est pas prêt n'est pas servable : `bleo_remplacants` (0643, 0989) le remplit. La commande perd `ferme` et reste ouverte comme commande de rattrapage. Le bilan compte la promesse comme ratée.
+Rien à construire. Un créneau promis dont le deck n'est pas prêt n'est pas servable : `bleo_remplacants` (0643, 0989) le remplit. La commande perd `ferme` et reste ouverte comme commande de rattrapage. Le bilan compte la promesse comme ratée.
 
 ### 3.5 Les tribus (plus tard)
 
@@ -122,31 +142,31 @@ Un contenu chaud de texte + banque devient candidat sur les comptes des autres l
 
 ## 4. Dans quel ordre
 
-1. **Le signal chaud (3.1).** Base seulement : `bleo_chauds`, un patch de `bleo_nuit`, le réglage. Aucun changement de tirage. Gain attendu en texte + banque : si un contenu chaud atteint 12 langues à J+3 au lieu de 6,2, cela fait environ 6 posts de plus par contenu, soit environ 85 créneaux par jour à environ 16 % de 25 k au lieu de 4,5 % : de l'ordre de +10 posts à 25 k par jour au plus. La mesure dira le vrai chiffre. Le signal teste aussi les livrés dans les langues où leur deck existe déjà, à plus grande échelle que les 89 posts d'aujourd'hui.
-2. **Les promesses et l'agent des commandes (3.2, 3.3)**, si la mesure de l'étape 1 montre que les livrés chauds font au moins deux fois le taux de 25 k de la langue dans une langue neuve (sur 100 posts au moins). Sinon on n'y investit pas.
+1. **Le repérage et la réservation (3.1). Construits le 9/12 (1046)** : base seulement, le tirage n'est pas touché. Le repérage tourne dès le 10/12 ; la réservation s'allume sur go d'Adrien (`reservation.actif`). Gain attendu : environ 166 créneaux le premier jour (les chauds des 10 derniers jours d'un coup), puis sans doute 100 à 150 par jour. Chacun passe d'environ 1,3 % de 25 k (le créneau pris) à 16 à 19 % (une langue neuve d'un chaud) : de l'ordre de +20 posts à 25 k par jour, si le taux des langues neuves tient quand on les sert plus tôt et en plus grand nombre, sur des comptes que la loterie n'aurait pas choisis. La mesure dira le vrai chiffre. La réservation teste aussi les livrés dans les langues où leur deck existe déjà, à plus grande échelle que les 89 posts d'aujourd'hui.
+2. **Les promesses et l'agent des commandes (3.2, 3.3).** Ils servent à fabriquer, dans l'après-midi, les langues qu'un livré chaud n'a pas encore. Ça ne vaut le coup que si un livré chaud rapporte vraiment dans une langue neuve. Le test : après l'étape 1, sur au moins 100 posts de livrés chauds dans une langue neuve, il faut au moins deux fois plus de 25 k que la moyenne de la langue (aujourd'hui 5,6 % sur 89 posts, à peine au-dessus). Sinon on n'y investit pas.
 3. **Les tribus (3.5)**, une fois la liste des tribus tranchée par Max et Adrien.
 
 ## 5. Réglages
 
-`reglages.bleo.flux_tendu`, ajouté éteint :
+`reglages.bleo.flux_tendu`, ajouté par 1046 avec la réservation éteinte :
 
 ```json
 {
-  "actif": false,
-  "chaud": { "age_h_1": 12, "vues_1": 5000, "age_h_2": 24, "vues_2": 10000 },
-  "r_chaud": 6,
-  "promesses": { "actif": false, "podz": [], "max_jour": 20, "max_par_contenu": 6, "echeance": "22:00" },
-  "tribus": { "actif": false, "facteur": 0.8 }
+  "chaud": { "age_h_1": 12, "vues_1": 7000, "age_h_2": 24, "vues_2": 10000, "releves_heures": 30 },
+  "reservation": { "actif": false, "fenetre_jours": 10, "langues_par_jour": 5, "part_label_max": 0.25 }
 }
 ```
 
+Plus tard : `promesses` (étape 2 : `actif`, `podz`, `max_jour` 20, `max_par_contenu` 6, `echeance` « 22:00 ») et `tribus` (étape 3 : `actif`, `facteur` 0,8).
+
 ## 6. La mesure
 
-`bleo_flux_tendu_bilan(jour)`, lue par le rapport BLEO :
+`bleo_chauds_bilan(jours)` (1046), par jour de tirage : contenus chauds repérés (texte + banque, livrés), créneaux réservés pour le lendemain, servis, publiés, mûrs (72 h), à 10 k et à 25 k. À suivre :
 
-- **Signal** : chauds repérés par jour, et parmi ceux devenus mûrs, la part à 25 k et à 10 k (références : 57 % et 87 %).
+- **Signal** : chauds repérés par jour, et parmi leurs passages chauds devenus mûrs, la part à 25 k et à 10 k (références : 71 % et 99 %).
 - **Couverture** : langues publiées des contenus chauds à J+3 et J+10 (références : 6,2 et 10,0 en texte + banque ; 5,7 et 8,4 en livré).
-- **Rendement** : taux de 25 k des posts de contenus chauds en langue neuve, par format (références : 16,6 % et 5,6 %), et taux de 25 k du tirage entier (il doit monter, pas seulement se déplacer).
+- **Rendement** : taux de 25 k des créneaux réservés, une fois mûrs (référence : 19,1 % pour une langue neuve servie par la loterie ; le créneau pris faisait environ 1,3 %), par format (livrés : 5,6 %), et taux de 25 k du tirage entier (il doit monter, pas seulement se déplacer).
+- **Servis** : la part des créneaux réservés vraiment publiée (les autres sont remplis par `bleo_remplacants`).
 - **Promesses** (étape 2) : placées, tenues (deck prêt à minuit), remplacées. Arrêt si moins de la moitié sont tenues sur 7 jours.
 
-Retour arrière : `flux_tendu.actif = false`. Les r provisoires ne comptent plus dès la nuit suivante ; les vrais r ne sont jamais modifiés.
+Retour arrière : `flux_tendu.reservation.actif = false`, effet au tirage suivant ; le repérage continue, il n'écrit que dans `bleo_chauds`. Pour tout enlever : reprendre `bleo_tirage_cron` de 0641.

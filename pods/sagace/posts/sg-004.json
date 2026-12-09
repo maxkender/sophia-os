@@ -25,7 +25,9 @@
   "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja",
   "sv": "10 färdigheter 10/10 du kan lära dig i stället för att scrolla",
   "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā",
-  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan"
+  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan",
+  "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш",
+  "et": "10 oskust 10/10, mida saad õppida kerimise asemel"
  },
  "legendes": {
   "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +48,9 @@
   "hr": "10 vještina 10/10 koje možeš naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 du kan lära dig i stället för att scrolla #lärdigpåtiktok #självutveckling #färdigheter",
   "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
-  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
+  "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш #учисвтикток #саморазвитие #умения",
+  "et": "10 oskust 10/10, mida saad õppida kerimise asemel #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -469,6 +473,50 @@
      },
      {
       "t": "SIJAAN",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ",
+      "cap": 110
+     },
+     {
+      "t": "ЗА УЧЕНЕ",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "ВМЕСТО",
+      "cap": 118
+     },
+     {
+      "t": "СКРОЛВАНЕ",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 110
+     },
+     {
+      "t": "MIDA SAAD ÕPPIDA",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "KERIMISE",
+      "cap": 118
+     },
+     {
+      "t": "ASEMEL",
       "cap": 152,
       "couleur": "#f7b955"
      }
@@ -913,6 +961,52 @@
     "sous": [
      "2-3 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ГОВОРИШ",
+     [
+      {
+       "t": "КРАСИВО",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zKaP5JsdVVk",
+     "titre": "Как VIP хората говорят – 7 техники за уверен и силен изказ",
+     "chaine": "Maria Lozanova",
+     "vues": "6,3 хил. показвания",
+     "date": "преди 11 месеца",
+     "duree": "5:46",
+     "avatar": "https://yt3.ggpht.com/shhZcz291oOF-BIPnhQb_NLGtEtp-5B8Os0SfBTg8R9NxPTAKEFv8sVY5CxgzShyo0XphyhIabQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ESINEDA",
+     [
+      {
+       "t": "ENESEKINDLALT",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "U5h9AB44CmQ",
+     "titre": "Avalik esinemine » Märkmete kasutamine, ummikusse sattumine | Janek Tuttar",
+     "chaine": "Avalik Esinemine",
+     "vues": "2,5 tuh vaatamist",
+     "date": "15 aasta eest",
+     "duree": "9:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lyLOihsDgFwEk99n1yXf09ycH8pYeK4aeETuZgTTl_FA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
+    ]
    }
   },
   {
@@ -1353,6 +1447,52 @@
     "sous": [
      "30 min opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗАСПИВАШ",
+     [
+      {
+       "t": "ЗА 2 МИНУТИ",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "eTa7cLCD3E4",
+     "titre": "Как Да Заспим По-Бързо (Как Медитирам, Когато Не Мога Да Заспя От Много Мисли)",
+     "chaine": "Дани Йорданов",
+     "vues": "1,4 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "9:25",
+     "avatar": "https://yt3.ggpht.com/Tm445KWFf5s-J-p5CM_O8phus5Be6CmDGu9WtwveWqMurvRC-1YYvtOpR9MCABoZGEurjLWD=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "UINUDA",
+     [
+      {
+       "t": "2 MINUTIGA",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DViQGugyeYc",
+     "titre": "Maga targalt: 10 teaduslikult tõestatud unenippi VOL2",
+     "chaine": "Produktiivsusklubi",
+     "vues": "7,1 tuh vaatamist",
+     "date": "3 aasta eest",
+     "duree": "6:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kamegmhn6YFeqByklwy4hIb8a1jyormXwjh2JphV6R=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppimist"
+    ]
    }
   },
   {
@@ -1755,6 +1895,48 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ГОВОРИШ",
+     [
+      {
+       "t": "ЗА ВСИЧКО",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "RÄÄKIDA",
+     [
+      {
+       "t": "KÕIGEST",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lühikesed tunnid, mille",
+      "kirjutavad päris õpetajad."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2196,6 +2378,52 @@
     "sous": [
      "1 tunti opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА БЯГАШ",
+       "couleur": "#a5877b"
+      }
+     ],
+     "БЕЗ КОНТУЗИИ"
+    ],
+    "video": {
+     "id": "Ut2U3emOF5Y",
+     "titre": "Как да БЯГАМЕ ПРАВИЛНО?",
+     "chaine": "Freedom2Move",
+     "vues": "12 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "30:27",
+     "avatar": "https://yt3.ggpht.com/Ocrac2lffmSuXBwdoQKsjSpHUZQ3mn2WWVL36NUF4DuA17bBKrjjR3Ew3aLik2LTLjQLagSbjnc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "JOOSTA",
+       "couleur": "#a5877b"
+      }
+     ],
+     "ILMA VIGASTUSTETA"
+    ],
+    "video": {
+     "id": "nIuO3KAx6TA",
+     "titre": "Tiidrek Nurme Jooksutunnid - Kuidas valida õiget jooksutehnikat?",
+     "chaine": "SEB Eesti",
+     "vues": "10 tuh vaatamist",
+     "date": "16 aasta eest",
+     "duree": "2:57",
+     "avatar": "https://yt3.ggpht.com/seNnG_INNo5NLQL4f9Ga5-QYYP34Fl9LJLbTfQ8bFtuZZ-BXc2fmanhJb0Hxlg9nF9mjB2Wbuw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
    }
   },
   {
@@ -2636,6 +2864,52 @@
     "sous": [
      "15 min opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПРАВИШ",
+     [
+      {
+       "t": "ХУБАВО КАФЕ",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EbYlt3WBBuc",
+     "titre": "Бариста съветник: как да приготвим хубаво капучино.",
+     "chaine": "Baristo Coffee",
+     "vues": "56 хил. показвания",
+     "date": "преди 12 години",
+     "duree": "3:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_muYo63yJIYJ_NeWL1lsFwUGvvJXI0MPzzX1wOnaGomUNE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEHA",
+     [
+      {
+       "t": "HEAD KOHVI",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D5nYio3-Iho",
+     "titre": "Kuidas presskannuga maitsvat kohvi valmistada?",
+     "chaine": "KohviSemu",
+     "vues": "1,3 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kJMhTQ5Dk1143dAgernvWM4bud60TLviD8ZfdppCkMmA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min õppimist"
+    ]
    }
   },
   {
@@ -3075,6 +3349,52 @@
     },
     "sous": [
      "15 min opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА ГЛАДИШ",
+       "couleur": "#bd6851"
+      }
+     ],
+     "РИЗА"
+    ],
+    "video": {
+     "id": "6HOK0VHgNR0",
+     "titre": "Как да работите с новите уреди за гладене с пара Philips 7000",
+     "chaine": "Philips Bulgaria",
+     "vues": "24 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "1:05",
+     "avatar": "https://yt3.ggpht.com/wjc4OzBR12RK7V3qYaJiUPE9p5QszDcvknGsvdK9DbZWlie01EJvGhJpUMS9Y5xQEna7tj90_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "TRIIKIDA",
+       "couleur": "#bd6851"
+      }
+     ],
+     "SÄRKI"
+    ],
+    "video": {
+     "id": "w0WFDZSSJ5c",
+     "titre": "Kuidas triikida särke? I aurugeneraator Braun CareStyle Compact",
+     "chaine": "Braun Household",
+     "vues": "463 vaatamist",
+     "date": "4 aasta eest",
+     "duree": "1:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nlaDy90O9fZAKyp_TesZmAEENo9UCdhUvh078sKmLCLJY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min õppimist"
     ]
    }
   }

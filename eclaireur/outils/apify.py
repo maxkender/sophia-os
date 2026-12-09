@@ -307,6 +307,46 @@ def fiche(nom: str, posts: list[dict]) -> dict:
     }
 
 
+# Hashtags trop larges pour trouver un compte (rendent des millions de posts de tout).
+HASHTAGS_VIDES = {"fyp", "foryou", "foryoupage", "fy", "viral", "trending", "xyzbca", "fypシ", "tiktok", "slideshow",
+                  "photomode", "carousel", "explore", "parati", "pourtoi", "fürdich", "keşfet"}
+
+
+def pistes_modeles(items: list[dict], garder: int = 10) -> dict[str, list[tuple[str, int]]]:
+    """09/12 : les hashtags, les sons et les comptes cités des slideshows d'un compte au-dessus de sa médiane, comptés.
+
+    Ce sont les requêtes à lancer ensuite avec `chercher` (« #hashtag », le nom du son), et les comptes à relever."""
+    par_compte: dict[str, list[dict]] = {}
+    for item in items:
+        nom = pseudo(item)
+        if nom and item.get("isSlideshow"):
+            par_compte.setdefault(nom, []).append(item)
+    hashtags: dict[str, int] = {}
+    sons: dict[str, int] = {}
+    comptes: dict[str, int] = {}
+    for nom, posts in par_compte.items():
+        vues_ = sorted(p.get("playCount") or 0 for p in posts)
+        mediane = vues_[len(vues_) // 2] if vues_ else 0
+        for p in posts:
+            if (p.get("playCount") or 0) < mediane:
+                continue
+            for h in p.get("hashtags") or []:
+                t = str((h or {}).get("name") or "").strip().lower()
+                if t and t not in HASHTAGS_VIDES:
+                    hashtags[t] = hashtags.get(t, 0) + 1
+            musique = p.get("musicMeta") or {}
+            titre = str(musique.get("musicName") or "").strip()
+            # Un son « original » porte le nom du compte : il ne mène qu'à lui.
+            if titre and not musique.get("musicOriginal") and not titre.lower().startswith("original sound"):
+                sons[titre] = sons.get(titre, 0) + 1
+            for m in p.get("mentions") or []:
+                c = str(m or "").lstrip("@").lower()
+                if c and c != nom:
+                    comptes[c] = comptes.get(c, 0) + 1
+    tri = lambda d: sorted(d.items(), key=lambda x: (-x[1], x[0]))[:garder]  # noqa: E731
+    return {"hashtags": tri(hashtags), "sons": tri(sons), "comptes": tri(comptes)}
+
+
 def profils(args) -> None:
     comptes = [c.lstrip("@").lower() for c in args.cibles]
     items, cout = lancer(
@@ -333,6 +373,12 @@ def profils(args) -> None:
             print(f"    {vues(t['vues'])} vues · {t['slides']} slides · {t['url']} · {t['legende']}")
     if introuvables:
         print("INTROUVABLES " + " ".join(introuvables))
+    pistes = pistes_modeles(items)
+    if pistes["hashtags"] or pistes["sons"] or pistes["comptes"]:
+        # 09/12 (Max) : chercher à partir des modèles : leurs hashtags et leurs sons, les comptes qu'ils citent.
+        print("PISTES (meilleurs slideshows) · hashtags : " + ", ".join(f"#{h} ({n})" for h, n in pistes["hashtags"]))
+        print("PISTES · sons : " + " | ".join(f"{h} ({n})" for h, n in pistes["sons"]))
+        print("PISTES · comptes cités : " + ", ".join(f"@{h} ({n})" for h, n in pistes["comptes"]))
     (chemin.with_suffix(".fiches.json")).write_text(json.dumps(fiches, ensure_ascii=False, indent=1))
     journal("profils", args.pays, None, items, cout, {"comptes": len(par_compte)})
 

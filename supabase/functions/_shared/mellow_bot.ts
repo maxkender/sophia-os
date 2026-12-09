@@ -158,7 +158,10 @@ export function etapeMellow(s: SuiviMellow | null | undefined, pays: string | nu
   if (!s || !s.invite_at) return "pas_invite";
   if (s.pret) return "pret";
   if (!s.inscrit) return "invitation";
-  if (!s.profil_complet) return "profil";
+  // 09/12 (Sanja, Mia) : Mellow ne rend pas toujours le pays fiscal (tax-info vide) alors que le posteur a fini et que
+  // Mellow lui dit « tout est bon » : son moyen de paiement déjà ajouté prouve qu'il a passé le profil. Mellow décide
+  // au moment de payer (check-task-requirements) ; on ne lui redemande jamais « Complete Sign Up ».
+  if (!s.profil_complet && !aMoyenPaiement(s)) return "profil";
   if (verificationNecessaire(pays) && !s.verifie) return "verification";
   if (accordMellowAAccepter(s.blocages)) return "accord";
   return "carte";
@@ -411,9 +414,28 @@ function reponseBruteMellow(
       return r(TEXTES_MELLOW.pays_banque);
     case "utilisateur_introuvable":
       return r(TEXTES_MELLOW.utilisateur_introuvable);
-    case "bug":
+    case "bug": {
+      // 09/12 (Max, Sanja) : inscrit et moyen de paiement déjà là, ou il dit que le support Mellow lui a répondu que tout
+      // va bien : le problème n'est pas chez Mellow. Jamais renvoyé chez Mellow (la boucle « contact Mellow support »
+      // partait 4 fois dans le même fil) : sa paie en privé, et l'équipe regarde.
+      if (!o.enPublic && (mellowEnOrdre(o.suivi) || supportMellowDejaVu(o.message))) {
+        return r(textePaieMellow(o.suivi, o.pays, o.taches ?? []), { personnel: true });
+      }
       return o.demandesAvant >= 1 ? r(TEXTES_MELLOW.support_mellow, { support_mellow: true }) : r(TEXTES_MELLOW.capture);
+    }
   }
+}
+
+/** 09/12 : inscrit chez Mellow avec un moyen de paiement : rien à faire chez Mellow (sauf un accord à accepter). */
+export function mellowEnOrdre(s: SuiviMellow | null | undefined): boolean {
+  return !!s && s.inscrit === true && aMoyenPaiement(s);
+}
+
+const SUPPORT_MELLOW_DEJA = /(mellow|support)[^.?!]{0,60}(say|said|says|told|tell|answer|replied|respond)[^.?!]{0,40}(all\s*right|alright|fine|ok(ay)?|good|complete|nothing|ask\s+you|contact\s+you)|(task|tasks)[^.?!]{0,20}(is|are)?\s*(empty|nothing)|nothing\s+to\s+(finish|complete|do)|(i|i'?ve)\s+(already\s+)?(wrote|written|write|contacted|sent)[^.?!]{0,30}(mellow|support)/i;
+
+/** 09/12 : il a déjà vu le support Mellow (« Mellow says it's all right », « they tell me to ask you », « tasks is empty »). */
+export function supportMellowDejaVu(message: string): boolean {
+  return SUPPORT_MELLOW_DEJA.test(n(message));
 }
 
 /** Le code à 6 chiffres (email ou SMS) vient de Mellow. */

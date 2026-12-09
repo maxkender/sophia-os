@@ -1,0 +1,409 @@
+{
+  "id": "ps-019",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7557675326348807446",
+    "vues": 7379,
+    "publie_le": "2025-10-05",
+    "accroche": "psychology studies to read about when you're bored"
+  },
+  "titre": {
+    "en": "psychology studies to read about when you're bored",
+    "hu": "pszichológiai vizsgálatok, amikről olvashatsz, ha unatkozol",
+    "sr": "psihološke studije o kojima vredi čitati kad ti je dosadno",
+    "it": "studi di psicologia da leggere quando ti annoi",
+    "ro": "studii de psihologie despre care să citești când te plictisești",
+    "pt-BR": "estudos de psicologia para ler quando bater o tédio",
+    "tr": "canın sıkıldığında okuyabileceğin psikoloji çalışmaları"
+  },
+  "legendes": {
+    "en": "which one would you read about first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "melyikről olvasnál először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "o kojoj bi prvo čitao?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "di quale leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "despre care ai citi prima dată?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "sobre qual você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "ilk hangisini okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "CHIHIRO (sa musique du 5/10/2025)",
+    "url": "https://www.tiktok.com/music/CHIHIRO-7427521091959212805"
+  },
+  "images": {
+    "images/source/7570296051882593558/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/couverture-oct8.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/baroque.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 2
+    },
+    "images/source/7558113111946038551/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 2
+    },
+    "images/source/7558113111946038551/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 3
+    },
+    "images/source/7558113111946038551/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 4
+    },
+    "images/source/7558113111946038551/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 5
+    }
+  },
+  "notes": "Remake de son post du 5/10/2025 (7,4 k vues, « psychology studies to read about when you're bored » : Zimbardo, Milgram, Asch, Ainsworth), de la liste des posts prouvés de npm run boite (palier 5 k), sans type_bleo, son lien en source. Trois de ses quatre études (Asch, déjà dans ps-005, laissée de côté : son fond baroque n'a que quatre slides), faits vérifiés, sans années (chiffres elzéviriens), sans ses images (photo de Stanford, schémas). SANS IA : sa couverture du 8/11 (sa couverture du 5/10 porte une affiche de film lisible ; fond propre couverture-oct8, l'enseigne de soda et les élèves floutés), ses slides baroques du 6/10 sur son fond propre `baroque`. Slide Sophia en 4e sur 5 (cta B, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7570296051882593558/1.jpg",
+      "fond": "images/fond/couverture-oct8.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            925,
+            790,
+            180
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            995,
+            95,
+            85,
+            115
+          ]
+        },
+        {
+          "id": "enseigne",
+          "type": "flou",
+          "box": [
+            855,
+            115,
+            70,
+            60
+          ]
+        },
+        {
+          "id": "eleves",
+          "type": "flou",
+          "box": [
+            120,
+            1810,
+            200,
+            110
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychology studies to read about\nwhen you’re bored"
+      },
+      "hu": {
+        "c": "pszichológiai vizsgálatok, amikről\nolvashatsz, ha unatkozol"
+      },
+      "sr": {
+        "c": "psihološke studije o kojima\nvredi čitati kad ti je dosadno"
+      },
+      "it": {
+        "c": "studi di psicologia da\nleggere quando ti annoi"
+      },
+      "ro": {
+        "c": "studii de psihologie despre\ncare să citești când te plictisești"
+      },
+      "pt-BR": {
+        "c": "estudos de psicologia para\nler quando bater o tédio"
+      },
+      "tr": {
+        "c": "canın sıkıldığında okuyabileceğin\npsikoloji çalışmaları"
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/2.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Zimbardo Experiment:",
+        "d": "Philip Zimbardo split students into guards and prisoners in a mock prison at Stanford. It was stopped after six days, and is now as famous for its flaws as for its results."
+      },
+      "hu": {
+        "t": "A Zimbardo-kísérlet:",
+        "d": "Philip Zimbardo diákokat osztott őrökre és rabokra egy Stanfordon berendezett álbörtönben. Hat nap után leállították, és ma ugyanannyira ismert a hibáiról, mint az eredményeiről."
+      },
+      "sr": {
+        "t": "Zimbardov eksperiment:",
+        "d": "Filip Zimbardo podelio je studente na čuvare i zatvorenike u lažnom zatvoru na Stenfordu. Prekinut je posle šest dana i danas je poznat koliko po svojim manama, toliko i po rezultatima."
+      },
+      "it": {
+        "t": "L'esperimento di Zimbardo:",
+        "d": "Philip Zimbardo divise degli studenti in guardie e prigionieri in una finta prigione a Stanford. Fu interrotto dopo sei giorni e oggi è famoso per i suoi difetti quanto per i suoi risultati."
+      },
+      "ro": {
+        "t": "Experimentul Zimbardo:",
+        "d": "Philip Zimbardo a împărțit niște studenți în gardieni și deținuți, într-o închisoare simulată la Stanford. A fost oprit după șase zile și azi e la fel de cunoscut pentru defectele lui ca pentru rezultate."
+      },
+      "pt-BR": {
+        "t": "O experimento de Zimbardo:",
+        "d": "Philip Zimbardo dividiu estudantes entre guardas e prisioneiros numa prisão simulada em Stanford. Ele foi interrompido depois de seis dias e hoje é tão famoso pelas falhas quanto pelos resultados."
+      },
+      "tr": {
+        "t": "Zimbardo Deneyi:",
+        "d": "Philip Zimbardo, Stanford'da kurulan sahte bir hapishanede öğrencileri gardiyan ve mahkûm olarak ikiye ayırdı. Deney altı gün sonra durduruldu ve bugün sonuçları kadar kusurlarıyla da ünlü."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/3.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Milgram Experiment:",
+        "d": "Stanley Milgram found that many people kept giving what they thought were painful shocks to a stranger, simply because a man in a lab coat told them to continue."
+      },
+      "hu": {
+        "t": "A Milgram-kísérlet:",
+        "d": "Stanley Milgram azt találta, hogy sokan tovább adták azt, amit fájdalmas áramütésnek hittek, egy idegennek, csak mert egy köpenyes férfi azt mondta, folytassák."
+      },
+      "sr": {
+        "t": "Milgramov eksperiment:",
+        "d": "Stenli Milgram otkrio je da su mnogi ljudi nastavljali da daju nepoznatoj osobi ono što su smatrali bolnim šokovima, samo zato što im je čovek u belom mantilu rekao da nastave."
+      },
+      "it": {
+        "t": "L'esperimento di Milgram:",
+        "d": "Stanley Milgram scoprì che molte persone continuavano a dare a uno sconosciuto quelle che credevano scosse dolorose, solo perché un uomo in camice diceva loro di andare avanti."
+      },
+      "ro": {
+        "t": "Experimentul Milgram:",
+        "d": "Stanley Milgram a descoperit că mulți oameni continuau să-i dea unui necunoscut ceea ce credeau că sunt șocuri dureroase, doar pentru că un bărbat în halat le spunea să continue."
+      },
+      "pt-BR": {
+        "t": "O experimento de Milgram:",
+        "d": "Stanley Milgram descobriu que muitas pessoas continuavam dando a um desconhecido o que achavam ser choques dolorosos, só porque um homem de jaleco mandava continuar."
+      },
+      "tr": {
+        "t": "Milgram Deneyi:",
+        "d": "Stanley Milgram, birçok kişinin bir yabancıya acı verici sandıkları şokları vermeye devam ettiğini buldu; yalnızca önlüklü bir adam devam etmelerini söylediği için."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/4.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            530,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "What I do instead of scrolling:",
+        "d": "I open the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+      },
+      "hu": {
+        "t": "Amit görgetés helyett csinálok:",
+        "d": "Megnyitom a Sophia alkalmazást: tanárok által írt rövid leckék (történelem, filozófia, tudomány), minden lecke után egy kvízzel. Napi tíz perc."
+      },
+      "sr": {
+        "t": "Šta radim umesto skrolovanja:",
+        "d": "Otvorim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake lekcije. Deset minuta dnevno."
+      },
+      "it": {
+        "t": "Cosa faccio invece di scrollare:",
+        "d": "Apro l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+      },
+      "ro": {
+        "t": "Ce fac în loc să dau scroll:",
+        "d": "Deschid aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare lecție. Zece minute pe zi."
+      },
+      "pt-BR": {
+        "t": "O que eu faço em vez de rolar o feed:",
+        "d": "Eu abro o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada aula. Dez minutos por dia."
+      },
+      "tr": {
+        "t": "Kaydırmak yerine yaptığım şey:",
+        "d": "Sophia uygulamasını açıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her dersin ardından kısa bir test. Günde on dakika."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/5.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Ainsworth Experiment:",
+        "d": "Mary Ainsworth watched how toddlers reacted when their mother left a room and came back, and used it to describe different styles of attachment."
+      },
+      "hu": {
+        "t": "Az Ainsworth-kísérlet:",
+        "d": "Mary Ainsworth azt figyelte, hogyan reagálnak a kisgyerekek, amikor az anyjuk kimegy a szobából, majd visszajön, és ebből írta le a kötődés különböző típusait."
+      },
+      "sr": {
+        "t": "Ejnsvortin eksperiment:",
+        "d": "Meri Ejnsvort posmatrala je kako mala deca reaguju kada majka izađe iz sobe i vrati se, i na osnovu toga opisala različite stilove privrženosti."
+      },
+      "it": {
+        "t": "L'esperimento di Ainsworth:",
+        "d": "Mary Ainsworth osservò come reagivano i bambini piccoli quando la madre usciva da una stanza e poi tornava, e da qui descrisse diversi stili di attaccamento."
+      },
+      "ro": {
+        "t": "Experimentul Ainsworth:",
+        "d": "Mary Ainsworth a urmărit cum reacționau copiii mici când mama ieșea din cameră și apoi se întorcea, și a descris astfel diferite stiluri de atașament."
+      },
+      "pt-BR": {
+        "t": "O experimento de Ainsworth:",
+        "d": "Mary Ainsworth observou como crianças pequenas reagiam quando a mãe saía de uma sala e voltava, e usou isso para descrever diferentes estilos de apego."
+      },
+      "tr": {
+        "t": "Ainsworth Deneyi:",
+        "d": "Mary Ainsworth, küçük çocukların anneleri odadan çıkıp geri döndüğünde nasıl tepki verdiğini izledi ve bundan farklı bağlanma stillerini tanımladı."
+      }
+    }
+  ]
+}

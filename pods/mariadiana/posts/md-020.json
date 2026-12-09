@@ -18,7 +18,8 @@
   "hr": "Slike čije te oči prate",
   "lv": "Gleznas, kuru acis tev seko",
   "ro": "Tablouri ai căror ochi te urmăresc",
-  "pt-BR": "Pinturas com olhos que te seguem"
+  "pt-BR": "Pinturas com olhos que te seguem",
+  "cs": "Obrazy s očima, které tě sledují"
  },
  "legendes": {
   "en": "#arthistory #painting #rembrandt #durer #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #rembrandt #durer #muzej",
   "lv": "#mākslasvēsture #glezniecība #rembrants #dīrers #muzejs",
   "ro": "#istoriaartei #pictura #rembrandt #durer #muzeu",
-  "pt-BR": "#históriadaarte #pintura #rembrandt #durer #museu"
+  "pt-BR": "#históriadaarte #pintura #rembrandt #durer #museu",
+  "cs": "#dejinyumeni #malirstvi #rembrandt #durer #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas com olhos que te seguem"
+   },
+   "cs": {
+    "titre": "Obrazy s očima, které tě sledují"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Retrato de um jovem",
     "texte": "olha direto para você, com um quase sorriso, como se fosse falar. Antonello da Messina o pintou por volta de 1470, um dos primeiros pintores italianos a dominar a técnica flamenga da pintura a óleo.",
+    "artiste": "Antonello da Messina"
+   },
+   "cs": {
+    "titre": "Portrét mladého muže",
+    "texte": "se dívá přímo na tebe, s náznakem úsměvu, jako by se chystal promluvit. Antonello da Messina ho namaloval kolem roku 1470, jeden z prvních italských malířů, kteří ovládli vlámskou techniku olejové malby.",
     "artiste": "Antonello da Messina"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Herman Doomer",
     "texte": "era um fabricante de molduras de ébano em Amsterdã, pintado por Rembrandt em 1640. Seu filho Lambert virou aluno de Rembrandt. Repare na luz presa nos olhos dele: ele ainda está olhando.",
     "artiste": "Rembrandt"
+   },
+   "cs": {
+    "titre": "Herman Doomer",
+    "texte": "byl výrobce ebenových rámů v Amsterdamu, kterého Rembrandt namaloval roku 1640. Jeho syn Lambert se stal Rembrandtovým žákem. Podívej se na světlo zachycené v jeho očích: pořád sleduje.",
+    "artiste": "Rembrandt"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Salvator Mundi",
     "texte": "ficou inacabado quando Dürer partiu para Veneza, em 1505. O rosto está pronto, mas o manto ainda é um desenho. Só notei o desenho preparatório aparecendo nas dobras do manto graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Albrecht Dürer"
+   },
+   "cs": {
+    "titre": "Salvator Mundi",
+    "texte": "zůstal nedokončený, když Dürer roku 1505 odjel do Benátek. Tvář je hotová, ale plášť je pořád kresba. Podkresbu prosvítající v záhybech jeho pláště jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Albrecht Dürer"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Filipe IV",
     "texte": "é o jovem rei que fez de Velázquez seu pintor da corte em 1623. Durante décadas, quase ninguém mais teve permissão para pintá-lo. Ele nos encara do alto, pálido e calado, vestido de preto.",
+    "artiste": "Diego Velázquez"
+   },
+   "cs": {
+    "titre": "Filip IV.",
+    "texte": "je mladý král, který z Velázqueze roku 1623 udělal svého dvorního malíře. Po desetiletí nesměl krále malovat téměř nikdo jiný. Shlíží na nás, bledý a tichý, v černém.",
     "artiste": "Diego Velázquez"
    }
   }

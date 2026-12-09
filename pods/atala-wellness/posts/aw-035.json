@@ -1,0 +1,538 @@
+{
+ "id": "aw-035",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7689415573947616545",
+  "vues": 27600,
+  "publie_le": "2026-09-25",
+  "accroche": "ces habitudes que j'ai volées aux filles toujours parfaites"
+ },
+ "titre": {
+  "en": "habits i stole from girls who always look well-rested",
+  "fr": "les habitudes que j'ai volées aux filles qui ont toujours l'air reposées",
+  "de": "gewohnheiten, die ich mädchen abgeschaut habe, die immer ausgeschlafen aussehen",
+  "it": "abitudini che ho rubato alle ragazze che sembrano sempre riposate",
+  "hu": "szokások, amiket azoktól a lányoktól loptam, akik mindig kipihentnek tűnnek",
+  "ro": "obiceiuri furate de la fetele care arată mereu odihnite",
+  "el": "συνήθειες που έκλεψα από κορίτσια που δείχνουν πάντα ξεκούραστα"
+ },
+ "legendes": {
+  "en": "rest is a habit 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "fr": "se reposer, c'est une habitude 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "de": "ausruhen ist eine gewohnheit 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "it": "riposare è un'abitudine 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "hu": "a pihenés is szokás 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "ro": "odihna e un obicei 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene",
+  "el": "η ξεκούραση είναι συνήθεια 🤍 #wellness #healthyhabits #thatgirl #selfcare #sleephygiene"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide, aucun post prouvé à refaire ; rythme 2 : 2e livraison du jour en full test, ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 09/12). Famille « les habitudes que j'ai volées aux filles toujours parfaites » de @healthy_with_emma6, sujet : avoir l'air reposée. 7 slides, Calyra en 5e (variante V19 : un déjeuner qui n'assomme pas, photo repas-35.jpg, la vraie carte calories et macros de l'appli, sans logo). Faits vérifiés : une chambre plus fraîche aide l'endormissement (Okamoto-Mizuno et Mizuno, Journal of Physiological Anthropology 2012) ; une sieste courte rafraîchit sans inertie du sommeil (Brooks et Lack, Sleep 2006) ; la lumière vive du soir freine la mélatonine (Gooley et al., Journal of Clinical Endocrinology & Metabolism 2011). Aucune promesse santé. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/wr-couv-a.jpg": "d794900b-e244-41e5-87f6-21e46c4567c6",
+  "images/banque/wr-oreillers.jpg": "0378c280-49a2-4f27-a297-477e5a3ea716",
+  "images/banque/wr-eau.jpg": "08454cbf-d148-4be7-bddf-5362427270a9",
+  "images/banque/wr-chambre.jpg": "00fb9dca-2c1d-46f1-b54b-2b3a72336d52",
+  "images/banque/wr-sieste.jpg": "04645869-7db5-4cd4-8297-9fe97dee0f5c",
+  "images/banque/repas-35.jpg": "1af85a53-3be1-4a3d-bed6-c416885daa67",
+  "images/banque/wr-bougies.jpg": "dcc4ac43-9c08-481a-a14b-3d8fbc11245c",
+  "images/banque/wr-livre.jpg": "5e5110db-ac41-4543-b483-c0d9be6ff0cc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/wr-couv-a.jpg",
+    "images/banque/wr-oreillers.jpg"
+   ],
+   "en": {
+    "titre": "habits i stole from girls who always look well-rested",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "les habitudes que j'ai volées aux filles qui ont toujours l'air reposées",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "gewohnheiten, die ich mädchen abgeschaut habe, die immer ausgeschlafen aussehen",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "abitudini che ho rubato alle ragazze che sembrano sempre riposate",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "szokások, amiket azoktól a lányoktól loptam, akik mindig kipihentnek tűnnek",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "obiceiuri furate de la fetele care arată mereu odihnite",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "συνήθειες που έκλεψα από κορίτσια που δείχνουν πάντα ξεκούραστα",
+    "note": "(που πραγματικά δουλεύουν)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wr-eau.jpg",
+   "en": {
+    "titre": "a glass of water _before coffee_",
+    "intro": "on the nightstand, _ready to go_",
+    "paragraphes": [
+     "after a whole night without drinking, it's _the easiest first win_",
+     "add _a slice of lemon_"
+    ],
+    "chute": "water first, _then everything else_"
+   },
+   "fr": {
+    "titre": "un verre d'eau _avant le café_",
+    "intro": "sur la table de nuit, _déjà prêt_",
+    "paragraphes": [
+     "après une nuit entière sans boire, c'est _la victoire la plus facile_",
+     "ajoute _une rondelle de citron_"
+    ],
+    "chute": "l'eau d'abord, _le reste après_"
+   },
+   "de": {
+    "titre": "ein glas wasser _vor dem kaffee_",
+    "intro": "auf dem nachttisch, _schon bereit_",
+    "paragraphes": [
+     "nach einer ganzen nacht ohne trinken ist es _der leichteste erste sieg_",
+     "dazu _eine zitronenscheibe_"
+    ],
+    "chute": "erst wasser, _dann alles andere_"
+   },
+   "it": {
+    "titre": "un bicchiere d'acqua _prima del caffè_",
+    "intro": "sul comodino, _già pronto_",
+    "paragraphes": [
+     "dopo una notte intera senza bere, è _la vittoria più facile_",
+     "aggiungi _una fetta di limone_"
+    ],
+    "chute": "prima l'acqua, _poi tutto il resto_"
+   },
+   "hu": {
+    "titre": "egy pohár víz _kávé előtt_",
+    "intro": "az éjjeliszekrényen, _készenlétben_",
+    "paragraphes": [
+     "egy egész éjszaka ivás nélkül után ez _a legkönnyebb első győzelem_",
+     "tegyél bele _egy szelet citromot_"
+    ],
+    "chute": "előbb víz, _aztán minden más_"
+   },
+   "ro": {
+    "titre": "un pahar cu apă _înainte de cafea_",
+    "intro": "pe noptieră, _gata pregătit_",
+    "paragraphes": [
+     "după o noapte întreagă fără să bei, e _cea mai ușoară primă victorie_",
+     "adaugă _o felie de lămâie_"
+    ],
+    "chute": "întâi apa, _apoi restul_"
+   },
+   "el": {
+    "titre": "ένα ποτήρι νερό _πριν τον καφέ_",
+    "intro": "στο κομοδίνο, _έτοιμο_",
+    "paragraphes": [
+     "μετά από μια ολόκληρη νύχτα χωρίς νερό, είναι _η πιο εύκολη πρώτη νίκη_",
+     "βάλε _μια φέτα λεμόνι_"
+    ],
+    "chute": "πρώτα νερό, _μετά όλα τα άλλα_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wr-chambre.jpg",
+   "en": {
+    "titre": "a _cool, dark_ bedroom",
+    "intro": "thick curtains, _window cracked open_",
+    "paragraphes": [
+     "a cooler room helps your body _settle into sleep_",
+     "no little lights _left blinking_"
+    ],
+    "chute": "dark room, _deep sleep_"
+   },
+   "fr": {
+    "titre": "une chambre _fraîche et sombre_",
+    "intro": "rideaux épais, _fenêtre entrouverte_",
+    "paragraphes": [
+     "une pièce plus fraîche aide ton corps _à trouver le sommeil_",
+     "aucune petite lumière _qui clignote_"
+    ],
+    "chute": "chambre noire, _sommeil profond_"
+   },
+   "de": {
+    "titre": "ein _kühles, dunkles_ schlafzimmer",
+    "intro": "dicke vorhänge, _fenster gekippt_",
+    "paragraphes": [
+     "ein kühlerer raum hilft deinem körper, _in den schlaf zu finden_",
+     "keine kleinen lichter, _die blinken_"
+    ],
+    "chute": "dunkles zimmer, _tiefer schlaf_"
+   },
+   "it": {
+    "titre": "una camera _fresca e buia_",
+    "intro": "tende spesse, _finestra socchiusa_",
+    "paragraphes": [
+     "una stanza più fresca aiuta il corpo _ad addormentarsi_",
+     "nessuna lucina _che lampeggia_"
+    ],
+    "chute": "stanza buia, _sonno profondo_"
+   },
+   "hu": {
+    "titre": "egy _hűvös, sötét_ hálószoba",
+    "intro": "vastag függöny, _résnyire nyitott ablak_",
+    "paragraphes": [
+     "a hűvösebb szoba segít a testednek _álomba merülni_",
+     "semmi _villogó kis fény_"
+    ],
+    "chute": "sötét szoba, _mély alvás_"
+   },
+   "ro": {
+    "titre": "un dormitor _răcoros și întunecat_",
+    "intro": "draperii groase, _geamul întredeschis_",
+    "paragraphes": [
+     "o cameră mai răcoroasă îți ajută corpul _să adoarmă_",
+     "nicio luminiță _care clipește_"
+    ],
+    "chute": "cameră întunecată, _somn adânc_"
+   },
+   "el": {
+    "titre": "ένα _δροσερό, σκοτεινό_ υπνοδωμάτιο",
+    "intro": "χοντρές κουρτίνες, _παράθυρο μισάνοιχτο_",
+    "paragraphes": [
+     "ένα πιο δροσερό δωμάτιο βοηθά το σώμα σου _να βυθιστεί στον ύπνο_",
+     "κανένα λαμπάκι _να αναβοσβήνει_"
+    ],
+    "chute": "σκοτεινό δωμάτιο, _βαθύς ύπνος_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wr-sieste.jpg",
+   "en": {
+    "titre": "naps _under 30 minutes_",
+    "intro": "with an alarm, _always_",
+    "paragraphes": [
+     "a short nap refreshes you without _the groggy feeling_",
+     "early afternoon, _never late_"
+    ],
+    "chute": "short nap, _bright eyes_"
+   },
+   "fr": {
+    "titre": "des siestes _de moins de 30 minutes_",
+    "intro": "avec un réveil, _toujours_",
+    "paragraphes": [
+     "une sieste courte te requinque sans _l'effet vaseux_",
+     "en début d'après-midi, _jamais tard_"
+    ],
+    "chute": "sieste courte, _yeux pétillants_"
+   },
+   "de": {
+    "titre": "nickerchen _unter 30 minuten_",
+    "intro": "mit wecker, _immer_",
+    "paragraphes": [
+     "ein kurzes nickerchen erfrischt dich ohne _das benommene gefühl_",
+     "am frühen nachmittag, _nie spät_"
+    ],
+    "chute": "kurzer schlaf, _wache augen_"
+   },
+   "it": {
+    "titre": "pisolini _sotto i 30 minuti_",
+    "intro": "con la sveglia, _sempre_",
+    "paragraphes": [
+     "un pisolino breve ti ricarica senza _quella sensazione di intontimento_",
+     "primo pomeriggio, _mai tardi_"
+    ],
+    "chute": "pisolino breve, _occhi luminosi_"
+   },
+   "hu": {
+    "titre": "szundi _30 percnél rövidebben_",
+    "intro": "ébresztővel, _mindig_",
+    "paragraphes": [
+     "egy rövid szundi felfrissít _a kábult érzés_ nélkül",
+     "kora délután, _sosem későn_"
+    ],
+    "chute": "rövid szundi, _ragyogó szemek_"
+   },
+   "ro": {
+    "titre": "somnuri _sub 30 de minute_",
+    "intro": "cu alarmă, _mereu_",
+    "paragraphes": [
+     "un pui de somn scurt te înviorează fără _senzația de amețeală_",
+     "la începutul după-amiezii, _niciodată târziu_"
+    ],
+    "chute": "somn scurt, _ochi luminoși_"
+   },
+   "el": {
+    "titre": "υπνάκοι _κάτω από 30 λεπτά_",
+    "intro": "με ξυπνητήρι, _πάντα_",
+    "paragraphes": [
+     "ένας σύντομος υπνάκος σε φρεσκάρει χωρίς _τη ζάλη_",
+     "νωρίς το απόγευμα, _ποτέ αργά_"
+    ],
+    "chute": "μικρός υπνάκος, _λαμπερά μάτια_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-35.jpg",
+   "en": {
+    "titre": "a lunch _that doesn't knock me out_",
+    "intro": "my 3pm crash was _my lunch's fault_",
+    "paragraphes": [
+     "protein, veggies and some carbs keep me _awake all afternoon_",
+     "my tip: i snap it with the Calyra app to see _the calories and macros_ in one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "un déjeuner _qui ne m'assomme pas_",
+    "intro": "mon coup de barre de 15 h, _c'était mon déjeuner_",
+    "paragraphes": [
+     "protéines, légumes et un peu de glucides me gardent _éveillée tout l'après-midi_",
+     "mon tip : je le prends en photo avec l'appli Calyra pour voir _les calories et macros_ d'un coup"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "ein mittagessen, _das mich nicht umhaut_",
+    "intro": "mein tief um 15 uhr _lag am mittagessen_",
+    "paragraphes": [
+     "protein, gemüse und etwas kohlenhydrate halten mich _den ganzen nachmittag wach_",
+     "mein tipp: ich fotografiere es mit der Calyra-App und sehe _kalorien und makros_ auf einen blick"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "un pranzo _che non mi stende_",
+    "intro": "il mio calo delle 15 _era colpa del pranzo_",
+    "paragraphes": [
+     "proteine, verdure e un po' di carboidrati mi tengono _sveglia tutto il pomeriggio_",
+     "il mio tip: lo fotografo con l'app Calyra per vedere _calorie e macro_ in una foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "egy ebéd, _ami nem üt ki_",
+    "intro": "a délután 3-as fáradtságom _az ebéd hibája volt_",
+    "paragraphes": [
+     "fehérje, zöldség és egy kis szénhidrát _egész délután éberen tart_",
+     "a tippem: lefotózom a Calyra alkalmazással, és egy fotóból látom _a kalóriákat és makrókat_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "un prânz _care nu mă doboară_",
+    "intro": "oboseala mea de la 15:00 _era vina prânzului_",
+    "paragraphes": [
+     "proteine, legume și puțini carbohidrați mă țin _trează toată după-amiaza_",
+     "sfatul meu: îl fotografiez cu aplicația Calyra ca să văd _caloriile și macro-urile_ dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "ένα μεσημεριανό _που δεν με ρίχνει_",
+    "intro": "η κούραση των 3 _έφταιγε το φαγητό μου_",
+    "paragraphes": [
+     "πρωτεΐνη, λαχανικά και λίγοι υδατάνθρακες με κρατούν _ξύπνια όλο το απόγευμα_",
+     "το tip μου: το φωτογραφίζω με την εφαρμογή Calyra και βλέπω _θερμίδες και macros_ με μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wr-bougies.jpg",
+   "en": {
+    "titre": "dim lights _after dinner_",
+    "intro": "candles and lamps, _no ceiling light_",
+    "paragraphes": [
+     "bright light in the evening can _hold back melatonin_",
+     "a warm lamp _and a cup of tea_"
+    ],
+    "chute": "soft light, _sleepy brain_"
+   },
+   "fr": {
+    "titre": "lumières tamisées _après le dîner_",
+    "intro": "bougies et lampes, _pas de plafonnier_",
+    "paragraphes": [
+     "une lumière vive le soir peut _freiner la mélatonine_",
+     "une lampe chaude _et une tasse de thé_"
+    ],
+    "chute": "lumière douce, _cerveau qui s'endort_"
+   },
+   "de": {
+    "titre": "gedimmtes licht _nach dem abendessen_",
+    "intro": "kerzen und lampen, _keine deckenlampe_",
+    "paragraphes": [
+     "helles licht am abend kann _das melatonin bremsen_",
+     "eine warme lampe _und eine tasse tee_"
+    ],
+    "chute": "sanftes licht, _müdes gehirn_"
+   },
+   "it": {
+    "titre": "luci soffuse _dopo cena_",
+    "intro": "candele e lampade, _niente luce dal soffitto_",
+    "paragraphes": [
+     "una luce forte la sera può _frenare la melatonina_",
+     "una lampada calda _e una tazza di tè_"
+    ],
+    "chute": "luce morbida, _cervello assonnato_"
+   },
+   "hu": {
+    "titre": "tompa fények _vacsora után_",
+    "intro": "gyertya és lámpa, _semmi mennyezeti fény_",
+    "paragraphes": [
+     "az esti erős fény _visszafoghatja a melatonint_",
+     "egy meleg lámpa _és egy csésze tea_"
+    ],
+    "chute": "lágy fény, _álmos agy_"
+   },
+   "ro": {
+    "titre": "lumini slabe _după cină_",
+    "intro": "lumânări și veioze, _fără lustră_",
+    "paragraphes": [
+     "lumina puternică seara poate _frâna melatonina_",
+     "o veioză caldă _și o cană de ceai_"
+    ],
+    "chute": "lumină blândă, _creier somnoros_"
+   },
+   "el": {
+    "titre": "χαμηλά φώτα _μετά το βραδινό_",
+    "intro": "κεριά και λάμπες, _όχι φως οροφής_",
+    "paragraphes": [
+     "το έντονο φως το βράδυ μπορεί _να φρενάρει τη μελατονίνη_",
+     "μια ζεστή λάμπα _και ένα φλιτζάνι τσάι_"
+    ],
+    "chute": "απαλό φως, _νυσταγμένος εγκέφαλος_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wr-livre.jpg",
+   "en": {
+    "titre": "a _real break_, every day",
+    "intro": "a book, a tea, _something sweet_",
+    "paragraphes": [
+     "10 quiet minutes keep you from _running on empty_",
+     "phone _stays in the bag_"
+    ],
+    "chute": "rest is _a daily thing_"
+   },
+   "fr": {
+    "titre": "une _vraie pause_, chaque jour",
+    "intro": "un livre, un thé, _un petit truc sucré_",
+    "paragraphes": [
+     "10 minutes au calme t'évitent _de tourner à vide_",
+     "le téléphone _reste dans le sac_"
+    ],
+    "chute": "se reposer, _c'est tous les jours_"
+   },
+   "de": {
+    "titre": "eine _echte pause_, jeden tag",
+    "intro": "ein buch, ein tee, _was süßes_",
+    "paragraphes": [
+     "10 ruhige minuten bewahren dich davor, _auf reserve zu laufen_",
+     "das handy _bleibt in der tasche_"
+    ],
+    "chute": "ausruhen ist _jeden tag dran_"
+   },
+   "it": {
+    "titre": "una _pausa vera_, ogni giorno",
+    "intro": "un libro, un tè, _qualcosa di dolce_",
+    "paragraphes": [
+     "10 minuti di calma ti evitano di _andare in riserva_",
+     "il telefono _resta in borsa_"
+    ],
+    "chute": "riposare è _una cosa di ogni giorno_"
+   },
+   "hu": {
+    "titre": "egy _igazi szünet_, minden nap",
+    "intro": "egy könyv, egy tea, _valami édes_",
+    "paragraphes": [
+     "10 nyugodt perc megóv attól, hogy _üresjáratban pörögj_",
+     "a telefon _a táskában marad_"
+    ],
+    "chute": "a pihenés _mindennapi dolog_"
+   },
+   "ro": {
+    "titre": "o _pauză adevărată_, în fiecare zi",
+    "intro": "o carte, un ceai, _ceva dulce_",
+    "paragraphes": [
+     "10 minute liniștite te feresc să _mergi pe rezervă_",
+     "telefonul _rămâne în geantă_"
+    ],
+    "chute": "odihna e _în fiecare zi_"
+   },
+   "el": {
+    "titre": "ένα _αληθινό διάλειμμα_, κάθε μέρα",
+    "intro": "ένα βιβλίο, ένα τσάι, _κάτι γλυκό_",
+    "paragraphes": [
+     "10 ήσυχα λεπτά σε γλιτώνουν από το να _τρέχεις στο ρεζερβουάρ_",
+     "το κινητό _μένει στην τσάντα_"
+    ],
+    "chute": "η ξεκούραση είναι _καθημερινή_"
+   }
+  }
+ ]
+}

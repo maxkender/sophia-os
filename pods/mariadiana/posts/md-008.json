@@ -18,7 +18,8 @@
   "hr": "Slike kao ljubav na prvi pogled",
   "lv": "Gleznas kā mīlestība no pirmā acu skatiena",
   "ro": "Tablouri ca o dragoste la prima vedere",
-  "pt-BR": "Pinturas que parecem se apaixonar"
+  "pt-BR": "Pinturas que parecem se apaixonar",
+  "cs": "Obrazy jako zamilování"
  },
  "legendes": {
   "en": "#arthistory #painting #manet #courbet #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #manet #courbet #muzej",
   "lv": "#mākslasvēsture #glezniecība #manet #courbet #muzejs",
   "ro": "#istoriaartei #pictura #manet #courbet #muzeu",
-  "pt-BR": "#históriadaarte #pintura #manet #courbet #museu"
+  "pt-BR": "#históriadaarte #pintura #manet #courbet #museu",
+  "cs": "#dejinyumeni #malirstvi #manet #courbet #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem se apaixonar"
+   },
+   "cs": {
+    "titre": "Obrazy jako zamilování"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Mezzetin",
     "texte": "canta com toda a alma para uma mulher que nunca vemos. Atrás dele, uma estátua de mulher vira as costas, como se já tivesse dito não. Watteau o pintou poucos anos antes de morrer de tuberculose, aos 36.",
+    "artiste": "Antoine Watteau"
+   },
+   "cs": {
+    "titre": "Mezzetin",
+    "texte": "zpívá z plna srdce ženě, kterou nikdy nevidíme. Za ním se kamenná socha ženy otáčí zády, jako by už řekla ne. Watteau ho namaloval pár let před smrtí na tuberkulózu, ve 36 letech.",
     "artiste": "Antoine Watteau"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Passeio de barco",
     "texte": "foi pintado no verão de 1874 em Argenteuil, onde Manet trabalhava ao lado de Monet. O homem no leme é seu cunhado, Rodolphe Leenhoff. Só notei que o barco é cortado na borda, como uma foto instantânea, graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Édouard Manet"
+   },
+   "cs": {
+    "titre": "Plavba na lodi",
+    "texte": "byla namalována v létě 1874 v Argenteuil, kde Manet pracoval po boku Moneta. Muž u kormidla je jeho švagr Rodolphe Leenhoff. Že je loď na okraji useknutá jako momentka, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Édouard Manet"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Jo, a bela irlandesa",
     "texte": "é Joanna Hiffernan, a modelo irlandesa e companheira de Whistler, amigo de Courbet. Courbet a pintou em Trouville em 1865, olhando-se no espelho enquanto segura os cabelos ruivos. Ele fez quatro versões.",
     "artiste": "Gustave Courbet"
+   },
+   "cs": {
+    "titre": "Jo, krásná Irka",
+    "texte": "je Joanna Hiffernanová, irská modelka a družka Courbetova přítele Whistlera. Courbet ji namaloval v Trouville roku 1865, jak se prohlíží v zrcadle a drží si rudé vlasy. Vytvořil čtyři verze.",
+    "artiste": "Gustave Courbet"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "A carta de amor",
     "texte": "se vira para nós como se a tivéssemos flagrado lendo. O nome na carta, Cuvillier, levou historiadores a pensar que ela pode ser a filha de Boucher, que se casou com um homem desse nome em 1773. Fragonard tinha sido aluno de Boucher.",
+    "artiste": "Jean-Honoré Fragonard"
+   },
+   "cs": {
+    "titre": "Milostný dopis",
+    "texte": "se k nám otáčí, jako bychom ji přistihli při čtení. Jméno na dopise, Cuvillier, vedlo historiky k domněnce, že to může být Boucherova dcera, která se roku 1773 provdala za muže tohoto jména. Fragonard byl Boucherovým žákem.",
     "artiste": "Jean-Honoré Fragonard"
    }
   }

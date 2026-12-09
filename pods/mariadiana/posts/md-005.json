@@ -17,7 +17,8 @@
   "hr": "Slike s najmračnijim pričama",
   "lv": "Gleznas ar vistumšākajiem stāstiem",
   "ro": "Picturi cu cele mai întunecate povești",
-  "pt-BR": "Pinturas com as histórias mais sombrias"
+  "pt-BR": "Pinturas com as histórias mais sombrias",
+  "cs": "Obrazy s nejtemnějšími příběhy"
  },
  "legendes": {
   "en": "#arthistory #painting #caravaggio #delacroix #museum",
@@ -30,7 +31,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #caravaggio #delacroix #muzej",
   "lv": "#mākslasvēsture #glezniecība #caravaggio #delacroix #muzejs",
   "ro": "#istoriaartei #pictura #caravaggio #delacroix #muzeu",
-  "pt-BR": "#históriadaarte #pintura #caravaggio #delacroix #museu"
+  "pt-BR": "#históriadaarte #pintura #caravaggio #delacroix #museu",
+  "cs": "#dejinyumeni #malirstvi #caravaggio #delacroix #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -107,6 +109,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas com as histórias mais sombrias"
+   },
+   "cs": {
+    "titre": "Obrazy s nejtemnějšími příběhy"
    }
   },
   {
@@ -165,6 +170,11 @@
    "pt-BR": {
     "titre": "A negação de São Pedro",
     "texte": "é uma das últimas pinturas que Caravaggio fez antes de morrer, em 1610, ainda fugindo por ter matado um homem em Roma. Um soldado e uma criada apontam para Pedro, que jura nunca ter conhecido Jesus. Só os rostos escapam da escuridão.",
+    "artiste": "Caravaggio"
+   },
+   "cs": {
+    "titre": "Petrovo zapření",
+    "texte": "je jedním z posledních obrazů, které Caravaggio namaloval před smrtí roku 1610, stále na útěku za zabití muže v Římě. Voják a služka ukazují na Petra, který přísahá, že Ježíše nikdy neznal. Jen jejich tváře unikají tmě.",
     "artiste": "Caravaggio"
    }
   },
@@ -225,6 +235,11 @@
     "titre": "A Madalena penitente",
     "texte": "é Maria Madalena na noite em que abandona sua antiga vida. As joias estão sobre a mesa e a mão repousa sobre uma caveira. Só notei a vela queimando uma segunda vez no espelho graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Georges de La Tour"
+   },
+   "cs": {
+    "titre": "Kajícná Magdalena",
+    "texte": "je Marie Magdalena v noci, kdy se vzdává svého starého života. Její šperky leží na stole a ruka spočívá na lebce. Svíčku, která hoří podruhé v zrcadle, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Georges de La Tour"
    }
   },
   {
@@ -284,6 +299,11 @@
     "titre": "Salomé",
     "texte": "fez de Henri Regnault a estrela do Salão de 1870. Ela sorri, com uma faca e uma bandeja vazia no colo, esperando a cabeça de João Batista. Menos de um ano depois, Regnault morreu na guerra, aos 27.",
     "artiste": "Henri Regnault"
+   },
+   "cs": {
+    "titre": "Salome",
+    "texte": "udělala z Henriho Regnaulta hvězdu Salonu 1870. Usmívá se, na klíně nůž a prázdný talíř, a čeká na hlavu Jana Křtitele. Necelý rok poté byl Regnault zabit ve válce, ve 27 letech.",
+    "artiste": "Henri Regnault"
    }
   },
   {
@@ -342,6 +362,11 @@
    "pt-BR": {
     "titre": "Cristo dormindo durante a tempestade",
     "texte": "mostra os apóstolos lutando contra as ondas enquanto Jesus dorme no meio do barco. Delacroix pintou essa tempestade várias vezes nos seus últimos anos. Só uma figura a bordo está calma.",
+    "artiste": "Eugène Delacroix"
+   },
+   "cs": {
+    "titre": "Kristus spící za bouře",
+    "texte": "ukazuje apoštoly, jak bojují s vlnami, zatímco Ježíš spí uprostřed lodi. Delacroix tuto bouři maloval znovu a znovu v posledních letech. Jen jedna postava na palubě je klidná.",
     "artiste": "Eugène Delacroix"
    }
   }

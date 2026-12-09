@@ -1,0 +1,740 @@
+{
+ "id": "my-021",
+ "format": "programme",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7706951681539378464",
+  "vues": 548900,
+  "publie_le": "2026-11-11",
+  "accroche": "Tes fessiers ne grossiront pas tant que tu n’auras pas compris ça :"
+ },
+ "titre": {
+  "fr": "Tes fessiers ne grossiront PAS tant que tu ne les entraîneras qu’une fois par semaine",
+  "en": "Your glutes WON’T grow as long as you only train them once a week",
+  "sr": "Gluteusi ti NEĆE rasti dok god ih treniraš samo jednom nedeljno",
+  "hu": "A feneked NEM fog nőni, amíg csak heti egyszer edzed",
+  "it": "I tuoi glutei NON cresceranno finché li allenerai solo una volta a settimana",
+  "ro": "Fesierii tăi NU vor crește cât timp îi antrenezi doar o dată pe săptămână",
+  "de": "Dein Po wird NICHT wachsen, solange du ihn nur einmal pro Woche trainierst"
+ },
+ "legendes": {
+  "fr": "lundi et jeudi, et c’est réglé 🍑 #seancefessier #fessiers #gymgirls",
+  "en": "monday and thursday, done 🍑 #gluteworkout #glutes #gymgirls",
+  "sr": "ponedeljak i četvrtak, i gotovo 🍑 #gluteusi #trening #gymgirls",
+  "hu": "hétfő és csütörtök, és kész 🍑 #fenekedzes #edzes #gymgirls",
+  "it": "lunedì e giovedì, e via 🍑 #allenamentoglutei #glutei #gymgirls",
+  "ro": "luni și joi, și gata 🍑 #antrenamentfesieri #fesieri #gymgirls",
+  "de": "Montag und Donnerstag, fertig 🍑 #potraining #glutes #gymgirls"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7659851141907368735"
+ },
+ "notes": "Full test (09/12, boîte vide) dans sa famille la plus prouvée, le programme fessiers (son tube, 548,9 k vues, 11/11), sur un angle neuf : la fréquence (« tant que tu ne les entraîneras qu’une fois par semaine »). Fait : travailler un muscle 2 fois par semaine fait mieux grossir qu’une seule (méta-analyse Schoenfeld et al., 2016). Les 3 fessiers, puis séance A (lourd) et séance B (plus léger), slide Calyra au milieu (03), cta en confession, phrase neuve (pods/CALYRA.md). Rendus 3D de la banque ; couverture neuve (Seedream). Son : original sound (142,9 k vues chez elle), pas celui de Miss Grand (déjà 6 fois sur nos 20 dernières). 7 langues traduites à la main.",
+ "images": {
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/exercices/anatomie-3-fessiers.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Three side-by-side 3D anatomical renders of a female pelvis and upper thighs seen from behind, on a pure white background, same grey skin and muscle model in each: in the left one only the gluteus maximus is highlighted in red, in the middle one only the gluteus medius (upper side of the hip) is highlighted in red, in the right one only the small deep gluteus minimus is highlighted in red. Clean medical exercise-guide illustration, soft lighting, evenly spaced, no text, no labels, no watermark."
+  },
+  "images/exercices/hip-thrust.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a barbell hip thrust, upper back resting on a flat bench, barbell across the hips, side view. The gluteus maximus muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/souleve-de-terre-roumain.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a Romanian deadlift with a barbell, hips pushed back, slight knee bend, flat back, side view. The glutes and hamstrings are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/squat-bulgare.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a dumbbell Bulgarian split squat, rear foot on a bench, front knee bent, side view. The quadriceps and glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.",
+   "id": "9cd11ce3-4548-4ca8-ad69-21027b6169b3"
+  },
+  "images/exercices/machine-abducteurs.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition seated on a hip abduction gym machine, pushing the pads outward with the knees, front view. The upper side of the glutes (gluteus medius) is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/pont-fessier-unilateral.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a single-leg glute bridge on a mat, lying on her back, one foot on the floor, the other leg extended straight, hips lifted, side view. The glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/fentes-arriere.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition performing a reverse lunge holding two dumbbells, back knee close to the floor, side view. The glutes of the front leg are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/abduction-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a standing cable hip abduction, ankle strap attached to a low cable pulley, raising the leg out to the side, front view. The side of the glutes is highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/exercices/kickback-poulie.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition doing a cable glute kickback, ankle strap on a low pulley, leaning slightly forward holding the machine, kicking one leg straight back, side view. The glutes are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin."
+  },
+  "images/photos/couverture-fessiers-l.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic phone photo, mirror selfie in a bright gym with a plain white wall and plain light wooden floor, morning daylight, lots of plain empty wall space above her head, a young woman with a long chestnut braid seen from behind at a three-quarter angle showing her glutes, head turned toward the mirror so only the back of her hair shows, wearing a plain solid terracotta sports bra and matching seamless plain leggings with no patch, no tag and no emblem, the back of her phone completely plain with no logo: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.",
+   "retouche": "haut de la photo assombri en dégradé pour que le texte blanc se lise (09/12)"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-fessiers-l.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Tes fessiers ne grossiront PAS tant que tu ne les entraîneras qu’une fois par semaine :"
+   },
+   "en": {
+    "texte": "Your glutes WON’T grow as long as you only train them once a week:"
+   },
+   "sr": {
+    "texte": "Gluteusi ti NEĆE rasti dok god ih treniraš samo jednom nedeljno:"
+   },
+   "hu": {
+    "texte": "A feneked NEM fog nőni, amíg csak heti egyszer edzed:"
+   },
+   "it": {
+    "texte": "I tuoi glutei NON cresceranno finché li allenerai solo una volta a settimana:"
+   },
+   "ro": {
+    "texte": "Fesierii tăi NU vor crește cât timp îi antrenezi doar o dată pe săptămână:"
+   },
+   "de": {
+    "texte": "Dein Po wird NICHT wachsen, solange du ihn nur einmal pro Woche trainierst:"
+   }
+  },
+  {
+   "type": "muscles",
+   "numero": "01",
+   "image": "images/exercices/anatomie-3-fessiers.jpg",
+   "fr": {
+    "titre": [
+     "2 séances,",
+     "3 muscles"
+    ],
+    "sous_titre": "chacun, deux fois par semaine",
+    "muscles": [
+     {
+      "nom": "grand fessier",
+      "role": "la masse, le galbe"
+     },
+     {
+      "nom": "moyen fessier",
+      "role": "le haut, l’arrondi sur les côtés"
+     },
+     {
+      "nom": "petit fessier",
+      "role": "la stabilité de la hanche"
+     }
+    ],
+    "pied": "48 h entre deux séances : c’est au repos que le muscle se construit"
+   },
+   "en": {
+    "titre": [
+     "2 sessions,",
+     "3 muscles"
+    ],
+    "sous_titre": "each one, twice a week",
+    "muscles": [
+     {
+      "nom": "glute max",
+      "role": "volume, the shape"
+     },
+     {
+      "nom": "glute med",
+      "role": "the top, the curve on the sides"
+     },
+     {
+      "nom": "glute min",
+      "role": "hip stability"
+     }
+    ],
+    "pied": "48 h between sessions: muscle is built while you rest"
+   },
+   "sr": {
+    "titre": [
+     "2 treninga,",
+     "3 mišića"
+    ],
+    "sous_titre": "svaki, dva puta nedeljno",
+    "muscles": [
+     {
+      "nom": "veliki gluteus",
+      "role": "masa, oblik"
+     },
+     {
+      "nom": "srednji gluteus",
+      "role": "gornji deo, oblina sa strane"
+     },
+     {
+      "nom": "mali gluteus",
+      "role": "stabilnost kuka"
+     }
+    ],
+    "pied": "48 h između treninga: mišić se gradi dok se odmaraš"
+   },
+   "hu": {
+    "titre": [
+     "2 edzés,",
+     "3 izom"
+    ],
+    "sous_titre": "mindegyik heti kétszer",
+    "muscles": [
+     {
+      "nom": "nagy farizom",
+      "role": "a tömeg, a forma"
+     },
+     {
+      "nom": "középső farizom",
+      "role": "a felső rész, az oldalsó ív"
+     },
+     {
+      "nom": "kis farizom",
+      "role": "a csípő stabilitása"
+     }
+    ],
+    "pied": "48 óra két edzés között: az izom pihenés közben épül"
+   },
+   "it": {
+    "titre": [
+     "2 allenamenti,",
+     "3 muscoli"
+    ],
+    "sous_titre": "ognuno, due volte a settimana",
+    "muscles": [
+     {
+      "nom": "grande gluteo",
+      "role": "il volume, la forma"
+     },
+     {
+      "nom": "medio gluteo",
+      "role": "la parte alta, la curva sui lati"
+     },
+     {
+      "nom": "piccolo gluteo",
+      "role": "la stabilità dell’anca"
+     }
+    ],
+    "pied": "48 ore tra un allenamento e l’altro: il muscolo si costruisce a riposo"
+   },
+   "ro": {
+    "titre": [
+     "2 antrenamente,",
+     "3 mușchi"
+    ],
+    "sous_titre": "fiecare, de două ori pe săptămână",
+    "muscles": [
+     {
+      "nom": "fesierul mare",
+      "role": "volumul, forma"
+     },
+     {
+      "nom": "fesierul mijlociu",
+      "role": "partea de sus, rotunjimea laterală"
+     },
+     {
+      "nom": "fesierul mic",
+      "role": "stabilitatea șoldului"
+     }
+    ],
+    "pied": "48 de ore între antrenamente: mușchiul se construiește în repaus"
+   },
+   "de": {
+    "titre": [
+     "2 Trainings,",
+     "3 Muskeln"
+    ],
+    "sous_titre": "jeder zweimal pro Woche",
+    "muscles": [
+     {
+      "nom": "großer Gesäßmuskel",
+      "role": "Masse, Form"
+     },
+     {
+      "nom": "mittlerer Gesäßmuskel",
+      "role": "oben, die Rundung an den Seiten"
+     },
+     {
+      "nom": "kleiner Gesäßmuskel",
+      "role": "Stabilität der Hüfte"
+     }
+    ],
+    "pied": "48 Std. zwischen den Trainings: der Muskel wächst in der Pause"
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "02",
+   "cartes": [
+    {
+     "image": "images/exercices/hip-thrust.jpg"
+    },
+    {
+     "image": "images/exercices/souleve-de-terre-roumain.jpg"
+    },
+    {
+     "image": "images/exercices/squat-bulgare.jpg"
+    },
+    {
+     "image": "images/exercices/machine-abducteurs.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "séance A",
+    "sous_titre": "lundi · lourd",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "le roi des fessiers · 4×8-10"
+     },
+     {
+      "nom": "Soulevé de terre roumain",
+      "detail": "étirement · 4×10"
+     },
+     {
+      "nom": "Squat bulgare",
+      "detail": "haltères · 3×10 par jambe"
+     },
+     {
+      "nom": "Machine abducteurs",
+      "detail": "buste penché en avant · 3×15"
+     }
+    ],
+    "pied": "**les 4**, puis 48 h de repos"
+   },
+   "en": {
+    "titre": "session A",
+    "sous_titre": "monday · heavy",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "the king of glute moves · 4×8-10"
+     },
+     {
+      "nom": "Romanian deadlift",
+      "detail": "stretch · 4×10"
+     },
+     {
+      "nom": "Bulgarian split squat",
+      "detail": "dumbbells · 3×10 per leg"
+     },
+     {
+      "nom": "Abductor machine",
+      "detail": "torso leaning forward · 3×15"
+     }
+    ],
+    "pied": "**all 4**, then 48 h of rest"
+   },
+   "sr": {
+    "titre": "trening A",
+    "sous_titre": "ponedeljak · teško",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "kralj vežbi za gluteus · 4×8-10"
+     },
+     {
+      "nom": "Rumunsko mrtvo dizanje",
+      "detail": "istezanje · 4×10"
+     },
+     {
+      "nom": "Bugarski čučanj",
+      "detail": "bučice · 3×10 po nozi"
+     },
+     {
+      "nom": "Mašina za abduktore",
+      "detail": "trup nagnut napred · 3×15"
+     }
+    ],
+    "pied": "**sve 4**, pa 48 h odmora"
+   },
+   "hu": {
+    "titre": "A edzés",
+    "sous_titre": "hétfő · nehéz",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "a fenékgyakorlatok királya · 4×8-10"
+     },
+     {
+      "nom": "Román felhúzás",
+      "detail": "nyújtás · 4×10"
+     },
+     {
+      "nom": "Bolgár guggolás",
+      "detail": "kézisúlyzók · 3×10 lábanként"
+     },
+     {
+      "nom": "Combtávolító gép",
+      "detail": "törzs előredöntve · 3×15"
+     }
+    ],
+    "pied": "**mind a 4**, utána 48 óra pihenő"
+   },
+   "it": {
+    "titre": "allenamento A",
+    "sous_titre": "lunedì · pesante",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "il re dei glutei · 4×8-10"
+     },
+     {
+      "nom": "Stacco rumeno",
+      "detail": "allungamento · 4×10"
+     },
+     {
+      "nom": "Squat bulgaro",
+      "detail": "manubri · 3×10 per gamba"
+     },
+     {
+      "nom": "Macchina abduttori",
+      "detail": "busto inclinato in avanti · 3×15"
+     }
+    ],
+    "pied": "**tutti e 4**, poi 48 ore di riposo"
+   },
+   "ro": {
+    "titre": "antrenamentul A",
+    "sous_titre": "luni · greu",
+    "cartes": [
+     {
+      "nom": "Hip thrust",
+      "detail": "regele fesierilor · 4×8-10"
+     },
+     {
+      "nom": "Îndreptări românești",
+      "detail": "întindere · 4×10"
+     },
+     {
+      "nom": "Genuflexiuni bulgărești",
+      "detail": "gantere · 3×10 pe picior"
+     },
+     {
+      "nom": "Aparat abductori",
+      "detail": "bustul aplecat în față · 3×15"
+     }
+    ],
+    "pied": "**toate 4**, apoi 48 de ore de pauză"
+   },
+   "de": {
+    "titre": "Training A",
+    "sous_titre": "Montag · schwer",
+    "cartes": [
+     {
+      "nom": "Hip Thrust",
+      "detail": "der König der Po-Übungen · 4×8-10"
+     },
+     {
+      "nom": "Rumänisches Kreuzheben",
+      "detail": "Dehnung · 4×10"
+     },
+     {
+      "nom": "Bulgarian Split Squat",
+      "detail": "Kurzhanteln · 3×10 pro Bein"
+     },
+     {
+      "nom": "Abduktorenmaschine",
+      "detail": "Oberkörper nach vorn geneigt · 3×15"
+     }
+    ],
+    "pied": "**alle 4**, dann 48 Std. Pause"
+   }
+  },
+  {
+   "type": "calyra",
+   "numero": "03",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Deux séances par semaine, c’est la moitié du travail. L’autre moitié est dans l’assiette : assez de protéines pour que le muscle se répare entre les deux. Je prends mes repas en photo sur **l’appli Calyra** pour voir où j’en suis, sans rien peser.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "Two sessions a week is half the work. The other half is on your plate: enough protein for the muscle to repair in between. I snap my meals in **the Calyra app** to see where I’m at, without weighing anything.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Dva treninga nedeljno su pola posla. Druga polovina je u tanjiru: dovoljno proteina da se mišić oporavi između. Slikam obroke u **aplikaciji Calyra** da vidim gde sam, bez merenja.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "Heti két edzés a munka fele. A másik fele a tányéron van: elég fehérje, hogy az izom a két edzés között regenerálódjon. Lefotózom az étkezéseimet a **Calyra alkalmazásban**, hogy lássam, hol tartok, mérlegelés nélkül.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Due allenamenti a settimana sono metà del lavoro. L’altra metà è nel piatto: abbastanza proteine perché il muscolo si ripari nel mezzo. Fotografo i miei pasti nell’**app Calyra** per vedere a che punto sono, senza pesare niente.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "Două antrenamente pe săptămână sunt jumătate din treabă. Cealaltă jumătate e în farfurie: destule proteine ca mușchiul să se refacă între ele. Îmi fotografiez mesele în **aplicația Calyra** ca să văd unde sunt, fără să cântăresc nimic.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Zwei Trainings pro Woche sind die halbe Arbeit. Die andere Hälfte liegt auf dem Teller: genug Protein, damit sich der Muskel dazwischen erholt. Ich fotografiere meine Mahlzeiten in der **Calyra-App**, um zu sehen, wo ich stehe, ohne etwas abzuwiegen.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "grille",
+   "numero": "04",
+   "cartes": [
+    {
+     "image": "images/exercices/pont-fessier-unilateral.jpg"
+    },
+    {
+     "image": "images/exercices/fentes-arriere.jpg"
+    },
+    {
+     "image": "images/exercices/abduction-poulie.jpg"
+    },
+    {
+     "image": "images/exercices/kickback-poulie.jpg"
+    }
+   ],
+   "fr": {
+    "titre": "séance B",
+    "sous_titre": "jeudi · plus léger",
+    "cartes": [
+     {
+      "nom": "Pont fessier unilatéral",
+      "detail": "poids du corps · 3×12"
+     },
+     {
+      "nom": "Fentes arrière",
+      "detail": "haltères · 3×10 par jambe"
+     },
+     {
+      "nom": "Abduction à la poulie",
+      "detail": "une jambe à la fois · 3×12"
+     },
+     {
+      "nom": "Kickback à la poulie",
+      "detail": "en diagonale · 3×12"
+     }
+    ],
+    "pied": "**2 séances** par semaine, chaque semaine"
+   },
+   "en": {
+    "titre": "session B",
+    "sous_titre": "thursday · lighter",
+    "cartes": [
+     {
+      "nom": "Single-leg glute bridge",
+      "detail": "bodyweight · 3×12"
+     },
+     {
+      "nom": "Reverse lunges",
+      "detail": "dumbbells · 3×10 per leg"
+     },
+     {
+      "nom": "Cable hip abduction",
+      "detail": "one leg at a time · 3×12"
+     },
+     {
+      "nom": "Cable kickback",
+      "detail": "on a diagonal · 3×12"
+     }
+    ],
+    "pied": "**2 sessions** a week, every week"
+   },
+   "sr": {
+    "titre": "trening B",
+    "sous_titre": "četvrtak · lakše",
+    "cartes": [
+     {
+      "nom": "Most na jednoj nozi",
+      "detail": "sopstvena težina · 3×12"
+     },
+     {
+      "nom": "Iskoraci unazad",
+      "detail": "bučice · 3×10 po nozi"
+     },
+     {
+      "nom": "Abdukcija na sajli",
+      "detail": "noga po noga · 3×12"
+     },
+     {
+      "nom": "Kickback na sajli",
+      "detail": "dijagonalno · 3×12"
+     }
+    ],
+    "pied": "**2 treninga** nedeljno, svake nedelje"
+   },
+   "hu": {
+    "titre": "B edzés",
+    "sous_titre": "csütörtök · könnyebb",
+    "cartes": [
+     {
+      "nom": "Egylábas csípőemelés",
+      "detail": "saját testsúly · 3×12"
+     },
+     {
+      "nom": "Hátra kitörés",
+      "detail": "kézisúlyzók · 3×10 lábanként"
+     },
+     {
+      "nom": "Csiga-combtávolítás",
+      "detail": "egyszerre egy láb · 3×12"
+     },
+     {
+      "nom": "Kickback csigán",
+      "detail": "átlósan · 3×12"
+     }
+    ],
+    "pied": "**heti 2 edzés**, minden héten"
+   },
+   "it": {
+    "titre": "allenamento B",
+    "sous_titre": "giovedì · più leggero",
+    "cartes": [
+     {
+      "nom": "Ponte glutei su una gamba",
+      "detail": "corpo libero · 3×12"
+     },
+     {
+      "nom": "Affondi indietro",
+      "detail": "manubri · 3×10 per gamba"
+     },
+     {
+      "nom": "Abduzione al cavo",
+      "detail": "una gamba alla volta · 3×12"
+     },
+     {
+      "nom": "Kickback al cavo",
+      "detail": "in diagonale · 3×12"
+     }
+    ],
+    "pied": "**2 allenamenti** a settimana, ogni settimana"
+   },
+   "ro": {
+    "titre": "antrenamentul B",
+    "sous_titre": "joi · mai ușor",
+    "cartes": [
+     {
+      "nom": "Pod fesier pe un picior",
+      "detail": "greutatea corpului · 3×12"
+     },
+     {
+      "nom": "Fandări înapoi",
+      "detail": "gantere · 3×10 pe picior"
+     },
+     {
+      "nom": "Abducție la scripete",
+      "detail": "un picior pe rând · 3×12"
+     },
+     {
+      "nom": "Kickback la scripete",
+      "detail": "pe diagonală · 3×12"
+     }
+    ],
+    "pied": "**2 antrenamente** pe săptămână, în fiecare săptămână"
+   },
+   "de": {
+    "titre": "Training B",
+    "sous_titre": "Donnerstag · leichter",
+    "cartes": [
+     {
+      "nom": "Einbeinige Glute Bridge",
+      "detail": "Körpergewicht · 3×12"
+     },
+     {
+      "nom": "Ausfallschritte rückwärts",
+      "detail": "Kurzhanteln · 3×10 pro Bein"
+     },
+     {
+      "nom": "Abduktion am Kabelzug",
+      "detail": "ein Bein nach dem anderen · 3×12"
+     },
+     {
+      "nom": "Kickback am Kabelzug",
+      "detail": "diagonal · 3×12"
+     }
+    ],
+    "pied": "**2 Trainings** pro Woche, jede Woche"
+   }
+  }
+ ]
+}

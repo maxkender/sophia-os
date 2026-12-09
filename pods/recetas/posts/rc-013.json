@@ -1,0 +1,969 @@
+{
+ "id": "rc-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+  "vues": 2000000,
+  "publie_le": "2026-09-20",
+  "accroche": "“Quiero comer sano pero no sé qué comer”"
+ },
+ "titre": {
+  "es": "quiero comer sano pero no sé qué comer",
+  "en": "i want to eat healthy but i don't know what to eat",
+  "hu": "egészségesen akarok enni, de nem tudom, mit egyek",
+  "sr": "želim da jedem zdravo, ali ne znam šta da jedem",
+  "it": "voglio mangiare sano ma non so cosa mangiare",
+  "ro": "vreau să mănânc sănătos, dar nu știu ce să mănânc",
+  "pt-BR": "quero comer saudável mas não sei o que comer"
+ },
+ "legendes": {
+  "es": "ideas fáciles para desayuno, almuerzo, snacks y cena 🥗✨\n\n#recetassanas #alimentacionsaludable #comersano #ideasdecomida #desayunosaludable",
+  "en": "easy ideas for breakfast, lunch, snacks and dinner 🥗✨\n\n#healthyrecipes #healthyeating #mealideas #breakfastideas #eatclean",
+  "hu": "egyszerű ötletek reggelire, ebédre, nasira és vacsorára 🥗✨\n\n#egeszseges #receptek #egeszsegeseletmod #reggeli #vacsoraotletek",
+  "sr": "jednostavne ideje za doručak, ručak, užinu i večeru 🥗✨\n\n#zdravahrana #recepti #zdravaishrana #dorucak #idejezavecere",
+  "it": "idee facili per colazione, pranzo, spuntini e cena 🥗✨\n\n#ricettesane #mangiaresano #alimentazionesana #colazionesana #ideecena",
+  "ro": "idei simple pentru mic dejun, prânz, gustări și cină 🥗✨\n\n#retete #mancaresanatoasa #retetesanatoase #micdejun #ideidecina",
+  "pt-BR": "ideias fáceis para café da manhã, almoço, lanches e jantar 🥗✨\n\n#receitas #comidasaudavel #alimentacaosaudavel #cafedamanha #ideiasdejantar"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7684412596436503304"
+ },
+ "notes": "Remake de son post le plus vu (@recetassaludables_3, 2 M vues, 20/09/2026, 5 slides : la couverture « Quiero comer sano pero no sé qué comer », puis Desayuno, Almuerzo, Snacks et Cena en grilles de six repas), SANS IA : ses photos au pixel près, ses 29 textes (TikTok blanc cerné de noir) effacés par la retouche « lettres », chaque photo du collage refaite d'elle-même (coupes), et réécrits dans les 7 langues. Plats mal nommés corrigés : « Arroz, verduras y salmón » (du quinoa et du tofu) devient « Quinoa, verduras y tofu », « Arroz, salmón y tomate » (un poisson fumé) « Arroz, pescado y tomate », « Plátano y nueces » (des amandes) « Plátano y almendras », « Fresa, arándanos » (avec des quesadillas) « Quesadilla, fresa, arándanos », « Bolw » corrigé. Sa légende vend son offre (« escríbenos al DM ») : pas reprise. Aucune marque, aucune personne sur la slide de l'appli. Slide Calyra AJOUTÉE à la fin, en 9:16 dans son style TikTok (une assiette de la banque, la vraie capture, libellés traduits).",
+ "images": {
+  "images/source/7687732549828791570/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+   "slide": 1
+  },
+  "images/source/7687732549828791570/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+   "slide": 2
+  },
+  "images/source/7687732549828791570/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+   "slide": 3
+  },
+  "images/source/7687732549828791570/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+   "slide": 4
+  },
+  "images/source/7687732549828791570/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7687732549828791570",
+   "slide": 5
+  },
+  "images/banque/pollo-ensalada-pasta.jpg": {
+   "source": "banque",
+   "banque": "8123ae59-b226-42dd-8902-069c6be5fb6d"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7687732549828791570/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      144,
+      808,
+      792,
+      84
+     ],
+     "taille": 50
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      256,
+      892,
+      568,
+      80
+     ],
+     "taille": 50
+    }
+   ],
+   "es": {
+    "t1": "“Quiero comer sano pero",
+    "t2": "no sé qué comer”"
+   },
+   "en": {
+    "t1": "“I want to eat healthy but",
+    "t2": "I don't know what to eat”"
+   },
+   "hu": {
+    "t1": "„Egészségesen akarok enni,",
+    "t2": "de nem tudom, mit egyek”"
+   },
+   "sr": {
+    "t1": "„Želim da jedem zdravo,",
+    "t2": "ali ne znam šta da jedem”"
+   },
+   "it": {
+    "t1": "“Voglio mangiare sano ma",
+    "t2": "non so cosa mangiare”"
+   },
+   "ro": {
+    "t1": "„Vreau să mănânc sănătos,",
+    "t2": "dar nu știu ce să mănânc”"
+   },
+   "pt-BR": {
+    "t1": "“Quero comer saudável mas",
+    "t2": "não sei o que comer”"
+   }
+  },
+  {
+   "image": "images/source/7687732549828791570/2.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "etiquette",
+     "box": [
+      344,
+      912,
+      376,
+      100
+     ],
+     "taille": 64
+    },
+    {
+     "id": "a",
+     "type": "etiquette",
+     "box": [
+      96,
+      572,
+      328,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "b",
+     "type": "etiquette",
+     "box": [
+      640,
+      564,
+      368,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "d1",
+     "type": "etiquette",
+     "box": [
+      176,
+      1180,
+      232,
+      46
+     ],
+     "taille": 30
+    },
+    {
+     "id": "d2",
+     "type": "etiquette",
+     "box": [
+      184,
+      1226,
+      216,
+      48
+     ],
+     "taille": 30
+    },
+    {
+     "id": "e",
+     "type": "etiquette",
+     "box": [
+      656,
+      1220,
+      384,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "f",
+     "type": "etiquette",
+     "box": [
+      134,
+      1852,
+      272,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "g",
+     "type": "etiquette",
+     "box": [
+      648,
+      1836,
+      344,
+      64
+     ],
+     "taille": 40
+    }
+   ],
+   "es": {
+    "c": "Desayuno",
+    "a": "Huevo con aguacate",
+    "b": "Wafles, huevo y papaya",
+    "d1": "Huevo, tocino,",
+    "d2": "pan integral",
+    "e": "Huevo, aguacate y fresa",
+    "f": "Quesadilla, fresa, arándanos",
+    "g": "Bowl de frutas"
+   },
+   "en": {
+    "c": "Breakfast",
+    "a": "Eggs with avocado",
+    "b": "Waffles, eggs and papaya",
+    "d1": "Eggs, bacon,",
+    "d2": "wholegrain toast",
+    "e": "Egg, avocado and strawberries",
+    "f": "Quesadilla, berries",
+    "g": "Fruit bowl"
+   },
+   "hu": {
+    "c": "Reggeli",
+    "a": "Tojás avokádóval",
+    "b": "Gofri, tojás és papaja",
+    "d1": "Tojás, bacon,",
+    "d2": "teljes kiőrlésű kenyér",
+    "e": "Tojás, avokádó és eper",
+    "f": "Quesadilla, eper, áfonya",
+    "g": "Gyümölcstál"
+   },
+   "sr": {
+    "c": "Doručak",
+    "a": "Jaja sa avokadom",
+    "b": "Vafli, jaja i papaja",
+    "d1": "Jaja, slanina,",
+    "d2": "integralni hleb",
+    "e": "Jaje, avokado i jagode",
+    "f": "Kesadilja, jagode, borovnice",
+    "g": "Činija voća"
+   },
+   "it": {
+    "c": "Colazione",
+    "a": "Uova con avocado",
+    "b": "Waffle, uova e papaya",
+    "d1": "Uova, bacon,",
+    "d2": "pane integrale",
+    "e": "Uovo, avocado e fragole",
+    "f": "Quesadilla, fragole, mirtilli",
+    "g": "Bowl di frutta"
+   },
+   "ro": {
+    "c": "Mic dejun",
+    "a": "Ouă cu avocado",
+    "b": "Vafe, ouă și papaya",
+    "d1": "Ouă, bacon,",
+    "d2": "pâine integrală",
+    "e": "Ou, avocado și căpșuni",
+    "f": "Quesadilla, căpșuni, afine",
+    "g": "Bol cu fructe"
+   },
+   "pt-BR": {
+    "c": "Café da manhã",
+    "a": "Ovo com abacate",
+    "b": "Waffles, ovo e mamão",
+    "d1": "Ovo, bacon,",
+    "d2": "pão integral",
+    "e": "Ovo, abacate e morango",
+    "f": "Quesadilla, morango, mirtilo",
+    "g": "Bowl de frutas"
+   }
+  },
+  {
+   "image": "images/source/7687732549828791570/3.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "etiquette",
+     "box": [
+      344,
+      916,
+      376,
+      80
+     ],
+     "taille": 60
+    },
+    {
+     "id": "a",
+     "type": "etiquette",
+     "box": [
+      64,
+      572,
+      384,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "b1",
+     "type": "etiquette",
+     "box": [
+      712,
+      546,
+      272,
+      44
+     ],
+     "taille": 30
+    },
+    {
+     "id": "b2",
+     "type": "etiquette",
+     "box": [
+      712,
+      590,
+      272,
+      44
+     ],
+     "taille": 30
+    },
+    {
+     "id": "d",
+     "type": "etiquette",
+     "box": [
+      64,
+      1220,
+      376,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "e",
+     "type": "etiquette",
+     "box": [
+      656,
+      1204,
+      368,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "f",
+     "type": "etiquette",
+     "box": [
+      64,
+      1836,
+      416,
+      64
+     ],
+     "taille": 34
+    },
+    {
+     "id": "g",
+     "type": "etiquette",
+     "box": [
+      624,
+      1836,
+      424,
+      64
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "c": "Almuerzo",
+    "a": "Quinoa, verduras y tofu",
+    "b1": "Pechuga, arroz y",
+    "b2": "ensalada",
+    "d": "Arroz, aguacate, salmón",
+    "e": "Huevo, pasta, aguacate",
+    "f": "Arroz, pescado y tomate",
+    "g": "Pasta, ensalada y huevo"
+   },
+   "en": {
+    "c": "Lunch",
+    "a": "Quinoa, veggies and tofu",
+    "b1": "Chicken breast, rice",
+    "b2": "and greens",
+    "d": "Rice, avocado, salmon",
+    "e": "Eggs, pasta, avocado",
+    "f": "Rice, fish and tomato",
+    "g": "Pasta, salad and egg"
+   },
+   "hu": {
+    "c": "Ebéd",
+    "a": "Quinoa, zöldség és tofu",
+    "b1": "Csirkemell, rizs",
+    "b2": "és zöldség",
+    "d": "Rizs, avokádó, lazac",
+    "e": "Tojás, tészta, avokádó",
+    "f": "Rizs, hal és paradicsom",
+    "g": "Tészta, saláta és tojás"
+   },
+   "sr": {
+    "c": "Ručak",
+    "a": "Kinoa, povrće i tofu",
+    "b1": "Pileće belo, pirinač",
+    "b2": "i povrće",
+    "d": "Pirinač, avokado, losos",
+    "e": "Jaja, testenina, avokado",
+    "f": "Pirinač, riba i paradajz",
+    "g": "Testenina, salata i jaje"
+   },
+   "it": {
+    "c": "Pranzo",
+    "a": "Quinoa, verdure e tofu",
+    "b1": "Petto di pollo, riso",
+    "b2": "e verdure",
+    "d": "Riso, avocado, salmone",
+    "e": "Uova, pasta, avocado",
+    "f": "Riso, pesce e pomodoro",
+    "g": "Pasta, insalata e uovo"
+   },
+   "ro": {
+    "c": "Prânz",
+    "a": "Quinoa, legume și tofu",
+    "b1": "Piept de pui, orez",
+    "b2": "și legume",
+    "d": "Orez, avocado, somon",
+    "e": "Ouă, paste, avocado",
+    "f": "Orez, pește și roșii",
+    "g": "Paste, salată și ou"
+   },
+   "pt-BR": {
+    "c": "Almoço",
+    "a": "Quinoa, legumes e tofu",
+    "b1": "Peito de frango, arroz",
+    "b2": "e verduras",
+    "d": "Arroz, abacate, salmão",
+    "e": "Ovo, macarrão, abacate",
+    "f": "Arroz, peixe e tomate",
+    "g": "Macarrão, salada e ovo"
+   }
+  },
+  {
+   "image": "images/source/7687732549828791570/4.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "etiquette",
+     "box": [
+      384,
+      908,
+      296,
+      88
+     ],
+     "taille": 64
+    },
+    {
+     "id": "a",
+     "type": "etiquette",
+     "box": [
+      112,
+      556,
+      344,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "b",
+     "type": "etiquette",
+     "box": [
+      672,
+      564,
+      288,
+      64
+     ],
+     "taille": 34
+    },
+    {
+     "id": "d",
+     "type": "etiquette",
+     "box": [
+      72,
+      1204,
+      392,
+      64
+     ],
+     "taille": 34
+    },
+    {
+     "id": "e",
+     "type": "etiquette",
+     "box": [
+      776,
+      1204,
+      120,
+      64
+     ],
+     "taille": 34
+    },
+    {
+     "id": "f",
+     "type": "etiquette",
+     "box": [
+      80,
+      1852,
+      392,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "g",
+     "type": "etiquette",
+     "box": [
+      672,
+      1836,
+      304,
+      64
+     ],
+     "taille": 34
+    }
+   ],
+   "es": {
+    "c": "Snacks",
+    "a": "Fruta, granola, yogurt",
+    "b": "Plátano y almendras",
+    "d": "Yogurt con arándanos",
+    "e": "Fruta",
+    "f": "Plátano con chocolate",
+    "g": "Pepino con atún"
+   },
+   "en": {
+    "c": "Snacks",
+    "a": "Fruit, granola, yogurt",
+    "b": "Banana and almonds",
+    "d": "Yogurt with blueberries",
+    "e": "Fruit",
+    "f": "Banana with chocolate",
+    "g": "Cucumber with tuna"
+   },
+   "hu": {
+    "c": "Nasik",
+    "a": "Gyümölcs, granola, joghurt",
+    "b": "Banán és mandula",
+    "d": "Joghurtos áfonya",
+    "e": "Gyümölcs",
+    "f": "Banán csokoládéval",
+    "g": "Uborka tonhallal"
+   },
+   "sr": {
+    "c": "Grickalice",
+    "a": "Voće, granola, jogurt",
+    "b": "Banana i bademi",
+    "d": "Jogurt sa borovnicama",
+    "e": "Voće",
+    "f": "Banana sa čokoladom",
+    "g": "Krastavac sa tunjevinom"
+   },
+   "it": {
+    "c": "Spuntini",
+    "a": "Frutta, granola, yogurt",
+    "b": "Banana e mandorle",
+    "d": "Yogurt con mirtilli",
+    "e": "Frutta",
+    "f": "Banana al cioccolato",
+    "g": "Cetriolo con tonno"
+   },
+   "ro": {
+    "c": "Gustări",
+    "a": "Fructe, granola, iaurt",
+    "b": "Banană și migdale",
+    "d": "Iaurt cu afine",
+    "e": "Fructe",
+    "f": "Banană cu ciocolată",
+    "g": "Castravete cu ton"
+   },
+   "pt-BR": {
+    "c": "Lanches",
+    "a": "Fruta, granola, iogurte",
+    "b": "Banana e amêndoas",
+    "d": "Iogurte com mirtilo",
+    "e": "Frutas",
+    "f": "Banana com chocolate",
+    "g": "Pepino com atum"
+   }
+  },
+  {
+   "image": "images/source/7687732549828791570/5.jpg",
+   "zones": [
+    {
+     "id": "c",
+     "type": "etiquette",
+     "box": [
+      400,
+      900,
+      240,
+      96
+     ],
+     "taille": 64
+    },
+    {
+     "id": "a1",
+     "type": "etiquette",
+     "box": [
+      128,
+      538,
+      288,
+      44
+     ],
+     "taille": 30
+    },
+    {
+     "id": "a2",
+     "type": "etiquette",
+     "box": [
+      200,
+      582,
+      136,
+      46
+     ],
+     "taille": 30
+    },
+    {
+     "id": "b",
+     "type": "etiquette",
+     "box": [
+      640,
+      572,
+      376,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "d",
+     "type": "etiquette",
+     "box": [
+      96,
+      1204,
+      296,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "e",
+     "type": "etiquette",
+     "box": [
+      696,
+      1220,
+      328,
+      56
+     ],
+     "taille": 32
+    },
+    {
+     "id": "f",
+     "type": "etiquette",
+     "box": [
+      72,
+      1836,
+      336,
+      64
+     ],
+     "taille": 34
+    },
+    {
+     "id": "g",
+     "type": "etiquette",
+     "box": [
+      672,
+      1858,
+      312,
+      56
+     ],
+     "taille": 32
+    }
+   ],
+   "es": {
+    "c": "Cena",
+    "a1": "Huevo, aguacate,",
+    "a2": "tomate",
+    "b": "Huevo, aguacate y papa",
+    "d": "Verduras y carne",
+    "e": "Verduras y camarones",
+    "f": "Arroz, pepino, atún",
+    "g": "Ensalada y huevo"
+   },
+   "en": {
+    "c": "Dinner",
+    "a1": "Eggs, avocado,",
+    "a2": "tomato",
+    "b": "Egg, avocado and potatoes",
+    "d": "Veggies and meat",
+    "e": "Veggies and shrimp",
+    "f": "Rice, cucumber, tuna",
+    "g": "Salad and eggs"
+   },
+   "hu": {
+    "c": "Vacsora",
+    "a1": "Tojás, avokádó,",
+    "a2": "paradicsom",
+    "b": "Tojás, avokádó és krumpli",
+    "d": "Zöldség és hús",
+    "e": "Zöldség és garnélarák",
+    "f": "Rizs, uborka, tonhal",
+    "g": "Saláta és tojás"
+   },
+   "sr": {
+    "c": "Večera",
+    "a1": "Jaja, avokado,",
+    "a2": "paradajz",
+    "b": "Jaje, avokado i krompir",
+    "d": "Povrće i meso",
+    "e": "Povrće i škampi",
+    "f": "Pirinač, krastavac, tunjevina",
+    "g": "Salata i jaja"
+   },
+   "it": {
+    "c": "Cena",
+    "a1": "Uova, avocado,",
+    "a2": "pomodoro",
+    "b": "Uovo, avocado e patate",
+    "d": "Verdure e carne",
+    "e": "Verdure e gamberi",
+    "f": "Riso, cetriolo, tonno",
+    "g": "Insalata e uova"
+   },
+   "ro": {
+    "c": "Cină",
+    "a1": "Ouă, avocado,",
+    "a2": "roșii",
+    "b": "Ou, avocado și cartofi",
+    "d": "Legume și carne",
+    "e": "Legume și creveți",
+    "f": "Orez, castravete, ton",
+    "g": "Salată și ouă"
+   },
+   "pt-BR": {
+    "c": "Jantar",
+    "a1": "Ovo, abacate,",
+    "a2": "tomate",
+    "b": "Ovo, abacate e batata",
+    "d": "Legumes e carne",
+    "e": "Legumes e camarão",
+    "f": "Arroz, pepino, atum",
+    "g": "Salada e ovo"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/pollo-ensalada-pasta.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      290,
+      150,
+      500,
+      130
+     ],
+     "taille": 64
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      380,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      80,
+      1520,
+      920,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "Mi truco",
+    "s": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "My trick",
+    "s": "i take a photo of my plate and the Calyra app estimates the calories and macros",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "A trükköm",
+    "s": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "Moj trik",
+    "s": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "Il mio trucco",
+    "s": "faccio una foto al piatto e l’app Calyra mi stima calorie e macro",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "Trucul meu",
+    "s": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macronutrienții",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "Meu truque",
+    "s": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

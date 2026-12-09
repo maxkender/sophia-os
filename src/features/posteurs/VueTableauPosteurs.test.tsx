@@ -2,7 +2,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 
-const m = vi.hoisted(() => ({ brouillons: vi.fn(), lignes: [] as unknown[], metriques: [] as unknown[] }));
+const m = vi.hoisted(() => ({ brouillons: vi.fn(), lignes: [] as unknown[], metriques: [] as unknown[], publies: null as string[] | null }));
 vi.mock("@/features/ckd/decisions/semaineComptes", async (orig) => ({
   ...(await orig<typeof import("@/features/ckd/decisions/semaineComptes")>()),
   lireBrouillonsSamedi: m.brouillons,
@@ -14,10 +14,13 @@ vi.mock("@/lib/supabase/client", () => {
     c.range = () => Promise.resolve({ data: table === "comptes" ? m.lignes : [], error: null });
     return c;
   };
-  return { supabase: { from: chaine, rpc: () => Promise.resolve({ data: m.metriques, error: null }) } };
+  return { supabase: { from: chaine, rpc: (nom: string) =>
+    nom === "comptes_ont_publie"
+      ? Promise.resolve(m.publies ? { data: m.publies, error: null } : { data: null, error: { message: "absente" } })
+      : Promise.resolve({ data: m.metriques, error: null }) } };
 });
 
-import { type CompteTableau, filtrer, grille, VueTableauPosteurs } from "./VueTableauPosteurs";
+import { type CompteTableau, filtrer, garderComptesTableau, grille, VueTableauPosteurs } from "./VueTableauPosteurs";
 import { tranche } from "./tranchesVues";
 
 const C = (o: Partial<CompteTableau>): CompteTableau => ({
@@ -63,6 +66,17 @@ describe("Posteurs → vue tableau (17/11)", () => {
   });
 });
 
+describe("Posteurs → vue tableau : comptes gardés (09/12)", () => {
+  const L = (id: string, actif = true) => ({ id, profiles: { is_active: actif } });
+  it("seulement les comptes qui ont déjà posté une fois, profil actif", () => {
+    const lignes = [L("a"), L("b"), L("c", false)];
+    expect(garderComptesTableau(lignes, new Set(["a", "c"])).map((l) => l.id)).toEqual(["a"]);
+  });
+  it("liste des publiés inconnue : personne n'est caché (sauf profil inactif)", () => {
+    expect(garderComptesTableau([L("a"), L("b", false)], null).map((l) => l.id)).toEqual(["a"]);
+  });
+});
+
 describe("Posteurs → vue tableau : rendu", () => {
   it("cases colorées par vues avec le @ (TikTok) et la fiche (nouvel onglet), labels masquables", async () => {
     m.lignes = COMPTES.map((c, i) => ({
@@ -71,6 +85,7 @@ describe("Posteurs → vue tableau : rendu", () => {
       compte_labels: c.labels.map((l) => ({ labels: l })),
     }));
     m.metriques = [{ compte_id: "c2", vues_post: 200 }, { compte_id: "c1", vues_post: 30_000 }];
+    m.publies = ["c1", "c2", "c3", "c4"];
     m.brouillons.mockResolvedValue(new Map([["c2", { choix: "kill" }]]));
     const onFermer = vi.fn();
     const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });

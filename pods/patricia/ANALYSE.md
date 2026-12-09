@@ -61,3 +61,16 @@ La boîte en liste 12 ; aucun ne peut partir sans doublon ni défaut. À écarte
 | 7472149457698589974 (épaules) | 13,2 k | ses textes touchent les dessins (4 slides sur 5) |
 | 7464662355792678166 (taille fine) | 18 k | ses textes mordent le tapis et le dessin, le filigrane d'un autre compte |
 | 7458006196591627542 (push pull legs) | 14,9 k | une infographie en anglais aux polices que l'atelier n'a pas |
+
+## 09/12 (agent temporaire) : bloqué, rien de déposé
+
+`npm run boite` : rythme 3, 0 post prouvé à refaire, boîte vide → full tests.
+Ses posts pas encore refaits (102 k fessiers, 43 k trapèzes, 20 k pecs, 18 k
+taille fine, 13 k épaules, 10 k et 6 k en 2 slides) ont été relevés
+(`npm run veille -- --urls … --jours 2000`, 0,006 $), mais aucune slide n'a pu
+être téléchargée : le proxy réseau de la session refuse `*.tiktokcdn.com`
+(`curl: (56) CONNECT tunnel failed, response 403` ; planches « TypeError: fetch
+failed »). Sans ses slides en cache (`donnees/cache/`, vide sur cette machine),
+`npm run source` ne peut rien poser : aucun full test possible sans réutiliser
+des slides déjà livrées. À débloquer : autoriser `p16-common-sign.tiktokcdn.com`
+et `p19-common-sign.tiktokcdn.com` dans l'environnement de la session.

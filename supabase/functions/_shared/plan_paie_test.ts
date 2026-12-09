@@ -44,3 +44,10 @@ Deno.test("echeancePassee : libéré seulement le lendemain de l'échéance", ()
   assertEquals(echeancePassee({ id: "2", echeance: null }, new Date("2026-12-10T00:00:00Z")).ok, false);
   assertEquals(echeancePassee({ id: "3", echeance: "pas une date" }, new Date("2026-12-10T00:00:00Z")).ok, false);
 });
+
+Deno.test("09/12 : un « Days » sans échéance se libère le lendemain de la fin lue dans son nom", () => {
+  const j = { id: "4", echeance: null, nom: "Days 04–13/12" };
+  assertEquals(echeancePassee(j, new Date("2026-12-13T20:00:00Z")).ok, false);
+  assertEquals(echeancePassee(j, new Date("2026-12-14T00:30:00Z")).ok, true);
+  assertEquals(echeancePassee({ id: "5", echeance: null, nom: "Monthly 3" }, new Date("2026-12-14T00:30:00Z")).ok, false);
+});

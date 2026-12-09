@@ -100,6 +100,34 @@ export function nomJalonJours(debut: string, fin: string): string {
   return m1 === m2 ? `Days ${j1}–${j2}/${m2}` : `Days ${j1}/${m1}–${j2}/${m2}`;
 }
 
+/**
+ * 09/12 (soir) : la période d'un milestone « Days DD–DD/MM » (ou « Days DD/MM–DD/MM ») lue dans son nom, en dates
+ * AAAA-MM-JJ ; l'année est celle qui place la fin à moins de six mois de `ref` (AAAA-MM-JJ). Illisible : null.
+ */
+export function periodeJalonJours(nom: string | null | undefined, ref: string): { debut: string; fin: string } | null {
+  const m = String(nom ?? "").trim().match(/^days\s+(\d{1,2})(?:\/(\d{1,2}))?\s*[–-]\s*(\d{1,2})\/(\d{1,2})\b/i);
+  if (!m) return null;
+  const [j1, m1, j2, m2] = [Number(m[1]), Number(m[2] ?? m[4]), Number(m[3]), Number(m[4])];
+  if (![j1, m1, j2, m2].every((x) => Number.isInteger(x) && x > 0) || m1 > 12 || m2 > 12 || j1 > 31 || j2 > 31) return null;
+  const r = new Date(`${ref}T12:00:00Z`);
+  if (Number.isNaN(r.getTime())) return null;
+  const date = (a: number, mo: number, j: number) => {
+    const d = new Date(Date.UTC(a, mo - 1, j, 12));
+    return d.getUTCMonth() === mo - 1 && d.getUTCDate() === j ? d : null;
+  };
+  let an = r.getUTCFullYear();
+  let fin = date(an, m2, j2);
+  if (!fin) return null;
+  const six = 183 * 86_400_000;
+  if (fin.getTime() - r.getTime() > six) fin = date(--an, m2, j2);
+  else if (r.getTime() - fin.getTime() > six) fin = date(++an, m2, j2);
+  if (!fin) return null;
+  const debut = date(m1 > m2 ? an - 1 : an, m1, j1);
+  if (!debut || debut.getTime() > fin.getTime()) return null;
+  const iso = (d: Date) => d.toISOString().slice(0, 10);
+  return { debut: iso(debut), fin: iso(fin) };
+}
+
 /** Un milestone « Days … » (jours au prorata) : jamais pris pour celui d'une semaine. */
 export function estJalonJours(nom: string | null | undefined): boolean {
   return /^days\s+\d/i.test(String(nom ?? "").trim());

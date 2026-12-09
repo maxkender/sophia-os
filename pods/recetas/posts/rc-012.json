@@ -17,7 +17,7 @@
   "pt-BR": "ideias de jantares leves"
  },
  "legendes": {
-  "es": "cenas ligeras y fáciles para la semana 🥗\n\n#recetassaludables #alimentacionsaludable #comersano #cenasaludable #ideasdecena",
+  "es": "cenas ligeras y fáciles para la semana 🥗\n\n#recetassanas #alimentacionsaludable #comersano #cenasaludable #ideasdecena",
   "en": "light and easy dinners for the week 🥗\n\n#healthyrecipes #healthyeating #dinnerideas #easydinner #eatclean",
   "hu": "könnyű, egyszerű vacsorák a hétre 🥗\n\n#egeszseges #receptek #vacsora #vacsoraotletek #egeszsegeseletmod",
   "sr": "lagane i jednostavne večere za celu nedelju 🥗\n\n#zdravahrana #recepti #vecera #idejezavecere #zdravaishrana",
@@ -29,7 +29,7 @@
   "titre": "club.bichota_",
   "url": "https://www.tiktok.com/music/club-7671215508712360711"
  },
- "notes": "Remake de son post à 849,4 k vues (@recetassaludables_3, 17/09/2026, 8 slides : une cena par slide), SANS IA : ses 8 photos au pixel près, ses légendes (TikTok blanc cerné de noir) effacées par la retouche « lettres » et réécrites dans les 7 langues. Sa couverture « Ideas de cenas que NO inflaman » (promesse de santé) devient « Ideas de cenas ligeras ». Aucune marque, aucune personne. Slide Calyra AJOUTÉE à la fin dans son style TikTok (une salade de la banque, la vraie capture, libellés traduits). Musique : le son de son post à 1,3 M vues (même compte), celui de ce post n'étant pas relevé. ÉTAT 08/12 : PAS LIVRÉ. Ses slides 2 à 8 sont propres dans les 7 langues ; sa couverture ne l'est pas : son titre sur deux lignes (x 228-852) passe sur le pied d'une chaise et le bord d'une porte, et nos titres, plus courts, découvrent la retouche (diffusion « lettres » : taches grises ; recopie [0,-96] : le pied coupé ; miroir : traces). À refaire avec une retouche qui suive les bords verticaux, ou un titre qui recouvre toute sa zone.",
+ "notes": "Remake de son post à 849,4 k vues (@recetassaludables_3, 17/09/2026, 8 slides : une cena par slide), SANS IA : ses 8 photos au pixel près, ses légendes (TikTok blanc cerné de noir) effacées par la retouche « lettres » et réécrites dans les 7 langues. Sa couverture « Ideas de cenas que NO inflaman » (promesse de santé) devient « Ideas de cenas ligeras ». Aucune marque, aucune personne. Slide Calyra AJOUTÉE à la fin dans son style TikTok (une salade de la banque, la vraie capture, libellés traduits). Musique : le son de son post à 1,3 M vues (même compte), celui de ce post n'étant pas relevé. ÉTAT 08/12 : PAS LIVRÉ. Ses slides 2 à 8 sont propres dans les 7 langues ; sa couverture ne l'est pas : son titre sur deux lignes (x 228-852) passe sur le pied d'une chaise et le bord d'une porte, et nos titres, plus courts, découvrent la retouche (diffusion « lettres » : taches grises ; recopie [0,-96] : le pied coupé ; miroir : traces). À refaire avec une retouche qui suive les bords verticaux, ou un titre qui recouvre toute sa zone. 09/12 : son titre de couverture passe en deux étiquettes blanches de TikTok (la zone `etiquette` couvre toute sa zone : plus de retouche visible) ; la phrase Calyra dit « estima » ; LIVRÉ.",
  "images": {
   "images/source/7686638310105664786/1.jpg": {
    "source": "sa slide",
@@ -81,64 +81,55 @@
    "image": "images/source/7686638310105664786/1.jpg",
    "zones": [
     {
-     "id": "m1",
-     "type": "masque",
+     "id": "t1",
+     "type": "etiquette",
      "box": [
       216,
       100,
       648,
-      100
+      92
      ],
-     "efface": "miroir",
-     "couleur": "lettres"
+     "taille": 58
     },
     {
-     "id": "m2",
-     "type": "masque",
+     "id": "t2",
+     "type": "etiquette",
      "box": [
       312,
-      190,
+      192,
       440,
       88
      ],
-     "efface": "masque",
-     "couleur": "lettres"
-    },
-    {
-     "id": "t",
-     "type": "tiktok",
-     "box": [
-      220,
-      94,
-      640,
-      192
-     ],
-     "taille": 74,
-     "efface": "aucun",
-     "gras": true,
-     "cerne": 0.15
+     "taille": 58
     }
    ],
    "es": {
-    "t": "Ideas de cenas ligeras"
+    "t1": "Ideas de cenas",
+    "t2": "ligeras"
    },
    "en": {
-    "t": "Light dinner ideas"
+    "t1": "Light dinner",
+    "t2": "ideas"
    },
    "hu": {
-    "t": "Könnyű vacsoraötletek"
+    "t1": "Könnyű",
+    "t2": "vacsoraötletek"
    },
    "sr": {
-    "t": "Ideje za lagane večere"
+    "t1": "Ideje za",
+    "t2": "lagane večere"
    },
    "it": {
-    "t": "Idee per cene leggere"
+    "t1": "Idee per",
+    "t2": "cene leggere"
    },
    "ro": {
-    "t": "Idei de cine ușoare"
+    "t1": "Idei de",
+    "t2": "cine ușoare"
    },
    "pt-BR": {
-    "t": "Ideias de jantares leves"
+    "t1": "Ideias de",
+    "t2": "jantares leves"
    }
   },
   {
@@ -563,7 +554,7 @@
    ],
    "es": {
     "j": "Mi truco",
-    "s": "le saco una foto a la cena y la app Calyra me dice las calorías y los macros",
+    "s": "le saco una foto al plato y la app Calyra me estima las calorías y los macros",
     "carte": {
      "mois": "febrero de 2026",
      "jours": [
@@ -586,7 +577,7 @@
    },
    "en": {
     "j": "My trick",
-    "s": "i take a photo of my dinner and the Calyra app tells me the calories and macros",
+    "s": "i take a photo of my plate and the Calyra app estimates the calories and macros",
     "carte": {
      "mois": "February 2026",
      "jours": [
@@ -609,7 +600,7 @@
    },
    "hu": {
     "j": "A trükköm",
-    "s": "lefotózom a vacsorát, és a Calyra alkalmazás megmondja a kalóriát és a makrókat",
+    "s": "lefotózom a tányért, és a Calyra alkalmazás megbecsüli a kalóriát és a makrókat",
     "carte": {
      "mois": "2026. február",
      "jours": [
@@ -632,7 +623,7 @@
    },
    "sr": {
     "j": "Moj trik",
-    "s": "slikam večeru i aplikacija Calyra mi kaže kalorije i makroe",
+    "s": "slikam tanjir i aplikacija Calyra mi proceni kalorije i makroe",
     "carte": {
      "mois": "februar 2026.",
      "jours": [
@@ -655,7 +646,7 @@
    },
    "it": {
     "j": "Il mio trucco",
-    "s": "faccio una foto alla cena e l’app Calyra mi dice calorie e macro",
+    "s": "faccio una foto al piatto e l’app Calyra mi stima calorie e macro",
     "carte": {
      "mois": "febbraio 2026",
      "jours": [
@@ -678,7 +669,7 @@
    },
    "ro": {
     "j": "Trucul meu",
-    "s": "fac o poză cinei și aplicația Calyra îmi spune caloriile și macronutrienții",
+    "s": "fac o poză farfuriei și aplicația Calyra îmi estimează caloriile și macronutrienții",
     "carte": {
      "mois": "februarie 2026",
      "jours": [
@@ -701,7 +692,7 @@
    },
    "pt-BR": {
     "j": "Meu truque",
-    "s": "tiro uma foto do jantar e o app Calyra me mostra as calorias e os macros",
+    "s": "tiro uma foto do prato e o app Calyra estima as calorias e os macros",
     "carte": {
      "mois": "fevereiro de 2026",
      "jours": [

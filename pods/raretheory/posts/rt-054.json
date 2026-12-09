@@ -11,7 +11,8 @@
     "sv": "ämnen som gör att museer blir mycket roligare",
     "tr": "müzeleri çok daha ilginç yapan konular",
     "ro": "subiecte care fac muzeele mult mai interesante",
-    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze"
+    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
+    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie"
   },
   "legendes": {
     "en": "u don't need an art degree to love museums. u just need to know where to look.\n\npaintings worth sitting in front of, ancient wonders behind glass, museum tricks nobody tells u, the strangest collections, and buildings that are art themselves.\n\nsave this before ur next museum day.\n\n#museum #arthistory #learning #curiosity #studytok",
@@ -22,7 +23,8 @@
     "sv": "du behöver ingen konstexamen för att älska museer. du behöver bara veta var du ska titta.\n\nmålningar värda att sitta framför, antika underverk bakom glas, museitrick som ingen berättar, de konstigaste samlingarna och byggnader som är konst i sig.\n\nspara det här innan nästa museidag.\n\n#museum #konsthistoria #learning #studytok #fördig",
     "tr": "müzeleri sevmek için sanat diploması gerekmiyor. sadece nereye bakacağını bilmen yeterli.\n\nönünde oturmaya değer tablolar, camın ardındaki antik harikalar, kimsenin söylemediği müze taktikleri, en tuhaf koleksiyonlar ve kendisi sanat olan binalar.\n\nbir sonraki müze gününden önce kaydet.\n\n#studytok #learning #müze #sanattarihi #keşfet",
     "ro": "nu-ți trebuie o diplomă în artă ca să iubești muzeele. trebuie doar să știi unde să te uiți.\n\ntablouri în fața cărora merită să stai, minuni antice după geam, trucuri de muzeu pe care nu ți le spune nimeni, cele mai ciudate colecții și clădiri care sunt ele însele artă.\n\nsalvează asta înainte de următoarea zi la muzeu.\n\n#studytok #learning #muzeu #istoriaartei #romania",
-    "pl": "nie potrzebujesz dyplomu z historii sztuki, żeby kochać muzea. wystarczy, że wiesz, gdzie patrzeć.\n\nobrazy, przy których warto posiedzieć, starożytne cuda za szkłem, muzealne triki, o których nikt ci nie mówi, najdziwniejsze kolekcje i budynki, które same są sztuką.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki"
+    "pl": "nie potrzebujesz dyplomu z historii sztuki, żeby kochać muzea. wystarczy, że wiesz, gdzie patrzeć.\n\nobrazy, przy których warto posiedzieć, starożytne cuda za szkłem, muzealne triki, o których nikt ci nie mówi, najdziwniejsze kolekcje i budynki, które same są sztuką.\n\nzapisz to przed następnym dniem w muzeum.\n\n#studytok #learning #muzeum #historiasztuki #ciekawostki",
+    "sk": "na lásku k múzeám nepotrebuješ diplom z dejín umenia. stačí vedieť, kam sa pozerať.\n\nobrazy, pri ktorých sa oplatí posedieť, staroveké divy za sklom, múzejné triky, čo ti nikto nepovie, najčudnejšie zbierky a budovy, ktoré sú samy umením.\n\nulož si to pred ďalším dňom v múzeu.\n\n#museum #arthistory #learning #curiosity #studytok #slovensko #skola"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -78,6 +80,9 @@
       },
       "pl": {
         "titre": "tematy, przez które\nkażde muzeum jest\ndużo ciekawsze"
+      },
+      "sk": {
+        "titre": "témy, vďaka ktorým\nsú múzeá fakt oveľa\nzaujímavejšie"
       }
     },
     {
@@ -234,6 +239,23 @@
           "Prządki",
           "Żydowska narzeczona"
         ]
+      },
+      "sk": {
+        "titre": "Obrazy, pri ktorých sa oplatí posedieť",
+        "sujets": [
+          "Aténska škola",
+          "Strop Sixtínskej kaplnky",
+          "Primavera",
+          "Povolanie svätého Matúša",
+          "Búrka od Giorgioneho",
+          "Zvestovanie od Fra Angelica",
+          "Svadba v Káne",
+          "Hviezdna noc nad Rhônou",
+          "Chlapec v modrom",
+          "Smejúci sa kavalier",
+          "Priadky",
+          "Židovská nevesta"
+        ]
       }
     },
     {
@@ -372,6 +394,21 @@
           "Złoto z Warny",
           "Tkaniny Wari"
         ]
+      },
+      "sk": {
+        "titre": "Staroveké divy za sklom",
+        "sujets": [
+          "Pergamonský oltár",
+          "Agamemnonova maska",
+          "Hlavy z Ife",
+          "Olmécke kolosálne hlavy",
+          "Aztécky slnečný kameň",
+          "Delfský vozataj",
+          "Sarkofág manželov",
+          "Nefritová maska Pakala",
+          "Zlato z Varny",
+          "Textílie kultúry Wari"
+        ]
       }
     },
     {
@@ -437,6 +474,13 @@
         "paragraphes": [
           "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
           "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. teraz wchodzę już wiedząc, na co patrzeć."
+        ]
+      },
+      "sk": {
+        "titre": "čo čítam ako prvé",
+        "paragraphes": [
+          "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. teraz už dnu vchádzam s vedomím, na čo sa pozerať."
         ]
       }
     },
@@ -576,6 +620,21 @@
           "Najpierw sprawdź mapę",
           "Wróć dwa razy"
         ]
+      },
+      "sk": {
+        "titre": "Múzejné triky, čo ti nikto nepovie",
+        "sujets": [
+          "Začni tam, kde nikto nie je",
+          "Choď v poslednej hodine",
+          "Vyber si len tri diela",
+          "Posaď sa na lavičky",
+          "Čítaj dátumy na štítkoch",
+          "Sleduj jednu tému",
+          "Nakresli, čo vidíš",
+          "Použi audioprievodcu",
+          "Najprv sa pozri na mapu",
+          "Príď späť dvakrát"
+        ]
       }
     },
     {
@@ -704,6 +763,20 @@
           "Muzeum Czarów i Magii",
           "Muzeum Sztuki Podwodnej",
           "Muzeum Zegarów w Wiedniu"
+        ]
+      },
+      "sk": {
+        "titre": "Najčudnejšie zbierky",
+        "sujets": [
+          "Múzeum zlého umenia",
+          "Múzeum psích obojkov",
+          "Múzeum pariskej kanalizácie",
+          "Múzeum soliniek a korenníc",
+          "Národné múzeum horčice",
+          "Múzeum chlebovej kultúry",
+          "Múzeum čarodejníctva a mágie",
+          "Múzeum podvodného umenia",
+          "Múzeum hodín vo Viedni"
         ]
       }
     },
@@ -852,6 +925,22 @@
           "Milwaukee Art Museum",
           "MAXXI w Rzymie"
         ]
+      },
+      "sk": {
+        "titre": "Budovy, ktoré sú umením",
+        "sujets": [
+          "Guggenheimovo múzeum v New Yorku",
+          "Pyramída pri Louvri",
+          "Centre Pompidou",
+          "Getty Center",
+          "MuCEM",
+          "Louvre Abú Zabí",
+          "Židovské múzeum v Berlíne",
+          "Royal Ontario Museum",
+          "Neues Museum",
+          "Milwaukee Art Museum",
+          "MAXXI v Ríme"
+        ]
       }
     },
     {
@@ -891,6 +980,10 @@
       "pl": {
         "texte": "zapisz to i zabierz ze sobą na następną wizytę w muzeum. wybierz z tej listy trzy rzeczy i znajdź je na żywo.",
         "gras": "ALBO.. przebiegnij przez muzeum w godzinę i nic nie zapamiętaj."
+      },
+      "sk": {
+        "texte": "ulož si to a vezmi so sebou na ďalší deň v múzeu. vyber si tri veci zo zoznamu a choď ich nájsť naživo.",
+        "gras": "ALEBO.. prejdi to za hodinu a nezapamätaj si nič."
       }
     }
   ]

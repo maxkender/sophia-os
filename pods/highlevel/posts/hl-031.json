@@ -36,7 +36,13 @@
     "lv": "Kā viņu uzaicināt kā vīrietis.",
     "cs": "Jak ji pozvat na rande jako chlap.",
     "sk": "Ako ju pozvať na rande ako chlap.",
-    "es": "Cómo invitarla a salir como un hombre."
+    "es": "Cómo invitarla a salir como un hombre.",
+    "pl": "Jak zaprosić ją na randkę jak mężczyzna.",
+    "hr": "Kako je pozvati na izlazak kao muškarac.",
+    "lt": "Kaip pakviesti ją pasimatyti kaip vyras.",
+    "fr": "Comment lui proposer un rendez-vous en homme.",
+    "fi": "Näin kutsut hänet treffeille kuin mies.",
+    "bg": "Как да я поканиш на среща като мъж."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #askherout ",
@@ -52,7 +58,13 @@
     "lv": "#attiecības #padomivīriešiem #randiņi ",
     "cs": "#vztahy #radyprochlapy #randění ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки "
   },
   "slides": [
     {
@@ -98,6 +110,24 @@
       },
       "es": {
         "titre": "CÓMO INVITARLA\nA SALIR\nCOMO UN HOMBRE."
+      },
+      "pl": {
+        "titre": "JAK ZAPROSIĆ JĄ\nNA RANDKĘ\nJAK MĘŻCZYZNA."
+      },
+      "hr": {
+        "titre": "KAKO JU POZVATI\nNA IZLAZAK\nKAO MUŠKARAC."
+      },
+      "lt": {
+        "titre": "KAIP PAKVIESTI JĄ\nPASIMATYTI\nKAIP VYRAS."
+      },
+      "fr": {
+        "titre": "COMMENT LUI\nPROPOSER\nUN RENDEZ-VOUS\nEN HOMME."
+      },
+      "fi": {
+        "titre": "NÄIN KUTSUT HÄNET\nTREFFEILLE\nKUIN MIES."
+      },
+      "bg": {
+        "titre": "КАК ДА Я ПОКАНИШ\nНА СРЕЩА\nКАТО МЪЖ."
       }
     },
     {
@@ -199,6 +229,48 @@
           "**En vez de:**\n“¿Salimos algún día?”",
           "**Dile:**\n“¿Un café el sábado a las 11? Conozco un buen sitio.”"
         ]
+      },
+      "pl": {
+        "titre": "Bądź konkretny.",
+        "paragraphes": [
+          "**Zamiast:**\n„Wyskoczymy kiedyś gdzieś?”",
+          "**Napisz:**\n„Kawa w sobotę o 11? Znam fajne miejsce.”"
+        ]
+      },
+      "hr": {
+        "titre": "Budi konkretan.",
+        "paragraphes": [
+          "**Umjesto:**\n„Hoćemo se nekad naći?”",
+          "**Napiši:**\n„Kava u subotu u 11? Znam dobro mjesto.”"
+        ]
+      },
+      "lt": {
+        "titre": "Būk konkretus.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Gal kada nors susitiksim?”",
+          "**Parašyk:**\n„Kava šeštadienį 11 val.? Žinau gerą vietą.”"
+        ]
+      },
+      "fr": {
+        "titre": "Sois précis.",
+        "paragraphes": [
+          "**Au lieu de :**\n« On se voit un de ces jours ? »",
+          "**Écris :**\n« Un café samedi à 11 h ? Je connais un bon endroit. »"
+        ]
+      },
+      "fi": {
+        "titre": "Ole täsmällinen.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Hengataanko joskus?”",
+          "**Kirjoita:**\n„Kahvit lauantaina klo 11? Tiedän hyvän paikan.”"
+        ]
+      },
+      "bg": {
+        "titre": "Бъди конкретен.",
+        "paragraphes": [
+          "**Вместо:**\n„Ще се видим ли някой ден?”",
+          "**Напиши:**\n„Кафе в събота в 11? Знам добро място.”"
+        ]
       }
     },
     {
@@ -299,6 +371,48 @@
         "paragraphes": [
           "**En vez de:**\n“jaja deberíamos casarnos”",
           "**Dile:**\n“Me gusta hablar contigo. Hagámoslo en persona.”"
+        ]
+      },
+      "pl": {
+        "titre": "Nie chowaj się za żartami.",
+        "paragraphes": [
+          "**Zamiast:**\n„haha moglibyśmy wziąć ślub haha”",
+          "**Napisz:**\n„Lubię z tobą rozmawiać. Zróbmy to na żywo.”"
+        ]
+      },
+      "hr": {
+        "titre": "Ne skrivaj se iza šala.",
+        "paragraphes": [
+          "**Umjesto:**\n„haha trebali bismo se vjenčati haha”",
+          "**Napiši:**\n„Volim razgovarati s tobom. Hajmo uživo.”"
+        ]
+      },
+      "lt": {
+        "titre": "Neslėpk savęs už juokelių.",
+        "paragraphes": [
+          "**Vietoj to:**\n„haha mums reikia susituokti haha”",
+          "**Parašyk:**\n„Man patinka su tavimi kalbėti. Padarykim tai gyvai.”"
+        ]
+      },
+      "fr": {
+        "titre": "Ne te cache pas derrière les blagues.",
+        "paragraphes": [
+          "**Au lieu de :**\n« mdr on devrait se marier haha »",
+          "**Écris :**\n« J'aime discuter avec toi. Faisons-le en vrai. »"
+        ]
+      },
+      "fi": {
+        "titre": "Älä piiloudu vitsien taakse.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„haha pitäisi mennä naimisiin haha”",
+          "**Kirjoita:**\n„Tykkään jutella kanssasi. Tehdään tämä kasvokkain.”"
+        ]
+      },
+      "bg": {
+        "titre": "Не се крий зад шеги.",
+        "paragraphes": [
+          "**Вместо:**\n„хаха да се оженим хаха”",
+          "**Напиши:**\n„Харесва ми да говоря с теб. Да го направим на живо.”"
         ]
       }
     },
@@ -444,6 +558,66 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "pl": {
+        "titre": "Zaproś ją w prawdziwe miejsce.",
+        "avant": [
+          "**Zamiast:** „Masz ochotę coś zrobić?”",
+          "**Napisz:** „Ten amerykański obraz powstał w Niemczech. Przyjdziesz go ze mną zobaczyć?”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Pozovi je na pravo mjesto.",
+        "avant": [
+          "**Umjesto:** „Hoćeš nešto raditi?”",
+          "**Napiši:** „Ova američka slika nastala je u Njemačkoj. Hoćeš je pogledati sa mnom?”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Pakviesk ją į tikrą vietą.",
+        "avant": [
+          "**Vietoj to:** „Nori ką nors veikti?”",
+          "**Parašyk:** „Šis amerikiečių paveikslas nutapytas Vokietijoje. Ateisi pažiūrėti su manimi?”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Invite-la dans un vrai lieu.",
+        "avant": [
+          "**Au lieu de :** « Tu veux faire un truc ? »",
+          "**Écris :** « Ce tableau américain a été peint en Allemagne. Tu viens le voir avec moi ? »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Kutsu hänet oikeaan paikkaan.",
+        "avant": [
+          "**Älä kirjoita:** „Haluatko tehdä jotain?”",
+          "**Kirjoita:** „Tämä amerikkalainen maalaus tehtiin Saksassa. Tuletko katsomaan sen kanssani?”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Покани я на истинско място.",
+        "avant": [
+          "**Вместо:** „Искаш ли да направим нещо?”",
+          "**Напиши:** „Тази американска картина е нарисувана в Германия. Ела да я видим заедно?”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
       }
     },
     {
@@ -544,6 +718,48 @@
         "paragraphes": [
           "**En vez de:**\n“¿Por qué no? Venga.”",
           "**Dile:**\n“Sin presión. Si no, todo bien.”"
+        ]
+      },
+      "pl": {
+        "titre": "Ułatw jej powiedzenie „nie”.",
+        "paragraphes": [
+          "**Zamiast:**\n„Dlaczego nie? No weź.”",
+          "**Napisz:**\n„Bez presji. Jeśli nie, nic się nie stało.”"
+        ]
+      },
+      "hr": {
+        "titre": "Neka joj bude lako reći ne.",
+        "paragraphes": [
+          "**Umjesto:**\n„Zašto ne? Daj.”",
+          "**Napiši:**\n„Bez pritiska. Ako ne, sve je u redu.”"
+        ]
+      },
+      "lt": {
+        "titre": "Palengvink jai pasakyti „ne“.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Kodėl ne? Nagi.”",
+          "**Parašyk:**\n„Jokio spaudimo. Jei ne, viskas gerai.”"
+        ]
+      },
+      "fr": {
+        "titre": "Facilite-lui le non.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Pourquoi pas ? Allez. »",
+          "**Écris :**\n« Aucune pression. Sinon, pas de souci. »"
+        ]
+      },
+      "fi": {
+        "titre": "Tee kieltäytyminen helpoksi.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Miksi et? No älä nyt.”",
+          "**Kirjoita:**\n„Ei paineita. Jos ei, kaikki hyvin.”"
+        ]
+      },
+      "bg": {
+        "titre": "Улесни я да каже „не“.",
+        "paragraphes": [
+          "**Вместо:**\n„Защо не? Хайде.”",
+          "**Напиши:**\n„Без напрежение. Ако не, всичко е наред.”"
         ]
       }
     },
@@ -646,6 +862,48 @@
           "**En vez de:**\n“Entonces... ¿¿sigue en pie??”",
           "**Dile:**\n“Tengo ganas de que llegue el sábado. Nos vemos a las 11.”"
         ]
+      },
+      "pl": {
+        "titre": "Potwierdź jak mężczyzna.",
+        "paragraphes": [
+          "**Zamiast:**\n„No to... aktualne??”",
+          "**Napisz:**\n„Nie mogę się doczekać soboty. Do zobaczenia o 11.”"
+        ]
+      },
+      "hr": {
+        "titre": "Potvrdi kao muškarac.",
+        "paragraphes": [
+          "**Umjesto:**\n„Pa... još vrijedi??”",
+          "**Napiši:**\n„Veselim se subotu. Vidimo se u 11.”"
+        ]
+      },
+      "lt": {
+        "titre": "Patvirtink kaip vyras.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Tai... vis dar galioja??”",
+          "**Parašyk:**\n„Laukiu šeštadienio. Iki 11 val.”"
+        ]
+      },
+      "fr": {
+        "titre": "Confirme en homme.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Alors... c'est toujours bon ?? »",
+          "**Écris :**\n« J'ai hâte d'être à samedi. À 11 h. »"
+        ]
+      },
+      "fi": {
+        "titre": "Vahvista kuin mies.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„No... onko tämä vielä voimassa??”",
+          "**Kirjoita:**\n„Odotan lauantaita. Nähdään klo 11.”"
+        ]
+      },
+      "bg": {
+        "titre": "Потвърди като мъж.",
+        "paragraphes": [
+          "**Вместо:**\n„Е... още ли е в сила??”",
+          "**Напиши:**\n„Очаквам с нетърпение събота. Ще се видим в 11.”"
+        ]
       }
     },
     {
@@ -747,6 +1005,48 @@
           "Una pregunta clara es amable. Ella siempre sabe a qué atenerse.",
           "**Un niño insinúa.**\n**Un hombre pregunta.**"
         ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Jasne pytanie to uprzejme pytanie. Ona zawsze wie, na czym stoi.",
+          "**Chłopiec robi aluzje.**\n**Mężczyzna pyta.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Jasno pitanje je ljubazno pitanje. Ona uvijek zna na čemu je.",
+          "**Dječak aludira.**\n**Muškarac pita.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Aiškus klausimas yra mandagus klausimas. Ji visada žino, kur stovi.",
+          "**Berniukas užsimena.**\n**Vyras paklausia.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Une question claire est une question gentille. Elle sait toujours à quoi s'en tenir.",
+          "**Un garçon fait des allusions.**\n**Un homme demande.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Selvä kysymys on ystävällinen kysymys. Hän tietää aina, missä mennään.",
+          "**Poika vihjailee.**\n**Mies kysyy.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Ясният въпрос е мил въпрос. Тя винаги знае накъде върви.",
+          "**Момчето намеква.**\n**Мъжът пита.**"
+        ]
       }
     },
     {
@@ -819,6 +1119,36 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
       }
     }
   ]

@@ -1,0 +1,1299 @@
+{
+ "id": "cg-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+  "vues": 70900,
+  "publie_le": "2026-02-28",
+  "accroche": "26 things to start in march so you don’t waste the rest of the year"
+ },
+ "titre": {
+  "en": "26 things to start in january so you don’t waste the rest of the year",
+  "hu": "26 dolog, amit januárban kezdj el, hogy ne pazarold el az év többi részét",
+  "sr": "26 stvari koje treba da počneš u januaru da ne protraćiš ostatak godine",
+  "it": "26 cose da iniziare a gennaio per non sprecare il resto dell’anno",
+  "ro": "26 lucruri de început în ianuarie ca să nu irosești restul anului",
+  "pt-BR": "26 coisas para começar em janeiro para não desperdiçar o resto do ano",
+  "tr": "yılın geri kalanını boşa harcamamak için ocakta başlaman gereken 26 şey"
+ },
+ "legendes": {
+  "en": "start these in january and thank yourself by december ✨\n\n#newyear #selfimprovement #itgirl #glowup #coolgirl",
+  "hu": "kezdd el ezeket januárban, és decemberben hálás leszel magadnak ✨\n\n#újév #önfejlesztés #itgirl #glowup #motiváció",
+  "sr": "počni ovo u januaru i u decembru ćeš sebi biti zahvalna ✨\n\n#novagodina #samorazvoj #itgirl #glowup #motivacija",
+  "it": "inizia queste cose a gennaio e a dicembre ti ringrazierai ✨\n\n#annonuovo #crescitapersonale #itgirl #glowup #motivazione",
+  "ro": "începe-le în ianuarie și în decembrie îți vei mulțumi ✨\n\n#anulnou #dezvoltarepersonala #itgirl #glowup #motivatie",
+  "pt-BR": "comece em janeiro e agradeça a si mesma em dezembro ✨\n\n#anonovo #autodesenvolvimento #itgirl #glowup #motivacao",
+  "tr": "bunlara ocakta başla, aralıkta kendine teşekkür edeceksin ✨\n\n#yeniyıl #kişiselgelişim #itgirl #glowup #motivasyon"
+ },
+ "musique": {
+  "titre": "Indecision",
+  "url": "https://www.tiktok.com/music/indecision-7387653745814177809"
+ },
+ "notes": "Remake d'un post prouvé (70,9 k) : « 26 things to start in march so you don’t waste the rest of the year » (28/02, 14 slides : la couverture et 13 slides de deux photos légendées), son mois passé à janvier (livré en décembre), refait SANS IA : ses photos au pixel près, ses légendes retirées par `npm run fond` (FSR d'OpenCV) et réécrites (Playfair Display Bold, Open Sans Bold) dans les 7 langues. Slide 7 (au milieu) : sa légende « start an online business » (une femme devant un écran qui montre un tableau) devient le conseil Artura (« learn one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture. Slide 4 : sa photo de soins (Garnier, La Roche-Posay et d'autres marques lisibles) remplacée par une photo de la banque (0e14e78f), deux marques encore pixellisées ; slide 8 : l'écran de la tablette (un profil) pixellisé ; « £50 » devenu « even small amounts ».",
+ "images": {
+  "images/source/7611976251938573590/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 1
+  },
+  "images/source/7611976251938573590/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 2
+  },
+  "images/source/7611976251938573590/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 3
+  },
+  "images/source/7611976251938573590/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 4
+  },
+  "images/source/7611976251938573590/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 5
+  },
+  "images/source/7611976251938573590/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 6
+  },
+  "images/source/7611976251938573590/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 7
+  },
+  "images/source/7611976251938573590/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 8
+  },
+  "images/source/7611976251938573590/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 9
+  },
+  "images/source/7611976251938573590/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 10
+  },
+  "images/source/7611976251938573590/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 11
+  },
+  "images/source/7611976251938573590/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 12
+  },
+  "images/source/7611976251938573590/13.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 13
+  },
+  "images/source/7611976251938573590/14.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
+   "slide": 14
+  },
+  "images/banque/soins.jpg": {
+   "banque": "0e14e78f-c81b-4298-a0a3-d3b5f39355a4"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7611976251938573590/1.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      180,
+      604,
+      710,
+      68
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      45,
+      684,
+      990,
+      74
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "gras": true,
+     "efface": "rien",
+     "box": [
+      20,
+      600,
+      1040,
+      170
+     ],
+     "taille": 54,
+     "pas": 1.48,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "26 things to start in january\nso you don’t waste the rest of the year"
+   },
+   "hu": {
+    "t": "26 dolog, amit januárban kezdj el,\nhogy ne pazarold el az év többi részét"
+   },
+   "sr": {
+    "t": "26 stvari koje treba da počneš u januaru\nda ne protraćiš ostatak godine"
+   },
+   "it": {
+    "t": "26 cose da iniziare a gennaio\nper non sprecare il resto dell’anno"
+   },
+   "ro": {
+    "t": "26 lucruri de început în ianuarie\nca să nu irosești restul anului"
+   },
+   "pt-BR": {
+    "t": "26 coisas para começar em janeiro\npara não desperdiçar o resto do ano"
+   },
+   "tr": {
+    "t": "yılın geri kalanını boşa harcamamak için\nocakta başlaman gereken 26 şey"
+   },
+   "fond": "images/fond/7611976251938573590/1.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/2.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      392,
+      436,
+      297,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      300,
+      966,
+      481,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      398,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      928,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "wake up early",
+    "b": "start weekly journaling"
+   },
+   "hu": {
+    "a": "kelj korán",
+    "b": "kezdj heti naplót írni"
+   },
+   "sr": {
+    "a": "ustaj rano",
+    "b": "počni da pišeš dnevnik svake nedelje"
+   },
+   "it": {
+    "a": "svegliati presto",
+    "b": "inizia a scrivere un diario ogni settimana"
+   },
+   "ro": {
+    "a": "trezește-te devreme",
+    "b": "începe un jurnal săptămânal"
+   },
+   "pt-BR": {
+    "a": "acorde cedo",
+    "b": "comece um diário semanal"
+   },
+   "tr": {
+    "a": "erken kalk",
+    "b": "haftalık günlük tutmaya başla"
+   },
+   "fond": "images/fond/7611976251938573590/2.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/3.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      315,
+      315,
+      441,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      331,
+      966,
+      408,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      278,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      928,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "learn a new language",
+    "b": "start lifting weights"
+   },
+   "hu": {
+    "a": "tanulj új nyelvet",
+    "b": "kezdj el súlyzózni"
+   },
+   "sr": {
+    "a": "nauči novi jezik",
+    "b": "počni da dižeš tegove"
+   },
+   "it": {
+    "a": "impara una nuova lingua",
+    "b": "inizia ad allenarti con i pesi"
+   },
+   "ro": {
+    "a": "învață o limbă nouă",
+    "b": "începe să ridici greutăți"
+   },
+   "pt-BR": {
+    "a": "aprenda um idioma novo",
+    "b": "comece a fazer musculação"
+   },
+   "tr": {
+    "a": "yeni bir dil öğren",
+    "b": "ağırlık çalışmaya başla"
+   },
+   "fond": "images/fond/7611976251938573590/3.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/4.jpg",
+   "zones": [
+    {
+     "id": "img",
+     "type": "image",
+     "src": "images/banque/soins.jpg",
+     "box": [
+      0,
+      675,
+      1080,
+      675
+     ]
+    },
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      381,
+      386,
+      317,
+      54
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      199,
+      962,
+      682,
+      46
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      650,
+      700,
+      125,
+      300
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      1060,
+      105,
+      125
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      425,
+      690,
+      125,
+      240
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      348,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      924,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "take a solo trip",
+    "b": "start skincare + haircare routines"
+   },
+   "hu": {
+    "a": "utazz egyedül",
+    "b": "alakíts ki bőr- és hajápolási rutint"
+   },
+   "sr": {
+    "a": "otputuj sama",
+    "b": "uvedi rutinu nege kože i kose"
+   },
+   "it": {
+    "a": "fai un viaggio da sola",
+    "b": "inizia una routine per pelle e capelli"
+   },
+   "ro": {
+    "a": "fă o călătorie singură",
+    "b": "începe o rutină de îngrijire a pielii și a părului"
+   },
+   "pt-BR": {
+    "a": "faça uma viagem sozinha",
+    "b": "comece uma rotina de skincare e cabelo"
+   },
+   "tr": {
+    "a": "tek başına bir yolculuğa çık",
+    "b": "cilt ve saç bakım rutini oluştur"
+   },
+   "fond": "images/fond/7611976251938573590/4.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/5.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      220,
+      339,
+      642,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      227,
+      1014,
+      627,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      302,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      976,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "write letters to your future self",
+    "b": "start walking 8–10k steps daily"
+   },
+   "hu": {
+    "a": "írj leveleket a jövőbeli önmagadnak",
+    "b": "tegyél meg napi 8–10 ezer lépést"
+   },
+   "sr": {
+    "a": "piši pisma sebi u budućnosti",
+    "b": "hodaj 8–10 hiljada koraka dnevno"
+   },
+   "it": {
+    "a": "scrivi lettere al tuo io futuro",
+    "b": "cammina 8–10 mila passi al giorno"
+   },
+   "ro": {
+    "a": "scrie scrisori viitoarei tale versiuni",
+    "b": "fă 8–10 mii de pași pe zi"
+   },
+   "pt-BR": {
+    "a": "escreva cartas para o seu eu do futuro",
+    "b": "ande 8–10 mil passos por dia"
+   },
+   "tr": {
+    "a": "gelecekteki kendine mektuplar yaz",
+    "b": "günde 8–10 bin adım at"
+   },
+   "fond": "images/fond/7611976251938573590/5.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/6.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      263,
+      339,
+      544,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      278,
+      990,
+      451,
+      46
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      302,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "create a capsule wardrobe",
+    "b": "start a fitness routine"
+   },
+   "hu": {
+    "a": "állíts össze kapszularuhatárat",
+    "b": "kezdj el rendszeresen edzeni"
+   },
+   "sr": {
+    "a": "napravi kapsulnu garderobu",
+    "b": "uvedi rutinu vežbanja"
+   },
+   "it": {
+    "a": "crea un guardaroba capsula",
+    "b": "inizia una routine di allenamento"
+   },
+   "ro": {
+    "a": "creează-ți o garderobă capsulă",
+    "b": "începe o rutină de fitness"
+   },
+   "pt-BR": {
+    "a": "monte um guarda-roupa cápsula",
+    "b": "comece uma rotina de exercícios"
+   },
+   "tr": {
+    "a": "kapsül bir gardırop oluştur",
+    "b": "bir spor rutini edin"
+   },
+   "fond": "images/fond/7611976251938573590/6.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/7.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      282,
+      332,
+      510,
+      60
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      395,
+      1015,
+      337,
+      63
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      297,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 680
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      982,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      485,
+      430,
+      110,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "a": "learn one masterpiece a day with an app like Artura",
+    "b": "read 15 books"
+   },
+   "hu": {
+    "a": "ismerj meg napi egy remekművet egy olyan appal, mint az Artura",
+    "b": "olvass el 15 könyvet"
+   },
+   "sr": {
+    "a": "upoznaj jedno remek-delo dnevno uz aplikaciju kao što je Artura",
+    "b": "pročitaj 15 knjiga"
+   },
+   "it": {
+    "a": "scopri un capolavoro al giorno con un’app come Artura",
+    "b": "leggi 15 libri"
+   },
+   "ro": {
+    "a": "descoperă o capodoperă pe zi cu o aplicație ca Artura",
+    "b": "citește 15 cărți"
+   },
+   "pt-BR": {
+    "a": "conheça uma obra-prima por dia com um app como o Artura",
+    "b": "leia 15 livros"
+   },
+   "tr": {
+    "a": "Artura gibi bir uygulamayla her gün bir başyapıt öğren",
+    "b": "15 kitap oku"
+   },
+   "fond": "images/fond/7611976251938573590/7.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/8.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      235,
+      335,
+      609,
+      59
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      229,
+      990,
+      624,
+      55
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      740,
+      500,
+      610
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      300,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "start investing, even small amounts",
+    "b": "build multiple income streams"
+   },
+   "hu": {
+    "a": "kezdj el befektetni, akár kis összegekkel",
+    "b": "építs ki több bevételi forrást"
+   },
+   "sr": {
+    "a": "počni da investiraš, makar i male iznose",
+    "b": "izgradi više izvora prihoda"
+   },
+   "it": {
+    "a": "inizia a investire, anche piccole somme",
+    "b": "crea più fonti di reddito"
+   },
+   "ro": {
+    "a": "începe să investești, chiar și sume mici",
+    "b": "construiește mai multe surse de venit"
+   },
+   "pt-BR": {
+    "a": "comece a investir, mesmo que pouco",
+    "b": "crie várias fontes de renda"
+   },
+   "tr": {
+    "a": "küçük miktarlarla da olsa yatırım yapmaya başla",
+    "b": "birden fazla gelir kaynağı kur"
+   },
+   "fond": "images/fond/7611976251938573590/8.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/9.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      351,
+      339,
+      378,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      341,
+      990,
+      388,
+      46
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      301,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "take a dance class",
+    "b": "master meditation"
+   },
+   "hu": {
+    "a": "járj táncórára",
+    "b": "sajátítsd el a meditációt"
+   },
+   "sr": {
+    "a": "upiši časove plesa",
+    "b": "savladaj meditaciju"
+   },
+   "it": {
+    "a": "segui un corso di danza",
+    "b": "impara a meditare"
+   },
+   "ro": {
+    "a": "mergi la un curs de dans",
+    "b": "învață să meditezi"
+   },
+   "pt-BR": {
+    "a": "faça aulas de dança",
+    "b": "aprenda a meditar"
+   },
+   "tr": {
+    "a": "dans dersine yazıl",
+    "b": "meditasyonu öğren"
+   },
+   "fond": "images/fond/7611976251938573590/9.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/10.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      367,
+      411,
+      335,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      359,
+      990,
+      364,
+      46
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      374,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "fix your posture",
+    "b": "master small talk"
+   },
+   "hu": {
+    "a": "javíts a testtartásodon",
+    "b": "tanuld meg a könnyed csevegést"
+   },
+   "sr": {
+    "a": "ispravi držanje",
+    "b": "nauči da vodiš lak razgovor"
+   },
+   "it": {
+    "a": "correggi la postura",
+    "b": "impara l’arte della conversazione leggera"
+   },
+   "ro": {
+    "a": "corectează-ți postura",
+    "b": "învață arta conversațiilor ușoare"
+   },
+   "pt-BR": {
+    "a": "corrija sua postura",
+    "b": "domine a arte de puxar conversa"
+   },
+   "tr": {
+    "a": "duruşunu düzelt",
+    "b": "sohbet etme sanatında ustalaş"
+   },
+   "fond": "images/fond/7611976251938573590/10.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/11.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      236,
+      363,
+      609,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      291,
+      990,
+      489,
+      54
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      326,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "learn chess or strategy games",
+    "b": "build a morning routine"
+   },
+   "hu": {
+    "a": "tanulj sakkot vagy stratégiai játékokat",
+    "b": "alakíts ki reggeli rutint"
+   },
+   "sr": {
+    "a": "nauči šah ili strateške igre",
+    "b": "uvedi jutarnju rutinu"
+   },
+   "it": {
+    "a": "impara gli scacchi o i giochi di strategia",
+    "b": "crea una routine mattutina"
+   },
+   "ro": {
+    "a": "învață șah sau jocuri de strategie",
+    "b": "creează-ți o rutină de dimineață"
+   },
+   "pt-BR": {
+    "a": "aprenda xadrez ou jogos de estratégia",
+    "b": "crie uma rotina matinal"
+   },
+   "tr": {
+    "a": "satranç ya da strateji oyunları öğren",
+    "b": "bir sabah rutini oluştur"
+   },
+   "fond": "images/fond/7611976251938573590/11.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/12.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      239,
+      339,
+      593,
+      55
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      205,
+      990,
+      670,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      302,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      952,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "spend more time with family",
+    "b": "cook something for your parents"
+   },
+   "hu": {
+    "a": "tölts több időt a családoddal",
+    "b": "főzz valamit a szüleidnek"
+   },
+   "sr": {
+    "a": "provodi više vremena sa porodicom",
+    "b": "skuvaj nešto roditeljima"
+   },
+   "it": {
+    "a": "passa più tempo con la famiglia",
+    "b": "cucina qualcosa per i tuoi genitori"
+   },
+   "ro": {
+    "a": "petrece mai mult timp cu familia",
+    "b": "gătește ceva pentru părinții tăi"
+   },
+   "pt-BR": {
+    "a": "passe mais tempo com a família",
+    "b": "cozinhe algo para os seus pais"
+   },
+   "tr": {
+    "a": "ailenle daha çok vakit geçir",
+    "b": "annenle babana bir şey pişir"
+   },
+   "fond": "images/fond/7611976251938573590/12.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/13.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      280,
+      380,
+      510,
+      65
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      206,
+      941,
+      657,
+      54
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      348,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      903,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "host a dinner for friends",
+    "b": "upgrade your daily environment"
+   },
+   "hu": {
+    "a": "rendezz vacsorát a barátaidnak",
+    "b": "tedd szebbé a mindennapi környezetedet"
+   },
+   "sr": {
+    "a": "organizuj večeru za prijatelje",
+    "b": "unapredi svoj svakodnevni prostor"
+   },
+   "it": {
+    "a": "organizza una cena per gli amici",
+    "b": "migliora l’ambiente in cui vivi ogni giorno"
+   },
+   "ro": {
+    "a": "organizează o cină pentru prieteni",
+    "b": "îmbunătățește-ți mediul de zi cu zi"
+   },
+   "pt-BR": {
+    "a": "receba amigos para um jantar",
+    "b": "melhore o ambiente do seu dia a dia"
+   },
+   "tr": {
+    "a": "arkadaşların için bir akşam yemeği ver",
+    "b": "günlük çevreni güzelleştir"
+   },
+   "fond": "images/fond/7611976251938573590/13.jpg"
+  },
+  {
+   "image": "images/source/7611976251938573590/14.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      274,
+      292,
+      522,
+      54
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      99,
+      1014,
+      859,
+      55
+     ]
+    },
+    {
+     "id": "a",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      254,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    },
+    {
+     "id": "b",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      40,
+      976,
+      1000,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.36,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "decorate your apartment",
+    "b": "finally chase the dream you keep delaying"
+   },
+   "hu": {
+    "a": "rendezd be a lakásodat",
+    "b": "végre vágj bele az álmodba, amit folyton halogatsz"
+   },
+   "sr": {
+    "a": "uredi svoj stan",
+    "b": "konačno kreni za snom koji stalno odlažeš"
+   },
+   "it": {
+    "a": "arreda il tuo appartamento",
+    "b": "insegui finalmente il sogno che continui a rimandare"
+   },
+   "ro": {
+    "a": "decorează-ți apartamentul",
+    "b": "urmează-ți în sfârșit visul pe care tot îl amâni"
+   },
+   "pt-BR": {
+    "a": "decore seu apartamento",
+    "b": "finalmente corra atrás do sonho que você vive adiando"
+   },
+   "tr": {
+    "a": "evini dekore et",
+    "b": "sonunda hep ertelediğin hayalin peşine düş"
+   },
+   "fond": "images/fond/7611976251938573590/14.jpg"
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "id": "fg-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+  "vues": 9146,
+  "publie_le": "2026-10-27",
+  "accroche": "Your quads will stay FLAT until you understand this"
+ },
+ "titre": {
+  "en": "your quads will stay FLAT until you understand this",
+  "hu": "a combizmod lapos marad, amíg ezt meg nem érted",
+  "sr": "kvadricepsi će ti ostati ravni dok ne shvatiš ovo",
+  "it": "i quadricipiti resteranno piatti finché non capisci questo",
+  "ro": "cvadricepșii vor rămâne plați până nu înțelegi asta",
+  "pt-BR": "seu quadríceps vai ficar sem volume até você entender isso",
+  "tr": "bunu anlayana kadar ön bacak kasların düz kalacak"
+ },
+ "legendes": {
+  "en": "bilateral for strength, unilateral for balance 🤍 save it for leg day\n\n#quads #legday #fitgirl #gymtok #womenwholift",
+  "hu": "kétoldali az erőért, egyoldali az egyensúlyért 🤍 mentsd el a lábnapra\n\n#lábnap #edzés #fitness #edzőterem #fitlány",
+  "sr": "bilateralno za snagu, unilateralno za ravnotežu 🤍 sačuvaj za trening nogu\n\n#noge #trening #teretana #fitness #fitgirl",
+  "it": "bilaterale per la forza, unilaterale per l’equilibrio 🤍 salvalo per il leg day\n\n#legday #allenamento #palestra #fitness #gymgirl",
+  "ro": "bilateral pentru forță, unilateral pentru echilibru 🤍 salvează pentru ziua de picioare\n\n#picioare #antrenament #sala #fitness #gymgirl",
+  "pt-BR": "bilateral pra força, unilateral pro equilíbrio 🤍 salva pro treino de perna\n\n#treinodeperna #treinofeminino #academia #fitness #treino",
+  "tr": "güç için çift taraflı, denge için tek taraflı 🤍 bacak günü için kaydet\n\n#bacakgünü #antrenman #spor #fitness #gymgirl"
+ },
+ "musique": {
+  "titre": "оригинальный звук",
+  "url": "https://www.tiktok.com/music/original-sound-7660841093667293985"
+ },
+ "notes": "Son post « Your quads will stay FLAT until you understand this » (9146 vues, 2026-10-27, palier 5 k), 4 slides, déjà en local (images/siennes, relevé avant le 09/12) : le CDN TikTok est refusé par le réseau de la session le 09/12, les posts plus hauts de la liste n'ont pas pu être repris. Sa couverture photo (son texte blanc sur un fond trop varié pour la recopie : effacé par inpainting classique, sans IA, outils/couverture-inpaint.py, puis réécrit en TikTok Sans), sa planche d'anatomie (ses étiquettes en Archivo Black et DM Sans), ses notes iPhone (DM Sans), au pixel près, ses textes réécrits dans les 7 langues. La slide Calyra est sa slide 3 (sa liste), complétée dans sa page blanche : la vraie capture de l'appli et le témoignage « tracking my plates with the Calyra app » (cta comme fg-004). Sa slide 4 (ses 3 conseils, la dernière) perd ses photos avant/après d'une personne et sa phrase d'appli (Gymeo, « Download it free »).",
+ "images": {
+  "images/siennes/7701157303159983390/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+   "slide": 1
+  },
+  "images/siennes/7701157303159983390/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+   "slide": 2
+  },
+  "images/siennes/7701157303159983390/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+   "slide": 3
+  },
+  "images/siennes/7701157303159983390/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7701157303159983390",
+   "slide": 4
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7701157303159983390/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "tiktok",
+     "couleur": "#FFFFFF",
+     "ombre": true,
+     "box": [
+      40,
+      1180,
+      1000,
+      262
+     ],
+     "lignes": 3,
+     "pas": 1.22,
+     "taille": 77.5,
+     "masque": "#FFFFFF",
+     "efface": [
+      0,
+      0,
+      2,
+      2
+     ]
+    }
+   ],
+   "en": {
+    "titre": "Your quads will stay\nFLAT until you\nunderstand this"
+   },
+   "hu": {
+    "titre": "A combizmod LAPOS\nmarad, amíg ezt\nmeg nem érted"
+   },
+   "sr": {
+    "titre": "Kvadricepsi će ti\nostati RAVNI dok\nne shvatiš ovo"
+   },
+   "it": {
+    "titre": "I quadricipiti\nresteranno PIATTI finché\nnon capisci questo"
+   },
+   "ro": {
+    "titre": "Cvadricepșii tăi vor\nrămâne PLAȚI până\nnu înțelegi asta"
+   },
+   "pt-BR": {
+    "titre": "Seu quadríceps vai ficar\nSEM VOLUME até você\nentender isso"
+   },
+   "tr": {
+    "titre": "Bunu anlayana kadar\nön bacak kasların\nDÜZ kalacak"
+   }
+  },
+  {
+   "image": "images/siennes/7701157303159983390/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#111111",
+     "box": [
+      509,
+      230,
+      560,
+      96
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 114,
+     "masque": "#111111",
+     "efface": [
+      495,
+      226,
+      585,
+      100
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#111111",
+     "box": [
+      631,
+      497,
+      440,
+      60
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 52,
+     "masque": "#111111",
+     "efface": [
+      625,
+      498,
+      450,
+      66
+     ]
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "archivo",
+     "couleur": "#111111",
+     "box": [
+      509,
+      1168,
+      560,
+      96
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 118,
+     "masque": "#111111",
+     "efface": [
+      495,
+      1163,
+      585,
+      104
+     ]
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#111111",
+     "box": [
+      633,
+      1438,
+      440,
+      60
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 52,
+     "masque": "#111111",
+     "efface": [
+      627,
+      1438,
+      450,
+      68
+     ]
+    }
+   ],
+   "en": {
+    "t1": "BILATERAL",
+    "l1": "Two-leg work",
+    "t2": "UNILATERAL",
+    "l2": "One-leg work"
+   },
+   "hu": {
+    "t1": "KÉTOLDALI",
+    "l1": "Két lábbal",
+    "t2": "EGYOLDALI",
+    "l2": "Egy lábbal"
+   },
+   "sr": {
+    "t1": "BILATERALNO",
+    "l1": "Obe noge",
+    "t2": "UNILATERALNO",
+    "l2": "Jedna noga"
+   },
+   "it": {
+    "t1": "BILATERALE",
+    "l1": "Due gambe",
+    "t2": "UNILATERALE",
+    "l2": "Una gamba"
+   },
+   "ro": {
+    "t1": "BILATERAL",
+    "l1": "Ambele picioare",
+    "t2": "UNILATERAL",
+    "l2": "Un singur picior"
+   },
+   "pt-BR": {
+    "t1": "BILATERAL",
+    "l1": "Duas pernas",
+    "t2": "UNILATERAL",
+    "l2": "Uma perna"
+   },
+   "tr": {
+    "t1": "ÇİFT TARAFLI",
+    "l1": "İki bacakla",
+    "t2": "TEK TARAFLI",
+    "l2": "Tek bacakla"
+   }
+  },
+  {
+   "image": "images/siennes/7701157303159983390/3.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      60,
+      235,
+      990,
+      620
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "liste",
+     "type": "texte",
+     "police": "notes",
+     "policeAccent": "notesGras",
+     "couleur": "#111111",
+     "accent": "#111111",
+     "box": [
+      93,
+      262,
+      940,
+      600
+     ],
+     "lignes": 10,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.53,
+     "taille": 39
+    },
+    {
+     "id": "titre2",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#111111",
+     "box": [
+      93,
+      915,
+      930,
+      116
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.2,
+     "taille": 41
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      93,
+      1050,
+      300,
+      640
+     ]
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "notes",
+     "policeAccent": "notesGras",
+     "couleur": "#111111",
+     "accent": "#111111",
+     "box": [
+      425,
+      1060,
+      600,
+      640
+     ],
+     "lignes": 13,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.36,
+     "taille": 40.5
+    }
+   ],
+   "en": {
+    "liste": "*BILATERAL (strength base)*\n- Back squat\n- Leg press\n- Hack squat\n\n\n*UNILATERAL (fixes imbalances)*\n- Bulgarian split squat\n- Step-up\n- Walking lunge",
+    "titre2": "The part nobody tells you about quads:",
+    "p": "A muscle only grows if you eat enough to build it, and that part happens in the kitchen. What actually changed things for me: tracking my plates with the *Calyra app.* One photo, and I see my calories and protein for the day.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "liste": "*KÉTOLDALI (az erő alapja)*\n- Guggolás rúddal\n- Leg press\n- Hack guggolás\n\n\n*EGYOLDALI (kiegyensúlyoz)*\n- Bolgár guggolás\n- Fellépés\n- Kitörés sétálva",
+    "titre2": "Amit senki nem mond el a combizomról:",
+    "p": "Az izom csak akkor nő, ha eleget eszel hozzá, és ez a konyhában dől el. Ami nálam tényleg mindent megváltoztatott: a *Calyra alkalmazással* követem a tányéromat. Egy fotó, és látom a napi kalóriát és fehérjét.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "liste": "*BILATERALNO (osnova snage)*\n- Čučanj sa šipkom\n- Leg press\n- Hack čučanj\n\n\n*UNILATERALNO (ispravlja disbalans)*\n- Bugarski čučanj\n- Step-up\n- Iskoraci u hodu",
+    "titre2": "Ono što ti niko ne kaže o kvadricepsima:",
+    "p": "Mišić raste samo ako jedeš dovoljno da ga izgradiš, a to se rešava u kuhinji. Ono što je meni zaista sve promenilo: pratim svoje obroke u *aplikaciji Calyra.* Jedna fotografija i vidim kalorije i proteine za taj dan.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "liste": "*BILATERALE (base di forza)*\n- Back squat\n- Leg press\n- Hack squat\n\n\n*UNILATERALE (corregge gli squilibri)*\n- Affondi bulgari\n- Step-up\n- Affondi camminati",
+    "titre2": "Quello che nessuno ti dice sui quadricipiti:",
+    "p": "Un muscolo cresce solo se mangi abbastanza per costruirlo, e questo si decide in cucina. Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con *l’app Calyra.* Una foto, e vedo calorie e proteine della giornata.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "liste": "*BILATERAL (baza de forță)*\n- Genuflexiuni cu bara\n- Leg press\n- Hack squat\n\n\n*UNILATERAL (corectează dezechilibrele)*\n- Fandări bulgărești\n- Step-up\n- Fandări din mers",
+    "titre2": "Ce nu-ți spune nimeni despre cvadricepși:",
+    "p": "Un mușchi crește doar dacă mănânci destul ca să-l construiești, iar asta se decide în bucătărie. Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în *aplicația Calyra.* O poză și văd caloriile și proteinele din ziua aceea.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "liste": "*BILATERAL (base de força)*\n- Agachamento livre\n- Leg press\n- Hack squat\n\n\n*UNILATERAL (corrige desequilíbrios)*\n- Agachamento búlgaro\n- Step-up\n- Avanço caminhando",
+    "titre2": "O que ninguém te conta sobre quadríceps:",
+    "p": "O músculo só cresce se você come o suficiente pra construir, e isso se resolve na cozinha. O que realmente mudou tudo pra mim: registrar meus pratos no *app Calyra.* Uma foto e eu vejo as calorias e a proteína do dia.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "liste": "*ÇİFT TARAFLI (güç temeli)*\n- Back squat\n- Leg press\n- Hack squat\n\n\n*TEK TARAFLI (dengesizliği düzeltir)*\n- Bulgarian split squat\n- Step-up\n- Yürüyerek lunge",
+    "titre2": "Ön bacak kasları hakkında kimsenin söylemediği:",
+    "p": "Kas ancak onu inşa edecek kadar yediğinde büyür ve bu mutfakta belirlenir. Benim için her şeyi gerçekten değiştiren şey: tabaklarımı *Calyra uygulamasıyla* takip etmek. Bir fotoğraf ve günün kalorisini ve proteinini görüyorum.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7701157303159983390/4.jpg",
+   "zones": [
+    {
+     "id": "corps",
+     "type": "efface",
+     "box": [
+      40,
+      140,
+      1010,
+      1680
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#111111",
+     "box": [
+      90,
+      163,
+      940,
+      230
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.28,
+     "taille": 56
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "notes",
+     "policeAccent": "notesGras",
+     "couleur": "#111111",
+     "accent": "#111111",
+     "box": [
+      93,
+      450,
+      900,
+      1330
+     ],
+     "lignes": 26,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.3,
+     "taille": 40.5
+    }
+   ],
+   "en": {
+    "titre": "Also, if you notice one leg working harder than the other, take note of these 3 things:",
+    "p": "*1- Add one unilateral exercise per session.*\nTraining one leg at a time stops your dominant leg from compensating for the other.\n\n*2- Always start with your weaker leg.*\nThat way it gets the same intensity as the stronger one, not just what's left over.\n\n*3- Alternate bilateral and unilateral through your week.*\nYou already know both types of exercise exist; now you need to know when to use each one.\n\nSave this for your next leg day."
+   },
+   "hu": {
+    "titre": "Ha pedig azt veszed észre, hogy az egyik lábad jobban dolgozik, jegyezd meg ezt a 3 dolgot:",
+    "p": "*1- Edzésenként egy egyoldali gyakorlat.*\nHa egyszerre egy lábat edzel, az erősebbik nem tudja kisegíteni a másikat.\n\n*2- Mindig a gyengébb lábaddal kezdj.*\nÍgy az is ugyanazt az intenzitást kapja, nem csak azt, ami a végére marad.\n\n*3- Váltogasd a kétoldali és az egyoldali gyakorlatokat a héten.*\nMár tudod, hogy mindkét fajta létezik; most azt kell tudnod, mikor melyiket használd.\n\nMentsd el a következő lábnapra."
+   },
+   "sr": {
+    "titre": "I ako primetiš da jedna noga radi više od druge, zapamti ove 3 stvari:",
+    "p": "*1- Dodaj jednu unilateralnu vežbu na svakom treningu.*\nKad radiš jednu po jednu nogu, dominantna noga ne može da nadoknađuje drugu.\n\n*2- Uvek počni slabijom nogom.*\nTako i ona dobija isti intenzitet kao jača, a ne samo ono što ostane.\n\n*3- Smenjuj bilateralne i unilateralne vežbe tokom nedelje.*\nVeć znaš da postoje obe vrste vežbi; sad treba da znaš kada da koristiš koju.\n\nSačuvaj za sledeći trening nogu."
+   },
+   "it": {
+    "titre": "E se noti che una gamba lavora più dell’altra, segnati queste 3 cose:",
+    "p": "*1- Aggiungi un esercizio unilaterale per allenamento.*\nAllenare una gamba alla volta impedisce alla gamba dominante di compensare per l’altra.\n\n*2- Inizia sempre dalla gamba più debole.*\nCosì riceve la stessa intensità della più forte, non solo quello che resta.\n\n*3- Alterna bilaterale e unilaterale durante la settimana.*\nSai già che esistono entrambi i tipi di esercizio; ora devi sapere quando usare ciascuno.\n\nSalvalo per il prossimo leg day."
+   },
+   "ro": {
+    "titre": "Și dacă observi că un picior lucrează mai mult decât celălalt, notează-ți aceste 3 lucruri:",
+    "p": "*1- Adaugă un exercițiu unilateral la fiecare antrenament.*\nCând lucrezi câte un picior, piciorul dominant nu mai poate compensa pentru celălalt.\n\n*2- Începe mereu cu piciorul mai slab.*\nAșa primește aceeași intensitate ca cel puternic, nu doar ce a mai rămas.\n\n*3- Alternează bilateral și unilateral în timpul săptămânii.*\nȘtii deja că există ambele tipuri de exerciții; acum trebuie să știi când să-l folosești pe fiecare.\n\nSalvează pentru următoarea zi de picioare."
+   },
+   "pt-BR": {
+    "titre": "E se você perceber que uma perna trabalha mais que a outra, anota essas 3 coisas:",
+    "p": "*1- Coloque um exercício unilateral por treino.*\nTreinar uma perna de cada vez impede que a perna dominante compense pela outra.\n\n*2- Comece sempre pela perna mais fraca.*\nAssim ela recebe a mesma intensidade que a mais forte, e não só o que sobrou.\n\n*3- Alterne bilateral e unilateral ao longo da semana.*\nVocê já sabe que os dois tipos de exercício existem; agora precisa saber quando usar cada um.\n\nSalva pro próximo treino de perna."
+   },
+   "tr": {
+    "titre": "Bir bacağının diğerinden daha çok çalıştığını fark edersen, şu 3 şeyi not al:",
+    "p": "*1- Her antrenmana bir tek taraflı egzersiz ekle.*\nBacakları tek tek çalıştırmak, baskın bacağının diğerini telafi etmesini engeller.\n\n*2- Her zaman zayıf bacağınla başla.*\nBöylece o da güçlü bacakla aynı yoğunluğu alır, sadece geriye kalanı değil.\n\n*3- Hafta boyunca çift taraflı ve tek taraflıyı dönüşümlü yap.*\nİki egzersiz türünün de var olduğunu zaten biliyorsun; şimdi hangisini ne zaman kullanacağını bilmelisin.\n\nBir sonraki bacak günün için kaydet."
+   }
+  }
+ ]
+}

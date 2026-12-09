@@ -16,7 +16,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { appelPod, LANGUE_SOURCE, LANGUES, languesDuLabel, POD } from "./api.ts";
 import { metadonneesRestantes } from "./metadonnees.ts";
-import { contenu, estSlideSophia, type Iceberg, type Item, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
+import { contenu, estSlideSophia, type Iceberg, type Item, type Tier, languesCompletes, lirePost, RACINE, rendreSlide, textesSlide } from "./slides.ts";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -55,6 +55,8 @@ const sansAppli = langues.filter((l) => {
   const s = post.slides[sophia[0]];
   if (s.type === "item") return !contenu<Item>(s, l).telephone;
   if (s.type === "iceberg") return !contenu<Iceberg>(s, l).etages.flat().some((h) => h.image === "sophia");
+  // La grille d'une tier list finit par la recommandation de Sophia, avec son icône.
+  if (s.type === "tier") return !contenu<Tier>(s, l).sophia;
   return true;
 });
 if (sansAppli.length) throw new Error(`${id} : la slide Sophia ne montre pas l'appli (${sansAppli.join(", ")}) : un téléphone (item) ou un hobby « sophia » (iceberg)`);

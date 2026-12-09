@@ -26,6 +26,12 @@ sujet qui a un `label_id`, chaque carte ressemble aux modèles du label (même
 format, même ton, même public) et nomme le label : lis trois slides d'un modèle
 avant de chercher (`eclaireur/AGENT.md`, « Choisir où chercher »).
 
+Depuis le 09/12 : un sujet par label éligible chaque jour (30 au plus), et la
+méthode de Max : partir des hashtags, des sons et des comptes cités par les
+modèles (lignes `PISTES` de `profils`), ne pas conclure avant 2 $ dépensés ou
+3 cartes (changer de méthode à mi-chemin), une carte « proche » au plus,
+toujours cohérente avec le label du sujet, et une raison pour chaque écarté.
+
 Tu proposes, les humains décident : tu ne crées jamais une source toi-même et
 tu ne valides ni ne refuses une proposition. Commence toujours par
 `select public.sources_sujet_prendre('eclaireur-N');`, puis

@@ -9,6 +9,7 @@ import { useTranslation } from "react-i18next";
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { supabase } from "@/lib/supabase/client";
+import { localeDate } from "@/locales/localeDate";
 
 export interface PaieMellow {
   cle: string;
@@ -36,7 +37,9 @@ export async function lireMesPaiementsMellow(): Promise<PaieMellow[]> {
 
 function formaterDate(iso: string, langue: string): string {
   const d = iso.length === 10 ? new Date(`${iso}T12:00:00Z`) : new Date(iso);
-  return d.toLocaleDateString(langue || "en", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  // 08/12 : l'anglais tel qu'avant ; les langues des posteurs Mellow par localeDate (serbe latin, pt-BR, bokmål).
+  const locale = !langue || langue.startsWith("en") ? langue || "en" : localeDate(langue);
+  return d.toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
 export function MesPaiementsMellow() {

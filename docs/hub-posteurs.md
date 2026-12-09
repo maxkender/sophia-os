@@ -134,8 +134,11 @@ trois (165 sur 462) hors de la cible posée dans Allocation. Mettre Atala à
 - `hub-posteurs` n'envoie **aucune application** à `manage-users` : le corps
   est celui d'un recruteur qui n'a rien coché, sans marqueur ;
 - `manage-users` choisit donc l'application par son moteur
-  (`choisirApplicationPourCompte` : la File d'abord, puis l'application la plus
-  en retard sur sa cible dans le marché du compte), puis le label ;
+  (`choisirApplicationPourCompte` : la File d'abord, puis, depuis le 08/12,
+  l'application qui a une place de podz libre dans la langue du compte, la plus
+  en retard sur sa cible d'abord, et sinon l'application la plus en retard sur
+  sa cible dans le marché du compte), puis le label (voir
+  `docs/applications.md` § 6, « Podz d'abord ») ;
 - interrupteur « Le moteur choisit l'application » éteint, ou aucune cible
   posée : le compte part sur Sophia, comme pour toute recrue ;
 - la demande du site reste lue et rangée dans `hub_posteurs.applications`

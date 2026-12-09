@@ -1,0 +1,733 @@
+{
+ "id": "bm-023",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695054241534168342",
+  "vues": 397500,
+  "publie_le": "2026-10-10",
+  "accroche": "Sports Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "sports tierlist for optimal health",
+  "it": "tierlist degli sport per la salute",
+  "hu": "sport tierlist az egészségért",
+  "sr": "tierlista sportova za zdravlje",
+  "ro": "tierlist sporturi pentru sănătate",
+  "de": "sport tierlist für deine gesundheit",
+  "tr": "sağlık için spor tier listesi"
+ },
+ "legendes": {
+  "en": "which one do you play? 🎾 #sports #health #longevity #biohacking #fitness",
+  "it": "tu quale pratichi? 🎾 #sport #salute #longevità #biohacking #fitness",
+  "hu": "te melyiket űzöd? 🎾 #sport #egészség #hosszúélet #biohacking #fitness",
+  "sr": "koji ti treniraš? 🎾 #sport #zdravlje #dugovečnost #biohacking #fitnes",
+  "ro": "tu pe care îl practici? 🎾 #sport #sănătate #longevitate #biohacking #fitness",
+  "de": "welchen spielst du? 🎾 #sport #gesundheit #langlebigkeit #biohacking #fitness",
+  "tr": "sen hangisini yapıyorsun? 🎾 #spor #sağlık #uzunömür #biohacking #fitness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 09/12 (règle du 6/12, ROUTINE 4.4) du post prouvé de @thebiomechanic « Sports Tierlist For Optimal Health (Science based) ». Écrit d’abord en full test (npm run boite n’affichait aucun post à refaire), refusé par le guichet (remakes_a_faire : 20 posts prouvés à refaire) : déposé en remake, sans type_bleo, le lien du post en source. Ses full tests passés (bmc-001, bmc-003, bmc-013, bmc-014) ne comptaient pas comme remake. Gabarit de son post « Sports Tierlist For Optimal Health (Science based) » (397,5 k vues, 10/10, 11 slides) : couverture tête, croquis cardio (déjà dans l’atelier, pas de clé Seedream dans la session), jauge CORTISOL ; un élément par slide de F à S, 11 slides comme lui. Le classement suit l’étude Copenhagen City Heart (Schnohr et al., Mayo Clinic Proceedings 2018 : années de vie gagnées par rapport aux inactifs, suivi de 25 ans : tennis 9,7 ; badminton 6,2 ; football 4,7 ; vélo 3,7 ; natation 3,4 ; jogging 3,2 ; calisthenics 3,1 ; salle de sport 1,5 ; les auteurs avancent le lien social). Sports de raquette : Oja et al., British Journal of Sports Medicine 2017 (80 306 adultes britanniques, mortalité toutes causes −47 % pour les sports de raquette, le plus fort des six sports). Assis longtemps : Ekelund et al., Lancet 2016 (60 à 75 min d’activité modérée par jour effacent l’essentiel du risque lié au temps assis). Badminton remplacé par « Racquet Sports » : aucune photo de badminton dans la banque. Élément Calyra (slide 8, second A tier) « Eating Enough To Play » : photo de repas de la banque (bol riz, poulet, brocoli), sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md) ; glucides pour jouer, protéines pour récupérer (consensus de nutrition sportive). Photos rejetées : un salon avec un match projeté (marques Emirates, BNP Paribas lisibles), deux coureuses sur un court (bandes Asics), un tapis de yoga au logo lisible. Rien de médical, aucun chiffre promis : des associations d’études d’observation, dites comme telles (« lived about… longer than inactive people »).",
+ "banque": {
+  "images/banque/sp-canape.jpg": "08340823-3148-4758-8db7-b569aeb0455d",
+  "images/banque/sp-gym.jpg": "04bff6fb-e595-4566-b24f-5f85f697a189",
+  "images/banque/sp-calisthenie.jpg": "f5450c92-0cbe-4dbd-97c5-f22fb461b492",
+  "images/banque/sp-jogging.jpg": "8844ed39-0371-4951-8df6-ae3045857c2b",
+  "images/banque/sp-nage.jpg": "0ab2e38d-ebec-46c0-a876-ddcb299754c1",
+  "images/banque/sp-velo.jpg": "18ca525f-b5c4-491c-b37a-25b253f11982",
+  "images/banque/sp-foot.jpg": "00459fb6-9fa9-4fd7-ac77-93150c291518",
+  "images/banque/sp-repas.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
+  "images/banque/sp-raquette.jpg": "3cfedf52-ac0e-4829-ad5b-8d7e03911acd",
+  "images/banque/sp-tennis.jpg": "3d6e91ed-80ca-44b5-9f21-396559ddaf0e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/cardio.jpg",
+   "en": {
+    "lignes": [
+     "Sports Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist degli Sport",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Sport Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Sportova",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Sporturi",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Sport Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Spor Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-canape.jpg",
+   "cadrage": {
+    "y": 0.75
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Watching Sports On The Couch",
+    "paragraphes": [
+     "Hours of sitting slow your blood flow and your blood sugar control, even when you know every score by heart.",
+     "About an hour of brisk movement a day cancels most of the risk of long sitting. Watch the match, then go play one."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Guardare lo Sport dal Divano",
+    "paragraphes": [
+     "Ore seduto rallentano la circolazione e il controllo della glicemia, anche se conosci ogni risultato a memoria.",
+     "Circa un'ora di movimento sostenuto al giorno annulla gran parte del rischio di stare seduti a lungo. Guarda la partita, poi vai a giocarne una."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Sportnézés a Kanapéról",
+    "paragraphes": [
+     "Az órákig tartó ülés lassítja a vérkeringést és a vércukor szabályozását, akkor is, ha minden eredményt fejből tudsz.",
+     "Napi kb. egy óra lendületes mozgás eltünteti a hosszú ülés kockázatának nagy részét. Nézd meg a meccset, aztán menj, játssz egyet."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Gledanje Sporta sa Kauča",
+    "paragraphes": [
+     "Sati sedenja usporavaju cirkulaciju i kontrolu šećera u krvi, čak i kad znaš svaki rezultat napamet.",
+     "Oko sat vremena žustrog kretanja dnevno poništava veći deo rizika dugog sedenja. Pogledaj utakmicu, pa idi odigraj jednu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Sport Privit de pe Canapea",
+    "paragraphes": [
+     "Orele de stat jos îți încetinesc circulația și controlul glicemiei, chiar dacă știi fiecare scor pe de rost.",
+     "Cam o oră de mișcare alertă pe zi anulează cea mai mare parte din riscul statului mult jos. Uită-te la meci, apoi du-te și joacă unul."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Sport vom Sofa aus",
+    "paragraphes": [
+     "Stundenlanges Sitzen bremst deinen Kreislauf und deine Blutzuckerkontrolle, auch wenn du jedes Ergebnis auswendig kennst.",
+     "Etwa eine Stunde zügige Bewegung am Tag hebt den Großteil des Risikos von langem Sitzen auf. Schau das Spiel, dann geh selbst eins spielen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Koltuktan Spor İzlemek",
+    "paragraphes": [
+     "Saatlerce oturmak kan dolaşımını ve kan şekeri kontrolünü yavaşlatır, her skoru ezbere bilsen bile.",
+     "Günde yaklaşık bir saat tempolu hareket, uzun oturmanın riskinin büyük kısmını siler. Maçı izle, sonra git bir tane oyna."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-gym.jpg",
+   "cadrage": {
+    "y": 0.22
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Gym Sessions Alone",
+    "paragraphes": [
+     "Lifting builds strength, and strength matters. But in a 25-year Danish study, gym-goers gained the least extra life of all sports: about 1.5 years.",
+     "The researchers point to what's missing: other people. Bring a friend or join a class."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Palestra da Solo",
+    "paragraphes": [
+     "Sollevare pesi costruisce forza, e la forza conta. Ma in uno studio danese di 25 anni, chi andava in palestra ha guadagnato meno vita di tutti gli sport: circa 1,5 anni.",
+     "I ricercatori indicano cosa manca: le altre persone. Porta un amico o iscriviti a un corso."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Edzőterem Egyedül",
+    "paragraphes": [
+     "A súlyzózás erőt épít, és az erő számít. De egy 25 éves dán kutatásban az edzőtermesek nyerték a legkevesebb plusz életet: kb. 1,5 évet.",
+     "A kutatók szerint ami hiányzik: a többi ember. Vigyél egy barátot, vagy menj csoportos órára."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Teretana Sam",
+    "paragraphes": [
+     "Dizanje tegova gradi snagu, a snaga je važna. Ali u danskoj studiji od 25 godina, oni iz teretane dobili su najmanje dodatnog života od svih sportova: oko 1,5 godinu.",
+     "Istraživači ukazuju na ono što fali: drugi ljudi. Povedi prijatelja ili se upiši na grupni trening."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Sala de Forță, Singur",
+    "paragraphes": [
+     "Greutățile construiesc forță, iar forța contează. Dar într-un studiu danez de 25 de ani, cei de la sală au câștigat cei mai puțini ani dintre toate sporturile: cam 1,5.",
+     "Cercetătorii arată ce lipsește: ceilalți oameni. Vino cu un prieten sau intră la o clasă."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Allein im Gym",
+    "paragraphes": [
+     "Krafttraining baut Kraft auf, und Kraft zählt. Doch in einer 25-jährigen dänischen Studie gewannen Studiogänger die wenigsten Lebensjahre aller Sportarten: etwa 1,5.",
+     "Die Forscher nennen, was fehlt: andere Menschen. Nimm einen Freund mit oder geh in einen Kurs."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Spor Salonunda Tek Başına",
+    "paragraphes": [
+     "Ağırlık kaldırmak güç kazandırır ve güç önemlidir. Ama 25 yıllık bir Danimarka araştırmasında salona gidenler tüm sporlar içinde en az ek ömrü kazandı: yaklaşık 1,5 yıl.",
+     "Araştırmacılar eksik olanı gösteriyor: diğer insanlar. Bir arkadaş getir ya da bir derse katıl."
+    ]
+   },
+   "format": "carre"
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-calisthenie.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Home Calisthenics",
+    "paragraphes": [
+     "Push-ups, squats and planks build real strength with zero equipment, and every rep counts.",
+     "In the same study, calisthenics added about 3.1 years. Solid, but alone in your living room, it stays C."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Calisthenics a Casa",
+    "paragraphes": [
+     "Flessioni, squat e plank costruiscono vera forza senza attrezzi, e ogni ripetizione conta.",
+     "Nello stesso studio, la calisthenics ha aggiunto circa 3,1 anni. Solida, ma da solo in salotto resta C."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Testsúlyos Edzés Otthon",
+    "paragraphes": [
+     "A fekvőtámasz, a guggolás és a plank eszköz nélkül épít valódi erőt, és minden ismétlés számít.",
+     "Ugyanebben a kutatásban ez kb. 3,1 évet adott. Jó, de egyedül a nappaliban C marad."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Kalistenika Kod Kuće",
+    "paragraphes": [
+     "Sklekovi, čučnjevi i plank grade pravu snagu bez opreme, i svako ponavljanje se računa.",
+     "U istoj studiji kalistenika je donela oko 3,1 godinu. Solidno, ali sam u dnevnoj sobi ostaje C."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Calistenie Acasă",
+    "paragraphes": [
+     "Flotările, genuflexiunile și planșa construiesc forță reală fără echipament, și fiecare repetare contează.",
+     "În același studiu, calistenia a adăugat cam 3,1 ani. Solid, dar singur în sufragerie rămâne C."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Calisthenics zu Hause",
+    "paragraphes": [
+     "Liegestütze, Kniebeugen und Planks bauen echte Kraft auf, ganz ohne Geräte, und jede Wiederholung zählt.",
+     "In derselben Studie brachte Calisthenics etwa 3,1 Jahre. Solide, aber allein im Wohnzimmer bleibt es C."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Evde Kalistenik",
+    "paragraphes": [
+     "Şınav, squat ve plank ekipmansız gerçek güç kazandırır ve her tekrar sayılır.",
+     "Aynı araştırmada kalistenik yaklaşık 3,1 yıl ekledi. Sağlam, ama oturma odasında tek başına C'de kalır."
+    ]
+   },
+   "format": "carre"
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-jogging.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Jogging Alone",
+    "paragraphes": [
+     "Running builds your heart and your aerobic base like almost nothing else.",
+     "Joggers lived about 3.2 years longer than inactive people. The sports at the top of the study were all played with others."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Corsa da Solo",
+    "paragraphes": [
+     "Correre allena il cuore e la base aerobica come quasi nient'altro.",
+     "Chi correva viveva circa 3,2 anni in più degli inattivi. Gli sport in cima allo studio si giocavano tutti con altri."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Kocogás Egyedül",
+    "paragraphes": [
+     "A futás úgy építi a szívet és az aerob alapot, mint szinte semmi más.",
+     "A kocogók kb. 3,2 évvel éltek tovább az inaktívaknál. A lista élén álló sportokat mind másokkal játszották."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Džogiranje Sam",
+    "paragraphes": [
+     "Trčanje gradi srce i aerobnu bazu kao skoro ništa drugo.",
+     "Oni koji džogiraju živeli su oko 3,2 godine duže od neaktivnih. Svi sportovi na vrhu studije igrali su se sa drugima."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Jogging Singur",
+    "paragraphes": [
+     "Alergarea îți construiește inima și baza aerobă ca aproape nimic altceva.",
+     "Cei care alergau au trăit cam 3,2 ani mai mult decât cei inactivi. Sporturile din vârful studiului se jucau toate cu alții."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Allein Joggen",
+    "paragraphes": [
+     "Laufen stärkt dein Herz und deine aerobe Basis wie kaum etwas anderes.",
+     "Jogger lebten etwa 3,2 Jahre länger als Inaktive. Die Sportarten an der Spitze der Studie spielte man alle mit anderen."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Tek Başına Koşu",
+    "paragraphes": [
+     "Koşu kalbini ve aerobik temelini neredeyse hiçbir şeyin yapamadığı kadar geliştirir.",
+     "Koşanlar hareketsizlerden yaklaşık 3,2 yıl daha uzun yaşadı. Araştırmanın zirvesindeki sporların hepsi başkalarıyla oynanıyordu."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-nage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Swimming",
+    "paragraphes": [
+     "Swimming trains your heart and every big muscle, with almost no impact on your joints.",
+     "About 3.4 extra years in the study. Great at any age, it only misses A because you swim it alone."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Nuoto",
+    "paragraphes": [
+     "Il nuoto allena il cuore e tutti i grandi muscoli, quasi senza impatto sulle articolazioni.",
+     "Circa 3,4 anni in più nello studio. Ottimo a ogni età, manca la A solo perché nuoti da solo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Úszás",
+    "paragraphes": [
+     "Az úszás a szívet és minden nagy izmot edz, szinte semmi terhelés nélkül az ízületeken.",
+     "Kb. 3,4 plusz év a kutatásban. Bármely korban remek, csak azért nem A, mert egyedül úszod."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Plivanje",
+    "paragraphes": [
+     "Plivanje trenira srce i sve velike mišiće, skoro bez opterećenja za zglobove.",
+     "Oko 3,4 godine više u studiji. Odlično u svakom uzrastu, A propušta samo zato što plivaš sam."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Înot",
+    "paragraphes": [
+     "Înotul îți antrenează inima și toți mușchii mari, aproape fără impact pe articulații.",
+     "Cam 3,4 ani în plus în studiu. Excelent la orice vârstă, ratează A doar pentru că înoți singur."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Schwimmen",
+    "paragraphes": [
+     "Schwimmen trainiert dein Herz und jeden großen Muskel, fast ohne Belastung für die Gelenke.",
+     "Etwa 3,4 Jahre mehr in der Studie. Top in jedem Alter, verpasst A nur, weil du allein schwimmst."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Yüzme",
+    "paragraphes": [
+     "Yüzme kalbini ve tüm büyük kasları çalıştırır, eklemlere neredeyse hiç yük bindirmeden.",
+     "Araştırmada yaklaşık 3,4 yıl fazladan. Her yaşta harika, A'yı sadece tek başına yüzdüğün için kaçırır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-velo.jpg",
+   "cadrage": {
+    "y": 0.68
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Cycling",
+    "paragraphes": [
+     "Cycling builds your legs and your heart, and it fits into daily life: to work, to the shops, to a friend's place.",
+     "Cyclists gained about 3.7 years. Ride as transport and you train without finding extra time."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Bicicletta",
+    "paragraphes": [
+     "La bici allena gambe e cuore, e si inserisce nella vita di tutti i giorni: al lavoro, a fare la spesa, da un amico.",
+     "Chi pedalava ha guadagnato circa 3,7 anni. Usala per spostarti e ti alleni senza cercare tempo extra."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kerékpározás",
+    "paragraphes": [
+     "A biciklizés lábat és szívet épít, és belefér a hétköznapokba: munkába, boltba, egy baráthoz.",
+     "A kerékpárosok kb. 3,7 évet nyertek. Közlekedj vele, és úgy edzel, hogy nem kell külön időt keresned."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Biciklizam",
+    "paragraphes": [
+     "Vožnja bicikla gradi noge i srce, i uklapa se u svakodnevicu: do posla, do prodavnice, do prijatelja.",
+     "Biciklisti su dobili oko 3,7 godina. Vozi ga kao prevoz i treniraš bez traženja dodatnog vremena."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Ciclism",
+    "paragraphes": [
+     "Bicicleta îți construiește picioarele și inima și intră în viața de zi cu zi: la muncă, la magazin, la un prieten.",
+     "Cicliștii au câștigat cam 3,7 ani. Folosește-o ca transport și te antrenezi fără să cauți timp în plus."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Radfahren",
+    "paragraphes": [
+     "Radfahren stärkt Beine und Herz und passt in den Alltag: zur Arbeit, zum Einkaufen, zu Freunden.",
+     "Radfahrer gewannen etwa 3,7 Jahre. Nutz das Rad als Verkehrsmittel und du trainierst, ohne extra Zeit zu suchen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bisiklet",
+    "paragraphes": [
+     "Bisiklet bacaklarını ve kalbini güçlendirir, günlük hayata da sığar: işe, markete, bir arkadaşına.",
+     "Bisikletçiler yaklaşık 3,7 yıl kazandı. Ulaşım için kullan, ekstra zaman aramadan antrenman yap."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-foot.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Football With Friends",
+    "paragraphes": [
+     "Football mixes sprints, jogging and quick turns, so your heart works across the whole range.",
+     "Players gained about 4.7 years. A weekly game trains your body and your social life at once."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Calcio con gli Amici",
+    "paragraphes": [
+     "Il calcio mescola scatti, corsa leggera e cambi di direzione, così il cuore lavora su tutta la gamma.",
+     "I giocatori hanno guadagnato circa 4,7 anni. Una partita a settimana allena il corpo e la vita sociale insieme."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Foci a Barátokkal",
+    "paragraphes": [
+     "A foci vegyíti a sprintet, a kocogást és a gyors irányváltásokat, így a szíved a teljes tartományban dolgozik.",
+     "A játékosok kb. 4,7 évet nyertek. Egy heti meccs egyszerre edzi a tested és a társasági életed."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Fudbal sa Društvom",
+    "paragraphes": [
+     "Fudbal meša sprintove, lagano trčanje i brze promene pravca, pa srce radi u celom opsegu.",
+     "Igrači su dobili oko 4,7 godina. Jedna utakmica nedeljno trenira i telo i društveni život."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Fotbal cu Prietenii",
+    "paragraphes": [
+     "Fotbalul amestecă sprinturi, alergare ușoară și schimbări rapide de direcție, așa că inima lucrează pe toată plaja.",
+     "Jucătorii au câștigat cam 4,7 ani. Un meci pe săptămână îți antrenează corpul și viața socială deodată."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Fußball mit Freunden",
+    "paragraphes": [
+     "Fußball mischt Sprints, lockeres Laufen und schnelle Richtungswechsel, so arbeitet dein Herz im ganzen Bereich.",
+     "Spieler gewannen etwa 4,7 Jahre. Ein Spiel pro Woche trainiert Körper und Sozialleben zugleich."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Arkadaşlarla Futbol",
+    "paragraphes": [
+     "Futbol sprint, hafif koşu ve hızlı yön değişimlerini karıştırır, böylece kalbin tüm aralıkta çalışır.",
+     "Oyuncular yaklaşık 4,7 yıl kazandı. Haftada bir maç hem bedenini hem sosyal hayatını çalıştırır."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/sp-repas.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Eating Enough To Play",
+    "paragraphes": [
+     "Playing on an empty tank makes you slower and your recovery longer. Your muscles need carbs to play and protein to rebuild.",
+     "I snap my post-game meal with the Calyra app: it estimates the calories and protein, so I know I ate enough to recover."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Mangiare Abbastanza per Giocare",
+    "paragraphes": [
+     "Giocare a serbatoio vuoto ti rende più lento e allunga il recupero. I muscoli vogliono carboidrati per giocare e proteine per ricostruirsi.",
+     "Fotografo il pasto dopo la partita con l'app Calyra: stima calorie e proteine, così so di aver mangiato abbastanza per recuperare."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Elég Étel a Játékhoz",
+    "paragraphes": [
+     "Üres tankkal játszani lassabbá tesz és elnyújtja a regenerációt. Az izmoknak szénhidrát kell a játékhoz és fehérje az újjáépüléshez.",
+     "Lefotózom a meccs utáni étkezésem a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, hogy eleget ettem a regenerációhoz."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dovoljno Hrane za Igru",
+    "paragraphes": [
+     "Igranje na prazan rezervoar te usporava i produžava oporavak. Mišićima trebaju ugljeni hidrati za igru i proteini za obnovu.",
+     "Slikam obrok posle utakmice aplikacijom Calyra: proceni kalorije i proteine, pa znam da sam pojeo dovoljno za oporavak."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Destulă Mâncare ca Să Joci",
+    "paragraphes": [
+     "Să joci cu rezervorul gol te face mai lent și îți lungește recuperarea. Mușchii au nevoie de carbohidrați ca să joace și de proteine ca să se refacă.",
+     "Îmi fotografiez masa de după meci cu aplicația Calyra: estimează caloriile și proteinele, așa știu că am mâncat destul ca să mă refac."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Genug Essen zum Spielen",
+    "paragraphes": [
+     "Mit leerem Tank zu spielen macht dich langsamer und verlängert die Erholung. Muskeln brauchen Kohlenhydrate zum Spielen und Eiweiß zum Aufbauen.",
+     "Ich fotografiere mein Essen nach dem Spiel mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, dass ich genug für die Erholung gegessen habe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Oynamaya Yetecek Kadar Ye",
+    "paragraphes": [
+     "Boş depoyla oynamak seni yavaşlatır ve toparlanmayı uzatır. Kasların oynamak için karbonhidrata, onarım için proteine ihtiyaç duyar.",
+     "Maç sonrası yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, toparlanmaya yetecek kadar yediğimi bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-raquette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Racquet Sports",
+    "paragraphes": [
+     "In a study of 80,000 British adults, racquet sports came with the biggest drop in early death of all sports studied: about 47%.",
+     "Padel, squash, badminton: short sprints, quick reactions and someone to play against every week."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Sport di Racchetta",
+    "paragraphes": [
+     "In uno studio su 80.000 adulti britannici, gli sport di racchetta hanno mostrato il calo più grande di morte precoce tra tutti gli sport studiati: circa il 47%.",
+     "Padel, squash, badminton: scatti brevi, reazioni rapide e qualcuno da sfidare ogni settimana."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Ütős Sportok",
+    "paragraphes": [
+     "Egy 80 000 brit felnőttet vizsgáló kutatásban az ütős sportoknál volt a legnagyobb a korai halálozás csökkenése: kb. 47%.",
+     "Padel, squash, tollaslabda: rövid sprintek, gyors reakciók és valaki, akivel minden héten játszol."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Sportovi sa Reketom",
+    "paragraphes": [
+     "U studiji na 80.000 odraslih Britanaca, sportovi sa reketom doneli su najveći pad prerane smrti od svih ispitanih sportova: oko 47%.",
+     "Padel, skvoš, badminton: kratki sprintovi, brze reakcije i neko protiv koga igraš svake nedelje."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Sporturi cu Rachetă",
+    "paragraphes": [
+     "Într-un studiu pe 80.000 de adulți britanici, sporturile cu rachetă au venit cu cea mai mare scădere a deceselor premature dintre toate sporturile studiate: cam 47%.",
+     "Padel, squash, badminton: sprinturi scurte, reacții rapide și cineva cu care joci în fiecare săptămână."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Schlägersport",
+    "paragraphes": [
+     "In einer Studie mit 80.000 britischen Erwachsenen senkten Schlägersportarten das Risiko eines frühen Todes am stärksten von allen untersuchten Sportarten: um etwa 47 %.",
+     "Padel, Squash, Badminton: kurze Sprints, schnelle Reaktionen und jede Woche jemand zum Spielen."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Raket Sporları",
+    "paragraphes": [
+     "80.000 İngiliz yetişkinle yapılan bir araştırmada, raket sporları incelenen tüm sporlar arasında erken ölümde en büyük düşüşü gösterdi: yaklaşık %47.",
+     "Padel, squash, badminton: kısa sprintler, hızlı tepkiler ve her hafta karşında oynayacak biri."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/sp-tennis.jpg",
+   "cadrage": {
+    "y": 0.45
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Tennis",
+    "paragraphes": [
+     "Tennis came out on top of the 25-year Copenhagen study: about 9.7 extra years compared with inactive people.",
+     "Sprints, strategy and a partner across the net. The researchers think the social side is part of the secret."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Tennis",
+    "paragraphes": [
+     "Il tennis è in cima allo studio di Copenaghen durato 25 anni: circa 9,7 anni in più rispetto agli inattivi.",
+     "Scatti, strategia e un compagno oltre la rete. Per i ricercatori, il lato sociale è parte del segreto."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Tenisz",
+    "paragraphes": [
+     "A tenisz végzett az élen a 25 éves koppenhágai kutatásban: kb. 9,7 plusz év az inaktívakhoz képest.",
+     "Sprintek, taktika és egy partner a háló túloldalán. A kutatók szerint a társas oldal a titok része."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Tenis",
+    "paragraphes": [
+     "Tenis je na vrhu kopenhaške studije od 25 godina: oko 9,7 godina više u odnosu na neaktivne.",
+     "Sprintovi, strategija i partner preko mreže. Istraživači misle da je društvena strana deo tajne."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Tenis",
+    "paragraphes": [
+     "Tenisul a ieșit pe primul loc în studiul de 25 de ani din Copenhaga: cam 9,7 ani în plus față de cei inactivi.",
+     "Sprinturi, strategie și un partener de partea cealaltă a fileului. Cercetătorii cred că latura socială e parte din secret."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Tennis",
+    "paragraphes": [
+     "Tennis landete ganz oben in der 25-jährigen Kopenhagener Studie: etwa 9,7 Jahre mehr als Inaktive.",
+     "Sprints, Taktik und ein Partner auf der anderen Seite des Netzes. Die Forscher halten das Soziale für einen Teil des Geheimnisses."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Tenis",
+    "paragraphes": [
+     "Tenis 25 yıllık Kopenhag araştırmasında zirveye çıktı: hareketsizlere göre yaklaşık 9,7 yıl fazla.",
+     "Sprintler, strateji ve filenin karşısında bir partner. Araştırmacılara göre sosyal taraf sırrın bir parçası."
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 import {
-  controleSolde, corpsTache, dateMellow, filtrerAuto, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
+  bonusPayableAuto, controleSolde, corpsTache, dateMellow, filtrerAuto, texteMellow, deviseSolde, deviseSoldeLue, type LigneTache, lectureTache, lirePosteurs, payerLignes,
   type PosteurMellow, rapprocher, SOURCE_DEJA_PAYEE, sourceDejaPayee, trierLignes,
 } from "./mellow_paie.ts";
 
@@ -26,7 +26,16 @@ Deno.test("corpsTache : que des signes acceptés par Mellow (08/12, HTTP 422 sur
     { id: "y", poster_id: "p", cle: "bonus:1", montant: 5, devise: "USD", tache_uuid: null, statut: "a_creer", libelle: "Week 30/11 – 06/12 ($14) & bonus!" },
     42, 3086);
   assertEquals(permis.test(b.title), true, b.title);
-  assertEquals(texteMellow("Week 30/11 – 06/12 ($14) & bonus!"), "Week 30-11 - 06-12 (14) bonus");
+  assertEquals(texteMellow("Week 30/11 – 06/12 ($14) & bonus!"), "Week 30-11 - 06-12 (14) reward");
+});
+
+Deno.test("corpsTache : jamais le mot « bonus », refusé par Mellow (08/12, HTTP 422 sur les parrainages)", () => {
+  const c = corpsTache(
+    { id: "z", poster_id: "p", cle: "bonus:236efd11-3cab-4151-ab24-773123d4b014", montant: 3, devise: "USD", tache_uuid: null, statut: "a_creer" },
+    42, 3086, new Date("2026-12-08T18:00:00Z"));
+  for (const v of [c.title, c.description, ...c.attributes.map((a) => a.value)]) assertEquals(/bonus/i.test(v), false, v);
+  assertEquals(c.title, "Vik Studios - reward:236efd11-3cab-4151-ab24-773123d4b014");
+  assertEquals(texteMellow("Referral BONUSES"), "Referral reward");
 });
 
 // ---- 03/12 : la source relue juste avant de payer (jamais deux paiements) ----
@@ -92,7 +101,7 @@ Deno.test("sourceDejaPayee : rien de payé ailleurs → null", async () => {
 Deno.test("sourceDejaPayee : bonus, Ruul, Upwork, autre ligne Mellow", async () => {
   const { client } = fauxClient({
     bonus: [{ id: "b1", statut: "paye", paye_at: "x" }, { id: "b2", statut: "a_payer", paye_at: null }],
-    ruul_paiements: [{ id: "r1", poster_id: "p2", semaine: "2026-11-09", statut: "paye", paye_at: "x" }],
+    ruul_paiements: [{ id: "r1", poster_id: "p2", semaine: "2026-11-09", statut: "paye", paye_at: "x", montant: 10 }],
     paie_semaines: [{ poster_id: "p3", semaine: "2026-11-23", paye_at: "x" }],
     mellow_taches: [{ id: "autre", poster_id: "p4", semaine: "2026-11-23", source: "reste_ruul", statut: "payee" }],
   });
@@ -107,6 +116,15 @@ Deno.test("sourceDejaPayee : bonus, Ruul, Upwork, autre ligne Mellow", async () 
   assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p4" })), "semaine déjà payée via Mellow");
   // La ligne elle-même ne compte pas.
   assertEquals(await sourceDejaPayee(client, ligne({ id: "autre", poster_id: "p4" })), null);
+});
+
+Deno.test("sourceDejaPayee : une ligne Ruul « bonus seul » ne paie pas la semaine (08/12)", async () => {
+  // Cas réel : bonus manuel de 6,50 $ rangé dans une ligne Ruul de la semaine (part semaine 0 $), repris et payé sur Mellow.
+  const { client } = fauxClient({
+    ruul_paiements: [{ id: "rb", poster_id: "p5", semaine: "2026-11-30", statut: "paye", paye_at: "x", montant: 0 }],
+    mellow_taches: [{ id: "reste", poster_id: "p5", semaine: "2026-11-30", source: "reste_ruul", statut: "payee", ruul_paiement_id: "rb" }],
+  });
+  assertEquals(await sourceDejaPayee(client, ligne({ poster_id: "p5", semaine: "2026-11-30" })), null);
 });
 
 Deno.test("payerLignes : source payée ailleurs → annulée et sautée, sans appel à Mellow", async () => {
@@ -482,4 +500,13 @@ Deno.test("filtrerAuto : seules les lignes lancées par Max ; un bonus pas valid
   const lancees = new Set(["semaine:a", "bonus:1", "bonus:2", "bonus:3"]);
   assertEquals(filtrerAuto(lignes, lancees, new Set(["1", "3"])).map((l) => l.cle), ["semaine:a", "bonus:1"]);
   assertEquals(filtrerAuto(lignes, new Set(), new Set(["1", "2", "3", "4"])), []);
+});
+
+Deno.test("bonusPayableAuto : un bonus lancé par Max part même « a_valider » (plus de Valider depuis le 07/12), jamais payé ni retiré", () => {
+  assertEquals(bonusPayableAuto({ statut: "a_valider", paye_at: null }), true);
+  assertEquals(bonusPayableAuto({ statut: "a_payer", paye_at: null }), true);
+  assertEquals(bonusPayableAuto({ statut: "paye", paye_at: "2026-12-08T10:00:00Z" }), false);
+  assertEquals(bonusPayableAuto({ statut: "a_payer", paye_at: "2026-12-08T10:00:00Z" }), false);
+  assertEquals(bonusPayableAuto({ statut: "retire", paye_at: null }), false);
+  assertEquals(bonusPayableAuto({ statut: null, paye_at: null }), false);
 });

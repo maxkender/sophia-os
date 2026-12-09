@@ -116,7 +116,7 @@ if (rm) {
     full_test: "plus de remake à faire",
     sans_modele: "aucun compte modèle relevé",
   }[rm.etat] ?? rm.etat;
-  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à 10 k ou plus de ` +
+  console.log(`\nPosts prouvés à refaire (${etat}) : ${rm.restants} post(s) à refaire (par paliers de vues, le plus haut d'abord) de ` +
     `${rm.modeles.map((c) => `@${c}`).join(", ") || "aucun compte modèle"}, dont ${rm.restants_recents} récent(s) ` +
     `et ${rm.restants_50k} à 50 k ou plus ; ${rm.refaits} refait(s), ${rm.importes} déjà dans le label, ${rm.ecartes} écarté(s).`);
   console.log(`   ${rm.message}.`);

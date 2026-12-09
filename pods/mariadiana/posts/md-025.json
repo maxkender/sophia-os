@@ -18,7 +18,8 @@
   "hr": "Slike s pričom koju vam nitko ne priča",
   "lv": "Gleznas ar stāstu, ko neviens nestāsta",
   "ro": "Tablouri cu o poveste pe care nu ți-o spune nimeni",
-  "pt-BR": "Quadros com histórias que ninguém conta"
+  "pt-BR": "Quadros com histórias que ninguém conta",
+  "cs": "Obrazy s příběhem, který ti nikdo neřekne"
  },
  "legendes": {
   "en": "#arthistory #painting #gainsborough #velazquez #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #gainsborough #velazquez #muzej",
   "lv": "#mākslasvēsture #glezniecība #gainsborough #velazquez #muzejs",
   "ro": "#istoriaartei #pictura #gainsborough #velazquez #muzeu",
-  "pt-BR": "#históriadaarte #pintura #gainsborough #velazquez #museu"
+  "pt-BR": "#históriadaarte #pintura #gainsborough #velazquez #museu",
+  "cs": "#dejinyumeni #malirstvi #gainsborough #velazquez #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Quadros com histórias que ninguém conta"
+   },
+   "cs": {
+    "titre": "Obrazy s příběhem, který ti nikdo neřekne"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Grace Dalrymple Elliott",
     "texte": "era uma escocesa divorciada que virou a beldade mais comentada de Londres. Mais tarde, ela viveu a Revolução Francesa em Paris, foi jogada na prisão e escreveu um livro de memórias sobre isso. Gainsborough expôs este retrato em 1778.",
+    "artiste": "Thomas Gainsborough"
+   },
+   "cs": {
+    "titre": "Grace Dalrymple Elliottová",
+    "texte": "byla rozvedená Skotka, která se stala nejdiskutovanější krasavicí Londýna. Později zažila v Paříži francouzskou revoluci, skončila ve vězení a napsala o tom paměti. Gainsborough tento portrét vystavil roku 1778.",
     "artiste": "Thomas Gainsborough"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Mariana da Áustria",
     "texte": "deveria se casar com o primo, o príncipe herdeiro da Espanha. Quando ele morreu, ela se casou com o pai dele, o próprio tio, Filipe IV. Ela tinha catorze anos. Velázquez pintou a jovem rainha com sua peruca e seu vestido enormes.",
     "artiste": "Diego Velázquez"
+   },
+   "cs": {
+    "titre": "Marie Anna Rakouská",
+    "texte": "se měla provdat za svého bratrance, španělského následníka trůnu. Když zemřel, vzala si místo něj jeho otce, svého vlastního strýce Filipa IV. Bylo jí čtrnáct. Velázquez namaloval mladou královnu v její obrovské paruce a šatech.",
+    "artiste": "Diego Velázquez"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "A donzela apaixonada",
     "texte": "mostra um médico tomando o pulso de uma moça pálida. Todo holandês dos anos 1660 conhecia a piada: nenhum remédio cura o amor. Aprendi a ver como cada objeto do quarto entrega o segredo dela no app Artura, uma obra por dia com a sua história.",
     "artiste": "Jan Steen"
+   },
+   "cs": {
+    "titre": "Dívka nemocná láskou",
+    "texte": "ukazuje lékaře, jak měří puls bledé dívce. Každý nizozemský divák 60. let 17. století znal ten vtip: žádný lék nevyléčí lásku. V aplikaci Artura jsem se naučila vidět, jak každý předmět v místnosti prozrazuje její tajemství, jedno dílo denně s jeho příběhem.",
+    "artiste": "Jan Steen"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Os ovos quebrados",
     "texte": "parece uma simples cena de cozinha. Mas os ovos no chão representavam a inocência perdida de uma moça: uma velha confronta o rapaz que está fugindo de fininho. Greuze o pintou em Roma, em 1756.",
+    "artiste": "Jean-Baptiste Greuze"
+   },
+   "cs": {
+    "titre": "Rozbitá vejce",
+    "texte": "vypadá jako obyčejná kuchyňská scéna. Jenže vejce na podlaze představovala ztrátu dívčí nevinnosti: stará žena se staví mladému muži, který se chce vytratit. Greuze ji namaloval v Římě roku 1756.",
     "artiste": "Jean-Baptiste Greuze"
    }
   }

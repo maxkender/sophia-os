@@ -31,6 +31,9 @@ rien :
   ne lis pas la mémoire, tu réponds « Rien à prendre. » en une ligne et tu
   t'arrêtes.
 
+`eclaireur-1` seulement : à ton premier réveil du jour, avant tout le reste, tu
+fais la piste Twitter (voir « La piste Twitter (X) » plus bas).
+
 Le bouton « Lancer une recherche libre » de la Bible met dans la file un sujet
 nommé « Recherche libre » : celui qui le prend cherche librement dans son
 couloir, avec le budget et les cartes de ce sujet (et son `sujet_id` sur le
@@ -137,6 +140,35 @@ souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
 
+**Un sujet qui a un `label_id` : chaque carte RESSEMBLE aux modèles du label**
+(08/12, Max : « smart_girl doit ressembler à smart_girl »). Les modèles sont
+les comptes que nomme la consigne, sinon ses meilleures sources :
+
+```sql
+select r.handle_tiktok, p.perf_moyenne
+  from public.compte_reference_labels crl
+  join public.comptes_reference r on r.id = crl.compte_reference_id and r.is_active
+  left join public.piste_comptes_reference p on p.compte_reference_id = r.id
+ where crl.label_id = 'le label_id du sujet'
+ order by p.perf_moyenne desc nulls last limit 5;
+```
+
+- **Avant de chercher**, lis au moins trois slides d'un modèle (sa planche,
+  étape 5) : son format de slides, son ton, son public.
+- Une carte se dépose seulement si le compte a **le même format de slides, le
+  même ton et le même public** que ces modèles. Un bon compte qui ne leur
+  ressemble pas (de la psychologie ou des règles d'homme pour un label qui n'en
+  est pas, un autre public) n'est pas une carte pour ce sujet.
+- La carte porte ce `label_id`, et `pourquoi` nomme le label et le modèle
+  auquel le compte ressemble (« pour smart_girl : même format que @b3tteryou »).
+
+Depuis le 08/12 (1027), `sources_sujets_du_jour` met chaque matin (5 h 40 UTC)
+dix sujets « Sources pour le label … » dans la file : au moins deux par
+application (Sophia, Calyra, Artura…), puis les labels d'import les plus
+demandés, à réserve basse, avec peu de sources et peu de cartes récentes, à
+tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
+Chacun a 2,50 $ et 3 cartes : fais-le vite, rends-le, le suivant attend.
+
 **En recherche libre**, reste dans ton couloir :
 
 | Couloir | Ce que tu cherches | Pistes |
@@ -208,7 +240,9 @@ python3 -I eclaireur/outils/apify.py chercher --pays DE --reste 11.40 "requête 
 ```
 
 Huit requêtes au plus par lancement. `--reste` est le `reste_usd` du budget,
-moins ce que tu as dépensé depuis. **L'unité est le compte, pas le post** :
+moins ce que tu as dépensé depuis. La recherche ne rend que les posts des trois
+derniers mois (`--periode 6months` pour une niche rare), vus depuis le pays de
+`--pays` ; si ce pays échoue, l'outil relance seul vu des États-Unis. **L'unité est le compte, pas le post** :
 trouver dix fois la même accroche n'apporte rien, l'outil rend donc la liste
 des comptes qui publient des slideshows.
 
@@ -222,12 +256,16 @@ with h(x) as (select unnest(string_to_array('pseudo1 pseudo2 pseudo3', ' ')))
 select h.x,
        (select statut from public.sources_candidats c where c.handle_tiktok = h.x) as candidat,
        exists (select 1 from public.comptes_reference r where lower(ltrim(btrim(r.handle_tiktok), '@')) = h.x) as source,
-       exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte
+       exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte,
+       (select b.etape from public.bible_comptes b
+         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible
   from h;
 ```
 
-Un compte qui a une ligne (`candidat` non nul), qui est une source ou un de nos
-comptes ne se relève pas une seconde fois.
+Un compte qui a une ligne (`candidat` non nul), qui est une source, un de nos
+comptes ou **déjà dans la Bible** (`bible` non nul : À importer, Prochain batch
+ou importé) ne se relève pas une seconde fois et ne devient jamais une carte.
+(08/12, Max : cinq cartes du test étaient déjà dans « À importer ».)
 
 Écris chaque ligne « JOURNAL » de l'outil, **tout de suite après le lancement**
 (c'est elle qui fait baisser le budget des autres éclaireurs), avec ton nom et
@@ -309,15 +347,21 @@ Sur un sujet, `cartes_max` cartes au plus ; en recherche libre, cinq par jour
 (`libre.cartes_max`). Les meilleures : mieux vaut trois cartes solides que cinq
 moyennes, et zéro carte un jour sans rien de bon est une bonne journée.
 
+Chaque carte porte sa **fiche de style** (`style_profile`, depuis le 08/12) :
+la grille visuelle du compte, remplie d'après les planches (voir « La fiche de
+style » plus bas). Elle remplace le concept en texte libre : `concept` n'est
+plus qu'une ligne, la même que le `resume` de la fiche. Elle suit la carte dans
+la Bible quand Max la valide (« Fiche de style » dans le menu de la tuile).
+
 ```sql
 insert into public.sources_candidats
-  (handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, requete, agent, sujet_id)
+  (handle_tiktok, langue, sorte, label_id, concept, pourquoi, risques, score, chiffres, exemples, piste, requete, agent, sujet_id, style_profile)
 values (
   'pseudo',                      -- en minuscules, sans @
   'de',                          -- la langue des slides
   'label',                       -- ou 'concept'
   (select id from public.labels where nom = 'weird_alpha'),  -- null pour un concept
-  'faits au hasard, une phrase par slide',                    -- le format en quelques mots
+  'faits au hasard, une phrase par slide',                    -- une ligne : le `resume` de la fiche
   'Ce que le compte apporte, en deux ou trois phrases, avec ses chiffres.',
   'Ce qu''il faut savoir avant de valider. Null s''il n''y a rien.',
   78,
@@ -327,7 +371,8 @@ values (
   'accroches',                   -- la piste
   'la requête qui l''a trouvé',
   'eclaireur-1',                 -- ton nom
-  null                           -- l'id du sujet que tu tiens, null en recherche libre
+  null,                          -- l'id du sujet que tu tiens, null en recherche libre
+  '{"version": 2, "releve_le": "2026-12-08", ...}'::jsonb      -- la fiche de style (ci-dessous)
 );
 ```
 
@@ -346,6 +391,49 @@ values (
   réserve ; 60 à 69 pour un pari. En dessous de 60, ne propose pas.
 - Un concept qui ne s'importe pas le dit en toutes lettres dans `risques`
   (« un modèle pour un podz, pas une source à importer »).
+
+#### La fiche de style
+
+Remplie en français, d'après les slides lues sur les planches (rangs 1 à 3 au
+moins) et les légendes. Elle ne reprend **rien de ce que la Bible a déjà**
+(abonnés, vues, bio, langue, pays, posts) : seulement le style.
+
+```json
+{
+  "version": 2, "releve_le": "AAAA-MM-JJ", "fenetre": {"du": "AAAA-MM-JJ", "au": "AAAA-MM-JJ"},
+  "persona": {"visage_createur": "oui|non|inconnu", "visages_dans_slides": "aucun|createur|celebrites|modeles|ia",
+              "genre": "femme|homme|mixte|aucun", "age": "13-17|18-25|25-35|35+|inconnu", "ambiance": "en quelques mots"},
+  "images": {"types": ["vraie_photo|stock|capture|carte|infographie|infographie_ia|photo_ia|dessin|celebrite|oeuvre_art|texte_seul|collage"],
+             "principal": "un des types", "detail": "une ou deux phrases"},
+  "texte_image": {"couverture": T, "interieur": T},
+  "mecanique": "liste|guide|pays_ou_x|tier_list|avant_apres|comparaison|histoire|faits|citations|quiz|recette|autre: …",
+  "serie": false, "couverture": true,
+  "accroche": {"exemple": "le texte exact d'une couverture", "modele": "« [X] … »"},
+  "nb_slides": {"mediane": 8, "min": 6, "max": 10},
+  "cta": {"slide": null, "legende": null, "placement_produit": null},
+  "musique": "varie",
+  "regularite": 0.9,
+  "pub_probable": false,
+  "resume": "une phrase : ce qui rend le compte reconnaissable",
+  "preuves": ["https://www.tiktok.com/@pseudo/photo/123"]
+}
+```
+
+`T` = `{"police", "taille": "petite|moyenne|grande", "position": "haut|centre|bas|variable", "couleur",
+"contour_fond": "aucun|contour|ombre|fond", "casse": "minuscules|normale|majuscules", "mots_en_couleur", "emojis"}`.
+
+- `age` : seulement si le créateur se montre ; sinon « inconnu ».
+- `couverture` : `false` quand la slide 1 est déjà le premier point de la liste.
+- `cta` : `slide` (écrit sur une slide), `legende` (dans la légende),
+  `placement_produit` (une appli ou un produit glissé dans le post : ce n'est
+  pas un appel à l'action).
+- `musique` : « varie », ou le titre qui revient (toutes les langues de
+  « original sound » comptent pour un seul titre).
+- `regularite` : la part des slideshows lus qui ont **à la fois** la mécanique
+  et le style de couverture dominants. C'est un compte, pas une impression.
+- `pub_probable` : un placement déguisé d'appli ou de produit, ou moins de
+  0,5 % de likes par vue sur la plupart des posts.
+- `preuves` : les slideshows lus (adresses `/photo/`).
 
 Une insertion refusée (« est déjà une source », « est un de nos comptes ») est
 normale : passe au suivant.
@@ -380,15 +468,85 @@ Un sujet se rend toujours, même sans carte (« rien de bon : voilà pourquoi »
 même si Apify ou la base t'ont arrêté en route : un sujet qui reste « en cours »
 bloque ta prochaine routine dessus.
 
+## La piste Twitter (X)
+
+**En attente d'un changement de base** : la valeur `twitter` de `sorte` (journal)
+et de `piste` (cartes) n'existe pas encore. Tant qu'elle n'est pas ajoutée, le
+journal X s'écrit avec `sorte = 'recherche'`, `piste = 'exploration'` et une
+`requete` qui commence par `x: `, et les cartes avec `piste = 'exploration'`.
+
+**Qui et quand** : `eclaireur-1` seul, une fois par jour, à son premier réveil,
+avant tout le reste (sujet ou recherche libre ensuite, dans le même passage).
+1 $ au plus par jour, 30 $ par mois pour X. Le total du mois est la somme des
+`cout_usd` des lignes X de `sources_recherches` :
+
+```sql
+select coalesce(sum(cout_usd), 0) as x_mois,
+       coalesce(sum(cout_usd) filter (where jour = current_date), 0) as x_jour
+  from public.sources_recherches
+ where (sorte = 'twitter' or requete like 'x: %')
+   and jour >= date_trunc('month', current_date)::date;
+```
+
+`--reste` = le plus petit de : 1 $ − `x_jour`, 30 $ − `x_mois`, et le reste du
+budget du jour. S'il est sous 0,05 $, pas de X aujourd'hui. La ligne X compte
+dans ta dépense libre du budget : elle ne vaut pas recherche libre faite (c'est
+`chercher` qui la fait).
+
+**Comptes suivis** : @meetshukla_ et ceux qu'il cite sur le sujet, plus les
+fondateurs d'applis qui parlent de slideshows TikTok. La liste grandit : la
+ligne `AUTEURS` de l'outil donne les comptes cités dans les tweets utiles ;
+propose les bons dans le compte rendu, Max ou Adrien les ajoutent ici.
+Aujourd'hui : `@meetshukla_`.
+
+**Recherches** : « tiktok slideshow », « slideshow hooks », « viral slideshow
+app », « organic tiktok app growth ».
+
+```bash
+python3 -I eclaireur/outils/apify.py x --reste 0.80 --depuis 2 --planche \
+  "tiktok slideshow" "slideshow hooks" "viral slideshow app" "organic tiktok app growth" @meetshukla_
+```
+
+L'outil (acteur kaitoeasyapi, 0,0001 $ le tweet : environ 0,02 $ pour ces cinq
+requêtes à 40 tweets) rend les tweets utiles (un lien TikTok, un lien Google
+Sheets ou des images), puis `PSEUDOS` (comptes TikTok des liens), `SHEETS`,
+`AUTEURS` et la ligne `JOURNAL`. Écris le journal tout de suite, comme pour une
+recherche (`posts` = tweets, `slideshows` = 0).
+
+Ce qui compte, ce sont les **comptes TikTok**, pas les tweets. Mesuré le 08/12
+sur 7 jours : 164 tweets, 36 utiles, aucun lien TikTok ni Sheets. Les pseudos
+sont écrits dans le texte (« 1) heyloganr 2) testo . cat ») ou sur les captures
+(tableaux de comptes, de hooks) : lis le texte, puis la planche
+(`--planche`, ou `xplanche` après coup), et relève les pseudos que tu lis. Un
+pseudo lu sur une capture n'existe qu'une fois vu dans une réponse Apify : c'est
+`profils` qui le confirme. Les images viennent de pbs.twimg.com : si la planche
+dit « non chargée », l'hôte n'est pas ouvert dans ta session, travaille sur le
+texte et dis-le dans le compte rendu. Un lien court vm.tiktok.com qui ne se
+déplie pas (`LIENS_COURTS`) est noté tel quel dans le compte rendu.
+
+Puis les étapes habituelles 3 à 6 : retrait des comptes connus, `profils`,
+`planche`, cartes avec `piste = 'twitter'` (`'exploration'` en attendant) et
+`requete` = l'adresse du tweet où tu as trouvé le compte. Une Google Sheet
+publique se lit comme une capture : ses pseudos passent par les mêmes étapes.
+
 ## Ce qui a été mesuré
 
-- **Coût** : 0,0031 $ par post relevé. Une recherche de 8 mots-clés coûte
-  environ 0,30 $ à 0,50 $ ; 10 comptes à 12 posts, 0,40 $ ; un compte à 40
-  posts, 0,12 $. Un sujet large (l'art dans 17 langues, le 23/11) : 72 requêtes,
+- **Les images des slides passent par Apify** (08/12) : le réseau de ta session refuse les hôtes tiktokcdn. `profils`
+  demande à Apify de garder les images des slideshows et les couvertures (`downloadLink` sur api.apify.com, sans
+  surcoût : ≈ 0,03 $ le compte à 12 posts) et `planche` les lit là, en prenant d'abord les posts relevés par `profils`.
+  Une planche blanche veut dire que le compte n'a pas été relevé par `profils` : relève-le, puis refais la planche.
+  Aucune carte sans avoir lu ses slides.
+
+- **Coût** : la recherche (deepmine~tiktok-video-search depuis le 08/12)
+  coûte 0,00025 $ par résultat : 8 mots-clés à 20 résultats, 0,04 $. Le relevé
+  des profils (clockworks) coûte 0,0031 $ par post : 10 comptes à 12 posts,
+  0,40 $ ; un compte à 40 posts, 0,12 $. Avant le 08/12, la recherche passait
+  aussi par clockworks : 0,30 $ à 0,50 $ les 8 mots-clés, et moins de slideshows. Un sujet large (l'art dans 17 langues, le 23/11) : 72 requêtes,
   87 profils à 25 posts, 37 cartes, 10,25 $.
 - **Proxy** : une requête est coupée après 30 secondes ; l'outil lance donc les
   runs en asynchrone et attend.
-- **Slideshow** : `isSlideshow` est le seul critère fiable. L'adresse à donner
+- **Slideshow** : `isSlideshow` est le seul critère fiable (la recherche le
+  tire de `isPhotoPost`, avec toutes les images des slides). L'adresse à donner
   est `https://www.tiktok.com/@compte/photo/<id>`.
 - **Langue** : `textLanguage` vaut souvent `un` quand la légende n'est faite que
   de hashtags. Juge sur les slides.

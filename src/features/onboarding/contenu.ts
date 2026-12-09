@@ -184,7 +184,8 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
     {
       quand: "Today",
       titre: arobase ? `Create your TikTok account ${arobase}` : "Create your TikTok account",
-      texte: `With an email address of your choice. Use the ${arobase ? `handle **${arobase}**` : "handle"}, bio and profile picture from your dashboard, **exactly as provided**.`,
+      // 08/12 (Max) : le posteur crée le compte LUI-MÊME, avec SON adresse email ; un compte exemple pour voir le résultat.
+      texte: `**You create it yourself**, on your phone, with **your own email address** (one you can open: TikTok sends a code to it). Use the ${arobase ? `handle **${arobase}**` : "handle"}, bio and profile picture from your dashboard, **exactly as provided**. To see what a good account looks like, check **@studyavec_lea** on TikTok.`,
     },
     {
       quand: "Before Sunday midnight",

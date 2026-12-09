@@ -1,0 +1,62 @@
+{
+ "source_id": "sg-o824",
+ "type_bleo": "full_test",
+ "titre": "art movements explained in one sentence #arthistory #art #museum #smartgirl #painting",
+ "musique_titre": "The Spins",
+ "musique_url": "https://www.tiktok.com/music/The-Spins-6858383319357229057",
+ "inspirations": [
+  "905ac33d-906a-4223-9d93-29df2e258b6f"
+ ],
+ "notes": "cta B. Full test 3/20 du 9/12 (jauge : 100 % de full tests, 20 sur 20 ; boîte sans famille à décliner, aucun post prouvé à refaire). Accroche neuve (« art movement » absent du label). Définitions de manuel : Renaissance (Léonard, Raphaël), baroque (Caravage), impressionnisme (Monet), cubisme (Picasso, Braque), surréalisme (Dalí, Magritte), pop art (Warhol). Angle musées (« getting the references »), Sophia au milieu (cta B). Angle de placement appliqué. Images : jamais livrées, choisies par légende dans toute la banque ; slide Sophia sans personne. CTA : cta A = dernier item, à la première personne ; cta B = au milieu du deck, sur un fait ou une histoire ; cta C = l'appli comme rituel à la place du scroll (« an app like Sophia »). Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "c016f9f7",
+   "texte_overlay": "art movements explained\nin one sentence",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "7c57df82",
+   "texte_overlay": "renaissance\n\nthe return of ancient greece and rome,\nwith perspective and real faces.\nleonardo, raphael",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "df121ffb",
+   "texte_overlay": "baroque\n\ndrama, movement and\nstrong light against shadow.\ncaravaggio",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "b446ae53",
+   "texte_overlay": "impressionism\n\npainting light and the moment,\noften outdoors.\nmonet",
+   "texte_sophia": "impressionism · light and the moment\n\ni learned these on an app like Sophia\nso museums finally make sense.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "25fbaf75",
+   "texte_overlay": "cubism\n\none object seen from\nseveral angles at once.\npicasso, braque",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "23ded414",
+   "texte_overlay": "surrealism\n\npainting dreams\nand the unconscious.\ndalí, magritte",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "6b63ecc8",
+   "texte_overlay": "pop art\n\nads and everyday objects\nturned into art.\nwarhol",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
+  },
+  {
+   "position": 8,
+   "media_id": "b10fe621",
+   "texte_overlay": "which one is your favourite?",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
+  }
+ ]
+}

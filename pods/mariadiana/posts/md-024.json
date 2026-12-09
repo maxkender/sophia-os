@@ -18,7 +18,8 @@
   "hr": "Slike koje su me zaustavile u mjestu",
   "lv": "Gleznas, kas lika man sastingt",
   "ro": "Tablouri care m-au oprit în loc",
-  "pt-BR": "Pinturas que me fizeram parar na hora"
+  "pt-BR": "Pinturas que me fizeram parar na hora",
+  "cs": "Obrazy, u kterých jsem se zastavila"
  },
  "legendes": {
   "en": "#arthistory #painting #franshals #memling #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #franshals #memling #muzej",
   "lv": "#mākslasvēsture #glezniecība #franshals #memling #muzejs",
   "ro": "#istoriaartei #pictura #franshals #memling #muzeu",
-  "pt-BR": "#históriadaarte #pintura #franshals #memling #museu"
+  "pt-BR": "#históriadaarte #pintura #franshals #memling #museu",
+  "cs": "#dejinyumeni #malirstvi #franshals #memling #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -103,6 +105,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que me fizeram parar na hora"
+   },
+   "cs": {
+    "titre": "Obrazy, u kterých jsem se zastavila"
    }
   },
   {
@@ -161,6 +166,11 @@
    "pt-BR": {
     "titre": "Malle Babbe",
     "texte": "foi uma mulher real, Barbara Claes, conhecida em Haarlem como a Babs Louca. Os registros mostram que ela foi internada no asilo da cidade, onde também vivia o próprio filho de Frans Hals. Hals a pintou rindo, com uma coruja no ombro.",
+    "artiste": "Frans Hals"
+   },
+   "cs": {
+    "titre": "Malle Babbe",
+    "texte": "byla skutečná žena, Barbara Claesová, v Haarlemu známá jako Šílená Babs. Záznamy ukazují, že byla zavřená v městském pracovním domě, kde byl držen i syn Franse Halse. Hals ji namaloval, jak se směje, se sovou na rameni.",
     "artiste": "Frans Hals"
    }
   },
@@ -221,6 +231,11 @@
     "titre": "O doge Andrea Gritti",
     "texte": "governou Veneza de 1523 até sua morte, em 1538. Ticiano, o pintor oficial da República, lhe dá um corpo pesado, um olhar feroz e uma mão que parece prestes a bater na mesa.",
     "artiste": "Ticiano"
+   },
+   "cs": {
+    "titre": "Dóže Andrea Gritti",
+    "texte": "vládl Benátkám od roku 1523 až do své smrti v roce 1538. Tizian, oficiální malíř republiky, mu dává těžké tělo, divoký pohled a ruku, která jako by se chystala udeřit do stolu.",
+    "artiste": "Tizian"
    }
   },
   {
@@ -279,6 +294,11 @@
    "pt-BR": {
     "titre": "Jovem com um cravo",
     "texte": "segura um pequeno cravo vermelho, a flor do noivado na Flandres do século XV. Memling a pintou em Bruges por volta de 1485. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Hans Memling"
+   },
+   "cs": {
+    "titre": "Mladá žena s karafiátem",
+    "texte": "drží malý červený karafiát, květinu zasnoubení ve Flandrech patnáctého století. Memling ji namaloval v Brugách kolem roku 1485. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
     "artiste": "Hans Memling"
    }
   }

@@ -8,6 +8,7 @@ import { useQuery } from "@tanstack/react-query";
 import { invoke } from "@/features/moteur/api";
 import type { MonOnboardingRuul } from "@/features/ruul/api";
 import { supabase } from "@/lib/supabase/client";
+import { localeDate } from "@/locales/localeDate";
 
 export type CanalPaie = "upwork" | "ruul" | "mellow";
 
@@ -242,7 +243,7 @@ export function etatMellow(m: MonMellow | null | undefined): "attente" | "invite
 
 /** « 7 December » dans la langue du posteur (la date de départ de la checklist). */
 export function jourMoisMellow(jour: string, langue: string): string {
-  return new Intl.DateTimeFormat(langue.startsWith("fr") ? "fr-FR" : "en-GB", { day: "numeric", month: "long", timeZone: "UTC" })
+  return new Intl.DateTimeFormat(langue.startsWith("fr") ? "fr-FR" : localeDate(langue), { day: "numeric", month: "long", timeZone: "UTC" })
     .format(new Date(`${jour}T12:00:00Z`));
 }
 

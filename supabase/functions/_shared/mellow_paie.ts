@@ -64,9 +64,19 @@ export function dateMellow(s: string | null | undefined): string | null {
 }
 
 /**
+ * 08/12 : un bonus que le passage automatique peut payer, sur une ligne lancée par Max : ni payé ni retiré.
+ * Depuis le 07/12 (migration 0990), un bonus Mellow n'a plus de « Valider » ligne par ligne : il reste « a_valider »
+ * et c'est le clic « Payer » de Max (mellow_paie_lancees) qui le valide. Exiger « a_payer » bloquait pour toujours
+ * les bonus lancés par Max dont le posteur n'était pas encore prêt.
+ */
+export function bonusPayableAuto(b: { statut?: string | null; paye_at?: string | null }): boolean {
+  return (b.statut === "a_valider" || b.statut === "a_payer") && !b.paye_at;
+}
+
+/**
  * 08/12 : ce que le passage automatique peut payer seul. Une ligne part seule seulement si Max en a lancé le paiement
- * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont validés (a_payer) : un bonus
- * « à valider » attend toujours le clic de l'admin.
+ * (clic « Payer » : mellow_paie_lancees) et, pour une ligne de bonus, si tous ses bonus sont encore payables
+ * (bonusPayableAuto : ni payés ni retirés depuis).
  */
 export function filtrerAuto<T extends { cle: string; bonus_ids?: string[] | null }>(lignes: T[], lancees: Set<string>, bonusValides: Set<string>): T[] {
   return lignes.filter((l) => lancees.has(l.cle) && (l.bonus_ids ?? []).filter(Boolean).every((id) => bonusValides.has(id)));
@@ -339,13 +349,18 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
   if (l.semaine && (l.source === "semaine" || l.source === "reste_ruul")) {
     const ps = await lignes(supabase.from("paie_semaines").select("paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
     if (ps.some((x) => x.paye_at)) return "semaine déjà payée sur Upwork";
-    if (l.source === "semaine") {
-      const rp = await lignes(supabase.from("ruul_paiements").select("statut, paye_at").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
-      if (rp.some((x) => x.statut === "paye" || x.paye_at)) return "semaine déjà payée via Ruul";
+    // 08/12 : une ligne Ruul « bonus seul » (part semaine à 0, bonus > 0) ne paie pas la semaine (même règle que
+    // mellow_lot_preparer, migration 1018). Un vieux bonus de 6,50 $ rangé sur la semaine du 30/11 annulait la paie.
+    const rp = await lignes(supabase.from("ruul_paiements").select("id, statut, paye_at, montant").eq("poster_id", l.poster_id).eq("semaine", l.semaine));
+    const bonusSeul = new Set(rp.filter((x) => !(Number(x.montant ?? 0) > 0)).map((x) => x.id));
+    if (l.source === "semaine" && rp.some((x) => (x.statut === "paye" || x.paye_at) && !bonusSeul.has(x.id))) {
+      return "semaine déjà payée via Ruul";
     }
-    const m = await lignes(supabase.from("mellow_taches").select("id, source, statut")
+    const m = await lignes(supabase.from("mellow_taches").select("id, source, statut, ruul_paiement_id")
       .eq("poster_id", l.poster_id).eq("semaine", l.semaine).eq("statut", "payee"));
-    if (m.some((x) => x.id !== l.id && (x.source === "semaine" || x.source === "reste_ruul"))) return "semaine déjà payée via Mellow";
+    const semainePayee = (x: Record<string, unknown>) =>
+      x.source === "semaine" || (x.source === "reste_ruul" && !bonusSeul.has(x.ruul_paiement_id as string));
+    if (m.some((x) => x.id !== l.id && semainePayee(x))) return "semaine déjà payée via Mellow";
   }
   return null;
 }
@@ -354,9 +369,12 @@ export async function sourceDejaPayee(supabase: Supabase, l: LigneTache): Promis
  * 08/12 : Mellow refuse un texte de tâche avec un autre signe que lettres, chiffres, espaces et
  * « - , . : ; ( ) _ " № % # @ ^ « » » (HTTP 422 sur tout le 1er lot : le tiret long « — » du titre).
  * Tirets longs, barres et apostrophes deviennent « - » ; tout autre signe est retiré.
+ * 08/12 (soir) : Mellow refuse aussi le MOT « bonus » (HTTP 422 « can't contain the following words: bonus » sur
+ * toutes les lignes de parrainage, clé « bonus:<id> ») : il devient « reward », partout (titre, description, attributs).
  */
 export function texteMellow(s: string): string {
   return s
+    .replace(/bonus(es)?/gi, "reward")
     .replace(/[\u2010-\u2015\u2212/\\|'’‘`]/g, "-")
     .replace(/[^\p{L}\p{N}\s\-,.:;()_"№%#@^«»]/gu, "")
     .replace(/\s+/g, " ")

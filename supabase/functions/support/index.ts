@@ -41,6 +41,7 @@ import {
   etapeMellow,
   excusesInutiles,
   reponseCasMellow,
+  etapeManquanteMellow,
   type SuiviMellow,
   type TacheMellow,
   TEXTES_MELLOW,
@@ -1977,7 +1978,9 @@ async function appliquerRegles(
       const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau, enPublic, taches });
       d.personnel = r.personnel;
       if (escaladerMellow(avant)) {
-        fixe(TEXTES_MELLOW.support_mellow, "mellow");
+        // 09/12 (Max, Sanja) : un « ça bloque » dont notre suivi connaît l'étape : cette étape encore (l'équipe est
+        // prévenue), jamais « contact Mellow support » à la place.
+        fixe(casM === "bug" && etapeManquanteMellow(suivi, pays) ? r.texte : TEXTES_MELLOW.support_mellow, "mellow");
         d.niveau = "adrien";
         plan.escalade_mellow = true;
         plan.resume = `Mellow bloqué à l'étape « ${etapeMellow(suivi, pays)} » (${casM}) : 3e demande sur le même problème.`;

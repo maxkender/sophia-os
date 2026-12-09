@@ -81,6 +81,8 @@ export const TEXTES_MELLOW = {
   etape_accord: "Mellow has updated its user agreement and holds payments until you accept it: log in on my.mellow.io (or open the Mellow app), accept the new agreement it shows you, and your pay goes through right after. Nothing else to do.",
   etape_carte: "in Mellow, open Finances and add your Visa or Mastercard debit card (a card in your local currency works too, your bank converts; not Maestro, UnionPay, Payoneer, Swedbank or a US-issued card).",
   pret: "Your Mellow account is ready: you're paid every Monday via Mellow.",
+  /** 09/12 (Max, Sanja) : « ça bloque » et notre suivi connaît l'étape qui manque de son côté : l'étape exacte. */
+  etape_manquante: "Your Mellow account isn't fully set up yet, and that's what's blocking you. Next step: {etape}",
   invitation: "The invitation comes from Mellow (sender: Mellow, about joining Vik Studios){email}. Check your spam folder. If it's not there either, tell us here and we'll send you a new invitation.",
   /** 04/12 (Max) : pas encore invité (mellow_posteurs.invite_at vide) : les invitations partent une fois par jour, vers 11 h (Paris). */
   invitation_en_route: "Your Mellow invitation is on its way: it arrives by email within 24 hours (invitations are sent once a day). Don't sign up on my.mellow.io on your own: wait for the email and use its link.",
@@ -167,17 +169,20 @@ export function etapeMellow(s: SuiviMellow | null | undefined, pays: string | nu
   return "carte";
 }
 
-/** La prochaine étape, en clair (anglais). */
-export function texteEtapeMellow(s: SuiviMellow | null | undefined, pays: string | null = null): string {
+/**
+ * La prochaine étape, en clair (anglais). 09/12 : `enPublic` (salon Slack, tout le monde lit) : ni son adresse email ni
+ * le numéro fiscal de son pays.
+ */
+export function texteEtapeMellow(s: SuiviMellow | null | undefined, pays: string | null = null, o: { enPublic?: boolean } = {}): string {
   const e = etapeMellow(s, pays);
-  const email = s?.email ? ` (${s.email})` : "";
+  const email = s?.email && !o.enPublic ? ` (${s.email})` : "";
   switch (e) {
     case "pas_invite":
       return TEXTES_MELLOW.etape_pas_invite;
     case "invitation":
       return TEXTES_MELLOW.etape_invitation.replace("{email}", email);
     case "profil": {
-      const f = NUMEROS_FISCAUX[String(pays ?? "").toUpperCase()];
+      const f = o.enPublic ? null : NUMEROS_FISCAUX[String(pays ?? "").toUpperCase()];
       return TEXTES_MELLOW.etape_profil.replace("{fiscal}", f ? ` (${f.replace(/\.$/, "")})` : "");
     }
     case "verification":
@@ -200,6 +205,28 @@ function etapeReponse(s: SuiviMellow | null | undefined, pays: string | null): E
   const e = etapeMellow(s, pays);
   if (e === "pret" && accordMellowAAccepter(s?.blocages)) return "accord";
   return e === "carte" && aMoyenPaiement(s) ? "pret" : e;
+}
+
+/**
+ * 09/12 (Max, Sanja) : l'étape qui manque de SON côté d'après notre suivi (mellow_posteurs). null quand on ne sait pas
+ * (aucun suivi) ou qu'il a tout fait (prêt, ou sa carte déjà là) : là seulement, le support Mellow a un sens.
+ */
+export function etapeManquanteMellow(s: SuiviMellow | null | undefined, pays: string | null = null): EtapeMellow | null {
+  if (!s) return null;
+  const e = etapeReponse(s, pays);
+  return e === "pret" ? null : e;
+}
+
+/**
+ * 09/12 : la réponse à « ça bloque » quand on connaît l'étape qui manque : cette étape, jamais « contact Mellow support ».
+ * En public (salon Slack) : sans son adresse email ni son numéro fiscal. null : étape inconnue ou tout est fait.
+ */
+export function texteEtapeManquanteMellow(s: SuiviMellow | null | undefined, pays: string | null = null, enPublic = false): string | null {
+  const e = etapeManquanteMellow(s, pays);
+  if (!e) return null;
+  if (e === "pas_invite") return TEXTES_MELLOW.invitation_en_route;
+  const etape = e === "accord" ? TEXTES_MELLOW.etape_accord : texteEtapeMellow(s, pays, { enPublic });
+  return TEXTES_MELLOW.etape_manquante.replace("{etape}", etape);
 }
 
 const jourEn = (iso: string, jour = false) =>
@@ -415,12 +442,19 @@ function reponseBruteMellow(
     case "utilisateur_introuvable":
       return r(TEXTES_MELLOW.utilisateur_introuvable);
     case "bug": {
-      // 09/12 (Max, Sanja) : inscrit et moyen de paiement déjà là, ou il dit que le support Mellow lui a répondu que tout
-      // va bien : le problème n'est pas chez Mellow. Jamais renvoyé chez Mellow (la boucle « contact Mellow support »
-      // partait 4 fois dans le même fil) : sa paie en privé, et l'équipe regarde.
-      if (!o.enPublic && (mellowEnOrdre(o.suivi) || supportMellowDejaVu(o.message))) {
+      // 09/12 (Max, Sanja) : notre suivi connaît l'étape qui manque de son côté : on la lui donne, sur Help comme dans un
+      // salon Slack (sans son adresse ni son numéro fiscal), au lieu de « contact Mellow support » ou d'une capture.
+      const etape = texteEtapeManquanteMellow(o.suivi, o.pays, !!o.enPublic);
+      if (etape) return r(etape);
+      // Tout est fait de son côté (prêt, ou inscrit avec un moyen de paiement), ou il dit que le support Mellow lui a déjà
+      // répondu : jamais renvoyé en boucle chez Mellow (« contact Mellow support » partait 4 fois dans le même fil) : sa
+      // paie, en privé (dans un salon Slack, seulement s'il a déjà vu le support Mellow : message privé).
+      const fait = !!o.suivi && (mellowEnOrdre(o.suivi) || etapeReponse(o.suivi, o.pays) === "pret");
+      const dejaVu = supportMellowDejaVu(o.message);
+      if (o.enPublic ? fait && dejaVu : fait || dejaVu) {
         return r(textePaieMellow(o.suivi, o.pays, o.taches ?? []), { personnel: true });
       }
+      // Étape inconnue, ou tout est fait de son côté et Mellow refuse encore : là seulement, le support Mellow.
       return o.demandesAvant >= 1 ? r(TEXTES_MELLOW.support_mellow, { support_mellow: true }) : r(TEXTES_MELLOW.capture);
     }
   }

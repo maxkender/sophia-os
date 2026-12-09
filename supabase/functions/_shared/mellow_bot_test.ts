@@ -6,6 +6,7 @@ import {
   detecterCasMellow,
   emailRefuseParMellow,
   escaladerMellow,
+  etapeManquanteMellow,
   etapeMellow,
   GUIDE_MELLOW,
   reponseCasMellow,
@@ -268,4 +269,62 @@ Deno.test("Pas encore de moyen de paiement ni de profil : l'étape profil reste"
   assertEquals(etapeMellow(suivi, "RS"), "profil");
   assertEquals(supportMellowDejaVu("Mellow support told me it's fine"), true);
   assertEquals(supportMellowDejaVu("How do I add my card?"), false);
+});
+
+// 09/12 (Max) : « il faut que le cerveau connaisse l'étape qui manque et leur réponde aussi dans le Help et le channel
+// Slack » : un « ça bloque » reçoit l'étape exacte de notre suivi, jamais « contact Mellow support » à la place.
+Deno.test("09/12 : un bug Mellow dont on connaît l'étape : l'étape exacte, sur Help comme dans un salon Slack", () => {
+  const msg = "I can't get paid, Mellow is stuck, bug";
+  const pasMellowSupport = (t: string) => !/support@mellow\.io|Mellow support|screenshot/i.test(t);
+  for (const enPublic of [false, true]) {
+    // Pas inscrit (invité) : l'étape d'inscription par l'invitation.
+    const inscription = reponseCasMellow("bug", { message: msg, suivi: suivi(), pays: "RS", demandesAvant: 1, enPublic });
+    assert(inscription.texte.includes("open the invitation email from Mellow"), inscription.texte);
+    assert(pasMellowSupport(inscription.texte) && !inscription.support_mellow, inscription.texte);
+    // Pas encore invité : l'invitation part, jamais le support Mellow.
+    const pasInvite = reponseCasMellow("bug", { message: msg, suivi: suivi({ invite_at: null }), pays: "RS", demandesAvant: 0, enPublic });
+    assertEquals(pasInvite.texte, TEXTES_MELLOW.invitation_en_route);
+    // Inscrit, profil fait, sans moyen de paiement : ajouter sa carte.
+    const carte = reponseCasMellow("bug", { message: msg, suivi: suivi({ inscrit: true, profil_complet: true }), pays: "RS", demandesAvant: 1, enPublic });
+    assert(carte.texte.includes(TEXTES_MELLOW.etape_carte), carte.texte);
+    assert(pasMellowSupport(carte.texte) && !carte.support_mellow);
+    // L'accord Mellow à accepter (forced_update), même avec sa carte : accepter l'accord.
+    const accord = reponseCasMellow("bug", {
+      message: msg, suivi: suivi({ inscrit: true, profil_complet: true, moyen_paiement: true, blocages: BLOCAGE_ACCORD }), pays: "RS", demandesAvant: 1, enPublic,
+    });
+    assert(accord.texte.includes(TEXTES_MELLOW.etape_accord), accord.texte);
+    assert(pasMellowSupport(accord.texte) && !accord.support_mellow);
+    for (const r of [inscription, pasInvite, carte, accord]) assertEquals(motsInterdits(r.texte), []);
+  }
+  // En public : ni son adresse, ni le numéro fiscal de son pays ; la réponse reste dans le fil.
+  const pub = reponseCasMellow("bug", { message: msg, suivi: suivi(), pays: "RS", demandesAvant: 0, enPublic: true });
+  assert(!pub.texte.includes("poster@example.com") && !pub.personnel, pub.texte);
+  const profilPub = reponseCasMellow("bug", { message: msg, suivi: suivi({ inscrit: true }), pays: "TR", demandesAvant: 0, enPublic: true });
+  assert(profilPub.texte.includes("Complete Sign Up") && !/Kimlik|Turkey/.test(profilPub.texte) && !profilPub.personnel, profilPub.texte);
+  // Sur Help (privé) : son adresse et son numéro fiscal restent.
+  assert(reponseCasMellow("bug", { message: msg, suivi: suivi(), pays: "RS", demandesAvant: 0 }).texte.includes("poster@example.com"));
+  assert(reponseCasMellow("bug", { message: msg, suivi: suivi({ inscrit: true }), pays: "TR", demandesAvant: 0 }).texte.includes("Kimlik"));
+});
+
+Deno.test("09/12 : tout est fait de son côté : sa paie en privé ; le support Mellow seulement en public sur une erreur Mellow", () => {
+  const taches = [{ semaine: "2026-11-30", montant: 7, devise: "USD", statut: "payee", payee_at: "2026-12-08T09:00:00Z", source: "semaine" }];
+  const fait = suivi({ inscrit: true, profil_complet: true, moyen_paiement: true });
+  assertEquals(etapeManquanteMellow(fait, "RS"), null);
+  assertEquals(etapeManquanteMellow(pret(), "RS"), null);
+  assertEquals(etapeManquanteMellow(null, "RS"), null);
+  // Privé (Help) : sa paie, comme avant.
+  for (const s of [fait, pret()]) {
+    const r = reponseCasMellow("bug", { message: "Mellow error when I withdraw", suivi: s, pays: "RS", demandesAvant: 1, taches });
+    assert(r.texte.includes("was paid on Tuesday, December 8") && r.personnel && !r.support_mellow, r.texte);
+  }
+  // Public, tout est fait et Mellow affiche encore une erreur : le support Mellow (jamais son montant dans le fil).
+  const pub = reponseCasMellow("bug", { message: "Mellow shows an error", suivi: fait, pays: "RS", demandesAvant: 1, enPublic: true, taches });
+  assertEquals(pub.texte, TEXTES_MELLOW.support_mellow);
+  assert(pub.support_mellow && !pub.personnel && !/\$7/.test(pub.texte));
+  assertEquals(reponseCasMellow("bug", { message: "Mellow shows an error", suivi: fait, pays: "RS", demandesAvant: 0, enPublic: true }).texte, TEXTES_MELLOW.capture);
+  // Public, et le support Mellow lui a déjà dit que tout va bien : plus de boucle, sa paie en message privé.
+  const vu = reponseCasMellow("bug", { message: "Mellow support told me it's fine, still error", suivi: fait, pays: "RS", demandesAvant: 3, enPublic: true, taches });
+  assert(vu.personnel && !vu.support_mellow && vu.texte.includes("was paid on"), vu.texte);
+  // Aucun suivi (étape inconnue) : le support Mellow, comme avant.
+  assertEquals(reponseCasMellow("bug", { message: "bug", suivi: null, pays: "RS", demandesAvant: 1, enPublic: true }).support_mellow, true);
 });

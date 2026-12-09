@@ -207,3 +207,10 @@ Ce qui marche chez eux : des photos de vraie vie (amis, rue, nuit, argentique), 
 - Aussi : biais cognitifs et sophismes (« #cognitivebias #logicalfallacy »), « how to win an argument », « lockedin / college ».
 Ce qui marche chez lui : titres « 10/10 … (neuroscience backed / niche edition) », couverture en trois petites images au-dessus du titre, un paragraphe dense et sérieux par slide, des tableaux et sculptures classiques (Socrate, Napoléon, Le Penseur) en photo.
 
+
+## Notes de routine (09/12, premier jour sur le nouveau compte)
+
+- **Remakes cachés** : ce jour-là, `npm run boite` n'affichait aucune liste « Posts prouvés à refaire » (0 remake) alors que le guichet refusait le full test (`remakes_a_faire` : 98 posts prouvés). Les posts au statut `nouveau` du manifeste, déjà transcrits mais jamais livrés (absents de `npm run etat`), sont des remakes prêts : 7694778035337235744 (27,5 k) livré le 09/12 ; reste **7694340359056313632** (19,6 k, fr/en/de/es/it/tr prêts) à livrer en premier au prochain jour. original-126 (full test « anti-vision board > vision board », 6 langues) attend que les remakes soient finis.
+- **Slovaque (sk)** : un compte du label ; les rattrapages sk se font en copiant `posts/<id>.lt.json` (mêmes images) et en traduisant `texte`. Appli : « aplikácia Sophia ».
+- **`npm run photos`** : chercher par mots simples (« notebook », « window ») ; les expressions rendent souvent 0. Son compteur « utilisée 0× » ne voit pas l'usage dans nos posts : vérifier avec `grep -l os_<id> posts/*.json` avant de prendre une image.
+- **Dépôt en 500** (`bleo_verifier_depot … statement timeout`) : relancer, c'est passager (le 3e essai a répondu).

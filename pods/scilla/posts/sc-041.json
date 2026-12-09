@@ -1,0 +1,90 @@
+{
+ "id": "sc-041",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7704001581636701454",
+  "vues": 16900,
+  "publie_le": "2026-11-03",
+  "accroche": "(4 slides ; légende #limerence)"
+ },
+ "titre": {
+  "en": "How the first thing you notice in a portrait reveals what you pay attention to"
+ },
+ "legendes": {
+  "en": "what did you see first? 👀\n#art #paintings #portrait #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7537270791595969311"
+ },
+ "oeuvres": {
+  "images/oeuvres/maes-pommes.jpg": {
+   "musee": "The Met",
+   "id": "436934",
+   "titre": "Young Woman Peeling Apples",
+   "artiste": "Nicolaes Maes",
+   "date": "ca. 1655",
+   "url": "https://www.metmuseum.org/art/collection/search/436934"
+  },
+  "images/oeuvres/dekeyser-musicien.jpg": {
+   "musee": "The Met",
+   "id": "436818",
+   "titre": "A Musician and His Daughter",
+   "artiste": "Thomas de Keyser",
+   "date": "1629",
+   "url": "https://www.metmuseum.org/art/collection/search/436818"
+  },
+  "images/oeuvres/nattier-marsollier.jpg": {
+   "musee": "The Met",
+   "id": "437181",
+   "titre": "Madame Marsollier and Her Daughter",
+   "artiste": "Jean Marc Nattier",
+   "date": "1749",
+   "url": "https://www.metmuseum.org/art/collection/search/437181"
+  },
+  "images/oeuvres/raeburn-drummond.jpg": {
+   "musee": "The Met",
+   "id": "437354",
+   "titre": "The Drummond Children",
+   "artiste": "Sir Henry Raeburn",
+   "date": "ca. 1808–9",
+   "url": "https://www.metmuseum.org/art/collection/search/437354"
+  }
+ },
+ "notes": "Preuve : son post du 3/11 (17 k vues, 4 slides), listé par la boîte : ici la famille « How your … reveal … », ce qu'on remarque en premier dans un portrait, jamais un mot sur la limerence ni un diagnostic. Couverture : Nicolaes Maes, Young Woman Peeling Apples (ca. 1655, Met 436934). Faits (visibles) : A Musician and His Daughter (Thomas de Keyser, 1629, Met 436818), un homme au luth, sa fille en noir à manchettes blanches ; Madame Marsollier and Her Daughter (Nattier, 1749, Met 437181), mère et fille serrées l'une contre l'autre ; The Drummond Children (Raeburn, ca. 1808–9, Met 437354), trois enfants, l'un à cheval sur un poney. Slide Artura (3, sur 4) : Nattier avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/maes-pommes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "How the first thing you notice in a portrait reveals {what you pay attention to}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/dekeyser-musicien.jpg",
+   "en": {
+    "titre": "If you see the clothes",
+    "texte": "You notice how people present themselves. De Keyser dressed a little girl in black with white cuffs, standing very straight beside her father."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/nattier-marsollier.jpg",
+   "en": {
+    "titre": "If you see who is close",
+    "texte": "You notice who belongs together. Nattier painted a mother and her daughter side by side, each one looking somewhere else. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/raeburn-drummond.jpg",
+   "en": {
+    "titre": "If you see the one in the back",
+    "texte": "You notice who stays in the background. Raeburn put three children in the forest, and one of them is half hidden behind the pony."
+   }
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "sc-042",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7697376901895130381",
+  "vues": 21500,
+  "publie_le": "2026-10-16",
+  "accroche": "(4 slides ; légende #childhoodtrauma)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you remember being small"
+ },
+ "legendes": {
+  "en": "which one feels familiar? 🍂\n#art #paintings #childhood #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "Swear You Won't",
+  "url": "https://www.tiktok.com/music/swear-you-won-t-7694972674568865798"
+ },
+ "oeuvres": {
+  "images/oeuvres/hoppner-sackville.jpg": {
+   "musee": "The Met",
+   "id": "436692",
+   "titre": "The Sackville Children",
+   "artiste": "John Hoppner",
+   "date": "1796",
+   "url": "https://www.metmuseum.org/art/collection/search/436692"
+  },
+  "images/oeuvres/gainsborough-chat.jpg": {
+   "musee": "The Met",
+   "id": "436433",
+   "titre": "A Boy with a Cat—Morning",
+   "artiste": "Thomas Gainsborough",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/436433"
+  },
+  "images/oeuvres/gainsborough-cottage.jpg": {
+   "musee": "The Met",
+   "id": "436440",
+   "titre": "Cottage Children (The Wood Gatherers)",
+   "artiste": "Thomas Gainsborough",
+   "date": "1787",
+   "url": "https://www.metmuseum.org/art/collection/search/436440"
+  },
+  "images/oeuvres/lenbach-marion.jpg": {
+   "musee": "The Met",
+   "id": "436876",
+   "titre": "Marion Lenbach (1892–1947), the Artist's Daughter",
+   "artiste": "Franz von Lenbach",
+   "date": "1900",
+   "url": "https://www.metmuseum.org/art/collection/search/436876"
+  }
+ },
+ "notes": "Preuve : son post du 16/10 (21,5 k vues, 4 slides), listé par la boîte : ici la famille « 5 … that will help you … » (notre meilleure), les enfants peints, jamais un mot sur l'enfance difficile ni une promesse. Couverture : Hoppner, The Sackville Children (1796, Met 436692). Faits (visibles) : A Boy with a Cat—Morning (Gainsborough, 1787, Met 436433), un garçon, une main à la tête, un chat à ses pieds ; Marion Lenbach, the Artist's Daughter (Franz von Lenbach, 1900, Met 436876), une robe rouge ; Cottage Children (The Wood Gatherers) (Gainsborough, 1787, Met 436440), une grande sœur porte un plus petit. Slide Artura (3, sur 4) : Gainsborough (Cottage Children) avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/hoppner-sackville.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "titre": "5 paintings that will help you {remember being small}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/gainsborough-chat.jpg",
+   "en": {
+    "titre": "Morning",
+    "texte": "A boy scratches his head, a cat waits at his feet, and the woods are still dark. Gainsborough painted a morning that hasn't started yet."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/gainsborough-cottage.jpg",
+   "en": {
+    "titre": "Carrying the little one",
+    "texte": "An older girl holds a smaller child on her arm while the little one points at something we can't see. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/lenbach-marion.jpg",
+   "en": {
+    "titre": "Dressed up",
+    "texte": "A girl in a red dress with a long scarf, one hand resting beside her. Lenbach painted his own daughter, Marion."
+   }
+  }
+ ]
+}

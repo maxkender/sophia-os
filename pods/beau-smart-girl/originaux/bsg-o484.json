@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o484",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "5a0fa56c-f03c-438e-adf3-1e4248da34b1",
+  "titre": "les habitudes chelous que j'ai adoptées et qui ont tout changé #habitudes #culture #pourtoi",
+  "musique_titre": "the path less travelled",
+  "musique_url": "https://www.tiktok.com/music/the-path-less-travelled-7323527063020619777",
+  "inspirations": [
+    "5a0fa56c-f03c-438e-adf3-1e4248da34b1"
+  ],
+  "notes": "G1, déclinaison de 5a0fa56c (« les habitudes chelous que j'ai adoptées et qui ont tout changé », génération 0, fr ; meilleur passage nl 28,6 k vues, r 8,9), en français. Habitudes neuves (rien du parent : ni téléphone avant le café, ni note du jour, ni 48 heures avant d'acheter, ni priorité du lendemain). cta A. Aucun fait daté. Routine du 9/12 : les 9 full tests prêts ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite ne renvoie pas leur liste, remakes: null), d'où cette déclinaison de la ligne 22. Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "182f1f61",
+      "texte_overlay": "les habitudes chelous que j'ai adoptées\net qui ont tout changé",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "237221d7",
+      "texte_overlay": "1. je lis le dernier chapitre en premier\n\noui, je sais.\nmais je lis tout le reste avec bien plus d'attention.\nessaie-le 3 jours, sur un essai.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "17102adc",
+      "texte_overlay": "2. je me raconte ce que j'ai lu en marchant\n\nà voix basse.\nsi je bloque, c'est que je n'ai pas compris.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "25bf9039",
+      "texte_overlay": "3. je garde un mot inconnu dans ma poche\n\nécrit sur un ticket.\nje le place dans une phrase avant le soir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "833a4f5d",
+      "texte_overlay": "4. je regarde la météo d'une ville au hasard\n\npuis je cherche ce qu'on y visite.\nmon tour du monde de deux minutes.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "970bc0c3",
+      "texte_overlay": "5. j'ai toujours une anecdote d'avance\n\navant, je n'avais rien à raconter au déjeuner.\nmaintenant, j'apprends un truc sur le monde chaque matin. et c'est moi qu'on écoute.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "5. j'ai toujours une anecdote d'avance\n\navant, je n'avais rien à raconter au déjeuner.\nmaintenant, j'ouvre l'appli Sophia chaque matin. et c'est moi qu'on écoute."
+    },
+    {
+      "position": 7,
+      "media_id": "2095774b",
+      "texte_overlay": "laquelle tu essaies 3 jours ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

@@ -1,8 +1,9 @@
-import { assertEquals } from "jsr:@std/assert@1";
+import { assert, assertEquals } from "jsr:@std/assert@1";
 
 import {
   detecterCas, estDemandeArret, estPasRegle, estProfilUpwork, estQuestionStatut, type EtatReel, ligneStatut, premierJourPostsParis, situation, TEXTES, texteStatut, texteWarmup,
   ditPasRecu, estArretDouteux, estAutrePosteurDuFil, estCodeRuul, estQuestionPaie, paieRuulEnRoute, REGLE_PAIE_RUUL, samediDeTraitement, texteArret, texteCodeRuul, textePaieRuul,
+  flouDejaEnvoye, suitePosteurArrete, textePaieArrete,
 } from "./support_regles.ts";
 
 const ruul = { plateforme: "ruul" as const, attenteLienUpwork: false };
@@ -196,4 +197,38 @@ Deno.test("fil Slack : un autre posteur relié n'est pas la suite de la demande"
   assertEquals(estAutrePosteurDuFil(null, "poster-a"), false);
   assertEquals(estAutrePosteurDuFil("poster-b", null), false);
   assertEquals(estAutrePosteurDuFil(undefined, undefined), false);
+});
+
+// ---- 08/12 (Max) : jamais deux « flou » de suite ; la phrase de fin d'un posteur arrêté une seule fois ----
+
+Deno.test("08/12 : « flou » déjà envoyé juste avant dans la demande : pas de 2e", () => {
+  const maintenant = new Date("2026-12-08T12:00:00Z");
+  const e = (texte: string, cree_at: string, demande_id = "d1") => ({ texte, cree_at, demande_id });
+  const flou = `${TEXTES.flou}\n\n— the Vik Studios team`;
+  assert(flouDejaEnvoye([e(flou, "2026-12-08T11:00:00Z")], { demande: "d1", maintenant }));
+  assert(flouDejaEnvoye([e("Was genau passiert? Du kannst uns einen Screenshot schicken.", "2026-12-08T11:00:00Z")], { demande: "d1", maintenant }));
+  // Une autre réponse est partie après le « flou » : le flou peut repartir.
+  assert(!flouDejaEnvoye([e(flou, "2026-12-08T09:00:00Z"), e("You're paid every Monday.", "2026-12-08T10:00:00Z")], { demande: "d1", maintenant }));
+  // Rien dans la demande ni depuis 24 h.
+  assert(!flouDejaEnvoye([e(flou, "2026-12-05T09:00:00Z", "d0")], { demande: "d1", maintenant }));
+  assert(!flouDejaEnvoye([], { maintenant }));
+});
+
+Deno.test("08/12 : posteur arrêté, phrase de fin déjà envoyée, « payment this week? » : sa paie, plus jamais « has been ended »", () => {
+  const fin = [{ texte: "Your collaboration has been ended.\n\n— the Vik Studios team", cree_at: "2026-12-05T10:00:00Z" }];
+  // 1re fois : la phrase de fin (la suite normale).
+  assertEquals(suitePosteurArrete({ message: "payment this week?", envois: [], raisonConnue: false }), "fin");
+  assertEquals(suitePosteurArrete({ message: "payment this week?", envois: fin, raisonConnue: false }), "paie");
+  const r = textePaieArrete({ semaine: "2026-11-30", statut: "paye", montant: 28, maj_at: "2026-12-07T10:25:31Z" });
+  assertEquals(r, "Your last payment ($28), for the week of 30 Nov, was sent on 7 Dec.");
+  assert(!/has been ended/i.test(r ?? ""));
+  // Pas de paie connue : rien au posteur (une remontée à l'équipe, sans texte).
+  assertEquals(textePaieArrete(null), null);
+  assertEquals(textePaieArrete({ semaine: "2026-11-30", statut: "a_payer", montant: 7 }), null);
+  // « Why? » : la raison une fois (si l'OS la connaît), sinon l'équipe ; le reste : l'équipe.
+  assertEquals(suitePosteurArrete({ message: "Yeah but why?", envois: fin, raisonConnue: true }), "pourquoi");
+  assertEquals(suitePosteurArrete({ message: "Yeah but why?", envois: [...fin, { texte: "Your collaboration with Vik Studios ended on 5 Dec.\nReason: Posts were missing.", cree_at: "2026-12-06T10:00:00Z" }], raisonConnue: true }), "equipe");
+  assertEquals(suitePosteurArrete({ message: "Why has it been ended?", envois: fin, raisonConnue: false }), "equipe");
+  assertEquals(suitePosteurArrete({ message: "May I have an answer please", envois: fin, raisonConnue: false }), "equipe");
+  assertEquals(suitePosteurArrete({ message: "Hi", envois: [{ texte: "Your account has been cancelled.", cree_at: "2026-12-05T10:00:00Z" }], raisonConnue: false }), "equipe");
 });

@@ -5,20 +5,29 @@
  *
  * 30/11 (Adrien) : les agents passent chaque heure ; le panneau dit dans combien de minutes vient le prochain, et un
  * bouton lance une recherche libre de plus en un clic.
+ *
+ * 08/12 (Max) : « Améliorer la recherche » sur chaque sujet : l'admin dit ce qu'il faut changer, le sujet repart en
+ * nouvelle version avec le bilan de la précédente (comptes validés, refusés, déjà proposés).
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Play, Plus, X } from "lucide-react";
+import { Play, Plus, RefreshCw, X } from "lucide-react";
 
+import { Button } from "@/components/ui/button";
+import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
+import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
-import { ajouterSujet, annulerSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT, minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, type SujetRecherche } from "./sujets";
+import {
+  ajouterSujet, annulerSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
+  minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, sujetIteration, sujetVersionSuivante, type SujetRecherche,
+} from "./sujets";
 
 const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
 const dollars = (n: number): string => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} $`;
 const CHAMP = "h-8 rounded-lg border border-stone-200 bg-white px-2.5 text-xs text-stone-900 outline-none placeholder:text-stone-400 focus:border-stone-400 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100";
 
-function LigneSujet({ s, onAnnuler, occupe }: { s: SujetRecherche; onAnnuler?: () => void; occupe: boolean }) {
+function LigneSujet({ s, onAnnuler, onAmeliorer, occupe }: { s: SujetRecherche; onAnnuler?: () => void; onAmeliorer: () => void; occupe: boolean }) {
   const [ouvert, setOuvert] = React.useState(false);
   const detail = s.statut === "fait" ? s.compteRendu : s.consigne;
   return (
@@ -36,11 +45,62 @@ function LigneSujet({ s, onAnnuler, occupe }: { s: SujetRecherche; onAnnuler?: (
         </span>
         <span className="ml-auto flex gap-2">
           {detail && <button type="button" className="text-[11px] text-stone-500 underline-offset-2 hover:underline" onClick={() => setOuvert((o) => !o)}>{ouvert ? "Replier" : s.statut === "fait" ? "Compte rendu" : "Consigne"}</button>}
+          <button type="button" disabled={occupe} className="inline-flex items-center gap-0.5 text-[11px] text-stone-700 underline-offset-2 hover:underline disabled:opacity-50 dark:text-stone-200" onClick={onAmeliorer}>
+            <RefreshCw className="size-3" aria-hidden />Améliorer la recherche
+          </button>
           {onAnnuler && <button type="button" disabled={occupe} className="inline-flex items-center gap-0.5 text-[11px] text-red-600 underline-offset-2 hover:underline disabled:opacity-50" onClick={onAnnuler}><X className="size-3" aria-hidden />Annuler</button>}
         </span>
       </div>
       {ouvert && detail && <p className="mt-1.5 whitespace-pre-line text-[11px] leading-snug text-stone-600 dark:text-stone-300">{detail}</p>}
     </li>
+  );
+}
+
+/** Ce qu'il faut changer au sujet, puis « Relancer » : une nouvelle version part dans la file. */
+function DialogueAmeliorer({ s, onFermer, onRelancer }: { s: SujetRecherche | null; onFermer: () => void; onRelancer: (s: SujetRecherche, demande: string) => Promise<void> }) {
+  const [demande, setDemande] = React.useState("");
+  const [occupe, setOccupe] = React.useState(false);
+  const [erreur, setErreur] = React.useState<string | null>(null);
+  React.useEffect(() => { setDemande(""); setErreur(null); }, [s?.id]);
+  const relancer = async () => {
+    if (!s) return;
+    setOccupe(true);
+    setErreur(null);
+    try {
+      await onRelancer(s, demande);
+    } catch (e) {
+      setErreur((e as Error).message);
+    } finally {
+      setOccupe(false);
+    }
+  };
+  return (
+    <Dialog open={Boolean(s)} onOpenChange={(o) => !o && onFermer()}>
+      <DialogPopup className="max-w-lg">
+        <DialogHeader>
+          <DialogTitle className="text-base">Améliorer la recherche</DialogTitle>
+          <DialogDescription>
+            {s ? <>« {s.sujet} » repart en « {sujetVersionSuivante(s.sujet)} », mêmes langues, budget et cartes. Les éclaireurs reçoivent ta demande et la liste des comptes déjà vus.</> : null}
+          </DialogDescription>
+        </DialogHeader>
+        <DialogPanel className="space-y-3 pb-5">
+          <Textarea
+            rows={4}
+            value={demande}
+            onChange={(e) => setDemande(e.target.value)}
+            placeholder="Ce qu'il faut changer : plus de comptes en espagnol, moins de comptes de marque, des comptes comme @x…"
+            aria-label="Ce qu'il faut changer"
+            className="text-sm"
+          />
+          <div className="flex items-center justify-between gap-3">
+            <p role="alert" className="text-sm text-rose-600">{erreur}</p>
+            <Button onClick={() => void relancer()} disabled={occupe || demande.trim().length < 3}>
+              <RefreshCw className="size-4" aria-hidden />{occupe ? "Envoi…" : "Relancer"}
+            </Button>
+          </div>
+        </DialogPanel>
+      </DialogPopup>
+    </Dialog>
   );
 }
 
@@ -51,6 +111,8 @@ export function PanneauSujets() {
   const [n, setN] = React.useState<NouveauSujet>(VIDE);
   const [occupe, setOccupe] = React.useState(false);
   const [erreur, setErreur] = React.useState<string | null>(null);
+  const [aAmeliorer, setAAmeliorer] = React.useState<SujetRecherche | null>(null);
+  const [info, setInfo] = React.useState<string | null>(null);
 
   // L'attente avant le prochain passage, relue chaque minute.
   const [attente, setAttente] = React.useState(() => minutesAvantPassage());
@@ -78,6 +140,18 @@ export function PanneauSujets() {
     const pb = erreurSujet(n);
     if (pb) { setErreur(pb); return; }
     void faire(async () => { await ajouterSujet(n); setN(VIDE); });
+  };
+  // La nouvelle version : le bilan des cartes de l'ancienne, puis le sujet dans la file comme un autre.
+  const relancer = async (s: SujetRecherche, demande: string) => {
+    const bilan = await lireBilanSujet(s.id);
+    const nouveau = sujetIteration(s, demande, bilan);
+    const pb = erreurSujet(nouveau);
+    if (pb) throw new Error(pb);
+    await ajouterSujet(nouveau);
+    await qc.invalidateQueries({ queryKey: ["eclaireurs"] });
+    setAAmeliorer(null);
+    setErreur(null);
+    setInfo("Relancé : les éclaireurs le prennent au prochain passage.");
   };
   const entier = (v: string): number | null => (v.trim() === "" ? null : Number(v.replace(",", ".")));
 
@@ -120,12 +194,18 @@ export function PanneauSujets() {
         </button>
       </form>
       {erreur && <p className="text-xs text-destructive" role="alert">{erreur}</p>}
+      {info && (
+        <p className="flex items-center gap-2 text-xs text-emerald-700 dark:text-emerald-400" role="status" data-testid="sujets-info">
+          {info}
+          <button type="button" className="text-[11px] text-stone-500 underline-offset-2 hover:underline" onClick={() => setInfo(null)}>Fermer</button>
+        </p>
+      )}
       {sujets.isError && <p className="text-xs text-destructive">Les sujets n'ont pas pu être lus : {(sujets.error as Error).message}</p>}
 
       {ouverts.length > 0 && (
         <ul className="space-y-1.5" data-testid="sujets-ouverts">
           {ouverts.map((s) => (
-            <LigneSujet key={s.id} s={s} occupe={occupe} onAnnuler={() => {
+            <LigneSujet key={s.id} s={s} occupe={occupe} onAmeliorer={() => setAAmeliorer(s)} onAnnuler={() => {
               if (window.confirm(`Annuler le sujet « ${s.sujet} » ?${s.statut === "pris" ? ` ${s.agent} s'arrêtera à sa prochaine étape ; ses cartes déjà déposées restent.` : ""}`)) void faire(() => annulerSujet(s.id));
             }} />
           ))}
@@ -136,10 +216,11 @@ export function PanneauSujets() {
         <details className="text-[11px] text-stone-500">
           <summary className="cursor-pointer select-none">Derniers sujets rendus ({rendus.length})</summary>
           <ul className="mt-1.5 space-y-1.5" data-testid="sujets-rendus">
-            {rendus.map((s) => <LigneSujet key={s.id} s={s} occupe={occupe} />)}
+            {rendus.map((s) => <LigneSujet key={s.id} s={s} occupe={occupe} onAmeliorer={() => setAAmeliorer(s)} />)}
           </ul>
         </details>
       )}
+      <DialogueAmeliorer s={aAmeliorer} onFermer={() => setAAmeliorer(null)} onRelancer={relancer} />
     </section>
   );
 }

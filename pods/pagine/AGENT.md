@@ -63,6 +63,8 @@ Regarde **toujours** la planche de chaque langue, puis les slides en taille rée
 3. **Puis ses posts, du plus vu au moins vu** (le manifeste) : « 3 anni in una casa di riposo » (168 k, 18 slides, sa slide BedOut en 3, son surlignage jaune à la fin : un fond propre ajusté au texte), « 27 regole sui soldi » (95,5 k, sa capture de BedOut remplacée par le logo de Sophia), ses autres « missioni » (genitori, nonni, da sola, in coppia), jamais deux fois le même post. Jamais ses posts de santé (sommeil, insomnie, alcool, corps).
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
+Faits au 09/12 : pg-001 à pg-014. Les suivants (manifeste, du plus vu) : 7708534092551245089 (« 27 regole sui soldi », 96 k, 7 slides), 7709276185179606305 (« al lavoro la classe… », 82 k, 11 slides), 7708394752315641120 (« 10 missioni da fare da sola quest'inverno », 75 k, 12 slides), 7711069384487210272 (« gli errori dei 20 anni che paghi a 40 », 61 k, 14 slides) : relevés le 09/12 (`npm run veille -- --urls …`), mais leurs slides n'ont pas pu être téléchargées (CDN TikTok refusé par le réseau de la session, « fetch failed »). Relance `npm run veille -- --urls <ces liens> --jours 2000` puis `npm run source`.
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

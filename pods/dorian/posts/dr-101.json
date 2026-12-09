@@ -1,0 +1,374 @@
+{
+ "id": "dr-101",
+ "format": "iceberg",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696990065343532309",
+  "vues": 1100000,
+  "publie_le": "2026-10-15",
+  "accroche": "Iceberg of ADHD hobbies"
+ },
+ "titre": {
+  "en": "Iceberg of retirement hobbies",
+  "pl": "Góra lodowa hobby emerytów",
+  "bg": "Айсбергът на хобитата в пенсия",
+  "sk": "Ľadovec dôchodcovských hobby"
+ },
+ "legendes": {
+  "en": "#iceberg #hobbies #retirement #oldsoul #selfimprovement",
+  "pl": "#górlodowa #hobby #emerytura #rozwój",
+  "bg": "#айсберг #хобита #пенсия #развитие",
+  "sk": "#ľadovec #hobby #dôchodok #sebarozvoj"
+ },
+ "musique": {
+  "titre": "Loving machine slowed instrumental - ew, gif",
+  "url": "https://www.tiktok.com/music/original-sound-7277055046490032942"
+ },
+ "notes": "Déclinaison G2 de dr-050 (« Iceberg of grandpa hobbies », hu 15,4 k) : accroche reformulée (« retirement hobbies »), autres objets que le parent et dr-073 (4 objets Seedream neufs : journal, rabot, mangeoire, ruche). Sophia au 2e étage (icône), cta C (« one sophia lesson a day »). En, pl, bg, sk ; variantes 2, 6, 0, 4.",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "7c4ea5cc-cb7a-43cb-8fa5-42098a52e8f7",
+ "slides": [
+  {
+   "type": "iceberg_couverture",
+   "en": {
+    "haut": "Iceberg of",
+    "bas": "retirement hobbies",
+    "variante": 2
+   },
+   "pl": {
+    "haut": "Góra lodowa",
+    "bas": "hobby emerytów",
+    "variante": 6
+   },
+   "bg": {
+    "haut": "Айсбергът на",
+    "bas": "хобитата в пенсия",
+    "variante": 0
+   },
+   "sk": {
+    "haut": "Ľadovec",
+    "bas": "dôchodcovských hobby",
+    "variante": 4
+   }
+  },
+  {
+   "type": "iceberg",
+   "app": "sophia",
+   "en": {
+    "etages": [
+     [
+      {
+       "t": "the morning paper",
+       "image": "images/objets/journal.png"
+      },
+      {
+       "t": "gardening",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "chess in the park",
+       "image": "images/objets/pion-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "one sophia lesson a day",
+       "image": "sophia"
+      },
+      {
+       "t": "woodworking",
+       "image": "images/objets/rabot.png"
+      },
+      {
+       "t": "bird feeders",
+       "image": "images/objets/mangeoire.png"
+      },
+      {
+       "t": "watercolours",
+       "image": "images/objets/palette.png"
+      }
+     ],
+     [
+      {
+       "t": "learning piano",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "beekeeping",
+       "image": "images/objets/ruche.png"
+      },
+      {
+       "t": "family tree research",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "jigsaw puzzles",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "stargazing",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "fixing old radios",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      }
+     ],
+     [
+      {
+       "t": "ancient greek at 70",
+       "image": "images/objets/amphore.png"
+      }
+     ]
+    ],
+    "question": "disagreed?"
+   },
+   "pl": {
+    "etages": [
+     [
+      {
+       "t": "poranna gazeta",
+       "image": "images/objets/journal.png"
+      },
+      {
+       "t": "ogrodnictwo",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "szachy w parku",
+       "image": "images/objets/pion-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "lekcja sophii dziennie",
+       "image": "sophia"
+      },
+      {
+       "t": "stolarka",
+       "image": "images/objets/rabot.png"
+      },
+      {
+       "t": "karmniki dla ptaków",
+       "image": "images/objets/mangeoire.png"
+      },
+      {
+       "t": "akwarele",
+       "image": "images/objets/palette.png"
+      }
+     ],
+     [
+      {
+       "t": "nauka gry na pianinie",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "pszczelarstwo",
+       "image": "images/objets/ruche.png"
+      },
+      {
+       "t": "drzewo genealogiczne",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "oglądanie gwiazd",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "naprawa starych radii",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "bonsai",
+       "image": "images/objets/bonsai.png"
+      }
+     ],
+     [
+      {
+       "t": "greka po siedemdziesiątce",
+       "image": "images/objets/amphore.png"
+      }
+     ]
+    ],
+    "question": "nie zgadzasz się?"
+   },
+   "bg": {
+    "etages": [
+     [
+      {
+       "t": "вестникът",
+       "image": "images/objets/journal.png"
+      },
+      {
+       "t": "градинарство",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "голф",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "шах в парка",
+       "image": "images/objets/pion-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "sophia всеки ден",
+       "image": "sophia"
+      },
+      {
+       "t": "дърводелство",
+       "image": "images/objets/rabot.png"
+      },
+      {
+       "t": "хранилки за птици",
+       "image": "images/objets/mangeoire.png"
+      },
+      {
+       "t": "акварел",
+       "image": "images/objets/palette.png"
+      }
+     ],
+     [
+      {
+       "t": "уроци по пиано",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "пчеларство",
+       "image": "images/objets/ruche.png"
+      },
+      {
+       "t": "родословно дърво",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "пъзели",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "наблюдаване на звезди",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "ремонт на стари радиа",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "бонсай",
+       "image": "images/objets/bonsai.png"
+      }
+     ],
+     [
+      {
+       "t": "старогръцки на 70",
+       "image": "images/objets/amphore.png"
+      }
+     ]
+    ],
+    "question": "не си съгласен?"
+   },
+   "sk": {
+    "etages": [
+     [
+      {
+       "t": "ranné noviny",
+       "image": "images/objets/journal.png"
+      },
+      {
+       "t": "záhradkárčenie",
+       "image": "images/objets/arrosoir.png"
+      },
+      {
+       "t": "golf",
+       "image": "images/objets/golf.png"
+      },
+      {
+       "t": "šach v parku",
+       "image": "images/objets/pion-echecs.png"
+      }
+     ],
+     [
+      {
+       "t": "lekcia v sophii denne",
+       "image": "sophia"
+      },
+      {
+       "t": "stolárčina",
+       "image": "images/objets/rabot.png"
+      },
+      {
+       "t": "kŕmidlá pre vtáky",
+       "image": "images/objets/mangeoire.png"
+      },
+      {
+       "t": "akvarely",
+       "image": "images/objets/palette.png"
+      }
+     ],
+     [
+      {
+       "t": "hra na klavíri",
+       "image": "images/objets/piano.png"
+      },
+      {
+       "t": "včelárstvo",
+       "image": "images/objets/ruche.png"
+      },
+      {
+       "t": "rodokmeň",
+       "image": "images/objets/parchemin.png"
+      },
+      {
+       "t": "puzzle",
+       "image": "images/objets/puzzle.png"
+      }
+     ],
+     [
+      {
+       "t": "pozorovanie hviezd",
+       "image": "images/objets/telescope.png"
+      },
+      {
+       "t": "opravovanie starých rádií",
+       "image": "images/objets/radio-ancienne.png"
+      },
+      {
+       "t": "bonsaj",
+       "image": "images/objets/bonsai.png"
+      }
+     ],
+     [
+      {
+       "t": "starogréčtina v 70-ke",
+       "image": "images/objets/amphore.png"
+      }
+     ]
+    ],
+    "question": "nesúhlasíš?"
+   }
+  }
+ ]
+}

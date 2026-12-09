@@ -6,7 +6,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import type { PodzModeles } from "./api";
 import type { CompteBible } from "./moodboard";
 
-const api = vi.hoisted(() => ({ lireModelesPodz: vi.fn(), changerModelePodz: vi.fn() }));
+const api = vi.hoisted(() => ({ lireModelesPodz: vi.fn(), changerModelePodz: vi.fn(), lancerRelevesModeles: vi.fn(async () => {}) }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...api }));
 
 import { CLE_MODELES } from "./modeles";
@@ -54,7 +54,7 @@ describe("« Comptes modèles des podz »", () => {
   it("une ligne par podz actif (nom, slug, comptes modèles) ; la recherche par podz ou par compte", async () => {
     rendre(<Banc />);
     expect(screen.getByRole("heading", { name: "Comptes modèles des podz" })).toBeInTheDocument();
-    expect(screen.getByText(/Leurs posts sont relevés chaque lundi et jeudi ; un compte ajouté est relevé en entier au relevé suivant\./)).toBeInTheDocument();
+    expect(screen.getByText(/Leurs posts sont relevés chaque lundi et jeudi ; un compte ajouté est relevé en entier tout de suite \(quelques minutes\)\./)).toBeInTheDocument();
     await waitFor(() => expect(slugs()).toEqual(["remakes_fathom", "remakes_kaja", "originaux_adhd"]));
     expect(screen.getByText("3 podz actifs · 3 comptes modèles")).toBeInTheDocument();
     const fathom = ligne("remakes_fathom");
@@ -87,6 +87,8 @@ describe("« Comptes modèles des podz »", () => {
     await waitFor(() => expect(within(ligne("remakes_kaja")).queryByRole("link", { name: "@kajastudy" })).toBeNull());
     expect(within(ligne("remakes_kaja")).getByRole("link", { name: "@kaja.learn" })).toBeInTheDocument();
     expect(screen.getByText("3 podz actifs · 2 comptes modèles")).toBeInTheDocument();
+    // Retiré : aucun relevé à lancer.
+    expect(api.lancerRelevesModeles).not.toHaveBeenCalled();
     confirmer.mockRestore();
   });
 
@@ -104,6 +106,8 @@ describe("« Comptes modèles des podz »", () => {
     expect(await within(ligne("remakes_fathom")).findByRole("link", { name: "@studyy.hackz" })).toHaveAttribute("href", "https://www.tiktok.com/@studyy.hackz");
     expect(champ).toHaveValue("");
     expect(within(ligne("remakes_fathom")).queryByRole("alert")).toBeNull();
+    // 1020 : ajouté, son relevé part tout de suite.
+    expect(api.lancerRelevesModeles).toHaveBeenCalledTimes(1);
 
     fireEvent.change(champ, { target: { value: "pas un compte !" } });
     fireEvent.click(ajouter);
@@ -139,7 +143,7 @@ describe("« Compte modèle d'un podz… » depuis une tuile", () => {
 
     fireEvent.change(choix, { target: { value: "remakes_fathom" } });
     fireEvent.click(ajouter);
-    await waitFor(() => expect(onFini).toHaveBeenCalledWith("@kajastudy est un compte modèle de Remakes @fathom0g (Sophia) : ses posts seront relevés en entier au relevé suivant."));
+    await waitFor(() => expect(onFini).toHaveBeenCalledWith("@kajastudy est un compte modèle de Remakes @fathom0g (Sophia) : ses posts sont relevés en entier, dans quelques minutes."));
     expect(api.changerModelePodz).toHaveBeenCalledWith("remakes_fathom", "kajastudy", "ajouter");
     expect(onFermer).toHaveBeenCalled();
     expect(qc.getQueryData<PodzModeles[]>(CLE_MODELES)!.find((p) => p.slug === "remakes_fathom")!.modeles).toEqual(["fathom0g", "kajastudy"]);

@@ -13,7 +13,16 @@ import { declarerEtape, type EtapeDeclarable } from "./cinqEtapesApi";
  * personne. 13/11 (Max) : un retour visible à chaque clic (✅ relié, ou « Thanks! We're checking it »
  * avec l'heure de la prochaine vérification).
  */
-export function BoutonDeclarer({ etape, libelle }: { etape: EtapeDeclarable; libelle: string }) {
+export function BoutonDeclarer({
+  etape,
+  libelle,
+  principal = false,
+}: {
+  etape: EtapeDeclarable;
+  libelle: string;
+  /** 08/12 : le bouton principal d'une étape (carte « Your next step » Mellow) : grand, plein. */
+  principal?: boolean;
+}) {
   const { t } = useTranslation();
   const qc = useQueryClient();
   const [resultat, setResultat] = React.useState<"relie" | "en_attente" | null>(null);
@@ -30,9 +39,9 @@ export function BoutonDeclarer({ etape, libelle }: { etape: EtapeDeclarable; lib
   return (
     <span className="inline-flex flex-wrap items-center gap-2">
       <Button
-        size="sm"
-        variant="outline"
-        className="mt-1 h-7"
+        size={principal ? "lg" : "sm"}
+        variant={principal ? "default" : "outline"}
+        className={principal ? "mt-1" : "mt-1 h-7"}
         disabled={declarer.isPending || resultat !== null}
         onClick={() => declarer.mutate()}
         data-testid={`declarer-${etape}`}

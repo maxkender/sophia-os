@@ -1,0 +1,1873 @@
+{
+ "id": "fg-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+  "vues": 41000,
+  "publie_le": "2026-11-07",
+  "accroche": "LOWER-BELLY POOCH · 5 BEST EXERCISES"
+ },
+ "titre": {
+  "en": "5 exercises for the lower-belly pooch",
+  "hu": "5 gyakorlat az alhasi pocakra",
+  "sr": "5 vežbi za donji stomak",
+  "it": "5 esercizi per la pancia bassa",
+  "ro": "5 exerciții pentru burtica de jos",
+  "pt-BR": "5 exercícios para a barriguinha",
+  "tr": "alt karın için 5 hareket"
+ },
+ "legendes": {
+  "en": "save it for your next ab day 🔥\n\n#absworkout #lowerabs #fitgirl #gymtok #corestrength",
+  "hu": "mentsd el a következő hasizom-edzéshez 🔥\n\n#hasizom #edzés #fitness #fitlány #otthoniedzés",
+  "sr": "sačuvaj za sledeći trening stomaka 🔥\n\n#trbušnjaci #trening #fitness #fitgirl #vezbe",
+  "it": "salvalo per il prossimo allenamento addominali 🔥\n\n#addominali #allenamento #fitness #gymgirl #core",
+  "ro": "salvează pentru următorul antrenament de abdomen 🔥\n\n#abdomen #antrenament #fitness #gymgirl #exercitii",
+  "pt-BR": "salva pro próximo treino de abdômen 🔥\n\n#abdomen #treino #fitness #academia #treinoemcasa",
+  "tr": "bir sonraki karın antrenmanın için kaydet 🔥\n\n#karınkası #antrenman #fitness #gymgirl #egzersiz"
+ },
+ "musique": {
+  "titre": "Remix my humps",
+  "url": "https://www.tiktok.com/music/remix-my-humps-7294652112231189254"
+ },
+ "notes": "Son post « LOWER-BELLY POOCH » (5 exercices pour le bas du ventre) : couverture avant/après en planche, puis une slide par exercice (relevé de jambes, planche, mountain climber, russian twist, plank row) avec sa pastille séries/répétitions/repos. Ses slides en 4:5 sont mises en 9:16 sans IA (`npm run reprendre -- 7705493577878539551 --etendre`). Ses dessins au pixel près, ses textes effacés et réécrits dans les 7 langues (Barlow Condensed pour ses titres, ses étiquettes au pinceau et ses pastilles ; ses chiffres corail gardés). Sa slide Gymeo (une appli d'entraînement) devient la slide Calyra au milieu (4e) : la vraie capture de l'appli à la place de son téléphone, son titre « DON'T JUST DO AB WORK / KNOW WHAT'S ON YOUR PLATE » (Outfit 900), ses trois cases réécrites (entraînement, protéines, une photo), son logo et « Free to download » effacés, le témoignage « tracking my plates with the Calyra app ».",
+ "images": {
+  "images/siennes/7705493577878539551/1.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 1
+  },
+  "images/siennes/7705493577878539551/2.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 2
+  },
+  "images/siennes/7705493577878539551/3.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 3
+  },
+  "images/siennes/7705493577878539551/7.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 7
+  },
+  "images/siennes/7705493577878539551/4.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 4
+  },
+  "images/siennes/7705493577878539551/5.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 5
+  },
+  "images/siennes/7705493577878539551/6.jpg": {
+   "source": "@fitgirlglowup",
+   "url": "https://www.tiktok.com/@fitgirlglowup/photo/7705493577878539551",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7705493577878539551/1.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      363,
+      1000,
+      190
+     ],
+     "lignes": 1,
+     "taille": 183,
+     "tailles": {
+      "en": 130,
+      "hu": 183,
+      "sr": 183,
+      "it": 183,
+      "ro": 173,
+      "pt-BR": 183,
+      "tr": 183
+     },
+     "masque": "#331C16",
+     "efface": [
+      38,
+      381,
+      1007,
+      147
+     ]
+    },
+    {
+     "id": "avant",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#FFFFFF",
+     "box": [
+      103,
+      612,
+      240,
+      98
+     ],
+     "lignes": 1,
+     "taille": 91,
+     "masque": "#FFFFFF",
+     "efface": [
+      112,
+      614,
+      222,
+      94
+     ],
+     "dans": "#EC7965"
+    },
+    {
+     "id": "apres",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#FFFFFF",
+     "box": [
+      107,
+      1022,
+      240,
+      94
+     ],
+     "lignes": 1,
+     "taille": 91,
+     "masque": "#FFFFFF",
+     "efface": [
+      128,
+      1022,
+      198,
+      93
+     ],
+     "dans": "#EC7965"
+    },
+    {
+     "id": "meilleurs",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      100,
+      1448,
+      880,
+      120
+     ],
+     "lignes": 1,
+     "taille": 124,
+     "masque": "#331C16",
+     "efface": [
+      125,
+      1455,
+      842,
+      107
+     ]
+    }
+   ],
+   "en": {
+    "titre": "LOWER-BELLY POOCH",
+    "avant": "BEFORE",
+    "apres": "AFTER",
+    "meilleurs": "5 BEST EXERCISES"
+   },
+   "hu": {
+    "titre": "ALHASI POCAK",
+    "avant": "ELŐTTE",
+    "apres": "UTÁNA",
+    "meilleurs": "5 LEGJOBB GYAKORLAT"
+   },
+   "sr": {
+    "titre": "DONJI STOMAK",
+    "avant": "PRE",
+    "apres": "POSLE",
+    "meilleurs": "5 NAJBOLJIH VEŽBI"
+   },
+   "it": {
+    "titre": "PANCIA BASSA",
+    "avant": "PRIMA",
+    "apres": "DOPO",
+    "meilleurs": "I 5 MIGLIORI ESERCIZI"
+   },
+   "ro": {
+    "titre": "BURTICA DE JOS",
+    "avant": "ÎNAINTE",
+    "apres": "DUPĂ",
+    "meilleurs": "TOP 5 EXERCIȚII"
+   },
+   "pt-BR": {
+    "titre": "BARRIGUINHA",
+    "avant": "ANTES",
+    "apres": "DEPOIS",
+    "meilleurs": "5 MELHORES EXERCÍCIOS"
+   },
+   "tr": {
+    "titre": "ALT KARIN",
+    "avant": "ÖNCE",
+    "apres": "SONRA",
+    "meilleurs": "EN İYİ 5 HAREKET"
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/2.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      288,
+      1000,
+      224
+     ],
+     "lignes": 1,
+     "taille": 231,
+     "tailles": {
+      "en": 230,
+      "hu": 230,
+      "sr": 163,
+      "it": 121,
+      "ro": 130,
+      "pt-BR": 128,
+      "tr": 157
+     },
+     "masque": "#331C16",
+     "efface": [
+      193,
+      306,
+      699,
+      181
+     ]
+    },
+    {
+     "id": "monte",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      88,
+      990,
+      200,
+      100
+     ],
+     "lignes": 1,
+     "taille": 94,
+     "masque": "#331C16",
+     "efface": [
+      108,
+      992,
+      160,
+      95
+     ]
+    },
+    {
+     "id": "descend",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      762,
+      990,
+      256,
+      100
+     ],
+     "lignes": 1,
+     "taille": 100,
+     "masque": "#331C16",
+     "efface": [
+      777,
+      989,
+      226,
+      102
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      34,
+      1497,
+      279,
+      106
+     ],
+     "lignes": 1,
+     "taille": 94,
+     "tailles": {
+      "en": 70,
+      "hu": 55,
+      "sr": 63,
+      "it": 63,
+      "ro": 55,
+      "pt-BR": 63,
+      "tr": 62
+     },
+     "masque": "#331C16",
+     "efface": [
+      38,
+      1507,
+      271,
+      86
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      322,
+      1497,
+      350,
+      106
+     ],
+     "lignes": 1,
+     "taille": 94,
+     "tailles": {
+      "en": 70,
+      "hu": 55,
+      "sr": 63,
+      "it": 63,
+      "ro": 55,
+      "pt-BR": 63,
+      "tr": 62
+     },
+     "masque": "#331C16",
+     "efface": [
+      326,
+      1507,
+      342,
+      86
+     ]
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      681,
+      1497,
+      363,
+      106
+     ],
+     "lignes": 1,
+     "taille": 94,
+     "tailles": {
+      "en": 70,
+      "hu": 55,
+      "sr": 63,
+      "it": 63,
+      "ro": 55,
+      "pt-BR": 63,
+      "tr": 62
+     },
+     "masque": "#331C16",
+     "efface": [
+      685,
+      1507,
+      355,
+      86
+     ]
+    }
+   ],
+   "en": {
+    "titre": "LEG RAISE",
+    "monte": "LIFT",
+    "descend": "LOWER",
+    "c1": "3 SETS",
+    "c2": "10-12 REPS",
+    "c3": "60 SEC REST"
+   },
+   "hu": {
+    "titre": "LÁBEMELÉS",
+    "monte": "EMELD",
+    "descend": "ENGEDD LE",
+    "c1": "3 SZETT",
+    "c2": "10-12 ISMÉTLÉS",
+    "c3": "60 MP PIHENŐ"
+   },
+   "sr": {
+    "titre": "PODIZANJE NOGU",
+    "monte": "PODIGNI",
+    "descend": "SPUSTI",
+    "c1": "3 SERIJE",
+    "c2": "10-12 PUTA",
+    "c3": "60 SEK PAUZA"
+   },
+   "it": {
+    "titre": "SOLLEVAMENTO GAMBE",
+    "monte": "SOLLEVA",
+    "descend": "ABBASSA",
+    "c1": "3 SERIE",
+    "c2": "10-12 RIP.",
+    "c3": "60 SEC PAUSA"
+   },
+   "ro": {
+    "titre": "RIDICĂRI DE PICIOARE",
+    "monte": "RIDICĂ",
+    "descend": "COBOARĂ",
+    "c1": "3 SERII",
+    "c2": "10-12 REPETĂRI",
+    "c3": "60 SEC PAUZĂ"
+   },
+   "pt-BR": {
+    "titre": "ELEVAÇÃO DE PERNAS",
+    "monte": "SUBA",
+    "descend": "DESÇA",
+    "c1": "3 SÉRIES",
+    "c2": "10-12 REPS",
+    "c3": "60 SEG PAUSA"
+   },
+   "tr": {
+    "titre": "BACAK KALDIRMA",
+    "monte": "KALDIR",
+    "descend": "İNDİR",
+    "c1": "3 SET",
+    "c2": "10-12 TEKRAR",
+    "c3": "60 SN MOLA"
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/3.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      362,
+      1000,
+      194
+     ],
+     "lignes": 1,
+     "taille": 189,
+     "tailles": {
+      "en": 166,
+      "hu": 188,
+      "sr": 123,
+      "it": 155,
+      "ro": 124,
+      "pt-BR": 109,
+      "tr": 188
+     },
+     "masque": "#331C16",
+     "efface": [
+      88,
+      380,
+      908,
+      151
+     ]
+    },
+    {
+     "id": "gainage",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      520,
+      978,
+      250,
+      62
+     ],
+     "lignes": 1,
+     "taille": 60,
+     "masque": "#331C16",
+     "efface": [
+      561,
+      980,
+      169,
+      58
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      36,
+      1423,
+      280,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 59,
+      "hu": 54,
+      "sr": 50,
+      "it": 53,
+      "ro": 45,
+      "pt-BR": 47,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      80,
+      1436,
+      202,
+      72
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      320,
+      1423,
+      411,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 59,
+      "hu": 54,
+      "sr": 50,
+      "it": 53,
+      "ro": 45,
+      "pt-BR": 47,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      324,
+      1433,
+      403,
+      78
+     ]
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      735,
+      1423,
+      315,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 59,
+      "hu": 54,
+      "sr": 50,
+      "it": 53,
+      "ro": 45,
+      "pt-BR": 47,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      739,
+      1433,
+      307,
+      78
+     ]
+    }
+   ],
+   "en": {
+    "titre": "FOREARM PLANK",
+    "gainage": "BRACE",
+    "c1": "3 SETS",
+    "c2": "30-45 SEC HOLD",
+    "c3": "60 SEC REST"
+   },
+   "hu": {
+    "titre": "ALKAR PLANK",
+    "gainage": "FESZÍTSD",
+    "c1": "3 SZETT",
+    "c2": "30-45 MP TARTÁS",
+    "c3": "60 MP PIHENŐ"
+   },
+   "sr": {
+    "titre": "PLANK NA LAKTOVIMA",
+    "gainage": "ZATEGNI",
+    "c1": "3 SERIJE",
+    "c2": "30-45 SEK DRŽANJA",
+    "c3": "60 SEK PAUZA"
+   },
+   "it": {
+    "titre": "PLANK SUI GOMITI",
+    "gainage": "CONTRAI",
+    "c1": "3 SERIE",
+    "c2": "30-45 SEC TENUTA",
+    "c3": "60 SEC PAUSA"
+   },
+   "ro": {
+    "titre": "PLANK PE ANTEBRAȚE",
+    "gainage": "CONTRACTĂ",
+    "c1": "3 SERII",
+    "c2": "30-45 SEC MENȚINERE",
+    "c3": "60 SEC PAUZĂ"
+   },
+   "pt-BR": {
+    "titre": "PRANCHA NO ANTEBRAÇO",
+    "gainage": "CONTRAIA",
+    "c1": "3 SÉRIES",
+    "c2": "30-45 SEG ISOMETRIA",
+    "c3": "60 SEG PAUSA"
+   },
+   "tr": {
+    "titre": "DİRSEK PLANK",
+    "gainage": "SIK",
+    "c1": "3 SET",
+    "c2": "30-45 SN SABİT",
+    "c3": "60 SN MOLA"
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/7.jpg",
+   "zones": [
+    {
+     "id": "pastille",
+     "type": "texte",
+     "police": "notesGras",
+     "couleur": "#FFFFFF",
+     "box": [
+      126,
+      278,
+      828,
+      46
+     ],
+     "lignes": 1,
+     "taille": 31,
+     "espacement": 0.01,
+     "masque": "#FFFFFF",
+     "efface": [
+      136,
+      282,
+      808,
+      38
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "texte",
+     "police": "outfit",
+     "espacement": -0.018,
+     "couleur": "#2D1D17",
+     "box": [
+      40,
+      361,
+      1000,
+      92
+     ],
+     "lignes": 1,
+     "taille": 89,
+     "masque": "#2D1D17",
+     "efface": [
+      40,
+      365,
+      1004,
+      82
+     ],
+     "tailles": {
+      "en": 80,
+      "hu": 92,
+      "sr": 71,
+      "it": 67,
+      "ro": 75,
+      "pt-BR": 76,
+      "tr": 90
+     }
+    },
+    {
+     "id": "t2",
+     "type": "texte",
+     "police": "outfit",
+     "espacement": -0.018,
+     "couleur": "#2D1D17",
+     "box": [
+      40,
+      446,
+      1000,
+      88
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "masque": "#2D1D17",
+     "efface": [
+      33,
+      450,
+      1017,
+      78
+     ],
+     "tailles": {
+      "en": 65,
+      "hu": 66,
+      "sr": 75,
+      "it": 73,
+      "ro": 86,
+      "pt-BR": 72,
+      "tr": 65
+     }
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#48312C",
+     "box": [
+      48,
+      568,
+      870,
+      86
+     ],
+     "lignes": 2,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.36,
+     "taille": 31,
+     "masque": "#48312C",
+     "efface": [
+      40,
+      566,
+      880,
+      86
+     ]
+    },
+    {
+     "id": "p3",
+     "type": "efface",
+     "masque": "#48312C",
+     "box": [
+      40,
+      652,
+      300,
+      52
+     ]
+    },
+    {
+     "id": "k1t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#D7685C",
+     "box": [
+      148,
+      784,
+      232,
+      42
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 42,
+     "masque": "#D7685C",
+     "efface": [
+      144,
+      784,
+      232,
+      40
+     ]
+    },
+    {
+     "id": "k1s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#332A27",
+     "box": [
+      148,
+      836,
+      234,
+      100
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.16,
+     "taille": 27,
+     "masque": "#332A27",
+     "efface": [
+      144,
+      834,
+      236,
+      64
+     ]
+    },
+    {
+     "id": "k2t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#D7685C",
+     "box": [
+      148,
+      991,
+      232,
+      42
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 42,
+     "masque": "#D7685C",
+     "efface": [
+      144,
+      991,
+      232,
+      40
+     ]
+    },
+    {
+     "id": "k2s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#332A27",
+     "box": [
+      148,
+      1046,
+      234,
+      100
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.16,
+     "taille": 27,
+     "masque": "#332A27",
+     "efface": [
+      144,
+      1044,
+      236,
+      86
+     ]
+    },
+    {
+     "id": "k3t",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#D7685C",
+     "box": [
+      148,
+      1221,
+      232,
+      42
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 42,
+     "masque": "#D7685C",
+     "efface": [
+      144,
+      1221,
+      232,
+      40
+     ]
+    },
+    {
+     "id": "k3s",
+     "type": "texte",
+     "police": "notes",
+     "couleur": "#332A27",
+     "box": [
+      148,
+      1274,
+      234,
+      100
+     ],
+     "lignes": 3,
+     "align": "gauche",
+     "vertical": "haut",
+     "pas": 1.16,
+     "taille": 27,
+     "masque": "#332A27",
+     "efface": [
+      144,
+      1272,
+      236,
+      62
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      378,
+      664,
+      398,
+      779
+     ]
+    },
+    {
+     "id": "aussi",
+     "type": "texte",
+     "police": "notesI",
+     "couleur": "#3B2824",
+     "box": [
+      296,
+      1456,
+      488,
+      54
+     ],
+     "lignes": 1,
+     "taille": 27,
+     "masque": "#3B2824",
+     "efface": [
+      298,
+      1464,
+      484,
+      40
+     ]
+    },
+    {
+     "id": "logo",
+     "type": "efface",
+     "box": [
+      158,
+      1518,
+      770,
+      124
+     ]
+    }
+   ],
+   "en": {
+    "pastille": "WHAT I WISH I’D KNOWN SOONER",
+    "t1": "DON’T JUST DO AB WORK",
+    "t2": "KNOW WHAT’S ON YOUR PLATE",
+    "p": "What actually changed things for me: tracking my plates with the Calyra app.",
+    "k1t": "TRAIN",
+    "k1s": "the 5 moves above, done slowly.",
+    "k2t": "PROTEIN",
+    "k2s": "I see if I ate enough.",
+    "k3t": "ONE PHOTO",
+    "k3s": "calories and macros, no weighing.",
+    "aussi": "The plate counts as much as the workout.",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "pastille": "AMIT BÁRCSAK KORÁBBAN TUDTAM VOLNA",
+    "t1": "NE CSAK HASAZZ",
+    "t2": "TUDD, MI VAN A TÁNYÉRODON",
+    "p": "Ami nálam tényleg mindent megváltoztatott: a Calyra alkalmazással követem a tányéromat.",
+    "k1t": "EDZÉS",
+    "k1s": "a fenti 5 gyakorlat, lassan.",
+    "k2t": "FEHÉRJE",
+    "k2s": "látom, eleget ettem-e.",
+    "k3t": "EGY FOTÓ",
+    "k3s": "kalória és makrók, mérlegelés nélkül.",
+    "aussi": "A tányér ugyanannyit számít, mint az edzés.",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "pastille": "ŠTO BIH VOLELA DA SAM ZNALA RANIJE",
+    "t1": "NE RADI SAMO TRBUŠNJAKE",
+    "t2": "ZNAJ ŠTA TI JE NA TANJIRU",
+    "p": "Ono što je meni zaista sve promenilo: pratim svoje obroke u aplikaciji Calyra.",
+    "k1t": "TRENING",
+    "k1s": "5 vežbi iznad, polako.",
+    "k2t": "PROTEINI",
+    "k2s": "vidim da li sam unela dovoljno.",
+    "k3t": "JEDNA SLIKA",
+    "k3s": "kalorije i makroi, bez merenja.",
+    "aussi": "Tanjir je važan koliko i trening.",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "pastille": "QUELLO CHE AVREI VOLUTO SAPERE PRIMA",
+    "t1": "NON FARE SOLO ADDOMINALI",
+    "t2": "SAPPI COSA C’È NEL PIATTO",
+    "p": "Quello che ha davvero cambiato tutto per me: tracciare i miei piatti con l’app Calyra.",
+    "k1t": "ALLENAMENTO",
+    "k1s": "i 5 esercizi sopra, con calma.",
+    "k2t": "PROTEINE",
+    "k2s": "vedo se ne mangio abbastanza.",
+    "k3t": "UNA FOTO",
+    "k3s": "calorie e macro, senza pesare.",
+    "aussi": "Il piatto conta quanto l’allenamento.",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "pastille": "CE AȘ FI VRUT SĂ ȘTIU MAI DEVREME",
+    "t1": "NU FACE DOAR ABDOMENE",
+    "t2": "AFLĂ CE AI ÎN FARFURIE",
+    "p": "Ce a schimbat cu adevărat totul pentru mine: îmi urmăresc farfuriile în aplicația Calyra.",
+    "k1t": "ANTRENAMENT",
+    "k1s": "cele 5 exerciții de mai sus, încet.",
+    "k2t": "PROTEINE",
+    "k2s": "văd dacă am mâncat destul.",
+    "k3t": "O POZĂ",
+    "k3s": "calorii și macro, fără cântărit.",
+    "aussi": "Farfuria contează cât antrenamentul.",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "pastille": "O QUE EU QUERIA TER SABIDO ANTES",
+    "t1": "NÃO FAÇA SÓ ABDOMINAL",
+    "t2": "SAIBA O QUE TEM NO PRATO",
+    "p": "O que realmente mudou tudo pra mim: registrar meus pratos no app Calyra.",
+    "k1t": "TREINO",
+    "k1s": "os 5 exercícios acima, com calma.",
+    "k2t": "PROTEÍNA",
+    "k2s": "vejo se comi o suficiente.",
+    "k3t": "UMA FOTO",
+    "k3s": "calorias e macros, sem pesar.",
+    "aussi": "O prato conta tanto quanto o treino.",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "tr": {
+    "pastille": "KEŞKE DAHA ÖNCE BİLSEYDİM",
+    "t1": "SADECE MEKİK ÇEKME",
+    "t2": "TABAĞINDA NE OLDUĞUNU BİL",
+    "p": "Benim için her şeyi gerçekten değiştiren şey: tabaklarımı Calyra uygulamasıyla takip etmek.",
+    "k1t": "ANTRENMAN",
+    "k1s": "yukarıdaki 5 hareket, yavaşça.",
+    "k2t": "PROTEİN",
+    "k2s": "yeterince yedim mi, görüyorum.",
+    "k3t": "TEK FOTOĞRAF",
+    "k3s": "kalori ve makrolar, tartmadan.",
+    "aussi": "Tabak da antrenman kadar önemli.",
+    "carte": {
+     "mois": "Şubat 2026",
+     "jours": [
+      "PZT",
+      "SAL",
+      "ÇAR",
+      "PER",
+      "CUM",
+      "CMT",
+      "PAZ"
+     ],
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat",
+     "micronutriments": "Mikro besinler",
+     "voir_tout": "Tümü",
+     "calcium": "Kalsiyum"
+    }
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/4.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      310,
+      1000,
+      193
+     ],
+     "lignes": 1,
+     "taille": 187,
+     "tailles": {
+      "en": 143,
+      "hu": 187,
+      "sr": 187,
+      "it": 187,
+      "ro": 187,
+      "pt-BR": 187,
+      "tr": 187
+     },
+     "masque": "#331C16",
+     "efface": [
+      71,
+      328,
+      959,
+      152
+     ]
+    },
+    {
+     "id": "tire1",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      458,
+      936,
+      132,
+      58
+     ],
+     "lignes": 1,
+     "taille": 50,
+     "masque": "#331C16",
+     "efface": [
+      473,
+      940,
+      101,
+      51
+     ]
+    },
+    {
+     "id": "pousse1",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      790,
+      936,
+      192,
+      58
+     ],
+     "lignes": 1,
+     "taille": 46,
+     "masque": "#331C16",
+     "efface": [
+      808,
+      943,
+      154,
+      48
+     ]
+    },
+    {
+     "id": "tire2",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      458,
+      1418,
+      132,
+      56
+     ],
+     "lignes": 1,
+     "taille": 41,
+     "masque": "#331C16",
+     "efface": [
+      474,
+      1423,
+      101,
+      45
+     ]
+    },
+    {
+     "id": "pousse2",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      790,
+      1418,
+      192,
+      56
+     ],
+     "lignes": 1,
+     "taille": 37,
+     "masque": "#331C16",
+     "efface": [
+      810,
+      1426,
+      154,
+      42
+     ]
+    },
+    {
+     "id": "c1",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      36,
+      1516,
+      294,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 69,
+      "hu": 56,
+      "sr": 62,
+      "it": 62,
+      "ro": 56,
+      "pt-BR": 62,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      40,
+      1526,
+      286,
+      78
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      333,
+      1516,
+      352,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 69,
+      "hu": 56,
+      "sr": 62,
+      "it": 62,
+      "ro": 56,
+      "pt-BR": 62,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      337,
+      1526,
+      344,
+      78
+     ]
+    },
+    {
+     "id": "c3",
+     "type": "texte",
+     "police": "barlowDemi",
+     "couleur": "#331C16",
+     "box": [
+      688,
+      1516,
+      358,
+      98
+     ],
+     "lignes": 1,
+     "taille": 83,
+     "tailles": {
+      "en": 69,
+      "hu": 56,
+      "sr": 62,
+      "it": 62,
+      "ro": 56,
+      "pt-BR": 62,
+      "tr": 63
+     },
+     "masque": "#331C16",
+     "efface": [
+      692,
+      1526,
+      350,
+      78
+     ]
+    }
+   ],
+   "en": {
+    "titre": "MOUNTAIN CLIMBER",
+    "tire1": "PULL",
+    "pousse1": "EXTEND",
+    "tire2": "PULL",
+    "pousse2": "EXTEND",
+    "c1": "3 SETS",
+    "c2": "10-12 REPS",
+    "c3": "60 SEC REST"
+   },
+   "hu": {
+    "titre": "HEGYMÁSZÓ",
+    "tire1": "HÚZD",
+    "pousse1": "NYÚJTSD",
+    "tire2": "HÚZD",
+    "pousse2": "NYÚJTSD",
+    "c1": "3 SZETT",
+    "c2": "10-12 ISMÉTLÉS",
+    "c3": "60 MP PIHENŐ"
+   },
+   "sr": {
+    "titre": "PLANINAR",
+    "tire1": "POVUCI",
+    "pousse1": "ISPRUŽI",
+    "tire2": "POVUCI",
+    "pousse2": "ISPRUŽI",
+    "c1": "3 SERIJE",
+    "c2": "10-12 PUTA",
+    "c3": "60 SEK PAUZA"
+   },
+   "it": {
+    "titre": "SCALATORE",
+    "tire1": "TIRA",
+    "pousse1": "ESTENDI",
+    "tire2": "TIRA",
+    "pousse2": "ESTENDI",
+    "c1": "3 SERIE",
+    "c2": "10-12 RIP.",
+    "c3": "60 SEC PAUSA"
+   },
+   "ro": {
+    "titre": "ALPINISTUL",
+    "tire1": "TRAGE",
+    "pousse1": "ÎNTINDE",
+    "tire2": "TRAGE",
+    "pousse2": "ÎNTINDE",
+    "c1": "3 SERII",
+    "c2": "10-12 REPETĂRI",
+    "c3": "60 SEC PAUZĂ"
+   },
+   "pt-BR": {
+    "titre": "ESCALADOR",
+    "tire1": "PUXE",
+    "pousse1": "ESTENDA",
+    "tire2": "PUXE",
+    "pousse2": "ESTENDA",
+    "c1": "3 SÉRIES",
+    "c2": "10-12 REPS",
+    "c3": "60 SEG PAUSA"
+   },
+   "tr": {
+    "titre": "DAĞCI",
+    "tire1": "ÇEK",
+    "pousse1": "UZAT",
+    "tire2": "ÇEK",
+    "pousse2": "UZAT",
+    "c1": "3 SET",
+    "c2": "10-12 TEKRAR",
+    "c3": "60 SN MOLA"
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/5.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      306,
+      1000,
+      201
+     ],
+     "lignes": 1,
+     "taille": 199,
+     "tailles": {
+      "en": 176,
+      "hu": 161,
+      "sr": 198,
+      "it": 163,
+      "ro": 154,
+      "pt-BR": 198,
+      "tr": 198
+     },
+     "masque": "#331C16",
+     "efface": [
+      119,
+      324,
+      855,
+      158
+     ]
+    },
+    {
+     "id": "torse",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      200,
+      956,
+      620,
+      56
+     ],
+     "lignes": 1,
+     "taille": 50,
+     "masque": "#331C16",
+     "efface": [
+      317,
+      960,
+      379,
+      47
+     ]
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#331C16",
+     "box": [
+      170,
+      1468,
+      155,
+      84
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 73,
+     "masque": "#331C16",
+     "efface": [
+      168,
+      1476,
+      129,
+      68
+     ]
+    },
+    {
+     "id": "reps",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#331C16",
+     "box": [
+      500,
+      1458,
+      145,
+      56
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 55,
+     "masque": "#331C16",
+     "efface": [
+      498,
+      1460,
+      113,
+      62
+     ]
+    },
+    {
+     "id": "cote",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#331C16",
+     "box": [
+      424,
+      1516,
+      221,
+      50
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 48,
+     "masque": "#331C16",
+     "efface": [
+      418,
+      1522,
+      193,
+      42
+     ]
+    },
+    {
+     "id": "repos",
+     "type": "texte",
+     "police": "barlowGras",
+     "couleur": "#331C16",
+     "box": [
+      808,
+      1470,
+      212,
+      70
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 68,
+     "masque": "#331C16",
+     "efface": [
+      804,
+      1473,
+      194,
+      64
+     ]
+    }
+   ],
+   "en": {
+    "titre": "RUSSIAN TWIST",
+    "torse": "ROTATE YOUR TORSO",
+    "series": "SETS",
+    "reps": "REPS",
+    "cote": "EACH SIDE",
+    "repos": "SEC REST"
+   },
+   "hu": {
+    "titre": "OROSZ CSAVARÁS",
+    "torse": "FORDÍTSD EL A TÖRZSED",
+    "series": "SZETT",
+    "reps": "ISMÉTLÉS",
+    "cote": "OLDALANKÉNT",
+    "repos": "MP PIHENŐ"
+   },
+   "sr": {
+    "titre": "RUSKI TVIST",
+    "torse": "ROTIRAJ TRUP",
+    "series": "SERIJE",
+    "reps": "PUTA",
+    "cote": "PO STRANI",
+    "repos": "SEK PAUZA"
+   },
+   "it": {
+    "titre": "TORSIONE RUSSA",
+    "torse": "RUOTA IL BUSTO",
+    "series": "SERIE",
+    "reps": "RIP.",
+    "cote": "PER LATO",
+    "repos": "SEC PAUSA"
+   },
+   "ro": {
+    "titre": "RĂSUCIRI RUSEȘTI",
+    "torse": "ROTEȘTE TRUNCHIUL",
+    "series": "SERII",
+    "reps": "REPETĂRI",
+    "cote": "PE PARTE",
+    "repos": "SEC PAUZĂ"
+   },
+   "pt-BR": {
+    "titre": "GIRO RUSSO",
+    "torse": "GIRE O TRONCO",
+    "series": "SÉRIES",
+    "reps": "REPS",
+    "cote": "CADA LADO",
+    "repos": "SEG PAUSA"
+   },
+   "tr": {
+    "titre": "RUS TWIST",
+    "torse": "GÖVDENİ DÖNDÜR",
+    "series": "SET",
+    "reps": "TEKRAR",
+    "cote": "HER TARAF",
+    "repos": "SN MOLA"
+   }
+  },
+  {
+   "image": "images/siennes/7705493577878539551/6.jpg",
+   "zones": [
+    {
+     "id": "titre",
+     "type": "texte",
+     "police": "barlow",
+     "espacement": -0.015,
+     "couleur": "#331C16",
+     "box": [
+      40,
+      266,
+      1000,
+      181
+     ],
+     "lignes": 1,
+     "taille": 170,
+     "tailles": {
+      "en": 170,
+      "hu": 170,
+      "sr": 132,
+      "it": 135,
+      "ro": 152,
+      "pt-BR": 127,
+      "tr": 162
+     },
+     "masque": "#331C16",
+     "efface": [
+      160,
+      284,
+      769,
+      138
+     ]
+    },
+    {
+     "id": "tire",
+     "type": "texte",
+     "police": "barlowI",
+     "couleur": "#331C16",
+     "box": [
+      700,
+      1004,
+      176,
+      74
+     ],
+     "lignes": 1,
+     "taille": 67,
+     "masque": "#331C16",
+     "efface": [
+      722,
+      1010,
+      133,
+      63
+     ]
+    },
+    {
+     "id": "series",
+     "type": "texte",
+     "police": "barlowGrasI",
+     "couleur": "#331C16",
+     "box": [
+      160,
+      1500,
+      150,
+      88
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 73,
+     "masque": "#331C16",
+     "efface": [
+      159,
+      1510,
+      140,
+      68
+     ]
+    },
+    {
+     "id": "reps",
+     "type": "texte",
+     "police": "barlowGrasI",
+     "couleur": "#331C16",
+     "box": [
+      500,
+      1488,
+      180,
+      54
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 51,
+     "masque": "#331C16",
+     "efface": [
+      498,
+      1489,
+      99,
+      52
+     ]
+    },
+    {
+     "id": "cote",
+     "type": "texte",
+     "police": "barlowGrasI",
+     "couleur": "#331C16",
+     "box": [
+      500,
+      1536,
+      180,
+      54
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 51,
+     "masque": "#331C16",
+     "efface": [
+      494,
+      1536,
+      179,
+      52
+     ]
+    },
+    {
+     "id": "sec",
+     "type": "texte",
+     "police": "barlowGrasI",
+     "couleur": "#331C16",
+     "box": [
+      882,
+      1488,
+      140,
+      54
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 51,
+     "masque": "#331C16",
+     "efface": [
+      880,
+      1489,
+      85,
+      52
+     ]
+    },
+    {
+     "id": "repos",
+     "type": "texte",
+     "police": "barlowGrasI",
+     "couleur": "#331C16",
+     "box": [
+      882,
+      1536,
+      140,
+      54
+     ],
+     "lignes": 1,
+     "align": "gauche",
+     "taille": 51,
+     "masque": "#331C16",
+     "efface": [
+      878,
+      1536,
+      110,
+      52
+     ]
+    }
+   ],
+   "en": {
+    "titre": "PLANK ROW",
+    "tire": "PULL",
+    "series": "SETS",
+    "reps": "REPS",
+    "cote": "EACH SIDE",
+    "sec": "SEC",
+    "repos": "REST"
+   },
+   "hu": {
+    "titre": "PLANK EVEZÉS",
+    "tire": "HÚZD",
+    "series": "SZETT",
+    "reps": "ISMÉTLÉS",
+    "cote": "OLDALANKÉNT",
+    "sec": "MP",
+    "repos": "PIHENŐ"
+   },
+   "sr": {
+    "titre": "VESLANJE U PLANKU",
+    "tire": "POVUCI",
+    "series": "SERIJE",
+    "reps": "PUTA",
+    "cote": "PO STRANI",
+    "sec": "SEK",
+    "repos": "PAUZA"
+   },
+   "it": {
+    "titre": "REMATORE IN PLANK",
+    "tire": "TIRA",
+    "series": "SERIE",
+    "reps": "RIP.",
+    "cote": "PER LATO",
+    "sec": "SEC",
+    "repos": "PAUSA"
+   },
+   "ro": {
+    "titre": "RAMAT DIN PLANK",
+    "tire": "TRAGE",
+    "series": "SERII",
+    "reps": "REPETĂRI",
+    "cote": "PE PARTE",
+    "sec": "SEC",
+    "repos": "PAUZĂ"
+   },
+   "pt-BR": {
+    "titre": "REMADA NA PRANCHA",
+    "tire": "PUXE",
+    "series": "SÉRIES",
+    "reps": "REPS",
+    "cote": "CADA LADO",
+    "sec": "SEG",
+    "repos": "PAUSA"
+   },
+   "tr": {
+    "titre": "PLANK'TA KÜREK",
+    "tire": "ÇEK",
+    "series": "SET",
+    "reps": "TEKRAR",
+    "cote": "HER TARAF",
+    "sec": "SN",
+    "repos": "MOLA"
+   }
+  }
+ ]
+}

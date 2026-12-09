@@ -1,0 +1,549 @@
+{
+  "id": "hl-062",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7692432615571229974",
+    "vues": 617900,
+    "publie_le": "2026-10-03",
+    "accroche": "HOW TO TAKE REJECTION LIKE A MAN."
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7338361942392048385"
+  },
+  "notes": "Remake du post prouvé (617,9 k vues, 03/10). Même accroche, « She says: / You say: », sortie calme. Carte Artura (4) : Courbet, The Calm Sea (The Met 436005), LOGO d'Artura ; cta A. Fait (fiche du Met) : Courbet l'a peinte à Étretat, sur la côte normande, en 1869. Routine du 08/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/courbet-mer-calme.jpg": {
+      "musee": "The Met",
+      "id": "436005",
+      "titre": "The Calm Sea",
+      "artiste": "Gustave Courbet",
+      "date": "1869",
+      "url": "https://www.metmuseum.org/art/collection/search/436005"
+    }
+  },
+  "titre": {
+    "en": "How to take rejection like a man.",
+    "el": "Πώς να δεχτείς την απόρριψη σαν άντρας.",
+    "es-419": "Cómo aceptar un rechazo como un hombre.",
+    "it": "Come accettare un rifiuto da uomo.",
+    "hu": "Hogyan fogadd a visszautasítást férfi módjára.",
+    "sr": "Kako da prihvatiš odbijanje kao muškarac.",
+    "pt-BR": "Como lidar com um não como um homem.",
+    "sk": "Ako prijať odmietnutie ako chlap.",
+    "es": "Cómo aceptar un rechazo como un hombre."
+  },
+  "legendes": {
+    "en": "#adviceformen #rejection #lifeadvice ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO TAKE\nREJECTION\nLIKE A MAN."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ ΔΕΧΤΕΙΣ\nΤΗΝ ΑΠΟΡΡΙΨΗ\nΣΑΝ ΑΝΤΡΑΣ."
+      },
+      "es-419": {
+        "titre": "CÓMO ACEPTAR\nUN RECHAZO\nCOMO UN HOMBRE."
+      },
+      "it": {
+        "titre": "COME ACCETTARE\nUN RIFIUTO\nDA UOMO."
+      },
+      "hu": {
+        "titre": "HOGYAN FOGADD\nA VISSZAUTASÍTÁST\nFÉRFI MÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nPRIHVATIŠ ODBIJANJE\nKAO MUŠKARAC."
+      },
+      "pt-BR": {
+        "titre": "COMO LIDAR\nCOM UM NÃO\nCOMO UM HOMEM."
+      },
+      "sk": {
+        "titre": "AKO PRIJAŤ\nODMIETNUTIE\nAKO CHLAP."
+      },
+      "es": {
+        "titre": "CÓMO ACEPTAR\nUN RECHAZO\nCOMO UN HOMBRE."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's taken.",
+        "paragraphes": [
+          "**She says:**\n“I have a boyfriend.”",
+          "**You say:**\n“Lucky guy.\nHave a good night.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν είναι δεσμευμένη.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Έχω αγόρι.»",
+          "**Εσύ λες:**\n«Τυχερός. Καλό βράδυ.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando tiene pareja.",
+        "paragraphes": [
+          "**Ella dice:**\n“Tengo novio.”",
+          "**Tú dices:**\n“Qué suerte tiene. Buena noche.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è impegnata.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ho il ragazzo.”",
+          "**Tu dici:**\n“Fortunato lui. Buona serata.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha foglalt.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Van barátom.”",
+          "**Te mondod:**\n„Szerencsés srác. Szép estét.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je zauzeta.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Imam dečka.”",
+          "**Ti kažeš:**\n„Srećnik. Laku noć.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela tem alguém.",
+        "paragraphes": [
+          "**Ela diz:**\n“Tenho namorado.”",
+          "**Você diz:**\n“Sortudo ele. Boa noite.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď je zadaná.",
+        "paragraphes": [
+          "**Ona povie:**\n„Mám priateľa.“",
+          "**Ty povieš:**\n„Má šťastie. Pekný večer.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando tiene pareja.",
+        "paragraphes": [
+          "**Ella dice:**\n“Tengo novio.”",
+          "**Tú dices:**\n“Qué suerte tiene. Buena noche.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's not interested.",
+        "paragraphes": [
+          "**She says:**\n“I'm not really interested.”",
+          "**You say:**\n“Fair enough. I appreciate\nyou being honest.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν δεν ενδιαφέρεται.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Δεν ενδιαφέρομαι πολύ.»",
+          "**Εσύ λες:**\n«Εντάξει. Εκτιμώ την ειλικρίνειά σου.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando no le interesa.",
+        "paragraphes": [
+          "**Ella dice:**\n“No me interesa mucho.”",
+          "**Tú dices:**\n“Me parece justo. Gracias por ser honesta.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando non è interessata.",
+        "paragraphes": [
+          "**Lei dice:**\n“Non sono molto interessata.”",
+          "**Tu dici:**\n“Giusto. Apprezzo la tua sincerità.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha nem érdekli.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Nem igazán érdekel.”",
+          "**Te mondod:**\n„Rendben. Értékelem, hogy őszinte vagy.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je ne zanima.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Ne zanima me baš.”",
+          "**Ti kažeš:**\n„U redu. Cenim tvoju iskrenost.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela não tem interesse.",
+        "paragraphes": [
+          "**Ela diz:**\n“Não tô muito interessada.”",
+          "**Você diz:**\n“Justo. Valeu pela sinceridade.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď nemá záujem.",
+        "paragraphes": [
+          "**Ona povie:**\n„Nemám veľmi záujem.“",
+          "**Ty povieš:**\n„Rozumiem. Vážim si tvoju úprimnosť.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando no le interesa.",
+        "paragraphes": [
+          "**Ella dice:**\n“No me interesa mucho.”",
+          "**Tú dices:**\n“Me parece justo. Gracias por ser honesta.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she says “just friends.”",
+        "paragraphes": [
+          "**She says:**\n“I just see you as a friend.”",
+          "**You say:**\n“All good. No hard feelings.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν λέει «μόνο φίλοι».",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n«Σε βλέπω μόνο σαν φίλο.»",
+          "**Εσύ λες:**\n«Όλα καλά. Καμία πικρία.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando dice “solo amigos”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Solo te veo como amigo.”",
+          "**Tú dices:**\n“Todo bien. Sin rencores.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando dice “solo amici”.",
+        "paragraphes": [
+          "**Lei dice:**\n“Ti vedo solo come un amico.”",
+          "**Tu dici:**\n“Tutto ok. Nessun rancore.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt mondja: „csak barátok”.",
+        "paragraphes": [
+          "**Ő mondja:**\n„Csak barátként tekintek rád.”",
+          "**Te mondod:**\n„Rendben. Semmi harag.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad kaže „samo prijatelji”.",
+        "paragraphes": [
+          "**Ona kaže:**\n„Vidim te samo kao prijatelja.”",
+          "**Ti kažeš:**\n„Sve je u redu. Bez ljutnje.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela diz “só amigos”.",
+        "paragraphes": [
+          "**Ela diz:**\n“Te vejo só como amigo.”",
+          "**Você diz:**\n“Tudo certo. Sem ressentimento.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď povie „len kamaráti“.",
+        "paragraphes": [
+          "**Ona povie:**\n„Vidím ťa len ako kamaráta.“",
+          "**Ty povieš:**\n„V pohode. Žiadna zlosť.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando dice “solo amigos”.",
+        "paragraphes": [
+          "**Ella dice:**\n“Solo te veo como amigo.”",
+          "**Tú dices:**\n“Todo bien. Sin rencores.”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/courbet-mer-calme.jpg",
+      "en": {
+        "titre": "When she asks about your weekend.",
+        "avant": [
+          "**She says:** “What did you do this weekend?”",
+          "**You say:** “I saw Courbet's Calm Sea.\nHe painted it in Normandy.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά για το σαββατοκύριακο.",
+        "avant": [
+          "**Εκείνη λέει:** «Τι έκανες το σαββατοκύριακο;»",
+          "**Εσύ λες:** «Είδα την Ήρεμη θάλασσα του Κουρμπέ. Τη ζωγράφισε στη Νορμανδία.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta por tu fin de semana.",
+        "avant": [
+          "**Ella dice:** “¿Qué hiciste el fin de semana?”",
+          "**Tú dices:** “Vi El mar en calma de Courbet. Lo pintó en Normandía.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede del tuo weekend.",
+        "avant": [
+          "**Lei dice:** “Cosa hai fatto nel weekend?”",
+          "**Tu dici:** “Ho visto Il mare calmo di Courbet. Dipinto in Normandia.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha a hétvégédről kérdez.",
+        "avant": [
+          "**Ő mondja:** „Mit csináltál a hétvégén?”",
+          "**Te mondod:** „Láttam Courbet Nyugodt tengerét. Normandiában festette.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita za vikend.",
+        "avant": [
+          "**Ona kaže:** „Šta si radio za vikend?”",
+          "**Ti kažeš:** „Video sam Kurbeovo Mirno more. Naslikao ga je u Normandiji.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela pergunta do seu fim de semana.",
+        "avant": [
+          "**Ela diz:** “O que você fez no fim de semana?”",
+          "**Você diz:** “Vi O mar calmo de Courbet. Pintado na Normandia.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta na víkend.",
+        "avant": [
+          "**Ona povie:** „Čo si robil cez víkend?“",
+          "**Ty povieš:** „Videl som Courbetovo Pokojné more. Namaľoval ho v Normandii.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta por tu fin de semana.",
+        "avant": [
+          "**Ella dice:** “¿Qué has hecho el fin de semana?”",
+          "**Tú dices:** “Vi El mar en calma de Courbet. Lo pintó en Normandía.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she leaves you on read.",
+        "paragraphes": [
+          "**She says:**\n(nothing)",
+          "**You say:**\nNothing. Silence is\nyour answer too."
+        ]
+      },
+      "el": {
+        "titre": "Όταν σε αφήνει στο διαβασμένο.",
+        "paragraphes": [
+          "**Εκείνη λέει:**\n(τίποτα)",
+          "**Εσύ λες:**\nΤίποτα. Η σιωπή είναι και δική σου απάντηση."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te deja en visto.",
+        "paragraphes": [
+          "**Ella dice:**\n(nada)",
+          "**Tú dices:**\nNada. El silencio también es tu respuesta."
+        ]
+      },
+      "it": {
+        "titre": "Quando ti lascia sul visualizzato.",
+        "paragraphes": [
+          "**Lei dice:**\n(niente)",
+          "**Tu dici:**\nNiente. Anche il silenzio è una risposta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha olvasatlanul hagy.",
+        "paragraphes": [
+          "**Ő mondja:**\n(semmi)",
+          "**Te mondod:**\nSemmit. A csend a te válaszod is."
+        ]
+      },
+      "sr": {
+        "titre": "Kad te ostavi na „viđeno”.",
+        "paragraphes": [
+          "**Ona kaže:**\n(ništa)",
+          "**Ti kažeš:**\nNišta. Tišina je i tvoj odgovor."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Se ela te deixa no vácuo.",
+        "paragraphes": [
+          "**Ela diz:**\n(nada)",
+          "**Você diz:**\nNada. O silêncio também é sua resposta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď ťa nechá na „videné“.",
+        "paragraphes": [
+          "**Ona povie:**\n(nič)",
+          "**Ty povieš:**\nNič. Ticho je aj tvoja odpoveď."
+        ]
+      },
+      "es": {
+        "titre": "Cuando te deja en visto.",
+        "paragraphes": [
+          "**Ella dice:**\n(nada)",
+          "**Tú dices:**\nNada. El silencio también es tu respuesta."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Never say “Your loss”\nor “What's wrong with me?”\nNo begging. No anger.",
+          "**A calm exit is the most attractive**\n**thing a man can do.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Ποτέ «Χάνεις» ή «Τι φταίει σε μένα;». Χωρίς παρακάλια. Χωρίς θυμό.",
+          "**Μια ήρεμη έξοδος είναι ό,τι πιο ελκυστικό.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Nunca “Tú te lo pierdes” ni “¿Qué tengo de malo?”. Sin rogar. Sin enojo.",
+          "**Una salida tranquila es lo más atractivo.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Mai “Peggio per te” o “Cosa c'è che non va in me?”. Niente suppliche. Niente rabbia.",
+          "**Un'uscita calma è la cosa più attraente.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Soha ne mondd: „A te veszteséged” vagy „Mi a baj velem?”. Ne könyörögj. Ne dühöngj.",
+          "**A nyugodt távozás a legvonzóbb.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Nikad „Tvoj gubitak” ili „Šta nije u redu sa mnom?”. Bez molbi. Bez besa.",
+          "**Miran odlazak je najprivlačniji.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Nunca “Você que perde” ou “O que tem de errado comigo?”. Sem implorar. Sem raiva.",
+          "**Uma saída calma é o mais atraente.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Nikdy „Tvoja strata“ ani „Čo je so mnou zle?“. Žiadne prosenie. Žiadny hnev.",
+          "**Pokojný odchod je najpríťažlivejší.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Nunca “Tú te lo pierdes” ni “¿Qué tengo de malo?”. Sin rogar. Sin enfado.",
+          "**Una salida tranquila es lo más atractivo.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

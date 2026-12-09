@@ -14,7 +14,10 @@
     "de": "so lädst du deine energie auf (laut neurowissenschaft)",
     "ro": "cum să-ți reîncarci energia (după neuroștiință)",
     "hu": "hogyan töltsd fel az energiádat (az idegtudomány szerint)",
-    "es-419": "cómo recargar tu energía (según la neurociencia)"
+    "es-419": "cómo recargar tu energía (según la neurociencia)",
+    "en": "how to recharge your energy (according to neuroscience)",
+    "cs": "jak si dobít energii (podle neurovědy)",
+    "pl": "jak naładować energię (według neuronauki)"
   },
   "legendes": {
     "es": "#descanso #energia #detox #productividad #mente",
@@ -24,7 +27,10 @@
     "de": "#erholung #energie #detox #produktivitaet #kopf",
     "ro": "#odihna #energie #detox #productivitate #minte",
     "hu": "#piheno #energia #detox #produktivitas #elme",
-    "es-419": "#descanso #energia #detox #productividad #mente"
+    "es-419": "#descanso #energia #detox #productividad #mente",
+    "en": "#rest #energy #detox #productivity #mind",
+    "cs": "#odpocinek #energie #detox #produktivita #mysl",
+    "pl": "#odpoczynek #energia #detox #produktywnosc #umysl"
   },
   "musique": {
     "titre": "original sound - Lock-In System™",
@@ -93,6 +99,21 @@
         "haut": "cómo recargar tu",
         "mot": "ENERGÍA",
         "note": "(según la neurociencia)"
+      },
+      "en": {
+        "haut": "how to recharge your",
+        "mot": "ENERGY",
+        "note": "(according to neuroscience)"
+      },
+      "cs": {
+        "haut": "jak si dobít",
+        "mot": "ENERGII",
+        "note": "(podle neurovědy)"
+      },
+      "pl": {
+        "haut": "jak naładować",
+        "mot": "ENERGIĘ",
+        "note": "(według neuronauki)"
       }
     },
     {
@@ -169,6 +190,30 @@
           "el scroll **no es descanso**: tu atención sigue trabajando, saltando de un vídeo a otro.",
           "tu cerebro necesita **otro tipo de pausa**."
         ]
+      },
+      "en": {
+        "titre": "you're not resting.",
+        "paragraphes": [
+          "you end the day exhausted and lie down with your phone. an hour later, **you're just as tired**.",
+          "scrolling **isn't rest**: your attention keeps working, jumping from one video to another.",
+          "your brain needs **a different kind of break**."
+        ]
+      },
+      "cs": {
+        "titre": "neodpočíváš.",
+        "paragraphes": [
+          "končíš den bez sil a lehneš si s mobilem. o hodinu později **je to stejné**.",
+          "scrollování **není odpočinek**: pozornost dál pracuje a skáče z videa na video.",
+          "tvůj mozek potřebuje **jiný druh pauzy**."
+        ]
+      },
+      "pl": {
+        "titre": "nie odpoczywasz.",
+        "paragraphes": [
+          "kończysz dzień bez sił i kładziesz się z telefonem. godzinę później **czujesz się tak samo**.",
+          "scrollowanie **to nie odpoczynek**: uwaga dalej pracuje, skacząc z filmu na film.",
+          "twój mózg potrzebuje **innego rodzaju przerwy**."
+        ]
       }
     },
     {
@@ -244,6 +289,30 @@
           "tras el parque, **lo hicieron mejor**. tras la ciudad, no.",
           "un paseo con árboles **recarga tu atención**."
         ]
+      },
+      "en": {
+        "titre": "nature recharges",
+        "paragraphes": [
+          "at the university of michigan, people did an attention test, walked **for an hour** in a park or in the city, and repeated it.",
+          "after the park, **they did better**. after the city, they didn't.",
+          "a walk among trees **recharges your attention**."
+        ]
+      },
+      "cs": {
+        "titre": "příroda dobíjí",
+        "paragraphes": [
+          "na univerzitě v michiganu lidé udělali test pozornosti, **hodinu** se procházeli v parku nebo ve městě a udělali ho znovu.",
+          "po parku **dopadli líp**. po městě ne.",
+          "procházka mezi stromy **dobíjí pozornost**."
+        ]
+      },
+      "pl": {
+        "titre": "natura ładuje",
+        "paragraphes": [
+          "na uniwersytecie michigan ludzie zrobili test uwagi, spacerowali **godzinę** po parku albo po mieście i powtórzyli test.",
+          "po parku **poszło im lepiej**. po mieście nie.",
+          "spacer wśród drzew **ładuje uwagę**."
+        ]
       }
     },
     {
@@ -315,6 +384,30 @@
           "descansar no es no hacer nada: es **hacer algo distinto**.",
           "yo cambié el primer scroll del día por **una lección corta en Sophia**: 10 minutos y un quiz al final.",
           "**luego, celular fuera**. y salgo a la calle."
+        ]
+      },
+      "en": {
+        "titre": "a break that fills you",
+        "paragraphes": [
+          "resting isn't doing nothing: it's **doing something different**.",
+          "i swapped the first scroll of the day for **a short lesson in the Sophia app**: 10 minutes and a quiz at the end.",
+          "**then, phone away**. and i head outside."
+        ]
+      },
+      "cs": {
+        "titre": "pauza, která naplní",
+        "paragraphes": [
+          "odpočinek není nicnedělání: je to **dělat něco jiného**.",
+          "první scroll dne nahrazuji **krátkou lekcí v aplikaci Sophia**: 10 minut a kvíz na konci.",
+          "**pak mobil pryč**. a jdu ven."
+        ]
+      },
+      "pl": {
+        "titre": "przerwa, która ładuje",
+        "paragraphes": [
+          "odpoczynek to nie nicnierobienie: to **robienie czegoś innego**.",
+          "pierwsze scrollowanie dnia zastępuję **krótką lekcją w aplikacji Sophia**: 10 minut i quiz na końcu.",
+          "**potem telefon na bok**. i wychodzę na zewnątrz."
         ]
       }
     },
@@ -391,6 +484,30 @@
           "la psicóloga **sabine sonnentag** lleva años estudiándolo: quien **deja de pensar en el trabajo** al acabar el día se siente mejor al siguiente.",
           "y las pausas cortas también cuentan: en 2011, en illinois, **apartarse un momento** de una tarea larga ayudó a mantener la atención.",
           "pon una hora a partir de la cual **no miras el correo**."
+        ]
+      },
+      "en": {
+        "titre": "disconnect.",
+        "paragraphes": [
+          "psychologist **sabine sonnentag** has studied it for years: people who **stop thinking about work** at the end of the day feel better the next one.",
+          "and short breaks count too: in 2011, in illinois, **stepping away for a moment** from a long task helped keep attention up.",
+          "set an hour after which **you don't check email**."
+        ]
+      },
+      "cs": {
+        "titre": "odpoj se.",
+        "paragraphes": [
+          "psycholožka **sabine sonnentag** to zkoumá léta: kdo **přestane myslet na práci** po skončení dne, cítí se další den líp.",
+          "i krátké pauzy se počítají: v roce 2011 v illinois pomohlo **na chvíli se odpoutat** od dlouhého úkolu udržet pozornost.",
+          "urči si hodinu, po které **už nečteš e-maily**."
+        ]
+      },
+      "pl": {
+        "titre": "odłącz się.",
+        "paragraphes": [
+          "psycholożka **sabine sonnentag** bada to od lat: kto **przestaje myśleć o pracy** po jej zakończeniu, następnego dnia czuje się lepiej.",
+          "krótkie przerwy też się liczą: w 2011 roku w illinois **chwilowe oderwanie się** od długiego zadania pomogło utrzymać uwagę.",
+          "wyznacz godzinę, po której **nie sprawdzasz maila**."
         ]
       }
     },
@@ -471,6 +588,33 @@
           "sal, camina y **suelta el trabajo**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo para **esta noche**."
+        ]
+      },
+      "en": {
+        "titre": "rest can be learned.",
+        "paragraphes": [
+          "it's not lying down with your phone: **it's a change of air**.",
+          "go out, walk and **let go of work**.",
+          "which one will you try first? comment the number.",
+          "save it for **tonight**."
+        ]
+      },
+      "cs": {
+        "titre": "odpočívat se učí.",
+        "paragraphes": [
+          "není to ležet s mobilem: **je to změnit prostředí**.",
+          "vyjdi ven, projdi se a **pusť práci z hlavy**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to na **dnešní večer**."
+        ]
+      },
+      "pl": {
+        "titre": "odpoczynek się ćwiczy.",
+        "paragraphes": [
+          "to nie leżenie z telefonem: **to zmiana otoczenia**.",
+          "wyjdź, przejdź się i **puść pracę z głowy**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to na **dzisiejszy wieczór**."
         ]
       }
     }

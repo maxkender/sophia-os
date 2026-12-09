@@ -42,7 +42,7 @@ const STYLE: Record<"titre" | "texte" | "legende", Style> = {
   legende: { police: POLICE.legende, taille: 36, espace: 0, pas: 1.33, min: 0.7, lignes: 5 },
 };
 
-export type Effacement = "masque" | "rangs" | "lignes" | [number, number];
+export type Effacement = "masque" | "rangs" | "lignes" | "rien" | [number, number];
 export type Zone = {
   id: string;
   type: "carte" | "carteC" | "titre" | "texte" | "legende" | "artura" | "masque" | "image" | "efface" | "flou";
@@ -70,7 +70,7 @@ export type Zone = {
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
   src?: string;
 };
-export type Slide = { image: string; zones: Zone[]; [langue: string]: unknown };
+export type Slide = { image: string; fond?: string; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
 export type Post = {
   id: string;
@@ -520,7 +520,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
   const c = createCanvas(L, H);
   const ctx = c.getContext("2d");
-  ctx.drawImage(src, 0, 0);
+  // `fond` : sa slide, ses textes déjà retirés par `npm run fond` (reconstruction FSR d'OpenCV, sans IA) ;
+  // les zones de texte n'effacent alors plus rien, elles écrivent seulement.
+  const fond = typeof s.fond === "string" ? await image(s.fond) : null;
+  ctx.drawImage(fond ?? src, 0, 0);
   const t = textes(s, langue) ?? {};
   for (const z of s.zones) {
     const [x, y, l, h] = z.box;
@@ -565,7 +568,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     const methode: Effacement = z.efface ?? (z.type === "efface" ? "rangs" : "masque");
-    if (methode === "masque") retoucher(ctx, z.box, z.seuil);
+    if ((fond && !z.efface) || methode === "rien") {
+      // déjà effacée sur le fond, ou `efface: "rien"` (une zone qui écrit seulement ; des zones `masque` serrées effacent son texte)
+    } else if (methode === "masque") retoucher(ctx, z.box, z.seuil);
     else if (methode === "rangs") rangs(ctx, z.box);
     else if (methode === "lignes") lignes(ctx, z.box);
     else rapiecer(ctx, src, z.box, methode);
@@ -592,6 +597,6 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     }
     ctx.letterSpacing = "0px";
   }
-  // Qualité 84 : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 84));
+  // Qualité 84 (QUALITE_JPEG=76 pour un post de 14 slides, cg-010) : 7 langues × 8 photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", Number(process.env.QUALITE_JPEG ?? 84)));
 }

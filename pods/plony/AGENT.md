@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du podz 14 — Originaux Plony (Sophia)
 
 Tu es l'agent du podz « Originaux Plony ». Tu travailles **pour l'équipe

@@ -16,7 +16,11 @@
   "nl": "5 talen die echt verdomd moeilijk zijn om te leren",
   "sv": "5 språk som är sjukt jävla svåra att lära sig",
   "hu": "5 nyelv, amit tényleg k*rva nehéz megtanulni",
-  "sr": "5 jezika koje je stvarno j*beno teško naučiti"
+  "sr": "5 jezika koje je stvarno j*beno teško naučiti",
+  "pl": "5 języków, których naprawdę k*rewsko trudno się nauczyć",
+  "cs": "5 jazyků, které je fakt k*revsky těžké se naučit",
+  "sk": "5 jazykov, ktoré je fakt k*rva ťažké sa naučiť",
+  "bg": "5 езика, които са наистина ш*бано трудни за учене"
  },
  "legendes": {
   "en": "#niche #languagelearning #polyglot #lockedin",
@@ -27,7 +31,11 @@
   "nl": "#talenleren #talen #polyglot #leren",
   "sv": "#språkinlärning #språk #polyglott #lärande",
   "hu": "#nyelvtanulás #nyelvek #poliglott #tanulás",
-  "sr": "#jezici #učenje #poliglota #znanje"
+  "sr": "#jezici #učenje #poliglota #znanje",
+  "pl": "#nauka #językiobce #poliglota #nisza",
+  "cs": "#jazyky #učení #polyglot #nika",
+  "sk": "#jazyky #učenie #polyglot #nika",
+  "bg": "#езици #учене #полиглот #знание"
  },
  "musique": {
   "titre": "Room Full of Strangers - Danny Bluestone",
@@ -81,6 +89,26 @@
     "titre": "5 jezika koje je stvarno j*beno teško naučiti",
     "image": "images/cerveau-33.jpg",
     "legende": "(u časovima nastave)"
+   },
+   "pl": {
+    "titre": "5 języków, których naprawdę k*rewsko trudno się nauczyć",
+    "image": "images/cerveau-bocal.jpg",
+    "legende": "(w godzinach lekcyjnych)"
+   },
+   "cs": {
+    "titre": "5 jazyků, které je fakt k*revsky těžké se naučit",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(v hodinách výuky)"
+   },
+   "sk": {
+    "titre": "5 jazykov, ktoré je fakt k*rva ťažké sa naučiť",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(v hodinách výučby)"
+   },
+   "bg": {
+    "titre": "5 езика, които са наистина ш*бано трудни за учене",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(в учебни часове)"
    }
   },
   {
@@ -138,6 +166,30 @@
     "difficulte": "28/50",
     "texte": "15 padeža. jedna imenica može imati desetine oblika. američki institut za diplomatsku službu računa oko 1.100 časova za one kojima je engleski maternji",
     "image": "images/neige-nordique.jpg"
+   },
+   "pl": {
+    "titre": "Fiński",
+    "difficulte": "28/50",
+    "texte": "15 przypadków gramatycznych. jeden rzeczownik może mieć dziesiątki form. amerykański foreign service institute liczy ok. 1100 godzin zajęć. polski jest w tej samej kategorii",
+    "image": "images/neige-nordique.jpg"
+   },
+   "cs": {
+    "titre": "Finština",
+    "difficulte": "28/50",
+    "texte": "15 pádů. jedno podstatné jméno může mít desítky tvarů. americký foreign service institute počítá asi 1100 hodin výuky. čeština je ve stejné kategorii",
+    "image": "images/neige-nordique.jpg"
+   },
+   "sk": {
+    "titre": "Fínčina",
+    "difficulte": "28/50",
+    "texte": "15 pádov. jedno podstatné meno môže mať desiatky tvarov. americký foreign service institute počíta asi 1100 hodín výučby. slovenčina je v rovnakej kategórii",
+    "image": "images/neige-nordique.jpg"
+   },
+   "bg": {
+    "titre": "Финландски",
+    "difficulte": "28/50",
+    "texte": "15 падежа. едно съществително може да има десетки форми. американският foreign service institute брои около 1100 учебни часа. българският е в същата категория",
+    "image": "images/neige-nordique.jpg"
    }
   },
   {
@@ -194,6 +246,30 @@
     "titre": "Korejski",
     "difficulte": "40/50",
     "texte": "azbuka se nauči za vikend: kralj sedžong ju je u 15. veku osmislio da bude laka. gramatika i nivoi učtivosti traju godinama. oko 2.200 časova",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "pl": {
+    "titre": "Koreański",
+    "difficulte": "40/50",
+    "texte": "alfabet opanujesz w weekend: król sejong kazał go stworzyć w xv wieku tak, by był łatwy. gramatyka i poziomy grzeczności zajmują lata. ok. 2200 godzin",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "cs": {
+    "titre": "Korejština",
+    "difficulte": "40/50",
+    "texte": "abecedu zvládneš za víkend: král sedžong ji v 15. století nechal navrhnout tak, aby byla snadná. gramatika a úrovně zdvořilosti zaberou roky. asi 2200 hodin",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "sk": {
+    "titre": "Kórejčina",
+    "difficulte": "40/50",
+    "texte": "abecedu zvládneš za víkend: kráľ sedžong ju v 15. storočí dal navrhnúť tak, aby bola ľahká. gramatika a úrovne zdvorilosti zaberú roky. asi 2200 hodín",
+    "image": "images/flasque-coreenne.jpg"
+   },
+   "bg": {
+    "titre": "Корейски",
+    "difficulte": "40/50",
+    "texte": "азбуката се учи за уикенд: крал седжонг я създава през 15 век, за да е лесна. граматиката и нивата на учтивост отнемат години. около 2200 часа",
     "image": "images/flasque-coreenne.jpg"
    }
   },
@@ -253,6 +329,30 @@
     "difficulte": "4/50",
     "texte": "ono što otvaram umesto skrolovanja: jedna lekcija, jedan kviz, gotovo. zagrevanje za mozak pre onog teškog",
     "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "difficulte": "4/50",
+    "texte": "co otwieram zamiast scrollowania: jedna lekcja, jeden quiz, gotowe. rozgrzewka dla mózgu przed trudnymi rzeczami",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "difficulte": "4/50",
+    "texte": "co otevírám místo scrollování: jedna lekce, jeden kvíz, hotovo. rozcvička pro mozek před těžkými věcmi",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "difficulte": "4/50",
+    "texte": "čo otváram namiesto scrollovania: jedna lekcia, jeden kvíz, hotovo. rozcvička pre mozog pred ťažkými vecami",
+    "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "difficulte": "4/50",
+    "texte": "какво отварям вместо да скролвам: един урок, един куиз, готово. загрявка за мозъка преди трудните неща",
+    "telephone": "cours"
    }
   },
   {
@@ -309,6 +409,30 @@
     "titre": "Arapski",
     "difficulte": "44/50",
     "texte": "piše se zdesna nalevo, kratki samoglasnici se obično izostavljaju, a govorni dijalekti se mnogo razlikuju od pisanog standarda. oko 2.200 časova",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "pl": {
+    "titre": "Arabski",
+    "difficulte": "44/50",
+    "texte": "pisany od prawej do lewej, krótkie samogłoski zwykle się pomija, a dialekty mówione mocno różnią się od języka pisanego. ok. 2200 godzin",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "cs": {
+    "titre": "Arabština",
+    "difficulte": "44/50",
+    "texte": "píše se zprava doleva, krátké samohlásky se většinou nepíšou a mluvené dialekty se hodně liší od spisovné normy. asi 2200 hodin",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "sk": {
+    "titre": "Arabčina",
+    "difficulte": "44/50",
+    "texte": "píše sa sprava doľava, krátke samohlásky sa väčšinou nepíšu a hovorené nárečia sa veľmi líšia od spisovnej normy. asi 2200 hodín",
+    "image": "images/bol-calligraphie.jpg"
+   },
+   "bg": {
+    "titre": "Арабски",
+    "difficulte": "44/50",
+    "texte": "пише се отдясно наляво, кратките гласни обикновено се пропускат, а говоримите диалекти силно се различават от книжовния език. около 2200 часа",
     "image": "images/bol-calligraphie.jpg"
    }
   },
@@ -367,6 +491,30 @@
     "difficulte": "46/50",
     "texte": "tri pisma odjednom: hiragana, katakana i oko 2.000 svakodnevnih kanđija. oko 2.200 časova",
     "image": "images/grues-neige.jpg"
+   },
+   "pl": {
+    "titre": "Japoński",
+    "difficulte": "46/50",
+    "texte": "trzy systemy pisma naraz: hiragana, katakana i ok. 2000 codziennych kanji. ok. 2200 godzin",
+    "image": "images/grues-neige.jpg"
+   },
+   "cs": {
+    "titre": "Japonština",
+    "difficulte": "46/50",
+    "texte": "tři písma najednou: hiragana, katakana a asi 2000 běžných kandži. asi 2200 hodin",
+    "image": "images/grues-neige.jpg"
+   },
+   "sk": {
+    "titre": "Japončina",
+    "difficulte": "46/50",
+    "texte": "tri písma naraz: hiragana, katakana a asi 2000 bežných kandži. asi 2200 hodín",
+    "image": "images/grues-neige.jpg"
+   },
+   "bg": {
+    "titre": "Японски",
+    "difficulte": "46/50",
+    "texte": "три писмени системи наведнъж: хирагана, катакана и около 2000 ежедневни канджи. около 2200 часа",
+    "image": "images/grues-neige.jpg"
    }
   },
   {
@@ -423,6 +571,30 @@
     "titre": "Mandarinski",
     "difficulte": "48/50",
     "texte": "četiri tona, pa jedan slog može da znači četiri različite stvari. plus hiljade znakova da bi čitao novine. oko 2.200 časova",
+    "image": "images/bambous-encre.jpg"
+   },
+   "pl": {
+    "titre": "Mandaryński",
+    "difficulte": "48/50",
+    "texte": "cztery tony, więc jedna sylaba może znaczyć cztery różne rzeczy. do tego tysiące znaków, żeby przeczytać gazetę. ok. 2200 godzin",
+    "image": "images/bambous-encre.jpg"
+   },
+   "cs": {
+    "titre": "Mandarínština",
+    "difficulte": "48/50",
+    "texte": "čtyři tóny, takže jedna slabika může znamenat čtyři různé věci. a tisíce znaků, abys přečetl noviny. asi 2200 hodin",
+    "image": "images/bambous-encre.jpg"
+   },
+   "sk": {
+    "titre": "Mandarínčina",
+    "difficulte": "48/50",
+    "texte": "štyri tóny, takže jedna slabika môže znamenať štyri rôzne veci. a tisíce znakov, aby si prečítal noviny. asi 2200 hodín",
+    "image": "images/bambous-encre.jpg"
+   },
+   "bg": {
+    "titre": "Мандарин",
+    "difficulte": "48/50",
+    "texte": "четири тона, така че една сричка може да значи четири различни неща. плюс хиляди йероглифи, за да четеш вестник. около 2200 часа",
     "image": "images/bambous-encre.jpg"
    }
   }

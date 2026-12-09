@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "6609cdf9-4017-43ac-9f52-c7dac174bcd0",
  "titre": {
-  "en": "5 signs your brain is finally unrotting"
+  "en": "5 signs your brain is finally unrotting",
+  "bg": "5 знака, че мозъкът ти най-сетне не гние",
+  "cs": "5 znamení, že se tvůj mozek konečně zotavuje",
+  "de": "5 zeichen, dass dein gehirn endlich nicht mehr verrottet",
+  "el": "5 σημάδια ότι ο εγκέφαλός σου επιτέλους συνέρχεται",
+  "es-419": "5 señales de que tu cerebro por fin se está desintoxicando",
+  "fr": "5 signes que ton cerveau arrête enfin de pourrir",
+  "hu": "5 jel, hogy az agyad végre gyógyul a görgetésből",
+  "it": "5 segnali che il tuo cervello sta finalmente guarendo dal brain rot",
+  "lv": "5 pazīmes, ka tavas smadzenes beidzot atgūstas",
+  "pt-BR": "5 sinais de que seu cérebro finalmente está desapodrecendo",
+  "ro": "5 semne că creierul tău nu mai putrezește",
+  "sr": "5 znakova da ti se mozak konačno oporavlja",
+  "tr": "beyninin sonunda toparlandığının 5 işareti"
  },
  "legendes": {
-  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus",
+  "bg": "#допаминдетокс #мозък #екранновреме #самоусъвършенстване #фокус",
+  "cs": "#dopaminovydetox #mozek #casuobrazovky #seberozvoj #fokus",
+  "de": "#dopamindetox #gehirn #bildschirmzeit #selbstverbesserung #fokus",
+  "el": "#ντοπαμινη #εγκεφαλος #οθονη #αυτοβελτιωση #συγκεντρωση",
+  "es-419": "#detoxdopamina #cerebro #tiempodepantalla #crecimientopersonal #enfoque",
+  "fr": "#détoxdopamine #cerveau #tempsdécran #développementpersonnel #concentration",
+  "hu": "#dopamindetox #agy #képernyőidő #önfejlesztés #fókusz",
+  "it": "#dopaminedetox #cervello #screentime #crescitapersonale #concentrazione",
+  "lv": "#dopamīnadetokss #smadzenes #ekrānalaiks #pašattīstība #fokuss",
+  "pt-BR": "#detoxdedopamina #cerebro #tempodetela #autodesenvolvimento #foco",
+  "ro": "#detoxdopamina #creier #timpecran #dezvoltarepersonala #focus",
+  "sr": "#dopamindetoks #mozak #vremenaekranu #samorazvoj #fokus",
+  "tr": "#dopamindetoksu #beyin #ekransüresi #kişiselgelişim #odak"
  },
  "musique": {
   "titre": "original sound",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "5 signs your brain is\nfinally unrotting",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 знака, че мозъкът ти\nнай-сетне не гние",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 znamení, že se tvůj mozek\nkonečně zotavuje",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 zeichen, dass dein gehirn\nendlich nicht mehr verrottet",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 σημάδια ότι ο εγκέφαλός\nσου επιτέλους συνέρχεται",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 señales de que tu cerebro\npor fin se desintoxica",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 signes que ton cerveau\narrête enfin de pourrir",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 jel, hogy az agyad végre\nkezd magához térni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 segnali che il tuo cervello\nesce dal brain rot",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 pazīmes, ka tavas smadzenes\nbeidzot atgūstas",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 sinais de que seu cérebro\nestá finalmente voltando",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 semne că creierul tău\nnu mai putrezește",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 znakova da ti se mozak\nkonačno oporavlja",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beyninin sonunda\ntoparlandığının 5 işareti",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "you don't need a podcast to fill the walk anymore, your own thoughts are good company again"
     ],
     "chute": "next time pick the street you've never walked"
+   },
+   "bg": {
+    "nom": "прибираш се по дългия път",
+    "accroche": "_красивият_ маршрут печели",
+    "colonne": [
+     "вече не ти трябва подкаст да запълни разходката, собствените ти мисли пак са добра компания"
+    ],
+    "chute": "следващия път избери улицата, по която не си ходил"
+   },
+   "cs": {
+    "nom": "jdi domů delší cestou",
+    "accroche": "_malebná_ trasa vyhrává",
+    "colonne": [
+     "na procházku už nepotřebuješ podcast, tvoje vlastní myšlenky jsou zase dobrá společnost"
+    ],
+    "chute": "příště vyber ulici, kterou jsi nešel"
+   },
+   "de": {
+    "nom": "du nimmst den langen heimweg",
+    "accroche": "die _schöne_ route gewinnt",
+    "colonne": [
+     "du brauchst keinen podcast mehr, um den spaziergang zu füllen, deine eigenen gedanken sind wieder gute gesellschaft"
+    ],
+    "chute": "nimm nächstes mal die straße, die du nie gegangen bist"
+   },
+   "el": {
+    "nom": "γυρνάς από τον μακρύ δρόμο",
+    "accroche": "κερδίζει η _πανοραμική_ διαδρομή",
+    "colonne": [
+     "δεν χρειάζεσαι πια podcast να γεμίσεις τον περίπατο, οι δικές σου σκέψεις είναι ξανά καλή παρέα"
+    ],
+    "chute": "την επόμενη φορά πάρε έναν δρόμο που δεν έχεις περπατήσει"
+   },
+   "es-419": {
+    "nom": "vuelves por el camino largo",
+    "accroche": "gana la ruta _con vista_",
+    "colonne": [
+     "ya no necesitas un podcast para llenar la caminata, tus propios pensamientos vuelven a ser buena compañía"
+    ],
+    "chute": "la próxima vez elige una calle que nunca hayas pisado"
+   },
+   "fr": {
+    "nom": "tu rentres par le long chemin",
+    "accroche": "le chemin _qui a de la vue_ gagne",
+    "colonne": [
+     "tu n'as plus besoin d'un podcast pour remplir la marche, tes propres pensées font de nouveau bonne compagnie"
+    ],
+    "chute": "la prochaine fois, prends la rue que tu n'as jamais faite"
+   },
+   "hu": {
+    "nom": "a hosszabbik úton mész haza",
+    "accroche": "a _szép_ útvonal nyer",
+    "colonne": [
+     "már nincs szükséged podcastra a séta kitöltéséhez, a saját gondolataid újra jó társaságot adnak"
+    ],
+    "chute": "legközelebb válassz egy utcát, ahol még nem jártál"
+   },
+   "it": {
+    "nom": "torni a casa per la via lunga",
+    "accroche": "vince il percorso _panoramico_",
+    "colonne": [
+     "non ti serve più un podcast per riempire la camminata, i tuoi pensieri sono di nuovo buona compagnia"
+    ],
+    "chute": "la prossima volta scegli una strada mai fatta"
+   },
+   "lv": {
+    "nom": "ej mājās garāko ceļu",
+    "accroche": "_skaistākais_ ceļš uzvar",
+    "colonne": [
+     "tev vairs nevajag podkāstu, lai aizpildītu pastaigu, tavas domas atkal ir laba kompānija"
+    ],
+    "chute": "nākamreiz izvēlies ielu, pa kuru vēl neesi gājis"
+   },
+   "pt-BR": {
+    "nom": "você volta pelo caminho longo",
+    "accroche": "a rota _bonita_ vence",
+    "colonne": [
+     "você não precisa mais de um podcast para preencher a caminhada, seus pensamentos voltam a ser boa companhia"
+    ],
+    "chute": "da próxima vez, escolha a rua que nunca andou"
+   },
+   "ro": {
+    "nom": "mergi acasă pe drumul lung",
+    "accroche": "traseul _frumos_ câștigă",
+    "colonne": [
+     "nu mai ai nevoie de un podcast ca să umpli plimbarea, propriile gânduri sunt iar o companie bună"
+    ],
+    "chute": "data viitoare alege strada pe care n-ai mers"
+   },
+   "sr": {
+    "nom": "duži put do kuće",
+    "accroche": "_lepša_ ruta pobeđuje",
+    "colonne": [
+     "više ti ne treba podkast da popuni šetnju, tvoje misli su opet dobro društvo"
+    ],
+    "chute": "sledeći put izaberi ulicu kojom nisi hodao"
+   },
+   "tr": {
+    "nom": "eve uzun yoldan dön",
+    "accroche": "_manzaralı_ yol kazanır",
+    "colonne": [
+     "yürüyüşü doldurmak için artık podcast'e ihtiyacın yok, kendi düşüncelerin yine iyi bir yol arkadaşı"
+    ],
+    "chute": "bir dahaki sefere hiç yürümediğin sokağı seç"
    }
   },
   {
@@ -61,6 +243,133 @@
      "i snap what i cook with the calyra app and look at the nutrients out of curiosity"
     ],
     "chute": "kale, avocado and pomegranate"
+   },
+   "bg": {
+    "nom": "пак ти е приятно да готвиш",
+    "accroche": "салата, която _си направил сам_",
+    "colonne": [
+     "рязането, смесването и опитването ти се струват хоби, а не задължение, когато вниманието не е разделено",
+     "снимам какво готвя с приложението calyra и от любопитство гледам хранителните вещества"
+    ],
+    "chute": "къдраво зеле, авокадо и нар"
+   },
+   "cs": {
+    "nom": "zase tě baví vařit",
+    "accroche": "salát, _který sis udělal_",
+    "colonne": [
+     "když není pozornost rozdělená, krájení, míchání a ochutnávání působí jako koníček, ne jako povinnost",
+     "to, co uvařím, vyfotím v aplikaci calyra a ze zvědavosti se podívám na živiny"
+    ],
+    "chute": "kadeřávek, avokádo a granátové jablko"
+   },
+   "de": {
+    "nom": "kochen macht wieder spaß",
+    "accroche": "ein salat, den _du selbst gemacht hast_",
+    "colonne": [
+     "schnippeln, mischen und abschmecken fühlt sich wie ein hobby an, wenn die aufmerksamkeit nicht geteilt ist",
+     "ich fotografiere, was ich koche, mit der calyra-app und schaue aus neugier auf die nährstoffe"
+    ],
+    "chute": "grünkohl, avocado und granatapfel"
+   },
+   "el": {
+    "nom": "ξαναμαγειρεύεις με χαρά",
+    "accroche": "μια σαλάτα _φτιαγμένη από σένα_",
+    "colonne": [
+     [
+      "το κόψιμο, το ανακάτεμα και η γεύση μοιάζουν με χόμπι και όχι με αγγαρεία όταν η προσοχή σου δεν είναι σκορπισμένη",
+      "φωτογραφίζω ό,τι μαγειρεύω με την εφαρμογή calyra και κοιτάζω τα θρεπτικά από περιέργεια"
+     ]
+    ],
+    "chute": "λάχανο kale, αβοκάντο και ρόδι"
+   },
+   "es-419": {
+    "nom": "vuelves a disfrutar cocinar",
+    "accroche": "una ensalada _hecha por ti_",
+    "colonne": [
+     [
+      "picar, mezclar y probar se siente como un hobby y no como una tarea cuando tu atención no está dividida",
+      "fotografío lo que cocino con la app calyra y miro los nutrientes por curiosidad"
+     ]
+    ],
+    "chute": "kale, aguacate y granada"
+   },
+   "fr": {
+    "nom": "tu recuisines avec plaisir",
+    "accroche": "une salade _faite par toi_",
+    "colonne": [
+     [
+      "couper, mélanger et goûter, ça ressemble à un loisir et plus à une corvée quand ton attention n'est plus éclatée",
+      "je photographie ce que je cuisine avec l'appli calyra et je regarde les nutriments par curiosité"
+     ]
+    ],
+    "chute": "chou kale, avocat et grenade"
+   },
+   "hu": {
+    "nom": "újra szeretsz főzni",
+    "accroche": "egy saláta, amit _te készítettél_",
+    "colonne": [
+     [
+      "a szeletelés, keverés és kóstolás hobbinak érződik, nem kötelességnek, ha a figyelmed nem szétszórt",
+      "amit főzök, lefotózom a calyra alkalmazással, és kíváncsiságból megnézem a tápanyagokat"
+     ]
+    ],
+    "chute": "kelkáposzta, avokádó és gránátalma"
+   },
+   "it": {
+    "nom": "ti piace di nuovo cucinare",
+    "accroche": "un'insalata _fatta da te_",
+    "colonne": [
+     [
+      "tagliare, mescolare e assaggiare sembra un hobby e non un dovere quando l'attenzione non è divisa",
+      "fotografo quello che cucino con l'app calyra e guardo i nutrienti per curiosità"
+     ]
+    ],
+    "chute": "cavolo nero, avocado e melograno"
+   },
+   "lv": {
+    "nom": "tev atkal patīk gatavot",
+    "accroche": "salāti, _ko pagatavoji pats_",
+    "colonne": [
+     "kad uzmanība nav sadalīta, griešana, jaukšana un garšošana šķiet vairāk kā vaļasprieks, nevis pienākums",
+     "es nofotografēju savu ēdienu ar lietotni calyra un ziņkārības pēc paskatos uz barības vielām"
+    ],
+    "chute": "lapu kāposti, avokado un granātābols"
+   },
+   "pt-BR": {
+    "nom": "você gosta de cozinhar de novo",
+    "accroche": "uma salada que _você mesmo fez_",
+    "colonne": [
+     "picar, misturar e provar parece hobby, não tarefa, quando a atenção não está dividida",
+     "fotografo o que cozinho com o app calyra e olho os nutrientes por curiosidade"
+    ],
+    "chute": "couve, abacate e romã"
+   },
+   "ro": {
+    "nom": "îți place iar să gătești",
+    "accroche": "o salată pe care _ai făcut-o singur_",
+    "colonne": [
+     "tăiatul, amestecatul și gustatul par un hobby, nu o corvoadă, când atenția nu e împărțită",
+     "fotografiez ce gătesc cu aplicația calyra și mă uit la nutrienți din curiozitate"
+    ],
+    "chute": "kale, avocado și rodie"
+   },
+   "sr": {
+    "nom": "opet uživaš u kuvanju",
+    "accroche": "salata koju _si sam napravio_",
+    "colonne": [
+     "sečenje, mešanje i probanje liči na hobi, a ne na obavezu, kad pažnja nije podeljena",
+     "slikam šta skuvam aplikacijom calyra i iz radoznalosti gledam hranljive sastojke"
+    ],
+    "chute": "kelj, avokado i nar"
+   },
+   "tr": {
+    "nom": "yine yemek yapmaktan keyif al",
+    "accroche": "_kendi yaptığın_ bir salata",
+    "colonne": [
+     "dikkatin bölünmediğinde doğramak, karıştırmak ve tatmak angarya yerine hobi gibi gelir",
+     "pişirdiğimi calyra uygulamasıyla çekip merakımdan besinlere bakıyorum"
+    ],
+    "chute": "kıvırcık lahana, avokado ve nar"
    }
   },
   {
@@ -76,6 +385,110 @@
      "going back to a book you love and actually finishing the chapter is a clear sign your focus is back"
     ],
     "chute": "twenty pages before you check anything"
+   },
+   "bg": {
+    "nom": "препрочиташ любима книга",
+    "accroche": "_бавни_ страници, _дълбоки_ вдишвания",
+    "colonne": [
+     "да се върнеш към книга, която обичаш, и наистина да довършиш главата е ясен знак, че фокусът ти се връща"
+    ],
+    "chute": "двайсет страници, преди да проверяваш каквото и да е"
+   },
+   "cs": {
+    "nom": "znovu čteš oblíbenou knihu",
+    "accroche": "_pomalé_ stránky, _hluboké_ dechy",
+    "colonne": [
+     "vrátit se k oblíbené knize a opravdu dočíst kapitolu je jasné znamení, že se ti vrací soustředění"
+    ],
+    "chute": "dvacet stran, než se na cokoli podíváš"
+   },
+   "de": {
+    "nom": "du liest dein lieblingsbuch",
+    "accroche": "_langsame_ seiten, _tiefe_ atemzüge",
+    "colonne": [
+     "zu einem buch zurückzukehren, das du liebst, und das kapitel wirklich zu beenden, zeigt klar, dass dein fokus zurück ist"
+    ],
+    "chute": "zwanzig seiten, bevor du irgendwas checkst"
+   },
+   "el": {
+    "nom": "ξαναδιαβάζεις αγαπημένο βιβλίο",
+    "accroche": "_αργές_ σελίδες, _βαθιές_ ανάσες",
+    "colonne": [
+     "να γυρνάς σε ένα βιβλίο που αγαπάς και να τελειώνεις το κεφάλαιο είναι σαφές σημάδι ότι η συγκέντρωση γυρίζει"
+    ],
+    "chute": "είκοσι σελίδες πριν τσεκάρεις οτιδήποτε"
+   },
+   "es-419": {
+    "nom": "relees un libro favorito",
+    "accroche": "páginas _lentas_, respiros _hondos_",
+    "colonne": [
+     "volver a un libro que amas y terminar el capítulo de verdad es una señal clara de que tu enfoque regresa"
+    ],
+    "chute": "veinte páginas antes de revisar nada"
+   },
+   "fr": {
+    "nom": "tu relis un livre préféré",
+    "accroche": "pages _lentes_, souffle _profond_",
+    "colonne": [
+     "retourner vers un livre qu'on aime et finir vraiment le chapitre, c'est un signe net que ta concentration revient"
+    ],
+    "chute": "vingt pages avant de checker quoi que ce soit"
+   },
+   "hu": {
+    "nom": "újraolvasol kedvenc könyvet",
+    "accroche": "_lassú_ oldalak, _mély_ levegők",
+    "colonne": [
+     "visszatérni egy szeretett könyvhöz és tényleg befejezni a fejezetet világos jele, hogy visszatér a fókuszod"
+    ],
+    "chute": "húsz oldal, mielőtt bármit megnéznél"
+   },
+   "it": {
+    "nom": "rileggi un libro preferito",
+    "accroche": "pagine _lente_, respiri _profondi_",
+    "colonne": [
+     "tornare a un libro amato e finire davvero il capitolo è un segno chiaro che la concentrazione sta tornando"
+    ],
+    "chute": "venti pagine prima di controllare altro"
+   },
+   "lv": {
+    "nom": "tu pārlasi mīļāko grāmatu",
+    "accroche": "_lēnas_ lapas, _dziļas_ elpas",
+    "colonne": [
+     "atgriezties pie mīļas grāmatas un patiešām pabeigt nodaļu ir skaidra zīme, ka fokuss ir atpakaļ"
+    ],
+    "chute": "divdesmit lappuses, pirms kaut ko pārbaudi"
+   },
+   "pt-BR": {
+    "nom": "você relê um livro favorito",
+    "accroche": "páginas _lentas_, respirações _fundas_",
+    "colonne": [
+     "voltar a um livro que você ama e terminar mesmo o capítulo é um sinal claro de que o foco voltou"
+    ],
+    "chute": "vinte páginas antes de checar qualquer coisa"
+   },
+   "ro": {
+    "nom": "reciți o carte preferată",
+    "accroche": "pagini _lente_, respirații _adânci_",
+    "colonne": [
+     "să te întorci la o carte pe care o iubești și să termini cu adevărat capitolul e un semn clar că focusul revine"
+    ],
+    "chute": "douăzeci de pagini înainte să verifici ceva"
+   },
+   "sr": {
+    "nom": "ponovo čitaš omiljenu knjigu",
+    "accroche": "_spore_ strane, _duboki_ udasi",
+    "colonne": [
+     "vratiti se knjizi koju voliš i stvarno završiti poglavlje jasan je znak da se fokus vraća"
+    ],
+    "chute": "dvadeset strana pre nego što išta proveriš"
+   },
+   "tr": {
+    "nom": "sevdiğin kitabı yeniden oku",
+    "accroche": "_yavaş_ sayfalar, _derin_ nefesler",
+    "colonne": [
+     "sevdiğin bir kitaba dönüp bölümü gerçekten bitirmek, odağının geri geldiğinin açık bir işareti"
+    ],
+    "chute": "hiçbir şeye bakmadan önce yirmi sayfa"
    }
   },
   {
@@ -92,6 +505,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "set a timer for three minutes and just look"
+   },
+   "bg": {
+    "nom": "можеш да гледаш една картина",
+    "accroche": "една _зима_ с _меки щрихи_",
+    "colonne": [
+     "да гледаш спокойна картина няколко минути, без да посягаш към телефона, е малък знак, че мозъкът ти се успокоява",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "сложи таймер за три минути и просто гледай"
+   },
+   "cs": {
+    "nom": "zvládneš pohled na jeden obraz",
+    "accroche": "_zima_ v jemných tazích",
+    "colonne": [
+     "pár minut se dívat na klidný obraz a nesáhnout po telefonu je malé znamení, že se tvůj mozek uklidňuje",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "nastav časovač na tři minuty a jen se dívej"
+   },
+   "de": {
+    "nom": "du kannst ein bild ansehen",
+    "accroche": "ein _winter_ in _weichen strichen_",
+    "colonne": [
+     "ein ruhiges bild ein paar minuten anzusehen, ohne zum handy zu greifen, zeigt, dass dein gehirn runterkommt",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "stell einen timer auf drei minuten und schau nur"
+   },
+   "el": {
+    "nom": "ένας πίνακας σε κρατά",
+    "accroche": "ένας _χειμώνας_ με _απαλές πινελιές_",
+    "colonne": [
+     "να κοιτάς έναν ήρεμο πίνακα λίγα λεπτά χωρίς να πιάσεις το κινητό δείχνει ότι ο εγκέφαλός σου ηρεμεί",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "χρονόμετρο τρία λεπτά και απλά κοίτα"
+   },
+   "es-419": {
+    "nom": "un cuadro te sostiene",
+    "accroche": "un _invierno_ en _trazos suaves_",
+    "colonne": [
+     "mirar un cuadro tranquilo unos minutos sin tomar el celular es una señal pequeña de que tu cerebro se calma",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "temporizador de tres minutos y solo mirar"
+   },
+   "fr": {
+    "nom": "un tableau te retient",
+    "accroche": "un _hiver_ en _touches douces_",
+    "colonne": [
+     "regarder un tableau calme quelques minutes sans toucher ton téléphone, c'est un petit signe que ton cerveau se calme",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "minuteur trois minutes, et tu regardes"
+   },
+   "hu": {
+    "nom": "egy festmény lekötött",
+    "accroche": "egy _tél_ _puha ecsetvonásokban_",
+    "colonne": [
+     "ha pár percig megnézel egy csendes festményt a telefon nélkül, az jele, hogy az agyad megnyugszik",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "időzítő három percre, és csak nézd"
+   },
+   "it": {
+    "nom": "un quadro ti trattiene",
+    "accroche": "un _inverno_ in _pennellate morbide_",
+    "colonne": [
+     "guardare un quadro calmo per qualche minuto senza prendere il telefono è un piccolo segno che il cervello si calma",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "timer di tre minuti e solo guardare"
+   },
+   "lv": {
+    "nom": "tu vari skatīties uz gleznu",
+    "accroche": "_ziema_ maigos triepienos",
+    "colonne": [
+     "dažas minūtes skatīties uz mierīgu gleznu, nesniedzoties pēc telefona, ir maza zīme, ka tavas smadzenes nomierinās",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "uzstādi taimeri uz trim minūtēm un vienkārši skaties"
+   },
+   "pt-BR": {
+    "nom": "você olha uma pintura",
+    "accroche": "um _inverno_ em _pinceladas suaves_",
+    "colonne": [
+     "olhar uma pintura tranquila por alguns minutos sem pegar o celular é um pequeno sinal de que o cérebro está se acalmando",
+     "_dica_: eu uso o artura, uma obra de arte por dia com sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "programe três minutos e só olhe"
+   },
+   "ro": {
+    "nom": "poți privi un singur tablou",
+    "accroche": "o _iarnă_ în _tușe moi_",
+    "colonne": [
+     "să privești câteva minute un tablou liniștit fără să iei telefonul e un mic semn că creierul se calmează",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "pune un cronometru de trei minute și doar privește"
+   },
+   "sr": {
+    "nom": "možeš da gledaš jednu sliku",
+    "accroche": "_zima_ u _mekim potezima_",
+    "colonne": [
+     "gledati mirnu sliku nekoliko minuta bez posezanja za telefonom mali je znak da se mozak smiruje",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "namesti tajmer na tri minuta i samo gledaj"
+   },
+   "tr": {
+    "nom": "tek bir tabloya bakabilirsin",
+    "accroche": "yumuşak fırça darbeleriyle bir _kış_",
+    "colonne": [
+     "telefona uzanmadan birkaç dakika sakin bir tabloya bakabilmek, beyninin sakinleştiğinin küçük bir işareti",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "üç dakikalık bir sayaç kur ve sadece bak"
    }
   },
   {
@@ -107,6 +637,110 @@
      "tending something that grows slowly feels satisfying now, instead of boring, and that's patience coming back"
     ],
     "chute": "water it, trim it, and sit with it for a minute"
+   },
+   "bg": {
+    "nom": "грижиш се за растение",
+    "accroche": "_бавните_ неща са _приятни_",
+    "colonne": [
+     "да се грижиш за нещо, което расте бавно, вече е удовлетворение, а не скука, това е търпението, което се връща"
+    ],
+    "chute": "полей го, подрежи го и постой минута до него"
+   },
+   "cs": {
+    "nom": "staráš se o rostlinu",
+    "accroche": "_pomalé_ věci _dělají_ dobře",
+    "colonne": [
+     "starat se o něco, co roste pomalu, je teď uspokojivé místo nudné, a to se vrací trpělivost"
+    ],
+    "chute": "zalij, přistřihni a minutu u ní posiď"
+   },
+   "de": {
+    "nom": "du pflegst eine pflanze",
+    "accroche": "_langsame_ dinge fühlen sich _gut_ an",
+    "colonne": [
+     "etwas zu pflegen, das langsam wächst, fühlt sich jetzt befriedigend statt langweilig an, das ist die geduld, die zurückkommt"
+    ],
+    "chute": "gießen, schneiden und eine minute dabeisitzen"
+   },
+   "el": {
+    "nom": "φροντίζεις ένα φυτό",
+    "accroche": "τα _αργά_ πράγματα κάνουν _καλό_",
+    "colonne": [
+     "το να φροντίζεις κάτι που μεγαλώνει αργά τώρα ικανοποιεί αντί να βαριέσαι, και αυτή είναι η υπομονή που γυρίζει"
+    ],
+    "chute": "πότισέ το, κλάδεψέ το και κάτσε ένα λεπτό μαζί του"
+   },
+   "es-419": {
+    "nom": "cuidas una planta",
+    "accroche": "lo _lento_ se siente _bien_",
+    "colonne": [
+     "cuidar algo que crece despacio ahora es satisfactorio y no aburrido, y es la paciencia que regresa"
+    ],
+    "chute": "riégala, pódala y quédate un minuto con ella"
+   },
+   "fr": {
+    "nom": "tu t'occupes d'une plante",
+    "accroche": "les choses _lentes_ font du _bien_",
+    "colonne": [
+     "t'occuper d'une chose qui pousse lentement est satisfaisant maintenant, au lieu d'ennuyer, et c'est la patience qui revient"
+    ],
+    "chute": "arrose-la, taille-la, reste une minute avec elle"
+   },
+   "hu": {
+    "nom": "gondozol egy növényt",
+    "accroche": "a _lassú_ dolgok _jók_",
+    "colonne": [
+     "valami lassan növőt gondozni most kielégítő, nem unalmas, és ez a türelem visszatérése"
+    ],
+    "chute": "öntözd meg, nyesd meg, és maradj vele egy percig"
+   },
+   "it": {
+    "nom": "ti prendi cura di una pianta",
+    "accroche": "le cose _lente_ fanno _bene_",
+    "colonne": [
+     "curare qualcosa che cresce piano ora è appagante, non noioso, ed è la pazienza che torna"
+    ],
+    "chute": "annaffiala, potala e stai un minuto con lei"
+   },
+   "lv": {
+    "nom": "tu kopj augu",
+    "accroche": "_lēnas_ lietas _patīk_",
+    "colonne": [
+     "kopt kaut ko, kas aug lēni, tagad šķiet apmierinoši, nevis garlaicīgi, un tā ir pacietība, kas atgriežas"
+    ],
+    "chute": "aplaisti, apgriez un minūti pasēdi blakus"
+   },
+   "pt-BR": {
+    "nom": "você cuida de uma planta",
+    "accroche": "coisas _lentas_ fazem _bem_",
+    "colonne": [
+     "cuidar de algo que cresce devagar agora dá satisfação, não tédio, e isso é a paciência voltando"
+    ],
+    "chute": "regue, pode e fique um minuto com ela"
+   },
+   "ro": {
+    "nom": "ai grijă de o plantă",
+    "accroche": "lucrurile _lente_ îți fac _bine_",
+    "colonne": [
+     "să ai grijă de ceva ce crește încet e acum mulțumitor, nu plictisitor, iar asta e răbdarea care revine"
+    ],
+    "chute": "udă-o, taie-o și stai un minut lângă ea"
+   },
+   "sr": {
+    "nom": "brineš o biljci",
+    "accroche": "_spore_ stvari _prijaju_",
+    "colonne": [
+     "staranje o nečemu što sporo raste sada je zadovoljstvo, a ne dosada, to se vraća strpljenje"
+    ],
+    "chute": "zalij je, orezuj je i sedi uz nju minut"
+   },
+   "tr": {
+    "nom": "bir bitkiye bakıyorsun",
+    "accroche": "_yavaş_ şeyler _iyi_ geliyor",
+    "colonne": [
+     "yavaş büyüyen bir şeye bakmak artık sıkıcı değil, tatmin edici geliyor ve bu sabrın geri gelişi"
+    ],
+    "chute": "sula, buda ve bir dakika yanında otur"
    }
   }
  ]

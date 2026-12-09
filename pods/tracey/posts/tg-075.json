@@ -3,10 +3,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "56ee00eb-83cf-4b3b-9c7e-d3a47263a1f9",
  "titre": {
-  "en": "5 tiny things that quietly help an adhd brain focus"
+  "en": "5 tiny things that quietly help an adhd brain focus",
+  "bg": "5 малки неща, които тихо помагат на адхд мозъка да се фокусира",
+  "cs": "5 drobností, které potichu pomáhají adhd mozku se soustředit",
+  "de": "5 kleine dinge, die einem adhs-gehirn leise beim fokus helfen",
+  "el": "5 μικρά πράγματα που βοηθούν αθόρυβα έναν εγκέφαλο με ΔΕΠΥ να συγκεντρωθεί",
+  "es-419": "5 cositas que ayudan en silencio a un cerebro con tdah a enfocarse",
+  "fr": "5 petits trucs qui aident en douce un cerveau tdah à se concentrer",
+  "hu": "5 apró dolog, ami csendben segít az adhd-s agynak fókuszálni",
+  "it": "5 piccole cose che aiutano in silenzio un cervello adhd a concentrarsi",
+  "lv": "5 sīkumi, kas klusi palīdz adhd smadzenēm koncentrēties",
+  "pt-BR": "5 coisinhas que ajudam em silêncio um cérebro com tdah a focar",
+  "ro": "5 lucruri mici care ajută în liniște un creier cu adhd să se concentreze",
+  "sr": "5 sitnica koje tiho pomažu adhd mozgu da se fokusira",
+  "tr": "dehb'li beynin odaklanmasına sessizce yardım eden 5 küçük şey"
  },
  "legendes": {
-  "en": "#adhd #focus #brain #productivity #selfimprovement"
+  "en": "#adhd #focus #brain #productivity #selfimprovement",
+  "bg": "#адхд #фокус #мозък #продуктивност #самоусъвършенстване",
+  "cs": "#adhd #fokus #mozek #produktivita #seberozvoj",
+  "de": "#adhs #fokus #gehirn #produktivität #selbstverbesserung",
+  "el": "#δεπυ #συγκεντρωση #εγκεφαλος #παραγωγικοτητα #αυτοβελτιωση",
+  "es-419": "#tdah #enfoque #cerebro #productividad #crecimientopersonal",
+  "fr": "#tdah #concentration #cerveau #productivité #développementpersonnel",
+  "hu": "#adhd #fókusz #agy #produktivitás #önfejlesztés",
+  "it": "#adhd #concentrazione #cervello #produttività #crescitapersonale",
+  "lv": "#adhd #fokuss #smadzenes #produktivitāte #pašattīstība",
+  "pt-BR": "#tdah #foco #cerebro #produtividade #autodesenvolvimento",
+  "ro": "#adhd #focus #creier #productivitate #dezvoltarepersonala",
+  "sr": "#adhd #fokus #mozak #produktivnost #samorazvoj",
+  "tr": "#dehb #odak #beyin #verimlilik #kişiselgelişim"
  },
  "musique": {
   "titre": "original sound",
@@ -24,6 +50,58 @@
    "en": {
     "titre": "5 tiny things that quietly help\nan adhd brain focus",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки неща, които тихо\nпомагат на адхд фокуса",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobností, které potichu\npomáhají adhd mozku",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine dinge, die adhs-\nköpfen leise beim fokus helfen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρά πράγματα που βοηθούν\nτη συγκέντρωση με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cositas que ayudan a un\ncerebro con tdah a enfocarse",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petits trucs qui aident\nun cerveau tdah à se concentrer",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró dolog, ami segít az\nadhd-s agynak fókuszálni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole cose che aiutano\nun cervello adhd a concentrarsi",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 sīkumi, kas klusi palīdz\nadhd smadzenēm fokusēties",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisinhas que ajudam um\ncérebro com tdah a focar",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri mici care ajută\nfocusul unui creier cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 sitnica koje pomažu adhd\nmozgu da se fokusira",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb'li beyne sessizce\nodak veren 5 küçük şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -39,6 +117,110 @@
      "a little life around you gives your brain just enough input to stay settled, so you stop looking for it on your phone"
     ],
     "chute": "one coffee, one task, headphones off"
+   },
+   "bg": {
+    "nom": "работа в оживено кафене",
+    "accroche": "_фонов шум_, _преден_ фокус",
+    "colonne": [
+     "малко живот около теб дава на мозъка точно колкото вход, за да се успокои, и спираш да го търсиш в телефона"
+    ],
+    "chute": "едно кафе, една задача, без слушалки"
+   },
+   "cs": {
+    "nom": "pracuj v rušné kavárně",
+    "accroche": "_hluk v pozadí_, soustředění _v popředí_",
+    "colonne": [
+     "trocha života kolem dá mozku akorát tolik podnětů, aby se usadil, a ty je přestaneš hledat v telefonu"
+    ],
+    "chute": "jedna káva, jeden úkol, bez sluchátek"
+   },
+   "de": {
+    "nom": "arbeiten im vollen café",
+    "accroche": "_hintergrundlärm_, _vordergrund_-fokus",
+    "colonne": [
+     "ein bisschen leben um dich gibt deinem gehirn genau genug input, um ruhig zu bleiben, und du suchst es nicht mehr am handy"
+    ],
+    "chute": "ein kaffee, eine aufgabe, kopfhörer ab"
+   },
+   "el": {
+    "nom": "δουλειά σε ζωντανό καφέ",
+    "accroche": "_θόρυβος_ πίσω, _εστίαση_ μπροστά",
+    "colonne": [
+     "λίγη ζωή γύρω σου δίνει στον εγκέφαλο το ερέθισμα που χρειάζεται για να ηρεμήσει, και δεν το ψάχνεις στο κινητό"
+    ],
+    "chute": "ένας καφές, μία δουλειά, χωρίς ακουστικά"
+   },
+   "es-419": {
+    "nom": "trabajar en un café animado",
+    "accroche": "_ruido de fondo_, enfoque _al frente_",
+    "colonne": [
+     "un poco de vida alrededor le da a tu cerebro justo el estímulo para asentarse, y dejas de buscarlo en el celular"
+    ],
+    "chute": "un café, una tarea, sin audífonos"
+   },
+   "fr": {
+    "nom": "travailler dans un café animé",
+    "accroche": "_bruit de fond_, focus _au premier plan_",
+    "colonne": [
+     "un peu de vie autour de toi donne à ton cerveau juste assez de stimulation pour se poser, tu arrêtes de la chercher sur ton téléphone"
+    ],
+    "chute": "un café, une tâche, sans casque"
+   },
+   "hu": {
+    "nom": "dolgozni egy nyüzsgő kávézóban",
+    "accroche": "_háttérzaj_, _előtérben_ a fókusz",
+    "colonne": [
+     "egy kis élet körülötted pont annyi ingert ad az agyadnak, hogy megnyugodjon, és nem a telefonon keresed"
+    ],
+    "chute": "egy kávé, egy feladat, fülhallgató nélkül"
+   },
+   "it": {
+    "nom": "lavorare in un caffè vivace",
+    "accroche": "_rumore di fondo_, focus _in primo piano_",
+    "colonne": [
+     "un po' di vita intorno a te dà al cervello quel tanto di stimolo per calmarsi, e smetti di cercarlo sul telefono"
+    ],
+    "chute": "un caffè, un compito, senza cuffie"
+   },
+   "lv": {
+    "nom": "strādā rosīgā kafejnīcā",
+    "accroche": "_fona troksnis_, _priekšplāna_ fokuss",
+    "colonne": [
+     "mazliet dzīves apkārt dod smadzenēm tieši tik daudz informācijas, lai tās nomierinātos, un tu pārstāj to meklēt telefonā"
+    ],
+    "chute": "viena kafija, viens uzdevums, bez austiņām"
+   },
+   "pt-BR": {
+    "nom": "trabalhar em um café cheio",
+    "accroche": "_barulho de fundo_, foco em _primeiro plano_",
+    "colonne": [
+     "um pouco de vida ao redor dá ao cérebro só o estímulo necessário para se acalmar, e você para de procurá-lo no celular"
+    ],
+    "chute": "um café, uma tarefa, sem fones"
+   },
+   "ro": {
+    "nom": "lucrezi într-o cafenea plină",
+    "accroche": "_zgomot de fundal_, focus în _prim-plan_",
+    "colonne": [
+     "puțină viață în jur dă creierului destul input ca să se liniștească, iar nu-l mai cauți pe telefon"
+    ],
+    "chute": "o cafea, o sarcină, fără căști"
+   },
+   "sr": {
+    "nom": "rad u prometnom kafiću",
+    "accroche": "_buka u pozadini_, fokus u _prvom planu_",
+    "colonne": [
+     "malo života oko tebe daje mozgu taman dovoljno ulaza da se smiri, pa ga više ne tražiš na telefonu"
+    ],
+    "chute": "jedna kafa, jedan zadatak, bez slušalica"
+   },
+   "tr": {
+    "nom": "yoğun bir kafede çalış",
+    "accroche": "_arka plan gürültüsü_, _ön plan_ odağı",
+    "colonne": [
+     "etrafındaki biraz hayat beynine yerleşmeye yetecek kadar girdi verir, böylece onu telefonunda aramayı bırakırsın"
+    ],
+    "chute": "bir kahve, bir görev, kulaklık yok"
    }
   },
   {
@@ -55,6 +237,133 @@
      "i snap my lunch with the calyra app and check the protein before i start working"
     ],
     "chute": "chicken, halloumi and avocado"
+   },
+   "bg": {
+    "nom": "протеинов обяд на бюрото",
+    "accroche": "_гориво_ за _дългата задача_",
+    "colonne": [
+     "обяд с протеин и зеленчуци държи фокуса равен следобед, без спад на захарта",
+     "снимам обяда си с приложението calyra и проверявам протеина, преди да започна работа"
+    ],
+    "chute": "пилешко, халуми и авокадо"
+   },
+   "cs": {
+    "nom": "proteinový oběd u stolu",
+    "accroche": "_palivo_ na _dlouhý úkol_",
+    "colonne": [
+     "oběd s bílkovinami a zeleninou udrží soustředění vyrovnané celé odpoledne bez cukrového propadu",
+     "oběd vyfotím v aplikaci calyra a před prací zkontroluji bílkoviny"
+    ],
+    "chute": "kuřecí, halloumi a avokádo"
+   },
+   "de": {
+    "nom": "protein-lunch am schreibtisch",
+    "accroche": "_treibstoff_ für die _lange aufgabe_",
+    "colonne": [
+     "ein lunch mit protein und gemüse hält den fokus den ganzen nachmittag stabil, ohne zuckertief",
+     "ich fotografiere mein essen mit der calyra-app und prüfe das protein, bevor ich anfange"
+    ],
+    "chute": "hähnchen, halloumi und avocado"
+   },
+   "el": {
+    "nom": "γεύμα με πρωτεΐνη",
+    "accroche": "_καύσιμο_ για τη _μεγάλη δουλειά_",
+    "colonne": [
+     [
+      "ένα γεύμα με πρωτεΐνη και λαχανικά κρατά τη συγκέντρωσή σου σταθερή όλο το απόγευμα, χωρίς πτώση από τη ζάχαρη",
+      "φωτογραφίζω το γεύμα μου με την εφαρμογή calyra και βλέπω την πρωτεΐνη πριν ξεκινήσω"
+     ]
+    ],
+    "chute": "κοτόπουλο, χαλούμι και αβοκάντο"
+   },
+   "es-419": {
+    "nom": "un almuerzo con proteína",
+    "accroche": "_combustible_ para la _tarea larga_",
+    "colonne": [
+     [
+      "un almuerzo con proteína y verduras mantiene tu enfoque estable toda la tarde, sin bajón de azúcar",
+      "fotografío mi almuerzo con la app calyra y miro la proteína antes de ponerme a trabajar"
+     ]
+    ],
+    "chute": "pollo, halloumi y aguacate"
+   },
+   "fr": {
+    "nom": "un déj riche en protéines",
+    "accroche": "du _carburant_ pour la _longue tâche_",
+    "colonne": [
+     [
+      "un déjeuner avec des protéines et des légumes garde ta concentration stable tout l'après-midi, sans coup de barre de sucre",
+      "je photographie mon déjeuner avec l'appli calyra et je regarde les protéines avant de m'y mettre"
+     ]
+    ],
+    "chute": "poulet, halloumi et avocat"
+   },
+   "hu": {
+    "nom": "fehérjés ebéd",
+    "accroche": "_üzemanyag_ a _hosszú feladathoz_",
+    "colonne": [
+     [
+      "a fehérjés, zöldséges ebéd egész délután stabilan tartja a fókuszod, cukorlassulás nélkül",
+      "az ebédemet lefotózom a calyra alkalmazással, és munka előtt megnézem a fehérjét"
+     ]
+    ],
+    "chute": "csirke, halloumi és avokádó"
+   },
+   "it": {
+    "nom": "un pranzo con proteine",
+    "accroche": "_carburante_ per il _compito lungo_",
+    "colonne": [
+     [
+      "un pranzo con proteine e verdure mantiene stabile la concentrazione nel pomeriggio, senza crollo di zuccheri",
+      "fotografo il pranzo con l'app calyra e guardo le proteine prima di mettermi al lavoro"
+     ]
+    ],
+    "chute": "pollo, halloumi e avocado"
+   },
+   "lv": {
+    "nom": "proteīna pusdienas pie galda",
+    "accroche": "_degviela_ _garajam uzdevumam_",
+    "colonne": [
+     "pusdienas ar olbaltumvielām un dārzeņiem notur fokusu līdzenu pēcpusdienā bez cukura krituma",
+     "es nofotografēju pusdienas ar lietotni calyra un pārbaudu olbaltumvielas, pirms sāku strādāt"
+    ],
+    "chute": "vista, haloumi un avokado"
+   },
+   "pt-BR": {
+    "nom": "almoço com proteína na mesa",
+    "accroche": "_combustível_ para a _tarefa longa_",
+    "colonne": [
+     "um almoço com proteína e legumes mantém o foco estável a tarde toda, sem queda de açúcar",
+     "fotografo meu almoço com o app calyra e confiro a proteína antes de começar a trabalhar"
+    ],
+    "chute": "frango, halloumi e abacate"
+   },
+   "ro": {
+    "nom": "prânz cu proteine la birou",
+    "accroche": "_combustibil_ pentru _sarcina lungă_",
+    "colonne": [
+     "un prânz cu proteine și legume ține focusul stabil toată după-amiaza, fără prăbușire de zahăr",
+     "fotografiez prânzul cu aplicația calyra și verific proteinele înainte să încep lucrul"
+    ],
+    "chute": "pui, halloumi și avocado"
+   },
+   "sr": {
+    "nom": "proteinski ručak za stolom",
+    "accroche": "_gorivo_ za _dugi zadatak_",
+    "colonne": [
+     "ručak sa proteinima i povrćem drži fokus ravnim celo popodne, bez pada šećera",
+     "slikam ručak aplikacijom calyra i proverim proteine pre nego što počnem da radim"
+    ],
+    "chute": "piletina, halumi i avokado"
+   },
+   "tr": {
+    "nom": "masanda protein dolu öğle",
+    "accroche": "_uzun görev_ için _yakıt_",
+    "colonne": [
+     "protein ve sebzeli bir öğle yemeği, öğleden sonra odağını şeker çöküşü olmadan dengede tutar",
+     "öğle yemeğimi calyra uygulamasıyla çekip işe başlamadan önce proteine bakıyorum"
+    ],
+    "chute": "tavuk, hellim ve avokado"
    }
   },
   {
@@ -70,6 +379,110 @@
      "a living thing near your desk gives your eyes a place to rest without leaving the task"
     ],
     "chute": "a small plant, within sight, easy to keep alive"
+   },
+   "bg": {
+    "nom": "растение до екрана",
+    "accroche": "_зелено_ в _ъгъла на окото_",
+    "colonne": [
+     "нещо живо до бюрото дава на очите място за почивка, без да напускаш задачата"
+    ],
+    "chute": "малко растение на поглед, лесно за гледане"
+   },
+   "cs": {
+    "nom": "rostlina u obrazovky",
+    "accroche": "_zeleň_ v _koutku oka_",
+    "colonne": [
+     "živý tvor u stolu dá očím místo k odpočinku, aniž bys opustil úkol"
+    ],
+    "chute": "malá rostlina na očích, snadná na péči"
+   },
+   "de": {
+    "nom": "eine pflanze am bildschirm",
+    "accroche": "_grün_ im _augenwinkel_",
+    "colonne": [
+     "etwas lebendiges am schreibtisch gibt den augen einen ruheplatz, ohne die aufgabe zu verlassen"
+    ],
+    "chute": "eine kleine pflanze in sicht, leicht zu pflegen"
+   },
+   "el": {
+    "nom": "ένα φυτό κοντά στην οθόνη",
+    "accroche": "κάτι _πράσινο_ στην _άκρη του ματιού_",
+    "colonne": [
+     "κάτι ζωντανό κοντά στο γραφείο δίνει στα μάτια σου ξεκούραση χωρίς να φύγεις από τη δουλειά"
+    ],
+    "chute": "ένα μικρό φυτό, σε κοντινή απόσταση"
+   },
+   "es-419": {
+    "nom": "una planta junto a la pantalla",
+    "accroche": "algo _verde_ en el _rabillo del ojo_",
+    "colonne": [
+     "algo vivo cerca del escritorio le da un descanso a tus ojos sin salir de la tarea"
+    ],
+    "chute": "una plantita a la vista, fácil de mantener viva"
+   },
+   "fr": {
+    "nom": "une plante près de l'écran",
+    "accroche": "du _vert_ au coin de _l'œil_",
+    "colonne": [
+     "un être vivant près de ton bureau offre un repos à tes yeux sans quitter la tâche"
+    ],
+    "chute": "une petite plante, à vue, facile à garder en vie"
+   },
+   "hu": {
+    "nom": "növény a képernyő mellett",
+    "accroche": "valami _zöld_ a _szemed sarkában_",
+    "colonne": [
+     "valami élő az asztalodnál pihenést ad a szemednek anélkül, hogy kilépnél a feladatból"
+    ],
+    "chute": "egy kis növény, szem előtt, könnyen életben tartható"
+   },
+   "it": {
+    "nom": "una pianta vicino allo schermo",
+    "accroche": "del _verde_ con la _coda dell'occhio_",
+    "colonne": [
+     "un essere vivente vicino alla scrivania dà un riposo agli occhi senza lasciare il compito"
+    ],
+    "chute": "una piantina, in vista, facile da tenere viva"
+   },
+   "lv": {
+    "nom": "augs pie tava ekrāna",
+    "accroche": "_zaļš_ acs _kaktiņā_",
+    "colonne": [
+     "dzīva būtne pie galda dod acīm vietu, kur atpūsties, neatstājot uzdevumu"
+    ],
+    "chute": "mazs augs redzamā vietā, viegli kopjams"
+   },
+   "pt-BR": {
+    "nom": "uma planta perto da tela",
+    "accroche": "_verde_ no _canto do olho_",
+    "colonne": [
+     "um ser vivo perto da mesa dá aos olhos um lugar para descansar sem sair da tarefa"
+    ],
+    "chute": "uma planta pequena, à vista, fácil de manter"
+   },
+   "ro": {
+    "nom": "o plantă lângă ecran",
+    "accroche": "_verde_ la _colțul ochiului_",
+    "colonne": [
+     "ceva viu lângă birou dă ochilor un loc de odihnă, fără să părăsești sarcina"
+    ],
+    "chute": "o plantă mică la vedere, ușor de ținut"
+   },
+   "sr": {
+    "nom": "biljka kraj ekrana",
+    "accroche": "_zelenilo_ u _uglu oka_",
+    "colonne": [
+     "živo biće kraj stola daje očima mesto da se odmore, a ne napuštaš zadatak"
+    ],
+    "chute": "mala biljka na vidiku, laka za održavanje"
+   },
+   "tr": {
+    "nom": "ekranının yanında bir bitki",
+    "accroche": "gözünün _ucunda_ biraz _yeşil_",
+    "colonne": [
+     "masanın yanındaki canlı bir şey, görevden ayrılmadan gözlerine dinlenecek bir yer verir"
+    ],
+    "chute": "küçük bir bitki, görüş alanında, bakması kolay"
    }
   },
   {
@@ -86,6 +499,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one task done, one painting"
+   },
+   "bg": {
+    "nom": "картина като награда",
+    "accroche": "_птици_ в _зимно небе_",
+    "colonne": [
+     "свършваш задача и после разглеждаш внимателно една картина: малка спокойна награда, която не изяжда следващия ти час",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една задача, една картина"
+   },
+   "cs": {
+    "nom": "jeden obraz jako odměna",
+    "accroche": "_ptáci_ na _zimní obloze_",
+    "colonne": [
+     "dokončit úkol a pak si pozorně prohlédnout jeden obraz je malá klidná odměna, která nesní další hodinu",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden úkol hotový, jeden obraz"
+   },
+   "de": {
+    "nom": "ein gemälde als belohnung",
+    "accroche": "_vögel_ am _winterhimmel_",
+    "colonne": [
+     "eine aufgabe fertig, dann ein gemälde genau ansehen: eine kleine, ruhige belohnung, die deine nächste stunde nicht frisst",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "eine aufgabe erledigt, ein gemälde"
+   },
+   "el": {
+    "nom": "ένας πίνακας ως επιβράβευση",
+    "accroche": "_πουλιά_ σε έναν _χειμωνιάτικο ουρανό_",
+    "colonne": [
+     "να τελειώνεις μια δουλειά και μετά να κοιτάς έναν πίνακα είναι μια μικρή ήρεμη επιβράβευση που δεν τρώει την επόμενη ώρα",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "μία δουλειά τελειωμένη, ένας πίνακας"
+   },
+   "es-419": {
+    "nom": "un cuadro como premio",
+    "accroche": "_pájaros_ en un _cielo de invierno_",
+    "colonne": [
+     "terminar una tarea y luego mirar un cuadro con calma es un premio pequeño que no se come tu próxima hora",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una tarea lista, un cuadro"
+   },
+   "fr": {
+    "nom": "un tableau en récompense",
+    "accroche": "des _oiseaux_ dans un _ciel d'hiver_",
+    "colonne": [
+     "finir une tâche puis regarder un tableau de près, c'est une petite récompense calme qui ne mange pas ton heure suivante",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "une tâche finie, un tableau"
+   },
+   "hu": {
+    "nom": "egy festmény jutalomként",
+    "accroche": "_madarak_ egy _téli égen_",
+    "colonne": [
+     "ha befejezel egy feladatot, majd közelről megnézel egy festményt, az kis nyugodt jutalom, ami nem eszi meg a következő órádat",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy kész feladat, egy festmény"
+   },
+   "it": {
+    "nom": "un quadro come premio",
+    "accroche": "_uccelli_ in un _cielo d'inverno_",
+    "colonne": [
+     "finire un compito e poi guardare bene un quadro è un premio piccolo e calmo che non ti mangia l'ora dopo",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un compito fatto, un quadro"
+   },
+   "lv": {
+    "nom": "viena glezna kā balva",
+    "accroche": "_putni_ ziemas _debesīs_",
+    "colonne": [
+     "pabeigt uzdevumu un tad cieši aplūkot vienu gleznu ir maza, mierīga balva, kas neapēd nākamo stundu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viens uzdevums pabeigts, viena glezna"
+   },
+   "pt-BR": {
+    "nom": "uma pintura como recompensa",
+    "accroche": "_pássaros_ num _céu de inverno_",
+    "colonne": [
+     "terminar uma tarefa e olhar bem uma pintura é uma recompensa calma que não come sua próxima hora",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma tarefa feita, uma pintura"
+   },
+   "ro": {
+    "nom": "un tablou ca recompensă",
+    "accroche": "_păsări_ pe _cerul iernii_",
+    "colonne": [
+     "termini o sarcină și apoi privești atent un tablou: o recompensă mică și calmă care nu-ți mănâncă ora următoare",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "o sarcină gata, un tablou"
+   },
+   "sr": {
+    "nom": "jedna slika kao nagrada",
+    "accroche": "_ptice_ na _zimskom nebu_",
+    "colonne": [
+     "završiš zadatak pa pažljivo pogledaš jednu sliku: mala, mirna nagrada koja ti ne pojede sledeći sat",
+     "_pro tip_: artura mi daje jednu sliku dnevno i priču iza nje, za par minuta"
+    ],
+    "chute": "jedan zadatak gotov, jedna slika"
+   },
+   "tr": {
+    "nom": "ödül olarak bir tablo",
+    "accroche": "_kış_ göğünde _kuşlar_",
+    "colonne": [
+     "bir işi bitirip sonra tek bir tabloya yakından bakmak, bir sonraki saatini yemeyen küçük, sakin bir ödüldür",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "bir görev bitti, bir tablo"
    }
   },
   {
@@ -101,6 +631,110 @@
      "writing down the random idea that pops up lets your brain let go of it and get back to the task"
     ],
     "chute": "one page, one pen, always open"
+   },
+   "bg": {
+    "nom": "тетрадка за случайни мисли",
+    "accroche": "_паркирай_ идеята, запази _фокуса_",
+    "colonne": [
+     "когато запишеш случайната идея, мозъкът я пуска и се връща към задачата"
+    ],
+    "chute": "една страница, един химикал, винаги отворена"
+   },
+   "cs": {
+    "nom": "sešit na zbloudilé myšlenky",
+    "accroche": "nápad _odlož_, soustředění _si nech_",
+    "colonne": [
+     "zapsat si nápad, který se z ničeho nic objeví, nechá mozek, aby ho pustil a vrátil se k úkolu"
+    ],
+    "chute": "jedna stránka, jedno pero, pořád otevřený"
+   },
+   "de": {
+    "nom": "notizbuch für wirre gedanken",
+    "accroche": "_parke_ die idee, behalte den _fokus_",
+    "colonne": [
+     "wenn du die zufällige idee aufschreibst, lässt dein gehirn sie los und kehrt zur aufgabe zurück"
+    ],
+    "chute": "eine seite, ein stift, immer offen"
+   },
+   "el": {
+    "nom": "σημειωματάριο για ιδέες",
+    "accroche": "_παρκάρισε_ την ιδέα, κράτα την _εστίαση_",
+    "colonne": [
+     "να γράφεις την ιδέα που ξεφυτρώνει αφήνει τον εγκέφαλο να την αφήσει και να γυρίσει στη δουλειά"
+    ],
+    "chute": "μία σελίδα, ένα στυλό, πάντα ανοιχτό"
+   },
+   "es-419": {
+    "nom": "una libreta para ideas sueltas",
+    "accroche": "_estaciona_ la idea, guarda el _enfoque_",
+    "colonne": [
+     "anotar la idea que aparece deja que tu cerebro la suelte y vuelva a la tarea"
+    ],
+    "chute": "una hoja, un lápiz, siempre abierta"
+   },
+   "fr": {
+    "nom": "un carnet pour les idées",
+    "accroche": "_parque_ l'idée, garde le _focus_",
+    "colonne": [
+     "noter l'idée qui surgit permet à ton cerveau de la lâcher et de revenir à la tâche"
+    ],
+    "chute": "une page, un stylo, toujours ouvert"
+   },
+   "hu": {
+    "nom": "jegyzetfüzet kósza ötletekre",
+    "accroche": "_parkoltasd_ az ötletet, tartsd a _fókuszt_",
+    "colonne": [
+     "ha leírod a felbukkanó ötletet, az agyad elengedi, és visszatér a feladathoz"
+    ],
+    "chute": "egy oldal, egy toll, mindig nyitva"
+   },
+   "it": {
+    "nom": "un quaderno per i pensieri",
+    "accroche": "_parcheggia_ l'idea, tieni il _focus_",
+    "colonne": [
+     "scrivere l'idea che salta fuori permette al cervello di lasciarla andare e tornare al compito"
+    ],
+    "chute": "una pagina, una penna, sempre aperto"
+   },
+   "lv": {
+    "nom": "klade nejaušām domām",
+    "accroche": "_ideju_ nolikt, _fokusu_ paturēt",
+    "colonne": [
+     "uzrakstīt nejauši uznākušo ideju ļauj smadzenēm to atlaist un atgriezties pie uzdevuma"
+    ],
+    "chute": "viena lapa, viena pildspalva, vienmēr atvērta"
+   },
+   "pt-BR": {
+    "nom": "caderno para ideias soltas",
+    "accroche": "_estacione_ a ideia, mantenha o _foco_",
+    "colonne": [
+     "anotar a ideia aleatória que surge faz o cérebro soltá-la e voltar à tarefa"
+    ],
+    "chute": "uma página, uma caneta, sempre aberto"
+   },
+   "ro": {
+    "nom": "caiet pentru idei rătăcite",
+    "accroche": "_parchează_ ideea, păstrează _focusul_",
+    "colonne": [
+     "când notezi ideea întâmplătoare, creierul o lasă și se întoarce la sarcină"
+    ],
+    "chute": "o pagină, un pix, mereu deschis"
+   },
+   "sr": {
+    "nom": "beležnica za zalutale misli",
+    "accroche": "_parkiraj_ ideju, zadrži _fokus_",
+    "colonne": [
+     "kad zapišeš nasumičnu ideju, mozak je pusti i vrati se zadatku"
+    ],
+    "chute": "jedna strana, jedna olovka, uvek otvorena"
+   },
+   "tr": {
+    "nom": "başıboş düşünceler için defter",
+    "accroche": "_fikri_ park et, _odağı_ koru",
+    "colonne": [
+     "aklına düşen rastgele fikri yazmak, beyninin onu bırakıp göreve dönmesini sağlar"
+    ],
+    "chute": "bir sayfa, bir kalem, hep açık"
    }
   }
  ]

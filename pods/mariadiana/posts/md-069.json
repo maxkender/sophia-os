@@ -1,0 +1,86 @@
+{
+ "id": "md-069",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "Paintings Smaller Than A Postcard"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #durer #brueghel #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/david-christ.jpg": {
+   "musee": "The Met",
+   "id": "439327",
+   "titre": "Christ Blessing",
+   "artiste": "Gerard David",
+   "date": "ca. 1500–1505",
+   "url": "https://www.metmuseum.org/art/collection/search/439327"
+  },
+  "images/oeuvres/brueghel-chemin.jpg": {
+   "musee": "The Met",
+   "id": "438465",
+   "titre": "Landscape with Travelers on a Woodland Path",
+   "artiste": "Jan Brueghel the Elder",
+   "date": "ca. 1607",
+   "url": "https://www.metmuseum.org/art/collection/search/438465"
+  },
+  "images/oeuvres/fontana-prelat.jpg": {
+   "musee": "The Met",
+   "id": "436310",
+   "titre": "Portrait of a Prelate",
+   "artiste": "Lavinia Fontana",
+   "date": "ca. 1580",
+   "url": "https://www.metmuseum.org/art/collection/search/436310"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin12-02.jpg": "https://www.pinterest.com/pin/1116540932618667041/"
+ },
+ "notes": "Full test (pods/ROUTINE.md §5.4) : accroche neuve de la famille « Paintings That… » de @mariadianatudor (« Paintings That Devour My Soul », 36,9 k vues, 29/10), même gabarit, même musique. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts (aucune œuvre d'atelier ni de suiveur, aucun nu) : aucune déjà postée. Faits vérifiés (dimensions de la fiche du Met) : Gerard David, Le Christ bénissant (vers 1500-1505) : 12,1 × 8,9 cm cadre compris, surface peinte 9,2 × 6 cm. Lavinia Fontana, Portrait d'un prélat (vers 1580, cuivre) : tondo de 14 cm de diamètre (fiche du Met) ; Lavinia Fontana (1552-1614) : l'une des premières femmes à vivre de la peinture (formulation prudente, fiche du Met : peintre de Bologne). Jan Brueghel l'Ancien (peintre flamand), Paysage avec voyageurs sur un chemin boisé (1607, cuivre) : 9,5 × 15,2 cm. Slide Artura : version `cta B` (le petit livre tenu dans la main), son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, recherche Apify déjà payée), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin12-02.jpg",
+   "en": {
+    "titre": "Paintings Smaller Than A Postcard"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/david-christ.jpg",
+   "en": {
+    "titre": "Christ Blessing",
+    "texte": "was painted around 1500–1505 by Gerard David on a panel only 12 centimetres tall, frame included. A painting you could hold in one hand, made for private prayer.",
+    "artiste": "Gerard David"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/fontana-prelat.jpg",
+   "en": {
+    "titre": "Portrait of a Prelate",
+    "texte": "is a round portrait only 14 centimetres across, painted on copper around 1580 by Lavinia Fontana, one of the first women to make a living as a painter. I only noticed the little book he holds in his hand because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Lavinia Fontana"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/brueghel-chemin.jpg",
+   "en": {
+    "titre": "Landscape with Travelers on a Woodland Path",
+    "texte": "was painted on copper in 1607 by Jan Brueghel the Elder, and it is only fifteen centimetres wide. A whole road of travelers, trees and a cart fits inside it.",
+    "artiste": "Jan Brueghel the Elder"
+   }
+  }
+ ]
+}

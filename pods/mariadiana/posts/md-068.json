@@ -1,0 +1,87 @@
+{
+ "id": "md-068",
+ "source": {
+  "url": "https://www.tiktok.com/@mariadianatudor/photo/7702212317781560598",
+  "vues": 36900,
+  "publie_le": "2026-10-29",
+  "accroche": "Paintings That Devour My Soul"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "36817de6-331e-4dbd-971c-f9a178dc6ab4",
+ "titre": {
+  "en": "Paintings With A Story Nobody Tells You"
+ },
+ "legendes": {
+  "en": "#arthistory #painting #vaneyck #memling #museum"
+ },
+ "musique": {
+  "titre": "la petite fille de la mer",
+  "url": "https://www.tiktok.com/music/la-petite-fille-de-la-mer-7315897876817824558"
+ },
+ "oeuvres": {
+  "images/oeuvres/vaneyck-crucifixion.jpg": {
+   "musee": "The Met",
+   "id": "436282",
+   "titre": "The Crucifixion; The Last Judgment",
+   "artiste": "Jan van Eyck",
+   "date": "ca. 1436–38",
+   "url": "https://www.metmuseum.org/art/collection/search/436282"
+  },
+  "images/oeuvres/memling-portinari.jpg": {
+   "musee": "The Met",
+   "id": "437056",
+   "titre": "Tommaso di Folco Portinari (1428–1501); Maria Portinari (Maria Maddalena Baroncelli, born 1456)",
+   "artiste": "Hans Memling",
+   "date": "ca. 1470",
+   "url": "https://www.metmuseum.org/art/collection/search/437056"
+  },
+  "images/oeuvres/christus-lamentation.jpg": {
+   "musee": "The Met",
+   "id": "435898",
+   "titre": "The Lamentation",
+   "artiste": "Petrus Christus",
+   "date": "ca. 1450",
+   "url": "https://www.metmuseum.org/art/collection/search/435898"
+  }
+ },
+ "pinterest": {
+  "images/pinterest/pin12-01.jpg": "https://www.pinterest.com/pin/1105985620985704710/"
+ },
+ "notes": "Déclinaison G1 de md-025 (« Paintings With A Story Nobody Tells You », 0/3 dans la boîte du 9/12)  : titre du parent mot pour mot, autres œuvres. Œuvres du domaine public au Met (Open Access, CC0), vérifiées par id et attribution au Met contre tous les posts (aucune œuvre d'atelier ni de suiveur, aucun nu) : aucune déjà postée. Faits vérifiés : Jan van Eyck, La Crucifixion et Le Jugement dernier (vers 1436-38) : diptyque, panneaux d'environ 56,5 × 19,7 cm chacun (fiche du Met) ; la Mort, squelette ailé, domine l'enfer au centre du Jugement dernier (observé sur l'image du Met en taille réelle). Memling, Portraits de Tommaso Portinari et de sa femme Maria (vers 1470) : Tommaso, directeur de la banque Médicis à Bruges ; couple représenté dans le Triptyque Portinari de Hugo van der Goes (Offices, Florence). Petrus Christus, La Déploration (vers 1450) : actif à Bruges à partir de 1444, après la mort de Jan van Eyck (1441), qui reprend probablement son atelier (fiche du Met). Slide Artura : version `cta B`, son logo sous le paragraphe, jamais une capture. Couverture : une vraie photo de musée prise sur Pinterest (épingle dans `pinterest`, résultat d'une recherche Apify déjà payée), jamais d'image IA.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/pinterest/pin12-01.jpg",
+   "en": {
+    "titre": "Paintings With A Story Nobody Tells You"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vaneyck-crucifixion.jpg",
+   "en": {
+    "titre": "The Crucifixion; The Last Judgment",
+    "texte": "are two panels only about 56 cm tall, yet each holds hundreds of tiny figures. Van Eyck painted them around 1436–38. I only noticed the winged skeleton of Death spreading over hell in the Last Judgment because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Jan van Eyck"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/memling-portinari.jpg",
+   "en": {
+    "titre": "Tommaso and Maria Portinari",
+    "texte": "were painted around 1470 by Hans Memling. Tommaso ran the Medici bank in Bruges, and the same couple appears in the giant altarpiece Hugo van der Goes painted for Florence.",
+    "artiste": "Hans Memling"
+   }
+  },
+  {
+   "type": "oeuvre",
+   "image": "images/oeuvres/christus-lamentation.jpg",
+   "en": {
+    "titre": "The Lamentation",
+    "texte": "was painted around 1450 by Petrus Christus, who worked in Bruges after Van Eyck's death and probably took over his workshop.",
+    "artiste": "Petrus Christus"
+   }
+  }
+ ]
+}

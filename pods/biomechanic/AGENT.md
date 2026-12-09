@@ -98,6 +98,14 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 	- un tier : `{ "type": "tier", "photo": "images/banque/…", "cadrage": { "y": 0.5 }, "en": { "tier": "F", "nom": "…", "paragraphes": ["…", "…"] } }` ;
 	- la slide Calyra : `"type": "calyra"`, une photo de repas (`cy-0XX`), `"format": "carre"`.
 
+## Les remakes à faire (appris le 09/12)
+
+- **`npm run boite` peut ne montrer aucun post à refaire alors que le guichet en compte encore** (le 09/12 : la boîte disait « 0 remake », `livrer` a refusé le full test avec `remakes_a_faire : 20 posts`). Ne te fie pas à la boîte : liste toi-même les posts du manifeste (`sources/manifeste.json`) dont aucun de nos posts n'est le **remake**.
+- **Un full test qui cite son post en `source` ne compte pas comme remake.** Seul compte un post déposé **sans `type_bleo`**, son lien en source (bm-021 Job, bm-022 Sleep, bm-023 Sports, bm-024 Morning, bm-025 Recovery). La même accroche que nos anciens full tests passe (« sleep tierlist… », « morning tierlist… »).
+- **Ses posts restant à refaire au 09/12**, du plus vu au moins vu : Job (2e version, 316 k), Job (1re version, 163 k), Longevity (97,7 k), Hobbies (83,7 k), puis ses posts sans accroche relevée (72,8 k « #food », 48,8 k « #job »…). Ses tier lists de compléments, de nicotine et de skincare ne se refont jamais chez nous (rien de médical) : si le guichet les compte, dis-le dans le compte rendu.
+- **Photos** : la recherche de la banque prend une à deux minutes par mot. Lance-les en fond, plusieurs mots à la suite, et écris les textes pendant ce temps. Introuvables le 09/12 : badminton, padel, compression, méditation, boisson énergisante sans marque (toutes montrent Monster ou Red Bull). Une photo gardée et livrée ne revient pas avant 14 jours : `sp-*`, `mo-*`, `rc-alcool`, `rc-glace`, `rc-sauna`, `rc-rouleau`, `rc-massage`, `rc-actif`, `rc-sieste` et `rx-*` (09/12) ne se reprennent pas avant le 23/12. **Vérifie qu’un nom est libre avant `--garder`** (`ls images/banque/<nom>.jpg`) : `--garder` écrase sans prévenir (le 09/12, trois photos de bmc-005 écrasées, restaurées).
+- **Couverture** : une ligne de plus de 1000 px est refusée. Raccourcis : « Tierlist Dimineață », « Toparlanma Tierlist ».
+
 ## L'ordre de travail
 
 1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.

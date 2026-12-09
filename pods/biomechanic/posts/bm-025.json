@@ -29,7 +29,18 @@
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
  "notes": "Remake du 09/12 (règle du 6/12, ROUTINE 4.4) de son post « Recovery Tierlist For Optimal Health (Science based) » (130,3 k vues, 21/10, 11 slides), jamais refait en remake (seulement en full tests : bmc-005, bmc-012). Pas de type_bleo : le lien du post en source. 11 slides comme lui ; éléments, textes et photos à nous, différents de bmc-005. Couverture tête, croquis recup, jauge CORTISOL. Élément Calyra (slide 9, premier A tier) « Carbs And Protein After Training » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : alcool après l’effort, synthèse protéique musculaire −24 % même avec protéines (Parr et al., PLoS One 2014) ; immersion froide après la musculation, gains de masse et de force réduits sur 12 semaines (Roberts et al., Journal of Physiology 2015) ; étirements et courbatures, effet négligeable (Herbert et al., revue Cochrane 2011) ; sauna régulier et mortalité cardiovasculaire plus basse (Laukkanen et al., JAMA Internal Medicine 2015), peu de preuves pour les courbatures ; massage et récupération active (Dupuy et al., Frontiers in Physiology 2018, méta-analyse : massage le plus efficace sur courbatures et fatigue) ; rouleau de massage, effets petits et courts (Wiewelhove et al. 2019) ; glucides et protéines après l’effort (position de l’ISSN, Kerksick et al. 2017) ; siestes courtes et performance (Lastella et al. 2021, revue) ; joueurs de basket de Stanford, nuits allongées, sprints plus rapides et tirs plus précis (Mah et al., Sleep 2011). Rien de médical, aucun chiffre promis. Écartés : vêtements de compression (aucune photo dans la banque), remplacés par le sauna.",
- "banque": {},
+ "banque": {
+  "images/banque/rc-alcool.jpg": "23880f7c-fb2b-4285-9fc6-443cc5d0d4f0",
+  "images/banque/rc-glace.jpg": "1f9beaf4-1c32-4bbc-b3b7-2b25de6b5f73",
+  "images/banque/rx-etirement.jpg": "b7e1fe85-37c4-4a18-b70a-034bb2bdc8ac",
+  "images/banque/rc-sauna.jpg": "059e48f5-2ad9-4dfd-8442-7d976cea1f16",
+  "images/banque/rc-rouleau.jpg": "de99c88c-77cc-45ec-ace6-d60aec60241f",
+  "images/banque/rc-massage.jpg": "818edd89-5d01-4c37-bcb6-f55b6f823bc0",
+  "images/banque/rc-actif.jpg": "496db800-9fb8-4f0c-a157-ebc1f019ddd2",
+  "images/banque/rx-repas.jpg": "8123ae59-b226-42dd-8902-069c6be5fb6d",
+  "images/banque/rc-sieste.jpg": "a11463b4-0d71-4208-b634-05538cd77e28",
+  "images/banque/rx-sommeil.jpg": "88028941-472b-4cab-8aa2-1e20e3750697"
+ },
  "slides": [
   {
    "type": "couverture",
@@ -79,7 +90,7 @@
    },
    "tr": {
     "lignes": [
-     "Toparlanma Tier Listesi",
+     "Toparlanma Tierlist",
      "*Optimal* Sağlık"
     ],
     "note": "(Bilime dayalı)"
@@ -89,7 +100,7 @@
    "type": "tier",
    "photo": "images/banque/rc-alcool.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.95
    },
    "en": {
     "tier": "F",
@@ -146,7 +157,8 @@
      "Bir araştırmada zor bir antrenmandan sonra içmek, protein alınsa bile kas yapımını yaklaşık dörtte bir azalttı.",
      "Üstelik kasların en çok onarıldığı gecede uykunu da böler. Kutlamayı başka güne bırak."
     ]
-   }
+   },
+   "format": "carre"
   },
   {
    "type": "tier",
@@ -213,7 +225,7 @@
   },
   {
    "type": "tier",
-   "photo": "images/banque/rc-etirement.jpg",
+   "photo": "images/banque/rx-etirement.jpg",
    "cadrage": {
     "y": 0.5
    },
@@ -278,7 +290,7 @@
    "type": "tier",
    "photo": "images/banque/rc-sauna.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.55
    },
    "en": {
     "tier": "C",
@@ -341,7 +353,7 @@
    "type": "tier",
    "photo": "images/banque/rc-rouleau.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.4
    },
    "en": {
     "tier": "C",
@@ -404,7 +416,7 @@
    "type": "tier",
    "photo": "images/banque/rc-massage.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.7
    },
    "en": {
     "tier": "B",
@@ -467,7 +479,7 @@
    "type": "tier",
    "photo": "images/banque/rc-actif.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.6
    },
    "en": {
     "tier": "B",
@@ -528,9 +540,9 @@
   },
   {
    "type": "calyra",
-   "photo": "images/banque/rc-repas.jpg",
+   "photo": "images/banque/rx-repas.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.55
    },
    "format": "carre",
    "en": {
@@ -655,7 +667,7 @@
   },
   {
    "type": "tier",
-   "photo": "images/banque/rc-sommeil.jpg",
+   "photo": "images/banque/rx-sommeil.jpg",
    "cadrage": {
     "y": 0.5
    },

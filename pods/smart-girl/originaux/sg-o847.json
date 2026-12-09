@@ -8,7 +8,7 @@
  "inspirations": [
   "905ac33d-906a-4223-9d93-29df2e258b6f"
  ],
- "notes": "cta C. Déclinaison G1 de la ligne 11 de la boîte (parent c464c730, langue source en, r 2,9) : accroche du parent mot pour mot ; items neufs face au parent. Habitudes neuves (pas de regard, non, parler lentement, question, compliment, conversation difficile, avouer une erreur). Sophia en rituel (cta C). Angle de placement appliqué. Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia.",
+ "notes": "cta C. Déclinaison G1 de la ligne 11 de la boîte (parent c464c730, langue source en, r 2,9) : accroche du parent mot pour mot ; items neufs face au parent. Habitudes neuves (pas de regard, non, parler lentement, question, compliment, conversation difficile, avouer une erreur). Sophia en rituel (cta C). Angle de placement appliqué. Le texte de base ne cite jamais Sophia ; la version Sophia est dans texte_sophia. 9 habitudes : le guichet prend 10 slides au plus.",
  "slides": [
   {
    "position": 1,
@@ -43,38 +43,32 @@
   },
   {
    "position": 6,
-   "media_id": "5d2542e2",
-   "texte_overlay": "5. sit in the front row",
+   "media_id": "ec796ea4",
+   "texte_overlay": "5. share an opinion\nbefore you know what others think",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/6.jpg"
   },
   {
    "position": 7,
-   "media_id": "ec796ea4",
-   "texte_overlay": "6. share an opinion\nbefore you know what others think",
+   "media_id": "dd183eca",
+   "texte_overlay": "6. speak first in a room\nfull of people you admire",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/7.jpg"
   },
   {
    "position": 8,
-   "media_id": "dd183eca",
-   "texte_overlay": "7. speak first in a room\nfull of people you admire",
+   "media_id": "9760c1b2",
+   "texte_overlay": "7. post your work\nbefore it feels perfect",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
   },
   {
    "position": 9,
-   "media_id": "9760c1b2",
-   "texte_overlay": "8. post your work\nbefore it feels perfect",
+   "media_id": "5129f930",
+   "texte_overlay": "8. go to an event alone",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
   },
   {
    "position": 10,
-   "media_id": "5129f930",
-   "texte_overlay": "9. go to an event alone",
-   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
-  },
-  {
-   "position": 11,
    "media_id": "47a7f7f6",
-   "texte_overlay": "10. say \"i don't know\" out loud\nand then go learn it",
+   "texte_overlay": "9. say \"i don't know\" out loud\nand then go learn it",
    "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7671621634410777877/8.jpg"
   }
  ]

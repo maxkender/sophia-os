@@ -6,14 +6,18 @@
     "it": "argomenti sul tempo che ti mandano in tilt",
     "de": "zeitthemen, die dich verrückt machen",
     "ro": "chestii despre timp ce te zăpăcesc",
-    "tr": "kafanı karıştıran zaman konuları"
+    "tr": "kafanı karıştıran zaman konuları",
+    "sk": "témy o čase, ktoré ti zamotajú hlavu",
+    "pl": "tematy o czasie, co mieszają w głowie"
   },
   "legendes": {
     "en": "we measure time all day and almost never ask what it actually is.\n\nclocks and calendars, ancient ways of keeping time, time zones, the physics of time and how our brains feel it.\n\npick one and look at ur watch differently.\n\nsave this for ur next late night.\n\n#time #science #history #curiosity #studytok",
     "it": "misuriamo il tempo tutto il giorno e non ci chiediamo quasi mai cosa sia davvero.\n\norologi e calendari, i modi antichi di misurare il tempo, i fusi orari, la fisica del tempo e come il nostro cervello lo sente.\n\nscegline uno e guarda l'orologio in modo diverso.\n\nsalvalo per la tua prossima notte in bianco.\n\n#time #science #history #curiosity #studytok #tempo #scienza #perte",
     "de": "wir messen den ganzen tag die zeit und fragen fast nie, was sie eigentlich ist.\n\nuhren und kalender, uralte arten, die zeit zu messen, zeitzonen, die physik der zeit und wie unser gehirn sie fühlt.\n\nsuch dir eins aus und schau danach anders auf deine uhr.\n\nspeicher dir das für deine nächste lange nacht.\n\n#studytok #learning #zeit #wissenschaft #allgemeinwissen",
     "ro": "măsurăm timpul toată ziua și aproape niciodată nu ne întrebăm ce este de fapt.\n\nceasuri și calendare, moduri străvechi de a măsura timpul, fusuri orare, fizica timpului și cum îl simte creierul nostru.\n\nalege unul și uită-te altfel la ceas.\n\nsalvează asta pt următoarea ta noapte târzie.\n\n#studytok #learning #timp #stiinta #romania",
-    "tr": "gün boyu zamanı ölçüyoruz ama gerçekte ne olduğunu neredeyse hiç sormuyoruz.\n\nsaatler ve takvimler, zamanı ölçmenin antik yolları, saat dilimleri, zamanın fiziği ve beynimizin zamanı nasıl hissettiği.\n\nbirini seç ve saatine farklı bak.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #bilim #tarih #keşfet"
+    "tr": "gün boyu zamanı ölçüyoruz ama gerçekte ne olduğunu neredeyse hiç sormuyoruz.\n\nsaatler ve takvimler, zamanı ölçmenin antik yolları, saat dilimleri, zamanın fiziği ve beynimizin zamanı nasıl hissettiği.\n\nbirini seç ve saatine farklı bak.\n\nbir sonraki gece yarısı için kaydet.\n\n#studytok #learning #bilim #tarih #keşfet",
+    "sk": "čas meriame celý deň a skoro nikdy sa nepýtame, čo vlastne je.\n\nhodiny a kalendáre, staroveké spôsoby merania času, časové pásma, fyzika času a ako ho vníma náš mozog.\n\nvyber si jednu a pozri sa na hodinky inak.\n\nulož si to na ďalšiu dlhú noc.\n\n#time #science #history #curiosity #studytok #slovensko #skola",
+    "pl": "mierzymy czas cały dzień i prawie nigdy nie pytamy, czym tak naprawdę jest.\n\nzegary i kalendarze, dawne sposoby mierzenia czasu, strefy czasowe, fizyka czasu i to, jak odczuwa go nasz mózg.\n\nwybierz jeden temat i spójrz inaczej na swój zegarek.\n\nzapisz to na kolejną nocną sesję.\n\n#studytok #learning #czas #nauka #ciekawostki"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -62,6 +66,14 @@
       "tr": {
         "titre": "kafanı çok karıştıran\nzaman konuları",
         "sous_titre": "sandığından daha garip"
+      },
+      "sk": {
+        "titre": "témy o čase, ktoré ti\nzamotajú hlavu",
+        "sous_titre": "je to divnejšie, než si myslíš"
+      },
+      "pl": {
+        "titre": "tematy o czasie, co\nmieszają w głowie",
+        "sous_titre": "dziwniejsze, niż myślisz"
       }
     },
     {
@@ -150,6 +162,40 @@
           "Artık Yıllar",
           "Fransız Devrimi Takvimi"
         ]
+      },
+      "sk": {
+        "titre": "Hodiny a kalendáre",
+        "sujets": [
+          "Slnečné hodiny",
+          "Vodné hodiny",
+          "Mechanické hodiny",
+          "Kyvadlové hodiny",
+          "Atómové hodiny",
+          "Gregoriánsky kalendár",
+          "Juliánsky kalendár",
+          "Mayský dlhý počet",
+          "Islamský hidžrí kalendár",
+          "Čínsky zverokruh",
+          "Priestupné roky",
+          "Kalendár Francúzskej revolúcie"
+        ]
+      },
+      "pl": {
+        "titre": "Zegary i kalendarze",
+        "sujets": [
+          "Zegary słoneczne",
+          "Zegary wodne",
+          "Zegary mechaniczne",
+          "Zegar wahadłowy",
+          "Zegary atomowe",
+          "Kalendarz gregoriański",
+          "Kalendarz juliański",
+          "Długa Rachuba Majów",
+          "Islamski kalendarz hidżry",
+          "Chiński cykl zodiakalny",
+          "Lata przestępne",
+          "Kalendarz rewolucji francuskiej"
+        ]
       }
     },
     {
@@ -228,6 +274,36 @@
           "Babil Altmışlık Zaman Sistemi",
           "Yıldız Saatleri"
         ]
+      },
+      "sk": {
+        "titre": "Ako ľudia v dávnoveku merali čas",
+        "sujets": [
+          "Stonehenge ako kalendár",
+          "Egyptské dekany",
+          "Mechanizmus z Antikythéry",
+          "Tieňové tyče",
+          "Kadidlové hodiny",
+          "Sviečkové hodiny",
+          "Presýpacie hodiny",
+          "Veža vetrov",
+          "Babylonský šesťdesiatkový čas",
+          "Hviezdne hodiny"
+        ]
+      },
+      "pl": {
+        "titre": "Jak dawni ludzie mierzyli czas",
+        "sujets": [
+          "Stonehenge jako kalendarz",
+          "Egipskie dekany",
+          "Mechanizm z Antykithiry",
+          "Kije rzucające cień",
+          "Zegary kadzidłowe",
+          "Zegary świecowe",
+          "Klepsydry",
+          "Wieża Wiatrów",
+          "Babilońskie liczenie sześćdziesiątkowe",
+          "Zegary gwiezdne"
+        ]
       }
     },
     {
@@ -265,6 +341,20 @@
         "paragraphes": [
           "bir tavşan deliğine dalmadan önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. kendi zamanımı nasıl harcadığımı fark etmemi sağladı."
+        ]
+      },
+      "sk": {
+        "titre": "čo čítam ako prvé",
+        "paragraphes": [
+          "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. vďaka tomu si všímam, ako trávim ten svoj."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każdą piszą prawdziwi profesorowie i kończy ją mały quiz. przez to zauważam, na co idzie mój własny czas."
         ]
       }
     },
@@ -344,6 +434,36 @@
           "Nepal'in Çeyrek Saatlik Farkı",
           "Çin Neden Tek Saat Dilimi Kullanıyor"
         ]
+      },
+      "sk": {
+        "titre": "Časové pásma a normy",
+        "sujets": [
+          "Greenwichský čas",
+          "Nultý poludník",
+          "Železničný čas",
+          "Medzinárodná dátumová hranica",
+          "Letný čas",
+          "Koordinovaný svetový čas",
+          "Priestupné sekundy",
+          "Polhodinové časové pásma",
+          "Nepálsky posun o štvrťhodinu",
+          "Prečo má Čína jedno časové pásmo"
+        ]
+      },
+      "pl": {
+        "titre": "Strefy czasowe i standardy",
+        "sujets": [
+          "Czas średni Greenwich",
+          "Południk zerowy",
+          "Czas kolejowy",
+          "Międzynarodowa linia zmiany daty",
+          "Czas letni",
+          "Uniwersalny czas koordynowany",
+          "Sekundy przestępne",
+          "Strefy z półgodzinnym przesunięciem",
+          "Piętnastominutowe przesunięcie Nepalu",
+          "Dlaczego Chiny mają jedną strefę czasową"
+        ]
       }
     },
     {
@@ -421,6 +541,36 @@
           "Büyük Patlama ve Zamanın Başlangıcı",
           "Kütleçekimsel Zaman Genişlemesi",
           "Kapalı Zaman Benzeri Eğriler"
+        ]
+      },
+      "sk": {
+        "titre": "Fyzika času",
+        "sujets": [
+          "Dilatácia času",
+          "Šíp času",
+          "Entropia",
+          "Časopriestor",
+          "Paradox dvojčiat",
+          "Blokový vesmír",
+          "Planckov čas",
+          "Veľký tresk a začiatok času",
+          "Gravitačná dilatácia času",
+          "Uzavreté časupodobné krivky"
+        ]
+      },
+      "pl": {
+        "titre": "Fizyka czasu",
+        "sujets": [
+          "Dylatacja czasu",
+          "Strzałka czasu",
+          "Entropia",
+          "Czasoprzestrzeń",
+          "Paradoks bliźniąt",
+          "Wszechświat blokowy",
+          "Czas Plancka",
+          "Wielki Wybuch i początek czasu",
+          "Grawitacyjna dylatacja czasu",
+          "Zamknięte krzywe czasopodobne"
         ]
       }
     },
@@ -500,6 +650,36 @@
           "Durmuş Saat Yanılsaması",
           "İç Saatler"
         ]
+      },
+      "sk": {
+        "titre": "Ako mozog vníma čas",
+        "sujets": [
+          "Prečo čas s vekom letí",
+          "Chronostáza",
+          "Oddball efekt",
+          "Vnímanie času",
+          "Cirkadiánne rytmy",
+          "Flow a stratený čas",
+          "Prečo nuda spomaľuje čas",
+          "Pamäť a čas",
+          "Ilúzia zastavených hodín",
+          "Vnútorné hodiny"
+        ]
+      },
+      "pl": {
+        "titre": "Jak mózg odczuwa czas",
+        "sujets": [
+          "Dlaczego czas przyspiesza z wiekiem",
+          "Chronostaza",
+          "Efekt oddball",
+          "Percepcja czasu",
+          "Rytmy dobowe",
+          "Flow i utracony czas",
+          "Dlaczego nuda spowalnia czas",
+          "Pamięć i czas",
+          "Iluzja zatrzymanego zegara",
+          "Zegary wewnętrzne"
+        ]
       }
     },
     {
@@ -523,6 +703,14 @@
       "tr": {
         "texte": "bunu kaydet ve bir konu seç. bu gece araştır, on dakikanın uzunluğuna bak.",
         "gras": "YA DA.. zamanım yok deyip dur."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jednu tému. pozri si ju dnes večer a všimni si, ako dlho trvá desať minút.",
+        "gras": "ALEBO.. ďalej si len hovor, že nemáš čas."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden temat. poszukaj o nim dziś wieczorem i poczuj, jak długo naprawdę trwa dziesięć minut.",
+        "gras": "ALBO.. dalej mów, że nie masz czasu."
       }
     }
   ]

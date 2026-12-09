@@ -6,14 +6,18 @@
     "it": "ponti che ci hanno dato nuove strade",
     "de": "brücken, die uns die welt geöffnet haben",
     "ro": "poduri ce ne-au dat noi căi de trecere",
-    "tr": "yeni yolculuk yolları sunan köprüler"
+    "tr": "yeni yolculuk yolları sunan köprüler",
+    "sk": "mosty, vďaka ktorým sa cestuje inak",
+    "pl": "mosty, dzięki którym podróżujemy inaczej"
   },
   "legendes": {
     "en": "every bridge is a problem somebody refused to accept.\n\nthe oldest bridges, bridges that broke records, bridges that look like art, bridges with a strange story and the engineers behind them.\n\npick one and look up how it was built.\n\nsave this for ur next road trip.\n\n#bridges #engineering #history #curiosity #studytok",
     "it": "ogni ponte è un problema che qualcuno si è rifiutato di accettare.\n\ni ponti più antichi, i ponti da record, i ponti che sembrano arte, i ponti con una storia strana e gli ingegneri dietro di loro.\n\nscegline uno e scopri come è stato costruito.\n\nsalvalo per il tuo prossimo viaggio in macchina.\n\n#bridges #engineering #history #curiosity #studytok #ponti #ingegneria #perte",
     "de": "jede brücke ist ein problem, das jemand nicht hinnehmen wollte.\n\ndie ältesten brücken, brücken, die rekorde gebrochen haben, brücken wie kunstwerke, brücken mit einer seltsamen geschichte und die ingenieure dahinter.\n\nsuch dir eine aus und schau nach, wie sie gebaut wurde.\n\nspeicher dir das für deinen nächsten roadtrip.\n\n#studytok #learning #brücken #technik #allgemeinwissen",
     "ro": "fiecare pod e o problemă pe care cineva a refuzat s-o accepte.\n\ncele mai vechi poduri, poduri care au doborât recorduri, poduri care arată ca niște opere de artă, poduri cu o poveste ciudată și inginerii din spatele lor.\n\nalege unul și caută cum a fost construit.\n\nsalvează asta pt următorul tău drum cu mașina.\n\n#studytok #learning #poduri #inginerie #romania",
-    "tr": "her köprü, birinin kabul etmeyi reddettiği bir sorun.\n\nen eski köprüler, rekor kıran köprüler, sanat gibi görünen köprüler, garip hikâyeleri olan köprüler ve arkalarındaki mühendisler.\n\nbirini seç ve nasıl yapıldığına bak.\n\nbir sonraki yol gezin için kaydet.\n\n#studytok #learning #mühendislik #tarih #keşfet"
+    "tr": "her köprü, birinin kabul etmeyi reddettiği bir sorun.\n\nen eski köprüler, rekor kıran köprüler, sanat gibi görünen köprüler, garip hikâyeleri olan köprüler ve arkalarındaki mühendisler.\n\nbirini seç ve nasıl yapıldığına bak.\n\nbir sonraki yol gezin için kaydet.\n\n#studytok #learning #mühendislik #tarih #keşfet",
+    "sk": "každý most je problém, s ktorým sa niekto odmietol zmieriť.\n\nnajstaršie mosty, mosty, ktoré zlomili rekordy, mosty, čo vyzerajú ako umenie, mosty s čudným príbehom a inžinieri za nimi.\n\nvyber si jeden a zisti, ako sa postavil.\n\nulož si to na najbližší výlet autom.\n\n#bridges #engineering #history #curiosity #studytok #slovensko #skola",
+    "pl": "każdy most to problem, którego ktoś nie chciał zaakceptować.\n\nnajstarsze mosty, mosty, które biły rekordy, mosty jak dzieła sztuki, mosty z dziwną historią i inżynierowie, którzy za nimi stoją.\n\nwybierz jeden i sprawdź, jak go zbudowano.\n\nzapisz to na kolejną podróż samochodem.\n\n#studytok #learning #mosty #historia #ciekawostki"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -62,6 +66,14 @@
       "tr": {
         "titre": "yeni yolculuk yolları\nsunan köprüler",
         "sous_titre": "her nehri geç"
+      },
+      "sk": {
+        "titre": "mosty, vďaka ktorým\nsa cestuje inak",
+        "sous_titre": "cez každú rieku"
+      },
+      "pl": {
+        "titre": "mosty, dzięki którym\npodróżujemy inaczej",
+        "sous_titre": "przez każdą rzekę"
       }
     },
     {
@@ -145,6 +157,38 @@
           "Rialto Köprüsü",
           "Hacu Köprüsü"
         ]
+      },
+      "sk": {
+        "titre": "Najstaršie mosty",
+        "sujets": [
+          "Most Arkadiko",
+          "Karavanný most v Izmire",
+          "Pons Fabricius",
+          "Pont du Gard",
+          "Most v Alcántare",
+          "Most Čao-čou",
+          "Stari Most",
+          "Ponte Vecchio",
+          "Karlov most",
+          "Most Rialto",
+          "Most Chádžú"
+        ]
+      },
+      "pl": {
+        "titre": "Najstarsze mosty",
+        "sujets": [
+          "Most Arkadiko",
+          "Most Karawan w Izmirze",
+          "Most Fabrycjusza",
+          "Pont du Gard",
+          "Most w Alcántarze",
+          "Most Zhaozhou",
+          "Stari Most",
+          "Ponte Vecchio",
+          "Most Karola",
+          "Most Rialto",
+          "Most Chadżu"
+        ]
       }
     },
     {
@@ -223,6 +267,36 @@
           "Kral Fahd Köprüsü",
           "Vasco da Gama Köprüsü"
         ]
+      },
+      "sk": {
+        "titre": "Rekordéri",
+        "sujets": [
+          "Viadukt Millau",
+          "Most Akaši Kaikjó",
+          "Veľký most Danyang–Kunshan",
+          "Most cez Öresund",
+          "Most Golden Gate",
+          "Most Sunshine Skyway",
+          "Most Konfederácie",
+          "Most Rio–Niterói",
+          "Most kráľa Fahda",
+          "Most Vasca da Gamu"
+        ]
+      },
+      "pl": {
+        "titre": "Rekordziści",
+        "sujets": [
+          "Wiadukt Millau",
+          "Most Akashi-Kaikyō",
+          "Wielki Most Danyang–Kunshan",
+          "Most nad Sundem",
+          "Golden Gate",
+          "Sunshine Skyway",
+          "Most Konfederacji",
+          "Most Rio-Niterói",
+          "Grobla Króla Fahda",
+          "Most Vasco da Gamy"
+        ]
       }
     },
     {
@@ -260,6 +334,20 @@
         "paragraphes": [
           "köprülere tesadüfen bakmaya başlamadım. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
           "dersleri gerçek profesörler yazıyor, sonunda da küçük bir quiz var. artık her geçiş bana farklı geliyor."
+        ]
+      },
+      "sk": {
+        "titre": "jedna lekcia za noc",
+        "paragraphes": [
+          "nezačala som si všímať mosty náhodou. každý večer spravím jednu krátku lekciu v aplikácii Sophia: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "píšu ich skutoční profesori a po každej je malý kvíz. teraz mi každý prechod cez most pripadá iný."
+        ]
+      },
+      "pl": {
+        "titre": "jedna lekcja na noc",
+        "paragraphes": [
+          "to nie przypadek, że w ogóle zauważam mosty. co wieczór robię jedną krótką lekcję w apce Sophia: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "lekcje piszą prawdziwi profesorowie, a po nich jest mały quiz. teraz każda przeprawa wygląda dla mnie inaczej."
         ]
       }
     },
@@ -339,6 +427,36 @@
           "Zubizuri",
           "Margaret Hunt Hill Köprüsü"
         ]
+      },
+      "sk": {
+        "titre": "Mosty ako umenie",
+        "sujets": [
+          "Most Gateshead Millennium",
+          "Henderson Waves",
+          "Most Helix",
+          "Rolling Bridge",
+          "Slnečný most Sundial",
+          "Dračí most",
+          "Most Python",
+          "Most Seri Wawasan",
+          "Zubizuri",
+          "Most Margaret Hunt Hill"
+        ]
+      },
+      "pl": {
+        "titre": "Mosty jak dzieła sztuki",
+        "sujets": [
+          "Most Tysiąclecia w Gateshead",
+          "Henderson Waves",
+          "Helix Bridge",
+          "Rolling Bridge",
+          "Sundial Bridge",
+          "Most Smoka",
+          "Python Bridge",
+          "Most Seri Wawasan",
+          "Zubizuri",
+          "Most Margaret Hunt Hill"
+        ]
       }
     },
     {
@@ -416,6 +534,36 @@
           "Avignon Köprüsü",
           "Utah'taki Gökkuşağı Köprüsü",
           "Tanrılar Köprüsü"
+        ]
+      },
+      "sk": {
+        "titre": "Zvláštne príbehy",
+        "sujets": [
+          "Most vzdychov",
+          "Živé koreňové mosty",
+          "Legendy o čertových mostoch",
+          "Pont Valentré",
+          "Kaplnkový most v Luzerne",
+          "Rakotzbrücke",
+          "Sedem mostov v Královci",
+          "Avignonský most",
+          "Dúhový most v Utahu",
+          "Most bohov"
+        ]
+      },
+      "pl": {
+        "titre": "Dziwne historie",
+        "sujets": [
+          "Most Westchnień",
+          "Żywe mosty korzeniowe",
+          "Legendy o diabelskich mostach",
+          "Pont Valentré",
+          "Most Kaplicowy w Lucernie",
+          "Rakotzbrücke",
+          "Siedem mostów Królewca",
+          "Most w Awinionie",
+          "Tęczowy Most w Utah",
+          "Most Bogów"
         ]
       }
     },
@@ -495,6 +643,36 @@
           "Ove Arup",
           "Emily Warren Roebling"
         ]
+      },
+      "sk": {
+        "titre": "Inžinieri",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Leonardov návrh mostu",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roeblingová"
+        ]
+      },
+      "pl": {
+        "titre": "Inżynierowie",
+        "sujets": [
+          "John Roebling",
+          "Washington Roebling",
+          "Isambard Kingdom Brunel",
+          "Gustave Eiffel",
+          "Joseph Strauss",
+          "Santiago Calatrava",
+          "Projekt mostu Leonarda da Vinci",
+          "Thomas Telford",
+          "Ove Arup",
+          "Emily Warren Roebling"
+        ]
       }
     },
     {
@@ -518,6 +696,14 @@
       "tr": {
         "texte": "bunu kaydet ve bir köprü seç. nasıl yapıldığına ve fikrin ilk kimden çıktığına bak.",
         "gras": "YA DA.. geçip gitmeye devam et."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jeden most. zisti, ako sa postavil a koho to napadlo ako prvého.",
+        "gras": "ALEBO.. ďalej po nich choď a nič si nevšímaj."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden most. sprawdź, jak go zbudowano i kto jako pierwszy na to wpadł.",
+        "gras": "ALBO.. dalej przejeżdżaj po nich, nie zauważając ich."
       }
     }
   ]

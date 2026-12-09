@@ -736,6 +736,7 @@ D'où viennent les valeurs qui ne sont pas des choix de conception (base de l'OS
 | `fatigue_post_gagnant_langues` | en : 0,85 (0945, 4/12) | En anglais, un gagnant resservi perce à 23,5 % contre 15,3 % pour la récolte ; 2e passage d'un gagnant 31,7 % contre 28,4 % au 1er (ailleurs 35,9 % → 27,2 %) |
 | `facteur_non_gagnant` | 0,35 (0945, 4/12 ; 0,5 depuis 0661) | « Non gagnant, langue neuve » : 7-11 % des posts, percée 7-8 %, sous un test (8-10 %) |
 | `file_juger.langues_sans_test` | ["en"] (0945, 4/12) | Tests en anglais : 27 % des posts anglais à 8,3 % de percée ; l'anglais est le marché qui rapporte le plus par vue |
+| `verdict.cent_podz_hors_langues_sans_test` | true (1053, 9/12) | Labels 100 % podz : un passage anglais (repli `hors_file`) ne compte ni pour « non gagnant », ni pour « jugé », ni dans le besoin de tests ; un 3 k anglais reste gagnant. Test anglais à 3 k : 3,3 % contre 12,4 % ailleurs (14 j) ; un passage anglais parmi les deux premiers : 22,7 % de contenus à 3 k contre 26,8 % (40 j). Les verdicts « non gagnant » ne se rouvrent pas |
 | `fatigue_accroche` | 0,75 | Un autre contenu de la même accroche déjà passé dans la langue : 10,5 % → 8,2 % et 10,3 % → 7,6 % |
 | `age_facteur` | 0,7 | Percée d'un gagnant : 33 % la première semaine, 9,7 % après 45 jours |
 | `forme.k` | 2 | Après 2 passages, la percée des suivants va de 0,9 % à 17,9 % selon leur r moyen |

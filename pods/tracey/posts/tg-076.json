@@ -1,0 +1,113 @@
+{
+ "id": "tg-076",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709230643372166413",
+  "vues": 152700,
+  "publie_le": "2026-11-17",
+  "accroche": "5 signs your brain is finally unrotting"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "6609cdf9-4017-43ac-9f52-c7dac174bcd0",
+ "titre": {
+  "en": "5 signs your brain is finally unrotting"
+ },
+ "legendes": {
+  "en": "#dopaminedetox #brain #screentime #selfimprovement #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-036 (famille gagnante de la boîte du 09/12 : sr 3,7 k, hu 3,5 k, bg 1,5 k), titre du parent mot pour mot, autres signes. Couverture : IRM neuve (irm-076). Slide Calyra (« you enjoy cooking again », repas 5d1a994e, sans logo ni « pro tip »), slide Artura sur un détail de tableau (1daae610), cta Artura A. Les autres : images existantes.",
+ "banque": {
+  "images/banque/repas-076.jpg": "5d1a994e-c581-4f46-bc48-a866315a1a9e",
+  "images/banque/a-givre.jpg": "1daae610-36c4-4afd-9efc-b1b6cabff3de"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-076.jpg",
+   "en": {
+    "titre": "5 signs your brain is\nfinally unrotting",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/promenade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you take the long way home",
+    "accroche": "the _scenic_ route wins",
+    "colonne": [
+     "you don't need a podcast to fill the walk anymore, your own thoughts are good company again"
+    ],
+    "chute": "next time pick the street you've never walked"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-076.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you enjoy cooking again",
+    "accroche": "a salad _you made yourself_",
+    "colonne": [
+     "chopping, mixing and tasting feels like a hobby instead of a chore when your attention isn't split",
+     "i snap what i cook with the calyra app and look at the nutrients out of curiosity"
+    ],
+    "chute": "kale, avocado and pomegranate"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lecture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you reread a favorite book",
+    "accroche": "_slow_ pages, _deep_ breaths",
+    "colonne": [
+     "going back to a book you love and actually finishing the chapter is a clear sign your focus is back"
+    ],
+    "chute": "twenty pages before you check anything"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-givre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you can look at one painting",
+    "accroche": "a _winter_ in _soft strokes_",
+    "colonne": [
+     "looking at a quiet painting for a few minutes without reaching for your phone is a small sign your brain is calming down",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "set a timer for three minutes and just look"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bonsai.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "you care for a plant",
+    "accroche": "_slow_ things feel _good_",
+    "colonne": [
+     "tending something that grows slowly feels satisfying now, instead of boring, and that's patience coming back"
+    ],
+    "chute": "water it, trim it, and sit with it for a minute"
+   }
+  }
+ ]
+}

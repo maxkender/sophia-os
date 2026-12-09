@@ -2,10 +2,36 @@
  "id": "tg-073",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 things to try when you're bored and tired"
+  "en": "5 things to try when you're bored and tired",
+  "bg": "5 неща за скучни и уморени моменти",
+  "cs": "5 věcí, které zkusit, když se nudíš a jsi unavený",
+  "de": "5 dinge für wenn du gelangweilt und müde bist",
+  "el": "5 πράγματα να δοκιμάσεις όταν βαριέσαι και δεν έχεις δύναμη",
+  "es-419": "5 cosas para probar cuando te aburres y no tienes energía",
+  "fr": "5 choses à essayer quand on s'ennuie et qu'on est fatigué",
+  "hu": "5 dolog, amit kipróbálhatsz, ha unatkozol és fáradt vagy",
+  "it": "5 cose da provare quando ti annoi e non hai energie",
+  "lv": "5 lietas, ko izmēģināt, kad esi garlaikots un noguris",
+  "pt-BR": "5 coisas para tentar quando bate tédio e cansaço",
+  "ro": "5 lucruri de încercat când te plictisești și ești obosit",
+  "sr": "5 stvari da probaš kad ti je dosadno i umoran si",
+  "tr": "canın sıkkın ve yorgunken denenecek 5 şey"
  },
  "legendes": {
-  "en": "#adhd #boredom #brain #selfcare #energy"
+  "en": "#adhd #boredom #brain #selfcare #energy",
+  "bg": "#адхд #скука #мозък #грижазасебе #енергия",
+  "cs": "#adhd #nuda #mozek #peceosebe #energie",
+  "de": "#adhs #langeweile #gehirn #selbstfürsorge #energie",
+  "el": "#δεπυ #βαρεμάρα #εγκέφαλος #αυτοφροντίδα #ενέργεια",
+  "es-419": "#tdah #aburrimiento #cerebro #autocuidado #energía",
+  "fr": "#tdah #ennui #cerveau #soindesoi #énergie",
+  "hu": "#adhd #unalom #agy #önápolás #energia",
+  "it": "#adhd #noia #cervello #curadise #energia",
+  "lv": "#adhd #garlaicība #smadzenes #pašaprūpe #enerģija",
+  "pt-BR": "#tdah #tedio #cerebro #autocuidado #energia",
+  "ro": "#adhd #plictiseala #creier #grijadesine #energie",
+  "sr": "#adhd #dosada #mozak #samopomoc #energija",
+  "tr": "#dehb #sıkıntı #beyin #kendinebakım #enerji"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 things to try when you're\nbored and tired",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща за скучни и\nуморени моменти",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, které zkusit, když\nse nudíš a jsi unavený",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge für wenn du\ngelangweilt und müde bist",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα να δοκιμάσεις όταν\nβαριέσαι και δεν έχεις δύναμη",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas para probar cuando\nte aburres y no tienes energía",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses à essayer quand on\ns'ennuie et qu'on est fatigué",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, amit kipróbálhatsz,\nha unatkozol és fáradt",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose da provare quando\nti annoi e non hai energie",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, ko izmēģināt, kad\nesi garlaikots un noguris",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas para tentar quando\nbate tédio e cansaço",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri de încercat când\nte plictisești și ești obosit",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari da probaš kad ti\nje dosadno i umoran si",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "canın sıkkın ve yorgunken\ndenenecek 5 şey",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "a solo game turns a flat evening into a small challenge with a clear end"
     ],
     "chute": "set it up first, deciding to play comes after"
+   },
+   "bg": {
+    "nom": "настолна игра за един",
+    "accroche": "_играй_ срещу _себе си_",
+    "colonne": [
+     "соловата игра превръща скучната вечер в малко предизвикателство с ясен край"
+    ],
+    "chute": "първо я подреди, после решаваш дали да играеш"
+   },
+   "cs": {
+    "nom": "stolní hra pro jednoho",
+    "accroche": "_hraj_ sám proti _sobě_",
+    "colonne": [
+     "hra pro jednoho promění plochý večer v malou výzvu s jasným koncem"
+    ],
+    "chute": "nejdřív to rozlož, rozhodnutí hrát přijde potom"
+   },
+   "de": {
+    "nom": "ein brettspiel für einen",
+    "accroche": "_spiel_ gegen _dich selbst_",
+    "colonne": [
+     "ein solospiel macht aus einem faden abend eine kleine herausforderung mit klarem ende"
+    ],
+    "chute": "erst aufbauen, entscheiden zu spielen kommt danach"
+   },
+   "el": {
+    "nom": "επιτραπέζιο για έναν",
+    "accroche": "_παίξε_ εναντίον του _εαυτού_ σου",
+    "colonne": [
+     "ένα παιχνίδι για έναν μετατρέπει μια βαρετή βραδιά σε μικρή πρόκληση με σαφές τέλος"
+    ],
+    "chute": "στήσ' το πρώτα, το να αποφασίσεις να παίξεις έρχεται μετά"
+   },
+   "es-419": {
+    "nom": "un juego de mesa para uno",
+    "accroche": "_juega_ contra _ti mismo_",
+    "colonne": [
+     "un juego en solitario convierte una noche plana en un pequeño reto con un final claro"
+    ],
+    "chute": "primero ármalo, decidir jugar viene después"
+   },
+   "fr": {
+    "nom": "un jeu de société en solo",
+    "accroche": "_joue_ contre _toi-même_",
+    "colonne": [
+     "un jeu en solo transforme une soirée plate en petit défi avec une vraie fin"
+    ],
+    "chute": "installe-le d'abord, décider de jouer vient après"
+   },
+   "hu": {
+    "nom": "társasjáték egyedül",
+    "accroche": "_játssz_ önmagad _ellen_",
+    "colonne": [
+     "az egyedül játszható játék egy lapos estét kis kihívássá alakít, világos véggel"
+    ],
+    "chute": "előbb építsd fel, a játszásról utána döntesz"
+   },
+   "it": {
+    "nom": "un gioco da tavolo da solo",
+    "accroche": "_gioca_ contro _te stesso_",
+    "colonne": [
+     "un gioco in solitaria trasforma una serata piatta in una piccola sfida con un finale chiaro"
+    ],
+    "chute": "prima sistemalo, decidere di giocare viene dopo"
+   },
+   "lv": {
+    "nom": "galda spēle vienam",
+    "accroche": "_spēlē_ pret _sevi_",
+    "colonne": [
+     "spēle vienam pārvērš plakanu vakaru par nelielu izaicinājumu ar skaidru beigu punktu"
+    ],
+    "chute": "vispirms uzstādi, lēmums spēlēt nāk pēc tam"
+   },
+   "pt-BR": {
+    "nom": "um jogo de tabuleiro solo",
+    "accroche": "_jogue_ contra _você mesmo_",
+    "colonne": [
+     "um jogo solo transforma uma noite sem graça em um pequeno desafio com um fim claro"
+    ],
+    "chute": "monte primeiro, decidir jogar vem depois"
+   },
+   "ro": {
+    "nom": "un joc de societate solo",
+    "accroche": "_joacă_ împotriva _ta_",
+    "colonne": [
+     "un joc solo transformă o seară searbădă într-o mică provocare cu un final clar"
+    ],
+    "chute": "mai întâi aranjează-l, apoi decizi dacă joci"
+   },
+   "sr": {
+    "nom": "društvena igra za jednog",
+    "accroche": "_igraj_ protiv _sebe_",
+    "colonne": [
+     "igra za jednog pretvara dosadno veče u mali izazov sa jasnim krajem"
+    ],
+    "chute": "prvo je postavi, odluka o igranju dolazi posle"
+   },
+   "tr": {
+    "nom": "tek kişilik masa oyunu",
+    "accroche": "_kendine_ karşı _oyna_",
+    "colonne": [
+     "tek kişilik oyun sıradan bir akşamı net sonu olan küçük bir meydan okumaya çevirir"
+    ],
+    "chute": "önce kur, oynamaya sonra karar verirsin"
    }
   },
   {
@@ -54,6 +236,123 @@
      "i snap my bowl with the calyra app and see the protein, carbs and fat"
     ],
     "chute": "salmon, quinoa, greens and avocado"
+   },
+   "bg": {
+    "nom": "купа, която те събужда",
+    "accroche": "истинската храна _бие_ още едно кафе",
+    "colonne": [
+     "когато скучаеш и силите ти са на привършване, балансирана купа с протеин и зеленчуци работи по-добре от трето кафе",
+     "снимам купата си с приложението calyra и виждам протеина, въглехидратите и мазнините"
+    ],
+    "chute": "сьомга, киноа, зелени листа и авокадо"
+   },
+   "cs": {
+    "nom": "miska, která tě probudí",
+    "accroche": "pravé jídlo _porazí_ další kávu",
+    "colonne": [
+     "když se nudíš a jsi unavený, vyvážená miska s bílkovinami a zeleninou zabere líp než třetí káva",
+     "misku vyfotím v aplikaci calyra a vidím bílkoviny, sacharidy a tuky"
+    ],
+    "chute": "losos, quinoa, zelenina a avokádo"
+   },
+   "de": {
+    "nom": "eine schüssel, die wach macht",
+    "accroche": "echtes essen _schlägt_ noch einen kaffee",
+    "colonne": [
+     "wenn du gelangweilt und müde bist, wirkt eine ausgewogene schüssel mit protein und gemüse besser als ein dritter kaffee",
+     "ich fotografiere meine schüssel mit der calyra-app und sehe protein, kohlenhydrate und fett"
+    ],
+    "chute": "lachs, quinoa, grünzeug und avocado"
+   },
+   "el": {
+    "nom": "ένα μπολ που σε ξυπνά",
+    "accroche": "το αληθινό φαγητό _νικά_ έναν ακόμα _καφέ_",
+    "colonne": [
+     "όταν βαριέσαι και δεν έχεις δύναμη, ένα ισορροπημένο μπολ με πρωτεΐνη και λαχανικά κάνει περισσότερα από έναν τρίτο καφέ",
+     "φωτογραφίζω το μπολ μου με την εφαρμογή calyra και βλέπω πρωτεΐνη, υδατάνθρακες και λιπαρά"
+    ],
+    "chute": "σολομός, κινόα, πράσινα και αβοκάντο"
+   },
+   "es-419": {
+    "nom": "un bowl que te despierta",
+    "accroche": "comida de verdad _gana_ a otro _café_",
+    "colonne": [
+     "cuando te aburres y no tienes energía, un bowl equilibrado con proteína y verduras funciona mejor que un tercer café",
+     "le tomo foto a mi bowl con la app calyra y veo la proteína, los carbohidratos y las grasas"
+    ],
+    "chute": "salmón, quinoa, verdes y aguacate"
+   },
+   "fr": {
+    "nom": "un bol qui te réveille",
+    "accroche": "un vrai repas _bat_ un énième _café_",
+    "colonne": [
+     "quand on s'ennuie et qu'on est fatigué, un bol équilibré avec protéines et légumes marche mieux qu'un troisième café",
+     "je prends mon bol en photo avec l'appli calyra et je vois les protéines, glucides et lipides"
+    ],
+    "chute": "saumon, quinoa, verdure et avocat"
+   },
+   "hu": {
+    "nom": "tál, ami felébreszt",
+    "accroche": "az _igazi_ étel _jobb_ egy újabb kávénál",
+    "colonne": [
+     "ha unatkozol és fáradt vagy, egy fehérjés, zöldséges kiegyensúlyozott tál jobban hat, mint a harmadik kávé",
+     "a tálat lefotózom a calyra alkalmazással, és látom a fehérjét, a szénhidrátot és a zsírt"
+    ],
+    "chute": "lazac, quinoa, saláta és avokádó"
+   },
+   "it": {
+    "nom": "una ciotola che ti sveglia",
+    "accroche": "il cibo vero _batte_ un altro _caffè_",
+    "colonne": [
+     "quando ti annoi e non hai energie, una ciotola equilibrata con proteine e verdure funziona meglio di un terzo caffè",
+     "fotografo la ciotola con l'app calyra e vedo proteine, carboidrati e grassi"
+    ],
+    "chute": "salmone, quinoa, verdure e avocado"
+   },
+   "lv": {
+    "nom": "bļoda, kas tevi pamodina",
+    "accroche": "īsts ēdiens _pārspēj_ vēl vienu kafiju",
+    "colonne": [
+     "kad ir garlaicīgi un nogurdinoši, sabalansēta bļoda ar olbaltumvielām un dārzeņiem strādā labāk par trešo kafiju",
+     "bļodu fotografēju ar lietotni calyra, redzu olbaltumvielas, ogļhidrātus, taukus"
+    ],
+    "chute": "lasis, kvinoja, zaļumi un avokado"
+   },
+   "pt-BR": {
+    "nom": "uma tigela que te acorda",
+    "accroche": "comida _de verdade_ vence mais um café",
+    "colonne": [
+     "quando bate o tédio e o cansaço, uma tigela equilibrada com proteína e vegetais funciona melhor que o terceiro café",
+     "eu fotografo a tigela com o app calyra e vejo a proteína, os carboidratos e a gordura"
+    ],
+    "chute": "salmão, quinoa, folhas e abacate"
+   },
+   "ro": {
+    "nom": "un bol care te trezește",
+    "accroche": "mâncarea adevărată _bate_ încă o cafea",
+    "colonne": [
+     "când te plictisești și ești epuizat, un bol echilibrat cu proteine și legume merge mai bine decât a treia cafea",
+     "îmi fotografiez bolul cu aplicația calyra și văd proteinele, carbohidrații și grăsimile"
+    ],
+    "chute": "somon, quinoa, verdețuri și avocado"
+   },
+   "sr": {
+    "nom": "činija koja te budi",
+    "accroche": "_prava hrana_ pobeđuje još jednu kafu",
+    "colonne": [
+     "kad ti je dosadno i umoran si, uravnotežena činija sa proteinima i povrćem radi bolje od treće kafe",
+     "činiju slikam aplikacijom calyra i vidim proteine, ugljene hidrate i masti"
+    ],
+    "chute": "losos, kinoa, zelenje i avokado"
+   },
+   "tr": {
+    "nom": "seni uyandıran bir kase",
+    "accroche": "gerçek yemek bir kahveden _iyidir_",
+    "colonne": [
+     "canın sıkkın ve yorgunken proteinli, sebzeli dengeli bir kase üçüncü bir kahveden daha iyi işler",
+     "kasemi calyra uygulamasıyla çekiyorum, protein, karbonhidrat ve yağı görüyorum"
+    ],
+    "chute": "somon, kinoa, yeşillik ve avokado"
    }
   },
   {
@@ -69,6 +368,110 @@
      "a puzzle gives your hands and your eyes one clear task, and each piece that fits is a tiny reward"
     ],
     "chute": "leave it out so you can add a few pieces whenever"
+   },
+   "bg": {
+    "nom": "пъзел на масата",
+    "accroche": "по _десет парчета_ наведнъж",
+    "colonne": [
+     "пъзелът дава на ръцете и очите ти една ясна задача, а всяко паснало парче е малка награда"
+    ],
+    "chute": "остави го на масата и добавяй парчета, когато поискаш"
+   },
+   "cs": {
+    "nom": "puzzle na stole",
+    "accroche": "po _deseti dílcích_",
+    "colonne": [
+     "puzzle dá rukám i očím jeden jasný úkol a každý dílek, který sedí, je malá odměna"
+    ],
+    "chute": "nech ho rozložené, ať můžeš přidat pár dílků kdykoli"
+   },
+   "de": {
+    "nom": "ein puzzle auf dem tisch",
+    "accroche": "_zehn teile_ auf einmal",
+    "colonne": [
+     "ein puzzle gibt deinen händen und augen eine klare aufgabe, und jedes passende teil ist eine kleine belohnung"
+    ],
+    "chute": "lass es liegen, um jederzeit ein paar teile zu legen"
+   },
+   "el": {
+    "nom": "ένα παζλ στο τραπέζι",
+    "accroche": "_δέκα κομμάτια_ τη φορά",
+    "colonne": [
+     "ένα παζλ δίνει στα χέρια και στα μάτια σου μια σαφή δουλειά, και κάθε κομμάτι που ταιριάζει είναι μια μικρή ανταμοιβή"
+    ],
+    "chute": "άφησέ το έξω για να προσθέτεις κομμάτια όποτε θες"
+   },
+   "es-419": {
+    "nom": "un rompecabezas en la mesa",
+    "accroche": "_diez piezas_ a la vez",
+    "colonne": [
+     "un rompecabezas le da a tus manos y a tus ojos una tarea clara, y cada pieza que encaja es un pequeño premio"
+    ],
+    "chute": "déjalo a la vista para sumar unas piezas cuando quieras"
+   },
+   "fr": {
+    "nom": "un puzzle sur la table",
+    "accroche": "_dix pièces_ à la fois",
+    "colonne": [
+     "un puzzle donne à tes mains et à tes yeux une tâche claire, et chaque pièce qui s'emboîte est une petite récompense"
+    ],
+    "chute": "laisse-le sorti pour ajouter quelques pièces quand tu veux"
+   },
+   "hu": {
+    "nom": "kirakó az asztalon",
+    "accroche": "_tíz darab_ egyszerre",
+    "colonne": [
+     "a kirakó egyetlen világos feladatot ad a kezednek és a szemednek, és minden helyre kerülő darab apró jutalom"
+    ],
+    "chute": "hagyd kint, hogy bármikor betehess pár darabot"
+   },
+   "it": {
+    "nom": "un puzzle sul tavolo",
+    "accroche": "_dieci pezzi_ alla volta",
+    "colonne": [
+     "un puzzle dà a mani e occhi un compito chiaro, e ogni pezzo che combacia è una piccola ricompensa"
+    ],
+    "chute": "lascialo fuori per aggiungere qualche pezzo quando vuoi"
+   },
+   "lv": {
+    "nom": "puzle uz galda",
+    "accroche": "pa _desmit gabaliņiem_ reizē",
+    "colonne": [
+     "puzle dod rokām un acīm vienu skaidru uzdevumu, un katrs gabaliņš, kas der, ir sīka balva"
+    ],
+    "chute": "atstāj to uz galda, lai varētu pielikt dažus gabaliņus, kad vien gribi"
+   },
+   "pt-BR": {
+    "nom": "um quebra-cabeça na mesa",
+    "accroche": "_dez peças_ por vez",
+    "colonne": [
+     "um quebra-cabeça dá às mãos e aos olhos uma tarefa clara, e cada peça que encaixa é uma pequena recompensa"
+    ],
+    "chute": "deixe à mostra para encaixar algumas peças quando quiser"
+   },
+   "ro": {
+    "nom": "un puzzle pe masă",
+    "accroche": "_zece piese_ odată",
+    "colonne": [
+     "un puzzle le dă mâinilor și ochilor o sarcină clară, iar fiecare piesă potrivită e o mică recompensă"
+    ],
+    "chute": "las-o la vedere și mai pune câteva piese oricând"
+   },
+   "sr": {
+    "nom": "slagalica na stolu",
+    "accroche": "po _deset delova_",
+    "colonne": [
+     "slagalica daje rukama i očima jedan jasan zadatak, a svaki deo koji legne je mala nagrada"
+    ],
+    "chute": "ostavi je na stolu da dodaš po koji deo kad hoćeš"
+   },
+   "tr": {
+    "nom": "masada bir yapboz",
+    "accroche": "her seferinde _on parça_",
+    "colonne": [
+     "yapboz ellerine ve gözlerine tek bir net iş verir, yerine oturan her parça küçük bir ödüldür"
+    ],
+    "chute": "açık bırak, ne zaman istersen birkaç parça ekle"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "find three tiny scenes in the picture"
+   },
+   "bg": {
+    "nom": "приближи огромна картина",
+    "accroche": "един _град_ с хиляда _истории_",
+    "colonne": [
+     "голямата детайлна картина превръща скуката в лов на съкровища, защото всеки ъгъл показва нещо ново",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му и зуум върху детайлите, които иначе пропускаш"
+    ],
+    "chute": "намери три малки сцени в картината"
+   },
+   "cs": {
+    "nom": "přiblíž obří obraz",
+    "accroche": "_město_ s tisíci _příběhy_",
+    "colonne": [
+     "velký detailní obraz promění nudu v hon za pokladem, protože každý kout ukazuje něco nového",
+     "_tip_: používám aplikaci artura, jedno umělecké dílo denně s příběhem a detaily, které bys přehlédl"
+    ],
+    "chute": "najdi na obraze tři maličké scény"
+   },
+   "de": {
+    "nom": "in ein riesiges gemälde zoomen",
+    "accroche": "eine _stadt_ mit tausend _geschichten_",
+    "colonne": [
+     "ein großes, detailreiches gemälde macht aus langeweile eine schatzsuche, denn jede ecke zeigt etwas neues",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "finde drei winzige szenen im bild"
+   },
+   "el": {
+    "nom": "ζουμ σε έναν τεράστιο πίνακα",
+    "accroche": "μια _πόλη_ με χίλιες _ιστορίες_",
+    "colonne": [
+     "ένας μεγάλος λεπτομερής πίνακας μετατρέπει τη βαρεμάρα σε κυνήγι θησαυρού, γιατί κάθε γωνιά δείχνει κάτι καινούργιο",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "βρες τρεις μικρές σκηνές στην εικόνα"
+   },
+   "es-419": {
+    "nom": "haz zoom a una pintura enorme",
+    "accroche": "una _ciudad_ con mil _historias_",
+    "colonne": [
+     "una pintura grande y detallada convierte el aburrimiento en una búsqueda del tesoro, porque cada rincón muestra algo nuevo",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "encuentra tres escenas diminutas en la imagen"
+   },
+   "fr": {
+    "nom": "zoome sur un immense tableau",
+    "accroche": "une _ville_ aux mille _histoires_",
+    "colonne": [
+     "un grand tableau détaillé transforme l'ennui en chasse au trésor, car chaque coin montre du nouveau",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "trouve trois petites scènes dans l'image"
+   },
+   "hu": {
+    "nom": "nagyíts egy nagy festményre",
+    "accroche": "egy _város_ ezer _történettel_",
+    "colonne": [
+     "egy nagy, részletes festmény az unalmat kincskereséssé változtatja, mert minden sarokban van valami új",
+     "_pro tip_: az artura appot használom: napi egy műalkotás a történetével, ráközelítve a részletekre, amiket elsiklanál"
+    ],
+    "chute": "keress három apró jelenetet a képen"
+   },
+   "it": {
+    "nom": "zooma su un dipinto enorme",
+    "accroche": "una _città_ con mille _storie_",
+    "colonne": [
+     "un grande dipinto ricco di dettagli trasforma la noia in una caccia al tesoro, perché ogni angolo mostra qualcosa di nuovo",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "trova tre piccole scene nell'immagine"
+   },
+   "lv": {
+    "nom": "pietuvini milzu gleznu",
+    "accroche": "_pilsēta_ ar tūkstoš _stāstiem_",
+    "colonne": [
+     "liela detalizēta glezna pārvērš garlaicību par dārgumu meklēšanu, jo katrā stūrī ir kaut kas jauns",
+     "_padoms_: es izmantoju lietotni artura, katru dienu viens mākslas darbs ar stāstu un tuvplāniem detaļām, ko tu palaistu garām"
+    ],
+    "chute": "atrodi attēlā trīs sīkas ainiņas"
+   },
+   "pt-BR": {
+    "nom": "dê zoom numa pintura enorme",
+    "accroche": "uma _cidade_ com mil _histórias_",
+    "colonne": [
+     "uma pintura grande e detalhada transforma o tédio numa caça ao tesouro, porque cada canto mostra algo novo",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, com zoom nos detalhes que você perderia"
+    ],
+    "chute": "ache três cenas minúsculas na imagem"
+   },
+   "ro": {
+    "nom": "dă zoom pe un tablou uriaș",
+    "accroche": "un _oraș_ cu o mie de _povești_",
+    "colonne": [
+     "un tablou mare și plin de detalii transformă plictiseala într-o vânătoare de comori, pentru că fiecare colț arată ceva nou",
+     "_sfat_: folosesc aplicația artura, o operă de artă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "găsește trei scene mici în tablou"
+   },
+   "sr": {
+    "nom": "zumiraj ogromnu sliku",
+    "accroche": "_grad_ sa hiljadu _priča_",
+    "colonne": [
+     "velika detaljna slika pretvara dosadu u potragu za blagom, jer svaki ugao pokazuje nešto novo",
+     "_pro tip_: koristim aplikaciju artura, jedno umetničko delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "nađi tri sitne scene na slici"
+   },
+   "tr": {
+    "nom": "dev bir tabloya yakınlaş",
+    "accroche": "bin _hikayeli_ bir _şehir_",
+    "colonne": [
+     "büyük ve ayrıntılı bir tablo sıkıntıyı hazine avına çevirir, çünkü her köşede yeni bir şey var",
+     "_ipucu_: artura uygulamasını kullanıyorum, her gün hikayesiyle bir eser ve kaçıracağın detaylara yakın çekim"
+    ],
+    "chute": "resimde üç küçük sahne bul"
    }
   },
   {
@@ -100,6 +620,110 @@
      "warm water relaxes your body so your tired brain gets a real break, without any input at all"
     ],
     "chute": "twenty minutes, lights low, phone outside the room"
+   },
+   "bg": {
+    "nom": "дълга топла вана",
+    "accroche": "остави _водата_ да свърши работата",
+    "colonne": [
+     "топлата вода отпуска тялото ти, за да получи умореният ти мозък истинска почивка, без никакви входящи сигнали"
+    ],
+    "chute": "двайсет минути, приглушена светлина, телефонът навън"
+   },
+   "cs": {
+    "nom": "dlouhá teplá koupel",
+    "accroche": "nech práci na _vodě_",
+    "colonne": [
+     "teplá voda uvolní tělo, takže unavený mozek dostane opravdovou pauzu bez jakéhokoli vstupu"
+    ],
+    "chute": "dvacet minut, tlumené světlo, telefon mimo místnost"
+   },
+   "de": {
+    "nom": "ein langes warmes bad",
+    "accroche": "lass das _wasser_ die arbeit machen",
+    "colonne": [
+     "warmes wasser entspannt deinen körper, damit dein müdes gehirn eine echte pause bekommt, ganz ohne input"
+    ],
+    "chute": "zwanzig minuten, gedimmtes licht, handy draußen"
+   },
+   "el": {
+    "nom": "ένα μακρύ ζεστό μπάνιο",
+    "accroche": "άσε το _νερό_ να κάνει τη δουλειά",
+    "colonne": [
+     "το ζεστό νερό χαλαρώνει το σώμα σου και ο κουρασμένος εγκέφαλός σου παίρνει ένα πραγματικό διάλειμμα, χωρίς κανένα ερέθισμα"
+    ],
+    "chute": "είκοσι λεπτά, χαμηλό φως, κινητό έξω από το δωμάτιο"
+   },
+   "es-419": {
+    "nom": "un baño largo y caliente",
+    "accroche": "deja que el _agua_ haga el trabajo",
+    "colonne": [
+     "el agua caliente relaja tu cuerpo y tu cerebro cansado tiene una pausa real, sin ningún estímulo"
+    ],
+    "chute": "veinte minutos, luz baja, celular fuera del cuarto"
+   },
+   "fr": {
+    "nom": "un long bain chaud",
+    "accroche": "laisse l'_eau_ faire le travail",
+    "colonne": [
+     "l'eau chaude détend ton corps, et ton cerveau fatigué a une vraie pause, sans aucune information"
+    ],
+    "chute": "vingt minutes, lumière douce, téléphone hors de la pièce"
+   },
+   "hu": {
+    "nom": "hosszú meleg fürdő",
+    "accroche": "hagyd, hogy a _víz_ dolgozzon",
+    "colonne": [
+     "a meleg víz ellazítja a tested, így a fáradt agyad valódi szünetet kap, bármilyen inger nélkül"
+    ],
+    "chute": "húsz perc, tompa fény, telefon a szobán kívül"
+   },
+   "it": {
+    "nom": "un lungo bagno caldo",
+    "accroche": "lascia che l'_acqua_ faccia il lavoro",
+    "colonne": [
+     "l'acqua calda rilassa il corpo e il cervello stanco ha una vera pausa, senza alcun input"
+    ],
+    "chute": "venti minuti, luci basse, telefono fuori dalla stanza"
+   },
+   "lv": {
+    "nom": "ilga silta vanna",
+    "accroche": "lai _ūdens_ dara darbu",
+    "colonne": [
+     "siltais ūdens atslābina ķermeni, tāpēc tavas nogurušās smadzenes saņem īstu pauzi bez jebkādas informācijas"
+    ],
+    "chute": "divdesmit minūtes, pieklusināta gaisma, telefons ārpus istabas"
+   },
+   "pt-BR": {
+    "nom": "um banho longo e quente",
+    "accroche": "deixe a _água_ fazer o trabalho",
+    "colonne": [
+     "a água quente relaxa seu corpo e seu cérebro cansado ganha uma pausa de verdade, sem nenhum estímulo"
+    ],
+    "chute": "vinte minutos, luz baixa, celular fora do cômodo"
+   },
+   "ro": {
+    "nom": "o baie lungă și caldă",
+    "accroche": "lasă _apa_ să facă treaba",
+    "colonne": [
+     "apa caldă îți relaxează corpul ca să primească creierul obosit o pauză reală, fără nicio informație"
+    ],
+    "chute": "douăzeci de minute, lumină slabă, telefonul afară"
+   },
+   "sr": {
+    "nom": "dugo toplo kupanje",
+    "accroche": "pusti _vodu_ da radi",
+    "colonne": [
+     "topla voda opušta telo, pa umoran mozak dobija pravu pauzu, bez ikakvog unosa"
+    ],
+    "chute": "dvadeset minuta, prigušeno svetlo, telefon van sobe"
+   },
+   "tr": {
+    "nom": "uzun sıcak bir banyo",
+    "accroche": "işi _suya_ bırak",
+    "colonne": [
+     "sıcak su bedenini gevşetir, yorgun beynin hiçbir girdi olmadan gerçek bir mola alır"
+    ],
+    "chute": "yirmi dakika, ışık kısık, telefon odanın dışında"
    }
   }
  ]

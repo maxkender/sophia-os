@@ -1,0 +1,107 @@
+{
+ "id": "tg-075",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "56ee00eb-83cf-4b3b-9c7e-d3a47263a1f9",
+ "titre": {
+  "en": "5 tiny things that quietly help an adhd brain focus"
+ },
+ "legendes": {
+  "en": "#adhd #focus #brain #productivity #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-037 (famille gagnante de la boîte du 09/12 : es-419 3,6 k, bg 857, it 760), titre du parent mot pour mot, autres choses. Couverture : IRM neuve (irm-075). Slide Calyra (« a protein lunch at your desk », repas 55e23e16, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0cb24573), cta Artura B. Les autres : images existantes.",
+ "banque": {
+  "images/banque/repas-075.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9",
+  "images/banque/a-corbeaux.jpg": "0cb24573-604c-4fff-96f6-b16e5ef35706"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-075.jpg",
+   "en": {
+    "titre": "5 tiny things that quietly help\nan adhd brain focus",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-etude.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "work in a busy cafe",
+    "accroche": "_background noise_, _foreground_ focus",
+    "colonne": [
+     "a little life around you gives your brain just enough input to stay settled, so you stop looking for it on your phone"
+    ],
+    "chute": "one coffee, one task, headphones off"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-075.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a protein lunch at your desk",
+    "accroche": "_fuel_ for the _long task_",
+    "colonne": [
+     "a lunch with protein and vegetables keeps your focus level through the afternoon without a sugar crash",
+     "i snap my lunch with the calyra app and check the protein before i start working"
+    ],
+    "chute": "chicken, halloumi and avocado"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/plantes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a plant near your screen",
+    "accroche": "_green_ in the _corner of your eye_",
+    "colonne": [
+     "a living thing near your desk gives your eyes a place to rest without leaving the task"
+    ],
+    "chute": "a small plant, within sight, easy to keep alive"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-corbeaux.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "one painting as a reward",
+    "accroche": "_birds_ in a _winter sky_",
+    "colonne": [
+     "finishing a task and then looking closely at one painting is a small, calm reward that doesn't eat your next hour",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one task done, one painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/journal.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a notebook for stray thoughts",
+    "accroche": "park the _idea_, keep the _focus_",
+    "colonne": [
+     "writing down the random idea that pops up lets your brain let go of it and get back to the task"
+    ],
+    "chute": "one page, one pen, always open"
+   }
+  }
+ ]
+}

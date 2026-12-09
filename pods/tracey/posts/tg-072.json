@@ -2,10 +2,36 @@
  "id": "tg-072",
  "type_bleo": "full_test",
  "titre": {
-  "en": "5 ways to stop losing things with adhd"
+  "en": "5 ways to stop losing things with adhd",
+  "bg": "5 начина да губиш по-малко неща с адхд",
+  "cs": "5 způsobů, jak přestat ztrácet věci s adhd",
+  "de": "5 wege, bei adhs weniger zu verlieren",
+  "el": "5 τρόποι να σταματήσεις να χάνεις πράγματα με ΔΕΠΥ",
+  "es-419": "5 formas de dejar de perder cosas con tdah",
+  "fr": "5 façons d'arrêter de perdre ses affaires avec un tdah",
+  "hu": "5 módszer, hogy ne veszíts el dolgokat adhd-val",
+  "it": "5 modi per smettere di perdere le cose con l'adhd",
+  "lv": "5 veidi, kā pārstāt pazaudēt lietas ar adhd",
+  "pt-BR": "5 jeitos de parar de perder coisas com tdah",
+  "ro": "5 moduri să pierzi mai puține lucruri cu adhd",
+  "sr": "5 načina da prestaneš da gubiš stvari sa adhd",
+  "tr": "dehb ile eşyaları kaybetmeyi bırakmanın 5 yolu"
  },
  "legendes": {
-  "en": "#adhd #organization #brain #productivity #selfcare"
+  "en": "#adhd #organization #brain #productivity #selfcare",
+  "bg": "#адхд #организация #мозък #продуктивност #грижазасебе",
+  "cs": "#adhd #organizace #mozek #produktivita #peceosebe",
+  "de": "#adhs #organisation #gehirn #produktivität #selbstfürsorge",
+  "el": "#δεπυ #οργάνωση #εγκέφαλος #παραγωγικότητα #αυτοφροντίδα",
+  "es-419": "#tdah #organización #cerebro #productividad #autocuidado",
+  "fr": "#tdah #organisation #cerveau #productivité #soindesoi",
+  "hu": "#adhd #szervezés #agy #produktivitás #önápolás",
+  "it": "#adhd #organizzazione #cervello #produttività #curadise",
+  "lv": "#adhd #organizēšanās #smadzenes #produktivitāte #pašaprūpe",
+  "pt-BR": "#tdah #organizacao #cerebro #produtividade #autocuidado",
+  "ro": "#adhd #organizare #creier #productivitate #grijadesine",
+  "sr": "#adhd #organizacija #mozak #produktivnost #samopomoc",
+  "tr": "#dehb #organizasyon #beyin #verimlilik #kendinebakım"
  },
  "musique": {
   "titre": "original sound",
@@ -23,6 +49,58 @@
    "en": {
     "titre": "5 ways to stop losing\nthings with adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 начина да губиш по-малко\nнеща с адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 způsobů, jak přestat\nztrácet věci s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 wege, bei adhs weniger\nzu verlieren",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 τρόποι να σταματήσεις\nνα χάνεις πράγματα με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 formas de dejar de\nperder cosas con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 façons d'arrêter de perdre\nses affaires avec un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 módszer, hogy ne veszíts\nel dolgokat adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 modi per smettere di\nperdere le cose con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 veidi, kā pārstāt pazaudēt\nlietas ar adhd",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 jeitos de parar de\nperder coisas com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 moduri să pierzi mai puține\nlucruri cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 načina da prestaneš\nda gubiš stvari sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile eşyaları kaybetmeyi\nbırakmanın 5 yolu",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -38,6 +116,110 @@
      "keys, wallet and glasses in the same spot every day means your brain never has to search for them"
     ],
     "chute": "a small tray, a hook, five minutes to set up"
+   },
+   "bg": {
+    "nom": "поставка до вратата",
+    "accroche": "_едно_ място за _важното_",
+    "colonne": [
+     "ключове, портфейл и очила всеки ден на едно и също място значи, че мозъкът ти никога не трябва да ги търси"
+    ],
+    "chute": "малка табличка, кука, пет минути за настройка"
+   },
+   "cs": {
+    "nom": "tácek u dveří",
+    "accroche": "_jedno_ místo pro _nezbytnosti_",
+    "colonne": [
+     "klíče, peněženka a brýle na stejném místě každý den znamená, že je mozek nikdy nemusí hledat"
+    ],
+    "chute": "malý tácek, háček, pět minut příprav"
+   },
+   "de": {
+    "nom": "eine ablage an der tür",
+    "accroche": "_ein_ platz für das _wichtigste_",
+    "colonne": [
+     "schlüssel, geldbeutel und brille jeden tag am selben ort heißt: dein gehirn muss nie danach suchen"
+    ],
+    "chute": "eine kleine schale, ein haken, fünf minuten aufbauen"
+   },
+   "el": {
+    "nom": "ένας δίσκος δίπλα στην πόρτα",
+    "accroche": "_ένα_ σημείο για τα _απαραίτητα_",
+    "colonne": [
+     "κλειδιά, πορτοφόλι και γυαλιά στο ίδιο σημείο κάθε μέρα σημαίνει ότι ο εγκέφαλός σου δεν χρειάζεται να τα ψάχνει"
+    ],
+    "chute": "ένας μικρός δίσκος, ένας γάντζος, πέντε λεπτά για να στηθεί"
+   },
+   "es-419": {
+    "nom": "una bandeja junto a la puerta",
+    "accroche": "_un_ lugar para lo _esencial_",
+    "colonne": [
+     "llaves, billetera y lentes siempre en el mismo sitio significan que tu cerebro nunca tiene que buscarlos"
+    ],
+    "chute": "una bandeja pequeña, un gancho, cinco minutos para armarlo"
+   },
+   "fr": {
+    "nom": "un plateau près de la porte",
+    "accroche": "_un_ endroit pour les _essentiels_",
+    "colonne": [
+     "clés, portefeuille et lunettes au même endroit chaque jour : ton cerveau n'a jamais à les chercher"
+    ],
+    "chute": "un petit plateau, un crochet, cinq minutes d'installation"
+   },
+   "hu": {
+    "nom": "egy tálca az ajtónál",
+    "accroche": "_egy_ hely a _legfontosabbaknak_",
+    "colonne": [
+     "ha a kulcs, a pénztárca és a szemüveg minden nap ugyanott van, az agyadnak soha nem kell keresnie őket"
+    ],
+    "chute": "egy kis tálca, egy kampó, öt perc beállítani"
+   },
+   "it": {
+    "nom": "un vassoio vicino alla porta",
+    "accroche": "_un_ posto per le _cose essenziali_",
+    "colonne": [
+     "chiavi, portafoglio e occhiali sempre nello stesso posto significano che il cervello non deve mai cercarli"
+    ],
+    "chute": "un piccolo vassoio, un gancio, cinque minuti per sistemare"
+   },
+   "lv": {
+    "nom": "paplāte pie durvīm",
+    "accroche": "_viena_ vieta _svarīgākajam_",
+    "colonne": [
+     "atslēgas, maks un brilles katru dienu vienā vietā nozīmē, ka smadzenēm tās nekad nav jāmeklē"
+    ],
+    "chute": "maza paplāte, āķis, piecas minūtes iekārtošanai"
+   },
+   "pt-BR": {
+    "nom": "uma bandeja na porta",
+    "accroche": "_um_ lugar para o _essencial_",
+    "colonne": [
+     "chaves, carteira e óculos no mesmo lugar todo dia significa que o cérebro nunca precisa procurar por eles"
+    ],
+    "chute": "uma bandeja, um gancho, cinco minutos para montar"
+   },
+   "ro": {
+    "nom": "o tavă lângă ușă",
+    "accroche": "_un_ loc pentru _esențiale_",
+    "colonne": [
+     "cheile, portofelul și ochelarii în același loc în fiecare zi înseamnă că creierul tău nu trebuie să le caute niciodată"
+    ],
+    "chute": "o tavă mică, un cui, cinci minute de montat"
+   },
+   "sr": {
+    "nom": "poslužavnik kraj vrata",
+    "accroche": "_jedno_ mesto za _najvažnije_",
+    "colonne": [
+     "kad su ključevi, novčanik i naočare svaki dan na istom mestu, mozak ih nikad ne mora tražiti"
+    ],
+    "chute": "mala posuda, kuka, pet minuta za postavljanje"
+   },
+   "tr": {
+    "nom": "kapının yanında bir tepsi",
+    "accroche": "gerekli şeyler için _tek_ yer",
+    "colonne": [
+     "anahtar, cüzdan ve gözlükler her gün aynı yerde olursa beynin onları hiç aramak zorunda kalmaz"
+    ],
+    "chute": "küçük bir tepsi, bir askı, beş dakikalık kurulum"
    }
   },
   {
@@ -54,6 +236,123 @@
      "i snap each lunch with the calyra app so i remember i actually ate"
     ],
     "chute": "a big fruit salad takes ten minutes"
+   },
+   "bg": {
+    "nom": "обяд по едно и също време",
+    "accroche": "рутините _държат_ _деня_",
+    "colonne": [
+     "когато храненията са по едно и също време, останалата част от деня получава котва и губиш по-малко неща между тях",
+     "снимам всеки обяд с приложението calyra, за да не забравям да се храня"
+    ],
+    "chute": "голяма плодова салата отнема десет минути"
+   },
+   "cs": {
+    "nom": "oběd vždy ve stejný čas",
+    "accroche": "rutiny _drží_ den",
+    "colonne": [
+     "když jídla přicházejí ve stejný čas, zbytek dne dostane kotvu a mezitím ztratíš méně věcí",
+     "každý oběd vyfotím v aplikaci calyra, abych si pamatoval, že jsem opravdu jedl"
+    ],
+    "chute": "velký ovocný salát je hotový za deset minut"
+   },
+   "de": {
+    "nom": "mittagessen zur gleichen zeit",
+    "accroche": "routinen _halten_ den _tag_",
+    "colonne": [
+     "feste essenszeiten sind ein anker für den tag, und du verlierst dazwischen weniger",
+     "ich fotografiere jedes mittagessen mit der calyra-app, damit ich es nicht vergesse"
+    ],
+    "chute": "ein großer obstsalat dauert zehn minuten"
+   },
+   "el": {
+    "nom": "φάε μεσημεριανό την ίδια ώρα",
+    "accroche": "οι ρουτίνες _κρατούν_ τη _μέρα_",
+    "colonne": [
+     "όταν τα γεύματα γίνονται την ίδια ώρα, η υπόλοιπη μέρα αποκτά άγκυρα, και χάνεις λιγότερα πράγματα στο ενδιάμεσο",
+     "φωτογραφίζω κάθε μεσημεριανό με την εφαρμογή calyra για να θυμάμαι ότι όντως έφαγα"
+    ],
+    "chute": "μια μεγάλη φρουτοσαλάτα θέλει δέκα λεπτά"
+   },
+   "es-419": {
+    "nom": "almuerza a la misma hora",
+    "accroche": "las rutinas _sostienen_ el _día_",
+    "colonne": [
+     "cuando las comidas son a la misma hora, el resto del día tiene un ancla, y pierdes menos cosas en el medio",
+     "le tomo foto a cada almuerzo con la app calyra para acordarme de que sí comí"
+    ],
+    "chute": "una ensalada de frutas grande toma diez minutos"
+   },
+   "fr": {
+    "nom": "déjeune à heure fixe",
+    "accroche": "les routines _tiennent_ la _journée_",
+    "colonne": [
+     "quand les repas sont à heure fixe, la journée a un point d'ancrage et tu perds moins de choses entre-temps",
+     "je photographie chaque déjeuner avec l'appli calyra pour me rappeler que j'ai mangé"
+    ],
+    "chute": "une grande salade de fruits prend dix minutes"
+   },
+   "hu": {
+    "nom": "mindig ugyanakkor ebédelj",
+    "accroche": "a rutin _tartja_ a _napot_",
+    "colonne": [
+     "ha az étkezések ugyanakkor vannak, a nap többi része kap egy horgonyt, és kevesebb dolgot veszítesz el közben",
+     "minden ebédet lefotózok a calyra alkalmazással, hogy emlékezzek, tényleg ettem"
+    ],
+    "chute": "egy nagy gyümölcssaláta tíz perc alatt kész"
+   },
+   "it": {
+    "nom": "pranza sempre alla stessa ora",
+    "accroche": "le routine _reggono_ la _giornata_",
+    "colonne": [
+     "quando i pasti sono alla stessa ora, il resto della giornata ha un'ancora, e perdi meno cose nel frattempo",
+     "fotografo ogni pranzo con l'app calyra per ricordarmi di aver mangiato davvero"
+    ],
+    "chute": "una grande macedonia richiede dieci minuti"
+   },
+   "lv": {
+    "nom": "pusdienas vienā laikā",
+    "accroche": "rutīnas _notur_ dienu",
+    "colonne": [
+     "kad maltītes ir vienā laikā, pārējā diena iegūst enkuru, un starplaikā pazaudē mazāk lietu",
+     "pusdienas fotografēju ar lietotni calyra, lai atcerētos, ka paēdu"
+    ],
+    "chute": "lieli augļu salāti aizņem desmit minūtes"
+   },
+   "pt-BR": {
+    "nom": "almoce sempre no mesmo horário",
+    "accroche": "a rotina _segura_ o _dia_",
+    "colonne": [
+     "quando as refeições acontecem no mesmo horário, o resto do dia ganha uma âncora, e você perde menos coisas no meio do caminho",
+     "eu fotografo cada almoço com o app calyra para lembrar que realmente comi"
+    ],
+    "chute": "uma salada de frutas grande leva dez minutos"
+   },
+   "ro": {
+    "nom": "prânzul la aceeași oră",
+    "accroche": "rutinele _țin_ _ziua_",
+    "colonne": [
+     "când mesele au loc la aceeași oră, restul zilei primește un ancoraj și pierzi mai puține lucruri pe parcurs",
+     "îmi fotografiez fiecare prânz cu aplicația calyra ca să țin minte că am mâncat de fapt"
+    ],
+    "chute": "o salată mare de fructe se face în zece minute"
+   },
+   "sr": {
+    "nom": "ruča u isto vreme",
+    "accroche": "rutina _drži_ ceo _dan_",
+    "colonne": [
+     "kad se obroci dešavaju u isto vreme, ostatak dana dobija oslonac, i manje stvari gubiš između",
+     "svaki ručak slikam aplikacijom calyra da se setim da sam zaista jeo"
+    ],
+    "chute": "velika voćna salata traje deset minuta"
+   },
+   "tr": {
+    "nom": "öğle yemeği hep aynı saatte",
+    "accroche": "rutinler _günü_ tutar",
+    "colonne": [
+     "öğünler aynı saatte olunca günün geri kalanı bir çapa kazanır ve aradaki eşyaları daha az kaybedersin",
+     "her öğle yemeğini calyra uygulamasıyla çekiyorum, gerçekten yediğimi hatırlıyorum"
+    ],
+    "chute": "büyük bir meyve salatası on dakika sürer"
    }
   },
   {
@@ -69,6 +368,110 @@
      "a row of hooks keeps bags and coats in plain sight, and what's visible is much harder to lose"
     ],
     "chute": "one hook per thing you always misplace"
+   },
+   "bg": {
+    "nom": "куки вместо купчини",
+    "accroche": "ако се _вижда_, ще го _намериш_",
+    "colonne": [
+     "редица куки държи чантите и палтата на видно място, а онова, което се вижда, много по-трудно се губи"
+    ],
+    "chute": "една кука за всяко нещо, което все губиш"
+   },
+   "cs": {
+    "nom": "háčky, ne hromady",
+    "accroche": "co je _vidět_, to _najdeš_",
+    "colonne": [
+     "řada háčků drží tašky a bundy na očích a co je vidět, to se ztrácí mnohem hůř"
+    ],
+    "chute": "jeden háček pro každou věc, kterou pořád pokládáš jinam"
+   },
+   "de": {
+    "nom": "haken statt haufen",
+    "accroche": "was _sichtbar_ ist, _findest_ du",
+    "colonne": [
+     "eine hakenleiste hält taschen und mäntel im blick, und was sichtbar ist, verliert man viel schwerer"
+    ],
+    "chute": "ein haken für alles, was du ständig verlegst"
+   },
+   "el": {
+    "nom": "γάντζοι, όχι στοίβες",
+    "accroche": "αν είναι _ορατό_, το _βρίσκεις_",
+    "colonne": [
+     "μια σειρά γάντζων κρατά τσάντες και παλτά σε κοινή θέα, και ό,τι φαίνεται χάνεται πολύ πιο δύσκολα"
+    ],
+    "chute": "ένας γάντζος για κάθε πράγμα που χάνεις συνεχώς"
+   },
+   "es-419": {
+    "nom": "ganchos, no montones",
+    "accroche": "si es _visible_, lo _encuentras_",
+    "colonne": [
+     "una fila de ganchos deja bolsos y abrigos a la vista, y lo que se ve es mucho más difícil de perder"
+    ],
+    "chute": "un gancho por cada cosa que siempre pierdes"
+   },
+   "fr": {
+    "nom": "des crochets, pas des piles",
+    "accroche": "si c'est _visible_, tu le _trouves_",
+    "colonne": [
+     "une rangée de crochets garde sacs et manteaux bien en vue, et ce qu'on voit est bien plus dur à perdre"
+    ],
+    "chute": "un crochet pour chaque chose que tu égares toujours"
+   },
+   "hu": {
+    "nom": "kampók, nem kupacok",
+    "accroche": "ha _látható_, _megtalálod_",
+    "colonne": [
+     "egy sor kampó szem előtt tartja a táskákat és kabátokat, és amit látsz, azt sokkal nehezebb elveszíteni"
+    ],
+    "chute": "egy kampó minden dolognak, amit mindig elpakolsz"
+   },
+   "it": {
+    "nom": "ganci, non pile di roba",
+    "accroche": "se è _visibile_, lo _trovi_",
+    "colonne": [
+     "una fila di ganci tiene borse e cappotti in bella vista, e ciò che si vede è molto più difficile da perdere"
+    ],
+    "chute": "un gancio per ogni cosa che perdi sempre"
+   },
+   "lv": {
+    "nom": "āķi, nevis kaudzes",
+    "accroche": "ja _redzams_, tu to _atrodi_",
+    "colonne": [
+     "āķu rinda notur somas un mēteļus redzamā vietā, un to, kas ir redzams, pazaudēt ir daudz grūtāk"
+    ],
+    "chute": "viens āķis katrai lietai, ko vienmēr pazaudē"
+   },
+   "pt-BR": {
+    "nom": "ganchos, não pilhas",
+    "accroche": "se está _à vista_, você _acha_",
+    "colonne": [
+     "uma fileira de ganchos mantém bolsas e casacos à vista, e o que está à vista é muito mais difícil de perder"
+    ],
+    "chute": "um gancho para cada coisa que você sempre perde"
+   },
+   "ro": {
+    "nom": "cuie, nu grămezi",
+    "accroche": "ce se _vede_, _găsești_",
+    "colonne": [
+     "un rând de cuie ține genți și paltoane la vedere, iar ce se vede se pierde mult mai greu"
+    ],
+    "chute": "un cui pentru fiecare lucru pe care îl pierzi mereu"
+   },
+   "sr": {
+    "nom": "kuke, ne gomile",
+    "accroche": "ako je _vidljivo_, _naći ćeš_ ga",
+    "colonne": [
+     "niz kuka drži torbe i jakne na vidiku, a ono što je vidljivo mnogo je teže izgubiti"
+    ],
+    "chute": "jedna kuka za svaku stvar koju stalno zagubiš"
+   },
+   "tr": {
+    "nom": "askılar, yığınlar değil",
+    "accroche": "_görünürse_ onu _bulursun_",
+    "colonne": [
+     "bir sıra askı çantaları ve montları göz önünde tutar, görünen şeyi kaybetmek çok daha zordur"
+    ],
+    "chute": "hep yanlış yere koyduğun her şey için bir askı"
    }
   },
   {
@@ -85,6 +488,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "find the church in the painting in ten seconds"
+   },
+   "bg": {
+    "nom": "една картина, една минута",
+    "accroche": "_забелязвай_ къде са _нещата_",
+    "colonne": [
+     "тренирането на очите да сканират картина те учи да забелязваш къде са нещата и в стаята",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "намери църквата в картината за десет секунди"
+   },
+   "cs": {
+    "nom": "jeden obraz, jedna minuta",
+    "accroche": "všímej si, _kde_ co _je_",
+    "colonne": [
+     "když si oči zvyknou skenovat obraz, naučíš se všímat si, kde co je, i v místnosti",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "najdi na obraze kostel za deset vteřin"
+   },
+   "de": {
+    "nom": "ein gemälde, eine minute",
+    "accroche": "_bemerke_, wo dinge _sind_",
+    "colonne": [
+     "deine augen über ein gemälde wandern zu lassen trainiert dich, auch im zimmer zu bemerken, wo dinge liegen",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "finde die kirche im bild in zehn sekunden"
+   },
+   "el": {
+    "nom": "ένας πίνακας, ένα λεπτό",
+    "accroche": "_πρόσεξε_ πού είναι τα _πράγματα_",
+    "colonne": [
+     "το να εκπαιδεύεις τα μάτια σου να σαρώνουν έναν πίνακα σε μαθαίνει να προσέχεις πού βρίσκονται τα πράγματα και σε ένα δωμάτιο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "βρες την εκκλησία στον πίνακα σε δέκα δευτερόλεπτα"
+   },
+   "es-419": {
+    "nom": "una pintura, un minuto",
+    "accroche": "_fíjate_ dónde están las _cosas_",
+    "colonne": [
+     "entrenar tus ojos para recorrer una pintura te enseña también a notar dónde están las cosas en una habitación",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "encuentra la iglesia en la pintura en diez segundos"
+   },
+   "fr": {
+    "nom": "un tableau, une minute",
+    "accroche": "_remarque_ où sont les _choses_",
+    "colonne": [
+     "entraîner tes yeux à parcourir un tableau t'apprend aussi à repérer où sont les choses dans une pièce",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "trouve l'église dans le tableau en dix secondes"
+   },
+   "hu": {
+    "nom": "egy festmény, egy perc",
+    "accroche": "_vedd észre_, hol van _minden_",
+    "colonne": [
+     "ha a szemed egy festmény pásztázására edzed, a szobában is jobban észreveszed, mi hol van",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "keresd meg a templomot a festményen tíz másodperc alatt"
+   },
+   "it": {
+    "nom": "un dipinto, un minuto",
+    "accroche": "_nota_ dove sono le _cose_",
+    "colonne": [
+     "allenare gli occhi a scorrere un dipinto ti insegna anche a notare dove sono le cose in una stanza",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "trova la chiesa nel dipinto in dieci secondi"
+   },
+   "lv": {
+    "nom": "viena glezna, viena minūte",
+    "accroche": "_pamani_, kur kas _atrodas_",
+    "colonne": [
+     "acu trenēšana pārlūkot gleznu māca pamanīt, kur kas atrodas arī istabā",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "desmit sekundēs atrodi baznīcu gleznā"
+   },
+   "pt-BR": {
+    "nom": "uma pintura, um minuto",
+    "accroche": "_perceba_ onde as coisas _estão_",
+    "colonne": [
+     "treinar os olhos para varrer uma pintura ensina a notar onde as coisas estão numa sala também",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "ache a igreja na pintura em dez segundos"
+   },
+   "ro": {
+    "nom": "un tablou, un minut",
+    "accroche": "_observă_ unde sunt _lucrurile_",
+    "colonne": [
+     "să-ți antrenezi ochii să scaneze un tablou te învață să observi unde sunt lucrurile și într-o cameră",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "găsește biserica din tablou în zece secunde"
+   },
+   "sr": {
+    "nom": "jedna slika, jedan minut",
+    "accroche": "_primeti_ gde je _šta_",
+    "colonne": [
+     "kad vežbaš oči da skeniraju sliku, učiš da primetiš i gde je šta u sobi",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "nađi crkvu na slici za deset sekundi"
+   },
+   "tr": {
+    "nom": "bir tablo, bir dakika",
+    "accroche": "şeylerin _nerede_ olduğunu _fark et_",
+    "colonne": [
+     "gözlerini bir tabloyu taramaya alıştırmak, bir odada şeylerin nerede olduğunu fark etmeyi de öğretir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "tablodaki kiliseyi on saniyede bul"
    }
   },
   {
@@ -100,6 +620,110 @@
      "when the phone has a home, you stop spending ten minutes a day looking for it"
     ],
     "chute": "charge it in the same place every night"
+   },
+   "bg": {
+    "nom": "място за телефона",
+    "accroche": "_винаги_ същото _чекмедже_",
+    "colonne": [
+     "когато телефонът има дом, спираш да губиш по десет минути на ден в търсене"
+    ],
+    "chute": "зареждай го на едно и също място всяка вечер"
+   },
+   "cs": {
+    "nom": "místo pro telefon",
+    "accroche": "_pořád_ stejná _zásuvka_",
+    "colonne": [
+     "když má telefon domov, přestaneš denně trávit deset minut jeho hledáním"
+    ],
+    "chute": "nabíjej ho každý večer na stejném místě"
+   },
+   "de": {
+    "nom": "ein platz fürs handy",
+    "accroche": "_immer_ dieselbe _schublade_",
+    "colonne": [
+     "wenn das handy ein zuhause hat, suchst du nicht mehr täglich zehn minuten danach"
+    ],
+    "chute": "lade es jede nacht am selben ort"
+   },
+   "el": {
+    "nom": "μια θέση για το κινητό",
+    "accroche": "_πάντα_ το ίδιο _συρτάρι_",
+    "colonne": [
+     "όταν το κινητό έχει σπίτι, σταματάς να χάνεις δέκα λεπτά τη μέρα ψάχνοντάς το"
+    ],
+    "chute": "φόρτισέ το στο ίδιο σημείο κάθε βράδυ"
+   },
+   "es-419": {
+    "nom": "un lugar para el celular",
+    "accroche": "_siempre_ el mismo _cajón_",
+    "colonne": [
+     "cuando el celular tiene su lugar, dejas de gastar diez minutos al día buscándolo"
+    ],
+    "chute": "cárgalo en el mismo lugar cada noche"
+   },
+   "fr": {
+    "nom": "une place pour le téléphone",
+    "accroche": "_toujours_ le même _tiroir_",
+    "colonne": [
+     "quand le téléphone a sa place, tu arrêtes de passer dix minutes par jour à le chercher"
+    ],
+    "chute": "charge-le au même endroit chaque soir"
+   },
+   "hu": {
+    "nom": "helye a telefonnak",
+    "accroche": "_mindig_ ugyanaz a _fiók_",
+    "colonne": [
+     "ha a telefonnak megvan a helye, nem keresed naponta tíz percig"
+    ],
+    "chute": "minden este ugyanott töltsd"
+   },
+   "it": {
+    "nom": "un posto per il telefono",
+    "accroche": "_sempre_ lo stesso _cassetto_",
+    "colonne": [
+     "quando il telefono ha una casa, smetti di perdere dieci minuti al giorno a cercarlo"
+    ],
+    "chute": "caricalo sempre nello stesso posto la sera"
+   },
+   "lv": {
+    "nom": "vieta tālrunim",
+    "accroche": "_vienmēr_ tā pati _atvilktne_",
+    "colonne": [
+     "kad tālrunim ir mājas, tu vairs netērē desmit minūtes dienā tā meklēšanai"
+    ],
+    "chute": "katru vakaru uzlādē vienā un tajā pašā vietā"
+   },
+   "pt-BR": {
+    "nom": "um lugar para o celular",
+    "accroche": "_sempre_ a mesma _gaveta_",
+    "colonne": [
+     "quando o celular tem um lar, você para de gastar dez minutos por dia procurando por ele"
+    ],
+    "chute": "carregue no mesmo lugar toda noite"
+   },
+   "ro": {
+    "nom": "un loc pentru telefon",
+    "accroche": "_mereu_ același _sertar_",
+    "colonne": [
+     "când telefonul are o casă, nu mai pierzi zece minute pe zi căutându-l"
+    ],
+    "chute": "încarcă-l în același loc în fiecare seară"
+   },
+   "sr": {
+    "nom": "mesto za telefon",
+    "accroche": "_uvek_ ista _fioka_",
+    "colonne": [
+     "kad telefon ima svoje mesto, prestaješ da gubiš deset minuta dnevno tražeći ga"
+    ],
+    "chute": "puni ga svako veče na istom mestu"
+   },
+   "tr": {
+    "nom": "telefon için bir yer",
+    "accroche": "_hep_ aynı _çekmece_",
+    "colonne": [
+     "telefonun bir evi olunca onu aramakla günde on dakika harcamayı bırakırsın"
+    ],
+    "chute": "her gece aynı yerde şarj et"
    }
   }
  ]

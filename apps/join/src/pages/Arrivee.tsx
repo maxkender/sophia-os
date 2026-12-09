@@ -51,11 +51,11 @@ export function VoirPaie({ t, langue, pays, valeur, onChoix }: {
 
 /**
  * 09/12 (Max) : la paie dès l'accueil (les pubs ne la montrent pas : seul Join la donne). Le tarif exact quand le pays
- * est connu (paysConnu), sinon la fourchette des pays ouverts. Rien tant que la liste des pays n'est pas lue.
+ * est dans le lien (?pays=, paysConnu), sinon la fourchette des pays ouverts. Rien tant que la liste des pays n'est pas lue.
  */
 function LignePaie({ t, langue, pays, connu }: { t: T; langue: string; pays: PaysPaie[]; connu: string }) {
   // La fourchette sans les États-Unis (Ruul, tarif à part : Max, « From $7 to $14 ») : un visiteur des États-Unis voit
-  // son tarif exact (pays connu) ou le choisit dans la carte « Your pay ».
+  // son tarif exact (?pays=US) ou le choisit dans la carte « Your pay ».
   const tarifs = pays.filter((p) => p.pays !== "US").map((p) => p.tarif).filter((x): x is number => x != null);
   if (!tarifs.length) return null;
   const min = Math.min(...tarifs);

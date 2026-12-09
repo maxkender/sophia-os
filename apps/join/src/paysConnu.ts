@@ -1,22 +1,17 @@
-// 09/12 (Max) : le pays du visiteur, pour montrer sa paie dès l'accueil. Sans service externe : le lien (?pays=GB,
-// ou ?country=GB), sinon la région de la première langue du navigateur qui en donne une (« en-GB » → GB). Ce n'est
-// qu'une supposition : l'accueil nomme le pays à côté du tarif, et la personne choisit son pays dans le formulaire.
+// 09/12 (Max) : le pays du visiteur, pour montrer sa paie dès l'accueil. Seulement le lien (?pays=GB, ou ?country=GB) :
+// jamais la langue du navigateur (beaucoup de téléphones hors des États-Unis sont en en-US : un visiteur des
+// Philippines verrait le tarif des États-Unis). Sans pays dans le lien, l'accueil montre la fourchette.
 
-/** Le code pays (2 lettres, majuscules) d'un paramètre ou d'une langue du navigateur ; "" sinon. */
-export function paysDe(params: string, langues: readonly string[]): string {
+/** Le code pays (2 lettres, majuscules) du paramètre pays= ou country= ; "" sinon. */
+export function paysDe(params: string): string {
   const p = new URLSearchParams(params);
   const brut = (p.get("pays") ?? p.get("country") ?? "").trim().toUpperCase();
-  if (/^[A-Z]{2}$/.test(brut)) return brut;
-  for (const l of langues) {
-    const region = String(l).split(/[-_]/).find((m, i) => i > 0 && /^[A-Za-z]{2}$/.test(m));
-    if (region) return region.toUpperCase();
-  }
-  return "";
+  return /^[A-Z]{2}$/.test(brut) ? brut : "";
 }
 
 export function paysConnu(): string {
   try {
-    return paysDe(location.search, navigator.languages?.length ? navigator.languages : [navigator.language]);
+    return paysDe(location.search);
   } catch {
     return "";
   }

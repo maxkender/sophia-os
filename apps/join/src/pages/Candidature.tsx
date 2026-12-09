@@ -1,7 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 
 import { appeler, garderJeton, lireSource, type PaysPaie } from "../api";
-import { pixelLead } from "../pixel";
 import { type Cases, type Champs, effacerBrouillon, garderBrouillon, lireBrouillon } from "../brouillon";
 import ChoixPays from "../ChoixPays";
 import type { T } from "../i18n";
@@ -152,7 +151,6 @@ export default function Candidature({ t, langue, pays, onEnvoye }: {
       return;
     }
     effacerBrouillon();
-    pixelLead(v.pays);
     garderJeton(r.jeton ?? null);
     onEnvoye({ prenom: v.prenom, email: v.email, whatsapp, ferme: r.ferme, codes_test: r.codes_test, whatsapp_code: r.whatsapp_code });
   }

@@ -8,10 +8,36 @@
  },
  "type_bleo": "full_test",
  "titre": {
-  "en": "Paintings Smaller Than A Postcard"
+  "en": "Paintings Smaller Than A Postcard",
+  "fr": "Des tableaux plus petits qu'une carte postale",
+  "es-419": "Pinturas más pequeñas que una postal",
+  "it": "Quadri più piccoli di una cartolina",
+  "el": "Πίνακες μικρότεροι από καρτ ποστάλ",
+  "hu": "Képeslapnál kisebb festmények",
+  "sr": "Slike manje od razglednice",
+  "hr": "Slike manje od razglednice",
+  "lv": "Gleznas mazākas par pastkarti",
+  "ro": "Tablouri mai mici decât o carte poștală",
+  "pt-BR": "Quadros menores que um cartão-postal",
+  "cs": "Obrazy menší než pohlednice",
+  "de": "Gemälde, kleiner als eine Postkarte",
+  "tr": "Bir kartpostaldan küçük tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #durer #brueghel #museum"
+  "en": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "fr": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "es-419": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "it": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "el": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "hu": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "sr": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "hr": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "lv": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "ro": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "pt-BR": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "cs": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "de": "#arthistory #painting #gerarddavid #brueghel #museum",
+  "tr": "#arthistory #painting #gerarddavid #brueghel #museum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -53,6 +79,45 @@
    "image": "images/pinterest/pin12-02.jpg",
    "en": {
     "titre": "Paintings Smaller Than A Postcard"
+   },
+   "fr": {
+    "titre": "Des tableaux plus petits qu'une carte postale"
+   },
+   "es-419": {
+    "titre": "Pinturas más pequeñas que una postal"
+   },
+   "it": {
+    "titre": "Quadri più piccoli di una cartolina"
+   },
+   "el": {
+    "titre": "Πίνακες μικρότεροι από καρτ ποστάλ"
+   },
+   "hu": {
+    "titre": "Képeslapnál kisebb festmények"
+   },
+   "sr": {
+    "titre": "Slike manje od razglednice"
+   },
+   "hr": {
+    "titre": "Slike manje od razglednice"
+   },
+   "lv": {
+    "titre": "Gleznas mazākas par pastkarti"
+   },
+   "ro": {
+    "titre": "Tablouri mai mici decât o carte poștală"
+   },
+   "pt-BR": {
+    "titre": "Quadros menores que um cartão-postal"
+   },
+   "cs": {
+    "titre": "Obrazy menší než pohlednice"
+   },
+   "de": {
+    "titre": "Gemälde, kleiner als eine Postkarte"
+   },
+   "tr": {
+    "titre": "Bir kartpostaldan küçük tablolar"
    }
   },
   {
@@ -61,6 +126,71 @@
    "en": {
     "titre": "Christ Blessing",
     "texte": "was painted around 1500–1505 by Gerard David on a panel only 12 centimetres tall, frame included. A painting you could hold in one hand, made for private prayer.",
+    "artiste": "Gerard David"
+   },
+   "fr": {
+    "titre": "Le Christ bénissant",
+    "texte": "a été peint vers 1500-1505 par Gerard David sur un panneau haut de 12 centimètres seulement, cadre compris. Un tableau qu'on tient dans une main, fait pour la prière privée.",
+    "artiste": "Gerard David"
+   },
+   "es-419": {
+    "titre": "Cristo bendiciendo",
+    "texte": "fue pintado hacia 1500–1505 por Gerard David sobre una tabla de solo 12 centímetros de alto, marco incluido. Una pintura que cabe en una mano, hecha para la oración privada.",
+    "artiste": "Gerard David"
+   },
+   "it": {
+    "titre": "Cristo benedicente",
+    "texte": "fu dipinto intorno al 1500–1505 da Gerard David su una tavola alta appena 12 centimetri, cornice compresa. Un dipinto che si regge in una mano, fatto per la preghiera privata.",
+    "artiste": "Gerard David"
+   },
+   "el": {
+    "titre": "Ο Χριστός ευλογών",
+    "texte": "ζωγραφίστηκε γύρω στο 1500–1505 από τον Χέραρντ Ντέιβιντ σε ξύλινο πάνελ ύψους μόλις 12 εκατοστών, μαζί με το πλαίσιο. Ένας πίνακας που χωράει σε ένα χέρι, φτιαγμένος για ιδιωτική προσευχή.",
+    "artiste": "Χέραρντ Ντέιβιντ"
+   },
+   "hu": {
+    "titre": "Áldó Krisztus",
+    "texte": "1500–1505 körül festette Gerard David egy mindössze 12 centiméter magas táblára, kerettel együtt. Egy festmény, amit egy kézben is megtarthatsz, magánimához készült.",
+    "artiste": "Gerard David"
+   },
+   "sr": {
+    "titre": "Hrist koji blagosilja",
+    "texte": "naslikao je oko 1500–1505. Gerard David na dasci visokoj samo 12 centimetara, zajedno s ramom. Slika koja stane u jednu šaku, nastala za privatnu molitvu.",
+    "artiste": "Gerard David"
+   },
+   "hr": {
+    "titre": "Krist koji blagoslivlja",
+    "texte": "naslikao je oko 1500.–1505. Gerard David na dasci visokoj samo 12 centimetara, zajedno s okvirom. Slika koja stane u jednu šaku, nastala za privatnu molitvu.",
+    "artiste": "Gerard David"
+   },
+   "lv": {
+    "titre": "Svētījošais Kristus",
+    "texte": "ap 1500.–1505. gadu uzgleznoja Gerards Dāvids uz tāfeles, kas kopā ar rāmi ir tikai 12 centimetrus augsta. Glezna, ko var noturēt vienā rokā, radīta privātām lūgšanām.",
+    "artiste": "Gerards Dāvids"
+   },
+   "ro": {
+    "titre": "Hristos binecuvântând",
+    "texte": "a fost pictat în jurul anilor 1500–1505 de Gerard David pe un panou înalt de doar 12 centimetri, cu tot cu ramă. Un tablou care încape într-o mână, făcut pentru rugăciunea privată.",
+    "artiste": "Gerard David"
+   },
+   "pt-BR": {
+    "titre": "Cristo abençoando",
+    "texte": "foi pintado por volta de 1500–1505 por Gerard David sobre uma tábua de apenas 12 centímetros de altura, moldura incluída. Uma pintura que cabe em uma mão, feita para a oração particular.",
+    "artiste": "Gerard David"
+   },
+   "cs": {
+    "titre": "Žehnající Kristus",
+    "texte": "namaloval kolem let 1500–1505 Gerard David na desku vysokou jen 12 centimetrů, včetně rámu. Obraz, který udržíte v jedné ruce, vznikl pro soukromou modlitbu.",
+    "artiste": "Gerard David"
+   },
+   "de": {
+    "titre": "Segnender Christus",
+    "texte": "wurde um 1500–1505 von Gerard David auf eine nur 12 Zentimeter hohe Tafel gemalt, samt Rahmen. Ein Gemälde, das in eine Hand passt, geschaffen für das private Gebet.",
+    "artiste": "Gerard David"
+   },
+   "tr": {
+    "titre": "Takdis Eden İsa",
+    "texte": "1500–1505 civarında Gerard David tarafından, çerçeveyle birlikte yalnızca 12 santim yüksekliğindeki bir panoya yapıldı. Tek elde tutulabilen, özel dua için yapılmış bir tablo.",
     "artiste": "Gerard David"
    }
   },
@@ -71,6 +201,71 @@
     "titre": "Portrait of a Prelate",
     "texte": "is a round portrait only 14 centimetres across, painted on copper around 1580 by Lavinia Fontana, one of the first women to make a living as a painter. I only noticed the little book he holds in his hand because of Artura, which zooms into the details you'd miss.",
     "artiste": "Lavinia Fontana"
+   },
+   "fr": {
+    "titre": "Portrait d'un prélat",
+    "texte": "est un portrait rond de 14 centimètres de diamètre, peint sur cuivre vers 1580 par Lavinia Fontana, l'une des premières femmes à vivre de la peinture. Je n'ai remarqué le petit livre qu'il tient à la main que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Lavinia Fontana"
+   },
+   "es-419": {
+    "titre": "Retrato de un prelado",
+    "texte": "es un retrato redondo de solo 14 centímetros de diámetro, pintado sobre cobre hacia 1580 por Lavinia Fontana, una de las primeras mujeres en vivir de la pintura. Solo noté el librito que sostiene en la mano gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Lavinia Fontana"
+   },
+   "it": {
+    "titre": "Ritratto di un prelato",
+    "texte": "è un ritratto tondo di soli 14 centimetri di diametro, dipinto su rame intorno al 1580 da Lavinia Fontana, una delle prime donne a vivere della pittura. Ho notato il piccolo libro che tiene in mano solo grazie ad Artura, che ingrandisce i dettagli che ti sfuggirebbero.",
+    "artiste": "Lavinia Fontana"
+   },
+   "el": {
+    "titre": "Πορτρέτο ενός ιεράρχη",
+    "texte": "είναι ένα στρογγυλό πορτρέτο διαμέτρου μόλις 14 εκατοστών, ζωγραφισμένο σε χαλκό γύρω στο 1580 από τη Λαβίνια Φοντάνα, μία από τις πρώτες γυναίκες που ζούσαν από τη ζωγραφική. Πρόσεξα το μικρό βιβλίο στο χέρι του μόνο χάρη στην Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Λαβίνια Φοντάνα"
+   },
+   "hu": {
+    "titre": "Egy főpap arcképe",
+    "texte": "egy kerek, mindössze 14 centiméter átmérőjű portré, amelyet rézre festett 1580 körül Lavinia Fontana, az első nők egyike, akik a festésből éltek. A kezében tartott kis könyvet csak az Artura appnak köszönhetően vettem észre, ami ráközelít a részletekre, amelyek elkerülnék a figyelmedet.",
+    "artiste": "Lavinia Fontana"
+   },
+   "sr": {
+    "titre": "Portret prelata",
+    "texte": "je okrugli portret prečnika samo 14 centimetara, naslikan na bakru oko 1580. Lavinija Fontana, jedna od prvih žena koje su živele od slikarstva. Malu knjigu koju drži u ruci primetila sam samo zahvaljujući aplikaciji Artura, koja zumira detalje koje bi inače propustili.",
+    "artiste": "Lavinija Fontana"
+   },
+   "hr": {
+    "titre": "Portret prelata",
+    "texte": "okrugli je portret promjera samo 14 centimetara, naslikan na bakru oko 1580. Lavinia Fontana, jedna od prvih žena koje su živjele od slikarstva. Malu knjigu koju drži u ruci primijetila sam samo zahvaljujući aplikaciji Artura, koja zumira detalje koje bi inače propustili.",
+    "artiste": "Lavinia Fontana"
+   },
+   "lv": {
+    "titre": "Prelāta portrets",
+    "texte": "ir apaļš portrets tikai 14 centimetru diametrā, uz vara uzgleznots ap 1580. gadu, tā autore ir Lavīnija Fontana, viena no pirmajām sievietēm, kas pelnīja iztiku ar gleznošanu. Mazo grāmatiņu viņa rokā pamanīju tikai pateicoties Artura, kas pietuvina detaļas, kuras citādi palaistu garām.",
+    "artiste": "Lavīnija Fontana"
+   },
+   "ro": {
+    "titre": "Portretul unui prelat",
+    "texte": "este un portret rotund de doar 14 centimetri în diametru, pictat pe cupru în jurul anului 1580 de Lavinia Fontana, una dintre primele femei care au trăit din pictură. Am observat cărticica pe care o ține în mână doar datorită aplicației Artura, care mărește detaliile pe care altfel le-ai rata.",
+    "artiste": "Lavinia Fontana"
+   },
+   "pt-BR": {
+    "titre": "Retrato de um prelado",
+    "texte": "é um retrato redondo de apenas 14 centímetros de diâmetro, pintado sobre cobre por volta de 1580 por Lavinia Fontana, uma das primeiras mulheres a viver da pintura. Só notei o livrinho que ele segura na mão graças ao app Artura, que dá zoom nos detalhes que você perderia.",
+    "artiste": "Lavinia Fontana"
+   },
+   "cs": {
+    "titre": "Portrét preláta",
+    "texte": "je kulatý portrét o průměru pouhých 14 centimetrů, namalovaný na měď kolem roku 1580 Lavinií Fontanovou, jednou z prvních žen, které se živily malováním. Malou knížku, kterou drží v ruce, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by vám unikly.",
+    "artiste": "Lavinia Fontana"
+   },
+   "de": {
+    "titre": "Porträt eines Prälaten",
+    "texte": "ist ein rundes Porträt von nur 14 Zentimetern Durchmesser, um 1580 auf Kupfer gemalt von Lavinia Fontana, einer der ersten Frauen, die vom Malen lebten. Das kleine Buch in seiner Hand ist mir nur dank der App Artura aufgefallen, die auf Details zoomt, die man sonst übersieht.",
+    "artiste": "Lavinia Fontana"
+   },
+   "tr": {
+    "titre": "Bir Prelatın Portresi",
+    "texte": "14 santim çapındaki yuvarlak bir portre; 1580 civarında bakır üzerine, ressamlıkla geçinen ilk kadınlardan biri olan Lavinia Fontana tarafından yapıldı. Elinde tuttuğu küçük kitabı ancak Artura uygulaması sayesinde fark ettim, çünkü gözden kaçacak ayrıntılara yaklaşıyor.",
+    "artiste": "Lavinia Fontana"
    }
   },
   {
@@ -80,6 +275,71 @@
     "titre": "Landscape with Travelers on a Woodland Path",
     "texte": "was painted on copper in 1607 by Jan Brueghel the Elder, and it is only fifteen centimetres wide. A whole road of travelers, trees and a cart fits inside it.",
     "artiste": "Jan Brueghel the Elder"
+   },
+   "fr": {
+    "titre": "Paysage avec voyageurs sur un chemin boisé",
+    "texte": "a été peint sur cuivre en 1607 par Jan Brueghel l'Ancien, et il ne mesure que quinze centimètres de large. Toute une route de voyageurs, d'arbres et une charrette y tiennent.",
+    "artiste": "Jan Brueghel l'Ancien"
+   },
+   "es-419": {
+    "titre": "Paisaje con viajeros en un camino boscoso",
+    "texte": "fue pintado sobre cobre en 1607 por Jan Brueghel el Viejo, y mide apenas quince centímetros de ancho. Un camino entero con viajeros, árboles y una carreta cabe dentro.",
+    "artiste": "Jan Brueghel el Viejo"
+   },
+   "it": {
+    "titre": "Paesaggio con viandanti su un sentiero boscoso",
+    "texte": "fu dipinto su rame nel 1607 da Jan Brueghel il Vecchio ed è largo appena quindici centimetri. Una strada intera di viandanti, alberi e un carro ci sta dentro.",
+    "artiste": "Jan Brueghel il Vecchio"
+   },
+   "el": {
+    "titre": "Τοπίο με ταξιδιώτες σε δασικό μονοπάτι",
+    "texte": "ζωγραφίστηκε σε χαλκό το 1607 από τον Γιαν Μπρίγκελ τον Πρεσβύτερο και έχει πλάτος μόλις δεκαπέντε εκατοστά. Ολόκληρος δρόμος με ταξιδιώτες, δέντρα και ένα κάρο χωράει μέσα του.",
+    "artiste": "Γιαν Μπρίγκελ ο Πρεσβύτερος"
+   },
+   "hu": {
+    "titre": "Tájkép utazókkal egy erdei úton",
+    "texte": "1607-ben festette rézre id. Jan Brueghel, és mindössze tizenöt centiméter széles. Utazók, fák és egy kocsi egész útja belefér.",
+    "artiste": "id. Jan Brueghel"
+   },
+   "sr": {
+    "titre": "Pejzaž sa putnicima na šumskoj stazi",
+    "texte": "naslikao je na bakru 1607. Jan Brojgel Stariji, a širok je samo petnaest centimetara. U njega stane čitav put sa putnicima, drvećem i jednim kolima.",
+    "artiste": "Jan Brojgel Stariji"
+   },
+   "hr": {
+    "titre": "Pejzaž s putnicima na šumskoj stazi",
+    "texte": "naslikao je na bakru 1607. Jan Brueghel Stariji, a širok je samo petnaest centimetara. U njega stane cijela cesta s putnicima, drvećem i jednim kolima.",
+    "artiste": "Jan Brueghel Stariji"
+   },
+   "lv": {
+    "titre": "Ainava ar ceļiniekiem meža ceļā",
+    "texte": "uz vara uzgleznoja Jans Brēgels vecākais 1607. gadā, un tā ir tikai piecpadsmit centimetru plata. Tajā ietilpst vesels ceļš ar ceļiniekiem, kokiem un ratiem.",
+    "artiste": "Jans Brēgels vecākais"
+   },
+   "ro": {
+    "titre": "Peisaj cu călători pe un drum prin pădure",
+    "texte": "a fost pictat pe cupru în 1607 de Jan Brueghel cel Bătrân și are doar cincisprezece centimetri lățime. Un drum întreg cu călători, copaci și o căruță încape în el.",
+    "artiste": "Jan Brueghel cel Bătrân"
+   },
+   "pt-BR": {
+    "titre": "Paisagem com viajantes em um caminho na floresta",
+    "texte": "foi pintada sobre cobre em 1607 por Jan Brueghel, o Velho, e tem apenas quinze centímetros de largura. Uma estrada inteira com viajantes, árvores e uma carroça cabe dentro dela.",
+    "artiste": "Jan Brueghel, o Velho"
+   },
+   "cs": {
+    "titre": "Krajina s poutníky na lesní cestě",
+    "texte": "namaloval na měď roku 1607 Jan Brueghel starší a je široká jen patnáct centimetrů. Vejde se do ní celá cesta s poutníky, stromy a vozem.",
+    "artiste": "Jan Brueghel starší"
+   },
+   "de": {
+    "titre": "Landschaft mit Reisenden auf einem Waldweg",
+    "texte": "wurde 1607 von Jan Brueghel dem Älteren auf Kupfer gemalt und ist nur fünfzehn Zentimeter breit. Ein ganzer Weg mit Reisenden, Bäumen und einem Karren passt hinein.",
+    "artiste": "Jan Brueghel der Ältere"
+   },
+   "tr": {
+    "titre": "Ormanlık Yolda Yolcular Olan Manzara",
+    "texte": "1607'de Yaşlı Jan Brueghel tarafından bakır üzerine yapıldı ve yalnızca on beş santim genişliğinde. Yolcuları, ağaçları ve bir arabasıyla koca bir yol içine sığıyor.",
+    "artiste": "Yaşlı Jan Brueghel"
    }
   }
  ]

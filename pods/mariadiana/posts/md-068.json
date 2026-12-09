@@ -9,10 +9,36 @@
  "type_bleo": "declinaison",
  "parent_contenu_id": "36817de6-331e-4dbd-971c-f9a178dc6ab4",
  "titre": {
-  "en": "Paintings With A Story Nobody Tells You"
+  "en": "Paintings With A Story Nobody Tells You",
+  "el": "Πίνακες με ιστορίες που δεν ξέρεις",
+  "es-419": "Pinturas con una historia que nadie te cuenta",
+  "it": "Quadri con una storia che nessuno ti racconta",
+  "fr": "Des tableaux à l'histoire qu'on ne raconte jamais",
+  "hu": "Festmények titkolt történettel",
+  "sr": "Slike s pričom koju vam niko ne priča",
+  "hr": "Slike s pričom koju vam nitko ne priča",
+  "lv": "Gleznas ar stāstu, ko neviens nestāsta",
+  "ro": "Tablouri cu o poveste pe care nu ți-o spune nimeni",
+  "pt-BR": "Quadros com histórias que ninguém conta",
+  "cs": "Obrazy s příběhem, který ti nikdo neřekne",
+  "de": "Gemälde, deren Geschichte keiner erzählt",
+  "tr": "Kimsenin anlatmadığı hikâyeleri olan tablolar"
  },
  "legendes": {
-  "en": "#arthistory #painting #vaneyck #memling #museum"
+  "en": "#arthistory #painting #vaneyck #memling #museum",
+  "el": "#arthistory #painting #vaneyck #memling #museum",
+  "es-419": "#arthistory #painting #vaneyck #memling #museum",
+  "it": "#arthistory #painting #vaneyck #memling #museum",
+  "fr": "#arthistory #painting #vaneyck #memling #museum",
+  "hu": "#arthistory #painting #vaneyck #memling #museum",
+  "sr": "#arthistory #painting #vaneyck #memling #museum",
+  "hr": "#arthistory #painting #vaneyck #memling #museum",
+  "lv": "#arthistory #painting #vaneyck #memling #museum",
+  "ro": "#arthistory #painting #vaneyck #memling #museum",
+  "pt-BR": "#arthistory #painting #vaneyck #memling #museum",
+  "cs": "#arthistory #painting #vaneyck #memling #museum",
+  "de": "#arthistory #painting #vaneyck #memling #museum",
+  "tr": "#arthistory #painting #vaneyck #memling #museum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -54,15 +80,45 @@
    "image": "images/pinterest/pin12-01.jpg",
    "en": {
     "titre": "Paintings With A Story Nobody Tells You"
-   }
-  },
-  {
-   "type": "artura",
-   "image": "images/oeuvres/vaneyck-crucifixion.jpg",
-   "en": {
-    "titre": "The Crucifixion; The Last Judgment",
-    "texte": "are two panels only about 56 cm tall, yet each holds hundreds of tiny figures. Van Eyck painted them around 1436–38. I only noticed the winged skeleton of Death spreading over hell in the Last Judgment because of Artura, which zooms into the details you'd miss.",
-    "artiste": "Jan van Eyck"
+   },
+   "el": {
+    "titre": "Πίνακες με ιστορίες που δεν ξέρεις"
+   },
+   "es-419": {
+    "titre": "Pinturas con una historia que nadie te cuenta"
+   },
+   "it": {
+    "titre": "Quadri con una storia che nessuno ti racconta"
+   },
+   "fr": {
+    "titre": "Des tableaux à l'histoire qu'on ne raconte jamais"
+   },
+   "hu": {
+    "titre": "Festmények titkolt történettel"
+   },
+   "sr": {
+    "titre": "Slike s pričom koju vam niko ne priča"
+   },
+   "hr": {
+    "titre": "Slike s pričom koju vam nitko ne priča"
+   },
+   "lv": {
+    "titre": "Gleznas ar stāstu, ko neviens nestāsta"
+   },
+   "ro": {
+    "titre": "Tablouri cu o poveste pe care nu ți-o spune nimeni"
+   },
+   "pt-BR": {
+    "titre": "Quadros com histórias que ninguém conta"
+   },
+   "cs": {
+    "titre": "Obrazy s příběhem, který ti nikdo neřekne"
+   },
+   "de": {
+    "titre": "Gemälde, deren Geschichte keiner erzählt"
+   },
+   "tr": {
+    "titre": "Kimsenin anlatmadığı hikâyeleri olan tablolar"
    }
   },
   {
@@ -72,6 +128,145 @@
     "titre": "Tommaso and Maria Portinari",
     "texte": "were painted around 1470 by Hans Memling. Tommaso ran the Medici bank in Bruges, and the same couple appears in the giant altarpiece Hugo van der Goes painted for Florence.",
     "artiste": "Hans Memling"
+   },
+   "el": {
+    "titre": "Ο Τομάζο και η Μαρία Πορτινάρι",
+    "texte": "ζωγραφίστηκαν γύρω στο 1470 από τον Χανς Μέμλινγκ. Ο Τομάζο διηύθυνε την τράπεζα των Μεδίκων στη Μπριζ και το ίδιο ζευγάρι εμφανίζεται στο τεράστιο βωμό που ζωγράφισε ο Χούγκο βαν ντερ Χους για τη Φλωρεντία.",
+    "artiste": "Χανς Μέμλινγκ"
+   },
+   "es-419": {
+    "titre": "Tommaso y Maria Portinari",
+    "texte": "fueron pintados hacia 1470 por Hans Memling. Tommaso dirigía el banco de los Médici en Brujas, y la misma pareja aparece en el enorme retablo que Hugo van der Goes pintó para Florencia.",
+    "artiste": "Hans Memling"
+   },
+   "it": {
+    "titre": "Tommaso e Maria Portinari",
+    "texte": "furono dipinti intorno al 1470 da Hans Memling. Tommaso dirigeva la banca dei Medici a Bruges, e la stessa coppia compare nel grande trittico che Hugo van der Goes dipinse per Firenze.",
+    "artiste": "Hans Memling"
+   },
+   "fr": {
+    "titre": "Tommaso et Maria Portinari",
+    "texte": "ont été peints vers 1470 par Hans Memling. Tommaso dirigeait la banque des Médicis à Bruges, et le même couple figure dans le grand triptyque que Hugo van der Goes a peint pour Florence.",
+    "artiste": "Hans Memling"
+   },
+   "hu": {
+    "titre": "Tommaso és Maria Portinari",
+    "texte": "1470 körül készültek Hans Memling kezétől. Tommaso a Medici bankot vezette Brugge-ben, és ugyanez a pár látható abban az óriási oltárképen is, amelyet Hugo van der Goes festett Firenzének.",
+    "artiste": "Hans Memling"
+   },
+   "sr": {
+    "titre": "Tomazo i Marija Portinari",
+    "texte": "naslikao je oko 1470. Hans Memling. Tomazo je vodio banku Medičija u Brižu, a isti par se pojavljuje i na velikom oltaru koji je Hugo van der Gus naslikao za Firencu.",
+    "artiste": "Hans Memling"
+   },
+   "hr": {
+    "titre": "Tommaso i Maria Portinari",
+    "texte": "naslikao je oko 1470. Hans Memling. Tommaso je vodio banku Medicija u Bruggeu, a isti se par pojavljuje i na velikom oltaru koji je Hugo van der Goes naslikao za Firencu.",
+    "artiste": "Hans Memling"
+   },
+   "lv": {
+    "titre": "Tomaso un Marija Portinari",
+    "texte": "gleznoja ap 1470. gadu Hanss Memlings. Tomaso vadīja Mediči banku Briugē, un tas pats pāris redzams milzīgajā altārglezā, ko Hugo van der Hūss gleznoja Florencei.",
+    "artiste": "Hanss Memlings"
+   },
+   "ro": {
+    "titre": "Tommaso și Maria Portinari",
+    "texte": "au fost pictați în jurul anului 1470 de Hans Memling. Tommaso conducea banca Medici la Bruges, iar același cuplu apare în marele altar pe care Hugo van der Goes l-a pictat pentru Florența.",
+    "artiste": "Hans Memling"
+   },
+   "pt-BR": {
+    "titre": "Tommaso e Maria Portinari",
+    "texte": "foram pintados por volta de 1470 por Hans Memling. Tommaso dirigia o banco dos Médici em Bruges, e o mesmo casal aparece no enorme retábulo que Hugo van der Goes pintou para Florença.",
+    "artiste": "Hans Memling"
+   },
+   "cs": {
+    "titre": "Tommaso a Maria Portinariovi",
+    "texte": "namaloval kolem roku 1470 Hans Memling. Tommaso vedl bankovní dům Medicejských v Bruggách a stejný pár je i na velkém oltáři, který Hugo van der Goes namaloval pro Florencii.",
+    "artiste": "Hans Memling"
+   },
+   "de": {
+    "titre": "Tommaso und Maria Portinari",
+    "texte": "wurden um 1470 von Hans Memling gemalt. Tommaso leitete die Medici-Bank in Brügge, und dasselbe Paar erscheint im riesigen Altar, den Hugo van der Goes für Florenz malte.",
+    "artiste": "Hans Memling"
+   },
+   "tr": {
+    "titre": "Tommaso ve Maria Portinari",
+    "texte": "1470 civarında Hans Memling tarafından yapıldı. Tommaso, Medici bankasını Brugge'de yönetiyordu ve aynı çift, Hugo van der Goes'un Floransa için yaptığı dev sunak resminde de yer alır.",
+    "artiste": "Hans Memling"
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/vaneyck-crucifixion.jpg",
+   "en": {
+    "titre": "The Crucifixion; The Last Judgment",
+    "texte": "are two panels only about 56 cm tall, yet each holds hundreds of tiny figures. Van Eyck painted them around 1436–38. I only noticed the winged skeleton of Death spreading over hell in the Last Judgment because of Artura, which zooms into the details you'd miss.",
+    "artiste": "Jan van Eyck"
+   },
+   "el": {
+    "titre": "Η Σταύρωση· Η Δευτέρα Παρουσία",
+    "texte": "είναι δύο πίνακες ύψους μόλις 56 εκ., κι όμως ο καθένας χωράει εκατοντάδες μικροσκοπικές μορφές. Ο Βαν Άικ τους ζωγράφισε γύρω στο 1436–38. Πρόσεξα τον φτερωτό σκελετό του Θανάτου που απλώνεται πάνω από την κόλαση στη Δευτέρα Παρουσία μόνο χάρη στο Artura, που κάνει ζουμ στις λεπτομέρειες που θα σου ξέφευγαν.",
+    "artiste": "Γιαν βαν Άικ"
+   },
+   "es-419": {
+    "titre": "La Crucifixión; El Juicio Final",
+    "texte": "son dos paneles de apenas unos 56 cm de alto, y aun así cada uno guarda cientos de figuras diminutas. Van Eyck los pintó hacia 1436–38. Solo noté el esqueleto alado de la Muerte extendido sobre el infierno en el Juicio Final gracias a Artura, que hace zoom en los detalles que se te escaparían.",
+    "artiste": "Jan van Eyck"
+   },
+   "it": {
+    "titre": "La Crocifissione; Il Giudizio Universale",
+    "texte": "sono due pannelli alti appena 56 cm, eppure ognuno contiene centinaia di minuscole figure. Van Eyck li dipinse intorno al 1436–38. Ho notato lo scheletro alato della Morte che si spalanca sull'inferno nel Giudizio Universale solo grazie ad Artura, che fa lo zoom sui dettagli che ti sfuggirebbero.",
+    "artiste": "Jan van Eyck"
+   },
+   "fr": {
+    "titre": "La Crucifixion ; Le Jugement dernier",
+    "texte": "sont deux panneaux d'à peine 56 cm de haut, et pourtant chacun contient des centaines de minuscules personnages. Van Eyck les a peints vers 1436–38. Je n'ai remarqué le squelette ailé de la Mort qui s'étend au-dessus de l'enfer dans le Jugement dernier que grâce à Artura, qui zoome sur les détails qu'on raterait.",
+    "artiste": "Jan van Eyck"
+   },
+   "hu": {
+    "titre": "A keresztre feszítés; Az utolsó ítélet",
+    "texte": "két alig 56 cm magas tábla, mégis mindegyik több száz apró alakot rejt. Van Eyck 1436–38 körül festette őket. Az utolsó ítéletben a pokol fölé terülő szárnyas Halál-csontvázt csak az Artura miatt vettem észre, ami ráközelít azokra a részletekre, amik elkerülnék a figyelmed.",
+    "artiste": "Jan van Eyck"
+   },
+   "sr": {
+    "titre": "Raspeće; Strašni sud",
+    "texte": "su dve table visoke jedva 56 cm, a ipak svaka sadrži stotine sićušnih likova. Van Ajk ih je naslikao oko 1436–38. Krilati kostur Smrti koji se širi iznad pakla na Strašnom sudu primetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koje bi ti promakli.",
+    "artiste": "Jan van Ajk"
+   },
+   "hr": {
+    "titre": "Raspeće; Posljednji sud",
+    "texte": "dvije su ploče visoke jedva 56 cm, a ipak svaka sadrži stotine sićušnih likova. Van Eyck ih je naslikao oko 1436–38. Krilati kostur Smrti koji se širi iznad pakla na Posljednjem sudu primijetila sam tek zahvaljujući aplikaciji Artura, koja zumira detalje koji bi ti promaknuli.",
+    "artiste": "Jan van Eyck"
+   },
+   "lv": {
+    "titre": "Krustā sišana; Pēdējā tiesa",
+    "texte": "ir divi paneļi, tikai ap 56 cm augsti, tomēr katrs satur simtiem sīku figūru. Van Eiks tos gleznoja ap 1436–38. Spārnoto Nāves skeletu, kas izpleties virs elles Pēdējā tiesā, pamanīju tikai pateicoties Artura, kas pietuvina detaļas, kuras tev paslīdētu garām.",
+    "artiste": "Jans van Eiks"
+   },
+   "ro": {
+    "titre": "Răstignirea; Judecata de Apoi",
+    "texte": "sunt două panouri înalte de doar 56 cm, și totuși fiecare ascunde sute de figuri minuscule. Van Eyck le-a pictat în jurul anilor 1436–38. Scheletul înaripat al Morții care se întinde peste iad în Judecata de Apoi l-am observat doar datorită aplicației Artura, care face zoom pe detaliile care ți-ar scăpa.",
+    "artiste": "Jan van Eyck"
+   },
+   "pt-BR": {
+    "titre": "A Crucificação; O Juízo Final",
+    "texte": "são dois painéis com apenas cerca de 56 cm de altura, e ainda assim cada um guarda centenas de figuras minúsculas. Van Eyck os pintou por volta de 1436–38. Só notei o esqueleto alado da Morte se espalhando sobre o inferno no Juízo Final graças ao app Artura, que dá zoom nos detalhes que escapariam de você.",
+    "artiste": "Jan van Eyck"
+   },
+   "cs": {
+    "titre": "Ukřižování; Poslední soud",
+    "texte": "jsou dva panely vysoké jen asi 56 cm, a přece každý ukrývá stovky drobných postav. Van Eyck je namaloval kolem let 1436–38. Okřídlenou kostru Smrti rozpínající se nad peklem na Posledním soudu jsem si všimla až díky aplikaci Artura, která přibližuje detaily, které by ti unikly.",
+    "artiste": "Jan van Eyck"
+   },
+   "de": {
+    "titre": "Die Kreuzigung; Das Jüngste Gericht",
+    "texte": "sind zwei Tafeln von kaum 56 cm Höhe, und doch birgt jede Hunderte winziger Figuren. Van Eyck malte sie um 1436–38. Das geflügelte Skelett des Todes, das sich im Jüngsten Gericht über die Hölle spannt, ist mir erst dank der App Artura aufgefallen, die auf Details zoomt, die man sonst übersieht.",
+    "artiste": "Jan van Eyck"
+   },
+   "tr": {
+    "titre": "Çarmıha Germe; Son Yargı",
+    "texte": "yalnızca yaklaşık 56 cm yüksekliğinde iki panodur ve yine de her biri yüzlerce minik figür barındırır. Van Eyck bunları 1436–38 civarında yaptı. Son Yargı'da cehennemin üzerine uzanan kanatlı Ölüm iskeletini ancak Artura uygulaması sayesinde fark ettim; gözünden kaçacak ayrıntılara yaklaşıyor.",
+    "artiste": "Jan van Eyck"
    }
   },
   {
@@ -80,6 +275,71 @@
    "en": {
     "titre": "The Lamentation",
     "texte": "was painted around 1450 by Petrus Christus, who worked in Bruges after Van Eyck's death and probably took over his workshop.",
+    "artiste": "Petrus Christus"
+   },
+   "el": {
+    "titre": "Ο Θρήνος",
+    "texte": "ζωγραφίστηκε γύρω στο 1450 από τον Πέτρους Κρίστους, που δούλεψε στη Μπριζ μετά τον θάνατο του Βαν Άικ και πιθανότατα πήρε το εργαστήριό του.",
+    "artiste": "Πέτρους Κρίστους"
+   },
+   "es-419": {
+    "titre": "La Lamentación",
+    "texte": "fue pintada hacia 1450 por Petrus Christus, que trabajó en Brujas tras la muerte de Van Eyck y probablemente se quedó con su taller.",
+    "artiste": "Petrus Christus"
+   },
+   "it": {
+    "titre": "La Deposizione",
+    "texte": "fu dipinta intorno al 1450 da Petrus Christus, che lavorò a Bruges dopo la morte di Van Eyck e probabilmente ne rilevò la bottega.",
+    "artiste": "Petrus Christus"
+   },
+   "fr": {
+    "titre": "La Déploration",
+    "texte": "a été peinte vers 1450 par Petrus Christus, qui travaillait à Bruges après la mort de Van Eyck et a probablement repris son atelier.",
+    "artiste": "Petrus Christus"
+   },
+   "hu": {
+    "titre": "A siratás",
+    "texte": "1450 körül készült Petrus Christus műve, aki Van Eyck halála után Brugge-ben dolgozott, és valószínűleg átvette a műhelyét.",
+    "artiste": "Petrus Christus"
+   },
+   "sr": {
+    "titre": "Oplakivanje",
+    "texte": "naslikao je oko 1450. Petrus Kristus, koji je radio u Brižu posle Van Ajkove smrti i verovatno preuzeo njegovu radionicu.",
+    "artiste": "Petrus Kristus"
+   },
+   "hr": {
+    "titre": "Oplakivanje",
+    "texte": "naslikao je oko 1450. Petrus Christus, koji je radio u Bruggeu nakon Van Eyckove smrti i vjerojatno preuzeo njegovu radionicu.",
+    "artiste": "Petrus Christus"
+   },
+   "lv": {
+    "titre": "Apraudāšana",
+    "texte": "gleznoja ap 1450. gadu Petrus Kristus, kurš strādāja Briugē pēc Van Eika nāves un, visticamāk, pārņēma viņa darbnīcu.",
+    "artiste": "Petrus Kristus"
+   },
+   "ro": {
+    "titre": "Plângerea",
+    "texte": "a fost pictată în jurul anului 1450 de Petrus Christus, care a lucrat la Bruges după moartea lui Van Eyck și probabil i-a preluat atelierul.",
+    "artiste": "Petrus Christus"
+   },
+   "pt-BR": {
+    "titre": "A Lamentação",
+    "texte": "foi pintada por volta de 1450 por Petrus Christus, que trabalhou em Bruges depois da morte de Van Eyck e provavelmente assumiu o ateliê dele.",
+    "artiste": "Petrus Christus"
+   },
+   "cs": {
+    "titre": "Oplakávání",
+    "texte": "namaloval kolem roku 1450 Petrus Christus, který pracoval v Bruggách po Van Eyckově smrti a pravděpodobně převzal jeho dílnu.",
+    "artiste": "Petrus Christus"
+   },
+   "de": {
+    "titre": "Die Beweinung",
+    "texte": "wurde um 1450 von Petrus Christus gemalt, der nach Van Eycks Tod in Brügge arbeitete und wohl seine Werkstatt übernahm.",
+    "artiste": "Petrus Christus"
+   },
+   "tr": {
+    "titre": "Ağıt",
+    "texte": "1450 civarında Petrus Christus tarafından yapıldı; Van Eyck'in ölümünden sonra Brugge'de çalıştı ve büyük olasılıkla onun atölyesini devraldı.",
     "artiste": "Petrus Christus"
    }
   }

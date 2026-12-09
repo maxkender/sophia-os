@@ -1,0 +1,709 @@
+{
+  "id": "pe-002",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+    "vues": 137800,
+    "publie_le": "2026-11-06",
+    "accroche": "quiet ways to let people go (when you care too much to just walk away)"
+  },
+  "titre": {
+    "en": "quiet ways to let people go",
+    "hu": "csendes módok arra, hogy elengedd őket",
+    "sr": "tihi načini da pustiš ljude",
+    "it": "modi silenziosi per lasciar andare le persone",
+    "pt-BR": "jeitos silenciosos de deixar as pessoas irem",
+    "ro": "moduri liniștite de a lăsa oamenii să plece",
+    "el": "ήσυχοι τρόποι να αφήνεις τους ανθρώπους"
+  },
+  "legendes": {
+    "en": "when you care too much to just walk away #anxiety #tips #detachment #love #letgo",
+    "hu": "amikor túlságosan törődsz ahhoz, hogy egyszerűen elsétálj\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "kad ti je previše stalo da bi samo otišla\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "quando tieni troppo a qualcuno per andartene e basta\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "quando você se importa demais para simplesmente ir embora\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "când îți pasă prea mult ca să pleci pur și simplu\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "όταν νοιάζεσαι πολύ για να φύγεις απλώς\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7705210917918641421/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 1
+    },
+    "images/source/7705210917918641421/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 2
+    },
+    "images/source/7705210917918641421/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 3
+    },
+    "images/source/7705210917918641421/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 4
+    },
+    "images/source/7705210917918641421/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 5
+    },
+    "images/source/7705210917918641421/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 6
+    },
+    "images/source/7705210917918641421/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7705210917918641421",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/vermeer-cruche.jpg": {
+      "musee": "The Met",
+      "id": "437881",
+      "titre": "Young Woman with a Water Pitcher",
+      "artiste": "Johannes Vermeer",
+      "date": "ca. 1662",
+      "url": "https://www.metmuseum.org/art/collection/search/437881"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          200,
+          468,
+          690,
+          372
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          114,
+          444,
+          300
+        ],
+        [
+          558,
+          906,
+          444,
+          462
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 542,
+          "base": 552.9,
+          "taille": 90.7,
+          "pas": 117,
+          "largeur": 880,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 46.4,
+          "pas": 59,
+          "largeur": 880,
+          "approche": -0.05,
+          "min": 0.75,
+          "base": 759.2,
+          "align": "centre"
+        }
+      ],
+      "image": "images/source/7705210917918641421/1.jpg",
+      "en": {
+        "t": "quiet ways to let\npeople go",
+        "s": "(when you care too much to just\nwalk away)"
+      },
+      "hu": {
+        "t": "csendes módok arra,\nhogy elengedd őket",
+        "s": "(amikor túlságosan törődsz ahhoz,\nhogy egyszerűen elsétálj)"
+      },
+      "sr": {
+        "t": "tihi načini da\npustiš ljude",
+        "s": "(kad ti je previše stalo\nda bi samo otišla)"
+      },
+      "it": {
+        "t": "modi silenziosi per\nlasciar andare le persone",
+        "s": "(quando tieni troppo a qualcuno\nper andartene e basta)"
+      },
+      "pt-BR": {
+        "t": "jeitos silenciosos de\ndeixar as pessoas irem",
+        "s": "(quando você se importa demais\npara simplesmente ir embora)"
+      },
+      "ro": {
+        "t": "moduri liniștite de a\nlăsa oamenii să plece",
+        "s": "(când îți pasă prea mult\nca să pleci pur și simplu)"
+      },
+      "el": {
+        "t": "ήσυχοι τρόποι να\nαφήνεις τους ανθρώπους",
+        "s": "(όταν νοιάζεσαι πολύ\nγια να φύγεις απλώς)"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          100,
+          960,
+          650
+        ]
+      ],
+      "obstacles": [
+        [
+          330,
+          858,
+          420,
+          420
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 150.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 830,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 298.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 830,
+          "approche": -0.058,
+          "min": 0.8,
+          "apres": "c",
+          "ecart": 66
+        }
+      ],
+      "image": "images/source/7705210917918641421/2.jpg",
+      "en": {
+        "t": "leave gaps in the conversation without\nrushing to fill them",
+        "c": "you treat an uncomfortable pause like an emergency only you are supposed to fix. you overexplain, you throw out jokes you do not mean, you volunteer reassurance before anyone even asks for it. stop auditioning for ease. let the room sit in whatever temperature it naturally has.",
+        "l": "— silence is not a sign that something went wrong\n— people who want to meet you halfway will speak into the space\n— overexplaining is just panic dressed up as politeness\n— you do not owe the room a cushion against reality"
+      },
+      "hu": {
+        "t": "hagyj szüneteket a beszélgetésben,\nne rohanj kitölteni őket",
+        "c": "úgy kezeled a kínos csendet, mint egy vészhelyzetet, amit csak neked kell megoldanod. túlmagyarázol, olyan poénokat dobsz be, amiket nem is gondolsz komolyan, megnyugtatást kínálsz, mielőtt bárki kérné. ne versengj a könnyedségért. hagyd, hogy a szoba olyan hőmérsékletű maradjon, amilyen magától.",
+        "l": "— a csend nem jele annak, hogy valami elromlott\n— aki félúton akar találkozni veled, megszólal a csendben\n— a túlmagyarázás csak udvariasságnak öltözött pánik\n— nem tartozol a szobának egy párnával a valóság ellen"
+      },
+      "sr": {
+        "t": "ostavi pauze u razgovoru\nbez žurbe da ih popuniš",
+        "c": "neprijatnu tišinu tretiraš kao hitan slučaj koji samo ti treba da rešiš. preterano objašnjavaš, ubacuješ šale koje ne misliš, nudiš uveravanja pre nego što ih iko zatraži. prestani da se boriš za opuštenost. pusti da prostorija ostane na temperaturi koju prirodno ima.",
+        "l": "— tišina nije znak da je nešto pošlo naopako\n— ljudi koji žele da te sretnu na pola puta progovoriće u toj tišini\n— preterano objašnjavanje je samo panika obučena u ljubaznost\n— ne duguješ prostoriji jastuk protiv stvarnosti"
+      },
+      "it": {
+        "t": "lascia pause nella conversazione\nsenza correre a riempirle",
+        "c": "tratti una pausa scomoda come un'emergenza che solo tu devi risolvere. spieghi troppo, butti lì battute che non pensi, offri rassicurazioni prima ancora che qualcuno le chieda. smetti di fare il provino per la leggerezza. lascia che la stanza resti alla temperatura che ha naturalmente.",
+        "l": "— il silenzio non è un segno che qualcosa è andato storto\n— chi vuole venirti incontro parlerà in quello spazio\n— spiegare troppo è solo panico travestito da gentilezza\n— non devi alla stanza un cuscino contro la realtà"
+      },
+      "pt-BR": {
+        "t": "deixe pausas na conversa\nsem correr para preenchê-las",
+        "c": "você trata uma pausa desconfortável como uma emergência que só você precisa resolver. você explica demais, solta piadas que nem acha graça, oferece segurança antes que alguém peça. pare de fazer teste para parecer leve. deixe o ambiente ficar na temperatura que ele tem naturalmente.",
+        "l": "— silêncio não é sinal de que algo deu errado\n— quem quer te encontrar no meio do caminho vai falar nesse espaço\n— explicar demais é só pânico vestido de educação\n— você não deve ao ambiente uma almofada contra a realidade"
+      },
+      "ro": {
+        "t": "lasă pauze în conversație\nfără să te grăbești să le umpli",
+        "c": "tratezi o pauză incomodă ca pe o urgență pe care doar tu trebuie s-o rezolvi. explici prea mult, arunci glume pe care nu le simți, oferi liniștire înainte să ți-o ceară cineva. nu mai da probe pentru lejeritate. lasă camera să stea la temperatura pe care o are în mod natural.",
+        "l": "— tăcerea nu e un semn că ceva a mers prost\n— cine vrea să te întâlnească la jumătatea drumului va vorbi în acel spațiu\n— explicațiile în exces sunt doar panică îmbrăcată în politețe\n— nu datorezi camerei o pernă împotriva realității"
+      },
+      "el": {
+        "t": "άφησε κενά στη συζήτηση\nχωρίς να βιάζεσαι να τα γεμίσεις",
+        "c": "αντιμετωπίζεις μια άβολη παύση σαν έκτακτη ανάγκη που μόνο εσύ πρέπει να λύσεις. εξηγείς υπερβολικά, πετάς αστεία που δεν εννοείς, καθησυχάζεις πριν καν σου το ζητήσουν. σταμάτα την οντισιόν για να φαίνεσαι άνετη. άφησε τον χώρο στη θερμοκρασία που έχει από μόνος του.",
+        "l": "— η σιωπή δεν σημαίνει ότι κάτι πήγε στραβά\n— όποιος θέλει να σε συναντήσει στη μέση θα μιλήσει στο κενό\n— η υπερβολική εξήγηση είναι πανικός ντυμένος ευγένεια\n— δεν χρωστάς στον χώρο μαξιλάρι απέναντι στην πραγματικότητα"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          120,
+          960,
+          715
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          852,
+          666,
+          414
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 170.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 810,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 253.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 810,
+          "approche": -0.058,
+          "min": 0.8,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7705210917918641421/3.jpg",
+      "en": {
+        "t": "treat their mood as their private weather",
+        "c": "when someone walks in cold or quiet, your first reflex is to scan what you might have said. you try to warm them up so you can breathe again. their emotional climate is not a critique of you. let adults carry their own bad afternoons without offering to hold the bag.",
+        "l": "— someone being short with you is almost never about you\n— you are a participant in the relationship, not its climate control\n— rescuing people from their feelings denies them the chance to grow\n— peace is letting people be miserable without joining them"
+      },
+      "hu": {
+        "t": "a hangulatuk az ő saját időjárásuk",
+        "c": "amikor valaki hűvösen vagy csendben lép be, az első reflexed, hogy átpörgeted, mit mondhattál. próbálod felmelegíteni, hogy újra levegőt kapj. az érzelmi klímája nem rólad szóló kritika. hagyd, hogy a felnőttek maguk vigyék a rossz délutánjaikat, és ne ajánld fel, hogy fogod a táskát.",
+        "l": "— ha valaki kurta veled, az szinte soha nem rólad szól\n— résztvevője vagy a kapcsolatnak, nem a légkondija\n— ha kimented az embereket az érzéseikből, elveszed tőlük a fejlődés esélyét\n— a béke az, hogy hagyod őket rosszkedvűnek lenni, és nem csatlakozol"
+      },
+      "sr": {
+        "t": "tretiraj njihovo raspoloženje kao njihovo vreme",
+        "c": "kad neko uđe hladan ili tih, tvoj prvi refleks je da prođeš kroz sve što si možda rekla. pokušavaš da ga zagreješ kako bi ponovo mogla da dišeš. njegova emotivna klima nije kritika tebe. pusti odrasle da sami nose svoja loša popodneva, bez nuđenja da im držiš torbu.",
+        "l": "— kad je neko kratak s tobom, to skoro nikad nije zbog tebe\n— ti si učesnica u odnosu, ne njegova klimatizacija\n— spasavanje ljudi od njihovih osećanja oduzima im priliku da rastu\n— mir je pustiti ljude da budu loše volje, a da im se ne pridružiš"
+      },
+      "it": {
+        "t": "tratta il loro umore come il loro meteo",
+        "c": "quando qualcuno entra freddo o silenzioso, il tuo primo riflesso è ripassare cosa potresti aver detto. cerchi di scaldarlo per poter respirare di nuovo. il suo clima emotivo non è una critica a te. lascia che gli adulti portino da soli i loro pomeriggi storti, senza offrirti di reggere la borsa.",
+        "l": "— se qualcuno è brusco con te, quasi mai si tratta di te\n— sei una partecipante della relazione, non il suo climatizzatore\n— salvare le persone dalle loro emozioni toglie loro l'occasione di crescere\n— la pace è lasciare che le persone stiano male senza unirti a loro"
+      },
+      "pt-BR": {
+        "t": "trate o humor deles como o clima deles",
+        "c": "quando alguém chega frio ou calado, seu primeiro reflexo é revisar o que você pode ter dito. você tenta aquecer a pessoa para conseguir respirar de novo. o clima emocional dela não é uma crítica a você. deixe os adultos carregarem as próprias tardes ruins sem se oferecer para segurar a bolsa.",
+        "l": "— alguém ser seco com você quase nunca é sobre você\n— você participa da relação, não é o ar-condicionado dela\n— resgatar as pessoas dos próprios sentimentos tira delas a chance de crescer\n— paz é deixar as pessoas ficarem mal sem se juntar a elas"
+      },
+      "ro": {
+        "t": "tratează-le starea ca pe vremea lor",
+        "c": "când cineva intră rece sau tăcut, primul tău reflex e să treci prin tot ce ai fi putut spune. încerci să-l încălzești ca să poți respira din nou. climatul lui emoțional nu e o critică la adresa ta. lasă adulții să-și ducă singuri după-amiezele proaste, fără să te oferi să le ții geanta.",
+        "l": "— când cineva e tăios cu tine, aproape niciodată nu e despre tine\n— ești parte din relație, nu aerul ei condiționat\n— să salvezi oamenii de propriile emoții le ia șansa de a crește\n— pacea înseamnă să-i lași să fie posomorâți fără să li te alături"
+      },
+      "el": {
+        "t": "δες τη διάθεσή τους σαν τον δικό τους καιρό",
+        "c": "όταν κάποιος μπαίνει ψυχρός ή σιωπηλός, το πρώτο σου αντανακλαστικό είναι να ψάξεις τι μπορεί να είπες. προσπαθείς να τον ζεστάνεις για να ξαναπάρεις ανάσα. το κλίμα του δεν είναι κριτική για σένα. άσε τους ενήλικες να κουβαλούν μόνοι τα κακά τους απογεύματα.",
+        "l": "— όταν κάποιος σου μιλάει απότομα, σχεδόν ποτέ δεν φταις εσύ\n— είσαι μέρος της σχέσης, όχι ο κλιματισμός της\n— αν σώζεις τους άλλους από τα συναισθήματά τους, δεν τους αφήνεις να μεγαλώσουν\n— γαλήνη είναι να αφήνεις τους άλλους να είναι χάλια χωρίς να τους ακολουθείς"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          488,
+          800,
+          830
+        ]
+      ],
+      "obstacles": [
+        [
+          504,
+          174,
+          450,
+          258
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 538.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 760,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 688.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 760,
+          "approche": -0.058,
+          "min": 0.8,
+          "apres": "c",
+          "ecart": 66
+        }
+      ],
+      "image": "images/source/7705210917918641421/4.jpg",
+      "en": {
+        "t": "match their investment instead of\ncompensating for it",
+        "c": "if they send three words, stop writing back with three thoughtful paragraphs. if they never initiate, stop inventing urgent reasons to bridge the distance. you mistake over-functioning for loyalty, but all it does is hide the real shape of the bond. pull back your hands and look at what stays standing.",
+        "l": "— real connection does not require you to push from both sides\n— when you stop over-giving, you finally see what is actually there\n— holding on tighter will never convince someone to reach out\n— distance often tells you the truth faster than words ever could"
+      },
+      "hu": {
+        "t": "kövesd a befektetésüket ahelyett,\nhogy pótolnád",
+        "c": "ha három szót küldenek, ne válaszolj három átgondolt bekezdéssel. ha soha nem kezdeményeznek, ne találj ki sürgős okokat, hogy áthidald a távolságot. a túlteljesítést hűségnek hiszed, de csak elrejti a kapcsolat valódi formáját. húzd vissza a kezed, és nézd meg, mi marad állva.",
+        "l": "— az igazi kapcsolathoz nem kell mindkét oldalról neked tolnod\n— amikor abbahagyod a túladakozást, végre látod, mi van valójában\n— ha szorosabban kapaszkodsz, attól senki nem fog jobban nyitni feléd\n— a távolság gyakran gyorsabban elmondja az igazat, mint a szavak"
+      },
+      "sr": {
+        "t": "prati njihovo ulaganje umesto\nda ga nadoknađuješ",
+        "c": "ako pošalju tri reči, prestani da odgovaraš sa tri promišljena pasusa. ako nikad ne započnu razgovor, prestani da izmišljaš hitne razloge da premostiš daljinu. preterani trud mešaš sa odanošću, ali on samo krije pravi oblik veze. povuci ruke i pogledaj šta ostaje da stoji.",
+        "l": "— prava povezanost ne traži da guraš sa obe strane\n— kad prestaneš da daješ previše, konačno vidiš šta zaista postoji\n— jače držanje nikoga neće ubediti da ti priđe\n— daljina ti često kaže istinu brže nego što bi reči ikad mogle"
+      },
+      "it": {
+        "t": "rispecchia il loro impegno invece\ndi compensarlo",
+        "c": "se ti mandano tre parole, smetti di rispondere con tre paragrafi ponderati. se non prendono mai l'iniziativa, smetti di inventare motivi urgenti per colmare la distanza. scambi il fare troppo per lealtà, ma serve solo a nascondere la vera forma del legame. ritira le mani e guarda cosa resta in piedi.",
+        "l": "— una vera connessione non ti chiede di spingere da entrambi i lati\n— quando smetti di dare troppo, vedi finalmente cosa c'è davvero\n— stringere più forte non convincerà mai qualcuno a cercarti\n— la distanza spesso ti dice la verità più in fretta delle parole"
+      },
+      "pt-BR": {
+        "t": "acompanhe o investimento deles em vez\nde compensar por ele",
+        "c": "se mandam três palavras, pare de responder com três parágrafos cuidadosos. se nunca tomam a iniciativa, pare de inventar motivos urgentes para encurtar a distância. você confunde fazer demais com lealdade, mas isso só esconde a forma real do vínculo. recolha as mãos e veja o que continua de pé.",
+        "l": "— conexão de verdade não exige que você empurre dos dois lados\n— quando você para de dar demais, enfim vê o que realmente existe\n— segurar mais forte nunca vai convencer alguém a te procurar\n— a distância muitas vezes te conta a verdade mais rápido que as palavras"
+      },
+      "ro": {
+        "t": "potrivește-te cu implicarea lor în loc\nsă o compensezi",
+        "c": "dacă îți trimit trei cuvinte, nu mai răspunde cu trei paragrafe atent gândite. dacă nu inițiază niciodată, nu mai inventa motive urgente ca să acoperi distanța. confunzi efortul în exces cu loialitatea, dar tot ce face e să ascundă forma reală a legăturii. retrage-ți mâinile și vezi ce rămâne în picioare.",
+        "l": "— o conexiune reală nu-ți cere să împingi din ambele părți\n— când nu mai dai prea mult, vezi în sfârșit ce există cu adevărat\n— să te agăți mai tare nu va convinge pe nimeni să te caute\n— distanța îți spune adesea adevărul mai repede decât cuvintele"
+      },
+      "el": {
+        "t": "ακολούθησε την επένδυσή τους αντί\nνα την αναπληρώνεις",
+        "c": "αν στέλνουν τρεις λέξεις, σταμάτα να απαντάς με τρεις προσεγμένες παραγράφους. αν δεν παίρνουν ποτέ την πρωτοβουλία, σταμάτα να εφευρίσκεις επείγοντες λόγους για να γεφυρώσεις την απόσταση. μπερδεύεις την υπερπροσπάθεια με την αφοσίωση, αλλά το μόνο που κάνει είναι να κρύβει το πραγματικό σχήμα του δεσμού. τράβηξε πίσω τα χέρια σου και δες τι μένει όρθιο.",
+        "l": "— η αληθινή σύνδεση δεν σου ζητά να σπρώχνεις κι από τις δύο πλευρές\n— όταν σταματάς να δίνεις υπερβολικά, βλέπεις επιτέλους τι υπάρχει\n— αν κρατηθείς πιο σφιχτά, κανείς δεν θα πειστεί να σε αναζητήσει\n— η απόσταση συχνά σου λέει την αλήθεια πιο γρήγορα από τις λέξεις"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          180,
+          960,
+          756
+        ]
+      ],
+      "obstacles": [
+        [
+          216,
+          950,
+          414,
+          334
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 233.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 772,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 316.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 772,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 66
+        }
+      ],
+      "image": "images/source/7705210917918641421/5.jpg",
+      "en": {
+        "t": "let people misunderstand you in peace",
+        "c": "someone assigned you bad motives and you spent three hours drafting a defense they will never read fairly. the urge to correct a false narrative keeps you tethered to people who already made up their minds. their version of you exists only in their head, where you have no business moving furniture.",
+        "l": "— their perception of you is a mirror of their wounds, not your character\n— you forfeit your peace the minute you beg to be seen clearly\n— dignity is walking away without giving a closing argument\n— not every rumor or cold glance deserves an audience"
+      },
+      "hu": {
+        "t": "hagyd, hogy félreértsenek, békében",
+        "c": "valaki rossz szándékot tulajdonított neked, te pedig három órán át írtál egy védőbeszédet, amit soha nem fog igazságosan elolvasni. a késztetés, hogy kijavíts egy hamis történetet, olyanokhoz köt, akik már döntöttek. a rólad alkotott képük csak a fejükben létezik, ahol semmi dolgod bútort tologatni.",
+        "l": "— ahogy látnak, az a sebeik tükre, nem a jellemedé\n— abban a percben feladod a békédet, amikor könyörögsz, hogy lássanak\n— a méltóság az, hogy záróbeszéd nélkül sétálsz el\n— nem minden pletyka vagy hideg pillantás érdemel közönséget"
+      },
+      "sr": {
+        "t": "pusti ljude da te pogrešno shvate, u miru",
+        "c": "neko ti je pripisao loše namere, a ti si tri sata pisala odbranu koju nikad neće pošteno pročitati. poriv da ispraviš lažnu priču drži te vezanom za ljude koji su već odlučili. njihova verzija tebe postoji samo u njihovoj glavi, gde nemaš šta da pomeraš nameštaj.",
+        "l": "— njihova slika o tebi je ogledalo njihovih rana, ne tvog karaktera\n— gubiš mir onog trenutka kad moliš da te jasno vide\n— dostojanstvo je otići bez završne reči\n— ne zaslužuje svaka glasina ili hladan pogled publiku"
+      },
+      "it": {
+        "t": "lascia che ti fraintendano, in pace",
+        "c": "qualcuno ti ha attribuito cattive intenzioni e tu hai passato tre ore a scrivere una difesa che non leggerà mai con onestà. il bisogno di correggere una versione falsa ti tiene legata a persone che hanno già deciso. la loro versione di te esiste solo nella loro testa, dove non hai motivo di spostare i mobili.",
+        "l": "— come ti vedono è lo specchio delle loro ferite, non del tuo carattere\n— perdi la tua pace quando implori di essere vista chiaramente\n— la dignità è andarsene senza un'arringa finale\n— non ogni voce o sguardo freddo merita un pubblico"
+      },
+      "pt-BR": {
+        "t": "deixe que te entendam mal, em paz",
+        "c": "alguém te atribuiu más intenções e você passou três horas escrevendo uma defesa que a pessoa nunca vai ler com justiça. a vontade de corrigir uma narrativa falsa te prende a quem já decidiu. a versão delas sobre você existe só na cabeça delas, onde você não tem que mudar os móveis de lugar.",
+        "l": "— o jeito como te veem é espelho das feridas delas, não do seu caráter\n— você perde a paz no minuto em que implora para ser vista com clareza\n— dignidade é ir embora sem um discurso final\n— nem todo boato ou olhar frio merece plateia"
+      },
+      "ro": {
+        "t": "lasă oamenii să te înțeleagă greșit, în pace",
+        "c": "cineva ți-a atribuit intenții rele, iar tu ai petrecut trei ore scriind o apărare pe care n-o va citi niciodată cinstit. nevoia de a corecta o poveste falsă te ține legată de oameni care s-au hotărât deja. versiunea lor despre tine există doar în capul lor, unde n-ai ce căuta să muți mobila.",
+        "l": "— felul în care te văd e oglinda rănilor lor, nu a caracterului tău\n— îți pierzi liniștea în clipa în care implori să fii văzută clar\n— demnitatea înseamnă să pleci fără o pledoarie finală\n— nu orice zvon sau privire rece merită public"
+      },
+      "el": {
+        "t": "άφησέ τους να σε παρεξηγούν, ήρεμα",
+        "c": "κάποιος σου απέδωσε κακές προθέσεις και πέρασες τρεις ώρες γράφοντας μια υπεράσπιση που δεν θα διαβάσει ποτέ δίκαια. η ανάγκη να διορθώσεις μια ψεύτικη ιστορία σε κρατά δεμένη με ανθρώπους που έχουν ήδη αποφασίσει. η εκδοχή τους για σένα υπάρχει μόνο στο κεφάλι τους, όπου δεν έχεις δουλειά να μετακινείς έπιπλα.",
+        "l": "— η εικόνα τους για σένα καθρεφτίζει τις πληγές τους, όχι τον χαρακτήρα σου\n— χάνεις τη γαλήνη σου μόλις ικετεύσεις να σε δουν καθαρά\n— αξιοπρέπεια είναι να φεύγεις χωρίς τελική αγόρευση\n— δεν αξίζει κάθε φήμη ή ψυχρό βλέμμα κοινό"
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/vermeer-cruche.jpg",
+        "a": [
+          150,
+          718,
+          390,
+          438
+        ],
+        "cadrage": [
+          0.5,
+          0.35
+        ]
+      },
+      "efface": [
+        [
+          20,
+          135,
+          950,
+          545
+        ],
+        [
+          45,
+          700,
+          565,
+          470
+        ]
+      ],
+      "obstacles": [
+        [
+          648,
+          852,
+          348,
+          402
+        ],
+        [
+          150,
+          718,
+          390,
+          438
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 185.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 820,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 270.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 820,
+          "approche": -0.058,
+          "min": 0.8,
+          "apres": "c",
+          "ecart": 68
+        }
+      ],
+      "image": "images/source/7705210917918641421/6.jpg",
+      "en": {
+        "t": "give your mind somewhere else to go",
+        "c": "analyzing what they meant by that sentence will not give you the closure you want. it just exhausts you. i started opening the Artura app whenever i catch myself obsessing over someone else's behavior, and learning one painting at a time stops me from running in circles.",
+        "l": "— learn the story behind one painting instead of rereading the chat\n— become an expert in something that is only yours"
+      },
+      "hu": {
+        "t": "adj a gondolataidnak egy másik helyet",
+        "c": "ha azt elemzed, mit akart mondani azzal a mondattal, nem kapod meg a lezárást, amire vágysz. csak kimerít. elkezdtem megnyitni az Artura appot, valahányszor azon kapom magam, hogy valaki más viselkedésén rágódom, és ha egyszerre egy festményt tanulok meg, nem pörgök körbe-körbe.",
+        "l": "— tanuld meg egy festmény történetét, ahelyett hogy újraolvasod a chatet\n— légy szakértő valamiben, ami csak a tiéd"
+      },
+      "sr": {
+        "t": "daj svom umu drugo mesto da ode",
+        "c": "analiziranje onoga što je mislio tom rečenicom neće ti dati zatvaranje koje želiš. samo te iscrpljuje. počela sam da otvaram aplikaciju Artura kad god uhvatim sebe kako opsesivno mislim o tuđem ponašanju, i kad učim jednu po jednu sliku, prestajem da se vrtim u krug.",
+        "l": "— nauči priču iza jedne slike umesto da ponovo čitaš poruke\n— postani stručnjakinja za nešto što je samo tvoje"
+      },
+      "it": {
+        "t": "dai alla mente un altro posto dove andare",
+        "c": "analizzare cosa intendeva con quella frase non ti darà la chiusura che vuoi. ti sfinisce e basta. ho iniziato ad aprire l'app Artura ogni volta che mi sorprendo a rimuginare sul comportamento di qualcun altro, e imparare un dipinto alla volta mi impedisce di girare in tondo.",
+        "l": "— impara la storia di un dipinto invece di rileggere la chat\n— diventa esperta di qualcosa che è solo tuo"
+      },
+      "pt-BR": {
+        "t": "dê à sua mente outro lugar para ir",
+        "c": "analisar o que ele quis dizer com aquela frase não vai te dar o encerramento que você quer. só te esgota. comecei a abrir o app Artura sempre que me pego obcecada pelo comportamento de outra pessoa, e aprender uma pintura de cada vez me impede de ficar andando em círculos.",
+        "l": "— aprenda a história de uma pintura em vez de reler a conversa\n— vire especialista em algo que é só seu"
+      },
+      "ro": {
+        "t": "dă-i minții tale alt loc unde să meargă",
+        "c": "să analizezi ce a vrut să spună cu propoziția aia nu-ți va da încheierea pe care o vrei. doar te epuizează. am început să deschid aplicația Artura ori de câte ori mă prind că mă frământ din cauza comportamentului altcuiva, iar să învăț câte un tablou pe rând mă oprește din a mă învârti în cerc.",
+        "l": "— învață povestea unui tablou în loc să recitești conversația\n— devino expertă în ceva ce e doar al tău"
+      },
+      "el": {
+        "t": "δώσε στο μυαλό σου κάπου αλλού να πάει",
+        "c": "το να αναλύεις τι εννοούσε με εκείνη τη φράση δεν θα σου δώσει την κάθαρση που θέλεις. απλώς σε εξαντλεί. άρχισα να ανοίγω την εφαρμογή Artura κάθε φορά που πιάνω τον εαυτό μου να έχει εμμονή με τη συμπεριφορά κάποιου άλλου, και το να μαθαίνω έναν πίνακα τη φορά με σταματά από το να κάνω κύκλους.",
+        "l": "— μάθε την ιστορία ενός πίνακα αντί να ξαναδιαβάζεις τη συνομιλία\n— γίνε ειδική σε κάτι που είναι μόνο δικό σου"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          458,
+          780,
+          612
+        ]
+      ],
+      "obstacles": [
+        [
+          215,
+          160,
+          280,
+          270
+        ],
+        [
+          570,
+          1086,
+          432,
+          270
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 508.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 720,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 592.3
+        }
+      ],
+      "image": "images/source/7705210917918641421/7.jpg",
+      "en": {
+        "t": "quiet reminders for letting go",
+        "l": "— stepping back does not make you cold, it makes you whole\n— you cannot keep someone by giving away pieces of yourself\n— closure is rarely a conversation, it is an internal decision\n— detaching is not revenge, it is returning your focus home\n— the energy you spend guessing could be spent living\n— you are allowed to quietly choose yourself first"
+      },
+      "hu": {
+        "t": "csendes emlékeztetők az elengedéshez",
+        "l": "— ha hátralépsz, attól nem leszel hideg, hanem egész\n— senkit nem tarthatsz meg úgy, hogy darabokat adsz magadból\n— a lezárás ritkán beszélgetés, inkább belső döntés\n— az elengedés nem bosszú, hanem a figyelmed hazatérése\n— amit találgatásra költesz, azt élésre is költhetnéd\n— szabad csendben először magadat választanod"
+      },
+      "sr": {
+        "t": "tihi podsetnici za puštanje",
+        "l": "— kad se povučeš, ne postaješ hladna, nego cela\n— ne možeš zadržati nekoga tako što daješ delove sebe\n— zatvaranje je retko razgovor, to je unutrašnja odluka\n— odvajanje nije osveta, to je vraćanje pažnje kući\n— energiju koju trošiš na nagađanje mogla bi da trošiš na život\n— smeš tiho da izabereš sebe na prvom mestu"
+      },
+      "it": {
+        "t": "promemoria silenziosi per lasciar andare",
+        "l": "— fare un passo indietro non ti rende fredda, ti rende intera\n— non puoi tenerti qualcuno regalando pezzi di te\n— la chiusura è raramente una conversazione, è una decisione interiore\n— staccarsi non è vendetta, è riportare l'attenzione a casa\n— l'energia che spendi a indovinare potresti spenderla a vivere\n— puoi scegliere te stessa per prima, in silenzio"
+      },
+      "pt-BR": {
+        "t": "lembretes silenciosos para deixar ir",
+        "l": "— dar um passo atrás não te deixa fria, te deixa inteira\n— você não segura ninguém dando pedaços de si\n— encerramento raramente é uma conversa, é uma decisão interna\n— desapegar não é vingança, é trazer seu foco de volta para casa\n— a energia gasta adivinhando poderia ser gasta vivendo\n— você pode escolher a si mesma primeiro, em silêncio"
+      },
+      "ro": {
+        "t": "reamintiri liniștite pentru a lăsa să plece",
+        "l": "— să faci un pas înapoi nu te face rece, te face întreagă\n— nu poți păstra pe cineva dându-i bucăți din tine\n— încheierea e rar o conversație, e o decizie interioară\n— detașarea nu e răzbunare, e să-ți aduci atenția acasă\n— energia pe care o pierzi ghicind ai putea s-o trăiești\n— ai voie să te alegi în liniște pe tine prima"
+      },
+      "el": {
+        "t": "ήσυχες υπενθυμίσεις για να αφήνεις",
+        "l": "— ένα βήμα πίσω δεν σε κάνει ψυχρή, σε κάνει ολόκληρη\n— δεν κρατάς κάποιον δίνοντας κομμάτια του εαυτού σου\n— η κάθαρση σπάνια είναι κουβέντα, είναι εσωτερική απόφαση\n— η αποστασιοποίηση δεν είναι εκδίκηση, είναι επιστροφή της προσοχής σου\n— την ενέργεια που ξοδεύεις μαντεύοντας θα μπορούσες να τη ζεις\n— επιτρέπεται να διαλέξεις ήσυχα πρώτα τον εαυτό σου"
+      }
+    }
+  ]
+}

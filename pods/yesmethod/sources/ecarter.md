@@ -125,7 +125,7 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 
 ## Paliers 5 k et 3 k (1014, 1016) : revue du 09/12
 
-La boîte n'affiche que 15 posts (tous ci-dessus, à écarter). La liste complète vient de `npm run veille -- --posts 400 --jours 3000 --top 400` (0,68 $ le 09/12, `donnees/veille/2026-12-09.json`, 140 diaporamas à 3 k ou plus hors de ce tableau). Le CDN de TikTok est bloqué par le réseau de la session : relever les slides avec `--urls … --images-apify` (Apify les garde dans son stockage).
+La boîte n'affiche que 15 posts (tous ci-dessus, à écarter). La liste complète vient de `npm run veille -- --posts 400 --jours 3000 --top 400` (0,68 $ le 09/12, `donnees/veille/2026-12-09.json`, 140 diaporamas à 3 k ou plus hors de ce tableau). Le CDN de TikTok est fermé au réseau des podz : `npm run veille -- --urls …` fait passer les slides par Apify (depuis #2881).
 
 Refaits le 09/12 : 7623701564095515926 (ym-009), 7625580173139643670 (ym-010), 7634236687261961494 (ym-011, étiquette Tesco retirée), 7565059891962858755 (ym-012), 7572301857482329347 (ym-013).
 

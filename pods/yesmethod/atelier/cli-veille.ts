@@ -1,7 +1,7 @@
 // Usage :
 //   node atelier/cli-veille.ts [--comptes a,b] [--posts 60] [--jours 400] [--top 20]
 //   node atelier/cli-veille.ts --decouvrir "skills in your 20s" "#lifemaxxing" [--posts 30] [--top 10]
-//   node atelier/cli-veille.ts --urls <lien1>,<lien2> [--jours 2000] [--images-apify]  (seulement ces posts : ses posts prouvés plus anciens, au prix de quelques items)
+//   node atelier/cli-veille.ts --urls <lien1>,<lien2> [--jours 2000]  (seulement ces posts : ses posts prouvés plus anciens, au prix de quelques items)
 //   (+ --hors-budget, seulement avec l'accord de l'humain)
 //
 // CE QUI FAIT DES VUES AUJOURD'HUI, relevé en direct sur TikTok (Apify,
@@ -79,9 +79,7 @@ type Run = { id: string; status: string; defaultDatasetId: string; usageTotalUsd
 let run = (
   await appel<{ data: Run }>(`${API}/acts/clockworks~tiktok-scraper/runs`, {
     ...entree,
-    // --images-apify (09/12) : Apify garde les slides dans son stockage (api.apify.com) quand le
-    // réseau de la session bloque le CDN de TikTok (tiktokcdn.com : 403 du proxy).
-    shouldDownloadSlideshowImages: args.includes("--images-apify"),
+    shouldDownloadSlideshowImages: true, // les slides passent par Apify (api.apify.com) : le CDN de TikTok est fermé au réseau des podz (09/12)
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
     proxyCountryCode: "None",

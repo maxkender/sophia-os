@@ -6,8 +6,10 @@ import {
   eloDrainEstVerrouille,
   kickRattrapageElo,
   lireEloDernierRunReglage,
+  listerComptesRattrapageElo,
   rattrapageElo,
   rattrapageEloDrainLot,
+  repriseDrainElo,
   type EloDernierRun,
 } from "../_shared/rattrapage_elo.ts";
 import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
@@ -16,13 +18,13 @@ import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared
  * Rattrapage ELO (admin / cron minuit / cron minute) — fenêtre Paris (défaut 4 jours) :
  *   1) stats TikTok des passages publiés (publie_url)
  *   2) ELO langue en deltas ↑/↓ (vues seules), idempotent
- *   3) snapshot vues_globales_jour (fin de drain + tous les 10 comptes)
+ *   3) fin de file (lot vide après le dernier compte) : snapshot vues_globales_jour
  *   4) fin de file : requalification du classement des comptes (INACTIF → STAR),
  *      sur les vues qui viennent d'être relevées
  *
  * Contourne PAUSE_ELO_RUNTIME.
  *
- *   {} | { drain: true }     → 1 compte / invoke ; reprend elo_dernier_run si !done
+ *   {} | { drain: true }     → 4 comptes en parallèle / invoke ; reprend elo_dernier_run si !done
  *                              (cron `rattrapage-elo-drain` * * * * * = filet)
  *   { drain: true, offset }  → force le curseur (kick auto-chaîne)
  *   { restart: true }        → repart de offset 0 (minuit)
@@ -95,12 +97,43 @@ Deno.serve(async (request) => {
         });
       }
 
-      const offset =
+      const demande =
         typeof body?.offset === "number"
           ? Math.max(0, Math.floor(body.offset))
           : restart
             ? 0
             : Math.max(0, Math.floor(prev?.offset ?? 0));
+      // Worker mort deux fois sur ce compte → on le saute (voir repriseDrainElo).
+      const reprise = repriseDrainElo(prev, demande, restart);
+      const offset = reprise.offset;
+      const sautes = restart ? [] : [...(prev?.sautes ?? [])];
+      if (reprise.saute != null) {
+        const tous = await listerComptesRattrapageElo(supabase).catch(() => []);
+        if (tous.length > 0 && reprise.saute >= tous.length) {
+          // La fin de file (snapshot + classement, lot vide) a été coupée deux
+          // fois : on clôt le drain sans elle plutôt que de boucler.
+          await ecrireEloDernierRun(supabase, {
+            ...(prev ?? {}),
+            at: new Date().toISOString(),
+            busy: false,
+            done: true,
+            essais: undefined,
+            detail: `drain clos sans snapshot ni classement (fin de file coupée ${reprise.coupures} fois)`,
+          });
+          return json({ ok: true, drain: true, done: true, finCoupee: true });
+        }
+        const handle = tous[reprise.saute]?.handle_tiktok ?? null;
+        sautes.push({
+          offset: reprise.saute,
+          handle,
+          at: new Date().toISOString(),
+          coupures: reprise.coupures,
+        });
+        console.error(
+          `[rattrapage-elo] compte sauté — offset=${reprise.saute} @${handle ?? "?"} ` +
+            `après ${reprise.coupures} coupure(s)`,
+        );
+      }
       const drainGen = Math.max(0, Math.floor(Number(body?.drainGen) || 0));
       const jours = joursBody ?? (typeof prev?.jours === "number" ? prev.jours : 4);
       const source = String(body?.source ?? prev?.source ?? "cron");
@@ -113,11 +146,13 @@ Deno.serve(async (request) => {
         drain: true,
         drainGen,
         offset,
+        essais: reprise.essais,
+        sautes,
         done: false,
         jours,
         source,
         kick: Boolean(prev?.kick),
-        detail: `busy offset=${offset}`,
+        detail: `busy offset=${offset}` + (reprise.essais > 1 ? ` (essai ${reprise.essais})` : ""),
       };
       await ecrireEloDernierRun(supabase, heartbeat);
 
@@ -141,7 +176,8 @@ Deno.serve(async (request) => {
         throw error;
       }
 
-      const done = lot.restants === 0;
+      // Fini quand le lot vide de fin de file (snapshot + classement) est passé.
+      const done = lot.traites === 0 && lot.restants === 0;
       await ecrireEloDernierRun(supabase, {
         at: new Date().toISOString(),
         busy: false,
@@ -154,6 +190,7 @@ Deno.serve(async (request) => {
         done,
         comptesLot: lot.comptes,
         erreurs: lot.erreurs,
+        sautes,
         snapshot: lot.snapshot ?? null,
         classement: lot.classement
           ? {
@@ -166,13 +203,15 @@ Deno.serve(async (request) => {
         jours,
         source,
         kick: Boolean(prev?.kick),
-        detail: done
-          ? "drain terminé"
-          : `ok · next=${lot.nextOffset}/${lot.total}`,
+        detail: (done ? "drain terminé" : `ok · next=${lot.nextOffset}/${lot.total}`) +
+          (sautes.length
+            ? ` · ${sautes.length} compte(s) sauté(s) : ` +
+              sautes.map((s) => `@${s.handle ?? `#${s.offset}`}`).join(", ")
+            : ""),
       });
 
       // Auto-chaîne rapide (filet = cron minute si waitUntil meurt).
-      if (lot.restants > 0 && drainGen < DRAIN_MAX_CHAIN_ELO) {
+      if (!done && drainGen < DRAIN_MAX_CHAIN_ELO) {
         kickRattrapageElo(request, {
           drain: true,
           drainGen: drainGen + 1,
@@ -196,7 +235,7 @@ Deno.serve(async (request) => {
         erreurs: lot.erreurs,
         snapshot: lot.snapshot,
         classement: lot.classement,
-        kick: lot.restants > 0 && drainGen < DRAIN_MAX_CHAIN_ELO,
+        kick: !done && drainGen < DRAIN_MAX_CHAIN_ELO,
         done,
       });
     }

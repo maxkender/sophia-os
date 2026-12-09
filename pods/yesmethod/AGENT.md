@@ -43,7 +43,7 @@ Lance `npm install` une fois par session. `livrer`, `etat`, `boite` et `photos` 
 | Commande | Effet |
 | --- | --- |
 | `npm run veille` | Relève ses posts en direct (Apify), en fait des planches et garde leurs slides en taille réelle. Budget : 1 $ par semaine glissante. |
-| `npm run veille -- --urls <liens> --jours 3000 --images-apify` | Ses posts précis, slides gardées par Apify (quand le réseau de la session bloque le CDN de TikTok, 09/12). |
+| `npm run veille -- --urls <liens> --jours 3000` | Ses posts précis (paliers 5 k et 3 k : la boîte n'en montre que 15) ; les slides passent par Apify (le CDN de TikTok est fermé, 09/12). |
 | `npm run source -- <id>` | Copie ses slides d'un post dans `images/source/<id>/<n>.jpg`. |
 | `npm run zones -- <slide>` / `-- <ym-NNN> <n>` | Repère ses pastilles ; ou trace les zones du post sur sa slide rendue. |
 | `npm run photos -- "pasta"` / `-- --garder <id> <nom>` | Cherche dans la banque de l'OS (planche à regarder), puis garde la photo choisie dans `images/banque/`. |

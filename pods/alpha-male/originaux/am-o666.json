@@ -1,0 +1,54 @@
+{
+ "source_id": "am-o666",
+ "type_bleo": "full_test",
+ "titre": "6 things you should stop apologizing for #men #confidence #selfrespect #boundaries #mindset",
+ "musique_titre": "Chasing Cities",
+ "musique_url": "https://www.tiktok.com/music/chasing-cities-7372670225664051216",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (4 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7609286012627373334, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "bd785fcb",
+   "texte_overlay": "6 things you should stop apologizing for",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "294f5e7a",
+   "texte_overlay": "1. Saying no\n\nNo is a full sentence.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "000f02fb",
+   "texte_overlay": "2. Leaving early\n\nYour energy is not a public resource.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "73b492ce",
+   "texte_overlay": "3. Your ambition\n\nWanting more is not arrogance.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "03053015",
+   "texte_overlay": "4. Taking time alone\n\nThat's where you recharge.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "03fa3c6d",
+   "texte_overlay": "5. Outgrowing people\n\nGrowth means some seats become empty.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/6.jpg"
+  },
+  {
+   "position": 7,
+   "media_id": "5109dbca",
+   "texte_overlay": "6. Knowing more than the room\n\nRead, learn, keep going.",
+   "texte_sophia": "6. Knowing more than the room\n\nUse a micro-learning app like the Sophia app. Never apologize for being the interesting one.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609286012627373334/7.jpg"
+  }
+ ]
+}

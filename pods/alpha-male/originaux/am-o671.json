@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o671",
+ "type_bleo": "full_test",
+ "titre": "Handshake rules nobody teaches you #men #handshake #manners #confidence #respect",
+ "musique_titre": "i dont like sand",
+ "musique_url": "https://www.tiktok.com/music/i-dont-like-sand-7504007316666993430",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (9 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7609374921117928711, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "69323689",
+   "texte_overlay": "Handshake rules nobody teaches you",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "1ea7b9e6",
+   "texte_overlay": "1. Stand up\n\nNever shake hands sitting down.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "5761561d",
+   "texte_overlay": "2. Web to web\n\nSlide in until the skin between thumb and finger meets.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "11a2f5ce",
+   "texte_overlay": "3. Two to three pumps\n\nThen let go.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "37fa27bf",
+   "texte_overlay": "4. Say his name back\n\nYou'll remember it, and he'll notice.",
+   "texte_sophia": "4. Say his name back\n\nRepetition is how memory works. It's why five minutes a day on the Sophia app sticks.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "0c577e0c",
+   "texte_overlay": "5. Eye contact the whole time\n\nLooking away kills the whole thing.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7609374921117928711/6.jpg"
+  }
+ ]
+}

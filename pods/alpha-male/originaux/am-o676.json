@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o676",
+ "type_bleo": "full_test",
+ "titre": "Signs a man can be trusted with anything #men #trust #character #integrity #respect",
+ "musique_titre": "horizons",
+ "musique_url": "https://www.tiktok.com/music/horizons-7321516309459765250",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (14 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7689536649998486792, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "b9399aeb",
+   "texte_overlay": "Signs a man can be trusted with anything",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "3632b6e5",
+   "texte_overlay": "1. He keeps other people's secrets\n\nIf he tells you theirs, he'll tell them yours.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "2cabf9e1",
+   "texte_overlay": "2. He's the same man in every room",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "0a13d37a",
+   "texte_overlay": "3. He pays back fast\n\nMoney, favors, time.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "006ba14f",
+   "texte_overlay": "4. He admits when he's wrong\n\nNo ego, no excuses.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "001cd438",
+   "texte_overlay": "5. He keeps learning\n\nA man who keeps growing keeps his word longer.",
+   "texte_sophia": "5. He keeps learning\n\nHe learns something new every day, on the Sophia app. Growing men keep their word.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7689536649998486792/6.jpg"
+  }
+ ]
+}

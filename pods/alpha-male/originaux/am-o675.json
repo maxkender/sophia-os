@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o675",
+ "type_bleo": "full_test",
+ "titre": "Questions that show you who someone really is #men #psychology #people #judgement #wisdom",
+ "musique_titre": "angels",
+ "musique_url": "https://www.tiktok.com/music/angels-7439542776280451089",
+ "inspirations": [],
+ "notes": "cta A. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (13 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7608658933623819542, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "3871d5dc",
+   "texte_overlay": "Questions that show you who someone really is",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "0092d872",
+   "texte_overlay": "1. \"How do you treat waiters?\"\n\nDon't ask. Watch.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "0c12bfe7",
+   "texte_overlay": "2. \"What did you learn from your last mistake?\"\n\nNo answer means no growth.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "90a76f6b",
+   "texte_overlay": "3. \"Who do you admire, and why?\"\n\nPeople become who they look up to.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "2eb14c80",
+   "texte_overlay": "4. \"What are you curious about lately?\"\n\nCurious people are rarely boring.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "00a1615b",
+   "texte_overlay": "5. Ask yourself the same\n\nIf you have nothing to say, start learning.",
+   "texte_sophia": "5. Ask yourself the same\n\nNothing to say? Use a micro-learning app like the Sophia app and fix that.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7608658933623819542/6.jpg"
+  }
+ ]
+}

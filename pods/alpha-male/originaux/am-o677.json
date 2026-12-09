@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o677",
+ "type_bleo": "full_test",
+ "titre": "Situations where a man should step up #men #responsibility #leadership #respect #character",
+ "musique_titre": "Interstellar",
+ "musique_url": "https://www.tiktok.com/music/interstellar-7396002037526710273",
+ "inspirations": [],
+ "notes": "cta C. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (15 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7657344949825899806, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "3e133984",
+   "texte_overlay": "Situations where a man should step up",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "65943882",
+   "texte_overlay": "1. Someone collapses in public\n\nCall for help, then stay with them.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "5d9dfcbd",
+   "texte_overlay": "2. A friend is too drunk to drive\n\nTake the keys. Drive him home.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "10562f66",
+   "texte_overlay": "3. Nobody knows the answer\n\nBe the one who does.",
+   "texte_sophia": "3. Nobody knows the answer\n\nBe the one who does. Learn a little every day on the Sophia app.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "15fc3946",
+   "texte_overlay": "4. The bill comes and someone's short\n\nCover it quietly.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "bfb0f410",
+   "texte_overlay": "5. A kid is lost in a store\n\nGet staff, stay visible, stay calm.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7657344949825899806/6.jpg"
+  }
+ ]
+}

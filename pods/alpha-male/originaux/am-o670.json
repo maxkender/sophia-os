@@ -1,0 +1,48 @@
+{
+ "source_id": "am-o670",
+ "type_bleo": "full_test",
+ "titre": "How to bounce back from a bad day #men #mindset #discipline #reset #resilience",
+ "musique_titre": "even the sky doesn't answer",
+ "musique_url": "https://www.tiktok.com/music/even-the-sky-doesn-t-answer-7395531748757293072",
+ "inspirations": [],
+ "notes": "cta B. CTA : A = conseil « use a micro-learning app like the Sophia app », dernier item ; B = 1re personne, dernier item ; C = un item parmi d'autres au milieu, « on the Sophia app ». BLEO, 09/12. Full test du jour (8 sur 18, la boîte n'a rien à décliner : 0 famille gagnante, jauge 100 % full tests). Accroche jamais faite chez nous : vérifiée sur donnees/label.json et originaux/. reference_url : slides du deck 7601232234632219912, vérifiées en 200. Toute la banque, sans tri de fond (Adrien, 17/11) ; images neuves (aucune partagée avec un autre post du jour) ; slide Sophia sans personne. Angle de placement du label (node ../angle.mjs, 09/12) appliqué à la slide Sophia.",
+ "slides": [
+  {
+   "position": 1,
+   "media_id": "412ae95f",
+   "texte_overlay": "How to bounce back from a bad day",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/1.jpg"
+  },
+  {
+   "position": 2,
+   "media_id": "ff688f06",
+   "texte_overlay": "1. Name it, don't feed it\n\n\"Today was bad.\" Then stop replaying it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/2.jpg"
+  },
+  {
+   "position": 3,
+   "media_id": "32b76676",
+   "texte_overlay": "2. Move your body\n\nA short walk clears your head.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/3.jpg"
+  },
+  {
+   "position": 4,
+   "media_id": "013cf1d1",
+   "texte_overlay": "3. Eat a real meal\n\nHunger makes everything feel worse.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/4.jpg"
+  },
+  {
+   "position": 5,
+   "media_id": "a77c3047",
+   "texte_overlay": "4. Talk to someone you trust\n\nOne honest conversation lightens it.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/5.jpg"
+  },
+  {
+   "position": 6,
+   "media_id": "fd9b215a",
+   "texte_overlay": "5. Learn one thing before bed\n\nEnd the day with a small win.",
+   "texte_sophia": "5. Learn one thing before bed\n\nI open the Sophia app for five minutes. The day ends with a small win.",
+   "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7601232234632219912/6.jpg"
+  }
+ ]
+}

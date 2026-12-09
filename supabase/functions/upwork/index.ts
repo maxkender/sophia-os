@@ -164,7 +164,7 @@ import { generateTextFast } from "../_shared/gemini.ts";
 import { choisirCompte, COMPTE_SECOURS, type CompteDuJour, estCompteDeMax, lireCompte, UPWORK_USER_MAX } from "../_shared/upwork_comptes.ts";
 import { estLimiteUpwork } from "../_shared/garde_fous.ts";
 import { type PlanKill, planKill, texteKill } from "../_shared/kill_upwork.ts";
-import { ciblePlan, jalonPaye, type LignePlan as LignePlanPaie, ORDRE_GROUPES } from "../_shared/plan_paie.ts";
+import { ciblePlan, echeancePassee, jalonPaye, type LignePlan as LignePlanPaie, ORDRE_GROUPES } from "../_shared/plan_paie.ts";
 import { planCompleterOffre, semainesDepuis } from "../_shared/offres.ts";
 
 type Supabase = ReturnType<typeof serviceClient>;
@@ -393,6 +393,12 @@ Deno.serve(async (request) => {
             ...(MOTIFS_MALGRE_STOP.includes(body.malgre_stop) ? { malgreStop: body.malgre_stop as MalgreStop } : {}),
           }),
         );
+      }
+      case "jalon_liberer": {
+        // 09/12 (Max) : libérer UN jalon déjà financé, choisi par son numéro (paiement demandé par le créateur).
+        // Jamais sans « confirmer », jamais un jalon non financé, déjà payé ou dont l'échéance n'est pas passée.
+        if (body.confirmer !== true) return json({ ok: false, error: "confirmer: true requis" }, 400);
+        return json(await jalonLiberer(supabase, par, String(body.contrat_id ?? ""), String(body.jalon_id ?? "")));
       }
       case "message_posteur":
         return json(await messagePosteur(supabase, par, String(body.poster_id ?? ""), String(body.texte ?? ""), body.type));
@@ -6713,4 +6719,26 @@ async function rapportSoir(supabase: Supabase, forcer: boolean) {
   const ok = issue.statut === "envoye";
   if (ok && !forcer) await supabase.from("upwork_lectures").upsert({ cle: `rapport:${paris.jour}`, lu_at: new Date().toISOString() });
   return { ok, texte, ...(ok ? {} : { erreur: "erreur" in issue ? issue.erreur : issue.statut }) };
+}
+
+/** 09/12 (Max) : libère un jalon financé d'un contrat (VIk ou MK), relu chez Upwork avant et après. */
+async function jalonLiberer(supabase: Supabase, par: string | null, contrat: string, jalonId: string) {
+  if (!/^\d+$/.test(contrat) || !/^\d+$/.test(jalonId)) return { ok: false, error: "contrat_id et jalon_id (numéros) requis" };
+  const tenant = await tenantDe(supabase, contrat);
+  if (tenant !== ORG_VIK && tenant !== ORG_MK) return { ok: false, error: "contrat hors VIk Studios et Maximilien Kender : jamais touché" };
+  const lu = await relireJalons(supabase, par, contrat, tenant, "jalon_liberer_relire");
+  if (!lu.jalons) return { ok: false, error: `jalons illisibles : ${lu.erreur}` };
+  const c = ciblePlan({ groupe: "liberer", jalon_id: jalonId }, lu.jalons);
+  if (!c.ok) return { ok: false, etat: c.etat, error: c.raison };
+  const garde = echeancePassee(c.jalon, new Date());
+  if (!garde.ok) return { ok: false, etat: "pas_fini", error: garde.raison };
+  const montant = c.jalon.depot as number;
+  const ap = await ecrire(supabase, {
+    par, action: "jalon_liberer", query: MUTATION_APPROUVER, tenant, contrat, montant,
+    variables: { input: { id: c.jalon.id, paidAmount: centimes(montant), paymentComment: c.jalon.nom || "Weekly posting" } },
+  });
+  if (ap.erreur || !ap.data?.approveMilestone) return { ok: false, error: `approbation : ${ap.erreur ?? "réponse vide"}` };
+  const apres = await relireJalons(supabase, par, contrat, tenant, "jalon_liberer_confirmer");
+  const paye = jalonPaye(apres.jalons, c.jalon.id);
+  return { ok: paye, contrat, jalon: c.jalon.id, nom: c.jalon.nom, montant, ...(paye ? {} : { error: "approuvé, mais pas encore lu « payé » chez Upwork : à vérifier" }) };
 }

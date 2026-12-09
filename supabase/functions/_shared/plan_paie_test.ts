@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 
-import { ciblePlan, jalonPaye, ORDRE_GROUPES } from "./plan_paie.ts";
+import { ciblePlan, echeancePassee, jalonPaye, ORDRE_GROUPES } from "./plan_paie.ts";
 import type { JalonUpwork } from "./paiement.ts";
 
 const j = (id: string, nom: string, etat: string, depot: number | null = 14, paye: number | null = null) =>
@@ -35,4 +35,12 @@ Deno.test("plan : relecture et ordre (libérer avant fermer/killer)", () => {
   assertEquals(jalonPaye([j("1", "W", "Paid", 14, 14)], "1"), true);
   assertEquals(jalonPaye([j("1", "W", "Active")], "1"), false);
   assertEquals(ORDRE_GROUPES.indexOf("grok") < ORDRE_GROUPES.indexOf("kill"), true);
+});
+
+Deno.test("echeancePassee : libéré seulement le lendemain de l'échéance", () => {
+  const j = { id: "1", echeance: "2026-12-09T00:00:00.000Z" };
+  assertEquals(echeancePassee(j, new Date("2026-12-09T20:00:00Z")).ok, false);
+  assertEquals(echeancePassee(j, new Date("2026-12-10T00:30:00Z")).ok, true);
+  assertEquals(echeancePassee({ id: "2", echeance: null }, new Date("2026-12-10T00:00:00Z")).ok, false);
+  assertEquals(echeancePassee({ id: "3", echeance: "pas une date" }, new Date("2026-12-10T00:00:00Z")).ok, false);
 });

@@ -55,7 +55,7 @@
  */
 import { SLACK_V2 } from "../_shared/whatsapp_modeles_v2.ts";
 import { corsHeaders, estSecretCron, json, serviceClient } from "../_shared/supabase.ts";
-import { lienMotDePasse } from "../_shared/lien_mot_de_passe.ts";
+import { LIEN_APERCU, lienMotDePasse } from "../_shared/lien_mot_de_passe.ts";
 import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
 import { dateLocale, type FaitsRelance, modeleRelance } from "../_shared/whatsapp_relances.ts";
 import { heureLocale, heureOk, numeroAutorise, refusRelance } from "../_shared/whatsapp.ts";
@@ -97,9 +97,11 @@ import {
   lireJoinReel,
   raisonSimulation,
   type RappelDu,
+  rappelJ1SansConnexion,
   rappelsDus,
   signatureVendrediDue,
   texteRappel,
+  texteRappelMotDePasse,
   typeWhatsappRappel,
   decisionsAdminPossibles,
   emailAutorise,
@@ -852,24 +854,39 @@ async function rappelsCandidat(
   const raison = raisonSimulation("rappels", reel, { test: c.test, simuler: o.simuler }) ??
     (!c.profile_id && !c.test ? "pas de fiche OS (compte OS simulé) : les étapes ne peuvent pas être faites" : null);
   const lundiTxt = lundiLisible(ctx.lundi);
-  const m = texteRappel(dus, {
-    prenom: c.prenom, lundi: lundiTxt, limite: limiteLisible(ctx.lundi), avantDepart: auj < ctx.lundi,
-    // 26/11 : le @ du compte de l'OS seulement (jamais une proposition de Join).
-    handle: (os?.handle ?? "").replace(/^@/, "") || null,
-    // 03/12 : l'email invité sur Mellow (mellow_posteurs) pour un posteur Mellow.
-    ruulEmail: canalPaieJoin(c.pays) === "mellow" ? os?.mellow_email ?? ctx.ruulEmail : os?.ruul_email ?? ctx.ruulEmail,
-    // 26/11 : l'identifiant de l'OS dans le rappel « se connecter au dashboard ».
-    login: c.email_os ?? null,
-    paie: canalPaieJoin(c.pays),
-  });
-  const detail = { jour: auj, objet: m.objet, etapes: dus.map((d) => d.etape), ...(o.maintenant ? { horloge: maintenant.toISOString() } : {}) };
+  const envoiReel = !raison && (emailAutorise(mode, c.email) || mode.mode === "live");
+  // 09/12 (Max) : J+1, jamais connecté : un lien « Set my password » neuf, créé maintenant (simulation : l'aperçu).
+  // Lien pas créé : le rappel habituel part (il renvoie à l'email de bienvenue et à la checklist).
+  const lienMdp = c.profile_id && rappelJ1SansConnexion(dus)
+    ? envoiReel ? await lienMotDePasseNeuf(db, c.profile_id) : LIEN_APERCU
+    : null;
+  const m = lienMdp
+    ? texteRappelMotDePasse({
+      prenom: c.prenom, lien: lienMdp, login: c.email_os ?? null, lundi: lundiTxt, limite: limiteLisible(ctx.lundi),
+      avantDepart: auj < ctx.lundi, checklist: JOIN_URL(),
+    })
+    : texteRappel(dus, {
+      prenom: c.prenom, lundi: lundiTxt, limite: limiteLisible(ctx.lundi), avantDepart: auj < ctx.lundi,
+      // 26/11 : le @ du compte de l'OS seulement (jamais une proposition de Join).
+      handle: (os?.handle ?? "").replace(/^@/, "") || null,
+      // 03/12 : l'email invité sur Mellow (mellow_posteurs) pour un posteur Mellow.
+      ruulEmail: canalPaieJoin(c.pays) === "mellow" ? os?.mellow_email ?? ctx.ruulEmail : os?.ruul_email ?? ctx.ruulEmail,
+      // 26/11 : l'identifiant de l'OS dans le rappel « se connecter au dashboard ».
+      login: c.email_os ?? null,
+      paie: canalPaieJoin(c.pays),
+    });
+  const detail = {
+    jour: auj, objet: m.objet, etapes: dus.map((d) => d.etape), ...(lienMdp ? { lien_mot_de_passe: "neuf" } : {}),
+    ...(o.maintenant ? { horloge: maintenant.toISOString() } : {}),
+  };
   let statutEmail: "simule" | "envoye" | "bloque";
   if (raison) statutEmail = "simule";
-  else if (!(emailAutorise(mode, c.email) || mode.mode === "live")) statutEmail = "bloque";
+  else if (!envoiReel) statutEmail = "bloque";
   else {
     const lienStop = os?.ruul_jeton ? `${URL_STOP_OS}?stop=${os.ruul_jeton}` : JOIN_URL();
-    const r = await emailDansSaLangue(db, c, { objet: m.objet, corps: m.corps, bouton: { texte: m.bouton, lien: JOIN_URL() }, lienStop, sansPied: !os?.ruul_jeton },
-      [os?.handle, os?.ruul_email ?? ctx.ruulEmail].filter((x): x is string => !!x));
+    const r = await emailDansSaLangue(db, c, {
+      objet: m.objet, corps: m.corps, bouton: { texte: m.bouton, lien: lienMdp ?? JOIN_URL() }, lienStop, sansPied: !os?.ruul_jeton,
+    }, [os?.handle, os?.ruul_email ?? ctx.ruulEmail, ...(lienMdp ? [lienMdp, c.email_os] : [])].filter((x): x is string => !!x));
     statutEmail = (await envoyerEmailSite(c.email, r.objet, r.html, r.texte, lienStop, ["join", "join-rappel", mode.mode])).ok ? "envoye" : "bloque";
     // Noté dans le parcours Ruul de l'OS : sa règle « jamais 2 emails le même jour » le voit.
     if (statutEmail === "envoye" && c.profile_id) {
@@ -885,6 +902,16 @@ async function rappelsCandidat(
   }
   bilan.rappels++;
   await whatsappRappel(db, reel, c, dus, ctx, o, raison);
+}
+
+/** 09/12 : un lien personnel « Set my password » neuf (usage unique, 14 jours), ou null s'il n'a pas pu être créé. */
+async function lienMotDePasseNeuf(db: Db, posterId: string): Promise<string | null> {
+  const { data: jeton, error } = await db.rpc("mot_de_passe_lien_creer", { p_poster: posterId, p_par: "join" });
+  if (error || typeof jeton !== "string" || !jeton) {
+    console.error("join rappel : lien Set my password", error?.message ?? "non créé");
+    return null;
+  }
+  return lienMotDePasse(LIEN_DASHBOARD_OS, jeton);
 }
 
 /** Le WhatsApp d'un jour de rappels : la première étape qui a un modèle (accord WhatsApp obligatoire). */

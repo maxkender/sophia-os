@@ -1,5 +1,6 @@
 import { langueTraduite, proteger, restaurer } from "./traduction_email.ts";
 import { rendreEmailRuul } from "./ruul.ts";
+import { VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 import { assert, assertEquals, assertMatch } from "jsr:@std/assert@1";
 
 import {
@@ -28,7 +29,9 @@ import {
   rappelsDus,
   separerDoublons,
   signatureVendrediDue,
+  rappelJ1SansConnexion,
   texteRappel,
+  texteRappelMotDePasse,
   typeWhatsappRappel,
   decisionsAdminPossibles,
   emailAutorise,
@@ -406,7 +409,16 @@ Deno.test("bienvenue WhatsApp : lien « Set my password » puis welcome_start av
   assertEquals(deux[0].variables, ["Léa", "https://os.example/set-password?t=abc"]);
   assertEquals(deux[1].variables[0], "Léa");
   assertEquals(deux[1].variables[3], "lea.study");
-  assertEquals(deux[1].variables[4], VIDEO_GUIDE_URL);
+  // 09/12 : la vidéo en lien court dans le WhatsApp (erreur 132005 : texte rempli trop long une fois traduit).
+  assertEquals(deux[1].variables[4], VIDEO_GUIDE_COURT);
+  // 09/12 : welcome_start_short dès qu'il est APPROVED, même clé et même motif.
+  const courte = whatsappsBienvenue({ ...base, approuves: new Set(["welcome_start", "welcome_start_short", "account_ready"]) });
+  assertEquals(courte.map((w) => [w.nom, w.cle, w.motif]), [
+    ["account_ready", "join_acces_lien:cand-1", "join_acces"],
+    ["welcome_start_short", "welcome:post-1", "relance:welcome_start"],
+  ]);
+  assertEquals(courte[1].variables, deux[1].variables);
+  assertEquals(whatsappsBienvenue({ ...base, approuves: new Set(["welcome_start_short", "account_ready"]) })[1].nom, "welcome_start_short");
   // Sans @ de l'OS, ou welcome_start pas APPROVED : le lien seulement.
   assertEquals(whatsappsBienvenue({ ...base, handle: null }).map((w) => w.nom), ["account_ready"]);
   assertEquals(whatsappsBienvenue({ ...base, approuves: new Set(["account_ready"]) }).map((w) => w.cle), ["join_acces_lien:cand-1"]);
@@ -792,4 +804,24 @@ Deno.test("mellow : bienvenue et rappel parlent de Mellow (jamais de Ruul) ; Ét
   assertEquals(typeWhatsappRappel(du, "mellow"), null);
   assertEquals(typeWhatsappRappel(du, "ruul"), "ruul_payment_setup");
   assertEquals(typeWhatsappRappel(du), "ruul_payment_setup");
+});
+
+Deno.test("rappel J+1 jamais connecté : un lien « Set my password » neuf, court (09/12)", () => {
+  assert(rappelJ1SansConnexion([{ etape: "tiktok", rang: "j1", cle: "rappel:tiktok:j1" }, { etape: "dashboard", rang: "j1", cle: "rappel:dashboard:j1" }]));
+  assert(!rappelJ1SansConnexion([{ etape: "dashboard", rang: "j3", cle: "rappel:dashboard:j3" }]));
+  assert(!rappelJ1SansConnexion([{ etape: "tiktok", rang: "j1", cle: "rappel:tiktok:j1" }]));
+  const lien = "https://os.example/set-password?t=neuf";
+  const m = texteRappelMotDePasse({
+    prenom: "Léa", lien, login: "lea@vik.example", lundi: "Monday 14 December", limite: "Sunday 13 December", avantDepart: true,
+    checklist: "https://join.example",
+  });
+  assertEquals(m.bouton, "Set my password");
+  for (const x of [lien, "lea@vik.example", LIEN_DASHBOARD_OS, "14 days", "https://join.example", "Sunday 13 December", "Monday 14 December"]) {
+    assert(m.corps.includes(x), x);
+  }
+  assert(m.corps.length < 700, `trop long : ${m.corps.length}`);
+  assert(!/\b(?:bot|robot|AI|automat\w*|artificial)\b/i.test(`${m.objet} ${m.corps}`));
+  const apres = texteRappelMotDePasse({ prenom: "Léa", lien, login: null, lundi: "", limite: "", avantDepart: false, checklist: "https://join.example" });
+  assert(!apres.corps.includes("login"));
+  assert(!apres.corps.includes("start on"));
 });

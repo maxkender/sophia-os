@@ -1,0 +1,720 @@
+{
+ "id": "bm-025",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7699181996311923990",
+  "vues": 130300,
+  "publie_le": "2026-10-21",
+  "accroche": "Recovery Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "recovery tierlist for optimal health",
+  "it": "tierlist del recupero per la salute",
+  "hu": "regeneráció tierlist az egészségért",
+  "sr": "tierlista oporavka za zdravlje",
+  "ro": "tierlist recuperare pentru sănătate",
+  "de": "erholung tierlist für deine gesundheit",
+  "tr": "sağlık için toparlanma tier listesi"
+ },
+ "legendes": {
+  "en": "how do you recover after a hard week? 🧊 #recovery #health #biohacking #fitness #sleep",
+  "it": "come recuperi dopo una settimana dura? 🧊 #recupero #salute #biohacking #fitness #sonno",
+  "hu": "hogyan regenerálódsz egy kemény hét után? 🧊 #regeneráció #egészség #biohacking #fitness #alvás",
+  "sr": "kako se oporavljaš posle teške nedelje? 🧊 #oporavak #zdravlje #biohacking #fitnes #san",
+  "ro": "cum te refaci după o săptămână grea? 🧊 #recuperare #sănătate #biohacking #fitness #somn",
+  "de": "wie erholst du dich nach einer harten woche? 🧊 #erholung #gesundheit #biohacking #fitness #schlaf",
+  "tr": "zor bir haftadan sonra nasıl toparlanıyorsun? 🧊 #toparlanma #sağlık #biohacking #fitness #uyku"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 09/12 (règle du 6/12, ROUTINE 4.4) de son post « Recovery Tierlist For Optimal Health (Science based) » (130,3 k vues, 21/10, 11 slides), jamais refait en remake (seulement en full tests : bmc-005, bmc-012). Pas de type_bleo : le lien du post en source. 11 slides comme lui ; éléments, textes et photos à nous, différents de bmc-005. Couverture tête, croquis recup, jauge CORTISOL. Élément Calyra (slide 9, premier A tier) « Carbs And Protein After Training » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : alcool après l’effort, synthèse protéique musculaire −24 % même avec protéines (Parr et al., PLoS One 2014) ; immersion froide après la musculation, gains de masse et de force réduits sur 12 semaines (Roberts et al., Journal of Physiology 2015) ; étirements et courbatures, effet négligeable (Herbert et al., revue Cochrane 2011) ; sauna régulier et mortalité cardiovasculaire plus basse (Laukkanen et al., JAMA Internal Medicine 2015), peu de preuves pour les courbatures ; massage et récupération active (Dupuy et al., Frontiers in Physiology 2018, méta-analyse : massage le plus efficace sur courbatures et fatigue) ; rouleau de massage, effets petits et courts (Wiewelhove et al. 2019) ; glucides et protéines après l’effort (position de l’ISSN, Kerksick et al. 2017) ; siestes courtes et performance (Lastella et al. 2021, revue) ; joueurs de basket de Stanford, nuits allongées, sprints plus rapides et tirs plus précis (Mah et al., Sleep 2011). Rien de médical, aucun chiffre promis. Écartés : vêtements de compression (aucune photo dans la banque), remplacés par le sauna.",
+ "banque": {},
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/recup.jpg",
+   "en": {
+    "lignes": [
+     "Recovery Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist del Recupero",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Regeneráció Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Oporavka",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Recuperare",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Erholung Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Toparlanma Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-alcool.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Drinks After Training",
+    "paragraphes": [
+     "In one study, drinking after a hard session cut muscle building by about a quarter, even with protein.",
+     "It also breaks up your sleep, the night your muscles repair the most. Celebrate another day."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Alcol Dopo l'Allenamento",
+    "paragraphes": [
+     "In uno studio, bere dopo un allenamento duro ha ridotto la costruzione muscolare di circa un quarto, anche con le proteine.",
+     "Spezza anche il sonno, la notte in cui i muscoli si riparano di più. Festeggia un altro giorno."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Alkohol Edzés Után",
+    "paragraphes": [
+     "Egy kutatásban a kemény edzés utáni ivás kb. negyedével csökkentette az izomépítést, még fehérjével együtt is.",
+     "Ráadásul szétszabdalja az alvást, pont azon az éjszakán, amikor az izmok a legtöbbet regenerálódnak. Ünnepelj máskor."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Alkohol Posle Treninga",
+    "paragraphes": [
+     "U jednoj studiji, pijenje posle teškog treninga smanjilo je izgradnju mišića za oko četvrtinu, čak i uz proteine.",
+     "Kida i san, baš one noći kad se mišići najviše obnavljaju. Slavi neki drugi dan."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Alcool După Antrenament",
+    "paragraphes": [
+     "Într-un studiu, băutura după un antrenament greu a redus construcția musculară cu aproximativ un sfert, chiar și cu proteine.",
+     "Îți fragmentează și somnul, exact în noaptea în care mușchii se refac cel mai mult. Sărbătorește altă dată."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Alkohol nach dem Training",
+    "paragraphes": [
+     "In einer Studie senkte Alkohol nach einer harten Einheit den Muskelaufbau um etwa ein Viertel, sogar mit Eiweiß.",
+     "Er zerstückelt auch deinen Schlaf, genau in der Nacht, in der sich die Muskeln am meisten reparieren. Feier an einem anderen Tag."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Antrenmandan Sonra Alkol",
+    "paragraphes": [
+     "Bir araştırmada zor bir antrenmandan sonra içmek, protein alınsa bile kas yapımını yaklaşık dörtte bir azalttı.",
+     "Üstelik kasların en çok onarıldığı gecede uykunu da böler. Kutlamayı başka güne bırak."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-glace.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "An Ice Bath After Lifting",
+    "paragraphes": [
+     "In one study, cold water right after strength training blunted muscle and strength gains over 12 weeks.",
+     "It can help between two games, but if you lift to build muscle, skip it on lifting days."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Bagno di Ghiaccio Dopo i Pesi",
+    "paragraphes": [
+     "In uno studio, l'acqua fredda subito dopo i pesi ha frenato i guadagni di muscolo e forza in 12 settimane.",
+     "Può aiutare tra due partite, ma se sollevi per costruire muscolo, evitalo nei giorni di pesi."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Jégfürdő Súlyzózás Után",
+    "paragraphes": [
+     "Egy kutatásban a súlyzós edzés utáni hideg víz 12 hét alatt fékezte az izom- és erőnövekedést.",
+     "Két meccs között segíthet, de ha izmot építesz, a súlyzós napokon hagyd ki."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Ledena Kupka Posle Tegova",
+    "paragraphes": [
+     "U jednoj studiji, hladna voda odmah posle treninga snage usporila je rast mišića i snage tokom 12 nedelja.",
+     "Može da pomogne između dve utakmice, ali ako dižeš tegove zbog mišića, preskoči je tim danima."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Baie cu Gheață După Forță",
+    "paragraphes": [
+     "Într-un studiu, apa rece imediat după antrenamentul de forță a frânat creșterea musculară și a forței în 12 săptămâni.",
+     "Poate ajuta între două meciuri, dar dacă ridici greutăți ca să faci mușchi, sari peste ea în zilele de forță."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Eisbad nach dem Krafttraining",
+    "paragraphes": [
+     "In einer Studie bremste kaltes Wasser direkt nach dem Krafttraining den Muskel- und Kraftzuwachs über 12 Wochen.",
+     "Zwischen zwei Spielen kann es helfen, aber wenn du Muskeln aufbauen willst, lass es an Krafttagen weg."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Ağırlıktan Sonra Buz Banyosu",
+    "paragraphes": [
+     "Bir araştırmada kuvvet antrenmanından hemen sonra soğuk su, 12 hafta boyunca kas ve güç kazanımını yavaşlattı.",
+     "İki maç arasında işe yarayabilir, ama kas yapmak için ağırlık kaldırıyorsan o günlerde atla."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-etirement.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Stretching To Fix Soreness",
+    "paragraphes": [
+     "Stretching feels good, but a large review found it barely changes muscle soreness in the days after exercise.",
+     "Keep it for mobility, not as your recovery plan."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Stretching Contro i Dolori",
+    "paragraphes": [
+     "Lo stretching fa stare bene, ma una grande revisione ha trovato che cambia appena i dolori muscolari nei giorni dopo lo sforzo.",
+     "Usalo per la mobilità, non come piano di recupero."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Nyújtás az Izomláz Ellen",
+    "paragraphes": [
+     "A nyújtás jólesik, de egy nagy áttekintés szerint alig csökkenti az edzés utáni napok izomlázát.",
+     "Mobilitásra használd, ne regenerációs tervnek."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Istezanje Protiv Upale Mišića",
+    "paragraphes": [
+     "Istezanje prija, ali veliki pregled studija pokazao je da jedva menja upalu mišića u danima posle vežbanja.",
+     "Koristi ga za pokretljivost, ne kao plan oporavka."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Stretching Contra Febrei Musculare",
+    "paragraphes": [
+     "Stretchingul e plăcut, dar o analiză amplă a arătat că abia schimbă febra musculară din zilele de după efort.",
+     "Păstrează-l pentru mobilitate, nu ca plan de recuperare."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Dehnen gegen Muskelkater",
+    "paragraphes": [
+     "Dehnen fühlt sich gut an, aber eine große Übersichtsarbeit fand kaum Wirkung auf Muskelkater in den Tagen danach.",
+     "Nutz es für Beweglichkeit, nicht als Erholungsplan."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Kas Ağrısına Karşı Esneme",
+    "paragraphes": [
+     "Esneme iyi hissettirir, ama büyük bir derleme egzersizden sonraki günlerde kas ağrısını neredeyse hiç değiştirmediğini buldu.",
+     "Hareketlilik için yap, toparlanma planın olarak değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-sauna.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Sauna After Training",
+    "paragraphes": [
+     "Heat relaxes you, and in a long Finnish study regular sauna users had a lower risk of dying from heart disease.",
+     "For sore muscles the evidence is thin. Enjoy it, drink water, and don’t count on it alone."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Sauna Dopo l’Allenamento",
+    "paragraphes": [
+     "Il calore rilassa, e in un lungo studio finlandese chi faceva spesso la sauna aveva un rischio più basso di morire per malattie cardiache.",
+     "Per i muscoli doloranti le prove sono scarse. Goditela, bevi acqua e non contare solo su quella."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Szauna Edzés Után",
+    "paragraphes": [
+     "A hő ellazít, és egy hosszú finn kutatásban a rendszeres szaunázóknál kisebb volt a szívbetegség miatti halálozás kockázata.",
+     "Az izomlázra a bizonyíték gyenge. Élvezd, igyál vizet, és ne csak erre számíts."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Sauna Posle Treninga",
+    "paragraphes": [
+     "Toplota opušta, a u dugoj finskoj studiji oni koji su redovno išli u saunu imali su manji rizik od smrti zbog srčanih bolesti.",
+     "Za upaljene mišiće dokazi su slabi. Uživaj, pij vodu i ne oslanjaj se samo na nju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Saună După Antrenament",
+    "paragraphes": [
+     "Căldura te relaxează, iar într-un studiu finlandez lung, cei care mergeau des la saună aveau un risc mai mic de deces din boli de inimă.",
+     "Pentru mușchii obosiți, dovezile sunt slabe. Bucură-te de ea, bea apă și nu te baza doar pe ea."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Sauna nach dem Training",
+    "paragraphes": [
+     "Wärme entspannt, und in einer langen finnischen Studie hatten regelmäßige Saunagänger ein geringeres Risiko, an Herzkrankheiten zu sterben.",
+     "Für müde Muskeln ist die Datenlage dünn. Genieß sie, trink Wasser und verlass dich nicht nur darauf."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Antrenmandan Sonra Sauna",
+    "paragraphes": [
+     "Sıcaklık rahatlatır; uzun bir Fin araştırmasında düzenli sauna kullananların kalp hastalığından ölme riski daha düşüktü.",
+     "Ağrıyan kaslar için kanıt zayıf. Keyfini çıkar, su iç ve sadece ona güvenme."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-rouleau.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Foam Rolling",
+    "paragraphes": [
+     "Rolling a sore muscle can ease soreness a little and make it feel looser for a while.",
+     "The effects are small and short. Ten minutes is plenty, it's not a cure."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Foam Roller",
+    "paragraphes": [
+     "Passare il rullo su un muscolo dolorante può alleviare un po' il dolore e farlo sentire più sciolto per un po'.",
+     "Gli effetti sono piccoli e brevi. Dieci minuti bastano, non è una cura."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Szivacshenger",
+    "paragraphes": [
+     "A fájó izom hengerezése kicsit enyhítheti a fájdalmat, és egy ideig lazábbnak érzed.",
+     "A hatás kicsi és rövid. Tíz perc bőven elég, nem csodaszer."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Valjak za Masažu",
+    "paragraphes": [
+     "Valjanje bolnog mišića može malo da ublaži upalu i da ga neko vreme oseća opuštenijim.",
+     "Efekti su mali i kratki. Deset minuta je sasvim dovoljno, nije lek."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Rola de Spumă",
+    "paragraphes": [
+     "Rularea unui mușchi dureros poate ușura puțin febra și îl face să pară mai relaxat o vreme.",
+     "Efectele sunt mici și scurte. Zece minute ajung, nu e un leac."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Faszienrolle",
+    "paragraphes": [
+     "Einen schmerzenden Muskel auszurollen kann den Kater etwas lindern und ihn eine Weile lockerer wirken lassen.",
+     "Die Effekte sind klein und kurz. Zehn Minuten reichen, ein Wundermittel ist es nicht."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Köpük Rulo",
+    "paragraphes": [
+     "Ağrıyan bir kası rulolamak ağrıyı biraz hafifletebilir ve bir süre daha gevşek hissettirir.",
+     "Etkiler küçük ve kısa. On dakika yeter, mucize değil."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-massage.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Massage",
+    "paragraphes": [
+     "In a large review of recovery methods, massage came out as one of the most effective for soreness and fatigue.",
+     "It only misses A because you can't get one after every session."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Massaggio",
+    "paragraphes": [
+     "In una grande revisione dei metodi di recupero, il massaggio è risultato tra i più efficaci contro dolori e fatica.",
+     "Manca la A solo perché non puoi farne uno dopo ogni allenamento."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Masszázs",
+    "paragraphes": [
+     "A regenerációs módszerek egy nagy áttekintésében a masszázs az egyik leghatásosabbnak bizonyult izomláz és fáradtság ellen.",
+     "Csak azért nem A, mert nem kaphatsz egyet minden edzés után."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Masaža",
+    "paragraphes": [
+     "U velikom pregledu metoda oporavka, masaža se pokazala kao jedna od najdelotvornijih protiv upale i umora.",
+     "A propušta samo zato što je ne možeš dobiti posle svakog treninga."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Masaj",
+    "paragraphes": [
+     "Într-o analiză amplă a metodelor de recuperare, masajul a ieșit printre cele mai eficiente contra febrei și oboselii.",
+     "Ratează A doar pentru că nu poți avea unul după fiecare antrenament."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Massage",
+    "paragraphes": [
+     "In einer großen Übersicht über Erholungsmethoden war Massage eine der wirksamsten gegen Muskelkater und Müdigkeit.",
+     "Sie verpasst A nur, weil du sie nicht nach jeder Einheit bekommst."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Masaj",
+    "paragraphes": [
+     "Toparlanma yöntemlerine dair büyük bir derlemede masaj, kas ağrısı ve yorgunluğa karşı en etkililerden biri çıktı.",
+     "A'yı sadece her antrenmandan sonra yaptıramadığın için kaçırır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-actif.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Active Recovery Days",
+    "paragraphes": [
+     "An easy walk, swim or ride gets blood moving without adding more damage to tired muscles.",
+     "Keep it truly easy: if you could hold a full conversation, you're doing it right."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Giorni di Recupero Attivo",
+    "paragraphes": [
+     "Una camminata, una nuotata o un giro in bici leggeri fanno circolare il sangue senza danneggiare ancora i muscoli stanchi.",
+     "Tienilo davvero leggero: se riesci a fare una conversazione intera, lo stai facendo bene."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Aktív Pihenőnapok",
+    "paragraphes": [
+     "Egy könnyű séta, úszás vagy bringázás beindítja a vérkeringést, és nem terheli tovább a fáradt izmokat.",
+     "Tartsd tényleg könnyűnek: ha végig tudnál beszélgetni közben, jól csinálod."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Dani Aktivnog Oporavka",
+    "paragraphes": [
+     "Lagana šetnja, plivanje ili vožnja pokreću krv bez novog oštećenja umornih mišića.",
+     "Neka bude stvarno lagano: ako možeš da vodiš ceo razgovor, radiš kako treba."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Zile de Recuperare Activă",
+    "paragraphes": [
+     "O plimbare, o tură de înot sau de bicicletă ușoară pune sângele în mișcare fără să mai obosească mușchii.",
+     "Ține-o cu adevărat ușoară: dacă poți purta o conversație întreagă, o faci bine."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Aktive Erholungstage",
+    "paragraphes": [
+     "Ein lockerer Spaziergang, Schwimmen oder Radeln bringt das Blut in Bewegung, ohne müde Muskeln weiter zu belasten.",
+     "Halt es wirklich locker: Wenn du dich dabei ganz normal unterhalten kannst, machst du es richtig."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Aktif Dinlenme Günleri",
+    "paragraphes": [
+     "Hafif bir yürüyüş, yüzme ya da bisiklet, yorgun kaslara yeni hasar vermeden kanı harekete geçirir.",
+     "Gerçekten hafif tut: rahatça sohbet edebiliyorsan doğru yapıyorsun."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/rc-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Carbs And Protein After Training",
+    "paragraphes": [
+     "After training, carbs refill your muscle fuel and protein gives your muscles what they need to repair.",
+     "I snap my post-workout meal with the Calyra app: it estimates the calories and protein, so I know I ate enough to recover."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Carboidrati e Proteine Dopo l'Allenamento",
+    "paragraphes": [
+     "Dopo l'allenamento, i carboidrati ricaricano il carburante dei muscoli e le proteine danno loro ciò che serve per ripararsi.",
+     "Fotografo il pasto dopo l'allenamento con l'app Calyra: stima calorie e proteine, così so di aver mangiato abbastanza per recuperare."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Szénhidrát és Fehérje Edzés Után",
+    "paragraphes": [
+     "Edzés után a szénhidrát feltölti az izmok üzemanyagát, a fehérje pedig megadja nekik, ami a regenerációhoz kell.",
+     "Lefotózom az edzés utáni étkezésem a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, hogy eleget ettem a regenerációhoz."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Ugljeni Hidrati i Proteini Posle Treninga",
+    "paragraphes": [
+     "Posle treninga ugljeni hidrati pune gorivo mišića, a proteini im daju ono što treba za obnovu.",
+     "Slikam obrok posle treninga aplikacijom Calyra: proceni kalorije i proteine, pa znam da sam pojeo dovoljno za oporavak."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Carbohidrați și Proteine După Antrenament",
+    "paragraphes": [
+     "După antrenament, carbohidrații reumplu combustibilul mușchilor, iar proteinele le dau ce le trebuie ca să se refacă.",
+     "Îmi fotografiez masa de după antrenament cu aplicația Calyra: estimează caloriile și proteinele, așa știu că am mâncat destul ca să mă refac."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Kohlenhydrate und Eiweiß nach dem Training",
+    "paragraphes": [
+     "Nach dem Training füllen Kohlenhydrate den Muskeltreibstoff auf, und Eiweiß gibt den Muskeln, was sie zur Reparatur brauchen.",
+     "Ich fotografiere mein Essen nach dem Training mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, dass ich genug für die Erholung gegessen habe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Antrenmandan Sonra Karbonhidrat ve Protein",
+    "paragraphes": [
+     "Antrenmandan sonra karbonhidrat kasların yakıtını doldurur, protein de onarım için gerekeni verir.",
+     "Antrenman sonrası yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, toparlanmaya yetecek kadar yediğimi bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-sieste.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A 20-Minute Nap",
+    "paragraphes": [
+     "A short nap boosts alertness and can win back some of the performance lost after a short night.",
+     "Keep it under 30 minutes and before mid-afternoon, so it doesn't steal your night."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Pisolino di 20 Minuti",
+    "paragraphes": [
+     "Un pisolino breve aumenta la lucidità e può recuperare parte della performance persa dopo una notte corta.",
+     "Tienilo sotto i 30 minuti e prima del metà pomeriggio, così non ti ruba la notte."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "20 Perces Szundítás",
+    "paragraphes": [
+     "Egy rövid szundi növeli az éberséget, és visszahozhat valamit a rövid éjszaka után elvesztett teljesítményből.",
+     "Maradjon 30 perc alatt és délután háromnál korábban, hogy ne vegye el az éjszakádat."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Dremka od 20 Minuta",
+    "paragraphes": [
+     "Kratka dremka podiže budnost i može da vrati deo učinka izgubljenog posle kratke noći.",
+     "Neka traje manje od 30 minuta i bude pre sredine popodneva, da ti ne ukrade noć."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Pui de Somn de 20 de Minute",
+    "paragraphes": [
+     "Un somn scurt crește vigilența și poate recupera din performanța pierdută după o noapte scurtă.",
+     "Ține-l sub 30 de minute și înainte de mijlocul după-amiezii, ca să nu-ți fure noaptea."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein 20-Minuten-Nickerchen",
+    "paragraphes": [
+     "Ein kurzes Nickerchen macht wacher und holt einen Teil der Leistung zurück, die nach einer kurzen Nacht fehlt.",
+     "Bleib unter 30 Minuten und vor dem Nachmittag, damit es dir nicht die Nacht stiehlt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "20 Dakikalık Şekerleme",
+    "paragraphes": [
+     "Kısa bir şekerleme uyanıklığı artırır ve kısa bir geceden sonra kaybedilen performansın bir kısmını geri getirebilir.",
+     "30 dakikanın altında ve öğleden sonranın ortasından önce tut, gecenden çalmasın."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/rc-sommeil.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Extra Sleep In Hard Weeks",
+    "paragraphes": [
+     "When Stanford basketball players stretched their nights toward 10 hours, their sprints got faster and their shooting more accurate.",
+     "Your muscles rebuild while you sleep. In heavy training weeks, go to bed earlier."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Più Sonno Nelle Settimane Dure",
+    "paragraphes": [
+     "Quando i cestisti di Stanford hanno allungato le notti verso le 10 ore, gli scatti sono diventati più veloci e i tiri più precisi.",
+     "I muscoli si ricostruiscono mentre dormi. Nelle settimane di allenamento pesante, vai a letto prima."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Több Alvás a Kemény Heteken",
+    "paragraphes": [
+     "Amikor a Stanford kosarasai 10 óra felé nyújtották az éjszakáikat, gyorsabban sprinteltek és pontosabban dobtak.",
+     "Az izmaid alvás közben épülnek újjá. Kemény edzéshéten feküdj le korábban."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Više Sna u Teškim Nedeljama",
+    "paragraphes": [
+     "Kad su košarkaši Stenforda produžili noći ka 10 sati, sprintovi su im postali brži, a šut precizniji.",
+     "Mišići se obnavljaju dok spavaš. U nedeljama teškog treninga, idi ranije u krevet."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Mai Mult Somn în Săptămânile Grele",
+    "paragraphes": [
+     "Când baschetbaliștii de la Stanford și-au prelungit nopțile spre 10 ore, sprinturile au devenit mai rapide și aruncările mai precise.",
+     "Mușchii se refac în timp ce dormi. În săptămânile de antrenament greu, culcă-te mai devreme."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Mehr Schlaf in Harten Wochen",
+    "paragraphes": [
+     "Als Stanford-Basketballer ihre Nächte Richtung 10 Stunden verlängerten, wurden ihre Sprints schneller und ihre Würfe genauer.",
+     "Deine Muskeln bauen sich im Schlaf wieder auf. In harten Trainingswochen geh früher ins Bett."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Zor Haftalarda Daha Fazla Uyku",
+    "paragraphes": [
+     "Stanford'lu basketbolcular gecelerini 10 saate doğru uzattığında sprintleri hızlandı, şutları isabetli oldu.",
+     "Kasların sen uyurken yeniden yapılanır. Ağır antrenman haftalarında daha erken yat."
+    ]
+   }
+  }
+ ]
+}

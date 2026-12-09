@@ -15,7 +15,10 @@
     "de": "so hast du mehr charisma (laut wissenschaft)",
     "ro": "cum să ai mai multă carismă (după știință)",
     "hu": "hogyan legyen több karizmád (a tudomány szerint)",
-    "es-419": "cómo tener más carisma (según la ciencia)"
+    "es-419": "cómo tener más carisma (según la ciencia)",
+    "en": "how to have more charisma (according to science)",
+    "cs": "jak mít větší charisma (podle vědy)",
+    "pl": "jak mieć więcej charyzmy (według nauki)"
   },
   "legendes": {
     "es": "#carisma #confianza #comunicacion #habitos #exito",
@@ -25,7 +28,10 @@
     "de": "#charisma #selbstvertrauen #kommunikation #gewohnheiten #erfolg",
     "ro": "#carisma #incredere #comunicare #obiceiuri #succes",
     "hu": "#karizma #onbizalom #kommunikacio #szokasok #siker",
-    "es-419": "#carisma #confianza #comunicacion #habitos #exito"
+    "es-419": "#carisma #confianza #comunicacion #habitos #exito",
+    "en": "#charisma #confidence #communication #habits #success",
+    "cs": "#charisma #sebevedomi #komunikace #navyky #uspech",
+    "pl": "#charyzma #pewnosc #komunikacja #nawyki #sukces"
   },
   "musique": {
     "titre": "retire final",
@@ -94,6 +100,21 @@
         "haut": "cómo tener más",
         "mot": "CARISMA",
         "note": "(según la ciencia)"
+      },
+      "en": {
+        "haut": "how to have more",
+        "mot": "CHARISMA",
+        "note": "(according to science)"
+      },
+      "cs": {
+        "haut": "jak mít větší",
+        "mot": "CHARISMA",
+        "note": "(podle vědy)"
+      },
+      "pl": {
+        "haut": "jak mieć więcej",
+        "mot": "CHARYZMY",
+        "note": "(według nauki)"
       }
     },
     {
@@ -170,6 +191,30 @@
           "su opinión se parecía mucho a la que dieron **los alumnos de esos profesores al final del curso**.",
           "te juzgan **antes de que hables**: cuida tu postura y tu energía."
         ]
+      },
+      "en": {
+        "titre": "30 seconds.",
+        "paragraphes": [
+          "at harvard, students watched **30 seconds of silent video** of professors they didn't know.",
+          "their opinion was very close to that of **those professors' students at the end of the course**.",
+          "people judge you **before you speak**: take care of your posture and your energy."
+        ]
+      },
+      "cs": {
+        "titre": "stačí 30 sekund.",
+        "paragraphes": [
+          "na harvardu studenti viděli **30 sekund videa bez zvuku** s učiteli, které neznali.",
+          "jejich názor se hodně podobal názoru **studentů těchto učitelů na konci semestru**.",
+          "posuzují tě **dřív, než promluvíš**: starej se o držení těla i energii."
+        ]
+      },
+      "pl": {
+        "titre": "wystarczy 30 sekund.",
+        "paragraphes": [
+          "na harvardzie studenci obejrzeli **30 sekund filmu bez dźwięku** z wykładowcami, których nie znali.",
+          "ich opinia była bardzo podobna do opinii **studentów tych wykładowców na koniec semestru**.",
+          "oceniają cię **zanim się odezwiesz**: zadbaj o postawę i energię."
+        ]
       }
     },
     {
@@ -245,6 +290,30 @@
           "después dijeron sentir **más afecto** por el otro que los que miraron a otra parte.",
           "no hace falta clavar la mirada: **mira a quien te habla**."
         ]
+      },
+      "en": {
+        "titre": "look them in the eye",
+        "paragraphes": [
+          "in a 1989 study, strangers looked **into each other's eyes for two minutes**.",
+          "afterwards they said they felt **more affection** for the other than those who looked elsewhere.",
+          "you don't need to stare: **look at whoever is speaking to you**."
+        ]
+      },
+      "cs": {
+        "titre": "dívej se do očí",
+        "paragraphes": [
+          "ve studii z roku 1989 se cizí lidé dívali **do očí dvě minuty**.",
+          "pak řekli, že k tomu druhému cítí **větší náklonnost** než ti, kdo se dívali jinam.",
+          "nemusíš zírat: **dívej se na toho, kdo mluví s tebou**."
+        ]
+      },
+      "pl": {
+        "titre": "patrz w oczy",
+        "paragraphes": [
+          "w badaniu z 1989 roku nieznajomi patrzyli sobie **w oczy przez dwie minuty**.",
+          "potem mówili, że czują **większą sympatię** do drugiej osoby niż ci, którzy patrzyli gdzie indziej.",
+          "nie musisz się gapić: **patrz na tego, kto do ciebie mówi**."
+        ]
       }
     },
     {
@@ -316,6 +385,30 @@
           "el carisma también es **tener algo que decir**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: historia, filosofía, ciencia o economía.",
           "y en la cena tengo **una historia que nadie conoce**."
+        ]
+      },
+      "en": {
+        "titre": "have a story",
+        "paragraphes": [
+          "charisma is also **having something to say**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history, philosophy, science or economics.",
+          "and at dinner i have **a story nobody knows**."
+        ]
+      },
+      "cs": {
+        "titre": "měj, co vyprávět",
+        "paragraphes": [
+          "charisma je i **mít, co říct**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: historie, filozofie, věda nebo ekonomie.",
+          "a u večeře mám **příběh, který nikdo nezná**."
+        ]
+      },
+      "pl": {
+        "titre": "miej o czym opowiadać",
+        "paragraphes": [
+          "charyzma to też **mieć coś do powiedzenia**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka albo ekonomia.",
+          "a przy kolacji mam **historię, której nikt nie zna**."
         ]
       }
     },
@@ -392,6 +485,30 @@
           "en princeton, a unas personas les enseñaron caras **una décima de segundo**.",
           "ya juzgaban si parecían **de fiar**, casi igual que cuando podían mirarlas todo el tiempo que quisieran.",
           "sonríe y **saluda primero**: es lo primero que ven."
+        ]
+      },
+      "en": {
+        "titre": "the first second.",
+        "paragraphes": [
+          "at princeton, people were shown faces for **a tenth of a second**.",
+          "they already judged whether they seemed **trustworthy**, almost the same as when they could look as long as they wanted.",
+          "smile and **say hi first**: it's the first thing they see."
+        ]
+      },
+      "cs": {
+        "titre": "první vteřina.",
+        "paragraphes": [
+          "v princetonu lidem ukazovali obličeje **desetinu sekundy**.",
+          "už posoudili, jestli působí **důvěryhodně**, skoro stejně jako s neomezeným časem.",
+          "usměj se a **pozdrav první**: je to první, co vidí."
+        ]
+      },
+      "pl": {
+        "titre": "pierwsza sekunda.",
+        "paragraphes": [
+          "w princeton pokazywano ludziom twarze przez **jedną dziesiątą sekundy**.",
+          "już oceniali, czy wyglądają **wiarygodnie**, prawie tak samo jak mając tyle czasu, ile chcieli.",
+          "uśmiechnij się i **przywitaj się pierwszy**: to pierwsze, co widzą."
         ]
       }
     },
@@ -472,6 +589,33 @@
           "cuida tu energía, **mira a los ojos** y ten algo que contar.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y **saluda tú primero hoy**."
+        ]
+      },
+      "en": {
+        "titre": "charisma can be learned.",
+        "paragraphes": [
+          "you're not born with it: **you practice it**.",
+          "take care of your energy, **look them in the eye** and have something to tell.",
+          "which one will you try first? comment the number.",
+          "save it and **say hi first today**."
+        ]
+      },
+      "cs": {
+        "titre": "charisma se učí.",
+        "paragraphes": [
+          "nerodíš se s ním: **trénuje se**.",
+          "starej se o energii, **dívej se do očí** a měj, co vyprávět.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a **pozdrav dnes první**."
+        ]
+      },
+      "pl": {
+        "titre": "charyzmy się uczy.",
+        "paragraphes": [
+          "nie rodzisz się z nią: **ćwiczy się ją**.",
+          "zadbaj o energię, **patrz w oczy** i miej coś do opowiedzenia.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i **przywitaj się dziś pierwszy**."
         ]
       }
     }

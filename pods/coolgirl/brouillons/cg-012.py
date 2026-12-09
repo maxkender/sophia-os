@@ -30,7 +30,7 @@ C={2:[[402,444,277,39],[310,974,461,39]],3:[[325,323,421,39],[341,974,388,39]],4
    8:[[245,343,589,43],[239,998,604,39]],9:[[361,347,358,30],[351,998,368,30]],10:[[377,419,315,39],[369,998,344,30]],
    11:[[246,371,589,39],[301,998,469,38]],12:[[249,347,573,39],[215,998,650,39]],13:[[290,388,490,49],[216,949,637,38]],
    14:[[284,300,502,38],[109,1022,839,39]]}
-FLOU={4:[[650,700,125,300],[0,1060,105,125]],8:[[0,740,500,610]]}
+FLOU={4:[[650,700,125,300],[0,1060,105,125],[425,690,125,240]],8:[[0,740,500,610]]}
 slides=[]
 s={"image":f"images/source/{P}/1.jpg","zones":[
   dict(id="m1",type="masque",box=[180,604,710,68]),dict(id="m2",type="masque",box=[45,684,990,74]),
@@ -44,17 +44,19 @@ for n in range(2,15):
     for j,b in enumerate(FLOU.get(n,[])): zs.append(dict(id=f"f{j}",type="flou",box=b))
     for j,(x,y,w,h) in enumerate(C[n]):
         cy=y+h/2 + (4 if h<35 else 0)
-        zs.append(dict(id="ab"[j],type="legende",efface="rien",box=[40,round(cy-65),1000,130],taille=36,pas=1.36,largeur=900))
+        zs.append(dict(id="ab"[j],type="legende",efface="rien",box=[40,round(cy-65),1000,130],taille=36,pas=1.36,largeur=(680 if (n,j)==(7,0) else 900)))
     if n==4: zs.insert(0,dict(id="img",type="image",src="images/banque/soins.jpg",box=[0,675,1080,675]))
     if n==7: zs.append(dict(id="logo",type="artura",box=[485,430,110,110]))
     s={"image":f"images/source/{P}/{n}.jpg","zones":zs}
     for l in L: s[l]={"a":I[l][k],"b":I[l][k+1]}
     k+=2; slides.append(s)
 imgs={f"images/source/{P}/{n}.jpg":{"source":"sa slide","url":URL,"slide":n} for n in range(1,15)}
+imgs["images/banque/soins.jpg"]={"banque":"0e14e78f-c81b-4298-a0a3-d3b5f39355a4"}
 post={"id":"cg-012","format":"remake",
 "source":{"url":URL,"vues":70900,"publie_le":"2026-02-28","accroche":"26 things to start in march so you don’t waste the rest of the year"},
 "titre":{l:TIT[l].replace("\n"," ") for l in L},"legendes":LEG,
 "musique":{"titre":"Indecision","url":"https://www.tiktok.com/music/indecision-7387653745814177809"},
 "notes":"Remake d'un post prouvé (70,9 k) : « 26 things to start in march so you don’t waste the rest of the year » (28/02, 14 slides : la couverture et 13 slides de deux photos légendées), son mois passé à janvier (livré en décembre), refait SANS IA : ses photos au pixel près, ses légendes retirées par `npm run fond` (FSR d'OpenCV) et réécrites (Playfair Display Bold, Open Sans Bold) dans les 7 langues. Slide 7 (au milieu) : sa légende « start an online business » (une femme devant un écran qui montre un tableau) devient le conseil Artura (« learn one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture. Slide 4 : sa photo de soins (Garnier, La Roche-Posay et d'autres marques lisibles) remplacée par une photo de la banque (0e14e78f), deux marques encore pixellisées ; slide 8 : l'écran de la tablette (un profil) pixellisé ; « £50 » devenu « even small amounts ».",
 "images":imgs,"slides":slides}
+for i,sl in enumerate(slides): sl["fond"]=f"images/fond/{P}/{i+1}.jpg"
 json.dump(post,open("posts/cg-012.json","w"),ensure_ascii=False,indent=1); print("ok")

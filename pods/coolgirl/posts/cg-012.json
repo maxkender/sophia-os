@@ -100,6 +100,9 @@
    "source": "sa slide",
    "url": "https://www.tiktok.com/@coolgirllegacy/photo/7611976251938573590",
    "slide": 14
+  },
+  "images/banque/soins.jpg": {
+   "banque": "0e14e78f-c81b-4298-a0a3-d3b5f39355a4"
   }
  },
  "slides": [
@@ -162,7 +165,8 @@
    },
    "tr": {
     "t": "yılın geri kalanını boşa harcamamak için\nocakta başlaman gereken 26 şey"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/1.jpg"
   },
   {
    "image": "images/source/7611976251938573590/2.jpg",
@@ -243,7 +247,8 @@
    "tr": {
     "a": "erken kalk",
     "b": "haftalık günlük tutmaya başla"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/2.jpg"
   },
   {
    "image": "images/source/7611976251938573590/3.jpg",
@@ -324,7 +329,8 @@
    "tr": {
     "a": "yeni bir dil öğren",
     "b": "ağırlık çalışmaya başla"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/3.jpg"
   },
   {
    "image": "images/source/7611976251938573590/4.jpg",
@@ -378,6 +384,16 @@
       1060,
       105,
       125
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      425,
+      690,
+      125,
+      240
      ]
     },
     {
@@ -436,7 +452,8 @@
    "tr": {
     "a": "tek başına bir yolculuğa çık",
     "b": "cilt ve saç bakım rutini oluştur"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/4.jpg"
   },
   {
    "image": "images/source/7611976251938573590/5.jpg",
@@ -517,7 +534,8 @@
    "tr": {
     "a": "gelecekteki kendine mektuplar yaz",
     "b": "günde 8–10 bin adım at"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/5.jpg"
   },
   {
    "image": "images/source/7611976251938573590/6.jpg",
@@ -598,7 +616,8 @@
    "tr": {
     "a": "kapsül bir gardırop oluştur",
     "b": "bir spor rutini edin"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/6.jpg"
   },
   {
    "image": "images/source/7611976251938573590/7.jpg",
@@ -635,7 +654,7 @@
      ],
      "taille": 36,
      "pas": 1.36,
-     "largeur": 900
+     "largeur": 680
     },
     {
      "id": "b",
@@ -689,7 +708,8 @@
    "tr": {
     "a": "Artura gibi bir uygulamayla her gün bir başyapıt öğren",
     "b": "15 kitap oku"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/7.jpg"
   },
   {
    "image": "images/source/7611976251938573590/8.jpg",
@@ -780,7 +800,8 @@
    "tr": {
     "a": "küçük miktarlarla da olsa yatırım yapmaya başla",
     "b": "birden fazla gelir kaynağı kur"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/8.jpg"
   },
   {
    "image": "images/source/7611976251938573590/9.jpg",
@@ -861,7 +882,8 @@
    "tr": {
     "a": "dans dersine yazıl",
     "b": "meditasyonu öğren"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/9.jpg"
   },
   {
    "image": "images/source/7611976251938573590/10.jpg",
@@ -942,7 +964,8 @@
    "tr": {
     "a": "duruşunu düzelt",
     "b": "sohbet etme sanatında ustalaş"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/10.jpg"
   },
   {
    "image": "images/source/7611976251938573590/11.jpg",
@@ -1023,7 +1046,8 @@
    "tr": {
     "a": "satranç ya da strateji oyunları öğren",
     "b": "bir sabah rutini oluştur"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/11.jpg"
   },
   {
    "image": "images/source/7611976251938573590/12.jpg",
@@ -1104,7 +1128,8 @@
    "tr": {
     "a": "ailenle daha çok vakit geçir",
     "b": "annenle babana bir şey pişir"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/12.jpg"
   },
   {
    "image": "images/source/7611976251938573590/13.jpg",
@@ -1185,7 +1210,8 @@
    "tr": {
     "a": "arkadaşların için bir akşam yemeği ver",
     "b": "günlük çevreni güzelleştir"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/13.jpg"
   },
   {
    "image": "images/source/7611976251938573590/14.jpg",
@@ -1266,7 +1292,8 @@
    "tr": {
     "a": "evini dekore et",
     "b": "sonunda hep ertelediğin hayalin peşine düş"
-   }
+   },
+   "fond": "images/fond/7611976251938573590/14.jpg"
   }
  ]
 }

@@ -1,0 +1,109 @@
+{
+ "id": "fa-102",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Skills To Learn Over The Holidays"
+ },
+ "legendes": {
+  "en": "3 Skills To Learn Over The Holidays #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (BLEO V2, plus aucun post prouvé à refaire) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 SKILLS",
+       "bronze": true
+      }
+     ],
+     "TO LEARN OVER",
+     [
+      {
+       "t": "THE HOLIDAYS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WRAP A GIFT",
+     "WITHOUT TAPE"
+    ],
+    "video": {
+     "id": "7TA4Whui_xA",
+     "titre": "Japan Gift Wrap Hack [No Tape, No Ribbon]",
+     "chaine": "BeatTheBush",
+     "vues": "6.5M views",
+     "date": "10 years ago",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMFXfLxF9XCC9rcvU8n1AbyJI34lQB2pKSEz3wkOVTyqs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BAKE GINGERBREAD",
+     "COOKIES"
+    ],
+    "video": {
+     "id": "brZVMqRlc5w",
+     "titre": "Classic Gingerbread Cookies Recipe",
+     "chaine": "Preppy Kitchen",
+     "vues": "1.8M views",
+     "date": "4 years ago",
+     "duree": "8:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n6vpBxo5qnhD6WDG5Y8x4X_fHRP9vLfSKJ7u414X7rb9I=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "A NEW TOPIC",
+     "EVERY DAY OFF"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TAKE BETTER",
+     "PHOTOS"
+    ],
+    "video": {
+     "id": "BT8Czq-RRHs",
+     "titre": "how to take photos that don’t suck.",
+     "chaine": "Arteri",
+     "vues": "533K views",
+     "date": "11 months ago",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/enuUzwpZ_b8FX8jlEaF4J0vbrLvv5da5Nt1PWuurGVLALBU-BKkP-WkDzOTRBZ-FJO5ARYYPSw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

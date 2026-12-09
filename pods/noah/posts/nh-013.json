@@ -1,0 +1,566 @@
+{
+ "id": "nh-013",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+  "vues": 3240,
+  "publie_le": "2026-12-04",
+  "accroche": "How to reach the upper echelon of self-discipline (niche edition)"
+ },
+ "titre": {
+  "en": "How to reach the upper echelon of self-discipline (niche edition)",
+  "hu": "Hogyan érd el az önfegyelem legfelső szintjét (niche kiadás)",
+  "sr": "Kako da dostigneš najviši nivo samodiscipline (niche izdanje)",
+  "it": "Come raggiungere il livello più alto dell'autodisciplina (edizione di nicchia)",
+  "ro": "Cum să atingi cel mai înalt nivel de autodisciplină (ediția de nișă)",
+  "pt-BR": "Como chegar ao nível mais alto da autodisciplina (edição de nicho)",
+  "tr": "Öz disiplinin en üst seviyesine nasıl ulaşılır (niş sürüm)"
+ },
+ "legendes": {
+  "en": "discipline is a system, not a mood. save this.\n\n#selfimprovement #discipline #lockedin #mindset #growth",
+  "hu": "a fegyelem rendszer, nem hangulat. mentsd el.\n\n#önfejlesztés #fegyelem #fókusz #mindset #fejlődés",
+  "sr": "disciplina je sistem, ne raspoloženje. sačuvaj ovo.\n\n#samorazvoj #disciplina #fokus #mindset #napredak",
+  "it": "la disciplina è un sistema, non un umore. salvalo.\n\n#crescitapersonale #disciplina #focus #mindset #miglioramento",
+  "ro": "disciplina e un sistem, nu o stare. salvează asta.\n\n#dezvoltarepersonala #disciplina #focus #mindset #progres",
+  "pt-BR": "disciplina é um sistema, não um humor. salva isso.\n\n#autodesenvolvimento #disciplina #foco #mindset #evolução",
+  "tr": "disiplin bir ruh hali değil, bir sistemdir. bunu kaydet.\n\n#kişiselgelişim #disiplin #odak #mindset #gelişim"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7710941921920813855"
+ },
+ "images": {
+  "images/source/7715300864579161362/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 1
+  },
+  "images/source/7715300864579161362/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 2
+  },
+  "images/source/7715300864579161362/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 3
+  },
+  "images/source/7715300864579161362/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 4
+  },
+  "images/source/7715300864579161362/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 5
+  },
+  "images/source/7715300864579161362/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 6
+  },
+  "images/source/7715300864579161362/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@noah.growth/photo/7715300864579161362",
+   "slide": 7
+  },
+  "images/banque/statue-torse.jpg": {
+   "source": "banque",
+   "banque": "11d8614d-f345-4609-8e43-8a369e8676d9"
+  }
+ },
+ "notes": "Full test (boîte vide, la liste des posts prouvés ne revient pas de l'OS ce matin). Remake de son post « How to reach the upper echelon of self-discipline (niche edition) » (3,2 k vues, 04/12). SANS IA : ses 7 slides au pixel près, ses textes effacés et réécrits en TikTok Sans dans les 7 langues du palier 1. Couverture : sa photo d'un homme public torse nu remplacée par une statue de la banque (11d8614d). Sa slide 4 (Wondering : capture et carte App Store) devient la slide Sophia : son logo et son nom, une phrase vraie (une leçon courte par jour, écrite par des profs, un quiz après chaque leçon, 10 minutes) ; son « link's in my bio » retiré.",
+ "slides": [
+  {
+   "image": "images/source/7715300864579161362/1.jpg",
+   "zones": [
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      420,
+      120,
+      240,
+      246
+     ],
+     "src": "images/banque/statue-torse.jpg"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      60,
+      420,
+      960,
+      260
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 73,
+     "box": [
+      60,
+      420,
+      960,
+      185
+     ],
+     "largeur": 820
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 36,
+     "box": [
+      150,
+      606,
+      780,
+      62
+     ]
+    }
+   ],
+   "en": {
+    "t": "How to reach the upper\nechelon of self-discipline",
+    "p": "(niche edition)"
+   },
+   "hu": {
+    "t": "Hogyan érd el az önfegyelem legfelső szintjét",
+    "p": "(niche kiadás)"
+   },
+   "sr": {
+    "t": "Kako da dostigneš najviši nivo samodiscipline",
+    "p": "(niche izdanje)"
+   },
+   "it": {
+    "t": "Come raggiungere il livello più alto dell'autodisciplina",
+    "p": "(edizione di nicchia)"
+   },
+   "ro": {
+    "t": "Cum să atingi cel mai înalt nivel de autodisciplină",
+    "p": "(ediția de nișă)"
+   },
+   "pt-BR": {
+    "t": "Como chegar ao nível mais alto da autodisciplina",
+    "p": "(edição de nicho)"
+   },
+   "tr": {
+    "t": "Öz disiplinin en üst seviyesine nasıl ulaşılır",
+    "p": "(niş sürüm)"
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      320,
+      1000,
+      500
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 66,
+     "box": [
+      40,
+      330,
+      1000,
+      120
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      53,
+      495,
+      970,
+      400
+     ],
+     "largeur": 935
+    }
+   ],
+   "en": {
+    "t": "create five-minute routines",
+    "c": "build small routines that take almost no effort to maintain. five minutes of reading, stretching, reviewing your notes or planning your day might not seem impressive, but these routines give you a starting point even when motivation is low. you can always do more once you've started."
+   },
+   "hu": {
+    "t": "építs ötperces rutinokat",
+    "c": "alakíts ki apró rutinokat, amelyek fenntartása szinte semmi erőfeszítést nem igényel. öt perc olvasás, nyújtás, a jegyzeteid átnézése vagy a napod megtervezése nem tűnik nagy dolognak, de ezek a rutinok akkor is adnak egy kiindulópontot, amikor alacsony a motivációd. ha már elkezdted, mindig csinálhatsz többet."
+   },
+   "sr": {
+    "t": "napravi rutine od pet minuta",
+    "c": "izgradi male rutine koje gotovo ne traže trud da ih održiš. pet minuta čitanja, istezanja, pregledanja beleški ili planiranja dana možda ne deluje impresivno, ali te rutine ti daju početnu tačku čak i kad je motivacija niska. uvek možeš da uradiš više kad jednom počneš."
+   },
+   "it": {
+    "t": "crea routine da cinque minuti",
+    "c": "costruisci piccole routine che non richiedono quasi nessuno sforzo per essere mantenute. cinque minuti di lettura, stretching, ripasso degli appunti o pianificazione della giornata possono sembrare poco, ma queste routine ti danno un punto di partenza anche quando la motivazione è bassa. una volta iniziato, puoi sempre fare di più."
+   },
+   "ro": {
+    "t": "creează rutine de cinci minute",
+    "c": "construiește rutine mici care nu cer aproape niciun efort ca să le menții. cinci minute de citit, stretching, recitit notițele sau planificat ziua pot să nu pară mare lucru, dar aceste rutine îți dau un punct de pornire chiar și când motivația e scăzută. odată ce ai început, poți oricând să faci mai mult."
+   },
+   "pt-BR": {
+    "t": "crie rotinas de cinco minutos",
+    "c": "construa pequenas rotinas que quase não exigem esforço para manter. cinco minutos de leitura, alongamento, revisão das suas anotações ou planejamento do dia podem não parecer grande coisa, mas essas rotinas te dão um ponto de partida mesmo quando a motivação está baixa. depois que você começa, sempre dá para fazer mais."
+   },
+   "tr": {
+    "t": "beş dakikalık rutinler oluştur",
+    "c": "sürdürmesi neredeyse hiç çaba gerektirmeyen küçük rutinler kur. beş dakika okumak, esnemek, notlarını gözden geçirmek ya da gününü planlamak etkileyici görünmeyebilir ama bu rutinler motivasyonun düşük olduğu günlerde bile sana bir başlangıç noktası verir. bir kez başladın mı, her zaman daha fazlasını yapabilirsin."
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/3.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      200,
+      1000,
+      225
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      205,
+      1000,
+      210
+     ],
+     "largeur": 760
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      52,
+      495,
+      560,
+      700
+     ],
+     "largeur": 545
+    }
+   ],
+   "en": {
+    "t": "master delayed\ngratification",
+    "c": "get comfortable sacrificing immediate pleasure for something you value more. finish your assignment before opening your favourite game, save money instead of spending it impulsively, and learn to resist the urge to satisfy every craving immediately. not every impulse deserves to be entertained."
+   },
+   "hu": {
+    "t": "tanuld meg késleltetni a jutalmat",
+    "c": "szokd meg, hogy feláldozod az azonnali élvezetet valamiért, ami többet ér neked. fejezd be a feladatodat, mielőtt megnyitod a kedvenc játékodat, tegyél félre pénzt ahelyett, hogy egy hirtelen ötletből elköltenéd, és tanulj meg ellenállni annak, hogy minden vágyadat azonnal kielégítsd. nem minden késztetés érdemli meg, hogy engedj neki."
+   },
+   "sr": {
+    "t": "savladaj odloženo zadovoljstvo",
+    "c": "navikni se da žrtvuješ trenutno zadovoljstvo zarad nečega što ti više vredi. završi zadatak pre nego što otvoriš omiljenu igricu, štedi novac umesto da ga impulsivno trošiš i nauči da odoliš porivu da svaku želju odmah zadovoljiš. ne zaslužuje svaki impuls da mu popustiš."
+   },
+   "it": {
+    "t": "impara a rimandare la gratificazione",
+    "c": "abituati a sacrificare il piacere immediato per qualcosa a cui tieni di più. finisci il compito prima di aprire il tuo gioco preferito, metti da parte i soldi invece di spenderli d'impulso e impara a resistere alla voglia di soddisfare subito ogni desiderio. non ogni impulso merita di essere assecondato."
+   },
+   "ro": {
+    "t": "stăpânește gratificarea amânată",
+    "c": "obișnuiește-te să sacrifici plăcerea imediată pentru ceva ce prețuiești mai mult. termină-ți tema înainte să deschizi jocul preferat, pune bani deoparte în loc să-i cheltui impulsiv și învață să reziști tentației de a-ți satisface imediat fiecare poftă. nu orice impuls merită urmat."
+   },
+   "pt-BR": {
+    "t": "domine a gratificação adiada",
+    "c": "acostume-se a abrir mão do prazer imediato por algo que você valoriza mais. termine sua tarefa antes de abrir seu jogo favorito, guarde dinheiro em vez de gastar por impulso e aprenda a resistir à vontade de satisfazer cada desejo na hora. nem todo impulso merece ser atendido."
+   },
+   "tr": {
+    "t": "ertelenmiş hazzı öğren",
+    "c": "daha çok değer verdiğin bir şey için anlık zevkten vazgeçmeye alış. en sevdiğin oyunu açmadan önce ödevini bitir, parayı dürtüyle harcamak yerine biriktir ve her isteğini hemen tatmin etme dürtüsüne direnmeyi öğren. her dürtü karşılanmayı hak etmez."
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      130,
+      1000,
+      210
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      135,
+      1000,
+      200
+     ],
+     "largeur": 800
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      55,
+      445,
+      580,
+      860
+     ],
+     "largeur": 565
+    },
+    {
+     "id": "s",
+     "type": "sophia",
+     "box": [
+      650,
+      440,
+      410,
+      890
+     ]
+    }
+   ],
+   "en": {
+    "t": "become intellectually\ninsatiable",
+    "c": "develop an appetite for understanding difficult subjects, questioning ideas and exploring things outside your immediate interests. read, investigate and challenge what you think you know.\n\ni do one short lesson a day on the Sophia app: history, philosophy, science, written by teachers, with a quiz after each one. 10 minutes a day."
+   },
+   "hu": {
+    "t": "légy szellemileg telhetetlen",
+    "c": "alakíts ki étvágyat a nehéz témák megértésére, az ötletek megkérdőjelezésére és arra, hogy a közvetlen érdeklődéseden túl is felfedezz dolgokat. olvass, kutass, és kérdőjelezd meg, amit tudni vélsz.\n\nnaponta egy rövid leckét csinálok a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, minden lecke után kvíz. napi 10 perc."
+   },
+   "sr": {
+    "t": "postani intelektualno nezasit",
+    "c": "razvij apetit za razumevanje teških tema, preispitivanje ideja i istraživanje stvari van svojih neposrednih interesovanja. čitaj, istražuj i preispituj ono što misliš da znaš.\n\nsvaki dan uradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, pišu ih profesori, a posle svake lekcije ide kviz. 10 minuta dnevno."
+   },
+   "it": {
+    "t": "diventa intellettualmente insaziabile",
+    "c": "sviluppa l'appetito per capire argomenti difficili, mettere in discussione le idee ed esplorare cose al di fuori dei tuoi interessi immediati. leggi, indaga e metti alla prova quello che pensi di sapere.\n\nogni giorno faccio una breve lezione sull'app Sophia: storia, filosofia, scienze, scritte da insegnanti, con un quiz dopo ognuna. 10 minuti al giorno."
+   },
+   "ro": {
+    "t": "devino nesățios intelectual",
+    "c": "dezvoltă-ți apetitul pentru a înțelege subiecte dificile, a pune la îndoială idei și a explora lucruri dincolo de interesele tale imediate. citește, cercetează și pune la încercare ce crezi că știi.\n\nîn fiecare zi fac o lecție scurtă în aplicația Sophia: istorie, filozofie, știință, scrise de profesori, cu un quiz după fiecare. 10 minute pe zi."
+   },
+   "pt-BR": {
+    "t": "seja intelectualmente insaciável",
+    "c": "desenvolva apetite por entender assuntos difíceis, questionar ideias e explorar coisas fora dos seus interesses imediatos. leia, investigue e desafie o que você acha que sabe.\n\neu faço uma lição curta por dia no app Sophia: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma. 10 minutos por dia."
+   },
+   "tr": {
+    "t": "entelektüel olarak doyumsuz ol",
+    "c": "zor konuları anlamaya, fikirleri sorgulamaya ve doğrudan ilgi alanlarının dışındaki şeyleri keşfetmeye karşı bir iştah geliştir. oku, araştır ve bildiğini sandığın şeyleri sorgula.\n\nher gün Sophia uygulamasında kısa bir ders yapıyorum: tarih, felsefe, bilim; dersleri öğretmenler yazıyor ve her dersten sonra bir quiz var. günde 10 dakika."
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      235,
+      1000,
+      215
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 74,
+     "box": [
+      40,
+      240,
+      1000,
+      205
+     ],
+     "largeur": 860
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      44,
+      505,
+      535,
+      740
+     ],
+     "largeur": 500
+    }
+   ],
+   "en": {
+    "t": "make your environment\nwork for you",
+    "c": "stop relying entirely on willpower when you can change your surroundings. keep distractions out of reach, prepare your workspace beforehand and make the behaviours you want to adopt easier to perform. your environment should make discipline easier, not harder."
+   },
+   "hu": {
+    "t": "tedd a környezetedet a szövetségeseddé",
+    "c": "ne csak az akaraterődre hagyatkozz, ha a környezeteden is változtathatsz. tartsd távol a figyelemelterelőket, készítsd elő előre a munkahelyedet, és tedd könnyebbé azokat a szokásokat, amelyeket fel akarsz venni. a környezeted könnyítse a fegyelmet, ne nehezítse."
+   },
+   "sr": {
+    "t": "neka ti okruženje\nradi u korist",
+    "c": "prestani da se oslanjaš samo na snagu volje kad možeš da promeniš okruženje. drži stvari koje ti odvlače pažnju van domašaja, pripremi radni prostor unapred i olakšaj sebi navike koje želiš da usvojiš. tvoje okruženje treba da ti olakša disciplinu, a ne da je oteža."
+   },
+   "it": {
+    "t": "fai lavorare\nl'ambiente per te",
+    "c": "smetti di contare solo sulla forza di volontà quando puoi cambiare ciò che ti circonda. tieni le distrazioni fuori portata, prepara prima il tuo spazio di lavoro e rendi più facili le abitudini che vuoi adottare. il tuo ambiente dovrebbe rendere la disciplina più facile, non più difficile."
+   },
+   "ro": {
+    "t": "fă-ți mediul să lucreze pentru tine",
+    "c": "nu te mai baza doar pe voință când îți poți schimba mediul. ține distragerile departe, pregătește-ți spațiul de lucru dinainte și fă-ți mai ușoare obiceiurile pe care vrei să le adopți. mediul tău ar trebui să-ți facă disciplina mai ușoară, nu mai grea."
+   },
+   "pt-BR": {
+    "t": "faça o seu ambiente trabalhar por você",
+    "c": "pare de depender só da força de vontade quando você pode mudar o que está ao seu redor. deixe as distrações fora do alcance, prepare seu espaço de trabalho antes e torne mais fáceis os hábitos que você quer adotar. seu ambiente deveria deixar a disciplina mais fácil, não mais difícil."
+   },
+   "tr": {
+    "t": "çevreni senin için çalıştır",
+    "c": "çevreni değiştirebiliyorken tamamen iradene güvenmeyi bırak. dikkat dağıtıcıları ulaşamayacağın yerde tut, çalışma alanını önceden hazırla ve edinmek istediğin davranışları yapmayı kolaylaştır. çevren disiplini zorlaştırmamalı, kolaylaştırmalı."
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/6.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      300,
+      1000,
+      620
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 66,
+     "box": [
+      40,
+      305,
+      1000,
+      120
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      54,
+      480,
+      970,
+      440
+     ],
+     "largeur": 950
+    }
+   ],
+   "en": {
+    "t": "learn to tolerate boredom",
+    "c": "not everything worthwhile is exciting. sometimes you'll have to repeat the same exercises, read difficult material or work through something hard. but you have to resist the urge to reach for entertainment every time your brain gets uncomfortable."
+   },
+   "hu": {
+    "t": "tanuld meg elviselni az unalmat",
+    "c": "nem minden izgalmas, ami megéri. néha ugyanazokat a gyakorlatokat kell ismételned, nehéz anyagot kell olvasnod, vagy végig kell küzdened magad valami nehézen. de ellen kell állnod a késztetésnek, hogy szórakozás után nyúlj minden alkalommal, amikor az agyad kényelmetlenül érzi magát."
+   },
+   "sr": {
+    "t": "nauči da podneseš dosadu",
+    "c": "nije sve što vredi uzbudljivo. ponekad ćeš morati da ponavljaš iste vežbe, čitaš težak materijal ili da se probiješ kroz nešto teško. ali moraš da odoliš porivu da posegneš za zabavom svaki put kad tvom mozgu postane neprijatno."
+   },
+   "it": {
+    "t": "impara a tollerare la noia",
+    "c": "non tutto ciò che vale la pena è emozionante. a volte dovrai ripetere gli stessi esercizi, leggere materiale difficile o affrontare qualcosa di duro. ma devi resistere alla voglia di cercare un intrattenimento ogni volta che il tuo cervello si sente a disagio."
+   },
+   "ro": {
+    "t": "învață să tolerezi plictiseala",
+    "c": "nu tot ce merită e și captivant. uneori va trebui să repeți aceleași exerciții, să citești materiale dificile sau să treci prin ceva greu. dar trebuie să reziști tentației de a căuta distracție de fiecare dată când creierul tău se simte inconfortabil."
+   },
+   "pt-BR": {
+    "t": "aprenda a tolerar o tédio",
+    "c": "nem tudo que vale a pena é empolgante. às vezes você vai ter que repetir os mesmos exercícios, ler um material difícil ou encarar algo pesado. mas você precisa resistir à vontade de buscar entretenimento toda vez que o seu cérebro fica desconfortável."
+   },
+   "tr": {
+    "t": "sıkıntıya katlanmayı öğren",
+    "c": "değerli olan her şey heyecan verici değildir. bazen aynı alıştırmaları tekrarlaman, zor bir metni okuman ya da zor bir şeyin üstesinden gelmen gerekecek. ama beynin her rahatsız olduğunda eğlenceye uzanma dürtüsüne direnmek zorundasın."
+   }
+  },
+  {
+   "image": "images/source/7715300864579161362/7.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      40,
+      300,
+      1000,
+      640
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "taille": 66,
+     "box": [
+      40,
+      305,
+      1000,
+      130
+     ],
+     "largeur": 960
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      54,
+      480,
+      980,
+      460
+     ],
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "t": "avoid self-negotiating",
+    "c": "decide what needs to get done before the moment arrives. if you've committed to studying at 7 p.m., don't spend the next 20 minutes debating whether you're in the mood. the more you negotiate with yourself, the easier it becomes to abandon your own commitments."
+   },
+   "hu": {
+    "t": "ne alkudozz magaddal",
+    "c": "döntsd el előre, mit kell megcsinálnod, mielőtt eljön a pillanat. ha megfogadtad, hogy este 7-kor tanulsz, ne töltsd a következő 20 percet azzal, hogy azon vitatkozol magaddal, van-e kedved hozzá. minél többet alkudozol magaddal, annál könnyebb feladni a saját vállalásaidat."
+   },
+   "sr": {
+    "t": "ne pregovaraj sam sa sobom",
+    "c": "odluči šta treba da se uradi pre nego što dođe trenutak. ako si se obavezao da učiš u 19 h, ne provodi narednih 20 minuta raspravljajući da li si raspoložen. što više pregovaraš sa sobom, to ti je lakše da odustaneš od sopstvenih obaveza."
+   },
+   "it": {
+    "t": "smetti di negoziare con te stesso",
+    "c": "decidi cosa va fatto prima che arrivi il momento. se ti sei impegnato a studiare alle 19, non passare i 20 minuti successivi a chiederti se ne hai voglia. più negozi con te stesso, più diventa facile abbandonare i tuoi impegni."
+   },
+   "ro": {
+    "t": "nu mai negocia cu tine însuți",
+    "c": "decide ce trebuie făcut înainte să vină momentul. dacă ți-ai propus să înveți la 19:00, nu pierde următoarele 20 de minute dezbătând dacă ai chef. cu cât negociezi mai mult cu tine, cu atât devine mai ușor să renunți la propriile angajamente."
+   },
+   "pt-BR": {
+    "t": "pare de negociar com você mesmo",
+    "c": "decida o que precisa ser feito antes de o momento chegar. se você combinou consigo mesmo de estudar às 19h, não passe os próximos 20 minutos debatendo se está no clima. quanto mais você negocia consigo mesmo, mais fácil fica abandonar os próprios compromissos."
+   },
+   "tr": {
+    "t": "kendinle pazarlık yapma",
+    "c": "o an gelmeden neyin yapılması gerektiğine karar ver. akşam 7'de ders çalışmaya söz verdiysen, sonraki 20 dakikayı havanda olup olmadığını tartışarak geçirme. kendinle ne kadar çok pazarlık yaparsan, kendi verdiğin sözlerden vazgeçmek o kadar kolaylaşır."
+   }
+  }
+ ]
+}

@@ -64,6 +64,23 @@ export function EtiquetteRemakes({ etat, message, className }: { etat: EtatRemak
   );
 }
 
+/** 1017 : le podz n'a plus assez de remakes à faire ni de gagnants à décliner ; la phrase de l'OS en bulle. */
+export function EtiquetteAAgir({ raison, className }: { raison?: string | null; className?: string }) {
+  return (
+    <span
+      title={raison || undefined}
+      data-a-agir
+      className={cn(
+        "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-destructive/40 bg-destructive/10 px-2 py-0.5 text-[11px] font-semibold text-destructive",
+        className,
+      )}
+    >
+      <span className="size-1.5 rounded-full bg-destructive" aria-hidden />
+      À agir
+    </span>
+  );
+}
+
 /** Un compte TikTok, en lien. */
 export function LienCompte({ handle, className }: { handle: string; className?: string }) {
   return (

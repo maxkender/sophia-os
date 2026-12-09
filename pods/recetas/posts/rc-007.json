@@ -29,7 +29,7 @@
   "titre": "Yaralandım",
   "url": "https://www.tiktok.com/music/Yaralandım-6836424885317666818"
  },
- "notes": "Remake de son post « bu kilodan bu kiloya gelirken tercih ettiklerim » (@diyetteyz, 515,1 k vues, 4/11/2025, 6 slides), SANS IA. Sa couverture (sa balance 90,4 → 50,5 kg, ALTUS) n'est pas reprise ; sa phrase passe sur sa slide 2 (le muffin), qui devient la couverture (ses deux lignes et son « + » effacés). Sa slide 6 (pots de yaourt et paquet de marque) laissée de côté. Slides 3 à 5 : ses deux lignes (le plat calorique, l'alternative) effacées par la retouche « lettres » et réécrites dans les 7 langues, son « + » gardé. Slide Calyra AJOUTÉE à la fin (deux photos neuves de la banque). ÉTAT 04/12 : PAS LIVRÉ. Ses textes blancs posés sur du blanc (le yaourt de sa slide 4, l'assiette sous le gâteau de sa slide 2) : la retouche « lettres » y laisse des taches grises (son cerne gris clair), et un seuil plus large abîme le plat. À refaire autrement (recopie du yaourt, ou un autre post).",
+ "notes": "Remake de son post « bu kilodan bu kiloya gelirken tercih ettiklerim » (@diyetteyz, 515,1 k vues, 4/11/2025, 6 slides), SANS IA. Sa couverture (sa balance 90,4 → 50,5 kg, ALTUS) n'est pas reprise ; sa phrase passe sur sa slide 2 (le muffin), qui devient la couverture (ses deux lignes et son « + » effacés). Sa slide 6 (pots de yaourt et paquet de marque) laissée de côté. Slides 3 à 5 : ses deux lignes (le plat calorique, l'alternative) effacées par la retouche « lettres » et réécrites dans les 7 langues, son « + » gardé. Slide Calyra AJOUTÉE à la fin (deux photos neuves de la banque). ÉTAT 04/12 : PAS LIVRÉ. Ses textes blancs posés sur du blanc (le yaourt de sa slide 4, l'assiette sous le gâteau de sa slide 2) : la retouche « lettres » y laisse des taches grises (son cerne gris clair), et un seuil plus large abîme le plat. À refaire autrement (recopie du yaourt, ou un autre post). 09/12 : ses deux lignes passent en étiquettes blanches de TikTok (la zone `etiquette` couvre toute la leur : plus de taches grises sur le blanc), la slide Calyra aussi ; sur sa slide pizza, Coca-Cola, Hellmann’s et les étiquettes des boîtes et le sachet de sauce pixellisées (`flou`) ; LIVRÉ.",
  "images": {
   "images/source/7568807058519215368/2.jpg": {
    "source": "sa slide",
@@ -65,38 +65,26 @@
    "image": "images/source/7568807058519215368/2.jpg",
    "zones": [
     {
-     "id": "x1",
-     "type": "masque",
+     "id": "t1",
+     "type": "etiquette",
      "box": [
-      100,
-      844,
-      880,
-      96
+      256,
+      848,
+      576,
+      88
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     },
     {
-     "id": "x2",
-     "type": "masque",
+     "id": "t2",
+     "type": "etiquette",
      "box": [
-      100,
-      988,
-      880,
-      96
+      352,
+      992,
+      376,
+      88
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     },
     {
      "id": "plus",
@@ -112,83 +100,121 @@
       1080,
       960
      ]
-    },
-    {
-     "id": "t",
-     "type": "tiktok",
-     "box": [
-      80,
-      880,
-      920,
-      150
-     ],
-     "taille": 46,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "aucun",
-     "couleur": "lettres"
     }
    ],
    "es": {
-    "t": "mis cambios mientras\nbajaba de peso"
+    "t1": "mis cambios mientras",
+    "t2": "bajaba de peso"
    },
    "en": {
-    "t": "the swaps i made\nwhile losing weight"
+    "t1": "the swaps i made",
+    "t2": "while losing weight"
    },
    "hu": {
-    "t": "ezeket cseréltem le\nfogyás közben"
+    "t1": "ezeket cseréltem le",
+    "t2": "fogyás közben"
    },
    "sr": {
-    "t": "zamene koje sam pravila\ndok sam mršala"
+    "t1": "zamene koje sam pravila",
+    "t2": "dok sam mršala"
    },
    "it": {
-    "t": "i cambi che ho fatto\nmentre dimagrivo"
+    "t1": "i cambi che ho fatto",
+    "t2": "mentre dimagrivo"
    },
    "ro": {
-    "t": "înlocuirile pe care le-am făcut\ncând slăbeam"
+    "t1": "înlocuirile pe care le-am făcut",
+    "t2": "când slăbeam"
    },
    "pt-BR": {
-    "t": "as trocas que eu fiz\nenquanto emagrecia"
+    "t1": "as trocas que eu fiz",
+    "t2": "enquanto emagrecia"
    }
   },
   {
    "image": "images/source/7568807058519215368/3.jpg",
    "zones": [
     {
-     "id": "a",
-     "type": "tiktok",
+     "id": "f0",
+     "type": "flou",
      "box": [
-      100,
-      836,
-      880,
-      104
+      628,
+      0,
+      96,
+      44
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      524,
+      92,
+      72,
+      90
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      146,
+      186,
+      104,
+      54
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      780,
+      470,
+      60,
+      50
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      940,
+      550,
+      124,
+      64
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      926,
+      792,
+      154,
+      166
+     ]
+    },
+    {
+     "id": "a",
+     "type": "etiquette",
+     "box": [
+      204,
+      844,
+      672,
+      88
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     },
     {
      "id": "b",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
-      100,
-      988,
-      880,
-      104
+      260,
+      996,
+      560,
+      88
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     }
    ],
    "es": {
@@ -224,67 +250,91 @@
    "image": "images/source/7568807058519215368/4.jpg",
    "zones": [
     {
-     "id": "a",
-     "type": "tiktok",
+     "id": "a1",
+     "type": "etiquette",
      "box": [
-      100,
-      764,
-      880,
-      176
+      244,
+      772,
+      592,
+      84
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     },
     {
-     "id": "b",
-     "type": "tiktok",
+     "id": "a2",
+     "type": "etiquette",
      "box": [
-      100,
-      988,
-      880,
-      176
+      452,
+      856,
+      176,
+      80
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
+     "taille": 44
+    },
+    {
+     "id": "b1",
+     "type": "etiquette",
+     "box": [
+      228,
+      996,
+      624,
+      80
      ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
+    },
+    {
+     "id": "b2",
+     "type": "etiquette",
+     "box": [
+      388,
+      1076,
+      304,
+      80
+     ],
+     "taille": 44
     }
    ],
    "es": {
-    "a": "en lugar de pasta rellena\ncon mucha grasa",
-    "b": "versión de calabacín,\nrica y sana"
+    "a1": "en lugar de pasta rellena",
+    "a2": "con mucha grasa",
+    "b1": "versión de calabacín,",
+    "b2": "rica y sana"
    },
    "en": {
-    "a": "instead of greasy\nstuffed dumplings",
-    "b": "a zucchini version,\ntasty and healthy"
+    "a1": "instead of greasy",
+    "a2": "stuffed dumplings",
+    "b1": "a zucchini version,",
+    "b2": "tasty and healthy"
    },
    "hu": {
-    "a": "zsíros töltött\ntészta helyett",
-    "b": "cukkinis változat,\nfinom és egészséges"
+    "a1": "zsíros töltött",
+    "a2": "tészta helyett",
+    "b1": "cukkinis változat,",
+    "b2": "finom és egészséges"
    },
    "sr": {
-    "a": "umesto masnih\nmantija",
-    "b": "mantije od tikvica,\nukusne i zdrave"
+    "a1": "umesto masnih",
+    "a2": "mantija",
+    "b1": "mantije od tikvica,",
+    "b2": "ukusne i zdrave"
    },
    "it": {
-    "a": "invece dei ravioli\npieni di grassi",
-    "b": "una versione con zucchine,\nbuona e sana"
+    "a1": "invece dei ravioli",
+    "a2": "pieni di grassi",
+    "b1": "una versione con zucchine,",
+    "b2": "buona e sana"
    },
    "ro": {
-    "a": "în loc de colțunași\nplini de grăsime",
-    "b": "o variantă cu dovlecei,\ngustoasă și sănătoasă"
+    "a1": "în loc de colțunași",
+    "a2": "plini de grăsime",
+    "b1": "o variantă cu dovlecei,",
+    "b2": "gustoasă și sănătoasă"
    },
    "pt-BR": {
-    "a": "em vez de massa recheada\ngordurosa",
-    "b": "uma versão de abobrinha,\ngostosa e saudável"
+    "a1": "em vez de massa recheada",
+    "a2": "gordurosa",
+    "b1": "uma versão de abobrinha,",
+    "b2": "gostosa e saudável"
    }
   },
   {
@@ -292,66 +342,72 @@
    "zones": [
     {
      "id": "a",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
-      100,
-      836,
-      880,
-      104
+      244,
+      844,
+      600,
+      80
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
-     ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     },
     {
-     "id": "b",
-     "type": "tiktok",
+     "id": "b1",
+     "type": "etiquette",
      "box": [
-      100,
-      980,
-      880,
-      176
+      236,
+      984,
+      632,
+      76
      ],
-     "taille": 44,
-     "coupes": [
-      1080,
-      960
+     "taille": 44
+    },
+    {
+     "id": "b2",
+     "type": "etiquette",
+     "box": [
+      228,
+      1062,
+      664,
+      84
      ],
-     "efface": "masque",
-     "couleur": "lettres"
+     "taille": 44
     }
    ],
    "es": {
     "a": "en lugar de pasta con nata",
-    "b": "ensalada de pasta integral\nque te sacia por horas"
+    "b1": "ensalada de pasta integral",
+    "b2": "que te sacia por horas"
    },
    "en": {
     "a": "instead of creamy pasta",
-    "b": "a whole-wheat pasta salad\nthat keeps you full for hours"
+    "b1": "a whole-wheat pasta salad",
+    "b2": "that keeps you full for hours"
    },
    "hu": {
     "a": "tejszínes tészta helyett",
-    "b": "teljes kiőrlésű tésztasaláta,\nami órákig eltelít"
+    "b1": "teljes kiőrlésű tésztasaláta,",
+    "b2": "ami órákig eltelít"
    },
    "sr": {
     "a": "umesto testenine u pavlaci",
-    "b": "salata od integralne\ntestenine koja drži satima"
+    "b1": "salata od integralne",
+    "b2": "testenine koja drži satima"
    },
    "it": {
     "a": "invece della pasta alla panna",
-    "b": "un'insalata di pasta integrale\nche sazia per ore"
+    "b1": "un'insalata di pasta integrale",
+    "b2": "che sazia per ore"
    },
    "ro": {
     "a": "în loc de paste cu smântână",
-    "b": "o salată de paste integrale\ncare te ține sătulă ore întregi"
+    "b1": "o salată de paste integrale",
+    "b2": "care te ține sătulă ore întregi"
    },
    "pt-BR": {
     "a": "em vez de macarrão cremoso",
-    "b": "uma salada de macarrão integral\nque sustenta por horas"
+    "b1": "uma salada de macarrão integral",
+    "b2": "que sustenta por horas"
    }
   },
   {
@@ -385,7 +441,7 @@
     },
     {
      "id": "h",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       80,
       240,
@@ -407,14 +463,14 @@
     },
     {
      "id": "b",
-     "type": "tiktok",
+     "type": "etiquette",
      "box": [
       60,
       1530,
       960,
       270
      ],
-     "taille": 50
+     "taille": 48
     }
    ],
    "es": {

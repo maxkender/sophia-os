@@ -1,0 +1,541 @@
+{
+ "id": "aw-034",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@healthy_with_emma6/photo/7698680855316745505",
+  "vues": 12300,
+  "publie_le": "2026-10-20",
+  "accroche": "6 habitudes wellness qui font leurs effets au bout d'une semaine (validées par la science)"
+ },
+ "titre": {
+  "en": "6 wellness habits that help you wake up earlier in a week",
+  "fr": "6 habitudes wellness pour te lever plus tôt en une semaine",
+  "de": "6 wellness-gewohnheiten, mit denen du in einer woche früher aufwachst",
+  "it": "6 abitudini wellness per svegliarti prima in una settimana",
+  "hu": "6 wellness szokás, amitől egy hét alatt korábban ébredsz",
+  "ro": "6 obiceiuri wellness care te ajută să te trezești mai devreme într-o săptămână",
+  "el": "6 wellness συνήθειες για να ξυπνάς νωρίτερα σε μια βδομάδα"
+ },
+ "legendes": {
+  "en": "early mornings, the soft way ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "fr": "se lever tôt, en douceur ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "de": "früh aufstehen, ganz sanft ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "it": "svegliarsi presto, con dolcezza ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "hu": "korán kelni, gyengéden ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "ro": "trezitul devreme, cu blândețe ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving",
+  "el": "νωρίς το πρωί, με ήπιο τρόπο ☀️ #wellness #healthyhabits #thatgirl #morningroutine #slowliving"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Full test (boîte vide, aucun post prouvé à refaire ; rythme 2, jauge à 1 full test : ROUTINE §5.2). Pas d'angle de placement (node ../angle.mjs, 09/12). Famille « 6 habitudes wellness qui font leur effet au bout d'une semaine » de @healthy_with_emma6, sujet : se lever plus tôt. 7 slides, Calyra en 5e (variante V18 : un petit-déjeuner qui donne envie de se lever, photo repas-34.jpg, la vraie carte calories et macros de l'appli, sans logo). Faits vérifiés : la lumière du jour avance l'horloge interne (Wright et al., Current Biology 2013) ; la caféine prise 6 h avant le coucher réduit le sommeil (Drake et al., Journal of Clinical Sleep Medicine 2013) ; les écrans le soir retardent l'endormissement et l'horloge (Chang et al., PNAS 2015). Aucune promesse santé. Photos : banque de l'OS, sans célébrité, ni visage mis en avant, ni marque.",
+ "banque": {
+  "images/banque/wk-fenetre.jpg": "ed351bcb-097f-4d2e-a30b-147de6a0af2a",
+  "images/banque/wk-reveil.jpg": "0296a5ef-e4b3-44fc-a7dc-c2f2e74b88d0",
+  "images/banque/wk-rideaux.jpg": "d4ce5886-745b-4119-b251-c1a58283c1de",
+  "images/banque/wk-tisane.jpg": "3dfe3f15-90fa-46d9-b2be-8ccb9e29a2b6",
+  "images/banque/repas-34.jpg": "5db64621-088e-494c-bd0c-b198616cef28",
+  "images/banque/wk-lecture.jpg": "03299b03-4f96-4930-bff6-fd0f62a7bf1d",
+  "images/banque/wk-tenue.jpg": "773bc93d-9637-413c-9dbb-d260ed0d4611",
+  "images/banque/wk-matcha.jpg": "12c5d705-6d55-4f18-8c7a-0a3f1c7b3aa4"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/wk-fenetre.jpg",
+    "images/banque/wk-matcha.jpg"
+   ],
+   "en": {
+    "titre": "6 wellness habits that help you wake up earlier in a week",
+    "note": "(backed by science)"
+   },
+   "fr": {
+    "titre": "6 habitudes wellness pour te lever plus tôt en une semaine",
+    "note": "(validées par la science)"
+   },
+   "de": {
+    "titre": "6 wellness-gewohnheiten, mit denen du in einer woche früher aufwachst",
+    "note": "(wissenschaftlich belegt)"
+   },
+   "it": {
+    "titre": "6 abitudini wellness per svegliarti prima in una settimana",
+    "note": "(confermate dalla scienza)"
+   },
+   "hu": {
+    "titre": "6 wellness szokás, amitől egy hét alatt korábban ébredsz",
+    "note": "(tudományosan alátámasztva)"
+   },
+   "ro": {
+    "titre": "6 obiceiuri wellness care te ajută să te trezești mai devreme într-o săptămână",
+    "note": "(susținute de știință)"
+   },
+   "el": {
+    "titre": "6 wellness συνήθειες για να ξυπνάς νωρίτερα σε μια βδομάδα",
+    "note": "(με τη στήριξη της επιστήμης)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wk-reveil.jpg",
+   "en": {
+    "titre": "the _same alarm_, every day",
+    "intro": "yes, _even on weekends_",
+    "paragraphes": [
+     "a regular wake-up time helps your body clock _shift earlier_",
+     "move it _15 minutes_ at a time"
+    ],
+    "chute": "same time, _easier mornings_"
+   },
+   "fr": {
+    "titre": "le _même réveil_, chaque jour",
+    "intro": "oui, _même le week-end_",
+    "paragraphes": [
+     "une heure de lever régulière aide ton horloge interne _à avancer_",
+     "décale-le _de 15 minutes_ à la fois"
+    ],
+    "chute": "même heure, _matins plus faciles_"
+   },
+   "de": {
+    "titre": "der _gleiche wecker_, jeden tag",
+    "intro": "ja, _auch am wochenende_",
+    "paragraphes": [
+     "eine feste aufstehzeit hilft deiner inneren uhr, _früher zu ticken_",
+     "verschieb ihn _um 15 minuten_ auf einmal"
+    ],
+    "chute": "gleiche zeit, _leichtere morgen_"
+   },
+   "it": {
+    "titre": "la _stessa sveglia_, ogni giorno",
+    "intro": "sì, _anche nel weekend_",
+    "paragraphes": [
+     "un orario fisso aiuta il tuo orologio interno _ad anticiparsi_",
+     "spostala _di 15 minuti_ alla volta"
+    ],
+    "chute": "stessa ora, _mattine più facili_"
+   },
+   "hu": {
+    "titre": "_ugyanaz az ébresztő_, minden nap",
+    "intro": "igen, _hétvégén is_",
+    "paragraphes": [
+     "a rendszeres kelés segít a belső órádnak _korábbra állni_",
+     "told _15 percenként_"
+    ],
+    "chute": "ugyanakkor, _könnyebb reggelek_"
+   },
+   "ro": {
+    "titre": "_aceeași alarmă_, în fiecare zi",
+    "intro": "da, _chiar și în weekend_",
+    "paragraphes": [
+     "o oră fixă de trezire îți ajută ceasul intern _să se mute mai devreme_",
+     "mut-o _cu câte 15 minute_"
+    ],
+    "chute": "aceeași oră, _dimineți mai ușoare_"
+   },
+   "el": {
+    "titre": "το _ίδιο ξυπνητήρι_, κάθε μέρα",
+    "intro": "ναι, _και τα σαββατοκύριακα_",
+    "paragraphes": [
+     "μια σταθερή ώρα ξυπνήματος βοηθά το βιολογικό σου ρολόι _να πάει νωρίτερα_",
+     "μετακίνησέ το _15 λεπτά_ τη φορά"
+    ],
+    "chute": "ίδια ώρα, _πιο εύκολα πρωινά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wk-rideaux.jpg",
+   "en": {
+    "titre": "open the curtains _first thing_",
+    "intro": "before _you check anything_",
+    "paragraphes": [
+     "morning daylight helps set your body clock _earlier_",
+     "your coffee _by the window_"
+    ],
+    "chute": "light first, _phone later_"
+   },
+   "fr": {
+    "titre": "ouvre les rideaux _en premier_",
+    "intro": "avant _de regarder quoi que ce soit_",
+    "paragraphes": [
+     "la lumière du matin aide à régler ton horloge interne _plus tôt_",
+     "ton café _près de la fenêtre_"
+    ],
+    "chute": "la lumière d'abord, _le téléphone après_"
+   },
+   "de": {
+    "titre": "zieh _zuerst_ die vorhänge auf",
+    "intro": "bevor _du irgendwas checkst_",
+    "paragraphes": [
+     "morgenlicht hilft, deine innere uhr _früher zu stellen_",
+     "dein kaffee _am fenster_"
+    ],
+    "chute": "erst licht, _dann handy_"
+   },
+   "it": {
+    "titre": "apri le tende _per prima cosa_",
+    "intro": "prima _di controllare qualsiasi cosa_",
+    "paragraphes": [
+     "la luce del mattino aiuta a regolare il tuo orologio interno _prima_",
+     "il caffè _vicino alla finestra_"
+    ],
+    "chute": "prima la luce, _poi il telefono_"
+   },
+   "hu": {
+    "titre": "húzd el a függönyt _elsőként_",
+    "intro": "mielőtt _bármit megnéznél_",
+    "paragraphes": [
+     "a reggeli fény segít _korábbra állítani_ a belső órádat",
+     "a kávéd _az ablaknál_"
+    ],
+    "chute": "előbb fény, _aztán telefon_"
+   },
+   "ro": {
+    "titre": "trage draperiile _primul lucru_",
+    "intro": "înainte _să verifici ceva_",
+    "paragraphes": [
+     "lumina dimineții te ajută să-ți setezi ceasul intern _mai devreme_",
+     "cafeaua _lângă fereastră_"
+    ],
+    "chute": "întâi lumina, _apoi telefonul_"
+   },
+   "el": {
+    "titre": "άνοιξε τις κουρτίνες _πρώτα απ' όλα_",
+    "intro": "πριν _κοιτάξεις οτιδήποτε_",
+    "paragraphes": [
+     "το πρωινό φως βοηθά να ρυθμιστεί το ρολόι σου _νωρίτερα_",
+     "ο καφές σου _δίπλα στο παράθυρο_"
+    ],
+    "chute": "πρώτα φως, _μετά κινητό_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wk-tisane.jpg",
+   "en": {
+    "titre": "herbal tea _after 2pm_",
+    "intro": "coffee is _a morning thing_",
+    "paragraphes": [
+     "caffeine even 6 hours before bed can _cut your sleep short_",
+     "ginger and lemon, _zero caffeine_"
+    ],
+    "chute": "switch the cup, _keep the ritual_"
+   },
+   "fr": {
+    "titre": "une tisane _après 14 h_",
+    "intro": "le café, _c'est le matin_",
+    "paragraphes": [
+     "de la caféine même 6 h avant le coucher peut _raccourcir ton sommeil_",
+     "gingembre et citron, _zéro caféine_"
+    ],
+    "chute": "change de tasse, _garde le rituel_"
+   },
+   "de": {
+    "titre": "kräutertee _ab 14 uhr_",
+    "intro": "kaffee ist _was für morgens_",
+    "paragraphes": [
+     "koffein sogar 6 stunden vor dem schlafen kann _deinen schlaf verkürzen_",
+     "ingwer und zitrone, _null koffein_"
+    ],
+    "chute": "tausch die tasse, _nicht das ritual_"
+   },
+   "it": {
+    "titre": "tisana _dopo le 14_",
+    "intro": "il caffè è _roba da mattina_",
+    "paragraphes": [
+     "la caffeina anche 6 ore prima di dormire può _accorciarti il sonno_",
+     "zenzero e limone, _zero caffeina_"
+    ],
+    "chute": "cambia tazza, _tieni il rituale_"
+   },
+   "hu": {
+    "titre": "gyógytea _délután 2 után_",
+    "intro": "a kávé _reggelre való_",
+    "paragraphes": [
+     "a koffein még lefekvés előtt 6 órával is _megrövidítheti az alvásod_",
+     "gyömbér és citrom, _nulla koffein_"
+    ],
+    "chute": "cseréld a bögrét, _maradjon a rituálé_"
+   },
+   "ro": {
+    "titre": "ceai de plante _după ora 14_",
+    "intro": "cafeaua e _de dimineață_",
+    "paragraphes": [
+     "cofeina chiar și cu 6 ore înainte de culcare îți poate _scurta somnul_",
+     "ghimbir și lămâie, _zero cofeină_"
+    ],
+    "chute": "schimbă cana, _păstrează ritualul_"
+   },
+   "el": {
+    "titre": "τσάι βοτάνων _μετά τις 2_",
+    "intro": "ο καφές είναι _για το πρωί_",
+    "paragraphes": [
+     "η καφεΐνη ακόμα και 6 ώρες πριν τον ύπνο μπορεί _να σου κόψει ύπνο_",
+     "τζίντζερ και λεμόνι, _μηδέν καφεΐνη_"
+    ],
+    "chute": "άλλαξε κούπα, _κράτα το τελετουργικό_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-34.jpg",
+   "en": {
+    "titre": "a breakfast _worth getting up for_",
+    "intro": "i get up faster when _something good is waiting_",
+    "paragraphes": [
+     "yogurt, granola and berries keep me full _until lunch_",
+     "my tip: one photo in the Calyra app shows me _the calories and macros_ of my bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "un petit-déj _qui donne envie de se lever_",
+    "intro": "je me lève plus vite quand _un bon truc m'attend_",
+    "paragraphes": [
+     "yaourt, granola et fruits rouges me tiennent _jusqu'au déjeuner_",
+     "mon tip : une photo dans l'appli Calyra me montre _les calories et macros_ de mon bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "ein frühstück, _für das sich aufstehen lohnt_",
+    "intro": "ich stehe schneller auf, wenn _was gutes wartet_",
+    "paragraphes": [
+     "joghurt, granola und beeren halten mich _bis mittags satt_",
+     "mein tipp: ein foto in der Calyra-App zeigt mir _die kalorien und makros_ meiner bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "una colazione _per cui vale la pena alzarsi_",
+    "intro": "mi alzo prima quando _mi aspetta qualcosa di buono_",
+    "paragraphes": [
+     "yogurt, granola e frutti di bosco mi saziano _fino a pranzo_",
+     "il mio tip: una foto nell'app Calyra mi mostra _calorie e macro_ della mia bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "egy reggeli, _amiért érdemes felkelni_",
+    "intro": "gyorsabban kelek, ha _valami finom vár_",
+    "paragraphes": [
+     "joghurt, granola és bogyók _ebédig jóllakatnak_",
+     "a tippem: egy fotó a Calyra alkalmazásban megmutatja _a tálam kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "un mic dejun _pentru care merită să te trezești_",
+    "intro": "mă trezesc mai repede când _mă așteaptă ceva bun_",
+    "paragraphes": [
+     "iaurtul, granola și fructele de pădure mă țin sătulă _până la prânz_",
+     "sfatul meu: o poză în aplicația Calyra îmi arată _caloriile și macro-urile_ din bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "ένα πρωινό _που αξίζει να σηκωθείς_",
+    "intro": "σηκώνομαι πιο γρήγορα όταν _με περιμένει κάτι καλό_",
+    "paragraphes": [
+     "γιαούρτι, granola και μούρα με χορταίνουν _ως το μεσημέρι_",
+     "το tip μου: μία φωτο στην εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του μπολ μου"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wk-lecture.jpg",
+   "en": {
+    "titre": "a book, _not your phone_",
+    "intro": "the last 20 minutes _in bed_",
+    "paragraphes": [
+     "screens in bed can keep you up _later than you think_",
+     "one chapter, _then lights off_"
+    ],
+    "chute": "read, _don't scroll_"
+   },
+   "fr": {
+    "titre": "un livre, _pas ton téléphone_",
+    "intro": "les 20 dernières minutes _au lit_",
+    "paragraphes": [
+     "les écrans au lit peuvent te garder éveillée _plus tard que tu crois_",
+     "un chapitre, _puis lumière éteinte_"
+    ],
+    "chute": "lis, _ne scrolle pas_"
+   },
+   "de": {
+    "titre": "ein buch, _nicht dein handy_",
+    "intro": "die letzten 20 minuten _im bett_",
+    "paragraphes": [
+     "bildschirme im bett halten dich _länger wach, als du denkst_",
+     "ein kapitel, _dann licht aus_"
+    ],
+    "chute": "lesen, _nicht scrollen_"
+   },
+   "it": {
+    "titre": "un libro, _non il telefono_",
+    "intro": "gli ultimi 20 minuti _a letto_",
+    "paragraphes": [
+     "gli schermi a letto possono tenerti sveglia _più a lungo di quanto pensi_",
+     "un capitolo, _poi luce spenta_"
+    ],
+    "chute": "leggi, _non scrollare_"
+   },
+   "hu": {
+    "titre": "egy könyv, _nem a telefon_",
+    "intro": "az utolsó 20 perc _az ágyban_",
+    "paragraphes": [
+     "az ágyban nézett képernyő _tovább ébren tart_, mint hinnéd",
+     "egy fejezet, _aztán lámpaoltás_"
+    ],
+    "chute": "olvass, _ne görgess_"
+   },
+   "ro": {
+    "titre": "o carte, _nu telefonul_",
+    "intro": "ultimele 20 de minute _în pat_",
+    "paragraphes": [
+     "ecranele în pat te pot ține trează _mai mult decât crezi_",
+     "un capitol, _apoi stingi lumina_"
+    ],
+    "chute": "citește, _nu da scroll_"
+   },
+   "el": {
+    "titre": "ένα βιβλίο, _όχι το κινητό_",
+    "intro": "τα τελευταία 20 λεπτά _στο κρεβάτι_",
+    "paragraphes": [
+     "οι οθόνες στο κρεβάτι σε κρατούν ξύπνια _περισσότερο απ' όσο νομίζεις_",
+     "ένα κεφάλαιο, _μετά φώτα σβηστά_"
+    ],
+    "chute": "διάβασε, _μην σκρολάρεις_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wk-tenue.jpg",
+   "en": {
+    "titre": "lay out _tomorrow's outfit_",
+    "intro": "the night before, _in 2 minutes_",
+    "paragraphes": [
+     "fewer choices in the morning make getting up _feel lighter_",
+     "bag packed, _keys by the door_"
+    ],
+    "chute": "future you _says thanks_"
+   },
+   "fr": {
+    "titre": "prépare _ta tenue du lendemain_",
+    "intro": "la veille, _en 2 minutes_",
+    "paragraphes": [
+     "moins de choix le matin, et se lever _paraît plus léger_",
+     "sac prêt, _clés près de la porte_"
+    ],
+    "chute": "la toi de demain _te dit merci_"
+   },
+   "de": {
+    "titre": "leg _dein outfit für morgen_ raus",
+    "intro": "am abend davor, _in 2 minuten_",
+    "paragraphes": [
+     "weniger entscheidungen am morgen machen das aufstehen _leichter_",
+     "tasche gepackt, _schlüssel an der tür_"
+    ],
+    "chute": "dein zukunfts-ich _sagt danke_"
+   },
+   "it": {
+    "titre": "prepara _l'outfit di domani_",
+    "intro": "la sera prima, _in 2 minuti_",
+    "paragraphes": [
+     "meno scelte al mattino rendono l'alzarsi _più leggero_",
+     "borsa pronta, _chiavi vicino alla porta_"
+    ],
+    "chute": "la te di domani _ringrazia_"
+   },
+   "hu": {
+    "titre": "készítsd ki _a holnapi szettet_",
+    "intro": "előző este, _2 perc alatt_",
+    "paragraphes": [
+     "kevesebb döntés reggel, és a felkelés _könnyebbnek tűnik_",
+     "táska bepakolva, _kulcs az ajtónál_"
+    ],
+    "chute": "a holnapi éned _megköszöni_"
+   },
+   "ro": {
+    "titre": "pregătește _ținuta de mâine_",
+    "intro": "cu o seară înainte, _în 2 minute_",
+    "paragraphes": [
+     "mai puține alegeri dimineața fac trezitul _mai ușor_",
+     "geanta gata, _cheile lângă ușă_"
+    ],
+    "chute": "tu cea de mâine _îți mulțumește_"
+   },
+   "el": {
+    "titre": "ετοίμασε _το αυριανό σου outfit_",
+    "intro": "από το προηγούμενο βράδυ, _σε 2 λεπτά_",
+    "paragraphes": [
+     "λιγότερες επιλογές το πρωί κάνουν το ξύπνημα _πιο ανάλαφρο_",
+     "τσάντα έτοιμη, _κλειδιά στην πόρτα_"
+    ],
+    "chute": "η αυριανή εσύ _σε ευχαριστεί_"
+   },
+   "cadrage": {
+    "x": 0
+   }
+  }
+ ]
+}

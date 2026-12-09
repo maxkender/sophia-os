@@ -2,7 +2,7 @@
 
 La boîte (règle du 6/12, 0986) liste 116 de ses posts à 10 k vues ou plus. Presque tous montrent des produits de marque ou une enseigne (Aldi, Tesco, Greggs, M&S, McDonald's…), sa méthode, ou du médical : ce podz ne les refait pas (`AGENT.md`, `pods/CALYRA.md`). À écarter par un admin (`podz_ecarter('yesmethod', '<lien>', '<raison>')`), sinon la boîte les propose chaque jour et bloque les full tests.
 
-Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12).
+Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12), ym-007, ym-008 (slides de texte en Glacial, 08/12).
 
 | Vues | Post | Raison |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7507571937846103318 | produits de marque |
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7512530603867114774 | produits de marque ou enseigne (légende : « An easy non ultra-processed snack idea for you! Quick, easy, a source ») |
 | 12 k | https://www.tiktok.com/@theyesmethod/photo/7473221416951794966 | Tesco + slide de sa méthode (The Yes Diet) (planche vue) |
-| 11 k | https://www.tiktok.com/@theyesmethod/photo/7579349808066907414 | slides de texte, police Glacial (pas la nôtre) : faisable si on ajoute la police |
+| 11 k | https://www.tiktok.com/@theyesmethod/photo/7579349808066907414 | REFAIT : ym-007 (Glacial ajoutée) |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7484983901249899778 | produits de marque ou enseigne (légende : « Low calorie lunch options from Starbucks. If using The Yes Diet - thes ») |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7565527127144189187 | produits de marque ou enseigne (légende : « Easy and quick snacks to help reduce your food noise. I know I’ve been ») |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7531288320224152854 | produits de marque ou enseigne (légende : « How to find out the correct calories in your Chinese takeaway this wee ») |
@@ -114,7 +114,7 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7439801441260260640 | paquets de marque (air-fryer) |
 | 11 k | https://www.tiktok.com/@theyesmethod/photo/7488780426614459670 | échanges de produits de marque |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7683254160237530390 | paquets Tesco, chips de marque |
-| 10 k | https://www.tiktok.com/@theyesmethod/photo/7589766474735193367 | slides de texte, police Glacial : faisable fin décembre si on ajoute la police |
+| 10 k | https://www.tiktok.com/@theyesmethod/photo/7589766474735193367 | REFAIT : ym-008 |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7509198400273894678 | sa méthode ou son appli (légende : « GLP-1 is a gut hormone that regulates appetite, satiety and blood suga ») |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7416373933307464992 | paquets de marque (Pizza Express, McCain) (planche vue) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7563924161580633366 | photos d'elle (avant/après, perte chiffrée « 77lb ») |

@@ -18,7 +18,8 @@
   "hr": "Slike koje djeluju kao zbogom",
   "lv": "Gleznas, kas izskatās pēc atvadām",
   "ro": "Tablouri care par un rămas-bun",
-  "pt-BR": "Pinturas que parecem uma despedida"
+  "pt-BR": "Pinturas que parecem uma despedida",
+  "cs": "Obrazy jako loučení"
  },
  "legendes": {
   "en": "#arthistory #painting #vangogh #rembrandt #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vangogh #rembrandt #muzej",
   "lv": "#mākslasvēsture #glezniecība #vangogh #rembrandt #muzejs",
   "ro": "#istoriaartei #pictură #vangogh #rembrandt #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vangogh #rembrandt #museu"
+  "pt-BR": "#históriadaarte #pintura #vangogh #rembrandt #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #rembrandt #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem uma despedida"
+   },
+   "cs": {
+    "titre": "Obrazy jako loučení"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Rosas",
     "texte": "foi pintado em maio de 1890, nos últimos dias de Van Gogh no asilo de Saint-Rémy, pouco antes de ele partir para Auvers. Ele morreu dois meses depois. As rosas eram cor-de-rosa; o pigmento vermelho desbotou, e hoje elas parecem quase brancas.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Růže",
+    "texte": "byly namalovány v květnu 1890, v Van Goghových posledních dnech v ústavu v Saint-Rémy, těsně před odjezdem do Auvers. O dva měsíce později zemřel. Růže byly růžové; červený pigment vybledl a dnes vypadají skoro bílé.",
     "artiste": "Vincent van Gogh"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "A família Monet no jardim",
     "texte": "mostra Camille Monet e o filho descansando na grama em Argenteuil, no verão de 1874, enquanto Monet cuida do jardim. Manet o pintou numa tarde, e Renoir chegou e pintou a mesma cena ao lado dele. Camille morreu cinco anos depois, aos 32.",
     "artiste": "Édouard Manet"
+   },
+   "cs": {
+    "titre": "Rodina Monetových v zahradě",
+    "texte": "ukazuje Camille Monetovou se synem odpočívající na trávě v Argenteuil v létě 1874, zatímco Monet obdělává zahradu. Manet ji namaloval za jedno odpoledne a Renoir dorazil a namaloval stejnou scénu vedle něj. Camille zemřela o pět let později, v 32 letech.",
+    "artiste": "Édouard Manet"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Bolhas de sabão",
     "texte": "é um jovem soprando uma bolha prestes a estourar. Na época de Chardin, uma bolha de sabão queria dizer uma coisa: como a vida é curta. Ele pintou a cena pelo menos três vezes por volta de 1733.",
     "artiste": "Jean-Siméon Chardin"
+   },
+   "cs": {
+    "titre": "Mýdlové bubliny",
+    "texte": "je mladý muž, který fouká bublinu, jež se chystá prasknout. Za Chardinovy doby znamenala mýdlová bublina jedno: jak je život krátký. Scénu namaloval nejméně třikrát kolem roku 1733.",
+    "artiste": "Jean-Siméon Chardin"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "Autorretrato",
     "texte": "foi pintado em 1660, quando Rembrandt tinha 54 anos e tinha perdido quase tudo: a casa e a coleção tinham sido vendidas depois da falência. Ele nos olha sem esconder nada. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
+    "artiste": "Rembrandt"
+   },
+   "cs": {
+    "titre": "Autoportrét",
+    "texte": "byl namalován roku 1660, kdy bylo Rembrandtovi 54 a přišel téměř o všechno: po bankrotu byly prodány jeho dům i sbírka. Dívá se na nás, aniž by cokoli skrýval. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
     "artiste": "Rembrandt"
    }
   }

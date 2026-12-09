@@ -9,7 +9,9 @@
     "ro": "mituri mai tari decât orice film",
     "tr": "her filmden daha iyi olan mitler",
     "hu": "ősi mítoszok, amik jobbak bármi filmnél",
-    "fr": "mythes plus dingues que tous les films"
+    "fr": "mythes plus dingues que tous les films",
+    "pl": "mity, które są lepsze niż jakikolwiek film",
+    "sk": "mýty, ktoré sú lepšie ako akýkoľvek film"
   },
   "legendes": {
     "en": "these stories are thousands of years old and still better than most things u'll watch this year.\n\ngreek myths, norse myths, egyptian myths, myths from everywhere else and the creatures they left behind.\n\npick one and read the original story tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #history #learning #curiosity #studytok",
@@ -19,7 +21,9 @@
     "ro": "poveștile astea au mii de ani și tot sunt mai bune decât majoritatea lucrurilor pe care o să le vezi anul ăsta.\n\nmituri grecești, nordice, egiptene, mituri din restul lumii și creaturile pe care ni le-au lăsat.\n\nalege unul și citește diseară povestea originală.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #curiozitati #romania",
     "tr": "bu hikâyeler binlerce yıllık ve hâlâ bu yıl izleyeceğin çoğu şeyden daha iyi.\n\nyunan mitleri, iskandinav mitleri, mısır mitleri, dünyanın geri kalanından mitler ve geride bıraktıkları yaratıklar.\n\nbirini seç ve bu gece orijinal hikâyeyi oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #tarih #keşfet",
     "hu": "ezek a történetek több ezer évesek, és még mindig jobbak a legtöbb dolognál, amit idén megnézel.\n\ngörög, skandináv és egyiptomi mítoszok, mítoszok a világ minden tájáról, és a lények, amiket hátrahagytak.\n\nválassz egyet, és olvasd el ma este az eredeti történetet.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #történelem #magyartiktok #studytok #learning",
-    "fr": "ces histoires ont des milliers d'années et elles sont encore meilleures que la plupart des trucs que tu vas regarder cette année.\n\nles mythes grecs, nordiques, égyptiens, ceux du reste du monde et les créatures qu'ils nous ont laissées.\n\nchoisis-en un et lis l'histoire originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #histoire #apprendresurtiktok #studytok #learning"
+    "fr": "ces histoires ont des milliers d'années et elles sont encore meilleures que la plupart des trucs que tu vas regarder cette année.\n\nles mythes grecs, nordiques, égyptiens, ceux du reste du monde et les créatures qu'ils nous ont laissées.\n\nchoisis-en un et lis l'histoire originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #histoire #apprendresurtiktok #studytok #learning",
+    "pl": "te historie mają tysiące lat i nadal są lepsze niż większość rzeczy, które obejrzysz w tym roku.\n\nmity greckie, nordyckie, egipskie, mity z całego świata i stworzenia, które po sobie zostawiły.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginalną historię.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #historia #ciekawostki",
+    "sk": "tieto príbehy majú tisíce rokov a stále sú lepšie než väčšina vecí, čo tento rok uvidíš.\n\ngrécke mýty, severské mýty, egyptské mýty, mýty odinakiaľ a tvory, ktoré po sebe zanechali.\n\nvyber si jeden a prečítaj si ten pôvodný príbeh ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #history #learning #curiosity #studytok #slovensko #skola"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -80,6 +84,14 @@
       "fr": {
         "titre": "mythes plus dingues\nque tous les films",
         "sous_titre": "plus vieux que toute histoire"
+      },
+      "pl": {
+        "titre": "mity, które są lepsze\nniż jakikolwiek film",
+        "sous_titre": "starsze niż każda historia"
+      },
+      "sk": {
+        "titre": "mýty, ktoré sú lepšie\nako akýkoľvek film",
+        "sous_titre": "staršie než každý príbeh"
       }
     },
     {
@@ -216,6 +228,40 @@
           "Narcisse",
           "Écho",
           "Cheval de Troie",
+          "Atlas",
+          "Arachné"
+        ]
+      },
+      "pl": {
+        "titre": "Mity greckie",
+        "sujets": [
+          "Puszka Pandory",
+          "Odyseja",
+          "Persefona i pory roku",
+          "Ikar",
+          "Orfeusz i Eurydyka",
+          "Prometeusz",
+          "Prace Heraklesa",
+          "Narcyz",
+          "Echo",
+          "Koń trojański",
+          "Atlas",
+          "Arachne"
+        ]
+      },
+      "sk": {
+        "titre": "Grécke mýty",
+        "sujets": [
+          "Pandorina skrinka",
+          "Odysea",
+          "Persefona a ročné obdobia",
+          "Ikaros",
+          "Orfeus a Eurydika",
+          "Prométheus",
+          "Dvanásť prác Herakla",
+          "Narcis",
+          "Echo",
+          "Trójsky kôň",
           "Atlas",
           "Arachné"
         ]
@@ -358,6 +404,40 @@
           "Sleipnir",
           "Fenrir"
         ]
+      },
+      "pl": {
+        "titre": "Mity nordyckie",
+        "sujets": [
+          "Yggdrasil",
+          "Kruki Odyna",
+          "Młot Thora",
+          "Loki",
+          "Walhalla",
+          "Dziewięć światów",
+          "Ragnarök",
+          "Walkirie",
+          "Freja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
+      },
+      "sk": {
+        "titre": "Severské mýty",
+        "sujets": [
+          "Yggdrasil",
+          "Odinove havrany",
+          "Thorovo kladivo",
+          "Loki",
+          "Valhalla",
+          "Deväť svetov",
+          "Ragnarök",
+          "Valkýry",
+          "Freyja",
+          "Bifröst",
+          "Sleipnir",
+          "Fenrir"
+        ]
       }
     },
     {
@@ -416,6 +496,20 @@
         "paragraphes": [
           "avant de dormir, je lis pas que des mythes. chaque soir je fais une courte leçon sur Sophia: histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "elles sont écrites par de vrais profs, avec un petit quiz après. honnêtement, une partie de l'histoire est plus folle que les mythes."
+        ]
+      },
+      "pl": {
+        "titre": "jedna lekcja na noc",
+        "paragraphes": [
+          "nie czytam przed snem samych mitów. co wieczór robię jedną krótką lekcję w apce Sophia: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "lekcje piszą prawdziwi profesorowie, a po nich jest mały quiz. szczerze, część historii jest dzikszą jazdą niż same mity."
+        ]
+      },
+      "sk": {
+        "titre": "jedna lekcia za noc",
+        "paragraphes": [
+          "pred spaním nečítam len mýty. každý večer spravím jednu krátku lekciu v aplikácii Sophia: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "píšu ich skutoční profesori a po každej je malý kvíz. úprimne, niektoré dejiny sú ešte divokejšie než všetky tie mýty."
         ]
       }
     },
@@ -547,6 +641,38 @@
           "Le scarabée",
           "Pierre benben",
           "Maât"
+        ]
+      },
+      "pl": {
+        "titre": "Mity egipskie",
+        "sujets": [
+          "Łódź słoneczna Re",
+          "Ozyrys i Izyda",
+          "Anubis",
+          "Ważenie serca",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Księga umarłych",
+          "Skarabeusz",
+          "Kamień Benben",
+          "Maat"
+        ]
+      },
+      "sk": {
+        "titre": "Egyptské mýty",
+        "sujets": [
+          "Slnečná loď boha Ra",
+          "Osiris a Isis",
+          "Anubis",
+          "Vážanie srdca",
+          "Thot",
+          "Bastet",
+          "Horus",
+          "Kniha mŕtvych",
+          "Skarabeus",
+          "Kameň Benben",
+          "Maat"
         ]
       }
     },
@@ -687,6 +813,40 @@
           "Serpent arc-en-ciel",
           "Pélé"
         ]
+      },
+      "pl": {
+        "titre": "Mity z całego świata",
+        "sujets": [
+          "Epos o Gilgameszu",
+          "Czas Snu",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Król Małp",
+          "Anansi, pająk",
+          "Māui",
+          "Ramajana",
+          "Baba Jaga",
+          "Selkie",
+          "Tęczowy Wąż",
+          "Pele"
+        ]
+      },
+      "sk": {
+        "titre": "Mýty z celého sveta",
+        "sujets": [
+          "Epos o Gilgamešovi",
+          "Čas snenia",
+          "Amaterasu",
+          "Quetzalcoatl",
+          "Kráľ opíc",
+          "Pavúk Anansi",
+          "Maui",
+          "Rámájana",
+          "Baba Jaga",
+          "Selkie",
+          "Dúhový had",
+          "Pele"
+        ]
       }
     },
     {
@@ -826,6 +986,40 @@
           "Qilin",
           "Oiseau-tonnerre"
         ]
+      },
+      "pl": {
+        "titre": "Mityczne stworzenia",
+        "sujets": [
+          "Smoki",
+          "Feniks",
+          "Jednorożce",
+          "Kraken",
+          "Syreny",
+          "Gryfy",
+          "Minotaur",
+          "Pegaz",
+          "Sfinks",
+          "Kitsune",
+          "Qilin",
+          "Ptak Gromu"
+        ]
+      },
+      "sk": {
+        "titre": "Mýtické tvory",
+        "sujets": [
+          "Draky",
+          "Fénix",
+          "Jednorožce",
+          "Kraken",
+          "Morské panny",
+          "Grify",
+          "Minotaurus",
+          "Pegas",
+          "Sfinga",
+          "Kitsune",
+          "Qilin",
+          "Hromový vták"
+        ]
       }
     },
     {
@@ -861,6 +1055,14 @@
       "fr": {
         "texte": "enregistre ça, puis choisis un mythe. lis la version la plus ancienne que tu trouves, pas celle du film.",
         "gras": "OU.. continue de croire que les mythes, c'est pour les enfants."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden mit. przeczytaj najstarszą wersję, jaką uda ci się znaleźć, a nie tę z filmu.",
+        "gras": "ALBO.. dalej myśl, że mity są tylko dla dzieci."
+      },
+      "sk": {
+        "texte": "ulož si to a pre dnešok si vyber jeden mýtus. prečítaj si jeho najstaršiu verziu, nie tú filmovú.",
+        "gras": "ALEBO.. ďalej si mysli, že mýty sú len pre deti."
       }
     }
   ]

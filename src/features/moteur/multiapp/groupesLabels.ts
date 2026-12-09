@@ -43,55 +43,30 @@ export const THEME_ATTENDU: Readonly<Record<string, { theme: ThemeMots; suffixe:
 };
 
 /**
- * Les thèmes dont les comptes prennent des @ variés (une forme différente à
- * chaque compte, le thème dans moins d'un @ sur cinq, toujours un nombre) au
- * lieu de `prenom.mot123`, avec quelques exemples de ce que ça donne. Les
- * mêmes thèmes que `THEMES_VARIES` du moteur (persona_identite.ts) : un test
- * le vérifie.
+ * Quelques @ comme le moteur en tire (persona_handle.ts, 08/12) : les mêmes
+ * pour tous les thèmes, puisque le thème ne touche plus le @. Une base parmi
+ * huit sortes, des déformations, parfois un séparateur, un nombre une fois sur
+ * deux.
  */
-export const EXEMPLES_VARIES: Readonly<Partial<Record<ThemeMots, readonly string[]>>> = {
-  running: ["emma.mrtn04", "itsleaa217", "clara_bonnet482", "lou2003.sunday", "slow.mornings914"],
-  art: ["chloe.drnd07", "ines.museum2002", "itsjulia318", "sunday.frames461", "lou_canvas88"],
-  nutrition: ["emma.mrtn04", "itsleaa217", "theo.meals2001", "sunday.bowls461", "lou_kitchen88"],
-};
-
-/** Un @ d'exemple par thème, pour montrer à quoi ressembleront les comptes du label. */
-export const EXEMPLE_HANDLE: Readonly<Record<ThemeMots, string>> = {
-  running: "emma.mrtn04",
-  art: "chloe.drnd07",
-  nutrition: "theo.meals2001",
-  etude: "lea.revisions318",
-  carriere: "emma.career204",
-  psycho: "noah.mind611",
-  philo: "marc.stoic530",
-  alpha_male: "jakob.discipline473",
-  smart_girl: "lena.books129",
-  clean_girl: "mia.glow385",
-  cinema: "leo.cinema742",
-  anciens: "max.history356",
-  default: "lea.culture218",
-};
+export const EXEMPLES_HANDLES: readonly string[] = ["lenaaa", "magda.k", "zeyla04", "kiki_mrtn", "its.julia7", "slowmornings"];
 
 /**
  * L'identité que le nom d'un label donne à ses comptes, et si elle colle à
- * l'application choisie. `varies` : les exemples d'un thème aux @ variés,
- * `null` pour le format classique (`exemple`).
+ * l'application choisie. Le thème ne règle plus que la phrase de la bio.
  */
 export function identiteDuNom(
   nom: string,
   slugApplication: string | null,
 ): {
   theme: ThemeMots;
-  exemple: string;
-  varies: readonly string[] | null;
+  exemples: readonly string[];
   attendu: { theme: ThemeMots; suffixe: string } | null;
 } {
   const theme = themeMotsDuLabel(nom);
   const attendu = slugApplication ? (THEME_ATTENDU[slugApplication] ?? null) : null;
   return {
     theme,
-    exemple: EXEMPLE_HANDLE[theme],
-    varies: EXEMPLES_VARIES[theme] ?? null,
+    exemples: EXEMPLES_HANDLES,
     attendu: attendu && attendu.theme !== theme ? attendu : null,
   };
 }

@@ -53,7 +53,7 @@ const STYLE: Record<"titre" | "script" | "texte" | "pastille", Style> = {
   texte: { police: POLICE.texte, taille: 36, pas: 1.3, min: 0.65, lignes: 5 },
 };
 
-type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok" | "anton" | "cond" | "condDemi" | "archivo" | "nunito9";
+type NomPolice = "rond" | "noir" | "serif" | "italique" | "sans" | "sansDemi" | "sansGras" | "notes" | "notesGras" | "tiktok" | "anton" | "cond" | "condDemi" | "archivo" | "nunito9" | "barlow" | "barlowGras" | "barlowDemi" | "barlowI" | "barlowGrasI" | "outfit" | "notesI";
 export type Zone = {
   id: string;
   type: "titre" | "script" | "texte" | "pastille" | "calyra" | "efface" | "flou";
@@ -732,7 +732,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     let texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
     const base = STYLE[z.type];
-    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok, anton: POLICE.anton, cond: POLICE.cond, condDemi: POLICE.condDemi, archivo: POLICE.archivo, nunito9: POLICE.nunito9 } as const;
+    const POL = { rond: POLICE.rond, noir: POLICE.texteNoir, serif: POLICE.serif, italique: POLICE.italique, sans: POLICE.sans, sansDemi: POLICE.sansDemi, sansGras: POLICE.sansGras, notes: POLICE.notes, notesGras: POLICE.notesGras, tiktok: POLICE.tiktok, anton: POLICE.anton, cond: POLICE.cond, condDemi: POLICE.condDemi, archivo: POLICE.archivo, nunito9: POLICE.nunito9, barlow: POLICE.barlow, barlowGras: POLICE.barlowGras, barlowDemi: POLICE.barlowDemi, barlowI: POLICE.barlowI, barlowGrasI: POLICE.barlowGrasI, outfit: POLICE.outfit, notesI: POLICE.notesI } as const;
     // Paytone One seulement pour un titre et Nunito 800 pour un texte (fg-002) ; ses polices serif et Inter partout.
     const nomPolice = z.police === "rond" ? (z.type === "titre" ? POLICE.rond : base.police) : z.police === "noir" ? (z.type === "texte" ? POLICE.texteNoir : base.police) : z.police ? POL[z.police] : z.type === "texte" && z.leger ? POLICE.texteLeger : base.police;
     espacementCourant = z.espacement ?? 0;
@@ -751,7 +751,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     police(ctx, st.police, r.taille);
     const pasL = r.taille * st.pas;
     // La hauteur visible d'une ligne : la capitale (League Gothic 0,74), l'ascendante et la jambe (Great Vibes), Nunito ; mesurée pour Paytone One.
-    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok, POLICE.anton, POLICE.cond, POLICE.condDemi, POLICE.archivo, POLICE.nunito9] as string[];
+    const mesuree = [POLICE.rond, POLICE.serif, POLICE.italique, POLICE.sans, POLICE.sansDemi, POLICE.sansGras, POLICE.notes, POLICE.notesGras, POLICE.tiktok, POLICE.anton, POLICE.cond, POLICE.condDemi, POLICE.archivo, POLICE.nunito9, POLICE.barlow, POLICE.barlowGras, POLICE.barlowDemi, POLICE.barlowI, POLICE.barlowGrasI, POLICE.outfit, POLICE.notesI] as string[];
     const capK = mesuree.includes(st.police) ? capitale(ctx, st.police) : z.type === "titre" ? 0.74 : z.type === "script" ? 0.8 : 0.71;
     const bloc = (r.lignes.length - 1) * pasL + r.taille * capK;
     const vertical = z.vertical ?? "centre";

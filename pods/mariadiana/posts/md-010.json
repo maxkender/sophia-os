@@ -18,7 +18,8 @@
   "hr": "Slikarice koje je povijest htjela zaboraviti",
   "lv": "Gleznotājas, kuras vēsture gribēja aizmirst",
   "ro": "Pictorițe pe care istoria a vrut să le uite",
-  "pt-BR": "Pintoras que a história quis esquecer"
+  "pt-BR": "Pintoras que a história quis esquecer",
+  "cs": "Malířky, na které chtěla historie zapomenout"
  },
  "legendes": {
   "en": "#arthistory #painting #womenartists #berthemorisot #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #umjetnice #berthemorisot #muzej",
   "lv": "#mākslasvēsture #glezniecība #sievietesmākslinieces #berthemorisot #muzejs",
   "ro": "#istoriaartei #pictură #femeiartiste #berthemorisot #muzeu",
-  "pt-BR": "#históriadaarte #pintura #mulheresartistas #berthemorisot #museu"
+  "pt-BR": "#históriadaarte #pintura #mulheresartistas #berthemorisot #museu",
+  "cs": "#dejinyumeni #malirstvi #malirky #berthemorisot #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pintoras que a história quis esquecer"
+   },
+   "cs": {
+    "titre": "Malířky, na které chtěla historie zapomenout"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Ester diante de Assuero",
     "texte": "mostra a rainha desmaiando diante do rei a quem veio implorar pela vida do seu povo. Artemisia Gentileschi o pintou nos anos 1620. Em 1616, ela tinha se tornado a primeira mulher admitida na Academia de Desenho de Florença.",
+    "artiste": "Artemisia Gentileschi"
+   },
+   "cs": {
+    "titre": "Ester před Ahasverem",
+    "texte": "ukazuje královnu, jak omdlévá před králem, před nímž prosí o životy svého lidu. Artemisia Gentileschi ho namalovala ve 20. letech 17. století. Roku 1616 se stala první ženou přijatou do florentské Akademie kreslení.",
     "artiste": "Artemisia Gentileschi"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Charlotte du Val d'Ognes",
     "texte": "era atribuída a Jacques-Louis David quando entrou no Met, em 1917. Só em 1996 uma historiadora deu o nome da verdadeira artista: Marie-Denise Villers. Aprendi a ver o vidro rachado da janela atrás dela no app Artura, uma obra por dia com a sua história.",
     "artiste": "Marie-Denise Villers"
+   },
+   "cs": {
+    "titre": "Charlotte du Val d'Ognes",
+    "texte": "byla považována za dílo Jacquese-Louise Davida, když roku 1917 vstoupila do Metu. Teprve roku 1996 jeden historik jmenoval skutečnou autorku: Marie-Denise Villersovou. V aplikaci Artura jsem se naučila vidět prasklé okenní sklo za ní, jedno dílo denně s jeho příběhem.",
+    "artiste": "Marie-Denise Villers"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Vaso de flores e concha",
     "texte": "foi pintado por Anne Vallayer-Coster, que entrou na Academia Real em 1770, aos 26, como pintora de naturezas-mortas. Suas flores eram tão admiradas que Maria Antonieta se tornou sua protetora. Ela pintou este em 1780.",
     "artiste": "Anne Vallayer-Coster"
+   },
+   "cs": {
+    "titre": "Váza s květinami a lastura",
+    "texte": "namalovala Anne Vallayer-Costerová, která vstoupila do Královské akademie roku 1770, v 26 letech, jako malířka zátiší. Její květiny byly tak obdivované, že se Marie Antoinetta stala její mecenáškou. Tento obraz namalovala roku 1780.",
+    "artiste": "Anne Vallayer-Coster"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "Jovem tricotando",
     "texte": "foi pintada por Berthe Morisot, que expôs em sete das oito exposições impressionistas. As pinceladas são tão soltas que a mulher quase se dissolve no jardim. Na certidão de óbito dela, a profissão foi registrada como nenhuma.",
+    "artiste": "Berthe Morisot"
+   },
+   "cs": {
+    "titre": "Mladá pletoucí žena",
+    "texte": "namalovala Berthe Morisotová, která vystavovala na sedmi z osmi impresionistických výstav. Její tahy štětce jsou tak volné, že se žena téměř rozplývá v zahradě. V jejím úmrtním listu bylo její povolání uvedeno jako žádné.",
     "artiste": "Berthe Morisot"
    }
   }

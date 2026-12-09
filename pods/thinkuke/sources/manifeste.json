@@ -484,11 +484,112 @@
     "titre": "If You Love Me",
     "auteur": "The Informers"
    }
+  },
+  {
+   "id": "7714506746370297095",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/photo/7714506746370297095",
+   "compte": "leah.elizabeth93",
+   "publie_le": "2026-12-02",
+   "vues": 40300,
+   "likes": 4462,
+   "partages": 137,
+   "enregistrements": 1757,
+   "commentaires": 0,
+   "slides": 5,
+   "legende": "#phoneaddiction #screentimehacks #glowup ",
+   "musique": {
+    "titre": "original sound",
+    "id": "7608303867125697302",
+    "url": "https://www.tiktok.com/music/original-sound-7608303867125697302"
+   },
+   "releve_le": "2026-12-08",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7714884807083199762",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/photo/7714884807083199762",
+   "compte": "leah.elizabeth93",
+   "publie_le": "2026-12-03",
+   "vues": 39200,
+   "likes": 8583,
+   "partages": 560,
+   "enregistrements": 3389,
+   "commentaires": 0,
+   "slides": 6,
+   "legende": "#phoneaddiction #screentimehacks #glowup ",
+   "musique": {
+    "titre": "original sound - Riaꨄ︎",
+    "id": "7697813650312088328",
+    "url": "https://www.tiktok.com/music/original-sound-ria-7697813650312088328"
+   },
+   "releve_le": "2026-12-08",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7714439922668653832",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/photo/7714439922668653832",
+   "compte": "leah.elizabeth93",
+   "publie_le": "2026-12-01",
+   "vues": 29100,
+   "likes": 3879,
+   "partages": 161,
+   "enregistrements": 1252,
+   "commentaires": 2,
+   "slides": 6,
+   "legende": "#phoneaddiction #screentimehacks #glowup ",
+   "musique": {
+    "titre": "Nobody business",
+    "id": "7200222038844410670",
+    "url": "https://www.tiktok.com/music/nobody-business-7200222038844410670"
+   },
+   "releve_le": "2026-12-08",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7714461208753016072",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/photo/7714461208753016072",
+   "compte": "leah.elizabeth93",
+   "publie_le": "2026-12-01",
+   "vues": 22400,
+   "likes": 2099,
+   "partages": 106,
+   "enregistrements": 765,
+   "commentaires": 1,
+   "slides": 6,
+   "legende": "#phoneaddiction #screentimehacks #glowup ",
+   "musique": {
+    "titre": "Ain't In LA",
+    "id": "7665700051435964417",
+    "url": "https://www.tiktok.com/music/ain-t-in-la-7665700051435964417"
+   },
+   "releve_le": "2026-12-08",
+   "ajoute_par": "releve_lundi"
+  },
+  {
+   "id": "7715962396178763026",
+   "url": "https://www.tiktok.com/@leah.elizabeth93/photo/7715962396178763026",
+   "compte": "leah.elizabeth93",
+   "publie_le": "2026-12-05",
+   "vues": 18700,
+   "likes": 2992,
+   "partages": 151,
+   "enregistrements": 1054,
+   "commentaires": 3,
+   "slides": 6,
+   "legende": "#winterarc #mindset #gymgirlies",
+   "musique": {
+    "titre": "national anthem lana del rey",
+    "id": "7445047301619616558",
+    "url": "https://www.tiktok.com/music/national-anthem-lana-del-rey-7445047301619616558"
+   },
+   "releve_le": "2026-12-08",
+   "ajoute_par": "releve_lundi"
   }
  ],
  "posts_prouves": {
   "regle": "Depuis le 6/12 (décision de Max), ce manifeste garde tous les posts à 10 k vues ou plus de ses comptes modèles, du genre que le podz refait (les diaporamas ; les vidéos aussi si `videos` vaut true) : relevé complet le 6/12, puis les nouveaux chaque lundi (pods/manifestes.mjs). Refais d'abord les posts prouvés pas encore refaits, du plus vu au moins vu : la page Podz les compte.",
   "videos": false,
-  "releve_complet_le": "2026-12-06"
+  "releve_complet_le": "2026-12-06",
+  "releve_lundi_le": "2026-12-08"
  }
 }

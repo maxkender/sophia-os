@@ -1,0 +1,26 @@
+{
+  "name": "pod-ilona",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 60 — remakes de @ilona.pdt (listes d'habitudes glow-up : une habitude par photo, texte blanc cerné de noir) pour Calyra, au palier 1 (7 langues) : SES slides au pixel près, ses textes effacés sans IA et réécrits dans chaque langue, et sa dernière slide d'appli devenue la slide Calyra (un plat sain de la banque, la vraie capture de l'appli).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "photos": "NODE_USE_ENV_PROXY=1 node atelier/cli-photos.ts",
+    "source": "node atelier/cli-source.ts"
+  }
+}

@@ -57,7 +57,8 @@ if (app[0] === 0) throw new Error(`${id} : Sophia n'est jamais sur la couverture
 if (post.slides.length < 3 || post.slides.length > 12) throw new Error(`${id} : 3 à 12 slides, comme les siennes (trouvé ${post.slides.length})`);
 for (const s of post.slides) if (s.zones.filter((z) => z.type === "sophia").length > 1) throw new Error(`${id} : un seul logo de Sophia par slide`);
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@noah\.growth\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
   if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);

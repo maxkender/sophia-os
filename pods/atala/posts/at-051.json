@@ -1,0 +1,431 @@
+{
+ "id": "at-051",
+ "style": "objets",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7702850679013952800",
+  "vues": 296100,
+  "publie_le": "2026-10-31",
+  "accroche": "courir l’hiver : / les do & don’ts"
+ },
+ "titre": {
+  "en": "zone 2 runs do and don’ts",
+  "fr": "courir en zone 2 : les do & don’ts",
+  "hu": "zóna 2 futás: a do & don’ts",
+  "it": "corsa in zona 2: i do & don’ts",
+  "el": "τρέξιμο στη ζώνη 2: τα do & don’ts",
+  "tr": "zon 2 koşuları: do & don’ts",
+  "es-419": "correr en zona 2: los do & don’ts",
+  "de": "zone-2-läufe: die do & don’ts",
+  "ro": "alergări în zona 2: do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #zone2 #runningtips #girlswhorun #easyrun",
+  "fr": "#courseapied #zone2 #running #conseil #girlswhorun",
+  "hu": "#futás #running #futótippek #girlswhorun #zóna2",
+  "it": "#corsa #running #consiglirunning #girlswhorun #zona2",
+  "el": "#τρέξιμο #running #runningtips #girlswhorun #zone2",
+  "tr": "#koşu #running #koşuipuçları #girlswhorun #zon2",
+  "es-419": "#correr #running #tipsderunning #girlswhorun #zona2",
+  "de": "#laufen #running #zone2 #girlswhorun #lauftipps",
+  "ro": "#alergare #running #zona2 #girlswhorun #sfaturi"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Full test (accroche jamais faite chez nous : les sorties en zone 2, l'endurance facile), au format de leur tube (@hannah.run5, 296 k), style `objets`, objets de la banque déjà détourés. Couverture : coureuse-matin. Carte Calyra au milieu des « Do » de la slide 3 (le carburant). Vignette Calyra : la carte calories et macros et le logo en pastille, légende sur les macros. Son : Run Boy Run (instrumental), pour alterner avec Housewife. Pas d'angle de placement (relevé du 09/12). Boîte vide, aucun post prouvé à refaire. Livré dans les 9 langues de l'atelier. EN ATTENTE : refusé par le guichet le 09/12 (remakes_a_faire, 53 posts prouvés à refaire) ; à déposer tel quel quand la liste des posts prouvés sera vide.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-matin.png",
+   "en": {
+    "titre": "zone 2 runs\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "courir en zone 2 :\nles do & don’ts"
+   },
+   "hu": {
+    "titre": "zóna 2 futás:\na do & don’ts"
+   },
+   "it": {
+    "titre": "corsa in zona 2:\ni do & don’ts"
+   },
+   "el": {
+    "titre": "τρέξιμο στη ζώνη 2:\nτα do & don’ts"
+   },
+   "tr": {
+    "titre": "zon 2 koşuları:\ndo & don’ts"
+   },
+   "es-419": {
+    "titre": "correr en zona 2:\nlos do & don’ts"
+   },
+   "de": {
+    "titre": "zone-2-läufe:\ndie do & don’ts"
+   },
+   "ro": {
+    "titre": "alergări în zona 2:\ndo & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/montre.png",
+    "images/objets/tortue.png",
+    "images/objets/gourde.png"
+   ],
+   "dont": [
+    "images/objets/chrono.png",
+    "images/objets/medaille.png"
+   ],
+   "en": {
+    "titre": "the pace",
+    "do": [
+     "heart rate\nin zone 2",
+     "slow enough\nto chat",
+     "water on\nlonger runs"
+    ],
+    "dont": [
+     "checking pace\nevery minute",
+     "racing your\neasy days"
+    ]
+   },
+   "fr": {
+    "titre": "l’allure",
+    "do": [
+     "le cardio\nen zone 2",
+     "assez lent\npour parler",
+     "de l’eau sur\nles longues"
+    ],
+    "dont": [
+     "l’allure à\nchaque minute",
+     "forcer les\njours cool"
+    ]
+   },
+   "hu": {
+    "titre": "a tempó",
+    "do": [
+     "pulzus\na 2-es zónában",
+     "elég lassan\na beszédhez",
+     "víz a\nhosszabbakra"
+    ],
+    "dont": [
+     "tempófigyelés\npercenként",
+     "verseny a\nlaza napokon"
+    ]
+   },
+   "it": {
+    "titre": "il ritmo",
+    "do": [
+     "battito\nin zona 2",
+     "lenta da\npoter parlare",
+     "acqua sulle\npiù lunghe"
+    ],
+    "dont": [
+     "il passo\nogni minuto",
+     "gare nei\ngiorni facili"
+    ]
+   },
+   "el": {
+    "titre": "ο ρυθμός",
+    "do": [
+     "παλμοί\nστη ζώνη 2",
+     "αργά, να\nμιλάς άνετα",
+     "νερό στα\nμεγάλα"
+    ],
+    "dont": [
+     "ρολόι\nκάθε λεπτό",
+     "αγώνας στις\nεύκολες μέρες"
+    ]
+   },
+   "tr": {
+    "titre": "tempo",
+    "do": [
+     "nabız\n2. zonda",
+     "konuşacak\nkadar yavaş",
+     "uzun koşuda\nsu iç"
+    ],
+    "dont": [
+     "her dakika\ntempo bakmak",
+     "kolay günde\nyarışmak"
+    ]
+   },
+   "es-419": {
+    "titre": "el ritmo",
+    "do": [
+     "pulso\nen zona 2",
+     "lento como\npara hablar",
+     "agua en las\nmás largas"
+    ],
+    "dont": [
+     "mirar el ritmo\ncada minuto",
+     "competir en\ndías suaves"
+    ]
+   },
+   "de": {
+    "titre": "das tempo",
+    "do": [
+     "puls in\nzone 2",
+     "langsam genug\nzum reden",
+     "wasser bei\nlängeren"
+    ],
+    "dont": [
+     "jede minute\naufs tempo",
+     "rennen an\nlockeren tagen"
+    ]
+   },
+   "ro": {
+    "titre": "ritmul",
+    "do": [
+     "pulsul\nîn zona 2",
+     "lent cât\nsă vorbești",
+     "apă la cele\nlungi"
+    ],
+    "dont": [
+     "ceasul la\nfiecare minut",
+     "cursă în\nzilele ușoare"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/bol-riz-poulet.png"
+   ],
+   "dont": [
+    "images/objets/burger.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "the fuel",
+    "do": [
+     "a banana\n30 min before",
+     "your macros in\nthe calyra app",
+     "carbs and\nprotein after"
+    ],
+    "dont": [
+     "a heavy meal\nright before",
+     "skipping the\nmeal after"
+    ]
+   },
+   "fr": {
+    "titre": "le carburant",
+    "do": [
+     "une banane\n30 min avant",
+     "tes macros via\nl’appli calyra",
+     "un repas\ncomplet après"
+    ],
+    "dont": [
+     "un gros repas\njuste avant",
+     "sauter le\nrepas d’après"
+    ]
+   },
+   "hu": {
+    "titre": "az üzemanyag",
+    "do": [
+     "banán fél\nórával előtte",
+     "makrók a\ncalyra\nalkalmazásban",
+     "étel utána,\nsok fehérjével"
+    ],
+    "dont": [
+     "nehéz étel\nfutás előtt",
+     "kihagyni\naz utána evést"
+    ]
+   },
+   "it": {
+    "titre": "il carburante",
+    "do": [
+     "una banana\n30 min prima",
+     "i tuoi macro\nnell’app calyra",
+     "carboidrati e\nproteine dopo"
+    ],
+    "dont": [
+     "pasto pesante\nappena prima",
+     "saltare il\npasto dopo"
+    ]
+   },
+   "el": {
+    "titre": "τα καύσιμα",
+    "do": [
+     "μια μπανάνα\nμισή ώρα πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "μετά: φαγητό\nμε πρωτεΐνη"
+    ],
+    "dont": [
+     "βαρύ φαγητό\nλίγο πριν",
+     "παραλείπεις\nτο μετά"
+    ]
+   },
+   "tr": {
+    "titre": "yakıt",
+    "do": [
+     "30 dk önce\nbir muz",
+     "makrolar\ncalyra\nuygulamasında",
+     "sonra karb\nve protein"
+    ],
+    "dont": [
+     "hemen önce\nağır yemek",
+     "sonraki öğünü\natlamak"
+    ]
+   },
+   "es-419": {
+    "titre": "la energía",
+    "do": [
+     "un plátano\n30 min antes",
+     "tus macros en\nla app calyra",
+     "carbos y\nproteína luego"
+    ],
+    "dont": [
+     "comida pesada\njusto antes",
+     "saltarte la\ncomida después"
+    ]
+   },
+   "de": {
+    "titre": "die energie",
+    "do": [
+     "eine banane\n30 min vorher",
+     "makros in der\ncalyra-app",
+     "danach carbs\nund protein"
+    ],
+    "dont": [
+     "schweres essen\nkurz davor",
+     "nach dem lauf\nnicht essen"
+    ]
+   },
+   "ro": {
+    "titre": "energia",
+    "do": [
+     "o banană\n30 min înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "după: carbo\nși proteine"
+    ],
+    "dont": [
+     "masă grea\nchiar înainte",
+     "sări peste\nmasa de după"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/chaussures.png",
+    "images/objets/coupe-vent.png"
+   ],
+   "dont": [
+    "images/objets/gel.png",
+    "images/objets/cone.png"
+   ],
+   "en": {
+    "titre": "the week",
+    "do": [
+     "most runs\nnice and easy",
+     "walking\nthe hills",
+     "easy days\nin any weather"
+    ],
+    "dont": [
+     "gels for a\nshort jog",
+     "never adding\nfaster days"
+    ]
+   },
+   "fr": {
+    "titre": "la semaine",
+    "do": [
+     "presque tout\nen mode cool",
+     "marcher\ndans les côtes",
+     "cool par\ntous les temps"
+    ],
+    "dont": [
+     "un gel pour\n30 min",
+     "jamais de\nséance rapide"
+    ]
+   },
+   "hu": {
+    "titre": "a hét",
+    "do": [
+     "a legtöbb\nfutás laza",
+     "séta\na dombokon",
+     "laza futás\nesőben is"
+    ],
+    "dont": [
+     "zselé egy\nrövid futásra",
+     "soha egy\ngyors edzés"
+    ]
+   },
+   "it": {
+    "titre": "la settimana",
+    "do": [
+     "quasi sempre\ncorse facili",
+     "camminare\nin salita",
+     "corse facili\ncon ogni tempo"
+    ],
+    "dont": [
+     "un gel per\nuna corsetta",
+     "mai una\nseduta veloce"
+    ]
+   },
+   "el": {
+    "titre": "η εβδομάδα",
+    "do": [
+     "τα περισσότερα\nχαλαρά",
+     "περπάτημα\nστις ανηφόρες",
+     "χαλαρά\nμε κάθε καιρό"
+    ],
+    "dont": [
+     "τζελ για\nλίγο τρέξιμο",
+     "ποτέ\nγρήγορες μέρες"
+    ]
+   },
+   "tr": {
+    "titre": "hafta",
+    "do": [
+     "koşuların çoğu\nrahat tempoda",
+     "yokuşta\nyürümek",
+     "her havada\nrahat koşu"
+    ],
+    "dont": [
+     "kısa koşu\niçin jel",
+     "hiç hızlı\nantrenman yok"
+    ]
+   },
+   "es-419": {
+    "titre": "la semana",
+    "do": [
+     "casi siempre\nsuave",
+     "caminar\nen las subidas",
+     "suave aunque\nhaga frío"
+    ],
+    "dont": [
+     "un gel para\nun trote corto",
+     "nunca una\nsesión rápida"
+    ]
+   },
+   "de": {
+    "titre": "die woche",
+    "do": [
+     "fast alles\nganz locker",
+     "bergauf\ngehen",
+     "locker bei\njedem wetter"
+    ],
+    "dont": [
+     "gel für\nkurze runden",
+     "nie schnelle\neinheiten"
+    ]
+   },
+   "ro": {
+    "titre": "săptămâna",
+    "do": [
+     "aproape totul\nușor",
+     "mers pe jos\nla urcare",
+     "ușor pe\norice vreme"
+    ],
+    "dont": [
+     "gel pentru\nun jogging",
+     "niciodată\nritm alert"
+    ]
+   }
+  }
+ ]
+}

@@ -1,9 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { HANDLE_VALIDE } from "../../../../supabase/functions/_shared/persona_handles_varies";
-import { THEMES_VARIES } from "../../../../supabase/functions/_shared/persona_identite";
+import { HANDLE_VALIDE } from "../../../../supabase/functions/_shared/persona_handle";
 import { genreDuLabel, NICHE_DEFAUT, NICHE_PAR_THEME, nicheDesLabels, nicheDuLabel, themeDuLabel, themeMotsDuLabel } from "../themeLabel";
-import { EXEMPLES_VARIES, grouperLabelsParApplication, identiteDuNom } from "./groupesLabels";
+import { EXEMPLES_HANDLES, grouperLabelsParApplication, identiteDuNom } from "./groupesLabels";
 
 const APPS = [{ id: "a-sophia" }, { id: "a-micabo" }, { id: "a-atala" }];
 const LABELS = [{ id: "smart_girl" }, { id: "clean_study" }, { id: "beau_smart_girl" }, { id: "Hook" }, { id: "male_run" }];
@@ -69,9 +68,9 @@ describe("identité que le nom d'un label donne à ses comptes", () => {
 
   it("annonce le thème et un @ d'exemple, et signale un nom qui ne colle pas à l'application", () => {
     expect(identiteDuNom("clean_girl_run", "atala")).toMatchObject({ theme: "running", attendu: null });
-    // Le running a des @ variés : plusieurs exemples, de formes différentes.
-    expect(identiteDuNom("clean_girl_run", "atala").varies).toEqual(EXEMPLES_VARIES.running);
-    expect(identiteDuNom("smart_girl", "sophia").varies).toBeNull();
+    // Les exemples de @ sont les mêmes pour tous les thèmes (08/12).
+    expect(identiteDuNom("clean_girl_run", "atala").exemples).toEqual(EXEMPLES_HANDLES);
+    expect(identiteDuNom("smart_girl", "sophia").exemples).toEqual(EXEMPLES_HANDLES);
     expect(identiteDuNom("clean_girl", "atala")).toMatchObject({
       theme: "clean_girl",
       attendu: { theme: "running", suffixe: "_run" },
@@ -85,23 +84,16 @@ describe("identité que le nom d'un label donne à ses comptes", () => {
 
   it("Artura attend des labels d'art (« _art »)", () => {
     expect(identiteDuNom("art_girl", "artura")).toMatchObject({ theme: "art", attendu: null });
-    expect(identiteDuNom("museum_girl", "artura").varies).toEqual(EXEMPLES_VARIES.art);
     expect(identiteDuNom("smart_girl", "artura").attendu).toEqual({ theme: "art", suffixe: "_art" });
     expect(genreDuLabel("art_girl")).toBe("femme");
     expect(nicheDuLabel("art_girl")).toBe("art");
     expect(nicheDesLabels(["white_bg", "museum_girl"])).toBe("art");
   });
 
-  it("annonce des @ variés pour les mêmes thèmes que le moteur, avec des exemples valides", () => {
-    expect(Object.keys(EXEMPLES_VARIES).sort()).toEqual([...THEMES_VARIES].sort());
-    for (const exemples of Object.values(EXEMPLES_VARIES)) {
-      expect(exemples!.length).toBeGreaterThanOrEqual(3);
-      for (const h of exemples!) {
-        expect(h).toMatch(HANDLE_VALIDE);
-        // Jamais de @ sans nombre : il serait déjà pris sur TikTok.
-        expect(h).toMatch(/\d{2,4}/);
-      }
-    }
+  it("montre des exemples de @ valides, dont la moitié sans nombre", () => {
+    expect(EXEMPLES_HANDLES.length).toBeGreaterThanOrEqual(4);
+    for (const h of EXEMPLES_HANDLES) expect(h).toMatch(HANDLE_VALIDE);
+    expect(EXEMPLES_HANDLES.filter((h) => !/\d/.test(h)).length).toBeGreaterThanOrEqual(EXEMPLES_HANDLES.length / 2);
   });
 });
 

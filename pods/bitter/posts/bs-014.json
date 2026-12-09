@@ -1,0 +1,560 @@
+{
+ "id": "bs-014",
+ "format": "remake",
+ "type_bleo": "full_test",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+  "vues": 39900,
+  "publie_le": "2025-03-06",
+  "accroche": "things that are about to get a lot more expensive (son fond seulement)"
+ },
+ "titre": {
+  "en": "things to do the night before a big test (besides panicking)",
+  "hu": "mit csinálj egy nagy dolgozat előtti este (a pánikon kívül)",
+  "sr": "šta da radiš veče pred veliki test (osim da paničiš)",
+  "it": "cose da fare la sera prima di una verifica importante (oltre al panico)",
+  "pt-BR": "coisas pra fazer na noite antes de uma prova importante (além de entrar em pânico)",
+  "ro": "ce să faci în seara dinaintea unui test important (în afară de panică)",
+  "tr": "büyük bir sınavdan önceki akşam yapılacaklar (panik yapmak dışında)"
+ },
+ "legendes": {
+  "en": "for the night before 🌙\n\n#testtips #highschool #studytok #exams #studentlife",
+  "hu": "a dolgozat előtti estére 🌙\n\n#dolgozat #gimi #tanulás #vizsga #diákélet",
+  "sr": "za veče pred test 🌙\n\n#test #srednjaskola #studytok #ispit #djackizivot",
+  "it": "per la sera prima 🌙\n\n#verifica #liceo #studytok #esami #vitadastudente",
+  "pt-BR": "pra noite antes da prova 🌙\n\n#prova #ensinomedio #studytok #estudos #vidadeestudante",
+  "ro": "pentru seara dinaintea testului 🌙\n\n#test #liceu #studytok #examen #viatadeelev",
+  "tr": "sınavdan önceki akşam için 🌙\n\n#sınav #lise #studytok #ders #öğrencihayatı"
+ },
+ "musique": {
+  "titre": "Spring Into Summer (un son de ses posts)",
+  "url": "https://www.tiktok.com/music/spring-into-summer-7420456641617627152"
+ },
+ "notes": "Full test (BLEO, voie 2 §5.4, boîte vide et plus de post prouvé à refaire au 09/12) : une accroche jamais faite chez nous, au format de @bittersheeps (ses listes pour lycéens, son « great for … » en italique sous chaque point). SANS IA : les 5 premières slides de son post sur les droits de douane (7478522686503783723, politique, ne se refait pas), tout leur texte et leurs images effacés sur leur fond blanc. Ses images remplacées par des netsuke du Met déjà détourés (le Met n'était pas joignable le 09/12) : des chouettes, un chiot, un dormeur, une courge. Point Sophia en 4e sur 5 (cta B : une leçon sur tout autre chose pour se calmer la veille, au lieu de scroller) : la phrase vraie et le LOGO de Sophia, jamais une capture. Le sommeil qui fixe la mémoire : fait établi (consolidation pendant le sommeil), sans chiffre inventé.",
+ "images": {
+  "images/siennes/7478522686503783723/1.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 1
+  },
+  "images/objets/chouettes-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 60265,
+   "titre": "Netsuke of Owl and Two Owlets, 18th–19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60265"
+  },
+  "images/siennes/7478522686503783723/2.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 2
+  },
+  "images/objets/chiot2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59623,
+   "titre": "Netsuke of Seated Puppy with Short Curled Tail, first half of the 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59623"
+  },
+  "images/siennes/7478522686503783723/3.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 3
+  },
+  "images/objets/dormeur-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59317,
+   "titre": "Sleeping Farmer (netsuke), second half 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59317"
+  },
+  "images/siennes/7478522686503783723/4.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 4
+  },
+  "images/siennes/7478522686503783723/5.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout son texte et ses images effacés)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 5
+  },
+  "images/objets/courge-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59329,
+   "titre": "Netsuke of Frog on Squash, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59329"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7478522686503783723/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      430
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#000000",
+     "accent": "#E49548"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      300,
+      600,
+      480,
+      420
+     ],
+     "src": "images/objets/chouettes-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "things to do the night before a big test (besides *panicking*)"
+   },
+   "hu": {
+    "t": "mit csinálj egy nagy dolgozat előtti este (a *pánikon* kívül)"
+   },
+   "sr": {
+    "t": "šta da radiš veče pred veliki test (osim da *paničiš*)"
+   },
+   "it": {
+    "t": "cose da fare la sera prima di una verifica importante (oltre al *panico*)"
+   },
+   "pt-BR": {
+    "t": "coisas pra fazer na noite antes de uma prova importante (além de entrar em *pânico*)"
+   },
+   "ro": {
+    "t": "ce să faci în seara dinaintea unui test important (în afară de *panică*)"
+   },
+   "tr": {
+    "t": "büyük bir sınavdan önceki akşam yapılacaklar (*panik yapmak* dışında)"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#DD6A9E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      620,
+      660,
+      420,
+      360
+     ],
+     "src": "images/objets/chiot2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "a quick brain dump",
+    "n": "write everything you remember on a blank page, then check your notes. what you *forgot* is what you study tonight",
+    "p": "great for *last-minute* people"
+   },
+   "hu": {
+    "t": "gyors agykiürítés",
+    "n": "írj le egy üres lapra mindent, amire emlékszel, aztán nézd meg a jegyzeteidet. amit *elfelejtettél*, azt tanulod ma este",
+    "p": "remek, ha *az utolsó pillanatban* tanulsz"
+   },
+   "sr": {
+    "t": "istresi sve iz glave",
+    "n": "napiši na praznom papiru sve čega se sećaš, pa proveri beleške. ono što *fali* je ono što učiš večeras",
+    "p": "odlično za *poslednji trenutak*"
+   },
+   "it": {
+    "t": "svuota la testa",
+    "n": "scrivi su un foglio bianco tutto quello che ricordi, poi controlla gli appunti. quello che hai *dimenticato* è quello che studi stasera",
+    "p": "perfetto per chi studia *all’ultimo*"
+   },
+   "pt-BR": {
+    "t": "esvazia a cabeça",
+    "n": "escreve numa folha em branco tudo o que você lembra e depois confere suas anotações. o que você *esqueceu* é o que você estuda hoje à noite",
+    "p": "ótimo pra quem estuda *na última hora*"
+   },
+   "ro": {
+    "t": "golește-ți mintea pe hârtie",
+    "n": "scrie pe o foaie goală tot ce-ți amintești, apoi verifică-ți notițele. ce ai *uitat* e ce înveți în seara asta",
+    "p": "perfect pentru cei de *ultim moment*"
+   },
+   "tr": {
+    "t": "hızlı bir beyin boşaltma",
+    "n": "hatırladığın her şeyi boş bir kâğıda yaz, sonra notlarına bak. *unuttukların*, bu akşam çalışacakların",
+    "p": "*son dakikacılar* için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#929FCD"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#929FCD"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      620,
+      700,
+      420,
+      320
+     ],
+     "src": "images/objets/dormeur-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "set everything out",
+    "n": "pencils, calculator, water bottle, everything you need for the test. *no searching* in the morning",
+    "p": "great for *chaotic* mornings"
+   },
+   "hu": {
+    "t": "készíts ki mindent",
+    "n": "ceruzák, számológép, kulacs, minden, ami a dolgozathoz kell. reggel *semmi keresgélés*",
+    "p": "remek a *kaotikus* reggelekhez"
+   },
+   "sr": {
+    "t": "spremi sve unapred",
+    "n": "olovke, digitron, flašica vode, sve što ti treba za test. ujutru *bez traženja*",
+    "p": "odlično za *haotična* jutra"
+   },
+   "it": {
+    "t": "prepara tutto",
+    "n": "matite, calcolatrice, borraccia, tutto quello che ti serve per la verifica. al mattino *niente caccia al tesoro*",
+    "p": "perfetto per le mattine *caotiche*"
+   },
+   "pt-BR": {
+    "t": "separa tudo",
+    "n": "lápis, calculadora, garrafinha de água, tudo o que você precisa pra prova. de manhã, *nada de procurar* coisa",
+    "p": "ótimo pra manhãs *caóticas*"
+   },
+   "ro": {
+    "t": "pregătește totul",
+    "n": "creioane, calculator, sticla de apă, tot ce-ți trebuie la test. dimineața, *fără căutat*",
+    "p": "perfect pentru diminețile *haotice*"
+   },
+   "tr": {
+    "t": "her şeyi hazırla",
+    "n": "kalemler, hesap makinesi, su şişesi, sınav için ne gerekiyorsa. sabah *arama derdi yok*",
+    "p": "*kaotik* sabahlar için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      520,
+      470
+     ],
+     "taille": 42,
+     "pas": 1.48,
+     "accent": "#E49548"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      890,
+      520,
+      110
+     ],
+     "taille": 34,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#E49548"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "get your mind off it",
+    "n": "instead of doomscrolling, i do one short lesson in the *Sophia* app on something totally different. written by teachers, a quiz at the end, ten minutes",
+    "p": "great for *anxious* brains"
+   },
+   "hu": {
+    "t": "kapcsolj ki egy kicsit",
+    "n": "görgetés helyett csinálok egy rövid leckét a *Sophia* appban valami egészen másról. tanárok írják, a végén kvíz van, és tíz perc az egész",
+    "p": "remek a *szorongó* agyaknak"
+   },
+   "sr": {
+    "t": "odmori glavu od testa",
+    "n": "umesto skrolovanja, uradim jednu kratku lekciju u aplikaciji *Sophia* o nečemu sasvim drugom. pišu je profesori, na kraju je kviz, traje deset minuta",
+    "p": "odlično za *anksiozne* glave"
+   },
+   "it": {
+    "t": "stacca la testa",
+    "n": "invece di scrollare, faccio una breve lezione sull’app *Sophia* su tutt’altro. scritta da professori, con un quiz alla fine, dieci minuti",
+    "p": "perfetto per i cervelli *ansiosi*"
+   },
+   "pt-BR": {
+    "t": "desliga a cabeça da prova",
+    "n": "em vez de ficar rolando o feed, faço uma lição curtinha no app *Sophia* sobre outra coisa. escrita por professores, com um quiz no final, dez minutos",
+    "p": "ótimo pra mentes *ansiosas*"
+   },
+   "ro": {
+    "t": "scoate-ți testul din cap",
+    "n": "în loc să dau scroll, fac o lecție scurtă în aplicația *Sophia* despre cu totul altceva. scrisă de profesori, cu un quiz la final, zece minute",
+    "p": "perfect pentru mințile *anxioase*"
+   },
+   "tr": {
+    "t": "kafanı sınavdan uzaklaştır",
+    "n": "ekranı kaydırmak yerine *Sophia* uygulamasında bambaşka bir konuda kısa bir ders yapıyorum. öğretmenler yazıyor, sonunda bir quiz var, on dakika sürüyor",
+    "p": "*kaygılı* beyinler için harika"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      115,
+      880,
+      250
+     ],
+     "taille": 92,
+     "pas": 1.25,
+     "couleur": "#000000"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      390,
+      560,
+      360
+     ],
+     "taille": 44,
+     "pas": 1.48,
+     "accent": "#5769C1"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "box": [
+      101,
+      790,
+      520,
+      130
+     ],
+     "taille": 36,
+     "pas": 1.5,
+     "italique": true,
+     "accent": "#5769C1"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      620,
+      360,
+      400
+     ],
+     "src": "images/objets/courge-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "actually sleep",
+    "n": "8 hours beats 3 extra hours of cramming. your brain *locks in* what you learned while you sleep",
+    "p": "great for *everyone*, honestly"
+   },
+   "hu": {
+    "t": "aludj rendesen",
+    "n": "8 óra alvás többet ér 3 óra extra magolásnál. alvás közben az agyad *elraktározza*, amit tanultál",
+    "p": "remek *mindenkinek*, őszintén"
+   },
+   "sr": {
+    "t": "stvarno se naspavaj",
+    "n": "8 sati sna vredi više od 3 sata bubanja. dok spavaš, mozak *utvrđuje* naučeno",
+    "p": "odlično za *sve*, iskreno"
+   },
+   "it": {
+    "t": "dormi davvero",
+    "n": "8 ore di sonno valgono più di 3 ore in più sui libri. mentre dormi, il cervello *fissa* quello che hai studiato",
+    "p": "perfetto per *tutti*, sinceramente"
+   },
+   "pt-BR": {
+    "t": "dorme de verdade",
+    "n": "8 horas de sono valem mais que 3 horas a mais de decoreba. enquanto você dorme, o cérebro *guarda* o que você estudou",
+    "p": "ótimo pra *todo mundo*, sério"
+   },
+   "ro": {
+    "t": "chiar dormi",
+    "n": "8 ore de somn bat 3 ore în plus de tocit. cât dormi, creierul *fixează* ce ai învățat",
+    "p": "perfect pentru *toată lumea*, sincer"
+   },
+   "tr": {
+    "t": "gerçekten uyu",
+    "n": "8 saat uyku, 3 saat fazladan ezberden iyidir. sen uyurken beynin öğrendiklerini *kalıcı hale getirir*",
+    "p": "*herkes* için harika, cidden"
+   }
+  }
+ ]
+}

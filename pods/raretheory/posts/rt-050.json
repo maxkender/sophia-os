@@ -10,7 +10,9 @@
     "ro": "mituri mai tari decât orice film",
     "tr": "her filmden daha iyi olan mitler",
     "hu": "ősi mítoszok, amik jobbak bármi filmnél",
-    "fr": "mythes plus dingues que tous les films"
+    "fr": "mythes plus dingues que tous les films",
+    "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
+    "pl": "mity, które są lepsze niż jakikolwiek film"
   },
   "legendes": {
     "en": "every culture told stories to explain the world. some of them are wilder than anything on screen.\n\njapanese myths, celtic legends, the oldest stories from mesopotamia, slavic folklore and myths from the americas.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -20,7 +22,9 @@
     "ro": "fiecare cultură a spus povești ca să explice lumea. unele sunt mai nebune decât orice vezi pe ecran.\n\nmituri japoneze, legende celtice, cele mai vechi povești din mesopotamia, folclor slav și mituri din cele două americi.\n\nalege unul și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
     "tr": "her kültür dünyayı açıklamak için hikâyeler anlattı. bazıları ekrandaki her şeyden daha çılgın.\n\njapon mitleri, kelt efsaneleri, mezopotamya'nın en eski hikâyeleri, slav folkloru ve amerika mitleri.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
     "hu": "minden kultúra történeteket mesélt, hogy megmagyarázza a világot. némelyik vadabb bárminél, ami a képernyőn megy.\n\njapán mítoszok, kelta legendák, mezopotámia legősibb történetei, szláv folklór és mítoszok az amerikai kontinensről.\n\nválassz egyet, és olvasd el ma este az eredetit.\n\nmentsd el a következő késő esti nyúlüregre.\n\n#mitológia #folklór #magyartiktok #studytok #learning",
-    "fr": "chaque culture a raconté des histoires pour expliquer le monde. certaines sont plus folles que tout ce qui passe à l'écran.\n\nles mythes japonais, les légendes celtes, les plus vieilles histoires de mésopotamie, le folklore slave et les mythes des amériques.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning"
+    "fr": "chaque culture a raconté des histoires pour expliquer le monde. certaines sont plus folles que tout ce qui passe à l'écran.\n\nles mythes japonais, les légendes celtes, les plus vieilles histoires de mésopotamie, le folklore slave et les mythes des amériques.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning",
+    "sk": "každá kultúra rozprávala príbehy, aby vysvetlila svet. niektoré sú divokejšie než čokoľvek na plátne.\n\njaponské mýty, keltské legendy, najstaršie príbehy z Mezopotámie, slovanský folklór a mýty z Ameriky.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
+    "pl": "każda kultura opowiadała historie, żeby wyjaśnić świat. niektóre są dziksze niż cokolwiek na ekranie.\n\nmity japońskie, legendy celtyckie, najstarsze opowieści z mezopotamii, folklor słowiański i mity obu ameryk.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #historia"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -80,6 +84,14 @@
       "fr": {
         "titre": "mythes plus dingues\nque tous les films",
         "sous_titre": "de toutes les cultures"
+      },
+      "sk": {
+        "titre": "mýty, ktoré sú lepšie\nako akýkoľvek film",
+        "sous_titre": "z každej kultúry"
+      },
+      "pl": {
+        "titre": "mity, które są lepsze\nniż jakikolwiek film",
+        "sous_titre": "z każdej kultury"
       }
     },
     {
@@ -209,6 +221,38 @@
           "Tanuki",
           "Tengu",
           "Raijin et Fūjin",
+          "Kappa"
+        ]
+      },
+      "sk": {
+        "titre": "Japonské mýty",
+        "sujets": [
+          "Izanagi a Izanami",
+          "Susanoo a osemhlavý had",
+          "Urašima Taró",
+          "Príbeh o rezačovi bambusu",
+          "Momotaró",
+          "Kintaró",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin a Fūjin",
+          "Kappa"
+        ]
+      },
+      "pl": {
+        "titre": "Mity japońskie",
+        "sujets": [
+          "Izanagi i Izanami",
+          "Susanoo i ośmiogłowy wąż",
+          "Urashima Tarō",
+          "Opowieść o ścinaczu bambusa",
+          "Momotarō",
+          "Kintarō",
+          "Yuki-onna",
+          "Tanuki",
+          "Tengu",
+          "Raijin i Fūjin",
           "Kappa"
         ]
       }
@@ -342,6 +386,38 @@
           "La Dame du Lac",
           "Banshees"
         ]
+      },
+      "sk": {
+        "titre": "Keltské legendy",
+        "sujets": [
+          "Deti Lira",
+          "Tír na nÓg",
+          "Losos múdrosti",
+          "Brigita",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Obrov chodník",
+          "Merlin",
+          "Pani z jazera",
+          "Banshee"
+        ]
+      },
+      "pl": {
+        "titre": "Legendy celtyckie",
+        "sujets": [
+          "Dzieci Lira",
+          "Tír na nÓg",
+          "Łosoś Wiedzy",
+          "Brigid",
+          "Dagda",
+          "Morrígan",
+          "Fionn mac Cumhaill",
+          "Grobla Olbrzyma",
+          "Merlin",
+          "Pani Jeziora",
+          "Banshee"
+        ]
       }
     },
     {
@@ -400,6 +476,20 @@
         "paragraphes": [
           "avant de tomber dans un rabbit hole, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
           "chacune est écrite par de vrais profs et finit par un petit quiz. celles d'histoire me renvoient toujours vers les mythes."
+        ]
+      },
+      "sk": {
+        "titre": "čo čítam ako prvé",
+        "paragraphes": [
+          "skôr než sa pustím do králičej nory, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. práve tie dejepisné ma stále vracajú k mýtom."
+        ]
+      },
+      "pl": {
+        "titre": "co czytam najpierw",
+        "paragraphes": [
+          "zanim wpadnę w króliczą norę, robię 10-minutową lekcję w apce Sophia. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każda napisana jest przez prawdziwych profesorów i kończy się małym quizem. te z historii wciąż odsyłają mnie do mitów."
         ]
       }
     },
@@ -522,6 +612,36 @@
           "Utnapishtim",
           "Adapa",
           "Etana et l'aigle",
+          "Lamassu"
+        ]
+      },
+      "sk": {
+        "titre": "Mezopotámske mýty",
+        "sujets": [
+          "Enúma eliš",
+          "Tiamat",
+          "Marduk",
+          "Zostup Inanny",
+          "Ereškigal",
+          "Enki",
+          "Utnapištim",
+          "Adapa",
+          "Etana a orol",
+          "Lamassu"
+        ]
+      },
+      "pl": {
+        "titre": "Mity mezopotamskie",
+        "sujets": [
+          "Enuma elisz",
+          "Tiamat",
+          "Marduk",
+          "Zstąpienie Inanny",
+          "Ereszkigal",
+          "Enki",
+          "Utnapisztim",
+          "Adapa",
+          "Etana i orzeł",
           "Lamassu"
         ]
       }
@@ -647,6 +767,36 @@
           "Vassilissa la Très Belle",
           "Kikimora"
         ]
+      },
+      "sk": {
+        "titre": "Slovanský folklór",
+        "sujets": [
+          "Perún",
+          "Veles",
+          "Mokoš",
+          "Vták Ohnivák",
+          "Kostej Nesmrteľný",
+          "Rusalka",
+          "Domovoj",
+          "Lešij",
+          "Vasilisa Krásna",
+          "Kikimora"
+        ]
+      },
+      "pl": {
+        "titre": "Folklor słowiański",
+        "sujets": [
+          "Perun",
+          "Weles",
+          "Mokosz",
+          "Żar-ptak",
+          "Kościej Nieśmiertelny",
+          "Rusałka",
+          "Domowik",
+          "Leszy",
+          "Wasylisa Piękna",
+          "Kikimora"
+        ]
       }
     },
     {
@@ -770,6 +920,36 @@
           "Le Corbeau vole la lumière",
           "Sedna"
         ]
+      },
+      "sk": {
+        "titre": "Mýty z Ameriky",
+        "sujets": [
+          "Popol Vuh",
+          "Hrdinské dvojčatá",
+          "Kukulkán",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Kojot, podvodník",
+          "Havran ukradne svetlo",
+          "Sedna"
+        ]
+      },
+      "pl": {
+        "titre": "Mity obu Ameryk",
+        "sujets": [
+          "Popol Vuh",
+          "Bohaterscy bliźniacy",
+          "Kukulkan",
+          "Tezcatlipoca",
+          "Viracocha",
+          "Pachamama",
+          "Mama Quilla",
+          "Kojot Spryciarz",
+          "Kruk kradnie światło",
+          "Sedna"
+        ]
       }
     },
     {
@@ -805,6 +985,14 @@
       "fr": {
         "texte": "enregistre ça, puis choisis un mythe pour ce soir. lis la version la plus ancienne que tu trouves, pas le dessin animé.",
         "gras": "OU.. continue de zapper les plus belles histoires jamais racontées."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jeden mýtus na dnes večer. nájdi jeho najstaršiu verziu, nie kreslenú.",
+        "gras": "ALEBO.. scrolluj ďalej popri najlepších príbehoch sveta."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden mit na dziś. znajdź najstarszą wersję, a nie tę z bajki.",
+        "gras": "ALBO.. dalej przewijaj obok najlepszych historii na świecie."
       }
     }
   ]

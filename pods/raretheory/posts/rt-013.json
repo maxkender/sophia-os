@@ -9,7 +9,9 @@
     "ro": "subiecte care fac muzeele mult mai interesante",
     "tr": "müzeleri çok daha ilginç yapan konular",
     "de": "so werden museen viel spannender",
-    "hu": "így lesz a múzeum sokkal izgalmasabb"
+    "hu": "így lesz a múzeum sokkal izgalmasabb",
+    "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
+    "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie"
   },
   "legendes": {
     "en": "museums are boring until u know what u're looking at. then they're the best place on earth.\n\npaintings with hidden details, objects older than most countries, the techniques behind the masterpieces, famous sculptures and the museums themselves.\n\nlearn one before ur next visit and watch how different it feels.\n\nsave this for ur next museum day.\n\n#arthistory #museum #learning #curiosity #studytok",
@@ -19,7 +21,9 @@
     "ro": "muzeele sunt plictisitoare până știi la ce te uiți. atunci devin cel mai tare loc de pe pământ.\n\ntablouri cu detalii ascunse, obiecte mai vechi decât majoritatea țărilor, tehnicile din spatele capodoperelor, sculpturi celebre și muzeele în sine.\n\ninvață unul înainte de următoarea vizită și vezi cât de diferit se simte.\n\nsalvează asta pt următoarea zi la muzeu.\n\n#studytok #learning #arthistory #istoriaartei #muzeu",
     "tr": "müzeler, neye baktığını bilene kadar sıkıcı. sonra dünyanın en güzel yeri oluyorlar.\n\ngizli detaylı tablolar, çoğu ülkeden daha yaşlı eserler, başyapıtların arkasındaki teknikler, ünlü heykeller ve müzelerin kendisi.\n\nbir sonraki ziyaretinden önce birini öğren ve ne kadar farklı hissettirdiğini gör.\n\nbir sonraki müze günün için kaydet.\n\n#studytok #learning #sanattarihi #müze #keşfet",
     "de": "museen sind langweilig, bis du weißt, was du dir da anschaust. dann sind sie der beste ort der welt.\n\ngemälde mit versteckten details, objekte, die älter sind als die meisten länder, die techniken hinter den meisterwerken, berühmte skulpturen und die museen selbst.\n\nlern eins vor deinem nächsten besuch und merk, wie anders es sich anfühlt.\n\nspeicher dir das für deinen nächsten museumstag.\n\n#studytok #learning #kunstgeschichte #museum #allgemeinwissen",
-    "hu": "a múzeumok unalmasak, amíg nem tudod, mit nézel. utána a világ legjobb helyei.\n\nfestmények rejtett részletekkel, tárgyak, amik régebbiek a legtöbb országnál, a remekművek technikái, híres szobrok és maguk a múzeumok.\n\ntanulj meg egyet a következő látogatásod előtt, és figyeld meg, mennyire más lesz.\n\nmentsd el a következő múzeumos napodra.\n\n#művészettörténet #múzeum #magyartiktok #studytok #learning"
+    "hu": "a múzeumok unalmasak, amíg nem tudod, mit nézel. utána a világ legjobb helyei.\n\nfestmények rejtett részletekkel, tárgyak, amik régebbiek a legtöbb országnál, a remekművek technikái, híres szobrok és maguk a múzeumok.\n\ntanulj meg egyet a következő látogatásod előtt, és figyeld meg, mennyire más lesz.\n\nmentsd el a következő múzeumos napodra.\n\n#művészettörténet #múzeum #magyartiktok #studytok #learning",
+    "pl": "muzea są nudne, dopóki nie wiesz, na co patrzysz. potem to najlepsze miejsce na świecie.\n\nobrazy z ukrytymi szczegółami, przedmioty starsze niż większość krajów, techniki stojące za arcydziełami, słynne rzeźby i same muzea.\n\nnaucz się jednego przed następną wizytą i zobacz, jak bardzo wszystko wygląda inaczej.\n\nzapisz to na następny dzień w muzeum.\n\n#studytok #learning #historiasztuki #muzeum #ciekawostki",
+    "sk": "múzeá sú nudné, kým nevieš, na čo sa pozeráš. potom sú to najlepšie miesta na svete.\n\nobrazy so skrytými detailmi, predmety staršie než väčšina krajín, techniky za majstrovskými dielami, slávne sochy a samotné múzeá.\n\nnauč sa jednu tému pred ďalšou návštevou a uvidíš, aký to bude rozdiel.\n\nulož si to na najbližší deň v múzeu.\n\n#arthistory #museum #learning #curiosity #studytok #slovensko #skola"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -71,6 +75,12 @@
       },
       "hu": {
         "titre": "így lesz a múzeum\nsokkal izgalmasabb"
+      },
+      "pl": {
+        "titre": "tematy, przez które\nkażde muzeum jest\ndużo ciekawsze"
+      },
+      "sk": {
+        "titre": "témy, vďaka ktorým\nsú múzeá fakt oveľa\nzaujímavejšie"
       }
     },
     {
@@ -210,6 +220,40 @@
           "Csillagos éj",
           "Vasárnap délután a Grande Jatte szigeten"
         ]
+      },
+      "pl": {
+        "titre": "Obrazy z ukrytymi szczegółami",
+        "sujets": [
+          "Portret małżonków Arnolfinich",
+          "Ambasadorowie",
+          "Panny dworskie",
+          "Ogród rozkoszy ziemskich",
+          "Niderlandzkie przysłowia",
+          "Straż nocna",
+          "Dziewczyna z perłą",
+          "Ostatnia wieczerza",
+          "Sfumato Mony Lisy",
+          "Narodziny Wenus",
+          "Gwiaździsta noc",
+          "Niedzielne popołudnie na wyspie La Grande Jatte"
+        ]
+      },
+      "sk": {
+        "titre": "Obrazy so skrytými detailmi",
+        "sujets": [
+          "Portrét Arnolfiniovcov",
+          "Veľvyslanci",
+          "Las Meninas",
+          "Záhrada pozemských rozkoší",
+          "Nizozemské príslovia",
+          "Nočná hliadka",
+          "Dievča s perlovou náušnicou",
+          "Posledná večera",
+          "Sfumato Mony Lisy",
+          "Zrodenie Venuše",
+          "Hviezdna noc",
+          "Nedeľa na ostrove Grande Jatte"
+        ]
       }
     },
     {
@@ -348,6 +392,40 @@
           "Hammurapi törvényoszlopa",
           "A bayeux-i kárpit",
           "A kellsi kódex"
+        ]
+      },
+      "pl": {
+        "titre": "Starożytne przedmioty",
+        "sujets": [
+          "Szachy z Lewis",
+          "Dysk z Nebry",
+          "Maska Tutanchamona",
+          "Popiersie Nefertiti",
+          "Sztandar z Ur",
+          "Hełm z Sutton Hoo",
+          "Puchar Likurga",
+          "Brama Isztar",
+          "Kocioł z Gundestrup",
+          "Kodeks Hammurabiego",
+          "Tapiseria z Bayeux",
+          "Księga z Kells"
+        ]
+      },
+      "sk": {
+        "titre": "Staroveké predmety",
+        "sujets": [
+          "Šachové figúrky z Lewisu",
+          "Nebrský disk",
+          "Tutanchamónova maska",
+          "Busta Nefertiti",
+          "Štandarda z Uru",
+          "Prilba zo Sutton Hoo",
+          "Lykurgov pohár",
+          "Ištarina brána",
+          "Gundestrupský kotol",
+          "Chammurapiho zákonník",
+          "Tapiséria z Bayeux",
+          "Kniha z Kellsu"
         ]
       }
     },
@@ -496,6 +574,42 @@
           "Ólomüveg",
           "Pointillizmus"
         ]
+      },
+      "pl": {
+        "titre": "Jak powstawały arcydzieła",
+        "sujets": [
+          "Fresk",
+          "Tempera jajowa",
+          "Laserunek olejny",
+          "Światłocień",
+          "Sfumato",
+          "Impasto",
+          "Perspektywa linearna",
+          "Trompe-l'œil",
+          "Płatki złota",
+          "Enkaustyka",
+          "Drzeworyt",
+          "Witraż",
+          "Pointylizm"
+        ]
+      },
+      "sk": {
+        "titre": "Ako vznikali majstrovské diela",
+        "sujets": [
+          "Freska",
+          "Vaječná tempera",
+          "Olejová lazúra",
+          "Chiaroscuro",
+          "Sfumato",
+          "Impasto",
+          "Lineárna perspektíva",
+          "Trompe-l'œil",
+          "Plátkové zlato",
+          "Enkaustika",
+          "Drevorez",
+          "Vitráž",
+          "Pointilizmus"
+        ]
       }
     },
     {
@@ -554,6 +668,20 @@
         "paragraphes": [
           "nem mindennek a nulláról nézek utána. minden este csinálok egy rövid leckét a Sophia appban: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
           "igazi professzorok írják, és utána van egy kis kvíz, így mire a festmény elé állok, tényleg ismerem a történetét."
+        ]
+      },
+      "pl": {
+        "titre": "jedna lekcja na noc",
+        "paragraphes": [
+          "nie ogarniam tego wszystkiego od zera. co wieczór robię jedną krótką lekcję w apce Sophia: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "lekcje piszą prawdziwi profesorowie, a po nich jest mały quiz, więc jak już stoję przed obrazem, naprawdę znam jego historię."
+        ]
+      },
+      "sk": {
+        "titre": "jedna lekcia za noc",
+        "paragraphes": [
+          "toto všetko nehľadám úplne od nuly. každý večer spravím jednu krátku lekciu v aplikácii Sophia: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "píšu ich skutoční profesori a po každej je malý kvíz, takže keď stojím pred obrazom, poznám jeho príbeh."
         ]
       }
     },
@@ -694,6 +822,40 @@
           "A moai szobrok",
           "Brâncuși: Madár a térben"
         ]
+      },
+      "pl": {
+        "titre": "Rzeźby, które warto znać",
+        "sujets": [
+          "Nike z Samotraki",
+          "Wenus z Milo",
+          "Pietà",
+          "Myśliciel",
+          "Dyskobol",
+          "Mieszczanie z Calais",
+          "Apollo i Dafne Berniniego",
+          "Zawoalowana Dziewica",
+          "Mała tancerka",
+          "Laokoon i jego synowie",
+          "Moai",
+          "Ptak w przestrzeni Brancusiego"
+        ]
+      },
+      "sk": {
+        "titre": "Sochy, ktoré stoja za to",
+        "sujets": [
+          "Níké zo Samothráke",
+          "Venuša Miloská",
+          "Pieta",
+          "Mysliteľ",
+          "Diskobolos",
+          "Mešťania z Calais",
+          "Berniniho Apolón a Dafné",
+          "Zahalená Panna",
+          "Malá tanečnica",
+          "Laokoón a jeho synovia",
+          "Moai",
+          "Brancusiho Vták vo vesmíre"
+        ]
       }
     },
     {
@@ -833,6 +995,40 @@
           "A bilbaói Guggenheim Múzeum",
           "Az Akropolisz Múzeum"
         ]
+      },
+      "pl": {
+        "titre": "Same muzea",
+        "sujets": [
+          "Luwr",
+          "Uffizi",
+          "Prado",
+          "Ermitaż",
+          "Rijksmuseum",
+          "Musée d'Orsay",
+          "Muzea Watykańskie",
+          "Metropolitan Museum of Art",
+          "National Gallery",
+          "Gabinety osobliwości",
+          "Guggenheim w Bilbao",
+          "Muzeum Akropolu"
+        ]
+      },
+      "sk": {
+        "titre": "Samotné múzeá",
+        "sujets": [
+          "Louvre",
+          "Galéria Uffizi",
+          "Prado",
+          "Ermitáž",
+          "Rijksmuseum",
+          "Musée d'Orsay",
+          "Vatikánske múzeá",
+          "Metropolitné múzeum umenia",
+          "Národná galéria v Londýne",
+          "Kabinety kuriozít",
+          "Guggenheimovo múzeum v Bilbau",
+          "Múzeum Akropoly"
+        ]
       }
     },
     {
@@ -868,6 +1064,14 @@
       "hu": {
         "texte": "mentsd el, mielőtt legközelebb múzeumba mész. válassz ki hármat erről a listáról, és keresd meg őket élőben.",
         "gras": "VAGY.. sétálj el mellettük, mint mindenki más."
+      },
+      "pl": {
+        "texte": "zapisz to na następną wizytę w muzeum. wybierz z tej listy trzy rzeczy i znajdź je na żywo.",
+        "gras": "ALBO.. przejdź obok nich jak wszyscy."
+      },
+      "sk": {
+        "texte": "ulož si to pred ďalšou cestou do múzea. vyber si z tohto zoznamu tri veci a nájdi ich naživo.",
+        "gras": "ALEBO.. prejdi okolo nich ako všetci ostatní."
       }
     }
   ]

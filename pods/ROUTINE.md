@@ -400,9 +400,13 @@ prouvés à refaire » est vide ; avant, le guichet le refuse : `remakes_a_faire
 
 Quand ton label a des comptes dans une langue où manquent ses posts gagnants
 (un compte neuf dans une langue neuve, un post ancien livré avant que la
-langue s'ouvre), l'OS te commande ces posts chaque nuit : les meilleurs
-d'abord, un par famille gagnante, puis les autres. Une commande se ferme
-toute seule quand ses langues sont validées.
+langue s'ouvre), l'OS te commande ces posts chaque nuit : un par famille
+gagnante d'abord, puis les autres. Les familles sont rangées par leurs vues
+pondérées par l'âge (1044) : un passage perd la moitié de son poids en
+20 jours, si bien qu'un gagnant frais à 40 k passe devant un gagnant à 137 k
+d'il y a 7 semaines, mais reste derrière un gagnant à 137 k de la semaine.
+Fais-les dans l'ordre de `npm run boite`. Une commande se ferme toute seule
+quand ses langues sont validées.
 
 - Ne livre que les langues de la commande, pour un post déjà en ligne :
   - podz 10, 11 et 13 : écris le contenu de ces langues dans `posts/<id>.json`

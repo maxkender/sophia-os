@@ -1,4 +1,5 @@
 -- 1044 : BLEO, les commandes de rattrapage des podz triées par fraîcheur ET par taille (entre-deux).
+-- ✅ Appliquée le 2026-12-09 à 18 h 35 (heure de Paris, MCP), sur go de Max. Vérifié : reglages.bleo.rattrapage = {"demi_vie_jours": 20} ; page blanche, 182 commandes, la famille à 137 k de 48 jours au 3e rang.
 --
 -- Avant (0654) : dans chaque famille le contenu qui a fait le plus de vues, puis les familles par
 -- vues totales. L'âge n'entrait pas : le 9/12, la commande n° 1 de page blanche était une famille à

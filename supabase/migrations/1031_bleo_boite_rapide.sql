@@ -1,4 +1,4 @@
--- 1031 : la boîte BLEO rapide (09/12).
+-- 1031 : la boîte BLEO rapide (09/12). ✅ Appliquée le 2026-12-09.
 -- bleo_boite_posts tombait en statement timeout (57014) : la vue bleo_boite comptait, pour chacune
 -- des ~1 000 familles gagnantes, les passages des 7 jours de son thème et de son label en relisant
 -- tout `sept` (2 × 928 parcours de 10 000 lignes), et cherchait ses enfants en relisant `enfants`.

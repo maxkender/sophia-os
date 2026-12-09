@@ -1,0 +1,106 @@
+{
+ "id": "tg-073",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 things to try when you're bored and tired"
+ },
+ "legendes": {
+  "en": "#adhd #boredom #brain #selfcare #energy"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 things to try when you're bored and tired », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-073). Slide Calyra (« a bowl that wakes you up », repas 5b5c288b, sans logo ni « pro tip »), slide Artura sur une grande fresque de la banque (081ce17f), cta Artura A. Les autres : Seedream et images existantes.",
+ "banque": {
+  "images/banque/repas-073.jpg": "5b5c288b-0e70-4c79-9001-6bbc99b7b461",
+  "images/banque/a-ville-lac.jpg": "081ce17f-12e0-4733-b9c6-282a9ea37784"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-073.jpg",
+   "en": {
+    "titre": "5 things to try when you're\nbored and tired",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/jeu-societe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a board game for one",
+    "accroche": "_play_ against _yourself_",
+    "colonne": [
+     "a solo game turns a flat evening into a small challenge with a clear end"
+    ],
+    "chute": "set it up first, deciding to play comes after"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-073.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a bowl that wakes you up",
+    "accroche": "real food _beats_ another coffee",
+    "colonne": [
+     "when you're bored and tired, a balanced bowl with protein and vegetables works better than a third coffee",
+     "i snap my bowl with the calyra app and see the protein, carbs and fat"
+    ],
+    "chute": "salmon, quinoa, greens and avocado"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/puzzle.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a puzzle on the table",
+    "accroche": "_ten pieces_ at a time",
+    "colonne": [
+     "a puzzle gives your hands and your eyes one clear task, and each piece that fits is a tiny reward"
+    ],
+    "chute": "leave it out so you can add a few pieces whenever"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-ville-lac.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "zoom into a huge painting",
+    "accroche": "a _city_ with a thousand _stories_",
+    "colonne": [
+     "a big detailed painting turns boredom into a treasure hunt, because every corner shows something new",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "find three tiny scenes in the picture"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bain.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a long warm bath",
+    "accroche": "let the _water_ do the work",
+    "colonne": [
+     "warm water relaxes your body so your tired brain gets a real break, without any input at all"
+    ],
+    "chute": "twenty minutes, lights low, phone outside the room"
+   }
+  }
+ ]
+}

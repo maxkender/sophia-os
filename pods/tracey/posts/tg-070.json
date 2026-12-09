@@ -1,0 +1,107 @@
+{
+ "id": "tg-070",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "105cf8e3-0ed6-4aa3-91eb-0e808abe6d7e",
+ "titre": {
+  "en": "5 things that make studying less painful with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #studytips #focus #brain #student"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-046 (famille gagnante de la boîte du 09/12 : es-419 3,2 k, bg 1,4 k, hu 712), titre du parent mot pour mot, autres idées. Couverture : IRM neuve (irm-070). Slide Calyra (« a real lunch while you study », repas c3e90429, sans logo ni « pro tip »), slide Artura sur un détail de tableau (06e64dc6), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-070.jpg": "c3e90429-6297-438e-8791-6767aea425e5",
+  "images/banque/a-fleurs-tete.jpg": "06e64dc6-78a7-4d50-98ad-b9540aee9ad6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-070.jpg",
+   "en": {
+    "titre": "5 things that make studying\nless painful with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-autre-piece.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "phone in another room",
+    "accroche": "_out of sight_, _out of mind_",
+    "colonne": [
+     "a phone on the desk pulls at your attention even when it's face down, a different room makes studying much easier"
+    ],
+    "chute": "put it on the kitchen counter before you start"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-070.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real lunch while you study",
+    "accroche": "protein _keeps_ you _sharp_",
+    "colonne": [
+     "a lunch with protein and vegetables keeps your focus steady through the afternoon session",
+     "i snap my lunch with the calyra app so i know it has enough protein before i sit down"
+    ],
+    "chute": "chickpeas, greens and cottage cheese"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/surligneur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "highlight only three lines",
+    "accroche": "_less_ is _more_",
+    "colonne": [
+     "highlighting everything is the same as highlighting nothing, three lines per page keeps your brain choosing what matters"
+    ],
+    "chute": "pick the three sentences you'd explain to a friend"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-fleurs-tete.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "a five minute art break",
+    "accroche": "rest on _something slow_",
+    "colonne": [
+     "looking at a detailed painting for a few minutes gives your brain a real pause without a feed",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting between two study blocks"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/explique-voix.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "explain it out loud",
+    "accroche": "teach a _plant_",
+    "colonne": [
+     "saying an idea out loud shows you right away what you don't understand yet, and it makes the study session feel like a conversation"
+    ],
+    "chute": "explain one page to the plant on your shelf"
+   }
+  }
+ ]
+}

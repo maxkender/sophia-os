@@ -1,0 +1,106 @@
+{
+ "id": "tg-072",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 ways to stop losing things with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #organization #brain #productivity #selfcare"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 ways to stop losing things with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-072). Slide Calyra (« a plate you can't forget », repas 70c640d5, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (04d8273e), cta Artura B. Les autres : Seedream et images existantes.",
+ "banque": {
+  "images/banque/repas-072.jpg": "70c640d5-6ed3-4b4a-9763-54e57ba50b62",
+  "images/banque/a-nuit-bleue.jpg": "04d8273e-151e-4558-bc6b-acdfeffbb44a"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-072.jpg",
+   "en": {
+    "titre": "5 ways to stop losing\nthings with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/plateau-porte.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a tray by the door",
+    "accroche": "_one_ place for the _essentials_",
+    "colonne": [
+     "keys, wallet and glasses in the same spot every day means your brain never has to search for them"
+    ],
+    "chute": "a small tray, a hook, five minutes to set up"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-072.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "fix lunch at the same time",
+    "accroche": "routines _hold_ the _day_",
+    "colonne": [
+     "when meals happen at the same time, the rest of the day gets an anchor, and you lose fewer things in between",
+     "i snap each lunch with the calyra app so i remember i actually ate"
+    ],
+    "chute": "a big fruit salad takes ten minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/crochet-mur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "hooks, not piles",
+    "accroche": "if it's _visible_, you _find it_",
+    "colonne": [
+     "a row of hooks keeps bags and coats in plain sight, and what's visible is much harder to lose"
+    ],
+    "chute": "one hook per thing you always misplace"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-nuit-bleue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting, one minute",
+    "accroche": "_notice_ where things _are_",
+    "colonne": [
+     "training your eyes to scan a painting teaches you to notice where things are in a room too",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "find the church in the painting in ten seconds"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-tiroir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a spot for the phone",
+    "accroche": "_always_ the same _drawer_",
+    "colonne": [
+     "when the phone has a home, you stop spending ten minutes a day looking for it"
+    ],
+    "chute": "charge it in the same place every night"
+   }
+  }
+ ]
+}

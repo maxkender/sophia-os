@@ -1,0 +1,106 @@
+{
+ "id": "tg-074",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "5 ways to make a boring week feel lighter with adhd"
+ },
+ "legendes": {
+  "en": "#adhd #routine #brain #selfcare #weeklyreset"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Full test (pas de post source) : « 5 ways to make a boring week feel lighter with adhd », une accroche jamais faite chez nous, au ton de @traceygreen589 (ses listes de 5). Couverture : IRM neuve (irm-074). Slide Calyra (« cook one new thing », repas e42ebddc, sans logo ni « pro tip »), slide Artura sur un intérieur de la banque (0c34c758), cta Artura B. Les autres : Seedream et images existantes.",
+ "banque": {
+  "images/banque/repas-074.jpg": "e42ebddc-ed84-42c1-9010-9acca6c729ab",
+  "images/banque/a-interieur-lampe.jpg": "0c34c758-791a-4bd4-95df-7f0f5ec40be2"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-074.jpg",
+   "en": {
+    "titre": "5 ways to make a boring week\nfeel lighter with adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/ligne-bus.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "take a different route",
+    "accroche": "_new_ streets, _new_ thoughts",
+    "colonne": [
+     "one small change to your route breaks the autopilot, and your brain pays attention again for the whole way"
+    ],
+    "chute": "get off one stop early on wednesday"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-074.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cook one new thing",
+    "accroche": "a _midweek_ recipe",
+    "colonne": [
+     "trying a new dish halfway through the week gives you something to look forward to, and you learn what's in it",
+     "i snap the finished plate with the calyra app and look at the protein and carbs"
+    ],
+    "chute": "a crispy chicken salad is ready in twenty minutes"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cafe-duo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a midweek coffee date",
+    "accroche": "a plan on _wednesday_ changes _everything_",
+    "colonne": [
+     "a plan in the middle of the week stops the days from blurring, and seeing someone resets your mood"
+    ],
+    "chute": "fifteen minutes, one friend, one coffee"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-interieur-lampe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a dark painting by lamp light",
+    "accroche": "a _quiet_ corner in _a loud week_",
+    "colonne": [
+     "a dark, calm interior painting is a small pause in a busy week, and looking at it slows your breathing down",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "two minutes with one painting at lunch"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marchenuit.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one new place a week",
+    "accroche": "a _night market_ for the _curious_",
+    "colonne": [
+     "a place you've never been is new input for a bored brain, and it makes the week feel longer in a good way"
+    ],
+    "chute": "pick one spot on friday and go"
+   }
+  }
+ ]
+}

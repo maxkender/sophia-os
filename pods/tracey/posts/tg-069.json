@@ -1,0 +1,107 @@
+{
+ "id": "tg-069",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "3acbfb24-733d-4e69-a8d8-5c9ad18df9d5",
+ "titre": {
+  "en": "10/10 morning routines that truly work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #focus #brain #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G2 de tg-045 (famille gagnante de la boîte du 09/12 : el 3,6 k, es-419 3,3 k, pt-BR 1,7 k), accroche reformulée (même promesse, autres mots). Couverture : IRM neuve (irm-069). Slide Calyra (« a breakfast with color », repas 8860736c, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (095ccf2f), cta Artura A. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-069.jpg": "8860736c-f7c1-4e60-8ccf-77f8a62581e3",
+  "images/banque/a-port.jpg": "095ccf2f-34fd-492c-a2f8-8949cb06833b"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-069.jpg",
+   "en": {
+    "titre": "10/10 morning routines that\ntruly work if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/balcon-the.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "tea outside first",
+    "accroche": "daylight _before_ the _screen_",
+    "colonne": [
+     "a few minutes outside with a warm cup tells your body the day has started, before a feed can grab your attention"
+    ],
+    "chute": "one cup, one balcony or doorstep, five minutes"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-069.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a breakfast with color",
+    "accroche": "fruit _before_ the _rush_",
+    "colonne": [
+     "a colorful bowl of fruit is easy to make and gives your brain steady energy for the first hours",
+     "i snap my breakfast with the calyra app and add a handful of nuts for protein"
+    ],
+    "chute": "kiwi, berries and something with protein"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/casque-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one song while you dress",
+    "accroche": "a _beat_ gets you _moving_",
+    "colonne": [
+     "a favorite song gives your routine a rhythm, and an adhd brain moves faster when there's a beat"
+    ],
+    "chute": "same playlist every morning, one song, then go"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-port.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting with the kettle on",
+    "accroche": "a _harbor_ at _sunrise_",
+    "colonne": [
+     "old harbor scenes are full of small stories, and spotting three of them wakes your eyes up before the day starts",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "look while the water boils"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/sac-pret.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a bag packed the night before",
+    "accroche": "one _less_ thing to _find_",
+    "colonne": [
+     "knowing your bag is by the door removes the last-minute scramble that sets the tone for the morning"
+    ],
+    "chute": "keys on the hook, bag on the floor next to it"
+   }
+  }
+ ]
+}

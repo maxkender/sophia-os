@@ -1,0 +1,107 @@
+{
+ "id": "tg-071",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "29ccb029-5208-4f2d-bfde-5145684345fc",
+ "titre": {
+  "en": "5 things to do instead of scrolling in bed"
+ },
+ "legendes": {
+  "en": "#adhd #screentime #sleep #brain #focus"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-043 (famille gagnante de la boîte du 09/12 : pt-BR 1,4 k, fr 269), titre du parent mot pour mot, autres idées. Couverture : IRM neuve (irm-071). Slide Calyra (« a light evening plate », repas 5234e03d, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (0af24fcd), cta Artura A. Les autres : images existantes et Seedream.",
+ "banque": {
+  "images/banque/repas-071.jpg": "5234e03d-c227-4074-a2ae-558081891228",
+  "images/banque/a-marche-cathedrale.jpg": "0af24fcd-686f-4c5a-8928-21cb6d49869e"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-071.jpg",
+   "en": {
+    "titre": "5 things to do instead of\nscrolling in bed",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "knit a few rows",
+    "accroche": "_hands busy_, mind _quiet_",
+    "colonne": [
+     "repetitive hand movements give a restless brain something steady to do, and the row count is a built in finish line"
+    ],
+    "chute": "five rows before you turn off the light"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-071.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a light evening plate",
+    "accroche": "fruit _instead of_ the _feed_",
+    "colonne": [
+     "a plate of fruit in the evening is a calm ritual, and eating it slowly keeps your hands away from the phone",
+     "i snap my evening plate with the calyra app to see what's actually in it"
+    ],
+    "chute": "berries, mango and kiwi on one plate"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/nuit-fenetre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "watch the city lights",
+    "accroche": "_nothing_ to scroll, _everything_ to see",
+    "colonne": [
+     "looking out a window at night lets your eyes rest on something far away, which is much gentler than a bright screen"
+    ],
+    "chute": "two minutes at the window before bed"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-marche-cathedrale.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting for the night",
+    "accroche": "a _market_ to wander",
+    "colonne": [
+     "a busy old market painting is full of tiny scenes, and wandering through it slows your thoughts down",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "find three people doing three different things"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/the.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "make tomorrow's tea",
+    "accroche": "a _small_ ritual _for later_",
+    "colonne": [
+     "setting out tomorrow's cup before bed gives tonight a clear ending and tomorrow an easy start"
+    ],
+    "chute": "cup, tea bag, kettle filled, done"
+   }
+  }
+ ]
+}

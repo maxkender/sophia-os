@@ -1,0 +1,615 @@
+{
+  "id": "hl-066",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7691758379433315606",
+    "vues": 301300,
+    "publie_le": "2026-10-01",
+    "accroche": "HOW TO RESPOND LIKE AN ALPHA MALE."
+  },
+  "musique": {
+    "titre": "suara asli - mhmd_ilhm",
+    "url": "https://www.tiktok.com/music/suara-asli-mhmd_ilhm-7423640439712680709"
+  },
+  "notes": "Remake du post prouvé (301,3 k vues, 01/10). Même accroche, « Don't say: / Say: », une situation par carte, réponses calmes et respectueuses. Carte Artura (4) : Van Gogh, Cypresses (The Met 437980), LOGO d'Artura ; cta A. Fait vérifié (lettres de Van Gogh, fiche du Met) : il trouvait les cyprès « beaux comme un obélisque égyptien ». Routine du 08/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-cypres-1889.jpg": {
+      "musee": "The Met",
+      "id": "437980",
+      "titre": "Cypresses",
+      "artiste": "Vincent van Gogh",
+      "date": "1889",
+      "url": "https://www.metmuseum.org/art/collection/search/437980"
+    }
+  },
+  "titre": {
+    "en": "How to respond like an alpha male.",
+    "el": "Πώς να απαντάς σαν άλφα αρσενικό.",
+    "es-419": "Cómo responder como un macho alfa.",
+    "it": "Come rispondere da maschio alfa.",
+    "hu": "Hogyan válaszolj alfahím módjára.",
+    "sr": "Kako da odgovaraš kao alfa mužjak.",
+    "pt-BR": "Como responder como um macho alfa.",
+    "sk": "Ako odpovedať ako alfa samec.",
+    "es": "Cómo responder como un macho alfa."
+  },
+  "legendes": {
+    "en": "#relationshipgoals #alphamale #datingtips #adviceformen ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "HOW TO RESPOND\nLIKE AN\nALPHA MALE."
+      },
+      "el": {
+        "titre": "ΠΩΣ ΝΑ\nΑΠΑΝΤΑΣ ΣΑΝ\nΑΛΦΑ ΑΡΣΕΝΙΚΟ."
+      },
+      "es-419": {
+        "titre": "CÓMO RESPONDER\nCOMO UN\nMACHO ALFA."
+      },
+      "it": {
+        "titre": "COME RISPONDERE\nDA MASCHIO ALFA."
+      },
+      "hu": {
+        "titre": "HOGYAN\nVÁLASZOLJ\nALFAHÍM\nMÓDJÁRA."
+      },
+      "sr": {
+        "titre": "KAKO DA\nODGOVARAŠ KAO\nALFA MUŽJAK."
+      },
+      "pt-BR": {
+        "titre": "COMO RESPONDER\nCOMO UM\nMACHO ALFA."
+      },
+      "sk": {
+        "titre": "AKO\nODPOVEDAŤ AKO\nALFA SAMEC."
+      },
+      "es": {
+        "titre": "CÓMO RESPONDER\nCOMO UN\nMACHO ALFA."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When someone doubts you",
+        "paragraphes": [
+          "**Don't say:**\n“I'll prove you wrong, just watch!”",
+          "**Say:**\n“That's fine. You'll see.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν κάποιος σε αμφισβητεί",
+        "paragraphes": [
+          "**Μην πεις:**\n«Θα σου αποδείξω ότι κάνεις λάθος!»",
+          "**Πες:**\n«Εντάξει. Θα δεις.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando alguien duda de ti",
+        "paragraphes": [
+          "**No digas:**\n“¡Te voy a demostrar que te equivocas!”",
+          "**Di:**\n“Está bien. Ya verás.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando qualcuno dubita di te",
+        "paragraphes": [
+          "**Non dire:**\n“Ti dimostrerò che ti sbagli!”",
+          "**Di':**\n“Va bene. Vedrai.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha valaki kételkedik benned",
+        "paragraphes": [
+          "**Ne mondd:**\n„Majd meglátod, bebizonyítom!”",
+          "**Mondd:**\n„Rendben. Majd meglátod.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad neko sumnja u tebe",
+        "paragraphes": [
+          "**Nemoj reći:**\n„Dokazaću ti da grešiš!”",
+          "**Reci:**\n„U redu. Videćeš.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando alguém duvida de você",
+        "paragraphes": [
+          "**Não diga:**\n“Vou te provar que você tá errado!”",
+          "**Diga:**\n“Tudo bem. Você vai ver.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď o tebe niekto pochybuje",
+        "paragraphes": [
+          "**Nehovor:**\n„Dokážem ti, že sa mýliš!“",
+          "**Povedz:**\n„Dobre. Uvidíš.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando alguien duda de ti",
+        "paragraphes": [
+          "**No digas:**\n“¡Te voy a demostrar que te equivocas!”",
+          "**Di:**\n“Está bien. Ya verás.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she's rude to you",
+        "paragraphes": [
+          "**Don't say:**\n“Why would you say that to me?”",
+          "**Say:**\n“Let's talk when we're\nboth calm.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σου φέρεται άσχημα",
+        "paragraphes": [
+          "**Μην πεις:**\n«Γιατί μου το λες αυτό;»",
+          "**Πες:**\n«Ας μιλήσουμε όταν ηρεμήσουμε και οι δύο.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te habla mal",
+        "paragraphes": [
+          "**No digas:**\n“¿Por qué me dices eso?”",
+          "**Di:**\n“Hablemos cuando estemos tranquilos.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando è sgarbata con te",
+        "paragraphes": [
+          "**Non dire:**\n“Perché mi dici una cosa del genere?”",
+          "**Di':**\n“Parliamone quando siamo calmi tutti e due.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha bántóan beszél veled",
+        "paragraphes": [
+          "**Ne mondd:**\n„Miért mondasz ilyet nekem?”",
+          "**Mondd:**\n„Beszéljük meg, ha mindketten megnyugodtunk.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad je gruba prema tebi",
+        "paragraphes": [
+          "**Nemoj reći:**\n„Zašto mi to govoriš?”",
+          "**Reci:**\n„Pričajmo kad se oboje smirimo.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela é grossa com você",
+        "paragraphes": [
+          "**Não diga:**\n“Por que você fala isso pra mim?”",
+          "**Diga:**\n“Vamos conversar quando os dois estiverem calmos.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď je k tebe hrubá",
+        "paragraphes": [
+          "**Nehovor:**\n„Prečo mi to hovoríš?“",
+          "**Povedz:**\n„Porozprávajme sa, keď sa obaja upokojíme.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te habla mal",
+        "paragraphes": [
+          "**No digas:**\n“¿Por qué me dices eso?”",
+          "**Di:**\n“Hablemos cuando estemos tranquilos.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she comes back after ghosting",
+        "paragraphes": [
+          "**Don't say:**\n“Omg hey! I missed you so much.”",
+          "**Say:**\n“Hey stranger.\nHow have you been?”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν γυρίζει μετά από εξαφάνιση",
+        "paragraphes": [
+          "**Μην πεις:**\n«Θεέ μου γεια! Μου έλειψες τόσο!»",
+          "**Πες:**\n«Γεια σου, άγνωστη. Πώς είσαι;»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando vuelve tras desaparecer",
+        "paragraphes": [
+          "**No digas:**\n“¡Dios, hola! Te extrañé muchísimo.”",
+          "**Di:**\n“Hola, desconocida. ¿Cómo has estado?”"
+        ]
+      },
+      "it": {
+        "titre": "Quando torna dopo essere sparita",
+        "paragraphes": [
+          "**Non dire:**\n“Oddio ciao! Mi sei mancata tantissimo.”",
+          "**Di':**\n“Ciao, sconosciuta. Come stai?”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha eltűnés után visszajön",
+        "paragraphes": [
+          "**Ne mondd:**\n„Úristen, szia! Annyira hiányoztál!”",
+          "**Mondd:**\n„Szia, idegen. Hogy vagy?”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad se vrati posle nestanka",
+        "paragraphes": [
+          "**Nemoj reći:**\n„Bože, ćao! Mnogo si mi nedostajala!”",
+          "**Reci:**\n„Ćao, strankinjo. Kako si?”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela volta depois de sumir",
+        "paragraphes": [
+          "**Não diga:**\n“Meu Deus, oi! Senti tanta saudade!”",
+          "**Diga:**\n“Oi, sumida. Como você tá?”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa vráti po zmiznutí",
+        "paragraphes": [
+          "**Nehovor:**\n„Bože, ahoj! Strašne si mi chýbala!“",
+          "**Povedz:**\n„Ahoj, cudzinka. Ako sa máš?“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando vuelve tras desaparecer",
+        "paragraphes": [
+          "**No digas:**\n“¡Dios, hola! Te he echado muchísimo de menos.”",
+          "**Di:**\n“Hola, desconocida. ¿Qué tal estás?”"
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-cypres-1889.jpg",
+      "en": {
+        "titre": "When she asks what you're into",
+        "avant": [
+          "**Don't say:** “Nothing much, lol.”",
+          "**Say:** “Art. Van Gogh said cypresses\nwere beautiful as an obelisk.”"
+        ],
+        "apres": [
+          "I learn one painting a day on Artura,\nso I always have a story ready."
+        ]
+      },
+      "el": {
+        "titre": "Όταν ρωτά τι σου αρέσει",
+        "avant": [
+          "**Μην πεις:** «Τίποτα ιδιαίτερο, χαχα.»",
+          "**Πες:** «Η τέχνη. Ο Βαν Γκογκ έλεγε ότι τα κυπαρίσσια είναι όμορφα σαν οβελίσκος.»"
+        ],
+        "apres": [
+          "Μαθαίνω έναν πίνακα τη μέρα στο Artura, οπότε έχω πάντα μια ιστορία έτοιμη."
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando pregunta qué te gusta",
+        "avant": [
+          "**No digas:** “Nada especial, jaja.”",
+          "**Di:** “El arte. Van Gogh decía que los cipreses eran bellos como un obelisco.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      },
+      "it": {
+        "titre": "Quando chiede cosa ti appassiona",
+        "avant": [
+          "**Non dire:** “Niente di che, ahah.”",
+          "**Di':** “L'arte. Van Gogh diceva che i cipressi erano belli come un obelisco.”"
+        ],
+        "apres": [
+          "Imparo un quadro al giorno su Artura, così ho sempre una storia pronta."
+        ]
+      },
+      "hu": {
+        "titre": "Ha azt kérdezi, mi érdekel",
+        "avant": [
+          "**Ne mondd:** „Semmi különös, haha.”",
+          "**Mondd:** „A művészet. Van Gogh szerint a ciprusok szépek, mint egy obeliszk.”"
+        ],
+        "apres": [
+          "Naponta egy festményt tanulok az Artura appban, így mindig van egy kész történetem."
+        ]
+      },
+      "sr": {
+        "titre": "Kad pita šta te zanima",
+        "avant": [
+          "**Nemoj reći:** „Ništa posebno, haha.”",
+          "**Reci:** „Umetnost. Van Gog je rekao da su čempresi lepi kao obelisk.”"
+        ],
+        "apres": [
+          "Učim jednu sliku dnevno u aplikaciji Artura, pa uvek imam spremnu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela pergunta do que você gosta",
+        "avant": [
+          "**Não diga:** “Nada demais, kkk.”",
+          "**Diga:** “Arte. Van Gogh dizia que os ciprestes eram belos como um obelisco.”"
+        ],
+        "apres": [
+          "Aprendo um quadro por dia no Artura, então sempre tenho uma história pronta."
+        ]
+      },
+      "sk": {
+        "titre": "Keď sa pýta, čo ťa baví",
+        "avant": [
+          "**Nehovor:** „Nič moc, haha.“",
+          "**Povedz:** „Umenie. Van Gogh vravel, že cyprusy sú krásne ako obelisk.“"
+        ],
+        "apres": [
+          "V aplikácii Artura sa každý deň naučím jeden obraz, takže mám vždy pripravený príbeh."
+        ]
+      },
+      "es": {
+        "titre": "Cuando pregunta qué te gusta",
+        "avant": [
+          "**No digas:** “Nada especial, jaja.”",
+          "**Di:** “El arte. Van Gogh decía que los cipreses eran bellos como un obelisco.”"
+        ],
+        "apres": [
+          "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she compares you to her ex",
+        "paragraphes": [
+          "**Don't say:**\n“I'm way better than him!”",
+          "**Say:**\n“I'm not him.\nThat's the whole point.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν σε συγκρίνει με τον πρώην",
+        "paragraphes": [
+          "**Μην πεις:**\n«Είμαι πολύ καλύτερος από αυτόν!»",
+          "**Πες:**\n«Δεν είμαι αυτός. Αυτό ακριβώς είναι το θέμα.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando te compara con su ex",
+        "paragraphes": [
+          "**No digas:**\n“¡Soy mucho mejor que él!”",
+          "**Di:**\n“No soy él. De eso se trata.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando ti paragona al suo ex",
+        "paragraphes": [
+          "**Non dire:**\n“Sono molto meglio di lui!”",
+          "**Di':**\n“Io non sono lui. È proprio questo il punto.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha az exéhez hasonlít",
+        "paragraphes": [
+          "**Ne mondd:**\n„Sokkal jobb vagyok nála!”",
+          "**Mondd:**\n„Nem ő vagyok. Pont ez a lényeg.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad te poredi sa bivšim",
+        "paragraphes": [
+          "**Nemoj reći:**\n„Mnogo sam bolji od njega!”",
+          "**Reci:**\n„Nisam on. U tome je stvar.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela te compara com o ex",
+        "paragraphes": [
+          "**Não diga:**\n“Sou muito melhor que ele!”",
+          "**Diga:**\n“Não sou ele. A questão é essa.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď ťa porovnáva s bývalým",
+        "paragraphes": [
+          "**Nehovor:**\n„Som oveľa lepší než on!“",
+          "**Povedz:**\n„Nie som on. O to práve ide.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando te compara con su ex",
+        "paragraphes": [
+          "**No digas:**\n“¡Soy mucho mejor que él!”",
+          "**Di:**\n“No soy él. De eso se trata.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "When she cancels last minute",
+        "paragraphes": [
+          "**Don't say:**\n“Seriously? I cleared my\nwhole night.”",
+          "**Say:**\n“No worries. Let me know\nwhen you're free.”"
+        ]
+      },
+      "el": {
+        "titre": "Όταν ακυρώνει τελευταία στιγμή",
+        "paragraphes": [
+          "**Μην πεις:**\n«Σοβαρά; Άδειασα όλο μου το βράδυ.»",
+          "**Πες:**\n«Κανένα πρόβλημα. Πες μου πότε είσαι ελεύθερη.»"
+        ]
+      },
+      "es-419": {
+        "titre": "Cuando cancela a último momento",
+        "paragraphes": [
+          "**No digas:**\n“¿En serio? Me liberé toda la noche.”",
+          "**Di:**\n“No pasa nada. Avísame cuando estés libre.”"
+        ]
+      },
+      "it": {
+        "titre": "Quando disdice all'ultimo",
+        "paragraphes": [
+          "**Non dire:**\n“Sul serio? Mi sono liberato tutta la sera.”",
+          "**Di':**\n“Nessun problema. Fammi sapere quando sei libera.”"
+        ]
+      },
+      "hu": {
+        "titre": "Ha az utolsó pillanatban lemondja",
+        "paragraphes": [
+          "**Ne mondd:**\n„Komolyan? Felszabadítottam az egész estémet.”",
+          "**Mondd:**\n„Semmi gond. Szólj, ha ráérsz.”"
+        ]
+      },
+      "sr": {
+        "titre": "Kad otkaže u poslednjem trenutku",
+        "paragraphes": [
+          "**Nemoj reći:**\n„Ozbiljno? Oslobodio sam celo veče.”",
+          "**Reci:**\n„Nema problema. Javi kad budeš slobodna.”"
+        ]
+      },
+      "pt-BR": {
+        "titre": "Quando ela desmarca em cima da hora",
+        "paragraphes": [
+          "**Não diga:**\n“Sério? Liberei minha noite inteira.”",
+          "**Diga:**\n“Sem problema. Me avisa quando estiver livre.”"
+        ]
+      },
+      "sk": {
+        "titre": "Keď to zruší na poslednú chvíľu",
+        "paragraphes": [
+          "**Nehovor:**\n„Vážne? Uvoľnil som si celý večer.“",
+          "**Povedz:**\n„V pohode. Daj vedieť, keď budeš mať čas.“"
+        ]
+      },
+      "es": {
+        "titre": "Cuando cancela a última hora",
+        "paragraphes": [
+          "**No digas:**\n“¿En serio? Me he dejado toda la noche libre.”",
+          "**Di:**\n“No pasa nada. Avísame cuando estés libre.”"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Short. Calm. Never defensive.\nYou don't explain, chase or beg.",
+          "**Calm is confident.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Σύντομα. Ήρεμα. Ποτέ αμυντικά. Δεν εξηγείς, δεν κυνηγάς, δεν παρακαλάς.",
+          "**Η ηρεμία είναι αυτοπεποίθηση.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Corto. Tranquilo. Nunca a la defensiva. No te justificas, no persigues, no ruegas.",
+          "**La calma es seguridad.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Breve. Calmo. Mai sulla difensiva. Non ti giustifichi, non insegui, non implori.",
+          "**La calma è sicurezza.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "Röviden. Nyugodtan. Sosem védekezve. Nem magyarázkodsz, nem kergetsz, nem könyörögsz.",
+          "**A nyugalom magabiztosság.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Kratko. Mirno. Nikad defanzivno. Ne objašnjavaš, ne juriš, ne moliš.",
+          "**Mir je samopouzdanje.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Curto. Calmo. Nunca na defensiva. Você não se explica, não corre atrás, não implora.",
+          "**Calma é confiança.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Stručne. Pokojne. Nikdy defenzívne. Nevysvetľuješ, nenaháňaš, neprosíš.",
+          "**Pokoj je sebavedomie.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Corto. Tranquilo. Nunca a la defensiva. No te justificas, no persigues, no ruegas.",
+          "**La calma es seguridad.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

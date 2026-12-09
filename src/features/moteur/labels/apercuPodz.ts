@@ -69,8 +69,104 @@ export function versApercuPodz(brut: unknown): ApercuPodz {
   };
 }
 
+// 8/12 : pour la page des labels, les comptes modèles de tous les podz du label.
+/** Violet : un compte modèle de podz se distingue des sources du label. */
+export const CLASSE_MODELE =
+  "border-violet-500/30 bg-violet-500/10 text-violet-800 hover:border-violet-500/60 dark:bg-violet-500/15 dark:text-violet-200";
+
+export interface ModeleDuLabel {
+  handle: string;
+  /** Faux : aucun de ses podz n'est actif. */
+  actif: boolean;
+  /** Les podz qui le refont. */
+  podz: string[];
+}
+
+/** Les comptes modèles des podz du label, une fois chacun (sans tenir compte de la casse), dans l'ordre des podz. */
+export function modelesDesPodz(podz: PodzDuLabel[]): ModeleDuLabel[] {
+  const parHandle = new Map<string, ModeleDuLabel>();
+  for (const p of podz) {
+    for (const h of p.modeles) {
+      const deja = parHandle.get(h.toLowerCase());
+      if (deja) {
+        deja.actif ||= p.actif;
+        if (!deja.podz.includes(p.nom)) deja.podz.push(p.nom);
+      } else {
+        parHandle.set(h.toLowerCase(), { handle: h, actif: p.actif, podz: [p.nom] });
+      }
+    }
+  }
+  return [...parHandle.values()];
+}
+
 export async function lireApercuPodz(labelId: string): Promise<ApercuPodz> {
   const { data, error } = await supabase.rpc("label_podz_apercu", { p_label: labelId });
   if (error) throw new Error(error.message);
   return versApercuPodz(data);
+}
+
+/**
+ * 8/12 (1020) : le relevé d'un compte modèle ajouté (`podz_releves_modeles`). L'OS le relève tout de suite :
+ * à lancer, en cours (run Apify), fini (ses posts sont dans la liste du podz), raté, ou annulé (compte retiré).
+ */
+export type StatutReleve = "a_lancer" | "en_cours" | "fini" | "echec" | "annule";
+
+export interface ReleveModele {
+  pod: string;
+  compte: string;
+  statut: StatutReleve;
+  demandeLe: string;
+  finiLe: string | null;
+  /** Posts lus ; à 10 k vues ou plus et du genre que le podz refait. */
+  posts: number | null;
+  posts10k: number | null;
+  erreur: string | null;
+}
+
+const STATUTS: readonly StatutReleve[] = ["a_lancer", "en_cours", "fini", "echec", "annule"];
+const nombreOuNul = (x: unknown): number | null => (x === null || x === undefined || !Number.isFinite(Number(x)) ? null : Number(x));
+
+export function versReleves(brut: unknown): ReleveModele[] {
+  return (Array.isArray(brut) ? (brut as Record<string, unknown>[]) : [])
+    .filter((r) => STATUTS.includes(r.statut as StatutReleve) && r.pod && r.compte)
+    .map((r) => ({
+      pod: String(r.pod),
+      compte: String(r.compte),
+      statut: r.statut as StatutReleve,
+      demandeLe: String(r.demande_le ?? ""),
+      finiLe: typeof r.fini_le === "string" ? r.fini_le : null,
+      posts: nombreOuNul(r.posts),
+      posts10k: nombreOuNul(r.posts_10k),
+      erreur: typeof r.erreur === "string" && r.erreur.trim() ? r.erreur.trim() : null,
+    }));
+}
+
+/** La clé d'un compte modèle d'un podz. */
+export const cleReleve = (pod: string, compte: string): string => `${pod}/${compte.trim().replace(/^@+/, "").toLowerCase()}`;
+
+/** Le dernier relevé de chaque compte modèle de chaque podz ; un relevé annulé ne compte pas. */
+export function derniersReleves(releves: readonly ReleveModele[]): Map<string, ReleveModele> {
+  const out = new Map<string, ReleveModele>();
+  for (const r of releves) {
+    if (r.statut === "annule") continue;
+    const cle = cleReleve(r.pod, r.compte);
+    const avant = out.get(cle);
+    if (!avant || r.demandeLe > avant.demandeLe) out.set(cle, r);
+  }
+  return out;
+}
+
+/** Un relevé attend encore (à lancer ou en cours) : la page se relit d'elle-même. */
+export const releveEnAttente = (r: Pick<ReleveModele, "statut"> | undefined): boolean => r?.statut === "a_lancer" || r?.statut === "en_cours";
+
+export async function lireRelevesPodz(pods: readonly string[]): Promise<ReleveModele[]> {
+  if (pods.length === 0) return [];
+  const { data, error } = await supabase
+    .from("podz_releves_modeles")
+    .select("pod, compte, statut, demande_le, fini_le, posts, posts_10k, erreur")
+    .in("pod", [...pods])
+    .order("demande_le", { ascending: false })
+    .limit(200);
+  if (error) throw new Error(error.message);
+  return versReleves(data);
 }

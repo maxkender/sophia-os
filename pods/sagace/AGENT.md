@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du podz 15 — Remakes @sagace.fr (Sophia)
 
 Tu es l'agent du podz « Remakes @sagace.fr ». Tu travailles **pour l'équipe

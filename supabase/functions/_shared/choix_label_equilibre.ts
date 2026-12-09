@@ -95,6 +95,14 @@
  * labels 100 % podz y entrent d'office, un ancien par `podz_passer_en_paliers`.
  * Palier et cible viennent de `podz_places_langue` (`statsChoixLabel`).
  *
+ * PODZ D'ABORD (08/12, décision de Max). Remplir les podz passe avant le choix
+ * de l'application (`choisirApplicationPourCompte`, manage-users) : une
+ * application qui a une place de podz dans la langue prend le compte, la plus
+ * en retard sur sa cible d'abord. Ici, entre deux places de podz d'une même
+ * application, le podz le plus PERFORMANT prend le compte : sa part de posts à
+ * 10 k sur 14 jours, lissée vers la moyenne (`partDixKLissee`), puis le palier
+ * le plus haut ; à égalité, les règles habituelles.
+ *
  * ÉQUILIBRE PAR LANGUE (0877, décision de Max du 28/11). Avec le réglage
  * `decroissance_langue` (d) sous 1, les étapes 2, 4, 5 et 7 ci-dessus
  * (poids, parts, retards, récence) laissent la place à UN score :
@@ -197,6 +205,14 @@ export interface StatLabelCreation {
    * pour un label au palier hors de ses langues. Absent : 1.
    */
   cible_langue?: number | null;
+  /**
+   * PERFORMANCE DU PODZ (08/12, Max) : sa part de posts à 10 k sur 14 jours
+   * (`podz_label_dix_k`, 0980), lissée vers la moyenne (`partDixKLissee`).
+   * Départage deux places de podz dans la même langue : la plus performante
+   * prend le compte. Posée par `statsChoixLabel` quand au moins deux places
+   * sont en concurrence ; absente : la moyenne.
+   */
+  perf_podz?: number | null;
 }
 
 /** Une fermeture mémorisée : clé `cleFermeture(application, label)`. */
@@ -534,6 +550,34 @@ export function placeLibrePod(s: StatLabelCreation): boolean {
 }
 
 /**
+ * Part de posts à 10 k d'un label sur 14 jours (0980) prise comme moyenne des
+ * labels 100 % podz : le seuil de montée des paliers (`podz_paliers.dix_k.part_min`).
+ */
+export const PODZ_PART_10K_MOYENNE = 0.023;
+/** Posts fictifs à la moyenne ajoutés à un label avant de comparer sa part à 10 k (`dix_k.posts_min`). */
+export const PODZ_LISSAGE_POSTS = 30;
+
+/**
+ * La part de posts à 10 k d'un podz, LISSÉE (08/12, Max : « entre deux podz
+ * d'une même appli, le plus performant ») : `lissage` posts fictifs à la
+ * `moyenne` s'ajoutent aux siens. Sans posts, il vaut la moyenne ; 2 posts sur
+ * 2 à 10 k ne battent pas 24 sur 123 (8 % contre 16 %) ; 0 sur 56 passe sous un
+ * label neuf (0,8 % contre 2,3 %). Même idée que `perfLissage` pour les vues.
+ */
+export function partDixKLissee(
+  posts: number,
+  posts10k: number,
+  moyenne = PODZ_PART_10K_MOYENNE,
+  lissage = PODZ_LISSAGE_POSTS,
+): number {
+  const n = Number.isFinite(posts) && posts > 0 ? posts : 0;
+  const k = Number.isFinite(posts10k) && posts10k > 0 ? Math.min(posts10k, n) : 0;
+  const m = Number.isFinite(moyenne) && moyenne >= 0 ? moyenne : PODZ_PART_10K_MOYENNE;
+  const l = Number.isFinite(lissage) && lissage > 0 ? lissage : PODZ_LISSAGE_POSTS;
+  return (k + m * l) / (n + l);
+}
+
+/**
  * PALIER PLEIN (0874) : un label au palier ne reçoit un compte QUE sur une de
  * ses places (langue ouverte, sous sa cible). Ailleurs, il est écarté comme un
  * label fermé : il attend sa semaine à r > 0,9 (tâche `podz_paliers_maj`).
@@ -697,6 +741,10 @@ export interface LabelClasse {
   demarrage: boolean;
   /** Langue ouverte par son podz, sans aucun compte : passe avant TOUT (0794). */
   placeLibre: boolean;
+  /** Part de posts à 10 k lissée du podz (`perf_podz`, la moyenne sans chiffre) : départage deux places. */
+  perfPodz: number;
+  /** Palier du podz (0 sans palier) : départage deux places à performance égale. */
+  palier: number;
   /** Moins de `JOURS_A_SEC` de réserve avec ce compte en plus. */
   aSec: boolean;
 }
@@ -748,6 +796,8 @@ export function classerLabels(
     aSec: estASec(s, r),
     demarrage: demarragePod(s, r, app),
     placeLibre: placeLibrePod(s),
+    perfPodz: Number.isFinite(s.perf_podz) ? Number(s.perf_podz) : PODZ_PART_10K_MOYENNE,
+    palier: Number(s.palier_podz) || 0,
   }));
   // Un écart ne joue que s'il ne frappe pas tous les candidats.
   const regles: Array<(c: LabelClasse) => boolean> = [
@@ -772,6 +822,14 @@ export function classerLabels(
   const retardMin = (c: LabelClasse) => Math.min(c.retardLangue, c.retardPays);
 
   return classes.sort((a, b) => {
+    // 08/12 (Max) : entre deux places de podz, le podz le plus performant (part
+    // de posts à 10 k lissée), puis le palier le plus haut ; à égalité, les
+    // règles habituelles. Une place passe toujours devant ce qui n'en est pas
+    // une (premier écart ci-dessous).
+    if (a.placeLibre && b.placeLibre) {
+      if (cle(a.perfPodz) !== cle(b.perfPodz)) return cle(b.perfPodz) - cle(a.perfPodz);
+      if (a.palier !== b.palier) return b.palier - a.palier;
+    }
     for (const ecarte of ecarts) {
       if (ecarte(a) !== ecarte(b)) return ecarte(a) ? 1 : -1;
     }

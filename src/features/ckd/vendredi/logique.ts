@@ -16,6 +16,7 @@ export const LIBELLE_CATEGORIE: Record<string, string> = {
   regle_ckd: "Règle du samedi",
   absence: "Absence excusée",
   inactif: "Inactif",
+  rentabilite: "Pas rentable",
   ok: "Rien à signaler",
 };
 
@@ -37,6 +38,7 @@ export const LIBELLE_DRAPEAU: Record<string, string> = {
   poste_sans_lien: "posté sans lien",
   liens_non_colles: "liens non collés",
   us: "🇺🇸 américain : ta décision",
+  rentabilite: "💸 pas rentable : ta décision",
 };
 
 /** Le choix de la page samedi qui correspond à la décision du moteur (les deux pages montrent la même chose). */
@@ -44,9 +46,10 @@ export function choixSamediDuMoteur(d: DecisionVendredi): "kill" | "kill_np" | "
   return d === "kill_pay" ? "kill" : d;
 }
 
-export type FiltreVendredi = "a_voir" | "kills" | "pas_sur" | "us" | "tout";
+export type FiltreVendredi = "a_voir" | "kills" | "pas_sur" | "us" | "rentabilite" | "tout";
 
 const estUs = (l: LigneVendredi) => (l.drapeaux ?? []).includes("us");
+const estCher = (l: LigneVendredi) => (l.drapeaux ?? []).includes("rentabilite");
 
 /** « À voir » : tout sauf « rien à signaler » (une ligne décidée par Max ou exécutée reste visible). */
 export function filtrerVendredi(lignes: readonly LigneVendredi[], f: FiltreVendredi): LigneVendredi[] {
@@ -57,6 +60,8 @@ export function filtrerVendredi(lignes: readonly LigneVendredi[], f: FiltreVendr
       return lignes.filter((l) => l.categorie === "pas_sur");
     case "us":
       return lignes.filter(estUs);
+    case "rentabilite":
+      return lignes.filter(estCher);
     case "tout":
       return [...lignes];
     default:
@@ -77,6 +82,8 @@ export function compterVendredi(lignes: readonly LigneVendredi[]) {
     executes: lignes.filter((l) => l.execution_statut === "fait").length,
     us: ex.filter(estUs).length,
     us_sans_decision: ex.filter((l) => estUs(l) && l.decision_max === null).length,
+    rentabilite: ex.filter(estCher).length,
+    rentabilite_sans_decision: ex.filter((l) => estCher(l) && l.decision_max === null).length,
   };
 }
 

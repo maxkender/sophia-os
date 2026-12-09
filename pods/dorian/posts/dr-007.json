@@ -16,7 +16,11 @@
   "sv": "10/10-färdigheter att lära sig om du lätt blir uttråkad",
   "nl": "10/10 skills om te leren als je je snel verveelt",
   "hu": "10/10 készség, amit tanulj meg, ha hamar unatkozol",
-  "sr": "10/10 veštine za one kojima brzo dosadi"
+  "sr": "10/10 veštine za one kojima brzo dosadi",
+  "pl": "10/10 umiejętności do nauki, jeśli szybko się nudzisz",
+  "cs": "10/10 dovedností, které se naučit, když se rychle nudíš",
+  "sk": "10/10 zručností, ktoré sa naučiť, keď sa rýchlo nudíš",
+  "bg": "10/10 умения за учене, ако бързо ти доскучава"
  },
  "legendes": {
   "en": "#niche #skills #selfimprovement #lockedin",
@@ -27,7 +31,11 @@
   "sv": "#färdigheter #lärande #självutveckling #nisch",
   "nl": "#skills #leren #zelfontwikkeling #niche",
   "hu": "#készségek #tanulás #önfejlesztés #niche",
-  "sr": "#veštine #samorazvoj #učenje #hobi"
+  "sr": "#veštine #samorazvoj #učenje #hobi",
+  "pl": "#umiejętności #rozwój #nauka #nisza",
+  "cs": "#dovednosti #seberozvoj #učení #nika",
+  "sk": "#zručnosti #sebarozvoj #učenie #nika",
+  "bg": "#умения #развитие #учене #знание"
  },
  "musique": {
   "titre": "nhạc nền - Gia Đình Huấn Hoa Hồng",
@@ -81,6 +89,26 @@
     "titre": "10/10 veštine za one kojima brzo dosadi",
     "image": "images/cerveau-13.jpg",
     "legende": "(talenat nije potreban)"
+   },
+   "pl": {
+    "titre": "10/10 umiejętności do nauki, jeśli szybko się nudzisz",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(talent niepotrzebny)"
+   },
+   "cs": {
+    "titre": "10/10 dovedností, které se naučit, když se rychle nudíš",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(talent netřeba)"
+   },
+   "sk": {
+    "titre": "10/10 zručností, ktoré sa naučiť, keď sa rýchlo nudíš",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(talent netreba)"
+   },
+   "bg": {
+    "titre": "10/10 умения за учене, ако бързо ти доскучава",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(не трябва талант)"
    }
   },
   {
@@ -129,6 +157,26 @@
     "titre": "Žongliranje",
     "texte": "tri loptice, deset minuta dnevno. većina ljudi savlada osnovnu kaskadu za nekoliko dana, i to je najbolja pauza za mozak",
     "image": "images/jonglage.jpg"
+   },
+   "pl": {
+    "titre": "Żonglowanie",
+    "texte": "trzy piłki, dziesięć minut dziennie. większość ludzi opanowuje podstawową kaskadę w kilka dni, a to najlepsza przerwa, jaką może dostać twój mózg",
+    "image": "images/jonglage.jpg"
+   },
+   "cs": {
+    "titre": "Žonglování",
+    "texte": "tři míčky, deset minut denně. většina lidí zvládne základní kaskádu za pár dní a je to ta nejlepší pauza, jakou kdy tvůj mozek dostane",
+    "image": "images/jonglage.jpg"
+   },
+   "sk": {
+    "titre": "Žonglovanie",
+    "texte": "tri loptičky, desať minút denne. väčšina ľudí zvládne základnú kaskádu za pár dní a je to najlepšia pauza, akú kedy tvoj mozog dostane",
+    "image": "images/jonglage.jpg"
+   },
+   "bg": {
+    "titre": "Жонглиране",
+    "texte": "три топки, десет минути на ден. повечето хора овладяват основната каскада за няколко дни и това е най-добрата почивка за мозъка ти",
+    "image": "images/jonglage.jpg"
    }
   },
   {
@@ -176,6 +224,26 @@
    "sr": {
     "titre": "Morzeova azbuka",
     "texte": "uči je po zvuku, ne po tačkama i crticama. sos je tri kratka, tri duga, tri kratka. kad je naučiš, čuješ je svuda",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "pl": {
+    "titre": "Alfabet Morse'a",
+    "texte": "ucz się go ze słuchu, nie z kropek i kresek. sos to trzy krótkie, trzy długie, trzy krótkie. kiedy go znasz, słyszysz go wszędzie",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "cs": {
+    "titre": "Morseovka",
+    "texte": "uč se ji podle zvuku, ne podle teček a čárek. sos jsou tři krátké, tři dlouhé, tři krátké. jakmile ji znáš, slyšíš ji všude",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "sk": {
+    "titre": "Morseovka",
+    "texte": "uč sa ju podľa zvuku, nie podľa bodiek a čiarok. sos sú tri krátke, tri dlhé, tri krátke. keď ju vieš, počuješ ju všade",
+    "image": "images/objets/manipulateur-morse.png"
+   },
+   "bg": {
+    "titre": "Морзовата азбука",
+    "texte": "учи я на слух, не по точки и тирета. sos е три къси, три дълги, три къси. щом я научиш, я чуваш навсякъде",
     "image": "images/objets/manipulateur-morse.png"
    }
   },
@@ -226,6 +294,26 @@
     "titre": "Jedna lekcija dnevno na Sophiji",
     "texte": "10 minuta, lekcija koju je napisao pravi profesor, pa kviz da se zapamti. svaki dan nova tema, pa ti nikad ne dosadi",
     "telephone": "accueil"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut, lekcja napisana przez prawdziwego profesora, potem quiz, żeby zostało w głowie. codziennie nowy temat, więc nigdy się nie nudzisz",
+    "telephone": "accueil"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut, lekce od skutečného profesora a pak kvíz, aby to zůstalo. každý den nové téma, takže se nikdy nenudíš",
+    "telephone": "accueil"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút, lekcia od skutočného profesora a potom kvíz, aby to ostalo. každý deň nová téma, takže sa nikdy nenudíš",
+    "telephone": "accueil"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути, урок, написан от истински професор, после куиз, за да остане. всеки ден нова тема, така че никога не ти доскучава",
+    "telephone": "accueil"
    }
   },
   {
@@ -274,6 +362,26 @@
     "titre": "Računanje napamet",
     "texte": "počni s trikom za 11: saberi dve cifre i stavi zbir u sredinu. 34 × 11 = 374. onda nauči kvadrate do 25",
     "image": "images/heraclite-sphere.jpg"
+   },
+   "pl": {
+    "titre": "Liczenie w pamięci",
+    "texte": "zacznij od triku z 11: dodaj dwie cyfry i wstaw sumę w środek. 34 × 11 = 374. potem naucz się kwadratów do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "cs": {
+    "titre": "Počítání z hlavy",
+    "texte": "začni trikem s 11: sečti obě číslice a součet dej doprostřed. 34 × 11 = 374. pak se nauč druhé mocniny do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "sk": {
+    "titre": "Počítanie z hlavy",
+    "texte": "začni trikom s 11: sčítaj obe číslice a súčet daj doprostred. 34 × 11 = 374. potom sa nauč druhé mocniny do 25",
+    "image": "images/heraclite-sphere.jpg"
+   },
+   "bg": {
+    "titre": "Смятане наум",
+    "texte": "започни с трика с 11: събери двете цифри и сложи сбора по средата. 34 × 11 = 374. после научи квадратите до 25",
+    "image": "images/heraclite-sphere.jpg"
    }
   },
   {
@@ -321,6 +429,26 @@
    "sr": {
     "titre": "Kucanje bez gledanja",
     "texte": "ne gledaj u tastaturu. 15 minuta dnevno nekoliko nedelja i zauvek prestaješ da kucaš sa dva prsta",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "pl": {
+    "titre": "Pisanie bezwzrokowe",
+    "texte": "nigdy nie patrz na klawiaturę. 15 minut dziennie przez kilka tygodni i na zawsze przestaniesz pisać dwoma palcami",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "cs": {
+    "titre": "Psaní všemi deseti",
+    "texte": "nikdy se nedívej na klávesnici. 15 minut denně po pár týdnů a už nikdy nebudeš psát dvěma prsty",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "sk": {
+    "titre": "Písanie všetkými desiatimi",
+    "texte": "nikdy sa nepozeraj na klávesnicu. 15 minút denne počas pár týždňov a už nikdy nebudeš písať dvoma prstami",
+    "image": "images/machine-ecrire-scene.jpg"
+   },
+   "bg": {
+    "titre": "Писане без гледане",
+    "texte": "никога не гледай клавиатурата. 15 минути на ден за няколко седмици и завинаги спираш да пишеш с два пръста",
     "image": "images/machine-ecrire-scene.jpg"
    }
   }

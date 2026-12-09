@@ -3,16 +3,22 @@
  * jour : ceux à décider et ceux mis à plus tard. Chaque tuile dit pourquoi l'agent propose le compte (ses chiffres,
  * son format, ses meilleurs posts) et le fait passer dans « À importer » ou « Prochain batch ».
  * 30/11 : dans un jour, les cartes d'un sujet de recherche (0853) sont réunies dans le cadre de ce sujet.
+ * 08/12 (Max) : la fiche de style de chaque compte proposé (veille 0b), et la section « Twitter » (veille 2b, 1019).
  */
 import * as React from "react";
-import { ArrowRight, Clock, ImageOff, Loader2, Rocket, RotateCcw, Search, X } from "lucide-react";
+import { useQuery } from "@tanstack/react-query";
+import { ArrowRight, Clock, FileText, ImageOff, Loader2, Rocket, RotateCcw, Search, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
+import { DialogueFicheStyle } from "./DialogueFicheStyle";
+import { aUneFiche } from "./ficheStyle";
 import type { EtapeManuelle, Section } from "./moodboard";
 import { compterPropositions, type FiltreStatut, jourEnLettres, parSujet, type Proposition, rangerPropositions } from "./propositions";
+import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
+import { lireTweets } from "./tweets";
 
 export interface ActionsProposition {
   onPasser: (p: Proposition, etape: EtapeManuelle) => void;
@@ -56,6 +62,8 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
   ].filter(Boolean).join(" · ");
   // L'aperçu, comme sur les autres onglets : les 3 posts d'exemple (les plus vus), en miniatures cliquables.
   const apercus = p.exemples.slice(0, 3);
+  const [ficheOuverte, setFicheOuverte] = React.useState(false);
+  const fiche = aUneFiche(p.ficheStyle) ? p.ficheStyle : null;
   const refuser = () => {
     const raison = window.prompt(`Pourquoi refuser @${p.handle} ? L'agent éclaireur relit la raison pour mieux chercher.`, "");
     if (raison !== null) actions.onDecider(p, "refuse", raison);
@@ -115,7 +123,10 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
         </ul>
       )}
 
+      {fiche?.resume && <p className="line-clamp-2 border-t border-stone-100 pt-1.5 text-[11px] italic leading-snug text-stone-600 dark:border-stone-800 dark:text-stone-300" title={fiche.resume} data-testid={`resume-${p.handle}`}>{fiche.resume}</p>}
+
       <div className="mt-auto flex flex-wrap gap-1 pt-1">
+        {fiche && <Bouton icone={FileText} libelle="Fiche de style" onClick={() => setFicheOuverte(true)} />}
         <Bouton icone={ArrowRight} libelle="À importer" fort disabled={occupe} onClick={() => actions.onPasser(p, "a_importer")} />
         <Bouton icone={Rocket} libelle="Prochain batch" disabled={occupe} onClick={() => actions.onPasser(p, "prochain_batch")} />
         {p.statut === "plus_tard"
@@ -123,6 +134,7 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
           : <Bouton icone={Clock} libelle="Plus tard" disabled={occupe} onClick={() => actions.onDecider(p, "plus_tard")} />}
         <Bouton icone={X} libelle="Refuser" danger disabled={occupe} onClick={refuser} />
       </div>
+      {ficheOuverte && <DialogueFicheStyle handle={p.handle} fiche={fiche} onFermer={() => setFicheOuverte(false)} />}
     </article>
   );
 }
@@ -133,12 +145,37 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
   handlesBible: Set<string>; actions: ActionsProposition; occupes: Set<string>;
 }) {
   const [statut, setStatut] = React.useState<FiltreStatut>("toutes");
+  const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
+  const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
   const jours = rangerPropositions(propositions, { statut, recherche, section }, sectionDe);
   const tuile = (p: Proposition) => <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} />;
 
+  const parties: { cle: typeof partie; libelle: string; n: number | null }[] = [
+    { cle: "comptes", libelle: "Comptes TikTok", n: n.toutes },
+    { cle: "twitter", libelle: "Twitter", n: tweets.data?.length ?? null },
+  ];
+
   return (
     <>
+      <div role="group" aria-label="Propositions : comptes ou tweets" className="inline-flex rounded-full bg-stone-100 p-0.5 dark:bg-stone-800">
+        {parties.map((x) => (
+          <button
+            key={x.cle}
+            type="button"
+            aria-pressed={partie === x.cle}
+            onClick={() => setPartie(x.cle)}
+            className={cn("rounded-full px-3 py-1 text-xs transition", partie === x.cle ? "bg-white font-semibold text-stone-900 shadow-sm dark:bg-stone-950 dark:text-white" : "text-stone-500 hover:text-stone-800")}
+          >
+            {x.libelle}{x.n != null && <> <span className="tabular-nums text-stone-400">{x.n}</span></>}
+          </button>
+        ))}
+      </div>
+
+      {partie === "twitter" ? (
+        <SectionTweets tweets={tweets.data} chargement={tweets.isLoading} erreur={tweets.error as Error | null} />
+      ) : (
+      <>
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-stone-200 bg-white px-4 py-2.5 dark:border-stone-800 dark:bg-stone-900" data-testid="propositions-en-bref">
         <p className="text-sm text-stone-600">
           <b className="text-stone-900 dark:text-white">{n.a_decider}</b> proposition{n.a_decider > 1 ? "s" : ""} à décider,{" "}
@@ -195,6 +232,8 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
           );
         })}
       </div>
+      </>
+      )}
     </>
   );
 }

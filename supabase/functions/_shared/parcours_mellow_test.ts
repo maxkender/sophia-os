@@ -68,3 +68,13 @@ Deno.test("l'email : les excuses dans la 1re relance seulement, l'étape, lundi 
   assert(!/ruul/i.test(deuxieme.corps));
   assert(emailRelanceMellow(etat({ prenom: null }), 1).corps.startsWith("Hi,"));
 });
+
+Deno.test("relance Mellow : un accord Mellow à accepter (08/12) → l'objet et l'étape le disent, sans mot interdit", () => {
+  const m = emailRelanceMellow({
+    email: "x@gmail.com", invite_at: "2026-12-03T10:00:00Z", inscrit: true, profil_complet: true, verifie: true, pret: false,
+    blocages: [{ data: { code: "forced_update", url: "https://my.mellow.io/agreement-template?uuid=1" } }], prenom: "Ana", pays: "RS",
+  }, 2);
+  assertEquals(m.objet, "Mellow: accept the new agreement to get paid");
+  assert(m.corps.includes(TEXTES_MELLOW.etape_accord));
+  assertEquals(motsInterdits(`${m.objet}\n${m.corps}`), []);
+});

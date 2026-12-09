@@ -9,6 +9,8 @@
  * jamais par l'annonce générale. La mise en texte (ficheV2Texte) est sans réseau ni base (testée).
  */
 
+import { accordMellowAAccepter } from "./mellow_bot.ts";
+
 // deno-lint-ignore no-explicit-any
 type Db = any;
 
@@ -93,6 +95,7 @@ export function etapeMellowV2(m: FicheV2["mellow"], pays: string | null): string
   if (!m.profil_complet) return `compléter son profil dans Mellow (onglet Tasks, « Complete Sign Up »)${m.tel_confirme === false ? ", dont confirmer son téléphone par SMS" : ""}`;
   const verif = new Set(["BG", "BA", "KE", "VN", "BO", "DZ", "LB", "PA", "KW", "NA", "NP", "CM", "CI", "AO", "IQ", "VE", "YE"]);
   if (verif.has(String(pays ?? "").toUpperCase()) && !m.verifie) return "la vérification d'identité dans Mellow (Profile, « Get verified »), obligatoire dans son pays";
+  if (accordMellowAAccepter(m.blocages)) return "accepter le NOUVEL accord d'utilisation de Mellow : se connecter sur my.mellow.io (ou l'appli Mellow) et accepter l'accord affiché ; Mellow bloque sa paie jusque-là (rien d'autre à faire)";
   if (!m.carte && !m.moyen_paiement) return "ajouter un moyen de paiement (carte de débit Visa ou Mastercard) dans Mellow, onglet Finances : c'est la seule étape qui reste";
   return "rien côté posteur d'après Mellow : son compte doit passer « prêt » (synchronisation à faire de notre côté)";
 }

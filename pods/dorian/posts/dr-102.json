@@ -1,0 +1,186 @@
+{
+ "id": "dr-102",
+ "format": "liste",
+ "titre": {
+  "en": "5 ancient cities that were genuinely ahead of their time",
+  "hu": "5 ókori város, ami tényleg megelőzte a korát",
+  "pt-BR": "5 cidades antigas que estavam genuinamente à frente do seu tempo",
+  "cs": "5 starověkých měst, která fakt předběhla dobu"
+ },
+ "legendes": {
+  "en": "#history #ancient #archaeology #smarttok",
+  "hu": "#történelem #ókor #régészet #tudás",
+  "pt-BR": "#história #antiguidade #arqueologia #curiosidades",
+  "cs": "#historie #starověk #archeologie #fakta"
+ },
+ "musique": {
+  "titre": "Room Full of Strangers - Danny Bluestone",
+  "url": "https://www.tiktok.com/music/original-sound-7689207966263953459"
+ },
+ "notes": "Full test (accroche neuve) au format liste de ses « 5 … genuinely … ». Images Seedream (Mohenjo-daro, Panthéon, Petra, Teotihuacan, Caral). Sophia en 3e item (téléphone « accueil »), cta B. Faits : égouts couverts de Mohenjo-daro (~2500 av. J.-C.), Rome ~1 M d'habitants, coupole du Panthéon, eau de Petra, Teotihuacan ~100 000 hab. vers 450, Caral ~2600 av. J.-C. En, hu, pt-BR, cs.",
+ "type_bleo": "full_test",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "5 ancient cities that were genuinely ahead of their time",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(some are 4,500 years old)"
+   },
+   "hu": {
+    "titre": "5 ókori város, ami tényleg megelőzte a korát",
+    "image": "images/cerveau-41.jpg",
+    "legende": "(némelyik 4500 éves)"
+   },
+   "pt-BR": {
+    "titre": "5 cidades antigas que estavam genuinamente à frente do seu tempo",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(algumas têm 4.500 anos)"
+   },
+   "cs": {
+    "titre": "5 starověkých měst, která fakt předběhla dobu",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(některá jsou 4500 let stará)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Mohenjo-daro",
+    "texte": "around 2500 bc, in today's pakistan, its streets had covered brick drains. many houses had their own bathroom and a well",
+    "image": "images/mohenjo-daro.jpg"
+   },
+   "hu": {
+    "titre": "Mohendzsodaro",
+    "texte": "i. e. 2500 körül, a mai pakisztánban, az utcáin fedett téglacsatornák futottak. sok háznak saját fürdőszobája és kútja volt",
+    "image": "images/mohenjo-daro.jpg"
+   },
+   "pt-BR": {
+    "titre": "Mohenjo-daro",
+    "texte": "por volta de 2500 a.c., no atual paquistão, as ruas tinham esgotos de tijolo cobertos. muitas casas tinham banheiro e poço próprios",
+    "image": "images/mohenjo-daro.jpg"
+   },
+   "cs": {
+    "titre": "Mohendžodaro",
+    "texte": "kolem roku 2500 př. n. l., v dnešním pákistánu, měly ulice zakryté cihlové kanály. spousta domů měla vlastní koupelnu a studnu",
+    "image": "images/mohenjo-daro.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Rome",
+    "texte": "about a million people lived there 2,000 years ago. aqueducts brought fresh water from kilometres away, and the pantheon's concrete dome still stands",
+    "image": "images/pantheon-coupole.jpg"
+   },
+   "hu": {
+    "titre": "Róma",
+    "texte": "2000 éve nagyjából egymillió ember élt itt. vízvezetékek hoztak friss vizet kilométerekről, és a pantheon betonkupolája ma is áll",
+    "image": "images/pantheon-coupole.jpg"
+   },
+   "pt-BR": {
+    "titre": "Roma",
+    "texte": "há 2.000 anos, cerca de um milhão de pessoas viviam lá. aquedutos traziam água de quilômetros de distância, e a cúpula de concreto do panteão está de pé até hoje",
+    "image": "images/pantheon-coupole.jpg"
+   },
+   "cs": {
+    "titre": "Řím",
+    "texte": "před 2000 lety tu žil asi milion lidí. akvadukty přiváděly vodu z kilometrů daleko a betonová kupole pantheonu stojí dodnes",
+    "image": "images/pantheon-coupole.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "One lesson a day on Sophia",
+    "texte": "most of these cities never came up in school. it's like a tiny lecture every morning: history, philosophy, science, economics",
+    "telephone": "accueil"
+   },
+   "hu": {
+    "titre": "Napi egy lecke a Sophián",
+    "texte": "a legtöbb városról sosem volt szó az iskolában. olyan, mint egy kis előadás minden reggel: történelem, filozófia, tudomány, közgazdaságtan",
+    "telephone": "accueil"
+   },
+   "pt-BR": {
+    "titre": "Uma lição por dia no Sophia",
+    "texte": "a maioria dessas cidades nunca apareceu na escola. é tipo uma mini aula toda manhã: história, filosofia, ciência, economia",
+    "telephone": "accueil"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "o většině těch měst se ve škole nemluvilo. je to jako malá přednáška každé ráno: dějiny, filozofie, věda, ekonomie",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Petra",
+    "texte": "built in the desert by the nabataeans. they carved channels, dams and cisterns into the rock to catch every drop of rain",
+    "image": "images/petra-canal.jpg"
+   },
+   "hu": {
+    "titre": "Petra",
+    "texte": "a nabateusok építették a sivatagban. csatornákat, gátakat és ciszternákat vájtak a sziklába, hogy minden csepp esőt összegyűjtsenek",
+    "image": "images/petra-canal.jpg"
+   },
+   "pt-BR": {
+    "titre": "Petra",
+    "texte": "construída no deserto pelos nabateus. eles escavaram canais, barragens e cisternas na rocha para guardar cada gota de chuva",
+    "image": "images/petra-canal.jpg"
+   },
+   "cs": {
+    "titre": "Petra",
+    "texte": "postavili ji nabatejci uprostřed pouště. do skály vytesali kanály, hráze a cisterny, aby zachytili každou kapku deště",
+    "image": "images/petra-canal.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Teotihuacan",
+    "texte": "around 1,500 years ago it was one of the biggest cities in the world, maybe 100,000 people, laid out on a planned grid",
+    "image": "images/teotihuacan.jpg"
+   },
+   "hu": {
+    "titre": "Teotihuacán",
+    "texte": "1500 éve a világ egyik legnagyobb városa volt, talán 100 000 lakossal, előre megtervezett utcahálóval",
+    "image": "images/teotihuacan.jpg"
+   },
+   "pt-BR": {
+    "titre": "Teotihuacan",
+    "texte": "há uns 1.500 anos era uma das maiores cidades do mundo, talvez com 100 mil pessoas, num traçado planejado em grade",
+    "image": "images/teotihuacan.jpg"
+   },
+   "cs": {
+    "titre": "Teotihuacán",
+    "texte": "před 1500 lety to bylo jedno z největších měst světa, možná se 100 000 lidmi, postavené podle plánované sítě ulic",
+    "image": "images/teotihuacan.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "Caral",
+    "texte": "the oldest known city in the americas. its pyramids were built around 2600 bc, about the same time as egypt's great pyramids",
+    "image": "images/caral.jpg"
+   },
+   "hu": {
+    "titre": "Caral",
+    "texte": "amerika legrégebbi ismert városa. piramisai i. e. 2600 körül épültek, nagyjából egy időben egyiptom nagy piramisaival",
+    "image": "images/caral.jpg"
+   },
+   "pt-BR": {
+    "titre": "Caral",
+    "texte": "a cidade mais antiga conhecida das américas. suas pirâmides foram erguidas por volta de 2600 a.c., mais ou menos na época das grandes pirâmides do egito",
+    "image": "images/caral.jpg"
+   },
+   "cs": {
+    "titre": "Caral",
+    "texte": "nejstarší známé město amerik. jeho pyramidy vznikly kolem roku 2600 př. n. l., zhruba v době velkých egyptských pyramid",
+    "image": "images/caral.jpg"
+   }
+  }
+ ]
+}

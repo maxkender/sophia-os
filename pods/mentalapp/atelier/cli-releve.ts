@@ -66,7 +66,9 @@ async function releverApify(): Promise<Item[]> {
       ...(urls.length
         ? { postURLs: urls, resultsPerPage: urls.length }
         : { profiles: [compte], resultsPerPage: nbPosts, profileScrapeSections: ["videos"], profileSorting: "latest", oldestPostDateUnified: DEPUIS }),
-      shouldDownloadSlideshowImages: false,
+      // true : Apify garde les slides dans son stockage (api.apify.com), lisible
+      // par le proxy de la session ; le CDN de TikTok y est refusé (403, 09/12).
+      shouldDownloadSlideshowImages: true,
       shouldDownloadVideos: false,
       shouldDownloadCovers: false,
       proxyCountryCode: "None",

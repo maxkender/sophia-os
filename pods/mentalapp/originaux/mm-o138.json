@@ -1,0 +1,662 @@
+{
+ "id": "mm-o138",
+ "titre": "Phone habits, ranked from best to worst",
+ "position_app": 2,
+ "type_bleo": "full_test",
+ "legendes": {
+  "en": "phone habits, ranked from best to worst #screentime #mentalmaxxing #tierlist #selfimprovement",
+  "fr": "les habitudes avec ton téléphone, de la meilleure à la pire #tempsdecran #mentalmaxxing #tierlist #developpementpersonnel",
+  "es": "hábitos con el móvil, del mejor al peor #tiempodepantalla #mentalmaxxing #tierlist #superacionpersonal",
+  "pt-BR": "hábitos com o celular, do melhor ao pior #tempodetela #mentalmaxxing #tierlist #desenvolvimentopessoal",
+  "pl": "nawyki z telefonem, od najlepszych do najgorszych #czasprzedekranem #mentalmaxxing #tierlist #rozwojosobisty",
+  "sr": "navike s telefonom, od najboljih do najgorih #vremenaekranu #mentalmaxxing #tierlist #samorazvoj",
+  "hr": "navike s mobitelom, od najboljih do najgorih #vrijemenaekranu #mentalmaxxing #tierlist #samorazvoj"
+ },
+ "couverture": {
+  "mise": "classique",
+  "image": {
+   "src": "7705592407714254081/1",
+   "boite": [
+    200,
+    380,
+    650,
+    490
+   ]
+  },
+  "haut": {
+   "en": "phone habits",
+   "fr": "habitudes de",
+   "es": "hábitos con",
+   "pt-BR": "hábitos com o",
+   "pl": "nawyki",
+   "sr": "navike",
+   "hr": "navike"
+  },
+  "gros": {
+   "en": "ranked",
+   "fr": "téléphone",
+   "es": "el móvil",
+   "pt-BR": "celular",
+   "pl": "z telefonem",
+   "sr": "s telefonom",
+   "hr": "s mobitelom"
+  },
+  "bas": {
+   "en": "best to worst",
+   "fr": "classées",
+   "es": "clasificados",
+   "pt-BR": "ranqueados",
+   "pl": "w rankingu",
+   "sr": "rangirane",
+   "hr": "rangirane"
+  },
+  "par_langue": {
+   "fr": {
+    "image": {
+     "src": "7698939556371975431/2",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "es": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "pt-BR": {
+    "image": {
+     "src": "7698939556371975431/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "pl": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "sr": {
+    "image": {
+     "src": "7697820355800370448/6",
+     "boite": [
+      320,
+      430,
+      440,
+      460
+     ]
+    },
+    "mise": "collage"
+   },
+   "hr": {
+    "image": {
+     "src": "7688926567183027474/1",
+     "boite": [
+      328,
+      300,
+      424,
+      490
+     ]
+    },
+    "mise": "classique"
+   }
+  }
+ },
+ "titre_tableau": {
+  "en": "be honest",
+  "fr": "sois honnête",
+  "es": "sé honesto",
+  "pt-BR": "seja sincero",
+  "pl": "bądź szczery",
+  "sr": "budi iskren",
+  "hr": "budi iskren"
+ },
+ "pied": {
+  "en": "which one are you guilty of?",
+  "fr": "tu te reconnais dans laquelle ?",
+  "es": "¿en cuál te pillaste?",
+  "pt-BR": "em qual você se viu?",
+  "pl": "w której się widzisz?",
+  "sr": "u kojoj si se prepoznao?",
+  "hr": "u kojoj si se prepoznao?"
+ },
+ "rangs": [
+  {
+   "lettre": "S+",
+   "fond": "#fb0200",
+   "texte": "#890000",
+   "sous": {
+    "en": "saves your brain",
+    "fr": "sauve ton cerveau",
+    "es": "salva tu cerebro",
+    "pt-BR": "salva seu cérebro",
+    "pl": "ratuje mózg",
+    "sr": "spasava mozak",
+    "hr": "spašava mozak"
+   },
+   "cases": [
+    {
+     "app": true
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      676,
+      890,
+      142,
+      139
+     ],
+     "t": {
+      "en": "phone-free|mornings",
+      "fr": "matins|sans téléphone",
+      "es": "mañanas|sin móvil",
+      "pt-BR": "manhãs|sem celular",
+      "pl": "poranki|bez telefonu",
+      "sr": "jutra|bez telefona",
+      "hr": "jutra|bez mobitela"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      449,
+      512,
+      162,
+      104
+     ],
+     "t": {
+      "en": "phone out of|the bedroom",
+      "fr": "téléphone hors|de la chambre",
+      "es": "el móvil fuera|del cuarto",
+      "pt-BR": "celular fora|do quarto",
+      "pl": "telefon poza|sypialnią",
+      "sr": "telefon van|spavaće sobe",
+      "hr": "mobitel izvan|spavaće sobe"
+     }
+    },
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      776,
+      552,
+      104,
+      99
+     ],
+     "t": {
+      "en": "notifications|off",
+      "fr": "notifs|coupées",
+      "es": "notificaciones|apagadas",
+      "pt-BR": "notificações|desligadas",
+      "pl": "powiadomienia|wyłączone",
+      "sr": "notifikacije|isključene",
+      "hr": "obavijesti|isključene"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "A",
+   "fond": "#ff9f40",
+   "texte": "#6f2900",
+   "sous": {
+    "en": "smart",
+    "fr": "malin",
+    "es": "listo",
+    "pt-BR": "esperto",
+    "pl": "mądre",
+    "sr": "pametno",
+    "hr": "pametno"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      569,
+      849,
+      99,
+      106
+     ],
+     "t": {
+      "en": "a real|alarm clock",
+      "fr": "un vrai|réveil",
+      "es": "un despertador|de verdad",
+      "pt-BR": "um despertador|de verdade",
+      "pl": "prawdziwy|budzik",
+      "sr": "pravi|budilnik",
+      "hr": "prava|budilica"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      398,
+      712,
+      150,
+      94
+     ],
+     "t": {
+      "en": "a book|instead",
+      "fr": "un livre|à la place",
+      "es": "un libro|en su lugar",
+      "pt-BR": "um livro|no lugar",
+      "pl": "książka|zamiast tego",
+      "sr": "knjiga|umesto toga",
+      "hr": "knjiga|umjesto toga"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      508,
+      631,
+      113,
+      172
+     ],
+     "t": {
+      "en": "walks|without it",
+      "fr": "marcher|sans lui",
+      "es": "caminar|sin él",
+      "pt-BR": "caminhar|sem ele",
+      "pl": "spacer|bez niego",
+      "sr": "šetnja|bez njega",
+      "hr": "šetnja|bez njega"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      692,
+      855,
+      156,
+      144
+     ],
+     "t": {
+      "en": "focus mode|for work",
+      "fr": "mode focus|pour bosser",
+      "es": "modo foco|para trabajar",
+      "pt-BR": "modo foco|no trabalho",
+      "pl": "tryb skupienia|w pracy",
+      "sr": "fokus režim|za posao",
+      "hr": "fokus način|za posao"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "B",
+   "fond": "#fadc7c",
+   "texte": "#6b530d",
+   "sous": {
+    "en": "fine",
+    "fr": "correct",
+    "es": "bien",
+    "pt-BR": "ok",
+    "pl": "w porządku",
+    "sr": "okej",
+    "hr": "okej"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      756,
+      697,
+      104,
+      107
+     ],
+     "t": {
+      "en": "an album,|phone away",
+      "fr": "un album,|téléphone loin",
+      "es": "un álbum,|móvil lejos",
+      "pt-BR": "um álbum,|celular longe",
+      "pl": "album,|telefon z dala",
+      "sr": "album,|telefon dalje",
+      "hr": "album,|mobitel dalje"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      613,
+      701,
+      75,
+      106
+     ],
+     "t": {
+      "en": "chess|over reels",
+      "fr": "les échecs|plutôt que reels",
+      "es": "ajedrez|en vez de reels",
+      "pt-BR": "xadrez|em vez de reels",
+      "pl": "szachy|zamiast rolek",
+      "sr": "šah|umesto rilsova",
+      "hr": "šah|umjesto reelsa"
+     }
+    },
+    {
+     "src": "7690401294120389889/2",
+     "boite": [
+      896,
+      866,
+      164,
+      126
+     ],
+     "t": {
+      "en": "tea, phone|face down",
+      "fr": "thé, téléphone|retourné",
+      "es": "té, móvil|boca abajo",
+      "pt-BR": "chá, celular|virado",
+      "pl": "herbata, telefon|ekranem w dół",
+      "sr": "čaj, telefon|ekranom dole",
+      "hr": "čaj, mobitel|ekranom dolje"
+     }
+    },
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      430,
+      727,
+      114,
+      73
+     ],
+     "t": {
+      "en": "offline|playlists",
+      "fr": "playlists|hors ligne",
+      "es": "playlists|sin conexión",
+      "pt-BR": "playlists|offline",
+      "pl": "playlisty|offline",
+      "sr": "plejliste|oflajn",
+      "hr": "playliste|offline"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "C",
+   "fond": "#fffd68",
+   "texte": "#565300",
+   "sous": {
+    "en": "meh",
+    "fr": "bof",
+    "es": "meh",
+    "pt-BR": "meh",
+    "pl": "tak sobie",
+    "sr": "onako",
+    "hr": "onako"
+   },
+   "cases": [
+    {
+     "src": "7689665265591799048/2",
+     "boite": [
+      769,
+      401,
+      111,
+      102
+     ],
+     "t": {
+      "en": "a movie +|your phone",
+      "fr": "un film +|ton téléphone",
+      "es": "una peli +|el móvil",
+      "pt-BR": "um filme +|o celular",
+      "pl": "film +|telefon",
+      "sr": "film +|telefon",
+      "hr": "film +|mobitel"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      599,
+      849,
+      116,
+      82
+     ],
+     "t": {
+      "en": "“productive”|youtube",
+      "fr": "youtube|« productif »",
+      "es": "youtube|“productivo”",
+      "pt-BR": "youtube|“produtivo”",
+      "pl": "„produktywny”|youtube",
+      "sr": "„produktivni“|youtube",
+      "hr": "„produktivni“|youtube"
+     }
+    },
+    {
+     "src": "7686526569703017735/2",
+     "boite": [
+      643,
+      20,
+      168,
+      150
+     ],
+     "t": {
+      "en": "coffee +|news apps",
+      "fr": "café +|applis d’actu",
+      "es": "café +|noticias",
+      "pt-BR": "café +|notícias",
+      "pl": "kawa +|newsy",
+      "sr": "kafa +|vesti",
+      "hr": "kava +|vijesti"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      662,
+      1087,
+      71,
+      89
+     ],
+     "t": {
+      "en": "shopping|apps",
+      "fr": "applis|de shopping",
+      "es": "apps|de compras",
+      "pt-BR": "apps|de compras",
+      "pl": "aplikacje|zakupowe",
+      "sr": "aplikacije|za kupovinu",
+      "hr": "aplikacije|za kupnju"
+     }
+    }
+   ]
+  },
+  {
+   "lettre": "D",
+   "fond": "#bdfd85",
+   "texte": "#366b0d",
+   "sous": {
+    "en": "costs you",
+    "fr": "te coûte",
+    "es": "te cuesta",
+    "pt-BR": "te custa",
+    "pl": "kosztuje cię",
+    "sr": "košta te",
+    "hr": "košta te"
+   },
+   "cases": [
+    {
+     "src": "7692811167261248775/2",
+     "boite": [
+      272,
+      853,
+      90,
+      94
+     ],
+     "t": {
+      "en": "checking|likes",
+      "fr": "checker|ses likes",
+      "es": "mirar|los likes",
+      "pt-BR": "ver|as curtidas",
+      "pl": "sprawdzanie|lajków",
+      "sr": "proveravanje|lajkova",
+      "hr": "provjeravanje|lajkova"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      764,
+      860,
+      124,
+      92
+     ],
+     "t": {
+      "en": "mobile|games",
+      "fr": "jeux|sur mobile",
+      "es": "juegos|en el móvil",
+      "pt-BR": "jogos|no celular",
+      "pl": "gry|na telefonie",
+      "sr": "igrice|na telefonu",
+      "hr": "igrice|na mobitelu"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      266,
+      405,
+      95,
+      98
+     ],
+     "t": {
+      "en": "phone|in bed",
+      "fr": "téléphone|au lit",
+      "es": "móvil|en la cama",
+      "pt-BR": "celular|na cama",
+      "pl": "telefon|w łóżku",
+      "sr": "telefon|u krevetu",
+      "hr": "mobitel|u krevetu"
+     }
+    },
+    {
+     "src": "7688926567183027474/2",
+     "boite": [
+      416,
+      850,
+      116,
+      86
+     ],
+     "t": {
+      "en": "scrolling|while eating",
+      "fr": "scroller|en mangeant",
+      "es": "scrollear|mientras comes",
+      "pt-BR": "rolar a tela|comendo",
+      "pl": "scrollowanie|przy jedzeniu",
+      "sr": "skrolovanje|dok jedeš",
+      "hr": "skrolanje|dok jedeš"
+     }
+    }
+   ]
+  }
+ ],
+ "f": {
+  "lettre": "F",
+  "fond": "#8685ed",
+  "texte": "#2c2d7c",
+  "sous": {
+   "en": "rots your brain",
+   "fr": "te grille",
+   "es": "te fríe",
+   "pt-BR": "frita seu cérebro",
+   "pl": "smaży mózg",
+   "sr": "prži mozak",
+   "hr": "prži mozak"
+  },
+  "cases": [
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     597,
+     861,
+     86,
+     84
+    ],
+    "t": {
+     "en": "endless|reels",
+     "fr": "reels|sans fin",
+     "es": "reels|infinitos",
+     "pt-BR": "reels|infinitos",
+     "pl": "niekończące się|rolki",
+     "sr": "beskonačni|rilsovi",
+     "hr": "beskonačni|reelsi"
+    }
+   },
+   {
+    "src": "7689665265591799048/2",
+    "boite": [
+     585,
+     1077,
+     98,
+     91
+    ],
+    "t": {
+     "en": "3am|scrolling",
+     "fr": "scroller|à 3h",
+     "es": "scroll|a las 3am",
+     "pt-BR": "rolar a tela|às 3h",
+     "pl": "scrollowanie|o 3 w nocy",
+     "sr": "skrolovanje|u 3 ujutru",
+     "hr": "skrolanje|u 3 ujutro"
+    }
+   },
+   {
+    "src": "7688926567183027474/2",
+    "boite": [
+     272,
+     848,
+     91,
+     97
+    ],
+    "t": {
+     "en": "doomscrolling|“for news”",
+     "fr": "doomscrolling|« pour l’actu »",
+     "es": "doomscrolling|“por las noticias”",
+     "pt-BR": "doomscrolling|“pelas notícias”",
+     "pl": "doomscrolling|„dla newsów”",
+     "sr": "doomscrolling|„zbog vesti“",
+     "hr": "doomscrolling|„zbog vijesti“"
+    }
+   },
+   {
+    "src": "7687225533431565586/2",
+    "boite": [
+     590,
+     1067,
+     70,
+     90
+    ],
+    "t": {
+     "en": "your option|(comment)",
+     "fr": "ton option|(commente)",
+     "es": "tu opción|(comenta)",
+     "pt-BR": "sua opção|(comenta)",
+     "pl": "twoja opcja|(komentarz)",
+     "sr": "tvoj izbor|(komentar)",
+     "hr": "tvoj izbor|(komentar)"
+    }
+   }
+  ]
+ },
+ "notes": "routine du 09/12 : full test, accroche « Phone habits, ranked from best to worst » (jamais faite au label), sujet téléphone et temps d’écran, au plus près de Sophia. Cases recadrées dans des slides déjà relevées (vues dans les rendus de mm-o021, mm-o027, mm-o083). cta A (1re case du S+). Langues en, fr, es, pt-BR, pl, sr, hr ; couverture propre à chaque langue. Refusé au dépôt le 09/12 (remakes_a_faire : 137 posts prouvés des comptes modèles à refaire, la boîte n'en listait aucun) : prêt, à déposer quand les full tests rouvrent."
+}

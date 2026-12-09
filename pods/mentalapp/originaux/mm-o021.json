@@ -14,7 +14,9 @@
   "hu": "dopaminlöketek, a valóditól az olcsóig #mentalmaxxing #dopamin #tierlist #önfejlesztés",
   "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "ro": "doze de dopamină, de la reale la ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "bg": "допаминови удари, от истински до евтини #допамин #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "dopamine kicks, van echt tot goedkoop #dopamine #mentalmaxxing #tierlist #zelfontwikkeling"
  },
  "couverture": {
   "image": {
@@ -38,7 +40,9 @@
    "hu": "tier list:",
    "hr": "tier list:",
    "ro": "tier list:",
-   "sr": "tier lista:"
+   "sr": "tier lista:",
+   "bg": "tier list:",
+   "nl": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -52,7 +56,9 @@
    "hu": "dopamin",
    "hr": "Dopaminski",
    "ro": "Doze",
-   "sr": "Dopaminski"
+   "sr": "Dopaminski",
+   "bg": "Допаминови",
+   "nl": "Dopamine"
   },
   "bas": {
    "en": "hits",
@@ -66,7 +72,9 @@
    "hu": "löketek",
    "hr": "udari",
    "ro": "de dopamină",
-   "sr": "udari"
+   "sr": "udari",
+   "bg": "удари",
+   "nl": "kicks"
   },
   "par_langue": {
    "hr": {
@@ -104,6 +112,30 @@
      ]
     },
     "mise": "classique"
+   },
+   "bg": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -119,7 +151,9 @@
   "hu": "cáfolj meg",
   "hr": "dokaži da griješim",
   "ro": "dovedește că greșesc",
-  "sr": "dokaži da grešim"
+  "sr": "dokaži da grešim",
+  "bg": "докажи, че греша",
+  "nl": "bewijs maar dat ik fout zit"
  },
  "pied": {
   "en": "what’s your cheapest hit?",
@@ -133,7 +167,9 @@
   "hu": "mi a legolcsóbb löketed?",
   "hr": "koji je tvoj najjeftiniji udar?",
   "ro": "care e doza ta cea mai ieftină?",
-  "sr": "koji ti je najjeftiniji udar?"
+  "sr": "koji ti je najjeftiniji udar?",
+  "bg": "кой е твоят най-евтин удар?",
+  "nl": "wat is jouw goedkoopste kick?"
  },
  "rangs": [
   {
@@ -152,7 +188,9 @@
     "hu": "kiérdemelt, tartós",
     "hr": "zasluženo, traje",
     "ro": "câștigat, durează",
-    "sr": "zasluženo, traje"
+    "sr": "zasluženo, traje",
+    "bg": "заслужено, трае",
+    "nl": "verdiend, blijft"
    },
    "cases": [
     {
@@ -175,7 +213,9 @@
       "hu": "megdönteni|a rekordod",
       "hr": "oboriti|svoj PR",
       "ro": "să-ți bați|PR-ul",
-      "sr": "oboriti|svoj PR"
+      "sr": "oboriti|svoj PR",
+      "bg": "нов личен|рекорд",
+      "nl": "je PR|verbreken"
      }
     },
     {
@@ -198,7 +238,9 @@
       "hu": "kiolvasni|egy könyvet",
       "hr": "dovršiti|knjigu",
       "ro": "să termini|o carte",
-      "sr": "završiti|knjigu"
+      "sr": "završiti|knjigu",
+      "bg": "да довършиш|книга",
+      "nl": "een boek|uitlezen"
      }
     },
     {
@@ -221,7 +263,9 @@
       "hu": "egy nap|a szabadban",
       "hr": "dan|vani",
       "ro": "o zi|afară",
-      "sr": "dan|napolju"
+      "sr": "dan|napolju",
+      "bg": "ден|навън",
+      "nl": "een dag|buiten"
      }
     },
     {
@@ -245,7 +289,9 @@
     "hu": "erős",
     "hr": "jako",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "bg": "силно",
+    "nl": "sterk"
    },
    "cases": [
     {
@@ -268,7 +314,9 @@
       "hu": "igazi kaját|főzni",
       "hr": "skuhati|pravi obrok",
       "ro": "să gătești|o masă reală",
-      "sr": "skuvati|pravi obrok"
+      "sr": "skuvati|pravi obrok",
+      "bg": "домашна|храна",
+      "nl": "echt eten|koken"
      }
     },
     {
@@ -291,7 +339,9 @@
       "hu": "hideg zuhany",
       "hr": "hladni tuš",
       "ro": "duș rece",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "bg": "студен душ",
+      "nl": "koude douche"
      }
     },
     {
@@ -314,7 +364,9 @@
       "hu": "nyerni|sakkban",
       "hr": "pobjeda|u šahu",
       "ro": "să câștigi|la șah",
-      "sr": "pobeda|u šahu"
+      "sr": "pobeda|u šahu",
+      "bg": "победа|на шах",
+      "nl": "winnen|met schaken"
      }
     },
     {
@@ -337,7 +389,9 @@
       "hu": "fókuszmunka",
       "hr": "duboki rad",
       "ro": "muncă|profundă",
-      "sr": "duboki rad"
+      "sr": "duboki rad",
+      "bg": "дълбока работа",
+      "nl": "deep work"
      }
     }
    ]
@@ -358,7 +412,9 @@
     "hu": "stabil",
     "hr": "solidno",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "bg": "солидно",
+    "nl": "solide"
    },
    "cases": [
     {
@@ -381,7 +437,9 @@
       "hu": "egy teljes album",
       "hr": "cijeli album",
       "ro": "un album|întreg",
-      "sr": "ceo album"
+      "sr": "ceo album",
+      "bg": "цял албум",
+      "nl": "een heel album"
      }
     },
     {
@@ -404,7 +462,9 @@
       "hu": "napfény",
       "hr": "sunce",
       "ro": "lumina|soarelui",
-      "sr": "sunce"
+      "sr": "sunce",
+      "bg": "слънце",
+      "nl": "zonlicht"
      }
     },
     {
@@ -427,7 +487,9 @@
       "hu": "idő a|háziállattal",
       "hr": "vrijeme|s ljubimcem",
       "ro": "timp cu|animalul tău",
-      "sr": "vreme|sa ljubimcem"
+      "sr": "vreme|sa ljubimcem",
+      "bg": "време с|любимец",
+      "nl": "tijd met|je huisdier"
      }
     },
     {
@@ -450,7 +512,9 @@
       "hu": "jó alvás",
       "hr": "dobar san",
       "ro": "somn bun",
-      "sr": "dobar san"
+      "sr": "dobar san",
+      "bg": "добър сън",
+      "nl": "goede slaap"
      }
     }
    ]
@@ -471,7 +535,9 @@
     "hu": "kölcsönvett",
     "hr": "posuđeno",
     "ro": "împrumutat",
-    "sr": "pozajmljeno"
+    "sr": "pozajmljeno",
+    "bg": "назаем",
+    "nl": "geleend"
    },
    "cases": [
     {
@@ -494,7 +560,9 @@
       "hu": "kávé",
       "hr": "kava",
       "ro": "cafea",
-      "sr": "kafa"
+      "sr": "kafa",
+      "bg": "кафе",
+      "nl": "koffie"
      }
     },
     {
@@ -517,7 +585,9 @@
       "hu": "egy film",
       "hr": "film",
       "ro": "un film",
-      "sr": "film"
+      "sr": "film",
+      "bg": "филм",
+      "nl": "een film"
      }
     },
     {
@@ -540,7 +610,9 @@
       "hu": "vásárlás",
       "hr": "šoping",
       "ro": "shopping",
-      "sr": "šoping"
+      "sr": "šoping",
+      "bg": "пазаруване",
+      "nl": "shoppen"
      }
     },
     {
@@ -563,7 +635,9 @@
       "hu": "pre-workout|tabletták",
       "hr": "pre-workout|tablete",
       "ro": "pastile|pre-workout",
-      "sr": "pre-workout|tablete"
+      "sr": "pre-workout|tablete",
+      "bg": "хапчета|за тренировка",
+      "nl": "pre-workout|pillen"
      }
     }
    ]
@@ -584,7 +658,9 @@
     "hu": "olcsó",
     "hr": "jeftino",
     "ro": "ieftin",
-    "sr": "jeftino"
+    "sr": "jeftino",
+    "bg": "евтино",
+    "nl": "goedkoop"
    },
    "cases": [
     {
@@ -607,7 +683,9 @@
       "hu": "szemétkaja",
       "hr": "brza hrana",
       "ro": "junk food",
-      "sr": "brza hrana"
+      "sr": "brza hrana",
+      "bg": "боклучава храна",
+      "nl": "junkfood"
      }
     },
     {
@@ -630,7 +708,9 @@
       "hu": "lájkok",
       "hr": "lajkovi",
       "ro": "like-uri",
-      "sr": "lajkovi"
+      "sr": "lajkovi",
+      "bg": "лайкове",
+      "nl": "likes"
      }
     },
     {
@@ -653,7 +733,9 @@
       "hu": "gaming",
       "hr": "gaming",
       "ro": "gaming",
-      "sr": "gejming"
+      "sr": "gejming",
+      "bg": "гейминг",
+      "nl": "gamen"
      }
     },
     {
@@ -676,7 +758,9 @@
       "hu": "autoplay",
       "hr": "autoplay",
       "ro": "autoplay",
-      "sr": "autoplay"
+      "sr": "autoplay",
+      "bg": "автоплей",
+      "nl": "autoplay"
      }
     }
    ]
@@ -698,7 +782,9 @@
    "hu": "lemerít",
    "hr": "iscrpljuje te",
    "ro": "te stoarce",
-   "sr": "iscrpljuje te"
+   "sr": "iscrpljuje te",
+   "bg": "изцежда те",
+   "nl": "slurpt je leeg"
   },
   "cases": [
    {
@@ -721,7 +807,9 @@
      "hu": "végtelen reels",
      "hr": "beskonačni|reelsi",
      "ro": "reels-uri|la nesfârșit",
-     "sr": "beskrajni rilsovi"
+     "sr": "beskrajni rilsovi",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels"
     }
    },
    {
@@ -744,7 +832,9 @@
      "hu": "fogadási appok",
      "hr": "kladioničke|aplikacije",
      "ro": "aplicații|de pariuri",
-     "sr": "kladioničke apke"
+     "sr": "kladioničke apke",
+     "bg": "апове за залози",
+     "nl": "gok-apps"
     }
    },
    {
@@ -767,7 +857,9 @@
      "hu": "scrollozás|hajnali 3-kor",
      "hr": "skrolanje|u 3 ujutro",
      "ro": "scroll|la 3 noaptea",
-     "sr": "skrolovanje u 3 ujutru"
+     "sr": "skrolovanje u 3 ujutru",
+     "bg": "скролване|в 3 ч.",
+     "nl": "scrollen om 3u"
     }
    },
    {
@@ -790,7 +882,9 @@
      "hu": "a te tipped|(kommenteld)",
      "hr": "tvoj izbor|(komentiraj)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoj izbor|(komentariši)"
+     "sr": "tvoj izbor|(komentariši)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

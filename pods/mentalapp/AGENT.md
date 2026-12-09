@@ -150,6 +150,16 @@ compte), les familles gagnantes d'abord. Ta livraison normale, en anglais :
 une tier list déjà faite relivrée avec l'élément Sophia (ordre de la mission),
 puis, la liste finie, une tier list neuve.
 
+## Ce que la routine a appris
+
+- **09/12 (nouveau compte Claude)** :
+  - **Les slides ne se téléchargent plus depuis le CDN de TikTok** (refusé par le proxy, 403) : `releve` demande maintenant à Apify de garder les slides (`shouldDownloadSlideshowImages: true`) et les lit sur api.apify.com. Sur une machine neuve, `sources/<id>/` est vide : relève par `--urls` seulement les posts dont tes originaux du jour recadrent les images (`grep '"src"' originaux/<id>.json`), quelques centimes.
+  - **Langues bg, nl, lt, sv préparées** (légende de l'élément Sophia dans `atelier/app.ts`, ajoutées à `LANGUES`). Inter Tight couvre le cyrillique. Les textes se traduisent original par original, au rattrapage.
+  - **La mesure des textes sous-estimait le cyrillique et le grec** (`actualBoundingBox` donne 124 px pour une ligne de 212 px) : la légende Sophia débordait de la case. `largeur()` d'`atelier/original.ts` prend maintenant l'avance quand la boîte est trop petite (rien ne change en alphabet latin). `atelier/rendu.ts` (remakes) et `carrousel.ts` ont encore l'ancienne mesure : à corriger avant un remake en bg ou en el.
+  - **Le guichet refuse une déclinaison de la même famille qu'un rattrapage du jour** (`accroche_voisine`) : regarde les rattrapages avant de choisir la ligne de la boîte. mm-o139 (G2 de « Dopamine detox moves pt2 ») est prêt, à déposer un autre jour.
+  - **Remakes cachés** : `npm run boite` n'affichait aucun « Posts prouvés à refaire », mais le guichet refuse les full tests (`remakes_a_faire`, 137 posts). Ce sont les posts de @motivationwithbasalt (table `podz_posts_modeles`, pod `remakes_mentalapp`, lisible avec la clé de la session). Les plus vus par jour : 7709998505464450326 (testostérone et sommeil, 88 k), 7702898551335947542 (tolérance à la douleur, 119 k), 7710679242614377750 (aisance sociale, 40 k). Ce sont des **carrousels de 7 slides** (une case par slide, une étude citée sous chaque photo, la dernière slide montre le widget de leur appli) : l'atelier n'a pas encore de mode pour ce format. À construire avant de pouvoir les refaire. mm-o138 (full test « Phone habits, ranked from best to worst ») est prêt, à déposer quand les full tests rouvrent.
+  - Couvertures : un recadrage peut emporter un bout de texte ou un point de la slide source, et une couverture ne doit pas reprendre l'image d'une case du même deck. Regarde chaque couverture.
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

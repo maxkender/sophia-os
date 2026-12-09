@@ -68,6 +68,15 @@ export type Zone = {
   interligne?: number;
   /** `texte` : « haut » pour caler la première ligne en haut de la boîte (ses puces gardées) ; centré sinon. */
   ancre?: "haut";
+  /** Toute zone : au lieu de rendre la boîte au fond (qui effacerait ses dessins), ne retouche que ses lettres
+   * (noir, rouge, blanc) : bouchées à partir des pixels voisins, le quadrillage redessiné là où c'est le fond.
+   * Pour ses en-têtes posés sur ses dessins (« USE SHAVING MAP » sur un t-shirt). Sans IA. */
+  retouche?: boolean;
+  /** `retouche` : au-dessus de cette ligne (y de sa slide), ses lettres sont bouchées par le pixel gardé juste
+   * au-dessus (ses personnages descendent d'en haut jusqu'à son trait gris : le t-shirt reste noir, le fond clair). */
+  retoucheHaut?: number;
+  /** `entete` : contour blanc autour des lettres et du soulignement (px, repère 1440), comme ses en-têtes posés sur ses dessins. */
+  contour?: number;
   /** `texte` / `legende` : texte incliné (degrés, négatif = monte vers la droite), comme ses annotations « patchy & messy » ; la boîte est effacée droite, le texte tourne autour de son centre. */
   angle?: number;
   /** `titre` : sans ombre. */
@@ -371,6 +380,110 @@ async function caseCalyra(ctx: Ctx, [x, y, l, h]: Zone["box"], t: TexteCalyra) {
 }
 
 /** Une zone pixellisée : une marque lisible sur un produit. */
+/** Retouche sans IA : ses lettres (noir, rouge, blanc presque pur) et 2 px autour sont bouchées par
+ * propagation des pixels voisins gardés (pelage couche par couche), puis le quadrillage est redessiné
+ * là où le résultat est clair (le fond). Ses dessins (peau, cheveux, objets) restent tels quels. */
+function retoucher(ctx: Ctx, g: Grille, [x, y, l, h]: Zone["box"], haut?: number) {
+  const o = ctx.getImageData(x, y, l, h);
+  const d = o.data;
+  const N = l * h;
+  // Ses lettres : noir pur (son t-shirt est plus clair, ~30) ou son rouge.
+  const lettre = new Uint8Array(N);
+  for (let i = 0; i < N; i++) {
+    const r = d[i * 4], v = d[i * 4 + 1], b = d[i * 4 + 2];
+    if (Math.max(r, v, b) < 24 || (r > 110 && v < 90 && b < 100 && r - v > 60)) lettre[i] = 1;
+  }
+  // Leur contour blanc et l'anticrénelage : 9 px autour.
+  const R = 9;
+  const masque = new Uint8Array(N);
+  for (let yy = 0; yy < h; yy++)
+    for (let xx = 0; xx < l; xx++) {
+      if (!lettre[yy * l + xx]) continue;
+      for (let dy = -R; dy <= R; dy++) {
+        const Y = yy + dy;
+        if (Y < 0 || Y >= h) continue;
+        for (let dx = -R; dx <= R; dx++) {
+          const X = xx + dx;
+          if (X >= 0 && X < l && dx * dx + dy * dy <= R * R) masque[Y * l + X] = 1;
+        }
+      }
+    }
+  // Autour, seuls les gris neutres (contour blanc, bords adoucis, fond, t-shirt) et les rouges se retouchent :
+  // ils sont rebouchés depuis plus loin. Ce qui a de la couleur (peau, cheveux, objets) reste tel quel.
+  for (let i = 0; i < N; i++) {
+    if (!masque[i] || lettre[i]) continue;
+    const r = d[i * 4], v = d[i * 4 + 1], b = d[i * 4 + 2];
+    const neutre = Math.max(r, v, b) - Math.min(r, v, b) < 22;
+    const rougeatre = r - v > 25 && v <= b + 12; // son rouge et ses bords roses (bleu ≥ vert), pas la peau (vert > bleu)
+    if (!neutre && !rougeatre) masque[i] = 0;
+  }
+  for (let xx = 0; xx < l; xx++) { masque[xx] = 0; masque[(h - 1) * l + xx] = 0; }
+  for (let yy = 0; yy < h; yy++) { masque[yy * l] = 0; masque[yy * l + l - 1] = 0; }
+  const rempli = masque.slice();
+  // Au-dessus de `haut` : le pixel gardé juste au-dessus, colonne par colonne.
+  if (haut) {
+    const lim = Math.min(h, haut - y);
+    for (let xx = 0; xx < l; xx++) {
+      let r = d[xx * 4], v = d[xx * 4 + 1], b = d[xx * 4 + 2];
+      for (let yy = 0; yy < lim; yy++) {
+        const i = yy * l + xx;
+        if (masque[i]) { d[i * 4] = r; d[i * 4 + 1] = v; d[i * 4 + 2] = b; masque[i] = 0; }
+        else { r = d[i * 4]; v = d[i * 4 + 1]; b = d[i * 4 + 2]; }
+      }
+    }
+    // Vote en largeur (25 px) : chaque pixel bouché devient t-shirt (sombre) ou fond (clair) selon la majorité
+    // autour, pour que le bord penché de son t-shirt ne laisse pas de rayures.
+    const W2 = 12;
+    const sombre = new Uint8Array(lim * l);
+    for (let k = 0; k < lim * l; k++) sombre[k] = d[k * 4] + d[k * 4 + 1] + d[k * 4 + 2] < 330 ? 1 : 0;
+    for (let yy = 0; yy < lim; yy++)
+      for (let xx = 0; xx < l; xx++) {
+        const i = yy * l + xx;
+        if (!rempli[i]) continue;
+        let n = 0, ns = 0, r = 0, v = 0, b = 0;
+        for (let k = Math.max(0, xx - W2); k <= Math.min(l - 1, xx + W2); k++) {
+          const j = yy * l + k;
+          n++;
+          if (sombre[j]) { ns++; r += d[j * 4]; v += d[j * 4 + 1]; b += d[j * 4 + 2]; }
+        }
+        if (ns * 2 > n) { d[i * 4] = r / ns; d[i * 4 + 1] = v / ns; d[i * 4 + 2] = b / ns; }
+        else { d[i * 4] = 250; d[i * 4 + 1] = 250; d[i * 4 + 2] = 250; }
+      }
+  }
+  // Bouché couche par couche depuis les pixels gardés.
+  for (;;) {
+    const a_faire: number[] = [];
+    for (let i = 0; i < N; i++) {
+      if (!masque[i]) continue;
+      const xx = i % l, yy = (i - xx) / l;
+      let r = 0, v = 0, b = 0, n = 0;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]) {
+        const X = xx + dx, Y = yy + dy;
+        if (X < 0 || Y < 0 || X >= l || Y >= h) continue;
+        const j = Y * l + X;
+        if (masque[j]) continue;
+        r += d[j * 4]; v += d[j * 4 + 1]; b += d[j * 4 + 2]; n++;
+      }
+      if (n) a_faire.push(i, r / n, v / n, b / n);
+    }
+    if (!a_faire.length) break;
+    for (let k = 0; k < a_faire.length; k += 4) {
+      const i = a_faire[k];
+      d[i * 4] = a_faire[k + 1]; d[i * 4 + 1] = a_faire[k + 2]; d[i * 4 + 2] = a_faire[k + 3];
+      masque[i] = 0;
+    }
+  }
+  // Là où le bouchage donne du clair, c'est son fond : son quadrillage redessiné.
+  const c = createCanvas(l, h);
+  const cx = c.getContext("2d");
+  cx.translate(-x, -y);
+  effacer(cx as unknown as Ctx, g, [x, y, l, h]);
+  const f = cx.getImageData(0, 0, l, h).data;
+  for (let i = 0; i < N; i++) {
+    if (rempli[i] && d[i * 4] + d[i * 4 + 1] + d[i * 4 + 2] > 640) { d[i * 4] = f[i * 4]; d[i * 4 + 1] = f[i * 4 + 1]; d[i * 4 + 2] = f[i * 4 + 2]; }
+  }
+  ctx.putImageData(o, x, y);
+}
 function flouter(ctx: Ctx, [x, y, l, h]: Zone["box"]) {
   const pas = 14;
   const d = ctx.getImageData(x, y, l, h);
@@ -407,7 +520,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       flouter(ctx, z.box);
       continue;
     }
-    effacer(ctx, g, z.box);
+    if (z.retouche) retoucher(ctx, g, z.box, z.retoucheHaut);
+    else effacer(ctx, g, z.box);
     for (const [tx, ty, tl, th] of z.traits ?? []) {
       ctx.fillStyle = NOIR;
       ctx.fillRect(tx, ty, tl, th);
@@ -444,9 +558,27 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       police(ctx, POLICE.entete, r.taille);
       const pasL = r.taille * 0.95;
       const base = z.base ?? y + h - 30 - (r.lignes.length - 1) * pasL;
-      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, base + i * pasL, NOIR, "centre", x));
       const der = morceaux(r.lignes.at(-1)!);
       const lw = largeurLigne(ctx, der);
+      if (z.contour) {
+        // Son contour blanc : sous les lettres et sous le soulignement.
+        ctx.save();
+        ctx.strokeStyle = "#FFFFFF";
+        ctx.lineWidth = z.contour * 2;
+        ctx.lineJoin = "round";
+        r.lignes.forEach((ln, i) => {
+          const m = morceaux(ln);
+          let xx = cx - largeurLigne(ctx, m) / 2;
+          for (const p of m) { ctx.strokeText(p.t, xx, base + i * pasL); xx += ctx.measureText(p.t).width; }
+        });
+        if (z.souligne !== false) {
+          const uy = base + (r.lignes.length - 1) * pasL + (z.ecart ?? 10);
+          ctx.fillStyle = "#FFFFFF";
+          ctx.fillRect(cx - lw / 2 - z.contour, uy - z.contour, lw + 2 * z.contour, (z.epais ?? 10) + 2 * z.contour);
+        }
+        ctx.restore();
+      }
+      r.lignes.forEach((ln, i) => ecrireLigne(ctx, ln, cx, base + i * pasL, NOIR, "centre", x));
       if (z.souligne !== false) {
         // Le soulignement de la dernière ligne : rouge sous ses mots en rouge, noir sous les autres.
         let ux = cx - lw / 2;

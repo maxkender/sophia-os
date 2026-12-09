@@ -9,6 +9,7 @@ import {
   etapeMellow,
   GUIDE_MELLOW,
   reponseCasMellow,
+  supportMellowDejaVu,
   type SuiviMellow,
   TEXTES_MELLOW,
   texteEtapeMellow,
@@ -246,4 +247,25 @@ Deno.test("08/12 : pas d'excuses pour le changement à un posteur prêt ou déj�
   assert(excusesInutiles(suivi(), [{ semaine: "2026-11-30", montant: 7, statut: "payee", payee_at: "2026-12-08T09:00:00Z" }]));
   assert(!excusesInutiles(suivi(), [{ semaine: "2026-11-30", montant: 7, statut: "a_creer" }]));
   assertEquals(avecExcuses("You're paid every Monday via Mellow.", excusesInutiles(pret())), "You're paid every Monday via Mellow.");
+});
+
+// 09/12 (Max, Sanja) : inscrite avec une carte, Mellow lui dit « tout est bon » : plus jamais « Complete Sign Up » ni
+// « contact Mellow support » en boucle ; sa paie à la place.
+Deno.test("Mellow en ordre (inscrit + moyen de paiement) : pas d'étape profil, le bug répond sur la paie", () => {
+  const suivi = { email: "x@example.com", invite_at: "2026-12-03", inscrit: true, profil_complet: false, verifie: true, pret: false, moyen_paiement: true, carte: false };
+  assertEquals(etapeMellow(suivi, "RS") === "profil", false);
+  const taches = [{ semaine: "2026-11-30", montant: 7, statut: "a_creer", source: "semaine" }];
+  for (const message of ["I write a mellow suport and They say it all right, still error", "In tasks is an empty.. I have nothing to finish, bug"]) {
+    const r = reponseCasMellow("bug", { message, suivi, pays: "RS", demandesAvant: 3, taches });
+    assertEquals(r.support_mellow, false);
+    assertEquals(/support@mellow\.io/.test(r.texte), false);
+    assertEquals(r.personnel, true);
+  }
+});
+
+Deno.test("Pas encore de moyen de paiement ni de profil : l'étape profil reste", () => {
+  const suivi = { email: "x@example.com", invite_at: "2026-12-03", inscrit: true, profil_complet: false, pret: false, moyen_paiement: false, carte: false };
+  assertEquals(etapeMellow(suivi, "RS"), "profil");
+  assertEquals(supportMellowDejaVu("Mellow support told me it's fine"), true);
+  assertEquals(supportMellowDejaVu("How do I add my card?"), false);
 });

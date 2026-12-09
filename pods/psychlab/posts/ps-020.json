@@ -1,0 +1,345 @@
+{
+  "id": "ps-020",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7563374358366964995",
+    "vues": 5818,
+    "publie_le": "2025-10-20",
+    "accroche": "psychology experiments to read about when you're bored"
+  },
+  "titre": {
+    "en": "psychology experiments to read about when you're bored",
+    "hu": "pszichológiai kísérletek, amikről olvashatsz, ha unatkozol",
+    "sr": "psihološki eksperimenti o kojima vredi čitati kad ti je dosadno",
+    "it": "esperimenti di psicologia da leggere quando ti annoi",
+    "ro": "experimente de psihologie despre care să citești când te plictisești",
+    "pt-BR": "experimentos de psicologia para ler quando bater o tédio",
+    "tr": "canın sıkıldığında okuyabileceğin psikoloji deneyleri"
+  },
+  "legendes": {
+    "en": "did you know any of these?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "ismerted valamelyiket?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "da li si znao za neki od ovih?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "ne conoscevi qualcuno?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "știai vreunul dintre ele?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "você já conhecia algum desses?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "bunlardan birini biliyor muydun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "Echo Sax No.9 (sa musique du 20/10/2025)",
+    "url": "https://www.tiktok.com/music/Echo-Sax-No-9-7519915405457360913"
+  },
+  "images": {
+    "images/source/7560793699752348950/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/couverture-psych.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/livres.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 2
+    },
+    "images/source/7560793699752348950/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 2
+    },
+    "images/source/7560793699752348950/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 3
+    },
+    "images/source/7560793699752348950/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 4
+    },
+    "images/source/7560793699752348950/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 5
+    }
+  },
+  "notes": "Remake de son post du 20/10/2025 (5,8 k vues, « psychology experiments to read about when you're bored » : Landis, l'Aversion Project, Little Albert), de la liste des posts prouvés de npm run boite (palier 5 k), sans type_bleo, son lien en source. Little Albert gardé ; Landis (un rat décapité) et l'Aversion Project (des soldats homosexuels torturés) remplacés avec soin par le test de Stroop et l'étude de Loftus et Palmer, faits vérifiés, sans années (chiffres elzéviriens). Son fond de vieux livres du 20/10 a son texte au même endroit sur ses trois slides : pas de fond propre possible. SANS IA : sa couverture du 13/10 (fond propre couverture-psych, l'enseigne floutée), ses slides de vieux livres du 13/10 sur son fond propre `livres`. Slide Sophia en 4e sur 5 (cta C, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7560793699752348950/1.jpg",
+      "fond": "images/fond/couverture-psych.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            860,
+            790,
+            190
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            1012,
+            118,
+            68,
+            92
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychology experiments to read\nabout when you’re bored"
+      },
+      "hu": {
+        "c": "pszichológiai kísérletek, amikről\nolvashatsz, ha unatkozol"
+      },
+      "sr": {
+        "c": "psihološki eksperimenti o kojima\nvredi čitati kad ti je dosadno"
+      },
+      "it": {
+        "c": "esperimenti di psicologia da\nleggere quando ti annoi"
+      },
+      "ro": {
+        "c": "experimente de psihologie despre\ncare să citești când te plictisești"
+      },
+      "pt-BR": {
+        "c": "experimentos de psicologia para\nler quando bater o tédio"
+      },
+      "tr": {
+        "c": "canın sıkıldığında okuyabileceğin\npsikoloji deneyleri"
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/2.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "The Stroop Test:",
+        "d": "John Ridley Stroop showed that it takes longer to name the ink colour of a word when the word spells another colour, like “red” printed in blue."
+      },
+      "hu": {
+        "t": "A Stroop-teszt:",
+        "d": "John Ridley Stroop kimutatta, hogy tovább tart megnevezni egy szó tintájának színét, ha a szó egy másik színt jelent, például a kékkel írt „piros”."
+      },
+      "sr": {
+        "t": "Strupov test:",
+        "d": "Džon Ridli Strup pokazao je da nam treba više vremena da imenujemo boju mastila kojom je reč napisana kada ta reč znači drugu boju, kao „crveno” odštampano plavom."
+      },
+      "it": {
+        "t": "Il test di Stroop:",
+        "d": "John Ridley Stroop mostrò che ci vuole più tempo a dire il colore dell'inchiostro di una parola quando la parola indica un altro colore, come “rosso” scritto in blu."
+      },
+      "ro": {
+        "t": "Testul Stroop:",
+        "d": "John Ridley Stroop a arătat că ne ia mai mult să numim culoarea cernelii unui cuvânt când cuvântul înseamnă altă culoare, ca „roșu” scris cu albastru."
+      },
+      "pt-BR": {
+        "t": "O teste de Stroop:",
+        "d": "John Ridley Stroop mostrou que demoramos mais para dizer a cor da tinta de uma palavra quando a palavra é o nome de outra cor, como “vermelho” escrito em azul."
+      },
+      "tr": {
+        "t": "Stroop Testi:",
+        "d": "John Ridley Stroop, bir kelime başka bir rengin adı olduğunda, mavi yazılmış “kırmızı” gibi, mürekkebin rengini söylemenin daha uzun sürdüğünü gösterdi."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/3.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "The Car Crash Study:",
+        "d": "Elizabeth Loftus and John Palmer showed people a film of a car crash. Asked how fast the cars were going when they “smashed”, people guessed higher than when the cars “hit”."
+      },
+      "hu": {
+        "t": "Az autóbaleset-vizsgálat:",
+        "d": "Elizabeth Loftus és John Palmer egy autóbalesetről szóló filmet mutatott az embereknek. Ha azt kérdezték, milyen gyorsan mentek az autók, amikor „összeroncsolódtak”, nagyobb sebességre tippeltek, mint amikor „ütköztek”."
+      },
+      "sr": {
+        "t": "Studija o saobraćajnoj nesreći:",
+        "d": "Elizabet Loftus i Džon Palmer pokazali su ljudima snimak sudara automobila. Kada su ih pitali koliko su brzo išli automobili kada su se „smrskali”, procene su bile veće nego kada su se „udarili”."
+      },
+      "it": {
+        "t": "Lo studio dell'incidente d'auto:",
+        "d": "Elizabeth Loftus e John Palmer mostrarono il filmato di un incidente. Alla domanda su quanto andassero veloci le auto quando si erano “schiantate”, le stime erano più alte di quando si erano “urtate”."
+      },
+      "ro": {
+        "t": "Studiul accidentului de mașină:",
+        "d": "Elizabeth Loftus și John Palmer le-au arătat oamenilor filmul unui accident. Întrebați cât de repede mergeau mașinile când „s-au zdrobit”, au estimat viteze mai mari decât când „s-au lovit”."
+      },
+      "pt-BR": {
+        "t": "O estudo da batida de carro:",
+        "d": "Elizabeth Loftus e John Palmer mostraram a pessoas o vídeo de uma batida de carro. Quando a pergunta era a que velocidade os carros iam quando se “esmagaram”, os palpites eram maiores do que quando se “bateram”."
+      },
+      "tr": {
+        "t": "Araba Kazası Çalışması:",
+        "d": "Elizabeth Loftus ve John Palmer insanlara bir araba kazası filmi izletti. Arabaların “ezildiğinde” ne kadar hızlı gittiği sorulunca, “çarptığında” sorulduğundan daha yüksek tahminler verildi."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/4.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            330,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "My ten-minute habit:",
+        "d": "Short lessons in the Sophia app, written by teachers (history, philosophy, science), with a quiz after each one."
+      },
+      "hu": {
+        "t": "A napi tízperces szokásom:",
+        "d": "Rövid leckék a Sophia alkalmazásban, amelyeket tanárok írtak (történelem, filozófia, tudomány), minden lecke után egy kvízzel."
+      },
+      "sr": {
+        "t": "Moja navika od deset minuta:",
+        "d": "Kratke lekcije u aplikaciji Sophia koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+      },
+      "it": {
+        "t": "La mia abitudine da dieci minuti:",
+        "d": "Brevi lezioni nell'app Sophia, scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+      },
+      "ro": {
+        "t": "Obiceiul meu de zece minute:",
+        "d": "Lecții scurte în aplicația Sophia, scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+      },
+      "pt-BR": {
+        "t": "Meu hábito de dez minutos:",
+        "d": "Aulas curtas no app Sophia, escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+      },
+      "tr": {
+        "t": "On dakikalık alışkanlığım:",
+        "d": "Sophia uygulamasında öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/5.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "The Little Albert Experiment:",
+        "d": "John Watson and Rosalie Rayner taught an eleven-month-old baby to fear a white rat, and the fear spread to other furry things like a rabbit and a dog. It would never be allowed today."
+      },
+      "hu": {
+        "t": "A kis Albert-kísérlet:",
+        "d": "John Watson és Rosalie Rayner egy tizenegy hónapos babát megtanított félni egy fehér patkánytól, és a félelem más szőrös dolgokra is átterjedt, például egy nyúlra és egy kutyára. Ma ezt sosem engednék meg."
+      },
+      "sr": {
+        "t": "Eksperiment Mali Albert:",
+        "d": "Džon Votson i Rozali Rejner naučili su bebu od jedanaest meseci da se plaši belog pacova, a strah se proširio i na druge krznene stvari, poput zeca i psa. Danas to nikada ne bi bilo dozvoljeno."
+      },
+      "it": {
+        "t": "L'esperimento del piccolo Albert:",
+        "d": "John Watson e Rosalie Rayner insegnarono a un bambino di undici mesi ad avere paura di un ratto bianco, e la paura si estese ad altre cose pelose come un coniglio e un cane. Oggi non sarebbe mai permesso."
+      },
+      "ro": {
+        "t": "Experimentul Micul Albert:",
+        "d": "John Watson și Rosalie Rayner l-au învățat pe un bebeluș de unsprezece luni să se teamă de un șobolan alb, iar frica s-a extins la alte lucruri pufoase, ca un iepure și un câine. Astăzi n-ar mai fi permis."
+      },
+      "pt-BR": {
+        "t": "O experimento do Pequeno Albert:",
+        "d": "John Watson e Rosalie Rayner ensinaram um bebê de onze meses a ter medo de um rato branco, e o medo se espalhou para outras coisas peludas, como um coelho e um cachorro. Hoje isso nunca seria permitido."
+      },
+      "tr": {
+        "t": "Küçük Albert Deneyi:",
+        "d": "John Watson ve Rosalie Rayner, on bir aylık bir bebeğe beyaz bir sıçandan korkmayı öğretti; korku tavşan ve köpek gibi başka tüylü şeylere de yayıldı. Bugün buna asla izin verilmezdi."
+      }
+    }
+  ]
+}

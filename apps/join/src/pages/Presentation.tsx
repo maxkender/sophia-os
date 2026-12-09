@@ -8,15 +8,18 @@ import {
 import { VideoGuide } from "../video";
 import { VoirPaie } from "./Arrivee";
 
-/** Les écrans qui portent un complément sous le texte (24/11) : la paie, les liens, la vidéo guide. */
-const ECRAN_PAIE = 6;
-const ECRAN_LIENS = 7;
+/**
+ * Les écrans qui portent un complément sous le texte (24/11) : la paie, les liens, la vidéo guide. 09/12 : les trois
+ * sur le dernier écran (la paie et la suite).
+ */
+const ECRAN_PAIE = 3;
+const ECRAN_LIENS = 3;
 
 /** Un pas d'écriture toutes les 30 ms (le nombre de caractères par pas : pasEcriture). */
 const INTERVALLE = 30;
 
 /**
- * La présentation avant le formulaire, façon appli mobile (24/11, Max) : 8 écrans plein cadre dont le texte
+ * La présentation avant le formulaire, façon appli mobile (24/11, Max) : 3 écrans plein cadre (8 avant le 09/12) dont le texte
  * s'écrit progressivement, ligne après ligne (les lignes « 1. … » forment une vraie liste), une barre de progression,
  * « Continuer » et « Passer ». Les lecteurs d'écran lisent le texte complet (région aria-live polie), jamais les
  * lettres une à une ; avec prefers-reduced-motion, le texte s'affiche d'un coup.

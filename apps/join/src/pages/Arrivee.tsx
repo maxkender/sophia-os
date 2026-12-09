@@ -2,7 +2,8 @@ import { type ReactNode, useState } from "react";
 
 import type { PaysPaie } from "../api";
 import ChoixPays from "../ChoixPays";
-import type { T } from "../i18n";
+import { nomPays, type T } from "../i18n";
+import { paysConnu } from "../paysConnu";
 import { VideoGuide } from "../video";
 
 /** Le texte avec **gras** et ==surligné== (comme les textes du site Lovable). */
@@ -16,6 +17,22 @@ export function Riche({ texte }: { texte: string }) {
   );
 }
 
+/**
+ * Le tarif d'un pays déjà choisi (rien sans pays). 09/12 (Max) : seul, dans le formulaire, sous le pays du formulaire
+ * (plus de second choix du pays) ; avec le choix du pays partout ailleurs (VoirPaie).
+ */
+export function TarifPays({ t, pays, valeur }: { t: T; pays: PaysPaie[]; valeur: string }) {
+  if (!valeur) return null;
+  const choisi = pays.find((p) => p.pays === valeur);
+  return choisi?.tarif != null ? (
+    <div aria-live="polite">
+      <p className="paie__resultat">${choisi.tarif} <small>{t("pay.perWeekUnit")}</small></p>
+      {/* 03/12 : Mellow, sauf aux États-Unis (Ruul). */}
+      <p className="discret">{t(valeur.toUpperCase() === "US" ? "pay.resultNote" : "pay.resultNote.mellow")}</p>
+    </div>
+  ) : <p className="paie__vide" aria-live="polite">{t("pay.unavailable")}</p>;
+}
+
 export function VoirPaie({ t, langue, pays, valeur, onChoix }: {
   t: T;
   langue: string;
@@ -23,23 +40,40 @@ export function VoirPaie({ t, langue, pays, valeur, onChoix }: {
   valeur: string;
   onChoix: (c: string) => void;
 }) {
-  const choisi = pays.find((p) => p.pays === valeur);
   return (
     <div className="paie">
       <label className="champ" htmlFor="pays-paie">{t("pay.choose")}</label>
       <ChoixPays id="pays-paie" t={t} langue={langue} pays={pays} valeur={valeur} onChoix={onChoix} />
-      {valeur && (choisi?.tarif != null ? (
-        <div aria-live="polite">
-          <p className="paie__resultat">${choisi.tarif} <small>{t("pay.perWeekUnit")}</small></p>
-          {/* 03/12 : Mellow, sauf aux États-Unis (Ruul). */}
-          <p className="discret">{t(valeur.toUpperCase() === "US" ? "pay.resultNote" : "pay.resultNote.mellow")}</p>
-        </div>
-      ) : <p className="paie__vide" aria-live="polite">{t("pay.unavailable")}</p>)}
+      <TarifPays t={t} pays={pays} valeur={valeur} />
     </div>
   );
 }
 
-/** L'accueil, concis (23/11, Max) : un titre, 3 points clés (le job, la paie, les étapes), le bouton, la FAQ. */
+/**
+ * 09/12 (Max) : la paie dès l'accueil (les pubs ne la montrent pas : seul Join la donne). Le tarif exact quand le pays
+ * est connu (paysConnu), sinon la fourchette des pays ouverts. Rien tant que la liste des pays n'est pas lue.
+ */
+function LignePaie({ t, langue, pays, connu }: { t: T; langue: string; pays: PaysPaie[]; connu: string }) {
+  // La fourchette sans les États-Unis (Ruul, tarif à part : Max, « From $7 to $14 ») : un visiteur des États-Unis voit
+  // son tarif exact (pays connu) ou le choisit dans la carte « Your pay ».
+  const tarifs = pays.filter((p) => p.pays !== "US").map((p) => p.tarif).filter((x): x is number => x != null);
+  if (!tarifs.length) return null;
+  const min = Math.min(...tarifs);
+  const max = Math.max(...tarifs);
+  const tarif = pays.find((p) => p.pays === connu)?.tarif;
+  if (tarif == null) return <div className="hero__paie"><p><Riche texte={t("land.payRange", { min, max })} /></p></div>;
+  return (
+    <div className="hero__paie">
+      <p><Riche texte={t("land.payExact", { tarif, country: nomPays(connu, langue) })} /></p>
+      {min !== max && <p className="hero__paie-autres">{t("land.payOther", { min, max })}</p>}
+    </div>
+  );
+}
+
+/**
+ * L'accueil, concis (23/11, Max) : un titre, 3 points clés (le job, la paie, les étapes), le bouton, la FAQ. 09/12 : la
+ * paie sous le titre, et le choix du pays de la carte « Your pay » prérempli avec le pays connu.
+ */
 export default function Arrivee({ t, langue, pays, onPostuler, faq }: {
   t: T;
   langue: string;
@@ -47,7 +81,10 @@ export default function Arrivee({ t, langue, pays, onPostuler, faq }: {
   onPostuler: () => void;
   faq?: ReactNode;
 }) {
-  const [paysPaie, setPaysPaie] = useState("");
+  const [connu] = useState(paysConnu);
+  const [choix, setChoix] = useState<string | null>(null);
+  /** Le pays connu, tant que la personne n'en a pas choisi un autre (et seulement s'il est ouvert). */
+  const paysPaie = choix ?? (pays.some((p) => p.pays === connu) ? connu : "");
   return (
     <main>
       <section className="halo hero hero--court">
@@ -56,6 +93,7 @@ export default function Arrivee({ t, langue, pays, onPostuler, faq }: {
             <span className="label">{t("land.label")}</span>
             <h1 className="h1">{t("land.title1")} <em>{t("land.title2")}</em></h1>
             <p className="lede">{t("land.lead")}</p>
+            <LignePaie t={t} langue={langue} pays={pays} connu={connu} />
             {/* 25/11 (Max) : qui est Vik Studios (« Sophia » apparaît dans le contrat et sur Slack). */}
             <p className="hero__apropos">{t("land.about")}</p>
             <div className="hero__cta">
@@ -81,7 +119,7 @@ export default function Arrivee({ t, langue, pays, onPostuler, faq }: {
             <span className="tuile__num">02</span>
             <h2 className="h3">{t("key.pay.title")}</h2>
             <p>{t("key.pay")}</p>
-            <VoirPaie t={t} langue={langue} pays={pays} valeur={paysPaie} onChoix={setPaysPaie} />
+            <VoirPaie t={t} langue={langue} pays={pays} valeur={paysPaie} onChoix={setChoix} />
           </article>
           <article className="carte tuile">
             <span className="tuile__num">03</span>

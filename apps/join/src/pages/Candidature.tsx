@@ -6,7 +6,7 @@ import { type Cases, type Champs, effacerBrouillon, garderBrouillon, lireBrouill
 import ChoixPays from "../ChoixPays";
 import type { T } from "../i18n";
 import { formatInternational, INDICATIFS, indicatifDuNavigateur } from "../indicatifs";
-import { VoirPaie } from "./Arrivee";
+import { TarifPays } from "./Arrivee";
 
 export interface Envoi {
   prenom: string;
@@ -217,7 +217,8 @@ export default function Candidature({ t, langue, pays, onEnvoye }: {
           {v.pays ? (
             paysOuvert ? (
               <div className="encadre">
-                <VoirPaie t={t} langue={langue} pays={pays} valeur={v.pays} onChoix={choisirPays} />
+                {/* 09/12 (Max) : le tarif du pays choisi plus haut, sans redemander le pays. */}
+                <TarifPays t={t} pays={pays} valeur={v.pays} />
                 <p className="discret">{t("form.payWarning")}</p>
               </div>
             ) : <div className="encadre encadre--alerte"><p>{t("form.closedNote")}</p></div>

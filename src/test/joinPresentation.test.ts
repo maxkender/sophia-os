@@ -1,4 +1,4 @@
-// apps/join : la présentation avant le formulaire (24/11) — 8 écrans, texte tapé ligne par ligne (les lignes
+// apps/join : la présentation avant le formulaire (24/11) — 3 écrans depuis le 09/12 (8 avant), texte tapé ligne par ligne (les lignes
 // « 1. … » en vraie liste), vue une fois par session, textes dans toutes les langues sans montant ni mot interdit.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -59,8 +59,8 @@ describe("présentation de apps/join", () => {
     expect(presentationVue(null)).toBe(false);
   });
 
-  it("a ses 8 écrans dans toutes les langues, sans montant ni mot interdit, avec les mêmes listes", () => {
-    expect(NB_ECRANS).toBe(8);
+  it("a ses 3 écrans dans toutes les langues, sans montant ni mot interdit, avec les mêmes listes", () => {
+    expect(NB_ECRANS).toBe(3);
     expect(langues.sort()).toEqual(Object.keys(NOMS_LANGUES).sort());
     expect(CLES_PRESENTATION).toHaveLength(10 + 2 * NB_ECRANS);
     const listes = (d: Record<string, string>) => Array.from({ length: NB_ECRANS }, (_, i) =>
@@ -73,10 +73,13 @@ describe("présentation de apps/join", () => {
           expect(d[cle], `${l} · ${cle}`).not.toMatch(/[$€]|\b(AI|IA)\b|\b[Bb]ots?\b|[Aa]utomati/);
         }
       }
-      // Les listes numérotées (écrans 5 et 7) gardent le même nombre d'étapes que l'anglais.
+      // Les listes numérotées (écran 3 : la suite) gardent le même nombre d'étapes que l'anglais.
       expect(listes(d), l).toEqual(listes(dico("en")));
       expect(d["onb.progress"]).toContain("{n}");
       expect(d["onb.progress"]).toContain("{total}");
+      // 09/12 (Max) : honnêtes sur le compte TikTok (il appartient à Vik Studios) et le nom du studio en clair.
+      expect(d["onb.2.body"], l).toContain("Vik Studios");
     }
+    expect(listes(dico("en"))).toEqual(["0,0", "0,0", "0,4,0"]);
   });
 });

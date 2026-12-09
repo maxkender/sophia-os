@@ -1,7 +1,11 @@
 // La présentation avant le formulaire (24/11, Max) : la logique sans React (vue une fois par session, texte tapé).
 
-/** Le nombre d'écrans de la présentation (textes onb.1 à onb.8 des fichiers de langue ; 8 depuis le 24/11). */
-export const NB_ECRANS = 8;
+/**
+ * Le nombre d'écrans de la présentation (textes onb.1 à onb.3 des fichiers de langue). 8 du 24/11 au 09/12 ; 3 depuis
+ * le 09/12 (Max) : le job et le temps par jour, le nouveau compte TikTok de Vik Studios et son warm-up, la paie et la
+ * suite. Les anciens textes onb.4 à onb.8 restent dans les fichiers de langue, inutilisés.
+ */
+export const NB_ECRANS = 3;
 
 /** Les clés de texte de la présentation, toutes présentes dans chaque fichier de langue. */
 export const CLES_PRESENTATION = [

@@ -1,0 +1,428 @@
+{
+ "id": "pa-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7472154447410515222",
+  "vues": 20000,
+  "publie_le": "2025-02-16",
+  "accroche": "Tu veux exploser tes pecs ? Alors essaye cette séance >>>>"
+ },
+ "titre": {
+  "fr": "2 exos pour finir ta séance pecs",
+  "en": "2 moves to finish your chest day",
+  "hu": "2 gyakorlat a mellnap végére",
+  "sr": "2 vežbe za kraj treninga grudi",
+  "it": "2 esercizi per chiudere l’allenamento petto",
+  "ro": "2 exerciții ca să închei ziua de piept",
+  "pt-BR": "2 exercícios pra fechar o treino de peito"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance pecs 💪\n\n#pecs #muscu #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next chest day 💪\n\n#chestday #chestworkout #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő mellnapodhoz 💪\n\n#mell #mellizom #edzőterem #edzés #fyp",
+  "sr": "sačuvaj za sledeći trening grudi 💪\n\n#grudi #treninggrudi #teretana #trening #fyp",
+  "it": "salvalo per il prossimo allenamento petto 💪\n\n#petto #allenamentopetto #palestra #allenamento #perte",
+  "ro": "salvează-l pentru următoarea zi de piept 💪\n\n#piept #antrenamentpiept #sala #antrenament #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de peito 💪\n\n#peito #treinodepeito #academia #treino #fyp"
+ },
+ "musique": {
+  "titre": "เสียงต้นฉบับ - 𝗗𝗢𝗠𝗘",
+  "url": "https://www.tiktok.com/music/original-sound-7401349051624491777"
+ },
+ "notes": "Remake de SA séance pecs (20 k vues, 16/02/2025) ; son « exploser tes pecs » est déjà notre pa-012, d’où une couverture neuve, « 2 exos pour finir ta séance pecs >>> ». SANS IA : sa couverture et 2 de ses 4 exercices au pixel près (images/source/7472154447410515222) ; ses slides 2 et 3 (développés à la Smith) sont laissées : leurs titres sont posés sur la machine. Ses textes effacés par retouche et réécrits en TikTok Sans dans les 7 langues ; la marque des disques floutée. Page Calyra ajoutée en 3e, au milieu (« Et côté assiette ? ») ; les protéines pour construire le muscle, l’appli Calyra estime les calories et les macros en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7472154447410515222/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7472154447410515222",
+   "slide": 1
+  },
+  "images/source/7472154447410515222/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7472154447410515222",
+   "slide": 4
+  },
+  "images/source/7472154447410515222/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7472154447410515222",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7472154447410515222/1.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      282,
+      1236,
+      518,
+      110
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      80,
+      1000,
+      920,
+      150
+     ],
+     "taille": 62
+    }
+   ],
+   "fr": {
+    "q": "2 exos pour finir ta séance pecs >>>"
+   },
+   "en": {
+    "q": "2 moves to finish your chest day >>>"
+   },
+   "hu": {
+    "q": "2 gyakorlat a mellnap végére >>>"
+   },
+   "sr": {
+    "q": "2 vežbe za kraj treninga grudi >>>"
+   },
+   "it": {
+    "q": "2 esercizi per chiudere l’allenamento petto >>>"
+   },
+   "ro": {
+    "q": "2 exerciții ca să închei ziua de piept >>>"
+   },
+   "pt-BR": {
+    "q": "2 exercícios pra fechar o treino de peito >>>"
+   }
+  },
+  {
+   "image": "images/source/7472154447410515222/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      434,
+      960,
+      94
+     ],
+     "taille": 64
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      300,
+      526,
+      480,
+      70
+     ],
+     "taille": 42
+    }
+   ],
+   "fr": {
+    "t": "Dips",
+    "r": "4x12 reps"
+   },
+   "en": {
+    "t": "Dips",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Tolódzkodás",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Propadanja",
+    "r": "4x12 pon."
+   },
+   "it": {
+    "t": "Dip alle parallele",
+    "r": "4x12 rip."
+   },
+   "ro": {
+    "t": "Flotări la paralele",
+    "r": "4x12 rep."
+   },
+   "pt-BR": {
+    "t": "Mergulho nas paralelas",
+    "r": "4x12 rep."
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et côté assiette ?",
+    "c": "pour construire tes pecs, il faut aussi assez de protéines : l’appli Calyra estime les calories et les macros de ton repas en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And what about your plate?",
+    "c": "building your chest also takes enough protein: the Calyra app estimates the calories and macros of your meal from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És a tányérod?",
+    "c": "a mellizom építéséhez elég fehérje is kell: a Calyra alkalmazás egyetlen fotóból megbecsüli az étkezésed kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A tvoj tanjir?",
+    "c": "za izgradnju grudi treba ti i dovoljno proteina: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe tvog obroka",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E il tuo piatto?",
+    "c": "per costruire il petto servono anche abbastanza proteine: l’app Calyra stima calorie e macro del tuo pasto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și farfuria ta?",
+    "c": "ca să-ți construiești pieptul ai nevoie și de destule proteine: aplicația Calyra estimează caloriile și macro-urile mesei tale dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E o seu prato?",
+    "c": "pra construir o peitoral você também precisa de proteína suficiente: o app Calyra estima as calorias e os macros da sua refeição com uma foto",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7472154447410515222/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      402,
+      960,
+      88
+     ],
+     "taille": 56
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      300,
+      484,
+      480,
+      62
+     ],
+     "taille": 42
+    }
+   ],
+   "fr": {
+    "t": "Écarté à la poulie vis-à-vis",
+    "r": "4x12 reps"
+   },
+   "en": {
+    "t": "Cable chest fly",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Kábeles mellnyitás",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Razvlačenje na sajli",
+    "r": "4x12 pon."
+   },
+   "it": {
+    "t": "Croci ai cavi",
+    "r": "4x12 rip."
+   },
+   "ro": {
+    "t": "Fluturări la cablu",
+    "r": "4x12 rep."
+   },
+   "pt-BR": {
+    "t": "Crucifixo no cabo",
+    "r": "4x12 rep."
+   }
+  }
+ ]
+}

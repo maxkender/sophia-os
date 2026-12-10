@@ -27,6 +27,7 @@ import { analyserSlide } from "./geometrie.ts";
 import { chargerRessources, rendreSlide, type Transcription } from "./rendu.ts";
 import { metadonneesRestantes, retirerMetadonnees } from "./metadonnees.ts";
 import { languesDuLabel } from "./api.ts";
+import { texteSchema } from "./schema.ts";
 
 const POD = "page_blanche";
 const URL_DEFAUT = "https://mbikecieskoobeizixig.supabase.co";
@@ -75,7 +76,8 @@ if (!posts.length) throw new Error(`aucun post pour « ${cible} »`);
 
 /** Texte lisible d'une slide (blocs dans l'ordre, sans marqueurs de soulignement). */
 function texteSlide(t: Transcription): string {
-  return Object.values(t.textes)
+  if (t.schema) return texteSchema(t.schema);
+  return Object.values(t.textes ?? {})
     .filter((b) => !b.garder)
     .map((b) => (b.texte ?? b.fr).replace(/\[\[|\]\]/g, "").trim())
     .filter(Boolean)

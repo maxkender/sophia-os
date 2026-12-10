@@ -1,0 +1,406 @@
+{
+ "id": "df-001",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+  "vues": 2800000,
+  "publie_le": "2026-03-15",
+  "accroche": "Signs of Bloating (not belly fat)"
+ },
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+ "titre": {
+  "en": "Signs of Bloating (not belly fat)",
+  "sr": "Znaci nadutosti (nije salo na stomaku)",
+  "hu": "A puffadás jelei (nem hasi zsír)",
+  "it": "Segnali di gonfiore (non grasso addominale)",
+  "pt-BR": "Sinais de inchaço (não é gordura)",
+  "ro": "Semne de balonare (nu grăsime pe burtă)",
+  "el": "Σημάδια φουσκώματος (όχι λίπος στην κοιλιά)"
+ },
+ "legendes": {
+  "en": "Your belly isn’t always fat gain. Sometimes it’s just bloating. Here are the signs to watch for.\n\n#bloating #flatbelly #healthylifestyle #guthealth",
+  "sr": "Stomak nije uvek salo. Nekad je to samo nadutost. Evo znakova na koje treba obratiti pažnju.\n\n#nadutost #ravanstomak #zdravzivot #zdravljecreva",
+  "hu": "A hasad nem mindig hízás. Néha csak puffadás. Ezekre a jelekre figyelj.\n\n#puffadás #laposhas #egészségeséletmód #bélegészség",
+  "it": "La pancia non è sempre grasso. A volte è solo gonfiore. Ecco i segnali da tenere d’occhio.\n\n#gonfiore #panciapiatta #stiledivitasano #saluteintestinale",
+  "pt-BR": "Barriga nem sempre é gordura. Às vezes é só inchaço. Esses são os sinais pra ficar de olho.\n\n#inchaço #barrigachapada #vidasaudavel #saudeintestinal",
+  "ro": "Burta nu înseamnă mereu grăsime. Uneori e doar balonare. Iată semnele de urmărit.\n\n#balonare #abdomenplat #stildeviatasanatos #sanatateintestinala",
+  "el": "Η κοιλιά δεν είναι πάντα λίπος. Μερικές φορές είναι απλώς φούσκωμα. Αυτά είναι τα σημάδια που πρέπει να προσέχεις.\n\n#φούσκωμα #επίπεδηκοιλιά #υγιεινήζωή #υγείαεντέρου"
+ },
+ "musique": {
+  "titre": "Little Things - Adrián Berenguer",
+  "url": "https://www.tiktok.com/music/Little-Things-6981828410792216577"
+ },
+ "images": {
+  "images/source/7617415468000775445/1.jpg": {
+   "source": "sa slide 1",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 1
+  },
+  "images/source/7617415468000775445/2.jpg": {
+   "source": "sa slide 2",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 2
+  },
+  "images/source/7617415468000775445/3.jpg": {
+   "source": "sa slide 3",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 3
+  },
+  "images/source/7617415468000775445/4.jpg": {
+   "source": "sa slide 4",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 4
+  },
+  "images/source/7617415468000775445/5.jpg": {
+   "source": "sa slide 5",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 5
+  },
+  "images/source/7617415468000775445/6.jpg": {
+   "source": "sa slide 6",
+   "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7617415468000775445",
+   "slide": 6
+  }
+ },
+ "notes": "Son tube « Signs of Bloating (not belly fat) » (2,8 M vues, 9,8 k enregistrements, 15/03). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit dans chaque langue à ses polices (serif très grasse, capitales grasses, serif espacée). Un point ajouté au milieu (04, la slide Calyra) : « Bloated after carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond vidé de l’illustration (FSR) avec la vraie carte calories et macros de l’appli, libellés traduits, colonne glucides entourée. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (09/12).",
+ "slides": [
+  {
+   "image": "images/source/7617415468000775445/1.jpg",
+   "effacer": {
+    "zones": [
+     [
+      150,
+      240,
+      780,
+      372
+     ]
+    ],
+    "seuil": 215,
+    "dilate": 7
+   },
+   "texte": {
+    "style": "couverture",
+    "haut": 268,
+    "bas": 600,
+    "titre": {
+     "en": "Signs of Bloating",
+     "sr": "Znaci nadutosti",
+     "hu": "A puffadás jelei",
+     "it": "Segnali di gonfiore",
+     "pt-BR": "Sinais de inchaço",
+     "ro": "Semne de balonare",
+     "el": "Σημάδια φουσκώματος"
+    },
+    "sous_titre": {
+     "en": "(not belly fat)",
+     "sr": "(nije salo na stomaku)",
+     "hu": "(nem hasi zsír)",
+     "it": "(non grasso addominale)",
+     "pt-BR": "(não é gordura)",
+     "ro": "(nu grăsime pe burtă)",
+     "el": "(όχι λίπος στην κοιλιά)"
+    }
+   },
+   "fond": "images/fond/7617415468000775445/1.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/2.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      110,
+      960,
+      610
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 145,
+    "bas": 712,
+    "numero": "01",
+    "titre": {
+     "en": "Stomach feels tight",
+     "sr": "Stomak je zategnut",
+     "hu": "Feszül a hasad",
+     "it": "Pancia tesa",
+     "pt-BR": "Barriga tensa",
+     "ro": "Burtă încordată",
+     "el": "Σφιγμένο στομάχι"
+    },
+    "phrase": {
+     "en": "Your belly feels full, stretched, or uncomfortable, even if you didn’t eat a large meal.",
+     "sr": "Stomak ti je pun, nategnut ili ti je neprijatno, iako obrok nije bio veliki.",
+     "hu": "A hasad telinek, feszesnek vagy kellemetlennek érzed, akkor is, ha nem ettél sokat.",
+     "it": "La pancia è piena, tirata o fastidiosa, anche se non hai fatto un pasto abbondante.",
+     "pt-BR": "Sua barriga parece cheia, esticada ou desconfortável, mesmo sem ter comido muito.",
+     "ro": "Burta pare plină, întinsă sau inconfortabilă, chiar dacă n-ai mâncat o masă mare.",
+     "el": "Η κοιλιά σου είναι γεμάτη, τεντωμένη ή σε ενοχλεί, ακόμα κι αν δεν έφαγες πολύ."
+    }
+   },
+   "fond": "images/fond/7617415468000775445/2.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/3.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      80,
+      960,
+      556
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 628,
+    "numero": "02",
+    "titre": {
+     "en": "Visible belly swelling",
+     "sr": "Vidljivo nadut stomak",
+     "hu": "Láthatóan puffadt has",
+     "it": "Pancia visibilmente gonfia",
+     "pt-BR": "Barriga visivelmente inchada",
+     "ro": "Burtă vizibil umflată",
+     "el": "Φανερά πρησμένη κοιλιά"
+    },
+    "phrase": {
+     "en": "Your stomach looks bigger than usual, especially after eating.",
+     "sr": "Stomak izgleda veći nego inače, naročito posle jela.",
+     "hu": "A hasad nagyobbnak tűnik a szokásosnál, főleg evés után.",
+     "it": "La pancia sembra più grande del solito, soprattutto dopo mangiato.",
+     "pt-BR": "Sua barriga parece maior que o normal, principalmente depois de comer.",
+     "ro": "Burta pare mai mare decât de obicei, mai ales după masă.",
+     "el": "Η κοιλιά σου φαίνεται μεγαλύτερη απ’ ό,τι συνήθως, ειδικά μετά το φαγητό."
+    }
+   },
+   "fond": "images/fond/7617415468000775445/3.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/4.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      80,
+      960,
+      496
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 568,
+    "numero": "03",
+    "titre": {
+     "en": "Excess gas",
+     "sr": "Višak gasova",
+     "hu": "Sok gáz",
+     "it": "Eccesso di gas",
+     "pt-BR": "Excesso de gases",
+     "ro": "Gaze în exces",
+     "el": "Πολλά αέρια"
+    },
+    "phrase": {
+     "en": "Frequent burping or passing gas is a common bloating sign.",
+     "sr": "Često podrigivanje ili puštanje gasova čest je znak nadutosti.",
+     "hu": "A gyakori böfögés vagy szellentés a puffadás gyakori jele.",
+     "it": "Eruttazioni frequenti o aria nella pancia sono un segnale comune di gonfiore.",
+     "pt-BR": "Arrotar ou soltar gases com frequência é um sinal comum de inchaço.",
+     "ro": "Râgâielile dese sau gazele frecvente sunt un semn comun de balonare.",
+     "el": "Το συχνό ρέψιμο ή τα αέρια είναι συνηθισμένο σημάδι φουσκώματος."
+    }
+   },
+   "fond": "images/fond/7617415468000775445/4.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      80,
+      960,
+      673
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5,
+    "tout": [
+     [
+      395,
+      726,
+      275,
+      624,
+      300
+     ]
+    ]
+   },
+   "texte": {
+    "style": "point",
+    "haut": 110,
+    "bas": 745,
+    "numero": "04",
+    "titre": {
+     "en": "Bloated after carb-heavy meals",
+     "sr": "Nadutost posle mnogo ugljenih hidrata",
+     "hu": "Puffadás szénhidrátdús étkezés után",
+     "it": "Gonfiore dopo pasti ricchi di carboidrati",
+     "pt-BR": "Inchaço depois de muito carboidrato",
+     "ro": "Balonare după mese bogate în carbohidrați",
+     "el": "Φούσκωμα μετά από πολλούς υδατάνθρακες"
+    },
+    "phrase": {
+     "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+     "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+     "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+     "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+     "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+     "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+     "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+    }
+   },
+   "calyra": {
+    "x": 160,
+    "y": 810,
+    "largeur": 760,
+    "carte": {
+     "en": {
+      "calories": "Calories",
+      "proteines": "Protein",
+      "lipides": "Fat",
+      "glucides": "Carbs"
+     },
+     "sr": {
+      "calories": "Kalorije",
+      "proteines": "Proteini",
+      "lipides": "Masti",
+      "glucides": "Ugljeni hidrati"
+     },
+     "hu": {
+      "calories": "Kalória",
+      "proteines": "Fehérje",
+      "lipides": "Zsír",
+      "glucides": "Szénhidrát"
+     },
+     "it": {
+      "calories": "Calorie",
+      "proteines": "Proteine",
+      "lipides": "Grassi",
+      "glucides": "Carboidrati"
+     },
+     "pt-BR": {
+      "calories": "Calorias",
+      "proteines": "Proteínas",
+      "lipides": "Gorduras",
+      "glucides": "Carboidratos"
+     },
+     "ro": {
+      "calories": "Calorii",
+      "proteines": "Proteine",
+      "lipides": "Grăsimi",
+      "glucides": "Carbohidrați"
+     },
+     "el": {
+      "calories": "Θερμίδες",
+      "proteines": "Πρωτεΐνες",
+      "lipides": "Λιπαρά",
+      "glucides": "Υδατάνθρακες"
+     }
+    }
+   },
+   "fond": "images/fond/7617415468000775445/5-vide.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/5.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      110,
+      960,
+      626
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 134,
+    "bas": 728,
+    "numero": "05",
+    "titre": {
+     "en": "Stomach pressure or pain",
+     "sr": "Pritisak ili bol u stomaku",
+     "hu": "Nyomás vagy fájdalom a hasban",
+     "it": "Pressione o dolore alla pancia",
+     "pt-BR": "Pressão ou dor na barriga",
+     "ro": "Presiune sau durere la stomac",
+     "el": "Πίεση ή πόνος στην κοιλιά"
+    },
+    "phrase": {
+     "en": "You may feel mild cramping or pressure in the abdomen.",
+     "sr": "Možeš osetiti blage grčeve ili pritisak u stomaku.",
+     "hu": "Enyhe görcsöt vagy nyomást érezhetsz a hasadban.",
+     "it": "Potresti sentire crampi leggeri o una pressione nell’addome.",
+     "pt-BR": "Você pode sentir cólicas leves ou pressão no abdômen.",
+     "ro": "Poți simți crampe ușoare sau presiune în abdomen.",
+     "el": "Μπορεί να νιώσεις ήπιες κράμπες ή πίεση στην κοιλιά."
+    }
+   },
+   "fond": "images/fond/7617415468000775445/5.jpg"
+  },
+  {
+   "image": "images/source/7617415468000775445/6.jpg",
+   "effacer": {
+    "zones": [
+     [
+      60,
+      70,
+      960,
+      743
+     ]
+    ],
+    "seuil": 150,
+    "dilate": 5
+   },
+   "texte": {
+    "style": "point",
+    "haut": 97,
+    "bas": 805,
+    "numero": "06",
+    "titre": {
+     "en": "Gurgling or rumbling stomach",
+     "sr": "Krčanje u stomaku",
+     "hu": "Korgó, kotyogó has",
+     "it": "Pancia che brontola o gorgoglia",
+     "pt-BR": "Barriga roncando ou borbulhando",
+     "ro": "Burta chiorăie sau ghiorțăie",
+     "el": "Γουργουρητά στην κοιλιά"
+    },
+    "phrase": {
+     "en": "Your stomach may make loud digestive noises due to gas moving in your gut.",
+     "sr": "Stomak može glasno da krči zbog gasova koji se kreću kroz creva.",
+     "hu": "A hasad hangosan koroghat a beledben mozgó gázok miatt.",
+     "it": "La pancia può fare rumori forti per l’aria che si muove nell’intestino.",
+     "pt-BR": "Sua barriga pode fazer barulhos altos por causa dos gases se movendo no intestino.",
+     "ro": "Burta poate face zgomote puternice din cauza gazelor care se mișcă prin intestin.",
+     "el": "Η κοιλιά σου μπορεί να κάνει δυνατούς θορύβους από τα αέρια που κινούνται στο έντερο."
+    }
+   },
+   "fond": "images/fond/7617415468000775445/6.jpg"
+  }
+ ]
+}

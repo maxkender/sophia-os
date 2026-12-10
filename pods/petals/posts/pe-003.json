@@ -1,0 +1,560 @@
+{
+  "id": "pe-003",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+    "vues": 148100,
+    "publie_le": "2026-10-19",
+    "accroche": "how I quietly healed my fear of letting people go (slowly, and mostly by realizing that clarity beats comfort)"
+  },
+  "titre": {
+    "en": "how I quietly healed my fear of letting people go",
+    "hu": "hogyan tanultam meg félelem nélkül elengedni",
+    "sr": "kako sam tiho izlečila strah od puštanja",
+    "it": "come ho guarito in silenzio la paura del distacco",
+    "pt-BR": "como curei em silêncio meu medo de deixar ir",
+    "ro": "cum mi-am vindecat în liniște frica de a renunța",
+    "el": "πώς θεράπευσα αθόρυβα τον φόβο να αφήνω"
+  },
+  "legendes": {
+    "en": "slowly, and mostly by realizing that clarity beats comfort #anxiety #tips #detachment #love #letgo",
+    "hu": "lassan, és főleg úgy, hogy rájöttem: a tisztánlátás többet ér a kényelemnél\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "polako, i uglavnom kad sam shvatila da je jasnoća bolja od udobnosti\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "piano, e soprattutto capendo che la chiarezza vale più della comodità\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "devagar, e principalmente entendendo que clareza vale mais que conforto\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "încet, și mai ales înțelegând că claritatea bate confortul\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "σιγά σιγά, κυρίως καταλαβαίνοντας ότι η σαφήνεια νικά την άνεση\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "som original",
+    "url": "https://www.tiktok.com/music/som-original-7679226445285165845"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7698424433131687182/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 1
+    },
+    "images/source/7698424433131687182/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 2
+    },
+    "images/source/7698424433131687182/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 3
+    },
+    "images/source/7698424433131687182/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 4
+    },
+    "images/source/7698424433131687182/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 5
+    },
+    "images/source/7698424433131687182/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7698424433131687182",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/fragonard-lettre.jpg": {
+      "musee": "The Met",
+      "id": "436322",
+      "titre": "The Love Letter",
+      "artiste": "Jean Honoré Fragonard",
+      "date": "early 1770s",
+      "url": "https://www.metmuseum.org/art/collection/search/436322"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          25,
+          222,
+          800,
+          250
+        ],
+        [
+          25,
+          465,
+          620,
+          245
+        ]
+      ],
+      "obstacles": [
+        [
+          660,
+          600,
+          324,
+          198
+        ],
+        [
+          36,
+          744,
+          582,
+          582
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 42,
+          "base": 300.9,
+          "taille": 90.7,
+          "pas": 117,
+          "largeur": 960,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7
+        },
+        {
+          "id": "s",
+          "x": 38,
+          "taille": 46.4,
+          "pas": 59,
+          "largeur": 600,
+          "approche": -0.05,
+          "min": 0.72,
+          "base": 624.2,
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7698424433131687182/1.jpg",
+      "en": {
+        "t": "how I quietly healed\nmy fear of letting\npeople go",
+        "s": "(slowly, and mostly by realizing\nthat clarity beats comfort)"
+      },
+      "hu": {
+        "t": "hogyan tanultam meg\nfélelem nélkül\nelengedni",
+        "s": "(lassan, és főleg úgy, hogy rájöttem:\na tisztánlátás többet ér a kényelemnél)"
+      },
+      "sr": {
+        "t": "kako sam tiho\nizlečila strah od\npuštanja",
+        "s": "(polako, i uglavnom kad sam shvatila\nda je jasnoća bolja od udobnosti)"
+      },
+      "it": {
+        "t": "come ho guarito\nin silenzio la paura\ndel distacco",
+        "s": "(piano, e soprattutto capendo che la\nchiarezza vale più della comodità)"
+      },
+      "pt-BR": {
+        "t": "como curei em\nsilêncio meu medo\nde deixar ir",
+        "s": "(devagar, e mais ainda entendendo\nque clareza vence o conforto)"
+      },
+      "ro": {
+        "t": "cum mi-am vindecat\nîn liniște frica\nde a renunța",
+        "s": "(încet, și mai ales înțelegând că\nclaritatea bate confortul)"
+      },
+      "el": {
+        "t": "πώς θεράπευσα\nαθόρυβα τον φόβο\nνα αφήνω",
+        "s": "(σιγά σιγά, κυρίως καταλαβαίνοντας\nότι η σαφήνεια νικά την άνεση)"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          645,
+          730,
+          400
+        ]
+      ],
+      "obstacles": [
+        [
+          366,
+          216,
+          342,
+          348
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 694.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 665,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 843.3
+        }
+      ],
+      "image": "images/source/7698424433131687182/2.jpg",
+      "en": {
+        "t": "taking mixed signals as a gentle\nno",
+        "c": "i used to analyze gaps in conversations to find hope. now i accept hesitation as answer enough. if someone wants you in their life with ease, you will never have to solve a puzzle to know it."
+      },
+      "hu": {
+        "t": "a vegyes jeleket szelíd\nnemként kezelem",
+        "c": "régen elemeztem a beszélgetések szüneteit, hogy reményt találjak bennük. most a habozást elég válasznak tekintem. ha valaki könnyedén akar az életében tudni, soha nem kell rejtvényt fejtened, hogy rájöjj."
+      },
+      "sr": {
+        "t": "mešovite signale primam\nkao nežno ne",
+        "c": "nekad sam analizirala pauze u razgovorima da bih našla nadu. sada prihvatam oklevanje kao dovoljan odgovor. ako te neko lako želi u svom životu, nikad nećeš morati da rešavaš zagonetku da bi to znala."
+      },
+      "it": {
+        "t": "prendere i segnali contrastanti\ncome un no gentile",
+        "c": "analizzavo i silenzi nelle conversazioni per trovarci speranza. ora accetto l'esitazione come risposta sufficiente. se qualcuno ti vuole nella sua vita con naturalezza, non dovrai mai risolvere un enigma per saperlo."
+      },
+      "pt-BR": {
+        "t": "entender sinais confusos\ncomo um não gentil",
+        "c": "eu analisava as pausas nas conversas para encontrar esperança. agora aceito a hesitação como resposta suficiente. se alguém te quer na vida dele com leveza, você nunca vai precisar resolver um quebra-cabeça para saber."
+      },
+      "ro": {
+        "t": "să iau semnalele amestecate\nca pe un nu blând",
+        "c": "obișnuiam să analizez pauzele din conversații ca să găsesc speranță. acum accept ezitarea ca pe un răspuns suficient. dacă cineva te vrea în viața lui cu ușurință, nu va trebui niciodată să rezolvi un puzzle ca să afli."
+      },
+      "el": {
+        "t": "να δέχομαι τα μπερδεμένα σήματα\nως ένα ευγενικό όχι",
+        "c": "ανέλυα τα κενά στις συζητήσεις για να βρω ελπίδα. τώρα δέχομαι τον δισταγμό ως αρκετή απάντηση. αν κάποιος σε θέλει στη ζωή του με ευκολία, δεν θα χρειαστεί ποτέ να λύσεις γρίφο για να το καταλάβεις."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          585,
+          632,
+          400
+        ]
+      ],
+      "obstacles": [
+        [
+          102,
+          294,
+          468,
+          246
+        ],
+        [
+          690,
+          906,
+          300,
+          378
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 634.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 640,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 615,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 784.3
+        }
+      ],
+      "image": "images/source/7698424433131687182/3.jpg",
+      "en": {
+        "t": "dropping the urge to force\nunderstanding",
+        "c": "i spent years writing out my feelings just to prevent misinterpretation. now i let people carry whatever version of me makes them comfortable. protecting my energy matters more than convincing anyone."
+      },
+      "hu": {
+        "t": "elengedem a kényszert,\nhogy megértsenek",
+        "c": "évekig írtam le az érzéseimet, csak hogy ne értsenek félre. most hagyom, hogy az emberek azt a változatomat vigyék magukkal, amelyik nekik kényelmes. az energiám védelme fontosabb, mint bárkit meggyőzni."
+      },
+      "sr": {
+        "t": "puštam poriv da nateram\nna razumevanje",
+        "c": "godinama sam ispisivala svoja osećanja samo da me ne bi pogrešno shvatili. sada puštam ljude da nose onu verziju mene koja im prija. čuvanje moje energije važnije je od ubeđivanja bilo koga."
+      },
+      "it": {
+        "t": "lasciare il bisogno di forzare\nla comprensione",
+        "c": "ho passato anni a mettere per iscritto i miei sentimenti solo per evitare fraintendimenti. ora lascio che le persone tengano la versione di me che le fa stare comode. proteggere la mia energia conta più che convincere chiunque."
+      },
+      "pt-BR": {
+        "t": "largar a vontade de forçar\no entendimento",
+        "c": "passei anos escrevendo meus sentimentos só para evitar mal-entendidos. agora deixo as pessoas ficarem com a versão de mim que for mais confortável para elas. proteger minha energia importa mais do que convencer alguém."
+      },
+      "ro": {
+        "t": "renunț la nevoia de a forța\nînțelegerea",
+        "c": "am petrecut ani scriindu-mi sentimentele doar ca să evit să fiu înțeleasă greșit. acum îi las pe oameni să păstreze versiunea mea care le e comodă. să-mi protejez energia contează mai mult decât să conving pe cineva."
+      },
+      "el": {
+        "t": "αφήνω την ανάγκη να επιβάλλω\nτην κατανόηση",
+        "c": "πέρασα χρόνια γράφοντας τα συναισθήματά μου μόνο για να μη με παρεξηγήσουν. τώρα αφήνω τους άλλους να κρατούν όποια εκδοχή μου τους βολεύει. το να προστατεύω την ενέργειά μου μετράει περισσότερο από το να πείσω οποιονδήποτε."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          250,
+          690,
+          365
+        ]
+      ],
+      "obstacles": [
+        [
+          168,
+          660,
+          624,
+          642
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 303.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.7,
+          "largeur": 655,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 453.3
+        }
+      ],
+      "image": "images/source/7698424433131687182/4.jpg",
+      "en": {
+        "t": "letting distance create its own\nanswer",
+        "c": "when connections quietly fade, i no longer rush to rebuild the bridge alone. an open door works both ways. if they choose the silence, i respect the quiet instead of fighting it."
+      },
+      "hu": {
+        "t": "hagyom, hogy a távolság\nmegadja a választ",
+        "c": "amikor a kapcsolatok csendben elhalványulnak, már nem rohanok egyedül újjáépíteni a hidat. a nyitott ajtó mindkét irányba működik. ha a csendet választják, tiszteletben tartom, és nem harcolok ellene."
+      },
+      "sr": {
+        "t": "puštam da daljina\nsama da odgovor",
+        "c": "kad veze tiho izblede, više ne žurim da sama obnovim most. otvorena vrata rade u oba smera. ako izaberu tišinu, poštujem je umesto da se borim protiv nje."
+      },
+      "it": {
+        "t": "lasciare che la distanza dia\nla sua risposta",
+        "c": "quando i legami si spengono piano, non corro più a ricostruire il ponte da sola. una porta aperta funziona in entrambi i sensi. se scelgono il silenzio, lo rispetto invece di combatterlo."
+      },
+      "pt-BR": {
+        "t": "deixar a distância dar\na própria resposta",
+        "c": "quando as conexões se apagam em silêncio, não corro mais para reconstruir a ponte sozinha. uma porta aberta funciona nos dois sentidos. se escolhem o silêncio, eu respeito em vez de lutar contra ele."
+      },
+      "ro": {
+        "t": "las distanța să-și dea\nsingură răspunsul",
+        "c": "când legăturile se sting în liniște, nu mă mai grăbesc să reconstruiesc singură podul. o ușă deschisă funcționează în ambele sensuri. dacă aleg tăcerea, o respect în loc să mă lupt cu ea."
+      },
+      "el": {
+        "t": "αφήνω την απόσταση να δώσει\nτη δική της απάντηση",
+        "c": "όταν οι σχέσεις σβήνουν αθόρυβα, δεν τρέχω πια να ξαναχτίσω μόνη τη γέφυρα. μια ανοιχτή πόρτα λειτουργεί και προς τις δύο πλευρές. αν διαλέξουν τη σιωπή, τη σέβομαι αντί να την πολεμάω."
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/fragonard-lettre.jpg",
+        "a": [
+          160,
+          700,
+          400,
+          520
+        ],
+        "cadrage": [
+          0.5,
+          0.4
+        ]
+      },
+      "efface": [
+        [
+          25,
+          150,
+          660,
+          132
+        ],
+        [
+          25,
+          316,
+          718,
+          228
+        ],
+        [
+          55,
+          585,
+          565,
+          805
+        ]
+      ],
+      "obstacles": [
+        [
+          700,
+          125,
+          160,
+          180
+        ],
+        [
+          790,
+          305,
+          160,
+          180
+        ],
+        [
+          160,
+          700,
+          400,
+          520
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 199.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 630,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 720,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 348.3
+        }
+      ],
+      "image": "images/source/7698424433131687182/5.jpg",
+      "en": {
+        "t": "trading the panic for\na painting",
+        "c": "whenever the urge to send an emotional paragraph takes over, i open the Artura app first and learn one painting instead. by the time i know its story, the panic has usually faded before i hit send. slowly, i'm becoming an expert in something that is only mine."
+      },
+      "hu": {
+        "t": "a pánik helyett\negy festmény",
+        "c": "valahányszor elönt a késztetés, hogy elküldjek egy érzelmes bekezdést, először megnyitom az Artura appot, és inkább megtanulok egy festményt. mire megismerem a történetét, a pánik általában elmúlik, mielőtt elküldeném. lassan szakértője leszek valaminek, ami csak az enyém."
+      },
+      "sr": {
+        "t": "umesto panike,\njedna slika",
+        "c": "kad god me obuzme poriv da pošaljem emotivan pasus, prvo otvorim aplikaciju Artura i umesto toga naučim jednu sliku. dok saznam njenu priču, panika obično prođe pre nego što pritisnem pošalji. polako postajem stručnjakinja za nešto što je samo moje."
+      },
+      "it": {
+        "t": "scambiare il panico\ncon un dipinto",
+        "c": "ogni volta che mi prende la voglia di mandare un paragrafo carico di emozioni, apro prima l'app Artura e imparo un dipinto. quando ne conosco la storia, il panico di solito è passato prima che io prema invia. piano piano sto diventando esperta di qualcosa che è solo mio."
+      },
+      "pt-BR": {
+        "t": "trocando o pânico\npor uma pintura",
+        "c": "sempre que bate a vontade de mandar um textão emocional, abro primeiro o app Artura e aprendo uma pintura no lugar. quando descubro a história dela, o pânico quase sempre já passou antes de eu apertar enviar. aos poucos, estou virando especialista em algo que é só meu."
+      },
+      "ro": {
+        "t": "schimb panica\npe un tablou",
+        "c": "ori de câte ori mă ia valul să trimit un paragraf plin de emoții, deschid mai întâi aplicația Artura și învăț în schimb un tablou. până îi aflu povestea, panica trece de obicei înainte să apăs pe trimite. încet, devin expertă în ceva ce e doar al meu."
+      },
+      "el": {
+        "t": "αλλάζω τον πανικό\nμε έναν πίνακα",
+        "c": "κάθε φορά που με πιάνει η ανάγκη να στείλω μια συναισθηματική παράγραφο, ανοίγω πρώτα την εφαρμογή Artura και μαθαίνω έναν πίνακα. μέχρι να μάθω την ιστορία του, ο πανικός συνήθως έχει περάσει πριν πατήσω αποστολή. σιγά σιγά γίνομαι ειδική σε κάτι που είναι μόνο δικό μου."
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          290,
+          770,
+          290
+        ]
+      ],
+      "obstacles": [
+        [
+          366,
+          720,
+          348,
+          468
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 337.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.7,
+          "largeur": 660,
+          "approche": -0.058,
+          "min": 0.8,
+          "base": 421.3
+        }
+      ],
+      "image": "images/source/7698424433131687182/6.jpg",
+      "en": {
+        "t": "staying grounded in what is mine",
+        "c": "no bargaining for attention. no auditioning for love. i focus on my own mornings and peace, trusting that genuine connections hold together without me holding my breath."
+      },
+      "hu": {
+        "t": "a talajon maradok abban, ami az enyém",
+        "c": "nem alkudozom a figyelemért. nem pályázom a szeretetre. a saját reggeleimre és a békémre figyelek, és bízom benne, hogy az igazi kapcsolatok akkor is megmaradnak, ha nem tartom vissza a lélegzetem."
+      },
+      "sr": {
+        "t": "ostajem prizemljena u onome što je moje",
+        "c": "nema cenkanja za pažnju. nema audicije za ljubav. fokusiram se na svoja jutra i svoj mir, verujući da se prave veze drže i bez toga da zadržavam dah."
+      },
+      "it": {
+        "t": "restare radicata in ciò che è mio",
+        "c": "niente contrattazioni per un po' di attenzione. niente provini per l'amore. mi concentro sulle mie mattine e sulla mia pace, fidandomi che i legami veri restino in piedi senza che io trattenga il respiro."
+      },
+      "pt-BR": {
+        "t": "ficar firme no que é meu",
+        "c": "sem barganhar atenção. sem fazer teste para ser amada. foco nas minhas manhãs e na minha paz, confiando que as conexões verdadeiras se sustentam sem eu prender a respiração."
+      },
+      "ro": {
+        "t": "să rămân ancorată în ce e al meu",
+        "c": "fără să negociez atenția. fără audiții pentru iubire. mă concentrez pe diminețile și liniștea mea, având încredere că legăturile reale rezistă fără să-mi țin respirația."
+      },
+      "el": {
+        "t": "μένω γειωμένη σε ό,τι είναι δικό μου",
+        "c": "χωρίς παζάρια για προσοχή. χωρίς οντισιόν για αγάπη. εστιάζω στα δικά μου πρωινά και στη γαλήνη μου, με εμπιστοσύνη ότι οι αληθινές σχέσεις κρατιούνται χωρίς να κρατάω την ανάσα μου."
+      }
+    }
+  ]
+}

@@ -61,3 +61,41 @@ La boîte en liste 12 ; aucun ne peut partir sans doublon ni défaut. À écarte
 | 7472149457698589974 (épaules) | 13,2 k | ses textes touchent les dessins (4 slides sur 5) |
 | 7464662355792678166 (taille fine) | 18 k | ses textes mordent le tapis et le dessin, le filigrane d'un autre compte |
 | 7458006196591627542 (push pull legs) | 14,9 k | une infographie en anglais aux polices que l'atelier n'a pas |
+
+## 09/12 (agent temporaire) : 3 remakes déposés
+
+Le matin, les slides ne se téléchargeaient pas (le CDN de TikTok est fermé au
+réseau). Corrigé par la PR #2881 : la veille lit les slides sur Apify. Le
+guichet compte encore 15 posts prouvés à refaire (`remakes_a_faire`), et
+`npm run boite` dépasse son délai (`bleo_boite_posts : statement timeout`).
+Les 3 posts du jour sont donc des remakes avec leur lien source, et seulement
+ses dessins dont le texte ne touche pas l'illustration :
+
+| Remake | Son post | Gardé | Laissé |
+| --- | --- | --- | --- |
+| pa-021 « Séance fessiers à la barre » | 7490513643092708630 (102 k) | couverture, hip thrust, RDL | fentes bulgares, kick back |
+| pa-022 « 2 exos pour finir ta séance pecs » | 7472154447410515222 (20 k) | couverture, dips, écarté poulie | 2 développés à la Smith |
+| pa-023 « Séance épaules et trapèzes aux haltères » | 7456848427104652566 (43 k) | couverture, shrugs + SON oiseau (épaules du 16/02) | 3 exos trapèzes |
+
+À retenir : sur ces couvertures, le `masque` de « Alors essaye… » doit passer
+AVANT les `flou` des disques (sinon le flou étale le « A » et il en reste une
+tache grise). Restent faisables : la séance épaules 7472149457698589974 n'a
+plus que son « oiseau » propre (déjà pris) ; 7462854021171285250 (débat de
+salles, des marques partout) et 7499249346341276950 (infographie aux polices
+absentes) ne se refont pas proprement.
+
+## 10/12 (agent temporaire) : 3 remakes de ses posts déjà passés en full test
+
+Consigne d'Adrien (09/12) : tout refaire, sans écarter. Ses 3 premiers posts
+prouvés de la boîte avaient été livrés en full test sans leur lien (pa-004,
+pa-005, pa-009). Ils sont refaits en remakes, avec SON accroche et sa musique,
+les mêmes slides et des pages Calyra neuves, à une autre place :
+pa-024 « Meilleurs exos épaules » (143,5 k, Calyra en 4e), pa-025 « Meilleurs
+exos biceps » (118,7 k, 3e), pa-026 « Tu veux des gros pecs sans matériel ? »
+(82,1 k, 5e).
+
+À retenir : dans une slide, les zones `masque`, `efface` et `flou` doivent
+passer AVANT `titre` et `couverture`. Sinon le masque qui gommait l'accent de
+son « É » gomme aussi le nôtre. pa-004 est parti avec « Ɛlévations frontales »
+et « Ɛlévations latérales » (accent mangé). Restent dans la boîte : 51,9 k
+fessiers-abdos (pa-010), 46,2 k abdos (pa-006), puis les posts de 10 k et moins.

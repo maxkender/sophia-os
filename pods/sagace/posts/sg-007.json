@@ -25,7 +25,9 @@
   "hr": "10 vještina 10/10 koje vrijede više od diplome",
   "sv": "10 färdigheter 10/10 som är värda mer än en examen",
   "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu",
-  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto"
+  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto",
+  "bg": "10 умения 10/10, които струват повече от диплома",
+  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom"
  },
  "legendes": {
   "fr": "10 compétences 10/10 qui valent plus qu'un diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +48,9 @@
   "hr": "10 vještina 10/10 koje vrijede više od diplome #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 som är värda mer än en examen #lärdigpåtiktok #självutveckling #färdigheter",
   "lv": "10 prasmes 10/10, kas ir vērtīgākas par diplomu #mācītiestiktokā #pašattīstība #prasmes",
-  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10 taitoa 10/10, arvokkaampia kuin tutkinto #opitiktokissa #itsensäkehittäminen #taidot",
+  "bg": "10 умения 10/10, които струват повече от диплома #учисвтикток #саморазвитие #умения",
+  "et": "10 oskust 10/10, mis on väärt rohkem kui diplom #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
@@ -469,6 +473,50 @@
      },
      {
       "t": "TUTKINTO",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 122
+     },
+     {
+      "t": "КОИТО СТРУВАТ",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ПОВЕЧЕ ОТ",
+      "cap": 150
+     },
+     {
+      "t": "ДИПЛОМА",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 122
+     },
+     {
+      "t": "MIS ON VÄÄRT",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ROHKEM KUI",
+      "cap": 150
+     },
+     {
+      "t": "DIPLOM",
       "cap": 198,
       "couleur": "brun"
      }
@@ -913,6 +961,52 @@
     "sous": [
      "1-2 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА РАЗБЕРЕШ",
+       "couleur": "#0b1a80"
+      }
+     ],
+     "СЛОЖНАТА ЛИХВА"
+    ],
+    "video": {
+     "id": "uviFLJD_wXg",
+     "titre": "Ключът към Успеха в Дългосрочното Инвестиране - Сложната Лихва",
+     "chaine": "Investclub",
+     "vues": "24 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/OwCVSAN8UO_a8ceLmKXLuXGhF-Y_GKLbe3IhCWyUcaF_myTRVl8XmXXH9SuBJ1eSiXK7eaYm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "MÕISTA",
+       "couleur": "#0b1a80"
+      }
+     ],
+     "LIITINTRESSI"
+    ],
+    "video": {
+     "id": "_CioXi8JoUw",
+     "titre": "Ilona Tint - Liitintress, selle arvutamine ja seos pensioniga",
+     "chaine": "Sotsiaalministeerium",
+     "vues": "812 vaatamist",
+     "date": "1 aasta eest",
+     "duree": "27:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kSx_OniEU7pCctbqUojX6IwK_2iT9JW-S-xfSAm8_68g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tundi õppimist"
+    ]
    }
   },
   {
@@ -1353,6 +1447,52 @@
     "sous": [
      "3-4 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ОБРАТНА",
+     [
+      {
+       "t": "ПСИХОЛОГИЯ",
+       "couleur": "#ae8066"
+      }
+     ]
+    ],
+    "video": {
+     "id": "oqW5939Yiv0",
+     "titre": "16 ТАЙНИ на психологията, за да става на твоето 💅🏻",
+     "chaine": "Melie",
+     "vues": "18 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "15:57",
+     "avatar": "https://yt3.ggpht.com/_GAoLVv3SHH-uIohUlktdl-uAdXTKs0QRTFYD_bsAa5Elr-lJPfymVFcOjnDy8nx4GiyE8Wk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "VEENMISE",
+     [
+      {
+       "t": "KUNST",
+       "couleur": "#ae8066"
+      }
+     ]
+    ],
+    "video": {
+     "id": "cR8TilZCpvo",
+     "titre": "#veenmine #mõjutamine 6. Kuidas Mõjustada Inimesi Kasutades Meeldivuse ja Sarnasuse Printsiipi?",
+     "chaine": "Maiko Johanson / Kasvame Koos",
+     "vues": "256 vaatamist",
+     "date": "6 aasta eest",
+     "duree": "12:40",
+     "avatar": "https://yt3.ggpht.com/gXsk33bcYqzml5GQQLlpapOzejAZxc348FVMFkMbHC9sO2zb0YoV1miyb255V1tTizOq8CVoLw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tundi õppimist"
+    ]
    }
   },
   {
@@ -1755,6 +1895,48 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА УЧИШ",
+     [
+      {
+       "t": "ВСЕКИ ДЕН",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPPIDA",
+     [
+      {
+       "t": "IGA PÄEV",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lühikesed tunnid, mille",
+      "kirjutavad päris õpetajad."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2195,6 +2377,52 @@
     },
     "sous": [
      "4-5 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА ГРАБВАШ",
+       "couleur": "#dcb83c"
+      }
+     ],
+     "ВНИМАНИЕТО"
+    ],
+    "video": {
+     "id": "EVeaQmkxuVE",
+     "titre": "Една от най-силните техники за задържане на внимание и впечатляващи презентации",
+     "chaine": "Hristiyan Stoilkov",
+     "vues": "571 показвания",
+     "date": "преди 6 години",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lgkQGjsq94yCnpoyFOD9bitYB5y0hxKQZM4jDJ7OyoLsU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4-5 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "KÖITA",
+       "couleur": "#dcb83c"
+      }
+     ],
+     "TÄHELEPANU"
+    ],
+    "video": {
+     "id": "GGu7RhAjStY",
+     "titre": "Kuidas hoida vaataja tähelepanu video lõpuni?",
+     "chaine": "Turundus AI",
+     "vues": "257 vaatamist",
+     "date": "3 aasta eest",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/vl5qVCRM6EhZPtgLbpdtVbIODS28jvCYraSV_dNbBflJcq0MeKmwFkV7gwWlPm6HF3Hx902Wsw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "4-5 tundi õppimist"
     ]
    }
   },
@@ -2639,6 +2867,52 @@
     "sous": [
      "2-3 tuntia opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПРОДАДЕШ",
+     [
+      {
+       "t": "ВСИЧКО",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-piZ0lCJOu8",
+     "titre": "КАК МОЖЕШ ДА ПРОДАДЕШ ВСИЧКО? | THE VOICE OF LEADERS",
+     "chaine": "ГЛАСЪТ НА ЛИДЕРИТЕ",
+     "vues": "32 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "1:34:39",
+     "avatar": "https://yt3.ggpht.com/Jb-JdVbyqMwueLTEXjkBZ5Avx3tHNro6-N9CIJf3_PQ8dbZdTn5rLG1kOHZ00x8wFbO8Ksq2=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "MÜÜA",
+     [
+      {
+       "t": "MIDA IGANES",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "CDNyeUDKOB4",
+     "titre": "Müügikunst = tehnikad, uskumused ja sihid",
+     "chaine": "Alar Ojastu",
+     "vues": "1,4 tuh vaatamist",
+     "date": "3 aasta eest",
+     "duree": "44:30",
+     "avatar": "https://yt3.ggpht.com/yPhLSHfa5zKEh3QKqqRyTbE_H2OYt158KPVlfCu4Yh9kqnwL3iPuNCu3RvZwMMdXRsCbPfuO8rM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
+    ]
    }
   },
   {
@@ -3078,6 +3352,52 @@
     },
     "sous": [
      "2-3 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ДА ИЗПОЛЗВАШ AI",
+       "couleur": "#3a929a"
+      }
+     ],
+     "ПРАВИЛНО"
+    ],
+    "video": {
+     "id": "X9CXNGJKm4w",
+     "titre": "90 процента НЕ ЗНАЯТ тези СКРИТИ функции в ChatGPT",
+     "chaine": "Elena Velikova",
+     "vues": "28 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "25:32",
+     "avatar": "https://yt3.ggpht.com/IqlbjgAr149_hzyVPhokGsIHZIVfzIVwWQmCBoUbrNQGImT8ckv9RUDxWcQLvRHsf7hZqQo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "KASUTADA AI-D",
+       "couleur": "#3a929a"
+      }
+     ],
+     "ÕIGESTI"
+    ],
+    "video": {
+     "id": "XmVlFuezJYE",
+     "titre": "Kuidas luua ChatGPT assistendile instruktsioone (2 võimast tööriista)",
+     "chaine": "AI Partner",
+     "vues": "9 tuh vaatamist",
+     "date": "1 aasta eest",
+     "duree": "2:37",
+     "avatar": "https://yt3.ggpht.com/beStcDGia0zSfcPZBfvmG5iuY1tIYMdWtvErCuQbGKUu3lggg0NvGDNod6GS3aFF9SGl_lL4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
     ]
    }
   }

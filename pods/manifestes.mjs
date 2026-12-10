@@ -22,10 +22,10 @@
 //      les a trouvés). Les posts déjà dans le manifeste ne changent pas. Un podz
 //      sans manifeste (alpha_male, rh…) n'a que la base.
 //
-// Le genre : un podz ne refait que des diaporamas, sauf si son manifeste dit
-// `posts_prouves.videos: true` (décidé au relevé complet : au moins 2 vidéos et
-// 10 % des posts qu'il a déjà, ou de ceux qu'il a refaits ; coolgirl, inkform
-// et recetas le 6/12). Les autres posts sont gardés en base, non retenus.
+// Le genre : un podz ne refait que des diaporamas (Adrien, 09/12). Les vidéos sont
+// gardées en base, jamais retenues : la base l'impose (1032, déclencheur), et les
+// trois manifestes qui disaient `posts_prouves.videos: true` (coolgirl, inkform,
+// recetas) disent false depuis.
 //
 // Depuis la racine du dépôt :
 //   NODE_USE_ENV_PROXY=1 node pods/manifestes.mjs --compter            nombre de posts de chaque compte modèle

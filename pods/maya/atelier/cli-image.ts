@@ -2,6 +2,7 @@
 //   npm run image -- <nom> "<l'exercice, en anglais>" --rendu  [--post my-003] [--n 2]
 //   npm run image -- <nom> "<l'exercice, en anglais>" --illus  [--post my-003] [--n 2]
 //   npm run image -- <nom> "<la scène, en anglais>" --couverture [--post my-003] [--n 2]
+//   npm run image -- <nom> "<la scène, en anglais>" --photo [--post my-003] [--n 2]   (une photo de téléphone sans visage ni marque, 9:16 : les tuiles des collages)
 //
 // Une image neuve avec Seedream v4 sur fal (0,03 $ l'image), dans le style des
 // images du podz. La clé vient de l'environnement (FAL_API) et ne s'affiche
@@ -26,9 +27,9 @@ import { retirerMetadonnees } from "./metadonnees.ts";
 
 const args = process.argv.slice(2);
 const [nom, sujet] = args;
-const style = args.includes("--rendu") ? "rendu" : args.includes("--illus") ? "illus" : args.includes("--couverture") ? "couverture" : null;
+const style = args.includes("--rendu") ? "rendu" : args.includes("--illus") ? "illus" : args.includes("--couverture") ? "couverture" : args.includes("--photo") ? "photo" : null;
 if (!nom || !sujet || !style || !/^[a-z0-9-]{2,50}$/.test(nom)) {
-  throw new Error('usage : image <nom-en-minuscules> "<en anglais>" --rendu | --illus | --couverture [--post my-003] [--n 2]');
+  throw new Error('usage : image <nom-en-minuscules> "<en anglais>" --rendu | --illus | --couverture | --photo [--post my-003] [--n 2]');
 }
 const opt = (n: string) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
 const n = Math.min(Math.max(Number(opt("--n") ?? 1) || 1, 1), 4);
@@ -39,12 +40,14 @@ const PROMPTS = {
     `Clean 3D anatomical fitness illustration on a pure white background: a female figure with smooth light grey skin and visible muscle definition ${s}. The worked muscles are highlighted in red, everything else neutral grey. Exercise-guide style render, soft studio lighting, no text, no logo, no watermark, centered with margin.`,
   illus: (s: string) =>
     `Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, ${s}. Pastel pink and plum palette, plain white background, no text, no logo.`,
+  photo: (s: string) =>
+    `Realistic candid phone photo, vertical, ${s}. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.`,
   couverture: (s: string) =>
     `Realistic phone photo, mirror selfie ${s}: a young woman holds a plain phone in front of her face so her face is completely hidden, wearing plain solid sportswear, toned midriff. All clothing and equipment plain and unbranded, no lettering, no logos, no text anywhere.`,
 };
 const prompt = PROMPTS[style](sujet);
-const taille = style === "couverture" ? { width: 1152, height: 2048 } : { width: 1200, height: 900 };
-const dossier = style === "couverture" ? "photos" : "exercices";
+const taille = style === "couverture" || style === "photo" ? { width: 1152, height: 2048 } : { width: 1200, height: 900 };
+const dossier = style === "couverture" || style === "photo" ? "photos" : "exercices";
 
 const cle = process.env.FAL_API;
 if (!cle) throw new Error("FAL_API manquant dans l'environnement");

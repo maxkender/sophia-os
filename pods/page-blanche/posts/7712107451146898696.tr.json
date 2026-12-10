@@ -1,0 +1,616 @@
+{
+ "post_id": "7712107451146898696",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 710,
+      "l": 1080,
+      "h": 640,
+      "source": "sources/os_019f847d.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1043
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 19,
+      "y": 555,
+      "l": 1040,
+      "taille": 60,
+      "texte": "2027'de bir şeye başlamaktan korkuyorsan bunu yap",
+      "interligne": 1.08
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 1: korktuğun şeyi bir soru olarak yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "ya kendi işimi kurarsam?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 2: altına gerçekten olabilecek en kötü 3 şeyi yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 440,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "ya kendi işimi kurarsam?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "en kötü senaryo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "hiç para kazandırmaz",
+        "",
+        ""
+       ],
+       [
+        "birikimimi kaybederim",
+        "",
+        ""
+       ],
+       [
+        "insanlar başarısız oldu der",
+        "",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 3: her birinin yanına onu nasıl önleyeceğini yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "ya kendi işimi kurarsam?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "en kötü senaryo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "önle",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "hiç para kazandırmaz",
+        "önce yan iş olarak dene",
+        ""
+       ],
+       [
+        "birikimimi kaybederim",
+        "bir sınır koy: 20.000 TL",
+        ""
+       ],
+       [
+        "insanlar başarısız oldu der",
+        "işe yarayana kadar kimseye söyleme",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 4: sonra yine de olursa nasıl düzelteceğini yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "ya kendi işimi kurarsam?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "en kötü senaryo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "önle",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "düzelt",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "hiç para kazandırmaz",
+        "önce yan iş olarak dene",
+        "bir işe geri dön"
+       ],
+       [
+        "birikimimi kaybederim",
+        "bir sınır koy: 20.000 TL",
+        "6 ayda yeniden biriktir"
+       ],
+       [
+        "insanlar başarısız oldu der",
+        "işe yarayana kadar kimseye söyleme",
+        "bir yıl sonra kimse hatırlamaz"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 5: işe yararsa, yarısı bile olsa, ne kazanacağını yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       147
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "işe yararsa",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "kendi gelirim",
+         "align": "centre"
+        },
+        {
+         "texte": "yeni bir beceri",
+         "align": "centre"
+        },
+        {
+         "texte": "yapabildiğimin kanıtı",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "adım 6: hiçbir şey yapmamanın sana neye mal olacağını yaz"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 430,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       102,
+       120,
+       120,
+       120
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "hiçbir şey yapmazsam",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 ay",
+         "couleur": "#d63b38"
+        },
+        "aynı iş, aynı şikâyetler"
+       ],
+       [
+        {
+         "texte": "1 yıl",
+         "couleur": "#d63b38"
+        },
+        "fikrimi başkası yapar"
+       ],
+       [
+        {
+         "texte": "3 yıl",
+         "couleur": "#d63b38"
+        },
+        "hâlâ «plan yapıyorum»"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 250,
+      "l": 860,
+      "taille": 38,
+      "texte": "işte bu kadar: korkun, her kötü senaryo için bir plan ve beklemenin gerçek bedeli"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 360,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       86,
+       50,
+       108,
+       108,
+       108
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "ya kendi işimi kurarsam?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "en kötü senaryo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "önle",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "düzelt",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "hiç para kazandırmaz",
+        "önce yan iş olarak dene",
+        "bir işe geri dön"
+       ],
+       [
+        "birikimimi kaybederim",
+        "bir sınır koy: 20.000 TL",
+        "6 ayda yeniden biriktir"
+       ],
+       [
+        "insanlar başarısız oldu der",
+        "işe yarayana kadar kimseye söyleme",
+        "bir yıl sonra kimse hatırlamaz"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 858,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       100
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "işe yararsa",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "kendi gelirim",
+         "align": "centre"
+        },
+        {
+         "texte": "yeni bir beceri",
+         "align": "centre"
+        },
+        {
+         "texte": "yapabildiğimin kanıtı",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 980,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       56,
+       72,
+       72,
+       72
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "hiçbir şey yapmazsam",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 ay",
+         "couleur": "#d63b38"
+        },
+        "aynı iş, aynı şikâyetler"
+       ],
+       [
+        {
+         "texte": "1 yıl",
+         "couleur": "#d63b38"
+        },
+        "fikrimi başkası yapar"
+       ],
+       [
+        {
+         "texte": "3 yıl",
+         "couleur": "#d63b38"
+        },
+        "hâlâ «plan yapıyorum»"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "benim korkum yeniden öğrenmeye başlamaktı. kaydırmanın yerini bir kitap, uzun yürüyüşler ve telefonu yine de elime aldığımda [[Sophia uygulaması]] aldı"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

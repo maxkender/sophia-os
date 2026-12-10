@@ -11,7 +11,9 @@ import { type CasFin, estDemandePosteur, OBJET_FIN, raisonFixe, texteCompteArret
 import { type RapportSamedi, samediDe, texteRapportSamedi } from "../_shared/rapport_samedi.ts";
 import { dmSlackEnPause, ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
-import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
+import {
+  type CleSituation, estReactiver2eCompte, estRienPrevu, estSuppressionCompte, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS, texteSuppressionCompte,
+} from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
 import { type CandidatJoin, candidatTexte, type DemandeNumero, extraireEmails, motifExact, suiteSansPosteur } from "../_shared/whatsapp_inconnu.ts";
 import { detecterLangue } from "../_shared/support_v2_regles.ts";
@@ -41,6 +43,7 @@ import {
   etapeMellow,
   excusesInutiles,
   reponseCasMellow,
+  etapeManquanteMellow,
   type SuiviMellow,
   type TacheMellow,
   TEXTES_MELLOW,
@@ -1566,7 +1569,9 @@ async function reglageVrai(db: Db, cle: string): Promise<boolean> {
   return data?.valeur === true || data?.valeur === "on";
 }
 
-const TEXTE_HANDLE_INCONNU = "Could you send us your TikTok handle so we can find your account?";
+// 09/12 (Max) : les emails écrits à support@vikstudios.com viennent aussi de gens qui posent des questions sur le job :
+// une seule réponse qui sert aux deux (un posteur donne son @, un curieux a le job et le lien pour postuler).
+const TEXTE_HANDLE_INCONNU = "If you already post for us, send us your TikTok handle so we can find your account. If you're interested in the job: you post ready-made TikTok slideshows on an account you create yourself, about 10 minutes a day (around 12 posts a week), and you're paid every week. To apply, sign up here: https://join.vikstudios.com (you'll see the weekly pay for your country before you start).";
 
 /** 21/11 : « envoyée par email » sur le dernier message du bot (ou de l'équipe) d'une demande. */
 async function noterEnvoiEmail(db: Db, demande: string, statut: string) {
@@ -1825,6 +1830,19 @@ async function appliquerRegles(
       d.reponse = await traduire(d.reponse, d.langue);
       return plan;
     }
+    // 10/12 (Max) : il veut reprendre (Roman, 09/12 : 25 messages après la fin) : jamais la phrase de fin, rien
+    // d'automatique au posteur ; la décision (réactiver ou non) va à Max, avec un brouillon d'attente à valider.
+    if (suite === "reprise") {
+      d.reponse = "";
+      d.niveau = "max";
+      d.categorie = "statut";
+      d.action = null;
+      d.action_valeur = null;
+      plan.muet = true;
+      plan.action_proposee = "Posteur arrêté qui demande à reprendre : le réactiver ou non (décision Max).";
+      plan.resume = plan.resume ?? "Posteur arrêté qui veut reprendre : pas de phrase de fin, décision Max.";
+      return plan;
+    }
     if (suite !== "fin") {
       d.reponse = "";
       d.niveau = "adrien";
@@ -1975,7 +1993,9 @@ async function appliquerRegles(
       const r = reponseCasMellow(casM, { message: o.message, suivi, pays, demandesAvant: avant, nouveau, enPublic, taches });
       d.personnel = r.personnel;
       if (escaladerMellow(avant)) {
-        fixe(TEXTES_MELLOW.support_mellow, "mellow");
+        // 09/12 (Max, Sanja) : un « ça bloque » dont notre suivi connaît l'étape : cette étape encore (l'équipe est
+        // prévenue), jamais « contact Mellow support » à la place.
+        fixe(casM === "bug" && etapeManquanteMellow(suivi, pays) ? r.texte : TEXTES_MELLOW.support_mellow, "mellow");
         d.niveau = "adrien";
         plan.escalade_mellow = true;
         plan.resume = `Mellow bloqué à l'étape « ${etapeMellow(suivi, pays)} » (${casM}) : 3e demande sur le même problème.`;
@@ -2090,9 +2110,12 @@ async function appliquerRegles(
         // puis l'arrêt (arrets) : posteur et comptes désactivés, Slack, relances coupées, contrat fermé après la paie.
         const due = s.a_payer.length > 0 || (o.etat.posts_semaine?.publies ?? 0) > 0;
         // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : « with your next payment ».
-        const en = TEXTE_FIN_IMMEDIAT + (!due ? "" : o.etat.canal_paie === "ruul"
+        const paieFin = !due ? "" : o.etat.canal_paie === "ruul"
           ? " Your last validated weeks will of course be paid via Ruul with your next payment."
-          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`);
+          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`;
+        // 10/12 (Max) : « Delete my account » : chaleureux, on confirme, on demande la raison (jamais une réponse sèche).
+        const supprimer = estSuppressionCompte(o.message);
+        const en = supprimer ? texteSuppressionCompte(`Your account is now closed and our collaboration ends today.${paieFin}`) : TEXTE_FIN_IMMEDIAT + paieFin;
         fixe(en, "arret");
         plan.cas = "arret";
         plan.arret_immediat = { en };
@@ -2100,7 +2123,9 @@ async function appliquerRegles(
       } else if (demandeArret && s.statut === "actif") {
         // 18/11 (Max) : la demande d'arrêt va directement au Kill du samedi (pré-coché), rien n'est fermé avant.
         // 19/11 (Max) : une réponse qui dit la vraie situation : traitée samedi, payée lundi, arrêter de poster samedi.
-        fixe(texteArret(o.etat.canal_paie, new Date()), "arret");
+        // 10/12 (Max) : « Delete my account » : la même fin, avec un mot chaleureux et la raison demandée.
+        const fin = texteArret(o.etat.canal_paie, new Date());
+        fixe(estSuppressionCompte(o.message) ? texteSuppressionCompte(fin) : fin, "arret");
         plan.cas = "arret";
         plan.arret = true;
         plan.resume = plan.resume ?? "Le posteur demande l'arrêt de son contrat.";
@@ -3066,9 +3091,11 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
       continue;
     }
     const r = await poserQuestion(db, poster, texte, null, "email");
+    let arret = false;
     if (r.id) {
       // Rien ne va à Adrien : ce que le bot ne règle pas va à Max.
-      const { data: d } = await db.from("support_demandes").select("niveau").eq("id", r.id).maybeSingle();
+      const { data: d } = await db.from("support_demandes").select("niveau, categorie").eq("id", r.id).maybeSingle();
+      arret = d?.categorie === "arret";
       await db.from("support_demandes").update({ email_message_id: e.messageId, email_de: e.de, ...(d?.niveau === "adrien" ? { niveau: "max" } : {}) }).eq("id", r.id);
     }
     let envoi = "pas de réponse";
@@ -3081,7 +3108,12 @@ async function emailsEntrants(db: Db, emails: ReturnType<typeof lireEmailsBrevo>
       const m = rendreEmailRuul({ objet, corps, bouton: { texte: "Open Help", lien: `${OS_URL}/createur/help` }, lienStop });
       // 21/11 (Max) : la réponse est reliée à la demande (tag demande:<id> sur l'email, pour son statut Brevo) et notée
       // « envoyée par email » sur le message du bot.
-      const s = await envoyerEmailSite(e.de, objet, m.html, m.texte, lienStop, ["support", "reponse_email", ...(r.id ? [`demande:${r.id}`] : [])]);
+      const s = await envoyerEmailSite(e.de, objet, m.html, m.texte, lienStop, [
+        "support", "reponse_email", ...(r.id ? [`demande:${r.id}`] : []),
+        // 09/12 : la réponse à son STOP est son message de fin : il vient d'être mis en « ne plus contacter » par cet arrêt,
+        // et la confirmation était refusée (2 posteurs sans réponse le 08 et le 09/12).
+        ...(arret ? ["message_fin"] : []),
+      ]);
       envoi = s.ok ? "envoyée" : `erreur : ${s.erreur}`;
       if (r.id) await noterEnvoiEmail(db, r.id, s.ok ? "ok" : `erreur : ${s.erreur ?? "?"}`);
     }

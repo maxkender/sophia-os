@@ -25,6 +25,8 @@ Ce fichier vaut pour tous les podz. Ton `AGENT.md` dit **quoi** livrer et
 > ce fichier prime, il n'y en a plus. Si `npm run boite` affichait « pas
 > encore » (retour arrière), suis `pods/ROUTINE-avant-bleo.md`.
 
+> **Un podz refait TOUS les posts qu'il a en remake (Adrien, 09/12).** Dans l'ordre de la boîte, sans en sauter ni en faire écarter : un post à marques, à célébrités ou d'un format que ton atelier ne sait pas encore faire (schémas, tableaux, carrousels) se refait aussi : tu ajoutes à ton atelier ce qu'il faut. Seuls les diaporamas comptent : les vidéos de tes comptes modèles ne sont jamais à refaire (la base les retire, 1032).
+
 > **Les célébrités sont permises depuis le 08/12 (Adrien).** Une photo de
 > célébrité (un sportif, un acteur, un entrepreneur…) de ton compte modèle se
 > reprend telle quelle, et un post n'est plus écarté parce qu'il en montre une.
@@ -398,9 +400,13 @@ prouvés à refaire » est vide ; avant, le guichet le refuse : `remakes_a_faire
 
 Quand ton label a des comptes dans une langue où manquent ses posts gagnants
 (un compte neuf dans une langue neuve, un post ancien livré avant que la
-langue s'ouvre), l'OS te commande ces posts chaque nuit : les meilleurs
-d'abord, un par famille gagnante, puis les autres. Une commande se ferme
-toute seule quand ses langues sont validées.
+langue s'ouvre), l'OS te commande ces posts chaque nuit : un par famille
+gagnante d'abord, puis les autres. Les familles sont rangées par leurs vues
+pondérées par l'âge (1045) : un passage perd la moitié de son poids en
+20 jours, si bien qu'un gagnant frais à 40 k passe devant un gagnant à 137 k
+d'il y a 7 semaines, mais reste derrière un gagnant à 137 k de la semaine.
+Fais-les dans l'ordre de `npm run boite`. Une commande se ferme toute seule
+quand ses langues sont validées.
 
 - Ne livre que les langues de la commande, pour un post déjà en ligne :
   - podz 10, 11 et 13 : écris le contenu de ces langues dans `posts/<id>.json`

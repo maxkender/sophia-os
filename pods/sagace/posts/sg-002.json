@@ -25,7 +25,9 @@
   "hr": "10 vještina 10/10 koje vrijedi naučiti umjesto skrolanja",
   "sv": "10 färdigheter 10/10 att lära sig i stället för att scrolla",
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā",
-  "fi": "10/10-taidot opittavaksi selaamisen sijaan"
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan",
+  "bg": "10 умения 10/10 за научаване вместо скролване",
+  "et": "10 oskust 10/10, mida õppida kerimise asemel"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +48,9 @@
   "hr": "10 vještina 10/10 koje vrijedi naučiti umjesto skrolanja #učinatiktoku #osobnirazvoj #vještine",
   "sv": "10 färdigheter 10/10 att lära sig i stället för att scrolla #lärdigpåtiktok #självutveckling #färdigheter",
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
-  "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot"
+  "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
+  "bg": "10 умения 10/10 за научаване вместо скролване #учисвтикток #саморазвитие #умения",
+  "et": "10 oskust 10/10, mida õppida kerimise asemel #õpitiktokis #eneseareng #oskused"
  },
  "musique": {
   "titre": "original sound - m - m",
@@ -469,6 +473,50 @@
      },
      {
       "t": "SIJAAN",
+      "couleur": "brun",
+      "cap": 188
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 138
+     },
+     {
+      "t": "ЗА НАУЧАВАНЕ",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "ВМЕСТО",
+      "cap": 149
+     },
+     {
+      "t": "СКРОЛВАНЕ",
+      "couleur": "brun",
+      "cap": 188
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 138
+     },
+     {
+      "t": "MIDA ÕPPIDA",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "KERIMISE",
+      "cap": 149
+     },
+     {
+      "t": "ASEMEL",
       "couleur": "brun",
       "cap": 188
      }
@@ -986,6 +1034,54 @@
     },
     "sous": [
      "1-2 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     [
+      {
+       "t": "ДА РЕЖЕШ",
+       "couleur": "#406f27"
+      }
+     ],
+     "ЗЕЛЕНЧУЦИ"
+    ],
+    "video": {
+     "id": "aLn7CbE0CDY",
+     "titre": "КАК ДА РЕЖЕМ ПРАВИЛНО",
+     "chaine": "ГОТВЕНЕ ЗА НАЧИНАЕЩИ",
+     "vues": "60 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "17:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nMhP_n-NxyxzzKi-YvT8VQLb7XgDbp0x2JN4EUWv2lyKI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     [
+      {
+       "t": "LÕIKAMA",
+       "couleur": "#406f27"
+      }
+     ],
+     "KÖÖGIVILJU"
+    ],
+    "video": {
+     "id": "Nd7jC_zukrE",
+     "titre": "Kuidas lõigata sibulat? | Lidl Eesti",
+     "chaine": "Lidl Eesti",
+     "vues": "277 vaatamist",
+     "date": "3 aasta eest",
+     "duree": "1:35",
+     "avatar": "https://yt3.ggpht.com/pEgDbfgk16cC-JDDbpmNcT8fyr_qrz9hk8SLlj56wGsMS4B0KHySxOMANUfrs2p4WVSZrTkE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tundi õppimist"
     ]
    }
   },
@@ -1596,6 +1692,64 @@
     "sous": [
      "30 min opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "НАУЧИ СЕ",
+       "couleur": "#66696f"
+      }
+     ],
+     "ДА ИМАШ",
+     [
+      {
+       "t": "ДОБРА СТОЙКА",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bVEwuG4C5iM",
+     "titre": "Как изправих моята стойка - 3 упражнения за изправен гръб",
+     "chaine": "Movement Academy BG",
+     "vues": "7,4 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "13:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKaf0pEcGM7fdXU1WY-YbqrpINsz7yKb7yDnTkbz9cEw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "ÕPI",
+       "couleur": "#66696f"
+      }
+     ],
+     "HOIDMA",
+     [
+      {
+       "t": "HEAD RÜHTI",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "s7MU_5oNCvg",
+     "titre": "Treeningvideo rühi parandamiseks",
+     "chaine": "Personaaltreener Indrek Saar",
+     "vues": "2 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "2:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lSK6ByFs7lbQsFINU9h-2RiK2Om6Fpcd1lkJPrYI60FQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppimist"
+    ]
    }
   },
   {
@@ -1998,6 +2152,48 @@
     },
     "sous": [
      "5 min päivässä"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ПОУМНЕЕШ",
+     [
+      {
+       "t": "ЗА 5 МИН",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TARGEMAKS",
+     [
+      {
+       "t": "5 MINUTIGA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev",
+      "midagi uut."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
     ]
    }
   },
@@ -2512,6 +2708,54 @@
     },
     "sous": [
      "1-2 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     [
+      {
+       "t": "ДА РАЗПОЗНАВАШ",
+       "couleur": "#b131c4"
+      }
+     ],
+     "СЪЗВЕЗДИЯТА"
+    ],
+    "video": {
+     "id": "8pdF8Qi9Iw4",
+     "titre": "Звезди, съзвездия, галактика, Вселена - Човекът и природата 5 клас | academico",
+     "chaine": "academico",
+     "vues": "43 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lnKIfVyN8wgWkIUGsle9Xn_xw6gstgQIRPFOTSR1d4dQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     [
+      {
+       "t": "TUNDMA",
+       "couleur": "#b131c4"
+      }
+     ],
+     "PÄIKESESÜSTEEMI"
+    ],
+    "video": {
+     "id": "8TgbHLDJvdo",
+     "titre": "Päikesesüsteem",
+     "chaine": "Tartu observatoorium",
+     "vues": "29 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "5:19",
+     "avatar": "https://yt3.ggpht.com/S7YPJWqdJfeZX4a-VyriaECavCjBdfrrZ9TnSowHmi8bxBhUqFlaWULDBE3-D0l8ydbDBhL1k8E=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tundi õppimist"
     ]
    }
   },
@@ -3040,6 +3284,56 @@
      "2-3 tuntia päivässä",
      "opetteluun"
     ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ СЕ",
+     "ДА ПРАВИШ",
+     [
+      {
+       "t": "СТОЙКА НА РЪЦЕ",
+       "couleur": "#e8322f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XQ25MX1QcAs",
+     "titre": "Стойка на Ръце в 5 лесни стъпки",
+     "chaine": "gibbonBG",
+     "vues": "34 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "7:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lAJrvuD7qDuJRY3UPjd-FAwVGd4IF-1ATOW_Xpp91c7g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа на ден",
+     "за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     "SEISMA",
+     [
+      {
+       "t": "KÄTEL",
+       "couleur": "#e8322f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "12NZz-htmHE",
+     "titre": "Võimlemine 1 Tiritammist kätelseisu, harjutused",
+     "chaine": "Kevin Paavo",
+     "vues": "165 vaatamist",
+     "date": "11 aasta eest",
+     "duree": "2:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nj3XX-yQetEXP8NsnHQLCoRPl8CtBiKWxRML1mnAY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi päevas",
+     "harjutamist"
+    ]
    }
   },
   {
@@ -3553,6 +3847,54 @@
     },
     "sous": [
      "1-2 tuntia opetteluun"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАУЧИ",
+     [
+      {
+       "t": "15-ТЕ ВЪЗЕЛА",
+       "couleur": "#c27a2c"
+      }
+     ],
+     "ЗА ВСЕКИГО"
+    ],
+    "video": {
+     "id": "CKQ7AycP8pI",
+     "titre": "Демонстрация на морски възли   Морско училище Бургас",
+     "chaine": "Ирина Генова Dom info",
+     "vues": "1,7 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "0:41",
+     "avatar": "https://yt3.ggpht.com/Db8FP9990aOyH4me1FdK2f5-oc3q5t-pE2yMlxckPGDeY9DzH1PkYSpiL-pL5mBXCZbHH_tQvA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPI",
+     [
+      {
+       "t": "15 OLULIST",
+       "couleur": "#c27a2c"
+      }
+     ],
+     "SÕLME"
+    ],
+    "video": {
+     "id": "lXYmRWMHJBc",
+     "titre": "Üleelamine - Kuidas teha sõlme?",
+     "chaine": "Kaitseliit",
+     "vues": "19 tuh vaatamist",
+     "date": "8 aasta eest",
+     "duree": "6:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kCmA6SEtaRxtfcI2dkMAGbpcbkzyX3iTcCXPBAQPD4ptM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tundi õppimist"
     ]
    }
   }

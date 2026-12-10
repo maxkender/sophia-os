@@ -10,11 +10,11 @@ export const APPLICATION = { slug: "artura", id: "00000000-0000-4000-8000-000000
 /**
  * Les langues livrées : l'anglais (celle du compte modèle) depuis le 24/11 ; el, es-419, it,
  * hu, sr (en latin), pt-BR, es (Espagne) ouvertes le 25/11 à la demande d'Adrien ; ro, de, tr,
- * lv, cs, sk préparées le 30/11 (palier 2, ouvertes par l'OS).
+ * lv, cs, sk préparées le 30/11 (palier 2, ouvertes par l'OS) ; pl, hr, lt, fr, fi, bg préparées le 09/12 (sv reste à préparer).
  * Déclarée à l'OS à chaque `npm run boite` (0654) : une langue ajoutée ici
  * s'OUVRE pour le label (0781) ; ne l'ajoute qu'une fois prête (pods/ROUTINE.md §5.6).
  */
-export const LANGUES = ["en", "el", "es-419", "it", "hu", "sr", "pt-BR", "es", "ro", "de", "tr", "lv", "cs", "sk"] as const;
+export const LANGUES = ["en", "el", "es-419", "it", "hu", "sr", "pt-BR", "es", "ro", "de", "tr", "lv", "cs", "sk", "pl", "hr", "lt", "fr", "fi", "bg"] as const;
 /** La langue du deck de base déposé (l'OS l'exige dans `decks`). */
 export const LANGUE_SOURCE = "en";
 

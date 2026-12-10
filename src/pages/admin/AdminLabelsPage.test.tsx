@@ -305,7 +305,7 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
   });
 
-  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, en violet, « modèle du podz »", async () => {
+  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, qu'on peut y ajouter (10/12)", async () => {
     const src = (o: Record<string, unknown>) => ({
       id: "s1", handle: "une.source", langue: "fr", actif: true, labels: [{ id: "l1", nom: "RH" }], slides: [], importes: 10, valides: 5,
       perf: { posts: 10, r: 1, vuesMediane: 1000, rVsLabel: 1, labelNom: "RH" }, essaiMax: null, essaiVerdict: null, dernierImport: null,
@@ -318,8 +318,8 @@ describe("AdminLabelsPage", () => {
       ],
       file: null, semaine: null, regles: null, labels: [],
     });
-    // Deux podz sur le label : un modèle en commun (casse différente) n'apparaît qu'une fois ; un compte à la fois
-    // source et modèle n'apparaît qu'une fois, en modèle, avec son étape de source.
+    // Deux podz sur le label : un modèle en commun (casse différente) compte une fois ; un compte à la fois source et
+    // modèle n'apparaît qu'en modèle.
     podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
       id === "l1"
         ? {
@@ -334,16 +334,15 @@ describe("AdminLabelsPage", () => {
     await screen.findByTestId("groupe-labels-sophia");
     fireEvent.click(groupe("sophia").getByText("RH"));
     const refs = await screen.findByTestId("references-label");
-    const modeles = await within(refs).findAllByTestId("modele-podz");
+    // 10/12 (#2997) : le label a un podz : ses comptes modèles passent par le formulaire d'ajout (un bloc par podz),
+    // et les pastilles ne gardent que les sources qui ne sont pas des comptes modèles, avec leur étape.
+    const modeles = await within(refs).findByTestId("modeles-podz-label");
     expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l1");
     expect(within(refs).getByText("2 comptes de référence · 2 comptes modèles de podz")).toBeInTheDocument();
-    expect(modeles.map((a) => a.textContent)).toEqual(["@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo"]);
-    expect(modeles[0]).toHaveAttribute("href", "https://www.tiktok.com/@careerswemma");
-    expect(modeles[0]).toHaveAttribute("title", "Compte modèle du podz Originaux RH, RH bis : ses posts qui ont marché sont ses remakes à faire.");
-    expect(modeles[0].className).toMatch(/violet/);
-    expect(modeles[0].className).not.toMatch(/opacity-60/);
+    expect([...modeles.querySelectorAll("[data-modele]")].map((e) => e.getAttribute("data-modele"))).toEqual(["careerswemma", "Careers.Emma", "CAREERSWEMMA"]);
+    expect(within(modeles).getAllByRole("textbox")).toHaveLength(2);
     expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual([
-      "@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo", "@vieux.compteArrêtées",
+      "@vieux.compteArrêtées", "@careerswemma", "@Careers.Emma", "@CAREERSWEMMA",
     ]);
     expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
   });
@@ -361,6 +360,25 @@ describe("AdminLabelsPage", () => {
     expect(within(ligne("RH")).queryByText("100 % podz")).toBeNull();
     expect(within(ligne("white_bg")).getByText("100 % podz")).toBeInTheDocument();
     expect(within(ligne("white_bg")).queryByText("+ podz")).toBeNull();
+  });
+
+  it("10/12 : « en pause » sur un label 100 % podz dont aucun podz n'est actif, avec le nom du podz", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 1 }]);
+    angles.listerPodzDesLabels.mockResolvedValue([
+      { label_id: "l1", nom: "Originaux RH", actif: false },
+      { label_id: "l2", nom: "Originaux @bdnf.milly (Sophia)", actif: false },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    const badge = await within(ligne("white_bg")).findByText("en pause");
+    expect(badge).toHaveAttribute(
+      "title",
+      "Label en pause : son podz est arrêté (Originaux @bdnf.milly (Sophia)) et ne livre plus de contenus. Ceux qu’il a livrés restent en base.",
+    );
+    expect(ligne("white_bg")).toHaveAttribute("data-en-pause");
+    // RH a des sources : son podz arrêté ne le met pas en pause.
+    expect(within(ligne("RH")).queryByText("en pause")).toBeNull();
+    expect(ligne("RH")).not.toHaveAttribute("data-en-pause");
   });
 
   it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {

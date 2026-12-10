@@ -53,6 +53,12 @@ export interface PlacementApplicationEntree {
    * Vide ou absent : prompt identique à celui sans angle.
    */
   angle?: string;
+  /**
+   * 1078 : la slide de fin de l'application, AJOUTÉE après la dernière slide (sans texte) ; c'est elle la position
+   * imposée (`positionImposee`). `visuel` dit au modèle ce que montre son image (un plat et l'écran de l'appli) : il
+   * écrit son texte au lieu d'en remplacer un. Absente : prompt identique à celui d'avant.
+   */
+  slideFin?: { position: number; visuel: string };
 }
 
 export interface OptionsPlacementApplication {
@@ -99,12 +105,29 @@ export function positionsAutorisees(
   return positions.filter((p) => p >= 2).slice(-3);
 }
 
+const REGLES_SLIDE_REMPLACEE = `- reprendre EXACTEMENT le préfixe de la slide remplacée : si son texte commence
+  par un numéro ("5.", "3)"), une puce ou un emoji, la variante commence par le
+  MÊME. Ne change jamais le numéro, ne saute pas de numéro.
+- faire une longueur comparable à ce texte (à ±20 % du nombre de caractères) :
+  ni beaucoup plus courte, ni plus longue — elle occupe la même place à l'écran.`;
+
+/** 1078 : la slide de fin ajoutée n'a pas de texte à remplacer : ni numéro à reprendre, ni longueur à copier. */
+const REGLES_SLIDE_FIN = `- ne PAS porter de numéro de liste : c'est la conclusion du slideshow, pas un
+  point de plus (pas de "6." après une liste en 5 points).
+- faire entre 60 et 140 caractères, une ou deux phrases courtes : le texte se
+  pose sur l'image, il ne doit pas la couvrir.`;
+
 /** Le prompt envoyé au modèle. Pur : testé sans réseau. */
 export function construirePromptPlacementApplication(input: PlacementApplicationEntree): string {
   const imposee = imposeeValable(input.slides, input.positionImposee);
   const autoriseesTxt = positionsAutorisees(input.slides, input.positionImposee).join(", ");
+  const fin = input.slideFin && imposee != null && input.slideFin.position === imposee ? input.slideFin : null;
   const slideList = input.slides
-    .map((s) => `Slide ${s.position} : "${s.text || "(vide)"}"`)
+    .map((s) =>
+      fin && s.position === fin.position
+        ? `Slide ${s.position} : (slide ajoutée à la fin, sans texte ; son image : ${fin.visuel})`
+        : `Slide ${s.position} : "${s.text || "(vide)"}"`
+    )
     .join("\n");
 
   const code = input.langue || "fr";
@@ -113,7 +136,12 @@ export function construirePromptPlacementApplication(input: PlacementApplication
 
   // Slide concurrente : le choix est fait par le code, le modèle n'a plus qu'à
   // la réécrire en entier (la laisser publiait la pub d'un concurrent).
-  const consignePosition = imposee != null
+  const consignePosition = fin
+    ? `Ne remplace jamais la slide 1 (couverture). La slide ${fin.position} est une slide AJOUTÉE après la dernière :
+son image montre ${fin.visuel}. Elle n'a pas encore de texte : écris-le. C'est la pub ${nom}, qui
+conclut le slideshow dans la continuité des slides précédentes.
+Position imposée : choisis la slide ${fin.position} UNIQUEMENT. Écris 3 variantes de son texte.`
+    : imposee != null
     ? `Ne remplace jamais la slide 1 (couverture). La slide ${imposee} cite une appli concurrente :
 remplace-la ENTIÈREMENT par la pub ${nom}, aucune trace du concurrent ne doit rester.
 Position imposée : choisis la slide ${imposee} UNIQUEMENT. Écris 3 variantes qui remplacent son texte.`
@@ -153,11 +181,7 @@ Chaque variante DOIT :
   « l'appli » dans une slide qui n'est pas en français.
 - ne citer AUCUNE autre application ni marque que ${nom} : jamais Sophia, jamais
   un concurrent.
-- reprendre EXACTEMENT le préfixe de la slide remplacée : si son texte commence
-  par un numéro ("5.", "3)"), une puce ou un emoji, la variante commence par le
-  MÊME. Ne change jamais le numéro, ne saute pas de numéro.
-- faire une longueur comparable à ce texte (à ±20 % du nombre de caractères) :
-  ni beaucoup plus courte, ni plus longue — elle occupe la même place à l'écran.
+${fin ? REGLES_SLIDE_FIN : REGLES_SLIDE_REMPLACEE}
 - COPIER la mise en forme des slides voisines : la MÊME casse (si elles sont
   tout en minuscules, reste tout en minuscules ; pas de majuscule d'emphase ni
   de Title Case qu'elles n'ont pas), la même ponctuation, les mêmes emojis ou

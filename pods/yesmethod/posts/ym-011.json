@@ -1,0 +1,405 @@
+{
+ "id": "ym-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7634236687261961494",
+  "vues": 6958,
+  "publie_le": "2026-04-29",
+  "accroche": "“I’ve f*cked up by having a treat at work. I may as well not calorie count for the rest of the the day.”"
+ },
+ "titre": {
+  "en": "I’ve f*cked up by having a treat at work",
+  "hu": "Elcsesztem, mert ettem egy édességet a munkahelyen",
+  "sr": "Zeznula sam jer sam pojela nešto slatko na poslu",
+  "it": "Ho fatto un casino mangiando un dolcetto al lavoro",
+  "ro": "Am dat-o în bară cu un dulce la muncă",
+  "pt-BR": "Estraguei tudo comendo um docinho no trabalho",
+  "tr": "İş yerinde bir tatlı yiyerek her şeyi batırdım"
+ },
+ "legendes": {
+  "en": "One treat isn’t a ruined day 🍩\n\n#caloriedeficit #weightlossjourney #healthyhabits #balance #mindset",
+  "hu": "Egy édesség még nem tönkretett nap 🍩\n\n#kaloriadeficit #fogyas #egeszsegesszokasok #egyensuly #gondolkodasmod",
+  "sr": "Jedna poslastica nije upropašćen dan 🍩\n\n#kalorijskideficit #mrsavljenje #zdravenavike #balans #nacinrazmisljanja",
+  "it": "Un dolcetto non è una giornata rovinata 🍩\n\n#deficitcalorico #dimagrire #abitudinisane #equilibrio #mentalita",
+  "ro": "Un dulce nu înseamnă o zi ratată 🍩\n\n#deficitcaloric #slabire #obiceiurisanatoase #echilibru #mentalitate",
+  "pt-BR": "Um docinho não é um dia perdido 🍩\n\n#deficitcalorico #emagrecimento #habitossaudaveis #equilibrio #mentalidade",
+  "tr": "Bir tatlı, mahvolmuş bir gün değildir 🍩\n\n#kaloriaçığı #zayıflama #sağlıklıyaşam #denge #zihniyet"
+ },
+ "musique": {
+  "titre": "original sound - 𝐚𝖓𝖌𝖊𝖑🧸ྀི",
+  "url": "https://www.tiktok.com/music/original-sound-7619735593659927314"
+ },
+ "notes": "Post prouvé (règle du 6/12, palier 5 k) : « I’ve f*cked up by having a treat at work… » (7 k, 29/04/2026), ses 4 slides (son donut sur fond rose). Remake SANS IA : ses slides au pixel près, ses textes effacés et réécrits en League Spartan. Son étiquette « Tesco » retirée (l’enseigne) : « Iced ring donut / 233 kcal » seulement ; ses calories et son calcul gardés (1800 − 233 = 1567). Ajoutée en 3e : la slide Calyra sur une autre de ses slides au même rose (images/source/7623701564095515926/2.jpg, son texte effacé).",
+ "images": {
+  "images/source/7634236687261961494/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7634236687261961494",
+   "slide": 1
+  },
+  "images/source/7634236687261961494/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7634236687261961494",
+   "slide": 2
+  },
+  "images/source/7634236687261961494/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7634236687261961494",
+   "slide": 3
+  },
+  "images/source/7634236687261961494/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7634236687261961494",
+   "slide": 4
+  },
+  "images/source/7623701564095515926/2.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7623701564095515926",
+   "slide": 2
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7634236687261961494/1.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      150,
+      1048,
+      385
+     ],
+     "taille": 70,
+     "pas": 1.31,
+     "largeur": 1040
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      196,
+      1084,
+      250,
+      76
+     ],
+     "encre": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      196,
+      1090,
+      10,
+      60
+     ],
+     "taille": 42,
+     "pas": 1.3,
+     "largeur": 600,
+     "aligne": "gauche",
+     "retrait": 8
+    }
+   ],
+   "en": {
+    "a": "“I’ve f*cked up by having a\ntreat at work. I may as well\nnot calorie count for the rest\nof the the day.”",
+    "b": "The treat"
+   },
+   "hu": {
+    "a": "„Elcsesztem, mert ettem egy édességet a munkahelyen. Akár ma már nem is számolom a kalóriát.”",
+    "b": "A nasi"
+   },
+   "sr": {
+    "a": "„Zeznula sam jer sam pojela nešto slatko na poslu. Mogu i da ne brojim kalorije do kraja dana.”",
+    "b": "Poslastica"
+   },
+   "it": {
+    "a": "“Ho fatto un casino mangiando un dolcetto al lavoro. Tanto vale non contare le calorie per il resto della giornata.”",
+    "b": "Lo sfizio"
+   },
+   "ro": {
+    "a": "„Am dat-o în bară cu un dulce la muncă. Mai bine nu mai număr caloriile tot restul zilei.”",
+    "b": "Dulciul"
+   },
+   "pt-BR": {
+    "a": "“Estraguei tudo comendo um docinho no trabalho. Melhor nem contar calorias pelo resto do dia.”",
+    "b": "O docinho"
+   },
+   "tr": {
+    "a": "“İş yerinde bir tatlı yiyerek her şeyi batırdım. Günün geri kalanında kalori saymasam da olur.”",
+    "b": "Tatlı"
+   }
+  },
+  {
+   "image": "images/source/7634236687261961494/2.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      150,
+      1048,
+      175
+     ],
+     "taille": 66,
+     "pas": 1.27,
+     "largeur": 1040
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      90,
+      960,
+      400,
+      210
+     ],
+     "encre": true
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      90,
+      960,
+      10,
+      210
+     ],
+     "taille": 42,
+     "pas": 1.38,
+     "largeur": 340,
+     "aligne": "gauche",
+     "retrait": 8
+    }
+   ],
+   "en": {
+    "a": "This is 233 kcal.\nYou haven’t ruined anything.",
+    "b": "Iced ring donut\n233 kcal"
+   },
+   "hu": {
+    "a": "Ez 233 kcal.\nSemmit sem rontottál el.",
+    "b": "Cukormázas fánk\n233 kcal"
+   },
+   "sr": {
+    "a": "Ovo je 233 kcal.\nNisi ništa upropastila.",
+    "b": "Glazirana krofna\n233 kcal"
+   },
+   "it": {
+    "a": "Sono 233 kcal.\nNon hai rovinato niente.",
+    "b": "Ciambella glassata\n233 kcal"
+   },
+   "ro": {
+    "a": "Asta înseamnă 233 kcal.\nNu ai stricat nimic.",
+    "b": "Gogoașă glazurată\n233 kcal"
+   },
+   "pt-BR": {
+    "a": "Isso tem 233 kcal.\nVocê não estragou nada.",
+    "b": "Rosquinha glaceada\n233 kcal"
+   },
+   "tr": {
+    "a": "Bu 233 kcal.\nHiçbir şeyi mahvetmedin.",
+    "b": "Şekerli donut\n233 kcal"
+   }
+  },
+  {
+   "image": "images/source/7623701564095515926/2.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      560,
+      1048,
+      230
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I keep one treat in\nperspective: my plates",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így látom arányosan az édességet: a tányérjaim",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Kako jednu poslasticu vidim realno: moji tanjiri",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Come tengo uno sfizio in prospettiva: i miei piatti",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Cum văd un dulce în proporția lui: farfuriile mele",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Como coloco um docinho em perspectiva: meus pratos",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Bir tatlıyı nasıl doğru tartıyorum: tabaklarım",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7634236687261961494/3.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      935,
+      1048,
+      270
+     ],
+     "taille": 60,
+     "pas": 1.3,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "a": "Giving up your day because of 1\n‘bad’ snack keeps you in the\nsame weight-gain cycle."
+   },
+   "hu": {
+    "a": "Ha 1 „rossz” nassolás miatt feladod a napot, ugyanabban a hízós körforgásban maradsz."
+   },
+   "sr": {
+    "a": "Ako odustaneš od celog dana zbog 1 „lošeg” zalogaja, ostaješ u istom krugu gojenja."
+   },
+   "it": {
+    "a": "Mollare la giornata per 1 spuntino ‘sbagliato’ ti tiene nello stesso circolo dell’aumento di peso."
+   },
+   "ro": {
+    "a": "Dacă renunți la toată ziua din cauza unei gustări „rele”, rămâi în același cerc al kilogramelor în plus."
+   },
+   "pt-BR": {
+    "a": "Desistir do dia por causa de 1 lanchinho ‘ruim’ te prende no mesmo ciclo de ganho de peso."
+   },
+   "tr": {
+    "a": "1 ‘kötü’ atıştırmalık yüzünden günü bırakmak seni aynı kilo alma döngüsünde tutar."
+   }
+  },
+  {
+   "image": "images/source/7634236687261961494/4.jpg",
+   "zones": [
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      16,
+      935,
+      1048,
+      270
+     ],
+     "taille": 60,
+     "pas": 1.3,
+     "largeur": 1040
+    }
+   ],
+   "en": {
+    "a": "If you’re on 1800 calories per\nday, you still have 1567 for the\nrest of the day."
+   },
+   "hu": {
+    "a": "Ha napi 1800 kalóriád van, a nap hátralévő részére még marad 1567."
+   },
+   "sr": {
+    "a": "Ako ti je dnevni unos 1800 kalorija, za ostatak dana ti ostaje još 1567."
+   },
+   "it": {
+    "a": "Se segui 1800 calorie al giorno, te ne restano ancora 1567 per il resto della giornata."
+   },
+   "ro": {
+    "a": "Dacă ai 1800 de calorii pe zi, îți mai rămân 1567 pentru restul zilei."
+   },
+   "pt-BR": {
+    "a": "Se você come 1800 calorias por dia, ainda tem 1567 pro resto do dia."
+   },
+   "tr": {
+    "a": "Günde 1800 kaloriyle ilerliyorsan, günün geri kalanı için hâlâ 1567 kalorin var."
+   }
+  }
+ ]
+}

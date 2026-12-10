@@ -7,7 +7,7 @@ import { messageErreur, type serviceClient } from "./supabase.ts";
 import { corpsModele, corpsTexte, coutEstime, e164, fenetreOuverte, GRAPH, numeroAutorise, paysDuNumero } from "./whatsapp.ts";
 import { avecPiedWhatsApp, banniereActive } from "./whatsapp_relances.ts";
 import { choisirLangueEnvoi, cleModeleLangue, langueMeta } from "./whatsapp_traductions.ts";
-import { choisirVersionEnvoi, versionUtility } from "./whatsapp_relances_utility.ts";
+import { choisirVersionEnvoi, versionsUtility } from "./whatsapp_relances_utility.ts";
 import { ERREURS_WHATSAPP_DEFINITIVES, erreurWhatsAppDefinitive } from "./garde_relances.ts";
 
 type Db = ReturnType<typeof serviceClient>;
@@ -153,13 +153,16 @@ export async function langueModeleEnvoi(db: Db, nom: string, langueCible: string
 export async function versionUtilityEnvoi(
   db: Db, modele: { nom: string; variables: string[] }, langueCible: string | null | undefined,
 ): Promise<{ nom: string; langue: string; variables: string[] } | null> {
-  const u = versionUtility(modele.nom, modele.variables);
-  if (!u) return null;
+  const us = versionsUtility(modele.nom, modele.variables);
+  if (!us.length) return null;
   const l = langueMeta(langueCible);
-  const { data, error } = await db.from("whatsapp_modeles").select("nom, langue").in("nom", [modele.nom, u.nom])
-    .in("langue", [...new Set([l, "en"])]).eq("statut", "APPROVED");
+  const { data, error } = await db.from("whatsapp_modeles").select("nom, langue, categorie")
+    .in("nom", [modele.nom, ...us.map((u) => u.nom)]).in("langue", [...new Set([l, "en"])]).eq("statut", "APPROVED");
   if (error) return null;
-  const approuves = new Set(((data ?? []) as { nom: string; langue: string }[]).map((m) => cleModeleLangue(m.nom, m.langue)));
+  // Une version _u ne compte que si Meta l'a gardée en UTILITY (10/12 : warmup_start_u classé MARKETING).
+  const approuves = new Set(((data ?? []) as { nom: string; langue: string; categorie: string | null }[])
+    .filter((m) => m.nom === modele.nom || String(m.categorie ?? "").toUpperCase() === "UTILITY")
+    .map((m) => cleModeleLangue(m.nom, m.langue)));
   return choisirVersionEnvoi(modele, l, approuves);
 }
 

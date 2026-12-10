@@ -627,9 +627,13 @@ async function soumettreModelesUtility(db: Db, simuler: boolean) {
   const sync = await modelesSync(db);
   if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
   const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  // 10/12 : un nom que Meta a déjà classé hors UTILITY (warmup_start_u : MARKETING) n'est plus soumis (Meta refuse
+  // toute autre langue en UTILITY : 2388026).
+  const horsUtility = new Set((sync.modeles ?? []).filter((m) => m.categorie && m.categorie.toUpperCase() !== "UTILITY").map((m) => m.nom));
   const resultats: Record<string, unknown>[] = [];
   let limite = false;
   for (const nom of NOMS_UTILITY) {
+    if (horsUtility.has(nom)) { resultats.push({ nom, soumis: false, erreur: "classé hors UTILITY par Meta : pas soumis" }); continue; }
     for (const langue of LANGUES_UTILITY) {
       const m = modeleUtility(nom, langue);
       const p = problemesModele(m);

@@ -42,6 +42,9 @@ rejette est validée toute seule 5 h après son dépôt.
 - **Langues d'un post neuf** : `npm run boite` donne les langues où le label a un compte (16 le 09/12 : fr, en, de, it, pt-BR, tr, ro, cs, el, es, sk, hr, lv, bg, et, nl) ; un post neuf part dans celles-là (`pods/ROUTINE.md` §5.6), les autres viendront par le rattrapage.
 - **Compétences qui passent dans toutes les langues** : Excel, une langue étrangère, l'entretien d'embauche, la gestion du temps, la prise de parole, la lecture rapide, la mémoire, l'esprit critique, le Rubik's cube. À éviter : ce qui n'a pas de vidéos natives en sk, hr, lv, et ou el (pen spinning, beatbox, siffler avec les doigts, le palais mental, les biais cognitifs, les échecs en letton).
 
+- **10/12** : sg-084 refait son dernier post prouvé (« 10/10 compétence inutile mais qui te rendent 10x plus cool », 7,3 k). Le guichet accepte un remake dont l'accroche existe déjà chez nous (famille de sg-027). Astuce : livre d'abord `--langues fr` seul pour tester le guichet avant de chercher les vidéos des autres langues, puis le reste en `--complement`. Ses compétences de niche (ballon sur le doigt, origami dragon) n'ont pas de vidéo native en el, sk, hr, lv, bg, lt et et : ces langues ne sont pas livrées. Ailleurs, avion en papier ou jongles à la place, noté dans `notes`. Après sg-084, la liste « Posts prouvés à refaire » est vide : le podz passe aux déclinaisons puis aux full tests, tant que le chef ne relève pas son compte modèle ou ne lui en ajoute pas un.
+- **Les titres des vidéos d'origami, de pen spinning ou d'avions en papier** viennent souvent de chaînes internationales traduites automatiquement (EASY ORIGAMI, Hello Origami, White Origami, Rony craft…) : jamais, même quand le titre paraît natif.
+
 ## Les règles d'un remake
 
 - **Sa couverture à l'identique.**

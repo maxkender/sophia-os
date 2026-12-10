@@ -16,7 +16,11 @@
   "lv": "Prasmes 10/10, kas tev noderēs vairāk par diplomu",
   "bg": "Умения 10/10, които ще ти помогнат повече от дипломата",
   "et": "Oskused 10/10, mis aitavad sind rohkem kui diplom",
-  "nl": "10/10-skills waar je meer aan hebt dan aan je diploma"
+  "nl": "10/10-skills waar je meer aan hebt dan aan je diploma",
+  "hu": "Készségek 10/10, amik többet érnek a diplomádnál",
+  "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom",
+  "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta",
+  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te serviront plus que ton diplôme #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -34,13 +38,17 @@
   "lv": "Prasmes 10/10, kas tev noderēs vairāk par diplomu #mācītiestiktokā #pašattīstība #prasmes",
   "bg": "Умения 10/10, които ще ти помогнат повече от дипломата #учисвтикток #саморазвитие #умения",
   "et": "Oskused 10/10, mis aitavad sind rohkem kui diplom #õpitiktokis #eneseareng #oskused",
-  "nl": "10/10-skills waar je meer aan hebt dan aan je diploma #leerioptiktok #persoonlijkegroei #vaardigheden"
+  "nl": "10/10-skills waar je meer aan hebt dan aan je diploma #leerioptiktok #persoonlijkegroei #vaardigheden",
+  "hu": "Készségek 10/10, amik többet érnek a diplomádnál #tanuljtiktokon #önfejlesztés #készségek",
+  "pl": "Umiejętności 10/10, które dadzą ci więcej niż dyplom #uczsięnatiktoku #rozwójosobisty #umiejętności",
+  "fi": "10/10-taidot, joista on enemmän hyötyä kuin tutkinnosta #opitiktokissa #itsensäkehittäminen #taidot",
+  "lt": "Įgūdžiai 10/10, kurie tau pravers labiau nei diplomas #mokykistiktoke #saviugda #įgūdžiai"
  },
  "musique": {
   "titre": "son original - psycho - psycho",
   "url": "https://www.tiktok.com/music/son-original-psycho-7668282687572462358"
  },
- "notes": "Déclinaison G2 de sg-050 (09/12) : même promesse (« … qui valent plus qu'un diplôme »), accroche reformulée « Compétences 10/10 qui te serviront plus que ton diplôme » (sg-080 du 08/12 disait « … qui rapportent plus que tes études »), couverture dans son style (4 lignes, brun 2 et 4, tailles de sg-050), musique de sg-050 ; 5 autres compétences : maîtriser Excel (2-3 h), apprendre l'anglais (3 mois ; en : une nouvelle langue, el/lv/et : les langues étrangères), réussir un entretien (1-2 h), gérer son temps (1 h), parler en public (plusieurs semaines) ; vraies vidéos natives dans les 16 langues où le label a un compte (pods/ROUTINE.md §5.6) ; Sophia en étape 3 sur 7, cta A, « AVOIR UNE / CULTURE G ».",
+ "notes": "Déclinaison G2 de sg-050 (09/12, refusée ce jour-là en accroche_voisine, livrée le 10/12) : même promesse (« … qui valent plus qu'un diplôme »), accroche reformulée « Compétences 10/10 qui te serviront plus que ton diplôme » (sg-080 du 08/12 disait « … qui rapportent plus que tes études »), couverture dans son style (4 lignes, brun 2 et 4, tailles de sg-050), musique de sg-050 ; 5 autres compétences : maîtriser Excel (2-3 h), apprendre l'anglais (3 mois ; en : une nouvelle langue, el/lv/et : les langues étrangères), réussir un entretien (1-2 h), gérer son temps (1 h), parler en public (plusieurs semaines) ; vraies vidéos natives dans les 20 langues où le label a un compte (hu, pl, fi, lt ajoutées le 10/12) (pods/ROUTINE.md §5.6) ; Sophia en étape 3 sur 7, cta A, « AVOIR UNE / CULTURE G ».",
  "type_bleo": "declinaison",
  "parent_contenu_id": "654e9cf0-007f-4030-8dca-a3000f4d9d09",
  "slides": [
@@ -393,6 +401,94 @@
      },
      {
       "t": "AAN JE DIPLOMA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "hu": {
+    "lignes": [
+     {
+      "t": "KÉSZSÉGEK,",
+      "cap": 122
+     },
+     {
+      "t": "AMIK TÖBBET",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "ÉRNEK, MINT",
+      "cap": 150
+     },
+     {
+      "t": "A DIPLOMÁD",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "pl": {
+    "lignes": [
+     {
+      "t": "UMIEJĘTNOŚCI,",
+      "cap": 122
+     },
+     {
+      "t": "KTÓRE DADZĄ CI",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "WIĘCEJ NIŻ",
+      "cap": 150
+     },
+     {
+      "t": "DYPLOM",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "fi": {
+    "lignes": [
+     {
+      "t": "TAIDOT,",
+      "cap": 122
+     },
+     {
+      "t": "JOISTA ON ENEMMÄN",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "HYÖTYÄ KUIN",
+      "cap": 150
+     },
+     {
+      "t": "TUTKINNOSTA",
+      "cap": 198,
+      "couleur": "brun"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 122
+     },
+     {
+      "t": "KURIE TAU PRAVERS",
+      "cap": 176,
+      "couleur": "brun"
+     },
+     {
+      "t": "LABIAU NEI",
+      "cap": 150
+     },
+     {
+      "t": "DIPLOMAS",
       "cap": 198,
       "couleur": "brun"
      }
@@ -768,6 +864,98 @@
     "sous": [
      "2-3 uur om te leren"
     ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#2e8b57"
+      }
+     ],
+     "MESTERFOKON"
+    ],
+    "video": {
+     "id": "4p1HMP158Ug",
+     "titre": "Excel kezdőknek (1. rész) - ALAPFOGALMAK",
+     "chaine": "OktatOnline",
+     "vues": "10 E megtekintés",
+     "date": "4 évvel ezelőtt",
+     "duree": "5:58",
+     "avatar": "https://yt3.ggpht.com/benGbzriyIrCU0pMCGpk-iAorWasTCk_SBMu1pUZL9g2QPVEaQ3jYDhpD5faygVD0SEQKlwBLQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 óra a tanuláshoz"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "OPANOWAĆ",
+     [
+      {
+       "t": "EXCELA",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vDig2c7hbWw",
+     "titre": "Kurs Excel 2016 Dla Początkujących - Część 1 - Wstęp",
+     "chaine": "Złote Kursy",
+     "vues": "1,6 mln wyświetleń",
+     "date": "9 lat temu",
+     "duree": "11:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mgR5vQdr-vReV34L7mn1bX96dFyAZGQ7SNNdHM_N29OA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HALLITA",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "G2nmqjTO04k",
+     "titre": "Osuvat taidot: Excelin perusteet",
+     "chaine": "Osuvat Taidot",
+     "vues": "40 t. katselukertaa",
+     "date": "6 vuotta sitten",
+     "duree": "46:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nGzrBgJpBIBL0Y39Y7cn0z1W-Ac6uJEJWPaC9gyvHogA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "VALDYTI",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#2e8b57"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3ktR6Pmtk8o",
+     "titre": "MS Excel pamokos. Rūšiavimas ir filtravimas",
+     "chaine": "Artūras Šakalys",
+     "vues": "10 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "11:19",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kdqpwp29GAqsasuQTwnoGTQj6o04bRDP9QK79Zu0WPWbA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
    }
   },
   {
@@ -1139,6 +1327,98 @@
     "sous": [
      "3 maanden oefenen"
     ]
+   },
+   "hu": {
+    "titre": [
+     "ANGOLUL",
+     [
+      {
+       "t": "TANULNI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "rRuu8fAfAS4",
+     "titre": "Angol Tanulás: Hogyan tanulj angolul felnőtt korban KÖNNYEN?",
+     "chaine": "Kalman Tamas",
+     "vues": "593 megtekintés",
+     "date": "2 évvel ezelőtt",
+     "duree": "9:50",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mlGcHCV-w4LbrSC43w0FTJekpi3Xt_e1wPud_iW2DwAx4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 hónap gyakorlás"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "NAUCZYĆ SIĘ",
+     [
+      {
+       "t": "ANGIELSKIEGO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bneosJyBcxg",
+     "titre": "NAJLEPSZY (i najprostszy) sposób na angielski | ROCK YOUR ENGLISH odc.  274",
+     "chaine": "RockYourEnglish",
+     "vues": "73 tys. wyświetleń",
+     "date": "1 rok temu",
+     "duree": "10:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nDbqmk3MTMHSWqhsjxn-CK8HvruQkXvV4XsxpQBTQ8HRE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 miesiące praktyki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "OPPIA",
+     [
+      {
+       "t": "ENGLANTIA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "m6QXrJg-YBI",
+     "titre": "Nr 1 syy miksi et opi englantia",
+     "chaine": "Laudatur-enkku",
+     "vues": "5,3 t. katselukertaa",
+     "date": "2 vuotta sitten",
+     "duree": "1:21",
+     "avatar": "https://yt3.ggpht.com/Gh0rkxubvyRy37WGkg6AoEdibaNIQBmvc3Stac2iF23iP5ytc2DHwEhQ6cwJ21LzgXxhybG7uxk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 kuukautta harjoittelua"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMOKTI",
+     [
+      {
+       "t": "ANGLŲ KALBĄ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KuwLjwk-FQk",
+     "titre": "Anglų kalba pradedantiesiems: Dažniausiai naudojami veiksmažodžiai 1 - 50",
+     "chaine": "Anglų kalbos kursai Edukus",
+     "vues": "94 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "27:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-5F8_SEhjDMKQyJQcfOTqF9GzeEp-HaVE8Ro9g4GATA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3 mėn. praktikos"
+    ]
    }
   },
   {
@@ -1478,6 +1758,90 @@
     },
     "sous": [
      "5 min per dag"
+    ]
+   },
+   "hu": {
+    "titre": [
+     "LEGYEN",
+     [
+      {
+       "t": "ÁLTALÁNOS MŰVELTSÉGED",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "rövid leckék, valódi",
+      "tanárok tollából."
+     ]
+    },
+    "sous": [
+     "napi 5 perc"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "MIEĆ",
+     [
+      {
+       "t": "WIEDZĘ OGÓLNĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "krótkie lekcje od",
+      "prawdziwych nauczycieli."
+     ]
+    },
+    "sous": [
+     "5 min dziennie"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "SIVISTÄ",
+     [
+      {
+       "t": "ITSEÄSI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lyhyitä oppitunteja",
+      "oikeilta opettajilta."
+     ]
+    },
+    "sous": [
+     "5 min päivässä"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PLĖSTI",
+     [
+      {
+       "t": "AKIRATĮ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
     ]
    }
   },
@@ -1850,6 +2214,98 @@
     "sous": [
      "1-2 uur om te leren"
     ]
+   },
+   "hu": {
+    "titre": [
+     "SIKERES",
+     [
+      {
+       "t": "ÁLLÁSINTERJÚ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lV8a206aMAE",
+     "titre": "Mire figyelnek a HR-esek az állásinterjún?",
+     "chaine": "Gerilla Önéletrajz Műhely",
+     "vues": "29 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "11:59",
+     "avatar": "https://yt3.ggpht.com/-1DVEcY2O-e1dF-PvLDpXNUUIN3NM00fYHQOV_r4bAqllQEc0X3pylf_sKJvp5HYgsaBtNXW5A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 óra a tanuláshoz"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "PRZEJŚĆ",
+     [
+      {
+       "t": "ROZMOWĘ O PRACĘ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gGRfIQp937g",
+     "titre": "Bezbłędna ROZMOWA KWALIFIKACYJNA | Kammel Czanel #39",
+     "chaine": "Tomasz Kammel",
+     "vues": "472 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "4:30",
+     "avatar": "https://yt3.ggpht.com/yST9svcXhB3crm_MoCUUyxsTyhHFWPz294WLcWsOema4Zcc7gy9mQhVkB30RLQQ_vR1P6o9bBA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 godziny nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "PÄRJÄTÄ",
+     [
+      {
+       "t": "TYÖHAASTATTELUSSA",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "D0SanVNVrWY",
+     "titre": "Työhaastattelu - Näin kannattaa valmistautua haastatteluun⎪Duunitori",
+     "chaine": "Duunitori",
+     "vues": "69 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvb9IzAoVVZRZdnuQwjEth4jSBla2ksh7YJhZitu9lvIo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tuntia opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠLAIKYTI",
+     [
+      {
+       "t": "DARBO POKALBĮ",
+       "couleur": "#d0a239"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JjIUewI2C_I",
+     "titre": "Patarimai jaunimui: kaip pasiruošti darbo pokalbiui?",
+     "chaine": "Karjeros kodas",
+     "vues": "17 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "3:33",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lvqvzMDYBkc5O7KY6kNhiGKQS8fUx7wbaBYxoJMecpkg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 val. mokymosi"
+    ]
    }
   },
   {
@@ -2221,6 +2677,98 @@
     "sous": [
      "1 uur om te leren"
     ]
+   },
+   "hu": {
+    "titre": [
+     "BEOSZTANI",
+     [
+      {
+       "t": "AZ IDŐDET",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "lpSx_f1iWA8",
+     "titre": "SZOKÁSOK AMIVEL IDŐT NYERSZ (IDŐMENEDZSMENT TECHNIKÁK) - Tudományosan alátámasztott tanácsok",
+     "chaine": "ÖTTŐL TÍZIG",
+     "vues": "20 E megtekintés",
+     "date": "5 évvel ezelőtt",
+     "duree": "11:47",
+     "avatar": "https://yt3.ggpht.com/MqCAFnR1Obk_uRoRVJZHzez01REZHwc7mzw6E-SN3FZop9zqwM1vrPpqWsR0yjjregNEcn-0Sg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 óra a tanuláshoz"
+    ]
+   },
+   "pl": {
+    "titre": [
+     "ZARZĄDZAĆ",
+     [
+      {
+       "t": "SWOIM CZASEM",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "I1syN3c8SiM",
+     "titre": "8 ZASAD ZARZĄDZANIA CZASEM - GDYBYM TO WIEDZIAŁ WCZEŚNEJ #1",
+     "chaine": "Przeciętny Człowiek",
+     "vues": "465 tys. wyświetleń",
+     "date": "9 lat temu",
+     "duree": "10:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwZtzflFpP0qhUiZtsM11LR01co0oSv34IMczHFgDw_A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 godzina nauki"
+    ]
+   },
+   "fi": {
+    "titre": [
+     "HALLITA",
+     [
+      {
+       "t": "AIKAASI",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jA79fXAhP18",
+     "titre": "TOP 3 konkreettista menetelmää tehokkaaseen ajanhallintaan ⎪ Duunitori Työelämä",
+     "chaine": "Duunitori Työelämä",
+     "vues": "6 t. katselukertaa",
+     "date": "8 vuotta sitten",
+     "duree": "2:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRjXZnI_yuAF6Ctbp7Y2N8D-XU7f8eQTx7WvsLrzVpLg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tunti opetteluun"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PLANUOTI",
+     [
+      {
+       "t": "SAVO LAIKĄ",
+       "couleur": "#1f5f9e"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZbxNxLOb970",
+     "titre": "Saulius Jovaišas. Laiko planavimas. Kaip tinkamai nusistatyti prioritetus?",
+     "chaine": "Aš ir Psichologija",
+     "vues": "3,7 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "3:20",
+     "avatar": "https://yt3.ggpht.com/pTdrAM9b0ijDDOUmT85fcMJGAsk8C8w9yiiIcykoj59ISMB2xoPzrNSIN2JQV_rIgK54OkFdRoM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
    }
   },
   {
@@ -2591,6 +3139,98 @@
     },
     "sous": [
      "oefenen over meerdere weken"
+    ]
+   },
+   "hu": {
+    "titre": [
+     [
+      {
+       "t": "NYILVÁNOSAN",
+       "couleur": "#a9715d"
+      }
+     ],
+     "BESZÉLNI"
+    ],
+    "video": {
+     "id": "wMXKl9aBl3g",
+     "titre": "A nyilvánosságtól való félelemtől a kiugró sikerekig | Nyilvános beszéd tréning",
+     "chaine": "Manhertz József",
+     "vues": "9,5 E megtekintés",
+     "date": "11 évvel ezelőtt",
+     "duree": "15:52",
+     "avatar": "https://yt3.ggpht.com/An87dMqK7Cm8bvaDDRvKH15a-IdNOoqW9cVIM3DFtYcYpt-hm8g_JJaY0Ft06h1u-DDr5Dd8gD4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "több hetes gyakorlás"
+    ]
+   },
+   "pl": {
+    "titre": [
+     [
+      {
+       "t": "PRZEMAWIAĆ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "PUBLICZNIE"
+    ],
+    "video": {
+     "id": "7vjIAI2TmzY",
+     "titre": "WYSTĄPIENIA PUBLICZNE / JAK RADZIĆ SOBIE ZE STRESEM",
+     "chaine": "DOBRA MOWA. Wystąpienia publiczne",
+     "vues": "10 tys. wyświetleń",
+     "date": "2 lata temu",
+     "duree": "14:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbfbe_iFkKmZJhsgYPbm2_jHV3lDygwnMwg2vbZM9NamM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening przez kilka tygodni"
+    ]
+   },
+   "fi": {
+    "titre": [
+     [
+      {
+       "t": "ESIINTYÄ",
+       "couleur": "#a9715d"
+      }
+     ],
+     "ILMAN JÄNNITYSTÄ"
+    ],
+    "video": {
+     "id": "FpBmc2Vh1WE",
+     "titre": "5 VINKKIÄ ESIINTYMISJÄNNITYKSEN HELPOTTAMISEKSI",
+     "chaine": "ASSI",
+     "vues": "19 t. katselukertaa",
+     "date": "7 vuotta sitten",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nah0Vs3UQEgidPJT7nrhmzybt4yMgi_vUpkY8esH36jw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "harjoittelua useana viikkona"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "KALBĖTI",
+       "couleur": "#a9715d"
+      }
+     ],
+     "VIEŠAI"
+    ],
+    "video": {
+     "id": "TONzhLMgx2g",
+     "titre": "Viešojo kalbėjimo paslaptys: ekspertės patarimai, kaip atsikratyti baimės",
+     "chaine": "Lrytas.lt",
+     "vues": "6,6 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "18:32",
+     "avatar": "https://yt3.ggpht.com/3Z-QoeLzDSnujjfguDB5rQmgDMP6L1ail5-gcpwHaIlctVGRv6RxKjO_YymatJXchtFc3bcxPg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "kelių savaičių treniruotė"
     ]
    }
   }

@@ -231,8 +231,10 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
     ctx.fillStyle = "#1E1E1E";
     lp.forEach((l, i) => ctx.fillText(l, L / 2, yPhrase + i * pasP));
     if (puces.length) {
+      // Comme les siennes : la liste part un peu en retrait du début de l'intro (ou centrée en bloc, sans intro).
       const larg = Math.max(...puces.map((p) => ctx.measureText(p).width));
-      const x0 = L / 2 - larg / 2;
+      const debut = lp.length ? L / 2 - Math.max(...lp.map((l) => ctx.measureText(l).width)) / 2 + tp * 0.3 : L / 2 - larg / 2;
+      const x0 = Math.min(debut, L / 2 - larg / 2);
       ctx.textAlign = "left";
       puces.forEach((p, i) => ctx.fillText(p, x0, yPhrase + (lp.length + i) * pasP));
     }

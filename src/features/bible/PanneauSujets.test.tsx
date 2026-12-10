@@ -100,10 +100,11 @@ describe("le panneau des sujets de recherche", () => {
     await screen.findByRole("option", { name: "dos_donts_run" });
     expect(screen.getByRole("button", { name: /Donner le sujet/ })).toBeDisabled();
     fireEvent.change(screen.getByLabelText("Label du sujet"), { target: { value: "lab-run" } });
+    fireEvent.change(screen.getByLabelText("Nombre de comptes"), { target: { value: "2" } });
     const lancer = screen.getByRole("button", { name: /Lancer sur ce label/ });
     expect(lancer).toBeEnabled();
     fireEvent.click(lancer);
-    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith(expect.objectContaining({ sujet: "", consigne: "", labelId: "lab-run" })));
+    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith(expect.objectContaining({ sujet: "", consigne: "", labelId: "lab-run", cartesMax: 2 })));
   });
 
   it("annule un sujet après confirmation", async () => {

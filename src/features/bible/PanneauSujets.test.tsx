@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { SujetRecherche } from "./sujets";
 
-const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn(), lancerRechercheLibre: vi.fn(), lireBilanSujet: vi.fn() }));
+const api = vi.hoisted(() => ({ lireSujets: vi.fn(), lireBudgetEclaireurs: vi.fn(), ajouterSujet: vi.fn(), annulerSujet: vi.fn(), lancerRechercheLibre: vi.fn(), lireBilanSujet: vi.fn(), lireLabelsSujet: vi.fn() }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...api }));
 
 import { PanneauSujets } from "./PanneauSujets";
@@ -22,6 +22,7 @@ describe("le panneau des sujets de recherche", () => {
     api.ajouterSujet.mockResolvedValue(undefined);
     api.annulerSujet.mockResolvedValue(undefined);
     api.lancerRechercheLibre.mockResolvedValue(undefined);
+    api.lireLabelsSujet.mockResolvedValue([{ id: "lab-art", nom: "art_analyse" }, { id: "lab-run", nom: "dos_donts_run" }]);
   });
 
   it("dit quand passe le prochain agent, et lance une recherche libre en un clic", async () => {
@@ -77,9 +78,20 @@ describe("le panneau des sujets de recherche", () => {
 
     fireEvent.change(screen.getByLabelText("Budget en dollars"), { target: { value: "20" } });
     fireEvent.click(bouton);
-    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith({ sujet: "l'art : tableaux", consigne: "", langues: "de, it", budgetUsd: 20, cartesMax: null }));
+    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith({ sujet: "l'art : tableaux", consigne: "", langues: "de, it", budgetUsd: 20, cartesMax: null, labelId: null }));
     await waitFor(() => expect(screen.getByLabelText("Sujet")).toHaveValue(""));
     expect(api.lireSujets).toHaveBeenCalledTimes(2);
+  });
+
+  it("envoie le label choisi avec le sujet", async () => {
+    api.lireSujets.mockResolvedValue([]);
+    rendre();
+    await screen.findByRole("option", { name: "dos_donts_run" });
+    fireEvent.change(screen.getByLabelText("Sujet"), { target: { value: "running pour femmes" } });
+    fireEvent.change(screen.getByLabelText("Label du sujet"), { target: { value: "lab-run" } });
+    fireEvent.click(screen.getByRole("button", { name: /Donner le sujet/ }));
+    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith(expect.objectContaining({ sujet: "running pour femmes", labelId: "lab-run" })));
+    await waitFor(() => expect(screen.getByLabelText("Label du sujet")).toHaveValue(""));
   });
 
   it("annule un sujet après confirmation", async () => {

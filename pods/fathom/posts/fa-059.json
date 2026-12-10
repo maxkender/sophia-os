@@ -23,7 +23,8 @@
   "no": "3 ferdigheter som får deg til å virke smartere",
   "et": "3 oskust, millega näed targem välja",
   "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis",
-  "sr": "3 veštine zbog kojih izgledaš pametnije"
+  "sr": "3 veštine zbog kojih izgledaš pametnije",
+  "pt": "3 competências que te fazem parecer mais inteligente"
  },
  "legendes": {
   "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
@@ -47,13 +48,14 @@
   "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter",
   "et": "3 oskust, millega näed targem välja #oskused #eneseareng #õppimine",
   "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis #įgūdžiai #saviugda #mokymasis",
-  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje"
+  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje",
+  "pt": "3 competências que te fazem parecer mais inteligente #desenvolvimentopessoal #aprendernotiktok #curiosidade"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe). 03/12 : ajouté en et, lt et sr (règle du 02/12) : vidéos natives quand une recherche les avait déjà trouvées, sinon la vidéo anglaise du deck (et : lecture et frappe ; lt : frappe).",
+ "notes": "cta B. Full test (jauge BLEO du 09/11) : accroche neuve au format liste de @fathom0g (« 3 Skills That Make You Look Smarter »), jamais faite chez nous. Étapes : calcul mental, lecture rapide, Sophia, frappe rapide. Langues des comptes du label (en, de, it, pt-BR, es-419), vidéos natives par langue. 29/11 : ajouté en fi et no (rattrapage), cta B. no : le calcul mental devient les pourcentages de tête, et la frappe rapide devient le discours sans préparation (pas de vidéo norvégienne native sur la frappe). 03/12 : ajouté en et, lt et sr (règle du 02/12) : vidéos natives quand une recherche les avait déjà trouvées, sinon la vidéo anglaise du deck (et : lecture et frappe ; lt : frappe). 10/12 : ajouté en pt ; vidéos natives sauf, en anglais : calcul mental (miniature portugaise avec un visage tiers) et écrire plus vite (aucune vidéo portugaise).",
  "slides": [
   {
    "type": "couverture",
@@ -431,6 +433,23 @@
       }
      ]
     ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "3 COMPETÊNCIAS",
+       "bronze": true
+      }
+     ],
+     "QUE TE FAZEM PARECER",
+     [
+      {
+       "t": "MAIS INTELIGENTE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -762,6 +781,21 @@
      "date": "pre 6 godina",
      "duree": "0.57",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kAsjW8dWy4Qwf_T2ynTWnlP2HK32YSBQtrhtNhp4pv6g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "FAZ CONTAS",
+     "DE CABEÇA"
+    ],
+    "video": {
+     "id": "1wAr2Kbe-GM",
+     "titre": "How to Calculate Faster than a Calculator - Mental Math #1",
+     "chaine": "Brain Station",
+     "vues": "7.6M views",
+     "date": "1 year ago",
+     "duree": "5:05",
+     "avatar": "https://yt3.ggpht.com/_Q8DnNm6nXHjLtNGWuhMlvqt1G9BilcflliJv28jFQcsjtUtfUWvRo6FNTWkhRXno84QkJOPQw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1096,6 +1130,21 @@
      "duree": "4.26",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt": {
+    "titre": [
+     "LEITURA",
+     "RÁPIDA"
+    ],
+    "video": {
+     "id": "4M-0255Pe4U",
+     "titre": "Aprenda LEITURA DINÂMICA em 10 minutos",
+     "chaine": "Susane Ribeiro",
+     "vues": "2 mi visualizações",
+     "date": "há 4 anos",
+     "duree": "9:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcJZnDpPpRmbcBHm8FQzEWMIrhTjJK5WR3HuL7PCU8bMAW=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1384,6 +1433,19 @@
      "texte": [
       "5 minuta dnevno",
       "da znaš ponešto o svemu."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "SABE UM POUCO",
+     "DE TUDO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
      ]
     }
    }
@@ -1718,6 +1780,21 @@
      "date": "pre 4 godine",
      "duree": "2.47",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kGifdOfl9HqTICEk5Em2ZjjJ9xcjFabbDF2UCuB14WOR8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "ESCREVE MAIS",
+     "DEPRESSA"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

@@ -59,6 +59,9 @@ export const POLICE = {
   barlowGrasI: "FG Barlow Condensed ExtraBold Italic",
   outfit: "FG Outfit Black",
   notesI: "FG DM Sans Medium Italic",
+  mont: "FG Montserrat",
+  montDemi: "FG Montserrat SemiBold",
+  montGras: "FG Montserrat Bold",
 } as const;
 
 GlobalFonts.registerFromPath(join(DOSSIER, "LeagueGothic-400.ttf"), POLICE.titre);
@@ -88,3 +91,7 @@ GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-BlackItalic.ttf"), P
 GlobalFonts.registerFromPath(join(DOSSIER, "BarlowCondensed-ExtraBoldItalic.ttf"), POLICE.barlowGrasI);
 GlobalFonts.registerFromPath(join(DOSSIER, "Outfit-900.ttf"), POLICE.outfit);
 GlobalFonts.registerFromPath(join(DOSSIER, "DMSans-Italic-500.ttf"), POLICE.notesI);
+// Ses slides à cartes lavande (fg-010, « Every part of your BACK matters ») : Montserrat (OFL, copiée du podz charl).
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Regular.ttf"), POLICE.mont);
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-SemiBold.ttf"), POLICE.montDemi);
+GlobalFonts.registerFromPath(join(DOSSIER, "Montserrat-Bold.ttf"), POLICE.montGras);

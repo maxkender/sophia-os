@@ -128,3 +128,8 @@ Le pilote `posts/fa-001.json` est l'exemple complet. Les ids : `fa-001`, `fa-002
 	- La veille par défaut (60 posts) ne voit que les 3 dernières semaines : pour les posts prouvés de fin octobre et de novembre, `npm run veille -- --posts 130` (0,22 $). Deux posts de la liste (7704422362896157955 « Nerdy Hobby Ideas », 7705138484570344726 « 5 Things You Can Do Tonight… ») n'y sont pas sortis.
 	- `npm run youtube -- --id <id>` échoue parfois (« introuvable ») ou renvoie un titre traduit (vietnamien, arabe…) : ajoute `--recherche "<titre anglais exact>"`. Vérifie toujours le titre de chaque carte sur la planche.
 	- Le bulgare (bg) : peu de vidéos natives au niveau ; cta A en bg : « научи нещо ново всеки ден, / за 5 минути. », cta B : « 5 минути на ден / за да знаеш по малко за всичко. ». Les titres colorés d'une étape s'écrivent `[{ "t": …, "couleur": … }]` (une liste, pas un objet seul).
+- **10/12.** 9 remakes de posts prouvés (fa-112 à fa-120, les 9 premiers de la liste, dans l'ordre) et 3 rattrapages en pt (fa-063, fa-062, fa-059).
+	- `npm run veille -- --urls <lien1>,<lien2> --jours 2000` marche maintenant dans notre atelier (repris de bitter) : 9 posts pour 0,02 $.
+	- Des posts de @fathom0g montrent des résultats YouTube en liste (« 5 Things To Master Before 30 ») ou une phrase sous chaque vidéo (« Signs You're Smarter ») : refaits dans notre étape (une vidéo, `sous` pour la phrase).
+	- Les rattrapages de fa-012, fa-001 et fa-029 portent la carte UnSwipe : ne pas les livrer tels quels ; traduire leurs versions -v2 (fa-012-v2, fa-001-v2) ou le dire au chef.
+	- Une chaîne dont le nom a des caractères chinois s'affiche en carrés (police) : garder la partie latine (« Xiaomanyc »).

@@ -9,6 +9,7 @@ import {
   avecSemainesFixees,
   estJalonJours,
   nomJalonJours,
+  periodeJalonJours,
   semaineDe,
   centimes,
   dollarsUpwork,
@@ -329,4 +330,14 @@ Deno.test("09/12 : Calyra sur MK : milestone « Days » au prorata, payé avec l
   assertEquals(trop.jours, undefined);
   // Sans jours : le plan est inchangé.
   assertEquals(avecJours(base, null, R), base);
+});
+
+Deno.test("09/12 : la période d'un « Days » lue dans son nom", () => {
+  assertEquals(periodeJalonJours("Days 04–13/12", "2026-12-09"), { debut: "2026-12-04", fin: "2026-12-13" });
+  assertEquals(periodeJalonJours("Days 21/11–13/12", "2026-12-09"), { debut: "2026-11-21", fin: "2026-12-13" });
+  assertEquals(periodeJalonJours("Days 28/12–03/01", "2026-12-20"), { debut: "2026-12-28", fin: "2027-01-03" });
+  assertEquals(periodeJalonJours("Days 28/12–03/01", "2027-01-05"), { debut: "2026-12-28", fin: "2027-01-03" });
+  assertEquals(periodeJalonJours(nomJalonJours("2026-12-16", "2026-12-20"), "2026-12-21"), { debut: "2026-12-16", fin: "2026-12-20" });
+  assertEquals(periodeJalonJours("Week 51 · 14/12–20/12 · 1 account", "2026-12-09"), null);
+  assertEquals(periodeJalonJours("Days 31/02–03/03", "2026-12-09"), null);
 });

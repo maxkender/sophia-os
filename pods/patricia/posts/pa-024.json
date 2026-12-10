@@ -1,0 +1,573 @@
+{
+ "id": "pa-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+  "vues": 143400,
+  "publie_le": "2025-01-04",
+  "accroche": "Meilleurs exos épaules >>>>"
+ },
+ "titre": {
+  "fr": "Meilleurs exos épaules",
+  "en": "Best shoulder exercises",
+  "hu": "A legjobb vállgyakorlatok",
+  "sr": "Najbolje vežbe za ramena",
+  "it": "I migliori esercizi per le spalle",
+  "ro": "Cele mai bune exerciții pentru umeri",
+  "pt-BR": "Melhores exercícios de ombro"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance épaules 💪\n\n#epaules #muscu #salledesport #musculationfemme #pourtoi",
+  "en": "save it for your next shoulder day 💪\n\n#shoulders #shoulderworkout #gymgirl #gym #fyp",
+  "hu": "mentsd el a következő vállnapodhoz 💪\n\n#váll #válledzés #edzőterem #edzés #fyp",
+  "sr": "sačuvaj za sledeći trening ramena 💪\n\n#ramena #treningramena #teretana #trening #fyp",
+  "it": "salvalo per il prossimo allenamento spalle 💪\n\n#spalle #allenamentospalle #palestra #allenamento #perte",
+  "ro": "salvează-l pentru următoarea zi de umeri 💪\n\n#umeri #antrenamentumeri #sala #antrenament #pentrutine",
+  "pt-BR": "salva pro seu próximo treino de ombro 💪\n\n#ombros #treinodeombro #academia #treino #fyp"
+ },
+ "musique": {
+  "titre": "Tom Platz x Travis Scott MY EYES",
+  "url": "https://www.tiktok.com/music/original-sound-7283713363723471647"
+ },
+ "notes": "Remake de SA séance épaules (« Meilleurs exos épaules >>>> », 143,5 k vues, 04/01/2025), avec SON accroche, sa musique et ses 6 slides au pixel près (images/source/7456134813108473110), mêmes zones et mêmes noms d’exercices que pa-004 (le full test de ce post, sans son lien, avec une autre accroche). Page Calyra neuve en 4e (« Et côté protéines ? ») : le muscle se construit avec assez de protéines ; l’appli Calyra estime les calories et les macros en une photo ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7456134813108473110/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 1
+  },
+  "images/source/7456134813108473110/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 2
+  },
+  "images/source/7456134813108473110/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 3
+  },
+  "images/source/7456134813108473110/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 4
+  },
+  "images/source/7456134813108473110/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 5
+  },
+  "images/source/7456134813108473110/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7456134813108473110",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7456134813108473110/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      70,
+      940,
+      940,
+      190
+     ],
+     "taille": 63
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      130,
+      1138,
+      820,
+      70
+     ],
+     "taille": 55
+    }
+   ],
+   "fr": {
+    "q": "Meilleurs exos épaules",
+    "a": ">>>>"
+   },
+   "en": {
+    "q": "Best shoulder exercises",
+    "a": ">>>>"
+   },
+   "hu": {
+    "q": "A legjobb vállgyakorlatok",
+    "a": ">>>>"
+   },
+   "sr": {
+    "q": "Najbolje vežbe za ramena",
+    "a": ">>>>"
+   },
+   "it": {
+    "q": "I migliori esercizi per le spalle",
+    "a": ">>>>"
+   },
+   "ro": {
+    "q": "Cele mai bune exerciții pentru umeri",
+    "a": ">>>>"
+   },
+   "pt-BR": {
+    "q": "Melhores exercícios de ombro",
+    "a": ">>>>"
+   }
+  },
+  {
+   "image": "images/source/7456134813108473110/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      505,
+      962,
+      95
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Développé militaire"
+   },
+   "en": {
+    "t": "Overhead press"
+   },
+   "hu": {
+    "t": "Katonai nyomás"
+   },
+   "sr": {
+    "t": "Vojnički potisak"
+   },
+   "it": {
+    "t": "Military press"
+   },
+   "ro": {
+    "t": "Presă militară"
+   },
+   "pt-BR": {
+    "t": "Desenvolvimento militar"
+   }
+  },
+  {
+   "image": "images/source/7456134813108473110/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      501,
+      962,
+      165
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Développé épaules avec\nhaltères"
+   },
+   "en": {
+    "t": "Seated dumbbell\nshoulder press"
+   },
+   "hu": {
+    "t": "Vállból nyomás\nkézisúlyzóval"
+   },
+   "sr": {
+    "t": "Potisak za ramena\nsa bučicama"
+   },
+   "it": {
+    "t": "Lento avanti\ncon manubri"
+   },
+   "ro": {
+    "t": "Presă pentru umeri\ncu gantere"
+   },
+   "pt-BR": {
+    "t": "Desenvolvimento\ncom halteres"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et côté protéines ?",
+    "c": "des épaules plus fortes, c’est du muscle en plus, et le muscle se construit avec assez de protéines : l’appli Calyra estime les calories et les macros de ton repas en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And what about protein?",
+    "c": "stronger shoulders means more muscle, and muscle is built with enough protein: the Calyra app estimates the calories and macros of your meal from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És a fehérje?",
+    "c": "az erősebb váll több izmot jelent, az izom pedig elég fehérjéből épül: a Calyra alkalmazás egyetlen fotóból megbecsüli az étkezésed kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A proteini?",
+    "c": "jača ramena znače više mišića, a mišić se gradi uz dovoljno proteina: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe tvog obroka",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E le proteine?",
+    "c": "spalle più forti vogliono dire più muscolo, e il muscolo si costruisce con abbastanza proteine: l’app Calyra stima calorie e macro del tuo pasto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și proteinele?",
+    "c": "umeri mai puternici înseamnă mai mult mușchi, iar mușchiul se construiește cu destule proteine: aplicația Calyra estimează caloriile și macro-urile mesei tale dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E a proteína?",
+    "c": "ombros mais fortes são mais músculo, e músculo se constrói com proteína suficiente: o app Calyra estima as calorias e os macros da sua refeição com uma foto",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7456134813108473110/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      1056,
+      420,
+      24,
+      90
+     ],
+     "efface": [
+      -40,
+      0
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      220,
+      456,
+      36,
+      28
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      70,
+      473,
+      924,
+      72
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Élévations frontales"
+   },
+   "en": {
+    "t": "Front raises"
+   },
+   "hu": {
+    "t": "Előreemelés"
+   },
+   "sr": {
+    "t": "Prednje podizanje bučica"
+   },
+   "it": {
+    "t": "Alzate frontali"
+   },
+   "ro": {
+    "t": "Ridicări frontale"
+   },
+   "pt-BR": {
+    "t": "Elevação frontal"
+   }
+  },
+  {
+   "image": "images/source/7456134813108473110/5.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      1056,
+      405,
+      24,
+      145
+     ],
+     "efface": [
+      -40,
+      0
+     ]
+    },
+    {
+     "id": "m",
+     "type": "masque",
+     "box": [
+      236,
+      432,
+      34,
+      26
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      80,
+      442,
+      920,
+      88
+     ],
+     "taille": 70
+    }
+   ],
+   "fr": {
+    "t": "Élévations latérales"
+   },
+   "en": {
+    "t": "Lateral raises"
+   },
+   "hu": {
+    "t": "Oldalemelés"
+   },
+   "sr": {
+    "t": "Bočno podizanje bučica"
+   },
+   "it": {
+    "t": "Alzate laterali"
+   },
+   "ro": {
+    "t": "Ridicări laterale"
+   },
+   "pt-BR": {
+    "t": "Elevação lateral"
+   }
+  },
+  {
+   "image": "images/source/7456134813108473110/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      500,
+      942,
+      82
+     ],
+     "taille": 69
+    }
+   ],
+   "fr": {
+    "t": "Oiseau assis sur un banc"
+   },
+   "en": {
+    "t": "Seated rear delt fly"
+   },
+   "hu": {
+    "t": "Ülő hátsó váll emelés"
+   },
+   "sr": {
+    "t": "Rasklapanje u pretklonu sedeći"
+   },
+   "it": {
+    "t": "Alzate posteriori da seduta"
+   },
+   "ro": {
+    "t": "Fluturări în aplecare, așezat"
+   },
+   "pt-BR": {
+    "t": "Crucifixo inverso sentado"
+   }
+  }
+ ]
+}

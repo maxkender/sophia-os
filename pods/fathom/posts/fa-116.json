@@ -1,0 +1,142 @@
+{
+ "id": "fa-116",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7706952262681120022",
+  "vues": 17000
+ },
+ "titre": {
+  "en": "10/10 Hobbies For Less Than $50"
+ },
+ "legendes": {
+  "en": "10/10 Hobbies For Less Than $50 #learnontiktok #selfimprovement #fyp"
+ },
+ "musique": {
+  "titre": "let it happen bro",
+  "url": "https://www.tiktok.com/music/let-it-happen-bro-7315156165092330246"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Hobbies For Less Than $50 », 17 k vues, 11/11 ; Sophia en plus de leurs 5 loisirs, mêmes vidéos sauf la boxe (Tony Jeffries)). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HOBBIES FOR",
+     [
+      {
+       "t": "LESS THAN $50",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BOXING"
+    ],
+    "video": {
+     "id": "kKDHdsVN0b8",
+     "titre": "Basics of Boxing - Training for Beginners at Home",
+     "chaine": "Tony Jeffries",
+     "vues": "7.6M views",
+     "date": "6 years ago",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWjGS4Ozpz17yCf1uEZfb5C2lbtgkYe3UvFn7mQDusZg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "RUNNING"
+    ],
+    "video": {
+     "id": "0J42_MuTxoU",
+     "titre": "How Running Completely Changes The Human Body",
+     "chaine": "Nicklas Rossner",
+     "vues": "2.3M views",
+     "date": "1 year ago",
+     "duree": "7:34",
+     "avatar": "https://yt3.ggpht.com/_rHUDggAueTG55Tn04E2Z-F33Ml4FQshqU2rABmPmHgdDCJtLyHqStFCqWgWPBRXsoaQszkT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARNING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "CHESS"
+    ],
+    "video": {
+     "id": "OCSbzArwB10",
+     "titre": "How To Play Chess: The Ultimate Beginner Guide",
+     "chaine": "GothamChess",
+     "vues": "14M views",
+     "date": "6 years ago",
+     "duree": "31:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "HIKING"
+    ],
+    "video": {
+     "id": "aIIAi4L8qbs",
+     "titre": "Get Started Hiking 101/Tips & Tricks For Beginners",
+     "chaine": "gideonstactical",
+     "vues": "168K views",
+     "date": "5 years ago",
+     "duree": "15:44",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kL9b694kKUAYILpaZuXsJ43Lk3icYk6B-X2k8vOfUo26U=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "ORIGAMI"
+    ],
+    "video": {
+     "id": "d6hG7ha3bD4",
+     "titre": "Cute Origami Elephant - Easy Paper Elephant Making",
+     "chaine": "Easy Paper Origami",
+     "vues": "3M views",
+     "date": "4 years ago",
+     "duree": "9:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGp-GWu8LkHNkzKa6QTz9iOqiFa8wuO_TJ8J1UCAH-MUM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

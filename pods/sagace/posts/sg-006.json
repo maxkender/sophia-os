@@ -26,7 +26,9 @@
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα",
   "es": "Habilidades 10/10 que puedes aprender en un día",
   "bg": "Умения 10/10, които можеш да научиш за един ден",
-  "et": "Oskused 10/10, mida saad õppida ühe päevaga"
+  "et": "Oskused 10/10, mida saad õppida ühe päevaga",
+  "lt": "Įgūdžiai 10/10, kuriuos gali išmokti per vieną dieną",
+  "nl": "Skills 10/10 die je in één dag kunt leren"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -48,7 +50,9 @@
   "el": "Δεξιότητες 10/10 που μπορείς να μάθεις σε μία μέρα #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
   "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
   "bg": "Умения 10/10, които можеш да научиш за един ден #учисвтикток #саморазвитие #умения",
-  "et": "Oskused 10/10, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused"
+  "et": "Oskused 10/10, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused",
+  "lt": "Įgūdžiai 10/10, kuriuos gali išmokti per vieną dieną #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "Skills 10/10 die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -466,6 +470,48 @@
      },
      {
       "t": "ÜHE PÄEVAGA",
+      "cap": 118
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 138
+     },
+     {
+      "t": "KURIUOS GALI",
+      "cap": 120
+     },
+     {
+      "t": "IŠMOKTI",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PER VIENĄ DIENĄ",
+      "cap": 118
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 138
+     },
+     {
+      "t": "DIE JE KUNT",
+      "cap": 120
+     },
+     {
+      "t": "LEREN",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "IN ÉÉN DAG",
       "cap": 118
      }
     ]
@@ -931,6 +977,52 @@
     },
     "sous": [
      "2-3 tundi õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "DEBESIS",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AoD4C21IDRs",
+     "titre": "Debesys || Dabar žinai # 04",
+     "chaine": "Mokslo sriuba",
+     "vues": "8 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "5:26",
+     "avatar": "https://yt3.ggpht.com/3P0vq4657VLt1j9E88_oogXjdb97QgbFNJTRZjAlIJngbpNuQFcy65PfDEfO_2N3Ypd-YRZ5=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "DE WOLKEN",
+     [
+      {
+       "t": "LEZEN",
+       "couleur": "#3a9bd9"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uuTEJCTHF0U",
+     "titre": "Wat vertelt een wolk jou over het weer?",
+     "chaine": "Het Klokhuis",
+     "vues": "16K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "3:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
     ]
    }
   },
@@ -1415,6 +1507,53 @@
     "sous": [
      "3-4 tundi õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     "SKAIČIUOTI",
+     [
+      {
+       "t": "PROCENTUS",
+       "couleur": "#e0262b"
+      }
+     ],
+     "MINTINAI"
+    ],
+    "video": {
+     "id": "r2gr8KPfbpM",
+     "titre": "Mokykla+ | Matematika | 5-8 klasė | Procentai, proporcijos, palūkanos || Laisvės TV X",
+     "chaine": "LaisvėsTV X",
+     "vues": "18 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "15:56",
+     "avatar": "https://yt3.ggpht.com/H0pmqDOsZAjya1Xm3O0-Z2dQ5BMMXhPX2qIDunKFEYOF6EFK3y4W5sKn8ijIt8KxVA-orSr4s8w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "RAZENDSNEL",
+       "couleur": "#e0262b"
+      }
+     ],
+     "HOOFDREKENEN"
+    ],
+    "video": {
+     "id": "Kvfn2x_J3JI",
+     "titre": "Hoe reken je sneller dan een rekenmachine?",
+     "chaine": "Mathastic",
+     "vues": "2,1K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "2:59",
+     "avatar": "https://yt3.ggpht.com/7H_i55xXJqkFUXUTvgJemZEVHlLo8Z_mLFNahv9mCokt7Bmf5HY7kdf1x5OeJBf2Iji5UvQ2oyE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 uur om te leren"
+    ]
    }
   },
   {
@@ -1838,6 +1977,48 @@
     },
     "sous": [
      "5 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MAITINTI",
+     [
+      {
+       "t": "SAVO SMEGENIS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "JE BREIN",
+     [
+      {
+       "t": "VOEDEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2302,6 +2483,52 @@
     "sous": [
      "1 tund õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     "ORIENTUOTIS",
+     [
+      {
+       "t": "MIŠKE",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uFxCFHK702Q",
+     "titre": "Kaip naudotis kompasu ir žemėlapiu?",
+     "chaine": "Siauras Kelias",
+     "vues": "5,3 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "4:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRyEKMFDr5yEZmz2YQvNCXwqzjqEAvTvME-un_SzEI4w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "JE WEG VINDEN",
+     [
+      {
+       "t": "IN HET BOS",
+       "couleur": "#2fa84f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ZnU7fwL0MXk",
+     "titre": "Oriënteren van een kaart met een kompas + peilen (schieten) met het kompas.",
+     "chaine": "Scoutstechnieken met Ram",
+     "vues": "3,3K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "14:32",
+     "avatar": "https://yt3.ggpht.com/LGWidz7C5JOU1H1JiuZ_NgYmloCh34vm-IerqqPdF9fA77ZkSN0GLAW8CvABFetgUy8ACkabMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2764,6 +2991,52 @@
     },
     "sous": [
      "30 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠKEPTI OMLETĄ",
+     [
+      {
+       "t": "KAIP ŠEFAS",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "l8MQYSuS7EI",
+     "titre": "Omletas* Idėja pusryčiams* Trys taisyklės #DeVija",
+     "chaine": "DeVija",
+     "vues": "9,9 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "4:13",
+     "avatar": "https://yt3.ggpht.com/HRAR2HX25rbeaENjJzddcexee4sTWIaefxDb-MtCqtXweXWEqZ7aFtCy6D8dAnOsKbCzr1Gp17I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN OMELET",
+     [
+      {
+       "t": "ALS EEN CHEF",
+       "couleur": "#d9b52c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NpdWR9Ak0Uw",
+     "titre": "Keukenbasics: een omelet maken",
+     "chaine": "FoodTube",
+     "vues": "72K weergaven",
+     "date": "17 jaar geleden",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMM9Z40P1ibFoAe7pD8GfqeQwlInv9EnmWafYvNVb6Gu4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
     ]
    }
   },
@@ -3234,6 +3507,52 @@
     },
     "sous": [
      "15 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "UŽRIŠTI",
+     [
+      {
+       "t": "KAKLARAIŠTĮ",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iZ8A5va3Bv4",
+     "titre": "Kaip užrišti kaklaraištį",
+     "chaine": "HARMMAN",
+     "vues": "28 tūkst. peržiūrų",
+     "date": "prieš 9 metus",
+     "duree": "2:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lz8h36dEVXoibkOpLDQ7Etr9DVl_rfPgNVTl8aeHOlgQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN DAS",
+     [
+      {
+       "t": "STRIKKEN",
+       "couleur": "#b77bd6"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W671DG50nC8",
+     "titre": "Hoe knoop je een das  Yani",
+     "chaine": "Kurt Willems",
+     "vues": "94K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "2:13",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nO-IUmKz8wGS4tvyoMJrRfqXOdktJycgkyzHPi3Kty4zE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
     ]
    }
   }

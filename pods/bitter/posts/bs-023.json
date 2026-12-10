@@ -1,0 +1,495 @@
+{
+ "id": "bs-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7470403401021394218",
+  "vues": 26600,
+  "publie_le": "2025-02-12",
+  "accroche": "how to organize a protest at YOUR school"
+ },
+ "titre": {
+  "en": "how to organize a protest at YOUR school",
+  "hu": "hogyan szervezz tüntetést a SAJÁT iskoládban",
+  "sr": "kako da organizuješ protest u SVOJOJ školi",
+  "it": "come organizzare una protesta nella TUA scuola",
+  "pt-BR": "como organizar um protesto na SUA escola",
+  "ro": "cum să organizezi un protest în ȘCOALA TA",
+  "tr": "KENDİ okulunda nasıl protesto düzenlenir"
+ },
+ "legendes": {
+  "en": "save this 📢\n\n#highschool #school #studentvoice #studytok #fyp",
+  "hu": "mentsd el 📢\n\n#gimi #iskola #diákok #tanulás #fyp",
+  "sr": "sačuvaj 📢\n\n#srednjaskola #skola #ucenici #studytok #fyp",
+  "it": "salvalo 📢\n\n#liceo #scuola #studenti #studytok #perte",
+  "pt-BR": "salva isso 📢\n\n#ensinomedio #escola #estudantes #studytok #fyp",
+  "ro": "salvează 📢\n\n#liceu #scoala #elevi #studytok #fyp",
+  "tr": "kaydet 📢\n\n#lise #okul #öğrenciler #studytok #keşfet"
+ },
+ "musique": {
+  "titre": "Hello? (le son de son post)",
+  "url": "https://www.tiktok.com/music/hello-5000000001383535848"
+ },
+ "notes": "Remake de son post « how to organize a protest at YOUR school » (7470403401021394218, 26,6 k vues, 12/02/2025), refait depuis la décision d'Adrien du 09/12 (PR #2912) : sa structure et ses trois points, traduits à la main, sans rien ajouter de notre cru. SANS IA : ses 4 slides, tout effacé sur ses fonds (crème pour la couverture, blanc ensuite) et réécrit. Marques retirées : Snapchat, Instagram, Reddit deviennent « your school's social media pages, group chats ». Son illustration de couverture (une dessinatrice), son Rilakkuma, ses Sylvanian Families et ses chats dessinés remplacés par des netsuke du Met (hiboux, tambour, chats, cerfs). Pas de slide d'appli chez elle : un point Sophia AJOUTÉ en 3e sur 5, neutre (« on a different note », la phrase vraie et le LOGO), qui ne parle jamais du sujet ; fond blanc de sa slide 4 de « clubs to start at your school ». Le gift guide (52,7 k) et « breathe » (33,7 k), plus haut dans la liste, sont reportés : trop longs pour être parfaits le 10/12.",
+ "images": {
+  "images/siennes/7470403401021394218/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7470403401021394218",
+   "slide": 1
+  },
+  "images/objets/hiboux-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 60265,
+   "titre": "Netsuke of Owl and Two Owlets, 18th–19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60265"
+  },
+  "images/siennes/7470403401021394218/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7470403401021394218",
+   "slide": 2
+  },
+  "images/objets/tambour-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59376,
+   "titre": "Netsuke of Ashinaga Beating a Drum, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59376"
+  },
+  "images/siennes/7474130411120037163/4.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout effacé)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474130411120037163",
+   "slide": 4
+  },
+  "images/siennes/7470403401021394218/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7470403401021394218",
+   "slide": 3
+  },
+  "images/objets/chats-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59249,
+   "titre": "Netsuke of Two Cats, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59249"
+  },
+  "images/siennes/7470403401021394218/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7470403401021394218",
+   "slide": 4
+  },
+  "images/objets/cerfs-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59782,
+   "titre": "Netsuke of Two Deer, 18th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59782"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7470403401021394218/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#F6F2E9"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      860,
+      230
+     ],
+     "taille": 80,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      280,
+      460,
+      520,
+      520
+     ],
+     "src": "images/objets/hiboux-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "how to organize a protest at YOUR school"
+   },
+   "hu": {
+    "t": "hogyan szervezz tüntetést a SAJÁT iskoládban"
+   },
+   "sr": {
+    "t": "kako da organizuješ protest u SVOJOJ školi"
+   },
+   "it": {
+    "t": "come organizzare una protesta nella TUA scuola"
+   },
+   "pt-BR": {
+    "t": "como organizar um protesto na SUA escola"
+   },
+   "ro": {
+    "t": "cum să organizezi un protest în ȘCOALA TA"
+   },
+   "tr": {
+    "t": "KENDİ okulunda nasıl protesto düzenlenir"
+   }
+  },
+  {
+   "image": "images/siennes/7470403401021394218/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFDFE"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      860,
+      230
+     ],
+     "taille": 84,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      380,
+      640,
+      140
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "couleur": "#111111"
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      480,
+      640,
+      500,
+      260
+     ],
+     "taille": 34,
+     "pas": 1.42,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      110,
+      560,
+      300,
+      480
+     ],
+     "src": "images/objets/tambour-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "1. plan the type of protest",
+    "n": "most impactful: walk-outs and mass absences",
+    "p": "tip: work together w/ a large group of people to plan! tell anyone and everyone"
+   },
+   "hu": {
+    "t": "1. tervezd meg a tüntetés formáját",
+    "n": "a leghatásosabb: kivonulás az óráról és tömeges hiányzás",
+    "p": "tipp: egy nagy csapattal együtt tervezzetek! szólj mindenkinek"
+   },
+   "sr": {
+    "t": "1. isplaniraj vrstu protesta",
+    "n": "najveći efekat: napuštanje časova i masovno odsustvo",
+    "p": "savet: planirajte zajedno u velikoj grupi! reci svima redom"
+   },
+   "it": {
+    "t": "1. scegli il tipo di protesta",
+    "n": "le più efficaci: uscire dalle lezioni e assenze di massa",
+    "p": "consiglio: organizzatevi in un gruppo numeroso! ditelo a chiunque"
+   },
+   "pt-BR": {
+    "t": "1. planeja o tipo de protesto",
+    "n": "os de maior impacto: sair da aula e faltas em massa",
+    "p": "dica: planeja junto com um grupo grande de pessoas! conta pra todo mundo"
+   },
+   "ro": {
+    "t": "1. plănuiește tipul de protest",
+    "n": "cele mai eficiente: ieșitul de la ore și absențele în masă",
+    "p": "sfat: plănuiți împreună, într-un grup mare! spune-le tuturor"
+   },
+   "tr": {
+    "t": "1. protestonun türünü planla",
+    "n": "en etkilisi: dersi terk etmek ve toplu devamsızlık",
+    "p": "ipucu: büyük bir grupla birlikte planlayın! herkese haber ver"
+   }
+  },
+  {
+   "image": "images/siennes/7474130411120037163/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFDFE"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      230
+     ],
+     "taille": 84,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      380,
+      520,
+      520
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "couleur": "#111111",
+     "accent": "#8A9BB0"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      560,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "on a different note",
+    "n": "i do one short lesson a day in the *Sophia* app: history, art, science… written by teachers, with a quiz after each one. ten minutes a day"
+   },
+   "hu": {
+    "t": "egészen más téma",
+    "n": "naponta elvégzek egy rövid leckét a *Sophia* appban: történelem, művészet, tudomány… tanárok írják, és mindegyik után van egy kvíz. napi tíz perc"
+   },
+   "sr": {
+    "t": "sasvim druga tema",
+    "n": "svaki dan uradim jednu kratku lekciju u aplikaciji *Sophia*: istorija, umetnost, nauka… pišu ih profesori, a posle svake ide kviz. deset minuta dnevno"
+   },
+   "it": {
+    "t": "tutt’altro argomento",
+    "n": "faccio una breve lezione al giorno sull’app *Sophia*: storia, arte, scienze… scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno"
+   },
+   "pt-BR": {
+    "t": "mudando de assunto",
+    "n": "faço uma lição curtinha por dia no app *Sophia*: história, arte, ciência… escritas por professores, com um quiz depois de cada uma. dez minutos por dia"
+   },
+   "ro": {
+    "t": "cu totul altceva",
+    "n": "fac o lecție scurtă pe zi în aplicația *Sophia*: istorie, artă, științe… scrise de profesori, cu un quiz după fiecare. zece minute pe zi"
+   },
+   "tr": {
+    "t": "bambaşka bir konu",
+    "n": "*Sophia* uygulamasında her gün kısa bir ders yapıyorum: tarih, sanat, bilim… öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika"
+   }
+  },
+  {
+   "image": "images/siennes/7470403401021394218/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFDFE"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      130
+     ],
+     "taille": 84,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      320,
+      700,
+      160
+     ],
+     "taille": 42,
+     "pas": 1.42,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      180,
+      520,
+      360,
+      500
+     ],
+     "src": "images/objets/chats-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "2. spread the word",
+    "n": "post on your school’s social media pages, group chats, etc."
+   },
+   "hu": {
+    "t": "2. terjeszd a hírt",
+    "n": "posztold ki az iskolád közösségi oldalain, csoportchatekben stb."
+   },
+   "sr": {
+    "t": "2. proširi vest",
+    "n": "objavi na školskim stranicama na društvenim mrežama, u grupnim četovima itd."
+   },
+   "it": {
+    "t": "2. spargi la voce",
+    "n": "pubblica sulle pagine social della scuola, nelle chat di gruppo ecc."
+   },
+   "pt-BR": {
+    "t": "2. espalha a notícia",
+    "n": "posta nas páginas da escola nas redes sociais, nos grupos etc."
+   },
+   "ro": {
+    "t": "2. dă vestea mai departe",
+    "n": "postează pe paginile de social media ale școlii, în grupurile de chat etc."
+   },
+   "tr": {
+    "t": "2. haberi yay",
+    "n": "okulunun sosyal medya sayfalarında, grup sohbetlerinde vb. paylaş"
+   }
+  },
+  {
+   "image": "images/siennes/7470403401021394218/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFDFE"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      120,
+      880,
+      130
+     ],
+     "taille": 88,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      320,
+      620,
+      220
+     ],
+     "taille": 42,
+     "pas": 1.42,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      200,
+      600,
+      600,
+      420
+     ],
+     "src": "images/objets/cerfs-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "3. be confident",
+    "n": "school isn’t gonna take you seriously if you’re hesitant. follow through!!"
+   },
+   "hu": {
+    "t": "3. légy magabiztos",
+    "n": "az iskola nem fog komolyan venni, ha bizonytalan vagy. vidd végig!!"
+   },
+   "sr": {
+    "t": "3. budi sigurna u sebe",
+    "n": "škola te neće shvatiti ozbiljno ako oklevaš. istraj do kraja!!"
+   },
+   "it": {
+    "t": "3. sii sicura di te",
+    "n": "la scuola non ti prenderà sul serio se esiti. vai fino in fondo!!"
+   },
+   "pt-BR": {
+    "t": "3. tenha confiança",
+    "n": "a escola não vai te levar a sério se você hesitar. vai até o fim!!"
+   },
+   "ro": {
+    "t": "3. fii sigură pe tine",
+    "n": "școala n-o să te ia în serios dacă eziți. du totul până la capăt!!"
+   },
+   "tr": {
+    "t": "3. kendinden emin ol",
+    "n": "tereddüt edersen okul seni ciddiye almaz. sonuna kadar git!!"
+   }
+  }
+ ]
+}

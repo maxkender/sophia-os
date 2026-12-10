@@ -33,17 +33,19 @@ export function TarifPays({ t, pays, valeur }: { t: T; pays: PaysPaie[]; valeur:
   ) : <p className="paie__vide" aria-live="polite">{t("pay.unavailable")}</p>;
 }
 
-export function VoirPaie({ t, langue, pays, valeur, onChoix }: {
+export function VoirPaie({ t, langue, pays, valeur, onChoix, id = "pays-paie" }: {
   t: T;
   langue: string;
   pays: PaysPaie[];
   valeur: string;
   onChoix: (c: string) => void;
+  /** 09/12 : l'id du champ, unique quand la page en montre deux (l'accueil et sa FAQ). */
+  id?: string;
 }) {
   return (
     <div className="paie">
-      <label className="champ" htmlFor="pays-paie">{t("pay.choose")}</label>
-      <ChoixPays id="pays-paie" t={t} langue={langue} pays={pays} valeur={valeur} onChoix={onChoix} />
+      <label className="champ" htmlFor={id}>{t("pay.choose")}</label>
+      <ChoixPays id={id} t={t} langue={langue} pays={pays} valeur={valeur} onChoix={onChoix} />
       <TarifPays t={t} pays={pays} valeur={valeur} />
     </div>
   );

@@ -180,6 +180,16 @@ tests écrits (wa-o433 à wa-o436) pour le jour où la liste revient, et le
 signaler en PR « Bloqué ». Une image d'accroche reprise 7 fois : prendre plutôt
 dans `sortie/accroches-libres.txt` (`npm run accroches`).
 
+**Remakes (10/12).** Les slides d'un post à refaire se lisent par Apify :
+`clockworks~tiktok-scraper` avec `postURLs` et `shouldDownloadSlideshowImages`
+(environ 0,003 $ par post ; les liens `downloadLink` passent par api.apify.com).
+Un remake dont l'accroche est déjà dans le label est refusé
+(`accroche_existante`) et écarté pour de bon : c'est le cas de « hobbies that
+will make you dangerously confident ». Les 2 posts qui restent au 10/12
+(7701071667375754528, 7707749291594452257) portent cette accroche : un dépôt
+les écartera, puis les full tests wa-o433 à wa-o436 pourront partir.
+`npm run boite` tombe souvent en `statement timeout` : relancer 2 ou 3 fois.
+
 Chaque matin, une tâche planifiée lance ta routine : suis `pods/ROUTINE.md`
 (combien livrer, dans quel ordre). Ta livraison : d'abord les posts prouvés
 à refaire de @mentoridaily que liste la boîte, puis un original, comme

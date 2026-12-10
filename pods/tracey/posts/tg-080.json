@@ -7,10 +7,36 @@
   "accroche": "10/10 morning habits to start if you have adhd"
  },
  "titre": {
-  "en": "10/10 morning habits to start if you have adhd"
+  "en": "10/10 morning habits to start if you have adhd",
+  "bg": "10/10 сутрешни навика, с които да започнеш, ако имаш адхд",
+  "cs": "10/10 ranních návyků, které zavést, když máš adhd",
+  "de": "10/10 morgengewohnheiten für menschen mit adhs",
+  "el": "10/10 πρωινές συνήθειες για να ξεκινήσεις αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hábitos de mañana para empezar si tienes tdah",
+  "fr": "10/10 habitudes du matin à commencer si t'as un tdah",
+  "hu": "10/10 reggeli szokás, amit kezdj el, ha adhd-s vagy",
+  "it": "10/10 abitudini del mattino da iniziare se hai l'adhd",
+  "lv": "10/10 rīta ieradumi, ar ko sākt, ja tev ir adhd",
+  "pt-BR": "10/10 hábitos matinais para começar se você tem tdah",
+  "ro": "10/10 obiceiuri de dimineață pe care să le începi cu adhd",
+  "sr": "10/10 jutarnjih navika koje treba da počneš ako imaš adhd",
+  "tr": "dehb'n varsa başlaman gereken 10/10 sabah alışkanlığı"
  },
  "legendes": {
-  "en": "#adhd #morningroutine #brain #selfimprovement #neuroscience"
+  "en": "#adhd #morningroutine #brain #selfimprovement #neuroscience",
+  "bg": "#адхд #сутрешнарутина #мозък #самоусъвършенстване #невронаука",
+  "cs": "#adhd #rannirutina #mozek #seberozvoj #neuroveda",
+  "de": "#adhs #morgenroutine #gehirn #selbstverbesserung #neurowissenschaft",
+  "el": "#δεπυ #πρωινορουτίνα #εγκεφαλος #αυτοβελτιωση #νευροεπιστημη",
+  "es-419": "#tdah #rutinamatutina #cerebro #crecimientopersonal #neurociencia",
+  "fr": "#tdah #routinematinale #cerveau #développementpersonnel #neurosciences",
+  "hu": "#adhd #reggelirutin #agy #önfejlesztés #idegtudomány",
+  "it": "#adhd #routinemattutina #cervello #crescitapersonale #neuroscienze",
+  "lv": "#adhd #rītarutīna #smadzenes #pašattīstība #neirozinātne",
+  "pt-BR": "#tdah #rotinamatinal #cerebro #autodesenvolvimento #neurociencia",
+  "ro": "#adhd #rutinadimineata #creier #dezvoltarepersonala #neurostiinta",
+  "sr": "#adhd #jutarnjarutina #mozak #samorazvoj #neuronauka",
+  "tr": "#dehb #sabahrutini #beyin #kişiselgelişim #nörobilim"
  },
  "musique": {
   "titre": "original sound",
@@ -28,6 +54,58 @@
    "en": {
     "titre": "10/10 morning habits to\nstart if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 сутрешни навика за\nначало, ако имаш адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 ranních návyků, které\nzavést, když máš adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 morgengewohnheiten für\nmenschen mit adhs",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 πρωινές συνήθειες\nγια να ξεκινήσεις με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hábitos de mañana para\nempezar si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 habitudes du matin à\ncommencer si t'as un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 reggeli szokás, amit\nkezdj el, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 abitudini del mattino da\niniziare se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 rīta ieradumi, ar ko\nsākt, ja tev ir adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hábitos matinais para\ncomeçar se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 obiceiuri de dimineață\npe care să le începi cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 jutarnjih navika koje\ntreba da počneš ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb'n varsa başla:\n10/10 sabah alışkanlığı",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -43,6 +121,110 @@
      "morning light sets your body clock and tells your brain the day has started, so the slow adhd morning lifts faster"
     ],
     "chute": "10 minutes outside if you can, by the window if you can't"
+   },
+   "bg": {
+    "nom": "първо дневна светлина",
+    "accroche": "отвори завесите _преди_ да отвориш _каквото и да е_",
+    "colonne": [
+     "сутрешната светлина нагласява биологичния ти часовник и казва на мозъка, че денят е започнал, така че бавната адхд сутрин се разбужда по-бързо"
+    ],
+    "chute": "10 минути навън, ако можеш, до прозореца, ако не можеш"
+   },
+   "cs": {
+    "nom": "nejdřív denní světlo",
+    "accroche": "odhrň závěsy _dřív_, než otevřeš _cokoli_",
+    "colonne": [
+     "ranní světlo nastaví tělesné hodiny a řekne mozku, že den začal, takže pomalé adhd ráno rychleji ožije"
+    ],
+    "chute": "10 minut venku, když můžeš, u okna, když ne"
+   },
+   "de": {
+    "nom": "zuerst tageslicht",
+    "accroche": "zieh die vorhänge auf, _bevor_ du _irgendetwas_ öffnest",
+    "colonne": [
+     "morgenlicht stellt deine innere uhr und sagt deinem gehirn, dass der tag begonnen hat, also lichtet sich der zähe adhs-morgen schneller"
+    ],
+    "chute": "10 minuten draußen, wenn du kannst, sonst am fenster"
+   },
+   "el": {
+    "nom": "πρώτα το φως της μέρας",
+    "accroche": "άνοιξε τις κουρτίνες _πριν_ ανοίξεις _οτιδήποτε_",
+    "colonne": [
+     "το πρωινό φως ρυθμίζει το βιολογικό σου ρολόι και λέει στον εγκέφαλο ότι η μέρα ξεκίνησε, άρα το αργό πρωινό με ΔΕΠΥ ξεκολλά πιο γρήγορα"
+    ],
+    "chute": "10 λεπτά έξω αν μπορείς, δίπλα στο παράθυρο αν δεν μπορείς"
+   },
+   "es-419": {
+    "nom": "primero la luz",
+    "accroche": "abre las cortinas _antes_ de abrir _cualquier otra cosa_",
+    "colonne": [
+     "la luz de la mañana ajusta tu reloj interno y le avisa a tu cerebro que el día empezó, así la mañana lenta con tdah despega más rápido"
+    ],
+    "chute": "10 minutos afuera si puedes, junto a la ventana si no"
+   },
+   "fr": {
+    "nom": "la lumière d'abord",
+    "accroche": "ouvre les rideaux _avant_ d'ouvrir _quoi que ce soit_",
+    "colonne": [
+     "la lumière du matin règle ton horloge interne et dit à ton cerveau que la journée a commencé, donc le matin tdah lent se lève plus vite"
+    ],
+    "chute": "10 minutes dehors si tu peux, près de la fenêtre sinon"
+   },
+   "hu": {
+    "nom": "először a nappali fény",
+    "accroche": "húzd el a függönyt, _mielőtt_ bármi mást _megnyitnál_",
+    "colonne": [
+     "a reggeli fény beállítja a biológiai órádat, és jelzi az agyadnak, hogy elkezdődött a nap, így a lassú adhd-s reggel hamarabb feloldódik"
+    ],
+    "chute": "10 perc kint, ha tudsz, az ablaknál, ha nem"
+   },
+   "it": {
+    "nom": "prima la luce",
+    "accroche": "apri le tende _prima_ di aprire _qualsiasi altra cosa_",
+    "colonne": [
+     "la luce del mattino regola il tuo orologio interno e dice al cervello che la giornata è iniziata, così il lento mattino adhd si alza più in fretta"
+    ],
+    "chute": "10 minuti fuori se puoi, vicino alla finestra se no"
+   },
+   "lv": {
+    "nom": "vispirms dienasgaisma",
+    "accroche": "atver aizkarus _pirms_ atver _jebko_",
+    "colonne": [
+     "rīta gaisma noregulē ķermeņa pulksteni un pasaka smadzenēm, ka diena sākusies, tāpēc lēnais adhd rīts ātrāk uzlabojas"
+    ],
+    "chute": "10 minūtes ārā, ja vari, pie loga, ja nevari"
+   },
+   "pt-BR": {
+    "nom": "luz do dia primeiro",
+    "accroche": "abra as cortinas _antes_ de abrir _qualquer coisa_",
+    "colonne": [
+     "a luz da manhã ajusta seu relógio biológico e avisa ao cérebro que o dia começou, então a manhã lenta do tdah passa mais rápido"
+    ],
+    "chute": "10 minutos lá fora se der, perto da janela se não der"
+   },
+   "ro": {
+    "nom": "întâi lumina zilei",
+    "accroche": "deschide perdelele _înainte_ să deschizi _orice altceva_",
+    "colonne": [
+     "lumina dimineții îți reglează ceasul biologic și îi spune creierului că ziua a început, așa că dimineața lentă cu adhd trece mai repede"
+    ],
+    "chute": "10 minute afară dacă poți, lângă fereastră dacă nu"
+   },
+   "sr": {
+    "nom": "prvo dnevna svetlost",
+    "accroche": "otvori zavese _pre_ nego što otvoriš _bilo šta drugo_",
+    "colonne": [
+     "jutarnja svetlost podešava tvoj biološki sat i govori mozgu da je dan počeo, pa se spor adhd jutarnji period brže razbudi"
+    ],
+    "chute": "10 minuta napolju ako možeš, kraj prozora ako ne možeš"
+   },
+   "tr": {
+    "nom": "önce gün ışığı",
+    "accroche": "_hiçbir şeyi_ açmadan _önce_ perdeleri aç",
+    "colonne": [
+     "sabah ışığı vücut saatini ayarlar ve beynine günün başladığını söyler, böylece yavaş dehb sabahı daha çabuk açılır"
+    ],
+    "chute": "mümkünse 10 dakika dışarıda, değilse pencerenin yanında"
    }
   },
   {
@@ -59,6 +241,123 @@
      "i look at my breakfast with the calyra app, and it shows the protein before i've even sat down"
     ],
     "chute": "30 grams is about 3 eggs and a yoghurt"
+   },
+   "bg": {
+    "nom": "протеин на закуска",
+    "accroche": "яйца или кисело мляко, _не_ сладкиш",
+    "colonne": [
+     "закуска с протеин те държи по-стабилен от сладка, която рухва точно когато фокусът е важен",
+     "поглеждам закуската си с приложението calyra и то показва протеина още преди да съм седнал"
+    ],
+    "chute": "30 грама са около 3 яйца и кисело мляко"
+   },
+   "cs": {
+    "nom": "bílkoviny k snídani",
+    "accroche": "vejce nebo jogurt, _ne_ sladké pečivo",
+    "colonne": [
+     "snídaně s bílkovinami drží stabilněji než sladká, která se zhroutí přesně ve chvíli, kdy potřebuješ soustředění",
+     "snídani si prohlížím v aplikaci calyra a ukáže mi bílkoviny, ještě než si sednu"
+    ],
+    "chute": "30 gramů jsou zhruba 3 vejce a jogurt"
+   },
+   "de": {
+    "nom": "protein zum frühstück",
+    "accroche": "eier oder joghurt, _kein_ gebäck",
+    "colonne": [
+     "ein frühstück mit protein hält dich stabiler als ein süßes, das genau dann abstürzt, wenn fokus zählt",
+     "ich schaue mir mein frühstück mit der calyra-app an, und sie zeigt das protein, noch bevor ich mich hingesetzt habe"
+    ],
+    "chute": "30 gramm sind etwa 3 eier und ein joghurt"
+   },
+   "el": {
+    "nom": "πρωτεΐνη στο πρωινό",
+    "accroche": "αυγά ή γιαούρτι, _όχι_ αρτοσκεύασμα",
+    "colonne": [
+     "ένα πρωινό με πρωτεΐνη σε κρατά πιο σταθερό από ένα γλυκό που καταρρέει ακριβώς όταν χρειάζεσαι συγκέντρωση",
+     "κοιτάζω το πρωινό μου με την εφαρμογή calyra και δείχνει την πρωτεΐνη πριν καν καθίσω"
+    ],
+    "chute": "30 γραμμάρια είναι περίπου 3 αυγά και ένα γιαούρτι"
+   },
+   "es-419": {
+    "nom": "proteína en el desayuno",
+    "accroche": "huevos o yogur, _no_ un pastelito",
+    "colonne": [
+     "un desayuno con proteína te mantiene más estable que uno azucarado que se desploma justo cuando importa el enfoque",
+     "miro mi desayuno con la app calyra, y me muestra la proteína antes de que me siente"
+    ],
+    "chute": "30 gramos son unos 3 huevos y un yogur"
+   },
+   "fr": {
+    "nom": "des protéines au petit-déj",
+    "accroche": "des œufs ou un yaourt, _pas_ une viennoiserie",
+    "colonne": [
+     "un petit-déjeuner avec des protéines te garde plus stable qu'un petit-déj sucré qui s'effondre pile quand la concentration compte",
+     "je regarde mon petit-déj avec l'appli calyra, et elle montre les protéines avant même que je m'assoie"
+    ],
+    "chute": "30 grammes, c'est environ 3 œufs et un yaourt"
+   },
+   "hu": {
+    "nom": "fehérje reggelire",
+    "accroche": "tojás vagy joghurt, _nem_ péksütemény",
+    "colonne": [
+     "egy fehérjés reggeli stabilabban tart, mint egy cukros, ami pont akkor omlik össze, amikor a fókusz számít",
+     "a calyra alkalmazással nézem meg a reggelimet, és mutatja a fehérjét, mielőtt leülnék"
+    ],
+    "chute": "30 gramm kb. 3 tojás és egy joghurt"
+   },
+   "it": {
+    "nom": "proteine a colazione",
+    "accroche": "uova o yogurt, _non_ una brioche",
+    "colonne": [
+     "una colazione con proteine ti tiene più stabile di una zuccherata che crolla proprio quando serve concentrazione",
+     "guardo la mia colazione con l'app calyra, e mi mostra le proteine ancora prima che mi sieda"
+    ],
+    "chute": "30 grammi sono circa 3 uova e uno yogurt"
+   },
+   "lv": {
+    "nom": "proteīns brokastīs",
+    "accroche": "olas vai jogurts, _nevis_ konditorejas izstrādājums",
+    "colonne": [
+     "brokastis ar proteīnu notur stabilāk nekā saldas, kas sabrūk tieši tad, kad vajag fokusu",
+     "skatos savas brokastis lietotnē calyra, un tā parāda proteīnu, vēl pirms esmu apsēdies"
+    ],
+    "chute": "30 grami ir apmēram 3 olas un jogurts"
+   },
+   "pt-BR": {
+    "nom": "proteína no café da manhã",
+    "accroche": "ovos ou iogurte, _não_ um doce",
+    "colonne": [
+     "um café da manhã com proteína te deixa mais estável que um açucarado que despenca bem quando o foco importa",
+     "eu olho meu café da manhã com o app calyra, e ele mostra a proteína antes mesmo de eu sentar"
+    ],
+    "chute": "30 gramas são uns 3 ovos e um iogurte"
+   },
+   "ro": {
+    "nom": "proteine la micul dejun",
+    "accroche": "ouă sau iaurt, _nu_ o prăjitură",
+    "colonne": [
+     "un mic dejun cu proteine te ține mai stabil decât unul dulce care se prăbușește fix când contează concentrarea",
+     "mă uit la micul dejun cu aplicația calyra, și îmi arată proteinele înainte să mă așez"
+    ],
+    "chute": "30 de grame înseamnă cam 3 ouă și un iaurt"
+   },
+   "sr": {
+    "nom": "proteini za doručak",
+    "accroche": "jaja ili jogurt, _ne_ pecivo",
+    "colonne": [
+     "doručak sa proteinima te drži stabilnijim od slatkog koji pada baš kad je fokus bitan",
+     "doručak gledam aplikacijom calyra, i ona mi pokaže proteine pre nego što sednem"
+    ],
+    "chute": "30 grama je otprilike 3 jajeta i jogurt"
+   },
+   "tr": {
+    "nom": "kahvaltıda protein",
+    "accroche": "yumurta ya da yoğurt, _hamur işi_ değil",
+    "colonne": [
+     "proteinli bir kahvaltı, tam odak gerektiğinde çöken şekerli bir kahvaltıdan daha dengeli tutar",
+     "kahvaltıma calyra uygulamasıyla bakıyorum, daha oturmadan proteini gösteriyor"
+    ],
+    "chute": "30 gram yaklaşık 3 yumurta ve bir yoğurt"
    }
   },
   {
@@ -74,6 +373,110 @@
      "a burst of movement wakes your brain up, so the first hour of work doesn't feel like mud"
     ],
     "chute": "put your shoes by the bed the night before"
+   },
+   "bg": {
+    "nom": "10 минути движение",
+    "accroche": "кратка разходка или подскоци _преди_ _бюрото_",
+    "colonne": [
+     "кратък прилив на движение събужда мозъка ти, така че първият час работа не е като кал"
+    ],
+    "chute": "сложи обувките до леглото предния ден вечерта"
+   },
+   "cs": {
+    "nom": "10 minut pohybu",
+    "accroche": "krátká procházka nebo panáčci _před_ _stolem_",
+    "colonne": [
+     "záchvat pohybu probudí mozek, takže první hodina práce není jako bahno"
+    ],
+    "chute": "večer před tím polož boty k posteli"
+   },
+   "de": {
+    "nom": "10 minuten bewegung",
+    "accroche": "ein kurzer spaziergang oder hampelmänner _vor_ dem _schreibtisch_",
+    "colonne": [
+     "ein bewegungsschub weckt dein gehirn, damit sich die erste arbeitsstunde nicht wie schlamm anfühlt"
+    ],
+    "chute": "stell deine schuhe am abend vorher neben das bett"
+   },
+   "el": {
+    "nom": "10 λεπτά κίνηση",
+    "accroche": "μια σύντομη βόλτα ή άλματα _πριν_ το _γραφείο_",
+    "colonne": [
+     "μια έκρηξη κίνησης ξυπνά τον εγκέφαλό σου, οπότε η πρώτη ώρα δουλειάς δεν μοιάζει με λάσπη"
+    ],
+    "chute": "άφησε τα παπούτσια δίπλα στο κρεβάτι από το προηγούμενο βράδυ"
+   },
+   "es-419": {
+    "nom": "10 minutos de movimiento",
+    "accroche": "una caminata corta o saltos de tijera _antes_ del _escritorio_",
+    "colonne": [
+     "un impulso de movimiento despierta tu cerebro, así la primera hora de trabajo no se siente como lodo"
+    ],
+    "chute": "deja tus zapatillas junto a la cama la noche anterior"
+   },
+   "fr": {
+    "nom": "10 minutes de mouvement",
+    "accroche": "une courte marche ou des jumping jacks _avant_ le _bureau_",
+    "colonne": [
+     "une poussée de mouvement réveille ton cerveau, donc la première heure de travail ne ressemble pas à de la boue"
+    ],
+    "chute": "pose tes chaussures près du lit la veille"
+   },
+   "hu": {
+    "nom": "10 perc mozgás",
+    "accroche": "egy rövid séta vagy szökdelés az _asztal_ _előtt_",
+    "colonne": [
+     "egy mozgáslöket felébreszti az agyadat, így a munka első órája nem érződik sárnak"
+    ],
+    "chute": "előző este tedd az edzőcipőt az ágy mellé"
+   },
+   "it": {
+    "nom": "10 minuti di movimento",
+    "accroche": "una breve camminata o jumping jack _prima_ della _scrivania_",
+    "colonne": [
+     "una spinta di movimento sveglia il cervello, così la prima ora di lavoro non sembra fango"
+    ],
+    "chute": "metti le scarpe vicino al letto la sera prima"
+   },
+   "lv": {
+    "nom": "10 minūtes kustības",
+    "accroche": "īsa pastaiga vai lēcieni _pirms_ _galda_",
+    "colonne": [
+     "kustību uzliesmojums pamodina smadzenes, tāpēc pirmā darba stunda nejūtas kā dubļi"
+    ],
+    "chute": "vakarā noliec kurpes pie gultas"
+   },
+   "pt-BR": {
+    "nom": "10 minutos de movimento",
+    "accroche": "uma caminhada curta ou polichinelos _antes_ da _mesa_",
+    "colonne": [
+     "uma rajada de movimento acorda o cérebro, e a primeira hora de trabalho não parece lama"
+    ],
+    "chute": "deixe o tênis ao lado da cama na noite anterior"
+   },
+   "ro": {
+    "nom": "10 minute de mișcare",
+    "accroche": "o plimbare scurtă sau sărituri _înainte_ de _birou_",
+    "colonne": [
+     "o explozie de mișcare îți trezește creierul, iar prima oră de lucru nu mai pare noroi"
+    ],
+    "chute": "pune pantofii lângă pat în seara dinainte"
+   },
+   "sr": {
+    "nom": "10 minuta kretanja",
+    "accroche": "kratka šetnja ili skakanje _pre_ _stola_",
+    "colonne": [
+     "nalet kretanja budi tvoj mozak, pa prvi sat posla ne liči na blato"
+    ],
+    "chute": "ostavi patike kraj kreveta prethodne večeri"
+   },
+   "tr": {
+    "nom": "10 dakika hareket",
+    "accroche": "_masadan_ önce kısa bir yürüyüş ya da jumping jack",
+    "colonne": [
+     "kısa bir hareket patlaması beynini uyandırır, böylece işin ilk saati çamur gibi gelmez"
+    ],
+    "chute": "ayakkabılarını bir gece önceden yatağın yanına koy"
    }
   },
   {
@@ -90,6 +493,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painting with your coffee"
+   },
+   "bg": {
+    "nom": "една картина преди лентата",
+    "accroche": "погледни _едно нещо_ преди _лентата_",
+    "colonne": [
+     "да започнеш сутринта с картина вместо с tiktok дава на мозъка едно спокойно нещо за дъвчене, и денят си поставя друга летва",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина с кафето ти"
+   },
+   "cs": {
+    "nom": "jeden obraz před feedem",
+    "accroche": "podívej se na _jednu věc_ před _feedem_",
+    "colonne": [
+     "začít ráno obrazem místo tiktoku dá mozku jednu klidnou věc k žvýkání a den nastaví jinou laťku",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz ke kávě"
+   },
+   "de": {
+    "nom": "ein gemälde vor dem feed",
+    "accroche": "schau auf _eine sache_, _bevor_ der feed kommt",
+    "colonne": [
+     "den morgen mit einem gemälde statt tiktok zu beginnen gibt deinem gehirn eine ruhige sache zum kauen, und der tag setzt die messlatte anders",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde zum kaffee"
+   },
+   "el": {
+    "nom": "ένας πίνακας πριν το feed",
+    "accroche": "κοίτα _ένα πράγμα_ πριν το _feed_",
+    "colonne": [
+     "το να ξεκινάς το πρωί με έναν πίνακα αντί για tiktok δίνει στον εγκέφαλο κάτι ήρεμο να μασήσει, και η μέρα βάζει άλλο επίπεδο",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας με τον καφέ σου"
+   },
+   "es-419": {
+    "nom": "una pintura antes del feed",
+    "accroche": "mira _una sola cosa_ antes del _feed_",
+    "colonne": [
+     "empezar la mañana con una pintura en vez de tiktok le da a tu cerebro algo calmo que rumiar, y el día fija otra vara",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura con tu café"
+   },
+   "fr": {
+    "nom": "un tableau avant le fil",
+    "accroche": "regarde _une seule chose_ avant _le fil_",
+    "colonne": [
+     "commencer la matinée avec un tableau plutôt que tiktok donne à ton cerveau une chose calme à mâcher, et la journée place la barre autrement",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau avec ton café"
+   },
+   "hu": {
+    "nom": "egy festmény a feed előtt",
+    "accroche": "nézz meg _egy dolgot_ a _feed_ előtt",
+    "colonne": [
+     "ha a reggelt egy festménnyel kezded a tiktok helyett, az agyad kap valami nyugodtat, amin rágódhat, és a nap más mércét állít",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény a kávé mellé"
+   },
+   "it": {
+    "nom": "un quadro prima del feed",
+    "accroche": "guarda _una sola cosa_ prima del _feed_",
+    "colonne": [
+     "iniziare la mattina con un quadro invece di tiktok dà al tuo cervello una cosa calma da masticare, e la giornata alza l'asticella in un altro modo",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un quadro con il caffè"
+   },
+   "lv": {
+    "nom": "viena glezna pirms ziņu plūsmas",
+    "accroche": "paskaties uz _vienu lietu_ pirms _plūsmas_",
+    "colonne": [
+     "rīts ar gleznu tiktok vietā dod smadzenēm vienu mierīgu kumosu, un diena uzliek citu latiņu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna kopā ar kafiju"
+   },
+   "pt-BR": {
+    "nom": "uma pintura antes do feed",
+    "accroche": "olhe para _uma coisa_ antes do _feed_",
+    "colonne": [
+     "começar a manhã com uma pintura em vez do tiktok dá ao cérebro uma coisa calma para mastigar, e o dia estabelece outro nível",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura com o seu café"
+   },
+   "ro": {
+    "nom": "un tablou înainte de feed",
+    "accroche": "uită-te la _un singur lucru_ înainte de _feed_",
+    "colonne": [
+     "să începi dimineața cu un tablou în loc de tiktok îi dă creierului un lucru calm de mestecat, iar ziua își fixează alt nivel",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou lângă cafea"
+   },
+   "sr": {
+    "nom": "slika pre feeda",
+    "accroche": "pogledaj _jednu stvar_ pre _feeda_",
+    "colonne": [
+     "početi jutro slikom umesto tiktoka daje mozgu jednu mirnu stvar za žvakanje, a dan postavlja drugačiju letvicu",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika uz kafu"
+   },
+   "tr": {
+    "nom": "akıştan önce bir tablo",
+    "accroche": "_akıştan_ önce _tek bir şeye_ bak",
+    "colonne": [
+     "sabaha tiktok yerine bir tabloyla başlamak beynine sakin bir şey çiğnetir ve gün farklı bir çıta koyar",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "kahvenle bir tablo"
    }
   },
   {
@@ -105,6 +625,110 @@
      "deciding your 3 things before you check anything means your brain spends its best hour on the work, not on choosing what to do"
     ],
     "chute": "if all 3 are done by noon, the rest of the day is a bonus"
+   },
+   "bg": {
+    "nom": "един списък, три неща",
+    "accroche": "написан на _хартия_, преди да _проверяваш_ каквото и да е",
+    "colonne": [
+     "да избираш сутрин значи, че мозъкът ти хвърля най-добрия си час за работата, а не за решаване какво да прави"
+    ],
+    "chute": "ако и трите са готови до обяд, останалата част от деня е бонус"
+   },
+   "cs": {
+    "nom": "jeden seznam, tři věci",
+    "accroche": "napsaný na _papír_, než něco _zkontroluješ_",
+    "colonne": [
+     "rozhodování ráno znamená, že mozek věnuje nejlepší hodinu práci, ne rozhodování, co dělat"
+    ],
+    "chute": "když jsou všechny 3 hotové do poledne, zbytek dne je bonus"
+   },
+   "de": {
+    "nom": "eine liste, drei dinge",
+    "accroche": "auf _papier_ geschrieben, _bevor_ du _irgendetwas_ checkst",
+    "colonne": [
+     "wenn du deine drei dinge vorher wählst, verbringt dein gehirn seine beste stunde mit der arbeit statt mit der entscheidung, was zu tun ist"
+    ],
+    "chute": "sind alle 3 bis mittags erledigt, ist der rest des tages ein bonus"
+   },
+   "el": {
+    "nom": "μία λίστα, τρία πράγματα",
+    "accroche": "γραμμένη σε _χαρτί_, πριν _ελέγξεις_ οτιδήποτε",
+    "colonne": [
+     "το να διαλέγεις το πρωί σημαίνει ότι ο εγκέφαλός σου ξοδεύει την καλύτερη ώρα του στη δουλειά, όχι στο να αποφασίζει τι να κάνει"
+    ],
+    "chute": "αν και τα 3 έχουν γίνει ως το μεσημέρι, η υπόλοιπη μέρα είναι μπόνους"
+   },
+   "es-419": {
+    "nom": "una lista, tres cosas",
+    "accroche": "escrita en _papel_, _antes_ de _revisar_ cualquier cosa",
+    "colonne": [
+     "elegir tus tres cosas antes que nada hace que tu cerebro gaste su mejor hora en el trabajo, no en decidir qué hacer"
+    ],
+    "chute": "si las 3 están listas al mediodía, el resto del día es un bono"
+   },
+   "fr": {
+    "nom": "une liste, trois choses",
+    "accroche": "écrite sur _papier_, _avant_ de _checker_ quoi que ce soit",
+    "colonne": [
+     "choisir tes 3 choses avant tout fait dépenser ta meilleure heure sur le travail, pas à décider quoi faire"
+    ],
+    "chute": "si les 3 sont faites à midi, le reste de la journée est un bonus"
+   },
+   "hu": {
+    "nom": "egy lista, három dolog",
+    "accroche": "_papírra_ írva, mielőtt bármit _megnéznél_",
+    "colonne": [
+     "ha reggel döntesz, az agyad a legjobb óráját a munkára fordítja, nem arra, hogy eldöntse, mit csináljon"
+    ],
+    "chute": "ha mind a 3 kész délig, a nap többi része bónusz"
+   },
+   "it": {
+    "nom": "una lista, tre cose",
+    "accroche": "scritta su _carta_, _prima_ di _controllare_ qualsiasi cosa",
+    "colonne": [
+     "scegliere le tue tre cose prima di tutto fa spendere al cervello la sua ora migliore sul lavoro, non sul decidere cosa fare"
+    ],
+    "chute": "se tutte e 3 sono fatte entro mezzogiorno, il resto della giornata è un bonus"
+   },
+   "lv": {
+    "nom": "viens saraksts, trīs lietas",
+    "accroche": "uzrakstīts uz _papīra_, pirms tu _kaut ko_ atver",
+    "colonne": [
+     "izvēle no rīta nozīmē, ka smadzenes savu labāko stundu velta darbam, nevis lemšanai, ko darīt"
+    ],
+    "chute": "ja visi 3 ir izdarīti līdz pusdienlaikam, pārējā diena ir bonuss"
+   },
+   "pt-BR": {
+    "nom": "uma lista, três coisas",
+    "accroche": "escrita no _papel_, antes de _olhar_ qualquer coisa",
+    "colonne": [
+     "escolher de manhã significa que seu cérebro gasta a melhor hora no trabalho, e não decidindo o que fazer"
+    ],
+    "chute": "se as 3 estiverem feitas até o meio-dia, o resto do dia é bônus"
+   },
+   "ro": {
+    "nom": "o listă, trei lucruri",
+    "accroche": "scrisă pe _hârtie_, înainte să _verifici_ orice",
+    "colonne": [
+     "dacă alegi dimineața, creierul își petrece cea mai bună oră pe muncă, nu pe decis ce să facă"
+    ],
+    "chute": "dacă toate 3 sunt gata până la prânz, restul zilei e bonus"
+   },
+   "sr": {
+    "nom": "jedna lista, tri stvari",
+    "accroche": "napisana na _papiru_, pre nego što bilo šta _proveriš_",
+    "colonne": [
+     "ako biraš ujutru, mozak najbolji sat troši na posao, a ne na odlučivanje šta da radi"
+    ],
+    "chute": "ako su sva 3 gotova do podne, ostatak dana je bonus"
+   },
+   "tr": {
+    "nom": "bir liste, üç şey",
+    "accroche": "_kağıda_ yazılmış, bir şeye _bakmadan_ önce",
+    "colonne": [
+     "sabah seçim yapmak, beyninin en iyi saatini ne yapacağına karar vermeye değil işe harcaması demektir"
+    ],
+    "chute": "3'ü de öğlene kadar bittiyse günün geri kalanı bonus"
    }
   }
  ]

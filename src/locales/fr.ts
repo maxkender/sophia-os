@@ -4469,7 +4469,6 @@ export const fr = {
       podzModele: "modèle du podz",
       modelesTitre_one: "{{count}} compte modèle de podz",
       modelesTitre_other: "{{count}} comptes modèles de podz",
-      modeleDetail: "Compte modèle du podz {{podz}} : ses posts qui ont marché sont ses remakes à faire.",
       podzSansModele: "Ce podz n’a pas de compte modèle.",
       podzAucunContenu: "Ce podz n’a pas encore de slideshow validé.",
       // 8/12 (1020) : ajouter un compte modèle depuis la page du label le relève tout de suite.

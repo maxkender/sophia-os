@@ -1,0 +1,109 @@
+{
+ "id": "fa-105",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Free Hobbies Worth Picking Up"
+ },
+ "legendes": {
+  "en": "3 Free Hobbies Worth Picking Up #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta C, Sophia en 3e étape. Full test (BLEO V2, plus aucun post prouvé à refaire) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 FREE",
+       "bronze": true
+      }
+     ],
+     "HOBBIES WORTH",
+     [
+      {
+       "t": "PICKING UP",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "START",
+     "CALISTHENICS"
+    ],
+    "video": {
+     "id": "8gQbgyTlS-8",
+     "titre": "How to Start Calisthenics at Home For Beginners (No Equipment)",
+     "chaine": "Pierre Dalati",
+     "vues": "7.5M views",
+     "date": "3 years ago",
+     "duree": "6:51",
+     "avatar": "https://yt3.ggpht.com/_rv9PRszxjsBuHf2k7Kpw2BL6gTMs2fHqd0Pb2I_vj3TriS3kdmUtiAj4dlovBVu47JceQLF=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "GO",
+     "BIRDWATCHING"
+    ],
+    "video": {
+     "id": "y6AVqUTg_iI",
+     "titre": "7 Things Expert Birders DON'T Tell BEGINNERS.",
+     "chaine": "Bob Duchesne",
+     "vues": "130K views",
+     "date": "1 year ago",
+     "duree": "12:27",
+     "avatar": "https://yt3.ggpht.com/gIIqKRj5t135gRKaL2jwE_hI2s560sOS049CcIj-aYopB3nVMMJuPIG-zlY-2CpPtrg2HdBfWFU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN A NEW",
+     "TOPIC DAILY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WRITE",
+     "POETRY"
+    ],
+    "video": {
+     "id": "IZ-MiCbXHCg",
+     "titre": "How To Write Poetry For Beginners | 5 Easy Tips To Start Writing Poetry",
+     "chaine": "Adam Gary Poetry",
+     "vues": "211K views",
+     "date": "7 years ago",
+     "duree": "20:25",
+     "avatar": "https://yt3.ggpht.com/-u49L_GDRWe74Ygia34Qj2XhPT1lFVQDbPHS4ODpTHNfHTPd2nl1UwvB7WrztebBHDc0w81k-wQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

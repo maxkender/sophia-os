@@ -26,13 +26,13 @@ Deno.test("profilComplet : pays de résidence fiscale requis", () => {
   assertEquals(profilComplet(null), false);
 });
 
-Deno.test("calculerPret : inscrit + profil + moyen, sans blocage", () => {
+Deno.test("calculerPret : inscrit + moyen, sans blocage (09/12 : le profil fiscal n'est plus exigé, Mellow décide)", () => {
   const base = { inscrit: true, profil_complet: true, moyen_paiement: true };
   assertEquals(calculerPret(base), true);
   assertEquals(calculerPret({ ...base, blocages: [] }), true);
   assertEquals(calculerPret({ ...base, blocages: [{ name: "profileNotCompleted" }] }), false);
   assertEquals(calculerPret({ ...base, inscrit: false }), false);
-  assertEquals(calculerPret({ ...base, profil_complet: null }), false);
+  assertEquals(calculerPret({ ...base, profil_complet: null }), true);
   assertEquals(calculerPret({ ...base, moyen_paiement: false }), false);
 });
 

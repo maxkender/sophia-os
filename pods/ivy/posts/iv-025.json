@@ -1,0 +1,418 @@
+{
+ "id": "iv-025",
+ "theme": "cuaderno",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7682974787215314184",
+  "vues": 9541,
+  "publie_le": "2026-09-08",
+  "accroche": "¿Te sientes atrapada por la procrastinación?"
+ },
+ "titre": {
+  "es": "¿Te sientes atrapada por la procrastinación?",
+  "en": "Do you feel trapped by procrastination?",
+  "sr": "Osećaš li se zarobljeno u odlaganju?",
+  "hu": "Úgy érzed, csapdában vagy a halogatás miatt?",
+  "it": "Ti senti intrappolata dalla procrastinazione?",
+  "ro": "Te simți prinsă în procrastinare?",
+  "de": "Fühlst du dich von Aufschieberitis gefangen?"
+ },
+ "legendes": {
+  "es": "Guárdalo para el día que no quieras empezar ⏱️✨ #procrastinacion #estudiar #productividad #habitos #fyp",
+  "en": "Save it for the day you don't want to start ⏱️✨ #procrastination #study #productivity #habits #fyp",
+  "sr": "Sačuvaj za dan kad ti se ne počinje ⏱️✨ #odlaganje #učenje #produktivnost #navike #fyp",
+  "hu": "Mentsd el arra a napra, amikor nincs kedved elkezdeni ⏱️✨ #halogatás #tanulás #produktivitás #szokások #fyp",
+  "it": "Salvalo per il giorno in cui non hai voglia di iniziare ⏱️✨ #procrastinazione #studio #produttività #abitudini #fyp",
+  "ro": "Salvează-l pentru ziua în care nu vrei să începi ⏱️✨ #procrastinare #invatare #productivitate #obiceiuri #fyp",
+  "de": "Speicher es für den Tag, an dem du nicht anfangen willst ⏱️✨ #aufschieben #lernen #produktivität #gewohnheiten #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7627692912205187861"
+ },
+ "notes": "Remake du post à 9,5 k vues (8/9/2026) : même accroche et même promesse, 6 slides (couverture, 4 points, fin) ; points reformulés par nous (compte à rebours, pas de départ précis, tâche minuscule, objectif devenu action), Artura au point 4 avec le logo. Fait : Wheat Field with Cypresses de Van Gogh date de 1889, peint à Saint-Rémy (notice du Met 49.30.1). Images : objets et tableaux du Met sans IA. 7 langues traduites à la main (9/12).",
+ "oeuvres": {
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/calendrier.png": {
+   "musee": "The Met",
+   "id": "188867",
+   "titre": "Perpetual calendar",
+   "artiste": "",
+   "date": "possibly 16th century",
+   "url": "https://www.metmuseum.org/art/collection/search/188867"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/horloge-table.png": {
+   "musee": "The Met",
+   "id": "194107",
+   "titre": "Table clock",
+   "artiste": "Bartholomew Newsam",
+   "date": "1580–85",
+   "url": "https://www.metmuseum.org/art/collection/search/194107"
+  },
+  "images/objets/instruments-dessin.png": {
+   "musee": "The Met",
+   "id": "198857",
+   "titre": "Pocket set of drawing instruments",
+   "artiste": "Peter Dollond",
+   "date": "ca. 1755–60",
+   "url": "https://www.metmuseum.org/art/collection/search/198857"
+  },
+  "images/oeuvres/champ-cypres.jpg": {
+   "musee": "The Met",
+   "id": "436535",
+   "titre": "Wheat Field with Cypresses",
+   "artiste": "Vincent van Gogh",
+   "date": "1889",
+   "url": "https://www.metmuseum.org/art/collection/search/436535"
+  },
+  "images/objets/cle.png": {
+   "musee": "The Met",
+   "id": "206349",
+   "titre": "Key",
+   "artiste": "",
+   "date": "16th–17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/206349"
+  },
+  "images/objets/athena-chouette.png": {
+   "musee": "The Met",
+   "id": "254648",
+   "titre": "Bronze statuette of Athena flying her owl",
+   "artiste": "",
+   "date": "ca. 460 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/254648"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 830,
+     "y": 50,
+     "l": 160,
+     "rot": 8
+    },
+    {
+     "image": "images/objets/calendrier.png",
+     "x": 680,
+     "y": 980,
+     "l": 300,
+     "rot": -5
+    },
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 40,
+     "y": 1040,
+     "l": 280,
+     "rot": -10
+    }
+   ],
+   "es": {
+    "lignes": [
+     "¿Te sientes",
+     "atrapada por la",
+     "procrastinación?"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Do you feel",
+     "trapped by",
+     "procrastination?"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Osećaš li se",
+     "zarobljeno u",
+     "odlaganju?"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Úgy érzed,",
+     "csapdában vagy a",
+     "halogatás miatt?"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Ti senti",
+     "intrappolata dalla",
+     "procrastinazione?"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Te simți",
+     "prinsă în",
+     "procrastinare?"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Fühlst du dich",
+     "von Aufschieberitis",
+     "gefangen?"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/horloge-table.png",
+     "x": 110,
+     "y": 880,
+     "l": 260,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Cuenta hasta cinco",
+    "texte": "Cuando sabes que tienes que hacer algo, cuenta 5, 4, 3, 2, 1 y empieza",
+    "encadre": "No esperes a tener ganas: la **primera acción** viene antes que la motivación"
+   },
+   "en": {
+    "titre": "Count to five",
+    "texte": "When you know you have to do something, count 5, 4, 3, 2, 1 and start",
+    "encadre": "Don't wait to feel like it: the **first action** comes before the motivation"
+   },
+   "sr": {
+    "titre": "Broj do pet",
+    "texte": "Kad znaš da nešto moraš da uradiš, broji 5, 4, 3, 2, 1 i počni",
+    "encadre": "Ne čekaj da ti se prohte: **prvi korak** dolazi pre motivacije"
+   },
+   "hu": {
+    "titre": "Számolj ötig",
+    "texte": "Ha tudod, hogy valamit meg kell csinálnod, számolj vissza 5-től 1-ig, és kezdd el",
+    "encadre": "Ne várd meg, hogy kedved legyen: az **első lépés** megelőzi a motivációt"
+   },
+   "it": {
+    "titre": "Conta fino a cinque",
+    "texte": "Quando sai di dover fare qualcosa, conta 5, 4, 3, 2, 1 e inizia",
+    "encadre": "Non aspettare di averne voglia: la **prima azione** viene prima della motivazione"
+   },
+   "ro": {
+    "titre": "Numără până la cinci",
+    "texte": "Când știi că trebuie să faci ceva, numără 5, 4, 3, 2, 1 și începe",
+    "encadre": "Nu aștepta să ai chef: **prima acțiune** vine înaintea motivației"
+   },
+   "de": {
+    "titre": "Zähl bis fünf",
+    "texte": "Wenn du weißt, dass du etwas tun musst, zähl 5, 4, 3, 2, 1 und fang an",
+    "encadre": "Warte nicht auf die Lust: die **erste Handlung** kommt vor der Motivation"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/instruments-dessin.png",
+     "x": 100,
+     "y": 870,
+     "l": 280,
+     "rot": -4
+    }
+   ],
+   "es": {
+    "titre": "Divide tu meta en pasos fáciles",
+    "texte": "No solo decidas qué quieres hacer: decide cuándo y cómo vas a empezar",
+    "encadre": "En vez de «tengo que estudiar todo el capítulo», di **«a las 4 leo la primera página»**"
+   },
+   "en": {
+    "titre": "Break your goal into tiny steps",
+    "texte": "Don't just decide what you want to do: decide when and how you'll start",
+    "encadre": "Instead of “I have to study the whole chapter”, say **“at 4pm I'll read the first page”**"
+   },
+   "sr": {
+    "titre": "Podeli cilj na sitne korake",
+    "texte": "Nemoj samo da odlučiš šta želiš: odluči kada i kako ćeš početi",
+    "encadre": "Umesto „moram da naučim celo poglavlje“ reci **„u 4 čitam prvu stranu“**"
+   },
+   "hu": {
+    "titre": "Bontsd lépésekre a célt",
+    "texte": "Ne csak azt döntsd el, mit akarsz csinálni: azt is, mikor és hogyan kezded",
+    "encadre": "Ahelyett, hogy „az egész fejezetet meg kell tanulnom”, mondd: **„négykor elolvasom az első oldalt”**"
+   },
+   "it": {
+    "titre": "Dividi l'obiettivo in passi piccoli",
+    "texte": "Non decidere solo cosa vuoi fare: decidi quando e come inizierai",
+    "encadre": "Invece di «devo studiare tutto il capitolo», di' **«alle 4 leggo la prima pagina»**"
+   },
+   "ro": {
+    "titre": "Împarte ținta în pași mici",
+    "texte": "Nu decide doar ce vrei să faci: decide când și cum începi",
+    "encadre": "În loc de „trebuie să învăț tot capitolul”, spune **„la 4 citesc prima pagină”**"
+   },
+   "de": {
+    "titre": "Teil dein Ziel in kleine Schritte",
+    "texte": "Entscheide nicht nur, was du tun willst, sondern wann und wie du anfängst",
+    "encadre": "Statt „Ich muss das ganze Kapitel lernen“ sag **„Um 4 lese ich die erste Seite“**"
+   }
+  },
+  {
+   "type": "artura",
+   "images": [
+    {
+     "image": "images/oeuvres/champ-cypres.jpg",
+     "x": 50,
+     "y": 820,
+     "l": 340,
+     "rot": -4
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 860,
+     "y": 60,
+     "l": 150
+    }
+   ],
+   "es": {
+    "titre": "Empieza por algo pequeño",
+    "texte": "Una tarea fácil te saca del bloqueo: dos minutos bastan",
+    "encadre": "Con **Artura** descubres una obra al día, como Campo de trigo con cipreses de Van Gogh (1889), en pocos minutos"
+   },
+   "en": {
+    "titre": "Start with something small",
+    "texte": "An easy task gets you out of the block: two minutes are enough",
+    "encadre": "With **Artura** you discover one artwork a day, like Van Gogh's Wheat Field with Cypresses (1889), in a few minutes"
+   },
+   "sr": {
+    "titre": "Počni od nečeg malog",
+    "texte": "Lak zadatak te izvlači iz blokade: dovoljna su dva minuta",
+    "encadre": "Uz **Arturu** svakog dana otkrivaš jedno delo, poput Van Gogovog Pšeničnog polja sa čempresima (1889), za nekoliko minuta"
+   },
+   "hu": {
+    "titre": "Kezdd valami kicsivel",
+    "texte": "Egy könnyű feladat kirángat a blokkból: két perc is elég",
+    "encadre": "Az **Arturával** minden nap felfedezel egy művet, például Van Gogh Búzamező ciprusokkal című képét (1889)"
+   },
+   "it": {
+    "titre": "Parti da poco",
+    "texte": "Un compito facile ti sblocca: bastano due minuti",
+    "encadre": "Con **Artura** scopri un'opera al giorno, come Campo di grano con cipressi di Van Gogh (1889), in pochi minuti"
+   },
+   "ro": {
+    "titre": "Începe cu ceva mic",
+    "texte": "O sarcină ușoară te scoate din blocaj: două minute sunt de ajuns",
+    "encadre": "Cu **Artura** descoperi o operă pe zi, precum Câmp de grâu cu chiparoși de Van Gogh (1889), în câteva minute"
+   },
+   "de": {
+    "titre": "Fang mit etwas Kleinem an",
+    "texte": "Eine leichte Aufgabe löst die Blockade: zwei Minuten reichen",
+    "encadre": "Mit **Artura** entdeckst du jeden Tag ein Werk, etwa Van Goghs Weizenfeld mit Zypressen (1889), in wenigen Minuten"
+   }
+  },
+  {
+   "type": "idee",
+   "images": [
+    {
+     "image": "images/objets/cle.png",
+     "x": 100,
+     "y": 880,
+     "l": 240,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Convierte la meta en acción",
+    "texte": "Una meta sin acción no puede cumplirse",
+    "encadre": "Meta: «voy a estudiar inglés». **Acción: «hoy aprendo 10 palabras»**"
+   },
+   "en": {
+    "titre": "Turn your goal into action",
+    "texte": "A goal without action can't happen",
+    "encadre": "Goal: “I'll study English”. **Action: “today I learn 10 words”**"
+   },
+   "sr": {
+    "titre": "Pretvori cilj u akciju",
+    "texte": "Cilj bez akcije ne može da se ostvari",
+    "encadre": "Cilj: „učiću engleski“. **Akcija: „danas učim 10 reči“**"
+   },
+   "hu": {
+    "titre": "Alakítsd a célt cselekvéssé",
+    "texte": "Cselekvés nélkül a cél nem valósulhat meg",
+    "encadre": "Cél: „tanulni fogok angolul”. **Cselekvés: „ma megtanulok 10 szót”**"
+   },
+   "it": {
+    "titre": "Dall'obiettivo all'azione",
+    "texte": "Un obiettivo senza azione non si realizza",
+    "encadre": "Obiettivo: «studierò inglese». **Azione: «oggi imparo 10 parole»**"
+   },
+   "ro": {
+    "titre": "Transformă ținta în acțiune",
+    "texte": "O țintă fără acțiune nu se poate împlini",
+    "encadre": "Țintă: „o să învăț engleza”. **Acțiune: „azi învăț 10 cuvinte”**"
+   },
+   "de": {
+    "titre": "Aus Ziel wird Tat",
+    "texte": "Ein Ziel ohne Handlung wird nicht erreicht",
+    "encadre": "Ziel: „Ich lerne Englisch“. **Handlung: „Heute lerne ich 10 Wörter“**"
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/athena-chouette.png",
+     "x": 750,
+     "y": 720,
+     "l": 240,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "lignes": [
+     "No lo pienses tanto, solo empieza"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "Don't overthink it, just start"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ne razmišljaj previše, samo počni"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Ne gondold túl, csak kezdd el"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non pensarci troppo, inizia e basta"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu te gândi prea mult, doar începe"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Denk nicht zu viel nach, fang einfach an"
+    ]
+   }
+  }
+ ]
+}

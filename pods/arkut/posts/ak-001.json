@@ -1,0 +1,194 @@
+{
+  "id": "ak-001",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+    "vues": 416600,
+    "publie_le": "2026-10-28",
+    "accroche": "keep your dreams alive"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+  "titre": {
+    "en": "keep your dreams alive",
+    "sr": "čuvaj svoje snove",
+    "hu": "ne add fel az álmaidat",
+    "it": "tieni vivi i tuoi sogni",
+    "pt-BR": "mantenha seus sonhos vivos",
+    "ro": "păstrează-ți visurile vii",
+    "el": "κράτα τα όνειρά σου ζωντανά"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #moodboard #ferrari #federer",
+    "sr": "#niche #targetaudience #moodboard #ferrari #federer",
+    "hu": "#niche #targetaudience #moodboard #ferrari #federer",
+    "it": "#niche #targetaudience #moodboard #ferrari #federer",
+    "pt-BR": "#niche #targetaudience #moodboard #ferrari #federer",
+    "ro": "#niche #targetaudience #moodboard #ferrari #federer",
+    "el": "#niche #targetaudience #moodboard #ferrari #federer"
+  },
+  "musique": {
+    "titre": "Before The Flood - Ankhoï Remix",
+    "url": "https://www.tiktok.com/music/before-the-flood-ankhoi-remix-7221708068177790977"
+  },
+  "images": {
+    "images/source/7701793934971833614/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 1
+    },
+    "images/source/7701793934971833614/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 2
+    },
+    "images/source/7701793934971833614/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 3
+    },
+    "images/source/7701793934971833614/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 4
+    },
+    "images/source/7701793934971833614/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 5
+    },
+    "images/source/7701793934971833614/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 6
+    },
+    "images/source/7701793934971833614/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 7
+    },
+    "images/source/7701793934971833614/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7701793934971833614",
+      "slide": 8
+    },
+    "images/tableaux/kensett-sunset-sea.jpg": {
+      "source": "Sunset on the Sea, John Frederick Kensett (1872), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11325"
+    }
+  },
+  "notes": "Remake de son post à 416,6 k vues (28/10), ses 8 slides au pixel près. Sa carte de citation (slide 1) : son texte retiré sans IA (npm run fond) et réécrit à la main dans chaque langue (Mynerve, en capitales). Sa slide 3 (le lac vu d'un 4x4) devient la slide Artura : « Sunset on the Sea » de Kensett (1872, le Met, domaine public) dans sa bande 4:3, avec un sous-titre comme le sien (« Taste can be learned. I'm learning art with Artura. »). Sa slide 5 (Ke Huy Quan aux Oscars, célébrité permise depuis le 08/12) : son sous-titre retiré et réécrit dans chaque langue. Sa slide 7 : les marques lisibles (le sac Wilson, le logo du polo) floutées.",
+  "slides": [
+    {
+      "image": "images/source/7701793934971833614/1.jpg",
+      "effacer": {
+        "zone": [
+          285,
+          800,
+          510,
+          320
+        ],
+        "seuil": 215,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "carte",
+        "textes": {
+          "en": "The only limit is your mind",
+          "sr": "Jedina granica je tvoj um",
+          "hu": "Az egyetlen határ az elméd",
+          "it": "L'unico limite è la tua mente",
+          "pt-BR": "O único limite é a sua mente",
+          "ro": "Singura limită este mintea ta",
+          "el": "ΤΟ ΜΟΝΟ ΟΡΙΟ ΕΙΝΑΙ ΤΟ ΜΥΑΛΟ ΣΟΥ"
+        }
+      },
+      "fond": "images/fond/7701793934971833614/1.jpg"
+    },
+    {
+      "image": "images/source/7701793934971833614/2.jpg"
+    },
+    {
+      "image": "images/source/7701793934971833614/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/kensett-sunset-sea.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.85
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Taste can be learned. I'm learning art with Artura.",
+          "sr": "Ukus se može naučiti. Ja učim umetnost uz Arturu.",
+          "hu": "Az ízlés tanulható. Én az Arturával tanulok művészetet.",
+          "it": "Il gusto si impara. Io imparo l'arte con Artura.",
+          "pt-BR": "Bom gosto se aprende. Eu aprendo arte com o Artura.",
+          "ro": "Gustul se învață. Eu învăț artă cu Artura.",
+          "el": "Το γούστο μαθαίνεται. Εγώ μαθαίνω τέχνη με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7701793934971833614/4.jpg"
+    },
+    {
+      "image": "images/source/7701793934971833614/5.jpg",
+      "effacer": {
+        "zone": [
+          250,
+          1282,
+          580,
+          56
+        ],
+        "seuil": 190,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Please keep your dreams alive.",
+          "sr": "Molim vas, čuvajte svoje snove.",
+          "hu": "Kérlek, ne adjátok fel az álmaitokat.",
+          "it": "Vi prego, tenete vivi i vostri sogni.",
+          "pt-BR": "Por favor, mantenham seus sonhos vivos.",
+          "ro": "Vă rog, păstrați-vă visurile vii.",
+          "el": "Σας παρακαλώ, κρατήστε τα όνειρά σας ζωντανά."
+        }
+      },
+      "fond": "images/fond/7701793934971833614/5.jpg"
+    },
+    {
+      "image": "images/source/7701793934971833614/6.jpg"
+    },
+    {
+      "image": "images/source/7701793934971833614/7.jpg",
+      "flous": [
+        [
+          125,
+          990,
+          210,
+          265
+        ],
+        [
+          325,
+          845,
+          90,
+          140
+        ],
+        [
+          760,
+          850,
+          70,
+          90
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7701793934971833614/8.jpg"
+    }
+  ]
+}

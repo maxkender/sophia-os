@@ -1,0 +1,133 @@
+{
+ "id": "fa-111",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7694679888459992342",
+  "vues": 171900
+ },
+ "titre": {
+  "en": "5 Ways To Be Unrecognisable In 6 Months"
+ },
+ "legendes": {
+  "en": "5 Ways To Be Unrecognisable In 6 Months #learnontiktok #skills #goviral"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
+ },
+ "notes": "cta A, Sophia en 3e étape à la place de leur slide Fathomly (en dernier chez eux). Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Ways To Be Unrecognisable In 6 Months », 171,9 k vues, 09/10 ; leur 3e étape « Build A Daily Routine » (miniature avec un invité de The Diary Of A CEO) devient la carte Sophia, 5 étapes comme chez eux), mêmes étapes et mêmes vraies vidéos (sauf « Delete Social Media » : vidéo de fa-001-v2, leur miniature montrant un enfant qui n'est pas l'auteur) YouTube que chez eux. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "WAYS TO BE"
+      }
+     ],
+     [
+      {
+       "t": "UNRECOGNISABLE",
+       "bronze": true
+      }
+     ],
+     "IN 6 MONTHS"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DELETE",
+     "SOCIAL MEDIA"
+    ],
+    "video": {
+     "id": "9z8_YhWoq2o",
+     "titre": "I quit social media for 30 days",
+     "chaine": "Matt D'Avella",
+     "vues": "6.3M views",
+     "date": "8 years ago",
+     "duree": "8:43",
+     "avatar": "https://yt3.ggpht.com/Ldpkcur-En5Qn8rcowaWiU6xbNt_yMrs1mAVcSRBIOdq0tSyTmGGIALRcgfm1a8aGKgYiYDEIQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "FIX YOUR",
+     "TEETH"
+    ],
+    "video": {
+     "id": "yxOtUJ5amaw",
+     "titre": "How I Fixed My Terrible Oral Health - 7 Steps",
+     "chaine": "Bryan Johnson",
+     "vues": "2.9M views",
+     "date": "2 years ago",
+     "duree": "6:42",
+     "avatar": "https://yt3.ggpht.com/za2eLx9ueXcP9GgI_AWhdb-YIU7kwYfU1D1Oa528wM7B5FDeLm8pZ2sH1Vweam71NH_zYztCFA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BUILD",
+     "MUSCLE"
+    ],
+    "video": {
+     "id": "lu_BObG6dj8",
+     "titre": "How To Build Muscle (Explained In 5 Levels)",
+     "chaine": "Jeff Nippard",
+     "vues": "9.9M views",
+     "date": "5 years ago",
+     "duree": "21:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k3d_sCJXZcQk5KQTlFzdGMIJwJpZ9g2W07Z616E5DENGI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "JOURNAL",
+     "DAILY"
+    ],
+    "video": {
+     "id": "6211qMWYz90",
+     "titre": "How To Journal Like A Stoic Philosopher",
+     "chaine": "Daily Stoic",
+     "vues": "579K views",
+     "date": "1 year ago",
+     "duree": "26:41",
+     "avatar": "https://yt3.ggpht.com/pq1GHfeGRW_ul_7sAdqDLfdbmyMPiFZjnSxC_Q1Bvco73R2oGV3iRIqMTXgF4qcm6TMut_UP1w=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

@@ -158,7 +158,7 @@ Deno.test("deviseSoldeLue : null quand Mellow ne renvoie pas de devise", () => {
   assertEquals(deviseSoldeLue({ balanceAmount: 10, currency: "usd" }, null), "USD");
 });
 
-Deno.test("trierLignes : pas sur Mellow, pas inscrit, profil, moyen → en attente ; prêts d'abord, bloqués ensuite", () => {
+Deno.test("trierLignes : pas sur Mellow, pas inscrit, moyen → en attente (09/12 : plus le profil) ; prêts d'abord, bloqués ensuite", () => {
   const posteurs = new Map<string, PosteurMellow>([
     ["a", pret("a", { freelancer_uuid: null })],
     ["b", pret("b", { inscrit: false, profil_complet: false, moyen_paiement: false, pret: false })],
@@ -171,7 +171,7 @@ Deno.test("trierLignes : pas sur Mellow, pas inscrit, profil, moyen → en atten
   assertEquals(pretes.map((p) => [p.ligne.poster_id, p.bloque]), [["e", false], ["d", true]]);
   assertEquals(attente.map((x) => [x.ligne.poster_id, x.manque]), [
     ["a", ["pas_sur_mellow"]],
-    ["b", ["pas_inscrit", "profil", "moyen_paiement"]],
+    ["b", ["pas_inscrit", "moyen_paiement"]],
     ["c", ["moyen_paiement"]],
     ["z", ["pas_sur_mellow"]],
   ]);
@@ -509,4 +509,11 @@ Deno.test("bonusPayableAuto : un bonus lancé par Max part même « a_valider »
   assertEquals(bonusPayableAuto({ statut: "a_payer", paye_at: "2026-12-08T10:00:00Z" }), false);
   assertEquals(bonusPayableAuto({ statut: "retire", paye_at: null }), false);
   assertEquals(bonusPayableAuto({ statut: null, paye_at: null }), false);
+});
+
+Deno.test("09/12 : profil fiscal absent chez nous mais inscrit avec un moyen de paiement : la ligne part (Mellow décide)", () => {
+  const posteurs = new Map<string, PosteurMellow>([["s", pret("s", { profil_complet: false, pret: false })]]);
+  const { pretes, attente } = trierLignes([ligne({ id: "s", poster_id: "s", cle: "k:s" })], posteurs);
+  assertEquals(pretes.map((p) => p.ligne.poster_id), ["s"]);
+  assertEquals(attente.length, 0);
 });

@@ -34,6 +34,7 @@ import {
   type RecrueAccueil,
 } from "../_shared/etapes.ts";
 import { lireModeAuto, messageAccueil, type ModeAuto } from "../_shared/accueil.ts";
+import { accueilOs, lireMkDepuis } from "../_shared/upwork.ts";
 import { nicheDuPosteur } from "../_shared/niche_posteur.ts";
 import { avecLienMotDePasse, refusMotDePasseUpwork, refusPaiementUpwork, VAR_LIEN_MOT_DE_PASSE } from "../_shared/lien_mot_de_passe.ts";
 import { liensPublics } from "../_shared/guide_public.ts";
@@ -2055,7 +2056,6 @@ interface PerimetreRelances {
   stop: Set<string>;
 }
 
-const ORG_VIK_STUDIOS = "2074065383597823773";
 
 /** 1/11 : le vrai début d'une recrue : son lundi, ou le mardi si elle a « Start Tuesday » (Postpone : déjà le lundi suivant). */
 function debutEffectif(x: RecrueAccueil, choix?: ReadonlyMap<string, ChoixDebut>): Date {
@@ -2102,11 +2102,18 @@ async function lirePerimetreRelances(supabase: Supabase, recrues: RecrueAccueil[
     }
   }
   const contrats = [...new Set(recrues.map((x) => x.contrat_id).filter((c): c is string => Boolean(c)))];
+  // 09/12 (Max) : un NOUVEAU contrat à prix fixe « Maximilien Kender » (depuis accueil_mk_depuis) est dans le
+  // périmètre, comme VIk Studios (accueilOs). Les autres contrats MK et les autres organisations restent dehors.
+  const { data: regMk } = contrats.length
+    ? await supabase.from("reglages").select("valeur").eq("cle", "accueil_mk_depuis").maybeSingle()
+    : { data: null };
+  const mkDepuis = lireMkDepuis(regMk?.valeur);
   for (let i = 0; i < contrats.length; i += 200) {
-    const { data } = await supabase.from("upwork_contrats").select("contrat_id, organisation_id").in("contrat_id", contrats.slice(i, i + 200));
-    const orgDe = new Map((data ?? []).map((c) => [String(c.contrat_id), String(c.organisation_id)]));
+    const { data } = await supabase.from("upwork_contrats").select("contrat_id, organisation_id, debut_at, type").in("contrat_id", contrats.slice(i, i + 200));
+    const contratDe = new Map((data ?? []).map((c) => [String(c.contrat_id), c]));
     for (const x of recrues) {
-      if (x.contrat_id && orgDe.has(x.contrat_id) && orgDe.get(x.contrat_id) !== ORG_VIK_STUDIOS) perimetre.horsVik.add(x.poster_id);
+      const c = x.contrat_id ? contratDe.get(x.contrat_id) : undefined;
+      if (c && !accueilOs(c, mkDepuis)) perimetre.horsVik.add(x.poster_id);
     }
   }
   return perimetre;

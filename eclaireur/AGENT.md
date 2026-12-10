@@ -109,6 +109,23 @@ tenais un, un admin l'a annulé : arrête-toi, garde ce qui est déposé, et dis
 S'il te reste moins de 1 $, ne lance rien : rends le sujet avec ce que tu as
 (étape 7), ou fais seulement le compte rendu.
 
+**Un sujet donné par un humain (09/12, Max : « on peut dire exactement ce qu'on
+veut et le nombre de comptes »).** Regarde `cree_par` du sujet
+(`select cree_par from sources_sujets where id = '<sujet_id>'`) : s'il est
+rempli, quelqu'un l'a écrit dans la Bible et attend **`cartes_max` cartes**,
+pas cinq. Lis ce nombre dans le budget, recopie-le dans ton compte rendu
+(« 2 cartes sur les 15 demandées »), et ne rends pas le sujet avant d'avoir
+soit tes `cartes_max` cartes, soit dépensé **au moins les deux tiers de son
+budget**. Quand une piste est vide, élargis : d'autres langues (toutes les
+grandes langues si la consigne dit « toutes les langues »), les comptes que
+citent ou suivent les comptes déjà trouvés, les hashtags et les sons de leurs
+slideshows. Si le sujet cite un compte modèle (« dans ce style @… ») et qu'un
+compte a presque le même style mais reste un peu sous les seuils, dépose-le
+quand même, score sous 60, avec « À savoir : sous les seuils (médiane …) » :
+l'humain tranche, il ne voit pas ce qui est écarté. (Le 09/12, un sujet de
+15 cartes et 15 $ a été rendu avec 2 cartes et 1,6 $ dépensés, et deux comptes
+au style quasi identique écartés.)
+
 Un sujet se fait en une routine. S'il est trop large pour son budget, traite ce
 qui rend le plus et écris dans le compte rendu ce qui reste à chercher : l'admin
 redonnera un sujet s'il veut la suite.
@@ -140,9 +157,12 @@ souvent `mots_cles`, `voisins` si la consigne cite des comptes modèles. Si le
 sujet vise un label, tes cartes sont des sources pour ce label ; sinon des
 concepts, ou des sources pour le label existant qui s'en approche le plus.
 
-**Un sujet qui a un `label_id` : chaque carte RESSEMBLE aux modèles du label**
-(08/12, Max : « smart_girl doit ressembler à smart_girl »). Les modèles sont
-les comptes que nomme la consigne, sinon ses meilleures sources :
+**Un sujet qui a un `label_id` : RÈGLE D'OR, la carte colle à l'app du label**
+(09/12, Max : « pas besoin d'exactement ressembler », « l'idée c'est surtout
+que ça colle pour l'app, c'est le plus important » ; remplace la règle du 08/12
+« chaque carte ressemble aux modèles »). L'app est celle que sert le label
+(Sophia, Artura, Calyra…), nommée dans la consigne. Les modèles sont les
+comptes que nomme la consigne, sinon ses meilleures sources :
 
 ```sql
 select r.handle_tiktok, p.perf_moyenne
@@ -154,13 +174,21 @@ select r.handle_tiktok, p.perf_moyenne
 ```
 
 - **Avant de chercher**, lis au moins trois slides d'un modèle (sa planche,
-  étape 5) : son format de slides, son ton, son public.
-- Une carte se dépose seulement si le compte a **le même format de slides, le
-  même ton et le même public** que ces modèles. Un bon compte qui ne leur
-  ressemble pas (de la psychologie ou des règles d'homme pour un label qui n'en
-  est pas, un autre public) n'est pas une carte pour ce sujet.
-- La carte porte ce `label_id`, et `pourquoi` nomme le label et le modèle
-  auquel le compte ressemble (« pour smart_girl : même format que @b3tteryou »).
+  étape 5) : ses sujets et son public. Ils servent de point de départ, pas de
+  gabarit.
+- Une carte se dépose si les sujets du compte **mènent naturellement vers
+  l'app** : un public qui pourrait la télécharger, des thèmes où la slide de
+  l'app a du sens. **Pas besoin de ressembler exactement aux modèles** : des
+  sujets proches et le même public suffisent, même si le format de slides ou
+  le ton diffèrent.
+- Un compte qui fait des vues mais **ne colle pas à l'app** n'est pas une carte
+  (ex. « how to look rich » pour smart_girl ; de la psychologie ou des règles
+  d'homme pour un label qui n'en est pas).
+- Le reste ne change pas : slideshows seulement, jamais un compte déjà connu,
+  le budget du sujet.
+- La carte porte ce `label_id`, et `pourquoi` nomme le label et dit pourquoi le
+  compte colle à l'app (« pour smart_girl : culture générale pour étudiantes,
+  la slide Sophia y a sa place »).
 
 Depuis le 08/12 (1027), `sources_sujets_du_jour` met chaque matin (5 h 40 UTC)
 dix sujets « Sources pour le label … » dans la file : au moins deux par
@@ -168,6 +196,31 @@ application (Sophia, Calyra, Artura…), puis les labels d'import les plus
 demandés, à réserve basse, avec peu de sources et peu de cartes récentes, à
 tour de rôle (un label qui a eu un sujet depuis trois jours passe après).
 Chacun a 2,50 $ et 3 cartes : fais-le vite, rends-le, le suivant attend.
+Depuis le 09/12 (Max : « lance pour tous les labels »), c'est **un sujet par
+label éligible chaque jour** (30 au plus), plus seulement dix : le plafond
+commun de 50 $ reste la limite, un sujet pas fini attend le lendemain.
+
+**La méthode d'un sujet de label (09/12, validée par Max)** :
+
+1. **Partir des modèles, pas de mots-clés inventés.** Relève les modèles
+   (`profils`, 12 posts) : la sortie finit par des lignes `PISTES` (hashtags
+   et sons de leurs slideshows au-dessus de leur médiane, comptes qu'ils
+   citent). Tes premières requêtes `chercher` sont ces hashtags (« #studytok »)
+   et ces noms de sons ; les comptes cités se relèvent directement.
+2. **Ne conclus pas trop tôt** : pas de « rien trouvé » avant d'avoir dépensé
+   **au moins 2 $ ou déposé 3 cartes**. À mi-chemin (1 $ dépensé sans carte),
+   **change de méthode** : hashtags → sons → comptes cités → accroches de BLEO
+   → mots-clés du pays, dans cet ordre.
+3. **Format ou ton différents : ça passe** (09/12, règle d'or ci-dessus) tant
+   que les sujets sont proches, le public le même et que le compte colle à
+   l'app. `pourquoi` dit la différence en une phrase.
+4. **Toujours cohérent avec un label existant** (Max, 09/12) : chaque carte
+   d'un sujet porte le `label_id` du sujet et colle à l'app de ce label. Pas de
+   nouveau concept, ni de compte pour un autre label, dans un sujet de label :
+   un tel compte va dans le compte rendu, pas en carte.
+5. **Un compte écarté garde sa raison** : `note` (« 3 slideshows sur 12 »,
+   « médiane 800 vues », « autre public ») et ses `chiffres`. Un écarté sans
+   raison ne sert à personne.
 
 **En recherche libre**, reste dans ton couloir :
 
@@ -258,9 +311,15 @@ select h.x,
        exists (select 1 from public.comptes_reference r where lower(ltrim(btrim(r.handle_tiktok), '@')) = h.x) as source,
        exists (select 1 from public.comptes c where lower(ltrim(btrim(c.handle_tiktok), '@')) = h.x) as notre_compte,
        (select b.etape from public.bible_comptes b
-         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible
+         where lower(ltrim(btrim(b.handle), '@')) = h.x and b.supprime_at is null limit 1) as bible,
+       public.sources_compte_connu(h.x) as connu
   from h;
 ```
+
+`connu` (09/12, migration 1039) dit pourquoi un compte est déjà chez nous : `source`, `notre_compte`, `bible`,
+`podz` (modèle d'un podz, `pods.modeles`) ou `posts_importes` (on a déjà importé des posts de ce compte). Un
+compte avec `connu` non nul ne se relève pas et ne devient jamais une carte : la base refuse de toute façon son
+dépôt. (09/12, Max : « tu reprends des comptes qu'on a déjà importés ».)
 
 Un compte qui a une ligne (`candidat` non nul), qui est une source, un de nos
 comptes ou **déjà dans la Bible** (`bible` non nul : À importer, Prochain batch

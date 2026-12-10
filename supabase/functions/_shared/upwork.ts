@@ -269,6 +269,57 @@ export function orgLue(id: string | null | undefined): boolean {
   return Boolean(id) && ORGS_LECTURE.includes(String(id));
 }
 
+/**
+ * 09/12 (Max) : l'ACCUEIL (posteur, bienvenue, cohorte, étapes et relances de recrue) se fait sur VIk Studios
+ * et, sur « Maximilien Kender », seulement pour les NOUVEAUX contrats à prix fixe qui commencent à partir du
+ * réglage accueil_mk_depuis (les HM recrutent sur ce compte depuis le 09/12). Les contrats MK déjà en place
+ * (HM à l'heure, créateurs Calyra migrés) ne sont jamais accueillis ni relancés. Paie, bonus, kill : inchangés
+ * (ORGS_OS). Même règle que la fonction SQL org_os_accueil (migration 1038).
+ */
+export function accueilOs(
+  c: { organisation_id: string | null | undefined; debut_at: string | null | undefined; type: string | null | undefined },
+  mkDepuis: string | null | undefined,
+): boolean {
+  if (orgDeLOs(c.organisation_id)) return true;
+  if (String(c.organisation_id ?? "") !== ORG_MK) return false;
+  if (c.type === "Hourly" || !mkDepuis || !c.debut_at) return false;
+  const debut = Date.parse(c.debut_at);
+  const depuis = Date.parse(mkDepuis);
+  return Number.isFinite(debut) && Number.isFinite(depuis) && debut >= depuis;
+}
+
+/** La date du réglage accueil_mk_depuis (jsonb : une chaîne ISO), null s'il n'est pas posé. */
+export function lireMkDepuis(valeur: unknown): string | null {
+  return typeof valeur === "string" && valeur ? valeur : null;
+}
+
+/**
+ * 09/12 (Max : « oui il faut on a pas le choix ») : la PAIE de l'OS (milestones, paiement, kill, fermeture)
+ * se fait sur VIk Studios et, sur « Maximilien Kender », seulement quand Max a allumé le réglage
+ * paie_mk_active (éteint par défaut). Éteint : l'aperçu et la simulation montrent le plan, rien ne part.
+ * Bonus et parrainage restent sur VIk seul.
+ */
+export function orgPaieOs(id: string | null | undefined, mkActive: boolean): boolean {
+  return orgDeLOs(id) || (mkActive && String(id ?? "") === ORG_MK);
+}
+
+/** Le réglage paie_mk_active (jsonb) : allumé seulement s'il vaut true. */
+export function lirePaieMkActive(valeur: unknown): boolean {
+  return valeur === true || valeur === "true";
+}
+
+export const RAISON_PAIE_MK_ETEINTE = "paie MK éteinte (réglage paie_mk_active) : plan seulement, rien ne part";
+
+/**
+ * Les écritures Upwork de la paie (milestones, paiement, bonus, kill, fermeture) : refusées sur MK tant que
+ * paie_mk_active est éteint, même si un chemin oublie de vérifier. Les messages passent toujours, et la
+ * création à la main d'une milestone non financée (« jalon_creer ») aussi : aucun argent n'en part.
+ */
+const ECRITURES_DE_PAIE = /^(paie_|plan_paie_|kill_|fermer_|aligner_|decalage_|bonus_|fin_|inactif_|sans_posteur_|test_fermeture_)/;
+export function ecritureDePaie(action: string): boolean {
+  return ECRITURES_DE_PAIE.test(action);
+}
+
 /** Fin d'un contrat : la date et qui l'a terminé (le freelance ou nous). Lecture seule. */
 export const REQUETE_FIN_CONTRAT = `query FinContrat($id: ID!) {
   contractDetails(id: $id) { id status endDate freelancer { id } endedBy { id name } }

@@ -7,10 +7,30 @@
     "accroche": "meet people to FIND URSELF."
   },
   "titre": {
-    "en": "meet people to find urself"
+    "en": "meet people to find urself",
+    "it": "conosci gente per trovare te stessa",
+    "sv": "träffa folk för att hitta dig själv",
+    "ro": "cunoaște oameni ca să te găsești pe tine",
+    "fr": "rencontre des gens pour te trouver",
+    "pl": "poznawaj ludzi, żeby odnaleźć siebie",
+    "de": "triff leute, um dich selbst zu finden",
+    "hu": "ismerj meg embereket, hogy megtaláld magad",
+    "tr": "kendini bulmak için insanlarla tanış",
+    "sk": "spoznávaj ľudí a nájdi seba",
+    "pt-BR": "conhece pessoas pra se encontrar"
   },
   "legendes": {
-    "en": "there's a whole world outside school, with different people, perspectives and experiences waiting.\n\nmeeting people who think differently can teach u something about urself that u never noticed.\n\nsave this for ur next weekend.\n\n#friends #findingyourself #teenager #growth #studytok"
+    "en": "there's a whole world outside school, with different people, perspectives and experiences waiting.\n\nmeeting people who think differently can teach u something about urself that u never noticed.\n\nsave this for ur next weekend.\n\n#friends #findingyourself #teenager #growth #studytok",
+    "it": "c'è un mondo intero fuori dalla scuola, con persone, punti di vista ed esperienze diverse che aspettano.\n\nconoscere persone che la pensano diversamente può insegnarti qualcosa su di te che non avevi mai notato.\n\nsalvalo per il tuo prossimo weekend.\n\n#friends #findingyourself #teenager #growth #studytok #amicizia #crescita #perte",
+    "sv": "det finns en hel värld utanför skolan, med andra människor, perspektiv och upplevelser som väntar.\n\natt träffa folk som tänker annorlunda kan lära dig något om dig själv som du aldrig märkt.\n\nspara det här till nästa helg.\n\n#friends #findingyourself #teenager #growth #studytok #vänner #tonåring #fyp",
+    "ro": "există o lume întreagă în afara școlii, cu oameni, perspective și experiențe diferite care te așteaptă.\n\nsă cunoști oameni care gândesc altfel te poate învăța ceva despre tine pe care nu l-ai observat niciodată.\n\nsalvează asta pt weekendul următor.\n\n#studytok #learning #prieteni #adolescenti #romania",
+    "fr": "il y a tout un monde en dehors du lycée, avec des gens, des points de vue et des expériences différents qui t'attendent.\n\nrencontrer des gens qui pensent autrement peut t'apprendre sur toi un truc que t'avais jamais remarqué.\n\nenregistre ça pour ton prochain week-end.\n\n#amitie #amis #sedecouvrir #adolescence #studytok #learning",
+    "pl": "poza szkołą jest cały świat, pełen innych ludzi, perspektyw i doświadczeń, które na ciebie czekają.\n\nspotkanie ludzi, którzy myślą inaczej, może nauczyć cię o sobie czegoś, czego nigdy nie zauważyłaś.\n\nzapisz to na najbliższy weekend.\n\n#przyjaciele #znajdźsiebie #nastolatek #rozwój #studytok #learning",
+    "de": "es gibt eine ganze welt außerhalb der schule, mit anderen menschen, sichtweisen und erfahrungen.\n\nwenn du leute triffst, die anders denken, kannst du etwas über dich lernen, das dir nie aufgefallen ist.\n\nspeicher dir das für dein nächstes wochenende.\n\n#studytok #learning #freunde #teenager #persönlichkeitsentwicklung",
+    "hu": "a sulin kívül egy egész világ vár, más emberekkel, nézőpontokkal és élményekkel.\n\naki másképp gondolkodik, megtaníthat valamire, amit magadról eddig észre sem vettél.\n\nmentsd el a következő hétvégédre.\n\n#barátok #önmegismerés #tinédzser #magyartiktok #studytok #learning",
+    "tr": "okulun dışında farklı insanların, bakış açılarının ve deneyimlerin seni beklediği koca bir dünya var.\n\nfarklı düşünen insanlarla tanışmak sana kendin hakkında hiç fark etmediğin bir şey öğretebilir.\n\nbir sonraki hafta sonun için kaydet.\n\n#studytok #learning #arkadaşlık #kendinibul #keşfet",
+    "sk": "mimo školy je celý svet s inými ľuďmi, pohľadmi a skúsenosťami, ktoré na teba čakajú.\n\nstretnutie s ľuďmi, ktorí myslia inak, ti môže ukázať niečo o tebe, čo ti doteraz unikalo.\n\nulož si to na najbližší víkend.\n\n#friends #findingyourself #teenager #growth #studytok #slovensko #kamaratstvo",
+    "pt-BR": "existe um mundo inteiro fora da escola, com gente diferente, outros pontos de vista e outras experiências esperando por vc.\n\nconhecer pessoas que pensam diferente pode te ensinar algo sobre vc que vc nunca tinha notado.\n\nsalva pro seu próximo fim de semana.\n\n#amigos #autoconhecimento #adolescente #growth #studytok #learning #fyp"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -35,6 +55,46 @@
       "en": {
         "titre": "meet people to\nfind urself",
         "sous_titre": "number 5 is more important."
+      },
+      "it": {
+        "titre": "conosci persone per\ntrovare te stessa",
+        "sous_titre": "il numero 5 è più importante."
+      },
+      "sv": {
+        "titre": "träffa folk för att hitta\ndig själv",
+        "sous_titre": "nummer 5 är viktigast."
+      },
+      "ro": {
+        "titre": "cunoaște oameni ca\nsă te găsești pe tine",
+        "sous_titre": "al 5-lea contează mai mult."
+      },
+      "fr": {
+        "titre": "fais des rencontres\npour te trouver",
+        "sous_titre": "le numéro 5 compte plus."
+      },
+      "pl": {
+        "titre": "spotykaj ludzi,\nżeby się odnaleźć",
+        "sous_titre": "numer 5 jest ważniejszy."
+      },
+      "de": {
+        "titre": "triff leute und finde\ndich selbst",
+        "sous_titre": "nummer 5 ist wichtiger."
+      },
+      "hu": {
+        "titre": "találj embereket,\nhogy magadra találj",
+        "sous_titre": "az ötös a legfontosabb."
+      },
+      "tr": {
+        "titre": "kendini bulmak için\ninsanlarla tanış",
+        "sous_titre": "5. madde daha önemli."
+      },
+      "sk": {
+        "titre": "spoznávaj ľudí\na nájdi seba",
+        "sous_titre": "číslo 5 je dôležitejšie."
+      },
+      "pt-BR": {
+        "titre": "conhece pessoas\npra se encontrar",
+        "sous_titre": "o número 5 é o mais importante."
       }
     },
     {
@@ -45,6 +105,76 @@
           "u gotta know what u like and what u need in a friendship, and set boundaries about it.",
           "through ur interests u can find people who share them. love games? try an online game where u can chat with others."
         ]
+      },
+      "it": {
+        "titre": "prima trova i tuoi interessi",
+        "paragraphes": [
+          "devi sapere cosa ti piace e di cosa hai bisogno in un'amicizia, e mettere dei limiti.",
+          "tramite i tuoi interessi puoi trovare chi li condivide. ami i videogiochi? prova un gioco online dove puoi chiacchierare con altri."
+        ]
+      },
+      "sv": {
+        "titre": "hitta dina intressen först",
+        "paragraphes": [
+          "du måste veta vad du gillar och vad du behöver i en vänskap, och sätta gränser utifrån det.",
+          "genom dina intressen kan du hitta folk som delar dem. älskar du spel? testa ett onlinespel där du kan snacka med andra."
+        ]
+      },
+      "ro": {
+        "titre": "descoperă-ți mai întâi interesele",
+        "paragraphes": [
+          "trebuie să știi ce îți place și ce ai nevoie într-o prietenie, și să-ți pui limite în privința asta.",
+          "prin interesele tale poți găsi oameni care le împărtășesc. îți plac jocurile? încearcă un joc online unde poți vorbi cu alții."
+        ]
+      },
+      "fr": {
+        "titre": "trouve d'abord tes centres d'intérêt",
+        "paragraphes": [
+          "faut savoir ce que t'aimes et ce qu'il te faut dans une amitié, et poser des limites là-dessus.",
+          "grâce à tes intérêts, tu trouves des gens qui les partagent. t'aimes les jeux ? essaie un jeu en ligne où tu peux discuter avec d'autres."
+        ]
+      },
+      "pl": {
+        "titre": "najpierw poznaj swoje zainteresowania",
+        "paragraphes": [
+          "musisz wiedzieć, co lubisz i czego potrzebujesz w przyjaźni, i ustawić w tym granice.",
+          "przez swoje zainteresowania znajdziesz ludzi, którzy je dzielą. lubisz gry? spróbuj gry online z czatem, gdzie możesz rozmawiać z innymi."
+        ]
+      },
+      "de": {
+        "titre": "finde zuerst deine interessen",
+        "paragraphes": [
+          "du musst wissen, was du magst und was du in einer freundschaft brauchst, und dafür klare grenzen ziehen.",
+          "über deine interessen findest du leute, die sie teilen. du liebst games? probier ein online-spiel, in dem du mit anderen chatten kannst."
+        ]
+      },
+      "hu": {
+        "titre": "először találd meg az érdeklődési köröd",
+        "paragraphes": [
+          "tudnod kell, mit szeretsz és mire van szükséged egy barátságban, és ehhez határokat is kell húznod.",
+          "az érdeklődési köreid révén megtalálhatod azokat, akik osztoznak bennük. imádsz játszani? próbálj ki egy online játékot, ahol beszélgethetsz másokkal."
+        ]
+      },
+      "tr": {
+        "titre": "önce ilgi alanlarını bul",
+        "paragraphes": [
+          "neyi sevdiğini ve bir arkadaşlıkta neye ihtiyacın olduğunu bilmen ve buna göre sınırlar koyman lazım.",
+          "ilgi alanların sayesinde aynı şeyleri sevenleri bulabilirsin. oyunları seviyor musun? başkalarıyla sohbet edebileceğin bir online oyun dene."
+        ]
+      },
+      "sk": {
+        "titre": "najprv zisti, čo ťa baví",
+        "paragraphes": [
+          "musíš vedieť, čo ťa baví a čo v priateľstve potrebuješ, a nastaviť si k tomu hranice.",
+          "cez svoje záujmy nájdeš ľudí, ktorí ich zdieľajú. baví ťa hranie? skús online hru, kde sa dá chatovať s ostatnými."
+        ]
+      },
+      "pt-BR": {
+        "titre": "descobre primeiro seus interesses",
+        "paragraphes": [
+          "vc precisa saber do que gosta e o que precisa numa amizade, e colocar limites nisso.",
+          "pelos seus interesses vc encontra gente que compartilha eles. ama jogos? tenta um jogo online onde dá pra conversar com os outros."
+        ]
       }
     },
     {
@@ -54,6 +184,76 @@
         "paragraphes": [
           "u can meet people outside ur school who share ur interests or want to explore something new.",
           "u'll meet different ways of thinking while learning something and having a bit of responsibility."
+        ]
+      },
+      "it": {
+        "titre": "entra in una community o in un club",
+        "paragraphes": [
+          "puoi conoscere persone fuori dalla tua scuola che condividono i tuoi interessi o vogliono provare qualcosa di nuovo.",
+          "incontrerai modi di pensare diversi mentre impari e ti assumi qualche responsabilità."
+        ]
+      },
+      "sv": {
+        "titre": "gå med i en grupp eller klubb",
+        "paragraphes": [
+          "du kan träffa folk utanför din skola som delar dina intressen eller vill utforska något nytt.",
+          "du möter andra sätt att tänka medan du lär dig något och tar lite ansvar."
+        ]
+      },
+      "ro": {
+        "titre": "intră într-o comunitate sau un club",
+        "paragraphes": [
+          "poți cunoaște oameni din afara școlii care au aceleași interese sau vor să încerce ceva nou.",
+          "o să întâlnești alte feluri de a gândi, în timp ce înveți ceva și ai puțină responsabilitate."
+        ]
+      },
+      "fr": {
+        "titre": "rejoins une communauté ou un club",
+        "paragraphes": [
+          "tu peux rencontrer des gens hors de ton lycée qui partagent tes intérêts ou veulent découvrir un truc nouveau.",
+          "tu croiseras d'autres façons de penser, tout en apprenant quelque chose et en prenant un peu de responsabilités."
+        ]
+      },
+      "pl": {
+        "titre": "dołącz do społeczności albo klubu",
+        "paragraphes": [
+          "możesz poznać ludzi spoza szkoły, którzy mają te same zainteresowania albo chcą spróbować czegoś nowego.",
+          "poznasz inne sposoby myślenia, ucząc się czegoś i biorąc na siebie odrobinę obowiązków."
+        ]
+      },
+      "de": {
+        "titre": "tritt einer gruppe oder einem club bei",
+        "paragraphes": [
+          "du kannst leute außerhalb deiner schule treffen, die deine interessen teilen oder etwas neues ausprobieren wollen.",
+          "du lernst andere denkweisen kennen, während du etwas lernst und ein bisschen verantwortung übernimmst."
+        ]
+      },
+      "hu": {
+        "titre": "csatlakozz egy közösséghez vagy klubhoz",
+        "paragraphes": [
+          "a sulin kívül is találkozhatsz olyanokkal, akiket ugyanaz érdekel, vagy akik valami újat fedeznének fel.",
+          "más gondolkodásmódokkal ismerkedsz meg, miközben tanulsz valamit, és van egy kis felelősséged."
+        ]
+      },
+      "tr": {
+        "titre": "bir topluluğa ya da kulübe katıl",
+        "paragraphes": [
+          "okulunun dışında aynı ilgi alanlarını paylaşan ya da yeni bir şey keşfetmek isteyen insanlarla tanışabilirsin.",
+          "bir şey öğrenirken ve biraz sorumluluk alırken farklı düşünme biçimleriyle tanışırsın."
+        ]
+      },
+      "sk": {
+        "titre": "pridaj sa ku komunite alebo klubu",
+        "paragraphes": [
+          "môžeš stretnúť ľudí mimo svojej školy, ktorí zdieľajú tvoje záujmy alebo chcú objavovať niečo nové.",
+          "spoznáš iné spôsoby myslenia, naučíš sa niečo a zoberieš si trochu zodpovednosti."
+        ]
+      },
+      "pt-BR": {
+        "titre": "entra numa comunidade ou clube",
+        "paragraphes": [
+          "vc pode conhecer gente de fora da escola que tem os mesmos interesses ou quer explorar algo novo.",
+          "vc vai encontrar outros jeitos de pensar enquanto aprende alguma coisa e assume um pouco de responsabilidade."
         ]
       }
     },
@@ -66,6 +266,76 @@
           "before i go somewhere new, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
           "each one is written by actual professors and ends with a little quiz. it gives me something to talk about with new people."
         ]
+      },
+      "it": {
+        "titre": "cosa faccio per prima cosa",
+        "paragraphes": [
+          "prima di andare in un posto nuovo faccio la lezione da 10 minuti su Sophia. una lezione breve al giorno: storia, filosofia, scienze, geopolitica, letteratura, economia.",
+          "ognuna è scritta da veri professori e finisce con un piccolo quiz. mi dà qualcosa di cui parlare con le persone nuove."
+        ]
+      },
+      "sv": {
+        "titre": "det här gör jag först",
+        "paragraphes": [
+          "innan jag går någonstans nytt gör jag lektionen på 10 minuter på Sophia. en kort lektion om dagen: historia, filosofi, naturvetenskap, geopolitik, litteratur, ekonomi.",
+          "varje lektion är skriven av riktiga professorer och slutar med ett litet quiz. det ger mig något att prata om med nya människor."
+        ]
+      },
+      "ro": {
+        "titre": "ce fac eu mai întâi",
+        "paragraphes": [
+          "înainte să merg undeva nou, fac lecția de 10 minute pe Sophia. o lecție scurtă pe zi, din istorie, filozofie, științe, geopolitică, literatură sau economie.",
+          "fiecare e scrisă de profesori adevărați și se termină cu un mic quiz. așa am ce să povestesc cu oamenii noi."
+        ]
+      },
+      "fr": {
+        "titre": "ce que je fais d'abord",
+        "paragraphes": [
+          "avant d'aller quelque part de nouveau, je fais la leçon de 10 minutes sur Sophia. une courte leçon par jour: histoire, philosophie, sciences, géopolitique, littérature, économie.",
+          "chacune est écrite par de vrais profs et finit par un petit quiz. ça me donne de quoi parler avec les nouvelles personnes."
+        ]
+      },
+      "pl": {
+        "titre": "co robię najpierw",
+        "paragraphes": [
+          "zanim pójdę w jakieś nowe miejsce, robię 10-minutową lekcję na Sophii. jedna krótka lekcja dziennie: historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "każdą napisali prawdziwi profesorowie i kończy się małym quizem. mam dzięki temu o czym rozmawiać z nowymi ludźmi."
+        ]
+      },
+      "de": {
+        "titre": "was ich zuerst mache",
+        "paragraphes": [
+          "bevor ich irgendwo neu hingehe, mache ich die 10-minuten-lektion bei Sophia. eine kurze lektion am tag: geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "jede ist von echten professoren geschrieben und endet mit einem kleinen quiz. so hab ich was, worüber ich mit neuen leuten reden kann."
+        ]
+      },
+      "hu": {
+        "titre": "amit először csinálok",
+        "paragraphes": [
+          "mielőtt valami új helyre megyek, megcsinálom a 10 perces leckét a Sophia appban. naponta egy rövid lecke: történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan.",
+          "mindegyiket igazi professzorok írják, és egy kis kvízzel zárul. van miről beszélgetnem az új emberekkel."
+        ]
+      },
+      "tr": {
+        "titre": "önce yaptığım şey",
+        "paragraphes": [
+          "yeni bir yere gitmeden önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. yeni insanlarla konuşacak bir şey veriyor bana."
+        ]
+      },
+      "sk": {
+        "titre": "čo robím ako prvé",
+        "paragraphes": [
+          "skôr než idem niekam, kde som ešte nebola, spravím 10-minútovú lekciu v aplikácii Sophia. jedna krátka lekcia denne: dejepis, filozofia, veda, geopolitika, literatúra, ekonómia.",
+          "každú napísali skutoční profesori a končí malým kvízom. mám vďaka tomu o čom sa baviť s novými ľuďmi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "o que eu faço primeiro",
+        "paragraphes": [
+          "antes de ir a um lugar novo, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
+          "cada uma é escrita por professores de verdade e termina com um quizinho. me dá assunto pra conversar com gente nova."
+        ]
       }
     },
     {
@@ -75,6 +345,76 @@
         "paragraphes": [
           "a job at a cafe, or volunteering somewhere, puts u next to people u'd never meet otherwise. sometimes even animals, depending on where u help.",
           "it makes ur time feel worthwhile."
+        ]
+      },
+      "it": {
+        "titre": "fai volontariato o lavora",
+        "paragraphes": [
+          "un lavoretto in un bar, o fare volontariato da qualche parte, ti mette accanto a persone che altrimenti non incontreresti mai. a volte persino animali, dipende da dove dai una mano.",
+          "il tuo tempo sembra ben speso."
+        ]
+      },
+      "sv": {
+        "titre": "jobba eller engagera dig",
+        "paragraphes": [
+          "ett jobb på ett kafé, eller att engagera sig någonstans, ställer dig bredvid folk du aldrig annars skulle träffa. ibland till och med djur, beroende på var du hjälper till.",
+          "det gör att din tid känns meningsfull."
+        ]
+      },
+      "ro": {
+        "titre": "fă voluntariat sau muncește",
+        "paragraphes": [
+          "un job la o cafenea sau voluntariat pe undeva te pune lângă oameni pe care altfel nu i-ai întâlni niciodată. uneori chiar și animale, depinde unde ajuți.",
+          "îți face timpul să conteze."
+        ]
+      },
+      "fr": {
+        "titre": "fais du bénévolat ou travaille",
+        "paragraphes": [
+          "un job dans un café, ou du bénévolat quelque part, te met à côté de gens que tu rencontrerais jamais autrement. parfois même des animaux, selon où tu aides.",
+          "ça donne du sens à ton temps."
+        ]
+      },
+      "pl": {
+        "titre": "wolontariat albo praca",
+        "paragraphes": [
+          "praca w kawiarni albo wolontariat stawia cię obok ludzi, których nigdy byś inaczej nie spotkała. czasem nawet zwierząt, zależy, w czym pomagasz.",
+          "dzięki temu twój czas ma więcej sensu."
+        ]
+      },
+      "de": {
+        "titre": "engagier dich ehrenamtlich oder jobbe",
+        "paragraphes": [
+          "ein job im café oder ehrenamtliche arbeit bringt dich neben leute, die du sonst nie treffen würdest. manchmal sogar neben tiere, je nachdem, wo du hilfst.",
+          "so fühlt sich deine zeit sinnvoll an."
+        ]
+      },
+      "hu": {
+        "titre": "önkénteskedj vagy dolgozz",
+        "paragraphes": [
+          "egy kávézós meló vagy önkéntesség valahol olyanok mellé tesz, akikkel máshol soha nem találkoznál. néha még állatok mellé is, attól függ, hol segítesz.",
+          "attól értelmesebbnek érzed az idődet."
+        ]
+      },
+      "tr": {
+        "titre": "gönüllü ol ya da çalış",
+        "paragraphes": [
+          "bir kafede iş ya da bir yerde gönüllülük, normalde hiç tanışmayacağın insanların yanına koyar seni. bazen nerede yardım ettiğine göre hayvanlarla bile.",
+          "zamanının değerli geçtiğini hissettirir."
+        ]
+      },
+      "sk": {
+        "titre": "dobrovoľníctvo alebo brigáda",
+        "paragraphes": [
+          "práca v kaviarni alebo dobrovoľníčenie niekde ťa dostane k ľuďom, ktorých by si inak nemal šancu stretnúť. niekedy dokonca aj k zvieratám, podľa toho, kde pomáhaš.",
+          "tvoj čas tak dostane zmysel."
+        ]
+      },
+      "pt-BR": {
+        "titre": "faz voluntariado ou trabalha",
+        "paragraphes": [
+          "um emprego numa cafeteria, ou voluntariado em algum lugar, coloca vc ao lado de gente que vc nunca conheceria de outro jeito. às vezes até animais, dependendo de onde vc ajuda.",
+          "faz seu tempo valer a pena."
         ]
       }
     },
@@ -86,6 +426,76 @@
           "a new language, a subject u need for an exam, acting, anything. classes are my favorite way to meet people.",
           "u share the same goal from the first day."
         ]
+      },
+      "it": {
+        "titre": "fai un corso nuovo",
+        "paragraphes": [
+          "una lingua nuova, una materia che ti serve per un esame, teatro, qualsiasi cosa. i corsi sono il mio modo preferito di conoscere gente.",
+          "dal primo giorno avete lo stesso obiettivo."
+        ]
+      },
+      "sv": {
+        "titre": "gå en kurs eller något nytt",
+        "paragraphes": [
+          "ett nytt språk, ett ämne du behöver till ett prov, teater, vad som helst. kurser är mitt favoritsätt att träffa folk.",
+          "ni delar samma mål från första dagen."
+        ]
+      },
+      "ro": {
+        "titre": "mergi la un curs nou",
+        "paragraphes": [
+          "o limbă nouă, o materie pt un examen, teatru, orice. cursurile sunt metoda mea preferată de a cunoaște oameni.",
+          "aveți același scop din prima zi."
+        ]
+      },
+      "fr": {
+        "titre": "prends un cours ou une nouvelle formation",
+        "paragraphes": [
+          "une nouvelle langue, une matière pour un examen, le théâtre, n'importe quoi. les cours, c'est ma façon préférée de rencontrer du monde.",
+          "vous partagez le même but dès le premier jour."
+        ]
+      },
+      "pl": {
+        "titre": "zapisz się na zajęcia albo nowy kurs",
+        "paragraphes": [
+          "nowy język, przedmiot potrzebny do egzaminu, aktorstwo, cokolwiek. zajęcia to mój ulubiony sposób na poznawanie ludzi.",
+          "od pierwszego dnia macie ten sam cel."
+        ]
+      },
+      "de": {
+        "titre": "belege einen kurs",
+        "paragraphes": [
+          "eine neue sprache, ein fach für eine prüfung, schauspiel, egal was. kurse sind mein liebster weg, leute kennenzulernen.",
+          "ihr habt vom ersten tag an dasselbe ziel."
+        ]
+      },
+      "hu": {
+        "titre": "iratkozz be egy tanfolyamra",
+        "paragraphes": [
+          "új nyelv, vizsgához kellő tantárgy, színjátszás, bármi. a tanfolyamokon ismerkedem meg a legszívesebben.",
+          "az első naptól ugyanaz a célotok."
+        ]
+      },
+      "tr": {
+        "titre": "bir kursa ya da yeni bir derse yazıl",
+        "paragraphes": [
+          "yeni bir dil, sınav için gereken bir ders, tiyatro, her şey olur. kurslar insanlarla tanışmak için en sevdiğim yol.",
+          "ilk günden aynı hedefi paylaşıyorsunuz."
+        ]
+      },
+      "sk": {
+        "titre": "choď na kurz alebo nový predmet",
+        "paragraphes": [
+          "nový jazyk, predmet na skúšku, herectvo, čokoľvek. kurzy sú môj najobľúbenejší spôsob, ako spoznať ľudí.",
+          "od prvého dňa máte rovnaký cieľ."
+        ]
+      },
+      "pt-BR": {
+        "titre": "faz uma aula ou um curso novo",
+        "paragraphes": [
+          "um idioma novo, uma matéria que vc precisa pra uma prova, teatro, qualquer coisa. aula é meu jeito favorito de conhecer gente.",
+          "vcs têm o mesmo objetivo desde o primeiro dia."
+        ]
       }
     },
     {
@@ -96,6 +506,76 @@
           "skating, bmx, scooters: skateparks and rec centers. gaming, tabletop games: game cafes and card shops.",
           "volleyball, soccer, basketball: local leagues. climbing, martial arts: climbing gyms."
         ]
+      },
+      "it": {
+        "titre": "vai dove sono i tuoi interessi",
+        "paragraphes": [
+          "skate, bmx, monopattini: skatepark e centri sportivi. videogiochi, giochi da tavolo: locali di giochi e negozi di carte.",
+          "pallavolo, calcio, basket: campionati locali. arrampicata, arti marziali: le palestre apposite."
+        ]
+      },
+      "sv": {
+        "titre": "gå dit dina intressen finns",
+        "paragraphes": [
+          "skate, bmx, sparkcykel: skateparker och fritidsgårdar. gaming, brädspel: spelkaféer och butiker för kortspel.",
+          "volleyboll, fotboll, basket: lokala lag. klättring, kampsport: klätterhallar."
+        ]
+      },
+      "ro": {
+        "titre": "mergi unde sunt interesele tale",
+        "paragraphes": [
+          "skateboard, bmx, trotinete: skateparkuri și centre de agrement. gaming, jocuri de masă: cafenele de jocuri și magazine de cărți de joc.",
+          "volei, fotbal, baschet: ligi locale. escaladă, arte marțiale: săli de escaladă."
+        ]
+      },
+      "fr": {
+        "titre": "va là où sont tes intérêts",
+        "paragraphes": [
+          "skate, bmx, trottinette: skateparks et maisons de quartier. jeux vidéo, jeux de société: bars à jeux et boutiques de cartes.",
+          "volley, foot, basket: clubs locaux. escalade, arts martiaux: salles d'escalade."
+        ]
+      },
+      "pl": {
+        "titre": "idź tam, gdzie twoje zainteresowania",
+        "paragraphes": [
+          "deskorolka, bmx, hulajnogi: skateparki i domy kultury. gry komputerowe i planszowe: kawiarnie z grami i sklepy z kartami.",
+          "siatkówka, piłka nożna, koszykówka: lokalne ligi. wspinaczka, sztuki walki: kluby i sale treningowe."
+        ]
+      },
+      "de": {
+        "titre": "geh dahin, wo deine interessen sind",
+        "paragraphes": [
+          "skaten, bmx, roller: skateparks und jugendzentren. zocken, brettspiele: spielecafés und kartenläden.",
+          "volleyball, fußball, basketball: lokale ligen. klettern, kampfsport: kletterhallen."
+        ]
+      },
+      "hu": {
+        "titre": "menj oda, ahol az érdeklődési köröd van",
+        "paragraphes": [
+          "gördeszka, bmx, roller: gördeszkapályák és közösségi házak. gamer vagy társasjátékos: játékkávézók és kártyaboltok.",
+          "röplabda, foci, kosárlabda: helyi bajnokságok. mászás, harcművészetek: mászótermek."
+        ]
+      },
+      "tr": {
+        "titre": "ilgi alanlarının olduğu yere git",
+        "paragraphes": [
+          "kaykay, bmx, scooter: kaykay parkları ve gençlik merkezleri. oyun, masa oyunları: oyun kafeleri ve kart dükkânları.",
+          "voleybol, futbol, basketbol: yerel ligler. tırmanış, dövüş sanatları: tırmanış salonları."
+        ]
+      },
+      "sk": {
+        "titre": "choď tam, kde sú tvoje záujmy",
+        "paragraphes": [
+          "skateboard, bmx, kolobežky: skateparky a komunitné centrá. hry, stolové hry: herné kaviarne a obchody s kartami.",
+          "volejbal, futbal, basketbal: miestne ligy. lezenie, bojové umenia: lezecké haly."
+        ]
+      },
+      "pt-BR": {
+        "titre": "vai onde estão seus interesses",
+        "paragraphes": [
+          "skate, bmx, patinete: pistas de skate e centros esportivos. games, jogos de tabuleiro: lojas de jogos e de cartas.",
+          "vôlei, futebol, basquete: ligas do bairro. escalada, artes marciais: academias de escalada."
+        ]
       }
     },
     {
@@ -103,6 +583,46 @@
       "en": {
         "texte": "save this and pick one of these for this weekend. meeting people starts with showing up.",
         "gras": "OR.. keep waiting for friends to find u."
+      },
+      "it": {
+        "texte": "salvalo e scegli una di queste idee per questo weekend. conoscere gente comincia dal farsi vedere.",
+        "gras": "O.. continua ad aspettare che gli amici ti trovino."
+      },
+      "sv": {
+        "texte": "spara det här och välj en av dem till helgen. att träffa folk börjar med att dyka upp.",
+        "gras": "ELLER.. fortsätt vänta på att vännerna hittar dig."
+      },
+      "ro": {
+        "texte": "salvează asta și alege una dintre ele pt weekendul ăsta. să cunoști oameni începe prin a te prezenta.",
+        "gras": "SAU.. continuă să aștepți ca prietenii să te găsească ei pe tine."
+      },
+      "fr": {
+        "texte": "enregistre ça et choisis-en une pour ce week-end. rencontrer des gens, ça commence par se pointer.",
+        "gras": "OU.. attends que les amis viennent te trouver."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jedną z tych rzeczy na ten weekend. poznawanie ludzi zaczyna się od tego, że się pojawisz.",
+        "gras": "ALBO.. dalej czekaj, aż przyjaciele sami cię znajdą."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir eins für dieses wochenende aus. leute kennenlernen fängt damit an, hinzugehen.",
+        "gras": "ODER.. warte weiter darauf, dass freunde dich finden."
+      },
+      "hu": {
+        "texte": "mentsd el, és válassz egyet ezek közül erre a hétvégére. az ismerkedés a megjelenéssel kezdődik.",
+        "gras": "VAGY.. várj tovább, hogy a barátok megtaláljanak."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu hafta sonu için bunlardan birini seç. insanlarla tanışmak ortaya çıkmakla başlar.",
+        "gras": "YA DA.. arkadaşların seni bulmasını beklemeye devam et."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jedno z toho na tento víkend. spoznávanie ľudí sa začína tým, že sa ukážeš.",
+        "gras": "ALEBO.. čakaj ďalej, kým ťa kamaráti nájdu."
+      },
+      "pt-BR": {
+        "texte": "salva isso e escolhe um desses pra esse fim de semana. conhecer gente começa com aparecer.",
+        "gras": "OU.. continua esperando os amigos te acharem."
       }
     }
   ]

@@ -11,7 +11,9 @@ import { type CasFin, estDemandePosteur, OBJET_FIN, raisonFixe, texteCompteArret
 import { type RapportSamedi, samediDe, texteRapportSamedi } from "../_shared/rapport_samedi.ts";
 import { dmSlackEnPause, ecrireAuPosteur } from "../_shared/slack_posteur.ts";
 import { type Aujourdhui, type LigneAujourdhui, type QualiteSemaine, texteAlertesUrgentes, texteQualite, texteResumeJour } from "../_shared/aujourdhui.ts";
-import { type CleSituation, estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "../_shared/support_situations.ts";
+import {
+  type CleSituation, estReactiver2eCompte, estRienPrevu, estSuppressionCompte, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS, texteSuppressionCompte,
+} from "../_shared/support_situations.ts";
 import { contactWhatsApp, envoyerWhatsApp } from "../_shared/whatsapp_envoi.ts";
 import { type CandidatJoin, candidatTexte, type DemandeNumero, extraireEmails, motifExact, suiteSansPosteur } from "../_shared/whatsapp_inconnu.ts";
 import { detecterLangue } from "../_shared/support_v2_regles.ts";
@@ -2095,9 +2097,12 @@ async function appliquerRegles(
         // puis l'arrêt (arrets) : posteur et comptes désactivés, Slack, relances coupées, contrat fermé après la paie.
         const due = s.a_payer.length > 0 || (o.etat.posts_semaine?.publies ?? 0) > 0;
         // 02/12 (Max) : Ruul n'est plus payé chaque lundi (minimum de 50 € par paiement) : « with your next payment ».
-        const en = TEXTE_FIN_IMMEDIAT + (!due ? "" : o.etat.canal_paie === "ruul"
+        const paieFin = !due ? "" : o.etat.canal_paie === "ruul"
           ? " Your last validated weeks will of course be paid via Ruul with your next payment."
-          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`);
+          : ` Your last week will of course be paid on ${lundiEnClair(lundiQuiSuit(new Date()))}.`;
+        // 10/12 (Max) : « Delete my account » : chaleureux, on confirme, on demande la raison (jamais une réponse sèche).
+        const supprimer = estSuppressionCompte(o.message);
+        const en = supprimer ? texteSuppressionCompte(`Your account is now closed and our collaboration ends today.${paieFin}`) : TEXTE_FIN_IMMEDIAT + paieFin;
         fixe(en, "arret");
         plan.cas = "arret";
         plan.arret_immediat = { en };
@@ -2105,7 +2110,9 @@ async function appliquerRegles(
       } else if (demandeArret && s.statut === "actif") {
         // 18/11 (Max) : la demande d'arrêt va directement au Kill du samedi (pré-coché), rien n'est fermé avant.
         // 19/11 (Max) : une réponse qui dit la vraie situation : traitée samedi, payée lundi, arrêter de poster samedi.
-        fixe(texteArret(o.etat.canal_paie, new Date()), "arret");
+        // 10/12 (Max) : « Delete my account » : la même fin, avec un mot chaleureux et la raison demandée.
+        const fin = texteArret(o.etat.canal_paie, new Date());
+        fixe(estSuppressionCompte(o.message) ? texteSuppressionCompte(fin) : fin, "arret");
         plan.cas = "arret";
         plan.arret = true;
         plan.resume = plan.resume ?? "Le posteur demande l'arrêt de son contrat.";

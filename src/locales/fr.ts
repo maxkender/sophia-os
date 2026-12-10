@@ -1240,8 +1240,12 @@ export const fr = {
     },
     identite: {
       titre: "Ton identité TikTok",
-      avatar: "Télécharger l'avatar",
-      copierBio: "Copier la bio",
+      avatar: "Télécharger la photo",
+      nom: "Nom",
+      pseudo: "Pseudo",
+      bio: "Bio",
+      copier: "Copier",
+      copie: "Copié",
       aide: "Crée ton compte TikTok avec ce pseudo, cette bio et cet avatar. Tout est déjà généré pour toi.",
       titreUgc: "Ton identité TikTok + Instagram",
       aideUgc:
@@ -10462,6 +10466,7 @@ export const fr = {
         slackLien: "Rejoindre Slack",
         copier: "Copier",
         copie: "Copié",
+        identiteRepliee: "Ta photo, ton nom et ta bio TikTok",
         identite: {
           court: "Ton nom légal",
           titre: "Écris ton nom légal",
@@ -10475,13 +10480,14 @@ export const fr = {
           texte2: "Mêmes lettres, mêmes points, mêmes tirets bas.",
           sansHandle: "Ouvre TikTok et crée un nouveau compte. Tu écriras son nom à l'étape suivante.",
           bouton: "Je l'ai créé",
+          texteIdentite: "Ouvre TikTok et crée un nouveau compte avec cette photo, ce nom, ce pseudo et cette bio.",
+          ensuite: "C'est fait ? Vérifie ton pseudo ci-dessous, puis appuie sur « Start warmup ».",
         },
         warmup: {
           court: "Ton warm-up",
           titre: "Lance ton warm-up",
           texte1: "Écris ton nom TikTok ci-dessous, puis appuie sur « Commencer le warmup ».",
-          suivre: "Ensuite, suis 5 comptes de ta niche. Ne poste rien pour l'instant.",
-          suivreNiche: "Ensuite, suis 5 comptes sur : {{niche}}. Ne poste rien pour l'instant.",
+          suivre: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
           titreSuivre: "Suis 5 comptes",
           compte: "Tu suis {{n}} comptes sur 5 pour l'instant.",
           bouton: "Je suis 5 comptes",
@@ -10650,8 +10656,7 @@ export const fr = {
         "Quand ton compte TikTok est prêt, clique sur « Commencer le warmup ». Ton warm-up dure alors jusqu'au lundi suivant, et tes premiers posts arrivent ce lundi matin. Lancé aujourd'hui → premiers posts le {{lundi}}.",
       warmupEnCours: "Warm-up en cours : tes premiers posts arrivent le {{jour}}",
       warmupEnCoursUgc: "Warm-up en cours : ta première vidéo arrive le {{jour}}",
-      warmupEnCoursAide:
-        "D'ici là, utilise TikTok normalement chaque jour : scrolle, like, abonne-toi. Ne poste jamais. Rien à poster pour l'instant : c'est normal.",
+      warmupEnCoursAide: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
       gelTitre: "Warm-up prolongé : aucun post à publier pour le moment",
       gelAide:
         "Tes nouveaux posts sont en préparation. D'ici là, utilise TikTok chaque jour sur ce compte : scrolle, like et suis des comptes de ta niche ({{niche}}). Fais ce warm-up sérieusement, chaque jour : sans un bon warm-up, TikTok shadowban ton compte. Ne publie rien, et garde tes anciens posts. Ta paie ne change pas. On te prévient ici dès que tes posts sont prêts.",
@@ -10706,7 +10711,7 @@ export const fr = {
           warmupJusqua: "Jusqu'au {{fin}} (heure de Paris)",
           lundiMinuit: "{{lundi}} à 00:00",
           warmupFini: "Terminé",
-          warmupDetail: "Utilise TikTok normalement chaque jour : regarder, liker, suivre. Ne publie jamais. Rien à poster pour l'instant : c'est normal.",
+          warmupDetail: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
           posts: "Tes 2 premiers slideshows",
           postsLundi: "{{lundi}}, le matin",
           postsEnCours: "Dans ton tableau de bord chaque matin",

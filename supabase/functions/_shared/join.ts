@@ -5,6 +5,7 @@
  * Les règles d'acceptation sont celles de l'OS : `manquesCandidature` et `lundiSuivant` de ruul.ts (importées,
  * jamais copiées).
  */
+import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.ts";
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
 import { ligneRappelMellow, paragrapheBienvenueMellow } from "./mellow_nouveaux.ts";
@@ -910,7 +911,7 @@ export function texteRappel(
         `- Then tap « I created it » on your checklist, and click « Start warmup » on your dashboard (${LIEN_DASHBOARD_OS})`,
       ].join("\n")
       : `Create your new TikTok account: your TikTok details (username, name, photo and bio) are on your dashboard (${LIEN_DASHBOARD_OS}).`,
-    warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}), click « Start warmup », follow at least 5 accounts and use TikTok normally a few minutes a day.`,
+    warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}) and click « Start warmup ». ${CONSIGNE_WARMUP}`,
     // 10/12 (Max, cohorte du 14/12) : ce que Mellow demande, en clair (selon le pays), et le renvoi en un clic.
     ruul: v.paie === "mellow"
       ? ligneRappelMellow({ email: v.ruulEmail ?? null, pays: v.pays ?? null })
@@ -963,8 +964,7 @@ export function texteRappelMotDePasse(v: {
 }
 
 /** 10/12 : la consigne de warm-up de Max, mot pour mot (la même que les modèles WhatsApp _u). */
-export const CONSIGNE_WARMUP_JOIN =
-  "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.";
+export const CONSIGNE_WARMUP_JOIN = CONSIGNE_WARMUP;
 
 export type TypeMessageJoin =
   | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee"
@@ -1103,7 +1103,7 @@ export function texteMessage(
             v.handle
               ? "Create your TikTok account with the exact name below, and the name, photo and bio shown on your dashboard."
               : "Create your TikTok account with the username, name, photo and bio shown on your dashboard."
-          }\n3. Click « Start warmup » on your dashboard, follow at least 5 accounts and use TikTok normally.\n4. Join Slack.`,
+          }\n3. Click « Start warmup » on your dashboard. ${CONSIGNE_WARMUP}\n4. Join Slack.`,
           [
             // 26/11 : le @ seulement s'il vient de l'OS (jamais un pseudo inventé par Join).
             v.handle

@@ -1239,8 +1239,12 @@ export const en = {
     },
     identite: {
       titre: "Your TikTok identity",
-      avatar: "Download avatar",
-      copierBio: "Copy bio",
+      avatar: "Download photo",
+      nom: "Name",
+      pseudo: "Username",
+      bio: "Bio",
+      copier: "Copy",
+      copie: "Copied",
       aide: "Create your TikTok account with this handle, bio and avatar. Everything is already generated for you.",
       titreUgc: "Your TikTok + Instagram identity",
       aideUgc:
@@ -10449,6 +10453,7 @@ export const en = {
         slackLien: "Join Slack",
         copier: "Copy",
         copie: "Copied",
+        identiteRepliee: "Your TikTok photo, name and bio",
         identite: {
           court: "Your legal name",
           titre: "Write your legal name",
@@ -10462,13 +10467,14 @@ export const en = {
           texte2: "Same letters, same dots, same underscores.",
           sansHandle: "Open TikTok and create a new account. You will write its name in the next step.",
           bouton: "I created it",
+          texteIdentite: "Open TikTok and create a new account with this photo, name, username and bio.",
+          ensuite: "Done? Check your username below, then tap « Start warmup ».",
         },
         warmup: {
           court: "Your warm-up",
           titre: "Start your warm-up",
           texte1: "Write your TikTok name below, then tap « Start warmup ».",
-          suivre: "Then follow 5 accounts in your niche. Do not post anything yet.",
-          suivreNiche: "Then follow 5 accounts about: {{niche}}. Do not post anything yet.",
+          suivre: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
           titreSuivre: "Follow 5 accounts",
           compte: "You follow {{n}} of 5 accounts for now.",
           bouton: "I follow 5 accounts",
@@ -10637,8 +10643,7 @@ export const en = {
         "When your TikTok account is ready, click “Start warmup”. Your warm-up then lasts until the next Monday, and your first posts arrive that Monday morning. Start today → first posts on {{lundi}}.",
       warmupEnCours: "Warm-up in progress: your first posts arrive on {{jour}}",
       warmupEnCoursUgc: "Warm-up in progress: your first video arrives on {{jour}}",
-      warmupEnCoursAide:
-        "Until then, use TikTok normally every day: scroll, like, follow. Never post. Nothing to post yet: that is normal.",
+      warmupEnCoursAide: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
       gelTitre: "Warm-up extended: no posts to publish for now",
       gelAide:
         "Your new posts are being prepared. Until then, use TikTok every day on this account: scroll, like and follow accounts in your niche ({{niche}}). Do this warm-up seriously, every day: without a good warm-up, TikTok will shadowban your account. Never post, and keep your old posts. Your pay does not change. We will tell you here as soon as your posts are ready.",
@@ -10693,7 +10698,7 @@ export const en = {
           warmupJusqua: "Until {{fin}} (Paris time)",
           lundiMinuit: "{{lundi}} at 00:00",
           warmupFini: "Finished",
-          warmupDetail: "Use TikTok normally every day: scroll, like, follow. Never post. Nothing to post yet: that is normal.",
+          warmupDetail: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
           posts: "Your first 2 slideshows",
           postsLundi: "{{lundi}}, in the morning",
           postsEnCours: "In your dashboard every morning",

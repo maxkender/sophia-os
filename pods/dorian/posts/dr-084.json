@@ -13,7 +13,14 @@
   "pl": "5 rzeczy, które naprawdę wymyślili nastolatkowie",
   "cs": "5 věcí, které fakt vymysleli teenageři",
   "sk": "5 vecí, ktoré fakt vymysleli tínedžeri",
-  "bg": "5 неща, които наистина са измислени от тийнейджъри"
+  "bg": "5 неща, които наистина са измислени от тийнейджъри",
+  "el": "5 πράγματα που τα εφηύραν πραγματικά έφηβοι",
+  "fi": "5 asiaa, jotka teinit oikeasti keksivät",
+  "fr": "5 choses vraiment inventées par des ados",
+  "hr": "5 stvari koje su stvarno izmislili tinejdžeri",
+  "lt": "5 dalykai, kuriuos tikrai išrado paaugliai",
+  "lv": "5 lietas, ko tiešām izgudroja pusaudži",
+  "sv": "5 saker som faktiskt uppfanns av tonåringar"
  },
  "legendes": {
   "en": "#history #inventions #facts #smarttok",
@@ -27,7 +34,14 @@
   "pl": "#historia #wynalazki #ciekawostki #nauka",
   "cs": "#historie #vynálezy #fakta #věda",
   "sk": "#história #vynálezy #fakty #veda",
-  "bg": "#история #изобретения #факти #наука"
+  "bg": "#история #изобретения #факти #наука",
+  "el": "#ιστορία #εφευρέσεις #γεγονότα #γνώση",
+  "fi": "#historia #keksinnöt #faktat #tieto",
+  "fr": "#histoire #inventions #culturegénérale #niche",
+  "hr": "#povijest #izumi #činjenice #znanje",
+  "lt": "#istorija #išradimai #faktai #žinios",
+  "lv": "#vēsture #izgudrojumi #fakti #zināšanas",
+  "sv": "#historia #uppfinningar #fakta #kunskap"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -96,6 +110,41 @@
     "titre": "5 неща, които наистина са измислени от тийнейджъри",
     "image": "images/cerveau-38.jpg",
     "legende": "(не е шега)"
+   },
+   "el": {
+    "titre": "5 πράγματα που τα εφηύραν πραγματικά έφηβοι",
+    "image": "images/cerveau-20.jpg",
+    "legende": "(δεν είναι αστείο)"
+   },
+   "fi": {
+    "titre": "5 asiaa, jotka teinit oikeasti keksivät",
+    "image": "images/cerveau-22.jpg",
+    "legende": "(ei ole vitsi)"
+   },
+   "fr": {
+    "titre": "5 choses vraiment inventées par des ados",
+    "image": "images/cerveau-24.jpg",
+    "legende": "(ce n'est pas une blague)"
+   },
+   "hr": {
+    "titre": "5 stvari koje su stvarno izmislili tinejdžeri",
+    "image": "images/cerveau-26.jpg",
+    "legende": "(nije šala)"
+   },
+   "lt": {
+    "titre": "5 dalykai, kuriuos tikrai išrado paaugliai",
+    "image": "images/cerveau-28.jpg",
+    "legende": "(tai ne pokštas)"
+   },
+   "lv": {
+    "titre": "5 lietas, ko tiešām izgudroja pusaudži",
+    "image": "images/cerveau-32.jpg",
+    "legende": "(tas nav joks)"
+   },
+   "sv": {
+    "titre": "5 saker som faktiskt uppfanns av tonåringar",
+    "image": "images/cerveau-33.jpg",
+    "legende": "(inget skämt)"
    }
   },
   {
@@ -159,6 +208,41 @@
     "titre": "Брайловата азбука",
     "texte": "луи брайл губи зрението си при инцидент като малко дете. на 15, през 1824 г., създава азбуката от релефни точки, с която незрящите четат и днес",
     "image": "images/braille.jpg"
+   },
+   "el": {
+    "titre": "Η γραφή braille",
+    "texte": "ο louis braille έχασε την όρασή του σε ατύχημα όταν ήταν μικρό παιδί. στα 15, το 1824, δημιούργησε το ανάγλυφο αλφάβητο με κουκκίδες που διαβάζουν ακόμα οι τυφλοί",
+    "image": "images/braille.jpg"
+   },
+   "fi": {
+    "titre": "Pistekirjoitus",
+    "texte": "louis braille menetti näkönsä onnettomuudessa pienenä lapsena. 15-vuotiaana, vuonna 1824, hän loi kohopisteaakkoset, joilla sokeat lukevat yhä",
+    "image": "images/braille.jpg"
+   },
+   "fr": {
+    "titre": "Le braille",
+    "texte": "louis braille perd la vue dans un accident quand il est petit. à 15 ans, en 1824, il crée l'alphabet de points en relief que les aveugles lisent encore aujourd'hui",
+    "image": "images/braille.jpg"
+   },
+   "hr": {
+    "titre": "Brajevo pismo",
+    "texte": "louis braille izgubio je vid u nesreći kao malo dijete. s 15 godina, 1824., stvorio je pismo od ispupčenih točkica kojim slijepi čitaju i danas",
+    "image": "images/braille.jpg"
+   },
+   "lt": {
+    "titre": "Brailio raštas",
+    "texte": "louis braille'is per nelaimingą atsitikimą apako būdamas mažas vaikas. 15-os, 1824 m., jis sukūrė iškiliųjų taškų abėcėlę, kuria akli žmonės skaito iki šiol",
+    "image": "images/braille.jpg"
+   },
+   "lv": {
+    "titre": "Braila raksts",
+    "texte": "luiss brails mazs būdams negadījumā zaudēja redzi. 15 gadu vecumā, 1824. gadā, viņš radīja reljefo punktu alfabētu, ar ko neredzīgie lasa joprojām",
+    "image": "images/braille.jpg"
+   },
+   "sv": {
+    "titre": "Punktskrift",
+    "texte": "louis braille förlorade synen i en olycka som litet barn. som 15-åring, 1824, skapade han punktalfabetet som blinda fortfarande läser i dag",
+    "image": "images/braille.jpg"
    }
   },
   {
@@ -221,6 +305,41 @@
    "bg": {
     "titre": "Наушниците",
     "texte": "честър грийнууд е на 15, когато огъва тел и баба му пришива кожа, защото ушите му мръзнат на кънки. патентова ги през 1877 г.",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "el": {
+    "titre": "Τα ωτοκαλύμματα",
+    "texte": "ο chester greenwood ήταν 15 όταν λύγισε ένα σύρμα και η γιαγιά του έραψε πάνω γούνα, γιατί πάγωναν τα αυτιά του στο πατινάζ. τα πατεντάρισε το 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "fi": {
+    "titre": "Korvaläpät",
+    "texte": "chester greenwood oli 15, kun hän taivutti rautalankaa ja isoäiti ompeli siihen turkista, koska hänen korvansa jäätyivät luistellessa. hän patentoi ne 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "fr": {
+    "titre": "Les cache-oreilles",
+    "texte": "chester greenwood a 15 ans quand il tord du fil de fer et que sa grand-mère y coud de la fourrure, parce que ses oreilles gèlent quand il patine. il les brevète en 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "hr": {
+    "titre": "Štitnici za uši",
+    "texte": "chester greenwood imao je 15 godina kad je savio žicu, a baka je na nju prišila krzno, jer su mu se uši smrzavale na klizanju. patentirao ih je 1877",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "lt": {
+    "titre": "Ausinės nuo šalčio",
+    "texte": "chesteriui greenwoodui buvo 15, kai jis išlenkė vielą, o močiutė prisiuvo kailio, nes čiuožiant jam šalo ausys. jas užpatentavo 1877 m.",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "lv": {
+    "titre": "Ausu sildītāji",
+    "texte": "česteram grīnvudam bija 15, kad viņš salieca stiepli un vecmāmiņa tai piešuva kažokādu, jo slidojot viņam sala ausis. viņš tos patentēja 1877. gadā",
+    "image": "images/cache-oreilles.jpg"
+   },
+   "sv": {
+    "titre": "Öronmuffar",
+    "texte": "chester greenwood var 15 när han böjde en ståltråd och hans mormor sydde på päls, eftersom hans öron frös när han åkte skridskor. han patenterade dem 1877",
     "image": "images/cache-oreilles.jpg"
    }
   },
@@ -286,6 +405,41 @@
     "titre": "Един урок на ден в Sophia",
     "texte": "какво отварям вместо да скролвам: един урок, един куиз, готово. историята е пълна с хора, които са започнали млади",
     "telephone": "accueil"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "αυτό ανοίγω αντί για scroll: ένα μάθημα, ένα κουίζ, τέλος. η ιστορία είναι γεμάτη ανθρώπους που ξεκίνησαν νέοι",
+    "telephone": "accueil"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "tämän avaan selaamisen sijaan: yksi oppitunti, yksi visa, valmis. historia on täynnä ihmisiä, jotka aloittivat nuorina",
+    "telephone": "accueil"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "ce que j'ouvre au lieu de scroller : une leçon, un quiz, fini. l'histoire est pleine de gens qui ont commencé jeunes",
+    "telephone": "accueil"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "što otvorim umjesto skrolanja: jedna lekcija, jedan kviz, gotovo. povijest je puna ljudi koji su počeli mladi",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "ką atsidarau vietoj naršymo: viena pamoka, vienas testas, ir viskas. istorija pilna žmonių, kurie pradėjo jauni",
+    "telephone": "accueil"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "ko atveru ritināšanas vietā: viena nodarbība, viens tests, gatavs. vēsture ir pilna ar cilvēkiem, kas sāka jauni",
+    "telephone": "accueil"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "det jag öppnar i stället för att scrolla: en lektion, ett quiz, klart. historien är full av folk som började unga",
+    "telephone": "accueil"
    }
   },
   {
@@ -348,6 +502,41 @@
    "bg": {
     "titre": "Батутът",
     "texte": "джордж нисен построява първия модерен батут на 16, през 1930 г., от старо желязо и брезент в гаража на родителите си",
+    "image": "images/trampoline.jpg"
+   },
+   "el": {
+    "titre": "Το τραμπολίνο",
+    "texte": "ο george nissen έφτιαξε το πρώτο σύγχρονο τραμπολίνο στα 16, το 1930, από παλιοσίδερα και καραβόπανο στο γκαράζ των γονιών του",
+    "image": "images/trampoline.jpg"
+   },
+   "fi": {
+    "titre": "Trampoliini",
+    "texte": "george nissen rakensi ensimmäisen modernin trampoliinin 16-vuotiaana vuonna 1930 romuraudasta ja kankaasta vanhempiensa autotallissa",
+    "image": "images/trampoline.jpg"
+   },
+   "fr": {
+    "titre": "Le trampoline",
+    "texte": "george nissen construit le premier trampoline moderne à 16 ans, en 1930, avec de la ferraille et de la toile dans le garage de ses parents",
+    "image": "images/trampoline.jpg"
+   },
+   "hr": {
+    "titre": "Trampolin",
+    "texte": "george nissen napravio je prvi moderni trampolin sa 16 godina, 1930., od starog željeza i platna u garaži svojih roditelja",
+    "image": "images/trampoline.jpg"
+   },
+   "lt": {
+    "titre": "Batutas",
+    "texte": "george'as nissenas pirmąjį modernų batutą pastatė būdamas 16-os, 1930 m., iš metalo laužo ir drobės savo tėvų garaže",
+    "image": "images/trampoline.jpg"
+   },
+   "lv": {
+    "titre": "Batuts",
+    "texte": "džordžs nisens uzbūvēja pirmo moderno batutu 16 gadu vecumā, 1930. gadā, no metāllūžņiem un audekla savu vecāku garāžā",
+    "image": "images/trampoline.jpg"
+   },
+   "sv": {
+    "titre": "Studsmattan",
+    "texte": "george nissen byggde den första moderna studsmattan som 16-åring, 1930, av skrot och segelduk i föräldrarnas garage",
     "image": "images/trampoline.jpg"
    }
   },
@@ -412,6 +601,41 @@
     "titre": "Сладоледът на клечка",
     "texte": "разказват, че 11-годишният франк епърсън оставя чаша газирана напитка с бъркалка навън в студена нощ през 1905 г. патентова идеята през 1924 г.",
     "image": "images/glace-baton.jpg"
+   },
+   "el": {
+    "titre": "Το παγωτό ξυλάκι",
+    "texte": "λένε ότι ο 11χρονος frank epperson άφησε έξω μια κρύα νύχτα του 1905 ένα ποτήρι αναψυκτικό με ένα ξυλάκι ανακατέματος. πατεντάρισε την ιδέα το 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "fi": {
+    "titre": "Mehujää",
+    "texte": "tarinan mukaan 11-vuotias frank epperson jätti kylmänä yönä 1905 limsamukin ja sekoitustikun ulos. hän patentoi idean 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "fr": {
+    "titre": "L'esquimau",
+    "texte": "on raconte que frank epperson, 11 ans, oublie dehors une nuit froide de 1905 un verre de soda avec un bâton pour mélanger. il brevète l'idée en 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "hr": {
+    "titre": "Sladoled na štapiću",
+    "texte": "priča kaže da je 11-godišnji frank epperson jedne hladne noći 1905. ostavio vani čašu soka sa štapićem za miješanje. ideju je patentirao 1924",
+    "image": "images/glace-baton.jpg"
+   },
+   "lt": {
+    "titre": "Ledai ant pagaliuko",
+    "texte": "pasakojama, kad 11-metis frankas eppersonas šaltą 1905 m. naktį paliko lauke stiklinę limonado su maišymo pagaliuku. idėją jis užpatentavo 1924 m.",
+    "image": "images/glace-baton.jpg"
+   },
+   "lv": {
+    "titre": "Saldējums uz kociņa",
+    "texte": "stāsta, ka 11 gadus vecais frenks epersons aukstā 1905. gada naktī atstāja ārā glāzi limonādes ar maisāmo kociņu. ideju viņš patentēja 1924. gadā",
+    "image": "images/glace-baton.jpg"
+   },
+   "sv": {
+    "titre": "Isglassen",
+    "texte": "enligt historien lämnade 11-årige frank epperson en mugg läsk med en omrörarpinne ute en kall natt 1905. han patenterade idén 1924",
+    "image": "images/glace-baton.jpg"
    }
   },
   {
@@ -474,6 +698,41 @@
    "bg": {
     "titre": "Моторната шейна",
     "texte": "жозеф-арман бомбардие е на 15 през 1922 г., когато построява шейна, задвижвана от витло и автомобилен двигател. фирмата му по-късно прави моторните шейни известни",
+    "image": "images/motoneige.jpg"
+   },
+   "el": {
+    "titre": "Το snowmobile",
+    "texte": "ο joseph-armand bombardier ήταν 15 το 1922 όταν έφτιαξε ένα έλκηθρο με προπέλα και μηχανή αυτοκινήτου. η εταιρεία του έκανε αργότερα διάσημα τα snowmobile",
+    "image": "images/motoneige.jpg"
+   },
+   "fi": {
+    "titre": "Moottorikelkka",
+    "texte": "joseph-armand bombardier oli 15 vuonna 1922, kun hän rakensi propellin ja automoottorin työntämän kelkan. hänen yrityksensä teki myöhemmin moottorikelkat kuuluisiksi",
+    "image": "images/motoneige.jpg"
+   },
+   "fr": {
+    "titre": "La motoneige",
+    "texte": "joseph-armand bombardier a 15 ans en 1922 quand il construit un traîneau poussé par une hélice et un moteur de voiture. son entreprise rendra plus tard la motoneige célèbre",
+    "image": "images/motoneige.jpg"
+   },
+   "hr": {
+    "titre": "Motorne saonice",
+    "texte": "joseph-armand bombardier imao je 15 godina 1922. kad je napravio saonice koje guraju propeler i motor automobila. njegova je tvrtka kasnije proslavila motorne saonice",
+    "image": "images/motoneige.jpg"
+   },
+   "lt": {
+    "titre": "Sniegaeigis",
+    "texte": "joseph'ui-armandui bombardier 1922 m. buvo 15, kai jis pastatė roges, kurias stūmė propeleris ir automobilio variklis. jo įmonė vėliau išgarsino sniegaeigius",
+    "image": "images/motoneige.jpg"
+   },
+   "lv": {
+    "titre": "Sniega motocikls",
+    "texte": "žozefam-armānam bombardjē 1922. gadā bija 15, kad viņš uzbūvēja ragavas, ko stūma propelleris un auto motors. viņa uzņēmums vēlāk padarīja sniega motociklus slavenus",
+    "image": "images/motoneige.jpg"
+   },
+   "sv": {
+    "titre": "Snöskotern",
+    "texte": "joseph-armand bombardier var 15 år 1922 när han byggde en släde som drevs av en propeller och en bilmotor. hans företag gjorde senare snöskotern berömd",
     "image": "images/motoneige.jpg"
    }
   }

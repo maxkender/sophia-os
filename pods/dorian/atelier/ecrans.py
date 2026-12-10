@@ -89,6 +89,18 @@ T={
 'lt':dict(foryou='Tau',following='Sekami',science='Mokslas',titre='Kodėl sapnuojame?',sous='Sapnuodamas praleidi apie šešerius gyvenimo metus. Ir beveik viską pamiršti.',team='Sophia komanda',
    cat='MOKSLAS · 6 KLAUSIMAS IŠ 8',q=['Kuris elementas, kaupdamasis','masyvios žvaigždės branduolyje,','praneša apie jos griūtį?'],opts=['Anglis','Vandenilis','Helis','Geležis'],
    fini='Kursas baigtas!',sci='Mokslas',xp='· 62 iki LVL 5',earned='+10 XP uždirbta',like='Patinka',follow='Sekti Muhamm...'),
+'el':dict(foryou='Για σένα',following='Ακολουθείς',science='Επιστήμη',titre='Γιατί ονειρευόμαστε;',sous='Περνάς περίπου έξι χρόνια της ζωής σου ονειρευόμενος. Και τα ξεχνάς σχεδόν όλα.',team='Η ομάδα της Sophia',
+   cat='ΕΠΙΣΤΗΜΗ · ΕΡΩΤΗΣΗ 6 ΑΠΟ 8',q=['Ποιο στοιχείο, καθώς συσσωρεύεται','στον πυρήνα ενός τεράστιου άστρου,','προαναγγέλλει την κατάρρευσή του;'],opts=['Άνθρακας','Υδρογόνο','Ήλιο','Σίδηρος'],
+   fini='Το μάθημα ολοκληρώθηκε!',sci='Επιστήμη',xp='· 62 ως το LVL 5',earned='+10 XP κέρδισες',like='Μου αρέσει',follow='Ακολούθα Muhamm...'),
+'hr':dict(foryou='Za tebe',following='Pratiš',science='Znanost',titre='Zašto sanjamo?',sous='Oko šest godina života provedeš sanjajući. I skoro sve zaboraviš.',team='Sophia tim',
+   cat='ZNANOST · PITANJE 6 OD 8',q=['Koji element, nakupljen u','jezgri masivne zvijezde,','najavljuje njezin kolaps?'],opts=['Ugljik','Vodik','Helij','Željezo'],
+   fini='Tečaj završen!',sci='Znanost',xp='· 62 do LVL 5',earned='+10 XP osvojeno',like='Sviđa mi se',follow='Prati Muhamm...'),
+'fr':dict(foryou='Pour toi',following='Abonnements',science='Sciences',titre='Pourquoi rêve-t-on ?',sous='Tu passes environ six ans de ta vie à rêver. Et tu oublies presque tout.',team="L'équipe Sophia",
+   cat='SCIENCES · QUESTION 6 SUR 8',q=["Quel élément, en s'accumulant",'au cœur d\'une étoile massive,','annonce son effondrement ?'],opts=['Carbone','Hydrogène','Hélium','Fer'],
+   fini='Cours terminé !',sci='Sciences',xp='· 62 avant LVL 5',earned='+10 XP gagnés',like="J'aime ce cours",follow='Suivre Muhamm...'),
+'fi':dict(foryou='Sinulle',following='Seuratut',science='Tiede',titre='Miksi näemme unia?',sous='Näet unia noin kuusi vuotta elämästäsi. Ja unohdat lähes kaiken.',team='Sophia-tiimi',
+   cat='TIEDE · KYSYMYS 6/8',q=['Mikä alkuaine, kertyessään','massiivisen tähden ytimeen,','ennustaa sen romahdusta?'],opts=['Hiili','Vety','Helium','Rauta'],
+   fini='Kurssi suoritettu!',sci='Tiede',xp='· 62 tasoon LVL 5',earned='+10 XP ansaittu',like='Tykkää',follow='Seuraa Muhamm...'),
 }
 EN=T['en']
 def accueil(l):

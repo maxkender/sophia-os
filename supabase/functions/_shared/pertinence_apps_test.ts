@@ -23,6 +23,8 @@ import {
   BAIL_BACKFILL_MS,
   CLE_BACKFILL_PERTINENCE,
   clePromptPertinenceApp,
+  blocFinAppPertinence,
+  consigneAvecFinApp,
   consignePertinence,
   eligibiliteDepuisNote,
   estOriginalDePod,
@@ -1089,4 +1091,29 @@ Deno.test("consignePertinence : l'angle actif du label suit le prompt, pour tout
   assert(calyra.instructions!.startsWith("Prompt Calyra\n\n"));
   assert(calyra.instructions!.includes("amener Calyra naturellement"));
   assertEquals(lus, [`c1/${ID_SOPHIA}`, "c2/app-calyra"]);
+});
+
+
+Deno.test("blocFinAppPertinence : seulement pour une fin remplacée ou ajoutée", () => {
+  for (const choix of [null, undefined, "rien", "ecarter", ""]) {
+    assertStrictEquals(blocFinAppPertinence(choix, "Calyra"), "");
+  }
+  const remplacer = blocFinAppPertinence("remplacer", "Calyra");
+  assert(remplacer.startsWith("\n\n"));
+  assert(remplacer.includes("retirée et remplacée par une slide Calyra"));
+  assert(remplacer.includes("ne compte PAS contre lui"));
+  const ajouter = blocFinAppPertinence("ajouter", "Calyra");
+  assert(ajouter.includes("une slide Calyra est ajoutée à la fin"));
+  assert(ajouter.includes("amène Calyra naturellement"));
+});
+
+Deno.test("consigneAvecFinApp : le prompt d'avant intact sans fin cochée, le bloc à la suite sinon", () => {
+  assertStrictEquals(consigneAvecFinApp("Prompt Calyra", null, "Calyra"), "Prompt Calyra");
+  assertStrictEquals(consigneAvecFinApp(undefined, "rien", "Sophia"), undefined);
+  const calyra = consigneAvecFinApp("Prompt Calyra", "remplacer", "Calyra")!;
+  assert(calyra.startsWith("Prompt Calyra\n\nCe post sera republié avec une fin refaite"));
+  // Sophia sans prompt stocké : le défaut de scoreRelevance, puis le bloc.
+  const sophia = consigneAvecFinApp(undefined, "ajouter", "Sophia")!;
+  assert(sophia.startsWith("Sophia est une application de culture"));
+  assert(sophia.endsWith("amène Sophia naturellement."));
 });

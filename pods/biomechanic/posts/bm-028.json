@@ -29,7 +29,20 @@
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
  "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de son « Hobbies Tierlist For Optimal Health (Science based) » (83,7 k vues, 12/10, 13 slides), jamais refait en remake (seulement en full test : bmc-008). Pas de type_bleo : le lien du post en source. 13 slides comme lui ; loisirs, textes et photos à nous, tous différents de bmc-008. Couverture tête, croquis loisirs, jauge CORTISOL. Élément Calyra (slide 11, second A tier) « Cooking At Home » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : doomscrolling et anxiété (Shabahang et al. 2022 ; Satici et al. 2023) ; jeux d’entraînement cérébral, transfert faible (Simons et al., Psychological Science in the Public Interest 2016) ; tricot, enquête sur 3 545 tricoteurs (Riley et al., British Journal of Occupational Therapy 2013) ; jeux de société et déclin cognitif, cohorte Lothian de 1936 suivie de 11 à 70 ans (Altschul et Deary, Journals of Gerontology 2020) ; golfeurs suédois, mortalité −40 %, environ 5 ans d’espérance de vie (Farahmand et al., Scandinavian Journal of Medicine & Science in Sports 2009) ; chant en chorale, humeur et hormones de stress (Fancourt et al., ecancermedicalscience 2016) ; oiseaux et bien-être mental jusqu’à 8 h, 1 292 personnes (Hammoud et al., Scientific Reports 2022) ; lecture de livres, survie +23 mois sur 12 ans, 3 635 adultes (Bavishi et al., Social Science & Medicine 2016) ; jardin communautaire, fibres, activité et stress (Litt et al., Lancet Planetary Health 2023) ; cuisine à la maison, moins de calories et de sucre (Wolfson et Bleich, Public Health Nutrition 2015) ; sports en groupe en tête de l’espérance de vie (Schnohr et al., Mayo Clinic Proceedings 2018). Rien de médical, aucun chiffre promis.",
- "banque": {},
+ "banque": {
+  "images/banque/hb2-scroll.jpg": "c555349c-d71a-44a5-bcd8-9ee7a28ba4b4",
+  "images/banque/hb2-jeux.jpg": "44fd86c5-081b-4034-8bcd-1adad924d18d",
+  "images/banque/hb2-peche.jpg": "0b34258f-755b-46d9-8f1b-ed75a2dde600",
+  "images/banque/hb2-tricot.jpg": "63ea7c6d-80fc-4d0e-b2f8-03d4402f9630",
+  "images/banque/hb2-plateau.jpg": "e735b4b5-3b6e-4245-8e8b-c57e2ec30e29",
+  "images/banque/hb2-golf.jpg": "fdc24966-ddb3-4e24-9f40-d03dcc33bf5c",
+  "images/banque/hb2-chorale.jpg": "2136c0b6-4c44-4604-b7ce-8f6d67dc6b38",
+  "images/banque/hb2-oiseaux.jpg": "65482ccb-458f-48ae-ac8c-701aef1e1db9",
+  "images/banque/hb2-lecture.jpg": "170e6c9d-e4c4-4d5d-a45f-2e31baa33e11",
+  "images/banque/hb2-cuisine.jpg": "47d174b7-2bf3-4f94-af43-627c28e68e1b",
+  "images/banque/hb2-jardin.jpg": "f6ffce97-0538-49eb-b569-036bbcefa282",
+  "images/banque/hb2-club.jpg": "a79086cf-381f-43c7-a56e-85f7b1f0c61f"
+ },
  "slides": [
   {
    "type": "couverture",
@@ -341,7 +354,7 @@
    "type": "tier",
    "photo": "images/banque/hb2-plateau.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.55
    },
    "en": {
     "tier": "C",
@@ -404,7 +417,7 @@
    "type": "tier",
    "photo": "images/banque/hb2-golf.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.6
    },
    "en": {
     "tier": "B",
@@ -471,58 +484,58 @@
    },
    "en": {
     "tier": "B",
-    "nom": "Choir Singing",
+    "nom": "Singing",
     "paragraphes": [
      "Singing in a group lifted mood and lowered stress hormones in a study of choir singers.",
-     "Breathing, rhythm and people: a strong combo for your mind."
+     "Breathing, rhythm and, in a choir, people: a strong combo for your mind."
     ]
    },
    "it": {
     "tier": "B",
-    "nom": "Cantare in un Coro",
+    "nom": "Cantare",
     "paragraphes": [
      "Cantare in gruppo ha migliorato l'umore e abbassato gli ormoni dello stress in uno studio sui coristi.",
-     "Respiro, ritmo e persone: una combinazione forte per la mente."
+     "Respiro, ritmo e, in un coro, persone: una combinazione forte per la mente."
     ]
    },
    "hu": {
     "tier": "B",
-    "nom": "Kórusban Éneklés",
+    "nom": "Éneklés",
     "paragraphes": [
      "A csoportos éneklés javította a hangulatot és csökkentette a stresszhormonokat egy kórustagokkal végzett kutatásban.",
-     "Légzés, ritmus és emberek: erős kombináció az elmének."
+     "Légzés, ritmus és kórusban emberek: erős kombináció az elmének."
     ]
    },
    "sr": {
     "tier": "B",
-    "nom": "Pevanje u Horu",
+    "nom": "Pevanje",
     "paragraphes": [
      "Grupno pevanje je popravilo raspoloženje i smanjilo hormone stresa u studiji na članovima hora.",
-     "Disanje, ritam i ljudi: jaka kombinacija za um."
+     "Disanje, ritam i, u horu, ljudi: jaka kombinacija za um."
     ]
    },
    "ro": {
     "tier": "B",
-    "nom": "Cântat în Cor",
+    "nom": "Cântatul",
     "paragraphes": [
      "Cântatul în grup a ridicat starea de spirit și a scăzut hormonii de stres într-un studiu pe coriști.",
-     "Respirație, ritm și oameni: o combinație puternică pentru minte."
+     "Respirație, ritm și, într-un cor, oameni: o combinație puternică pentru minte."
     ]
    },
    "de": {
     "tier": "B",
-    "nom": "Singen im Chor",
+    "nom": "Singen",
     "paragraphes": [
      "Singen in der Gruppe hob die Stimmung und senkte Stresshormone in einer Studie mit Chorsängern.",
-     "Atmung, Rhythmus und Menschen: eine starke Kombi für den Kopf."
+     "Atmung, Rhythmus und im Chor auch Menschen: eine starke Kombi für den Kopf."
     ]
    },
    "tr": {
     "tier": "B",
-    "nom": "Koroda Şarkı Söylemek",
+    "nom": "Şarkı Söylemek",
     "paragraphes": [
      "Koro üyeleriyle yapılan bir çalışmada grupça şarkı söylemek ruh halini yükseltti ve stres hormonlarını düşürdü.",
-     "Nefes, ritim ve insanlar: zihin için güçlü bir kombinasyon."
+     "Nefes, ritim ve koroda insanlar: zihin için güçlü bir kombinasyon."
     ]
    }
   },
@@ -656,7 +669,7 @@
    "type": "calyra",
    "photo": "images/banque/hb2-cuisine.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.6
    },
    "format": "carre",
    "en": {
@@ -783,7 +796,7 @@
    "type": "tier",
    "photo": "images/banque/hb2-club.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.65
    },
    "en": {
     "tier": "S",

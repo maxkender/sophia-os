@@ -4545,7 +4545,7 @@ export const fr = {
       extraireDanger:
         "« Extraire » reprend tout le profil, y compris les slideshows déjà en stock : leurs vues, leur pertinence et leurs decks repartent de zéro. Pour ajouter les nouveaux posts, utilise « Mettre à jour ».",
       regle:
-        "Source ajoutée dans un label qui a déjà des comptes : {{essai}} posts d'essai, jugés un lundi dès que {{mesures}} sont mesurés chez nous. Dans un label neuf : ses {{tranche}} posts les plus vus. Ensuite, {{tranche}} de plus par lundi, tant que la source marche chez nous.",
+        "Source ajoutée dans un label qui a déjà des comptes : {{essai}} posts d'essai. Dès que {{mesures}} sont mesurés chez nous et qu'ils marchent, l'essai est levé le matin même ; sinon, il est jugé le lundi. Dans un label neuf : ses {{tranche}} posts les plus vus. Ensuite, {{tranche}} de plus par lundi, tant que la source marche chez nous ; si sa dernière tranche a gardé moins d'un slideshow sur dix, seulement ses nouveaux posts.",
       onglets: { libelle: "Partie de la page", sources: "Sources", file: "File et imports", propositions: "Propositions" },
       etat: {
         inactive: "Inactive",
@@ -4652,7 +4652,7 @@ export const fr = {
       file: {
         titre: "File d'import des sources",
         description:
-          "Une source neuve part tout de suite, dès qu'elle est ajoutée : relevé de son profil, puis ses slideshows dans la file. Les mises à jour de la semaine, elles, s'étalent dans les jours : chaque matin à 6 h 37, jusqu'à {{lot}} sources, une à la fois. Une source neuve n'importe d'abord que ses {{essai}} meilleurs posts ; si elle tient sur nos comptes, la suite arrive par tranches de {{tranche}}, un lundi après l'autre.",
+          "Une source neuve part tout de suite, dès qu'elle est ajoutée : relevé de son profil, puis ses slideshows dans la file. Les mises à jour de la semaine, elles, s'étalent dans les jours : chaque matin à 6 h 37, jusqu'à {{lot}} sources, une à la fois. Une source neuve n'importe d'abord que ses {{essai}} meilleurs posts ; si elle tient sur nos comptes (vu chaque matin), la suite part le jour même, puis par tranches de {{tranche}}, un lundi après l'autre. Une source dont la dernière tranche a gardé moins d'un slideshow sur dix ne prend plus que ses nouveaux posts, après les autres.",
         enCours: "En cours",
         enCoursSource_one: "@{{handle}}, {{count}} slideshow encore dans la file.",
         enCoursSource_other: "@{{handle}}, {{count}} slideshows encore dans la file.",

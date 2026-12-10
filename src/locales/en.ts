@@ -4535,7 +4535,7 @@ export const en = {
       extraireDanger:
         "“Extract” re-reads the whole profile, including slideshows already in stock: their views, relevance and decks start again from zero. To add new posts, use “Update”.",
       regle:
-        "Source added to a label that already has accounts: {{essai}} trial posts, judged on a Monday once {{mesures}} are measured on our accounts. In a new label: its {{tranche}} most viewed posts. Then {{tranche}} more each Monday, as long as the source performs on our accounts.",
+        "Source added to a label that already has accounts: {{essai}} trial posts. As soon as {{mesures}} are measured on our accounts and they perform, the trial is lifted that same morning; otherwise it is judged on Monday. In a new label: its {{tranche}} most viewed posts. Then {{tranche}} more each Monday, as long as the source performs on our accounts; if its last batch kept fewer than one slideshow in ten, only its new posts.",
       onglets: { libelle: "Part of the page", sources: "Sources", file: "Queue and imports", propositions: "Suggestions" },
       etat: {
         inactive: "Inactive",
@@ -4642,7 +4642,7 @@ export const en = {
       file: {
         titre: "Sources import queue",
         description:
-          "A new source starts right away, as soon as it is added: its profile is read, then its slideshows go into the queue. Weekly updates are spread over days: every morning at 6:37, up to {{lot}} sources, one at a time. A new source first imports only its {{essai}} best posts; if it holds on our accounts, the rest comes in batches of {{tranche}}, one Monday after another.",
+          "A new source starts right away, as soon as it is added: its profile is read, then its slideshows go into the queue. Weekly updates are spread over days: every morning at 6:37, up to {{lot}} sources, one at a time. A new source first imports only its {{essai}} best posts; if it holds on our accounts (checked every morning), the rest starts that same day, then comes in batches of {{tranche}}, one Monday after another. A source whose last batch kept fewer than one slideshow in ten only takes its new posts, after the others.",
         enCours: "Running",
         enCoursSource_one: "@{{handle}}, {{count}} slideshow still in the queue.",
         enCoursSource_other: "@{{handle}}, {{count}} slideshows still in the queue.",

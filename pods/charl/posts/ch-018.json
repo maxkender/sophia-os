@@ -18,7 +18,9 @@
     "es-419": "cómo ser más interesante (según la neurociencia)",
     "en": "how to be more interesting (according to neuroscience)",
     "cs": "jak být víc zajímavý (podle neurovědy)",
-    "pl": "jak być ciekawszym (według neuronauki)"
+    "pl": "jak być ciekawszym (według neuronauki)",
+    "sr": "kako da budeš zanimljiviji (prema neuronauci)",
+    "el": "πώς να γίνεις πιο ενδιαφέρων (σύμφωνα με τη νευροεπιστήμη)"
   },
   "legendes": {
     "es": "#conversacion #carisma #confianza #habitos #exito",
@@ -31,7 +33,9 @@
     "es-419": "#conversacion #carisma #confianza #habitos #exito",
     "en": "#conversation #charisma #confidence #habits #success",
     "cs": "#konverzace #charisma #sebevedomi #navyky #uspech",
-    "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces"
+    "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces",
+    "sr": "#razgovor #karizma #samopouzdanje #navike #uspeh",
+    "el": "#συζήτηση #χάρισμα #αυτοπεποίθηση #συνήθειες #επιτυχία"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -115,6 +119,16 @@
         "haut": "jak być",
         "mot": "CIEKAWSZYM",
         "note": "(według neuronauki)"
+      },
+      "sr": {
+        "haut": "kako da budeš",
+        "mot": "ZANIMLJIVIJI",
+        "note": "(prema neuronauci)"
+      },
+      "el": {
+        "haut": "πώς να γίνεις πιο",
+        "mot": "ΕΝΔΙΑΦΈΡΩΝ",
+        "note": "(σύμφωνα με τη νευροεπιστήμη)"
       }
     },
     {
@@ -215,6 +229,22 @@
           "na harvardzie przeanalizowano tysiące rozmów i speed datingów: kto zadawał **więcej pytań**, zwłaszcza **dopytujących**, był bardziej lubiany.",
           "być ciekawym to **interesować się**."
         ]
+      },
+      "sr": {
+        "titre": "nije u priči.",
+        "paragraphes": [
+          "misliš da, da bi se dopao, moraš da **pričaš sjajne stvari**.",
+          "na harvardu su analizirali hiljade razgovora i brzih sastanaka: ko je postavljao **više pitanja**, naročito **potpitanja**, više se dopadao.",
+          "biti zanimljiv znači **zanimati se**."
+        ]
+      },
+      "el": {
+        "titre": "όχι αυτά που λες.",
+        "paragraphes": [
+          "νομίζεις ότι για να σε συμπαθούν πρέπει να **έχεις εντυπωσιακά πράγματα να πεις**.",
+          "στο χάρβαρντ ανέλυσαν χιλιάδες συζητήσεις και speed dating: όποιος έκανε **περισσότερες ερωτήσεις**, ειδικά **συνέχειας**, συμπαθιόταν περισσότερο.",
+          "το να είσαι ενδιαφέρων σημαίνει **να ενδιαφέρεσαι**."
+        ]
       }
     },
     {
@@ -314,6 +344,22 @@
           "niektórzy nawet **rezygnowali z odrobiny pieniędzy**, by móc mówić o sobie.",
           "pozwól mówić drugiej osobie: **dajesz jej nagrodę**."
         ]
+      },
+      "sr": {
+        "titre": "svi to vole",
+        "paragraphes": [
+          "u drugoj harvardskoj studiji, pričanje o sebi aktiviralo je **sistem nagrade**, kao hrana ili novac.",
+          "neki su se čak **odricali malo novca** da bi mogli da pričaju o sebi.",
+          "pusti drugoga da priča: **daješ mu nagradu**."
+        ]
+      },
+      "el": {
+        "titre": "όλοι το λατρεύουν",
+        "paragraphes": [
+          "σε άλλη μελέτη του χάρβαρντ, το να μιλάς για τον εαυτό σου ενεργοποιούσε **το κύκλωμα ανταμοιβής**, όπως το φαγητό ή τα χρήματα.",
+          "κάποιοι μάλιστα **παραιτούνταν από λίγα χρήματα** για να μιλήσουν για τον εαυτό τους.",
+          "άφησε τον άλλον να μιλήσει: **του κάνεις δώρο**."
+        ]
       }
     },
     {
@@ -409,6 +455,22 @@
           "a gdy przychodzi twoja kolej, pomaga **wiedzieć dużo o różnych rzeczach**.",
           "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: historia, filozofia, nauka albo ekonomia.",
           "dzięki temu zawsze mam **nową historię** na kolejną rozmowę."
+        ]
+      },
+      "sr": {
+        "titre": "imaj šta da kažeš",
+        "paragraphes": [
+          "a kad dođeš na red, pomaže **znati o mnogo čemu**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: istorija, filozofija, nauka ili ekonomija.",
+          "tako uvek imam **novu priču** za sledeći razgovor."
+        ]
+      },
+      "el": {
+        "titre": "έχε κάτι να πεις",
+        "paragraphes": [
+          "κι όταν έρθει η σειρά σου, βοηθά **το να ξέρεις πολλά πράγματα**.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
+          "έτσι έχω πάντα **μια νέα ιστορία** για την επόμενη συζήτηση."
         ]
       }
     },
@@ -509,6 +571,22 @@
           "w 1997 roku w nowym jorku pary nieznajomych zadawały sobie na zmianę **36 coraz bardziej osobistych pytań** przez 45 minut.",
           "poczuli się **dużo bliżej** niż ci, którzy rozmawiali tylko o rzeczach powierzchownych.",
           "zamień „co słychać?” na **„co było najlepsze w twoim tygodniu?”**."
+        ]
+      },
+      "sr": {
+        "titre": "pitaj dublje.",
+        "paragraphes": [
+          "1997. u njujorku su parovi nepoznatih ljudi naizmenično postavljali **36 sve ličnijih pitanja** tokom 45 minuta.",
+          "završili su osećajući se **mnogo bliže** od onih koji su pričali samo o površnim stvarima.",
+          "zameni „kako si?“ sa **„šta je bilo najbolje u tvojoj nedelji?“**."
+        ]
+      },
+      "el": {
+        "titre": "ρώτα πιο βαθιά.",
+        "paragraphes": [
+          "το 1997, στη νέα υόρκη, ζευγάρια αγνώστων έκαναν εναλλάξ **36 ολοένα πιο προσωπικές ερωτήσεις** για 45 λεπτά.",
+          "ένιωσαν **πολύ πιο κοντά** από όσους μίλησαν μόνο για επιφανειακά πράγματα.",
+          "άλλαξε το «τι κάνεις;» σε **«ποιο ήταν το καλύτερο της εβδομάδας σου;»**."
         ]
       }
     },
@@ -616,6 +694,24 @@
           "zadaj jeszcze jedno pytanie i **pozwól im opowiadać**.",
           "którą spróbujesz najpierw? napisz numer w komentarzu.",
           "zapisz to na **następną rozmowę**."
+        ]
+      },
+      "sr": {
+        "titre": "pitaj i slušaj.",
+        "paragraphes": [
+          "ljudi ne pamte reči: **pamte kako su bili saslušani**.",
+          "postavi još jedno pitanje i **pusti ih da pričaju**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj za **svoj sledeći razgovor**."
+        ]
+      },
+      "el": {
+        "titre": "ρώτα και άκου.",
+        "paragraphes": [
+          "οι άνθρωποι δεν θυμούνται τι είπες: **θυμούνται πώς τους άκουσες**.",
+          "κάνε μία ερώτηση ακόμα και **άσε τους να σου πουν**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το για **την επόμενη συζήτησή σου**."
         ]
       }
     }

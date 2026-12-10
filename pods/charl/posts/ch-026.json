@@ -17,7 +17,9 @@
     "es-419": "cómo dejar de ser mediocre (contigo mismo)",
     "en": "how to stop being mediocre (with yourself)",
     "cs": "jak přestat být průměrný (sám k sobě)",
-    "pl": "jak przestać być mierny (wobec siebie)"
+    "pl": "jak przestać być mierny (wobec siebie)",
+    "sr": "kako da prestaneš da budeš prosečan (prema sebi)",
+    "el": "πώς να σταματήσεις να είσαι μέτριος (με τον εαυτό σου)"
   },
   "legendes": {
     "es": "#disciplina #habitos #mentalidad #constancia #exito",
@@ -30,7 +32,9 @@
     "es-419": "#disciplina #habitos #mentalidad #constancia #exito",
     "en": "#discipline #habits #mindset #consistency #success",
     "cs": "#disciplina #navyky #mysleni #vytrvalost #uspech",
-    "pl": "#dyscyplina #nawyki #mindset #konsekwencja #sukces"
+    "pl": "#dyscyplina #nawyki #mindset #konsekwencja #sukces",
+    "sr": "#disciplina #navike #mentalitet #istrajnost #uspeh",
+    "el": "#πειθαρχία #συνήθειες #νοοτροπία #επιμονή #επιτυχία"
   },
   "musique": {
     "titre": "zzz",
@@ -114,6 +118,16 @@
         "haut": "jak przestać być",
         "mot": "MIERNY",
         "note": "(wobec siebie)"
+      },
+      "sr": {
+        "haut": "kako da prestaneš da budeš",
+        "mot": "PROSEČAN",
+        "note": "(prema sebi)"
+      },
+      "el": {
+        "haut": "πώς να σταματήσεις να είσαι",
+        "mot": "ΜΈΤΡΙΟΣ",
+        "note": "(με τον εαυτό σου)"
       }
     },
     {
@@ -214,6 +228,22 @@
           "ci od „bycia wyborcą” **głosowali częściej**.",
           "nie mów „idę poćwiczyć”: powiedz **„jestem kimś, kto ćwiczy”**."
         ]
+      },
+      "sr": {
+        "titre": "reci ko si.",
+        "paragraphes": [
+          "na stanfordu su pre izbora jedne pitali „hoćeš li da **glasaš**?“, a druge „hoćeš li da **budeš birač**?“.",
+          "oni sa „budeš birač“ **češće su glasali**.",
+          "ne govori „idem da treniram“: reci **„ja sam neko ko trenira“**."
+        ]
+      },
+      "el": {
+        "titre": "πες ποιος είσαι.",
+        "paragraphes": [
+          "στο στάνφορντ, πριν από εκλογές, σε κάποιους είπαν «θα **ψηφίσεις**;» και σε άλλους «θα **είσαι ψηφοφόρος**;».",
+          "όσοι άκουσαν «θα είσαι ψηφοφόρος» **ψήφισαν περισσότερο**.",
+          "μην πεις «θα γυμναστώ»: πες **«είμαι κάποιος που γυμνάζεται»**."
+        ]
       }
     },
     {
@@ -313,6 +343,22 @@
           "działało to lepiej, gdy **zapisywali** albo **mówili o tym innym**.",
           "krzyżyk na kartce każdego dnia: **tak znów zaczynasz sobie ufać**."
         ]
+      },
+      "sr": {
+        "titre": "beleži napredak",
+        "paragraphes": [
+          "analiza **138 studija** pokazala je da oni koji **prate svoj napredak** češće postižu ciljeve.",
+          "a bolje je išlo kad bi to **zapisali** ili **rekli drugima**.",
+          "krstić na papiru svaki dan: **tako ponovo počinješ da veruješ sebi**."
+        ]
+      },
+      "el": {
+        "titre": "σημείωσέ το",
+        "paragraphes": [
+          "μια ανάλυση **138 μελετών** έδειξε ότι όσοι **παρακολουθούν την πρόοδό τους** πετυχαίνουν περισσότερο τους στόχους τους.",
+          "και δούλευε καλύτερα όταν το **έγραφαν** ή το **έλεγαν σε άλλους**.",
+          "ένας σταυρός στο χαρτί κάθε μέρα: **έτσι ξαναρχίζεις να εμπιστεύεσαι τον εαυτό σου**."
+        ]
       }
     },
     {
@@ -408,6 +454,22 @@
           "zaufanie do siebie wraca dzięki **małym obietnicom, które dotrzymujesz**.",
           "wieczorem zamiast otwierać tiktoka robię **lekcję dnia w aplikacji Sophia**: historia, filozofia, nauka, ekonomia.",
           "**10 minut i quiz**: niewiele, ale **dotrzymuję tego codziennie**."
+        ]
+      },
+      "sr": {
+        "titre": "malo obećanje",
+        "paragraphes": [
+          "poverenje u sebe vraća se sa **malim obećanjima koja ispuniš**.",
+          "uveče umesto da otvorim tiktok radim **lekciju dana u aplikaciji Sophia**: istorija, filozofija, nauka, ekonomija.",
+          "**10 minuta i kviz**: malo, ali **ispunjavam to svaki dan**."
+        ]
+      },
+      "el": {
+        "titre": "μια μικρή υπόσχεση",
+        "paragraphes": [
+          "η εμπιστοσύνη στον εαυτό σου γυρίζει με **μικρές υποσχέσεις που τηρείς**.",
+          "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, οικονομία.",
+          "**10 λεπτά και ένα κουίζ**: μικρό, αλλά **το τηρώ κάθε μέρα**."
         ]
       }
     },
@@ -508,6 +570,22 @@
           "w filadelfii ochotnicy mogli słuchać **swoich ulubionych audiobooków tylko na siłowni**.",
           "chodzili **ćwiczyć częściej** niż ci, którzy mogli ich słuchać gdziekolwiek.",
           "połącz to, co musisz zrobić, z **czymś, co lubisz**."
+        ]
+      },
+      "sr": {
+        "titre": "spoji sa lepim.",
+        "paragraphes": [
+          "u filadelfiji su volonteri mogli da slušaju **svoje omiljene audio-knjige samo u teretani**.",
+          "išli su **češće da treniraju** od onih koji su ih mogli slušati bilo gde.",
+          "veži ono što moraš za **nešto što voliš**."
+        ]
+      },
+      "el": {
+        "titre": "δέσ' το με κάτι καλό.",
+        "paragraphes": [
+          "στη φιλαδέλφεια, εθελοντές μπορούσαν να ακούνε **τα αγαπημένα τους ηχητικά βιβλία μόνο στο γυμναστήριο**.",
+          "πήγαιναν **να γυμναστούν πιο συχνά** από όσους μπορούσαν να τα ακούνε οπουδήποτε.",
+          "δέσε αυτό που πρέπει να κάνεις με **κάτι που σου αρέσει**."
         ]
       }
     },
@@ -615,6 +693,24 @@
           "powiedz, kim jesteś, **zapisz to** i połącz z czymś miłym.",
           "którą spróbujesz najpierw? napisz numer w komentarzu.",
           "zapisz to i **dotrzymaj dziś jednej obietnicy**."
+        ]
+      },
+      "sr": {
+        "titre": "nisi prosečan.",
+        "paragraphes": [
+          "ti si neko ko **još ne drži reč sebi**.",
+          "reci ko si, **zapiši to** i spoji sa nečim lepim.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i **ispuni sebi jedno obećanje danas**."
+        ]
+      },
+      "el": {
+        "titre": "δεν είσαι μέτριος.",
+        "paragraphes": [
+          "είσαι κάποιος που **δεν τηρεί ακόμα τον λόγο του στον εαυτό του**.",
+          "πες ποιος είσαι, **σημείωσέ το** και δέσ' το με κάτι καλό.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και **τήρησε μία υπόσχεση σήμερα**."
         ]
       }
     }

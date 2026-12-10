@@ -73,6 +73,16 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **`remakes_a_faire` sans liste** : le 09/12, le guichet a refusé le full test (« 202 posts prouvés à refaire ») alors que `npm run boite` n'en montrait aucun (`remakes: null` dans la réponse). Sans lien, pas de `remake_de` possible. J'ai repris le post en déclinaison d'une ligne de la boîte (§4.6) et je l'ai signalé.
 - **Versions CTA** : pt-061 `cta B`, pt-062 `cta C`, pt-063 `cta A`, toutes sur l'angle de placement du label (« the Sophia app »).
 
+**Le gabarit « liste » (10/12) : les remakes de @growing.diaries.** Le deuxième compte modèle (ajouté par Adrien et Max) publie des listes de 50 : une couverture à une photo, cinq blocs de dix points à cocher (« days 1–5: your phone », « learn something new ») ou de dix objectifs avec une petite ligne grise (« your mind »), deux photos par bloc, une slide d'appli, une fin. L'atelier sait les faire depuis le 10/12 (pt-064, pt-065, pt-066) :
+- `"type": "couverture", "mise": "liste"` : une photo ; le texte `{ "titre": "…\n(…)", "sous": "(…)" }`.
+- `"type": "liste"` : deux photos ; le texte `{ "titre": "your mind", "plage": "1–10", "points": [{ "t": "1. read …", "s": "ligne grise (facultative)" }] }` ; `"cases": true` dessine les cases rondes. Les points sont numérotés de 1 à 50 sur tout le post (`npm run livrer` le vérifie).
+- `"type": "sophia", "mise": "liste"` : sa slide d'appli devient la slide Sophia, **au milieu** (après le 2e ou le 3e bloc), avec un titre centré (« day 11 looks like this », « how i keep number 4 »), le LOGO, une photo et deux phrases selon l'angle du label.
+- Limites : point à cocher sur deux lignes au plus ; avec une ligne grise, le titre en une ligne (30 px) et la ligne grise aussi. Écris court en de, hu, fr, pt-BR, sl.
+- Ses slides : `npm run veille -- --comptes growing.diaries --posts 40 --jours 60 --top 12` (environ 0,1 $), puis les planches `sortie/veille/<date>/`. Notre veille n'a pas d'option `--urls`.
+- Le générateur de la session (une spec compacte vers `posts/<id>.json`) n'est pas dans le dépôt : écris le JSON à la main, ou recrée un petit script.
+- **Filtre des concurrentes** : « khan » bloque aussi le suédois « bokhandeln ». Vérifie les sous-chaînes avant de livrer.
+- Dans la liste de la boîte, ne refais que des diaporamas (jamais ses vidéos). Garde son accroche et sa structure, mais pas un seul de ses points : écris les tiens.
+
 ## Écrire un original (`posts/<id>.json`)
 
 `posts/pt-001.json` (« habits that make you impossible to bore ») est l'exemple complet. Les ids : `pt-001`, `pt-002`…

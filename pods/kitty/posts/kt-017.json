@@ -1,0 +1,611 @@
+{
+ "id": "kt-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+  "vues": 10800,
+  "publie_le": "2026-11-25",
+  "accroche": "4 lazy things you quietly do that make your face ugly: (backed by actual research & studies)",
+  "musique": {
+   "titre": "fred again lights burn dimmer",
+   "url": "https://www.tiktok.com/music/fred-again-lights-burn-dimmer-7594953962046901014"
+  }
+ },
+ "titre": {
+  "en": "4 lazy things you quietly do that make your face ugly",
+  "hu": "4 lusta dolog, amivel csendben csúnyítod az arcod",
+  "sr": "4 lenje stvari kojima tiho kvariš svoje lice",
+  "it": "4 cose pigre che fai senza accorgerti e ti imbruttiscono",
+  "ro": "4 lucruri leneșe care îți urâțesc fața pe tăcute",
+  "pt-BR": "4 preguiças que deixam seu rosto feio sem perceber",
+  "tr": "yüzünü sessizce çirkinleştiren 4 tembel alışkanlık"
+ },
+ "legendes": {
+  "en": "hands, labels, moisturizer, milk: 4 studies, zero panic ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+  "hu": "kezek, címkék, hidratáló, tej: 4 tanulmány, semmi pánik ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+  "sr": "ruke, etikete, krema, mleko: 4 studije, bez panike ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+  "it": "mani, etichette, crema, latte: 4 studi, zero panico ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+  "ro": "mâini, etichete, cremă, lapte: 4 studii, zero panică ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+  "pt-BR": "mãos, rótulos, hidratante, leite: 4 estudos, zero pânico ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+  "tr": "eller, etiketler, nemlendirici, süt: 4 çalışma, sıfır panik ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+ },
+ "musique": {
+  "titre": "fred again lights burn dimmer",
+  "url": "https://www.tiktok.com/music/fred-again-lights-burn-dimmer-7594953962046901014"
+ },
+ "notes": "Remake de son post à 10,8 k (25/11, « 4 lazy things you quietly do that make your face ugly: (backed by actual research & studies) », 7 slides). Sa slide 3 est un doublon exact de sa slide 2 (« No.1 », même texte, mêmes images) : non reprise, le remake a donc 6 slides, ses slides 1, 2, 4, 5, 6 et 7. SANS IA : ses slides au pixel près. Ses études : Kwok et al. 2015 (American Journal of Infection Control, 23 contacts visage par heure), Draelos & DiNardo 2006 (JAAD ; sa source était coupée sur sa slide), Isoda et al. 2015 (Journal of Dermatology, nettoyant doux et hydratant chez des peaux acnéiques sensibles : meilleure tolérance ; son « helped them tolerate treatment better » gardé, sans promesse), Juhl et al. 2018 (Nutrients ; son « biggest offender » devient « strongest link »). Slide 4 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil et son étude gardés, sa phrase d'appli devient la cta B de kt-009, rien sur la peau ; son rayon de marques et son actrice (jamais sur la slide d'appli) → une douche aux plantes et des tartines avocat-banane. Remplacées par la banque : slide 2 (deux inconnues, menton dans la main) → une fille menton dans la main, visage hors cadre, et une mannequin connue menton dans la main (célébrités permises depuis le 08/12) ; slide 5 (deux inconnues au visage visible) → un verre tenu sur un lit et un bain moussant ; slide 6 (sa silhouette et sa brique de marque, une inconnue qui boit au bidon) → un verre de lait recadré au-dessus du texte de l'image, et des céréales dans du lait. Sa chanteuse de couverture, son jean et son chaton restent. Son @ effacé, « follow for more! ».",
+ "images": {
+  "images/source/7711901153621003534/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 1
+  },
+  "images/source/7711901153621003534/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 2
+  },
+  "images/banque/menton-tasse.jpg": {
+   "source": "banque",
+   "banque": "3f846980-c73e-4621-a12d-4b030f556289"
+  },
+  "images/banque/menton-pull.jpg": {
+   "source": "banque",
+   "banque": "1d40a003-72ed-48b7-8f8b-d876b0cf88d3"
+  },
+  "images/source/7711901153621003534/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 4
+  },
+  "images/banque/douche-plantes.jpg": {
+   "source": "banque",
+   "banque": "091b128b-487f-477a-b434-c78d51009bf4"
+  },
+  "images/banque/tartines-banane.jpg": {
+   "source": "banque",
+   "banque": "05c86077-4b9a-4ea2-ab49-2411e3e8008a"
+  },
+  "images/source/7711901153621003534/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 5
+  },
+  "images/banque/verre-lit.jpg": {
+   "source": "banque",
+   "banque": "28c94801-20dd-4c88-8667-85705bcda0bb"
+  },
+  "images/banque/bain-mousse.jpg": {
+   "source": "banque",
+   "banque": "0c19fda9-7d62-4aa7-8039-5c589544f83e"
+  },
+  "images/source/7711901153621003534/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 6
+  },
+  "images/banque/steak-lait.jpg": {
+   "source": "banque",
+   "banque": "19d370e1-9faa-4879-918e-26a7802c43bb"
+  },
+  "images/banque/cereales-bol.jpg": {
+   "source": "banque",
+   "banque": "fe926d3b-a06c-4583-af2f-7247070220fc"
+  },
+  "images/source/7711901153621003534/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7711901153621003534",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7711901153621003534/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      562,
+      960,
+      206
+     ],
+     "taille": 59,
+     "pas": 1.5
+    },
+    {
+     "id": "arobase",
+     "type": "efface",
+     "box": [
+      395,
+      798,
+      290,
+      52
+     ]
+    },
+    {
+     "id": "s",
+     "type": "petit",
+     "box": [
+      60,
+      1372,
+      960,
+      62
+     ],
+     "taille": 42
+    }
+   ],
+   "en": {
+    "t": "4 lazy things you quietly do\nthat make your face ugly:",
+    "s": "(backed by actual research & studies)"
+   },
+   "hu": {
+    "t": "4 lusta dolog, amivel\ncsendben csúnyítod az arcod:",
+    "s": "(valódi kutatások és tanulmányok alapján)"
+   },
+   "sr": {
+    "t": "4 lenje stvari kojima\ntiho kvariš svoje lice:",
+    "s": "(potkrepljeno pravim istraživanjima i studijama)"
+   },
+   "it": {
+    "t": "4 cose pigre che fai senza\naccorgerti e ti imbruttiscono:",
+    "s": "(basato su vere ricerche e studi)"
+   },
+   "ro": {
+    "t": "4 lucruri leneșe care îți\nurâțesc fața pe tăcute:",
+    "s": "(susținut de cercetări și studii reale)"
+   },
+   "pt-BR": {
+    "t": "4 preguiças que deixam\nseu rosto feio sem perceber:",
+    "s": "(com base em pesquisas e estudos de verdade)"
+   },
+   "tr": {
+    "t": "yüzünü sessizce çirkinleştiren\n4 tembel alışkanlık:",
+    "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7711901153621003534/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      471,
+      226,
+      445,
+      240
+     ],
+     "taille": 58,
+     "pas": 1.23
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      513,
+      486,
+      402
+     ],
+     "src": "images/banque/menton-tasse.jpg"
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      567,
+      513,
+      348,
+      402
+     ],
+     "src": "images/banque/menton-pull.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      960,
+      857,
+      380
+     ]
+    }
+   ],
+   "en": {
+    "t": "you rest your chin on your hand all day",
+    "c": "researchers filmed people and counted, and the average came out to **23 face touches an hour**. every touch carries whatever your hands picked up first.\n\n**it feels harmless. your chin keeps the receipts.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "hu": {
+    "t": "egész nap a kezeden támasztod az állad",
+    "c": "kutatók videóra vették és megszámolták: átlagosan **óránként 23-szor** nyúltak az arcukhoz. minden érintés átviszi, amit a kezed előtte felszedett.\n\n**ártalmatlannak tűnik. az állad mindent megjegyez.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "sr": {
+    "t": "ceo dan držiš bradu na ruci",
+    "c": "istraživači su snimali ljude i brojali, i u proseku je ispalo **23 dodira lica na sat**. svaki dodir prenese ono što su ti ruke pre toga pokupile.\n\n**deluje bezazleno. tvoja brada sve pamti.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "it": {
+    "t": "tieni il mento appoggiato sulla mano tutto il giorno",
+    "c": "i ricercatori hanno filmato e contato le persone: in media **23 tocchi al viso all'ora**. ogni tocco porta con sé quello che le mani hanno raccolto prima.\n\n**sembra innocuo. il tuo mento tiene il conto.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "ro": {
+    "t": "îți sprijini bărbia în palmă toată ziua",
+    "c": "cercetătorii au filmat oameni și au numărat: media a fost de **23 de atingeri ale feței pe oră**. fiecare atingere duce mai departe ce au atins mâinile înainte.\n\n**pare inofensiv. bărbia ta ține socoteala.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "pt-BR": {
+    "t": "você apoia o queixo na mão o dia todo",
+    "c": "pesquisadores filmaram pessoas e contaram: a média deu **23 toques no rosto por hora**. cada toque leva o que suas mãos pegaram antes.\n\n**parece inofensivo. seu queixo guarda a conta.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   },
+   "tr": {
+    "t": "bütün gün çeneni elinle destekliyorsun",
+    "c": "araştırmacılar insanları kaydedip saydı: ortalama **saatte 23 kez yüze dokunma** çıktı. her dokunuş, ellerinin önce aldığı her şeyi taşıyor.\n\n**zararsız gibi geliyor. çenen hepsinin hesabını tutuyor.**\n\n[[(Kwok et al., 2015, American Journal of Infection Control)]]"
+   }
+  },
+  {
+   "image": "images/source/7711901153621003534/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      471,
+      226,
+      445,
+      300
+     ],
+     "taille": 58,
+     "pas": 1.23
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      585,
+      450,
+      408
+     ],
+     "src": "images/banque/douche-plantes.jpg"
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      530,
+      585,
+      486,
+      408
+     ],
+     "src": "images/banque/tartines-banane.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      1035,
+      860,
+      345
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      60,
+      1385,
+      960,
+      290
+     ]
+    },
+    {
+     "id": "src",
+     "type": "texte",
+     "box": [
+      62,
+      1690,
+      856,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "t": "you believe \"non comedogenic\" on the label",
+    "c": "researchers testing finished products found it's **the entire formula** that decides whether something clogs pores, not one ingredient flagged online.\n\n**checking beats guessing, on my plate too: i use the Calyra app to see what i'm actually eating. one photo and it estimates the calories and macros.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "elhiszed a „nem komedogén” feliratot",
+    "c": "a kész termékeket tesztelő kutatók szerint **a teljes összetétel** dönti el, hogy valami eltömíti-e a pórusokat, nem egy neten megjelölt összetevő.\n\n**ellenőrizni jobb, mint találgatni, a tányéromon is: én a Calyra alkalmazással nézem meg, mit eszem valójában. egy fotó, és megbecsüli a kalóriát és a makrókat.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "veruješ natpisu „nekomedogeno”",
+    "c": "istraživači koji su testirali gotove proizvode otkrili su da **cela formula** odlučuje da li nešto zapušava pore, a ne jedan sastojak označen na internetu.\n\n**bolje proveriti nego nagađati, i na tanjiru: ja koristim aplikaciju Calyra da vidim šta zaista jedem. jedna fotografija i ona proceni kalorije i makroe.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "credi alla scritta \"non comedogenico\"",
+    "c": "i ricercatori che hanno testato i prodotti finiti hanno visto che è **l'intera formula** a decidere se qualcosa ostruisce i pori, non un ingrediente segnalato online.\n\n**controllare è meglio che tirare a indovinare, anche nel piatto: io uso l'app Calyra per vedere cosa mangio davvero. una foto e stima le calorie e i macro.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "crezi eticheta „non-comedogen”",
+    "c": "cercetătorii care au testat produse finite au descoperit că **întreaga formulă** decide dacă ceva înfundă porii, nu un ingredient semnalat pe internet.\n\n**mai bine verifici decât să ghicești, și în farfurie: eu folosesc aplicația Calyra ca să văd ce mănânc de fapt. o poză și îmi estimează caloriile și macro-urile.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "você acredita no \"não comedogênico\" do rótulo",
+    "c": "pesquisadores que testaram produtos prontos viram que é **a fórmula inteira** que decide se algo entope os poros, não um ingrediente apontado na internet.\n\n**conferir é melhor que chutar, no prato também: eu uso o app Calyra pra ver o que eu realmente como. uma foto e ele estima as calorias e os macros.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "etiketteki \"komedojenik değil\" yazısına inanıyorsun",
+    "c": "hazır ürünleri test eden araştırmacılar, bir şeyin gözenekleri tıkayıp tıkamadığına internette işaretlenen tek bir bileşenin değil **formülün tamamının** karar verdiğini buldu.\n\n**tahmin etmek yerine kontrol etmek daha iyi, tabakta da: gerçekte ne yediğimi görmek için Calyra uygulamasını kullanıyorum. bir fotoğraf yeterli, kalorileri ve makroları tahmin ediyor.**",
+    "src": "[[(Draelos & DiNardo, 2006, Journal of the American Academy of Dermatology)]]",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7711901153621003534/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      66,
+      316,
+      850,
+      200
+     ],
+     "taille": 52,
+     "pas": 1.15
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      525,
+      486,
+      408
+     ],
+     "src": "images/banque/verre-lit.jpg"
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      567,
+      525,
+      348,
+      408
+     ],
+     "src": "images/banque/bain-mousse.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      975,
+      857,
+      400
+     ]
+    }
+   ],
+   "en": {
+    "t": "you skip moisturizer because you're \"oily\"",
+    "c": "a study in people with mild acne and sensitive skin found **a gentle cleanser plus a moisturizer** helped them tolerate their routine better.\n\n**skipping moisturizer doesn't clear anything. it just makes the routine harder to stick with.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "hu": {
+    "t": "kihagyod a hidratálót, mert „zsíros” a bőröd",
+    "c": "egy enyhén pattanásos, érzékeny bőrű embereken végzett vizsgálatban **egy kíméletes arclemosó és egy hidratáló** együtt segített, hogy jobban bírják a rutinjukat.\n\n**a hidratáló kihagyása semmit sem old meg. csak nehezebb lesz kitartani.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "sr": {
+    "t": "preskačeš hidratantnu kremu jer si „masna”",
+    "c": "studija kod ljudi sa blagim aknama i osetljivom kožom pokazala je da su im **blago sredstvo za umivanje i hidratantna krema** pomogli da bolje podnose rutinu.\n\n**preskakanje kreme ništa ne rešava. samo je teže ostati dosledna.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "it": {
+    "t": "salti la crema idratante perché sei \"grassa\"",
+    "c": "uno studio su persone con acne lieve e pelle sensibile ha trovato che **un detergente delicato più una crema idratante** le ha aiutate a tollerare meglio la routine.\n\n**saltare la crema non risolve niente. rende solo più difficile essere costante.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "ro": {
+    "t": "sari peste cremă hidratantă pentru că ai ten „gras”",
+    "c": "un studiu pe oameni cu acnee ușoară și piele sensibilă a arătat că **un gel de curățare blând plus o cremă hidratantă** i-au ajutat să tolereze mai bine rutina.\n\n**să sari peste cremă nu rezolvă nimic. doar îți e mai greu să fii consecventă.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "pt-BR": {
+    "t": "você pula o hidratante porque é \"oleosa\"",
+    "c": "um estudo com pessoas com acne leve e pele sensível mostrou que **um sabonete suave mais um hidratante** ajudou a tolerar melhor a rotina.\n\n**pular o hidratante não resolve nada. só deixa a rotina mais difícil de manter.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   },
+   "tr": {
+    "t": "\"yağlı\" diye nemlendiriciyi atlıyorsun",
+    "c": "hafif akneli ve hassas ciltli kişilerle yapılan bir çalışma, **nazik bir temizleyici ile bir nemlendiricinin** rutini daha iyi tolere etmelerine yardımcı olduğunu buldu.\n\n**nemlendiriciyi atlamak hiçbir şeyi çözmez. sadece rutine devam etmeyi zorlaştırır.**\n\n[[(Isoda et al., 2015, Journal of Dermatology)]]"
+   }
+  },
+  {
+   "image": "images/source/7711901153621003534/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      66,
+      316,
+      850,
+      134
+     ],
+     "taille": 50,
+     "pas": 1.15
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      471,
+      450,
+      390
+     ],
+     "src": "images/banque/steak-lait.jpg",
+     "cadre": [
+      300,
+      330,
+      456,
+      397
+     ]
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      531,
+      453,
+      486,
+      408
+     ],
+     "src": "images/banque/cereales-bol.jpg",
+     "cadre": [
+      0,
+      0,
+      756,
+      640
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      905,
+      857,
+      420
+     ]
+    }
+   ],
+   "en": {
+    "t": "you drink milk like it's water",
+    "c": "a review pulling data from **over 78,000 people** found more milk lined up with higher odds of acne, with skim milk showing the strongest link. a pattern, not proof for everyone.\n\n**track it for a few weeks. your face will answer faster than the internet.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "hu": {
+    "t": "úgy iszod a tejet, mintha víz lenne",
+    "c": "egy **több mint 78 000 ember** adatait összesítő áttekintés szerint a több tej nagyobb eséllyel járt együtt pattanásokkal, a legerősebb összefüggést a sovány tejnél találták. minta, nem mindenkire érvényes bizonyíték.\n\n**figyeld meg pár hétig. az arcod hamarabb válaszol, mint az internet.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "sr": {
+    "t": "piješ mleko kao da je voda",
+    "c": "pregled podataka **više od 78.000 ljudi** pokazao je da više mleka ide uz veće šanse za akne, a najjača veza bila je kod obranog mleka. obrazac, ne dokaz za svakoga.\n\n**prati to nekoliko nedelja. lice će ti odgovoriti brže od interneta.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "it": {
+    "t": "bevi latte come se fosse acqua",
+    "c": "una revisione con i dati di **oltre 78.000 persone** ha trovato che più latte andava di pari passo con più probabilità di acne, con il legame più forte per il latte scremato. una tendenza, non una prova per tutti.\n\n**osservalo per qualche settimana. il viso ti risponderà prima di internet.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "ro": {
+    "t": "bei lapte de parcă ar fi apă",
+    "c": "o analiză cu datele a **peste 78.000 de oameni** a arătat că mai mult lapte mergea cu șanse mai mari de acnee, cea mai puternică legătură fiind la laptele degresat. un tipar, nu o dovadă pentru toți.\n\n**urmărește asta câteva săptămâni. fața îți răspunde mai repede decât internetul.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "pt-BR": {
+    "t": "você toma leite como se fosse água",
+    "c": "uma revisão com dados de **mais de 78 mil pessoas** mostrou que mais leite andava junto com mais chance de acne, com a ligação mais forte no leite desnatado. um padrão, não prova pra todo mundo.\n\n**observe por algumas semanas. seu rosto responde mais rápido que a internet.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   },
+   "tr": {
+    "t": "sütü su gibi içiyorsun",
+    "c": "**78.000'den fazla kişinin** verisini toplayan bir derleme, daha çok sütün daha yüksek akne ihtimaliyle birlikte görüldüğünü buldu; en güçlü bağ yağsız sütteydi. bir eğilim, herkes için kanıt değil.\n\n**birkaç hafta takip et. yüzün sana internetten hızlı cevap verir.**\n\n[[(Juhl et al., 2018, Nutrients)]]"
+   }
+  },
+  {
+   "image": "images/source/7711901153621003534/7.jpg",
+   "zones": [
+    {
+     "id": "merci",
+     "type": "italique",
+     "box": [
+      100,
+      1026,
+      880,
+      90
+     ]
+    },
+    {
+     "id": "suis",
+     "type": "italique",
+     "box": [
+      132,
+      1178,
+      900,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "merci": "thanks for reading.",
+    "suis": "follow for more!"
+   },
+   "hu": {
+    "merci": "köszi, hogy elolvastad.",
+    "suis": "kövess még többért!"
+   },
+   "sr": {
+    "merci": "hvala na čitanju.",
+    "suis": "zaprati za još!"
+   },
+   "it": {
+    "merci": "grazie per aver letto.",
+    "suis": "seguimi per altri consigli!"
+   },
+   "ro": {
+    "merci": "mersi că ai citit.",
+    "suis": "urmărește-mă pentru mai multe!"
+   },
+   "pt-BR": {
+    "merci": "obrigada por ler.",
+    "suis": "me segue pra mais!"
+   },
+   "tr": {
+    "merci": "okuduğun için teşekkürler.",
+    "suis": "daha fazlası için takip et!"
+   }
+  }
+ ]
+}

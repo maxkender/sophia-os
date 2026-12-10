@@ -56,7 +56,8 @@ for i, s in enumerate(post["slides"], start=1):
     dossier = os.path.join(racine, "images", "fond", os.path.basename(os.path.dirname(s["image"])))
     os.makedirs(dossier, exist_ok=True)
     # Le fond vidé de son illustration (la slide Calyra) a son propre nom : la slide d'origine sert aussi telle quelle.
-    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if e.get("tout") else os.path.basename(s["image"])
+    # `vide: true` : une de SES slides sans illustration (sa couverture « Morning Habits ») dont on retire tout le texte : son fond nu, le même dans tous ses posts.
+    nom = os.path.basename(s["image"]).replace(".jpg", "-vide.jpg") if (e.get("tout") or e.get("vide")) else os.path.basename(s["image"])
     cv2.imwrite(os.path.join(dossier, nom), sortie, [cv2.IMWRITE_JPEG_QUALITY, 95])
     cv2.imwrite(os.path.join(racine, "sortie", "fonds", f"{pid}-{i}.jpg"), sortie, [cv2.IMWRITE_JPEG_QUALITY, 90])
     s["fond"] = os.path.relpath(os.path.join(dossier, nom), racine)

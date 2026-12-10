@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  budgetParDefaut,
   bilanDesCartes, consigneIteration, dansCombien, engageUsd, erreurSujet, lireLangues, minutesAvantPassage, rangerSujets, RECHERCHE_LIBRE, sujetIteration,
   type SujetRecherche, sujetVersionSuivante,
 } from "./sujets";
@@ -123,5 +124,25 @@ describe("« Améliorer la recherche » : la nouvelle version d'un sujet", () =>
     expect(n).toMatchObject({ sujet: "recettes (v3)", langues: "es, pt", budgetUsd: 8, cartesMax: 10 });
     expect(n.consigne).toContain("— Itération du 08/12 (demandée dans la Bible) —");
     expect(erreurSujet(n)).toBeNull();
+  });
+});
+
+describe("10/12 : un label seul suffit", () => {
+  it("accepte un sujet vide quand un label est choisi, pas sans", () => {
+    const base = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
+    expect(erreurSujet({ ...base, labelId: "lab" })).toBeNull();
+    expect(erreurSujet({ ...base, labelId: null })).toMatch(/choisis seulement un label/);
+    expect(erreurSujet({ ...base, sujet: "ab", labelId: "lab" })).toMatch(/quelques mots/);
+  });
+});
+
+describe("10/12 : le budget suit le nombre de comptes demandés", () => {
+  const base = { sujet: "", consigne: "", langues: "", labelId: "lab" };
+  it("2,50 $ par compte, 3 $ au moins, 50 $ au plus ; un budget écrit l'emporte", () => {
+    expect(budgetParDefaut({ ...base, budgetUsd: null, cartesMax: 2 })).toBe(5);
+    expect(budgetParDefaut({ ...base, budgetUsd: null, cartesMax: 1 })).toBe(3);
+    expect(budgetParDefaut({ ...base, budgetUsd: null, cartesMax: 30 })).toBe(50);
+    expect(budgetParDefaut({ ...base, budgetUsd: 8, cartesMax: 2 })).toBe(8);
+    expect(budgetParDefaut({ ...base, budgetUsd: null, cartesMax: null })).toBeNull();
   });
 });

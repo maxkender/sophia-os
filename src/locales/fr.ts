@@ -1240,8 +1240,12 @@ export const fr = {
     },
     identite: {
       titre: "Ton identité TikTok",
-      avatar: "Télécharger l'avatar",
-      copierBio: "Copier la bio",
+      avatar: "Télécharger la photo",
+      nom: "Nom",
+      pseudo: "Pseudo",
+      bio: "Bio",
+      copier: "Copier",
+      copie: "Copié",
       aide: "Crée ton compte TikTok avec ce pseudo, cette bio et cet avatar. Tout est déjà généré pour toi.",
       titreUgc: "Ton identité TikTok + Instagram",
       aideUgc:
@@ -4302,6 +4306,7 @@ export const fr = {
         filtreApp: "Application",
         toutes: "Toutes",
         sansAppli: "Sans appli",
+        enPauseFiltre: "En pause ({{n}})",
         tri: "Trier par",
         tris: { vues: "Vues", mediane: "Médiane", forme: "Forme", stock: "Stock bas", aTester: "Peu à tester", remakes: "Peu de remakes", nom: "Nom" },
         recoltes: "récoltes restantes",
@@ -4395,6 +4400,8 @@ export const fr = {
       aussiPodz: "+ podz",
       aussiPodzAide: "Ce label a des sources, et son stock est aussi nourri par un podz : {{noms}}.",
       podzEnPause: "{{nom}} (en pause)",
+      enPause: "en pause",
+      enPauseAide: "Label en pause : son podz est arrêté ({{podz}}) et ne livre plus de contenus. Ceux qu’il a livrés restent en base.",
       anglesManquants: "angles missing",
       angleABlanc: "angle en test, pas lu",
       angleABlancAide: "Label livré par un podz en slides finies : son angle est seulement en test. Le podz ne lit que l’angle actif : active-le pour qu’il l’applique dès sa routine du lendemain.",
@@ -4465,7 +4472,6 @@ export const fr = {
       podzModele: "modèle du podz",
       modelesTitre_one: "{{count}} compte modèle de podz",
       modelesTitre_other: "{{count}} comptes modèles de podz",
-      modeleDetail: "Compte modèle du podz {{podz}} : ses posts qui ont marché sont ses remakes à faire.",
       podzSansModele: "Ce podz n’a pas de compte modèle.",
       podzAucunContenu: "Ce podz n’a pas encore de slideshow validé.",
       // 8/12 (1020) : ajouter un compte modèle depuis la page du label le relève tout de suite.
@@ -4545,7 +4551,7 @@ export const fr = {
       extraireDanger:
         "« Extraire » reprend tout le profil, y compris les slideshows déjà en stock : leurs vues, leur pertinence et leurs decks repartent de zéro. Pour ajouter les nouveaux posts, utilise « Mettre à jour ».",
       regle:
-        "Source ajoutée dans un label qui a déjà des comptes : {{essai}} posts d'essai, jugés un lundi dès que {{mesures}} sont mesurés chez nous. Dans un label neuf : ses {{tranche}} posts les plus vus. Ensuite, {{tranche}} de plus par lundi, tant que la source marche chez nous.",
+        "Source ajoutée dans un label qui a déjà des comptes : {{essai}} posts d'essai. Dès que {{mesures}} sont mesurés chez nous et qu'ils marchent, l'essai est levé le matin même ; sinon, il est jugé le lundi. Dans un label neuf : ses {{tranche}} posts les plus vus. Ensuite, {{tranche}} de plus par lundi, tant que la source marche chez nous ; si sa dernière tranche a gardé moins d'un slideshow sur dix, seulement ses nouveaux posts.",
       onglets: { libelle: "Partie de la page", sources: "Sources", file: "File et imports", propositions: "Propositions" },
       etat: {
         inactive: "Inactive",
@@ -4652,7 +4658,7 @@ export const fr = {
       file: {
         titre: "File d'import des sources",
         description:
-          "Une source neuve part tout de suite, dès qu'elle est ajoutée : relevé de son profil, puis ses slideshows dans la file. Les mises à jour de la semaine, elles, s'étalent dans les jours : chaque matin à 6 h 37, jusqu'à {{lot}} sources, une à la fois. Une source neuve n'importe d'abord que ses {{essai}} meilleurs posts ; si elle tient sur nos comptes, la suite arrive par tranches de {{tranche}}, un lundi après l'autre.",
+          "Une source neuve part tout de suite, dès qu'elle est ajoutée : relevé de son profil, puis ses slideshows dans la file. Les mises à jour de la semaine, elles, s'étalent dans les jours : chaque matin à 6 h 37, jusqu'à {{lot}} sources, une à la fois. Une source neuve n'importe d'abord que ses {{essai}} meilleurs posts ; si elle tient sur nos comptes (vu chaque matin), la suite part le jour même, puis par tranches de {{tranche}}, un lundi après l'autre. Une source dont la dernière tranche a gardé moins d'un slideshow sur dix ne prend plus que ses nouveaux posts, après les autres.",
         enCours: "En cours",
         enCoursSource_one: "@{{handle}}, {{count}} slideshow encore dans la file.",
         enCoursSource_other: "@{{handle}}, {{count}} slideshows encore dans la file.",
@@ -9120,6 +9126,8 @@ export const fr = {
         implicite: "Aucune application cochée : ce label n'est disponible pour personne.",
         seuil: "Seuil {{app}}",
         seuilAide: "Score de pertinence minimum pour qu'un contenu importé de ce label entre dans {{app}} (50 au moins ; un contenu tier A passe dès 50). Vaut pour les prochains imports.",
+        finApp: "Slide de fin {{app}}",
+        finAppAide: "Chaque nouveau post de ce label attend dans la Bible (« À cocher ») avant l'import : remplacer sa dernière slide par une slide {{app}}, en ajouter une à la fin, ne rien changer, ou ne pas l'importer. Vaut pour les prochains imports.",
         applicationInactive: "Application inactive : le label est prêt, elle ne publie pas encore.",
         derniereApplication: "Un label sert au moins une application : coche l'autre avant de retirer celle-ci.",
         confirmerAucune: "Décocher la dernière application : « {{nom}} » ne sera plus disponible pour personne (aucun compte, aucun contenu servi). Continuer ?",
@@ -10462,6 +10470,7 @@ export const fr = {
         slackLien: "Rejoindre Slack",
         copier: "Copier",
         copie: "Copié",
+        identiteRepliee: "Ta photo, ton nom et ta bio TikTok",
         identite: {
           court: "Ton nom légal",
           titre: "Écris ton nom légal",
@@ -10475,13 +10484,14 @@ export const fr = {
           texte2: "Mêmes lettres, mêmes points, mêmes tirets bas.",
           sansHandle: "Ouvre TikTok et crée un nouveau compte. Tu écriras son nom à l'étape suivante.",
           bouton: "Je l'ai créé",
+          texteIdentite: "Ouvre TikTok et crée un nouveau compte avec cette photo, ce nom, ce pseudo et cette bio.",
+          ensuite: "C'est fait ? Vérifie ton pseudo ci-dessous, puis appuie sur « Start warmup ».",
         },
         warmup: {
           court: "Ton warm-up",
           titre: "Lance ton warm-up",
           texte1: "Écris ton nom TikTok ci-dessous, puis appuie sur « Commencer le warmup ».",
-          suivre: "Ensuite, suis 5 comptes de ta niche. Ne poste rien pour l'instant.",
-          suivreNiche: "Ensuite, suis 5 comptes sur : {{niche}}. Ne poste rien pour l'instant.",
+          suivre: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
           titreSuivre: "Suis 5 comptes",
           compte: "Tu suis {{n}} comptes sur 5 pour l'instant.",
           bouton: "Je suis 5 comptes",
@@ -10511,6 +10521,17 @@ export const fr = {
         titre: "Pour être payé·e chaque lundi, configure Mellow (une fois, environ 10 minutes) :",
         invitation: "Ouvre l'email d'invitation de Mellow (envoyé à {{email}}) et crée ton compte depuis son lien, avec ce même email. Ne le change pas, et ne t'inscris pas seul·e sur my.mellow.io.",
         invitationSansEmail: "Ouvre l'email d'invitation de Mellow et crée ton compte depuis son lien, avec ce même email. Ne le change pas, et ne t'inscris pas seul·e sur my.mellow.io.",
+        renvoi: {
+          bouton: "Renvoyer mon invitation Mellow",
+          envoi: "Envoi…",
+          invite: "C'est fait : ton invitation Mellow part vers {{email}}. Regarde aussi dans tes spams.",
+          renvoye: "C'est fait : on t'a renvoyé le lien de ton invitation Mellow à {{email}}. Regarde aussi dans tes spams.",
+          deja_inscrit: "Ton compte Mellow existe déjà : connecte-toi sur my.mellow.io avec {{email}}.",
+          attendre: "Déjà envoyée il y a moins d'une heure : regarde ta boîte et tes spams. Tu pourras réessayer dans une heure.",
+          equipe: "Impossible de l'envoyer pour l'instant. Clique sur Help et on s'en occupe.",
+        },
+        fiscalNouveau: "Mellow demande ton numéro fiscal (dans la plupart des pays, c'est simplement ton numéro d'identité nationale) et une carte de débit Visa ou Mastercard. Pas besoin d'être auto-entrepreneur ni d'avoir une entreprise.",
+        fiscalNouveauHU: "Mellow demande ton adóazonosító jel (les 10 chiffres de ta carte fiscale, « adókártya ») et une carte de débit Visa ou Mastercard.",
         pasDEmail: "Pas d'email ? Regarde dans tes spams. Toujours rien ? Dis-le-nous avec le lien ci-dessous, on te le renvoie. Mellow refuse souvent les adresses Outlook / Hotmail : si ton invitation est partie à l'une d'elles, envoie-nous une autre adresse avec le lien ci-dessous.",
         profil: "Complète ton profil (« Complete Sign Up » dans Tasks) et confirme le code SMS reçu sur ton téléphone. Dans la plupart des pays, ton numéro fiscal est simplement ton numéro d'identité national. Vérification d'identité seulement si ton pays l'exige (Mellow te la demande).",
         fiscalPays: "Ton numéro fiscal : {{ligne}}.",
@@ -10639,8 +10660,7 @@ export const fr = {
         "Quand ton compte TikTok est prêt, clique sur « Commencer le warmup ». Ton warm-up dure alors jusqu'au lundi suivant, et tes premiers posts arrivent ce lundi matin. Lancé aujourd'hui → premiers posts le {{lundi}}.",
       warmupEnCours: "Warm-up en cours : tes premiers posts arrivent le {{jour}}",
       warmupEnCoursUgc: "Warm-up en cours : ta première vidéo arrive le {{jour}}",
-      warmupEnCoursAide:
-        "D'ici là, utilise TikTok normalement chaque jour : scrolle, like, abonne-toi. Ne poste jamais. Rien à poster pour l'instant : c'est normal.",
+      warmupEnCoursAide: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
       gelTitre: "Warm-up prolongé : aucun post à publier pour le moment",
       gelAide:
         "Tes nouveaux posts sont en préparation. D'ici là, utilise TikTok chaque jour sur ce compte : scrolle, like et suis des comptes de ta niche ({{niche}}). Fais ce warm-up sérieusement, chaque jour : sans un bon warm-up, TikTok shadowban ton compte. Ne publie rien, et garde tes anciens posts. Ta paie ne change pas. On te prévient ici dès que tes posts sont prêts.",
@@ -10695,7 +10715,7 @@ export const fr = {
           warmupJusqua: "Jusqu'au {{fin}} (heure de Paris)",
           lundiMinuit: "{{lundi}} à 00:00",
           warmupFini: "Terminé",
-          warmupDetail: "Utilise TikTok normalement chaque jour : regarder, liker, suivre. Ne publie jamais. Rien à poster pour l'instant : c'est normal.",
+          warmupDetail: "Suis 5 comptes une seule fois, puis utilise TikTok quelques minutes par jour (regarder, liker). Ne poste rien avant lundi.",
           posts: "Tes 2 premiers slideshows",
           postsLundi: "{{lundi}}, le matin",
           postsEnCours: "Dans ton tableau de bord chaque matin",

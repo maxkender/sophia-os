@@ -17,8 +17,6 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  Copy,
-  Download,
   Gift,
 } from "lucide-react";
 
@@ -39,6 +37,7 @@ import { MonCompteTiktok } from "@/features/onboarding/MonCompteTiktok";
 import { ConnecterSlack } from "@/features/onboarding/ConnecterSlack";
 import { BoutonAbsence } from "@/features/absences/BoutonAbsence";
 import { DemandeHandle } from "@/features/onboarding/DemandeHandle";
+import { IdentiteACopier } from "@/features/onboarding/IdentiteACopier";
 import { StartWarmupHandle } from "@/features/onboarding/StartWarmupHandle";
 import { lireMaPremiereSemaine } from "@/features/onboarding/cinqEtapesApi";
 import { BandeauCohorteRuul, FriseCohorteRuul } from "@/features/onboarding/CohorteRuulCalendrier";
@@ -227,61 +226,29 @@ function ChampHandle({
 function IdentiteTikTok({ compte }: { compte: MonCompte }) {
   const { t } = useTranslation();
 
-  const copier = (texte: string) => navigator.clipboard?.writeText(texte);
-
+  // 10/12 (Max) : la photo se télécharge, le nom et la bio se copient en un clic (« Copied »).
   return (
-    <Card>
-      <CardContent className="p-4">
-        <div className="flex items-start gap-4">
-          {compte.avatar_url && (
-            <img
-              src={compte.avatar_url}
-              alt=""
-              className="size-16 shrink-0 rounded-full border object-cover"
-            />
-          )}
-          <div className="min-w-0 flex-1 space-y-1.5">
-            <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-              {compte.videos_uniquement ? t("identite.titreUgc") : t("identite.titre")}
-            </p>
-            {compte.persona_nom && <p className="text-sm font-semibold">{compte.persona_nom}</p>}
+    <Card data-testid="identite-tiktok">
+      <CardContent className="space-y-3 p-4">
+        <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+          {compte.videos_uniquement ? t("identite.titreUgc") : t("identite.titre")}
+        </p>
+        <IdentiteACopier compte={compte} avecPseudo={false} />
 
-            {/* 0444 : « My TikTok account » ; un autre @ n'est enregistré que s'il est trouvé sur TikTok. */}
-            <MonCompteTiktok compteId={compte.id} handle={compte.handle_tiktok} />
-            {/* Compte du pod 3 : il publie aussi sur Instagram. */}
-            {compte.videos_uniquement && (
-              <ChampHandle
-                valeur={compte.handle_instagram}
-                plateforme={t("identite.instagram")}
-                enregistrer={(h) => majMonHandleInstagram(h, compte.id)}
-              />
-            )}
-            <p className="text-[11px] text-muted-foreground">{t("identite.handleAide")}</p>
-
-            {compte.persona_bio && (
-              <p className="whitespace-pre-wrap pt-1 text-sm">{compte.persona_bio}</p>
-            )}
-            <div className="flex flex-wrap gap-2 pt-1">
-              {compte.avatar_url && (
-                <Button asChild size="sm" variant="outline">
-                  <a href={compte.avatar_url} download target="_blank" rel="noreferrer">
-                    <Download className="size-3.5" />
-                    {t("identite.avatar")}
-                  </a>
-                </Button>
-              )}
-              {compte.persona_bio && (
-                <Button size="sm" variant="outline" onClick={() => copier(compte.persona_bio!)}>
-                  <Copy className="size-3.5" />
-                  {t("identite.copierBio")}
-                </Button>
-              )}
-            </div>
-            <p className="pt-1 text-xs text-muted-foreground">
-              {compte.videos_uniquement ? t("identite.aideUgc") : t("identite.aide")}
-            </p>
-          </div>
-        </div>
+        {/* 0444 : « My TikTok account » ; un autre @ n'est enregistré que s'il est trouvé sur TikTok. */}
+        <MonCompteTiktok compteId={compte.id} handle={compte.handle_tiktok} />
+        {/* Compte du pod 3 : il publie aussi sur Instagram. */}
+        {compte.videos_uniquement && (
+          <ChampHandle
+            valeur={compte.handle_instagram}
+            plateforme={t("identite.instagram")}
+            enregistrer={(h) => majMonHandleInstagram(h, compte.id)}
+          />
+        )}
+        <p className="text-[11px] text-muted-foreground">{t("identite.handleAide")}</p>
+        <p className="text-xs text-muted-foreground">
+          {compte.videos_uniquement ? t("identite.aideUgc") : t("identite.aide")}
+        </p>
       </CardContent>
     </Card>
   );
@@ -413,6 +380,8 @@ export function PosterCalendrierPage() {
         warmup_ends_at: compte.warmup_ends_at,
       })
     : null;
+  // 10/12 (Max) : warm-up à lancer : la carte identité passe juste au-dessus du bouton « Start warmup ».
+  const identiteAvantWarmup = Boolean(compte && !estCm && warmupStatut === "attente");
 
   // Warm-up jusqu'au lundi qui suit le clic (0301), cohorte Ruul comprise (au
   // plus tôt leur lundi de démarrage). Le bandeau dit quand arrivent les
@@ -553,6 +522,9 @@ export function PosterCalendrierPage() {
         />
       )}
 
+      {/* 10/12 (Max) : warm-up pas lancé : la photo, le nom et la bio juste au-dessus du bouton « Start warmup ». */}
+      {compte && !sansBlocsOnboarding && identiteAvantWarmup && <IdentiteTikTok compte={compte} />}
+
       {/* Warmup : le créateur démarre le timer ici (plus côté HM). Pas pour les CM.
           Prompt 15, point 6b : seulement pendant le warm-up (à lancer, en cours). */}
       {compte && !estCm && warmupStatut !== "termine" && !sansBlocsOnboarding && (
@@ -620,7 +592,7 @@ export function PosterCalendrierPage() {
       {debutRuul && !sansBlocsOnboarding && <BandeauCohorteRuul mellow={estMellow} />}
 
       {/* Prompt 15, point 6b : la carte identité se replie une fois le warm-up fini. */}
-      {compte && !sansBlocsOnboarding &&
+      {compte && !sansBlocsOnboarding && !identiteAvantWarmup &&
         (warmupStatut === "termine" ? (
           <details className="group rounded-lg border" data-testid="identite-repliee">
             <summary className="cursor-pointer list-none px-4 py-3 text-sm font-medium">

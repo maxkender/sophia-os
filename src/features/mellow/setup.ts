@@ -200,6 +200,22 @@ export interface TextesMellowSetup {
   fiscal?: string;
 }
 
+/**
+ * 10/12 (Max, cohorte du 14/12) : le bouton « Resend my Mellow invitation » (fonction mellow, action
+ * « renvoyer_mon_invitation », une fois par heure). Jamais d'erreur levée : « equipe » (Help) à la place.
+ */
+export type EtatRenvoiMellow = "invite" | "renvoye" | "deja_inscrit" | "attendre" | "equipe";
+export async function renvoyerMonInvitationMellow(): Promise<{ etat: EtatRenvoiMellow; email: string | null }> {
+  try {
+    const r = await invoke<{ ok: boolean; etat?: string; email?: string | null }>("mellow", { action: "renvoyer_mon_invitation" });
+    const etats: EtatRenvoiMellow[] = ["invite", "renvoye", "deja_inscrit", "attendre", "equipe"];
+    const etat = etats.includes(r.etat as EtatRenvoiMellow) ? (r.etat as EtatRenvoiMellow) : "equipe";
+    return { etat, email: r.email ?? null };
+  } catch {
+    return { etat: "equipe", email: null };
+  }
+}
+
 /** null : pas traduit (anglais, langue inconnue, erreur) : le bloc garde les textes du dashboard (EN / FR). */
 export async function lireTextesMellow(): Promise<TextesMellowSetup | null> {
   try {

@@ -131,6 +131,24 @@ export function attente429(n: number, retryAfter?: string | null): number {
   return Math.max(prevu, attenteRetryAfter(retryAfter) ?? 0);
 }
 
+/**
+ * 10/12 : Upwork signale aussi sa limite dans une réponse HTTP 200, avec une erreur GraphQL
+ * (« Rate limit was exceeded for Mutation.endContractByClient »). Rien n'a été fait chez
+ * Upwork : on la traite comme un 429 (même attente, mêmes nouveaux essais).
+ */
+// deno-lint-ignore no-explicit-any
+export function limiteDansCorps(valeur: any): boolean {
+  const erreurs = Array.isArray(valeur?.errors) ? valeur.errors : [];
+  // deno-lint-ignore no-explicit-any
+  return erreurs.some((e: any) => /rate limit|too many requests|throttl/i.test(String(e?.message ?? "")));
+}
+
+/** Le statut à retenir : 429 quand Upwork refuse pour limite, même sous un HTTP 200. */
+// deno-lint-ignore no-explicit-any
+export function statutEffectif(statut: number | null, valeur: any): number | null {
+  return statut !== null && statut < 300 && limiteDansCorps(valeur) ? 429 : statut;
+}
+
 /** 10/11 : au moins 2 secondes entre deux envois de message Upwork. */
 export const ESPACEMENT_MESSAGES_MS = 2_000;
 

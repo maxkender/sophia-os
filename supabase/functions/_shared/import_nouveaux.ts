@@ -94,6 +94,24 @@ export function separerTropRecents(
 }
 
 /**
+ * 1055 (P113) : une source « épuisée » (sa dernière tranche importée a gardé moins de 10 % de ses slideshows) ne
+ * reprend plus la suite de son catalogue, seulement les posts publiés depuis son dernier relevé (moins la marge
+ * habituelle de 2 heures). Âge inconnu : laissé (c'est du catalogue). Sans relevé précédent : tout passe.
+ */
+export function garderNouveaux(
+  urls: readonly string[],
+  createTimes: ReadonlyMap<string, number>,
+  dernierImportAt: Date | null,
+): string[] {
+  if (!dernierImportAt) return [...urls];
+  const seuil = Math.floor(dernierImportAt.getTime() / 1000) - MARGE_UPDATE_SEC;
+  return urls.filter((url) => {
+    const instant = instantPostTiktok(url, createTimes.get(idPostTiktok(url)) ?? null);
+    return instant !== null && instant >= seuil;
+  });
+}
+
+/**
  * Combien de slideshows une mise à jour peut enfiler pour une source (0686).
  *
  * Deux plafonds, le plus petit gagne :

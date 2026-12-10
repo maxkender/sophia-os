@@ -181,16 +181,40 @@ const POURQUOI_FIN = /^\W*((yeah|yes|ok(ay)?|but|and|so|hi|hello)\W+){0,3}(why|p
 /** Un mot de paie (le posteur arrêté demande sa dernière paie, même sans « when »). */
 const MOT_PAIE = /\b(pay|paid|payment|payments|payout|money|salary|invoice|milestone|earnings)\b|paie|paiement|pago|pagamento|zahlung|bezahl|ödeme|płatno|wypłat|fizet|plat[aă]/i;
 
-export type SuiteArrete = "fin" | "pourquoi" | "paie" | "equipe";
+export type SuiteArrete = "fin" | "pourquoi" | "paie" | "equipe" | "reprise";
+
+/**
+ * 10/12 (Max) : le posteur arrêté veut REPRENDRE (« I want to continue », « it was a misunderstanding », « Chcem
+ * pokračovať », « renew my contract »…). Jamais la phrase de fin : c'est une décision de Max (réactiver ou non).
+ */
+const REPRISE = new RegExp([
+  String.raw`\b(continue|keep)\s+(working|to\s+work|posting|with\s+(you|vik)|the\s+(job|work|collaboration|contract))`,
+  String.raw`\b(want|would\s+like|wish|like)\s+to\s+(continue|come\s+back|return|rejoin|stay|keep\s+going|work\s+again|start\s+again)`,
+  String.raw`\b(come\s+back|rejoin|re-join|work\s+again|start\s+again|get\s+back\s+to\s+work)\b`,
+  String.raw`\b(renew|reactivate|reopen|restore|reinstate)\s+(my|the|our)\s+(contract|account|collaboration|profile)`,
+  String.raw`\b(changed\s+my\s+mind|(it\s+was|that\s+was)\s+a\s+(misunderstanding|mistake)|by\s+mistake|did\s*n[o']?t\s+(mean|want)\s+to\s+(stop|leave|quit|end))`,
+  String.raw`pokra[cč]ova|obnoveni|obnovi[tť]|continuer|reprendre|weitermachen|weiterarbeiten|continuare|ricominciare|seguir\s+trabajando|continuar\s+trabajando|kontynuowa|devam\s+etmek|s[aă]\s+continui?|folytatni`,
+].join("|"), "iu");
+/** Une négation juste avant (« Non voglio più continuare », « I don't want to continue ») : ce n'est pas une reprise. */
+const NEGATION_AVANT = /\b(not|don'?t|do\s+not|no\s+longer|never|non|nie|nechcem|nem|nu|kein|ne\s+veux|plus)\b[^.?!]{0,25}$/iu;
+
+/** Le posteur arrêté demande à reprendre (et ce n'est pas une phrase négative). */
+export function estDemandeReprise(message: string): boolean {
+  const t = norm(message);
+  const m = REPRISE.exec(t);
+  return !!m && !NEGATION_AVANT.test(t.slice(Math.max(0, m.index - 40), m.index));
+}
 
 /**
  * 08/12 (Max) : un posteur arrêté qui écrit encore. La phrase de fin part UNE fois (elle partait à chaque message :
  * 25 fois à 12 posteurs en 10 jours). Ensuite : « why? » → la raison (une fois, si l'OS la connaît) ; une question de
  * paie → le vrai statut de sa dernière semaine ; le reste → une remontée à l'équipe, sans texte au posteur.
+ * 10/12 : il veut reprendre → « reprise » : jamais la phrase de fin, la décision va à Max (réactiver ou non).
  * `envois` : tout ce qui lui est déjà parti (toutes ses demandes).
  */
 export function suitePosteurArrete(o: { message: string; envois: Envoi[]; raisonConnue: boolean }): SuiteArrete {
   const deja = (re: RegExp) => o.envois.some((e) => re.test(e.texte ?? ""));
+  if (estDemandeReprise(o.message)) return "reprise";
   if (POURQUOI_FIN.test(norm(o.message)) && o.raisonConnue && !deja(RAISON_FIN)) return "pourquoi";
   if (!deja(PHRASE_FIN)) return "fin";
   if (estQuestionPaie(o.message) || MOT_PAIE.test(o.message)) return "paie";

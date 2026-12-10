@@ -45,7 +45,7 @@ const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type ParLangue = Record<string, string>;
 /** Sa mise en page quand un post s'écarte de df-001 (tailles et écarts relevés sur SES slides, en px sur 1080 × 1440). */
-export type MiseCouverture = { taille?: number; largeur?: number; taille_sous?: number; largeur_sous?: number; /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 0.86). */ pas?: number; /** L'écart titre → sous-titre, en fraction de la taille du sous-titre (df-001 : 0.25). */ ecart_sous?: number };
+export type MiseCouverture = { taille?: number; largeur?: number; taille_sous?: number; largeur_sous?: number; /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 0.86). */ /** Son sous-titre tient sur une ligne (la taille baisse plutôt). */ sous_une_ligne?: boolean; pas?: number; /** L'écart titre → sous-titre, en fraction de la taille du sous-titre (df-001 : 0.25). */ ecart_sous?: number };
 export type MisePoint = {
   /** Du haut du numéro au haut du titre (df-001 : 138). */
   titre_haut?: number;
@@ -175,7 +175,7 @@ function couverture(ctx: SKRSContext2D, t: Extract<Texte, { style: "couverture" 
     const ecS = ts * (m.ecart_sous ?? 0.25);
     const hauteur = tt * 0.72 + (lt.length - 1) * pasT + (ls.length ? ecS + ls.length * pasS : 0);
     const plusLarge = Math.max(...lt.map((l) => (ctx.font = `${tt}px Titre`, ctx.measureText(l).width)));
-    if (haut + hauteur > bas || plusLarge > Math.max(760, (m.largeur ?? 640) + 120)) continue;
+    if (haut + hauteur > bas || plusLarge > Math.max(760, (m.largeur ?? 640) + 120) || (m.sous_une_ligne && ls.length > 1)) continue;
     ctx.textAlign = "center";
     ctx.fillStyle = NOIR;
     ctx.font = `${tt}px Titre`;

@@ -31,7 +31,17 @@
     "sr": "Kako da budeš šarmantan bez truda.",
     "pt-BR": "Como ser charmoso sem forçar.",
     "sk": "Ako byť šarmantný bez snahy.",
-    "es": "Cómo ser encantador sin esforzarte."
+    "es": "Cómo ser encantador sin esforzarte.",
+    "de": "Wie du charmant wirst, ohne es zu versuchen.",
+    "cs": "Jak být charismatický, aniž se snažíš.",
+    "lv": "Kā būt šarmantam, nemēģinot.",
+    "pl": "Jak być uroczym, nie próbując.",
+    "hr": "Kako biti šarmantan bez truda.",
+    "lt": "Kaip būti žavingam nesistengiant.",
+    "fr": "Comment être charmant sans essayer.",
+    "fi": "Näin olet hurmaava yrittämättä.",
+    "bg": "Как да си очарователен, без да се стараеш.",
+    "sv": "Så blir du charmig utan att försöka."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #charisma ",
@@ -42,7 +52,17 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -73,6 +93,36 @@
       },
       "es": {
         "titre": "CÓMO SER\nENCANTADOR\nSIN ESFORZARTE."
+      },
+      "de": {
+        "titre": "WIE DU CHARMANT\nWIRST, OHNE ES\nZU VERSUCHEN."
+      },
+      "cs": {
+        "titre": "JAK BÝT\nCHARISMATICKÝ,\nANIŽ SE SNAŽÍŠ."
+      },
+      "lv": {
+        "titre": "KĀ BŪT\nŠARMANTAM,\nNEMĒĢINOT."
+      },
+      "pl": {
+        "titre": "JAK BYĆ\nUROCZYM,\nNIE PRÓBUJĄC."
+      },
+      "hr": {
+        "titre": "KAKO BITI\nŠARMANTAN\nBEZ TRUDA."
+      },
+      "lt": {
+        "titre": "KAIP BŪTI\nŽAVINGAM\nNESISTENGIANT."
+      },
+      "fr": {
+        "titre": "COMMENT ÊTRE\nCHARMANT SANS\nESSAYER."
+      },
+      "fi": {
+        "titre": "NÄIN OLET\nHURMAAVA\nYRITTÄMÄTTÄ."
+      },
+      "bg": {
+        "titre": "КАК ДА СИ\nОЧАРОВАТЕЛЕН,\nБЕЗ ДА СЕ СТАРАЕШ."
+      },
+      "sv": {
+        "titre": "SÅ BLIR DU\nCHARMIG UTAN\nATT FÖRSÖKA."
       }
     },
     {
@@ -139,6 +189,76 @@
           "El barista. Su amiga. El conductor.",
           "El encanto es un hábito, no un show."
         ]
+      },
+      "de": {
+        "titre": "Sei zu allen herzlich.",
+        "paragraphes": [
+          "Die Barista. Ihre Freundin.\nDer Fahrer.",
+          "Charme ist eine Gewohnheit, keine Show."
+        ]
+      },
+      "cs": {
+        "titre": "Buď vřelý ke všem.",
+        "paragraphes": [
+          "K baristovi. K její kamarádce.\nK řidiči.",
+          "Šarm je zvyk, ne představení."
+        ]
+      },
+      "lv": {
+        "titre": "Esi sirsnīgs pret visiem.",
+        "paragraphes": [
+          "Kafejnīcas darbinieks. Viņas draugi.\nŠoferis.",
+          "Šarms ir ieradums, nevis šovs."
+        ]
+      },
+      "pl": {
+        "titre": "Bądź ciepły dla wszystkich.",
+        "paragraphes": [
+          "Dla baristy. Dla jej przyjaciółki.\nDla kierowcy.",
+          "Urok to nawyk, nie przedstawienie."
+        ]
+      },
+      "hr": {
+        "titre": "Budi topao prema svima.",
+        "paragraphes": [
+          "Prema baristi. Prema njezinoj prijateljici.\nPrema vozaču.",
+          "Šarm je navika, a ne predstava."
+        ]
+      },
+      "lt": {
+        "titre": "Būk šiltas su visais.",
+        "paragraphes": [
+          "Su barista. Su jos drauge.\nSu vairuotoju.",
+          "Žavesys yra įprotis, o ne šou."
+        ]
+      },
+      "fr": {
+        "titre": "Sois chaleureux avec tout le monde.",
+        "paragraphes": [
+          "Le barista. Son amie.\nLe chauffeur.",
+          "Le charme est une habitude, pas un spectacle."
+        ]
+      },
+      "fi": {
+        "titre": "Ole lämmin kaikille.",
+        "paragraphes": [
+          "Baristalle. Hänen ystävälleen.\nKuskille.",
+          "Viehätys on tapa, ei esitys."
+        ]
+      },
+      "bg": {
+        "titre": "Бъди топъл с всички.",
+        "paragraphes": [
+          "С бариста. С нейната приятелка.\nС шофьора.",
+          "Чарът е навик, не представление."
+        ]
+      },
+      "sv": {
+        "titre": "Var varm mot alla.",
+        "paragraphes": [
+          "Baristan. Hennes vän.\nChauffören.",
+          "Charm är en vana, inte en show."
+        ]
       }
     },
     {
@@ -195,6 +315,66 @@
         "titre": "Ríete con facilidad.",
         "paragraphes": [
           "No de la gente. Con ella."
+        ]
+      },
+      "de": {
+        "titre": "Lache leicht.",
+        "paragraphes": [
+          "Nicht über Menschen.\nMit ihnen."
+        ]
+      },
+      "cs": {
+        "titre": "Směj se snadno.",
+        "paragraphes": [
+          "Ne lidem.\nS nimi."
+        ]
+      },
+      "lv": {
+        "titre": "Smejies viegli.",
+        "paragraphes": [
+          "Nevis par cilvēkiem.\nKopā ar viņiem."
+        ]
+      },
+      "pl": {
+        "titre": "Śmiej się łatwo.",
+        "paragraphes": [
+          "Nie z ludzi.\nRazem z nimi."
+        ]
+      },
+      "hr": {
+        "titre": "Smij se lako.",
+        "paragraphes": [
+          "Ne ljudima.\nS njima."
+        ]
+      },
+      "lt": {
+        "titre": "Juokis lengvai.",
+        "paragraphes": [
+          "Ne iš žmonių.\nKartu su jais."
+        ]
+      },
+      "fr": {
+        "titre": "Rigole facilement.",
+        "paragraphes": [
+          "Pas des gens.\nAvec eux."
+        ]
+      },
+      "fi": {
+        "titre": "Naura helposti.",
+        "paragraphes": [
+          "Ei ihmisille.\nHeidän kanssaan."
+        ]
+      },
+      "bg": {
+        "titre": "Смей се леко.",
+        "paragraphes": [
+          "Не на хората.\nЗаедно с тях."
+        ]
+      },
+      "sv": {
+        "titre": "Skratta lätt.",
+        "paragraphes": [
+          "Inte åt människor.\nMed dem."
         ]
       }
     },
@@ -281,6 +461,96 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "Bemerke die gewöhnliche Schönheit.",
+        "avant": [
+          "Daumier malte müde Reisende\nin einem billigen Zugabteil\nund gab ihnen echte Würde."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Všímej si obyčejné krásy.",
+        "avant": [
+          "Daumier namaloval unavené cestující\nv levném vagonu\na dal jim opravdovou důstojnost."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Pamani ikdienas skaistumu.",
+        "avant": [
+          "Domjē gleznoja nogurušus ceļotājus\nlētā vilciena vagonā\nun deva viņiem īstu cieņu."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Zauważaj zwykłe piękno.",
+        "avant": [
+          "Daumier namalował zmęczonych podróżnych\nw tanim wagonie\ni dał im prawdziwą godność."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Primijeti običnu ljepotu.",
+        "avant": [
+          "Daumier je naslikao umorne putnike\nu jeftinom vagonu\ni dao im pravo dostojanstvo."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Pastebėk kasdienį grožį.",
+        "avant": [
+          "Daumier nutapė pavargusius keleivius\npigiame vagone\nir suteikė jiems tikrą orumą."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Remarque la beauté ordinaire.",
+        "avant": [
+          "Daumier a peint des voyageurs fatigués\ndans un wagon bon marché\net leur a donné une vraie dignité."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Huomaa arkinen kauneus.",
+        "avant": [
+          "Daumier maalasi väsyneitä matkustajia\nhalvassa junavaunussa\nja antoi heille todellisen arvokkuuden."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Забелязвай обикновената красота.",
+        "avant": [
+          "Домие нарисува уморени пътници\nв евтин влаков вагон\nи им даде истинско достойнство."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Lägg märke till vardagsskönheten.",
+        "avant": [
+          "Daumier målade trötta resenärer\ni en billig tågvagn\noch gav dem verklig värdighet."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -338,6 +608,66 @@
         "paragraphes": [
           "“Espera, ¿y luego qué dijo?”"
         ]
+      },
+      "de": {
+        "titre": "Frag nach den Details.",
+        "paragraphes": [
+          "„Moment, und was hat er\ndann gesagt?“"
+        ]
+      },
+      "cs": {
+        "titre": "Ptej se na detaily.",
+        "paragraphes": [
+          "„Počkej, a co pak\nřekl?“"
+        ]
+      },
+      "lv": {
+        "titre": "Pajautā par detaļām.",
+        "paragraphes": [
+          "„Pagaidi, un ko viņš\ntad teica?”"
+        ]
+      },
+      "pl": {
+        "titre": "Pytaj o szczegóły.",
+        "paragraphes": [
+          "„Czekaj, i co on\nwtedy powiedział?”"
+        ]
+      },
+      "hr": {
+        "titre": "Pitaj za detalje.",
+        "paragraphes": [
+          "„Čekaj, i što je\nonda rekao?”"
+        ]
+      },
+      "lt": {
+        "titre": "Klausk apie detales.",
+        "paragraphes": [
+          "„Palauk, o ką jis\ntada pasakė?”"
+        ]
+      },
+      "fr": {
+        "titre": "Demande les détails.",
+        "paragraphes": [
+          "« Attends, et alors\nqu'est-ce qu'il a dit ? »"
+        ]
+      },
+      "fi": {
+        "titre": "Kysy yksityiskohdista.",
+        "paragraphes": [
+          "”Odota, ja mitä hän\nsitten sanoi?”"
+        ]
+      },
+      "bg": {
+        "titre": "Питай за подробностите.",
+        "paragraphes": [
+          "„Чакай, и какво каза\nтой после?”"
+        ]
+      },
+      "sv": {
+        "titre": "Fråga om detaljerna.",
+        "paragraphes": [
+          "”Vänta, och vad sa han\nsen?”"
+        ]
       }
     },
     {
@@ -394,6 +724,66 @@
         "titre": "Da las gracias.",
         "paragraphes": [
           "Simple. A menudo. De verdad."
+        ]
+      },
+      "de": {
+        "titre": "Sag danke.",
+        "paragraphes": [
+          "Einfach. Oft. Ernst gemeint."
+        ]
+      },
+      "cs": {
+        "titre": "Říkej děkuju.",
+        "paragraphes": [
+          "Jednoduše. Často. Doopravdy."
+        ]
+      },
+      "lv": {
+        "titre": "Pasaki paldies.",
+        "paragraphes": [
+          "Vienkārši. Bieži. No sirds."
+        ]
+      },
+      "pl": {
+        "titre": "Mów dziękuję.",
+        "paragraphes": [
+          "Prosto. Często. Szczerze."
+        ]
+      },
+      "hr": {
+        "titre": "Reci hvala.",
+        "paragraphes": [
+          "Jednostavno. Često. Iskreno."
+        ]
+      },
+      "lt": {
+        "titre": "Sakyk ačiū.",
+        "paragraphes": [
+          "Paprastai. Dažnai. Nuoširdžiai."
+        ]
+      },
+      "fr": {
+        "titre": "Dis merci.",
+        "paragraphes": [
+          "Simple. Souvent. Sincère."
+        ]
+      },
+      "fi": {
+        "titre": "Sano kiitos.",
+        "paragraphes": [
+          "Yksinkertaisesti. Usein. Tosissaan."
+        ]
+      },
+      "bg": {
+        "titre": "Кажи благодаря.",
+        "paragraphes": [
+          "Просто. Често. Искрено."
+        ]
+      },
+      "sv": {
+        "titre": "Säg tack.",
+        "paragraphes": [
+          "Enkelt. Ofta. Menat."
         ]
       }
     },
@@ -461,6 +851,76 @@
           "El encanto es atención sin segundas intenciones.",
           "**Un niño quiere caer bien.**\n**A un hombre le cae bien la gente.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Charme ist Aufmerksamkeit\nohne Hintergedanken.",
+          "**Ein Junge will gemocht werden.**\n**Ein Mann mag Menschen.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Šarm je pozornost\nbez postranních úmyslů.",
+          "**Kluk se snaží být oblíbený.**\n**Muž má rád lidi.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Šarms ir uzmanība\nbez slēptiem nolūkiem.",
+          "**Zēns cenšas patikt.**\n**Vīram patīk cilvēki.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Urok to uwaga\nbez ukrytych intencji.",
+          "**Chłopiec chce się podobać.**\n**Mężczyzna lubi ludzi.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Šarm je pažnja\nbez skrivenog cilja.",
+          "**Dječak želi biti omiljen.**\n**Muškarac voli ljude.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Žavesys yra dėmesys\nbe paslėpto tikslo.",
+          "**Berniukas stengiasi patikti.**\n**Vyras mėgsta žmones.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Le charme, c'est de l'attention\nsans arrière-pensée.",
+          "**Un garçon cherche à plaire.**\n**Un homme aime les gens.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Viehätys on huomiota\nilman taka-ajatuksia.",
+          "**Poika yrittää miellyttää.**\n**Mies pitää ihmisistä.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Чарът е внимание\nбез задна цел.",
+          "**Момчето се старае да бъде харесано.**\n**Мъжът обича хората.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Charm är uppmärksamhet\nutan baktanke.",
+          "**En pojke försöker bli omtyckt.**\n**En man tycker om människor.**"
+        ]
       }
     },
     {
@@ -508,6 +968,56 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

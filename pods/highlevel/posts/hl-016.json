@@ -40,7 +40,8 @@
     "lt": "Kaip padaryti, kad ji jaustųsi saugi.",
     "fr": "Comment la faire se sentir en sécurité.",
     "fi": "Näin hän kokee olevansa turvassa.",
-    "bg": "Как да се чувства сигурна с теб."
+    "bg": "Как да се чувства сигурна с теб.",
+    "sv": "Så får du henne att känna sig trygg med dig."
   },
   "legendes": {
     "en": "#datingadvice #relationshipadvice #tipsformen ",
@@ -60,7 +61,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -118,6 +120,9 @@
       },
       "bg": {
         "titre": "КАК ДА СЕ ЧУВСТВА\nСИГУРНА\nС ТЕБ."
+      },
+      "sv": {
+        "titre": "SÅ FÅR DU HENNE\nATT KÄNNA SIG TRYGG\nMED DIG."
       }
     },
     {
@@ -247,6 +252,13 @@
           "Ако кажеш, че ще се обадиш в 8, обади се в 8.",
           "Спазените малки обещания градят голямо доверие."
         ]
+      },
+      "sv": {
+        "titre": "Gör det du sa att du skulle göra.",
+        "paragraphes": [
+          "Om du säger att du ringer klockan 8,\nså ringer du klockan 8.",
+          "Små löften som hålls bygger stort förtroende."
+        ]
       }
     },
     {
@@ -375,6 +387,13 @@
         "paragraphes": [
           "Когато е стресирана, не копирай енергията ѝ.",
           "Намали я. Бъди спокойствието в стаята."
+        ]
+      },
+      "sv": {
+        "titre": "Håll dig lugn när hon inte är det.",
+        "paragraphes": [
+          "När hon är stressad,\nmatcha inte hennes energi.",
+          "Sänk den. Var lugnet i rummet."
         ]
       }
     },
@@ -553,6 +572,16 @@
         "apres": [
           "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
         ]
+      },
+      "sv": {
+        "titre": "Dela ett stilla ögonblick.",
+        "avant": [
+          "Pissarro målade den här trädgården på vintern från sitt fönster i Paris.",
+          "Stå framför den tillsammans.\nDet behövs inga ord."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -681,6 +710,13 @@
         "paragraphes": [
           "Страховете ѝ, миналото ѝ, каквото ти е споделила: никога не го използвай срещу нея.",
           "Дори в кавга."
+        ]
+      },
+      "sv": {
+        "titre": "Håll hennes hemligheter säkra.",
+        "paragraphes": [
+          "Hennes rädslor, hennes förflutna, det hon berättade för dig:\nanvänd det aldrig mot henne.",
+          "Inte ens i ett gräl."
         ]
       }
     },
@@ -811,6 +847,13 @@
           "„Пиши ми, когато се прибереш.”",
           "Няколко думи, които казват повече от всеки комплимент."
         ]
+      },
+      "sv": {
+        "titre": "Se till att hon kommer hem säkert.",
+        "paragraphes": [
+          "”Skriv till mig när du är hemma.”",
+          "Några få ord som säger mer\nän någon komplimang."
+        ]
       }
     },
     {
@@ -940,6 +983,13 @@
           "Привлекателността печели вниманието ѝ. Сигурността запазва сърцето ѝ.",
           "**Момчето я вълнува.**\n**Мъжът ѝ дава спокойствие.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Attraktion får hennes uppmärksamhet.\nTrygghet behåller hennes hjärta.",
+          "**En pojke väcker spänning.**\n**En man ger frid.**"
+        ]
       }
     },
     {
@@ -1032,6 +1082,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

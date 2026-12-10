@@ -18,7 +18,9 @@
   "sr": "odakle ti zaista dolazi dopamin, rangirano. poslednji deo #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "hr": "odakle ti zapravo dolazi dopamin, rangirano. zadnji dio #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "bg": "откъде наистина идва допаминът ти, класирано. последна част #допамин #mentalmaxxing #tierlist #саморазвитие",
-  "nl": "waar je dopamine echt vandaan komt, gerankt. laatste deel #dopamine #mentalmaxxing #tierlist #zelfontwikkeling"
+  "nl": "waar je dopamine echt vandaan komt, gerankt. laatste deel #dopamine #mentalmaxxing #tierlist #zelfontwikkeling",
+  "cs": "odkud tvůj dopamin opravdu pochází, seřazeno. poslední díl #dopamin #mentalmaxxing #tierlist #seberozvoj",
+  "lt": "iš kur iš tikrųjų ateina tavo dopaminas, reitingas. paskutinė dalis #dopaminas #mentalmaxxing #tierlist #saviugda"
  },
  "couverture": {
   "mise": "classique",
@@ -45,7 +47,9 @@
    "sr": "odakle ti",
    "hr": "odakle ti",
    "bg": "откъде идва",
-   "nl": "waar je"
+   "nl": "waar je",
+   "cs": "odkud pochází",
+   "lt": "iš kur ateina"
   },
   "gros": {
    "en": "dopamine",
@@ -61,7 +65,9 @@
    "sr": "dopamin",
    "hr": "dopamin",
    "bg": "допаминът",
-   "nl": "dopamine"
+   "nl": "dopamine",
+   "cs": "tvůj dopamin",
+   "lt": "dopaminas"
   },
   "bas": {
    "en": "comes from (final)",
@@ -77,7 +83,9 @@
    "sr": "dolazi (finale)",
    "hr": "dolazi (finale)",
    "bg": "ти (финал)",
-   "nl": "vandaan komt (finale)"
+   "nl": "vandaan komt (finale)",
+   "cs": "(finále)",
+   "lt": "(finalas)"
   },
   "edition": {
    "en": "final part",
@@ -93,7 +101,9 @@
    "sr": "poslednji deo",
    "hr": "zadnji dio",
    "bg": "последна част",
-   "nl": "laatste deel"
+   "nl": "laatste deel",
+   "cs": "poslední díl",
+   "lt": "paskutinė dalis"
   },
   "par_langue": {
    "pt-BR": {
@@ -251,6 +261,30 @@
      ]
     },
     "mise": "collage"
+   },
+   "cs": {
+    "image": {
+     "src": "7686887215430896904/1",
+     "boite": [
+      300,
+      280,
+      420,
+      560
+     ]
+    },
+    "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -268,7 +302,9 @@
   "sr": "konačni poredak",
   "hr": "konačni poredak",
   "bg": "финалното класиране",
-  "nl": "de eindranking"
+  "nl": "de eindranking",
+  "cs": "finální pořadí",
+  "lt": "galutinis reitingas"
  },
  "pied": {
   "en": "what did all 3 parts miss?",
@@ -284,7 +320,9 @@
   "sr": "šta su sva 3 dela propustila?",
   "hr": "što su sva 3 dijela propustila?",
   "bg": "какво пропуснаха и 3-те части?",
-  "nl": "wat misten alle 3 de delen?"
+  "nl": "wat misten alle 3 de delen?",
+  "cs": "co všechny 3 díly vynechaly?",
+  "lt": "ką praleido visos 3 dalys?"
  },
  "rangs": [
   {
@@ -305,7 +343,9 @@
     "sr": "pravo, zarađeno",
     "hr": "pravo, zarađeno",
     "bg": "истинско, заслужено",
-    "nl": "echt, verdiend"
+    "nl": "echt, verdiend",
+    "cs": "skutečné, zasloužené",
+    "lt": "tikra, užsitarnauta"
    },
    "cases": [
     {
@@ -330,7 +370,9 @@
       "sr": "savladana|veština",
       "hr": "savladana|vještina",
       "bg": "да овладееш|умение",
-      "nl": "een skill|beheersen"
+      "nl": "een skill|beheersen",
+      "cs": "zvládnout|dovednost",
+      "lt": "įvaldyti|įgūdį"
      }
     },
     {
@@ -358,7 +400,9 @@
       "sr": "novi PR",
       "hr": "novi PR",
       "bg": "нов рекорд",
-      "nl": "een nieuw PR"
+      "nl": "een nieuw PR",
+      "cs": "nový rekord",
+      "lt": "naujas rekordas"
      }
     },
     {
@@ -383,7 +427,9 @@
       "sr": "dan|u prirodi",
       "hr": "dan|u prirodi",
       "bg": "ден сред|природата",
-      "nl": "een dag|in de natuur"
+      "nl": "een dag|in de natuur",
+      "cs": "den|v přírodě",
+      "lt": "diena|gamtoje"
      }
     }
    ]
@@ -406,7 +452,9 @@
     "sr": "jako",
     "hr": "jako",
     "bg": "силно",
-    "nl": "sterk"
+    "nl": "sterk",
+    "cs": "silné",
+    "lt": "stipru"
    },
    "cases": [
     {
@@ -431,7 +479,9 @@
       "sr": "dubok san",
       "hr": "dubok san",
       "bg": "дълбок сън",
-      "nl": "diepe slaap"
+      "nl": "diepe slaap",
+      "cs": "hluboký spánek",
+      "lt": "gilus miegas"
      }
     },
     {
@@ -456,7 +506,9 @@
       "sr": "šetnja",
       "hr": "šetnja",
       "bg": "разходка",
-      "nl": "wandelen"
+      "nl": "wandelen",
+      "cs": "chůze",
+      "lt": "vaikščiojimas"
      }
     },
     {
@@ -481,7 +533,9 @@
       "sr": "meditacija",
       "hr": "meditacija",
       "bg": "медитация",
-      "nl": "mediteren"
+      "nl": "mediteren",
+      "cs": "meditace",
+      "lt": "meditacija"
      }
     },
     {
@@ -506,7 +560,9 @@
       "sr": "hladan tuš",
       "hr": "hladan tuš",
       "bg": "студен душ",
-      "nl": "koude douche"
+      "nl": "koude douche",
+      "cs": "studená sprcha",
+      "lt": "šaltas dušas"
      }
     }
    ]
@@ -529,7 +585,9 @@
     "sr": "solidno",
     "hr": "solidno",
     "bg": "солидно",
-    "nl": "solide"
+    "nl": "solide",
+    "cs": "solidní",
+    "lt": "solidu"
    },
    "cases": [
     {
@@ -554,7 +612,9 @@
       "sr": "dobra hrana",
       "hr": "dobra hrana",
       "bg": "хубава храна",
-      "nl": "goed eten"
+      "nl": "goed eten",
+      "cs": "dobré jídlo",
+      "lt": "geras maistas"
      }
     },
     {
@@ -579,7 +639,9 @@
       "sr": "vinil",
       "hr": "vinil",
       "bg": "винил",
-      "nl": "vinyl"
+      "nl": "vinyl",
+      "cs": "vinyl",
+      "lt": "vinilas"
      }
     },
     {
@@ -604,7 +666,9 @@
       "sr": "kuvanje",
       "hr": "kuhanje",
       "bg": "готвене",
-      "nl": "koken"
+      "nl": "koken",
+      "cs": "vaření",
+      "lt": "gaminimas"
      }
     },
     {
@@ -629,7 +693,9 @@
       "sr": "vreme s ljubimcem",
       "hr": "vrijeme s ljubimcem",
       "bg": "време с любимец",
-      "nl": "tijd met je huisdier"
+      "nl": "tijd met je huisdier",
+      "cs": "čas s mazlíčkem",
+      "lt": "laikas su augintiniu"
      }
     }
    ]
@@ -652,7 +718,9 @@
     "sr": "neutralno",
     "hr": "neutralno",
     "bg": "неутрално",
-    "nl": "neutraal"
+    "nl": "neutraal",
+    "cs": "neutrální",
+    "lt": "neutralu"
    },
    "cases": [
     {
@@ -677,7 +745,9 @@
       "sr": "filmovi",
       "hr": "filmovi",
       "bg": "филми",
-      "nl": "films"
+      "nl": "films",
+      "cs": "filmy",
+      "lt": "filmai"
      }
     },
     {
@@ -702,7 +772,9 @@
       "sr": "kafa",
       "hr": "kava",
       "bg": "кафе",
-      "nl": "koffie"
+      "nl": "koffie",
+      "cs": "káva",
+      "lt": "kava"
      }
     },
     {
@@ -727,7 +799,9 @@
       "sr": "šoping",
       "hr": "šoping",
       "bg": "пазаруване",
-      "nl": "shoppen"
+      "nl": "shoppen",
+      "cs": "nakupování",
+      "lt": "apsipirkinėjimas"
      }
     },
     {
@@ -752,7 +826,9 @@
       "sr": "espreso",
       "hr": "espresso",
       "bg": "еспресо",
-      "nl": "espresso"
+      "nl": "espresso",
+      "cs": "espresso",
+      "lt": "espresas"
      }
     }
    ]
@@ -775,7 +851,9 @@
     "sr": "jeftino",
     "hr": "jeftino",
     "bg": "евтино",
-    "nl": "goedkoop"
+    "nl": "goedkoop",
+    "cs": "levné",
+    "lt": "pigu"
    },
    "cases": [
     {
@@ -800,7 +878,9 @@
       "sr": "youtube",
       "hr": "youtube",
       "bg": "youtube",
-      "nl": "youtube"
+      "nl": "youtube",
+      "cs": "youtube",
+      "lt": "youtube"
      }
     },
     {
@@ -825,7 +905,9 @@
       "sr": "lajkovi",
       "hr": "lajkovi",
       "bg": "лайкове",
-      "nl": "likes"
+      "nl": "likes",
+      "cs": "lajky",
+      "lt": "laikai"
      }
     },
     {
@@ -850,7 +932,9 @@
       "sr": "brza hrana",
       "hr": "junk food",
       "bg": "боклучава храна",
-      "nl": "junkfood"
+      "nl": "junkfood",
+      "cs": "junk food",
+      "lt": "greitas maistas"
      }
     },
     {
@@ -875,7 +959,9 @@
       "sr": "gejming",
       "hr": "gaming",
       "bg": "гейминг",
-      "nl": "gamen"
+      "nl": "gamen",
+      "cs": "hraní her",
+      "lt": "žaidimai"
      }
     }
    ]
@@ -899,7 +985,9 @@
    "sr": "beskorisno",
    "hr": "beskorisno",
    "bg": "безполезно",
-   "nl": "nutteloos"
+   "nl": "nutteloos",
+   "cs": "k ničemu",
+   "lt": "beprasmiška"
   },
   "cases": [
    {
@@ -924,7 +1012,9 @@
      "sr": "beskrajni rilsi",
      "hr": "beskrajni reelsi",
      "bg": "безкрайни рийлс",
-     "nl": "eindeloze reels"
+     "nl": "eindeloze reels",
+     "cs": "nekonečné reels",
+     "lt": "begaliniai reels"
     }
    },
    {
@@ -949,7 +1039,9 @@
      "sr": "aplikacije za klađenje",
      "hr": "kladionice",
      "bg": "апове за залози",
-     "nl": "gok-apps"
+     "nl": "gok-apps",
+     "cs": "sázkové appky",
+     "lt": "lažybų|programėlės"
     }
    },
    {
@@ -974,7 +1066,9 @@
      "sr": "skrolovanje u 3h",
      "hr": "skrolanje u 3h",
      "bg": "скролване|в 3 ч.",
-     "nl": "scrollen om 3u"
+     "nl": "scrollen om 3u",
+     "cs": "scrollování|ve 3 ráno",
+     "lt": "skrolinimas|3 nakties"
     }
    },
    {
@@ -999,7 +1093,9 @@
      "sr": "tvoj izbor|(komentar)",
      "hr": "tvoj izbor|(komentar)",
      "bg": "твоят вариант|(коментар)",
-     "nl": "jouw optie|(comment)"
+     "nl": "jouw optie|(comment)",
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentuok)"
     }
    }
   ]

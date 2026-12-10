@@ -1,0 +1,466 @@
+{
+ "id": "pg-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+  "vues": 75100,
+  "publie_le": "2026-11-15",
+  "accroche": "10 missioni da fare da sola quest’inverno (a primavera, non sarai più la stessa):"
+ },
+ "titre": {
+  "it": "10 missioni da fare da sola quest’inverno",
+  "en": "10 missions to do alone this winter",
+  "hu": "10 küldetés egyedül erre a télre",
+  "sr": "10 misija koje da uradiš sama ove zime",
+  "pt-BR": "10 missões para fazer sozinha até março",
+  "ro": "10 misiuni de făcut singură iarna asta",
+  "tr": "Bu kış tek başına yapılacak 10 görev"
+ },
+ "legendes": {
+  "it": "10 missioni da fare da sola quest’inverno ❄️ quale non faresti mai? #sfida #inverno #disciplina #crescitapersonale",
+  "en": "10 missions to do alone this winter ❄️ which one would you never do? #challenge #winter #discipline #selfgrowth",
+  "hu": "10 küldetés egyedül erre a télre ❄️ melyiket nem csinálnád soha? #kihívás #tél #fegyelem #önfejlesztés",
+  "sr": "10 misija koje da uradiš sama ove zime ❄️ koju nikad ne bi uradila? #izazov #zima #disciplina #ličnirazvoj",
+  "pt-BR": "10 missões para fazer sozinha até março 🔥 qual você nunca faria? #desafio #disciplina #crescimentopessoal #metas",
+  "ro": "10 misiuni de făcut singură iarna asta ❄️ pe care n-ai face-o niciodată? #provocare #iarna #disciplina #dezvoltarepersonala",
+  "tr": "Bu kış tek başına yapılacak 10 görev ❄️ hangisini asla yapmazdın? #meydanokuma #kış #disiplin #kişiselgelişim"
+ },
+ "musique": {
+  "titre": "silence",
+  "url": "https://www.tiktok.com/music/silence-7168245846058731522"
+ },
+ "notes": "Remake du 09/12 (manifeste, rang 6, 75 k ; la boîte en timeout). SES 12 pages au pixel près (veille du 09/12, slides via Apify), son texte effacé et réécrit à ses tailles, mesurées page par page sur la largeur de ses titres (ses photos n'ont pas toutes le même cadrage : titres 55,2 à 55,8 px, texte 0,9 fois le titre). Sa mission 2 (BedOut, sa CAPTURE de téléphone à droite) devient la mission Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12) ; la capture est effacée avec son texte. Sa mission 3 « zero zuccheri aggiunti » (le calo delle 4 qui sparisce) touche au corps : jamais de conseil de santé, elle devient « zero acquisti online fino al 1° marzo », même structure. Sa fin « mancano 4 mesi » devient « 3 mesi » (on est en décembre). En pt-BR, décembre est l’été : « até março », ni froid ni hiver ni patinoire. En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
+ "images": {
+  "images/source/7708394752315641120/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 1
+  },
+  "images/source/7708394752315641120/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 2
+  },
+  "images/source/7708394752315641120/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 3
+  },
+  "images/source/7708394752315641120/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 4
+  },
+  "images/source/7708394752315641120/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 5
+  },
+  "images/source/7708394752315641120/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 6
+  },
+  "images/source/7708394752315641120/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 7
+  },
+  "images/source/7708394752315641120/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 8
+  },
+  "images/source/7708394752315641120/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 9
+  },
+  "images/source/7708394752315641120/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 10
+  },
+  "images/source/7708394752315641120/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 11
+  },
+  "images/source/7708394752315641120/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7708394752315641120",
+   "slide": 12
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708394752315641120/1.jpg",
+   "efface": [
+    [
+     89,
+     612,
+     690,
+     225
+    ]
+   ],
+   "bloc": {
+    "x": 107,
+    "y": 630,
+    "bas": 813,
+    "largeur": 677,
+    "taille": 56.3,
+    "pas": 1.18,
+    "para": 0,
+    "ancre": "centre",
+    "limite": 1000
+   },
+   "it": "**10 missioni da fare da sola**\nquest’inverno (a primavera,\nnon sarai più la stessa):",
+   "en": "**10 missions to do alone** this winter (by spring, you won’t be the same):",
+   "hu": "**10 küldetés egyedül** erre a télre (tavaszra már nem leszel ugyanaz):",
+   "sr": "**10 misija koje da uradiš sama** ove zime (do proleća nećeš biti ista):",
+   "pt-BR": "**10 missões para fazer sozinha** até março (em abril, você não vai ser a mesma):",
+   "ro": "**10 misiuni de făcut singură** iarna asta (până în primăvară, nu vei mai fi aceeași):",
+   "tr": "Bu kış **tek başına yapılacak 10 görev** (bahara kadar aynı kişi olmayacaksın):"
+  },
+  {
+   "image": "images/source/7708394752315641120/2.jpg",
+   "efface": [
+    [
+     59,
+     407,
+     942,
+     644
+    ]
+   ],
+   "bloc": {
+    "x": 77,
+    "y": 425,
+    "bas": 1033,
+    "largeur": 906,
+    "taille": 49.6,
+    "tailleTitre": 55.2,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49,
+    "ancre": "bas",
+    "limite": 1044
+   },
+   "it": "## **1. Camminare 30 minuti fuori\nogni mattina**\n\nAnche sotto la pioggia, anche a 2 gradi.\n\nBerretto, cuffie, ed esci prima del caffè.\n\nLa prima settimana, ti lamenti a ogni passo.\n\nA febbraio, è il tuo momento preferito\ndella giornata.",
+   "en": "## **1. Walk outside for 30 minutes every morning**\n\nEven in the rain, even at 35°F.\n\nBeanie, headphones, and out the door before coffee.\n\nThe first week, you complain with every step.\n\nBy February, it’s your favorite part of the day.",
+   "hu": "## **1. Minden reggel 30 perc séta a szabadban**\n\nEsőben is, 2 fokban is.\n\nSapka, fülhallgató, és indulás még a kávé előtt.\n\nAz első héten minden lépésnél panaszkodsz.\n\nFebruárra ez lesz a nap kedvenc része.",
+   "sr": "## **1. Šetaj 30 minuta napolju svako jutro**\n\nČak i po kiši, čak i na 2 stepena.\n\nKapa, slušalice, i izlaziš pre kafe.\n\nPrve nedelje se žališ na svakom koraku.\n\nU februaru ti je to omiljeni deo dana.",
+   "pt-BR": "## **1. Caminhar 30 minutos lá fora toda manhã**\n\nMesmo com chuva, mesmo no calor.\n\nGorro, fone, e sai antes do café.\n\nNa primeira semana, você reclama a cada passo.\n\nEm fevereiro, é o seu momento favorito do dia.",
+   "ro": "## **1. Mers 30 de minute afară în fiecare dimineață**\n\nChiar și pe ploaie, chiar și la 2 grade.\n\nCăciulă, căști, și ieși înainte de cafea.\n\nÎn prima săptămână, te plângi la fiecare pas.\n\nÎn februarie, e momentul tău preferat din zi.",
+   "tr": "## **1. Her sabah 30 dakika dışarıda yürü**\n\nYağmurda bile, 2 derecede bile.\n\nBere, kulaklık ve kahveden önce çık.\n\nİlk hafta her adımda şikâyet edersin.\n\nŞubatta günün en sevdiğin anı olur."
+  },
+  {
+   "image": "images/source/7708394752315641120/3.jpg",
+   "efface": [
+    [
+     102,
+     162,
+     960,
+     902
+    ]
+   ],
+   "bloc": {
+    "x": 120,
+    "y": 180,
+    "bas": 1040,
+    "largeur": 900,
+    "taille": 49.6,
+    "tailleTitre": 55.2,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49,
+    "ancre": "bas",
+    "limite": 1051
+   },
+   "sophia": {},
+   "it": "## **2. Svegliarti alle 5\nper tutto l’inverno**\n\nAnche la domenica, quando è ancora buio pesto.\n\nAlle 7, hai già avuto 2 ore tutte per te.\n\nIo i primi dieci minuti li passo a imparare qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
+   "en": "## **2. Wake up at 5 all winter**\n\nEven on Sundays, when it’s still pitch dark.\n\nBy 7, you’ve already had 2 hours all to yourself.\n\nI spend the first ten minutes learning something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
+   "hu": "## **2. Kelj 5-kor egész télen**\n\nVasárnap is, amikor még koromsötét van.\n\n7-re már 2 órád volt csak magadra.\n\nÉn az első tíz percben tanulok valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
+   "sr": "## **2. Ustaj u 5 cele zime**\n\nČak i nedeljom, kad je još mrkli mrak.\n\nDo 7 si već imala 2 sata samo za sebe.\n\nJa prvih deset minuta učim nešto novo sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
+   "pt-BR": "## **2. Acordar às 5 até março**\n\nAté no domingo, quando ainda está um breu.\n\nÀs 7, você já teve 2 horas só para você.\n\nEu passo os primeiros dez minutos aprendendo algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
+   "ro": "## **2. Trezește-te la 5 toată iarna**\n\nChiar și duminica, când e încă beznă.\n\nLa 7, ai avut deja 2 ore doar pentru tine.\n\nEu primele zece minute le petrec învățând ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
+   "tr": "## **2. Bütün kış saat 5’te uyan**\n\nPazar günü bile, hâlâ zifiri karanlıkken.\n\nSaat 7’de, zaten 2 saatin sadece sana ait oldu.\n\nBen ilk on dakikayı Sophia uygulamasıyla bir şey öğrenerek geçiriyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test."
+  },
+  {
+   "image": "images/source/7708394752315641120/4.jpg",
+   "efface": [
+    [
+     103,
+     360,
+     952,
+     703
+    ]
+   ],
+   "bloc": {
+    "x": 121,
+    "y": 378,
+    "bas": 1045,
+    "largeur": 916,
+    "taille": 49.4,
+    "tailleTitre": 55,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 48.8,
+    "ancre": "bas",
+    "limite": 1055
+   },
+   "it": "## **3. Zero acquisti online fino\nal 1° marzo**\n\nAnche a Natale, nemmeno un\npacco per te.\n\nAlla vigilia, tutta la famiglia ti\nguarda strano.\n\nA metà gennaio, non apri più i siti per noia.\n\nE l’ansia del conto a fine mese sparisce.",
+   "en": "## **3. No online shopping until March 1**\n\nNot even at Christmas, not a single package for yourself.\n\nOn Christmas Eve, your whole family looks at you funny.\n\nBy mid-January, you stop opening shopping sites out of boredom.\n\nAnd the end-of-month bank anxiety disappears.",
+   "hu": "## **3. Semmi online vásárlás március 1-ig**\n\nKarácsonykor sem, egyetlen csomag sem magadnak.\n\nSzenteste az egész család furcsán néz rád.\n\nJanuár közepére már nem nyitod meg unalomból a webshopokat.\n\nÉs eltűnik a hó végi számlaszorongás.",
+   "sr": "## **3. Nula onlajn kupovine do 1. marta**\n\nNi za Božić, nijedan paket za sebe.\n\nNa Badnje veče cela porodica te čudno gleda.\n\nDo sredine januara više ne otvaraš sajtove iz dosade.\n\nI nestaje strah od računa na kraju meseca.",
+   "pt-BR": "## **3. Zero compras online até 1º de março**\n\nNem no Natal, nenhum pacote para você.\n\nNa véspera, a família inteira te olha estranho.\n\nNa metade de janeiro, você já não abre os sites por tédio.\n\nE a ansiedade com a fatura no fim do mês some.",
+   "ro": "## **3. Zero cumpărături online până la 1 martie**\n\nNici de Crăciun, niciun colet pentru tine.\n\nÎn Ajun, toată familia se uită ciudat la tine.\n\nPe la jumătatea lui ianuarie, nu mai deschizi site-urile de plictiseală.\n\nȘi dispare stresul extrasului de la final de lună.",
+   "tr": "## **3. 1 Mart’a kadar sıfır online alışveriş**\n\nYılbaşında bile, kendine tek bir paket yok.\n\nYılbaşı gecesi bütün aile sana tuhaf tuhaf bakar.\n\nOcak ortasında artık can sıkıntısından alışveriş sitelerini açmazsın.\n\nVe ay sonu ekstre kaygısı kaybolur."
+  },
+  {
+   "image": "images/source/7708394752315641120/5.jpg",
+   "efface": [
+    [
+     42,
+     421,
+     997,
+     574
+    ]
+   ],
+   "bloc": {
+    "x": 60,
+    "y": 439,
+    "bas": 977,
+    "largeur": 961,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1037
+   },
+   "it": "## **4. Niente telefono prima delle 10**\n\nFino a primavera, anche in settimana.\n\nDorme in un’altra stanza, in modalità aereo.\n\nI primi giorni ti senti tagliata fuori dal mondo.\n\nPoi capisci che alle 8 nessuno\naveva bisogno di te.",
+   "en": "## **4. No phone before 10 a.m.**\n\nUntil spring, even on weekdays.\n\nIt sleeps in another room, in airplane mode.\n\nThe first few days, you feel cut off from the world.\n\nThen you realize nobody needed you at 8.",
+   "hu": "## **4. Semmi telefon 10 óra előtt**\n\nTavaszig, hétköznap is.\n\nEgy másik szobában alszik, repülő módban.\n\nAz első napokban úgy érzed, el vagy vágva a világtól.\n\nAztán rájössz, hogy reggel 8-kor senkinek sem volt rád szüksége.",
+   "sr": "## **4. Bez telefona pre 10**\n\nDo proleća, čak i radnim danima.\n\nSpava u drugoj sobi, u režimu rada u avionu.\n\nPrvih dana se osećaš odsečeno od sveta.\n\nOnda shvatiš da u 8 nikome nisi bila potrebna.",
+   "pt-BR": "## **4. Nada de celular antes das 10**\n\nAté março, mesmo em dia de semana.\n\nEle dorme em outro cômodo, no modo avião.\n\nNos primeiros dias, você se sente isolada do mundo.\n\nDepois percebe que às 8 ninguém precisava de você.",
+   "ro": "## **4. Fără telefon înainte de 10**\n\nPână în primăvară, chiar și în timpul săptămânii.\n\nDoarme în altă cameră, în modul avion.\n\nPrimele zile te simți ruptă de lume.\n\nApoi înțelegi că la 8 nu avea nimeni nevoie de tine.",
+   "tr": "## **4. Saat 10’dan önce telefon yok**\n\nBahara kadar, hafta içi bile.\n\nBaşka bir odada, uçak modunda uyur.\n\nİlk günler dünyadan kopmuş gibi hissedersin.\n\nSonra anlarsın ki saat 8’de kimsenin sana ihtiyacı yokmuş."
+  },
+  {
+   "image": "images/source/7708394752315641120/6.jpg",
+   "efface": [
+    [
+     110,
+     426,
+     948,
+     584
+    ]
+   ],
+   "bloc": {
+    "x": 128,
+    "y": 444,
+    "bas": 992,
+    "largeur": 912,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1047
+   },
+   "it": "## **5. Un weekend da sola al mare,\nfuori stagione**\n\nUna camera economica, una spiaggia vuota.\n\nCammini 2 ore controvento.\n\nLa sera, una zuppa, un libro e a letto.\n\nTorni con la testa completamente sgombra.",
+   "en": "## **5. A weekend alone at the beach, off-season**\n\nA cheap room, an empty beach.\n\nYou walk for 2 hours into the wind.\n\nAt night, soup, a book, and bed.\n\nYou come back with a completely clear head.",
+   "hu": "## **5. Egy hétvége egyedül a tengerparton, szezonon kívül**\n\nEgy olcsó szoba, egy üres part.\n\n2 órát sétálsz a széllel szemben.\n\nEste egy leves, egy könyv, és ágy.\n\nTeljesen kitisztult fejjel jössz haza.",
+   "sr": "## **5. Vikend sama na moru, van sezone**\n\nJeftina soba, prazna plaža.\n\nŠetaš 2 sata uz vetar.\n\nUveče supa, knjiga i u krevet.\n\nVraćaš se potpuno bistre glave.",
+   "pt-BR": "## **5. Um fim de semana sozinha numa cidade pequena**\n\nUm quarto barato, uma rua tranquila.\n\nVocê caminha 2 horas sem destino.\n\nÀ noite, uma sopa, um livro e cama.\n\nVocê volta com a cabeça completamente leve.",
+   "ro": "## **5. Un weekend singură la mare, în extrasezon**\n\nO cameră ieftină, o plajă goală.\n\nMergi 2 ore împotriva vântului.\n\nSeara, o supă, o carte și la culcare.\n\nTe întorci cu mintea complet limpede.",
+   "tr": "## **5. Sezon dışı, tek başına bir deniz hafta sonu**\n\nUcuz bir oda, bomboş bir sahil.\n\nRüzgâra karşı 2 saat yürürsün.\n\nAkşam bir çorba, bir kitap ve yatak.\n\nKafan tamamen boşalmış olarak dönersin."
+  },
+  {
+   "image": "images/source/7708394752315641120/7.jpg",
+   "efface": [
+    [
+     77,
+     429,
+     893,
+     516
+    ]
+   ],
+   "bloc": {
+    "x": 95,
+    "y": 447,
+    "bas": 927,
+    "largeur": 857,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1016
+   },
+   "it": "## **6. Leggere 6 libri entro fine marzo**\n\n20 pagine ogni sera, sotto il piumone.\n\nCol primo, ti addormenti a pagina 5.\n\nIl terzo lo finisci in 4 giorni.\n\nCol sesto, non scrolli più a letto.",
+   "en": "## **6. Read 6 books by the end of March**\n\n20 pages every night, under the duvet.\n\nWith the first one, you fall asleep on page 5.\n\nThe third one, you finish in 4 days.\n\nBy the sixth, you no longer scroll in bed.",
+   "hu": "## **6. Olvass el 6 könyvet március végéig**\n\nMinden este 20 oldal, a paplan alatt.\n\nAz elsőnél az 5. oldalon elalszol.\n\nA harmadikat 4 nap alatt befejezed.\n\nA hatodiknál már nem görgetsz az ágyban.",
+   "sr": "## **6. Pročitaj 6 knjiga do kraja marta**\n\n20 strana svako veče, ispod jorgana.\n\nUz prvu zaspiš na 5. strani.\n\nTreću završiš za 4 dana.\n\nUz šestu više ne skroluješ u krevetu.",
+   "pt-BR": "## **6. Ler 6 livros até o fim de março**\n\n20 páginas toda noite, antes de dormir.\n\nNo primeiro, você dorme na página 5.\n\nO terceiro você termina em 4 dias.\n\nNo sexto, você já não rola o feed na cama.",
+   "ro": "## **6. Citește 6 cărți până la sfârșitul lui martie**\n\n20 de pagini în fiecare seară, sub plapumă.\n\nLa prima, adormi la pagina 5.\n\nPe a treia o termini în 4 zile.\n\nLa a șasea, nu mai dai scroll în pat.",
+   "tr": "## **6. Mart sonuna kadar 6 kitap oku**\n\nHer akşam yorganın altında 20 sayfa.\n\nİlkinde 5. sayfada uyuyakalırsın.\n\nÜçüncüsünü 4 günde bitirirsin.\n\nAltıncıda artık yatakta ekran kaydırmazsın."
+  },
+  {
+   "image": "images/source/7708394752315641120/8.jpg",
+   "efface": [
+    [
+     149,
+     431,
+     909,
+     574
+    ]
+   ],
+   "bloc": {
+    "x": 167,
+    "y": 449,
+    "bas": 987,
+    "largeur": 873,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1023
+   },
+   "it": "## **7. Una vera zuppa fatta in casa\nogni domenica**\n\nZucca, porri, lenticchie, niente di speciale.\n\nNe fai per 4 cene.\n\nBasta piatti pronti dopo il lavoro.\n\nA marzo sai 15 ricette a memoria.",
+   "en": "## **7. A real homemade soup every Sunday**\n\nSquash, leeks, lentils, nothing fancy.\n\nYou make enough for 4 dinners.\n\nNo more ready meals after work.\n\nBy March, you know 15 recipes by heart.",
+   "hu": "## **7. Egy igazi házi leves minden vasárnap**\n\nSütőtök, póréhagyma, lencse, semmi különös.\n\n4 vacsorára elég.\n\nVége a készételeknek munka után.\n\nMárciusra 15 receptet tudsz fejből.",
+   "sr": "## **7. Prava domaća supa svake nedelje**\n\nBundeva, praziluk, sočivo, ništa posebno.\n\nNapraviš za 4 večere.\n\nKraj gotovim jelima posle posla.\n\nDo marta znaš 15 recepata napamet.",
+   "pt-BR": "## **7. Uma comida caseira de verdade todo domingo**\n\nAbóbora, alho-poró, lentilha, nada de especial.\n\nVocê faz para 4 jantares.\n\nChega de comida pronta depois do trabalho.\n\nEm março, você sabe 15 receitas de cor.",
+   "ro": "## **7. O supă adevărată făcută în casă în fiecare duminică**\n\nDovleac, praz, linte, nimic special.\n\nFaci pentru 4 cine.\n\nGata cu mâncarea gata făcută după muncă.\n\nÎn martie știi 15 rețete pe de rost.",
+   "tr": "## **7. Her pazar ev yapımı gerçek bir çorba**\n\nBalkabağı, pırasa, mercimek, özel bir şey değil.\n\n4 akşam yemeğine yetecek kadar yaparsın.\n\nİşten sonra hazır yemeğe son.\n\nMartta 15 tarifi ezbere bilirsin."
+  },
+  {
+   "image": "images/source/7708394752315641120/9.jpg",
+   "efface": [
+    [
+     175,
+     415,
+     883,
+     643
+    ]
+   ],
+   "bloc": {
+    "x": 193,
+    "y": 433,
+    "bas": 1040,
+    "largeur": 847,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1051
+   },
+   "it": "## **8. Un museo da sola, una\ndomenica al mese**\n\nNessuno che ti mette fretta.\n\nResti 20 minuti davanti a un solo quadro.\n\nScrivi su un quaderno\nquello che ti piace.\n\nEsci con la testa piena di idee.",
+   "en": "## **8. A museum alone, one Sunday a month**\n\nNobody rushing you.\n\nYou stay 20 minutes in front of a single painting.\n\nYou write down what you like in a notebook.\n\nYou leave with your head full of ideas.",
+   "hu": "## **8. Egy múzeum egyedül, havonta egy vasárnap**\n\nSenki nem siettet.\n\n20 percig állsz egyetlen festmény előtt.\n\nEgy füzetbe leírod, ami tetszik.\n\nÖtletekkel teli fejjel jössz ki.",
+   "sr": "## **8. Muzej sama, jedne nedelje mesečno**\n\nNiko te ne požuruje.\n\nStojiš 20 minuta ispred jedne jedine slike.\n\nU svesku zapisuješ ono što ti se dopada.\n\nIzlaziš glave pune ideja.",
+   "pt-BR": "## **8. Um museu sozinha, um domingo por mês**\n\nNinguém te apressando.\n\nVocê fica 20 minutos diante de um único quadro.\n\nAnota num caderno o que você gosta.\n\nSai com a cabeça cheia de ideias.",
+   "ro": "## **8. Un muzeu singură, o duminică pe lună**\n\nNimeni nu te grăbește.\n\nStai 20 de minute în fața unui singur tablou.\n\nNotezi într-un caiet ce-ți place.\n\nIeși cu capul plin de idei.",
+   "tr": "## **8. Ayda bir pazar, tek başına bir müze**\n\nSeni acele ettiren kimse yok.\n\nTek bir tablonun önünde 20 dakika durursun.\n\nBeğendiklerini bir deftere yazarsın.\n\nKafan fikirlerle dolu çıkarsın."
+  },
+  {
+   "image": "images/source/7708394752315641120/10.jpg",
+   "efface": [
+    [
+     125,
+     414,
+     889,
+     633
+    ]
+   ],
+   "bloc": {
+    "x": 143,
+    "y": 432,
+    "bas": 1029,
+    "largeur": 853,
+    "taille": 50,
+    "tailleTitre": 55.6,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.4,
+    "ancre": "bas",
+    "limite": 1039
+   },
+   "it": "## **9. Zero serie TV fino a primavera**\n\nNemmeno un episodio, neanche\ndurante le feste.\n\nLe prime sere sembrano infinite.\n\nAllora disegni, scrivi, chiami le amiche.\n\nA marzo hai imparato qualcosa invece di\nfinire 4 stagioni.",
+   "en": "## **9. No TV shows until spring**\n\nNot a single episode, not even over the holidays.\n\nThe first evenings feel endless.\n\nSo you draw, write, call your friends.\n\nBy March, you’ve learned something instead of finishing 4 seasons.",
+   "hu": "## **9. Semmi sorozat tavaszig**\n\nEgyetlen rész sem, az ünnepek alatt sem.\n\nAz első esték végtelennek tűnnek.\n\nÚgyhogy rajzolsz, írsz, felhívod a barátnőidet.\n\nMárciusra tanultál valamit ahelyett, hogy végignéztél volna 4 évadot.",
+   "sr": "## **9. Nula serija do proleća**\n\nNi jedna epizoda, čak ni za praznike.\n\nPrve večeri deluju beskrajno.\n\nOnda crtaš, pišeš, zoveš drugarice.\n\nDo marta si naučila nešto umesto da završiš 4 sezone.",
+   "pt-BR": "## **9. Zero séries até março**\n\nNem um episódio, nem nas festas.\n\nAs primeiras noites parecem infinitas.\n\nEntão você desenha, escreve, liga para as amigas.\n\nEm março, você aprendeu algo em vez de terminar 4 temporadas.",
+   "ro": "## **9. Zero seriale până în primăvară**\n\nNiciun episod, nici măcar de sărbători.\n\nPrimele seri par nesfârșite.\n\nAșa că desenezi, scrii, îți suni prietenele.\n\nÎn martie ai învățat ceva în loc să termini 4 sezoane.",
+   "tr": "## **9. Bahara kadar sıfır dizi**\n\nTek bir bölüm bile yok, bayramlarda bile.\n\nİlk akşamlar bitmek bilmez.\n\nO zaman çizersin, yazarsın, arkadaşlarını ararsın.\n\nMartta 4 sezon bitirmek yerine bir şey öğrenmiş olursun."
+  },
+  {
+   "image": "images/source/7708394752315641120/11.jpg",
+   "efface": [
+    [
+     96,
+     430,
+     962,
+     515
+    ]
+   ],
+   "bloc": {
+    "x": 114,
+    "y": 448,
+    "bas": 927,
+    "largeur": 926,
+    "taille": 50.1,
+    "tailleTitre": 55.8,
+    "pas": 1.19,
+    "pasTitre": 1.286,
+    "para": 49.5,
+    "ancre": "bas",
+    "limite": 1076
+   },
+   "it": "## **10. Andare a pattinare da sola 5 volte**\n\nLa prima volta, non molli il bordo.\n\nCadi, e non importa a nessuno.\n\nAlla terza, fai un giro senza tenerti.\n\nAlla quinta, ridi da sola mentre scivoli.",
+   "en": "## **10. Go ice skating alone 5 times**\n\nThe first time, you don’t let go of the wall.\n\nYou fall, and nobody cares.\n\nBy the third, you do a lap without holding on.\n\nBy the fifth, you laugh to yourself as you glide.",
+   "hu": "## **10. Menj el egyedül korcsolyázni 5-ször**\n\nElőször el sem engeded a palánkot.\n\nElesel, és senkit sem érdekel.\n\nA harmadiknál már kapaszkodás nélkül mész egy kört.\n\nAz ötödiknél magadban nevetsz, ahogy siklasz.",
+   "sr": "## **10. Idi sama na klizanje 5 puta**\n\nPrvi put se ne puštaš od ograde.\n\nPadneš, i nikoga nije briga.\n\nTreći put napraviš krug bez pridržavanja.\n\nPeti put se smeješ sama dok klizaš.",
+   "pt-BR": "## **10. Andar de patins sozinha 5 vezes**\n\nNa primeira vez, você não larga o corrimão.\n\nVocê cai, e ninguém liga.\n\nNa terceira, dá uma volta sem se segurar.\n\nNa quinta, ri sozinha enquanto desliza.",
+   "ro": "## **10. Mergi singură la patinaj de 5 ori**\n\nPrima dată, nu dai drumul la margine.\n\nCazi, și nu-i pasă nimănui.\n\nA treia oară, faci un tur fără să te ții.\n\nA cincea oară, râzi singură în timp ce aluneci.",
+   "tr": "## **10. Tek başına 5 kez buz patenine git**\n\nİlk sefer kenarı bırakmazsın.\n\nDüşersin ve kimsenin umurunda olmaz.\n\nÜçüncüde tutunmadan bir tur atarsın.\n\nBeşincide kayarken kendi kendine gülersin."
+  },
+  {
+   "image": "images/source/7708394752315641120/12.jpg",
+   "efface": [
+    [
+     89,
+     421,
+     793,
+     320
+    ]
+   ],
+   "bloc": {
+    "x": 108,
+    "y": 439,
+    "bas": 717,
+    "largeur": 776,
+    "taille": 49.3,
+    "pas": 1.19,
+    "para": 29,
+    "ancre": "centre",
+    "limite": 1000
+   },
+   "it": "Mancano 3 mesi alla primavera.\n\nPuoi passare l’inverno ad\naspettare, o a cambiare.\n\nSalva il post e inizia domani mattina.",
+   "en": "Spring is 3 months away.\n\nYou can spend the winter waiting, or changing.\n\nSave this post and start tomorrow morning.",
+   "hu": "3 hónap van hátra tavaszig.\n\nA telet töltheted várakozással, vagy változással.\n\nMentsd el a posztot, és kezdd holnap reggel.",
+   "sr": "Do proleća su ostala 3 meseca.\n\nZimu možeš da provedeš u čekanju, ili u promeni.\n\nSačuvaj objavu i počni sutra ujutru.",
+   "pt-BR": "Faltam 3 meses para abril.\n\nVocê pode passar esse tempo esperando, ou mudando.\n\nSalve o post e comece amanhã de manhã.",
+   "ro": "Mai sunt 3 luni până în primăvară.\n\nPoți petrece iarna așteptând, sau schimbându-te.\n\nSalvează postarea și începe mâine dimineață.",
+   "tr": "Bahara 3 ay kaldı.\n\nKışı bekleyerek de geçirebilirsin, değişerek de.\n\nGönderiyi kaydet ve yarın sabah başla."
+  }
+ ]
+}

@@ -14,7 +14,7 @@ import { TRANCHES, tranche } from "./tranchesVues";
 
 /**
  * 17/11 (Max) : la « vue tableau » des posteurs, plein écran. Lignes = labels, colonnes = pays ; chaque compte
- * actif est une petite case (@ et nom du posteur), colorée par tranche de vues (moyenne par post, dernier relevé),
+ * actif qui a déjà posté une fois (09/12) est une petite case (@ et nom du posteur), colorée par tranche de vues (moyenne par post, dernier relevé),
  * cerclée si une décision est préparée pour samedi ; le @ ouvre le TikTok, ↗ la fiche (nouvel onglet). Le menu de gauche
  * et la barre du haut restent visibles.
  * Les labels se masquent pour alléger la lecture ; la taille des cases se règle.
@@ -53,6 +53,24 @@ async function lireVuesParPost(): Promise<Map<string, number>> {
   return new Map(((data ?? []) as { compte_id: string; vues_post: number }[]).map((r) => [r.compte_id, Number(r.vues_post)]));
 }
 
+/**
+ * 09/12 (Max) : les comptes qui ont déjà posté une fois (un passage publié avec un lien, 1032).
+ * null si la fonction ne répond pas : personne n'est caché plutôt qu'un tableau vide.
+ */
+async function lireComptesAyantPublie(): Promise<Set<string> | null> {
+  const { data, error } = await supabase.rpc("comptes_ont_publie");
+  if (error) return null;
+  return new Set(((data ?? []) as string[]).map(String));
+}
+
+/** Garde les comptes du tableau : profil actif, et déjà posté une fois (si la liste est connue). */
+export function garderComptesTableau<L extends { id: string; profiles: { is_active: boolean } | null }>(
+  lignes: L[],
+  publies: ReadonlySet<string> | null,
+): L[] {
+  return lignes.filter((l) => l.profiles?.is_active !== false && (!publies || publies.has(l.id)));
+}
+
 export async function lireComptesTableau(): Promise<CompteTableau[]> {
   const lignes: LigneBrute[] = [];
   for (let debut = 0; ; debut += 1000) {
@@ -67,9 +85,11 @@ export async function lireComptesTableau(): Promise<CompteTableau[]> {
     lignes.push(...((data ?? []) as unknown as LigneBrute[]));
     if ((data ?? []).length < 1000) break;
   }
-  const vues = await lireVuesParPost().catch(() => new Map<string, number>());
-  return lignes
-    .filter((l) => l.profiles?.is_active !== false)
+  const [vues, publies] = await Promise.all([
+    lireVuesParPost().catch(() => new Map<string, number>()),
+    lireComptesAyantPublie().catch(() => null),
+  ]);
+  return garderComptesTableau(lignes, publies)
     .map((l) => ({
       compte_id: l.id,
       poster_id: l.poster_id,

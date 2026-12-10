@@ -1,0 +1,537 @@
+{
+ "id": "aw-039",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7697362212800810273",
+  "vues": 24200,
+  "publie_le": "2026-10-16",
+  "accroche": "THINGS I STOPPED BELIEVING ABOUT BLOATING"
+ },
+ "titre": {
+  "en": "things i stopped believing about bloating",
+  "fr": "ce que j'ai arrêté de croire sur les ballonnements",
+  "de": "dinge, die ich über blähbauch nicht mehr glaube",
+  "it": "cose a cui ho smesso di credere sul gonfiore",
+  "hu": "amiket már nem hiszek el a puffadásról",
+  "ro": "lucruri pe care am încetat să le cred despre balonare",
+  "el": "πράγματα που σταμάτησα να πιστεύω για το φούσκωμα"
+ },
+ "legendes": {
+  "en": "debunked, one by one 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "fr": "démêlées, une par une 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "de": "eins nach dem anderen entlarvt 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "it": "smontate, una per una 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "hu": "egyenként megcáfolva 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "ro": "demontate, una câte una 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods",
+  "el": "ένα ένα, ξεκαθαρισμένα 🐝 #wellness #guthealth #debloat #healthyhabits #wholefoods"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : « THINGS I STOPPED BELIEVING ABOUT BLOATING » (24,2 k, 16/10, 6 slides, le 2e de la liste RÉCENT). Sa structure : la couverture, puis une idée reçue par slide entre guillemets et ce qu'elle a appris ; au format des notes, l'idée reçue en titre, sa réponse en intro et en colonne. On garde ses 5 idées reçues (les règles, gluten et lactose, toujours la nourriture, plus de probiotiques, les thés détox) et on ajoute « manger moins » en slide Calyra 5e (V23 : des repas réguliers plutôt que sauter le déjeuner ; aucune promesse, rien d'extrême). Sans son « guide en bio ». Faits : les hormones du cycle modifient la motricité digestive (Heitkemper et Chang, Gender Medicine 2009) ; le stress et le manque de sommeil touchent la digestion ; beaucoup de thés détox contiennent du séné, un laxatif. Rien de médical prescrit. Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage, ni marque.",
+ "banque": {
+  "images/banque/bl-couv-a.jpg": "0e0f9316-b201-489b-b093-4d9ab576f49c",
+  "images/banque/bl-couv-b.jpg": "09b99b9f-e801-4d3f-aa0c-f9b8aca70852",
+  "images/banque/bl-carnet.jpg": "9340ebca-72b2-4c65-b76a-2fd73f9ffbb2",
+  "images/banque/bl-porridge.jpg": "0853ad30-0085-46b9-b2ab-e474738f432f",
+  "images/banque/bl-stress.jpg": "0bd18264-3858-4dca-82c8-55be4e5aeda5",
+  "images/banque/repas-39.jpg": "09ed57a8-1d3f-4c50-86ab-4aa4774fd185",
+  "images/banque/bl-yaourt.jpg": "04316bf9-723f-489a-96dd-959bb20a0b18",
+  "images/banque/bl-tisane.jpg": "26d975bf-b74e-4dbc-89b5-65bbac420dfd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/bl-couv-a.jpg",
+    "images/banque/bl-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "things i stopped believing about bloating",
+    "note": "(what actually helped me)"
+   },
+   "fr": {
+    "titre": "ce que j'ai arrêté de croire sur les ballonnements",
+    "note": "(ce qui m'a vraiment aidée)"
+   },
+   "de": {
+    "titre": "dinge, die ich über blähbauch nicht mehr glaube",
+    "note": "(was mir wirklich geholfen hat)"
+   },
+   "it": {
+    "titre": "cose a cui ho smesso di credere sul gonfiore",
+    "note": "(cosa mi ha aiutata davvero)"
+   },
+   "hu": {
+    "titre": "amiket már nem hiszek el a puffadásról",
+    "note": "(ami tényleg segített)"
+   },
+   "ro": {
+    "titre": "lucruri pe care am încetat să le cred despre balonare",
+    "note": "(ce m-a ajutat cu adevărat)"
+   },
+   "el": {
+    "titre": "πράγματα που σταμάτησα να πιστεύω για το φούσκωμα",
+    "note": "(τι με βοήθησε πραγματικά)"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bl-carnet.jpg",
+   "en": {
+    "titre": "“bloating before your period _is just life_”",
+    "intro": "your cycle _matters here_",
+    "paragraphes": [
+     "hormones shift through the month and can _change how your gut feels_",
+     "noticing the pattern _helps you plan around it_"
+    ],
+    "chute": "track it, _don't just endure it_"
+   },
+   "fr": {
+    "titre": "« avant les règles, _c'est normal_ »",
+    "intro": "ton cycle _compte aussi_",
+    "paragraphes": [
+     "les hormones changent au fil du mois et peuvent _changer ce que ressent ton ventre_",
+     "repérer le schéma _aide à s'organiser_"
+    ],
+    "chute": "note-le, _ne le subis pas_"
+   },
+   "de": {
+    "titre": "„vor der periode _ist das normal_“",
+    "intro": "dein zyklus _spielt mit_",
+    "paragraphes": [
+     "hormone verändern sich im monat und können _verändern, wie sich dein bauch anfühlt_",
+     "das muster zu erkennen _hilft beim planen_"
+    ],
+    "chute": "beobachten, _nicht aushalten_"
+   },
+   "it": {
+    "titre": "“prima del ciclo _è normale_”",
+    "intro": "il tuo ciclo _conta_",
+    "paragraphes": [
+     "gli ormoni cambiano durante il mese e possono _cambiare come senti la pancia_",
+     "notare lo schema _aiuta a organizzarti_"
+    ],
+    "chute": "osservalo, _non subirlo_"
+   },
+   "hu": {
+    "titre": "„a menzesz előtt _ez normális_”",
+    "intro": "a ciklusod _is számít_",
+    "paragraphes": [
+     "a hormonok a hónap során változnak, és _megváltoztathatják, milyen a hasad_",
+     "ha észreveszed a mintát, _könnyebb tervezni_"
+    ],
+    "chute": "figyeld, _ne csak viseld_"
+   },
+   "ro": {
+    "titre": "„înainte de menstruație _e normal_”",
+    "intro": "ciclul tău _contează_",
+    "paragraphes": [
+     "hormonii se schimbă de-a lungul lunii și pot _schimba cum îți simți burta_",
+     "să observi tiparul _te ajută să te organizezi_"
+    ],
+    "chute": "notează-l, _nu doar îl îndura_"
+   },
+   "el": {
+    "titre": "«πριν την περίοδο _είναι λογικό_»",
+    "intro": "ο κύκλος σου _μετράει_",
+    "paragraphes": [
+     "οι ορμόνες αλλάζουν μέσα στον μήνα και μπορούν _να αλλάξουν πώς νιώθει η κοιλιά σου_",
+     "όταν βλέπεις το μοτίβο, _οργανώνεσαι καλύτερα_"
+    ],
+    "chute": "κατάγραψέ το, _μην το υπομένεις_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bl-porridge.jpg",
+   "en": {
+    "titre": "“cutting gluten and dairy _fixes it_”",
+    "intro": "i cut both, _still bloated_",
+    "paragraphes": [
+     "for me the trigger was _something else entirely_",
+     "one change at a time, _then notice_"
+    ],
+    "chute": "test, _don't guess_"
+   },
+   "fr": {
+    "titre": "« arrêter gluten et lactose, _ça règle tout_ »",
+    "intro": "j'ai arrêté les deux, _toujours gonflée_",
+    "paragraphes": [
+     "pour moi, le déclencheur était _tout autre chose_",
+     "un changement à la fois, _puis observer_"
+    ],
+    "chute": "teste, _ne devine pas_"
+   },
+   "de": {
+    "titre": "„ohne gluten und milch _ist es weg_“",
+    "intro": "ich hab beides weggelassen, _immer noch gebläht_",
+    "paragraphes": [
+     "bei mir war der auslöser _etwas ganz anderes_",
+     "eine änderung nach der anderen, _dann beobachten_"
+    ],
+    "chute": "testen, _nicht raten_"
+   },
+   "it": {
+    "titre": "“togliere glutine e latticini _risolve tutto_”",
+    "intro": "li ho tolti entrambi, _ancora gonfia_",
+    "paragraphes": [
+     "per me il fattore scatenante era _tutt'altro_",
+     "un cambiamento alla volta, _poi osserva_"
+    ],
+    "chute": "prova, _non indovinare_"
+   },
+   "hu": {
+    "titre": "„glutén és tejtermék nélkül _megszűnik_”",
+    "intro": "mindkettőt elhagytam, _mégis puffadtam_",
+    "paragraphes": [
+     "nálam a kiváltó ok _egészen más volt_",
+     "egyszerre egy változtatás, _aztán figyelj_"
+    ],
+    "chute": "tesztelj, _ne találgass_"
+   },
+   "ro": {
+    "titre": "„fără gluten și lactate _trece_”",
+    "intro": "le-am scos pe amândouă, _tot balonată_",
+    "paragraphes": [
+     "la mine, declanșatorul era _cu totul altceva_",
+     "o schimbare pe rând, _apoi observă_"
+    ],
+    "chute": "testează, _nu ghici_"
+   },
+   "el": {
+    "titre": "«χωρίς γλουτένη και γάλα _φεύγει_»",
+    "intro": "τα έκοψα και τα δύο, _ακόμα φουσκωμένη_",
+    "paragraphes": [
+     "για μένα η αιτία ήταν _κάτι εντελώς άλλο_",
+     "μία αλλαγή τη φορά, _μετά παρατήρησε_"
+    ],
+    "chute": "δοκίμασε, _μην μαντεύεις_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bl-stress.jpg",
+   "en": {
+    "titre": "“bloating _always comes from food_”",
+    "intro": "even on a _“clean” eating day_",
+    "paragraphes": [
+     "stress and short nights can upset your gut _just as much as a meal_",
+     "sleep first, _then judge the menu_"
+    ],
+    "chute": "calm body, _calm belly_"
+   },
+   "fr": {
+    "titre": "« c'est _toujours la bouffe_ »",
+    "intro": "même un jour _où j'ai « bien » mangé_",
+    "paragraphes": [
+     "le stress et les nuits courtes peuvent dérégler ton ventre _autant qu'un repas_",
+     "le sommeil d'abord, _le menu ensuite_"
+    ],
+    "chute": "corps calme, _ventre calme_"
+   },
+   "de": {
+    "titre": "„blähbauch _kommt immer vom essen_“",
+    "intro": "auch an einem _„sauberen“ esstag_",
+    "paragraphes": [
+     "stress und kurze nächte können deinen bauch _genauso durcheinanderbringen wie eine mahlzeit_",
+     "erst schlaf, _dann das menü_"
+    ],
+    "chute": "ruhiger körper, _ruhiger bauch_"
+   },
+   "it": {
+    "titre": "“il gonfiore _viene sempre dal cibo_”",
+    "intro": "anche in una giornata _“pulita”_",
+    "paragraphes": [
+     "stress e notti corte possono disturbare la pancia _quanto un pasto_",
+     "prima il sonno, _poi il menù_"
+    ],
+    "chute": "corpo calmo, _pancia calma_"
+   },
+   "hu": {
+    "titre": "„a puffadás _mindig az ételtől van_”",
+    "intro": "még egy _„tiszta” evős napon_ is",
+    "paragraphes": [
+     "a stressz és a rövid éjszakák _ugyanúgy felboríthatják_ a hasad, mint egy étkezés",
+     "előbb az alvás, _aztán a menü_"
+    ],
+    "chute": "nyugodt test, _nyugodt has_"
+   },
+   "ro": {
+    "titre": "„balonarea _vine mereu de la mâncare_”",
+    "intro": "chiar și într-o zi _cu mâncare „curată”_",
+    "paragraphes": [
+     "stresul și nopțile scurte îți pot da burta peste cap _la fel de mult ca o masă_",
+     "întâi somnul, _apoi meniul_"
+    ],
+    "chute": "corp liniștit, _burtă liniștită_"
+   },
+   "el": {
+    "titre": "«φταίει _πάντα το φαγητό_»",
+    "intro": "ακόμα και σε μια _«καθαρή» μέρα_",
+    "paragraphes": [
+     "το στρες και ο λίγος ύπνος μπορούν να ταράξουν την κοιλιά σου _όσο και ένα γεύμα_",
+     "πρώτα ο ύπνος, _μετά το μενού_"
+    ],
+    "chute": "ήρεμο σώμα, _ήρεμη κοιλιά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-39.jpg",
+   "en": {
+    "titre": "“eating less _means less bloating_”",
+    "intro": "skipping lunch made me _overeat at night_",
+    "paragraphes": [
+     "regular plates with protein, veggies and some carbs _felt so much better_",
+     "my tip: the Calyra app shows me _the calories and macros_ of my plate from one photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "« manger moins, _moins gonfler_ »",
+    "intro": "sauter le déjeuner me faisait _trop manger le soir_",
+    "paragraphes": [
+     "des repas réguliers avec protéines, légumes et un peu de glucides _m'ont fait tellement de bien_",
+     "mon tip : l'appli Calyra me montre _les calories et macros_ de mon assiette à partir d'une photo"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "„weniger essen, _weniger blähbauch_“",
+    "intro": "mittag auszulassen ließ mich _abends zu viel essen_",
+    "paragraphes": [
+     "regelmäßige mahlzeiten mit protein, gemüse und etwas kohlenhydraten _taten mir so viel besser_",
+     "mein tipp: die Calyra-App zeigt mir mit einem foto _die kalorien und makros_ meines tellers"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "“mangiare meno, _meno gonfiore_”",
+    "intro": "saltare il pranzo mi faceva _mangiare troppo la sera_",
+    "paragraphes": [
+     "pasti regolari con proteine, verdure e un po' di carboidrati _mi hanno fatto stare molto meglio_",
+     "il mio tip: l'app Calyra mi mostra _calorie e macro_ del mio piatto da una sola foto"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "„kevesebb evés _kevesebb puffadás_”",
+    "intro": "ha kihagytam az ebédet, _este túl sokat ettem_",
+    "paragraphes": [
+     "a rendszeres étkezések fehérjével, zöldséggel és egy kis szénhidráttal _sokkal jobban estek_",
+     "a tippem: a Calyra alkalmazás egy fotóból megmutatja _a tányérom kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "„mai puțin mâncat, _mai puțină balonare_”",
+    "intro": "să sar peste prânz mă făcea _să mănânc prea mult seara_",
+    "paragraphes": [
+     "mesele regulate cu proteine, legume și puțini carbohidrați _mi-au făcut mult mai bine_",
+     "sfatul meu: aplicația Calyra îmi arată _caloriile și macro-urile_ din farfurie dintr-o poză"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "«τρώω λίγο, _φουσκώνω λίγο_»",
+    "intro": "όταν έκοβα το μεσημεριανό, _έτρωγα υπερβολικά το βράδυ_",
+    "paragraphes": [
+     "κανονικά γεύματα με πρωτεΐνη, λαχανικά και λίγους υδατάνθρακες _μου έκαναν πολύ καλύτερα_",
+     "το tip μου: η εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του πιάτου μου από μία φωτο"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bl-yaourt.jpg",
+   "en": {
+    "titre": "“more probiotics _= better_”",
+    "intro": "five at once _did nothing for me_",
+    "paragraphes": [
+     "one thing, consistently, _taught me more than five_",
+     "plain yogurt _was my start_"
+    ],
+    "chute": "less, _but steady_"
+   },
+   "fr": {
+    "titre": "« plus de probiotiques _= mieux_ »",
+    "intro": "cinq à la fois, _ça ne m'a rien fait_",
+    "paragraphes": [
+     "une seule chose, régulièrement, _m'en a appris plus que cinq_",
+     "un yaourt nature, _pour commencer_"
+    ],
+    "chute": "moins, _mais régulier_"
+   },
+   "de": {
+    "titre": "„mehr probiotika _= besser_“",
+    "intro": "fünf auf einmal _haben mir nichts gebracht_",
+    "paragraphes": [
+     "eine sache, regelmäßig, _hat mir mehr gezeigt als fünf_",
+     "naturjoghurt _war mein start_"
+    ],
+    "chute": "weniger, _aber stetig_"
+   },
+   "it": {
+    "titre": "“più probiotici _= meglio_”",
+    "intro": "cinque insieme _non mi hanno fatto niente_",
+    "paragraphes": [
+     "una cosa sola, con costanza, _mi ha insegnato più di cinque_",
+     "yogurt bianco _per iniziare_"
+    ],
+    "chute": "meno, _ma costante_"
+   },
+   "hu": {
+    "titre": "„több probiotikum _= jobb_”",
+    "intro": "öt egyszerre _semmit sem hozott_",
+    "paragraphes": [
+     "egyetlen dolog, rendszeresen, _többet tanított, mint öt_",
+     "natúr joghurt _volt a kezdet_"
+    ],
+    "chute": "kevesebb, _de kitartóan_"
+   },
+   "ro": {
+    "titre": "„mai multe probiotice _= mai bine_”",
+    "intro": "cinci deodată _nu mi-au făcut nimic_",
+    "paragraphes": [
+     "un singur lucru, constant, _m-a învățat mai mult decât cinci_",
+     "iaurt simplu, _ca început_"
+    ],
+    "chute": "mai puțin, _dar constant_"
+   },
+   "el": {
+    "titre": "«περισσότερα προβιοτικά _= καλύτερα_»",
+    "intro": "πέντε μαζί _δεν μου έκαναν τίποτα_",
+    "paragraphes": [
+     "ένα πράγμα, σταθερά, _μου έμαθε περισσότερα από πέντε_",
+     "σκέτο γιαούρτι _για αρχή_"
+    ],
+    "chute": "λιγότερο, _αλλά σταθερά_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/bl-tisane.jpg",
+   "en": {
+    "titre": "“detox teas _debloat you_”",
+    "intro": "flat for a day, _then it's back_",
+    "paragraphes": [
+     "many of them work as laxatives, _not as a fix_",
+     "warm lemon water _instead_"
+    ],
+    "chute": "skip the detox, _keep the tea_"
+   },
+   "fr": {
+    "titre": "« les thés détox _dégonflent_ »",
+    "intro": "plate un jour, _puis ça revient_",
+    "paragraphes": [
+     "beaucoup agissent comme des laxatifs, _pas comme une solution_",
+     "de l'eau chaude citronnée _à la place_"
+    ],
+    "chute": "oublie la détox, _garde le thé_"
+   },
+   "de": {
+    "titre": "„detox-tees _entblähen_“",
+    "intro": "einen tag flach, _dann ist es zurück_",
+    "paragraphes": [
+     "viele wirken als abführmittel, _nicht als lösung_",
+     "warmes zitronenwasser _stattdessen_"
+    ],
+    "chute": "detox weg, _tee bleibt_"
+   },
+   "it": {
+    "titre": "“le tisane detox _sgonfiano_”",
+    "intro": "piatta per un giorno, _poi torna_",
+    "paragraphes": [
+     "molte funzionano come lassativi, _non come una soluzione_",
+     "acqua calda e limone _invece_"
+    ],
+    "chute": "niente detox, _tieni il tè_"
+   },
+   "hu": {
+    "titre": "„a méregtelenítő teák _lelapítanak_”",
+    "intro": "egy napig lapos, _aztán visszajön_",
+    "paragraphes": [
+     "sok közülük hashajtóként hat, _nem megoldásként_",
+     "inkább _meleg citromos víz_"
+    ],
+    "chute": "hagyd a detoxot, _maradjon a tea_"
+   },
+   "ro": {
+    "titre": "„ceaiurile detox _te dezumflă_”",
+    "intro": "plată o zi, _apoi revine_",
+    "paragraphes": [
+     "multe acționează ca laxative, _nu ca o soluție_",
+     "apă caldă cu lămâie _în schimb_"
+    ],
+    "chute": "renunță la detox, _păstrează ceaiul_"
+   },
+   "el": {
+    "titre": "«τα detox τσάγια _ξεφουσκώνουν_»",
+    "intro": "επίπεδη για μια μέρα, _μετά ξαναέρχεται_",
+    "paragraphes": [
+     "πολλά δρουν σαν καθαρτικά, _όχι σαν λύση_",
+     "ζεστό νερό με λεμόνι _καλύτερα_"
+    ],
+    "chute": "ξέχνα το detox, _κράτα το τσάι_"
+   }
+  }
+ ]
+}

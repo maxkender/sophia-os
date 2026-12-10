@@ -1,0 +1,502 @@
+{
+ "id": "bs-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+  "vues": 177900,
+  "publie_le": "2025-02-23",
+  "accroche": "classic children's books with subjective political interpretations"
+ },
+ "titre": {
+  "en": "classic children’s books with subjective political interpretations",
+  "hu": "klasszikus gyerekkönyvek szubjektív politikai értelmezésekkel",
+  "sr": "klasične knjige za decu sa subjektivnim političkim tumačenjima",
+  "it": "classici per bambini con interpretazioni politiche soggettive",
+  "pt-BR": "clássicos infantis com interpretações políticas subjetivas",
+  "ro": "cărți clasice pentru copii cu interpretări politice subiective",
+  "tr": "öznel siyasi yorumlara konu olmuş klasik çocuk kitapları"
+ },
+ "legendes": {
+  "en": "did you know these? 📚\n\n#booktok #childrensbooks #books #niche #aesthetic",
+  "hu": "ismerted ezeket? 📚\n\n#könyvek #gyerekkönyvek #olvasás #könyvajánló #esztétika",
+  "sr": "da li si znala ovo? 📚\n\n#knjige #knjigezadecu #citanje #booktok #estetika",
+  "it": "le conoscevi? 📚\n\n#libri #libriperbambini #booktokitalia #lettura #aesthetic",
+  "pt-BR": "você sabia dessas? 📚\n\n#livros #livrosinfantis #booktokbrasil #leitura #aesthetic",
+  "ro": "le știai? 📚\n\n#carti #cartipentrucopii #booktok #lectura #aesthetic",
+  "tr": "bunları biliyor muydun? 📚\n\n#kitap #çocukkitapları #booktok #okuma #estetik"
+ },
+ "musique": {
+  "titre": "AMERICA HAS A PROBLEM (le son de son post)",
+  "url": "https://www.tiktok.com/music/america-has-a-problem-7125598551458973697"
+ },
+ "notes": "Remake de son post « classic children's books with subjective political interpretations » (7474489129586232622, 177,9 k vues, 23/02/2025), le premier de la liste. Il se refait depuis la décision d'Adrien du 09/12 (PR #2912) : sa structure et ses points, traduits à la main, sans rien ajouter de notre cru (ce sont des interprétations qu'elle rapporte, « some people… »). SANS IA : ses 4 slides sur fond blanc, tout effacé et réécrit à ses couleurs. Les titres des livres sont ceux de leurs éditions traduites. Ses images remplacées par des netsuke du Met : sa figurine Sylvanian Families par un chat sur un bol, les illustrations sous droits (le poisson arc-en-ciel, la chenille et son « BECOME UNGOVERNABLE », la souris au cookie) par un poisson, un insecte (nouveau, Met 59204) et une souris. Pas de slide d'appli chez elle : un point Sophia AJOUTÉ en 3e sur 5, neutre (« a little break », la phrase vraie et le LOGO), qui ne parle jamais du sujet ; fond blanc de sa slide 6 du post sur les droits de douane.",
+ "images": {
+  "images/siennes/7474489129586232622/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 1
+  },
+  "images/objets/chat-bol-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59248,
+   "titre": "Netsuke of Cat Lying on a Bowl, underneath which is a Fish, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59248"
+  },
+  "images/siennes/7474489129586232622/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 2
+  },
+  "images/objets/poisson-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59654,
+   "titre": "Netsuke of Fish on Bamboo Leaves, late 19th century (sa cordelette retirée)",
+   "url": "https://www.metmuseum.org/art/collection/search/59654"
+  },
+  "images/siennes/7478522686503783723/6.jpg": {
+   "source": "sa slide (son fond blanc seulement, tout effacé)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7478522686503783723",
+   "slide": 6
+  },
+  "images/siennes/7474489129586232622/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 3
+  },
+  "images/objets/insecte-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59204,
+   "titre": "Netsuke with Decoration of Insect, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59204"
+  },
+  "images/siennes/7474489129586232622/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 4
+  },
+  "images/objets/souris-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59779,
+   "titre": "Netsuke of Mouse on a Mushroom, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59779"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7474489129586232622/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      800,
+      340
+     ],
+     "taille": 78,
+     "pas": 1.38,
+     "couleur": "#7A6152",
+     "accent": "#8A9BB0"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      250,
+      500,
+      420,
+      540
+     ],
+     "src": "images/objets/chat-bol-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "classic children’s books with *subjective* political interpretations"
+   },
+   "hu": {
+    "t": "klasszikus gyerekkönyvek *szubjektív* politikai értelmezésekkel"
+   },
+   "sr": {
+    "t": "klasične knjige za decu sa *subjektivnim* političkim tumačenjima"
+   },
+   "it": {
+    "t": "classici per bambini con interpretazioni politiche *soggettive*"
+   },
+   "pt-BR": {
+    "t": "clássicos infantis com interpretações políticas *subjetivas*"
+   },
+   "ro": {
+    "t": "cărți clasice pentru copii cu interpretări politice *subiective*"
+   },
+   "tr": {
+    "t": "*öznel* siyasi yorumlara konu olmuş klasik çocuk kitapları"
+   }
+  },
+  {
+   "image": "images/siennes/7474489129586232622/2.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      900,
+      140
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#2F4A7A",
+     "accent": "#9A4F94"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      350,
+      700,
+      380
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "couleur": "#111111",
+     "accent": "#3E5F8A"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      560,
+      760,
+      480,
+      260
+     ],
+     "src": "images/objets/poisson-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "the *rainbow fish*",
+    "n": "some people argue how the rainbow fish had hidden messages of *socialism* because of how the fish was peer pressured into sharing his scales to make everyone happy"
+   },
+   "hu": {
+    "t": "a *szivárványhal*",
+    "n": "egyesek szerint a szivárványhalban rejtett *szocialista* üzenetek vannak, mert a halat a többiek rávették, hogy ossza szét a pikkelyeit, hogy mindenki boldog legyen"
+   },
+   "sr": {
+    "t": "*dugina ribica*",
+    "n": "neki tvrde da dugina ribica krije poruke *socijalizma*, jer je ribu društvo nateralo da podeli svoje krljušti kako bi svi bili srećni"
+   },
+   "it": {
+    "t": "*pesciolino arcobaleno*",
+    "n": "alcuni sostengono che pesciolino arcobaleno nasconda messaggi di *socialismo*, perché il pesce viene spinto dagli altri a condividere le sue squame per rendere tutti felici"
+   },
+   "pt-BR": {
+    "t": "o *peixe arco-íris*",
+    "n": "algumas pessoas dizem que o peixe arco-íris tinha mensagens escondidas de *socialismo*, porque o peixe foi pressionado pelos outros a dividir suas escamas pra deixar todo mundo feliz"
+   },
+   "ro": {
+    "t": "*peștișorul curcubeu*",
+    "n": "unii susțin că peștișorul curcubeu ascunde mesaje despre *socialism*, pentru că peștele a fost presat de ceilalți să-și împartă solzii ca toată lumea să fie fericită"
+   },
+   "tr": {
+    "t": "*gökkuşağı balığı*",
+    "n": "bazıları gökkuşağı balığında gizli *sosyalizm* mesajları olduğunu söylüyor, çünkü balık herkes mutlu olsun diye pullarını paylaşması için baskı görüyor"
+   }
+  },
+  {
+   "image": "images/siennes/7478522686503783723/6.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      900,
+      140
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      350,
+      520,
+      500
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "couleur": "#111111",
+     "accent": "#3E5F8A"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      540,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "a little break",
+    "n": "i learn something new every day in the *Sophia* app: short lessons written by teachers (history, art, science…), with a quiz after each one. ten minutes a day"
+   },
+   "hu": {
+    "t": "egy kis szünet",
+    "n": "minden nap tanulok valami újat a *Sophia* appban: rövid leckék, amiket tanárok írnak (történelem, művészet, tudomány…), mindegyik után egy kvízzel. napi tíz perc"
+   },
+   "sr": {
+    "t": "mala pauza",
+    "n": "svaki dan naučim nešto novo u aplikaciji *Sophia*: kratke lekcije koje pišu profesori (istorija, umetnost, nauka…), sa kvizom posle svake. deset minuta dnevno"
+   },
+   "it": {
+    "t": "una piccola pausa",
+    "n": "ogni giorno imparo qualcosa di nuovo sull’app *Sophia*: brevi lezioni scritte da professori (storia, arte, scienze…), con un quiz dopo ognuna. dieci minuti al giorno"
+   },
+   "pt-BR": {
+    "t": "uma pausinha",
+    "n": "todo dia eu aprendo algo novo no app *Sophia*: lições curtas escritas por professores (história, arte, ciência…), com um quiz depois de cada uma. dez minutos por dia"
+   },
+   "ro": {
+    "t": "o mică pauză",
+    "n": "în fiecare zi învăț ceva nou în aplicația *Sophia*: lecții scurte scrise de profesori (istorie, artă, științe…), cu un quiz după fiecare. zece minute pe zi"
+   },
+   "tr": {
+    "t": "küçük bir mola",
+    "n": "*Sophia* uygulamasında her gün yeni bir şey öğreniyorum: öğretmenlerin yazdığı kısa dersler (tarih, sanat, bilim…) ve her birinin ardından bir quiz. günde on dakika"
+   }
+  },
+  {
+   "image": "images/siennes/7474489129586232622/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      900,
+      250
+     ],
+     "taille": 96,
+     "pas": 1.3,
+     "couleur": "#111111",
+     "accent": "#D9624E"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      400,
+      560,
+      620
+     ],
+     "taille": 44,
+     "pas": 1.42,
+     "couleur": "#111111",
+     "accent": "#D9624E"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      640,
+      360,
+      380
+     ],
+     "src": "images/objets/insecte-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "the very *hungry caterpillar*",
+    "n": "some people interpreted this book as society being the caterpillar and that we need to “eat” (demand) the *government* for more reforms\n\nsome also connected this book to the idea of “eating the rich”"
+   },
+   "hu": {
+    "t": "a *telhetetlen hernyócska*",
+    "n": "egyesek úgy értelmezték, hogy a hernyó a társadalom, és hogy a *kormánytól* „fel kell falnunk” (követelnünk) a további reformokat\n\nmások az „együk meg a gazdagokat” gondolathoz kötötték"
+   },
+   "sr": {
+    "t": "*vrlo gladna gusenica*",
+    "n": "neki su ovu knjigu tumačili tako da je gusenica društvo i da od *vlade* treba da „pojedemo” (zahtevamo) još reformi\n\nneki su je povezali i sa idejom „pojedimo bogate”"
+   },
+   "it": {
+    "t": "il *piccolo bruco maisazio*",
+    "n": "alcuni hanno interpretato il libro come se il bruco fosse la società e dovessimo “mangiare” (pretendere) dal *governo* più riforme\n\naltri lo hanno collegato all’idea di “mangiare i ricchi”"
+   },
+   "pt-BR": {
+    "t": "a *lagartinha comilona*",
+    "n": "algumas pessoas interpretaram o livro como se a lagarta fosse a sociedade e que precisamos “comer” (exigir) do *governo* mais reformas\n\noutras ligaram o livro à ideia de “comer os ricos”"
+   },
+   "ro": {
+    "t": "*omida mâncăcioasă*",
+    "n": "unii au interpretat cartea ca și cum omida ar fi societatea și ar trebui să „mâncăm” (să cerem) de la *guvern* mai multe reforme\n\nalții au legat-o de ideea de „a-i mânca pe bogați”"
+   },
+   "tr": {
+    "t": "*aç tırtıl*",
+    "n": "bazıları bu kitabı, tırtılın toplum olduğu ve *hükümetten* daha fazla reformu “yememiz” (talep etmemiz) gerektiği şeklinde yorumladı\n\nbazıları da kitabı “zenginleri yemek” fikriyle ilişkilendirdi"
+   }
+  },
+  {
+   "image": "images/siennes/7474489129586232622/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      900,
+      200
+     ],
+     "taille": 80,
+     "pas": 1.3,
+     "couleur": "#111111",
+     "accent": "#5B8FB0"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      100,
+      350,
+      900,
+      120
+     ],
+     "taille": 40,
+     "pas": 1.4,
+     "couleur": "#111111",
+     "accent": "#5B8FB0"
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "box": [
+      100,
+      500,
+      700,
+      540
+     ],
+     "taille": 28,
+     "pas": 1.45,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      820,
+      860,
+      240,
+      180
+     ],
+     "src": "images/objets/souris-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "if you give a *mouse* a cookie",
+    "n": "some people claimed that this book was opposing *welfare* programs in the U.S.",
+    "p": "example: if you give an american welfare, they’ll want healthcare paid for too.\nwhen they get their healthcare paid for, they’ll ask for housing assistance.\nwhen they get housing assistance, they’ll realize they still need help with utilities.\nwhen they get help with utilities, they’ll wonder why they have to pay for college.\nwhen college is paid for, they’ll want student loan forgiveness too.\nwhen their student loans are forgiven, they’ll ask for higher wages.\nwhen they get higher wages, they’ll say everything is still too expensive."
+   },
+   "hu": {
+    "t": "ha *egérnek* kekszet adsz",
+    "n": "egyesek szerint ez a könyv az amerikai *szociális* juttatások ellen szól",
+    "p": "példa: ha egy amerikainak szociális segélyt adsz, állami egészségügyet is akar majd.\nha megkapja az állami egészségügyet, lakhatási támogatást kér.\nha megkapja a lakhatási támogatást, rájön, hogy a rezsihez is segítség kell.\nha a rezsihez is kap segítséget, azon kezd gondolkodni, miért kell fizetnie az egyetemért.\nha az állam fizeti az egyetemet, a diákhitelét is elengedtetné.\nha elengedik a diákhitelét, magasabb fizetést kér.\nha magasabb a fizetése, azt mondja, még mindig minden túl drága."
+   },
+   "sr": {
+    "t": "ako *mišu* daš kolačić",
+    "n": "neki su tvrdili da se ova knjiga protivi programima *socijalne pomoći* u americi",
+    "p": "primer: ako amerikancu daš socijalnu pomoć, poželeće i zdravstvo o trošku države.\nkad dobije zdravstvo o trošku države, tražiće pomoć za stanovanje.\nkad dobije pomoć za stanovanje, shvatiće da mu treba pomoć i za račune.\nkad dobije pomoć za račune, pitaće se zašto mora da plaća fakultet.\nkad mu država plati fakultet, poželeće i otpis studentskog kredita.\nkad mu otpišu studentski kredit, tražiće veću platu.\nkad dobije veću platu, reći će da je sve i dalje preskupo."
+   },
+   "it": {
+    "t": "se dai un biscotto a un *topo*",
+    "n": "alcuni hanno sostenuto che il libro fosse contro i programmi di *welfare* negli stati uniti",
+    "p": "esempio: se dai il welfare a un americano, vorrà anche la sanità pagata dallo stato.\nquando avrà la sanità pagata, chiederà un aiuto per la casa.\nquando avrà l’aiuto per la casa, si accorgerà che gli serve aiuto anche con le bollette.\nquando avrà aiuto con le bollette, si chiederà perché deve pagare l’università.\nquando avrà l’università pagata, vorrà anche la cancellazione del prestito studentesco.\nquando il prestito sarà cancellato, chiederà stipendi più alti.\nquando avrà stipendi più alti, dirà che è ancora tutto troppo caro."
+   },
+   "pt-BR": {
+    "t": "se der um biscoito a um *rato*",
+    "n": "algumas pessoas disseram que o livro era contra os programas de *assistência social* nos estados unidos",
+    "p": "exemplo: se você der assistência social a um americano, ele vai querer saúde paga pelo governo também.\nquando tiver a saúde paga, vai pedir auxílio-moradia.\nquando tiver auxílio-moradia, vai perceber que ainda precisa de ajuda com as contas.\nquando tiver ajuda com as contas, vai se perguntar por que tem que pagar a faculdade.\nquando tiver a faculdade paga, vai querer o perdão do crédito estudantil também.\nquando o crédito estudantil for perdoado, vai pedir salários maiores.\nquando tiver salários maiores, vai dizer que tudo continua caro demais."
+   },
+   "ro": {
+    "t": "dacă îi dai unui *șoarece* un biscuit",
+    "n": "unii au spus că această carte e împotriva programelor de *asistență socială* din statele unite",
+    "p": "exemplu: dacă îi dai unui american ajutor social, o să vrea și sănătate plătită de stat.\ncând primește sănătatea plătită, o să ceară ajutor pentru locuință.\ncând primește ajutor pentru locuință, o să-și dea seama că are nevoie de ajutor și la facturi.\ncând primește ajutor la facturi, o să se întrebe de ce trebuie să plătească facultatea.\ncând primește facultatea plătită, o să vrea și ștergerea creditului de studii.\ncând i se șterge creditul de studii, o să ceară salarii mai mari.\ncând primește salarii mai mari, o să spună că totul e tot prea scump."
+   },
+   "tr": {
+    "t": "bir *fareye* kurabiye verirsen",
+    "n": "bazıları bu kitabın amerika’daki *sosyal yardım* programlarına karşı olduğunu iddia etti",
+    "p": "örnek: bir amerikalıya sosyal yardım verirsen, devletin karşıladığı sağlık hizmeti de ister.\nsağlık hizmeti karşılanınca, konut yardımı ister.\nkonut yardımı alınca, faturalar için de yardıma ihtiyacı olduğunu fark eder.\nfaturalar için yardım alınca, üniversiteye neden para ödediğini sorgular.\nüniversiteyi devlet karşılayınca, öğrenim kredisinin de silinmesini ister.\nöğrenim kredisi silinince, daha yüksek maaş ister.\ndaha yüksek maaş alınca da her şeyin hâlâ çok pahalı olduğunu söyler."
+   }
+  }
+ ]
+}

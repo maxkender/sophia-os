@@ -130,6 +130,8 @@ export type Post = {
   images?: Record<string, Source>;
   slides: Slide[];
   type_bleo?: "full_test" | "declinaison";
+  /** Qualité JPEG du rendu (82 par défaut) : à baisser pour un post de vraies photos refusé en HTTP 546. */
+  qualite?: number;
   parent_contenu_id?: string;
 };
 
@@ -676,6 +678,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, effaceSe
     ctx.letterSpacing = "0px";
   }
   // Qualité 82 : 7 langues × 6 slides plein format doivent tenir dans un dépôt (la fonction `pods`
-  // refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 82));
+  // refuse un corps trop lourd : HTTP 546). Un post de vraies photos (ses repas en photo, @jessicas_tt)
+  // pèse plus : `qualite` du post la baisse (10/12).
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite ?? 82));
 }

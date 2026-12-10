@@ -1,0 +1,136 @@
+{
+ "id": "fa-098",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/video/7690948590805519638",
+  "vues": 817700,
+  "accroche": "5 Ways To Be Unrecognisable In 1 Month"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "13c808ba-3bb9-4507-8ce3-b0a71908e3e0",
+ "titre": {
+  "en": "5 Ways To Become A Different Person In 30 Days"
+ },
+ "legendes": {
+  "en": "5 Ways To Become A Different Person In 30 Days #selfimprovement #learnontiktok #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta B, Sophia en 3e étape. Déclinaison G2 de fa-017 (« 5 Ways To Be Unrecognisable In 1 Month ») : même promesse reformulée (« A Different Person In 30 Days »). Étapes neuves (eau, marche du matin, muscu, coucher plus tôt), aucune commune avec fa-017, fa-001-v2 ou fa-048. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 ",
+       "bronze": true
+      },
+      {
+       "t": "WAYS TO BECOME"
+      }
+     ],
+     [
+      {
+       "t": "A DIFFERENT PERSON",
+       "bronze": true
+      }
+     ],
+     "IN 30 DAYS"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DRINK MORE",
+     "WATER"
+    ],
+    "video": {
+     "id": "lwOPaNMTGh8",
+     "titre": "How to Properly Hydrate & How Much Water to Drink Each Day | Dr. Andrew Huberman",
+     "chaine": "Huberman Lab Clips",
+     "vues": "2.1M views",
+     "date": "3 years ago",
+     "duree": "11:19",
+     "avatar": "https://yt3.ggpht.com/QG1pXMniOcWnJhTcGl3etDb9m8pZn5TsISM1qrQklZd6ExIlhArVOJ-MffOB9jgRl78BybHAdQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WALK EVERY",
+     "MORNING"
+    ],
+    "video": {
+     "id": "3Ka7B3hCg08",
+     "titre": "What Will Happen to Your Body If You Walk Every Day",
+     "chaine": "BRIGHT SIDE",
+     "vues": "20M views",
+     "date": "8 years ago",
+     "duree": "10:09",
+     "avatar": "https://yt3.ggpht.com/BimIuq2UYH1h-GQDEiV89I1dUEtpWVR8Mp_Q516vPN8rLw488Ap1G9ALhPUyqN8_HTPMbawTBDk=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "FEED YOUR",
+     "BRAIN DAILY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "START",
+     "LIFTING"
+    ],
+    "video": {
+     "id": "XIYuxAeKSM0",
+     "titre": "How to start going to the gym",
+     "chaine": "Noel Deyzel",
+     "vues": "1.7M views",
+     "date": "4 years ago",
+     "duree": "3:38",
+     "avatar": "https://yt3.ggpht.com/_fc5F1K-WlMQ_e85ztTHGvg9z0gHuLO4ES5tNyeUAnEP7huyOF8Gc4zOj4wmlhTmbIMa_HYlbQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "GO TO BED",
+     "EARLIER"
+    ],
+    "video": {
+     "id": "iMfsa7ntJZE",
+     "titre": "How To Fix Your Sleep Schedule - Reset Your Sleep Pattern (animated)",
+     "chaine": "Better Than Yesterday",
+     "vues": "2.5M views",
+     "date": "8 years ago",
+     "duree": "15:52",
+     "avatar": "https://yt3.ggpht.com/yr0VKTY_9n35A8n4czGjEIfyPFClg1NJ6VbNjwkNxhuvV9CQOh9tZ5w3r3gWNzCf8l3Oxh06=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

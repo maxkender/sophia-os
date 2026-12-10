@@ -30,7 +30,8 @@
   "et": "10/10 oskust, mida iga täiskasvanu peaks valdama enne 30",
   "fi": "10/10 taitoa, jotka jokaisen aikuisen pitäisi hallita ennen 30:tä",
   "sr": "10/10 veština koje svaka odrasla osoba treba da savlada do 30.",
-  "el": "10/10 δεξιότητες που κάθε ενήλικας πρέπει να κατέχει μέχρι τα 30"
+  "el": "10/10 δεξιότητες που κάθε ενήλικας πρέπει να κατέχει μέχρι τα 30",
+  "pt": "10/10 competências para dominar até aos 30"
  },
  "legendes": {
   "en": "10/10 Skills Every Adult Should Master By 30 #selfimprovement #learnontiktok #adulting",
@@ -55,13 +56,14 @@
   "et": "10/10 oskust, mida iga täiskasvanu peaks valdama enne 30 #oskused #eneseareng #õppimine",
   "fi": "10/10 taitoa, jotka jokaisen aikuisen pitäisi hallita ennen 30:tä #taidot #itsensäkehittäminen #oppiminen",
   "sr": "10/10 veština koje svaka odrasla osoba treba da savlada do 30. #veštine #ličnirazvoj #učenje",
-  "el": "10/10 δεξιότητες που κάθε ενήλικας πρέπει να κατέχει μέχρι τα 30 #δεξιότητες #αυτοβελτίωση #μάθηση"
+  "el": "10/10 δεξιότητες που κάθε ενήλικας πρέπει να κατέχει μέχρι τα 30 #δεξιότητες #αυτοβελτίωση #μάθηση",
+  "pt": "10/10 competências para dominar até aos 30 #desenvolvimentopessoal #aprendernotiktok #curiosidade"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7676628417169197855"
  },
- "notes": "cta B. Déclinaison G2 de fa-047 (boîte BLEO du 13/11) : même promesse (« les compétences à avoir avant 30 ans »), autres mots ; autres étapes (cuisine, premier investissement, dire non), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 20/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr. 20/11 soir : ajouté en lt, no, et et fi. 23/11 : ajouté en sr (latinica) et el.",
+ "notes": "cta B. Déclinaison G2 de fa-047 (boîte BLEO du 13/11) : même promesse (« les compétences à avoir avant 30 ans »), autres mots ; autres étapes (cuisine, premier investissement, dire non), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 20/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr. 20/11 soir : ajouté en lt, no, et et fi. 23/11 : ajouté en sr (latinica) et el. 10/12 : ajouté en pt ; vidéos natives.",
  "slides": [
   {
    "type": "couverture",
@@ -462,6 +464,23 @@
       }
      ]
     ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "COMPETÊNCIAS PARA",
+     [
+      {
+       "t": "DOMINAR ATÉ AOS 30",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -809,6 +828,21 @@
      "date": "πριν από 10 μήνες",
      "duree": "0:34",
      "avatar": "https://yt3.ggpht.com/lrO2VBTc90myjAmL_-prBUcrp41ADkV5R3Shk1LQuqqgW7OyxXbTs5zrW08HUAdAcRKOl0UhAdo=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "COZINHA 5",
+     "REFEIÇÕES FÁCEIS"
+    ],
+    "video": {
+     "id": "E5JTVJ5xiNQ",
+     "titre": "AS 10 PRIMEIRAS RECEITAS QUE VOCÊ PRECISA APRENDER PARA COZINHAR MELHOR",
+     "chaine": "Guilherme Guzela",
+     "vues": "89 mil visualizações",
+     "date": "há 4 anos",
+     "duree": "9:57",
+     "avatar": "https://yt3.ggpht.com/JaLhS1I9ZD8WdkAu9R3caH6fM4MUCYP-M8Km81fxsuCyFwC2oN5sqMDebIMNH8bXA6a0WcgykNM=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1158,6 +1192,21 @@
      "duree": "11:32",
      "avatar": "https://yt3.ggpht.com/r0BglPDepvADhT9R__14N4gE-p_066ZxUoi72M1DdKXQsMPFiUIWIx2N12_sP2XJTn_sA5uS=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt": {
+    "titre": [
+     "INVESTE OS TEUS",
+     "PRIMEIROS 1000 €"
+    ],
+    "video": {
+     "id": "WVwVUzn0uZg",
+     "titre": "Como Investiria os Meus Primeiros 1.000€ em 2027? (Passo a Passo)",
+     "chaine": "Afonso Santos",
+     "vues": "22 mil visualizações",
+     "date": "há 1 mês",
+     "duree": "18:48",
+     "avatar": "https://yt3.ggpht.com/hItnB57OaEJdutaBF_iuyWAdTfM5XkXktDyASB2SaK2rSZlgQ-AJRJU3sPvFqn_0DGOwavEQpA=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1459,6 +1508,19 @@
      "texte": [
       "5 λεπτά τη μέρα",
       "για να ξέρεις λίγο από όλα."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "SABE UM POUCO",
+     "DE TUDO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutos por dia",
+      "para saber um pouco de tudo."
      ]
     }
    }
@@ -1808,6 +1870,21 @@
      "date": "πριν από 3 έτη",
      "duree": "4:46",
      "avatar": "https://yt3.ggpht.com/0nwH4wJRqsxbMJMs3QzbG0Ofpeo2MbJfHXsIH9CQsu6IFyu1VKs2oB2DU43eX7VCG9RQKJHfAQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "APRENDE A",
+     "DIZER NÃO"
+    ],
+    "video": {
+     "id": "HdxWZhJjYis",
+     "titre": "COMO DIZER \"NÃO\" SEM CULPA",
+     "chaine": "Psicóloga Sandra Bueno",
+     "vues": "137 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "38:42",
+     "avatar": "https://yt3.ggpht.com/_viLx0gDJKGq9Ed_RBTuucYEbD5VrB4IUxlvWCqh7G-OWtJd0DNlplfNPf8crI3qDbqMUOodMw=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

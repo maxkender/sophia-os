@@ -269,3 +269,48 @@ Deno.test("integrerApplication : réponse illisible → relance", async () => {
   assertEquals(prompts.length, 2);
   assertEquals(resultat?.bestIndex, 0, "best hors bornes → première variante valable");
 });
+
+// ---------------------------------------------------------------------------
+// 1078 : la slide de fin ajoutée (sans texte) après la dernière slide.
+// ---------------------------------------------------------------------------
+
+const AVEC_FIN = (): PlacementApplicationEntree => {
+  const e = entree();
+  const fin = Math.max(...e.slides.map((s) => s.position)) + 1;
+  return {
+    ...e,
+    slides: [...e.slides, { position: fin, text: "" }],
+    positionImposee: fin,
+    slideFin: { position: fin, visuel: "un plat, avec à côté un téléphone qui affiche l'écran de l'appli Unswipe" },
+  };
+};
+
+Deno.test("slide de fin : le modèle écrit son texte (ni numéro, ni longueur à copier) et ne choisit qu'elle", () => {
+  const e = AVEC_FIN();
+  const fin = e.positionImposee!;
+  const prompt = construirePromptPlacementApplication(e);
+  assertEquals(positionsAutorisees(e.slides, fin), [fin]);
+  assertStringIncludes(prompt, `Slide ${fin} : (slide ajoutée à la fin, sans texte ; son image : un plat, avec à côté un téléphone`);
+  assertStringIncludes(prompt, `La slide ${fin} est une slide AJOUTÉE après la dernière`);
+  assertStringIncludes(prompt, `Position imposée : choisis la slide ${fin} UNIQUEMENT`);
+  assertStringIncludes(prompt, "ne PAS porter de numéro de liste");
+  assertStringIncludes(prompt, "entre 60 et 140 caractères");
+  assert(!prompt.includes("reprendre EXACTEMENT le préfixe"), "rien à reprendre : la slide n'a pas de texte");
+  assert(!prompt.includes("cite une appli concurrente"));
+});
+
+Deno.test("slide de fin : sans elle (ou ailleurs qu'à la position imposée), le prompt d'avant", () => {
+  // Vérifié octet pour octet contre le module d'avant 1078 au moment du changement ; épinglé ici sur ses règles.
+  const e = AVEC_FIN();
+  for (const p of [entree(), entree({ positionImposee: 3 }), { ...e, positionImposee: 3 }]) {
+    const prompt = construirePromptPlacementApplication(p);
+    assertStringIncludes(prompt, "- reprendre EXACTEMENT le préfixe de la slide remplacée");
+    assertStringIncludes(prompt, "(à ±20 % du nombre de caractères)");
+    assert(!prompt.includes("AJOUTÉE"));
+    assert(!prompt.includes("slide ajoutée à la fin"));
+  }
+  assertEquals(
+    construirePromptPlacementApplication({ ...e, positionImposee: 3 }),
+    construirePromptPlacementApplication({ ...e, positionImposee: 3, slideFin: undefined }),
+  );
+});

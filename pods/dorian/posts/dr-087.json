@@ -9,7 +9,18 @@
   "it": "5 misteri della storia ancora irrisolti",
   "nl": "5 raadsels uit de geschiedenis die nog steeds onopgelost zijn",
   "sr": "5 istorijskih misterija koje ni danas nisu rešene",
-  "tr": "tarihte hâlâ çözülemeyen 5 gizem"
+  "tr": "tarihte hâlâ çözülemeyen 5 gizem",
+  "bg": "5 исторически загадки, които още не са разгадани",
+  "cs": "5 historických záhad, které fakt pořád nikdo nevyřešil",
+  "el": "5 ιστορικά μυστήρια που ακόμα δεν λύθηκαν",
+  "fi": "5 historian mysteeriä, joita ei ole oikeasti vieläkään ratkaistu",
+  "fr": "5 mystères de l'histoire vraiment toujours pas résolus",
+  "hr": "5 povijesnih misterija koje stvarno još nitko nije riješio",
+  "lt": "5 istorijos paslaptys, kurių tikrai vis dar niekas neįminė",
+  "lv": "5 vēstures noslēpumi, kas tiešām joprojām nav atrisināti",
+  "pl": "5 zagadek historii, których nadal nikt nie rozwiązał",
+  "sk": "5 historických záhad, ktoré fakt stále nikto nevyriešil",
+  "sv": "5 historiska mysterier som faktiskt fortfarande är olösta"
  },
  "legendes": {
   "en": "#history #mystery #facts #smarttok",
@@ -19,7 +30,18 @@
   "it": "#storia #misteri #curiosità #cultura",
   "nl": "#geschiedenis #mysterie #weetjes #kennis",
   "sr": "#istorija #misterija #zanimljivosti #znanje",
-  "tr": "#tarih #gizem #bilgi #ilginç"
+  "tr": "#tarih #gizem #bilgi #ilginç",
+  "bg": "#история #мистерии #факти #знание",
+  "cs": "#historie #záhady #fakta #věda",
+  "el": "#ιστορία #μυστήρια #γεγονότα #γνώση",
+  "fi": "#historia #mysteerit #faktat #tieto",
+  "fr": "#histoire #mystère #culturegénérale #niche",
+  "hr": "#povijest #misterij #činjenice #znanje",
+  "lt": "#istorija #paslaptys #faktai #žinios",
+  "lv": "#vēsture #noslēpumi #fakti #zināšanas",
+  "pl": "#historia #zagadki #ciekawostki #wiedza",
+  "sk": "#história #záhady #fakty #veda",
+  "sv": "#historia #mysterier #fakta #kunskap"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -68,6 +90,61 @@
     "titre": "tarihte hâlâ çözülemeyen 5 gizem",
     "image": "images/cerveau-21.jpg",
     "legende": "(kimse bilmiyor)"
+   },
+   "bg": {
+    "titre": "5 исторически загадки, които още не са разгадани",
+    "image": "images/cerveau-34.jpg",
+    "legende": "(никой не знае)"
+   },
+   "cs": {
+    "titre": "5 historických záhad, které fakt pořád nikdo nevyřešil",
+    "image": "images/cerveau-35.jpg",
+    "legende": "(nikdo neví)"
+   },
+   "el": {
+    "titre": "5 ιστορικά μυστήρια που ακόμα δεν λύθηκαν",
+    "image": "images/cerveau-36.jpg",
+    "legende": "(κανείς δεν ξέρει)"
+   },
+   "fi": {
+    "titre": "5 historian mysteeriä, joita ei ole oikeasti vieläkään ratkaistu",
+    "image": "images/cerveau-38.jpg",
+    "legende": "(kukaan ei tiedä)"
+   },
+   "fr": {
+    "titre": "5 mystères de l'histoire vraiment toujours pas résolus",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(personne ne sait)"
+   },
+   "hr": {
+    "titre": "5 povijesnih misterija koje stvarno još nitko nije riješio",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(nitko ne zna)"
+   },
+   "lt": {
+    "titre": "5 istorijos paslaptys, kurių tikrai vis dar niekas neįminė",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(niekas nežino)"
+   },
+   "lv": {
+    "titre": "5 vēstures noslēpumi, kas tiešām joprojām nav atrisināti",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(neviens nezina)"
+   },
+   "pl": {
+    "titre": "5 zagadek historii, których nadal nikt nie rozwiązał",
+    "image": "images/cerveau-21.jpg",
+    "legende": "(nikt nie wie)"
+   },
+   "sk": {
+    "titre": "5 historických záhad, ktoré fakt stále nikto nevyriešil",
+    "image": "images/cerveau-23.jpg",
+    "legende": "(nikto nevie)"
+   },
+   "sv": {
+    "titre": "5 historiska mysterier som faktiskt fortfarande är olösta",
+    "image": "images/cerveau-27.jpg",
+    "legende": "(ingen vet)"
    }
   },
   {
@@ -111,6 +188,61 @@
     "titre": "Voynich el yazması",
     "texte": "1400'lerin başından kalma 240 sayfalık bir kitap. kimsenin okuyamadığı bir yazıyla yazılmış, var olmayan bitkilerle dolu. şifre çözücüler bir asırdır başaramıyor",
     "image": "images/voynich.jpg"
+   },
+   "bg": {
+    "titre": "Ръкописът на войнич",
+    "texte": "книга от 240 страници от началото на XV век, написана с писмо, което никой не може да прочете, пълна с растения, които не съществуват. от век насам дешифровчиците се провалят",
+    "image": "images/voynich.jpg"
+   },
+   "cs": {
+    "titre": "Voynichův rukopis",
+    "texte": "kniha o 240 stranách z počátku 15. století, psaná písmem, které nikdo nepřečte, plná rostlin, které neexistují. luštitelé šifer selhávají už sto let",
+    "image": "images/voynich.jpg"
+   },
+   "el": {
+    "titre": "Το χειρόγραφο voynich",
+    "texte": "ένα βιβλίο 240 σελίδων από τις αρχές του 1400, γραμμένο σε γραφή που κανείς δεν διαβάζει, γεμάτο φυτά που δεν υπάρχουν. οι κρυπτογράφοι αποτυγχάνουν εδώ και έναν αιώνα",
+    "image": "images/voynich.jpg"
+   },
+   "fi": {
+    "titre": "Voynichin käsikirjoitus",
+    "texte": "240-sivuinen kirja 1400-luvun alusta, kirjoitettu kirjaimin, joita kukaan ei osaa lukea, täynnä kasveja, joita ei ole olemassa. koodinmurtajat ovat epäonnistuneet sata vuotta",
+    "image": "images/voynich.jpg"
+   },
+   "fr": {
+    "titre": "Le manuscrit de voynich",
+    "texte": "un livre de 240 pages du début des années 1400, écrit dans une écriture que personne ne sait lire, plein de plantes qui n'existent pas. les meilleurs décrypteurs échouent depuis un siècle",
+    "image": "images/voynich.jpg"
+   },
+   "hr": {
+    "titre": "Voynichev rukopis",
+    "texte": "knjiga od 240 stranica s početka 15. stoljeća, napisana pismom koje nitko ne zna čitati, puna biljaka koje ne postoje. razbijači šifri ne uspijevaju već stoljeće",
+    "image": "images/voynich.jpg"
+   },
+   "lt": {
+    "titre": "Voyničiaus rankraštis",
+    "texte": "240 puslapių knyga iš XV a. pradžios, parašyta raštu, kurio niekas negali perskaityti, pilna neegzistuojančių augalų. šifrų laužytojai nesėkmingai bando jau šimtmetį",
+    "image": "images/voynich.jpg"
+   },
+   "lv": {
+    "titre": "Voiniča manuskripts",
+    "texte": "240 lappušu grāmata no 15. gadsimta sākuma, rakstīta rakstā, ko neviens nespēj izlasīt, pilna ar augiem, kas neeksistē. šifru lauzēji cieš neveiksmi jau gadsimtu",
+    "image": "images/voynich.jpg"
+   },
+   "pl": {
+    "titre": "Rękopis wojnicza",
+    "texte": "240-stronicowa księga z początku xv wieku, zapisana pismem, którego nikt nie umie przeczytać, pełna roślin, które nie istnieją. łamacze szyfrów polegają od stu lat",
+    "image": "images/voynich.jpg"
+   },
+   "sk": {
+    "titre": "Voynichov rukopis",
+    "texte": "kniha s 240 stranami zo začiatku 15. storočia, písaná písmom, ktoré nikto neprečíta, plná rastlín, ktoré neexistujú. lúštitelia šifier zlyhávajú už sto rokov",
+    "image": "images/voynich.jpg"
+   },
+   "sv": {
+    "titre": "Voynichmanuskriptet",
+    "texte": "en bok på 240 sidor från tidigt 1400-tal, skriven med en skrift som ingen kan läsa, full av växter som inte finns. kodknäckare har misslyckats i hundra år",
+    "image": "images/voynich.jpg"
    }
   },
   {
@@ -153,6 +285,61 @@
    "tr": {
     "titre": "Lineer A",
     "texte": "girit'teki minosluların yazısı, yaklaşık 3.500 yaşında. işaretlerin çoğunu seslendirebiliyoruz ama kelimelerin ne anlama geldiğini kimse bilmiyor",
+    "image": "images/lineaire-a.jpg"
+   },
+   "bg": {
+    "titre": "Линеар а",
+    "texte": "писмото на минойците от крит, на около 3500 години. можем да прочетем звуците на много знаци, но никой не знае какво значат думите",
+    "image": "images/lineaire-a.jpg"
+   },
+   "cs": {
+    "titre": "Lineární písmo a",
+    "texte": "písmo mínojců z kréty, staré asi 3 500 let. hodně znaků umíme vyslovit, ale nikdo neví, co ta slova znamenají",
+    "image": "images/lineaire-a.jpg"
+   },
+   "el": {
+    "titre": "Γραμμική α",
+    "texte": "η γραφή των μινωιτών της κρήτης, περίπου 3.500 ετών. μπορούμε να προφέρουμε πολλά σημεία της, αλλά κανείς δεν ξέρει τι σημαίνουν οι λέξεις",
+    "image": "images/lineaire-a.jpg"
+   },
+   "fi": {
+    "titre": "Lineaari a",
+    "texte": "kreetan minolaisten kirjoitus, noin 3 500 vuotta vanha. monen merkin äänteet tunnetaan, mutta kukaan ei tiedä, mitä sanat tarkoittavat",
+    "image": "images/lineaire-a.jpg"
+   },
+   "fr": {
+    "titre": "Le linéaire a",
+    "texte": "l'écriture des minoens de crète, vieille d'environ 3 500 ans. on sait lire le son de beaucoup de signes, mais personne ne sait ce que veulent dire les mots",
+    "image": "images/lineaire-a.jpg"
+   },
+   "hr": {
+    "titre": "Linear a",
+    "texte": "pismo minojaca s krete, staro oko 3500 godina. znamo izgovoriti mnoge znakove, ali nitko ne zna što riječi znače",
+    "image": "images/lineaire-a.jpg"
+   },
+   "lt": {
+    "titre": "Linijinis a raštas",
+    "texte": "kretos minojiečių raštas, maždaug 3 500 metų senumo. daugelį ženklų mokame ištarti, bet niekas nežino, ką reiškia žodžiai",
+    "image": "images/lineaire-a.jpg"
+   },
+   "lv": {
+    "titre": "Lineārā a rakstība",
+    "texte": "krētas mīnojiešu rakstība, apmēram 3500 gadus veca. daudzas zīmes protam izrunāt, bet neviens nezina, ko vārdi nozīmē",
+    "image": "images/lineaire-a.jpg"
+   },
+   "pl": {
+    "titre": "Pismo linearne a",
+    "texte": "pismo minojczyków z krety, sprzed około 3500 lat. wiele znaków umiemy wymówić, ale nikt nie wie, co znaczą słowa",
+    "image": "images/lineaire-a.jpg"
+   },
+   "sk": {
+    "titre": "Lineárne písmo a",
+    "texte": "písmo mínojcov z kréty, staré asi 3 500 rokov. veľa znakov vieme vysloviť, ale nikto nevie, čo tie slová znamenajú",
+    "image": "images/lineaire-a.jpg"
+   },
+   "sv": {
+    "titre": "Linear a",
+    "texte": "minoernas skrift på kreta, ungefär 3 500 år gammal. vi kan uttala många av tecknen, men ingen vet vad orden betyder",
     "image": "images/lineaire-a.jpg"
    }
   },
@@ -198,6 +385,61 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "günde 10 dakika, gerçek bir profesörün yazdığı bir ders, sonra bir quiz. tarih her diziden daha tuhaf",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути на ден, урок, написан от истински професор, после куиз. историята е по-странна от всеки сериал",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut denně, lekce od skutečného profesora a pak kvíz. dějiny jsou podivnější než jakýkoli seriál",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά τη μέρα, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ. η ιστορία είναι πιο παράξενη από κάθε σειρά",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia päivässä, oikean professorin kirjoittama oppitunti ja sitten visa. historia on oudompaa kuin mikään sarja",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes par jour, une leçon écrite par un vrai prof, puis un quiz. l'histoire est plus étrange que n'importe quelle série",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. povijest je čudnija od bilo koje serije",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių per dieną, tikro profesoriaus parašyta pamoka, tada testas. istorija keistesnė už bet kurį serialą",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes dienā, īsta profesora rakstīta nodarbība, pēc tam tests. vēsture ir dīvaināka par jebkuru seriālu",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut dziennie, lekcja napisana przez prawdziwego profesora, potem quiz. historia jest dziwniejsza niż każdy serial",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút denne, lekcia od skutočného profesora a potom kvíz. dejiny sú čudnejšie než akýkoľvek seriál",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "10 minuter om dagen, en lektion skriven av en riktig professor, sedan ett quiz. historien är konstigare än alla serier",
+    "telephone": "cours"
    }
   },
   {
@@ -240,6 +482,61 @@
    "tr": {
     "titre": "Kayıp Roanoke kolonisi",
     "texte": "1590'da bir erzak gemisi geri döndüğünde 100'den fazla İngiliz sömürgeci ortadan kaybolmuştu. tek ipucu: bir direğe kazınmış \"croatoan\" kelimesi",
+    "image": "images/roanoke.jpg"
+   },
+   "bg": {
+    "titre": "Изгубената колония роанок",
+    "texte": "през 1590 г. кораб с провизии се връща и открива, че над 100 английски колонисти са изчезнали. единствената следа: думата „croatoan“, издълбана в един стълб",
+    "image": "images/roanoke.jpg"
+   },
+   "cs": {
+    "titre": "Ztracená kolonie roanoke",
+    "texte": "v roce 1590 se vrátila zásobovací loď a víc než 100 anglických osadníků bylo pryč. jediná stopa: slovo „croatoan“ vyřezané do kůlu",
+    "image": "images/roanoke.jpg"
+   },
+   "el": {
+    "titre": "Η χαμένη αποικία του roanoke",
+    "texte": "το 1590 ένα πλοίο ανεφοδιασμού γύρισε και βρήκε πάνω από 100 άγγλους αποίκους εξαφανισμένους. το μόνο στοιχείο: η λέξη «croatoan» χαραγμένη σε έναν πάσσαλο",
+    "image": "images/roanoke.jpg"
+   },
+   "fi": {
+    "titre": "Roanoken kadonnut siirtokunta",
+    "texte": "vuonna 1590 huoltolaiva palasi ja yli 100 englantilaista siirtolaista oli poissa. ainoa vihje: pylvääseen kaiverrettu sana ”croatoan”",
+    "image": "images/roanoke.jpg"
+   },
+   "fr": {
+    "titre": "La colonie perdue de roanoke",
+    "texte": "en 1590, un navire de ravitaillement revient et trouve plus de 100 colons anglais disparus. seul indice : le mot « croatoan » gravé sur un poteau",
+    "image": "images/roanoke.jpg"
+   },
+   "hr": {
+    "titre": "Izgubljena kolonija roanoke",
+    "texte": "1590. vratio se brod s opskrbom i otkrio da je nestalo više od 100 engleskih kolonista. jedini trag: riječ „croatoan“ urezana u stup",
+    "image": "images/roanoke.jpg"
+   },
+   "lt": {
+    "titre": "Dingusi roanoke kolonija",
+    "texte": "1590 m. sugrįžęs atsargų laivas rado dingusius daugiau nei 100 anglų kolonistų. vienintelis pėdsakas: į stulpą įrėžtas žodis „croatoan“",
+    "image": "images/roanoke.jpg"
+   },
+   "lv": {
+    "titre": "Pazudusī roanokas kolonija",
+    "texte": "1590. gadā atgriezies apgādes kuģis atklāja, ka vairāk nekā 100 angļu kolonistu ir pazuduši. vienīgā norāde: stabā iegriezts vārds “croatoan”",
+    "image": "images/roanoke.jpg"
+   },
+   "pl": {
+    "titre": "Zaginiona kolonia roanoke",
+    "texte": "w 1590 statek z zaopatrzeniem wrócił i okazało się, że ponad 100 angielskich osadników zniknęło. jedyny ślad: słowo „croatoan” wyryte na słupie",
+    "image": "images/roanoke.jpg"
+   },
+   "sk": {
+    "titre": "Stratená kolónia roanoke",
+    "texte": "v roku 1590 sa vrátila zásobovacia loď a viac než 100 anglických osadníkov zmizlo. jediná stopa: slovo „croatoan“ vyrezané do stĺpa",
+    "image": "images/roanoke.jpg"
+   },
+   "sv": {
+    "titre": "Den försvunna kolonin roanoke",
+    "texte": "1590 kom ett försörjningsskepp tillbaka och över 100 engelska kolonister var borta. enda ledtråden: ordet ”croatoan” inristat i en stolpe",
     "image": "images/roanoke.jpg"
    }
   },
@@ -284,6 +581,61 @@
     "titre": "Mary Celeste",
     "texte": "1872'de atlantik'te sürüklenirken bulundu. yükü, yiyecekleri ve eşyaları yerindeydi ama gemide kimse yoktu. filika kayıptı. mürettebat bir daha hiç görülmedi",
     "image": "images/navire-fantome.jpg"
+   },
+   "bg": {
+    "titre": "Мери селест",
+    "texte": "намерена да се носи в атлантика през 1872 г. с товар, храна и вещи на борда и без никого. спасителната лодка я няма. екипажът никога повече не е видян",
+    "image": "images/navire-fantome.jpg"
+   },
+   "cs": {
+    "titre": "Mary celeste",
+    "texte": "v roce 1872 ji našli unášenou v atlantiku, s nákladem, jídlem a věcmi na palubě, ale bez lidí. záchranný člun chyběl. posádku už nikdo nikdy neviděl",
+    "image": "images/navire-fantome.jpg"
+   },
+   "el": {
+    "titre": "Το mary celeste",
+    "texte": "βρέθηκε να πλέει ακυβέρνητο στον ατλαντικό το 1872, με φορτίο, φαγητό και προσωπικά αντικείμενα πάνω του, χωρίς κανέναν. η σωσίβια λέμβος έλειπε. το πλήρωμα δεν ξαναβρέθηκε ποτέ",
+    "image": "images/navire-fantome.jpg"
+   },
+   "fi": {
+    "titre": "Mary celeste",
+    "texte": "löydettiin ajelehtimasta atlantilla vuonna 1872 lasti, ruoka ja tavarat kyydissä, mutta ei ketään. pelastusvene puuttui. miehistöä ei nähty enää koskaan",
+    "image": "images/navire-fantome.jpg"
+   },
+   "fr": {
+    "titre": "La mary celeste",
+    "texte": "retrouvée à la dérive dans l'atlantique en 1872, avec cargaison, nourriture et affaires à bord, mais personne. le canot de sauvetage avait disparu. l'équipage n'a jamais été revu",
+    "image": "images/navire-fantome.jpg"
+   },
+   "hr": {
+    "titre": "Mary celeste",
+    "texte": "pronađena kako pluta atlantikom 1872., s teretom, hranom i stvarima na brodu, ali bez ikoga. čamac za spašavanje je nestao. posada više nikad nije viđena",
+    "image": "images/navire-fantome.jpg"
+   },
+   "lt": {
+    "titre": "Mary celeste",
+    "texte": "1872 m. rastas dreifuojantis atlante su kroviniu, maistu ir daiktais, bet be nė vieno žmogaus. gelbėjimo valties nebuvo. įgulos daugiau niekas nematė",
+    "image": "images/navire-fantome.jpg"
+   },
+   "lv": {
+    "titre": "Mērija selesta",
+    "texte": "1872. gadā atrasta dreifējam atlantijā ar kravu, pārtiku un mantām uz klāja, bet bez neviena cilvēka. glābšanas laivas nebija. apkalpi vairs neviens neredzēja",
+    "image": "images/navire-fantome.jpg"
+   },
+   "pl": {
+    "titre": "Mary celeste",
+    "texte": "w 1872 znaleziono ją dryfującą po atlantyku, z ładunkiem, jedzeniem i rzeczami na pokładzie, ale bez nikogo. szalupy nie było. załogi już nigdy nie widziano",
+    "image": "images/navire-fantome.jpg"
+   },
+   "sk": {
+    "titre": "Mary celeste",
+    "texte": "v roku 1872 ju našli unášanú v atlantiku, s nákladom, jedlom a vecami na palube, ale bez ľudí. záchranný čln chýbal. posádku už nikto nikdy nevidel",
+    "image": "images/navire-fantome.jpg"
+   },
+   "sv": {
+    "titre": "Mary celeste",
+    "texte": "hittades drivande i atlanten 1872, med last, mat och tillhörigheter ombord, men ingen människa. livbåten var borta. besättningen sågs aldrig igen",
+    "image": "images/navire-fantome.jpg"
    }
   },
   {
@@ -326,6 +678,61 @@
    "tr": {
     "titre": "Nazca çizgileri",
     "texte": "yaklaşık 2.000 yıl önce peru çölüne kazınmış dev çizimler, bazıları sadece havadan okunabiliyor. neden yapıldıkları hâlâ tartışılıyor",
+    "image": "images/nazca.jpg"
+   },
+   "bg": {
+    "titre": "Линиите на наска",
+    "texte": "огромни рисунки, издраскани в перуанската пустиня преди около 2000 години, някои се виждат цели само от въздуха. защо са направени, още се спори",
+    "image": "images/nazca.jpg"
+   },
+   "cs": {
+    "titre": "Obrazce v nazce",
+    "texte": "obří kresby vyškrábané do peruánské pouště asi před 2 000 lety, některé jsou celé vidět jen ze vzduchu. proč vznikly, se pořád vedou spory",
+    "image": "images/nazca.jpg"
+   },
+   "el": {
+    "titre": "Οι γραμμές της νάσκα",
+    "texte": "γιγάντια σχέδια χαραγμένα στην έρημο του περού πριν από περίπου 2.000 χρόνια, κάποια φαίνονται ολόκληρα μόνο από ψηλά. γιατί φτιάχτηκαν ακόμα συζητιέται",
+    "image": "images/nazca.jpg"
+   },
+   "fi": {
+    "titre": "Nazcan linjat",
+    "texte": "jättimäisiä kuvioita, jotka raaputettiin perun aavikkoon noin 2 000 vuotta sitten. osan näkee kokonaan vain ilmasta. miksi ne tehtiin, kiistellään yhä",
+    "image": "images/nazca.jpg"
+   },
+   "fr": {
+    "titre": "Les lignes de nazca",
+    "texte": "des dessins géants tracés dans le désert péruvien il y a environ 2 000 ans, certains lisibles en entier seulement depuis le ciel. pourquoi ils ont été faits, on en débat encore",
+    "image": "images/nazca.jpg"
+   },
+   "hr": {
+    "titre": "Linije u nazci",
+    "texte": "golemi crteži izgrebani u peruanskoj pustinji prije oko 2000 godina, neki se cijeli vide samo iz zraka. zašto su nastali, još se raspravlja",
+    "image": "images/nazca.jpg"
+   },
+   "lt": {
+    "titre": "Naskos linijos",
+    "texte": "milžiniški piešiniai, išbraižyti peru dykumoje maždaug prieš 2 000 metų, kai kuriuos visus matyti tik iš oro. kodėl jie sukurti, vis dar ginčijamasi",
+    "image": "images/nazca.jpg"
+   },
+   "lv": {
+    "titre": "Naskas līnijas",
+    "texte": "milzīgi zīmējumi, ieskrāpēti peru tuksnesī apmēram pirms 2000 gadiem, dažus pilnībā var redzēt tikai no gaisa. kāpēc tie radīti, joprojām strīdas",
+    "image": "images/nazca.jpg"
+   },
+   "pl": {
+    "titre": "Linie nazca",
+    "texte": "gigantyczne rysunki wydrapane na peruwiańskiej pustyni około 2000 lat temu, niektóre widać w całości tylko z powietrza. po co powstały, wciąż się spierają",
+    "image": "images/nazca.jpg"
+   },
+   "sk": {
+    "titre": "Obrazce v nazce",
+    "texte": "obrie kresby vyškriabané do peruánskej púšte asi pred 2 000 rokmi, niektoré vidno celé len zo vzduchu. prečo vznikli, sa stále vedú spory",
+    "image": "images/nazca.jpg"
+   },
+   "sv": {
+    "titre": "Nazcalinjerna",
+    "texte": "jättelika figurer inristade i perus öken för ungefär 2 000 år sedan, vissa syns i sin helhet bara från luften. varför de gjordes diskuteras fortfarande",
     "image": "images/nazca.jpg"
    }
   }

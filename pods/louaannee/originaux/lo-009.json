@@ -14,7 +14,7 @@
  "musique_titre": "son original - Electro Anthology",
  "musique_url": "https://www.tiktok.com/music/son-original-electro-anthology-7318860575797267232",
  "inspirations": [],
- "notes": "Remake du post prouvé de @visionboards4u « screenshots to save that help you understand food » (372,9 k vues, 10/10, 8 slides) : une couverture (des boîtes de meal prep sur un plan de travail), puis 7 infographies sur fond blanc (« best heart foods: » et ses aliments en piles sur une planche de marbre). Images PROPRES sans IA : ses textes noirs sur le blanc (titre, notes au-dessus des piles, calories) effacés en rendant le fond (rangs), les noms sous les piles refaits par retouche par exemples (motif), sa signature effacée. Aucune marque, aucune célébrité. Le texte de chaque slide en anglais : le titre et les aliments, sans ses chiffres. Slide 9, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa de la banque (5b5c288b) et la vraie capture de Calyra ; son texte pont sans appli. Sa slide de pub n'existe pas dans ce post. ÉTAT 07/12 : PAS DÉPOSÉ. Premier rendu : la couverture garde un rectangle (rangs sur un mur en dégradé : passer en motif) ; le bas de chaque carte de marbre (ses noms) est déchiqueté par la retouche (motif sur toute la largeur) : effacer chaque nom seul, ou recouper la carte au-dessus des noms ; slides 4 et 5 : ses calories sont dans la carte (au-dessus des piles), pas sur le blanc : les effacer à part.",
+ "notes": "Remake du post prouvé de @visionboards4u « screenshots to save that help you understand food » (372,9 k vues, 10/10, 8 slides) : une couverture (des boîtes de meal prep sur un plan de travail), puis 7 infographies sur fond blanc (« best heart foods: » et ses aliments en piles sur une planche de marbre). Images PROPRES sans IA : ses textes noirs sur le blanc (titre, notes au-dessus des piles, calories) effacés en rendant le fond (rangs), les noms sous les piles refaits par retouche par exemples (motif), sa signature effacée. Aucune marque, aucune célébrité. Le texte de chaque slide en anglais : le titre et les aliments, sans ses chiffres. Slide 9, la DERNIÈRE : la slide Calyra (slide_app), le bol saumon-quinoa de la banque (5b5c288b) et la vraie capture de Calyra ; son texte pont sans appli. Sa slide de pub n'existe pas dans ce post. ÉTAT 07/12 : PAS DÉPOSÉ. Premier rendu : la couverture garde un rectangle (rangs sur un mur en dégradé : passer en motif) ; le bas de chaque carte de marbre (ses noms) est déchiqueté par la retouche (motif sur toute la largeur) : effacer chaque nom seul, ou recouper la carte au-dessus des noms ; slides 4 et 5 : ses calories sont dans la carte (au-dessus des piles), pas sur le blanc : les effacer à part. 08/12 : couverture réglée (motif) ; slides 4 et 5 retirées (calories dans la carte) ; le bas des cartes rendu au blanc (rangs pleine largeur) coupe les piles net : pas assez propre, toujours NON DÉPOSÉ.",
  "images": {
   "images/source/7695190448133999902/1.jpg": {
    "source": "sa slide",
@@ -30,16 +30,6 @@
    "source": "sa slide",
    "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
    "slide": 3
-  },
-  "images/source/7695190448133999902/4.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
-   "slide": 4
-  },
-  "images/source/7695190448133999902/5.jpg": {
-   "source": "sa slide",
-   "url": "https://www.tiktok.com/@visionboards4u/photo/7695190448133999902",
-   "slide": 5
   },
   "images/source/7695190448133999902/6.jpg": {
    "source": "sa slide",
@@ -75,7 +65,7 @@
       520,
       195
      ],
-     "efface": "rangs"
+     "efface": "motif"
     }
    ],
    "texte_overlay": "screenshots to save that help you understand food",
@@ -103,9 +93,9 @@
       0,
       1212,
       1080,
-      76
+      101
      ],
-     "efface": "motif"
+     "efface": "rangs"
     },
     {
      "id": "signature",
@@ -144,9 +134,9 @@
       0,
       1160,
       1080,
-      120
+      145
      ],
-     "efface": "motif"
+     "efface": "rangs"
     },
     {
      "id": "signature",
@@ -165,88 +155,6 @@
   },
   {
    "position": 4,
-   "image": "images/source/7695190448133999902/4.jpg",
-   "zones": [
-    {
-     "id": "haut",
-     "type": "efface",
-     "box": [
-      0,
-      330,
-      1080,
-      347
-     ],
-     "efface": "rangs"
-    },
-    {
-     "id": "bas",
-     "type": "efface",
-     "box": [
-      0,
-      1200,
-      1080,
-      90
-     ],
-     "efface": "motif"
-    },
-    {
-     "id": "signature",
-     "type": "efface",
-     "box": [
-      0,
-      1345,
-      1080,
-      60
-     ],
-     "efface": "rangs"
-    }
-   ],
-   "texte_overlay": "best pre-workout foods:\nbanana, white rice, potatoes, oats, sourdough bread, sweet potatoes, dates",
-   "legende_banque": "stacks of pre-workout foods on a light marble board: banana, white rice, potatoes, oats, sourdough bread, sweet potato and dates on a white background"
-  },
-  {
-   "position": 5,
-   "image": "images/source/7695190448133999902/5.jpg",
-   "zones": [
-    {
-     "id": "haut",
-     "type": "efface",
-     "box": [
-      0,
-      330,
-      1080,
-      368
-     ],
-     "efface": "rangs"
-    },
-    {
-     "id": "bas",
-     "type": "efface",
-     "box": [
-      0,
-      1255,
-      1080,
-      83
-     ],
-     "efface": "motif"
-    },
-    {
-     "id": "signature",
-     "type": "efface",
-     "box": [
-      0,
-      1415,
-      1080,
-      60
-     ],
-     "efface": "rangs"
-    }
-   ],
-   "texte_overlay": "highest protein foods:\nchicken breast, shrimp, tuna, turkey breast, lean beef, greek yogurt, eggs, cottage cheese",
-   "legende_banque": "stacks of high protein foods on a light marble board: chicken, shrimp, tuna, turkey, beef, yogurt, eggs and cottage cheese on a white background"
-  },
-  {
-   "position": 6,
    "image": "images/source/7695190448133999902/6.jpg",
    "zones": [
     {
@@ -267,9 +175,9 @@
       0,
       1200,
       1080,
-      90
+      115
      ],
-     "efface": "motif"
+     "efface": "rangs"
     },
     {
      "id": "signature",
@@ -287,7 +195,7 @@
    "legende_banque": "stacks of gut friendly foods on a light marble board: yogurt, oats, potatoes, berries, beans and lentils, kiwi, avocado and broccoli on a white background"
   },
   {
-   "position": 7,
+   "position": 5,
    "image": "images/source/7695190448133999902/7.jpg",
    "zones": [
     {
@@ -308,9 +216,9 @@
       0,
       1095,
       1080,
-      175
+      200
      ],
-     "efface": "motif"
+     "efface": "rangs"
     },
     {
      "id": "signature",
@@ -328,7 +236,7 @@
    "legende_banque": "stacks of foods on a light marble board: chicken, eggs, yogurt, beef, salmon, broccoli, berries and watermelon on a white background"
   },
   {
-   "position": 8,
+   "position": 6,
    "image": "images/source/7695190448133999902/8.jpg",
    "zones": [
     {
@@ -349,9 +257,9 @@
       0,
       1205,
       1080,
-      95
+      120
      ],
-     "efface": "motif"
+     "efface": "rangs"
     },
     {
      "id": "signature",
@@ -369,7 +277,7 @@
    "legende_banque": "stacks of carbs on a light marble board: potatoes, oats, jasmine rice, sweet potato, quinoa, sourdough bread and banana on a white background"
   },
   {
-   "position": 9,
+   "position": 7,
    "image": "images/banque/bol-saumon-quinoa.jpg",
    "zones": [
     {

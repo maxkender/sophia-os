@@ -46,10 +46,18 @@
  *   POST { action: "annonce", cle, objet, corps, poster_ids?, limite?, executer? }   admin : un email d'annonce, une fois,
  *       à chaque invité Mellow (hors US, actif, sans STOP), traduit dans sa langue. Sans executer : aperçu.
  *
+ *   POST { action: "renvoyer_mon_invitation" }   10/12 (Max, cohorte du 14/12) : le POSTEUR connecté (bouton « Resend my
+ *       Mellow invitation » du dashboard), une fois par heure au plus. Pas encore invité : son invitation (comme
+ *       inviter_recrue, seulement si reglages.mellow.invitations_actives). Invité, pas inscrit : son état relu chez Mellow
+ *       (poster_sync), puis le lien personnel de l'invitation renvoyé par email à l'adresse invitée (Mellow refuse une
+ *       2e invitation à la même adresse). Déjà inscrit : rien. Chaque essai est noté (mellow_evenements,
+ *       « renvoi_invitation_posteur »).
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow, peutEtreAdresseConnue } from "../_shared/mellow_api.ts";
-import { emailRefuseParMellow } from "../_shared/mellow_bot.ts";
+import { emailRefuseParMellow, texteEtapeMellow } from "../_shared/mellow_bot.ts";
+import { emailMellowNouveau, emailRenvoiInvitation } from "../_shared/mellow_nouveaux.ts";
 import {
   bonusPayableAuto, controleSolde, deviseSolde, deviseSoldeLue, filtrerAuto, type LigneTache, lirePosteurs, payerLignes, rapprocher, type TacheMellow,
   trierLignes,
@@ -59,7 +67,7 @@ import {
   aChercherParEmail, aDesBlocages, champsListe, champsPret, compterPlusAnciens, detailsAFaire, type FreelanceMellow,
   indexerFreelances, lireMoyens, type MoyensPaiement, normaliserFreelance, prioriserDetails, profilComplet, trouverFreelance,
 } from "../_shared/mellow_suivi.ts";
-import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { assertAuthorised, assertRole, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 import { dansFenetreMellow, decisionRelanceMellow, emailRelanceMellow, type EtatRelanceMellow } from "../_shared/parcours_mellow.ts";
 import { aideDejaDite, PIED_EN, rendreEmailRuul } from "../_shared/ruul.ts";
 import { envoyerSuivi } from "../_shared/emails.ts";
@@ -590,6 +598,81 @@ async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ 
   return tout;
 }
 
+/** 10/12 : parmi ces posteurs, les nouveaux (1066 : candidature Join, jamais payés ailleurs). Erreur : aucun (textes d'avant). */
+async function posteursNouveaux(ids: string[]): Promise<Set<string>> {
+  const res = new Set<string>();
+  for (let i = 0; i < ids.length; i += 150) {
+    const { data, error } = await supabase.rpc("mellow_posteurs_nouveaux", { p_ids: ids.slice(i, i + 150) });
+    if (error) {
+      console.error("[mellow] mellow_posteurs_nouveaux", error.message);
+      return new Set();
+    }
+    for (const x of (data ?? []) as (string | { mellow_posteurs_nouveaux?: string })[]) {
+      const id = typeof x === "string" ? x : x?.mellow_posteurs_nouveaux;
+      if (id) res.add(id);
+    }
+  }
+  return res;
+}
+
+/** 10/12 : le délai entre deux renvois demandés par un posteur. */
+const RENVOI_DELAI_MS = 60 * 60_000;
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : le bouton « Resend my Mellow invitation » du dashboard (le posteur connecté), une
+ * fois par heure. Réponse : { ok, etat, email? } ; etat = invite | renvoye | deja_inscrit | attendre | equipe | pas_mellow.
+ */
+async function renvoyerMonInvitation(posterId: string): Promise<Record<string, unknown>> {
+  const maintenant = new Date();
+  const { data: recent } = await supabase.from("mellow_evenements").select("recu_at").eq("poster_id", posterId)
+    .eq("nom", "renvoi_invitation_posteur").gte("recu_at", new Date(maintenant.getTime() - RENVOI_DELAI_MS).toISOString()).limit(1);
+  if ((recent ?? []).length) return { ok: true, etat: "attendre" };
+  // L'essai est noté d'abord (une empreinte par heure : deux clics en même temps ne partent pas deux fois).
+  const empreinte = `renvoi_invitation_posteur:${posterId}:${maintenant.toISOString().slice(0, 13)}`;
+  const { error: dejaPris } = await supabase.from("mellow_evenements").insert({
+    empreinte, nom: "renvoi_invitation_posteur", poster_id: posterId, corps: {}, resultat: "en_cours",
+  });
+  if (dejaPris) return /duplicate key/i.test(dejaPris.message) ? { ok: true, etat: "attendre" } : { ok: false, etat: "equipe", error: dejaPris.message };
+  const finir = async (r: Record<string, unknown>) => {
+    await supabase.from("mellow_evenements").update({
+      resultat: String(r.etat ?? "?"), traite_at: new Date().toISOString(), corps: r, erreur: typeof r.error === "string" ? r.error : null,
+    }).eq("empreinte", empreinte);
+    return r;
+  };
+  try {
+    const [{ data: p }, { data: hub }, { data: m }] = await Promise.all([
+      supabase.from("profiles").select("prenom, canal_paie, ruul_jeton").eq("id", posterId).maybeSingle(),
+      supabase.from("hub_posteurs").select("pays_code").eq("profile_id", posterId).limit(1).maybeSingle(),
+      supabase.from("mellow_posteurs").select("email, invite_at, inscrit, freelancer_uuid, erreur").eq("poster_id", posterId).maybeSingle(),
+    ]);
+    if (!p || p.canal_paie !== "mellow") return await finir({ ok: false, etat: "pas_mellow" });
+    // Pas encore invité : l'invitation (comme à la création de sa fiche).
+    if (!m?.invite_at) {
+      const r = await inviterRecrue({ poster_id: posterId });
+      if (r.ok && (r as { invite?: boolean }).invite) {
+        const { data: apres } = await supabase.from("mellow_posteurs").select("email").eq("poster_id", posterId).maybeSingle();
+        return await finir({ ok: true, etat: "invite", email: apres?.email ?? null });
+      }
+      return await finir({ ok: true, etat: "equipe", raison: (r as { raison?: string; error?: string }).raison ?? (r as { error?: string }).error ?? "pas invité" });
+    }
+    if (m.inscrit) return await finir({ ok: true, etat: "deja_inscrit", email: m.email });
+    // Invité : l'état relu chez Mellow (il a pu s'inscrire entre-temps), puis le lien personnel par email.
+    const sync = await posterSync({ poster_id: posterId, executer: true }) as Record<string, unknown>;
+    if ((sync.apres as { inscrit?: boolean } | undefined)?.inscrit === true) return await finir({ ok: true, etat: "deja_inscrit", email: m.email });
+    const lien = (typeof sync.lien_inscription === "string" ? sync.lien_inscription : null) ?? await lienInscription(m.freelancer_uuid);
+    if (!lien || !m.email) return await finir({ ok: true, etat: "equipe", raison: "lien d'invitation indisponible" });
+    const pays = hub?.pays_code ? String(hub.pays_code).toUpperCase() : null;
+    const mail = emailRenvoiInvitation({ prenom: p.prenom ?? null, pays, email: m.email, lien });
+    const lienStop = p.ruul_jeton ? `${URL_RUUL}?stop=${p.ruul_jeton}` : OS_URL;
+    const rendu = await emailTraduit(posterId, { objet: mail.objet, corps: mail.corps, lienStop }, [p.prenom, m.email, lien]);
+    const e = await envoyerSuivi({ to: m.email, objet: rendu.objet, html: rendu.html, texte: rendu.texte, stop: lienStop, tags: ["mellow", "mellow_renvoi_invitation"] });
+    if (!e.ok) return await finir({ ok: false, etat: "equipe", error: String(e.erreur ?? "échec de l'envoi") });
+    return await finir({ ok: true, etat: "renvoye", email: m.email });
+  } catch (x) {
+    return await finir({ ok: false, etat: "equipe", error: messageErreur(x) });
+  }
+}
+
 /**
  * 03/12 (Max) : les relances Mellow, une fois par jour. Seulement canal_paie = 'mellow' (les posteurs Ruul, aux États-Unis,
  * gardent les relances Ruul). Sans executer : l'aperçu (qui, quelle étape, le texte anglais), rien n'est envoyé ni écrit.
@@ -630,6 +713,8 @@ async function relances(corps: Record<string, unknown>) {
   ]);
   const profil = new Map(profils.map((p) => [p.id, p]));
   const pays = new Map(hubs.map((h) => [h.profile_id, h.pays_code ? String(h.pays_code).toUpperCase() : null]));
+  // 10/12 (Max, cohorte du 14/12) : les nouveaux (cohorte Join, jamais payés ailleurs) ont leur propre texte.
+  const nouveaux = await posteursNouveaux(ids);
   const historique = new Map<string, { n: number; derniere: string | null }>();
   for (const f of faites) {
     const h = historique.get(f.poster_id) ?? { n: 0, derniere: null };
@@ -681,7 +766,9 @@ async function relances(corps: Record<string, unknown>) {
         continue;
       }
     }
-    const mail = emailRelanceMellow(e, d.numero);
+    const mail = nouveaux.has(s.poster_id)
+      ? emailMellowNouveau({ prenom: e.prenom, pays: e.pays, email: s.email, etape: d.etape, prochaine: texteEtapeMellow(e, e.pays) })
+      : emailRelanceMellow(e, d.numero);
     if (!executer) {
       if (bilan.apercu.length < 10) bilan.apercu.push({ poster_id: s.poster_id, etape: d.etape, numero: d.numero, ...mail });
       continue;
@@ -940,6 +1027,24 @@ async function emailTraduit(posterId: string, e: { objet: string; corps: string;
 }
 
 Deno.serve(async (request) => {
+  // 10/12 : le posteur connecté (bouton « Resend my Mellow invitation ») : son invitation seulement, rien d'autre.
+  if (request.method === "POST") {
+    let action: unknown = null;
+    try {
+      action = (JSON.parse(await request.clone().text()) as { action?: unknown })?.action;
+    } catch { /* lu plus bas */ }
+    if (action === "renvoyer_mon_invitation") {
+      const acces = await assertRole(request, ["poster", "admin"]);
+      if (acces instanceof Response) return acces;
+      if (acces.userId === "cron" || !/^[0-9a-f-]{36}$/i.test(acces.userId)) return json({ ok: false, error: "posteur connecté seulement" }, 400);
+      try {
+        return json(await renvoyerMonInvitation(acces.userId));
+      } catch (e) {
+        console.error("[mellow] renvoyer_mon_invitation", messageErreur(e));
+        return json({ ok: false, etat: "equipe" }, 500);
+      }
+    }
+  }
   const refus = await assertAuthorised(request);
   if (refus) return refus;
   let corps: Record<string, unknown> = {};

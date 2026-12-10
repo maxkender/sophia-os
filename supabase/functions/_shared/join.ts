@@ -8,6 +8,7 @@
 import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.ts";
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
+import { ligneRappelMellow, paragrapheBienvenueMellow } from "./mellow_nouveaux.ts";
 import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
 import { cleBienvenue, dateLocale, echeanceTexte, joursEntre, jourSemaineLocal, type TypeRelance } from "./whatsapp_relances.ts";
 import { nomBienvenue, VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
@@ -876,6 +877,8 @@ export function texteRappel(
     prenom: string; lundi: string; limite: string; avantDepart: boolean; handle?: string | null; ruulEmail?: string | null;
     /** 03/12 : Mellow (tous les pays sauf les États-Unis) ou Ruul (États-Unis). Absent : Ruul (comme avant). */
     paie?: CanalPaieJoin;
+    /** 10/12 : le pays du candidat (ce que Mellow demande : numéro fiscal, Hongrie à part). */
+    pays?: string | null;
     /** 26/11 : l'identifiant de l'OS (join_candidatures.email_os), pour l'étape « se connecter ». */
     login?: string | null;
   },
@@ -909,8 +912,9 @@ export function texteRappel(
       ].join("\n")
       : `Create your new TikTok account: your TikTok details (username, name, photo and bio) are on your dashboard (${LIEN_DASHBOARD_OS}).`,
     warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}) and click « Start warmup ». ${CONSIGNE_WARMUP}`,
+    // 10/12 (Max, cohorte du 14/12) : ce que Mellow demande, en clair (selon le pays), et le renvoi en un clic.
     ruul: v.paie === "mellow"
-      ? `Set up Mellow to get paid (about 10 minutes): open the invitation email from Mellow and create your account with ${v.ruulEmail ?? "the same email"}, complete your profile (your tax number is usually your national ID number), then add your Visa or Mastercard. The steps are on your checklist.`
+      ? ligneRappelMellow({ email: v.ruulEmail ?? null, pays: v.pays ?? null })
       : `Set up Ruul to get paid (about 10 minutes): create your account${v.ruulEmail ? ` with ${v.ruulEmail}` : ""}, then add your ID and bank details. Your personal Ruul link is on your checklist.`,
     slack: `Join our Slack with your personal email and your full name: ${LIEN_SLACK}`,
   };
@@ -959,11 +963,15 @@ export function texteRappelMotDePasse(v: {
   };
 }
 
+/** 10/12 : la consigne de warm-up de Max, mot pour mot (la même que les modèles WhatsApp _u). */
+export const CONSIGNE_WARMUP_JOIN = CONSIGNE_WARMUP;
+
 export type TypeMessageJoin =
   | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee"
-  | "excuses_code";
+  | "excuses_code" | "dernier_warmup";
 export const TYPES_MESSAGE_JOIN: readonly TypeMessageJoin[] = [
   "code_rappel", "signature_j1", "signature_j3", "signature_vendredi", "expiree", "acces", "acceptee", "refusee", "excuses_code",
+  "dernier_warmup",
 ];
 
 /**
@@ -1003,6 +1011,8 @@ export function texteMessage(
     ruulParEmail?: boolean;
     /** acces (03/12) : Mellow (tous les pays sauf les États-Unis) ou Ruul (États-Unis). Absent : Ruul (comme avant). */
     paie?: CanalPaieJoin;
+    /** acces (10/12) : le pays du candidat (ce que Mellow demande : numéro fiscal, Hongrie à part). */
+    pays?: string | null;
   },
 ): { objet: string; corps: string; bouton: string | null; boutonApres?: number } {
   const salut = `Hi ${v.prenom},`;
@@ -1020,6 +1030,15 @@ export function texteMessage(
         objet: "Sorry — your code didn't reach you",
         corps: `${salut}\n\nWe're sorry: on December 9 our emails had a problem for a few hours, and the code to confirm your email may never have reached you.\n\nIf you're still interested, log in again with your email: we'll send you a new code right away. It takes 1 minute.`,
         bouton: "Finish my application",
+      };
+    // 10/12 (Max, cohorte du 14/12) : le vendredi et le samedi avant le lundi, à ceux qui ont créé leur compte TikTok
+    // sans lancer le warm-up. La consigne de warm-up est mot pour mot celle de Max. `lien` : le dashboard de l'OS.
+    case "dernier_warmup":
+      return {
+        objet: "Last step before Monday: your TikTok warm-up",
+        corps: `${salut}\n\nYour TikTok account is created. One step is left before you start${v.lundi ? ` on ${v.lundi}` : " on Monday"}: the warm-up.\n\n` +
+          `Tap « Start warmup » on your dashboard, then:\n${CONSIGNE_WARMUP_JOIN}`,
+        bouton: "Open my dashboard",
       };
     case "signature_j1":
     case "signature_j3":
@@ -1058,8 +1077,10 @@ export function texteMessage(
         ? `- Your password: choose it here → ${v.lien} (your personal « Set my password » link, valid 14 days)`
         : "- Your password: you choose it with your personal « Set my password » link, which arrives as soon as your account is created";
       // 03/12 (Max) : hors États-Unis, Mellow ; l'invitation part de Mellow (fonction mellow), jamais de Join.
+      // 10/12 (Max, cohorte du 14/12) : un nouveau posteur (jamais payé ailleurs) : ce que Mellow demande, en clair, et
+      // le renvoi de l'invitation en un clic depuis le dashboard (mellow_nouveaux.ts).
       const ruul = v.paie === "mellow"
-        ? `Mellow (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack). Your invitation arrives in a separate email from Mellow${v.ruulEmail ? `, sent to ${v.ruulEmail}` : ""}: open it, create your account with that same email (don't change it), complete your profile (your tax number is usually your national ID number) and add your Visa or Mastercard. About 10 minutes. The steps are on your checklist: ${JOIN_URL_PUBLIC}`
+        ? paragrapheBienvenueMellow({ email: v.ruulEmail ?? null, pays: v.pays ?? null, checklist: JOIN_URL_PUBLIC })
         : v.ruulParEmail
         ? `Ruul (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack). Your personal Ruul link arrives in a separate email${v.ruulEmail ? ` (create your account with ${v.ruulEmail})` : ""}, and it's on your checklist: ${JOIN_URL_PUBLIC}`
         : `Ruul (our payment platform) — you can set it up later, before your first pay: it's not required to start. The most important now is to log in to your dashboard and get everything ready (TikTok, warm-up, Slack).\n\n${guideRuul(v.ruulEmail ?? null, null)}`;

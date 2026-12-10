@@ -254,6 +254,7 @@ const COMPTE = "principal";
  *       0470 : carte « Contract to link » : posteur créé, relié, bienvenue envoyée.
  *       Profil déjà créé par la HM (même contrat) : HM et tarif posés, bienvenue envoyée.
  *   { action: "paie_mk_preparer", semaine, confirmer? }  admin (09/12 : 1re semaine et jours Calyra sur MK, non financés)
+ *   { action: "calyra_fermer", contrats, executer? }  admin (10/12 : fermetures Calyra, plan de calyra_mig_fermeture_plan)
  *   { action: "jalon_creer", contrat_id, nom, montant, confirmer }  admin
  *       31/10 : une milestone créée sans être financée, notée dans « To fund by hand ».
  *   { action: "welcomes_envoyer", poster_ids, confirmer }  admin
@@ -400,6 +401,13 @@ Deno.serve(async (request) => {
         // Jamais sans « confirmer », jamais un jalon non financé, déjà payé ou dont l'échéance n'est pas passée.
         if (body.confirmer !== true) return json({ ok: false, error: "confirmer: true requis" }, 400);
         return json(await jalonLiberer(supabase, par, String(body.contrat_id ?? ""), String(body.jalon_id ?? "")));
+      }
+      case "calyra_fermer": {
+        // 10/12 (Max) : fermetures Calyra (plan validé, migration 1069) ; simulation sans `executer: true`.
+        const contrats: string[] = Array.isArray(body.contrats) ? body.contrats.map(String).slice(0, 10) : [];
+        const resultats = [];
+        for (const c of contrats) resultats.push(await calyraFermer(supabase, par, c, body.executer === true));
+        return json({ ok: resultats.every((r) => r.ok), resultats });
       }
       case "message_posteur":
         return json(await messagePosteur(supabase, par, String(body.poster_id ?? ""), String(body.texte ?? ""), body.type));
@@ -6961,4 +6969,106 @@ async function jalonLiberer(supabase: Supabase, par: string | null, contrat: str
   const apres = await relireJalons(supabase, par, contrat, tenant, "jalon_liberer_confirmer");
   const paye = jalonPaye(apres.jalons, c.jalon.id);
   return { ok: paye, contrat, jalon: c.jalon.id, nom: c.jalon.nom, montant, ...(paye ? {} : { error: "approuvé, mais pas encore lu « payé » chez Upwork : à vérifier" }) };
+}
+
+/**
+ * 10/12 (Max) : fermetures Calyra (contrats MK des créateurs non gardés). Le plan validé est dans
+ * calyra_mig_fermeture_plan (migration 1069) : payer la part due des milestones financées (le reste revient à la
+ * fermeture), payer les jours dus hors escrow en bonus du montant exact (l'API ne finance plus), puis fermer sans
+ * avis public. Chaque paiement est noté AVANT l'appel dans calyra_mig_fermeture_etapes : jamais deux fois. Jamais un
+ * contrat gardé (calyra_mig_fiches), jamais hors MK. `execute` n'est mis sur la ligne que si tout a réussi. Aucun message.
+ */
+async function calyraFermer(supabase: Supabase, par: string | null, contrat: string, executer: boolean) {
+  if (!/^\d+$/.test(contrat)) return { ok: false, contrat, error: "contrat_id requis" };
+  const { data: plan } = await supabase.from("calyra_mig_fermeture_plan").select("*").eq("contrat_id", contrat).maybeSingle();
+  if (!plan) return { ok: false, contrat, error: "pas dans le plan validé" };
+  const { data: ligne } = await supabase.from("calyra_mig_fermeture").select("execute, a_part").eq("contrat_id", contrat).maybeSingle();
+  if (!ligne || ligne.a_part) return { ok: false, contrat, error: "ligne absente ou à part" };
+  if (ligne.execute) return { ok: true, contrat, deja: true };
+  const { data: garde } = await supabase.from("calyra_mig_fiches").select("profile_id").eq("upwork_contract_id", contrat).limit(1);
+  if ((garde ?? []).length) return { ok: false, contrat, error: "contrat gardé : jamais fermé" };
+  if ((await tenantDe(supabase, contrat)) !== ORG_MK) return { ok: false, contrat, error: "contrat hors MK" };
+
+  const { data: deja } = await supabase.from("calyra_mig_fermeture_etapes").select("etape, statut").eq("contrat_id", contrat);
+  const etat = new Map((deja ?? []).map((e) => [String(e.etape), String(e.statut)]));
+  if ([...etat.values()].some((s) => s !== "fait")) return { ok: false, contrat, error: `étape en suspens : ${JSON.stringify(Object.fromEntries(etat))} (à vérifier à la main)` };
+  const noter = async (etape: string, montant: number | null, statut: "envoi" | "fait" | "erreur", reponse: unknown = null) => {
+    const { error } = await supabase.from("calyra_mig_fermeture_etapes").upsert({ contrat_id: contrat, etape, montant, statut, reponse, at: new Date().toISOString() });
+    return error?.message ?? null;
+  };
+
+  const lu = await relireJalons(supabase, par, contrat, ORG_MK, "calyra_fermer_lire");
+  if (!lu.jalons) return { ok: false, contrat, error: `milestones illisibles : ${lu.erreur}` };
+  const approuver = (Array.isArray(plan.approuver) ? plan.approuver : []) as { depot: number; montant: number; nom?: string }[];
+  const pris = new Set<string>();
+  const cibles: { etape: string; jalon: JalonUpwork; montant: number }[] = [];
+  for (const [i, a] of approuver.entries()) {
+    const etape = `approuver_${i}`;
+    if (etat.get(etape) === "fait") continue;
+    const j = lu.jalons.find((x) => !pris.has(x.id) && ETATS_FINANCES.includes(x.etat) && Math.abs((x.depot ?? 0) - Number(a.depot)) < 0.01 && !((x.paye ?? 0) > 0));
+    if (!j) return { ok: false, contrat, error: `milestone financée de ${a.depot} $ introuvable (déjà payée ou rendue ?)`, jalons: lu.jalons };
+    if (!(Number(a.montant) > 0) || Number(a.montant) > (j.depot ?? 0) + 0.001) return { ok: false, contrat, error: `montant ${a.montant} $ hors du financé (${j.depot} $)` };
+    pris.add(j.id);
+    cibles.push({ etape, jalon: j, montant: Math.round(Number(a.montant) * 100) / 100 });
+  }
+  const bonus = Math.round(Number(plan.bonus ?? 0) * 100) / 100;
+  const faireBonus = bonus > 0 && etat.get("bonus") !== "fait";
+  const financeAvant = lu.jalons.filter((x) => ETATS_FINANCES.includes(x.etat)).reduce((n, x) => n + Math.max(0, (x.depot ?? 0) - (x.paye ?? 0)), 0);
+  const aRendre = Math.round((financeAvant - cibles.reduce((n, c) => n + c.montant, 0)) * 100) / 100;
+  const apercu = {
+    contrat, createur: plan.createur,
+    approuver: cibles.map((c) => ({ jalon: c.jalon.id, nom: c.jalon.nom, depot: c.jalon.depot, montant: c.montant })),
+    bonus: faireBonus ? bonus : 0, rendu_attendu: aRendre, fermer: plan.fermer === true,
+  };
+  if (!executer) return { ok: true, simulation: true, ...apercu };
+
+  const resultat: Record<string, unknown> = { ...apercu, payes: [] as unknown[] };
+  for (const c of cibles) {
+    const e0 = await noter(c.etape, c.montant, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const partiel = c.montant < (c.jalon.depot ?? 0) - 0.001;
+    const ap = await ecrire(supabase, {
+      par, action: "paie_calyra_fermer_approuver", query: MUTATION_APPROUVER, tenant: ORG_MK, contrat, montant: c.montant,
+      variables: { input: { id: c.jalon.id, paidAmount: centimes(c.montant), paymentComment: c.jalon.nom || "Content posting",
+        ...(partiel ? { underpaymentReason: "Paid for the days posted until the end of the contract" } : {}) } },
+    });
+    if (ap.erreur || !ap.data?.approveMilestone) {
+      await noter(c.etape, c.montant, "erreur", { erreur: ap.erreur });
+      return { ok: false, contrat, error: `approbation ${c.jalon.id} : ${ap.erreur ?? "réponse vide"}`, ...resultat };
+    }
+    await noter(c.etape, c.montant, "fait", ap.data);
+    (resultat.payes as unknown[]).push({ jalon: c.jalon.id, montant: c.montant, partiel });
+  }
+  if (faireBonus) {
+    const e0 = await noter("bonus", bonus, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const envoi = await ecrire(supabase, {
+      par, action: "bonus_calyra_fermer", query: MUTATION_BONUS, tenant: ORG_MK, contrat, montant: bonus, compte: COMPTE,
+      variables: { input: { contractId: contrat, amount: bonus, comment: String(plan.bonus_motif ?? "Days posted"), notes: "calyra fermeture", type: "BONUS" } },
+    });
+    if (envoi.erreur) {
+      await noter("bonus", bonus, "erreur", { erreur: envoi.erreur });
+      return { ok: false, contrat, error: `bonus : ${envoi.erreur} (à vérifier avant tout nouvel essai)`, ...resultat };
+    }
+    await noter("bonus", bonus, "fait", envoi.data);
+    resultat.bonus_facture = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+  }
+  if (plan.fermer === true && etat.get("fermer") !== "fait") {
+    const e0 = await noter("fermer", aRendre, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const fe = await ecrire(supabase, {
+      par, action: "fermer_calyra", query: MUTATION_FERMER_CONTRAT, tenant: ORG_MK, contrat, montant: aRendre,
+      variables: { contractId: contrat, input: { reasonRef: await raisonFin(supabase) } },
+    });
+    if (fe.erreur || fe.data?.endContractByClient?.success !== true) {
+      await noter("fermer", aRendre, "erreur", { erreur: fe.erreur });
+      return { ok: false, contrat, error: `fermeture : ${fe.erreur ?? "non confirmée par Upwork"}`, ...resultat };
+    }
+    await noter("fermer", aRendre, "fait", fe.data);
+    const apres = await relireJalons(supabase, par, contrat, ORG_MK, "calyra_fermer_relire");
+    resultat.jalons_apres = apres.jalons?.map((x) => ({ id: x.id, etat: x.etat, depot: x.depot, paye: x.paye })) ?? null;
+    resultat.encore_finance = apres.jalons ? apres.jalons.filter((x) => ETATS_FINANCES.includes(x.etat)).reduce((n, x) => n + Math.max(0, (x.depot ?? 0) - (x.paye ?? 0)), 0) : null;
+  }
+  await supabase.from("calyra_mig_fermeture").update({ execute: true, execute_at: new Date().toISOString(), resultat }).eq("contrat_id", contrat);
+  return { ok: true, ...resultat };
 }

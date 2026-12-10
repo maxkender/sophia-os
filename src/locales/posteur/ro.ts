@@ -338,7 +338,7 @@ const ro: Record<string, string> = {
   "posts.texteSlide": "Textul de pus pe poză",
   "posts.title": "Postări",
   "recreationPosteur.texte": "Contul tău @{{ancien}} a fost înlocuit cu @{{nouveau}} pe {{le}}. Creează @{{nouveau}} pe TikTok și pornește încălzirea înainte de duminică la miezul nopții: postările tale reîncep pe {{lundi}}.",
-  "referral.dashCorps": "Recomandă pe cineva să devină creator. Dacă termină prima săptămână de postări, primești 10 $. 10 persoane = 100 $.",
+  "referral.dashCorps": "Recomandă pe cineva să devină creator. Dacă termină prima săptămână de postări, primești 5 $. 10 persoane = 50 $.",
   "referral.dashLien": "Deschide recomandările →",
   "referral.dashTitre": "Recomandă un creator",
   "retour.aideComparer": "Derulează-le pe amândouă, slide cu slide. Feedbackul e pe pagina următoare.",

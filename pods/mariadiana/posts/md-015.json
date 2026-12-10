@@ -18,7 +18,8 @@
   "hr": "Slike koje izgledaju kao fotografije",
   "lv": "Gleznas, kas izskatās pēc fotogrāfijām",
   "ro": "Picturi care arată ca niște fotografii",
-  "pt-BR": "Pinturas que parecem fotografias"
+  "pt-BR": "Pinturas que parecem fotografias",
+  "cs": "Obrazy, které vypadají jako fotografie"
  },
  "legendes": {
   "en": "#arthistory #painting #ingres #holbein #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #ingres #holbein #muzej",
   "lv": "#mākslasvēsture #glezniecība #ingres #holbein #muzejs",
   "ro": "#istoriaartei #pictura #ingres #holbein #muzeu",
-  "pt-BR": "#históriadaarte #pintura #ingres #holbein #museu"
+  "pt-BR": "#históriadaarte #pintura #ingres #holbein #museu",
+  "cs": "#dejinyumeni #malirstvi #ingres #holbein #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem fotografias"
+   },
+   "cs": {
+    "titre": "Obrazy, které vypadají jako fotografie"
    }
   },
   {
@@ -167,6 +172,11 @@
     "titre": "Hermann von Wedigh",
     "texte": "era um comerciante alemão em Londres quando Holbein o pintou, em 1532. A inscrição diz que ele tinha 29 anos. O casaco preto, as luvas, o papel enfiado no livro: dá quase para tocar.",
     "artiste": "Hans Holbein, o Jovem"
+   },
+   "cs": {
+    "titre": "Hermann von Wedigh",
+    "texte": "byl německý obchodník v Londýně, když ho Holbein roku 1532 namaloval. Nápis říká, že mu bylo 29. Černý kabát, rukavice, papír zastrčený v knize: skoro se jich lze dotknout.",
+    "artiste": "Hans Holbein mladší"
    }
   },
   {
@@ -225,6 +235,11 @@
    "pt-BR": {
     "titre": "Vaso de flores",
     "texte": "foi pintado em 1716 por Margareta Haverman, a única aluna do grande pintor de flores Jan van Huysum. Em 1722 ela entrou na Academia Francesa, e depois foi expulsa quando disseram que o mestre tinha pintado o quadro dela.",
+    "artiste": "Margareta Haverman"
+   },
+   "cs": {
+    "titre": "Váza s květinami",
+    "texte": "namalovala roku 1716 Margareta Havermanová, jediná žačka velkého malíře květin Jana van Huysuma. V roce 1722 vstoupila do Francouzské akademie, pak byla vyloučena, když lidé tvrdili, že její dílo namaloval její učitel.",
     "artiste": "Margareta Haverman"
    }
   },
@@ -285,6 +300,11 @@
     "titre": "Princesa de Broglie",
     "texte": "levou quase três anos para Ingres: o cetim, a renda, o ouro da poltrona, cada reflexo nas pérolas. Ela morreu de tuberculose sete anos depois, aos 35. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
     "artiste": "Ingres"
+   },
+   "cs": {
+    "titre": "Princezna de Broglie",
+    "texte": "zabrala Ingresovi téměř tři roky: satén, krajka, zlato židle, každý odlesk na jejích perlách. O sedm let později zemřela na tuberkulózu, v 35 letech. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Ingres"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "1807, Friedland",
     "texte": "mostra Napoleão saudado pelos seus couraceiros no dia de uma grande vitória. Meissonier trabalhou nele por mais de dez anos e estudou cavalos a galope com tanta obsessão que mandou construir um pequeno trilho para acompanhá-los.",
+    "artiste": "Ernest Meissonier"
+   },
+   "cs": {
+    "titre": "1807, Friedland",
+    "texte": "ukazuje Napoleona zdraveného jeho kyrysníky v den velkého vítězství. Meissonier na něm pracoval víc než deset let a studoval koně v cvalu tak posedle, že nechal postavit malou kolejovou dráhu, aby je mohl sledovat.",
     "artiste": "Ernest Meissonier"
    }
   }

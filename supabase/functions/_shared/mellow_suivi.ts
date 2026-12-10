@@ -2,7 +2,7 @@
  * Suivi Mellow des posteurs (03/12), la partie sans réseau ni base (testable) : ce que la fonction mellow (action
  * « sync ») et le webhook mellow-webhook écrivent dans mellow_posteurs, et quand un posteur est « prêt » à être payé.
  *
- * Prêt = inscrit chez Mellow + profil complet (infos fiscales) + un moyen de paiement utilisable (carte vérifiée,
+ * Prêt = inscrit chez Mellow + un moyen de paiement utilisable (carte vérifiée,
  * ou compte bancaire vérifié) + pas de blocage connu (relevé par check-task-requirements au moment de payer).
  * pret_at garde la PREMIÈRE fois où le posteur a été prêt (jamais effacé : la paie s'en sert comme repère).
  */
@@ -63,7 +63,9 @@ export interface EtatSuivi {
 
 export function calculerPret(e: EtatSuivi): boolean {
   const bloque = Array.isArray(e.blocages) && e.blocages.length > 0;
-  return e.inscrit === true && e.profil_complet === true && e.moyen_paiement === true && !bloque;
+  // 09/12 (Sanja, Mia) : plus de profil_complet ici. L'API Mellow ne rend pas toujours le pays fiscal alors que Mellow
+  // dit au posteur que tout est bon ; c'est Mellow qui décide au moment de payer (check-task-requirements).
+  return e.inscrit === true && e.moyen_paiement === true && !bloque;
 }
 
 /** pret et pret_at à écrire pour l'état fusionné (ancien + nouveau) d'une ligne. */

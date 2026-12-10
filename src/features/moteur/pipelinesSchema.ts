@@ -153,7 +153,7 @@ export const SCHEMA_UPDATE_ELO: PipelineAction = {
       kind: "api",
       api: "Apify scrapeStats(handle) — sans download images",
       env: "APIFY_TOKEN (ou équivalent)",
-      detail: "Match passage.publie_url → id vidéo · 1 compte / invoke Edge",
+      detail: "Match passage.publie_url → id vidéo · 4 comptes en parallèle / invoke Edge",
       onFail: "② scrapePost(url) puis ③ cohérence ±36h",
     },
     {
@@ -244,7 +244,7 @@ export const SCHEMA_ASSIGNATION: PipelineAction = {
       rang: "①",
       label: "Enqueue + kick drain ELO",
       kind: "api",
-      api: "elo_dernier_run done=false → kick rattrapage-elo (1 compte)",
+      api: "elo_dernier_run done=false → kick rattrapage-elo (4 comptes en parallèle)",
       detail:
         "Minuit enfile le drain ; cron minute rattrapage-elo-drain reprend si le kick meurt. Contourne PAUSE_ELO_RUNTIME.",
       onFail: "Cron minute reprend ; sinon Relancer / Rattrapage ELO (4j)",

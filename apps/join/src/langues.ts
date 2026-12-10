@@ -35,6 +35,12 @@ export const LANGUE_PAR_PAYS: Readonly<Record<string, string>> = {
   JP: "ja", KR: "ko",
 };
 
+/** 09/12 (Max) : la langue de Join d'un pays (code ISO), "" si le pays n'en a pas ou si Join ne la connaît pas. */
+export function langueDuPays(pays: string, connues: (code: string) => boolean): string {
+  const c = LANGUE_PAR_PAYS[pays.trim().toUpperCase()];
+  return c && connues(c) ? c : "";
+}
+
 /** Codes de navigateur qui ne sont pas ceux de Join : norvégien (nb, nn), hébreu ancien code (iw). */
 const ALIAS: Readonly<Record<string, string>> = { nb: "no", nn: "no", iw: "he" };
 

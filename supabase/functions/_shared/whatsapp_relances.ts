@@ -25,6 +25,7 @@
  */
 import { heureOk as heureOkPays, fuseauDuPays, paysDuNumero, refusRelance } from "./whatsapp.ts";
 import { DASHBOARD_V2 } from "./whatsapp_modeles_v2.ts";
+import { nomBienvenue, VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 
 export const LIEN_DASHBOARD_WA = DASHBOARD_V2;
 export const LIEN_SITE_WA = "https://vik-studios-creators.com";
@@ -223,14 +224,17 @@ export function modeleRelance(
   const lundi = f.cohorte_lundi ?? "";
   const v2: Record<TypeRelance, string[]> = {
     contract_to_sign: [prenom, LIEN_SITE_WA],
-    welcome_start: [prenom, lundi ? lundiTexte(lundi) : "", lundi ? echeanceTexte(lundi) : "", f.handle ?? "", VIDEO_GUIDE_WA],
+    // 09/12 : la vidéo en lien court (132005 : le texte rempli dépassait 1 024 caractères en de, el, fr, it).
+    welcome_start: [prenom, lundi ? lundiTexte(lundi) : "", lundi ? echeanceTexte(lundi) : "", f.handle ?? "", VIDEO_GUIDE_COURT],
     account_ready: [prenom, LIEN_DASHBOARD_WA],
     start_posting_today: [prenom, VIDEO_GUIDE_WA],
     warmup_start: [prenom, lundi ? lundiTexte(lundi) : "", (f.niche ?? "").trim() || NICHE_GENERIQUE, lundi ? echeanceTexte(lundi) : ""],
     ruul_payment_setup: [prenom],
     no_posts_week: [prenom],
   };
-  if (ok(type) && v2[type].every((x) => x)) return { nom: type, langue: "en", variables: v2[type] };
+  // 09/12 : la bienvenue part en version courte (welcome_start_short) dès qu'elle est APPROVED, sinon welcome_start.
+  const nom = type === "welcome_start" ? nomBienvenue(approuves) : ok(type) ? type : null;
+  if (nom && v2[type].every((x) => x)) return { nom, langue: "en", variables: v2[type] };
   const repli = REPLIS[type];
   if (repli && ok(repli.nom)) return { nom: repli.nom, langue: "en", variables: [prenom, repli.lien] };
   return null;

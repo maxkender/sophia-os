@@ -79,7 +79,16 @@ const VARIANTES_ICEBERG = [
 export type Hobby = { t: string; image: string };
 export type Iceberg = { etages: Hobby[][]; question?: string };
 
-export type TypeSlide = "couverture" | "item" | "iceberg_couverture" | "iceberg";
+/**
+ * Sa tier list (« tier list of Linux distros », 82 k ; « … Programming languages », 73 k), 2 slides :
+ * la couverture sur fond gris clair (« tier list of », un objet au centre, le sujet en grand, deux petits
+ * objets en bas) puis la grille S+ à F. Chez nous, les cases portent des noms (jamais de logos) et la
+ * slide de la grille finit par la recommandation de Sophia avec son icône (`sophia`).
+ */
+export type CouvertureTier = { haut: string; image: string; titre: string; sous?: string; coins?: [string, string]; variante?: number };
+export type Tier = { entete?: string; rangs: { r: string; items: string[] }[]; sophia?: string };
+
+export type TypeSlide = "couverture" | "item" | "iceberg_couverture" | "iceberg" | "tier_couverture" | "tier";
 export type Slide = {
   type: TypeSlide;
   /** `sophia` sur LA slide de l'appli (une seule : l'item Sophia, ou la slide de l'iceberg). */
@@ -89,7 +98,7 @@ export type Slide = {
 
 export type Post = {
   id: string;
-  format: "liste" | "iceberg";
+  format: "liste" | "iceberg" | "tier";
   /** Le post de @dorian.frog qui sert de preuve (format et sujet qui ont marché). */
   source?: { url: string; vues: number; publie_le?: string; accroche: string };
   titre: Record<string, string>;
@@ -111,7 +120,7 @@ export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter((l) => post.legendes[l] && post.slides.every((s) => s[l]));
 }
 /** La slide Sophia, que l'OS marque `position_sophia`. */
-export const estSlideSophia = (s: Slide) => s.app === "sophia" && s.type !== "couverture" && s.type !== "iceberg_couverture";
+export const estSlideSophia = (s: Slide) => s.app === "sophia" && s.type !== "couverture" && s.type !== "iceberg_couverture" && s.type !== "tier_couverture";
 
 /** Les textes d'une slide, pour la note de pertinence. */
 export function textesSlide(s: Slide, langue: string): string {
@@ -119,6 +128,11 @@ export function textesSlide(s: Slide, langue: string): string {
   if (s.type === "couverture") return `${c.titre} ${c.legende ?? ""}`.trim();
   if (s.type === "item") return [c.titre, c.difficulte ? `${DIFFICULTE[langue] ?? DIFFICULTE.en}: ${c.difficulte}` : "", c.citation ?? "", c.texte].filter(Boolean).join(" — ");
   if (s.type === "iceberg_couverture") return `${c.haut} ${c.bas}`;
+  if (s.type === "tier_couverture") return `${c.haut} ${c.titre} ${c.sous ?? ""}`.trim();
+  if (s.type === "tier") {
+    const t = c as unknown as Tier;
+    return [t.entete ?? "", ...t.rangs.map((r) => `${r.r}: ${r.items.join(", ")}`), t.sophia ?? ""].filter(Boolean).join(" ; ");
+  }
   return (c as Iceberg).etages.map((e, i) => `${i + 1}. ${e.map((h) => h.t).join(", ")}`).join(" ; ");
 }
 
@@ -217,7 +231,7 @@ async function couvertureListe(ctx: Ctx, c: CouvertureListe) {
 }
 
 /** « difficulty: » dans la langue du deck. */
-const DIFFICULTE: Record<string, string> = { en: "difficulty", de: "schwierigkeit", it: "difficoltà", "pt-BR": "dificuldade", tr: "zorluk", sv: "svårighet", nl: "moeilijkheid", hu: "nehézség", sr: "težina", ro: "dificultate", lv: "grūtība", sk: "náročnosť", cs: "obtížnost", pl: "trudność", bg: "трудност" };
+const DIFFICULTE: Record<string, string> = { en: "difficulty", de: "schwierigkeit", it: "difficoltà", "pt-BR": "dificuldade", tr: "zorluk", sv: "svårighet", nl: "moeilijkheid", hu: "nehézség", sr: "težina", ro: "dificultate", lv: "grūtība", sk: "náročnosť", cs: "obtížnost", pl: "trudność", bg: "трудност", lt: "sudėtingumas", el: "δυσκολία", hr: "težina", fr: "difficulté", fi: "vaikeus" };
 
 /**
  * L'écran de Sophia dans la langue du deck : `assets/sophia/<langue>/telephone-<écran>.jpg`
@@ -354,6 +368,111 @@ async function iceberg(ctx: Ctx, c: Iceberg) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// Format `tier`
+// ---------------------------------------------------------------------------
+
+/** Ses couleurs de rangs (relevé du 09/12) et son fond gris clair. */
+const TIER = {
+  fond: "#eceee9",
+  couleurs: { "S+": "#e8382d", S: "#e8382d", A: "#f39a3d", B: "#f8c77c", C: "#f7ef8e", D: "#c4e59c", E: "#a9d8c9", F: "#8e86dc" } as Record<string, string>,
+  x0: 58,
+  x1: 1022,
+  etiquette: 150,
+  ligne: 148,
+  haut: 205,
+};
+const FONDS_TIER = ["#eceee9", "#ebece8", "#eef0ec", "#e9ecea", "#eeeeea", "#e8ebe7", "#edefe9"];
+
+async function tierCouverture(ctx: Ctx, c: CouvertureTier) {
+  const v = c.variante ?? 0;
+  ctx.fillStyle = FONDS_TIER[v % FONDS_TIER.length];
+  ctx.fillRect(0, 0, L, H);
+  ctx.fillStyle = COULEUR.texte;
+  ctx.textAlign = "center";
+  const ligne = (t: string, base: number, taille: number) => {
+    let s = taille;
+    ctx.font = `${s}px "${POLICE.iceberg}"`;
+    while (ctx.measureText(t).width > 980 && s > 40) ctx.font = `${(s -= 2)}px "${POLICE.iceberg}"`;
+    ctx.fillText(t, L / 2, base);
+  };
+  ligne(c.haut, 255, 112);
+  const img = await image(c.image);
+  const k = Math.min(560 / img.width, 480 / img.height);
+  const w = img.width * k, h = img.height * k;
+  ctx.save();
+  if (v % 2 === 1) {
+    ctx.translate(L, 0);
+    ctx.scale(-1, 1);
+  }
+  ctx.drawImage(img, (L - w) / 2, 330 + (480 - h) / 2, w, h);
+  ctx.restore();
+  ligne(c.titre, 1000, 150);
+  if (c.sous) ligne(c.sous, 1100, 84);
+  if (c.coins) {
+    const [g, d] = v % 2 === 1 ? [c.coins[1], c.coins[0]] : c.coins;
+    for (const [chemin, x] of [[g, 60], [d, 800]] as const) {
+      const o = await image(chemin);
+      const kk = Math.min(220 / o.width, 200 / o.height);
+      ctx.drawImage(o, x + (220 - o.width * kk) / 2, 1200 + (200 - o.height * kk), o.width * kk, o.height * kk);
+    }
+  }
+}
+
+async function tier(ctx: Ctx, c: Tier) {
+  ctx.fillStyle = TIER.fond;
+  ctx.fillRect(0, 0, L, H);
+  if (c.entete) {
+    ctx.font = `54px "${POLICE.texte}"`;
+    ctx.fillStyle = COULEUR.texte;
+    ctx.textAlign = "left";
+    ctx.fillText(c.entete, TIER.x0 + 10, 150);
+  }
+  const lc = (TIER.x1 - TIER.x0 - TIER.etiquette) / 4;
+  let y = TIER.haut;
+  for (const [i, rang] of c.rangs.entries()) {
+    if (rang.items.length > 4) throw new Error(`tier : 4 cases par rang au plus (${rang.r})`);
+    // Son F est détaché des autres rangs.
+    if (rang.r === "F" && i > 0) y += 42;
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(TIER.x0, y, TIER.x1 - TIER.x0, TIER.ligne);
+    ctx.fillStyle = TIER.couleurs[rang.r] ?? "#cccccc";
+    ctx.fillRect(TIER.x0, y, TIER.etiquette, TIER.ligne);
+    ctx.strokeStyle = "#1a1a1a";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(TIER.x0, y, TIER.x1 - TIER.x0, TIER.ligne);
+    ctx.beginPath();
+    ctx.moveTo(TIER.x0 + TIER.etiquette, y);
+    ctx.lineTo(TIER.x0 + TIER.etiquette, y + TIER.ligne);
+    ctx.stroke();
+    ctx.fillStyle = COULEUR.texte;
+    ctx.textAlign = "center";
+    ctx.font = `76px "${POLICE.iceberg}"`;
+    ctx.fillText(rang.r, TIER.x0 + TIER.etiquette / 2, y + TIER.ligne / 2 + 27);
+    for (const [j, t] of rang.items.entries()) {
+      const cx = TIER.x0 + TIER.etiquette + lc * (j + 0.5);
+      let taille = 36;
+      ctx.font = `${taille}px "${POLICE.iceberg}"`;
+      let lignes = couper(ctx, t, lc - 22);
+      while (((lignes.length > 2 && taille > 32) || lignes.length > 3 || lignes.some((l) => ctx.measureText(l).width > lc - 18)) && taille > 24) {
+        ctx.font = `${(taille -= 2)}px "${POLICE.iceberg}"`;
+        lignes = couper(ctx, t, lc - 22);
+      }
+      if (lignes.length > 3) throw new Error(`tier : « ${t} » trop long`);
+      const pas = taille * 1.15;
+      const b0 = y + TIER.ligne / 2 - ((lignes.length - 1) * pas) / 2 + taille * 0.36;
+      lignes.forEach((l, n) => ctx.fillText(l, cx, b0 + n * pas));
+    }
+    y += TIER.ligne;
+  }
+  if (c.sophia) {
+    const top = y + 48;
+    await icone(ctx, TIER.x0 + 4, top, 112);
+    const base = paragraphe(ctx, c.sophia, { x: TIER.x0 + 140, base: top + 30, police: POLICE.texte, taille: 32, pas: 44, largeur: TIER.x1 - TIER.x0 - 145 });
+    if (base > H - 40) throw new Error("tier : la recommandation de Sophia déborde");
+  }
+}
+
 /** Rend une slide en JPEG 1080 × 1440, sans métadonnées. */
 export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
   const canvas = createCanvas(L, H);
@@ -365,6 +484,8 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
   if (s.type === "couverture") await couvertureListe(ctx, c as CouvertureListe);
   else if (s.type === "item") await item(ctx, c as Item, langue);
   else if (s.type === "iceberg_couverture") await icebergCouverture(ctx, c as CouvertureIceberg);
+  else if (s.type === "tier_couverture") await tierCouverture(ctx, c as CouvertureTier);
+  else if (s.type === "tier") await tier(ctx, c as Tier);
   else await iceberg(ctx, c as Iceberg);
   return retirerMetadonnees(canvas.toBuffer("image/jpeg", 93));
 }

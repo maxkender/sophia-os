@@ -4,7 +4,7 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
-import { estRtl, LANGUE_PAR_PAYS, langueDuNavigateur, NOMS_LANGUES } from "../../apps/join/src/langues";
+import { estRtl, LANGUE_PAR_PAYS, langueDuNavigateur, langueDuPays, NOMS_LANGUES } from "../../apps/join/src/langues";
 import { LANGUES_CIBLES } from "@/features/moteur/langues";
 
 const DOSSIER = join(__dirname, "../../apps/join/src/locales");
@@ -39,6 +39,15 @@ describe("langues de apps/join", () => {
     expect(langueDuNavigateur(["xx-LV"], connue)).toBe("lv");
     expect(langueDuNavigateur(["xx"], connue)).toBe("en");
     expect(langueDuNavigateur([], connue)).toBe("en");
+  });
+
+  it("donne la langue du pays du visiteur (09/12, Max), rien pour un pays sans langue de Join", () => {
+    expect(["RS", "HR", "BG", "RO", "GR", "HU", "BR", "PT", "MX", "AT", "BE", "PL", "CZ", "SK"].map((p) => langueDuPays(p, connue)))
+      .toEqual(["sr", "hr", "bg", "ro", "el", "hu", "pt", "pt", "es", "de", "fr", "pl", "cs", "sk"]);
+    expect(langueDuPays("rs", connue)).toBe("sr");
+    expect(langueDuPays("PH", connue)).toBe("");
+    expect(langueDuPays("", connue)).toBe("");
+    expect(langueDuPays("FR", () => false)).toBe("");
   });
 
   it("écrit l'hébreu et l'arabe de droite à gauche, seulement eux", () => {

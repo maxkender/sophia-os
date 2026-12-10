@@ -79,7 +79,8 @@ type Run = { id: string; status: string; defaultDatasetId: string; usageTotalUsd
 let run = (
   await appel<{ data: Run }>(`${API}/acts/clockworks~tiktok-scraper/runs`, {
     ...entree,
-    shouldDownloadSlideshowImages: false,
+    // --urls : Apify garde les slides chez lui (api.apify.com), le CDN de TikTok étant refusé par le réseau de certaines sessions (09/12).
+    shouldDownloadSlideshowImages: true, // les slides passent par Apify (api.apify.com) : le CDN de TikTok est fermé au réseau des podz (09/12)
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
     proxyCountryCode: "None",

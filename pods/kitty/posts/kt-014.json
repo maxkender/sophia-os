@@ -1,0 +1,601 @@
+{
+ "id": "kt-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+  "vues": 11500,
+  "publie_le": "2026-12-02",
+  "accroche": "top 4 dumb daily habits quietly making your face uglier: (backed by actual research & studies)"
+ },
+ "titre": {
+  "en": "top 4 dumb daily habits quietly making your face uglier",
+  "hu": "4 buta napi szokás, ami csendben csúnyábbá teszi az arcod",
+  "sr": "4 glupe svakodnevne navike od kojih ti lice tiho postaje ružnije",
+  "it": "4 stupide abitudini quotidiane che in silenzio ti imbruttiscono il viso",
+  "ro": "4 obiceiuri zilnice prostești care îți urâțesc fața pe nesimțite",
+  "pt-BR": "4 hábitos bobos do dia a dia que deixam seu rosto mais feio sem você perceber",
+  "tr": "yüzünü sessizce çirkinleştiren 4 aptal günlük alışkanlık"
+ },
+ "legendes": {
+  "en": "milk, chocolate, whey, ice cream: 4 studies, zero panic ✨\n\n#skincare #skintok #skincaretips #glowup #selfcare",
+  "hu": "tej, csoki, fehérjepor, fagyi: 4 tanulmány, semmi pánik ✨\n\n#bőrápolás #skincare #szépség #glowup #tippek",
+  "sr": "mleko, čokolada, protein, sladoled: 4 studije, bez panike ✨\n\n#negakoze #skincare #lepota #glowup #saveti",
+  "it": "latte, cioccolato, proteine, gelato: 4 studi, zero panico ✨\n\n#skincare #skincaretips #bellezza #glowup #consigli",
+  "ro": "lapte, ciocolată, proteină, înghețată: 4 studii, zero panică ✨\n\n#ingrijireapielii #skincare #frumusete #glowup #sfaturi",
+  "pt-BR": "leite, chocolate, whey, sorvete: 4 estudos, zero pânico ✨\n\n#skincare #cuidadoscomapele #beleza #glowup #dicas",
+  "tr": "süt, çikolata, protein, dondurma: 4 çalışma, sıfır panik ✨\n\n#ciltbakımı #skincare #güzellik #glowup #tavsiye"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7600125086699391774"
+ },
+ "notes": "Remake de son post récent à 11,5 k (02/12, « top 4 dumb daily habits quietly making your face uglier: (backed by actual research & studies) », 6 slides), pris dans « Posts prouvés à refaire » de `npm run boite` : le premier de la liste (72,7 k, 20/11) a les quatre conseils de kt-010 et n'est pas refait. Ses conseils (lait, chocolat, whey, glace) ne reprennent pas les quatre d'un autre remake (kt-010 avait le sucre, pas la glace). SANS IA : ses slides au pixel près (images/source/7714849079318088991). Ses quatre études vérifiées : Adebamowo et al. 2005 (JAAD, 47 355 infirmières se souvenant de leur alimentation au lycée : plus de lait, plus d'acné rapportée ; association, pas règle), Caperton et al. 2014 (sa source disait Journal of Drugs in Dermatology : c'est le Journal of Clinical and Aesthetic Dermatology ; cacao pur en gélules ou placebo), Silverberg 2012 (Cutis, 5 adolescents sportifs), Ismail et al. 2012 (BMC Dermatology, cas-témoins chez de jeunes adultes malaisiens : charge glycémique, lait et glace liés à l'acné ; son « it's not bad genes, it's your freezer » adouci). Slide 3 (sa slide Acnera, au milieu) devenue la slide Calyra : son conseil et son étude gardés, sa phrase d'appli devient la phrase de kt-001 (cta A), rien sur la peau ; carte App Store → vraie carte calories et macros et logo ; son dessin animé et son rappeur (une célébrité, jamais sur la slide d'appli) → une gaufre au chocolat et un bol riz-curry. Célébrités permises depuis le 08/12 : la chanteuse de sa couverture, le youtubeur de sa slide 2 et l'actrice de sa slide 5 restent, comme son chaton. Remplacées par la banque : sa photo de couverture du haut (un sac à monogramme de marque) → un buste en débardeur ; slide 2 (sa silhouette et une brique de lait de marque) → un milkshake à la paille ; slide 4 (un shaker de marque) → un shaker tenu en main ; slide 5 (son dessin) → une glace rose en cornet. Son @ effacé, « follow for more! ».",
+ "images": {
+  "images/source/7714849079318088991/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 1
+  },
+  "images/source/7714849079318088991/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 2
+  },
+  "images/source/7714849079318088991/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 3
+  },
+  "images/source/7714849079318088991/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 4
+  },
+  "images/source/7714849079318088991/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 5
+  },
+  "images/source/7714849079318088991/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@kittyglows.skin/photo/7714849079318088991",
+   "slide": 6
+  },
+  "images/banque/torse-debardeur.jpg": {
+   "source": "banque",
+   "banque": "58b4e1e6-e88c-4769-b62b-da32e5aa585d"
+  },
+  "images/banque/milkshake-paille.jpg": {
+   "source": "banque",
+   "banque": "9c9ca676-75d5-4b3e-baa7-e32513464a6b"
+  },
+  "images/banque/gaufre-chocolat.jpg": {
+   "source": "banque",
+   "banque": "3f2637e3-a664-4b3e-b8b9-5c0caa1ccfc7"
+  },
+  "images/banque/bol-riz-curry.jpg": {
+   "source": "banque",
+   "banque": "07f69968-ba63-4a14-a157-93a5f6d51d7c"
+  },
+  "images/banque/shaker-main.jpg": {
+   "source": "banque",
+   "banque": "da80fe5d-07ff-444e-af9d-6e640891fd67"
+  },
+  "images/banque/glace-rose.jpg": {
+   "source": "banque",
+   "banque": "72b77781-adc6-485c-bd54-ecd1225df050"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7714849079318088991/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      60,
+      515,
+      960,
+      300
+     ],
+     "taille": 59,
+     "pas": 1.5
+    },
+    {
+     "id": "arobase",
+     "type": "efface",
+     "box": [
+      395,
+      843,
+      290,
+      52
+     ]
+    },
+    {
+     "id": "s",
+     "type": "petit",
+     "box": [
+      60,
+      1417,
+      960,
+      62
+     ],
+     "taille": 42
+    },
+    {
+     "id": "haut",
+     "type": "image",
+     "box": [
+      462,
+      156,
+      618,
+      342
+     ],
+     "src": "images/banque/torse-debardeur.jpg",
+     "cadre": [
+      0,
+      980,
+      756,
+      418
+     ]
+    }
+   ],
+   "en": {
+    "t": "top 4 dumb daily habits\nquietly making your face\nuglier:",
+    "s": "(backed by actual research & studies)"
+   },
+   "hu": {
+    "t": "4 buta napi szokás, ami\ncsendben csúnyábbá\nteszi az arcod:",
+    "s": "(valódi kutatások és tanulmányok alapján)"
+   },
+   "sr": {
+    "t": "4 glupe svakodnevne navike\nod kojih ti lice tiho\npostaje ružnije:",
+    "s": "(potkrepljeno pravim istraživanjima i studijama)"
+   },
+   "it": {
+    "t": "4 stupide abitudini quotidiane\nche in silenzio ti\nimbruttiscono il viso:",
+    "s": "(basato su vere ricerche e studi)"
+   },
+   "ro": {
+    "t": "4 obiceiuri zilnice prostești\ncare îți urâțesc fața\npe nesimțite:",
+    "s": "(susținut de cercetări și studii reale)"
+   },
+   "pt-BR": {
+    "t": "4 hábitos bobos do dia a dia\nque deixam seu rosto mais\nfeio sem você perceber:",
+    "s": "(com base em pesquisas e estudos de verdade)"
+   },
+   "tr": {
+    "t": "yüzünü sessizce\nçirkinleştiren 4 aptal\ngünlük alışkanlık:",
+    "s": "(gerçek araştırmalara ve çalışmalara dayalı)"
+   }
+  },
+  {
+   "image": "images/source/7714849079318088991/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      471,
+      226,
+      445,
+      240
+     ],
+     "taille": 58,
+     "pas": 1.23
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      567,
+      513,
+      348,
+      402
+     ],
+     "src": "images/banque/milkshake-paille.jpg",
+     "cadre": [
+      520,
+      940,
+      236,
+      272
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      960,
+      857,
+      450
+     ]
+    }
+   ],
+   "en": {
+    "t": "you drink milk like you never grew up",
+    "c": "you're a full adult chugging milk and then complaining about your face. in a study of **over 47,000 women**, those who remembered drinking more milk as teens also reported **more acne back then**. it's an association, not a rule for everyone.\n\n**but you never even bothered to test it.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "hu": {
+    "t": "úgy iszod a tejet, mintha sosem nőttél volna fel",
+    "c": "felnőtt vagy, vedeled a tejet, aztán az arcodra panaszkodsz. egy **több mint 47 000 nő** bevonásával készült vizsgálatban azok, akik kamaszként több tejet ittak, **gyakrabban számoltak be pattanásokról**. ez összefüggés, nem mindenkire érvényes szabály.\n\n**de még csak ki sem próbáltad.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "sr": {
+    "t": "piješ mleko kao da nikad nisi odrasla",
+    "c": "odrasla si, loćeš mleko i onda se žališ na lice. u studiji sa **više od 47.000 žena**, one koje su kao tinejdžerke pile više mleka češće su **prijavljivale akne u to vreme**. to je povezanost, ne pravilo za svakoga.\n\n**ali nikad nisi ni probala da proveriš.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "it": {
+    "t": "bevi latte come se non fossi mai cresciuta",
+    "c": "sei un'adulta, tracanni latte e poi ti lamenti del viso. in uno studio su **oltre 47.000 donne**, quelle che da ragazze bevevano più latte hanno riferito **più acne in quegli anni**. è un'associazione, non una regola per tutti.\n\n**ma non hai mai nemmeno provato a verificarlo.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "ro": {
+    "t": "bei lapte de parcă n-ai fi crescut niciodată",
+    "c": "ești adultă, bei lapte pe nerăsuflate și apoi te plângi de față. într-un studiu pe **peste 47.000 de femei**, cele care beau mai mult lapte la adolescență au raportat **mai multă acnee atunci**. e o asociere, nu o regulă pentru toată lumea.\n\n**dar nici n-ai încercat să verifici.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "pt-BR": {
+    "t": "você toma leite como se nunca tivesse crescido",
+    "c": "você é adulta, vira o leite e depois reclama do rosto. num estudo com **mais de 47 mil mulheres**, as que tomavam mais leite na adolescência relataram **mais acne naquela época**. é uma associação, não uma regra pra todo mundo.\n\n**mas você nunca nem testou.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   },
+   "tr": {
+    "t": "hiç büyümemiş gibi süt içiyorsun",
+    "c": "yetişkin birisin, süt deviriyorsun, sonra yüzünden şikâyet ediyorsun. **47.000'den fazla kadınla** yapılan bir çalışmada, gençken daha çok süt içtiğini söyleyenler **o yıllarda daha çok akne** bildirdi. bu bir ilişki, herkes için kural değil.\n\n**ama sen hiç denemedin bile.**\n\n[[(Adebamowo et al., 2005, Journal of the American Academy of Dermatology)]]"
+   }
+  },
+  {
+   "image": "images/source/7714849079318088991/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      471,
+      226,
+      445,
+      240
+     ],
+     "taille": 58,
+     "pas": 1.23
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      507,
+      450,
+      414
+     ],
+     "src": "images/banque/gaufre-chocolat.jpg",
+     "cadre": [
+      0,
+      300,
+      756,
+      695
+     ]
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      530,
+      507,
+      486,
+      414
+     ],
+     "src": "images/banque/bol-riz-curry.jpg",
+     "cadre": [
+      0,
+      250,
+      756,
+      644
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      960,
+      860,
+      440
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      60,
+      1410,
+      960,
+      270
+     ]
+    },
+    {
+     "id": "src",
+     "type": "texte",
+     "box": [
+      62,
+      1690,
+      856,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "t": "you inhale chocolate like a toddler",
+    "c": "in a small trial, young men with a history of acne swallowed pure cocoa or a placebo, and **the cocoa group had more spots afterward**. the damage shows up days later, so you never connect it.\n\n**personally, i use the Calyra app to track my food: one photo of my plate and it estimates the calories and macros.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "úgy falod a csokit, mint egy kisgyerek",
+    "c": "egy kis vizsgálatban korábban pattanásos fiatal férfiak tiszta kakaót vagy placebót nyeltek le, és **a kakaós csoportnak utána több pattanása lett**. a következmény napokkal később jön, ezért sosem kötöd össze.\n\n**én a Calyra alkalmazással követem, mit eszem: egy fotó a tányéromról, és megbecsüli a kalóriát és a makrókat.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "gutaš čokoladu kao malo dete",
+    "c": "u malom ispitivanju, mladići koji su ranije imali akne progutali su čist kakao ili placebo, i **grupa sa kakaom je posle imala više bubuljica**. posledica se vidi tek nekoliko dana kasnije, pa to nikad ne povežeš.\n\n**ja koristim aplikaciju Calyra da pratim šta jedem: jedna fotografija tanjira i ona proceni kalorije i makroe.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "divori il cioccolato come una bambina",
+    "c": "in un piccolo studio, ragazzi che avevano già avuto l'acne hanno ingerito cacao puro o un placebo, e **il gruppo del cacao ha avuto più brufoli dopo**. l'effetto si vede giorni dopo, quindi non lo colleghi mai.\n\n**io uso l'app Calyra per tenere traccia di quello che mangio: una foto del piatto e stima le calorie e i macro.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "înfuleci ciocolată ca un copil mic",
+    "c": "într-un studiu mic, tineri care avuseseră acnee au înghițit cacao pură sau placebo, iar **grupul cu cacao a avut apoi mai multe coșuri**. efectul apare abia după câteva zile, așa că nu faci niciodată legătura.\n\n**eu folosesc aplicația Calyra ca să urmăresc ce mănânc: o poză cu farfuria și îmi estimează caloriile și macro-urile.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "você devora chocolate como uma criança",
+    "c": "num estudo pequeno, rapazes que já tinham tido acne engoliram cacau puro ou placebo, e **o grupo do cacau teve mais espinhas depois**. o efeito aparece dias depois, então você nunca liga uma coisa à outra.\n\n**eu uso o app Calyra pra acompanhar o que eu como: uma foto do prato e ele estima as calorias e os macros.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "çikolatayı küçük bir çocuk gibi yutuyorsun",
+    "c": "küçük bir çalışmada, daha önce aknesi olan genç erkekler saf kakao ya da plasebo yuttu ve **kakao grubunda sonrasında daha çok sivilce çıktı**. etkisi günler sonra görünüyor, o yüzden hiç bağlantı kurmuyorsun.\n\n**ben ne yediğimi Calyra uygulamasıyla takip ediyorum: tabağımın bir fotoğrafı yeterli, kalorileri ve makroları tahmin ediyor.**",
+    "src": "[[(Caperton et al., 2014, Journal of Clinical and Aesthetic Dermatology)]]",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7714849079318088991/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      66,
+      316,
+      850,
+      270
+     ],
+     "taille": 52,
+     "pas": 1.15
+    },
+    {
+     "id": "g",
+     "type": "image",
+     "box": [
+      63,
+      597,
+      492,
+      402
+     ],
+     "src": "images/banque/shaker-main.jpg",
+     "cadre": [
+      0,
+      350,
+      756,
+      618
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      1045,
+      857,
+      420
+     ]
+    }
+   ],
+   "en": {
+    "t": "you dump protein powder in everything then blame your cleanser",
+    "c": "you changed your supplements, then your face changed, and somehow it's the cleanser's fault. a case report described **5 teen athletes whose acne flared after starting whey protein**.\n\n**not proof for everyone, but check the timeline first.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "hu": {
+    "t": "mindenbe fehérjeport öntesz, aztán az arclemosót okolod",
+    "c": "új étrend-kiegészítőt kezdtél, aztán megváltozott az arcod, és valahogy az arclemosó a hibás. egy esetismertetés **5 kamasz sportolóról szólt, akiknek a pattanásai a tejsavófehérje után rosszabbodtak**.\n\n**nem mindenkire érvényes, de előbb nézd meg, mi mikor kezdődött.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "sr": {
+    "t": "sipaš protein u prahu u sve pa okrivljuješ gel za umivanje",
+    "c": "promenila si suplemente, onda ti se promenilo lice, a nekako je kriv gel za umivanje. jedan prikaz slučaja opisao je **5 tinejdžera sportista kojima su se akne pogoršale posle proteina surutke**.\n\n**nije dokaz za svakoga, ali prvo proveri šta je počelo kada.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "it": {
+    "t": "metti proteine in polvere dappertutto e poi incolpi il detergente",
+    "c": "hai cambiato integratori, poi è cambiato il viso, e chissà come è colpa del detergente. un case report ha descritto **5 atleti adolescenti la cui acne è peggiorata dopo le proteine del siero di latte**.\n\n**non vale per tutti, ma controlla prima i tempi.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "ro": {
+    "t": "pui proteină praf peste tot și apoi dai vina pe gel",
+    "c": "ți-ai schimbat suplimentele, apoi s-a schimbat fața, și cumva e vina gelului de curățare. un raport de caz a descris **5 sportivi adolescenți a căror acnee s-a agravat după proteina din zer**.\n\n**nu e o dovadă pentru toți, dar verifică întâi ce a început și când.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "pt-BR": {
+    "t": "você joga whey em tudo e depois culpa o sabonete",
+    "c": "você trocou de suplemento, aí seu rosto mudou, e de algum jeito a culpa é do sabonete. um relato de caso descreveu **5 atletas adolescentes cuja acne piorou depois do whey protein**.\n\n**não é prova pra todo mundo, mas confira a linha do tempo antes.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   },
+   "tr": {
+    "t": "her şeye protein tozu döküp sonra temizleyiciyi suçluyorsun",
+    "c": "takviyeni değiştirdin, sonra yüzün değişti ve nedense suçlu temizleyici. bir vaka raporu, **whey proteinden sonra aknesi alevlenen 5 genç sporcuyu** anlattı.\n\n**herkes için kanıt değil ama önce neyin ne zaman başladığına bak.**\n\n[[(Silverberg, 2012, Cutis)]]"
+   }
+  },
+  {
+   "image": "images/source/7714849079318088991/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      66,
+      316,
+      850,
+      200
+     ],
+     "taille": 52,
+     "pas": 1.15
+    },
+    {
+     "id": "d",
+     "type": "image",
+     "box": [
+      560,
+      520,
+      458,
+      420
+     ],
+     "src": "images/banque/glace-rose.jpg",
+     "cadre": [
+      450,
+      250,
+      591,
+      542
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      60,
+      975,
+      857,
+      420
+     ]
+    }
+   ],
+   "en": {
+    "t": "you eat ice cream like it's a food group",
+    "c": "a case control study of young adults linked **heavy milk and ice cream intake** and high glycemic load diets to more acne. it's not always your genes. sometimes it's your freezer.\n\n**your face is not hiding what you eat. it's just slow to tell you.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "hu": {
+    "t": "úgy eszed a fagyit, mintha külön élelmiszercsoport lenne",
+    "c": "egy fiatal felnőttekkel végzett eset-kontroll vizsgálatban **a sok tej és fagylalt**, valamint a magas glikémiás terhelésű étrend több pattanással járt együtt. nem mindig a génjeid. néha a fagyasztód.\n\n**az arcod nem titkolja, mit eszel. csak lassan szól.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "sr": {
+    "t": "jedeš sladoled kao da je posebna grupa namirnica",
+    "c": "studija slučajeva i kontrola kod mladih odraslih povezala je **mnogo mleka i sladoleda** i ishranu sa visokim glikemijskim opterećenjem sa više akni. nisu uvek geni. nekad je to zamrzivač.\n\n**tvoje lice ne krije šta jedeš. samo ti sporo javlja.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "it": {
+    "t": "mangi gelato come se fosse un gruppo alimentare",
+    "c": "uno studio caso-controllo su giovani adulti ha collegato **tanto latte e gelato** e diete ad alto carico glicemico a più acne. non sono sempre i geni. a volte è il freezer.\n\n**il tuo viso non nasconde cosa mangi. te lo dice solo con calma.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "ro": {
+    "t": "mănânci înghețată de parcă ar fi o grupă alimentară",
+    "c": "un studiu caz-control pe tineri adulți a legat **mult lapte și multă înghețată** și dietele cu încărcătură glicemică mare de mai multă acnee. nu sunt mereu genele. uneori e congelatorul.\n\n**fața ta nu ascunde ce mănânci. doar îți spune mai încet.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "pt-BR": {
+    "t": "você come sorvete como se fosse um grupo alimentar",
+    "c": "um estudo de caso-controle com jovens adultos ligou **muito leite e sorvete** e dietas de alta carga glicêmica a mais acne. nem sempre é genética. às vezes é o seu freezer.\n\n**seu rosto não esconde o que você come. ele só demora pra contar.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   },
+   "tr": {
+    "t": "dondurmayı ayrı bir besin grubuymuş gibi yiyorsun",
+    "c": "genç yetişkinlerle yapılan bir vaka-kontrol çalışması, **çok süt ve dondurma** tüketimini ve glisemik yükü yüksek beslenmeyi daha fazla akneyle ilişkilendirdi. her zaman genlerin değil. bazen dondurucun.\n\n**yüzün ne yediğini saklamıyor. sadece geç söylüyor.**\n\n[[(Ismail et al., 2012, BMC Dermatology)]]"
+   }
+  },
+  {
+   "image": "images/source/7714849079318088991/6.jpg",
+   "zones": [
+    {
+     "id": "merci",
+     "type": "italique",
+     "box": [
+      100,
+      1026,
+      880,
+      90
+     ]
+    },
+    {
+     "id": "suis",
+     "type": "italique",
+     "box": [
+      132,
+      1178,
+      900,
+      90
+     ]
+    }
+   ],
+   "en": {
+    "merci": "thanks for reading.",
+    "suis": "follow for more!"
+   },
+   "hu": {
+    "merci": "köszi, hogy elolvastad.",
+    "suis": "kövess még többért!"
+   },
+   "sr": {
+    "merci": "hvala na čitanju.",
+    "suis": "zaprati za još!"
+   },
+   "it": {
+    "merci": "grazie per aver letto.",
+    "suis": "seguimi per altri consigli!"
+   },
+   "ro": {
+    "merci": "mersi că ai citit.",
+    "suis": "urmărește-mă pentru mai multe!"
+   },
+   "pt-BR": {
+    "merci": "obrigada por ler.",
+    "suis": "me segue pra mais!"
+   },
+   "tr": {
+    "merci": "okuduğun için teşekkürler.",
+    "suis": "daha fazlası için takip et!"
+   }
+  }
+ ]
+}

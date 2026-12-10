@@ -31,7 +31,16 @@
     "sr": "Kako da joj daš kompliment kao muškarac.",
     "pt-BR": "Como elogiar ela como um homem.",
     "sk": "Ako jej povedať kompliment ako chlap.",
-    "es": "Cómo hacerle un cumplido como un hombre."
+    "es": "Cómo hacerle un cumplido como un hombre.",
+    "de": "Wie du ihr Komplimente machst wie ein Mann.",
+    "cs": "Jak jí říkat komplimenty jako chlap.",
+    "lv": "Kā sacīt komplimentus kā vīrietis.",
+    "pl": "Jak prawić komplementy jak mężczyzna.",
+    "hr": "Kako reći kompliment kao muškarac.",
+    "lt": "Kaip sakyti komplimentus kaip vyras.",
+    "fr": "Comment lui faire un compliment en homme.",
+    "fi": "Näin kehut häntä kuin mies.",
+    "bg": "Как да ѝ правиш комплименти като мъж."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #compliments ",
@@ -42,7 +51,16 @@
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки "
   },
   "slides": [
     {
@@ -73,6 +91,33 @@
       },
       "es": {
         "titre": "CÓMO HACERLE\nUN CUMPLIDO\nCOMO UN HOMBRE."
+      },
+      "de": {
+        "titre": "WIE DU IHR\nKOMPLIMENTE\nMACHST WIE\nEIN MANN."
+      },
+      "cs": {
+        "titre": "JAK JÍ ŘÍKAT\nKOMPLIMENTY\nJAKO CHLAP."
+      },
+      "lv": {
+        "titre": "KĀ SACĪT\nKOMPLIMENTUS\nKĀ VĪRIETIS."
+      },
+      "pl": {
+        "titre": "JAK PRAWIĆ\nKOMPLEMENTY\nJAK MĘŻCZYZNA."
+      },
+      "hr": {
+        "titre": "KAKO REĆI\nKOMPLIMENT\nKAO MUŠKARAC."
+      },
+      "lt": {
+        "titre": "KAIP SAKYTI\nKOMPLIMENTUS\nKAIP VYRAS."
+      },
+      "fr": {
+        "titre": "COMMENT LUI FAIRE\nUN COMPLIMENT\nEN HOMME."
+      },
+      "fi": {
+        "titre": "NÄIN KEHUT HÄNTÄ\nKUIN MIES."
+      },
+      "bg": {
+        "titre": "КАК ДА Ѝ ПРАВИШ\nКОМПЛИМЕНТИ\nКАТО МЪЖ."
       }
     },
     {
@@ -139,6 +184,69 @@
           "**En vez de:**\n“Por fin estás guapa.”",
           "**Dile:**\n“Estás preciosa esta noche.”"
         ]
+      },
+      "de": {
+        "titre": "Ihr Aussehen.",
+        "paragraphes": [
+          "**Statt:**\n„Heute siehst du mal gut aus.“",
+          "**Schreib:**\n„Du siehst heute wunderschön aus.“"
+        ]
+      },
+      "cs": {
+        "titre": "Její vzhled.",
+        "paragraphes": [
+          "**Místo:**\n„Dneska ti to konečně sluší.“",
+          "**Napiš:**\n„Dnes večer vypadáš nádherně.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņas izskats.",
+        "paragraphes": [
+          "**Nevis:**\n„Šoreiz izskaties labi.”",
+          "**Raksti:**\n„Šovakar tu izskaties brīnišķīgi.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jej wygląd.",
+        "paragraphes": [
+          "**Zamiast:**\n„Dziś wreszcie dobrze wyglądasz.”",
+          "**Napisz:**\n„Dziś wieczorem wyglądasz pięknie.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njezin izgled.",
+        "paragraphes": [
+          "**Umjesto:**\n„Danas konačno dobro izgledaš.”",
+          "**Napiši:**\n„Večeras izgledaš prekrasno.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jos išvaizda.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Šiandien pagaliau gražiai atrodai.”",
+          "**Parašyk:**\n„Šį vakarą atrodai nuostabiai.”"
+        ]
+      },
+      "fr": {
+        "titre": "Son physique.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Pour une fois, tu es bien. »",
+          "**Écris :**\n« Tu es magnifique ce soir. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen ulkonäkönsä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Ihan hyvältä näytät tänään.”",
+          "**Kirjoita:**\n„Näytät kauniilta tänä iltana.”"
+        ]
+      },
+      "bg": {
+        "titre": "Външният ѝ вид.",
+        "paragraphes": [
+          "**Вместо:**\n„Днес за пръв път изглеждаш добре.”",
+          "**Напиши:**\n„Тази вечер изглеждаш прекрасно.”"
+        ]
       }
     },
     {
@@ -204,6 +312,69 @@
         "paragraphes": [
           "**En vez de:**\n“Eres lista para ser chica.”",
           "**Dile:**\n“Me encanta cómo piensas.”"
+        ]
+      },
+      "de": {
+        "titre": "Ihr Verstand.",
+        "paragraphes": [
+          "**Statt:**\n„Für ein Mädchen bist du klug.“",
+          "**Schreib:**\n„Ich liebe, wie du denkst.“"
+        ]
+      },
+      "cs": {
+        "titre": "Její mysl.",
+        "paragraphes": [
+          "**Místo:**\n„Na holku jsi docela chytrá.“",
+          "**Napiš:**\n„Miluju, jak přemýšlíš.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņas prāts.",
+        "paragraphes": [
+          "**Nevis:**\n„Meitenei tu esi gudra.”",
+          "**Raksti:**\n„Man patīk, kā tu domā.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jej umysł.",
+        "paragraphes": [
+          "**Zamiast:**\n„Jak na dziewczynę jesteś bystra.”",
+          "**Napisz:**\n„Uwielbiam, jak myślisz.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njezin um.",
+        "paragraphes": [
+          "**Umjesto:**\n„Pametna si za curu.”",
+          "**Napiši:**\n„Volim kako razmišljaš.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jos protas.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Esi protinga, kaip mergina.”",
+          "**Parašyk:**\n„Man patinka, kaip tu mąstai.”"
+        ]
+      },
+      "fr": {
+        "titre": "Son esprit.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Tu es intelligente pour une fille. »",
+          "**Écris :**\n« J'adore ta façon de réfléchir. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen mielensä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Olet fiksu tytöksi.”",
+          "**Kirjoita:**\n„Rakastan tapaa, jolla ajattelet.”"
+        ]
+      },
+      "bg": {
+        "titre": "Умът ѝ.",
+        "paragraphes": [
+          "**Вместо:**\n„За момиче си умна.”",
+          "**Напиши:**\n„Обожавам как мислиш.”"
         ]
       }
     },
@@ -299,6 +470,96 @@
         "apres": [
           "Aprendo un cuadro al día en Artura, así que siempre tengo una historia lista."
         ]
+      },
+      "de": {
+        "titre": "Ihr Geschmack.",
+        "avant": [
+          "**Statt:** „Nettes Poster.“",
+          "**Schreib:** „Du hast tollen Geschmack. Dieser Cézanne gehörte einmal Monet.“"
+        ],
+        "apres": [
+          "Ich lerne jeden Tag ein Gemälde mit Artura, deshalb habe ich immer eine Geschichte parat."
+        ]
+      },
+      "cs": {
+        "titre": "Její vkus.",
+        "avant": [
+          "**Místo:** „Hezký plakát.“",
+          "**Napiš:** „Máš skvělý vkus. Ten Cézanne kdysi patřil Monetovi.“"
+        ],
+        "apres": [
+          "V aplikaci Artura se každý den naučím jeden obraz, takže mám vždycky připravený příběh."
+        ]
+      },
+      "lv": {
+        "titre": "Viņas gaume.",
+        "avant": [
+          "**Nevis:** „Jauks plakāts.”",
+          "**Raksti:** „Tev ir lieliska gaume. Tas Sezāns reiz piederēja Monē.”"
+        ],
+        "apres": [
+          "Lietotnē Artura es katru dienu iepazīstu vienu gleznu, tāpēc man vienmēr ir gatavs stāsts."
+        ]
+      },
+      "pl": {
+        "titre": "Jej gust.",
+        "avant": [
+          "**Zamiast:** „Fajny plakat.”",
+          "**Napisz:** „Masz świetny gust. Ten Cézanne należał kiedyś do Moneta.”"
+        ],
+        "apres": [
+          "Codziennie uczę się jednego obrazu w Artura, więc zawsze mam gotową historię."
+        ]
+      },
+      "hr": {
+        "titre": "Njezin ukus.",
+        "avant": [
+          "**Umjesto:** „Lijep poster.”",
+          "**Napiši:** „Imaš odličan ukus. Taj Cézanne nekoć je pripadao Monetu.”"
+        ],
+        "apres": [
+          "Svaki dan naučim jednu sliku u aplikaciji Artura, pa uvijek imam spremnu priču."
+        ]
+      },
+      "lt": {
+        "titre": "Jos skonis.",
+        "avant": [
+          "**Vietoj to:** „Gražus plakatas.”",
+          "**Parašyk:** „Turi puikų skonį. Tas Sezanas kadaise priklausė Monė.”"
+        ],
+        "apres": [
+          "Kasdien išmokstu po vieną paveikslą programėlėje Artura, todėl visada turiu paruoštą istoriją."
+        ]
+      },
+      "fr": {
+        "titre": "Son goût.",
+        "avant": [
+          "**Au lieu de :** « Sympa, ton poster. »",
+          "**Écris :** « Tu as très bon goût. Ce Cézanne a appartenu à Monet. »"
+        ],
+        "apres": [
+          "J'apprends un tableau par jour sur Artura, donc j'ai toujours une histoire prête."
+        ]
+      },
+      "fi": {
+        "titre": "Hänen makunsa.",
+        "avant": [
+          "**Älä kirjoita:** „Kiva juliste.”",
+          "**Kirjoita:** „Sinulla on loistava maku. Tuo Cézanne kuului aikanaan Monet'lle.”"
+        ],
+        "apres": [
+          "Opin joka päivä yhden maalauksen Artura-sovelluksella, joten minulla on aina tarina valmiina."
+        ]
+      },
+      "bg": {
+        "titre": "Вкусът ѝ.",
+        "avant": [
+          "**Вместо:** „Хубав плакат.”",
+          "**Напиши:** „Имаш страхотен вкус. Този Сезан някога е принадлежал на Моне.”"
+        ],
+        "apres": [
+          "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
+        ]
       }
     },
     {
@@ -364,6 +625,69 @@
         "paragraphes": [
           "**En vez de:**\n“Genial.”",
           "**Dile:**\n“Has trabajado mucho por esto. Estoy orgulloso de ti.”"
+        ]
+      },
+      "de": {
+        "titre": "Ihre Mühe.",
+        "paragraphes": [
+          "**Statt:**\n„Cool.“",
+          "**Schreib:**\n„Du hast so hart dafür gearbeitet. Ich bin stolz auf dich.“"
+        ]
+      },
+      "cs": {
+        "titre": "Její úsilí.",
+        "paragraphes": [
+          "**Místo:**\n„Fajn.“",
+          "**Napiš:**\n„Tolik jsi na tom makala. Jsem na tebe hrdý.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņas pūles.",
+        "paragraphes": [
+          "**Nevis:**\n„Forši.”",
+          "**Raksti:**\n„Tu tik daudz strādāji pie tā. Es lepojos ar tevi.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jej wysiłek.",
+        "paragraphes": [
+          "**Zamiast:**\n„Fajnie.”",
+          "**Napisz:**\n„Tak ciężko na to pracowałaś. Jestem z ciebie dumny.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njezin trud.",
+        "paragraphes": [
+          "**Umjesto:**\n„Fora.”",
+          "**Napiši:**\n„Toliko si se trudila oko ovoga. Ponosan sam na tebe.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jos pastangos.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Šaunu.”",
+          "**Parašyk:**\n„Tiek daug dirbai dėl šito. Didžiuojuosi tavimi.”"
+        ]
+      },
+      "fr": {
+        "titre": "Ses efforts.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Cool. »",
+          "**Écris :**\n« Tu as tellement travaillé pour ça. Je suis fier de toi. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen ponnistelunsa.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Kiva.”",
+          "**Kirjoita:**\n„Teit tämän eteen niin kovasti töitä. Olen ylpeä sinusta.”"
+        ]
+      },
+      "bg": {
+        "titre": "Усилията ѝ.",
+        "paragraphes": [
+          "**Вместо:**\n„Яко.”",
+          "**Напиши:**\n„Толкова много се труди за това. Горд съм с теб.”"
         ]
       }
     },
@@ -431,6 +755,69 @@
           "**En vez de:**\n“jaja”",
           "**Dile:**\n“Tu risa es mi sonido favorito de hoy.”"
         ]
+      },
+      "de": {
+        "titre": "Ihr Lachen.",
+        "paragraphes": [
+          "**Statt:**\n„lol“",
+          "**Schreib:**\n„Dein Lachen ist heute mein Lieblingsgeräusch.“"
+        ]
+      },
+      "cs": {
+        "titre": "Její smích.",
+        "paragraphes": [
+          "**Místo:**\n„lol“",
+          "**Napiš:**\n„Tvůj smích je dnes můj nejoblíbenější zvuk.“"
+        ]
+      },
+      "lv": {
+        "titre": "Viņas smiekli.",
+        "paragraphes": [
+          "**Nevis:**\n„lol”",
+          "**Raksti:**\n„Tavi smiekli šodien ir mana mīļākā skaņa.”"
+        ]
+      },
+      "pl": {
+        "titre": "Jej śmiech.",
+        "paragraphes": [
+          "**Zamiast:**\n„haha”",
+          "**Napisz:**\n„Twój śmiech to dziś mój ulubiony dźwięk.”"
+        ]
+      },
+      "hr": {
+        "titre": "Njezin smijeh.",
+        "paragraphes": [
+          "**Umjesto:**\n„haha”",
+          "**Napiši:**\n„Tvoj smijeh je danas moj najdraži zvuk.”"
+        ]
+      },
+      "lt": {
+        "titre": "Jos juokas.",
+        "paragraphes": [
+          "**Vietoj to:**\n„haha”",
+          "**Parašyk:**\n„Tavo juokas šiandien – mano mėgstamiausias garsas.”"
+        ]
+      },
+      "fr": {
+        "titre": "Son rire.",
+        "paragraphes": [
+          "**Au lieu de :**\n« mdr »",
+          "**Écris :**\n« Ton rire est mon son préféré aujourd'hui. »"
+        ]
+      },
+      "fi": {
+        "titre": "Hänen naurunsa.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„haha”",
+          "**Kirjoita:**\n„Naurusi on tänään lempiääneni.”"
+        ]
+      },
+      "bg": {
+        "titre": "Смехът ѝ.",
+        "paragraphes": [
+          "**Вместо:**\n„хаха”",
+          "**Напиши:**\n„Смехът ти днес е любимият ми звук.”"
+        ]
       }
     },
     {
@@ -497,6 +884,69 @@
           "El mejor cumplido demuestra que prestabas atención.",
           "**Un niño la califica.**\n**Un hombre la ve de verdad.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Das beste Kompliment zeigt, dass du aufgepasst hast.",
+          "**Ein Junge bewertet sie.**\n**Ein Mann nimmt sie wahr.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Nejlepší kompliment ukáže, že sis všímal.",
+          "**Kluk ji hodnotí.**\n**Chlap si jí všímá.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Labākais kompliments parāda, ka esi pievērsis uzmanību.",
+          "**Puika viņu novērtē.**\n**Vīrietis viņu pamana.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Najlepszy komplement pokazuje, że zwracałeś uwagę.",
+          "**Chłopiec ją ocenia.**\n**Mężczyzna ją zauważa.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Najbolji kompliment pokazuje da si obraćao pažnju.",
+          "**Dječak je ocjenjuje.**\n**Muškarac je primjećuje.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Geriausias komplimentas rodo, kad buvai dėmesingas.",
+          "**Berniukas ją vertina.**\n**Vyras ją pastebi.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Le meilleur compliment montre que tu as été attentif.",
+          "**Un garçon la note.**\n**Un homme la remarque.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Paras kohteliaisuus osoittaa, että kiinnitit huomiota.",
+          "**Poika arvostelee häntä.**\n**Mies huomaa hänet.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Най-хубавият комплимент показва, че си бил внимателен.",
+          "**Момчето я оценява.**\n**Мъжът я забелязва.**"
+        ]
       }
     },
     {
@@ -544,6 +994,51 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
       }
     }
   ]

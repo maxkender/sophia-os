@@ -9126,6 +9126,8 @@ export const fr = {
         implicite: "Aucune application cochée : ce label n'est disponible pour personne.",
         seuil: "Seuil {{app}}",
         seuilAide: "Score de pertinence minimum pour qu'un contenu importé de ce label entre dans {{app}} (50 au moins ; un contenu tier A passe dès 50). Vaut pour les prochains imports.",
+        finApp: "Slide de fin {{app}}",
+        finAppAide: "Chaque nouveau post de ce label attend dans la Bible (« À cocher ») avant l'import : remplacer sa dernière slide par une slide {{app}}, en ajouter une à la fin, ne rien changer, ou ne pas l'importer. Vaut pour les prochains imports.",
         applicationInactive: "Application inactive : le label est prêt, elle ne publie pas encore.",
         derniereApplication: "Un label sert au moins une application : coche l'autre avant de retirer celle-ci.",
         confirmerAucune: "Décocher la dernière application : « {{nom}} » ne sera plus disponible pour personne (aucun compte, aucun contenu servi). Continuer ?",

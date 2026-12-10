@@ -560,7 +560,8 @@ export interface StatsPost {
 
 export type ContenuStatut = "brouillon" | "valide" | "rejete";
 export type PassageStatut = "brouillon" | "assigne" | "valide_par_poster" | "publie";
-export type ImportStatut = "pending" | "running" | "done" | "failed";
+/** `a_cocher` (1078) : en attente du choix de la slide de fin, avant le pipeline. */
+export type ImportStatut = "pending" | "running" | "done" | "failed" | "a_cocher";
 
 export type LabelGenre = "homme" | "femme";
 

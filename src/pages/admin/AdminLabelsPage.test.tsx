@@ -305,7 +305,7 @@ describe("AdminLabelsPage", () => {
     expect(within(refs).queryByText(/autre\.label/)).not.toBeInTheDocument();
   });
 
-  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, en violet, « modèle du podz »", async () => {
+  it("08/12 : un label avec des sources montre aussi les comptes modèles de ses podz, qu'on peut y ajouter (10/12)", async () => {
     const src = (o: Record<string, unknown>) => ({
       id: "s1", handle: "une.source", langue: "fr", actif: true, labels: [{ id: "l1", nom: "RH" }], slides: [], importes: 10, valides: 5,
       perf: { posts: 10, r: 1, vuesMediane: 1000, rVsLabel: 1, labelNom: "RH" }, essaiMax: null, essaiVerdict: null, dernierImport: null,
@@ -318,8 +318,8 @@ describe("AdminLabelsPage", () => {
       ],
       file: null, semaine: null, regles: null, labels: [],
     });
-    // Deux podz sur le label : un modèle en commun (casse différente) n'apparaît qu'une fois ; un compte à la fois
-    // source et modèle n'apparaît qu'une fois, en modèle, avec son étape de source.
+    // Deux podz sur le label : un modèle en commun (casse différente) compte une fois ; un compte à la fois source et
+    // modèle n'apparaît qu'en modèle.
     podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
       id === "l1"
         ? {
@@ -334,16 +334,15 @@ describe("AdminLabelsPage", () => {
     await screen.findByTestId("groupe-labels-sophia");
     fireEvent.click(groupe("sophia").getByText("RH"));
     const refs = await screen.findByTestId("references-label");
-    const modeles = await within(refs).findAllByTestId("modele-podz");
+    // 10/12 (#2997) : le label a un podz : ses comptes modèles passent par le formulaire d'ajout (un bloc par podz),
+    // et les pastilles ne gardent que les sources qui ne sont pas des comptes modèles, avec leur étape.
+    const modeles = await within(refs).findByTestId("modeles-podz-label");
     expect(podzApercu.lireApercuPodz).toHaveBeenCalledWith("l1");
     expect(within(refs).getByText("2 comptes de référence · 2 comptes modèles de podz")).toBeInTheDocument();
-    expect(modeles.map((a) => a.textContent)).toEqual(["@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo"]);
-    expect(modeles[0]).toHaveAttribute("href", "https://www.tiktok.com/@careerswemma");
-    expect(modeles[0]).toHaveAttribute("title", "Compte modèle du podz Originaux RH, RH bis : ses posts qui ont marché sont ses remakes à faire.");
-    expect(modeles[0].className).toMatch(/violet/);
-    expect(modeles[0].className).not.toMatch(/opacity-60/);
+    expect([...modeles.querySelectorAll("[data-modele]")].map((e) => e.getAttribute("data-modele"))).toEqual(["careerswemma", "Careers.Emma", "CAREERSWEMMA"]);
+    expect(within(modeles).getAllByRole("textbox")).toHaveLength(2);
     expect(within(refs).getAllByRole("link").map((a) => a.textContent)).toEqual([
-      "@careerswemmamodèle du podz", "@Careers.Emmamodèle du podzMise à jour hebdo", "@vieux.compteArrêtées",
+      "@vieux.compteArrêtées", "@careerswemma", "@Careers.Emma", "@CAREERSWEMMA",
     ]);
     expect(within(refs).queryByTestId("apercu-podz")).toBeNull();
   });

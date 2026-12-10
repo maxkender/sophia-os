@@ -11,7 +11,8 @@
  * La consigne du warm-up est mot pour mot celle de Max : « Follow 5 accounts once, then use TikTok for a few minutes
  * a day (watch, like). Don't post anything before Monday. »
  *
- * À l'envoi (whatsapp_envoi.ts, choisirVersionEnvoi) : un envoi de l'ancien modèle prend la version _u APPROVED dans
+ * À l'envoi (whatsapp_envoi.ts, choisirVersionEnvoi) : un envoi de l'ancien modèle prend la version _u APPROVED (et
+ * restée UTILITY chez Meta) dans
  * la langue du posteur ; sinon l'ancien modèle dans sa langue s'il y est APPROVED ; sinon la version _u en anglais si
  * elle est APPROVED ; sinon l'ancien en anglais (comme avant). Les motifs et les clés ne changent pas (une relance
  * déjà partie sous l'ancien nom ne repart pas).
@@ -156,32 +157,42 @@ export function modeleUtility(nom: NomUtility, langue: LangueUtility = "en"): Mo
 }
 
 /**
- * La version UTILITY d'un envoi de l'ancien modèle, avec ses variables tirées de celles de l'ancien (null : pas de
- * version UTILITY, ou variables manquantes). warmup_start : prénom, lundi, niche, échéance → prénom, lundi.
+ * Les versions UTILITY d'un envoi de l'ancien modèle, dans l'ordre de préférence, avec leurs variables tirées de
+ * celles de l'ancien ([] : pas de version UTILITY, ou variables manquantes). warmup_start : prénom, lundi, niche,
+ * échéance → warmup_start_u (prénom, lundi), puis warmup_reminder_u (prénom) : le 10/12, Meta a classé
+ * warmup_start_u en MARKETING dès sa soumission, warmup_reminder_u (même étape à faire) prend le relais.
  * warmup_reminder : prénom, lien → prénom. start_posting_today : prénom, vidéo → prénom, vidéo (lien court).
  */
-export function versionUtility(nom: string, variables: readonly string[]): { nom: NomUtility; variables: string[] } | null {
+export function versionsUtility(nom: string, variables: readonly string[]): { nom: NomUtility; variables: string[] }[] {
   const prenom = (variables[0] ?? "").trim();
-  if (!prenom) return null;
-  if (nom === "warmup_start") return variables[1]?.trim() ? { nom: "warmup_start_u", variables: [prenom, variables[1].trim()] } : null;
-  if (nom === "warmup_reminder") return { nom: "warmup_reminder_u", variables: [prenom] };
-  if (nom === "start_posting_today") return { nom: "start_posting_today_u", variables: [prenom, VIDEO_GUIDE_COURT] };
-  return null;
+  if (!prenom) return [];
+  if (nom === "warmup_start") {
+    const lundi = variables[1]?.trim();
+    return [
+      ...(lundi ? [{ nom: "warmup_start_u" as const, variables: [prenom, lundi] }] : []),
+      { nom: "warmup_reminder_u", variables: [prenom] },
+    ];
+  }
+  if (nom === "warmup_reminder") return [{ nom: "warmup_reminder_u", variables: [prenom] }];
+  if (nom === "start_posting_today") return [{ nom: "start_posting_today_u", variables: [prenom, VIDEO_GUIDE_COURT] }];
+  return [];
 }
 
 /**
  * Le modèle et la langue d'un envoi (règle du haut du fichier). `langue` : la langue Meta du posteur (langueMeta) ;
- * `approuves` : les clés cleModeleLangue APPROVED. Rend null quand l'ancien modèle n'a pas de version UTILITY (le
- * choix de langue habituel s'applique alors).
+ * `approuves` : les clés cleModeleLangue APPROVED (pour une version _u : APPROVED et UTILITY). Rend null quand
+ * l'ancien modèle n'a pas de version UTILITY (le choix de langue habituel s'applique alors).
  */
 export function choisirVersionEnvoi(
   modele: { nom: string; variables: readonly string[] }, langue: string, approuves: ReadonlySet<string>,
 ): { nom: string; langue: string; variables: string[] } | null {
-  const u = versionUtility(modele.nom, modele.variables);
-  if (!u) return null;
+  const us = versionsUtility(modele.nom, modele.variables);
+  if (!us.length) return null;
   const ok = (nom: string, l: string) => approuves.has(cleModeleLangue(nom, l));
-  if (ok(u.nom, langue)) return { nom: u.nom, langue, variables: u.variables };
+  const u = us.find((x) => ok(x.nom, langue));
+  if (u) return { nom: u.nom, langue, variables: u.variables };
   if (langue !== "en" && ok(modele.nom, langue)) return { nom: modele.nom, langue, variables: [...modele.variables] };
-  if (ok(u.nom, "en")) return { nom: u.nom, langue: "en", variables: u.variables };
+  const en = us.find((x) => ok(x.nom, "en"));
+  if (en) return { nom: en.nom, langue: "en", variables: en.variables };
   return { nom: modele.nom, langue: "en", variables: [...modele.variables] };
 }

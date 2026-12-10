@@ -1,6 +1,6 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 import {
-  ANCIEN_DE, choisirVersionEnvoi, CONSIGNE_WARMUP, LANGUES_UTILITY, modeleUtility, NOMS_UTILITY, versionUtility,
+  ANCIEN_DE, choisirVersionEnvoi, CONSIGNE_WARMUP, LANGUES_UTILITY, modeleUtility, NOMS_UTILITY, versionsUtility,
 } from "./whatsapp_relances_utility.ts";
 import { corpsRempli, LIMITE_CORPS_META, VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 import { DASHBOARD_V2, problemesModele, problemesTraduction } from "./whatsapp_modeles_v2.ts";
@@ -42,16 +42,24 @@ Deno.test("utility : les règles de Meta et les nôtres, dans chaque langue", ()
 });
 
 Deno.test("utility : les variables tirées de celles de l'ancien modèle", () => {
-  assertEquals(versionUtility("warmup_start", ["Ana", "Monday 14 December", "fitness", "Sunday 13 December at midnight (Paris time)"]), {
-    nom: "warmup_start_u", variables: ["Ana", "Monday 14 December"],
-  });
-  assertEquals(versionUtility("warmup_reminder", ["Ana", DASHBOARD_V2]), { nom: "warmup_reminder_u", variables: ["Ana"] });
-  assertEquals(versionUtility("start_posting_today", ["Ana", "https://drive.google.com/x"]), {
-    nom: "start_posting_today_u", variables: ["Ana", VIDEO_GUIDE_COURT],
-  });
-  assertEquals(versionUtility("account_ready", ["Ana", DASHBOARD_V2]), null);
-  assertEquals(versionUtility("warmup_start", ["Ana", ""]), null);
+  assertEquals(versionsUtility("warmup_start", ["Ana", "Monday 14 December", "fitness", "Sunday 13 December at midnight (Paris time)"]), [
+    { nom: "warmup_start_u", variables: ["Ana", "Monday 14 December"] },
+    { nom: "warmup_reminder_u", variables: ["Ana"] },
+  ]);
+  assertEquals(versionsUtility("warmup_reminder", ["Ana", DASHBOARD_V2]), [{ nom: "warmup_reminder_u", variables: ["Ana"] }]);
+  assertEquals(versionsUtility("start_posting_today", ["Ana", "https://drive.google.com/x"]), [
+    { nom: "start_posting_today_u", variables: ["Ana", VIDEO_GUIDE_COURT] },
+  ]);
+  assertEquals(versionsUtility("account_ready", ["Ana", DASHBOARD_V2]), []);
+  assertEquals(versionsUtility("warmup_start", ["Ana", ""]), [{ nom: "warmup_reminder_u", variables: ["Ana"] }]);
+  assertEquals(versionsUtility("warmup_start", ["", "x"]), []);
   for (const nom of NOMS_UTILITY) assert(ANCIEN_DE[nom] && nom.startsWith(ANCIEN_DE[nom]));
+});
+
+Deno.test("utility : warmup_start passe par warmup_reminder_u quand warmup_start_u n'est pas UTILITY", () => {
+  const m = { nom: "warmup_start", variables: ["Ana", "Monday 14 December", "fitness", "Sunday"] };
+  const app = new Set([cleModeleLangue("warmup_reminder_u", "ro"), cleModeleLangue("warmup_start", "ro")]);
+  assertEquals(choisirVersionEnvoi(m, "ro", app), { nom: "warmup_reminder_u", langue: "ro", variables: ["Ana"] });
 });
 
 Deno.test("utility : _u dans la langue du posteur, sinon l'ancien dans sa langue, sinon _u en anglais, sinon l'ancien", () => {

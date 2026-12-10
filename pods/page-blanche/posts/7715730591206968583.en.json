@@ -1,0 +1,493 @@
+{
+ "post_id": "7715730591206968583",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "by @thewellnessforquitters"
+     ],
+     "texte": ""
+    },
+    "T2": {
+     "en": [
+      "the way to turn any big dream",
+      "into something you can do tonight"
+     ],
+     "texte": "the way to turn any big dream into something you can do tonight"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0a89963a.jpg",
+      "boite": [
+       0,
+       1050,
+       1504,
+       891
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "step 1: write your dream at the very top"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "a month in bali",
+      "taille": 24
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "step 2: below it, write what has to happen right before it"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "a month in bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "tickets and a place booked",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "step 3: keep asking the same question about every new step"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "a month in bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "tickets and a place booked",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 769,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "the money is saved",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 761,
+      "x2": 540,
+      "y2": 686,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 954,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "putting a set amount aside every month",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 946,
+      "x2": 540,
+      "y2": 873,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "step 4: stop when the bottom step is something you can do today"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "a month in bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "tickets and a place booked",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 769,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "the money is saved",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 761,
+      "x2": 540,
+      "y2": 686,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 954,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "putting a set amount aside every month",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 946,
+      "x2": 540,
+      "y2": 873,
+      "epaisseur": 2
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 1101,
+      "l": 300,
+      "taille": 17,
+      "texte": "today"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 1139,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 4,
+      "texte": "find out what a month there really costs",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 1131,
+      "x2": 540,
+      "y2": 1058,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 104,
+      "y": 178,
+      "l": 870,
+      "taille": 36,
+      "texte": "the same ladder works for any dream, the bottom step is always small"
+     },
+     {
+      "t": "texte",
+      "x": 112,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 112,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "clear skin",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 112,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "today"
+     },
+     {
+      "t": "boite",
+      "x": 112,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "book a dermatologist",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 240,
+      "y1": 1046,
+      "x2": 240,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     },
+     {
+      "t": "texte",
+      "x": 412,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 412,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "fluent spanish",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 412,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "today"
+     },
+     {
+      "t": "boite",
+      "x": 412,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "pick one show to watch in spanish",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 1046,
+      "x2": 540,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     },
+     {
+      "t": "texte",
+      "x": 712,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "the dream"
+     },
+     {
+      "t": "boite",
+      "x": 712,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "my own business",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 712,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "today"
+     },
+     {
+      "t": "boite",
+      "x": 712,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "write down 3 things people ask me for help with",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 840,
+      "y1": 1046,
+      "x2": 840,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "my own ladder: “talk about art without bluffing” at the top. the bottom step? 5 min a night on [[the Sophia app]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

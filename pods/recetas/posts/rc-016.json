@@ -1,0 +1,871 @@
+{
+ "id": "rc-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+  "vues": 908700,
+  "publie_le": "2026-04-11",
+  "accroche": "-40 kilo verirken bunları yaptım kilo vermek istiyorsan kaydır"
+ },
+ "titre": {
+  "es": "lo que hice para comer mejor",
+  "en": "what i did to eat better",
+  "hu": "amit a jobb étkezésért tettem",
+  "sr": "šta sam radila da bih jela bolje",
+  "it": "cosa ho fatto per mangiare meglio",
+  "ro": "ce am făcut ca să mănânc mai bine",
+  "pt-BR": "o que eu fiz para comer melhor"
+ },
+ "legendes": {
+  "es": "pequeños cambios que me ayudaron de verdad 🍓🥑\n\n#comersano #alimentacionsaludable #habitossaludables #desayunosaludable #comidareal",
+  "en": "small changes that really helped me 🍓🥑\n\n#healthyeating #healthyhabits #breakfastideas #realfood #eatclean",
+  "hu": "apró változások, amik tényleg segítettek 🍓🥑\n\n#egeszseges #egeszsegeseletmod #egeszsegestaplalkozas #reggeli #receptek",
+  "sr": "male promene koje su mi zaista pomogle 🍓🥑\n\n#zdravahrana #zdravaishrana #zdravenavike #dorucak #recepti",
+  "it": "piccoli cambiamenti che mi hanno aiutata davvero 🍓🥑\n\n#mangiaresano #alimentazionesana #abitudinisane #colazionesana #ricettesane",
+  "ro": "schimbări mici care chiar m-au ajutat 🍓🥑\n\n#mancaresanatoasa #obiceiurisanatoase #retetesanatoase #micdejun #retete",
+  "pt-BR": "pequenas mudanças que me ajudaram de verdade 🍓🥑\n\n#comidasaudavel #alimentacaosaudavel #habitossaudaveis #cafedamanha #receitas"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508"
+ },
+ "notes": "Remake de son post à 908,7 k vues (@diyetteyz, 11/04/2026, 7 collages de quatre photos, une phrase au centre), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent toute la leur. Sa couverture « -40 kilo verirken… » (un chiffre de perte de poids) devient « lo que hice para comer mejor, desliza si quieres empezar ». Sa slide 4 (pots de yaourt et couvercle de marque, chocolat Kinder) laissée de côté. Marques pixellisées (`flou`) : slide 5 (le four), slide 6 (Chanel, flacons, étiquette du thé, boîte Lipton), slide 7 (McDonald’s, logo de l’ordinateur, filigrane du site sur l’écran, écran de la tablette, canette). Slide Calyra AJOUTÉE à la fin (une assiette de la banque, la vraie capture, libellés traduits). Musique : pas relevée pour ce post, le lien du post en tient lieu.",
+ "images": {
+  "images/source/7627286938638175508/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 1
+  },
+  "images/source/7627286938638175508/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 2
+  },
+  "images/source/7627286938638175508/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 3
+  },
+  "images/source/7627286938638175508/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 5
+  },
+  "images/source/7627286938638175508/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 6
+  },
+  "images/source/7627286938638175508/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7627286938638175508",
+   "slide": 7
+  },
+  "images/banque/pollo-ensalada-pasta.jpg": {
+   "source": "banque",
+   "banque": "8123ae59-b226-42dd-8902-069c6be5fb6d"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7627286938638175508/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      230,
+      846,
+      628,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      230,
+      920,
+      628,
+      76
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      230,
+      994,
+      628,
+      76
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "lo que hice",
+    "t2": "para comer mejor,",
+    "t3": "desliza si quieres empezar"
+   },
+   "en": {
+    "t1": "what i did",
+    "t2": "to eat better,",
+    "t3": "swipe if you want to start"
+   },
+   "hu": {
+    "t1": "amit tettem,",
+    "t2": "hogy jobban egyek,",
+    "t3": "lapozz, ha te is kezdenéd"
+   },
+   "sr": {
+    "t1": "šta sam radila",
+    "t2": "da bih jela bolje,",
+    "t3": "prevuci ako želiš da počneš"
+   },
+   "it": {
+    "t1": "cosa ho fatto",
+    "t2": "per mangiare meglio,",
+    "t3": "scorri se vuoi iniziare"
+   },
+   "ro": {
+    "t1": "ce am făcut",
+    "t2": "ca să mănânc mai bine,",
+    "t3": "glisează dacă vrei să începi"
+   },
+   "pt-BR": {
+    "t1": "o que eu fiz",
+    "t2": "para comer melhor,",
+    "t3": "arrasta se quiser começar"
+   }
+  },
+  {
+   "image": "images/source/7627286938638175508/2.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      230,
+      860,
+      612,
+      68
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      230,
+      926,
+      612,
+      68
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      230,
+      992,
+      612,
+      68
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "no desayunaba siempre,",
+    "t2": "pero cuando lo hacía,",
+    "t3": "siempre añadía proteína"
+   },
+   "en": {
+    "t1": "i didn't always eat breakfast,",
+    "t2": "but when i did,",
+    "t3": "i always added protein"
+   },
+   "hu": {
+    "t1": "nem mindig reggeliztem,",
+    "t2": "de amikor igen,",
+    "t3": "mindig tettem bele fehérjét"
+   },
+   "sr": {
+    "t1": "nisam uvek doručkovala,",
+    "t2": "ali kad jesam,",
+    "t3": "uvek sam dodala protein"
+   },
+   "it": {
+    "t1": "non facevo sempre colazione,",
+    "t2": "ma quando la facevo,",
+    "t3": "aggiungevo sempre proteine"
+   },
+   "ro": {
+    "t1": "nu mâncam mereu micul dejun,",
+    "t2": "dar când mâncam,",
+    "t3": "adăugam mereu proteine"
+   },
+   "pt-BR": {
+    "t1": "nem sempre eu tomava café,",
+    "t2": "mas quando tomava,",
+    "t3": "sempre colocava proteína"
+   }
+  },
+  {
+   "image": "images/source/7627286938638175508/3.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      230,
+      830,
+      620,
+      63
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      230,
+      891,
+      620,
+      63
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      230,
+      952,
+      620,
+      63
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      230,
+      1013,
+      620,
+      63
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "estos bowls que comía",
+    "t2": "por gusto me quitaban",
+    "t3": "las ganas de dulce",
+    "t4": "casi siempre"
+   },
+   "en": {
+    "t1": "these bowls i ate",
+    "t2": "just because",
+    "t3": "kept my sweet cravings",
+    "t4": "away most days"
+   },
+   "hu": {
+    "t1": "ezek a tálak, amiket",
+    "t2": "jókedvemben ettem,",
+    "t3": "szinte mindig elvitték",
+    "t4": "az édességvágyat"
+   },
+   "sr": {
+    "t1": "ove činije koje sam jela",
+    "t2": "iz zadovoljstva",
+    "t3": "skoro uvek su mi skidale",
+    "t4": "želju za slatkim"
+   },
+   "it": {
+    "t1": "queste bowl che mangiavo",
+    "t2": "per piacere",
+    "t3": "mi toglievano quasi sempre",
+    "t4": "la voglia di dolce"
+   },
+   "ro": {
+    "t1": "bolurile astea pe care",
+    "t2": "le mâncam de plăcere",
+    "t3": "îmi luau aproape mereu",
+    "t4": "pofta de dulce"
+   },
+   "pt-BR": {
+    "t1": "esses bowls que eu comia",
+    "t2": "por prazer",
+    "t3": "quase sempre tiravam",
+    "t4": "a vontade de doce"
+   }
+  },
+  {
+   "image": "images/source/7627286938638175508/5.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      0,
+      990,
+      250,
+      100
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      238,
+      824,
+      604,
+      68
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      238,
+      890,
+      604,
+      68
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      238,
+      956,
+      604,
+      68
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      238,
+      1022,
+      604,
+      68
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "en la cena",
+    "t2": "casi no comía pan",
+    "t3": "y nunca me faltaba",
+    "t4": "la proteína"
+   },
+   "en": {
+    "t1": "at dinner",
+    "t2": "i barely ate bread",
+    "t3": "and never skipped",
+    "t4": "the protein"
+   },
+   "hu": {
+    "t1": "vacsoránál",
+    "t2": "alig ettem kenyeret,",
+    "t3": "és sosem hagytam ki",
+    "t4": "a fehérjét"
+   },
+   "sr": {
+    "t1": "za večeru",
+    "t2": "skoro nisam jela hleb",
+    "t3": "i nikad nisam",
+    "t4": "preskakala protein"
+   },
+   "it": {
+    "t1": "a cena",
+    "t2": "non mangiavo quasi pane",
+    "t3": "e non mancavano mai",
+    "t4": "le proteine"
+   },
+   "ro": {
+    "t1": "la cină",
+    "t2": "aproape că nu mâncam pâine",
+    "t3": "și nu lipseau niciodată",
+    "t4": "proteinele"
+   },
+   "pt-BR": {
+    "t1": "no jantar",
+    "t2": "eu quase não comia pão",
+    "t3": "e nunca faltava",
+    "t4": "proteína"
+   }
+  },
+  {
+   "image": "images/source/7627286938638175508/6.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      210,
+      40,
+      80,
+      90
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      0,
+      110,
+      170,
+      340
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      350,
+      80,
+      180,
+      280
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      380,
+      555,
+      110,
+      110
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      540,
+      1230,
+      230,
+      280
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      222,
+      886,
+      636,
+      74
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      222,
+      958,
+      636,
+      74
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "yo, que nunca tomaba agua,",
+    "t2": "intenté beber mucha más"
+   },
+   "en": {
+    "t1": "as someone who never drank water,",
+    "t2": "i tried to drink a lot more"
+   },
+   "hu": {
+    "t1": "én, aki sosem ittam vizet,",
+    "t2": "igyekeztem sokkal többet inni"
+   },
+   "sr": {
+    "t1": "ja, koja nikad nisam pila vodu,",
+    "t2": "trudila sam se da pijem više"
+   },
+   "it": {
+    "t1": "io che non bevevo mai acqua",
+    "t2": "ho provato a berne molta di più"
+   },
+   "ro": {
+    "t1": "eu, care nu beam niciodată apă,",
+    "t2": "am încercat să beau mult mai multă"
+   },
+   "pt-BR": {
+    "t1": "eu, que nunca bebia água,",
+    "t2": "tentei beber muito mais"
+   }
+  },
+  {
+   "image": "images/source/7627286938638175508/7.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      720,
+      314,
+      44,
+      40
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      560,
+      148,
+      80,
+      48
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      966,
+      334,
+      64,
+      72
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      1024,
+      470,
+      56,
+      110
+     ]
+    },
+    {
+     "id": "f4",
+     "type": "flou",
+     "box": [
+      612,
+      532,
+      96,
+      72
+     ]
+    },
+    {
+     "id": "f5",
+     "type": "flou",
+     "box": [
+      20,
+      1000,
+      370,
+      280
+     ]
+    },
+    {
+     "id": "f6",
+     "type": "flou",
+     "box": [
+      168,
+      1630,
+      206,
+      270
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      190,
+      866,
+      700,
+      65
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      190,
+      929,
+      700,
+      65
+     ],
+     "taille": 38
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      190,
+      992,
+      700,
+      65
+     ],
+     "taille": 38
+    }
+   ],
+   "es": {
+    "t1": "a veces me salté el plan,",
+    "t2": "pero nunca dije «ya está»,",
+    "t3": "y eso fue lo más importante"
+   },
+   "en": {
+    "t1": "sometimes i went off plan,",
+    "t2": "but i never said “that's it”,",
+    "t3": "and that mattered most"
+   },
+   "hu": {
+    "t1": "néha letértem a tervről,",
+    "t2": "de sosem mondtam, hogy „ennyi”,",
+    "t3": "és ez számított a legjobban"
+   },
+   "sr": {
+    "t1": "ponekad sam odstupila od plana,",
+    "t2": "ali nikad nisam rekla „gotovo je”,",
+    "t3": "i to je bilo najvažnije"
+   },
+   "it": {
+    "t1": "a volte ho sgarrato,",
+    "t2": "ma non ho mai detto “basta”,",
+    "t3": "ed è stata la cosa più importante"
+   },
+   "ro": {
+    "t1": "uneori am ieșit din plan,",
+    "t2": "dar n-am spus niciodată „gata”,",
+    "t3": "și asta a contat cel mai mult"
+   },
+   "pt-BR": {
+    "t1": "às vezes eu saí do plano,",
+    "t2": "mas nunca disse “acabou”,",
+    "t3": "e isso foi o mais importante"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1918
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1918
+     ],
+     "src": "images/banque/pollo-ensalada-pasta.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

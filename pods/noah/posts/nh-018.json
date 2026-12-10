@@ -1,0 +1,548 @@
+{
+ "id": "nh-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+  "vues": 15100,
+  "publie_le": "2026-12-03",
+  "accroche": "5 rare habits of quietly classy people (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits of quietly classy people (niche list)",
+  "hu": "5 ritka szokása a csendben elegáns embereknek (niche lista)",
+  "sr": "5 retkih navika tiho otmenih ljudi (niche lista)",
+  "it": "5 abitudini rare delle persone silenziosamente eleganti (lista di nicchia)",
+  "ro": "5 obiceiuri rare ale oamenilor discret eleganți (listă de nișă)",
+  "pt-BR": "5 hábitos raros de pessoas discretamente elegantes (lista de nicho)",
+  "tr": "sessizce zarif insanların 5 nadir alışkanlığı (niş liste)"
+ },
+ "legendes": {
+  "en": "class is quiet. save this.\n\n#selfimprovement #screentime #mindset #discipline #lockedin",
+  "hu": "az elegancia csendes. mentsd el.\n\n#önfejlesztés #képernyőidő #mindset #fegyelem #fókusz",
+  "sr": "otmenost je tiha. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #mindset #disciplina #fokus",
+  "it": "l'eleganza è silenziosa. salvalo.\n\n#crescitapersonale #tempodischermo #mindset #disciplina #focus",
+  "ro": "eleganța e discretă. salvează asta.\n\n#dezvoltarepersonala #timpecran #mindset #disciplina #focus",
+  "pt-BR": "elegância é silenciosa. salva isso.\n\n#autodesenvolvimento #tempodetela #mindset #disciplina #foco",
+  "tr": "zarafet sessizdir. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #mindset #disiplin #odak"
+ },
+ "musique": {
+  "titre": "deftones",
+  "url": "https://www.tiktok.com/music/original-sound-7373989994559556385"
+ },
+ "images": {
+  "images/source/7715068029545073933/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 1
+  },
+  "images/banque/homme-costume-profil.jpg": {
+   "source": "banque",
+   "banque": "09099e8e-3043-4f44-ba56-50d1b5fc6eed"
+  },
+  "images/source/7715068029545073933/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 2
+  },
+  "images/banque/homme-tasse-dore.jpg": {
+   "source": "banque",
+   "banque": "0cc56d8a-cf69-40e8-9ac6-8bafa34b3976"
+  },
+  "images/source/7715068029545073933/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 3
+  },
+  "images/banque/homme-cafe-calme.jpg": {
+   "source": "banque",
+   "banque": "1e1f84b1-574f-4a97-bcc0-971a72bd94c4"
+  },
+  "images/source/7715068029545073933/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 4
+  },
+  "images/source/7715068029545073933/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 5
+  },
+  "images/source/7715068029545073933/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715068029545073933",
+   "slide": 6
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits of quietly classy people (niche list) » (15,1 k vues, 03/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : 3 photo(s) de femme (slide(s) 1, 2, 3) remplacée(s) par des photos d'hommes de la banque, recadrées. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (leçon courte écrite par des profs, quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7715068029545073933/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      69,
+      235,
+      991,
+      180
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 34,
+     "box": [
+      546,
+      1040,
+      400,
+      72
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      422,
+      746,
+      602
+     ],
+     "src": "images/banque/homme-costume-profil.jpg"
+    }
+   ],
+   "en": {
+    "t": "5 rare habits of _quietly\nclassy_ people",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokása a _csendben\nelegáns_ embereknek",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika _tiho\notmenih_ ljudi",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare delle persone\n_silenziosamente eleganti_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare ale oamenilor\n_discret eleganți_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros de pessoas\n_discretamente elegantes_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "_sessizce zarif_ insanların\n5 nadir alışkanlığı",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7715068029545073933/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      518
+     ],
+     "src": "images/banque/homme-tasse-dore.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      430,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "1. they _never rush_",
+    "s": "walking, eating, replying. they take their time",
+    "c": "rushing looks like _panic_, slow looks like control"
+   },
+   "hu": {
+    "t": "1. _sosem sietnek_",
+    "s": "járás, evés, válaszolás. ráérnek",
+    "c": "a sietség _pániknak_ tűnik, a lassúság kontrollnak"
+   },
+   "sr": {
+    "t": "1. _nikad ne žure_",
+    "s": "hodanje, jelo, odgovaranje. ne žure ni sa čim",
+    "c": "žurba izgleda kao _panika_, sporost kao kontrola"
+   },
+   "it": {
+    "t": "1. _non hanno mai fretta_",
+    "s": "camminare, mangiare, rispondere. si prendono il loro tempo",
+    "c": "la fretta sembra _panico_, la calma sembra controllo"
+   },
+   "ro": {
+    "t": "1. _nu se grăbesc niciodată_",
+    "s": "mers, mâncat, răspuns la mesaje. își iau timpul",
+    "c": "graba arată a _panică_, calmul arată a control"
+   },
+   "pt-BR": {
+    "t": "1. elas _nunca têm pressa_",
+    "s": "andar, comer, responder. elas levam o tempo delas",
+    "c": "pressa parece _pânico_, calma parece controle"
+   },
+   "tr": {
+    "t": "1. _asla acele etmezler_",
+    "s": "yürürken, yerken, cevap verirken. zamanlarını alırlar",
+    "c": "acele _panik_ gibi görünür, yavaşlık kontrol gibi"
+   }
+  },
+  {
+   "image": "images/source/7715068029545073933/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      440,
+      572,
+      452
+     ],
+     "src": "images/banque/homme-cafe-calme.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      620,
+      441,
+      440,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. they _don't complain_ in public",
+    "s": "the food, the weather, the queue. not a word",
+    "c": "they keep _small annoyances small_"
+   },
+   "hu": {
+    "t": "2. _nem panaszkodnak_ nyilvánosan",
+    "s": "az étel, az időjárás, a sor. egy szót sem",
+    "c": "_a kis bosszúságokat kicsinek_ hagyják"
+   },
+   "sr": {
+    "t": "2. _ne žale se_ u javnosti",
+    "s": "hrana, vreme, red. ni reči",
+    "c": "_male smetnje ostaju male_"
+   },
+   "it": {
+    "t": "2. _non si lamentano_ in pubblico",
+    "s": "il cibo, il tempo, la fila. nemmeno una parola",
+    "c": "_i piccoli fastidi restano piccoli_"
+   },
+   "ro": {
+    "t": "2. _nu se plâng_ în public",
+    "s": "mâncarea, vremea, coada. niciun cuvânt",
+    "c": "_neplăcerile mici rămân mici_"
+   },
+   "pt-BR": {
+    "t": "2. elas _não reclamam_ em público",
+    "s": "a comida, o tempo, a fila. nem uma palavra",
+    "c": "elas deixam _os pequenos incômodos pequenos_"
+   },
+   "tr": {
+    "t": "2. herkesin önünde _şikâyet etmezler_",
+    "s": "yemek, hava, sıra. tek kelime yok",
+    "c": "_küçük rahatsızlıkları küçük_ bırakırlar"
+   }
+  },
+  {
+   "image": "images/source/7715068029545073933/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      556,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. they _speak softly_",
+    "s": "no shouting across a room, no loud calls on the train",
+    "c": "quiet voices _get listened to_"
+   },
+   "hu": {
+    "t": "3. _halkan beszélnek_",
+    "s": "semmi átkiabálás a termen, semmi hangos telefonálás a vonaton",
+    "c": "a halk hangra _odafigyelnek_"
+   },
+   "sr": {
+    "t": "3. _pričaju tiho_",
+    "s": "bez dovikivanja preko sobe, bez glasnih poziva u vozu",
+    "c": "tihe glasove _ljudi slušaju_"
+   },
+   "it": {
+    "t": "3. _parlano piano_",
+    "s": "niente urla nella stanza, niente chiamate ad alta voce in treno",
+    "c": "le voci calme _vengono ascoltate_"
+   },
+   "ro": {
+    "t": "3. _vorbesc încet_",
+    "s": "fără strigat prin cameră, fără apeluri zgomotoase în tren",
+    "c": "vocile calme _sunt ascultate_"
+   },
+   "pt-BR": {
+    "t": "3. elas _falam baixo_",
+    "s": "sem gritar de um lado da sala, sem ligação alta no metrô",
+    "c": "vozes calmas _são ouvidas_"
+   },
+   "tr": {
+    "t": "3. _alçak sesle konuşurlar_",
+    "s": "odada bağırmak yok, trende yüksek sesle telefon yok",
+    "c": "sakin sesler _dinlenir_"
+   }
+  },
+  {
+   "image": "images/source/7715068029545073933/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      141
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      30,
+      482,
+      492,
+      638
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      526,
+      491,
+      534,
+      700
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. they _never scroll_ at the table",
+    "s": "dinner, a date, coffee with a friend. the phone stays in the bag and everyone feels like _the only person there_",
+    "c": "after dinner i do one short lesson on the Sophia app instead of scrolling: history, philosophy, science, with a quiz after each one\n\npro tip: _have something to talk about_ besides your feed"
+   },
+   "hu": {
+    "t": "4. _sosem görgetnek_ az asztalnál",
+    "s": "vacsora, randi, kávé egy baráttal. a telefon a táskában marad, és mindenki úgy érzi, _ő az egyetlen ott_",
+    "c": "vacsora után görgetés helyett csinálok egy rövid leckét a Sophia alkalmazásban: történelem, filozófia, tudomány, minden lecke után kvíz\n\npro tipp: _legyen miről beszélned_ a hírfolyamodon kívül"
+   },
+   "sr": {
+    "t": "4. _nikad ne skroluju_ za stolom",
+    "s": "večera, sastanak, kafa s prijateljem. telefon ostaje u torbi i svako se oseća kao da je _jedina osoba tamo_",
+    "c": "posle večere, umesto skrolovanja, uradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, a posle svake ide kviz\n\npro savet: _imaj o čemu da pričaš_ osim o svom fidu"
+   },
+   "it": {
+    "t": "4. _non scrollano mai_ a tavola",
+    "s": "una cena, un appuntamento, un caffè con un amico. il telefono resta nella borsa e tutti si sentono _l'unica persona presente_",
+    "c": "dopo cena, invece di scrollare, faccio una breve lezione sull'app Sophia: storia, filosofia, scienze, con un quiz dopo ognuna\n\nconsiglio: _abbi qualcosa di cui parlare_ oltre al tuo feed"
+   },
+   "ro": {
+    "t": "4. _nu dau scroll_ la masă",
+    "s": "o cină, o întâlnire, o cafea cu un prieten. telefonul rămâne în geantă și fiecare se simte _singura persoană de acolo_",
+    "c": "după cină, în loc de scroll, fac o lecție scurtă în aplicația Sophia: istorie, filozofie, știință, cu un quiz după fiecare\n\nsfat: _ai despre ce vorbi_ în afară de feed"
+   },
+   "pt-BR": {
+    "t": "4. elas _nunca rolam o feed_ à mesa",
+    "s": "um jantar, um encontro, um café com um amigo. o celular fica na bolsa e todo mundo se sente _a única pessoa ali_",
+    "c": "depois do jantar, em vez de rolar o feed, eu faço uma lição curta no app Sophia: história, filosofia, ciências, com um quiz depois de cada uma\n\ndica: _tenha assunto_ além do seu feed"
+   },
+   "tr": {
+    "t": "4. masada _asla telefona bakmazlar_",
+    "s": "bir akşam yemeği, bir buluşma, bir arkadaşla kahve. telefon çantada kalır ve herkes kendini _oradaki tek kişi_ gibi hisseder",
+    "c": "akşam yemeğinden sonra kaydırmak yerine Sophia uygulamasında kısa bir ders yapıyorum: tarih, felsefe, bilim; her dersten sonra bir quiz var\n\nipucu: akışın dışında da _konuşacak bir şeyin olsun_"
+   }
+  },
+  {
+   "image": "images/source/7715068029545073933/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      430,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. they _know when to leave_",
+    "s": "they go home while the night is still good",
+    "c": "people remember _how you left_"
+   },
+   "hu": {
+    "t": "5. _tudják, mikor kell menni_",
+    "s": "hazamennek, amíg az este még jó",
+    "c": "az emberek emlékeznek, _hogyan mentél el_"
+   },
+   "sr": {
+    "t": "5. _znaju kad da odu_",
+    "s": "idu kući dok je veče još lepo",
+    "c": "ljudi pamte _kako si otišao_"
+   },
+   "it": {
+    "t": "5. _sanno quando andarsene_",
+    "s": "tornano a casa quando la serata è ancora bella",
+    "c": "la gente ricorda _come te ne sei andato_"
+   },
+   "ro": {
+    "t": "5. _știu când să plece_",
+    "s": "pleacă acasă cât seara e încă frumoasă",
+    "c": "oamenii își amintesc _cum ai plecat_"
+   },
+   "pt-BR": {
+    "t": "5. elas _sabem a hora de ir embora_",
+    "s": "vão pra casa enquanto a noite ainda está boa",
+    "c": "as pessoas lembram _como você saiu_"
+   },
+   "tr": {
+    "t": "5. _ne zaman gideceklerini bilirler_",
+    "s": "gece hâlâ güzelken eve dönerler",
+    "c": "insanlar _nasıl ayrıldığını_ hatırlar"
+   }
+  }
+ ]
+}

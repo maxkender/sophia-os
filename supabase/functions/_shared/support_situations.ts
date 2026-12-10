@@ -12,7 +12,7 @@ export type CleSituation =
   | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "rien_prevu"
   | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane" | "contenu_rtl"
   | "frais_mellow" | "mellow_deux_comptes" | "pas_freelance_mellow"
-  | "haute_qualite" | "impots_statut";
+  | "haute_qualite" | "impots_statut" | "suppression_compte";
 
 export interface SituationFixe {
   cle: CleSituation;
@@ -61,6 +61,9 @@ export const TEXTES_SITUATIONS = {
   haute_qualite: "For photo posts TikTok has no high-quality switch, so there's nothing to turn on: just check that Data Saver is off (Settings and privacy → Data Saver) and keep posting as usual.",
   /** 09/12 (Max) : salarié ou pas, impôts (ANAF…) : indépendant, la déclaration suit les règles de son pays. */
   impots_statut: "You work as an independent contractor, not as an employee. Declaring this income and paying any tax on it follows your country's rules and is up to you.",
+  /** 10/12 (Max) : « Delete my account » : une réponse chaleureuse, on confirme, on demande la raison, la fin est faite proprement. */
+  suppression_debut: "Of course, and thank you for all the work you've done with us, we're sorry to see you go.",
+  suppression_raison: "If you don't mind, could you tell us in a few words why you're leaving? It really helps us improve.",
 } as const;
 
 // 22/11 (Max) : un posteur Ruul à 2 comptes TikTok croit devoir ouvrir un 2e compte Ruul (2e email, 2e vérification).
@@ -112,6 +115,21 @@ const NUMERO_FISCAL = /\b(tax|tin|fiscal|fiscale|steuer|ad[óo]|vergi|nodok[ļl]
 
 const ASSISTANT_BOUCLE = /(help|assistant|chat|bot|sophia\s+app)[^.?!]{0,80}\b(repeat(s|ing)?|keeps?\s+(saying|repeating|giving)|same\s+(answer|reply|message)|loop)/i;
 const REACTIVER_2E = /(reactivate|re-?activate|turn\s+back\s+on|enable|activate\s+again)[^.?!]{0,60}\b(second|2nd|other|another)\s+(tiktok\s+)?account|(second|2nd)\s+(tiktok\s+)?account[^.?!]{0,60}\b(reactivat|back|disappear|missing|gone|deactivat|no\s+posts)/i;
+
+// 10/12 (Max) : « Delete my account » (supprimer, fermer, effacer son compte, son profil ou ses données) : plus jamais de
+// réponse sèche. La fin elle-même reste celle d'une demande d'arrêt (estDemandeArret, support_regles.ts).
+const SUPPRESSION_COMPTE = /\b(delete|deleting|remove|removing|close|closing|erase|erasing|deactivate|deactivating)\s+(of\s+)?(my|me\s+from\s+(the|your))\s+(whole\s+|entire\s+)?(account|profile|data|dashboard|contract)|\b(account|profile)\s+(deletion|removal|closure)|supprimer\s+mon\s+(compte|profil)|(eliminar|borrar|cerrar)\s+mi\s+(cuenta|perfil)|(cancellare|eliminare|chiudere)\s+il\s+mio\s+(account|profilo)|(konto|profil)\s+(löschen|schließen)|hesab[ıi]m[ıi]\s+(sil|kapat)|(usuń|zamknij)\s+(moje\s+)?konto|(șterge|sterge|închide|inchide)\s+(contul|profilul)|(töröljétek|töröld|törölni)[^.?!]{0,30}fiók|fiókom\w*\s+(törlés|törl)/iu;
+
+/** Le posteur demande qu'on supprime ou ferme son compte (« Delete my account »). */
+export const estSuppressionCompte = (message: string) => SUPPRESSION_COMPTE.test(n(message));
+
+/**
+ * 10/12 (Max) : la réponse à « Delete my account » : un mot chaleureux, la confirmation (la vraie fin : immédiate, ou le
+ * samedi, avec sa dernière paie) et la raison demandée. Jamais une réponse sèche.
+ */
+export function texteSuppressionCompte(fin: string): string {
+  return `${TEXTES_SITUATIONS.suppression_debut} ${fin.trim()} ${TEXTES_SITUATIONS.suppression_raison}`;
+}
 
 /** Le posteur demande de réactiver son 2e compte (règle 17). */
 export const estReactiver2eCompte = (message: string) => REACTIVER_2E.test(n(message));

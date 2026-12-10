@@ -106,6 +106,14 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **Photos** : la recherche de la banque prend une à deux minutes par mot. Lance-les en fond, plusieurs mots à la suite, et écris les textes pendant ce temps. Introuvables le 09/12 : badminton, padel, compression, méditation, boisson énergisante sans marque (toutes montrent Monster ou Red Bull). Une photo gardée et livrée ne revient pas avant 14 jours : `sp-*`, `mo-*`, `rc-alcool`, `rc-glace`, `rc-sauna`, `rc-rouleau`, `rc-massage`, `rc-actif`, `rc-sieste` et `rx-*` (09/12) ne se reprennent pas avant le 23/12. **Vérifie qu’un nom est libre avant `--garder`** (`ls images/banque/<nom>.jpg`) : `--garder` écrase sans prévenir (le 09/12, trois photos de bmc-005 écrasées, restaurées).
 - **Couverture** : une ligne de plus de 1000 px est refusée. Raccourcis : « Tierlist Dimineață », « Toparlanma Tierlist ».
 
+## @evofaceprime, 2e compte modèle (ajouté avant le 10/12)
+
+- **233 posts à refaire** dans `npm run boite` le 10/12, ses récents d'abord (32 k, 242 k, 136 k vues…), et la règle d'Adrien du 09/12 : on refait tout, quitte à ajouter à l'atelier ce qu'il faut.
+- **Son format n'a rien de celui de @thebiomechanic** (relevé `npm run veille -- --comptes evofaceprime`, planches dans `sortie/veille/2026-12-10/`) : fond bleu ciel uni, 1 à 2 slides **sans texte**. Ce sont des collages d'objets détourés autour d'un crâne ou d'un squelette : « mauvaises » habitudes en slide 1 (fast-food, soda, canapé, jeux vidéo), « bonnes » en slide 2 (viande, poisson, œufs, haltères, eau, fruits, nature). Il y a aussi des pictogrammes noirs et des marques visibles (KFC, Coca-Cola, Alpro, McDonald's).
+- **Ce qu'il faut ajouter à l'atelier** : un type de slide « collage » (fond uni, objets PNG posés à des positions relevées sur ses slides), le détourage (`detourage.ts`, BiRefNet sur fal), et des marques remplacées par des objets sans logo. Il faut aussi décider où va la slide Calyra dans un post de 1 à 2 slides sans texte (une slide ajoutée au milieu, ni la couverture ni la dernière) et adapter les contrôles de `livrer` (tiers F→S, Calyra en A ou S).
+- **La clé de fal s'appelle `FAL_KEY`** dans cet environnement, alors que `cli-image.ts` et `detourage.ts` lisent `FAL_API` : passe `FAL_API="$FAL_KEY"` dans la commande.
+- **Le 10/12**, faute d'atelier prêt, les remakes du jour sont pris parmi les posts de @thebiomechanic qui restent dans la liste. Le chantier collage est à faire avant de reprendre la liste dans l'ordre.
+
 ## L'ordre de travail
 
 1. **Les full tests et déclinaisons de ta boîte** (`npm run boite`, `pods/ROUTINE.md` §5) : ils passent d'abord.

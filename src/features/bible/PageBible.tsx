@@ -34,7 +34,9 @@ import { cn } from "@/lib/utils";
 
 import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
+import { DialogueACocher } from "./DialogueACocher";
 import { DialogueImportPost } from "./DialogueImportPost";
+import { CLE_A_COCHER, lireACocher } from "./finApp";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
   type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
@@ -87,6 +89,10 @@ export function PageBible() {
   const [ajout, setAjout] = React.useState(false);
   /** 08/12 : « Importer un post » (un post seul, avec une note). */
   const [importPost, setImportPost] = React.useState(false);
+  /** 10/12 : « À cocher », la slide de fin de l'application, post par post avant l'import (1078). */
+  const [aCocherOuvert, setACocherOuvert] = React.useState(false);
+  const aCocher = useQuery({ queryKey: CLE_A_COCHER, queryFn: () => lireACocher(), refetchInterval: 60_000, retry: false });
+  const nACocher = aCocher.data?.total ?? 0;
   const [aRanger, setARanger] = React.useState<CompteBible | null>(null);
   const [lancement, setLancement] = React.useState<ComptePret[] | null>(null);
   const [blocAModifier, setBlocAModifier] = React.useState<CarteLabel | null>(null);
@@ -408,6 +414,11 @@ export function PageBible() {
         description="Le chemin d'un compte, du repérage à sa mise à jour de chaque lundi."
         actions={(
           <>
+            {nACocher > 0 && (
+              <Button onClick={() => setACocherOuvert(true)} title="Des posts importés attendent le choix de leur slide de fin avant l'import." className="bg-amber-500 text-white hover:bg-amber-600">
+                <Check className="size-4" /> À cocher <span className="tabular-nums">{nACocher}</span>
+              </Button>
+            )}
             <Button variant="outline" onClick={() => setModelesOuverts(true)} title="Les comptes TikTok dont chaque podz refait les posts qui ont marché.">
               <Star className="size-4" /> Comptes modèles
             </Button>
@@ -683,6 +694,7 @@ export function PageBible() {
       />
       <DialogueLabel compte={aRanger} cartes={toutes} labels={labelsOs} onFermer={() => setARanger(null)} onChoisir={async (carte) => { if (aRanger) await agir(aRanger, () => changerCarte(aRanger.id, carte)); }} />
       <DialogueImportPost ouvert={importPost} labels={labelsOs} onFermer={() => setImportPost(false)} />
+      <DialogueACocher ouvert={aCocherOuvert} onFermer={() => { setACocherOuvert(false); void qc.invalidateQueries({ queryKey: ["bible", "sources"] }); }} />
       <DialogueAjout
         ouvert={ajout} cartes={toutes} labels={labelsOs} onFermer={() => setAjout(false)} onFini={rafraichir}
         ouEstLaSource={(h) => {

@@ -1,0 +1,459 @@
+{
+  "id": "ps-021",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7561073134032407830",
+    "vues": 470300,
+    "publie_le": "2025-10-14",
+    "accroche": "psychology books to read when you're bored"
+  },
+  "titre": {
+    "en": "psychology books to read when you're bored",
+    "hu": "pszichológiai könyvek, amiket olvashatsz, ha unatkozol",
+    "sr": "knjige o psihologiji koje vredi pročitati kad ti je dosadno",
+    "it": "libri di psicologia da leggere quando ti annoi",
+    "ro": "cărți de psihologie de citit când te plictisești",
+    "pt-BR": "livros de psicologia para ler quando bater o tédio",
+    "tr": "canın sıkıldığında okuyabileceğin psikoloji kitapları"
+  },
+  "legendes": {
+    "en": "which one are you reading first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "melyiket olvasnád el először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "koju bi prvu pročitao?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "quale leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "pe care ai citi-o prima?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "qual você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "ilk hangisini okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "son original (sa musique du 14/10/2025 et du 4/10)",
+    "url": "https://www.tiktok.com/music/son-original-7327325418330442529"
+  },
+  "images": {
+    "images/source/7560793699752348950/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/couverture-psych.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/livres.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 2
+    },
+    "images/source/7556716656752397590/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 2
+    },
+    "images/source/7556716656752397590/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 3
+    },
+    "images/source/7556716656752397590/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 4
+    },
+    "images/source/7556716656752397590/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 5
+    },
+    "images/source/7556716656752397590/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7556716656752397590",
+      "slide": 6
+    }
+  },
+  "notes": "Remake de son post du 14/10/2025 (470,3 k vues, « psychology books to read when you're bored », 4 livres), de la liste des posts prouvés de npm run boite (palier 10 k), sans type_bleo, son lien en source. Ses couvertures (des titres et des visages lisibles) ne sont pas reprises : chaque livre est cité en texte seulement, son titre original et son auteur, avec une phrase vraie à sa façon. Les titres restent en anglais dans toutes les langues (pas de titre d'édition traduit inventé). Ses livres remplacés par des classiques de la psychologie (Kahneman, Sacks, Frankl, Cialdini) : les siens touchent au suicide, à la pseudo-science et au diagnostic. SANS IA : sa couverture du 13/10 (même collage que les siennes ; fond propre couverture-psych, l'enseigne floutée), ses slides de vieux livres du 2/10 sur son fond propre `livres`. Slide Sophia en 4e sur 6 (cta A, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7560793699752348950/1.jpg",
+      "fond": "images/fond/couverture-psych.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            860,
+            790,
+            190
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            1012,
+            118,
+            68,
+            92
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychology books to read\nwhen you’re bored"
+      },
+      "hu": {
+        "c": "pszichológiai könyvek, amiket\nolvashatsz, ha unatkozol"
+      },
+      "sr": {
+        "c": "knjige o psihologiji koje vredi\npročitati kad ti je dosadno"
+      },
+      "it": {
+        "c": "libri di psicologia da leggere\nquando ti annoi"
+      },
+      "ro": {
+        "c": "cărți de psihologie de citit\ncând te plictisești"
+      },
+      "pt-BR": {
+        "c": "livros de psicologia para ler\nquando bater o tédio"
+      },
+      "tr": {
+        "c": "canın sıkıldığında okuyabileceğin\npsikoloji kitapları"
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/2.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman explains our two ways of thinking, one fast and intuitive, one slow and careful, and the mistakes the fast one makes."
+      },
+      "hu": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman a gondolkodás két módját magyarázza el: a gyors, ösztönöset és a lassú, megfontoltat, és azt, milyen hibákat követ el a gyors."
+      },
+      "sr": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Danijel Kaneman objašnjava dva načina na koja razmišljamo, jedan brz i intuitivan, drugi spor i pažljiv, i greške koje pravi onaj brzi."
+      },
+      "it": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman spiega i nostri due modi di pensare, uno veloce e intuitivo, uno lento e attento, e gli errori che fa quello veloce."
+      },
+      "ro": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman explică cele două moduri în care gândim, unul rapid și intuitiv, altul lent și atent, și greșelile pe care le face cel rapid."
+      },
+      "pt-BR": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman explica nossas duas formas de pensar, uma rápida e intuitiva, outra lenta e cuidadosa, e os erros que a rápida comete."
+      },
+      "tr": {
+        "t": "Thinking, Fast and Slow:",
+        "d": "Daniel Kahneman iki düşünme biçimimizi anlatıyor: biri hızlı ve sezgisel, diğeri yavaş ve dikkatli; ve hızlı olanın yaptığı hataları."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/3.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks tells the true stories of his patients with unusual brain conditions, with real curiosity and warmth."
+      },
+      "hu": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks szokatlan agyi állapotokkal élő betegeinek igaz történeteit meséli el, valódi kíváncsisággal és melegséggel."
+      },
+      "sr": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Saks priča istinite priče svojih pacijenata sa neobičnim stanjima mozga, sa pravom radoznalošću i toplinom."
+      },
+      "it": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks racconta le storie vere di suoi pazienti con disturbi cerebrali insoliti, con vera curiosità e calore."
+      },
+      "ro": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks spune poveștile adevărate ale unor pacienți ai săi cu afecțiuni neobișnuite ale creierului, cu multă curiozitate și căldură."
+      },
+      "pt-BR": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks conta as histórias reais de pacientes seus com condições cerebrais incomuns, com muita curiosidade e carinho."
+      },
+      "tr": {
+        "t": "The Man Who Mistook\nHis Wife for a Hat:",
+        "d": "Oliver Sacks, alışılmadık beyin rahatsızlıkları olan hastalarının gerçek hikâyelerini merak ve sıcaklıkla anlatıyor."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/4.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            530,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Where I find more topics:",
+        "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, geopolitics, literature, economics), with a quiz after each one. Ten minutes a day."
+      },
+      "hu": {
+        "t": "Ahol még több témát találok:",
+        "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, geopolitika, irodalom, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc."
+      },
+      "sr": {
+        "t": "Gde nalazim još tema:",
+        "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, geopolitika, književnost, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno."
+      },
+      "it": {
+        "t": "Dove trovo altri argomenti:",
+        "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, geopolitica, letteratura, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+      },
+      "ro": {
+        "t": "Unde găsesc mai multe subiecte:",
+        "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, geopolitică, literatură, economie), cu un test scurt după fiecare lecție. Zece minute pe zi."
+      },
+      "pt-BR": {
+        "t": "Onde eu encontro mais temas:",
+        "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, geopolítica, literatura, economia), com um quiz depois de cada aula. Dez minutos por dia."
+      },
+      "tr": {
+        "t": "Daha fazla konu bulduğum yer:",
+        "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/5.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl, a psychiatrist who survived the Nazi camps, writes about how finding meaning helps people endure suffering."
+      },
+      "hu": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl pszichiáter, aki túlélte a náci táborokat, arról ír, hogyan segít az értelem megtalálása elviselni a szenvedést."
+      },
+      "sr": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl, psihijatar koji je preživeo nacističke logore, piše o tome kako pronalaženje smisla pomaže ljudima da izdrže patnju."
+      },
+      "it": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl, psichiatra sopravvissuto ai campi nazisti, scrive di come trovare un senso aiuti le persone a sopportare la sofferenza."
+      },
+      "ro": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl, psihiatru care a supraviețuit lagărelor naziste, scrie despre cum găsirea unui sens îi ajută pe oameni să îndure suferința."
+      },
+      "pt-BR": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Viktor Frankl, psiquiatra que sobreviveu aos campos nazistas, escreve sobre como encontrar um sentido ajuda as pessoas a suportar o sofrimento."
+      },
+      "tr": {
+        "t": "Man’s Search for Meaning:",
+        "d": "Nazi kamplarından sağ çıkan psikiyatr Viktor Frankl, bir anlam bulmanın insanların acıya dayanmasına nasıl yardım ettiğini yazıyor."
+      }
+    },
+    {
+      "image": "images/source/7556716656752397590/6.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            640
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            905,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Influence:",
+        "d": "Robert Cialdini describes the principles of persuasion, like reciprocity and social proof, and how they are used to make us say yes."
+      },
+      "hu": {
+        "t": "Influence:",
+        "d": "Robert Cialdini a meggyőzés elveit írja le, például a kölcsönösséget és a társas bizonyítékot, és azt, hogyan veszik rá velük az embert az igenre."
+      },
+      "sr": {
+        "t": "Influence:",
+        "d": "Robert Čaldini opisuje principe ubeđivanja, poput uzajamnosti i društvenog dokaza, i kako se koriste da bismo rekli da."
+      },
+      "it": {
+        "t": "Influence:",
+        "d": "Robert Cialdini descrive i principi della persuasione, come la reciprocità e la riprova sociale, e come vengono usati per farci dire di sì."
+      },
+      "ro": {
+        "t": "Influence:",
+        "d": "Robert Cialdini descrie principiile persuasiunii, ca reciprocitatea și dovada socială, și cum sunt folosite ca să ne facă să spunem da."
+      },
+      "pt-BR": {
+        "t": "Influence:",
+        "d": "Robert Cialdini descreve os princípios da persuasão, como a reciprocidade e a prova social, e como são usados para nos fazer dizer sim."
+      },
+      "tr": {
+        "t": "Influence:",
+        "d": "Robert Cialdini, karşılıklılık ve sosyal kanıt gibi ikna ilkelerini ve bunların bize nasıl “evet” dedirtmek için kullanıldığını anlatıyor."
+      }
+    }
+  ]
+}

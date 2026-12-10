@@ -1,0 +1,409 @@
+{
+  "id": "ps-022",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7557369907629853974",
+    "vues": 74700,
+    "publie_le": "2025-10-04",
+    "accroche": "psychology books to read when you're bored"
+  },
+  "titre": {
+    "en": "psychology books to read when you're bored",
+    "hu": "pszichológiai könyvek, amiket olvashatsz, ha unatkozol",
+    "sr": "knjige o psihologiji koje vredi pročitati kad ti je dosadno",
+    "it": "libri di psicologia da leggere quando ti annoi",
+    "ro": "cărți de psihologie de citit când te plictisești",
+    "pt-BR": "livros de psicologia para ler quando bater o tédio",
+    "tr": "canın sıkıldığında okuyabileceğin psikoloji kitapları"
+  },
+  "legendes": {
+    "en": "which one are you reading first?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "melyiket olvasnád el először?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "koju bi prvu pročitao?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "quale leggeresti per primo?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "pe care ai citi-o prima?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "qual você leria primeiro?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "ilk hangisini okurdun?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "son original (sa musique du 14/10/2025 et du 4/10)",
+    "url": "https://www.tiktok.com/music/son-original-7327325418330442529"
+  },
+  "images": {
+    "images/source/7570296051882593558/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/couverture-oct8.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/baroque.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 2
+    },
+    "images/source/7558113111946038551/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 2
+    },
+    "images/source/7558113111946038551/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 3
+    },
+    "images/source/7558113111946038551/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 4
+    },
+    "images/source/7558113111946038551/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7558113111946038551",
+      "slide": 5
+    }
+  },
+  "notes": "Remake de son post du 4/10/2025 (74,7 k vues, « psychology books to read when you're bored », 4 livres), de la liste des posts prouvés de npm run boite, sans type_bleo, son lien en source. Ses couvertures (des titres et des visages lisibles) ne sont pas reprises : chaque livre est cité en texte seulement, son titre original et son auteur, avec une phrase vraie à sa façon. Les titres restent en anglais dans toutes les langues (pas de titre d'édition traduit inventé). Trois livres (son fond baroque n'a que quatre slides) : Dweck, Cain, Csikszentmihalyi (le sien, Stephanie Foo, parle de trauma ; Sacks est déjà dans ps-021). SANS IA : sa couverture du 8/11 (fond propre couverture-oct8, l'enseigne de soda et les élèves floutés), ses slides baroques du 6/10 sur son fond propre `baroque`. Slide Sophia en 4e sur 5 (cta C, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7570296051882593558/1.jpg",
+      "fond": "images/fond/couverture-oct8.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            925,
+            790,
+            180
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            995,
+            95,
+            85,
+            115
+          ]
+        },
+        {
+          "id": "enseigne",
+          "type": "flou",
+          "box": [
+            855,
+            115,
+            70,
+            60
+          ]
+        },
+        {
+          "id": "eleves",
+          "type": "flou",
+          "box": [
+            120,
+            1810,
+            200,
+            110
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychology books to read\nwhen you’re bored"
+      },
+      "hu": {
+        "c": "pszichológiai könyvek, amiket\nolvashatsz, ha unatkozol"
+      },
+      "sr": {
+        "c": "knjige o psihologiji koje vredi\npročitati kad ti je dosadno"
+      },
+      "it": {
+        "c": "libri di psicologia da leggere\nquando ti annoi"
+      },
+      "ro": {
+        "c": "cărți de psihologie de citit\ncând te plictisești"
+      },
+      "pt-BR": {
+        "c": "livros de psicologia para ler\nquando bater o tédio"
+      },
+      "tr": {
+        "c": "canın sıkıldığında okuyabileceğin\npsikoloji kitapları"
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/2.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Mindset:",
+        "d": "Carol Dweck shows how believing your abilities can grow, rather than being fixed, changes the way you learn and deal with failure."
+      },
+      "hu": {
+        "t": "Mindset:",
+        "d": "Carol Dweck megmutatja, hogyan változtatja meg a tanulást és a kudarcok kezelését, ha azt hiszed, a képességeid fejleszthetők, nem pedig adottak."
+      },
+      "sr": {
+        "t": "Mindset:",
+        "d": "Kerol Dvek pokazuje kako uverenje da tvoje sposobnosti mogu da rastu, a nisu nepromenljive, menja način na koji učiš i nosiš se s neuspehom."
+      },
+      "it": {
+        "t": "Mindset:",
+        "d": "Carol Dweck mostra come credere che le proprie capacità possano crescere, invece di essere fisse, cambi il modo di imparare e di affrontare i fallimenti."
+      },
+      "ro": {
+        "t": "Mindset:",
+        "d": "Carol Dweck arată cum convingerea că abilitățile tale pot crește, în loc să fie fixe, schimbă felul în care înveți și treci peste eșecuri."
+      },
+      "pt-BR": {
+        "t": "Mindset:",
+        "d": "Carol Dweck mostra como acreditar que suas habilidades podem crescer, em vez de serem fixas, muda o jeito de aprender e de lidar com o fracasso."
+      },
+      "tr": {
+        "t": "Mindset:",
+        "d": "Carol Dweck, yeteneklerinin sabit değil gelişebilir olduğuna inanmanın öğrenme biçimini ve başarısızlıkla baş etmeni nasıl değiştirdiğini gösteriyor."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/3.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Quiet:",
+        "d": "Susan Cain looks at introverts, and at why a world built for talkers often overlooks the people who think before they speak."
+      },
+      "hu": {
+        "t": "Quiet:",
+        "d": "Susan Cain az introvertáltakról ír, és arról, miért nem veszi észre a beszédeseknek épült világ azokat, akik előbb gondolkodnak, aztán beszélnek."
+      },
+      "sr": {
+        "t": "Quiet:",
+        "d": "Suzan Kejn piše o introvertima i o tome zašto svet napravljen za pričljive često previđa ljude koji prvo razmisle pa onda govore."
+      },
+      "it": {
+        "t": "Quiet:",
+        "d": "Susan Cain parla degli introversi e del perché un mondo fatto per chi parla tanto trascuri spesso chi pensa prima di parlare."
+      },
+      "ro": {
+        "t": "Quiet:",
+        "d": "Susan Cain scrie despre introvertiți și despre de ce o lume făcută pentru cei vorbăreți îi trece adesea cu vederea pe cei care gândesc înainte să vorbească."
+      },
+      "pt-BR": {
+        "t": "Quiet:",
+        "d": "Susan Cain fala dos introvertidos e de por que um mundo feito para quem fala muito costuma ignorar quem pensa antes de falar."
+      },
+      "tr": {
+        "t": "Quiet:",
+        "d": "Susan Cain içedönükleri ve konuşkanlar için kurulmuş bir dünyanın konuşmadan önce düşünenleri neden sık sık gözden kaçırdığını anlatıyor."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/4.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            530,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "My ten-minute habit:",
+        "d": "Short lessons in the Sophia app, written by teachers (history, philosophy, science), with a quiz after each one."
+      },
+      "hu": {
+        "t": "A napi tízperces szokásom:",
+        "d": "Rövid leckék a Sophia alkalmazásban, amelyeket tanárok írtak (történelem, filozófia, tudomány), minden lecke után egy kvízzel."
+      },
+      "sr": {
+        "t": "Moja navika od deset minuta:",
+        "d": "Kratke lekcije u aplikaciji Sophia koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake."
+      },
+      "it": {
+        "t": "La mia abitudine da dieci minuti:",
+        "d": "Brevi lezioni nell'app Sophia, scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ognuna."
+      },
+      "ro": {
+        "t": "Obiceiul meu de zece minute:",
+        "d": "Lecții scurte în aplicația Sophia, scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare."
+      },
+      "pt-BR": {
+        "t": "Meu hábito de dez minutos:",
+        "d": "Aulas curtas no app Sophia, escritas por professores (história, filosofia, ciências), com um quiz depois de cada uma."
+      },
+      "tr": {
+        "t": "On dakikalık alışkanlığım:",
+        "d": "Sophia uygulamasında öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her birinin ardından kısa bir test."
+      }
+    },
+    {
+      "image": "images/source/7558113111946038551/5.jpg",
+      "fond": "images/fond/baroque.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            700,
+            880,
+            600
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            725,
+            840,
+            162
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            890,
+            840,
+            560
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Flow:",
+        "d": "Mihaly Csikszentmihalyi studies those moments when we are so absorbed in what we do that we lose track of time."
+      },
+      "hu": {
+        "t": "Flow:",
+        "d": "Csíkszentmihályi Mihály azokat a pillanatokat kutatja, amikor annyira elmerülünk abban, amit csinálunk, hogy megfeledkezünk az időről."
+      },
+      "sr": {
+        "t": "Flow:",
+        "d": "Mihalj Čiksentmihalji proučava trenutke kada smo toliko zaneti onim što radimo da zaboravimo na vreme."
+      },
+      "it": {
+        "t": "Flow:",
+        "d": "Mihaly Csikszentmihalyi studia quei momenti in cui siamo così assorti in ciò che facciamo da perdere la cognizione del tempo."
+      },
+      "ro": {
+        "t": "Flow:",
+        "d": "Mihaly Csikszentmihalyi studiază acele momente în care suntem atât de absorbiți de ce facem încât uităm de timp."
+      },
+      "pt-BR": {
+        "t": "Flow:",
+        "d": "Mihaly Csikszentmihalyi estuda os momentos em que ficamos tão absorvidos no que fazemos que perdemos a noção do tempo."
+      },
+      "tr": {
+        "t": "Flow:",
+        "d": "Mihaly Csikszentmihalyi, yaptığımız işe öyle dalarız ki zamanı unuttuğumuz anları inceliyor."
+      }
+    }
+  ]
+}

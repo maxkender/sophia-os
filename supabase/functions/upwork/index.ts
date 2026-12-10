@@ -8,6 +8,7 @@ import {
   corpsJeton,
   erreurGraphql,
   ESPACEMENT_MESSAGES_MS,
+  statutEffectif,
   INTROSPECTION,
   lireContrat,
   lireJetons,
@@ -254,6 +255,7 @@ const COMPTE = "principal";
  *       0470 : carte « Contract to link » : posteur créé, relié, bienvenue envoyée.
  *       Profil déjà créé par la HM (même contrat) : HM et tarif posés, bienvenue envoyée.
  *   { action: "paie_mk_preparer", semaine, confirmer? }  admin (09/12 : 1re semaine et jours Calyra sur MK, non financés)
+ *   { action: "calyra_fermer", contrats, executer? }  admin (10/12 : fermetures Calyra, plan de calyra_mig_fermeture_plan)
  *   { action: "jalon_creer", contrat_id, nom, montant, confirmer }  admin
  *       31/10 : une milestone créée sans être financée, notée dans « To fund by hand ».
  *   { action: "welcomes_envoyer", poster_ids, confirmer }  admin
@@ -401,6 +403,16 @@ Deno.serve(async (request) => {
         if (body.confirmer !== true) return json({ ok: false, error: "confirmer: true requis" }, 400);
         return json(await jalonLiberer(supabase, par, String(body.contrat_id ?? ""), String(body.jalon_id ?? "")));
       }
+      case "calyra_fermer": {
+        // 10/12 (Max) : fermetures Calyra (plan validé, migration 1069) ; simulation sans `executer: true`.
+        const contrats: string[] = Array.isArray(body.contrats) ? body.contrats.map(String).slice(0, 10) : [];
+        const resultats = [];
+        for (const c of contrats) resultats.push(await calyraFermer(supabase, par, c, body.executer === true));
+        return json({ ok: resultats.every((r) => r.ok), resultats });
+      }
+      case "bonus_ponctuel":
+        // 10/12 (Max) : un bonus ponctuel validé (migration 1070) ; simulation sans `executer: true`.
+        return json(await bonusPonctuel(supabase, par, String(body.cle ?? ""), body.executer === true));
       case "message_posteur":
         return json(await messagePosteur(supabase, par, String(body.poster_id ?? ""), String(body.texte ?? ""), body.type));
       case "bonus_test":
@@ -812,6 +824,9 @@ async function lire(
   return await lireAvec(supabase, o);
 }
 
+/** 10/12 : lectures de jalons en parallèle par lots de 3 (à 5, Upwork répondait 429 tous les jours). */
+const LOT_LECTURES = 3;
+
 /**
  * Une LECTURE GraphQL (retry 1 s, 2 s, 4 s sur réseau, 429 et 5xx). Les
  * écritures (points 3 à 5) auront leur propre fonction, sans aucun retry.
@@ -823,7 +838,6 @@ async function lireAvec(
 ): Promise<{ data: any; erreur: string | null; statut: number | null }> {
   const jeton = await jetonValide(supabase, o.par, o.compte);
   const debut = Date.now();
-  let vu429 = false;
   // deno-lint-ignore no-explicit-any
   const r = await avecRetry<any>(async () => {
     try {
@@ -836,14 +850,16 @@ async function lireAvec(
         },
         body: JSON.stringify({ query: o.query, variables: o.variables ?? {} }),
       });
-      if (reponse.status === 429) vu429 = true;
-      return { statut: reponse.status, valeur: await reponse.json().catch(() => null), retryAfter: reponse.headers.get("retry-after") };
+      const valeur = await reponse.json().catch(() => null);
+      return { statut: statutEffectif(reponse.status, valeur), valeur, retryAfter: reponse.headers.get("retry-after") };
     } catch (e) {
       return { statut: null, valeur: { errors: [{ message: messageErreur(e) }] } };
     }
   });
   // Prompt 21 : un 429 double l'intervalle des passages pour la journée (Needs you le signale).
-  if (vu429) await noter429(supabase, null);
+  // 10/12 : seulement si Upwork refuse ENCORE après les nouveaux essais. Un 429 rattrapé par
+  // l'attente n'a rien empêché : il ne crée plus de carte ni ne ralentit les passages.
+  if (r.statut === 429) await noter429(supabase, null);
   const erreur = r.statut !== null && r.statut >= 400
     ? `HTTP ${r.statut}${erreurGraphql(r.valeur) ? ` : ${erreurGraphql(r.valeur)}` : ""}`
     : erreurGraphql(r.valeur);
@@ -1156,9 +1172,9 @@ async function lireJalons(supabase: Supabase, par: string | null, seulement: str
   let lus = 0;
   let erreurs = 0;
   const bilanTarifs = { hebdo: 0, legacy: 0, a_verifier: 0 };
-  // 5 à la fois : ~270 contrats en moins d'une minute.
-  for (let i = 0; i < aLire.length; i += 5) {
-    const lot = aLire.slice(i, i + 5);
+  // 10/12 : 3 à la fois (5 déclenchaient des 429 chaque jour) : ~270 contrats en environ une minute et demie.
+  for (let i = 0; i < aLire.length; i += LOT_LECTURES) {
+    const lot = aLire.slice(i, i + LOT_LECTURES);
     const lignes = await Promise.all(lot.map(async (c) => {
       const r = await lire(supabase, {
         par, action: "jalons", query: REQUETE_JALONS, variables: { id: c.contrat_id }, tenant: c.organisation_id,
@@ -3302,17 +3318,19 @@ async function ecrire(
         },
         body: JSON.stringify({ query: o.query, variables: o.variables }),
       });
-      statut = reponse.status;
       retryAfter = reponse.headers.get("retry-after");
       valeur = await reponse.json().catch(() => null);
+      // 10/12 : « Rate limit was exceeded » sous un HTTP 200 = un 429 (rien n'a été fait chez Upwork).
+      statut = statutEffectif(reponse.status, valeur);
     } catch (e) {
       statut = null;
       valeur = { errors: [{ message: messageErreur(e) }] };
     }
-    if (statut === 429) await noter429(supabase, null);
     if (statut !== 429 || essai > ATTENTES_429_MS.length) break;
     await new Promise((r) => setTimeout(r, attente429(essai - 1, retryAfter)));
   }
+  // 10/12 : la carte « trop de requêtes » seulement si le refus tient après les nouveaux essais.
+  if (statut === 429) await noter429(supabase, null);
   const erreur = statut !== null && statut >= 400
     ? `HTTP ${statut}${erreurGraphql(valeur) ? ` : ${erreurGraphql(valeur)}` : ""}`
     : erreurGraphql(valeur) ?? (statut === null ? "réseau" : null);
@@ -5773,9 +5791,9 @@ async function lireOrgMk(supabase: Supabase, par: string | null, seulement: stri
   const liste = ids.sort((a, b) => (luAt.get(a) ?? 0) - (luAt.get(b) ?? 0));
   if (liste.length) await jetonValide(supabase, par);
   const bilan = { contrats: liste.length, jalons: 0, salons: 0, restants: 0, erreurs: [] as string[] };
-  for (let i = 0; i < liste.length; i += 5) {
+  for (let i = 0; i < liste.length; i += LOT_LECTURES) {
     if (Date.now() - debut > 180_000) { bilan.restants = liste.length - i; break; }
-    await Promise.all(liste.slice(i, i + 5).map(async (contrat) => {
+    await Promise.all(liste.slice(i, i + LOT_LECTURES).map(async (contrat) => {
       const r = await lire(supabase, { par, action: "mk_jalons", query: REQUETE_JALONS, variables: { id: contrat }, tenant: ORG_MK });
       const cd = r.data?.contractDetails;
       await supabase.from("upwork_jalons").upsert({
@@ -6961,4 +6979,143 @@ async function jalonLiberer(supabase: Supabase, par: string | null, contrat: str
   const apres = await relireJalons(supabase, par, contrat, tenant, "jalon_liberer_confirmer");
   const paye = jalonPaye(apres.jalons, c.jalon.id);
   return { ok: paye, contrat, jalon: c.jalon.id, nom: c.jalon.nom, montant, ...(paye ? {} : { error: "approuvé, mais pas encore lu « payé » chez Upwork : à vérifier" }) };
+}
+
+/**
+ * 10/12 (Max, rapport du 10/12) : un bonus ponctuel validé par Max (table bonus_ponctuels, migration 1070), par bonus
+ * Upwork sur le contrat du posteur. Jamais deux fois : la ligne passe de « valide » à « envoi » avant l'appel (une
+ * seule requête l'obtient). Jamais plus de 20 $, jamais hors VIk Studios et Maximilien Kender, jamais un contrat qui
+ * n'est plus celui du posteur. Aucun message.
+ */
+async function bonusPonctuel(supabase: Supabase, par: string | null, cle: string, executer: boolean) {
+  if (!cle) return { ok: false, error: "cle requise" };
+  const { data: b } = await supabase.from("bonus_ponctuels").select("*").eq("cle", cle).maybeSingle();
+  if (!b) return { ok: false, error: "bonus absent du plan validé" };
+  if (b.statut !== "valide") return { ok: b.statut === "fait", deja: true, statut: b.statut, facture: b.facture };
+  const montant = Math.round(Number(b.montant) * 100) / 100;
+  if (!(montant > 0 && montant <= 20)) return { ok: false, error: `montant ${montant} $ hors limites` };
+  const contrat = String(b.contrat_id);
+  const tenant = await tenantDe(supabase, contrat);
+  if (tenant !== b.organisation_id || (tenant !== ORG_VIK && tenant !== ORG_MK)) return { ok: false, error: `contrat ${contrat} : organisation ${tenant ?? "inconnue"}` };
+  const { data: pr } = await supabase.from("profiles").select("upwork_contract_id").eq("id", b.poster_id).maybeSingle();
+  if (String(pr?.upwork_contract_id ?? "") !== contrat) return { ok: false, error: "le contrat n'est plus celui du posteur" };
+  const expediteur = await verifierExpediteur(supabase);
+  if (expediteur) return { ok: false, error: expediteur };
+  const apercu = { cle, contrat, montant, motif: b.motif };
+  if (!executer) return { ok: true, simulation: true, ...apercu };
+  const { data: pris } = await supabase.from("bonus_ponctuels").update({ statut: "envoi" }).eq("cle", cle).eq("statut", "valide").select("cle");
+  if (!pris?.length) return { ok: false, error: "déjà pris par un autre envoi" };
+  const envoi = await ecrire(supabase, {
+    par, action: "bonus_ponctuel", query: MUTATION_BONUS, tenant, contrat, montant, compte: COMPTE,
+    variables: { input: { contractId: contrat, amount: montant, comment: String(b.motif), notes: `bonus ${cle}`, type: "BONUS" } },
+  });
+  if (envoi.erreur) {
+    await supabase.from("bonus_ponctuels").update({ statut: "erreur", reponse: { erreur: envoi.erreur } }).eq("cle", cle);
+    return { ok: false, ...apercu, error: `Upwork : ${envoi.erreur} (à vérifier avant tout nouvel essai)` };
+  }
+  const facture = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+  await supabase.from("bonus_ponctuels").update({ statut: "fait", facture, reponse: envoi.data, fait_at: new Date().toISOString() }).eq("cle", cle);
+  return { ok: true, ...apercu, facture };
+}
+
+/**
+ * 10/12 (Max) : fermetures Calyra (contrats MK des créateurs non gardés). Le plan validé est dans
+ * calyra_mig_fermeture_plan (migration 1069) : payer la part due des milestones financées (le reste revient à la
+ * fermeture), payer les jours dus hors escrow en bonus du montant exact (l'API ne finance plus), puis fermer sans
+ * avis public. Chaque paiement est noté AVANT l'appel dans calyra_mig_fermeture_etapes : jamais deux fois. Jamais un
+ * contrat gardé (calyra_mig_fiches), jamais hors MK. `execute` n'est mis sur la ligne que si tout a réussi. Aucun message.
+ */
+async function calyraFermer(supabase: Supabase, par: string | null, contrat: string, executer: boolean) {
+  if (!/^\d+$/.test(contrat)) return { ok: false, contrat, error: "contrat_id requis" };
+  const { data: plan } = await supabase.from("calyra_mig_fermeture_plan").select("*").eq("contrat_id", contrat).maybeSingle();
+  if (!plan) return { ok: false, contrat, error: "pas dans le plan validé" };
+  const { data: ligne } = await supabase.from("calyra_mig_fermeture").select("execute, a_part").eq("contrat_id", contrat).maybeSingle();
+  if (!ligne || ligne.a_part) return { ok: false, contrat, error: "ligne absente ou à part" };
+  if (ligne.execute) return { ok: true, contrat, deja: true };
+  const { data: garde } = await supabase.from("calyra_mig_fiches").select("profile_id").eq("upwork_contract_id", contrat).limit(1);
+  if ((garde ?? []).length) return { ok: false, contrat, error: "contrat gardé : jamais fermé" };
+  if ((await tenantDe(supabase, contrat)) !== ORG_MK) return { ok: false, contrat, error: "contrat hors MK" };
+
+  const { data: deja } = await supabase.from("calyra_mig_fermeture_etapes").select("etape, statut").eq("contrat_id", contrat);
+  const etat = new Map((deja ?? []).map((e) => [String(e.etape), String(e.statut)]));
+  if ([...etat.values()].some((s) => s !== "fait")) return { ok: false, contrat, error: `étape en suspens : ${JSON.stringify(Object.fromEntries(etat))} (à vérifier à la main)` };
+  const noter = async (etape: string, montant: number | null, statut: "envoi" | "fait" | "erreur", reponse: unknown = null) => {
+    const { error } = await supabase.from("calyra_mig_fermeture_etapes").upsert({ contrat_id: contrat, etape, montant, statut, reponse, at: new Date().toISOString() });
+    return error?.message ?? null;
+  };
+
+  const lu = await relireJalons(supabase, par, contrat, ORG_MK, "calyra_fermer_lire");
+  if (!lu.jalons) return { ok: false, contrat, error: `milestones illisibles : ${lu.erreur}` };
+  const approuver = (Array.isArray(plan.approuver) ? plan.approuver : []) as { depot: number; montant: number; nom?: string }[];
+  const pris = new Set<string>();
+  const cibles: { etape: string; jalon: JalonUpwork; montant: number }[] = [];
+  for (const [i, a] of approuver.entries()) {
+    const etape = `approuver_${i}`;
+    if (etat.get(etape) === "fait") continue;
+    const j = lu.jalons.find((x) => !pris.has(x.id) && ETATS_FINANCES.includes(x.etat) && Math.abs((x.depot ?? 0) - Number(a.depot)) < 0.01 && !((x.paye ?? 0) > 0));
+    if (!j) return { ok: false, contrat, error: `milestone financée de ${a.depot} $ introuvable (déjà payée ou rendue ?)`, jalons: lu.jalons };
+    if (!(Number(a.montant) > 0) || Number(a.montant) > (j.depot ?? 0) + 0.001) return { ok: false, contrat, error: `montant ${a.montant} $ hors du financé (${j.depot} $)` };
+    pris.add(j.id);
+    cibles.push({ etape, jalon: j, montant: Math.round(Number(a.montant) * 100) / 100 });
+  }
+  const bonus = Math.round(Number(plan.bonus ?? 0) * 100) / 100;
+  const faireBonus = bonus > 0 && etat.get("bonus") !== "fait";
+  const financeAvant = lu.jalons.filter((x) => ETATS_FINANCES.includes(x.etat)).reduce((n, x) => n + Math.max(0, (x.depot ?? 0) - (x.paye ?? 0)), 0);
+  const aRendre = Math.round((financeAvant - cibles.reduce((n, c) => n + c.montant, 0)) * 100) / 100;
+  const apercu = {
+    contrat, createur: plan.createur,
+    approuver: cibles.map((c) => ({ jalon: c.jalon.id, nom: c.jalon.nom, depot: c.jalon.depot, montant: c.montant })),
+    bonus: faireBonus ? bonus : 0, rendu_attendu: aRendre, fermer: plan.fermer === true,
+  };
+  if (!executer) return { ok: true, simulation: true, ...apercu };
+
+  const resultat: Record<string, unknown> = { ...apercu, payes: [] as unknown[] };
+  for (const c of cibles) {
+    const e0 = await noter(c.etape, c.montant, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const partiel = c.montant < (c.jalon.depot ?? 0) - 0.001;
+    const ap = await ecrire(supabase, {
+      par, action: "paie_calyra_fermer_approuver", query: MUTATION_APPROUVER, tenant: ORG_MK, contrat, montant: c.montant,
+      variables: { input: { id: c.jalon.id, paidAmount: centimes(c.montant), paymentComment: c.jalon.nom || "Content posting",
+        ...(partiel ? { underpaymentReason: "Paid for the days posted until the end of the contract" } : {}) } },
+    });
+    if (ap.erreur || !ap.data?.approveMilestone) {
+      await noter(c.etape, c.montant, "erreur", { erreur: ap.erreur });
+      return { ok: false, contrat, error: `approbation ${c.jalon.id} : ${ap.erreur ?? "réponse vide"}`, ...resultat };
+    }
+    await noter(c.etape, c.montant, "fait", ap.data);
+    (resultat.payes as unknown[]).push({ jalon: c.jalon.id, montant: c.montant, partiel });
+  }
+  if (faireBonus) {
+    const e0 = await noter("bonus", bonus, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const envoi = await ecrire(supabase, {
+      par, action: "bonus_calyra_fermer", query: MUTATION_BONUS, tenant: ORG_MK, contrat, montant: bonus, compte: COMPTE,
+      variables: { input: { contractId: contrat, amount: bonus, comment: String(plan.bonus_motif ?? "Days posted"), notes: "calyra fermeture", type: "BONUS" } },
+    });
+    if (envoi.erreur) {
+      await noter("bonus", bonus, "erreur", { erreur: envoi.erreur });
+      return { ok: false, contrat, error: `bonus : ${envoi.erreur} (à vérifier avant tout nouvel essai)`, ...resultat };
+    }
+    await noter("bonus", bonus, "fait", envoi.data);
+    resultat.bonus_facture = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+  }
+  if (plan.fermer === true && etat.get("fermer") !== "fait") {
+    const e0 = await noter("fermer", aRendre, "envoi");
+    if (e0) return { ok: false, contrat, error: `journal : ${e0}` };
+    const fe = await ecrire(supabase, {
+      par, action: "fermer_calyra", query: MUTATION_FERMER_CONTRAT, tenant: ORG_MK, contrat, montant: aRendre,
+      variables: { contractId: contrat, input: { reasonRef: await raisonFin(supabase) } },
+    });
+    if (fe.erreur || fe.data?.endContractByClient?.success !== true) {
+      await noter("fermer", aRendre, "erreur", { erreur: fe.erreur });
+      return { ok: false, contrat, error: `fermeture : ${fe.erreur ?? "non confirmée par Upwork"}`, ...resultat };
+    }
+    await noter("fermer", aRendre, "fait", fe.data);
+    const apres = await relireJalons(supabase, par, contrat, ORG_MK, "calyra_fermer_relire");
+    resultat.jalons_apres = apres.jalons?.map((x) => ({ id: x.id, etat: x.etat, depot: x.depot, paye: x.paye })) ?? null;
+    resultat.encore_finance = apres.jalons ? apres.jalons.filter((x) => ETATS_FINANCES.includes(x.etat)).reduce((n, x) => n + Math.max(0, (x.depot ?? 0) - (x.paye ?? 0)), 0) : null;
+  }
+  await supabase.from("calyra_mig_fermeture").update({ execute: true, execute_at: new Date().toISOString(), resultat }).eq("contrat_id", contrat);
+  return { ok: true, ...resultat };
 }

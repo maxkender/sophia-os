@@ -51,7 +51,64 @@ export function lireDepotFinApp(body: Record<string, unknown>): DepotFinApp | { 
   }
   if (octets.length < 1000 || octets[0] !== 0xff || octets[1] !== 0xd8) return { erreur: "jpeg_base64 : un JPEG attendu" };
   if (octets.length > TAILLE_MAX) return { erreur: "image trop lourde (4 Mo au plus)" };
-  return { cle, photo, variante: variante as DepotFinApp["variante"], langue, octets };
+  const propre = epurerJpeg(octets);
+  if (!propre) return { erreur: "jpeg_base64 : JPEG illisible (en-têtes ou fin d'image introuvables)" };
+  return { cle, photo, variante: variante as DepotFinApp["variante"], langue, octets: propre };
+}
+
+/** Un APP0 JFIF (le seul APP0 gardé : un APP0 JFXX porte une vignette). */
+function estJfif(b: Uint8Array, i: number) {
+  return b[i + 4] === 0x4a && b[i + 5] === 0x46 && b[i + 6] === 0x49 && b[i + 7] === 0x46 && b[i + 8] === 0;
+}
+
+/**
+ * 10/12 (Max) : le JPEG sans rien d'autre que l'image. Retire les « Content Credentials » d'une photo d'IA (C2PA,
+ * APP11), l'EXIF et le XMP (APP1), le profil couleur et le MPF (APP2), les autres APPn hormis APP0 JFIF et APP14
+ * Adobe (qui dit comment décoder les couleurs), les commentaires, et tout ce qui suit la fin de l'image. Les pixels
+ * ne changent pas : aucun réencodage. `null` quand le fichier ne se lit pas jusqu'à sa fin d'image.
+ */
+export function epurerJpeg(b: Uint8Array): Uint8Array | null {
+  if (b.length < 4 || b[0] !== 0xff || b[1] !== 0xd8) return null;
+  const garde: Uint8Array[] = [b.subarray(0, 2)];
+  let i = 2;
+  while (i + 1 < b.length) {
+    if (b[i] !== 0xff) return null;
+    const m = b[i + 1];
+    if (m === 0xff) {
+      i += 1; // octet de remplissage
+      continue;
+    }
+    if (m === 0xd9) {
+      garde.push(b.subarray(i, i + 2));
+      const sortie = new Uint8Array(garde.reduce((n, g) => n + g.length, 0));
+      let k = 0;
+      for (const g of garde) {
+        sortie.set(g, k);
+        k += g.length;
+      }
+      return sortie;
+    }
+    if (m === 0x01 || (m >= 0xd0 && m <= 0xd7)) {
+      garde.push(b.subarray(i, i + 2));
+      i += 2;
+      continue;
+    }
+    if (i + 3 >= b.length) return null;
+    const fin = i + 2 + ((b[i + 2] << 8) | b[i + 3]);
+    if (fin > b.length) return null;
+    const jeter = (m >= 0xe1 && m <= 0xed) || m === 0xef || m === 0xfe || (m === 0xe0 && !estJfif(b, i));
+    if (!jeter) garde.push(b.subarray(i, fin));
+    i = fin;
+    if (m === 0xda) {
+      // Les données de l'image, jusqu'au prochain marqueur (0xFF suivi d'autre chose que 0x00 ou d'un RST).
+      let j = i;
+      while (j + 1 < b.length && !(b[j] === 0xff && b[j + 1] !== 0x00 && !(b[j + 1] >= 0xd0 && b[j + 1] <= 0xd7))) j++;
+      if (j + 1 >= b.length) return null;
+      garde.push(b.subarray(i, j));
+      i = j;
+    }
+  }
+  return null;
 }
 
 async function applicationDuPod(supabase: Supabase, labelId: string | null) {

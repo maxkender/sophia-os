@@ -54,6 +54,7 @@
  * (clé join_acces_lien:<candidature>), puis welcome_start (clé welcome:<posteur>) s'il y a un @ de l'OS.
  */
 import { SLACK_V2 } from "../_shared/whatsapp_modeles_v2.ts";
+import { langueEnvoiMellowNouveau, NOM_MODELE_MELLOW_NOUVEAU } from "../_shared/mellow_nouveaux.ts";
 import { corsHeaders, estSecretCron, json, serviceClient } from "../_shared/supabase.ts";
 import { LIEN_APERCU, lienMotDePasse } from "../_shared/lien_mot_de_passe.ts";
 import { envoyerWhatsApp, lireModeWhatsApp, modelesApprouves, numeroBloque } from "../_shared/whatsapp_envoi.ts";
@@ -600,7 +601,7 @@ async function messageAcces(db: Db, mode: ModeJoin, reel: JoinReel, c: Candidatu
   const { handle } = await profilOS(db, c.profile_id);
   const v = {
     compteCree: false, login: c.email_os ?? null, handle, ruulEmail: sig?.ruul_email ?? null,
-    lundi: lundiLisible(lundi), limite: limiteLisible(lundi), ruulParEmail, paie: canalPaieJoin(c.pays),
+    lundi: lundiLisible(lundi), limite: limiteLisible(lundi), ruulParEmail, paie: canalPaieJoin(c.pays), pays: c.pays ?? null,
   };
   if (raison) {
     await message(db, mode, c, "acces", v, await whatsappsBienvenueDe(db, c, lundi, { lien: JOIN_URL(), handle, lienPersonnel: false }), { simuler: raison });
@@ -877,6 +878,7 @@ async function rappelsCandidat(
       // 26/11 : l'identifiant de l'OS dans le rappel « se connecter au dashboard ».
       login: c.email_os ?? null,
       paie: canalPaieJoin(c.pays),
+      pays: c.pays ?? null,
     });
   const detail = {
     jour: auj, objet: m.objet, etapes: dus.map((d) => d.etape), ...(lienMdp ? { lien_mot_de_passe: "neuf" } : {}),
@@ -923,6 +925,13 @@ async function whatsappRappel(
 ) {
   const paie = canalPaieJoin(c.pays);
   const d = dus.find((x) => typeWhatsappRappel(x, paie));
+  // 10/12 (Max, cohorte du 14/12) : la paie Mellow d'un posteur de Join (un nouveau) a son propre modèle,
+  // mellow_setup_new_poster ; tant qu'il n'est pas APPROVED, le rappel de paie reste un email seul (comme avant).
+  if (!d && paie === "mellow" && c.whatsapp_optin_at) {
+    const dm = dus.find((x) => x.etape === "ruul");
+    if (dm) await whatsappMellowNouveau(db, reel, c, dm, ctx, o, raisonRappels);
+    return;
+  }
   if (!d || !c.whatsapp_optin_at) return;
   const type = typeWhatsappRappel(d, paie)!;
   const maintenant = o.maintenant ?? new Date();
@@ -1041,6 +1050,48 @@ async function warmupCohorte(db: Db, mode: ModeJoin, cohorte: string, quoi: "tex
     simules: compte("simule"), envoyes: compte("envoye") + compte("traite"), deja: compte("deja"), bloques: compte("bloque"),
     whatsapp: resultats.filter((r) => r.whatsapp === true).length, resultats,
   };
+}
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : le WhatsApp de la mise en place Mellow d'un nouveau posteur (modèle UTILITY
+ * mellow_setup_new_poster, sa langue si elle est APPROVED, sinon l'anglais ; Hongrie : le hongrois seulement). Mêmes
+ * garde-fous que les autres rappels ; une fois par jour (clé relance:mellow_setup_new:<posteur>:<jour>).
+ */
+async function whatsappMellowNouveau(
+  db: Db, reel: JoinReel, c: Candidature, d: RappelDu, ctx: { lundi: string; os: EtatOS | null }, o: Options, raisonRappels: string | null,
+) {
+  const maintenant = o.maintenant ?? new Date();
+  const pid = c.profile_id ?? null;
+  const jour = dateLocale(c.pays, maintenant);
+  const cle = `relance:mellow_setup_new:${pid ?? `join-${c.id}`}:${jour}`;
+  const { data: lignes } = await db.from("whatsapp_modeles").select("langue").eq("nom", NOM_MODELE_MELLOW_NOUVEAU).eq("statut", "APPROVED");
+  const approuvees = new Set(((lignes ?? []) as { langue: string }[]).map((l) => l.langue));
+  const langue = langueEnvoiMellowNouveau({ pays: c.pays, langue: c.langue, approuvees });
+  const prenom = (c.prenom ?? "").trim().split(/\s+/)[0] || "there";
+  const [bloque, envois, gardes, modeWa] = await Promise.all([
+    numeroBloque(db, c.whatsapp_e164, pid), envoisWhatsApp(db, c.whatsapp_e164, pid, maintenant), absentOuPanne(db, pid, maintenant),
+    lireModeWhatsApp(db),
+  ]);
+  const refus = refusRelance({
+    modeAutorise: numeroAutorise(modeWa, c.whatsapp_e164), optin: true, optout: bloque, arrete: bloque || !!ctx.os?.arrete,
+    absent: gardes.absent, panne: gardes.panne, envoisJour: envois.jour, envoisSemaine: envois.semaine, heureOk: heureOk(c.pays, maintenant),
+  }) ?? (langue ? null : "modèle mellow_setup_new_poster pas approuvé chez Meta (email seul)");
+  const detail = { jour, type: "mellow_setup_new", modele: langue ? NOM_MODELE_MELLOW_NOUVEAU : null, langue, cle, ...(o.maintenant ? { horloge: maintenant.toISOString() } : {}) };
+  const raison = raisonRappels ?? raisonSimulation("whatsapp", reel, { test: c.test, simuler: o.simuler });
+  if (raison) {
+    await journaliserRelance(db, c, d.cle, "whatsapp", "simule", { ...detail, raison, refus_si_reel: refus });
+    return;
+  }
+  if (refus || !langue) {
+    await journaliserRelance(db, c, d.cle, "whatsapp", "bloque", { ...detail, raison: refus });
+    return;
+  }
+  // La langue est déjà choisie (APPROVED) : pas de langueCible, et jamais de repli anglais (Hongrie).
+  const r = await envoyerWhatsApp(db, {
+    e164: c.whatsapp_e164, posterId: pid, motif: "relance:mellow_setup_new", cle,
+    modele: { nom: NOM_MODELE_MELLOW_NOUVEAU, langue, variables: [prenom] }, sauterSiInjoignable: true, sansRepliAnglais: true,
+  });
+  await journaliserRelance(db, c, d.cle, "whatsapp", r.ok ? "envoye" : "bloque", { ...detail, ...(r.ok ? {} : { raison: r.erreur ?? r.statut }) });
 }
 
 /**

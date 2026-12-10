@@ -34,6 +34,7 @@ GlobalFonts.registerFromPath(P("NotoSerifDisplay-ExtraBold.ttf"), "Titre");
 GlobalFonts.registerFromPath(P("NotoSerifDisplay-ExtraBoldItalic.ttf"), "TitreItalique");
 GlobalFonts.registerFromPath(P("Commissioner-Bold.ttf"), "Point");
 GlobalFonts.registerFromPath(P("Vollkorn-Regular.ttf"), "Phrase");
+GlobalFonts.registerFromPath(P("OpenSans-400.ttf"), "PhraseSans");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 
@@ -43,16 +44,34 @@ const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 const LOGO_CALYRA = "assets/calyra/logo.png";
 
 type ParLangue = Record<string, string>;
+/** Sa mise en page quand un post s'écarte de df-001 (tailles et écarts relevés sur SES slides, en px sur 1080 × 1440). */
+export type MiseCouverture = { taille?: number; largeur?: number; taille_sous?: number; largeur_sous?: number; /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 0.86). */ pas?: number; /** L'écart titre → sous-titre, en fraction de la taille du sous-titre (df-001 : 0.25). */ ecart_sous?: number };
+export type MisePoint = {
+  /** Du haut du numéro au haut du titre (df-001 : 138). */
+  titre_haut?: number;
+  taille_titre?: number;
+  /** Le pas des lignes du titre, en fraction de sa taille (df-001 : 1.05). */
+  pas_titre?: number;
+  /** « sans » : sa phrase en sans-serif (Open Sans), sans espacement. */
+  police?: "serif" | "sans";
+  taille_phrase?: number;
+  /** De la dernière ligne du titre à la première de la phrase (lignes de base). */
+  ecart_phrase?: number;
+  pas_phrase?: number;
+  largeur_phrase?: number;
+  /** La largeur où son titre passe à la ligne (df-001 : 820). */
+  largeur_titre?: number;
+};
 export type Texte =
-  | { style: "couverture"; haut?: number; bas?: number; titre: ParLangue; sous_titre?: ParLangue }
-  | { style: "point"; haut: number; bas: number; numero: string; titre: ParLangue; phrase: ParLangue };
+  | { style: "couverture"; haut?: number; bas?: number; titre: ParLangue; sous_titre?: ParLangue; mise?: MiseCouverture }
+  | { style: "point"; haut: number; bas: number; numero: string; titre: ParLangue; phrase: ParLangue; mise?: MisePoint };
 /** Les libellés de la carte Calyra, dans la langue du compte. */
 export type Carte = { calories: string; proteines: string; lipides: string; glucides: string };
 export type Slide = {
   image: string;
   fond?: string;
   /** Pour `npm run fond` : les rectangles où retirer son texte sombre ([x, y, l, h] sur 1080 × 1440), le seuil de clarté, et `tout` pour retirer TOUT le rectangle (une illustration). */
-  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][] };
+  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][]; vide?: boolean };
   texte?: Texte;
   /** La slide Calyra : la carte (x, y de son coin, largeur), ses libellés par langue. */
   calyra?: { x: number; y: number; largeur: number; carte: Record<string, Carte> };
@@ -143,24 +162,26 @@ function couverture(ctx: SKRSContext2D, t: Extract<Texte, { style: "couverture" 
   const bas = t.bas ?? 600;
   const titre = t.titre[langue];
   const sous = t.sous_titre?.[langue];
+  const m = t.mise ?? {};
   for (let k = 1; k > 0.5; k -= 0.03) {
-    const tt = 118 * k;
-    const ts = 70 * k;
+    const tt = (m.taille ?? 118) * k;
+    const ts = (m.taille_sous ?? 70) * k;
     ctx.font = `${tt}px Titre`;
-    const lt = lignes(ctx, titre, 640);
+    const lt = lignes(ctx, titre, m.largeur ?? 640);
     ctx.font = `${ts}px TitreItalique`;
-    const ls = sous ? lignes(ctx, sous, 880) : [];
-    const pasT = tt * 0.86;
+    const ls = sous ? lignes(ctx, sous, m.largeur_sous ?? 880) : [];
+    const pasT = tt * (m.pas ?? 0.86);
     const pasS = ts * 1.08;
-    const hauteur = tt * 0.72 + (lt.length - 1) * pasT + (ls.length ? ts * 0.25 + ls.length * pasS : 0);
+    const ecS = ts * (m.ecart_sous ?? 0.25);
+    const hauteur = tt * 0.72 + (lt.length - 1) * pasT + (ls.length ? ecS + ls.length * pasS : 0);
     const plusLarge = Math.max(...lt.map((l) => (ctx.font = `${tt}px Titre`, ctx.measureText(l).width)));
-    if (haut + hauteur > bas || plusLarge > 760) continue;
+    if (haut + hauteur > bas || plusLarge > Math.max(760, (m.largeur ?? 640) + 120)) continue;
     ctx.textAlign = "center";
     ctx.fillStyle = NOIR;
     ctx.font = `${tt}px Titre`;
     let y = haut + tt * 0.72;
     for (const l of lt) (ctx.fillText(l, L / 2, y), (y += pasT));
-    y += -pasT + ts * 0.25 + pasS;
+    y += -pasT + ecS + pasS;
     ctx.fillStyle = CANARD;
     ctx.font = `${ts}px TitreItalique`;
     for (const l of ls) (ctx.fillText(l, L / 2, y), (y += pasS));
@@ -173,20 +194,29 @@ function couverture(ctx: SKRSContext2D, t: Extract<Texte, { style: "couverture" 
 function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue: string) {
   const titre = capitales(t.titre[langue], langue);
   const phrase = t.phrase[langue];
+  const m = t.mise ?? {};
+  const sans = m.police === "sans";
+  const policeP = sans ? "PhraseSans" : "Phrase";
+  const espP = sans ? 0 : 0.06;
   for (let k = 1; k > 0.55; k -= 0.03) {
-    const tn = 62, tt = 92 * k, tp = 44 * Math.max(k, 0.8);
+    const tn = 62, tt = (m.taille_titre ?? 92) * k, tp = (m.taille_phrase ?? 44) * Math.max(k, 0.8);
     ctx.font = `${tt}px Point`;
     ctx.letterSpacing = `${tt * 0.03}px`;
-    const lt = lignes(ctx, titre, 820);
-    ctx.font = `${tp}px Phrase`;
-    ctx.letterSpacing = `${tp * 0.06}px`;
-    const lp = lignes(ctx, phrase, 800);
-    const pasT = tt * 1.05;
-    const pasP = tp * 1.64;
+    const lt = lignes(ctx, titre, m.largeur_titre ?? 820);
+    ctx.font = `${tp}px ${policeP}`;
+    ctx.letterSpacing = `${tp * espP}px`;
+    // Une puce (« • ») commence une liste : ses lignes alignées à gauche, en bloc centré sous l'intro.
+    const paras = phrase.split("\n");
+    const intro = paras.filter((p) => !p.startsWith("•")).join("\n");
+    const puces = paras.filter((p) => p.startsWith("•"));
+    const lp = intro ? lignes(ctx, intro, m.largeur_phrase ?? 800) : [];
+    const pasT = tt * (m.pas_titre ?? 1.05);
+    const pasP = m.pas_phrase ? m.pas_phrase * Math.max(k, 0.8) : tp * 1.64;
     // Hauteurs relevées sur les siennes : le numéro (54 px de haut), 84 px, le titre (69 px par ligne, 97 px de pas), 61 px, la phrase (72 px de pas).
-    const yTitre = t.haut + 54 + 84 + tt * 0.75;
-    const yPhrase = yTitre + (lt.length - 1) * pasT + 61 * k + tp * 0.95;
-    const fin = yPhrase + (lp.length - 1) * pasP + tp * 0.3;
+    const yTitre = t.haut + 54 + ((m.titre_haut ?? 138) - 54) + tt * 0.75;
+    const yPhrase = yTitre + (lt.length - 1) * pasT + (m.ecart_phrase !== undefined ? m.ecart_phrase * k : 61 * k + tp * 0.95);
+    const nb = lp.length + puces.length;
+    const fin = yPhrase + (nb - 1) * pasP + tp * 0.3;
     if (fin > t.bas) continue;
     ctx.textAlign = "center";
     ctx.fillStyle = NOIR;
@@ -196,10 +226,16 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
     ctx.font = `${tt}px Point`;
     ctx.letterSpacing = `${tt * 0.03}px`;
     lt.forEach((l, i) => ctx.fillText(l, L / 2, yTitre + i * pasT));
-    ctx.font = `${tp}px Phrase`;
-    ctx.letterSpacing = `${tp * 0.06}px`;
+    ctx.font = `${tp}px ${policeP}`;
+    ctx.letterSpacing = `${tp * espP}px`;
     ctx.fillStyle = "#1E1E1E";
     lp.forEach((l, i) => ctx.fillText(l, L / 2, yPhrase + i * pasP));
+    if (puces.length) {
+      const larg = Math.max(...puces.map((p) => ctx.measureText(p).width));
+      const x0 = L / 2 - larg / 2;
+      ctx.textAlign = "left";
+      puces.forEach((p, i) => ctx.fillText(p, x0, yPhrase + (lp.length + i) * pasP));
+    }
     ctx.letterSpacing = "0px";
     return;
   }

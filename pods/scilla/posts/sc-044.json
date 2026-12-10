@@ -7,10 +7,36 @@
   "accroche": "(4 slides ; légende #toxicparent)"
  },
  "titre": {
-  "en": "5 portraits that will help you look longer at older faces"
+  "en": "5 portraits that will help you look longer at older faces",
+  "de": "5 Porträts, die dir helfen, ältere Gesichter länger anzusehen",
+  "fr": "5 portraits pour t'aider à regarder plus longtemps les visages âgés",
+  "it": "5 ritratti che ti aiutano a guardare più a lungo i volti anziani",
+  "es": "5 retratos que te ayudan a mirar más tiempo los rostros mayores",
+  "pt-BR": "5 retratos que vão te ajudar a olhar por mais tempo para rostos mais velhos",
+  "nl": "5 portretten waardoor je langer kijkt naar oudere gezichten",
+  "pl": "5 portretów, dzięki którym dłużej popatrzysz na starsze twarze",
+  "tr": "Yaşlı yüzlere daha uzun bakmanı sağlayacak 5 portre",
+  "sr": "5 portreta zbog kojih ćeš duže gledati starija lica",
+  "hu": "5 portré, amitől tovább nézed az idősebb arcokat",
+  "ro": "5 portrete care te ajută să privești mai mult chipurile bătrâne",
+  "lv": "5 portreti, kas palīdzēs ilgāk skatīties uz vecākām sejām",
+  "cs": "5 portrétů, díky kterým se budeš dívat déle na starší tváře"
  },
  "legendes": {
-  "en": "who would you paint? 🖼️\n#art #paintings #portrait #arthistory #slowliving"
+  "en": "who would you paint? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "de": "wen würdest du malen? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "fr": "tu peindrais qui ? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "it": "chi dipingeresti? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "es": "¿a quién pintarías? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "pt-BR": "quem você pintaria? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "nl": "wie zou jij schilderen? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "pl": "kogo byś namalował(a)? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "tr": "kimi çizerdin? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "sr": "koga bi ti naslikao/la? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "hu": "kit festenél meg? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "ro": "pe cine ai picta? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "lv": "ko tu gleznotu? 🖼️\n#art #paintings #portrait #arthistory #slowliving",
+  "cs": "koho bys namaloval? 🖼️\n#art #paintings #portrait #arthistory #slowliving"
  },
  "musique": {
   "titre": "original sound",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "5 portraits that will help you {look longer} at older faces"
+   },
+   "de": {
+    "titre": "5 Porträts, die dir helfen, ältere Gesichter {länger anzusehen}"
+   },
+   "fr": {
+    "titre": "5 portraits pour t'aider à {regarder plus longtemps} les visages âgés"
+   },
+   "it": {
+    "titre": "5 ritratti che ti aiutano a {guardare più a lungo} i volti anziani"
+   },
+   "es": {
+    "titre": "5 retratos que te ayudan a {mirar más tiempo} los rostros mayores"
+   },
+   "pt-BR": {
+    "titre": "5 retratos que vão te ajudar a {olhar por mais tempo} para rostos mais velhos"
+   },
+   "nl": {
+    "titre": "5 portretten waardoor je {langer kijkt} naar oudere gezichten"
+   },
+   "pl": {
+    "titre": "5 portretów, dzięki którym {dłużej popatrzysz} na starsze twarze"
+   },
+   "tr": {
+    "titre": "Yaşlı yüzlere {daha uzun bakmanı} sağlayacak 5 portre"
+   },
+   "sr": {
+    "titre": "5 portreta zbog kojih ćeš {duže gledati} starija lica"
+   },
+   "hu": {
+    "titre": "5 portré, amitől {tovább nézed} az idősebb arcokat"
+   },
+   "ro": {
+    "titre": "5 portrete care te ajută să {privești mai mult} chipurile bătrâne"
+   },
+   "lv": {
+    "titre": "5 portreti, kas palīdzēs {ilgāk skatīties} uz vecākām sejām"
+   },
+   "cs": {
+    "titre": "5 portrétů, díky kterým se budeš {dívat déle} na starší tváře"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "Every line",
     "texte": "A black hood with a red lining, and a face drawn line by line. Van der Goes painted every wrinkle."
+   },
+   "de": {
+    "titre": "Jede Linie",
+    "texte": "Eine schwarze Kapuze mit rotem Futter und ein Gesicht, Linie für Linie gezeichnet. Van der Goes malte jede Falte."
+   },
+   "fr": {
+    "titre": "Chaque ligne",
+    "texte": "Une capuche noire doublée de rouge, et un visage dessiné ligne par ligne. Van der Goes a peint chaque ride."
+   },
+   "it": {
+    "titre": "Ogni linea",
+    "texte": "Un cappuccio nero foderato di rosso e un volto disegnato linea per linea. Van der Goes ha dipinto ogni ruga."
+   },
+   "es": {
+    "titre": "Cada línea",
+    "texte": "Una capucha negra forrada de rojo y un rostro dibujado línea a línea. Van der Goes pintó cada arruga."
+   },
+   "pt-BR": {
+    "titre": "Cada linha",
+    "texte": "Um capuz preto com forro vermelho e um rosto desenhado linha por linha. Van der Goes pintou cada ruga."
+   },
+   "nl": {
+    "titre": "Elke lijn",
+    "texte": "Een zwarte kap met rood voering en een gezicht getekend lijn voor lijn. Van der Goes schilderde elke rimpel."
+   },
+   "pl": {
+    "titre": "Każda linia",
+    "texte": "Czarny kaptur z czerwoną podszewką i twarz rysowana linia po linii. Van der Goes namalował każdą zmarszczkę."
+   },
+   "tr": {
+    "titre": "Her çizgi",
+    "texte": "Kırmızı astarlı siyah bir başlık ve çizgi çizgi işlenmiş bir yüz. Van der Goes her kırışıklığı resmetti."
+   },
+   "sr": {
+    "titre": "Svaka linija",
+    "texte": "Crna kapuljača sa crvenom postavom i lice crtano liniju po liniju. Van der Goes je naslikao svaku boru."
+   },
+   "hu": {
+    "titre": "Minden ránc",
+    "texte": "Fekete csuklya piros béléssel, és egy arc, amelyet vonalról vonalra rajzoltak meg. Van der Goes minden ráncot megfestett."
+   },
+   "ro": {
+    "titre": "Fiecare linie",
+    "texte": "O glugă neagră cu căptușeală roșie și un chip desenat linie cu linie. Van der Goes a pictat fiecare zbârcitură."
+   },
+   "lv": {
+    "titre": "Katra līnija",
+    "texte": "Melna kapuce ar sarkanu oderi un seja, zīmēta līniju pa līnijai. Van der Goes uzgleznoja katru grumbu."
+   },
+   "cs": {
+    "titre": "Každá linka",
+    "texte": "Černá kapuce s červenou podšívkou a tvář nakreslená čáru po čáře. Van der Goes namaloval každou vrásku."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "Every detail",
     "texte": "A white ruff, a fur collar, a calm look straight at you. El Greco painted an older man filling the frame. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   },
+   "de": {
+    "titre": "Jedes Detail",
+    "texte": "Eine weiße Halskrause, ein Pelzkragen, ein ruhiger Blick direkt zu dir. El Greco malte einen älteren Mann, der das ganze Bild füllt. Artura gibt mir jeden Tag ein Gemälde und die Geschichte dazu. Zehn ruhige Minuten."
+   },
+   "fr": {
+    "titre": "Chaque détail",
+    "texte": "Une fraise blanche, un col de fourrure, un regard calme droit vers toi. Le Greco a peint un homme âgé qui remplit tout le cadre. Artura me donne un tableau par jour et son histoire. Dix minutes tranquilles."
+   },
+   "it": {
+    "titre": "Ogni dettaglio",
+    "texte": "Una gorgiera bianca, un colletto di pelliccia, uno sguardo calmo dritto verso di te. El Greco ha dipinto un uomo anziano che riempie tutta la tela. Artura mi dà un quadro al giorno e la storia dietro. Dieci minuti tranquilli."
+   },
+   "es": {
+    "titre": "Cada detalle",
+    "texte": "Una gorguera blanca, un cuello de piel, una mirada tranquila directa hacia ti. El Greco pintó a un hombre mayor que llena todo el cuadro. Artura me da un cuadro al día y la historia detrás. Diez minutos tranquilos."
+   },
+   "pt-BR": {
+    "titre": "Cada detalhe",
+    "texte": "Uma gola branca, um colarinho de pele, um olhar calmo direto em você. El Greco pintou um homem mais velho preenchendo o quadro. O aplicativo Artura me dá um quadro por dia e a história por trás dele. Dez minutos de calma."
+   },
+   "nl": {
+    "titre": "Elk detail",
+    "texte": "Een witte kraag, een bontkraag, een kalme blik recht op jou. El Greco schilderde een oudere man die het hele doek vult. In de Artura app krijg ik elke dag één schilderij en het verhaal erachter. Tien rustige minuten."
+   },
+   "pl": {
+    "titre": "Każdy szczegół",
+    "texte": "Biała kryza, futrzany kołnierz, spokojne spojrzenie prosto na ciebie. El Greco namalował starszego mężczyznę wypełniającego cały obraz. Aplikacja Artura daje mi jeden obraz dziennie i historię za nim. Dziesięć spokojnych minut."
+   },
+   "tr": {
+    "titre": "Her detay",
+    "texte": "Beyaz bir yaka, kürk bir yaka, sana dümdüz bakan sakin bir bakış. El Greco, tüm tuvali dolduran yaşlı bir adam resmetti. Artura uygulaması bana günde bir tablo ve arkasındaki hikayeyi veriyor. On sakin dakika."
+   },
+   "sr": {
+    "titre": "Svaki detalj",
+    "texte": "Bela kruta kragna, krzneni okovratnik, miran pogled pravo u tebe. El Greco je naslikao starijeg čoveka koji ispunjava ceo kadar. Aplikacija Artura mi daje jednu sliku dnevno i priču iza nje. Deset mirnih minuta."
+   },
+   "hu": {
+    "titre": "Minden részlet",
+    "texte": "Fehér fodros gallér, szőrmegallér, nyugodt tekintet egyenesen rád. El Greco egy idősebb férfit festett, aki betölti a képet. Az Artura alkalmazásban naponta kapok egy festményt és a története hátterét. Tíz csendes perc."
+   },
+   "ro": {
+    "titre": "Fiecare detaliu",
+    "texte": "Un guler alb încrețit, o blană la gât, o privire calmă drept spre tine. El Greco a pictat un om în vârstă care umple tot cadrul. În aplicația Artura primesc un tablou pe zi și povestea din spatele lui. Zece minute liniștite."
+   },
+   "lv": {
+    "titre": "Katra detaļa",
+    "texte": "Balta kroku apkakle, kažokādas apkakle, mierīgs skatiens tieši uz tevi. El Greco uzgleznoja vecāku vīrieti, kas piepilda visu kadru. Lietotnē Artura katru dienu saņemu vienu gleznu un tās stāstu. Desmit mierīgas minūtes."
+   },
+   "cs": {
+    "titre": "Každý detail",
+    "texte": "Bílá krajková kryza, kožešinový límec, klidný pohled přímo na tebe. El Greco namaloval staršího muže, který vyplňuje celý obraz. V aplikaci Artura dostávám každý den jeden obraz a jeho příběh. Deset klidných minut."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "Every layer",
     "texte": "A cap, a thick beard, warm light on the forehead. Rembrandt painted an old face in browns and gold."
+   },
+   "de": {
+    "titre": "Jede Schicht",
+    "texte": "Eine Kappe, ein dichter Bart, warmes Licht auf der Stirn. Rembrandt malte ein altes Gesicht in Braun und Gold."
+   },
+   "fr": {
+    "titre": "Chaque couche",
+    "texte": "Un bonnet, une barbe épaisse, une lumière chaude sur le front. Rembrandt a peint un vieux visage en bruns et en or."
+   },
+   "it": {
+    "titre": "Ogni strato",
+    "texte": "Un berretto, una barba folta, luce calda sulla fronte. Rembrandt ha dipinto un volto anziano in marroni e oro."
+   },
+   "es": {
+    "titre": "Cada capa",
+    "texte": "Un gorro, una barba espesa, luz cálida en la frente. Rembrandt pintó un rostro viejo en marrones y dorados."
+   },
+   "pt-BR": {
+    "titre": "Cada camada",
+    "texte": "Um gorro, uma barba grossa, luz quente na testa. Rembrandt pintou um rosto envelhecido em marrons e dourados."
+   },
+   "nl": {
+    "titre": "Elke laag",
+    "texte": "Een muts, een dikke baard, warm licht op het voorhoofd. Rembrandt schilderde een oud gezicht in bruin en goud."
+   },
+   "pl": {
+    "titre": "Każda warstwa",
+    "texte": "Czapka, gruba broda, ciepłe światło na czole. Rembrandt namalował starą twarz w brązach i złocie."
+   },
+   "tr": {
+    "titre": "Her katman",
+    "texte": "Bir takke, gür bir sakal, alında sıcak ışık. Rembrandt, yaşlı bir yüzü kahverengi ve altın tonlarında resmetti."
+   },
+   "sr": {
+    "titre": "Svaki sloj",
+    "texte": "Kapa, gusta brada, topla svetlost na čelu. Rembrandt je naslikao staro lice u smeđim i zlatnim tonovima."
+   },
+   "hu": {
+    "titre": "Minden réteg",
+    "texte": "Sapka, vastag szakáll, meleg fény a homlokon. Rembrandt idős arcot festett barnákban és aranyban."
+   },
+   "ro": {
+    "titre": "Fiecare strat",
+    "texte": "O scufie, o barbă deasă, lumină caldă pe frunte. Rembrandt a pictat un chip bătrân în maronii și auriu."
+   },
+   "lv": {
+    "titre": "Katrs slānis",
+    "texte": "Cepure, bieza bārda, silta gaisma uz pieres. Rembrandt uzgleznoja vecu seju brūnos un zelta toņos."
+   },
+   "cs": {
+    "titre": "Každá vrstva",
+    "texte": "Čepice, hustý plnovous, teplé světlo na čele. Rembrandt namaloval starou tvář v hnědých a zlatých tónech."
    }
   }
  ]

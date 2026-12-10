@@ -496,6 +496,49 @@ export async function attacherLabels(
   compteReferenceId: string | null,
   labelIds: string[] | null,
 ): Promise<void> {
+  const ids = await labelsDuContenu(supabase, compteReferenceId, labelIds);
+  if (ids.size === 0) return;
+  await supabase.from("contenu_labels").upsert(
+    [...ids].map((label_id) => ({ contenu_id: contenuId, label_id })),
+    { onConflict: "contenu_id,label_id" },
+  );
+}
+
+/**
+ * 1078 : un des labels du contenu a-t-il la slide de fin allumée pour une application
+ * (`label_applications.fin_app`) ? Le contenu naît alors `a_cocher` : on coche, juste avant
+ * le pipeline, s'il faut remplacer sa dernière slide par celle de l'application, l'ajouter,
+ * rien, ou ne pas l'importer. Lecture en panne : on lève (l'import est retenté), plutôt que
+ * de laisser passer sans cocher un post dont la dernière slide fait la pub d'un concurrent.
+ */
+export async function finAppACocher(
+  supabase: Supabase,
+  labelIds: Iterable<string>,
+): Promise<boolean> {
+  const ids = [...labelIds];
+  if (ids.length === 0) return false;
+  const { data, error } = await supabase
+    .from("label_applications")
+    .select("label_id")
+    .in("label_id", ids)
+    .eq("fin_app", true)
+    .limit(1);
+  if (error) throw new Error(`Slide de fin des labels : ${messageErreur(error)}`);
+  return (data ?? []).length > 0;
+}
+
+/** Le statut d'import d'un contenu qui (re)naît : `a_cocher` quand la slide de fin se coche (1078). */
+export function statutImportInitial(tropCourt: boolean, aCocher: boolean): "done" | "pending" | "a_cocher" {
+  if (tropCourt) return "done";
+  return aCocher ? "a_cocher" : "pending";
+}
+
+/** Les labels d'un contenu importé : ceux demandés et ceux de sa source. */
+async function labelsDuContenu(
+  supabase: Supabase,
+  compteReferenceId: string | null,
+  labelIds: string[] | null,
+): Promise<Set<string>> {
   const ids = new Set<string>(labelIds ?? []);
   if (compteReferenceId) {
     // Labels D'UNE source : quelques unités, bornée par nature. L'erreur se
@@ -512,11 +555,7 @@ export async function attacherLabels(
     }
     for (const row of data ?? []) ids.add(row.label_id);
   }
-  if (ids.size === 0) return;
-  await supabase.from("contenu_labels").upsert(
-    [...ids].map((label_id) => ({ contenu_id: contenuId, label_id })),
-    { onConflict: "contenu_id,label_id" },
-  );
+  return ids;
 }
 
 async function stockerVisuelBrut(
@@ -589,6 +628,15 @@ async function slidesBrutesDepuisPost(
   return slides;
 }
 
+/** 1078 : le choix de fin d'un contenu, effacé quand il se réimporte (ses slides reviennent toutes). */
+export const CHOIX_FIN_EFFACE = {
+  fin_app_choix: null,
+  fin_app_choisi_le: null,
+  fin_app_choisi_par: null,
+  fin_app_retiree: null,
+  fin_app_modele: null,
+} as const;
+
 /**
  * Réouvre un contenu déjà importé pour un nouveau passage pipeline
  * (OCR → ELO → clean → Sophia source). Même id → l'historique Passages / stats
@@ -606,6 +654,8 @@ async function reouvrirContenuPourReimport(
   // Même plancher au RÉIMPORT : un contenu qui revient plus court qu'avant
   // (la source a retiré des photos) ne doit pas se rouvrir au tirage.
   const tropCourt = deckTropCourt(slides);
+  // 1078 : ses slides reviennent toutes, l'ancien choix de fin ne tient plus : on recoche.
+  const aCocher = await finAppACocher(supabase, await labelsDuContenu(supabase, compteReferenceId, labelIds));
   const { error } = await supabase
     .from("contenus")
     .update({
@@ -620,10 +670,11 @@ async function reouvrirContenuPourReimport(
       pertinence_score: null,
       pertinence_raison: null,
       statut: tropCourt ? "rejete" : "brouillon",
-      import_statut: tropCourt ? "done" : "pending",
+      import_statut: statutImportInitial(tropCourt, aCocher),
       import_etape: tropCourt ? "trop_court" : null,
       import_erreur: tropCourt ? motifDeckTropCourt(slides.length) : null,
       import_tentatives: 0,
+      ...CHOIX_FIN_EFFACE,
     })
     .eq("id", contenuId);
   if (error) throw error;
@@ -674,6 +725,10 @@ export async function creerContenuDepuisPost(
   // `trouverContenuParUrl` le reconnaît au prochain scrape au lieu de le
   // retenter indéfiniment.
   const tropCourt = deckTropCourt(slides);
+  // 1078 : décidé AVANT l'insertion — inséré `pending`, il pourrait être pris par un worker
+  // avant d'être mis en attente.
+  const labels = await labelsDuContenu(supabase, compteReferenceId, labelIds);
+  const aCocher = !tropCourt && (await finAppACocher(supabase, labels));
 
   const { data: contenu, error } = await supabase
     .from("contenus")
@@ -687,7 +742,7 @@ export async function creerContenuDepuisPost(
       musique_titre: texteBienFormeOuNull(post.musicTitle),
       vues_source: post.stats?.vues ?? null,
       statut: tropCourt ? "rejete" : "brouillon",
-      import_statut: tropCourt ? "done" : "pending",
+      import_statut: statutImportInitial(tropCourt, aCocher),
       import_etape: tropCourt ? "trop_court" : null,
       import_erreur: tropCourt ? motifDeckTropCourt(slides.length) : null,
       profondeur: 0,
@@ -696,7 +751,7 @@ export async function creerContenuDepuisPost(
     .single();
   if (error || !contenu) throw error ?? new Error("Création contenu échouée");
 
-  await attacherLabels(supabase, contenu.id, compteReferenceId, labelIds);
+  await attacherLabels(supabase, contenu.id, null, [...labels]);
   // Les lignes `contenu_langues` sont créées APRÈS pertinence + gate ELO
   // (uniquement les langues au-dessus du seuil).
   return { id: contenu.id, reused: false };

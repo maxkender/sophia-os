@@ -9110,6 +9110,8 @@ export const en = {
         implicite: "No application ticked: this label is available to nobody.",
         seuil: "{{app}} threshold",
         seuilAide: "Minimum relevance score for a content imported in this label to enter {{app}} (50 at least; a tier A content passes from 50). Applies to the next imports.",
+        finApp: "{{app}} end slide",
+        finAppAide: "Each new post of this label waits in the Bible (“To tick”) before import: replace its last slide with a {{app}} slide, add one at the end, change nothing, or do not import it. Applies to the next imports.",
         applicationInactive: "Inactive application: the label is ready, it does not publish yet.",
         derniereApplication: "A label serves at least one application: tick the other one before removing this one.",
         confirmerAucune: "Unticking the last application: “{{nom}}” will be available to nobody (no account, no content served). Continue?",

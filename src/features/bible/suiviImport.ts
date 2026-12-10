@@ -13,12 +13,14 @@ import type { SourceBible } from "./sources";
 
 /** Où en est un slideshow, dans l'ordre du pipeline. */
 export type Phase =
-  | "a_recuperer" | "recuperation" | "lecture" | "pertinence" | "note" | "nettoyage" | "description"
+  | "a_recuperer" | "recuperation" | "a_cocher" | "lecture" | "pertinence" | "note" | "nettoyage" | "description"
   | "garde" | "ecarte" | "abandon";
 
 export const PHASES: { cle: Phase; libelle: string; fini: boolean }[] = [
   { cle: "a_recuperer", libelle: "À récupérer", fini: false },
   { cle: "recuperation", libelle: "Récupération", fini: false },
+  // 1078 : en attente du choix de la slide de fin (bouton « À cocher » de la Bible).
+  { cle: "a_cocher", libelle: "À cocher", fini: false },
   { cle: "lecture", libelle: "Lecture", fini: false },
   { cle: "pertinence", libelle: "Pertinence", fini: false },
   { cle: "note", libelle: "Note", fini: false },
@@ -56,7 +58,7 @@ export interface LigneContenu {
   compte_reference_id: string;
   source_url: string | null;
   statut: "brouillon" | "valide" | "rejete";
-  import_statut: "pending" | "running" | "done" | "failed";
+  import_statut: "pending" | "running" | "done" | "failed" | "a_cocher";
   import_etape: string | null;
   import_erreur: string | null;
   import_tentatives: number | null;
@@ -127,12 +129,13 @@ export function phaseDuContenu(c: LigneContenu): { phase: Phase; erreur: string 
   const etape = c.import_etape;
   const RAISONS: Record<string, string> = {
     elo_insuffisant: "note trop basse", trop_court: "trop peu de slides", sticker: "sticker pub", rejete: "pas pertinent",
-    nettoyage_rate: "image impossible à nettoyer",
+    nettoyage_rate: "image impossible à nettoyer", ecarte_a_cocher: "écarté au cochage de la slide de fin",
   };
   if (etape && RAISONS[etape]) {
     const raison = RAISONS[etape];
     return { phase: "ecarte", erreur: c.import_erreur ? `${raison} : ${c.import_erreur}` : raison };
   }
+  if (c.import_statut === "a_cocher") return { phase: "a_cocher", erreur: null };
   if (c.import_statut === "done") {
     return c.statut === "valide" ? { phase: "garde", erreur: null } : { phase: "ecarte", erreur: c.import_erreur ?? "rejeté" };
   }

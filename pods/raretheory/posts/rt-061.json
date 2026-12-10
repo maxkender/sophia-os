@@ -73,7 +73,7 @@
         "sous_titre": "le numéro 5 compte plus."
       },
       "pl": {
-        "titre": "spotykaj ludzi,\nżeby się odnaleźć",
+        "titre": "spotykaj ludzi, by\nsię odnaleźć",
         "sous_titre": "numer 5 jest ważniejszy."
       },
       "de": {
@@ -89,7 +89,7 @@
         "sous_titre": "5. madde daha önemli."
       },
       "sk": {
-        "titre": "spoznávaj ľudí\na nájdi seba",
+        "titre": "spoznávaj ľudí a\nnájdi seba",
         "sous_titre": "číslo 5 je dôležitejšie."
       },
       "pt-BR": {
@@ -319,7 +319,7 @@
       "tr": {
         "titre": "önce yaptığım şey",
         "paragraphes": [
-          "yeni bir yere gitmeden önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "yeni bir yere gitmeden önce Sophia'da 10 dakikalık dersimi yapıyorum. günde kısa bir ders: tarih, felsefe, bilim, jeopolitik, edebiyat ve ekonomi.",
           "her birini gerçek profesörler yazıyor ve sonunda küçük bir quiz var. yeni insanlarla konuşacak bir şey veriyor bana."
         ]
       },
@@ -539,7 +539,7 @@
         "titre": "idź tam, gdzie twoje zainteresowania",
         "paragraphes": [
           "deskorolka, bmx, hulajnogi: skateparki i domy kultury. gry komputerowe i planszowe: kawiarnie z grami i sklepy z kartami.",
-          "siatkówka, piłka nożna, koszykówka: lokalne ligi. wspinaczka, sztuki walki: kluby i sale treningowe."
+          "siatkówka, piłka nożna, koszykówka: lokalne ligi. wspinaczka, sztuki walki: kluby i sale do ćwiczeń."
         ]
       },
       "de": {
@@ -618,7 +618,7 @@
       },
       "sk": {
         "texte": "ulož si to a vyber si jedno z toho na tento víkend. spoznávanie ľudí sa začína tým, že sa ukážeš.",
-        "gras": "ALEBO.. čakaj ďalej, kým ťa kamaráti nájdu."
+        "gras": "ALEBO.. čakaj ďalej, kým ťa kamaráti sami nájdu."
       },
       "pt-BR": {
         "texte": "salva isso e escolhe um desses pra esse fim de semana. conhecer gente começa com aparecer.",

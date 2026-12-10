@@ -85,7 +85,7 @@
         "sous_titre": "semmi forradalmi."
       },
       "tr": {
-        "titre": "huzurumu korumak\niçin değiştirdiklerim",
+        "titre": "huzurum için neleri\ndeğiştirdim",
         "sous_titre": "devrim gibi bir şey yok."
       },
       "sk": {
@@ -124,7 +124,7 @@
         "titre": "fără telefon în prima oră",
         "paragraphes": [
           "înainte să înceapă ziua, dă-i creierului o oră fără părerile altora. fă ordine în cameră, fă un duș, pregătește micul dejun.",
-          "începi dimineața în ritmul tău, nu pe feed-ul altcuiva."
+          "începi dimineața cum vrei tu, nu după feed-ul altcuiva."
         ]
       },
       "fr": {
@@ -284,7 +284,7 @@
       "ro": {
         "titre": "o lecție pe seară",
         "paragraphes": [
-          "nu mai dau scroll înainte de culcare. în fiecare seară fac pe Sophia o lecție scurtă din istorie, filozofie, științe, geopolitică, literatură sau economie.",
+          "nu mai dau scroll înainte de culcare. în fiecare seară fac pe Sophia o lecție scurtă: istorie, filozofie, științe, geopolitică, literatură sau economie.",
           "sunt scrise de profesori adevărați, cu un mic quiz la final. 10 minute liniștite pe care le aștept cu drag."
         ]
       },
@@ -320,7 +320,7 @@
         "titre": "her gece bir ders",
         "paragraphes": [
           "artık yatmadan önce kaydırmıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
-          "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. sabırsızlıkla beklediğim sakin bir 10 dakika."
+          "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. sabırsızlıkla beklediğim sakin 10 dakika."
         ]
       },
       "sk": {
@@ -364,7 +364,7 @@
       "ro": {
         "titre": "pune muzică instrumentală",
         "paragraphes": [
-          "când învăț sau lucrez, pun playlisturi instrumentale, mai ales cele inspirate de natură. când citesc, unele mai blânde, ca din povești.",
+          "când învăț sau lucrez, pun playlisturi instrumentale, mai ales cele inspirate de natură. când citesc, unele mai blânde, de basm.",
           "fără versuri care să-ți fure atenția."
         ]
       },
@@ -594,7 +594,7 @@
       },
       "ro": {
         "texte": "salvează asta și încearcă una dintre ele mâine dimineață. liniștea se construiește din lucruri mici.",
-        "gras": "SAU.. continuă să dai scroll până târziu în noapte."
+        "gras": "SAU.. continuă să dai scroll toată noaptea."
       },
       "fr": {
         "texte": "enregistre ça et essaie-en une demain matin. la paix se construit avec des petites choses.",
@@ -602,7 +602,7 @@
       },
       "pl": {
         "texte": "zapisz to i spróbuj jednej z tych rzeczy jutro rano. spokój składa się z drobiazgów.",
-        "gras": "ALBO.. dalej scrolluj do północy, jak dotąd."
+        "gras": "ALBO.. dalej scrolluj do północy tak jak zawsze."
       },
       "de": {
         "texte": "speicher dir das und probier morgen früh eins davon aus. ruhe besteht aus kleinen dingen.",

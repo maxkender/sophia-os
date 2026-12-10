@@ -73,7 +73,7 @@
         "sous_titre": "enregistre pour plus tard."
       },
       "pl": {
-        "titre": "drobne zasady,\nktóre trzeba znać",
+        "titre": "małe zasady, które\nkażdy musi znać",
         "sous_titre": "zapisz na później."
       },
       "de": {
@@ -85,7 +85,7 @@
         "sous_titre": "mentsd el későbbre."
       },
       "tr": {
-        "titre": "herkes bilmeli:\nufak görgü kuralları",
+        "titre": "herkesin bilmesi şart\nufak görgü kuralları",
         "sous_titre": "sonrası için kaydet."
       },
       "sk": {
@@ -204,7 +204,7 @@
         "titre": "apropiat nu înseamnă fără limite",
         "paragraphes": [
           "chiar și acasă la cel mai bun prieten sau în mașina lui, nu deschide sertare, nu muta lucruri și nu lua nimic fără să întrebi.",
-          "regula: întreabă întâi, oricât de apropiați ați fi. poate e ceva privat, la care tu nici nu te-ai fi gândit."
+          "regula: întreabă întâi, oricât de apropiați ați fi. poate e ceva privat, la care nici nu te-ai gândi."
         ]
       },
       "fr": {
@@ -218,7 +218,7 @@
         "titre": "bliska osoba to nie brak granic",
         "paragraphes": [
           "nawet u najlepszej przyjaciółki albo w jej samochodzie nie otwieraj szuflad, nie przestawiaj jej rzeczy i nie bierz niczego bez pytania.",
-          "zasada jest prosta: najpierw zapytaj, bez względu na to, jak blisko jesteście. może tam być coś prywatnego, o czym nawet nie pomyślałaś."
+          "zasada jest prosta: najpierw zapytaj, bez względu na to, jak blisko jesteście. może tam być coś prywatnego, o czym nawet nie masz pojęcia."
         ]
       },
       "de": {
@@ -319,7 +319,7 @@
       "tr": {
         "titre": "daha çok öğrendiğim yer",
         "paragraphes": [
-          "Sophia bana günde bir ders veriyor, gerçek profesörler yazıyor, sonunda küçük bir quiz var. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "Sophia bana günde bir ders veriyor, gerçek profesörler yazıyor, sonunda küçük bir quiz var. konular: tarih, felsefe, bilim, jeopolitik, edebiyat ve ekonomi.",
           "günde 10 dakika, düşündüğünden daha hızlı birikiyor."
         ]
       },
@@ -400,7 +400,7 @@
         "titre": "bulduğun gibi bırak",
         "paragraphes": [
           "bir şeyleri karıştırdıysan arkanda dağınıklık bırakma. biri onu düzenlemek için zaman harcadı çünkü onun için önemli.",
-          "o kadar düzgün toplayamadıysan elinden geleni yap ve de ki: \"üzgünüm, seninki kadar düzgün yapamadım ama denedim!\" sana saygı duyarlar."
+          "o kadar düzgün toplayamadıysan elinden geleni yap ve de ki: \"üzgünüm, seninki kadar düzgün yapamadım ama denedim!\" bunu takdir ederler."
         ]
       },
       "sk": {
@@ -479,7 +479,7 @@
       "tr": {
         "titre": "gizliliğine saygı göster, internette bile",
         "paragraphes": [
-          "biri seni odasına almıyorsa ya da gizli hesabında takip isteğini kabul etmiyorsa, bırak gitsin.",
+          "biri seni odasına almıyorsa ya da gizli hesabında takip isteğini kabul etmiyorsa, bunu olduğu gibi bırak.",
           "üstüne gitme, sorguya çekme, kin tutma. herkesin sınırı farklı ve kimse sana erişim borçlu değil."
         ]
       },
@@ -538,7 +538,7 @@
       "pl": {
         "titre": "widzisz bałagan w domu? ani słowa",
         "paragraphes": [
-          "jeśli ktoś ma w domu nieporządek, zachowaj opinię dla siebie. jesteś gościem, a nie kontrolerem, i nie wiesz, przez co ta osoba przechodzi.",
+          "jeśli ktoś ma w domu nieporządek, zachowaj opinię dla siebie. jesteś gościem, a nie kontrolerem, i nie wiesz, przez co ta osoba właśnie przechodzi.",
           "i nigdy nie plotkuj o tym po wyjściu. większość ludzi i tak o tym wie, a ogarną to, kiedy będą na to gotowi."
         ]
       },
@@ -560,7 +560,7 @@
         "titre": "dağınık bir ev mi gördün? sus",
         "paragraphes": [
           "ziyarete gittin ve ortalık dağınıksa fikrini kendine sakla. sen misafirsin, müfettiş değil ve onların neler yaşadığını bilmiyorsun.",
-          "ayrıldıktan sonra da bu konuda dedikodu yapma. çoğu insan zaten biliyor ve hazır olunca halledecek."
+          "ayrıldıktan sonra da bu konuda dedikodu yapma. çoğu insan zaten biliyor ve hazır olunca halleder."
         ]
       },
       "sk": {
@@ -618,7 +618,7 @@
       },
       "sk": {
         "texte": "ulož si to a použi jedno z toho pri najbližšej večeri u niekoho. malé veci si ľudia všimnú.",
-        "gras": "ALEBO.. buď aj naďalej hosť, ktorého nepozvú druhýkrát."
+        "gras": "ALEBO.. buď ďalej hosť, ktorého nikto nepozve druhýkrát."
       },
       "pt-BR": {
         "texte": "salva isso e usa um desses no próximo jantar que vc for. as coisas pequenas são notadas.",

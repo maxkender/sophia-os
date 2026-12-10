@@ -40,7 +40,7 @@ function decouper(texte: string): Mot[] {
   const mots: Mot[] = [];
   for (const m of texte.matchAll(/\[\[([\s\S]*?)\]\]|([^[]+|\[)/g)) {
     const souligne = m[1] !== undefined;
-    for (const mot of (souligne ? m[1] : m[2]).split(/(\s+)/)) if (mot) mots.push({ mot, souligne });
+    for (const mot of (souligne ? m[1] : m[2]).split(/([ \t]+)/)) if (mot) mots.push({ mot, souligne });
   }
   return mots;
 }
@@ -53,12 +53,12 @@ function lignes(ctx: SKRSContext2D, texte: string, l: number): Mot[][] {
     let largeur = 0;
     for (const m of decouper(para)) {
       const w = ctx.measureText(m.mot).width;
-      if (/^\s+$/.test(m.mot)) {
+      if (/^[ \t]+$/.test(m.mot)) {
         if (ligne.length) { ligne.push(m); largeur += w; }
         continue;
       }
       if (ligne.length && largeur + w > l) {
-        while (ligne.length && /^\s+$/.test(ligne[ligne.length - 1].mot)) ligne.pop();
+        while (ligne.length && /^[ \t]+$/.test(ligne[ligne.length - 1].mot)) ligne.pop();
         res.push(ligne);
         ligne = [];
         largeur = 0;
@@ -66,7 +66,7 @@ function lignes(ctx: SKRSContext2D, texte: string, l: number): Mot[][] {
       ligne.push(m);
       largeur += w;
     }
-    while (ligne.length && /^\s+$/.test(ligne[ligne.length - 1].mot)) ligne.pop();
+    while (ligne.length && /^[ \t]+$/.test(ligne[ligne.length - 1].mot)) ligne.pop();
     res.push(ligne);
   }
   return res;
@@ -101,8 +101,8 @@ function ecrire(
       ctx.fillText(m.mot, cx, base);
       // Souligné continu, espaces compris, entre deux mots soulignés.
       const suivant = ligne[j + 1];
-      const espaceSouligne = /^\s+$/.test(m.mot) && m.souligne && suivant?.souligne;
-      if (m.souligne && (!/^\s+$/.test(m.mot) || espaceSouligne)) {
+      const espaceSouligne = /^[ \t]+$/.test(m.mot) && m.souligne && suivant?.souligne;
+      if (m.souligne && (!/^[ \t]+$/.test(m.mot) || espaceSouligne)) {
         ctx.fillRect(cx, base + taille * 0.12, wm, Math.max(1.5, taille * 0.06));
       }
       cx += wm;

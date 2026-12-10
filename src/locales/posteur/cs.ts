@@ -345,7 +345,7 @@ const cs: Record<string, string> = {
   "posts.texteSlide": "Text na fotku",
   "posts.title": "Posty",
   "recreationPosteur.texte": "Tvůj účet @{{ancien}} byl {{le}} nahrazen účtem @{{nouveau}}. Vytvoř si @{{nouveau}} na TikToku a spusť zahřívání do neděle do půlnoci: tvoje posty pokračují {{lundi}}.",
-  "referral.dashCorps": "Doporuč někoho jako tvůrce. Pokud dokončí svůj první týden postování, dostaneš 10 $. 10 lidí = 100 $.",
+  "referral.dashCorps": "Doporuč někoho jako tvůrce. Pokud dokončí svůj první týden postování, dostaneš 5 $. 10 lidí = 50 $.",
   "referral.dashLien": "Otevřít doporučení →",
   "referral.dashTitre": "Doporuč tvůrce",
   "retour.aideComparer": "Projdi oba, slide po slidu. Zpětná vazba je na další stránce.",

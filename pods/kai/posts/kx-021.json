@@ -1,0 +1,495 @@
+{
+ "id": "kx-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+  "vues": 11400,
+  "publie_le": "2026-11-14",
+  "accroche": "HOW TO BECOME HOT AS F**K"
+ },
+ "titre": {
+  "en": "How to become hot as f**k",
+  "sr": "Kako da postaneš neodoljiv",
+  "hu": "Hogyan legyél átkozottul dögös",
+  "it": "Come diventare figo sul serio",
+  "ro": "Cum să devii arătos rău de tot",
+  "de": "Wie du richtig heiß wirst",
+  "tr": "Nasıl aşırı yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Start taking your appearance seriously 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips",
+  "sr": "Počni ozbiljno da shvataš svoj izgled 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "Kezdd el komolyan venni a megjelenésed 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "Inizia a prendere sul serio il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "Începe să-ți iei aspectul în serios 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "Fang an, dein Aussehen ernst zu nehmen 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Görünümünü ciddiye almaya başla 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "original sound - kang(chngrui)_",
+  "url": "https://www.tiktok.com/music/original-sound-7509318422602320656"
+ },
+ "notes": "Remake de son post « HOW TO BECOME HOT AS F**K » (14/11, 11,4 k vues, rang 20 du manifeste, sauté jusqu'ici : ses en-têtes posés sur ses dessins), même musique, refait à la demande d'Adrien du 9/12. SES 6 slides au pixel près, son personnage compris, dans le gabarit de kx-020 (en-têtes et sous-titres retouchés sans IA, `retouche`, puis réécrits en Bebas avec son contour blanc). « Apply Vaseline for thicker brows » devient « Apply a balm for softer, neater brows », ses deux pots de marque floutés ; la marque du flacon de romarin floutée ; « Use ice and gua sha to reduce puffiness and define face » adouci (« help your face look less puffy »). Sa case Lookslab devient la case Calyra, comme kx-020. Retirée : sa slide 5 (« REGULAR WORKOUT »), son sous-titre posé sur une photo sombre de salle de sport ne se retouche pas proprement. Textes traduits à la main dans les 7 langues (9/12).",
+ "images": {
+  "images/source/7708141221780262152/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+   "slide": 1
+  },
+  "images/source/7708141221780262152/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+   "slide": 2
+  },
+  "images/source/7708141221780262152/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+   "slide": 3
+  },
+  "images/source/7708141221780262152/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+   "slide": 4
+  },
+  "images/source/7708141221780262152/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7708141221780262152",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7708141221780262152/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      178,
+      1280,
+      600
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nBECOME {HOT}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\nPOSTANEŠ\n{NEODOLJIV}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nÁTKOZOTTUL\n{DÖGÖS}"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{FIGO}\nSUL SERIO"
+   },
+   "ro": {
+    "t": "CUM SĂ DEVII\n{ARĂTOS}\nRĂU DE TOT"
+   },
+   "de": {
+    "t": "WIE DU\nRICHTIG {HEISS}\nWIRST"
+   },
+   "tr": {
+    "t": "NASIL\nAŞIRI {YAKIŞIKLI}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7708141221780262152/2.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true,
+     "retoucheHaut": 893
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{SKIN} TONE",
+    "s": "EAT CARROTS AND VITAMIN-RICH FOODS FOR HEALTHIER SKIN"
+   },
+   "sr": {
+    "h": "{TEN} KOŽE",
+    "s": "JEDI ŠARGAREPU I HRANU BOGATU VITAMINIMA ZA ZDRAVIJU KOŽU"
+   },
+   "hu": {
+    "h": "{EGYENLETES} BŐRSZÍN",
+    "s": "EGYÉL RÉPÁT ÉS VITAMINDÚS ÉTELEKET AZ EGÉSZSÉGESEBB BŐRÉRT"
+   },
+   "it": {
+    "h": "{TONO} DELLA PELLE",
+    "s": "MANGIA CAROTE E CIBI RICCHI DI VITAMINE PER UNA PELLE PIÙ SANA"
+   },
+   "ro": {
+    "h": "{TENUL} PIELII",
+    "s": "MORCOVI ȘI ALIMENTE CU VITAMINE PENTRU O PIELE SĂNĂTOASĂ"
+   },
+   "de": {
+    "h": "{HAUTBILD}",
+    "s": "ISS KAROTTEN UND VITAMINREICHES ESSEN FÜR GESÜNDERE HAUT"
+   },
+   "tr": {
+    "h": "{CİLT} TONU",
+    "s": "DAHA SAĞLIKLI BİR CİLT İÇİN HAVUÇ VE VİTAMİNLİ BESİNLER YE"
+   }
+  },
+  {
+   "image": "images/source/7708141221780262152/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true,
+     "retoucheHaut": 893
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{FACIAL} BLOATING",
+    "s": "USE ICE AND A GUA SHA TO HELP YOUR FACE LOOK LESS PUFFY"
+   },
+   "sr": {
+    "h": "{NADUTOST} LICA",
+    "s": "LED I GUA ŠA POMAŽU DA LICE IZGLEDA MANJE NADUTO"
+   },
+   "hu": {
+    "h": "{PUFFADT} ARC",
+    "s": "A JÉG ÉS A GUA SHA SEGÍT, HOGY KEVÉSBÉ LEGYÉL PUFFADT"
+   },
+   "it": {
+    "h": "{GONFIORE} DEL VISO",
+    "s": "GHIACCIO E GUA SHA AIUTANO IL VISO A SEMBRARE MENO GONFIO"
+   },
+   "ro": {
+    "h": "{FAȚĂ} UMFLATĂ",
+    "s": "GHEAȚA ȘI GUA SHA TE AJUTĂ SĂ AI FAȚA MAI PUȚIN UMFLATĂ"
+   },
+   "de": {
+    "h": "{AUFGEDUNSENES} GESICHT",
+    "s": "EIS UND GUA SHA HELFEN, WENIGER AUFGEDUNSEN AUSZUSEHEN"
+   },
+   "tr": {
+    "h": "{ŞİŞ} YÜZ",
+    "s": "BUZ VE GUA SHA YÜZÜNÜN DAHA AZ ŞİŞ GÖRÜNMESİNE YARDIM EDER"
+   }
+  },
+  {
+   "image": "images/source/7708141221780262152/4.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      285,
+      1378,
+      165,
+      36
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      295,
+      1555,
+      145,
+      34
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      20,
+      30,
+      690,
+      735
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      70,
+      120,
+      600,
+      470
+     ]
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      20,
+      612,
+      690,
+      76
+     ],
+     "taille": 46,
+     "lignes": 2
+    },
+    {
+     "id": "bio",
+     "type": "texte",
+     "box": [
+      20,
+      690,
+      690,
+      64
+     ],
+     "taille": 44,
+     "lignes": 1
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true,
+     "retoucheHaut": 893
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{HEALTHY} HAIR",
+    "s": "ROSEMARY OIL ON THE SCALP FOR HEALTHIER-LOOKING HAIR",
+    "x": "Hair is made of keratin, a protein.",
+    "bio": "( THE CALYRA APP SHOWS IT )",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "h": "{ZDRAVA} KOSA",
+    "s": "ULJE RUZMARINA NA TEMENU ZA ZDRAVIJI IZGLED KOSE",
+    "x": "Kosa je građena od keratina, proteina.",
+    "bio": "( APLIKACIJA CALYRA TI POKAŽE )",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "h": "{EGÉSZSÉGES} HAJ",
+    "s": "ROZMARINOLAJ A FEJBŐRRE AZ EGÉSZSÉGESEBB HAJÉRT",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "bio": "( A CALYRA ALKALMAZÁSBAN )",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "h": "{CAPELLI} SANI",
+    "s": "OLIO DI ROSMARINO SULLA CUTE PER CAPELLI PIÙ SANI",
+    "x": "I capelli sono cheratina, una proteina.",
+    "bio": "( TE LO MOSTRA L'APP CALYRA )",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "h": "{PĂR} SĂNĂTOS",
+    "s": "ULEI DE ROZMARIN PE SCALP PENTRU UN PĂR MAI SĂNĂTOS",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "bio": "( ÎȚI ARATĂ APLICAȚIA CALYRA )",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "h": "{GESUNDE} HAARE",
+    "s": "ROSMARINÖL AUF DIE KOPFHAUT FÜR GESÜNDERES HAAR",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "bio": "( DIE CALYRA-APP ZEIGT ES DIR )",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "h": "{SAĞLIKLI} SAÇLAR",
+    "s": "DAHA SAĞLIKLI SAÇLAR İÇİN SAÇ DERİNE BİBERİYE YAĞI",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "bio": "( CALYRA UYGULAMASI GÖSTERİR )",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7708141221780262152/6.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      940,
+      450,
+      295,
+      155
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      262,
+      1252,
+      272,
+      150
+     ]
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true,
+     "retoucheHaut": 893
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{EYEBROW} CARE",
+    "s": "APPLY A BALM FOR SOFTER, NEATER BROWS"
+   },
+   "sr": {
+    "h": "{NEGA} OBRVA",
+    "s": "NANESI BALZAM ZA MEKŠE, UREDNIJE OBRVE"
+   },
+   "hu": {
+    "h": "{SZEMÖLDÖK}ÁPOLÁS",
+    "s": "KENJ RÁ BALZSAMOT A PUHÁBB, RENDEZETTEBB SZEMÖLDÖKÉRT"
+   },
+   "it": {
+    "h": "{CURA} DELLE SOPRACCIGLIA",
+    "s": "METTI UN BALSAMO PER SOPRACCIGLIA PIÙ MORBIDE E ORDINATE"
+   },
+   "ro": {
+    "h": "{ÎNGRIJIREA} SPRÂNCENELOR",
+    "s": "APLICĂ UN BALSAM PENTRU SPRÂNCENE MAI MOI ȘI ORDONATE"
+   },
+   "de": {
+    "h": "{AUGENBRAUEN}PFLEGE",
+    "s": "TRAG EINEN BALSAM AUF FÜR WEICHERE, GEPFLEGTE BRAUEN"
+   },
+   "tr": {
+    "h": "{KAŞ} BAKIMI",
+    "s": "DAHA YUMUŞAK VE DÜZENLİ KAŞLAR İÇİN BALM SÜR"
+   }
+  }
+ ]
+}

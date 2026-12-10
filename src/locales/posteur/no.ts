@@ -331,7 +331,7 @@ const no: Record<string, string> = {
   "posts.texteSlide": "Tekst til bildet",
   "posts.title": "Innlegg",
   "recreationPosteur.texte": "Kontoen din @{{ancien}} ble byttet ut med @{{nouveau}} {{le}}. Lag @{{nouveau}} på TikTok og start oppvarmingen før søndag midnatt: innleggene dine fortsetter {{lundi}}.",
-  "referral.dashCorps": "Anbefal noen til å bli skaper. Hvis personen fullfører sin første uke med innlegg, får du 10 $. 10 personer = 100 $.",
+  "referral.dashCorps": "Anbefal noen til å bli skaper. Hvis personen fullfører sin første uke med innlegg, får du 5 $. 10 personer = 50 $.",
   "referral.dashLien": "Åpne anbefalinger →",
   "referral.dashTitre": "Anbefal en skaper",
   "retour.aideComparer": "Bla gjennom begge, lysbilde for lysbilde. Tilbakemeldingen er på neste side.",

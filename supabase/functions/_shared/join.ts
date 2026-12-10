@@ -9,6 +9,7 @@ import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.t
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
 import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
 import { cleBienvenue, dateLocale, echeanceTexte, joursEntre, jourSemaineLocal, type TypeRelance } from "./whatsapp_relances.ts";
+import { nomBienvenue, VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 
 /** 23/11 (Max) : l'identité légale de la société, affichée sur le site, en tête du contrat et dans les mentions légales. */
 export const SOCIETE = {
@@ -853,8 +854,20 @@ export function typeWhatsappRappel(d: RappelDu, paie: CanalPaieJoin = "ruul"): T
 }
 
 /**
+ * 09/12 (Max) : les étapes écrites dans l'email d'un jour de rappels, dans l'ordre. Le compte TikTok pas encore trouvé
+ * est l'étape qui manque (183 posteurs sur 204 en 14 jours) : l'email ne parle alors que de lui ; sa dernière étape
+ * (« Start warmup » sur le dashboard) remplace la ligne du warm-up. Les clés des rappels ne changent pas.
+ */
+export function etapesDuRappel(dus: readonly RappelDu[]): EtapeRappel[] {
+  const etapes = PRIORITE_RAPPELS.filter((e) => dus.some((d) => d.etape === e));
+  return etapes.includes("tiktok") ? etapes.filter((e) => e !== "warmup") : etapes;
+}
+
+/**
  * L'email d'un jour de rappels (un seul par jour : toutes les étapes dues dedans, l'objet est celui de la première).
  * Anglais (traduit à l'envoi dans la langue du candidat), jamais « bot », « IA », « automatique ».
+ * 09/12 : le compte TikTok manquant a son objet et ses étapes concrètes (le @ exact, l'inscription, son téléphone et sa
+ * carte SIM, pas de VPN, puis « I created it » sur la checklist).
  */
 export function texteRappel(
   dus: readonly RappelDu[],
@@ -866,12 +879,12 @@ export function texteRappel(
     login?: string | null;
   },
 ): { objet: string; corps: string; bouton: string } {
-  const etapes = PRIORITE_RAPPELS.filter((e) => dus.some((d) => d.etape === e));
+  const etapes = etapesDuRappel(dus);
   const debut = dus.some((d) => d.etape === "premier_post" && d.rang.startsWith("lundi:"));
   const OBJETS: Record<EtapeRappel, string> = {
     dashboard: "Next step: log in to your dashboard",
     premier_post: debut ? "You start posting today" : "Your first post is waiting",
-    tiktok: "Next step: create your TikTok account",
+    tiktok: v.handle ? `Next step: create your TikTok account @${v.handle}` : "Next step: create your TikTok account",
     warmup: "Next step: start your TikTok warm-up",
     ruul: v.paie === "mellow" ? "Reminder: set up Mellow to get paid" : "Reminder: set up Ruul to get paid",
     slack: "Join our Slack",
@@ -884,8 +897,15 @@ export function texteRappel(
       ? `You start posting today: your 2 slideshows are ready on your dashboard (${LIEN_DASHBOARD_OS}). Post them on TikTok, then paste the link of each post on your dashboard.`
       : `We haven't seen your first post yet. Your 2 slideshows a day are ready on your dashboard (${LIEN_DASHBOARD_OS}): post them on TikTok, then paste the link of each post on your dashboard. You're paid for every post you publish.`,
     // 26/11 : le @ seulement s'il vient de l'OS ; sinon, les infos du compte sont sur le dashboard.
+    // 09/12 : les étapes concrètes, jusqu'au « Start warmup » du dashboard (la ligne du warm-up n'est alors pas répétée).
     tiktok: v.handle
-      ? `Create your new TikTok account with this exact username: @${v.handle}, and the name, photo and bio shown on your dashboard (${LIEN_DASHBOARD_OS}).`
+      ? [
+        `Create your TikTok account with this exact username: @${v.handle}. It takes 5 minutes:`,
+        `- Download TikTok on your phone, or sign up at ${LIEN_TIKTOK}`,
+        "- Use your own phone with your own SIM card, and no VPN",
+        `- Choose the username @${v.handle}, letter by letter (the name, photo and bio are on your checklist)`,
+        `- Then tap « I created it » on your checklist, and click « Start warmup » on your dashboard (${LIEN_DASHBOARD_OS})`,
+      ].join("\n")
       : `Create your new TikTok account: your TikTok details (username, name, photo and bio) are on your dashboard (${LIEN_DASHBOARD_OS}).`,
     warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}), click « Start warmup », follow at least 5 accounts and use TikTok normally a few minutes a day.`,
     ruul: v.paie === "mellow"
@@ -907,6 +927,34 @@ export function texteRappel(
       "Any question? Log in to your dashboard and click Help.",
     ].join("\n\n"),
     bouton: "Open my checklist",
+  };
+}
+
+/**
+ * 09/12 (Max, « oui pour 8 ») : le rappel J+1 d'un posteur signé qui ne s'est jamais connecté (étape « dashboard » due
+ * à J+1) porte un lien « Set my password » NEUF, créé à l'envoi (mot_de_passe_lien_creer : usage unique, 14 jours) :
+ * celui de la bienvenue a pu être perdu, déjà ouvert, ou rester dans les spams. Court, en anglais (traduit à l'envoi
+ * dans la langue du candidat) ; les autres étapes dues le même jour sont sur la checklist, qu'il voit une fois connecté.
+ */
+export function rappelJ1SansConnexion(dus: readonly RappelDu[]): boolean {
+  return dus.some((d) => d.etape === "dashboard" && d.rang === "j1");
+}
+
+export function texteRappelMotDePasse(v: {
+  prenom: string; lien: string; login?: string | null; lundi: string; limite: string; avantDepart: boolean; checklist: string;
+}): { objet: string; corps: string; bouton: string } {
+  return {
+    objet: "Your new link to set your password",
+    corps: [
+      `Hi ${v.prenom},`,
+      "You haven't logged in to your Vik Studios dashboard yet. Here is a new personal link to choose your password " +
+      `(it works once, for 14 days): ${v.lien}`,
+      ...(v.login ? [`Your login: ${v.login}`] : []),
+      `Then log in to your dashboard (${LIEN_DASHBOARD_OS}): your next steps are there` +
+      (v.avantDepart ? `, to do before ${v.limite} so you can start on ${v.lundi}.` : "."),
+      `Link expired or already used? Open your checklist (${v.checklist}) to get a new one.`,
+    ].join("\n\n"),
+    bouton: "Set my password",
   };
 }
 
@@ -1075,10 +1123,12 @@ export function whatsappsBienvenue(o: {
   const prenom = (o.prenom ?? "").trim().split(/\s+/)[0] || "there";
   const handle = (o.handle ?? "").replace(/^@+/, "").trim();
   const cle = o.profileId ? cleBienvenue(o.profileId) : `join_acces:${o.candidatureId}`;
-  const bienvenue: WhatsAppJoin | null = handle && o.approuves.has("welcome_start")
+  // 09/12 : welcome_start_short dès qu'il est APPROVED (sinon welcome_start), la vidéo en lien court (erreur 132005).
+  const nomWelcome = nomBienvenue(o.approuves);
+  const bienvenue: WhatsAppJoin | null = handle && nomWelcome
     ? {
-      nom: "welcome_start", cle, motif: "relance:welcome_start",
-      variables: [prenom, lundiLisible(o.lundi), echeanceTexte(o.lundi), handle, VIDEO_GUIDE_URL],
+      nom: nomWelcome, cle, motif: "relance:welcome_start",
+      variables: [prenom, lundiLisible(o.lundi), echeanceTexte(o.lundi), handle, VIDEO_GUIDE_COURT],
     }
     : null;
   if (o.lienPersonnel && o.profileId) {

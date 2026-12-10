@@ -1,0 +1,519 @@
+{
+ "id": "kx-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+  "vues": 32600,
+  "publie_le": "2026-11-12",
+  "accroche": "HOW TO GO FROM MID TO HANDSOME"
+ },
+ "titre": {
+  "en": "How to go from mid to handsome",
+  "sr": "Kako da od prosečnog postaneš zgodan",
+  "hu": "Hogyan legyél átlagosból jóképű",
+  "it": "Come passare da mediocre ad affascinante",
+  "ro": "Cum să treci de la banal la chipeș",
+  "de": "Wie du vom Durchschnitt zum Hingucker wirst",
+  "tr": "Sıradanlıktan nasıl yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Start putting more effort into your appearance 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips",
+  "sr": "Počni više da se trudiš oko svog izgleda 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "Kezdj el jobban figyelni a megjelenésedre 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "Inizia a curare di più il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "Începe să pui mai mult efort în aspectul tău 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "Fang an, mehr in dein Aussehen zu investieren 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Görünümüne daha fazla özen göstermeye başla 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7587434415584742155"
+ },
+ "notes": "Remake de son post « HOW TO GO FROM MID TO HANDSOME » (12/11, 32,6 k vues, rang 15 du manifeste, sauté jusqu'ici : ses en-têtes posés sur ses dessins), même musique, refait à la demande d'Adrien du 9/12 (« un podz fait les posts qu'il a en remake, tous »). SES 6 slides au pixel près, son personnage compris. Ses en-têtes et sous-titres sont retouchés sans IA (`retouche` : seules ses lettres noires, rouges et leur contour blanc sont bouchées par les pixels voisins, son quadrillage redessiné, ses dessins gardés), puis réécrits en Bebas avec son contour blanc (`contour`) et son soulignement rouge / noir. Sa case Lookslab (logo, captures « Hair Analysis » avant / après, « Identify your hair type », « LINK IN MY BIO ») devient la case Calyra : la carte calories et macros de l'appli, libellés traduits, son logo, « Hair is made of keratin, a protein. » et « ( THE CALYRA APP SHOWS IT ) ». Textes traduits à la main dans les 7 langues (9/12).",
+ "images": {
+  "images/source/7707404245783383314/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 1
+  },
+  "images/source/7707404245783383314/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 2
+  },
+  "images/source/7707404245783383314/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 3
+  },
+  "images/source/7707404245783383314/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 4
+  },
+  "images/source/7707404245783383314/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 5
+  },
+  "images/source/7707404245783383314/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7707404245783383314",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7707404245783383314/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      168,
+      1280,
+      588
+     ],
+     "taille": 200
+    }
+   ],
+   "en": {
+    "t": "HOW TO GO\nFROM MID TO\n{HANDSOME}"
+   },
+   "sr": {
+    "t": "KAKO DA OD\nPROSEČNOG POSTANEŠ\n{ZGODAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nÁTLAGOSBÓL\n{JÓKÉPŰ}"
+   },
+   "it": {
+    "t": "COME PASSARE\nDA MEDIOCRE A\n{AFFASCINANTE}"
+   },
+   "ro": {
+    "t": "CUM SĂ TRECI\nDE LA BANAL LA\n{CHIPEȘ}"
+   },
+   "de": {
+    "t": "WIE DU VOM\nDURCHSCHNITT ZUM\n{HINGUCKER} WIRST"
+   },
+   "tr": {
+    "t": "SIRADANLIKTAN\nNASIL\n{YAKIŞIKLI} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7707404245783383314/2.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{TRIM} YOUR EYEBROWS",
+    "s": "REMOVES EXCESS HAIR, CREATING A CLEANER, SHARPER LOOK"
+   },
+   "sr": {
+    "h": "{SREDI} SVOJE OBRVE",
+    "s": "UKLANJA VIŠAK DLAKA ZA UREDNIJI, OŠTRIJI IZGLED"
+   },
+   "hu": {
+    "h": "{IGAZÍTSD} A SZEMÖLDÖKÖD",
+    "s": "ELTÁVOLÍTJA A FELESLEGES SZŐRT A TISZTÁBB, ÉLESEBB HATÁSÉRT"
+   },
+   "it": {
+    "h": "{SISTEMA} LE SOPRACCIGLIA",
+    "s": "TOGLIE I PELI IN ECCESSO PER UN LOOK PIÙ PULITO E DECISO"
+   },
+   "ro": {
+    "h": "{ARANJEAZĂ-ȚI} SPRÂNCENELE",
+    "s": "ELIMINĂ FIRELE ÎN EXCES PENTRU UN ASPECT MAI CURAT"
+   },
+   "de": {
+    "h": "{TRIMM} DEINE AUGENBRAUEN",
+    "s": "ENTFERNT ÜBERSCHÜSSIGE HAARE FÜR EINEN MARKANTEN LOOK"
+   },
+   "tr": {
+    "h": "KAŞLARINI {DÜZELT}",
+    "s": "FAZLA KILLARI ALIR, DAHA TEMİZ VE KESKİN BİR GÖRÜNÜM VERİR"
+   }
+  },
+  {
+   "image": "images/source/7707404245783383314/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "USE {SHAVING MAP}",
+    "s": "DEFINES FACIAL HAIR, CREATING A CLEANER, SHARPER LOOK"
+   },
+   "sr": {
+    "h": "KORISTI {MAPU BRIJANJA}",
+    "s": "OBLIKUJE BRADU ZA UREDNIJI, OŠTRIJI IZGLED"
+   },
+   "hu": {
+    "h": "HASZNÁLJ {BOROTVATÉRKÉPET}",
+    "s": "FORMÁZZA AZ ARCSZŐRZETET A TISZTÁBB, ÉLESEBB HATÁSÉRT"
+   },
+   "it": {
+    "h": "USA UNA {MAPPA DI RASATURA}",
+    "s": "DEFINISCE LA BARBA PER UN LOOK PIÙ PULITO E DECISO"
+   },
+   "ro": {
+    "h": "FOLOSEȘTE O {HARTĂ DE RAS}",
+    "s": "CONTUREAZĂ BARBA PENTRU UN ASPECT MAI CURAT"
+   },
+   "de": {
+    "h": "NUTZE EINE {RASIERKARTE}",
+    "s": "FORMT DEN BART FÜR EINEN SAUBEREN, MARKANTEN LOOK"
+   },
+   "tr": {
+    "h": "{TIRAŞ HARİTASI} KULLAN",
+    "s": "SAKALI ŞEKİLLENDİRİR, DAHA TEMİZ VE KESKİN BİR GÖRÜNÜM VERİR"
+   }
+  },
+  {
+   "image": "images/source/7707404245783383314/4.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      20,
+      30,
+      690,
+      735
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      70,
+      120,
+      600,
+      470
+     ]
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      20,
+      612,
+      690,
+      76
+     ],
+     "taille": 46,
+     "lignes": 2
+    },
+    {
+     "id": "bio",
+     "type": "texte",
+     "box": [
+      20,
+      690,
+      690,
+      64
+     ],
+     "taille": 44,
+     "lignes": 1
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{HEALTHY} HAIR",
+    "s": "SUPPORTS SCALP HEALTH AND HEALTHIER-LOOKING HAIR",
+    "x": "Hair is made of keratin, a protein.",
+    "bio": "( THE CALYRA APP SHOWS IT )",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "h": "{ZDRAVA} KOSA",
+    "s": "PODRŽAVA ZDRAVLJE TEMENA I ZDRAVIJI IZGLED KOSE",
+    "x": "Kosa je građena od keratina, proteina.",
+    "bio": "( APLIKACIJA CALYRA TI POKAŽE )",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "h": "{EGÉSZSÉGES} HAJ",
+    "s": "TÁMOGATJA A FEJBŐRT ÉS AZ EGÉSZSÉGESEBB HAJAT",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "bio": "( A CALYRA ALKALMAZÁSBAN )",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "h": "{CAPELLI} SANI",
+    "s": "SOSTIENE LA CUTE E CAPELLI DALL'ASPETTO PIÙ SANO",
+    "x": "I capelli sono cheratina, una proteina.",
+    "bio": "( TE LO MOSTRA L'APP CALYRA )",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "h": "{PĂR} SĂNĂTOS",
+    "s": "SUSȚINE SCALPUL ȘI UN PĂR CU ASPECT MAI SĂNĂTOS",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "bio": "( ÎȚI ARATĂ APLICAȚIA CALYRA )",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "h": "{GESUNDE} HAARE",
+    "s": "UNTERSTÜTZT DIE KOPFHAUT UND GESÜNDER WIRKENDES HAAR",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "bio": "( DIE CALYRA-APP ZEIGT ES DIR )",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "h": "{SAĞLIKLI} SAÇLAR",
+    "s": "SAÇ DERİSİNİ VE DAHA SAĞLIKLI GÖRÜNEN SAÇLARI DESTEKLER",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "bio": "( CALYRA UYGULAMASI GÖSTERİR )",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7707404245783383314/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{HEALTHY} SKIN",
+    "s": "GINGER TEA PROVIDES SKIN-SUPPORTING ANTIOXIDANTS"
+   },
+   "sr": {
+    "h": "{ZDRAVA} KOŽA",
+    "s": "ČAJ OD ĐUMBIRA DONOSI ANTIOKSIDANSE ZA KOŽU"
+   },
+   "hu": {
+    "h": "{EGÉSZSÉGES} BŐR",
+    "s": "A GYÖMBÉRTEA ANTIOXIDÁNSOKAT AD A BŐRNEK"
+   },
+   "it": {
+    "h": "{PELLE} SANA",
+    "s": "IL TÈ ALLO ZENZERO DÀ ANTIOSSIDANTI ALLA PELLE"
+   },
+   "ro": {
+    "h": "{PIELE} SĂNĂTOASĂ",
+    "s": "CEAIUL DE GHIMBIR ADUCE ANTIOXIDANȚI PENTRU PIELE"
+   },
+   "de": {
+    "h": "{GESUNDE} HAUT",
+    "s": "INGWERTEE LIEFERT ANTIOXIDANTIEN FÜR DIE HAUT"
+   },
+   "tr": {
+    "h": "{SAĞLIKLI} CİLT",
+    "s": "ZENCEFİL ÇAYI CİLDE ANTİOKSİDAN SAĞLAR"
+   }
+  },
+  {
+   "image": "images/source/7707404245783383314/6.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      752,
+      1320,
+      168
+     ],
+     "taille": 160,
+     "base": 884,
+     "ecart": 10,
+     "epais": 14,
+     "contour": 5,
+     "retouche": true
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "box": [
+      40,
+      920,
+      1360,
+      84
+     ],
+     "taille": 84,
+     "police": "bebas",
+     "lignes": 1,
+     "retouche": true
+    }
+   ],
+   "en": {
+    "h": "{BUILD} YOUR BODY",
+    "s": "BUILDS MUSCLE AND IMPROVES BODY PROPORTIONS"
+   },
+   "sr": {
+    "h": "{IZGRADI} SVOJE TELO",
+    "s": "GRADI MIŠIĆE I POPRAVLJA PROPORCIJE TELA"
+   },
+   "hu": {
+    "h": "{ÉPÍTSD} A TESTED",
+    "s": "IZMOT ÉPÍT ÉS JAVÍTJA A TEST ARÁNYAIT"
+   },
+   "it": {
+    "h": "{COSTRUISCI} IL TUO FISICO",
+    "s": "FA CRESCERE I MUSCOLI E MIGLIORA LE PROPORZIONI"
+   },
+   "ro": {
+    "h": "{CONSTRUIEȘTE-ȚI} CORPUL",
+    "s": "CONSTRUIEȘTE MUȘCHI ȘI ÎMBUNĂTĂȚEȘTE PROPORȚIILE"
+   },
+   "de": {
+    "h": "{BAU} DEINEN KÖRPER AUF",
+    "s": "BAUT MUSKELN AUF UND VERBESSERT DIE PROPORTIONEN"
+   },
+   "tr": {
+    "h": "VÜCUDUNU {GELİŞTİR}",
+    "s": "KAS YAPAR VE VÜCUT ORANLARINI İYİLEŞTİRİR"
+   }
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 import { estPaysOs } from "@/features/moteur/langues";
 
 /** Versé quand la recrue termine sa première semaine de posts. */
-export const BONUS_PAR_RECRUE_USD = 10;
+export const BONUS_PAR_RECRUE_USD = 5;
 
 export const STATUTS_REFERRAL = ["en_attente", "accepte", "refuse"] as const;
 export type StatutReferral = (typeof STATUTS_REFERRAL)[number];

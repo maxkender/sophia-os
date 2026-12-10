@@ -27,7 +27,9 @@
   "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā",
   "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan",
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш",
-  "et": "10 oskust 10/10, mida saad õppida kerimise asemel"
+  "et": "10 oskust 10/10, mida saad õppida kerimise asemel",
+  "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo",
+  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen"
  },
  "legendes": {
   "fr": "10 compétences 10/10 que tu peux apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -50,7 +52,9 @@
   "lv": "10 prasmes 10/10, ko vari apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
   "fi": "10/10-taidot, jotka voit oppia selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
   "bg": "10 умения 10/10, които можеш да научиш вместо да скролваш #учисвтикток #саморазвитие #умения",
-  "et": "10 oskust 10/10, mida saad õppida kerimise asemel #õpitiktokis #eneseareng #oskused"
+  "et": "10 oskust 10/10, mida saad õppida kerimise asemel #õpitiktokis #eneseareng #oskused",
+  "lt": "10 įgūdžių 10/10, kurių gali išmokti vietoj naršymo #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "10 skills 10/10 die je kunt leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -517,6 +521,50 @@
      },
      {
       "t": "ASEMEL",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 110
+     },
+     {
+      "t": "KURIŲ GALI IŠMOKTI",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "VIETOJ",
+      "cap": 118
+     },
+     {
+      "t": "NARŠYMO",
+      "cap": 152,
+      "couleur": "#f7b955"
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 110
+     },
+     {
+      "t": "DIE JE KUNT LEREN",
+      "cap": 139,
+      "couleur": "#f7b955"
+     },
+     {
+      "t": "IN PLAATS VAN",
+      "cap": 118
+     },
+     {
+      "t": "SCROLLEN",
       "cap": 152,
       "couleur": "#f7b955"
      }
@@ -1007,6 +1055,52 @@
     "sous": [
      "2-3 tundi õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     "KALBĖTI",
+     [
+      {
+       "t": "SKLANDŽIAI",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PojCbIDaoxU",
+     "titre": "VIEŠASIS KALBĖJIMAS. Ką kiekvienas apie jį turi žinoti? Laidos viešnia: Marija Mikalauskienė",
+     "chaine": "Žmogiškieji iššūkiai",
+     "vues": "1,2 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "59:01",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mR9rcGWIZgVIVpeBkPxHpu2QT2DLxMbpwNcjF6b5XKmQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "BETER",
+     [
+      {
+       "t": "SPREKEN",
+       "couleur": "#74563a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zzH6HdyMs0A",
+     "titre": "Tips om beter te communiceren in 3 minuten",
+     "chaine": "Peacock Your Talent",
+     "vues": "7,2K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "3:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mqWfqHv5UNx8Pw2Ulpjmcza1RiypoLniFFgs7kUjO00w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -1493,6 +1587,52 @@
     "sous": [
      "30 min õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     "UŽMIGTI",
+     [
+      {
+       "t": "PER 2 MINUTES",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2tVQ2cPktrY",
+     "titre": "Kaip greitai užmigti: slaptas Jungtinių Valstijų karinių oro pajėgų naudojamas būdas",
+     "chaine": "LifeStyle LT",
+     "vues": "83 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "3:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lzDyWML6xLzarLX08p3bLO2BRqKspd-EEvmbJqp5SxSQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "INSLAPEN",
+     [
+      {
+       "t": "IN 2 MINUTEN",
+       "couleur": "#cf1b14"
+      }
+     ]
+    ],
+    "video": {
+     "id": "w6NUQDbDmRE",
+     "titre": "HOE VAL JE SNELLER IN SLAAP? - Hoe dan? #1",
+     "chaine": "Dylanhaegens",
+     "vues": "382K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "9:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nRmk_ZkfjpprZtEbCjKTPPzK39gFEho5azHPlD1hy_K_0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -1937,6 +2077,48 @@
     },
     "sous": [
      "5 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KALBĖTI",
+     [
+      {
+       "t": "APIE VISKĄ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "OVER ALLES",
+     [
+      {
+       "t": "KUNNEN PRATEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2424,6 +2606,52 @@
     "sous": [
      "1 tund õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "BĖGTI",
+       "couleur": "#a5877b"
+      }
+     ],
+     "BE TRAUMŲ"
+    ],
+    "video": {
+     "id": "7DN-yHlUN58",
+     "titre": "Kaip Bėgti Ilgas Distancijas Nežalojant Savęs: Bėgimo Technikos Pagrindai",
+     "chaine": "Linas Matulis",
+     "vues": "79 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "5:33",
+     "avatar": "https://yt3.ggpht.com/Oc6M2fN-Tj4FoIB13z75Nyat0LX-7ZXxp-c9HqWF9bkgHdaSljIp-AVGjHi8FxoxO6Gczsee=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "HARDLOPEN",
+       "couleur": "#a5877b"
+      }
+     ],
+     "ZONDER BLESSURES"
+    ],
+    "video": {
+     "id": "8Co9Nx2vObQ",
+     "titre": "Hardlooptechniek Verbeteren, Beter Hardlopen door Techniektraining en Krachttraining",
+     "chaine": "Activations",
+     "vues": "46K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "7:59",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mz7zg-Is5emB5nLaWXVPPuxJApQ4cwN4fFiFiO3FLVTIc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2910,6 +3138,52 @@
     "sous": [
      "15 min õppimist"
     ]
+   },
+   "lt": {
+    "titre": [
+     "PARUOŠTI",
+     [
+      {
+       "t": "GERĄ KAVĄ",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z95BpBAHk8c",
+     "titre": "Kaip paruošti skanią kavą French Press kavinuke?",
+     "chaine": "Kavos Draugas",
+     "vues": "1,3 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/JKIrXrEulIdTLx0YFOYJk53BBlwb8__tJ40FJWCxs91H5m-7vaKez50JtjpPXWxWez3L8cuhPQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEKKERE",
+     [
+      {
+       "t": "KOFFIE ZETTEN",
+       "couleur": "#f2ce27"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Xy5ukBXJJo0",
+     "titre": "Koffie zetten met een Bialetti Moka Express percolator",
+     "chaine": "Kookpunt",
+     "vues": "108K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "3:18",
+     "avatar": "https://yt3.ggpht.com/3TPSFZsnRGWl_a_Ju3-RM2RdMALRqPOlgO7ewJgja758TAjoAeqMAhw333CDAFOzTnl_TWY6NG0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
    }
   },
   {
@@ -3395,6 +3669,52 @@
     },
     "sous": [
      "15 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "IŠLYGINTI",
+       "couleur": "#bd6851"
+      }
+     ],
+     "MARŠKINIUS"
+    ],
+    "video": {
+     "id": "0ai9yowIvRY",
+     "titre": "Kaip teisingai išlyginti marškinius: patarimai ir gudrybės",
+     "chaine": "Karaliaus Mindaugo profesinio mokymo centras",
+     "vues": "2,6 tūkst. peržiūrų",
+     "date": "prieš 2 metus",
+     "duree": "7:27",
+     "avatar": "https://yt3.ggpht.com/8UJtB46b9rAhb8Zq5a7OdRbNlfghCbvStdX7fByuS3-uIopH6bWMDPV_aPwGLISbHqkrA5PSiJE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "EEN OVERHEMD",
+       "couleur": "#bd6851"
+      }
+     ],
+     "STRIJKEN"
+    ],
+    "video": {
+     "id": "o7U-PKWvHG4",
+     "titre": "strijken van een herenhemd",
+     "chaine": "Lise Vandenberghe",
+     "vues": "54K weergaven",
+     "date": "11 jaar geleden",
+     "duree": "4:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nuxPxAVNM7n4-mvDF7I5rTtTmhzTbBCjpNPPL7w65Ye3w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
     ]
    }
   }

@@ -1,0 +1,430 @@
+{
+ "id": "at-056",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@katrina.run/photo/7707787791601536286",
+  "vues": 26200,
+  "publie_le": "2026-11-13",
+  "accroche": "beginner running / mistakes part 2"
+ },
+ "titre": {
+  "en": "beginner running mistakes do and don’ts",
+  "fr": "erreurs de débutante : les do & don’ts",
+  "de": "anfängerfehler beim laufen: die do & don’ts",
+  "it": "errori da principiante: i do & don’ts",
+  "es-419": "errores de principiante: los do & don’ts",
+  "hu": "kezdő futóhibák: a do & don’ts",
+  "ro": "greșeli de începătoare: do & don’ts",
+  "tr": "yeni koşucu yanlışları: do & don’ts",
+  "el": "λάθη αρχαρίων: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #runningtips #beginnerrunner #girlswhorun #wellness",
+  "fr": "#courseapied #running #debutante #girlswhorun #conseil",
+  "de": "#laufen #running #laufanfänger #girlswhorun #lauftipps",
+  "it": "#corsa #running #principiante #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #principiante #girlswhorun #tipsderunning",
+  "hu": "#futás #running #kezdőfutó #girlswhorun #futótippek",
+  "ro": "#alergare #running #incepator #girlswhorun #sfaturi",
+  "tr": "#koşu #running #yenibaşlayan #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #αρχάριοι #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "La Mentira",
+  "url": "https://www.tiktok.com/music/la-mentira-6705056394258679809"
+ },
+ "notes": "Remake de « beginner running mistakes part 2 » (@katrina.run, 26,2 k, 13/11), 3e de la liste « Posts prouvés à refaire » du 10/12 (le 2e, « courir avec le ventre gonflé », est trop proche de at-038 : sauté), slides relevées avec Apify le 09/12 : ses paires erreur / solution en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque. Carte Calyra au milieu des « Do » de la slide 3 (le carburant), à la place de sa « protein within 1h ». Pas d'angle de placement (relevé du 09/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-profil-1.png",
+   "en": {
+    "titre": "beginner running mistakes\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "erreurs de débutante :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "anfängerfehler beim laufen:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "errori da principiante:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "errores de principiante:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "kezdő futóhibák:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "greșeli de începătoare:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "yeni koşucu yanlışları:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "λάθη αρχαρίων:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/carnet.png",
+    "images/objets/poumons.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/medaille.png"
+   ],
+   "en": {
+    "titre": "the start",
+    "do": [
+     "a 5 min\nbrisk walk",
+     "a little more\neach week",
+     "breathing\nin a rhythm"
+    ],
+    "dont": [
+     "skipping the\nwarm-up",
+     "too long,\ntoo soon"
+    ]
+   },
+   "fr": {
+    "titre": "le départ",
+    "do": [
+     "5 min de\nmarche active",
+     "un peu plus\nchaque semaine",
+     "respirer\nen rythme"
+    ],
+    "dont": [
+     "zapper\nl’échauffement",
+     "trop long,\ntrop tôt"
+    ]
+   },
+   "de": {
+    "titre": "der start",
+    "do": [
+     "5 min zügig\ngehen",
+     "jede woche\nein bisschen",
+     "im rhythmus\natmen"
+    ],
+    "dont": [
+     "kein\naufwärmen",
+     "zu lang,\nzu früh"
+    ]
+   },
+   "it": {
+    "titre": "la partenza",
+    "do": [
+     "5 min di\npasso svelto",
+     "un po’ di più\nogni settimana",
+     "respirare\na ritmo"
+    ],
+    "dont": [
+     "saltare il\nriscaldamento",
+     "troppo lungo,\ntroppo presto"
+    ]
+   },
+   "es-419": {
+    "titre": "el comienzo",
+    "do": [
+     "5 min de\ncaminar rápido",
+     "un poco más\ncada semana",
+     "respirar\ncon ritmo"
+    ],
+    "dont": [
+     "no calentar",
+     "muy largo,\nmuy pronto"
+    ]
+   },
+   "hu": {
+    "titre": "a kezdés",
+    "do": [
+     "5 perc\ngyors séta",
+     "hetente\nkicsit több",
+     "ritmusos\nlégzés"
+    ],
+    "dont": [
+     "bemelegítés\nnélkül",
+     "túl hosszan,\ntúl korán"
+    ]
+   },
+   "ro": {
+    "titre": "începutul",
+    "do": [
+     "5 min de\nmers alert",
+     "puțin mai mult\nsăptămânal",
+     "respirație\nîn ritm"
+    ],
+    "dont": [
+     "fără\nîncălzire",
+     "prea lung,\nprea devreme"
+    ]
+   },
+   "tr": {
+    "titre": "başlangıç",
+    "do": [
+     "5 dk tempolu\nyürüyüş",
+     "her hafta\nbiraz daha",
+     "ritmik\nnefes"
+    ],
+    "dont": [
+     "ısınmayı\natlamak",
+     "çok uzun,\nçok erken"
+    ]
+   },
+   "el": {
+    "titre": "η αρχή",
+    "do": [
+     "5 λεπτά\nγρήγορα βήματα",
+     "λίγο παραπάνω\nκάθε βδομάδα",
+     "ρυθμική\nαναπνοή"
+    ],
+    "dont": [
+     "χωρίς\nζέσταμα",
+     "πολύ μακριά,\nπολύ νωρίς"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/banane.png",
+    "calyra",
+    "images/objets/yaourt.png"
+   ],
+   "dont": [
+    "images/objets/assiette-vide.png",
+    "images/objets/cafes.png"
+   ],
+   "en": {
+    "titre": "the fuel",
+    "do": [
+     "a snack\n1 h before",
+     "your macros in\nthe calyra app",
+     "protein\nwithin 1 h"
+    ],
+    "dont": [
+     "running\non empty",
+     "just coffee,\nno food"
+    ]
+   },
+   "fr": {
+    "titre": "le carburant",
+    "do": [
+     "un en-cas\n1 h avant",
+     "tes macros via\nl’appli calyra",
+     "des protéines\ndans l’heure"
+    ],
+    "dont": [
+     "courir\nà jeun",
+     "juste un café,\nrien d’autre"
+    ]
+   },
+   "de": {
+    "titre": "die energie",
+    "do": [
+     "ein snack\n1 std vorher",
+     "makros in der\ncalyra-app",
+     "protein\nin 1 std"
+    ],
+    "dont": [
+     "mit leerem\nmagen laufen",
+     "nur kaffee,\nkein essen"
+    ]
+   },
+   "it": {
+    "titre": "il carburante",
+    "do": [
+     "uno spuntino\n1 h prima",
+     "i tuoi macro\nnell’app calyra",
+     "proteine\nentro 1 h"
+    ],
+    "dont": [
+     "correre a\nstomaco vuoto",
+     "solo caffè,\nniente cibo"
+    ]
+   },
+   "es-419": {
+    "titre": "la energía",
+    "do": [
+     "un snack\n1 h antes",
+     "tus macros en\nla app calyra",
+     "proteína en\nla 1ª hora"
+    ],
+    "dont": [
+     "correr sin\ncomer",
+     "solo café,\nnada de comida"
+    ]
+   },
+   "hu": {
+    "titre": "az üzemanyag",
+    "do": [
+     "uzsonna 1\nórával előtte",
+     "makrók a\ncalyra\nalkalmazásban",
+     "fehérje\n1 órán belül"
+    ],
+    "dont": [
+     "éhgyomorra\nfutni",
+     "csak kávé,\nsemmi étel"
+    ]
+   },
+   "ro": {
+    "titre": "energia",
+    "do": [
+     "o gustare\ncu 1 h înainte",
+     "macro-urile în\naplicația\ncalyra",
+     "proteine\nîn 1 oră"
+    ],
+    "dont": [
+     "să alergi\nnemâncată",
+     "doar cafea,\nfără mâncare"
+    ]
+   },
+   "tr": {
+    "titre": "yakıt",
+    "do": [
+     "1 saat önce\natıştırmalık",
+     "makrolar\ncalyra\nuygulamasında",
+     "1 saat içinde\nprotein"
+    ],
+    "dont": [
+     "aç karnına\nkoşmak",
+     "sadece kahve,\nyemek yok"
+    ]
+   },
+   "el": {
+    "titre": "τα καύσιμα",
+    "do": [
+     "σνακ\n1 ώρα πριν",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "πρωτεΐνη\nμέσα σε 1 ώρα"
+    ],
+    "dont": [
+     "τρέξιμο\nνηστική",
+     "μόνο καφές,\nχωρίς φαγητό"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/halteres.png",
+    "images/objets/boite-chaussures.png",
+    "images/objets/journal.png"
+   ],
+   "dont": [
+    "images/objets/vieilles-baskets.png",
+    "images/objets/chrono.png"
+   ],
+   "en": {
+    "titre": "the habits",
+    "do": [
+     "2 short\nstrength days",
+     "new shoes\nevery 800 km",
+     "a bad run\nstill counts"
+    ],
+    "dont": [
+     "the same shoes\nfor years",
+     "quitting after\na bad run"
+    ]
+   },
+   "fr": {
+    "titre": "les habitudes",
+    "do": [
+     "2 petits\nrenfos",
+     "de nouvelles\nbaskets/800 km",
+     "une sortie\nratée compte"
+    ],
+    "dont": [
+     "les mêmes\nbaskets à vie",
+     "abandonner\naprès un raté"
+    ]
+   },
+   "de": {
+    "titre": "die gewohnheiten",
+    "do": [
+     "2 kurze\nkrafttage",
+     "neue schuhe\nalle 800 km",
+     "ein schlechter\nlauf zählt"
+    ],
+    "dont": [
+     "dieselben\nschuhe ewig",
+     "aufgeben nach\neinem fehllauf"
+    ]
+   },
+   "it": {
+    "titre": "le abitudini",
+    "do": [
+     "2 brevi giorni\ndi forza",
+     "scarpe nuove\nogni 800 km",
+     "anche una\ncorsa no conta"
+    ],
+    "dont": [
+     "scarpe\nvecchie anni",
+     "mollare dopo\nuna corsa no"
+    ]
+   },
+   "es-419": {
+    "titre": "los hábitos",
+    "do": [
+     "2 días cortos\nde fuerza",
+     "tenis nuevos\ncada 800 km",
+     "una mala\nsalida cuenta"
+    ],
+    "dont": [
+     "los mismos\ntenis por años",
+     "rendirte tras\nun mal día"
+    ]
+   },
+   "hu": {
+    "titre": "a szokások",
+    "do": [
+     "heti 2 rövid\nerősítés",
+     "új cipő\n800 km-enként",
+     "a rossz futás\nis számít"
+    ],
+    "dont": [
+     "évekig\nugyanaz a cipő",
+     "feladni egy\nrossz nap után"
+    ]
+   },
+   "ro": {
+    "titre": "obiceiurile",
+    "do": [
+     "2 zile scurte\nde forță",
+     "pantofi noi\nla 800 km",
+     "și o tură\nratată e bună"
+    ],
+    "dont": [
+     "aceiași\npantofi ani",
+     "să renunți\ndupă un eșec"
+    ]
+   },
+   "tr": {
+    "titre": "alışkanlıklar",
+    "do": [
+     "2 kısa\nkuvvet günü",
+     "her 800 km’de\nyeni ayakkabı",
+     "kötü koşu da\nsayılır"
+    ],
+    "dont": [
+     "yıllarca aynı\nayakkabı",
+     "kötü koşudan\nsonra bırakmak"
+    ]
+   },
+   "el": {
+    "titre": "οι συνήθειες",
+    "do": [
+     "2 σύντομες\nμέρες δύναμης",
+     "καινούργια\nανά 800 χλμ",
+     "και το κακό\nτρέξιμο μετρά"
+    ],
+    "dont": [
+     "ίδια παπούτσια\nγια χρόνια",
+     "παραίτηση\nμετά από κακό"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,616 @@
+{
+ "post_id": "7712107451146898696",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 710,
+      "l": 1080,
+      "h": 640,
+      "source": "sources/os_019f847d.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1043
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 19,
+      "y": 555,
+      "l": 1040,
+      "taille": 60,
+      "texte": "si t'as peur de te lancer dans un truc en 2027, fais ça",
+      "interligne": 1.08
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 1 : écris ce qui te fait peur sous forme de question"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "et si je lançais ma propre boîte ?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 2 : en dessous, écris les 3 pires choses qui pourraient vraiment arriver"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 440,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "et si je lançais ma propre boîte ?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "pire scénario",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "ça rapporte rien",
+        "",
+        ""
+       ],
+       [
+        "je perds mes économies",
+        "",
+        ""
+       ],
+       [
+        "les gens pensent que j'ai échoué",
+        "",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 3 : à côté de chacune, écris comment tu l'éviterais"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "et si je lançais ma propre boîte ?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "pire scénario",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "l'éviter",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "ça rapporte rien",
+        "tester à côté d'abord",
+        ""
+       ],
+       [
+        "je perds mes économies",
+        "fixer une limite : 500 €",
+        ""
+       ],
+       [
+        "les gens pensent que j'ai échoué",
+        "en parler à personne tant que ça marche pas",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 4 : puis comment tu réparerais si ça arrive quand même"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "et si je lançais ma propre boîte ?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "pire scénario",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "l'éviter",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "réparer",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "ça rapporte rien",
+        "tester à côté d'abord",
+        "reprendre un job"
+       ],
+       [
+        "je perds mes économies",
+        "fixer une limite : 500 €",
+        "les remettre de côté en 6 mois"
+       ],
+       [
+        "les gens pensent que j'ai échoué",
+        "en parler à personne tant que ça marche pas",
+        "dans un an, personne s'en souvient"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 5 : écris ce que tu gagnes si ça marche, même à moitié"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       147
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "si ça marche",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "mon propre revenu",
+         "align": "centre"
+        },
+        {
+         "texte": "une nouvelle compétence",
+         "align": "centre"
+        },
+        {
+         "texte": "la preuve que je peux",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "étape 6 : écris ce que ça te coûte de ne rien faire"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 430,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       102,
+       120,
+       120,
+       120
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "si je fais rien",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 mois",
+         "couleur": "#d63b38"
+        },
+        "même job, mêmes plaintes"
+       ],
+       [
+        {
+         "texte": "1 an",
+         "couleur": "#d63b38"
+        },
+        "quelqu'un d'autre lance mon idée"
+       ],
+       [
+        {
+         "texte": "3 ans",
+         "couleur": "#d63b38"
+        },
+        "toujours « en train de planifier »"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 250,
+      "l": 860,
+      "taille": 38,
+      "texte": "c'est tout : ta peur, un plan pour chaque pire scénario, et le vrai prix de l'attente"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 360,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       86,
+       50,
+       108,
+       108,
+       108
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "et si je lançais ma propre boîte ?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "pire scénario",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "l'éviter",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "réparer",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "ça rapporte rien",
+        "tester à côté d'abord",
+        "reprendre un job"
+       ],
+       [
+        "je perds mes économies",
+        "fixer une limite : 500 €",
+        "les remettre de côté en 6 mois"
+       ],
+       [
+        "les gens pensent que j'ai échoué",
+        "en parler à personne tant que ça marche pas",
+        "dans un an, personne s'en souvient"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 858,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       100
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "si ça marche",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "mon propre revenu",
+         "align": "centre"
+        },
+        {
+         "texte": "une nouvelle compétence",
+         "align": "centre"
+        },
+        {
+         "texte": "la preuve que je peux",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 980,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       56,
+       72,
+       72,
+       72
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "si je fais rien",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 mois",
+         "couleur": "#d63b38"
+        },
+        "même job, mêmes plaintes"
+       ],
+       [
+        {
+         "texte": "1 an",
+         "couleur": "#d63b38"
+        },
+        "quelqu'un d'autre lance mon idée"
+       ],
+       [
+        {
+         "texte": "3 ans",
+         "couleur": "#d63b38"
+        },
+        "toujours « en train de planifier »"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "ma peur à moi, c'était de me remettre à apprendre. ce qui a remplacé mon scroll : un livre, des marches, et [[l'appli Sophia]] quand je prends mon tel quand même"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

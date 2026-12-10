@@ -9,6 +9,13 @@
       "main": true
     }
   },
+  "redirects": [
+    {
+      "source": "/guide-video",
+      "destination": "https://drive.google.com/file/d/10SuGjYGgOtLuW8WkOht1XPbyiM2z9fQi/view?usp=sharing",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/qg/:path*",

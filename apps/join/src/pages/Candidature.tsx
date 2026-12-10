@@ -1,12 +1,11 @@
 import { useEffect, useState, type FormEvent } from "react";
 
 import { appeler, garderJeton, lireSource, type PaysPaie } from "../api";
-import { pixelLead } from "../pixel";
 import { type Cases, type Champs, effacerBrouillon, garderBrouillon, lireBrouillon } from "../brouillon";
 import ChoixPays from "../ChoixPays";
 import type { T } from "../i18n";
 import { formatInternational, INDICATIFS, indicatifDuNavigateur } from "../indicatifs";
-import { VoirPaie } from "./Arrivee";
+import { TarifPays } from "./Arrivee";
 
 export interface Envoi {
   prenom: string;
@@ -152,7 +151,6 @@ export default function Candidature({ t, langue, pays, onEnvoye }: {
       return;
     }
     effacerBrouillon();
-    pixelLead(v.pays);
     garderJeton(r.jeton ?? null);
     onEnvoye({ prenom: v.prenom, email: v.email, whatsapp, ferme: r.ferme, codes_test: r.codes_test, whatsapp_code: r.whatsapp_code });
   }
@@ -217,7 +215,8 @@ export default function Candidature({ t, langue, pays, onEnvoye }: {
           {v.pays ? (
             paysOuvert ? (
               <div className="encadre">
-                <VoirPaie t={t} langue={langue} pays={pays} valeur={v.pays} onChoix={choisirPays} />
+                {/* 09/12 (Max) : le tarif du pays choisi plus haut, sans redemander le pays. */}
+                <TarifPays t={t} pays={pays} valeur={v.pays} />
                 <p className="discret">{t("form.payWarning")}</p>
               </div>
             ) : <div className="encadre encadre--alerte"><p>{t("form.closedNote")}</p></div>

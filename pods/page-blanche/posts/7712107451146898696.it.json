@@ -1,0 +1,616 @@
+{
+ "post_id": "7712107451146898696",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 710,
+      "l": 1080,
+      "h": 640,
+      "source": "sources/os_019f847d.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1043
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 19,
+      "y": 555,
+      "l": 1040,
+      "taille": 60,
+      "texte": "se hai paura di iniziare qualcosa nel 2027, fai così",
+      "interligne": 1.08
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 1: scrivi la cosa che ti fa paura come una domanda"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "e se aprissi una mia attività?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 2: sotto, scrivi le 3 cose peggiori che potrebbero davvero succedere"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 440,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "e se aprissi una mia attività?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "scenario peggiore",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "non guadagna niente",
+        "",
+        ""
+       ],
+       [
+        "perdo i miei risparmi",
+        "",
+        ""
+       ],
+       [
+        "la gente pensa che ho fallito",
+        "",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 3: accanto a ognuna, scrivi come la eviteresti"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "e se aprissi una mia attività?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "scenario peggiore",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "evitarlo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "non guadagna niente",
+        "provarci prima nel tempo libero",
+        ""
+       ],
+       [
+        "perdo i miei risparmi",
+        "fissare un limite: 500 €",
+        ""
+       ],
+       [
+        "la gente pensa che ho fallito",
+        "non dirlo a nessuno finché non funziona",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 4: poi come rimedieresti se succede comunque"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "e se aprissi una mia attività?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "scenario peggiore",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "evitarlo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "rimediare",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "non guadagna niente",
+        "provarci prima nel tempo libero",
+        "tornare a un lavoro"
+       ],
+       [
+        "perdo i miei risparmi",
+        "fissare un limite: 500 €",
+        "rimetterli da parte in 6 mesi"
+       ],
+       [
+        "la gente pensa che ho fallito",
+        "non dirlo a nessuno finché non funziona",
+        "tra un anno nessuno se lo ricorda"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 5: scrivi cosa ci guadagni se funziona, anche a metà"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       147
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "se funziona",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "un mio reddito",
+         "align": "centre"
+        },
+        {
+         "texte": "una nuova competenza",
+         "align": "centre"
+        },
+        {
+         "texte": "la prova che ce la faccio",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 6: scrivi quanto ti costa non fare niente"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 430,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       102,
+       120,
+       120,
+       120
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "se non faccio niente",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 mesi",
+         "couleur": "#d63b38"
+        },
+        "stesso lavoro, stesse lamentele"
+       ],
+       [
+        {
+         "texte": "1 anno",
+         "couleur": "#d63b38"
+        },
+        "qualcun altro realizza la mia idea"
+       ],
+       [
+        {
+         "texte": "3 anni",
+         "couleur": "#d63b38"
+        },
+        "ancora «a pianificare»"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 250,
+      "l": 860,
+      "taille": 38,
+      "texte": "tutto qui: la tua paura, un piano per ogni scenario peggiore e il vero prezzo dell'attesa"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 360,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       86,
+       50,
+       108,
+       108,
+       108
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "e se aprissi una mia attività?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "scenario peggiore",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "evitarlo",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "rimediare",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "non guadagna niente",
+        "provarci prima nel tempo libero",
+        "tornare a un lavoro"
+       ],
+       [
+        "perdo i miei risparmi",
+        "fissare un limite: 500 €",
+        "rimetterli da parte in 6 mesi"
+       ],
+       [
+        "la gente pensa che ho fallito",
+        "non dirlo a nessuno finché non funziona",
+        "tra un anno nessuno se lo ricorda"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 858,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       100
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "se funziona",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "un mio reddito",
+         "align": "centre"
+        },
+        {
+         "texte": "una nuova competenza",
+         "align": "centre"
+        },
+        {
+         "texte": "la prova che ce la faccio",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 980,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       56,
+       72,
+       72,
+       72
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "se non faccio niente",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 mesi",
+         "couleur": "#d63b38"
+        },
+        "stesso lavoro, stesse lamentele"
+       ],
+       [
+        {
+         "texte": "1 anno",
+         "couleur": "#d63b38"
+        },
+        "qualcun altro realizza la mia idea"
+       ],
+       [
+        {
+         "texte": "3 anni",
+         "couleur": "#d63b38"
+        },
+        "ancora «a pianificare»"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "la mia paura era rimettermi a studiare. al posto dello scroll: un libro, lunghe passeggiate e l'[[app Sophia]] quando prendo comunque il telefono"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

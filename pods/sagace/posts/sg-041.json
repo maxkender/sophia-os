@@ -24,7 +24,11 @@
   "hr": "Vještine 10/10 koje te pretvaraju u genija",
   "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju",
   "fi": "10/10-taidot, jotka tekevät sinusta neron",
-  "es": "Habilidades 10/10 que te convierten en un genio"
+  "es": "Habilidades 10/10 que te convierten en un genio",
+  "bg": "Умения 10/10, които те превръщат в гений",
+  "et": "Oskused 10/10, mis teevad sinust geeniuse",
+  "lt": "Įgūdžiai 10/10, kurie paverčia tave genijumi",
+  "nl": "Skills 10/10 die je veranderen in een genie"
  },
  "legendes": {
   "fr": "Compétences 10/10 qui te transforment en génie #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -44,7 +48,11 @@
   "hr": "Vještine 10/10 koje te pretvaraju u genija #učinatiktoku #osobnirazvoj #vještine",
   "lv": "Prasmes 10/10, kas tevi pārvērš par ģēniju #mācītiestiktokā #pašattīstība #prasmes",
   "fi": "10/10-taidot, jotka tekevät sinusta neron #opitiktokissa #itsensäkehittäminen #taidot",
-  "es": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Habilidades 10/10 que te convierten en un genio #aprendeentiktok #desarrollopersonal #habilidades",
+  "bg": "Умения 10/10, които те превръщат в гений #учисвтикток #саморазвитие #умения",
+  "et": "Oskused 10/10, mis teevad sinust geeniuse #õpitiktokis #eneseareng #oskused",
+  "lt": "Įgūdžiai 10/10, kurie paverčia tave genijumi #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "Skills 10/10 die je veranderen in een genie #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - T07",
@@ -487,6 +495,102 @@
       "cap": 182
      }
     ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "КОИТО ТЕ",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "ПРЕВРЪЩАТ",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "В ГЕНИЙ",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "MIS TEEVAD",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "SINUST",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GEENIUSE",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "KURIE PAVERČIA",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "TAVE",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "GENIJUMI",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 127
+     },
+     {
+      "t": "DIE JE",
+      "couleur": "noir",
+      "cap": 91
+     },
+     {
+      "t": "VERANDEREN",
+      "couleur": "brun",
+      "cap": 123
+     },
+     {
+      "t": "IN EEN GENIE",
+      "couleur": "noir",
+      "cap": 182
+     }
+    ]
    }
   },
   {
@@ -850,6 +954,86 @@
      "duree": "3:36",
      "avatar": "https://yt3.ggpht.com/7CCM84pByNC1Y4xSKvbmZlk9DcBF1Bjiw3Bww0_Qmxg1G1CZfmmwKfENYh4n0pUUyVnI49o6=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ДА БРОИШ",
+     [
+      {
+       "t": "В ДВОИЧЕН КОД",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RG_tkDgpxIQ",
+     "titre": "Бройни системи - всичко, което трябва да знаете",
+     "chaine": "Progress",
+     "vues": "975 показвания",
+     "date": "преди 7 години",
+     "duree": "15:31",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lZIUcVpuow6ih3biBPzO3_LTz3dC9A4X1xy5yo7cs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LUGEDA",
+     [
+      {
+       "t": "KAHENDSÜSTEEMIS",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "k-dOsKrPu5k",
+     "titre": "Kuidas töötab kahendsüsteem? | R69-1007",
+     "chaine": "Rakett69",
+     "vues": "488 vaatamist",
+     "date": "6 aasta eest",
+     "duree": "10:10",
+     "avatar": "https://yt3.ggpht.com/GRVMixhGLDsLtq75ayCArKreLCBzwX5RbIhOkCXZEBuK4QzeJa3hPLY9LY0O_W7P5ZHqDB_F-hM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SKAIČIUOTI",
+     [
+      {
+       "t": "DVEJETAINE SISTEMA",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-3Q-Z6AjAdg",
+     "titre": "Dvejetainė Sistema",
+     "chaine": "Bitai ir Baitai",
+     "vues": "279 peržiūros",
+     "date": "prieš 2 metus",
+     "duree": "9:19",
+     "avatar": "https://yt3.ggpht.com/XoYRVxf9NHYV-FRRBtaoyeornwFZejFiW5V3cZIc-yT_JVUkz_Dc79doTlTyYTPmMLNkSChJ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "TELLEN",
+     [
+      {
+       "t": "IN BINAIR",
+       "couleur": "#2f6fb5"
+      }
+     ]
+    ],
+    "video": {
+     "id": "TeQH_Bei8iU",
+     "titre": "Binaire getallen omrekenen",
+     "chaine": "Natuurkunde van Helden",
+     "vues": "68K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "5:18",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nbfLTKz5-U2Cr6xDp12Q1RUMTXLqjZjcAhaRrKnrbEtGk=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1212,6 +1396,86 @@
      "date": "hace 2 años",
      "duree": "9:34",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKRxIBJIfdJogx8ZfaWord-96w2CQvJiv1Z_At6ZN3iS4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ДА ЧЕТЕШ",
+     [
+      {
+       "t": "ЕЗИКА НА ТЯЛОТО",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KiRto0Ua_jY",
+     "titre": "ДЕСИСЛАВА ДАМЯНОВА - ИЗКУСТВОТО ДА ЧЕТЕШ ХОРАТА | МЕНСА Podcast [еп.#1]",
+     "chaine": "Академия за Емоционална Интелигентност",
+     "vues": "95 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "58:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k6kNzaQ8WoyxwntvoYkYgZYgtZgK7VCjBYc22UktstIA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LUGEDA",
+     [
+      {
+       "t": "KEHAKEELT",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8ueJIek7PAo",
+     "titre": "Loengusari \"Minutitega emotsioonidest ja kehakeelest\"",
+     "chaine": "Bodylanguageacademy",
+     "vues": "1,1 tuh vaatamist",
+     "date": "1 aasta eest",
+     "duree": "2:48",
+     "avatar": "https://yt3.ggpht.com/Nl8zOhtHMXDthJRL0jqHTGevUZ9pmYZ55dok8digIBOZsSJQd-wRLwe0DKazRWfYQ8WM_RH2yw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "KŪNO KALBĄ",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aaiIWImRD_k",
+     "titre": "Kūno kalba: 5 signalai, kurie išduoda melą ir vidinę įtampą",
+     "chaine": "Artur Lebedenko Trumpai",
+     "vues": "841 peržiūra",
+     "date": "prieš 10 mėnesių",
+     "duree": "8:07",
+     "avatar": "https://yt3.ggpht.com/rA3R30yiS8mxUbrv-PfNG47Tkmf1MF_HuM5c-lW5F0WOaF_REDznosInWPoFMeMKd-1b2Hxews4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "LICHAAMSTAAL",
+     [
+      {
+       "t": "LEZEN",
+       "couleur": "#c04848"
+      }
+     ]
+    ],
+    "video": {
+     "id": "AMcbD4K7m3U",
+     "titre": "Lichaamstaal",
+     "chaine": "Het Klokhuis",
+     "vues": "28K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "8:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lwiN7gEUhzy_BdUjXIANi5M22wb3E7_7BBOi3mD72xUNs=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1595,6 +1859,90 @@
     "sous": [
      "5 min al día"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СТАНЕШ",
+     [
+      {
+       "t": "ХОДЕЩА ЕНЦИКЛОПЕДИЯ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "кратки уроци, написани",
+      "от истински учители."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "OLLA",
+     [
+      {
+       "t": "KÕNDIV ENTSÜKLOPEEDIA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lühikesed tunnid, mille",
+      "kirjutavad päris õpetajad."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAPTI",
+     [
+      {
+       "t": "VAIKŠČIOJANČIA ENCIKLOPEDIJA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "trumpos pamokos, kurias",
+      "rašo tikri mokytojai."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN WANDELENDE",
+     [
+      {
+       "t": "ENCYCLOPEDIE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "korte lessen geschreven",
+      "door echte docenten."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
    }
   },
   {
@@ -1957,6 +2305,86 @@
      "date": "hace 12 años",
      "duree": "9:08",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7joQLWH2yYJAiBpOABKbvEtunho3qhlSbykMjPf6kjNQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ДА ВЛАДЕЕШ",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1_uc99W9GxY",
+     "titre": "Excel за начинаещи в 5 стъпки с Камен Мицев, Excel уроци",
+     "chaine": "Офис академия",
+     "vues": "20 хил. показвания",
+     "date": "преди 3 години",
+     "duree": "11:31",
+     "avatar": "https://yt3.ggpht.com/Bb1KutxCsSxrChZn0Sp4sQ7kSYfUvn2KM5h417SV1VeagqnbHhm8bVYYBc5AffQ9_Le74mqaLg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "KASUTADA",
+     [
+      {
+       "t": "EXCELIT",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "67JOBw36GNE",
+     "titre": "MS Excel (pivot tabel, diagrammid)",
+     "chaine": "Ingrid Maadvere",
+     "vues": "2,1 tuh vaatamist",
+     "date": "8 aasta eest",
+     "duree": "10:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1TuUytCbOjY9YS1wikuPaMIkbS6f4m3kaiMpZvGCTtqY=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "VALDYTI",
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wsSeQI0peHk",
+     "titre": "Excel pirma pamoka",
+     "chaine": "Informacinių Technologijų pamokos",
+     "vues": "17 tūkst. peržiūrų",
+     "date": "prieš 3 metus",
+     "duree": "23:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkyXs4-HoE9q_IZjcdfU273mkf1pHvm7J-UFQtpTT0fwU=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "EXCEL",
+       "couleur": "#1f7a45"
+      }
+     ],
+     "BEHEERSEN"
+    ],
+    "video": {
+     "id": "QFuZGGaK98g",
+     "titre": "Excel voor beginners (deel 1) 💚",
+     "chaine": "OnlineTechTips",
+     "vues": "27K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "25:47",
+     "avatar": "https://yt3.ggpht.com/dwFoWEuZDWiSTN5-fe33qMgQsL8KXZQVSUfiAKZdYniWMVwNQSGPuEkECtftt-07xf9H5u9VGg=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -2321,6 +2749,86 @@
      "duree": "6:00",
      "avatar": "https://yt3.ggpht.com/95HT5QSzrKJcOpDmNZi3__MpTmPrWs2-4APgpfTXqUE1vnwoKzMyBQ3t2kHGcw1sIsnT32DpUWA=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ДА РАЗБИРАШ",
+     [
+      {
+       "t": "ПЕРИОДИЧНАТА ТАБЛИЦА",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aDf2sWQPmDo",
+     "titre": "Периодична система и валентност",
+     "chaine": "Desislava Tsokova",
+     "vues": "15 хил. показвания",
+     "date": "преди 11 години",
+     "duree": "5:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mv31Hcaqnhl50NhgstzceCqXqlChBLnLyrfD7jyE5BB-0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "MÕISTA",
+     [
+      {
+       "t": "PERIOODILISUSTABELIT",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DTwdlVdi1pM",
+     "titre": "Aatomi ehitus ja selle seos perioodilisustabeliga",
+     "chaine": "Tartu Ülikooli teaduskool",
+     "vues": "28 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "19:25",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mG0g0o1oz6PZPiDRLt3Juo4AqjB0CMHKQXLE6ezSLJ2jwT=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SUPRASTI",
+     [
+      {
+       "t": "PERIODINĘ LENTELĘ",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "JaRguRUkbgE",
+     "titre": "PERIODINĖ ELEMENTŲ SISTEMA",
+     "chaine": "Elvyra Ajauskaite",
+     "vues": "1,2 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "11:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBSwdQZHjxlCNpgYJTNvYoIi5lb3j424rFiyImBEB4av8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     "HET PERIODIEK",
+     [
+      {
+       "t": "SYSTEEM SNAPPEN",
+       "couleur": "#7b4fa8"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Gm3wTJO7Ba4",
+     "titre": "Periodiek systeem",
+     "chaine": "Scheikundehulp HAVOVWO",
+     "vues": "35K weergaven",
+     "date": "10 jaar geleden",
+     "duree": "3:44",
+     "avatar": "https://yt3.ggpht.com/exS1RXbGeOD36TFlBTvVHVJ6itHjASvWWYaeERNNtJehEbKPI3E0VxzjmBorgYHyIGtBIYinPhg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2683,6 +3191,86 @@
      "date": "hace 8 años",
      "duree": "6:12",
      "avatar": "https://yt3.ggpht.com/oR9sPa72Ly8N0pGFNtzFLLu3fej1M1UbingnLyJrpQOiU1ooz9iSzDUXSEc3Hu7c2nfk1o3GFA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ДА РЕШАВАШ",
+     [
+      {
+       "t": "ПРОПОРЦИИ",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NDWoKhMWuGk",
+     "titre": "Пропорциите ОБОБЩЕНИЕ",
+     "chaine": "ЗнаМлиБГ",
+     "vues": "104 показвания",
+     "date": "преди 11 месеца",
+     "duree": "8:15",
+     "avatar": "https://yt3.ggpht.com/LdYzb9tKfd8ZTimHvFh44hi6FB7Rw0slOSwmxebHOxvVOb-NvTkqEDP0DCNgmKeaw8gSgsb7=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "et": {
+    "titre": [
+     "LAHENDADA",
+     [
+      {
+       "t": "VÕRDEID",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NA0BoCFzM0U",
+     "titre": "Võrdelise seose graafiku joonestamine",
+     "chaine": "xyz",
+     "vues": "6,6 tuh vaatamist",
+     "date": "4 aasta eest",
+     "duree": "5:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mzZvdJXVwXSpme7IG8I0d2DrlFZC98kKTfZL8OD9lvMQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "lt": {
+    "titre": [
+     "SPRĘSTI",
+     [
+      {
+       "t": "PROPORCIJAS",
+       "couleur": "#e07b28"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RtHK-WVaQOc",
+     "titre": "48 pamoka Proporcija  Pagrindinė proporcijos savybė (Matematika 7 klasei)",
+     "chaine": "MokytS",
+     "vues": "1 tūkst. peržiūrų",
+     "date": "prieš 1 metus",
+     "duree": "2:39",
+     "avatar": "https://yt3.ggpht.com/bAjD-72788qkTn-UmXLy3MGzrDHxjib0r4T3wCTPzmTkxQW5wET-Dbtvg4_qPizVeTQZh1JQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "VERHOUDINGEN",
+       "couleur": "#e07b28"
+      }
+     ],
+     "OPLOSSEN"
+    ],
+    "video": {
+     "id": "zxkRDZq111g",
+     "titre": "Verhoudingstabel: uitleg in 8 makkelijke stappen",
+     "chaine": "Wijzer over de Basisschool",
+     "vues": "96K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "13:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBkSVajihhrDLRD69DEpY5ACmHguI2EVNIBLhyFl17vuY=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

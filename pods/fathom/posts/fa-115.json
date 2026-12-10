@@ -1,0 +1,148 @@
+{
+ "id": "fa-115",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7708411345472916758",
+  "vues": 15000
+ },
+ "titre": {
+  "en": "10/10 Things To Master Before You're 30"
+ },
+ "legendes": {
+  "en": "10/10 Things To Master Before You're 30 #learnontiktok #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7685855697931062034"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Thi gs To Master Before You Are 30 », 15 k vues, 15/11 ; Sophia en plus de leurs 5 étapes, à la place de leur slide Fathomly, mêmes vidéos). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10 THINGS",
+       "bronze": true
+      }
+     ],
+     "TO MASTER",
+     [
+      {
+       "t": "BEFORE YOU'RE 30",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER THE ART",
+     "OF CONVERSATION"
+    ],
+    "video": {
+     "id": "rBjGarODP6I",
+     "titre": "Master The Art Of Conversation (Using Psychology)",
+     "chaine": "Dr Thomas Smithyman",
+     "vues": "1.2M views",
+     "date": "1 year ago",
+     "duree": "19:52",
+     "avatar": "https://yt3.ggpht.com/eE99M9G5eO7EZVqLm7n7jliiat529l7K4aC6vOUrbXvvl4yc_BbmKqaRQhh1dvk6q14I7r-gUA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN A HIGH",
+     "INCOME SKILL"
+    ],
+    "video": {
+     "id": "WDQQ7zatbPQ",
+     "titre": "5 High Income Skills Worth Learning (Before It’s Too Late)",
+     "chaine": "Dean Graziosi",
+     "vues": "40K views",
+     "date": "10 months ago",
+     "duree": "4:25",
+     "avatar": "https://yt3.ggpht.com/EzI5uh6QCc0VQ-RFlLqOPDdPG906cCZJrMItiJY9dEV9S0viFTzXMuuUQH4A9kSkAcG9EDOLkWI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT OF",
+     "EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER YOUR",
+     "FINANCES"
+    ],
+    "video": {
+     "id": "QThz1B8SHmc",
+     "titre": "How To Manage Your Money Like The 1%",
+     "chaine": "Mark Tilbury",
+     "vues": "8.7M views",
+     "date": "1 year ago",
+     "duree": "33:30",
+     "avatar": "https://yt3.ggpht.com/BPc4IMSLYl66XoO5Ueb4N3Tcd1xYLAISjMEHVdJaPV-QeXpeROududxDnsGLqKuQxKpUnXcGZw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MASTER YOUR",
+     "SLEEP"
+    ],
+    "video": {
+     "id": "lIo9FcrljDk",
+     "titre": "Master Your Sleep & Be More Alert When Awake | Huberman Lab Essentials",
+     "chaine": "Andrew Huberman",
+     "vues": "1M views",
+     "date": "2 years ago",
+     "duree": "34:01",
+     "avatar": "https://yt3.ggpht.com/Y8lhyl8aHY42phxwoAwUqwLGDp-z8nmtj3Z7_JB-Oh4yIZ1OFYb-MlJRuz_oygqsYQU-VgGqiOM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO COOK"
+    ],
+    "video": {
+     "id": "T8CK9aIqy20",
+     "titre": "How I would learn to cook if I could start over.",
+     "chaine": "Ethan Chlebowski",
+     "vues": "509K views",
+     "date": "1 year ago",
+     "duree": "17:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nASBGz3OXASRVham6ZgSHJrheFcXNKHtI86bw0QeA9ENc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

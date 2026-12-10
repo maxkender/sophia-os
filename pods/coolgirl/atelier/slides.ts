@@ -67,6 +67,10 @@ export type Zone = {
   italique?: boolean;
   /** Son contour sombre autour des lettres (« 8 psychology concepts », cg-013) : l'épaisseur du trait en px. */
   contour?: number;
+  /** Son texte barré (« Change the way you talk », cg-017) : un trait blanc à mi-hauteur des minuscules. */
+  barre?: boolean;
+  /** Une autre de ses polices (cg-014) : `spartan`, `nunito` ou `caslon` (atelier/polices.ts). */
+  police?: "spartan" | "nunito" | "caslon" | "oran" | "quest" | "corm" | "cormi";
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -579,7 +583,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     if (z.type === "masque" || z.type === "efface") continue;
     const texte = t[z.id];
     if (typeof texte !== "string" || !texte.trim()) throw new Error(`${ou} : texte manquant pour la zone ${z.id}`);
-    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}) };
+    const st = { ...STYLE[z.type], pas: z.pas ?? STYLE[z.type].pas, ...(z.gras && z.type === "titre" ? { police: POLICE.titreGras } : {}), ...(z.italique && z.type === "legende" ? { police: POLICE.legendeItalique } : {}), ...(z.espace !== undefined ? { espace: z.espace } : {}), ...(z.police ? { police: POLICE[z.police] } : {}) };
     const lm = Math.min(L - 40, z.largeur ?? l);
     const r = ajuste(ctx, st, texte, z.taille ?? st.taille, lm, h, `${ou} ${z.id}`);
     police(ctx, st.police, r.taille, st.espace);
@@ -605,6 +609,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
         ctx.restore();
       }
       ctx.fillText(ln, gx, base0 + i * pasL);
+      if (z.barre) ctx.fillRect(gx - r.taille * 0.03, base0 + i * pasL - r.taille * 0.3, w + r.taille * 0.06, Math.max(2, r.taille * 0.055));
       ctx.restore();
     }
     ctx.letterSpacing = "0px";

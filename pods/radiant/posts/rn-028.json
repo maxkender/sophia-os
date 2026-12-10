@@ -29,7 +29,7 @@
   "titre": "son original",
   "url": "https://www.tiktok.com/music/son-original-7695102454219672353"
  },
- "notes": "NON LIVRÉ (09/12) : son titre effacé à la retouche sur le débardeur côtelé laisse des plaques lisses ; à reprendre par recopie décalée du tissu au-dessus, ligne par ligne (méthode de rn-029 : [0, -56], puis [0, -112]…), ses 4 lignes sont plus hautes que celles de rn-029. Remake de son post « healthy meals for work » (17,6 k vues, 30/11, posts prouvés de l’OS) : la couverture en trois photos (bureau en ville, ventre en débardeur gris, ses boîtes à emporter) puis quatre boîtes repas, chacune avec sa phrase et ses étiquettes. SANS IA : ses slides au pixel près, ses textes effacés par retouche et réécrits en Figtree Bold / TikTok Sans dans les 7 langues ; la photo du bas de sa couverture (boîtes au couvercle en relief « EREWHON », une marque) remplacée par une photo de la banque de l’OS (1fceaefe, des boîtes en verre poulet, brocoli, riz). Slide 6 AJOUTÉE : la page Calyra de rn-016.",
+ "notes": "Slide 6 AJOUTÉE : la page Calyra de rn-016.",
  "images": {
   "images/source/7713788945703669031/1.jpg": {
    "source": "sa slide",
@@ -74,7 +74,10 @@
       264,
       84
      ],
-     "efface": "masque"
+     "efface": [
+      0,
+      -130
+     ]
     },
     {
      "id": "c2",
@@ -85,7 +88,10 @@
       212,
       68
      ],
-     "efface": "masque"
+     "efface": [
+      0,
+      -165
+     ]
     },
     {
      "id": "c3",
@@ -96,7 +102,10 @@
       118,
       72
      ],
-     "efface": "masque"
+     "efface": [
+      125,
+      0
+     ]
     },
     {
      "id": "c4",
@@ -136,8 +145,9 @@
       420
      ],
      "align": "gauche",
-     "taille": 66,
-     "pas": 1.48
+     "taille": 64,
+     "pas": 1.4,
+     "graisse": 700
     }
    ],
    "en": {
@@ -182,12 +192,12 @@
       175
      ],
      "taille": 58,
-     "pas": 1.14
+     "pas": 1.14,
+     "trait": 0.03
     },
     {
      "id": "e1",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       47,
       1559,
@@ -196,17 +206,16 @@
      ],
      "ecrire": [
       14.5,
-      1569,
+      1573,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e2",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       260,
       1559,
@@ -215,17 +224,16 @@
      ],
      "ecrire": [
       223.5,
-      1569,
+      1573,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e3",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       467,
       1559,
@@ -234,17 +242,16 @@
      ],
      "ecrire": [
       430.5,
-      1569,
+      1573,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e4",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       664,
       1559,
@@ -253,17 +260,16 @@
      ],
      "ecrire": [
       649.5,
-      1569,
+      1573,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e5",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       881,
       1559,
@@ -272,17 +278,16 @@
      ],
      "ecrire": [
       862.5,
-      1569,
+      1573,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e6",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       37,
       1798,
@@ -291,17 +296,16 @@
      ],
      "ecrire": [
       12.5,
-      1808,
+      1812,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e7",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       250,
       1798,
@@ -310,17 +314,16 @@
      ],
      "ecrire": [
       222.5,
-      1808,
+      1812,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e8",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       443,
       1798,
@@ -329,17 +332,16 @@
      ],
      "ecrire": [
       420.5,
-      1808,
+      1812,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e9",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       656,
       1798,
@@ -348,17 +350,16 @@
      ],
      "ecrire": [
       632.5,
-      1808,
+      1812,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     },
     {
      "id": "e10",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       887,
       1798,
@@ -367,11 +368,11 @@
      ],
      "ecrire": [
       851.5,
-      1808,
+      1812,
       205,
       100
      ],
-     "taille": 29,
+     "taille": 36,
      "pas": 1.22
     }
    ],
@@ -487,12 +488,12 @@
       175
      ],
      "taille": 62,
-     "pas": 1.08
+     "pas": 1.08,
+     "trait": 0.03
     },
     {
      "id": "e1",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       74,
       1454,
@@ -501,17 +502,16 @@
      ],
      "ecrire": [
       17,
-      1464,
+      1468,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e2",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       352,
       1454,
@@ -520,17 +520,16 @@
      ],
      "ecrire": [
       287,
-      1464,
+      1468,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e3",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       601,
       1454,
@@ -539,17 +538,16 @@
      ],
      "ecrire": [
       552,
-      1464,
+      1468,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e4",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       826,
       1454,
@@ -558,17 +556,16 @@
      ],
      "ecrire": [
       811,
-      1464,
+      1468,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e5",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       45,
       1736,
@@ -577,17 +574,16 @@
      ],
      "ecrire": [
       33,
-      1746,
+      1750,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e6",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       344,
       1736,
@@ -596,17 +592,16 @@
      ],
      "ecrire": [
       300,
-      1746,
+      1750,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e7",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       616,
       1736,
@@ -615,17 +610,16 @@
      ],
      "ecrire": [
       543,
-      1746,
+      1750,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     },
     {
      "id": "e8",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       847,
       1736,
@@ -634,11 +628,11 @@
      ],
      "ecrire": [
       798,
-      1746,
+      1750,
       250,
       100
      ],
-     "taille": 36,
+     "taille": 38.9,
      "pas": 1.02
     }
    ],
@@ -740,12 +734,12 @@
       175
      ],
      "taille": 57,
-     "pas": 1.16
+     "pas": 1.16,
+     "trait": 0.03
     },
     {
      "id": "e1",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       91,
       1530,
@@ -754,17 +748,16 @@
      ],
      "ecrire": [
       37,
-      1540,
+      1544,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e2",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       309,
       1530,
@@ -773,17 +766,16 @@
      ],
      "ecrire": [
       295,
-      1540,
+      1544,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e3",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       590,
       1530,
@@ -792,17 +784,16 @@
      ],
      "ecrire": [
       543,
-      1540,
+      1544,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e4",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       850,
       1530,
@@ -811,17 +802,16 @@
      ],
      "ecrire": [
       792,
-      1540,
+      1544,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e5",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       61,
       1761,
@@ -830,17 +820,16 @@
      ],
      "ecrire": [
       38,
-      1771,
+      1775,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e6",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       354,
       1761,
@@ -849,17 +838,16 @@
      ],
      "ecrire": [
       294,
-      1771,
+      1775,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e7",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       620,
       1761,
@@ -868,17 +856,16 @@
      ],
      "ecrire": [
       543,
-      1771,
+      1775,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     },
     {
      "id": "e8",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       850,
       1761,
@@ -887,11 +874,11 @@
      ],
      "ecrire": [
       796,
-      1771,
+      1775,
       250,
       100
      ],
-     "taille": 31,
+     "taille": 39.5,
      "pas": 1.15
     }
    ],
@@ -993,12 +980,12 @@
       175
      ],
      "taille": 66,
-     "pas": 1.06
+     "pas": 1.06,
+     "trait": 0.03
     },
     {
      "id": "e1",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       89,
       1545,
@@ -1007,17 +994,16 @@
      ],
      "ecrire": [
       30,
-      1555,
+      1559,
       250,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e2",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       366,
       1545,
@@ -1026,17 +1012,16 @@
      ],
      "ecrire": [
       291,
-      1555,
+      1559,
       250,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e3",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       629,
       1545,
@@ -1045,17 +1030,16 @@
      ],
      "ecrire": [
       545,
-      1555,
+      1559,
       250,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e4",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       854,
       1545,
@@ -1064,17 +1048,16 @@
      ],
      "ecrire": [
       806,
-      1555,
+      1559,
       250,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e5",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       72,
       1770,
@@ -1083,17 +1066,16 @@
      ],
      "ecrire": [
       28,
-      1780,
+      1784,
       200,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e6",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       284,
       1770,
@@ -1102,17 +1084,16 @@
      ],
      "ecrire": [
       233,
-      1780,
+      1784,
       200,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e7",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       462,
       1770,
@@ -1121,17 +1102,16 @@
      ],
      "ecrire": [
       424,
-      1780,
+      1784,
       200,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e8",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       644,
       1770,
@@ -1140,17 +1120,16 @@
      ],
      "ecrire": [
       623,
-      1780,
+      1784,
       200,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     },
     {
      "id": "e9",
      "type": "etiquette",
-     "graisse": 700,
      "box": [
       874,
       1770,
@@ -1159,11 +1138,11 @@
      ],
      "ecrire": [
       843,
-      1780,
+      1784,
       200,
       100
      ],
-     "taille": 33,
+     "taille": 35.6,
      "pas": 1.15
     }
    ],

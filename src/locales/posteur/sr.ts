@@ -286,7 +286,7 @@ const sr: Record<string, string> = {
   "posts.texteSlide": "Tekst koji ide na sliku",
   "posts.title": "Objave",
   "recreationPosteur.texte": "Tvoj nalog @{{ancien}} zamenjen je nalogom @{{nouveau}} ({{le}}). Napravi @{{nouveau}} na TikToku i pokreni zagrevanje pre nedelje u ponoć: objave se nastavljaju {{lundi}}.",
-  "referral.dashCorps": "Preporuči nekoga ko želi da postane kreator. Ako završi svoju prvu sedmicu objavljivanja, dobijaš 10 $. 10 osoba = 100 $.",
+  "referral.dashCorps": "Preporuči nekoga ko želi da postane kreator. Ako završi svoju prvu sedmicu objavljivanja, dobijaš 5 $. 10 osoba = 50 $.",
   "referral.dashLien": "Otvori preporuke →",
   "referral.dashTitre": "Preporuka kreatora",
   "retour.aideComparer": "Pregledaj oba, slajd po slajd. Povratna informacija je na sledećoj stranici.",

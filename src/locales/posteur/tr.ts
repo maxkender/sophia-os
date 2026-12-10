@@ -331,7 +331,7 @@ const tr: Record<string, string> = {
   "posts.texteSlide": "Fotoğrafa konacak metin",
   "posts.title": "Paylaşımlar",
   "recreationPosteur.texte": "@{{ancien}} hesabın {{le}} tarihinde @{{nouveau}} ile değiştirildi. TikTok'ta @{{nouveau}} hesabını oluştur ve ısınmayı pazar gece yarısından önce başlat: paylaşımların {{lundi}} devam eder.",
-  "referral.dashCorps": "Birini içerik üreticisi olması için öner. İlk paylaşım haftasını tamamlarsa 10 $ alırsın. 10 kişi = 100 $.",
+  "referral.dashCorps": "Birini içerik üreticisi olması için öner. İlk paylaşım haftasını tamamlarsa 5 $ alırsın. 10 kişi = 50 $.",
   "referral.dashLien": "Davetleri aç →",
   "referral.dashTitre": "Üretici davet et",
   "retour.aideComparer": "İkisine de slayt slayt bak. Geri bildirim sonraki sayfada.",

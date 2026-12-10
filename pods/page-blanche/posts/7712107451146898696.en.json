@@ -1,0 +1,616 @@
+{
+ "post_id": "7712107451146898696",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "image",
+      "x": 0,
+      "y": 710,
+      "l": 1080,
+      "h": 640,
+      "source": "sources/os_019f847d.jpg",
+      "boite": [
+       0,
+       650,
+       1760,
+       1043
+      ]
+     },
+     {
+      "t": "texte",
+      "x": 19,
+      "y": 555,
+      "l": 1040,
+      "taille": 60,
+      "texte": "if you're scared to start something in 2027 do this",
+      "interligne": 1.08
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 1: write the thing you're scared of as a question"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "what if i start my own business?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 2: under it, write the 3 worst things that could actually happen"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 440,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "what if i start my own business?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "worst case",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "it makes no money",
+        "",
+        ""
+       ],
+       [
+        "i lose my savings",
+        "",
+        ""
+       ],
+       [
+        "people think i failed",
+        "",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 3: next to each, write how you'd prevent it"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "what if i start my own business?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "worst case",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "prevent it",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "it makes no money",
+        "test it on the side first",
+        ""
+       ],
+       [
+        "i lose my savings",
+        "set a limit: $500",
+        ""
+       ],
+       [
+        "people think i failed",
+        "tell no one until it works",
+        ""
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 4: then how you'd fix it if it happens anyway"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 420,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       112,
+       90,
+       150,
+       150,
+       150
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "what if i start my own business?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "worst case",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "prevent it",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "fix it",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "it makes no money",
+        "test it on the side first",
+        "go back to a job"
+       ],
+       [
+        "i lose my savings",
+        "set a limit: $500",
+        "save it back in 6 months"
+       ],
+       [
+        "people think i failed",
+        "tell no one until it works",
+        "nobody remembers in a year"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 5: write what you get if it works, even halfway"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 450,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       147
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "if it works",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "my own income",
+         "align": "centre"
+        },
+        {
+         "texte": "a new skill",
+         "align": "centre"
+        },
+        {
+         "texte": "proof i can",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 290,
+      "l": 860,
+      "taille": 38,
+      "texte": "step 6: write what doing nothing costs you"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 430,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       102,
+       120,
+       120,
+       120
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "if i do nothing",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 months",
+         "couleur": "#d63b38"
+        },
+        "same job, same complaints"
+       ],
+       [
+        {
+         "texte": "1 year",
+         "couleur": "#d63b38"
+        },
+        "someone else does my idea"
+       ],
+       [
+        {
+         "texte": "3 years",
+         "couleur": "#d63b38"
+        },
+        "still “planning”"
+       ]
+      ],
+      "taille": 27,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "8": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 110,
+      "y": 250,
+      "l": 860,
+      "taille": 38,
+      "texte": "that's it: your fear, a plan for every worst case, and the real price of waiting"
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 360,
+      "colonnes": [
+       287,
+       287,
+       286
+      ],
+      "lignes": [
+       86,
+       50,
+       108,
+       108,
+       108
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "what if i start my own business?",
+         "couleur": "#d63b38",
+         "align": "centre",
+         "taille": 32
+        }
+       ],
+       [
+        {
+         "texte": "worst case",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "prevent it",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "fix it",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        "it makes no money",
+        "test it on the side first",
+        "go back to a job"
+       ],
+       [
+        "i lose my savings",
+        "set a limit: $500",
+        "save it back in 6 months"
+       ],
+       [
+        "people think i failed",
+        "tell no one until it works",
+        "nobody remembers in a year"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 858,
+      "colonnes": [
+       214,
+       264,
+       190,
+       192
+      ],
+      "lignes": [
+       100
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "if it works",
+         "couleur": "#d63b38",
+         "align": "centre"
+        },
+        {
+         "texte": "my own income",
+         "align": "centre"
+        },
+        {
+         "texte": "a new skill",
+         "align": "centre"
+        },
+        {
+         "texte": "proof i can",
+         "align": "centre"
+        }
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     },
+     {
+      "t": "tableau",
+      "x": 110,
+      "y": 980,
+      "colonnes": [
+       258,
+       602
+      ],
+      "lignes": [
+       56,
+       72,
+       72,
+       72
+      ],
+      "cellules": [
+       [
+        {
+         "texte": "if i do nothing",
+         "couleur": "#d63b38",
+         "align": "centre"
+        }
+       ],
+       [
+        {
+         "texte": "6 months",
+         "couleur": "#d63b38"
+        },
+        "same job, same complaints"
+       ],
+       [
+        {
+         "texte": "1 year",
+         "couleur": "#d63b38"
+        },
+        "someone else does my idea"
+       ],
+       [
+        {
+         "texte": "3 years",
+         "couleur": "#d63b38"
+        },
+        "still “planning”"
+       ]
+      ],
+      "taille": 24,
+      "epaisseur": 1.5,
+      "cadre": 4
+     }
+    ]
+   }
+  },
+  "9": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "my own fear was getting back into learning. what replaced my scrolling: a book, long walks, and [[the Sophia app]] when i grab my phone anyway"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

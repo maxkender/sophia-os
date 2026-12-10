@@ -1,0 +1,751 @@
+{
+ "id": "kx-024",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+  "vues": 10000,
+  "publie_le": "2026-10-25",
+  "accroche": "HOW TO GO FROM 4/10 TO A 10/10 GUY"
+ },
+ "titre": {
+  "en": "How to go from 4/10 to a 10/10 guy",
+  "sr": "Kako da sa 4/10 postaneš 10/10",
+  "hu": "Hogyan legyél 4/10-ből 10/10-es srác",
+  "it": "Come passare da 4/10 a un 10/10",
+  "ro": "Cum să treci de la 4/10 la un 10/10",
+  "de": "Wie du von 4/10 zu einem 10/10-Typ wirst",
+  "tr": "Nasıl 4/10'dan 10/10'a çıkılır"
+ },
+ "legendes": {
+  "en": "5 tips to level up your looks 🔥 #GlowUp #SelfImprovement #groomingtips #glowuptips",
+  "sr": "5 saveta da podigneš svoj izgled 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "5 tipp, hogy szintet lépj a kinézeteddel 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "5 consigli per migliorare il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "5 sfaturi ca să-ți îmbunătățești aspectul 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "5 Tipps für ein besseres Aussehen 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Görünümünü geliştirmek için 5 ipucu 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7391531684620356385"
+ },
+ "notes": "Remake de son post « HOW TO GO FROM 4/10 TO A 10/10 GUY » (25/10, 10 k vues, rang 19 du manifeste, en attente jusqu'ici ; 3e de « Posts prouvés à refaire » le 10/12), même musique. SES 6 slides au pixel près, son personnage compris, dans son gabarit « astuce numérotée, avant / après » : ses pastilles rondes gardées (1 à 5), titres en Questrial capitales, explications en Poppins espacée à gauche, « Before / After » traduits. « COCONUT OIL PULLING : supports oral hygiene, reduces bad breath and keeps your teeth cleaner » → « Swish it after brushing, never instead, for fresher breath » (son avant / après de dents gardé, sans promesse de blanchiment) ; « VASELINE FOR LIPS » → « LIP BALM », « DETOX WATER » → « INFUSED WATER (helps you drink more water) » ; marques floutées (Nutiva, Vaseline sur la couverture et la slide 3). Sa case Lookslab (« Where to improve », capture « Face analysis », logo, « LINK IN MY BIO ») devient la case Calyra : « KNOW WHAT YOU EAT », ce qu'on mange se voit sur le visage, la carte calories et macros de l'appli, libellés traduits, et son logo. Textes traduits à la main dans les 7 langues (10/12).",
+ "images": {
+  "images/source/7700627570433297682/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 1
+  },
+  "images/source/7700627570433297682/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 2
+  },
+  "images/source/7700627570433297682/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 3
+  },
+  "images/source/7700627570433297682/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 4
+  },
+  "images/source/7700627570433297682/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 5
+  },
+  "images/source/7700627570433297682/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7700627570433297682",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7700627570433297682/1.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      1165,
+      1030,
+      155,
+      75
+     ]
+    },
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      70,
+      175,
+      1300,
+      595
+     ],
+     "taille": 210
+    }
+   ],
+   "en": {
+    "t": "HOW TO GO\nFROM 4/10 TO\n{A 10/10 GUY}"
+   },
+   "sr": {
+    "t": "KAKO DA\nSA 4/10 POSTANEŠ\n{10/10}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n4/10-BŐL\n{10/10-ES SRÁC}"
+   },
+   "it": {
+    "t": "COME PASSARE\nDA 4/10 A\n{UN 10/10}"
+   },
+   "ro": {
+    "t": "CUM SĂ TRECI\nDE LA 4/10 LA\n{UN 10/10}"
+   },
+   "de": {
+    "t": "WIE DU VON\n4/10 ZU EINEM\n{10/10-TYP} WIRST"
+   },
+   "tr": {
+    "t": "NASIL\n4/10'DAN\n{10/10'A} ÇIKILIR"
+   }
+  },
+  {
+   "image": "images/source/7700627570433297682/2.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      362,
+      900,
+      236,
+      150
+     ]
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      282,
+      240,
+      1140,
+      110
+     ],
+     "taille": 78,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 1.5
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      160,
+      418,
+      1200,
+      160
+     ],
+     "taille": 54,
+     "espace": 2,
+     "align": "gauche",
+     "lignes": 2,
+     "marge": 20,
+     "interligne": 1.35
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "box": [
+      150,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "box": [
+      760,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    }
+   ],
+   "en": {
+    "t": "COCONUT OIL PULLING",
+    "d": "Swish it after brushing, never instead, for fresher breath.",
+    "av": "Before",
+    "ap": "After"
+   },
+   "sr": {
+    "t": "ISPIRANJE KOKOSOVIM ULJEM",
+    "d": "Ispiraj posle pranja zuba, nikad umesto, za svežiji dah.",
+    "av": "Pre",
+    "ap": "Posle"
+   },
+   "hu": {
+    "t": "KÓKUSZOLAJOS ÖBLÍTÉS",
+    "d": "Fogmosás után, nem helyette öblíts vele a frissebb leheletért.",
+    "av": "Előtte",
+    "ap": "Utána"
+   },
+   "it": {
+    "t": "OIL PULLING AL COCCO",
+    "d": "Dopo aver lavato i denti, mai al posto, per un alito più fresco.",
+    "av": "Prima",
+    "ap": "Dopo"
+   },
+   "ro": {
+    "t": "CLĂTIRE CU ULEI DE COCOS",
+    "d": "Clătește după periaj, niciodată în loc, pentru o respirație proaspătă.",
+    "av": "Înainte",
+    "ap": "După"
+   },
+   "de": {
+    "t": "ÖLZIEHEN MIT KOKOSÖL",
+    "d": "Nach dem Zähneputzen, nie statt, für frischeren Atem.",
+    "av": "Vorher",
+    "ap": "Nachher"
+   },
+   "tr": {
+    "t": "HİNDİSTAN CEVİZİ YAĞI",
+    "d": "Fırçaladıktan sonra, yerine değil; daha taze bir nefes için.",
+    "av": "Önce",
+    "ap": "Sonra"
+   }
+  },
+  {
+   "image": "images/source/7700627570433297682/3.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      350,
+      920,
+      215,
+      185
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      1025,
+      1080,
+      82,
+      62
+     ]
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      282,
+      240,
+      1140,
+      110
+     ],
+     "taille": 78,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 1.5
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      160,
+      418,
+      1200,
+      160
+     ],
+     "taille": 54,
+     "espace": 2,
+     "align": "gauche",
+     "lignes": 2,
+     "marge": 20,
+     "interligne": 1.35
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "box": [
+      150,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "box": [
+      760,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    }
+   ],
+   "en": {
+    "t": "LIP BALM",
+    "d": "Locks in moisture, softens dry lips and prevents moisture loss.",
+    "av": "Before",
+    "ap": "After"
+   },
+   "sr": {
+    "t": "BALZAM ZA USNE",
+    "d": "Zadržava vlagu, omekšava suve usne i sprečava isušivanje.",
+    "av": "Pre",
+    "ap": "Posle"
+   },
+   "hu": {
+    "t": "AJAKBALZSAM",
+    "d": "Megtartja a nedvességet, puhítja a száraz ajkat és véd a kiszáradástól.",
+    "av": "Előtte",
+    "ap": "Utána"
+   },
+   "it": {
+    "t": "BURROCACAO",
+    "d": "Trattiene l'idratazione, ammorbidisce le labbra secche e le protegge.",
+    "av": "Prima",
+    "ap": "Dopo"
+   },
+   "ro": {
+    "t": "BALSAM DE BUZE",
+    "d": "Păstrează hidratarea, înmoaie buzele uscate și previne deshidratarea.",
+    "av": "Înainte",
+    "ap": "După"
+   },
+   "de": {
+    "t": "LIPPENBALSAM",
+    "d": "Hält Feuchtigkeit, macht trockene Lippen weich und schützt sie.",
+    "av": "Vorher",
+    "ap": "Nachher"
+   },
+   "tr": {
+    "t": "DUDAK BALMI",
+    "d": "Nemi hapseder, kuru dudakları yumuşatır ve kurumayı önler.",
+    "av": "Önce",
+    "ap": "Sonra"
+   }
+  },
+  {
+   "image": "images/source/7700627570433297682/4.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      165,
+      630,
+      620,
+      615
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      620,
+      645,
+      215,
+      215
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      180,
+      690,
+      600,
+      450
+     ]
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      282,
+      240,
+      1140,
+      110
+     ],
+     "taille": 78,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 1.5
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      160,
+      418,
+      1200,
+      160
+     ],
+     "taille": 54,
+     "espace": 2,
+     "align": "gauche",
+     "lignes": 2,
+     "marge": 20,
+     "interligne": 1.35
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "box": [
+      150,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "box": [
+      760,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    }
+   ],
+   "en": {
+    "t": "KNOW WHAT YOU EAT",
+    "d": "What you eat shows on your face. The Calyra app shows what's in your meal from one photo.",
+    "av": "Before",
+    "ap": "After",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "ZNAJ ŠTA JEDEŠ",
+    "d": "Ono što jedeš vidi se na licu. Aplikacija Calyra ti sa jedne slike pokaže šta je u obroku.",
+    "av": "Pre",
+    "ap": "Posle",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "TUDD, MIT ESZEL",
+    "d": "Amit eszel, az arcodon is látszik. A Calyra alkalmazás egy fotóból megmutatja, mi van az ételedben.",
+    "av": "Előtte",
+    "ap": "Utána",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "SAPPI COSA MANGI",
+    "d": "Quello che mangi si vede sul viso. L'app Calyra ti mostra cosa c'è nel piatto da una foto.",
+    "av": "Prima",
+    "ap": "Dopo",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "ȘTII CE MĂNÂNCI",
+    "d": "Ce mănânci se vede pe față. Aplicația Calyra îți arată ce e în farfurie dintr-o poză.",
+    "av": "Înainte",
+    "ap": "După",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "WISSE, WAS DU ISST",
+    "d": "Was du isst, sieht man im Gesicht. Die Calyra-App zeigt dir per Foto, was in deinem Essen steckt.",
+    "av": "Vorher",
+    "ap": "Nachher",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "NE YEDİĞİNİ BİL",
+    "d": "Ne yediğin yüzüne yansır. Calyra uygulaması tek fotoğrafla tabağında ne olduğunu gösterir.",
+    "av": "Önce",
+    "ap": "Sonra",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7700627570433297682/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      282,
+      240,
+      1140,
+      110
+     ],
+     "taille": 78,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 1.5
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      160,
+      418,
+      1200,
+      160
+     ],
+     "taille": 54,
+     "espace": 2,
+     "align": "gauche",
+     "lignes": 2,
+     "marge": 20,
+     "interligne": 1.35
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "box": [
+      150,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "box": [
+      760,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    }
+   ],
+   "en": {
+    "t": "INFUSED WATER",
+    "d": "Helps you drink more water and stay hydrated.",
+    "av": "Before",
+    "ap": "After"
+   },
+   "sr": {
+    "t": "VODA SA VOĆEM",
+    "d": "Pomaže da piješ više vode i ostaneš hidriran.",
+    "av": "Pre",
+    "ap": "Posle"
+   },
+   "hu": {
+    "t": "ÍZESÍTETT VÍZ",
+    "d": "Segít több vizet inni és hidratált maradni.",
+    "av": "Előtte",
+    "ap": "Utána"
+   },
+   "it": {
+    "t": "ACQUA AROMATIZZATA",
+    "d": "Ti aiuta a bere più acqua e a restare idratato.",
+    "av": "Prima",
+    "ap": "Dopo"
+   },
+   "ro": {
+    "t": "APĂ CU FRUCTE",
+    "d": "Te ajută să bei mai multă apă și să rămâi hidratat.",
+    "av": "Înainte",
+    "ap": "După"
+   },
+   "de": {
+    "t": "FRUCHTWASSER",
+    "d": "Hilft dir, mehr Wasser zu trinken und hydriert zu bleiben.",
+    "av": "Vorher",
+    "ap": "Nachher"
+   },
+   "tr": {
+    "t": "MEYVELİ SU",
+    "d": "Daha çok su içmeni ve susuz kalmamanı sağlar.",
+    "av": "Önce",
+    "ap": "Sonra"
+   }
+  },
+  {
+   "image": "images/source/7700627570433297682/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      282,
+      240,
+      1140,
+      110
+     ],
+     "taille": 78,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 1.5
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      160,
+      418,
+      1200,
+      160
+     ],
+     "taille": 54,
+     "espace": 2,
+     "align": "gauche",
+     "lignes": 2,
+     "marge": 20,
+     "interligne": 1.35
+    },
+    {
+     "id": "av",
+     "type": "texte",
+     "box": [
+      150,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    },
+    {
+     "id": "ap",
+     "type": "texte",
+     "box": [
+      760,
+      1605,
+      530,
+      85
+     ],
+     "taille": 66,
+     "police": "questrial",
+     "lignes": 1,
+     "gras": 1
+    }
+   ],
+   "en": {
+    "t": "CASTOR OIL",
+    "d": "Conditions brow hairs and keeps them looking groomed.",
+    "av": "Before",
+    "ap": "After"
+   },
+   "sr": {
+    "t": "RICINUSOVO ULJE",
+    "d": "Neguje obrve i održava ih urednim.",
+    "av": "Pre",
+    "ap": "Posle"
+   },
+   "hu": {
+    "t": "RICINUSOLAJ",
+    "d": "Ápolja a szemöldökszálakat és rendezetten tartja őket.",
+    "av": "Előtte",
+    "ap": "Utána"
+   },
+   "it": {
+    "t": "OLIO DI RICINO",
+    "d": "Nutre i peli delle sopracciglia e li mantiene in ordine.",
+    "av": "Prima",
+    "ap": "Dopo"
+   },
+   "ro": {
+    "t": "ULEI DE RICIN",
+    "d": "Hrănește firele sprâncenelor și le păstrează îngrijite.",
+    "av": "Înainte",
+    "ap": "După"
+   },
+   "de": {
+    "t": "RIZINUSÖL",
+    "d": "Pflegt die Brauenhärchen und hält sie gepflegt.",
+    "av": "Vorher",
+    "ap": "Nachher"
+   },
+   "tr": {
+    "t": "HİNT YAĞI",
+    "d": "Kaş tellerini besler ve düzenli görünmesini sağlar.",
+    "av": "Önce",
+    "ap": "Sonra"
+   }
+  }
+ ]
+}

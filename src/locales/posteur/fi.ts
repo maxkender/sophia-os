@@ -331,7 +331,7 @@ const fi: Record<string, string> = {
   "posts.texteSlide": "Kuvaan laitettava teksti",
   "posts.title": "Postaukset",
   "recreationPosteur.texte": "Tilisi @{{ancien}} korvattiin tilillä @{{nouveau}} {{le}}. Luo @{{nouveau}} TikTokiin ja aloita lämmittely ennen sunnuntain keskiyötä: postauksesi jatkuvat {{lundi}}.",
-  "referral.dashCorps": "Suosittele jotakuta sisällöntuottajaksi. Jos hän suorittaa ensimmäisen postausviikkonsa, saat 10 $. 10 henkilöä = 100 $.",
+  "referral.dashCorps": "Suosittele jotakuta sisällöntuottajaksi. Jos hän suorittaa ensimmäisen postausviikkonsa, saat 5 $. 10 henkilöä = 50 $.",
   "referral.dashLien": "Avaa suosittelut →",
   "referral.dashTitre": "Suosittele sisällöntuottajaa",
   "retour.aideComparer": "Selaa molemmat dia kerrallaan. Palaute on seuraavalla sivulla.",

@@ -10978,7 +10978,7 @@ export const en = {
       mesVide: "No proposals yet.",
       dashTitre: "Creator referral",
       dashCorps:
-        "Recommend someone to become a creator. If they complete their first week of posting, you receive $10. 10 people = $100.",
+        "Recommend someone to become a creator. If they complete their first week of posting, you receive $5. 10 people = $50.",
       dashLien: "Open referral →",
       parrain: "Referred by",
       recuLe: "Received",

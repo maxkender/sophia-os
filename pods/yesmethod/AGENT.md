@@ -27,7 +27,7 @@ rejette est validée toute seule **1 h** après son dépôt (0881).
 1. `npm run veille` (une fois par semaine, ou `-- --top 40`) relève ses posts et garde leurs slides ; `npm run source -- <id du post>` les copie dans `images/source/<post>/<n>.jpg` (1080 × 1350).
 2. Pour chaque slide : `npm run zones -- images/source/<post>/<n>.jpg` repère ses blocs de pastilles roses et estime la taille de leur texte (aperçu `sortie/zones/…` avec une grille, À REGARDER) ; sa flèche rose en bas à droite n'est pas une pastille.
 3. Écris le post : `format: "remake"`, `source`, `titre` et `legendes` par langue (sans Calyra ni @, des hashtags de la langue), `musique` (la sienne, le manifeste donne son id), `images` (chaque slide : `{ source, url de son post, slide }`), `notes`, puis `slides` : `{ image, zones: [{ id, type, box, taille, pas, largeur }], en: { <id>: "texte" }, … }` ; sa slide de méthode passe au milieu avec la zone `calyra` et `carte` (calories, protéines, lipides, glucides) dans chaque langue. En anglais, `\n` reprend ses retours à la ligne.
-4. Types de zones : `pastille` (ses pastilles : `taille` du texte, `pas` entre deux lignes, `largeur` d'une ligne au plus), `calyra` (le panneau blanc, la carte et le logo), `efface` (une zone rendue à son fond), `image` (une photo de la banque, `src`), `flou`. Nos pastilles couvrent toujours les siennes : plus larges sur les mêmes rangées, réparties sur toute sa hauteur.
+4. Types de zones : `pastille` (ses pastilles : `taille` du texte, `pas` entre deux lignes, `largeur` d'une ligne au plus ; `couleur` d'un texte qui n'est pas noir, `accent` + `*mot*` pour ses mots surlignés), `calyra` (le panneau blanc, la carte et le logo), `efface` (une zone rendue à son fond ; `encre: true` ne repeint que ses lettres noires, la photo voisine reste intacte), `image` (une photo de la banque, `src`), `flou`. Nos pastilles couvrent toujours les siennes : plus larges sur les mêmes rangées, réparties sur toute sa hauteur.
 
 ## Ses slides de texte (depuis le 07/12)
 
@@ -43,6 +43,7 @@ Lance `npm install` une fois par session. `livrer`, `etat`, `boite` et `photos` 
 | Commande | Effet |
 | --- | --- |
 | `npm run veille` | Relève ses posts en direct (Apify), en fait des planches et garde leurs slides en taille réelle. Budget : 1 $ par semaine glissante. |
+| `npm run veille -- --urls <liens> --jours 3000` | Ses posts précis (paliers 5 k et 3 k : la boîte n'en montre que 15) ; les slides passent par Apify (le CDN de TikTok est fermé, 09/12). |
 | `npm run source -- <id>` | Copie ses slides d'un post dans `images/source/<id>/<n>.jpg`. |
 | `npm run zones -- <slide>` / `-- <ym-NNN> <n>` | Repère ses pastilles ; ou trace les zones du post sur sa slide rendue. |
 | `npm run photos -- "pasta"` / `-- --garder <id> <nom>` | Cherche dans la banque de l'OS (planche à regarder), puis garde la photo choisie dans `images/banque/`. |

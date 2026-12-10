@@ -23,7 +23,7 @@ export const H = 1440;
 const ENCRE = "#111111";
 const ICONE_SOPHIA = "assets/sophia/icone.jpg";
 
-export type TypeSlide = "couverture" | "element" | "sophia" | "fin";
+export type TypeSlide = "couverture" | "element" | "sophia" | "liste" | "fin";
 export type Cadrage = { x?: number; y?: number };
 /** Une photo d'élément : `format` paysage (4:3, par défaut), carre, portrait (3:4). */
 export type Photo = { image: string; format?: "paysage" | "carre" | "portrait"; cadrage?: Cadrage };
@@ -35,10 +35,18 @@ export type Slide = {
   photos?: (Photo | PhotoCouverture)[];
   /** La couverture : le centre du titre (296 par défaut, à gauche comme chez elle) et sa première ligne. */
   titre?: { cx?: number; base?: number };
+  /** « liste » : la mise en page des listes de 50 de @growing.diaries (couverture à une photo,
+   * slide Sophia centrée sur son logo). Absent : le style @polytay. */
+  mise?: "liste";
+  /** Une liste : des cases rondes devant chaque point (ses listes « 50 things… instead of scrolling »). */
+  cases?: boolean;
   [langue: string]: unknown;
 };
 
-export type TexteCouverture = { titre: string };
+export type TexteCouverture = { titre: string; sous?: string };
+/** Une liste : son titre (« your mind »), sa plage (« 1–10 »), dix points « 1. read 12 books »,
+ * chacun avec une petite ligne grise dessous (facultative). */
+export type TexteListe = { titre: string; plage: string; points: { t: string; s?: string }[] };
 export type TexteElement = { titre: string; paragraphes: string[] };
 export type TexteFin = { lignes?: [string, string] };
 
@@ -73,8 +81,12 @@ export const photosSlide = (s: Slide): string[] => (s.photos ?? []).map((p) => p
 const FIN_DEFAUT: [string, string] = ["thank you for watching", "save & follow"];
 export function textesSlide(s: Slide, langue: string): string {
   const c = contenu<Record<string, unknown>>(s, langue);
-  if (s.type === "couverture") return (c as TexteCouverture).titre.replace(/\n/g, " ");
+  if (s.type === "couverture") return [(c as TexteCouverture).titre.replace(/\n/g, " "), (c as TexteCouverture).sous].filter(Boolean).join(" — ");
   if (s.type === "fin") return ((c as TexteFin).lignes ?? FIN_DEFAUT).join(" — ");
+  if (s.type === "liste") {
+    const t = c as TexteListe;
+    return [t.titre, ...t.points.map((p) => (p.s ? `${p.t} (${p.s})` : p.t))].join(" — ");
+  }
   const t = c as TexteElement;
   return [t.titre, ...t.paragraphes].join(" — ");
 }
@@ -177,6 +189,131 @@ async function element(ctx: Ctx, s: Slide, c: TexteElement, sophia: boolean) {
   if (y - ELEMENT.texte.pas > ELEMENT.texte.fin) throw new Error(`« ${c.titre} » : texte trop long (dernière ligne à y = ${y - ELEMENT.texte.pas}) : raccourcis`);
 }
 
+
+// --- Les listes de 50 (@growing.diaries, relevé du 10/12) ----------------------------
+// Ses slides (1200 × 1500, ramenées à nos 1080 × 1440) : marges de 50 px ; le titre
+// de section (« your mind ») en haut à gauche, la plage (« 1–10 ») en gris à droite ;
+// deux photos côte à côte (4:2,5 environ) ; puis deux colonnes de cinq points
+// (« 1. read 12 books », une petite ligne grise dessous), ou des cases rondes devant
+// chaque point. La couverture : le titre en haut à gauche, une photo, une légende
+// grise. La slide de l'appli (chez elle, des captures) devient la slide Sophia :
+// son LOGO, une photo de la banque, deux phrases.
+
+const GRIS = "#7a7a7a";
+const LISTE = {
+  marge: 50,
+  titre: { taille: 52, base: 190 },
+  plage: { taille: 32 },
+  photos: { y: 240, h: 320, ecart: 16 },
+  points: { y: 660, pas: 128, colonne: 482, ecart: 16, taille: 33, sous: 26, entre: 40, case: 15 },
+} as const;
+
+async function liste(ctx: Ctx, s: Slide, c: TexteListe) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 2) throw new Error(`liste « ${c.titre} » : deux photos`);
+  if (c.points.length !== 10) throw new Error(`liste « ${c.titre} » : dix points`);
+  const m = LISTE.marge;
+  ctx.fillStyle = ENCRE;
+  ctx.textAlign = "left";
+  ctx.font = `${LISTE.titre.taille}px "${POLICE.texte}"`;
+  ctx.fillText(c.titre, m, LISTE.titre.base);
+  const largeurTitre = ctx.measureText(c.titre).width;
+  ctx.fillStyle = GRIS;
+  ctx.textAlign = "right";
+  ctx.font = `${LISTE.plage.taille}px "${POLICE.texte}"`;
+  ctx.fillText(c.plage, L - m, LISTE.titre.base - 10);
+  if (m + largeurTitre > L - m - ctx.measureText(c.plage).width - 30) throw new Error(`liste « ${c.titre} » : titre trop long`);
+  const lp = (L - 2 * m - LISTE.photos.ecart) / 2;
+  for (const [i, p] of photos.entries()) remplir(ctx, await image(p.image), m + i * (lp + LISTE.photos.ecart), LISTE.photos.y, lp, LISTE.photos.h, p.cadrage);
+  const P = LISTE.points;
+  const decal = s.cases ? P.entre : 0;
+  // Avec une ligne grise sous chaque point, ses titres sont plus petits (27 px chez elle) : 30 px.
+  const taille = c.points.some((p) => p.s) ? 30 : P.taille;
+  for (const [i, p] of c.points.entries()) {
+    const x = m + (i < 5 ? 0 : P.colonne + P.ecart);
+    const y = P.y + (i % 5) * P.pas;
+    const largeur = P.colonne - decal - 10;
+    if (s.cases) {
+      ctx.strokeStyle = "#b5b5b5";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.arc(x + P.case, y - 11, P.case, 0, 2 * Math.PI);
+      ctx.stroke();
+    }
+    ctx.fillStyle = ENCRE;
+    ctx.textAlign = "left";
+    ctx.font = `${taille}px "${POLICE.texte}"`;
+    const l1 = couper(ctx, p.t, largeur);
+    const maxT = p.s ? 1 : 2;
+    if (l1.length > maxT) throw new Error(`liste « ${c.titre} » : « ${p.t} » tient en ${maxT} ligne(s) au plus`);
+    for (const [k, l] of l1.entries()) ctx.fillText(l, x + decal, y + k * 40);
+    if (p.s) {
+      ctx.fillStyle = GRIS;
+      ctx.font = `${P.sous}px "${POLICE.texte}"`;
+      if (ctx.measureText(p.s).width > largeur) throw new Error(`liste « ${c.titre} » : « ${p.s} » trop long`);
+      ctx.fillText(p.s, x + decal, y + 44);
+    }
+  }
+}
+
+/** Sa couverture : le titre en haut à gauche (deux lignes), une photo, une légende grise. */
+const COUV_LISTE = { x: 100, titre: { taille: 50, base: 330, pas: 66 }, photo: { y: 470, l: 680, h: 540 }, sous: { taille: 30, ecart: 62 } } as const;
+async function couvertureListe(ctx: Ctx, s: Slide, c: TexteCouverture) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("couverture (liste) : une photo");
+  const C = COUV_LISTE;
+  ctx.fillStyle = ENCRE;
+  ctx.textAlign = "left";
+  ctx.font = `${C.titre.taille}px "${POLICE.texte}"`;
+  const lignes = c.titre.split("\n");
+  if (lignes.length > 3) throw new Error("couverture (liste) : trois lignes au plus");
+  for (const [i, l] of lignes.entries()) {
+    if (ctx.measureText(l).width > L - 2 * C.x) throw new Error(`couverture (liste) : « ${l} » déborde`);
+    ctx.fillText(l, C.x, C.titre.base + (i - (lignes.length - 2)) * C.titre.pas);
+  }
+  const yp = C.photo.y;
+  remplir(ctx, await image(photos[0].image), C.x, yp, C.photo.l, C.photo.h, photos[0].cadrage);
+  if (c.sous) {
+    ctx.fillStyle = GRIS;
+    ctx.font = `${C.sous.taille}px "${POLICE.texte}"`;
+    let y = yp + C.photo.h + C.sous.ecart;
+    for (const l of couper(ctx, c.sous, C.photo.l)) {
+      ctx.fillText(l, C.x, y);
+      y += 42;
+    }
+  }
+}
+
+/** La slide Sophia des listes : un titre centré, son LOGO, une photo, deux phrases. */
+async function sophiaListe(ctx: Ctx, s: Slide, c: TexteElement) {
+  const photos = (s.photos ?? []) as Photo[];
+  if (photos.length !== 1) throw new Error("slide Sophia (liste) : une photo");
+  ctx.fillStyle = ENCRE;
+  ctx.textAlign = "center";
+  ctx.font = `46px "${POLICE.texte}"`;
+  const t = couper(ctx, c.titre, 900);
+  if (t.length > 1) throw new Error(`slide Sophia (liste) : « ${c.titre} » tient en une ligne`);
+  ctx.fillText(c.titre, L / 2, 190);
+  const lg = 250;
+  ctx.save();
+  rectArrondi(ctx, (L - lg) / 2, 250, lg, lg, lg * 0.2237);
+  ctx.clip();
+  ctx.drawImage(await image(ICONE_SOPHIA), (L - lg) / 2, 250, lg, lg);
+  ctx.restore();
+  remplir(ctx, await image(photos[0].image), 190, 550, 700, 420, photos[0].cadrage);
+  ctx.font = `33px "${POLICE.texte}"`;
+  let y = 1050;
+  for (const [k, p] of c.paragraphes.entries()) {
+    ctx.fillStyle = k === 0 ? ENCRE : GRIS;
+    for (const l of couper(ctx, p, 820)) {
+      ctx.fillText(l, L / 2, y);
+      y += 50;
+    }
+    y += 20;
+  }
+  if (y - 70 > 1390) throw new Error("slide Sophia (liste) : texte trop long");
+}
+
 // --- La couverture et la fin -------------------------------------------------------
 
 /** Ses mesures (« hobbies that make you / impossible to bore ») : la grande photo à
@@ -231,9 +368,10 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   ctx.textBaseline = "alphabetic";
   const c = contenu<Record<string, unknown>>(s, langue);
   if (!c) throw new Error(`${post.id} : slide ${s.type} sans texte en ${langue}`);
-  if (s.type === "couverture") await couverture(ctx, s, c as TexteCouverture);
+  if (s.type === "couverture") await (s.mise === "liste" ? couvertureListe(ctx, s, c as TexteCouverture) : couverture(ctx, s, c as TexteCouverture));
   else if (s.type === "element") await element(ctx, s, c as TexteElement, false);
-  else if (s.type === "sophia") await element(ctx, s, c as TexteElement, true);
+  else if (s.type === "sophia") await (s.mise === "liste" ? sophiaListe(ctx, s, c as TexteElement) : element(ctx, s, c as TexteElement, true));
+  else if (s.type === "liste") await liste(ctx, s, c as TexteListe);
   else if (s.type === "fin") fin(ctx, c as TexteFin);
   else throw new Error(`type de slide inconnu : ${s.type}`);
   return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));

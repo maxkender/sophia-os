@@ -1,0 +1,130 @@
+{
+ "id": "fa-113",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7704422362896157955",
+  "vues": 27300
+ },
+ "titre": {
+  "en": "Nerdy Hobby Ideas You Can Start"
+ },
+ "legendes": {
+  "en": "Nerdy Hobby Ideas You Can Start #learnontiktok #skills #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« Nerdy Hobby Ideas You Can Start », 27,3 k vues, 04/11 ; leur 3e loisir (la météo) devient la carte Sophia, 5 étapes comme chez eux ; « ancestors » : Ancestry Aimee à la place de la vidéo UsefulCharts, dont la miniature aligne des logos de marques). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "NERDY",
+       "bronze": true
+      }
+     ],
+     "HOBBY IDEAS",
+     [
+      {
+       "t": "YOU CAN START",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SOLVE",
+     "CRIMES"
+    ],
+    "video": {
+     "id": "CXIxwQ_oZ74",
+     "titre": "Detective Skills Test #1 - CSI Exam - See if You're a Good Detective in 2 Minutes",
+     "chaine": "Unsolved Case Files",
+     "vues": "240K views",
+     "date": "5 years ago",
+     "duree": "1:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n_Y_NVOqaEbTNuqBT1csSMJmOrHiQgScL3haJ3SxcQhA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TRACE YOUR",
+     "ANCESTORS"
+    ],
+    "video": {
+     "id": "5dljcxflE3c",
+     "titre": "How to Build a Family Tree & Begin your Genealogy Adventure - Important Do’s & Don’ts",
+     "chaine": "Ancestry Aimee",
+     "vues": "14K views",
+     "date": "4 years ago",
+     "duree": "13:54",
+     "avatar": "https://yt3.ggpht.com/4_N9OM3jm5Fp3NP527SBtYEfSPnlj8Eso-vK95B3iEojcaxvIhU7qiP_ka3doL09sG_5Skzj0tI=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "FORECAST THE",
+     "WEATHER"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "ARCHEOLOGY"
+    ],
+    "video": {
+     "id": "SLKs6XmoFow",
+     "titre": "How to get started in archaeology (even with no experience)",
+     "chaine": "The Archaeologist's Notebook",
+     "vues": "13K views",
+     "date": "2 months ago",
+     "duree": "20:03",
+     "avatar": "https://yt3.ggpht.com/mJu_2-cFfCmfOJNqGOS7SPrHmCuqyZEH_td3qp2QoFwqI3HBMOyTqBLdYwuoCEbNiibwZ2GTEQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "STUDY",
+     "LANGUAGES"
+    ],
+    "video": {
+     "id": "E6588DlZW-c",
+     "titre": "learning a new language is easy, actually",
+     "chaine": "easy, actually",
+     "vues": "4.3M views",
+     "date": "2 years ago",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/csTvPwNzaRWgjuVp1jwDhSe77wBZ3crmPihkrvybd217xnB5IrkgMKW7KmGw0oVS9E6ekpY0=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

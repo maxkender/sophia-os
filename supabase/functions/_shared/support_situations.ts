@@ -11,7 +11,8 @@ export type CleSituation =
   | "contenu_langue" | "contenu_texte_integre" | "contenu_police" | "contenu_texte_faux" | "contenu_hors_sujet" | "son_indisponible" | "petite_liberte"
   | "commentaires" | "frais_ruul" | "ruul_deux_comptes" | "pas_freelance" | "test_app" | "bon_avis" | "nom_compte" | "rien_prevu"
   | "assistant_boucle" | "reactiver_2e_compte" | "contenu_filigrane" | "contenu_rtl"
-  | "frais_mellow" | "mellow_deux_comptes" | "pas_freelance_mellow";
+  | "frais_mellow" | "mellow_deux_comptes" | "pas_freelance_mellow"
+  | "haute_qualite" | "impots_statut";
 
 export interface SituationFixe {
   cle: CleSituation;
@@ -56,6 +57,10 @@ export const TEXTES_SITUATIONS = {
   frais_mellow: TEXTES_MELLOW.frais,
   mellow_deux_comptes: TEXTES_MELLOW.deux_comptes,
   pas_freelance_mellow: "No need to be a freelancer, Mellow pays you as an individual. Just finish your Mellow setup.",
+  /** 09/12 (Max) : l'option « Turn on high-quality upload » (annonce du 07/12) n'existe ni pour les diaporamas photo ni sur ordinateur. */
+  haute_qualite: "For photo posts TikTok has no high-quality switch, so there's nothing to turn on: just check that Data Saver is off (Settings and privacy → Data Saver) and keep posting as usual.",
+  /** 09/12 (Max) : salarié ou pas, impôts (ANAF…) : indépendant, la déclaration suit les règles de son pays. */
+  impots_statut: "You work as an independent contractor, not as an employee. Declaring this income and paying any tax on it follows your country's rules and is up to you.",
 } as const;
 
 // 22/11 (Max) : un posteur Ruul à 2 comptes TikTok croit devoir ouvrir un 2e compte Ruul (2e email, 2e vérification).
@@ -93,6 +98,18 @@ const FILIGRANE = /\bwater\s?-?marks?\b|\blogos?\s+(of|from)\s+(an?\s+|the\s+)?(
 const RTL = /\b(hebrew|arabic|farsi|persian|urdu|right[\s-]+to[\s-]+left|rtl|from\s+right\s+to\s+left)\b|עברית|العربية/i;
 const RTL_SUJET = /\b(text|place|placement|position|spot|side|icons?|hidden|covered|feedback|example|left|right|layout|align)/i;
 
+// 09/12 (Max) : « where is the Turn on high-quality upload option? » (annonce du 07/12) : pas d'option pour les diaporamas photo
+// ni sur ordinateur. Une formule nette suffit (« high-quality upload », « upload quality », « HQ ») ; « haute qualité » seule
+// demande un mot d'option, d'activation ou d'envoi à côté.
+const HAUTE_QUALITE_NETTE = /\bhigh[\s-]*quality\s+(upload|option|setting|switch|toggle|button|mode)|\bupload(ing)?\s+(in\s+)?(high[\s-]*quality|hq)\b|\bupload\s+quality|\bhq\s+(upload|option|setting|mode|switch|toggle)|\b(turn|switch)\s+on\s+(the\s+)?(hq|high[\s-]*quality)|qualit[ée]\s+(d'|de\s+)(importation|t[ée]l[ée]chargement|l'upload|upload|publication)|calidad\s+de\s+(subida|carga)|qualit[àa]\s+(di\s+)?(caricamento|upload)|upload-?qualit[äa]t|qualidade\s+(de|do)\s+(upload|envio|carregamento)|calitate[a]?\s+(la\s+)?(înc[ăa]rc[ăa]rii|[îi]nc[ăa]rcare|upload)|y[üu]kleme\s+kalitesi|felt[öo]lt[ée]si\s+min[őo]s[ée]g|kvalitet\s+(otpremanja|postavljanja|upload)/i;
+const HAUTE_QUALITE = /\bhigh[\s-]*quality\b|\bhq\b|haute\s+qualit[ée]|alta\s+(calidad|qualit[àa]|qualidade)|hoh(e|er|en)\s+qualit[äa]t|hochwertig|calitate\s+([îi]nalt[ăa]|superioar[ăa])|[îi]nalt[ăa]\s+calitate|y[üu]ksek\s+kalite|magas\s+min[őo]s[ée]g|j[óo]\s+min[őo]s[ée]g|visok(i|og|om)?\s+kvalitet/i;
+const HAUTE_QUALITE_SUJET = /\b(upload|option|setting|switch|toggle|button|turn\s+on|enable|activate|where|find|announcement|desktop|computer|pc|laptop)|option|param[èe]tre|r[ée]glage|activer|\bo[ùu](?![a-z])|importer|t[ée]l[ée]charg|opci[óo]n|activar|d[óo]nde|subir|opzione|impostazion|attivar|\bdove\b|caricar|einstellung|aktivier|\bwo\b|hochlad|op[çc][ãa]o|ativar|\bonde\b|carregar|enviar|op[țt]iun|set[ăa]r|activa|\bunde\b|[îi]nc[ăa]rc|se[çc]enek|ayar|nerede|y[üu]kle|opci[óo]|be[áa]ll[íi]t|bekapcsol|\bhol\b|felt[öo]lt|opcij|pode[šs]avanj|uklju[čc]|\bgde\b|\bgdje\b|otprem|postavi/i;
+
+// 09/12 (Max) : salarié ou pas, impôts à payer soi-même (ANAF, « impozit », « Steuern », « impuestos »…).
+const IMPOTS = /\btaxes\b|\b(pay|paying|declare|declaring|owe)\s+(the\s+|any\s+|my\s+|some\s+|income\s+)?tax\b|\bincome\s+tax|responsib\w*\s+for\s+(the\s+|my\s+|any\s+)?tax\b|\btax\s+(on|for)\s+(this|my|the|it|these|our)\b|\btax\s+(return|declaration|office|authorit(y|ies)|purposes?|obligations?)|\bdeclare\s+(this|my|the|that|these)?\s*(income|earnings|money|payments?)|\b(am|are)\s+(i|we)\s+(an?\s+|considered\s+(an?\s+)?)?employees?\b|\bemployee\s+(status|contract)|\bas\s+an?\s+employee\b|\bemployment\s+contract|\bcontract\s+of\s+employment|\b(employed|hired)\s+by\s+(you|vik|sophia|the\s+company)|\banaf\b|\bimpozit|declara[țt]i[ae]\s+unic[ăa]|\bangajat|contract(ul)?\s+de\s+munc[ăa]|\bimp[ôo]ts?\b|\bsalari[ée]e?(?![a-z])|contrat\s+de\s+travail|\bimpuestos?\b|\bhacienda\b|\bempleado|contrato\s+de\s+trabajo|\btasse\b|\bimposte\b|\bdipendente|contratto\s+di\s+lavoro|\bsteuern\b|\bsteuererkl[äa]rung|\bversteuern|\bfinanzamt|\bangestellte|\barbeitnehmer|\barbeitsvertrag|\bimpostos?\b|\bfuncion[áa]ri[oa]|contrato\s+de\s+trabalho|\bvergi(mi|yi|ler|si)?\b|i[şs]\s+s[öo]zle[şs]mesi|\bad[óo](t|kat|zn|z[áa]s|fizet)|\balkalmazott|munkaszerz[őo]d[ée]s|\bporez|\bzaposlen|ugovor\s+o\s+radu|\bpodat(ek|ki|ku|k[óo]w)\b|umow[aęy]\s+o\s+prac[ęe]/i;
+// La question du numéro fiscal que Mellow demande (« tax number », TIN, « personas kods »…) a sa propre règle (mellow_bot.ts) : jamais ici.
+const NUMERO_FISCAL = /\b(tax|tin|fiscal|fiscale|steuer|ad[óo]|vergi|nodok[ļl]u)[\s-]*(number|id\b|identification|code|num[ée]ro|n[úu]mero|nummer|numaras|sz[áa]m|numurs|residen)|\btin\b|personas\s+kod|personal\s+code|maks[āa]t[āa]ja\s+numur|codice\s+fiscale|num[ée]ro\s+fiscal|n[úu]mero\s+(de\s+identifica[çc][ãa]o\s+)?fiscal|steuer-?id|steuernummer|steueridentifikationsnummer|ad[óo]azonos[íi]t[óo]|ad[óo]sz[áa]m|vergi\s+(numaras|no\b|kimlik)|\b(cnp|cif|nif|pesel|oib|jmbg|afm|cpf|cuil|pib)\b|already\s+an?\s+account\s+(using|with)\s+(this|my)\s+tax/i;
+
 const ASSISTANT_BOUCLE = /(help|assistant|chat|bot|sophia\s+app)[^.?!]{0,80}\b(repeat(s|ing)?|keeps?\s+(saying|repeating|giving)|same\s+(answer|reply|message)|loop)/i;
 const REACTIVER_2E = /(reactivate|re-?activate|turn\s+back\s+on|enable|activate\s+again)[^.?!]{0,60}\b(second|2nd|other|another)\s+(tiktok\s+)?account|(second|2nd)\s+(tiktok\s+)?account[^.?!]{0,60}\b(reactivat|back|disappear|missing|gone|deactivat|no\s+posts)/i;
 
@@ -113,6 +130,10 @@ export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork
   }
   if (RTL.test(t) && RTL_SUJET.test(t)) return { cle: "contenu_rtl", texte: TEXTES_SITUATIONS.rtl, categorie: "contenu", fermer: true };
   if (FILIGRANE.test(t)) return { cle: "contenu_filigrane", texte: TEXTES_SITUATIONS.filigrane, categorie: "contenu", fermer: true, qualite: true };
+  // 09/12 (Max) : l'option « high-quality upload » de l'annonce du 07/12 (avant les cas de contenu : « low quality » n'y est pas).
+  if (HAUTE_QUALITE_NETTE.test(t) || (HAUTE_QUALITE.test(t) && HAUTE_QUALITE_SUJET.test(t))) {
+    return { cle: "haute_qualite", texte: TEXTES_SITUATIONS.haute_qualite, categorie: "posting", fermer: true };
+  }
   // 22/11 (Max) : les problèmes de contenu : réponse tout de suite, jamais « we're checking » ni ticket, signalés à Quality
   // Control ; le jour compte comme fait quand le post ne peut pas être publié tel quel.
   if (LANGUE.test(t)) return { cle: "contenu_langue", texte: TEXTES_SITUATIONS.langue, categorie: "contenu", fermer: true, qualite: true, jourCompte: true };
@@ -136,6 +157,8 @@ export function situationFixe(message: string, o: { plateforme: "ruul" | "upwork
   }
   if (FRAIS_RUUL.test(t)) return { cle: "frais_ruul", texte: TEXTES_SITUATIONS.frais_ruul, categorie: "ruul", fermer: true };
   if (PAS_FREELANCE.test(t)) return { cle: "pas_freelance", texte: TEXTES_SITUATIONS.pas_freelance, categorie: "ruul", fermer: true };
+  // 09/12 (Max) : salarié ou impôts ; le numéro fiscal de Mellow garde sa règle (mellow_bot.ts, plus loin dans le support).
+  if (IMPOTS.test(t) && !NUMERO_FISCAL.test(t)) return { cle: "impots_statut", texte: TEXTES_SITUATIONS.impots_statut, categorie: "paie", fermer: true };
   if (BON_AVIS.test(t)) return { cle: "bon_avis", texte: TEXTES_SITUATIONS.bon_avis, categorie: "upwork", fermer: true };
   if (TEST_APP.test(t)) return { cle: "test_app", texte: TEXTES_SITUATIONS.test_app, categorie: "paie", fermer: true };
   if (NOM_COMPTE.test(t)) return { cle: "nom_compte", texte: TEXTES_SITUATIONS.nom_compte, categorie: "tiktok", fermer: true };

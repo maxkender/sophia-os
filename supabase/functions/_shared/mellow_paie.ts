@@ -271,7 +271,7 @@ export function trierLignes(lignes: LigneTache[], posteurs: Map<string, PosteurM
     if (!m?.freelancer_id || !m?.freelancer_uuid) manque.push("pas_sur_mellow");
     else {
       if (m.inscrit !== true) manque.push("pas_inscrit");
-      if (m.profil_complet !== true) manque.push("profil");
+      // 09/12 : le profil fiscal n'est plus exigé ici : Mellow le vérifie juste avant le paiement (check-task-requirements).
       if (m.moyen_paiement !== true) manque.push("moyen_paiement");
     }
     if (!m || manque.length) {

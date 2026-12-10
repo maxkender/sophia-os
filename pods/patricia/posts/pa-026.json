@@ -1,0 +1,566 @@
+{
+ "id": "pa-026",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+  "vues": 82100,
+  "publie_le": "2025-01-29",
+  "accroche": "Tu veux des gros pecs sans matériel ? Alors essaye ça >>>"
+ },
+ "titre": {
+  "fr": "Tu veux des gros pecs sans matériel ?",
+  "en": "Want a bigger chest with no equipment?",
+  "hu": "Nagyobb mellizmot szeretnél eszközök nélkül?",
+  "sr": "Hoćeš veće grudi bez opreme?",
+  "it": "Vuoi un petto più grosso senza attrezzi?",
+  "ro": "Vrei un piept mai mare fără echipament?",
+  "pt-BR": "Quer um peitoral maior sem equipamento?"
+ },
+ "legendes": {
+  "fr": "à faire chez toi, sans matériel 🏠\n\n#pompes #pecs #sportalamaison #musculationfemme #pourtoi",
+  "en": "do it at home, no equipment 🏠\n\n#pushups #chestworkout #homeworkout #gymgirl #fyp",
+  "hu": "otthon, eszközök nélkül 🏠\n\n#fekvőtámasz #mell #otthoniedzés #edzés #fyp",
+  "sr": "kod kuće, bez opreme 🏠\n\n#sklekovi #grudi #treningkodkuće #trening #fyp",
+  "it": "a casa, senza attrezzi 🏠\n\n#piegamenti #petto #allenamentoacasa #allenamento #perte",
+  "ro": "acasă, fără echipament 🏠\n\n#flotari #piept #antrenamentacasa #antrenament #pentrutine",
+  "pt-BR": "em casa, sem equipamento 🏠\n\n#flexoes #peito #treinoemcasa #treino #fyp"
+ },
+ "musique": {
+  "titre": "FUNK INFERNAL (ULTRA SLOWED)",
+  "url": "https://www.tiktok.com/music/original-sound-7449089649550739472"
+ },
+ "notes": "Remake de SA séance pompes (« Tu veux des gros pecs sans matériel ? Alors essaye ça >>> », 82,1 k vues, 29/01/2025), avec SON accroche, sa musique, sa couverture et 4 de ses 5 exercices au pixel près (images/source/7465399321287068950 ; sa 6e slide reste laissée : ses répétitions touchent le dessin), mêmes zones et noms que pa-009 (le full test de ce post, sans son lien, avec une autre accroche). Page Calyra neuve en 5e (« Et dans tes repas ? ») ; la vraie capture, libellés traduits.",
+ "images": {
+  "images/source/7465399321287068950/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+   "slide": 1
+  },
+  "images/source/7465399321287068950/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+   "slide": 2
+  },
+  "images/source/7465399321287068950/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+   "slide": 3
+  },
+  "images/source/7465399321287068950/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+   "slide": 4
+  },
+  "images/source/7465399321287068950/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@patricia_iz1/photo/7465399321287068950",
+   "slide": 5
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7465399321287068950/1.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      140,
+      998,
+      800,
+      142
+     ],
+     "efface": "clair"
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      178,
+      1138,
+      192,
+      205
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      185,
+      1348,
+      240,
+      280
+     ]
+    },
+    {
+     "id": "q",
+     "type": "couverture",
+     "box": [
+      40,
+      1000,
+      1000,
+      140
+     ],
+     "taille": 66
+    },
+    {
+     "id": "a",
+     "type": "couverture",
+     "box": [
+      260,
+      1340,
+      560,
+      84
+     ],
+     "taille": 44
+    }
+   ],
+   "fr": {
+    "q": "Tu veux des gros pecs sans matériel ?",
+    "a": "Alors essaye ça >>>"
+   },
+   "en": {
+    "q": "Want a bigger chest with no equipment?",
+    "a": "Then try this >>>"
+   },
+   "hu": {
+    "q": "Nagyobb mellizmot szeretnél eszközök nélkül?",
+    "a": "Akkor próbáld ki ezt >>>"
+   },
+   "sr": {
+    "q": "Hoćeš veće grudi bez opreme?",
+    "a": "Onda probaj ovo >>>"
+   },
+   "it": {
+    "q": "Vuoi un petto più grosso senza attrezzi?",
+    "a": "Allora prova questo >>>"
+   },
+   "ro": {
+    "q": "Vrei un piept mai mare fără echipament?",
+    "a": "Atunci încearcă asta >>>"
+   },
+   "pt-BR": {
+    "q": "Quer um peitoral maior sem equipamento?",
+    "a": "Então tenta isso >>>"
+   }
+  },
+  {
+   "image": "images/source/7465399321287068950/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      62,
+      464,
+      940,
+      86
+     ],
+     "taille": 70
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      282,
+      567,
+      500,
+      68
+     ],
+     "taille": 52
+    }
+   ],
+   "fr": {
+    "t": "Pompes classiques",
+    "r": "4x12reps"
+   },
+   "en": {
+    "t": "Classic push-ups",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Klasszikus fekvőtámasz",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Klasični sklekovi",
+    "r": "4x12 ponavljanja"
+   },
+   "it": {
+    "t": "Piegamenti classici",
+    "r": "4x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Flotări clasice",
+    "r": "4x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Flexão tradicional",
+    "r": "4x12 repetições"
+   }
+  },
+  {
+   "image": "images/source/7465399321287068950/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      43,
+      420,
+      940,
+      88
+     ],
+     "taille": 72
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      263,
+      522,
+      500,
+      60
+     ],
+     "taille": 45
+    }
+   ],
+   "fr": {
+    "t": "Pompes larges",
+    "r": "3x12reps"
+   },
+   "en": {
+    "t": "Wide push-ups",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Széles fekvőtámasz",
+    "r": "3x12 ismétlés"
+   },
+   "sr": {
+    "t": "Široki sklekovi",
+    "r": "3x12 ponavljanja"
+   },
+   "it": {
+    "t": "Piegamenti larghi",
+    "r": "3x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Flotări cu priză largă",
+    "r": "3x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Flexão aberta",
+    "r": "3x12 repetições"
+   }
+  },
+  {
+   "image": "images/source/7465399321287068950/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      62,
+      460,
+      940,
+      86
+     ],
+     "taille": 70
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      283,
+      565,
+      500,
+      68
+     ],
+     "taille": 52
+    }
+   ],
+   "fr": {
+    "t": "Pompes diamants",
+    "r": "4x12reps"
+   },
+   "en": {
+    "t": "Diamond push-ups",
+    "r": "4x12 reps"
+   },
+   "hu": {
+    "t": "Gyémánt fekvőtámasz",
+    "r": "4x12 ismétlés"
+   },
+   "sr": {
+    "t": "Dijamant sklekovi",
+    "r": "4x12 ponavljanja"
+   },
+   "it": {
+    "t": "Piegamenti a diamante",
+    "r": "4x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Flotări diamant",
+    "r": "4x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Flexão diamante",
+    "r": "4x12 repetições"
+   }
+  },
+  {
+   "fond": "#FFFFFF",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      250,
+      960,
+      120
+     ],
+     "taille": 72
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      110,
+      380,
+      860,
+      250
+     ],
+     "taille": 42
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      260,
+      690,
+      560,
+      1090
+     ]
+    }
+   ],
+   "fr": {
+    "t": "Et dans tes repas ?",
+    "c": "les pompes font travailler ton haut du corps, et ce que tu manges compte aussi : l’appli Calyra estime les calories et les macros de ton assiette en une photo",
+    "carte": {
+     "mois": "février 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "JEU",
+      "VEN",
+      "SAM",
+      "DIM"
+     ],
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides",
+     "micronutriments": "Micronutriments",
+     "voir_tout": "Voir tout",
+     "calcium": "Calcium"
+    }
+   },
+   "en": {
+    "t": "And in your meals?",
+    "c": "push-ups work your upper body, and what you eat counts too: the Calyra app estimates the calories and macros on your plate from one photo",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "És az étkezéseidben?",
+    "c": "a fekvőtámasz a felsőtestedet dolgoztatja, és az is számít, mit eszel: a Calyra alkalmazás egyetlen fotóból megbecsüli a tányérod kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "A u tvojim obrocima?",
+    "c": "sklekovi rade gornji deo tela, a važno je i šta jedeš: aplikacija Calyra iz jedne fotografije procenjuje kalorije i makroe na tvom tanjiru",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "E nei tuoi pasti?",
+    "c": "i piegamenti allenano la parte alta del corpo, e conta anche cosa mangi: l’app Calyra stima calorie e macro del tuo piatto da una sola foto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "t": "Și în mesele tale?",
+    "c": "flotările lucrează partea de sus a corpului, iar ce mănânci contează și el: aplicația Calyra estimează caloriile și macro-urile din farfuria ta dintr-o singură poză",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "t": "E nas suas refeições?",
+    "c": "as flexões trabalham a parte de cima do corpo, e o que você come também conta: o app Calyra estima as calorias e os macros do seu prato com uma foto",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  },
+  {
+   "image": "images/source/7465399321287068950/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      62,
+      458,
+      940,
+      86
+     ],
+     "taille": 70
+    },
+    {
+     "id": "r",
+     "type": "sous",
+     "box": [
+      284,
+      558,
+      500,
+      62
+     ],
+     "taille": 47
+    }
+   ],
+   "fr": {
+    "t": "Pompes déclinées",
+    "r": "3x12reps"
+   },
+   "en": {
+    "t": "Decline push-ups",
+    "r": "3x12 reps"
+   },
+   "hu": {
+    "t": "Emelt lábas fekvőtámasz",
+    "r": "3x12 ismétlés"
+   },
+   "sr": {
+    "t": "Sklekovi sa nogama na klupi",
+    "r": "3x12 ponavljanja"
+   },
+   "it": {
+    "t": "Piegamenti declinati",
+    "r": "3x12 ripetizioni"
+   },
+   "ro": {
+    "t": "Flotări declinate",
+    "r": "3x12 repetări"
+   },
+   "pt-BR": {
+    "t": "Flexão declinada",
+    "r": "3x12 repetições"
+   }
+  }
+ ]
+}

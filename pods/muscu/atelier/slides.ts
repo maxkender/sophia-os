@@ -1,0 +1,289 @@
+// Le rendu des slides du podz 64 (@muscusansmatos) : SES séances, au pixel près.
+//
+// Ses posts sont des séances de musculation au poids du corps : un athlète dessiné
+// sans visage, un exercice par slide, en carré (1080 × 1080, fond crème) ou en 9:16
+// (1080 × 1920, une chambre ou un fond crème) ; `npm run source` les ramène à 1080
+// de large dans leur format. Son texte : des capitales condensées (Anton) noires à
+// ombre douce (« POMPES »), corail (« 3 x 10 », ses titres) ou vertes (« ABONNE-TOI »).
+// Une slide du post :
+//   - `image` : SA slide (images/source/<son post>/<n>.jpg) ;
+//   - `effacer` / `fond` : son texte retiré sans IA (`npm run fond`, la retouche FSR
+//     d'OpenCV), le rendu part du fond ;
+//   - `blocs` : son texte réécrit dans chaque langue, bloc par bloc, à sa place
+//     (x centre, y ligne de base de la 1re ligne), à sa taille et sa couleur ; `*mot*`
+//     écrit un mot dans la couleur `accent` (« *ABONNE-TOI* POUR PLUS DE ») ; un bloc
+//     trop long passe à la ligne (au plus `lignes` lignes) ou rapetisse, et décale les
+//     blocs suivants d'autant ;
+//   - `calyra` : LA slide Calyra (une seule, au milieu) : la vraie carte « calories et
+//     macros » de l'appli (sa capture, libellés traduits), une colonne entourée (les
+//     protéines par défaut), sur son fond vidé de son illustration.
+// Aucune image générée : ses slides et la vraie capture de Calyra.
+
+import { createCanvas, GlobalFonts, loadImage, type SKRSContext2D } from "@napi-rs/canvas";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { retirerMetadonnees } from "./metadonnees.ts";
+
+export const RACINE = join(import.meta.dirname, "..");
+export const L = 1080;
+
+const P = (f: string) => join(RACINE, "polices", f);
+GlobalFonts.registerFromPath(P("Anton-Regular.ttf"), "Anton");
+// Anton n'a pas le grec : en grec, la Fira Sans Extra Condensed Black, mise à la hauteur de capitales d'Anton (0,859 em contre 0,696).
+GlobalFonts.registerFromPath(P("FiraSansExtraCondensed-Black.ttf"), "FiraXC");
+const police = (langue: string, taille: number) => (langue === "el" ? `${taille * 1.234}px FiraXC` : `${taille}px Anton`);
+GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
+GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
+
+/** Ses couleurs, relevées sur ses slides. */
+export const COULEURS: Record<string, string> = { noir: "#0B0B0B", corail: "#FA6A4E", vert: "#00BD5E", blanc: "#FFFFFF" };
+const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
+const LOGO_CALYRA = "assets/calyra/logo.png";
+
+type ParLangue = Record<string, string>;
+export type Bloc = {
+  /** Centre du texte (px) ; 540 par défaut. */
+  x?: number;
+  /** Ligne de base de la 1re ligne (px). */
+  y: number;
+  /** Taille de la police (px). */
+  taille: number;
+  /** noir, corail, vert, blanc ou #RRGGBB. */
+  couleur: string;
+  /** La couleur des mots entre astérisques. */
+  accent?: string;
+  /** Largeur maximale d'une ligne (px) ; 1000 par défaut. */
+  largeur?: number;
+  /** Nombre de lignes au plus avant de rapetisser ; 1 par défaut. */
+  lignes?: number;
+  /** L'ombre douce de ses titres noirs ; par défaut : oui pour le noir, non sinon. */
+  ombre?: boolean;
+  /** En capitales (par défaut), comme ses titres ; false pour ses répétitions (« 3 x 10 », « 3 x 30 sec »). */
+  capitales?: boolean;
+  textes: ParLangue;
+};
+/** Les libellés de la carte Calyra, dans la langue du compte. */
+export type Carte = { calories: string; proteines: string; lipides: string; glucides: string };
+export type Slide = {
+  image: string;
+  fond?: string;
+  /** Pour `npm run fond` : les rectangles où retirer son texte ([x, y, l, h]), l'écart à son fond qui fait un pixel de texte, et `tout` : une illustration à vider (sous la carte Calyra). */
+  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: number[][] };
+  blocs?: Bloc[];
+  /** La slide Calyra : la carte (x, y de son coin, largeur), la colonne entourée, ses libellés par langue. */
+  calyra?: { x: number; y: number; largeur: number; colonne?: "proteines" | "glucides" | "lipides"; carte: Record<string, Carte> };
+};
+export type Source = { source: string; url?: string; slide?: number };
+export type Post = {
+  id: string;
+  format: "remake";
+  source: { url: string; vues: number; publie_le?: string; accroche: string };
+  type_bleo?: "full_test" | "declinaison";
+  parent_contenu_id?: string;
+  remake_de?: string;
+  titre: ParLangue;
+  legendes: ParLangue;
+  musique: { titre: string; url: string | null };
+  images?: Record<string, Source>;
+  notes?: string;
+  slides: Slide[];
+};
+
+export function lirePost(id: string): Post {
+  return JSON.parse(readFileSync(join(RACINE, "posts", `${id}.json`), "utf8")) as Post;
+}
+export const estSlideApp = (s: Slide) => !!s.calyra;
+/** Tout le texte d'une slide dans une langue (pour les contrôles de la livraison). */
+export const textesSlide = (s: Slide, langue: string) => (s.blocs ?? []).map((b) => b.textes[langue] ?? "").join("\n").replace(/\*/g, "");
+/** Les langues où le titre, la légende et chaque texte sont écrits. */
+export function languesCompletes(post: Post): string[] {
+  return Object.keys(post.titre).filter(
+    (l) =>
+      post.titre[l]?.trim() &&
+      post.legendes[l]?.trim() &&
+      post.slides.every((s) => (s.blocs ?? []).every((b) => b.textes[l]?.trim()) && (!s.calyra || s.calyra.carte[l])),
+  );
+}
+
+const loc = (langue: string) => (langue === "pt-BR" ? "pt" : langue.slice(0, 2));
+/** En capitales, comme les siennes ; le grec sans accents (le tréma reste), sauf la conjonction « Ή ». */
+export function capitales(s: string, langue: string): string {
+  if (langue !== "el") return s.toLocaleUpperCase(loc(langue));
+  return s
+    .replace(/(^|\s)[ήΉ](?=\s)/g, "$1\u0000")
+    .toLocaleUpperCase("el")
+    .normalize("NFD")
+    .replace(/́/g, "")
+    .normalize("NFC")
+    .replace(/\u0000/g, "Ή");
+}
+const couleur = (c: string) => COULEURS[c] ?? c;
+
+type Morceau = { t: string; accent: boolean };
+/** « *ABONNE-TOI* POUR PLUS DE » → les mots, chacun avec sa couleur. */
+function mots(texte: string): Morceau[] {
+  const sortie: Morceau[] = [];
+  let accent = false;
+  for (const bout of texte.split("*")) {
+    for (const m of bout.split(/\s+/).filter(Boolean)) sortie.push({ t: m, accent });
+    accent = !accent;
+  }
+  return sortie;
+}
+function couper(ctx: SKRSContext2D, ms: Morceau[], largeur: number): Morceau[][] {
+  const lignes: Morceau[][] = [[]];
+  for (const m of ms) {
+    const l = lignes.at(-1)!;
+    const essai = [...l, m].map((x) => x.t).join(" ");
+    if (l.length && ctx.measureText(essai).width > largeur) lignes.push([m]);
+    else l.push(m);
+  }
+  return lignes;
+}
+
+/** Un bloc écrit ; rend le décalage (px) qu'il impose aux blocs suivants. */
+function bloc(ctx: SKRSContext2D, b: Bloc, langue: string, dy: number): number {
+  const texte = b.textes[langue];
+  if (!texte?.trim()) throw new Error(`texte ${langue} manquant`);
+  const ms = mots(b.capitales === false ? texte : capitales(texte, langue));
+  const largeur = b.largeur ?? 1000;
+  const max = b.lignes ?? 1;
+  let taille = b.taille;
+  let ls: Morceau[][] = [];
+  for (; taille >= b.taille * 0.55; taille -= 1) {
+    ctx.font = police(langue, taille);
+    ls = couper(ctx, ms, largeur);
+    if (ls.length <= max && ls.every((l) => ctx.measureText(l.map((m) => m.t).join(" ")).width <= largeur)) break;
+  }
+  ctx.font = police(langue, taille);
+  const pas = taille * 1.1;
+  const cx = b.x ?? L / 2;
+  const espace = ctx.measureText(" ").width;
+  const ombre = b.ombre ?? b.couleur === "noir";
+  ls.forEach((l, i) => {
+    const y = b.y + dy + i * pas;
+    const w = ctx.measureText(l.map((m) => m.t).join(" ")).width;
+    let x = cx - w / 2;
+    for (const m of l) {
+      ctx.save();
+      if (ombre) {
+        ctx.shadowColor = "rgba(70,55,35,0.55)";
+        ctx.shadowBlur = taille * 0.04;
+        ctx.shadowOffsetX = taille * 0.035;
+        ctx.shadowOffsetY = taille * 0.035;
+      }
+      ctx.fillStyle = couleur(m.accent && b.accent ? b.accent : b.couleur);
+      ctx.textAlign = "left";
+      ctx.fillText(m.t, x, y);
+      ctx.restore();
+      x += ctx.measureText(m.t).width + espace;
+    }
+  });
+  // Les blocs suivants descendent des lignes ajoutées.
+  return (ls.length - 1) * pas;
+}
+
+function rectArrondi(ctx: SKRSContext2D, x: number, y: number, l: number, h: number, r: number) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + l, y, x + l, y + h, r);
+  ctx.arcTo(x + l, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + l, y, r);
+  ctx.closePath();
+}
+
+/** La carte Calyra : la vraie carte « calories et macros » de l'appli (sa capture), libellés réécrits, une colonne entourée, la pastille logo. */
+async function carteCalyra(ctx: SKRSContext2D, c: NonNullable<Slide["calyra"]>, langue: string, dy: number) {
+  const t = c.carte[langue];
+  const cap = await loadImage(readFileSync(join(RACINE, CAPTURE_CALYRA)));
+  // La carte flottante de la capture (648 × 1400) : x 86-546, y 652-966.
+  const cx = 86, cy = 652, cl = 460, ch = 314;
+  const k = c.largeur / cl;
+  const l = cl * k, h = ch * k;
+  const y0 = c.y + dy;
+  ctx.save();
+  ctx.translate(c.x, y0);
+  ctx.shadowColor = "rgba(90,60,30,0.22)";
+  ctx.shadowBlur = 44;
+  ctx.shadowOffsetY = 16;
+  rectArrondi(ctx, 0, 0, l, h, 30 * k);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.shadowColor = "transparent";
+  ctx.save();
+  rectArrondi(ctx, 0, 0, l, h, 30 * k);
+  ctx.clip();
+  ctx.drawImage(cap, cx, cy, cl, ch, 0, 0, l, h);
+  ctx.restore();
+  const efface = (ax: number, ay: number, al: number, ah: number) => {
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(ax * k, ay * k, al * k, ah * k);
+  };
+  const ecrit = (s: string, ax: number, ay: number, max: number, taille: number, centre = false) => {
+    let tt = taille;
+    ctx.font = `${tt * k}px Carte`;
+    while (ctx.measureText(s).width > max * k && tt > 9) ctx.font = `${(tt -= 0.5) * k}px Carte`;
+    ctx.fillStyle = "#5B5B5B";
+    ctx.textAlign = centre ? "center" : "left";
+    ctx.fillText(s, ax * k, ay * k);
+    return ctx.measureText(s).width / k;
+  };
+  efface(182, 86, 104, 30);
+  ecrit(t.calories, 232, 107, 100, 18, true);
+  efface(85, 220, 108, 26);
+  efface(216, 220, 96, 26);
+  efface(335, 220, 122, 26);
+  const fins = {
+    proteines: 88 + ecrit(t.proteines, 88, 239, 104, 16.5),
+    lipides: 219 + ecrit(t.lipides, 219, 239, 92, 16.5),
+    glucides: 338 + ecrit(t.glucides, 338, 239, 108, 16.5),
+  };
+  // La colonne du conseil : entourée (ses icônes commencent à x 62, 196, 316 ; ses barres finissent à 146, 272, 408).
+  const col = c.colonne ?? "proteines";
+  const [gauche, droiteMin, droiteMax] = { proteines: [46, 152, 186], lipides: [180, 278, 310], glucides: [294, 412, 454] }[col];
+  const droite = Math.min(droiteMax, Math.max(droiteMin, fins[col] + 8));
+  ctx.strokeStyle = COULEURS.corail;
+  ctx.lineWidth = 3.4 * k;
+  rectArrondi(ctx, gauche * k, 212 * k, (droite - gauche) * k, 86 * k, 16 * k);
+  ctx.stroke();
+  ctx.restore();
+  // La pastille « Calyra » (logo et nom) posée sur le haut de la carte.
+  const ph = 66 * (k / 1.15), lg = ph * 0.7;
+  ctx.font = `${ph * 0.46}px CarteGras`;
+  const pl = ph * 0.18 + lg + ph * 0.2 + ctx.measureText("Calyra").width + ph * 0.42;
+  const px = c.x + (l - pl) / 2, py = y0 - ph * 0.5;
+  ctx.save();
+  ctx.translate(px, py);
+  ctx.shadowColor = "rgba(90,60,30,0.18)";
+  ctx.shadowBlur = 18;
+  ctx.shadowOffsetY = 6;
+  rectArrondi(ctx, 0, 0, pl, ph, ph / 2);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  ctx.shadowColor = "transparent";
+  ctx.save();
+  rectArrondi(ctx, ph * 0.18, (ph - lg) / 2, lg, lg, lg * 0.24);
+  ctx.clip();
+  ctx.drawImage(await loadImage(readFileSync(join(RACINE, LOGO_CALYRA))), ph * 0.18, (ph - lg) / 2, lg, lg);
+  ctx.restore();
+  ctx.fillStyle = "#1F4A3B";
+  ctx.textAlign = "left";
+  ctx.fillText("Calyra", ph * 0.18 + lg + ph * 0.2, ph * 0.66);
+  ctx.restore();
+}
+
+/** Une slide rendue dans une langue : JPEG 1080 de large, à la hauteur de la sienne, sans métadonnées. */
+export async function rendreSlide(_post: Post, s: Slide, langue: string): Promise<Buffer> {
+  const img = await loadImage(readFileSync(join(RACINE, s.fond ?? s.image)));
+  const H = Math.round((L * img.height) / img.width);
+  const c = createCanvas(L, H);
+  const ctx = c.getContext("2d");
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(img, 0, 0, L, H);
+  ctx.textBaseline = "alphabetic";
+  let dy = 0;
+  for (const b of s.blocs ?? []) dy += bloc(ctx, b, langue, dy);
+  if (s.calyra) await carteCalyra(ctx, s.calyra, langue, Math.max(0, dy));
+  return retirerMetadonnees(c.toBuffer("image/jpeg", 92));
+}

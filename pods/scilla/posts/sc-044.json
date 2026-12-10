@@ -1,0 +1,90 @@
+{
+ "id": "sc-044",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7696946172761476366",
+  "vues": 14600,
+  "publie_le": "2026-10-15",
+  "accroche": "(4 slides ; légende #toxicparent)"
+ },
+ "titre": {
+  "en": "5 portraits that will help you look longer at older faces"
+ },
+ "legendes": {
+  "en": "who would you paint? 🖼️\n#art #paintings #portrait #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7499906010815941418"
+ },
+ "oeuvres": {
+  "images/oeuvres/memling-vieil-homme.jpg": {
+   "musee": "The Met",
+   "id": "437055",
+   "titre": "Portrait of an Old Man",
+   "artiste": "Hans Memling",
+   "date": "ca. 1475",
+   "url": "https://www.metmuseum.org/art/collection/search/437055"
+  },
+  "images/oeuvres/goes-vieil-homme.jpg": {
+   "musee": "The Met",
+   "id": "440840",
+   "titre": "Portrait of an Old Man",
+   "artiste": "Hugo van der Goes",
+   "date": "ca. 1470–75",
+   "url": "https://www.metmuseum.org/art/collection/search/440840"
+  },
+  "images/oeuvres/greco-vieil-homme.jpg": {
+   "musee": "The Met",
+   "id": "436574",
+   "titre": "Portrait of an Old Man",
+   "artiste": "El Greco (Domenikos Theotokopoulos)",
+   "date": "ca. 1595–1600",
+   "url": "https://www.metmuseum.org/art/collection/search/436574"
+  },
+  "images/oeuvres/rembrandt-tete-vieil.jpg": {
+   "musee": "The Met",
+   "id": "437421",
+   "titre": "Study Head of an Old Man",
+   "artiste": "Rembrandt",
+   "date": "",
+   "url": "https://www.metmuseum.org/art/collection/search/437421"
+  }
+ },
+ "notes": "Preuve : son post du 15/10 (15 k vues, 4 slides), listé par la boîte : ici la famille « 5 … that will help you … » (notre meilleure), des portraits de personnes âgées regardés avec attention, jamais un mot sur les parents toxiques ni une promesse. Couverture : Memling, Portrait of an Old Man (ca. 1475, Met 437055), les mains jointes. Faits (visibles) : Portrait of an Old Man (Hugo van der Goes, ca. 1470–75, Met 440840), un capuchon noir à doublure rouge ; Portrait of an Old Man (El Greco, ca. 1595–1600, Met 436574), une collerette blanche et un col de fourrure ; Study Head of an Old Man (Rembrandt, Met 437421), un bonnet, une barbe. Slide Artura (3, sur 4) : El Greco avec le logo ; cta B. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/memling-vieil-homme.jpg",
+   "cadrage": {
+    "y": 0.3
+   },
+   "en": {
+    "titre": "5 portraits that will help you {look longer} at older faces"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/goes-vieil-homme.jpg",
+   "en": {
+    "titre": "Every line",
+    "texte": "A black hood with a red lining, and a face drawn line by line. Van der Goes painted every wrinkle."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/greco-vieil-homme.jpg",
+   "en": {
+    "titre": "Every detail",
+    "texte": "A white ruff, a fur collar, a calm look straight at you. El Greco painted an older man filling the frame. Artura gives me one painting a day and the story behind it. Ten quiet minutes."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rembrandt-tete-vieil.jpg",
+   "en": {
+    "titre": "Every layer",
+    "texte": "A cap, a thick beard, warm light on the forehead. Rembrandt painted an old face in browns and gold."
+   }
+  }
+ ]
+}

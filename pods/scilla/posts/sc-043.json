@@ -1,0 +1,90 @@
+{
+ "id": "sc-043",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7713683007235837198",
+  "vues": 12000,
+  "publie_le": "2026-11-29",
+  "accroche": "(6 slides ; légende #nervoussystem)"
+ },
+ "titre": {
+  "en": "What to look at based on how fast your day went"
+ },
+ "legendes": {
+  "en": "how fast was today? 🌥️\n#art #paintings #arthistory #slowliving #landscape"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7291044797559638814"
+ },
+ "oeuvres": {
+  "images/oeuvres/ruysdael-bac.jpg": {
+   "musee": "The Met",
+   "id": "437589",
+   "titre": "Ferry near Gorinchem",
+   "artiste": "Salomon van Ruysdael",
+   "date": "1646",
+   "url": "https://www.metmuseum.org/art/collection/search/437589"
+  },
+  "images/oeuvres/dupre-limousin.jpg": {
+   "musee": "The Met",
+   "id": "459099",
+   "titre": "Landscape with Cattle at Limousin",
+   "artiste": "Jules Dupré",
+   "date": "1837",
+   "url": "https://www.metmuseum.org/art/collection/search/459099"
+  },
+  "images/oeuvres/michel-moulin.jpg": {
+   "musee": "The Met",
+   "id": "437080",
+   "titre": "The Mill of Montmartre",
+   "artiste": "Georges Michel",
+   "date": "probably ca. 1820",
+   "url": "https://www.metmuseum.org/art/collection/search/437080"
+  },
+  "images/oeuvres/ruysdael-marche-mer.jpg": {
+   "musee": "The Met",
+   "id": "437585",
+   "titre": "Market by the Seashore",
+   "artiste": "Salomon van Ruysdael",
+   "date": "1637",
+   "url": "https://www.metmuseum.org/art/collection/search/437585"
+  }
+ },
+ "notes": "Preuve : son post du 29/11 (12 k vues, 6 slides), en tête de la boîte du 10/12 : ici la famille « What … based on … » (sc-006 en est un de nos meilleurs), quoi regarder selon le rythme de sa journée, jamais un mot sur le système nerveux ni une promesse. Couverture : Salomon van Ruysdael, Ferry near Gorinchem (1646, Met 437589), un grand ciel, une rivière. Faits (visibles) : Landscape with Cattle at Limousin (Jules Dupré, 1837, Met 459099), des vaches sous de grands arbres et un ciel de nuages ; The Mill of Montmartre (Georges Michel, vers 1820, Met 437080), un moulin sous des nuages sombres, une petite silhouette dans le champ ; Market by the Seashore (S. van Ruysdael, 1637, Met 437585), un groupe, un cavalier, un ciel chargé. Slide Artura (3, sur 4) : Michel avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/ruysdael-bac.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "What to look at based on {how fast your day went}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/dupre-limousin.jpg",
+   "en": {
+    "titre": "Too slow",
+    "texte": "Look at cows under a huge sky. Dupré painted a field where the clouds take up half the canvas."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/michel-moulin.jpg",
+   "en": {
+    "titre": "Too heavy",
+    "texte": "Look at a dark sky over an open field. Michel painted a windmill under heavy clouds, with one tiny figure walking through the fields. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/ruysdael-marche-mer.jpg",
+   "en": {
+    "titre": "Too fast",
+    "texte": "Look at people who stopped. Ruysdael gathered a few travelers on a dune, one on horseback, under a stormy sky."
+   }
+  }
+ ]
+}

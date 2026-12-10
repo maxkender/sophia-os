@@ -1,0 +1,503 @@
+{
+  "source_id": "lo-013",
+  "compte": "visionboards4u",
+  "remake_de": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+  "source": {
+    "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+    "vues": 344100,
+    "publie_le": "2026-11-10",
+    "accroche": "healthy snacks inspo"
+  },
+  "type_bleo": "full_test",
+  "titre": "obsessed with the 1st one! 🍣🥒🍚🍌\n\n#healthy #snacks #inspo #healthysnacks #wellness",
+  "langue_source": "en",
+  "musique_titre": "original sound",
+  "musique_url": "https://www.tiktok.com/music/original-sound-7676771755108977430",
+  "inspirations": [],
+  "notes": "Remake du post prouvé de @visionboards4u « healthy snacks inspo » (344 k vues, 10/11, 7 slides) : fond blanc, un plat détouré en haut, son nom en serif fine, puis ses ingrédients en produits détourés, presque tous de marque. Images PROPRES sans IA : son titre effacé (fond uni, rangs) et gardé sur la référence ; chaque produit de marque (Good & Gather, Kikkoman, Pink lotus, O'Food, Woolworths, Murray's, favorite day, Eastanbul, Bonne Maman, Good Culture) effacé au blanc sur les deux rendus ; restent ses aliments nus (saumon, nori, abricot, pistaches, citron, banane) ; notre texte nomme tous les ingrédients. Couverture : son rayon de frigo (Lindt, Maldon, bouteilles de marque) remplacé sur les deux rendus par la banque (étal de fruits et légumes, cf7c32b1). Sa slide 7 (pub HealthMeter) ne se reprend pas : slide 7, la DERNIÈRE, la slide Calyra (slide_app), comme lo-012, texte pont sans appli. Remake (type full_test + remake_de). Slide 3 : le filigrane « dreamstime » de son abricot effacé (motif).",
+  "images": {
+    "images/source/7706608649371716895/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 1
+    },
+    "images/source/7706608649371716895/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 2
+    },
+    "images/source/7706608649371716895/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 3
+    },
+    "images/source/7706608649371716895/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 4
+    },
+    "images/source/7706608649371716895/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 5
+    },
+    "images/source/7706608649371716895/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@visionboards4u/photo/7706608649371716895",
+      "slide": 6
+    },
+    "images/banque/etal-legumes.jpg": {
+      "source": "banque",
+      "banque": "cf7c32b1-c6a7-4863-bc20-11b92c743b49"
+    },
+    "images/banque/bol-saumon-quinoa.jpg": {
+      "source": "banque",
+      "banque": "5b5c288b-0e70-4c79-9001-6bbc99b7b461"
+    }
+  },
+  "slides": [
+    {
+      "position": 1,
+      "image": "images/source/7706608649371716895/1.jpg",
+      "zones": [
+        {
+          "id": "photo",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            1080,
+            1920
+          ],
+          "src": "images/banque/etal-legumes.jpg"
+        }
+      ],
+      "texte_overlay": "healthy snacks inspo",
+      "legende_banque": "a market stall of wooden crates full of red peppers, carrots, cucumbers, tomatoes, mushrooms and plums",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/1.jpg",
+      "media_id": "89d289f0-3977-4dd8-9d4c-cbac5a660626"
+    },
+    {
+      "position": 2,
+      "image": "images/source/7706608649371716895/2.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "titre",
+          "box": [
+            296,
+            866,
+            490,
+            150
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            82,
+            1068,
+            208,
+            504
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            718,
+            1048,
+            328,
+            366
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m3",
+          "type": "efface",
+          "box": [
+            302,
+            1150,
+            196,
+            412
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m4",
+          "type": "efface",
+          "box": [
+            558,
+            1434,
+            228,
+            394
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m5",
+          "type": "efface",
+          "box": [
+            824,
+            1506,
+            168,
+            322
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "blanc1",
+          "type": "efface",
+          "box": [
+            700,
+            1296,
+            375,
+            64
+          ],
+          "efface": "rangs"
+        }
+      ],
+      "texte_overlay": "crispy rice paper salmon bites\nsalmon, rice paper, nori, soy sauce, sesame oil, green onions, sesame seeds",
+      "legende_banque": "crispy rice paper salmon bites in paper cups on a silver tray above a nori sheet and raw salmon slices on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/2.jpg",
+      "media_id": "ca9c2482-d206-48fc-b2e7-51d527466bc1"
+    },
+    {
+      "position": 3,
+      "image": "images/source/7706608649371716895/3.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "titre",
+          "box": [
+            258,
+            872,
+            564,
+            166
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            594,
+            1048,
+            182,
+            406
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            252,
+            1072,
+            318,
+            378
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "filigrane",
+          "type": "efface",
+          "box": [
+            258,
+            1592,
+            172,
+            46
+          ],
+          "efface": "motif"
+        }
+      ],
+      "texte_overlay": "caramelized apricot greek yogurt bowl\ngreek yogurt, apricots, honey, pistachios",
+      "legende_banque": "a bowl of greek yogurt topped with caramelized apricot halves and pistachios above a whole apricot and pistachios on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/3.jpg",
+      "media_id": "90d4b103-9c77-4f1d-a267-d739d4779fc6"
+    },
+    {
+      "position": 4,
+      "image": "images/source/7706608649371716895/4.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "titre",
+          "box": [
+            224,
+            784,
+            770,
+            150
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            54,
+            986,
+            370,
+            474
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            770,
+            1036,
+            278,
+            188
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m3",
+          "type": "efface",
+          "box": [
+            410,
+            1332,
+            164,
+            514
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m4",
+          "type": "efface",
+          "box": [
+            574,
+            1336,
+            208,
+            504
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m5",
+          "type": "efface",
+          "box": [
+            784,
+            1266,
+            234,
+            580
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m6",
+          "type": "efface",
+          "box": [
+            74,
+            1484,
+            166,
+            362
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m7",
+          "type": "efface",
+          "box": [
+            242,
+            1496,
+            152,
+            340
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "blanc1",
+          "type": "efface",
+          "box": [
+            766,
+            1034,
+            300,
+            36
+          ],
+          "efface": "rangs"
+        }
+      ],
+      "texte_overlay": "whipped ricotta toasts with herb oil\nricotta, baguette, parsley, lemon zest, olive oil, green onions, chili flakes, black pepper",
+      "legende_banque": "three whipped ricotta toasts with green herb oil on an ornate silver tray above a curl of lemon peel on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/4.jpg",
+      "media_id": "07c2488d-e6f6-42d4-9935-8f4ee0a1d472"
+    },
+    {
+      "position": 5,
+      "image": "images/source/7706608649371716895/5.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "titre",
+          "box": [
+            260,
+            882,
+            560,
+            166
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            140,
+            1076,
+            318,
+            380
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            470,
+            1090,
+            176,
+            326
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m3",
+          "type": "efface",
+          "box": [
+            678,
+            1066,
+            182,
+            404
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m4",
+          "type": "efface",
+          "box": [
+            212,
+            1482,
+            266,
+            344
+          ],
+          "efface": "rangs"
+        }
+      ],
+      "texte_overlay": "banana honey greek yogurt plate\ngreek yogurt, banana, blackberry jam, honey, aleppo pepper",
+      "legende_banque": "a plate of greek yogurt with a halved banana, blackberry jam and honey above a peeled banana on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/5.jpg",
+      "media_id": "af0b7920-bfbf-4fae-a1a0-e28d80ccc25a"
+    },
+    {
+      "position": 6,
+      "image": "images/source/7706608649371716895/6.jpg",
+      "zones": [
+        {
+          "id": "titre",
+          "type": "titre",
+          "box": [
+            358,
+            938,
+            512,
+            150
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m1",
+          "type": "efface",
+          "box": [
+            210,
+            1242,
+            220,
+            526
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m2",
+          "type": "efface",
+          "box": [
+            444,
+            1184,
+            278,
+            198
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m3",
+          "type": "efface",
+          "box": [
+            506,
+            1432,
+            152,
+            340
+          ],
+          "efface": "rangs"
+        },
+        {
+          "id": "m4",
+          "type": "efface",
+          "box": [
+            708,
+            1350,
+            162,
+            384
+          ],
+          "efface": "rangs"
+        }
+      ],
+      "texte_overlay": "cottage cheese cucumber bites\ncucumber, cottage cheese, chili flakes, everything bagel seasoning",
+      "legende_banque": "cucumber rounds topped with cottage cheese and seasoning on a round wooden board on a white background",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/6.jpg",
+      "media_id": "f74a979d-326c-44cb-8321-4b8639021f9f"
+    },
+    {
+      "position": 7,
+      "image": "images/banque/bol-saumon-quinoa.jpg",
+      "zones": [
+        {
+          "id": "app",
+          "type": "calyra",
+          "box": [
+            262,
+            352,
+            556,
+            1150
+          ],
+          "rotation": 4,
+          "efface": "aucun"
+        }
+      ],
+      "slide_app": true,
+      "carte": {
+        "mois": "February 2026",
+        "jours": [
+          "MON",
+          "TUE",
+          "WED",
+          "THU",
+          "FRI",
+          "SAT",
+          "SUN"
+        ],
+        "calories": "Calories",
+        "proteines": "Protein",
+        "lipides": "Fat",
+        "glucides": "Carbs",
+        "micronutriments": "Micronutrients",
+        "voir_tout": "See all",
+        "calcium": "Calcium"
+      },
+      "texte_overlay": "bonus: don't forget to track your macros too",
+      "legende_banque": "a black bowl of salmon, quinoa, edamame, avocado, cottage cheese and salad with a tilted phone showing a calorie and macros tracking screen",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_louaannee/references/lo-013/7.jpg",
+      "media_id": "5b698158-ee66-43b6-b2d2-d773a2bbf902"
+    }
+  ]
+}

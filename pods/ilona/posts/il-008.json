@@ -1,0 +1,580 @@
+{
+ "id": "il-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+  "vues": 210700,
+  "publie_le": "2026-10-06",
+  "accroche": "cómo tuve un glow up en 21 días"
+ },
+ "titre": {
+  "es": "cómo tuve un glow up en 21 días",
+  "en": "how i had a glow up in 21 days",
+  "hu": "így lett glow upom 21 nap alatt",
+  "sr": "kako sam imala glow up za 21 dan",
+  "it": "come ho fatto il mio glow up in 21 giorni",
+  "pt-BR": "como eu tive um glow up em 21 dias",
+  "ro": "cum mi-am făcut glow up-ul în 21 de zile"
+ },
+ "legendes": {
+  "es": "#glowup #skincare #habitos #rutina",
+  "en": "#glowup #skincare #habits #routine",
+  "hu": "#glowup #skincare #szokások #rutin",
+  "sr": "#glowup #negakože #navike #rutina",
+  "it": "#glowup #skincare #abitudini #routine",
+  "pt-BR": "#glowup #skincare #habitos #rotina",
+  "ro": "#glowup #skincare #obiceiuri #rutina"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6838312657276193542"
+ },
+ "notes": "Remake de son post à 211 k vues (06/10), dans SA police : Montserrat SemiBold blanche ombrée (ajoutée à l'atelier le 10/12). Sa couverture (son selfie au miroir) remplacée par une photo de la banque (une fille blonde de dos) ; les marques de sa gourde, du tapis de course et de ses produits d'hygiène floutées ; sa slide 4 (une capture de son appli de skincare) retirée et sa liste renumérotée ; la slide Calyra ajoutée à la fin : une salade saumon-avocat de la banque, la vraie carte de l'appli.",
+ "images": {
+  "images/source/7693516493501304097/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+   "slide": 1
+  },
+  "images/banque/blonde-de-dos-pince.jpg": {
+   "source": "banque",
+   "banque": "04053e07-d09c-4ad1-bfa8-938408bf02af"
+  },
+  "images/source/7693516493501304097/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+   "slide": 2
+  },
+  "images/source/7693516493501304097/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+   "slide": 3
+  },
+  "images/source/7693516493501304097/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+   "slide": 5
+  },
+  "images/source/7693516493501304097/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ilona.pdt/photo/7693516493501304097",
+   "slide": 6
+  },
+  "images/banque/salade-saumon-avocat.jpg": {
+   "source": "banque",
+   "banque": "55e23e16-2aa4-45cb-92ef-92595c277de9"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7693516493501304097/1.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/blonde-de-dos-pince.jpg"
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      142,
+      1136,
+      796,
+      169
+     ],
+     "ecrire": [
+      108,
+      1152,
+      864,
+      397
+     ],
+     "taille": 66.0,
+     "pas": 1.3,
+     "efface": "rien",
+     "police": "montserrat"
+    }
+   ],
+   "es": {
+    "t": "cómo tuve un glow up en 21 días"
+   },
+   "en": {
+    "t": "how i had a glow up in 21 days"
+   },
+   "hu": {
+    "t": "így lett glow upom 21 nap alatt"
+   },
+   "sr": {
+    "t": "kako sam imala glow up za 21 dan"
+   },
+   "it": {
+    "t": "come ho fatto il mio glow up in 21 giorni"
+   },
+   "pt-BR": {
+    "t": "como eu tive um glow up em 21 dias"
+   },
+   "ro": {
+    "t": "cum mi-am făcut glow up-ul în 21 de zile"
+   }
+  },
+  {
+   "image": "images/source/7693516493501304097/2.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      560,
+      1360,
+      190,
+      170
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      310,
+      978,
+      540,
+      108
+     ],
+     "ecrire": [
+      276,
+      994,
+      608,
+      336
+     ],
+     "taille": 78.6,
+     "pas": 1.3,
+     "police": "montserrat"
+    }
+   ],
+   "es": {
+    "t": "1. 3L de agua"
+   },
+   "en": {
+    "t": "1. 3L of water"
+   },
+   "hu": {
+    "t": "1. 3 liter víz"
+   },
+   "sr": {
+    "t": "1. 3 l vode"
+   },
+   "it": {
+    "t": "1. 3 litri d'acqua"
+   },
+   "pt-BR": {
+    "t": "1. 3L de água"
+   },
+   "ro": {
+    "t": "1. 3 litri de apă"
+   }
+  },
+  {
+   "image": "images/source/7693516493501304097/3.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      50,
+      1530,
+      210,
+      130
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      940,
+      520,
+      130,
+      210
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      157,
+      492,
+      399,
+      95
+     ],
+     "ecrire": [
+      123,
+      508,
+      466,
+      323
+     ],
+     "taille": 83.0,
+     "pas": 1.3,
+     "police": "montserrat"
+    }
+   ],
+   "es": {
+    "t": "2. cardio"
+   },
+   "en": {
+    "t": "2. cardio"
+   },
+   "hu": {
+    "t": "2. kardió"
+   },
+   "sr": {
+    "t": "2. kardio"
+   },
+   "it": {
+    "t": "2. cardio"
+   },
+   "pt-BR": {
+    "t": "2. cardio"
+   },
+   "ro": {
+    "t": "2. cardio"
+   }
+  },
+  {
+   "image": "images/source/7693516493501304097/5.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      550,
+      760,
+      480,
+      660
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      215,
+      1060,
+      250,
+      480
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      405,
+      1300,
+      200,
+      260
+     ]
+    },
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      103,
+      540,
+      621,
+      105
+     ],
+     "ecrire": [
+      69,
+      556,
+      688,
+      333
+     ],
+     "taille": 71.2,
+     "pas": 1.3,
+     "police": "montserrat"
+    }
+   ],
+   "es": {
+    "t": "3. higiene bucal"
+   },
+   "en": {
+    "t": "3. oral hygiene"
+   },
+   "hu": {
+    "t": "3. szájhigiénia"
+   },
+   "sr": {
+    "t": "3. oralna higijena"
+   },
+   "it": {
+    "t": "3. igiene orale"
+   },
+   "pt-BR": {
+    "t": "3. higiene bucal"
+   },
+   "ro": {
+    "t": "3. igiena orală"
+   }
+  },
+  {
+   "image": "images/source/7693516493501304097/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      259,
+      470,
+      682,
+      92
+     ],
+     "ecrire": [
+      225,
+      486,
+      750,
+      320
+     ],
+     "taille": 75.3,
+     "pas": 1.3,
+     "police": "montserrat"
+    }
+   ],
+   "es": {
+    "t": "4. shot de retinol"
+   },
+   "en": {
+    "t": "4. retinol shot"
+   },
+   "hu": {
+    "t": "4. retinol shot"
+   },
+   "sr": {
+    "t": "4. retinol šot"
+   },
+   "it": {
+    "t": "4. shot di retinolo"
+   },
+   "pt-BR": {
+    "t": "4. shot de retinol"
+   },
+   "ro": {
+    "t": "4. shot de retinol"
+   }
+  },
+  {
+   "image": "images/banque/salade-saumon-avocat.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "tiktok",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      150,
+      180,
+      780,
+      300
+     ],
+     "taille": 44,
+     "pas": 1.3
+    },
+    {
+     "id": "s",
+     "type": "sous",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ecrire": [
+      180,
+      400,
+      720,
+      140
+     ],
+     "taille": 32,
+     "pas": 1.3
+    },
+    {
+     "id": "carte",
+     "type": "calyra",
+     "box": [
+      600,
+      1060,
+      420,
+      820
+     ],
+     "rotation": 6
+    }
+   ],
+   "es": {
+    "t": "come tu skincare: ahora sigo mis macros con la app Calyra",
+    "s": "lo que comes también se ve en tu piel",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "t": "eat your skincare: now i track my macros with the Calyra app",
+    "s": "what you eat shows on your skin too",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "t": "edd meg a skincare-ed: most a Calyra alkalmazással követem a makróimat",
+    "s": "amit eszel, az a bőrödön is látszik",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "t": "jedi svoj skincare: sada pratim makroe uz aplikaciju Calyra",
+    "s": "ono što jedeš vidi se i na tvojoj koži",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "t": "mangia la tua skincare: ora traccio i miei macro con l'app Calyra",
+    "s": "quello che mangi si vede anche sulla pelle",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "pt-BR": {
+    "t": "coma seu skincare: agora acompanho meus macros com o app Calyra",
+    "s": "o que você come também aparece na sua pele",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   },
+   "ro": {
+    "t": "mănâncă-ți skincare-ul: acum îmi urmăresc macro-urile cu aplicația Calyra",
+    "s": "ce mănânci se vede și pe pielea ta",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   }
+  }
+ ]
+}

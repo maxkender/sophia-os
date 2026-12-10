@@ -1405,6 +1405,37 @@ async function traiter(request: Request, db: Db, b: Corps): Promise<Response> {
       return json({ ok: true, mode: mode.mode, ...(await relances(db, mode, o)) });
     }
 
+    case "excuses_code": {
+      // 10/12 (Max) : les candidats dont l'email de code a été abandonné le 09/12 (panne de crédits Brevo) et qui n'ont
+      // toujours pas confirmé leur email : un email d'excuses, une seule fois (journal join_relances). Cron seulement ;
+      // `simuler: true` d'abord (rien ne part, la liste revient).
+      if (!(await estSecretCron(request.headers.get("x-cron-secret")))) return erreur("unauthorized", 401);
+      const simuler = b.simuler !== false;
+      const { data: rates } = await db.from("emails_envois").select("destinataire")
+        .eq("statut", "abandonne").contains("tags", ["join-code"])
+        .gte("cree_at", "2026-12-09T00:00:00Z").lt("cree_at", "2026-12-10T00:00:00Z").limit(2000);
+      const emails = [...new Set((rates ?? []).map((x) => String(x.destinataire).trim().toLowerCase()))];
+      if (!emails.length) return json({ ok: true, simuler, candidats: 0, envoyes: 0 });
+      const { data: cands } = await db.from("join_candidatures").select("*").in("email", emails)
+        .eq("test", false).is("email_verifie_at", null).is("expire_at", null).limit(2000);
+      const { data: deja } = await db.from("join_relances").select("candidature_id")
+        .eq("etape", "excuses_code").eq("statut", "envoye").limit(2000);
+      const faits = new Set((deja ?? []).map((x) => x.candidature_id as string));
+      // Une adresse, une seule fois : la candidature la plus récente.
+      const parEmail = new Map<string, Candidature>();
+      for (const c of (cands ?? []) as Candidature[]) {
+        const e = c.email.trim().toLowerCase();
+        const avant = parEmail.get(e);
+        if (!avant || avant.cree_at < c.cree_at) parEmail.set(e, c);
+      }
+      const cibles = [...parEmail.values()].filter((c) => !faits.has(c.id));
+      for (const c of cibles) {
+        await message(db, mode, c, "excuses_code", {}, null, simuler ? { simuler: "simulation (excuses code du 09/12)" } : {});
+      }
+      return json({ ok: true, simuler, adresses_ratees: emails.length, candidats: cibles.length,
+        pays: cibles.map((c) => c.pays), langues: cibles.map((c) => c.langue) });
+    }
+
     case "visite": {
       await evenement(db, "visite", null, enTest, {
         langue: String(b.langue ?? "").slice(0, 5), source: String(b.source ?? "").slice(0, 100),

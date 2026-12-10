@@ -959,9 +959,10 @@ export function texteRappelMotDePasse(v: {
 }
 
 export type TypeMessageJoin =
-  | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee";
+  | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee"
+  | "excuses_code";
 export const TYPES_MESSAGE_JOIN: readonly TypeMessageJoin[] = [
-  "code_rappel", "signature_j1", "signature_j3", "signature_vendredi", "expiree", "acces", "acceptee", "refusee",
+  "code_rappel", "signature_j1", "signature_j3", "signature_vendredi", "expiree", "acces", "acceptee", "refusee", "excuses_code",
 ];
 
 /**
@@ -1009,6 +1010,14 @@ export function texteMessage(
       return {
         objet: "Finish your application",
         corps: `${salut}\n\nYour application is almost done: you just need to confirm your email with the code we sent you. Log in with your email and we'll send you a new code.`,
+        bouton: "Finish my application",
+      };
+    // 10/12 (Max) : le 09/12, nos emails de code ne sont pas partis pendant quelques heures. Excuses, une fois, à ceux
+    // qui n'ont pas encore confirmé leur email : se reconnecter renvoie un nouveau code.
+    case "excuses_code":
+      return {
+        objet: "Sorry — your code didn't reach you",
+        corps: `${salut}\n\nWe're sorry: on December 9 our emails had a problem for a few hours, and the code to confirm your email may never have reached you.\n\nIf you're still interested, log in again with your email: we'll send you a new code right away. It takes 1 minute.`,
         bouton: "Finish my application",
       };
     case "signature_j1":

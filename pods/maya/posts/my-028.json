@@ -1,0 +1,286 @@
+{
+ "id": "my-028",
+ "format": "collage",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7695048627034541344",
+  "vues": 16100,
+  "publie_le": "2026-10-10",
+  "accroche": "Eux cet hiver… / OU / Nous cet hiver…"
+ },
+ "titre": {
+  "fr": "Eux cet hiver… ou nous cet hiver…",
+  "en": "Them this winter… or us this winter…",
+  "sr": "Oni ove zime… ili mi ove zime…",
+  "hu": "Ők ezen a télen… vagy mi ezen a télen…",
+  "it": "Loro quest’inverno… oppure noi quest’inverno…",
+  "ro": "Ei iarna asta… sau noi iarna asta…",
+  "de": "Die anderen diesen Winter… oder wir diesen Winter…"
+ },
+ "legendes": {
+  "fr": "winter arc activé ❄️ #musculationfemme #winterarc #gymmotivation",
+  "en": "winter arc on ❄️ #womenwholift #winterarc #gymmotivation",
+  "sr": "winter arc uključen ❄️ #teretana #winterarc #gymmotivation",
+  "hu": "winter arc bekapcsolva ❄️ #edzes #winterarc #gymmotivation",
+  "it": "winter arc attivato ❄️ #palestra #winterarc #gymmotivation",
+  "ro": "winter arc pornit ❄️ #salafemei #winterarc #gymmotivation",
+  "de": "Winter Arc an ❄️ #frauenimgym #winterarc #gymmotivation"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7572094878394469134"
+ },
+ "notes": "Remake (10/12) de son post prouvé du 10/10 (16,1 k vues, « Eux cet hiver… / OU / Nous cet hiver… », planche de la veille Apify du 09/12), refait comme le veut la règle du 09/12 (tous les posts, sans en sauter) : nouveau format « collage » ajouté à l’atelier (4 photos en 2 × 2, son texte TikTok au centre, une slide noire « OU »). Sa structure (Eux / OU / Nous), plus une 4e slide « …et en janvier » pour que la slide Calyra ne soit ni la couverture ni la dernière (pods/CALYRA.md) : la carte de l’appli posée sur la tuile du repas, dans le collage « Nous ». Nos photos (Seedream, sans visage ni marque ; ses Starbucks et sa montre de marque non repris). 7 langues traduites à la main.",
+ "images": {
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/photos/hiver-eux-cadeaux.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, close-up of Christmas presents wrapped in plain kraft paper with red ribbons under fir branches with fairy lights. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-eux-sapin.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a decorated Christmas tree in a cozy living room with many wrapped presents underneath, warm fairy lights, evening. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face.",
+   "retouche": "bord gauche rogné (un objet sombre flou) (10/12)"
+  },
+  "images/photos/hiver-eux-peluches.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a shelf of plush teddy bears and Christmas ornaments in a cozy decorated shop, warm light. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-eux-chocolat.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, two plain white mugs of hot chocolate with whipped cream and two cinnamon rolls on a wooden board, cozy knitted blanket, top-down. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-nous-salle.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a young woman seen from behind in a dark moody gym at night, wearing a plain black hoodie and plain black leggings, standing by a rack of dumbbells. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-nous-gourde.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, close-up of a hand holding a plain matte stainless steel water bottle in a gym, dumbbells softly blurred in the background. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-nous-neige.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a young woman seen from behind running on a snowy park path in winter, plain black jacket and leggings, bare trees, overcast sky. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-nous-assiette.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, top-down photo of a high-protein lunch: grilled chicken, rice, broccoli, avocado and a boiled egg on a plain ceramic plate, on a light wooden table. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-janvier-mealprep.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, meal prep glass containers with chicken, rice and green vegetables lined up on a bright kitchen counter, top-down. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-janvier-carnet.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, top-down photograph of a hand writing in a plain open notebook beside a cup of black coffee on a wooden table, morning window light, the pages only show scribbled lines, plain unbranded pen. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-janvier-rue.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, early winter morning at sunrise, a young woman seen from behind walking on a snowy street carrying a plain black gym bag. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  },
+  "images/photos/hiver-janvier-etirement.jpg": {
+   "source": "généré (fal)",
+   "modele": "seedream_v4",
+   "prompt": "Realistic candid phone photo, vertical, a young woman seen from behind sitting on a plain yoga mat stretching in a bright minimalist gym with big windows, plain beige sportswear, snowy city outside. Natural light, slightly grainy, aesthetic. No readable text, no logos, no brand names, no lettering anywhere, no visible face."
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/photos/hiver-eux-sapin.jpg",
+    "images/photos/hiver-eux-chocolat.jpg",
+    "images/photos/hiver-eux-peluches.jpg",
+    "images/photos/hiver-eux-cadeaux.jpg"
+   ],
+   "texte_y": 960,
+   "fr": {
+    "texte": "Eux cet hiver…"
+   },
+   "en": {
+    "texte": "Them this winter…"
+   },
+   "sr": {
+    "texte": "Oni ove zime…"
+   },
+   "hu": {
+    "texte": "Ők ezen a télen…"
+   },
+   "it": {
+    "texte": "Loro quest’inverno…"
+   },
+   "ro": {
+    "texte": "Ei iarna asta…"
+   },
+   "de": {
+    "texte": "Die anderen diesen Winter…"
+   }
+  },
+  {
+   "type": "noir",
+   "texte_y": 960,
+   "fr": {
+    "texte": "OU"
+   },
+   "en": {
+    "texte": "OR"
+   },
+   "sr": {
+    "texte": "ILI"
+   },
+   "hu": {
+    "texte": "VAGY"
+   },
+   "it": {
+    "texte": "OPPURE"
+   },
+   "ro": {
+    "texte": "SAU"
+   },
+   "de": {
+    "texte": "ODER"
+   }
+  },
+  {
+   "type": "calyra",
+   "photos": [
+    "images/photos/hiver-nous-salle.jpg",
+    "images/photos/hiver-nous-neige.jpg",
+    "images/photos/hiver-nous-assiette.jpg",
+    "images/photos/hiver-nous-gourde.jpg"
+   ],
+   "tuile_calyra": 2,
+   "texte_y": 960,
+   "fr": {
+    "titre": [
+     "Nous cet hiver…"
+    ],
+    "texte": "des assiettes riches en protéines, vérifiées sur **l’appli Calyra**",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "Us this winter…"
+    ],
+    "texte": "high-protein plates, checked in **the Calyra app**",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "Mi ove zime…"
+    ],
+    "texte": "tanjiri puni proteina, provereni u **aplikaciji Calyra**",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "Mi ezen a télen…"
+    ],
+    "texte": "fehérjedús tányérok, a **Calyra alkalmazásban** ellenőrizve",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "Noi quest’inverno…"
+    ],
+    "texte": "piatti ricchi di proteine, controllati nell’**app Calyra**",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "Noi iarna asta…"
+    ],
+    "texte": "farfurii bogate în proteine, verificate în **aplicația Calyra**",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "Wir diesen Winter…"
+    ],
+    "texte": "proteinreiche Teller, geprüft mit der **Calyra-App**",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "collage",
+   "photos": [
+    "images/photos/hiver-janvier-rue.jpg",
+    "images/photos/hiver-janvier-mealprep.jpg",
+    "images/photos/hiver-janvier-etirement.jpg",
+    "images/photos/hiver-janvier-carnet.jpg"
+   ],
+   "texte_y": 960,
+   "fr": {
+    "texte": "…et en janvier, on est déjà lancées"
+   },
+   "en": {
+    "texte": "…and in January, we’re already going"
+   },
+   "sr": {
+    "texte": "…a u januaru smo već u ritmu"
+   },
+   "hu": {
+    "texte": "…januárban pedig már javában edzünk"
+   },
+   "it": {
+    "texte": "…e a gennaio siamo già partite"
+   },
+   "ro": {
+    "texte": "…iar în ianuarie suntem deja pornite"
+   },
+   "de": {
+    "texte": "…und im Januar sind wir schon mittendrin"
+   }
+  }
+ ]
+}

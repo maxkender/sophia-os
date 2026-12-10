@@ -9,13 +9,13 @@ C={"en":("6 habits","of people who","quietly get very rich"),
 "pt-BR":("6 hábitos","de pessoas que","ficam muito ricas em silêncio"),
 "tr":("sessizce çok zengin","olan insanların","6 alışkanlığı")}
 H={
-"en":[("THEY ACT BEFORE THEY FEEL READY","They do not stay stuck in planning mode. Once something makes sense enough, they move. Action gives them information that planning never does."),
+"en":[("THEY ACT BEFORE\nTHEY FEEL READY","They do not stay stuck in planning mode. Once something makes sense enough, they move. Action gives them information that planning never does."),
 ("THEY ARE CLEAR ABOUT WHAT THEY WANT","They are clear on their goals and priorities. When something comes up, they assess whether it directly supports those goals and moves them closer to what they are building."),
 ("THEY KEEP FEEDING THEIR MIND","They give a few minutes a day to something that sharpens their taste, like one masterpiece and its story with an app like Artura. Curiosity compounds, just like money."),
 ("THEY TEST QUICKLY AND MOVE ON","They take action, see what works, adjust and try again. Failure is treated as data, not a personal setback."),
 ("THEY ARE SELECTIVE WITH THEIR TIME","They do not agree to everything just because it sounds good. Protecting their time and energy allows them to focus on things that actually matter."),
 ("THEY BUILD MULTIPLE INCOME STREAMS","They do not rely on a single source of income. Over time, they create additional streams so one area of life does not control their financial stability.")],
-"hu":[("CSELEKSZENEK, MIELŐTT KÉSZNEK ÉREZNÉK MAGUKAT","Nem ragadnak le a tervezésnél. Ha valami elég értelmesnek tűnik, lépnek. A cselekvés olyan információt ad, amit a tervezés soha."),
+"hu":[("NEM VÁRJÁK MEG, HOGY KÉSZEN ÁLLJANAK","Nem ragadnak le a tervezésnél. Ha valami elég értelmesnek tűnik, lépnek. A cselekvés olyan információt ad, amit a tervezés soha."),
 ("PONTOSAN TUDJÁK, MIT AKARNAK","Tisztában vannak a céljaikkal és a prioritásaikkal. Ha jön valami, megnézik, hogy közvetlenül szolgálja-e ezeket a célokat, és közelebb viszi-e őket ahhoz, amit építenek."),
 ("FOLYAMATOSAN TÁPLÁLJÁK AZ ELMÉJÜKET","Naponta pár percet szánnak valamire, ami csiszolja az ízlésüket, például egy remekműre és a történetére egy olyan appal, mint az Artura. A kíváncsiság kamatozik, akárcsak a pénz."),
 ("GYORSAN KIPRÓBÁLNAK, AZTÁN LÉPNEK TOVÁBB","Cselekszenek, megnézik, mi működik, módosítanak, és újra próbálkoznak. A kudarc számukra adat, nem személyes visszaesés."),
@@ -65,7 +65,7 @@ def ligne(id,pol,base,t,cx=540,W=1040,lg=None,al=None,typ="titre"):
     if al: d["aligne"]=al
     return d
 # n : (chiffre (base, cx), titre (haut, bas, x0/cx, largeur, gauche?), paragraphe (haut, bas, centre, largeur, gauche?), taille titre, pas titre, taille par, pas par)
-S={2:((417,540),(463,611,545,560,False),(664,848,551,800,False),70,1.41,37,1.4),
+S={2:((417,540),(463,611,545,700,False),(664,848,551,800,False),70,1.41,37,1.4),
    3:((660,195),(544,726,284,560,True),(766,919,217,690,True),70,0.93,30,1.45),
    4:((491,532),(548,669,550,700,False),(706,820,556,800,False),70,1.03,30,1.5),
    5:((511,523),(546,660,563,560,False),(718,902,578,580,False),70,1.03,36,1.44),
@@ -81,6 +81,7 @@ MASK={1:[[395,507,325,103],[170,603,770,244]],
 slides=[]
 for n in range(1,8):
     zs=[dict(id=f"m{i}",type="masque",box=b) for i,b in enumerate(MASK[n])]
+    if n==7: zs+=[dict(id="f0",type="flou",box=[950,235,130,130]),dict(id="f1",type="flou",box=[245,355,160,130])]
     if n==1:
         zs+= [ligne("a","cormi",600,113,lg=1000),ligne("b","corm",704,124,lg=1000),ligne("c","cormi",800,113,lg=1000)]
         for z0 in zs[-3:]: z0["espace"]=-0.02
@@ -91,7 +92,9 @@ for n in range(1,8):
             tz=dict(id="t",type="titre",police="oran",efface="rien",box=[tx-10,t0-12,tw+20,t1-t0+40],taille=tt,pas=tp,largeur=tw,aligne="gauche")
             pz=dict(id="p",type="texte",police="quest",efface="rien",box=[pc-10,p0-30,pw+20,p1-p0+90],taille=pt,pas=pp,largeur=pw,aligne="gauche")
         else:
-            tz=dict(id="t",type="titre",police="oran",efface="rien",box=[round(tx-(tw+80)/2),t0-14,tw+80,t1-t0+28],taille=tt,pas=tp,largeur=tw)
+            hh=t1-t0+28; yy=t0-14
+            if n==2: hh=240; yy=round((t0+t1)/2-120)
+            tz=dict(id="t",type="titre",police="oran",efface="rien",box=[round(tx-(tw+80)/2),yy,tw+80,hh],taille=tt,pas=tp,largeur=tw)
             h=p1-p0+110; W=min(pw+60,2*min(pc,1080-pc)-8)
             pz=dict(id="p",type="texte",police="quest",efface="rien",box=[round(pc-W/2),round((p0+p1)/2-h/2),W,h],taille=pt,pas=pp,largeur=pw)
         zs+=[tz,pz]
@@ -106,7 +109,7 @@ post={"id":"cg-015","format":"remake",
 "source":{"url":URL,"vues":17700,"publie_le":"2026-04-15","accroche":"6 habits of people who quietly get very rich"},
 "titre":{l:" ".join(C[l]) for l in L},"legendes":LEG,
 "musique":{"titre":"i love vlada","url":"https://www.tiktok.com/music/i-love-vlada-7262356106323004193"},
-"notes":"Remake d'un post prouvé (17,7 k) : « 6 habits of people who quietly get very rich » (15/04, 7 slides : sa couverture, puis une habitude par slide, chiffre en italique, titre en capitales condensées, paragraphe) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans ses polices (Cormorant Garamond, Oranienbaum, Questrial : ajoutées à l'atelier, OFL) dans les 7 langues. Ses paragraphes justifiés (habitudes 2 et 6) alignés à gauche. Slide 4 (au milieu) : son habitude 3 (« they keep their goals private ») devient l'habitude Artura (« one masterpiece and its story with an app like Artura »), le LOGO dessous ; jamais une capture.",
+"notes":"Remake d'un post prouvé (17,7 k) : « 6 habits of people who quietly get very rich » (15/04, 7 slides : sa couverture, puis une habitude par slide, chiffre en italique, titre en capitales condensées, paragraphe) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans ses polices (Cormorant Garamond, Oranienbaum, Questrial : ajoutées à l'atelier, OFL) dans les 7 langues. Pixellisée : l'enseigne d'une boulangerie (slide 7). Ses paragraphes justifiés (habitudes 2 et 6) alignés à gauche. Slide 4 (au milieu) : son habitude 3 (« they keep their goals private ») devient l'habitude Artura (« one masterpiece and its story with an app like Artura »), le LOGO dessous ; jamais une capture.",
 "images":{f"images/source/{P}/{n}.jpg":{"source":"sa slide","url":URL,"slide":n} for n in range(1,8)},
 "slides":slides}
 json.dump(post,open("posts/cg-015.json","w"),ensure_ascii=False,indent=1); print("ok")

@@ -29,7 +29,7 @@
   "titre": "i love vlada",
   "url": "https://www.tiktok.com/music/i-love-vlada-7262356106323004193"
  },
- "notes": "Remake d'un post prouvé (17,7 k) : « 6 habits of people who quietly get very rich » (15/04, 7 slides : sa couverture, puis une habitude par slide, chiffre en italique, titre en capitales condensées, paragraphe) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans ses polices (Cormorant Garamond, Oranienbaum, Questrial : ajoutées à l'atelier, OFL) dans les 7 langues. Ses paragraphes justifiés (habitudes 2 et 6) alignés à gauche. Slide 4 (au milieu) : son habitude 3 (« they keep their goals private ») devient l'habitude Artura (« one masterpiece and its story with an app like Artura »), le LOGO dessous ; jamais une capture.",
+ "notes": "Remake d'un post prouvé (17,7 k) : « 6 habits of people who quietly get very rich » (15/04, 7 slides : sa couverture, puis une habitude par slide, chiffre en italique, titre en capitales condensées, paragraphe) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans ses polices (Cormorant Garamond, Oranienbaum, Questrial : ajoutées à l'atelier, OFL) dans les 7 langues. Pixellisée : l'enseigne d'une boulangerie (slide 7). Ses paragraphes justifiés (habitudes 2 et 6) alignés à gauche. Slide 4 (au milieu) : son habitude 3 (« they keep their goals private ») devient l'habitude Artura (« one masterpiece and its story with an app like Artura »), le LOGO dessous ; jamais une capture.",
  "images": {
   "images/source/7629070952239828246/1.jpg": {
    "source": "sa slide",
@@ -271,14 +271,14 @@
      "police": "oran",
      "efface": "rien",
      "box": [
-      225,
-      449,
-      640,
-      176
+      155,
+      417,
+      780,
+      240
      ],
      "taille": 70,
      "pas": 1.41,
-     "largeur": 560
+     "largeur": 700
     },
     {
      "id": "p",
@@ -298,12 +298,12 @@
    ],
    "en": {
     "n": "1.",
-    "t": "THEY ACT BEFORE THEY FEEL READY",
+    "t": "THEY ACT BEFORE\nTHEY FEEL READY",
     "p": "They do not stay stuck in planning mode. Once something makes sense enough, they move. Action gives them information that planning never does."
    },
    "hu": {
     "n": "1.",
-    "t": "CSELEKSZENEK, MIELŐTT KÉSZNEK ÉREZNÉK MAGUKAT",
+    "t": "NEM VÁRJÁK MEG, HOGY KÉSZEN ÁLLJANAK",
     "p": "Nem ragadnak le a tervezésnél. Ha valami elég értelmesnek tűnik, lépnek. A cselekvés olyan információt ad, amit a tervezés soha."
    },
    "sr": {
@@ -850,6 +850,26 @@
       794,
       692,
       204
+     ]
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      950,
+      235,
+      130,
+      130
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      245,
+      355,
+      160,
+      130
      ]
     },
     {

@@ -1,0 +1,109 @@
+{
+  "id": "rt-061",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7708764551000362261",
+    "vues": 7220,
+    "publie_le": "2026-11-16",
+    "accroche": "meet people to FIND URSELF."
+  },
+  "titre": {
+    "en": "meet people to find urself"
+  },
+  "legendes": {
+    "en": "there's a whole world outside school, with different people, perspectives and experiences waiting.\n\nmeeting people who think differently can teach u something about urself that u never noticed.\n\nsave this for ur next weekend.\n\n#friends #findingyourself #teenager #growth #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/rue-nuit.jpg": "0201ee23-9864-4050-bb43-27a73b41517b",
+    "images/banque/lanternes-papier.jpg": "cbe6422b-934c-46a0-9de4-34eb08ca2591"
+  },
+  "notes": "Remake d'un post prouvé de @raretheory_ (7,2 k vues, 16/11, « meet people to FIND URSELF. », sous-titre « number 5 is more important ») : même accroche et même sous-titre, ses six idées ramenées à cinq (intérêts, communautés, bénévolat ou petit boulot, cours, lieux selon l'intérêt) pour tenir les 8 slides du gabarit, sa recherche TikTok retirée (marque), réécrites. Ses photos (un yacht, des célébrités, un enfant) remplacées par la banque. Slide Sophia (3, hors numérotation, cta B), LOGO, jamais une capture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/rue-nuit.jpg"
+        },
+        {
+          "image": "images/banque/lanternes-papier.jpg"
+        }
+      ],
+      "en": {
+        "titre": "meet people to\nfind urself",
+        "sous_titre": "number 5 is more important."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "find ur interests first",
+        "paragraphes": [
+          "u gotta know what u like and what u need in a friendship, and set boundaries about it.",
+          "through ur interests u can find people who share them. love games? try an online game where u can chat with others."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "join a community or a club",
+        "paragraphes": [
+          "u can meet people outside ur school who share ur interests or want to explore something new.",
+          "u'll meet different ways of thinking while learning something and having a bit of responsibility."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "sans_numero": true,
+      "en": {
+        "titre": "what i do first",
+        "paragraphes": [
+          "before i go somewhere new, i do the 10-minute lesson on Sophia. one short lesson a day: history, philosophy, science, geopolitics, literature, economics.",
+          "each one is written by actual professors and ends with a little quiz. it gives me something to talk about with new people."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "volunteer or work",
+        "paragraphes": [
+          "a job at a cafe, or volunteering somewhere, puts u next to people u'd never meet otherwise. sometimes even animals, depending on where u help.",
+          "it makes ur time feel worthwhile."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "take a class or a new course",
+        "paragraphes": [
+          "a new language, a subject u need for an exam, acting, anything. classes are my favorite way to meet people.",
+          "u share the same goal from the first day."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "go where ur interests are",
+        "paragraphes": [
+          "skating, bmx, scooters: skateparks and rec centers. gaming, tabletop games: game cafes and card shops.",
+          "volleyball, soccer, basketball: local leagues. climbing, martial arts: climbing gyms."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one of these for this weekend. meeting people starts with showing up.",
+        "gras": "OR.. keep waiting for friends to find u."
+      }
+    }
+  ]
+}

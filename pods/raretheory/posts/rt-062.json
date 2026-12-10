@@ -1,0 +1,100 @@
+{
+  "id": "rt-062",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7711733845569211669",
+    "vues": 6115,
+    "publie_le": "2026-11-24",
+    "accroche": "3 things that happen when u don't know urself"
+  },
+  "titre": {
+    "en": "3 things that happen if u don't know urself"
+  },
+  "legendes": {
+    "en": "knowing urself changes how u move through life. it shapes ur decisions, how u handle emotions, and how much u rely on other people's opinions.\n\nsave this and ask urself one honest question tonight.\n\n#selfawareness #knowurself #selfimprovement #growth #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/echiquier-dessus.jpg": "348fc5cc-d0a4-4f23-9340-e3bb5f146305",
+    "images/banque/pion-ombre.jpg": "2ef26f8a-4c1c-4a6c-8587-501ce03c88f6"
+  },
+  "notes": "Remake d'un post prouvé de @raretheory_ (6,1 k vues, 24/11, « 3 things that happen when u don't know urself ») : même accroche, mêmes trois points dans le même ordre (u don't know ur path, ur emotions take over, external approval), réécrits ; une slide d'intro hors numérotation pour atteindre les 7 slides du gabarit sans casser le « 3 », comme rt-052. Ses photos (une voiture et des chevaux, un pion et l'ombre d'un roi) remplacées par deux photos d'échecs de la banque. Slide Sophia (4, hors numérotation, cta C), LOGO, jamais une capture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/echiquier-dessus.jpg"
+        },
+        {
+          "image": "images/banque/pion-ombre.jpg"
+        }
+      ],
+      "en": {
+        "titre": "3 things that happen\nif u don't know urself",
+        "sous_titre": "do u really know urself?"
+      }
+    },
+    {
+      "type": "point",
+      "sans_numero": true,
+      "en": {
+        "titre": "most of us never check",
+        "paragraphes": [
+          "most of us can name our favorite song but not what we actually want from life.",
+          "these three things show up when we never stop to look."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "u don't know ur path",
+        "paragraphes": [
+          "u spend so long chasing other people's expectations that u never stop to ask what u really want.",
+          "knowing ur own interests and values gives u a direction that actually feels right."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "ur emotions take over",
+        "paragraphes": [
+          "when something bothers u, u react before understanding why it affects u.",
+          "spot ur triggers and ur limits, and u get to choose how to respond instead of just reacting."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "sans_numero": true,
+      "en": {
+        "titre": "a daily lesson",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "learning a little every day is how i found out what i actually like."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "u need everyone's approval",
+        "paragraphes": [
+          "u ask family, friends and the internet before every decision, and slowly their opinion starts steering u.",
+          "a stronger sense of self lets u trust ur own judgment and feel secure without needing anyone's validation."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and ask urself one honest question tonight: what do i actually want?",
+        "gras": "OR.. keep letting everyone else answer it."
+      }
+    }
+  ]
+}

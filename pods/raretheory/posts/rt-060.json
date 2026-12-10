@@ -1,0 +1,109 @@
+{
+  "id": "rt-060",
+  "source": {
+    "url": "https://www.tiktok.com/@raretheory_/photo/7705318986560408853",
+    "vues": 7296,
+    "publie_le": "2026-11-07",
+    "accroche": "what i do to keep my cortisol low"
+  },
+  "titre": {
+    "en": "what i changed to protect my peace"
+  },
+  "legendes": {
+    "en": "i used to think a better life meant doing more. lately i pay more attention to what i let into my day.\n\nnothing revolutionary, just small things that make everyday life feel lighter.\n\ntake what resonates, leave what doesn't.\n\n#selfcare #peace #habits #slowliving #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/montagnes.jpg": "2e1aba7f-85ef-499b-8dda-32daf4b385b8",
+    "images/banque/laine-tasse.jpg": "791ba3c7-16f6-4ffc-a90f-c6bb65a80978"
+  },
+  "notes": "Remake d'un post prouvé de @raretheory_ (7,3 k vues, 07/11, « what i do to keep my cortisol low ») : même famille (ses habitudes de vie en points), accroche reformulée sans « cortisol » (sujet de santé : jamais de conseil médical), ses cinq habitudes sans amour ni rencontres (téléphone le matin, temps d'écran, musique instrumentale, ragots, nature), réécrites. Ses images de couverture (une fille en méditation, un texte « Peace ») remplacées par la banque. Slide Sophia (3, hors numérotation, cta A), LOGO, jamais une capture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/montagnes.jpg"
+        },
+        {
+          "image": "images/banque/laine-tasse.jpg"
+        }
+      ],
+      "en": {
+        "titre": "what i changed to\nprotect my peace",
+        "sous_titre": "nothing revolutionary."
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "no phone for the first hour",
+        "paragraphes": [
+          "before the day starts, give ur brain an hour without other people's opinions. clean ur room, take a shower, make breakfast.",
+          "u start the morning on ur terms, not on someone else's feed."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "keep screen time under control",
+        "paragraphes": [
+          "doomscrolling is easy when every video is made to keep u watching. i still do it sometimes, but i keep it small.",
+          "and i swap part of it for reading: a book, an article, a long essay. u'll feel the difference."
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "sans_numero": true,
+      "en": {
+        "titre": "one lesson a night",
+        "paragraphes": [
+          "i don't scroll before bed anymore. every night i do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+          "they're written by actual professors, with a little quiz after. a quiet 10 minutes i look forward to."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "put on instrumental music",
+        "paragraphes": [
+          "when i study or work, i play instrumental playlists, mostly nature-inspired ones. when i read, softer fairy-tale ones.",
+          "no lyrics to pull ur attention away."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "walk away from gossip",
+        "paragraphes": [
+          "some conversations drain u, like talking to someone who judges everyone and assumes the worst. u're allowed to leave them early.",
+          "protect ur energy the way u protect ur time."
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "en": {
+        "titre": "reconnect with nature",
+        "paragraphes": [
+          "even in a city, a park counts. a short walk, a bench, some trees.",
+          "it's small, but it really helps."
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and try one of these tomorrow morning. peace is built from small things.",
+        "gras": "OR.. keep scrolling until midnight again."
+      }
+    }
+  ]
+}

@@ -51,6 +51,7 @@ import {
 } from "./slide_media.ts";
 import {
   estNouveauDepuisImport,
+  garderNouveaux,
   idPostTiktok,
   maxIdTiktok,
   normaliserCreateTime,
@@ -1113,6 +1114,11 @@ export async function listerUrlsCompteReference(
     ordre?: "vues" | "recents";
     /** 15/11 : ignorer l'essai de la source pour ce passage (plafond `maxParMaj` posé à la main). */
     sansEssai?: boolean;
+    /**
+     * 1055 (P113) : avec `nouveauxSeulement`, ne prendre que les posts publiés depuis le dernier relevé (source
+     * « épuisée » : sa dernière tranche n'a presque rien gardé, la suite de son catalogue n'est plus reprise).
+     */
+    nouveauxDepuisImport?: boolean;
   } = {},
 ): Promise<ListingCompte> {
   const { data: ref } = await supabase
@@ -1214,12 +1220,21 @@ export async function listerUrlsCompteReference(
   }
   // 0686 : l'essai de la source et la tranche par mise à jour. `murs` est trié
   // par vues, on garde donc les meilleurs ; le reste attend la fois suivante.
+  // 1055 (P113) : source épuisée, seulement ses posts publiés depuis son dernier relevé.
+  const candidats = opts.nouveauxSeulement && opts.nouveauxDepuisImport
+    ? garderNouveaux(murs, createTimeParId, dernierImportAt)
+    : murs;
+  if (candidats.length < murs.length) {
+    diagnostic.push(
+      `source épuisée : seulement les posts publiés depuis le dernier relevé, ${murs.length - candidats.length} ancien(s) du catalogue laissé(s)`,
+    );
+  }
   const essaiMax = opts.sansEssai ? null : (ref as { essai_max?: number | null }).essai_max ?? null;
   const plafond = opts.nouveauxSeulement
     ? plafondEnfilage({ essaiMax, dejaDeLaSource: deCetteSource.length, maxParMaj: opts.maxParMaj ?? null })
     : null;
-  const retenus = plafond === null ? murs : murs.slice(0, plafond);
-  const reportes = murs.length - retenus.length;
+  const retenus = plafond === null ? candidats : candidats.slice(0, plafond);
+  const reportes = candidats.length - retenus.length;
   if (reportes > 0) {
     diagnostic.push(
       essaiMax !== null

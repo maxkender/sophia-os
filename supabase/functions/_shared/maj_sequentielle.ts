@@ -103,6 +103,11 @@ export interface MajCompte {
    */
   ordre?: "vues" | "recents";
   max?: number;
+  /**
+   * 1055 (P113) : source épuisée (sa dernière tranche a gardé moins de 10 %) : seulement ses posts publiés depuis
+   * son dernier relevé. Posé par le lot du matin (`bleo_sources_lot`).
+   */
+  nouveaux?: boolean;
 }
 
 export interface MajJournalLigne {

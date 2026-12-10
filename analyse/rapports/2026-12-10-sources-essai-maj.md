@@ -56,4 +56,26 @@ Données : base de prod, lue le 10/12.
 5. **Côté labels : surveiller les sources neuves par label et par semaine** (alpha_male : 0 entre le 20/11 et le 7/12).
    - **Qui :** ops et éclaireurs.
 
-Ce rapport ne change rien en production.
+Ce rapport ne changeait rien en production. La suite, ci-dessous, a été faite le jour même.
+
+## Suite du 10/12 : 1, 2 et 4 faits, mindreva.uk relancée
+
+Max : « fais 1, 2 et 4 (le jugement doit rester assez facile, on a pas bcp d'imports …), et relancer mindreva.uk non ? ». Migration `1055_sources_essai_quotidien_suite_epuisee.sql`.
+
+- **1. Jugés chaque matin.** `sources_essais_juger` passe tous les jours à 6 h 02 (cron `sources-essais-juger`, avant : le lundi seulement).
+  - Une source avec 10 posts mesurés et un bon r (au-dessus de 0,95, ou de son label) est levée le matin même.
+  - La suite de son catalogue part aussitôt, comme pour un essai levé à la main.
+  - **Pas plus sévère :** un essai qui échoue n'est jugé que le lundi, comme avant, avec les mêmes seuils. Une source a donc toujours jusqu'au lundi pour se rattraper.
+  - **Demain matin, 11/12 :** frontline.history1, histoiresansfiltre7, deeppsychology8 et emmaproductivity_ devraient être levées, au lieu du 14/12.
+- **2. Sources épuisées : seulement leurs nouveaux posts.** Une source est « épuisée » quand sa dernière tranche (20 imports ou plus dans la même semaine, import fini) a gardé moins de 10 % de ses slideshows. Hors essai seulement.
+  - Le lot du matin la passe après les autres et ne lui prend que ses posts publiés depuis son dernier relevé, 10 au plus.
+  - **Le 10/12 :** 20 sources, dont better.with.ava (0 gardé sur 100), lena.psychologie (0 sur 100), king.sokas (0 sur 92) et maya.muscu (9 sur 100).
+  - **Ce qui reste à faire :** le filtre « nouveaux posts seulement » est dans la fonction d'import. Il ne sera en place qu'une fois la branche fusionnée sur main. D'ici là, une source épuisée prend ses 10 posts manquants les plus récents, au lieu de 100 par vues.
+- **4. Le délai ne coupe plus une source sans créneaux.**
+  - Passé 21 jours, l'essai reste ouvert tant que la source a encore de quoi être mesurée : un contenu à tester, ou un passage posé pas encore mesuré.
+  - La fin reste garantie : à 42 jours, l'ancienne règle s'applique.
+  - Dans la file à juger, les contenus des sources à l'essai qui attendent leurs mesures passent maintenant avant les imports frais, juste ce qu'il faut pour leurs 10 mesures. Le 10/12 : 6 sources, 25 contenus (deviens_indestructible : 4).
+- **3. (part de 10 k dans le verdict) : pas fait,** comme demandé.
+- **mindreva.uk :** essai levé à la main (`sources_essai_lever`). Ses 30 slideshows étaient tous gardés. La tranche suivante (100 posts, les plus vus d'abord) part tout de suite.
+
+Retour arrière : voir l'en-tête de la migration. Le plus simple pour le point 2 : mettre `suite_garde_min` à 0.

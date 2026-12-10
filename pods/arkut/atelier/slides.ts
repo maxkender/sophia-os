@@ -15,7 +15,13 @@
 //       « carte »      : sa carte de citation (« THE ONLY LIMIT IS YOUR MIND ») :
 //                        manuscrite (Mynerve), blanche, en capitales, centrée ;
 //       « sous-titre » : un sous-titre de film (« Please keep your dreams alive. ») :
-//                        Arimo blanc, centré en bas de la photo.
+//                        Arimo blanc, centré en bas de la photo ;
+//       « libre »      : ses autres cartes, réglées à la main (police, couleur,
+//                        alignement, position, `etroit` pour sa sans-serif étroite
+//                        blanche sur bleu, « Forget all the reasons… ») ;
+//   - `aplat` : un rectangle d'une seule couleur (sa couleur de fond) posé sur sa
+//     slide : un tweet devient une carte de citation sans nom, @ ni avatar
+//     (« worst case scenario I'll make it… » sur blanc), la phrase réécrite en « libre ».
 // Aucune image générée : ses photos, la banque de l'OS ou un tableau du Met.
 
 import { createCanvas, GlobalFonts, loadImage, type SKRSContext2D } from "@napi-rs/canvas";
@@ -33,7 +39,15 @@ GlobalFonts.registerFromPath(join(RACINE, "polices", "Mynerve-Regular.ttf"), "My
 GlobalFonts.registerFromPath(join(RACINE, "polices", "Arimo-Regular.ttf"), "Arimo");
 
 export type Texte = {
-  style: "carte" | "sous-titre";
+  style: "carte" | "sous-titre" | "libre";
+  /** « libre » : police, couleur (#fff par défaut), alignement, x (gauche, ou centre si « centre »), largeur, interligne (× taille), etroit (échelle horizontale), capitales ; y = ligne de base de la 1re ligne, ou le bloc centré dans la bande sans y. */
+  police?: "Arimo" | "Mynerve";
+  couleur?: string;
+  alignement?: "gauche" | "centre" | "justifie";
+  x?: number;
+  interligne?: number;
+  etroit?: number;
+  capitales?: boolean;
   /** Taille de la police (px sur 1080 × 1920) ; par défaut 92 (carte) ou 36 (sous-titre). */
   taille?: number;
   /** Largeur maximale d'une ligne (carte) ; par défaut 520. */
@@ -50,9 +64,12 @@ export type Slide = {
   effacer?: { zone: [number, number, number, number]; seuil?: number; dilate?: number };
   tableau?: { src: string; /** centre (x, y) et largeur l du cadrage 4:3, de 0 à 1 ; tout le tableau par défaut */ cadre?: [number, number, number] };
   flous?: [number, number, number, number][];
+  /** Un aplat de sa couleur de fond ([x, y, l, h], la bande par défaut) : ce qu'il couvre disparaît (le nom, le @ et l'avatar d'un tweet). */
+  aplat?: Aplat | Aplat[];
   texte?: Texte;
   artura?: boolean;
 };
+export type Aplat = { couleur: string; zone?: [number, number, number, number] };
 export type Source = { source: string; url?: string; slide?: number; met?: string; banque?: string };
 export type Post = {
   id: string;
@@ -106,6 +123,12 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
   ctx.fillRect(0, 0, L, H);
   ctx.drawImage(await loadImage(readFileSync(join(RACINE, s.fond ?? s.image))), 0, 0, L, H);
 
+  for (const a of s.aplat ? [s.aplat].flat() : []) {
+    const [x, y, l, h] = a.zone ?? [BANDE.x, BANDE.y, BANDE.l, BANDE.h];
+    ctx.fillStyle = a.couleur;
+    ctx.fillRect(x, y, l, h);
+  }
+
   if (s.tableau) {
     const t = await loadImage(readFileSync(join(RACINE, s.tableau.src)));
     const [cx, cy, cl] = s.tableau.cadre ?? [0.5, 0.5, 1];
@@ -143,7 +166,40 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
     ctx.fillStyle = "#ffffff";
     ctx.textAlign = "center";
     ctx.textBaseline = "alphabetic";
-    if (t.style === "carte") {
+    if (t.style === "libre") {
+      const e = t.etroit ?? 1;
+      ctx.fillStyle = t.couleur ?? "#ffffff";
+      const brut = t.capitales ? texte.toLocaleUpperCase(langue === "el" ? "el" : langue.slice(0, 2)) : texte;
+      // Une langue plus longue que la sienne : la taille baisse jusqu'à tenir dans la bande (88 % de sa hauteur).
+      let taille = t.taille ?? 60;
+      let ls: string[] = [];
+      for (;;) {
+        ctx.font = `${taille}px ${t.police ?? "Arimo"}`;
+        ls = lignes(ctx, brut, (t.largeur ?? 900) / e);
+        const tropLarge = ls.some((l) => ctx.measureText(l).width > (t.largeur ?? 900) / e);
+        if ((ls.length * taille * (t.interligne ?? 1.25) <= BANDE.h * 0.88 && !tropLarge) || taille < 20) break;
+        taille *= 0.96;
+      }
+      const pas = taille * (t.interligne ?? 1.25);
+      const haut = t.y ?? BANDE.y + BANDE.h / 2 - ((ls.length - 1) * pas) / 2 + taille * 0.36;
+      const centre = t.alignement === "centre";
+      ctx.textAlign = centre ? "center" : "left";
+      ctx.save();
+      ctx.scale(e, 1);
+      const x0 = (t.x ?? (centre ? L / 2 : 60)) / e;
+      const large = (t.largeur ?? 900) / e;
+      ls.forEach((ligne, i) => {
+        const mots = ligne.split(" ");
+        // Justifié comme sa carte : l'espace réparti entre les mots, sauf la dernière ligne.
+        if (t.alignement === "justifie" && i < ls.length - 1 && mots.length > 1) {
+          const plein = mots.reduce((s, m) => s + ctx.measureText(m).width, 0);
+          const blanc = (large - plein) / (mots.length - 1);
+          let x = x0;
+          for (const m of mots) (ctx.fillText(m, x, haut + i * pas), (x += ctx.measureText(m).width + blanc));
+        } else ctx.fillText(ligne, x0, haut + i * pas);
+      });
+      ctx.restore();
+    } else if (t.style === "carte") {
       const taille = t.taille ?? 92;
       ctx.font = `${taille}px Mynerve`;
       const ls = lignes(ctx, texte.toLocaleUpperCase(langue === "el" ? "el" : langue.slice(0, 2)), t.largeur ?? 520);

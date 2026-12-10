@@ -1,0 +1,179 @@
+{
+  "id": "ak-005",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+    "vues": 183000,
+    "publie_le": "2026-12-01",
+    "accroche": "everytime I close my eyes"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+  "titre": {
+    "en": "everytime I close my eyes",
+    "sr": "svaki put kad zatvorim oči",
+    "hu": "valahányszor lehunyom a szemem",
+    "it": "ogni volta che chiudo gli occhi",
+    "pt-BR": "toda vez que eu fecho os olhos",
+    "ro": "de fiecare dată când închid ochii",
+    "el": "κάθε φορά που κλείνω τα μάτια μου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "Everytime - Nalin & Kane Extended Mix",
+    "url": "https://www.tiktok.com/music/everytime-nalin-kane-extended-mix-6735043587043493889"
+  },
+  "images": {
+    "images/source/7714395545355226382/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 1
+    },
+    "images/source/7714395545355226382/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 2
+    },
+    "images/source/7714395545355226382/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 3
+    },
+    "images/source/7714395545355226382/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 4
+    },
+    "images/source/7714395545355226382/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 6
+    },
+    "images/source/7714395545355226382/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 7
+    },
+    "images/source/7714395545355226382/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7714395545355226382",
+      "slide": 8
+    },
+    "images/tableaux/haseltine-salute-sunset.jpg": {
+      "source": "Santa Maria della Salute, Sunset, William Stanley Haseltine (1870–85), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11020"
+    }
+  },
+  "notes": "Remake de son post à 183 k vues (01/12). Son sous-titre de film (slide 1, Amour) retiré sans IA (npm run fond) et réécrit dans chaque langue. Sa slide 5 (« The journey changes you » en lettres déchiquetées sur bleu) est sautée : son effet de lettre ne se refait pas au niveau sans IA. Sa slide 3 (New York) devient la slide Artura : « Santa Maria della Salute, Sunset » de Haseltine (le Met, domaine public) avec « Every evening, one painting with Artura. ». Federer en 7. 7 slides au lieu de 8.",
+  "slides": [
+    {
+      "image": "images/source/7714395545355226382/1.jpg",
+      "effacer": {
+        "zone": [
+          240,
+          1208,
+          600,
+          104
+        ],
+        "seuil": 190,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 39,
+        "y": 1294,
+        "textes": {
+          "en": "I don't remember the film either.\nBut I remember the feelings.",
+          "sr": "Ni ja se ne sećam filma.\nAli se sećam osećanja.",
+          "hu": "Én sem emlékszem a filmre.\nDe az érzésekre emlékszem.",
+          "it": "Neanch'io ricordo il film.\nMa ricordo le emozioni.",
+          "pt-BR": "Eu também não lembro do filme.\nMas lembro dos sentimentos.",
+          "ro": "Nici eu nu-mi amintesc filmul.\nDar îmi amintesc sentimentele.",
+          "el": "Ούτε εγώ θυμάμαι την ταινία.\nΑλλά θυμάμαι τα συναισθήματα."
+        }
+      },
+      "fond": "images/fond/7714395545355226382/1.jpg"
+    },
+    {
+      "image": "images/source/7714395545355226382/2.jpg"
+    },
+    {
+      "image": "images/source/7714395545355226382/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/haseltine-salute-sunset.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.8
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Every evening, one painting with Artura.",
+          "sr": "Svako veče jedna slika uz Arturu.",
+          "hu": "Minden este egy festmény az Arturával.",
+          "it": "Ogni sera un quadro con Artura.",
+          "pt-BR": "Toda noite, uma pintura com o Artura.",
+          "ro": "În fiecare seară, un tablou cu Artura.",
+          "el": "Κάθε βράδυ, ένας πίνακας με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7714395545355226382/4.jpg"
+    },
+    {
+      "image": "images/source/7714395545355226382/6.jpg"
+    },
+    {
+      "image": "images/source/7714395545355226382/7.jpg",
+      "flous": [
+        [
+          305,
+          635,
+          160,
+          120
+        ],
+        [
+          740,
+          888,
+          62,
+          48
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7714395545355226382/8.jpg",
+      "flous": [
+        [
+          290,
+          1110,
+          80,
+          60
+        ],
+        [
+          288,
+          1200,
+          85,
+          50
+        ],
+        [
+          650,
+          1078,
+          60,
+          40
+        ]
+      ]
+    }
+  ]
+}

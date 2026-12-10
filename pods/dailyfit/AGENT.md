@@ -106,6 +106,24 @@ en 5) est l'exemple complet. Les ids suivants : `df-002`, `df-003`…
      quels).
    La taille du texte baisse d'elle-même si une langue est plus longue ; s'il
    ne tient pas, raccourcis la traduction.
+   **Ses posts ne sont pas tous à la mise de df-001** (10/12) : `texte.mise`
+   reprend la sienne, mesurée sur SES slides. Couverture : `taille` (son
+   titre, 120-146 px), `largeur`, `pas`, `taille_sous`, `ecart_sous`,
+   `sous_une_ligne`. Point : `titre_haut` (du haut du numéro au haut du
+   titre, 138 chez df-001), `taille_titre`, `pas_titre`, `largeur_titre`,
+   `police: "sans"` (sa phrase en Open Sans, df-002), `taille_phrase` (44 chez
+   df-001, 48 dans la plupart des autres), `ecart_phrase`, `pas_phrase`,
+   `largeur_phrase`. Une phrase à puces (« • Banana ») garde sa liste alignée
+   à gauche (df-003). Compare toujours ton rendu `en` à ses slides côte à
+   côte avant de traduire.
+   **Le fond de la slide Calyra** quand ses illustrations sont trop larges
+   pour `effacer.tout` : ses fonds sont les mêmes dans tous ses posts (un seul
+   modèle), et sa couverture « Morning Habits That Prevent Bloating »
+   (`images/source/7616670308858219796/1.jpg`) n'a pas d'illustration :
+   `effacer: { zones: [[120, 440, 840, 580]], seuil: 215, dilate: 7, vide: true }`
+   en fait son fond nu (`…/1-vide.jpg`), comme pour df-002 à df-006.
+   Attention au contrôle de `livrer` : « precisa » (pt) contient « precis »,
+   dis-le autrement (« leva tempo »).
 4. `npm run fond -- df-NNN` (prérequis : `pip install
    opencv-contrib-python-headless` ; deux minutes environ) écrit les fonds
    sans son texte : regarde `sortie/fonds/`.
@@ -136,9 +154,13 @@ affichée.
 
 1. **La routine** de `pods/ROUTINE.md` : `npm run boite` donne d'abord les
    langues « à PRÉPARER », puis ses posts prouvés à refaire, dans l'ordre.
-2. **Ses posts** : fait, **df-001** (« Signs of Bloating », 2,8 M, déposé le
-   09/12 dans les 7 langues). Puis la liste de `npm run boite` (« Causes of
-   Gas Bloating » 596 k, « Morning Habits That Prevent Bloating » 504 k…).
+2. **Ses posts** : faits, **df-001** (« Signs of Bloating », 2,8 M, 09/12),
+   puis le 10/12 **df-002** (« Causes of Gas Bloating », 596 k), **df-003**
+   (« Morning Habits That Prevent Bloating », 504 k), **df-004** (« Hidden
+   Bloating Habits », 211,8 k), **df-005** (« Debloat Night Drinks », 105,4 k)
+   et **df-006** (« Do you wake up like this? », 83,5 k), tous dans les 7
+   langues. Puis la liste de `npm run boite` (« This is why your belly isn't
+   always the same size » 79 k, « Start your morning right » 70,7 k…).
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).

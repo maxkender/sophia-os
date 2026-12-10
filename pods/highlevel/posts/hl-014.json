@@ -40,7 +40,8 @@
     "lt": "Kaip flirtuoti nebūnant nemaloniam.",
     "fr": "Comment flirter sans être lourd.",
     "fi": "Näin flirttailet olematta tyrkky.",
-    "bg": "Как да флиртуваш, без да си назойлив."
+    "bg": "Как да флиртуваш, без да си назойлив.",
+    "sv": "Så flirtar du utan att vara påträngande."
   },
   "legendes": {
     "en": "#flirtingtips #datingadvice #tipsformen ",
@@ -60,7 +61,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -118,6 +120,9 @@
       },
       "bg": {
         "titre": "КАК ДА ФЛИРТУВАШ,\nБЕЗ ДА СИ\nНАЗОЙЛИВ."
+      },
+      "sv": {
+        "titre": "SÅ FLIRTAR DU\nUTAN ATT VARA\nPÅTRÄNGANDE."
       }
     },
     {
@@ -228,6 +233,12 @@
         "titre": "Хвали изборите ѝ, не тялото.",
         "paragraphes": [
           "„Имаш страхотен музикален вкус” бие всеки коментар за външния ѝ вид."
+        ]
+      },
+      "sv": {
+        "titre": "Beröm val, inte kroppar.",
+        "paragraphes": [
+          "”Du har en bra musiksmak”\nslår varje kommentar om hennes utseende."
         ]
       }
     },
@@ -358,6 +369,13 @@
           "Кратки отговори, телефон в ръка, тяло обърнато встрани: не се интересува.",
           "Усмихни се, сбогувай се и продължи."
         ]
+      },
+      "sv": {
+        "titre": "Läs av situationen.",
+        "paragraphes": [
+          "Korta svar, mobilen framme,\nkroppen bortvänd:\nhon är inte intresserad.",
+          "Le, säg hejdå och gå vidare."
+        ]
       }
     },
     {
@@ -486,6 +504,13 @@
         "paragraphes": [
           "Флиртът е игра, не презентация за продажба.",
           "Ако се усеща тежко, ти натискаш."
+        ]
+      },
+      "sv": {
+        "titre": "Håll det lätt.",
+        "paragraphes": [
+          "Flirt är en lek, inte ett säljsnack.",
+          "Om det känns tungt, pressar du."
         ]
       }
     },
@@ -653,6 +678,15 @@
         "apres": [
           "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
         ]
+      },
+      "sv": {
+        "titre": "Prata om konst, inte om henne.",
+        "avant": [
+          "Vermeers lutspelerska tittar ut genom fönstret. Fråga henne: ”Vem väntar hon på?”"
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -781,6 +815,13 @@
         "paragraphes": [
           "Не скъсявай разстоянието сам. Накарай я да го поиска.",
           "Интересът расте, когато има пространство."
+        ]
+      },
+      "sv": {
+        "titre": "Låt henne komma närmare.",
+        "paragraphes": [
+          "Stäng inte avståndet själv.\nFå henne att vilja det.",
+          "Intresset växer när det finns utrymme."
         ]
       }
     },
@@ -911,6 +952,13 @@
           "Флиртът е да се чувства добре, а не наблюдавана.",
           "**Момчето натиска.**\n**Мъжът кани.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Flirt är att få henne att må bra,\ninte att få henne att känna sig bevakad.",
+          "**En pojke pressar.**\n**En man bjuder in.**"
+        ]
       }
     },
     {
@@ -1003,6 +1051,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

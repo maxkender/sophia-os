@@ -17,7 +17,8 @@
     "hu": "apró illemszabályok, amiket mindenkinek tudnia kell",
     "tr": "herkesin bilmesi gereken küçük görgü kuralları",
     "sk": "malé spôsoby, ktoré by mal poznať každý",
-    "pt-BR": "boas maneiras que todos devem saber"
+    "pt-BR": "modos simples que todos devem saber",
+    "sr": "male manire koje svako mora da zna"
   },
   "legendes": {
     "en": "these small manners say a lot about u, and not everyone has them.\n\nnone of them cost anything. they just take a little attention.\n\nsave this if u relate or if u want to level up ur social etiquette.\n\n#manners #etiquette #selfimprovement #glowup #studytok",
@@ -30,7 +31,8 @@
     "hu": "ezek az apró illemszabályok sokat elárulnak rólad, és nem mindenki ismeri őket.\n\negyik sem kerül semmibe. csak egy kis odafigyelés kell hozzájuk.\n\nmentsd el, ha magadra ismersz, vagy ha szintet lépnél a viselkedésedben.\n\n#illem #önfejlesztés #glowup #magyartiktok #studytok #learning",
     "tr": "bu küçük görgü kuralları senin hakkında çok şey söylüyor ve herkeste yok.\n\nhiçbiri para harcatmıyor. sadece biraz dikkat istiyor.\n\nbenzer şeyler yaşıyorsan ya da sosyal görgünü bir üst seviyeye taşımak istiyorsan kaydet.\n\n#studytok #learning #görgükuralları #kişiselgelişim #keşfet",
     "sk": "tieto malé spôsoby o tebe veľa povedia a nie každý ich má.\n\nžiadny z nich nič nestojí. stačí si trochu všímať.\n\nulož si to, ak sa v tom nájdeš, alebo ak chceš zlepšiť svoju spoločenskú etiketu.\n\n#manners #etiquette #selfimprovement #glowup #studytok #slovensko #slusnespravanie",
-    "pt-BR": "esses pequenos modos dizem muito sobre vc, e nem todo mundo tem.\n\nnenhum deles custa nada. só pedem um pouquinho de atenção.\n\nsalva isso se vc se identificou ou se quer subir o nível da sua etiqueta social.\n\n#manners #etiquette #studytok #learning #educacao #glowup #fyp"
+    "pt-BR": "esses pequenos modos dizem muito sobre vc, e nem todo mundo tem.\n\nnenhum deles custa nada. só pedem um pouquinho de atenção.\n\nsalva isso se vc se identificou ou se quer subir o nível da sua etiqueta social.\n\n#manners #etiquette #studytok #learning #educacao #glowup #fyp",
+    "sr": "ove male manire dosta govore o tebi, a nemaju ih svi.\n\nnijedna ništa ne košta. samo traže malo pažnje.\n\nsačuvaj ovo ako se prepoznaješ ili ako hoćeš da podigneš nivo svog ponašanja.\n\n#manners #etiquette #selfimprovement #glowup #studytok #learning #bonton #balkan"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -93,8 +95,12 @@
         "sous_titre": "ulož si to na neskôr."
       },
       "pt-BR": {
-        "titre": "boas maneiras que\ntodos devem saber",
+        "titre": "modos simples que\ntodos devem saber",
         "sous_titre": "salva pra depois."
+      },
+      "sr": {
+        "titre": "male manire koje\nsvako mora da zna",
+        "sous_titre": "sačuvaj za kasnije."
       }
     },
     {
@@ -175,6 +181,13 @@
           "se alguém te oferece comida na casa da pessoa, pega uma porção pequena, mesmo que não seja sua favorita. mostra que vc valoriza o esforço.",
           "tem alergia, ou realmente não consegue comer? fala com sinceridade, agradece e escolhe outra coisa na mesa."
         ]
+      },
+      "sr": {
+        "titre": "uzmi bar jedan zalogaj",
+        "paragraphes": [
+          "ako ti neko nudi hranu kod sebe kući, uzmi malu porciju, čak i ako ti nije omiljena. tako pokazuješ da ceniš trud.",
+          "alergija ili stvarno ne možeš da je pojedeš? reci to iskreno, zahvali se i uzmi nešto drugo sa stola."
+        ]
       }
     },
     {
@@ -217,8 +230,8 @@
       "pl": {
         "titre": "bliska osoba to nie brak granic",
         "paragraphes": [
-          "nawet u najlepszej przyjaciółki albo w jej samochodzie nie otwieraj szuflad, nie przestawiaj jej rzeczy i nie bierz niczego bez pytania.",
-          "zasada jest prosta: najpierw zapytaj, bez względu na to, jak blisko jesteście. może tam być coś prywatnego, o czym nawet nie masz pojęcia."
+          "nawet u najlepszej przyjaciółki albo w jej samochodzie nie otwieraj szuflad, nie przestawiaj jej rzeczy i nie bierz niczego bez pytania o zgodę.",
+          "zasada jest prosta: najpierw zapytaj, bez względu na to, jak blisko jesteście. może tam być coś bardzo prywatnego, o czym nawet nie miałaś pojęcia."
         ]
       },
       "de": {
@@ -254,6 +267,13 @@
         "paragraphes": [
           "mesmo na casa da sua melhor amiga ou no carro dela, não abre gavetas, não mexe nas coisas nem pega nada sem pedir.",
           "a regra: pergunta antes, por mais próxima que vc seja. pode ter algo íntimo em que vc nunca ia pensar."
+        ]
+      },
+      "sr": {
+        "titre": "blizak ne znači bez granica",
+        "paragraphes": [
+          "čak i kod najboljeg druga u kući ili u kolima, ne otvaraj fioke, ne pomeraj njegove stvari i ne uzimaj ništa bez pitanja.",
+          "pravilo: prvo pitaj, ma koliko ti bio blizak. možda postoji nešto privatno što ti ni na kraj pameti ne bi palo."
         ]
       }
     },
@@ -336,6 +356,13 @@
           "a Sophia me dá uma lição por dia, escrita por professores de verdade, com um quizinho no final. história, filosofia, ciência, geopolítica, literatura, economia.",
           "10 minutos por dia, e vai somando mais rápido do que vc imagina."
         ]
+      },
+      "sr": {
+        "titre": "gde učim više",
+        "paragraphes": [
+          "u aplikaciji Sophia dobijam jednu lekciju dnevno, a pišu je pravi profesori, uz mali kviz posle. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "10 minuta dnevno, a skupi se brže nego što misliš."
+        ]
       }
     },
     {
@@ -415,6 +442,13 @@
         "paragraphes": [
           "se vc mexeu em alguma coisa, não deixa bagunça pra trás. alguém tirou um tempo pra organizar porque isso importa pra pessoa.",
           "não conseguiu guardar tão certinho? tenta o seu melhor e diz: \"desculpa, não consegui deixar tão arrumado quanto o seu, mas eu tentei!\" a pessoa vai respeitar isso."
+        ]
+      },
+      "sr": {
+        "titre": "vrati stvari kako si ih našao",
+        "paragraphes": [
+          "kad pretražiš neku stvar, ne ostavljaj za sobom nered. neko je odvojio vreme da to sredi jer mu je stalo.",
+          "ne možeš da vratiš tako uredno? potrudi se i reci: „izvini, nije mi uspelo da bude uredno kao kod tebe, ali trud je tu!” poštovaće to."
         ]
       }
     },
@@ -496,6 +530,13 @@
           "se alguém não te deixa entrar no quarto ou não aceita seu pedido pra seguir numa conta privada, só deixa pra lá.",
           "não insiste, não questiona, não guarda mágoa. cada pessoa tem seus limites e ninguém te deve acesso."
         ]
+      },
+      "sr": {
+        "titre": "poštuj tuđu privatnost, i na netu",
+        "paragraphes": [
+          "ako te neko ne pušta u svoju sobu ili ne prihvata tvoj zahtev za praćenje na privatnom nalogu, prosto pusti.",
+          "ne navaljuj, ne ispituj ga i ne ljuti se. svako ima drugačije granice i niko ti ne duguje pristup."
+        ]
       }
     },
     {
@@ -560,7 +601,7 @@
         "titre": "dağınık bir ev mi gördün? sus",
         "paragraphes": [
           "ziyarete gittin ve ortalık dağınıksa fikrini kendine sakla. sen misafirsin, müfettiş değil ve onların neler yaşadığını bilmiyorsun.",
-          "ayrıldıktan sonra da bu konuda dedikodu yapma. çoğu insan zaten biliyor ve hazır olunca halleder."
+          "ayrıldıktan sonra da bu konuda dedikodu yapma. çoğu insan zaten biliyor ve hazır olunca bir şekilde halleder."
         ]
       },
       "sk": {
@@ -575,6 +616,13 @@
         "paragraphes": [
           "se vc visita e o lugar tá bagunçado, guarda sua opinião pra vc. vc é visita, não fiscal, e não sabe o que a pessoa tá passando.",
           "e nunca fofoca sobre isso depois que sair. a maioria das pessoas já sabe e resolve quando estiver pronta."
+        ]
+      },
+      "sr": {
+        "titre": "vidiš nered u kući? ćuti",
+        "paragraphes": [
+          "ako dođeš u goste a kod njih je nered, zadrži mišljenje za sebe. gost si, a ne inspektor, i ne znaš kroz šta prolaze.",
+          "i nikad ne trači o tome kad odeš. većina ljudi to već zna, a srediće kad budu spremni."
         ]
       }
     },
@@ -618,11 +666,15 @@
       },
       "sk": {
         "texte": "ulož si to a použi jedno z toho pri najbližšej večeri u niekoho. malé veci si ľudia všimnú.",
-        "gras": "ALEBO.. buď ďalej hosť, ktorého nikto nepozve druhýkrát."
+        "gras": "ALEBO.. buď ďalej hosť, ktorého už nikto nepozve."
       },
       "pt-BR": {
         "texte": "salva isso e usa um desses no próximo jantar que vc for. as coisas pequenas são notadas.",
         "gras": "OU.. continua sendo a visita que ninguém convida duas vezes."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i iskoristi jedno od ovoga na sledećoj večeri na koju ideš. sitnice se primete.",
+        "gras": "ILI.. i dalje budi gost kog niko ne zove dvaput."
       }
     }
   ]

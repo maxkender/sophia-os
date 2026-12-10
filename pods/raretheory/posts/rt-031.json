@@ -12,7 +12,8 @@
     "fr": "mythes plus dingues que tous les films",
     "pl": "mity, które są lepsze niż jakikolwiek film",
     "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
-    "pt-BR": "mitos melhores que qualquer filme"
+    "pt-BR": "mitos melhores que qualquer filme",
+    "sr": "mitovi koji su bolji od bilo kog filma"
   },
   "legendes": {
     "en": "these stories are thousands of years old and still better than most things u'll watch this year.\n\ngreek myths, norse myths, egyptian myths, myths from everywhere else and the creatures they left behind.\n\npick one and read the original story tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #history #learning #curiosity #studytok",
@@ -25,7 +26,8 @@
     "fr": "ces histoires ont des milliers d'années et elles sont encore meilleures que la plupart des trucs que tu vas regarder cette année.\n\nles mythes grecs, nordiques, égyptiens, ceux du reste du monde et les créatures qu'ils nous ont laissées.\n\nchoisis-en un et lis l'histoire originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #histoire #apprendresurtiktok #studytok #learning",
     "pl": "te historie mają tysiące lat i nadal są lepsze niż większość rzeczy, które obejrzysz w tym roku.\n\nmity greckie, nordyckie, egipskie, mity z całego świata i stworzenia, które po sobie zostawiły.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginalną historię.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #historia #ciekawostki",
     "sk": "tieto príbehy majú tisíce rokov a stále sú lepšie než väčšina vecí, čo tento rok uvidíš.\n\ngrécke mýty, severské mýty, egyptské mýty, mýty odinakiaľ a tvory, ktoré po sebe zanechali.\n\nvyber si jeden a prečítaj si ten pôvodný príbeh ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #history #learning #curiosity #studytok #slovensko #skola",
-    "pt-BR": "essas histórias têm milhares de anos e ainda são melhores que quase tudo que vc vai assistir este ano.\n\nmitos gregos, mitos nórdicos, mitos egípcios, mitos de todo canto e as criaturas que eles deixaram.\n\nescolhe um e lê a história original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #history #learning #curiosity #studytok #mitologia #curiosidades #fyp"
+    "pt-BR": "essas histórias têm milhares de anos e ainda são melhores que quase tudo que vc vai assistir este ano.\n\nmitos gregos, mitos nórdicos, mitos egípcios, mitos de todo canto e as criaturas que eles deixaram.\n\nescolhe um e lê a história original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #history #learning #curiosity #studytok #mitologia #curiosidades #fyp",
+    "sr": "ove priče stare su hiljadama godina i još uvek su bolje od većine stvari koje ćeš pogledati ove godine.\n\ngrčki mitovi, nordijski mitovi, egipatski mitovi, mitovi iz celog sveta i bića koja su iza sebe ostavili.\n\nizaberi jedan i večeras pročitaj originalnu priču.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #history #learning #curiosity #studytok #mitologija #istorija #balkan"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -98,6 +100,10 @@
       "pt-BR": {
         "titre": "mitos melhores\nque qualquer filme",
         "sous_titre": "mais antigos que qualquer história"
+      },
+      "sr": {
+        "titre": "mitovi koji su bolji\nod bilo kog filma",
+        "sous_titre": "starije od svake priče"
       }
     },
     {
@@ -287,6 +293,23 @@
           "O Cavalo de Troia",
           "Atlas",
           "Aracne"
+        ]
+      },
+      "sr": {
+        "titre": "Grčki mitovi",
+        "sujets": [
+          "Pandorina kutija",
+          "Odiseja",
+          "Persefona i godišnja doba",
+          "Ikar",
+          "Orfej i Euridika",
+          "Prometej",
+          "Heraklovih dvanaest podviga",
+          "Narcis",
+          "Eho",
+          "Trojanski konj",
+          "Atlas",
+          "Arahna"
         ]
       }
     },
@@ -478,6 +501,23 @@
           "Sleipnir",
           "Fenrir"
         ]
+      },
+      "sr": {
+        "titre": "Nordijski mitovi",
+        "sujets": [
+          "Igdrasil",
+          "Odinovi gavranovi",
+          "Torov čekić",
+          "Loki",
+          "Valhala",
+          "Devet svetova",
+          "Ragnarok",
+          "Valkire",
+          "Freja",
+          "Bifrost",
+          "Sleipnir",
+          "Fenrir"
+        ]
       }
     },
     {
@@ -557,6 +597,13 @@
         "paragraphes": [
           "eu não leio só mitos antes de dormir. toda noite faço uma lição curtinha na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "são escritas por professores de verdade, com um quizinho no final. sinceramente, tem história mais maluca que os mitos."
+        ]
+      },
+      "sr": {
+        "titre": "jedna lekcija svake noći",
+        "paragraphes": [
+          "ne čitam pred spavanje samo mitove. svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "pišu ih pravi profesori, a posle ide mali kviz. iskreno, deo istorije je luđi od samih mitova."
         ]
       }
     },
@@ -736,6 +783,22 @@
           "O escaravelho",
           "A pedra Benben",
           "Ma'at"
+        ]
+      },
+      "sr": {
+        "titre": "Egipatski mitovi",
+        "sujets": [
+          "Sunčana lađa boga Ra",
+          "Oziris i Izida",
+          "Anubis",
+          "Vaganje srca",
+          "Tot",
+          "Bastet",
+          "Horus",
+          "Knjiga mrtvih",
+          "Skarabej",
+          "Kamen Benben",
+          "Maat"
         ]
       }
     },
@@ -925,6 +988,23 @@
           "Baba Yaga",
           "Selkies",
           "A Serpente Arco-Íris",
+          "Pele"
+        ]
+      },
+      "sr": {
+        "titre": "Mitovi iz celog sveta",
+        "sujets": [
+          "Ep o Gilgamešu",
+          "Doba snova",
+          "Amaterasu",
+          "Kecalkoatl",
+          "Kralj majmuna",
+          "Anansi, pauk",
+          "Maui",
+          "Ramajana",
+          "Baba Jaga",
+          "Selki",
+          "Duginina zmija",
           "Pele"
         ]
       }
@@ -1117,6 +1197,23 @@
           "O Qilin",
           "A Ave-Trovão"
         ]
+      },
+      "sr": {
+        "titre": "Mitska bića",
+        "sujets": [
+          "Zmajevi",
+          "Feniks",
+          "Jednorozi",
+          "Kraken",
+          "Sirene",
+          "Grifoni",
+          "Minotaur",
+          "Pegaz",
+          "Sfinga",
+          "Kicune",
+          "Kilin",
+          "Ptica groma"
+        ]
       }
     },
     {
@@ -1164,6 +1261,10 @@
       "pt-BR": {
         "texte": "salva isso e escolhe um mito. lê a versão mais antiga que achar, não a do filme.",
         "gras": "OU.. continua achando que mito é coisa de criança."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i izaberi jedan mit. pročitaj najstariju verziju koju nađeš, a ne filmsku.",
+        "gras": "ILI.. i dalje misli da su mitovi samo za decu."
       }
     }
   ]

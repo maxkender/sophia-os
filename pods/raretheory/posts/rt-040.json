@@ -13,7 +13,8 @@
     "fr": "des pages wikipédia à lire à 2h du mat",
     "sk": "wikipédia stránky na čítanie o 2 v noci",
     "pl": "strony z wikipedii do czytania o 2 w nocy",
-    "pt-BR": "wikipedia pra ler às 2 da manhã"
+    "pt-BR": "wikipedia pra ler às 2 da manhã",
+    "sr": "wikipedia tekstovi za čitanje u 2 ujutru"
   },
   "legendes": {
     "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -26,7 +27,8 @@
     "fr": "quitte à être debout à 2h du mat, autant que ça serve.\n\nde l'espace qui a l'air faux, de l'histoire que personne croit, des listes que tu vas scroller jusqu'au lever du soleil, des bugs dans ton propre cerveau, et la nature qui fait l'impossible.\n\nchaque page existe vraiment.\n\nenregistre ça pour ta prochaine nuit blanche.\n\n#culturegenerale #apprendresurtiktok #curiosite #studytok #learning",
     "sk": "ak už aj tak nespíš o 2 v noci, nech to aspoň za niečo stojí.\n\nvesmír, ktorý pôsobí vymyslene, dejiny, ktorým nikto neverí, zoznamy na scrollovanie do východu slnka, chyby v tvojom vlastnom mozgu a príroda, ktorá robí nemožné.\n\nkaždá jedna je skutočná stránka.\n\nulož si to na najbližšiu bezsennú noc.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #slovensko #skola",
     "pl": "skoro i tak nie śpisz o 2 w nocy, niech to coś da.\n\nkosmos, który wygląda na zmyślony, historia, w którą nikt nie wierzy, listy, które będziesz przewijać do świtu, błędy w twoim własnym mózgu i natura robiąca rzeczy niemożliwe.\n\nkażda z tych stron jest prawdziwa.\n\nzapisz to na następną nieprzespaną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka",
-    "pt-BR": "se vc vai ficar acordada às 2 da manhã de qualquer jeito, faz valer a pena.\n\nespaço que parece de mentira, história em que ninguém acredita, listas pra rolar até o sol nascer, bugs no seu próprio cérebro e a natureza fazendo o impossível.\n\ntodas são páginas de verdade.\n\nsalva isso pra sua próxima noite sem sono.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #curiosidades #aprendizado #fyp"
+    "pt-BR": "se vc vai ficar acordada às 2 da manhã de qualquer jeito, faz valer a pena.\n\nespaço que parece de mentira, história em que ninguém acredita, listas pra rolar até o sol nascer, bugs no seu próprio cérebro e a natureza fazendo o impossível.\n\ntodas são páginas de verdade.\n\nsalva isso pra sua próxima noite sem sono.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #curiosidades #aprendizado #fyp",
+    "sr": "kad već ne spavaš u 2 ujutru, neka to nešto vredi.\n\nsvemir koji deluje lažno, istorija u koju niko ne veruje, liste koje ćeš skrolovati do svitanja, greške u tvom mozgu i priroda koja radi nemoguće.\n\nsvaka je prava stranica.\n\nsačuvaj ovo za sledeću neprospavanu noć.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #wikipedia #zanimljivosti"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -98,6 +100,10 @@
       "pt-BR": {
         "titre": "wikipedia pra ler às\n2 da manhã",
         "sous_titre": "só mais uma página"
+      },
+      "sr": {
+        "titre": "wikipedia tekstovi za\nčitanje u 2 ujutru",
+        "sous_titre": "samo još jedna stranica"
       }
     },
     {
@@ -288,6 +294,23 @@
           "Surtos rápidos de rádio",
           "A radiação cósmica de fundo"
         ]
+      },
+      "sr": {
+        "titre": "Svemir koji deluje izmišljeno",
+        "sujets": [
+          "Wow! signal",
+          "Tabina zvezda",
+          "Fermijev paradoks",
+          "Strelac B2",
+          "Magnetari",
+          "Planeta devet",
+          "Bledo plava tačka",
+          "Hablovo duboko polje",
+          "Kvazari",
+          "Kardaševljeva skala",
+          "Brzi radio-prasci",
+          "Kosmičko mikrotalasno pozadinsko zračenje"
+        ]
       }
     },
     {
@@ -467,6 +490,22 @@
           "A Guerra do Porco",
           "A questão da autoria de Shakespeare"
         ]
+      },
+      "sr": {
+        "titre": "Istorija u koju niko ne veruje",
+        "sujets": [
+          "Plesna kuga 1518.",
+          "Vojničev rukopis",
+          "Serafinijanski kodeks",
+          "Krađa Mona Lize",
+          "Hipoteza fantomskog vremena",
+          "Brujanje iz Taosa",
+          "Velika izložba",
+          "Skonski kamen",
+          "Timoti Dekster",
+          "Svinjski rat",
+          "Spor oko autorstva Šekspirovih dela"
+        ]
       }
     },
     {
@@ -546,6 +585,13 @@
         "paragraphes": [
           "antes de cair num buraco de coelho, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "cada uma é escrita por professores de verdade e termina com um quizinho. geralmente é o que começa minhas abas das 2h."
+        ]
+      },
+      "sr": {
+        "titre": "šta čitam prvo",
+        "paragraphes": [
+          "pre nego što utonem u tabove, odradim lekciju od 10 minuta u aplikaciji Sophia. jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "svaku pišu pravi profesori i završava se malim kvizom. obično od nje počinju moji tabovi u 2 ujutru."
         ]
       }
     },
@@ -715,6 +761,21 @@
           "Lista de fenômenos naturais",
           "Lista de epônimos"
         ]
+      },
+      "sr": {
+        "titre": "Liste vredne skrolovanja",
+        "sujets": [
+          "Spisak izgubljenih filmova",
+          "Spisak životinja sa lažnim diplomama",
+          "Spisak najdugovečnijih organizama",
+          "Spisak gestova",
+          "Spisak najstarijih univerziteta koji neprekidno rade",
+          "Spisak ostrva po površini",
+          "Spisak gradova po nadmorskoj visini",
+          "Spisak najvećih optičkih teleskopa",
+          "Spisak prirodnih pojava",
+          "Spisak eponima"
+        ]
       }
     },
     {
@@ -882,6 +943,21 @@
           "Cromestesia",
           "O efeito holofote",
           "O efeito líder de torcida"
+        ]
+      },
+      "sr": {
+        "titre": "Greške u tvom mozgu",
+        "sujets": [
+          "Žame vi",
+          "Iluzija učestalosti",
+          "Gancfeldov efekat",
+          "Hipnagogija",
+          "Efekat vrata",
+          "Apofenija",
+          "Mandelin efekat",
+          "Hromestezija",
+          "Efekat reflektora",
+          "Efekat navijačice"
         ]
       }
     },
@@ -1073,6 +1149,23 @@
           "Círculos de fadas",
           "Arco-íris lunares"
         ]
+      },
+      "sr": {
+        "titre": "Priroda čini nemoguće",
+        "sujets": [
+          "Besmrtna meduza",
+          "Tardigradi",
+          "Aksolotli",
+          "Rak pištolj",
+          "Bioluminiscentni zalivi",
+          "Mamatus oblaci",
+          "Kamenje koje putuje",
+          "Kuglasta munja",
+          "Krvavi vodopad",
+          "Duginin eukaliptus",
+          "Vilinski krugovi",
+          "Mesečeve duge"
+        ]
       }
     },
     {
@@ -1120,6 +1213,10 @@
       "pt-BR": {
         "texte": "salva isso pra sua próxima noite sem sono. abre uma página, clica em todo link que parecer interessante e vê onde vc vai parar.",
         "gras": "OU.. fica no mesmo feed até as 4h."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo za sledeću neprospavanu noć. otvori jednu stranicu, klikni na svaki link koji deluje zanimljivo i vidi gde ćeš završiti.",
+        "gras": "ILI.. ostani na istom feedu do 4 ujutru."
       }
     }
   ]

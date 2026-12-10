@@ -17,7 +17,8 @@
     "hu": "amit megváltoztattam, hogy megóvjam a nyugalmam",
     "tr": "huzurumu korumak için neleri değiştirdim",
     "sk": "čo som zmenila, aby som si chránila pokoj",
-    "pt-BR": "o que eu mudei pra proteger minha paz"
+    "pt-BR": "o que eu mudei pra proteger minha paz",
+    "sr": "promene koje štite moj mir"
   },
   "legendes": {
     "en": "i used to think a better life meant doing more. lately i pay more attention to what i let into my day.\n\nnothing revolutionary, just small things that make everyday life feel lighter.\n\ntake what resonates, leave what doesn't.\n\n#selfcare #peace #habits #slowliving #studytok",
@@ -30,7 +31,8 @@
     "hu": "régen azt hittem, jobb élet az, ha többet csinálok. mostanában inkább arra figyelek, mit engedek be a napomba.\n\nsemmi forradalmi, csak apróságok, amiktől könnyebbnek érződik a hétköznap.\n\nvidd, ami neked is jó, hagyd, ami nem.\n\n#önmagamrólgondoskodás #nyugalom #szokások #magyartiktok #studytok #learning",
     "tr": "eskiden daha iyi bir hayatın daha fazlasını yapmak demek olduğunu düşünürdüm. son zamanlarda günüme nelere izin verdiğime daha çok dikkat ediyorum.\n\ndevrim gibi bir şey değil, sadece her günü daha hafif hissettiren küçük şeyler.\n\nsana uyanı al, uymayanı bırak.\n\n#studytok #learning #huzur #kendinebakım #keşfet",
     "sk": "kedysi som si myslela, že lepší život znamená robiť viac. v poslednom čase si viac všímam, čo púšťam do svojho dňa.\n\nnič prevratné, len malé veci, vďaka ktorým je bežný deň ľahší.\n\nvezmi si, čo ti sedí, a nechaj, čo nie.\n\n#selfcare #peace #habits #slowliving #studytok #slovensko #pokoj",
-    "pt-BR": "eu achava que uma vida melhor era fazer mais coisa. ultimamente presto mais atenção no que deixo entrar no meu dia.\n\nnada revolucionário, só coisinhas que deixam o dia a dia mais leve.\n\npega o que faz sentido e deixa o que não faz.\n\n#selfcare #paz #habitos #slowliving #studytok #learning #fyp"
+    "pt-BR": "eu achava que uma vida melhor era fazer mais coisa. ultimamente presto mais atenção no que deixo entrar no meu dia.\n\nnada revolucionário, só coisinhas que deixam o dia a dia mais leve.\n\npega o que faz sentido e deixa o que não faz.\n\n#selfcare #paz #habitos #slowliving #studytok #learning #fyp",
+    "sr": "nekad se činilo da bolji život znači raditi više. u poslednje vreme više pazim šta puštam u svoj dan.\n\nništa revolucionarno, samo sitnice zbog kojih je svakodnevica lakša.\n\nuzmi ono što ti odgovara, ostavi ono što ne.\n\n#selfcare #peace #habits #slowliving #studytok #learning #mir #navike"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -95,6 +97,10 @@
       "pt-BR": {
         "titre": "o que eu mudei pra\nproteger minha paz",
         "sous_titre": "nada revolucionário."
+      },
+      "sr": {
+        "titre": "promene koje\nštite moj mir",
+        "sous_titre": "ništa revolucionarno."
       }
     },
     {
@@ -124,7 +130,7 @@
         "titre": "fără telefon în prima oră",
         "paragraphes": [
           "înainte să înceapă ziua, dă-i creierului o oră fără părerile altora. fă ordine în cameră, fă un duș, pregătește micul dejun.",
-          "începi dimineața cum vrei tu, nu după feed-ul altcuiva."
+          "începi dimineața cum vrei tu, nu cum îți dictează feed-ul."
         ]
       },
       "fr": {
@@ -175,6 +181,13 @@
           "antes do dia começar, dá pro seu cérebro uma hora sem a opinião dos outros. arruma seu quarto, toma banho, faz o café da manhã.",
           "vc começa a manhã do seu jeito, e não com o feed de outra pessoa."
         ]
+      },
+      "sr": {
+        "titre": "bez telefona prvi sat",
+        "paragraphes": [
+          "pre nego što dan počne, daj mozgu sat vremena bez tuđih mišljenja. sredi sobu, istuširaj se, napravi doručak.",
+          "jutro počinješ pod svojim uslovima, a ne na tuđem feedu."
+        ]
       }
     },
     {
@@ -211,7 +224,7 @@
         "titre": "garde ton temps d'écran sous contrôle",
         "paragraphes": [
           "scroller sans fin, c'est facile quand chaque vidéo est faite pour te garder devant. je le fais encore parfois, mais je limite.",
-          "et j'en remplace une partie par de la lecture: un livre, un article, un long essai. tu sentiras la différence."
+          "et j'en remplace une partie par de la lecture: un livre, un article, un long essai. tu verras la différence que ça fait."
         ]
       },
       "pl": {
@@ -255,6 +268,13 @@
           "rolar o feed sem parar é fácil quando cada vídeo é feito pra te prender. eu ainda faço isso às vezes, mas mantenho pouco.",
           "e troco uma parte por leitura: um livro, um artigo, um texto longo. vc sente a diferença."
         ]
+      },
+      "sr": {
+        "titre": "drži ekran pod kontrolom",
+        "paragraphes": [
+          "skrolovanje je lako kad je svaki snimak napravljen da te zadrži. i ja to još radim ponekad, ali držim to u granicama.",
+          "a deo tog vremena menjam čitanjem: knjiga, članak, dug esej. osetićeš razliku."
+        ]
       }
     },
     {
@@ -284,7 +304,7 @@
       "ro": {
         "titre": "o lecție pe seară",
         "paragraphes": [
-          "nu mai dau scroll înainte de culcare. în fiecare seară fac pe Sophia o lecție scurtă: istorie, filozofie, științe, geopolitică, literatură sau economie.",
+          "seara nu mai dau scroll. fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură sau economie.",
           "sunt scrise de profesori adevărați, cu un mic quiz la final. 10 minute liniștite pe care le aștept cu drag."
         ]
       },
@@ -320,7 +340,7 @@
         "titre": "her gece bir ders",
         "paragraphes": [
           "artık yatmadan önce kaydırmıyorum. her gece Sophia'da kısa bir ders yapıyorum: tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
-          "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. sabırsızlıkla beklediğim sakin 10 dakika."
+          "gerçek profesörler yazıyor, sonunda da küçük bir quiz var. gün içinde sabırsızlıkla beklediğim sakin 10 dakika."
         ]
       },
       "sk": {
@@ -335,6 +355,13 @@
         "paragraphes": [
           "eu não fico mais rolando o feed antes de dormir. toda noite faço uma lição curtinha na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "são escritas por professores de verdade, com um quizinho no final. 10 minutos tranquilos que eu espero o dia todo."
+        ]
+      },
+      "sr": {
+        "titre": "jedna lekcija svake noći",
+        "paragraphes": [
+          "pred spavanje više ne skrolujem. svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "pišu ih pravi profesori, a posle ide mali kviz. tih mirnih 10 minuta jedva čekam."
         ]
       }
     },
@@ -364,7 +391,7 @@
       "ro": {
         "titre": "pune muzică instrumentală",
         "paragraphes": [
-          "când învăț sau lucrez, pun playlisturi instrumentale, mai ales cele inspirate de natură. când citesc, unele mai blânde, de basm.",
+          "când învăț sau lucrez, pun playlisturi instrumentale, mai ales cele inspirate de natură. când citesc, unele mai blânde.",
           "fără versuri care să-ți fure atenția."
         ]
       },
@@ -416,6 +443,13 @@
           "quando estudo ou trabalho, ouço playlists instrumentais, a maioria inspirada na natureza. quando leio, as mais suaves, de conto de fadas.",
           "sem letra pra roubar sua atenção."
         ]
+      },
+      "sr": {
+        "titre": "pusti instrumentalnu muziku",
+        "paragraphes": [
+          "kad učim ili radim, puštam instrumentalne plejliste, uglavnom one inspirisane prirodom. kad čitam, nežnije, bajkovite.",
+          "bez teksta koji ti odvlači pažnju."
+        ]
       }
     },
     {
@@ -451,7 +485,7 @@
       "fr": {
         "titre": "évite les ragots",
         "paragraphes": [
-          "certaines conversations t'épuisent, comme parler à quelqu'un qui juge tout le monde et pense toujours le pire. t'as le droit de partir en avance.",
+          "certaines conversations t'épuisent, comme parler à quelqu'un qui juge tout le monde et pense toujours le pire. t'as le droit de partir.",
           "protège ton énergie comme tu protèges ton temps libre."
         ]
       },
@@ -495,6 +529,13 @@
         "paragraphes": [
           "tem conversa que suga vc, tipo falar com alguém que julga todo mundo e sempre pensa o pior. vc pode sair dela mais cedo.",
           "protege sua energia do jeito que vc protege seu tempo."
+        ]
+      },
+      "sr": {
+        "titre": "odmakni se od tračeva",
+        "paragraphes": [
+          "neki razgovori iscrpljuju, kao razgovor s nekim ko osuđuje sve i uvek pretpostavlja najgore. smeš da ih napustiš ranije.",
+          "čuvaj svoju energiju kao što čuvaš svoje vreme."
         ]
       }
     },
@@ -576,6 +617,13 @@
           "mesmo numa cidade, um parque conta. uma caminhada curta, um banco, algumas árvores.",
           "é pouco, mas ajuda de verdade."
         ]
+      },
+      "sr": {
+        "titre": "vrati se prirodi",
+        "paragraphes": [
+          "čak i u gradu park se računa. kratka šetnja, klupa, malo drveća.",
+          "sitnica je, ali stvarno pomaže."
+        ]
       }
     },
     {
@@ -602,7 +650,7 @@
       },
       "pl": {
         "texte": "zapisz to i spróbuj jednej z tych rzeczy jutro rano. spokój składa się z drobiazgów.",
-        "gras": "ALBO.. dalej scrolluj do północy tak jak zawsze."
+        "gras": "ALBO.. dalej scrolluj do północy, tak jak do tej pory."
       },
       "de": {
         "texte": "speicher dir das und probier morgen früh eins davon aus. ruhe besteht aus kleinen dingen.",
@@ -623,6 +671,10 @@
       "pt-BR": {
         "texte": "salva isso e tenta um desses amanhã de manhã. a paz é feita de coisas pequenas.",
         "gras": "OU.. continua rolando o feed até meia-noite de novo."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i probaj jedno od ovoga sutra ujutru. mir se gradi od sitnica.",
+        "gras": "ILI.. skroluj opet do ponoći."
       }
     }
   ]

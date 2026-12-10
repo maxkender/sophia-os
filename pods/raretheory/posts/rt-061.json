@@ -17,7 +17,8 @@
     "hu": "ismerj meg embereket, hogy megtaláld magad",
     "tr": "kendini bulmak için insanlarla tanış",
     "sk": "spoznávaj ľudí a nájdi seba",
-    "pt-BR": "conhece pessoas pra se encontrar"
+    "pt-BR": "conhece gente nova pra se encontrar",
+    "sr": "upoznaj ljude da pronađeš sebe"
   },
   "legendes": {
     "en": "there's a whole world outside school, with different people, perspectives and experiences waiting.\n\nmeeting people who think differently can teach u something about urself that u never noticed.\n\nsave this for ur next weekend.\n\n#friends #findingyourself #teenager #growth #studytok",
@@ -30,7 +31,8 @@
     "hu": "a sulin kívül egy egész világ vár, más emberekkel, nézőpontokkal és élményekkel.\n\naki másképp gondolkodik, megtaníthat valamire, amit magadról eddig észre sem vettél.\n\nmentsd el a következő hétvégédre.\n\n#barátok #önmegismerés #tinédzser #magyartiktok #studytok #learning",
     "tr": "okulun dışında farklı insanların, bakış açılarının ve deneyimlerin seni beklediği koca bir dünya var.\n\nfarklı düşünen insanlarla tanışmak sana kendin hakkında hiç fark etmediğin bir şey öğretebilir.\n\nbir sonraki hafta sonun için kaydet.\n\n#studytok #learning #arkadaşlık #kendinibul #keşfet",
     "sk": "mimo školy je celý svet s inými ľuďmi, pohľadmi a skúsenosťami, ktoré na teba čakajú.\n\nstretnutie s ľuďmi, ktorí myslia inak, ti môže ukázať niečo o tebe, čo ti doteraz unikalo.\n\nulož si to na najbližší víkend.\n\n#friends #findingyourself #teenager #growth #studytok #slovensko #kamaratstvo",
-    "pt-BR": "existe um mundo inteiro fora da escola, com gente diferente, outros pontos de vista e outras experiências esperando por vc.\n\nconhecer pessoas que pensam diferente pode te ensinar algo sobre vc que vc nunca tinha notado.\n\nsalva pro seu próximo fim de semana.\n\n#amigos #autoconhecimento #adolescente #growth #studytok #learning #fyp"
+    "pt-BR": "existe um mundo inteiro fora da escola, com gente diferente, outros pontos de vista e outras experiências esperando por vc.\n\nconhecer pessoas que pensam diferente pode te ensinar algo sobre vc que vc nunca tinha notado.\n\nsalva pro seu próximo fim de semana.\n\n#amigos #autoconhecimento #adolescente #growth #studytok #learning #fyp",
+    "sr": "van škole postoji ceo svet, s drugačijim ljudima, pogledima i iskustvima koji čekaju.\n\nkad upoznaš ljude koji drugačije misle, možeš da naučiš nešto o sebi što ti je do tada promicalo.\n\nsačuvaj ovo za sledeći vikend.\n\n#friends #findingyourself #teenager #growth #studytok #learning #prijatelji #tinejdzeri"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -73,7 +75,7 @@
         "sous_titre": "le numéro 5 compte plus."
       },
       "pl": {
-        "titre": "spotykaj ludzi, by\nsię odnaleźć",
+        "titre": "poznawaj ludzi, by\nsię odnaleźć",
         "sous_titre": "numer 5 jest ważniejszy."
       },
       "de": {
@@ -89,12 +91,16 @@
         "sous_titre": "5. madde daha önemli."
       },
       "sk": {
-        "titre": "spoznávaj ľudí a\nnájdi seba",
+        "titre": "stretávaj ľudí a nájdi\nsamu seba",
         "sous_titre": "číslo 5 je dôležitejšie."
       },
       "pt-BR": {
-        "titre": "conhece pessoas\npra se encontrar",
-        "sous_titre": "o número 5 é o mais importante."
+        "titre": "conhece gente nova\npra se encontrar",
+        "sous_titre": "o 5 é o mais importante."
+      },
+      "sr": {
+        "titre": "upoznaj ljude da\npronađeš sebe",
+        "sous_titre": "broj 5 je važniji."
       }
     },
     {
@@ -175,6 +181,13 @@
           "vc precisa saber do que gosta e o que precisa numa amizade, e colocar limites nisso.",
           "pelos seus interesses vc encontra gente que compartilha eles. ama jogos? tenta um jogo online onde dá pra conversar com os outros."
         ]
+      },
+      "sr": {
+        "titre": "prvo nađi svoja interesovanja",
+        "paragraphes": [
+          "moraš da znaš šta voliš i šta ti treba u prijateljstvu, i da postaviš granice u vezi s tim.",
+          "preko interesovanja možeš naći ljude koji ih dele. voliš igrice? probaj onlajn igru u kojoj možeš da ćaskaš s drugima."
+        ]
       }
     },
     {
@@ -254,6 +267,13 @@
         "paragraphes": [
           "vc pode conhecer gente de fora da escola que tem os mesmos interesses ou quer explorar algo novo.",
           "vc vai encontrar outros jeitos de pensar enquanto aprende alguma coisa e assume um pouco de responsabilidade."
+        ]
+      },
+      "sr": {
+        "titre": "uđi u zajednicu ili klub",
+        "paragraphes": [
+          "možeš upoznati ljude van škole koji dele tvoja interesovanja ili žele da istraže nešto novo.",
+          "upoznaćeš drugačije načine razmišljanja dok nešto učiš i imaš malo odgovornosti."
         ]
       }
     },
@@ -336,6 +356,13 @@
           "antes de ir a um lugar novo, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "cada uma é escrita por professores de verdade e termina com um quizinho. me dá assunto pra conversar com gente nova."
         ]
+      },
+      "sr": {
+        "titre": "šta radim prvo",
+        "paragraphes": [
+          "pre nego što odem negde novo, odradim lekciju od 10 minuta u aplikaciji Sophia. jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "svaku pišu pravi profesori i završava se malim kvizom. daje mi temu za razgovor s novim ljudima."
+        ]
       }
     },
     {
@@ -416,6 +443,13 @@
           "um emprego numa cafeteria, ou voluntariado em algum lugar, coloca vc ao lado de gente que vc nunca conheceria de outro jeito. às vezes até animais, dependendo de onde vc ajuda.",
           "faz seu tempo valer a pena."
         ]
+      },
+      "sr": {
+        "titre": "volontiraj ili radi",
+        "paragraphes": [
+          "posao u kafiću ili volontiranje negde stavlja te pored ljudi koje inače nikad ne bi bilo prilike da upoznaš. ponekad čak i pored životinja, zavisno od toga gde pomažeš.",
+          "tvoje vreme tada ima smisla."
+        ]
       }
     },
     {
@@ -451,7 +485,7 @@
       "fr": {
         "titre": "prends un cours ou une nouvelle formation",
         "paragraphes": [
-          "une nouvelle langue, une matière pour un examen, le théâtre, n'importe quoi. les cours, c'est ma façon préférée de rencontrer du monde.",
+          "une nouvelle langue, une matière pour un examen, le théâtre, n'importe quoi. les cours, c'est ma façon préférée de rencontrer des gens, et de loin.",
           "vous partagez le même but dès le premier jour."
         ]
       },
@@ -496,6 +530,13 @@
           "um idioma novo, uma matéria que vc precisa pra uma prova, teatro, qualquer coisa. aula é meu jeito favorito de conhecer gente.",
           "vcs têm o mesmo objetivo desde o primeiro dia."
         ]
+      },
+      "sr": {
+        "titre": "upiši kurs ili čas",
+        "paragraphes": [
+          "novi jezik, predmet za ispit, gluma, bilo šta. časovi su mi omiljen način da upoznam ljude.",
+          "od prvog dana imate isti cilj."
+        ]
       }
     },
     {
@@ -539,7 +580,7 @@
         "titre": "idź tam, gdzie twoje zainteresowania",
         "paragraphes": [
           "deskorolka, bmx, hulajnogi: skateparki i domy kultury. gry komputerowe i planszowe: kawiarnie z grami i sklepy z kartami.",
-          "siatkówka, piłka nożna, koszykówka: lokalne ligi. wspinaczka, sztuki walki: kluby i sale do ćwiczeń."
+          "siatkówka, piłka nożna, koszykówka: lokalne ligi. wspinaczka, sztuki walki: kluby oraz sale do ćwiczeń i treningów."
         ]
       },
       "de": {
@@ -575,6 +616,13 @@
         "paragraphes": [
           "skate, bmx, patinete: pistas de skate e centros esportivos. games, jogos de tabuleiro: lojas de jogos e de cartas.",
           "vôlei, futebol, basquete: ligas do bairro. escalada, artes marciais: academias de escalada."
+        ]
+      },
+      "sr": {
+        "titre": "idi tamo gde su tvoja interesovanja",
+        "paragraphes": [
+          "skejt, bmx, trotineti: skejt parkovi i omladinski centri. gejming, društvene igre: kafei za igranje i prodavnice karata.",
+          "odbojka, fudbal, košarka: lokalne lige. penjanje, borilačke veštine: sale za penjanje."
         ]
       }
     },
@@ -617,12 +665,16 @@
         "gras": "YA DA.. arkadaşların seni bulmasını beklemeye devam et."
       },
       "sk": {
-        "texte": "ulož si to a vyber si jedno z toho na tento víkend. spoznávanie ľudí sa začína tým, že sa ukážeš.",
+        "texte": "ulož si to a vyber si jedno z nich na tento víkend. spoznávanie ľudí sa začína tým, že sa ukážeš.",
         "gras": "ALEBO.. čakaj ďalej, kým ťa kamaráti sami nájdu."
       },
       "pt-BR": {
         "texte": "salva isso e escolhe um desses pra esse fim de semana. conhecer gente começa com aparecer.",
         "gras": "OU.. continua esperando os amigos te acharem."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i izaberi jedno od ovoga za vikend. upoznavanje počinje tako što se pojaviš.",
+        "gras": "ILI.. i dalje čekaj da te prijatelji nađu."
       }
     }
   ]

@@ -13,7 +13,8 @@
     "fr": "mythes plus dingues que tous les films",
     "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
     "pl": "mity, które są lepsze niż jakikolwiek film",
-    "pt-BR": "mitos melhores que qualquer filme"
+    "pt-BR": "mitos melhores que qualquer filme",
+    "sr": "mitovi koji su bolji od bilo kog filma"
   },
   "legendes": {
     "en": "every culture told stories to explain the world. some of them are wilder than anything on screen.\n\njapanese myths, celtic legends, the oldest stories from mesopotamia, slavic folklore and myths from the americas.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
@@ -26,7 +27,8 @@
     "fr": "chaque culture a raconté des histoires pour expliquer le monde. certaines sont plus folles que tout ce qui passe à l'écran.\n\nles mythes japonais, les légendes celtes, les plus vieilles histoires de mésopotamie, le folklore slave et les mythes des amériques.\n\nchoisis-en un et lis la version originale ce soir.\n\nenregistre ça pour ton prochain rabbit hole de fin de soirée.\n\n#mythologie #folklore #histoire #studytok #learning",
     "sk": "každá kultúra rozprávala príbehy, aby vysvetlila svet. niektoré sú divokejšie než čokoľvek na plátne.\n\njaponské mýty, keltské legendy, najstaršie príbehy z Mezopotámie, slovanský folklór a mýty z Ameriky.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
     "pl": "każda kultura opowiadała historie, żeby wyjaśnić świat. niektóre są dziksze niż cokolwiek na ekranie.\n\nmity japońskie, legendy celtyckie, najstarsze opowieści z mezopotamii, folklor słowiański i mity obu ameryk.\n\nwybierz jeden i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #historia",
-    "pt-BR": "toda cultura contou histórias pra explicar o mundo. algumas são mais malucas que qualquer coisa na tela.\n\nmitos japoneses, lendas celtas, as histórias mais antigas da Mesopotâmia, folclore eslavo e mitos das Américas.\n\nescolhe um e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp"
+    "pt-BR": "toda cultura contou histórias pra explicar o mundo. algumas são mais malucas que qualquer coisa na tela.\n\nmitos japoneses, lendas celtas, as histórias mais antigas da Mesopotâmia, folclore eslavo e mitos das Américas.\n\nescolhe um e lê o original hoje à noite.\n\nsalva isso pra sua próxima madrugada de curiosidade.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #curiosidades #fyp",
+    "sr": "svaka kultura je pričala priče da objasni svet. neke su luđe od svega što ćeš videti na ekranu.\n\njapanski mitovi, keltske legende, najstarije priče iz Mesopotamije, slovenski folklor i mitovi obe Amerike.\n\nizaberi jedan i večeras pročitaj original.\n\nsačuvaj ovo za sledeće noćno lutanje po netu.\n\n#mythology #folklore #history #curiosity #studytok #learning #mitologija #folklor"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -98,6 +100,10 @@
       "pt-BR": {
         "titre": "mitos melhores\nque qualquer filme",
         "sous_titre": "de todas as culturas"
+      },
+      "sr": {
+        "titre": "mitovi koji su bolji\nod bilo kog filma",
+        "sous_titre": "iz svake kulture"
       }
     },
     {
@@ -276,6 +282,22 @@
           "Tengu",
           "Raijin e Fūjin",
           "Kappa"
+        ]
+      },
+      "sr": {
+        "titre": "Japanski mitovi",
+        "sujets": [
+          "Izanagi i Izanami",
+          "Susanoo i osmoglava zmija",
+          "Urašima Taro",
+          "Priča o rezaču bambusa",
+          "Momotaro",
+          "Kintaro",
+          "Juki-ona",
+          "Tanuki",
+          "Tengu",
+          "Raijin i Fudžin",
+          "Kapa"
         ]
       }
     },
@@ -456,6 +478,22 @@
           "A Dama do Lago",
           "Banshees"
         ]
+      },
+      "sr": {
+        "titre": "Keltske legende",
+        "sujets": [
+          "Deca Lira",
+          "Tir na nOg",
+          "Losos znanja",
+          "Brigid",
+          "Dagda",
+          "Morigan",
+          "Fin mak Kumal",
+          "Džinovski nasip",
+          "Merlin",
+          "Dama sa jezera",
+          "Banši"
+        ]
       }
     },
     {
@@ -535,6 +573,13 @@
         "paragraphes": [
           "antes de cair num buraco de coelho, eu faço a lição de 10 minutos na Sophia. uma lição curta por dia: história, filosofia, ciência, geopolítica, literatura, economia.",
           "cada uma é escrita por professores de verdade e termina com um quizinho. as de história sempre me levam de volta aos mitos."
+        ]
+      },
+      "sr": {
+        "titre": "šta čitam prvo",
+        "paragraphes": [
+          "pre nego što utonem u priče, odradim lekciju od 10 minuta u aplikaciji Sophia. jedna kratka lekcija dnevno: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "svaku pišu pravi profesori i završava se malim kvizom. one iz istorije me stalno vraćaju mitovima."
         ]
       }
     },
@@ -704,6 +749,21 @@
           "Etana e a Águia",
           "Lamassu"
         ]
+      },
+      "sr": {
+        "titre": "Mesopotamski mitovi",
+        "sujets": [
+          "Enuma eliš",
+          "Tiamat",
+          "Marduk",
+          "Inaninin silazak",
+          "Ereškigal",
+          "Enki",
+          "Utnapištim",
+          "Adapa",
+          "Etana i orao",
+          "Lamasu"
+        ]
       }
     },
     {
@@ -870,6 +930,21 @@
           "Domovoi",
           "Leshy",
           "Vasilisa, a Bela",
+          "Kikimora"
+        ]
+      },
+      "sr": {
+        "titre": "Slovenski folklor",
+        "sujets": [
+          "Perun",
+          "Veles",
+          "Mokoš",
+          "Žar-ptica",
+          "Koščej Besmrtni",
+          "Rusalka",
+          "Domovoj",
+          "Lješi",
+          "Vasilisa Prelepa",
           "Kikimora"
         ]
       }
@@ -1040,6 +1115,21 @@
           "O Corvo Rouba a Luz",
           "Sedna"
         ]
+      },
+      "sr": {
+        "titre": "Mitovi obe Amerike",
+        "sujets": [
+          "Popol Vuh",
+          "Herojski blizanci",
+          "Kukulkan",
+          "Tezkatlipoka",
+          "Virakoča",
+          "Pačamama",
+          "Mama Kilja",
+          "Kojot Prevarant",
+          "Gavran krade svetlost",
+          "Sedna"
+        ]
       }
     },
     {
@@ -1087,6 +1177,10 @@
       "pt-BR": {
         "texte": "salva isso e escolhe um mito pra hoje à noite. acha a versão mais antiga que conseguir, não a do desenho.",
         "gras": "OU.. continua passando direto pelas melhores histórias já contadas."
+      },
+      "sr": {
+        "texte": "sačuvaj ovo i izaberi jedan mit za večeras. nađi najstariju verziju, a ne crtani film.",
+        "gras": "ILI.. i dalje prolazi skrolujući pored najboljih priča ikada ispričanih."
       }
     }
   ]

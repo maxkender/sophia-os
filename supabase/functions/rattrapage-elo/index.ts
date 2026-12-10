@@ -18,13 +18,13 @@ import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared
  * Rattrapage ELO (admin / cron minuit / cron minute) — fenêtre Paris (défaut 4 jours) :
  *   1) stats TikTok des passages publiés (publie_url)
  *   2) ELO langue en deltas ↑/↓ (vues seules), idempotent
- *   3) snapshot vues_globales_jour (fin de drain + tous les 10 comptes)
+ *   3) fin de file (lot vide après le dernier compte) : snapshot vues_globales_jour
  *   4) fin de file : requalification du classement des comptes (INACTIF → STAR),
  *      sur les vues qui viennent d'être relevées
  *
  * Contourne PAUSE_ELO_RUNTIME.
  *
- *   {} | { drain: true }     → 1 compte / invoke ; reprend elo_dernier_run si !done
+ *   {} | { drain: true }     → 4 comptes en parallèle / invoke ; reprend elo_dernier_run si !done
  *                              (cron `rattrapage-elo-drain` * * * * * = filet)
  *   { drain: true, offset }  → force le curseur (kick auto-chaîne)
  *   { restart: true }        → repart de offset 0 (minuit)
@@ -109,6 +109,19 @@ Deno.serve(async (request) => {
       const sautes = restart ? [] : [...(prev?.sautes ?? [])];
       if (reprise.saute != null) {
         const tous = await listerComptesRattrapageElo(supabase).catch(() => []);
+        if (tous.length > 0 && reprise.saute >= tous.length) {
+          // La fin de file (snapshot + classement, lot vide) a été coupée deux
+          // fois : on clôt le drain sans elle plutôt que de boucler.
+          await ecrireEloDernierRun(supabase, {
+            ...(prev ?? {}),
+            at: new Date().toISOString(),
+            busy: false,
+            done: true,
+            essais: undefined,
+            detail: `drain clos sans snapshot ni classement (fin de file coupée ${reprise.coupures} fois)`,
+          });
+          return json({ ok: true, drain: true, done: true, finCoupee: true });
+        }
         const handle = tous[reprise.saute]?.handle_tiktok ?? null;
         sautes.push({
           offset: reprise.saute,
@@ -163,7 +176,8 @@ Deno.serve(async (request) => {
         throw error;
       }
 
-      const done = lot.restants === 0;
+      // Fini quand le lot vide de fin de file (snapshot + classement) est passé.
+      const done = lot.traites === 0 && lot.restants === 0;
       await ecrireEloDernierRun(supabase, {
         at: new Date().toISOString(),
         busy: false,
@@ -197,7 +211,7 @@ Deno.serve(async (request) => {
       });
 
       // Auto-chaîne rapide (filet = cron minute si waitUntil meurt).
-      if (lot.restants > 0 && drainGen < DRAIN_MAX_CHAIN_ELO) {
+      if (!done && drainGen < DRAIN_MAX_CHAIN_ELO) {
         kickRattrapageElo(request, {
           drain: true,
           drainGen: drainGen + 1,
@@ -221,7 +235,7 @@ Deno.serve(async (request) => {
         erreurs: lot.erreurs,
         snapshot: lot.snapshot,
         classement: lot.classement,
-        kick: lot.restants > 0 && drainGen < DRAIN_MAX_CHAIN_ELO,
+        kick: !done && drainGen < DRAIN_MAX_CHAIN_ELO,
         done,
       });
     }

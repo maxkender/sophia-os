@@ -1,0 +1,345 @@
+{
+  "id": "ps-024",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7561527896121167126",
+    "vues": 482900,
+    "publie_le": "2025-10-15",
+    "accroche": "psychological movies you need to watch coming from a psychology student"
+  },
+  "titre": {
+    "en": "psychological movies you need to watch coming from a psychology student",
+    "hu": "pszichológiai filmek, amiket látnod kell, egy pszichológushallgatótól",
+    "sr": "psihološki filmovi koje moraš da pogledaš, od studenta psihologije",
+    "it": "film psicologici che devi vedere, da uno studente di psicologia",
+    "ro": "filme psihologice pe care trebuie să le vezi, de la un student la psihologie",
+    "pt-BR": "filmes psicológicos que você precisa ver, de um estudante de psicologia",
+    "tr": "izlemen gereken psikolojik filmler, bir psikoloji öğrencisinden"
+  },
+  "legendes": {
+    "en": "which one have you seen?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "melyiket láttad már?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "koji si već gledao?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "quale hai già visto?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "pe care l-ai văzut deja?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "qual você já viu?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "hangisini izledin?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "Echo Sax No.9 (sa musique du 15/10/2025)",
+    "url": "https://www.tiktok.com/music/Echo-Sax-No-9-7519915405457360913"
+  },
+  "images": {
+    "images/source/7560793699752348950/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/couverture-psych.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 1
+    },
+    "images/fond/livres.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 2
+    },
+    "images/source/7560793699752348950/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 2
+    },
+    "images/source/7560793699752348950/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 3
+    },
+    "images/source/7560793699752348950/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 4
+    },
+    "images/source/7560793699752348950/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7560793699752348950",
+      "slide": 5
+    }
+  },
+  "notes": "Remake de son post du 15/10/2025 (482,9 k vues, « psychological movies you need to watch coming from a psychology student »), de la liste des posts prouvés de npm run boite (palier 10 k), sans type_bleo, son lien en source. Ses affiches (titres, acteurs, studios lisibles) ne sont pas reprises : chaque film est cité en texte seulement, son titre original et une phrase sans révélation, à sa façon. Trois de ses quatre films (Gone Girl laissé : son fond n'a que quatre slides). SANS IA : sa couverture du 13/10 (fond propre couverture-psych), ses slides de vieux livres du 13/10, le même fond que les siennes du 15/10, sur son fond propre `livres`. Slide Sophia en 4e sur 5 (cta A, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7560793699752348950/1.jpg",
+      "fond": "images/fond/couverture-psych.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            860,
+            790,
+            190
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            1012,
+            118,
+            68,
+            92
+          ]
+        }
+      ],
+      "en": {
+        "c": "psychological movies\nyou need to watch coming\nfrom a psychology student"
+      },
+      "hu": {
+        "c": "pszichológiai filmek,\namiket látnod kell, egy\npszichológushallgatótól"
+      },
+      "sr": {
+        "c": "psihološki filmovi\nkoje moraš da pogledaš,\nod studenta psihologije"
+      },
+      "it": {
+        "c": "film psicologici\nche devi vedere, da uno\nstudente di psicologia"
+      },
+      "ro": {
+        "c": "filme psihologice\npe care trebuie să le vezi,\nde la un student la psihologie"
+      },
+      "pt-BR": {
+        "c": "filmes psicológicos\nque você precisa ver, de um\nestudante de psicologia"
+      },
+      "tr": {
+        "c": "izlemen gereken\npsikolojik filmler, bir\npsikoloji öğrencisinden"
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/2.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "The Silence of the Lambs:",
+        "d": "An FBI trainee asks an imprisoned psychiatrist, Hannibal Lecter, to help her catch another killer."
+      },
+      "hu": {
+        "t": "The Silence of the Lambs:",
+        "d": "Egy FBI-gyakornok egy bebörtönzött pszichiáter, Hannibal Lecter segítségét kéri egy másik gyilkos elfogásához."
+      },
+      "sr": {
+        "t": "The Silence of the Lambs:",
+        "d": "Pripravnica FBI-ja traži od zatvorenog psihijatra, Hanibala Lektera, da joj pomogne da uhvati drugog ubicu."
+      },
+      "it": {
+        "t": "The Silence of the Lambs:",
+        "d": "Un'allieva dell'FBI chiede a uno psichiatra detenuto, Hannibal Lecter, di aiutarla a catturare un altro assassino."
+      },
+      "ro": {
+        "t": "The Silence of the Lambs:",
+        "d": "O stagiară FBI îi cere unui psihiatru închis, Hannibal Lecter, să o ajute să prindă un alt criminal."
+      },
+      "pt-BR": {
+        "t": "The Silence of the Lambs:",
+        "d": "Uma aprendiz do FBI pede a um psiquiatra preso, Hannibal Lecter, que a ajude a capturar outro assassino."
+      },
+      "tr": {
+        "t": "The Silence of the Lambs:",
+        "d": "Bir FBI stajyeri, başka bir katili yakalamak için hapisteki psikiyatr Hannibal Lecter'dan yardım istiyor."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/3.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "The Sixth Sense:",
+        "d": "A child psychologist tries to help a frightened boy who says he can see dead people."
+      },
+      "hu": {
+        "t": "The Sixth Sense:",
+        "d": "Egy gyermekpszichológus megpróbál segíteni egy rémült kisfiún, aki azt mondja, halottakat lát."
+      },
+      "sr": {
+        "t": "The Sixth Sense:",
+        "d": "Dečji psiholog pokušava da pomogne uplašenom dečaku koji kaže da vidi mrtve ljude."
+      },
+      "it": {
+        "t": "The Sixth Sense:",
+        "d": "Uno psicologo infantile cerca di aiutare un bambino spaventato che dice di vedere i morti."
+      },
+      "ro": {
+        "t": "The Sixth Sense:",
+        "d": "Un psiholog de copii încearcă să ajute un băiat speriat care spune că vede oameni morți."
+      },
+      "pt-BR": {
+        "t": "The Sixth Sense:",
+        "d": "Um psicólogo infantil tenta ajudar um menino assustado que diz ver gente morta."
+      },
+      "tr": {
+        "t": "The Sixth Sense:",
+        "d": "Bir çocuk psikoloğu, ölüleri gördüğünü söyleyen korkmuş bir çocuğa yardım etmeye çalışıyor."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/4.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            330,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "Where I keep learning:",
+        "d": "The Sophia app: short lessons written by teachers (history, philosophy, science, economics), with a quiz after each one. Ten minutes a day."
+      },
+      "hu": {
+        "t": "Ahol tovább tanulok:",
+        "d": "A Sophia alkalmazás: tanárok által írt rövid leckék (történelem, filozófia, tudomány, közgazdaságtan), minden lecke után egy kvízzel. Napi tíz perc."
+      },
+      "sr": {
+        "t": "Gde nastavljam da učim:",
+        "d": "Aplikacija Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka, ekonomija), sa kvizom posle svake lekcije. Deset minuta dnevno."
+      },
+      "it": {
+        "t": "Dove continuo a imparare:",
+        "d": "L'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze, economia), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+      },
+      "ro": {
+        "t": "Unde continui să învăț:",
+        "d": "Aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe, economie), cu un test scurt după fiecare lecție. Zece minute pe zi."
+      },
+      "pt-BR": {
+        "t": "Onde eu continuo aprendendo:",
+        "d": "O app Sophia: aulas curtas escritas por professores (história, filosofia, ciências, economia), com um quiz depois de cada aula. Dez minutos por dia."
+      },
+      "tr": {
+        "t": "Öğrenmeye devam ettiğim yer:",
+        "d": "Sophia uygulaması: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim, ekonomi) ve her dersin ardından kısa bir test. Günde on dakika."
+      }
+    },
+    {
+      "image": "images/source/7560793699752348950/5.jpg",
+      "fond": "images/fond/livres.jpg",
+      "zones": [
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            140,
+            552,
+            800,
+            105
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            150,
+            712,
+            780,
+            490
+          ]
+        }
+      ],
+      "en": {
+        "t": "Shutter Island:",
+        "d": "Two US marshals investigate a patient’s disappearance at a psychiatric hospital on a remote island."
+      },
+      "hu": {
+        "t": "Shutter Island:",
+        "d": "Két amerikai rendőrbíró egy beteg eltűnését nyomozza egy távoli szigeten álló pszichiátriai kórházban."
+      },
+      "sr": {
+        "t": "Shutter Island:",
+        "d": "Dva američka maršala istražuju nestanak pacijentkinje u psihijatrijskoj bolnici na udaljenom ostrvu."
+      },
+      "it": {
+        "t": "Shutter Island:",
+        "d": "Due agenti federali indagano sulla scomparsa di una paziente in un ospedale psichiatrico su un'isola isolata."
+      },
+      "ro": {
+        "t": "Shutter Island:",
+        "d": "Doi mareșali americani investighează dispariția unei paciente dintr-un spital de psihiatrie de pe o insulă izolată."
+      },
+      "pt-BR": {
+        "t": "Shutter Island:",
+        "d": "Dois agentes federais investigam o desaparecimento de uma paciente num hospital psiquiátrico em uma ilha isolada."
+      },
+      "tr": {
+        "t": "Shutter Island:",
+        "d": "İki ABD federal polisi, uzak bir adadaki psikiyatri hastanesinden bir hastanın kayboluşunu araştırıyor."
+      }
+    }
+  ]
+}

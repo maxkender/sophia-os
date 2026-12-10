@@ -1,0 +1,699 @@
+{
+ "id": "kx-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7703313168956787986",
+  "vues": 20400,
+  "publie_le": "2026-11-01",
+  "accroche": "HOW TO GLOW UP BEFORE 2027"
+ },
+ "titre": {
+  "en": "How to glow up before 2027",
+  "sr": "Kako da zablistaš pre 2027.",
+  "hu": "Hogyan ragyogj fel 2027 előtt",
+  "it": "Come fare il glow up prima del 2027",
+  "ro": "Cum să strălucești înainte de 2027",
+  "de": "So gelingt dein Glow-up vor 2027",
+  "tr": "2027'den önce nasıl parlarsın"
+ },
+ "legendes": {
+  "en": "Simple glow up upgrades every guy needs 🔥 #GlowUp #glowuptips #SelfImprovement #groomingtips",
+  "sr": "Jednostavna glow up poboljšanja koja trebaju svakom muškarcu 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "Egyszerű glow up lépések, amikre minden srácnak szüksége van 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "Semplici upgrade da glow up che servono a ogni ragazzo 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "Upgrade-uri simple de glow up de care are nevoie orice băiat 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "Einfache Glow-up-Upgrades, die jeder Typ braucht 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Her erkeğin ihtiyaç duyduğu basit glow up dokunuşları 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "suono originale",
+  "url": "https://www.tiktok.com/music/suono-originale-7435661645974784800"
+ },
+ "notes": "Remake de son post « HOW TO GLOW UP BEFORE 2027 » (1/11, 20,4 k vues, rang 18 du manifeste, 3e de « Posts prouvés à refaire » le 9/12 ; les 2e et 4e, en-têtes posés sur ses dessins, sont sautés), même musique. Son gabarit « podium » (en-tête Bebas sans soulignement, son trait rouge gardé ; trois points numérotés, ses pastilles rondes et sa couronne gardées, libellés en Questrial capitales, explications en Poppins espacée). SES slides 1, 3, 4 et 6 au pixel près, son personnage compris. Retirées : sa slide 2 (« JAWLINE », dont le mewing) et sa slide 5 (« CLEAR SKIN », « NO CORN » et son panneau 18). Sa slide 4 titrée « JAWLINE » parle de cheveux : elle devient « HEALTHY HAIR ». Sa case Lookslab (« HAIR ANALYSIS », logo, captures avant / après, « LINK IN MY BIO ») devient la case Calyra : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, et son logo. « VASELINE » devient « LIP BALM », la marque floutée ; « reduce facial puffiness » → « Helps you stay hydrated », « reduce water retention » → « Gets your body moving », « Stimulate the scalp » → « Gently, and keep it clean ». Textes traduits à la main dans les 7 langues (9/12).",
+ "images": {
+  "images/source/7703313168956787986/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7703313168956787986",
+   "slide": 1
+  },
+  "images/source/7703313168956787986/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7703313168956787986",
+   "slide": 3
+  },
+  "images/source/7703313168956787986/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7703313168956787986",
+   "slide": 4
+  },
+  "images/source/7703313168956787986/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7703313168956787986",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7703313168956787986/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      100,
+      190,
+      1240,
+      600
+     ],
+     "taille": 205
+    }
+   ],
+   "en": {
+    "t": "HOW\nTO GLOW UP\n{BEFORE 2027}"
+   },
+   "sr": {
+    "t": "KAKO DA\nZABLISTAŠ\n{PRE 2027.}"
+   },
+   "hu": {
+    "t": "HOGYAN\nRAGYOGJ FEL\n{2027 ELŐTT}"
+   },
+   "it": {
+    "t": "COME FARE\nIL GLOW UP\n{PRIMA DEL 2027}"
+   },
+   "ro": {
+    "t": "CUM SĂ\nSTRĂLUCEȘTI\n{ÎNAINTE DE 2027}"
+   },
+   "de": {
+    "t": "SO GELINGT\nDEIN GLOW-UP\n{VOR 2027}"
+   },
+   "tr": {
+    "t": "NASIL\nPARLARSIN\n{2027'DEN ÖNCE}"
+   }
+  },
+  {
+   "image": "images/source/7703313168956787986/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      180,
+      140,
+      1080,
+      166
+     ],
+     "taille": 168,
+     "base": 284,
+     "souligne": false
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      513,
+      418,
+      600,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      450,
+      510,
+      540,
+      108
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      188,
+      640,
+      330,
+      86
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      60,
+      742,
+      480,
+      100
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      1054,
+      661,
+      380,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      930,
+      770,
+      440,
+      100
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "h": "BLOATED FACE",
+    "l1": "COCONUT WATER",
+    "d1": "Helps you stay hydrated.",
+    "l2": "BANANA",
+    "d2": "Rich in potassium.",
+    "l3": "CARDIO",
+    "d3": "Gets your body moving."
+   },
+   "sr": {
+    "h": "NADUTO LICE",
+    "l1": "KOKOSOVA VODA",
+    "d1": "Pomaže da ostaneš hidriran.",
+    "l2": "BANANA",
+    "d2": "Bogata kalijumom.",
+    "l3": "KARDIO",
+    "d3": "Pokreće tvoje telo."
+   },
+   "hu": {
+    "h": "PUFFADT ARC",
+    "l1": "KÓKUSZVÍZ",
+    "d1": "Segít, hogy hidratált maradj.",
+    "l2": "BANÁN",
+    "d2": "Gazdag káliumban.",
+    "l3": "KARDIÓ",
+    "d3": "Mozgásban tartja a tested."
+   },
+   "it": {
+    "h": "VISO GONFIO",
+    "l1": "ACQUA DI COCCO",
+    "d1": "Ti aiuta a restare idratato.",
+    "l2": "BANANA",
+    "d2": "Ricca di potassio.",
+    "l3": "CARDIO",
+    "d3": "Mette in moto il corpo."
+   },
+   "ro": {
+    "h": "FAȚĂ UMFLATĂ",
+    "l1": "APĂ DE COCOS",
+    "d1": "Te ajută să rămâi hidratat.",
+    "l2": "BANANĂ",
+    "d2": "Bogată în potasiu.",
+    "l3": "CARDIO",
+    "d3": "Îți pune corpul în mișcare."
+   },
+   "de": {
+    "h": "AUFGEDUNSENES GESICHT",
+    "l1": "KOKOSWASSER",
+    "d1": "Hilft dir, hydriert zu bleiben.",
+    "l2": "BANANE",
+    "d2": "Reich an Kalium.",
+    "l3": "CARDIO",
+    "d3": "Bringt deinen Körper in Bewegung."
+   },
+   "tr": {
+    "h": "ŞİŞ YÜZ",
+    "l1": "HİNDİSTAN CEVİZİ SUYU",
+    "d1": "Su dengeni korumana yardım eder.",
+    "l2": "MUZ",
+    "d2": "Potasyum açısından zengin.",
+    "l3": "KARDİYO",
+    "d3": "Vücudunu harekete geçirir."
+   }
+  },
+  {
+   "image": "images/source/7703313168956787986/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      180,
+      140,
+      1080,
+      166
+     ],
+     "taille": 168,
+     "base": 284,
+     "souligne": false
+    },
+    {
+     "id": "lg",
+     "type": "efface",
+     "box": [
+      738,
+      600,
+      172,
+      176
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      539,
+      394,
+      700,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      420,
+      482,
+      600,
+      128
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      505,
+      772,
+      430,
+      372
+     ]
+    },
+    {
+     "id": "bord",
+     "type": "efface",
+     "box": [
+      505,
+      1134,
+      430,
+      14
+     ]
+    },
+    {
+     "id": "bio",
+     "type": "texte",
+     "box": [
+      455,
+      1140,
+      510,
+      72
+     ],
+     "taille": 36,
+     "lignes": 2
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      231,
+      634,
+      300,
+      86
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      50,
+      736,
+      500,
+      104
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      1031,
+      655,
+      400,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      950,
+      770,
+      460,
+      100
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "h": "HEALTHY HAIR",
+    "l1": "EAT ENOUGH PROTEIN",
+    "d1": "Hair is made of keratin, a protein.",
+    "bio": "( THE CALYRA APP SHOWS IT )",
+    "l2": "EGGS",
+    "d2": "An egg mask conditions dry hair.",
+    "l3": "DERMA ROLL",
+    "d3": "Gently, and keep it clean.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "h": "ZDRAVA KOSA",
+    "l1": "JEDI DOVOLJNO PROTEINA",
+    "d1": "Kosa je građena od keratina, proteina.",
+    "bio": "( APLIKACIJA CALYRA TI POKAŽE )",
+    "l2": "JAJA",
+    "d2": "Maska od jaja neguje suvu kosu.",
+    "l3": "DERMA ROLER",
+    "d3": "Nežno, i drži ga čistim.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "h": "EGÉSZSÉGES HAJ",
+    "l1": "EGYÉL ELÉG FEHÉRJÉT",
+    "d1": "A haj keratinból, egy fehérjéből áll.",
+    "bio": "( A CALYRA ALKALMAZÁSBAN )",
+    "l2": "TOJÁS",
+    "d2": "A tojásmaszk ápolja a száraz hajat.",
+    "l3": "DERMAROLLER",
+    "d3": "Óvatosan, és tartsd tisztán.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "h": "CAPELLI SANI",
+    "l1": "MANGIA ABBASTANZA PROTEINE",
+    "d1": "I capelli sono cheratina, una proteina.",
+    "bio": "( TE LO MOSTRA L'APP CALYRA )",
+    "l2": "UOVA",
+    "d2": "Una maschera all'uovo nutre i capelli secchi.",
+    "l3": "DERMA ROLLER",
+    "d3": "Con delicatezza e sempre pulito.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "h": "PĂR SĂNĂTOS",
+    "l1": "MĂNÂNCĂ DESTULE PROTEINE",
+    "d1": "Părul e făcut din keratină, o proteină.",
+    "bio": "( ÎȚI ARATĂ APLICAȚIA CALYRA )",
+    "l2": "OUĂ",
+    "d2": "O mască cu ou hrănește părul uscat.",
+    "l3": "DERMA ROLLER",
+    "d3": "Cu blândețe și ținut curat.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "h": "GESUNDE HAARE",
+    "l1": "ISS GENUG PROTEIN",
+    "d1": "Haare sind aus Keratin, einem Protein.",
+    "bio": "( DIE CALYRA-APP ZEIGT ES DIR )",
+    "l2": "EIER",
+    "d2": "Eine Eiermaske pflegt trockenes Haar.",
+    "l3": "DERMAROLLER",
+    "d3": "Sanft und immer sauber.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "h": "SAĞLIKLI SAÇLAR",
+    "l1": "YETERİNCE PROTEİN YE",
+    "d1": "Saç, bir protein olan keratinden oluşur.",
+    "bio": "( CALYRA UYGULAMASI GÖSTERİR )",
+    "l2": "YUMURTA",
+    "d2": "Yumurta maskesi kuru saçı besler.",
+    "l3": "DERMA ROLLER",
+    "d3": "Nazikçe ve temiz tutarak.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7703313168956787986/6.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      180,
+      140,
+      1080,
+      166
+     ],
+     "taille": 168,
+     "base": 284,
+     "souligne": false
+    },
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      222,
+      1050,
+      145,
+      125
+     ]
+    },
+    {
+     "id": "l1",
+     "type": "texte",
+     "box": [
+      647,
+      404,
+      420,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d1",
+     "type": "texte",
+     "box": [
+      450,
+      498,
+      540,
+      106
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "l2",
+     "type": "texte",
+     "box": [
+      188,
+      634,
+      330,
+      86
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d2",
+     "type": "texte",
+     "box": [
+      50,
+      736,
+      500,
+      100
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    },
+    {
+     "id": "l3",
+     "type": "texte",
+     "box": [
+      983,
+      662,
+      450,
+      88
+     ],
+     "taille": 55,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "marge": 8,
+     "gras": 0.6
+    },
+    {
+     "id": "d3",
+     "type": "texte",
+     "box": [
+      900,
+      770,
+      520,
+      96
+     ],
+     "taille": 46,
+     "espace": 2,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "h": "HEALTHY LIPS",
+    "l1": "WATER",
+    "d1": "Prevents dry, dehydrated lips.",
+    "l2": "LIP BALM",
+    "d2": "Keeps lips soft & moisturised.",
+    "l3": "POMEGRANATE",
+    "d3": "Rich in antioxidants."
+   },
+   "sr": {
+    "h": "ZDRAVE USNE",
+    "l1": "VODA",
+    "d1": "Sprečava suve, dehidrirane usne.",
+    "l2": "BALZAM",
+    "d2": "Čuva usne mekim i hidriranim.",
+    "l3": "NAR",
+    "d3": "Bogat antioksidansima."
+   },
+   "hu": {
+    "h": "EGÉSZSÉGES AJKAK",
+    "l1": "VÍZ",
+    "d1": "Megelőzi a száraz, kiszáradt ajkakat.",
+    "l2": "AJAKBALZSAM",
+    "d2": "Puhán és hidratáltan tartja az ajkat.",
+    "l3": "GRÁNÁTALMA",
+    "d3": "Gazdag antioxidánsokban."
+   },
+   "it": {
+    "h": "LABBRA SANE",
+    "l1": "ACQUA",
+    "d1": "Previene labbra secche e disidratate.",
+    "l2": "BURROCACAO",
+    "d2": "Mantiene le labbra morbide e idratate.",
+    "l3": "MELOGRANO",
+    "d3": "Ricco di antiossidanti."
+   },
+   "ro": {
+    "h": "BUZE SĂNĂTOASE",
+    "l1": "APĂ",
+    "d1": "Previne buzele uscate și deshidratate.",
+    "l2": "BALSAM",
+    "d2": "Păstrează buzele moi și hidratate.",
+    "l3": "RODIE",
+    "d3": "Bogată în antioxidanți."
+   },
+   "de": {
+    "h": "GESUNDE LIPPEN",
+    "l1": "WASSER",
+    "d1": "Beugt trockenen, rissigen Lippen vor.",
+    "l2": "LIPPENBALSAM",
+    "d2": "Hält Lippen weich und gepflegt.",
+    "l3": "GRANATAPFEL",
+    "d3": "Reich an Antioxidantien."
+   },
+   "tr": {
+    "h": "SAĞLIKLI DUDAKLAR",
+    "l1": "SU",
+    "d1": "Kuru ve susuz dudakları önler.",
+    "l2": "DUDAK BALMI",
+    "d2": "Dudakları yumuşak ve nemli tutar.",
+    "l3": "NAR",
+    "d3": "Antioksidan açısından zengin."
+   }
+  }
+ ]
+}

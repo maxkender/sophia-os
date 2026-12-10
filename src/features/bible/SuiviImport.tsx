@@ -19,6 +19,7 @@ const RAFRAICHIR_MS = 10_000;
 const TON_PHASE: Record<Phase, string> = {
   a_recuperer: "bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300",
   recuperation: "bg-sky-50 text-sky-800 dark:bg-sky-950 dark:text-sky-300",
+  a_cocher: "bg-amber-50 text-amber-800 dark:bg-amber-950 dark:text-amber-300",
   lecture: "bg-sky-50 text-sky-800 dark:bg-sky-950 dark:text-sky-300",
   pertinence: "bg-indigo-50 text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300",
   note: "bg-violet-50 text-violet-800 dark:bg-violet-950 dark:text-violet-300",

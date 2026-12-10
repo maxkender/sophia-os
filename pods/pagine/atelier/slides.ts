@@ -62,7 +62,9 @@ export type Bloc = {
   pasTitre?: number;
   /** Espace ajouté entre deux paragraphes (px). */
   para: number;
-  ancre?: "haut" | "centre";
+  ancre?: "haut" | "centre" | "bas";
+  /** Lignes centrées sur la largeur du bloc (sa couverture centrée, 09/12) ; à gauche par défaut. */
+  align?: "gauche" | "centre";
   /** Rien ne s'écrit sous cette ligne (le logo de Sophia, le bas de la page). */
   limite?: number;
   /** Puces (« • » en début de ligne) : leur décalage et le retrait de leur texte, en multiples de la taille. */
@@ -82,6 +84,8 @@ export type Slide = {
   image: string;
   /** Les zones rendues à son papier (le cadre de son texte élargi, son icône d'appli). */
   efface: Box[];
+  /** Une autre de SES pages du même papier, où prendre le grain quand la sienne est presque toute écrite (10/12). */
+  papier?: string;
   bloc: Bloc;
   sophia?: Sophia;
   [langue: string]: unknown;
@@ -153,7 +157,7 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
   const src = await image(s.image);
   const W = src.width;
   const H = src.height;
-  const cle = `${s.image}|${JSON.stringify(s.efface)}`;
+  const cle = `${s.image}|${JSON.stringify(s.efface)}|${s.papier ?? ""}`;
   if (fonds.has(cle)) return { data: fonds.get(cle)!, l: W, h: H };
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");
@@ -266,9 +270,8 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
   };
 
   // 2. Son grain : des carreaux de P px pris sur son papier valide (le plus près possible de la zone).
-  const P = 96;
-  const O = 32;
-  const S = P - O;
+  // 96 px d'abord ; une page presque toute écrite (sa fin de 628 px de haut, 10/12) : des carreaux plus petits.
+  const TAILLES = [96, 64, 48, 32];
   // Image intégrale du papier valide, pour trouver vite un carreau tout valide.
   const integ = new Uint32Array((W + 1) * (H + 1));
   for (let y = 0; y < H; y++) {
@@ -278,21 +281,94 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
       integ[(y + 1) * (W + 1) + x + 1] = integ[y * (W + 1) + x + 1] + ligne;
     }
   }
-  const plein = (x: number, y: number) =>
+  const plein = (x: number, y: number, P: number) =>
     integ[(y + P) * (W + 1) + x + P] - integ[y * (W + 1) + x + P] - integ[(y + P) * (W + 1) + x] + integ[y * (W + 1) + x] === P * P;
   const rnd = alea(graineDe(cle));
+  // Le grain vient de sa page, ou d'une autre de ses pages du même papier (`papier`).
+  let gD: Uint8ClampedArray = d;
+  let gW = W;
+  let gH = H;
+  let gEcl = eclairage;
+  let gPlein = plein;
+  if (s.papier) {
+    const pim = await image(s.papier);
+    gW = pim.width;
+    gH = pim.height;
+    const pc = createCanvas(gW, gH).getContext("2d");
+    pc.drawImage(pim, 0, 0);
+    gD = pc.getImageData(0, 0, gW, gH).data;
+    const pv = new Uint8Array(gW * gH).fill(1);
+    for (let y = 0; y < gH; y++)
+      for (let x = 0; x < gW; x++) {
+        const i = y * gW + x;
+        if (0.299 * gD[i * 4] + 0.587 * gD[i * 4 + 1] + 0.114 * gD[i * 4 + 2] < 80)
+          for (let dy = -6; dy <= 6; dy++)
+            for (let dx = -6; dx <= 6; dx++) {
+              const X = x + dx;
+              const Y = y + dy;
+              if (X >= 0 && Y >= 0 && X < gW && Y < gH) pv[Y * gW + X] = 0;
+            }
+      }
+    const pgw = Math.ceil(gW / K);
+    const pgh = Math.ceil(gH / K);
+    const pg = [new Float32Array(pgw * pgh), new Float32Array(pgw * pgh), new Float32Array(pgw * pgh)];
+    const pn = new Float32Array(pgw * pgh);
+    for (let y = 0; y < gH; y++)
+      for (let x = 0; x < gW; x++) {
+        const i = y * gW + x;
+        if (!pv[i]) continue;
+        const kk = Math.floor(y / K) * pgw + Math.floor(x / K);
+        for (let cc = 0; cc < 3; cc++) pg[cc][kk] += gD[i * 4 + cc];
+        pn[kk]++;
+      }
+    for (let cc = 0; cc < 3; cc++) for (let kk = 0; kk < pgw * pgh; kk++) pg[cc][kk] = pn[kk] ? pg[cc][kk] / pn[kk] : 0;
+    gEcl = (canal: number, x: number, y: number) => {
+      // Moyenne locale 5 × 5 cases (le grain seul, sans l'éclairage de cette page-là).
+      const cx = Math.floor(x / K);
+      const cy = Math.floor(y / K);
+      let t = 0;
+      let q = 0;
+      for (let dy = -2; dy <= 2; dy++)
+        for (let dx = -2; dx <= 2; dx++) {
+          const X = cx + dx;
+          const Y = cy + dy;
+          if (X < 0 || Y < 0 || X >= pgw || Y >= pgh || !pn[Y * pgw + X]) continue;
+          t += pg[canal][Y * pgw + X];
+          q++;
+        }
+      return q ? t / q : 0;
+    };
+    const pinteg = new Uint32Array((gW + 1) * (gH + 1));
+    for (let y = 0; y < gH; y++) {
+      let ligne = 0;
+      for (let x = 0; x < gW; x++) {
+        ligne += pv[y * gW + x];
+        pinteg[(y + 1) * (gW + 1) + x + 1] = pinteg[y * (gW + 1) + x + 1] + ligne;
+      }
+    }
+    gPlein = (x: number, y: number, P: number) =>
+      pinteg[(y + P) * (gW + 1) + x + P] - pinteg[y * (gW + 1) + x + P] - pinteg[(y + P) * (gW + 1) + x] + pinteg[y * (gW + 1) + x] === P * P;
+  }
   const sortie = new Uint8ClampedArray(d);
-  const rampe = (u: number) => (u < O ? Math.sin((Math.PI / 2) * ((u + 0.5) / O)) : u >= P - O ? Math.cos((Math.PI / 2) * ((u - (P - O) + 0.5) / O)) : 1);
   for (const [bx, by, bl, bh] of s.efface) {
     // Les carreaux candidats : tout valides, triés par distance à la zone.
     const cx = bx + bl / 2;
     const cy = by + bh / 2;
-    const cands: [number, number, number][] = [];
-    for (let essai = 0; essai < 6000 && cands.length < 400; essai++) {
-      const x = Math.floor(rnd() * (W - P));
-      const y = Math.floor(rnd() * (H - P));
-      if (plein(x, y)) cands.push([x, y, Math.hypot(x + P / 2 - cx, y + P / 2 - cy)]);
+    let cands: [number, number, number][] = [];
+    let P = TAILLES[0];
+    for (const t of TAILLES) {
+      P = t;
+      cands = [];
+      for (let essai = 0; essai < 6000 && cands.length < 400; essai++) {
+        const x = Math.floor(rnd() * (gW - P));
+        const y = Math.floor(rnd() * (gH - P));
+        if (gPlein(x, y, P)) cands.push([x, y, s.papier ? rnd() : Math.hypot(x + P / 2 - cx, y + P / 2 - cy)]);
+      }
+      if (cands.length >= 8) break;
     }
+    const O = P / 3;
+    const S = P - O;
+    const rampe = (u: number) => (u < O ? Math.sin((Math.PI / 2) * ((u + 0.5) / O)) : u >= P - O ? Math.cos((Math.PI / 2) * ((u - (P - O) + 0.5) / O)) : 1);
     if (cands.length < 8) throw new Error(`${s.image} : trop peu de papier sans texte pour refaire la zone [${bx}, ${by}, ${bl}, ${bh}]`);
     cands.sort((a, b) => a[2] - b[2]);
     const proches = cands.slice(0, Math.max(24, Math.round(cands.length / 3)));
@@ -308,9 +384,9 @@ async function fondPropre(s: Slide): Promise<{ data: Uint8ClampedArray; l: numbe
             const x = tx + u;
             if (x < bx || x >= bx + bl) continue;
             const w = wy * rampe(u);
-            const si = (sy + v) * W + sx + u;
+            const si = (sy + v) * gW + sx + u;
             const k = (y - by) * bl + (x - bx);
-            for (let c = 0; c < 3; c++) grain[c][k] += w * (d[si * 4 + c] - eclairage(c, sx + u, sy + v));
+            for (let c = 0; c < 3; c++) grain[c][k] += w * (gD[si * 4 + c] - gEcl(c, sx + u, sy + v));
           }
         }
       }
@@ -474,6 +550,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     const hauteur = asc0 + pos[pos.length - 1] + der.taille * 0.05;
     let haut = b.y;
     if (b.ancre === "centre" && b.bas !== undefined) haut = (b.y + b.bas) / 2 - hauteur / 2;
+    // Son texte posé en bas de page (09/12) : notre dernière ligne à la place de la sienne, le bloc grandit vers le haut.
+    if (b.ancre === "bas" && b.bas !== undefined) haut = b.bas - hauteur - der.taille * 0.17;
     const basBloc = haut + hauteur + der.taille * 0.22;
     if (basBloc > limite || haut < 24) {
       if (k > 0.86) continue;
@@ -483,6 +561,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     ctx.fillStyle = couleur;
     for (const [i, li] of lignes.entries()) {
       let x = b.x + (li.retrait ?? 0);
+      if (b.align === "centre") {
+        let w = 0;
+        for (const [j, m] of li.mots.entries()) {
+          ctx.font = fonte(m.gras, li.taille);
+          if (j > 0 && !li.mots[j - 1].colle) w += ctx.measureText(" ").width;
+          w += ctx.measureText(m.mot).width;
+        }
+        x = b.x + (b.largeur - w) / 2;
+      }
       const y = haut + asc0 + pos[i];
       if (li.puce) {
         ctx.font = fonte(false, li.taille);

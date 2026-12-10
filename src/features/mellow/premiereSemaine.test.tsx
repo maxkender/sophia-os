@@ -1,5 +1,5 @@
 /** 08/12 (Max) : la première semaine d'un posteur Mellow : une étape à la fois, et sa paie en une phrase. */
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
@@ -127,8 +127,8 @@ describe("la carte « Your next step »", () => {
     expect(carte.textContent?.match(INTERDITS)?.[0]).toBeUndefined();
   });
 
-  it("étape 2 : le @ exact en grand, un seul bouton, l'étape 1 repliée en ✓", () => {
-    avec(<ProchaineEtapeMellow o={nommee} m={m} compte={compte} warmupFini={false} premiersPostsLe={null} />);
+  it("étape 2 : le @ exact en grand, un seul bouton, l'étape 1 repliée en ✓ (sans compte : « I created it »)", () => {
+    avec(<ProchaineEtapeMellow o={nommee} m={m} compte={null} warmupFini={false} premiersPostsLe={null} />);
     expect(screen.getByText("Step 2 of 5")).toBeTruthy();
     expect(screen.getByTestId("handle-exact").textContent).toBe("@alex.studio12");
     expect(screen.getByTestId("declarer-tiktok").textContent).toBe("I created it");
@@ -138,15 +138,46 @@ describe("la carte « Your next step »", () => {
     expect(faites.hasAttribute("open")).toBe(false);
   });
 
-  it("étape 3 : Start warmup avec la confirmation du @ (Mellow), puis « follow 5 accounts »", () => {
+  it("10/12 : étape 2 : la photo (téléchargeable), le nom, le @ et la bio (copiables) en haut, Start warmup juste dessous", async () => {
+    const ecrire = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, "clipboard", { value: { writeText: ecrire }, configurable: true });
+    const complet = { ...compte, persona_nom: "Sample Persona", persona_bio: "study tips & notes", avatar_url: "https://cdn.example.com/a.jpg" };
+    avec(<ProchaineEtapeMellow o={nommee} m={m} compte={complet} warmupFini={false} premiersPostsLe={null} />);
+    const carte = screen.getByTestId("prochaine-etape-mellow");
+    const bloc = within(carte).getByTestId("identite-a-copier");
+    expect(within(bloc).getByTestId("identite-photo").querySelector("img")?.getAttribute("src")).toBe("https://cdn.example.com/a.jpg");
+    expect(within(bloc).getByRole("button", { name: /Download photo/ })).toBeTruthy();
+    expect(within(bloc).getByTestId("identite-nom").textContent).toContain("Sample Persona");
+    expect(within(bloc).getByTestId("identite-pseudo").textContent).toContain("@alex.studio12");
+    expect(within(bloc).getByTestId("identite-bio").textContent).toContain("study tips & notes");
+    // « Start warmup » juste sous le bloc ; plus de « I created it ».
+    const start = within(carte).getByTestId("start-warmup-handle");
+    expect(bloc.compareDocumentPosition(start) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(within(carte).queryByTestId("declarer-tiktok")).toBeNull();
+    expect(within(carte).getByTestId("consigne-warmup").textContent).toBe(
+      "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
+    );
+    // Un clic copie, « Copied » s'affiche.
+    fireEvent.click(within(bloc).getByRole("button", { name: "Copy · Bio" }));
+    expect(ecrire).toHaveBeenCalledWith("study tips & notes");
+    expect(await within(bloc).findByText("Copied")).toBeTruthy();
+    fireEvent.click(within(bloc).getByRole("button", { name: "Copy · Username" }));
+    expect(ecrire).toHaveBeenLastCalledWith("alex.studio12");
+    expect(carte.textContent?.match(INTERDITS)?.[0]).toBeUndefined();
+  });
+
+  it("étape 3 : Start warmup avec la confirmation du @ (Mellow), la consigne unique, puis « follow 5 accounts »", () => {
     const { unmount } = avec(<ProchaineEtapeMellow o={{ ...nommee, tiktok: true }} m={m} compte={compte} warmupFini={false} premiersPostsLe={null} niche="study tips" />);
     expect(screen.getByText("Step 3 of 5")).toBeTruthy();
     expect(screen.getByTestId("start-warmup-handle")).toBeTruthy();
-    expect(screen.getByText(/follow 5 accounts about: study tips/)).toBeTruthy();
+    expect(screen.getByTestId("consigne-warmup").textContent).toContain("Follow 5 accounts once");
     unmount();
     avec(<ProchaineEtapeMellow o={{ ...nommee, tiktok: true, warmup_lance: true, abonnements: 2 }} m={m} compte={compte} warmupFini={false} premiersPostsLe={null} />);
     expect(screen.getByRole("heading", { name: "Follow 5 accounts" })).toBeTruthy();
     expect(screen.getByText("You follow 2 of 5 accounts for now.")).toBeTruthy();
+    expect(screen.getByText(/Don't post anything before Monday/)).toBeTruthy();
+    // La photo, le nom et la bio restent à portée, repliés.
+    expect(screen.getByTestId("identite-tiktok-repliee").hasAttribute("open")).toBe(false);
   });
 
   it("étape 4 : Mellow, invitation partie : Open Mellow, la ligne fiscale du pays ; en attente : rien à faire", () => {

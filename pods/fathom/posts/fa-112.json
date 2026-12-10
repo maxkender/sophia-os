@@ -1,0 +1,130 @@
+{
+ "id": "fa-112",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7715467681339657494",
+  "vues": 11100
+ },
+ "titre": {
+  "en": "5 Things To Master Before 30"
+ },
+ "legendes": {
+  "en": "5 Things To Master Before 30 #selfmastery #learnontiktok #fyp"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7579742033737239318"
+ },
+ "notes": "cta B, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Things To Master Before 30 », 11,1 k vues, 04/12 : leurs slides montrent des résultats YouTube en liste, refaits ici dans notre format d'étape ; leur 3e chose (parler avec aisance) devient la carte Sophia, 5 étapes comme chez eux ; « failure » : TED-Ed à la place de Verse Creates). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 THINGS",
+       "bronze": true
+      }
+     ],
+     "TO MASTER",
+     [
+      {
+       "t": "BEFORE 30",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "RUN A",
+     "SUB-20 5K"
+    ],
+    "video": {
+     "id": "BIs4VruXNIY",
+     "titre": "Struggling to break 20 minutes for 5K? DO THIS!",
+     "chaine": "Ben Parkes",
+     "vues": "217K views",
+     "date": "1 year ago",
+     "duree": "11:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mDy4ZoQqcj7DiO_-1z6j2Y6Nu_PvFESGAsJagEM5FdPg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO FAIL"
+    ],
+    "video": {
+     "id": "eBz7iUJu9UM",
+     "titre": "How to overcome your mistakes",
+     "chaine": "TED-Ed",
+     "vues": "2.2M views",
+     "date": "3 years ago",
+     "duree": "4:52",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "SPEAK",
+     "ARTICULATELY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "BE ALONE",
+     "WELL"
+    ],
+    "video": {
+     "id": "-tZnVvsP4_4",
+     "titre": "How To Be Alone | 4 Healthy Ways",
+     "chaine": "Einzelgänger",
+     "vues": "2.7M views",
+     "date": "7 years ago",
+     "duree": "8:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNi2q9ustWatgB7eBZAM9e5Ps_7KGy3CiGmMA4N4IkgVs=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SPEAK A NEW",
+     "LANGUAGE"
+    ],
+    "video": {
+     "id": "r3wiEHX8QdU",
+     "titre": "How I Learn Any Language in 24 Hours",
+     "chaine": "Xiaomanyc",
+     "vues": "2M views",
+     "date": "6 years ago",
+     "duree": "11:49",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nLQtYBtRKmWAZfW1-QNva1bsHsw52rPQ0P8RbTW0DDWqw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "id": "at-055",
+ "style": "objets",
+ "source": {
+  "url": "https://www.tiktok.com/@hannah.run5/photo/7716591103373249825",
+  "vues": 23200,
+  "publie_le": "2026-12-07",
+  "accroche": "mal au talon / quand tu cours ?"
+ },
+ "titre": {
+  "en": "heel pain do and don’ts",
+  "fr": "mal au talon : les do & don’ts",
+  "de": "fersenschmerz: die do & don’ts",
+  "it": "male al tallone: i do & don’ts",
+  "es-419": "dolor de talón: los do & don’ts",
+  "hu": "sarokfájás: a do & don’ts",
+  "ro": "durere de călcâi: do & don’ts",
+  "tr": "topuk ağrısı: do & don’ts",
+  "el": "πόνος στη φτέρνα: τα do & don’ts"
+ },
+ "legendes": {
+  "en": "#running #heelpain #runningtips #girlswhorun #runnergirl",
+  "fr": "#running #talon #courseapied #courir #runnergirl",
+  "de": "#laufen #running #ferse #girlswhorun #lauftipps",
+  "it": "#corsa #running #tallone #girlswhorun #consiglirunning",
+  "es-419": "#correr #running #talon #girlswhorun #tipsderunning",
+  "hu": "#futás #running #sarok #girlswhorun #futótippek",
+  "ro": "#alergare #running #calcai #girlswhorun #sfaturi",
+  "tr": "#koşu #running #topuk #girlswhorun #koşuipuçları",
+  "el": "#τρέξιμο #running #φτέρνα #girlswhorun #runningtips"
+ },
+ "musique": {
+  "titre": "Run Boy Run - Instrumental",
+  "url": "https://www.tiktok.com/music/run-boy-run-instrumental-6929219807355078657"
+ },
+ "notes": "Remake de « mal au talon quand tu cours ? » (@hannah.run5, 23,2 k, 07/12), 1er de la liste « Posts prouvés à refaire » du 10/12, slides relevées avec Apify : ses « ce qui aggrave / ce qui soulage » en do & don'ts de leur tube, sa page Pacewell retirée, aucune marque (les siennes : Ugg, Adidas, Nike, Hoka, Theragun). Son conseil prudent gardé (« si ça dure 2 semaines, va voir un kiné »), rien de médical de plus. Carte Calyra au milieu des « Do » de la slide 3 (la récupération), ni la couverture ni la dernière : une slide « tes runs » ferme le post. Pas d'angle de placement (relevé du 09/12).",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/objets/coureuse-hiver.png",
+   "en": {
+    "titre": "heel pain\ndo and don’ts"
+   },
+   "fr": {
+    "titre": "mal au talon :\nles do & don’ts"
+   },
+   "de": {
+    "titre": "fersenschmerz:\ndie do & don’ts"
+   },
+   "it": {
+    "titre": "male al tallone:\ni do & don’ts"
+   },
+   "es-419": {
+    "titre": "dolor de talón:\nlos do & don’ts"
+   },
+   "hu": {
+    "titre": "sarokfájás:\na do & don’ts"
+   },
+   "ro": {
+    "titre": "durere de călcâi:\ndo & don’ts"
+   },
+   "tr": {
+    "titre": "topuk ağrısı:\ndo & don’ts"
+   },
+   "el": {
+    "titre": "πόνος στη φτέρνα:\nτα do & don’ts"
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/chaussures.png",
+    "images/objets/chaussettes.png",
+    "images/objets/bouillotte.png"
+   ],
+   "dont": [
+    "images/objets/baskets-plates.png",
+    "images/objets/pommeau.png"
+   ],
+   "en": {
+    "titre": "your days",
+    "do": [
+     "cushioned\nshoes",
+     "thick socks",
+     "heat in the\nevening"
+    ],
+    "dont": [
+     "flat shoes\nall day",
+     "barefoot\non tiles"
+    ]
+   },
+   "fr": {
+    "titre": "tes journées",
+    "do": [
+     "des baskets\namorties",
+     "chaussettes\népaisses",
+     "du chaud\nle soir"
+    ],
+    "dont": [
+     "des chaussures\nplates",
+     "pieds nus sur\ndu carrelage"
+    ]
+   },
+   "de": {
+    "titre": "dein alltag",
+    "do": [
+     "gedämpfte\nschuhe",
+     "dicke socken",
+     "wärme am\nabend"
+    ],
+    "dont": [
+     "flache schuhe\nden ganzen tag",
+     "barfuß auf\nfliesen"
+    ]
+   },
+   "it": {
+    "titre": "le tue giornate",
+    "do": [
+     "scarpe\nammortizzate",
+     "calze spesse",
+     "caldo la\nsera"
+    ],
+    "dont": [
+     "scarpe piatte\ntutto il dì",
+     "scalza sulle\npiastrelle"
+    ]
+   },
+   "es-419": {
+    "titre": "tus días",
+    "do": [
+     "tenis con\namortiguación",
+     "calcetines\ngruesos",
+     "calor en\nla noche"
+    ],
+    "dont": [
+     "zapatos planos\ntodo el día",
+     "descalza\nen el piso"
+    ]
+   },
+   "hu": {
+    "titre": "a napjaid",
+    "do": [
+     "párnázott\ncipő",
+     "vastag\nzokni",
+     "este\nmelegítés"
+    ],
+    "dont": [
+     "lapos cipő\negész nap",
+     "mezítláb\na csempén"
+    ]
+   },
+   "ro": {
+    "titre": "zilele tale",
+    "do": [
+     "pantofi cu\namortizare",
+     "șosete\ngroase",
+     "căldură\nseara"
+    ],
+    "dont": [
+     "pantofi plați\ntoată ziua",
+     "desculță\npe gresie"
+    ]
+   },
+   "tr": {
+    "titre": "günlerin",
+    "do": [
+     "yastıklı\nayakkabı",
+     "kalın çorap",
+     "akşam\nsıcak"
+    ],
+    "dont": [
+     "bütün gün\ndüz ayakkabı",
+     "fayansta\nçıplak ayak"
+    ]
+   },
+   "el": {
+    "titre": "οι μέρες σου",
+    "do": [
+     "παπούτσια με\nαπορρόφηση",
+     "χοντρές\nκάλτσες",
+     "ζέστη\nτο βράδυ"
+    ],
+    "dont": [
+     "επίπεδα\nπαπούτσια",
+     "ξυπόλυτη\nστα πλακάκια"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/rouleau.png",
+    "calyra",
+    "images/objets/elastique.png"
+   ],
+   "dont": [
+    "images/objets/montre.png",
+    "images/objets/assiette-vide.png"
+   ],
+   "en": {
+    "titre": "your recovery",
+    "do": [
+     "roll your\nfoot arch",
+     "your macros in\nthe calyra app",
+     "stretch your\ncalves"
+    ],
+    "dont": [
+     "ignoring it\n2+ weeks",
+     "skipping the\nmeal after"
+    ]
+   },
+   "fr": {
+    "titre": "ta récup",
+    "do": [
+     "masse ta\nvoûte",
+     "tes macros via\nl’appli calyra",
+     "étire tes\nmollets"
+    ],
+    "dont": [
+     "attendre plus\nde 2 semaines",
+     "sauter le\nrepas d’après"
+    ]
+   },
+   "de": {
+    "titre": "die erholung",
+    "do": [
+     "fußgewölbe\nausrollen",
+     "makros in der\ncalyra-app",
+     "waden\ndehnen"
+    ],
+    "dont": [
+     "über 2 wochen\nignorieren",
+     "das essen\nauslassen"
+    ]
+   },
+   "it": {
+    "titre": "il recupero",
+    "do": [
+     "massaggia\nla pianta",
+     "i tuoi macro\nnell’app calyra",
+     "allunga i\npolpacci"
+    ],
+    "dont": [
+     "ignorarlo\n2 settimane",
+     "saltare il\npasto dopo"
+    ]
+   },
+   "es-419": {
+    "titre": "tu recuperación",
+    "do": [
+     "masajea\nel arco",
+     "tus macros en\nla app calyra",
+     "estira tus\npantorrillas"
+    ],
+    "dont": [
+     "ignorarlo\n2 semanas",
+     "saltarte la\ncomida"
+    ]
+   },
+   "hu": {
+    "titre": "a regeneráció",
+    "do": [
+     "görgőzd a\ntalpad",
+     "makrók a\ncalyra\nalkalmazásban",
+     "nyújtsd a\nvádlidat"
+    ],
+    "dont": [
+     "2 hétnél\ntovább várni",
+     "kihagyni\naz evést"
+    ]
+   },
+   "ro": {
+    "titre": "recuperarea",
+    "do": [
+     "masează-ți\ntalpa",
+     "macro-urile în\naplicația\ncalyra",
+     "întinde\ngambele"
+    ],
+    "dont": [
+     "să ignori\n2 săptămâni",
+     "să sari\npeste masă"
+    ]
+   },
+   "tr": {
+    "titre": "toparlanma",
+    "do": [
+     "ayak kemerine\nmasaj",
+     "makrolar\ncalyra\nuygulamasında",
+     "baldırlarını\nesnet"
+    ],
+    "dont": [
+     "2 haftadan\nfazla beklemek",
+     "sonraki öğünü\natlamak"
+    ]
+   },
+   "el": {
+    "titre": "η αποκατάσταση",
+    "do": [
+     "μασάζ\nστην καμάρα",
+     "τα macros σου\nστην εφαρμογή\ncalyra",
+     "διατάσεις\nστις γάμπες"
+    ],
+    "dont": [
+     "να το αγνοείς\n2 εβδομάδες",
+     "να μην\nτρως μετά"
+    ]
+   }
+  },
+  {
+   "type": "dodont",
+   "do": [
+    "images/objets/carnet.png",
+    "images/objets/reveil.png",
+    "images/objets/tapis-yoga.png"
+   ],
+   "dont": [
+    "images/objets/cone.png",
+    "images/objets/medaille.png"
+   ],
+   "en": {
+    "titre": "your runs",
+    "do": [
+     "+10% a week,\nat most",
+     "48 h between\nruns",
+     "2-3 days off\nif it hurts"
+    ],
+    "dont": [
+     "hills and\nintervals",
+     "running\nthrough pain"
+    ]
+   },
+   "fr": {
+    "titre": "tes runs",
+    "do": [
+     "+10 % par\nsemaine max",
+     "48 h entre\ndeux sorties",
+     "2-3 jours off\nsi ça fait mal"
+    ],
+    "dont": [
+     "côtes et\nfractionné",
+     "serrer\nles dents"
+    ]
+   },
+   "de": {
+    "titre": "deine läufe",
+    "do": [
+     "max. +10 %\npro woche",
+     "48 std\ndazwischen",
+     "2-3 tage pause\nbei schmerz"
+    ],
+    "dont": [
+     "berge und\nintervalle",
+     "durch den\nschmerz laufen"
+    ]
+   },
+   "it": {
+    "titre": "le tue corse",
+    "do": [
+     "+10% a\nsettimana max",
+     "48 h tra\nle corse",
+     "2-3 giorni\ndi riposo"
+    ],
+    "dont": [
+     "salite e\nripetute",
+     "correre col\ndolore"
+    ]
+   },
+   "es-419": {
+    "titre": "tus salidas",
+    "do": [
+     "+10% por\nsemana máx.",
+     "48 h entre\nsalidas",
+     "2-3 días de\ndescanso"
+    ],
+    "dont": [
+     "subidas\ny series",
+     "correr con\ndolor"
+    ]
+   },
+   "hu": {
+    "titre": "a futásaid",
+    "do": [
+     "heti +10%\nlegfeljebb",
+     "48 óra\nszünet",
+     "fáj? 2-3\nnap pihenő"
+    ],
+    "dont": [
+     "dombok és\nintervallok",
+     "futás\nfájdalommal"
+    ]
+   },
+   "ro": {
+    "titre": "alergările",
+    "do": [
+     "max. +10% pe\nsăptămână",
+     "48 h între\nalergări",
+     "2-3 zile\npauză"
+    ],
+    "dont": [
+     "urcări și\nintervale",
+     "să alergi\ncu durere"
+    ]
+   },
+   "tr": {
+    "titre": "koşuların",
+    "do": [
+     "haftada en\nfazla +%10",
+     "koşular arası\n48 saat",
+     "ağrırsa\n2-3 gün mola"
+    ],
+    "dont": [
+     "yokuş ve\ninterval",
+     "ağrıyla\nkoşmak"
+    ]
+   },
+   "el": {
+    "titre": "τα τρεξίματά σου",
+    "do": [
+     "+10% τη\nβδομάδα, max",
+     "48 ώρες\nανάμεσα",
+     "2-3 μέρες\nξεκούραση"
+    ],
+    "dont": [
+     "ανηφόρες και\nδιαλείμματα",
+     "τρέξιμο\nμε πόνο"
+    ]
+   }
+  }
+ ]
+}

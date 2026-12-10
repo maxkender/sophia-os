@@ -1239,8 +1239,12 @@ export const en = {
     },
     identite: {
       titre: "Your TikTok identity",
-      avatar: "Download avatar",
-      copierBio: "Copy bio",
+      avatar: "Download photo",
+      nom: "Name",
+      pseudo: "Username",
+      bio: "Bio",
+      copier: "Copy",
+      copie: "Copied",
       aide: "Create your TikTok account with this handle, bio and avatar. Everything is already generated for you.",
       titreUgc: "Your TikTok + Instagram identity",
       aideUgc:
@@ -4292,6 +4296,7 @@ export const en = {
         filtreApp: "App",
         toutes: "All",
         sansAppli: "No app",
+        enPauseFiltre: "Paused ({{n}})",
         tri: "Sort by",
         tris: { vues: "Views", mediane: "Median", forme: "Form", stock: "Low stock", aTester: "Few to test", remakes: "Few remakes", nom: "Name" },
         recoltes: "harvests left",
@@ -4385,6 +4390,8 @@ export const en = {
       aussiPodz: "+ podz",
       aussiPodzAide: "This label has sources, and its stock is also fed by a podz: {{noms}}.",
       podzEnPause: "{{nom}} (paused)",
+      enPause: "paused",
+      enPauseAide: "Paused label: its podz is stopped ({{podz}}) and no longer delivers content. What it already delivered stays in the database.",
       anglesManquants: "angles missing",
       angleABlanc: "test angle, not read",
       angleABlancAide: "Label delivered by a podz as finished slides: its angle is only in test. The podz reads only the active angle: activate it so it applies it from its next morning routine.",
@@ -4455,7 +4462,6 @@ export const en = {
       podzModele: "podz model",
       modelesTitre_one: "{{count}} podz model account",
       modelesTitre_other: "{{count}} podz model accounts",
-      modeleDetail: "Model account of the podz {{podz}}: its posts that worked are its remakes to do.",
       podzSansModele: "This podz has no model account.",
       podzAucunContenu: "This podz has no validated slideshow yet.",
       // 8/12 (1020): adding a model account from the label page fetches it right away.
@@ -4535,7 +4541,7 @@ export const en = {
       extraireDanger:
         "“Extract” re-reads the whole profile, including slideshows already in stock: their views, relevance and decks start again from zero. To add new posts, use “Update”.",
       regle:
-        "Source added to a label that already has accounts: {{essai}} trial posts, judged on a Monday once {{mesures}} are measured on our accounts. In a new label: its {{tranche}} most viewed posts. Then {{tranche}} more each Monday, as long as the source performs on our accounts.",
+        "Source added to a label that already has accounts: {{essai}} trial posts. As soon as {{mesures}} are measured on our accounts and they perform, the trial is lifted that same morning; otherwise it is judged on Monday. In a new label: its {{tranche}} most viewed posts. Then {{tranche}} more each Monday, as long as the source performs on our accounts; if its last batch kept fewer than one slideshow in ten, only its new posts.",
       onglets: { libelle: "Part of the page", sources: "Sources", file: "Queue and imports", propositions: "Suggestions" },
       etat: {
         inactive: "Inactive",
@@ -4642,7 +4648,7 @@ export const en = {
       file: {
         titre: "Sources import queue",
         description:
-          "A new source starts right away, as soon as it is added: its profile is read, then its slideshows go into the queue. Weekly updates are spread over days: every morning at 6:37, up to {{lot}} sources, one at a time. A new source first imports only its {{essai}} best posts; if it holds on our accounts, the rest comes in batches of {{tranche}}, one Monday after another.",
+          "A new source starts right away, as soon as it is added: its profile is read, then its slideshows go into the queue. Weekly updates are spread over days: every morning at 6:37, up to {{lot}} sources, one at a time. A new source first imports only its {{essai}} best posts; if it holds on our accounts (checked every morning), the rest starts that same day, then comes in batches of {{tranche}}, one Monday after another. A source whose last batch kept fewer than one slideshow in ten only takes its new posts, after the others.",
         enCours: "Running",
         enCoursSource_one: "@{{handle}}, {{count}} slideshow still in the queue.",
         enCoursSource_other: "@{{handle}}, {{count}} slideshows still in the queue.",
@@ -9104,6 +9110,8 @@ export const en = {
         implicite: "No application ticked: this label is available to nobody.",
         seuil: "{{app}} threshold",
         seuilAide: "Minimum relevance score for a content imported in this label to enter {{app}} (50 at least; a tier A content passes from 50). Applies to the next imports.",
+        finApp: "{{app}} end slide",
+        finAppAide: "Each new post of this label waits in the Bible (“To tick”) before import: replace its last slide with a {{app}} slide, add one at the end, change nothing, or do not import it. Applies to the next imports.",
         applicationInactive: "Inactive application: the label is ready, it does not publish yet.",
         derniereApplication: "A label serves at least one application: tick the other one before removing this one.",
         confirmerAucune: "Unticking the last application: “{{nom}}” will be available to nobody (no account, no content served). Continue?",
@@ -10449,6 +10457,7 @@ export const en = {
         slackLien: "Join Slack",
         copier: "Copy",
         copie: "Copied",
+        identiteRepliee: "Your TikTok photo, name and bio",
         identite: {
           court: "Your legal name",
           titre: "Write your legal name",
@@ -10462,13 +10471,14 @@ export const en = {
           texte2: "Same letters, same dots, same underscores.",
           sansHandle: "Open TikTok and create a new account. You will write its name in the next step.",
           bouton: "I created it",
+          texteIdentite: "Open TikTok and create a new account with this photo, name, username and bio.",
+          ensuite: "Done? Check your username below, then tap « Start warmup ».",
         },
         warmup: {
           court: "Your warm-up",
           titre: "Start your warm-up",
           texte1: "Write your TikTok name below, then tap « Start warmup ».",
-          suivre: "Then follow 5 accounts in your niche. Do not post anything yet.",
-          suivreNiche: "Then follow 5 accounts about: {{niche}}. Do not post anything yet.",
+          suivre: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
           titreSuivre: "Follow 5 accounts",
           compte: "You follow {{n}} of 5 accounts for now.",
           bouton: "I follow 5 accounts",
@@ -10498,6 +10508,17 @@ export const en = {
         titre: "To get paid every Monday, set up Mellow (once, about 10 minutes):",
         invitation: "Open the invitation email from Mellow (sent to {{email}}) and create your account from its link, with that same email. Don't change it, and don't sign up on my.mellow.io on your own.",
         invitationSansEmail: "Open the invitation email from Mellow and create your account from its link, with that same email. Don't change it, and don't sign up on my.mellow.io on your own.",
+        renvoi: {
+          bouton: "Resend my Mellow invitation",
+          envoi: "Sending…",
+          invite: "Done: your Mellow invitation is on its way to {{email}}. Check your spam folder too.",
+          renvoye: "Done: we've sent your Mellow invitation link again to {{email}}. Check your spam folder too.",
+          deja_inscrit: "Your Mellow account already exists: log in on my.mellow.io with {{email}}.",
+          attendre: "Already sent less than an hour ago: check your inbox and your spam folder. You can try again in an hour.",
+          equipe: "We couldn't send it right now. Click Help and we'll sort it out.",
+        },
+        fiscalNouveau: "Mellow asks for your tax number (in most countries, simply your national ID number) and a Visa or Mastercard debit card. You don't need to be self-employed or to have a company.",
+        fiscalNouveauHU: "Mellow asks for your tax ID (adóazonosító jel: the 10 digits on your tax card, « adókártya ») and a Visa or Mastercard debit card.",
         pasDEmail: "No email? Check your spam folder. Still nothing? Tell us with the link below and we'll send it again. Mellow often refuses Outlook / Hotmail addresses: if your invitation went to one, send us another address with the link below.",
         profil: "Complete your profile (« Complete Sign Up » in Tasks) and confirm the SMS code sent to your phone. In most countries, your tax number is simply your national ID number. ID check only if your country requires it (Mellow asks you).",
         fiscalPays: "Your tax number: {{ligne}}.",
@@ -10626,8 +10647,7 @@ export const en = {
         "When your TikTok account is ready, click “Start warmup”. Your warm-up then lasts until the next Monday, and your first posts arrive that Monday morning. Start today → first posts on {{lundi}}.",
       warmupEnCours: "Warm-up in progress: your first posts arrive on {{jour}}",
       warmupEnCoursUgc: "Warm-up in progress: your first video arrives on {{jour}}",
-      warmupEnCoursAide:
-        "Until then, use TikTok normally every day: scroll, like, follow. Never post. Nothing to post yet: that is normal.",
+      warmupEnCoursAide: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
       gelTitre: "Warm-up extended: no posts to publish for now",
       gelAide:
         "Your new posts are being prepared. Until then, use TikTok every day on this account: scroll, like and follow accounts in your niche ({{niche}}). Do this warm-up seriously, every day: without a good warm-up, TikTok will shadowban your account. Never post, and keep your old posts. Your pay does not change. We will tell you here as soon as your posts are ready.",
@@ -10682,7 +10702,7 @@ export const en = {
           warmupJusqua: "Until {{fin}} (Paris time)",
           lundiMinuit: "{{lundi}} at 00:00",
           warmupFini: "Finished",
-          warmupDetail: "Use TikTok normally every day: scroll, like, follow. Never post. Nothing to post yet: that is normal.",
+          warmupDetail: "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
           posts: "Your first 2 slideshows",
           postsLundi: "{{lundi}}, in the morning",
           postsEnCours: "In your dashboard every morning",
@@ -10978,7 +10998,7 @@ export const en = {
       mesVide: "No proposals yet.",
       dashTitre: "Creator referral",
       dashCorps:
-        "Recommend someone to become a creator. If they complete their first week of posting, you receive $10. 10 people = $100.",
+        "Recommend someone to become a creator. If they complete their first week of posting, you receive $5. 10 people = $50.",
       dashLien: "Open referral →",
       parrain: "Referred by",
       recuLe: "Received",

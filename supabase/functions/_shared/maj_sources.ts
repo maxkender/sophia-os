@@ -315,6 +315,7 @@ export async function tickMajSources(
         ...(await lireReglagesMaj(supabase)),
         ordre: compte.ordre,
         ...(typeof compte.max === "number" && compte.max > 0 ? { maxParMaj: compte.max, sansEssai: true } : {}),
+        ...(compte.nouveaux === true ? { nouveauxDepuisImport: true } : {}),
       });
       // 0698 : un profil que personne n'a pu lire est un échec, pas « rien à rattraper ».
       if (listed.illisible) throw new Error(listed.illisible);

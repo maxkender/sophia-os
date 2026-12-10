@@ -1,0 +1,623 @@
+{
+ "id": "cp-008",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+  "vues": 106300,
+  "publie_le": "2026-11-03",
+  "accroche": "fun ways to manifest travel"
+ },
+ "titre": {
+  "en": "fun ways to manifest travel",
+  "hu": "mókás módszerek az utazás bevonzására",
+  "sr": "zabavni načini da privučeš putovanja",
+  "it": "modi divertenti per manifestare i viaggi",
+  "pt-BR": "jeitos divertidos de manifestar viagens",
+  "ro": "moduri distractive să atragi călătoriile",
+  "tr": "seyahati çekmenin eğlenceli yolları"
+ },
+ "legendes": {
+  "en": "which one are you trying first?\n\n#travel #manifestation #manifesting #journaling #bucketlist",
+  "hu": "melyikkel kezded?\n\n#utazás #bevonzás #manifesztálás #napló #bakancslista",
+  "sr": "šta ćeš prvo probati?\n\n#putovanje #manifestacija #manifestovanje #dnevnik #listaželja",
+  "it": "quale provi per prima?\n\n#viaggi #manifestazione #manifestare #diario #bucketlist",
+  "pt-BR": "qual você vai testar primeiro?\n\n#viagem #manifestacao #manifestar #diario #bucketlist",
+  "ro": "pe care o încerci prima?\n\n#calatorie #manifestare #manifestare2026 #jurnal #listadedorinte",
+  "tr": "ilk hangisini deneyeceksin?\n\n#seyahat #çekimyasası #manifest #günlük #yapılacaklarlistesi"
+ },
+ "musique": {
+  "titre": "sonido original - cesarmontes_1",
+  "url": "https://www.tiktok.com/music/sonido-original-7305964735600855814"
+ },
+ "notes": "Preuve : « fun ways to manifest travel » (106,3 k vues, 03/11), relevé le 09/12 (npm run veille -- --urls). Remake SANS IA : 4 de ses 10 slides (1, 4, 5, 6), ses textes effacés et réécrits à ses tailles (superposées) ; son filigrane n’y est pas. Slides sautées : 2 « fake it till you make it » (ses puces posées sur ses images), 3 « plan your outfits » (tenues, « pinterest board »), 7 « travel energetically » (image de film sous-titrée), 8 « watch travel vlogs » (capture YouTube avec nom de chaîne), 9 « plan everything » (texte posé sur une capture d’applis), 10 « learn the language » (titres de livres lisibles partout). Couverture : sa photo « i will see the world » porte son texte anglais (impossible à effacer sans IA) : remplacée par SA photo de carte de sa slide 9 (colle, même post). Retouches : slide 2, « London Underground », le ticket « Dalmacija bus », le ticket LIBURNIJA et le tampon « Splitske katedrale », le site en bas du carnet, la signature et le site du croquis du bas floutés ; gribouillis de cette slide non recollé (il mordait les sous-titres traduits) ; slide 3, « hi kate » et « Jackie’s » floutés. Slide d’appli en 4 : Sophia sur SON carnet ouvert (7705949091473214742, slide 1), « learn something new before you go » ; Artura sur « Campo Sant’Angelo, Venice » de Canaletto (1730s, The Met 438103), « fall for the art of the places you dream of ». Traduit à la main.",
+ "images": {
+  "images/source/7703909900367252758/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+   "slide": 1
+  },
+  "images/source/7703909900367252758/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+   "slide": 4
+  },
+  "images/source/7703909900367252758/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+   "slide": 5
+  },
+  "images/source/7703909900367252758/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+   "slide": 6
+  },
+  "images/source/7703909900367252758/9.jpg": {
+   "source": "sa slide (collée sur la couverture)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703909900367252758",
+   "slide": 9
+  },
+  "images/source/7705949091473214742/1.jpg": {
+   "source": "sa slide (collée sur la slide d'appli)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7705949091473214742",
+   "slide": 1
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/canaletto-campo-sant-angelo.jpg": {
+   "musee": "The Met",
+   "id": "438103",
+   "titre": "Campo Sant'Angelo, Venice",
+   "artiste": "Canaletto (Giovanni Antonio Canal)",
+   "date": "1730s",
+   "url": "https://www.metmuseum.org/art/collection/search/438103"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7703909900367252758/1.jpg",
+   "retouches": [
+    {
+     "type": "efface",
+     "box": [
+      170,
+      46,
+      740,
+      500
+     ],
+     "couleur": "fond"
+    }
+   ],
+   "colle": [
+    {
+     "de": "images/source/7703909900367252758/9.jpg",
+     "box": [
+      584,
+      66,
+      440,
+      432
+     ],
+     "a": [
+      298,
+      60
+     ],
+     "echelle": 1.097
+    }
+   ],
+   "efface": [
+    [
+     20,
+     560,
+     840,
+     225
+    ]
+   ],
+   "obstacles": [
+    [
+     290,
+     55,
+     500,
+     485
+    ],
+    [
+     258,
+     840,
+     768,
+     474
+    ]
+   ],
+   "bloc": {
+    "x": 40,
+    "base": 656,
+    "titre": 111.8,
+    "pas": 111,
+    "sous": 111.8,
+    "pasSous": 111,
+    "xSous": 40,
+    "ecart": 111,
+    "bas": 830,
+    "min": 0.6
+   },
+   "decor": {
+    "de": [
+     614,
+     602,
+     220,
+     68
+    ],
+    "ecart": 28,
+    "dy": -54
+   },
+   "en": {
+    "titre": "fun ways to",
+    "sous": "manifest travel"
+   },
+   "hu": {
+    "titre": "mókás módszerek",
+    "sous": "az utazás bevonzására"
+   },
+   "sr": {
+    "titre": "zabavni načini",
+    "sous": "da privučeš putovanja"
+   },
+   "it": {
+    "titre": "modi divertenti per",
+    "sous": "manifestare i viaggi"
+   },
+   "pt-BR": {
+    "titre": "jeitos divertidos",
+    "sous": "de manifestar viagens"
+   },
+   "ro": {
+    "titre": "moduri distractive",
+    "sous": "să atragi călătoriile"
+   },
+   "tr": {
+    "titre": "seyahati çekmenin",
+    "sous": "eğlenceli yolları"
+   }
+  },
+  {
+   "image": "images/source/7703909900367252758/4.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      360,
+      80,
+      208,
+      24
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      474,
+      128,
+      102,
+      76
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      204,
+      222,
+      92,
+      252
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      284,
+      322,
+      48,
+      92
+     ],
+     "rayon": 6
+    },
+    {
+     "type": "flou",
+     "box": [
+      96,
+      466,
+      200,
+      24
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      553,
+      1115,
+      28,
+      170
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      885,
+      926,
+      118,
+      14
+     ],
+     "rayon": 4
+    }
+   ],
+   "efface": [
+    [
+     40,
+     538,
+     1010,
+     372
+    ],
+    [
+     40,
+     910,
+     500,
+     32
+    ]
+   ],
+   "obstacles": [
+    [
+     78,
+     80,
+     504,
+     448
+    ],
+    [
+     546,
+     912,
+     498,
+     366
+    ]
+   ],
+   "bloc": {
+    "x": 48,
+    "base": 632,
+    "titre": 127,
+    "pas": 127,
+    "sous": 58.8,
+    "pasSous": 58.7,
+    "xSous": 58,
+    "ecart": 65,
+    "bas": 946,
+    "min": 0.6,
+    "sousMin": 46
+   },
+   "en": {
+    "titre": "travel diary",
+    "sous": "write entries as if you were already\non that trip. make it really poetic and\ndetailed. draw doodles, print pictures,\netc. eventually you can use it to write\nactual entries"
+   },
+   "hu": {
+    "titre": "utazási napló",
+    "sous": "írj bejegyzéseket úgy, mintha már azon az úton lennél. legyen igazán költői és részletes. rajzolj firkákat, nyomtass ki képeket, stb. később ebbe írhatod majd az igazi bejegyzéseket"
+   },
+   "sr": {
+    "titre": "putni dnevnik",
+    "sous": "piši zapise kao da si već na tom putovanju. neka budu baš poetični i detaljni. crtaj škrabotine, odštampaj slike itd. kasnije u njega možeš da pišeš prave zapise"
+   },
+   "it": {
+    "titre": "diario di viaggio",
+    "sous": "scrivi pagine come se fossi già in quel viaggio. rendile davvero poetiche e dettagliate. disegna scarabocchi, stampa foto, ecc. più avanti potrai usarlo per le pagine vere"
+   },
+   "pt-BR": {
+    "titre": "diário de viagem",
+    "sous": "escreva como se você já estivesse nessa viagem. deixe tudo bem poético e detalhado. faça rabiscos, imprima fotos etc. depois você pode usar ele pra escrever os relatos de verdade"
+   },
+   "ro": {
+    "titre": "jurnal de călătorie",
+    "sous": "scrie pagini ca și cum ai fi deja în acea călătorie. fă-le cu adevărat poetice și detaliate. desenează mâzgălituri, printează poze etc. mai târziu îl poți folosi ca să scrii paginile adevărate"
+   },
+   "tr": {
+    "titre": "seyahat günlüğü",
+    "sous": "o yolculuktaymışsın gibi yaz. gerçekten şiirsel ve ayrıntılı olsun. karalamalar çiz, fotoğraflar bastır vs. sonra onu gerçek yazıların için kullanabilirsin"
+   }
+  },
+  {
+   "image": "images/source/7703909900367252758/5.jpg",
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      768,
+      1258,
+      90,
+      32
+     ],
+     "rayon": 5
+    },
+    {
+     "type": "flou",
+     "box": [
+      915,
+      941,
+      70,
+      19
+     ],
+     "rayon": 4
+    }
+   ],
+   "efface": [
+    [
+     40,
+     515,
+     1010,
+     340
+    ]
+   ],
+   "obstacles": [
+    [
+     120,
+     30,
+     270,
+     470
+    ],
+    [
+     660,
+     858,
+     354,
+     456
+    ]
+   ],
+   "bloc": {
+    "x": 52,
+    "base": 600,
+    "titre": 105.6,
+    "pas": 106,
+    "sous": 59.5,
+    "pasSous": 59.5,
+    "xSous": 57,
+    "ecart": 69,
+    "bas": 1300,
+    "min": 0.6,
+    "sousMin": 56
+   },
+   "decor": {
+    "de": [
+     490,
+     636,
+     275,
+     64
+    ],
+    "ecart": 12,
+    "dy": -70
+   },
+   "en": {
+    "titre": "make a (physical)\nbucketlist",
+    "sous": "take it with you on your trip and cross off everything you dreamed about"
+   },
+   "hu": {
+    "titre": "készíts egy (papír)\nbakancslistát",
+    "sous": "vidd magaddal az útra, és húzz ki mindent, amiről álmodtál"
+   },
+   "sr": {
+    "titre": "napravi (papirnu)\nlistu želja",
+    "sous": "ponesi je na putovanje i precrtaj sve o čemu si sanjala"
+   },
+   "it": {
+    "titre": "fai una bucket list\n(su carta)",
+    "sous": "portala con te in viaggio e spunta tutto quello che hai sognato"
+   },
+   "pt-BR": {
+    "titre": "faça uma bucket list\n(no papel)",
+    "sous": "leve ela na viagem e risque tudo o que você sonhou"
+   },
+   "ro": {
+    "titre": "fă-ți o listă de dorințe\n(pe hârtie)",
+    "sous": "ia-o cu tine în călătorie și bifează tot ce ți-ai dorit"
+   },
+   "tr": {
+    "titre": "bir (kâğıt)\nhayal listesi yap",
+    "sous": "yolculuğunda yanında taşı ve hayal ettiğin her şeyin üstünü çiz"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7705949091473214742/1.jpg",
+     "box": [
+      96,
+      882,
+      516,
+      384
+     ],
+     "a": [
+      520,
+      70
+     ]
+    }
+   ],
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     460,
+     50,
+     600,
+     440
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 55,
+    "base": 640,
+    "titre": 89.4,
+    "pas": 88,
+    "sous": 58,
+    "pasSous": 58,
+    "xSous": 58,
+    "ecart": 76,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn something new\nbefore you go",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "fall for the art of\nthe places you dream of",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj valami újat,\nmielőtt elutazol",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "szeress bele álmaid\nhelyeinek művészetébe",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči nešto novo\npre nego što kreneš",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "zaljubi se u umetnost\nmesta o kojima sanjaš",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara qualcosa di\nnuovo prima di partire",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "innamorati dell'arte\ndei posti che sogni",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda algo novo\nantes de ir",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "ame a arte dos lugares\ncom que você sonha",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață ceva nou\nînainte să pleci",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "îndrăgostește-te de arta\nlocurilor la care visezi",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "gitmeden önce\nyeni bir şey öğren",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "hayalindeki yerlerin\nsanatına âşık ol",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   },
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/canaletto-campo-sant-angelo.jpg",
+     "a": [
+      470,
+      60,
+      580,
+      409
+     ],
+     "angle": 2
+    }
+   }
+  },
+  {
+   "image": "images/source/7703909900367252758/6.jpg",
+   "efface": [
+    [
+     40,
+     455,
+     1000,
+     508
+    ]
+   ],
+   "obstacles": [
+    [
+     636,
+     36,
+     396,
+     396
+    ],
+    [
+     0,
+     966,
+     318,
+     384
+    ]
+   ],
+   "bloc": {
+    "x": 48,
+    "base": 554,
+    "titre": 135,
+    "pas": 135,
+    "sous": 61.5,
+    "pasSous": 60.6,
+    "xSous": 54,
+    "ecart": 80,
+    "bas": 955,
+    "min": 0.6,
+    "sousMin": 56
+   },
+   "en": {
+    "titre": "travel playlist",
+    "sous": "imagine scenarios from your\ntravels and choose a few songs\nthat fit each one (ex: walking\naround the streets of paris,\nriding a train in the south of france,\neating breakfast in a fancy cafe)"
+   },
+   "hu": {
+    "titre": "utazós playlist",
+    "sous": "képzelj el jeleneteket az utazásaidból, és válassz pár dalt, ami illik hozzájuk (pl. sétálgatás párizs utcáin, vonatozás dél-franciaországban, reggeli egy elegáns kávézóban)"
+   },
+   "sr": {
+    "titre": "plejlista za put",
+    "sous": "zamisli scene sa svojih putovanja i izaberi nekoliko pesama za svaku (npr. šetnja ulicama pariza, vožnja vozom po jugu francuske, doručak u otmenom kafeu)"
+   },
+   "it": {
+    "titre": "playlist di viaggio",
+    "sous": "immagina scene dei tuoi viaggi e scegli qualche canzone per ognuna (es: passeggiare per le strade di parigi, viaggiare in treno nel sud della francia, fare colazione in un caffè elegante)"
+   },
+   "pt-BR": {
+    "titre": "playlist de viagem",
+    "sous": "imagine cenas das suas viagens e escolha algumas músicas pra cada uma (ex: andar pelas ruas de paris, pegar um trem no sul da frança, tomar café da manhã num café chique)"
+   },
+   "ro": {
+    "titre": "playlist de călătorie",
+    "sous": "imaginează-ți scene din călătoriile tale și alege câteva melodii pentru fiecare (ex: plimbare pe străzile parisului, drum cu trenul prin sudul franței, micul dejun într-o cafenea elegantă)"
+   },
+   "tr": {
+    "titre": "seyahat çalma listesi",
+    "sous": "yolculuklarından sahneler hayal et ve her birine uyan birkaç şarkı seç (örn: paris sokaklarında yürümek, fransa'nın güneyinde trenle gezmek, şık bir kafede kahvaltı yapmak)"
+   }
+  }
+ ]
+}

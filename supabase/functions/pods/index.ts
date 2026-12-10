@@ -179,6 +179,7 @@ import { assertRole, aujourdhuiParis, chargerPrompt, corsHeaders, json, messageE
 import { effetDeclaration } from "../_shared/podz_langues.ts";
 import { passagesPourTier, tierImport } from "../_shared/tierlist.ts";
 import { relevesModeles } from "./releves_modeles.ts";
+import { deposerImageFinApp, etatFinApp } from "./fin_app.ts";
 
 const BUCKET = "medias";
 
@@ -223,6 +224,12 @@ Deno.serve(async (request) => {
     if (body?.action === "label") return await contenusDuLabel(request, supabase, body);
     if (body?.action === "images") return await imagesDuLabel(request, supabase, String(body.pod ?? ""));
     if (body?.action === "ajouter_image") return await ajouterImageBanque(request, supabase, body);
+    if (body?.action === "fin_app_image" || body?.action === "fin_app_etat") {
+      // 1078 : la banque de la slide de fin de l'application du podz (atelier pods/fins-calyra).
+      const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
+      if (!pod) return json({ ok: false, error: "unauthorized" }, 401);
+      return body.action === "fin_app_etat" ? await etatFinApp(supabase, pod) : await deposerImageFinApp(supabase, pod, body);
+    }
     if (body?.action === "photos") return await photosDeLaBanque(request, supabase, body);
     if (body?.action === "top_posts") return await topPosts(request, supabase, body);
     if (body?.action === "auto_valider" || body?.action === "ouvrir_applications_originaux") {

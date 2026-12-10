@@ -1083,11 +1083,15 @@ export async function rattrapageElo(
 }
 
 /**
- * Comptes / lot Edge.
- * 1 seul : scrape Apify + éventuels scrapePost doivent tenir sous idle 150s.
- * Le cron `rattrapage-elo-drain` (* * * * *) reprend si la chaîne meurt.
+ * Comptes / lot Edge, relevés EN PARALLÈLE. 9/12 : un compte à la fois, la
+ * file de nuit prenait ~7 h (130 à 150 comptes / h) ; un relevé n'écrit que les
+ * données de son compte (l'ELO langue est éteint), donc 4 à la fois sans
+ * conflit. Chaque compte est borné à COMPTE_MAX_MS pour que le lot réponde
+ * sous l'idle Edge de 150 s. Le cron `rattrapage-elo-drain` (* * * * *)
+ * reprend si la chaîne meurt.
  */
-const DRAIN_BATCH_ELO = 1;
+const DRAIN_BATCH_ELO = 4;
+const COMPTE_MAX_MS = 115_000;
 /** Auto-kick waitUntil (filet = cron minute, pas cette limite). */
 const DRAIN_MAX_CHAIN_ELO = 200;
 /** Si busy=true et heartbeat plus vieux → considérer le worker mort, reprendre. */
@@ -1233,7 +1237,11 @@ export async function listerComptesRattrapageElo(
 }
 
 /**
- * Un lot de comptes (stats + ELO langue/compte). En fin de file → snapshot vues.
+ * Un lot de comptes (stats + ELO langue/compte), en parallèle. Le lot vide qui
+ * suit le dernier compte (offset ≥ total) fait la fin de file : snapshot vues
+ * et requalification du classement, seuls dans leur invocation (le snapshot
+ * lit compte_metrics compte par compte, ~1 000 requêtes : 9/12, c'est lui qui
+ * allongeait les lots et a coupé un worker pour « CPU Time exceeded »).
  * Auto-chaîné via `kickRattrapageElo` + cron minute `rattrapage-elo-drain`.
  */
 export async function rattrapageEloDrainLot(
@@ -1260,29 +1268,35 @@ export async function rattrapageEloDrainLot(
   const lot = tous.slice(offset, offset + DRAIN_BATCH_ELO);
   const erreurs: Array<{ compteId: string; handle: string; erreur: string }> = [];
 
-  for (const c of lot) {
-    try {
-      await rattrapageElo(supabase, {
-        compteId: c.id,
-        jours: opts.jours,
-        forcer: opts.forcer,
-        dryRun: opts.dryRun,
-      });
-    } catch (e) {
-      erreurs.push({
-        compteId: c.id,
-        handle: c.handle_tiktok,
-        erreur: e instanceof Error ? e.message : String(e),
-      });
-    }
-  }
+  await Promise.all(
+    lot.map(async (c) => {
+      try {
+        await avantDelai(
+          rattrapageElo(supabase, {
+            compteId: c.id,
+            jours: opts.jours,
+            forcer: opts.forcer,
+            dryRun: opts.dryRun,
+          }),
+          COMPTE_MAX_MS,
+          `relevé @${c.handle_tiktok}`,
+        );
+      } catch (e) {
+        erreurs.push({
+          compteId: c.id,
+          handle: c.handle_tiktok,
+          erreur: e instanceof Error ? e.message : String(e),
+        });
+      }
+    }),
+  );
 
   const nextOffset = offset + lot.length;
   const restants = Math.max(0, tous.length - nextOffset);
+  const finDeFile = lot.length === 0;
   let snapshot: Awaited<ReturnType<typeof snapshotVuesGlobales>> | undefined;
-  // Snapshot Pilotage : fin de file, ou tous les 10 comptes (pas attendre la fin).
-  const doitSnapshot =
-    !opts.dryRun && (restants === 0 || (nextOffset > 0 && nextOffset % 10 === 0));
+  // Snapshot Pilotage : en fin de file seulement (le drain tient en ~2 h).
+  const doitSnapshot = !opts.dryRun && finDeFile;
   if (doitSnapshot) {
     try {
       snapshot = await snapshotVuesGlobales(supabase);
@@ -1295,7 +1309,7 @@ export async function rattrapageEloDrainLot(
   // comptes (INACTIF → STAR) sur ces vues-là. Une erreur ici ne doit pas faire
   // échouer le drain : le cron minute repassera.
   let classement: Awaited<ReturnType<typeof requalifierClassementComptes>> | undefined;
-  if (restants === 0) {
+  if (finDeFile) {
     try {
       classement = await requalifierClassementComptes(supabase, { dryRun: opts.dryRun });
       console.log(

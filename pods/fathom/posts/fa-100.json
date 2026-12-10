@@ -1,0 +1,115 @@
+{
+ "id": "fa-100",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/video/7680553907944230166",
+  "vues": 10900,
+  "accroche": "10/10 Skills You Can Learn In 3 Months"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "9ef7e5bd-918e-4b32-98bb-b4b398890e5c",
+ "titre": {
+  "en": "10/10 Skills You Can Learn In 3 Months"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In 3 Months #learnontiktok #selfmastery #curiosity"
+ },
+ "musique": {
+  "titre": "sonido original",
+  "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
+ },
+ "notes": "cta A, Sophia en 3e étape. Déclinaison G1 de fa-046, titre mot pour mot. Étapes neuves (piano, boxe, dessin de visage), aucune commune avec fa-046. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN LEARN",
+     [
+      {
+       "t": "IN 3 MONTHS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PLAY THE",
+     "PIANO"
+    ],
+    "video": {
+     "id": "4SXQ_wlbWog",
+     "titre": "How to Play Piano: Day 1 - EASY First Lesson for Beginners",
+     "chaine": "Become a Piano Superhuman",
+     "vues": "12M views",
+     "date": "4 years ago",
+     "duree": "12:52",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kZUktXAUlNr6ahTgVwEFUlrc8lA-l5oxOFWhmgDc1Pkg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN",
+     "TO BOX"
+    ],
+    "video": {
+     "id": "kKDHdsVN0b8",
+     "titre": "Basics of Boxing - Training for Beginners at Home",
+     "chaine": "Tony Jeffries",
+     "vues": "7.6M views",
+     "date": "6 years ago",
+     "duree": "6:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nWjGS4Ozpz17yCf1uEZfb5C2lbtgkYe3UvFn7mQDusZg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN A NEW",
+     "TOPIC DAILY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DRAW A",
+     "REALISTIC FACE"
+    ],
+    "video": {
+     "id": "gT5zBXuKO3I",
+     "titre": "How To: Draw Face | Easy Beginner Proportion Tutorial",
+     "chaine": "Lazy Arts",
+     "vues": "7.2M views",
+     "date": "5 years ago",
+     "duree": "16:04",
+     "avatar": "https://yt3.ggpht.com/e7M4UXvM1Rr3vLzhd4Y2vIOkOSK7LfRW738RgL82pu4itJMVv93Ji14uILvblQVzKyPEO6Zm=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

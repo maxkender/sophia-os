@@ -29,7 +29,17 @@
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
  "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de la 2e version de son « Job Tierlist For Optimal Health (Science based) » (316,1 k vues, 10/10, 10 slides). Pas de type_bleo : le lien du post en source. 10 slides comme lui ; métiers, textes et photos à nous, tous différents de bm-021 et bmc-004. Couverture de bm-021 (« Job » en rouge comme lui, croquis metiers, jauge CORTISOL). Élément Calyra (slide 9, A tier) « Any Job, Protein At Lunch » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : tension au travail (fortes exigences, peu de contrôle) et maladie coronarienne, HR 1,23 (Kivimäki et al., Lancet 2012, méta-analyse de 197 473 personnes) ; interrompre la position assise toutes les 30 min réduit la glycémie après repas (Dunstan et al., Diabetes Care 2012) ; chauffeurs et receveurs des bus de Londres, postiers et employés de bureau (Morris et al., Lancet 1953) ; paradoxe de l’activité physique au travail (Holtermann et al., BJSM 2018) ; infirmières, 4 à 5 miles par poste de 10 h dans 36 hôpitaux (Hendrich et al. 2008). Rien de médical, aucun chiffre promis.",
- "banque": {},
+ "banque": {
+  "images/banque/jb2-appels.jpg": "19169225-f1d8-4e4b-8937-2c046d883584",
+  "images/banque/jb2-gamer.jpg": "7ac4176a-95ac-4d8a-a0c0-1d8c35c77b3a",
+  "images/banque/jb2-bus.jpg": "0cdc6b66-6816-48bf-971e-a646612e042d",
+  "images/banque/jb2-barista.jpg": "fd3d0bcd-7717-42c8-8798-7caf7fc43735",
+  "images/banque/jb2-chantier.jpg": "9ea10bbd-aa56-4317-bd7f-102465b51e01",
+  "images/banque/jb2-infirmiere.jpg": "4b04f154-1e6b-4cfb-b5cf-027af4a356d4",
+  "images/banque/jb2-coursier.jpg": "1816d097-2f0a-46a8-bf1d-14327ba81e25",
+  "images/banque/jb2-repas.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9",
+  "images/banque/jb2-facteur.jpg": "b29f4af3-8875-491e-8b4b-d33d29c28f0f"
+ },
  "slides": [
   {
    "type": "couverture",
@@ -219,7 +229,7 @@
    },
    "en": {
     "tier": "D",
-    "nom": "Bus Driver",
+    "nom": "Driving For A Living",
     "paragraphes": [
      "In a famous 1950s London study, bus drivers had more heart disease than the conductors climbing the stairs all day.",
      "That study started exercise science. If you drive for work, walk on your breaks."
@@ -227,7 +237,7 @@
    },
    "it": {
     "tier": "D",
-    "nom": "Autista di Autobus",
+    "nom": "Guidare per Lavoro",
     "paragraphes": [
      "In un famoso studio londinese degli anni '50, gli autisti di autobus avevano più malattie cardiache dei bigliettai che salivano le scale tutto il giorno.",
      "Quello studio ha fatto nascere la scienza dell'esercizio. Se guidi per lavoro, cammina nelle pause."
@@ -235,7 +245,7 @@
    },
    "hu": {
     "tier": "D",
-    "nom": "Buszsofőr",
+    "nom": "Sofőrként Dolgozni",
     "paragraphes": [
      "Egy híres 1950-es évekbeli londoni kutatásban a buszsofőröknél több szívbetegség volt, mint az egész nap lépcsőző kalauzoknál.",
      "Ez a kutatás indította el a mozgástudományt. Ha vezetsz munka közben, sétálj a szünetekben."
@@ -243,7 +253,7 @@
    },
    "sr": {
     "tier": "D",
-    "nom": "Vozač Autobusa",
+    "nom": "Vožnja Kao Posao",
     "paragraphes": [
      "U čuvenoj londonskoj studiji iz 1950-ih, vozači autobusa imali su više srčanih bolesti od kondukterа koji su ceo dan išli uz stepenice.",
      "Ta studija je pokrenula nauku o vežbanju. Ako voziš na poslu, šetaj u pauzama."
@@ -251,7 +261,7 @@
    },
    "ro": {
     "tier": "D",
-    "nom": "Șofer de Autobuz",
+    "nom": "Șofer de Meserie",
     "paragraphes": [
      "Într-un celebru studiu londonez din anii '50, șoferii de autobuz aveau mai multe boli de inimă decât taxatorii care urcau scările toată ziua.",
      "Acel studiu a pornit știința exercițiului. Dacă conduci la muncă, mergi pe jos în pauze."
@@ -259,7 +269,7 @@
    },
    "de": {
     "tier": "D",
-    "nom": "Busfahrer",
+    "nom": "Fahren als Beruf",
     "paragraphes": [
      "In einer berühmten Londoner Studie aus den 1950ern hatten Busfahrer mehr Herzkrankheiten als die Schaffner, die den ganzen Tag Treppen stiegen.",
      "Diese Studie begründete die Sportwissenschaft. Wenn du beruflich fährst, geh in den Pausen zu Fuß."
@@ -267,7 +277,7 @@
    },
    "tr": {
     "tier": "D",
-    "nom": "Otobüs Şoförü",
+    "nom": "Şoförlük Yapmak",
     "paragraphes": [
      "1950'lerde Londra'da yapılan ünlü bir araştırmada otobüs şoförlerinde, bütün gün merdiven çıkan biletçilerden daha fazla kalp hastalığı vardı.",
      "Egzersiz bilimini başlatan araştırma buydu. İşin araba kullanmaksa molalarda yürü."

@@ -18,8 +18,9 @@ Deno.test("utility : la consigne du warm-up est mot pour mot celle de Max", () =
     "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
   );
   for (const l of LANGUES_UTILITY) {
-    assert(modeleUtility("warmup_start_u", l).corps.endsWith(CONSIGNE_WARMUP[l]), l);
-    assert(modeleUtility("warmup_reminder_u", l).corps.endsWith(CONSIGNE_WARMUP[l]), l);
+    for (const nom of ["warmup_start_u", "warmup_reminder_u", "warmup_start_u2", "warmup_reminder_u2"] as const) {
+      assert(modeleUtility(nom, l).corps.endsWith(CONSIGNE_WARMUP[l]), `${nom} ${l}`);
+    }
   }
 });
 
@@ -43,15 +44,24 @@ Deno.test("utility : les règles de Meta et les nôtres, dans chaque langue", ()
 
 Deno.test("utility : les variables tirées de celles de l'ancien modèle", () => {
   assertEquals(versionsUtility("warmup_start", ["Ana", "Monday 14 December", "fitness", "Sunday 13 December at midnight (Paris time)"]), [
+    { nom: "warmup_start_u2", variables: ["Ana", "Monday 14 December"] },
     { nom: "warmup_start_u", variables: ["Ana", "Monday 14 December"] },
+    { nom: "warmup_reminder_u2", variables: ["Ana"] },
     { nom: "warmup_reminder_u", variables: ["Ana"] },
   ]);
-  assertEquals(versionsUtility("warmup_reminder", ["Ana", DASHBOARD_V2]), [{ nom: "warmup_reminder_u", variables: ["Ana"] }]);
+  assertEquals(versionsUtility("warmup_reminder", ["Ana", DASHBOARD_V2]), [
+    { nom: "warmup_reminder_u2", variables: ["Ana"] },
+    { nom: "warmup_reminder_u", variables: ["Ana"] },
+  ]);
   assertEquals(versionsUtility("start_posting_today", ["Ana", "https://drive.google.com/x"]), [
+    { nom: "start_posting_today_u2", variables: ["Ana", VIDEO_GUIDE_COURT] },
     { nom: "start_posting_today_u", variables: ["Ana", VIDEO_GUIDE_COURT] },
   ]);
   assertEquals(versionsUtility("account_ready", ["Ana", DASHBOARD_V2]), []);
-  assertEquals(versionsUtility("warmup_start", ["Ana", ""]), [{ nom: "warmup_reminder_u", variables: ["Ana"] }]);
+  assertEquals(versionsUtility("warmup_start", ["Ana", ""]), [
+    { nom: "warmup_reminder_u2", variables: ["Ana"] },
+    { nom: "warmup_reminder_u", variables: ["Ana"] },
+  ]);
   assertEquals(versionsUtility("warmup_start", ["", "x"]), []);
   for (const nom of NOMS_UTILITY) assert(ANCIEN_DE[nom] && nom.startsWith(ANCIEN_DE[nom]));
 });
@@ -74,4 +84,26 @@ Deno.test("utility : _u dans la langue du posteur, sinon l'ancien dans sa langue
   assertEquals(choisirVersionEnvoi(m, "de", app(["warmup_start_u", "en"]))?.langue, "en");
   assertEquals(choisirVersionEnvoi(m, "en", app(["warmup_start", "en"])), { nom: "warmup_start", langue: "en", variables: m.variables });
   assertEquals(choisirVersionEnvoi({ nom: "account_ready", variables: ["Ana", "x"] }, "de", app()), null);
+});
+
+Deno.test("utility : la _u2 avant la _u, la _u tant que la _u2 n'est pas approuvée, sinon l'ancien", () => {
+  const m = { nom: "warmup_start", variables: ["Ana", "Monday 14 December", "fitness", "Sunday"] };
+  const app = (...cles: [string, string][]) => new Set(cles.map(([n, l]) => cleModeleLangue(n, l)));
+  assertEquals(choisirVersionEnvoi(m, "fr", app(["warmup_start_u2", "fr"], ["warmup_start_u", "fr"]))?.nom, "warmup_start_u2");
+  assertEquals(choisirVersionEnvoi(m, "fr", app(["warmup_reminder_u2", "fr"], ["warmup_start", "fr"])), {
+    nom: "warmup_reminder_u2", langue: "fr", variables: ["Ana"],
+  });
+  assertEquals(choisirVersionEnvoi(m, "es", app(["warmup_start_u", "es"]))?.nom, "warmup_start_u");
+  assertEquals(choisirVersionEnvoi(m, "fr", app(["warmup_start", "fr"])), { nom: "warmup_start", langue: "fr", variables: m.variables });
+  const s = { nom: "start_posting_today", variables: ["Ana", "https://drive.google.com/x"] };
+  assertEquals(choisirVersionEnvoi(s, "it", app(["start_posting_today_u2", "it"], ["start_posting_today_u", "it"]))?.nom, "start_posting_today_u2");
+  assertEquals(choisirVersionEnvoi(s, "it", app(["start_posting_today_u", "en"]))?.nom, "start_posting_today_u");
+});
+
+Deno.test("utility : les _u2 n'emploient pas les mots des _u classées MARKETING (update, reminder, posting)", () => {
+  for (const nom of ["warmup_start_u2", "warmup_reminder_u2", "start_posting_today_u2"] as const) {
+    const corps = modeleUtility(nom, "en").corps;
+    assert(!/update|reminder|start posting|posts of the day/i.test(corps), nom);
+    assert(/account/i.test(corps), nom);
+  }
 });

@@ -5,6 +5,7 @@
  * Les règles d'acceptation sont celles de l'OS : `manquesCandidature` et `lundiSuivant` de ruul.ts (importées,
  * jamais copiées).
  */
+import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { type CandidatureRuul, lundiSuivant, manquesCandidature } from "./ruul.ts";
 import { guideRuul, LIEN_RUUL, PHRASE_QUESTION_OS } from "./parcours_ruul.ts";
 import { DASHBOARD_V2, SLACK_STABLE } from "./whatsapp_modeles_v2.ts";
@@ -907,7 +908,7 @@ export function texteRappel(
         `- Then tap « I created it » on your checklist, and click « Start warmup » on your dashboard (${LIEN_DASHBOARD_OS})`,
       ].join("\n")
       : `Create your new TikTok account: your TikTok details (username, name, photo and bio) are on your dashboard (${LIEN_DASHBOARD_OS}).`,
-    warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}), click « Start warmup », follow at least 5 accounts and use TikTok normally a few minutes a day.`,
+    warmup: `Log in to your dashboard (${LIEN_DASHBOARD_OS}) and click « Start warmup ». ${CONSIGNE_WARMUP}`,
     ruul: v.paie === "mellow"
       ? `Set up Mellow to get paid (about 10 minutes): open the invitation email from Mellow and create your account with ${v.ruulEmail ?? "the same email"}, complete your profile (your tax number is usually your national ID number), then add your Visa or Mastercard. The steps are on your checklist.`
       : `Set up Ruul to get paid (about 10 minutes): create your account${v.ruulEmail ? ` with ${v.ruulEmail}` : ""}, then add your ID and bank details. Your personal Ruul link is on your checklist.`,
@@ -1081,7 +1082,7 @@ export function texteMessage(
             v.handle
               ? "Create your TikTok account with the exact name below, and the name, photo and bio shown on your dashboard."
               : "Create your TikTok account with the username, name, photo and bio shown on your dashboard."
-          }\n3. Click « Start warmup » on your dashboard, follow at least 5 accounts and use TikTok normally.\n4. Join Slack.`,
+          }\n3. Click « Start warmup » on your dashboard. ${CONSIGNE_WARMUP}\n4. Join Slack.`,
           [
             // 26/11 : le @ seulement s'il vient de l'OS (jamais un pseudo inventé par Join).
             v.handle

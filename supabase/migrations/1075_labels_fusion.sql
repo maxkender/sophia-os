@@ -34,8 +34,9 @@
 -- encore en file pour la source.
 --
 -- `label_fusion_annuler(id)` défait la fusion : contenus, banque, sources, familles (et leurs contenus, thèmes,
--- clôtures et verdicts), applications reviennent ; chaque compte revient par compte_deplacement_annuler (un compte
--- dont les labels ont changé depuis reste où il est, et le retour le dit). Les contenus importés depuis la fusion
+-- clôtures et verdicts), applications reviennent ; les comptes reviennent en une fois (un seul recalcul BLEO), aux
+-- règles de compte_deplacement_annuler : un compte dont les labels ont changé depuis reste où il est, et le retour
+-- le dit. Les contenus importés depuis la fusion
 -- et les familles nées depuis restent dans la cible.
 --
 -- Retour arrière : annuler les fusions (label_fusion_annuler), puis
@@ -292,7 +293,9 @@ as $function$
 declare
   f public.labels_fusions;
   v_table text;
-  v_dep bigint;
+  v_deps bigint[];
+  v_ok_deps bigint[];
+  v_ok_comptes uuid[];
   v_restes jsonb := '[]'::jsonb;
   v_retour jsonb;
   e jsonb;
@@ -371,14 +374,26 @@ begin
   select * from jsonb_populate_recordset(null::public.label_applications, coalesce(f.detail -> 'label_applications', '[]'::jsonb))
   on conflict do nothing;
 
-  -- 6. Ses comptes, un par un : un compte dont les labels ont changé depuis reste où il est.
-  for v_dep in select x::bigint from jsonb_array_elements_text(f.detail -> 'comptes_deplacements') x loop
-    begin
-      perform public.compte_deplacement_annuler(v_dep);
-    exception when others then
-      v_restes := v_restes || jsonb_build_object('deplacement', v_dep, 'raison', sqlerrm);
-    end;
-  end loop;
+  -- 6. Ses comptes, en une fois (un seul recalcul BLEO, comme à la fusion), aux règles de
+  -- compte_deplacement_annuler : un compte dont les labels ont changé depuis reste où il est.
+  v_deps := array(select x::bigint from jsonb_array_elements_text(f.detail -> 'comptes_deplacements') x);
+  select coalesce(array_agg(cd.id), '{}'), coalesce(array_agg(cd.compte_id), '{}') into v_ok_deps, v_ok_comptes
+    from comptes_deplacements cd
+   where cd.id = any (v_deps) and cd.annule_le is null
+     and (select coalesce(array_agg(cl.label_id order by cl.label_id), '{}') from compte_labels cl where cl.compte_id = cd.compte_id)
+         = cd.labels_apres;
+  select coalesce(jsonb_agg(jsonb_build_object('deplacement', cd.id, 'compte', cd.compte_id,
+                                               'raison', 'les labels de ce compte ont changé depuis la fusion')), '[]'::jsonb)
+    into v_restes
+    from comptes_deplacements cd
+   where cd.id = any (v_deps) and cd.annule_le is null and not (cd.id = any (v_ok_deps));
+  delete from compte_labels where compte_id = any (v_ok_comptes);
+  insert into compte_labels (compte_id, label_id)
+  select cd.compte_id, x
+    from comptes_deplacements cd, unnest(cd.labels_avant) x
+   where cd.id = any (v_ok_deps) and exists (select 1 from labels l where l.id = x)
+  on conflict do nothing;
+  update comptes_deplacements set annule_le = now(), annule_par = auth.uid() where id = any (v_ok_deps);
 
   v_retour := jsonb_build_object('ok', true, 'change', true, 'id', p_id, 'comptes_restes', v_restes);
   update labels_fusions set annule_le = now(), annule_par = auth.uid(), annulation = v_retour where id = p_id;
@@ -387,7 +402,7 @@ end;
 $function$;
 
 comment on function public.label_fusion_annuler(bigint) is
-  'Labels (1075) : défait une fusion de labels_fusions : contenus, banque, sources, familles (contenus réunis, thèmes, clôtures, verdicts), contenus chauds et applications reviennent au label source, chaque compte par compte_deplacement_annuler (comptes_restes : ceux qui ont changé depuis). Admin seulement.';
+  'Labels (1075) : défait une fusion de labels_fusions : contenus, banque, sources, familles (contenus réunis, thèmes, clôtures, verdicts), contenus chauds et applications reviennent au label source, ses comptes en une fois aux règles de compte_deplacement_annuler (comptes_restes : ceux qui ont changé depuis). Admin seulement.';
 
 revoke all on function public.label_fusionner(text, text, text) from public, anon;
 revoke all on function public.label_fusion_annuler(bigint) from public, anon;

@@ -94,6 +94,18 @@ describe("le panneau des sujets de recherche", () => {
     await waitFor(() => expect(screen.getByLabelText("Label du sujet")).toHaveValue(""));
   });
 
+  it("un label seul, sans sujet ni consigne : « Lancer sur ce label »", async () => {
+    api.lireSujets.mockResolvedValue([]);
+    rendre();
+    await screen.findByRole("option", { name: "dos_donts_run" });
+    expect(screen.getByRole("button", { name: /Donner le sujet/ })).toBeDisabled();
+    fireEvent.change(screen.getByLabelText("Label du sujet"), { target: { value: "lab-run" } });
+    const lancer = screen.getByRole("button", { name: /Lancer sur ce label/ });
+    expect(lancer).toBeEnabled();
+    fireEvent.click(lancer);
+    await waitFor(() => expect(api.ajouterSujet).toHaveBeenCalledWith(expect.objectContaining({ sujet: "", consigne: "", labelId: "lab-run" })));
+  });
+
   it("annule un sujet après confirmation", async () => {
     api.lireSujets.mockResolvedValue([sujet({ id: "b" })]);
     const confirmer = vi.spyOn(window, "confirm").mockReturnValueOnce(false).mockReturnValueOnce(true);

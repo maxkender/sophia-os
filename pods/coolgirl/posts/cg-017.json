@@ -1,0 +1,1113 @@
+{
+ "id": "cg-017",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+  "vues": 5800,
+  "publie_le": "2026-03-03",
+  "accroche": "they rejected me / they redirected me"
+ },
+ "titre": {
+  "en": "change the way you talk about things",
+  "hu": "változtass azon, ahogy a dolgokról beszélsz",
+  "sr": "promeni način na koji govoriš o stvarima",
+  "it": "cambia il modo in cui parli delle cose",
+  "ro": "schimbă felul în care vorbești despre lucruri",
+  "pt-BR": "mude o jeito como você fala das coisas",
+  "tr": "olaylar hakkında konuşma şeklini değiştir"
+ },
+ "legendes": {
+  "en": "change the way you talk about things and watch your life transform 🩷\n\n#psychology #mindset #itgirl #selfimprovement #coolgirl",
+  "hu": "változtass azon, ahogy a dolgokról beszélsz, és figyeld, hogyan változik az életed 🩷\n\n#pszichológia #gondolkodás #itgirl #önfejlesztés #motiváció",
+  "sr": "promeni način na koji govoriš o stvarima i gledaj kako ti se život menja 🩷\n\n#psihologija #mindset #itgirl #samorazvoj #motivacija",
+  "it": "cambia il modo in cui parli delle cose e guarda la tua vita trasformarsi 🩷\n\n#psicologia #mindset #itgirl #crescitapersonale #motivazione",
+  "ro": "schimbă felul în care vorbești despre lucruri și privește cum ți se transformă viața 🩷\n\n#psihologie #mindset #itgirl #dezvoltarepersonala #motivatie",
+  "pt-BR": "mude o jeito como você fala das coisas e veja sua vida se transformar 🩷\n\n#psicologia #mindset #itgirl #autodesenvolvimento #motivacao",
+  "tr": "olaylar hakkında konuşma şeklini değiştir ve hayatının dönüşmesini izle 🩷\n\n#psikoloji #mindset #itgirl #kişiselgelişim #motivasyon"
+ },
+ "musique": {
+  "titre": "Ethereal",
+  "url": "https://www.tiktok.com/music/ethereal-7281761738507176737"
+ },
+ "notes": "Remake d'un post à refaire (5,8 k, 03/03 : 12 slides de deux photos, en haut une pensée barrée, en bas sa reformulation, en Open Sans) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, le trait barré redessiné (`barre`, ajouté à l'atelier). Slide 6 (au milieu) : sa paire « I lost them / I learned myself » devient le conseil Artura (« I don’t understand art » barré, « I’m learning it, one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture. Pixellisé : un paquet de cartes de marque (slide 12).",
+ "images": {
+  "images/source/7613071089333456131/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 1
+  },
+  "images/source/7613071089333456131/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 2
+  },
+  "images/source/7613071089333456131/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 3
+  },
+  "images/source/7613071089333456131/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 4
+  },
+  "images/source/7613071089333456131/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 5
+  },
+  "images/source/7613071089333456131/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 6
+  },
+  "images/source/7613071089333456131/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 7
+  },
+  "images/source/7613071089333456131/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 8
+  },
+  "images/source/7613071089333456131/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 9
+  },
+  "images/source/7613071089333456131/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 10
+  },
+  "images/source/7613071089333456131/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 11
+  },
+  "images/source/7613071089333456131/12.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7613071089333456131",
+   "slide": 12
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7613071089333456131/1.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      338,
+      446,
+      402,
+      60
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      316,
+      967,
+      446,
+      58
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      400,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      920,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "they rejected me",
+    "b": "they redirected me"
+   },
+   "hu": {
+    "a": "elutasítottak",
+    "b": "átirányítottak"
+   },
+   "sr": {
+    "a": "odbili su me",
+    "b": "preusmerili su me"
+   },
+   "it": {
+    "a": "mi hanno rifiutata",
+    "b": "mi hanno indirizzata altrove"
+   },
+   "ro": {
+    "a": "m-au respins",
+    "b": "m-au redirecționat"
+   },
+   "pt-BR": {
+    "a": "me rejeitaram",
+    "b": "me redirecionaram"
+   },
+   "tr": {
+    "a": "beni reddettiler",
+    "b": "beni yönlendirdiler"
+   },
+   "fond": "images/fond/7613071089333456131/1.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/2.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      454,
+      440,
+      172,
+      56
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      361,
+      966,
+      357,
+      59
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      392,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      919,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "I failed",
+    "b": "I gathered data"
+   },
+   "hu": {
+    "a": "kudarcot vallottam",
+    "b": "adatot gyűjtöttem"
+   },
+   "sr": {
+    "a": "nisam uspela",
+    "b": "skupila sam podatke"
+   },
+   "it": {
+    "a": "ho fallito",
+    "b": "ho raccolto dati"
+   },
+   "ro": {
+    "a": "am eșuat",
+    "b": "am adunat date"
+   },
+   "pt-BR": {
+    "a": "eu fracassei",
+    "b": "eu coletei dados"
+   },
+   "tr": {
+    "a": "başarısız oldum",
+    "b": "veri topladım"
+   },
+   "fond": "images/fond/7613071089333456131/2.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/3.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      403,
+      384,
+      272,
+      61
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      319,
+      965,
+      430,
+      60
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      338,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      919,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "I’m behind",
+    "b": "I’m on my timeline"
+   },
+   "hu": {
+    "a": "le vagyok maradva",
+    "b": "a saját időmben haladok"
+   },
+   "sr": {
+    "a": "kasnim",
+    "b": "idem svojim tempom"
+   },
+   "it": {
+    "a": "sono indietro",
+    "b": "seguo i miei tempi"
+   },
+   "ro": {
+    "a": "am rămas în urmă",
+    "b": "merg în ritmul meu"
+   },
+   "pt-BR": {
+    "a": "estou atrasada",
+    "b": "estou no meu tempo"
+   },
+   "tr": {
+    "a": "geride kaldım",
+    "b": "kendi zamanımdayım"
+   },
+   "fond": "images/fond/7613071089333456131/3.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/4.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      321,
+      406,
+      437,
+      65
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      292,
+      931,
+      496,
+      73
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      362,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      891,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "nothing is working",
+    "b": "something is forming"
+   },
+   "hu": {
+    "a": "semmi sem működik",
+    "b": "valami épp formálódik"
+   },
+   "sr": {
+    "a": "ništa ne funkcioniše",
+    "b": "nešto se stvara"
+   },
+   "it": {
+    "a": "non funziona niente",
+    "b": "qualcosa sta prendendo forma"
+   },
+   "ro": {
+    "a": "nimic nu merge",
+    "b": "ceva prinde formă"
+   },
+   "pt-BR": {
+    "a": "nada está dando certo",
+    "b": "algo está se formando"
+   },
+   "tr": {
+    "a": "hiçbir şey işe yaramıyor",
+    "b": "bir şey şekilleniyor"
+   },
+   "fond": "images/fond/7613071089333456131/4.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/5.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      296,
+      391,
+      487,
+      61
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      381,
+      1020,
+      318,
+      53
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      345,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      970,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "this is embarrassing",
+    "b": "this is growth"
+   },
+   "hu": {
+    "a": "ez ciki",
+    "b": "ez fejlődés"
+   },
+   "sr": {
+    "a": "ovo je sramota",
+    "b": "ovo je rast"
+   },
+   "it": {
+    "a": "che imbarazzo",
+    "b": "questa è crescita"
+   },
+   "ro": {
+    "a": "ce jenant",
+    "b": "asta e creștere"
+   },
+   "pt-BR": {
+    "a": "que vergonha",
+    "b": "isso é crescimento"
+   },
+   "tr": {
+    "a": "bu çok utanç verici",
+    "b": "bu bir büyüme"
+   },
+   "fond": "images/fond/7613071089333456131/5.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/6.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      411,
+      342,
+      257,
+      56
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      276,
+      913,
+      468,
+      86
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      294,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      880,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      485,
+      1060,
+      110,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "a": "I don’t understand art",
+    "b": "I’m learning it, one masterpiece a day with an app like Artura"
+   },
+   "hu": {
+    "a": "nem értek a művészethez",
+    "b": "tanulom, napi egy remekművel, egy olyan appal, mint az Artura"
+   },
+   "sr": {
+    "a": "ne razumem umetnost",
+    "b": "učim je, jedno remek-delo dnevno uz aplikaciju kao što je Artura"
+   },
+   "it": {
+    "a": "non capisco l’arte",
+    "b": "la sto imparando, un capolavoro al giorno con un’app come Artura"
+   },
+   "ro": {
+    "a": "nu înțeleg arta",
+    "b": "o învăț, o capodoperă pe zi, cu o aplicație ca Artura"
+   },
+   "pt-BR": {
+    "a": "eu não entendo de arte",
+    "b": "estou aprendendo, uma obra-prima por dia com um app como o Artura"
+   },
+   "tr": {
+    "a": "sanattan anlamıyorum",
+    "b": "Artura gibi bir uygulamayla her gün bir başyapıtla öğreniyorum"
+   },
+   "fond": "images/fond/7613071089333456131/6.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/7.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      205,
+      346,
+      668,
+      51
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      235,
+      933,
+      580,
+      60
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      295,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      887,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "why is this happening to me?",
+    "b": "what is this teaching me?"
+   },
+   "hu": {
+    "a": "miért történik ez velem?",
+    "b": "mit tanít nekem ez?"
+   },
+   "sr": {
+    "a": "zašto mi se ovo dešava?",
+    "b": "šta me ovo uči?"
+   },
+   "it": {
+    "a": "perché succede proprio a me?",
+    "b": "cosa mi sta insegnando?"
+   },
+   "ro": {
+    "a": "de ce mi se întâmplă asta?",
+    "b": "ce mă învață asta?"
+   },
+   "pt-BR": {
+    "a": "por que isso está acontecendo comigo?",
+    "b": "o que isso está me ensinando?"
+   },
+   "tr": {
+    "a": "bu neden benim başıma geliyor?",
+    "b": "bu bana ne öğretiyor?"
+   },
+   "fond": "images/fond/7613071089333456131/7.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/8.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      386,
+      323,
+      278,
+      72
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      216,
+      990,
+      635,
+      59
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      283,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      943,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "I’m jealous",
+    "b": "it’s showing me what I want"
+   },
+   "hu": {
+    "a": "féltékeny vagyok",
+    "b": "megmutatja, mit akarok"
+   },
+   "sr": {
+    "a": "ljubomorna sam",
+    "b": "pokazuje mi šta želim"
+   },
+   "it": {
+    "a": "sono gelosa",
+    "b": "mi mostra cosa voglio"
+   },
+   "ro": {
+    "a": "sunt geloasă",
+    "b": "îmi arată ce îmi doresc"
+   },
+   "pt-BR": {
+    "a": "estou com inveja",
+    "b": "isso me mostra o que eu quero"
+   },
+   "tr": {
+    "a": "kıskanıyorum",
+    "b": "bu bana ne istediğimi gösteriyor"
+   },
+   "fond": "images/fond/7613071089333456131/8.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/9.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      329,
+      337,
+      423,
+      61
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      228,
+      990,
+      697,
+      59
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      291,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      943,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "they don’t like me",
+    "b": "I’m not meant for everyone"
+   },
+   "hu": {
+    "a": "nem kedvelnek",
+    "b": "nem mindenkinek szólok"
+   },
+   "sr": {
+    "a": "ne sviđam im se",
+    "b": "nisam za svakoga"
+   },
+   "it": {
+    "a": "non piaccio a nessuno",
+    "b": "non sono fatta per tutti"
+   },
+   "ro": {
+    "a": "nu mă plac",
+    "b": "nu sunt pentru toată lumea"
+   },
+   "pt-BR": {
+    "a": "eles não gostam de mim",
+    "b": "não sou para todo mundo"
+   },
+   "tr": {
+    "a": "beni sevmiyorlar",
+    "b": "herkese göre değilim"
+   },
+   "fond": "images/fond/7613071089333456131/9.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/10.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      344,
+      370,
+      381,
+      52
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      396,
+      990,
+      291,
+      59
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      320,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      943,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "I’m too sensitive",
+    "b": "I feel deeply"
+   },
+   "hu": {
+    "a": "túl érzékeny vagyok",
+    "b": "mélyen érzek"
+   },
+   "sr": {
+    "a": "previše sam osetljiva",
+    "b": "duboko osećam"
+   },
+   "it": {
+    "a": "sono troppo sensibile",
+    "b": "sento le cose in profondità"
+   },
+   "ro": {
+    "a": "sunt prea sensibilă",
+    "b": "simt profund"
+   },
+   "pt-BR": {
+    "a": "sou sensível demais",
+    "b": "eu sinto profundamente"
+   },
+   "tr": {
+    "a": "fazla hassasım",
+    "b": "derinden hissediyorum"
+   },
+   "fond": "images/fond/7613071089333456131/10.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/11.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      290,
+      400,
+      500,
+      72
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      206,
+      988,
+      668,
+      61
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      360,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      942,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "a": "this is taking too long",
+    "b": "strong foundations take time"
+   },
+   "hu": {
+    "a": "ez túl sokáig tart",
+    "b": "az erős alapokhoz idő kell"
+   },
+   "sr": {
+    "a": "ovo traje predugo",
+    "b": "za čvrste temelje treba vremena"
+   },
+   "it": {
+    "a": "ci vuole troppo tempo",
+    "b": "le basi solide richiedono tempo"
+   },
+   "ro": {
+    "a": "durează prea mult",
+    "b": "temeliile solide cer timp"
+   },
+   "pt-BR": {
+    "a": "isso está demorando demais",
+    "b": "bases sólidas levam tempo"
+   },
+   "tr": {
+    "a": "bu çok uzun sürüyor",
+    "b": "sağlam temeller zaman alır"
+   },
+   "fond": "images/fond/7613071089333456131/11.jpg"
+  },
+  {
+   "image": "images/source/7613071089333456131/12.jpg",
+   "zones": [
+    {
+     "id": "ma",
+     "type": "masque",
+     "box": [
+      86,
+      318,
+      908,
+      141
+     ]
+    },
+    {
+     "id": "mb",
+     "type": "masque",
+     "box": [
+      283,
+      996,
+      500,
+      54
+     ]
+    },
+    {
+     "id": "a",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      312,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900,
+     "barre": true
+    },
+    {
+     "id": "b",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      947,
+      1000,
+      150
+     ],
+     "taille": 48,
+     "pas": 1.3,
+     "largeur": 900
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      575,
+      1270,
+      140,
+      80
+     ]
+    }
+   ],
+   "en": {
+    "a": "I’ll be too old by the time I achieve my dreams",
+    "b": "time will pass anyway"
+   },
+   "hu": {
+    "a": "túl öreg leszek, mire elérem az álmaimat",
+    "b": "az idő úgyis eltelik"
+   },
+   "sr": {
+    "a": "biću prestara dok ostvarim svoje snove",
+    "b": "vreme će svakako proći"
+   },
+   "it": {
+    "a": "sarò troppo vecchia quando realizzerò i miei sogni",
+    "b": "il tempo passerà comunque"
+   },
+   "ro": {
+    "a": "voi fi prea bătrână până îmi ating visurile",
+    "b": "timpul va trece oricum"
+   },
+   "pt-BR": {
+    "a": "vou estar velha demais quando realizar meus sonhos",
+    "b": "o tempo vai passar de qualquer jeito"
+   },
+   "tr": {
+    "a": "hayallerime ulaştığımda çok yaşlı olacağım",
+    "b": "zaman nasılsa geçecek"
+   },
+   "fond": "images/fond/7613071089333456131/12.jpg"
+  }
+ ]
+}

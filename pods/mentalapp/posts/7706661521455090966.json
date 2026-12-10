@@ -1,0 +1,2625 @@
+{
+ "source_id": "7706661521455090966",
+ "format": "tier-list",
+ "titre": "Keeping old friends tier list",
+ "legendes": {
+  "en": "keeping old friends, ranked #friendship #friends #tierlist #selfimprovement #mentalmaxxing",
+  "it": "tenersi i vecchi amici, in classifica #amicizia #amici #tierlist #mentalmaxxing",
+  "tr": "eski arkadaşları korumak, sıralı #arkadaşlık #dostluk #tierlist #mentalmaxxing",
+  "pl": "starzy przyjaciele, ranking #przyjaźń #przyjaciele #tierlist #mentalmaxxing",
+  "hu": "régi barátok, rangsor #barátság #barátok #tierlist #mentalmaxxing"
+ },
+ "app": {
+  "position": 4.5,
+  "icone": [
+   312,
+   468,
+   456,
+   450
+  ],
+  "legende": "t5"
+ },
+ "slides": [
+  {
+   "position": 1,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      60,
+      171,
+      972,
+      122
+     ],
+     "lignes": [
+      [
+       60,
+       171,
+       972,
+       122
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Keeping old friends"
+     ],
+     "textes": {
+      "en": [
+       "Keeping old friends"
+      ],
+      "it": [
+       "Tenersi i vecchi amici"
+      ],
+      "tr": [
+       "Eski arkadaşları korumak"
+      ],
+      "pl": [
+       "Starzy przyjaciele"
+      ],
+      "hu": [
+       "Régi barátok"
+      ]
+     }
+    },
+    {
+     "id": "t1b",
+     "boite": [
+      408,
+      336,
+      266,
+      81
+     ],
+     "lignes": [
+      [
+       408,
+       336,
+       266,
+       81
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "tier list"
+     ],
+     "textes": {
+      "en": [
+       "tier list"
+      ],
+      "it": [
+       "tier list"
+      ],
+      "tr": [
+       "tier list"
+      ],
+      "pl": [
+       "tier list"
+      ],
+      "hu": [
+       "tier list"
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "boite": [
+      344,
+      447,
+      392,
+      36
+     ],
+     "lignes": [
+      [
+       344,
+       447,
+       392,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3f443e",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "good will hunting edition"
+     ],
+     "textes": {
+      "en": [
+       "good will hunting edition"
+      ],
+      "it": [
+       "edizione will hunting"
+      ],
+      "tr": [
+       "good will hunting edisyonu"
+      ],
+      "pl": [
+       "edycja good will hunting"
+      ],
+      "hu": [
+       "good will hunting kiadás"
+      ]
+     }
+    },
+    {
+     "id": "t3",
+     "boite": [
+      398,
+      511,
+      284,
+      38
+     ],
+     "lignes": [
+      [
+       398,
+       511,
+       284,
+       38
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f140e",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      682
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "change my mind"
+     ],
+     "textes": {
+      "en": [
+       "change my mind"
+      ],
+      "it": [
+       "fammi cambiare idea"
+      ],
+      "tr": [
+       "fikrimi değiştir"
+      ],
+      "pl": [
+       "zmień moje zdanie"
+      ],
+      "hu": [
+       "győzz meg az ellenkezőjéről"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      683,
+      696,
+      47,
+      31
+     ],
+     "lignes": [
+      [
+       683,
+       696,
+       47,
+       31
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#5e3224",
+     "fond": "#a46758",
+     "libre": [
+      681,
+      730
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      378,
+      912,
+      6,
+      14
+     ],
+     "lignes": [
+      [
+       378,
+       912,
+       6,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#a0584f",
+     "libre": [
+      378,
+      413
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      240,
+      1200,
+      74,
+      80
+     ],
+     "lignes": [
+      [
+       240,
+       1200,
+       74,
+       80
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#f10602",
+     "fond": "#eff1eb",
+     "libre": [
+      240,
+      321
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      382,
+      1218,
+      468,
+      66
+     ],
+     "lignes": [
+      [
+       382,
+       1218,
+       468,
+       66
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2c2607",
+     "fond": "#ebf2eb",
+     "libre": [
+      373,
+      1073
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      249,
+      1227,
+      46,
+      31
+     ],
+     "lignes": [
+      [
+       249,
+       1227,
+       46,
+       31
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#740000",
+     "fond": "#f30601",
+     "libre": [
+      249,
+      295
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      329,
+      1238,
+      37,
+      14
+     ],
+     "lignes": [
+      [
+       329,
+       1238,
+       37,
+       14
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#181d17",
+     "fond": "#ecf1eb",
+     "libre": [
+      321,
+      374
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1c300c",
+     "fond": "#ebf1eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      145,
+      119,
+      44,
+      55
+     ],
+     "lignes": [
+      [
+       145,
+       119,
+       44,
+       55
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#071a00",
+     "fond": "#bcfb86",
+     "libre": [
+      145,
+      189
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      110,
+      289,
+      871,
+      122
+     ],
+     "lignes": [
+      [
+       110,
+       289,
+       871,
+       122
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Liking their posts"
+     ],
+     "textes": {
+      "en": [
+       "Liking their posts"
+      ],
+      "it": [
+       "Mettere like ai loro post"
+      ],
+      "tr": [
+       "Gönderilerini beğenmek"
+      ],
+      "pl": [
+       "Lajkowanie ich postów"
+      ],
+      "hu": [
+       "Lájkolni a posztjaikat"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      560,
+      576,
+      2,
+      16
+     ],
+     "lignes": [
+      [
+       560,
+       576,
+       2,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#372511",
+     "fond": "#5f4027",
+     "libre": [
+      560,
+      562
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      712,
+      592,
+      8,
+      30
+     ],
+     "lignes": [
+      [
+       712,
+       592,
+       8,
+       30
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#301b0b",
+     "fond": "#654123",
+     "libre": [
+      712,
+      720
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      542,
+      624,
+      2,
+      15
+     ],
+     "lignes": [
+      [
+       542,
+       624,
+       2,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#7d6b3d",
+     "libre": [
+      515,
+      544
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      560,
+      624,
+      5,
+      16
+     ],
+     "lignes": [
+      [
+       560,
+       624,
+       5,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#352510",
+     "fond": "#734d2d",
+     "libre": [
+      560,
+      568
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      603,
+      627,
+      5,
+      18
+     ],
+     "lignes": [
+      [
+       603,
+       627,
+       5,
+       18
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#4d240e",
+     "fond": "#7f5736",
+     "libre": [
+      594,
+      608
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      636,
+      629,
+      9,
+      16
+     ],
+     "lignes": [
+      [
+       636,
+       629,
+       9,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#502713",
+     "fond": "#8c603b",
+     "libre": [
+      636,
+      655
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t10",
+     "boite": [
+      592,
+      752,
+      2,
+      16
+     ],
+     "lignes": [
+      [
+       592,
+       752,
+       2,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#312318",
+     "fond": "#624627",
+     "libre": [
+      592,
+      610
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t11",
+     "boite": [
+      102,
+      1002,
+      876,
+      166
+     ],
+     "lignes": [
+      [
+       140,
+       1002,
+       802,
+       46
+      ],
+      [
+       102,
+       1062,
+       876,
+       46
+      ],
+      [
+       367,
+       1122,
+       344,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120d",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Double tapping their story isn’t staying in",
+      "touch. Scrolling past people doesn’t make",
+      "you less lonely."
+     ],
+     "textes": {
+      "en": [
+       "Double tapping their story isn’t staying in",
+       "touch. Scrolling past people **doesn’t make**",
+       "**you less lonely**."
+      ],
+      "it": [
+       "Un doppio tap alle loro storie non è",
+       "restare in contatto. Scorrere oltre le persone",
+       "**non ti fa sentire meno solo**."
+      ],
+      "tr": [
+       "Hikâyelerine çift dokunmak iletişimde",
+       "kalmak değil. İnsanların yanından kaydırıp",
+       "geçmek **seni daha az yalnız yapmaz**."
+      ],
+      "pl": [
+       "Podwójne kliknięcie w ich relację to nie",
+       "utrzymywanie kontaktu. Przewijanie ludzi",
+       "**nie sprawi, że poczujesz się mniej samotny**."
+      ],
+      "hu": [
+       "Duplán koppintani a storyjukra még nem",
+       "kapcsolattartás. Az emberek mellett görgetni",
+       "**nem tesz kevésbé magányossá**."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3b1f00",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      143,
+      120,
+      46,
+      54
+     ],
+     "lignes": [
+      [
+       143,
+       120,
+       46,
+       54
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#270e00",
+     "fond": "#fd9f3d",
+     "libre": [
+      143,
+      189
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      70,
+      286,
+      941,
+      99
+     ],
+     "lignes": [
+      [
+       70,
+       286,
+       941,
+       99
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1011
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Texting out of the blue"
+     ],
+     "textes": {
+      "en": [
+       "Texting out of the blue"
+      ],
+      "it": [
+       "Scrivere a sorpresa"
+      ],
+      "tr": [
+       "Durduk yere mesaj atmak"
+      ],
+      "pl": [
+       "Pisanie bez okazji"
+      ],
+      "hu": [
+       "Váratlanul írni"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      841,
+      1001,
+      98,
+      38
+     ],
+     "lignes": [
+      [
+       841,
+       1001,
+       98,
+       38
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e130d",
+     "fond": "#ebf2eb",
+     "libre": [
+      841,
+      939
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      122,
+      1002,
+      838,
+      157
+     ],
+     "lignes": [
+      [
+       140,
+       1002,
+       799,
+       46
+      ],
+      [
+       122,
+       1062,
+       838,
+       46
+      ],
+      [
+       351,
+       1120,
+       376,
+       39
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120e",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "That random “hey, thought of you” text?",
+      "People like getting it way more than you",
+      "think. Just send it."
+     ],
+     "textes": {
+      "en": [
+       "That random “hey, thought of you” text?",
+       "People like getting it **way more than you**",
+       "**think**. Just send it."
+      ],
+      "it": [
+       "Quel messaggio a caso “ehi, ti ho pensato”?",
+       "Riceverlo fa piacere **molto più di quanto**",
+       "**pensi**. Mandalo e basta."
+      ],
+      "tr": [
+       "O rastgele “aklıma geldin” mesajı?",
+       "İnsanlar onu almaktan **sandığından çok daha**",
+       "**fazla** hoşlanır. Hemen gönder."
+      ],
+      "pl": [
+       "Ta przypadkowa wiadomość „hej, myślę o tobie”?",
+       "Ludzie cieszą się z niej **o wiele bardziej, niż**",
+       "**myślisz**. Po prostu ją wyślij."
+      ],
+      "hu": [
+       "Az a véletlen „hé, eszembe jutottál” üzenet?",
+       "Az emberek **sokkal jobban örülnek neki,**",
+       "**mint gondolnád**. Csak küldd el."
+      ]
+     }
+    },
+    {
+     "id": "t6",
+     "boite": [
+      140,
+      1002,
+      258,
+      37
+     ],
+     "lignes": [
+      [
+       140,
+       1002,
+       258,
+       37
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d110c",
+     "fond": "#ebf2eb",
+     "libre": [
+      140,
+      398
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      815,
+      1002,
+      12,
+      12
+     ],
+     "lignes": [
+      [
+       815,
+       1002,
+       12,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111610",
+     "fond": "#ecf1eb",
+     "libre": [
+      815,
+      827
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      415,
+      1003,
+      12,
+      12
+     ],
+     "lignes": [
+      [
+       415,
+       1003,
+       12,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10150f",
+     "fond": "#ecf2eb",
+     "libre": [
+      415,
+      427
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 4,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2c2b03",
+     "fond": "#ecf1ec",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      142,
+      118,
+      48,
+      57
+     ],
+     "lignes": [
+      [
+       142,
+       118,
+       48,
+       57
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#191300",
+     "fond": "#fcfc66",
+     "libre": [
+      142,
+      190
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      218,
+      288,
+      649,
+      121
+     ],
+     "lignes": [
+      [
+       218,
+       288,
+       649,
+       121
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Group chats"
+     ],
+     "textes": {
+      "en": [
+       "Group chats"
+      ],
+      "it": [
+       "Chat di gruppo"
+      ],
+      "tr": [
+       "Grup sohbetleri"
+      ],
+      "pl": [
+       "Czaty grupowe"
+      ],
+      "hu": [
+       "Csoportos chatek"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      422,
+      538,
+      10,
+      41
+     ],
+     "lignes": [
+      [
+       422,
+       538,
+       10,
+       41
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#5b3d2d",
+     "fond": "#b67e61",
+     "libre": [
+      325,
+      432
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      620,
+      624,
+      4,
+      22
+     ],
+     "lignes": [
+      [
+       620,
+       624,
+       4,
+       22
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#ba8060",
+     "libre": [
+      620,
+      633
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      653,
+      640,
+      25,
+      32
+     ],
+     "lignes": [
+      [
+       653,
+       640,
+       25,
+       32
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#2f251d",
+     "fond": "#b57a5f",
+     "libre": [
+      653,
+      756
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      601,
+      672,
+      55,
+      48
+     ],
+     "lignes": [
+      [
+       601,
+       672,
+       55,
+       48
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#594b3f",
+     "fond": "#cb9677",
+     "libre": [
+      601,
+      656
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      118,
+      1002,
+      846,
+      166
+     ],
+     "lignes": [
+      [
+       118,
+       1002,
+       846,
+       46
+      ],
+      [
+       127,
+       1063,
+       827,
+       45
+      ],
+      [
+       252,
+       1123,
+       574,
+       45
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120d",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Group chats keep things alive, kind of. But",
+      "seeing each other face to face connects",
+      "you way more than texting."
+     ],
+     "textes": {
+      "en": [
+       "Group chats keep things alive, kind of. But",
+       "seeing each other face to face **connects**",
+       "**you way more** than texting."
+      ],
+      "it": [
+       "Le chat di gruppo tengono vivo il rapporto, più o",
+       "meno. Ma vedersi di persona **vi unisce**",
+       "**molto di più** che scriversi."
+      ],
+      "tr": [
+       "Grup sohbetleri bağı bir şekilde canlı tutar.",
+       "Ama yüz yüze görüşmek sizi **mesajlaşmaktan**",
+       "**çok daha fazla bağlar**."
+      ],
+      "pl": [
+       "Czaty grupowe jakoś podtrzymują relację.",
+       "Ale spotkanie twarzą w twarz **łączy was**",
+       "**o wiele bardziej** niż pisanie."
+      ],
+      "hu": [
+       "A csoportos chatek úgy-ahogy életben tartják.",
+       "De a személyes találkozás **sokkal jobban**",
+       "**összeköt**, mint az üzenetek."
+      ]
+     }
+    },
+    {
+     "id": "t9",
+     "boite": [
+      738,
+      1002,
+      226,
+      37
+     ],
+     "lignes": [
+      [
+       738,
+       1002,
+       226,
+       37
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e130d",
+     "fond": "#ebf2eb",
+     "libre": [
+      738,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 4.5,
+   "source": 3,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#3b1f00",
+     "fond": "#edf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      143,
+      120,
+      46,
+      54
+     ],
+     "lignes": [
+      [
+       143,
+       120,
+       46,
+       54
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#270e00",
+     "fond": "#fd9f3d",
+     "libre": [
+      143,
+      189
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      70,
+      286,
+      941,
+      99
+     ],
+     "lignes": [
+      [
+       70,
+       286,
+       941,
+       99
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1011
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Texting out of the blue"
+     ],
+     "textes": {
+      "en": [
+       "Learning before scrolling"
+      ],
+      "it": [
+       "Imparare prima di scrollare"
+      ],
+      "tr": [
+       "Kaydırmadan önce öğrenmek"
+      ],
+      "pl": [
+       "Nauka przed scrollowaniem"
+      ],
+      "hu": [
+       "Tanulás görgetés előtt"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      841,
+      1001,
+      98,
+      38
+     ],
+     "lignes": [
+      [
+       841,
+       1001,
+       98,
+       38
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e130d",
+     "fond": "#ebf2eb",
+     "libre": [
+      841,
+      939
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      122,
+      1002,
+      838,
+      157
+     ],
+     "lignes": [
+      [
+       140,
+       1002,
+       799,
+       46
+      ],
+      [
+       122,
+       1062,
+       838,
+       46
+      ],
+      [
+       351,
+       1120,
+       376,
+       39
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120e",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "That random “hey, thought of you” text?",
+      "People like getting it way more than you",
+      "think. Just send it."
+     ],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      140,
+      1002,
+      258,
+      37
+     ],
+     "lignes": [
+      [
+       140,
+       1002,
+       258,
+       37
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d110c",
+     "fond": "#ebf2eb",
+     "libre": [
+      140,
+      398
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      815,
+      1002,
+      12,
+      12
+     ],
+     "lignes": [
+      [
+       815,
+       1002,
+       12,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#111610",
+     "fond": "#ecf1eb",
+     "libre": [
+      815,
+      827
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      415,
+      1003,
+      12,
+      12
+     ],
+     "lignes": [
+      [
+       415,
+       1003,
+       12,
+       12
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10150f",
+     "fond": "#ecf2eb",
+     "libre": [
+      415,
+      427
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 5,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1b1e3e",
+     "fond": "#edf1eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      151,
+      119,
+      34,
+      55
+     ],
+     "lignes": [
+      [
+       151,
+       119,
+       34,
+       55
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0b0e28",
+     "fond": "#8686ea",
+     "libre": [
+      151,
+      185
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      74,
+      285,
+      937,
+      107
+     ],
+     "lignes": [
+      [
+       74,
+       285,
+       937,
+       107
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Ghosting for months"
+     ],
+     "textes": {
+      "en": [
+       "Ghosting for months"
+      ],
+      "it": [
+       "Sparire per mesi"
+      ],
+      "tr": [
+       "Aylarca ortadan kaybolmak"
+      ],
+      "pl": [
+       "Ghosting przez miesiące"
+      ],
+      "hu": [
+       "Hónapokig eltűnni"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      599,
+      540,
+      25,
+      97
+     ],
+     "lignes": [
+      [
+       599,
+       540,
+       25,
+       97
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#450e17",
+     "fond": "#be1942",
+     "libre": [
+      324,
+      624
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      640,
+      576,
+      5,
+      36
+     ],
+     "lignes": [
+      [
+       640,
+       576,
+       5,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#6a4335",
+     "fond": "#ab7665",
+     "libre": [
+      640,
+      658
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      647,
+      622,
+      9,
+      26
+     ],
+     "lignes": [
+      [
+       647,
+       622,
+       9,
+       26
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#5e3628",
+     "fond": "#aa7768",
+     "libre": [
+      641,
+      656
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      657,
+      640,
+      57,
+      7
+     ],
+     "lignes": [
+      [
+       657,
+       640,
+       57,
+       7
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#472921",
+     "fond": "#986050",
+     "libre": [
+      657,
+      714
+     ],
+     "probable": "texte",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t8",
+     "boite": [
+      746,
+      871,
+      17,
+      34
+     ],
+     "lignes": [
+      [
+       746,
+       871,
+       17,
+       34
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#410e11",
+     "fond": "#edf1eb",
+     "libre": [
+      746,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t9",
+     "boite": [
+      494,
+      880,
+      2,
+      16
+     ],
+     "lignes": [
+      [
+       494,
+       880,
+       2,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#8f191c",
+     "libre": [
+      494,
+      496
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t10",
+     "boite": [
+      137,
+      1002,
+      806,
+      165
+     ],
+     "lignes": [
+      [
+       137,
+       1002,
+       806,
+       46
+      ],
+      [
+       147,
+       1062,
+       790,
+       46
+      ],
+      [
+       353,
+       1123,
+       371,
+       44
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120d",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Disappearing feels easier in the moment.",
+      "But ghosting hurts you too, a lot more",
+      "than you’d expect."
+     ],
+     "textes": {
+      "en": [
+       "Disappearing feels easier in the moment.",
+       "But ghosting **hurts you too**, a lot more",
+       "than you’d expect."
+      ],
+      "it": [
+       "Sparire sembra più facile sul momento.",
+       "Ma il ghosting **fa male anche a te**, molto più",
+       "di quanto immagini."
+      ],
+      "tr": [
+       "Ortadan kaybolmak o an daha kolay gelir.",
+       "Ama ghosting **sana da zarar verir**, hem de",
+       "sandığından çok daha fazla."
+      ],
+      "pl": [
+       "Zniknięcie wydaje się łatwiejsze w danej chwili.",
+       "Ale ghosting **rani też ciebie**, i to bardziej,",
+       "niż się spodziewasz."
+      ],
+      "hu": [
+       "Eltűnni pillanatnyilag könnyebbnek tűnik.",
+       "De a ghosting **neked is fáj**, sokkal jobban,",
+       "mint gondolnád."
+      ]
+     }
+    },
+    {
+     "id": "t11",
+     "boite": [
+      224,
+      1002,
+      719,
+      46
+     ],
+     "lignes": [
+      [
+       224,
+       1002,
+       719,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d120c",
+     "fond": "#ebf2eb",
+     "libre": [
+      224,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t12",
+     "boite": [
+      738,
+      1063,
+      199,
+      36
+     ],
+     "lignes": [
+      [
+       738,
+       1063,
+       199,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d120c",
+     "fond": "#ebf2eb",
+     "libre": [
+      738,
+      937
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t13",
+     "boite": [
+      716,
+      1071,
+      46,
+      34
+     ],
+     "lignes": [
+      [
+       716,
+       1071,
+       46,
+       34
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#1f241e",
+     "fond": "#ebf2eb",
+     "libre": [
+      716,
+      762
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t14",
+     "boite": [
+      353,
+      1122,
+      371,
+      46
+     ],
+     "lignes": [
+      [
+       353,
+       1122,
+       371,
+       46
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d110c",
+     "fond": "#ebf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "position": 6,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#312806",
+     "fond": "#ecf1eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      146,
+      119,
+      43,
+      55
+     ],
+     "lignes": [
+      [
+       146,
+       119,
+       43,
+       55
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#191101",
+     "fond": "#f5dd79",
+     "libre": [
+      146,
+      189
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t3",
+     "boite": [
+      74,
+      283,
+      933,
+      91
+     ],
+     "lignes": [
+      [
+       74,
+       283,
+       933,
+       91
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Calling instead of texting"
+     ],
+     "textes": {
+      "en": [
+       "Calling instead of texting"
+      ],
+      "it": [
+       "Chiamare invece di scrivere"
+      ],
+      "tr": [
+       "Mesaj yerine aramak"
+      ],
+      "pl": [
+       "Dzwonienie zamiast pisania"
+      ],
+      "hu": [
+       "Hívás üzenet helyett"
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      569,
+      720,
+      7,
+      15
+     ],
+     "lignes": [
+      [
+       569,
+       720,
+       7,
+       15
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#210e0a",
+     "fond": "#d6a18a",
+     "libre": [
+      562,
+      576
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      100,
+      1002,
+      880,
+      166
+     ],
+     "lignes": [
+      [
+       100,
+       1002,
+       880,
+       46
+      ],
+      [
+       109,
+       1060,
+       863,
+       49
+      ],
+      [
+       425,
+       1132,
+       229,
+       36
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0d110d",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Calling feels awkward before you do it. Then",
+      "it isn’t. A call builds a stronger bond than",
+      "a message."
+     ],
+     "textes": {
+      "en": [
+       "Calling feels awkward before you do it. Then",
+       "it isn’t. A call **builds a stronger bond** than",
+       "a message."
+      ],
+      "it": [
+       "Chiamare sembra imbarazzante prima di farlo.",
+       "Poi non lo è. Una chiamata **crea un legame più**",
+       "**forte** di un messaggio."
+      ],
+      "tr": [
+       "Aramak, aramadan önce garip gelir. Sonra",
+       "gelmez. Bir arama, mesajdan **daha güçlü bir**",
+       "**bağ kurar**."
+      ],
+      "pl": [
+       "Dzwonienie wydaje się niezręczne, zanim to zrobisz.",
+       "Potem już nie. Rozmowa **buduje silniejszą więź**",
+       "niż wiadomość."
+      ],
+      "hu": [
+       "A hívás kínosnak tűnik, mielőtt megteszed.",
+       "Aztán már nem. Egy hívás **erősebb köteléket**",
+       "**épít**, mint egy üzenet."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "position": 7,
+   "blocs": [
+    {
+     "id": "t1",
+     "boite": [
+      86,
+      80,
+      160,
+      150
+     ],
+     "lignes": [
+      [
+       86,
+       80,
+       160,
+       150
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#590905",
+     "fond": "#ecf1eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t2",
+     "boite": [
+      70,
+      286,
+      937,
+      108
+     ],
+     "lignes": [
+      [
+       70,
+       286,
+       937,
+       108
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#10120f",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Training with a friend"
+     ],
+     "textes": {
+      "en": [
+       "Training with a friend"
+      ],
+      "it": [
+       "Allenarsi con un amico"
+      ],
+      "tr": [
+       "Bir arkadaşla antrenman"
+      ],
+      "pl": [
+       "Trening z przyjacielem"
+      ],
+      "hu": [
+       "Edzés egy baráttal"
+      ]
+     }
+    },
+    {
+     "id": "t3",
+     "boite": [
+      120,
+      852,
+      843,
+      161
+     ],
+     "lignes": [
+      [
+       120,
+       852,
+       843,
+       43
+      ],
+      [
+       124,
+       909,
+       829,
+       45
+      ],
+      [
+       347,
+       965,
+       385,
+       48
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120d",
+     "fond": "#ebf2eb",
+     "libre": [
+      24,
+      1056
+     ],
+     "probable": "texte",
+     "action": "traduire",
+     "en": [
+      "Friends drift apart if you never have a reason",
+      "to meet. Ours is the gym, almost every day.",
+      "6 days this week."
+     ],
+     "textes": {
+      "en": [
+       "Friends drift apart if you never have a reason",
+       "to meet. Ours is the gym, almost every day."
+      ],
+      "it": [
+       "Gli amici si allontanano se non c’è un motivo",
+       "per vedersi. Il nostro è la palestra, quasi ogni giorno."
+      ],
+      "tr": [
+       "Görüşmek için bir sebep yoksa arkadaşlar",
+       "uzaklaşır. Bizimki spor salonu, neredeyse her gün."
+      ],
+      "pl": [
+       "Przyjaciele się oddalają, gdy nie mają powodu",
+       "do spotkań. Naszym jest siłownia, prawie codziennie."
+      ],
+      "hu": [
+       "A barátok eltávolodnak, ha nincs okuk",
+       "találkozni. Nekünk az edzőterem az, szinte minden nap."
+      ]
+     }
+    },
+    {
+     "id": "t4",
+     "boite": [
+      347,
+      966,
+      67,
+      38
+     ],
+     "lignes": [
+      [
+       347,
+       966,
+       67,
+       38
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0f120e",
+     "fond": "#ebf2eb",
+     "libre": [
+      347,
+      414
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t5",
+     "boite": [
+      441,
+      1055,
+      199,
+      35
+     ],
+     "lignes": [
+      [
+       441,
+       1055,
+       199,
+       35
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#333832",
+     "fond": "#ebf2eb",
+     "libre": [
+      6,
+      1073
+     ],
+     "probable": "texte",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t6",
+     "boite": [
+      371,
+      1248,
+      8,
+      9
+     ],
+     "lignes": [
+      [
+       371,
+       1248,
+       8,
+       9
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#1f85ee",
+     "libre": [
+      371,
+      379
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "t7",
+     "boite": [
+      388,
+      1248,
+      29,
+      16
+     ],
+     "lignes": [
+      [
+       388,
+       1248,
+       29,
+       16
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#000000",
+     "fond": "#0f84fb",
+     "libre": [
+      388,
+      417
+     ],
+     "probable": "autre",
+     "action": "garder",
+     "en": [],
+     "textes": {}
+    },
+    {
+     "id": "e1",
+     "boite": [
+      110,
+      960,
+      860,
+      380
+     ],
+     "lignes": [
+      [
+       110,
+       960,
+       860,
+       40
+      ],
+      [
+       110,
+       1000,
+       860,
+       40
+      ],
+      [
+       110,
+       1040,
+       860,
+       40
+      ],
+      [
+       110,
+       1080,
+       860,
+       40
+      ],
+      [
+       110,
+       1120,
+       860,
+       40
+      ],
+      [
+       110,
+       1160,
+       860,
+       40
+      ],
+      [
+       110,
+       1200,
+       860,
+       40
+      ],
+      [
+       110,
+       1240,
+       860,
+       40
+      ],
+      [
+       110,
+       1280,
+       860,
+       40
+      ],
+      [
+       110,
+       1320,
+       860,
+       20
+      ]
+     ],
+     "alignement": "centre",
+     "couleur": "#0e120d",
+     "fond": "#ebf2eb",
+     "libre": [
+      0,
+      1080
+     ],
+     "probable": "autre",
+     "action": "effacer",
+     "en": [],
+     "textes": {}
+    }
+   ]
+  }
+ ],
+ "notes": "10/12, mode carrousel @motivationwithbasalt : 7 slides refaites + la slide Sophia en 5e (position 4.5, fond de la slide 3, pastille A). Slide S+ : « 6 days this week », « my fave app », leur carte et leur widget effacés. Pas d'étude citée sur les slides ; les affirmations suivent Liu et al. 2023 (JPSP, recevoir un message inattendu), Kumar & Epley 2021 (JEPG, appeler plutôt qu'écrire). Langues en, it, tr, pl, hu."
+}

@@ -1,0 +1,546 @@
+{
+ "id": "aw-038",
+ "source": {
+  "url": "https://www.tiktok.com/@lm00s/photo/7701001060453715232",
+  "vues": 36100,
+  "publie_le": "2026-10-26",
+  "accroche": "wellnessmaxxing (collage, légende : « these and there’s so much more »)"
+ },
+ "titre": {
+  "en": "wellnessmaxxing: the little habits i never skip",
+  "fr": "wellnessmaxxing : les petites habitudes que je ne saute jamais",
+  "de": "wellnessmaxxing: die kleinen gewohnheiten, die ich nie auslasse",
+  "it": "wellnessmaxxing: le piccole abitudini che non salto mai",
+  "hu": "wellnessmaxxing: a kis szokások, amiket sosem hagyok ki",
+  "ro": "wellnessmaxxing: micile obiceiuri pe care nu le sar niciodată",
+  "el": "wellnessmaxxing: οι μικρές συνήθειες που δεν παραλείπω ποτέ"
+ },
+ "legendes": {
+  "en": "and there's so much more 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "fr": "et il y en a tellement d'autres 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "de": "und es gibt noch so viel mehr 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "it": "e ce ne sono tantissime altre 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "hu": "és van még rengeteg 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "ro": "și mai sunt atâtea 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare",
+  "el": "και υπάρχουν τόσες ακόμα 🐝 #wellness #wellnessmaxxing #healthyhabits #thatgirl #selfcare"
+ },
+ "musique": {
+  "titre": "save a prayer",
+  "url": "https://www.tiktok.com/music/save-a-prayer-7676605388539693838"
+ },
+ "notes": "Remake d'un post prouvé du compte modèle @lm00s (ajouté à la liste ; règle du 6/12 ; voie 2, ROUTINE §5.7 : rien à déclarer, le lien du post en source) : son collage « wellnessmaxxing » (36,1 k, 26/10, 1 slide, le 1er de la liste RÉCENT). Format à nous (AGENT : son accroche et sa promesse, nos images, nos mots) : son collage d'objets devient une liste d'habitudes façon notes en 7 slides ; on garde ses items (les jambes contre le mur, pas de réseaux après 22 h, la taie en soie, le brossage à sec, des soirées calmes avec lecture ou journal) ; sans ses produits de marque ni son livre ; la slide Calyra en 5e (V22 : savoir ce qu'il y a dans son assiette, pas un régime). Aucun fait chiffré ni promesse santé (pas de « débloat » ni de circulation). Écrire la to-do du lendemain : Scullin et al., Journal of Experimental Psychology: General 2018 (endormissement plus rapide). Photos : banque de l'OS, aucune des siennes, sans célébrité, ni visage mis en avant, ni marque lisible.",
+ "banque": {
+  "images/banque/wm-couv-a.jpg": "1d2358c3-af86-45b9-b91c-76d4ca3097b5",
+  "images/banque/wm-couv-b.jpg": "1611c235-b5ca-4735-a072-6914bae67d71",
+  "images/banque/wm-jambes.jpg": "1b7a9e5d-ba80-49ec-8110-9c64a692ee4a",
+  "images/banque/wm-tel.jpg": "158a0bb0-cb38-4a30-a239-7fa2d732fcd5",
+  "images/banque/wm-oreiller.jpg": "0392cbc5-19dd-49fe-a342-8977e309f27b",
+  "images/banque/repas-38.jpg": "0027a345-6282-4727-af48-9632fc45cb9d",
+  "images/banque/wm-brosse.jpg": "00f3b047-5a0e-4d34-aab9-1e6568761650",
+  "images/banque/wm-carnet.jpg": "d7002977-940b-42e9-bb74-ed5bac9a78dc"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photos": [
+    "images/banque/wm-couv-a.jpg",
+    "images/banque/wm-couv-b.jpg"
+   ],
+   "en": {
+    "titre": "wellnessmaxxing: the little habits i never skip",
+    "note": "(that actually work)"
+   },
+   "fr": {
+    "titre": "wellnessmaxxing : les petites habitudes que je ne saute jamais",
+    "note": "(qui marchent vraiment)"
+   },
+   "de": {
+    "titre": "wellnessmaxxing: die kleinen gewohnheiten, die ich nie auslasse",
+    "note": "(die wirklich funktionieren)"
+   },
+   "it": {
+    "titre": "wellnessmaxxing: le piccole abitudini che non salto mai",
+    "note": "(che funzionano davvero)"
+   },
+   "hu": {
+    "titre": "wellnessmaxxing: a kis szokások, amiket sosem hagyok ki",
+    "note": "(amik tényleg működnek)"
+   },
+   "ro": {
+    "titre": "wellnessmaxxing: micile obiceiuri pe care nu le sar niciodată",
+    "note": "(care chiar funcționează)"
+   },
+   "el": {
+    "titre": "wellnessmaxxing: οι μικρές συνήθειες που δεν παραλείπω ποτέ",
+    "note": "(που πραγματικά δουλεύουν)"
+   },
+   "cadrage": [
+    {
+     "y": 1
+    },
+    {}
+   ]
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wm-jambes.jpg",
+   "en": {
+    "titre": "_legs up the wall_, 5 minutes",
+    "intro": "before bed, _lights low_",
+    "paragraphes": [
+     "the easiest way to slow down _after a long day_",
+     "slow breaths, _phone away_"
+    ],
+    "chute": "feet up, _mind off_"
+   },
+   "fr": {
+    "titre": "_les jambes contre le mur_, 5 minutes",
+    "intro": "avant de dormir, _lumière tamisée_",
+    "paragraphes": [
+     "le moyen le plus simple de ralentir _après une longue journée_",
+     "respiration lente, _téléphone loin_"
+    ],
+    "chute": "pieds en l'air, _tête au repos_"
+   },
+   "de": {
+    "titre": "_beine an die wand_, 5 minuten",
+    "intro": "vor dem schlafen, _gedimmtes licht_",
+    "paragraphes": [
+     "der einfachste weg, _nach einem langen tag_ runterzufahren",
+     "langsam atmen, _handy weg_"
+    ],
+    "chute": "füße hoch, _kopf aus_"
+   },
+   "it": {
+    "titre": "_gambe al muro_, 5 minuti",
+    "intro": "prima di dormire, _luci basse_",
+    "paragraphes": [
+     "il modo più semplice per rallentare _dopo una lunga giornata_",
+     "respiri lenti, _telefono lontano_"
+    ],
+    "chute": "piedi su, _mente spenta_"
+   },
+   "hu": {
+    "titre": "_lábak fel a falra_, 5 perc",
+    "intro": "lefekvés előtt, _tompa fénynél_",
+    "paragraphes": [
+     "a legegyszerűbb módja, hogy lelassíts _egy hosszú nap után_",
+     "lassú légzés, _telefon el_"
+    ],
+    "chute": "lábak fel, _fej ki_"
+   },
+   "ro": {
+    "titre": "_picioarele pe perete_, 5 minute",
+    "intro": "înainte de culcare, _lumină slabă_",
+    "paragraphes": [
+     "cel mai simplu mod de a încetini _după o zi lungă_",
+     "respirații lente, _telefonul departe_"
+    ],
+    "chute": "picioarele sus, _mintea liberă_"
+   },
+   "el": {
+    "titre": "_πόδια στον τοίχο_, 5 λεπτά",
+    "intro": "πριν τον ύπνο, _χαμηλό φως_",
+    "paragraphes": [
+     "ο πιο εύκολος τρόπος να χαλαρώσεις _μετά από μια μεγάλη μέρα_",
+     "αργές ανάσες, _κινητό μακριά_"
+    ],
+    "chute": "πόδια πάνω, _μυαλό off_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wm-tel.jpg",
+   "en": {
+    "titre": "no social media _after 10pm_",
+    "intro": "do not disturb, _on autopilot_",
+    "paragraphes": [
+     "the late scroll is what kept me _up way too long_",
+     "an alarm, _not an app_"
+    ],
+    "chute": "log off, _wind down_"
+   },
+   "fr": {
+    "titre": "pas de réseaux _après 22 h_",
+    "intro": "ne pas déranger, _en automatique_",
+    "paragraphes": [
+     "c'est le scroll de fin de soirée qui me gardait _éveillée bien trop tard_",
+     "un réveil, _pas une appli_"
+    ],
+    "chute": "déconnecte, _décompresse_"
+   },
+   "de": {
+    "titre": "kein social media _nach 22 uhr_",
+    "intro": "nicht stören, _automatisch_",
+    "paragraphes": [
+     "das späte scrollen hat mich _viel zu lange wach_ gehalten",
+     "ein wecker, _keine app_"
+    ],
+    "chute": "ausloggen, _runterkommen_"
+   },
+   "it": {
+    "titre": "niente social _dopo le 22_",
+    "intro": "non disturbare, _in automatico_",
+    "paragraphes": [
+     "lo scroll serale era ciò che mi teneva _sveglia troppo a lungo_",
+     "una sveglia, _non un'app_"
+    ],
+    "chute": "disconnettiti, _rilassati_"
+   },
+   "hu": {
+    "titre": "semmi közösségi média _este 10 után_",
+    "intro": "ne zavarjanak, _automatikusan_",
+    "paragraphes": [
+     "a késő esti görgetés tartott ébren _túl sokáig_",
+     "egy ébresztő, _nem egy app_"
+    ],
+    "chute": "jelentkezz ki, _lazíts_"
+   },
+   "ro": {
+    "titre": "fără social media _după ora 22_",
+    "intro": "nu deranjați, _pe pilot automat_",
+    "paragraphes": [
+     "scroll-ul de seară mă ținea _trează mult prea mult_",
+     "o alarmă, _nu o aplicație_"
+    ],
+    "chute": "deconectează-te, _relaxează-te_"
+   },
+   "el": {
+    "titre": "καθόλου social _μετά τις 10_",
+    "intro": "μην ενοχλείτε, _αυτόματα_",
+    "paragraphes": [
+     "το βραδινό scroll με κρατούσε _ξύπνια πολύ περισσότερο_",
+     "ένα ξυπνητήρι, _όχι μια εφαρμογή_"
+    ],
+    "chute": "αποσυνδέσου, _χαλάρωσε_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wm-oreiller.jpg",
+   "en": {
+    "titre": "a _silk_ pillowcase",
+    "intro": "the softest upgrade _for your bed_",
+    "paragraphes": [
+     "smoother on your hair and _so nice on your skin_",
+     "wash it _every week_"
+    ],
+    "chute": "small swap, _soft mornings_"
+   },
+   "fr": {
+    "titre": "une taie _en soie_",
+    "intro": "l'upgrade le plus doux _pour ton lit_",
+    "paragraphes": [
+     "plus douce pour tes cheveux et _tellement agréable sur la peau_",
+     "lavée _chaque semaine_"
+    ],
+    "chute": "petit changement, _matins tout doux_"
+   },
+   "de": {
+    "titre": "ein kissenbezug _aus seide_",
+    "intro": "das weichste upgrade _für dein bett_",
+    "paragraphes": [
+     "sanfter zu deinen haaren und _so angenehm auf der haut_",
+     "jede woche _waschen_"
+    ],
+    "chute": "kleiner tausch, _sanfte morgen_"
+   },
+   "it": {
+    "titre": "una federa _di seta_",
+    "intro": "l'upgrade più morbido _per il tuo letto_",
+    "paragraphes": [
+     "più delicata sui capelli e _così piacevole sulla pelle_",
+     "lavata _ogni settimana_"
+    ],
+    "chute": "piccolo cambio, _mattine morbide_"
+   },
+   "hu": {
+    "titre": "egy _selyem_ párnahuzat",
+    "intro": "a legpuhább fejlesztés _az ágyadnak_",
+    "paragraphes": [
+     "kíméletesebb a hajadhoz és _olyan jó a bőrnek_",
+     "mosd ki _minden héten_"
+    ],
+    "chute": "kis csere, _puha reggelek_"
+   },
+   "ro": {
+    "titre": "o față de pernă _din mătase_",
+    "intro": "cel mai moale upgrade _pentru patul tău_",
+    "paragraphes": [
+     "mai blândă cu părul și _atât de plăcută pe piele_",
+     "spălată _în fiecare săptămână_"
+    ],
+    "chute": "o schimbare mică, _dimineți moi_"
+   },
+   "el": {
+    "titre": "μια _μεταξωτή_ μαξιλαροθήκη",
+    "intro": "η πιο απαλή αναβάθμιση _για το κρεβάτι σου_",
+    "paragraphes": [
+     "πιο ήπια για τα μαλλιά και _τόσο ωραία στο δέρμα_",
+     "πλύσ' την _κάθε εβδομάδα_"
+    ],
+    "chute": "μικρή αλλαγή, _απαλά πρωινά_"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-38.jpg",
+   "en": {
+    "titre": "knowing _what's on my plate_",
+    "intro": "not a diet, _just awareness_",
+    "paragraphes": [
+     "eggs, avocado and greens keep me full _for hours_",
+     "my tip: one photo in the Calyra app shows me _the calories and macros_ of my bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "the app:",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "fr": {
+    "titre": "savoir _ce qu'il y a dans mon assiette_",
+    "intro": "pas un régime, _juste savoir_",
+    "paragraphes": [
+     "œufs, avocat et verdure me calent _pendant des heures_",
+     "mon tip : une photo dans l'appli Calyra me montre _les calories et macros_ de mon bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'appli :",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "de": {
+    "titre": "wissen, _was auf meinem teller ist_",
+    "intro": "keine diät, _nur bewusstsein_",
+    "paragraphes": [
+     "eier, avocado und grünzeug halten mich _stundenlang satt_",
+     "mein tipp: ein foto in der Calyra-App zeigt mir _die kalorien und makros_ meiner bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "die app:",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "it": {
+    "titre": "sapere _cosa c'è nel mio piatto_",
+    "intro": "non una dieta, _solo consapevolezza_",
+    "paragraphes": [
+     "uova, avocado e verdure mi saziano _per ore_",
+     "il mio tip: una foto nell'app Calyra mi mostra _calorie e macro_ della mia bowl"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "l'app:",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "hu": {
+    "titre": "tudni, _mi van a tányéromon_",
+    "intro": "nem diéta, _csak tudatosság_",
+    "paragraphes": [
+     "tojás, avokádó és zöldek _órákig jóllakatnak_",
+     "a tippem: egy fotó a Calyra alkalmazásban megmutatja _a tálam kalóriáit és makróit_"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "az app:",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "ro": {
+    "titre": "să știu _ce am în farfurie_",
+    "intro": "nu o dietă, _doar conștientizare_",
+    "paragraphes": [
+     "ouăle, avocado și verdețurile mă țin sătulă _ore întregi_",
+     "sfatul meu: o poză în aplicația Calyra îmi arată _caloriile și macro-urile_ din bol"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "aplicația:",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "el": {
+    "titre": "να ξέρω _τι έχει το πιάτο μου_",
+    "intro": "όχι δίαιτα, _απλώς επίγνωση_",
+    "paragraphes": [
+     "αυγά, αβοκάντο και πράσινα με χορταίνουν _για ώρες_",
+     "το tip μου: μία φωτο στην εφαρμογή Calyra μού δείχνει _θερμίδες και macros_ του μπολ μου"
+    ],
+    "appli": "Calyra",
+    "sous": "Calorie tracker by photo",
+    "legende": "η εφαρμογή:",
+    "carte": {
+     "calories": "Θερμίδες",
+     "proteines": "Πρωτεΐνες",
+     "lipides": "Λιπαρά",
+     "glucides": "Υδατάνθρακες"
+    }
+   },
+   "cadrage": {
+    "x": 0.75
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wm-brosse.jpg",
+   "en": {
+    "titre": "_dry brushing_ before the shower",
+    "intro": "2 minutes, _feet to shoulders_",
+    "paragraphes": [
+     "gentle strokes wake up your skin _before the warm water_",
+     "a soft brush, _never hard_"
+    ],
+    "chute": "brush, rinse, _glow_"
+   },
+   "fr": {
+    "titre": "le _brossage à sec_ avant la douche",
+    "intro": "2 minutes, _des pieds aux épaules_",
+    "paragraphes": [
+     "des gestes doux réveillent ta peau _avant l'eau chaude_",
+     "une brosse douce, _jamais dure_"
+    ],
+    "chute": "brosse, rince, _brille_"
+   },
+   "de": {
+    "titre": "_trockenbürsten_ vor der dusche",
+    "intro": "2 minuten, _von füßen bis schultern_",
+    "paragraphes": [
+     "sanfte striche wecken deine haut _vor dem warmen wasser_",
+     "eine weiche bürste, _nie hart_"
+    ],
+    "chute": "bürsten, abspülen, _strahlen_"
+   },
+   "it": {
+    "titre": "il _dry brushing_ prima della doccia",
+    "intro": "2 minuti, _dai piedi alle spalle_",
+    "paragraphes": [
+     "movimenti delicati svegliano la pelle _prima dell'acqua calda_",
+     "una spazzola morbida, _mai dura_"
+    ],
+    "chute": "spazzola, sciacqua, _brilla_"
+   },
+   "hu": {
+    "titre": "_száraz kefézés_ zuhany előtt",
+    "intro": "2 perc, _a lábfejtől a vállig_",
+    "paragraphes": [
+     "gyengéd mozdulatok ébresztik a bőröd _a meleg víz előtt_",
+     "puha kefe, _sosem kemény_"
+    ],
+    "chute": "kefélj, öblíts, _ragyogj_"
+   },
+   "ro": {
+    "titre": "_periajul uscat_ înainte de duș",
+    "intro": "2 minute, _de la picioare la umeri_",
+    "paragraphes": [
+     "mișcările blânde îți trezesc pielea _înainte de apa caldă_",
+     "o perie moale, _niciodată aspră_"
+    ],
+    "chute": "perie, clătire, _strălucire_"
+   },
+   "el": {
+    "titre": "_ξηρό βούρτσισμα_ πριν το ντους",
+    "intro": "2 λεπτά, _από τα πόδια ως τους ώμους_",
+    "paragraphes": [
+     "απαλές κινήσεις ξυπνούν το δέρμα σου _πριν το ζεστό νερό_",
+     "μαλακή βούρτσα, _ποτέ σκληρή_"
+    ],
+    "chute": "βούρτσα, ξέβγαλμα, _λάμψη_"
+   }
+  },
+  {
+   "type": "habitude",
+   "photo": "images/banque/wm-carnet.jpg",
+   "en": {
+    "titre": "_low stimulation_ evenings",
+    "intro": "reading or journaling, _no screens_",
+    "paragraphes": [
+     "writing tomorrow's to-do list helps me _stop thinking about it in bed_",
+     "one page, _that's enough_"
+    ],
+    "chute": "quiet hands, _quiet head_"
+   },
+   "fr": {
+    "titre": "des soirées _calmes_",
+    "intro": "lecture ou journal, _sans écran_",
+    "paragraphes": [
+     "écrire la to-do de demain m'aide à _ne plus y penser au lit_",
+     "une page, _ça suffit_"
+    ],
+    "chute": "mains calmes, _tête calme_"
+   },
+   "de": {
+    "titre": "_reizarme_ abende",
+    "intro": "lesen oder journaling, _keine bildschirme_",
+    "paragraphes": [
+     "die to-do-liste für morgen aufzuschreiben hilft mir, _im bett nicht mehr daran zu denken_",
+     "eine seite, _das reicht_"
+    ],
+    "chute": "ruhige hände, _ruhiger kopf_"
+   },
+   "it": {
+    "titre": "serate _a bassa stimolazione_",
+    "intro": "lettura o journaling, _niente schermi_",
+    "paragraphes": [
+     "scrivere la to-do di domani mi aiuta a _non pensarci più a letto_",
+     "una pagina, _basta così_"
+    ],
+    "chute": "mani calme, _testa calma_"
+   },
+   "hu": {
+    "titre": "_ingerszegény_ esték",
+    "intro": "olvasás vagy naplóírás, _képernyő nélkül_",
+    "paragraphes": [
+     "ha leírom a holnapi teendőket, _az ágyban már nem azon jár az agyam_",
+     "egy oldal, _ennyi elég_"
+    ],
+    "chute": "nyugodt kéz, _nyugodt fej_"
+   },
+   "ro": {
+    "titre": "seri _liniștite_",
+    "intro": "citit sau jurnal, _fără ecrane_",
+    "paragraphes": [
+     "să scriu lista de mâine mă ajută _să nu mă mai gândesc la ea în pat_",
+     "o pagină, _e de ajuns_"
+    ],
+    "chute": "mâini liniștite, _minte liniștită_"
+   },
+   "el": {
+    "titre": "βράδια _χωρίς πολλά ερεθίσματα_",
+    "intro": "διάβασμα ή journaling, _χωρίς οθόνες_",
+    "paragraphes": [
+     "όταν γράφω τη λίστα του αύριο, _δεν τη σκέφτομαι στο κρεβάτι_",
+     "μία σελίδα, _φτάνει_"
+    ],
+    "chute": "ήρεμα χέρια, _ήρεμο μυαλό_"
+   }
+  }
+ ]
+}

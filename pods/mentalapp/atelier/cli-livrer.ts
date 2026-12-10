@@ -40,7 +40,9 @@ const bilan: string[] = [];
 const decks: Record<string, { hashtags: string; slides: { position: number; jpeg_base64: string; position_sophia?: true }[] }> = {};
 for (const langue of langues) {
   // Une langue n'est livrée que si tous ses textes sont écrits.
-  const manque = t.slides.flatMap((s) => s.blocs.filter((b) => b.action === "traduire" && !lignesDe(b, langue)).map((b) => `#${s.position} ${b.id}`));
+  // (La légende de l'élément Sophia vient d'atelier/app.ts, pas de la transcription.)
+  const estLegendeApp = (pos: number, b: { id: string }) => pos === t.app!.position && b.id === t.app!.legende;
+  const manque = t.slides.flatMap((s) => s.blocs.filter((b) => b.action === "traduire" && !estLegendeApp(s.position, b) && !lignesDe(b, langue)).map((b) => `#${s.position} ${b.id}`));
   if (manque.length) {
     bilan.push(`${langue} : ignorée, textes manquants (${manque.join(", ")})`);
     continue;
@@ -51,11 +53,13 @@ for (const langue of langues) {
   }
   const slides = [];
   for (const s of [...t.slides].sort((a, b) => a.position - b.position)) {
-    const r = await rendreSlide(`sources/${id}/${s.position}.jpg`, t, s.position, langue, icone);
+    const r = await rendreSlide(`sources/${id}/${s.source ?? s.position}.jpg`, t, s.position, langue, icone);
     const restes = metadonneesRestantes(r.jpeg);
     if (restes.length) throw new Error(`${langue} #${s.position} : métadonnées ${restes.join(", ")}`);
     bilan.push(...r.avertissements.map((a) => `  ⚠ ${a}`));
-    slides.push({ position: s.position, jpeg_base64: r.jpeg.toString("base64"), ...(s.position === t.app.position ? { position_sophia: true as const } : {}) });
+    // Positions renumérotées 1…n : une slide insérée (la slide Sophia d'un
+    // carrousel de @motivationwithbasalt, position 4.5) part à sa place.
+    slides.push({ position: slides.length + 1, jpeg_base64: r.jpeg.toString("base64"), ...(s.position === t.app.position ? { position_sophia: true as const } : {}) });
   }
   decks[langue] = { hashtags: t.legendes[langue]!, slides };
 }

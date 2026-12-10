@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { appeler, capterSource, garderJeton, lireJeton, type Moi, type PaysPaie } from "./api";
-import { chargerLangue, estRtl, langueChargee, langueInitiale, LANGUES, traducteur } from "./i18n";
+import { chargerLangue, estRtl, garderLangueChoisie, langueChargee, langueInitiale, LANGUES, traducteur } from "./i18n";
 import { Logo } from "./Logo";
 import Arrivee from "./pages/Arrivee";
 import { effacerBrouillon } from "./brouillon";
@@ -74,8 +74,12 @@ export default function App() {
 
 function Site() {
   const [langue, setLangueAffichee] = useState(langueInitiale);
-  /** Changer de langue : le fichier de la langue est chargé d'abord, puis la page bascule d'un coup. */
+  /**
+   * Changer de langue (choix à la main, gardé : il passe avant la langue du pays) : le fichier de la langue est
+   * chargé d'abord, puis la page bascule d'un coup.
+   */
   const setLangue = (code: string) => {
+    garderLangueChoisie(code);
     if (langueChargee(code)) return setLangueAffichee(code);
     chargerLangue(code).then(() => setLangueAffichee(code));
   };
@@ -167,11 +171,6 @@ function Site() {
   useEffect(() => {
     document.documentElement.lang = langue;
     document.documentElement.dir = estRtl(langue) ? "rtl" : "ltr";
-    try {
-      localStorage.setItem("join_langue", langue);
-    } catch {
-      // stockage indisponible
-    }
   }, [langue]);
 
   useEffect(() => {
@@ -242,10 +241,10 @@ function Site() {
 
       {ecran === "arrivee" && (
         <Arrivee t={t} langue={langue} pays={pays} onPostuler={postuler}
-          faq={<Faq t={t} onContrat={() => aller("modele")} onPrivacy={() => aller("privacy")} />} />
+          faq={<Faq t={t} langue={langue} pays={pays} onContrat={() => aller("modele")} onPrivacy={() => aller("privacy")} />} />
       )}
       {ecran === "faq" && (
-        <main className="page"><Faq t={t} onContrat={() => aller("modele")} onPrivacy={() => aller("privacy")} /></main>
+        <main className="page"><Faq t={t} langue={langue} pays={pays} onContrat={() => aller("modele")} onPrivacy={() => aller("privacy")} /></main>
       )}
       {ecran === "modele" && <Modele t={t} langue={langue} pays={pays} onPostuler={postuler} />}
       {ecran === "presentation" && (

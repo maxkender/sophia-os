@@ -60,7 +60,7 @@ export type Bloc =
   /** Sa couverture : sa photo `de`, recopiée, puis la légende `id` alignée à droite sous elle. */
   | { type: "couverture"; de: Box; id?: string }
   /** Une rangée : sa photo `de` recopiée à son x, et le texte `id` à côté (colonne). */
-  | { type: "rangee"; de: Box; id: string; cote: "gauche" | "droite" }
+  | { type: "rangee"; de: Box; id: string; cote: "gauche" | "droite"; largeur?: number }
   /** SA slide d'appli devenue la slide Artura : deux œuvres, leurs légendes, la phrase, la carte App Store. */
   | { type: "artura"; oeuvres: [string, string]; legendes: [string, string]; texte: string };
 export type Slide = {
@@ -269,7 +269,7 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, qualite 
       ctx.drawImage(sienne, sx - MARGE, sy - MARGE, w + 2 * MARGE, h + 2 * MARGE, sx - MARGE, y - MARGE, w + 2 * MARGE, h + 2 * MARGE);
       // La colonne : 22 px entre elle et sa photo, jusqu'au bord de ses textes.
       const x = b.cote === "droite" ? s.x : sx + w + 22;
-      const largeur = b.cote === "droite" ? sx - 22 - s.x : L - s.x - x;
+      const largeur = b.largeur ?? (b.cote === "droite" ? sx - 22 - s.x : L - s.x - x);
       const lignes = couper(ctx, lire(b.id), M.texte.taille, largeur);
       lignes.forEach((l, i) => ecrire(ctx, l, x, y + M.rangeeBase + i * M.texte.pas, M.texte.taille));
       const fin = y + M.rangeeBase + (lignes.length - 1) * M.texte.pas;

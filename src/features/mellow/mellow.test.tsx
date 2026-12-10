@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
@@ -12,7 +12,7 @@ vi.mock("@/features/onboarding/BoutonDeclarer", () => ({ BoutonDeclarer: ({ libe
 import i18n from "@/locales";
 import { commentCaMarche } from "@/features/parrainageEmail/BlocParrainer";
 import { ecransPour } from "@/features/onboarding/contenu";
-import { VueGetPaidMellow } from "./BlocGetPaidMellow";
+import { BoutonRenvoiMellow, VueGetPaidMellow } from "./BlocGetPaidMellow";
 import { VueChecklistMellow } from "./ChecklistMellow";
 import { PaiementsMellow } from "./PaiementsMellow";
 import {
@@ -105,7 +105,13 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
     expect(screen.getByTestId("probleme-mellow").getAttribute("href")).toBe("/createur/help?mellow=invitation");
     expect(screen.getByText(/paid every Monday through Mellow/)).toBeTruthy();
     expect(screen.queryByTestId("mellow-excuse")).toBeNull();
-    expect(screen.getByTestId("mellow-support").textContent).toContain("support@mellow.io");
+    // 10/12 (Max) : un nouveau posteur : une seule consigne de contact (Help), rien sur des semaines « déjà faites ».
+    expect(screen.queryByTestId("mellow-support")).toBeNull();
+    expect(document.body.textContent).not.toMatch(/already done|support@mellow\.io/);
+    // Hongrie : l'adóazonosító jel, jamais « pas besoin d'être indépendant ».
+    expect(screen.getByTestId("mellow-demande").textContent).toContain("adóazonosító jel");
+    expect(screen.getByTestId("mellow-demande").textContent).not.toMatch(/self-employed|company/);
+    expect(screen.getByTestId("renvoyer-invitation-mellow").textContent).toBe("Resend my Mellow invitation");
     expect(document.body.textContent).not.toMatch(/Ruul/);
     expect(document.body.textContent?.match(INTERDITS)?.[0]).toBeUndefined();
   });
@@ -115,6 +121,38 @@ describe("03/12 : Mellow, le bloc « Get paid »", () => {
     expect(screen.getAllByText(/serious problem with our payment contractor/)).toHaveLength(1);
     expect(screen.getByTestId("mellow-excuse").textContent).toMatch(/kept and paid on Mellow\./);
     expect(screen.getByTestId("mellow-excuse").textContent).not.toMatch(/performance/i);
+    // Les anciens gardent leurs lignes (support Mellow, semaines déjà faites), sans la ligne des nouveaux.
+    expect(screen.getByTestId("mellow-support").textContent).toContain("support@mellow.io");
+    expect(screen.queryByTestId("mellow-demande")).toBeNull();
+  });
+
+  it("10/12 : un nouveau hors de Hongrie : numéro fiscal, pas besoin d'être indépendant, Visa / Mastercard", () => {
+    avec(<VueGetPaidMellow m={{ ...base, pays: "RO" }} />);
+    const t = screen.getByTestId("mellow-demande").textContent ?? "";
+    expect(t).toMatch(/national ID number/);
+    expect(t).toMatch(/don't need to be self-employed or to have a company/);
+    expect(t).toMatch(/Visa or Mastercard/);
+  });
+
+  it("10/12 : « Resend my Mellow invitation » : un clic, la réponse, puis le bouton reste grisé", async () => {
+    const renvoyer = vi.fn().mockResolvedValue({ etat: "renvoye", email: "alex@example.com" });
+    avec(<BoutonRenvoiMellow renvoyer={renvoyer} />);
+    fireEvent.click(screen.getByTestId("renvoyer-invitation-mellow"));
+    await waitFor(() => expect(screen.getByTestId("renvoi-mellow-resultat").textContent).toContain("alex@example.com"));
+    expect(renvoyer).toHaveBeenCalledTimes(1);
+    expect(screen.getByTestId("renvoi-mellow-resultat").getAttribute("data-etat")).toBe("renvoye");
+    expect((screen.getByTestId("renvoyer-invitation-mellow") as HTMLButtonElement).disabled).toBe(true);
+    expect(document.body.textContent?.match(INTERDITS)?.[0]).toBeUndefined();
+  });
+
+  it("10/12 : renvoi déjà fait il y a moins d'une heure, ou impossible : la phrase (Help), jamais d'erreur brute", async () => {
+    const { unmount } = avec(<BoutonRenvoiMellow renvoyer={vi.fn().mockResolvedValue({ etat: "attendre", email: null })} />);
+    fireEvent.click(screen.getByTestId("renvoyer-invitation-mellow"));
+    await waitFor(() => expect(screen.getByTestId("renvoi-mellow-resultat").textContent).toMatch(/less than an hour ago/));
+    unmount();
+    avec(<BoutonRenvoiMellow renvoyer={vi.fn().mockResolvedValue({ etat: "equipe", email: null })} />);
+    fireEvent.click(screen.getByTestId("renvoyer-invitation-mellow"));
+    await waitFor(() => expect(screen.getByTestId("renvoi-mellow-resultat").textContent).toMatch(/Click Help/));
   });
 
   it("03/12 : traduit par le serveur (langue du posteur) : ses textes, {email} et la ligne fiscale traduite", () => {

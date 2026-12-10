@@ -12,6 +12,8 @@ import { assert, assertEquals, assertRejects, assertStringIncludes } from "jsr:@
 import {
   analyserSophiaBase,
   assurerDeckApplication,
+  poserSlideFin,
+  REFUS_FIN_DEUX_PUBS,
   construireDeckPlace,
   imposeeEstConcurrente,
   motifConcurrenceRefusee,
@@ -38,6 +40,8 @@ interface Options {
   courseInsertion?: Ligne;
   /** La lecture des labels du contenu (pour l'angle) tombe en panne. */
   anglesEnPanne?: boolean;
+  /** 1078 : la réponse de `fin_app_slide` (absente : aucune RPC de slide de fin attendue). */
+  slideFin?: Ligne;
 }
 
 /**
@@ -142,7 +146,13 @@ function fauxClient(tables: Record<string, Ligne[]>, ecritures: Ecriture[], opts
   };
 
   // La traduction lit le bloc des corrections natives (0630) par une RPC : aucun ici.
-  const rpc = () => Promise.resolve({ data: null, error: null });
+  const rpc = (nom: string, args: Ligne) => {
+    if (nom === "fin_app_slide") {
+      ecritures.push({ table: "rpc:fin_app_slide", op: "update", valeurs: args });
+      return Promise.resolve({ data: opts.slideFin ?? { applicable: false }, error: null });
+    }
+    return Promise.resolve({ data: null, error: null });
+  };
   // deno-lint-ignore no-explicit-any
   return { from, rpc } as any;
 }
@@ -553,6 +563,7 @@ Deno.test("cuisson en langue cible : base traduite dans slides_base, deck placé
     bestIndex: 0,
     chosenPosition: 4,
     positionImposee: undefined,
+    imposeeConcurrente: false,
     prompt_cle: "placement_unswipe",
   });
   aucuneEcritureDeSlides(ecritures);
@@ -1393,4 +1404,126 @@ Deno.test("vidéo en cache : hashtags tirés de la base de la langue (la seule s
   assertEquals(prompts.length, 1);
   assertStringIncludes(prompts[0], "Bibliothek");
   assert(!prompts[0].includes("Artura"));
+});
+
+// ---------------------------------------------------------------------------
+// 1078 : la slide de fin de l'application, cochée « remplacer » ou « ajouter ».
+// ---------------------------------------------------------------------------
+
+const FIN = { applicable: true, modele_id: "m-bol", variante: "telephone", media_id: "media-fin-fr", reference_url: "https://x/ref-bol.png" };
+
+const lignesSansFin = (e: Ecriture[]) => e.filter((x) => x.table !== "rpc:fin_app_slide");
+
+Deno.test("slide de fin : ajoutée après la dernière slide, écrite par le placement, avec l'image et l'exemple de la banque", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde();
+  (tables.contenus[0] as Ligne).fin_app_choix = "remplacer";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures, { slideFin: FIN }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat.statut, "pret");
+  if (resultat.statut !== "pret") return;
+  // La base garde ses 4 slides (la dernière a été retirée au cochage, avant l'import), la 5e est la slide de fin.
+  assertEquals(resultat.slides.map((s) => s.position), [1, 2, 3, 4, 5]);
+  assertEquals(resultat.slides.slice(0, 4).map((s) => s.texte_overlay), BASE_FR.map((s) => s.texte_overlay));
+  const fin = resultat.slides[4];
+  assertEquals(fin.position_sophia, true);
+  assertEquals(fin.fin_app, true);
+  assertEquals(fin.media_id, "media-fin-fr");
+  assertEquals(fin.reference_url, "https://x/ref-bol.png");
+  assertStringIncludes(fin.texte_overlay ?? "", "Unswipe");
+  assert(resultat.slides.slice(0, 4).every((s) => !s.position_sophia && !("media_id" in s)));
+  const placement = prompts.find((p) => p.includes("Application à placer"))!;
+  assertStringIncludes(placement, "La slide 5 est une slide AJOUTÉE après la dernière");
+  // La RPC reçoit le contenu, l'application et la langue du deck.
+  assertEquals(ecritures.find((e) => e.table === "rpc:fin_app_slide")?.valeurs, {
+    p_contenu: "c1", p_application: UNSWIPE.id, p_langue: "fr",
+  });
+  // Le deck en cache garde la slide de fin et la trace de son modèle.
+  const cache = tables.contenu_langue_decks.find((d) => d.variante === "unswipe")!;
+  assertEquals((cache.placement as Ligne).slideFin, { modele_id: "m-bol", position: 5 });
+  aucuneEcritureDeSlides(lignesSansFin(ecritures));
+});
+
+Deno.test("slide de fin : pas cochée « remplacer » ou « ajouter » → aucune RPC, deck d'avant", async () => {
+  oublierSondeMultiApp();
+  for (const choix of [null, "rien", "ecarter"]) {
+    const ecritures: Ecriture[] = [];
+    const tables = monde();
+    (tables.contenus[0] as Ligne).fin_app_choix = choix;
+    const { resultat } = await avecGemini(() =>
+      assurerDeckApplication(fauxClient(tables, ecritures, { slideFin: FIN }), "c1", "fr", UNSWIPE)
+    );
+    assertEquals(resultat.statut, "pret");
+    if (resultat.statut !== "pret") continue;
+    assertEquals(resultat.slides.length, 4);
+    assert(resultat.slides.every((s) => !s.fin_app));
+    assert(!ecritures.some((e) => e.table === "rpc:fin_app_slide"));
+  }
+});
+
+Deno.test("slide de fin : une autre slide fait encore une pub (concurrent) → inéligible, sans Gemini", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde({
+    contenu_langues: [{
+      id: "cl-fr", contenu_id: "c1", langue: "fr", hashtags: "#fr1", slides_base: null,
+      slides: [...BASE_FR.slice(0, 3), slide(4, "3. j'utilise opal pour bloquer tiktok")],
+    }],
+  });
+  (tables.contenus[0] as Ligne).fin_app_choix = "ajouter";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, ecritures, { slideFin: FIN }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(resultat, { statut: "ineligible", raison: REFUS_FIN_DEUX_PUBS, cuit: true });
+  assertEquals(prompts.length, 0);
+});
+
+Deno.test("slide de fin absente de la banque dans cette langue → échec sans cache ni cuisson", async () => {
+  oublierSondeMultiApp();
+  const ecritures: Ecriture[] = [];
+  const tables = monde();
+  (tables.contenus[0] as Ligne).fin_app_choix = "ajouter";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(
+      fauxClient(tables, ecritures, { slideFin: { applicable: true, modele_id: "m-bol", erreur: "slide de fin absente en de" } }),
+      "c1", "de", UNSWIPE,
+    )
+  );
+  assertEquals(resultat, { statut: "echec", raison: "slide de fin absente en de", cuit: false });
+  assertEquals(prompts.length, 0);
+  assertEquals(lignesSansFin(ecritures), []);
+});
+
+Deno.test("slide de fin : un deck en cache sans elle est recuit ; avec elle, il suit l'image de la banque", async () => {
+  oublierSondeMultiApp();
+  const deckSansFin = [...BASE_FR.slice(0, 3), slide(4, "3. l'appli Unswipe m'aide", true)];
+  const tables = monde({
+    contenu_langue_decks: [{
+      id: "d1", contenu_langue_id: "cl-fr", variante: "unswipe", statut: "pret", slides: deckSansFin,
+      updated_at: new Date().toISOString(),
+    }],
+  });
+  (tables.contenus[0] as Ligne).fin_app_choix = "ajouter";
+  const { resultat, prompts } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables, [], { slideFin: FIN }), "c1", "fr", UNSWIPE)
+  );
+  assert(prompts.some((p) => p.includes("Application à placer")), "recuit");
+  assertEquals(resultat.statut === "pret" && resultat.slides.at(-1)?.fin_app, true);
+
+  // Deck en cache AVEC la slide de fin : servi tel quel, l'image venant de la banque d'aujourd'hui.
+  const deckAvecFin = poserSlideFin([...BASE_FR, slide(5, "une appli comme Unswipe m'aide", true)], 5, { ...FIN, variante: "telephone", media_id: "ancienne" });
+  const tables2 = monde({
+    contenu_langue_decks: [{
+      id: "d2", contenu_langue_id: "cl-fr", variante: "unswipe", statut: "pret", slides: deckAvecFin,
+      updated_at: new Date().toISOString(),
+    }],
+  });
+  (tables2.contenus[0] as Ligne).fin_app_choix = "ajouter";
+  const { resultat: r2, prompts: p2 } = await avecGemini(() =>
+    assurerDeckApplication(fauxClient(tables2, [], { slideFin: FIN }), "c1", "fr", UNSWIPE)
+  );
+  assertEquals(p2.length, 0);
+  assertEquals(r2.statut === "pret" && r2.slides.at(-1)?.media_id, "media-fin-fr");
 });

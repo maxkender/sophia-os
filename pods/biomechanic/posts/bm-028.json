@@ -1,0 +1,859 @@
+{
+ "id": "bm-028",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695757365949287702",
+  "vues": 83700,
+  "publie_le": "2026-10-12",
+  "accroche": "Hobbies Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "hobbies tierlist for optimal health",
+  "it": "tierlist degli hobby per la salute",
+  "hu": "hobbi tierlist az egészségért",
+  "sr": "tierlista hobija za zdravlje",
+  "ro": "tierlist hobby-uri pentru sănătate",
+  "de": "hobby tierlist für deine gesundheit",
+  "tr": "sağlık için hobi tier listesi"
+ },
+ "legendes": {
+  "en": "which hobby are you picking up? 🎣 #hobbies #health #biohacking #wellness #lifestyle",
+  "it": "quale hobby inizi? 🎣 #hobby #salute #biohacking #benessere #lifestyle",
+  "hu": "melyik hobbit kezded el? 🎣 #hobbi #egészség #biohacking #wellness #életmód",
+  "sr": "koji hobi počinješ? 🎣 #hobi #zdravlje #biohacking #wellness #lifestyle",
+  "ro": "ce hobby îți alegi? 🎣 #hobby #sănătate #biohacking #wellness #lifestyle",
+  "de": "welches hobby fängst du an? 🎣 #hobbys #gesundheit #biohacking #wellness #lifestyle",
+  "tr": "hangi hobiye başlıyorsun? 🎣 #hobi #sağlık #biohacking #wellness #yaşam"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de son « Hobbies Tierlist For Optimal Health (Science based) » (83,7 k vues, 12/10, 13 slides), jamais refait en remake (seulement en full test : bmc-008). Pas de type_bleo : le lien du post en source. 13 slides comme lui ; loisirs, textes et photos à nous, tous différents de bmc-008. Couverture tête, croquis loisirs, jauge CORTISOL. Élément Calyra (slide 11, second A tier) « Cooking At Home » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : doomscrolling et anxiété (Shabahang et al. 2022 ; Satici et al. 2023) ; jeux d’entraînement cérébral, transfert faible (Simons et al., Psychological Science in the Public Interest 2016) ; tricot, enquête sur 3 545 tricoteurs (Riley et al., British Journal of Occupational Therapy 2013) ; jeux de société et déclin cognitif, cohorte Lothian de 1936 suivie de 11 à 70 ans (Altschul et Deary, Journals of Gerontology 2020) ; golfeurs suédois, mortalité −40 %, environ 5 ans d’espérance de vie (Farahmand et al., Scandinavian Journal of Medicine & Science in Sports 2009) ; chant en chorale, humeur et hormones de stress (Fancourt et al., ecancermedicalscience 2016) ; oiseaux et bien-être mental jusqu’à 8 h, 1 292 personnes (Hammoud et al., Scientific Reports 2022) ; lecture de livres, survie +23 mois sur 12 ans, 3 635 adultes (Bavishi et al., Social Science & Medicine 2016) ; jardin communautaire, fibres, activité et stress (Litt et al., Lancet Planetary Health 2023) ; cuisine à la maison, moins de calories et de sucre (Wolfson et Bleich, Public Health Nutrition 2015) ; sports en groupe en tête de l’espérance de vie (Schnohr et al., Mayo Clinic Proceedings 2018). Rien de médical, aucun chiffre promis.",
+ "banque": {
+  "images/banque/hb2-scroll.jpg": "c555349c-d71a-44a5-bcd8-9ee7a28ba4b4",
+  "images/banque/hb2-jeux.jpg": "44fd86c5-081b-4034-8bcd-1adad924d18d",
+  "images/banque/hb2-peche.jpg": "0b34258f-755b-46d9-8f1b-ed75a2dde600",
+  "images/banque/hb2-tricot.jpg": "63ea7c6d-80fc-4d0e-b2f8-03d4402f9630",
+  "images/banque/hb2-plateau.jpg": "e735b4b5-3b6e-4245-8e8b-c57e2ec30e29",
+  "images/banque/hb2-golf.jpg": "fdc24966-ddb3-4e24-9f40-d03dcc33bf5c",
+  "images/banque/hb2-chorale.jpg": "2136c0b6-4c44-4604-b7ce-8f6d67dc6b38",
+  "images/banque/hb2-oiseaux.jpg": "65482ccb-458f-48ae-ac8c-701aef1e1db9",
+  "images/banque/hb2-lecture.jpg": "170e6c9d-e4c4-4d5d-a45f-2e31baa33e11",
+  "images/banque/hb2-cuisine.jpg": "47d174b7-2bf3-4f94-af43-627c28e68e1b",
+  "images/banque/hb2-jardin.jpg": "f6ffce97-0538-49eb-b569-036bbcefa282",
+  "images/banque/hb2-club.jpg": "a79086cf-381f-43c7-a56e-85f7b1f0c61f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/loisirs.jpg",
+   "en": {
+    "lignes": [
+     "Hobbies Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist degli Hobby",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Hobbi Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Hobija",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Hobby-uri",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Hobby Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Hobi Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-scroll.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Endless bad news on your phone keeps your stress system switched on, and studies link heavy doomscrolling to more anxiety.",
+     "Set a cut-off time and keep the phone out of the bedroom."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Notizie brutte senza fine sul telefono tengono acceso il sistema dello stress, e gli studi collegano il doomscrolling a più ansia.",
+     "Fissa un orario limite e tieni il telefono fuori dalla camera."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "A végtelen rossz hír a telefonon bekapcsolva tartja a stresszrendszert, és a kutatások a sok doomscrollingot több szorongással kötik össze.",
+     "Húzz egy időhatárt, és a telefon maradjon a hálószobán kívül."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Beskrajne loše vesti na telefonu drže sistem stresa uključenim, a studije povezuju mnogo doomscrollinga sa više anksioznosti.",
+     "Postavi vreme do kada skroluješ i drži telefon van spavaće sobe."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Știrile proaste fără sfârșit pe telefon îți țin sistemul de stres pornit, iar studiile leagă mult doomscrolling de mai multă anxietate.",
+     "Pune o oră limită și ține telefonul în afara dormitorului."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Endlos schlechte Nachrichten auf dem Handy halten dein Stresssystem an, und Studien verbinden viel Doomscrolling mit mehr Angst.",
+     "Leg eine feste Uhrzeit fest und lass das Handy aus dem Schlafzimmer."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Doomscrolling",
+    "paragraphes": [
+     "Telefonda bitmeyen kötü haberler stres sistemini açık tutar; araştırmalar yoğun doomscrolling'i daha fazla kaygıyla ilişkilendiriyor.",
+     "Bir bitiş saati koy ve telefonu yatak odasının dışında tut."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-jeux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Brain-Training Games",
+    "paragraphes": [
+     "A big review found brain games make you better at the games, but barely at anything else in daily life.",
+     "Fun, but learning a real skill trains your brain more."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Giochi di Allenamento Mentale",
+    "paragraphes": [
+     "Una grande revisione ha trovato che i giochi per il cervello ti rendono più bravo nei giochi, ma quasi per niente nel resto della vita.",
+     "Divertenti, ma imparare una vera abilità allena di più il cervello."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Agytréning Játékok",
+    "paragraphes": [
+     "Egy nagy áttekintés szerint az agytréning játékokban leszel jobb, de a mindennapokban alig.",
+     "Szórakoztató, de egy valódi készség megtanulása jobban edzi az agyat."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Igre za Trening Mozga",
+    "paragraphes": [
+     "Veliki pregled je pokazao da te igre za mozak čine boljim u tim igrama, ali jedva u bilo čemu drugom u životu.",
+     "Zabavno, ali učenje prave veštine više trenira mozak."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Jocuri de Antrenament Mental",
+    "paragraphes": [
+     "O analiză amplă a arătat că jocurile pentru creier te fac mai bun la jocuri, dar aproape deloc în restul vieții.",
+     "Distractiv, dar să înveți o abilitate reală îți antrenează mai mult creierul."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Gehirnjogging-Spiele",
+    "paragraphes": [
+     "Eine große Übersicht fand: Gehirnjogging macht dich besser in den Spielen, aber kaum in etwas anderem im Alltag.",
+     "Macht Spaß, aber eine echte Fähigkeit zu lernen trainiert das Gehirn mehr."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Beyin Egzersizi Oyunları",
+    "paragraphes": [
+     "Büyük bir derleme, beyin oyunlarının seni oyunlarda geliştirdiğini ama günlük hayatta neredeyse hiç geliştirmediğini buldu.",
+     "Eğlenceli, ama gerçek bir beceri öğrenmek beynini daha çok çalıştırır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-peche.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Fishing",
+    "paragraphes": [
+     "Calm, outdoors and good for stress, but you spend hours sitting almost still.",
+     "Walk the riverbank between casts and it moves up a tier."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Pesca",
+    "paragraphes": [
+     "Calma, all'aperto e buona contro lo stress, ma passi ore seduto quasi immobile.",
+     "Cammina lungo la riva tra un lancio e l'altro e sale di un livello."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Horgászat",
+    "paragraphes": [
+     "Nyugodt, szabadban zajlik és jót tesz a stressznek, de órákig szinte mozdulatlanul ülsz.",
+     "Sétálj a parton két dobás között, és feljebb lép egy szintet."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Pecanje",
+    "paragraphes": [
+     "Mirno, napolju i dobro za stres, ali satima sediš skoro nepomično.",
+     "Šetaj obalom između zabacivanja i penje se za jedan nivo."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Pescuit",
+    "paragraphes": [
+     "Calm, în aer liber și bun pentru stres, dar stai ore întregi aproape nemișcat.",
+     "Plimbă-te pe mal între aruncări și urcă un nivel."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Angeln",
+    "paragraphes": [
+     "Ruhig, draußen und gut gegen Stress, aber du sitzt stundenlang fast still.",
+     "Geh zwischen den Würfen am Ufer entlang, dann steigt es eine Stufe."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Balık Tutmak",
+    "paragraphes": [
+     "Sakin, açık havada ve strese iyi gelir, ama saatlerce neredeyse hareketsiz oturursun.",
+     "Atışlar arasında kıyıda yürü, bir seviye yükselir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-tricot.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Knitting",
+    "paragraphes": [
+     "The repetitive rhythm calms the mind: in a survey of over 3,500 knitters, most said it left them calmer and happier.",
+     "Great for the mind, but it does nothing for your heart or muscles."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Lavoro a Maglia",
+    "paragraphes": [
+     "Il ritmo ripetitivo calma la mente: in un sondaggio su oltre 3.500 persone che lavorano a maglia, la maggior parte si sentiva più calma e felice.",
+     "Ottimo per la mente, ma non fa niente per cuore e muscoli."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Kötés",
+    "paragraphes": [
+     "Az ismétlődő ritmus megnyugtatja az elmét: egy több mint 3500 kötőt megkérdező felmérésben a legtöbben nyugodtabbnak és boldogabbnak érezték magukat.",
+     "Az elmének remek, de a szívnek és az izmoknak semmit sem ad."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Pletenje",
+    "paragraphes": [
+     "Ponavljajući ritam smiruje um: u anketi na više od 3.500 ljudi koji pletu, većina se osećala mirnije i srećnije.",
+     "Odlično za um, ali ništa ne radi za srce i mišiće."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Tricotat",
+    "paragraphes": [
+     "Ritmul repetitiv calmează mintea: într-un sondaj pe peste 3.500 de oameni care tricotează, cei mai mulți s-au simțit mai calmi și mai fericiți.",
+     "Excelent pentru minte, dar nu face nimic pentru inimă sau mușchi."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Stricken",
+    "paragraphes": [
+     "Der gleichmäßige Rhythmus beruhigt: In einer Umfrage unter über 3.500 Strickenden fühlten sich die meisten ruhiger und glücklicher.",
+     "Toll für den Kopf, aber nichts für Herz und Muskeln."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Örgü Örmek",
+    "paragraphes": [
+     "Tekrarlayan ritim zihni sakinleştirir: 3.500'den fazla örgü öreni kapsayan bir ankette çoğu daha sakin ve mutlu hissettiğini söyledi.",
+     "Zihin için harika, ama kalbine ve kaslarına hiçbir şey katmaz."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-plateau.jpg",
+   "cadrage": {
+    "y": 0.55
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Board Game Nights",
+    "paragraphes": [
+     "In a Scottish study that followed people from age 11 to 70, those who played more board games kept their thinking sharper.",
+     "Friends around a table count too. It just keeps you sitting."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Serate di Giochi da Tavolo",
+    "paragraphes": [
+     "In uno studio scozzese che ha seguito persone dagli 11 ai 70 anni, chi giocava di più ai giochi da tavolo manteneva la mente più lucida.",
+     "Contano anche gli amici attorno al tavolo. Solo che stai seduto."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Társasjáték Esték",
+    "paragraphes": [
+     "Egy skót kutatásban, amely 11 és 70 éves kor között követte az embereket, a többet társasozók élesebb gondolkodást tartottak meg.",
+     "A barátok az asztal körül is számítanak. Csak közben ülsz."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Večeri Društvenih Igara",
+    "paragraphes": [
+     "U škotskoj studiji koja je pratila ljude od 11. do 70. godine, oni koji su više igrali društvene igre sačuvali su oštrije razmišljanje.",
+     "I prijatelji oko stola se računaju. Samo što sediš."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Seri cu Jocuri de Societate",
+    "paragraphes": [
+     "Într-un studiu scoțian care a urmărit oameni de la 11 la 70 de ani, cei care jucau mai multe jocuri de societate și-au păstrat gândirea mai ageră.",
+     "Contează și prietenii din jurul mesei. Doar că stai jos."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Brettspielabende",
+    "paragraphes": [
+     "In einer schottischen Studie, die Menschen von 11 bis 70 begleitete, blieb das Denken bei denen, die mehr Brettspiele spielten, schärfer.",
+     "Freunde am Tisch zählen auch. Man sitzt dabei nur."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Kutu Oyunu Geceleri",
+    "paragraphes": [
+     "İnsanları 11 yaşından 70 yaşına kadar izleyen bir İskoç çalışmasında daha çok kutu oyunu oynayanlar düşüncelerini daha keskin tuttu.",
+     "Masa etrafındaki arkadaşlar da önemli. Sadece oturmaya devam edersin."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-golf.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "A Swedish study of 300,000 golfers found a 40% lower death rate than people of the same age, about five extra years.",
+     "Walk the course instead of taking the cart: that's where the benefit comes from."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "Uno studio svedese su 300.000 golfisti ha trovato una mortalità più bassa del 40% rispetto ai coetanei, circa cinque anni in più.",
+     "Fai il percorso a piedi invece che in golf cart: il beneficio viene da lì."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "Egy 300 000 golfozót vizsgáló svéd kutatásban 40%-kal kisebb volt a halálozás a kortársakhoz képest, kb. öt év pluszt jelentve.",
+     "Gyalogold végig a pályát a kocsi helyett: onnan jön a haszon."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "Švedska studija na 300.000 golfera pokazala je 40% nižu smrtnost od vršnjaka, oko pet godina više.",
+     "Pređi teren peške umesto kolicima: odatle dolazi korist."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "Un studiu suedez pe 300.000 de jucători de golf a găsit o mortalitate cu 40% mai mică decât la cei de aceeași vârstă, cam cinci ani în plus.",
+     "Parcurge terenul pe jos, nu cu mașinuța: de acolo vine beneficiul."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "Eine schwedische Studie mit 300.000 Golfern fand eine um 40 % geringere Sterberate als bei Gleichaltrigen, etwa fünf Jahre mehr.",
+     "Geh den Platz zu Fuß statt mit dem Cart: Daher kommt der Nutzen."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Golf",
+    "paragraphes": [
+     "300.000 golfçüyle yapılan bir İsveç çalışması, yaşıtlarına göre %40 daha düşük ölüm oranı buldu, yaklaşık beş yıl fazla.",
+     "Golf arabası yerine sahayı yürü: fayda oradan geliyor."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-chorale.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Singing",
+    "paragraphes": [
+     "Singing in a group lifted mood and lowered stress hormones in a study of choir singers.",
+     "Breathing, rhythm and, in a choir, people: a strong combo for your mind."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Cantare",
+    "paragraphes": [
+     "Cantare in gruppo ha migliorato l'umore e abbassato gli ormoni dello stress in uno studio sui coristi.",
+     "Respiro, ritmo e, in un coro, persone: una combinazione forte per la mente."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Éneklés",
+    "paragraphes": [
+     "A csoportos éneklés javította a hangulatot és csökkentette a stresszhormonokat egy kórustagokkal végzett kutatásban.",
+     "Légzés, ritmus és kórusban emberek: erős kombináció az elmének."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Pevanje",
+    "paragraphes": [
+     "Grupno pevanje je popravilo raspoloženje i smanjilo hormone stresa u studiji na članovima hora.",
+     "Disanje, ritam i, u horu, ljudi: jaka kombinacija za um."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Cântatul",
+    "paragraphes": [
+     "Cântatul în grup a ridicat starea de spirit și a scăzut hormonii de stres într-un studiu pe coriști.",
+     "Respirație, ritm și, într-un cor, oameni: o combinație puternică pentru minte."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Singen",
+    "paragraphes": [
+     "Singen in der Gruppe hob die Stimmung und senkte Stresshormone in einer Studie mit Chorsängern.",
+     "Atmung, Rhythmus und im Chor auch Menschen: eine starke Kombi für den Kopf."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Şarkı Söylemek",
+    "paragraphes": [
+     "Koro üyeleriyle yapılan bir çalışmada grupça şarkı söylemek ruh halini yükseltti ve stres hormonlarını düşürdü.",
+     "Nefes, ritim ve koroda insanlar: zihin için güçlü bir kombinasyon."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-oiseaux.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Birdwatching",
+    "paragraphes": [
+     "In a study of 1,300 people, seeing or hearing birds improved mental wellbeing for up to eight hours.",
+     "It gets you walking outside, slowly, with your eyes up."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Birdwatching",
+    "paragraphes": [
+     "In uno studio su 1.300 persone, vedere o sentire uccelli ha migliorato il benessere mentale fino a otto ore.",
+     "Ti fa camminare all'aperto, piano, con lo sguardo in alto."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Madármegfigyelés",
+    "paragraphes": [
+     "Egy 1300 fős kutatásban a madarak látása vagy hallása akár nyolc órán át javította a lelki jóllétet.",
+     "Kivisz sétálni, lassan, felfelé nézve."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Posmatranje Ptica",
+    "paragraphes": [
+     "U studiji na 1.300 ljudi, gledanje ili slušanje ptica popravljalo je mentalno blagostanje i do osam sati.",
+     "Izvede te u šetnju napolju, polako, sa pogledom gore."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Observarea Păsărilor",
+    "paragraphes": [
+     "Într-un studiu pe 1.300 de oameni, să vezi sau să auzi păsări a îmbunătățit starea psihică până la opt ore.",
+     "Te scoate la plimbare afară, încet, cu ochii în sus."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Vogelbeobachtung",
+    "paragraphes": [
+     "In einer Studie mit 1.300 Menschen verbesserte das Sehen oder Hören von Vögeln das seelische Wohlbefinden bis zu acht Stunden.",
+     "Es bringt dich nach draußen zum Gehen, langsam, mit dem Blick nach oben."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Kuş Gözlemciliği",
+    "paragraphes": [
+     "1.300 kişilik bir çalışmada kuşları görmek ya da duymak ruh sağlığını sekiz saate kadar iyileştirdi.",
+     "Seni dışarıda yavaşça, gözlerin yukarıda yürütür."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-lecture.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Reading Books",
+    "paragraphes": [
+     "In a 12-year study of 3,600 adults, book readers lived almost two years longer than non-readers.",
+     "Thirty minutes a day was enough to see the difference."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Leggere Libri",
+    "paragraphes": [
+     "In uno studio di 12 anni su 3.600 adulti, chi leggeva libri viveva quasi due anni in più di chi non leggeva.",
+     "Trenta minuti al giorno bastavano per vedere la differenza."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Könyvolvasás",
+    "paragraphes": [
+     "Egy 12 éves, 3600 felnőttet követő kutatásban a könyvolvasók majdnem két évvel tovább éltek, mint a nem olvasók.",
+     "Napi harminc perc elég volt a különbséghez."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Čitanje Knjiga",
+    "paragraphes": [
+     "U studiji od 12 godina na 3.600 odraslih, čitaoci knjiga živeli su skoro dve godine duže od onih koji ne čitaju.",
+     "Trideset minuta dnevno bilo je dovoljno za razliku."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Cititul Cărților",
+    "paragraphes": [
+     "Într-un studiu de 12 ani pe 3.600 de adulți, cititorii de cărți au trăit cu aproape doi ani mai mult decât cei care nu citeau.",
+     "Treizeci de minute pe zi au fost de ajuns pentru diferență."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Bücher Lesen",
+    "paragraphes": [
+     "In einer 12-jährigen Studie mit 3.600 Erwachsenen lebten Buchleser fast zwei Jahre länger als Nichtleser.",
+     "Dreißig Minuten am Tag reichten für den Unterschied."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Kitap Okumak",
+    "paragraphes": [
+     "3.600 yetişkini 12 yıl izleyen bir çalışmada kitap okuyanlar okumayanlardan yaklaşık iki yıl daha uzun yaşadı.",
+     "Farkı görmek için günde otuz dakika yetti."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/hb2-cuisine.jpg",
+   "cadrage": {
+    "y": 0.6
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Cooking At Home",
+    "paragraphes": [
+     "People who cook at home most days eat fewer calories and less sugar than those who rarely cook, even without dieting.",
+     "I snap what I cook with the Calyra app: it estimates the calories and protein, so I learn what's really in my favourite recipes."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Cucinare a Casa",
+    "paragraphes": [
+     "Chi cucina a casa quasi ogni giorno mangia meno calorie e meno zucchero di chi cucina di rado, anche senza fare diete.",
+     "Fotografo quello che cucino con l'app Calyra: stima calorie e proteine, così scopro cosa c'è davvero nelle mie ricette preferite."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Otthoni Főzés",
+    "paragraphes": [
+     "Akik a legtöbb nap otthon főznek, kevesebb kalóriát és cukrot esznek, mint akik ritkán, diéta nélkül is.",
+     "Lefotózom, amit főzök, a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így megtudom, mi van valójában a kedvenc receptjeimben."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Kuvanje Kod Kuće",
+    "paragraphes": [
+     "Oni koji kuvaju kod kuće većinu dana jedu manje kalorija i šećera od onih koji retko kuvaju, čak i bez dijete.",
+     "Slikam ono što skuvam aplikacijom Calyra: proceni kalorije i proteine, pa saznam šta je zaista u mojim omiljenim receptima."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Gătitul Acasă",
+    "paragraphes": [
+     "Cei care gătesc acasă în majoritatea zilelor mănâncă mai puține calorii și mai puțin zahăr decât cei care gătesc rar, chiar fără diete.",
+     "Fotografiez ce gătesc cu aplicația Calyra: estimează caloriile și proteinele, așa aflu ce e de fapt în rețetele mele preferate."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Zu Hause Kochen",
+    "paragraphes": [
+     "Wer an den meisten Tagen zu Hause kocht, isst weniger Kalorien und Zucker als wer selten kocht, sogar ohne Diät.",
+     "Ich fotografiere, was ich koche, mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so lerne ich, was wirklich in meinen Lieblingsrezepten steckt."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Evde Yemek Yapmak",
+    "paragraphes": [
+     "Çoğu gün evde yemek yapanlar, nadiren yapanlardan daha az kalori ve şeker yer, diyet yapmadan bile.",
+     "Pişirdiğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, en sevdiğim tariflerde gerçekte ne olduğunu öğrenirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-jardin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "Gardening",
+    "paragraphes": [
+     "In a 2023 trial, people who joined a community garden ate more fibre, moved more and felt less stressed.",
+     "Sun, soil, movement and food you grew yourself."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Giardinaggio",
+    "paragraphes": [
+     "In uno studio del 2023, chi si univa a un orto comunitario mangiava più fibre, si muoveva di più ed era meno stressato.",
+     "Sole, terra, movimento e cibo coltivato da te."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Kertészkedés",
+    "paragraphes": [
+     "Egy 2023-as vizsgálatban akik közösségi kertbe jártak, több rostot ettek, többet mozogtak és kevésbé stresszeltek.",
+     "Napfény, föld, mozgás és saját termesztésű étel."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Baštovanstvo",
+    "paragraphes": [
+     "U studiji iz 2023, oni koji su se pridružili zajedničkoj bašti jeli su više vlakana, više se kretali i bili manje pod stresom.",
+     "Sunce, zemlja, kretanje i hrana koju si sam uzgojio."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Grădinărit",
+    "paragraphes": [
+     "Într-un studiu din 2023, cei care s-au alăturat unei grădini comunitare au mâncat mai multe fibre, s-au mișcat mai mult și au fost mai puțin stresați.",
+     "Soare, pământ, mișcare și mâncare crescută de tine."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Gärtnern",
+    "paragraphes": [
+     "In einer Studie von 2023 aßen Menschen mit einem Gemeinschaftsgarten mehr Ballaststoffe, bewegten sich mehr und waren weniger gestresst.",
+     "Sonne, Erde, Bewegung und selbst angebautes Essen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Bahçecilik",
+    "paragraphes": [
+     "2023'teki bir çalışmada topluluk bahçesine katılanlar daha çok lif yedi, daha çok hareket etti ve daha az stres yaşadı.",
+     "Güneş, toprak, hareket ve kendi yetiştirdiğin yiyecek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/hb2-club.jpg",
+   "cadrage": {
+    "y": 0.65
+   },
+   "en": {
+    "tier": "S",
+    "nom": "A Running Club",
+    "paragraphes": [
+     "Running builds your aerobic base, and a group keeps you coming back week after week.",
+     "In long-term studies, sports done with others came out on top for life expectancy."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Un Gruppo di Corsa",
+    "paragraphes": [
+     "La corsa costruisce la base aerobica, e un gruppo ti fa tornare settimana dopo settimana.",
+     "Negli studi a lungo termine, gli sport fatti con altri sono risultati i migliori per l'aspettativa di vita."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Futóklub",
+    "paragraphes": [
+     "A futás aerob alapot épít, a csoport pedig hétről hétre visszahoz.",
+     "Hosszú távú kutatásokban a másokkal űzött sportok vezettek a várható élettartamban."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Trkački Klub",
+    "paragraphes": [
+     "Trčanje gradi aerobnu bazu, a grupa te vraća nedelju za nedeljom.",
+     "U dugoročnim studijama, sportovi sa drugima bili su na vrhu po očekivanom trajanju života."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Un Club de Alergare",
+    "paragraphes": [
+     "Alergarea îți construiește baza aerobă, iar un grup te face să revii săptămână de săptămână.",
+     "În studiile pe termen lung, sporturile făcute cu alții au ieșit pe primul loc la speranța de viață."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Ein Lauftreff",
+    "paragraphes": [
+     "Laufen baut deine aerobe Basis auf, und eine Gruppe bringt dich Woche für Woche zurück.",
+     "In Langzeitstudien lagen Sportarten mit anderen bei der Lebenserwartung vorn."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Bir Koşu Kulübü",
+    "paragraphes": [
+     "Koşu aerobik temelini kurar, grup da seni hafta hafta geri getirir.",
+     "Uzun süreli çalışmalarda başkalarıyla yapılan sporlar yaşam süresinde zirvede çıktı."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "id": "kx-023",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+  "vues": 10400,
+  "publie_le": "2026-11-20",
+  "accroche": "HOW TO GO FROM MID TO GOOD LOOKING"
+ },
+ "titre": {
+  "en": "How to go from mid to good looking",
+  "sr": "Kako da od prosečnog postaneš privlačan",
+  "hu": "Hogyan legyél átlagosból helyes",
+  "it": "Come passare da mediocre a bello",
+  "ro": "Cum să treci de la banal la frumos",
+  "de": "Wie du vom Durchschnitt zum Schönling wirst",
+  "tr": "Sıradanlıktan nasıl çekici olunur"
+ },
+ "legendes": {
+  "en": "Start taking your looks more seriously 🔥 #GlowUp #glowuptips #selfimprovement #groomingtips",
+  "sr": "Počni ozbiljnije da shvataš svoj izgled 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "Kezdd komolyabban venni a kinézeted 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "Inizia a prendere più sul serio il tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "Începe să-ți iei aspectul mai în serios 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "Nimm dein Aussehen ernster 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Görünümünü daha ciddiye almaya başla 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "Under your spell",
+  "url": "https://www.tiktok.com/music/under-your-spell-7428273529965857552"
+ },
+ "notes": "Remake de son post « HOW TO GO FROM MID TO GOOD LOOKING » (20/11, 10,4 k vues, 2e de « Posts prouvés à refaire » le 10/12), même musique. SES 6 slides au pixel près, son personnage compris, dans son gabarit « avant → après, puis la solution » (en-tête Bebas souligné ; pastilles Bebas, celles du haut posées sur le bas de ses t-shirts, retouchées sans IA ; légende Poppins). « MEWING (Enhance Jawline Definition) » → « TONGUE POSTURE (Rest It On The Roof Of Your Mouth) » ; « SALT WATER RINSE (Neutralize Mouth Odor) » → « (Freshens Your Mouth) » ; « GINGER TEA (Reduce Inflammation) » → « (Rich In Antioxidants) » ; « VASLINE » → « LIP BALM », la marque floutée. Sa case Lookslab (« Identify your hair type », logo, captures « Hair Analysis », « LINK IN MY BIO ») devient la case Calyra : « EAT ENOUGH PROTEIN », le cheveu est fait de kératine, la carte calories et macros de l'appli, libellés traduits, son logo et « ( THE CALYRA APP SHOWS IT ) ». Textes traduits à la main dans les 7 langues (10/12).",
+ "images": {
+  "images/source/7710367290558057735/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 1
+  },
+  "images/source/7710367290558057735/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 2
+  },
+  "images/source/7710367290558057735/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 3
+  },
+  "images/source/7710367290558057735/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 4
+  },
+  "images/source/7710367290558057735/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 5
+  },
+  "images/source/7710367290558057735/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7710367290558057735",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7710367290558057735/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      160,
+      1280,
+      590
+     ],
+     "taille": 205
+    }
+   ],
+   "en": {
+    "t": "HOW TO GO\nFROM MID TO\n{GOOD LOOKING}"
+   },
+   "sr": {
+    "t": "KAKO DA OD\nPROSEČNOG POSTANEŠ\n{PRIVLAČAN}"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nÁTLAGOSBÓL\n{HELYES}"
+   },
+   "it": {
+    "t": "COME PASSARE\nDA MEDIOCRE A\n{BELLO}"
+   },
+   "ro": {
+    "t": "CUM SĂ TRECI\nDE LA BANAL LA\n{FRUMOS}"
+   },
+   "de": {
+    "t": "WIE DU VOM\nDURCHSCHNITT ZUM\n{SCHÖNLING} WIRST"
+   },
+   "tr": {
+    "t": "SIRADANLIKTAN\nNASIL\n{ÇEKİCİ} OLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7710367290558057735/2.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      120,
+      1320,
+      180
+     ],
+     "taille": 164,
+     "base": 264,
+     "ecart": 6,
+     "epais": 14
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      149,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      853,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      513,
+      1558,
+      434,
+      84
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      260,
+      1638,
+      920,
+      62
+     ],
+     "taille": 46,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "JAWLINE",
+    "a": "WEAK JAWLINE",
+    "b": "SHARPER JAWLINE",
+    "c": "TONGUE POSTURE",
+    "d": "(Rest It On The Roof Of Your Mouth)"
+   },
+   "sr": {
+    "h": "VILICA",
+    "a": "SLABA VILICA",
+    "b": "OŠTRIJA VILICA",
+    "c": "POLOŽAJ JEZIKA",
+    "d": "(Drži ga uz nepce)"
+   },
+   "hu": {
+    "h": "ÁLLKAPOCS",
+    "a": "GYENGE ÁLLKAPOCS",
+    "b": "ÉLESEBB ÁLLKAPOCS",
+    "c": "NYELVTARTÁS",
+    "d": "(Pihentesd a szájpadlásodon)"
+   },
+   "it": {
+    "h": "MASCELLA",
+    "a": "MASCELLA DEBOLE",
+    "b": "MASCELLA PIÙ NETTA",
+    "c": "POSTURA DELLA LINGUA",
+    "d": "(Appoggiala al palato)"
+   },
+   "ro": {
+    "h": "MAXILAR",
+    "a": "MAXILAR SLAB",
+    "b": "MAXILAR DEFINIT",
+    "c": "POZIȚIA LIMBII",
+    "d": "(Ține-o lipită de cerul gurii)"
+   },
+   "de": {
+    "h": "KIEFERLINIE",
+    "a": "SCHWACHER KIEFER",
+    "b": "STÄRKERER KIEFER",
+    "c": "ZUNGENHALTUNG",
+    "d": "(Leg sie an den Gaumen)"
+   },
+   "tr": {
+    "h": "ÇENE HATTI",
+    "a": "ZAYIF ÇENE",
+    "b": "BELİRGİN ÇENE",
+    "c": "DİL DURUŞU",
+    "d": "(Damağına yasla)"
+   }
+  },
+  {
+   "image": "images/source/7710367290558057735/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      120,
+      1320,
+      180
+     ],
+     "taille": 164,
+     "base": 264,
+     "ecart": 6,
+     "epais": 14
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      149,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      853,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      513,
+      1558,
+      434,
+      84
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      260,
+      1638,
+      920,
+      62
+     ],
+     "taille": 46,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "BAD BREATH",
+    "a": "BAD BREATH & ODOR",
+    "b": "FRESHER BREATH",
+    "c": "SALT WATER RINSE",
+    "d": "(Freshens Your Mouth)"
+   },
+   "sr": {
+    "h": "LOŠ DAH",
+    "a": "LOŠ DAH",
+    "b": "SVEŽIJI DAH",
+    "c": "SLANA VODA",
+    "d": "(Osvežava usta)"
+   },
+   "hu": {
+    "h": "ROSSZ LEHELET",
+    "a": "ROSSZ LEHELET",
+    "b": "FRISSEBB LEHELET",
+    "c": "SÓS VÍZ",
+    "d": "(Felfrissíti a szádat)"
+   },
+   "it": {
+    "h": "ALITO CATTIVO",
+    "a": "ALITO PESANTE",
+    "b": "ALITO PIÙ FRESCO",
+    "c": "ACQUA E SALE",
+    "d": "(Rinfresca la bocca)"
+   },
+   "ro": {
+    "h": "RESPIRAȚIE URÂTĂ",
+    "a": "RESPIRAȚIE URÂTĂ",
+    "b": "RESPIRAȚIE PROASPĂTĂ",
+    "c": "APĂ CU SARE",
+    "d": "(Împrospătează gura)"
+   },
+   "de": {
+    "h": "MUNDGERUCH",
+    "a": "SCHLECHTER ATEM",
+    "b": "FRISCHERER ATEM",
+    "c": "SALZWASSER",
+    "d": "(Erfrischt den Mund)"
+   },
+   "tr": {
+    "h": "AĞIZ KOKUSU",
+    "a": "KÖTÜ NEFES",
+    "b": "DAHA TAZE NEFES",
+    "c": "TUZLU SU",
+    "d": "(Ağzını ferahlatır)"
+   }
+  },
+  {
+   "image": "images/source/7710367290558057735/4.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      340,
+      1080,
+      760,
+      70
+     ]
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      350,
+      1250,
+      230,
+      220
+     ]
+    },
+    {
+     "id": "x",
+     "type": "texte",
+     "box": [
+      240,
+      1082,
+      960,
+      66
+     ],
+     "taille": 44,
+     "lignes": 1
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      400,
+      1150,
+      680,
+      405
+     ]
+    },
+    {
+     "id": "bord",
+     "type": "efface",
+     "box": [
+      560,
+      1546,
+      530,
+      16
+     ]
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      120,
+      1320,
+      180
+     ],
+     "taille": 164,
+     "base": 264,
+     "ecart": 6,
+     "epais": 14
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      149,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      853,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      513,
+      1558,
+      434,
+      84
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      260,
+      1638,
+      920,
+      62
+     ],
+     "taille": 46,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "UNHEALTHY HAIR",
+    "a": "THINNING HAIR",
+    "b": "HEALTHIER HAIR",
+    "c": "EAT ENOUGH PROTEIN",
+    "d": "( THE CALYRA APP SHOWS IT )",
+    "x": "Hair is made of keratin, a protein.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "h": "NEZDRAVA KOSA",
+    "a": "PROREĐENA KOSA",
+    "b": "ZDRAVIJA KOSA",
+    "c": "DOVOLJNO PROTEINA",
+    "d": "( APLIKACIJA CALYRA TI POKAŽE )",
+    "x": "Kosa je građena od keratina, proteina.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "h": "EGÉSZSÉGTELEN HAJ",
+    "a": "RITKULÓ HAJ",
+    "b": "EGÉSZSÉGESEBB HAJ",
+    "c": "ELÉG FEHÉRJE",
+    "d": "( A CALYRA ALKALMAZÁSBAN )",
+    "x": "A haj keratinból, egy fehérjéből áll.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "h": "CAPELLI SFIBRATI",
+    "a": "CAPELLI DIRADATI",
+    "b": "CAPELLI PIÙ SANI",
+    "c": "PIÙ PROTEINE",
+    "d": "( TE LO MOSTRA L'APP CALYRA )",
+    "x": "I capelli sono cheratina, una proteina.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "h": "PĂR NESĂNĂTOS",
+    "a": "PĂR RĂRIT",
+    "b": "PĂR MAI SĂNĂTOS",
+    "c": "DESTULE PROTEINE",
+    "d": "( ÎȚI ARATĂ APLICAȚIA CALYRA )",
+    "x": "Părul e făcut din keratină, o proteină.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "h": "UNGESUNDE HAARE",
+    "a": "DÜNNES HAAR",
+    "b": "GESÜNDERES HAAR",
+    "c": "GENUG PROTEIN",
+    "d": "( DIE CALYRA-APP ZEIGT ES DIR )",
+    "x": "Haare sind aus Keratin, einem Protein.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "h": "SAĞLIKSIZ SAÇLAR",
+    "a": "SEYRELEN SAÇ",
+    "b": "DAHA SAĞLIKLI SAÇ",
+    "c": "YETERLİ PROTEİN",
+    "d": "( CALYRA UYGULAMASI GÖSTERİR )",
+    "x": "Saç, bir protein olan keratinden oluşur.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7710367290558057735/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      120,
+      1320,
+      180
+     ],
+     "taille": 164,
+     "base": 264,
+     "ecart": 6,
+     "epais": 14
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      149,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      853,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      513,
+      1558,
+      434,
+      84
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      260,
+      1638,
+      920,
+      62
+     ],
+     "taille": 46,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "PIMPLE & ACNE",
+    "a": "ACNE PRONE SKIN",
+    "b": "CLEARER SKIN",
+    "c": "GINGER TEA",
+    "d": "(Rich In Antioxidants)"
+   },
+   "sr": {
+    "h": "BUBULJICE I AKNE",
+    "a": "KOŽA SA AKNAMA",
+    "b": "ČISTIJA KOŽA",
+    "c": "ČAJ OD ĐUMBIRA",
+    "d": "(Bogat antioksidansima)"
+   },
+   "hu": {
+    "h": "PATTANÁSOK",
+    "a": "PATTANÁSOS BŐR",
+    "b": "TISZTÁBB BŐR",
+    "c": "GYÖMBÉRTEA",
+    "d": "(Gazdag antioxidánsokban)"
+   },
+   "it": {
+    "h": "BRUFOLI E ACNE",
+    "a": "PELLE ACNEICA",
+    "b": "PELLE PIÙ PULITA",
+    "c": "TÈ ALLO ZENZERO",
+    "d": "(Ricco di antiossidanti)"
+   },
+   "ro": {
+    "h": "COȘURI ȘI ACNEE",
+    "a": "PIELE CU ACNEE",
+    "b": "PIELE MAI CURATĂ",
+    "c": "CEAI DE GHIMBIR",
+    "d": "(Bogat în antioxidanți)"
+   },
+   "de": {
+    "h": "PICKEL & AKNE",
+    "a": "UNREINE HAUT",
+    "b": "REINERE HAUT",
+    "c": "INGWERTEE",
+    "d": "(Reich an Antioxidantien)"
+   },
+   "tr": {
+    "h": "SİVİLCE VE AKNE",
+    "a": "AKNELİ CİLT",
+    "b": "DAHA TEMİZ CİLT",
+    "c": "ZENCEFİL ÇAYI",
+    "d": "(Antioksidan açısından zengin)"
+   }
+  },
+  {
+   "image": "images/source/7710367290558057735/6.jpg",
+   "zones": [
+    {
+     "id": "m",
+     "type": "flou",
+     "box": [
+      690,
+      1340,
+      180,
+      165
+     ]
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      120,
+      1320,
+      180
+     ],
+     "taille": 164,
+     "base": 264,
+     "ecart": 6,
+     "epais": 14
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      149,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      853,
+      826,
+      434,
+      88
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 60,
+     "retouche": true,
+     "retoucheHaut": 857
+    },
+    {
+     "id": "c",
+     "type": "pastille",
+     "box": [
+      513,
+      1558,
+      434,
+      84
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 30,
+     "largeur": 414,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "d",
+     "type": "texte",
+     "box": [
+      260,
+      1638,
+      920,
+      62
+     ],
+     "taille": 46,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "DRY LIPS",
+    "a": "DRY & CHAPPED LIPS",
+    "b": "SOFTER LIPS",
+    "c": "LIP BALM",
+    "d": "(Locks In Moisture)"
+   },
+   "sr": {
+    "h": "SUVE USNE",
+    "a": "ISPUCALE USNE",
+    "b": "MEKŠE USNE",
+    "c": "BALZAM ZA USNE",
+    "d": "(Zadržava vlagu)"
+   },
+   "hu": {
+    "h": "SZÁRAZ AJKAK",
+    "a": "REPEDEZETT AJKAK",
+    "b": "PUHÁBB AJKAK",
+    "c": "AJAKBALZSAM",
+    "d": "(Megtartja a nedvességet)"
+   },
+   "it": {
+    "h": "LABBRA SECCHE",
+    "a": "LABBRA SCREPOLATE",
+    "b": "LABBRA PIÙ MORBIDE",
+    "c": "BURROCACAO",
+    "d": "(Trattiene l'idratazione)"
+   },
+   "ro": {
+    "h": "BUZE USCATE",
+    "a": "BUZE CRĂPATE",
+    "b": "BUZE MAI MOI",
+    "c": "BALSAM DE BUZE",
+    "d": "(Păstrează hidratarea)"
+   },
+   "de": {
+    "h": "TROCKENE LIPPEN",
+    "a": "RISSIGE LIPPEN",
+    "b": "WEICHERE LIPPEN",
+    "c": "LIPPENBALSAM",
+    "d": "(Hält die Feuchtigkeit)"
+   },
+   "tr": {
+    "h": "KURU DUDAKLAR",
+    "a": "ÇATLAK DUDAKLAR",
+    "b": "YUMUŞAK DUDAKLAR",
+    "c": "DUDAK BALMI",
+    "d": "(Nemi hapseder)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "id": "bn-039",
+ "type_bleo": "full_test",
+ "remake_de": "https://www.tiktok.com/@built.not.born61/photo/7715545459950931208",
+ "source": {
+  "url": "https://www.tiktok.com/@built.not.born61/photo/7715545459950931208",
+  "vues": 38100,
+  "publie_le": "2026-12-04",
+  "accroche": "Financial Literacy 101"
+ },
+ "titre": {
+  "en": "financial literacy 101",
+  "hu": "pénzügyi alapok 101",
+  "it": "educazione finanziaria 101",
+  "de": "finanzwissen 101",
+  "el": "οικονομικός αλφαβητισμός 101",
+  "ro": "educație financiară 101",
+  "tr": "finansal okuryazarlık 101",
+  "es-419": "educación financiera 101",
+  "pl": "finanse od podstaw 101",
+  "sr": "finansijska pismenost 101"
+ },
+ "legendes": {
+  "en": "learn this before your next paycheck #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "hu": "tanuld meg a következő fizetésed előtt #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "it": "imparalo prima del prossimo stipendio #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "de": "lern das vor deinem nächsten gehalt #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "el": "μάθε το πριν τον επόμενο μισθό σου #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "ro": "învață asta înainte de următorul salariu #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "tr": "bir sonraki maaşından önce öğren #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "es-419": "apréndelo antes de tu próxima quincena #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "pl": "naucz się tego przed kolejną wypłatą #finance #moneytips #financialliteracy #tipsformen #selfimprovement",
+  "sr": "nauči ovo pre sledeće plate #finance #moneytips #financialliteracy #tipsformen #selfimprovement"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7573405840598715153"
+ },
+ "notes": "Remake (0986, la règle du 6/12) du post prouvé « Financial Literacy 101 » de @built.not.born61 (38,1 k vues, 2026-12-04) : même accroche, même structure (couverture, 5 notions, fin), nos images (Seedream, homme générique à la place de sa célébrité) et nos mots. Ses notions « Interest » laisse la place à la slide Calyra (conseil 3 : préparer ses déjeuners, pods/CALYRA.md). Chiffres : 3 à 6 mois de dépenses pour le fonds d'urgence (repère courant de ses slides et des guides d'épargne). En 10 langues, traduites à la main.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/detoures/couverture-39.png",
+   "en": {
+    "titre": "FINANCIAL\nLITERACY 101."
+   },
+   "hu": {
+    "titre": "PÉNZÜGYI\nALAPOK 101."
+   },
+   "it": {
+    "titre": "EDUCAZIONE\nFINANZIARIA 101."
+   },
+   "de": {
+    "titre": "FINANZWISSEN\n101."
+   },
+   "el": {
+    "titre": "ΟΙΚΟΝΟΜΙΚΟΣ\nΑΛΦΑΒΗΤΙΣΜΟΣ\n101."
+   },
+   "ro": {
+    "titre": "EDUCAȚIE\nFINANCIARĂ 101."
+   },
+   "tr": {
+    "titre": "FİNANSAL\nOKURYAZARLIK 101."
+   },
+   "es-419": {
+    "titre": "EDUCACIÓN\nFINANCIERA 101."
+   },
+   "pl": {
+    "titre": "FINANSE\nOD PODSTAW 101."
+   },
+   "sr": {
+    "titre": "FINANSIJSKA\nPISMENOST 101."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/tirelire.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "1. Pay yourself first",
+    "texte": "Every payday, move a set share to savings before you spend anything. Even 10% adds up."
+   },
+   "hu": {
+    "titre": "1. Először magadnak fizess",
+    "texte": "Minden fizetésnapon tegyél félre egy fix részt, mielőtt bármit elköltenél. Már a 10% is sokat számít."
+   },
+   "it": {
+    "titre": "1. Paga prima te stesso",
+    "texte": "A ogni stipendio metti da parte una quota fissa prima di spendere qualsiasi cosa. Anche il 10% fa la differenza."
+   },
+   "de": {
+    "titre": "1. Bezahl zuerst dich selbst",
+    "texte": "Leg an jedem Zahltag einen festen Anteil zur Seite, bevor du irgendetwas ausgibst. Schon 10 % summieren sich."
+   },
+   "el": {
+    "titre": "1. Πλήρωσε πρώτα τον εαυτό σου",
+    "texte": "Κάθε φορά που πληρώνεσαι, βάλε στην άκρη ένα σταθερό ποσοστό πριν ξοδέψεις οτιδήποτε. Ακόμα και το 10% μετράει."
+   },
+   "ro": {
+    "titre": "1. Plătește-te întâi pe tine",
+    "texte": "La fiecare salariu, pune deoparte o parte fixă înainte să cheltui ceva. Chiar și 10% contează."
+   },
+   "tr": {
+    "titre": "1. Önce kendine öde",
+    "texte": "Her maaş gününde, bir şey harcamadan önce sabit bir payı birikime ayır. %10 bile zamanla büyür."
+   },
+   "es-419": {
+    "titre": "1. Págate primero a ti",
+    "texte": "Cada día de pago, aparta una parte fija para ahorrar antes de gastar en algo. Hasta un 10% suma."
+   },
+   "pl": {
+    "titre": "1. Najpierw zapłać sobie",
+    "texte": "W każdy dzień wypłaty odłóż stałą część, zanim cokolwiek wydasz. Nawet 10% robi różnicę."
+   },
+   "sr": {
+    "titre": "1. Prvo plati sebe",
+    "texte": "Svake plate odvoji stalni deo za štednju pre nego što bilo šta potrošiš. I 10% se nakupi."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/sac-courses.png",
+   "mode": "objet",
+   "taille": 380,
+   "en": {
+    "titre": "2. Needs vs wants",
+    "texte": "Needs: rent, food, transport. Wants: everything else. Cover your needs first, then decide on the rest."
+   },
+   "hu": {
+    "titre": "2. Szükséglet vagy vágy",
+    "texte": "Szükséglet: lakbér, étel, közlekedés. Vágy: minden más. Előbb a szükségleteket fedezd, utána dönts a többiről."
+   },
+   "it": {
+    "titre": "2. Bisogni e desideri",
+    "texte": "Bisogni: affitto, cibo, trasporti. Desideri: tutto il resto. Prima copri i bisogni, poi decidi sul resto."
+   },
+   "de": {
+    "titre": "2. Bedürfnis oder Wunsch",
+    "texte": "Bedürfnisse: Miete, Essen, Fahrten. Wünsche: alles andere. Erst die Bedürfnisse decken, dann über den Rest entscheiden."
+   },
+   "el": {
+    "titre": "2. Ανάγκες ή επιθυμίες",
+    "texte": "Ανάγκες: ενοίκιο, φαγητό, μετακινήσεις. Επιθυμίες: όλα τα άλλα. Κάλυψε πρώτα τις ανάγκες, μετά αποφάσισε για τα υπόλοιπα."
+   },
+   "ro": {
+    "titre": "2. Nevoi sau dorințe",
+    "texte": "Nevoi: chirie, mâncare, transport. Dorințe: tot restul. Acoperă întâi nevoile, apoi decide pentru rest."
+   },
+   "tr": {
+    "titre": "2. İhtiyaç mı, istek mi",
+    "texte": "İhtiyaç: kira, yemek, ulaşım. İstek: geri kalan her şey. Önce ihtiyaçlarını karşıla, sonra gerisine karar ver."
+   },
+   "es-419": {
+    "titre": "2. Necesidades vs deseos",
+    "texte": "Necesidades: renta, comida, transporte. Deseos: todo lo demás. Cubre primero lo necesario y luego decide el resto."
+   },
+   "pl": {
+    "titre": "2. Potrzeby czy zachcianki",
+    "texte": "Potrzeby: czynsz, jedzenie, dojazdy. Zachcianki: cała reszta. Najpierw pokryj potrzeby, potem decyduj o reszcie."
+   },
+   "sr": {
+    "titre": "2. Potrebe ili želje",
+    "texte": "Potrebe: kirija, hrana, prevoz. Želje: sve ostalo. Prvo pokrij potrebe, pa onda odluči o ostatku."
+   }
+  },
+  {
+   "type": "conseil",
+   "calyra": true,
+   "image": "images/detoures/repas-prep.png",
+   "mode": "objet",
+   "taille": 440,
+   "en": {
+    "titre": "3. Meal prep your lunches",
+    "texte": "Eating out every day drains your money. Cook your lunches, then snap them on the Calyra app to see their calories too."
+   },
+   "hu": {
+    "titre": "3. Főzz előre ebédet",
+    "texte": "A napi étterem elviszi a pénzed. Főzd meg előre az ebédjeidet, és fotózd le őket a Calyra alkalmazásban, hogy a kalóriájukat is lásd."
+   },
+   "it": {
+    "titre": "3. Prepara i pranzi",
+    "texte": "Mangiare fuori ogni giorno svuota il portafoglio. Cucina i tuoi pranzi e fotografali nell'app Calyra per vederne anche le calorie."
+   },
+   "de": {
+    "titre": "3. Koch dein Mittagessen vor",
+    "texte": "Jeden Tag auswärts essen frisst dein Geld. Koch dein Mittagessen vor und fotografier es in der Calyra-App, dann siehst du auch die Kalorien."
+   },
+   "el": {
+    "titre": "3. Ετοίμασε τα γεύματά σου",
+    "texte": "Το φαγητό έξω κάθε μέρα σού τρώει τα λεφτά. Μαγείρεψε τα μεσημεριανά σου και φωτογράφισέ τα στην εφαρμογή Calyra για να δεις και τις θερμίδες."
+   },
+   "ro": {
+    "titre": "3. Gătește-ți prânzurile",
+    "texte": "Mâncatul în oraș zilnic îți golește buzunarul. Gătește-ți prânzurile și fotografiază-le în aplicația Calyra ca să le vezi și caloriile."
+   },
+   "tr": {
+    "titre": "3. Öğle yemeğini hazırla",
+    "texte": "Her gün dışarıda yemek paranı eritir. Öğle yemeklerini kendin hazırla, Calyra uygulaması ile fotoğrafını çekip kalorilerini de gör."
+   },
+   "es-419": {
+    "titre": "3. Prepara tus almuerzos",
+    "texte": "Comer fuera todos los días te vacía la cartera. Cocina tus almuerzos y tómales foto en la app Calyra para ver también sus calorías."
+   },
+   "pl": {
+    "titre": "3. Gotuj lunche z góry",
+    "texte": "Jedzenie na mieście codziennie drenuje portfel. Gotuj lunche z góry i rób im zdjęcie w aplikacji Calyra, żeby widzieć też kalorie."
+   },
+   "sr": {
+    "titre": "3. Spremaj ručkove unapred",
+    "texte": "Jelo napolju svaki dan ti prazni novčanik. Skuvaj ručkove unapred i slikaj ih u aplikaciji Calyra da vidiš i njihove kalorije."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/parapluie.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "4. Build an emergency fund",
+    "texte": "Keep 3 to 6 months of basic expenses aside for a job loss or an urgent repair."
+   },
+   "hu": {
+    "titre": "4. Legyen vésztartalékod",
+    "texte": "Tegyél félre 3–6 havi alapkiadást arra az esetre, ha elveszíted a munkád, vagy sürgős javítás jön."
+   },
+   "it": {
+    "titre": "4. Crea un fondo emergenze",
+    "texte": "Tieni da parte da 3 a 6 mesi di spese essenziali per una perdita del lavoro o una riparazione urgente."
+   },
+   "de": {
+    "titre": "4. Bau einen Notgroschen auf",
+    "texte": "Leg 3 bis 6 Monate Grundkosten zur Seite, für einen Jobverlust oder eine dringende Reparatur."
+   },
+   "el": {
+    "titre": "4. Φτιάξε ταμείο έκτακτης ανάγκης",
+    "texte": "Κράτα στην άκρη 3 έως 6 μήνες βασικών εξόδων για απώλεια δουλειάς ή μια επείγουσα επισκευή."
+   },
+   "ro": {
+    "titre": "4. Fă-ți un fond de urgență",
+    "texte": "Pune deoparte 3–6 luni de cheltuieli de bază, pentru pierderea jobului sau o reparație urgentă."
+   },
+   "tr": {
+    "titre": "4. Acil durum fonu kur",
+    "texte": "3 ila 6 aylık temel giderini iş kaybı ya da acil bir tamir için kenarda tut."
+   },
+   "es-419": {
+    "titre": "4. Arma un fondo de emergencia",
+    "texte": "Guarda de 3 a 6 meses de gastos básicos por si pierdes el trabajo o surge una reparación urgente."
+   },
+   "pl": {
+    "titre": "4. Zbuduj fundusz awaryjny",
+    "texte": "Odłóż 3–6 miesięcy podstawowych wydatków na wypadek utraty pracy lub pilnej naprawy."
+   },
+   "sr": {
+    "titre": "4. Napravi fond za hitne slučajeve",
+    "texte": "Odvoji 3 do 6 meseci osnovnih troškova za gubitak posla ili hitnu popravku."
+   }
+  },
+  {
+   "type": "conseil",
+   "image": "images/detoures/panier.png",
+   "mode": "objet",
+   "taille": 420,
+   "en": {
+    "titre": "5. Respect inflation",
+    "texte": "Prices rise over time, so cash left idle buys less every year. Save first, then learn to invest."
+   },
+   "hu": {
+    "titre": "5. Számolj az inflációval",
+    "texte": "Az árak idővel nőnek, így a heverő pénz évről évre kevesebbet ér. Előbb takaríts meg, aztán tanulj meg befektetni."
+   },
+   "it": {
+    "titre": "5. Rispetta l'inflazione",
+    "texte": "I prezzi salgono nel tempo: i soldi fermi comprano meno ogni anno. Prima risparmia, poi impara a investire."
+   },
+   "de": {
+    "titre": "5. Unterschätz die Inflation nicht",
+    "texte": "Preise steigen, also kauft liegendes Geld jedes Jahr weniger. Erst sparen, dann investieren lernen."
+   },
+   "el": {
+    "titre": "5. Σεβάσου τον πληθωρισμό",
+    "texte": "Οι τιμές ανεβαίνουν, άρα τα λεφτά που μένουν ακίνητα αγοράζουν λιγότερα κάθε χρόνο. Πρώτα αποταμίευσε, μετά μάθε να επενδύεις."
+   },
+   "ro": {
+    "titre": "5. Ține cont de inflație",
+    "texte": "Prețurile cresc în timp, așa că banii ținuți degeaba cumpără mai puțin în fiecare an. Întâi economisește, apoi învață să investești."
+   },
+   "tr": {
+    "titre": "5. Enflasyonu hafife alma",
+    "texte": "Fiyatlar zamanla artar, kenarda duran nakit her yıl daha az şey alır. Önce biriktir, sonra yatırım yapmayı öğren."
+   },
+   "es-419": {
+    "titre": "5. Respeta la inflación",
+    "texte": "Los precios suben con el tiempo: el dinero parado compra menos cada año. Primero ahorra, luego aprende a invertir."
+   },
+   "pl": {
+    "titre": "5. Pamiętaj o inflacji",
+    "texte": "Ceny z czasem rosną, więc leżąca gotówka co roku kupuje mniej. Najpierw oszczędzaj, potem naucz się inwestować."
+   },
+   "sr": {
+    "titre": "5. Poštuj inflaciju",
+    "texte": "Cene vremenom rastu, pa novac koji stoji svake godine kupuje manje. Prvo štedi, pa nauči da investiraš."
+   }
+  },
+  {
+   "type": "fin",
+   "image": "images/detoures/fin-7.png",
+   "en": {
+    "texte": "Follow for more"
+   },
+   "hu": {
+    "texte": "Kövess még többért"
+   },
+   "it": {
+    "texte": "Seguimi per altro"
+   },
+   "de": {
+    "texte": "Folge für mehr"
+   },
+   "el": {
+    "texte": "Ακολούθησε για άλλα"
+   },
+   "ro": {
+    "texte": "Urmărește pentru mai mult"
+   },
+   "tr": {
+    "texte": "Daha fazlası için takip et"
+   },
+   "es-419": {
+    "texte": "Sígueme para más"
+   },
+   "pl": {
+    "texte": "Obserwuj po więcej"
+   },
+   "sr": {
+    "texte": "Zaprati za još"
+   }
+  }
+ ]
+}

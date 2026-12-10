@@ -43,9 +43,11 @@
 -- suite_garde_min 0.10, suite_tranche_min 20, suite_nouveaux_max 10.
 --
 -- ✅ Appliquée le 2026-12-10 à 10 h 19 (heure de Paris, MCP), sur go de Max. Juste après : cron `sources-essais-juger`
--- à '2 4,5 * * *', 20 sources épuisées, 30 contenus prioritaires (7 sources). Essai à blanc du tirage du 11/12 avant
--- la migration (tirage `ombre` annulé) : 6 des 25 contenus prioritaires y avaient un test. @mindreva.uk levée à la
--- main dans la foulée (`sources_essai_lever`).
+-- à '2 4,5 * * *', 20 sources épuisées, 30 contenus prioritaires (7 sources). Essais à blanc du tirage du 11/12
+-- (tirages `ombre` lancés par un cron unique et annulés, rien d'écrit) : avant, 6 des 25 contenus prioritaires avaient
+-- un test (11 passages) ; après, 19 sur 30 (36 passages). Passages de test des sources à l'essai : 73 → 112. Sur
+-- 1 780 créneaux : tests 480 → 520, récoltes 1 276 → 1 236. @mindreva.uk levée à la main dans la foulée
+-- (`sources_essai_lever`) : 64 slideshows enfilés.
 --
 -- Retour arrière : cron `sources-essais-juger` à '2 4,5 * * 1' ; `sources_essais_juger` de 0885 ;
 -- `bleo_tirage` : retirer les lignes `v_essai_prio` (ou les deux `then -1`) ; `bleo_sources_lot` de 0772 et

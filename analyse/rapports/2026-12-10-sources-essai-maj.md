@@ -74,8 +74,18 @@ Max : « fais 1, 2 et 4 (le jugement doit rester assez facile, on a pas bcp d'im
 - **4. Le délai ne coupe plus une source sans créneaux.**
   - Passé 21 jours, l'essai reste ouvert tant que la source a encore de quoi être mesurée : un contenu à tester, ou un passage posé pas encore mesuré.
   - La fin reste garantie : à 42 jours, l'ancienne règle s'applique.
-  - Dans la file à juger, les contenus des sources à l'essai qui attendent leurs mesures passent maintenant avant les imports frais, juste ce qu'il faut pour leurs 10 mesures. Le 10/12 : 6 sources, 25 contenus (deviens_indestructible : 4).
+  - Dans la file à juger, les contenus des sources à l'essai qui attendent leurs mesures passent maintenant avant les imports frais, juste ce qu'il faut pour leurs 10 mesures. Le 10/12, après la migration : 7 sources, 30 contenus (deviens_indestructible : 4).
+  - **Essai à blanc du tirage du 11/12 (annulé, rien d'écrit) :**
+
+    | | Avant | Après |
+    | --- | --- | --- |
+    | Contenus prioritaires avec un test | 6 sur 25 | 19 sur 30 |
+    | Passages de test des sources à l'essai | 73 | 112 |
+    | Tests, sur 1 780 créneaux | 480 | 520 |
+    | Récoltes | 1 276 | 1 236 |
+
+    Le prix : 40 récoltes de moins sur 1 276 (3 %), le temps que ces sources aient leurs 10 mesures.
 - **3. (part de 10 k dans le verdict) : pas fait,** comme demandé.
-- **mindreva.uk :** essai levé à la main (`sources_essai_lever`). Ses 30 slideshows étaient tous gardés. La tranche suivante (100 posts, les plus vus d'abord) part tout de suite.
+- **mindreva.uk :** essai levé à la main (`sources_essai_lever`). Ses 30 slideshows étaient tous gardés. Le relevé de son profil est parti à 10 h 19 : 64 slideshows de plus sont dans la file d'import, soit tout le reste de son catalogue.
 
 Retour arrière : voir l'en-tête de la migration. Le plus simple pour le point 2 : mettre `suite_garde_min` à 0.

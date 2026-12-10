@@ -9,13 +9,15 @@ vi.mock("./finApp", async (orig) => ({ ...(await orig<typeof import("./finApp")>
 
 import { DialogueACocher } from "./DialogueACocher";
 import {
-  choixPourPost, exemplesDuCompte, grouperParCompte, type PostACocher, remplacementPossible, verdictExemples,
+  choixEffectifs, choixPourPost, exemplesDuCompte, grouperParCompte, type PostACocher, remplacementPossible, resumeVision,
+  verdictExemples,
 } from "./finApp";
 
 const slides = (n: number) => Array.from({ length: n }, (_, i) => ({ position: i + 1, url: `https://x/brut/${i + 1}.jpg` }));
 const post = (id: string, compte: string | null, n = 6): PostACocher => ({
   id, titre: `post ${id}`, source_url: `https://www.tiktok.com/@${compte}/photo/1`, created_at: "2026-12-10T08:00:00Z",
   vues_source: 120000, langue_source: "en", compte_id: compte ? `id-${compte}` : null, handle: compte, regle_compte: null,
+  suggestion: null, suggestion_raison: null,
   labels: ["food_girl_carbs"], application: { id: "app-c", nom: "Calyra" }, slides: slides(n),
 });
 const posts = (compte: string, nombre: number, n = 6) => Array.from({ length: nombre }, (_, i) => post(`${compte}-${i + 1}`, compte, n));
@@ -63,6 +65,19 @@ describe("finApp : décider par compte", () => {
   });
 });
 
+describe("finApp : la vision", () => {
+  it("prend le clic de Max, sinon la suggestion de la vision", () => {
+    const [a, b, c] = [post("a", "x"), { ...post("b", "x"), suggestion: "ecarter" as const }, { ...post("c", "x"), suggestion: "ajouter" as const }];
+    expect(choixEffectifs([a!, b, c], { c: "remplacer" })).toEqual({ b: "ecarter", c: "remplacer" });
+  });
+
+  it("résume ce que propose la vision, les plus nombreux d'abord", () => {
+    const avec = (id: string, s: "ajouter" | "ecarter" | null) => ({ ...post(id, "x"), suggestion: s });
+    expect(resumeVision([avec("1", "ecarter"), avec("2", "ajouter"), avec("3", "ajouter"), avec("4", null)]))
+      .toEqual([{ choix: "ajouter", nombre: 2 }, { choix: "ecarter", nombre: 1 }]);
+  });
+});
+
 describe("DialogueACocher", () => {
   beforeEach(() => {
     Object.values(fa).forEach((f) => f.mockReset());
@@ -93,7 +108,7 @@ describe("DialogueACocher", () => {
     cliquer(b!, /Ne pas importer/);
     cliquer(c!, /Ajouter à la fin/);
     expect(screen.queryByRole("button", { name: /Appliquer/ })).toBeNull();
-    expect(screen.getByText(/choisis post par post/)).toBeTruthy();
+    expect(screen.getByText(/vérifie post par post/)).toBeTruthy();
     const toutes = lignes("thatgirlvaultco");
     expect(toutes).toHaveLength(5);
     cliquer(toutes[3]!, /Ajouter à la fin/);
@@ -144,5 +159,27 @@ describe("DialogueACocher", () => {
     for (const l of lignes("jessicagxm")) cliquer(l, /Ne pas importer/);
     fireEvent.click(screen.getByRole("button", { name: /Appliquer « Ne pas importer »/ }));
     expect(await screen.findByText("@jessicagxm : à cocher : réservé aux admins")).toBeTruthy();
+  });
+
+  it("pré-sélectionne la vision et valide tout le compte, chacun son choix", async () => {
+    const liste = posts("thatgirlvaultco", 5).map((p, i) => ({
+      ...p, suggestion: (i === 4 ? "ecarter" : "ajouter") as "ecarter" | "ajouter", suggestion_raison: i === 4 ? "parfums : hors sujet" : "un plat",
+    }));
+    fa.lireACocher.mockResolvedValue({ total: 5, contenus: liste });
+    fa.cocherLot.mockResolvedValue({ faits: 5, echecs: 0, replis: 0 });
+    rendre();
+    await screen.findByRole("region", { name: "Compte @thatgirlvaultco" });
+    expect(screen.getByText(/Vision : 4 Ajouter à la fin · 1 Ne pas importer\./)).toBeTruthy();
+    const [premiere] = lignes("thatgirlvaultco");
+    expect(within(premiere!).getByRole("button", { name: /Ajouter à la fin|Ne pas importer/, pressed: true })).toBeTruthy();
+    if (!screen.queryByRole("button", { name: "Valider les 5 posts choisis" })) {
+      fireEvent.click(screen.getByRole("button", { name: "Voir les 5 posts" }));
+    }
+    fireEvent.click(screen.getByRole("button", { name: "Valider les 5 posts choisis" }));
+    await waitFor(() => expect(fa.cocherLot).toHaveBeenCalledTimes(1));
+    const envoi = fa.cocherLot.mock.calls[0]![0] as { id: string; choix: string }[];
+    expect(envoi).toHaveLength(5);
+    expect(envoi.find((x) => x.id === "thatgirlvaultco-5")!.choix).toBe("ecarter");
+    expect(await screen.findByText(/5 posts cochés, chacun son choix\./)).toBeTruthy();
   });
 });

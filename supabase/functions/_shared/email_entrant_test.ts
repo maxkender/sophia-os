@@ -53,3 +53,10 @@ Deno.test("13/11 : captures jointes gardées, images Gmail retirées du texte, v
   assertEquals(emailReel([null, "", "ana@sophia.com", "Ana@Gmail.com"]), "ana@gmail.com");
   assertEquals(emailReel(["ana@sophia.com"]), null);
 });
+
+Deno.test("09/12 : nos propres envois et les notifications des plateformes ne deviennent jamais une demande", () => {
+  for (const de of ["support@vikstudios.com", "noreply@sophia-culture.com", "x@mail.upwork.com", "team@mellow.io", "notification@facebookmail.com"]) {
+    assertEquals(lireEmailsBrevo({ items: [{ MessageId: de, From: { Address: de }, Subject: "Hi", RawTextBody: "list" }] }).length, 0, de);
+  }
+  assertEquals(lireEmailsBrevo({ items: [{ MessageId: "c", From: { Address: "candidate@gmail.com" }, Subject: "Job", RawTextBody: "How does the job work?" }] }).length, 1);
+});

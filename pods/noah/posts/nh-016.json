@@ -1,0 +1,543 @@
+{
+ "id": "nh-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+  "vues": 21900,
+  "publie_le": "2026-12-06",
+  "accroche": "5 rare habits that make people take you seriously (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits that make people take you seriously (niche list)",
+  "hu": "5 ritka szokás, amitől komolyan vesznek (niche lista)",
+  "sr": "5 retkih navika zbog kojih te shvataju ozbiljno (niche lista)",
+  "it": "5 abitudini rare che fanno sì che gli altri ti prendano sul serio (lista di nicchia)",
+  "ro": "5 obiceiuri rare care îi fac pe oameni să te ia în serios (listă de nișă)",
+  "pt-BR": "5 hábitos raros que fazem as pessoas te levarem a sério (lista de nicho)",
+  "tr": "insanların seni ciddiye almasını sağlayan 5 nadir alışkanlık (niş liste)"
+ },
+ "legendes": {
+  "en": "say less, mean more. save this.\n\n#selfimprovement #screentime #mindset #discipline #lockedin",
+  "hu": "mondj kevesebbet, de komolyan. mentsd el.\n\n#önfejlesztés #képernyőidő #mindset #fegyelem #fókusz",
+  "sr": "govori manje, misli ozbiljno. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #mindset #disciplina #fokus",
+  "it": "parla meno, ma sul serio. salvalo.\n\n#crescitapersonale #tempodischermo #mindset #disciplina #focus",
+  "ro": "vorbește mai puțin, dar serios. salvează asta.\n\n#dezvoltarepersonala #timpecran #mindset #disciplina #focus",
+  "pt-BR": "fale menos, com mais peso. salva isso.\n\n#autodesenvolvimento #tempodetela #mindset #disciplina #foco",
+  "tr": "az konuş, ciddi konuş. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #mindset #disiplin #odak"
+ },
+ "musique": {
+  "titre": "MD1",
+  "url": "https://www.tiktok.com/music/original-sound-7693780010826532916"
+ },
+ "images": {
+  "images/source/7716151429496442126/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 1
+  },
+  "images/source/7716151429496442126/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 2
+  },
+  "images/banque/homme-scene-bras.jpg": {
+   "source": "banque",
+   "banque": "849ca421-bd27-40d2-8d0a-ecc369a88973"
+  },
+  "images/source/7716151429496442126/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 3
+  },
+  "images/source/7716151429496442126/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 4
+  },
+  "images/banque/homme-costume-doigt.jpg": {
+   "source": "banque",
+   "banque": "06d02480-8c69-4750-bef8-3db7247220c7"
+  },
+  "images/source/7716151429496442126/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 5
+  },
+  "images/source/7716151429496442126/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7716151429496442126",
+   "slide": 6
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits that make people take you seriously (niche list) » (21,9 k vues, 06/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : 2 photo(s) de femme (slide(s) 2, 4) remplacée(s) par des photos d'hommes de la banque, recadrées. Couverture : le logo Apple pixellisé (marque lisible). Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (leçon courte écrite par des profs, quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7716151429496442126/1.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      636,
+      766,
+      142,
+      158
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      69,
+      235,
+      991,
+      180
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 34,
+     "box": [
+      546,
+      943,
+      400,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 rare habits that make people\n_take you seriously_",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokás, amitől\n_komolyan vesznek_",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika zbog kojih\n_te shvataju ozbiljno_",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare che fanno sì\nche gli altri _ti prendano sul serio_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare care îi fac\npe oameni _să te ia în serios_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros que fazem as\npessoas _te levarem a sério_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "insanların seni _ciddiye almasını_\nsağlayan 5 nadir alışkanlık",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7716151429496442126/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      530,
+      440,
+      506,
+      626
+     ],
+     "src": "images/banque/homme-scene-bras.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      490,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "1. stop saying _\"sorry\"_",
+    "s": "\"sorry, quick question\" becomes \"quick question\"",
+    "c": "you're not in the way, so _don't talk like you are_"
+   },
+   "hu": {
+    "t": "1. ne mondd, hogy _„bocsi”_",
+    "s": "a „bocsi, egy gyors kérdés” helyett: „egy gyors kérdés”",
+    "c": "nem vagy útban, úgyhogy _ne is beszélj úgy_"
+   },
+   "sr": {
+    "t": "1. prestani da govoriš _„izvini”_",
+    "s": "„izvini, brzo pitanje” postaje „brzo pitanje”",
+    "c": "ne smetaš nikome, pa _ne pričaj kao da smetaš_"
+   },
+   "it": {
+    "t": "1. smetti di dire _\"scusa\"_",
+    "s": "\"scusa, una domanda veloce\" diventa \"una domanda veloce\"",
+    "c": "non sei d'intralcio, quindi _non parlare come se lo fossi_"
+   },
+   "ro": {
+    "t": "1. nu mai spune _„scuze”_",
+    "s": "„scuze, o întrebare rapidă” devine „o întrebare rapidă”",
+    "c": "nu încurci pe nimeni, deci _nu vorbi ca și cum ai încurca_"
+   },
+   "pt-BR": {
+    "t": "1. pare de dizer _\"desculpa\"_",
+    "s": "\"desculpa, uma pergunta rápida\" vira \"uma pergunta rápida\"",
+    "c": "você não está atrapalhando, então _não fale como se estivesse_"
+   },
+   "tr": {
+    "t": "1. _\"pardon\"_ demeyi bırak",
+    "s": "\"pardon, kısa bir sorum var\" yerine \"kısa bir sorum var\"",
+    "c": "kimseye engel olmuyorsun, o yüzden _öyleymiş gibi konuşma_"
+   }
+  },
+  {
+   "image": "images/source/7716151429496442126/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      620,
+      441,
+      440,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. show up _prepared_",
+    "s": "you read it before the meeting, not during it",
+    "c": "people notice who _did the homework_"
+   },
+   "hu": {
+    "t": "2. érkezz _felkészülten_",
+    "s": "a megbeszélés előtt olvasod el, nem közben",
+    "c": "az emberek észreveszik, ki _csinálta meg a házit_"
+   },
+   "sr": {
+    "t": "2. dođi _spreman_",
+    "s": "pročitaš to pre sastanka, ne tokom njega",
+    "c": "ljudi primete ko je _uradio domaći_"
+   },
+   "it": {
+    "t": "2. arriva _preparato_",
+    "s": "lo leggi prima della riunione, non durante",
+    "c": "la gente nota chi _ha fatto i compiti_"
+   },
+   "ro": {
+    "t": "2. vino _pregătit_",
+    "s": "citești înainte de ședință, nu în timpul ei",
+    "c": "oamenii observă cine _și-a făcut temele_"
+   },
+   "pt-BR": {
+    "t": "2. chegue _preparado_",
+    "s": "você lê antes da reunião, não durante",
+    "c": "as pessoas notam quem _fez a lição de casa_"
+   },
+   "tr": {
+    "t": "2. _hazırlıklı_ gel",
+    "s": "toplantıdan önce okursun, toplantı sırasında değil",
+    "c": "insanlar _ödevini yapanı_ fark eder"
+   }
+  },
+  {
+   "image": "images/source/7716151429496442126/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      476,
+      440,
+      566,
+      626
+     ],
+     "src": "images/banque/homme-costume-doigt.jpg"
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      436,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "3. _finish your sentences_",
+    "s": "no \"like\", no trailing off, no \"or whatever\" at the end",
+    "c": "say it and _stop talking_"
+   },
+   "hu": {
+    "t": "3. _fejezd be a mondataidat_",
+    "s": "semmi „mondjuk”, semmi elharapott mondat, semmi „vagy mi” a végén",
+    "c": "mondd ki, aztán _hallgass_"
+   },
+   "sr": {
+    "t": "3. _završavaj rečenice_",
+    "s": "bez „kao”, bez nedovršenih rečenica, bez „ili šta već” na kraju",
+    "c": "kaži i _prestani da pričaš_"
+   },
+   "it": {
+    "t": "3. _finisci le tue frasi_",
+    "s": "niente \"tipo\", niente frasi a metà, niente \"o boh\" alla fine",
+    "c": "dillo e _smetti di parlare_"
+   },
+   "ro": {
+    "t": "3. _termină-ți propozițiile_",
+    "s": "fără „gen”, fără fraze neterminate, fără „sau ce-o fi” la final",
+    "c": "spune și _taci_"
+   },
+   "pt-BR": {
+    "t": "3. _termine suas frases_",
+    "s": "sem \"tipo\", sem frase pela metade, sem \"ou sei lá\" no final",
+    "c": "fale e _pare de falar_"
+   },
+   "tr": {
+    "t": "3. _cümlelerini bitir_",
+    "s": "\"yani\" yok, yarım kalan cümle yok, sonunda \"neyse işte\" yok",
+    "c": "söyle ve _sus_"
+   }
+  },
+  {
+   "image": "images/source/7716151429496442126/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      189
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      30,
+      530,
+      492,
+      638
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      526,
+      539,
+      534,
+      700
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. _hold your attention_",
+    "s": "a two hour meeting, a long talk, a slow conversation. you're still there at the end while everyone else is _checking their phone_",
+    "c": "i swapped some scrolling for one short lesson a day on the Sophia app: history, philosophy, science, written by teachers, with a quiz after each one\n\npro tip: a quiz at the end is _a good test of your attention_"
+   },
+   "hu": {
+    "t": "4. _tartsd meg a figyelmed_",
+    "s": "kétórás megbeszélés, hosszú előadás, lassú beszélgetés. a végén is ott vagy, miközben mindenki más _a telefonját nézi_",
+    "c": "a görgetés egy részét napi egy rövid leckére cseréltem a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, minden lecke után kvíz\n\npro tipp: a kvíz a végén _jó próbája a figyelmednek_"
+   },
+   "sr": {
+    "t": "4. _zadrži pažnju_",
+    "s": "sastanak od dva sata, dugo predavanje, spor razgovor. ti si i dalje tu na kraju, dok svi ostali _gledaju u telefon_",
+    "c": "deo skrolovanja zamenio sam jednom kratkom lekcijom dnevno u aplikaciji Sophia: istorija, filozofija, nauka, pišu ih profesori, a posle svake ide kviz\n\npro savet: kviz na kraju je _dobar test tvoje pažnje_"
+   },
+   "it": {
+    "t": "4. _mantieni l'attenzione_",
+    "s": "una riunione di due ore, un discorso lungo, una conversazione lenta. alla fine ci sei ancora, mentre tutti gli altri _guardano il telefono_",
+    "c": "ho sostituito un po' di scroll con una breve lezione al giorno sull'app Sophia: storia, filosofia, scienze, scritte da insegnanti, con un quiz dopo ognuna\n\nconsiglio: il quiz finale è _un buon test per la tua attenzione_"
+   },
+   "ro": {
+    "t": "4. _păstrează-ți atenția_",
+    "s": "o ședință de două ore, o discuție lungă, o conversație lentă. ești încă acolo la final, în timp ce toți ceilalți _se uită în telefon_",
+    "c": "am înlocuit o parte din scroll cu o lecție scurtă pe zi în aplicația Sophia: istorie, filozofie, știință, scrise de profesori, cu un quiz după fiecare\n\nsfat: quizul de la final e _un test bun pentru atenția ta_"
+   },
+   "pt-BR": {
+    "t": "4. _segure sua atenção_",
+    "s": "uma reunião de duas horas, uma palestra longa, uma conversa lenta. você continua ali no final, enquanto todo mundo _olha o celular_",
+    "c": "troquei parte da rolagem por uma lição curta por dia no app Sophia: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma\n\ndica: o quiz no final é _um bom teste da sua atenção_"
+   },
+   "tr": {
+    "t": "4. _dikkatini koru_",
+    "s": "iki saatlik toplantı, uzun bir konuşma, yavaş bir sohbet. herkes _telefonuna bakarken_ sen sonuna kadar oradasın",
+    "c": "kaydırmanın bir kısmını Sophia uygulamasında günde bir kısa derse çevirdim: tarih, felsefe, bilim; dersleri öğretmenler yazıyor, her dersten sonra bir quiz var\n\nipucu: sondaki quiz _dikkatin için iyi bir test_"
+   }
+  },
+  {
+   "image": "images/source/7716151429496442126/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      344,
+      1030,
+      58
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      441,
+      430,
+      430
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. _write it down_ when they talk",
+    "s": "a notebook open while someone explains something",
+    "c": "it tells people _you're actually listening_"
+   },
+   "hu": {
+    "t": "5. _jegyzetelj_, amikor beszélnek",
+    "s": "nyitott jegyzetfüzet, amíg valaki elmagyaráz valamit",
+    "c": "megmutatja, hogy _tényleg figyelsz_"
+   },
+   "sr": {
+    "t": "5. _zapisuj_ dok pričaju",
+    "s": "otvorena sveska dok ti neko nešto objašnjava",
+    "c": "ljudima govori da _zaista slušaš_"
+   },
+   "it": {
+    "t": "5. _prendi appunti_ quando parlano",
+    "s": "un quaderno aperto mentre qualcuno spiega qualcosa",
+    "c": "dice alle persone che _stai davvero ascoltando_"
+   },
+   "ro": {
+    "t": "5. _notează_ când vorbesc",
+    "s": "un caiet deschis cât timp cineva explică ceva",
+    "c": "le arată oamenilor că _chiar asculți_"
+   },
+   "pt-BR": {
+    "t": "5. _anote_ quando falam",
+    "s": "um caderno aberto enquanto alguém explica algo",
+    "c": "isso mostra que _você está ouvindo de verdade_"
+   },
+   "tr": {
+    "t": "5. konuşurlarken _not al_",
+    "s": "biri bir şey anlatırken açık bir defter",
+    "c": "insanlara _gerçekten dinlediğini_ gösterir"
+   }
+  }
+ ]
+}

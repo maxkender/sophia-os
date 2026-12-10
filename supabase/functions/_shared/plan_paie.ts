@@ -3,7 +3,7 @@
  * pour une ligne, et si le contrat peut être fermé. Rien ne part sans le clic de Max (fonction upwork, plan_paie_executer).
  */
 import { ETATS_FINANCES } from "./upwork.ts";
-import { type JalonUpwork, PAYEES } from "./paiement.ts";
+import { type JalonUpwork, PAYEES, periodeJalonJours } from "./paiement.ts";
 
 export interface LignePlan {
   groupe: "liberer" | "liberer_fermer" | "grok" | "bloque" | "kill";
@@ -44,3 +44,21 @@ export const jalonPaye = (jalons: JalonUpwork[] | null, id: string) => (jalons ?
 
 /** L'ordre d'exécution : on libère toujours AVANT de fermer ou de killer (un kill attend sa paie). */
 export const ORDRE_GROUPES: LignePlan["groupe"][] = ["liberer", "liberer_fermer", "grok", "kill"];
+
+/**
+ * 09/12 (Max : « payer seulement les semaines finies ») : un jalon se libère seul une fois son échéance passée.
+ * Sans échéance chez Upwork, on ne peut pas savoir : refusé.
+ */
+export function echeancePassee(j: Pick<JalonUpwork, "id" | "echeance"> & { nom?: string | null }, maintenant: Date): { ok: true } | { ok: false; raison: string } {
+  // 09/12 (soir) : un « Days DD–DD/MM » sans échéance chez Upwork : la fin de sa période, lue dans son nom.
+  const jours = !j.echeance ? periodeJalonJours(j.nom, maintenant.toISOString().slice(0, 10)) : null;
+  const echeance = j.echeance ?? (jours ? `${jours.fin}T00:00:00.000Z` : null);
+  if (!echeance) return { ok: false, raison: `jalon ${j.id} sans échéance chez Upwork : période à vérifier à la main` };
+  const fin = new Date(echeance);
+  if (Number.isNaN(fin.getTime())) return { ok: false, raison: `jalon ${j.id} : échéance illisible` };
+  // L'échéance Upwork tombe à minuit UTC le dernier jour : la période est finie le lendemain.
+  if (fin.getTime() + 24 * 3600 * 1000 > maintenant.getTime()) {
+    return { ok: false, raison: `jalon ${j.id} : période pas finie (échéance ${echeance.slice(0, 10)})` };
+  }
+  return { ok: true };
+}

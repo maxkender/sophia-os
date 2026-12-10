@@ -2,7 +2,7 @@
 
 La boîte (règle du 6/12, 0986) liste 116 de ses posts à 10 k vues ou plus. Presque tous montrent des produits de marque ou une enseigne (Aldi, Tesco, Greggs, M&S, McDonald's…), sa méthode, ou du médical : ce podz ne les refait pas (`AGENT.md`, `pods/CALYRA.md`). À écarter par un admin (`podz_ecarter('yesmethod', '<lien>', '<raison>')`), sinon la boîte les propose chaque jour et bloque les full tests.
 
-Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12), ym-007, ym-008 (slides de texte en Glacial, 08/12).
+Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de texte, 07/12), ym-007, ym-008 (slides de texte en Glacial, 08/12), ym-009 à ym-013 (paliers 5 k et 3 k, slides de texte, 09/12).
 
 | Vues | Post | Raison |
 | --- | --- | --- |
@@ -122,3 +122,24 @@ Refaits : ym-002, ym-003, ym-004 (listes de repas), ym-005, ym-006 (slides de te
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7517278938230639894 | « malnourished », « depression » : médical (CALYRA.md) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7375121029535894817 | paquets de marque (Heinz, Heck, Tesco) (planche vue) |
 | 10 k | https://www.tiktok.com/@theyesmethod/photo/7687681888789548310 | Domino's, McDonald's, Greggs, Subway, Cadbury |
+
+## Paliers 5 k et 3 k (1014, 1016) : revue du 09/12
+
+La boîte n'affiche que 15 posts (tous ci-dessus, à écarter). La liste complète vient de `npm run veille -- --posts 400 --jours 3000 --top 400` (0,68 $ le 09/12, `donnees/veille/2026-12-09.json`, 140 diaporamas à 3 k ou plus hors de ce tableau). Le CDN de TikTok est fermé au réseau des podz : `npm run veille -- --urls …` fait passer les slides par Apify (depuis #2881).
+
+Refaits le 09/12 : 7623701564095515926 (ym-009), 7625580173139643670 (ym-010), 7634236687261961494 (ym-011, étiquette Tesco retirée), 7565059891962858755 (ym-012), 7572301857482329347 (ym-013).
+
+| Vues | Post | Raison |
+| --- | --- | --- |
+| 8,9 k | https://www.tiktok.com/@theyesmethod/photo/7671365478614338838 | Domino's (The Big Dip) |
+| 8,8 k | https://www.tiktok.com/@theyesmethod/photo/7696975236738223383 | slides 2 à 6 vides (son texte est en surimpression TikTok, pas dans l'image) |
+| 8,5 k | https://www.tiktok.com/@theyesmethod/photo/7531667162067635479 | ses photos avant/après (son visage, promesse de résultat) |
+| 7,2 k | https://www.tiktok.com/@theyesmethod/photo/7575856867348319510 | McCafé sur chaque slide |
+| 6,9 k | https://www.tiktok.com/@theyesmethod/photo/7601460886108114198 | « January was your trial run » : hors saison, à refaire fin janvier |
+| 6,2 k | https://www.tiktok.com/@theyesmethod/photo/7570308215825501462 | Tesco, Slimming World |
+| 5,9 k | https://www.tiktok.com/@theyesmethod/photo/7543314687065132310 | Domino's |
+| 4,4 k | https://www.tiktok.com/@theyesmethod/photo/7569335619034352918 | produits de marque, sa méthode (Masterplan) |
+| 3,8 k | https://www.tiktok.com/@theyesmethod/photo/7495698277082533143 | « binge-restrict cycle » (trouble alimentaire, CALYRA.md) |
+| 3,6 k | https://www.tiktok.com/@theyesmethod/photo/7566718135441591574 | Wetherspoon, McDonald's |
+
+À regarder ensuite (légendes sans marque, slides de texte probables) : 7656103970334805250, 7565065397657996566, 7540330772322979094, 7574154916994813206, 7565985690387877142, 7517352291834285334, 7569892393789443350, 7538130608057355542, 7537379191243672854, 7535167944305872151.

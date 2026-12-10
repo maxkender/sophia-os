@@ -1,0 +1,399 @@
+{
+  "id": "ps-023",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@psychlab0/photo/7555856203633429782",
+    "vues": 176500,
+    "publie_le": "2025-09-30",
+    "accroche": "books i enjoyed reading as a current psychology student"
+  },
+  "titre": {
+    "en": "books i enjoyed reading as a psychology student",
+    "hu": "könyvek, amiket pszichológus- hallgatóként szívesen olvastam",
+    "sr": "knjige koje sam rado čitao kao student psihologije",
+    "it": "libri che ho amato leggere da studente di psicologia",
+    "ro": "cărți pe care mi-a plăcut să le citesc ca student la psihologie",
+    "pt-BR": "livros que eu amei ler como estudante de psicologia",
+    "tr": "psikoloji öğrencisi olarak okumayı sevdiğim kitaplar"
+  },
+  "legendes": {
+    "en": "what's the best book you read for class?\n\n#psychology #psychological #study #studytok #psychologystudent",
+    "hu": "mi volt a legjobb könyv, amit órára olvastál?\n\n#pszichológia #tanulás #studytok #pszichológushallgató #érdekességek",
+    "sr": "koja je najbolja knjiga koju si čitao za školu?\n\n#psihologija #učenje #studytok #studentpsihologije #zanimljivosti",
+    "it": "qual è il libro più bello che hai letto per la scuola?\n\n#psicologia #studio #studytok #studentedipsicologia #curiosità",
+    "ro": "care e cea mai bună carte citită pentru școală?\n\n#psihologie #studiu #studytok #studentlapsihologie #curiozitati",
+    "pt-BR": "qual o melhor livro que você leu pra aula?\n\n#psicologia #estudos #studytok #estudantedepsicologia #curiosidades",
+    "tr": "derse okuduğun en iyi kitap hangisiydi?\n\n#psikoloji #ders #studytok #psikolojiöğrencisi #bilgi"
+  },
+  "musique": {
+    "titre": "original sound (sa musique du 30/9/2025)",
+    "url": "https://www.tiktok.com/music/original-sound-7334779717684185861"
+  },
+  "images": {
+    "images/source/7570296051882593558/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/couverture-oct8.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 1
+    },
+    "images/fond/pluie.jpg": {
+      "source": "son fond propre (npm run fond)",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 2
+    },
+    "images/source/7570296051882593558/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 2
+    },
+    "images/source/7570296051882593558/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 3
+    },
+    "images/source/7570296051882593558/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@psychlab0/photo/7570296051882593558",
+      "slide": 4
+    }
+  },
+  "notes": "Remake de son post du 30/9/2025 (176,5 k vues, « books i enjoyed reading as a current psychology student », 6 livres sur son papier peint de neurones, au filigrane d'un autre compte : rien de ses slides de livres n'est repris), de la liste des posts prouvés de npm run boite, sans type_bleo, son lien en source. Ses couvertures (des titres et des visages lisibles) ne sont pas reprises : chaque livre est cité en texte seulement, son titre original et son auteur, avec une phrase vraie à sa façon. Les titres restent en anglais dans toutes les langues (pas de titre d'édition traduit inventé). Deux de ses livres gardés (Yalom, Stevenson ; les autres touchent au suicide, à la maltraitance ou au diagnostic), son fond `pluie` n'a que trois slides. SANS IA : sa couverture du 8/11 (fond propre couverture-oct8), ses slides de rue sous la pluie du 8/11 sur son fond propre `pluie` (sa canette et son enseigne floutées). Slide Sophia en 3e sur 4 (cta B, le LOGO, la phrase vraie).",
+  "slides": [
+    {
+      "image": "images/source/7570296051882593558/1.jpg",
+      "fond": "images/fond/couverture-oct8.jpg",
+      "zones": [
+        {
+          "id": "c",
+          "type": "couverture",
+          "box": [
+            150,
+            925,
+            790,
+            180
+          ]
+        },
+        {
+          "id": "marque",
+          "type": "flou",
+          "box": [
+            995,
+            95,
+            85,
+            115
+          ]
+        },
+        {
+          "id": "enseigne",
+          "type": "flou",
+          "box": [
+            855,
+            115,
+            70,
+            60
+          ]
+        },
+        {
+          "id": "eleves",
+          "type": "flou",
+          "box": [
+            120,
+            1810,
+            200,
+            110
+          ]
+        }
+      ],
+      "en": {
+        "c": "books i enjoyed reading as\na psychology student"
+      },
+      "hu": {
+        "c": "könyvek, amiket pszichológus-\nhallgatóként szívesen olvastam"
+      },
+      "sr": {
+        "c": "knjige koje sam rado čitao\nkao student psihologije"
+      },
+      "it": {
+        "c": "libri che ho amato leggere\nda studente di psicologia"
+      },
+      "ro": {
+        "c": "cărți pe care mi-a plăcut să le citesc\nca student la psihologie"
+      },
+      "pt-BR": {
+        "c": "livros que eu amei ler\ncomo estudante de psicologia"
+      },
+      "tr": {
+        "c": "psikoloji öğrencisi olarak\nokumayı sevdiğim kitaplar"
+      }
+    },
+    {
+      "image": "images/source/7570296051882593558/2.jpg",
+      "fond": "images/fond/pluie.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            680,
+            880,
+            700
+          ]
+        },
+        {
+          "id": "coca",
+          "type": "flou",
+          "box": [
+            880,
+            700,
+            200,
+            120
+          ]
+        },
+        {
+          "id": "enseigne2",
+          "type": "flou",
+          "box": [
+            600,
+            660,
+            150,
+            120
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            690,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            880,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Yalom, a psychiatrist, shares short lessons for young therapists, drawn from a long career of listening to patients."
+      },
+      "hu": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Yalom pszichiáter rövid tanácsokat ad fiatal terapeutáknak, hosszú pályája alatt, a betegei meghallgatásából leszűrve."
+      },
+      "sr": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Jalom, psihijatar, deli kratke lekcije za mlade terapeute, nastale tokom duge karijere slušanja pacijenata."
+      },
+      "it": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Yalom, psichiatra, condivide brevi lezioni per giovani terapeuti, nate da una lunga carriera passata ad ascoltare i pazienti."
+      },
+      "ro": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Yalom, psihiatru, împărtășește lecții scurte pentru tinerii terapeuți, adunate dintr-o carieră lungă în care și-a ascultat pacienții."
+      },
+      "pt-BR": {
+        "t": "The Gift of Therapy:",
+        "d": "Irvin Yalom, psiquiatra, compartilha lições curtas para jovens terapeutas, tiradas de uma longa carreira ouvindo pacientes."
+      },
+      "tr": {
+        "t": "The Gift of Therapy:",
+        "d": "Psikiyatr Irvin Yalom, hastalarını dinleyerek geçen uzun kariyerinden çıkardığı kısa dersleri genç terapistlerle paylaşıyor."
+      }
+    },
+    {
+      "image": "images/source/7570296051882593558/3.jpg",
+      "fond": "images/fond/pluie.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            680,
+            880,
+            700
+          ]
+        },
+        {
+          "id": "logo",
+          "type": "sophia",
+          "box": [
+            455,
+            500,
+            170,
+            170
+          ]
+        },
+        {
+          "id": "coca",
+          "type": "flou",
+          "box": [
+            880,
+            700,
+            200,
+            120
+          ]
+        },
+        {
+          "id": "enseigne2",
+          "type": "flou",
+          "box": [
+            600,
+            660,
+            150,
+            120
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            690,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            880,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "What I do instead of scrolling:",
+        "d": "I open the Sophia app: short lessons written by teachers (history, philosophy, science), with a quiz after each one. Ten minutes a day."
+      },
+      "hu": {
+        "t": "Amit görgetés helyett csinálok:",
+        "d": "Megnyitom a Sophia alkalmazást: tanárok által írt rövid leckék (történelem, filozófia, tudomány), minden lecke után egy kvízzel. Napi tíz perc."
+      },
+      "sr": {
+        "t": "Šta radim umesto skrolovanja:",
+        "d": "Otvorim aplikaciju Sophia: kratke lekcije koje su napisali nastavnici (istorija, filozofija, nauka), sa kvizom posle svake lekcije. Deset minuta dnevno."
+      },
+      "it": {
+        "t": "Cosa faccio invece di scrollare:",
+        "d": "Apro l'app Sophia: brevi lezioni scritte da insegnanti (storia, filosofia, scienze), con un quiz dopo ogni lezione. Dieci minuti al giorno."
+      },
+      "ro": {
+        "t": "Ce fac în loc să dau scroll:",
+        "d": "Deschid aplicația Sophia: lecții scurte scrise de profesori (istorie, filozofie, științe), cu un test scurt după fiecare lecție. Zece minute pe zi."
+      },
+      "pt-BR": {
+        "t": "O que eu faço em vez de rolar o feed:",
+        "d": "Eu abro o app Sophia: aulas curtas escritas por professores (história, filosofia, ciências), com um quiz depois de cada aula. Dez minutos por dia."
+      },
+      "tr": {
+        "t": "Kaydırmak yerine yaptığım şey:",
+        "d": "Sophia uygulamasını açıyorum: öğretmenlerin yazdığı kısa dersler (tarih, felsefe, bilim) ve her dersin ardından kısa bir test. Günde on dakika."
+      }
+    },
+    {
+      "image": "images/source/7570296051882593558/4.jpg",
+      "fond": "images/fond/pluie.jpg",
+      "zones": [
+        {
+          "id": "e",
+          "type": "efface",
+          "box": [
+            100,
+            680,
+            880,
+            700
+          ]
+        },
+        {
+          "id": "coca",
+          "type": "flou",
+          "box": [
+            880,
+            700,
+            200,
+            120
+          ]
+        },
+        {
+          "id": "enseigne2",
+          "type": "flou",
+          "box": [
+            600,
+            660,
+            150,
+            120
+          ]
+        },
+        {
+          "id": "t",
+          "type": "titre",
+          "box": [
+            120,
+            690,
+            840,
+            170
+          ]
+        },
+        {
+          "id": "d",
+          "type": "texte",
+          "box": [
+            120,
+            880,
+            840,
+            420
+          ],
+          "ancre": "haut"
+        }
+      ],
+      "en": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Robert Louis Stevenson’s short novel about a respected doctor and his darker self, still read as a story about the two sides of a person."
+      },
+      "hu": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Robert Louis Stevenson kisregénye egy tisztelt orvosról és sötétebb énjéről, amit ma is az ember két oldaláról szóló történetként olvasunk."
+      },
+      "sr": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Kratki roman Roberta Luisa Stivensona o uglednom doktoru i njegovoj mračnijoj strani, koji se i danas čita kao priča o dve strane čoveka."
+      },
+      "it": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Il breve romanzo di Robert Louis Stevenson su un medico rispettato e il suo lato più oscuro, letto ancora oggi come una storia sulle due facce di una persona."
+      },
+      "ro": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Romanul scurt al lui Robert Louis Stevenson despre un doctor respectat și latura lui întunecată, citit și azi ca o poveste despre cele două fețe ale unui om."
+      },
+      "pt-BR": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "O romance curto de Robert Louis Stevenson sobre um médico respeitado e seu lado mais sombrio, lido até hoje como uma história sobre os dois lados de uma pessoa."
+      },
+      "tr": {
+        "t": "Dr Jekyll and Mr Hyde:",
+        "d": "Robert Louis Stevenson'ın saygın bir doktor ve onun karanlık yüzü üzerine kısa romanı, bugün hâlâ insanın iki yüzünü anlatan bir hikâye olarak okunuyor."
+      }
+    }
+  ]
+}

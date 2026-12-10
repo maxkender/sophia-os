@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, isAbsolute, join } from "node:path";
 import { existsSync } from "node:fs";
 import type { Boite, ElementGeo, GeometrieSlide } from "./geometrie.ts";
+import { rendreSchema, type Schema } from "./schema.ts";
 
 const ICI = dirname(fileURLToPath(import.meta.url));
 GlobalFonts.registerFromPath(join(ICI, "..", "polices", "Inter-Regular.ttf"), "Inter");
@@ -71,6 +72,10 @@ export type Transcription = {
    * qui avale le texte voisin) : éléments de géométrie relevés à la main, qui
    * REMPLACENT ceux de la détection pour cette slide. */
   geometrie?: ElementGeo[];
+  /** Slide redessinée entièrement par code (cases, flèches, tableaux : voir
+   * schema.ts) au lieu d'être réécrite sur sa source. `textes` et `images`
+   * sont alors ignorés. */
+  schema?: Schema;
 };
 
 /** Applique les scissions demandées à la géométrie (nouveaux blocs a / b). */
@@ -129,6 +134,10 @@ export async function rendreSlide(
   tr: Transcription,
   options: { ressources?: RessourcesApp; variante?: number } = {},
 ): Promise<{ jpeg: Buffer; rapport: RapportSlide }> {
+  if (tr.schema) {
+    const { jpeg, avertissements } = await rendreSchema(tr.schema, geo.largeur, geo.hauteur);
+    return { jpeg, rapport: { avertissements } };
+  }
   if (tr.geometrie?.length) geo = { ...geo, elements: tr.geometrie };
   geo = appliquerScissions(geo, tr);
   const capture = options.ressources?.captures.length

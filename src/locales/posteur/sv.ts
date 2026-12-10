@@ -331,7 +331,7 @@ const sv: Record<string, string> = {
   "posts.texteSlide": "Text till fotot",
   "posts.title": "Inlägg",
   "recreationPosteur.texte": "Ditt konto @{{ancien}} ersattes av @{{nouveau}} {{le}}. Skapa @{{nouveau}} på TikTok och starta uppvärmningen före söndag midnatt: dina inlägg fortsätter {{lundi}}.",
-  "referral.dashCorps": "Tipsa någon om att bli kreatör. Om personen klarar sin första vecka med inlägg får du 10 $. 10 personer = 100 $.",
+  "referral.dashCorps": "Tipsa någon om att bli kreatör. Om personen klarar sin första vecka med inlägg får du 5 $. 10 personer = 50 $.",
   "referral.dashLien": "Öppna tipsen →",
   "referral.dashTitre": "Tipsa en kreatör",
   "retour.aideComparer": "Bläddra igenom båda, bild för bild. Feedbacken finns på nästa sida.",

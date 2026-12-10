@@ -65,6 +65,8 @@ export type Zone = {
   aligne?: "gauche";
   /** `legende` : en Open Sans Bold Italic (ses catégories « cultural hobbies »). */
   italique?: boolean;
+  /** Son contour sombre autour des lettres (« 8 psychology concepts », cg-013) : l'épaisseur du trait en px. */
+  contour?: number;
   /** `titre` : en Playfair Display Bold (ses titres en gras). */
   gras?: boolean;
   /** `image` : la photo qui remplace la sienne (images/banque/…, id dans `images` du post). */
@@ -592,7 +594,17 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       ctx.shadowOffsetY = 1;
       ctx.fillStyle = "#FFFFFF";
       const gauche = z.aligne === "gauche" ? x + (l - lm) / 2 : x + (l - w) / 2;
-      ctx.fillText(ln, Math.max(20, Math.min(L - 20 - w, gauche)), base0 + i * pasL);
+      const gx = Math.max(20, Math.min(L - 20 - w, gauche));
+      if (z.contour) {
+        ctx.save();
+        ctx.shadowColor = "transparent";
+        ctx.strokeStyle = "rgba(20,20,20,0.9)";
+        ctx.lineWidth = z.contour * 2;
+        ctx.lineJoin = "round";
+        ctx.strokeText(ln, gx, base0 + i * pasL);
+        ctx.restore();
+      }
+      ctx.fillText(ln, gx, base0 + i * pasL);
       ctx.restore();
     }
     ctx.letterSpacing = "0px";

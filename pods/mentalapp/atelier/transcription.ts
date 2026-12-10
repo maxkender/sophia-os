@@ -27,6 +27,11 @@ export type BlocTexte = Omit<BlocGeo, "id"> & {
    * une légende posée sur le bord d'une case).
    */
   ancre?: "haut" | "bas";
+  /**
+   * Taille imposée (px) : un bloc posé à la main là où la source n'avait pas
+   * ce texte (slide de l'appli d'un carrousel). Sinon calée sur l'original.
+   */
+  taille?: number;
   /** Couleur imposée (« #rrggbb »), sinon celle lue sur la slide. */
   couleur_texte?: string;
   /** Le texte anglais d'origine, UNE chaîne par ligne détectée : il sert à caler la taille. */
@@ -35,7 +40,12 @@ export type BlocTexte = Omit<BlocGeo, "id"> & {
   textes: Partial<Record<Langue, string[]>>;
 };
 
-export type SlideTranscrite = { position: number; blocs: BlocTexte[] };
+/**
+ * `source` : la slide source dont l'image sert de fond, quand ce n'est pas
+ * `position` (slide insérée, comme la slide Sophia à 4.5 d'un carrousel :
+ * le fond de la slide 4, ses textes refaits).
+ */
+export type SlideTranscrite = { position: number; source?: number; blocs: BlocTexte[] };
 
 export type Transcription = {
   source_id: string;

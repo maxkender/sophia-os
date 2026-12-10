@@ -1,0 +1,109 @@
+{
+ "id": "fa-106",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Math Tricks That Feel Like Magic"
+ },
+ "legendes": {
+  "en": "3 Math Tricks That Feel Like Magic #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta A, Sophia en 3e étape. Full test (BLEO V2, plus aucun post prouvé à refaire) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 MATH TRICKS",
+       "bronze": true
+      }
+     ],
+     "THAT FEEL",
+     [
+      {
+       "t": "LIKE MAGIC",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "MULTIPLY ANY",
+     "NUMBER BY 11"
+    ],
+    "video": {
+     "id": "VT76IaPudsI",
+     "titre": "90% don't know this math secret - how to multiply by 11",
+     "chaine": "MindYourDecisions",
+     "vues": "170K views",
+     "date": "12 years ago",
+     "duree": "3:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwGU65HHIY-c9XNKcj3doVPfm6BvhNX01pwvI5Ax7wmS8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "SQUARE NUMBERS",
+     "ENDING IN 5"
+    ],
+    "video": {
+     "id": "oV7Kxm3Zr_c",
+     "titre": "How to square numbers ending in 5",
+     "chaine": "MindYourDecisions",
+     "vues": "157K views",
+     "date": "12 years ago",
+     "duree": "2:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nwGU65HHIY-c9XNKcj3doVPfm6BvhNX01pwvI5Ax7wmS8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "ONE NEW TRICK",
+     "EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE 9 TIMES TABLE",
+     "ON YOUR FINGERS"
+    ],
+    "video": {
+     "id": "jEIeFV4oMp4",
+     "titre": "Nine times table | Multiplication hand trick",
+     "chaine": "TiME OCR",
+     "vues": "752K views",
+     "date": "11 years ago",
+     "duree": "3:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kOGuyzGKdlPU3fVmomB0fAmva6bu3pgj3rLn6HCyArQg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

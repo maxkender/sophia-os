@@ -44,13 +44,13 @@ describe("PAYS_OS", () => {
 });
 
 describe("bonusPotentielUsd", () => {
-  it("compte 10 $ par recrue éligible (première semaine de posts terminée)", () => {
-    expect(BONUS_PAR_RECRUE_USD).toBe(10);
+  it("compte 5 $ par recrue éligible (première semaine de posts terminée, 09/12)", () => {
+    expect(BONUS_PAR_RECRUE_USD).toBe(5);
     expect(bonusPotentielUsd(0)).toBe(0);
-    expect(bonusPotentielUsd(1)).toBe(10);
-    expect(bonusPotentielUsd(10)).toBe(100);
+    expect(bonusPotentielUsd(1)).toBe(5);
+    expect(bonusPotentielUsd(10)).toBe(50);
     expect(bonusPotentielUsd(-2)).toBe(0);
-    expect(bonusPotentielUsd(2.9)).toBe(20);
+    expect(bonusPotentielUsd(2.9)).toBe(10);
   });
 });
 

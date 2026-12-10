@@ -362,6 +362,10 @@ legend { font-weight: 600; font-size: .95rem; padding: 0; margin-bottom: 8px; }
 
 /* Contrat */
 .resume { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; }
+/* 09/12 : la paie sous le titre de l'accueil. */
+.hero__paie { display: grid; gap: 4px; border-radius: 18px; background: #f3f6ff; border: 1px solid #004dff22; padding: 12px 16px; font-size: 1.05rem; max-width: 38rem; text-wrap: pretty; }
+.hero__paie strong { font-weight: 650; }
+.hero__paie-autres { color: var(--muted); font-size: .9rem; }
 .hero__apropos { color: var(--muted); font-size: .95rem; margin-top: 10px; max-width: 38rem; }
 .contrat {
   white-space: pre-wrap;
@@ -415,6 +419,10 @@ legend { font-weight: 600; font-size: .95rem; padding: 0; margin-bottom: 8px; }
 .sous-etapes li.fait { color: var(--muted); }
 .sous-etapes li.fait span { background: var(--ok); border-color: var(--ok); }
 .sous-etapes li.attente span { border-color: var(--amber); background: var(--amber); color: var(--navy); }
+/* 09/12 : les étapes numérotées de la création du compte TikTok (le numéro visible, une étape sur plusieurs lignes). */
+.sous-etapes--numeros li { align-items: flex-start; }
+.sous-etapes--numeros li span { color: var(--muted); font-weight: 600; }
+.sous-etapes--numeros li > div { display: grid; gap: 6px; justify-items: start; min-width: 0; }
 .connexion dd a { font-weight: 600; overflow-wrap: anywhere; }
 .pastille { display: inline-block; font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; background: #f1f4fb; color: var(--muted); border-radius: 999px; padding: 3px 10px; }
 
@@ -565,6 +573,53 @@ main.onb.halo { overflow: clip; }
   .onb--long .onb__texte { font-size: 1.02rem; line-height: 1.5; }
   .onb--long .onb__cadre { gap: 16px; }
 }
+/* 09/12 (Max) : la suite en frise verticale (écran 3), étape par étape en faisant défiler ; le trait se remplit. */
+.onb--frise .onb__corps { align-content: start; }
+.onb__frise { width: 100%; gap: 22px; }
+.frise { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; width: 100%; }
+.frise__etape {
+  --point: 34px;
+  position: relative; display: grid; grid-template-columns: var(--point) 1fr; column-gap: 16px; padding-bottom: 26px;
+  opacity: 0; transform: translateY(14px);
+  transition: opacity .5s var(--ease), transform .5s var(--ease); transition-delay: var(--delai, 0ms);
+}
+.frise__etape.visible { opacity: 1; transform: none; }
+.frise__etape:last-child { padding-bottom: 0; }
+/* Le trait jusqu'à l'étape suivante : un rail clair, rempli du dégradé de la marque quand l'étape suivante est vue. */
+.frise__etape:not(:last-child)::before, .frise__etape:not(:last-child)::after {
+  content: ""; position: absolute; inset-inline-start: calc(var(--point) / 2 - 1.5px); top: calc(var(--point) + 4px); bottom: 4px;
+  width: 3px; border-radius: 3px; background: var(--line);
+}
+.frise__etape:not(:last-child)::after {
+  background: linear-gradient(to bottom, var(--blue), var(--violet)); transform: scaleY(0); transform-origin: top;
+  transition: transform .55s var(--ease); transition-delay: calc(var(--delai, 0ms) + 120ms);
+}
+.frise__etape.relie::after { transform: scaleY(1); }
+.frise__point {
+  width: var(--point); height: var(--point); border-radius: 50%; display: grid; place-items: center; z-index: 1;
+  font-family: var(--mono); font-size: .9rem; font-weight: 600; color: var(--muted);
+  background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--line-strong);
+  transition: background .4s, color .4s, box-shadow .4s; transition-delay: var(--delai, 0ms);
+}
+.frise__etape.visible .frise__point { background: var(--brand-gradient); color: var(--white); box-shadow: 0 8px 20px -10px #004dffaa; }
+.frise__contenu { display: grid; gap: 8px; align-content: start; min-width: 0; padding-top: 4px; }
+.frise__titre { font-size: clamp(1.05rem, 1.5vw, 1.2rem); font-weight: 550; line-height: 1.4; text-wrap: pretty; }
+.frise__etape--depart .frise__contenu {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 14px 16px;
+  box-shadow: 0 24px 60px -40px #002da059;
+}
+.frise__date {
+  justify-self: start; border-radius: 999px; padding: 4px 14px; font-weight: 650; font-size: 1.05rem;
+  color: var(--white); background: var(--brand-gradient);
+}
+.frise__detail { color: var(--fg-soft); font-size: .98rem; line-height: 1.5; text-wrap: pretty; }
+.frise__exemple { justify-self: start; }
+.onb__engagement { color: var(--fg-soft); font-weight: 550; }
+/* La paie par semaine (écran 4 et FAQ) : le message neutre quand aucun pays n'est choisi. */
+.ma-paie { display: grid; gap: 12px; }
+.faq__voir { justify-self: start; margin-top: 8px; }
+.faq__paie { margin-top: 8px; }
+
 .onb__revoir { padding-top: clamp(16px, 3vw, 28px); margin-bottom: calc(-1 * clamp(16px, 3vw, 40px)); position: relative; z-index: 1; }
 @keyframes onb-entree { from { opacity: 0; transform: translateY(10px); } }
 @keyframes onb-curseur { 50% { opacity: 0; } }
@@ -573,6 +628,7 @@ main.onb.halo { overflow: clip; }
   .btn { transition: none; }
   .onb__corps, .onb__curseur { animation: none; }
   .onb__plus, .onb__barre span { transition: none; }
+  .frise__etape, .frise__etape::after, .frise__point { transition: none; }
 }
 
 /* Le pied de page reste en bas même sur les pages courtes. */

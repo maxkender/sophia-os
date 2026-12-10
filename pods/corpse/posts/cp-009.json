@@ -1,0 +1,445 @@
+{
+ "id": "cp-009",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7715343228236696854",
+  "vues": 88400,
+  "publie_le": "2026-12-04",
+  "accroche": "oddly specific ways to make life fun again"
+ },
+ "titre": {
+  "en": "oddly specific ways to make life fun again",
+  "hu": "furcsán konkrét módok, hogy újra élvezd az életet",
+  "sr": "neobično konkretni načini da opet uživaš u životu",
+  "it": "modi stranamente precisi per divertirti di nuovo",
+  "pt-BR": "jeitos bem específicos de voltar a curtir a vida",
+  "ro": "moduri ciudat de specifice să te distrezi din nou",
+  "tr": "hayatı yeniden eğlenceli yapmanın tuhaf yolları"
+ },
+ "legendes": {
+  "en": "which one are you trying this week?\n\n#inspiration #mindful #lifeisgood #fun #journaling",
+  "hu": "melyiket próbálod ki ezen a héten?\n\n#inspiráció #tudatosság #azéletszép #móka #napló",
+  "sr": "šta ćeš probati ove nedelje?\n\n#inspiracija #svesnost #životjelep #zabava #dnevnik",
+  "it": "quale provi questa settimana?\n\n#ispirazione #mindfulness #lavitaèbella #divertimento #diario",
+  "pt-BR": "qual você vai testar essa semana?\n\n#inspiracao #mindfulness #avidaeboa #diversao #diario",
+  "ro": "pe care îl încerci săptămâna asta?\n\n#inspiratie #mindfulness #viataefrumoasa #distractie #jurnal",
+  "tr": "bu hafta hangisini deneyeceksin?\n\n#ilham #farkındalık #hayatgüzel #eğlence #günlük"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7659623553079937805"
+ },
+ "couleurs": {
+  "fond": "#FBF0F4",
+  "titre": "#66623A",
+  "sous": "#66623A"
+ },
+ "notes": "Preuve : « oddly specific ways to make life fun again » (88,4 k vues, 04/12), dans la liste des posts prouvés de la boîte du 10/12. Son post rose (fond #FBF0F4), son texte olive ; couverture : la première ligne en rose, la seconde en olive gras (Arimo Bold ; son liseré clair n’est pas repris). Remake SANS IA : 4 de ses 7 slides (1, 2, 5, 7), ses textes effacés et réécrits à ses tailles (superposées), ses filigranes « made by @corpseprize » effacés. Slides sautées : 3 (le papier de fortune cookie et la photo « manifesting » portent du texte anglais et une personne), 4 (une image faite de texte anglais), 6 (photo d’une personne avec texte posé dessus). Retouche : la marque sur le bord de sa tasse floutée. Slide d’appli en 4 : Sophia sur SES carnets (7715466634353233174, slide 5), « learn something new every morning » ; Artura sur « Peonies » de Manet (1864–65, The Met 436961), « make a painting of the day your wallpaper ». Traduit à la main ; quelques phrases raccourcies (sr, tr) pour éviter un mot seul en fin de bloc.",
+ "images": {
+  "images/source/7715343228236696854/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715343228236696854",
+   "slide": 1
+  },
+  "images/source/7715343228236696854/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715343228236696854",
+   "slide": 2
+  },
+  "images/source/7715343228236696854/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715343228236696854",
+   "slide": 5
+  },
+  "images/source/7715343228236696854/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715343228236696854",
+   "slide": 7
+  },
+  "images/source/7715466634353233174/5.jpg": {
+   "source": "sa slide (collée sur la slide d'appli)",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7715466634353233174",
+   "slide": 5
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/manet-pivoines.jpg": {
+   "musee": "The Met",
+   "id": "436961",
+   "titre": "Peonies",
+   "artiste": "Edouard Manet",
+   "date": "1864–65",
+   "url": "https://www.metmuseum.org/art/collection/search/436961"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7715343228236696854/1.jpg",
+   "couleurs": {
+    "titre": "#D99AC6",
+    "sous": "#4A4914"
+   },
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      712,
+      918,
+      140,
+      32
+     ],
+     "rayon": 5
+    }
+   ],
+   "efface": [
+    [
+     40,
+     648,
+     905,
+     230
+    ]
+   ],
+   "obstacles": [
+    [
+     276,
+     140,
+     590,
+     465
+    ],
+    [
+     588,
+     890,
+     400,
+     365
+    ]
+   ],
+   "bloc": {
+    "x": 47,
+    "base": 721,
+    "titre": 86.5,
+    "pas": 88,
+    "sous": 100.8,
+    "pasSous": 100,
+    "xSous": 53,
+    "ecart": 82,
+    "bas": 832,
+    "min": 0.6,
+    "sousGras": true
+   },
+   "en": {
+    "titre": "oddly specific ways to",
+    "sous": "make life fun again"
+   },
+   "hu": {
+    "titre": "furcsán konkrét módok,",
+    "sous": "hogy újra élvezd az életet"
+   },
+   "sr": {
+    "titre": "neobično konkretni načini",
+    "sous": "da opet uživaš u životu"
+   },
+   "it": {
+    "titre": "modi stranamente precisi",
+    "sous": "per divertirti di nuovo"
+   },
+   "pt-BR": {
+    "titre": "jeitos bem específicos de",
+    "sous": "voltar a curtir a vida"
+   },
+   "ro": {
+    "titre": "moduri ciudat de specifice",
+    "sous": "să te distrezi din nou"
+   },
+   "tr": {
+    "titre": "hayatı yeniden eğlenceli",
+    "sous": "yapmanın tuhaf yolları"
+   }
+  },
+  {
+   "image": "images/source/7715343228236696854/2.jpg",
+   "efface": [
+    [
+     40,
+     690,
+     540,
+     42
+    ],
+    [
+     40,
+     732,
+     940,
+     280
+    ]
+   ],
+   "obstacles": [
+    [
+     588,
+     150,
+     324,
+     575
+    ]
+   ],
+   "bloc": {
+    "x": 56,
+    "base": 808.5,
+    "titre": 84.5,
+    "pas": 83,
+    "bas": 1000,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "make hydration fun\n(drink from a carafe and\npretend it's a potion)"
+   },
+   "hu": {
+    "titre": "tedd szórakoztatóvá az ivást (igyál kancsóból, és tégy úgy, mintha bájital lenne)"
+   },
+   "sr": {
+    "titre": "neka pijenje vode bude zabavno (pij iz bokala i pretvaraj se da je čarobni napitak)"
+   },
+   "it": {
+    "titre": "rendi divertente bere acqua (bevi da una caraffa e fai finta che sia una pozione)"
+   },
+   "pt-BR": {
+    "titre": "deixe a hidratação divertida (beba de uma jarra e finja que é uma poção)"
+   },
+   "ro": {
+    "titre": "fă hidratarea distractivă (bea dintr-o carafă și prefă-te că e o poțiune)"
+   },
+   "tr": {
+    "titre": "su içmeyi eğlenceli hale getir (bir sürahiden iç ve iksir içiyormuş gibi yap)"
+   }
+  },
+  {
+   "image": "images/source/7715343228236696854/5.jpg",
+   "efface": [
+    [
+     40,
+     648,
+     1000,
+     330
+    ]
+   ],
+   "obstacles": [
+    [
+     468,
+     114,
+     528,
+     530
+    ]
+   ],
+   "bloc": {
+    "x": 52,
+    "base": 746,
+    "titre": 68.3,
+    "pas": 68,
+    "bas": 975,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "keep a list of small amazing\nthings that happen every day\n(someone smiling at you, finding\nmoney from the ground, etc)"
+   },
+   "hu": {
+    "titre": "vezess listát a mindennapok apró csodáiról (valaki rád mosolyog, pénzt találsz a földön, stb.)"
+   },
+   "sr": {
+    "titre": "vodi listu malih divnih stvari koje se dese svaki dan (neko ti se nasmeši, nađeš pare na ulici)"
+   },
+   "it": {
+    "titre": "tieni una lista delle piccole cose meravigliose che succedono ogni giorno (qualcuno che ti sorride, trovare soldi per terra, ecc.)"
+   },
+   "pt-BR": {
+    "titre": "faça uma lista das pequenas coisas incríveis que acontecem todo dia (alguém sorrindo pra você, achar dinheiro no chão etc)"
+   },
+   "ro": {
+    "titre": "ține o listă cu lucrurile mici și minunate care se întâmplă în fiecare zi (cineva îți zâmbește, găsești bani pe jos etc.)"
+   },
+   "tr": {
+    "titre": "her gün olan küçük güzel şeyleri listele (birinin sana gülümsemesi, yerde bulduğun para)"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7715466634353233174/5.jpg",
+     "box": [
+      552,
+      606,
+      450,
+      588
+     ],
+     "a": [
+      600,
+      40
+     ],
+     "echelle": 0.75
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/manet-pivoines.jpg",
+     "a": [
+      600,
+      50,
+      340,
+      440
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     700,
+     960,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     560,
+     30,
+     420,
+     480
+    ],
+    [
+     680,
+     950,
+     370,
+     380
+    ]
+   ],
+   "bloc": {
+    "x": 55,
+    "base": 640,
+    "titre": 89.4,
+    "pas": 88,
+    "sous": 58,
+    "pasSous": 58,
+    "xSous": 58,
+    "ecart": 76,
+    "bas": 1300,
+    "droiteSous": 680,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "learn something new\nevery morning",
+     "sous": "i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "make a painting of\nthe day your wallpaper",
+     "sous": "i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tanulj valami újat\nminden reggel",
+     "sous": "én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "legyen a nap festménye\na háttérképed",
+     "sous": "én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "nauči nešto novo\nsvakog jutra",
+     "sous": "ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "neka slika dana bude\ntvoja pozadina",
+     "sous": "ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "impara qualcosa di\nnuovo ogni mattina",
+     "sous": "io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "metti il dipinto del\ngiorno come sfondo",
+     "sous": "io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "aprenda algo novo\ntoda manhã",
+     "sous": "eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "coloque a pintura do\ndia de papel de parede",
+     "sous": "eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "învață ceva nou\nîn fiecare dimineață",
+     "sous": "eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "pune pictura zilei\nca imagine de fundal",
+     "sous": "eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "her sabah yeni\nbir şey öğren",
+     "sous": "ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "günün tablosunu\nduvar kâğıdın yap",
+     "sous": "ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7715343228236696854/7.jpg",
+   "efface": [
+    [
+     20,
+     238,
+     1030,
+     450
+    ]
+   ],
+   "obstacles": [
+    [
+     684,
+     705,
+     270,
+     520
+    ]
+   ],
+   "bloc": {
+    "x": 35,
+    "base": 303.6,
+    "titre": 72.8,
+    "pas": 71.7,
+    "bas": 682,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "make a fun task jar (jar filled\nwith prompts like ‘compliment\na stranger’ or ‘count every pink\nthing you see’) and take one\nbefore leaving your house\nevery day"
+   },
+   "hu": {
+    "titre": "készíts egy feladatos befőttesüveget (tele ötletekkel, mint „dicsérj meg egy idegent” vagy „számold meg az összes rózsaszín dolgot, amit látsz”), és húzz egyet minden nap, mielőtt elindulsz otthonról"
+   },
+   "sr": {
+    "titre": "napravi teglu sa zabavnim zadacima (punu ideja kao ‘daj kompliment strancu’ ili ‘izbroj sve roze stvari koje vidiš’) i izvuci jedan svaki dan pre nego što izađeš iz kuće"
+   },
+   "it": {
+    "titre": "prepara un barattolo di sfide divertenti (pieno di bigliettini come ‘fai un complimento a uno sconosciuto’ o ‘conta ogni cosa rosa che vedi’) e pescane uno ogni giorno prima di uscire di casa"
+   },
+   "pt-BR": {
+    "titre": "faça um pote de tarefas divertidas (cheio de ideias tipo ‘elogie um estranho’ ou ‘conte cada coisa rosa que você ver’) e tire uma todo dia antes de sair de casa"
+   },
+   "ro": {
+    "titre": "fă-ți un borcan cu provocări amuzante (plin cu idei ca „fă un compliment unui străin” sau „numără tot ce e roz în jurul tău”) și scoate una în fiecare zi înainte să pleci de acasă"
+   },
+   "tr": {
+    "titre": "eğlenceli bir görev kavanozu yap (‘bir yabancıya iltifat et’ ya da ‘gördüğün her pembe şeyi say’ gibi fikirlerle dolu) ve her gün çıkmadan önce birini çek"
+   }
+  }
+ ]
+}

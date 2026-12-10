@@ -127,6 +127,9 @@ const corps = {
   decks,
   // BLEO (pods/ROUTINE.md §5) : jugé au guichet sur la boîte du label ; refusé avec un code sinon.
   ...(post.type_bleo ? { type_bleo: post.type_bleo, ...(post.parent_contenu_id ? { parent_contenu_id: post.parent_contenu_id } : {}) } : {}),
+  // 0986 (chef des podz, 09-10/12) : un full test refait d'un de SES posts déclare toujours ce post
+  // (`remake_de`), sinon la boîte le croit encore à refaire (cg-003, cg-005, cg-006).
+  ...(post.type_bleo === "full_test" && post.source?.url ? { remake_de: post.source.url.split("?")[0] } : {}),
 };
 
 if (essai) {

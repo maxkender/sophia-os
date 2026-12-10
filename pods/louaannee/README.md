@@ -18,7 +18,7 @@ podz. juste avoir les images créées par les podz ») : il fait des
 LEURS photos au pixel près, leurs textes effacés (retouche des seuls pixels du
 texte, puis retouche par exemples : Criminisi, puis vote PatchMatch), leurs
 marques effacées. Chaque image **propre** entre dans la banque du label
-`louaannee_calyra` (Calyra seule, 0901) ; le texte de chaque slide est écrit
+`recetas_calyra` (Calyra seule ; `louaannee_calyra`, 0901, y a été fusionné le 10/12) ; le texte de chaque slide est écrit
 en **anglais**, à part ; leur slide d'origine part comme **référence** (le
 modèle du créateur). L'OS traduit le texte pour chaque compte, le créateur le
 pose sur l'image. La **dernière slide** est la slide Calyra (`slide_app`) :

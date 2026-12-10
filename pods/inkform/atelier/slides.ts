@@ -87,6 +87,13 @@ export type Zone = {
   pilule?: { box: [number, number, number, number]; couleur: string };
   /** `pastille` : la hauteur de la pastille (la sienne fait 54 px). */
   hauteur?: number;
+  /** `pastille` : la couleur de la pastille (sinon son rose) ; son texte prend `couleur` si c'est un #hex. */
+  fond?: `#${string}`;
+  /** `titre` / `item` : la couleur et la police des mots entre `{…}` (ses titres à un mot en italique bordeaux, @tipsconlorena). */
+  accent?: `#${string}`;
+  police_accent?: Zone["police"];
+  /** Un trait autour des seuls mots entre `{…}` (en px) : son italique plus gras que Playfair Display Italic. */
+  contour_accent?: number;
   /** `calyra`, et un texte (ses petites notes manuscrites) : inclinaison en degrés. */
   rotation?: number;
   /** `titre` / `item` : l'interligne, en part de la taille (0,9 par défaut pour un titre) ; à desserrer quand
@@ -528,9 +535,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const py = y + (h - ph) / 2;
       const px = z.align === "centre" ? x + (l - pw) / 2 : x;
       rectArrondi(ctx, px, py, pw, ph, ph / 2);
-      ctx.fillStyle = C.pastille;
+      ctx.fillStyle = z.fond ?? C.pastille;
       ctx.fill();
-      ctx.fillStyle = C.bordeaux;
+      ctx.fillStyle = z.couleur?.startsWith("#") ? z.couleur : C.bordeaux;
       ctx.fillText(r.lignes[0], px + 28, py + ph / 2 + r.taille * 0.36);
       ctx.letterSpacing = "0px";
       continue;
@@ -560,14 +567,15 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       const parts = z.type === "texte" ? morceaux(ln.replace(/[{}]/g, ""), "**", "**") : morceaux(ln.replace(/\*\*/g, ""), "{", "}");
       for (const p of parts) {
         if (z.type === "texte") police(ctx, p.marque && !z.marque ? (z.police === "source" ? POLICE.sourceGras : POLICE.gras) : nomPolice, r.taille, st.espace);
-        else police(ctx, nomPolice, r.taille, st.espace);
-        ctx.fillStyle = p.marque ? (z.type === "texte" ? z.marque ?? C.bordeaux : base === C.rose ? C.bordeaux : C.rose) : base;
+        else police(ctx, p.marque && z.police_accent ? AUTRES[z.police_accent] : nomPolice, r.taille, st.espace);
+        ctx.fillStyle = p.marque ? (z.type === "texte" ? z.marque ?? C.bordeaux : z.accent ?? (base === C.rose ? C.bordeaux : C.rose)) : base;
         // « ♡ » : son petit cœur au trait, dessiné (aucune de ses polices ne l'a).
         for (const [j, bout] of p.t.split("♡").entries()) {
           if (j > 0) lx += coeur(ctx, lx, ly, r.taille, ctx.fillStyle as string);
           if (!bout) continue;
-          if (z.contour) {
-            ctx.lineWidth = z.contour;
+          const trait = p.marque && z.type !== "texte" && z.contour_accent ? z.contour_accent : z.contour;
+          if (trait) {
+            ctx.lineWidth = trait;
             ctx.lineJoin = "round";
             ctx.strokeStyle = ctx.fillStyle;
           }
@@ -576,11 +584,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
             ctx.translate(lx, ly);
             ctx.scale(k, 1);
             ctx.fillText(bout, 0, 0);
-            if (z.contour) ctx.strokeText(bout, 0, 0);
+            if (trait) ctx.strokeText(bout, 0, 0);
             ctx.restore();
           } else {
             ctx.fillText(bout, lx, ly);
-            if (z.contour) ctx.strokeText(bout, lx, ly);
+            if (trait) ctx.strokeText(bout, lx, ly);
           }
           lx += ctx.measureText(bout).width * k;
         }

@@ -29,7 +29,7 @@
   "titre": "Ethereal",
   "url": "https://www.tiktok.com/music/ethereal-7281761738507176737"
  },
- "notes": "Remake d'un post à refaire (5,8 k, 03/03 : 12 slides de deux photos, en haut une pensée barrée, en bas sa reformulation, en Open Sans) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, le trait barré redessiné (`barre`, ajouté à l'atelier). Slide 6 (au milieu) : sa paire « I lost them / I learned myself » devient le conseil Artura (« I don’t understand art » barré, « I’m learning it, one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture.",
+ "notes": "Remake d'un post à refaire (5,8 k, 03/03 : 12 slides de deux photos, en haut une pensée barrée, en bas sa reformulation, en Open Sans) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, le trait barré redessiné (`barre`, ajouté à l'atelier). Slide 6 (au milieu) : sa paire « I lost them / I learned myself » devient le conseil Artura (« I don’t understand art » barré, « I’m learning it, one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture. Pixellisé : un paquet de cartes de marque (slide 12).",
  "images": {
   "images/source/7613071089333456131/1.jpg": {
    "source": "sa slide",
@@ -1067,6 +1067,16 @@
      "taille": 48,
      "pas": 1.3,
      "largeur": 900
+    },
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      575,
+      1270,
+      140,
+      80
+     ]
     }
    ],
    "en": {

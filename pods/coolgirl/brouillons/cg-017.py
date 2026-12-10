@@ -30,6 +30,7 @@ for n in range(1,13):
         if k=="a": z["barre"]=True
         zones.append(z)
     if n==6: zones.append({"id":"logo","type":"artura","box":[485,1060,110,110]})
+    if n==12: zones.append({"id":"f0","type":"flou","box":[575,1270,140,80]})
     s={"image":f"images/source/{P}/{n}.jpg","zones":zones}
     for l in L: s[l]={"a":T[l][n-1][0],"b":T[l][n-1][1]}
     f=f"images/fond/{P}/{n}.jpg"
@@ -39,7 +40,7 @@ post={"id":"cg-017","format":"remake",
 "source":{"url":URL,"vues":5800,"publie_le":"2026-03-03","accroche":"they rejected me / they redirected me"},
 "titre":TIT,"legendes":LEG,
 "musique":{"titre":"Ethereal","url":"https://www.tiktok.com/music/ethereal-7281761738507176737"},
-"notes":"Remake d'un post à refaire (5,8 k, 03/03 : 12 slides de deux photos, en haut une pensée barrée, en bas sa reformulation, en Open Sans) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, le trait barré redessiné (`barre`, ajouté à l'atelier). Slide 6 (au milieu) : sa paire « I lost them / I learned myself » devient le conseil Artura (« I don’t understand art » barré, « I’m learning it, one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture.",
+"notes":"Remake d'un post à refaire (5,8 k, 03/03 : 12 slides de deux photos, en haut une pensée barrée, en bas sa reformulation, en Open Sans) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, le trait barré redessiné (`barre`, ajouté à l'atelier). Slide 6 (au milieu) : sa paire « I lost them / I learned myself » devient le conseil Artura (« I don’t understand art » barré, « I’m learning it, one masterpiece a day with an app like Artura »), le LOGO dessous ; jamais une capture. Pixellisé : un paquet de cartes de marque (slide 12).",
 "images":{f"images/source/{P}/{n}.jpg":{"source":"sa slide","url":URL,"slide":n} for n in range(1,13)},
 "slides":slides}
 json.dump(post,open("posts/cg-017.json","w"),ensure_ascii=False,indent=1); print("ok")

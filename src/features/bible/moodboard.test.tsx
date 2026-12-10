@@ -24,6 +24,7 @@ const sujets = vi.hoisted(() => ({
   lireBudgetEclaireurs: vi.fn(async () => ({ plafondUsd: 50, depenseUsd: 0, resteUsd: 50, sujetsEnAttente: 0 })),
   ajouterSujet: vi.fn(async () => undefined),
   annulerSujet: vi.fn(async () => undefined),
+  lireLabelsSujet: vi.fn(async () => []),
 }));
 vi.mock("./sujets", async (orig) => ({ ...(await orig<typeof import("./sujets")>()), ...sujets }));
 // La section « Twitter » (1019) aussi : aucun tweet.

@@ -1,0 +1,109 @@
+{
+ "id": "fa-104",
+ "type_bleo": "full_test",
+ "titre": {
+  "en": "3 Outdoor Skills Worth Learning"
+ },
+ "legendes": {
+  "en": "3 Outdoor Skills Worth Learning #selfimprovement #learnontiktok #skills"
+ },
+ "musique": {
+  "titre": "Cinderella (Instrumental)",
+  "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
+ },
+ "notes": "cta B, Sophia en 3e étape. Full test (BLEO V2, plus aucun post prouvé à refaire) : accroche neuve au format liste « 3 … » de @fathom0g, jamais faite chez nous. Anglais d'abord, vraies vidéos anglaises.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "3 OUTDOOR",
+       "bronze": true
+      }
+     ],
+     "SKILLS WORTH",
+     [
+      {
+       "t": "LEARNING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "READ A",
+     "TOPO MAP"
+    ],
+    "video": {
+     "id": "CoVcRxza8nI",
+     "titre": "How to Read a Topo Map",
+     "chaine": "REI",
+     "vues": "1.2M views",
+     "date": "9 years ago",
+     "duree": "3:48",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lUHsFlWaQfLNKhYHZLgGcKJi5KSUr85H6SVO7smUbsrng=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PITCH",
+     "A TENT"
+    ],
+    "video": {
+     "id": "Pf2hmFeUsbY",
+     "titre": "Step - By - Step | How To Set Up a Tent",
+     "chaine": "NC State Parks",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "4:48",
+     "avatar": "https://yt3.ggpht.com/7_gb4NYpsayBoXOXJFuqEiAk8DReEOrS37BFarOSyRq98kScD6whKy9Pdvp6E7rmjZvyB_UL=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN SOMETHING",
+     "NEW EVERY DAY"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TIE THE",
+     "ESSENTIAL KNOTS"
+    ],
+    "video": {
+     "id": "3X8drKsdf5E",
+     "titre": "7 Essential Knots You Need To Know",
+     "chaine": "InnerBark Outdoors",
+     "vues": "19M views",
+     "date": "10 years ago",
+     "duree": "7:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mNq4RS5g4TRhD-OkMUCmboTlg182ejjTvvVZhnXVM0wg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

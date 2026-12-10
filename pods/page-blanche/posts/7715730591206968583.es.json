@@ -1,0 +1,493 @@
+{
+ "post_id": "7715730591206968583",
+ "slides": {
+  "1": {
+   "textes": {
+    "T1": {
+     "en": [
+      "by @thewellnessforquitters"
+     ],
+     "texte": ""
+    },
+    "T2": {
+     "en": [
+      "the way to turn any big dream",
+      "into something you can do tonight"
+     ],
+     "texte": "cómo convertir cualquier gran sueño en algo que puedes hacer esta noche"
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0a89963a.jpg",
+      "boite": [
+       0,
+       1050,
+       1504,
+       891
+      ]
+     }
+    }
+   }
+  },
+  "2": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "paso 1: escribe tu sueño arriba del todo"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "un mes en bali",
+      "taille": 24
+     }
+    ]
+   }
+  },
+  "3": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "paso 2: debajo, escribe lo que tiene que pasar justo antes"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "un mes en bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "billetes y alojamiento reservados",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "4": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "paso 3: hazte la misma pregunta con cada nuevo escalón"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "un mes en bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "billetes y alojamiento reservados",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 769,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "el dinero está ahorrado",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 761,
+      "x2": 540,
+      "y2": 686,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 954,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "apartar una cantidad fija cada mes",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 946,
+      "x2": 540,
+      "y2": 873,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "5": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 111,
+      "y": 178,
+      "l": 858,
+      "taille": 36,
+      "texte": "paso 4: para cuando el último escalón sea algo que puedes hacer hoy"
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 352,
+      "l": 300,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 395,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "un mes en bali",
+      "taille": 24
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 582,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "billetes y alojamiento reservados",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 574,
+      "x2": 540,
+      "y2": 499,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 769,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "el dinero está ahorrado",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 761,
+      "x2": 540,
+      "y2": 686,
+      "epaisseur": 2
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 954,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 2,
+      "texte": "apartar una cantidad fija cada mes",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 946,
+      "x2": 540,
+      "y2": 873,
+      "epaisseur": 2
+     },
+     {
+      "t": "texte",
+      "x": 250,
+      "y": 1101,
+      "l": 300,
+      "taille": 17,
+      "texte": "hoy"
+     },
+     {
+      "t": "boite",
+      "x": 262,
+      "y": 1139,
+      "l": 556,
+      "h": 94,
+      "epaisseur": 4,
+      "texte": "averiguar cuánto cuesta de verdad un mes allí",
+      "taille": 24
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 1131,
+      "x2": 540,
+      "y2": 1058,
+      "epaisseur": 2
+     }
+    ]
+   }
+  },
+  "6": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#fbfbfb",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 104,
+      "y": 178,
+      "l": 870,
+      "taille": 36,
+      "texte": "la misma escalera sirve para cualquier sueño, el último escalón siempre es pequeño"
+     },
+     {
+      "t": "texte",
+      "x": 112,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 112,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "piel limpia",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 112,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "hoy"
+     },
+     {
+      "t": "boite",
+      "x": 112,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "pedir cita con el dermatólogo",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 240,
+      "y1": 1046,
+      "x2": 240,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     },
+     {
+      "t": "texte",
+      "x": 412,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 412,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "hablar inglés con soltura",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 412,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "hoy"
+     },
+     {
+      "t": "boite",
+      "x": 412,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "elegir una serie para ver en inglés",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 540,
+      "y1": 1046,
+      "x2": 540,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     },
+     {
+      "t": "texte",
+      "x": 712,
+      "y": 400,
+      "l": 250,
+      "taille": 17,
+      "texte": "el sueño"
+     },
+     {
+      "t": "boite",
+      "x": 712,
+      "y": 440,
+      "l": 256,
+      "h": 100,
+      "epaisseur": 2,
+      "texte": "mi propio negocio",
+      "taille": 22
+     },
+     {
+      "t": "texte",
+      "x": 712,
+      "y": 1014,
+      "l": 250,
+      "taille": 17,
+      "texte": "hoy"
+     },
+     {
+      "t": "boite",
+      "x": 712,
+      "y": 1054,
+      "l": 256,
+      "h": 140,
+      "epaisseur": 4,
+      "texte": "apuntar 3 cosas en las que me piden ayuda",
+      "taille": 21
+     },
+     {
+      "t": "fleche",
+      "x1": 840,
+      "y1": 1046,
+      "x2": 840,
+      "y2": 550,
+      "epaisseur": 2,
+      "pointille": true
+     }
+    ]
+   }
+  },
+  "7": {
+   "textes": {
+    "T1": {
+     "en": [
+      "welcome to the club",
+      "@thewellnessforquitters on Substack"
+     ],
+     "texte": "mi escalera: «hablar de arte sin fingir» arriba del todo. ¿el último escalón? 5 min cada noche en [[la app Sophia]]"
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  }
+ }
+}

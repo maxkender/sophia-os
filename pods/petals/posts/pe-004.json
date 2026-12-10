@@ -1,0 +1,746 @@
+{
+  "id": "pe-004",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+    "vues": 112400,
+    "publie_le": "2026-10-14",
+    "accroche": "quiet ways to protect your energy in daily life (when letting go is the only real form of closure)"
+  },
+  "titre": {
+    "en": "quiet ways to protect your energy in daily life",
+    "hu": "így védd meg csendben az energiádat minden nap",
+    "sr": "tihi načini da zaštitiš svoju energiju svaki dan",
+    "it": "modi silenziosi per proteggere la tua energia ogni giorno",
+    "pt-BR": "jeitos silenciosos de proteger sua energia no dia a dia",
+    "ro": "moduri liniștite de a-ți proteja energia în fiecare zi",
+    "el": "ήσυχοι τρόποι να προστατεύεις την ενέργειά σου κάθε μέρα"
+  },
+  "legendes": {
+    "en": "when letting go is the only real form of closure #anxiety #tips #detachment #love #letgo",
+    "hu": "amikor az elengedés a lezárás egyetlen valódi formája\n\n#szorongás #tippek #elengedés #szerelem #elengedni",
+    "sr": "kad je puštanje jedini pravi oblik zatvaranja\n\n#anksioznost #saveti #otpuštanje #ljubav #pustiti",
+    "it": "quando lasciar andare è l'unica vera forma di chiusura\n\n#ansia #consigli #distacco #amore #lasciarandare",
+    "pt-BR": "quando deixar ir é a única forma real de encerramento\n\n#ansiedade #dicas #desapego #amor #deixarir",
+    "ro": "când a lăsa să plece e singura formă reală de încheiere\n\n#anxietate #sfaturi #detașare #iubire #lasăsăplece",
+    "el": "όταν το να αφήνεις είναι η μόνη αληθινή μορφή κάθαρσης\n\n#άγχος #συμβουλές #αποστασιοποίηση #αγάπη #άφησε"
+  },
+  "musique": {
+    "titre": "Plage Coquillage",
+    "url": "https://www.tiktok.com/music/plage-coquillage-7359401949991897861"
+  },
+  "notes": "",
+  "images": {
+    "images/source/7696597778209721614/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 1
+    },
+    "images/source/7696597778209721614/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 2
+    },
+    "images/source/7696597778209721614/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 3
+    },
+    "images/source/7696597778209721614/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 4
+    },
+    "images/source/7696597778209721614/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 5
+    },
+    "images/source/7696597778209721614/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 6
+    },
+    "images/source/7696597778209721614/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@petalsofemily/photo/7696597778209721614",
+      "slide": 7
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/degas-bouquet.jpg": {
+      "musee": "The Met",
+      "id": "436121",
+      "titre": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+      "artiste": "Edgar Degas",
+      "date": "1865",
+      "url": "https://www.metmuseum.org/art/collection/search/436121"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          60,
+          178,
+          960,
+          365
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          576,
+          900,
+          810
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 541,
+          "base": 256.9,
+          "taille": 90.7,
+          "pas": 116,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.7,
+          "align": "centre"
+        },
+        {
+          "id": "s",
+          "x": 540,
+          "taille": 46.4,
+          "pas": 59,
+          "largeur": 1000,
+          "approche": -0.05,
+          "min": 0.72,
+          "base": 462.2,
+          "align": "centre",
+          "lignesFixes": true
+        }
+      ],
+      "image": "images/source/7696597778209721614/1.jpg",
+      "en": {
+        "t": "quiet ways to protect\nyour energy in daily life",
+        "s": "(when letting go is the only real form\nof closure)"
+      },
+      "hu": {
+        "t": "így védd meg csendben\naz energiádat minden nap",
+        "s": "(amikor az elengedés a lezárás\negyetlen valódi formája)"
+      },
+      "sr": {
+        "t": "tihi načini da zaštitiš\nsvoju energiju svaki dan",
+        "s": "(kad je puštanje jedini pravi\noblik zatvaranja)"
+      },
+      "it": {
+        "t": "modi silenziosi per proteggere\nla tua energia ogni giorno",
+        "s": "(quando lasciar andare è l'unica vera\nforma di chiusura)"
+      },
+      "pt-BR": {
+        "t": "jeitos silenciosos de proteger\nsua energia no dia a dia",
+        "s": "(quando deixar ir é a única forma\nreal de encerramento)"
+      },
+      "ro": {
+        "t": "moduri liniștite de a-ți proteja\nenergia în fiecare zi",
+        "s": "(când a lăsa să plece e singura\nformă reală de încheiere)"
+      },
+      "el": {
+        "t": "ήσυχοι τρόποι να προστατεύεις\nτην ενέργειά σου κάθε μέρα",
+        "s": "(όταν το να αφήνεις είναι η μόνη\nαληθινή μορφή κάθαρσης)"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          318,
+          642,
+          945
+        ]
+      ],
+      "obstacles": [
+        [
+          684,
+          84,
+          348,
+          600
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 368.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 625,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 600,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 582.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 600,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7696597778209721614/2.jpg",
+      "en": {
+        "t": "stop asking questions when\nthe pattern has already\nanswered them",
+        "c": "you do not need another conversation to verify what repeated behavior has shown you for weeks. waiting for someone to explicitly state that they are pulling away only prolongs your uncertainty. believe their actions the first time they fail to align with their promises.",
+        "l": "— consistency is the only metric that matters\n— closure is a decision you make, not a talk they owe you\n— confusion is almost always a quiet form of disrespect\n— seeking reassurance from someone who caused your doubt keeps you stuck"
+      },
+      "hu": {
+        "t": "ne kérdezz, amikor\na minta már\nmegválaszolta",
+        "c": "nincs szükséged még egy beszélgetésre, hogy igazold, amit az ismétlődő viselkedés hetek óta mutat. ha arra vársz, hogy valaki kimondja, hogy távolodik, csak a bizonytalanságodat nyújtod meg. higgy a tetteinek már elsőre, amikor nem egyeznek az ígéreteivel.",
+        "l": "— a következetesség az egyetlen mérce, ami számít\n— a lezárás a te döntésed, nem egy beszélgetés, amivel tartoznak\n— a zavarodottság szinte mindig a tiszteletlenség csendes formája\n— ha attól vársz megnyugtatást, aki a kételyt okozta, ott ragadsz"
+      },
+      "sr": {
+        "t": "prestani da pitaš kad\nti je obrazac već\nodgovorio",
+        "c": "ne treba ti još jedan razgovor da potvrdiš ono što ti ponovljeno ponašanje pokazuje nedeljama. čekanje da neko izričito kaže da se udaljava samo produžava tvoju nesigurnost. veruj njegovim postupcima već prvi put kad se ne poklope sa obećanjima.",
+        "l": "— doslednost je jedino merilo koje je važno\n— zatvaranje je odluka koju donosiš ti, ne razgovor koji ti duguju\n— zbunjenost je skoro uvek tihi oblik nepoštovanja\n— traženje utehe od onoga ko je izazvao sumnju drži te zaglavljenom"
+      },
+      "it": {
+        "t": "smetti di fare domande\nquando lo schema ha già\nrisposto",
+        "c": "non ti serve un'altra conversazione per verificare ciò che un comportamento ripetuto ti mostra da settimane. aspettare che qualcuno dica chiaramente che si sta allontanando prolunga solo la tua incertezza. credi alle sue azioni la prima volta che non corrispondono alle sue promesse.",
+        "l": "— la costanza è l'unico metro che conta\n— la chiusura è una decisione che prendi tu, non un discorso che ti devono\n— la confusione è quasi sempre una forma silenziosa di mancanza di rispetto\n— cercare conforto da chi ha causato il dubbio ti tiene bloccata"
+      },
+      "pt-BR": {
+        "t": "pare de fazer perguntas\nquando o padrão já\nrespondeu",
+        "c": "você não precisa de mais uma conversa para confirmar o que o comportamento repetido te mostra há semanas. esperar que alguém diga com todas as letras que está se afastando só prolonga a sua incerteza. acredite nas atitudes dele na primeira vez que não batem com as promessas.",
+        "l": "— constância é a única medida que importa\n— encerramento é uma decisão sua, não uma conversa que te devem\n— confusão é quase sempre uma forma silenciosa de desrespeito\n— buscar segurança em quem causou sua dúvida te mantém presa"
+      },
+      "ro": {
+        "t": "nu mai pune întrebări\ncând tiparul ți-a\nrăspuns deja",
+        "c": "nu ai nevoie de încă o conversație ca să confirmi ce îți arată de săptămâni un comportament repetat. să aștepți ca cineva să spună clar că se îndepărtează doar îți prelungește nesiguranța. crede-i faptele de prima dată când nu se potrivesc cu promisiunile.",
+        "l": "— consecvența e singura măsură care contează\n— încheierea e o decizie pe care o iei tu, nu o discuție pe care ți-o datorează\n— confuzia e aproape mereu o formă tăcută de lipsă de respect\n— să cauți liniștire la cel care ți-a creat îndoiala te ține blocată"
+      },
+      "el": {
+        "t": "σταμάτα να ρωτάς όταν\nτο μοτίβο έχει ήδη\nαπαντήσει",
+        "c": "δεν χρειάζεσαι άλλη μια συζήτηση για να επιβεβαιώσεις ό,τι σου δείχνει εδώ και εβδομάδες η ίδια συμπεριφορά. αν περιμένεις να πει κάποιος ρητά ότι απομακρύνεται, απλώς παρατείνεις την αβεβαιότητά σου. πίστεψε τις πράξεις του την πρώτη φορά που δεν ταιριάζουν με τις υποσχέσεις του.",
+        "l": "— η συνέπεια είναι το μόνο μέτρο που μετράει\n— η κάθαρση είναι δική σου απόφαση, όχι κουβέντα που σου χρωστάνε\n— η σύγχυση είναι σχεδόν πάντα μια σιωπηλή μορφή ασέβειας\n— αν ζητάς καθησύχαση από αυτόν που σου γέννησε την αμφιβολία, μένεις κολλημένη"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          365,
+          665,
+          148
+        ],
+        [
+          20,
+          513,
+          625,
+          207
+        ],
+        [
+          20,
+          720,
+          602,
+          450
+        ],
+        [
+          20,
+          1170,
+          625,
+          120
+        ]
+      ],
+      "obstacles": [
+        [
+          548,
+          118,
+          160,
+          245
+        ],
+        [
+          636,
+          720,
+          330,
+          444
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 415.4,
+          "taille": 50.8,
+          "pas": 64,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 580,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 564.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 580,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7696597778209721614/3.jpg",
+      "en": {
+        "t": "let the awkward quiet sit\ninstead of rushing in to fill it",
+        "c": "notice how quickly you scramble to fix the rhythm whenever a conversation lags or energy drops. you take on the emotional labor of keeping things comfortable for people who offer bare minimum reciprocity. let the lull remain intact and see who actually steps up to bridge the distance.",
+        "l": "— your worth is not tied to being entertaining or accommodating\n— reciprocal bonds do not require one person to carry every exchange\n— allowing silence is how you see true intentions\n— exhaustion begins the moment you try to maintain another person's presence"
+      },
+      "hu": {
+        "t": "hagyd a kínos csendet\nahelyett, hogy kitöltenéd",
+        "c": "figyeld meg, milyen gyorsan kapkodsz, hogy helyrehozd a ritmust, amikor a beszélgetés elakad vagy leül az energia. magadra veszed az érzelmi munkát, hogy kényelmes legyen azoknak, akik a minimumot adják vissza. hagyd, hogy a csend megmaradjon, és nézd meg, ki lép oda, hogy áthidalja a távolságot.",
+        "l": "— az értéked nem azon múlik, mennyire vagy szórakoztató vagy alkalmazkodó\n— a kölcsönös kapcsolatban nem egy ember visz minden beszélgetést\n— a csendből látod meg a valódi szándékokat\n— a kimerültség ott kezdődik, ahol te próbálod fenntartani valaki jelenlétét"
+      },
+      "sr": {
+        "t": "pusti da neprijatna tišina\ntraje umesto da je popuniš",
+        "c": "primeti kako brzo jurcaš da popraviš ritam kad god razgovor zastane ili energija padne. preuzimaš emotivni posao da svima bude prijatno, i to za ljude koji ti uzvraćaju minimum. pusti da pauza ostane i vidi ko će zaista zakoračiti da premosti daljinu.",
+        "l": "— tvoja vrednost ne zavisi od toga koliko si zabavna ili prilagodljiva\n— uzajamne veze ne traže da jedna osoba nosi svaki razgovor\n— kroz tišinu vidiš prave namere\n— iscrpljenost počinje onog trenutka kad pokušaš da održiš tuđe prisustvo"
+      },
+      "it": {
+        "t": "lascia che il silenzio resti\ninvece di riempirlo di corsa",
+        "c": "nota quanto in fretta ti affanni a sistemare il ritmo quando una conversazione rallenta o l'energia cala. ti carichi del lavoro emotivo di far stare comode persone che ricambiano il minimo indispensabile. lascia la pausa com'è e guarda chi si fa davvero avanti per colmare la distanza.",
+        "l": "— il tuo valore non dipende da quanto sei divertente o accomodante\n— i legami reciproci non chiedono a una sola persona di portare ogni scambio\n— lasciare spazio al silenzio ti mostra le vere intenzioni\n— la stanchezza inizia quando provi a tenere in piedi la presenza di un altro"
+      },
+      "pt-BR": {
+        "t": "deixe o silêncio constrangedor\nficar, em vez de preenchê-lo",
+        "c": "repare como você corre para consertar o ritmo sempre que a conversa trava ou a energia cai. você assume o trabalho emocional de deixar tudo confortável para pessoas que retribuem o mínimo. deixe a pausa como está e veja quem realmente dá um passo para encurtar a distância.",
+        "l": "— seu valor não depende de ser divertida ou complacente\n— vínculos recíprocos não exigem que uma pessoa carregue cada troca\n— permitir o silêncio é como você enxerga as intenções reais\n— o cansaço começa quando você tenta sustentar a presença de outra pessoa"
+      },
+      "ro": {
+        "t": "lasă tăcerea stânjenitoare\nîn loc să te grăbești s-o umpli",
+        "c": "observă cât de repede te agiți să repari ritmul când o conversație se poticnește sau energia scade. îți asumi munca emoțională de a face totul comod pentru oameni care oferă minimul. lasă pauza așa cum e și vezi cine face cu adevărat un pas ca să acopere distanța.",
+        "l": "— valoarea ta nu ține de cât de amuzantă sau de îngăduitoare ești\n— legăturile reciproce nu cer ca un singur om să ducă fiecare schimb\n— când lași tăcerea, vezi intențiile adevărate\n— epuizarea începe când încerci să menții prezența altcuiva"
+      },
+      "el": {
+        "t": "άφησε την αμήχανη σιωπή\nαντί να τρέχεις να τη γεμίσεις",
+        "c": "πρόσεξε πόσο γρήγορα τρέχεις να διορθώσεις τον ρυθμό όταν μια συζήτηση κολλάει ή πέφτει η ενέργεια. αναλαμβάνεις τη συναισθηματική δουλειά να νιώθουν άνετα άνθρωποι που ανταποδίδουν το ελάχιστο. άφησε την παύση όπως είναι και δες ποιος κάνει βήμα να γεφυρώσει την απόσταση.",
+        "l": "— η αξία σου δεν εξαρτάται από το πόσο διασκεδαστική ή βολική είσαι\n— οι αμοιβαίες σχέσεις δεν θέλουν έναν άνθρωπο να κουβαλάει κάθε κουβέντα\n— όταν αφήνεις τη σιωπή, βλέπεις τις αληθινές προθέσεις\n— η εξάντληση ξεκινά όταν προσπαθείς να κρατήσεις την παρουσία κάποιου άλλου"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          415,
+          690,
+          945
+        ]
+      ],
+      "obstacles": [
+        [
+          330,
+          156,
+          456,
+          228
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 465.4,
+          "taille": 50.8,
+          "pas": 66,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 600,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 680.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 600,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7696597778209721614/4.jpg",
+      "en": {
+        "t": "refuse to defend your worth to\nanyone who questions it",
+        "c": "over-explaining why you deserve basic care or consideration is a subtle form of self-betrayal. the right people never require an itemized argument for why you should be respected. withdraw your energy the moment understanding becomes a negotiation.",
+        "l": "— explanations are wasted on someone dedicated to misunderstanding you\n— your boundary does not require their consensus to be valid\n— true respect is demonstrated without prompting\n— walking away in silence preserves what arguing slowly drains"
+      },
+      "hu": {
+        "t": "ne védd az értékedet\nolyan előtt, aki megkérdőjelezi",
+        "c": "túlmagyarázni, miért érdemelsz alapvető törődést vagy figyelmet, az önárulás egy finom formája. a megfelelő embereknek soha nincs szükségük tételes érvelésre arról, miért kell tisztelniük téged. vond vissza az energiádat abban a pillanatban, amikor a megértés alkudozássá válik.",
+        "l": "— a magyarázat kárba vész annál, aki el van szánva, hogy félreértsen\n— a határodnak nem kell az ő egyetértésük, hogy érvényes legyen\n— az igazi tisztelet kérés nélkül is megmutatkozik\n— ha csendben elsétálsz, megőrzöd, amit a vita lassan elszív"
+      },
+      "sr": {
+        "t": "ne brani svoju vrednost\npred onima koji je preispituju",
+        "c": "preterano objašnjavanje zašto zaslužuješ osnovnu brigu ili pažnju je suptilan oblik izdaje sebe. pravim ljudima nikad ne treba detaljan argument zašto bi trebalo da te poštuju. povuci svoju energiju čim razumevanje postane pregovaranje.",
+        "l": "— objašnjenja su uzaludna kod nekoga ko je rešen da te pogrešno razume\n— tvojoj granici ne treba njihov pristanak da bi važila\n— pravo poštovanje se pokazuje bez podsećanja\n— kad tiho odeš, čuvaš ono što svađa polako iscrpljuje"
+      },
+      "it": {
+        "t": "rifiuta di difendere il tuo valore\ncon chi lo mette in dubbio",
+        "c": "spiegare troppo perché meriti cura o considerazione di base è una forma sottile di tradimento verso te stessa. le persone giuste non hanno mai bisogno di un elenco di motivi per rispettarti. ritira la tua energia nel momento in cui la comprensione diventa una trattativa.",
+        "l": "— le spiegazioni sono sprecate con chi è deciso a fraintenderti\n— il tuo confine non ha bisogno del loro consenso per essere valido\n— il vero rispetto si dimostra senza doverlo chiedere\n— andartene in silenzio preserva ciò che discutere prosciuga piano piano"
+      },
+      "pt-BR": {
+        "t": "recuse-se a defender seu valor\npara quem o questiona",
+        "c": "explicar demais por que você merece cuidado ou consideração básica é uma forma sutil de se trair. as pessoas certas nunca precisam de uma lista de argumentos para te respeitar. retire sua energia no momento em que a compreensão vira negociação.",
+        "l": "— explicações são desperdiçadas com quem está decidido a te entender mal\n— seu limite não precisa do consentimento deles para valer\n— respeito de verdade aparece sem precisar pedir\n— ir embora em silêncio preserva o que discutir drena aos poucos"
+      },
+      "ro": {
+        "t": "refuză să-ți aperi valoarea\nîn fața oricui o pune la îndoială",
+        "c": "să explici prea mult de ce meriți grijă sau considerație de bază e o formă subtilă de trădare de sine. oamenii potriviți nu au nevoie niciodată de o listă de argumente ca să te respecte. retrage-ți energia în clipa în care înțelegerea devine negociere.",
+        "l": "— explicațiile sunt irosite pe cineva hotărât să te înțeleagă greșit\n— limita ta nu are nevoie de acordul lor ca să fie validă\n— respectul adevărat se arată fără să-l ceri\n— să pleci în tăcere păstrează ce cearta seacă încet"
+      },
+      "el": {
+        "t": "μην υπερασπίζεσαι την αξία σου\nσε όποιον την αμφισβητεί",
+        "c": "το να εξηγείς υπερβολικά γιατί αξίζεις βασική φροντίδα ή προσοχή είναι μια διακριτική μορφή αυτοπροδοσίας. οι σωστοί άνθρωποι δεν χρειάζονται ποτέ λίστα επιχειρημάτων για να σε σεβαστούν. τράβηξε πίσω την ενέργειά σου τη στιγμή που η κατανόηση γίνεται διαπραγμάτευση.",
+        "l": "— οι εξηγήσεις πάνε χαμένες σε όποιον είναι αποφασισμένος να σε παρεξηγεί\n— το όριό σου δεν χρειάζεται τη συναίνεσή τους για να ισχύει\n— ο αληθινός σεβασμός φαίνεται χωρίς να τον ζητήσεις\n— αν φύγεις σιωπηλά, κρατάς ό,τι ο καβγάς στραγγίζει σιγά σιγά"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          110,
+          660,
+          862
+        ],
+        [
+          20,
+          960,
+          320,
+          24
+        ]
+      ],
+      "obstacles": [
+        [
+          348,
+          995,
+          450,
+          331
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 163.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 1000,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 625,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 312.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 625,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7696597778209721614/5.jpg",
+      "en": {
+        "t": "drop the urge to script every\npossible future outcome",
+        "c": "running scenarios about what they might say or how things could implode does not prepare you for heartbreak, it only gives you pre-emptive anxiety. your nervous system burns out trying to control variables that were never in your hands to begin with.",
+        "l": "— anticipating disaster does not protect you from pain\n— you cannot prevent someone from leaving by obsessing over how they might do it\n— control is just fear wearing a productive disguise\n— your real strength is handling reality as it unfolds, not before"
+      },
+      "hu": {
+        "t": "engedd el a késztetést, hogy\nminden jövőt előre megírj",
+        "c": "ha forgatókönyveket pörgetsz arról, mit mondhatnak, vagy hogyan omolhat össze minden, attól nem leszel felkészültebb a szívfájdalomra, csak előre szorongsz. az idegrendszered kiég abban, hogy olyan változókat próbál irányítani, amelyek sosem voltak a kezedben.",
+        "l": "— a katasztrófa várása nem véd meg a fájdalomtól\n— nem akadályozhatod meg, hogy valaki elmenjen azzal, hogy azon rágódsz, hogyan tenné\n— a kontroll csak produktívnak álcázott félelem\n— az igazi erőd az, hogy a valóságot akkor kezeled, amikor kibontakozik"
+      },
+      "sr": {
+        "t": "pusti poriv da unapred pišeš\nsvaki mogući ishod",
+        "c": "vrteti scenarije o tome šta bi mogli da kažu ili kako bi sve moglo da se uruši ne priprema te za slomljeno srce, samo ti daje anksioznost unapred. tvoj nervni sistem sagoreva pokušavajući da kontroliše stvari koje nikad nisu bile u tvojim rukama.",
+        "l": "— očekivanje katastrofe te ne štiti od bola\n— ne možeš sprečiti nekoga da ode tako što opsesivno misliš o tome kako bi to uradio\n— kontrola je samo strah prerušen u produktivnost\n— tvoja prava snaga je da se nosiš sa stvarnošću dok se dešava, ne pre"
+      },
+      "it": {
+        "t": "lascia il bisogno di scrivere\nogni possibile futuro",
+        "c": "immaginare scenari su cosa potrebbero dire o su come tutto potrebbe crollare non ti prepara al cuore spezzato, ti dà solo ansia in anticipo. il tuo sistema nervoso si esaurisce cercando di controllare variabili che non sono mai state nelle tue mani.",
+        "l": "— prevedere il disastro non ti protegge dal dolore\n— non puoi impedire a qualcuno di andarsene ossessionandoti su come lo farà\n— il controllo è solo paura travestita da produttività\n— la tua vera forza è affrontare la realtà mentre accade, non prima"
+      },
+      "pt-BR": {
+        "t": "largue a vontade de roteirizar\ncada futuro possível",
+        "c": "imaginar cenários sobre o que podem dizer ou como tudo pode desmoronar não te prepara para o coração partido, só te dá ansiedade antecipada. seu sistema nervoso se esgota tentando controlar variáveis que nunca estiveram nas suas mãos.",
+        "l": "— prever o desastre não te protege da dor\n— você não impede alguém de ir embora ficando obcecada com como isso vai acontecer\n— controle é só medo disfarçado de produtividade\n— sua força real é lidar com a realidade enquanto ela acontece, não antes"
+      },
+      "ro": {
+        "t": "renunță la nevoia de a scrie\nfiecare viitor posibil",
+        "c": "să rulezi scenarii despre ce ar putea spune sau cum s-ar putea prăbuși totul nu te pregătește pentru inima frântă, doar îți dă anxietate dinainte. sistemul tău nervos se epuizează încercând să controleze variabile care nu au fost niciodată în mâinile tale.",
+        "l": "— să anticipezi dezastrul nu te ferește de durere\n— nu poți împiedica pe cineva să plece obsedând asupra felului în care ar face-o\n— controlul e doar frică deghizată în productivitate\n— forța ta reală e să faci față realității pe măsură ce se întâmplă, nu înainte"
+      },
+      "el": {
+        "t": "άφησε την ανάγκη να γράφεις\nκάθε πιθανό μέλλον",
+        "c": "τα σενάρια για το τι μπορεί να πουν ή πώς μπορεί να καταρρεύσουν όλα δεν σε προετοιμάζουν για τη στενοχώρια, σου δίνουν μόνο άγχος από πριν. το νευρικό σου σύστημα εξαντλείται προσπαθώντας να ελέγξει πράγματα που ποτέ δεν ήταν στα χέρια σου.",
+        "l": "— η αναμονή της καταστροφής δεν σε προστατεύει από τον πόνο\n— δεν εμποδίζεις κάποιον να φύγει με την εμμονή για το πώς θα το κάνει\n— ο έλεγχος είναι απλώς φόβος μεταμφιεσμένος σε παραγωγικότητα\n— η αληθινή σου δύναμη είναι να αντιμετωπίζεις την πραγματικότητα όταν έρθει, όχι πριν"
+      }
+    },
+    {
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/degas-bouquet.jpg",
+        "a": [
+          360,
+          935,
+          560,
+          445
+        ],
+        "cadrage": [
+          0.6,
+          0.5
+        ]
+      },
+      "efface": [
+        [
+          20,
+          82,
+          735,
+          150
+        ],
+        [
+          20,
+          232,
+          680,
+          45
+        ],
+        [
+          20,
+          305,
+          670,
+          580
+        ],
+        [
+          315,
+          915,
+          700,
+          460
+        ]
+      ],
+      "obstacles": [
+        [
+          754,
+          240,
+          278,
+          444
+        ],
+        [
+          360,
+          935,
+          560,
+          445
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 130.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 720,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 640,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 345.3
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 640,
+          "approche": -0.058,
+          "min": 0.75,
+          "apres": "c",
+          "ecart": 67
+        }
+      ],
+      "image": "images/source/7696597778209721614/6.jpg",
+      "en": {
+        "t": "send your private spirals\nsomewhere that won't cost your\npeace",
+        "c": "texting impulsive reactions in the middle of a panic spike rarely brings real relief. whenever the urge to demand answers takes over, i open the Artura app and learn one painting instead. looking closely at something beautiful slows my thoughts down, and slowly i'm becoming an expert in something that is only mine.",
+        "l": "— separating facts from anxiety keeps your self-respect intact\n— your attention is yours to give to something that gives back"
+      },
+      "hu": {
+        "t": "vidd a saját spiráljaidat\nolyan helyre, ami nem kerül\na békédbe",
+        "c": "ha egy pánikroham közepén indulatból írsz üzenetet, az ritkán hoz igazi megkönnyebbülést. valahányszor elönt a késztetés, hogy válaszokat követeljek, megnyitom az Artura appot, és inkább megtanulok egy festményt. ha közelről nézek valami szépet, lelassulnak a gondolataim, és lassan szakértője leszek valaminek, ami csak az enyém.",
+        "l": "— ha szétválasztod a tényeket a szorongástól, megmarad az önbecsülésed\n— a figyelmed a tiéd: add olyasminek, ami vissza is ad"
+      },
+      "sr": {
+        "t": "odnesi svoje spirale\nnegde gde te neće koštati\nmira",
+        "c": "slanje impulsivnih poruka usred napada panike retko donosi pravo olakšanje. kad god me obuzme poriv da zahtevam odgovore, otvorim aplikaciju Artura i umesto toga naučim jednu sliku. kad pažljivo gledam nešto lepo, misli mi se uspore, i polako postajem stručnjakinja za nešto što je samo moje.",
+        "l": "— kad odvojiš činjenice od anksioznosti, čuvaš samopoštovanje\n— tvoja pažnja je tvoja: daj je nečemu što ti vraća"
+      },
+      "it": {
+        "t": "porta le tue spirali\naltrove, dove non costino\nla tua pace",
+        "c": "mandare messaggi impulsivi nel pieno di un attacco di panico porta di rado un vero sollievo. ogni volta che mi prende il bisogno di pretendere risposte, apro l'app Artura e imparo un dipinto. guardare da vicino qualcosa di bello rallenta i miei pensieri, e piano piano sto diventando esperta di qualcosa che è solo mio.",
+        "l": "— separare i fatti dall'ansia tiene intatto il rispetto per te stessa\n— la tua attenzione è tua: dalla a qualcosa che ti restituisce"
+      },
+      "pt-BR": {
+        "t": "leve suas espirais\npara um lugar que não custe\nsua paz",
+        "c": "mandar mensagens por impulso no meio de uma crise de ansiedade quase nunca traz alívio de verdade. sempre que bate a vontade de exigir respostas, abro o app Artura e aprendo uma pintura no lugar. olhar de perto para algo bonito desacelera meus pensamentos, e aos poucos estou virando especialista em algo que é só meu.",
+        "l": "— separar fatos de ansiedade mantém seu amor-próprio intacto\n— sua atenção é sua: dê a algo que te devolve"
+      },
+      "ro": {
+        "t": "du-ți spiralele\nîntr-un loc care nu te costă\nliniștea",
+        "c": "să trimiți mesaje impulsive în mijlocul unui atac de panică rareori aduce o ușurare reală. ori de câte ori mă ia valul să cer răspunsuri, deschid aplicația Artura și învăț un tablou. să privesc de aproape ceva frumos îmi încetinește gândurile și, încet, devin expertă în ceva ce e doar al meu.",
+        "l": "— să separi faptele de anxietate îți păstrează respectul de sine\n— atenția ta e a ta: dă-o unui lucru care îți dă înapoi"
+      },
+      "el": {
+        "t": "πήγαινε τις σπείρες σου\nκάπου που δεν θα σου κοστίσει\nτη γαλήνη",
+        "c": "τα παρορμητικά μηνύματα μέσα σε μια κρίση πανικού σπάνια φέρνουν αληθινή ανακούφιση. κάθε φορά που με πιάνει η ανάγκη να απαιτήσω απαντήσεις, ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα. όταν κοιτάζω από κοντά κάτι όμορφο, οι σκέψεις μου ηρεμούν, και σιγά σιγά γίνομαι ειδική σε κάτι μόνο δικό μου.",
+        "l": "— όταν ξεχωρίζεις τα γεγονότα από το άγχος, κρατάς τον αυτοσεβασμό σου\n— η προσοχή σου είναι δική σου: δώσ' τη σε κάτι που σου δίνει πίσω"
+      }
+    },
+    {
+      "efface": [
+        [
+          20,
+          440,
+          630,
+          722
+        ]
+      ],
+      "obstacles": [
+        [
+          36,
+          138,
+          366,
+          246
+        ],
+        [
+          672,
+          876,
+          324,
+          432
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 40,
+          "base": 487.4,
+          "taille": 50.8,
+          "pas": 65,
+          "largeur": 620,
+          "gras": true,
+          "approche": -0.049,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "l",
+          "x": 38,
+          "taille": 36.7,
+          "pas": 45.5,
+          "largeur": 600,
+          "approche": -0.058,
+          "min": 0.75,
+          "base": 637.3
+        }
+      ],
+      "image": "images/source/7696597778209721614/7.jpg",
+      "en": {
+        "t": "quiet truths for choosing\npeace",
+        "l": "— stepping back is an act of clarity, not hostility\n— you never have to beg for a place at a table made for you\n— losing someone who made you feel small is an upgrade in peace\n— restraint is the highest proof of inner confidence\n— unreturned energy is simply life returning your focus to yourself\n— real belonging feels like ease, never like performance"
+      },
+      "hu": {
+        "t": "csendes igazságok\na béke választásához",
+        "l": "— hátralépni a tisztánlátás jele, nem az ellenségességé\n— soha nem kell könyörögnöd egy helyért egy asztalnál, amit neked terítettek\n— elveszíteni valakit, aki mellett kicsinek érezted magad, nyereség a békében\n— a visszafogottság a belső magabiztosság legnagyobb bizonyítéka\n— a viszonzatlan energia csak az élet, ami visszaadja a figyelmed neked\n— az igazi összetartozás könnyedség, soha nem előadás"
+      },
+      "sr": {
+        "t": "tihe istine za\nbiranje mira",
+        "l": "— povlačenje je čin jasnoće, ne neprijateljstva\n— nikad ne moraš da moliš za mesto za stolom koji je postavljen za tebe\n— gubitak nekoga pored koga si se osećala malom je dobitak u miru\n— uzdržanost je najveći dokaz unutrašnjeg samopouzdanja\n— neuzvraćena energija je samo život koji ti vraća fokus na tebe\n— pravo pripadanje deluje lako, nikad kao predstava"
+      },
+      "it": {
+        "t": "verità silenziose per\nscegliere la pace",
+        "l": "— fare un passo indietro è un atto di chiarezza, non di ostilità\n— non devi mai implorare un posto a una tavola apparecchiata per te\n— perdere chi ti faceva sentire piccola è un guadagno in pace\n— la misura è la prova più alta di sicurezza interiore\n— l'energia non ricambiata è solo la vita che riporta l'attenzione su di te\n— la vera appartenenza sa di leggerezza, mai di recita"
+      },
+      "pt-BR": {
+        "t": "verdades silenciosas para\nescolher a paz",
+        "l": "— dar um passo atrás é um ato de clareza, não de hostilidade\n— você nunca precisa implorar por um lugar numa mesa feita para você\n— perder alguém que te fazia se sentir pequena é ganhar paz\n— contenção é a maior prova de confiança interior\n— energia não retribuída é só a vida devolvendo seu foco para você\n— pertencimento de verdade é leve, nunca uma encenação"
+      },
+      "ro": {
+        "t": "adevăruri liniștite pentru\na alege pacea",
+        "l": "— un pas înapoi e un act de claritate, nu de ostilitate\n— nu trebuie să implori un loc la o masă pusă pentru tine\n— să pierzi pe cineva lângă care te simțeai mică e un câștig de liniște\n— reținerea e cea mai înaltă dovadă de încredere interioară\n— energia neîntoarsă e doar viața care îți readuce atenția la tine\n— apartenența reală e ușoară, niciodată un spectacol"
+      },
+      "el": {
+        "t": "ήσυχες αλήθειες για να\nδιαλέγεις τη γαλήνη",
+        "l": "— ένα βήμα πίσω είναι πράξη διαύγειας, όχι εχθρότητας\n— δεν ικετεύεις για θέση σε ένα τραπέζι στρωμένο για σένα\n— να χάνεις κάποιον που σε έκανε να νιώθεις μικρή είναι κέρδος σε γαλήνη\n— η συγκράτηση είναι η μεγαλύτερη απόδειξη εσωτερικής σιγουριάς\n— η ενέργεια που δεν επιστρέφει είναι η ζωή που σου γυρίζει την προσοχή σε σένα\n— το αληθινό ανήκειν μοιάζει με άνεση, ποτέ με παράσταση"
+      }
+    }
+  ]
+}

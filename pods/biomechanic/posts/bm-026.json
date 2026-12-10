@@ -1,0 +1,667 @@
+{
+ "id": "bm-026",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7695050926456982806",
+  "vues": 316100,
+  "publie_le": "2026-10-10",
+  "accroche": "Job Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "job tierlist for optimal health",
+  "it": "tierlist dei lavori per la salute",
+  "hu": "munka tierlist az egészségért",
+  "sr": "tierlista poslova za zdravlje",
+  "ro": "tierlist joburi pentru sănătate",
+  "de": "job tierlist für deine gesundheit",
+  "tr": "sağlık için iş tier listesi"
+ },
+ "legendes": {
+  "en": "which job would you pick? 💼 #health #job #biohacking #wellness #work",
+  "it": "quale lavoro sceglieresti? 💼 #salute #lavoro #biohacking #benessere #ufficio",
+  "hu": "melyik munkát választanád? 💼 #egészség #munka #biohacking #wellness #iroda",
+  "sr": "koji posao bi izabrao? 💼 #zdravlje #posao #biohacking #wellness #rad",
+  "ro": "ce job ai alege? 💼 #sănătate #job #biohacking #wellness #muncă",
+  "de": "welchen job würdest du wählen? 💼 #gesundheit #job #biohacking #wellness #arbeit",
+  "tr": "hangi işi seçerdin? 💼 #sağlık #iş #biohacking #wellness #çalışma"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de la 2e version de son « Job Tierlist For Optimal Health (Science based) » (316,1 k vues, 10/10, 10 slides). Pas de type_bleo : le lien du post en source. 10 slides comme lui ; métiers, textes et photos à nous, tous différents de bm-021 et bmc-004. Couverture de bm-021 (« Job » en rouge comme lui, croquis metiers, jauge CORTISOL). Élément Calyra (slide 9, A tier) « Any Job, Protein At Lunch » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : tension au travail (fortes exigences, peu de contrôle) et maladie coronarienne, HR 1,23 (Kivimäki et al., Lancet 2012, méta-analyse de 197 473 personnes) ; interrompre la position assise toutes les 30 min réduit la glycémie après repas (Dunstan et al., Diabetes Care 2012) ; chauffeurs et receveurs des bus de Londres, postiers et employés de bureau (Morris et al., Lancet 1953) ; paradoxe de l’activité physique au travail (Holtermann et al., BJSM 2018) ; infirmières, 4 à 5 miles par poste de 10 h dans 36 hôpitaux (Hendrich et al. 2008). Rien de médical, aucun chiffre promis.",
+ "banque": {
+  "images/banque/jb2-appels.jpg": "19169225-f1d8-4e4b-8937-2c046d883584",
+  "images/banque/jb2-gamer.jpg": "7ac4176a-95ac-4d8a-a0c0-1d8c35c77b3a",
+  "images/banque/jb2-bus.jpg": "0cdc6b66-6816-48bf-971e-a646612e042d",
+  "images/banque/jb2-barista.jpg": "fd3d0bcd-7717-42c8-8798-7caf7fc43735",
+  "images/banque/jb2-chantier.jpg": "9ea10bbd-aa56-4317-bd7f-102465b51e01",
+  "images/banque/jb2-infirmiere.jpg": "4b04f154-1e6b-4cfb-b5cf-027af4a356d4",
+  "images/banque/jb2-coursier.jpg": "1816d097-2f0a-46a8-bf1d-14327ba81e25",
+  "images/banque/jb2-repas.jpg": "55e23e16-2aa4-45cb-92ef-92595c277de9",
+  "images/banque/jb2-facteur.jpg": "b29f4af3-8875-491e-8b4b-d33d29c28f0f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/metiers.jpg",
+   "en": {
+    "lignes": [
+     "~Job~ Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "~Lavori~ Tierlist",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "~Munka~ Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "~Poslovi~ Tierlista",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist ~Joburi~",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "~Job~ Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "~İş~ Tier Listesi",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-appels.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Call Centre Agent",
+    "paragraphes": [
+     "Hours of sitting, scripts and tight targets: high demands with little control. In a review of 200,000 workers, that kind of job strain came with more heart disease.",
+     "Stand up for calls when you can, and walk on every break."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Operatore di Call Center",
+    "paragraphes": [
+     "Ore seduto, copioni e obiettivi stretti: tante richieste e poco controllo. In una revisione su 200.000 lavoratori, questo stress lavorativo andava con più malattie cardiache.",
+     "Alzati durante le chiamate quando puoi, e cammina a ogni pausa."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Ügyfélszolgálati Operátor",
+    "paragraphes": [
+     "Órákig ülés, forgatókönyvek és szoros célok: sok elvárás, kevés kontroll. Egy 200 000 dolgozós áttekintésben ez a munkahelyi stressz több szívbetegséggel járt.",
+     "Állj fel hívás közben, ha lehet, és sétálj minden szünetben."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Operater u Kol Centru",
+    "paragraphes": [
+     "Sati sedenja, skripte i tesni ciljevi: mnogo zahteva, malo kontrole. U pregledu na 200.000 radnika, takav stres na poslu išao je uz više srčanih bolesti.",
+     "Ustani tokom poziva kad možeš i prošetaj u svakoj pauzi."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Operator Call Center",
+    "paragraphes": [
+     "Ore de stat jos, scripturi și ținte strânse: multe cerințe, puțin control. Într-o analiză pe 200.000 de angajați, acest stres la job a venit cu mai multe boli de inimă.",
+     "Ridică-te la apeluri când poți și mergi pe jos în fiecare pauză."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Callcenter-Agent",
+    "paragraphes": [
+     "Stundenlang sitzen, Skripte und enge Ziele: viel Druck, wenig Kontrolle. In einer Übersicht mit 200.000 Beschäftigten ging solcher Arbeitsstress mit mehr Herzkrankheiten einher.",
+     "Steh bei Anrufen auf, wenn du kannst, und geh in jeder Pause ein paar Schritte."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Çağrı Merkezi Çalışanı",
+    "paragraphes": [
+     "Saatlerce oturmak, senaryolar ve sıkı hedefler: çok talep, az kontrol. 200.000 çalışanlık bir derlemede bu tür iş stresi daha fazla kalp hastalığıyla ilişkiliydi.",
+     "Mümkünse aramalarda ayağa kalk, her molada yürü."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-gamer.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Professional Gamer",
+    "paragraphes": [
+     "Long sessions mean hours without moving, plus bright screens and caffeine late into the night.",
+     "Breaking up sitting every 30 minutes lowers the blood sugar spike after meals. Set a timer and stand up."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Gamer Professionista",
+    "paragraphes": [
+     "Sessioni lunghe significano ore senza muoversi, più schermi luminosi e caffeina fino a notte fonda.",
+     "Interrompere la seduta ogni 30 minuti abbassa il picco di glicemia dopo i pasti. Metti un timer e alzati."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Profi Gamer",
+    "paragraphes": [
+     "A hosszú játékidő órákig tartó mozdulatlanságot jelent, erős képernyőfénnyel és késő éjjeli koffeinnel.",
+     "Ha 30 percenként megszakítod az ülést, kisebb lesz az étkezés utáni vércukorcsúcs. Állíts be időzítőt, és állj fel."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Profesionalni Gejmer",
+    "paragraphes": [
+     "Duge sesije znače sate bez pokreta, uz jake ekrane i kofein do kasno u noć.",
+     "Kad prekineš sedenje na svakih 30 minuta, skok šećera posle obroka je manji. Navij tajmer i ustani."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Gamer Profesionist",
+    "paragraphes": [
+     "Sesiunile lungi înseamnă ore fără mișcare, plus ecrane puternice și cofeină până noaptea târziu.",
+     "Dacă întrerupi statul jos la fiecare 30 de minute, vârful de glicemie după masă scade. Pune un timer și ridică-te."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Profi-Gamer",
+    "paragraphes": [
+     "Lange Sessions heißen stundenlang ohne Bewegung, dazu helle Bildschirme und Koffein bis spät in die Nacht.",
+     "Sitzen alle 30 Minuten zu unterbrechen senkt den Blutzuckeranstieg nach dem Essen. Stell einen Timer und steh auf."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Profesyonel Oyuncu",
+    "paragraphes": [
+     "Uzun oturumlar saatlerce hareketsizlik, parlak ekranlar ve gece geç saate kadar kafein demek.",
+     "Oturmayı her 30 dakikada bir bölmek, yemek sonrası kan şekeri yükselişini azaltır. Zamanlayıcı kur ve kalk."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-bus.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Driving For A Living",
+    "paragraphes": [
+     "In a famous 1950s London study, bus drivers had more heart disease than the conductors climbing the stairs all day.",
+     "That study started exercise science. If you drive for work, walk on your breaks."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Guidare per Lavoro",
+    "paragraphes": [
+     "In un famoso studio londinese degli anni '50, gli autisti di autobus avevano più malattie cardiache dei bigliettai che salivano le scale tutto il giorno.",
+     "Quello studio ha fatto nascere la scienza dell'esercizio. Se guidi per lavoro, cammina nelle pause."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Sofőrként Dolgozni",
+    "paragraphes": [
+     "Egy híres 1950-es évekbeli londoni kutatásban a buszsofőröknél több szívbetegség volt, mint az egész nap lépcsőző kalauzoknál.",
+     "Ez a kutatás indította el a mozgástudományt. Ha vezetsz munka közben, sétálj a szünetekben."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Vožnja Kao Posao",
+    "paragraphes": [
+     "U čuvenoj londonskoj studiji iz 1950-ih, vozači autobusa imali su više srčanih bolesti od kondukterа koji su ceo dan išli uz stepenice.",
+     "Ta studija je pokrenula nauku o vežbanju. Ako voziš na poslu, šetaj u pauzama."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Șofer de Meserie",
+    "paragraphes": [
+     "Într-un celebru studiu londonez din anii '50, șoferii de autobuz aveau mai multe boli de inimă decât taxatorii care urcau scările toată ziua.",
+     "Acel studiu a pornit știința exercițiului. Dacă conduci la muncă, mergi pe jos în pauze."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Fahren als Beruf",
+    "paragraphes": [
+     "In einer berühmten Londoner Studie aus den 1950ern hatten Busfahrer mehr Herzkrankheiten als die Schaffner, die den ganzen Tag Treppen stiegen.",
+     "Diese Studie begründete die Sportwissenschaft. Wenn du beruflich fährst, geh in den Pausen zu Fuß."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Şoförlük Yapmak",
+    "paragraphes": [
+     "1950'lerde Londra'da yapılan ünlü bir araştırmada otobüs şoförlerinde, bütün gün merdiven çıkan biletçilerden daha fazla kalp hastalığı vardı.",
+     "Egzersiz bilimini başlatan araştırma buydu. İşin araba kullanmaksa molalarda yürü."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-barista.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "On your feet all day, but standing still isn't the same as moving: it's hard on your legs and lower back.",
+     "Good shoes, a short walk on every break and a stretch at lunch make it better."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "In piedi tutto il giorno, ma stare fermi non è come muoversi: pesa su gambe e zona lombare.",
+     "Scarpe buone, una breve camminata a ogni pausa e un po’ di stretching a pranzo aiutano."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "Egész nap állsz, de az egy helyben állás nem mozgás: megterheli a lábat és a derekat.",
+     "Jó cipő, egy kis séta minden szünetben és egy nyújtás ebédnél sokat segít."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "Ceo dan si na nogama, ali stajanje u mestu nije isto što i kretanje: opterećuje noge i donja leđa.",
+     "Dobra obuća, kratka šetnja u svakoj pauzi i istezanje za ručak pomažu."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "Stai în picioare toată ziua, dar statul pe loc nu e mișcare: obosește picioarele și spatele.",
+     "Pantofi buni, o plimbare scurtă în fiecare pauză și puțin stretching la prânz ajută."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "Den ganzen Tag auf den Beinen, aber Stillstehen ist keine Bewegung: Es belastet Beine und unteren Rücken.",
+     "Gute Schuhe, ein kurzer Gang in jeder Pause und Dehnen am Mittag helfen."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Barista",
+    "paragraphes": [
+     "Bütün gün ayaktasın ama yerinde durmak hareket etmek değil: bacaklara ve bele yük bindirir.",
+     "İyi ayakkabı, her molada kısa bir yürüyüş ve öğlen biraz esneme işi kolaylaştırır."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-chantier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Construction Worker",
+    "paragraphes": [
+     "Heavy lifting all day doesn't protect your heart the way exercise does. Researchers call it the physical activity paradox.",
+     "Work strain wears you down. Strength and cardio on your own time still count."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Operaio Edile",
+    "paragraphes": [
+     "Sollevare pesi tutto il giorno non protegge il cuore come l'esercizio. I ricercatori lo chiamano paradosso dell'attività fisica.",
+     "La fatica del lavoro logora. Forza e cardio nel tempo libero contano ancora."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Építőmunkás",
+    "paragraphes": [
+     "Az egész napos nehéz emelés nem védi úgy a szívet, mint az edzés. A kutatók ezt a fizikai aktivitás paradoxonának hívják.",
+     "A munka megterhelése felőröl. A szabadidős erő- és kardióedzés így is számít."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Građevinski Radnik",
+    "paragraphes": [
+     "Teško dizanje ceo dan ne štiti srce kao vežbanje. Istraživači to zovu paradoks fizičke aktivnosti.",
+     "Napor na poslu iscrpljuje. Snaga i kardio u slobodno vreme i dalje se računaju."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Muncitor în Construcții",
+    "paragraphes": [
+     "Ridicatul greu toată ziua nu-ți protejează inima cum o face sportul. Cercetătorii îi spun paradoxul activității fizice.",
+     "Efortul de la muncă te uzează. Forța și cardio în timpul liber tot contează."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Bauarbeiter",
+    "paragraphes": [
+     "Schweres Heben den ganzen Tag schützt dein Herz nicht so wie Sport. Forscher nennen das Paradox der körperlichen Aktivität.",
+     "Die Arbeitslast zermürbt. Kraft- und Ausdauertraining in der Freizeit zählen trotzdem."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "İnşaat İşçisi",
+    "paragraphes": [
+     "Bütün gün ağır kaldırmak kalbini egzersiz kadar korumaz. Araştırmacılar buna fiziksel aktivite paradoksu diyor.",
+     "İş yükü yıpratır. Boş zamanında kuvvet ve kardiyo yine de önemli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-infirmiere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Nurse On Day Shifts",
+    "paragraphes": [
+     "Nurses on day shifts walk around 4 to 5 miles per shift, according to a study in 36 US hospitals.",
+     "Plenty of movement, but long shifts and missed meals keep it in B."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Infermiere di Giorno",
+    "paragraphes": [
+     "Gli infermieri di giorno camminano circa 6-8 km a turno, secondo uno studio in 36 ospedali americani.",
+     "Tanto movimento, ma turni lunghi e pasti saltati lo tengono in B."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Nappalos Ápoló",
+    "paragraphes": [
+     "A nappalos ápolók műszakonként kb. 6–8 km-t gyalogolnak egy 36 amerikai kórházban végzett kutatás szerint.",
+     "Sok mozgás, de a hosszú műszakok és a kimaradt étkezések B-ben tartják."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Medicinska Sestra, Dnevne Smene",
+    "paragraphes": [
+     "Medicinske sestre u dnevnoj smeni pređu oko 6 do 8 km po smeni, prema studiji u 36 američkih bolnica.",
+     "Mnogo kretanja, ali duge smene i preskočeni obroci ga drže u B."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Asistentă în Tura de Zi",
+    "paragraphes": [
+     "Asistentele din tura de zi merg cam 6–8 km pe tură, potrivit unui studiu în 36 de spitale americane.",
+     "Multă mișcare, dar turele lungi și mesele sărite o țin în B."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Pflegekraft in der Tagschicht",
+    "paragraphes": [
+     "Pflegekräfte in der Tagschicht gehen pro Schicht etwa 6 bis 8 km, so eine Studie in 36 US-Kliniken.",
+     "Viel Bewegung, aber lange Schichten und ausgelassene Mahlzeiten halten es in B."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Gündüz Vardiyası Hemşire",
+    "paragraphes": [
+     "36 ABD hastanesinde yapılan bir araştırmaya göre gündüz vardiyasındaki hemşireler vardiya başına yaklaşık 6-8 km yürüyor.",
+     "Çok hareket var, ama uzun vardiyalar ve atlanan öğünler onu B'de tutuyor."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-coursier.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Bike Courier",
+    "paragraphes": [
+     "Hours of cycling a day build a huge aerobic base, outside and in daylight.",
+     "City traffic and air pollution are the downside. That's what keeps it out of A."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Rider in Bici",
+    "paragraphes": [
+     "Ore di bici al giorno costruiscono un'enorme base aerobica, all'aperto e alla luce del giorno.",
+     "Traffico e smog sono il lato negativo. È questo che lo tiene fuori dalla A."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Biciklis Futár",
+    "paragraphes": [
+     "Napi több óra biciklizés hatalmas aerob alapot épít, kint, napfényben.",
+     "A városi forgalom és a szmog a hátránya. Ez tartja ki az A-ból."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Kurir na Biciklu",
+    "paragraphes": [
+     "Sati vožnje dnevno grade ogromnu aerobnu bazu, napolju i na dnevnom svetlu.",
+     "Gradski saobraćaj i zagađen vazduh su mana. Zbog toga nije u A."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Curier pe Bicicletă",
+    "paragraphes": [
+     "Ore de pedalat pe zi construiesc o bază aerobă uriașă, afară și la lumina zilei.",
+     "Traficul și poluarea sunt partea proastă. Asta îl ține în afara lui A."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Fahrradkurier",
+    "paragraphes": [
+     "Stunden auf dem Rad bauen eine riesige aerobe Basis auf, draußen und bei Tageslicht.",
+     "Stadtverkehr und Luftverschmutzung sind der Haken. Deshalb reicht es nicht für A."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Bisikletli Kurye",
+    "paragraphes": [
+     "Günde saatlerce bisiklet, dışarıda ve gün ışığında büyük bir aerobik temel kurar.",
+     "Şehir trafiği ve hava kirliliği dezavantajı. Onu A'nın dışında tutan bu."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/jb2-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Any Job, Protein At Lunch",
+    "paragraphes": [
+     "Whatever your job, a lunch with real protein keeps your energy steadier through the afternoon than a sugary snack.",
+     "I snap my lunch with the Calyra app: it estimates the calories and protein, so I know I'm not running on coffee and crackers."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Qualsiasi Lavoro, Proteine a Pranzo",
+    "paragraphes": [
+     "Qualunque sia il tuo lavoro, un pranzo con vere proteine tiene l'energia più stabile nel pomeriggio di uno snack zuccherato.",
+     "Fotografo il pranzo con l'app Calyra: stima calorie e proteine, così so di non andare avanti a caffè e cracker."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Bármilyen Munka, Fehérje Ebédre",
+    "paragraphes": [
+     "Bármi a munkád, egy valódi fehérjét tartalmazó ebéd egyenletesebb energiát ad délutánra, mint egy cukros nasi.",
+     "Lefotózom az ebédem a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így tudom, hogy nem kávén és kekszen élek."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Bilo Koji Posao, Proteini za Ručak",
+    "paragraphes": [
+     "Koji god posao radiš, ručak sa pravim proteinima drži energiju stabilnijom popodne od slatke grickalice.",
+     "Slikam ručak aplikacijom Calyra: proceni kalorije i proteine, pa znam da ne guram na kafi i krekerima."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Orice Job, Proteine la Prânz",
+    "paragraphes": [
+     "Oricare ți-ar fi jobul, un prânz cu proteine adevărate îți ține energia mai stabilă după-amiaza decât o gustare dulce.",
+     "Îmi fotografiez prânzul cu aplicația Calyra: estimează caloriile și proteinele, așa știu că nu merg doar pe cafea și biscuiți."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Jeder Job, Eiweiß zum Mittag",
+    "paragraphes": [
+     "Egal welcher Job: Ein Mittagessen mit echtem Eiweiß hält deine Energie am Nachmittag stabiler als ein süßer Snack.",
+     "Ich fotografiere mein Mittagessen mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so weiß ich, dass ich nicht nur von Kaffee und Crackern lebe."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Her İş, Öğlen Protein",
+    "paragraphes": [
+     "İşin ne olursa olsun, gerçek protein içeren bir öğle yemeği öğleden sonra enerjini şekerli bir atıştırmalıktan daha dengeli tutar.",
+     "Öğle yemeğimi Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, kahve ve krakerle idare etmediğimi bilirim."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/jb2-facteur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Postal Worker",
+    "paragraphes": [
+     "In the same 1950s research, postmen walking their rounds had less heart disease than clerks sitting in the office.",
+     "Walking all day, outside, in daylight: the original healthy job."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Postino",
+    "paragraphes": [
+     "Nella stessa ricerca degli anni '50, i postini che facevano il giro a piedi avevano meno malattie cardiache degli impiegati seduti in ufficio.",
+     "Camminare tutto il giorno, all'aperto, alla luce del sole: il lavoro sano originale."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Postás",
+    "paragraphes": [
+     "Ugyanebben az 1950-es kutatásban a gyalog kézbesítő postásoknál kevesebb szívbetegség volt, mint az irodában ülő hivatalnokoknál.",
+     "Egész nap gyaloglás, kint, napfényben: az eredeti egészséges munka."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Poštar",
+    "paragraphes": [
+     "U istom istraživanju iz 1950-ih, poštari koji su obilazili rejon peške imali su manje srčanih bolesti od službenika koji sede u kancelariji.",
+     "Hodanje ceo dan, napolju, na dnevnom svetlu: originalni zdrav posao."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Poștaș",
+    "paragraphes": [
+     "În aceeași cercetare din anii '50, poștașii care își făceau tura pe jos aveau mai puține boli de inimă decât funcționarii de la birou.",
+     "Mers pe jos toată ziua, afară, la lumina zilei: jobul sănătos original."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Briefträger",
+    "paragraphes": [
+     "In derselben Forschung aus den 1950ern hatten Briefträger, die ihre Runden zu Fuß gingen, weniger Herzkrankheiten als Büroangestellte.",
+     "Den ganzen Tag gehen, draußen, bei Tageslicht: der ursprüngliche gesunde Job."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Postacı",
+    "paragraphes": [
+     "Aynı 1950'ler araştırmasında, turunu yürüyerek yapan postacılarda ofiste oturan memurlardan daha az kalp hastalığı vardı.",
+     "Bütün gün yürümek, dışarıda, gün ışığında: orijinal sağlıklı iş."
+    ]
+   }
+  }
+ ]
+}

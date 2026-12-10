@@ -35,7 +35,7 @@ T={
  ["visitar museus sozinha","observar as estrelas","observar pessoas em cafés","longas caminhadas sozinha","hobbies solitários"]],
 "tr":["gizemli kadınlar\niçin hobiler",
  ["şarabı tanımak","klasik müzik konserleri","uzun yalnız yürüyüşler","tiyatroya gitmek","kültürel hobiler"],
- ["felsefe ya da klasik edebiyat okumak","sessizce yeni bir dil öğrenmek","Artura gibi bir uygulamayla sanat tarihi","şiir ya da deneme yazmak","entelektüel hobiler"],
+ ["felsefe ya da klasik edebiyat okumak","sessizce yeni bir dil öğrenmek","Artura gibi bir uygulamayla sanat tarihi çalışmak","şiir ya da deneme yazmak","entelektüel hobiler"],
  ["satranç oynamak","poker stratejisi öğrenmek","mantık bulmacaları çözmek","münazara kulüpleri","stratejik hobiler"],
  ["müzeleri tek başına gezmek","yıldızları izlemek","kafelerde insanları izlemek","uzun yalnız yürüyüşler","yalnız hobiler"]],
 }
@@ -54,7 +54,7 @@ for n in range(1,6):
     for l in L:
         s[l]={"t":T[l][0]} if n==1 else {k:T[l][n-1][i] for i,k in enumerate(ids)}
     slides.append(s)
-post={"id":"cg-007","format":"remake","type_bleo":"full_test",
+post={"id":"cg-007","format":"remake",
 "source":{"url":URL,"vues":4880,"publie_le":"2026-04-06","accroche":"hobbies for mysterious women"},
 "titre":{l:T[l][0].replace("\n"," ") for l in L},"legendes":LEG,
 "musique":{"titre":"Cinnamon Girl","url":"https://www.tiktok.com/music/Cinnamon-Girl-6750949092106438658"},

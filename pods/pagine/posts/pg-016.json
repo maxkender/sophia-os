@@ -1,0 +1,438 @@
+{
+ "id": "pg-016",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+  "vues": 82400,
+  "publie_le": "2026-11-17",
+  "accroche": "Una donna di classe non fa mai queste 10 cose al lavoro."
+ },
+ "titre": {
+  "it": "Una donna di classe non fa mai queste 10 cose al lavoro",
+  "en": "A classy woman never does these 10 things at work",
+  "hu": "Egy elegáns nő ezt a 10 dolgot soha nem csinálja a munkahelyén",
+  "sr": "Žena sa klasom nikad ne radi ovih 10 stvari na poslu",
+  "pt-BR": "Uma mulher elegante nunca faz estas 10 coisas no trabalho",
+  "ro": "O femeie cu clasă nu face niciodată aceste 10 lucruri la serviciu",
+  "tr": "Klas bir kadın iş yerinde bu 10 şeyi asla yapmaz"
+ },
+ "legendes": {
+  "it": "al lavoro la classe sta soprattutto in quello che non fai ✨ quale fai ancora? #lavoro #donnadiclasse #classe #ufficio",
+  "en": "at work, class is mostly about what you don’t do ✨ which one do you still do? #work #classywoman #class #office",
+  "hu": "a munkahelyen az elegancia főleg abban rejlik, amit nem csinálsz ✨ melyiket csinálod még? #munka #elegancia #stílus #iroda",
+  "sr": "na poslu se klasa najviše vidi u onome što ne radiš ✨ koje još radiš? #posao #ženasaklasom #klasa #kancelarija",
+  "pt-BR": "no trabalho, a elegância está principalmente no que você não faz ✨ qual você ainda faz? #trabalho #mulherelegante #elegância #escritório",
+  "ro": "la serviciu, clasa stă mai ales în ce nu faci ✨ pe care încă îl faci? #serviciu #femeiecuclasa #clasa #birou",
+  "tr": "iş yerinde klas en çok yapmadıklarında görünür ✨ hangisini hâlâ yapıyorsun? #iş #klaskadın #klas #ofis"
+ },
+ "musique": {
+  "titre": "Ne Olur Kurtar Beni",
+  "url": "https://www.tiktok.com/music/ne-olur-kurtar-beni-6684786901515241474"
+ },
+ "notes": "Remake du 09/12 (manifeste, rang 4, 82 k ; la boîte en timeout). SES 11 pages de papier kraft froissé au pixel près (veille du 09/12, slides via Apify), son texte effacé et réécrit à ses tailles (mesurées sur la largeur de ses lignes : titres 49,7 px, texte 42,2 px, interligne 1,469, 60 px entre deux paragraphes ; couverture 58,5 px centrée, `align: \"centre\"` ajouté au rendu). Sa flèche en bas à gauche gardée. Sa règle 2, son « Esempio » avec BedOut et la CAPTURE de son téléphone, devient l’exemple Sophia : la phrase vraie, sans logo ni capture (Adrien, 02/12). Sa règle 9 « su Instagram » devient « sui social » (aucune autre appli). En italien, ses retours à la ligne. Son #bedout est retiré de la légende.",
+ "images": {
+  "images/source/7709276185179606305/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 1
+  },
+  "images/source/7709276185179606305/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 2
+  },
+  "images/source/7709276185179606305/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 3
+  },
+  "images/source/7709276185179606305/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 4
+  },
+  "images/source/7709276185179606305/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 5
+  },
+  "images/source/7709276185179606305/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 6
+  },
+  "images/source/7709276185179606305/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 7
+  },
+  "images/source/7709276185179606305/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 8
+  },
+  "images/source/7709276185179606305/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 9
+  },
+  "images/source/7709276185179606305/10.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 10
+  },
+  "images/source/7709276185179606305/11.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@pagine.disciplina/photo/7709276185179606305",
+   "slide": 11
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7709276185179606305/1.jpg",
+   "efface": [
+    [
+     172,
+     541,
+     736,
+     231
+    ]
+   ],
+   "bloc": {
+    "x": 190,
+    "y": 559,
+    "bas": 754,
+    "largeur": 700,
+    "taille": 58.5,
+    "pas": 1.333,
+    "para": 0,
+    "ancre": "centre",
+    "align": "centre"
+   },
+   "it": "**Una donna di classe\nnon fa mai queste 10\ncose al lavoro.**",
+   "en": "**A classy woman never does these 10 things at work.**",
+   "hu": "**Egy elegáns nő ezt a 10 dolgot soha nem csinálja a munkahelyén.**",
+   "sr": "**Žena sa klasom nikad ne radi ovih 10 stvari na poslu.**",
+   "pt-BR": "**Uma mulher elegante nunca faz estas 10 coisas no trabalho.**",
+   "ro": "**O femeie cu clasă nu face niciodată aceste 10 lucruri la serviciu.**",
+   "tr": "**Klas bir kadın iş yerinde bu 10 şeyi asla yapmaz.**"
+  },
+  {
+   "image": "images/source/7709276185179606305/2.jpg",
+   "efface": [
+    [
+     104,
+     275,
+     946,
+     695
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 293,
+    "bas": 952,
+    "limite": 1200
+   },
+   "it": "## **1. Non parla mai del suo stipendio alla\nmacchinetta del caffè**\n\nQuanto guadagna resta tra lei e l’ufficio\ndel personale. Se no finisce sempre in\ninvidie o pettegolezzi.\n\n**Esempio:**\nUna collega ti chiede «e tu quanto prendi?»?\n«Abbastanza per pagare l’affitto», con un sorriso,\ne cambi discorso.",
+   "en": "## **1. She never talks about her salary at the coffee machine**\n\nWhat she earns stays between her and HR. Otherwise it always ends in envy or gossip.\n\n**Example:**\nA coworker asks “so how much do you make?” “Enough to pay the rent,” with a smile, and you change the subject.",
+   "hu": "## **1. Soha nem beszél a fizetéséről a kávégépnél**\n\nHogy mennyit keres, az csak rá és a HR-re tartozik. Különben mindig irigység vagy pletyka lesz belőle.\n\n**Példa:**\nEgy kolléganő megkérdezi: „és te mennyit keresel?” „Annyit, hogy kifizessem az albérletet” – mosolyogva, és témát váltasz.",
+   "sr": "## **1. Nikad ne priča o svojoj plati kod aparata za kafu**\n\nKoliko zarađuje ostaje između nje i kadrovske službe. Inače se uvek završi zavišću ili tračevima.\n\n**Primer:**\nKoleginica te pita: „A koliko ti dobijaš?” „Dovoljno da platim kiriju”, uz osmeh, i promeniš temu.",
+   "pt-BR": "## **1. Ela nunca fala do salário na máquina de café**\n\nQuanto ela ganha fica entre ela e o RH. Senão sempre acaba em inveja ou fofoca.\n\n**Exemplo:**\nUma colega pergunta “e você, quanto ganha?” “O suficiente para pagar o aluguel”, com um sorriso, e você muda de assunto.",
+   "ro": "## **1. Nu vorbește niciodată despre salariu la automatul de cafea**\n\nCât câștigă rămâne între ea și HR. Altfel se termină mereu cu invidie sau bârfe.\n\n**Exemplu:**\nO colegă te întreabă „și tu cât iei?” „Destul cât să plătesc chiria”, cu un zâmbet, și schimbi subiectul.",
+   "tr": "## **1. Kahve makinesinin başında asla maaşından bahsetmez**\n\nNe kadar kazandığı kendisiyle insan kaynakları arasında kalır. Yoksa iş hep kıskançlığa ya da dedikoduya varır.\n\n**Örnek:**\nBir iş arkadaşın “sen ne kadar alıyorsun?” diye soruyor. “Kiramı ödemeye yetecek kadar”, gülümseyerek, ve konuyu değiştiriyorsun."
+  },
+  {
+   "image": "images/source/7709276185179606305/3.jpg",
+   "efface": [
+    [
+     104,
+     170,
+     946,
+     559
+    ],
+    [
+     390,
+     755,
+     300,
+     575
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 188,
+    "bas": 711,
+    "limite": 1200
+   },
+   "sophia": {},
+   "it": "## **2. Non arriva mai al lavoro di corsa**\n\nNiente capelli bagnati, niente caffè bevuto al volo in\nmetro. Si alza un’ora prima e arriva tranquilla.\n\n**Esempio:**\nIo ero sempre in ritardo. Ora mi alzo un’ora prima, e i primi dieci minuti li passo a imparare qualcosa con l’app Sophia: dieci minuti al giorno, brevi lezioni scritte da professori, e un quiz dopo ognuna.",
+   "en": "## **2. She never rushes into work**\n\nNo wet hair, no coffee gulped down on the subway. She gets up an hour earlier and arrives calm.\n\n**Example:**\nI was always late. Now I get up an hour earlier, and I spend the first ten minutes learning something with the Sophia app: ten minutes a day, short lessons written by teachers, and a quiz after each one.",
+   "hu": "## **2. Soha nem rohanva érkezik a munkába**\n\nNincs vizes haj, nincs a metrón felhajtott kávé. Egy órával korábban kel, és nyugodtan ér be.\n\n**Példa:**\nÉn mindig késtem. Most egy órával korábban kelek, és az első tíz percben tanulok valamit a Sophia alkalmazással: napi tíz perc, tanárok által írt rövid leckék, és mindegyik után egy kvíz.",
+   "sr": "## **2. Nikad ne stiže na posao u trku**\n\nBez mokre kose, bez kafe popijene u prevozu. Ustaje sat ranije i stiže smirena.\n\n**Primer:**\nJa sam uvek kasnila. Sada ustajem sat ranije i prvih deset minuta učim nešto novo sa aplikacijom Sophia: deset minuta dnevno, kratke lekcije koje pišu profesori, i kviz posle svake.",
+   "pt-BR": "## **2. Ela nunca chega correndo no trabalho**\n\nNada de cabelo molhado, nada de café tomado às pressas no metrô. Ela acorda uma hora antes e chega tranquila.\n\n**Exemplo:**\nEu vivia atrasada. Agora acordo uma hora antes, e passo os primeiros dez minutos aprendendo algo com o app Sophia: dez minutos por dia, aulas curtas escritas por professores, e um quiz depois de cada uma.",
+   "ro": "## **2. Nu ajunge niciodată la muncă în fugă**\n\nFără păr ud, fără cafea băută pe fugă la metrou. Se trezește cu o oră mai devreme și ajunge liniștită.\n\n**Exemplu:**\nEu întârziam mereu. Acum mă trezesc cu o oră mai devreme și primele zece minute le petrec învățând ceva cu aplicația Sophia: zece minute pe zi, lecții scurte scrise de profesori, și un quiz după fiecare.",
+   "tr": "## **2. İşe asla koşarak gelmez**\n\nIslak saç yok, metroda aceleyle içilen kahve yok. Bir saat erken kalkar ve sakin gelir.\n\n**Örnek:**\nBen hep geç kalırdım. Artık bir saat erken kalkıyorum ve ilk on dakikada Sophia uygulamasıyla yeni bir şey öğreniyorum: günde on dakika, öğretmenlerin yazdığı kısa dersler ve her birinin ardından bir test."
+  },
+  {
+   "image": "images/source/7709276185179606305/4.jpg",
+   "efface": [
+    [
+     104,
+     267,
+     946,
+     694
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 285,
+    "bas": 943,
+    "limite": 1200
+   },
+   "it": "## **3. Non risponde mai a un messaggio di\nlavoro nel weekend**\n\nNeanche al suo capo. Dal venerdì sera al\nlunedì mattina il telefono di lavoro è spento.\nNiente è così urgente.\n\n**Esempio:**\nIl tuo capo ti scrive sabato alle 11 «hai\nun minuto?»? Gli rispondi lunedì alle 9,\ne va benissimo così.",
+   "en": "## **3. She never answers a work message on the weekend**\n\nNot even her boss. From Friday night to Monday morning, the work phone is off. Nothing is that urgent.\n\n**Example:**\nYour boss texts you Saturday at 11, “got a minute?” You reply Monday at 9, and that’s perfectly fine.",
+   "hu": "## **3. Hétvégén soha nem válaszol munkahelyi üzenetre**\n\nMég a főnökének sem. Péntek estétől hétfő reggelig a céges telefon ki van kapcsolva. Semmi sem ennyire sürgős.\n\n**Példa:**\nA főnököd szombaton 11-kor ír: „van egy perced?” Hétfőn 9-kor válaszolsz, és ez így teljesen rendben van.",
+   "sr": "## **3. Nikad ne odgovara na poslovnu poruku vikendom**\n\nČak ni šefu. Od petka uveče do ponedeljka ujutru poslovni telefon je ugašen. Ništa nije toliko hitno.\n\n**Primer:**\nŠef ti piše u subotu u 11: „Imaš minut?” Odgovoriš mu u ponedeljak u 9, i to je sasvim u redu.",
+   "pt-BR": "## **3. Ela nunca responde mensagem de trabalho no fim de semana**\n\nNem para o chefe. De sexta à noite até segunda de manhã, o celular do trabalho fica desligado. Nada é tão urgente.\n\n**Exemplo:**\nSeu chefe te escreve sábado às 11: “tem um minuto?” Você responde segunda às 9, e está tudo bem.",
+   "ro": "## **3. Nu răspunde niciodată la mesaje de serviciu în weekend**\n\nNici măcar șefului. De vineri seara până luni dimineața, telefonul de serviciu e închis. Nimic nu e atât de urgent.\n\n**Exemplu:**\nȘeful îți scrie sâmbătă la 11: „ai un minut?” Îi răspunzi luni la 9, și e perfect așa.",
+   "tr": "## **3. Hafta sonu asla iş mesajına cevap vermez**\n\nPatronuna bile. Cuma akşamından pazartesi sabahına kadar iş telefonu kapalıdır. Hiçbir şey o kadar acil değil.\n\n**Örnek:**\nPatronun cumartesi saat 11’de “bir dakikan var mı?” diye yazıyor. Pazartesi 9’da cevap veriyorsun ve bu gayet normal."
+  },
+  {
+   "image": "images/source/7709276185179606305/5.jpg",
+   "efface": [
+    [
+     104,
+     276,
+     946,
+     641
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 294,
+    "bas": 899,
+    "limite": 1200
+   },
+   "it": "## **4. Non mangia mai durante una\nvideochiamata**\n\nIl rumore delle patatine nel microfono, la forchetta\nche passa in camera… Se ha fame, spegne la\ntelecamera o aspetta la fine.\n\n**Esempio:**\nRiunione alle 12:30? Mangi il panino alle 12:15, o\nlo tieni per dopo.",
+   "en": "## **4. She never eats during a video call**\n\nThe crunch of chips in the mic, a fork crossing the camera… If she’s hungry, she turns off her camera or waits until the end.\n\n**Example:**\nMeeting at 12:30? Eat your sandwich at 12:15, or save it for after.",
+   "hu": "## **4. Videohívás közben soha nem eszik**\n\nA chips ropogása a mikrofonban, a villa, ami átmegy a képen… Ha éhes, kikapcsolja a kamerát, vagy megvárja a végét.\n\n**Példa:**\nMegbeszélés 12:30-kor? 12:15-kor megeszed a szendvicset, vagy elteszed későbbre.",
+   "sr": "## **4. Nikad ne jede tokom video-poziva**\n\nKrckanje čipsa u mikrofonu, viljuška koja prolazi kroz kadar… Ako je gladna, ugasi kameru ili sačeka kraj.\n\n**Primer:**\nSastanak u 12:30? Pojedeš sendvič u 12:15, ili ga ostaviš za posle.",
+   "pt-BR": "## **4. Ela nunca come durante uma videochamada**\n\nO barulho do salgadinho no microfone, o garfo passando na câmera… Se está com fome, ela desliga a câmera ou espera acabar.\n\n**Exemplo:**\nReunião às 12:30? Coma o sanduíche às 12:15, ou guarde para depois.",
+   "ro": "## **4. Nu mănâncă niciodată în timpul unui apel video**\n\nFoșnetul chipsurilor în microfon, furculița care trece prin cadru… Dacă îi e foame, închide camera sau așteaptă finalul.\n\n**Exemplu:**\nȘedință la 12:30? Mănânci sandvișul la 12:15, sau îl păstrezi pentru după.",
+   "tr": "## **4. Görüntülü görüşmede asla yemek yemez**\n\nMikrofonda cips sesi, kameranın önünden geçen çatal… Acıktıysa kamerayı kapatır ya da bitmesini bekler.\n\n**Örnek:**\nToplantı 12.30’da mı? Sandviçini 12.15’te ye, ya da sonraya sakla."
+  },
+  {
+   "image": "images/source/7709276185179606305/6.jpg",
+   "efface": [
+    [
+     104,
+     272,
+     946,
+     505
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 290,
+    "bas": 759,
+    "limite": 1200
+   },
+   "it": "## **5. Non dice mai «non è compito mio»**\n\nAnche quando è vero. Non dice un no secco, fa\nscegliere le priorità.\n\n**Esempio:**\nTi rifilano un progetto in più? «Posso farlo giovedì.\nCosa metto da parte per farlo?»",
+   "en": "## **5. She never says “that’s not my job”**\n\nEven when it’s true. She doesn’t give a flat no, she makes them choose the priorities.\n\n**Example:**\nThey hand you one more project? “I can do it Thursday. What should I put aside to do it?”",
+   "hu": "## **5. Soha nem mondja, hogy „ez nem az én dolgom”**\n\nMég akkor sem, ha igaz. Nem mond kerek nemet, hanem prioritást választat.\n\n**Példa:**\nRád sóznak még egy projektet? „Csütörtökön meg tudom csinálni. Mit tegyek félre érte?”",
+   "sr": "## **5. Nikad ne kaže „to nije moj posao”**\n\nČak ni kad je istina. Ne kaže suvo „ne”, nego traži da se izaberu prioriteti.\n\n**Primer:**\nUvale ti još jedan projekat? „Mogu da ga uradim u četvrtak. Šta da ostavim po strani zbog njega?”",
+   "pt-BR": "## **5. Ela nunca diz “isso não é função minha”**\n\nMesmo quando é verdade. Ela não dá um não seco, faz escolher as prioridades.\n\n**Exemplo:**\nTe empurram mais um projeto? “Consigo fazer na quinta. O que eu deixo de lado para isso?”",
+   "ro": "## **5. Nu spune niciodată „nu e treaba mea”**\n\nNici măcar când e adevărat. Nu dă un nu sec, îi pune pe ceilalți să aleagă prioritățile.\n\n**Exemplu:**\nȚi se mai pasează un proiect? „Pot să-l fac joi. Ce las deoparte ca să-l fac?”",
+   "tr": "## **5. Asla “bu benim işim değil” demez**\n\nDoğru olsa bile. Kesin bir hayır demez, öncelikleri seçtirir.\n\n**Örnek:**\nSana bir proje daha mı yıkıyorlar? “Perşembe yapabilirim. Bunun için neyi kenara koyayım?”"
+  },
+  {
+   "image": "images/source/7709276185179606305/7.jpg",
+   "efface": [
+    [
+     104,
+     270,
+     946,
+     634
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 288,
+    "bas": 886,
+    "limite": 1200
+   },
+   "it": "## **6. Non va mai all’aperitivo coi\ncolleghi in settimana**\n\nTre drink di martedì, e il mercoledì mattina lo\npaghi. E quello che si dice al terzo bicchiere,\ngiovedì lo sa tutto l’ufficio.\n\n**Esempio:**\nTi richiedono di venire al bar stasera? «In settimana\nno, divertitevi!»",
+   "en": "## **6. She never goes out for drinks with coworkers on a weeknight**\n\nThree drinks on Tuesday, and you pay for it Wednesday morning. And what gets said at the third glass, the whole office knows by Thursday.\n\n**Example:**\nThey ask you to the bar again tonight? “Not on weeknights, have fun!”",
+   "hu": "## **6. Hétköznap soha nem megy el iszogatni a kollégákkal**\n\nHárom ital kedden, és szerda reggel megfizetsz érte. Amit pedig a harmadik pohárnál mondanak, csütörtökre az egész iroda tudja.\n\n**Példa:**\nMegint hívnak ma estére a bárba? „Hétközben nem, érezzétek jól magatokat!”",
+   "sr": "## **6. Nikad ne ide na piće sa kolegama radnim danima**\n\nTri pića u utorak, i u sredu ujutru to plaćaš. A ono što se kaže kod treće čaše, u četvrtak zna cela kancelarija.\n\n**Primer:**\nOpet te zovu u bar večeras? „Radnim danima ne, provedite se lepo!”",
+   "pt-BR": "## **6. Ela nunca vai ao happy hour com os colegas em dia de semana**\n\nTrês drinks na terça, e na quarta de manhã você paga o preço. E o que se fala no terceiro copo, na quinta o escritório inteiro já sabe.\n\n**Exemplo:**\nTe chamam de novo para o bar hoje? “Em dia de semana não, divirtam-se!”",
+   "ro": "## **6. Nu iese niciodată la un pahar cu colegii în timpul săptămânii**\n\nTrei pahare marți, și miercuri dimineață plătești. Iar ce se spune la al treilea pahar, joi știe tot biroul.\n\n**Exemplu:**\nTe cheamă iar la bar diseară? „În timpul săptămânii nu, distracție plăcută!”",
+   "tr": "## **6. Hafta içi iş arkadaşlarıyla asla içmeye gitmez**\n\nSalı günü üç içki, çarşamba sabahı bedelini ödersin. Üçüncü kadehte söylenenleri de perşembe bütün ofis bilir.\n\n**Örnek:**\nBu akşam yine bara mı çağırıyorlar? “Hafta içi olmaz, size iyi eğlenceler!”"
+  },
+  {
+   "image": "images/source/7709276185179606305/8.jpg",
+   "efface": [
+    [
+     104,
+     275,
+     946,
+     695
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 293,
+    "bas": 952,
+    "limite": 1200
+   },
+   "it": "## **7. Non fa mai «rispondi a tutti»\nper dire grazie**\n\nUn «grazie!» a quaranta persone sono\nquaranta notifiche inutili. Risponde alla\npersona giusta, e basta.\n\n**Esempio:**\nLa direzione fa i complimenti a tutto il team\nper mail? Se vuoi ringraziare, scrivi solo a\nchi l’ha mandata.",
+   "en": "## **7. She never hits “reply all” to say thanks**\n\nA “thanks!” to forty people is forty useless notifications. She replies to the right person, and that’s it.\n\n**Example:**\nManagement congratulates the whole team by email? If you want to say thanks, write only to the person who sent it.",
+   "hu": "## **7. Soha nem nyom „válasz mindenkinek”-et, hogy megköszönjön valamit**\n\nEgy „köszi!” negyven embernek negyven fölösleges értesítés. A megfelelő embernek válaszol, és kész.\n\n**Példa:**\nA vezetőség e-mailben gratulál az egész csapatnak? Ha meg akarod köszönni, csak annak írj, aki küldte.",
+   "sr": "## **7. Nikad ne klikne „odgovori svima” da bi se zahvalila**\n\nJedno „hvala!” za četrdeset ljudi je četrdeset nepotrebnih obaveštenja. Odgovori pravoj osobi, i to je to.\n\n**Primer:**\nUprava mejlom čestita celom timu? Ako želiš da se zahvališ, piši samo onome ko je poslao.",
+   "pt-BR": "## **7. Ela nunca usa “responder a todos” para agradecer**\n\nUm “obrigada!” para quarenta pessoas são quarenta notificações inúteis. Ela responde à pessoa certa, e pronto.\n\n**Exemplo:**\nA diretoria parabeniza o time todo por e-mail? Se quiser agradecer, escreva só para quem enviou.",
+   "ro": "## **7. Nu dă niciodată „răspunde tuturor” ca să mulțumească**\n\nUn „mulțumesc!” către patruzeci de oameni înseamnă patruzeci de notificări inutile. Răspunde persoanei potrivite, și atât.\n\n**Exemplu:**\nConducerea felicită toată echipa pe mail? Dacă vrei să mulțumești, scrie-i doar celui care l-a trimis.",
+   "tr": "## **7. Teşekkür etmek için asla “tümünü yanıtla”ya basmaz**\n\nKırk kişiye bir “teşekkürler!” kırk gereksiz bildirim demek. Doğru kişiye yanıt verir, o kadar.\n\n**Örnek:**\nYönetim e-postayla bütün ekibi tebrik mi ediyor? Teşekkür etmek istiyorsan sadece gönderen kişiye yaz."
+  },
+  {
+   "image": "images/source/7709276185179606305/9.jpg",
+   "efface": [
+    [
+     104,
+     275,
+     946,
+     580
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 293,
+    "bas": 837,
+    "limite": 1200
+   },
+   "it": "## **8. Non lascia mai la tazza sporca nel\nlavandino dell’ufficio**\n\nLa cucina comune non è un servizio di lavapiatti.\nLava, asciuga, mette a posto. Trenta secondi.\n\n**Esempio:**\nHai finito il tè prima di una riunione? Passi dal\nlavandino mentre vai, non «dopo».",
+   "en": "## **8. She never leaves her dirty mug in the office sink**\n\nThe shared kitchen isn’t a dishwashing service. She washes, dries, puts it away. Thirty seconds.\n\n**Example:**\nFinished your tea before a meeting? Stop by the sink on your way, not “later.”",
+   "hu": "## **8. Soha nem hagyja a koszos bögréjét az irodai mosogatóban**\n\nA közös konyha nem mosogatószolgálat. Elmossa, eltörli, elteszi. Harminc másodperc.\n\n**Példa:**\nMegittad a teát egy megbeszélés előtt? Útközben ugorj be a mosogatóhoz, ne „majd később”.",
+   "sr": "## **8. Nikad ne ostavlja prljavu šolju u sudoperi u kancelariji**\n\nZajednička kuhinja nije servis za pranje sudova. Opere, obriše, vrati na mesto. Trideset sekundi.\n\n**Primer:**\nPopila si čaj pre sastanka? Svratiš do sudopere usput, ne „posle”.",
+   "pt-BR": "## **8. Ela nunca deixa a caneca suja na pia do escritório**\n\nA copa não é um serviço de lavar louça. Ela lava, seca, guarda. Trinta segundos.\n\n**Exemplo:**\nTerminou o chá antes de uma reunião? Passe pela pia no caminho, não “depois”.",
+   "ro": "## **8. Nu-și lasă niciodată cana murdară în chiuveta de la birou**\n\nBucătăria comună nu e un serviciu de spălat vase. Spală, șterge, pune la loc. Treizeci de secunde.\n\n**Exemplu:**\nȚi-ai terminat ceaiul înainte de o ședință? Treci pe la chiuvetă în drum, nu „mai târziu”.",
+   "tr": "## **8. Kirli kupasını asla ofisin lavabosunda bırakmaz**\n\nOrtak mutfak bir bulaşık servisi değil. Yıkar, kurular, yerine koyar. Otuz saniye.\n\n**Örnek:**\nToplantıdan önce çayını bitirdin mi? Giderken lavaboya uğra, “sonra” değil."
+  },
+  {
+   "image": "images/source/7709276185179606305/10.jpg",
+   "efface": [
+    [
+     104,
+     276,
+     946,
+     504
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 294,
+    "bas": 762,
+    "limite": 1200
+   },
+   "it": "## **9. Non accetta mai i colleghi sui social**\n\nLe sue vacanze, le sue serate, il suo compleanno non\nriguardano l’ufficio. Il lavoro resta al lavoro.\n\n**Esempio:**\nLa tua responsabile ti chiede di seguirti? Lasci la\nrichiesta in sospeso. Nessuno chiede mai niente.",
+   "en": "## **9. She never adds coworkers on social media**\n\nHer vacations, her nights out, her birthday are none of the office’s business. Work stays at work.\n\n**Example:**\nYour manager asks to follow you? Leave the request pending. Nobody ever asks about it.",
+   "hu": "## **9. A kollégákat soha nem jelöli be a közösségi médiában**\n\nA nyaralásai, az estéi, a születésnapja nem tartoznak az irodára. A munka a munkahelyen marad.\n\n**Példa:**\nA főnököd be akar jelölni? Hagyd függőben a kérést. Senki sem kérdez rá soha.",
+   "sr": "## **9. Nikad ne prihvata kolege na društvenim mrežama**\n\nNjena putovanja, njeni izlasci, njen rođendan se ne tiču kancelarije. Posao ostaje na poslu.\n\n**Primer:**\nŠefica traži da te prati? Ostaviš zahtev na čekanju. Niko nikad ne pita.",
+   "pt-BR": "## **9. Ela nunca aceita colegas nas redes sociais**\n\nAs férias dela, as noites dela, o aniversário dela não são assunto do escritório. O trabalho fica no trabalho.\n\n**Exemplo:**\nSua chefe pede para te seguir? Deixe a solicitação pendente. Ninguém nunca pergunta nada.",
+   "ro": "## **9. Nu-și acceptă niciodată colegii pe rețelele sociale**\n\nVacanțele ei, serile ei, ziua ei de naștere nu sunt treaba biroului. Munca rămâne la muncă.\n\n**Exemplu:**\nȘefa îți cere să te urmărească? Lași cererea în așteptare. Nimeni nu întreabă niciodată nimic.",
+   "tr": "## **9. İş arkadaşlarını asla sosyal medyada eklemez**\n\nTatilleri, akşamları, doğum günü ofisi ilgilendirmez. İş, işte kalır.\n\n**Örnek:**\nMüdürün seni takip etmek mi istiyor? İsteği beklemede bırak. Kimse asla sormaz."
+  },
+  {
+   "image": "images/source/7709276185179606305/11.jpg",
+   "efface": [
+    [
+     104,
+     275,
+     946,
+     642
+    ]
+   ],
+   "bloc": {
+    "x": 122,
+    "largeur": 918,
+    "taille": 42.2,
+    "tailleTitre": 49.7,
+    "pas": 1.469,
+    "pasTitre": 1.509,
+    "para": 60,
+    "ancre": "haut",
+    "y": 293,
+    "bas": 899,
+    "limite": 1200
+   },
+   "it": "## **10. Non parla mai delle dimissioni prima\ndi aver firmato**\n\nNeanche con la collega preferita. Fino a quando il\nnuovo contratto non è firmato, non ha\nniente in programma.\n\n**Esempio:**\nStai facendo colloqui altrove? Continui a lavorare\ncome sempre, e lo dici il giorno in cui firmi.",
+   "en": "## **10. She never talks about quitting before she’s signed**\n\nNot even with her favorite coworker. Until the new contract is signed, she has nothing planned.\n\n**Example:**\nInterviewing somewhere else? Keep working as usual, and say it the day you sign.",
+   "hu": "## **10. Soha nem beszél a felmondásáról, amíg nem írt alá**\n\nMég a kedvenc kolléganőjével sem. Amíg az új szerződés nincs aláírva, nincs semmi a tervei között.\n\n**Példa:**\nMáshol jársz interjúkra? Dolgozz tovább ugyanúgy, és akkor szólj, amikor aláírtad.",
+   "sr": "## **10. Nikad ne priča o otkazu pre nego što potpiše**\n\nČak ni sa omiljenom koleginicom. Dok novi ugovor nije potpisan, ona nema ništa u planu.\n\n**Primer:**\nIdeš na razgovore za posao negde drugde? Radiš kao i uvek, i kažeš to onog dana kad potpišeš.",
+   "pt-BR": "## **10. Ela nunca fala em pedir demissão antes de assinar**\n\nNem com a colega favorita. Enquanto o novo contrato não está assinado, ela não tem nada em vista.\n\n**Exemplo:**\nEstá fazendo entrevistas em outro lugar? Continue trabalhando como sempre, e conte no dia em que assinar.",
+   "ro": "## **10. Nu vorbește niciodată despre demisie înainte să semneze**\n\nNici măcar cu colega preferată. Până nu e semnat noul contract, nu are nimic în plan.\n\n**Exemplu:**\nMergi la interviuri în altă parte? Continui să lucrezi ca de obicei, și spui ziua în care semnezi.",
+   "tr": "## **10. İmzalamadan önce asla istifadan bahsetmez**\n\nEn sevdiği iş arkadaşıyla bile. Yeni sözleşme imzalanana kadar hiçbir planı yoktur.\n\n**Örnek:**\nBaşka yerde mülakatlara mı giriyorsun? Her zamanki gibi çalışmaya devam et ve imzaladığın gün söyle."
+  }
+ ]
+}

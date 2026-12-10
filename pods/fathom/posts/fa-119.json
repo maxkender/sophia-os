@@ -1,0 +1,163 @@
+{
+ "id": "fa-119",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7707354142292954390",
+  "vues": 15400
+ },
+ "titre": {
+  "en": "10/10 Skills You Can Learn In 6 Months"
+ },
+ "legendes": {
+  "en": "10/10 Skills You Can Learn In 6 Months #fyp #selfmastery #learnontiktok"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7546753196262820630"
+ },
+ "notes": "cta C, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Skills You Can Learn In 6 Months », 15,4 k vues, 12/11 ; Sophia en plus de leurs 5 étapes ; macroéconomie : leçon 1 du cours MIT 14.02 (eux montrent la playlist)). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "SKILLS YOU CAN LEARN",
+     [
+      {
+       "t": "IN 6 MONTHS",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "UNDERSTAND HOW",
+     "AI ACTUALLY WORKS"
+    ],
+    "video": {
+     "id": "U2hZFMVNSE0",
+     "titre": "How does AI actually work? Transformers explained",
+     "chaine": "AI Search",
+     "vues": "337K views",
+     "date": "8 months ago",
+     "duree": "32:21",
+     "avatar": "https://yt3.ggpht.com/GV5UTW2IlP29PhsLKm65ue4LZYXxMyPV5YQdfE6GVgv9KH1_y_8kCirPGfpVn9yTJuNBvVHktEE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "go from user to genuinely understanding the tech."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN THE HISTORY",
+     "THAT SHAPED TODAY"
+    ],
+    "video": {
+     "id": "xuCn8ux2gbs",
+     "titre": "history of the entire world, i guess",
+     "chaine": "bill wurtz",
+     "vues": "186M views",
+     "date": "9 years ago",
+     "duree": "19:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lCR9X7hGA1PPZH2S3LL1S8eBwQL0N3xaC75J3fPe8Cs6I=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "the past finally makes the news make sense."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "KNOW A BIT OF",
+     "EVERYTHING"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "what I open",
+      "instead of scrolling."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "LEARN THE",
+     "BASICS OF LAW"
+    ],
+    "video": {
+     "id": "YnuQwMp0oxU",
+     "titre": "Think Like a Lawyer | Adam Lange | TEDxGrinnellCollege",
+     "chaine": "TEDx Talks",
+     "vues": "837K views",
+     "date": "7 years ago",
+     "duree": "12:54",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "your rights, contracts, and how not to get caught out."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "STUDY PHILOSOPHY",
+     "PROPERLY"
+    ],
+    "video": {
+     "id": "MnzcsQY9bdw",
+     "titre": "Aristotle: The World's Greatest Philosopher?",
+     "chaine": "Alex O'Connor",
+     "vues": "366K views",
+     "date": "5 months ago",
+     "duree": "1:24:46",
+     "avatar": "https://yt3.ggpht.com/u62BE5vPk-_2ROxBIBXbihzgSvbM7wwhqT-6dPjNAYu7KImRiKAFNzgQ4W7UClcH_D7pXjXU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "the major thinkers and the tools to reason."
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "UNDERSTAND",
+     "MACROECONOMICS"
+    ],
+    "video": {
+     "id": "heBErnN3ZPk",
+     "titre": "Lecture 1: Introduction to 14.02 Principles of Macroeconomics",
+     "chaine": "MIT OpenCourseWare",
+     "vues": "987K views",
+     "date": "2 years ago",
+     "duree": "29:30",
+     "avatar": "https://yt3.ggpht.com/swNtJDBP8xHP_zwrbL4tCUQt02B-7Mr8XggFMBjANHn_Q5aUtPmxPs8f8Ag3wO2O-rJpsQQGpA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "how inflation, debt and interest move the world."
+    ]
+   }
+  }
+ ]
+}

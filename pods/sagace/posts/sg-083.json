@@ -1,0 +1,2598 @@
+{
+ "id": "sg-083",
+ "titre": {
+  "fr": "Compétences 10/10 qui aiguisent ton esprit",
+  "en": "10/10 skills that sharpen your mind",
+  "de": "10/10-Skills, die deinen Verstand schärfen",
+  "it": "Competenze 10/10 che affinano la mente",
+  "pt-BR": "Habilidades 10/10 que afiam a sua mente",
+  "tr": "Zihnini keskin tutan 10/10 beceriler",
+  "ro": "Abilități 10/10 care îți ascut mintea",
+  "cs": "Dovednosti 10/10, které zbystří tvou mysl",
+  "el": "Δεξιότητες 10/10 που ακονίζουν το μυαλό σου",
+  "es": "Habilidades 10/10 que afilan tu mente",
+  "sk": "Zručnosti 10/10, ktoré zbystria tvoju myseľ",
+  "hr": "Vještine 10/10 koje izoštravaju um",
+  "lv": "Prasmes 10/10, kas uzasina prātu",
+  "bg": "Умения 10/10, които изострят ума",
+  "et": "Oskused 10/10, mis teritavad mõistust",
+  "nl": "10/10-skills die je geest scherp maken"
+ },
+ "legendes": {
+  "fr": "Compétences 10/10 qui aiguisent ton esprit #apprendresurtiktok #learnontiktok #developpementpersonnel",
+  "en": "10/10 skills that sharpen your mind #learnontiktok #selfimprovement #skills",
+  "de": "10/10-Skills, die deinen Verstand schärfen #lernenmittiktok #persönlichkeitsentwicklung #skills",
+  "it": "Competenze 10/10 che affinano la mente #imparacontiktok #crescitapersonale #skills",
+  "pt-BR": "Habilidades 10/10 que afiam a sua mente #aprendanotiktok #desenvolvimentopessoal #habilidades",
+  "tr": "Zihnini keskin tutan 10/10 beceriler #tiktoktaöğren #kişiselgelişim #beceriler",
+  "ro": "Abilități 10/10 care îți ascut mintea #invatapetiktok #dezvoltarepersonala #abilitati",
+  "cs": "Dovednosti 10/10, které zbystří tvou mysl #učímesenatiktoku #osobnírozvoj #dovednosti",
+  "el": "Δεξιότητες 10/10 που ακονίζουν το μυαλό σου #μάθεστοtiktok #αυτοβελτίωση #δεξιότητες",
+  "es": "Habilidades 10/10 que afilan tu mente #aprendeentiktok #desarrollopersonal #habilidades",
+  "sk": "Zručnosti 10/10, ktoré zbystria tvoju myseľ #učímesanatiktoku #osobnýrozvoj #zručnosti",
+  "hr": "Vještine 10/10 koje izoštravaju um #učinatiktoku #osobnirazvoj #vještine",
+  "lv": "Prasmes 10/10, kas uzasina prātu #mācītiestiktokā #pašattīstība #prasmes",
+  "bg": "Умения 10/10, които изострят ума #учисвтикток #саморазвитие #умения",
+  "et": "Oskused 10/10, mis teritavad mõistust #õpitiktokis #eneseareng #oskused",
+  "nl": "10/10-skills die je geest scherp maken #leerioptiktok #persoonlijkegroei #vaardigheden"
+ },
+ "musique": {
+  "titre": "original sound - rithu",
+  "url": "https://www.tiktok.com/music/original-sound-7514851905760512799"
+ },
+ "notes": "Déclinaison G2 de sg-033 (09/12) : même promesse (« Compétences 10/10 qui te rendent plus intelligent »), autres mots : « Compétences 10/10 qui aiguisent ton esprit » (sg-081 du 08/12 disait « … pour devenir plus futé »), couverture dans le style de sg-033 (4 lignes, brun 1 et 3, tailles 144/93/283/150), musique de sg-033 ; 5 autres compétences : lire plus vite (2-3 h), mémoriser n'importe quoi (1-2 h ; lv : apprendre plus efficacement), avoir l'esprit critique (1 h), résoudre un Rubik's cube (3-4 h), jouer aux échecs (plusieurs semaines ; lv : programmer en Python, faute de vidéo d'échecs lettone) ; vraies vidéos natives dans les 16 langues où le label a un compte ; Sophia en étape 3 sur 7, cta B, « SE CULTIVER / EN 5 MIN ».",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "2919b675-2a1a-4893-8a4b-9529007bd7a5",
+ "slides": [
+  {
+   "type": "couverture",
+   "fr": {
+    "lignes": [
+     {
+      "t": "COMPÉTENCES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUI AIGUISENT",
+      "cap": 93
+     },
+     {
+      "t": "TON",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "ESPRIT",
+      "cap": 150
+     }
+    ]
+   },
+   "en": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "THAT SHARPEN",
+      "cap": 93
+     },
+     {
+      "t": "YOUR",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MIND",
+      "cap": 150
+     }
+    ]
+   },
+   "de": {
+    "lignes": [
+     {
+      "t": "SKILLS,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DIE DEINEN",
+      "cap": 93
+     },
+     {
+      "t": "VERSTAND",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "SCHÄRFEN",
+      "cap": 150
+     }
+    ]
+   },
+   "it": {
+    "lignes": [
+     {
+      "t": "COMPETENZE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CHE AFFINANO",
+      "cap": 93
+     },
+     {
+      "t": "LA",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     }
+    ]
+   },
+   "pt-BR": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE AFIAM",
+      "cap": 93
+     },
+     {
+      "t": "SUA",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     }
+    ]
+   },
+   "tr": {
+    "lignes": [
+     {
+      "t": "BECERİLER:",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ZİHNİNİ",
+      "cap": 93
+     },
+     {
+      "t": "KESKİN",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "TUTAR",
+      "cap": 150
+     }
+    ]
+   },
+   "ro": {
+    "lignes": [
+     {
+      "t": "ABILITĂȚI",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "CARE ÎȚI",
+      "cap": 93
+     },
+     {
+      "t": "ASCUT",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MINTEA",
+      "cap": 150
+     }
+    ]
+   },
+   "cs": {
+    "lignes": [
+     {
+      "t": "DOVEDNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTERÉ ZBYSTŘÍ",
+      "cap": 93
+     },
+     {
+      "t": "TVOU",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MYSL",
+      "cap": 150
+     }
+    ]
+   },
+   "el": {
+    "lignes": [
+     {
+      "t": "ΔΕΞΙΟΤΗΤΕΣ",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΠΟΥ ΑΚΟΝΙΖΟΥΝ",
+      "cap": 93
+     },
+     {
+      "t": "ΤΟ",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "ΜΥΑΛΟ ΣΟΥ",
+      "cap": 150
+     }
+    ]
+   },
+   "es": {
+    "lignes": [
+     {
+      "t": "HABILIDADES",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "QUE AFILAN",
+      "cap": 93
+     },
+     {
+      "t": "TU",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MENTE",
+      "cap": 150
+     }
+    ]
+   },
+   "sk": {
+    "lignes": [
+     {
+      "t": "ZRUČNOSTI,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KTORÉ ZBYSTRIA",
+      "cap": 93
+     },
+     {
+      "t": "TVOJU",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MYSEĽ",
+      "cap": 150
+     }
+    ]
+   },
+   "hr": {
+    "lignes": [
+     {
+      "t": "VJEŠTINE",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KOJE IZOŠTRAVAJU",
+      "cap": 93
+     },
+     {
+      "t": "TVOJ",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "UM",
+      "cap": 150
+     }
+    ]
+   },
+   "lv": {
+    "lignes": [
+     {
+      "t": "PRASMES,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "KAS UZASINA",
+      "cap": 93
+     },
+     {
+      "t": "TAVU",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "PRĀTU",
+      "cap": 150
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "КОИТО ИЗОСТРЯТ",
+      "cap": 93
+     },
+     {
+      "t": "УМА",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "ТИ",
+      "cap": 150
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "MIS TERITAVAD",
+      "cap": 93
+     },
+     {
+      "t": "SINU",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MÕISTUST",
+      "cap": 150
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "cap": 144,
+      "couleur": "brun"
+     },
+     {
+      "t": "DIE JE GEEST",
+      "cap": 93
+     },
+     {
+      "t": "SCHERP",
+      "cap": 283,
+      "couleur": "brun"
+     },
+     {
+      "t": "MAKEN",
+      "cap": 150
+     }
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "LIRE",
+     [
+      {
+       "t": "PLUS VITE",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RC5PpuXsYas",
+     "titre": "La Méthode de LECTURE RAPIDE : Apprends à Lire Deux Fois Plus Vite ! ⏰",
+     "chaine": "Les Sherpas - Étudiants",
+     "vues": "337 k vues",
+     "date": "il y a 7 ans",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/IiRySU74h5eZiyGwa8B-c4uk3GoMgEIS95YIJeGTvvjIY2Mqk7oLo7qoIgvwFRAO1SVYDWIF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "READ",
+     [
+      {
+       "t": "FASTER",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xiTK523Ot5U",
+     "titre": "Learn How To Speed Read - Best Speed Reading Techniques",
+     "chaine": "Ron White Memory Expert - Memory Training & Brain Training",
+     "vues": "1.4M views",
+     "date": "10 years ago",
+     "duree": "4:46",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nw8c0VMj8E_xfwYPZdw9reBaHZpBbS0D-bfnjVNKnfnQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "SCHNELLER",
+       "couleur": "#3b6fc4"
+      }
+     ],
+     "LESEN"
+    ],
+    "video": {
+     "id": "dk9TNTaPKWw",
+     "titre": "Vera F Birkenbihl | Schneller lesen lernen | Schnell lesen lernen | SpeedReading | schneller lernen",
+     "chaine": "Lernen der Zukunft Andreas K. Giermaier",
+     "vues": "268.437 Aufrufe",
+     "date": "vor 5 Jahren",
+     "duree": "9:30",
+     "avatar": "https://yt3.ggpht.com/Dt5NG4XZFnONhk9isIdxYjDZFHk-glTXxbLx-H5TYkf9GEiPvG2umXJF2k2Z6e8dVb1I5QqW2A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "LEGGERE",
+     [
+      {
+       "t": "PIÙ VELOCE",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QOhb1bZZ4jQ",
+     "titre": "[LETTURA VELOCE] - 4 Tecniche per leggere un Libro al giorno",
+     "chaine": "Metodo Universitario",
+     "vues": "137K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/Pqc4t5zE0OLJ9LNlxB-m9_PDSogTXTaWsiAhyDsxxp6D7IAIvcBQ-e8iS40ld460Y-JwKy5gXvE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "LER",
+     [
+      {
+       "t": "MAIS RÁPIDO",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4M-0255Pe4U",
+     "titre": "Aprenda LEITURA DINÂMICA em 10 minutos",
+     "chaine": "Susane Ribeiro",
+     "vues": "2 mi visualizações",
+     "date": "há 4 anos",
+     "duree": "9:51",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mcJZnDpPpRmbcBHm8FQzEWMIrhTjJK5WR3HuL7PCU8bMAW=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "HIZLI",
+       "couleur": "#3b6fc4"
+      }
+     ],
+     "OKUMAK"
+    ],
+    "video": {
+     "id": "j7hpbTS0EmM",
+     "titre": "Anlayarak hızlı okumanın sırları",
+     "chaine": "GZT",
+     "vues": "127 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "5:37",
+     "avatar": "https://yt3.ggpht.com/alRMPmISGIMK39eH2pNqsbx9n9KN41cCPNX_nJcYgan0XTz2jnUCBpnmhi1rZ0OB2Ip-qEQNsg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ CITEȘTI",
+     [
+      {
+       "t": "MAI REPEDE",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uzixZtcfmDE",
+     "titre": "CUM SA CITESTI RAPID? Tehnica de a invata totul mai repede!",
+     "chaine": "TopSucces",
+     "vues": "38 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "4:28",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lpaVq-Pj6_nGqSz3TKZtxbIFsneeggw18x0AvHKHCYEn4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "ČÍST",
+     [
+      {
+       "t": "RYCHLEJI",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1LWe7L2eO6I",
+     "titre": "Rychločtení Návod | 4 principy, které zrychlí tvé čtení  5x",
+     "chaine": "Miloš Ouhrabka",
+     "vues": "6,6 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "7:18",
+     "avatar": "https://yt3.ggpht.com/d7P2VWylwy03tEq9XdyrwlmQEscdt-qY7w5eoMR5ccgbA-K7mgSoQUImuoHXZK6jwuX7wsqhgcA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 hodiny na naučení"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΔΙΑΒΑΖΕΙΣ",
+     [
+      {
+       "t": "ΠΙΟ ΓΡΗΓΟΡΑ",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OpGUhB6Vl0E",
+     "titre": "Πώς μπορώ να διαβάζω πολύ πιο γρήγορα και αποτελεσματικά;",
+     "chaine": "Εκδόσεις iWrite",
+     "vues": "2,1 χιλ. προβολές",
+     "date": "πριν από 5 έτη",
+     "duree": "1:56",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lrNdFWYIDLWN1PWFTfEyxGVLf7Tv4nNtmZksqm6-CF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 ώρες για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "MÁS RÁPIDO",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NfpHCLeq3Z0",
+     "titre": "🚀 Cómo Triplicar tu Velocidad Lectora y Comprender el 100% [3 EJERCICIOS PRÁCTICOS 📚]",
+     "chaine": "Fernando Fernández Fernández",
+     "vues": "1,5 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "8:45",
+     "avatar": "https://yt3.ggpht.com/CuhDZCLull2nwLiynAaQNX3g3tbb8On9caFcjkhv_vfbVyJgkX7BB1gbO44wNNTwHUYX-8uxcg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ČÍTAŤ",
+     [
+      {
+       "t": "RÝCHLEJŠIE",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vwDOJcUiCA4",
+     "titre": "Rýchločítanie alebo ako prečítať knihu za 47 minút.",
+     "chaine": "Toto je generácia Y",
+     "vues": "18 tis. zhliadnutí",
+     "date": "pred 9 rokmi",
+     "duree": "5:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kvhRKh1_shFgDIktCYes37-C_Cy32a-U-l9tBTbmxYzQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "ČITATI",
+     [
+      {
+       "t": "BRŽE",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "KJgIWFtIUag",
+     "titre": "TEHNIKE BRZO ČITANJE - Uvod u moć brzog čitanja",
+     "chaine": "VAN GRANICA",
+     "vues": "16 tis. pregleda",
+     "date": "prije 5 godina",
+     "duree": "16:32",
+     "avatar": "https://yt3.ggpht.com/m_18kyfBX4nj9afFqcW_YJqGyOhtSS-fBVohnrueF1wp29jny4CtBvIk76X2ybjC9piuUZAw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 sata učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "LASĪT",
+     [
+      {
+       "t": "ĀTRĀK",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "1KVkF4A-Hbk",
+     "titre": "Ātrlasīšana, pomodoro tehnika un prokrastinēšana  – “Zinātne vai muļķības” par mācīšanās trikiem",
+     "chaine": "Delfi.lv",
+     "vues": "2,7 tūkst. skatījumu",
+     "date": "pirms 1 gada",
+     "duree": "1:18:37",
+     "avatar": "https://yt3.ggpht.com/06RA27qXSgxUzLCqVUpQiYnZlPiYpGzXXE3NbPOnAd4tkuj1oLBVKkHFtTaYPk3EgaSDhoSMEA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЧЕТЕШ",
+     [
+      {
+       "t": "ПО-БЪРЗО",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ezYMLjjRLsw",
+     "titre": "Техники за бързо четене",
+     "chaine": "Ivaylo Kunev",
+     "vues": "5,4 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kRB04IHNdG4GTJ9tGExXRrz_2q0ZkFyAPKbVsC3VnBhcw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "LUGEDA",
+     [
+      {
+       "t": "KIIREMINI",
+       "couleur": "#3b6fc4"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9sIp7x-DwCo",
+     "titre": "Kuidas kiiremini lugeda? 📕",
+     "chaine": "GetSmart",
+     "vues": "230 vaatamist",
+     "date": "5 aasta eest",
+     "duree": "1:29",
+     "avatar": "https://yt3.ggpht.com/s_bXqHCtkE4D9OCSF12ztG0qujuAL03LB9GNwTT2Aw7RnlSLNSNMfjgsva9h_oCw3UImoiz6uUQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "SNELLER",
+       "couleur": "#3b6fc4"
+      }
+     ],
+     "LEZEN"
+    ],
+    "video": {
+     "id": "OLeZggckJFA",
+     "titre": "Ik heb 11 jaar lang snellezen trainingen gegeven. Dit zijn de tips om sneller te lezen:",
+     "chaine": "Mark Tigchelaar",
+     "vues": "1,3K weergaven",
+     "date": "1 jaar geleden",
+     "duree": "9:33",
+     "avatar": "https://yt3.ggpht.com/kYo2g3k_XTSedi2WTcq4dJq9d7tyanA5FWFLq_hyVHYRKspQXLJYfPKkxFjjrM1Ngji9m_YLW6Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     [
+      {
+       "t": "MÉMORISER",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "N'IMPORTE QUOI"
+    ],
+    "video": {
+     "id": "-Nzqm7xGiZE",
+     "titre": "6 Techniques Pour Mémoriser Plus Rapidement Et Se Souvenir De Tout",
+     "chaine": "Tony Est Simple",
+     "vues": "50 k vues",
+     "date": "il y a 1 an",
+     "duree": "3:51",
+     "avatar": "https://yt3.ggpht.com/JUqxP6g-he7tKLWmUE0E4ZHoY4bpqQsKqE2K-sr_mh3TpL92133nSF_0LqNh6yfKMdlloJPQQQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     [
+      {
+       "t": "MEMORIZE",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "ANYTHING"
+    ],
+    "video": {
+     "id": "nbxi7_I09fI",
+     "titre": "Memorize Anything So Fast It's Almost Unfair",
+     "chaine": "BetterU",
+     "vues": "2.6M views",
+     "date": "8 months ago",
+     "duree": "3:54",
+     "avatar": "https://yt3.ggpht.com/7JuPupRho5XDFUFNHyQQIaO7CwHR5yjeYdq5k7Lu3f_2yxkkiXD4ff7DL7qATXLlROYnUvui=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     "SICH ALLES",
+     [
+      {
+       "t": "MERKEN",
+       "couleur": "#e08a2c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2zeLJ5t-nok",
+     "titre": "Schnell auswendig lernen mit dem \"Spacing Effect\" 💾",
+     "chaine": "shribe! - master your studies",
+     "vues": "218.640 Aufrufe",
+     "date": "vor 7 Jahren",
+     "duree": "8:02",
+     "avatar": "https://yt3.ggpht.com/VxDvZppAf1oq-LhGfyaTSL2_mGksOgZae7QVSrBjLk6GVI8Yt-acFjFfzLmYdc74vbRkk2ruVw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     [
+      {
+       "t": "MEMORIZZARE",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "QUALSIASI COSA"
+    ],
+    "video": {
+     "id": "Hmo_0VSEu0U",
+     "titre": "TECNICHE di MEMORIA per STUDIARE: tutto quello che devi sapere",
+     "chaine": "Alessandro de Concini - ADC",
+     "vues": "25K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "10:41",
+     "avatar": "https://yt3.ggpht.com/O7Guse7uMO170W2Dakwlc-rgyB5XEcYgeBUVDxVLdM494piW1YVfHSKsAX3IRx9xtG_648z1=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     [
+      {
+       "t": "MEMORIZAR",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "QUALQUER COISA"
+    ],
+    "video": {
+     "id": "95AEHDwCoKA",
+     "titre": "5 TÉCNICAS DE MEMORIZAÇÃO: Como lembrar de QUALQUER COISA",
+     "chaine": "El Professor da Oratória",
+     "vues": "361 mil visualizações",
+     "date": "há 2 anos",
+     "duree": "17:29",
+     "avatar": "https://yt3.ggpht.com/JRRnzRD1rMftcRJ4Rzpt39F8emS7w3NQClW_NlbsEq_RAS7KgijhvQkPAeAZDFXCcVzBwFvb=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "HER ŞEYİ",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "AKLINDA TUTMAK"
+    ],
+    "video": {
+     "id": "BnU3coavHBg",
+     "titre": "Okuduğum *NEREDEYSE* her şeyi nasıl EZBERLİYORUM?",
+     "chaine": "Burak Mert Yıldırım",
+     "vues": "442 B görüntüleme",
+     "date": "2 yıl önce",
+     "duree": "2:33",
+     "avatar": "https://yt3.ggpht.com/P-jOuMe3q1-f2TXfIYHfJVXq9KJATacK-Jm0jHW0DgNbD_opVPbuI5oMbrTKBRy-APhIgko6qA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 1-2 saat"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ȚII MINTE",
+     [
+      {
+       "t": "ORICE",
+       "couleur": "#e08a2c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iOk1-r7Lc2s",
+     "titre": "5 Tehnici Simple pentru o Memorie mai Bună | DEZVOLTARE PERSONALĂ",
+     "chaine": "Doza de Psihologie",
+     "vues": "1,1 K vizionări",
+     "date": "acum 3 ani",
+     "duree": "2:44",
+     "avatar": "https://yt3.ggpht.com/f3eLD8XZGdW5sE24BxfLCXPd7q65v0k2YItN0gU8z-O943pinIqdEDdjekxUSqKn2nkXGQHnWr8=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 ore de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMATOVAT SI",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "COKOLIV"
+    ],
+    "video": {
+     "id": "2_NRMf_tJNY",
+     "titre": "TOP 10 JAK SI LÉPE ZAPAMATOVAT UČIVO nebo cokoliv jiného",
+     "chaine": "TopTrendingCZ",
+     "vues": "566 tis. zhlédnutí",
+     "date": "před 8 lety",
+     "duree": "10:03",
+     "avatar": "https://yt3.ggpht.com/mG8LB-MO23k7Luln7TjuHUdcg7mabYrgMm1xfUt2wVETMUyVWBMYUzyTsL3XKDNAxhQ0-DKa2g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 hodiny na naučení"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΘΥΜΑΣΑΙ",
+     [
+      {
+       "t": "ΤΑ ΠΑΝΤΑ",
+       "couleur": "#e08a2c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "md4Eyho7q8o",
+     "titre": "Τεχνική Απομνημόνευσης του Σιμωνίδη του Κείου",
+     "chaine": "ΘΑΛΗΣ ΦΙΛΟΙ",
+     "vues": "8,2 χιλ. προβολές",
+     "date": "πριν από 14 έτη",
+     "duree": "38:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lxrDM7Hozhc_wu9NAcONpisoHUPwAhi-avK0nMJqRctr4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 ώρες για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     [
+      {
+       "t": "MEMORIZAR",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "LO QUE SEA"
+    ],
+    "video": {
+     "id": "sq64k3SLaKU",
+     "titre": "Curso Básico de Memorización de R. Campayo. 3 El Casillero Mental",
+     "chaine": "Ramón Campayo, Campeón Mundial de Memorización",
+     "vues": "143 K visualizaciones",
+     "date": "hace 7 años",
+     "duree": "4:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n2EKVkAt3LiGONLl5eBBbmJgJ9OGohrDSYhDQn3J1kEw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMÄTAŤ SI",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "ČOKOĽVEK"
+    ],
+    "video": {
+     "id": "90O5QPNdHFA",
+     "titre": "Ako si veci lepšie zapamätať alebo zlá pamäť neexistuje",
+     "chaine": "Milujem svoj mozog",
+     "vues": "78 zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "5:01",
+     "avatar": "https://yt3.ggpht.com/RxW9D_P41WFC5WaAGsPrG1p-KCLIlxDh3GwRcK4XkPvtGnxaw2R87xHww0Vng2VoylGqapee=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "ZAPAMTITI",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "BILO ŠTO"
+    ],
+    "video": {
+     "id": "7ZAV6KIx9Lo",
+     "titre": "Na rubu znanosti: Tehnike pamćenja",
+     "chaine": "Hrvatska radiotelevizija",
+     "vues": "31 tis. pregleda",
+     "date": "prije 2 godine",
+     "duree": "51:18",
+     "avatar": "https://yt3.ggpht.com/JVz8XU--Ubs2eCiTUDwOqzZV0U-SjF1gaWlBtjXFyJ_deCQlNbitbR7S3XNi7BbbOURtjryD7A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 sata učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "MĀCĪTIES",
+     [
+      {
+       "t": "EFEKTĪVĀK",
+       "couleur": "#e08a2c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WqtljZZiKGc",
+     "titre": "13 padomi kā labāk mācīties",
+     "chaine": "Mācies viegli",
+     "vues": "237 skatījumi",
+     "date": "pirms 3 gadiem",
+     "duree": "5:15",
+     "avatar": "https://yt3.ggpht.com/_4RE72XtLS2wIpBeaITAURJHhOequCUQZVk1X3nazrYPMG4Mw6ygiiJouNZSOkx-LKs5dnMo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЗАПОМНЯШ",
+     [
+      {
+       "t": "ВСИЧКО",
+       "couleur": "#e08a2c"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Z4W3oe0VwT4",
+     "titre": "Мнемониката е изкуство и техника за запаметяване",
+     "chaine": "Образование на бъдещето",
+     "vues": "1,3 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "7:47",
+     "avatar": "https://yt3.ggpht.com/Qm16KOGKjxR3HAmO84DjSiMjQxOnZOErQ4zb5oWpThwXIM-_XCSMtE3Tu5qb1Y4uhp8b0dSeTw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "MEELDE JÄTTA",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "ÜKSKÕIK MIDA"
+    ],
+    "video": {
+     "id": "Apw9eiCoWPo",
+     "titre": "Kuidas teadmisi paremini meelde jätta? Psühhobuss selgitab.",
+     "chaine": "Psühhobuss",
+     "vues": "1,3 tuh vaatamist",
+     "date": "11 aasta eest",
+     "duree": "3:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nTuBitGQaXLMfKJITcN2ClHQ5lbGW5_YEczi78RZO2qg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "ALLES",
+       "couleur": "#e08a2c"
+      }
+     ],
+     "ONTHOUDEN"
+    ],
+    "video": {
+     "id": "FNnnfP8pWt8",
+     "titre": "Hoe werkt je geheugen? + Tip om beter te onthouden",
+     "chaine": "MijnBreinTV",
+     "vues": "14K weergaven",
+     "date": "11 jaar geleden",
+     "duree": "6:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lccQ4Dhvd8Ec-sun4S0yYTuWtPvzSyWL6F2kdF79sosg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "fr": {
+    "titre": [
+     "SE CULTIVER",
+     [
+      {
+       "t": "EN 5 MIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "apprends un truc nouveau",
+      "chaque jour."
+     ]
+    },
+    "sous": [
+     "5 min par jour"
+    ]
+   },
+   "en": {
+    "titre": [
+     "GET SMARTER",
+     [
+      {
+       "t": "IN 5 MIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new",
+      "every day."
+     ]
+    },
+    "sous": [
+     "5 min a day"
+    ]
+   },
+   "de": {
+    "titre": [
+     "KLÜGER WERDEN",
+     [
+      {
+       "t": "IN 5 MIN.",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "lern jeden Tag",
+      "etwas Neues."
+     ]
+    },
+    "sous": [
+     "5 Min. am Tag"
+    ]
+   },
+   "it": {
+    "titre": [
+     "IMPARARE",
+     [
+      {
+       "t": "IN 5 MINUTI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "impara qualcosa di nuovo",
+      "ogni giorno."
+     ]
+    },
+    "sous": [
+     "5 min al giorno"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "APRENDER",
+     [
+      {
+       "t": "EM 5 MINUTOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprenda algo novo",
+      "todo dia."
+     ]
+    },
+    "sous": [
+     "5 min por dia"
+    ]
+   },
+   "tr": {
+    "titre": [
+     "5 DAKİKADA",
+     [
+      {
+       "t": "BİR ŞEY ÖĞREN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "her gün yeni",
+      "bir şey öğren."
+     ]
+    },
+    "sous": [
+     "günde 5 dk"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ ÎNVEȚI",
+     [
+      {
+       "t": "ÎN 5 MINUTE",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "învață ceva nou",
+      "în fiecare zi."
+     ]
+    },
+    "sous": [
+     "5 min pe zi"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "VZDĚLÁVAT SE",
+     [
+      {
+       "t": "ZA 5 MINUT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč se každý den",
+      "něco nového."
+     ]
+    },
+    "sous": [
+     "5 min denně"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΜΑΘΑΙΝΕΙΣ",
+     [
+      {
+       "t": "ΣΕ 5 ΛΕΠΤΑ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "μάθε κάτι καινούργιο",
+      "κάθε μέρα."
+     ]
+    },
+    "sous": [
+     "5 λεπτά τη μέρα"
+    ]
+   },
+   "es": {
+    "titre": [
+     "CULTIVARTE",
+     [
+      {
+       "t": "EN 5 MINUTOS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo nuevo",
+      "cada día."
+     ]
+    },
+    "sous": [
+     "5 min al día"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "VZDELÁVAŤ SA",
+     [
+      {
+       "t": "ZA 5 MINÚT",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauč sa každý deň",
+      "niečo nové."
+     ]
+    },
+    "sous": [
+     "5 min denne"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "UČITI",
+     [
+      {
+       "t": "U 5 MINUTA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "nauči nešto novo",
+      "svaki dan."
+     ]
+    },
+    "sous": [
+     "5 min dnevno"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "IZGLĪTOTIES",
+     [
+      {
+       "t": "5 MINŪTĒS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "uzzini ko jaunu",
+      "katru dienu."
+     ]
+    },
+    "sous": [
+     "5 min dienā"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА УЧИШ",
+     [
+      {
+       "t": "ЗА 5 МИНУТИ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPPIDA",
+     [
+      {
+       "t": "5 MINUTIGA",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev",
+      "midagi uut."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SLIMMER",
+     [
+      {
+       "t": "IN 5 MINUTEN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag",
+      "iets nieuws."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "AVOIR",
+     [
+      {
+       "t": "L'ESPRIT CRITIQUE",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6aG6uZZlDQs",
+     "titre": "#1 Faire la différence entre l'analyse et l'opinion (la base)",
+     "chaine": "L'esprit critique",
+     "vues": "453 k vues",
+     "date": "il y a 4 ans",
+     "duree": "10:53",
+     "avatar": "https://yt3.ggpht.com/e9_dowI9MufHc8ZnOYB_kyAIQyYUzl0om0ocJDOCz5d_YkhZh8eqBeQKx910Es-HODD8zeaRqw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 heure pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "THINK",
+     [
+      {
+       "t": "CRITICALLY",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Bry8J78Awq0",
+     "titre": "4 tips for developing critical thinking skills | Steve Pearlman, Ph.D. | TEDxCapeMay",
+     "chaine": "TEDx Talks",
+     "vues": "1M views",
+     "date": "1 year ago",
+     "duree": "17:38",
+     "avatar": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hour to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "KRITISCH",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "DENKEN"
+    ],
+    "video": {
+     "id": "sV6a-115D90",
+     "titre": "7 Denkfehler, die dein Leben täglich extrem beeinflussen & wie du sie erkennst |Kognitive Verzerrung",
+     "chaine": "Erschaffe dich neu",
+     "vues": "53.465 Aufrufe",
+     "date": "vor 9 Jahren",
+     "duree": "5:48",
+     "avatar": "https://yt3.ggpht.com/g8RGrTrIVK_ftKoDZNUqM9dcqLBKM1Zp45OvACqp-OrqnyzNgfekxVUKqg-gwFGRuIXJOHyM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 Stunde zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "AVERE",
+     [
+      {
+       "t": "SPIRITO CRITICO",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GqXH3DhTEbc",
+     "titre": "Pensiero Critico: Come Allenarlo in 3 Passi per Non Farti Fregare",
+     "chaine": "Giovanni DOC Fenu - Apprendimento Fenomenico",
+     "vues": "1,1K visualizzazioni",
+     "date": "4 anni fa",
+     "duree": "3:56",
+     "avatar": "https://yt3.ggpht.com/oYjs8Z0rR208VWsSI6Cl5UByS-7tiVDN5L6agZ-gNRFBgq0vpbNtuV2OrtGkrOMCluvmLy20pQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ora per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "TER",
+     [
+      {
+       "t": "PENSAMENTO CRÍTICO",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DoWgeUmqA30",
+     "titre": "O antídoto contra a ignorância moderna (Como ter pensamento crítico)",
+     "chaine": "Bárbara Torres",
+     "vues": "23 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "8:37",
+     "avatar": "https://yt3.ggpht.com/Lj7vwhmyo4BAyxq7ouEfjwj87pwTF9UjYsIXegmmYmih6S_sU79YsHkoHApa8i4r2UKXXnowpQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "ELEŞTİREL",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "DÜŞÜNMEK"
+    ],
+    "video": {
+     "id": "lDKbwxfs3iI",
+     "titre": "SoruYorum - Nasıl Daha İyi Düşünürüz?",
+     "chaine": "AçıkBeyin",
+     "vues": "134 B görüntüleme",
+     "date": "5 yıl önce",
+     "duree": "15:23",
+     "avatar": "https://yt3.ggpht.com/aHKKRpUqcpbKeJFsOaZ9wrUj3ubIbCXiuOK0PcVbbcO5b_gPCmDoRgNqpNvdFPxm_q51WrJVNQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 saatte öğrenilir"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ GÂNDEȘTI",
+     [
+      {
+       "t": "CRITIC",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DMEZ2yM2lrg",
+     "titre": "Ce este gândirea critică - Introducere",
+     "chaine": "Gandeste critic",
+     "vues": "5,2 K vizionări",
+     "date": "acum 1 an",
+     "duree": "2:35",
+     "avatar": "https://yt3.ggpht.com/anrLvv2gwN6YApIwCJuJ6j_URmyddk4RIGm17gHe5HXAz5__yoqTD5lLR5TaOHheq7bmYB1sGA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 oră de învățat"
+    ]
+   },
+   "cs": {
+    "titre": [
+     [
+      {
+       "t": "KRITICKY",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "MYSLET"
+    ],
+    "video": {
+     "id": "4cGzBpvfqM4",
+     "titre": "KRITICKÉ MYŠLENÍ 🧠🤨 – NEZkreslená věda IX",
+     "chaine": "Otevřená věda",
+     "vues": "19 tis. zhlédnutí",
+     "date": "před 2 lety",
+     "duree": "7:42",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kkBqW7uAONvhqfe-SlW7Jn9L1YgmBytSmhMHkhjlllzDM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučení"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΣΚΕΦΤΕΣΑΙ",
+     [
+      {
+       "t": "ΚΡΙΤΙΚΑ",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "vL_q37T3d80",
+     "titre": "5 τροποι για να αποκτησετε κριτικη σκεψη",
+     "chaine": "idea loading",
+     "vues": "3 χιλ. προβολές",
+     "date": "πριν από 8 έτη",
+     "duree": "3:15",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mmDsIG8EF1C7bZz5stRWCnTMv4vKEhc4UJq5FlDKGSguU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 ώρα για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "TENER",
+     [
+      {
+       "t": "PENSAMIENTO CRÍTICO",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "RaePcZppHbs",
+     "titre": "¿Qué es el Pensamiento Crítico?",
+     "chaine": "Píldora Mental",
+     "vues": "30 K visualizaciones",
+     "date": "hace 1 año",
+     "duree": "3:14",
+     "avatar": "https://yt3.ggpht.com/2i5fYn5ktUsxkKbMBu4ODWlsr5MQXMSnjF-qVyv5lyAp0i_d-PGS5vk5Yja9jqWGZu_6VM3X=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hora para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     [
+      {
+       "t": "KRITICKY",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "MYSLIEŤ"
+    ],
+    "video": {
+     "id": "NMFla1d72aQ",
+     "titre": "5 tipov, ako si zlepšiť kritické myslenie",
+     "chaine": "Zmudri",
+     "vues": "3,2 tis. zhliadnutí",
+     "date": "pred 3 rokmi",
+     "duree": "4:20",
+     "avatar": "https://yt3.ggpht.com/xZKDYhC-Y7ImQZo-48SSWC0cH8Bt_89FNDhs808CRafYsrWwG-oVnyCezqfFGqdC_igp25lF=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 hodina na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     [
+      {
+       "t": "KRITIČKI",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "RAZMIŠLJATI"
+    ],
+    "video": {
+     "id": "ilhSBrYzkE8",
+     "titre": "Kako svakog dana trenirati kritičko mišljenje – mala rutina koja mijenja sve",
+     "chaine": "Boris Teodosijević",
+     "vues": "2,7 tis. pregleda",
+     "date": "prije 8 mjeseci",
+     "duree": "10:16",
+     "avatar": "https://yt3.ggpht.com/ai0iqA8A5K8p6K9miRSy2pdFQZEHeCDsPY96078M7RcDrQ2QoiTpLuSGPRfLPXVa1bNWOL6Z=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 sat učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "DOMĀT",
+     [
+      {
+       "t": "KRITISKI",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "4R9ngr1zxpY",
+     "titre": "Lekcija \"Kas ir kritiskā domāšana?\"",
+     "chaine": "Frankfurtes Latviešu biedrība",
+     "vues": "584 skatījumi",
+     "date": "pirms 5 gadiem",
+     "duree": "1:29:16",
+     "avatar": "https://yt3.ggpht.com/TW_1CHybQujsj8yJr6aEVghh40VdjltE36Qz62tOvGG7k_CsStKABbFbvKL1EP0OLKWuxS5hfw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 stunda mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА МИСЛИШ",
+     [
+      {
+       "t": "КРИТИЧНО",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_aoxchGM0Po",
+     "titre": "Какво е „Критично мислене“ и защо е важно",
+     "chaine": "bgnauka",
+     "vues": "1 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "19:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k8D8B5prXVLgn2C2xYEqBJZ0MJTMyrPgV0x_0z37rE0A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "MÕELDA",
+     [
+      {
+       "t": "KRIITILISELT",
+       "couleur": "#6b4fbb"
+      }
+     ]
+    ],
+    "video": {
+     "id": "bJV-vn9T-LM",
+     "titre": "Meediapädevus: kriitiline mõtlemine ja valeinfo äratundmine | Uus digioskus",
+     "chaine": "Eesti Rahvusraamatukogu",
+     "vues": "498 vaatamist",
+     "date": "5 aasta eest",
+     "duree": "2:50",
+     "avatar": "https://yt3.ggpht.com/iCT22jbcR4u0sH54A5OoGaKPiMmqFu9rOdqKpagxA9_aj1owbVHvZq8f_T4z64uoVciBWfVH6w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "KRITISCH",
+       "couleur": "#6b4fbb"
+      }
+     ],
+     "DENKEN"
+    ],
+    "video": {
+     "id": "l-CMDez38M8",
+     "titre": "Kennis clip Kritisch denken - Tilburg University",
+     "chaine": "TilburgUniversity",
+     "vues": "1K weergaven",
+     "date": "3 jaar geleden",
+     "duree": "1:30",
+     "avatar": "https://yt3.ggpht.com/bTJphvnj3ehZ9jaIjDUY9EuS2JI7j7HojsUfa2yoSe3bhyOPGHPyQ7FF0H7_Uz2jhXHpXL7d=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "RÉSOUDRE",
+     [
+      {
+       "t": "UN RUBIK'S CUBE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "EJQL2hIaTsY",
+     "titre": "Comment résoudre le rubik's cube 3x3 ? | Tuto débutant très facile + Fiche Algo pdf",
+     "chaine": "Twins Cuber",
+     "vues": "8,3 M de vues",
+     "date": "il y a 7 ans",
+     "duree": "33:55",
+     "avatar": "https://yt3.ggpht.com/jpwNHMPm3g4QWiQT8rpBklpiDu1nv8PSUtZ1w4AjA1yHtYfUJChYxPAu721lhB1vjtbE2RE-o34=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 heures pour apprendre"
+    ]
+   },
+   "en": {
+    "titre": [
+     "SOLVE",
+     [
+      {
+       "t": "A RUBIK'S CUBE",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zjXtJ4un9QI",
+     "titre": "How To Solve The 3x3 Rubik's Cube (Beginner)",
+     "chaine": "TheSimonShi",
+     "vues": "103K views",
+     "date": "2 years ago",
+     "duree": "15:41",
+     "avatar": "https://yt3.ggpht.com/lDrF7da8MxArGVXnnCupDwLDUFkLsQm1GDtrTTaTJIOQVPxt7tHh9_TjKdFc-VvPM47hy_-YjA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hours to learn"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "ZAUBERWÜRFEL",
+       "couleur": "#c2393d"
+      }
+     ],
+     "LÖSEN"
+    ],
+    "video": {
+     "id": "SEDlmruJKvs",
+     "titre": "So löst du den Zauberwürfel | Einfaches Tutorial",
+     "chaine": "Dynamic Cubing",
+     "vues": "420.519 Aufrufe",
+     "date": "vor 2 Jahren",
+     "duree": "22:11",
+     "avatar": "https://yt3.ggpht.com/tPjI3ZTZxfflwvPUHW3v6cYaoLk6iB4SuAsqniyX_i6HMa8ESq04ssle0NVP0lBPcnuO5FwmyOk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 Stunden zum Lernen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "RISOLVERE",
+     [
+      {
+       "t": "IL CUBO DI RUBIK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "GpffJNHNlPw",
+     "titre": "Cubo di RUBIK: Soluzione per principianti completa e dettagliata - Tutorial",
+     "chaine": "Salvo Bonfi",
+     "vues": "62K visualizzazioni",
+     "date": "3 anni fa",
+     "duree": "47:37",
+     "avatar": "https://yt3.ggpht.com/Rh2-SDEP-RTvULv3BD7p63dKcfFZny4kBTu4epl1vJSWFWPivTa2rheD0XDEjKYqP1wJ_Uuy=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ore per imparare"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "MONTAR",
+     [
+      {
+       "t": "O CUBO MÁGICO",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "o5GEeqNI9Gg",
+     "titre": "COMO RESOLVER O CUBO MÁGICO EM 10 MINUTOS! tutorial 2025",
+     "chaine": "Renan Cerpe",
+     "vues": "275 mil visualizações",
+     "date": "há 1 ano",
+     "duree": "15:22",
+     "avatar": "https://yt3.ggpht.com/7ExhjNSSZa9NIe2UYOGtpyHeYRxaNU2ipf7Q4tD-qoM1wJDsIxM6d6iMr3YZuXdcvBoZjbT2LA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "ZEKA KÜPÜ",
+       "couleur": "#c2393d"
+      }
+     ],
+     "ÇÖZMEK"
+    ],
+    "video": {
+     "id": "l2BcV98XoXk",
+     "titre": "Zeka Küpü Nasıl Çözülür? | Adım Adım Anlatım (Herkes Yapabilir!)",
+     "chaine": "Siyah Buz",
+     "vues": "1,1 Mn görüntüleme",
+     "date": "4 yıl önce",
+     "duree": "26:03",
+     "avatar": "https://yt3.ggpht.com/5d8eOpBKv1KWWggpRL1eQfxwiSVDFq6N3RfS_aZ_iSrx0dX2oomUoMG_nBdBw4vecIjIe-Dl5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "öğrenmek için 3-4 saat"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ REZOLVI",
+     [
+      {
+       "t": "CUBUL RUBIK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PrDrsiIqK_s",
+     "titre": "Invata sa rezolvi Cubul Rubik in 15 MINUTE (Solutie Metoda Incepatori) #jucarii #jucariicopii",
+     "chaine": "Domnu' Puzzle - Cristian Leana",
+     "vues": "1,1 mil. vizionări",
+     "date": "acum 6 ani",
+     "duree": "15:46",
+     "avatar": "https://yt3.ggpht.com/jlhnq0Mmx_QH1mF-MM5FQRVY2CGuBaZUekAxo31pTSLF2C48buiMtQiDlx7wPwCJCgHsS4vm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ore ca să înveți"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "SLOŽIT",
+     [
+      {
+       "t": "RUBIKOVU KOSTKU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YfZ3yJoGyHk",
+     "titre": "Ještě jednodušší návod jak složit Rubikovu kostku!",
+     "chaine": "CzechCuber",
+     "vues": "988 tis. zhlédnutí",
+     "date": "před 10 lety",
+     "duree": "13:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_khDQAKtxLeKsDC4_RWaH_4Tj318oXJcZcttmbOyAGY0g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hodiny na naučení"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΛΥΝΕΙΣ",
+     [
+      {
+       "t": "ΤΟΝ ΚΥΒΟ ΤΟΥ ΡΟΥΜΠΙΚ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "H2S8bX3JeZQ",
+     "titre": "Rubik's Cube 3x3 ∣ Πως να τον λύσετε σε 8 απλά βήματα ∣ Με τον μάγο Τρίσταν!",
+     "chaine": "Tristan Magic",
+     "vues": "413 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "36:58",
+     "avatar": "https://yt3.ggpht.com/mPLjL8a1-Gd1F-opzBgg6B_mDwXJfyMiJNgez6o-9hSoK_SRrMP0lsnJ2Ii8vzepAfPx-5Br=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 ώρες για να μάθεις"
+    ]
+   },
+   "es": {
+    "titre": [
+     "RESOLVER",
+     [
+      {
+       "t": "EL CUBO DE RUBIK",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SfwLLaXIVGQ",
+     "titre": "TUTORIAL MUY FÁCIL PARA ARMAR EL CUBO RUBIK",
+     "chaine": "Academia Minier",
+     "vues": "7 M de visualizaciones",
+     "date": "hace 7 años",
+     "duree": "25:26",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kKzWrKkutr2Z4P2bDOBFHjQ1ZiW_LAYsqbPEa34_ghjgI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 horas para aprender"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "ZLOŽIŤ",
+     [
+      {
+       "t": "RUBIKOVU KOCKU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MtHDFbzP9QM",
+     "titre": "Ako skladať kocku pod 1 minútu so začiatočníckou metódou",
+     "chaine": "Cubing without Thinking",
+     "vues": "68 tis. zhliadnutí",
+     "date": "pred 4 rokmi",
+     "duree": "4:56",
+     "avatar": "https://yt3.ggpht.com/eMqsbPZNdlz_e6nXPdhr1L1Fzt5tvsTgtGQ1pnPu9WD5hOq1_vtfoGdFK3sMz1YfPDap_TXz5g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 hodiny na naučenie"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "SLOŽITI",
+     [
+      {
+       "t": "RUBIKOVU KOCKU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "n176JXq87xY",
+     "titre": "Najlakši način kako složiti Rubikovu kocku 1.MOV",
+     "chaine": "bmw330134",
+     "vues": "428 tis. pregleda",
+     "date": "prije 15 godina",
+     "duree": "11:43",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nxhnDyyngyzQAHlONpKsOAbwkY5fGqfDI4K16DeKo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 sata učenja"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "SALIKT",
+     [
+      {
+       "t": "RUBIKA KUBU",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "47OAgRyhg5w",
+     "titre": "VIEGLS VEIDS KĀ SALIKT 4X4X4 RUBIKA KUBU",
+     "chaine": "Latviancuber",
+     "vues": "5,9 tūkst. skatījumu",
+     "date": "pirms 9 gadiem",
+     "duree": "28:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_na8LjeVBAE45z5uYdOz4t-nRd2TPyk4QWpZyQD5yXteQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 stundas mācību"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА НАРЕДИШ",
+     [
+      {
+       "t": "КУБЧЕТО НА РУБИК",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FONzHANZk84",
+     "titre": "Как да наредим кубчето на Рубик? (за начинаещи)",
+     "chaine": "Krisi action",
+     "vues": "967 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "34:09",
+     "avatar": "https://yt3.ggpht.com/IQbtlYS61HCAWnHiYAXQzLlSUjBdEPXY9728r1WLEnbRZURqAp_Nhpg8x7F1tBNDZtjn2X68=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "LAHENDADA",
+     [
+      {
+       "t": "RUBIKU KUUPI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "PwE9DVdwWZY",
+     "titre": "Kuidas lahendada Rubiku Kuubik-algajatele",
+     "chaine": "EstCuber1",
+     "vues": "66 tuh vaatamist",
+     "date": "13 aasta eest",
+     "duree": "5:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nM-_sn2mDQfmk2X7xDfeuiFmkIEz3xByKV_BKYORk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "RUBIK'S KUBUS",
+       "couleur": "#c2393d"
+      }
+     ],
+     "OPLOSSEN"
+    ],
+    "video": {
+     "id": "4wKdq3V6VLY",
+     "titre": "Eenvoudig de 3x3 Kubus oplossen Beginners methode (Nederlands)",
+     "chaine": "Games and Cubes",
+     "vues": "1 mln. weergaven",
+     "date": "9 jaar geleden",
+     "duree": "13:42",
+     "avatar": "https://yt3.ggpht.com/Jze1kikVbvVSTX5rqPul8OSuyGh5S_hKHu0e5aDNT8Ab1EMdgsApHGWrzQpOpe_q6-AUTUfgdw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3-4 uur om te leren"
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "fr": {
+    "titre": [
+     "JOUER",
+     [
+      {
+       "t": "AUX ÉCHECS",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ivkv-LNCcGI",
+     "titre": "Les 3 principes de l'ouverture à connaître aux échecs - Partie pédagogique",
+     "chaine": "Julien Song",
+     "vues": "1,3 M de vues",
+     "date": "il y a 5 ans",
+     "duree": "10:22",
+     "avatar": "https://yt3.ggpht.com/Bd9iqICF-q6k5wYIvodr_KSRU_o_i-1IkAR3_D_yBOwHDkAydJfzfWohHdIRsi0yVYGhte7QCw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Entraînement sur plusieurs semaines"
+    ]
+   },
+   "en": {
+    "titre": [
+     "PLAY",
+     [
+      {
+       "t": "CHESS",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "YdnvlntAQH8",
+     "titre": "How to Play Chess: Chess Rules for Beginners | ChessKid",
+     "chaine": "ChessKid",
+     "vues": "5.4M views",
+     "date": "5 years ago",
+     "duree": "19:19",
+     "avatar": "https://yt3.ggpht.com/Qc5UUU0KviisiqZ1z24tOhpN2ZNnCgrTHDMyToHvWXK5Gj1KyDxGBq3JTDL619WB87hKNy9H=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "practice over several weeks"
+    ]
+   },
+   "de": {
+    "titre": [
+     [
+      {
+       "t": "SCHACH",
+       "couleur": "#4f9a5a"
+      }
+     ],
+     "SPIELEN"
+    ],
+    "video": {
+     "id": "KP7qo2QnB70",
+     "titre": "Schach lernen in 30 Minuten",
+     "chaine": "Ledator",
+     "vues": "450.119 Aufrufe",
+     "date": "vor 11 Jahren",
+     "duree": "29:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mBYjYYehn1LZLBlgRaHrEJWg6UEF4OfmCBsLrwWDui1Pk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Übung über mehrere Wochen"
+    ]
+   },
+   "it": {
+    "titre": [
+     "GIOCARE",
+     [
+      {
+       "t": "A SCACCHI",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "9WYTmBDFQfI",
+     "titre": "Come Giocare A Scacchi: Guida Completa Per Principianti",
+     "chaine": "IL LATO POSITIVO",
+     "vues": "452K visualizzazioni",
+     "date": "8 anni fa",
+     "duree": "12:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kIdS0V93z_CqiryUuoI4W2asMqZ-q_-Jk3uwPpuytzYQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "allenamento in più settimane"
+    ]
+   },
+   "pt-BR": {
+    "titre": [
+     "JOGAR",
+     [
+      {
+       "t": "XADREZ",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "S1LsUT7jjDI",
+     "titre": "Como Jogar Xadrez: O Guia Definitivo para sair do Zero || Aprenda em 10 minutos",
+     "chaine": "Xadrez Brasil",
+     "vues": "1,1 mi visualizações",
+     "date": "há 6 anos",
+     "duree": "14:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k1xB-apmV1IzYuFXuRQwXpfHnDdz6PQcc7BBq-mI1Bx0Xm=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "treino ao longo de várias semanas"
+    ]
+   },
+   "tr": {
+    "titre": [
+     [
+      {
+       "t": "SATRANÇ",
+       "couleur": "#4f9a5a"
+      }
+     ],
+     "OYNAMAK"
+    ],
+    "video": {
+     "id": "maFTIRH2nD8",
+     "titre": "SATRANÇ NASIL OYNANIR 🧐",
+     "chaine": "NASIL OYNANIR",
+     "vues": "1,8 Mn görüntüleme",
+     "date": "6 yıl önce",
+     "duree": "10:59",
+     "avatar": "https://yt3.ggpht.com/bzzmk78nsVf32AHmIfKeYXdemACjK3hMYoKv19VbBIOqKjUv3S_2yB--4KdNDsWAOkUJ2y37TCU=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "birkaç hafta pratik"
+    ]
+   },
+   "ro": {
+    "titre": [
+     "SĂ JOCI",
+     [
+      {
+       "t": "ȘAH",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "tQ98UDLUrjg",
+     "titre": "Curs complet de șah pentru începători. Tot ce trebuie să știi.",
+     "chaine": "Cosmin Vasiliu",
+     "vues": "6,3 K vizionări",
+     "date": "acum 5 ani",
+     "duree": "58:08",
+     "avatar": "https://yt3.ggpht.com/pJu8r5IgY2VLUbCeDWZ4ZAx7fUcmuyjqVMx6K9JIo3tdzq6_ZPQVcovd0NzxUjqd1CYrO4QE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "exercițiu câteva săptămâni"
+    ]
+   },
+   "cs": {
+    "titre": [
+     "HRÁT",
+     [
+      {
+       "t": "ŠACHY",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "DRXBRCVPW1A",
+     "titre": "♟️ Jak hrát šachy ve 20 minutách | FYFT.cz",
+     "chaine": "FYFT",
+     "vues": "68 tis. zhlédnutí",
+     "date": "před 5 lety",
+     "duree": "19:09",
+     "avatar": "https://yt3.ggpht.com/sddxRMGkrNIv0Pb4JCGs0lHz5KTnC14BcBugdJMr6QePRyNuI7ccdgKPn4lEns26tDNgnEx7=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trénink několik týdnů"
+    ]
+   },
+   "el": {
+    "titre": [
+     "ΝΑ ΠΑΙΖΕΙΣ",
+     [
+      {
+       "t": "ΣΚΑΚΙ",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LwekaVHNpCs",
+     "titre": "Πως να μάθω το Σκάκι σε 15 Λεπτά (Βασικoί Κανόνες)",
+     "chaine": "Alexandros Papasimakopoulos",
+     "vues": "17 χιλ. προβολές",
+     "date": "πριν από 4 έτη",
+     "duree": "13:24",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kztQvt8N-P2It8symFvojn2D4_EYkuapKCt0_s4K8RJ4o=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Προπόνηση πολλών εβδομάδων"
+    ]
+   },
+   "es": {
+    "titre": [
+     "JUGAR",
+     [
+      {
+       "t": "AL AJEDREZ",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Kti3oKIZ8Mw",
+     "titre": "Tutorial de ajedrez.  Aprende desde cero completo",
+     "chaine": "Reydama",
+     "vues": "6 M de visualizaciones",
+     "date": "hace 11 años",
+     "duree": "1:04:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mQcAF5h5IrDEnEegnVXaVoSCkwb_LT_62vsIxWp8xtrg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "Práctica durante varias semanas"
+    ]
+   },
+   "sk": {
+    "titre": [
+     "HRAŤ",
+     [
+      {
+       "t": "ŠACH",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "f8lFoJWp2OY",
+     "titre": "Ako sa hrá šach? Úvod do video návodu.",
+     "chaine": "MATUJEM sk",
+     "vues": "3,9 tis. zhliadnutí",
+     "date": "pred 2 rokmi",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/skSGNlEn-gERLZhl4JtQ2V9AyrnUZC2ANb_rapvZfh-AzC8szDu65ZXwo49psdT4Wf5OgdrJGQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "tréning niekoľko týždňov"
+    ]
+   },
+   "hr": {
+    "titre": [
+     "IGRATI",
+     [
+      {
+       "t": "ŠAH",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zurnPYDrBPs",
+     "titre": "KAKO  UČITI  I  NAUČITI  IGRATI  ŠAH",
+     "chaine": "@MERIKARD ŠAH",
+     "vues": "3,4 tis. pregleda",
+     "date": "prije 11 mjeseci",
+     "duree": "10:11",
+     "avatar": "https://yt3.ggpht.com/A0ETpgzR1Myg2oNxjk8U6XmEjumsSGIxJQo0fWsHf94YslOwcCfi80zyOLGgApafFJCP1hWV5w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "trening nekoliko tjedana"
+    ]
+   },
+   "lv": {
+    "titre": [
+     "PROGRAMMĒT",
+     [
+      {
+       "t": "PYTHON",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "jQnhzo3W-1Q",
+     "titre": "Mariušs Duka – Python. Programmēšana iesācējiem",
+     "chaine": "iZvaigzne",
+     "vues": "63 skatījumi",
+     "date": "pirms 1 gada",
+     "duree": "6:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m44BQ9LN5iidhcytlQQnZxPZFXdB60CNUyAxIumK4r6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "vairāku nedēļu treniņš"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ИГРАЕШ",
+     [
+      {
+       "t": "ШАХ",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "mMRrtx_aiWA",
+     "titre": "Втори Урок по Шах - Как се движат Пешките",
+     "chaine": "ChessBy Krasi",
+     "vues": "45 хил. показвания",
+     "date": "преди 6 години",
+     "duree": "12:17",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n9V-IrpDRKUgsccjb7IBRim86srbGMFLP7VcZUQ3DBCGc=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "тренировка няколко седмици"
+    ]
+   },
+   "et": {
+    "titre": [
+     "MÄNGIDA",
+     [
+      {
+       "t": "MALET",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "Usa2IK90zmQ",
+     "titre": "Iivo Nei - Malekool algajatele (1/5)",
+     "chaine": "Tõnis Tüür",
+     "vues": "4,2 tuh vaatamist",
+     "date": "5 aasta eest",
+     "duree": "23:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kj1phys4s3ngjRmC6LD1r7SpCPGNTGG83SMn5UAtXhx60a=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "mitu nädalat harjutamist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEREN",
+     [
+      {
+       "t": "SCHAKEN",
+       "couleur": "#4f9a5a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "C-pktIlaJlg",
+     "titre": "Schaken: Gouden Regels van de  opening",
+     "chaine": "DeTorenRules",
+     "vues": "243K weergaven",
+     "date": "9 jaar geleden",
+     "duree": "5:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kN97a8_czOonaNuvpUTx4GNqlpCNP7iJ5eXV0nxMLzZA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "oefenen over meerdere weken"
+    ]
+   }
+  }
+ ]
+}

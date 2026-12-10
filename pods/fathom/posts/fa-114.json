@@ -1,0 +1,131 @@
+{
+ "id": "fa-114",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7705138484570344726",
+  "vues": 23900
+ },
+ "titre": {
+  "en": "5 Things You Can Do Tonight Instead Of Doomscrolling"
+ },
+ "legendes": {
+  "en": "5 Things You Can Do Tonight Instead Of Doomscrolling #learnontiktok #selfmastery #goviral"
+ },
+ "musique": {
+  "titre": "let it happen bro",
+  "url": "https://www.tiktok.com/music/let-it-happen-bro-7315156165092330246"
+ },
+ "notes": "cta A, Sophia en 4e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 5 Things You Can Do Tonight Instead Of Doomscrolling », 23,9 k vues, 06/11 ; leur 4e chose « Learn A New Skill » devient la carte Sophia, 5 étapes comme chez eux, mêmes vidéos). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "5 THINGS",
+       "bronze": true
+      }
+     ],
+     "YOU CAN DO TONIGHT",
+     "INSTEAD OF",
+     [
+      {
+       "t": "DOOMSCROLLING",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WATCH A",
+     "DOCUMENTARY"
+    ],
+    "video": {
+     "id": "BfMogaforDg",
+     "titre": "Ranked: top 100 documentaries of all time",
+     "chaine": "Mark Bone",
+     "vues": "70K views",
+     "date": "2 years ago",
+     "duree": "10:02",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_ktxVnQWNveZ8cKwP-iJuSLrHV5dv0fZ4hQvBtYHxNd2YM=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PLAN YOUR",
+     "WEEKEND"
+    ],
+    "video": {
+     "id": "On9eXF8HsEg",
+     "titre": "how to make your weekends sick",
+     "chaine": "Timofey",
+     "vues": "15K views",
+     "date": "2 years ago",
+     "duree": "9:09",
+     "avatar": "https://yt3.ggpht.com/7wUPSunMwC55zOD6EhmhIWL81gYh9XNlN_4WBTIAsdu_cZWA2T2pIhG7cFIx6PXZD1uwXCaJDCc=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PLAY A",
+     "BOARD GAME"
+    ],
+    "video": {
+     "id": "6UvCaCHjthc",
+     "titre": "The 10 Best Modern Family Board Games",
+     "chaine": "Actualol",
+     "vues": "236K views",
+     "date": "1 month ago",
+     "duree": "28:16",
+     "avatar": "https://yt3.ggpht.com/GHfmUdnUNiJUXi88YC-RM1FGj8Qp96u46j3s-gSNY_yW1orKn19VLPDGNNZk_ejjTxC4NEjHtw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "LEARN A",
+     "NEW SKILL"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "DRAW",
+     "SOMETHING"
+    ],
+    "video": {
+     "id": "NoYl6sFd0Qc",
+     "titre": "How to Get Better at Drawing Portraits",
+     "chaine": "Jeff Haines",
+     "vues": "1.1M views",
+     "date": "2 years ago",
+     "duree": "8:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXSOE5Y3NYU1QaupjiK1k15_MXcK_xheBvbmRwjKkl5cg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

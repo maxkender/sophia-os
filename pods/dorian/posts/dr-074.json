@@ -14,7 +14,13 @@
   "pl": "5 wynalazków, które naprawdę odkryto przypadkiem",
   "cs": "5 vynálezů, které fakt vznikly náhodou",
   "sk": "5 vynálezov, ktoré fakt vznikli náhodou",
-  "bg": "5 изобретения, открити наистина случайно"
+  "bg": "5 изобретения, открити наистина случайно",
+  "el": "5 εφευρέσεις που βρέθηκαν τελείως κατά λάθος",
+  "fi": "5 keksintöä, jotka löydettiin oikeasti vahingossa",
+  "fr": "5 inventions vraiment découvertes par accident",
+  "hr": "5 izuma koji su stvarno otkriveni slučajno",
+  "lt": "5 išradimai, kurie tikrai atrasti atsitiktinai",
+  "lv": "5 izgudrojumi, kas tiešām atklāti nejauši"
  },
  "legendes": {
   "en": "#history #science #inventions #smarttok",
@@ -29,7 +35,13 @@
   "pl": "#historia #nauka #wynalazki #ciekawostki",
   "cs": "#historie #věda #vynálezy #fakta",
   "sk": "#história #veda #vynálezy #fakty",
-  "bg": "#история #наука #изобретения #факти"
+  "bg": "#история #наука #изобретения #факти",
+  "el": "#ιστορία #επιστήμη #εφευρέσεις #γνώση",
+  "fi": "#historia #tiede #keksinnöt #tieto",
+  "fr": "#histoire #science #inventions #culturegénérale",
+  "hr": "#povijest #znanost #izumi #znanje",
+  "lt": "#istorija #mokslas #išradimai #žinios",
+  "lv": "#vēsture #zinātne #izgudrojumi #zināšanas"
  },
  "musique": {
   "titre": "original sound - LanguFilms",
@@ -103,6 +115,36 @@
     "titre": "5 изобретения, открити наистина случайно",
     "image": "images/cerveau-40.jpg",
     "legende": "(всичко е вярно)"
+   },
+   "el": {
+    "titre": "5 εφευρέσεις που βρέθηκαν τελείως κατά λάθος",
+    "image": "images/cerveau-13.jpg",
+    "legende": "(όλα αληθινά)"
+   },
+   "fi": {
+    "titre": "5 keksintöä, jotka löydettiin oikeasti vahingossa",
+    "image": "images/cerveau-14.jpg",
+    "legende": "(kaikki totta)"
+   },
+   "fr": {
+    "titre": "5 inventions vraiment découvertes par accident",
+    "image": "images/cerveau-15.jpg",
+    "legende": "(tout est vrai)"
+   },
+   "hr": {
+    "titre": "5 izuma koji su stvarno otkriveni slučajno",
+    "image": "images/cerveau-16.jpg",
+    "legende": "(sve je istina)"
+   },
+   "lt": {
+    "titre": "5 išradimai, kurie tikrai atrasti atsitiktinai",
+    "image": "images/cerveau-18.jpg",
+    "legende": "(viskas tiesa)"
+   },
+   "lv": {
+    "titre": "5 izgudrojumi, kas tiešām atklāti nejauši",
+    "image": "images/cerveau-19.jpg",
+    "legende": "(viss ir patiesība)"
    }
   },
   {
@@ -171,6 +213,36 @@
     "titre": "Пеницилин",
     "texte": "през 1928 г. александър флеминг се връща от отпуска и вижда, че мухъл е убил бактериите в една от паничките му. този мухъл става пеницилин",
     "image": "images/boite-petri.jpg"
+   },
+   "el": {
+    "titre": "Πενικιλίνη",
+    "texte": "το 1928 ο alexander fleming γύρισε από διακοπές και είδε ότι μια μούχλα είχε σκοτώσει τα βακτήρια σε ένα από τα τρυβλία του. αυτή η μούχλα έγινε η πενικιλίνη",
+    "image": "images/boite-petri.jpg"
+   },
+   "fi": {
+    "titre": "Penisilliini",
+    "texte": "vuonna 1928 alexander fleming palasi lomalta ja huomasi, että home oli tappanut bakteerit yhdessä hänen maljoistaan. siitä homeesta tuli penisilliini",
+    "image": "images/boite-petri.jpg"
+   },
+   "fr": {
+    "titre": "La pénicilline",
+    "texte": "en 1928, alexander fleming rentre de vacances et voit qu'une moisissure a tué les bactéries d'une de ses boîtes. cette moisissure deviendra la pénicilline",
+    "image": "images/boite-petri.jpg"
+   },
+   "hr": {
+    "titre": "Penicilin",
+    "texte": "1928. alexander fleming vratio se s godišnjeg i vidio da je plijesan ubila bakterije u jednoj od njegovih posudica. ta plijesan postala je penicilin",
+    "image": "images/boite-petri.jpg"
+   },
+   "lt": {
+    "titre": "Penicilinas",
+    "texte": "1928 m. alexanderis flemingas grįžo iš atostogų ir pamatė, kad pelėsis sunaikino bakterijas vienoje jo lėkštelių. tas pelėsis tapo penicilinu",
+    "image": "images/boite-petri.jpg"
+   },
+   "lv": {
+    "titre": "Penicilīns",
+    "texte": "1928. gadā aleksandrs flemings atgriezās no atvaļinājuma un ieraudzīja, ka pelējums nogalinājis baktērijas vienā no viņa trauciņiem. no šī pelējuma radās penicilīns",
+    "image": "images/boite-petri.jpg"
    }
   },
   {
@@ -238,6 +310,36 @@
    "bg": {
     "titre": "Рентгеновите лъчи",
     "texte": "през 1895 г. вилхелм рьонтген тества катодна тръба и забелязва, че екран в другия край на лабораторията свети. седмици по-късно снима с лъчите ръката на жена си",
+    "image": "images/radiographie.jpg"
+   },
+   "el": {
+    "titre": "Ακτίνες Χ",
+    "texte": "το 1895 ο wilhelm röntgen δοκίμαζε έναν καθοδικό σωλήνα και είδε μια οθόνη να λάμπει στην άλλη άκρη του εργαστηρίου. εβδομάδες μετά ακτινογράφησε το χέρι της γυναίκας του",
+    "image": "images/radiographie.jpg"
+   },
+   "fi": {
+    "titre": "Röntgensäteet",
+    "texte": "vuonna 1895 wilhelm röntgen testasi katodiputkea ja huomasi varjostimen hehkuvan laboratorion toisella puolella. viikkoja myöhemmin hän kuvasi vaimonsa käden",
+    "image": "images/radiographie.jpg"
+   },
+   "fr": {
+    "titre": "Les rayons X",
+    "texte": "en 1895, wilhelm röntgen teste un tube cathodique et voit un écran briller à l'autre bout du labo. quelques semaines plus tard, il radiographie la main de sa femme",
+    "image": "images/radiographie.jpg"
+   },
+   "hr": {
+    "titre": "Rendgenske zrake",
+    "texte": "1895. wilhelm röntgen testirao je katodnu cijev i primijetio da zaslon na drugom kraju laboratorija svijetli. tjednima kasnije snimio je ruku svoje žene",
+    "image": "images/radiographie.jpg"
+   },
+   "lt": {
+    "titre": "Rentgeno spinduliai",
+    "texte": "1895 m. wilhelmas röntgenas bandė katodinį vamzdį ir pastebėjo, kad kitame laboratorijos gale švyti ekranas. po kelių savaičių jis peršvietė žmonos ranką",
+    "image": "images/radiographie.jpg"
+   },
+   "lv": {
+    "titre": "Rentgena stari",
+    "texte": "1895. gadā vilhelms rentgens pārbaudīja katodstaru lampu un pamanīja, ka laboratorijas otrā galā spīd ekrāns. pēc dažām nedēļām viņš uzņēma sievas rokas attēlu",
     "image": "images/radiographie.jpg"
    }
   },
@@ -308,6 +410,36 @@
     "titre": "Един урок на ден в Sophia",
     "texte": "10 минути на ден, урок, написан от истински професор, после куиз. историята на науката е пълна с такива истории",
     "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά τη μέρα, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ. η ιστορία της επιστήμης είναι γεμάτη τέτοιες ιστορίες",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia päivässä, oikean professorin kirjoittama oppitunti ja sitten visa. tieteen historia on täynnä tällaisia tarinoita",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes par jour, une leçon écrite par un vrai prof, puis un quiz. l'histoire des sciences est pleine d'histoires comme ça",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. povijest znanosti puna je ovakvih priča",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių per dieną, tikro profesoriaus parašyta pamoka, tada testas. mokslo istorija pilna tokių istorijų",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes dienā, īsta profesora rakstīta nodarbība, pēc tam tests. zinātnes vēsture ir pilna ar šādiem stāstiem",
+    "telephone": "cours"
    }
   },
   {
@@ -375,6 +507,36 @@
    "bg": {
     "titre": "Велкро",
     "texte": "през 1941 г. жорж дьо местрал се връща от разходка с репеи, полепнали по кучето му. под микроскоп вижда мънички кукички. велкрото е патентовано през 1955 г.",
+    "image": "images/bardane.jpg"
+   },
+   "el": {
+    "titre": "Velcro",
+    "texte": "το 1941 ο george de mestral γύρισε από βόλτα με κολλιτσίδες κολλημένες στον σκύλο του. στο μικροσκόπιο είδε μικροσκοπικά αγκιστράκια. το velcro πατενταρίστηκε το 1955",
+    "image": "images/bardane.jpg"
+   },
+   "fi": {
+    "titre": "Tarranauha",
+    "texte": "vuonna 1941 george de mestral palasi kävelyltä koira takiaisten peitossa. mikroskoopilla hän näki pieniä koukkuja. tarranauha patentoitiin 1955",
+    "image": "images/bardane.jpg"
+   },
+   "fr": {
+    "titre": "Le velcro",
+    "texte": "en 1941, george de mestral rentre d'une balade avec des fleurs de bardane collées à son chien. au microscope, il voit de minuscules crochets. le velcro est breveté en 1955",
+    "image": "images/bardane.jpg"
+   },
+   "hr": {
+    "titre": "Čičak traka",
+    "texte": "1941. george de mestral vratio se iz šetnje s čičkom zalijepljenim za psa. pod mikroskopom je vidio sitne kukice. čičak traka patentirana je 1955",
+    "image": "images/bardane.jpg"
+   },
+   "lt": {
+    "titre": "Lipukas",
+    "texte": "1941 m. george'as de mestralis grįžo iš pasivaikščiojimo su varnalėšomis, prilipusiomis prie šuns. per mikroskopą pamatė mažyčius kabliukus. lipukas užpatentuotas 1955 m.",
+    "image": "images/bardane.jpg"
+   },
+   "lv": {
+    "titre": "Līplente",
+    "texte": "1941. gadā žoržs de mestrāls atgriezās no pastaigas ar dadžiem, kas pielipuši sunim. mikroskopā viņš ieraudzīja sīkus āķīšus. līplente patentēta 1955. gadā",
     "image": "images/bardane.jpg"
    }
   },
@@ -444,6 +606,36 @@
     "titre": "Микровълновата печка",
     "texte": "през 1945 г. пърси спенсър работи по радарно оборудване и забелязва, че шоколадът в джоба му се топи. патентът е подаден същата година",
     "image": "images/chocolat-fondu.jpg"
+   },
+   "el": {
+    "titre": "Ο φούρνος μικροκυμάτων",
+    "texte": "το 1945 ο percy spencer δούλευε με εξοπλισμό ραντάρ και πρόσεξε ότι μια σοκολάτα έλιωνε στην τσέπη του. η πατέντα κατατέθηκε την ίδια χρονιά",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "fi": {
+    "titre": "Mikroaaltouuni",
+    "texte": "vuonna 1945 percy spencer työskenteli tutkalaitteiden parissa ja huomasi suklaapatukan sulavan taskussaan. patentti haettiin samana vuonna",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "fr": {
+    "titre": "Le micro-ondes",
+    "texte": "en 1945, percy spencer travaille sur du matériel radar et remarque qu'une barre de chocolat fond dans sa poche. le brevet est déposé la même année",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "hr": {
+    "titre": "Mikrovalna pećnica",
+    "texte": "1945. percy spencer radio je na radarskoj opremi i primijetio da mu se čokolada topi u džepu. patent je prijavljen iste godine",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "lt": {
+    "titre": "Mikrobangų krosnelė",
+    "texte": "1945 m. percy spenceris dirbo su radarų įranga ir pastebėjo, kad kišenėje tirpsta šokoladas. patentas pateiktas tais pačiais metais",
+    "image": "images/chocolat-fondu.jpg"
+   },
+   "lv": {
+    "titre": "Mikroviļņu krāsns",
+    "texte": "1945. gadā persijs spensers strādāja ar radaru iekārtām un pamanīja, ka kabatā kūst šokolāde. patents iesniegts tajā pašā gadā",
+    "image": "images/chocolat-fondu.jpg"
    }
   },
   {
@@ -511,6 +703,36 @@
    "bg": {
     "titre": "Захарин",
     "texte": "през 1879 г. константин фалберг забравя да си измие ръцете след ден в лабораторията и забелязва, че хлябът му е сладък",
+    "image": "images/objets/pain.png"
+   },
+   "el": {
+    "titre": "Ζαχαρίνη",
+    "texte": "το 1879 ο constantin fahlberg ξέχασε να πλύνει τα χέρια του μετά από μια μέρα στο εργαστήριο και πρόσεξε ότι το ψωμί του ήταν γλυκό",
+    "image": "images/objets/pain.png"
+   },
+   "fi": {
+    "titre": "Sakariini",
+    "texte": "vuonna 1879 constantin fahlberg unohti pestä kätensä laboratoriopäivän jälkeen ja huomasi leipänsä maistuvan makealta",
+    "image": "images/objets/pain.png"
+   },
+   "fr": {
+    "titre": "La saccharine",
+    "texte": "en 1879, constantin fahlberg oublie de se laver les mains après une journée au labo et remarque que son pain a un goût sucré",
+    "image": "images/objets/pain.png"
+   },
+   "hr": {
+    "titre": "Saharin",
+    "texte": "1879. constantin fahlberg zaboravio je oprati ruke nakon dana u laboratoriju i primijetio da mu je kruh sladak",
+    "image": "images/objets/pain.png"
+   },
+   "lt": {
+    "titre": "Sacharinas",
+    "texte": "1879 m. constantinas fahlbergas po dienos laboratorijoje pamiršo nusiplauti rankas ir pastebėjo, kad jo duona saldi",
+    "image": "images/objets/pain.png"
+   },
+   "lv": {
+    "titre": "Saharīns",
+    "texte": "1879. gadā konstantīns fālbergs pēc dienas laboratorijā aizmirsa nomazgāt rokas un pamanīja, ka viņa maize ir salda",
     "image": "images/objets/pain.png"
    }
   }

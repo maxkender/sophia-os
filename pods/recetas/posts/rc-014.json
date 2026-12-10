@@ -1,0 +1,451 @@
+{
+ "id": "rc-014",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@diyetteyz/photo/7702141013699104020",
+  "vues": 18200,
+  "publie_le": "2026-10-29",
+  "accroche": "“Artık diyet yapmalıyım aynaya baktığımda güzel hissetmiyorum mutlu değilim”"
+ },
+ "titre": {
+  "es": "quiero comer mejor para sentirme bien",
+  "en": "i want to eat better to feel good",
+  "hu": "jobban akarok enni, hogy jól érezzem magam",
+  "sr": "želim da jedem bolje da bih se osećala dobro",
+  "it": "voglio mangiare meglio per sentirmi bene",
+  "ro": "vreau să mănânc mai bine ca să mă simt bine",
+  "pt-BR": "quero comer melhor para me sentir bem"
+ },
+ "legendes": {
+  "es": "comer bien vs. «mañana empiezo» 🥗🍔\n\n#comersano #alimentacionsaludable #habitossaludables #comidareal #mañanaempiezo",
+  "en": "eating well vs. “i'll start tomorrow” 🥗🍔\n\n#healthyeating #healthyhabits #mealideas #realfood #eatclean",
+  "hu": "jól enni vs. „holnap kezdem” 🥗🍔\n\n#egeszseges #egeszsegeseletmod #egeszsegestaplalkozas #receptek #etelek",
+  "sr": "zdrava hrana vs. „od sutra počinjem” 🥗🍔\n\n#zdravahrana #zdravaishrana #zdravenavike #recepti #hrana",
+  "it": "mangiare bene vs. “inizio domani” 🥗🍔\n\n#mangiaresano #alimentazionesana #abitudinisane #ricettesane #ciboreale",
+  "ro": "mâncare sănătoasă vs. „încep de mâine” 🥗🍔\n\n#mancaresanatoasa #obiceiurisanatoase #retetesanatoase #retete #mancare",
+  "pt-BR": "comer bem vs. “amanhã eu começo” 🥗🍔\n\n#comidasaudavel #alimentacaosaudavel #habitossaudaveis #receitas #comidadeverdade"
+ },
+ "musique": {
+  "titre": "orijinal ses",
+  "url": "https://www.tiktok.com/music/orijinal-ses-7657556591557741330"
+ },
+ "notes": "Remake de son post récent (@diyetteyz, 18,2 k vues, 29/10/2026, 2 collages de quatre photos : repas sains, puis fast-food), SANS IA : ses photos au pixel près, ses phrases en étiquettes blanches de TikTok qui couvrent toute la leur. Sa première phrase parle de ne pas se trouver belle dans le miroir (honte du corps) : réécrite sans honte (« quiero comer mejor, no por cómo me veo, sino para sentirme bien conmigo »). Slide 2 : les logos du gobelet, des frites, du couvercle et de l’ordinateur pixellisés (`flou`) ; l'acteur sur l'écran de l'ordinateur gardé (célébrités permises depuis le 08/12). Slide Calyra AJOUTÉE à la fin (un bowl de la banque, la vraie capture, libellés traduits).",
+ "images": {
+  "images/source/7702141013699104020/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7702141013699104020",
+   "slide": 1
+  },
+  "images/source/7702141013699104020/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@diyetteyz/photo/7702141013699104020",
+   "slide": 2
+  },
+  "images/banque/bowl-frutas-oscuro.jpg": {
+   "source": "banque",
+   "banque": "36913d5a-a069-4c20-8fb3-65b060945d93"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7702141013699104020/1.jpg",
+   "zones": [
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      232,
+      822,
+      624,
+      70
+     ],
+     "taille": 42
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      208,
+      892,
+      664,
+      66
+     ],
+     "taille": 42
+    },
+    {
+     "id": "t3",
+     "type": "etiquette",
+     "box": [
+      256,
+      958,
+      568,
+      66
+     ],
+     "taille": 42
+    },
+    {
+     "id": "t4",
+     "type": "etiquette",
+     "box": [
+      416,
+      1024,
+      240,
+      70
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "“quiero comer mejor,",
+    "t2": "no por cómo me veo,",
+    "t3": "sino para sentirme",
+    "t4": "bien conmigo”"
+   },
+   "en": {
+    "t1": "“i want to eat better,",
+    "t2": "not for how i look,",
+    "t3": "but to feel",
+    "t4": "good in my body”"
+   },
+   "hu": {
+    "t1": "„jobban akarok enni,",
+    "t2": "nem a külsőm miatt,",
+    "t3": "hanem hogy jól",
+    "t4": "érezzem magam”"
+   },
+   "sr": {
+    "t1": "„želim da jedem bolje,",
+    "t2": "ne zbog izgleda,",
+    "t3": "nego da se osećam",
+    "t4": "dobro u svom telu”"
+   },
+   "it": {
+    "t1": "“voglio mangiare meglio,",
+    "t2": "non per come appaio,",
+    "t3": "ma per sentirmi",
+    "t4": "bene con me stessa”"
+   },
+   "ro": {
+    "t1": "„vreau să mănânc mai bine,",
+    "t2": "nu pentru cum arăt,",
+    "t3": "ci ca să mă simt",
+    "t4": "bine în corpul meu”"
+   },
+   "pt-BR": {
+    "t1": "“quero comer melhor,",
+    "t2": "não pela aparência,",
+    "t3": "mas para me sentir",
+    "t4": "bem comigo mesma”"
+   }
+  },
+  {
+   "image": "images/source/7702141013699104020/2.jpg",
+   "zones": [
+    {
+     "id": "f0",
+     "type": "flou",
+     "box": [
+      418,
+      336,
+      56,
+      62
+     ]
+    },
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      488,
+      486,
+      66,
+      78
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      86,
+      536,
+      90,
+      76
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      190,
+      308,
+      72,
+      46
+     ]
+    },
+    {
+     "id": "t1",
+     "type": "etiquette",
+     "box": [
+      232,
+      892,
+      616,
+      70
+     ],
+     "taille": 42
+    },
+    {
+     "id": "t2",
+     "type": "etiquette",
+     "box": [
+      336,
+      962,
+      400,
+      66
+     ],
+     "taille": 42
+    }
+   ],
+   "es": {
+    "t1": "“bueno, hoy como esto",
+    "t2": "y mañana empiezo”"
+   },
+   "en": {
+    "t1": "“oh well, i'll eat this today",
+    "t2": "and start tomorrow”"
+   },
+   "hu": {
+    "t1": "„na jó, ma ezt eszem,",
+    "t2": "és holnap kezdem”"
+   },
+   "sr": {
+    "t1": "„dobro, danas jedem ovo,",
+    "t2": "a sutra počinjem”"
+   },
+   "it": {
+    "t1": "“vabbè, oggi mangio questo",
+    "t2": "e domani inizio”"
+   },
+   "ro": {
+    "t1": "„bine, azi mănânc asta",
+    "t2": "și mâine încep”"
+   },
+   "pt-BR": {
+    "t1": "“tá, hoje eu como isso",
+    "t2": "e amanhã eu começo”"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1920
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "src": "images/banque/bowl-frutas-oscuro.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      80,
+      140,
+      920,
+      200
+     ],
+     "taille": 50
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      560,
+      420,
+      460,
+      950
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      70,
+      1480,
+      940,
+      300
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "mi primer paso: saber qué hay en mi plato",
+    "s": "la app Calyra estima las calorías y los macros con una sola foto del plato",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "my first step: knowing what's on my plate",
+    "s": "the Calyra app estimates the calories and macros from one photo of the plate",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "az első lépésem: tudni, mi van a tányéromon",
+    "s": "a Calyra alkalmazás egyetlen fotóból megbecsüli a tányér kalóriáit és makróit",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "moj prvi korak: da znam šta mi je u tanjiru",
+    "s": "aplikacija Calyra procenjuje kalorije i makroe iz jedne slike tanjira",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "il mio primo passo: sapere cosa c'è nel piatto",
+    "s": "l’app Calyra stima calorie e macro da una sola foto del piatto",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "primul meu pas: să știu ce am în farfurie",
+    "s": "aplicația Calyra estimează caloriile și macronutrienții dintr-o singură poză a farfuriei",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "meu primeiro passo: saber o que tem no meu prato",
+    "s": "o app Calyra estima as calorias e os macros com uma só foto do prato",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

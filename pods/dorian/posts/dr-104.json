@@ -1,0 +1,214 @@
+{
+ "id": "dr-104",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7695896376005184789",
+  "vues": 46900,
+  "publie_le": "2026-10-12",
+  "accroche": "7 niche ways to become terrifyingly intelligent"
+ },
+ "titre": {
+  "en": "7 niche ways to become terrifyingly intelligent",
+  "lt": "7 nišiniai būdai tapti bauginančiai protingu",
+  "nl": "7 niche manieren om angstaanjagend slim te worden",
+  "sr": "7 niche načina da postaneš zastrašujuće pametan"
+ },
+ "legendes": {
+  "en": "#niche #superintelligence #lockedin #selfimprovement",
+  "lt": "#nišinis #savitobulėjimas #mąstymas #žinios",
+  "nl": "#niche #zelfontwikkeling #slimmer #leren",
+  "sr": "#niša #samorazvoj #razmišljanje #znanje"
+ },
+ "musique": {
+  "titre": "QUANTUM (Slowed) - PHNKR & dnvn & Phonk King",
+  "url": "https://www.tiktok.com/music/quantum-slowed-7550638068775438337"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« 7 niche ways to become terrifyingly intelligent », 46,9 k vues, 12/10) : même accroche, ses sept conseils réécrits avec nos mots ; sa slide d'appli (4e, « study things outside your field ») devient l'item Sophia à la même place, angle « tips ». Images Seedream. En, lt, nl, sr.",
+ "slides": [
+  {
+   "type": "couverture",
+   "en": {
+    "titre": "7 niche ways to become terrifyingly intelligent",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(intellectually and socially)"
+   },
+   "lt": {
+    "titre": "7 nišiniai būdai tapti bauginančiai protingu",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(intelektualiai ir socialiai)"
+   },
+   "nl": {
+    "titre": "7 niche manieren om angstaanjagend slim te worden",
+    "image": "images/cerveau-10.jpg",
+    "legende": "(intellectueel en sociaal)"
+   },
+   "sr": {
+    "titre": "7 niche načina da postaneš zastrašujuće pametan",
+    "image": "images/cerveau-11.jpg",
+    "legende": "(intelektualno i društveno)"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "learn to say “i don't know.”",
+    "texte": "pretending to understand protects your ego and nothing else. the people who admit what they don't know are the ones who keep learning. looking clueless for a second beats staying clueless",
+    "image": "images/tableau-point-interrogation.jpg"
+   },
+   "lt": {
+    "titre": "išmok sakyti „nežinau.“",
+    "texte": "apsimesti, kad supranti, saugo tik tavo ego. tie, kurie pripažįsta, ko nežino, ir toliau mokosi. akimirką atrodyti kvailai geriau, nei taip ir likti nežinančiam",
+    "image": "images/tableau-point-interrogation.jpg"
+   },
+   "nl": {
+    "titre": "leer zeggen: “ik weet het niet.”",
+    "texte": "doen alsof je het snapt beschermt alleen je ego. mensen die toegeven wat ze niet weten, blijven leren. even dom lijken is beter dan dom blijven",
+    "image": "images/tableau-point-interrogation.jpg"
+   },
+   "sr": {
+    "titre": "nauči da kažeš „ne znam.“",
+    "texte": "pretvaranje da razumeš štiti samo tvoj ego. ljudi koji priznaju šta ne znaju su oni koji nastavljaju da uče. bolje je na trenutak izgledati glupo nego ostati neznalica",
+    "image": "images/tableau-point-interrogation.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "get obsessed with asking “why?”",
+    "texte": "don't stop at the first explanation that sounds right. ask why again, then again. once you get the mechanism, every new fact has somewhere to stick",
+    "image": "images/montre-engrenages.jpg"
+   },
+   "lt": {
+    "titre": "apsėsk klausimo „kodėl?“",
+    "texte": "nesustok ties pirmu paaiškinimu, kuris skamba teisingai. klausk „kodėl“ dar kartą ir dar. kai supranti mechanizmą, kiekvienas naujas faktas turi kur prilipti",
+    "image": "images/montre-engrenages.jpg"
+   },
+   "nl": {
+    "titre": "raak geobsedeerd door “waarom?”",
+    "texte": "stop niet bij de eerste uitleg die logisch klinkt. vraag nog een keer waarom, en nog een keer. snap je het mechanisme, dan heeft elk nieuw feit een plek om te blijven hangen",
+    "image": "images/montre-engrenages.jpg"
+   },
+   "sr": {
+    "titre": "postani opsednut pitanjem „zašto?“",
+    "texte": "ne staj na prvom objašnjenju koje zvuči tačno. pitaj zašto opet, pa opet. kad shvatiš mehanizam, svaka nova činjenica ima gde da se zakači",
+    "image": "images/montre-engrenages.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "app": "sophia",
+   "en": {
+    "titre": "study things outside your field",
+    "texte": "psychology if you code, economics if you draw, history if you love tech. the best ideas come from mixing fields. i do one lesson a day on the sophia app: short courses written by real professors",
+    "telephone": "accueil"
+   },
+   "lt": {
+    "titre": "mokykis dalykų už savo srities ribų",
+    "texte": "psichologijos, jei programuoji, ekonomikos, jei pieši, istorijos, jei mėgsti technologijas. geriausios idėjos gimsta maišant sritis. kasdien padarau vieną pamoką programėlėje sophia: trumpi kursai, parašyti tikrų profesorių",
+    "telephone": "accueil"
+   },
+   "nl": {
+    "titre": "leer dingen buiten je vakgebied",
+    "texte": "psychologie als je programmeert, economie als je tekent, geschiedenis als je van tech houdt. de beste ideeën ontstaan door vakgebieden te mixen. ik doe elke dag één les in de sophia-app: korte cursussen van echte professoren",
+    "telephone": "accueil"
+   },
+   "sr": {
+    "titre": "uči stvari van svoje oblasti",
+    "texte": "psihologiju ako programiraš, ekonomiju ako crtaš, istoriju ako voliš tehnologiju. najbolje ideje nastaju kad mešaš oblasti. svaki dan uradim jednu lekciju u aplikaciji sophia: kratki kursevi koje pišu pravi profesori",
+    "telephone": "accueil"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "get comfortable being misunderstood",
+    "texte": "not everyone will read your intentions right. instead of hoping they will, learn to explain yourself clearly, notice how your words land, and adjust without dropping your point",
+    "image": "images/colline-herbe.jpg"
+   },
+   "lt": {
+    "titre": "priprask būti nesuprastas",
+    "texte": "ne visi teisingai supras tavo ketinimus. užuot to tikėjęsis, išmok aiškiai paaiškinti, stebėk, kaip priimami tavo žodžiai, ir prisitaikyk, neatsisakydamas savo minties",
+    "image": "images/colline-herbe.jpg"
+   },
+   "nl": {
+    "titre": "leer leven met verkeerd begrepen worden",
+    "texte": "niet iedereen leest je bedoelingen goed. hoop daar niet op, maar leer jezelf helder uitleggen, kijk hoe je woorden aankomen en stuur bij zonder je punt los te laten",
+    "image": "images/colline-herbe.jpg"
+   },
+   "sr": {
+    "titre": "navikni se da te ne razumeju",
+    "texte": "neće svi dobro pročitati tvoje namere. umesto da se nadaš, nauči da se jasno objasniš, prati kako tvoje reči deluju i prilagodi se bez odustajanja od svoje poente",
+    "image": "images/colline-herbe.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "ask questions that make people think",
+    "texte": "ask how someone reached an opinion, not just what it is. what made you believe that? what changed your mind? you'll learn things no book has, and people love being asked",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "lt": {
+    "titre": "užduok klausimus, kurie verčia mąstyti",
+    "texte": "klausk, kaip žmogus priėjo savo nuomonę, o ne tik kokia ji. kodėl taip manai? kas pakeitė tavo nuomonę? sužinosi to, ko nėra knygose, o žmonėms patinka, kai jų klausia",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "nl": {
+    "titre": "stel vragen die mensen laten nadenken",
+    "texte": "vraag hoe iemand tot een mening kwam, niet alleen wat die mening is. waarom geloof je dat? wat deed je van gedachten veranderen? je leert dingen die in geen boek staan, en mensen vinden het heerlijk",
+    "image": "images/penseur-bronze.jpg"
+   },
+   "sr": {
+    "titre": "postavljaj pitanja koja teraju na razmišljanje",
+    "texte": "pitaj kako je neko došao do mišljenja, ne samo kakvo je. zašto to veruješ? šta te je nateralo da promeniš mišljenje? naučićeš stvari kojih nema u knjigama, a ljudi vole kad ih pitaš",
+    "image": "images/penseur-bronze.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "listen to what people don't say",
+    "texte": "notice the pause, the change of tone, the topic someone keeps avoiding. what's left out often tells you more than the words",
+    "image": "images/vinyle-table.jpg"
+   },
+   "lt": {
+    "titre": "klausykis to, ko žmonės nepasako",
+    "texte": "atkreipk dėmesį į pauzę, pasikeitusį toną, temą, kurios kažkas vis vengia. tai, kas nepasakyta, dažnai pasako daugiau nei žodžiai",
+    "image": "images/vinyle-table.jpg"
+   },
+   "nl": {
+    "titre": "luister naar wat mensen niet zeggen",
+    "texte": "let op de stilte, de andere toon, het onderwerp dat iemand blijft ontwijken. wat er niet gezegd wordt, zegt vaak meer dan de woorden",
+    "image": "images/vinyle-table.jpg"
+   },
+   "sr": {
+    "titre": "slušaj ono što ljudi ne kažu",
+    "texte": "obrati pažnju na pauzu, promenu tona, temu koju neko stalno izbegava. ono što je izostavljeno često govori više od reči",
+    "image": "images/vinyle-table.jpg"
+   }
+  },
+  {
+   "type": "item",
+   "en": {
+    "titre": "separate your feelings from the facts",
+    "texte": "feeling something is human. letting the feeling pick the conclusion is optional. look at the situation as if it happened to a stranger, then decide",
+    "image": "images/buste-ombre.jpg"
+   },
+   "lt": {
+    "titre": "atskirk jausmus nuo faktų",
+    "texte": "jausti yra žmogiška. leisti jausmui nuspręsti už tave nebūtina. pažiūrėk į situaciją taip, lyg ji būtų nutikusi nepažįstamajam, ir tik tada spręsk",
+    "image": "images/buste-ombre.jpg"
+   },
+   "nl": {
+    "titre": "scheid je gevoel van de feiten",
+    "texte": "iets voelen is menselijk. je gevoel de conclusie laten trekken is optioneel. bekijk de situatie alsof het een vreemde overkwam, en beslis dan pas",
+    "image": "images/buste-ombre.jpg"
+   },
+   "sr": {
+    "titre": "odvoji osećanja od činjenica",
+    "texte": "osećati nešto je ljudski. pustiti osećaj da donese zaključak nije obavezno. pogledaj situaciju kao da se desila strancu, pa tek onda odluči",
+    "image": "images/buste-ombre.jpg"
+   }
+  }
+ ]
+}

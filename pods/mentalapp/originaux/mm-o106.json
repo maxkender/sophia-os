@@ -15,7 +15,11 @@
   "ro": "lucruri care îți consumă energia, clasate #energie #mentalmaxxing #tierlist #burnout",
   "tr": "enerjini emen şeyler, sıralandı #enerji #mentalmaxxing #tierlist #tükenmişlik",
   "hr": "stvari koje ti crpe energiju, rangirane #energija #mentalmaxxing #tierlist #burnout",
-  "sr": "stvari koje ti troše energiju, rangirano #energija #mentalmaxxing #tierlist #burnout"
+  "sr": "stvari koje ti troše energiju, rangirano #energija #mentalmaxxing #tierlist #burnout",
+  "bg": "неща, които изцеждат енергията ти, класирани #енергия #mentalmaxxing #tierlist #прегаряне",
+  "cs": "věci, které ti vysávají energii, seřazeno #energie #mentalmaxxing #tierlist #vyhoreni",
+  "lt": "dalykai, kurie išsunkia tavo energiją, reitingas #energija #mentalmaxxing #tierlist #perdegimas",
+  "nl": "dingen die je energie opslurpen, gerankt #energie #mentalmaxxing #tierlist #burnout"
  },
  "couverture": {
   "mise": "classique",
@@ -40,7 +44,11 @@
    "ro": "lucruri care",
    "tr": "enerjini",
    "hr": "stvari koje",
-   "sr": "stvari koje"
+   "sr": "stvari koje",
+   "bg": "неща, които",
+   "cs": "věci, které",
+   "lt": "dalykai, kurie",
+   "nl": "dingen die je"
   },
   "gros": {
    "en": "drain",
@@ -54,7 +62,11 @@
    "ro": "consumă",
    "tr": "emen",
    "hr": "crpe",
-   "sr": "troše"
+   "sr": "troše",
+   "bg": "изцеждат",
+   "cs": "vysávají",
+   "lt": "išsunkia",
+   "nl": "energie"
   },
   "bas": {
    "en": "your energy",
@@ -68,7 +80,11 @@
    "ro": "energia ta",
    "tr": "şeyler",
    "hr": "tvoju energiju",
-   "sr": "tvoju energiju"
+   "sr": "tvoju energiju",
+   "bg": "енергията ти",
+   "cs": "tvoji energii",
+   "lt": "tavo energiją",
+   "nl": "opslurpen"
   },
   "edition": {
    "en": "low battery edition",
@@ -82,7 +98,11 @@
    "ro": "ediția baterie descărcată",
    "tr": "düşük şarj edisyonu",
    "hr": "izdanje: prazna baterija",
-   "sr": "izdanje: prazna baterija"
+   "sr": "izdanje: prazna baterija",
+   "bg": "издание: изтощена батерия",
+   "cs": "edice: vybitá baterka",
+   "lt": "išsikrovusios baterijos leidimas",
+   "nl": "lege batterij editie"
   },
   "par_langue": {
    "fr": {
@@ -216,6 +236,54 @@
      ]
     },
     "mise": "collage"
+   },
+   "bg": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "cs": {
+    "image": {
+     "src": "7695464528787623176/1",
+     "boite": [
+      150,
+      260,
+      820,
+      560
+     ]
+    },
+    "mise": "collage"
+   },
+   "lt": {
+    "image": {
+     "src": "7689286635124428050/1",
+     "boite": [
+      280,
+      290,
+      520,
+      460
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "collage"
    }
   }
  },
@@ -231,7 +299,11 @@
   "ro": "dovedește-mi contrariul",
   "tr": "aksini kanıtla",
   "hr": "uvjeri me u suprotno",
-  "sr": "ubedi me u suprotno"
+  "sr": "ubedi me u suprotno",
+  "bg": "докажи, че греша",
+  "cs": "dokaž, že se mýlím",
+  "lt": "įrodyk, kad klystu",
+  "nl": "bewijs maar dat ik fout zit"
  },
  "pied": {
   "en": "what drained you today?",
@@ -245,7 +317,11 @@
   "ro": "ce te-a secat azi?",
   "tr": "bugün seni ne tüketti?",
   "hr": "što te danas iscrpilo?",
-  "sr": "šta te danas iscrpelo?"
+  "sr": "šta te danas iscrpelo?",
+  "bg": "какво те изцеди днес?",
+  "cs": "co tě dnes vysálo?",
+  "lt": "kas tave šiandien išsunkė?",
+  "nl": "wat slurpte jou vandaag leeg?"
  },
  "rangs": [
   {
@@ -264,7 +340,11 @@
     "ro": "te reîncarcă",
     "tr": "şarj eder",
     "hr": "puni te",
-    "sr": "puni te"
+    "sr": "puni te",
+    "bg": "зарежда те",
+    "cs": "dobije tě",
+    "lt": "pakrauna",
+    "nl": "laadt je op"
    },
    "cases": [
     {
@@ -287,7 +367,11 @@
       "ro": "8h de somn",
       "tr": "8 saat uyku",
       "hr": "8h sna",
-      "sr": "8h sna"
+      "sr": "8h sna",
+      "bg": "8 ч. сън",
+      "cs": "8 h spánku",
+      "lt": "8 val. miego",
+      "nl": "8u slaap"
      }
     },
     {
@@ -313,7 +397,11 @@
       "ro": "o plimbare lungă|afară",
       "tr": "dışarıda|uzun yürüyüş",
       "hr": "duga šetnja|vani",
-      "sr": "duga šetnja|napolju"
+      "sr": "duga šetnja|napolju",
+      "bg": "дълга разходка|навън",
+      "cs": "dlouhá procházka|venku",
+      "lt": "ilgas pasivaikščiojimas|lauke",
+      "nl": "lange wandeling|buiten"
      }
     },
     {
@@ -336,7 +424,11 @@
       "ro": "mâncare reală",
       "tr": "gerçek yemek",
       "hr": "prava hrana",
-      "sr": "prava hrana"
+      "sr": "prava hrana",
+      "bg": "истинска храна",
+      "cs": "skutečné jídlo",
+      "lt": "tikras maistas",
+      "nl": "echt eten"
      }
     }
    ]
@@ -357,7 +449,11 @@
     "ro": "dă energie",
     "tr": "enerji verir",
     "hr": "daje energiju",
-    "sr": "daje energiju"
+    "sr": "daje energiju",
+    "bg": "дава енергия",
+    "cs": "dodá energii",
+    "lt": "suteikia energijos",
+    "nl": "geeft energie"
    },
    "cases": [
     {
@@ -380,7 +476,11 @@
       "ro": "duș rece",
       "tr": "soğuk duş",
       "hr": "hladan tuš",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "bg": "студен душ",
+      "cs": "studená sprcha",
+      "lt": "šaltas dušas",
+      "nl": "koude douche"
      }
     },
     {
@@ -403,7 +503,11 @@
       "ro": "lumina soarelui",
       "tr": "güneş ışığı",
       "hr": "sunce",
-      "sr": "sunce"
+      "sr": "sunce",
+      "bg": "слънце",
+      "cs": "slunce",
+      "lt": "saulės šviesa",
+      "nl": "zonlicht"
      }
     },
     {
@@ -426,7 +530,11 @@
       "ro": "apă",
       "tr": "su",
       "hr": "voda",
-      "sr": "voda"
+      "sr": "voda",
+      "bg": "вода",
+      "cs": "voda",
+      "lt": "vanduo",
+      "nl": "water"
      }
     },
     {
@@ -449,7 +557,11 @@
       "ro": "sală",
       "tr": "ağırlık",
       "hr": "teretana",
-      "sr": "teretana"
+      "sr": "teretana",
+      "bg": "тежести",
+      "cs": "posilování",
+      "lt": "sporto salė",
+      "nl": "krachttraining"
      }
     }
    ]
@@ -470,7 +582,11 @@
     "ro": "neutru",
     "tr": "nötr",
     "hr": "neutralno",
-    "sr": "neutralno"
+    "sr": "neutralno",
+    "bg": "неутрално",
+    "cs": "neutrální",
+    "lt": "neutralu",
+    "nl": "neutraal"
    },
    "cases": [
     {
@@ -493,7 +609,11 @@
       "ro": "muzică",
       "tr": "müzik",
       "hr": "glazba",
-      "sr": "muzika"
+      "sr": "muzika",
+      "bg": "музика",
+      "cs": "hudba",
+      "lt": "muzika",
+      "nl": "muziek"
      }
     },
     {
@@ -516,7 +636,11 @@
       "ro": "gătit",
       "tr": "yemek yapmak",
       "hr": "kuhanje",
-      "sr": "kuvanje"
+      "sr": "kuvanje",
+      "bg": "готвене",
+      "cs": "vaření",
+      "lt": "gaminimas",
+      "nl": "koken"
      }
     },
     {
@@ -539,7 +663,11 @@
       "ro": "un podcast",
       "tr": "bir podcast",
       "hr": "podcast",
-      "sr": "podkast"
+      "sr": "podkast",
+      "bg": "подкаст",
+      "cs": "podcast",
+      "lt": "podkastas",
+      "nl": "een podcast"
      }
     },
     {
@@ -562,7 +690,11 @@
       "ro": "făcut ordine",
       "tr": "toparlanmak",
       "hr": "pospremanje",
-      "sr": "sređivanje"
+      "sr": "sređivanje",
+      "bg": "подреждане",
+      "cs": "uklízení",
+      "lt": "tvarkymasis",
+      "nl": "opruimen"
      }
     }
    ]
@@ -583,7 +715,11 @@
     "ro": "consumă încet",
     "tr": "yavaş tüketir",
     "hr": "polako crpi",
-    "sr": "polako troši"
+    "sr": "polako troši",
+    "bg": "бавно изцежда",
+    "cs": "pomalu vysává",
+    "lt": "lėtai sekina",
+    "nl": "traag lek"
    },
    "cases": [
     {
@@ -606,7 +742,11 @@
       "ro": "cafea",
       "tr": "kahve",
       "hr": "kava",
-      "sr": "kafa"
+      "sr": "kafa",
+      "bg": "кафе",
+      "cs": "káva",
+      "lt": "kava",
+      "nl": "koffie"
      }
     },
     {
@@ -629,7 +769,11 @@
       "ro": "grupuri de chat",
       "tr": "grup sohbetleri",
       "hr": "grupni chatovi",
-      "sr": "grupni četovi"
+      "sr": "grupni četovi",
+      "bg": "групови чатове",
+      "cs": "skupinové chaty",
+      "lt": "grupiniai|pokalbiai",
+      "nl": "groepschats"
      }
     },
     {
@@ -652,7 +796,11 @@
       "ro": "shopping|online",
       "tr": "online|alışveriş",
       "hr": "online|shopping",
-      "sr": "onlajn|kupovina"
+      "sr": "onlajn|kupovina",
+      "bg": "онлайн|пазаруване",
+      "cs": "nakupování|online",
+      "lt": "apsipirkimas|internetu",
+      "nl": "online|shoppen"
      }
     },
     {
@@ -675,7 +823,11 @@
       "ro": "un serial",
       "tr": "bir dizi",
       "hr": "serija",
-      "sr": "serija"
+      "sr": "serija",
+      "bg": "сериал",
+      "cs": "seriál",
+      "lt": "serialas",
+      "nl": "een serie"
      }
     }
    ]
@@ -696,7 +848,11 @@
     "ro": "consumă rapid",
     "tr": "hızlı tüketir",
     "hr": "brzo crpi",
-    "sr": "brzo troši"
+    "sr": "brzo troši",
+    "bg": "изцежда бързо",
+    "cs": "vysává rychle",
+    "lt": "išsunkia greitai",
+    "nl": "slurpt snel leeg"
    },
    "cases": [
     {
@@ -719,7 +875,11 @@
       "ro": "zahăr",
       "tr": "şeker",
       "hr": "šećer",
-      "sr": "šećer"
+      "sr": "šećer",
+      "bg": "захар",
+      "cs": "cukr",
+      "lt": "cukrus",
+      "nl": "suiker"
      }
     },
     {
@@ -742,7 +902,11 @@
       "ro": "gaming|toată noaptea",
       "tr": "sabaha kadar|oyun",
       "hr": "gaming|cijelu noć",
-      "sr": "gejming|celu noć"
+      "sr": "gejming|celu noć",
+      "bg": "игри|цяла нощ",
+      "cs": "hraní|celou noc",
+      "lt": "žaidimai|visą naktį",
+      "nl": "de hele nacht|gamen"
      }
     },
     {
@@ -765,7 +929,11 @@
       "ro": "verificat like-uri",
       "tr": "beğenilere bakmak",
       "hr": "provjera lajkova",
-      "sr": "provera lajkova"
+      "sr": "provera lajkova",
+      "bg": "проверка|на лайкове",
+      "cs": "kontrola lajků",
+      "lt": "laikų tikrinimas",
+      "nl": "likes checken"
      }
     },
     {
@@ -788,7 +956,11 @@
       "ro": "gustare târzie",
       "tr": "gece atıştırması",
       "hr": "kasna grickalica",
-      "sr": "kasna grickalica"
+      "sr": "kasna grickalica",
+      "bg": "късна закуска",
+      "cs": "pozdní svačina",
+      "lt": "vėlyvas užkandis",
+      "nl": "late snack"
      }
     }
    ]
@@ -810,7 +982,11 @@
    "ro": "baterie moartă",
    "tr": "şarj bitti",
    "hr": "prazna baterija",
-   "sr": "prazna baterija"
+   "sr": "prazna baterija",
+   "bg": "празна батерия",
+   "cs": "vybitá baterka",
+   "lt": "išsikrovusi baterija",
+   "nl": "lege batterij"
   },
   "cases": [
    {
@@ -833,7 +1009,11 @@
      "ro": "doomscrolling",
      "tr": "doomscrolling",
      "hr": "doomscrolling",
-     "sr": "doomscrolling"
+     "sr": "doomscrolling",
+     "bg": "думскролинг",
+     "cs": "doomscrolling",
+     "lt": "doomscrolling",
+     "nl": "doomscrollen"
     }
    },
    {
@@ -856,7 +1036,11 @@
      "ro": "reels la nesfârșit",
      "tr": "bitmeyen reels",
      "hr": "beskrajni reelsi",
-     "sr": "beskrajni rilsovi"
+     "sr": "beskrajni rilsovi",
+     "bg": "безкрайни рийлс",
+     "cs": "nekonečné reels",
+     "lt": "begaliniai reels",
+     "nl": "eindeloze reels"
     }
    },
    {
@@ -879,7 +1063,11 @@
      "ro": "aplicații de pariuri",
      "tr": "bahis uygulamaları",
      "hr": "kladionice",
-     "sr": "kladionice"
+     "sr": "kladionice",
+     "bg": "апове за залози",
+     "cs": "sázkové appky",
+     "lt": "lažybų|programėlės",
+     "nl": "gok-apps"
     }
    },
    {
@@ -902,7 +1090,11 @@
      "ro": "opțiunea ta|(comentează)",
      "tr": "senin seçeneğin|(yorum yap)",
      "hr": "tvoja opcija|(komentar)",
-     "sr": "tvoja opcija|(komentar)"
+     "sr": "tvoja opcija|(komentar)",
+     "bg": "твоят вариант|(коментар)",
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentuok)",
+     "nl": "jouw optie|(comment)"
     }
    }
   ]

@@ -1,0 +1,477 @@
+{
+  "id": "df-002",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+    "vues": 596000,
+    "publie_le": "2026-04-15",
+    "accroche": "Causes of Gas Bloating (Part 1. Swallowing Air)"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+  "titre": {
+    "en": "Causes of Gas Bloating (Part 1. Swallowing Air)",
+    "sr": "Uzroci nadutosti od gasova (1. deo: gutanje vazduha)",
+    "hu": "A gázos puffadás okai (1. rész: levegőnyelés)",
+    "it": "Cause del gonfiore da gas (Parte 1. Ingoiare aria)",
+    "pt-BR": "Causas do inchaço por gases (Parte 1. Engolir ar)",
+    "ro": "Cauzele balonării cu gaze (Partea 1. Înghițirea aerului)",
+    "el": "Αιτίες φουσκώματος από αέρια (Μέρος 1. Κατάποση αέρα)"
+  },
+  "legendes": {
+    "en": "Part 1: Swallowing Air\n\n#bloating #guthealth",
+    "sr": "1. deo: gutanje vazduha\n\n#nadutost #zdravljecreva",
+    "hu": "1. rész: levegőnyelés\n\n#puffadás #bélegészség",
+    "it": "Parte 1: ingoiare aria\n\n#gonfiore #saluteintestinale",
+    "pt-BR": "Parte 1: engolir ar\n\n#inchaço #saudeintestinal",
+    "ro": "Partea 1: înghițirea aerului\n\n#balonare #sanatateintestinala",
+    "el": "Μέρος 1: κατάποση αέρα\n\n#φούσκωμα #υγείαεντέρου"
+  },
+  "musique": {
+    "titre": "Little Things - Adrián Berenguer",
+    "url": "https://www.tiktok.com/music/little-things-6981828410792216577"
+  },
+  "images": {
+    "images/source/7628980021352221972/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 1
+    },
+    "images/source/7628980021352221972/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 2
+    },
+    "images/source/7628980021352221972/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 3
+    },
+    "images/source/7628980021352221972/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 4
+    },
+    "images/source/7616670308858219796/1.jpg": {
+      "source": "sa couverture « Morning Habits That Prevent Bloating » (son fond nu, sans illustration), vidée de son titre",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7616670308858219796",
+      "slide": 1
+    },
+    "images/source/7628980021352221972/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 5
+    },
+    "images/source/7628980021352221972/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@dailyfitfoodies/photo/7628980021352221972",
+      "slide": 6
+    }
+  },
+  "notes": "Son « Causes of Gas Bloating (Part 1. Swallowing Air) » (596 k vues, 15/04). Ses 6 slides au pixel près, son texte noir retiré sans IA (FSR) et réécrit à ses polices (serif très grasse, capitales grasses, sa phrase en sans-serif : Open Sans). Un point ajouté au milieu (04, la slide Calyra) : « Rushing carb-heavy meals », suivre ses glucides une semaine pour voir un schéma, « I use the Calyra app », sur son fond nu (sa couverture « Morning Habits », sans illustration, vidée de son titre) avec la vraie carte calories et macros de l’appli, libellés traduits. Ses points 04 et 05 renumérotés 05 et 06. Aucune promesse ni conseil médical. 7 langues traduites à la main (10/12).",
+  "slides": [
+    {
+      "image": "images/source/7628980021352221972/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            80,
+            170,
+            920,
+            385
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7
+      },
+      "texte": {
+        "style": "couverture",
+        "haut": 185,
+        "bas": 560,
+        "titre": {
+          "en": "Causes of Gas Bloating",
+          "sr": "Uzroci nadutosti od gasova",
+          "hu": "A gázos puffadás okai",
+          "it": "Cause del gonfiore da gas",
+          "pt-BR": "Causas do inchaço por gases",
+          "ro": "Cauzele balonării cu gaze",
+          "el": "Αιτίες φουσκώματος από αέρια"
+        },
+        "sous_titre": {
+          "en": "(Part 1. Swallowing Air)",
+          "sr": "(1. deo: gutanje vazduha)",
+          "hu": "(1. rész: levegőnyelés)",
+          "it": "(Parte 1. Ingoiare aria)",
+          "pt-BR": "(Parte 1. Engolir ar)",
+          "ro": "(Partea 1. Înghițirea aerului)",
+          "el": "(Μέρος 1. Κατάποση αέρα)"
+        },
+        "mise": {
+          "taille": 127,
+          "largeur": 900,
+          "pas": 0.95,
+          "taille_sous": 68,
+          "ecart_sous": 0.5,
+          "largeur_sous": 900
+        }
+      },
+      "fond": "images/fond/7628980021352221972/1.jpg"
+    },
+    {
+      "image": "images/source/7628980021352221972/2.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            320
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 422,
+        "numero": "01",
+        "titre": {
+          "en": "Eating too fast",
+          "sr": "Prebrzo jedenje",
+          "hu": "Túl gyors evés",
+          "it": "Mangiare troppo in fretta",
+          "pt-BR": "Comer rápido demais",
+          "ro": "Mâncatul prea repede",
+          "el": "Τρως πολύ γρήγορα"
+        },
+        "phrase": {
+          "en": "You gulp air with every bite",
+          "sr": "Sa svakim zalogajem gutaš vazduh",
+          "hu": "Minden falattal levegőt nyelsz",
+          "it": "Ingoi aria a ogni boccone",
+          "pt-BR": "Você engole ar a cada mordida",
+          "ro": "Înghiți aer cu fiecare îmbucătură",
+          "el": "Καταπίνεις αέρα με κάθε μπουκιά"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 54,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 800
+        }
+      },
+      "fond": "images/fond/7628980021352221972/2.jpg"
+    },
+    {
+      "image": "images/source/7628980021352221972/3.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            366
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 468,
+        "numero": "02",
+        "titre": {
+          "en": "Talking while eating",
+          "sr": "Pričanje tokom jela",
+          "hu": "Beszéd evés közben",
+          "it": "Parlare mentre mangi",
+          "pt-BR": "Falar enquanto come",
+          "ro": "Vorbitul în timp ce mănânci",
+          "el": "Μιλάς ενώ τρως"
+        },
+        "phrase": {
+          "en": "More air enters than food",
+          "sr": "Ulazi više vazduha nego hrane",
+          "hu": "Több levegő jut be, mint étel",
+          "it": "Entra più aria che cibo",
+          "pt-BR": "Entra mais ar do que comida",
+          "ro": "Intră mai mult aer decât mâncare",
+          "el": "Μπαίνει περισσότερος αέρας από φαγητό"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 54,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 800
+        }
+      },
+      "fond": "images/fond/7628980021352221972/3.jpg"
+    },
+    {
+      "image": "images/source/7628980021352221972/4.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            346
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 448,
+        "numero": "03",
+        "titre": {
+          "en": "Drinking through a straw",
+          "sr": "Pijenje na slamku",
+          "hu": "Szívószállal ivás",
+          "it": "Bere con la cannuccia",
+          "pt-BR": "Beber de canudinho",
+          "ro": "Băutul cu paiul",
+          "el": "Πίνεις με καλαμάκι"
+        },
+        "phrase": {
+          "en": "Pulls extra air into your stomach",
+          "sr": "Uvlači dodatni vazduh u stomak",
+          "hu": "Plusz levegőt juttat a gyomrodba",
+          "it": "Porta aria in più nello stomaco",
+          "pt-BR": "Leva ar extra para o estômago",
+          "ro": "Trage aer în plus în stomac",
+          "el": "Τραβάει επιπλέον αέρα στο στομάχι σου"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 54,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 800
+        }
+      },
+      "fond": "images/fond/7628980021352221972/4.jpg"
+    },
+    {
+      "image": "images/source/7616670308858219796/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            120,
+            440,
+            840,
+            580
+          ]
+        ],
+        "seuil": 215,
+        "dilate": 7,
+        "vide": true
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 690,
+        "numero": "04",
+        "titre": {
+          "en": "Rushing carb-heavy meals",
+          "sr": "Ugljeni hidrati na brzinu",
+          "hu": "Kapkodva evett szénhidrát",
+          "it": "Carboidrati mangiati di corsa",
+          "pt-BR": "Muito carboidrato às pressas",
+          "ro": "Carbohidrați mâncați în grabă",
+          "el": "Υδατάνθρακες στο πόδι"
+        },
+        "phrase": {
+          "en": "Track your carbs for a week to spot a pattern. I use the Calyra app.",
+          "sr": "Prati ugljene hidrate nedelju dana da uočiš obrazac. Ja koristim aplikaciju Calyra.",
+          "hu": "Kövesd egy hétig a szénhidrátot, hogy lásd, van-e minta. Én a Calyra alkalmazást használom.",
+          "it": "Traccia i carboidrati per una settimana per capire se c’è uno schema. Io uso l’app Calyra.",
+          "pt-BR": "Registre seus carboidratos por uma semana pra ver se tem um padrão. Eu uso o app Calyra.",
+          "ro": "Notează-ți carbohidrații o săptămână ca să vezi dacă apare un tipar. Eu folosesc aplicația Calyra.",
+          "el": "Κατέγραψε τους υδατάνθρακές σου για μια εβδομάδα για να δεις αν υπάρχει μοτίβο. Εγώ χρησιμοποιώ την εφαρμογή Calyra."
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 50,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 900
+        }
+      },
+      "calyra": {
+        "x": 180,
+        "y": 750,
+        "largeur": 720,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7616670308858219796/1-vide.jpg"
+    },
+    {
+      "image": "images/source/7628980021352221972/5.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            353
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 455,
+        "numero": "05",
+        "titre": {
+          "en": "Chewing gum",
+          "sr": "Žvakaće gume",
+          "hu": "Rágógumi",
+          "it": "Masticare chewing gum",
+          "pt-BR": "Mascar chiclete",
+          "ro": "Guma de mestecat",
+          "el": "Τσίχλα"
+        },
+        "phrase": {
+          "en": "Constant swallowing can cause more air to build up",
+          "sr": "Stalno gutanje može da nagomila više vazduha",
+          "hu": "A folyamatos nyelés miatt több levegő gyűlhet fel",
+          "it": "Deglutire di continuo può far accumulare più aria",
+          "pt-BR": "Engolir o tempo todo pode acumular mais ar",
+          "ro": "Înghițitul constant poate aduna mai mult aer",
+          "el": "Η συνεχής κατάποση μπορεί να μαζέψει περισσότερο αέρα"
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 54,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 800
+        }
+      },
+      "fond": "images/fond/7628980021352221972/5.jpg"
+    },
+    {
+      "image": "images/source/7628980021352221972/6.jpg",
+      "effacer": {
+        "zones": [
+          [
+            60,
+            96,
+            960,
+            436
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 5
+      },
+      "texte": {
+        "style": "point",
+        "haut": 110,
+        "bas": 538,
+        "numero": "06",
+        "titre": {
+          "en": "Smoking or vaping",
+          "sr": "Pušenje ili vejpovanje",
+          "hu": "Dohányzás vagy vapézás",
+          "it": "Fumare o svapare",
+          "pt-BR": "Fumar ou usar vape",
+          "ro": "Fumatul sau vapatul",
+          "el": "Κάπνισμα ή άτμισμα"
+        },
+        "phrase": {
+          "en": "It introduces extra air and can irritate your gut.",
+          "sr": "Unosi dodatni vazduh i može da iritira creva.",
+          "hu": "Plusz levegőt juttat be, és irritálhatja a beleidet.",
+          "it": "Introduce aria in più e può irritare l’intestino.",
+          "pt-BR": "Faz entrar ar extra e pode irritar o intestino.",
+          "ro": "Introduce aer în plus și îți poate irita intestinul.",
+          "el": "Βάζει επιπλέον αέρα και μπορεί να ερεθίσει το έντερο."
+        },
+        "mise": {
+          "titre_haut": 78,
+          "taille_titre": 81,
+          "pas_titre": 1.07,
+          "largeur_titre": 880,
+          "police": "sans",
+          "taille_phrase": 54,
+          "ecart_phrase": 72,
+          "pas_phrase": 73,
+          "largeur_phrase": 800
+        }
+      },
+      "fond": "images/fond/7628980021352221972/6.jpg"
+    }
+  ]
+}

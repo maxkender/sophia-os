@@ -1,0 +1,539 @@
+{
+ "id": "dr-108",
+ "format": "tier",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7696199827796872469",
+  "vues": 72500,
+  "publie_le": "2026-10-13",
+  "accroche": "tier list of Programming languages"
+ },
+ "titre": {
+  "en": "tier list of Programming languages",
+  "lt": "tier sąrašas: programavimo kalbos",
+  "tr": "tier list: programlama dilleri",
+  "it": "tier list dei linguaggi di programmazione",
+  "pt-BR": "tier list de linguagens de programação",
+  "sr": "tier lista programskih jezika",
+  "nl": "tierlist van programmeertalen"
+ },
+ "legendes": {
+  "en": "#coding #computerscience #tierlist #programming",
+  "lt": "#programavimas #kodas #tierlist #nišinis",
+  "tr": "#yazılım #kodlama #tierlist #programlama",
+  "it": "#programmazione #coding #tierlist #informatica",
+  "pt-BR": "#programação #código #tierlist #tecnologia",
+  "sr": "#programiranje #kod #tierlist #informatika",
+  "nl": "#programmeren #coderen #tierlist #informatica"
+ },
+ "musique": {
+  "titre": "three tabs by chromas - thisischromas",
+  "url": "https://www.tiktok.com/music/original-sound-7370815708128496416"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« tier list of Programming languages », 72,5 k vues, 13/10), consigne d'Adrien du 09/12. Format `tier` : un canard en plastique détouré (le « rubber duck debugging ») à la place de son ouroboros, une puce et un portable en bas ; des noms dans les cases, jamais de logos ; notre classement à nous. Sophia en recommandation au bas de la grille avec son icône. En, lt, tr, it, pt-BR, sr, nl.",
+ "slides": [
+  {
+   "type": "tier_couverture",
+   "en": {
+    "haut": "tier list of",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "Programming",
+    "sous": "languages",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 0
+   },
+   "lt": {
+    "haut": "tier sąrašas:",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "programavimo",
+    "sous": "kalbos",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 1
+   },
+   "tr": {
+    "haut": "tier list:",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "programlama",
+    "sous": "dilleri",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 2
+   },
+   "it": {
+    "haut": "tier list dei",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "linguaggi",
+    "sous": "di programmazione",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 3
+   },
+   "pt-BR": {
+    "haut": "tier list de",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "linguagens",
+    "sous": "de programação",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 4
+   },
+   "sr": {
+    "haut": "tier lista",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "programski",
+    "sous": "jezici",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 5
+   },
+   "nl": {
+    "haut": "tierlist van",
+    "image": "images/objets/canard-plastique.png",
+    "titre": "programmeer",
+    "sous": "talen",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 6
+   }
+  },
+  {
+   "type": "tier",
+   "app": "sophia",
+   "en": {
+    "entete": "change my mind.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "knowing a bit about everything makes every comment war easier to win. i recommend the sophia app: short courses written by real university professors."
+   },
+   "lt": {
+    "entete": "pakeisk mano nuomonę.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "kai žinai po truputį apie viską, kiekvieną ginčą komentaruose laimėti lengviau. rekomenduoju programėlę sophia: trumpi kursai, parašyti tikrų universiteto profesorių."
+   },
+   "tr": {
+    "entete": "fikrimi değiştir.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "her şeyden biraz bilmek, yorumlardaki her tartışmayı kazanmayı kolaylaştırır. sophia uygulamasını öneririm: gerçek üniversite profesörlerinin yazdığı kısa dersler."
+   },
+   "it": {
+    "entete": "fammi cambiare idea.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "sapere un po' di tutto rende più facile vincere ogni guerra nei commenti. consiglio l'app sophia: corsi brevi scritti da veri professori universitari."
+   },
+   "pt-BR": {
+    "entete": "me convença do contrário.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "saber um pouco de tudo deixa qualquer briga nos comentários mais fácil de ganhar. recomendo o app sophia: cursos curtos escritos por professores universitários de verdade."
+   },
+   "sr": {
+    "entete": "promeni mi mišljenje.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "kad znaš pomalo o svemu, lakše dobiješ svaku svađu u komentarima. preporučujem aplikaciju sophia: kratki kursevi koje pišu pravi univerzitetski profesori."
+   },
+   "nl": {
+    "entete": "verander mijn mening.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Python",
+       "C",
+       "Rust",
+       "JavaScript"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "C++",
+       "Java",
+       "Go",
+       "SQL"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Kotlin",
+       "Swift",
+       "C#",
+       "Lua"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "PHP",
+       "Ruby",
+       "R",
+       "Dart"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Perl",
+       "MATLAB",
+       "Objective-C",
+       "Scala"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "COBOL",
+       "Visual Basic",
+       "Brainf*ck",
+       "Assembly"
+      ]
+     }
+    ],
+    "sophia": "als je van alles een beetje weet, win je elke commentaarruzie makkelijker. ik raad de sophia-app aan: korte cursussen van echte universiteitsprofessoren."
+   }
+  }
+ ]
+}

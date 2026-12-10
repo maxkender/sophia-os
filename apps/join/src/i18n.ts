@@ -1,5 +1,6 @@
 // Traductions : un fichier src/locales/<langue>.json par langue (clés plates). L'anglais sert de secours.
-import { langueDuNavigateur, NOMS_LANGUES } from "./langues";
+import { langueDuNavigateur, langueDuPays, NOMS_LANGUES } from "./langues";
+import { paysConnu } from "./paysConnu";
 import en from "./locales/en.json";
 
 type Dico = Record<string, string>;
@@ -38,6 +39,24 @@ export const LANGUES: { code: string; nom: string }[] = Object.entries(NOMS_LANG
   .sort((a, b) => a[1].localeCompare(b[1], "en"))
   .map(([code, nom]) => ({ code, nom }));
 
+/**
+ * 09/12 (Max) : la langue choisie à la main dans le sélecteur « Français ▾ » (seulement elle : avant le 09/12,
+ * « join_langue » gardait aussi la langue devinée, qui aurait masqué celle du pays ; cette ancienne clé n'est plus lue).
+ */
+const CLE_LANGUE_CHOISIE = "join_langue_choisie";
+
+export function garderLangueChoisie(code: string): void {
+  try {
+    localStorage.setItem(CLE_LANGUE_CHOISIE, code);
+  } catch {
+    // stockage indisponible : le choix vaut pour cette page
+  }
+}
+
+/**
+ * La langue de départ : ?lang= du lien, sinon la langue choisie à la main (gardée), sinon (09/12, Max) celle du pays
+ * du visiteur (paysConnu : le lien ou l'adresse IP), sinon celle du navigateur, sinon l'anglais.
+ */
 export function langueInitiale(): string {
   // 26/11 : ?lang= vient aussi de l'ancien site (pt-BR, es-419, nb…) : la langue de base de Join si elle existe.
   const brut = (new URLSearchParams(location.search).get("lang") ?? "").trim().toLowerCase();
@@ -45,11 +64,13 @@ export function langueInitiale(): string {
   const p = DISPONIBLES.has(brut) ? brut : base === "nb" || base === "nn" ? "no" : base;
   if (p && DISPONIBLES.has(p)) return p;
   try {
-    const g = localStorage.getItem("join_langue");
+    const g = localStorage.getItem(CLE_LANGUE_CHOISIE);
     if (g && DISPONIBLES.has(g)) return g;
   } catch {
     // stockage indisponible
   }
+  const duPays = langueDuPays(paysConnu(), (c) => DISPONIBLES.has(c));
+  if (duPays) return duPays;
   return langueDuNavigateur(navigator.languages?.length ? navigator.languages : [navigator.language], (c) => DISPONIBLES.has(c));
 }
 
@@ -86,6 +107,19 @@ export function jourMois(jour: string, langue: string): string {
   const d = new Date(`${jour.slice(0, 10)}T12:00:00Z`);
   try {
     return d.toLocaleDateString(localeIntl(langue), { day: "numeric", month: "long", timeZone: "UTC" });
+  } catch {
+    return jour.slice(0, 10);
+  }
+}
+
+/**
+ * 09/12 (Max) : un lundi de départ avec son jour de la semaine, d'Intl dans la langue du site : « lundi 21 décembre »,
+ * « Monday, December 21 ». Affiché seul (une pastille de la frise), jamais au milieu d'une phrase (prépositions, cas).
+ */
+export function jourLong(jour: string, langue: string): string {
+  const d = new Date(`${jour.slice(0, 10)}T12:00:00Z`);
+  try {
+    return new Intl.DateTimeFormat(localeIntl(langue), { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }).format(d);
   } catch {
     return jour.slice(0, 10);
   }

@@ -19,7 +19,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 import {
-  ajouterSujet, annulerSujet, lireLabelsSujet, surLabelSeul, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
+  ajouterSujet, annulerSujet, lireLabelsSujet, NOMBRES_COMPTES, surLabelSeul, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
   minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, sujetIteration, sujetVersionSuivante, type SujetRecherche,
 } from "./sujets";
 
@@ -185,10 +185,13 @@ export function PanneauSujets() {
           <option value="">Label : tous</option>
           {(labels.data ?? []).map((l) => <option key={l.id} value={l.id}>{l.nom}</option>)}
         </select>
+        <select className={cn(CHAMP, "w-32")} value={n.cartesMax ?? ""} aria-label="Nombre de comptes"
+          onChange={(e) => setN({ ...n, cartesMax: e.target.value ? Number(e.target.value) : null })}>
+          <option value="">Comptes : 15</option>
+          {NOMBRES_COMPTES.map((k) => <option key={k} value={k}>{k} compte{k > 1 ? "s" : ""}</option>)}
+        </select>
         <input className={cn(CHAMP, "w-24")} inputMode="decimal" placeholder="Budget 12 $" value={n.budgetUsd ?? ""}
           onChange={(e) => setN({ ...n, budgetUsd: entier(e.target.value) })} aria-label="Budget en dollars" />
-        <input className={cn(CHAMP, "w-24")} inputMode="numeric" placeholder="15 cartes" value={n.cartesMax ?? ""}
-          onChange={(e) => setN({ ...n, cartesMax: entier(e.target.value) })} aria-label="Nombre de cartes" />
         <button type="submit" disabled={occupe || (n.sujet.trim().length < 3 && !surLabelSeul(n))}
           className="inline-flex h-8 items-center gap-1 rounded-full border border-stone-900 bg-stone-900 px-3 text-xs font-medium text-white transition hover:bg-stone-800 disabled:opacity-50 dark:border-white dark:bg-white dark:text-stone-900">
           <Plus className="size-3.5" aria-hidden />{surLabelSeul(n) ? "Lancer sur ce label" : "Donner le sujet"}

@@ -125,11 +125,21 @@ export function erreurSujet(n: NouveauSujet): string | null {
  */
 export const surLabelSeul = (n: NouveauSujet): boolean => n.sujet.trim() === "" && !!n.labelId;
 
+/** 10/12 (Max) : « je veux 2 nouveaux comptes sur alpha_male » : le nombre de comptes se choisit dans un menu. */
+export const NOMBRES_COMPTES = [1, 2, 3, 5, 10, 15, 20, 30] as const;
+
+/** Sans budget écrit, un sujet de quelques comptes ne réserve pas 12 $ : 2,50 $ par compte demandé (3 $ au moins). */
+export function budgetParDefaut(n: NouveauSujet): number | null {
+  if (n.budgetUsd !== null) return n.budgetUsd;
+  if (n.cartesMax === null) return null;
+  return Math.min(50, Math.max(3, n.cartesMax * 2.5));
+}
+
 export async function ajouterSujet(n: NouveauSujet): Promise<void> {
   const erreur = erreurSujet(n);
   if (erreur) throw new Error(erreur);
   if (surLabelSeul(n)) {
-    const { error } = await supabase.rpc("sources_sujet_label", { p_label: n.labelId, p_budget: n.budgetUsd, p_cartes: n.cartesMax });
+    const { error } = await supabase.rpc("sources_sujet_label", { p_label: n.labelId, p_budget: budgetParDefaut(n), p_cartes: n.cartesMax });
     if (error) throw new Error(error.message);
     return;
   }
@@ -138,7 +148,7 @@ export async function ajouterSujet(n: NouveauSujet): Promise<void> {
     p_consigne: n.consigne.trim() || null,
     p_langues: lireLangues(n.langues),
     p_label: n.labelId || null,
-    p_budget: n.budgetUsd,
+    p_budget: budgetParDefaut(n),
     p_cartes: n.cartesMax,
   });
   if (error) throw new Error(error.message);

@@ -962,11 +962,16 @@ export function texteRappelMotDePasse(v: {
   };
 }
 
+/** 10/12 : la consigne de warm-up de Max, mot pour mot (la même que les modèles WhatsApp _u). */
+export const CONSIGNE_WARMUP_JOIN =
+  "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.";
+
 export type TypeMessageJoin =
   | "code_rappel" | "signature_j1" | "signature_j3" | "signature_vendredi" | "expiree" | "acces" | "acceptee" | "refusee"
-  | "excuses_code";
+  | "excuses_code" | "dernier_warmup";
 export const TYPES_MESSAGE_JOIN: readonly TypeMessageJoin[] = [
   "code_rappel", "signature_j1", "signature_j3", "signature_vendredi", "expiree", "acces", "acceptee", "refusee", "excuses_code",
+  "dernier_warmup",
 ];
 
 /**
@@ -1025,6 +1030,15 @@ export function texteMessage(
         objet: "Sorry — your code didn't reach you",
         corps: `${salut}\n\nWe're sorry: on December 9 our emails had a problem for a few hours, and the code to confirm your email may never have reached you.\n\nIf you're still interested, log in again with your email: we'll send you a new code right away. It takes 1 minute.`,
         bouton: "Finish my application",
+      };
+    // 10/12 (Max, cohorte du 14/12) : le vendredi et le samedi avant le lundi, à ceux qui ont créé leur compte TikTok
+    // sans lancer le warm-up. La consigne de warm-up est mot pour mot celle de Max. `lien` : le dashboard de l'OS.
+    case "dernier_warmup":
+      return {
+        objet: "Last step before Monday: your TikTok warm-up",
+        corps: `${salut}\n\nYour TikTok account is created. One step is left before you start${v.lundi ? ` on ${v.lundi}` : " on Monday"}: the warm-up.\n\n` +
+          `Tap « Start warmup » on your dashboard, then:\n${CONSIGNE_WARMUP_JOIN}`,
+        bouton: "Open my dashboard",
       };
     case "signature_j1":
     case "signature_j3":

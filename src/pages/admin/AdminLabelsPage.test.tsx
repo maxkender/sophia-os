@@ -363,6 +363,25 @@ describe("AdminLabelsPage", () => {
     expect(within(ligne("white_bg")).queryByText("+ podz")).toBeNull();
   });
 
+  it("10/12 : « en pause » sur un label 100 % podz dont aucun podz n'est actif, avec le nom du podz", async () => {
+    angles.listerLabels100Podz.mockResolvedValue([{ label_id: "l2", voie: 1 }]);
+    angles.listerPodzDesLabels.mockResolvedValue([
+      { label_id: "l1", nom: "Originaux RH", actif: false },
+      { label_id: "l2", nom: "Originaux @bdnf.milly (Sophia)", actif: false },
+    ]);
+    renderPage();
+    await screen.findByTestId("groupe-labels-sophia");
+    const badge = await within(ligne("white_bg")).findByText("en pause");
+    expect(badge).toHaveAttribute(
+      "title",
+      "Label en pause : son podz est arrêté (Originaux @bdnf.milly (Sophia)) et ne livre plus de contenus. Ceux qu’il a livrés restent en base.",
+    );
+    expect(ligne("white_bg")).toHaveAttribute("data-en-pause");
+    // RH a des sources : son podz arrêté ne le met pas en pause.
+    expect(within(ligne("RH")).queryByText("en pause")).toBeNull();
+    expect(ligne("RH")).not.toHaveAttribute("data-en-pause");
+  });
+
   it("0888 : un label sans source nourri par un podz montre le contenu du podz et ses comptes modèles", async () => {
     podzApercu.lireApercuPodz.mockImplementation(async (id: string) =>
       id === "l2"

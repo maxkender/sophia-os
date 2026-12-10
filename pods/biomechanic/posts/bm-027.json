@@ -29,7 +29,17 @@
   "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
  },
  "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de son « Longevity Tierlist For Optimal Health (Science based) » (97,7 k vues, 28/10, 10 slides), jamais refait en remake (seulement en full test : bmc-007). Pas de type_bleo : le lien du post en source. 10 slides comme lui ; éléments, textes et photos à nous, différents de bmc-007. Couverture tête, croquis longevite, jauge CORTISOL. Élément Calyra (slide 8, premier A tier) « A Mediterranean Plate » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : aliments ultra-transformés et mortalité, revue de méta-analyses sur environ 9,9 millions de personnes (Lane et al., BMJ 2024) ; aucun niveau d’alcool sans risque (OMS, déclaration de janvier 2023) ; renforcement musculaire de 30 à 60 min par semaine, mortalité −10 à −17 % (Momma et al., BJSM 2022, 16 études) ; jeûne intermittent, pas mieux que des repas classiques pour la perte de poids (Lowe et al., JAMA Internal Medicine 2020, essai TREAT) ; bénévolat, mortalité −24 % (Okun et al., Psychology and Aging 2013) ; propriétaires de chien, mortalité −24 % (Kramer et al., Circulation: CQO 2019, ~3,8 millions de personnes) ; régime méditerranéen, environ −30 % d’événements cardiovasculaires (Estruch et al., NEJM 2018, PREDIMED) ; but dans la vie et mortalité, 6 985 adultes de plus de 50 ans (Alimujiang et al., JAMA Network Open 2019) ; capacité cardiorespiratoire et mortalité, 122 007 patients (Mandsager et al., JAMA Network Open 2018). Rien de médical, aucun chiffre promis.",
- "banque": {},
+ "banque": {
+  "images/banque/lv-ultra.jpg": "c1a869a4-7601-4eba-bd4b-fb9a60ce5f12",
+  "images/banque/lv-alcool.jpg": "29960393-d38a-4d20-bd5b-e77e90b87efe",
+  "images/banque/lv-force.jpg": "0ba801b5-78b0-406c-b3bb-3f2b68d82bfe",
+  "images/banque/lv-jeune.jpg": "4029de8c-79a2-48b1-939f-cdfc78d15521",
+  "images/banque/lv-benevolat.jpg": "02213e75-48d7-4ceb-b0b3-05742073d149",
+  "images/banque/lv-chien.jpg": "08a2703e-f78b-4887-9bf5-d09347089b10",
+  "images/banque/lv-repas.jpg": "be8030c0-4f41-4f51-80b5-69611ae14492",
+  "images/banque/lv-but.jpg": "19c14655-e655-4787-8f22-c9ff67488b1a",
+  "images/banque/lv-cardio.jpg": "010be0ee-6a13-47a2-85d2-b67022149dcf"
+ },
  "slides": [
   {
    "type": "couverture",
@@ -58,7 +68,7 @@
    },
    "sr": {
     "lignes": [
-     "Tierlista Dugovečnosti",
+     "Dug Život Tierlista",
      "*Optimalno* Zdravlje"
     ],
     "note": "(Naučno zasnovano)"
@@ -72,7 +82,7 @@
    },
    "de": {
     "lignes": [
-     "Langlebigkeit Tierlist",
+     "Langlebig Tierlist",
      "*Optimal* Gesund"
     ],
     "note": "(Wissenschaftlich belegt)"
@@ -215,7 +225,7 @@
    "type": "tier",
    "photo": "images/banque/lv-force.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.6
    },
    "en": {
     "tier": "D",
@@ -278,7 +288,7 @@
    "type": "tier",
    "photo": "images/banque/lv-jeune.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.95
    },
    "en": {
     "tier": "C",
@@ -335,7 +345,8 @@
      "Kısa bir zaman aralığında yemek bazılarının daha az yemesine yardım eder, ama bir ABD çalışmasında kilo vermede normal öğünleri geçemedi.",
      "Zaman aralığı tabağa ne koyduğundan daha az önemli."
     ]
-   }
+   },
+   "format": "carre"
   },
   {
    "type": "tier",
@@ -404,7 +415,7 @@
    "type": "tier",
    "photo": "images/banque/lv-chien.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.6
    },
    "en": {
     "tier": "B",
@@ -594,7 +605,7 @@
    "type": "tier",
    "photo": "images/banque/lv-cardio.jpg",
    "cadrage": {
-    "y": 0.5
+    "y": 0.55
    },
    "en": {
     "tier": "S",

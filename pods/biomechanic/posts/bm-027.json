@@ -1,0 +1,657 @@
+{
+ "id": "bm-027",
+ "source": {
+  "url": "https://www.tiktok.com/@thebiomechanic/photo/7701732296717536534",
+  "vues": 97700,
+  "publie_le": "2026-10-28",
+  "accroche": "Longevity Tierlist For Optimal Health (Science based)"
+ },
+ "titre": {
+  "en": "longevity tierlist for optimal health",
+  "it": "tierlist della longevità per la salute",
+  "hu": "hosszú élet tierlist az egészségért",
+  "sr": "tierlista dugovečnosti za zdravlje",
+  "ro": "tierlist longevitate pentru sănătate",
+  "de": "langlebigkeit tierlist für deine gesundheit",
+  "tr": "sağlık için uzun ömür tier listesi"
+ },
+ "legendes": {
+  "en": "what are you doing to live longer? ⏳ #longevity #health #biohacking #biology #wellness",
+  "it": "cosa fai per vivere più a lungo? ⏳ #longevità #salute #biohacking #biologia #benessere",
+  "hu": "mit teszel a hosszabb életért? ⏳ #hosszúélet #egészség #biohacking #biológia #wellness",
+  "sr": "šta radiš da živiš duže? ⏳ #dugovečnost #zdravlje #biohacking #biologija #wellness",
+  "ro": "ce faci ca să trăiești mai mult? ⏳ #longevitate #sănătate #biohacking #biologie #wellness",
+  "de": "was tust du, um länger zu leben? ⏳ #langlebigkeit #gesundheit #biohacking #biologie #wellness",
+  "tr": "daha uzun yaşamak için ne yapıyorsun? ⏳ #uzunömür #sağlık #biohacking #biyoloji #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 10/12 (règle du 6/12, ROUTINE 4.4) de son « Longevity Tierlist For Optimal Health (Science based) » (97,7 k vues, 28/10, 10 slides), jamais refait en remake (seulement en full test : bmc-007). Pas de type_bleo : le lien du post en source. 10 slides comme lui ; éléments, textes et photos à nous, différents de bmc-007. Couverture tête, croquis longevite, jauge CORTISOL. Élément Calyra (slide 8, premier A tier) « A Mediterranean Plate » : photo de repas de la banque, sans logo, l’appli citée une fois avec le mot appli, calories et protéines estimées (pods/CALYRA.md). Faits : aliments ultra-transformés et mortalité, revue de méta-analyses sur environ 9,9 millions de personnes (Lane et al., BMJ 2024) ; aucun niveau d’alcool sans risque (OMS, déclaration de janvier 2023) ; renforcement musculaire de 30 à 60 min par semaine, mortalité −10 à −17 % (Momma et al., BJSM 2022, 16 études) ; jeûne intermittent, pas mieux que des repas classiques pour la perte de poids (Lowe et al., JAMA Internal Medicine 2020, essai TREAT) ; bénévolat, mortalité −24 % (Okun et al., Psychology and Aging 2013) ; propriétaires de chien, mortalité −24 % (Kramer et al., Circulation: CQO 2019, ~3,8 millions de personnes) ; régime méditerranéen, environ −30 % d’événements cardiovasculaires (Estruch et al., NEJM 2018, PREDIMED) ; but dans la vie et mortalité, 6 985 adultes de plus de 50 ans (Alimujiang et al., JAMA Network Open 2019) ; capacité cardiorespiratoire et mortalité, 122 007 patients (Mandsager et al., JAMA Network Open 2018). Rien de médical, aucun chiffre promis.",
+ "banque": {},
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/longevite.jpg",
+   "en": {
+    "lignes": [
+     "Longevity Tierlist",
+     "For *Optimal* Health"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Longevità",
+     "Salute *Ottimale*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Hosszú Élet Tierlist",
+     "*Optimális* Egészség"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Dugovečnosti",
+     "*Optimalno* Zdravlje"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Longevitate",
+     "Sănătate *Optimă*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Langlebigkeit Tierlist",
+     "*Optimal* Gesund"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Uzun Ömür Tierlist",
+     "*Optimal* Sağlık"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-ultra.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Ultra-Processed Food Every Day",
+    "paragraphes": [
+     "In a large review covering nearly 10 million people, diets high in ultra-processed food were linked to a higher risk of early death.",
+     "Not every packaged food is bad, but most of your plate should look like real food."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Cibo Ultra-Processato Ogni Giorno",
+    "paragraphes": [
+     "In una grande revisione su quasi 10 milioni di persone, le diete ricche di cibo ultra-processato erano legate a un rischio più alto di morte precoce.",
+     "Non tutto il cibo confezionato è cattivo, ma la maggior parte del piatto dovrebbe sembrare cibo vero."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Ultrafeldolgozott Étel Minden Nap",
+    "paragraphes": [
+     "Egy közel 10 millió embert felölelő nagy áttekintésben az ultrafeldolgozott ételekben gazdag étrend a korai halál nagyobb kockázatával járt.",
+     "Nem minden csomagolt étel rossz, de a tányérod nagy része nézzen ki igazi ételnek."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Ultra-Prerađena Hrana Svaki Dan",
+    "paragraphes": [
+     "U velikom pregledu na skoro 10 miliona ljudi, ishrana bogata ultra-prerađenom hranom bila je povezana sa većim rizikom od prerane smrti.",
+     "Nije sva pakovana hrana loša, ali veći deo tanjira treba da liči na pravu hranu."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Mâncare Ultraprocesată în Fiecare Zi",
+    "paragraphes": [
+     "Într-o analiză amplă pe aproape 10 milioane de oameni, dietele bogate în mâncare ultraprocesată au fost legate de un risc mai mare de deces prematur.",
+     "Nu toată mâncarea ambalată e rea, dar cea mai mare parte din farfurie ar trebui să arate a mâncare adevărată."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Täglich Hochverarbeitetes Essen",
+    "paragraphes": [
+     "In einer großen Übersicht mit fast 10 Millionen Menschen ging viel hochverarbeitetes Essen mit einem höheren Risiko eines frühen Todes einher.",
+     "Nicht jedes verpackte Essen ist schlecht, aber der Großteil deines Tellers sollte nach echtem Essen aussehen."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Her Gün Ultra İşlenmiş Gıda",
+    "paragraphes": [
+     "Yaklaşık 10 milyon kişiyi kapsayan büyük bir derlemede, ultra işlenmiş gıdadan zengin beslenme erken ölüm riskinde artışla ilişkiliydi.",
+     "Her paketli gıda kötü değil, ama tabağının çoğu gerçek yemek gibi görünmeli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-alcool.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Heavy Drinking",
+    "paragraphes": [
+     "The World Health Organization says no level of drinking is safe for health, and heavy drinking cuts years off a life.",
+     "If you drink, keep it rare and small. Your 70-year-old self will notice."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Bere Molto",
+    "paragraphes": [
+     "L'Organizzazione mondiale della sanità dice che nessuna quantità di alcol è sicura per la salute, e bere molto toglie anni di vita.",
+     "Se bevi, fallo di rado e poco. Il te stesso di 70 anni se ne accorgerà."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Sok Alkohol",
+    "paragraphes": [
+     "Az Egészségügyi Világszervezet szerint nincs biztonságos alkoholmennyiség, a sok ivás pedig éveket vesz el az életből.",
+     "Ha iszol, ritkán és keveset. A 70 éves önmagad észre fogja venni."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Mnogo Alkohola",
+    "paragraphes": [
+     "Svetska zdravstvena organizacija kaže da nijedna količina alkohola nije bezbedna, a teško pijenje skraćuje život za godine.",
+     "Ako piješ, retko i malo. Ti sa 70 godina ćeš to primetiti."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Mult Alcool",
+    "paragraphes": [
+     "Organizația Mondială a Sănătății spune că nicio cantitate de alcool nu e sigură, iar băutul mult taie ani din viață.",
+     "Dacă bei, rar și puțin. Tu cel de 70 de ani vei observa."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Viel Alkohol",
+    "paragraphes": [
+     "Die Weltgesundheitsorganisation sagt, keine Menge Alkohol ist gesundheitlich sicher, und viel Trinken kostet Lebensjahre.",
+     "Wenn du trinkst, dann selten und wenig. Dein 70-jähriges Ich wird es merken."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Çok Alkol",
+    "paragraphes": [
+     "Dünya Sağlık Örgütü'ne göre sağlık için güvenli bir alkol miktarı yok, çok içmek de ömürden yıllar götürür.",
+     "İçiyorsan seyrek ve az iç. 70 yaşındaki halin bunu fark edecek."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-force.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Never Training Strength",
+    "paragraphes": [
+     "In a review of 16 studies, 30 to 60 minutes of muscle training a week was linked to a 10 to 17% lower risk of early death.",
+     "Cardio alone leaves muscle on the table, and muscle keeps you independent as you age."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Mai Allenare la Forza",
+    "paragraphes": [
+     "In una revisione di 16 studi, 30-60 minuti di allenamento muscolare a settimana erano legati a un rischio di morte precoce più basso del 10-17%.",
+     "Solo cardio lascia indietro i muscoli, e i muscoli ti tengono indipendente con l'età."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Soha Nem Erősíteni",
+    "paragraphes": [
+     "16 kutatás áttekintésében heti 30–60 perc izomerősítés 10–17%-kal kisebb korai halálozási kockázattal járt.",
+     "A kardió egyedül nem épít izmot, pedig az izom tart önállónak idősebb korban."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Nikad Trening Snage",
+    "paragraphes": [
+     "U pregledu 16 studija, 30 do 60 minuta treninga mišića nedeljno bilo je povezano sa 10 do 17% manjim rizikom od prerane smrti.",
+     "Samo kardio ostavlja mišiće po strani, a mišići te drže samostalnim kako stariš."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Niciodată Antrenament de Forță",
+    "paragraphes": [
+     "Într-o analiză a 16 studii, 30–60 de minute de antrenament muscular pe săptămână au fost legate de un risc de deces prematur cu 10–17% mai mic.",
+     "Doar cardio lasă mușchii deoparte, iar mușchii te țin independent pe măsură ce îmbătrânești."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Nie Krafttraining",
+    "paragraphes": [
+     "In einer Übersicht von 16 Studien gingen 30 bis 60 Minuten Muskeltraining pro Woche mit einem 10 bis 17 % geringeren Risiko eines frühen Todes einher.",
+     "Nur Ausdauer lässt Muskeln liegen, und Muskeln halten dich im Alter selbstständig."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Hiç Kuvvet Antrenmanı Yapmamak",
+    "paragraphes": [
+     "16 çalışmanın derlemesinde haftada 30-60 dakika kas antrenmanı, erken ölüm riskinde %10-17 düşüşle ilişkiliydi.",
+     "Sadece kardiyo kası ihmal eder, oysa kas yaşlandıkça seni bağımsız tutar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-jeune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Intermittent Fasting",
+    "paragraphes": [
+     "Eating in a short window helps some people eat less, but in a US trial it didn't beat regular meals for weight loss.",
+     "The window matters less than what goes on the plate."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Digiuno Intermittente",
+    "paragraphes": [
+     "Mangiare in una finestra breve aiuta alcuni a mangiare meno, ma in uno studio americano non ha battuto i pasti normali per perdere peso.",
+     "Conta meno la finestra di cosa c'è nel piatto."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Időszakos Böjt",
+    "paragraphes": [
+     "A rövid étkezési ablak segít néhány embernek kevesebbet enni, de egy amerikai vizsgálatban nem vert rá a szokásos étkezésekre fogyásban.",
+     "Az ablak kevésbé számít, mint az, ami a tányérra kerül."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Povremeni Post",
+    "paragraphes": [
+     "Jedenje u kratkom vremenskom prozoru nekima pomaže da jedu manje, ali u američkoj studiji nije pobedilo redovne obroke u mršavljenju.",
+     "Prozor je manje bitan od onoga što je na tanjiru."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Post Intermitent",
+    "paragraphes": [
+     "Mâncatul într-o fereastră scurtă îi ajută pe unii să mănânce mai puțin, dar într-un studiu american nu a bătut mesele obișnuite la slăbit.",
+     "Fereastra contează mai puțin decât ce ajunge în farfurie."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Intervallfasten",
+    "paragraphes": [
+     "In einem kurzen Zeitfenster zu essen hilft manchen, weniger zu essen, doch in einer US-Studie schlug es normale Mahlzeiten beim Abnehmen nicht.",
+     "Das Zeitfenster zählt weniger als das, was auf dem Teller liegt."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Aralıklı Oruç",
+    "paragraphes": [
+     "Kısa bir zaman aralığında yemek bazılarının daha az yemesine yardım eder, ama bir ABD çalışmasında kilo vermede normal öğünleri geçemedi.",
+     "Zaman aralığı tabağa ne koyduğundan daha az önemli."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-benevolat.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Volunteering",
+    "paragraphes": [
+     "In a review of studies on older adults, people who volunteered had about a 24% lower risk of early death.",
+     "Purpose, people and movement, all in one habit."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Volontariato",
+    "paragraphes": [
+     "In una revisione di studi su adulti più anziani, chi faceva volontariato aveva un rischio di morte precoce più basso di circa il 24%.",
+     "Uno scopo, le persone e il movimento, tutto in un'abitudine."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Önkéntesség",
+    "paragraphes": [
+     "Idősebb felnőttekről szóló kutatások áttekintésében az önkénteseknél kb. 24%-kal kisebb volt a korai halál kockázata.",
+     "Cél, emberek és mozgás, egyetlen szokásban."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Volontiranje",
+    "paragraphes": [
+     "U pregledu studija o starijim odraslima, oni koji su volontirali imali su oko 24% manji rizik od prerane smrti.",
+     "Smisao, ljudi i kretanje, sve u jednoj navici."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Voluntariat",
+    "paragraphes": [
+     "Într-o analiză a studiilor pe adulți mai în vârstă, cei care făceau voluntariat aveau un risc de deces prematur cu aproximativ 24% mai mic.",
+     "Scop, oameni și mișcare, toate într-un singur obicei."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Ehrenamt",
+    "paragraphes": [
+     "In einer Übersicht über Studien mit älteren Erwachsenen hatten Ehrenamtliche ein etwa 24 % geringeres Risiko eines frühen Todes.",
+     "Sinn, Menschen und Bewegung in einer Gewohnheit."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Gönüllülük",
+    "paragraphes": [
+     "Yaşlı yetişkinler üzerine çalışmaların derlemesinde gönüllülük yapanların erken ölüm riski yaklaşık %24 daha düşüktü.",
+     "Amaç, insanlar ve hareket, hepsi tek bir alışkanlıkta."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-chien.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Owning A Dog",
+    "paragraphes": [
+     "In a review of nearly 4 million people, dog owners had a 24% lower risk of dying from any cause.",
+     "Two walks a day, every day, whatever the weather."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Avere un Cane",
+    "paragraphes": [
+     "In una revisione su quasi 4 milioni di persone, chi aveva un cane aveva un rischio di morte per qualsiasi causa più basso del 24%.",
+     "Due passeggiate al giorno, ogni giorno, con qualsiasi tempo."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kutyatartás",
+    "paragraphes": [
+     "Egy közel 4 millió embert vizsgáló áttekintésben a kutyatartók halálozási kockázata 24%-kal volt kisebb.",
+     "Napi két séta, minden nap, bármilyen időben."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Imati Psa",
+    "paragraphes": [
+     "U pregledu na skoro 4 miliona ljudi, vlasnici pasa imali su 24% manji rizik od smrti iz bilo kog razloga.",
+     "Dve šetnje dnevno, svaki dan, po svakom vremenu."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Să Ai un Câine",
+    "paragraphes": [
+     "Într-o analiză pe aproape 4 milioane de oameni, cei cu câine aveau un risc de deces din orice cauză cu 24% mai mic.",
+     "Două plimbări pe zi, în fiecare zi, pe orice vreme."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Einen Hund Haben",
+    "paragraphes": [
+     "In einer Übersicht mit fast 4 Millionen Menschen hatten Hundebesitzer ein um 24 % geringeres Sterberisiko.",
+     "Zwei Spaziergänge am Tag, jeden Tag, bei jedem Wetter."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Köpek Sahibi Olmak",
+    "paragraphes": [
+     "Yaklaşık 4 milyon kişilik bir derlemede köpek sahiplerinin herhangi bir nedenle ölüm riski %24 daha düşüktü.",
+     "Günde iki yürüyüş, her gün, her havada."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/lv-repas.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Mediterranean Plate",
+    "paragraphes": [
+     "Eating the Mediterranean way, with olive oil, fish, beans and vegetables, cut heart attacks and strokes by about 30% in a large Spanish trial.",
+     "I snap my plates with the Calyra app: it estimates the calories and protein, so I keep the olive oil and the portions right."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Un Piatto Mediterraneo",
+    "paragraphes": [
+     "Mangiare alla mediterranea, con olio d'oliva, pesce, legumi e verdure, ha ridotto infarti e ictus di circa il 30% in un grande studio spagnolo.",
+     "Fotografo i miei piatti con l'app Calyra: stima calorie e proteine, così tengo giusti l'olio e le porzioni."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Mediterrán Tányér",
+    "paragraphes": [
+     "A mediterrán étkezés olívaolajjal, hallal, hüvelyesekkel és zöldséggel kb. 30%-kal csökkentette az infarktust és a stroke-ot egy nagy spanyol vizsgálatban.",
+     "Lefotózom a tányérjaimat a Calyra alkalmazással: megbecsüli a kalóriát és a fehérjét, így az olaj és az adag is rendben marad."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Mediteranski Tanjir",
+    "paragraphes": [
+     "Mediteranska ishrana, sa maslinovim uljem, ribom, mahunarkama i povrćem, smanjila je infarkte i moždane udare za oko 30% u velikoj španskoj studiji.",
+     "Slikam tanjire aplikacijom Calyra: proceni kalorije i proteine, pa držim ulje i porcije kako treba."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Farfurie Mediteraneană",
+    "paragraphes": [
+     "Alimentația mediteraneană, cu ulei de măsline, pește, leguminoase și legume, a redus infarctele și accidentele vasculare cu aproximativ 30% într-un mare studiu spaniol.",
+     "Îmi fotografiez farfuriile cu aplicația Calyra: estimează caloriile și proteinele, așa țin uleiul și porțiile cum trebuie."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Mediterraner Teller",
+    "paragraphes": [
+     "Mediterran essen, mit Olivenöl, Fisch, Hülsenfrüchten und Gemüse, senkte Herzinfarkte und Schlaganfälle in einer großen spanischen Studie um etwa 30 %.",
+     "Ich fotografiere meine Teller mit der Calyra-App: Sie schätzt Kalorien und Eiweiß, so passen Öl und Portionen."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Akdeniz Tabağı",
+    "paragraphes": [
+     "Zeytinyağı, balık, baklagil ve sebzeyle Akdeniz usulü beslenme, büyük bir İspanyol çalışmasında kalp krizi ve felci yaklaşık %30 azalttı.",
+     "Tabaklarımı Calyra uygulamasıyla fotoğraflarım: kaloriyi ve proteini tahmin eder, yağı da porsiyonu da dengede tutarım."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-but.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "A",
+    "nom": "A Sense Of Purpose",
+    "paragraphes": [
+     "In a US study of nearly 7,000 adults over 50, those with the strongest sense of purpose were less likely to die during follow-up.",
+     "Something to get up for in the morning is a health habit too."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Uno Scopo nella Vita",
+    "paragraphes": [
+     "In uno studio americano su quasi 7.000 adulti over 50, chi aveva il senso di scopo più forte aveva meno probabilità di morire durante il periodo di osservazione.",
+     "Avere un motivo per alzarsi al mattino è anche un'abitudine di salute."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Életcél",
+    "paragraphes": [
+     "Egy közel 7000, 50 év feletti amerikai felnőttet követő kutatásban a legerősebb életcéllal rendelkezők közül kevesebben haltak meg.",
+     "Ha van miért felkelned reggel, az is egészséges szokás."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Osećaj Svrhe",
+    "paragraphes": [
+     "U američkoj studiji na skoro 7.000 odraslih preko 50 godina, oni sa najjačim osećajem svrhe ređe su umirali tokom praćenja.",
+     "Imati razlog da ustaneš ujutru je takođe zdrava navika."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Un Scop în Viață",
+    "paragraphes": [
+     "Într-un studiu american pe aproape 7.000 de adulți peste 50 de ani, cei cu cel mai puternic simț al scopului au murit mai rar în perioada urmărită.",
+     "Să ai un motiv să te trezești dimineața e și el un obicei sănătos."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Lebenssinn",
+    "paragraphes": [
+     "In einer US-Studie mit fast 7.000 Erwachsenen über 50 starben die mit dem stärksten Lebenssinn seltener im Beobachtungszeitraum.",
+     "Einen Grund zum Aufstehen zu haben, ist auch eine Gesundheitsgewohnheit."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Bir Amaç Duygusu",
+    "paragraphes": [
+     "50 yaş üstü yaklaşık 7.000 yetişkinle yapılan bir ABD çalışmasında en güçlü amaç duygusuna sahip olanların takip süresince ölme ihtimali daha düşüktü.",
+     "Sabah kalkmak için bir nedenin olması da sağlıklı bir alışkanlık."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/lv-cardio.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "High Cardio Fitness",
+    "paragraphes": [
+     "In 122,000 patients tested on a treadmill, low fitness was linked to a higher risk of death than smoking or diabetes.",
+     "Your aerobic fitness can be trained at any age. It's the best number to improve."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Alta Forma Cardio",
+    "paragraphes": [
+     "Su 122.000 pazienti testati sul tapis roulant, una forma fisica bassa era legata a un rischio di morte più alto di fumo o diabete.",
+     "La forma aerobica si allena a ogni età. È il numero migliore da migliorare."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Magas Állóképesség",
+    "paragraphes": [
+     "122 000 futópadon tesztelt betegnél az alacsony állóképesség nagyobb halálozási kockázattal járt, mint a dohányzás vagy a cukorbetegség.",
+     "Az aerob állóképesség bármely korban fejleszthető. Ez a legjobb szám, amin javíthatsz."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Visoka Kardio Kondicija",
+    "paragraphes": [
+     "Kod 122.000 pacijenata testiranih na traci, loša kondicija bila je povezana sa većim rizikom od smrti nego pušenje ili dijabetes.",
+     "Aerobna kondicija se trenira u svakom uzrastu. To je najbolji broj za poboljšanje."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Condiție Cardio Ridicată",
+    "paragraphes": [
+     "La 122.000 de pacienți testați pe bandă, condiția fizică slabă a fost legată de un risc de deces mai mare decât fumatul sau diabetul.",
+     "Condiția aerobă se antrenează la orice vârstă. E cel mai bun număr de îmbunătățit."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Hohe Ausdauerfitness",
+    "paragraphes": [
+     "Bei 122.000 auf dem Laufband getesteten Patienten ging geringe Fitness mit einem höheren Sterberisiko einher als Rauchen oder Diabetes.",
+     "Ausdauer lässt sich in jedem Alter trainieren. Es ist die beste Zahl zum Verbessern."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yüksek Kardiyo Kondisyonu",
+    "paragraphes": [
+     "Koşu bandında test edilen 122.000 hastada düşük kondisyon, sigara veya diyabetten daha yüksek ölüm riskiyle ilişkiliydi.",
+     "Aerobik kondisyon her yaşta geliştirilebilir. İyileştirilecek en iyi sayı bu."
+    ]
+   }
+  }
+ ]
+}

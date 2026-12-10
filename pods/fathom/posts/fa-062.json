@@ -22,7 +22,8 @@
   "sl": "3 življenjske veščine, ki te jih nihče ne nauči",
   "sr": "3 životne veštine koje te niko ne uči",
   "sv": "3 livskunskaper som ingen lär dig",
-  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi"
+  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi",
+  "pt": "3 competências que ninguém te ensina"
  },
  "legendes": {
   "en": "3 Life Skills Nobody Teaches You #lifeskills #learnontiktok #adulting",
@@ -45,13 +46,14 @@
   "sl": "3 življenjske veščine, ki te jih nihče ne nauči #veščine #osebnarast #učenje",
   "sr": "3 životne veštine koje te niko ne uči #veštine #ličnirazvoj #učenje",
   "sv": "3 livskunskaper som ingen lär dig #färdigheter #självutveckling #lärande",
-  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi #beceriler #kişiselgelişim #öğrenme"
+  "tr": "Kimsenin sana öğretmediği 3 hayat becerisi #beceriler #kişiselgelişim #öğrenme",
+  "pt": "3 competências que ninguém te ensina #desenvolvimentopessoal #aprendernotiktok #curiosidade"
  },
  "musique": {
   "titre": "audio originale",
   "url": "https://www.tiktok.com/music/audio-originale-7637183379980471062"
  },
- "notes": "cta A. Full test (jauge BLEO du 12/11) : accroche neuve au format liste de @fathom0g (« 3 Life Skills Nobody Teaches You »), jamais faite chez nous. Étapes : riz, chemise, Sophia, couteau. Langues des comptes du label (en, fr, es, de, it, pt-BR, es-419), vidéos natives par langue. 03/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (règle du 02/12) ; vidéos natives sauf, en anglais : hr couteau; sl riz, couteau; sr couteau.",
+ "notes": "cta A. Full test (jauge BLEO du 12/11) : accroche neuve au format liste de @fathom0g (« 3 Life Skills Nobody Teaches You »), jamais faite chez nous. Étapes : riz, chemise, Sophia, couteau. Langues des comptes du label (en, fr, es, de, it, pt-BR, es-419), vidéos natives par langue. 03/12 : ajouté en cs, et, fi, hr, hu, lt, nl, no, pl, ro, sl, sr, sv, tr (règle du 02/12) ; vidéos natives sauf, en anglais : hr couteau; sl riz, couteau; sr couteau. 10/12 : ajouté en pt ; vidéos natives.",
  "slides": [
   {
    "type": "couverture",
@@ -424,6 +426,23 @@
       }
      ]
     ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "3 COMPETÊNCIAS",
+       "bronze": true
+      }
+     ],
+     "QUE NINGUÉM",
+     [
+      {
+       "t": "TE ENSINA",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -741,6 +760,21 @@
      "date": "12 yıl önce",
      "duree": "2:04",
      "avatar": "https://yt3.ggpht.com/tX0tJPs42-5_5cy9RbtEDs90jzkQuKvgWO3Hj-lzIG8aQdtME1ffs1jloPkNzBtFDZ0GNqY0rA=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "COZINHA ARROZ",
+     "PERFEITO"
+    ],
+    "video": {
+     "id": "EFz0NP7CO3I",
+     "titre": "Como fazer arroz / Cozinhando com Técnica - EP 01",
+     "chaine": "Chef João Vieira",
+     "vues": "141 mil visualizações",
+     "date": "há 1 mês",
+     "duree": "6:58",
+     "avatar": "https://yt3.ggpht.com/tukZJV3ABc4ZVc-NKJf9i8zXgXzk_mVRhOfFgrd3bUaJ6EPe_nY-KGIVPu_Ot1OdihnUUDT7ZXs=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1060,6 +1094,21 @@
      "duree": "2:07",
      "avatar": "https://yt3.ggpht.com/IdixDFIZLwUdq0ehR6KxdYTm0yY6jG-yk0MKdVZsv9UsWYmgZ-r18q4CPILZVf0biab6oNo=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt": {
+    "titre": [
+     "PASSA UMA CAMISA",
+     "A FERRO"
+    ],
+    "video": {
+     "id": "PzYcR5J_j-Q",
+     "titre": "Como passar uma Camisa Social",
+     "chaine": "ComoFaz",
+     "vues": "1,3 mi visualizações",
+     "date": "há 12 anos",
+     "duree": "3:30",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrRFChgBJWc483czaegWXUGNjhv6_ImWYAnTA87PMnc2w=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1335,6 +1384,19 @@
      "texte": [
       "her gün yeni bir şey öğren,",
       "5 dakikada."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "APRENDE",
+     "ALGO NOVO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo novo todos os dias,",
+      "em 5 minutos."
      ]
     }
    }
@@ -1654,6 +1716,21 @@
      "date": "5 yıl önce",
      "duree": "1:38",
      "avatar": "https://yt3.ggpht.com/kLvs7NYpHUxzGvI5BBFr1tnyCL3RETweaetaoGKvF-hLVPNb1-l7pBR8aU7WGLkattZ9-duGEw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "AFIA",
+     "UMA FACA"
+    ],
+    "video": {
+     "id": "T__ZQZOzvow",
+     "titre": "Como afiar uma faca com pedra simples",
+     "chaine": "Beck Facas",
+     "vues": "609 mil visualizações",
+     "date": "há 6 anos",
+     "duree": "8:00",
+     "avatar": "https://yt3.ggpht.com/DGMfobVYx6XobdXOmvV39RPwSmhXFbCNkOhg_YCiNEged7oEwR72l6GWTXQWrgnhGLqVRBpQbRE=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

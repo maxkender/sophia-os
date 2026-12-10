@@ -1,0 +1,129 @@
+{
+ "id": "fa-117",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/photo/7705094041926438166",
+  "vues": 20000
+ },
+ "titre": {
+  "en": "10/10 Hobbies That Make You More Attractive"
+ },
+ "legendes": {
+  "en": "10/10 Hobbies That Make You More Attractive #learnontiktok #goviral #selfmastery"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7541284794651527966"
+ },
+ "notes": "cta A, Sophia en 3e étape. Remake (voie 2, sans type_bleo) d'un post prouvé de @fathom0g (« 10/10 Hobbies That Make You More Attractive », 20 k vues, 06/11 ; leur 1er loisir « Become More Intelligent » devient la carte Sophia, placée en 3e étape, 5 étapes comme chez eux). Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "HOBBIES THAT MAKE",
+     [
+      {
+       "t": "YOU MORE ATTRACTIVE",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "START",
+     "WORKING OUT"
+    ],
+    "video": {
+     "id": "06pfVDDvV48",
+     "titre": "Research Reveals How Much Time You Should Spend Working Out",
+     "chaine": "The Infographics Show",
+     "vues": "322K views",
+     "date": "2 years ago",
+     "duree": "3:51:05",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "PUBLIC",
+     "SPEAKING"
+    ],
+    "video": {
+     "id": "-FOCpMAww28",
+     "titre": "TED's secret to great public speaking | Chris Anderson | TED",
+     "chaine": "TED",
+     "vues": "3.7M views",
+     "date": "10 years ago",
+     "duree": "7:57",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "BECOME MORE",
+     "INTELLIGENT"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "learn something new every day,",
+      "in 5 minutes."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "COOKING",
+     "AND BAKING"
+    ],
+    "video": {
+     "id": "zhI7bQyTmHw",
+     "titre": "Learn To Cook In Less Than 1 Hour",
+     "chaine": "Nick DiGiovanni",
+     "vues": "21M views",
+     "date": "3 years ago",
+     "duree": "59:59",
+     "avatar": "https://yt3.ggpht.com/CofMW7AEzKvJogOyUg6_k_H0_jlaa4y2yC0mm-cbjvEpAv_IdOTxttHMIDFM3bD_pM6BBzS4Y44=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "TRAVELLING"
+    ],
+    "video": {
+     "id": "zbkq2na9fHY",
+     "titre": "solo travel will change your life",
+     "chaine": "Joshua Paine",
+     "vues": "876K views",
+     "date": "3 months ago",
+     "duree": "22:02",
+     "avatar": "https://yt3.ggpht.com/2RGY-6IQzOqgCroUaoQSOc5_jckCxBAHb2tXUeKfDUELxAzP4ZpQhtPPYRM4gk8jiaGymkrYFw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

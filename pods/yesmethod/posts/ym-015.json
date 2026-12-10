@@ -1,0 +1,637 @@
+{
+ "id": "ym-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+  "vues": 89500,
+  "publie_le": "2026-10-22",
+  "accroche": "Calories low-high in the new Greggs Christmas menu"
+ },
+ "titre": {
+  "en": "Calories low-high in a bakery’s new Christmas menu",
+  "hu": "Kalóriák növekvő sorrendben egy pékség új karácsonyi menüjében",
+  "sr": "Kalorije od najmanje do najviše u novom božićnom meniju pekare",
+  "it": "Calorie in ordine crescente nel nuovo menu di Natale di una panetteria",
+  "ro": "Calorii în ordine crescătoare în noul meniu de Crăciun al unei brutării",
+  "pt-BR": "Calorias em ordem crescente no novo cardápio de Natal de uma padaria",
+  "tr": "Bir fırının yeni Noel menüsü, kaloriye göre sıralı"
+ },
+ "legendes": {
+  "en": "Which one are you having first? 🎄\n\n#christmasfood #caloriedeficit #lowcalorie #festivefood #weightlossjourney",
+  "hu": "Melyikkel kezded? 🎄\n\n#karacsony #kaloriadeficit #alacsonykaloria #unnepietelek #fogyas",
+  "sr": "Šta prvo probaš? 🎄\n\n#bozic #kalorijskideficit #niskokalorično #prazničnahrana #mrsavljenje",
+  "it": "Quale assaggi per primo? 🎄\n\n#natale #deficitcalorico #pochecalorie #cibodellefeste #dimagrire",
+  "ro": "Cu ce începi? 🎄\n\n#craciun #deficitcaloric #puținecalorii #mancaredesarbatori #slabire",
+  "pt-BR": "Qual você prova primeiro? 🎄\n\n#natal #deficitcalorico #poucascalorias #comidadefestas #emagrecimento",
+  "tr": "İlk hangisini deniyorsun? 🎄\n\n#yılbaşı #kaloriaçığı #düşükkalori #yılbaşıyemekleri #zayıflama"
+ },
+ "musique": {
+  "titre": "It's Beginning to Look a Lot like Christmas",
+  "url": "https://www.tiktok.com/music/it-s-beginning-to-look-a-lot-like-christmas-6753170535640729601"
+ },
+ "notes": "Post prouvé (règle du 6/12, et du 9/12 : tous les posts, marques comprises) : « Calories low-high in the new Greggs Christmas menu » (90 k, 22/10/2026), ses 7 slides. Remake SANS IA : ses photos gardées, l’enseigne floutée (vitrine, affiches, gobelet), sans aucun nom d’enseigne dans le texte (« a bakery’s new Christmas menu »), ses noms de plats et ses calories gardés. Ajoutée en 5e : la slide Calyra sur une autre de ses slides au même rose (images/source/7601460886108114198/1.jpg, son texte effacé).",
+ "images": {
+  "images/source/7699481012006423831/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 1
+  },
+  "images/source/7699481012006423831/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 2
+  },
+  "images/source/7699481012006423831/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 3
+  },
+  "images/source/7699481012006423831/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 4
+  },
+  "images/source/7699481012006423831/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 5
+  },
+  "images/source/7699481012006423831/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 6
+  },
+  "images/source/7699481012006423831/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7699481012006423831",
+   "slide": 7
+  },
+  "images/source/7601460886108114198/1.jpg": {
+   "source": "sa slide (fond rose uni, sous la slide Calyra)",
+   "url": "https://www.tiktok.com/@theyesmethod/photo/7601460886108114198",
+   "slide": 1
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7699481012006423831/1.jpg",
+   "zones": [
+    {
+     "id": "f1",
+     "type": "flou",
+     "box": [
+      370,
+      180,
+      300,
+      250
+     ]
+    },
+    {
+     "id": "f2",
+     "type": "flou",
+     "box": [
+      260,
+      500,
+      220,
+      190
+     ]
+    },
+    {
+     "id": "f3",
+     "type": "flou",
+     "box": [
+      710,
+      420,
+      350,
+      190
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      68,
+      674,
+      938,
+      410
+     ],
+     "taille": 92,
+     "pas": 1.38,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "Calories low-high\nin a bakery’s new\nChristmas menu"
+   },
+   "hu": {
+    "t": "Egy pékség új karácsonyi menüje, kalória szerint"
+   },
+   "sr": {
+    "t": "Novi božićni meni pekare, po kalorijama"
+   },
+   "it": {
+    "t": "Il nuovo menu di Natale di una panetteria, per calorie"
+   },
+   "ro": {
+    "t": "Noul meniu de Crăciun al unei brutării, după calorii"
+   },
+   "pt-BR": {
+    "t": "O novo cardápio de Natal de uma padaria, por calorias"
+   },
+   "tr": {
+    "t": "Bir fırının yeni Noel menüsü, kaloriye göre"
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/2.jpg",
+   "zones": [
+    {
+     "id": "f",
+     "type": "flou",
+     "box": [
+      360,
+      730,
+      340,
+      370
+     ]
+    },
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      70,
+      160,
+      600,
+      100
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 940,
+     "aligne": "gauche",
+     "retrait": 20
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      16,
+      1095,
+      1000,
+      110
+     ],
+     "taille": 76,
+     "pas": 1.2,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "n": "Pigs in Blankets",
+    "k": "233 kcal"
+   },
+   "hu": {
+    "n": "Baconbe tekert kolbászkák",
+    "k": "233 kcal"
+   },
+   "sr": {
+    "n": "Kobasice umotane u slaninu",
+    "k": "233 kcal"
+   },
+   "it": {
+    "n": "Salsicce avvolte nella pancetta",
+    "k": "233 kcal"
+   },
+   "ro": {
+    "n": "Cârnăciori înveliți în bacon",
+    "k": "233 kcal"
+   },
+   "pt-BR": {
+    "n": "Salsichas enroladas no bacon",
+    "k": "233 kcal"
+   },
+   "tr": {
+    "n": "Kokteyl sosisler",
+    "k": "233 kcal"
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/3.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      90,
+      160,
+      600,
+      100
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 940,
+     "aligne": "gauche",
+     "retrait": 20
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      16,
+      1095,
+      1000,
+      110
+     ],
+     "taille": 76,
+     "pas": 1.2,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "n": "Festive Bake",
+    "k": "450 kcal"
+   },
+   "hu": {
+    "n": "Ünnepi leveles táska",
+    "k": "450 kcal"
+   },
+   "sr": {
+    "n": "Praznično lisnato pecivo",
+    "k": "450 kcal"
+   },
+   "it": {
+    "n": "Sfogliatina delle feste",
+    "k": "450 kcal"
+   },
+   "ro": {
+    "n": "Foietaj festiv",
+    "k": "450 kcal"
+   },
+   "pt-BR": {
+    "n": "Folhado de festas",
+    "k": "450 kcal"
+   },
+   "tr": {
+    "n": "Yılbaşı milföyü",
+    "k": "450 kcal"
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/4.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      20,
+      160,
+      700,
+      180
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 700
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      16,
+      1095,
+      1000,
+      110
+     ],
+     "taille": 76,
+     "pas": 1.2,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "n": "Pigs Under Blanket\nToastie",
+    "k": "628 kcal"
+   },
+   "hu": {
+    "n": "Baconos kolbászos melegszendvics",
+    "k": "628 kcal"
+   },
+   "sr": {
+    "n": "Tost sa kobasicama i slaninom",
+    "k": "628 kcal"
+   },
+   "it": {
+    "n": "Toast con salsicce e pancetta",
+    "k": "628 kcal"
+   },
+   "ro": {
+    "n": "Toast cu cârnați și bacon",
+    "k": "628 kcal"
+   },
+   "pt-BR": {
+    "n": "Misto quente de linguiça e bacon",
+    "k": "628 kcal"
+   },
+   "tr": {
+    "n": "Sosisli tost",
+    "k": "628 kcal"
+   }
+  },
+  {
+   "image": "images/source/7601460886108114198/1.jpg",
+   "zones": [
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      16,
+      550,
+      1048,
+      250
+     ]
+    },
+    {
+     "id": "t",
+     "type": "pastille",
+     "box": [
+      16,
+      130,
+      1048,
+      220
+     ],
+     "taille": 70,
+     "pas": 1.24,
+     "largeur": 1040
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      90,
+      420,
+      900,
+      390
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      880,
+      1048,
+      250
+     ],
+     "taille": 52,
+     "pas": 1.36,
+     "largeur": 1000
+    }
+   ],
+   "en": {
+    "t": "How I fit the festive treats in:\nI know what’s on my plate",
+    "b": "I snap my plate in the Calyra app: it estimates the calories, protein, carbs and fat for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "hu": {
+    "t": "Így fér bele az ünnepi nasi: tudom, mi van a tányéromon",
+    "b": "Lefotózom a tányérom a Calyra alkalmazásban: megbecsüli a kalóriát, a fehérjét, a szénhidrátot és a zsírt.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "sr": {
+    "t": "Ovako ukapam praznične poslastice: znam šta mi je na tanjiru",
+    "b": "Slikam tanjir u aplikaciji Calyra: ona mi proceni kalorije, proteine, ugljene hidrate i masti.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "it": {
+    "t": "Così faccio spazio agli sfizi delle feste: so cosa c’è nel piatto",
+    "b": "Fotografo il piatto con l'app Calyra: stima per me calorie, proteine, carboidrati e grassi.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Așa îmi fac loc pentru răsfățurile de sărbători: știu ce am în farfurie",
+    "b": "Îmi fotografiez farfuria în aplicația Calyra: îmi estimează caloriile, proteinele, carbohidrații și grăsimile.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "pt-BR": {
+    "t": "Assim os mimos de festas cabem no meu dia: sei o que tem no meu prato",
+    "b": "Tiro foto do prato no app Calyra: ele estima as calorias, proteínas, carboidratos e gorduras pra mim.",
+    "carte": {
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos"
+    }
+   },
+   "tr": {
+    "t": "Yılbaşı lezzetlerine böyle yer açıyorum: tabağımda ne olduğunu biliyorum",
+    "b": "Tabağımın fotoğrafını Calyra uygulamasında çekiyorum: kaloriyi, proteini, karbonhidratı ve yağı benim için tahmin ediyor.",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/5.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      20,
+      160,
+      700,
+      180
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 700
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      16,
+      1095,
+      1000,
+      110
+     ],
+     "taille": 76,
+     "pas": 1.2,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "n": "Festive Feast\nBaguette",
+    "k": "633 kcal"
+   },
+   "hu": {
+    "n": "Ünnepi bagett",
+    "k": "633 kcal"
+   },
+   "sr": {
+    "n": "Praznični baget",
+    "k": "633 kcal"
+   },
+   "it": {
+    "n": "Baguette delle feste",
+    "k": "633 kcal"
+   },
+   "ro": {
+    "n": "Baghetă festivă",
+    "k": "633 kcal"
+   },
+   "pt-BR": {
+    "n": "Baguete de festas",
+    "k": "633 kcal"
+   },
+   "tr": {
+    "n": "Yılbaşı bageti",
+    "k": "633 kcal"
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/6.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      20,
+      160,
+      700,
+      180
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 700
+    },
+    {
+     "id": "k",
+     "type": "pastille",
+     "box": [
+      16,
+      1095,
+      1000,
+      110
+     ],
+     "taille": 76,
+     "pas": 1.2,
+     "largeur": 900
+    }
+   ],
+   "en": {
+    "n": "Pepperoni Pizza\nwith Hot Honey",
+    "k": "669 kcal"
+   },
+   "hu": {
+    "n": "Pepperonis pizza csípős mézzel",
+    "k": "669 kcal"
+   },
+   "sr": {
+    "n": "Pica sa pepperonijem i ljutim medom",
+    "k": "669 kcal"
+   },
+   "it": {
+    "n": "Pizza al salamino con miele piccante",
+    "k": "669 kcal"
+   },
+   "ro": {
+    "n": "Pizza pepperoni cu miere iute",
+    "k": "669 kcal"
+   },
+   "pt-BR": {
+    "n": "Pizza de pepperoni com mel picante",
+    "k": "669 kcal"
+   },
+   "tr": {
+    "n": "Acı ballı pepperoni pizza",
+    "k": "669 kcal"
+   }
+  },
+  {
+   "image": "images/source/7699481012006423831/7.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      50,
+      160,
+      640,
+      100
+     ],
+     "taille": 70,
+     "pas": 1.18,
+     "largeur": 940,
+     "aligne": "gauche",
+     "retrait": 20
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      16,
+      1070,
+      1048,
+      250
+     ],
+     "taille": 68,
+     "pas": 1.22,
+     "largeur": 980
+    }
+   ],
+   "en": {
+    "n": "Festive Flatbread",
+    "b": "I can’t find the nutrition, if\nanyone can comment it that\nwould be stunning"
+   },
+   "hu": {
+    "n": "Ünnepi lepény",
+    "b": "Nem találom a tápértékét, ha valaki megírja kommentben, az csodás lenne"
+   },
+   "sr": {
+    "n": "Praznična lepinja",
+    "b": "Ne mogu da nađem nutritivne vrednosti, ako neko napiše u komentaru, bilo bi divno"
+   },
+   "it": {
+    "n": "Piadina delle feste",
+    "b": "Non trovo i valori nutrizionali: se qualcuno li scrive nei commenti, sarebbe stupendo"
+   },
+   "ro": {
+    "n": "Lipie festivă",
+    "b": "Nu găsesc valorile nutriționale; dacă le scrie cineva în comentarii, ar fi minunat"
+   },
+   "pt-BR": {
+    "n": "Pão sírio de festas",
+    "b": "Não achei a tabela nutricional, se alguém puder comentar, seria incrível"
+   },
+   "tr": {
+    "n": "Yılbaşı dürümü",
+    "b": "Besin değerlerini bulamadım, yorumlara yazan olursa harika olur"
+   }
+  }
+ ]
+}

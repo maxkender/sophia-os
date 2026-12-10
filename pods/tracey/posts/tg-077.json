@@ -1,0 +1,111 @@
+{
+ "id": "tg-077",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7717271436242488607",
+  "vues": 25000,
+  "publie_le": "2026-12-09",
+  "accroche": "10/10 hobbies for socially anxious people"
+ },
+ "titre": {
+  "en": "10/10 hobbies for socially anxious people"
+ },
+ "legendes": {
+  "en": "#socialanxiety #hobbies #brain #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 hobbies for socially anxious people », 25000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 4cfa99bd ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-077.jpg": "4cfa99bd-0ea9-4557-9cf4-c12022f1de16",
+  "images/banque/a-paolo.jpg": "04cf0c0d-cff4-4cf4-a8c8-435197e7455d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-077.jpg",
+   "en": {
+    "titre": "10/10 hobbies for socially\nanxious people",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/poterie.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a pottery class",
+    "accroche": "your hands are busy, so _nobody_ stares at your _face_",
+    "colonne": [
+     "side by side work takes away the pressure of eye contact, and chatting starts on its own when a pot collapses"
+    ],
+    "chute": "a 6 week evening course keeps the same 8 faces"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-077.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a plate to share",
+    "accroche": "food gives you a _topic_ to _talk about_",
+    "colonne": [
+     "a shared meal means you only have to talk between bites, and you start noticing what's really on the plate",
+     "i look at my meals' nutrients with the calyra app, and it's my favourite thing to bring up at dinner"
+    ],
+    "chute": "salmon, rice and broccoli: ask what they'd add"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/bloc.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "bouldering",
+    "accroche": "everyone is _stuck_ on the _same_ problem",
+    "colonne": [
+     "climbers shout tips at each other, so you practise talking with a script already written"
+    ],
+    "chute": "a day pass with shoes is about $25, go at a quiet hour"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-paolo.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a museum visit",
+    "accroche": "a _painting_ gives you _something_ to say",
+    "colonne": [
+     "in front of an artwork the silence never feels awkward, because you're both looking at the same thing",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "one gallery visit, one question about a painting"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/randonnee.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a hiking club",
+    "accroche": "you walk _next to_ people, not _across_ from them",
+    "colonne": [
+     "walking side by side lowers the stress response, and four hours on a trail turns strangers into people you text"
+    ],
+    "chute": "join one group walk a month, the slow group is the friendly one"
+   }
+  }
+ ]
+}

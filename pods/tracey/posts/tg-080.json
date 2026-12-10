@@ -1,0 +1,111 @@
+{
+ "id": "tg-080",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709973060023012638",
+  "vues": 35000,
+  "publie_le": "2026-11-19",
+  "accroche": "10/10 morning habits to start if you have adhd"
+ },
+ "titre": {
+  "en": "10/10 morning habits to start if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #morningroutine #brain #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 morning habits to start if you have adhd », 35000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 605b8545 ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-080.jpg": "605b8545-48ee-4818-ae69-1b8bdd7a6793",
+  "images/banque/a-lune.jpg": "316730b2-c3b9-4e4d-b047-b02a2e6a024f"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-080.jpg",
+   "en": {
+    "titre": "10/10 morning habits to\nstart if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/lumiere-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "daylight first",
+    "accroche": "open the curtains _before_ you open _anything_",
+    "colonne": [
+     "morning light sets your body clock and tells your brain the day has started, so the slow adhd morning lifts faster"
+    ],
+    "chute": "10 minutes outside if you can, by the window if you can't"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-080.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "protein at breakfast",
+    "accroche": "eggs or yoghurt, _not_ a pastry",
+    "colonne": [
+     "a breakfast with protein keeps you steadier than a sugary one that crashes right when focus matters",
+     "i look at my breakfast with the calyra app, and it shows the protein before i've even sat down"
+    ],
+    "chute": "30 grams is about 3 eggs and a yoghurt"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/marche-matin.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "10 minutes of moving",
+    "accroche": "a short walk or jumping jacks _before_ the _desk_",
+    "colonne": [
+     "a burst of movement wakes your brain up, so the first hour of work doesn't feel like mud"
+    ],
+    "chute": "put your shoes by the bed the night before"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-lune.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one painting before the feed",
+    "accroche": "look at _one thing_ before _the feed_",
+    "colonne": [
+     "starting the morning with a painting instead of tiktok gives your brain one calm thing to chew on, and the day sets a different bar",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting with your coffee"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/liste.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "one list, three things",
+    "accroche": "written on _paper_, before you _check_ anything",
+    "colonne": [
+     "choosing in the morning means your brain spends its best hour on the work, not on deciding what to do"
+    ],
+    "chute": "if all 3 are done by noon, the rest of the day is a bonus"
+   }
+  }
+ ]
+}

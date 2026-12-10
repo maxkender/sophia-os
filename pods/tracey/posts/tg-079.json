@@ -1,0 +1,111 @@
+{
+ "id": "tg-079",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7709879598367984927",
+  "vues": 54000,
+  "publie_le": "2026-11-19",
+  "accroche": "10/10 weird hobbies that actually work if you have adhd"
+ },
+ "titre": {
+  "en": "10/10 weird hobbies that actually work if you have adhd"
+ },
+ "legendes": {
+  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 weird hobbies that actually work if you have adhd », 54000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 284b8a5f ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-079.jpg": "284b8a5f-11d5-477e-8224-5ae354cde7cd",
+  "images/banque/a-cascade.jpg": "0e8cca18-c32a-44e6-a4bf-33f7c5ca1ccd"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-079.jpg",
+   "en": {
+    "titre": "10/10 weird hobbies that\nactually work if you have adhd",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cueillette.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "foraging",
+    "accroche": "a forest walk with a _treasure hunt_ in it",
+    "colonne": [
+     "spotting one mushroom among thousands of leaves is the kind of search an adhd brain locks onto, and every find is a small reward"
+    ],
+    "chute": "go with a local group first, never eat anything you can't name"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-079.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "decoding your plate",
+    "accroche": "a _puzzle_ that's _on_ your table",
+    "colonne": [
+     "guessing the protein, carbs and fat in a meal is a weirdly addictive game for a busy brain, and you get a round every meal",
+     "i scan my plates with the calyra app and check my guess, it's become my favourite game"
+    ],
+    "chute": "eggs, salad and berries: guess first"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/boxe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "boxing",
+    "accroche": "a combo shouted and _thrown_ in _one second_",
+    "colonne": [
+     "pad work never gives your mind time to drift, and hard rounds burn off the restless energy that usually goes into scrolling"
+    ],
+    "chute": "most boxing clubs have a no contact class for beginners"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-cascade.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "spotting details in paintings",
+    "accroche": "a _hidden_ detail is a _treasure hunt_",
+    "colonne": [
+     "old paintings are full of tiny things to find, a dog, a mirror, a symbol, and finding one feels like a win",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "five minutes, one painting, find three details"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/eau-froide.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cold water swimming",
+    "accroche": "2 minutes that feel like _10_",
+    "colonne": [
+     "the shock pulls all your attention into the present, and many swimmers say the calm lasts for hours after"
+    ],
+    "chute": "start with cold showers, then a lake with friends in summer"
+   }
+  }
+ ]
+}

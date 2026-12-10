@@ -1,0 +1,111 @@
+{
+ "id": "tg-081",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7711316907051289886",
+  "vues": 24000,
+  "publie_le": "2026-11-23",
+  "accroche": "10/10 hobbies for people who overthink everything"
+ },
+ "titre": {
+  "en": "10/10 hobbies for people who overthink everything"
+ },
+ "legendes": {
+  "en": "#overthinking #hobbies #brain #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 hobbies for people who overthink everything », 24000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 09e4a672 ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-081.jpg": "09e4a672-8e91-497d-b237-d7dc5c24d5c2",
+  "images/banque/a-detail-main.jpg": "0b6388aa-98d8-4ae0-b45e-115963dd024d"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-081.jpg",
+   "en": {
+    "titre": "10/10 hobbies for people\nwho overthink everything",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cuir.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "leathercraft",
+    "accroche": "a wallet takes 6 hours and _every stitch_ is by hand",
+    "colonne": [
+     "careful hand work pulls your attention into the next stitch, so there's no room left for replaying that conversation"
+    ],
+    "chute": "a starter kit is about $40, first project is a card holder"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-081.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cooking from scratch",
+    "accroche": "chopping leaves _no room_ for _what ifs_",
+    "colonne": [
+     "a recipe has steps and a timer, so your head has a job, and you end up with something real on a plate",
+     "i look at the nutrients in what i cooked with the calyra app, it's the one number i don't mind checking"
+    ],
+    "chute": "chicken and rice, 25 minutes, no thinking"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/natation.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "swimming laps",
+    "accroche": "45 minutes where your thoughts _finally run out_",
+    "colonne": [
+     "counting laps and breathing in rhythm quiets the loop of worries for a lot of swimmers"
+    ],
+    "chute": "start with 4 laps, rest, then 4 more"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-detail-main.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "looking slowly at paintings",
+    "accroche": "slow looking leaves _no space_ for _worry_",
+    "colonne": [
+     "following the brushstrokes of one painting for five minutes pulls your attention in, and the loop of worries goes quiet",
+     "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
+    ],
+    "chute": "five minutes, one painting, no phone"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/kayak.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "kayaking",
+    "accroche": "the water doesn't care _what you're worried about_",
+    "colonne": [
+     "when every stroke needs your attention, your brain stays in the present instead of the what ifs"
+    ],
+    "chute": "most clubs run a taster session for under $50"
+   }
+  }
+ ]
+}

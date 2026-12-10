@@ -1,0 +1,111 @@
+{
+ "id": "tg-078",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7716677734528847135",
+  "vues": 18000,
+  "publie_le": "2026-12-07",
+  "accroche": "10/10 hobbies to get scarily good at talking to people"
+ },
+ "titre": {
+  "en": "10/10 hobbies to get scarily good at talking to people"
+ },
+ "legendes": {
+  "en": "#communication #hobbies #brain #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 hobbies to get scarily good at talking to people », 18000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas e09d7fd2 ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-078.jpg": "e09d7fd2-81ac-4b46-af07-9b2cc84c9fe9",
+  "images/banque/a-fleurs-tete.jpg": "06e64dc6-78a7-4d50-98ad-b9540aee9ad6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-078.jpg",
+   "en": {
+    "titre": "10/10 hobbies to get scarily\ngood at talking to people",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/langue.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "language exchange",
+    "accroche": "an hour in _their_ language, an hour in _yours_",
+    "colonne": [
+     "talking in a language you half know makes you listen harder than usual, and that listening is what makes people open up"
+    ],
+    "chute": "most cities have a free exchange night in a bar, go alone"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-078.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "cooking for people",
+    "accroche": "a dinner is _practice_ you can _eat_",
+    "colonne": [
+     "hosting at a table means asking questions and passing dishes, the gentlest conversation drill there is",
+     "i check what's on my plate with the calyra app first, then i explain it to whoever's sitting next to me"
+    ],
+    "chute": "invite two people, cook one dish"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/impro.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "improv",
+    "accroche": "no script, so you have to _actually listen_",
+    "colonne": [
+     "the whole skill is answering what the other person just said, not the line you rehearsed in your head"
+    ],
+    "chute": "most cities have a drop in class for beginners"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-fleurs-tete.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "talking about art",
+    "accroche": "one painting, _one opinion_ to share",
+    "colonne": [
+     "explaining why a painting grabs you puts your thoughts in order, and that's what being good at talking is",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "describe one painting out loud every day"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/clublivre.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a book club",
+    "accroche": "everyone read the same book and _nobody agrees_",
+    "colonne": [
+     "defending why you liked something is the real skill, and most bookshops run a club every month"
+    ],
+    "chute": "go even if you only read half"
+   }
+  }
+ ]
+}

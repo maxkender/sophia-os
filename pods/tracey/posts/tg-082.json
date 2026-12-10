@@ -1,0 +1,111 @@
+{
+ "id": "tg-082",
+ "source": {
+  "url": "https://www.tiktok.com/@traceygreen589/photo/7708379859881364766",
+  "vues": 35000,
+  "publie_le": "2026-11-15",
+  "accroche": "10/10 hobbies to make you dangerously interesting"
+ },
+ "titre": {
+  "en": "10/10 hobbies to make you dangerously interesting"
+ },
+ "legendes": {
+  "en": "#hobbies #interesting #brain #selfimprovement #neuroscience"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Remake d'un post prouvé de @traceygreen589 (règle du 6/12) : « 10/10 hobbies to make you dangerously interesting », 35000 vues. Même accroche, même promesse, 6 slides ; nos images, nos textes ; sa slide Brainmaxx devient notre slide Calyra (sans logo ni « pro tip »), un de ses loisirs devient la slide Artura. Calyra : repas 8123ae59 ; Artura : détail de tableau de la banque.",
+ "banque": {
+  "images/banque/repas-082.jpg": "8123ae59-b226-42dd-8902-069c6be5fb6d",
+  "images/banque/a-adieu.jpg": "0c849dc7-ffa9-43cf-a011-f4313582729c"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-082.jpg",
+   "en": {
+    "titre": "10/10 hobbies to make you\ndangerously interesting",
+    "note": "(neuroscience backed)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/argentique.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "film photography",
+    "accroche": "36 frames, and _every one_ is a story",
+    "colonne": [
+     "people remember the person who notices things, and a camera with no screen makes you look before you shoot"
+    ],
+    "chute": "a used camera is about $60, a roll is $15"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-082.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a dish with a story",
+    "accroche": "the dish with _a story_ behind it",
+    "colonne": [
+     "people remember the friend who can explain what's on the table, where it comes from and why it works",
+     "i learned half of it from the calyra app, which breaks every meal down into what's inside"
+    ],
+    "chute": "one signature dish, made well, beats ten average ones"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/espresso.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "making espresso",
+    "accroche": "you become the friend who makes _the good coffee_",
+    "colonne": [
+     "a craft gives you something to talk about that isn't your phone, and people love someone who knows one thing deeply"
+    ],
+    "chute": "a hand grinder and a moka pot, about $50"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-adieu.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "knowing one painting well",
+    "accroche": "one _painting_, _five minutes_ of story",
+    "colonne": [
+     "knowing the story behind one artwork makes you the person people lean in to hear, at any museum or dinner",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "learn one painting a week, tell it at dinner"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/cartes.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "card magic",
+    "accroche": "one trick and _the whole table_ watching",
+    "colonne": [
+     "a trick takes hours in front of a mirror, your hands learn faster than you'd think, and everyone asks how"
+    ],
+    "chute": "learn one trick, show one person"
+   }
+  }
+ ]
+}

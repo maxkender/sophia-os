@@ -40,7 +40,11 @@ export const CAPTURE_CALYRA = "assets/calyra/capture-accueil.png";
 export const LOGO_CALYRA = "assets/calyra/logo.png";
 
 export type Slide = {
-  type: "couverture" | "muscles" | "grille" | "calyra" | "liste";
+  type: "couverture" | "muscles" | "grille" | "calyra" | "liste" | "collage" | "noir";
+  /** Format collage : 4 photos en 2 × 2 (couverture, collage, ou slide Calyra dont une tuile porte la carte). */
+  photos?: string[];
+  /** Slide Calyra en collage : la tuile (0 à 3) qui porte le repas et la carte de l'appli. */
+  tuile_calyra?: number;
   /** La photo de couverture, ou la planche anatomique (muscles). */
   image?: string;
   /** La hauteur du texte de couverture (centre du bloc), pour ne pas cacher le téléphone de la photo. */
@@ -63,7 +67,7 @@ export type Source = { source: string; modele?: string; prompt?: string; id?: st
 
 export type Post = {
   id: string;
-  format: "programme" | "liste";
+  format: "programme" | "liste" | "collage";
   source?: { url: string; vues: number; publie_le?: string; accroche: string };
   titre: Record<string, string>;
   legendes: Record<string, string>;
@@ -89,6 +93,7 @@ export function languesCompletes(post: Post): string[] {
 export const estSlideApp = (s: Slide) => s.type === "calyra";
 export const photosSlide = (s: Slide): string[] => [
   ...(s.image ? [s.image] : []),
+  ...(s.photos ?? []),
   ...(s.cartes ?? []).map((c) => c.image),
   ...(s.items ?? []).flatMap((i) => ("image" in i ? [i.image] : [])),
 ];
@@ -370,6 +375,38 @@ async function carteCalyra(ctx: Ctx, t: TexteCalyra["carte"], x: number, y: numb
   return { x, y: py, l, h: h + (y - py), quoi: "la carte Calyra" };
 }
 
+
+/** Ses collages (format « Eux cet hiver… / OU / Nous cet hiver… ») : 4 photos en 2 × 2, rognées pour remplir. */
+async function collage(ctx: Ctx, photos: string[], ou: string): Promise<void> {
+  if (photos.length !== 4) throw new Error(`${ou} : un collage a 4 photos`);
+  const tl = L / 2, th = H / 2;
+  for (const [i, ph] of photos.entries()) {
+    const img = await image(ph);
+    const x = (i % 2) * tl, y = Math.floor(i / 2) * th;
+    const k = Math.max(tl / img.width, th / img.height);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(x, y, tl, th);
+    ctx.clip();
+    ctx.drawImage(img, x + (tl - img.width * k) / 2, y + (th - img.height * k) / 2, img.width * k, img.height * k);
+    ctx.restore();
+  }
+}
+/** Son texte natif de TikTok au centre de la slide : blanc, ombre légère. */
+function texteTiktok(ctx: Ctx, t: string, y: number, ou: string, quoi: string, taille = 52): Boite[] {
+  const st: Style = { normal: POLICE.tiktok, taille, couleur: "#FFFFFF" };
+  const ls = couper(ctx, st, t, 880);
+  if (ls.length > 4) throw new Error(`${ou} : ${quoi} fait ${ls.length} lignes (4 au plus) : raccourcis`);
+  ctx.save();
+  ctx.shadowColor = "rgba(0,0,0,0.6)";
+  ctx.shadowBlur = 10;
+  ctx.shadowOffsetY = 2;
+  const pas = taille * 1.24;
+  const b = ecrire(ctx, st, ls, L / 2, y - ((ls.length - 1) * pas) / 2 + taille * 0.35, pas, "centre", quoi);
+  ctx.restore();
+  return b;
+}
+
 /** Sa bulle rose (illustrations de la liste). */
 function bulle(ctx: Ctx, x: number, y: number, l: number, h: number) {
   ctx.save();
@@ -406,6 +443,11 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   if (s.type === "couverture") {
     const c = contenu<TexteCouverture>(s, langue);
     if (!c?.texte) throw new Error(`${ou} : le texte de la couverture`);
+    if (s.photos) {
+      await collage(ctx, s.photos, ou);
+      texteTiktok(ctx, c.texte, s.texte_y ?? H / 2, ou, "la couverture");
+      return retirerMetadonnees(canvas.toBuffer("image/jpeg", 92));
+    }
     if (!s.image) throw new Error(`${ou} : la photo de couverture`);
     const img = await image(s.image);
     const k = Math.max(L / img.width, H / img.height);
@@ -469,6 +511,23 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   } else if (s.type === "calyra") {
     const c = contenu<TexteCalyra>(s, langue);
     if (!c?.titre?.length || !c.texte || !c.carte) throw new Error(`${ou} : le titre, le texte et la carte Calyra`);
+    if (s.photos) {
+      // Le collage « Nous… » : une tuile montre le repas, la vraie carte de l'appli posée dessus, et sa légende.
+      await collage(ctx, s.photos, ou);
+      const t = s.tuile_calyra ?? 2;
+      const tx = (t % 2) * (L / 2), ty = Math.floor(t / 2) * (H / 2);
+      const carte = await carteCalyra(ctx, c.carte, tx + 40, ty + 560, 0.98, -3);
+      images.push(carte);
+      textes.push(...texteTiktok(ctx, c.titre.join(" "), s.texte_y ?? H / 2, ou, "le texte du collage"));
+      const leg: Style = { normal: POLICE.tiktok, gras: POLICE.tiktokGras, taille: 34, couleur: "#FFFFFF" };
+      const ls = couper(ctx, leg, c.texte, 470);
+      if (ls.length > 3) throw new Error(`${ou} : la légende de la carte fait ${ls.length} lignes (3 au plus) : raccourcis`);
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,0.7)";
+      ctx.shadowBlur = 10;
+      textes.push(...ecrire(ctx, leg, ls, tx + L / 4, carte.y - 30 - (ls.length - 1) * 42, 42, "centre", "la légende de la carte"));
+      ctx.restore();
+    } else {
     if (s.marque) {
       police(ctx, POLICE.titre, 560, -0.03);
       ctx.fillStyle = ROSE_FILIGRANE;
@@ -487,6 +546,18 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     images.push(await carteCalyra(ctx, c.carte, 40, yCarte, 1.12, -4));
     await poser(ctx, "images/photos/bol-yaourt.png", { x: 610, y: yCarte + 90, l: 420, h: 420 });
     images.push({ x: 640, y: yCarte + 120, l: 360, h: 360, quoi: "le bol" });
+    }
+  } else if (s.type === "collage") {
+    const c = contenu<TexteCouverture>(s, langue);
+    if (!c?.texte) throw new Error(`${ou} : le texte du collage`);
+    await collage(ctx, s.photos ?? [], ou);
+    textes.push(...texteTiktok(ctx, c.texte, s.texte_y ?? H / 2, ou, "le texte du collage"));
+  } else if (s.type === "noir") {
+    const c = contenu<TexteCouverture>(s, langue);
+    if (!c?.texte) throw new Error(`${ou} : le texte`);
+    ctx.fillStyle = "#0B0A10";
+    ctx.fillRect(0, 0, L, H);
+    textes.push(...texteTiktok(ctx, c.texte, s.texte_y ?? H / 2, ou, "le texte"));
   } else if (s.type === "liste") {
     const c = contenu<TexteListe>(s, langue);
     if (!c?.titre?.length || !c.items?.length || c.items.length !== (s.items?.length ?? 0)) throw new Error(`${ou} : le titre et autant d'items que d'illustrations`);

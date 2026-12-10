@@ -18,6 +18,7 @@ const api = vi.hoisted(() => ({
   lireRemakesLabels: vi.fn(),
   listerAnglesPlacement: vi.fn(),
   listerLabels100Podz: vi.fn(),
+  listerPodzDesLabels: vi.fn(),
 }));
 vi.mock("./pageLabel", async (orig) => ({
   ...(await orig<typeof import("./pageLabel")>()),
@@ -29,6 +30,7 @@ vi.mock("@/features/moteur/apiAngles", async (orig) => ({
   ...(await orig<typeof import("@/features/moteur/apiAngles")>()),
   listerAnglesPlacement: () => api.listerAnglesPlacement(),
   listerLabels100Podz: () => api.listerLabels100Podz(),
+  listerPodzDesLabels: () => api.listerPodzDesLabels(),
 }));
 
 import { GrilleLabels } from "./GrilleLabels";
@@ -73,6 +75,7 @@ describe("GrilleLabels", () => {
   beforeEach(async () => {
     await i18n.changeLanguage("en");
     api.listerLabels100Podz.mockResolvedValue([]);
+    api.listerPodzDesLabels.mockResolvedValue([]);
     api.lireRemakesLabels.mockResolvedValue([]);
     api.listerAnglesPlacement.mockResolvedValue([{ id: "a1", label_id: "l1", application_id: ID_SOPHIA, texte: "x", statut: "actif", created_at: "", updated_at: "" }]);
     api.lireStocksLabels.mockResolvedValue(versStocks([
@@ -132,6 +135,33 @@ describe("GrilleLabels", () => {
     // Trié par nom, l'ordre alphabétique reste.
     fireEvent.click(screen.getByRole("button", { name: "Name" }));
     expect(ordre()).toEqual(["art_analyse", "history", "orphelin"]);
+  });
+
+  it("10/12 : un label 100 % podz dont le podz est arrêté est « paused », grisé, en fin de grille, et a son filtre", async () => {
+    api.listerLabels100Podz.mockResolvedValue([{ label_id: "l1", voie: 2 }, { label_id: "l2", voie: 2 }]);
+    api.listerPodzDesLabels.mockResolvedValue([
+      { label_id: "l1", nom: "Originaux @bdnf.milly (Sophia)", actif: false },
+      { label_id: "l2", nom: "Remakes art", actif: true },
+    ]);
+    // history n'a plus ni post ni compte : il serait « inactive », mais la pause le dit déjà.
+    api.lireGrilleLabels.mockResolvedValue(versCartes([
+      { label_id: "l1", posts: 0, vues: 0, comptes: 0 },
+      { label_id: "l2", posts: 40, vues: 90_000, mediane: 8000, comptes: 4 },
+    ]));
+    rendre();
+    const badge = await screen.findByTestId("en-pause-history");
+    expect(badge.textContent).toBe("paused");
+    expect(badge.getAttribute("title")).toBe(
+      "Paused label: its podz is stopped (Originaux @bdnf.milly (Sophia)) and no longer delivers content. What it already delivered stays in the database.",
+    );
+    expect(screen.getByTestId("carte-label-history").hasAttribute("data-en-pause")).toBe(true);
+    expect(screen.queryByTestId("inactif-history")).toBeNull();
+    // art_analyse a un podz actif : pas en pause.
+    expect(screen.queryByTestId("en-pause-art_analyse")).toBeNull();
+    expect(screen.getByTestId("carte-label-art_analyse").hasAttribute("data-en-pause")).toBe(false);
+    expect(ordre()).toEqual(["art_analyse", "orphelin", "history"]);
+    fireEvent.click(screen.getByRole("button", { name: "Paused (1)" }));
+    expect(ordre()).toEqual(["history"]);
   });
 
   it("1021 : sans post en 30 jours, la carte montre une image de la bibliothèque, avec un badge", async () => {

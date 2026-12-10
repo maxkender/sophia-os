@@ -83,3 +83,19 @@ tache grise). Restent faisables : la séance épaules 7472149457698589974 n'a
 plus que son « oiseau » propre (déjà pris) ; 7462854021171285250 (débat de
 salles, des marques partout) et 7499249346341276950 (infographie aux polices
 absentes) ne se refont pas proprement.
+
+## 10/12 (agent temporaire) : 3 remakes de ses posts déjà passés en full test
+
+Consigne d'Adrien (09/12) : tout refaire, sans écarter. Ses 3 premiers posts
+prouvés de la boîte avaient été livrés en full test sans leur lien (pa-004,
+pa-005, pa-009). Ils sont refaits en remakes, avec SON accroche et sa musique,
+les mêmes slides et des pages Calyra neuves, à une autre place :
+pa-024 « Meilleurs exos épaules » (143,5 k, Calyra en 4e), pa-025 « Meilleurs
+exos biceps » (118,7 k, 3e), pa-026 « Tu veux des gros pecs sans matériel ? »
+(82,1 k, 5e).
+
+À retenir : dans une slide, les zones `masque`, `efface` et `flou` doivent
+passer AVANT `titre` et `couverture`. Sinon le masque qui gommait l'accent de
+son « É » gomme aussi le nôtre. pa-004 est parti avec « Ɛlévations frontales »
+et « Ɛlévations latérales » (accent mangé). Restent dans la boîte : 51,9 k
+fessiers-abdos (pa-010), 46,2 k abdos (pa-006), puis les posts de 10 k et moins.

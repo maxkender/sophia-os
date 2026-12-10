@@ -1,0 +1,16 @@
+{
+  "name": "fins-calyra",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "La banque de la slide de fin Calyra (1078) : une photo de plat et la capture de Calyra (téléphone ou carte, sans logo), rendues dans les 32 langues de l'OS, sans texte gravé, avec une image de référence par modèle (où poser le texte). Déposée à l'OS par la fonction Edge `pods` (jeton du podz remakes_louaannee).",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "scripts": {
+    "rendu": "node atelier/rendu.mjs",
+    "planche": "node atelier/rendu.mjs --planche",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/deposer.mjs --etat",
+    "deposer": "NODE_USE_ENV_PROXY=1 node atelier/deposer.mjs"
+  }
+}

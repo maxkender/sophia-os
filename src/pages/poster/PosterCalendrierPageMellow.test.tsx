@@ -125,9 +125,12 @@ describe("08/12 : l'accueil d'un posteur Mellow, une étape à la fois", () => {
     expect(screen.queryByTestId("bloc-get-paid-mellow")).toBeNull();
     expect(screen.queryByTestId("checklist-mellow")).toBeNull();
     expect(screen.queryByText("Before you start")).toBeNull();
-    expect(screen.queryByRole("button", { name: /Start warmup/ })).toBeNull();
+    // 10/12 : « Start warmup » seulement dans la carte (sous la photo, le nom et la bio), plus dans le bandeau.
+    expect(screen.getAllByRole("button", { name: /Start warmup/ }).every((b) => carte.contains(b))).toBe(true);
     expect(screen.queryByText("Your first week, step by step")).toBeNull();
-    expect(screen.queryByText("bio")).toBeNull();
+    // 10/12 : l'ancienne carte identité reste cachée ; la photo, le nom et la bio sont dans la carte de l'étape.
+    expect(screen.queryByTestId("identite-tiktok")).toBeNull();
+    expect(carte.querySelector("[data-testid=identite-bio]")?.textContent).toContain("bio");
     // Slack : une ligne facultative, pas une étape.
     expect(screen.getByTestId("slack-facultatif")).toBeInTheDocument();
     // Ce que la page montre après l'onboarding reste là : Today et le calendrier.

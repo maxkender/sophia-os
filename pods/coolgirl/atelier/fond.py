@@ -32,7 +32,8 @@ for n, s in enumerate(post["slides"], 1):
         x, y, l, h = z["box"]
         sub = im[y:y + h, x:x + l].astype(int)
         seuil = z.get("seuil", 200)
-        masque[y:y + h, x:x + l][sub.min(axis=2) > min(seuil, 230) - 30] = 255
+        # seuil au-dessus de 230 (cg-014) : pris tel quel, pour ne prendre que son texte blanc sur une page claire
+        masque[y:y + h, x:x + l][sub.min(axis=2) > (seuil if seuil > 230 else seuil - 30)] = 255
     masque = cv2.dilate(masque, np.ones((3, 3), np.uint8), iterations=dil)
     dst = np.zeros_like(im)
     cv2.xphoto.inpaint(im, 255 - masque, dst, mode)

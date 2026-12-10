@@ -2,7 +2,7 @@ import * as React from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
-import { ChevronDown, ChevronRight, LayoutGrid, Plus, Rows3, Trash2 } from "lucide-react";
+import { ChevronDown, ChevronRight, LayoutGrid, Pause, Plus, Rows3, Trash2 } from "lucide-react";
 
 import { trierApplications } from "@/components/brand/identiteApplications";
 import { LogoApplication } from "@/components/brand/LogoApplication";
@@ -24,7 +24,7 @@ import { AnglesDuLabel } from "@/features/moteur/labels/AnglesDuLabel";
 import { DetailLabel } from "@/features/moteur/labels/DetailLabel";
 import { GrilleLabels } from "@/features/moteur/labels/GrilleLabels";
 import { LabelsAAgir } from "@/features/moteur/labels/LabelsAAgir";
-import { lireRemakesLabels } from "@/features/moteur/labels/pageLabel";
+import { labelsEnPause, lireRemakesLabels } from "@/features/moteur/labels/pageLabel";
 import { ReferencesLabel } from "@/features/moteur/labels/ReferencesLabel";
 import { applicationsDuLabel } from "@/features/moteur/multiApp";
 import { anglesManquants, estLabelNeuf } from "@/features/moteur/multiapp/angles";
@@ -125,6 +125,8 @@ function LigneLabel({
   const aidePodz = sesPodz.length > 0
     ? t("labelsPage.aussiPodzAide", { noms: sesPodz.map((p) => (p.actif ? p.nom : t("labelsPage.podzEnPause", { nom: p.nom }))).join(", ") })
     : undefined;
+  // 10/12 : un label 100 % podz dont aucun podz n'est actif est en pause (même lecture que la grille).
+  const enPause = podz.data && tousPodz.data ? (labelsEnPause(tousPodz.data, podz.data).get(label.id) ?? null) : null;
   const neuf = estLabelNeuf(label.created_at);
   // 1017 : son podz n'a plus assez de remakes ni de gagnants (même lecture que la grille et le bandeau).
   const remakes = useQuery({ queryKey: ["labels-remakes"], queryFn: lireRemakesLabels, staleTime: 5 * 60_000, retry: false });
@@ -152,9 +154,11 @@ function LigneLabel({
           "cursor-pointer border-b border-border/40 hover:bg-muted/50",
           ouvert && "bg-muted/40",
           aAgir && "bg-destructive/10 hover:bg-destructive/15",
+          enPause && !ouvert && "opacity-60 hover:opacity-100",
         )}
         onClick={() => setOuvert(!ouvert)}
         data-a-agir={aAgir ? "" : undefined}
+        data-en-pause={enPause ? "" : undefined}
       >
         <td className={cn(TD, aAgir && "border-l-4 border-l-destructive")}>
           <span className="flex min-w-0 items-center gap-2">
@@ -167,6 +171,17 @@ function LigneLabel({
               </Badge>
             )}
             {neuf && <Badge variant="destructive" size="sm" title={t("labelsPage.neufAide")}>{t("labelsPage.neuf")}</Badge>}
+            {enPause && (
+              <Badge
+                variant="neutral"
+                size="sm"
+                className="bg-foreground text-background"
+                title={t("labelsPage.enPauseAide", { podz: enPause.join(", ") })}
+              >
+                <Pause aria-hidden />
+                {t("labelsPage.enPause")}
+              </Badge>
+            )}
             {ligne100Podz && <Badge variant="info" size="sm" title={t("labelsPage.centPodzAide")}>{t("labelsPage.centPodz")}</Badge>}
             {sesPodz.length > 0 && <Badge variant="outline" size="sm" title={aidePodz}>{t("labelsPage.aussiPodz")}</Badge>}
             {sansAngle && <Badge variant="error" size="sm" title={t(podzFini ? "labelsPage.anglesManquantsPodzAide" : "labelsPage.anglesManquantsAide")}>{t("labelsPage.anglesManquants")}</Badge>}

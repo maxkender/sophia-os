@@ -10,6 +10,8 @@
  *        etat              les secrets présents (oui/non, jamais leur valeur), le numéro, le mode
  *        modeles_sync      les modèles et leur statut d'approbation chez Meta → whatsapp_modeles
  *        modele_ruul_setup soumet le modèle ruul_setup (Utility, anglais) s'il n'existe pas
+ *        soumettre_modele_mellow_nouveau (10/12, Max) soumet mellow_setup_new_poster (nouveaux posteurs Mellow), 24 langues,
+ *                          UTILITY seulement ;
  *        soumettre_modele_mellow (03/12, Max) soumet à Meta le seul modèle mellow_payment_setup ;
  *        soumettre_modeles_relances_v2 (04/12) soumet à Meta les 4 modèles des relances v2 (start_tomorrow,
  *                          start_today_first_post, post_not_done_today, next_step_reminder) ; ne change rien aux envois
@@ -75,6 +77,7 @@ import {
 } from "../_shared/whatsapp_relance_mellow.ts";
 import { gardeGlobaleV2, lireRelancesV2 } from "../_shared/relances_v2_envoi.ts";
 import { nicheOuNull } from "../_shared/niche_posteur.ts";
+import { LANGUES_MELLOW_NOUVEAU, modeleMellowNouveau } from "../_shared/mellow_nouveaux.ts";
 import { MODELE_MELLOW_SETUP, MODELES_RELANCES_V2, MODELES_SLACK_V3, MODELES_V2, type ModeleV2, problemesModele, requeteModele } from "../_shared/whatsapp_modeles_v2.ts";
 import {
   aSoumettre, categorieImposeeParMeta, choisirLangueEnvoi, cleModeleLangue, LANGUES_MODELES, langueMeta, limiteMeta, modeleDepuisComposants,
@@ -127,6 +130,9 @@ Deno.serve(async (request) => {
       case "relance_mellow": return json(await relanceMellow(db, body.simuler !== false, body.comme_live === true));
       // 08/12 (OK de Max) : soumet à Meta le modèle mellow_next_step dans ses 24 langues (rien n'est envoyé à personne).
       case "soumettre_modele_mellow_etape": return json(await soumettreModeleMellowEtape(db, body.simuler === true, body.categorie === "MARKETING" ? "MARKETING" : "UTILITY"));
+      // 10/12 (Max, cohorte du 14/12) : la mise en place Mellow des NOUVEAUX posteurs (mellow_setup_new_poster), UTILITY
+      // seulement, dans les 24 langues. Rien n'est envoyé à personne.
+      case "soumettre_modele_mellow_nouveau": return json(await soumettreModeleMellowNouveau(db, body.simuler === true));
       case "envoyer": {
         const numero = e164(String(body.e164 ?? ""));
         if (!numero) return json({ ok: false, error: "e164 invalide" }, 400);
@@ -600,6 +606,39 @@ async function soumettreBienvenueCourte(db: Db, simuler: boolean) {
       r = await soumettre(categorie);
     }
     resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? categorie, erreur: r.erreur });
+  }
+  if (!simuler) await modelesSync(db);
+  return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };
+}
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : mellow_setup_new_poster (mellow_nouveaux.ts), la mise en place Mellow des nouveaux
+ * posteurs, traduit à la main, soumis à Meta dans ses 24 langues en UTILITY (l'anglais d'abord). Jamais en MARKETING
+ * (131049 : non livré) : une langue que Meta refuse en UTILITY reste refusée, notée dans le résultat. Ce qui existe déjà
+ * chez Meta (même nom, même langue) est sauté ; arrêt à la première erreur de limite. Rien n'est envoyé à personne.
+ */
+async function soumettreModeleMellowNouveau(db: Db, simuler: boolean) {
+  const waba = await wabaId(db);
+  if (!waba) return { ok: false, error: "WHATSAPP_BUSINESS_ACCOUNT_ID absent" };
+  const sync = await modelesSync(db);
+  if (!sync.ok) return { ok: false, error: `modeles_sync : ${sync.error}` };
+  const existants = new Set((sync.modeles ?? []).map((m) => cleModeleLangue(m.nom, m.langue)));
+  const resultats: Record<string, unknown>[] = [];
+  let limite = false;
+  for (const langue of LANGUES_MELLOW_NOUVEAU) {
+    const m = modeleMellowNouveau(langue);
+    const p = problemesModele(m);
+    if (p.length) { resultats.push({ langue, soumis: false, erreur: p.join(", ") }); continue; }
+    if (existants.has(cleModeleLangue(m.nom, langue))) { resultats.push({ langue, soumis: false, deja: true }); continue; }
+    if (simuler) { resultats.push({ langue, soumis: false, simule: true }); continue; }
+    if (limite) { resultats.push({ langue, soumis: false, erreur: "pas tenté : limite Meta atteinte" }); continue; }
+    const requete = requeteModele(m, langue, "UTILITY");
+    const r = await graph(`${waba}/message_templates`, { method: "POST", body: requete });
+    if (limiteMeta(r.erreur)) limite = true;
+    await db.from("whatsapp_modeles_soumissions").insert({
+      nom: m.nom, langue, categorie: "UTILITY", requete, ok: r.ok, meta_id: r.data?.id ?? null, statut: r.data?.status ?? null, erreur: r.erreur,
+    }).then(() => null, () => null);
+    resultats.push({ langue, soumis: r.ok, statut: r.data?.status ?? null, categorie: r.data?.category ?? "UTILITY", erreur: r.erreur });
   }
   if (!simuler) await modelesSync(db);
   return { ok: true, simulation: simuler, soumis: resultats.filter((r) => r.soumis).length, resultats };

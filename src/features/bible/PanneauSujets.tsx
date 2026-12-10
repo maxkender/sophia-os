@@ -19,7 +19,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 import {
-  ajouterSujet, annulerSujet, lireLabelsSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
+  ajouterSujet, annulerSujet, lireLabelsSujet, surLabelSeul, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
   minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, sujetIteration, sujetVersionSuivante, type SujetRecherche,
 } from "./sujets";
 
@@ -174,7 +174,7 @@ export function PanneauSujets() {
       </p>
 
       <form onSubmit={envoyer} className="flex flex-wrap items-start gap-2" aria-label="Nouveau sujet de recherche">
-        <input className={cn(CHAMP, "min-w-[220px] flex-[2]")} placeholder="Le sujet : « l'art : tableaux, sculptures »" value={n.sujet} maxLength={200}
+        <input className={cn(CHAMP, "min-w-[220px] flex-[2]")} placeholder="Le sujet (ou rien : choisis juste un label)" value={n.sujet} maxLength={200}
           onChange={(e) => setN({ ...n, sujet: e.target.value })} aria-label="Sujet" />
         <input className={cn(CHAMP, "min-w-[220px] flex-[3]")} placeholder="Consigne (facultatif) : formats voulus, comptes modèles, ce qu'on ne veut pas" value={n.consigne}
           onChange={(e) => setN({ ...n, consigne: e.target.value })} aria-label="Consigne" />
@@ -189,9 +189,9 @@ export function PanneauSujets() {
           onChange={(e) => setN({ ...n, budgetUsd: entier(e.target.value) })} aria-label="Budget en dollars" />
         <input className={cn(CHAMP, "w-24")} inputMode="numeric" placeholder="15 cartes" value={n.cartesMax ?? ""}
           onChange={(e) => setN({ ...n, cartesMax: entier(e.target.value) })} aria-label="Nombre de cartes" />
-        <button type="submit" disabled={occupe || n.sujet.trim().length < 3}
+        <button type="submit" disabled={occupe || (n.sujet.trim().length < 3 && !surLabelSeul(n))}
           className="inline-flex h-8 items-center gap-1 rounded-full border border-stone-900 bg-stone-900 px-3 text-xs font-medium text-white transition hover:bg-stone-800 disabled:opacity-50 dark:border-white dark:bg-white dark:text-stone-900">
-          <Plus className="size-3.5" aria-hidden />Donner le sujet
+          <Plus className="size-3.5" aria-hidden />{surLabelSeul(n) ? "Lancer sur ce label" : "Donner le sujet"}
         </button>
         <button type="button" disabled={occupe} onClick={() => void faire(lancerRechercheLibre)}
           title={`Met une recherche libre dans la file (${RECHERCHE_LIBRE.budgetUsd} $, ${RECHERCHE_LIBRE.cartesMax} cartes) : le prochain agent qui passe la prend.`}

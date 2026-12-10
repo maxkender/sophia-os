@@ -110,7 +110,7 @@ export function lireLangues(texte: string): string[] {
 /** Ce qui empêche d'envoyer le sujet, ou `null` s'il est bon. */
 export function erreurSujet(n: NouveauSujet): string | null {
   const s = n.sujet.trim();
-  if (s.length < 3) return "Écris le sujet en quelques mots.";
+  if (s.length < 3 && !(s.length === 0 && n.labelId)) return "Écris le sujet en quelques mots, ou choisis seulement un label.";
   if (s.length > 200) return "Le sujet tient en 200 caractères : le détail va dans la consigne.";
   if (n.consigne.length > 4000) return "La consigne est trop longue (4 000 caractères au plus).";
   if (n.budgetUsd !== null && !(n.budgetUsd > 0 && n.budgetUsd <= 50)) return "Le budget d'un sujet va de 1 à 50 $.";
@@ -118,9 +118,21 @@ export function erreurSujet(n: NouveauSujet): string | null {
   return null;
 }
 
+/**
+ * 10/12 (Max) : « lancer une recherche sur un label, sans explication ni rien ». Un label sans sujet : l'OS écrit
+ * la consigne (1056, `sources_sujet_label`) avec nos comptes du label, ses modèles, son app et ses langues ;
+ * l'éclaireur comprend le label en les regardant.
+ */
+export const surLabelSeul = (n: NouveauSujet): boolean => n.sujet.trim() === "" && !!n.labelId;
+
 export async function ajouterSujet(n: NouveauSujet): Promise<void> {
   const erreur = erreurSujet(n);
   if (erreur) throw new Error(erreur);
+  if (surLabelSeul(n)) {
+    const { error } = await supabase.rpc("sources_sujet_label", { p_label: n.labelId, p_budget: n.budgetUsd, p_cartes: n.cartesMax });
+    if (error) throw new Error(error.message);
+    return;
+  }
   const { error } = await supabase.rpc("sources_sujet_ajouter", {
     p_sujet: n.sujet.trim(),
     p_consigne: n.consigne.trim() || null,

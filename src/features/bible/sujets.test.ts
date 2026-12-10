@@ -125,3 +125,12 @@ describe("« Améliorer la recherche » : la nouvelle version d'un sujet", () =>
     expect(erreurSujet(n)).toBeNull();
   });
 });
+
+describe("10/12 : un label seul suffit", () => {
+  it("accepte un sujet vide quand un label est choisi, pas sans", () => {
+    const base = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
+    expect(erreurSujet({ ...base, labelId: "lab" })).toBeNull();
+    expect(erreurSujet({ ...base, labelId: null })).toMatch(/choisis seulement un label/);
+    expect(erreurSujet({ ...base, sujet: "ab", labelId: "lab" })).toMatch(/quelques mots/);
+  });
+});

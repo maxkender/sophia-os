@@ -54,7 +54,7 @@ MASK={1:[[285,637,526,89],[85,734,908,108]],
 FLOU={4:[[160,840,110,250],[440,880,80,220],[640,1180,440,140]],5:[[110,1170,180,110]]}
 slides=[]
 for n in range(1,6):
-    zs=[dict(id=f"m{i}",type="masque",box=b,seuil=245) for i,b in enumerate(MASK[n])]
+    zs=[dict(id=f"m{i}",type="masque",box=b,seuil=(200 if (n,i)==(5,1) else 245)) for i,b in enumerate(MASK[n])]
     for j,b in enumerate(FLOU.get(n,[])): zs.append(dict(id=f"f{j}",type="flou",box=b))
     if n==1:
         zs.append(dict(id="t",type="titre",police="caslon",efface="rien",box=[20,630,1040,215],taille=92,pas=1.05,largeur=1000))
@@ -62,7 +62,7 @@ for n in range(1,6):
         (t0,t1,tc),(p0,p1,pc)=B[n]
         W=2*min(tc,1080-tc)-8
         zs.append(dict(id="t",type="titre",police="spartan",efface="rien",box=[round(tc-W/2),t0-6,W,t1-t0+12],taille=74,pas=0.95,largeur=760))
-        W2=2*min(pc,1080-pc)-8; h=p1-p0+120
+        W2=2*min(pc,1080-pc)-8; h=p1-p0+24
         zs.append(dict(id="p",type="legende",police="nunito",efface="rien",box=[round(pc-W2/2),round((p0+p1)/2-h/2),W2,h],taille=33,pas=1.2,largeur=840))
     if n==3: zs.append(dict(id="logo",type="artura",box=[502,915,110,110]))
     s={"image":f"images/source/{P}/{n}.jpg","zones":zs}

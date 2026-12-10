@@ -19,11 +19,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 import {
-  ajouterSujet, annulerSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
+  ajouterSujet, annulerSujet, lireLabelsSujet, dansCombien, engageUsd, erreurSujet, lancerRechercheLibre, lireBilanSujet, lireBudgetEclaireurs, lireSujets, LIBELLE_STATUT,
   minutesAvantPassage, type NouveauSujet, rangerSujets, RECHERCHE_LIBRE, sujetIteration, sujetVersionSuivante, type SujetRecherche,
 } from "./sujets";
 
-const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null };
+const VIDE: NouveauSujet = { sujet: "", consigne: "", langues: "", budgetUsd: null, cartesMax: null, labelId: null };
 const dollars = (n: number): string => `${n.toLocaleString("fr-FR", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} $`;
 const CHAMP = "h-8 rounded-lg border border-stone-200 bg-white px-2.5 text-xs text-stone-900 outline-none placeholder:text-stone-400 focus:border-stone-400 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100";
 
@@ -108,6 +108,7 @@ export function PanneauSujets() {
   const qc = useQueryClient();
   const sujets = useQuery({ queryKey: ["eclaireurs", "sujets"], queryFn: lireSujets });
   const budget = useQuery({ queryKey: ["eclaireurs", "budget"], queryFn: lireBudgetEclaireurs });
+  const labels = useQuery({ queryKey: ["eclaireurs", "labels"], queryFn: lireLabelsSujet, staleTime: 10 * 60_000 });
   const [n, setN] = React.useState<NouveauSujet>(VIDE);
   const [occupe, setOccupe] = React.useState(false);
   const [erreur, setErreur] = React.useState<string | null>(null);
@@ -179,6 +180,11 @@ export function PanneauSujets() {
           onChange={(e) => setN({ ...n, consigne: e.target.value })} aria-label="Consigne" />
         <input className={cn(CHAMP, "w-36")} placeholder="Langues : de, it… (vide : toutes)" value={n.langues}
           onChange={(e) => setN({ ...n, langues: e.target.value })} aria-label="Langues" />
+        <select className={cn(CHAMP, "w-44")} value={n.labelId ?? ""} aria-label="Label du sujet"
+          onChange={(e) => setN({ ...n, labelId: e.target.value || null })}>
+          <option value="">Label : tous</option>
+          {(labels.data ?? []).map((l) => <option key={l.id} value={l.id}>{l.nom}</option>)}
+        </select>
         <input className={cn(CHAMP, "w-24")} inputMode="decimal" placeholder="Budget 12 $" value={n.budgetUsd ?? ""}
           onChange={(e) => setN({ ...n, budgetUsd: entier(e.target.value) })} aria-label="Budget en dollars" />
         <input className={cn(CHAMP, "w-24")} inputMode="numeric" placeholder="15 cartes" value={n.cartesMax ?? ""}

@@ -18,6 +18,8 @@ export interface SujetRecherche {
   consigne: string | null;
   /** Vide : toutes les langues, au choix de l'agent. */
   langues: string[];
+  /** 10/12 (Max) : le label choisi pour la recherche ; l'éclaireur cherche des comptes qui collent à son app. */
+  labelId?: string | null;
   labelNom: string | null;
   budgetUsd: number;
   cartesMax: number;
@@ -49,6 +51,17 @@ export interface NouveauSujet {
   langues: string;
   budgetUsd: number | null;
   cartesMax: number | null;
+  /** 10/12 (Max) : un label précis (vide : tous). */
+  labelId?: string | null;
+}
+
+export interface LabelChoix { id: string; nom: string }
+
+/** Les labels qu'on peut donner à un sujet, par ordre alphabétique. */
+export async function lireLabelsSujet(): Promise<LabelChoix[]> {
+  const { data, error } = await supabase.from("labels").select("id, nom").order("nom");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { id: string; nom: string }[]).map((l) => ({ id: String(l.id), nom: String(l.nom) }));
 }
 
 const nombre = (v: unknown): number => (typeof v === "number" ? v : Number(v ?? 0) || 0);
@@ -56,7 +69,7 @@ const nombre = (v: unknown): number => (typeof v === "number" ? v : Number(v ?? 
 export async function lireSujets(): Promise<SujetRecherche[]> {
   const { data, error } = await supabase
     .from("sources_sujets")
-    .select("id, sujet, consigne, langues, budget_usd, cartes_max, jour, statut, agent, pris_le, fait_le, compte_rendu, created_at, labels(nom), sources_recherches(cout_usd), sources_candidats(statut)")
+    .select("id, sujet, consigne, langues, label_id, budget_usd, cartes_max, jour, statut, agent, pris_le, fait_le, compte_rendu, created_at, labels(nom), sources_recherches(cout_usd), sources_candidats(statut)")
     .order("created_at", { ascending: false })
     .limit(60);
   if (error) throw new Error(error.message);
@@ -66,6 +79,7 @@ export async function lireSujets(): Promise<SujetRecherche[]> {
     sujet: String(l.sujet),
     consigne: (l.consigne as string | null) ?? null,
     langues: (l.langues as string[] | null) ?? [],
+    labelId: (l.label_id as string | null) ?? null,
     labelNom: l.labels?.nom ?? null,
     budgetUsd: nombre(l.budget_usd),
     cartesMax: nombre(l.cartes_max),
@@ -111,6 +125,7 @@ export async function ajouterSujet(n: NouveauSujet): Promise<void> {
     p_sujet: n.sujet.trim(),
     p_consigne: n.consigne.trim() || null,
     p_langues: lireLangues(n.langues),
+    p_label: n.labelId || null,
     p_budget: n.budgetUsd,
     p_cartes: n.cartesMax,
   });
@@ -259,5 +274,6 @@ export function sujetIteration(s: SujetRecherche, demande: string, bilan: BilanS
     langues: s.langues.join(", "),
     budgetUsd: s.budgetUsd,
     cartesMax: s.cartesMax,
+    labelId: s.labelId ?? null,
   };
 }

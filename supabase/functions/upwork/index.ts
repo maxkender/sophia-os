@@ -409,6 +409,9 @@ Deno.serve(async (request) => {
         for (const c of contrats) resultats.push(await calyraFermer(supabase, par, c, body.executer === true));
         return json({ ok: resultats.every((r) => r.ok), resultats });
       }
+      case "bonus_ponctuel":
+        // 10/12 (Max) : un bonus ponctuel validé (migration 1070) ; simulation sans `executer: true`.
+        return json(await bonusPonctuel(supabase, par, String(body.cle ?? ""), body.executer === true));
       case "message_posteur":
         return json(await messagePosteur(supabase, par, String(body.poster_id ?? ""), String(body.texte ?? ""), body.type));
       case "bonus_test":
@@ -6969,6 +6972,43 @@ async function jalonLiberer(supabase: Supabase, par: string | null, contrat: str
   const apres = await relireJalons(supabase, par, contrat, tenant, "jalon_liberer_confirmer");
   const paye = jalonPaye(apres.jalons, c.jalon.id);
   return { ok: paye, contrat, jalon: c.jalon.id, nom: c.jalon.nom, montant, ...(paye ? {} : { error: "approuvé, mais pas encore lu « payé » chez Upwork : à vérifier" }) };
+}
+
+/**
+ * 10/12 (Max, rapport du 10/12) : un bonus ponctuel validé par Max (table bonus_ponctuels, migration 1070), par bonus
+ * Upwork sur le contrat du posteur. Jamais deux fois : la ligne passe de « valide » à « envoi » avant l'appel (une
+ * seule requête l'obtient). Jamais plus de 20 $, jamais hors VIk Studios et Maximilien Kender, jamais un contrat qui
+ * n'est plus celui du posteur. Aucun message.
+ */
+async function bonusPonctuel(supabase: Supabase, par: string | null, cle: string, executer: boolean) {
+  if (!cle) return { ok: false, error: "cle requise" };
+  const { data: b } = await supabase.from("bonus_ponctuels").select("*").eq("cle", cle).maybeSingle();
+  if (!b) return { ok: false, error: "bonus absent du plan validé" };
+  if (b.statut !== "valide") return { ok: b.statut === "fait", deja: true, statut: b.statut, facture: b.facture };
+  const montant = Math.round(Number(b.montant) * 100) / 100;
+  if (!(montant > 0 && montant <= 20)) return { ok: false, error: `montant ${montant} $ hors limites` };
+  const contrat = String(b.contrat_id);
+  const tenant = await tenantDe(supabase, contrat);
+  if (tenant !== b.organisation_id || (tenant !== ORG_VIK && tenant !== ORG_MK)) return { ok: false, error: `contrat ${contrat} : organisation ${tenant ?? "inconnue"}` };
+  const { data: pr } = await supabase.from("profiles").select("upwork_contract_id").eq("id", b.poster_id).maybeSingle();
+  if (String(pr?.upwork_contract_id ?? "") !== contrat) return { ok: false, error: "le contrat n'est plus celui du posteur" };
+  const expediteur = await verifierExpediteur(supabase);
+  if (expediteur) return { ok: false, error: expediteur };
+  const apercu = { cle, contrat, montant, motif: b.motif };
+  if (!executer) return { ok: true, simulation: true, ...apercu };
+  const { data: pris } = await supabase.from("bonus_ponctuels").update({ statut: "envoi" }).eq("cle", cle).eq("statut", "valide").select("cle");
+  if (!pris?.length) return { ok: false, error: "déjà pris par un autre envoi" };
+  const envoi = await ecrire(supabase, {
+    par, action: "bonus_ponctuel", query: MUTATION_BONUS, tenant, contrat, montant, compte: COMPTE,
+    variables: { input: { contractId: contrat, amount: montant, comment: String(b.motif), notes: `bonus ${cle}`, type: "BONUS" } },
+  });
+  if (envoi.erreur) {
+    await supabase.from("bonus_ponctuels").update({ statut: "erreur", reponse: { erreur: envoi.erreur } }).eq("cle", cle);
+    return { ok: false, ...apercu, error: `Upwork : ${envoi.erreur} (à vérifier avant tout nouvel essai)` };
+  }
+  const facture = (envoi.data as { sendCustomPayment?: { invoiceId?: string } } | null)?.sendCustomPayment?.invoiceId ?? null;
+  await supabase.from("bonus_ponctuels").update({ statut: "fait", facture, reponse: envoi.data, fait_at: new Date().toISOString() }).eq("cle", cle);
+  return { ok: true, ...apercu, facture };
 }
 
 /**

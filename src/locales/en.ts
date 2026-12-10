@@ -4459,7 +4459,6 @@ export const en = {
       podzModele: "podz model",
       modelesTitre_one: "{{count}} podz model account",
       modelesTitre_other: "{{count}} podz model accounts",
-      modeleDetail: "Model account of the podz {{podz}}: its posts that worked are its remakes to do.",
       podzSansModele: "This podz has no model account.",
       podzAucunContenu: "This podz has no validated slideshow yet.",
       // 8/12 (1020): adding a model account from the label page fetches it right away.

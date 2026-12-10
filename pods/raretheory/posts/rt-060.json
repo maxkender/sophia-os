@@ -18,7 +18,8 @@
     "tr": "huzurumu korumak için neleri değiştirdim",
     "sk": "čo som zmenila, aby som si chránila pokoj",
     "pt-BR": "o que eu mudei pra proteger minha paz",
-    "sr": "promene koje štite moj mir"
+    "sr": "promene koje štite moj mir",
+    "cs": "co dělám jinak pro svůj vnitřní klid"
   },
   "legendes": {
     "en": "i used to think a better life meant doing more. lately i pay more attention to what i let into my day.\n\nnothing revolutionary, just small things that make everyday life feel lighter.\n\ntake what resonates, leave what doesn't.\n\n#selfcare #peace #habits #slowliving #studytok",
@@ -32,7 +33,8 @@
     "tr": "eskiden daha iyi bir hayatın daha fazlasını yapmak demek olduğunu düşünürdüm. son zamanlarda günüme nelere izin verdiğime daha çok dikkat ediyorum.\n\ndevrim gibi bir şey değil, sadece her günü daha hafif hissettiren küçük şeyler.\n\nsana uyanı al, uymayanı bırak.\n\n#studytok #learning #huzur #kendinebakım #keşfet",
     "sk": "kedysi som si myslela, že lepší život znamená robiť viac. v poslednom čase si viac všímam, čo púšťam do svojho dňa.\n\nnič prevratné, len malé veci, vďaka ktorým je bežný deň ľahší.\n\nvezmi si, čo ti sedí, a nechaj, čo nie.\n\n#selfcare #peace #habits #slowliving #studytok #slovensko #pokoj",
     "pt-BR": "eu achava que uma vida melhor era fazer mais coisa. ultimamente presto mais atenção no que deixo entrar no meu dia.\n\nnada revolucionário, só coisinhas que deixam o dia a dia mais leve.\n\npega o que faz sentido e deixa o que não faz.\n\n#selfcare #paz #habitos #slowliving #studytok #learning #fyp",
-    "sr": "nekad se činilo da bolji život znači raditi više. u poslednje vreme više pazim šta puštam u svoj dan.\n\nništa revolucionarno, samo sitnice zbog kojih je svakodnevica lakša.\n\nuzmi ono što ti odgovara, ostavi ono što ne.\n\n#selfcare #peace #habits #slowliving #studytok #learning #mir #navike"
+    "sr": "nekad se činilo da bolji život znači raditi više. u poslednje vreme više pazim šta puštam u svoj dan.\n\nništa revolucionarno, samo sitnice zbog kojih je svakodnevica lakša.\n\nuzmi ono što ti odgovara, ostavi ono što ne.\n\n#selfcare #peace #habits #slowliving #studytok #learning #mir #navike",
+    "cs": "lepší život pro mě dřív znamenal dělat víc. poslední dobou si víc všímám, co pouštím do svého dne.\n\nnic převratného, jen drobnosti, díky kterým je každodenní život lehčí.\n\nvezmi si, co ti sedí, a zbytek nech být.\n\n#studytok #learning #klid #navyky #slowliving"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -101,6 +103,10 @@
       "sr": {
         "titre": "promene koje\nštite moj mir",
         "sous_titre": "ništa revolucionarno."
+      },
+      "cs": {
+        "titre": "co dělám jinak pro\nsvůj vnitřní klid",
+        "sous_titre": "nic převratného."
       }
     },
     {
@@ -188,6 +194,13 @@
           "pre nego što dan počne, daj mozgu sat vremena bez tuđih mišljenja. sredi sobu, istuširaj se, napravi doručak.",
           "jutro počinješ pod svojim uslovima, a ne na tuđem feedu."
         ]
+      },
+      "cs": {
+        "titre": "první hodinu bez telefonu",
+        "paragraphes": [
+          "než den začne, dej mozku hodinu bez cizích názorů. ukliď si pokoj, dej si sprchu, udělej snídani.",
+          "ráno začneš po svém, ne podle cizího feedu."
+        ]
       }
     },
     {
@@ -274,6 +287,13 @@
         "paragraphes": [
           "skrolovanje je lako kad je svaki snimak napravljen da te zadrži. i ja to još radim ponekad, ali držim to u granicama.",
           "a deo tog vremena menjam čitanjem: knjiga, članak, dug esej. osetićeš razliku."
+        ]
+      },
+      "cs": {
+        "titre": "hlídej si čas u obrazovky",
+        "paragraphes": [
+          "doomscrolling je snadný, když je každé video vyrobené tak, aby tě udrželo u obrazovky. občas to pořád dělám, ale držím to na uzdě.",
+          "a část toho času nahrazuju čtením: kniha, článek, dlouhý esej. ten rozdíl poznáš."
         ]
       }
     },
@@ -363,6 +383,13 @@
           "pred spavanje više ne skrolujem. svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
           "pišu ih pravi profesori, a posle ide mali kviz. tih mirnih 10 minuta jedva čekam."
         ]
+      },
+      "cs": {
+        "titre": "jedna lekce každou noc",
+        "paragraphes": [
+          "před spaním už nescrolluju. každou noc udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "píšou je skuteční profesoři a na konci je malý kvíz. klidných 10 minut, na které se těším."
+        ]
       }
     },
     {
@@ -449,6 +476,13 @@
         "paragraphes": [
           "kad učim ili radim, puštam instrumentalne plejliste, uglavnom one inspirisane prirodom. kad čitam, nežnije, bajkovite.",
           "bez teksta koji ti odvlači pažnju."
+        ]
+      },
+      "cs": {
+        "titre": "pusť si instrumentální hudbu",
+        "paragraphes": [
+          "když se učím nebo pracuju, pouštím si instrumentální playlisty, hlavně ty inspirované přírodou. když čtu, tak jemnější, pohádkové.",
+          "žádný text, který by ti kradl pozornost."
         ]
       }
     },
@@ -537,6 +571,13 @@
           "neki razgovori iscrpljuju, kao razgovor s nekim ko osuđuje sve i uvek pretpostavlja najgore. smeš da ih napustiš ranije.",
           "čuvaj svoju energiju kao što čuvaš svoje vreme."
         ]
+      },
+      "cs": {
+        "titre": "uhni od pomluv",
+        "paragraphes": [
+          "některé rozhovory ti berou energii, třeba s někým, kdo všechny soudí a čeká to nejhorší. máš právo z nich odejít dřív.",
+          "chraň svoji energii stejně, jako chráníš svůj čas."
+        ]
       }
     },
     {
@@ -624,6 +665,13 @@
           "čak i u gradu park se računa. kratka šetnja, klupa, malo drveća.",
           "sitnica je, ali stvarno pomaže."
         ]
+      },
+      "cs": {
+        "titre": "vrať se k přírodě",
+        "paragraphes": [
+          "i ve městě se počítá park. krátká procházka, lavička, pár stromů.",
+          "je to malé, ale fakt to pomáhá."
+        ]
       }
     },
     {
@@ -675,6 +723,10 @@
       "sr": {
         "texte": "sačuvaj ovo i probaj jedno od ovoga sutra ujutru. mir se gradi od sitnica.",
         "gras": "ILI.. skroluj opet do ponoći."
+      },
+      "cs": {
+        "texte": "ulož si to a zítra ráno zkus jednu z těchto věcí. klid se skládá z malých věcí.",
+        "gras": "NEBO.. scrolluj zase do půlnoci."
       }
     }
   ]

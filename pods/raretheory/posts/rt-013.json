@@ -13,7 +13,8 @@
     "pl": "tematy, przez które każde muzeum jest dużo ciekawsze",
     "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
     "pt-BR": "temas que deixam os museus muito mais interessantes",
-    "sr": "teme zbog kojih su muzeji mnogo zanimljiviji"
+    "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
+    "cs": "témata, díky kterým jsou muzea mnohem zajímavější"
   },
   "legendes": {
     "en": "museums are boring until u know what u're looking at. then they're the best place on earth.\n\npaintings with hidden details, objects older than most countries, the techniques behind the masterpieces, famous sculptures and the museums themselves.\n\nlearn one before ur next visit and watch how different it feels.\n\nsave this for ur next museum day.\n\n#arthistory #museum #learning #curiosity #studytok",
@@ -27,7 +28,8 @@
     "pl": "muzea są nudne, dopóki nie wiesz, na co patrzysz. potem to najlepsze miejsce na świecie.\n\nobrazy z ukrytymi szczegółami, przedmioty starsze niż większość krajów, techniki stojące za arcydziełami, słynne rzeźby i same muzea.\n\nnaucz się jednego przed następną wizytą i zobacz, jak bardzo wszystko wygląda inaczej.\n\nzapisz to na następny dzień w muzeum.\n\n#studytok #learning #historiasztuki #muzeum #ciekawostki",
     "sk": "múzeá sú nudné, kým nevieš, na čo sa pozeráš. potom sú to najlepšie miesta na svete.\n\nobrazy so skrytými detailmi, predmety staršie než väčšina krajín, techniky za majstrovskými dielami, slávne sochy a samotné múzeá.\n\nnauč sa jednu tému pred ďalšou návštevou a uvidíš, aký to bude rozdiel.\n\nulož si to na najbližší deň v múzeu.\n\n#arthistory #museum #learning #curiosity #studytok #slovensko #skola",
     "pt-BR": "museu é chato até vc saber o que tá olhando. aí vira o melhor lugar do mundo.\n\nquadros com detalhes escondidos, objetos mais velhos que a maioria dos países, as técnicas por trás das obras-primas, esculturas famosas e os próprios museus.\n\naprende um antes da sua próxima visita e vê como a experiência muda.\n\nsalva isso pro seu próximo dia de museu.\n\n#arthistory #museum #learning #curiosity #studytok #arte #museu #fyp",
-    "sr": "muzeji su dosadni dok ne znaš šta gledaš. onda su najbolje mesto na svetu.\n\nslike sa skrivenim detaljima, predmeti stariji od većine država, tehnike iza remek-dela, čuvene skulpture i sami muzeji.\n\nnauči jedno pre sledeće posete i vidi koliko je drugačije.\n\nsačuvaj ovo za sledeći dan u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej"
+    "sr": "muzeji su dosadni dok ne znaš šta gledaš. onda su najbolje mesto na svetu.\n\nslike sa skrivenim detaljima, predmeti stariji od većine država, tehnike iza remek-dela, čuvene skulpture i sami muzeji.\n\nnauči jedno pre sledeće posete i vidi koliko je drugačije.\n\nsačuvaj ovo za sledeći dan u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
+    "cs": "muzea jsou nuda, dokud nevíš, na co se díváš. pak jsou to nejlepší místa na světě.\n\nobrazy se skrytými detaily, předměty starší než většina zemí, techniky za mistrovskými díly, slavné sochy a samotná muzea.\n\nnauč se jedno z toho před další návštěvou a uvidíš, jak jinak to bude působit.\n\nulož si to na další den v muzeu.\n\n#studytok #learning #dejinyumeni #muzeum #zajimavosti"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -91,6 +93,9 @@
       },
       "sr": {
         "titre": "teme zbog kojih su\nmuzeji mnogo\nzanimljiviji"
+      },
+      "cs": {
+        "titre": "témata, díky kterým\njsou muzea mnohem\nzajímavější"
       }
     },
     {
@@ -298,6 +303,23 @@
           "Zvezdana noć",
           "Nedelja popodne na ostrvu Grand Žat"
         ]
+      },
+      "cs": {
+        "titre": "Obrazy se skrytými detaily",
+        "sujets": [
+          "Portrét manželů Arnolfiniových",
+          "Vyslanci",
+          "Dvorní dámy",
+          "Zahrada pozemských rozkoší",
+          "Nizozemská přísloví",
+          "Noční hlídka",
+          "Dívka s perlovou náušnicí",
+          "Poslední večeře",
+          "Sfumato Mony Lisy",
+          "Zrození Venuše",
+          "Hvězdná noc",
+          "Nedělní odpoledne na ostrově Grande Jatte"
+        ]
       }
     },
     {
@@ -504,6 +526,23 @@
           "Hamurabijev zakonik",
           "Tapiserija iz Bajea",
           "Knjiga iz Kelsa"
+        ]
+      },
+      "cs": {
+        "titre": "Starověké předměty",
+        "sujets": [
+          "Šachové figurky z Lewisu",
+          "Nebeský disk z Nebry",
+          "Tutanchamonova maska",
+          "Busta Nefertiti",
+          "Standarta z Uru",
+          "Helma ze Sutton Hoo",
+          "Lykurgův pohár",
+          "Ištařina brána",
+          "Gundestrupský kotel",
+          "Chammurapiho zákoník",
+          "Tapiserie z Bayeux",
+          "Kniha z Kellsu"
         ]
       }
     },
@@ -724,6 +763,24 @@
           "Vitraž",
           "Pointilizam"
         ]
+      },
+      "cs": {
+        "titre": "Jak vznikala mistrovská díla",
+        "sujets": [
+          "Freska",
+          "Vaječná tempera",
+          "Olejové lazury",
+          "Chiaroscuro",
+          "Sfumato",
+          "Impasto",
+          "Lineární perspektiva",
+          "Trompe-l'œil",
+          "Plátkové zlato",
+          "Enkaustika",
+          "Dřevoryt",
+          "Vitráž",
+          "Pointilismus"
+        ]
       }
     },
     {
@@ -810,6 +867,13 @@
         "paragraphes": [
           "ne istražujem sve ovo od nule. svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
           "pišu ih pravi profesori, a posle ide mali kviz, pa kad stanem pred sliku, stvarno znam njenu priču."
+        ]
+      },
+      "cs": {
+        "titre": "jedna lekce každou noc",
+        "paragraphes": [
+          "tohle všechno nezkoumám od nuly. každý večer udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "píšou je skuteční profesoři a na konci je malý kvíz, takže až budu stát před obrazem, opravdu znám jeho příběh."
         ]
       }
     },
@@ -1018,6 +1082,23 @@
           "Moai",
           "Brankušijeva Ptica u prostoru"
         ]
+      },
+      "cs": {
+        "titre": "Sochy, které stojí za to znát",
+        "sujets": [
+          "Níké Samothrácká",
+          "Venuše Mélská",
+          "Pieta",
+          "Myslitel",
+          "Diskobolos",
+          "Měšťané z Calais",
+          "Berniniho Apollón a Dafné",
+          "Zahalená panna",
+          "Malá tanečnice",
+          "Láokoón a jeho synové",
+          "Moai",
+          "Brâncușiho Pták v prostoru"
+        ]
       }
     },
     {
@@ -1225,6 +1306,23 @@
           "Gugenhajm u Bilbau",
           "Muzej Akropolja"
         ]
+      },
+      "cs": {
+        "titre": "Samotná muzea",
+        "sujets": [
+          "Louvre",
+          "Uffizi",
+          "Prado",
+          "Ermitáž",
+          "Rijksmuseum",
+          "Musée d'Orsay",
+          "Vatikánská muzea",
+          "Metropolitan Museum of Art",
+          "National Gallery",
+          "Kabinety kuriozit",
+          "Guggenheimovo muzeum v Bilbau",
+          "Muzeum Akropole"
+        ]
       }
     },
     {
@@ -1276,6 +1374,10 @@
       "sr": {
         "texte": "sačuvaj ovo pre sledeće posete muzeju. izaberi tri stvari sa ove liste i pronađi ih uživo.",
         "gras": "ILI.. prođi pored njih kao i svi ostali."
+      },
+      "cs": {
+        "texte": "ulož si to před další výlet do muzea. vyber z tohoto seznamu tři věci a běž je najít naživo.",
+        "gras": "NEBO.. projdi kolem nich jako všichni ostatní."
       }
     }
   ]

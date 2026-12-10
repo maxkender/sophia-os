@@ -18,7 +18,8 @@
     "tr": "kendini tanımazsan olan 3 şey",
     "sk": "3 veci, ktoré sa stanú, ak sa nepoznáš",
     "pt-BR": "3 coisas que rolam sem vc se conhecer",
-    "sr": "3 stvari koje se dešavaju ako ne poznaješ sebe"
+    "sr": "3 stvari koje se dese ako ne znaš ko si",
+    "cs": "3 věci, které se stanou, když se neznáš"
   },
   "legendes": {
     "en": "knowing urself changes how u move through life. it shapes ur decisions, how u handle emotions, and how much u rely on other people's opinions.\n\nsave this and ask urself one honest question tonight.\n\n#selfawareness #knowurself #selfimprovement #growth #studytok",
@@ -32,7 +33,8 @@
     "tr": "kendini tanımak hayatta nasıl ilerlediğini değiştirir. kararlarını, duygularını nasıl yönettiğini ve başkalarının fikrine ne kadar güvendiğini şekillendirir.\n\nbunu kaydet ve bu gece kendine dürüst bir soru sor.\n\n#studytok #learning #kendinitanı #kişiselgelişim #keşfet",
     "sk": "poznať sa mení to, ako sa pohybuješ životom. ovplyvňuje tvoje rozhodnutia, to, ako zvládaš emócie, a to, ako veľmi sa spoliehaš na názory iných.\n\nulož si to a dnes večer si polož jednu úprimnú otázku.\n\n#selfawareness #knowyourself #selfimprovement #growth #studytok #slovensko #rast",
     "pt-BR": "se conhecer muda como vc anda pela vida. molda suas decisões, como vc lida com as emoções e o quanto vc depende da opinião dos outros.\n\nsalva isso e faz uma pergunta sincera pra vc mesma hoje à noite.\n\n#autoconhecimento #selfawareness #selfimprovement #growth #studytok #learning #fyp",
-    "sr": "poznavanje sebe menja način na koji se krećeš kroz život. oblikuje tvoje odluke, to kako podnosiš emocije i koliko se oslanjaš na tuđa mišljenja.\n\nsačuvaj ovo i večeras postavi sebi jedno iskreno pitanje.\n\n#selfawareness #knowurself #selfimprovement #growth #studytok #learning #samospoznaja #razvoj"
+    "sr": "poznavanje sebe menja način na koji se krećeš kroz život. oblikuje tvoje odluke, to kako podnosiš emocije i koliko se oslanjaš na tuđa mišljenja.\n\nsačuvaj ovo i večeras postavi sebi jedno iskreno pitanje.\n\n#selfawareness #knowurself #selfimprovement #growth #studytok #learning #samospoznaja #razvoj",
+    "cs": "když se znáš, jinak se životem pohybuješ. ovlivňuje to tvoje rozhodnutí, to, jak zvládáš emoce, a jak moc se spoléháš na cizí názory.\n\nulož si to a dnes večer si polož jednu upřímnou otázku.\n\n#studytok #learning #sebepoznani #rust #cztok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -99,8 +101,12 @@
         "sous_titre": "vc se conhece de verdade?"
       },
       "sr": {
-        "titre": "3 stvari koje se dešavaju\nako ne poznaješ sebe",
+        "titre": "3 stvari koje se dese\nako ne znaš ko si",
         "sous_titre": "poznaješ li zaista sebe?"
+      },
+      "cs": {
+        "titre": "3 věci, které se stanou,\nkdyž se neznáš",
+        "sous_titre": "znáš se doopravdy?"
       }
     },
     {
@@ -189,6 +195,13 @@
           "većina nas zna da nabroji omiljenu pesmu, ali ne i šta zaista želi od života.",
           "ove tri stvari se pojave kad nikad ne zastanemo da pogledamo."
         ]
+      },
+      "cs": {
+        "titre": "většina z nás to nikdy nezkontroluje",
+        "paragraphes": [
+          "většina z nás pojmenuje svou oblíbenou písničku, ale ne to, co od života opravdu chce.",
+          "tyhle tři věci se objeví, když se nikdy nezastavíme a nepodíváme."
+        ]
       }
     },
     {
@@ -276,6 +289,13 @@
           "toliko dugo juriš tuđa očekivanja da nikad ne zastaneš da pitaš šta zaista želiš.",
           "kad znaš svoja interesovanja i vrednosti, imaš pravac koji stvarno deluje ispravno."
         ]
+      },
+      "cs": {
+        "titre": "nevíš, kam jdeš",
+        "paragraphes": [
+          "tak dlouho honíš cizí očekávání, že se nikdy nezastavíš a nezeptáš, co doopravdy chceš.",
+          "když znáš svoje zájmy a hodnoty, máš směr, který sedí doopravdy."
+        ]
       }
     },
     {
@@ -362,6 +382,13 @@
         "paragraphes": [
           "kad te nešto smeta, reaguješ pre nego što razumeš zašto te pogađa.",
           "prepoznaj svoje okidače i granice i možeš da biraš kako ćeš odgovoriti umesto da samo reaguješ."
+        ]
+      },
+      "cs": {
+        "titre": "jedna lekce denně",
+        "paragraphes": [
+          "Sophia mi dává jednu lekci denně, kterou napsali skuteční profesoři, a na konci je malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "učím se každý den trochu a díky tomu zjišťuju, co mě opravdu baví."
         ]
       }
     },
@@ -451,6 +478,13 @@
           "u aplikaciji Sophia dobijam jednu lekciju dnevno, a pišu je pravi profesori, uz mali kviz posle. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
           "učeći po malo svaki dan shvatam šta zaista volim."
         ]
+      },
+      "cs": {
+        "titre": "ovládnou tě emoce",
+        "paragraphes": [
+          "když tě něco štve, zareaguješ dřív, než pochopíš, proč se tě to dotýká.",
+          "poznej svoje spouštěče a hranice a o reakci rozhodneš ty, ne automat."
+        ]
       }
     },
     {
@@ -538,6 +572,13 @@
           "pitaš porodicu, prijatelje i internet pre svake odluke, i polako njihovo mišljenje počinje da te vodi.",
           "jači osećaj sebe omogućava da veruješ svom sudu i da se osećaš sigurno bez ičijeg odobravanja."
         ]
+      },
+      "cs": {
+        "titre": "potřebuješ souhlas všech",
+        "paragraphes": [
+          "před každým rozhodnutím se ptáš rodiny, kamarádů a internetu a jejich názor tě pomalu začíná řídit.",
+          "silnější vztah k sobě ti dovolí věřit vlastnímu úsudku a cítit se jistě i bez cizího potvrzení."
+        ]
       }
     },
     {
@@ -580,7 +621,7 @@
       },
       "sk": {
         "texte": "ulož si to a dnes večer si polož úprimnú otázku: čo vlastne chcem?",
-        "gras": "ALEBO.. nechaj za seba odpovedať všetkých ostatných."
+        "gras": "ALEBO.. nechaj odpovedať všetkých ostatných."
       },
       "pt-BR": {
         "texte": "salva isso e faz uma pergunta sincera pra vc mesma hoje à noite: o que eu realmente quero?",
@@ -589,6 +630,10 @@
       "sr": {
         "texte": "sačuvaj ovo i večeras postavi sebi jedno iskreno pitanje: šta ja zapravo želim?",
         "gras": "ILI.. i dalje pusti da svi ostali odgovaraju umesto tebe."
+      },
+      "cs": {
+        "texte": "ulož si to a dnes večer si polož jednu upřímnou otázku: co vlastně chci?",
+        "gras": "NEBO.. dál nech odpovídat všechny ostatní."
       }
     }
   ]

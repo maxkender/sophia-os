@@ -18,7 +18,8 @@
     "tr": "herkesin bilmesi gereken küçük görgü kuralları",
     "sk": "malé spôsoby, ktoré by mal poznať každý",
     "pt-BR": "modos simples que todos devem saber",
-    "sr": "male manire koje svako mora da zna"
+    "sr": "male manire koje svako mora da zna",
+    "cs": "malé způsoby chování, které by měl znát každý"
   },
   "legendes": {
     "en": "these small manners say a lot about u, and not everyone has them.\n\nnone of them cost anything. they just take a little attention.\n\nsave this if u relate or if u want to level up ur social etiquette.\n\n#manners #etiquette #selfimprovement #glowup #studytok",
@@ -32,7 +33,8 @@
     "tr": "bu küçük görgü kuralları senin hakkında çok şey söylüyor ve herkeste yok.\n\nhiçbiri para harcatmıyor. sadece biraz dikkat istiyor.\n\nbenzer şeyler yaşıyorsan ya da sosyal görgünü bir üst seviyeye taşımak istiyorsan kaydet.\n\n#studytok #learning #görgükuralları #kişiselgelişim #keşfet",
     "sk": "tieto malé spôsoby o tebe veľa povedia a nie každý ich má.\n\nžiadny z nich nič nestojí. stačí si trochu všímať.\n\nulož si to, ak sa v tom nájdeš, alebo ak chceš zlepšiť svoju spoločenskú etiketu.\n\n#manners #etiquette #selfimprovement #glowup #studytok #slovensko #slusnespravanie",
     "pt-BR": "esses pequenos modos dizem muito sobre vc, e nem todo mundo tem.\n\nnenhum deles custa nada. só pedem um pouquinho de atenção.\n\nsalva isso se vc se identificou ou se quer subir o nível da sua etiqueta social.\n\n#manners #etiquette #studytok #learning #educacao #glowup #fyp",
-    "sr": "ove male manire dosta govore o tebi, a nemaju ih svi.\n\nnijedna ništa ne košta. samo traže malo pažnje.\n\nsačuvaj ovo ako se prepoznaješ ili ako hoćeš da podigneš nivo svog ponašanja.\n\n#manners #etiquette #selfimprovement #glowup #studytok #learning #bonton #balkan"
+    "sr": "ove male manire dosta govore o tebi, a nemaju ih svi.\n\nnijedna ništa ne košta. samo traže malo pažnje.\n\nsačuvaj ovo ako se prepoznaješ ili ako hoćeš da podigneš nivo svog ponašanja.\n\n#manners #etiquette #selfimprovement #glowup #studytok #learning #bonton #balkan",
+    "cs": "tyhle drobnosti o tobě hodně říkají a ne každý je má.\n\nžádná z nich nestojí ani korunu. chce to jen trochu pozornosti.\n\nulož si to, jestli se v tom poznáváš nebo jestli chceš zlepšit svoje společenské chování.\n\n#studytok #learning #etiketa #chovani #cztok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -101,6 +103,10 @@
       "sr": {
         "titre": "male manire koje\nsvako mora da zna",
         "sous_titre": "sačuvaj za kasnije."
+      },
+      "cs": {
+        "titre": "malé způsoby chování,\nkteré by měl znát každý",
+        "sous_titre": "ulož si to na potom."
       }
     },
     {
@@ -188,6 +194,13 @@
           "ako ti neko nudi hranu kod sebe kući, uzmi malu porciju, čak i ako ti nije omiljena. tako pokazuješ da ceniš trud.",
           "alergija ili stvarno ne možeš da je pojedeš? reci to iskreno, zahvali se i uzmi nešto drugo sa stola."
         ]
+      },
+      "cs": {
+        "titre": "ochutnej aspoň jedno sousto",
+        "paragraphes": [
+          "když ti někdo nabídne jídlo u sebe doma, vezmi si malou porci, i když to nepatří mezi tvoje oblíbené. ukáže to, že oceňuješ jeho snahu.",
+          "máš alergii nebo to opravdu nejde sníst? řekni to na rovinu, poděkuj a vezmi si ze stolu něco jiného."
+        ]
       }
     },
     {
@@ -274,6 +287,13 @@
         "paragraphes": [
           "čak i kod najboljeg druga u kući ili u kolima, ne otvaraj fioke, ne pomeraj njegove stvari i ne uzimaj ništa bez pitanja.",
           "pravilo: prvo pitaj, ma koliko ti bio blizak. možda postoji nešto privatno što ti ni na kraj pameti ne bi palo."
+        ]
+      },
+      "cs": {
+        "titre": "blízký neznamená bez hranic",
+        "paragraphes": [
+          "i u nejlepšího kámoše doma nebo v jeho autě neotvírej zásuvky, nepřesouvej jeho věci a nic si nebeř bez ptaní.",
+          "pravidlo je jasné: nejdřív se zeptej, i když jste si sebeblíž. může tam být něco soukromého, na co by tě ani nenapadlo myslet."
         ]
       }
     },
@@ -363,6 +383,13 @@
           "u aplikaciji Sophia dobijam jednu lekciju dnevno, a pišu je pravi profesori, uz mali kviz posle. istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
           "10 minuta dnevno, a skupi se brže nego što misliš."
         ]
+      },
+      "cs": {
+        "titre": "kde se učím víc",
+        "paragraphes": [
+          "Sophia mi dává jednu lekci denně, kterou napsali skuteční profesoři, a na konci je malý kvíz. dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "10 minut denně a nasčítá se to rychleji, než by tě napadlo."
+        ]
       }
     },
     {
@@ -449,6 +476,13 @@
         "paragraphes": [
           "kad pretražiš neku stvar, ne ostavljaj za sobom nered. neko je odvojio vreme da to sredi jer mu je stalo.",
           "ne možeš da vratiš tako uredno? potrudi se i reci: „izvini, nije mi uspelo da bude uredno kao kod tebe, ali trud je tu!” poštovaće to."
+        ]
+      },
+      "cs": {
+        "titre": "vrať věci tak, jak byly",
+        "paragraphes": [
+          "když jsi něco přebíral, nenechávej po sobě nepořádek. někdo si dal práci to uspořádat, protože na tom záleží.",
+          "nedokážeš to vrátit tak úhledně? snaž se, jak to jde, a řekni: „promiň, tak hezky jako u tebe to nedám, ale snaha byla!“ budou tě za to respektovat."
         ]
       }
     },
@@ -537,6 +571,13 @@
           "ako te neko ne pušta u svoju sobu ili ne prihvata tvoj zahtev za praćenje na privatnom nalogu, prosto pusti.",
           "ne navaljuj, ne ispituj ga i ne ljuti se. svako ima drugačije granice i niko ti ne duguje pristup."
         ]
+      },
+      "cs": {
+        "titre": "respektuj soukromí, i online",
+        "paragraphes": [
+          "když tě někdo nepustí do pokoje nebo nepřijme tvoji žádost o sledování na soukromém účtu, nech to být.",
+          "netlač na něj, nevyzvídej, nezlob se. každý má jiné hranice a nikdo ti nedluží přístup."
+        ]
       }
     },
     {
@@ -624,6 +665,13 @@
           "ako dođeš u goste a kod njih je nered, zadrži mišljenje za sebe. gost si, a ne inspektor, i ne znaš kroz šta prolaze.",
           "i nikad ne trači o tome kad odeš. većina ljudi to već zna, a srediće kad budu spremni."
         ]
+      },
+      "cs": {
+        "titre": "nepořádek u někoho doma? mlč",
+        "paragraphes": [
+          "když přijdeš na návštěvu a je tam nepořádek, nech si názor pro sebe. jsi host, ne inspektor, a nevíš, čím si ten člověk právě prochází.",
+          "a nepomlouvej to potom, až odejdeš. většina lidí o tom už ví a vyřeší to, až bude připravená."
+        ]
       }
     },
     {
@@ -675,6 +723,10 @@
       "sr": {
         "texte": "sačuvaj ovo i iskoristi jedno od ovoga na sledećoj večeri na koju ideš. sitnice se primete.",
         "gras": "ILI.. i dalje budi gost kog niko ne zove dvaput."
+      },
+      "cs": {
+        "texte": "ulož si to a zkus jednu z těchto věcí na další večeři, kam půjdeš. malých věcí si lidi všímají.",
+        "gras": "NEBO.. buď dál host, kterého nikdo nepozve podruhé."
       }
     }
   ]

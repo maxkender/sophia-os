@@ -1830,6 +1830,19 @@ async function appliquerRegles(
       d.reponse = await traduire(d.reponse, d.langue);
       return plan;
     }
+    // 10/12 (Max) : il veut reprendre (Roman, 09/12 : 25 messages après la fin) : jamais la phrase de fin, rien
+    // d'automatique au posteur ; la décision (réactiver ou non) va à Max, avec un brouillon d'attente à valider.
+    if (suite === "reprise") {
+      d.reponse = "";
+      d.niveau = "max";
+      d.categorie = "statut";
+      d.action = null;
+      d.action_valeur = null;
+      plan.muet = true;
+      plan.action_proposee = "Posteur arrêté qui demande à reprendre : le réactiver ou non (décision Max).";
+      plan.resume = plan.resume ?? "Posteur arrêté qui veut reprendre : pas de phrase de fin, décision Max.";
+      return plan;
+    }
     if (suite !== "fin") {
       d.reponse = "";
       d.niveau = "adrien";

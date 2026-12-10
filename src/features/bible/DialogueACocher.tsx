@@ -1,211 +1,281 @@
 /**
- * 10/12 (Max) : « À cocher ». Les posts importés d'un label dont la slide de fin est allumée attendent ici, un par un,
- * avant le pipeline : on regarde leurs slides (la dernière en grand) et on choisit, au clic ou au clavier
- * (R, A, N, X) : remplacer la dernière slide par la slide de fin de l'application, l'ajouter à la fin, rien, ou ne
- * pas importer. « Annuler » (Z) défait le dernier choix tant que le pipeline ne l'a pas pris. Voir `finApp.ts`.
+ * 10/12 (Max) : « À cocher ». Les posts importés d'un label dont la slide de fin est allumée attendent ici avant le
+ * pipeline. 1079 : on décide par compte. Pour chaque compte, 3 posts d'exemple (leurs slides, la dernière encadrée) :
+ * on choisit pour les 3 ; si c'est le même choix, un bouton l'applique à tous les posts à cocher du compte et en fait
+ * sa règle (ses prochains posts se cochent seuls). Si les 3 diffèrent, tous les posts du compte s'affichent et on
+ * choisit post par post, puis on valide d'un coup. Les règles se retirent en bas. Voir `finApp.ts`.
  */
 import * as React from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { ExternalLink, Undo2 } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogDescription, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@/components/ui/dialog";
-import { Kbd } from "@/components/ui/kbd";
 import { nomLangue } from "@/features/moteur/langues";
 import { cn } from "@/lib/utils";
 
 import {
-  CHOIX_FIN, type ChoixFin, choixDeTouche, CLE_A_COCHER, cocherFin, decocherFin, lireACocher, type PostACocher, postsRestants,
-  remplacementPossible,
+  CHOIX_FIN, type ChoixFin, choixPourPost, CLE_A_COCHER, CLE_REGLES_FIN, cocherCompte, cocherLot, type CompteACocher,
+  exemplesDuCompte, grouperParCompte, libelleChoix, lireACocher, lireReglesFin, oublierRegleFin, type PostACocher,
+  remplacementPossible, verdictExemples,
 } from "./finApp";
 import { vuesCourtes } from "./moodboard";
 
-const STYLE_CHOIX: Record<ChoixFin, string> = {
-  remplacer: "border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900",
-  ajouter: "border-stone-300 bg-white text-stone-900 hover:border-stone-500 dark:border-stone-600 dark:bg-stone-900 dark:text-white",
-  rien: "border-stone-300 bg-white text-stone-700 hover:border-stone-500 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-200",
-  ecarter: "border-rose-200 bg-rose-50 text-rose-700 hover:border-rose-400 dark:border-rose-900 dark:bg-rose-950/40 dark:text-rose-300",
+/** Une seule grille : tous les posts à cocher (la base en rend 300 au plus). */
+const LIMITE = 300;
+
+const STYLE_CHOISI: Record<ChoixFin, string> = {
+  remplacer: "border-stone-900 bg-stone-900 text-white dark:border-white dark:bg-white dark:text-stone-900",
+  ajouter: "border-teal-700 bg-teal-700 text-white dark:border-teal-400 dark:bg-teal-400 dark:text-stone-900",
+  rien: "border-stone-500 bg-stone-500 text-white",
+  ecarter: "border-rose-600 bg-rose-600 text-white",
 };
 
 export function DialogueACocher({ ouvert, onFermer }: { ouvert: boolean; onFermer: () => void }) {
   const qc = useQueryClient();
-  const liste = useQuery({ queryKey: CLE_A_COCHER, queryFn: () => lireACocher(), enabled: ouvert });
-  /** Les posts cochés pendant cette visite, dans l'ordre (le dernier se défait). */
-  const [faits, setFaits] = React.useState<{ id: string; choix: ChoixFin; handle: string | null }[]>([]);
-  const [occupe, setOccupe] = React.useState(false);
-  const [message, setMessage] = React.useState<{ ok: boolean; texte: string } | null>(null);
+  const liste = useQuery({ queryKey: [...CLE_A_COCHER, "tout"], queryFn: () => lireACocher(LIMITE), enabled: ouvert });
+  const regles = useQuery({ queryKey: CLE_REGLES_FIN, queryFn: lireReglesFin, enabled: ouvert, retry: false });
+  /** Ce qui a été coché pendant cette visite (une ligne par compte ou par lot). */
+  const [journal, setJournal] = React.useState<{ ok: boolean; texte: string }[]>([]);
 
   React.useEffect(() => {
-    if (!ouvert) { setFaits([]); setMessage(null); }
+    if (!ouvert) setJournal([]);
   }, [ouvert]);
 
-  const idsFaits = React.useMemo(() => new Set(faits.map((f) => f.id)), [faits]);
-  const restants = postsRestants(liste.data?.contenus ?? [], idsFaits);
-  const post = restants[0] ?? null;
-  // Le total vient de la dernière lecture : on retire les posts cochés depuis (encore dans la liste lue).
-  const reste = Math.max(0, (liste.data?.total ?? 0) - (liste.data?.contenus ?? []).filter((p) => idsFaits.has(p.id)).length);
+  const relire = React.useCallback(async () => {
+    await Promise.all([
+      qc.invalidateQueries({ queryKey: CLE_A_COCHER }),
+      qc.invalidateQueries({ queryKey: CLE_REGLES_FIN }),
+    ]);
+  }, [qc]);
 
-  const relire = () => qc.invalidateQueries({ queryKey: CLE_A_COCHER });
+  const noter = React.useCallback((ok: boolean, texte: string) => {
+    setJournal((j) => [...j, { ok, texte }]);
+    void relire();
+  }, [relire]);
 
-  const choisir = React.useCallback(async (choix: ChoixFin) => {
-    if (!post || occupe) return;
-    if (choix === "remplacer" && !remplacementPossible(post.slides.length)) {
-      setMessage({ ok: false, texte: "Trop peu de slides pour en retirer une : ajoute la slide de fin, ou rien." });
-      return;
-    }
-    setOccupe(true);
-    setMessage(null);
-    try {
-      const r = await cocherFin(post.id, choix);
-      if (r.ok) {
-        setFaits((f) => [...f, { id: post.id, choix, handle: post.handle }]);
-      } else {
-        setMessage({ ok: false, texte: r.raison === "déjà coché" ? "Ce post était déjà coché (ailleurs) : on passe au suivant." : r.raison });
-        if (r.raison === "déjà coché") setFaits((f) => [...f, { id: post.id, choix, handle: post.handle }]);
-      }
-    } catch (e) {
-      setMessage({ ok: false, texte: (e as Error).message });
-    } finally {
-      setOccupe(false);
-      // La liste ne montre que les 40 plus anciens : on la relit à chaque choix (les cochés en sortent).
-      void relire();
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [post, occupe]);
-
-  const annuler = React.useCallback(async () => {
-    const dernier = faits[faits.length - 1];
-    if (!dernier || occupe) return;
-    setOccupe(true);
-    setMessage(null);
-    try {
-      const r = await decocherFin(dernier.id);
-      if (r.ok) {
-        setFaits((f) => f.slice(0, -1));
-        await relire();
-        setMessage({ ok: true, texte: `Choix défait : @${dernier.handle ?? "?"} revient à cocher.` });
-      } else {
-        setMessage({ ok: false, texte: `Impossible de défaire : ${r.raison}.` });
-      }
-    } catch (e) {
-      setMessage({ ok: false, texte: (e as Error).message });
-    } finally {
-      setOccupe(false);
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [faits, occupe]);
-
-  React.useEffect(() => {
-    if (!ouvert) return;
-    const surTouche = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey) return;
-      const cible = e.target as HTMLElement | null;
-      if (cible && (cible.tagName === "INPUT" || cible.tagName === "TEXTAREA" || cible.isContentEditable)) return;
-      if (e.key.toUpperCase() === "Z") { e.preventDefault(); void annuler(); return; }
-      const choix = choixDeTouche(e.key);
-      if (choix) { e.preventDefault(); void choisir(choix); }
-    };
-    window.addEventListener("keydown", surTouche);
-    return () => window.removeEventListener("keydown", surTouche);
-  }, [ouvert, choisir, annuler]);
+  const comptes = grouperParCompte(liste.data?.contenus ?? []);
+  const total = liste.data?.total ?? 0;
+  const montres = liste.data?.contenus.length ?? 0;
 
   return (
     <Dialog open={ouvert} onOpenChange={(o) => !o && onFermer()}>
-      <DialogPopup className="max-w-4xl">
+      <DialogPopup className="max-w-5xl">
         <DialogHeader>
-          <DialogTitle className="text-base">À cocher {reste > 0 && <span className="ml-1 tabular-nums text-stone-400">{reste}</span>}</DialogTitle>
+          <DialogTitle className="text-base">À cocher {total > 0 && <span className="ml-1 tabular-nums text-stone-400">{total}</span>}</DialogTitle>
           <DialogDescription>
-            La slide de fin de l'application, post par post, avant l'import. Le choix vaut pour tous les comptes et toutes les langues.
+            Compte par compte : choisis la fin de 3 de ses posts. Si les 3 choix sont les mêmes, il vaut pour tous les posts
+            du compte, et pour ceux qui arriveront. Le choix vaut pour tous les comptes posteurs et toutes les langues.
           </DialogDescription>
         </DialogHeader>
-        <DialogPanel className="space-y-4 pb-5">
+        <DialogPanel className="space-y-5 pb-5">
+          {journal.length > 0 && (
+            <ul role="status" className="space-y-1 text-sm">
+              {journal.map((l, i) => (
+                <li key={i} className={l.ok ? "text-teal-700 dark:text-teal-400" : "text-rose-600"}>{l.texte}</li>
+              ))}
+            </ul>
+          )}
+
           {liste.isLoading ? (
             <p className="text-sm text-stone-500">Chargement…</p>
           ) : liste.isError ? (
             <p className="text-sm text-rose-600">{(liste.error as Error).message}</p>
-          ) : !post ? (
-            <p className="text-sm text-stone-500">{faits.length ? `Tout est coché (${faits.length} ce coup-ci).` : "Rien à cocher."}</p>
+          ) : comptes.length === 0 ? (
+            <p className="text-sm text-stone-500">Rien à cocher.</p>
           ) : (
-            <VuePost post={post} />
+            comptes.map((c) => <CarteCompte key={c.cle} compte={c} onFait={noter} />)
+          )}
+          {total > montres && (
+            <p className="text-xs text-stone-500">Les {montres} plus anciens sont montrés ; les autres viendront ensuite.</p>
           )}
 
-          {post && (
-            <div className="grid gap-2 sm:grid-cols-4" role="group" aria-label="Slide de fin">
-              {CHOIX_FIN.map((c) => {
-                const impossible = c.cle === "remplacer" && !remplacementPossible(post.slides.length);
-                return (
-                  <button
-                    key={c.cle}
-                    type="button"
-                    disabled={occupe || impossible}
-                    title={impossible ? "Trop peu de slides pour en retirer une." : c.aide}
-                    onClick={() => void choisir(c.cle)}
-                    className={cn("flex h-11 items-center justify-between gap-2 rounded-xl border px-3 text-sm font-medium transition disabled:opacity-40", STYLE_CHOIX[c.cle])}
-                  >
-                    {c.libelle}
-                    <Kbd className="bg-black/10 text-current dark:bg-white/15">{c.touche}</Kbd>
-                  </button>
-                );
-              })}
-            </div>
+          {(regles.data ?? []).length > 0 && (
+            <section className="space-y-2 border-t border-stone-200 pt-4 dark:border-stone-800">
+              <h3 className="text-sm font-medium">Règles des comptes</h3>
+              <ul className="space-y-1">
+                {regles.data!.map((r) => (
+                  <li key={r.id} className="flex items-center justify-between gap-3 text-sm">
+                    <span>@{r.handle_tiktok ?? "?"} → <span className="font-medium">{libelleChoix(r.fin_app_choix)}</span></span>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      title="Les prochains posts de ce compte redeviennent à cocher. Ceux déjà cochés ne bougent pas."
+                      onClick={async () => {
+                        try {
+                          await oublierRegleFin(r.id);
+                          noter(true, `@${r.handle_tiktok ?? "?"} : règle retirée, ses prochains posts seront à cocher.`);
+                        } catch (e) {
+                          noter(false, (e as Error).message);
+                        }
+                      }}
+                    >
+                      Oublier
+                    </Button>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
-
-          <div className="flex min-h-8 items-center justify-between gap-3">
-            <p role="status" className={cn("text-sm", message?.ok ? "text-teal-700 dark:text-teal-400" : "text-rose-600")}>{message?.texte}</p>
-            {faits.length > 0 && (
-              <Button variant="outline" size="sm" disabled={occupe} onClick={() => void annuler()}>
-                <Undo2 className="size-4" /> Annuler @{faits[faits.length - 1]!.handle ?? "?"} <Kbd>Z</Kbd>
-              </Button>
-            )}
-          </div>
         </DialogPanel>
       </DialogPopup>
     </Dialog>
   );
 }
 
-function VuePost({ post }: { post: PostACocher }) {
-  const derniere = post.slides[post.slides.length - 1] ?? null;
-  const autres = post.slides.slice(0, -1);
+function CarteCompte({ compte, onFait }: { compte: CompteACocher; onFait: (ok: boolean, texte: string) => void }) {
+  const exemples = React.useMemo(() => exemplesDuCompte(compte.posts), [compte.posts]);
+  const [choix, setChoix] = React.useState<Record<string, ChoixFin>>({});
+  const [occupe, setOccupe] = React.useState(false);
+  const verdict = verdictExemples(exemples, choix);
+  const nom = compte.handle ? `@${compte.handle}` : "Sans compte";
+  const n = compte.posts.length;
+  const choisir = (id: string, c: ChoixFin) => setChoix((x) => ({ ...x, [id]: c }));
+
+  // Les 3 exemples diffèrent : tous les posts du compte, chacun son choix.
+  const parPost = verdict.etat === "partage";
+  const autres = parPost ? compte.posts.filter((p) => !exemples.includes(p)) : [];
+  const choisis = compte.posts.filter((p) => choix[p.id]);
+
+  const appliquer = async (c: ChoixFin) => {
+    setOccupe(true);
+    try {
+      const r = compte.compte_id
+        ? await cocherCompte(compte.compte_id, c)
+        : await cocherLot(compte.posts.map((p) => ({ id: p.id, choix: choixPourPost(p, c) })));
+      const repli = r.replis ? ` (${r.replis} trop courts : slide ajoutée)` : "";
+      const echec = r.echecs ? `, ${r.echecs} en échec` : "";
+      const suite = compte.compte_id ? " Ses prochains posts aussi." : "";
+      onFait(r.echecs === 0, `${nom} : ${r.faits} posts cochés « ${libelleChoix(c)} »${repli}${echec}.${suite}`);
+    } catch (e) {
+      onFait(false, `${nom} : ${(e as Error).message}`);
+    } finally {
+      setOccupe(false);
+    }
+  };
+
+  const validerPostParPost = async () => {
+    setOccupe(true);
+    try {
+      const r = await cocherLot(choisis.map((p) => ({ id: p.id, choix: choix[p.id]! })));
+      const echec = r.echecs ? `, ${r.echecs} en échec` : "";
+      onFait(r.echecs === 0, `${nom} : ${r.faits} posts cochés un par un${echec}.`);
+      setChoix({});
+    } catch (e) {
+      onFait(false, `${nom} : ${(e as Error).message}`);
+    } finally {
+      setOccupe(false);
+    }
+  };
+
+  return (
+    <section className="space-y-3 rounded-2xl border border-stone-200 p-4 dark:border-stone-800" aria-label={`Compte ${nom}`}>
+      <header className="flex flex-wrap items-baseline justify-between gap-2">
+        <h3 className="font-medium">
+          {nom} <span className="font-normal tabular-nums text-stone-500">· {n} post{n > 1 ? "s" : ""} à cocher</span>
+        </h3>
+        {compte.regle && (
+          <span className="text-xs text-stone-500">Règle « {libelleChoix(compte.regle)} » : appliquée dans la minute.</span>
+        )}
+      </header>
+
+      <p className="text-xs text-stone-500">
+        {parPost
+          ? "Les exemples ne vont pas dans le même sens : choisis post par post."
+          : exemples.length < 3
+            ? `Choisis pour ${exemples.length > 1 ? `ses ${exemples.length} posts` : "son post"}.`
+            : "3 exemples de ce compte : choisis pour chacun."}
+      </p>
+
+      <div className="space-y-3">
+        {exemples.map((p) => (
+          <LignePost key={p.id} post={p} choix={choix[p.id] ?? null} onChoisir={(c) => choisir(p.id, c)} occupe={occupe} />
+        ))}
+        {autres.map((p) => (
+          <LignePost key={p.id} post={p} choix={choix[p.id] ?? null} onChoisir={(c) => choisir(p.id, c)} occupe={occupe} />
+        ))}
+      </div>
+
+      <footer className="flex flex-wrap items-center justify-end gap-3">
+        {verdict.etat === "incomplet" && (
+          <span className="text-xs text-stone-500">Encore {verdict.restants} à choisir.</span>
+        )}
+        {verdict.etat === "unanime" && (
+          <Button disabled={occupe} onClick={() => void appliquer(verdict.choix)}>
+            Appliquer « {libelleChoix(verdict.choix)} » {n > 1 ? `aux ${n} posts` : "au post"} de {nom}
+          </Button>
+        )}
+        {parPost && (
+          <Button disabled={occupe || choisis.length === 0} onClick={() => void validerPostParPost()}>
+            Valider les {choisis.length} posts choisis
+          </Button>
+        )}
+      </footer>
+    </section>
+  );
+}
+
+function LignePost({ post, choix, onChoisir, occupe }: {
+  post: PostACocher;
+  choix: ChoixFin | null;
+  onChoisir: (c: ChoixFin) => void;
+  occupe: boolean;
+}) {
   const vues = vuesCourtes(post.vues_source);
   const details = [
-    post.application?.nom, post.labels.join(", "), post.langue_source ? nomLangue(post.langue_source) : null,
-    vues ? `${vues} vues` : null, `${post.slides.length} slides`,
+    post.langue_source ? nomLangue(post.langue_source) : null, vues ? `${vues} vues` : null, `${post.slides.length} slides`,
   ].filter(Boolean).join(" · ");
+  const derniere = post.slides[post.slides.length - 1]?.position;
   return (
-    <div className="space-y-3" data-testid="post-a-cocher">
-      <div className="flex items-center justify-between gap-3">
-        <div className="min-w-0">
-          <p className="truncate font-medium">@{post.handle ?? "?"} {post.titre && <span className="font-normal text-stone-500">— {post.titre}</span>}</p>
-          <p className="text-xs text-stone-500">{details}</p>
-        </div>
+    <div className="space-y-2" data-testid="post-a-cocher">
+      <div className="flex items-center justify-between gap-3 text-xs">
+        <p className="min-w-0 truncate text-stone-600 dark:text-stone-300">
+          {post.titre ?? "Sans légende"} <span className="text-stone-400">· {details}</span>
+        </p>
         {post.source_url && (
-          <a href={post.source_url} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-1 text-xs text-stone-500 hover:text-stone-900 hover:underline">
+          <a href={post.source_url} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-1 text-stone-500 hover:text-stone-900 hover:underline">
             TikTok <ExternalLink className="size-3" />
           </a>
         )}
       </div>
-      <div className="flex gap-4">
-        <div className="grid min-w-0 flex-1 grid-cols-4 content-start gap-1.5 sm:grid-cols-5">
-          {autres.map((s) => <Miniature key={s.position} slide={s} />)}
-        </div>
-        {derniere && (
-          <figure className="w-56 shrink-0 space-y-1">
-            <Image url={derniere.url} alt={`Dernière slide (${derniere.position})`} className="aspect-[9/16] w-full rounded-xl ring-2 ring-amber-400" />
-            <figcaption className="text-center text-xs font-medium text-amber-700 dark:text-amber-400">Dernière slide ({derniere.position})</figcaption>
-          </figure>
-        )}
+      <div className="flex items-end gap-1.5 overflow-x-auto pb-1">
+        {post.slides.map((s) => {
+          const estDerniere = s.position === derniere;
+          return (
+            <figure key={s.position} className={cn("relative shrink-0", estDerniere ? "w-32" : "w-20")}>
+              <Image
+                url={s.url}
+                alt={estDerniere ? `Dernière slide (${s.position})` : `Slide ${s.position}`}
+                className={cn("aspect-[9/16] w-full rounded-lg", estDerniere && "ring-2 ring-amber-400")}
+              />
+              <span className="absolute left-1 top-1 rounded bg-black/60 px-1 text-[10px] font-medium text-white">{s.position}</span>
+            </figure>
+          );
+        })}
+      </div>
+      <div className="grid gap-1.5 sm:grid-cols-4" role="group" aria-label="Slide de fin">
+        {CHOIX_FIN.map((c) => {
+          const impossible = c.cle === "remplacer" && !remplacementPossible(post.slides.length);
+          const choisi = choix === c.cle;
+          return (
+            <button
+              key={c.cle}
+              type="button"
+              aria-pressed={choisi}
+              disabled={occupe || impossible}
+              title={impossible ? "Trop peu de slides pour en retirer une." : c.aide}
+              onClick={() => onChoisir(c.cle)}
+              className={cn(
+                "h-9 rounded-lg border px-3 text-sm font-medium transition disabled:opacity-40",
+                choisi ? STYLE_CHOISI[c.cle] : "border-stone-300 bg-white text-stone-800 hover:border-stone-500 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-100",
+              )}
+            >
+              {c.libelle}
+            </button>
+          );
+        })}
       </div>
     </div>
-  );
-}
-
-function Miniature({ slide }: { slide: { position: number; url: string | null } }) {
-  return (
-    <figure className="relative">
-      <Image url={slide.url} alt={`Slide ${slide.position}`} className="aspect-[9/16] w-full rounded-lg" />
-      <span className="absolute left-1 top-1 rounded bg-black/60 px-1 text-[10px] font-medium text-white">{slide.position}</span>
-    </figure>
   );
 }
 

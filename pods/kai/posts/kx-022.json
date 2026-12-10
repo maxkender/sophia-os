@@ -1,0 +1,706 @@
+{
+ "id": "kx-022",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+  "vues": 17100,
+  "publie_le": "2026-12-06",
+  "accroche": "HOW TO BECOME FINE AS F**K"
+ },
+ "titre": {
+  "en": "How to become fine as f**k",
+  "sr": "Kako da izgledaš odlično do bola",
+  "hu": "Hogyan legyél átkozott jó pasi",
+  "it": "Come diventare bello da paura",
+  "ro": "Cum să arăți incredibil de bine",
+  "de": "So siehst du richtig gut aus",
+  "tr": "Nasıl çok yakışıklı olunur"
+ },
+ "legendes": {
+  "en": "Start taking care of your appearance 🔥 #GlowUp #selfimprovement #groomingtips #glowuptips",
+  "sr": "Počni da brineš o svom izgledu 🔥 #glowup #samorazvoj #nega #muškarci",
+  "hu": "Kezdj el törődni a megjelenéseddel 🔥 #glowup #onfejlesztes #apolas #ferfiak",
+  "it": "Inizia a prenderti cura del tuo aspetto 🔥 #glowup #crescitapersonale #curapersonale #uomo",
+  "ro": "Începe să ai grijă de aspectul tău 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati",
+  "de": "Fang an, auf dein Aussehen zu achten 🔥 #glowup #selbstverbesserung #pflege #männer",
+  "tr": "Görünümüne özen göstermeye başla 🔥 #glowup #kişiselgelişim #bakım #erkek"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7624323771612121876"
+ },
+ "notes": "Remake de son post « HOW TO BECOME FINE AS F**K » (6/12, 17,1 k vues, 1er de « Posts prouvés à refaire » le 10/12), même musique. SES 6 slides au pixel près, son personnage compris, dans son gabarit ✗ → ✓ (en-tête Bebas, son trait noir gardé ; pastilles Bebas ; légende Poppins). Sa slide 4 avait une pub (BEAUND JAW MASSAGER, « Over 300,000 units sold… beaund.us ») : son appareil et son gel effacés, la case Calyra à leur place (« TRACK YOUR MEALS » : un visage plus sec montre la mâchoire, la carte calories et macros de l'appli, libellés traduits, et son logo). « COCONUT OIL PULLING (Removes Surface Stains) » → « (After Brushing, Never Instead) » ; « LEMON BALM » sous une eau aromatisée → « INFUSED WATER (Helps You Drink More) » ; « VASELINE ON LIPS » → « LIP BALM », ses marques floutées. Textes traduits à la main dans les 7 langues (10/12).",
+ "images": {
+  "images/source/7716301236647087367/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 1
+  },
+  "images/source/7716301236647087367/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 2
+  },
+  "images/source/7716301236647087367/3.jpg": {
+   "source": "sa slide 3 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 3
+  },
+  "images/source/7716301236647087367/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 4
+  },
+  "images/source/7716301236647087367/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 5
+  },
+  "images/source/7716301236647087367/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7716301236647087367",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7716301236647087367/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      80,
+      150,
+      1280,
+      625
+     ],
+     "taille": 215
+    }
+   ],
+   "en": {
+    "t": "HOW TO\n{BECOME FINE}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\n{IZGLEDAŠ ODLIČNO}\nDO BOLA"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\n{ÁTKOZOTT JÓ}\nPASI"
+   },
+   "it": {
+    "t": "COME DIVENTARE\n{BELLO}\nDA PAURA"
+   },
+   "ro": {
+    "t": "CUM SĂ ARĂȚI\n{INCREDIBIL}\nDE BINE"
+   },
+   "de": {
+    "t": "SO SIEHST DU\n{RICHTIG GUT}\nAUS"
+   },
+   "tr": {
+    "t": "NASIL\n{ÇOK YAKIŞIKLI}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7716301236647087367/2.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      110,
+      818,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      110,
+      1518,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      50,
+      1606,
+      690,
+      72
+     ],
+     "taille": 38,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "WHITER TEETH",
+    "a": "TOO MUCH COFFEE",
+    "b": "COCONUT OIL PULLING",
+    "c": "(After Brushing, Never Instead)"
+   },
+   "sr": {
+    "h": "BELJI ZUBI",
+    "a": "PREVIŠE KAFE",
+    "b": "KOKOSOVO ULJE",
+    "c": "(Posle pranja zuba, nikad umesto)"
+   },
+   "hu": {
+    "h": "FEHÉREBB FOGAK",
+    "a": "TÚL SOK KÁVÉ",
+    "b": "KÓKUSZOLAJ",
+    "c": "(Fogmosás után, nem helyette)"
+   },
+   "it": {
+    "h": "DENTI PIÙ BIANCHI",
+    "a": "TROPPO CAFFÈ",
+    "b": "OLIO DI COCCO",
+    "c": "(Dopo i denti, mai al posto)"
+   },
+   "ro": {
+    "h": "DINȚI MAI ALBI",
+    "a": "PREA MULTĂ CAFEA",
+    "b": "ULEI DE COCOS",
+    "c": "(După periaj, niciodată în loc)"
+   },
+   "de": {
+    "h": "WEISSERE ZÄHNE",
+    "a": "ZU VIEL KAFFEE",
+    "b": "ÖLZIEHEN",
+    "c": "(Nach dem Zähneputzen, nie statt)"
+   },
+   "tr": {
+    "h": "DAHA BEYAZ DİŞLER",
+    "a": "FAZLA KAHVE",
+    "b": "YAĞ ÇEKME",
+    "c": "(Fırçaladıktan sonra, yerine değil)"
+   }
+  },
+  {
+   "image": "images/source/7716301236647087367/3.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      110,
+      818,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      110,
+      1518,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      50,
+      1606,
+      690,
+      72
+     ],
+     "taille": 38,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "EYEBAGS",
+    "a": "DOOM SCROLLING",
+    "b": "ICE SPOON",
+    "c": "(Cools Puffy Eyes)"
+   },
+   "sr": {
+    "h": "PODOČNJACI",
+    "a": "BESKRAJNO SKROLOVANJE",
+    "b": "LEDENA KAŠIKA",
+    "c": "(Hladi natečene oči)"
+   },
+   "hu": {
+    "h": "SZEM ALATTI TÁSKÁK",
+    "a": "VÉGTELEN GÖRGETÉS",
+    "b": "JEGES KANÁL",
+    "c": "(Lehűti a duzzadt szemet)"
+   },
+   "it": {
+    "h": "BORSE SOTTO GLI OCCHI",
+    "a": "SCROLL INFINITO",
+    "b": "CUCCHIAIO GHIACCIATO",
+    "c": "(Rinfresca gli occhi gonfi)"
+   },
+   "ro": {
+    "h": "PUNGI SUB OCHI",
+    "a": "SCROLL FĂRĂ OPRIRE",
+    "b": "LINGURĂ RECE",
+    "c": "(Răcorește ochii umflați)"
+   },
+   "de": {
+    "h": "TRÄNENSÄCKE",
+    "a": "ENDLOS-SCROLLEN",
+    "b": "EISLÖFFEL",
+    "c": "(Kühlt geschwollene Augen)"
+   },
+   "tr": {
+    "h": "GÖZ ALTI TORBALARI",
+    "a": "SONSUZ KAYDIRMA",
+    "b": "BUZ GİBİ KAŞIK",
+    "c": "(Şiş gözleri serinletir)"
+   }
+  },
+  {
+   "image": "images/source/7716301236647087367/4.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      110,
+      818,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      600,
+      1120,
+      22,
+      380
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      110,
+      1100,
+      500,
+      400
+     ]
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      110,
+      1518,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      120,
+      1630,
+      1100,
+      150
+     ],
+     "taille": 40,
+     "lignes": 3
+    }
+   ],
+   "en": {
+    "h": "SHARP JAWLINE",
+    "a": "MOUTH BREATHING",
+    "b": "TRACK YOUR MEALS",
+    "c": "(A leaner face shows your jawline. The Calyra app shows what's in your meal from a photo.)",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "h": "OŠTRA VILICA",
+    "a": "DISANJE NA USTA",
+    "b": "PRATI SVOJE OBROKE",
+    "c": "(Mršavije lice otkriva vilicu. Aplikacija Calyra ti sa slike pokaže šta je u obroku.)",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "h": "ÉLES ÁLLKAPOCS",
+    "a": "SZÁJLÉGZÉS",
+    "b": "KÖVESD AZ ÉTKEZÉSEID",
+    "c": "(A szikárabb arc kirajzolja az állkapcsot. A Calyra alkalmazás egy fotóból megmutatja, mi van az ételedben.)",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "h": "MASCELLA DEFINITA",
+    "a": "RESPIRARE CON LA BOCCA",
+    "b": "TIENI TRACCIA DEI PASTI",
+    "c": "(Un viso più asciutto mostra la mascella. L'app Calyra ti mostra cosa c'è nel piatto da una foto.)",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "h": "MAXILAR DEFINIT",
+    "a": "RESPIRAT PE GURĂ",
+    "b": "URMĂREȘTE-ȚI MESELE",
+    "c": "(O față mai suplă îți arată maxilarul. Aplicația Calyra îți arată ce e în farfurie dintr-o poză.)",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "h": "MARKANTE KIEFERLINIE",
+    "a": "MUNDATMUNG",
+    "b": "TRACKE DEINE MAHLZEITEN",
+    "c": "(Ein schlankeres Gesicht zeigt deine Kieferlinie. Die Calyra-App zeigt dir per Foto, was in deinem Essen steckt.)",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "h": "BELİRGİN ÇENE HATTI",
+    "a": "AĞIZDAN NEFES",
+    "b": "ÖĞÜNLERİNİ TAKİP ET",
+    "c": "(Daha ince bir yüz çene hattını ortaya çıkarır. Calyra uygulaması tabağında ne olduğunu bir fotoğrafla gösterir.)",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7716301236647087367/5.jpg",
+   "zones": [
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      110,
+      818,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      110,
+      1518,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      50,
+      1606,
+      690,
+      72
+     ],
+     "taille": 38,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "DEBLOAT",
+    "a": "HIGH-SALT FOODS",
+    "b": "INFUSED WATER",
+    "c": "(Helps You Drink More)"
+   },
+   "sr": {
+    "h": "MANJE NADUTOSTI",
+    "a": "PREVIŠE SOLI",
+    "b": "VODA SA VOĆEM",
+    "c": "(Pomaže da piješ više)"
+   },
+   "hu": {
+    "h": "PUFFADÁS ELLEN",
+    "a": "SÓS ÉTELEK",
+    "b": "ÍZESÍTETT VÍZ",
+    "c": "(Segít többet inni)"
+   },
+   "it": {
+    "h": "SGONFIARSI",
+    "a": "CIBI SALATI",
+    "b": "ACQUA AROMATIZZATA",
+    "c": "(Ti aiuta a bere di più)"
+   },
+   "ro": {
+    "h": "ANTI-BALONARE",
+    "a": "MÂNCARE SĂRATĂ",
+    "b": "APĂ CU FRUCTE",
+    "c": "(Te ajută să bei mai mult)"
+   },
+   "de": {
+    "h": "WENIGER AUFGEBLÄHT",
+    "a": "SALZIGES ESSEN",
+    "b": "FRUCHTWASSER",
+    "c": "(Hilft dir, mehr zu trinken)"
+   },
+   "tr": {
+    "h": "ŞİŞKİNLİĞE SON",
+    "a": "TUZLU YİYECEKLER",
+    "b": "MEYVELİ SU",
+    "c": "(Daha çok su içmeni sağlar)"
+   }
+  },
+  {
+   "image": "images/source/7716301236647087367/6.jpg",
+   "zones": [
+    {
+     "id": "m1",
+     "type": "flou",
+     "box": [
+      205,
+      1282,
+      200,
+      90
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "flou",
+     "box": [
+      450,
+      1205,
+      76,
+      150
+     ]
+    },
+    {
+     "id": "h",
+     "type": "entete",
+     "box": [
+      60,
+      118,
+      1320,
+      178
+     ],
+     "taille": 184,
+     "base": 265,
+     "souligne": false
+    },
+    {
+     "id": "a",
+     "type": "pastille",
+     "box": [
+      110,
+      818,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "b",
+     "type": "pastille",
+     "box": [
+      110,
+      1518,
+      560,
+      86
+     ],
+     "haut": 70,
+     "rayon": 0.5,
+     "marge": 42,
+     "largeur": 412,
+     "police": "bebas",
+     "taille": 64
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "box": [
+      50,
+      1606,
+      690,
+      72
+     ],
+     "taille": 38,
+     "lignes": 1
+    }
+   ],
+   "en": {
+    "h": "SMOOTH LIPS",
+    "a": "LIP LICKING",
+    "b": "LIP BALM",
+    "c": "(Soft, Hydrated Lips)"
+   },
+   "sr": {
+    "h": "GLATKE USNE",
+    "a": "LIZANJE USANA",
+    "b": "BALZAM ZA USNE",
+    "c": "(Meke, hidrirane usne)"
+   },
+   "hu": {
+    "h": "SIMA AJKAK",
+    "a": "AJAKNYALOGATÁS",
+    "b": "AJAKBALZSAM",
+    "c": "(Puha, hidratált ajkak)"
+   },
+   "it": {
+    "h": "LABBRA LISCE",
+    "a": "LECCARSI LE LABBRA",
+    "b": "BURROCACAO",
+    "c": "(Labbra morbide e idratate)"
+   },
+   "ro": {
+    "h": "BUZE FINE",
+    "a": "LINSUL BUZELOR",
+    "b": "BALSAM DE BUZE",
+    "c": "(Buze moi și hidratate)"
+   },
+   "de": {
+    "h": "GLATTE LIPPEN",
+    "a": "LIPPENLECKEN",
+    "b": "LIPPENBALSAM",
+    "c": "(Weiche, gepflegte Lippen)"
+   },
+   "tr": {
+    "h": "PÜRÜZSÜZ DUDAKLAR",
+    "a": "DUDAK YALAMA",
+    "b": "DUDAK BALMI",
+    "c": "(Yumuşak, nemli dudaklar)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,934 @@
+{
+ "id": "cg-015",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+  "vues": 17700,
+  "publie_le": "2026-04-15",
+  "accroche": "6 habits of people who quietly get very rich"
+ },
+ "titre": {
+  "en": "6 habits of people who quietly get very rich",
+  "hu": "6 szokás azoktól, akik csendben meggazdagodnak",
+  "sr": "6 navika ljudi koji tiho postaju veoma bogati",
+  "it": "6 abitudini delle persone che diventano ricche in silenzio",
+  "ro": "6 obiceiuri ale oamenilor care se îmbogățesc în liniște",
+  "pt-BR": "6 hábitos de pessoas que ficam muito ricas em silêncio",
+  "tr": "sessizce çok zengin olan insanların 6 alışkanlığı"
+ },
+ "legendes": {
+  "en": "6 habits of people who quietly get very rich 🤍\n\n#itgirl #richgirl #wealth #habits #coolgirl",
+  "hu": "6 szokás azoktól, akik csendben meggazdagodnak 🤍\n\n#itgirl #richgirl #pénzügyek #szokások #motiváció",
+  "sr": "6 navika ljudi koji tiho postaju veoma bogati 🤍\n\n#itgirl #richgirl #finansije #navike #motivacija",
+  "it": "6 abitudini delle persone che diventano ricche in silenzio 🤍\n\n#itgirl #richgirl #finanza #abitudini #motivazione",
+  "ro": "6 obiceiuri ale oamenilor care se îmbogățesc în liniște 🤍\n\n#itgirl #richgirl #finante #obiceiuri #motivatie",
+  "pt-BR": "6 hábitos de pessoas que ficam muito ricas em silêncio 🤍\n\n#itgirl #richgirl #financas #habitos #motivacao",
+  "tr": "sessizce çok zengin olan insanların 6 alışkanlığı 🤍\n\n#itgirl #richgirl #finans #alışkanlıklar #motivasyon"
+ },
+ "musique": {
+  "titre": "i love vlada",
+  "url": "https://www.tiktok.com/music/i-love-vlada-7262356106323004193"
+ },
+ "notes": "Remake d'un post prouvé (17,7 k) : « 6 habits of people who quietly get very rich » (15/04, 7 slides : sa couverture, puis une habitude par slide, chiffre en italique, titre en capitales condensées, paragraphe) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans ses polices (Cormorant Garamond, Oranienbaum, Questrial : ajoutées à l'atelier, OFL) dans les 7 langues. Ses paragraphes justifiés (habitudes 2 et 6) alignés à gauche. Slide 4 (au milieu) : son habitude 3 (« they keep their goals private ») devient l'habitude Artura (« one masterpiece and its story with an app like Artura »), le LOGO dessous ; jamais une capture.",
+ "images": {
+  "images/source/7629070952239828246/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 1
+  },
+  "images/source/7629070952239828246/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 2
+  },
+  "images/source/7629070952239828246/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 3
+  },
+  "images/source/7629070952239828246/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 4
+  },
+  "images/source/7629070952239828246/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 5
+  },
+  "images/source/7629070952239828246/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 6
+  },
+  "images/source/7629070952239828246/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7629070952239828246",
+   "slide": 7
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7629070952239828246/1.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      395,
+      507,
+      325,
+      103
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      170,
+      603,
+      770,
+      244
+     ]
+    },
+    {
+     "id": "a",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      20,
+      508,
+      1040,
+      119
+     ],
+     "taille": 113,
+     "pas": 1.0,
+     "largeur": 1000,
+     "espace": -0.02
+    },
+    {
+     "id": "b",
+     "type": "titre",
+     "police": "corm",
+     "efface": "rien",
+     "box": [
+      20,
+      603,
+      1040,
+      130
+     ],
+     "taille": 124,
+     "pas": 1.0,
+     "largeur": 1000,
+     "espace": -0.02
+    },
+    {
+     "id": "c",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      20,
+      708,
+      1040,
+      119
+     ],
+     "taille": 113,
+     "pas": 1.0,
+     "largeur": 1000,
+     "espace": -0.02
+    }
+   ],
+   "en": {
+    "a": "6 habits",
+    "b": "of people who",
+    "c": "quietly get very rich"
+   },
+   "hu": {
+    "a": "6 szokás",
+    "b": "azoktól, akik",
+    "c": "csendben meggazdagodnak"
+   },
+   "sr": {
+    "a": "6 navika",
+    "b": "ljudi koji",
+    "c": "tiho postaju veoma bogati"
+   },
+   "it": {
+    "a": "6 abitudini",
+    "b": "delle persone che",
+    "c": "diventano ricche in silenzio"
+   },
+   "ro": {
+    "a": "6 obiceiuri",
+    "b": "ale oamenilor care",
+    "c": "se îmbogățesc în liniște"
+   },
+   "pt-BR": {
+    "a": "6 hábitos",
+    "b": "de pessoas que",
+    "c": "ficam muito ricas em silêncio"
+   },
+   "tr": {
+    "a": "sessizce çok zengin",
+    "b": "olan insanların",
+    "c": "6 alışkanlığı"
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/2.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      494,
+      342,
+      92,
+      85
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      25,
+      453,
+      760,
+      69
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      303,
+      552,
+      485,
+      69
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      153,
+      654,
+      816,
+      56
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      171,
+      706,
+      762,
+      56
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      134,
+      758,
+      835,
+      56
+     ]
+    },
+    {
+     "id": "m6",
+     "type": "masque",
+     "box": [
+      494,
+      817,
+      115,
+      41
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      430,
+      315,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      225,
+      449,
+      640,
+      176
+     ],
+     "taille": 70,
+     "pas": 1.41,
+     "largeur": 560
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      121,
+      609,
+      860,
+      294
+     ],
+     "taille": 37,
+     "pas": 1.4,
+     "largeur": 800
+    }
+   ],
+   "en": {
+    "n": "1.",
+    "t": "THEY ACT BEFORE THEY FEEL READY",
+    "p": "They do not stay stuck in planning mode. Once something makes sense enough, they move. Action gives them information that planning never does."
+   },
+   "hu": {
+    "n": "1.",
+    "t": "CSELEKSZENEK, MIELŐTT KÉSZNEK ÉREZNÉK MAGUKAT",
+    "p": "Nem ragadnak le a tervezésnél. Ha valami elég értelmesnek tűnik, lépnek. A cselekvés olyan információt ad, amit a tervezés soha."
+   },
+   "sr": {
+    "n": "1.",
+    "t": "DELUJU PRE NEGO ŠTO SE OSETE SPREMNIM",
+    "p": "Ne zaglave u planiranju. Čim nešto ima dovoljno smisla, kreću. Akcija im daje informacije koje planiranje nikad ne da."
+   },
+   "it": {
+    "n": "1.",
+    "t": "AGISCONO PRIMA DI SENTIRSI PRONTE",
+    "p": "Non restano bloccate nella pianificazione. Appena una cosa ha abbastanza senso, si muovono. L’azione dà loro informazioni che la pianificazione non darà mai."
+   },
+   "ro": {
+    "n": "1.",
+    "t": "ACȚIONEAZĂ ÎNAINTE SĂ SE SIMTĂ PREGĂTIȚI",
+    "p": "Nu rămân blocați în planificare. Când ceva are destul sens, trec la fapte. Acțiunea le dă informații pe care planificarea nu le dă niciodată."
+   },
+   "pt-BR": {
+    "n": "1.",
+    "t": "ELAS AGEM ANTES DE SE SENTIREM PRONTAS",
+    "p": "Não ficam presas no modo planejamento. Quando algo faz sentido o suficiente, elas agem. A ação traz informações que o planejamento nunca traz."
+   },
+   "tr": {
+    "n": "1.",
+    "t": "HAZIR HİSSETMEDEN HAREKETE GEÇERLER",
+    "p": "Planlama modunda takılıp kalmazlar. Bir şey yeterince mantıklı geldiğinde harekete geçerler. Eylem, planlamanın asla vermediği bilgiyi verir."
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/3.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      150,
+      535,
+      690,
+      135
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      150,
+      575,
+      100,
+      95
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      275,
+      664,
+      190,
+      72
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      203,
+      756,
+      712,
+      173
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      85,
+      558,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      274,
+      532,
+      580,
+      222
+     ],
+     "taille": 70,
+     "pas": 0.93,
+     "largeur": 560,
+     "aligne": "gauche"
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      207,
+      736,
+      710,
+      243
+     ],
+     "taille": 30,
+     "pas": 1.45,
+     "largeur": 690,
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "n": "2.",
+    "t": "THEY ARE CLEAR ABOUT WHAT THEY WANT",
+    "p": "They are clear on their goals and priorities. When something comes up, they assess whether it directly supports those goals and moves them closer to what they are building."
+   },
+   "hu": {
+    "n": "2.",
+    "t": "PONTOSAN TUDJÁK, MIT AKARNAK",
+    "p": "Tisztában vannak a céljaikkal és a prioritásaikkal. Ha jön valami, megnézik, hogy közvetlenül szolgálja-e ezeket a célokat, és közelebb viszi-e őket ahhoz, amit építenek."
+   },
+   "sr": {
+    "n": "2.",
+    "t": "ZNAJU TAČNO ŠTA ŽELE",
+    "p": "Jasni su u vezi sa svojim ciljevima i prioritetima. Kad se nešto pojavi, procene da li to direktno podržava te ciljeve i približava ih onome što grade."
+   },
+   "it": {
+    "n": "2.",
+    "t": "SANNO ESATTAMENTE COSA VOGLIONO",
+    "p": "Hanno chiari obiettivi e priorità. Quando arriva qualcosa, valutano se sostiene davvero quegli obiettivi e le avvicina a ciò che stanno costruendo."
+   },
+   "ro": {
+    "n": "2.",
+    "t": "ȘTIU CLAR CE VOR",
+    "p": "Își cunosc bine obiectivele și prioritățile. Când apare ceva, evaluează dacă le susține direct obiectivele și îi apropie de ceea ce construiesc."
+   },
+   "pt-BR": {
+    "n": "2.",
+    "t": "ELAS SABEM EXATAMENTE O QUE QUEREM",
+    "p": "Têm clareza sobre seus objetivos e prioridades. Quando algo aparece, avaliam se aquilo apoia diretamente esses objetivos e as aproxima do que estão construindo."
+   },
+   "tr": {
+    "n": "2.",
+    "t": "NE İSTEDİKLERİNİ NET BİLİRLER",
+    "p": "Hedefleri ve öncelikleri konusunda nettirler. Bir şey çıktığında, bunun o hedefleri doğrudan destekleyip desteklemediğine ve onları kurdukları şeye yaklaştırıp yaklaştırmadığına bakarlar."
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/4.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      500,
+      413,
+      80,
+      88
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      315,
+      538,
+      470,
+      69
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      342,
+      610,
+      419,
+      69
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      143,
+      696,
+      827,
+      134
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      422,
+      389,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      160,
+      534,
+      780,
+      149
+     ],
+     "taille": 70,
+     "pas": 1.03,
+     "largeur": 700
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      126,
+      651,
+      860,
+      224
+     ],
+     "taille": 30,
+     "pas": 1.5,
+     "largeur": 800
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      500,
+      880,
+      110,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "n": "3.",
+    "t": "THEY KEEP FEEDING THEIR MIND",
+    "p": "They give a few minutes a day to something that sharpens their taste, like one masterpiece and its story with an app like Artura. Curiosity compounds, just like money."
+   },
+   "hu": {
+    "n": "3.",
+    "t": "FOLYAMATOSAN TÁPLÁLJÁK AZ ELMÉJÜKET",
+    "p": "Naponta pár percet szánnak valamire, ami csiszolja az ízlésüket, például egy remekműre és a történetére egy olyan appal, mint az Artura. A kíváncsiság kamatozik, akárcsak a pénz."
+   },
+   "sr": {
+    "n": "3.",
+    "t": "STALNO HRANE SVOJ UM",
+    "p": "Svaki dan odvoje par minuta za nešto što izoštrava njihov ukus, recimo jedno remek-delo i njegovu priču uz aplikaciju kao što je Artura. Radoznalost raste kao kamata, baš kao novac."
+   },
+   "it": {
+    "n": "3.",
+    "t": "NUTRONO SEMPRE LA LORO MENTE",
+    "p": "Dedicano qualche minuto al giorno a qualcosa che affina il loro gusto, come un capolavoro e la sua storia con un’app come Artura. La curiosità si accumula, proprio come il denaro."
+   },
+   "ro": {
+    "n": "3.",
+    "t": "ÎȘI HRĂNESC MEREU MINTEA",
+    "p": "Dau câteva minute pe zi pentru ceva care le rafinează gustul, de pildă o capodoperă și povestea ei cu o aplicație ca Artura. Curiozitatea crește în timp, exact ca banii."
+   },
+   "pt-BR": {
+    "n": "3.",
+    "t": "ELAS ALIMENTAM A MENTE TODOS OS DIAS",
+    "p": "Reservam alguns minutos por dia para algo que refina o gosto, como uma obra-prima e a sua história com um app como o Artura. A curiosidade rende juros, assim como o dinheiro."
+   },
+   "tr": {
+    "n": "3.",
+    "t": "ZİHİNLERİNİ HEP BESLERLER",
+    "p": "Her gün zevklerini inceltecek bir şeye birkaç dakika ayırırlar; örneğin Artura gibi bir uygulamayla bir başyapıt ve hikâyesi. Merak da para gibi katlanarak büyür."
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/5.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      476,
+      454,
+      95,
+      67
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      284,
+      536,
+      558,
+      134
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      285,
+      708,
+      586,
+      204
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      413,
+      409,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      243,
+      532,
+      640,
+      142
+     ],
+     "taille": 70,
+     "pas": 1.03,
+     "largeur": 560
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      258,
+      663,
+      640,
+      294
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 580
+    }
+   ],
+   "en": {
+    "n": "4.",
+    "t": "THEY TEST QUICKLY AND MOVE ON",
+    "p": "They take action, see what works, adjust and try again. Failure is treated as data, not a personal setback."
+   },
+   "hu": {
+    "n": "4.",
+    "t": "GYORSAN KIPRÓBÁLNAK, AZTÁN LÉPNEK TOVÁBB",
+    "p": "Cselekszenek, megnézik, mi működik, módosítanak, és újra próbálkoznak. A kudarc számukra adat, nem személyes visszaesés."
+   },
+   "sr": {
+    "n": "4.",
+    "t": "BRZO TESTIRAJU I IDU DALJE",
+    "p": "Deluju, vide šta funkcioniše, prilagode se i pokušaju ponovo. Neuspeh je za njih podatak, a ne lični poraz."
+   },
+   "it": {
+    "n": "4.",
+    "t": "PROVANO IN FRETTA E VANNO AVANTI",
+    "p": "Agiscono, vedono cosa funziona, aggiustano e riprovano. Il fallimento è un dato, non una sconfitta personale."
+   },
+   "ro": {
+    "n": "4.",
+    "t": "TESTEAZĂ REPEDE ȘI MERG MAI DEPARTE",
+    "p": "Acționează, văd ce funcționează, ajustează și încearcă din nou. Eșecul e pentru ei o informație, nu o înfrângere personală."
+   },
+   "pt-BR": {
+    "n": "4.",
+    "t": "ELAS TESTAM RÁPIDO E SEGUEM EM FRENTE",
+    "p": "Agem, veem o que funciona, ajustam e tentam de novo. O fracasso é tratado como dado, não como derrota pessoal."
+   },
+   "tr": {
+    "n": "4.",
+    "t": "HIZLA DENER VE YOLLARINA DEVAM EDERLER",
+    "p": "Harekete geçer, neyin işe yaradığını görür, düzeltir ve yeniden denerler. Başarısızlık onlar için kişisel bir yenilgi değil, bir veridir."
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/6.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      500,
+      425,
+      90,
+      88
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      251,
+      557,
+      594,
+      146
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      108,
+      742,
+      862,
+      153
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      431,
+      401,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      158,
+      553,
+      780,
+      154
+     ],
+     "taille": 70,
+     "pas": 1.07,
+     "largeur": 700
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      80,
+      697,
+      920,
+      243
+     ],
+     "taille": 37,
+     "pas": 1.4,
+     "largeur": 860
+    }
+   ],
+   "en": {
+    "n": "5.",
+    "t": "THEY ARE SELECTIVE WITH THEIR TIME",
+    "p": "They do not agree to everything just because it sounds good. Protecting their time and energy allows them to focus on things that actually matter."
+   },
+   "hu": {
+    "n": "5.",
+    "t": "MEGVÁLOGATJÁK, MIRE SZÁNNAK IDŐT",
+    "p": "Nem mondanak igent mindenre csak azért, mert jól hangzik. Az idejük és az energiájuk védelme lehetővé teszi, hogy arra figyeljenek, ami tényleg számít."
+   },
+   "sr": {
+    "n": "5.",
+    "t": "PAŽLJIVO BIRAJU GDE DAJU SVOJE VREME",
+    "p": "Ne pristaju na sve samo zato što zvuči dobro. Čuvanje vremena i energije im omogućava da se fokusiraju na ono što je zaista važno."
+   },
+   "it": {
+    "n": "5.",
+    "t": "SCELGONO CON CURA COME USARE IL TEMPO",
+    "p": "Non dicono sì a tutto solo perché suona bene. Proteggere tempo ed energia permette loro di concentrarsi su ciò che conta davvero."
+   },
+   "ro": {
+    "n": "5.",
+    "t": "SUNT SELECTIVI CU TIMPUL LOR",
+    "p": "Nu spun da la orice doar pentru că sună bine. Protejându-și timpul și energia, se pot concentra pe ce contează cu adevărat."
+   },
+   "pt-BR": {
+    "n": "5.",
+    "t": "ELAS ESCOLHEM BEM ONDE GASTAM O TEMPO",
+    "p": "Não aceitam tudo só porque parece bom. Proteger o tempo e a energia permite que foquem no que realmente importa."
+   },
+   "tr": {
+    "n": "5.",
+    "t": "ZAMANLARINI SEÇİCİ KULLANIRLAR",
+    "p": "Kulağa iyi geldi diye her şeye evet demezler. Zamanlarını ve enerjilerini korumak, gerçekten önemli olana odaklanmalarını sağlar."
+   }
+  },
+  {
+   "image": "images/source/7629070952239828246/7.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      180,
+      606,
+      700,
+      120
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      203,
+      794,
+      692,
+      204
+     ]
+    },
+    {
+     "id": "n",
+     "type": "titre",
+     "police": "cormi",
+     "efface": "rien",
+     "box": [
+      157,
+      598,
+      220,
+      131
+     ],
+     "taille": 125,
+     "pas": 1.0,
+     "largeur": 200
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "police": "oran",
+     "efface": "rien",
+     "box": [
+      334,
+      604,
+      560,
+      141
+     ],
+     "taille": 62,
+     "pas": 0.97,
+     "largeur": 540,
+     "aligne": "gauche"
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "police": "quest",
+     "efface": "rien",
+     "box": [
+      207,
+      774,
+      690,
+      274
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 670,
+     "aligne": "gauche"
+    }
+   ],
+   "en": {
+    "n": "6.",
+    "t": "THEY BUILD MULTIPLE INCOME STREAMS",
+    "p": "They do not rely on a single source of income. Over time, they create additional streams so one area of life does not control their financial stability."
+   },
+   "hu": {
+    "n": "6.",
+    "t": "TÖBB BEVÉTELI FORRÁST ÉPÍTENEK",
+    "p": "Nem egyetlen bevételi forrásra támaszkodnak. Idővel újabb forrásokat építenek, így az élet egyetlen területe sem dönt a pénzügyi stabilitásukról."
+   },
+   "sr": {
+    "n": "6.",
+    "t": "GRADE VIŠE IZVORA PRIHODA",
+    "p": "Ne oslanjaju se na jedan izvor prihoda. Vremenom stvaraju dodatne izvore, pa nijedna oblast života ne kontroliše njihovu finansijsku stabilnost."
+   },
+   "it": {
+    "n": "6.",
+    "t": "COSTRUISCONO PIÙ FONTI DI REDDITO",
+    "p": "Non dipendono da un’unica fonte di reddito. Col tempo creano nuove entrate, così nessun ambito della vita controlla la loro stabilità economica."
+   },
+   "ro": {
+    "n": "6.",
+    "t": "ÎȘI CONSTRUIESC MAI MULTE SURSE DE VENIT",
+    "p": "Nu se bazează pe o singură sursă de venit. Cu timpul își creează surse noi, ca niciun domeniu al vieții să nu le controleze stabilitatea financiară."
+   },
+   "pt-BR": {
+    "n": "6.",
+    "t": "ELAS CRIAM VÁRIAS FONTES DE RENDA",
+    "p": "Não dependem de uma única fonte de renda. Com o tempo, criam outras fontes para que nenhuma área da vida controle a sua estabilidade financeira."
+   },
+   "tr": {
+    "n": "6.",
+    "t": "BİRDEN FAZLA GELİR KAYNAĞI KURARLAR",
+    "p": "Tek bir gelir kaynağına güvenmezler. Zamanla yeni kaynaklar oluştururlar; böylece hayatın tek bir alanı finansal istikrarlarını kontrol etmez."
+   }
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pod-ascent",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Podz 66 — remakes de @ascentialism (ses listes « dark academia » pour polymathes, en anglais : « Reading List For Beginner Polymaths ») pour Sophia ET Artura (une slide par appli, sans logo), au palier 1 (7 langues), sans IA : SES slides au pixel près, son texte effacé (son fond noir refait de ses zones sans texte, sa couverture retouchée par OpenCV FSR) et réécrit dans chaque langue.",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "veille": "NODE_USE_ENV_PROXY=1 node atelier/cli-veille.ts",
+    "rendu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "apercu": "NODE_USE_ENV_PROXY=1 node atelier/cli-rendu.ts",
+    "livrer": "NODE_USE_ENV_PROXY=1 node atelier/cli-livrer.ts",
+    "etat": "NODE_USE_ENV_PROXY=1 node atelier/cli-etat.ts",
+    "boite": "NODE_USE_ENV_PROXY=1 node atelier/cli-boite.ts",
+    "zones": "node atelier/cli-zones.ts",
+    "source": "node atelier/cli-source.ts",
+    "fond": "python3 atelier/fond.py"
+  }
+}

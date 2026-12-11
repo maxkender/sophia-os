@@ -14,7 +14,13 @@
     "de": "so lernst du alles (schneller)",
     "ro": "cum să înveți orice (mai repede)",
     "hu": "hogyan tanulj meg bármit (gyorsabban)",
-    "es-419": "cómo aprender cualquier cosa (más rápido)"
+    "es-419": "cómo aprender cualquier cosa (más rápido)",
+    "sr": "kako da naučiš bilo šta (brže)",
+    "el": "πώς να μάθεις οτιδήποτε (πιο γρήγορα)",
+    "en": "how to learn anything (faster)",
+    "cs": "jak se naučit cokoliv (rychleji)",
+    "pl": "jak nauczyć się czegokolwiek (szybciej)",
+    "tr": "nasıl öğrenilir her şey (daha hızlı)"
   },
   "legendes": {
     "es": "#aprender #estudiar #memoria #productividad #disciplina",
@@ -24,7 +30,13 @@
     "de": "#lernen #studium #gedaechtnis #produktivitaet #disziplin",
     "ro": "#invatat #studiu #memorie #productivitate #disciplina",
     "hu": "#tanulas #tanulmanyok #memoria #produktivitas #fegyelem",
-    "es-419": "#aprender #estudiar #memoria #productividad #disciplina"
+    "es-419": "#aprender #estudiar #memoria #productividad #disciplina",
+    "sr": "#ucenje #studiranje #pamcenje #produktivnost #disciplina",
+    "el": "#μάθηση #μελέτη #μνήμη #παραγωγικότητα #πειθαρχία",
+    "en": "#learning #studying #memory #productivity #discipline",
+    "cs": "#uceni #studium #pamet #produktivita #disciplina",
+    "pl": "#nauka #studiowanie #pamiec #produktywnosc #dyscyplina",
+    "tr": "#ogrenme #calisma #hafiza #verimlilik #disiplin"
   },
   "musique": {
     "titre": "original sound",
@@ -103,6 +115,36 @@
         "haut": "cómo aprender",
         "mot": "CUALQUIER COSA",
         "note": "(más rápido)"
+      },
+      "sr": {
+        "haut": "kako da naučiš",
+        "mot": "BILO ŠTA",
+        "note": "(brže)"
+      },
+      "el": {
+        "haut": "πώς να μάθεις",
+        "mot": "ΟΤΙΔΉΠΟΤΕ",
+        "note": "(πιο γρήγορα)"
+      },
+      "en": {
+        "haut": "how to learn",
+        "mot": "ANYTHING",
+        "note": "(faster)"
+      },
+      "cs": {
+        "haut": "jak se naučit",
+        "mot": "COKOLIV",
+        "note": "(rychleji)"
+      },
+      "pl": {
+        "haut": "jak nauczyć się",
+        "mot": "CZEGOKOLWIEK",
+        "note": "(szybciej)"
+      },
+      "tr": {
+        "haut": "nasıl öğrenilir",
+        "mot": "HER ŞEY",
+        "note": "(daha hızlı)"
       }
     },
     {
@@ -179,6 +221,54 @@
           "en un estudio de la universidad de washington en san luis, a unos estudiantes les dijeron que luego **tendrían que enseñarlo**. lo recordaron **mejor y más ordenado**.",
           "estudia como si mañana tuvieras que **explicárselo a alguien**."
         ]
+      },
+      "sr": {
+        "titre": "objasni to.",
+        "paragraphes": [
+          "pročitaš nešto, deluje ti sasvim jasno, a za dva dana ne bi umeo da **objasniš**.",
+          "u studiji univerziteta vašington u sent luisu, studentima su rekli da će kasnije **morati da ga predaju**. zapamtili su **bolje i urednije**.",
+          "uči kao da sutra moraš da **objašnjavaš nekome**."
+        ]
+      },
+      "el": {
+        "titre": "εξήγησέ το.",
+        "paragraphes": [
+          "διαβάζεις κάτι, σου φαίνεται σαφές και σε δύο μέρες δεν θα μπορούσες να το **εξηγήσεις**.",
+          "σε μια μελέτη του πανεπιστημίου της ουάσινγκτον στο σεντ λούις, είπαν σε φοιτητές ότι αργότερα **θα έπρεπε να το διδάξουν**. το θυμήθηκαν **καλύτερα και πιο οργανωμένα**.",
+          "μελέτα σαν να πρέπει αύριο να το **εξηγήσεις σε κάποιον**."
+        ]
+      },
+      "en": {
+        "titre": "explain it.",
+        "paragraphes": [
+          "you read something, it seems crystal clear, and two days later you couldn't **explain it**.",
+          "in a study at washington university in st. louis, students were told they would later **have to teach it**. they remembered it **better and more organized**.",
+          "study as if tomorrow you had to **explain it to someone**."
+        ]
+      },
+      "cs": {
+        "titre": "vysvětli to.",
+        "paragraphes": [
+          "něco si přečteš, zdá se ti to jasné a za dva dny to neumíš **vysvětlit**.",
+          "ve studii washingtonské univerzity v st. louis řekli studentům, že to později **budou muset učit**. zapamatovali si to **líp a uspořádaněji**.",
+          "uč se s tím, že to zítra budeš **vysvětlovat někomu**."
+        ]
+      },
+      "pl": {
+        "titre": "wyjaśnij to.",
+        "paragraphes": [
+          "czytasz coś, wydaje ci się jasne, a po dwóch dniach nie umiesz tego **wyjaśnić**.",
+          "w badaniu uniwersytetu waszyngtona w st. louis powiedziano studentom, że później **będą musieli to uczyć**. zapamiętali to **lepiej i bardziej uporządkowanie**.",
+          "ucz się z myślą, że jutro będziesz to **tłumaczyć komuś**."
+        ]
+      },
+      "tr": {
+        "titre": "anlat.",
+        "paragraphes": [
+          "bir şey okuyorsun, çok net geliyor, iki gün sonra **anlatamıyorsun**.",
+          "st. louis'deki washington üniversitesinde öğrencilere bunu sonra **öğretmeleri gerekeceği** söylendi. **daha iyi ve daha düzenli** hatırladılar.",
+          "yarın birine **anlatacakmış** gibi çalış."
+        ]
       }
     },
     {
@@ -254,6 +344,54 @@
           "en la universidad del sur de florida probaron a **mezclarlos**. una semana después, acertaban **un 63%**. los que practicaron por bloques, un 20%.",
           "mezcla temas: **cuesta más**, pero se queda."
         ]
+      },
+      "sr": {
+        "titre": "izmešaj sve",
+        "paragraphes": [
+          "obično vežbamo **jednu vrstu zadataka** dok je ne savladamo, pa prelazimo na sledeću.",
+          "na univerzitetu južne floride probali su da ih **izmešaju**. nedelju dana kasnije pogađali su **63%**. oni koji su vežbali u blokovima, 20%.",
+          "mešaj teme: **teže je**, ali ostaje."
+        ]
+      },
+      "el": {
+        "titre": "ανακάτεψέ τα",
+        "paragraphes": [
+          "συνήθως εξασκούμαστε σε **έναν τύπο ασκήσεων** μέχρι να τον κατακτήσουμε και μετά περνάμε στον επόμενο.",
+          "στο πανεπιστήμιο της νότιας φλόριντα δοκίμασαν να τα **ανακατέψουν**. μια εβδομάδα μετά, απαντούσαν σωστά **στο 63%**. όσοι εξασκήθηκαν σε μπλοκ, στο 20%.",
+          "ανακάτεψε θέματα: **κοστίζει περισσότερο**, αλλά μένει."
+        ]
+      },
+      "en": {
+        "titre": "mix it all up",
+        "paragraphes": [
+          "we usually practice **one type of exercise** until we master it, then move on to the next.",
+          "at the university of south florida they tried **mixing them**. a week later, people got **63%** right. those who practiced in blocks, 20%.",
+          "mix topics: **it's harder**, but it sticks."
+        ]
+      },
+      "cs": {
+        "titre": "všechno promíchej",
+        "paragraphes": [
+          "obvykle cvičíme **jeden typ úloh**, dokud ho nezvládneme, a pak přejdeme na další.",
+          "na univerzitě jižní floridy zkusili je **promíchat**. o týden později odpovídali správně **v 63 %**. ti, kdo cvičili po blocích, ve 20 %.",
+          "míchej témata: **je to těžší**, ale zůstane to."
+        ]
+      },
+      "pl": {
+        "titre": "wymieszaj wszystko",
+        "paragraphes": [
+          "zwykle ćwiczymy **jeden typ zadań**, aż go opanujemy, a potem przechodzimy do następnego.",
+          "na uniwersytecie południowej florydy spróbowali je **wymieszać**. tydzień później odpowiadali poprawnie **w 63%**. ci, którzy ćwiczyli blokami, w 20%.",
+          "mieszaj tematy: **jest trudniej**, ale zostaje."
+        ]
+      },
+      "tr": {
+        "titre": "hepsini karıştır",
+        "paragraphes": [
+          "genelde **tek tür alıştırmayı** ustalaşana kadar yapıp sonrakine geçeriz.",
+          "güney florida üniversitesinde bunları **karıştırmayı** denediler. bir hafta sonra **%63** doğru yaptılar. bloklar halinde çalışanlar %20.",
+          "konuları karıştır: **daha zor**, ama kalıcı."
+        ]
       }
     },
     {
@@ -325,6 +463,54 @@
           "no hace falta tener horas libres. hace falta **un poco cada día**.",
           "en el metro hago **una lección de 10 minutos en Sophia**, con un quiz al final: hoy historia, mañana economía.",
           "cambiar de tema cada día es justo **lo que pide el punto 2**."
+        ]
+      },
+      "sr": {
+        "titre": "nova tema svaki dan",
+        "paragraphes": [
+          "ne treba ti slobodno vreme. treba ti **malo svaki dan**.",
+          "u metrou radim **desetominutnu lekciju u aplikaciji Sophia** sa kvizom na kraju: danas istorija, sutra ekonomija.",
+          "menjati temu svaki dan upravo je **ono što traži tačka 2**."
+        ]
+      },
+      "el": {
+        "titre": "ένα θέμα κάθε μέρα",
+        "paragraphes": [
+          "δεν χρειάζεσαι ελεύθερες ώρες. χρειάζεσαι **λίγο κάθε μέρα**.",
+          "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: σήμερα ιστορία, αύριο οικονομία.",
+          "το να αλλάζεις θέμα κάθε μέρα είναι ακριβώς **αυτό που ζητά το σημείο 2**."
+        ]
+      },
+      "en": {
+        "titre": "a topic every day",
+        "paragraphes": [
+          "you don't need spare hours. you need **a little every day**.",
+          "on the subway i do **a 10-minute lesson in the Sophia app**, with a quiz at the end: history today, economics tomorrow.",
+          "changing topics every day is exactly **what point 2 asks for**."
+        ]
+      },
+      "cs": {
+        "titre": "téma každý den",
+        "paragraphes": [
+          "nepotřebuješ volné hodiny. potřebuješ **trochu každý den**.",
+          "v metru dělám **desetiminutovou lekci v aplikaci Sophia** s kvízem na konci: dnes historie, zítra ekonomie.",
+          "měnit téma každý den je přesně to, **co žádá bod 2**."
+        ]
+      },
+      "pl": {
+        "titre": "temat codziennie",
+        "paragraphes": [
+          "nie potrzebujesz wolnych godzin. potrzebujesz **trochę każdego dnia**.",
+          "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: dziś historia, jutro ekonomia.",
+          "zmiana tematu każdego dnia to dokładnie **to, czego wymaga punkt 2**."
+        ]
+      },
+      "tr": {
+        "titre": "her gün bir konu",
+        "paragraphes": [
+          "boş saatlere ihtiyacın yok. **her gün azıcık** yeter.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: bugün tarih, yarın ekonomi.",
+          "her gün konu değiştirmek tam olarak **2. maddenin istediği**."
         ]
       }
     },
@@ -401,6 +587,54 @@
           "en ucla vieron que **intentar responder antes de estudiar**, aunque falles, hace que luego recuerdes mejor la respuesta.",
           "el error deja **un hueco** que tu cerebro quiere llenar.",
           "antes de leer un tema, **adivina la respuesta**. fallar también es aprender."
+        ]
+      },
+      "sr": {
+        "titre": "pogreši pre.",
+        "paragraphes": [
+          "na ucla-i su videli da **pokušaj odgovora pre učenja**, čak i ako pogrešiš, pomaže da kasnije bolje pamtiš odgovor.",
+          "greška ostavlja **prazninu** koju tvoj mozak želi da popuni.",
+          "pre nego što pročitaš temu, **pogodi odgovor**. i greška je učenje."
+        ]
+      },
+      "el": {
+        "titre": "κάνε λάθος πρώτα.",
+        "paragraphes": [
+          "στο ucla είδαν ότι **το να προσπαθείς να απαντήσεις πριν μελετήσεις**, ακόμα κι αν αποτύχεις, σε κάνει να θυμάσαι καλύτερα την απάντηση.",
+          "το λάθος αφήνει **ένα κενό** που ο εγκέφαλός σου θέλει να γεμίσει.",
+          "πριν διαβάσεις ένα θέμα, **μάντεψε την απάντηση**. και η αποτυχία είναι μάθηση."
+        ]
+      },
+      "en": {
+        "titre": "get it wrong first.",
+        "paragraphes": [
+          "at ucla they saw that **trying to answer before studying**, even if you fail, makes you remember the answer better afterwards.",
+          "the mistake leaves **a gap** your brain wants to fill.",
+          "before reading a topic, **guess the answer**. failing is also learning."
+        ]
+      },
+      "cs": {
+        "titre": "chyb se dřív.",
+        "paragraphes": [
+          "na ucla zjistili, že **pokus odpovědět před učením**, i když selžeš, způsobí, že si odpověď později líp pamatuješ.",
+          "chyba po sobě zanechá **mezeru**, kterou chce tvůj mozek zaplnit.",
+          "než si přečteš téma, **tipni si odpověď**. selhat je taky učit se."
+        ]
+      },
+      "pl": {
+        "titre": "pomyl się wcześniej.",
+        "paragraphes": [
+          "na ucla zauważono, że **próba odpowiedzi przed nauką**, nawet jeśli się pomylisz, sprawia, że potem lepiej pamiętasz odpowiedź.",
+          "błąd zostawia **lukę**, którą twój mózg chce wypełnić.",
+          "zanim przeczytasz temat, **zgadnij odpowiedź**. porażka to też nauka."
+        ]
+      },
+      "tr": {
+        "titre": "önce yanıl.",
+        "paragraphes": [
+          "ucla'da **çalışmadan önce cevap vermeye çalışmanın**, yanılsan bile, cevabı sonra daha iyi hatırlattığını gördüler.",
+          "hata, beyninin doldurmak istediği **bir boşluk** bırakır.",
+          "bir konuyu okumadan önce **cevabı tahmin et**. yanılmak da öğrenmektir."
         ]
       }
     },
@@ -481,6 +715,60 @@
           "explica, mezcla y equivócate pronto: **así aprende tu cerebro**.",
           "¿cuál vas a probar primero? comenta el número.",
           "guárdalo y elige **qué vas a aprender este mes**."
+        ]
+      },
+      "sr": {
+        "titre": "možeš sve naučiti.",
+        "paragraphes": [
+          "ne nedostaje ti talenat: nedostaje ti **metod**.",
+          "objasni, izmešaj i pogreši rano: **tako uči tvoj mozak**.",
+          "koju ćeš prvu da probaš? napiši broj u komentaru.",
+          "sačuvaj i izaberi **šta ćeš učiti ovog meseca**."
+        ]
+      },
+      "el": {
+        "titre": "μπορείς να τα μάθεις όλα.",
+        "paragraphes": [
+          "δεν σου λείπει το ταλέντο: σου λείπει **μια μέθοδος**.",
+          "εξήγησε, ανακάτεψε και κάνε λάθος νωρίς: **έτσι μαθαίνει ο εγκέφαλός σου**.",
+          "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
+          "αποθήκευσέ το και διάλεξε **τι θα μάθεις αυτόν τον μήνα**."
+        ]
+      },
+      "en": {
+        "titre": "you can learn anything.",
+        "paragraphes": [
+          "you don't lack talent: you lack **a method**.",
+          "explain, mix and get it wrong early: **that's how your brain learns**.",
+          "which one will you try first? comment the number.",
+          "save it and pick **what you'll learn this month**."
+        ]
+      },
+      "cs": {
+        "titre": "naučíš se cokoli.",
+        "paragraphes": [
+          "nechybí ti talent: chybí ti **metoda**.",
+          "vysvětluj, míchej a chyb se brzy: **tak se učí tvůj mozek**.",
+          "kterou zkusíš první? napiš číslo do komentáře.",
+          "ulož si to a vyber, **co se naučíš tento měsíc**."
+        ]
+      },
+      "pl": {
+        "titre": "nauczysz się wszystkiego.",
+        "paragraphes": [
+          "nie brakuje ci talentu: brakuje ci **metody**.",
+          "wyjaśniaj, mieszaj i myl się wcześnie: **tak uczy się twój mózg**.",
+          "którą spróbujesz najpierw? napisz numer w komentarzu.",
+          "zapisz to i wybierz, **czego nauczysz się w tym miesiącu**."
+        ]
+      },
+      "tr": {
+        "titre": "her şeyi öğrenebilirsin.",
+        "paragraphes": [
+          "yeteneğin eksik değil: eksik olan **bir yöntem**.",
+          "anlat, karıştır ve erken yanıl: **beynin böyle öğrenir**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bu ay ne öğreneceğini** seç."
         ]
       }
     }

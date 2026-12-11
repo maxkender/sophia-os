@@ -24,7 +24,8 @@
   "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis",
   "fi": "3 taitoa, joilla näytät fiksummalta",
   "no": "3 ferdigheter som får deg til å virke smartere",
-  "sr": "3 veštine zbog kojih izgledaš pametnije"
+  "sr": "3 veštine zbog kojih izgledaš pametnije",
+  "pt": "3 competências que te fazem parecer mais inteligente"
  },
  "legendes": {
   "en": "3 Skills That Make You Look Smarter #selfimprovement #learnontiktok #skills",
@@ -48,13 +49,14 @@
   "lt": "3 įgūdžiai, su kuriais atrodysi protingesnis #įgūdžiai #saviugda #mokymasis",
   "fi": "3 taitoa, joilla näytät fiksummalta #itsensäkehittäminen #oppiminen #taidot",
   "no": "3 ferdigheter som får deg til å virke smartere #selvutvikling #læring #ferdigheter",
-  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje"
+  "sr": "3 veštine zbog kojih izgledaš pametnije #veštine #ličnirazvoj #učenje",
+  "pt": "3 competências que te fazem parecer mais inteligente #desenvolvimentopessoal #aprendernotiktok #curiosidade"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "cta A. Déclinaison G1 de fa-059 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Skills That Make You Look Smarter »), traductions du parent ; autres étapes (mémoire, échecs, Rubik's cube), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titres, couverture et légendes repris du parent fa-059). 29/11 : ajouté en et et lt ; faute de vidéo native, les échecs deviennent le sudoku en et. 04/12 : ajouté en fi, no, sr (couverture et titre de fa-059) ; le palais de mémoire en anglais en fi.",
+ "notes": "cta A. Déclinaison G1 de fa-059 (boîte BLEO du 15/11) : titre du parent mot pour mot (« 3 Skills That Make You Look Smarter »), traductions du parent ; autres étapes (mémoire, échecs, Rubik's cube), autre CTA, autre son (0671). Sophia à l'étape 3. Langues des comptes du label (7), vidéos natives par langue. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr (titres, couverture et légendes repris du parent fa-059). 29/11 : ajouté en et et lt ; faute de vidéo native, les échecs deviennent le sudoku en et. 04/12 : ajouté en fi, no, sr (couverture et titre de fa-059) ; le palais de mémoire en anglais en fi. 11/12 : ajouté en pt ; vidéos natives sauf, en anglais : échecs (miniature portugaise avec une actrice tirée d'une série).",
  "slides": [
   {
    "type": "couverture",
@@ -432,6 +434,23 @@
       }
      ]
     ]
+   },
+   "pt": {
+    "lignes": [
+     [
+      {
+       "t": "3 COMPETÊNCIAS",
+       "bronze": true
+      }
+     ],
+     "QUE TE FAZEM PARECER",
+     [
+      {
+       "t": "MAIS INTELIGENTE",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -765,6 +784,21 @@
      "duree": "3.42",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kndmnvomlEwE9V4uQhJdiJ6yHE9seAWqySGtawHQV--e0=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt": {
+    "titre": [
+     "MEMORIZA",
+     "TUDO"
+    ],
+    "video": {
+     "id": "3vdzghRCprU",
+     "titre": "Como memorizar ABSOLUTAMENTE TUDO",
+     "chaine": "Ciência Todo Dia",
+     "vues": "5,8 mi visualizações",
+     "date": "há 2 anos",
+     "duree": "17:45",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lQoeh3pIl35H0tiDQ6fG3YeSrn2hWxKKCIxN11NQvnDdg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1097,6 +1131,21 @@
      "duree": "13.20",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kjBA5upHpUrthDa14X-VDRz16APU8qJJ8BImB4w4chGQ=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "pt": {
+    "titre": [
+     "JOGA",
+     "XADREZ"
+    ],
+    "video": {
+     "id": "OCSbzArwB10",
+     "titre": "How To Play Chess: The Ultimate Beginner Guide",
+     "chaine": "GothamChess",
+     "vues": "13M views",
+     "date": "5 years ago",
+     "duree": "31:27",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lJ4RQwl-WnWQ_3AgLxvPrLkVdfLHPCRKMxUtLJnjUkhkg=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1385,6 +1434,19 @@
      "texte": [
       "nauči nešto novo svaki dan,",
       "za 5 minuta."
+     ]
+    }
+   },
+   "pt": {
+    "titre": [
+     "TEM SEMPRE UM",
+     "FACTO CURIOSO"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "aprende algo novo todos os dias,",
+      "em 5 minutos."
      ]
     }
    }
@@ -1719,6 +1781,21 @@
      "date": "pre 8 godina",
      "duree": "11.20",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_kxh3w-x1vh8bcy7j3XWNKRlUEl6FaR89HsNSyUww8=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "pt": {
+    "titre": [
+     "RESOLVE O",
+     "CUBO DE RUBIK"
+    ],
+    "video": {
+     "id": "ZwbFLyesbOU",
+     "titre": "Como RESOLVER o Cubo Mágico EM 10 MINUTOS!",
+     "chaine": "Ercs",
+     "vues": "2,2 mi visualizações",
+     "date": "há 5 anos",
+     "duree": "9:59",
+     "avatar": "https://yt3.ggpht.com/6OxdXZjA_wTTZE0QmGPTAToR02Nn0gCeuQvNAI0B8Bi8c7dHXfh5dRtk4h8PjjHFCasBM-wB=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

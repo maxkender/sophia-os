@@ -27,7 +27,8 @@
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā",
   "fi": "10/10-taidot opittavaksi selaamisen sijaan",
   "bg": "10 умения 10/10 за научаване вместо скролване",
-  "et": "10 oskust 10/10, mida õppida kerimise asemel"
+  "et": "10 oskust 10/10, mida õppida kerimise asemel",
+  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen"
  },
  "legendes": {
   "fr": "10 compétences 10/10 à apprendre au lieu de scroller #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -50,7 +51,8 @@
   "lv": "10 prasmes 10/10, ko apgūt ritināšanas vietā #mācītiestiktokā #pašattīstība #prasmes",
   "fi": "10/10-taidot opittavaksi selaamisen sijaan #opitiktokissa #itsensäkehittäminen #taidot",
   "bg": "10 умения 10/10 за научаване вместо скролване #учисвтикток #саморазвитие #умения",
-  "et": "10 oskust 10/10, mida õppida kerimise asemel #õpitiktokis #eneseareng #oskused"
+  "et": "10 oskust 10/10, mida õppida kerimise asemel #õpitiktokis #eneseareng #oskused",
+  "nl": "10 vaardigheden 10/10 om te leren in plaats van scrollen #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - m - m",
@@ -517,6 +519,28 @@
      },
      {
       "t": "ASEMEL",
+      "couleur": "brun",
+      "cap": 188
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 138
+     },
+     {
+      "t": "OM TE LEREN",
+      "couleur": "brun",
+      "cap": 150
+     },
+     {
+      "t": "IN PLAATS VAN",
+      "cap": 149
+     },
+     {
+      "t": "SCROLLEN",
       "couleur": "brun",
       "cap": 188
      }
@@ -1082,6 +1106,30 @@
     },
     "sous": [
      "1-2 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "GROENTEN",
+       "couleur": "#406f27"
+      }
+     ],
+     "SNIJDEN"
+    ],
+    "video": {
+     "id": "BKfzZudh-Xg",
+     "titre": "Snijtechnieken in de keuken met Pierre Wind | Voedingscentrum",
+     "chaine": "Voedingscentrum",
+     "vues": "78K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "4:49",
+     "avatar": "https://yt3.ggpht.com/pQkrbS_QPDb5NHC7d63zxJaOZG85Vz7qQTVL2oUV-e7E6UuP7AHA6w9BGwezcYT_RPeVLFQa=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 uur om te leren"
     ]
    }
   },
@@ -1750,6 +1798,35 @@
     "sous": [
      "30 min õppimist"
     ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "LEER",
+       "couleur": "#66696f"
+      }
+     ],
+     "EEN",
+     [
+      {
+       "t": "GOEDE HOUDING",
+       "couleur": "#66696f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "2mOXrXuS5EY",
+     "titre": "Correcte lichaamshouding | HelloFysio",
+     "chaine": "HC Health",
+     "vues": "41K weergaven",
+     "date": "8 jaar geleden",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m7e9zmvNL-Xwe69MTXHDVYYq_95y7j-6_qE4FLwX1hLBI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -2194,6 +2271,27 @@
     },
     "sous": [
      "5 min päevas"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "WORD SLIMMER",
+     [
+      {
+       "t": "IN 5 MIN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag",
+      "iets nieuws."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2756,6 +2854,30 @@
     },
     "sous": [
      "1-2 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "STERRENBEELDEN",
+       "couleur": "#b131c4"
+      }
+     ],
+     "HERKENNEN"
+    ],
+    "video": {
+     "id": "emkBcyW0Un4",
+     "titre": "Sterrenkijken met Milo van het ARTIS-Planetarium",
+     "chaine": "ARTIS",
+     "vues": "16K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "11:46",
+     "avatar": "https://yt3.ggpht.com/4zOl_SHbhKQg-BLBCx-7484zZboZRlbx8GeqIrrjpECq03f_WgSeU8c_v3KS9bximmJqkTvpEjA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 uur om te leren"
     ]
    }
   },
@@ -3334,6 +3456,31 @@
      "2-3 tundi päevas",
      "harjutamist"
     ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     "EEN",
+     [
+      {
+       "t": "HANDSTAND",
+       "couleur": "#e8322f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "aXDxa79u0xQ",
+     "titre": "Handstand - van absolute beginners tot professionals",
+     "chaine": "STRIQfit",
+     "vues": "823K weergaven",
+     "date": "2 jaar geleden",
+     "duree": "9:47",
+     "avatar": "https://yt3.ggpht.com/cqXuvL29dipm_0TrjdrHixGKQhLcfiJ9GODAcwsO3fHy3U4Oq5ZJ2rrzX0Znx8Kzdvdx0Hlq=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur per dag",
+     "om te leren"
+    ]
    }
   },
   {
@@ -3895,6 +4042,30 @@
     },
     "sous": [
      "1-2 tundi õppimist"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEER",
+     [
+      {
+       "t": "DE 15 KNOPEN",
+       "couleur": "#c27a2c"
+      }
+     ],
+     "DIE IEDEREEN NODIG HEEFT"
+    ],
+    "video": {
+     "id": "c9yrE6jMqI0",
+     "titre": "Knopen - De paalsteek",
+     "chaine": "Zeilschool Windemanneke",
+     "vues": "220K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "1:38",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n26Hvx5upeRe0L1FWVy3qnBwKY74FUaCp4nr6UjJdQISY=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1-2 uur om te leren"
     ]
    }
   }

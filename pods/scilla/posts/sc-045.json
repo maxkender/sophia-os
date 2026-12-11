@@ -1,0 +1,90 @@
+{
+ "id": "sc-045",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7668799421903080718",
+  "vues": 998100,
+  "publie_le": "2026-07-31",
+  "accroche": "(4 slides, 26,6 k enregistrements ; légende #emotionalregulation)"
+ },
+ "titre": {
+  "en": "What a portrait tells you based on how much the face shows"
+ },
+ "legendes": {
+  "en": "which one feels most like you? 🪞\n#art #paintings #portrait #arthistory #slowliving"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7655210111769512717"
+ },
+ "oeuvres": {
+  "images/oeuvres/rembrandt-femme-oeillet.jpg": {
+   "musee": "The Met",
+   "id": "437402",
+   "titre": "Woman with a Pink",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "early 1660s",
+   "url": "https://www.metmuseum.org/art/collection/search/437402"
+  },
+  "images/oeuvres/cezanne-paysan-assis.jpg": {
+   "musee": "The Met",
+   "id": "437990",
+   "titre": "Seated Peasant",
+   "artiste": "Paul Cézanne",
+   "date": "ca. 1892–96",
+   "url": "https://www.metmuseum.org/art/collection/search/437990"
+  },
+  "images/oeuvres/modigliani-jeanne.jpg": {
+   "musee": "The Met",
+   "id": "488903",
+   "titre": "Jeanne Hébuterne",
+   "artiste": "Amedeo Modigliani",
+   "date": "1919",
+   "url": "https://www.metmuseum.org/art/collection/search/488903"
+  },
+  "images/oeuvres/rembrandt-aristote.jpg": {
+   "musee": "The Met",
+   "id": "437394",
+   "titre": "Aristotle with a Bust of Homer",
+   "artiste": "Rembrandt (Rembrandt van Rijn)",
+   "date": "1653",
+   "url": "https://www.metmuseum.org/art/collection/search/437394"
+  }
+ },
+ "notes": "Preuve : son post du 31/07 (998 k vues, 4 slides), en tête de la boîte du 11/12 : ici la famille « What … based on … », ce que montre un visage peint, jamais un mot sur les émotions à réguler ni une promesse. Couverture : Rembrandt, Woman with a Pink (début des années 1660, Met 437402), une fleur rouge dans la main. Faits (visibles) : Seated Peasant (Cézanne, ca. 1892–96, Met 437990), un chapeau, les mains jointes ; Jeanne Hébuterne (Modigliani, 1919, Met 488903), la tête penchée sur la main ; Aristotle with a Bust of Homer (Rembrandt, 1653, Met 437394), la main sur le buste, le visage dans l'ombre. Slide Artura (3, sur 4) : Modigliani avec le logo ; cta C. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/rembrandt-femme-oeillet.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "titre": "What a portrait tells you based on {how much the face shows}"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/cezanne-paysan-assis.jpg",
+   "en": {
+    "titre": "Hardly anything",
+    "texte": "Hat low, hands folded, a steady look. Cézanne painted a man sitting very still, and you keep looking anyway."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/modigliani-jeanne.jpg",
+   "en": {
+    "titre": "A little, slowly",
+    "texte": "Her head tilts onto her hand and her eyes stay quiet. Modigliani left her face almost still. I learned to look again one painting at a time, on Artura."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/rembrandt-aristote.jpg",
+   "en": {
+    "titre": "Most of it in shadow",
+    "texte": "Aristotle rests a hand on a bust of Homer, and Rembrandt keeps his face in the dark. You have to look twice."
+   }
+  }
+ ]
+}

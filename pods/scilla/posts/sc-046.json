@@ -1,0 +1,90 @@
+{
+ "id": "sc-046",
+ "source": {
+  "url": "https://www.tiktok.com/@scilla2047/photo/7683620148216958222",
+  "vues": 616300,
+  "publie_le": "2026-09-09",
+  "accroche": "(5 slides, 14,7 k enregistrements)"
+ },
+ "titre": {
+  "en": "5 paintings that will help you take your time coming back"
+ },
+ "legendes": {
+  "en": "no rush today 🌿\n#art #paintings #slowliving #arthistory #quiet"
+ },
+ "musique": {
+  "titre": "Paracosm (Washed Out)",
+  "url": "https://www.tiktok.com/music/Paracosm-6704992780264933378"
+ },
+ "oeuvres": {
+  "images/oeuvres/maes-dentelliere.jpg": {
+   "musee": "The Met",
+   "id": "436932",
+   "titre": "The Lacemaker",
+   "artiste": "Nicolaes Maes",
+   "date": "ca. 1656",
+   "url": "https://www.metmuseum.org/art/collection/search/436932"
+  },
+  "images/oeuvres/terborch-curiosite.jpg": {
+   "musee": "The Met",
+   "id": "435714",
+   "titre": "Curiosity",
+   "artiste": "Gerard ter Borch the Younger",
+   "date": "ca. 1660–62",
+   "url": "https://www.metmuseum.org/art/collection/search/435714"
+  },
+  "images/oeuvres/ceruti-chien.jpg": {
+   "musee": "The Met",
+   "id": "435864",
+   "titre": "A Woman with a Dog",
+   "artiste": "Giacomo Ceruti",
+   "date": "1740s",
+   "url": "https://www.metmuseum.org/art/collection/search/435864"
+  },
+  "images/oeuvres/corot-guirlande.jpg": {
+   "musee": "The Met",
+   "id": "435971",
+   "titre": "Girl Weaving a Garland",
+   "artiste": "Camille Corot",
+   "date": "1860–65",
+   "url": "https://www.metmuseum.org/art/collection/search/435971"
+  }
+ },
+ "notes": "Preuve : son post du 9/09 (616 k vues, 5 slides, légende de retour après une pause) : ici la famille « 5 … that will help you … » (notre meilleure), des scènes calmes pour reprendre son temps, jamais un mot sur la dépression, jamais une promesse. Couverture : Maes, The Lacemaker (ca. 1656, Met 436932), une dentellière, un bébé dans une chaise haute. Faits (visibles) : Curiosity (ter Borch, ca. 1660–62, Met 435714), une femme écrit à une table, un petit chien sur un tabouret ; A Woman with a Dog (Ceruti, années 1740, Met 435864), une jeune femme, un petit chien dans les bras ; Girl Weaving a Garland (Corot, 1860–65, Met 435971). Slide Artura (3, sur 4) : Ceruti avec le logo ; cta A. Bords rognés.",
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/oeuvres/maes-dentelliere.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "titre": "5 paintings that will help you {take your time} coming back"
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/terborch-curiosite.jpg",
+   "en": {
+    "titre": "A quiet room",
+    "texte": "One woman writes at a table while another waits and a little dog sits on a stool. Ter Borch painted a calm room."
+   }
+  },
+  {
+   "type": "artura",
+   "image": "images/oeuvres/ceruti-chien.jpg",
+   "en": {
+    "titre": "A small companion",
+    "texte": "A woman holds her small dog against her chest and looks straight at you. I look at one painting a day on Artura, and now I catch details everywhere."
+   }
+  },
+  {
+   "type": "point",
+   "image": "images/oeuvres/corot-guirlande.jpg",
+   "en": {
+    "titre": "One small task",
+    "texte": "A girl kneels in the grass and ties flowers into a garland. Corot painted her looking down, absorbed in her hands."
+   }
+  }
+ ]
+}

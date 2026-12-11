@@ -320,9 +320,9 @@ export function estExcuse(e: Pick<EntreeVendredi, "jours_excuses" | "pause_en_co
 }
 
 /** Les posts du relevé Apify publiés dans la semaine (lundi 00:00 → samedi 00:00, heure de Paris). */
-export function postsDansSemaine(createTimes: (number | null)[], lundi: string): number {
+export function postsDansSemaine(createTimes: (number | null)[], lundi: string, jours = 5): number {
   const jourParis = (s: number) => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(s * 1000));
-  const fin = ajouterJours(lundi, 4);
+  const fin = ajouterJours(lundi, jours - 1);
   return createTimes.filter((t): t is number => typeof t === "number" && t > 0)
     .filter((t) => {
       const j = jourParis(t);

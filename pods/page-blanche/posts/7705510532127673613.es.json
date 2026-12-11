@@ -1,0 +1,211 @@
+{
+ "post_id": "7705510532127673613",
+ "slides": {
+  "1": {
+   "textes": {},
+   "images": {},
+   "schema": {
+    "fond": "#ffffff",
+    "elements": [
+     {
+      "t": "texte",
+      "x": 97,
+      "y": 120,
+      "l": 900,
+      "taille": 60,
+      "texte": "5 hábitos para dejar de desperdiciar tu vida",
+      "interligne": 1.3
+     },
+     {
+      "t": "image",
+      "x": 96,
+      "y": 442,
+      "l": 620,
+      "h": 620,
+      "source": "sources/os_0341ad9d.jpg"
+     },
+     {
+      "t": "texte",
+      "x": 97,
+      "y": 1105,
+      "l": 900,
+      "taille": 34,
+      "texte": "(para procrastinadores crónicos)"
+     }
+    ]
+   }
+  },
+  "2": {
+   "textes": {
+    "T1": {
+     "en": [
+      "1.Do nothing or do the",
+      "work"
+     ],
+     "texte": "1. no hagas nada o haz el trabajo"
+    },
+    "T2": {
+     "en": [
+      "If you don't feel like",
+      "working, that's fine.",
+      "But don't distract",
+      "yourself with your",
+      "phone. Just sit there",
+      "until working feels",
+      "better than being",
+      "bored."
+     ],
+     "texte": "¿no te apetece trabajar? vale. pero no te distraigas con el móvil. quédate ahí sentada hasta que trabajar sea [[mejor que aburrirte]]."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_268143c0.jpg",
+      "boite": [
+       0,
+       0,
+       1504,
+       2784
+      ]
+     }
+    }
+   }
+  },
+  "3": {
+   "textes": {
+    "T1": {
+     "en": [
+      "2.Pair boring tasks with",
+      "something fun"
+     ],
+     "texte": "2. junta las tareas aburridas con algo divertido"
+    },
+    "T2": {
+     "en": [
+      "Only listen to your",
+      "favorite podcast while",
+      "cleaning, walking, or",
+      "working out. Pairing",
+      "something enjoyable",
+      "with something",
+      "difficult makes it",
+      "easier to stick to."
+     ],
+     "texte": "escucha tu podcast favorito [[solo]] mientras limpias, caminas o entrenas. juntar algo que te gusta con algo difícil hace más fácil mantenerlo."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_126a0f7f.jpg",
+      "boite": [
+       0,
+       0,
+       2160,
+       3840
+      ]
+     }
+    }
+   }
+  },
+  "4": {
+   "textes": {
+    "T1": {
+     "en": [
+      "3.Make your plan",
+      "impossible to ignore"
+     ],
+     "texte": "3. haz que tus descansos sean [[útiles]]"
+    },
+    "T2": {
+     "en": [
+      "Try using planner apps",
+      "that keeps current tasks",
+      "visible on lock screen. It's",
+      "much easier to follow",
+      "your plan when it's",
+      "always right in front of",
+      "you."
+     ],
+     "texte": "antes hacía scroll entre tarea y tarea. ahora, cuando cojo el móvil por inercia, aprendo algo en 5 min en [[la app Sophia]] y vuelvo al trabajo."
+    }
+   },
+   "images": {
+    "I1": "sophia_capture"
+   }
+  },
+  "5": {
+   "textes": {
+    "T1": {
+     "en": [
+      "4.Record yourself working",
+      "or studying"
+     ],
+     "texte": "4. grábate trabajando o estudiando"
+    },
+    "T2": {
+     "en": [
+      "Set up your phone",
+      "and record yourself",
+      "doing your tasks like",
+      "you're filming a vlog. It",
+      "can make boring tasks",
+      "more engaging while",
+      "keeping your phone",
+      "occupied."
+     ],
+     "texte": "coloca el móvil y grábate haciendo tus tareas como si fuera un vlog. las tareas aburridas se vuelven más llevaderas y el móvil está [[ocupado]]."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_02cc93bc.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  },
+  "6": {
+   "textes": {
+    "T1": {
+     "en": [
+      "5.Make time audible"
+     ],
+     "texte": "5. haz que el tiempo [[suene]]"
+    },
+    "T2": {
+     "en": [
+      "Set a subtle sound to",
+      "play every 30 or 60",
+      "minutes. It reminds",
+      "you that time is",
+      "passing when you're",
+      "completely absorbed",
+      "in something."
+     ],
+     "texte": "pon un sonido suave cada 30 o 60 minutos. te recuerda que el tiempo pasa cuando estás totalmente metida en algo."
+    }
+   },
+   "images": {
+    "I1": {
+     "remplacer": {
+      "source": "sources/os_0fae1159.jpg",
+      "boite": [
+       0,
+       0,
+       1760,
+       2368
+      ]
+     }
+    }
+   }
+  }
+ }
+}

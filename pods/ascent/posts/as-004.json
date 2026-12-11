@@ -1,0 +1,292 @@
+{
+ "id": "as-004",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+  "vues": 15200,
+  "publie_le": "2026-09-16",
+  "accroche": "4 habits of self-taught polymaths"
+ },
+ "titre": {
+  "en": "5 habits of self-taught polymaths",
+  "hu": "Az autodidakta polihisztorok 5 szokása",
+  "sr": "5 navika samoukih polimata",
+  "it": "5 abitudini dei polimati autodidatti",
+  "pt-BR": "5 hábitos de polímatas autodidatas",
+  "el": "5 συνήθειες των αυτοδίδακτων πολυμαθών",
+  "ro": "5 obiceiuri ale polimaților autodidacți"
+ },
+ "legendes": {
+  "en": "#polymath #darkacademiaaesthetic #selfimprovement #selflearning #philosophy",
+  "hu": "#polihisztor #darkacademia #önfejlesztés #tanulás #filozófia",
+  "sr": "#polimata #darkacademia #samorazvoj #učenje #filozofija",
+  "it": "#polimata #darkacademia #crescitapersonale #autoapprendimento #filosofia",
+  "pt-BR": "#polímata #darkacademia #autodesenvolvimento #autodidata #filosofia",
+  "el": "#πολυμάθεια #darkacademia #αυτοβελτίωση #μάθηση #φιλοσοφία",
+  "ro": "#polimat #darkacademia #dezvoltarepersonală #autoeducație #filosofie"
+ },
+ "musique": {
+  "titre": "Silent Ivy Hall",
+  "url": "https://www.tiktok.com/music/silent-ivy-hall-7679632837943576627"
+ },
+ "notes": "Remake de « 4 habits of self-taught polymaths » (15,2 k vues, 5,6 % d’enregistrements), 5 slides : sa couverture (« The Chess Players », peinture ancienne, titre blanc en Instrument Serif), puis 4 habitudes sur son papier crème, dans son gabarit « serif de livre » en gris foncé (Crimson Text 34,8 px, interligne 40 px, son texte en minuscules). La slide d’appli s’ajoute en 4e (« 3. », ses habitudes suivantes renumérotées 4 et 5, d’où « 5 habits » au titre), sur le papier crème de la slide 6 de « Rabbit Holes Worth Falling Down » (tout son texte effacé), SANS LOGO : Sophia « 3. The daily ten-minute lesson », Artura « 3. One painting a day ».",
+ "images": {
+  "images/source/7686265910813838623/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 1
+  },
+  "images/source/7686265910813838623/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 2
+  },
+  "images/source/7686265910813838623/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 3
+  },
+  "images/source/7686265910813838623/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 4
+  },
+  "images/source/7686265910813838623/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7686265910813838623",
+   "slide": 5
+  },
+  "images/source/7647367110292802847/6.jpg": {
+   "source": "sa slide (papier crème de son post « Rabbit Holes Worth Falling Down », 43,3 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7647367110292802847",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7686265910813838623/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      210,
+      478,
+      665,
+      512
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 229,
+    "y": 495,
+    "largeur": 760,
+    "taille": 163,
+    "tailleTitre": 163,
+    "pas": 0.94,
+    "pasTitre": 0.94,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,249,246)",
+    "couleurTitre": "rgb(250,249,246)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## 5 habits of\nself-taught\npolymaths",
+   "hu": "## Az autodidakta\npolihisztorok\n5 szokása",
+   "sr": "## 5 navika\nsamoukih\npolimata",
+   "it": "## 5 abitudini\ndei polimati\nautodidatti",
+   "pt-BR": "## 5 hábitos\nde polímatas\nautodidatas",
+   "el": "## 5 συνήθειες\nτων αυτοδίδακτων\nπολυμαθών",
+   "ro": "## 5 obiceiuri\nale polimaților\nautodidacți",
+   "fond": "images/fond/7686265910813838623/1.jpg"
+  },
+  {
+   "image": "images/source/7686265910813838623/2.jpg",
+   "efface": [
+    [
+     195,
+     528,
+     690,
+     430
+    ]
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 550,
+    "bas": 938,
+    "largeur": 648,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(68,67,65)",
+    "couleurTitre": "rgb(68,67,65)",
+    "police": "livre",
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "1. The single-book rule\nonly allow yourself one book \"in rotation\" at a time, no DNF pile of 6 half-reads\n\nsounds restrictive but it's the opposite — you finish things. every unfinished book sitting on your nightstand is a tiny open tab draining your focus. one book = one commitment = actual completion instead of \"well-read\" by osmosis",
+   "hu": "1. Az egykönyves szabály\negyszerre csak egy könyv lehet „forgásban”, nincs halom félbehagyott olvasmány\n\nkorlátozónak hangzik, de épp az ellenkezője — befejezed a dolgokat. minden befejezetlen könyv az éjjeliszekrényeden egy apró nyitott fül, ami a figyelmedet szívja. egy könyv = egy elköteleződés = valódi befejezés a „sokat olvasott” látszat helyett",
+   "sr": "1. Pravilo jedne knjige\ndozvoli sebi samo jednu knjigu „u igri” u isto vreme, bez gomile od 6 napola pročitanih\n\nzvuči ograničavajuće, ali je suprotno — završavaš stvari. svaka nedovršena knjiga na noćnom stočiću je mali otvoren tab koji ti crpi pažnju. jedna knjiga = jedna obaveza = stvarno završavanje umesto „načitanosti” osmozom",
+   "it": "1. La regola del libro unico\nconcediti un solo libro “in rotazione” alla volta, niente pila di 6 libri lasciati a metà\n\nsembra limitante ma è il contrario — finisci le cose. ogni libro incompiuto sul comodino è una piccola scheda aperta che ti prosciuga la concentrazione. un libro = un impegno = finire davvero invece di sembrare “colto” per osmosi",
+   "pt-BR": "1. A regra do livro único\nsó se permita um livro “em rotação” por vez, nada de pilha com 6 livros pela metade\n\nparece restritivo, mas é o contrário — você termina as coisas. cada livro inacabado na mesa de cabeceira é uma pequena aba aberta drenando seu foco. um livro = um compromisso = terminar de verdade em vez de ser “culto” por osmose",
+   "el": "1. Ο κανόνας του ενός βιβλίου\nεπίτρεψε στον εαυτό σου μόνο ένα βιβλίο «σε εξέλιξη» κάθε φορά, όχι στοίβα με 6 μισοδιαβασμένα\n\nακούγεται περιοριστικό, αλλά είναι το αντίθετο — τελειώνεις αυτά που ξεκινάς. κάθε ημιτελές βιβλίο στο κομοδίνο σου είναι μια μικρή ανοιχτή καρτέλα που σου τρώει τη συγκέντρωση. ένα βιβλίο = μία δέσμευση = πραγματικό τέλος αντί για «πολυδιαβασμένος» μέσω όσμωσης",
+   "ro": "1. Regula unei singure cărți\npermite-ți o singură carte „în rotație” odată, fără teanc de 6 cărți lăsate la jumătate\n\nsună restrictiv, dar e opusul — chiar termini lucrurile. fiecare carte neterminată de pe noptieră e un mic tab deschis care îți consumă concentrarea. o carte = un angajament = terminat cu adevărat în loc de „citit” prin osmoză"
+  },
+  {
+   "image": "images/source/7686265910813838623/3.jpg",
+   "efface": [
+    [
+     195,
+     528,
+     690,
+     520
+    ]
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 550,
+    "bas": 1028,
+    "largeur": 648,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(68,67,65)",
+    "couleurTitre": "rgb(68,67,65)",
+    "police": "livre",
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "2. A \"commonplace book\" instead of a notes app\none physical notebook where you write down quotes, ideas, things you want to remember — no folders, no tags, just chronological\n\nthis is literally what Enlightenment-era thinkers did (Locke, Marcus Aurelius style journaling) before it had a productivity name. the friction of handwriting makes you actually remember it, vs. screenshotting a quote and never opening your camera roll again",
+   "hu": "2. „Commonplace book” jegyzetalkalmazás helyett\negyetlen papírfüzet, amelybe idézeteket, ötleteket, megjegyeznivalókat írsz — nincsenek mappák, nincsenek címkék, csak időrend\n\na felvilágosodás gondolkodói pontosan ezt csinálták (Locke, Marcus Aurelius-féle naplóírás), jóval azelőtt, hogy ennek termelékenységi neve lett volna. a kézírás lassúsága miatt tényleg megjegyzed, szemben azzal, hogy képernyőfotót csinálsz egy idézetről, és soha többé nem nyitod meg a galériádat",
+   "sr": "2. „Commonplace book” umesto aplikacije za beleške\njedna prava sveska u koju zapisuješ citate, ideje, stvari koje želiš da zapamtiš — bez fascikli, bez tagova, samo hronološki\n\novo su bukvalno radili mislioci prosvetiteljstva (Lok, dnevnik u stilu Marka Aurelija) pre nego što je to dobilo ime iz sveta produktivnosti. pisanje rukom te tera da zaista zapamtiš, za razliku od toga da napraviš snimak ekrana citata i nikad više ne otvoriš galeriju",
+   "it": "2. Un “commonplace book” invece di un’app per le note\nun solo quaderno di carta dove scrivi citazioni, idee, cose che vuoi ricordare — niente cartelle, niente tag, solo in ordine cronologico\n\nè letteralmente ciò che facevano i pensatori dell’Illuminismo (Locke, un diario alla Marco Aurelio) prima che avesse un nome da produttività. la fatica di scrivere a mano ti fa ricordare davvero, invece di fare uno screenshot di una citazione e non aprire mai più la galleria",
+   "pt-BR": "2. Um “commonplace book” em vez de um app de notas\num caderno de papel onde você anota citações, ideias, coisas que quer lembrar — sem pastas, sem tags, só em ordem cronológica\n\né literalmente o que os pensadores do Iluminismo faziam (Locke, um diário no estilo de Marco Aurélio) antes de isso ter nome de produtividade. o esforço de escrever à mão faz você realmente lembrar, em vez de tirar print de uma citação e nunca mais abrir a galeria",
+   "el": "2. Ένα «commonplace book» αντί για εφαρμογή σημειώσεων\nένα χάρτινο τετράδιο όπου γράφεις αποφθέγματα, ιδέες, πράγματα που θες να θυμάσαι — χωρίς φακέλους, χωρίς ετικέτες, μόνο χρονολογικά\n\nαυτό ακριβώς έκαναν οι στοχαστές του Διαφωτισμού (Λοκ, ημερολόγιο στο στιλ του Μάρκου Αυρήλιου) πριν αποκτήσει όνομα παραγωγικότητας. η γραφή με το χέρι σε κάνει να το θυμάσαι πραγματικά, αντί να τραβάς στιγμιότυπο ενός αποφθέγματος και να μην ανοίγεις ποτέ ξανά τη συλλογή σου",
+   "ro": "2. Un „commonplace book” în loc de o aplicație de notițe\nun singur caiet de hârtie în care notezi citate, idei, lucruri pe care vrei să le ții minte — fără dosare, fără etichete, doar cronologic\n\nexact asta făceau gânditorii Iluminismului (Locke, jurnal în stilul lui Marcus Aurelius) înainte să aibă un nume de productivitate. scrisul de mână te face să ții minte cu adevărat, spre deosebire de o captură de ecran cu un citat pe care n-o mai deschizi niciodată"
+  },
+  {
+   "image": "images/source/7647367110292802847/6.jpg",
+   "efface": [
+    [
+     195,
+     500,
+     690,
+     450
+    ]
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 550,
+    "bas": 900,
+    "largeur": 648,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(68,67,65)",
+    "couleurTitre": "rgb(68,67,65)",
+    "police": "livre",
+    "motSeul": false,
+    "limite": 1400
+   },
+   "app": true,
+   "artura": {
+    "en": "3. One painting a day\nlook at one painting properly every day instead of scrolling past hundreds\n\ni use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "3. Napi egy festmény\nnézz meg rendesen egy festményt minden nap, ahelyett hogy százak mellett görgetnél el\n\nén az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+    "sr": "3. Jedna slika dnevno\nsvaki dan pažljivo pogledaj jednu sliku umesto da proletiš pored stotina\n\nja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+    "it": "3. Un dipinto al giorno\nguarda bene un dipinto ogni giorno invece di scorrerne centinaia\n\nio uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "3. Um quadro por dia\nolhe com atenção para um quadro todo dia em vez de passar por centenas\n\neu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+    "el": "3. Ένας πίνακας την ημέρα\nκοίτα προσεκτικά έναν πίνακα κάθε μέρα αντί να προσπερνάς εκατοντάδες\n\nχρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "3. Un tablou pe zi\nprivește cu atenție un tablou în fiecare zi în loc să derulezi pe lângă sute\n\neu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+   },
+   "en": "3. The daily ten-minute lesson\none new subject every day, even a small one — a few minutes, not an hour\n\ni use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "3. A napi tízperces lecke\nminden nap egy új téma, akár egy kicsi is — pár perc, nem egy óra\n\nén a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "3. Dnevna lekcija od deset minuta\nsvaki dan nova tema, makar i mala — par minuta, ne sat vremena\n\nja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "3. La lezione di dieci minuti al giorno\nun argomento nuovo ogni giorno, anche piccolo — pochi minuti, non un’ora\n\nio uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "3. A aula diária de dez minutos\num assunto novo todo dia, mesmo que pequeno — poucos minutos, não uma hora\n\neu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+   "el": "3. Το καθημερινό δεκάλεπτο μάθημα\nένα νέο θέμα κάθε μέρα, έστω και μικρό — λίγα λεπτά, όχι μία ώρα\n\nχρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "3. Lecția zilnică de zece minute\nun subiect nou în fiecare zi, chiar și mic — câteva minute, nu o oră\n\neu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+  },
+  {
+   "image": "images/source/7686265910813838623/4.jpg",
+   "efface": [
+    [
+     195,
+     528,
+     690,
+     480
+    ]
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 550,
+    "bas": 988,
+    "largeur": 648,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(68,67,65)",
+    "couleurTitre": "rgb(68,67,65)",
+    "police": "livre",
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "4. The \"no input after 8pm\" rule\nno podcasts, no scrolling, no new information intake in the last hour before bed — just synthesis: journaling, reviewing notes, thinking\n\npolymaths weren't just absorbing constantly, they were digesting. your brain needs unstructured time to actually connect ideas instead of just collecting more of them. this is the difference between \"consuming a lot\" and \"knowing a lot\"",
+   "hu": "4. A „nincs új inger este 8 után” szabály\nsemmi podcast, semmi görgetés, semmi új információ a lefekvés előtti utolsó órában — csak feldolgozás: naplóírás, jegyzetek átnézése, gondolkodás\n\na polihisztorok nem csak folyamatosan szívták magukba a tudást, hanem meg is emésztették. az agyadnak kötetlen idő kell, hogy valóban összekösse az ötleteket, ahelyett hogy csak újabbakat gyűjtene. ez a különbség a „sokat fogyasztani” és a „sokat tudni” között",
+   "sr": "4. Pravilo „bez novih informacija posle 20h”\nbez podkasta, bez skrolovanja, bez novih informacija u poslednjem satu pre spavanja — samo sinteza: dnevnik, pregled beležaka, razmišljanje\n\npolimate nisu samo stalno upijale, one su varile. tvom mozgu treba nestrukturisano vreme da zaista poveže ideje umesto da samo skuplja nove. to je razlika između „konzumirati mnogo” i „znati mnogo”",
+   "it": "4. La regola “niente input dopo le 20”\nniente podcast, niente scroll, nessuna nuova informazione nell’ultima ora prima di dormire — solo sintesi: diario, rileggere gli appunti, pensare\n\ni polimati non assorbivano soltanto di continuo, digerivano. il tuo cervello ha bisogno di tempo non strutturato per collegare davvero le idee invece di collezionarne altre. è la differenza tra “consumare tanto” e “sapere tanto”",
+   "pt-BR": "4. A regra “nada de input depois das 20h”\nsem podcasts, sem rolar o feed, sem informação nova na última hora antes de dormir — só síntese: diário, revisar anotações, pensar\n\nos polímatas não só absorviam o tempo todo, eles digeriam. seu cérebro precisa de tempo livre para realmente conectar ideias em vez de só colecionar mais delas. essa é a diferença entre “consumir muito” e “saber muito”",
+   "el": "4. Ο κανόνας «τίποτα νέο μετά τις 8 το βράδυ»\nόχι podcast, όχι σκρολάρισμα, καμία νέα πληροφορία την τελευταία ώρα πριν τον ύπνο — μόνο σύνθεση: ημερολόγιο, επανάληψη σημειώσεων, σκέψη\n\nοι πολυμαθείς δεν απορροφούσαν απλώς συνεχώς, χώνευαν. ο εγκέφαλός σου χρειάζεται ελεύθερο χρόνο για να συνδέσει πραγματικά τις ιδέες αντί απλώς να μαζεύει κι άλλες. αυτή είναι η διαφορά ανάμεσα στο «καταναλώνω πολλά» και στο «ξέρω πολλά»",
+   "ro": "4. Regula „fără informații noi după ora 20”\nfără podcasturi, fără scroll, fără informații noi în ultima oră dinainte de somn — doar sinteză: jurnal, recitit notițele, gândit\n\npolimații nu absorbeau doar continuu, ci și digerau. creierul tău are nevoie de timp nestructurat ca să conecteze cu adevărat ideile, în loc să adune tot mai multe. asta e diferența dintre „a consuma mult” și „a ști mult”"
+  },
+  {
+   "image": "images/source/7686265910813838623/5.jpg",
+   "efface": [
+    [
+     195,
+     528,
+     690,
+     470
+    ]
+   ],
+   "bloc": {
+    "x": 212,
+    "y": 550,
+    "bas": 978,
+    "largeur": 648,
+    "taille": 34.8,
+    "tailleTitre": 34.8,
+    "pas": 1.149,
+    "pasTitre": 1.149,
+    "para": 40,
+    "ancre": "haut",
+    "couleur": "rgb(68,67,65)",
+    "couleurTitre": "rgb(68,67,65)",
+    "police": "livre",
+    "motSeul": true,
+    "limite": 1400
+   },
+   "en": "5. Learning in threes (topic clusters)\ninstead of jumping between random interests, pick 3 adjacent topics and go deep for a season — e.g. stoicism + rhetoric + roman history, together\n\nthis is how actual polymaths built knowledge. in clusters that reinforce each other. one book leads you to the next because they're actually connected, not just \"next on my TBR\"",
+   "hu": "5. Tanulás hármasával (témacsoportok)\nahelyett, hogy véletlenszerű érdeklődési körök között ugrálnál, válassz 3 egymáshoz közeli témát, és merülj el bennük egy évszakon át — pl. sztoicizmus + retorika + római történelem, együtt\n\na valódi polihisztorok így építették a tudásukat: egymást erősítő csoportokban. az egyik könyv elvezet a következőhöz, mert tényleg összefüggnek, nem csak „következő a listán”",
+   "sr": "5. Učenje u trojkama (grupe tema)\numesto skakanja između nasumičnih interesovanja, izaberi 3 srodne teme i idi u dubinu tokom jedne sezone — npr. stoicizam + retorika + rimska istorija, zajedno\n\novako su pravi polimate gradili znanje: u grupama koje se međusobno jačaju. jedna knjiga te vodi do sledeće jer su zaista povezane, a ne samo „sledeća na spisku”",
+   "it": "5. Imparare a gruppi di tre (cluster di argomenti)\ninvece di saltare tra interessi a caso, scegli 3 argomenti vicini e vai a fondo per una stagione — es. stoicismo + retorica + storia romana, insieme\n\ncosì i veri polimati costruivano la conoscenza: in gruppi che si rafforzano a vicenda. un libro ti porta al successivo perché sono davvero collegati, non solo “il prossimo della lista”",
+   "pt-BR": "5. Aprender em trios (grupos de temas)\nem vez de pular entre interesses aleatórios, escolha 3 temas vizinhos e vá fundo durante uma estação — ex.: estoicismo + retórica + história romana, juntos\n\né assim que os verdadeiros polímatas construíam conhecimento: em grupos que se reforçam. um livro leva ao próximo porque eles estão realmente conectados, não só “o próximo da lista”",
+   "el": "5. Μάθηση ανά τρία (ομάδες θεμάτων)\nαντί να πηδάς από τυχαίο ενδιαφέρον σε ενδιαφέρον, διάλεξε 3 γειτονικά θέματα και εμβάθυνε για μια εποχή — π.χ. στωικισμός + ρητορική + ρωμαϊκή ιστορία, μαζί\n\nέτσι έχτιζαν τη γνώση τους οι πραγματικοί πολυμαθείς: σε ομάδες που ενισχύουν η μία την άλλη. ένα βιβλίο σε οδηγεί στο επόμενο επειδή συνδέονται πραγματικά, όχι απλώς «το επόμενο στη λίστα»",
+   "ro": "5. Învățatul în trei (grupuri de subiecte)\nîn loc să sari între interese la întâmplare, alege 3 subiecte înrudite și aprofundează-le un sezon întreg — de ex. stoicism + retorică + istorie romană, împreună\n\nașa își construiau cunoașterea adevărații polimați: în grupuri care se întăresc reciproc. o carte te duce la următoarea pentru că sunt chiar legate, nu doar „următoarea de pe listă”"
+  }
+ ]
+}

@@ -82,7 +82,7 @@ export type Bloc = {
   /** Une ombre douce sous le texte (son titre blanc sur sa photo de couverture). */
   ombre?: boolean;
   /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
-   *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter. */
+   *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter Display. */
   police?: "livre" | "papier";
   /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
   motSeul?: boolean;

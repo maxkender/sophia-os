@@ -24,7 +24,7 @@ export const POLICE = {
   livre: "AS Livre",
   /** En grec, EB Garamond (Crimson Text n'a pas de grec). */
   livreGrec: "AS Livre Grec",
-  /** Son gabarit « papier crème » (Rabbit Holes Worth Falling Down, 11/12) : son texte en Inter (grec compris). */
+  /** Son gabarit « papier crème » (Rabbit Holes Worth Falling Down, 11/12) : son texte en Inter Display (opsz 32, grec compris). */
   papier: "AS Papier",
 } as const;
 
@@ -37,4 +37,4 @@ GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Regular.ttf"), POL
 GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-LightItalic.ttf"), POLICE.italique);
 GlobalFonts.registerFromPath(join(DOSSIER, "CrimsonText-Regular.ttf"), POLICE.livre);
 GlobalFonts.registerFromPath(join(DOSSIER, "EBGaramond-Regular.ttf"), POLICE.livreGrec);
-GlobalFonts.registerFromPath(join(DOSSIER, "Inter-Regular.ttf"), POLICE.papier);
+GlobalFonts.registerFromPath(join(DOSSIER, "InterDisplay-Regular.ttf"), POLICE.papier);

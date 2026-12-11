@@ -81,6 +81,11 @@ export type Bloc = {
   ajuste?: boolean;
   /** Une ombre douce sous le texte (son titre blanc sur sa photo de couverture). */
   ombre?: boolean;
+  /** Son gabarit « serif de livre » (Yale curriculum, 11/12) : Crimson Text pour ses titres ET son texte (en grec EB Garamond).
+   *  Son gabarit « papier » (Rabbit Holes, papier crème, 11/12) : ses titres en Instrument Serif, son texte en Inter. */
+  police?: "livre" | "papier";
+  /** Il laisse un mot seul en dernière ligne (« Nature », « politics » : son gabarit Yale) : pas de report du mot d'avant. */
+  motSeul?: boolean;
 };
 export type Slide = {
   image: string;
@@ -434,11 +439,15 @@ type Ligne = { mots: Mot[]; taille: number; titre: boolean; finPara: boolean; re
 
 // Le grec : ses titres en Noto Serif Display Condensed (Instrument Serif n'a pas de grec).
 let grec = false;
+let livre = false;
+let papier = false;
 function fonte(m: { gras: boolean; italique: boolean }, titre: boolean, taille: number): string {
+  if (livre) return `${taille}px "${grec ? POLICE.livreGrec : POLICE.livre}"`;
   if (titre) {
     const nom = grec ? (m.italique ? POLICE.titreGrecItalique : POLICE.titreGrec) : m.italique ? POLICE.titreItalique : POLICE.titre;
     return `${taille}px "${nom}"`;
   }
+  if (papier) return `${taille}px "${POLICE.papier}"`;
   return `${taille}px "${m.gras ? POLICE.gras : m.italique ? POLICE.italique : POLICE.texte}"`;
 }
 
@@ -502,7 +511,7 @@ function mettreEnPage(ctx: Ctx, t: string, bloc: Bloc, k: number, ou: string): L
       coupees.push(cur);
       // Jamais un mot seul en dernière ligne : il emmène le mot d'avant.
       const n = coupees.length;
-      if (n > 1 && coupees[n - 1].length === 1 && coupees[n - 2].length >= 3) {
+      if (!bloc.motSeul && n > 1 && coupees[n - 1].length === 1 && coupees[n - 2].length >= 3) {
         const essai = [coupees[n - 2][coupees[n - 2].length - 1], ...coupees[n - 1]];
         if (largeurMots(ctx, essai, taille, titre) <= largeur) {
           coupees[n - 1] = essai;
@@ -526,6 +535,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const t = texte(s, langue, app);
   if (!t?.trim()) throw new Error(`${ou} : texte manquant`);
   grec = langue === "el";
+  livre = s.bloc.police === "livre";
+  papier = s.bloc.police === "papier";
   const { data, l: W, h: H } = await fondPropre(s);
   const c = createCanvas(W, H);
   const ctx = c.getContext("2d");

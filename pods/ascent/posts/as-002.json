@@ -1,0 +1,394 @@
+{
+ "id": "as-002",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+  "vues": 32300,
+  "publie_le": "2026-08-26",
+  "accroche": "The Modern Polymath’s Free Yale Curriculum"
+ },
+ "titre": {
+  "en": "The Modern Polymath’s Yale Curriculum",
+  "hu": "A modern polihisztor Yale-tanterve",
+  "sr": "Program sa Jejla za modernog polimatu",
+  "it": "Il programma di Yale per il polimata moderno",
+  "pt-BR": "O currículo de Yale do polímata moderno",
+  "el": "Το πρόγραμμα του Γέιλ για τον σύγχρονο πολυμαθή",
+  "ro": "Curriculumul Yale al polimatului modern"
+ },
+ "legendes": {
+  "en": "Yale courses anyone can follow online #selflearning #polymath #highereducation #studytokaesthetic #darkacademia",
+  "hu": "Yale-kurzusok, amelyeket bárki követhet online #önfejlesztés #polihisztor #tanulás #darkacademia",
+  "sr": "Kursevi sa Jejla koje svako može da prati onlajn #samoobrazovanje #polimata #učenje #darkacademia",
+  "it": "Corsi di Yale che chiunque può seguire online #autoapprendimento #polimata #università #darkacademia",
+  "pt-BR": "Cursos de Yale que qualquer pessoa pode acompanhar online #autodidata #polímata #estudos #darkacademia",
+  "el": "Μαθήματα του Γέιλ που μπορεί να παρακολουθήσει ο καθένας online #αυτομόρφωση #πολυμάθεια #σπουδές #darkacademia",
+  "ro": "Cursuri Yale pe care oricine le poate urma online #autoeducație #polimat #studiu #darkacademia"
+ },
+ "musique": {
+  "titre": "Murmuration Glass",
+  "url": "https://www.tiktok.com/music/murmuration-glass-7664676827047397422"
+ },
+ "notes": "Remake de « The Modern Polymath’s Free Yale Curriculum » (32,3 k vues, 9,3 % d’enregistrements), 7 slides : sa couverture (couloir à arcades, titre en Instrument Serif, « Yale » en italique corail), puis 6 cours de Yale sur son fond noir, dans son gabarit « serif de livre » (Crimson Text, titres et texte, 46,5 px, interligne 54 px ; en grec EB Garamond). « Free » retiré du titre (le contrôle anti-pub de npm run livrer refuse « free » partout) : « The Modern Polymath’s Yale Curriculum ». Les vrais cours d’Open Yale Courses, leurs codes gardés tels quels. La slide d’appli s’ajoute en 5e (« 4. », ses cours suivants renumérotés 5 à 7), sur le fond noir de la slide 8 de « Reading List For Beginner Polymaths » (tout son texte effacé), sans ligne « Yale curriculum » (ce n’est pas un cours de Yale), SANS LOGO : Sophia « 4. Studying on Your Own », Artura « 4. Art History ».",
+ "images": {
+  "images/source/7678473273029463327/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 1
+  },
+  "images/source/7678473273029463327/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 2
+  },
+  "images/source/7678473273029463327/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 3
+  },
+  "images/source/7678473273029463327/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 4
+  },
+  "images/source/7678473273029463327/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 5
+  },
+  "images/source/7678473273029463327/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 6
+  },
+  "images/source/7678473273029463327/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+   "slide": 7
+  },
+  "images/source/7675494744369171742/8.jpg": {
+   "source": "sa slide (fond noir de son post « Reading List For Beginner Polymaths », 81,1 k vues ; tout son texte effacé)",
+   "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+   "slide": 8
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7678473273029463327/1.jpg",
+   "efface": [],
+   "effacer": {
+    "zones": [
+     [
+      222,
+      352,
+      650,
+      735
+     ]
+    ],
+    "seuil": 120,
+    "dilate": 4,
+    "local": true
+   },
+   "bloc": {
+    "x": 238,
+    "y": 372,
+    "largeur": 800,
+    "taille": 153,
+    "tailleTitre": 153,
+    "pas": 0.952,
+    "pasTitre": 0.952,
+    "para": 0,
+    "ancre": "haut",
+    "couleur": "rgb(250,238,226)",
+    "couleurTitre": "rgb(250,238,226)",
+    "accent": "rgb(222,84,52)",
+    "ajuste": true,
+    "ombre": true
+   },
+   "en": "## The\nModern\nPolymath’s\n*Yale*\nCurriculum",
+   "hu": "## A modern\npolihisztor\n*Yale*-tanterve",
+   "sr": "## Program sa\n*Jejla* za\nmodernog\npolimatu",
+   "it": "## Il programma\ndi *Yale*\nper il polimata\nmoderno",
+   "pt-BR": "## O currículo\nde *Yale*\ndo polímata\nmoderno",
+   "el": "## Το\nπρόγραμμα\nτου *Γέιλ* για\nτον σύγχρονο\nπολυμαθή",
+   "ro": "## Curriculumul\n*Yale* al\npolimatului\nmodern",
+   "fond": "images/fond/7678473273029463327/1.jpg"
+  },
+  {
+   "image": "images/source/7678473273029463327/2.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     733
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1070,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 1. Philosophy and the Science of Human Nature\n\nYale curriculum — PHIL 181\n\nThe course for understanding yourself\nand other people.\n\n• Human nature & behavior\n• Ethics and morality\n• Rationality & decision-making\n• Plato, Aristotle, Hobbes, etc.\n• Psychology meets philosophy",
+   "hu": "## 1. A filozófia és az emberi természet tudománya\n\nYale-tanterv — PHIL 181\n\nA kurzus, amellyel megérted magadat és másokat.\n\n• Emberi természet & viselkedés\n• Etika és erkölcs\n• Racionalitás & döntéshozatal\n• Platón, Arisztotelész, Hobbes stb.\n• Ahol a pszichológia és a filozófia találkozik",
+   "sr": "## 1. Filozofija i nauka o ljudskoj prirodi\n\nJejlov program — PHIL 181\n\nKurs za razumevanje sebe i drugih ljudi.\n\n• Ljudska priroda & ponašanje\n• Etika i moral\n• Racionalnost & donošenje odluka\n• Platon, Aristotel, Hobs itd.\n• Psihologija u susretu sa filozofijom",
+   "it": "## 1. Filosofia e scienza della natura umana\n\nProgramma di Yale — PHIL 181\n\nIl corso per capire te stesso e gli altri.\n\n• Natura umana & comportamento\n• Etica e morale\n• Razionalità & decisioni\n• Platone, Aristotele, Hobbes, ecc.\n• Psicologia e filosofia a confronto",
+   "pt-BR": "## 1. Filosofia e a ciência da natureza humana\n\nCurrículo de Yale — PHIL 181\n\nO curso para entender a si mesmo e as outras pessoas.\n\n• Natureza humana & comportamento\n• Ética e moral\n• Racionalidade & tomada de decisão\n• Platão, Aristóteles, Hobbes etc.\n• Psicologia encontra filosofia",
+   "el": "## 1. Η φιλοσοφία και η επιστήμη της ανθρώπινης φύσης\n\nΠρόγραμμα του Γέιλ — PHIL 181\n\nΤο μάθημα για να καταλάβεις τον εαυτό σου και τους άλλους.\n\n• Ανθρώπινη φύση & συμπεριφορά\n• Ηθική και ήθη\n• Ορθολογισμός & λήψη αποφάσεων\n• Πλάτων, Αριστοτέλης, Χομπς κ.ά.\n• Η ψυχολογία συναντά τη φιλοσοφία",
+   "ro": "## 1. Filosofia și știința naturii umane\n\nCurriculum Yale — PHIL 181\n\nCursul care te ajută să te înțelegi pe tine și pe ceilalți.\n\n• Natura umană & comportamentul\n• Etică și morală\n• Raționalitate & luarea deciziilor\n• Platon, Aristotel, Hobbes etc.\n• Psihologia întâlnește filosofia"
+  },
+  {
+   "image": "images/source/7678473273029463327/3.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     679
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1016,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 2. Game Theory\n\nYale curriculum — ECON 159\n\nLearn to think strategically when other\npeople’s decisions affect yours.\n\n• Strategy & incentives\n• Cooperation & competition\n• Negotiation\n• Rational decision-making\n• Economics meets psychology",
+   "hu": "## 2. Játékelmélet\n\nYale-tanterv — ECON 159\n\nTanulj meg stratégiailag gondolkodni, amikor mások döntései a tiédre is hatnak.\n\n• Stratégia & ösztönzők\n• Együttműködés & verseny\n• Tárgyalás\n• Racionális döntéshozatal\n• Ahol a közgazdaságtan és a pszichológia találkozik",
+   "sr": "## 2. Teorija igara\n\nJejlov program — ECON 159\n\nNauči da razmišljaš strateški kada tuđe odluke utiču na tvoje.\n\n• Strategija & podsticaji\n• Saradnja & takmičenje\n• Pregovaranje\n• Racionalno odlučivanje\n• Ekonomija u susretu sa psihologijom",
+   "it": "## 2. Teoria dei giochi\n\nProgramma di Yale — ECON 159\n\nImpara a pensare in modo strategico quando le decisioni degli altri influenzano le tue.\n\n• Strategia & incentivi\n• Cooperazione & competizione\n• Negoziazione\n• Decisioni razionali\n• Economia e psicologia a confronto",
+   "pt-BR": "## 2. Teoria dos jogos\n\nCurrículo de Yale — ECON 159\n\nAprenda a pensar estrategicamente quando as decisões dos outros afetam as suas.\n\n• Estratégia & incentivos\n• Cooperação & competição\n• Negociação\n• Tomada de decisão racional\n• Economia encontra psicologia",
+   "el": "## 2. Θεωρία παιγνίων\n\nΠρόγραμμα του Γέιλ — ECON 159\n\nΜάθε να σκέφτεσαι στρατηγικά όταν οι αποφάσεις των άλλων επηρεάζουν τις δικές σου.\n\n• Στρατηγική & κίνητρα\n• Συνεργασία & ανταγωνισμός\n• Διαπραγμάτευση\n• Ορθολογική λήψη αποφάσεων\n• Η οικονομία συναντά την ψυχολογία",
+   "ro": "## 2. Teoria jocurilor\n\nCurriculum Yale — ECON 159\n\nÎnvață să gândești strategic atunci când deciziile altora le influențează pe ale tale.\n\n• Strategie & stimulente\n• Cooperare & competiție\n• Negociere\n• Decizii raționale\n• Economia întâlnește psihologia"
+  },
+  {
+   "image": "images/source/7678473273029463327/4.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     841
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1178,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 3. Introduction to Political Philosophy\n\nYale curriculum — PLSC 114\n\nUnderstand the ideas\nunderneath power, government,\nfreedom, and society.\n\n• Plato → Aristotle → Machiavelli → Hobbes → Locke → Rousseau\n• Justice & political authority\n• Liberty & equality\n• Democracy & the state\n• The intellectual foundations of politics",
+   "hu": "## 3. Bevezetés a politikai filozófiába\n\nYale-tanterv — PLSC 114\n\nÉrtsd meg a hatalom, a kormányzás, a szabadság és a társadalom mögötti eszméket.\n\n• Platón → Arisztotelész → Machiavelli → Hobbes → Locke → Rousseau\n• Igazságosság & politikai hatalom\n• Szabadság & egyenlőség\n• Demokrácia & az állam\n• A politika szellemi alapjai",
+   "sr": "## 3. Uvod u političku filozofiju\n\nJejlov program — PLSC 114\n\nRazumi ideje koje stoje iza moći, vlasti, slobode i društva.\n\n• Platon → Aristotel → Makijaveli → Hobs → Lok → Ruso\n• Pravda & politička vlast\n• Sloboda & jednakost\n• Demokratija & država\n• Intelektualni temelji politike",
+   "it": "## 3. Introduzione alla filosofia politica\n\nProgramma di Yale — PLSC 114\n\nCapisci le idee che stanno sotto il potere, il governo, la libertà e la società.\n\n• Platone → Aristotele → Machiavelli → Hobbes → Locke → Rousseau\n• Giustizia & autorità politica\n• Libertà & uguaglianza\n• Democrazia & Stato\n• Le basi intellettuali della politica",
+   "pt-BR": "## 3. Introdução à filosofia política\n\nCurrículo de Yale — PLSC 114\n\nEntenda as ideias por trás do poder, do governo, da liberdade e da sociedade.\n\n• Platão → Aristóteles → Maquiavel → Hobbes → Locke → Rousseau\n• Justiça & autoridade política\n• Liberdade & igualdade\n• Democracia & o Estado\n• Os fundamentos intelectuais da política",
+   "el": "## 3. Εισαγωγή στην πολιτική φιλοσοφία\n\nΠρόγραμμα του Γέιλ — PLSC 114\n\nΚατάλαβε τις ιδέες πίσω από την εξουσία, την κυβέρνηση, την ελευθερία και την κοινωνία.\n\n• Πλάτων → Αριστοτέλης → Μακιαβέλι → Χομπς → Λοκ → Ρουσσώ\n• Δικαιοσύνη & πολιτική εξουσία\n• Ελευθερία & ισότητα\n• Δημοκρατία & κράτος\n• Τα πνευματικά θεμέλια της πολιτικής",
+   "ro": "## 3. Introducere în filosofia politică\n\nCurriculum Yale — PLSC 114\n\nÎnțelege ideile din spatele puterii, guvernării, libertății și societății.\n\n• Platon → Aristotel → Machiavelli → Hobbes → Locke → Rousseau\n• Dreptate & autoritate politică\n• Libertate & egalitate\n• Democrația & statul\n• Fundamentele intelectuale ale politicii"
+  },
+  {
+   "image": "images/source/7675494744369171742/8.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     733
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1070,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "app": true,
+   "artura": {
+    "en": "## 4. Art History\n\nLearn to read a painting\nlike a historian.\n\n• Painters, movements & periods\n• i use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+    "hu": "## 4. Művészettörténet\n\nTanulj meg úgy olvasni egy festményt, mint egy történész.\n\n• Festők, irányzatok & korszakok\n• én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+    "sr": "## 4. Istorija umetnosti\n\nNauči da čitaš sliku kao istoričar.\n\n• Slikari, pravci & epohe\n• ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+    "it": "## 4. Storia dell’arte\n\nImpara a leggere un dipinto come uno storico.\n\n• Pittori, movimenti & periodi\n• io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+    "pt-BR": "## 4. História da arte\n\nAprenda a ler um quadro como um historiador.\n\n• Pintores, movimentos & períodos\n• eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+    "el": "## 4. Ιστορία της τέχνης\n\nΜάθε να διαβάζεις έναν πίνακα σαν ιστορικός.\n\n• Ζωγράφοι, κινήματα & εποχές\n• χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+    "ro": "## 4. Istoria artei\n\nÎnvață să citești un tablou ca un istoric.\n\n• Pictori, curente & epoci\n• eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+   },
+   "en": "## 4. Studying on Your Own\n\nThe skill behind every course\non this list.\n\n• One short lesson a day, every day\n• i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+   "hu": "## 4. Önálló tanulás\n\nA készség, amely a lista minden kurzusa mögött ott van.\n\n• Napi egy rövid lecke, minden nap\n• én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+   "sr": "## 4. Samostalno učenje\n\nVeština koja stoji iza svakog kursa sa ove liste.\n\n• Jedna kratka lekcija dnevno, svakog dana\n• ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+   "it": "## 4. Studiare da soli\n\nL’abilità che sta dietro a ogni corso di questa lista.\n\n• Una breve lezione al giorno, ogni giorno\n• io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+   "pt-BR": "## 4. Estudar por conta própria\n\nA habilidade por trás de cada curso desta lista.\n\n• Uma aula curta por dia, todo dia\n• eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+   "el": "## 4. Μελέτη μόνος σου\n\nΗ δεξιότητα πίσω από κάθε μάθημα αυτής της λίστας.\n\n• Ένα σύντομο μάθημα την ημέρα, κάθε μέρα\n• χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+   "ro": "## 4. Studiul pe cont propriu\n\nAbilitatea din spatele fiecărui curs de pe această listă.\n\n• O lecție scurtă pe zi, în fiecare zi\n• eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+  },
+  {
+   "image": "images/source/7678473273029463327/5.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     678
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1015,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 5. Introduction to Psychology\n\nYale curriculum — PSYC 110\n\nA crash course in why humans think,\nfeel, and behave the way they do.\n\n• Perception & cognition\n• Memory & learning\n• Development\n• Emotion\n• Morality & social behavior",
+   "hu": "## 5. Bevezetés a pszichológiába\n\nYale-tanterv — PSYC 110\n\nGyorstalpaló arról, miért gondolkodunk, érzünk és viselkedünk úgy, ahogy.\n\n• Észlelés & megismerés\n• Emlékezet & tanulás\n• Fejlődés\n• Érzelmek\n• Erkölcs & társas viselkedés",
+   "sr": "## 5. Uvod u psihologiju\n\nJejlov program — PSYC 110\n\nBrzi kurs o tome zašto ljudi misle, osećaju i ponašaju se onako kako to rade.\n\n• Percepcija & kognicija\n• Pamćenje & učenje\n• Razvoj\n• Emocije\n• Moral & društveno ponašanje",
+   "it": "## 5. Introduzione alla psicologia\n\nProgramma di Yale — PSYC 110\n\nUn corso intensivo sul perché gli esseri umani pensano, sentono e si comportano come fanno.\n\n• Percezione & cognizione\n• Memoria & apprendimento\n• Sviluppo\n• Emozioni\n• Morale & comportamento sociale",
+   "pt-BR": "## 5. Introdução à psicologia\n\nCurrículo de Yale — PSYC 110\n\nUm curso intensivo sobre por que os humanos pensam, sentem e agem do jeito que agem.\n\n• Percepção & cognição\n• Memória & aprendizagem\n• Desenvolvimento\n• Emoção\n• Moral & comportamento social",
+   "el": "## 5. Εισαγωγή στην ψυχολογία\n\nΠρόγραμμα του Γέιλ — PSYC 110\n\nΈνα σύντομο μάθημα για το γιατί οι άνθρωποι σκέφτονται, νιώθουν και φέρονται όπως φέρονται.\n\n• Αντίληψη & γνωστικές λειτουργίες\n• Μνήμη & μάθηση\n• Ανάπτυξη\n• Συναίσθημα\n• Ηθική & κοινωνική συμπεριφορά",
+   "ro": "## 5. Introducere în psihologie\n\nCurriculum Yale — PSYC 110\n\nUn curs intensiv despre de ce oamenii gândesc, simt și se poartă așa cum o fac.\n\n• Percepție & cogniție\n• Memorie & învățare\n• Dezvoltare\n• Emoții\n• Moralitate & comportament social"
+  },
+  {
+   "image": "images/source/7678473273029463327/6.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     679
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1016,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 6. Fundamentals of Physics I\n\nYale curriculum — PHYS 200\n\nGet a real foundation in how the\nphysical world works.\n\n• Motion & forces\n• Energy & momentum\n• Gravity\n• Mathematical modeling\n• Scientific reasoning",
+   "hu": "## 6. A fizika alapjai I\n\nYale-tanterv — PHYS 200\n\nSzerezz valódi alapot ahhoz, hogyan működik a fizikai világ.\n\n• Mozgás & erők\n• Energia & lendület\n• Gravitáció\n• Matematikai modellezés\n• Tudományos gondolkodás",
+   "sr": "## 6. Osnove fizike I\n\nJejlov program — PHYS 200\n\nStekni pravu osnovu o tome kako funkcioniše fizički svet.\n\n• Kretanje & sile\n• Energija & impuls\n• Gravitacija\n• Matematičko modelovanje\n• Naučno rasuđivanje",
+   "it": "## 6. Fondamenti di fisica I\n\nProgramma di Yale — PHYS 200\n\nCostruisci una vera base su come funziona il mondo fisico.\n\n• Moto & forze\n• Energia & quantità di moto\n• Gravità\n• Modelli matematici\n• Ragionamento scientifico",
+   "pt-BR": "## 6. Fundamentos de física I\n\nCurrículo de Yale — PHYS 200\n\nTenha uma base de verdade sobre como o mundo físico funciona.\n\n• Movimento & forças\n• Energia & momento\n• Gravidade\n• Modelagem matemática\n• Raciocínio científico",
+   "el": "## 6. Βασικές αρχές της φυσικής Ι\n\nΠρόγραμμα του Γέιλ — PHYS 200\n\nΧτίσε μια πραγματική βάση για το πώς λειτουργεί ο φυσικός κόσμος.\n\n• Κίνηση & δυνάμεις\n• Ενέργεια & ορμή\n• Βαρύτητα\n• Μαθηματική μοντελοποίηση\n• Επιστημονική σκέψη",
+   "ro": "## 6. Bazele fizicii I\n\nCurriculum Yale — PHYS 200\n\nConstruiește-ți o bază reală despre cum funcționează lumea fizică.\n\n• Mișcare & forțe\n• Energie & impuls\n• Gravitație\n• Modelare matematică\n• Raționament științific"
+  },
+  {
+   "image": "images/source/7678473273029463327/7.jpg",
+   "efface": [
+    [
+     148,
+     361,
+     790,
+     733
+    ]
+   ],
+   "bloc": {
+    "x": 166,
+    "y": 379,
+    "bas": 1070,
+    "largeur": 760,
+    "taille": 47.2,
+    "tailleTitre": 47.2,
+    "pas": 1.144,
+    "pasTitre": 1.144,
+    "para": 54,
+    "ancre": "haut",
+    "retraitPuce": 1.42,
+    "decalagePuce": 0.5,
+    "motSeul": true,
+    "puce": "•",
+    "couleur": "rgb(250,250,250)",
+    "couleurTitre": "rgb(250,250,250)",
+    "limite": 1400,
+    "police": "livre"
+   },
+   "en": "## 7. European Civilization, 1648–1945\n\nYale curriculum — HIST 202\n\nUnderstand how the modern world was\nbuilt.\n\n• Enlightenment\n• Industrial Revolution\n• Nationalism\n• Revolution & political upheaval\n• Imperialism & the World Wars\n• The origins of modern Europe",
+   "hu": "## 7. Az európai civilizáció, 1648–1945\n\nYale-tanterv — HIST 202\n\nÉrtsd meg, hogyan épült fel a modern világ.\n\n• Felvilágosodás\n• Ipari forradalom\n• Nacionalizmus\n• Forradalom & politikai felfordulás\n• Imperializmus & a világháborúk\n• A modern Európa gyökerei",
+   "sr": "## 7. Evropska civilizacija, 1648–1945\n\nJejlov program — HIST 202\n\nRazumi kako je izgrađen moderni svet.\n\n• Prosvetiteljstvo\n• Industrijska revolucija\n• Nacionalizam\n• Revolucija & politički prevrati\n• Imperijalizam & svetski ratovi\n• Poreklo moderne Evrope",
+   "it": "## 7. Civiltà europea, 1648–1945\n\nProgramma di Yale — HIST 202\n\nCapisci come è stato costruito il mondo moderno.\n\n• Illuminismo\n• Rivoluzione industriale\n• Nazionalismo\n• Rivoluzioni & sconvolgimenti politici\n• Imperialismo & guerre mondiali\n• Le origini dell’Europa moderna",
+   "pt-BR": "## 7. Civilização europeia, 1648–1945\n\nCurrículo de Yale — HIST 202\n\nEntenda como o mundo moderno foi construído.\n\n• Iluminismo\n• Revolução Industrial\n• Nacionalismo\n• Revolução & convulsão política\n• Imperialismo & as guerras mundiais\n• As origens da Europa moderna",
+   "el": "## 7. Ευρωπαϊκός πολιτισμός, 1648–1945\n\nΠρόγραμμα του Γέιλ — HIST 202\n\nΚατάλαβε πώς χτίστηκε ο σύγχρονος κόσμος.\n\n• Διαφωτισμός\n• Βιομηχανική Επανάσταση\n• Εθνικισμός\n• Επανάσταση & πολιτική αναταραχή\n• Ιμπεριαλισμός & παγκόσμιοι πόλεμοι\n• Οι ρίζες της σύγχρονης Ευρώπης",
+   "ro": "## 7. Civilizația europeană, 1648–1945\n\nCurriculum Yale — HIST 202\n\nÎnțelege cum s-a construit lumea modernă.\n\n• Iluminismul\n• Revoluția industrială\n• Naționalismul\n• Revoluție & tulburări politice\n• Imperialismul & războaiele mondiale\n• Originile Europei moderne"
+  }
+ ]
+}

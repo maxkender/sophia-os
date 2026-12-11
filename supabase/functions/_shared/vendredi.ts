@@ -472,7 +472,7 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
     if (e.support_ouvert) {
       return { categorie: "pas_sur", decision: "keep", raison: `Règle « ${e.regle_ckd.regle} », mais une demande support est ouverte`, drapeaux };
     }
-    return { categorie: "regle_ckd", decision: "kill_pay", raison: `Règle du samedi « ${e.regle_ckd.regle} »`, drapeaux };
+    return { categorie: "regle_ckd", decision: "kill_pay", raison: raisonRegleCkd(e, apify), drapeaux };
   }
 
   // g. Pas rentable (08/12, Max) : « si c'est le premier compte de la personne […] on le recreate ; si c'est le deuxième
@@ -495,6 +495,24 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
   }
 
   return { categorie: "ok", decision: "keep", raison: "Rien à signaler", drapeaux };
+}
+
+/** 11/12 (Max) : « la cause du kill doit être précise » : la règle du samedi dite avec ses chiffres. */
+export function raisonRegleCkd(
+  e: Pick<EntreeVendredi, "regle_ckd" | "faits_semaine" | "echus_semaine" | "med28" | "med_ref" | "max28" | "n28">,
+  apify: PreuveApify | null,
+): string {
+  const r = e.regle_ckd?.regle ?? "?";
+  const tiktok = apify && apify.statut !== "echec" ? ` ; ${apify.posts_semaine} post(s) vus sur TikTok` : "";
+  if (r === "absent") {
+    return `Absent : ${e.faits_semaine} post(s) faits sur ${e.echus_semaine} prévus cette semaine${tiktok}`;
+  }
+  const perf = e.med28 !== null
+    ? `médiane 28 j ${e.med28} vues contre ${e.med_ref ?? "?"} de référence, meilleur post ${e.max28 ?? "?"} (${e.n28} posts)`
+    : "pas de vues mesurées";
+  if (r === "anciens") return `Ancien compte trop faible sur 28 jours : ${perf}`;
+  if (r === "premiere_semaine") return `Première semaine trop faible : ${perf}`;
+  return `Règle du samedi « ${r} » : ${perf}`;
 }
 
 /** L'historique montré à Max, sur chaque ligne. */

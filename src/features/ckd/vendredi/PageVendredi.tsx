@@ -86,7 +86,7 @@ export function PageVendredi({ maintenant }: { maintenant?: Date }) {
           <h2 className="text-lg font-semibold">Vendredi : ce qui part samedi (semaine du {lundi})</h2>
           <p className="text-sm text-muted-foreground">
             Kill & pay {n.kill_pay} · Kill & don't pay {n.kill_np} · Recréer {n.recreate} · Pas sûr {n.pas_sur} (gardés sans décision) · 🇺🇸 Américains {n.us}, {n.us_sans_decision} sans ta décision · 💸 Pas rentables {n.rentabilite}, {n.rentabilite_sans_decision} sans ta décision (jamais exécutés sans toi)
-            {n.inactifs ? ` · Inactifs ${n.inactifs}` : ""}{n.executes ? ` · Exécutés ${n.executes}` : ""}
+{n.executes ? ` · Exécutés ${n.executes}` : ""}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -125,7 +125,8 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
   });
   const preuve = resumePreuve(l.preuve);
   const derniers = (l.donnees.derniers ?? []).slice(0, 4).map((p) => p.vues).join(", ");
-  const bloque = l.execution_statut !== null;
+  // 11/12 (Max) : un STOP du posteur ne se change pas.
+  const bloque = l.execution_statut !== null || (l.origines ?? []).some((o) => o.type === "stop");
   // Un inactif : seulement « Garder » (0949 : il n'est alors pas arrêté à 19:07).
   const choix = l.executable ? DECISIONS : (["keep"] as DecisionVendredi[]);
   return (
@@ -133,7 +134,9 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="space-y-0.5">
           <p className="font-medium">
-            @{l.handle ?? "?"} <span className="font-normal text-muted-foreground">· {l.posteur_nom ?? "?"} · {l.pays ?? "?"} · {l.canal_paie ?? "upwork"}{l.hm_nom ? ` · HM ${l.hm_nom}` : ""}</span>
+            {l.handle
+              ? <a href={`https://www.tiktok.com/@${l.handle}`} target="_blank" rel="noreferrer" className="underline hover:text-primary">@{l.handle}</a>
+              : "@?"}{" "}<span className="font-normal text-muted-foreground">· {l.posteur_nom ?? "?"} · {l.pays ?? "?"} · {l.canal_paie ?? "upwork"}{l.hm_nom ? ` · HM ${l.hm_nom}` : ""}</span>
           </p>
           <p className="flex flex-wrap items-center gap-1.5">
             <Badge variant="neutral">{LIBELLE_CATEGORIE[l.categorie] ?? l.categorie}</Badge>
@@ -142,6 +145,13 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
             {(l.drapeaux ?? []).map((d) => <Badge key={d} variant="warning">{LIBELLE_DRAPEAU[d] ?? d}</Badge>)}
           </p>
           <p>{l.raison}</p>
+          {(l.origines ?? []).map((o, i) => (
+            <p key={i} className={cn("text-xs font-medium", o.type === "stop" ? "text-destructive" : "text-warning")} data-testid="origine">
+              {o.type === "stop" ? "STOP demandé par le posteur" : o.type === "fiche" ? "Arrêt décidé sur sa fiche" : "Kill sans paie décidé"}
+              {o.quand ? ` le ${o.quand.slice(0, 10)}` : ""}{o.par ? ` par ${o.par}` : ""}{o.motif ? ` : « ${o.motif} »` : ""}
+              {o.type === "stop" ? " (ne peut pas être changé)" : ""}
+            </p>
+          ))}
           <p className="text-xs text-muted-foreground">
             Semaine : {l.donnees.faits ?? 0}/{l.donnees.echus ?? 0} posts faits{derniers ? ` · 4 derniers : ${derniers} vues` : ""}
             {l.donnees.med28 != null ? ` · médiane 28 j ${l.donnees.med28} (réf. ${l.donnees.med_ref ?? "?"})` : ""}

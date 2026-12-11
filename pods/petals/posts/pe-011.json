@@ -1,0 +1,783 @@
+{
+  "id": "pe-011",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+    "vues": 25100,
+    "publie_le": "2026-12-02",
+    "accroche": "10/10 habits to make you weirdly good at being alone"
+  },
+  "titre": {
+    "en": "10/10 habits to make you weirdly good at being alone",
+    "hu": "10/10 szokás, amitől furcsán jó leszel egyedül",
+    "sr": "10/10 navika zbog kojih ćeš biti čudno dobra u samoći",
+    "it": "10/10 abitudini per diventare stranamente brava a stare da sola",
+    "pt-BR": "10/10 hábitos para ficar estranhamente boa sozinha",
+    "ro": "10/10 obiceiuri ca să fii ciudat de bună la a fi singură",
+    "el": "10/10 συνήθειες για να γίνεις παράξενα καλή στο να είσαι μόνη"
+  },
+  "legendes": {
+    "en": "went to the movies alone and got the best seat in the house #alonetime #selfimprovement #lowcortisol",
+    "hu": "egyedül mentem moziba, és enyém lett a legjobb hely\n\n#egyedüllét #önfejlesztés #nyugalom",
+    "sr": "otišla sam sama u bioskop i dobila najbolje mesto u sali\n\n#samoća #samorazvoj #mir",
+    "it": "sono andata al cinema da sola e ho avuto il posto migliore della sala\n\n#tempoperme #crescitapersonale #calma",
+    "pt-BR": "fui ao cinema sozinha e fiquei com o melhor lugar da sala\n\n#temposozinha #autoconhecimento #calma",
+    "ro": "am mers singură la film și am avut cel mai bun loc din sală\n\n#timpcumine #dezvoltarepersonală #liniște",
+    "el": "πήγα σινεμά μόνη και πήρα την καλύτερη θέση της αίθουσας\n\n#χρόνοςμόνη #αυτοβελτίωση #ηρεμία"
+  },
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7329964298741041963"
+  },
+  "notes": "@quiet_claire, 4:5 posé sur le 3:4 (son fond blanc) ; sa police étroite (Arial Narrow) en Arimo resserré (etroit 0,835)",
+  "images": {
+    "images/source/7714817799838829854/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 1
+    },
+    "images/source/7714817799838829854/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 2
+    },
+    "images/source/7714817799838829854/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 3
+    },
+    "images/source/7714817799838829854/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 4
+    },
+    "images/source/7714817799838829854/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 5
+    },
+    "images/source/7714817799838829854/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@quiet_claire/photo/7714817799838829854",
+      "slide": 6
+    }
+  },
+  "oeuvres": {
+    "images/oeuvres/friedrich-lune.jpg": {
+      "musee": "The Met",
+      "id": "438417",
+      "titre": "Two Men Contemplating the Moon",
+      "artiste": "Caspar David Friedrich",
+      "date": "ca. 1825–30",
+      "url": "https://www.metmuseum.org/art/collection/search/438417"
+    }
+  },
+  "slides": [
+    {
+      "efface": [
+        [
+          70,
+          405,
+          850,
+          200
+        ]
+      ],
+      "obstacles": [
+        [
+          89,
+          625,
+          546,
+          410
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 90,
+          "base": 480,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 950,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.75
+        }
+      ],
+      "image": "images/source/7714817799838829854/1.jpg",
+      "en": {
+        "t": "10/10 habits to make you\nweirdly good at being alone"
+      },
+      "hu": {
+        "t": "10/10 szokás, amitől\nfurcsán jó leszel egyedül"
+      },
+      "sr": {
+        "t": "10/10 navika zbog kojih ćeš\nbiti čudno dobra u samoći"
+      },
+      "it": {
+        "t": "10/10 abitudini per diventare\nstranamente brava a stare da sola"
+      },
+      "pt-BR": {
+        "t": "10/10 hábitos para ficar\nestranhamente boa sozinha"
+      },
+      "ro": {
+        "t": "10/10 obiceiuri ca să fii\nciudat de bună la a fi singură"
+      },
+      "el": {
+        "t": "10/10 συνήθειες για να γίνεις\nπαράξενα καλή στο να είσαι μόνη"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          370,
+          880,
+          250
+        ],
+        [
+          535,
+          670,
+          420,
+          290
+        ],
+        [
+          60,
+          1010,
+          880,
+          80
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          646,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 443,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 541,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 815,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 723,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1062,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714817799838829854/2.jpg",
+      "en": {
+        "t": "i. see a movie by yourself",
+        "c": "pick a matinee, buy one ticket, sit wherever you want.",
+        "s": "a dark theater is _the easiest place to start_, since nobody's talking anyway.",
+        "d": "worst case, _you get the whole armrest._"
+      },
+      "hu": {
+        "t": "i. nézz meg egy filmet egyedül",
+        "c": "válassz egy délutáni vetítést, vegyél egy jegyet, és ülj, ahová akarsz.",
+        "s": "a sötét mozi _a legkönnyebb hely a kezdéshez_, hiszen úgyse beszél senki.",
+        "d": "legrosszabb esetben _tiéd az egész karfa._"
+      },
+      "sr": {
+        "t": "i. idi sama u bioskop",
+        "c": "izaberi popodnevnu projekciju, kupi jednu kartu, sedi gde god želiš.",
+        "s": "mračna sala je _najlakše mesto za početak_, jer ionako niko ne priča.",
+        "d": "u najgorem slučaju, _ceo naslon za ruke je tvoj._"
+      },
+      "it": {
+        "t": "i. vai al cinema da sola",
+        "c": "scegli uno spettacolo pomeridiano, compra un biglietto, siediti dove vuoi.",
+        "s": "una sala buia è _il posto più facile per iniziare_, tanto nessuno parla.",
+        "d": "nel peggiore dei casi, _il bracciolo è tutto tuo._"
+      },
+      "pt-BR": {
+        "t": "i. veja um filme sozinha",
+        "c": "escolha uma sessão da tarde, compre um ingresso, sente onde quiser.",
+        "s": "uma sala escura é _o lugar mais fácil para começar_, já que ninguém fala mesmo.",
+        "d": "na pior das hipóteses, _o braço da poltrona é todo seu._"
+      },
+      "ro": {
+        "t": "i. mergi singură la film",
+        "c": "alege o proiecție de după-amiază, cumpără un bilet, stai unde vrei.",
+        "s": "o sală întunecată e _cel mai ușor loc de început_, oricum nu vorbește nimeni.",
+        "d": "în cel mai rău caz, _tot cotierul e al tău._"
+      },
+      "el": {
+        "t": "i. δες μια ταινία μόνη σου",
+        "c": "διάλεξε μια απογευματινή προβολή, πάρε ένα εισιτήριο, κάτσε όπου θέλεις.",
+        "s": "μια σκοτεινή αίθουσα είναι _το πιο εύκολο μέρος για αρχή_, αφού κανείς δεν μιλάει.",
+        "d": "στη χειρότερη περίπτωση, _όλο το μπράτσο είναι δικό σου._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          270,
+          880,
+          340
+        ],
+        [
+          535,
+          665,
+          420,
+          290
+        ],
+        [
+          60,
+          1000,
+          880,
+          190
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          668,
+          442,
+          303
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 344,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 534,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 716,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1055,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714817799838829854/3.jpg",
+      "en": {
+        "t": "ii. people-watch for fifteen\nminutes",
+        "c": "a window seat, a hot drink, and nothing to do but watch people go by.",
+        "s": "it's _the oldest form of entertainment_, and it teaches your brain to enjoy its own company.",
+        "d": "phone off the table for the first fifteen minutes. _you'll start making up stories about strangers._"
+      },
+      "hu": {
+        "t": "ii. figyeld az embereket\ntizenöt percig",
+        "c": "ablak melletti hely, egy forró ital, és csak nézed, ki megy el melletted.",
+        "s": "ez _a szórakozás legősibb formája_, és megtanítja az agyadat élvezni a saját társaságát.",
+        "d": "az első tizenöt percben tedd el a telefont. _elkezdesz történeteket kitalálni idegenekről._"
+      },
+      "sr": {
+        "t": "ii. posmatraj ljude\npetnaest minuta",
+        "c": "mesto pored prozora, topao napitak i ništa drugo osim gledanja ljudi koji prolaze.",
+        "s": "to je _najstariji oblik zabave_, i uči tvoj mozak da uživa u sopstvenom društvu.",
+        "d": "prvih petnaest minuta skloni telefon sa stola. _počećeš da izmišljaš priče o strancima._"
+      },
+      "it": {
+        "t": "ii. guarda la gente\nper quindici minuti",
+        "c": "un posto alla finestra, qualcosa di caldo da bere e solo gente da guardare.",
+        "s": "è _la forma di svago più antica_ e insegna al cervello a godersi la propria compagnia.",
+        "d": "telefono via dal tavolo per i primi quindici minuti. _inizierai a inventare storie sugli sconosciuti._"
+      },
+      "pt-BR": {
+        "t": "ii. observe as pessoas\npor quinze minutos",
+        "c": "um lugar na janela, uma bebida quente e nada a fazer além de ver gente passar.",
+        "s": "é _a diversão mais antiga que existe_ e ensina seu cérebro a curtir a própria companhia.",
+        "d": "celular longe da mesa nos primeiros quinze minutos. _você vai começar a inventar histórias sobre estranhos._"
+      },
+      "ro": {
+        "t": "ii. privește oamenii\ncincisprezece minute",
+        "c": "un loc la geam, o băutură caldă și nimic de făcut decât să privești trecătorii.",
+        "s": "e _cea mai veche distracție_ și îți învață mintea să se bucure de propria companie.",
+        "d": "telefonul departe de masă în primele cincisprezece minute. _vei începe să inventezi povești despre străini._"
+      },
+      "el": {
+        "t": "ii. παρατήρησε τους ανθρώπους\nγια δεκαπέντε λεπτά",
+        "c": "μια θέση στο παράθυρο, ένα ζεστό ρόφημα και μόνο ο κόσμος που περνά.",
+        "s": "είναι _η πιο παλιά ψυχαγωγία_ και μαθαίνει στο μυαλό σου να χαίρεται την παρέα του.",
+        "d": "το κινητό μακριά τα πρώτα δεκαπέντε λεπτά. _θα αρχίσεις να φτιάχνεις ιστορίες για αγνώστους._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          220,
+          880,
+          400
+        ],
+        [
+          55,
+          638,
+          620,
+          375
+        ],
+        [
+          60,
+          1050,
+          880,
+          190
+        ]
+      ],
+      "obstacles": [
+        [
+          64,
+          646,
+          602,
+          357
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 86,
+          "base": 293,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 84,
+          "base": 487,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 86,
+          "base": 1107,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "app": true,
+      "oeuvre": {
+        "de": "images/oeuvres/friedrich-lune.jpg",
+        "a": [
+          64,
+          646,
+          602,
+          357
+        ],
+        "cadrage": [
+          0.5,
+          0.5
+        ]
+      },
+      "image": "images/source/7714817799838829854/4.jpg",
+      "en": {
+        "t": "iii. keep one evening a\nweek just for you",
+        "c": "time alone with a feed open _is just more noise_. i used to spend every free night scrolling through other people's plans.",
+        "d": "now every wednesday i open the Artura app and learn one painting at a time. _slowly i'm becoming an expert in something that's just mine._"
+      },
+      "hu": {
+        "t": "iii. tarts meg egy estét\nhetente csak magadnak",
+        "c": "egyedül lenni egy nyitott hírfolyammal _csak még több zaj_. régen minden szabad estémet mások terveinek görgetésével töltöttem.",
+        "d": "most minden szerdán megnyitom az Artura appot, és egyszerre egy festményt tanulok meg. _lassan szakértője leszek valaminek, ami csak az enyém._"
+      },
+      "sr": {
+        "t": "iii. sačuvaj jedno veče\nnedeljno samo za sebe",
+        "c": "vreme nasamo uz otvoren fid _samo je još buke_. svako slobodno veče sam provodila skrolujući tuđe planove.",
+        "d": "sada svake srede otvorim aplikaciju Artura i učim jednu po jednu sliku. _polako postajem stručnjakinja za nešto što je samo moje._"
+      },
+      "it": {
+        "t": "iii. tieni una sera a\nsettimana solo per te",
+        "c": "il tempo da sola con un feed aperto _è solo altro rumore_. passavo ogni sera libera a scorrere i piani degli altri.",
+        "d": "ora ogni mercoledì apro l'app Artura e imparo un dipinto alla volta. _piano piano sto diventando esperta di qualcosa che è solo mio._"
+      },
+      "pt-BR": {
+        "t": "iii. guarde uma noite por\nsemana só para você",
+        "c": "ficar sozinha com um feed aberto _é só mais barulho_. eu passava toda noite livre rolando os planos dos outros.",
+        "d": "agora toda quarta eu abro o app Artura e aprendo uma pintura de cada vez. _aos poucos estou virando especialista em algo que é só meu._"
+      },
+      "ro": {
+        "t": "iii. păstrează o seară pe\nsăptămână doar pentru tine",
+        "c": "timpul singură cu un feed deschis _e doar mai mult zgomot_. îmi petreceam fiecare seară liberă derulând planurile altora.",
+        "d": "acum, în fiecare miercuri, deschid aplicația Artura și învăț câte un tablou. _încet, devin expertă în ceva ce e doar al meu._"
+      },
+      "el": {
+        "t": "iii. κράτα ένα βράδυ την\nεβδομάδα μόνο για σένα",
+        "c": "μόνη με ένα ανοιχτό feed _είναι απλώς κι άλλος θόρυβος_. περνούσα κάθε ελεύθερο βράδυ κοιτώντας τα σχέδια των άλλων.",
+        "d": "τώρα κάθε τετάρτη ανοίγω την εφαρμογή Artura και μαθαίνω έναν πίνακα τη φορά. _σιγά σιγά γίνομαι ειδική σε κάτι που είναι μόνο δικό μου._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          345,
+          880,
+          250
+        ],
+        [
+          535,
+          670,
+          420,
+          240
+        ],
+        [
+          60,
+          985,
+          880,
+          130
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          620,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 74,
+          "base": 417,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 76,
+          "base": 515,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 551,
+          "base": 724,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 76,
+          "base": 1036,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714817799838829854/5.jpg",
+      "en": {
+        "t": "iv. pick a hobby nobody sees",
+        "c": "something you're bad at and don't post: drawing, piano, a new language.",
+        "s": "_a hobby with no audience_ is the easiest way to enjoy time alone.",
+        "d": "keep it private for a while. _no one has to know you're terrible at it yet._"
+      },
+      "hu": {
+        "t": "iv. egy hobbi, amit senki sem lát",
+        "c": "valami, amiben rossz vagy, és nem posztolod: rajz, zongora, egy új nyelv.",
+        "s": "_egy közönség nélküli hobbi_ a legkönnyebb módja, hogy élvezd az egyedüllétet.",
+        "d": "egy darabig tartsd meg magadnak. _senkinek sem kell még tudnia, hogy pocsék vagy benne._"
+      },
+      "sr": {
+        "t": "iv. hobi koji niko ne vidi",
+        "c": "nešto u čemu si loša i što ne objavljuješ: crtanje, klavir, novi jezik.",
+        "s": "_hobi bez publike_ je najlakši način da uživaš u samoći.",
+        "d": "neko vreme ga čuvaj za sebe. _niko još ne mora da zna da si užasna u tome._"
+      },
+      "it": {
+        "t": "iv. un hobby che nessuno vede",
+        "c": "qualcosa in cui sei negata e che non posti: disegno, piano, una nuova lingua.",
+        "s": "_un hobby senza pubblico_ è il modo più facile per goderti il tempo da sola.",
+        "d": "tienilo per te per un po'. _nessuno deve ancora sapere che sei un disastro._"
+      },
+      "pt-BR": {
+        "t": "iv. um hobby que ninguém vê",
+        "c": "algo em que você é ruim e não posta: desenho, piano, um idioma novo.",
+        "s": "_um hobby sem plateia_ é o jeito mais fácil de curtir ficar sozinha.",
+        "d": "guarde só para você por um tempo. _ninguém precisa saber ainda que você é péssima nisso._"
+      },
+      "ro": {
+        "t": "iv. un hobby nevăzut de nimeni",
+        "c": "ceva la care ești slabă și pe care nu-l postezi: desen, pian, o limbă nouă.",
+        "s": "_un hobby fără public_ e cel mai ușor mod să te bucuri de timpul singură.",
+        "d": "păstrează-l doar pentru tine o vreme. _nimeni nu trebuie să știe încă că ești groaznică la asta._"
+      },
+      "el": {
+        "t": "iv. ένα χόμπι που δεν βλέπει κανείς",
+        "c": "κάτι που δεν σου βγαίνει και δεν το ανεβάζεις: ζωγραφική, πιάνο, μια νέα γλώσσα.",
+        "s": "_ένα χόμπι χωρίς κοινό_ είναι ο πιο εύκολος τρόπος να χαρείς τον χρόνο μόνη σου.",
+        "d": "κράτα το για σένα για λίγο. _κανείς δεν χρειάζεται να ξέρει ακόμα ότι είσαι χάλια σε αυτό._"
+      }
+    },
+    {
+      "efface": [
+        [
+          60,
+          345,
+          880,
+          250
+        ],
+        [
+          535,
+          645,
+          420,
+          290
+        ],
+        [
+          60,
+          985,
+          880,
+          120
+        ]
+      ],
+      "obstacles": [
+        [
+          74,
+          620,
+          442,
+          332
+        ]
+      ],
+      "blocs": [
+        {
+          "id": "t",
+          "x": 75,
+          "base": 417,
+          "taille": 78,
+          "pas": 92,
+          "largeur": 930,
+          "approche": 0,
+          "etroit": 0.845,
+          "lignesFixes": true,
+          "min": 0.8
+        },
+        {
+          "id": "c",
+          "x": 74,
+          "base": 515,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "s",
+          "x": 550,
+          "base": 698,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 372,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        },
+        {
+          "id": "d",
+          "x": 74,
+          "base": 1036,
+          "taille": 51,
+          "pas": 53,
+          "largeur": 800,
+          "approche": 0,
+          "etroit": 0.835,
+          "min": 0.8,
+          "souligne": [
+            0.176,
+            0.078
+          ]
+        }
+      ],
+      "image": "images/source/7714817799838829854/6.jpg",
+      "en": {
+        "t": "v. eat alone in public once",
+        "c": "a table for one at a diner, with a book or just the window.",
+        "s": "_almost nobody notices someone eating alone_, even though it feels like everyone does.",
+        "d": "go once. _the second time feels completely normal._"
+      },
+      "hu": {
+        "t": "v. egyél egyedül egy étteremben",
+        "c": "egy asztal egy főre egy büfében, egy könyvvel vagy csak az ablakkal.",
+        "s": "_szinte senki sem figyel arra, aki egyedül eszik_, még ha úgy is érzed, hogy mindenki.",
+        "d": "menj el egyszer. _másodszorra már teljesen normális._"
+      },
+      "sr": {
+        "t": "v. jednom jedi sama napolju",
+        "c": "sto za jednu osobu u restoranu, uz knjigu ili samo prozor.",
+        "s": "_skoro niko ne primećuje nekoga ko jede sam_, iako ti se čini da svi primećuju.",
+        "d": "idi jednom. _drugi put deluje potpuno normalno._"
+      },
+      "it": {
+        "t": "v. mangia da sola fuori, una volta",
+        "c": "un tavolo per una in una tavola calda, con un libro o solo la finestra.",
+        "s": "_quasi nessuno nota chi mangia da solo_, anche se sembra che lo notino tutti.",
+        "d": "vacci una volta. _la seconda sembra del tutto normale._"
+      },
+      "pt-BR": {
+        "t": "v. coma sozinha fora uma vez",
+        "c": "uma mesa para uma numa lanchonete, com um livro ou só a janela.",
+        "s": "_quase ninguém repara em quem come sozinho_, embora pareça o contrário.",
+        "d": "vá uma vez. _a segunda vez parece totalmente normal._"
+      },
+      "ro": {
+        "t": "v. mănâncă singură în oraș o dată",
+        "c": "o masă pentru una într-un bistro, cu o carte sau doar cu fereastra.",
+        "s": "_aproape nimeni nu observă cine mănâncă singur_, deși pare că toți observă.",
+        "d": "mergi o dată. _a doua oară pare complet normal._"
+      },
+      "el": {
+        "t": "v. φάε μόνη έξω μία φορά",
+        "c": "ένα τραπέζι για μία σε ένα μικρό εστιατόριο, με ένα βιβλίο ή απλώς το παράθυρο.",
+        "s": "_σχεδόν κανείς δεν προσέχει κάποιον που τρώει μόνος_, κι ας νιώθεις ότι όλοι προσέχουν.",
+        "d": "πήγαινε μία φορά. _τη δεύτερη φορά μοιάζει εντελώς φυσιολογικό._"
+      }
+    }
+  ]
+}

@@ -17,6 +17,11 @@ export interface SlideStickerResultat {
   position: number;
   url: string;
   sticker: FamilleSticker;
+  /**
+   * 11/12, pour une pub : « slide » (la slide n'est que de la pub : retirée du post), « sticker » (collé sur une photo
+   * du post : effacé) ou « ecran » (l'écran d'appli prend l'image : une autre photo).
+   */
+  forme?: "slide" | "sticker" | "ecran";
   /** Texte que l'OCR d'import aurait gardé ("" pour une slide à sticker pub). */
   texte: string;
   erreur?: string;
@@ -26,8 +31,10 @@ export interface StickerTestResultat {
   id: string;
   /** Sticker pub sur la couverture, ou deux slides promo : le TikTok ne serait pas importé. */
   rejete: boolean;
-  /** 11/12 : une seule slide promo, hors couverture : importé, son image remplacée par une photo du label. */
+  /** 11/12 : une seule slide promo gardée, hors couverture : importé, son sticker effacé (ou son image remplacée). */
   promo?: number | null;
+  /** 11/12 : les slides qui ne sont que de la pub, retirées du post. */
+  retirees?: number[];
   /** Au moins une slide à sticker de contenu (importé quand même). */
   contenu: boolean;
   slides: SlideStickerResultat[];

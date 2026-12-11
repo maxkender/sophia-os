@@ -9,6 +9,7 @@ import {
   decisionSlidePub,
   ESSAIS_VISION_PUB,
   finApresReperage,
+  imageAEffacer,
   lireVisionSlidePub,
   PROMPT_SLIDE_PUB,
   promptSlidePub,
@@ -261,4 +262,38 @@ Deno.test("repérage (11/12) : « remplacer » → les images qui montrent une a
   assertEquals([r.pub, r.source, r.converti, r.montrent], [4, "texte", undefined, [3, 4]]);
   assertEquals(maj.at(-1)?.fin_app_position, null);
   assert(!("fin_app_choix" in (maj.at(-1) ?? {})));
+});
+
+Deno.test("11/12 : l'appli s'efface (sticker collé, appli vue par la vision) ; un écran ou une slide de pub prend une photo", () => {
+  assert(imageAEffacer({ sticker_pub: true, forme_pub: "sticker" }));
+  assert(imageAEffacer({}));
+  assert(!imageAEffacer({ sticker_pub: true, forme_pub: "ecran" }));
+  assert(!imageAEffacer({ sticker_pub: true, forme_pub: "slide" }));
+  // Slide promo lue avant le 11/12 (sans forme) : une photo, comme avant.
+  assert(!imageAEffacer({ sticker_pub: true }));
+});
+
+Deno.test("repérage à l'import (11/12) : les slides à effacer sont notées, sans photo ; l'écran d'appli prend une photo", async () => {
+  const { supabase, maj, demandes } = monde({ typeCompte: "bouffe" });
+  const poses: [number, string][] = [];
+  const slides = slidesGym().map((s) =>
+    s.position === 4 ? { ...s, sticker_pub: true, forme_pub: "sticker" as const } : s.position === 5
+      ? { ...s, sticker_pub: true, forme_pub: "ecran" as const }
+      : s
+  );
+  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips", fin_app_choix: "remplacer_pub" }, slides, {
+    imagesOrigine: false,
+    effacer: true,
+  }, {
+    vision: { image, modele: repondre('{"pub": 4, "montrent": [3, 5], "raison": "capture JournAI"}') },
+    poserMedia: (p, m) => { poses.push([p, m]); return Promise.resolve(); },
+  });
+  assert(reperageFait(r));
+  assertEquals(r.pub, 4);
+  // 3 (vue par la vision) et 4 (sticker collé) s'effacent ; 5 (l'écran prend toute l'image) prend une photo.
+  assertEquals(r.a_effacer, [3, 4]);
+  assertEquals(poses, [[5, "p1"]]);
+  assertEquals(demandes.length, 1);
+  assertEquals(r.remplacees, [{ position: 5, media_id: "p1", type: "bouffe" }]);
+  assertEquals((maj.at(-1)?.fin_app_vision as { a_effacer?: number[] }).a_effacer, [3, 4]);
 });

@@ -153,3 +153,22 @@ export async function mediaPropreMemeLabel(
 
   return null;
 }
+
+/**
+ * 11/12 (Max : « les images de remplacement ne sont pas vraiment dans le même thème ») : une photo propre d'un AUTRE
+ * post du même compte source (même style), sans écran ni texte (`photo_meme_compte_choisir`, 1087), hors `exclure`.
+ * Son compteur d'usage monte. null : aucune (l'appelant prend une photo du label).
+ */
+export async function photoMemeCompte(
+  supabase: Supabase,
+  contenuId: string,
+  exclure: readonly string[],
+): Promise<{ id: string; url: string } | null> {
+  const { data, error } = await supabase.rpc("photo_meme_compte_choisir", {
+    p_contenu: contenuId,
+    p_exclure: [...new Set(exclure.filter(Boolean))],
+  });
+  if (error) throw new Error(`photo_meme_compte_choisir : ${error.message}`);
+  const r = data as { id?: unknown; url?: unknown } | null;
+  return r && typeof r.id === "string" ? { id: r.id, url: String(r.url ?? "") } : null;
+}

@@ -99,24 +99,28 @@ Deno.test("réimport : le choix de fin est effacé (ses slides reviennent toutes
 Deno.test("sticker à l'import (11/12) : couverture, et deuxième slide promo selon le choix de fin", () => {
   const slides = [{ position: 1 }, { position: 2 }, { position: 3, sticker_pub: true }, { position: 4 }];
   // La couverture.
-  assertEquals(casStickerImport({}, { position: 1 }, slides), { couverture: true, dejaUne: true });
+  assertEquals(casStickerImport({}, { position: 1 }, slides), { couverture: true, dejaUne: true, slidePubBanque: false });
   // Une autre slide est déjà la slide promo : deuxième.
-  assertEquals(casStickerImport({}, { position: 4 }, slides), { couverture: false, dejaUne: true });
+  assertEquals(casStickerImport({}, { position: 4 }, slides), { couverture: false, dejaUne: true, slidePubBanque: false });
   // La première slide promo du post.
-  assertEquals(casStickerImport({}, { position: 3 }, slides), { couverture: false, dejaUne: false });
+  assertEquals(casStickerImport({}, { position: 3 }, slides), { couverture: false, dejaUne: false, slidePubBanque: false });
   assertEquals(casStickerImport({ fin_app_choix: "ajouter" }, { position: 2 }, [{ position: 1 }, { position: 2 }]), {
     couverture: false,
     dejaUne: false,
+    slidePubBanque: false,
   });
   // « remplacer » : la dernière slide, retirée au cochage, faisait déjà la pub.
   assertEquals(casStickerImport({ fin_app_choix: "remplacer" }, { position: 2 }, [{ position: 1 }, { position: 2 }]), {
     couverture: false,
     dejaUne: true,
+    slidePubBanque: false,
   });
-  // « remplacer la slide pub » (1084) : chaque slide qui montre l'appli concurrente perd son image, aucune n'est de trop.
+  // « remplacer la slide pub » (1084) : chaque slide qui montre l'appli concurrente perd son image, aucune n'est de trop ;
+  // une slide qui n'est que de la pub reste (la banque prend sa place) au lieu de sortir du post.
   assertEquals(casStickerImport({ fin_app_choix: "remplacer_pub" }, { position: 4 }, slides), {
     couverture: false,
     dejaUne: false,
+    slidePubBanque: true,
   });
 });
 

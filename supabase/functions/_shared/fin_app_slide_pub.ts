@@ -66,6 +66,11 @@ export interface ReperageSlidePub {
   vision?: VisionSlidePub;
   erreur?: string;
   remplacees?: { position: number; media_id: string | null; type: TypePhoto }[];
+  /**
+   * 11/12 : les slides dont l'appli est EFFACÉE au nettoyage au lieu d'une photo à la place (sticker collé, ou appli
+   * vue par la vision sur une slide du post) : la photo du post reste, la série aussi.
+   */
+  a_effacer?: number[];
   /** Le choix « ajouter » passé en « remplacer la slide pub » (la slide de la banque prend la place de `pub`). */
   converti?: "ajouter";
 }
@@ -271,6 +276,19 @@ export interface SlideImport {
   tentatives?: number;
   /** Slide promo lue à l'import (sticker pub). */
   sticker_pub?: boolean;
+  /** La forme de sa pub (11/12) : seul un sticker collé s'efface. */
+  forme_pub?: "slide" | "sticker" | "ecran";
+}
+
+/**
+ * 11/12 (Max : « pas possible de juste enlever le sticker ? ») : l'appli de cette slide est-elle effacée, plutôt que
+ * son image remplacée par une photo ? Oui pour un sticker collé (`forme_pub` « sticker ») et pour une slide du post où
+ * la vision a vu une appli (pas une slide promo de l'import). Non pour une slide promo dont l'écran prend toute
+ * l'image (« ecran »), une slide de pub entière gardée pour la banque (« slide »), ou une slide promo lue avant le
+ * 11/12 (sans forme) : une autre photo prend sa place, comme avant.
+ */
+export function imageAEffacer(slide: { sticker_pub?: boolean; forme_pub?: string | null }): boolean {
+  return slide.sticker_pub ? slide.forme_pub === "sticker" : true;
 }
 
 export interface DepsReperage {
@@ -290,7 +308,11 @@ export async function reperagerSlidePub(
   // deno-lint-ignore no-explicit-any
   contenu: any,
   slides: SlideImport[],
-  opts: { imagesOrigine: boolean },
+  /**
+   * `effacer` (import, 11/12) : les slides dont l'appli s'efface (`imageAEffacer`) ne prennent pas de photo ici ;
+   * elles sont notées dans `a_effacer`, le nettoyage efface leur appli.
+   */
+  opts: { imagesOrigine: boolean; effacer?: boolean },
   deps: DepsReperage,
 ): Promise<ReperageSlidePub | ReperageEnCours> {
   const precedent = contenu.fin_app_vision as ReperageEnCours | null;
@@ -344,11 +366,19 @@ export async function reperagerSlidePub(
     ...(fin.converti ? { converti: fin.converti } : {}),
   };
 
-  if (!opts.imagesOrigine && decision.montrent.length > 0) {
+  if (opts.effacer) {
+    const aEffacer = decision.montrent.filter((p) => {
+      const slide = slides.find((s) => s.position === p);
+      return Boolean(slide) && !slide!.media_id && imageAEffacer(slide!);
+    });
+    if (aEffacer.length > 0) reperage.a_effacer = aEffacer;
+  }
+  const aRemplacer = decision.montrent.filter((p) => !reperage.a_effacer?.includes(p));
+  if (!opts.imagesOrigine && aRemplacer.length > 0) {
     const type = await typePhotoCompte(supabase, contenu.compte_reference_id);
     const exclus = slides.map((s) => s.media_id).filter((id): id is string => Boolean(id));
     reperage.remplacees = [];
-    for (const position of decision.montrent) {
+    for (const position of aRemplacer) {
       const slide = slides.find((s) => s.position === position);
       if (!slide) continue;
       const photo = await photoDuType(supabase, contenu.id, type, exclus);

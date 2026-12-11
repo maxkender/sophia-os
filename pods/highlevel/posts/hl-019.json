@@ -30,7 +30,18 @@
     "hu": "Hogyan légy vonzóbb a külsőd megváltoztatása nélkül.",
     "sr": "Kako da budeš privlačniji bez promene izgleda.",
     "pt-BR": "Como ser mais atraente sem mudar a aparência.",
-    "es": "Cómo ser más atractivo sin cambiar tu físico."
+    "es": "Cómo ser más atractivo sin cambiar tu físico.",
+    "de": "Wie du attraktiver wirst, ohne dein Aussehen zu ändern.",
+    "cs": "Jak být přitažlivější bez změny vzhledu.",
+    "lv": "Kā kļūt pievilcīgākam, nemainot izskatu.",
+    "pl": "Jak być bardziej atrakcyjnym bez zmiany wyglądu.",
+    "hr": "Kako biti privlačniji bez mijenjanja izgleda.",
+    "lt": "Kaip būti patrauklesniam nekeičiant išvaizdos.",
+    "fr": "Comment être plus attirant sans changer ton physique.",
+    "fi": "Näin olet houkuttelevampi muuttamatta ulkonäköäsi.",
+    "bg": "Как да си по-привлекателен, без да променяш външността си.",
+    "sk": "Ako byť príťažlivejší bez zmeny vzhľadu.",
+    "sv": "Så blir du mer attraktiv utan att ändra ditt utseende."
   },
   "legendes": {
     "en": "#selfimprovement #tipsformen #attraction ",
@@ -40,7 +51,18 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -68,6 +90,39 @@
       },
       "es": {
         "titre": "CÓMO SER\nMÁS ATRACTIVO\nSIN CAMBIAR\nTU FÍSICO."
+      },
+      "de": {
+        "titre": "WIE DU ATTRAKTIVER\nWIRST, OHNE DEIN\nAUSSEHEN ZU\nÄNDERN."
+      },
+      "cs": {
+        "titre": "JAK BÝT\nPŘITAŽLIVĚJŠÍ\nBEZ ZMĚNY\nVZHLEDU."
+      },
+      "lv": {
+        "titre": "KĀ KĻŪT\nPIEVILCĪGĀKAM,\nNEMAINOT\nIZSKATU."
+      },
+      "pl": {
+        "titre": "JAK BYĆ\nBARDZIEJ\nATRAKCYJNYM BEZ\nZMIANY WYGLĄDU."
+      },
+      "hr": {
+        "titre": "KAKO BITI\nPRIVLAČNIJI\nBEZ MIJENJANJA\nIZGLEDA."
+      },
+      "lt": {
+        "titre": "KAIP BŪTI\nPATRAUKLESNIAM\nNEKEIČIANT\nIŠVAIZDOS."
+      },
+      "fr": {
+        "titre": "COMMENT ÊTRE\nPLUS ATTIRANT\nSANS CHANGER\nTON PHYSIQUE."
+      },
+      "fi": {
+        "titre": "NÄIN OLET\nHOUKUTTELEVAMPI\nMUUTTAMATTA\nULKONÄKÖÄSI."
+      },
+      "bg": {
+        "titre": "КАК ДА СИ\nПО-ПРИВЛЕКАТЕЛЕН,\nБЕЗ ДА ПРОМЕНЯШ\nВЪНШНОСТТА СИ."
+      },
+      "sk": {
+        "titre": "AKO BYŤ\nPRÍŤAŽLIVEJŠÍ\nBEZ ZMENY\nVZHĽADU."
+      },
+      "sv": {
+        "titre": "SÅ BLIR DU MER\nATTRAKTIV UTAN ATT\nÄNDRA DITT UTSEENDE."
       }
     },
     {
@@ -126,6 +181,83 @@
         "paragraphes": [
           "Hombros atrás, barbilla arriba, pasos lentos.",
           "Pareces más tranquilo antes de decir una palabra."
+        ]
+      },
+      "de": {
+        "titre": "Verbessere deine Haltung.",
+        "paragraphes": [
+          "Schultern zurück, Kinn hoch, langsame Schritte.",
+          "Du wirkst ruhiger,\nbevor du ein Wort sagst."
+        ]
+      },
+      "cs": {
+        "titre": "Oprav si držení těla.",
+        "paragraphes": [
+          "Ramena vzad, brada nahoru, pomalé kroky.",
+          "Působíš klidněji,\ndřív než řekneš slovo."
+        ]
+      },
+      "lv": {
+        "titre": "Salabo stāju.",
+        "paragraphes": [
+          "Pleci atpakaļ, zods uz augšu, lēni soļi.",
+          "Tu izskaties mierīgāks,\npirms esi pateicis vārdu."
+        ]
+      },
+      "pl": {
+        "titre": "Popraw postawę.",
+        "paragraphes": [
+          "Ramiona do tyłu, broda w górę, powolne kroki.",
+          "Wyglądasz spokojniej,\nzanim powiesz słowo."
+        ]
+      },
+      "hr": {
+        "titre": "Popravi držanje.",
+        "paragraphes": [
+          "Ramena unatrag, brada gore, spori koraci.",
+          "Djeluješ mirnije\nprije nego kažeš riječ."
+        ]
+      },
+      "lt": {
+        "titre": "Sutaisyk laikyseną.",
+        "paragraphes": [
+          "Pečiai atgal, smakras aukštyn, lėti žingsniai.",
+          "Atrodai ramesnis,\nnet nepasakęs žodžio."
+        ]
+      },
+      "fr": {
+        "titre": "Corrige ta posture.",
+        "paragraphes": [
+          "Épaules en arrière, menton haut, pas lents.",
+          "Tu parais plus calme\navant même de dire un mot."
+        ]
+      },
+      "fi": {
+        "titre": "Korjaa ryhtisi.",
+        "paragraphes": [
+          "Hartiat taakse, leuka ylös, rauhalliset askeleet.",
+          "Näytät rauhallisemmalta\nennen kuin sanot sanaakaan."
+        ]
+      },
+      "bg": {
+        "titre": "Оправи стойката си.",
+        "paragraphes": [
+          "Рамене назад, брадичка нагоре, бавни стъпки.",
+          "Изглеждаш по-спокоен,\nпреди да си казал дума."
+        ]
+      },
+      "sk": {
+        "titre": "Oprav si držanie tela.",
+        "paragraphes": [
+          "Plecia dozadu, brada hore, pomalé kroky.",
+          "Pôsobíš pokojnejšie,\nskôr než povieš slovo."
+        ]
+      },
+      "sv": {
+        "titre": "Rätta till hållningen.",
+        "paragraphes": [
+          "Axlarna bakåt, hakan upp, lugna steg.",
+          "Du ser lugnare ut\ninnan du sagt ett ord."
         ]
       }
     },
@@ -186,6 +318,83 @@
           "Un deporte, un oficio, un instrumento.",
           "La pasión atrae. El aburrimiento, no."
         ]
+      },
+      "de": {
+        "titre": "Hab etwas, das du liebst.",
+        "paragraphes": [
+          "Ein Sport, ein Handwerk, ein Instrument.",
+          "Leidenschaft ist attraktiv.\nLangeweile nicht."
+        ]
+      },
+      "cs": {
+        "titre": "Měj něco, co miluješ.",
+        "paragraphes": [
+          "Sport, řemeslo, nástroj.",
+          "Vášeň je přitažlivá.\nNuda ne."
+        ]
+      },
+      "lv": {
+        "titre": "Ir kaut kas, ko mīli.",
+        "paragraphes": [
+          "Sports, amats, instruments.",
+          "Aizrautība ir pievilcīga.\nGarlaicība nav."
+        ]
+      },
+      "pl": {
+        "titre": "Miej coś, co kochasz.",
+        "paragraphes": [
+          "Sport, rzemiosło, instrument.",
+          "Pasja jest atrakcyjna.\nNuda nie."
+        ]
+      },
+      "hr": {
+        "titre": "Imaj nešto što voliš.",
+        "paragraphes": [
+          "Sport, zanat, instrument.",
+          "Strast je privlačna.\nDosada nije."
+        ]
+      },
+      "lt": {
+        "titre": "Turėk tai, ką myli.",
+        "paragraphes": [
+          "Sportas, amatas, instrumentas.",
+          "Aistra patraukli.\nNuobodulys – ne."
+        ]
+      },
+      "fr": {
+        "titre": "Aie quelque chose que tu aimes.",
+        "paragraphes": [
+          "Un sport, un artisanat, un instrument.",
+          "La passion attire.\nL'ennui non."
+        ]
+      },
+      "fi": {
+        "titre": "Löydä jotain, mitä rakastat.",
+        "paragraphes": [
+          "Urheilulaji, käsityö, soitin.",
+          "Intohimo on houkuttelevaa.\nTylsyys ei."
+        ]
+      },
+      "bg": {
+        "titre": "Имай нещо, което обичаш.",
+        "paragraphes": [
+          "Спорт, занаят, инструмент.",
+          "Страстта е привлекателна.\nСкуката не е."
+        ]
+      },
+      "sk": {
+        "titre": "Maj niečo, čo miluješ.",
+        "paragraphes": [
+          "Šport, remeslo, nástroj.",
+          "Vášeň je príťažlivá.\nNuda nie."
+        ]
+      },
+      "sv": {
+        "titre": "Ha något du älskar.",
+        "paragraphes": [
+          "En sport, ett hantverk, ett instrument.",
+          "Passion är attraktivt.\nTristess är det inte."
+        ]
       }
     },
     {
@@ -244,6 +453,83 @@
         "paragraphes": [
           "No caro. Limpio, a tu medida, simple.",
           "El esfuerzo se nota."
+        ]
+      },
+      "de": {
+        "titre": "Duft gut, kleide dich gepflegt.",
+        "paragraphes": [
+          "Nicht teuer.\nSauber, passend, schlicht.",
+          "Mühe ist sichtbar."
+        ]
+      },
+      "cs": {
+        "titre": "Dobře voň, čistě se oblékej.",
+        "paragraphes": [
+          "Ne draze.\nČistě, padnoucí, jednoduše.",
+          "Snaha je vidět."
+        ]
+      },
+      "lv": {
+        "titre": "Smaržo labi, ģērbies kārtīgi.",
+        "paragraphes": [
+          "Ne dārgi.\nTīri, piegulošs, vienkārši.",
+          "Pūles ir redzamas."
+        ]
+      },
+      "pl": {
+        "titre": "Pachnij dobrze, ubieraj się schludnie.",
+        "paragraphes": [
+          "Nie drogo.\nCzysto, dopasowane, prosto.",
+          "Wysiłek jest widoczny."
+        ]
+      },
+      "hr": {
+        "titre": "Lijepo miriši, uredno se odijevaj.",
+        "paragraphes": [
+          "Ne skupo.\nČisto, prilagođeno, jednostavno.",
+          "Trud se vidi."
+        ]
+      },
+      "lt": {
+        "titre": "Gerai kvepėk, tvarkingai rengkis.",
+        "paragraphes": [
+          "Ne brangiai.\nSvariai, pagal figūrą, paprastai.",
+          "Pastangos matomos."
+        ]
+      },
+      "fr": {
+        "titre": "Sens bon, habille-toi propre.",
+        "paragraphes": [
+          "Pas cher.\nPropre, ajusté, simple.",
+          "L'effort se voit."
+        ]
+      },
+      "fi": {
+        "titre": "Tuoksu hyvältä, pukeudu siististi.",
+        "paragraphes": [
+          "Ei kallista.\nSiistiä, istuvaa, yksinkertaista.",
+          "Vaiva näkyy."
+        ]
+      },
+      "bg": {
+        "titre": "Мирисай хубаво, облечи се чисто.",
+        "paragraphes": [
+          "Не скъпо.\nЧисто, по мярка, просто.",
+          "Усилието си личи."
+        ]
+      },
+      "sk": {
+        "titre": "Dobre voňaj, čisto sa obliekaj.",
+        "paragraphes": [
+          "Nie draho.\nČisto, padnuto, jednoducho.",
+          "Snaha je vidieť."
+        ]
+      },
+      "sv": {
+        "titre": "Lukta gott, klä dig ren.",
+        "paragraphes": [
+          "Inte dyrt.\nRent, väl passande, enkelt.",
+          "Ansträngning syns."
         ]
       }
     },
@@ -329,6 +615,116 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "Wisse, was sie nicht weiß.",
+        "avant": [
+          "Millet malte diese Heuhaufen\nfür seine vier Jahreszeiten.\nDieser ist der Herbst.",
+          "Kleine Fakten wie diese\nmachen dich interessant."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Vědět něco, co ona neví.",
+        "avant": [
+          "Millet namaloval tyto kupky sena\npro svá čtyři roční období.\nTahle je podzim.",
+          "Drobné fakty jako tenhle\nz tebe dělají zajímavého člověka."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Zini ko tādu, ko viņa nezina.",
+        "avant": [
+          "Mijē gleznoja šos siena kaudzes\nsaviem četriem gadalaikiem.\nŠī ir rudens.",
+          "Šādi sīki fakti\ntevi padara interesantu."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "pl": {
+        "titre": "Wiedz coś, czego ona nie wie.",
+        "avant": [
+          "Millet namalował te stogi siana\ndla swoich czterech pór roku.\nTen to jesień.",
+          "Drobne fakty takie jak ten\nsprawiają, że jesteś ciekawy."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Znaj nešto što ona ne zna.",
+        "avant": [
+          "Millet je naslikao ove plastove sijena\nza svoja četiri godišnja doba.\nOvaj je jesen.",
+          "Male činjenice poput ove\nčine te zanimljivim."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Žinok tai, ko ji nežino.",
+        "avant": [
+          "Mijė nutapė šias šieno kupetas\nsavo keturiems metų laikams.\nŠi – ruduo.",
+          "Smulkūs faktai kaip šis\npadaro tave įdomų."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Sache ce qu'elle ignore.",
+        "avant": [
+          "Millet a peint ces meules de foin\npour ses quatre saisons.\nCelle-ci, c'est l'automne.",
+          "De petits faits comme ça\nte rendent intéressant."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Tiedä jotain, mitä hän ei tiedä.",
+        "avant": [
+          "Millet maalasi nämä heinäsuovat\nneljälle vuodenajalleen.\nTämä on syksy.",
+          "Tällaiset pienet faktat\ntekevät sinusta mielenkiintoisen."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Знай нещо, което тя не знае.",
+        "avant": [
+          "Миле нарисувал тези купи сено\nза четирите си годишни времена.\nТази е есента.",
+          "Малки факти като този\nте правят интересен."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sk": {
+        "titre": "Vedz niečo, čo ona nevie.",
+        "avant": [
+          "Millet namaľoval tieto kopy sena\npre svoje štyri ročné obdobia.\nTáto je jeseň.",
+          "Drobné fakty ako tento\nz teba robia zaujímavého človeka."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "sv": {
+        "titre": "Kunna något hon inte vet.",
+        "avant": [
+          "Millet målade de här höstackarna\nför sina fyra årstider.\nDen här är hösten.",
+          "Små fakta som den här\ngör dig intressant."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -387,6 +783,83 @@
         "paragraphes": [
           "Una sonrisa real llega a los ojos.",
           "La gente la siente antes de verla."
+        ]
+      },
+      "de": {
+        "titre": "Lächle mit den Augen.",
+        "paragraphes": [
+          "Ein echtes Lächeln erreicht die Augen.",
+          "Man spürt es, bevor man es sieht."
+        ]
+      },
+      "cs": {
+        "titre": "Usmívej se očima.",
+        "paragraphes": [
+          "Skutečný úsměv sahá až k očím.",
+          "Lidé ho cítí dřív, než ho uvidí."
+        ]
+      },
+      "lv": {
+        "titre": "Smaidi ar acīm.",
+        "paragraphes": [
+          "Īsts smaids sasniedz acis.",
+          "Cilvēki to sajūt, pirms ierauga."
+        ]
+      },
+      "pl": {
+        "titre": "Uśmiechaj się oczami.",
+        "paragraphes": [
+          "Prawdziwy uśmiech sięga oczu.",
+          "Ludzie czują go, zanim go zobaczą."
+        ]
+      },
+      "hr": {
+        "titre": "Smiješi se očima.",
+        "paragraphes": [
+          "Pravi osmijeh dopire do očiju.",
+          "Ljudi ga osjete prije nego ga vide."
+        ]
+      },
+      "lt": {
+        "titre": "Šypsokis akimis.",
+        "paragraphes": [
+          "Tikra šypsena pasiekia akis.",
+          "Žmonės ją pajunta anksčiau, nei pamato."
+        ]
+      },
+      "fr": {
+        "titre": "Souris avec les yeux.",
+        "paragraphes": [
+          "Un vrai sourire atteint les yeux.",
+          "On le sent avant de le voir."
+        ]
+      },
+      "fi": {
+        "titre": "Hymyile silmilläsi.",
+        "paragraphes": [
+          "Aito hymy yltää silmiin.",
+          "Sen tuntee ennen kuin sen näkee."
+        ]
+      },
+      "bg": {
+        "titre": "Усмихвай се с очите.",
+        "paragraphes": [
+          "Истинската усмивка стига до очите.",
+          "Хората я усещат, преди да я видят."
+        ]
+      },
+      "sk": {
+        "titre": "Usmievaj sa očami.",
+        "paragraphes": [
+          "Skutočný úsmev siaha až k očiam.",
+          "Ľudia ho cítia skôr, než ho uvidia."
+        ]
+      },
+      "sv": {
+        "titre": "Le med ögonen.",
+        "paragraphes": [
+          "Ett äkta leende når ögonen.",
+          "Folk känner det innan de ser det."
         ]
       }
     },
@@ -447,6 +920,83 @@
           "Ser atractivo no es una cara. Es cómo te comportas.",
           "**Un niño espera que lo noten.**\n**Un hombre merece ser notado.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Attraktiv ist kein Gesicht.\nEs ist, wie du dich trägst.",
+          "**Ein Junge hofft, bemerkt zu werden.**\n**Einen Mann bemerkt man gern.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Přitažlivost není obličej.\nJe to, jak se nosíš.",
+          "**Kluk doufá, že si ho někdo všimne.**\n**Muže si všimnout stojí za to.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Pievilcība nav seja.\nTā ir tas, kā tu sevi nes.",
+          "**Zēns cer, ka viņu pamanīs.**\n**Vīru ir vērts pamanīt.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Atrakcyjność to nie twarz.\nTo sposób, w jaki się nosisz.",
+          "**Chłopiec liczy, że ktoś go zauważy.**\n**Mężczyznę warto zauważyć.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Privlačnost nije lice.\nTo je kako se nosiš.",
+          "**Dječak se nada da će ga netko primijetiti.**\n**Muškarca vrijedi primijetiti.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Trauka nėra veidas.\nTai, kaip save nešiojiesi.",
+          "**Berniukas tikisi, kad jį pastebės.**\n**Vyrą verta pastebėti.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "L'attirance n'est pas un visage.\nC'est ta manière de te tenir.",
+          "**Un garçon espère être remarqué.**\n**Un homme mérite d'être remarqué.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Viehätys ei ole kasvot.\nSe on tapa, jolla kannat itsesi.",
+          "**Poika toivoo tulevansa huomatuksi.**\n**Mies on huomaamisen arvoinen.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Привлекателността не е лице.\nТова е как се носиш.",
+          "**Момчето се надява да го забележат.**\n**Мъжът си заслужава да бъде забелязан.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Príťažlivosť nie je tvár.\nJe to, ako sa nosíš.",
+          "**Chlapec dúfa, že si ho niekto všimne.**\n**Muža stojí za to si všimnúť.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Attraktiv är inte ett ansikte.\nDet är hur du bär dig.",
+          "**En pojke hoppas bli sedd.**\n**En man är värd att lägga märke till.**"
+        ]
       }
     },
     {
@@ -489,6 +1039,61 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

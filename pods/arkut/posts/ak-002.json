@@ -1,0 +1,173 @@
+{
+  "id": "ak-002",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+    "vues": 1600000,
+    "publie_le": "2026-11-15",
+    "accroche": "goals so big"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+  "titre": {
+    "en": "goals so big",
+    "sr": "ciljevi toliko veliki",
+    "hu": "ekkora célok",
+    "it": "obiettivi così grandi",
+    "pt-BR": "metas tão grandes",
+    "ro": "obiective atât de mari",
+    "el": "στόχοι τόσο μεγάλοι"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "Life Is Real",
+    "url": "https://www.tiktok.com/music/life-is-real-7656611707432306689"
+  },
+  "images": {
+    "images/source/7708481108551240974/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 5
+    },
+    "images/source/7708481108551240974/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 2
+    },
+    "images/source/7708481108551240974/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 3
+    },
+    "images/source/7708481108551240974/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 4
+    },
+    "images/source/7708481108551240974/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 6
+    },
+    "images/source/7708481108551240974/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 7
+    },
+    "images/source/7708481108551240974/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7708481108551240974",
+      "slide": 8
+    },
+    "images/tableaux/canaletto-grand-canal.jpg": {
+      "source": "The Grand Canal, Venice, Looking South toward the Rialto Bridge, Canaletto (Giovanni Antonio Canal) (1730s), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/438100"
+    }
+  },
+  "notes": "Remake de son post à 1,6 M vues (15/11). Sa couverture (le graffiti « I know my place and it's on top » dessiné sur New York) ne se traduit pas : elle est remplacée, comme le dit l'AGENT.md, par sa carte de citation à ses couleurs, faite de son tweet (slide 5 : nom, @, avatar et chiffres retirés par un aplat blanc, la phrase réécrite dans chaque langue en Arimo noir). Sa slide 4 (les valises dans un hôtel) devient la slide Artura : « The Grand Canal, Venice » de Canaletto (le Met, domaine public) avec « I learn one painting a day with Artura. ». Ses autres photos au pixel près (Federer en 6, célébrité permise). 7 slides au lieu de 8.",
+  "slides": [
+    {
+      "image": "images/source/7708481108551240974/5.jpg",
+      "aplat": {
+        "couleur": "#fefefe",
+        "zone": [
+          0,
+          557,
+          1080,
+          806
+        ]
+      },
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#0f1419",
+        "x": 52,
+        "taille": 60,
+        "largeur": 978,
+        "interligne": 1.3,
+        "textes": {
+          "en": "Goals so big you get uncomfortable telling small minded people.",
+          "sr": "Ciljevi toliko veliki da ti je neprijatno da ih kažeš ljudima uskih pogleda.",
+          "hu": "Akkora célok, hogy kényelmetlen elmondani őket a kicsinyes embereknek.",
+          "it": "Obiettivi così grandi che ti mette a disagio raccontarli a chi pensa in piccolo.",
+          "pt-BR": "Metas tão grandes que dá desconforto contar pra gente de mente pequena.",
+          "ro": "Obiective atât de mari încât te simți stânjenit să le spui oamenilor mărunți la minte.",
+          "el": "Στόχοι τόσο μεγάλοι που ντρέπεσαι να τους πεις σε ανθρώπους με μικρό μυαλό."
+        }
+      }
+    },
+    {
+      "image": "images/source/7708481108551240974/2.jpg"
+    },
+    {
+      "image": "images/source/7708481108551240974/3.jpg"
+    },
+    {
+      "image": "images/source/7708481108551240974/4.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/canaletto-grand-canal.jpg",
+        "cadre": [
+          0.5,
+          0.5,
+          0.7
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "I learn one painting a day with Artura.",
+          "sr": "Svaki dan naučim jednu sliku uz Arturu.",
+          "hu": "Minden nap megismerek egy festményt az Arturával.",
+          "it": "Ogni giorno imparo un quadro con Artura.",
+          "pt-BR": "Aprendo uma pintura por dia com o Artura.",
+          "ro": "Învăț câte un tablou pe zi cu Artura.",
+          "el": "Μαθαίνω έναν πίνακα την ημέρα με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7708481108551240974/6.jpg"
+    },
+    {
+      "image": "images/source/7708481108551240974/7.jpg",
+      "flous": [
+        [
+          445,
+          1052,
+          60,
+          40
+        ],
+        [
+          440,
+          1282,
+          85,
+          36
+        ],
+        [
+          580,
+          1192,
+          55,
+          78
+        ],
+        [
+          505,
+          1215,
+          36,
+          22
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7708481108551240974/8.jpg"
+    }
+  ]
+}

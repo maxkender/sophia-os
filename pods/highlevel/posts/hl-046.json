@@ -40,7 +40,8 @@
     "lt": "Kaip sakyti komplimentus kaip vyras.",
     "fr": "Comment lui faire un compliment en homme.",
     "fi": "Näin kehut häntä kuin mies.",
-    "bg": "Как да ѝ правиш комплименти като мъж."
+    "bg": "Как да ѝ правиш комплименти като мъж.",
+    "sv": "Så ger du henne komplimanger som en man."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #compliments ",
@@ -60,7 +61,8 @@
     "lt": "#pasimatymai #patarimaivyrams #santykiai ",
     "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
     "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
-    "bg": "#срещи #съветизамъже #връзки "
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -118,6 +120,9 @@
       },
       "bg": {
         "titre": "КАК ДА Ѝ ПРАВИШ\nКОМПЛИМЕНТИ\nКАТО МЪЖ."
+      },
+      "sv": {
+        "titre": "SÅ GER DU\nHENNE KOMPLIMANGER\nSOM EN MAN."
       }
     },
     {
@@ -247,6 +252,13 @@
           "**Вместо:**\n„Днес за пръв път изглеждаш добре.”",
           "**Напиши:**\n„Тази вечер изглеждаш прекрасно.”"
         ]
+      },
+      "sv": {
+        "titre": "Hennes utseende.",
+        "paragraphes": [
+          "**I stället för:**\n”Du ser bra ut för en gångs skull.”",
+          "**Säg:**\n”Du ser vacker ut i kväll.”"
+        ]
       }
     },
     {
@@ -375,6 +387,13 @@
         "paragraphes": [
           "**Вместо:**\n„За момиче си умна.”",
           "**Напиши:**\n„Обожавам как мислиш.”"
+        ]
+      },
+      "sv": {
+        "titre": "Hennes sinne.",
+        "paragraphes": [
+          "**I stället för:**\n”Du är smart för att vara tjej.”",
+          "**Säg:**\n”Jag älskar hur du tänker.”"
         ]
       }
     },
@@ -560,6 +579,16 @@
         "apres": [
           "Всеки ден уча по една картина в Artura, така че винаги имам готова история."
         ]
+      },
+      "sv": {
+        "titre": "Hennes smak.",
+        "avant": [
+          "**I stället för:** ”Snygg poster.”",
+          "**Säg:** ”Du har bra smak.\nDen där Cézanne tillhörde\nen gång Monet.”"
+        ],
+        "apres": [
+          "Jag lär mig en målning om dagen i Artura, så jag har alltid en berättelse redo."
+        ]
       }
     },
     {
@@ -688,6 +717,13 @@
         "paragraphes": [
           "**Вместо:**\n„Яко.”",
           "**Напиши:**\n„Толкова много се труди за това. Горд съм с теб.”"
+        ]
+      },
+      "sv": {
+        "titre": "Hennes ansträngning.",
+        "paragraphes": [
+          "**I stället för:**\n”Coolt.”",
+          "**Säg:**\n”Du har jobbat så hårt för det här.\nJag är stolt över dig.”"
         ]
       }
     },
@@ -818,6 +854,13 @@
           "**Вместо:**\n„хаха”",
           "**Напиши:**\n„Смехът ти днес е любимият ми звук.”"
         ]
+      },
+      "sv": {
+        "titre": "Hennes skratt.",
+        "paragraphes": [
+          "**I stället för:**\n”lol”",
+          "**Säg:**\n”Ditt skratt är mitt favoritljud\ni dag.”"
+        ]
       }
     },
     {
@@ -947,6 +990,13 @@
           "Най-хубавият комплимент показва, че си бил внимателен.",
           "**Момчето я оценява.**\n**Мъжът я забелязва.**"
         ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Den bästa komplimangen visar\natt du var uppmärksam.",
+          "**En pojke betygsätter henne.**\n**En man lägger märke till henne.**"
+        ]
       }
     },
     {
@@ -1039,6 +1089,11 @@
         "gras": "Последвай ме,",
         "milieu": " за да не пропуснеш",
         "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

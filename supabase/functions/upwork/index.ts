@@ -8,6 +8,7 @@ import {
   corpsJeton,
   erreurGraphql,
   ESPACEMENT_MESSAGES_MS,
+  statutEffectif,
   INTROSPECTION,
   lireContrat,
   lireJetons,
@@ -823,6 +824,9 @@ async function lire(
   return await lireAvec(supabase, o);
 }
 
+/** 10/12 : lectures de jalons en parallèle par lots de 3 (à 5, Upwork répondait 429 tous les jours). */
+const LOT_LECTURES = 3;
+
 /**
  * Une LECTURE GraphQL (retry 1 s, 2 s, 4 s sur réseau, 429 et 5xx). Les
  * écritures (points 3 à 5) auront leur propre fonction, sans aucun retry.
@@ -834,7 +838,6 @@ async function lireAvec(
 ): Promise<{ data: any; erreur: string | null; statut: number | null }> {
   const jeton = await jetonValide(supabase, o.par, o.compte);
   const debut = Date.now();
-  let vu429 = false;
   // deno-lint-ignore no-explicit-any
   const r = await avecRetry<any>(async () => {
     try {
@@ -847,14 +850,16 @@ async function lireAvec(
         },
         body: JSON.stringify({ query: o.query, variables: o.variables ?? {} }),
       });
-      if (reponse.status === 429) vu429 = true;
-      return { statut: reponse.status, valeur: await reponse.json().catch(() => null), retryAfter: reponse.headers.get("retry-after") };
+      const valeur = await reponse.json().catch(() => null);
+      return { statut: statutEffectif(reponse.status, valeur), valeur, retryAfter: reponse.headers.get("retry-after") };
     } catch (e) {
       return { statut: null, valeur: { errors: [{ message: messageErreur(e) }] } };
     }
   });
   // Prompt 21 : un 429 double l'intervalle des passages pour la journée (Needs you le signale).
-  if (vu429) await noter429(supabase, null);
+  // 10/12 : seulement si Upwork refuse ENCORE après les nouveaux essais. Un 429 rattrapé par
+  // l'attente n'a rien empêché : il ne crée plus de carte ni ne ralentit les passages.
+  if (r.statut === 429) await noter429(supabase, null);
   const erreur = r.statut !== null && r.statut >= 400
     ? `HTTP ${r.statut}${erreurGraphql(r.valeur) ? ` : ${erreurGraphql(r.valeur)}` : ""}`
     : erreurGraphql(r.valeur);
@@ -1167,9 +1172,9 @@ async function lireJalons(supabase: Supabase, par: string | null, seulement: str
   let lus = 0;
   let erreurs = 0;
   const bilanTarifs = { hebdo: 0, legacy: 0, a_verifier: 0 };
-  // 5 à la fois : ~270 contrats en moins d'une minute.
-  for (let i = 0; i < aLire.length; i += 5) {
-    const lot = aLire.slice(i, i + 5);
+  // 10/12 : 3 à la fois (5 déclenchaient des 429 chaque jour) : ~270 contrats en environ une minute et demie.
+  for (let i = 0; i < aLire.length; i += LOT_LECTURES) {
+    const lot = aLire.slice(i, i + LOT_LECTURES);
     const lignes = await Promise.all(lot.map(async (c) => {
       const r = await lire(supabase, {
         par, action: "jalons", query: REQUETE_JALONS, variables: { id: c.contrat_id }, tenant: c.organisation_id,
@@ -3313,17 +3318,19 @@ async function ecrire(
         },
         body: JSON.stringify({ query: o.query, variables: o.variables }),
       });
-      statut = reponse.status;
       retryAfter = reponse.headers.get("retry-after");
       valeur = await reponse.json().catch(() => null);
+      // 10/12 : « Rate limit was exceeded » sous un HTTP 200 = un 429 (rien n'a été fait chez Upwork).
+      statut = statutEffectif(reponse.status, valeur);
     } catch (e) {
       statut = null;
       valeur = { errors: [{ message: messageErreur(e) }] };
     }
-    if (statut === 429) await noter429(supabase, null);
     if (statut !== 429 || essai > ATTENTES_429_MS.length) break;
     await new Promise((r) => setTimeout(r, attente429(essai - 1, retryAfter)));
   }
+  // 10/12 : la carte « trop de requêtes » seulement si le refus tient après les nouveaux essais.
+  if (statut === 429) await noter429(supabase, null);
   const erreur = statut !== null && statut >= 400
     ? `HTTP ${statut}${erreurGraphql(valeur) ? ` : ${erreurGraphql(valeur)}` : ""}`
     : erreurGraphql(valeur) ?? (statut === null ? "réseau" : null);
@@ -5784,9 +5791,9 @@ async function lireOrgMk(supabase: Supabase, par: string | null, seulement: stri
   const liste = ids.sort((a, b) => (luAt.get(a) ?? 0) - (luAt.get(b) ?? 0));
   if (liste.length) await jetonValide(supabase, par);
   const bilan = { contrats: liste.length, jalons: 0, salons: 0, restants: 0, erreurs: [] as string[] };
-  for (let i = 0; i < liste.length; i += 5) {
+  for (let i = 0; i < liste.length; i += LOT_LECTURES) {
     if (Date.now() - debut > 180_000) { bilan.restants = liste.length - i; break; }
-    await Promise.all(liste.slice(i, i + 5).map(async (contrat) => {
+    await Promise.all(liste.slice(i, i + LOT_LECTURES).map(async (contrat) => {
       const r = await lire(supabase, { par, action: "mk_jalons", query: REQUETE_JALONS, variables: { id: contrat }, tenant: ORG_MK });
       const cd = r.data?.contractDetails;
       await supabase.from("upwork_jalons").upsert({

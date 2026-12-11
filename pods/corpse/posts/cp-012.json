@@ -1,0 +1,418 @@
+{
+ "id": "cp-012",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@corpseprize/photo/7703922441222901014",
+  "vues": 1600000,
+  "publie_le": "2026-11-03",
+  "accroche": "guide to rediscovering who you are"
+ },
+ "titre": {
+  "en": "guide to rediscovering who you are",
+  "hu": "útmutató, hogy újra megtaláld önmagad",
+  "sr": "vodič kako da ponovo otkriješ ko si",
+  "it": "guida per riscoprire chi sei",
+  "pt-BR": "guia pra redescobrir quem você é",
+  "ro": "ghid ca să redescoperi cine ești",
+  "tr": "kim olduğunu yeniden keşfetme rehberi"
+ },
+ "legendes": {
+  "en": "for when you feel like you lost yourself\n\n#journaling #alonetime #shadowwork #journal #selfdiscovery",
+  "hu": "arra az időre, amikor úgy érzed, elvesztetted önmagad\n\n#naplóírás #egyedülidő #árnyékmunka #napló #önismeret",
+  "sr": "za dane kad osećaš da si izgubila sebe\n\n#dnevnik #vremesasobom #radnasenci #pisanje #samospoznaja",
+  "it": "per quando senti di aver perso te stessa\n\n#journaling #tempopersé #shadowwork #diario #conoscersi",
+  "pt-BR": "pra quando você sentir que se perdeu de si mesma\n\n#journaling #tempoasos #shadowwork #diario #autoconhecimento",
+  "ro": "pentru când simți că te-ai pierdut pe tine\n\n#jurnal #timpcutine #shadowwork #journaling #autocunoastere",
+  "tr": "kendini kaybettiğini hissettiğin zamanlar için\n\n#günlük #yalnızzaman #gölgeçalışması #journaling #kendinikeşfet"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7614740312052878093"
+ },
+ "couleurs": {
+  "fond": "#FAFAFA",
+  "titre": "#050404",
+  "sous": "#050404"
+ },
+ "notes": "Preuve : « guide to rediscovering who you are » (1,6 M vues, publié le 03/11), 3e des posts prouvés de la boîte du 11/12. Son fond blanc (#FAFAFA), texte noir. Remake SANS IA de 3 de ses 6 slides (1, 2, 5), ses textes effacés et réécrits à ses tailles (superposées), filigranes effacés (celui posé sur son carnet en 5 : flouté). Là où son texte passait sur ses photos (slide 2 : le haut de la photo du bas et le bas du portrait ; slide 5 : le haut de l'enveloppe), la photo est rognée au bord du texte. Son étoile et son gribouillis de couverture suivent la fin du titre. L'atelier sait maintenant faire ses puces en étoile (formePuce). Slides sautées : 3 (tout sur Pinterest, une autre appli, captures anglaises), 4 (« I love my alone time » et « peace » écrits dans ses photos, une marque de magazine), 6 (pages manuscrites anglaises sous le texte, et son renvoi à sa playlist). Slide d'appli en 3 : Sophia sur SON carnet (slide 5), « feed your mind » ; Artura sur « Irises » de Van Gogh (1890, The Met 436528), « find your taste ». Traduit à la main.",
+ "images": {
+  "images/source/7703922441222901014/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703922441222901014",
+   "slide": 1
+  },
+  "images/source/7703922441222901014/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703922441222901014",
+   "slide": 2
+  },
+  "images/source/7703922441222901014/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@corpseprize/photo/7703922441222901014",
+   "slide": 5
+  }
+ },
+ "oeuvres": {
+  "images/oeuvres/van-gogh-iris.jpg": {
+   "musee": "The Met",
+   "id": "436528",
+   "titre": "Irises",
+   "artiste": "Vincent van Gogh",
+   "date": "1890",
+   "url": "https://www.metmuseum.org/art/collection/search/436528"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7703922441222901014/1.jpg",
+   "efface": [
+    [
+     40,
+     484,
+     930,
+     214
+    ]
+   ],
+   "decor": {
+    "de": [
+     550,
+     620,
+     232,
+     66
+    ],
+    "ecart": 30,
+    "dy": -56
+   },
+   "obstacles": [
+    [
+     120,
+     120,
+     520,
+     365
+    ],
+    [
+     190,
+     740,
+     820,
+     475
+    ]
+   ],
+   "bloc": {
+    "x": 49.6,
+    "base": 588,
+    "titre": 90.5,
+    "pas": 88,
+    "bas": 730,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "guide to rediscovering\nwho you are"
+   },
+   "hu": {
+    "titre": "útmutató, hogy újra megtaláld önmagad"
+   },
+   "sr": {
+    "titre": "vodič kako da ponovo otkriješ ko si"
+   },
+   "it": {
+    "titre": "guida per riscoprire chi sei"
+   },
+   "pt-BR": {
+    "titre": "guia pra redescobrir quem você é"
+   },
+   "ro": {
+    "titre": "ghid ca să redescoperi cine ești"
+   },
+   "tr": {
+    "titre": "kim olduğunu yeniden keşfetme rehberi"
+   }
+  },
+  {
+   "image": "images/source/7703922441222901014/2.jpg",
+   "efface": [
+    [
+     40,
+     470,
+     1040,
+     650
+    ]
+   ],
+   "obstacles": [
+    [
+     525,
+     25,
+     530,
+     447
+    ],
+    [
+     48,
+     1135,
+     535,
+     170
+    ]
+   ],
+   "bloc": {
+    "x": 52,
+    "base": 570,
+    "titre": 123.9,
+    "pas": 124,
+    "sous": 69.4,
+    "pasSous": 70,
+    "xSous": 76,
+    "puce": 120.6,
+    "formePuce": "etoile",
+    "ecart": 100,
+    "bas": 1300,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "pay attention",
+    "sous": "○ notice what triggers you\n○ what makes you happy\n○ what you suppress\n○ what you judge in others\n○ what makes you jealous\n○ what you avoid, etc\n\nwrite down your observations"
+   },
+   "hu": {
+    "titre": "figyelj oda",
+    "sous": "○ vedd észre, mi vált ki belőled erős érzéseket\n○ mi tesz boldoggá\n○ mit fojtasz el\n○ mit ítélsz el másokban\n○ mire vagy féltékeny\n○ mit kerülsz el stb.\n\nírd le, amit megfigyeltél"
+   },
+   "sr": {
+    "titre": "obrati pažnju",
+    "sous": "○ primeti šta te izbacuje iz takta\n○ šta te čini srećnom\n○ šta potiskuješ\n○ šta osuđuješ kod drugih\n○ na šta si ljubomorna\n○ šta izbegavaš, itd.\n\nzapiši svoja zapažanja"
+   },
+   "it": {
+    "titre": "fai attenzione",
+    "sous": "○ nota cosa ti fa scattare\n○ cosa ti rende felice\n○ cosa reprimi\n○ cosa giudichi negli altri\n○ cosa ti rende gelosa\n○ cosa eviti, ecc.\n\nscrivi le tue osservazioni"
+   },
+   "pt-BR": {
+    "titre": "preste atenção",
+    "sous": "○ perceba o que te tira do sério\n○ o que te deixa feliz\n○ o que você reprime\n○ o que você julga nos outros\n○ o que te dá ciúme\n○ o que você evita etc\n\nanote suas observações"
+   },
+   "ro": {
+    "titre": "fii atentă",
+    "sous": "○ observă ce te declanșează\n○ ce te face fericită\n○ ce reprimi\n○ ce judeci la alții\n○ ce te face geloasă\n○ ce eviți etc.\n\nnotează-ți observațiile"
+   },
+   "tr": {
+    "titre": "dikkat et",
+    "sous": "○ seni neyin tetiklediğini fark et\n○ seni ne mutlu ediyor\n○ neyi bastırıyorsun\n○ başkalarında neyi yargılıyorsun\n○ seni ne kıskandırıyor\n○ neyden kaçıyorsun vb.\n\ngözlemlerini yaz"
+   }
+  },
+  {
+   "image": "fond",
+   "colle": [
+    {
+     "de": "images/source/7703922441222901014/5.jpg",
+     "box": [
+      110,
+      30,
+      520,
+      386
+     ],
+     "a": [
+      530,
+      70
+     ],
+     "echelle": 1
+    }
+   ],
+   "oeuvre": {
+    "artura": {
+     "de": "images/oeuvres/van-gogh-iris.jpg",
+     "a": [
+      560,
+      90,
+      470,
+      380
+     ],
+     "angle": 2
+    }
+   },
+   "appli": {
+    "box": [
+     110,
+     100,
+     320,
+     360
+    ]
+   },
+   "obstacles": [
+    [
+     90,
+     90,
+     360,
+     400
+    ],
+    [
+     520,
+     60,
+     540,
+     430
+    ]
+   ],
+   "bloc": {
+    "x": 53.9,
+    "base": 620,
+    "titre": 132.4,
+    "pas": 132,
+    "sous": 60.8,
+    "pasSous": 61.3,
+    "xSous": 56.3,
+    "ecart": 90,
+    "bas": 1280,
+    "min": 0.6
+   },
+   "en": {
+    "sophia": {
+     "titre": "feed your mind",
+     "sous": "notice what you love learning about. i use the Sophia app for it: short lessons written by teachers, a quiz after each one, ten minutes a day"
+    },
+    "artura": {
+     "titre": "find your taste",
+     "sous": "notice which paintings move you. i use the Artura app: one masterpiece a day and the story behind it, in a few minutes"
+    }
+   },
+   "hu": {
+    "sophia": {
+     "titre": "tápláld az elméd",
+     "sous": "figyeld meg, miről szeretsz tanulni. én a Sophia appot használom hozzá: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc"
+    },
+    "artura": {
+     "titre": "találd meg az ízlésed",
+     "sous": "figyeld meg, mely festmények érintenek meg. én az Artura appot használom: napi egy remekmű és a története, pár perc alatt"
+    }
+   },
+   "sr": {
+    "sophia": {
+     "titre": "hrani svoj um",
+     "sous": "primeti šta voliš da učiš. ja za to koristim aplikaciju Sophia: kratke lekcije koje pišu nastavnici, kviz posle svake, deset minuta dnevno"
+    },
+    "artura": {
+     "titre": "pronađi svoj ukus",
+     "sous": "primeti koje te slike dirnu. ja koristim aplikaciju Artura: jedno remek-delo dnevno i priča iza njega, za nekoliko minuta"
+    }
+   },
+   "it": {
+    "sophia": {
+     "titre": "nutri la tua mente",
+     "sous": "nota cosa ami imparare. io uso l'app Sophia: brevi lezioni scritte da insegnanti, un quiz dopo ognuna, dieci minuti al giorno"
+    },
+    "artura": {
+     "titre": "trova il tuo gusto",
+     "sous": "nota quali quadri ti emozionano. io uso l'app Artura: un capolavoro al giorno e la storia che c'è dietro, in pochi minuti"
+    }
+   },
+   "pt-BR": {
+    "sophia": {
+     "titre": "alimente sua mente",
+     "sous": "perceba o que você ama aprender. eu uso o app Sophia pra isso: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia"
+    },
+    "artura": {
+     "titre": "descubra seu gosto",
+     "sous": "perceba quais pinturas te emocionam. eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos"
+    }
+   },
+   "ro": {
+    "sophia": {
+     "titre": "hrănește-ți mintea",
+     "sous": "observă ce îți place să înveți. eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    "artura": {
+     "titre": "descoperă-ți gustul",
+     "sous": "observă ce picturi te emoționează. eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+    }
+   },
+   "tr": {
+    "sophia": {
+     "titre": "zihnini besle",
+     "sous": "öğrenmeyi neyi sevdiğini fark et. ben Sophia uygulamasını kullanıyorum: öğretmenlerin yazdığı kısa dersler, her dersten sonra bir test, günde on dakika"
+    },
+    "artura": {
+     "titre": "zevkini keşfet",
+     "sous": "hangi tabloların seni etkilediğini fark et. ben Artura uygulamasını kullanıyorum: her gün bir başyapıt ve arkasındaki hikâye, birkaç dakikada"
+    }
+   }
+  },
+  {
+   "image": "images/source/7703922441222901014/5.jpg",
+   "efface": [
+    [
+     40,
+     456,
+     1040,
+     576
+    ],
+    [
+     560,
+     416,
+     70,
+     40
+    ]
+   ],
+   "retouches": [
+    {
+     "type": "flou",
+     "box": [
+      292,
+      416,
+      270,
+      40
+     ],
+     "rayon": 6
+    }
+   ],
+   "obstacles": [
+    [
+     110,
+     30,
+     520,
+     425
+    ],
+    [
+     470,
+     1040,
+     610,
+     282
+    ]
+   ],
+   "bloc": {
+    "x": 53.9,
+    "base": 560,
+    "titre": 132.4,
+    "pas": 132,
+    "sous": 60.8,
+    "pasSous": 61.3,
+    "xSous": 56.3,
+    "ecart": 90,
+    "bas": 1032,
+    "droiteSous": 1045,
+    "min": 0.6
+   },
+   "en": {
+    "titre": "morning pages",
+    "sous": "write three pages of everything\nand anything on your mind. its\nsupposed to be bad: ignore\ngrammar, leave sentences\nunfinished, etc. its a good way\nto clear your mind and notice what\nyou think about regularly"
+   },
+   "hu": {
+    "titre": "reggeli oldalak",
+    "sous": "írj három oldalt mindenről, ami csak eszedbe jut. rossznak kell lennie: ne törődj a nyelvtannal, hagyd befejezetlenül a mondatokat stb. jó módja annak, hogy kitisztítsd a fejed, és észrevedd, mire gondolsz rendszeresen"
+   },
+   "sr": {
+    "titre": "jutarnje stranice",
+    "sous": "napiši tri stranice o svemu i svačemu što ti je na umu. treba da bude loše: zaboravi na gramatiku, ostavi rečenice nedovršene itd. odličan je način da razbistriš glavu i primetiš o čemu stalno razmišljaš"
+   },
+   "it": {
+    "titre": "pagine del mattino",
+    "sous": "scrivi tre pagine di tutto quello che ti passa per la testa. devono essere brutte: ignora la grammatica, lascia le frasi a metà, ecc. è un ottimo modo per svuotare la mente e notare a cosa pensi spesso"
+   },
+   "pt-BR": {
+    "titre": "páginas matinais",
+    "sous": "escreva três páginas de tudo e qualquer coisa que estiver na sua cabeça. é pra ser ruim: ignore a gramática, deixe frases pela metade etc. é um ótimo jeito de limpar a mente e perceber no que você pensa sempre"
+   },
+   "ro": {
+    "titre": "pagini matinale",
+    "sous": "scrie trei pagini despre tot ce-ți trece prin minte. trebuie să fie proaste: ignoră gramatica, lasă propoziții neterminate etc. e un mod bun să-ți limpezești mintea și să observi la ce te gândești des"
+   },
+   "tr": {
+    "titre": "sabah sayfaları",
+    "sous": "aklındaki her şeyle ilgili üç sayfa yaz. kötü olması gerekiyor: dilbilgisini boşver, cümleleri yarım bırak vb. zihnini boşaltmanın ve sürekli ne düşündüğünü fark etmenin güzel bir yolu"
+   }
+  }
+ ]
+}

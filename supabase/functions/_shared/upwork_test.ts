@@ -5,6 +5,8 @@
 import { assert, assertEquals, assertThrows } from "jsr:@std/assert@1";
 
 import {
+  limiteDansCorps,
+  statutEffectif,
   lireFinContrat,
   orgDeLOs,
   accueilOs,
@@ -213,4 +215,15 @@ Deno.test("09/12 : paie OS — VIk toujours, MK seulement avec paie_mk_active, j
     assert(ecritureDePaie(a), a);
   }
   for (const a of ["message_ajout_secours", "jalon_creer", "message"]) assert(!ecritureDePaie(a), a);
+});
+
+Deno.test("10/12 : « Rate limit was exceeded » sous un HTTP 200 compte comme un 429", () => {
+  const corps = { data: null, errors: [{ message: "Rate limit was exceeded for Mutation.endContractByClient by the PUBLIC" }] };
+  assertEquals(limiteDansCorps(corps), true);
+  assertEquals(statutEffectif(200, corps), 429);
+  assertEquals(statutEffectif(200, { data: { ok: true } }), 200);
+  assertEquals(statutEffectif(200, { errors: [{ message: "Contract not found" }] }), 200);
+  assertEquals(statutEffectif(500, corps), 500);
+  assertEquals(statutEffectif(null, null), null);
+  assertEquals(limiteDansCorps(null), false);
 });

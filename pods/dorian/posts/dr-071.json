@@ -9,7 +9,18 @@
   "it": "5 parole intraducibili che descrivono la tua vita",
   "nl": "5 onvertaalbare woorden die jouw leven beschrijven",
   "sr": "5 neprevodivih reči koje opisuju tvoj život",
-  "tr": "hayatını anlatan çevrilemeyen 5 kelime"
+  "tr": "hayatını anlatan çevrilemeyen 5 kelime",
+  "bg": "5 непреводими думи, които наистина описват живота ти",
+  "cs": "5 nepřeložitelných slov, která fakt popisují tvůj život",
+  "el": "5 αμετάφραστες λέξεις για τη ζωή σου",
+  "fi": "5 kääntymätöntä sanaa, jotka oikeasti kuvaavat elämääsi",
+  "fr": "5 mots intraduisibles qui décrivent vraiment ta vie",
+  "hr": "5 neprevodivih riječi koje stvarno opisuju tvoj život",
+  "lt": "5 neišverčiami žodžiai, kurie tikrai apibūdina tavo gyvenimą",
+  "lv": "5 nepārtulkojami vārdi, kas tiešām apraksta tavu dzīvi",
+  "pl": "5 nieprzetłumaczalnych słów, które opisują twoje życie",
+  "sk": "5 nepreložiteľných slov, ktoré fakt opisujú tvoj život",
+  "sv": "5 oöversättbara ord som faktiskt beskriver ditt liv"
  },
  "legendes": {
   "en": "#words #languages #niche #smarttok",
@@ -19,7 +30,18 @@
   "it": "#parole #lingue #curiosità #cultura",
   "nl": "#woorden #talen #weetjes #kennis",
   "sr": "#reči #jezici #zanimljivosti #znanje",
-  "tr": "#kelimeler #diller #bilgi #ilginç"
+  "tr": "#kelimeler #diller #bilgi #ilginç",
+  "bg": "#думи #езици #знание #факти",
+  "cs": "#slova #jazyky #fakta #nika",
+  "el": "#λέξεις #γλώσσες #γνώση #γεγονότα",
+  "fi": "#sanat #kielet #tieto #faktat",
+  "fr": "#mots #langues #culturegénérale #niche",
+  "hr": "#riječi #jezici #znanje #činjenice",
+  "lt": "#žodžiai #kalbos #žinios #faktai",
+  "lv": "#vārdi #valodas #zināšanas #fakti",
+  "pl": "#słowa #języki #ciekawostki #wiedza",
+  "sk": "#slová #jazyky #fakty #nika",
+  "sv": "#ord #språk #fakta #kunskap"
  },
  "musique": {
   "titre": "Ashes and Embers - WATIWO LIA",
@@ -68,6 +90,61 @@
     "titre": "hayatını anlatan çevrilemeyen 5 kelime",
     "image": "images/cerveau-31.jpg",
     "legende": "(çevrilemez)"
+   },
+   "bg": {
+    "titre": "5 непреводими думи, които наистина описват живота ти",
+    "image": "images/cerveau-42.jpg",
+    "legende": "(в български няма дума за тях)"
+   },
+   "cs": {
+    "titre": "5 nepřeložitelných slov, která fakt popisují tvůj život",
+    "image": "images/cerveau-43.jpg",
+    "legende": "(čeština na ně nemá slovo)"
+   },
+   "el": {
+    "titre": "5 αμετάφραστες λέξεις για τη ζωή σου",
+    "image": "images/cerveau-44.jpg",
+    "legende": "(δεν υπάρχει ελληνική λέξη)"
+   },
+   "fi": {
+    "titre": "5 kääntymätöntä sanaa, jotka oikeasti kuvaavat elämääsi",
+    "image": "images/cerveau-01.jpg",
+    "legende": "(suomessa ei ole niille sanaa)"
+   },
+   "fr": {
+    "titre": "5 mots intraduisibles qui décrivent vraiment ta vie",
+    "image": "images/cerveau-03.jpg",
+    "legende": "(aucun mot en français pour ça)"
+   },
+   "hr": {
+    "titre": "5 neprevodivih riječi koje stvarno opisuju tvoj život",
+    "image": "images/cerveau-04.jpg",
+    "legende": "(hrvatski nema riječ za njih)"
+   },
+   "lt": {
+    "titre": "5 neišverčiami žodžiai, kurie tikrai apibūdina tavo gyvenimą",
+    "image": "images/cerveau-05.jpg",
+    "legende": "(lietuvių kalboje jiems žodžio nėra)"
+   },
+   "lv": {
+    "titre": "5 nepārtulkojami vārdi, kas tiešām apraksta tavu dzīvi",
+    "image": "images/cerveau-07.jpg",
+    "legende": "(latviešu valodā tiem nav vārda)"
+   },
+   "pl": {
+    "titre": "5 nieprzetłumaczalnych słów, które opisują twoje życie",
+    "image": "images/cerveau-08.jpg",
+    "legende": "(po polsku nie ma na to słowa)"
+   },
+   "sk": {
+    "titre": "5 nepreložiteľných slov, ktoré fakt opisujú tvoj život",
+    "image": "images/cerveau-09.jpg",
+    "legende": "(slovenčina na ne nemá slovo)"
+   },
+   "sv": {
+    "titre": "5 oöversättbara ord som faktiskt beskriver ditt liv",
+    "image": "images/cerveau-17.jpg",
+    "legende": "(svenskan har inget ord för dem)"
    }
   },
   {
@@ -111,6 +188,61 @@
     "titre": "Tsundoku",
     "texte": "japonca: kitap alıp okumadan üst üste yığmak. kelime 1800'lerin sonundan beri var",
     "image": "images/tsundoku.jpg"
+   },
+   "bg": {
+    "titre": "Tsundoku",
+    "texte": "японски: да купуваш книги и да ги оставяш да се трупат, без да ги четеш. думата съществува от края на XIX век",
+    "image": "images/tsundoku.jpg"
+   },
+   "cs": {
+    "titre": "Tsundoku",
+    "texte": "japonsky: kupovat knihy a nechat je hromadit, aniž bys je četl. to slovo existuje od konce 19. století",
+    "image": "images/tsundoku.jpg"
+   },
+   "el": {
+    "titre": "Tsundoku",
+    "texte": "ιαπωνικά: να αγοράζεις βιβλία και να τα αφήνεις να στοιβάζονται χωρίς να τα διαβάζεις. η λέξη υπάρχει από τα τέλη του 1800",
+    "image": "images/tsundoku.jpg"
+   },
+   "fi": {
+    "titre": "Tsundoku",
+    "texte": "japania: kirjojen ostaminen ja kasaaminen lukematta niitä. sana on ollut käytössä 1800-luvun lopulta",
+    "image": "images/tsundoku.jpg"
+   },
+   "fr": {
+    "titre": "Tsundoku",
+    "texte": "japonais : acheter des livres et les laisser s'empiler sans jamais les lire. le mot existe depuis la fin du xixe siècle",
+    "image": "images/tsundoku.jpg"
+   },
+   "hr": {
+    "titre": "Tsundoku",
+    "texte": "japanski: kupovati knjige i pustiti ih da se gomilaju a da ih ne čitaš. riječ postoji od kraja 19. stoljeća",
+    "image": "images/tsundoku.jpg"
+   },
+   "lt": {
+    "titre": "Tsundoku",
+    "texte": "japoniškai: pirkti knygas ir leisti joms kauptis jų neskaitant. žodis vartojamas nuo XIX a. pabaigos",
+    "image": "images/tsundoku.jpg"
+   },
+   "lv": {
+    "titre": "Tsundoku",
+    "texte": "japāņu: pirkt grāmatas un ļaut tām krāties, tās nelasot. vārds lietots kopš 19. gadsimta beigām",
+    "image": "images/tsundoku.jpg"
+   },
+   "pl": {
+    "titre": "Tsundoku",
+    "texte": "japoński: kupowanie książek i pozwalanie, żeby piętrzyły się nieprzeczytane. słowo istnieje od końca xix wieku",
+    "image": "images/tsundoku.jpg"
+   },
+   "sk": {
+    "titre": "Tsundoku",
+    "texte": "japonsky: kupovať knihy a nechať ich hromadiť bez toho, aby si ich čítal. to slovo existuje od konca 19. storočia",
+    "image": "images/tsundoku.jpg"
+   },
+   "sv": {
+    "titre": "Tsundoku",
+    "texte": "japanska: att köpa böcker och låta dem samlas på hög utan att läsa dem. ordet har funnits sedan slutet av 1800-talet",
+    "image": "images/tsundoku.jpg"
    }
   },
   {
@@ -153,6 +285,61 @@
    "tr": {
     "titre": "Waldeinsamkeit",
     "texte": "almanca: ormanda yalnız olmanın huzurlu ve biraz ürkütücü hissi. şair ludwig tieck onu 1797'de ünlü yaptı",
+    "image": "images/foret-dore.jpg"
+   },
+   "bg": {
+    "titre": "Waldeinsamkeit",
+    "texte": "немски: чувството да си сам в гората, спокойно и малко зловещо. поетът лудвиг тик я прави известна през 1797 г.",
+    "image": "images/foret-dore.jpg"
+   },
+   "cs": {
+    "titre": "Waldeinsamkeit",
+    "texte": "německy: pocit, že jsi sám v lese, klidný a trochu tajemný. proslavil ho básník ludwig tieck v roce 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "el": {
+    "titre": "Waldeinsamkeit",
+    "texte": "γερμανικά: το συναίσθημα του να είσαι μόνος στο δάσος, ήρεμο και λίγο απόκοσμο. ο ποιητής ludwig tieck την έκανε γνωστή το 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "fi": {
+    "titre": "Waldeinsamkeit",
+    "texte": "saksaa: tunne yksin olemisesta metsässä, rauhallinen ja vähän aavemainen. runoilija ludwig tieck teki sen tunnetuksi 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "fr": {
+    "titre": "Waldeinsamkeit",
+    "texte": "allemand : le sentiment d'être seul en forêt, paisible et un peu inquiétant. le poète ludwig tieck l'a rendu célèbre en 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "hr": {
+    "titre": "Waldeinsamkeit",
+    "texte": "njemački: osjećaj da si sam u šumi, miran i pomalo jeziv. pjesnik ludwig tieck proslavio ju je 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "lt": {
+    "titre": "Waldeinsamkeit",
+    "texte": "vokiškai: jausmas, kai esi vienas miške, ramus ir truputį šiurpus. poetas ludwigas tieckas jį išgarsino 1797 m.",
+    "image": "images/foret-dore.jpg"
+   },
+   "lv": {
+    "titre": "Waldeinsamkeit",
+    "texte": "vācu: sajūta, kad esi viens mežā, mierīga un mazliet baisa. dzejnieks ludvigs tīks to padarīja slavenu 1797. gadā",
+    "image": "images/foret-dore.jpg"
+   },
+   "pl": {
+    "titre": "Waldeinsamkeit",
+    "texte": "niemiecki: uczucie bycia samemu w lesie, spokojne i trochę niesamowite. spopularyzował je poeta ludwig tieck w 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "sk": {
+    "titre": "Waldeinsamkeit",
+    "texte": "nemecky: pocit, že si sám v lese, pokojný a trochu tajomný. preslávil ho básnik ludwig tieck v roku 1797",
+    "image": "images/foret-dore.jpg"
+   },
+   "sv": {
+    "titre": "Waldeinsamkeit",
+    "texte": "tyska: känslan av att vara ensam i skogen, fridfull och lite kuslig. poeten ludwig tieck gjorde den känd 1797",
     "image": "images/foret-dore.jpg"
    }
   },
@@ -198,6 +385,61 @@
     "titre": "Sophia'da günde bir ders",
     "texte": "günde 10 dakika, gerçek bir profesörün yazdığı bir ders, sonra bir quiz. bütün bu kelimeleri böyle buldum",
     "telephone": "cours"
+   },
+   "bg": {
+    "titre": "Един урок на ден в Sophia",
+    "texte": "10 минути на ден, урок, написан от истински професор, после куиз. така открих всички тези думи",
+    "telephone": "cours"
+   },
+   "cs": {
+    "titre": "Jedna lekce denně v Sophii",
+    "texte": "10 minut denně, lekce od skutečného profesora a pak kvíz. tak jsem našel všechna tahle slova",
+    "telephone": "cours"
+   },
+   "el": {
+    "titre": "Ένα μάθημα τη μέρα στη Sophia",
+    "texte": "10 λεπτά τη μέρα, ένα μάθημα γραμμένο από αληθινό καθηγητή, μετά ένα κουίζ. έτσι βρήκα όλες αυτές τις λέξεις",
+    "telephone": "cours"
+   },
+   "fi": {
+    "titre": "Yksi oppitunti päivässä Sophiassa",
+    "texte": "10 minuuttia päivässä, oikean professorin kirjoittama oppitunti ja sitten visa. niin löysin kaikki nämä sanat",
+    "telephone": "cours"
+   },
+   "fr": {
+    "titre": "Une leçon par jour sur Sophia",
+    "texte": "10 minutes par jour, une leçon écrite par un vrai prof, puis un quiz. c'est comme ça que j'ai trouvé tous ces mots",
+    "telephone": "cours"
+   },
+   "hr": {
+    "titre": "Jedna lekcija dnevno na Sophiji",
+    "texte": "10 minuta dnevno, lekcija koju je napisao pravi profesor, pa kviz. tako sam pronašao sve ove riječi",
+    "telephone": "cours"
+   },
+   "lt": {
+    "titre": "Viena pamoka per dieną su Sophia",
+    "texte": "10 minučių per dieną, tikro profesoriaus parašyta pamoka, tada testas. taip radau visus šiuos žodžius",
+    "telephone": "cours"
+   },
+   "lv": {
+    "titre": "Viena nodarbība dienā ar Sophia",
+    "texte": "10 minūtes dienā, īsta profesora rakstīta nodarbība, pēc tam tests. tā es atradu visus šos vārdus",
+    "telephone": "cours"
+   },
+   "pl": {
+    "titre": "Jedna lekcja dziennie w Sophii",
+    "texte": "10 minut dziennie, lekcja napisana przez prawdziwego profesora, potem quiz. tak znalazłem wszystkie te słowa",
+    "telephone": "cours"
+   },
+   "sk": {
+    "titre": "Jedna lekcia denne v Sophii",
+    "texte": "10 minút denne, lekcia od skutočného profesora a potom kvíz. tak som našiel všetky tieto slová",
+    "telephone": "cours"
+   },
+   "sv": {
+    "titre": "En lektion om dagen på Sophia",
+    "texte": "10 minuter om dagen, en lektion skriven av en riktig professor, sedan ett quiz. det var så jag hittade alla de här orden",
+    "telephone": "cours"
    }
   },
   {
@@ -240,6 +482,61 @@
    "tr": {
     "titre": "Sobremesa",
     "texte": "ispanyolca: yemek bittikten sonra masada sohbet ederek geçen zaman. kimse kalkmaz, kimse masayı toplamaz",
+    "image": "images/coin-table.jpg"
+   },
+   "bg": {
+    "titre": "Sobremesa",
+    "texte": "испански: времето, прекарано в разговор на масата след края на храненето. никой не става, никой не прибира чиниите",
+    "image": "images/coin-table.jpg"
+   },
+   "cs": {
+    "titre": "Sobremesa",
+    "texte": "španělsky: čas strávený povídáním u stolu po jídle. nikdo nevstává, nikdo neodnáší talíře",
+    "image": "images/coin-table.jpg"
+   },
+   "el": {
+    "titre": "Sobremesa",
+    "texte": "ισπανικά: ο χρόνος που περνάς κουβεντιάζοντας στο τραπέζι αφού τελειώσει το φαγητό. κανείς δεν σηκώνεται, κανείς δεν μαζεύει τα πιάτα",
+    "image": "images/coin-table.jpg"
+   },
+   "fi": {
+    "titre": "Sobremesa",
+    "texte": "espanjaa: aika, joka vietetään juttelemalla pöydässä aterian jälkeen. kukaan ei nouse, kukaan ei korjaa lautasia",
+    "image": "images/coin-table.jpg"
+   },
+   "fr": {
+    "titre": "Sobremesa",
+    "texte": "espagnol : le temps passé à discuter à table une fois le repas fini. personne ne se lève, personne ne débarrasse",
+    "image": "images/coin-table.jpg"
+   },
+   "hr": {
+    "titre": "Sobremesa",
+    "texte": "španjolski: vrijeme provedeno u razgovoru za stolom nakon što je obrok gotov. nitko ne ustaje, nitko ne sprema tanjure",
+    "image": "images/coin-table.jpg"
+   },
+   "lt": {
+    "titre": "Sobremesa",
+    "texte": "ispaniškai: laikas, praleistas šnekučiuojantis prie stalo pasibaigus valgiui. niekas nekyla, niekas nenurenka lėkščių",
+    "image": "images/coin-table.jpg"
+   },
+   "lv": {
+    "titre": "Sobremesa",
+    "texte": "spāņu: laiks, ko pavada sarunās pie galda pēc maltītes. neviens neceļas, neviens nenovāc šķīvjus",
+    "image": "images/coin-table.jpg"
+   },
+   "pl": {
+    "titre": "Sobremesa",
+    "texte": "hiszpański: czas spędzony na rozmowie przy stole po skończonym posiłku. nikt nie wstaje, nikt nie sprząta talerzy",
+    "image": "images/coin-table.jpg"
+   },
+   "sk": {
+    "titre": "Sobremesa",
+    "texte": "španielsky: čas strávený rozhovorom pri stole po jedle. nikto nevstáva, nikto neodnáša taniere",
+    "image": "images/coin-table.jpg"
+   },
+   "sv": {
+    "titre": "Sobremesa",
+    "texte": "spanska: tiden man sitter kvar och pratar vid bordet efter maten. ingen reser sig, ingen dukar av",
     "image": "images/coin-table.jpg"
    }
   },
@@ -284,6 +581,61 @@
     "titre": "Kummerspeck",
     "texte": "almanca, kelimesi kelimesine \"keder pastırması\": duygularını yiyerek aldığın kilolar",
     "image": "images/kummerspeck.jpg"
+   },
+   "bg": {
+    "titre": "Kummerspeck",
+    "texte": "немски, буквално „сланина от мъка“: килограмите, които трупаш, докато заяждаш чувствата си",
+    "image": "images/kummerspeck.jpg"
+   },
+   "cs": {
+    "titre": "Kummerspeck",
+    "texte": "německy, doslova „slanina ze smutku“: kila, která nabereš, když zajídáš své pocity",
+    "image": "images/kummerspeck.jpg"
+   },
+   "el": {
+    "titre": "Kummerspeck",
+    "texte": "γερμανικά, κυριολεκτικά «μπέικον της λύπης»: τα κιλά που παίρνεις τρώγοντας τα συναισθήματά σου",
+    "image": "images/kummerspeck.jpg"
+   },
+   "fi": {
+    "titre": "Kummerspeck",
+    "texte": "saksaa, kirjaimellisesti ”surupekoni”: kilot, jotka tulevat tunteiden syömisestä",
+    "image": "images/kummerspeck.jpg"
+   },
+   "fr": {
+    "titre": "Kummerspeck",
+    "texte": "allemand, littéralement « lard de chagrin » : les kilos pris en mangeant ses émotions",
+    "image": "images/kummerspeck.jpg"
+   },
+   "hr": {
+    "titre": "Kummerspeck",
+    "texte": "njemački, doslovno „slanina od tuge“: kilogrami koje dobiješ kad jedeš svoje osjećaje",
+    "image": "images/kummerspeck.jpg"
+   },
+   "lt": {
+    "titre": "Kummerspeck",
+    "texte": "vokiškai, pažodžiui „sielvarto lašiniai“: kilogramai, priaugti valgant savo jausmus",
+    "image": "images/kummerspeck.jpg"
+   },
+   "lv": {
+    "titre": "Kummerspeck",
+    "texte": "vācu, burtiski “bēdu speķis”: kilogrami, ko pieņem, ēdot savas emocijas",
+    "image": "images/kummerspeck.jpg"
+   },
+   "pl": {
+    "titre": "Kummerspeck",
+    "texte": "niemiecki, dosłownie „boczek ze smutku”: kilogramy, które przybywają, kiedy zajadasz emocje",
+    "image": "images/kummerspeck.jpg"
+   },
+   "sk": {
+    "titre": "Kummerspeck",
+    "texte": "nemecky, doslova „slanina zo smútku“: kilá, ktoré priberieš, keď zajedáš svoje pocity",
+    "image": "images/kummerspeck.jpg"
+   },
+   "sv": {
+    "titre": "Kummerspeck",
+    "texte": "tyska, ordagrant ”sorgbacon”: kilona man går upp av att äta sina känslor",
+    "image": "images/kummerspeck.jpg"
    }
   },
   {
@@ -326,6 +678,61 @@
    "tr": {
     "titre": "Hiraeth",
     "texte": "galce: geri dönemeyeceğin, belki de hiç var olmamış bir eve duyulan özlem",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "bg": {
+    "titre": "Hiraeth",
+    "texte": "уелски: носталгия по дом, в който не можеш да се върнеш или който може би никога не е съществувал",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "cs": {
+    "titre": "Hiraeth",
+    "texte": "velšsky: stesk po domově, kam se nemůžeš vrátit, nebo který možná nikdy neexistoval",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "el": {
+    "titre": "Hiraeth",
+    "texte": "ουαλικά: νοσταλγία για ένα σπίτι όπου δεν μπορείς να γυρίσεις ή που ίσως δεν υπήρξε ποτέ",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "fi": {
+    "titre": "Hiraeth",
+    "texte": "kymriä: koti-ikävä kotiin, jonne et voi palata tai jota ei ehkä koskaan ollutkaan",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "fr": {
+    "titre": "Hiraeth",
+    "texte": "gallois : le mal du pays pour un chez-soi où l'on ne peut pas revenir, ou qui n'a peut-être jamais existé",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "hr": {
+    "titre": "Hiraeth",
+    "texte": "velški: čežnja za domom u koji se ne možeš vratiti, ili koji možda nikad nije ni postojao",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "lt": {
+    "titre": "Hiraeth",
+    "texte": "valų kalba: ilgesys namų, į kuriuos negali grįžti arba kurių galbūt niekada nebuvo",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "lv": {
+    "titre": "Hiraeth",
+    "texte": "velsiešu: ilgas pēc mājām, uz kurām nevari atgriezties vai kuras varbūt nekad nav bijušas",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "pl": {
+    "titre": "Hiraeth",
+    "texte": "walijski: tęsknota za domem, do którego nie możesz wrócić, albo który może nigdy nie istniał",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "sk": {
+    "titre": "Hiraeth",
+    "texte": "waleský: smútok za domovom, kam sa nemôžeš vrátiť, alebo ktorý možno nikdy neexistoval",
+    "image": "images/paysage-cazin.jpg"
+   },
+   "sv": {
+    "titre": "Hiraeth",
+    "texte": "walesiska: hemlängtan till ett hem man inte kan återvända till, eller som kanske aldrig fanns",
     "image": "images/paysage-cazin.jpg"
    }
   }

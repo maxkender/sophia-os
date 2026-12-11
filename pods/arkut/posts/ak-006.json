@@ -1,0 +1,207 @@
+{
+  "id": "ak-006",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+    "vues": 31700,
+    "publie_le": "2026-12-08",
+    "accroche": "believe in u"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+  "titre": {
+    "en": "believe in u",
+    "sr": "veruj u sebe",
+    "hu": "higgy magadban",
+    "it": "credi in te",
+    "pt-BR": "acredite em você",
+    "ro": "crede în tine",
+    "el": "πίστεψε στον εαυτό σου"
+  },
+  "legendes": {
+    "en": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "sr": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "hu": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "it": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "pt-BR": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "ro": "#niche #targetaudience #ferrari #nyc #moodboard",
+    "el": "#niche #targetaudience #ferrari #nyc #moodboard"
+  },
+  "musique": {
+    "titre": "Believe In Yourself",
+    "url": "https://www.tiktok.com/music/believe-in-yourself-7619589857283770369"
+  },
+  "images": {
+    "images/source/7716737296447376670/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 1
+    },
+    "images/source/7716737296447376670/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 2
+    },
+    "images/source/7716737296447376670/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 3
+    },
+    "images/source/7716737296447376670/4.jpg": {
+      "source": "sa slide 4",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 4
+    },
+    "images/source/7716737296447376670/5.jpg": {
+      "source": "sa slide 5",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 5
+    },
+    "images/source/7716737296447376670/6.jpg": {
+      "source": "sa slide 6",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 6
+    },
+    "images/source/7716737296447376670/7.jpg": {
+      "source": "sa slide 7",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 7
+    },
+    "images/source/7716737296447376670/8.jpg": {
+      "source": "sa slide 8",
+      "url": "https://www.tiktok.com/@arkutstudios/photo/7716737296447376670",
+      "slide": 8
+    },
+    "images/tableaux/kensett-lake-george.jpg": {
+      "source": "Lake George, John Frederick Kensett (1869), The Met, domaine public",
+      "met": "https://www.metmuseum.org/art/collection/search/11311"
+    }
+  },
+  "notes": "Remake de son post à 31,7 k vues (08/12), ses 8 slides au pixel près. Sa carte bleue à deux tons (slide 1) : son texte couvert de ses deux bleus exacts (aplats) et réécrit dans chaque langue à son style (Arimo étroite, blanche, justifiée). Son sous-titre (slide 5, David Lynch, célébrité permise) retiré sans IA (npm run fond) et réécrit. Sa slide 3 (Zermatt) devient la slide Artura : « Lake George » de Kensett (le Met, domaine public) avec « Training my eye, one painting a day with Artura. ». Nadal en 7.",
+  "slides": [
+    {
+      "image": "images/source/7716737296447376670/1.jpg",
+      "aplat": [
+        {
+          "couleur": "#0901f5",
+          "zone": [
+            0,
+            557,
+            1080,
+            672
+          ]
+        },
+        {
+          "couleur": "#211bf7",
+          "zone": [
+            0,
+            1229,
+            1080,
+            134
+          ]
+        }
+      ],
+      "texte": {
+        "style": "libre",
+        "police": "Arimo",
+        "couleur": "#ffffff",
+        "x": 110,
+        "taille": 150,
+        "etroit": 0.56,
+        "largeur": 857,
+        "interligne": 1.1,
+        "alignement": "justifie",
+        "textes": {
+          "en": "You must learn to enjoy life without needing an audience to see that you're enjoying your life.",
+          "sr": "Moraš da naučiš da uživaš u životu bez publike koja gleda kako uživaš u svom životu.",
+          "hu": "Meg kell tanulnod élvezni az életet anélkül, hogy közönség lássa, hogy élvezed.",
+          "it": "Devi imparare a goderti la vita senza bisogno di un pubblico che veda che te la stai godendo.",
+          "pt-BR": "Você precisa aprender a curtir a vida sem precisar de plateia pra ver que você está curtindo.",
+          "ro": "Trebuie să înveți să te bucuri de viață fără public care să vadă că te bucuri de ea.",
+          "el": "Πρέπει να μάθεις να απολαμβάνεις τη ζωή χωρίς κοινό να βλέπει ότι την απολαμβάνεις."
+        }
+      }
+    },
+    {
+      "image": "images/source/7716737296447376670/2.jpg"
+    },
+    {
+      "image": "images/source/7716737296447376670/3.jpg",
+      "artura": true,
+      "tableau": {
+        "src": "images/tableaux/kensett-lake-george.jpg",
+        "cadre": [
+          0.55,
+          0.5,
+          0.8
+        ]
+      },
+      "texte": {
+        "style": "sous-titre",
+        "textes": {
+          "en": "Training my eye, one painting a day with Artura.",
+          "sr": "Treniram oko, jedna slika dnevno uz Arturu.",
+          "hu": "Edzem a szemem, napi egy festmény az Arturával.",
+          "it": "Alleno l'occhio, un quadro al giorno con Artura.",
+          "pt-BR": "Treinando o olhar, uma pintura por dia com o Artura.",
+          "ro": "Îmi antrenez ochiul, un tablou pe zi cu Artura.",
+          "el": "Εκπαιδεύω το μάτι μου, έναν πίνακα την ημέρα με το Artura."
+        }
+      }
+    },
+    {
+      "image": "images/source/7716737296447376670/4.jpg"
+    },
+    {
+      "image": "images/source/7716737296447376670/5.jpg",
+      "effacer": {
+        "zone": [
+          355,
+          1180,
+          375,
+          90
+        ],
+        "seuil": 190,
+        "dilate": 4
+      },
+      "texte": {
+        "style": "sous-titre",
+        "taille": 37,
+        "y": 1259,
+        "textes": {
+          "en": "Find your own voice.\nBe true to that voice.",
+          "sr": "Pronađi svoj glas.\nBudi veran tom glasu.",
+          "hu": "Találd meg a saját hangod.\nLégy hű ehhez a hanghoz.",
+          "it": "Trova la tua voce.\nResta fedele a quella voce.",
+          "pt-BR": "Encontre a sua própria voz.\nSeja fiel a essa voz.",
+          "ro": "Găsește-ți propria voce.\nRămâi fidel acelei voci.",
+          "el": "Βρες τη δική σου φωνή.\nΜείνε πιστός σε αυτή τη φωνή."
+        }
+      },
+      "fond": "images/fond/7716737296447376670/5.jpg"
+    },
+    {
+      "image": "images/source/7716737296447376670/6.jpg"
+    },
+    {
+      "image": "images/source/7716737296447376670/7.jpg",
+      "flous": [
+        [
+          505,
+          888,
+          65,
+          42
+        ],
+        [
+          560,
+          1266,
+          58,
+          40
+        ]
+      ]
+    },
+    {
+      "image": "images/source/7716737296447376670/8.jpg"
+    }
+  ]
+}

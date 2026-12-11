@@ -1,0 +1,610 @@
+{
+ "fr": {
+  "mois": "février 2026",
+  "jours": [
+   "LUN",
+   "MAR",
+   "MER",
+   "JEU",
+   "VEN",
+   "SAM",
+   "DIM"
+  ],
+  "calories": "Calories",
+  "proteines": "Protéines",
+  "lipides": "Lipides",
+  "glucides": "Glucides",
+  "micronutriments": "Micronutriments",
+  "voir_tout": "Voir tout",
+  "calcium": "Calcium"
+ },
+ "en": {
+  "mois": "February 2026",
+  "jours": [
+   "MON",
+   "TUE",
+   "WED",
+   "THU",
+   "FRI",
+   "SAT",
+   "SUN"
+  ],
+  "calories": "Calories",
+  "proteines": "Protein",
+  "lipides": "Fat",
+  "glucides": "Carbs",
+  "micronutriments": "Micronutrients",
+  "voir_tout": "See all",
+  "calcium": "Calcium"
+ },
+ "de": {
+  "mois": "Februar 2026",
+  "jours": [
+   "MO",
+   "DI",
+   "MI",
+   "DO",
+   "FR",
+   "SA",
+   "SO"
+  ],
+  "calories": "Kalorien",
+  "proteines": "Protein",
+  "lipides": "Fett",
+  "glucides": "Kohlenhydrate",
+  "micronutriments": "Mikronährstoffe",
+  "voir_tout": "Alle",
+  "calcium": "Calcium"
+ },
+ "it": {
+  "mois": "febbraio 2026",
+  "jours": [
+   "LUN",
+   "MAR",
+   "MER",
+   "GIO",
+   "VEN",
+   "SAB",
+   "DOM"
+  ],
+  "calories": "Calorie",
+  "proteines": "Proteine",
+  "lipides": "Grassi",
+  "glucides": "Carboidrati",
+  "micronutriments": "Micronutrienti",
+  "voir_tout": "Vedi tutto",
+  "calcium": "Calcio"
+ },
+ "es": {
+  "mois": "febrero de 2026",
+  "jours": [
+   "LUN",
+   "MAR",
+   "MIÉ",
+   "JUE",
+   "VIE",
+   "SÁB",
+   "DOM"
+  ],
+  "calories": "Calorías",
+  "proteines": "Proteínas",
+  "lipides": "Grasas",
+  "glucides": "Carbohidratos",
+  "micronutriments": "Micronutrientes",
+  "voir_tout": "Ver todo",
+  "calcium": "Calcio"
+ },
+ "es-419": {
+  "mois": "febrero de 2026",
+  "jours": [
+   "LUN",
+   "MAR",
+   "MIÉ",
+   "JUE",
+   "VIE",
+   "SÁB",
+   "DOM"
+  ],
+  "calories": "Calorías",
+  "proteines": "Proteínas",
+  "lipides": "Grasas",
+  "glucides": "Carbohidratos",
+  "micronutriments": "Micronutrientes",
+  "voir_tout": "Ver todo",
+  "calcium": "Calcio"
+ },
+ "pt": {
+  "mois": "fevereiro de 2026",
+  "jours": [
+   "SEG",
+   "TER",
+   "QUA",
+   "QUI",
+   "SEX",
+   "SÁB",
+   "DOM"
+  ],
+  "calories": "Calorias",
+  "proteines": "Proteínas",
+  "lipides": "Gorduras",
+  "glucides": "Hidratos",
+  "micronutriments": "Micronutrientes",
+  "voir_tout": "Ver tudo",
+  "calcium": "Cálcio"
+ },
+ "pt-BR": {
+  "mois": "fevereiro de 2026",
+  "jours": [
+   "SEG",
+   "TER",
+   "QUA",
+   "QUI",
+   "SEX",
+   "SÁB",
+   "DOM"
+  ],
+  "calories": "Calorias",
+  "proteines": "Proteínas",
+  "lipides": "Gorduras",
+  "glucides": "Carboidratos",
+  "micronutriments": "Micronutrientes",
+  "voir_tout": "Ver tudo",
+  "calcium": "Cálcio"
+ },
+ "cs": {
+  "mois": "únor 2026",
+  "jours": [
+   "PO",
+   "ÚT",
+   "ST",
+   "ČT",
+   "PÁ",
+   "SO",
+   "NE"
+  ],
+  "calories": "Kalorie",
+  "proteines": "Bílkoviny",
+  "lipides": "Tuky",
+  "glucides": "Sacharidy",
+  "micronutriments": "Mikroživiny",
+  "voir_tout": "Vše",
+  "calcium": "Vápník"
+ },
+ "nl": {
+  "mois": "februari 2026",
+  "jours": [
+   "MA",
+   "DI",
+   "WO",
+   "DO",
+   "VR",
+   "ZA",
+   "ZO"
+  ],
+  "calories": "Calorieën",
+  "proteines": "Eiwitten",
+  "lipides": "Vetten",
+  "glucides": "Koolhydraten",
+  "micronutriments": "Micronutriënten",
+  "voir_tout": "Alles",
+  "calcium": "Calcium"
+ },
+ "el": {
+  "mois": "Φεβρουάριος 2026",
+  "jours": [
+   "ΔΕΥ",
+   "ΤΡΙ",
+   "ΤΕΤ",
+   "ΠΕΜ",
+   "ΠΑΡ",
+   "ΣΑΒ",
+   "ΚΥΡ"
+  ],
+  "calories": "Θερμίδες",
+  "proteines": "Πρωτεΐνες",
+  "lipides": "Λιπαρά",
+  "glucides": "Υδατάνθρακες",
+  "micronutriments": "Μικροθρεπτικά",
+  "voir_tout": "Όλα",
+  "calcium": "Ασβέστιο"
+ },
+ "hu": {
+  "mois": "2026. február",
+  "jours": [
+   "H",
+   "K",
+   "SZE",
+   "CS",
+   "P",
+   "SZO",
+   "V"
+  ],
+  "calories": "Kalória",
+  "proteines": "Fehérje",
+  "lipides": "Zsír",
+  "glucides": "Szénhidrát",
+  "micronutriments": "Mikrotápanyagok",
+  "voir_tout": "Mind",
+  "calcium": "Kalcium"
+ },
+ "pl": {
+  "mois": "luty 2026",
+  "jours": [
+   "PON",
+   "WT",
+   "ŚR",
+   "CZW",
+   "PT",
+   "SOB",
+   "NDZ"
+  ],
+  "calories": "Kalorie",
+  "proteines": "Białko",
+  "lipides": "Tłuszcze",
+  "glucides": "Węglowodany",
+  "micronutriments": "Mikroelementy",
+  "voir_tout": "Wszystkie",
+  "calcium": "Wapń"
+ },
+ "ro": {
+  "mois": "februarie 2026",
+  "jours": [
+   "LUN",
+   "MAR",
+   "MIE",
+   "JOI",
+   "VIN",
+   "SÂM",
+   "DUM"
+  ],
+  "calories": "Calorii",
+  "proteines": "Proteine",
+  "lipides": "Grăsimi",
+  "glucides": "Carbohidrați",
+  "micronutriments": "Micronutrienți",
+  "voir_tout": "Vezi tot",
+  "calcium": "Calciu"
+ },
+ "sv": {
+  "mois": "februari 2026",
+  "jours": [
+   "MÅN",
+   "TIS",
+   "ONS",
+   "TOR",
+   "FRE",
+   "LÖR",
+   "SÖN"
+  ],
+  "calories": "Kalorier",
+  "proteines": "Protein",
+  "lipides": "Fett",
+  "glucides": "Kolhydrater",
+  "micronutriments": "Mikronäringsämnen",
+  "voir_tout": "Visa alla",
+  "calcium": "Kalcium"
+ },
+ "tr": {
+  "mois": "Şubat 2026",
+  "jours": [
+   "PZT",
+   "SAL",
+   "ÇAR",
+   "PER",
+   "CUM",
+   "CMT",
+   "PAZ"
+  ],
+  "calories": "Kalori",
+  "proteines": "Protein",
+  "lipides": "Yağ",
+  "glucides": "Karbonhidrat",
+  "micronutriments": "Mikro besinler",
+  "voir_tout": "Tümü",
+  "calcium": "Kalsiyum"
+ },
+ "da": {
+  "mois": "februar 2026",
+  "jours": [
+   "MAN",
+   "TIR",
+   "ONS",
+   "TOR",
+   "FRE",
+   "LØR",
+   "SØN"
+  ],
+  "calories": "Kalorier",
+  "proteines": "Protein",
+  "lipides": "Fedt",
+  "glucides": "Kulhydrater",
+  "micronutriments": "Mikronæringsstoffer",
+  "voir_tout": "Se alle",
+  "calcium": "Calcium"
+ },
+ "no": {
+  "mois": "februar 2026",
+  "jours": [
+   "MAN",
+   "TIR",
+   "ONS",
+   "TOR",
+   "FRE",
+   "LØR",
+   "SØN"
+  ],
+  "calories": "Kalorier",
+  "proteines": "Protein",
+  "lipides": "Fett",
+  "glucides": "Karbohydrater",
+  "micronutriments": "Mikronæringsstoffer",
+  "voir_tout": "Se alle",
+  "calcium": "Kalsium"
+ },
+ "ru": {
+  "mois": "февраль 2026",
+  "jours": [
+   "ПН",
+   "ВТ",
+   "СР",
+   "ЧТ",
+   "ПТ",
+   "СБ",
+   "ВС"
+  ],
+  "calories": "Калории",
+  "proteines": "Белки",
+  "lipides": "Жиры",
+  "glucides": "Углеводы",
+  "micronutriments": "Микроэлементы",
+  "voir_tout": "Все",
+  "calcium": "Кальций"
+ },
+ "hr": {
+  "mois": "veljača 2026.",
+  "jours": [
+   "PON",
+   "UTO",
+   "SRI",
+   "ČET",
+   "PET",
+   "SUB",
+   "NED"
+  ],
+  "calories": "Kalorije",
+  "proteines": "Proteini",
+  "lipides": "Masti",
+  "glucides": "Ugljikohidrati",
+  "micronutriments": "Mikronutrijenti",
+  "voir_tout": "Sve",
+  "calcium": "Kalcij"
+ },
+ "sl": {
+  "mois": "februar 2026",
+  "jours": [
+   "PON",
+   "TOR",
+   "SRE",
+   "ČET",
+   "PET",
+   "SOB",
+   "NED"
+  ],
+  "calories": "Kalorije",
+  "proteines": "Beljakovine",
+  "lipides": "Maščobe",
+  "glucides": "Ogljikovi hidrati",
+  "micronutriments": "Mikrohranila",
+  "voir_tout": "Vse",
+  "calcium": "Kalcij"
+ },
+ "sk": {
+  "mois": "február 2026",
+  "jours": [
+   "PO",
+   "UT",
+   "ST",
+   "ŠT",
+   "PI",
+   "SO",
+   "NE"
+  ],
+  "calories": "Kalórie",
+  "proteines": "Bielkoviny",
+  "lipides": "Tuky",
+  "glucides": "Sacharidy",
+  "micronutriments": "Mikroživiny",
+  "voir_tout": "Všetko",
+  "calcium": "Vápnik"
+ },
+ "sr": {
+  "mois": "februar 2026.",
+  "jours": [
+   "PON",
+   "UTO",
+   "SRE",
+   "ČET",
+   "PET",
+   "SUB",
+   "NED"
+  ],
+  "calories": "Kalorije",
+  "proteines": "Proteini",
+  "lipides": "Masti",
+  "glucides": "Ugljeni hidrati",
+  "micronutriments": "Mikronutrijenti",
+  "voir_tout": "Sve",
+  "calcium": "Kalcijum"
+ },
+ "ar": {
+  "mois": "فبراير 2026",
+  "jours": [
+   "ن",
+   "ث",
+   "ر",
+   "خ",
+   "ج",
+   "س",
+   "ح"
+  ],
+  "calories": "سعرات",
+  "proteines": "بروتين",
+  "lipides": "دهون",
+  "glucides": "كربوهيدرات",
+  "micronutriments": "مغذيات دقيقة",
+  "voir_tout": "عرض الكل",
+  "calcium": "كالسيوم"
+ },
+ "he": {
+  "mois": "פברואר 2026",
+  "jours": [
+   "ב׳",
+   "ג׳",
+   "ד׳",
+   "ה׳",
+   "ו׳",
+   "ש׳",
+   "א׳"
+  ],
+  "calories": "קלוריות",
+  "proteines": "חלבון",
+  "lipides": "שומן",
+  "glucides": "פחמימות",
+  "micronutriments": "מיקרונוטריינטים",
+  "voir_tout": "הכול",
+  "calcium": "סידן"
+ },
+ "fi": {
+  "mois": "helmikuu 2026",
+  "jours": [
+   "MA",
+   "TI",
+   "KE",
+   "TO",
+   "PE",
+   "LA",
+   "SU"
+  ],
+  "calories": "Kalorit",
+  "proteines": "Proteiini",
+  "lipides": "Rasva",
+  "glucides": "Hiilihydraatit",
+  "micronutriments": "Mikroravinteet",
+  "voir_tout": "Kaikki",
+  "calcium": "Kalsium"
+ },
+ "et": {
+  "mois": "veebruar 2026",
+  "jours": [
+   "E",
+   "T",
+   "K",
+   "N",
+   "R",
+   "L",
+   "P"
+  ],
+  "calories": "Kalorid",
+  "proteines": "Valk",
+  "lipides": "Rasv",
+  "glucides": "Süsivesikud",
+  "micronutriments": "Mikrotoitained",
+  "voir_tout": "Kõik",
+  "calcium": "Kaltsium"
+ },
+ "bg": {
+  "mois": "февруари 2026",
+  "jours": [
+   "ПН",
+   "ВТ",
+   "СР",
+   "ЧТ",
+   "ПТ",
+   "СБ",
+   "НД"
+  ],
+  "calories": "Калории",
+  "proteines": "Протеини",
+  "lipides": "Мазнини",
+  "glucides": "Въглехидрати",
+  "micronutriments": "Микроелементи",
+  "voir_tout": "Всички",
+  "calcium": "Калций"
+ },
+ "lt": {
+  "mois": "2026 m. vasaris",
+  "jours": [
+   "PR",
+   "AN",
+   "TR",
+   "KT",
+   "PN",
+   "ŠT",
+   "SK"
+  ],
+  "calories": "Kalorijos",
+  "proteines": "Baltymai",
+  "lipides": "Riebalai",
+  "glucides": "Angliavandeniai",
+  "micronutriments": "Mikroelementai",
+  "voir_tout": "Visi",
+  "calcium": "Kalcis"
+ },
+ "lv": {
+  "mois": "februāris 2026",
+  "jours": [
+   "PR",
+   "OT",
+   "TR",
+   "CE",
+   "PK",
+   "SE",
+   "SV"
+  ],
+  "calories": "Kalorijas",
+  "proteines": "Olbaltumvielas",
+  "lipides": "Tauki",
+  "glucides": "Ogļhidrāti",
+  "micronutriments": "Mikroelementi",
+  "voir_tout": "Visi",
+  "calcium": "Kalcijs"
+ },
+ "ja": {
+  "mois": "2026年2月",
+  "jours": [
+   "月",
+   "火",
+   "水",
+   "木",
+   "金",
+   "土",
+   "日"
+  ],
+  "calories": "カロリー",
+  "proteines": "たんぱく質",
+  "lipides": "脂質",
+  "glucides": "炭水化物",
+  "micronutriments": "微量栄養素",
+  "voir_tout": "すべて",
+  "calcium": "カルシウム"
+ },
+ "ko": {
+  "mois": "2026년 2월",
+  "jours": [
+   "월",
+   "화",
+   "수",
+   "목",
+   "금",
+   "토",
+   "일"
+  ],
+  "calories": "칼로리",
+  "proteines": "단백질",
+  "lipides": "지방",
+  "glucides": "탄수화물",
+  "micronutriments": "미량영양소",
+  "voir_tout": "전체",
+  "calcium": "칼슘"
+ }
+}

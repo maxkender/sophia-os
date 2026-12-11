@@ -22,6 +22,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
 import { POLICE } from "./polices.ts";
+import { rendreNeuro } from "./neuro.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -87,6 +88,9 @@ export function numero(post: Post, s: Slide): string {
 
 export function textesSlide(post: Post, s: Slide, langue: string): string {
   const c = contenu<Record<string, unknown>>(s, langue);
+  if ((post as Post & { format?: string }).format === "neuro") {
+    return Object.values(c).flatMap((v) => (Array.isArray(v) ? v : [v])).join(" — ");
+  }
   if (s.type === "couverture") {
     const t = c as TexteCouverture;
     return [t.titre.replace(/\n/g, " "), t.sous_titre].filter(Boolean).join(" — ");
@@ -309,6 +313,7 @@ function fin(ctx: Ctx, c: TexteFin) {
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  if ((post as Post & { format?: string }).format === "neuro") return rendreNeuro(post, s, langue);
   const canvas = createCanvas(L, H);
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = FOND;

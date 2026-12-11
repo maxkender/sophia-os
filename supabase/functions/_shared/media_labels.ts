@@ -23,6 +23,34 @@ export async function attacherLabelsAuMedia(
 }
 
 /**
+ * 11/12 : une image « propre » dont la description (caption) parle de texte n'est pas une photo : page de livre,
+ * poème, citation, carré de couleur avec du texte, capture d'un post… Le nettoyage n'efface pas toujours le petit
+ * texte et son contrôle peut le rater : ces images ne remplacent jamais une slide. Même liste en SQL dans
+ * `fin_app_photo_choisir` (1086).
+ */
+const CAPTION_TEXTE = new RegExp(
+  [
+    "\\b(text|texts|textual|words?|wording|lettering|written|handwritten|typed|typography|fonts?|poems?|poetry|",
+    "quotes?|quotations?|paragraphs?|slides?|captions?|messages?|tweets?|documents?|reads|says|graphics?|posters?|",
+    "screenshots?|infographics?)\\b",
+    "|\\bpages? (from|of)\\b",
+    "|\\b(instagram|tiktok|twitter|facebook|social media)\\b",
+    "|\\b(black|white|blue|red|pink|green|brown|beige|grey|gray) (square|background) with\\b",
+  ].join(""),
+  "i",
+);
+
+/** La description d'une image dit qu'elle montre du texte (sans description : rien à dire). */
+export function captionAvecTexte(caption: string | null | undefined): boolean {
+  return Boolean(caption) && CAPTION_TEXTE.test(caption as string);
+}
+
+/** Les médias candidats, sans ceux dont la description montre du texte. */
+function sansTexte<T extends { caption?: unknown }>(medias: T[] | null | undefined): T[] {
+  return (medias ?? []).filter((m) => !captionAvecTexte(m.caption as string | null));
+}
+
+/**
  * Choisit un visuel propre (sans texte) partageant au moins un label du contenu,
  * hors médias déjà utilisés dans la structure. Prefers least-used.
  */
@@ -56,13 +84,13 @@ export async function mediaPropreMemeLabel(
     if (candidats.length > 0) {
       const { data: medias } = await supabase
         .from("media_library")
-        .select("id, url, used_count")
+        .select("id, url, used_count, caption")
         .in("id", candidats)
         .eq("texte_restant", false)
         .like("storage_path", "propre/%")
         .order("used_count", { ascending: true })
-        .limit(30);
-      const pick = (medias ?? [])[0];
+        .limit(60);
+      const pick = sansTexte(medias)[0];
       if (pick) {
         await supabase
           .from("media_library")
@@ -85,13 +113,13 @@ export async function mediaPropreMemeLabel(
     if (contenuIds.length > 0) {
       const { data: medias } = await supabase
         .from("media_library")
-        .select("id, url, used_count")
+        .select("id, url, used_count, caption")
         .in("contenu_id", contenuIds)
         .eq("texte_restant", false)
         .like("storage_path", "propre/%")
         .order("used_count", { ascending: true })
-        .limit(30);
-      const pick = (medias ?? []).find((m) => !exclus.has(m.id as string));
+        .limit(60);
+      const pick = sansTexte(medias).find((m) => !exclus.has(m.id as string));
       if (pick) {
         await supabase
           .from("media_library")
@@ -106,14 +134,14 @@ export async function mediaPropreMemeLabel(
   if (opts.compteReferenceId) {
     const { data: medias } = await supabase
       .from("media_library")
-      .select("id, url, used_count")
+      .select("id, url, used_count, caption")
       .eq("compte_reference_id", opts.compteReferenceId)
       .neq("contenu_id", opts.contenuId)
       .eq("texte_restant", false)
       .like("storage_path", "propre/%")
       .order("used_count", { ascending: true })
-      .limit(30);
-    const pick = (medias ?? []).find((m) => !exclus.has(m.id as string));
+      .limit(60);
+    const pick = sansTexte(medias).find((m) => !exclus.has(m.id as string));
     if (pick) {
       await supabase
         .from("media_library")

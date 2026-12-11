@@ -17,6 +17,14 @@ export interface PreuveApify {
   erreur?: string | null;
 }
 
+export interface OrigineVendredi {
+  poster_id: string;
+  type: "stop" | "fiche" | "kill_sans_paie";
+  motif: string | null;
+  quand: string | null;
+  par: string | null;
+}
+
 export interface LigneVendredi {
   id: string;
   lundi: string;
@@ -59,6 +67,8 @@ export interface LigneVendredi {
     max28?: number | null;
   };
   reponse: { texte: string; classe: string | null; cree_at: string } | null;
+  /** 11/12 (1088) : d'où vient l'arrêt, s'il ne vient pas du moteur : STOP du posteur, fiche, kill sans paie. */
+  origines?: OrigineVendredi[];
   calcule_at: string;
   execution_statut: string | null;
   execution_detail: string | null;
@@ -74,7 +84,13 @@ export async function lireVendredi(lundi: string): Promise<LigneVendredi[]> {
     lignes.push(...((data ?? []) as LigneVendredi[]));
     if ((data ?? []).length < 500) break;
   }
-  return lignes;
+  // 11/12 (Max) : les inactifs (arrêtés à part par les inactifs automatiques) ne sont pas montrés ici.
+  const montrees = lignes.filter((l) => l.categorie !== "inactif");
+  const { data: orig, error: eOrig } = await supabase.rpc("vendredi_origines", { p_lundi: lundi });
+  if (eOrig) throw eOrig;
+  const parPosteur = new Map<string, OrigineVendredi[]>();
+  for (const o of (orig ?? []) as OrigineVendredi[]) parPosteur.set(o.poster_id, [...(parPosteur.get(o.poster_id) ?? []), o]);
+  return montrees.map((l) => ({ ...l, origines: parPosteur.get(l.poster_id) ?? [] }));
 }
 
 /** null : revenir à la proposition du moteur. */

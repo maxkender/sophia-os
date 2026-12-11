@@ -1,0 +1,670 @@
+{
+ "id": "bm-031",
+ "source": {
+  "url": "https://www.tiktok.com/@katana_959/photo/7712743670721580294",
+  "vues": 81600,
+  "publie_le": "2026-11-27",
+  "accroche": "High Testosterone Diet / Deep Sleep Diet"
+ },
+ "titre": {
+  "en": "sleep food tierlist for deep sleep",
+  "it": "tierlist cibo e sonno per dormire meglio",
+  "hu": "alvás étel tierlist a mély alvásért",
+  "sr": "tierlista hrane za dubok san",
+  "ro": "tierlist mâncare pentru somn profund",
+  "de": "schlafessen tierlist für tiefen schlaf",
+  "tr": "derin uyku için yemek tier listesi"
+ },
+ "legendes": {
+  "en": "what do you eat before bed? 🥝 #sleep #health #biohacking #nutrition #wellness",
+  "it": "cosa mangi prima di dormire? 🥝 #sonno #salute #biohacking #nutrizione #benessere",
+  "hu": "mit eszel lefekvés előtt? 🥝 #alvás #egészség #biohacking #táplálkozás #wellness",
+  "sr": "šta jedeš pre spavanja? 🥝 #san #zdravlje #biohacking #ishrana #wellness",
+  "ro": "ce mănânci înainte de culcare? 🥝 #somn #sănătate #biohacking #nutriție #wellness",
+  "de": "was isst du vor dem schlafen? 🥝 #schlaf #gesundheit #biohacking #ernährung #wellness",
+  "tr": "yatmadan önce ne yiyorsun? 🥝 #uyku #sağlık #biohacking #beslenme #wellness"
+ },
+ "musique": {
+  "titre": "Becha (Sped Up)",
+  "url": "https://www.tiktok.com/music/Becha-Sped-Up-7680166793501575185"
+ },
+ "notes": "Remake du 11/12 (règle du 09/12) du post prouvé de @katana_959 7712743670721580294 (81,6 k vues, 27/11), 4e compte modèle. Son post a deux collages blancs : « High Testosterone Diet » et « Deep Sleep Diet » (cerises, kiwi, noix, saumon, graines de courge, chocolat noir, lait cru, miel, bananes, camomille, amandes). La moitié testostérone (hormones) est laissée de côté (rien de médical) ; la moitié sommeil est refaite au gabarit exact de @thebiomechanic, en tier list F→S de ce qu'on mange le soir. Pas de type_bleo : remake, le lien du post en source. Élément Calyra (slide 8, A tier) « A Balanced Dinner » : photo de repas de la banque, sans logo, l'appli nommée une fois avec le mot appli, calories et protéines estimées. Le lait cru de son post n'est pas repris (risque sanitaire). Faits : caféine prise 6 h avant le coucher, plus d'une heure de sommeil en moins (Drake et al., J Clin Sleep Med 2013) ; moins de fibres et plus de sucre, sommeil plus léger, moins de sommeil lent profond et plus d'éveils (St-Onge et al., J Clin Sleep Med 2016) ; chocolat noir 70-85 %, ~23 mg de caféine pour 28 g (USDA FoodData Central), thé vert ~20-30 mg par tasse ; pas d'étude solide sur le lait chaud ou le miel au coucher chez l'adulte ; miel ~64 kcal par cuillère à soupe (USDA) ; extrait de camomille 4 semaines, meilleure qualité de sommeil chez des personnes âgées (Adib-Hajbaghery & Mousavi, Complement Ther Med 2017) ; jus de cerise acidulée 7 jours, mélatonine urinaire en hausse et temps de sommeil allongé (Howatson et al., Eur J Nutr 2012) ; deux kiwis une heure avant le coucher pendant 4 semaines, endormissement 35,4 % plus rapide et temps de sommeil +13,4 % (Lin et al., Asia Pac J Clin Nutr 2011). Rien de médical, aucun chiffre promis.",
+ "slides": [
+  {
+   "type": "couverture",
+   "icone": "images/dessins/tete.png",
+   "dessin": "images/dessins/sommeil.jpg",
+   "en": {
+    "lignes": [
+     "Sleep Food Tierlist",
+     "For *Deep* Sleep"
+    ],
+    "note": "(Science based)"
+   },
+   "it": {
+    "lignes": [
+     "Tierlist Cibo e Sonno",
+     "Sonno *Profondo*"
+    ],
+    "note": "(Basata sulla scienza)"
+   },
+   "hu": {
+    "lignes": [
+     "Alvás Étel Tierlist",
+     "A *Mély* Alvásért"
+    ],
+    "note": "(Tudományosan megalapozva)"
+   },
+   "sr": {
+    "lignes": [
+     "Tierlista Hrane",
+     "Za *Dubok* San"
+    ],
+    "note": "(Naučno zasnovano)"
+   },
+   "ro": {
+    "lignes": [
+     "Tierlist Hrană Somn",
+     "Somn *Profund*"
+    ],
+    "note": "(Bazat pe știință)"
+   },
+   "de": {
+    "lignes": [
+     "Schlafessen Tierlist",
+     "Für *Tiefen* Schlaf"
+    ],
+    "note": "(Wissenschaftlich belegt)"
+   },
+   "tr": {
+    "lignes": [
+     "Uyku Yemek Tierlist",
+     "*Derin* Uyku İçin"
+    ],
+    "note": "(Bilime dayalı)"
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-cafe.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "F",
+    "nom": "Coffee After 2 PM",
+    "paragraphes": [
+     "In a sleep-lab study, caffeine taken 6 hours before bed still cut more than an hour of sleep.",
+     "Caffeine stays in your body for hours. Keep your coffee for the morning."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Caffè Dopo le 14",
+    "paragraphes": [
+     "In uno studio in laboratorio del sonno, la caffeina presa 6 ore prima di dormire tagliava comunque più di un'ora di sonno.",
+     "La caffeina resta nel corpo per ore. Tieni il caffè per la mattina."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Kávé Délután 2 Után",
+    "paragraphes": [
+     "Egy alváslaboros vizsgálatban a lefekvés előtt 6 órával bevitt koffein is több mint egy órát vett el az alvásból.",
+     "A koffein órákig a szervezetedben marad. A kávét tartsd meg reggelre."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Kafa Posle 14h",
+    "paragraphes": [
+     "U studiji u laboratoriji za san, kofein unet 6 sati pre spavanja i dalje je oduzimao više od sat vremena sna.",
+     "Kofein ostaje u telu satima. Kafu ostavi za jutro."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Cafea După Ora 14",
+    "paragraphes": [
+     "Într-un studiu de laborator al somnului, cofeina luată cu 6 ore înainte de culcare tot a tăiat peste o oră de somn.",
+     "Cofeina rămâne în corp ore întregi. Păstrează cafeaua pentru dimineață."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Kaffee Nach 14 Uhr",
+    "paragraphes": [
+     "In einer Schlaflabor-Studie kostete Koffein, 6 Stunden vor dem Schlafen getrunken, immer noch über eine Stunde Schlaf.",
+     "Koffein bleibt stundenlang im Körper. Heb dir den Kaffee für den Morgen auf."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Öğleden Sonra 2'den Sonra Kahve",
+    "paragraphes": [
+     "Bir uyku laboratuvarı çalışmasında yatmadan 6 saat önce alınan kafein bile bir saatten fazla uykuyu götürdü.",
+     "Kafein saatlerce vücudunda kalır. Kahveni sabaha sakla."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-cookies.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "F",
+    "nom": "Sugary Late-Night Snacks",
+    "paragraphes": [
+     "In a 2016 study, days with less fibre and more sugar led to lighter sleep, less deep sleep and more wake-ups during the night.",
+     "Hungry late? Go for something small and simple instead."
+    ]
+   },
+   "it": {
+    "tier": "F",
+    "nom": "Snack Zuccherati a Tarda Sera",
+    "paragraphes": [
+     "In uno studio del 2016, i giorni con meno fibre e più zucchero portavano a un sonno più leggero, meno sonno profondo e più risvegli.",
+     "Fame a tarda sera? Scegli qualcosa di piccolo e semplice."
+    ]
+   },
+   "hu": {
+    "tier": "F",
+    "nom": "Késő Esti Édes Nassolás",
+    "paragraphes": [
+     "Egy 2016-os vizsgálatban a kevesebb rosttal és több cukorral járó napokat könnyebb alvás, kevesebb mélyalvás és több éjszakai ébredés követte.",
+     "Késő este éhes vagy? Inkább valami kicsit és egyszerűt egyél."
+    ]
+   },
+   "sr": {
+    "tier": "F",
+    "nom": "Slatke Grickalice Kasno Uveče",
+    "paragraphes": [
+     "U studiji iz 2016, dani sa manje vlakana i više šećera doneli su plići san, manje dubokog sna i više buđenja tokom noći.",
+     "Gladan si kasno? Izaberi nešto malo i jednostavno."
+    ]
+   },
+   "ro": {
+    "tier": "F",
+    "nom": "Gustări Dulci Noaptea Târziu",
+    "paragraphes": [
+     "Într-un studiu din 2016, zilele cu mai puține fibre și mai mult zahăr au adus un somn mai ușor, mai puțin somn profund și mai multe treziri.",
+     "Ți-e foame seara târziu? Alege ceva mic și simplu."
+    ]
+   },
+   "de": {
+    "tier": "F",
+    "nom": "Süße Snacks Spät Abends",
+    "paragraphes": [
+     "In einer Studie von 2016 führten Tage mit weniger Ballaststoffen und mehr Zucker zu leichterem Schlaf, weniger Tiefschlaf und mehr Aufwachen in der Nacht.",
+     "Spät noch Hunger? Nimm lieber etwas Kleines und Einfaches."
+    ]
+   },
+   "tr": {
+    "tier": "F",
+    "nom": "Gece Geç Saatte Şekerli Atıştırmalık",
+    "paragraphes": [
+     "2016'daki bir çalışmada daha az lif ve daha fazla şeker içeren günler daha hafif uyku, daha az derin uyku ve gece daha çok uyanmayla sonuçlandı.",
+     "Gece geç saatte acıktın mı? Küçük ve sade bir şey seç."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-chocolat.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "D",
+    "nom": "Dark Chocolate At Night",
+    "paragraphes": [
+     "Dark chocolate has caffeine too: a 30 g piece of 70 % dark has about as much as a cup of green tea.",
+     "Enjoy it after lunch instead of in bed."
+    ]
+   },
+   "it": {
+    "tier": "D",
+    "nom": "Cioccolato Fondente la Sera",
+    "paragraphes": [
+     "Anche il cioccolato fondente ha caffeina: un pezzo da 30 g al 70 % ne ha più o meno quanto una tazza di tè verde.",
+     "Goditelo dopo pranzo invece che a letto."
+    ]
+   },
+   "hu": {
+    "tier": "D",
+    "nom": "Étcsokoládé Este",
+    "paragraphes": [
+     "Az étcsokiban is van koffein: egy 30 g-os 70 %-os darabban nagyjából annyi, mint egy csésze zöld teában.",
+     "Ebéd után edd, ne az ágyban."
+    ]
+   },
+   "sr": {
+    "tier": "D",
+    "nom": "Crna Čokolada Uveče",
+    "paragraphes": [
+     "I crna čokolada ima kofein: komad od 30 g sa 70 % kakaa ima otprilike koliko i šolja zelenog čaja.",
+     "Uživaj u njoj posle ručka, a ne u krevetu."
+    ]
+   },
+   "ro": {
+    "tier": "D",
+    "nom": "Ciocolată Neagră Seara",
+    "paragraphes": [
+     "Și ciocolata neagră are cofeină: o bucată de 30 g cu 70 % cacao are cam cât o cană de ceai verde.",
+     "Bucură-te de ea după prânz, nu în pat."
+    ]
+   },
+   "de": {
+    "tier": "D",
+    "nom": "Zartbitterschokolade Am Abend",
+    "paragraphes": [
+     "Auch Zartbitterschokolade hat Koffein: 30 g mit 70 % Kakao enthalten ungefähr so viel wie eine Tasse grüner Tee.",
+     "Genieß sie lieber nach dem Mittagessen als im Bett."
+    ]
+   },
+   "tr": {
+    "tier": "D",
+    "nom": "Gece Bitter Çikolata",
+    "paragraphes": [
+     "Bitter çikolatada da kafein var: %70 kakaolu 30 g'lık bir parçada aşağı yukarı bir fincan yeşil çay kadar bulunur.",
+     "Yatakta değil, öğle yemeğinden sonra keyfini çıkar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-lait.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "C",
+    "nom": "Warm Milk",
+    "paragraphes": [
+     "Milk contains tryptophan, but no strong study shows that a glass of warm milk makes you fall asleep faster.",
+     "The calm ritual is what helps most. If it relaxes you, keep it."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Latte Caldo",
+    "paragraphes": [
+     "Il latte contiene triptofano, ma nessuno studio solido mostra che un bicchiere di latte caldo ti faccia addormentare prima.",
+     "È il rituale tranquillo che aiuta di più. Se ti rilassa, tienilo."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Meleg Tej",
+    "paragraphes": [
+     "A tejben van triptofán, de egyetlen erős vizsgálat sem mutatja, hogy egy pohár meleg tejtől gyorsabban elalszol.",
+     "A nyugodt rituálé segít a legtöbbet. Ha ellazít, maradjon."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Toplo Mleko",
+    "paragraphes": [
+     "Mleko sadrži triptofan, ali nijedna ozbiljna studija ne pokazuje da te čaša toplog mleka brže uspava.",
+     "Najviše pomaže miran ritual. Ako te opušta, zadrži ga."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Lapte Cald",
+    "paragraphes": [
+     "Laptele conține triptofan, dar niciun studiu solid nu arată că un pahar de lapte cald te face să adormi mai repede.",
+     "Ritualul liniștit ajută cel mai mult. Dacă te relaxează, păstrează-l."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Warme Milch",
+    "paragraphes": [
+     "Milch enthält Tryptophan, aber keine belastbare Studie zeigt, dass ein Glas warme Milch dich schneller einschlafen lässt.",
+     "Am meisten hilft das ruhige Ritual. Wenn es dich entspannt, behalt es."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Ilık Süt",
+    "paragraphes": [
+     "Süt triptofan içerir ama hiçbir sağlam çalışma bir bardak ılık sütün daha hızlı uyutduğunu göstermiyor.",
+     "En çok işe yarayan sakin ritüeldir. Seni rahatlatıyorsa devam et."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-miel.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "C",
+    "nom": "Honey Before Bed",
+    "paragraphes": [
+     "Honey before bed is all over the internet, but there's no solid study in adults showing it improves sleep.",
+     "It's still sugar: one tablespoon is about 60 kcal."
+    ]
+   },
+   "it": {
+    "tier": "C",
+    "nom": "Miele Prima di Dormire",
+    "paragraphes": [
+     "Il miele prima di dormire è ovunque online, ma non c'è nessuno studio solido sugli adulti che mostri che migliora il sonno.",
+     "Resta zucchero: un cucchiaio sono circa 60 kcal."
+    ]
+   },
+   "hu": {
+    "tier": "C",
+    "nom": "Méz Lefekvés Előtt",
+    "paragraphes": [
+     "A lefekvés előtti méz mindenhol ott van a neten, de nincs olyan erős vizsgálat felnőtteken, amely szerint javítaná az alvást.",
+     "Attól még cukor: egy evőkanál kb. 60 kcal."
+    ]
+   },
+   "sr": {
+    "tier": "C",
+    "nom": "Med Pre Spavanja",
+    "paragraphes": [
+     "Med pre spavanja je svuda na internetu, ali nema ozbiljne studije na odraslima koja pokazuje da poboljšava san.",
+     "I dalje je šećer: jedna kašika ima oko 60 kcal."
+    ]
+   },
+   "ro": {
+    "tier": "C",
+    "nom": "Miere Înainte de Culcare",
+    "paragraphes": [
+     "Mierea înainte de culcare e peste tot pe internet, dar nu există un studiu solid pe adulți care să arate că îmbunătățește somnul.",
+     "Tot zahăr rămâne: o lingură are cam 60 kcal."
+    ]
+   },
+   "de": {
+    "tier": "C",
+    "nom": "Honig Vor Dem Schlafen",
+    "paragraphes": [
+     "Honig vor dem Schlafen ist überall im Netz, aber keine belastbare Studie an Erwachsenen zeigt, dass er den Schlaf verbessert.",
+     "Es bleibt Zucker: Ein Esslöffel hat etwa 60 kcal."
+    ]
+   },
+   "tr": {
+    "tier": "C",
+    "nom": "Yatmadan Önce Bal",
+    "paragraphes": [
+     "Yatmadan önce bal internette her yerde, ama yetişkinlerde uykuyu iyileştirdiğini gösteren sağlam bir çalışma yok.",
+     "Yine de şeker: bir yemek kaşığı yaklaşık 60 kcal."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-camomille.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "B",
+    "nom": "Chamomile Tea",
+    "paragraphes": [
+     "In a small 2017 trial, older adults who took chamomile for 4 weeks reported better sleep quality than those who didn't.",
+     "A warm cup with no caffeine is also an easy signal that the day is over."
+    ]
+   },
+   "it": {
+    "tier": "B",
+    "nom": "Tisana alla Camomilla",
+    "paragraphes": [
+     "In un piccolo studio del 2017, gli anziani che hanno preso camomilla per 4 settimane hanno riferito un sonno migliore di chi non l'aveva presa.",
+     "Una tazza calda e senza caffeina è anche un segnale semplice che la giornata è finita."
+    ]
+   },
+   "hu": {
+    "tier": "B",
+    "nom": "Kamillatea",
+    "paragraphes": [
+     "Egy kis 2017-es vizsgálatban azok az idősebb felnőttek, akik 4 hétig kamillát kaptak, jobb alvásminőségről számoltak be, mint akik nem.",
+     "Egy meleg, koffeinmentes csésze egyben egyszerű jel is, hogy vége a napnak."
+    ]
+   },
+   "sr": {
+    "tier": "B",
+    "nom": "Čaj od Kamilice",
+    "paragraphes": [
+     "U maloj studiji iz 2017, stariji odrasli koji su 4 nedelje uzimali kamilicu prijavili su bolji kvalitet sna od onih koji nisu.",
+     "Topla šolja bez kofeina je i jednostavan znak da je dan gotov."
+    ]
+   },
+   "ro": {
+    "tier": "B",
+    "nom": "Ceai de Mușețel",
+    "paragraphes": [
+     "Într-un mic studiu din 2017, vârstnicii care au luat mușețel 4 săptămâni au raportat un somn mai bun decât cei care nu au luat.",
+     "O cană caldă, fără cofeină, e și un semnal simplu că ziua s-a terminat."
+    ]
+   },
+   "de": {
+    "tier": "B",
+    "nom": "Kamillentee",
+    "paragraphes": [
+     "In einer kleinen Studie von 2017 berichteten ältere Erwachsene, die 4 Wochen lang Kamille nahmen, von besserem Schlaf als die ohne.",
+     "Eine warme, koffeinfreie Tasse ist auch ein einfaches Signal, dass der Tag vorbei ist."
+    ]
+   },
+   "tr": {
+    "tier": "B",
+    "nom": "Papatya Çayı",
+    "paragraphes": [
+     "2017'deki küçük bir çalışmada 4 hafta papatya alan yaşlı yetişkinler, almayanlara göre daha iyi uyku kalitesi bildirdi.",
+     "Sıcak, kafeinsiz bir fincan aynı zamanda günün bittiğine dair kolay bir işarettir."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-cerises.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "Tart Cherries",
+    "paragraphes": [
+     "In a 2012 trial, adults who drank tart cherry juice for a week had more melatonin in their body and slept longer.",
+     "Tart cherries are one of the few foods with natural melatonin. A small glass in the evening is enough."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Amarene",
+    "paragraphes": [
+     "In uno studio del 2012, gli adulti che hanno bevuto succo di amarene per una settimana avevano più melatonina nel corpo e dormivano di più.",
+     "Le amarene sono tra i pochi cibi con melatonina naturale. Basta un bicchierino la sera."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Meggy",
+    "paragraphes": [
+     "Egy 2012-es vizsgálatban azoknak a felnőtteknek, akik egy hétig meggylevet ittak, több melatonin volt a szervezetükben, és tovább aludtak.",
+     "A meggy azon kevés étel egyike, amelyben természetes melatonin van. Este egy kis pohár elég."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Višnje",
+    "paragraphes": [
+     "U studiji iz 2012, odrasli koji su nedelju dana pili sok od višnje imali su više melatonina u telu i duže su spavali.",
+     "Višnje su jedna od retkih namirnica sa prirodnim melatoninom. Dovoljna je mala čaša uveče."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "Vișine",
+    "paragraphes": [
+     "Într-un studiu din 2012, adulții care au băut suc de vișine o săptămână aveau mai multă melatonină în corp și dormeau mai mult.",
+     "Vișinele sunt printre puținele alimente cu melatonină naturală. Ajunge un pahar mic seara."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Sauerkirschen",
+    "paragraphes": [
+     "In einer Studie von 2012 hatten Erwachsene, die eine Woche lang Sauerkirschsaft tranken, mehr Melatonin im Körper und schliefen länger.",
+     "Sauerkirschen gehören zu den wenigen Lebensmitteln mit natürlichem Melatonin. Ein kleines Glas am Abend reicht."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Vişne",
+    "paragraphes": [
+     "2012'deki bir çalışmada bir hafta vişne suyu içen yetişkinlerin vücudunda daha fazla melatonin vardı ve daha uzun uyudular.",
+     "Vişne, doğal melatonin içeren az sayıdaki besinden biridir. Akşam küçük bir bardak yeter."
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/so-diner.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "format": "carre",
+   "en": {
+    "tier": "A",
+    "nom": "A Balanced Dinner",
+    "paragraphes": [
+     "The same 2016 study found that eating more fibre went with more deep sleep, so a dinner with vegetables and protein sets you up better than a sugary one.",
+     "I log my dinner with the Calyra app: one photo and it estimates around 550 kcal and 35 g of protein, enough to keep me full till morning."
+    ]
+   },
+   "it": {
+    "tier": "A",
+    "nom": "Una Cena Bilanciata",
+    "paragraphes": [
+     "Lo stesso studio del 2016 ha visto che più fibre andavano con più sonno profondo, quindi una cena con verdure e proteine ti prepara meglio di una zuccherata.",
+     "Registro la cena con l'app Calyra: una foto e stima circa 550 kcal e 35 g di proteine, abbastanza per restare sazio fino al mattino."
+    ]
+   },
+   "hu": {
+    "tier": "A",
+    "nom": "Kiegyensúlyozott Vacsora",
+    "paragraphes": [
+     "Ugyanez a 2016-os vizsgálat azt találta, hogy a több rost több mélyalvással járt, így egy zöldséges, fehérjés vacsora jobban felkészít, mint egy cukros.",
+     "A vacsorámat a Calyra alkalmazással rögzítem: egy fotó, és kb. 550 kcal-ra és 35 g fehérjére becsüli, ami reggelig jóllakottan tart."
+    ]
+   },
+   "sr": {
+    "tier": "A",
+    "nom": "Uravnotežena Večera",
+    "paragraphes": [
+     "Ista studija iz 2016. pokazala je da više vlakana ide uz više dubokog sna, pa te večera sa povrćem i proteinima bolje priprema od slatke.",
+     "Beležim večeru aplikacijom Calyra: jedna slika i proceni oko 550 kcal i 35 g proteina, dovoljno da budem sit do jutra."
+    ]
+   },
+   "ro": {
+    "tier": "A",
+    "nom": "O Cină Echilibrată",
+    "paragraphes": [
+     "Același studiu din 2016 a arătat că mai multe fibre merg cu mai mult somn profund, deci o cină cu legume și proteine te pregătește mai bine decât una dulce.",
+     "Îmi notez cina cu aplicația Calyra: o poză și estimează cam 550 kcal și 35 g de proteine, destul cât să fiu sătul până dimineața."
+    ]
+   },
+   "de": {
+    "tier": "A",
+    "nom": "Ein Ausgewogenes Abendessen",
+    "paragraphes": [
+     "Dieselbe Studie von 2016 fand, dass mehr Ballaststoffe mit mehr Tiefschlaf einhergingen, also bereitet dich ein Abendessen mit Gemüse und Eiweiß besser vor als ein süßes.",
+     "Ich erfasse mein Abendessen mit der Calyra-App: ein Foto, sie schätzt rund 550 kcal und 35 g Eiweiß, genug, um bis morgens satt zu bleiben."
+    ]
+   },
+   "tr": {
+    "tier": "A",
+    "nom": "Dengeli Bir Akşam Yemeği",
+    "paragraphes": [
+     "Aynı 2016 çalışması daha fazla lifin daha fazla derin uykuyla birlikte gittiğini buldu; yani sebzeli ve proteinli bir akşam yemeği seni şekerli olandan daha iyi hazırlar.",
+     "Akşam yemeğimi Calyra uygulamasıyla kaydederim: bir fotoğraf, yaklaşık 550 kcal ve 35 g protein tahmin eder, sabaha kadar tok tutar."
+    ]
+   }
+  },
+  {
+   "type": "tier",
+   "photo": "images/banque/so-kiwi.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "tier": "S",
+    "nom": "Two Kiwis Before Bed",
+    "paragraphes": [
+     "In a 4-week study, adults who ate two kiwis an hour before bed fell asleep 35 % faster and slept 13 % longer.",
+     "Kiwis are rich in serotonin and antioxidants, and they make an easy evening snack."
+    ]
+   },
+   "it": {
+    "tier": "S",
+    "nom": "Due Kiwi Prima di Dormire",
+    "paragraphes": [
+     "In uno studio di 4 settimane, gli adulti che mangiavano due kiwi un'ora prima di dormire si addormentavano il 35 % più in fretta e dormivano il 13 % in più.",
+     "I kiwi sono ricchi di serotonina e antiossidanti, e sono uno spuntino serale facile."
+    ]
+   },
+   "hu": {
+    "tier": "S",
+    "nom": "Két Kivi Lefekvés Előtt",
+    "paragraphes": [
+     "Egy 4 hetes vizsgálatban azok a felnőttek, akik lefekvés előtt egy órával két kivit ettek, 35 %-kal gyorsabban aludtak el, és 13 %-kal tovább aludtak.",
+     "A kivi gazdag szerotoninban és antioxidánsokban, és könnyű esti nasi."
+    ]
+   },
+   "sr": {
+    "tier": "S",
+    "nom": "Dva Kivija Pre Spavanja",
+    "paragraphes": [
+     "U studiji od 4 nedelje, odrasli koji su jeli dva kivija sat vremena pre spavanja zaspali su 35 % brže i spavali 13 % duže.",
+     "Kivi je bogat serotoninom i antioksidansima, i lako je večernje grickanje."
+    ]
+   },
+   "ro": {
+    "tier": "S",
+    "nom": "Două Kiwi Înainte de Culcare",
+    "paragraphes": [
+     "Într-un studiu de 4 săptămâni, adulții care au mâncat două kiwi cu o oră înainte de culcare au adormit cu 35 % mai repede și au dormit cu 13 % mai mult.",
+     "Kiwi e bogat în serotonină și antioxidanți și e o gustare de seară ușoară."
+    ]
+   },
+   "de": {
+    "tier": "S",
+    "nom": "Zwei Kiwis Vor Dem Schlafen",
+    "paragraphes": [
+     "In einer 4-wöchigen Studie schliefen Erwachsene, die eine Stunde vor dem Schlafen zwei Kiwis aßen, 35 % schneller ein und 13 % länger.",
+     "Kiwis sind reich an Serotonin und Antioxidantien und ein einfacher Abendsnack."
+    ]
+   },
+   "tr": {
+    "tier": "S",
+    "nom": "Yatmadan Önce İki Kivi",
+    "paragraphes": [
+     "4 haftalık bir çalışmada yatmadan bir saat önce iki kivi yiyen yetişkinler %35 daha hızlı uykuya daldı ve %13 daha uzun uyudu.",
+     "Kivi serotonin ve antioksidan açısından zengindir ve kolay bir akşam atıştırmalığıdır."
+    ]
+   }
+  }
+ ],
+ "banque": {
+  "images/banque/so-cafe.jpg": "00ba245c-5a73-430d-a879-afa72fb84841",
+  "images/banque/so-cookies.jpg": "1400edc0-55d2-4462-8e4b-1e9b294e88c5",
+  "images/banque/so-chocolat.jpg": "7a43fe53-9d76-4a8f-9692-af30ccdd438c",
+  "images/banque/so-lait.jpg": "444efd8f-72ff-428c-8e19-cd5667c67ef4",
+  "images/banque/so-miel.jpg": "0c2209b3-3d0c-44a0-9ad0-50ecc3b57739",
+  "images/banque/so-camomille.jpg": "37a17b24-1021-4b05-a28a-94e279e65976",
+  "images/banque/so-cerises.jpg": "5b4a54d3-6520-474f-ab6c-b571fc4375c5",
+  "images/banque/so-diner.jpg": "5b5c288b-0e70-4c79-9001-6bbc99b7b461",
+  "images/banque/so-kiwi.jpg": "1ba3c9c0-842e-4864-bcd5-fd9969777dca"
+ }
+}

@@ -638,6 +638,13 @@ les passe dans « À importer » ou « Prochain batch » : la proposition devien
 lancement de l'import (`compte_reference_id` arrive à ce moment-là, et son r
 quelques semaines après).
 
+Depuis le 11/12 (1083), « À importer » demande aussi le label et la langue
+(préremplis de ta proposition) : le `label_id` de la proposition validée est
+celui que l'admin a retenu, relis-le. Une carte peut aussi partir dans
+« À importer », bloc « Autre » des Idées (un format gardé sans label précis).
+Une proposition mise `plus_tard` quitte l'onglet « Propositions » (Sorties →
+Plus tard) : elle n'est ni refusée ni oubliée, ne la repropose pas.
+
 Une source validée entre dans la file d'import, visible sur la page Sources et
 dans la Bible des comptes (onglet « En import ») : une source à la fois,
 derrière les mises à jour de la semaine, sans limite par jour depuis le 19/11.

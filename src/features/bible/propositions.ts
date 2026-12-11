@@ -41,15 +41,20 @@ export async function lirePropositions(): Promise<Proposition[]> {
 
 /**
  * La proposition devient un compte de la Bible, à l'étape demandée. Rend l'id du compte (pour ses miniatures).
- * `carte` absent : sous le label que l'agent proposait (un concept arrive sans label). `carte` donné : c'est le bloc
- * que l'admin a choisi (`null` : sans label), 0768. 7/12 (Max, 0997) : « À importer » arrive TOUJOURS sans label,
- * et avec les miniatures déjà copiées de ses posts d'exemple : `miniatures` vaut « ok », rien à relever.
+ * `carte` absent : sous le label que l'agent proposait (un concept arrive sans label) ; « À importer » sans choix
+ * arrive sans label (0997). `carte` donné : c'est le bloc que l'admin a choisi (`null` : sans label), 0768, et depuis
+ * le 11/12 (1083) pour « À importer » aussi. `langue` : la langue choisie dans la fenêtre (absente : celle de la
+ * proposition). Les miniatures déjà copiées de ses posts d'exemple suivent : `miniatures` vaut « ok », rien à relever.
  */
-export async function passerDansLaBible(id: string, etape: EtapeManuelle, carte?: { id: string } | null): Promise<{ bibleId: string; handle: string; deja: boolean; miniatures: string }> {
-  const { data, error } = await supabase.rpc(
-    "sources_candidats_vers_bible",
-    carte === undefined ? { p_id: id, p_etape: etape } : { p_id: id, p_etape: etape, p_carte: carte?.id ?? null, p_choisir: true },
-  );
+export async function passerDansLaBible(
+  id: string, etape: EtapeManuelle, carte?: { id: string } | null, langue?: string,
+): Promise<{ bibleId: string; handle: string; deja: boolean; miniatures: string }> {
+  const { data, error } = await supabase.rpc("sources_candidats_vers_bible", {
+    p_id: id,
+    p_etape: etape,
+    ...(carte === undefined ? {} : { p_carte: carte?.id ?? null, p_choisir: true }),
+    ...(langue ? { p_langue: langue } : {}),
+  });
   if (error) throw new Error(error.message);
   const r = (data ?? {}) as { bible_id?: string; handle?: string; deja?: boolean; miniatures?: string };
   return { bibleId: r.bible_id ?? "", handle: r.handle ?? "", deja: Boolean(r.deja), miniatures: r.miniatures ?? "a_faire" };
@@ -275,4 +280,58 @@ export function phraseBesoin(b: BesoinLabel | null | undefined): string {
     morceaux.push("aucun compte ne publie sur ce label");
   }
   return morceaux.join(" · ");
+}
+
+/**
+ * 11/12 (Max) : un compte proposé peut déjà être « en référence » chez nous : une source de l'import
+ * (`comptes_reference`, même arrêtée), ou le compte modèle d'un podz (`pods.modeles`, même d'un podz arrêté), comme
+ * @studyingsmiski. La carte le dit.
+ */
+export interface ReferenceCompte {
+  source: { actif: boolean } | null;
+  podz: { nom: string; actif: boolean }[];
+}
+
+/** « Déjà en référence : source de l'import (arrêtée) ; modèle du podz « … » (arrêté) » ; `null` : pas en référence. */
+export function phraseReference(r: ReferenceCompte | null | undefined): string | null {
+  if (!r || (!r.source && r.podz.length === 0)) return null;
+  const morceaux: string[] = [];
+  if (r.source) morceaux.push(`source de l'import${r.source.actif ? "" : " (arrêtée)"}`);
+  for (const p of r.podz) morceaux.push(`modèle du podz « ${p.nom} »${p.actif ? "" : " (arrêté)"}`);
+  return `Déjà en référence : ${morceaux.join(" ; ")}.`;
+}
+
+/** Les références de chaque compte (handle sans @, en minuscules), à partir des sources et des podz. */
+export function referencesParHandle(
+  sources: readonly { handle: string; actif: boolean }[],
+  podz: readonly { nom: string; actif: boolean; modeles: readonly string[] }[],
+): Map<string, ReferenceCompte> {
+  const norme = (h: string) => h.trim().replace(/^@+/, "").toLowerCase();
+  const m = new Map<string, ReferenceCompte>();
+  const de = (h: string) => {
+    const k = norme(h);
+    let r = m.get(k);
+    if (!r) { r = { source: null, podz: [] }; m.set(k, r); }
+    return r;
+  };
+  for (const s of sources) {
+    if (!norme(s.handle)) continue;
+    const r = de(s.handle);
+    // Une source active l'emporte sur une arrêtée du même nom.
+    r.source = { actif: Boolean(r.source?.actif) || s.actif };
+  }
+  for (const p of podz) {
+    for (const h of p.modeles) {
+      if (!norme(h)) continue;
+      const r = de(h);
+      if (!r.podz.some((x) => x.nom === p.nom)) r.podz.push({ nom: p.nom, actif: p.actif });
+    }
+  }
+  return m;
+}
+
+/** 11/12 (Max) : le bloc « Autre » de la section Idées, où un bouton de la carte envoie directement le compte. */
+export function blocAutreIdees<T extends { section: string; nom: string; titre: string | null; statut?: string }>(cartes: readonly T[]): T | null {
+  const idees = cartes.filter((c) => c.section === "idees" && c.statut !== "refuse");
+  return idees.find((c) => c.nom === "autre_idee") ?? idees.find((c) => (c.titre ?? "").trim().toLowerCase() === "autre") ?? null;
 }

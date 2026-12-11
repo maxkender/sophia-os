@@ -172,6 +172,17 @@ export async function lireModelesPodz(): Promise<PodzModeles[]> {
 }
 
 /**
+ * 11/12 : les comptes modèles de TOUS les podz, actifs ou arrêtés. L'onglet « Propositions » dit d'un compte proposé
+ * qu'il est déjà en référence (ex. @studyingsmiski, modèle d'un podz arrêté).
+ */
+export async function lireModelesTousPodz(): Promise<{ nom: string; actif: boolean; modeles: string[] }[]> {
+  const { data, error } = await supabase.from("pods").select("nom, actif, modeles");
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as { nom: string; actif: boolean | null; modeles: string[] | null }[])
+    .map((p) => ({ nom: p.nom, actif: Boolean(p.actif), modeles: p.modeles ?? [] }));
+}
+
+/**
  * 7/12 (0996) : les labels qui ne font que du podz (`labels_100_podz` : un podz, aucun contenu importé, aucune source
  * d'import active). « Importer » n'y importe rien : le compte devient un compte modèle du podz du label.
  */

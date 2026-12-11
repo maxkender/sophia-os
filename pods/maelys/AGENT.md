@@ -76,11 +76,10 @@ Regarde **toujours** la planche de chaque langue, puis en taille réelle avec l'
 
 1. **Les langues « à PRÉPARER »** de ta boîte (`npm run boite`) : une langue qui s'ouvre se prépare et se livre le jour même (`pods/ROUTINE.md` §5.6).
 2. **Les full tests et déclinaisons de ta boîte** (`pods/ROUTINE.md` §5) : ils passent ensuite.
-3. **Puis ses listes blanches avec une slide Delesta, de la plus vue à la moins vue**, jamais deux fois la même. Fait : **ma-001** « les symptômes bizarres de l'anxiété que personne ne t'explique » (99 k, 07/12, livré dans les 7 langues). Suivants, leurs slides déjà dans `images/source/` :
-	- « les habitudes bizarres qui sont en fait de la dépression » (94,2 k, `7713305395342675239`, 7 slides, Delesta en slide 4, « perso j'écris dans l'app delesta ce qui m'angoisse pour tout évacuer et ça m'aide énormément ») : un sujet plus lourd (la dépression) ; garde ses mots exacts, rien de plus, et la slide Artura en témoignage (« ça m'aide énormément » → « et ça m'aide ») ;
-	- « ce que des années d'anxiété font à ton corps » (34,8 k, `7715154631722110247`, 8 slides, Delesta en slide 6) ;
-	- « ce que l'anxiété fait à ton corps sans que tu le remarques » (9,6 k, `7716279144446692641`, 9 slides, Delesta en slide 6, « ça m'apaise énormément » à adoucir).
-	Puis ses nouvelles listes blanches (la veille du lundi). Quand elles sont toutes faites : des déclinaisons de ma-001 (BLEO, la boîte).
+3. **Puis ses listes blanches avec une slide Delesta, de la plus vue à la moins vue**, jamais deux fois la même. Fait, dans les 7 langues : **ma-001** « les symptômes bizarres de l'anxiété que personne ne t'explique » (99 k, 07/12), **ma-002** « les habitudes bizarres qui sont en fait de la dépression » (94,2 k, 07/12), **ma-003** « ce que des années d'anxiété font à ton corps » (34,8 k, 07/12), **ma-004** « ce que l'anxiété fait à ton corps sans que tu le remarques » (9,9 k, 08/12) et **ma-006** « les mensonges que ton anxiété te raconte » (5,4 k, `7714797129205550369`, 08/12).
+	- **Écarté** : « ce que ma psy m'a appris sur l'anxiété » (`7711677130165341473`, 7,7 k) : sa slide Delesta dit « ma psy m'a conseillé d'écrire… », Artura y paraîtrait recommandée par une psy (un soin) ; et ses conseils de psy sont des conseils médicaux.
+	- **Pas encore faisables au pixel près** (autres formats que l'atelier ne sait pas rendre) : « les signes cachés de la solitude » (`7716523100883504423`, 9,5 k : des bonshommes dessinés, texte en Arial normal) et « cinq habitudes bizarres pour être moins anxieuse » (`7712034318591200545`, 5,5 k : texte justifié, titre blanc sur photo, capture de l'App Store de Delesta).
+	- Ses nouvelles listes blanches entrent à la veille du lundi (relevé du 08/12 : `donnees/veille/2026-12-08.json`). Quand elles sont toutes faites : des déclinaisons (BLEO, la boîte).
 4. **Le lundi**, la veille : ses nouveaux posts entrent dans le manifeste, par vues.
 
 ## Règles

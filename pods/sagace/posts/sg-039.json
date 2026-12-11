@@ -26,7 +26,11 @@
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień",
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň",
   "fi": "10/10-taidot, jotka opit yhdessä päivässä",
-  "es": "Habilidades 10/10 que puedes aprender en un día"
+  "es": "Habilidades 10/10 que puedes aprender en un día",
+  "bg": "Умения 10/10, които можеш да научиш за един ден",
+  "et": "10/10 oskused, mida saad õppida ühe päevaga",
+  "lt": "10/10 įgūdžių, kurių gali išmokti per vieną dieną",
+  "nl": "10/10 vaardigheden die je in één dag kunt leren"
  },
  "legendes": {
   "fr": "Les compétences 10/10 que tu peux apprendre en un jour #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -46,7 +50,11 @@
   "pl": "Umiejętności 10/10, których nauczysz się w jeden dzień #uczsięnatiktoku #rozwójosobisty #umiejętności",
   "sk": "Zručnosti 10/10, ktoré sa naučíš za jeden deň #učímesanatiktoku #osobnýrozvoj #zručnosti",
   "fi": "10/10-taidot, jotka opit yhdessä päivässä #opitiktokissa #itsensäkehittäminen #taidot",
-  "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Habilidades 10/10 que puedes aprender en un día #aprendeentiktok #desarrollopersonal #habilidades",
+  "bg": "Умения 10/10, които можеш да научиш за един ден #учисвтикток #саморазвитие #умения",
+  "et": "10/10 oskused, mida saad õppida ühe päevaga #õpitiktokis #eneseareng #oskused",
+  "lt": "10/10 įgūdžių, kurių gali išmokti per vieną dieną #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "10/10 vaardigheden die je in één dag kunt leren #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "sonido original - Lexn🧛🏽",
@@ -422,6 +430,90 @@
      },
      {
       "t": "EN UN DÍA",
+      "cap": 118
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "cap": 138
+     },
+     {
+      "t": "КОИТО МОЖЕШ",
+      "cap": 120
+     },
+     {
+      "t": "ДА НАУЧИШ",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ЗА ЕДИН ДЕН",
+      "cap": 118
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "cap": 138
+     },
+     {
+      "t": "MIDA SAAD",
+      "cap": 120
+     },
+     {
+      "t": "ÕPPIDA",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "ÜHE PÄEVAGA",
+      "cap": 118
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "cap": 138
+     },
+     {
+      "t": "KURIŲ GALI",
+      "cap": 120
+     },
+     {
+      "t": "IŠMOKTI",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "PER VIENĄ DIENĄ",
+      "cap": 118
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "VAARDIGHEDEN",
+      "cap": 138
+     },
+     {
+      "t": "DIE JE IN",
+      "cap": 120
+     },
+     {
+      "t": "ÉÉN DAG",
+      "couleur": "brun",
+      "cap": 190
+     },
+     {
+      "t": "KUNT LEREN",
       "cap": 118
      }
     ]
@@ -842,6 +934,98 @@
     "sous": [
      "15 min para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     [
+      {
+       "t": "ПОШИРАНО",
+       "couleur": "#f2a516"
+      }
+     ],
+     "ЯЙЦЕ"
+    ],
+    "video": {
+     "id": "2tzepRgXcUU",
+     "titre": "Поширани яйца",
+     "chaine": "BILLA Bulgaria",
+     "vues": "29 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "0:34",
+     "avatar": "https://yt3.ggpht.com/kkMiwmFrwURyYaZBK3s9G6sS9iNxCD6UNZUmnUpl4cOffKyS3JBA6jn908GAE7HKz3muTqVN=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     [
+      {
+       "t": "POŠEERI",
+       "couleur": "#f2a516"
+      }
+     ],
+     "MUNA"
+    ],
+    "video": {
+     "id": "hwcKJ6CfyIQ",
+     "titre": "Sanderisöögisaade - Pošeeritud muna",
+     "chaine": "Sander Õigus",
+     "vues": "12 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "4:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_k4AwFlaQ7jWc6ehnCR5og2LDiafG8TQ1m-mhnKTxXR4_g=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     [
+      {
+       "t": "IŠVIRK",
+       "couleur": "#f2a516"
+      }
+     ],
+     "KIAUŠINĮ BE LUKŠTO"
+    ],
+    "video": {
+     "id": "vNqnJQuVG0U",
+     "titre": "Virtuvės pagrindai: be lukšto virti kiaušiniai.",
+     "chaine": "Arnas Petronis",
+     "vues": "19 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "1:20",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m4qrgrPLpR9Oevdlsu1x_8d6Q2RZPi2sN6h0eV5-U=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     [
+      {
+       "t": "POCHEER",
+       "couleur": "#f2a516"
+      }
+     ],
+     "EEN EI"
+    ],
+    "video": {
+     "id": "28Rqh2MzjwA",
+     "titre": "Het betere gepocheerde ei",
+     "chaine": "FoodTube",
+     "vues": "226K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "1:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kMM9Z40P1ibFoAe7pD8GfqeQwlInv9EnmWafYvNVb6Gu4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "15 min om te leren"
+    ]
    }
   },
   {
@@ -1259,6 +1443,98 @@
     "sous": [
      "30 min para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "СТАБИЛНО",
+     [
+      {
+       "t": "СТРАНИЧНО ПОЛОЖЕНИЕ",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "7jFaYHkqVDo",
+     "titre": "Първа помощ: Стабилно странично положение при безсъзнание",
+     "chaine": "Youth for development",
+     "vues": "397 показвания",
+     "date": "преди 1 година",
+     "duree": "0:53",
+     "avatar": "https://yt3.ggpht.com/6uywkrP67n96wNByHO2Wlxh2Ri9vrpe6pn1t1B4ZqIwTUQGY-Yrw48Z6d-N0ko3mSgwwrobS=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "STABIILNE",
+     [
+      {
+       "t": "KÜLILIASEND",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "WdBgGrndCzg",
+     "titre": "Stabiilne küllilisaend",
+     "chaine": "Sisekaitseakadeemia Päästekolledž",
+     "vues": "1,6 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "0:39",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l3knmjybuu3ciFjjtl1ftHyeUL-dZUJlbbhCekAer_MA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "STABILI",
+     [
+      {
+       "t": "ŠONINĖ PADĖTIS",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "_wBckvJjjWI",
+     "titre": "Šoninės padėties atlikimas",
+     "chaine": "Kauno VSB",
+     "vues": "1,7 tūkst. peržiūrų",
+     "date": "prieš 8 metus",
+     "duree": "3:10",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kd8j5L1cfg7pvlreT8xzpKynicfd34C1TWhArZkefa5Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "DE",
+     [
+      {
+       "t": "STABIELE ZIJLIGGING",
+       "couleur": "#d7263d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "MfQXDFINmx0",
+     "titre": "Hoe leg je een slachtoffer in de stabiele zijligging?",
+     "chaine": "Het Oranje Kruis",
+     "vues": "91K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "1:49",
+     "avatar": "https://yt3.ggpht.com/22lHAbbzcDVp7SM2Ak-rVw1r8z3ZC9sZjhZ5fQCvzFU_CVFCPdfTKu-oq0DNIDmP8pIVWHupHg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "30 min om te leren"
+    ]
    }
   },
   {
@@ -1640,6 +1916,90 @@
     },
     "sous": [
      "5 min al día"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "СТАНИ",
+     [
+      {
+       "t": "НЕПОБЕДИМ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново",
+      "всеки ден."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "OLE",
+     [
+      {
+       "t": "VÕITMATU",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "õpi iga päev",
+      "midagi uut."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAPK",
+     [
+      {
+       "t": "NENUGALIMAS",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "išmok ką nors naujo",
+      "kiekvieną dieną."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "WORD",
+     [
+      {
+       "t": "ONVERSLAANBAAR",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "leer elke dag",
+      "iets nieuws."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2058,6 +2418,98 @@
     "sous": [
      "10 min para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "НАПРАВИ",
+     [
+      {
+       "t": "ДОМАШНА МАЙОНЕЗА",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "FycH6jzate0",
+     "titre": "Домашна майонеза за 1 минута",
+     "chaine": "Полезно и интересно",
+     "vues": "139 хил. показвания",
+     "date": "преди 4 години",
+     "duree": "1:08",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mndaSHWHe9hXDgPOlFHRFIOYOi-Yz-lfN29_1P5mGNaw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "ISE MAJONEESI",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "NSdMh8UPBvM",
+     "titre": "Teeme ise majoneesi, poest sellist ei saa",
+     "chaine": "Tõnu Peit",
+     "vues": "18 tuh vaatamist",
+     "date": "3 aasta eest",
+     "duree": "13:49",
+     "avatar": "https://yt3.ggpht.com/qAQNLRdZAIFCewpStUkXSlHAFpIA5icHP8ihZq744uyh-umwAuNiZWsD73QXTjZDYgrfQKEi=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PASIGAMINK",
+     [
+      {
+       "t": "NAMINĮ MAJONEZĄ",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "W-cwcdBmMcg",
+     "titre": "Naminis majonezas",
+     "chaine": "maisto megeja",
+     "vues": "26 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "0:58",
+     "avatar": "https://yt3.ggpht.com/NKELUTc1hHjKLF-Bwjf3qWYQQTw66575LEgsVh5qR6I9TncjBfPkx0nDpzh8oU5RWp-DaSUxO3c=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "MAAK",
+     [
+      {
+       "t": "ZELF MAYONAISE",
+       "couleur": "#a7863a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "R1xRxjt0d7I",
+     "titre": "Tip van de Chef - Mayonaise maken",
+     "chaine": "njam!",
+     "vues": "156K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "4:31",
+     "avatar": "https://yt3.ggpht.com/48afVtwvz3z6Pj9nJWdr3i0oiRp_StBlT2kJVRjXrBM8-n8Uf0EkZtjnHVyJPazH4Oj6gIyLi6Q=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "10 min om te leren"
+    ]
    }
   },
   {
@@ -2475,6 +2927,98 @@
     "sous": [
      "1 hora para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "НАПРАВИ",
+     [
+      {
+       "t": "ФОКУС С КАРТИ",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "UZ3270fh-AA",
+     "titre": "Трик с карти:Мързеливият трик",
+     "chaine": "ZHO Magic",
+     "vues": "17 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "2:14",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kEj1gvclB3i6CL0qFwQZA85nHsxAcPPalGjhfkDI1ZeWA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "TEE",
+     [
+      {
+       "t": "KAARDITRIKK",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ihXgTWwnSCs",
+     "titre": "kaarditrikk",
+     "chaine": "Sander Orro",
+     "vues": "10 tuh vaatamist",
+     "date": "17 aasta eest",
+     "duree": "1:07",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nVtxn1r_Jl-mUhsPDaiJZRxGwo66W2nt19jnJTscM=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "PARODYK",
+     [
+      {
+       "t": "TRIUKĄ SU KORTOMIS",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xNhfkE9d8AU",
+     "titre": "Kortu triukas (Kur tūzai?)",
+     "chaine": "Vytautas Jocaitis",
+     "vues": "34 tūkst. peržiūrų",
+     "date": "prieš 14 metų",
+     "duree": "1:12",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kP5yp2mNbo1rpTY5pabnRjHezbzdhxdcLCDydNBvfUCq0=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "DOE",
+     [
+      {
+       "t": "EEN KAARTTRUC",
+       "couleur": "#7a3fa0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "ge4GEQUHEag",
+     "titre": "KAARTTRUC met Uitleg // Mijn makkelijkste Truc Voor Beginners!!",
+     "chaine": "CardFocus",
+     "vues": "31K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "4:34",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_m_wxjpzd142RdYfIfFwc0G8P-qrtcaTURTi3ts5mG8YQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2891,6 +3435,98 @@
     },
     "sous": [
      "5 min para aprender"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "НАРЕЖИ",
+     [
+      {
+       "t": "АНАНАС",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "iZIdstcCJy4",
+     "titre": "Как се реже Ананас — Кулинарно училище — Нахрани.ме",
+     "chaine": "Рецепти от Нахрани.ме",
+     "vues": "188 хил. показвания",
+     "date": "преди 11 години",
+     "duree": "1:47",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWL2AsJ4VimKeCsXAsP83lp5nJnGP_iKv849UiK0DQO4s=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 мин за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "LÕIKA",
+     [
+      {
+       "t": "ANANASSI",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "E-KzFaqHG-c",
+     "titre": "Kuidas lõigata ananassi? | Lidl Eesti",
+     "chaine": "Lidl Eesti",
+     "vues": "3,1 tuh vaatamist",
+     "date": "3 aasta eest",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/pEgDbfgk16cC-JDDbpmNcT8fyr_qrz9hk8SLlj56wGsMS4B0KHySxOMANUfrs2p4WVSZrTkE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SUPJAUSTYK",
+     [
+      {
+       "t": "ANANASĄ",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "xpsda5993A0",
+     "titre": "Kaip pjaustyti ananasus?  🍍",
+     "chaine": "Lidl Lietuva",
+     "vues": "27 tūkst. peržiūrų",
+     "date": "prieš 5 metus",
+     "duree": "2:38",
+     "avatar": "https://yt3.ggpht.com/kfsf7zOHo-y_6BEAswYV3PLuH2e35_wtXNLzwJatfInKcTM86GEvvKjJ5KpcBpn3xhaNjl_SJQ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "SNIJ",
+     [
+      {
+       "t": "EEN ANANAS",
+       "couleur": "#2e9e5b"
+      }
+     ]
+    ],
+    "video": {
+     "id": "yhRYhhKnYj8",
+     "titre": "Instructievideo: Ananas schoonmaken",
+     "chaine": "Jumbo Supermarkten",
+     "vues": "36K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "1:09",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nKFyAh9WuJsdUfQg4T_VWPpB8ZfCl1z23aWRoSdami_w=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "5 min om te leren"
     ]
    }
   }

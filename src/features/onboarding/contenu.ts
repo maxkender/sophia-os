@@ -81,6 +81,7 @@ export const SALON_COHORTE_RUUL = SALON_RUUL;
 /** 03/12 : le même, pour un posteur payé par Mellow. */
 export const SALON_COHORTE_MELLOW = SALON_MELLOW;
 
+import { CONSIGNE_WARMUP } from "./consigneWarmup";
 import type { EtatMico } from "./Mico";
 
 /**
@@ -173,7 +174,6 @@ export interface PremiereSemaine {
  */
 export function ecranCompte(handle: string | null, premierPost: string | null, o: Omit<PremiereSemaine, "handle" | "premierPost"> = {}): Ecran {
   const arobase = handle ? `@${handle.replace(/^@/, "")}` : null;
-  const niche = (o.niche ?? "").trim() || null;
   const etapes: { quand: string; titre: string; texte?: string }[] = [
     { quand: "Done", titre: "Log in", texte: "You're in: your dashboard has everything you need." },
     {
@@ -184,13 +184,15 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
     {
       quand: "Today",
       titre: arobase ? `Create your TikTok account ${arobase}` : "Create your TikTok account",
-      texte: `With an email address of your choice. Use the ${arobase ? `handle **${arobase}**` : "handle"}, bio and profile picture from your dashboard, **exactly as provided**.`,
+      // 08/12 (Max) : le posteur crée le compte LUI-MÊME, avec SON adresse email ; un compte exemple pour voir le résultat.
+      texte: `**You create it yourself**, on your phone, with **your own email address** (one you can open: TikTok sends a code to it). Use the ${arobase ? `handle **${arobase}**` : "handle"}, bio and profile picture from your dashboard, **exactly as provided**. To see what a good account looks like, check **@studyavec_lea** on TikTok.`,
     },
     {
       quand: "Before Sunday midnight",
       titre: "Start warmup + follow 5 accounts",
       texte:
-        `Press **“Start warmup”** on your dashboard, then follow **5 accounts** in your niche${niche ? ` (**${niche}**)` : ""}. Until your first post, use TikTok every day and **do not post anything**.`,
+        // 10/12 (Max) : la consigne unique du warm-up (consigneWarmup.ts).
+        `Press **“Start warmup”** on your dashboard. ${CONSIGNE_WARMUP}`,
     },
   ];
   if (o.ruul && o.mellow) {
@@ -252,10 +254,11 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
         type: "alerte",
         ton: "rouge",
         titre: "The warm-up, every day until your first posts",
+        // 10/12 (Max) : la consigne unique du warm-up (consigneWarmup.ts).
         items: [
-          `Scroll **at least 10 minutes** of videos **in the niche you will post in**${niche ? `: **${niche}**` : ""}.`,
-          "**Follow at least 5 people**, like and comment.",
-          "**Do not post anything yet.**",
+          "**Follow 5 accounts once.**",
+          "Then use TikTok **for a few minutes a day** (watch, like).",
+          "**Don't post anything before Monday.**",
         ],
       },
     ],
@@ -267,8 +270,8 @@ export function ecranCompte(handle: string | null, premierPost: string | null, o
  * label du compte, pour qu'un compte de running ne s'échauffe pas sur de la
  * culture générale. Inconnue (aperçu admin, label illisible) : « your niche ».
  */
-export function ecranWarmup(niche: string | null | undefined): Ecran {
-  const nommee = (niche ?? "").trim() || null;
+// 10/12 : la niche n'est plus nommée (une seule consigne de warm-up partout).
+export function ecranWarmup(): Ecran {
   return {
     cle: "warmup",
     titre: "Your warm-up: do it now",
@@ -279,11 +282,11 @@ export function ecranWarmup(niche: string | null | undefined): Ecran {
         type: "alerte",
         ton: "vif",
         titre: "VERY IMPORTANT: WARM UP YOUR ACCOUNT BEFORE YOU START POSTING!!!",
+        // 10/12 (Max) : la consigne unique du warm-up (consigneWarmup.ts).
         items: [
-          nommee
-            ? `**At least 10 minutes** of scrolling, in your niche: **${nommee}**.`
-            : "**At least 10 minutes** of scrolling, in your niche.",
-          "**Follow at least 5 people.**",
+          "**Follow 5 accounts once.**",
+          "Then use TikTok **for a few minutes a day** (watch, like).",
+          "**Don't post anything before Monday.**",
           "**If you do not do it, you will not be paid.**",
         ],
       },
@@ -429,7 +432,7 @@ export const ECRANS: Ecran[] = [
       },
     ],
   },
-  ecranWarmup(null),
+  ecranWarmup(),
   {
     cle: "sans-warmup",
     titre: "No warm-up = no pay",
@@ -532,7 +535,7 @@ export const QUESTIONS: Question[] = [
     question: "What do you do during your warmup?",
     options: [
       "Post your first slideshow straight away",
-      "At least 10 minutes of scrolling in your niche, follow at least 5 people, and no posting yet",
+      "Follow 5 accounts once, use TikTok a few minutes a day (watch, like), and post nothing before Monday",
       "Nothing at all, you just wait",
     ],
     bonne: 1,
@@ -696,7 +699,7 @@ export function ecransPour(contexte: ContexteAccueil | null | undefined): Ecran[
   const remplacants: Record<string, Ecran> = {
     compte,
     // La niche connue : l'écran du warm-up la nomme ; sinon l'écran standard, tel quel.
-    ...(niche ? { warmup: ecranWarmup(niche) } : {}),
+    ...(niche ? { warmup: ecranWarmup() } : {}),
     ...(mellow ? ecransCohorteMellow(contexte?.emailRuul ?? null) : ruul ? ecransCohorteRuul(contexte?.emailRuul ?? null) : {}),
   };
   return ECRANS.map((e) => remplacants[e.cle] ?? e);

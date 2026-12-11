@@ -1,0 +1,475 @@
+{
+  "id": "sx-010",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7714800226325810465",
+    "vues": 107500,
+    "publie_le": "2026-12-02",
+    "accroche": "How to glow up (only stack you need)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7714800226325810465",
+  "titre": "How to glow up and what’s the best stack? This is the best 🌟 #selfimprovement #glowup #glowuptips #skincare #fyp",
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7528050231339633430"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé « How to glow up and what’s the best stack? » (107,5 k vues, 02/12), le premier de « Posts prouvés à refaire » pas encore refait (white guys et black guys le sont déjà en sx-002 et sx-003, déposés sans remake_de). Règle du 09/12 : un post à marques se refait aussi. Retirées : « 3. Tretinoin » et « 1. Estriol cream BP » (deux médicaments, refusés par le guichet), et « 4. Azelaic acid » (Anua, son nom, « 10+ »/« 15+ » et trois lignes de texte sur la boîte, le flacon et le flacon penché : après plusieurs passes il restait des traces, parfait ou rien). Gardées : la couverture (célébrités permises depuis le 08/12 ; la marque de la visière et le texte du pull effacés, les deux cases du haut recadrées au-dessus de son titre), « 5. Foaming cleanser » (CeraVe effacé du flacon, son « Ve » retiré du triangle vert ; le nom de produit et la marque Anua effacés du tube, sa ligne d’ingrédients gardée : pas une marque) et « 2. SPF 50+++ » (la même photo que dans sx-002 et sx-008, ses zones reprises ; aucun post sx n’est encore publié). La slide de l’appli en 3e (ni couverture ni dernière) : sa grille de repas, le téléphone de Calyra en bas à droite, le texte sans appli.",
+  "images": {
+    "images/source/7714800226325810465/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7714800226325810465",
+      "slide": 1
+    },
+    "images/source/7714800226325810465/2.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7714800226325810465",
+      "slide": 2
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7714800226325810465/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7714800226325810465",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7714800226325810465/1.jpg",
+      "zones": [
+        {
+          "id": "visiere-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            212,
+            110,
+            92,
+            56
+          ]
+        },
+        {
+          "id": "pull-bl",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            150,
+            1218,
+            210,
+            140
+          ]
+        },
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            67.5,
+            0
+          ],
+          "echelle": 0.75,
+          "depuis": "rendu"
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            607.5,
+            0
+          ],
+          "echelle": 0.75
+        }
+      ],
+      "texte": "How to glow up\n(only stack you need)",
+      "reference": "images/source/7714800226325810465/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men portraits: a white visor on a purple background, a dark shirt in a room, a smiling guy by the sea at sunset, a black cardigan on a grey background",
+        "media_id": "b7afc93f-aeb2-43d2-b539-d53c6743241a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-010/1.jpg"
+    },
+    {
+      "image": "images/source/7714800226325810465/2.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "ve",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            277,
+            297,
+            52,
+            40
+          ]
+        },
+        {
+          "id": "logo-flacon",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            196,
+            296,
+            150,
+            282
+          ]
+        },
+        {
+          "id": "taches",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            212,
+            394,
+            114,
+            60
+          ]
+        },
+        {
+          "id": "bord-vert",
+          "type": "copie",
+          "box": [
+            264,
+            300,
+            36,
+            40
+          ],
+          "de": [
+            290,
+            340
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "tube-marque",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            729,
+            124,
+            184,
+            88
+          ]
+        },
+        {
+          "id": "tube-initiales",
+          "type": "efface",
+          "masque": "tout",
+          "box": [
+            737,
+            160,
+            22,
+            44
+          ]
+        },
+        {
+          "id": "tube-adoucir",
+          "type": "flou",
+          "box": [
+            726,
+            150,
+            50,
+            66
+          ],
+          "fondu": 14,
+          "rayon": 8
+        },
+        {
+          "id": "script-tube",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            845,
+            220,
+            70,
+            325
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "2. Foaming cleanser",
+      "reference": "images/source/7714800226325810465/2.jpg",
+      "banque": {
+        "legende": "four photo grid of a white foaming cleanser pump bottle and a pale green cleansing foam tube lying on grey bedsheets",
+        "media_id": "fe402108-1809-44fe-a3e2-a1e3bb385891"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-010/2.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          600,
+          990,
+          400,
+          650
+        ],
+        "rotation": 3,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "40bda70a-5297-4307-8671-ef9f9eb715a9"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-010/3.jpg"
+    },
+    {
+      "image": "images/source/7714800226325810465/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            140,
+            266,
+            84,
+            76
+          ]
+        },
+        {
+          "id": "texte-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            194,
+            186,
+            154,
+            134
+          ]
+        },
+        {
+          "id": "marque-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            298,
+            418,
+            94,
+            96
+          ]
+        },
+        {
+          "id": "texte-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            326,
+            318,
+            106,
+            124
+          ]
+        },
+        {
+          "id": "marque-boite-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            684,
+            276,
+            76,
+            190
+          ]
+        },
+        {
+          "id": "marque-tube-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            848,
+            250,
+            70,
+            172
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "1. SPF 50+++",
+      "reference": "images/source/7714800226325810465/5.jpg",
+      "banque": {
+        "legende": "four photo grid of a tinted sunscreen tube and its pale box lying on crumpled grey bedsheets",
+        "media_id": "fb0bb488-503c-4b0a-a441-573fb00324bc"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-010/4.jpg"
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+ "id": "bs-019",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7474120737020792106",
+  "vues": 22900,
+  "publie_le": "2025-02-22",
+  "accroche": "some quotes to live by that make days a little easier"
+ },
+ "titre": {
+  "en": "some quotes to live by that make days a little easier",
+  "hu": "pár idézet, ami szerint érdemes élni, és ami kicsit könnyebbé teszi a napokat",
+  "sr": "nekoliko citata po kojima vredi živeti i koji olakšavaju dane",
+  "it": "qualche citazione da cui farsi guidare che rende le giornate un po’ più leggere",
+  "pt-BR": "algumas frases pra levar pra vida que deixam os dias um pouco mais leves",
+  "ro": "câteva citate după care să trăiești și care fac zilele puțin mai ușoare",
+  "tr": "günleri biraz daha kolaylaştıran, yaşam düsturu edinilecek birkaç söz"
+ },
+ "legendes": {
+  "en": "for the harder days 🌿\n\n#quotes #hopecore #mindset #studentlife #aesthetic",
+  "hu": "a nehezebb napokra 🌿\n\n#idézetek #motiváció #gondolatok #diákélet #esztétika",
+  "sr": "za teže dane 🌿\n\n#citati #motivacija #misli #djackizivot #estetika",
+  "it": "per le giornate più difficili 🌿\n\n#citazioni #motivazione #pensieri #vitadastudente #aesthetic",
+  "pt-BR": "pros dias mais difíceis 🌿\n\n#frases #motivação #reflexão #vidadeestudante #aesthetic",
+  "ro": "pentru zilele mai grele 🌿\n\n#citate #motivatie #ganduri #viatadeelev #aesthetic",
+  "tr": "zor günler için 🌿\n\n#sözler #motivasyon #düşünceler #öğrencihayatı #estetik"
+ },
+ "musique": {
+  "titre": "Spring Into Summer (le son de son post)",
+  "url": "https://www.tiktok.com/music/spring-into-summer-7420456641617627152"
+ },
+ "notes": "Remake de son post « some quotes to live by that make days a little easier » (7474120737020792106, 22,9 k vues, 22/02/2025), de la liste des posts prouvés. SANS IA : ses citations gardées (traduites à la main), ses photos de caméra de chasse (horodatées, une marque) remplacées par trois photos de la banque de l'OS recadrées au carré sans IA (des cerfs dans la brume, un ours, des rayons de soleil en forêt : ses sujets à elle), le texte posé là où il se lit (sombre sur la brume). Sa couverture (1080 × 1062, pas carrée) refaite sur le fond blanc d'une de ses slides de son post politique (7474489129586232622, qui ne se refait pas) : son titre, son « (swipe) → », son Rilakkuma (sous licence) remplacé par un chiot en netsuke du Met. Pas de slide d'appli chez elle : une citation Sophia AJOUTÉE en 4e sur 5 (« a little every day goes a long way » → une leçon par jour), la phrase vraie et le LOGO.",
+ "images": {
+  "images/siennes/7474489129586232622/3.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post politique ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 3
+  },
+  "images/objets/chiot4-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59622,
+   "titre": "Netsuke of Puppy on Straw Mat Biting String",
+   "url": "https://www.metmuseum.org/art/collection/search/59622"
+  },
+  "images/siennes/7474120737020792106/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474120737020792106",
+   "slide": 2
+  },
+  "images/banque/cerfs-etang-carre.jpg": {
+   "source": "banque de l'OS, recadrée au carré sans IA",
+   "banque": "ec627b9f-1883-4b39-9c74-3cfa10e995d1"
+  },
+  "images/siennes/7474120737020792106/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474120737020792106",
+   "slide": 3
+  },
+  "images/banque/ours-carre.jpg": {
+   "source": "banque de l'OS, recadrée au carré sans IA",
+   "banque": "260f5199-e360-4659-85d8-032b4e98a5a2"
+  },
+  "images/siennes/7474489129586232622/4.jpg": {
+   "source": "sa slide (son fond blanc seulement : son post politique ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 4
+  },
+  "images/siennes/7474120737020792106/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474120737020792106",
+   "slide": 4
+  },
+  "images/banque/rayons-foret-carre.jpg": {
+   "source": "banque de l'OS, recadrée au carré sans IA",
+   "banque": "13ea7c26-95fa-46b7-98e3-0e3638a7d0b0"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7474489129586232622/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      140,
+      860,
+      360
+     ],
+     "taille": 82,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "s",
+     "type": "petit",
+     "box": [
+      520,
+      600,
+      480,
+      70
+     ],
+     "taille": 44,
+     "couleur": "#111111"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      40,
+      640,
+      420,
+      400
+     ],
+     "src": "images/objets/chiot4-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "some quotes to live by that make days a little easier",
+    "s": "(swipe)  →"
+   },
+   "hu": {
+    "t": "pár idézet, ami szerint érdemes élni, és ami kicsit könnyebbé teszi a napokat",
+    "s": "(lapozz)  →"
+   },
+   "sr": {
+    "t": "nekoliko citata po kojima vredi živeti i koji olakšavaju dane",
+    "s": "(prevuci)  →"
+   },
+   "it": {
+    "t": "qualche citazione da cui farsi guidare che rende le giornate un po’ più leggere",
+    "s": "(scorri)  →"
+   },
+   "pt-BR": {
+    "t": "algumas frases pra levar pra vida que deixam os dias um pouco mais leves",
+    "s": "(arrasta)  →"
+   },
+   "ro": {
+    "t": "câteva citate după care să trăiești și care fac zilele puțin mai ușoare",
+    "s": "(glisează)  →"
+   },
+   "tr": {
+    "t": "günleri biraz daha kolaylaştıran, yaşam düsturu edinilecek birkaç söz",
+    "s": "(kaydır)  →"
+   }
+  },
+  {
+   "image": "images/siennes/7474120737020792106/2.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "src": "images/banque/cerfs-etang-carre.jpg",
+     "pose": "centre"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      240,
+      170,
+      600,
+      260
+     ],
+     "taille": 50,
+     "pas": 1.4,
+     "couleur": "#1E1A17",
+     "align": "centre"
+    }
+   ],
+   "en": {
+    "n": "would you rather be uncomfortable now or uncomfortable later"
+   },
+   "hu": {
+    "n": "inkább most legyen kényelmetlen, vagy később?"
+   },
+   "sr": {
+    "n": "da li bi radije da ti bude neprijatno sada ili kasnije?"
+   },
+   "it": {
+    "n": "preferisci stare scomoda adesso o più tardi?"
+   },
+   "pt-BR": {
+    "n": "você prefere ficar desconfortável agora ou depois?"
+   },
+   "ro": {
+    "n": "preferi să-ți fie incomod acum sau mai târziu?"
+   },
+   "tr": {
+    "n": "şimdi mi rahatsız olmayı tercih edersin, yoksa sonra mı?"
+   }
+  },
+  {
+   "image": "images/siennes/7474120737020792106/3.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "src": "images/banque/ours-carre.jpg",
+     "pose": "centre"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      200,
+      90,
+      680,
+      200
+     ],
+     "taille": 50,
+     "pas": 1.4,
+     "couleur": "#FFFFFF",
+     "align": "centre"
+    }
+   ],
+   "en": {
+    "n": "you only lose what you cling to"
+   },
+   "hu": {
+    "n": "csak azt veszítheted el, amibe kapaszkodsz"
+   },
+   "sr": {
+    "n": "gubiš samo ono za šta se grčevito držiš"
+   },
+   "it": {
+    "n": "perdi solo ciò a cui ti aggrappi"
+   },
+   "pt-BR": {
+    "n": "você só perde aquilo a que se agarra"
+   },
+   "ro": {
+    "n": "pierzi doar ce încerci cu disperare să ții"
+   },
+   "tr": {
+    "n": "yalnızca sıkıca tutunduğun şeyi kaybedersin"
+   }
+  },
+  {
+   "image": "images/siennes/7474489129586232622/4.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      90,
+      140,
+      900,
+      260
+     ],
+     "taille": 76,
+     "pas": 1.4,
+     "couleur": "#111111"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      90,
+      430,
+      520,
+      560
+     ],
+     "taille": 42,
+     "pas": 1.45,
+     "couleur": "#333333",
+     "accent": "#C9A15A"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      560,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "“a little every day goes a long way”",
+    "n": "my version of it: one short lesson a day in the *Sophia* app. history, philosophy, art… written by teachers, with a quiz after each one. ten minutes, and the day already feels less wasted"
+   },
+   "hu": {
+    "t": "„minden nap egy kicsi sokra visz”",
+    "n": "az én változatom: napi egy rövid lecke a *Sophia* appban. történelem, filozófia, művészet… tanárok írják, és mindegyik után van egy kvíz. tíz perc, és a nap már nem tűnik elvesztegetettnek"
+   },
+   "sr": {
+    "t": "„malo svaki dan mnogo znači”",
+    "n": "moja verzija: jedna kratka lekcija dnevno u aplikaciji *Sophia*. istorija, filozofija, umetnost… pišu ih profesori, a posle svake ide kviz. deset minuta, i dan već deluje manje izgubljeno"
+   },
+   "it": {
+    "t": "“un po’ ogni giorno porta lontano”",
+    "n": "la mia versione: una breve lezione al giorno sull’app *Sophia*. storia, filosofia, arte… scritte da professori, con un quiz dopo ognuna. dieci minuti, e la giornata sembra già meno sprecata"
+   },
+   "pt-BR": {
+    "t": "“um pouco todo dia leva longe”",
+    "n": "a minha versão: uma lição curtinha por dia no app *Sophia*. história, filosofia, arte… escritas por professores, com um quiz depois de cada uma. dez minutos, e o dia já parece menos perdido"
+   },
+   "ro": {
+    "t": "„câte puțin în fiecare zi te duce departe”",
+    "n": "varianta mea: o lecție scurtă pe zi în aplicația *Sophia*. istorie, filozofie, artă… scrise de profesori, cu un quiz după fiecare. zece minute, și ziua deja pare mai puțin irosită"
+   },
+   "tr": {
+    "t": "“her gün biraz, insanı çok uzağa götürür”",
+    "n": "benim versiyonum: *Sophia* uygulamasında günde kısa bir ders. tarih, felsefe, sanat… öğretmenler yazıyor ve her dersin ardından bir quiz var. on dakika, ve gün artık daha az boşa geçmiş gibi geliyor"
+   }
+  },
+  {
+   "image": "images/siennes/7474120737020792106/4.jpg",
+   "zones": [
+    {
+     "id": "photo",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "src": "images/banque/rayons-foret-carre.jpg",
+     "pose": "centre"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      20,
+      880,
+      560,
+      170
+     ],
+     "taille": 50,
+     "pas": 1.4,
+     "couleur": "#FFFFFF",
+     "align": "centre"
+    }
+   ],
+   "en": {
+    "n": "the more you let go, the more you receive."
+   },
+   "hu": {
+    "n": "minél többet elengedsz, annál többet kapsz."
+   },
+   "sr": {
+    "n": "što više puštaš, to više dobijaš."
+   },
+   "it": {
+    "n": "più lasci andare, più ricevi."
+   },
+   "pt-BR": {
+    "n": "quanto mais você deixa ir, mais você recebe."
+   },
+   "ro": {
+    "n": "cu cât lași mai mult să plece, cu atât primești mai mult."
+   },
+   "tr": {
+    "n": "ne kadar çok bırakırsan, o kadar çok alırsın."
+   }
+  }
+ ]
+}

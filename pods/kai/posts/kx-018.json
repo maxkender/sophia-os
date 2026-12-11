@@ -1,0 +1,801 @@
+{
+ "id": "kx-018",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+  "vues": 56600,
+  "publie_le": "2026-10-27",
+  "accroche": "HOW TO GET ATTRACTIVE AS F**K"
+ },
+ "titre": {
+  "en": "How to get attractive as f**k",
+  "sr": "Kako da budeš privlačan do bola",
+  "hu": "Hogyan legyél istenien vonzó",
+  "it": "Come essere attraente da morire",
+  "ro": "Cum să fii atrăgător la maxim",
+  "de": "Wie du krass attraktiv wirst",
+  "tr": "Nasıl aşırı çekici olunur"
+ },
+ "legendes": {
+  "en": "Small improvements make a noticeable difference 🔥 #GlowUp #SelfImprovement #groomingtips #glowuptips #attractiveness",
+  "sr": "Mala poboljšanja prave primetnu razliku 🔥 #glowup #samorazvoj #nega #muškarci #izgled",
+  "hu": "Apró változások, látható különbség 🔥 #glowup #onfejlesztes #apolas #ferfiak #kinezet",
+  "it": "Piccoli miglioramenti fanno una differenza visibile 🔥 #glowup #crescitapersonale #curapersonale #uomo #consigli",
+  "ro": "Micile îmbunătățiri fac o diferență vizibilă 🔥 #glowup #dezvoltarepersonala #ingrijire #barbati #aspect",
+  "de": "Kleine Verbesserungen, sichtbarer Unterschied 🔥 #glowup #selbstverbesserung #pflege #männer #tipps",
+  "tr": "Küçük değişiklikler, görünür bir fark 🔥 #glowup #kişiselgelişim #bakım #erkek #ipuçları"
+ },
+ "musique": {
+  "titre": "original sound - 𝓐",
+  "url": "https://www.tiktok.com/music/original-sound-7570665134808107794"
+ },
+ "notes": "Remake de son post « HOW TO GET ATTRACTIVE AS F**K » (27/10, 56,6 k vues, rang 9 du manifeste, 1er de « Posts prouvés à refaire » le 9/12), même musique. SES slides 1, 2, 4, 5 et 6 au pixel près, son personnage compris, dans son gabarit « astuce numérotée ✗ / ✓ » : titres en Questrial (`texte`), explications en Open Sans espacée (`conseil`), ses annotations rouges inclinées sous les visages (`texte` avec `angle`, ajouté à l'atelier le 9/12). Retirée : sa slide 3 (« Nose Tape », conseil douteux dessiné) ; ses pastilles rondes renumérotées 1 à 4 (`pastille` ronde). « Fills patchy brows » devient « Brushes and sets your brows » (une brosse ne remplit pas). Sa case Lookslab (logo, « Find your weak points », capture « Face analysis », « LINK IN MY BIO ») devient la case Calyra : « Know What You Eat », ce qu'on mange se voit sur le visage, la carte calories et macros de l'appli, libellés traduits, et son logo ; « Unaware & average » → « Guessing & tired ». Textes traduits à la main dans les 7 langues (9/12).",
+ "images": {
+  "images/source/7701456892601584903/1.jpg": {
+   "source": "sa slide 1 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+   "slide": 1
+  },
+  "images/source/7701456892601584903/2.jpg": {
+   "source": "sa slide 2 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+   "slide": 2
+  },
+  "images/source/7701456892601584903/4.jpg": {
+   "source": "sa slide 4 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+   "slide": 4
+  },
+  "images/source/7701456892601584903/5.jpg": {
+   "source": "sa slide 5 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+   "slide": 5
+  },
+  "images/source/7701456892601584903/6.jpg": {
+   "source": "sa slide 6 (@kai.maxed), textes effacés et réécrits au rendu",
+   "url": "https://www.tiktok.com/@kai.maxed/photo/7701456892601584903",
+   "slide": 6
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7701456892601584903/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "couverture",
+     "box": [
+      120,
+      148,
+      1200,
+      612
+     ],
+     "taille": 205
+    }
+   ],
+   "en": {
+    "t": "HOW TO\nGET {ATTRACTIVE}\nAS F**K"
+   },
+   "sr": {
+    "t": "KAKO DA\nBUDEŠ {PRIVLAČAN}\nDO BOLA"
+   },
+   "hu": {
+    "t": "HOGYAN LEGYÉL\nISTENIEN\n{VONZÓ}"
+   },
+   "it": {
+    "t": "COME ESSERE\n{ATTRAENTE}\nDA MORIRE"
+   },
+   "ro": {
+    "t": "CUM SĂ FII\n{ATRĂGĂTOR}\nLA MAXIM"
+   },
+   "de": {
+    "t": "WIE DU\nKRASS {ATTRAKTIV}\nWIRST"
+   },
+   "tr": {
+    "t": "NASIL\nAŞIRI {ÇEKİCİ}\nOLUNUR"
+   }
+  },
+  {
+   "image": "images/source/7701456892601584903/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      548,
+      212,
+      872,
+      122
+     ],
+     "taille": 80,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "gras": 1.5
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      735,
+      1180,
+      165
+     ],
+     "taille": 54,
+     "lignes": 2
+    },
+    {
+     "id": "eL1",
+     "type": "efface",
+     "box": [
+      536,
+      1197,
+      22,
+      97
+     ]
+    },
+    {
+     "id": "eL2",
+     "type": "efface",
+     "box": [
+      600,
+      1172,
+      116,
+      24
+     ]
+    },
+    {
+     "id": "eR1",
+     "type": "efface",
+     "box": [
+      1228,
+      1224,
+      16,
+      56
+     ]
+    },
+    {
+     "id": "eR2",
+     "type": "efface",
+     "box": [
+      1292,
+      1168,
+      140,
+      26
+     ]
+    },
+    {
+     "id": "aL",
+     "type": "texte",
+     "box": [
+      556,
+      1192,
+      156,
+      100
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    },
+    {
+     "id": "aR",
+     "type": "texte",
+     "box": [
+      1240,
+      1190,
+      188,
+      96
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Brow Brush",
+    "c": "Brushes and sets your brows for a fuller, sharper look.",
+    "aL": "patchy\n& messy",
+    "aR": "fuller\n& cleaner"
+   },
+   "sr": {
+    "t": "Četkica za obrve",
+    "c": "Očešlja i učvrsti obrve za puniji, oštriji izgled.",
+    "aL": "retke\ni neuredne",
+    "aR": "pune\ni uredne"
+   },
+   "hu": {
+    "t": "Szemöldökkefe",
+    "c": "Formára fésüli és rögzíti a szemöldököd a dúsabb, élesebb hatásért.",
+    "aL": "foltos\nés kócos",
+    "aR": "dúsabb\nés rendezett"
+   },
+   "it": {
+    "t": "Spazzolino sopracciglia",
+    "c": "Pettina e fissa le sopracciglia per un look più pieno e deciso.",
+    "aL": "A chiazze\ne radi",
+    "aR": "più pieni\ne ordinati"
+   },
+   "ro": {
+    "t": "Periuță de sprâncene",
+    "c": "Pieptănă și fixează sprâncenele pentru un aspect mai plin și mai clar.",
+    "aL": "Rare\nși haotice",
+    "aR": "Mai pline\nși ordonate"
+   },
+   "de": {
+    "t": "Augenbrauenbürste",
+    "c": "Bürstet und fixiert deine Brauen für einen volleren, markanteren Look.",
+    "aL": "lückig\n& wirr",
+    "aR": "voller\n& gepflegt"
+   },
+   "tr": {
+    "t": "Kaş Fırçası",
+    "c": "Kaşlarını tarayıp sabitler, daha dolgun ve keskin görünür.",
+    "aL": "seyrek\nve dağınık",
+    "aR": "dolgun\nve düzenli"
+   }
+  },
+  {
+   "image": "images/source/7701456892601584903/4.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      276,
+      213,
+      126,
+      118
+     ],
+     "haut": 106,
+     "rayon": 0.5,
+     "marge": 18,
+     "largeur": 106,
+     "taille": 66
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      397,
+      212,
+      1023,
+      122
+     ],
+     "taille": 80,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "gras": 1.5
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      385,
+      710,
+      480
+     ],
+     "taille": 56,
+     "lignes": 6
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      840,
+      345,
+      580,
+      570
+     ]
+    },
+    {
+     "id": "eL1",
+     "type": "efface",
+     "box": [
+      536,
+      1197,
+      22,
+      97
+     ]
+    },
+    {
+     "id": "eL2",
+     "type": "efface",
+     "box": [
+      600,
+      1172,
+      116,
+      24
+     ]
+    },
+    {
+     "id": "eR1",
+     "type": "efface",
+     "box": [
+      1228,
+      1224,
+      16,
+      56
+     ]
+    },
+    {
+     "id": "eR2",
+     "type": "efface",
+     "box": [
+      1292,
+      1168,
+      140,
+      26
+     ]
+    },
+    {
+     "id": "aL",
+     "type": "texte",
+     "box": [
+      556,
+      1192,
+      156,
+      100
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    },
+    {
+     "id": "aR",
+     "type": "texte",
+     "box": [
+      1240,
+      1190,
+      188,
+      96
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Know What You Eat",
+    "c": "What you eat shows on your face. The Calyra app shows what's in your meal from one photo.",
+    "aL": "Guessing\n& tired",
+    "aR": "Aware\n& fresh",
+    "n": "2",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "t": "Znaj šta jedeš",
+    "c": "Ono što jedeš vidi se na licu. Aplikacija Calyra ti sa jedne slike pokaže šta je u obroku.",
+    "aL": "Nagađa\ni umoran",
+    "aR": "Svestan\ni svež",
+    "n": "2",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "t": "Tudd, mit eszel",
+    "c": "Amit eszel, az arcodon is látszik. A Calyra alkalmazás egy fotóból megmutatja, mi van az ételedben.",
+    "aL": "Találgat\nés fáradt",
+    "aR": "Tudatos\nés friss",
+    "n": "2",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "t": "Sappi cosa mangi",
+    "c": "Quello che mangi si vede sul viso. L'app Calyra ti mostra cosa c'è nel piatto da una foto.",
+    "aL": "A caso\ne stanco",
+    "aR": "Attento\ne fresco",
+    "n": "2",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "t": "Știi ce mănânci",
+    "c": "Ce mănânci se vede pe față. Aplicația Calyra îți arată ce e în farfurie dintr-o poză.",
+    "aL": "Ghicește\nși e obosit",
+    "aR": "Atent\nși odihnit",
+    "n": "2",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "t": "Wisse, was du isst",
+    "c": "Was du isst, sieht man im Gesicht. Die Calyra-App zeigt dir per Foto, was in deinem Essen steckt.",
+    "aL": "Raten\n& müde",
+    "aR": "Bewusst\n& frisch",
+    "n": "2",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   },
+   "tr": {
+    "t": "Ne Yediğini Bil",
+    "c": "Ne yediğin yüzüne yansır. Calyra uygulaması tek fotoğrafla tabağında ne olduğunu gösterir.",
+    "aL": "Habersiz\nve yorgun",
+    "aR": "Bilinçli\nve dinç",
+    "n": "2",
+    "carte": {
+     "calories": "Kalori",
+     "proteines": "Protein",
+     "lipides": "Yağ",
+     "glucides": "Karbonhidrat"
+    }
+   }
+  },
+  {
+   "image": "images/source/7701456892601584903/5.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      332,
+      213,
+      126,
+      118
+     ],
+     "haut": 106,
+     "rayon": 0.5,
+     "marge": 18,
+     "largeur": 106,
+     "taille": 66
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      457,
+      212,
+      963,
+      122
+     ],
+     "taille": 80,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "gras": 1.5
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      735,
+      1180,
+      165
+     ],
+     "taille": 54,
+     "lignes": 2
+    },
+    {
+     "id": "eL1",
+     "type": "efface",
+     "box": [
+      536,
+      1197,
+      22,
+      97
+     ]
+    },
+    {
+     "id": "eL2",
+     "type": "efface",
+     "box": [
+      600,
+      1172,
+      116,
+      24
+     ]
+    },
+    {
+     "id": "eR1",
+     "type": "efface",
+     "box": [
+      1228,
+      1224,
+      16,
+      56
+     ]
+    },
+    {
+     "id": "eR2",
+     "type": "efface",
+     "box": [
+      1292,
+      1168,
+      140,
+      26
+     ]
+    },
+    {
+     "id": "aL",
+     "type": "texte",
+     "box": [
+      556,
+      1192,
+      156,
+      100
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    },
+    {
+     "id": "aR",
+     "type": "texte",
+     "box": [
+      1240,
+      1190,
+      188,
+      96
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Simple Skincare",
+    "c": "Cleanse, moisturise and protect for clearer, healthier-looking skin.",
+    "aL": "Dull\n& rough",
+    "aR": "Clearer\n& healthier",
+    "n": "3"
+   },
+   "sr": {
+    "t": "Jednostavna nega kože",
+    "c": "Očisti, hidriraj i zaštiti kožu da bude čistija i zdravija.",
+    "aL": "Bez sjaja\ni gruba",
+    "aR": "Čistija\ni zdravija",
+    "n": "3"
+   },
+   "hu": {
+    "t": "Egyszerű bőrápolás",
+    "c": "Tisztítsd, hidratáld és védd a tisztább, egészségesebb bőrért.",
+    "aL": "Fakó\nés érdes",
+    "aR": "Tisztább\nés üdébb",
+    "n": "3"
+   },
+   "it": {
+    "t": "Skincare semplice",
+    "c": "Detergi, idrata e proteggi per una pelle più pulita e sana.",
+    "aL": "Spenta\ne ruvida",
+    "aR": "Più pulita\ne sana",
+    "n": "3"
+   },
+   "ro": {
+    "t": "Îngrijire simplă",
+    "c": "Curăță, hidratează și protejează pentru un ten mai curat și mai sănătos.",
+    "aL": "Tern\nși aspru",
+    "aR": "Mai curat\nși sănătos",
+    "n": "3"
+   },
+   "de": {
+    "t": "Einfache Hautpflege",
+    "c": "Reinigen, pflegen und schützen für klarere, gesünder wirkende Haut.",
+    "aL": "Fahl\n& rau",
+    "aR": "Klarer\n& gesünder",
+    "n": "3"
+   },
+   "tr": {
+    "t": "Basit Cilt Bakımı",
+    "c": "Temizle, nemlendir ve koru: daha temiz, sağlıklı görünen bir cilt.",
+    "aL": "Mat\nve pürüzlü",
+    "aR": "Temiz\nve sağlıklı",
+    "n": "3"
+   }
+  },
+  {
+   "image": "images/source/7701456892601584903/6.jpg",
+   "zones": [
+    {
+     "id": "n",
+     "type": "pastille",
+     "box": [
+      451,
+      213,
+      126,
+      118
+     ],
+     "haut": 106,
+     "rayon": 0.5,
+     "marge": 18,
+     "largeur": 106,
+     "taille": 66
+    },
+    {
+     "id": "t",
+     "type": "texte",
+     "box": [
+      572,
+      212,
+      848,
+      122
+     ],
+     "taille": 80,
+     "police": "questrial",
+     "align": "gauche",
+     "lignes": 1,
+     "gras": 1.5
+    },
+    {
+     "id": "c",
+     "type": "conseil",
+     "box": [
+      130,
+      735,
+      1180,
+      165
+     ],
+     "taille": 54,
+     "lignes": 2
+    },
+    {
+     "id": "eL1",
+     "type": "efface",
+     "box": [
+      536,
+      1197,
+      22,
+      97
+     ]
+    },
+    {
+     "id": "eL2",
+     "type": "efface",
+     "box": [
+      600,
+      1172,
+      116,
+      24
+     ]
+    },
+    {
+     "id": "eR1",
+     "type": "efface",
+     "box": [
+      1228,
+      1224,
+      16,
+      56
+     ]
+    },
+    {
+     "id": "eR2",
+     "type": "efface",
+     "box": [
+      1292,
+      1168,
+      140,
+      26
+     ]
+    },
+    {
+     "id": "aL",
+     "type": "texte",
+     "box": [
+      556,
+      1192,
+      156,
+      100
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    },
+    {
+     "id": "aR",
+     "type": "texte",
+     "box": [
+      1240,
+      1190,
+      188,
+      96
+     ],
+     "taille": 36,
+     "police": "fin",
+     "couleur": "#A52934",
+     "angle": -12,
+     "lignes": 2,
+     "marge": 0
+    }
+   ],
+   "en": {
+    "t": "Lip Scrub",
+    "c": "Removes dead skin, softens dry lips and keeps them smooth.",
+    "aL": "Dry\n& flaky",
+    "aR": "Smooth\n& soft",
+    "n": "4"
+   },
+   "sr": {
+    "t": "Piling za usne",
+    "c": "Uklanja mrtvu kožu, omekšava suve usne i čuva ih glatkim.",
+    "aL": "Suve\ni ispucale",
+    "aR": "Glatke\ni meke",
+    "n": "4"
+   },
+   "hu": {
+    "t": "Ajakradír",
+    "c": "Eltávolítja az elhalt hámot, puhítja a száraz ajkat és simán tartja.",
+    "aL": "Száraz\nés hámló",
+    "aR": "Sima\nés puha",
+    "n": "4"
+   },
+   "it": {
+    "t": "Scrub labbra",
+    "c": "Rimuove le pellicine, ammorbidisce le labbra secche e le mantiene lisce.",
+    "aL": "Secche\ne rovinate",
+    "aR": "Lisce\ne morbide",
+    "n": "4"
+   },
+   "ro": {
+    "t": "Exfoliant de buze",
+    "c": "Îndepărtează pielea moartă, înmoaie buzele uscate și le păstrează fine.",
+    "aL": "Uscate\nși crăpate",
+    "aR": "Fine\nși moi",
+    "n": "4"
+   },
+   "de": {
+    "t": "Lippenpeeling",
+    "c": "Entfernt abgestorbene Haut, macht trockene Lippen weich und glatt.",
+    "aL": "Trocken\n& rissig",
+    "aR": "Glatt\n& weich",
+    "n": "4"
+   },
+   "tr": {
+    "t": "Dudak Peelingi",
+    "c": "Ölü deriyi temizler, kuru dudakları yumuşatır ve pürüzsüz tutar.",
+    "aL": "Kuru\nve çatlak",
+    "aR": "Pürüzsüz\nve yumuşak",
+    "n": "4"
+   }
+  }
+ ]
+}

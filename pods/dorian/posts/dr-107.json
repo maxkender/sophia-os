@@ -1,0 +1,466 @@
+{
+ "id": "dr-107",
+ "format": "tier",
+ "source": {
+  "url": "https://www.tiktok.com/@dorian.frog/photo/7700735269833608454",
+  "vues": 76700,
+  "publie_le": "2026-10-25",
+  "accroche": "tier list of Linux distros"
+ },
+ "titre": {
+  "en": "tier list of Linux distros",
+  "lt": "tier sąrašas: Linux distribucijos",
+  "de": "Tierlist der Linux-Distros",
+  "pl": "tier lista dystrybucji Linuxa",
+  "cs": "tier list linuxových distribucí",
+  "hu": "tier list: Linux disztrók"
+ },
+ "legendes": {
+  "en": "#linux #computerscience #tierlist #niche",
+  "lt": "#linux #programavimas #tierlist #nišinis",
+  "de": "#linux #informatik #tierlist #nische",
+  "pl": "#linux #informatyka #tierlist #nisza",
+  "cs": "#linux #informatika #tierlist #nika",
+  "hu": "#linux #informatika #tierlist #niche"
+ },
+ "musique": {
+  "titre": "Loving machine slowed instrumental - ew, gif",
+  "url": "https://www.tiktok.com/music/original-sound-7277055046490032942"
+ },
+ "notes": "Remake du post prouvé de @dorian.frog (« tier list of Linux distros », 76,7 k vues, 25/10), consigne d'Adrien du 09/12 (refaire aussi ses posts de code). Nouveau format `tier` de l'atelier : sa couverture (un vrai manchot détouré à la place de Tux, une puce et un portable des années 90 en bas) et sa grille S+ à F, des noms dans les cases (jamais de logos). Notre classement à nous. Sophia en recommandation au bas de la grille avec son icône (angle « OTHERWISE »). En, lt, de, pl, cs, hu.",
+ "slides": [
+  {
+   "type": "tier_couverture",
+   "en": {
+    "haut": "tier list of",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "distros",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 0
+   },
+   "lt": {
+    "haut": "tier sąrašas:",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "distribucijos",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 1
+   },
+   "de": {
+    "haut": "Tierlist der",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "Distros",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 2
+   },
+   "pl": {
+    "haut": "tier lista",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "dystrybucje",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 3
+   },
+   "cs": {
+    "haut": "tier list",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "distribuce",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 4
+   },
+   "hu": {
+    "haut": "tier list:",
+    "image": "images/objets/manchot.png",
+    "titre": "Linux",
+    "sous": "disztrók",
+    "coins": [
+     "images/objets/puce-processeur.png",
+     "images/objets/portable-retro.png"
+    ],
+    "variante": 5
+   }
+  },
+  {
+   "type": "tier",
+   "app": "sophia",
+   "en": {
+    "entete": "fight me in the comments.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "knowing a bit about everything makes every comment war easier to win. i recommend the sophia app: short courses written by real university professors."
+   },
+   "lt": {
+    "entete": "ginčykimės komentaruose.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "kai žinai po truputį apie viską, kiekvieną ginčą komentaruose laimėti lengviau. rekomenduoju programėlę sophia: trumpi kursai, parašyti tikrų universiteto profesorių."
+   },
+   "de": {
+    "entete": "streit mit mir in den kommentaren.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "wer von allem ein bisschen weiß, gewinnt jede kommentar-schlacht leichter. ich empfehle die sophia-app: kurze kurse von echten uni-professoren."
+   },
+   "pl": {
+    "entete": "pokłóćmy się w komentarzach.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "jak wiesz trochę o wszystkim, łatwiej wygrać każdą kłótnię w komentarzach. polecam aplikację sophia: krótkie kursy pisane przez prawdziwych profesorów uniwersyteckich."
+   },
+   "cs": {
+    "entete": "pohádej se se mnou v komentářích.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "když víš trochu o všem, každou hádku v komentářích vyhraješ snáz. doporučuju aplikaci sophia: krátké kurzy od skutečných univerzitních profesorů."
+   },
+   "hu": {
+    "entete": "vitatkozz velem kommentben.",
+    "rangs": [
+     {
+      "r": "S+",
+      "items": [
+       "Linux Mint",
+       "Debian",
+       "Fedora",
+       "Pop!_OS"
+      ]
+     },
+     {
+      "r": "A",
+      "items": [
+       "Ubuntu",
+       "Arch",
+       "Zorin OS",
+       "openSUSE"
+      ]
+     },
+     {
+      "r": "B",
+      "items": [
+       "Manjaro",
+       "elementary OS",
+       "Kali",
+       "NixOS"
+      ]
+     },
+     {
+      "r": "C",
+      "items": [
+       "Void",
+       "Slackware",
+       "Kubuntu",
+       "MX Linux"
+      ]
+     },
+     {
+      "r": "D",
+      "items": [
+       "Gentoo",
+       "Puppy Linux",
+       "Solus",
+       "CRUX"
+      ]
+     },
+     {
+      "r": "F",
+      "items": [
+       "Hannah Montana Linux",
+       "Red Star OS",
+       "Linux From Scratch",
+       "Tiny Core"
+      ]
+     }
+    ],
+    "sophia": "ha mindenről tudsz egy kicsit, minden kommentháborút könnyebb megnyerni. a sophia appot ajánlom: rövid kurzusok valódi egyetemi tanároktól."
+   }
+  }
+ ]
+}

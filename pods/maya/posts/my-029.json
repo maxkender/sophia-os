@@ -1,0 +1,656 @@
+{
+ "id": "my-029",
+ "format": "liste",
+ "source": {
+  "url": "https://www.tiktok.com/@maya.muscu/photo/7709908066426309910",
+  "vues": 7400,
+  "publie_le": "2026-11-19",
+  "accroche": "AUCUN exercice abdo ne te donnera UNE TAILLE FINE, fais plutôt ça :"
+ },
+ "titre": {
+  "fr": "Les abdos seuls ne t’affineront PAS la taille : voilà ce que je fais à la place",
+  "en": "Abs alone WON’T snatch your waist: here’s what I do instead",
+  "sr": "Sami trbušnjaci ti NEĆE suziti struk: evo šta radim umesto toga",
+  "hu": "A hasizom önmagában NEM karcsúsítja a derekad: ezt csinálom helyette",
+  "it": "Gli addominali da soli NON ti assottiglieranno la vita: ecco cosa faccio invece",
+  "ro": "Abdomenul singur NU îți va subția talia: iată ce fac în schimb",
+  "de": "Bauchübungen allein machen deine Taille NICHT schmaler: das mache ich stattdessen"
+ },
+ "legendes": {
+  "fr": "enregistre pour ta prochaine séance ⌛️ #taillefine #gainage #gymgirls",
+  "en": "save it for your next session ⌛️ #snatchedwaist #coreworkout #gymgirls",
+  "sr": "sačuvaj za sledeći trening ⌛️ #struk #trening #gymgirls",
+  "hu": "mentsd el a következő edzésedre ⌛️ #karcsuderek #edzes #gymgirls",
+  "it": "salvalo per il prossimo allenamento ⌛️ #vitasottile #core #gymgirls",
+  "ro": "salvează-l pentru următorul antrenament ⌛️ #talie #antrenament #gymgirls",
+  "de": "speicher es dir für dein nächstes Training ⌛️ #schmaletaille #core #gymgirls"
+ },
+ "musique": {
+  "titre": "son original",
+  "url": "https://www.tiktok.com/music/son-original-7535184105038793528"
+ },
+ "notes": "Remake (10/12) de son post prouvé du 19/11 (7,4 k vues, « AUCUN exercice abdo ne te donnera UNE TAILLE FINE, fais plutôt ça : », planche de la veille Apify du 10/12) : sa liste « taille fine » (#1 le dos, #2 sa slide « calories & protéines » où elle cite Micron et une marque de whey devenue la slide Calyra, #3 le gainage avec « à éviter »). Nos exercices (illustrations de la banque, autres que ceux de my-020), nos notes ; jamais #ventreplat. Couverture de la banque. 7 langues traduites à la main.",
+ "images": {
+  "assets/calyra/capture-accueil.png": {
+   "source": "capture de l’appli Calyra fournie par Adrien (30/11), détourée et agrandie (Higgsfield remove_background + upscale) ; libellés réécrits au rendu"
+  },
+  "assets/calyra/logo.png": {
+   "source": "logo de Calyra fourni par Adrien (30/11), agrandi (Higgsfield upscale)"
+  },
+  "images/photos/bol-yaourt.png": {
+   "source": "généré (Higgsfield)",
+   "modele": "gpt_image_2_6",
+   "prompt": "Top-down food photo of a round ceramic bowl of thick greek yogurt topped with blueberries, blackberries, banana slices and a little granola, centered, isolated on a plain pure white background with a soft shadow, natural light, appetizing, no text, no logo.",
+   "detoure": "remove_background (Higgsfield)"
+  },
+  "images/photos/couverture-abdos-b.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "soul_2",
+   "prompt": "Realistic phone photo, mirror selfie in a gym changing area with warm light: a young woman with straight black hair in a low ponytail holds a plain phone in front of her face so her face is completely hidden, wearing a plain solid beige sports bra and plain grey joggers, toned midriff, hand on hip. All clothing plain and unbranded, no lettering, no logos, no text anywhere.",
+   "id": "79c63b0b-5d0b-4ed8-9c0d-62b4b2d9cfa1"
+  },
+  "images/exercices/tirage-vertical.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, seated at a lat pulldown machine pulling a wide bar down to her upper chest, viewed from behind slightly to the side. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/rowing-haltere.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, doing a one-arm dumbbell row with one knee and one hand on a flat bench, pulling the dumbbell to her hip, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/oiseau-halteres.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, bent forward at the hips holding light dumbbells, arms opening out to the sides in a reverse fly, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "17595704-7414-4f9b-832f-491d48401f8e"
+  },
+  "images/exercices/superman.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, lying face down on a mat, arms and legs lifted off the floor in a superman hold, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "e6dba595-36db-4bbe-8bb6-9545032a7ddd"
+  },
+  "images/exercices/vacuum.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, standing in side view doing a stomach vacuum breathing exercise, belly pulled in toward the spine, hands on hips, a small curved arrow near the navel. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/planche.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, holding a forearm plank on a pink mat, body in a straight line, side view. Pastel pink and plum palette, plain white background, no text, no logo."
+  },
+  "images/exercices/bird-dog.jpg": {
+   "source": "généré (Higgsfield)",
+   "modele": "nano_banana_2",
+   "prompt": "Flat vector illustration, minimal clean style with soft shading: a young woman with a dark brown high ponytail, pink sports bra and dark plum leggings, on all fours on a mat, opposite arm and leg extended in a straight line, side view. Pastel pink and plum palette, plain white background, no text, no logo.",
+   "id": "25289008-41b7-4626-adc8-3895986b1b4c"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "image": "images/photos/couverture-abdos-b.jpg",
+   "texte_y": 175,
+   "fr": {
+    "texte": "Les abdos seuls ne t’affineront PAS la taille : voilà ce que je fais à la place :"
+   },
+   "en": {
+    "texte": "Abs alone WON’T snatch your waist: here’s what I do instead:"
+   },
+   "sr": {
+    "texte": "Sami trbušnjaci ti NEĆE suziti struk: evo šta radim umesto toga:"
+   },
+   "hu": {
+    "texte": "A hasizom önmagában NEM karcsúsítja a derekad: ezt csinálom helyette:"
+   },
+   "it": {
+    "texte": "Gli addominali da soli NON ti assottiglieranno la vita: ecco cosa faccio invece:"
+   },
+   "ro": {
+    "texte": "Abdomenul singur NU îți va subția talia: iată ce fac în schimb:"
+   },
+   "de": {
+    "texte": "Bauchübungen allein machen deine Taille NICHT schmaler: das mache ich stattdessen:"
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#1",
+   "items": [
+    {
+     "image": "images/exercices/tirage-vertical.jpg"
+    },
+    {
+     "image": "images/exercices/rowing-haltere.jpg"
+    },
+    {
+     "image": "images/exercices/oiseau-halteres.jpg"
+    },
+    {
+     "image": "images/exercices/superman.jpg"
+    }
+   ],
+   "fr": {
+    "sous_titre": "dos · un dos plus large, une taille qui paraît plus fine",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Tirage vertical prise large",
+      "badge": "4 × 10-12 reps",
+      "note": "Poitrine sortie, tire vers le haut du torse"
+     },
+     {
+      "nom": "Rowing haltère",
+      "badge": "3 × 10 reps / côté",
+      "note": "Coude près du corps, sans tourner le buste"
+     },
+     {
+      "nom": "Oiseau haltères",
+      "badge": "3 × 15 reps",
+      "note": "Léger, bras presque tendus"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 reps",
+      "note": "Lève bras et jambes, regard au sol"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "back · a wider back, a waist that looks smaller",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Wide-grip lat pulldown",
+      "badge": "4 × 10-12 reps",
+      "note": "Chest up, pull to your upper chest"
+     },
+     {
+      "nom": "Dumbbell row",
+      "badge": "3 × 10 reps / side",
+      "note": "Elbow close to your body, no twisting"
+     },
+     {
+      "nom": "Dumbbell reverse fly",
+      "badge": "3 × 15 reps",
+      "note": "Light, arms almost straight"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 reps",
+      "note": "Lift arms and legs, eyes on the floor"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "leđa · šira leđa, struk koji deluje tanje",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Lat povlačenje širokim hvatom",
+      "badge": "4 × 10-12 pon.",
+      "note": "Grudi napred, vuci ka gornjem delu grudi"
+     },
+     {
+      "nom": "Veslanje bučicom",
+      "badge": "3 × 10 pon. / strana",
+      "note": "Lakat uz telo, bez okretanja trupa"
+     },
+     {
+      "nom": "Razvlačenje bučicama",
+      "badge": "3 × 15 pon.",
+      "note": "Lagano, ruke skoro ispružene"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 pon.",
+      "note": "Podigni ruke i noge, pogled u pod"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "hát · szélesebb hát, karcsúbbnak tűnő derék",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Széles fogású lehúzás",
+      "badge": "4 × 10-12 ism.",
+      "note": "Mellkas ki, a mellkas tetejéig húzd"
+     },
+     {
+      "nom": "Egykezes evezés",
+      "badge": "3 × 10 ism. / oldal",
+      "note": "Könyök a testnél, felsőtest csavarás nélkül"
+     },
+     {
+      "nom": "Széttárás kézisúlyzóval",
+      "badge": "3 × 15 ism.",
+      "note": "Könnyű súllyal, majdnem nyújtott karral"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 ism.",
+      "note": "Emeld a karod és a lábad, nézz a földre"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "schiena · una schiena più ampia, una vita che sembra più sottile",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Lat machine presa larga",
+      "badge": "4 × 10-12 rip.",
+      "note": "Petto in fuori, tira verso la parte alta del petto"
+     },
+     {
+      "nom": "Rematore con manubrio",
+      "badge": "3 × 10 rip. / lato",
+      "note": "Gomito vicino al corpo, senza ruotare il busto"
+     },
+     {
+      "nom": "Alzate a busto flesso",
+      "badge": "3 × 15 rip.",
+      "note": "Leggero, braccia quasi tese"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 rip.",
+      "note": "Solleva braccia e gambe, sguardo a terra"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "spate · un spate mai lat, o talie care pare mai subțire",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Helcometru priză largă",
+      "badge": "4 × 10-12 rep.",
+      "note": "Pieptul înainte, trage spre partea de sus a pieptului"
+     },
+     {
+      "nom": "Ramat cu ganteră",
+      "badge": "3 × 10 rep. / parte",
+      "note": "Cotul lângă corp, fără să rotești trunchiul"
+     },
+     {
+      "nom": "Fluturări cu gantere",
+      "badge": "3 × 15 rep.",
+      "note": "Ușor, brațele aproape întinse"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 rep.",
+      "note": "Ridică brațele și picioarele, privirea în jos"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Rücken · ein breiterer Rücken, eine Taille, die schmaler wirkt",
+    "titre": [
+     "schmale",
+     "Taille"
+    ],
+    "items": [
+     {
+      "nom": "Latzug mit weitem Griff",
+      "badge": "4 × 10-12 Wdh.",
+      "note": "Brust raus, zur oberen Brust ziehen"
+     },
+     {
+      "nom": "Kurzhantelrudern",
+      "badge": "3 × 10 Wdh. / Seite",
+      "note": "Ellbogen am Körper, ohne Oberkörper zu drehen"
+     },
+     {
+      "nom": "Reverse Fly",
+      "badge": "3 × 15 Wdh.",
+      "note": "Leicht, Arme fast gestreckt"
+     },
+     {
+      "nom": "Superman",
+      "badge": "3 × 12 Wdh.",
+      "note": "Arme und Beine heben, Blick zum Boden"
+     }
+    ]
+   }
+  },
+  {
+   "type": "calyra",
+   "marque": "#2",
+   "fr": {
+    "titre": [
+     "calories &",
+     "protéines"
+    ],
+    "texte": "Une taille plus fine, c’est surtout moins de gras autour : un léger déficit, des repas complets et assez de protéines pour garder ton muscle. Je prends mes assiettes en photo sur **l’appli Calyra**, qui m’en estime les calories et les macros.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protéines",
+     "lipides": "Lipides",
+     "glucides": "Glucides"
+    }
+   },
+   "en": {
+    "titre": [
+     "calories &",
+     "protein"
+    ],
+    "texte": "A smaller waist is mostly less fat around it: a slight deficit, complete meals and enough protein to keep your muscle. I snap my plates in **the Calyra app**, which estimates their calories and macros for me.",
+    "carte": {
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs"
+    }
+   },
+   "sr": {
+    "titre": [
+     "kalorije &",
+     "proteini"
+    ],
+    "texte": "Uži struk je pre svega manje masnoće oko njega: blagi deficit, puni obroci i dovoljno proteina da sačuvaš mišiće. Slikam tanjire u **aplikaciji Calyra**, koja mi proceni kalorije i makroe.",
+    "carte": {
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati"
+    }
+   },
+   "hu": {
+    "titre": [
+     "kalória &",
+     "fehérje"
+    ],
+    "texte": "A karcsúbb derék főleg kevesebb zsírt jelent körülötte: enyhe kalóriadeficit, teljes étkezések és elég fehérje, hogy megtartsd az izmod. Lefotózom a tányéromat a **Calyra alkalmazásban**, ami megbecsüli a kalóriákat és a makrókat.",
+    "carte": {
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát"
+    }
+   },
+   "it": {
+    "titre": [
+     "calorie &",
+     "proteine"
+    ],
+    "texte": "Una vita più sottile è soprattutto meno grasso intorno: un leggero deficit, pasti completi e abbastanza proteine per mantenere il muscolo. Fotografo i miei piatti nell’**app Calyra**, che me ne stima calorie e macro.",
+    "carte": {
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati"
+    }
+   },
+   "ro": {
+    "titre": [
+     "calorii &",
+     "proteine"
+    ],
+    "texte": "O talie mai subțire înseamnă mai ales mai puțină grăsime în jur: un deficit ușor, mese complete și destule proteine ca să-ți păstrezi mușchii. Îmi fotografiez farfuriile în **aplicația Calyra**, care îmi estimează caloriile și macronutrienții.",
+    "carte": {
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați"
+    }
+   },
+   "de": {
+    "titre": [
+     "kalorien &",
+     "protein"
+    ],
+    "texte": "Eine schmalere Taille heißt vor allem weniger Fett drumherum: ein leichtes Defizit, vollständige Mahlzeiten und genug Protein, um deine Muskeln zu halten. Ich fotografiere meine Teller in der **Calyra-App**, die mir Kalorien und Makros schätzt.",
+    "carte": {
+     "calories": "Kalorien",
+     "proteines": "Protein",
+     "lipides": "Fett",
+     "glucides": "Kohlenhydrate"
+    }
+   }
+  },
+  {
+   "type": "liste",
+   "marque": "#3",
+   "items": [
+    {
+     "image": "images/exercices/vacuum.jpg"
+    },
+    {
+     "image": "images/exercices/planche.jpg"
+    },
+    {
+     "image": "images/exercices/bird-dog.jpg"
+    },
+    {
+     "eviter": true
+    }
+   ],
+   "fr": {
+    "sous_titre": "gainage · renforcer sans élargir",
+    "titre": [
+     "taille",
+     "fine"
+    ],
+    "items": [
+     {
+      "nom": "Vacuum",
+      "badge": "5 × 20 sec",
+      "note": "Expire tout, nombril vers la colonne"
+     },
+     {
+      "nom": "Planche",
+      "badge": "3 × 30-45 sec",
+      "note": "Corps aligné, fessiers serrés"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / côté",
+      "note": "Bras et jambe opposés, bassin stable"
+     },
+     {
+      "nom": "À éviter",
+      "badge": "crunchs obliques lestés",
+      "note": "Ils épaississent les côtés de la taille"
+     }
+    ]
+   },
+   "en": {
+    "sous_titre": "core · stronger without getting wider",
+    "titre": [
+     "snatched",
+     "waist"
+    ],
+    "items": [
+     {
+      "nom": "Stomach vacuum",
+      "badge": "5 × 20 sec",
+      "note": "Breathe all out, belly button to spine"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Body in a line, glutes squeezed"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 reps / side",
+      "note": "Opposite arm and leg, hips stable"
+     },
+     {
+      "nom": "Avoid",
+      "badge": "weighted side crunches",
+      "note": "They thicken the sides of your waist"
+     }
+    ]
+   },
+   "sr": {
+    "sous_titre": "core · jačanje bez širenja",
+    "titre": [
+     "uzan",
+     "struk"
+    ],
+    "items": [
+     {
+      "nom": "Vakuum",
+      "badge": "5 × 20 sek.",
+      "note": "Izdahni sve, pupak ka kičmi"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sek.",
+      "note": "Telo u liniji, gluteusi stisnuti"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 pon. / strana",
+      "note": "Suprotna ruka i noga, karlica mirna"
+     },
+     {
+      "nom": "Izbegavaj",
+      "badge": "kosi trbušnjaci s tegom",
+      "note": "Zadebljavaju bokove struka"
+     }
+    ]
+   },
+   "hu": {
+    "sous_titre": "törzs · erősítés szélesedés nélkül",
+    "titre": [
+     "karcsú",
+     "derék"
+    ],
+    "items": [
+     {
+      "nom": "Vákuum",
+      "badge": "5 × 20 mp",
+      "note": "Fújd ki az összes levegőt, köldök a gerinc felé"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 mp",
+      "note": "Egyenes test, feszes fenék"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 ism. / oldal",
+      "note": "Ellentétes kar és láb, stabil csípő"
+     },
+     {
+      "nom": "Kerüld",
+      "badge": "ferde hasprés súllyal",
+      "note": "Vastagítják a derék oldalát"
+     }
+    ]
+   },
+   "it": {
+    "sous_titre": "core · rinforzare senza allargare",
+    "titre": [
+     "vita",
+     "sottile"
+    ],
+    "items": [
+     {
+      "nom": "Vacuum",
+      "badge": "5 × 20 sec",
+      "note": "Butta fuori tutta l’aria, ombelico verso la colonna"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpo allineato, glutei stretti"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rip. / lato",
+      "note": "Braccio e gamba opposti, bacino fermo"
+     },
+     {
+      "nom": "Da evitare",
+      "badge": "crunch obliqui con peso",
+      "note": "Ispessiscono i lati della vita"
+     }
+    ]
+   },
+   "ro": {
+    "sous_titre": "core · întărire fără lățire",
+    "titre": [
+     "talie",
+     "subțire"
+    ],
+    "items": [
+     {
+      "nom": "Vacuum",
+      "badge": "5 × 20 sec",
+      "note": "Expiră tot, buricul spre coloană"
+     },
+     {
+      "nom": "Planșă",
+      "badge": "3 × 30-45 sec",
+      "note": "Corpul aliniat, fesierii strânși"
+     },
+     {
+      "nom": "Bird dog",
+      "badge": "3 × 10 rep. / parte",
+      "note": "Brațul și piciorul opus, bazinul stabil"
+     },
+     {
+      "nom": "De evitat",
+      "badge": "abdomene oblice cu greutate",
+      "note": "Îngroașă laturile taliei"
+     }
+    ]
+   },
+   "de": {
+    "sous_titre": "Rumpf · stärken, ohne breiter zu werden",
+    "titre": [
+     "schmale",
+     "Taille"
+    ],
+    "items": [
+     {
+      "nom": "Vacuum",
+      "badge": "5 × 20 Sek.",
+      "note": "Ganz ausatmen, Nabel zur Wirbelsäule"
+     },
+     {
+      "nom": "Plank",
+      "badge": "3 × 30-45 Sek.",
+      "note": "Körper in einer Linie, Po angespannt"
+     },
+     {
+      "nom": "Bird Dog",
+      "badge": "3 × 10 Wdh. / Seite",
+      "note": "Gegenüberliegender Arm und Bein, Becken stabil"
+     },
+     {
+      "nom": "Vermeiden",
+      "badge": "seitliche Crunches mit Gewicht",
+      "note": "Sie machen die Taille an den Seiten breiter"
+     }
+    ]
+   }
+  }
+ ]
+}

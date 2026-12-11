@@ -1,6 +1,6 @@
 import { assertEquals } from "jsr:@std/assert@1";
 
-import { instantPostTiktok, plafondEnfilage, profilIllisible, separerTropRecents } from "./import_nouveaux.ts";
+import { garderNouveaux, instantPostTiktok, plafondEnfilage, profilIllisible, separerTropRecents } from "./import_nouveaux.ts";
 
 // Un identifiant TikTok porte son heure de création dans ses 32 bits hauts.
 const idA = (sec: number) => (BigInt(sec) << 32n).toString();
@@ -63,4 +63,19 @@ Deno.test("profilIllisible : un profil lu, même vide, n'est pas un échec", () 
   assertEquals(profilIllisible({ vus: 0, apifyErreur: null }), null);
   // La page TikTok a donné des slideshows : Apify en panne ne bloque pas.
   assertEquals(profilIllisible({ vus: 12, apifyErreur: "Apify 401" }), null);
+});
+
+Deno.test("garderNouveaux : une source épuisée ne reprend que les posts publiés depuis son dernier relevé", () => {
+  const releve = new Date((MAINTENANT - 7 * JOUR) * 1000);
+  const nouveau = url(MAINTENANT - 2 * JOUR);
+  const justeAvant = url(MAINTENANT - 7 * JOUR - 3600); // dans la marge de 2 heures : gardé
+  const catalogue = url(MAINTENANT - 40 * JOUR);
+  const inconnu = "https://www.tiktok.com/@source/photo/abc";
+  assertEquals(garderNouveaux([catalogue, nouveau, justeAvant, inconnu], new Map(), releve), [nouveau, justeAvant]);
+  // Le createTime du listing l'emporte sur l'identifiant.
+  const republie = url(MAINTENANT - 40 * JOUR);
+  const id = republie.split("/").pop()!;
+  assertEquals(garderNouveaux([republie], new Map([[id, MAINTENANT - JOUR]]), releve), [republie]);
+  // Jamais relevée : tout passe.
+  assertEquals(garderNouveaux([catalogue, nouveau], new Map(), null), [catalogue, nouveau]);
 });

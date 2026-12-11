@@ -16,6 +16,7 @@ import { identiteSlack, urlConnexionSlack } from "../_shared/slack_connect.ts";
 import { estLabelFileSlideshow } from "../_shared/labels_file.ts";
 import { lireProfilTiktokFiable as lireProfilTiktok, lireProfilTiktokFiable } from "../_shared/profil_tiktok.ts";
 import { lireProfilApify } from "../_shared/apify.ts";
+import { releverParLots } from "../_shared/releve_warmup.ts";
 import { generateTextFast, ocrFrame } from "../_shared/gemini.ts";
 import { estAnglais, lireTraduction, type PostQc, promptTraduction } from "../_shared/qc_traduction.ts";
 import { lireTextesHandle, normaliserHandle, texteHandle, verifierHandlePropose } from "../_shared/handle_tiktok.ts";
@@ -1099,38 +1100,24 @@ const PAGES_EN_PARALLELE = 4;
 async function releverWarmup(supabase: Supabase) {
   const { data, error } = await supabase.rpc("ckd_warmup_a_relever");
   if (error) throw error;
-  const comptes = (data ?? []) as { compte_id: string; handle: string }[];
-
-  const lignes: Record<string, unknown>[] = [];
-  for (let i = 0; i < comptes.length; i += PAGES_EN_PARALLELE) {
-    const lot = comptes.slice(i, i + PAGES_EN_PARALLELE);
-    const profils = await Promise.all(lot.map((c) => lireProfilTiktok(c.handle)));
-    lot.forEach((c, k) => {
-      const p = profils[k]!;
-      lignes.push({
-        compte_id: c.compte_id,
-        handle: c.handle,
-        existe: p.existe,
-        cree_tiktok_at: p.creeLe,
-        abonnements: p.abonnements,
-        likes: p.likes,
-        abonnes: p.abonnes,
-        videos: p.videos,
-        erreur: p.erreur,
-      });
-    });
-  }
-  if (lignes.length > 0) {
-    const { error: errIns } = await supabase.from("ckd_warmup_releves").insert(lignes);
-    if (errIns) throw errIns;
-  }
-  return {
-    ok: true,
-    comptes: lignes.length,
-    existent: lignes.filter((l) => l.existe === true).length,
-    introuvables: lignes.filter((l) => l.existe === false).length,
-    illisibles: lignes.filter((l) => l.existe === null).length,
-  };
+  const comptes = ((data ?? []) as { compte_id: string; handle: string }[]).map((c) => ({ compte_id: String(c.compte_id), handle: c.handle }));
+  // 10/12 : par passages (cron toutes les 10 min à 8 h et 20 h, Paris). Un compte relevé depuis
+  // moins de 90 min est sauté ; chaque lot est enregistré dès qu'il est lu ; un passage s'arrête
+  // avant la limite de 150 s (avant : tout à la fin, et 504 sans rien enregistrer à 702 comptes).
+  const depuis = new Date(Date.now() - 90 * 60_000).toISOString();
+  const recents = await lireParLots<{ compte_id: string }>(comptes.map((c) => c.compte_id), "Relevés récents du warm-up", (lot) =>
+    supabase.from("ckd_warmup_releves").select("compte_id").in("compte_id", lot).gte("releve_at", depuis));
+  return await releverParLots({
+    comptes,
+    dejaLus: new Set((recents ?? []).map((r) => String(r.compte_id))),
+    lire: (handle) => lireProfilTiktok(handle),
+    enregistrer: async (lignes) => {
+      const { error: errIns } = await supabase.from("ckd_warmup_releves").insert(lignes);
+      if (errIns) throw errIns;
+    },
+    parallele: PAGES_EN_PARALLELE,
+    budgetMs: 100_000,
+  });
 }
 
 /**

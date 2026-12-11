@@ -1,0 +1,731 @@
+{
+ "id": "tg-070",
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "105cf8e3-0ed6-4aa3-91eb-0e808abe6d7e",
+ "titre": {
+  "en": "5 things that make studying less painful with adhd",
+  "bg": "5 неща, които правят ученето с адхд по-леко",
+  "cs": "5 věcí, které s adhd ulehčí učení",
+  "de": "5 dinge, die lernen mit adhs leichter machen",
+  "el": "5 πράγματα που κάνουν το διάβασμα πιο εύκολο με ΔΕΠΥ",
+  "es-419": "5 cosas que hacen que estudiar duela menos con tdah",
+  "fr": "5 choses qui rendent les révisions moins pénibles avec un tdah",
+  "hu": "5 dolog, amitől a tanulás könnyebb adhd-val",
+  "it": "5 cose che rendono lo studio meno pesante con l'adhd",
+  "lv": "5 lietas, kas ar adhd padara mācīšanos vieglāku",
+  "pt-BR": "5 coisas que deixam estudar menos doloroso com tdah",
+  "ro": "5 lucruri care fac învățatul mai ușor cu adhd",
+  "sr": "5 stvari zbog kojih je učenje lakše sa adhd",
+  "tr": "dehb ile ders çalışmayı kolaylaştıran 5 şey"
+ },
+ "legendes": {
+  "en": "#adhd #studytips #focus #brain #student",
+  "bg": "#адхд #съветизаучене #фокус #мозък #студент",
+  "cs": "#adhd #uceni #fokus #mozek #student",
+  "de": "#adhs #lerntipps #fokus #gehirn #studium",
+  "el": "#δεπυ #διάβασμα #συγκέντρωση #εγκέφαλος #φοιτητής",
+  "es-419": "#tdah #tipsdeestudio #enfoque #cerebro #estudiante",
+  "fr": "#tdah #astucesrevision #concentration #cerveau #etudiant",
+  "hu": "#adhd #tanulás #fókusz #agy #diák",
+  "it": "#adhd #consiglistudio #concentrazione #cervello #studente",
+  "lv": "#adhd #mācīšanās #fokuss #smadzenes #students",
+  "pt-BR": "#tdah #dicasdeestudo #foco #cerebro #estudante",
+  "ro": "#adhd #sfaturideinvatat #focus #creier #student",
+  "sr": "#adhd #ucenje #fokus #mozak #student",
+  "tr": "#dehb #dersçalışma #odak #beyin #öğrenci"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-7695559841083427592"
+ },
+ "notes": "Déclinaison G1 de tg-046 (famille gagnante de la boîte du 09/12 : es-419 3,2 k, bg 1,4 k, hu 712), titre du parent mot pour mot, autres idées. Couverture : IRM neuve (irm-070). Slide Calyra (« a real lunch while you study », repas c3e90429, sans logo ni « pro tip »), slide Artura sur un détail de tableau (06e64dc6), cta Artura B. Les autres en Seedream.",
+ "banque": {
+  "images/banque/repas-070.jpg": "c3e90429-6297-438e-8791-6767aea425e5",
+  "images/banque/a-fleurs-tete.jpg": "06e64dc6-78a7-4d50-98ad-b9540aee9ad6"
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "photo": "images/photos/irm-070.jpg",
+   "en": {
+    "titre": "5 things that make studying\nless painful with adhd",
+    "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 неща, които правят\nученето с адхд по-леко",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 věcí, které s adhd\nulehčí učení",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 dinge, die lernen mit\nadhs leichter machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 πράγματα που κάνουν το\nδιάβασμα πιο εύκολο με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 cosas que hacen que estudiar\nduela menos con tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 choses qui rendent les\nrévisions moins pénibles",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 dolog, amitől a tanulás\nkönnyebb adhd-val",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 cose che rendono lo studio\nmeno pesante con l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 lietas, kas ar adhd padara\nmācīšanos vieglāku",
+    "note": "(balstīts neirozinātnē)"
+   },
+   "pt-BR": {
+    "titre": "5 coisas que deixam estudar\nmenos doloroso com tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 lucruri care fac învățatul\nmai ușor cu adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 stvari zbog kojih je učenje\nlakše sa adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb ile ders çalışmayı\nkolaylaştıran 5 şey",
+    "note": "(nörobilim destekli)"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/tel-autre-piece.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "phone in another room",
+    "accroche": "_out of sight_, _out of mind_",
+    "colonne": [
+     "a phone on the desk pulls at your attention even when it's face down, a different room makes studying much easier"
+    ],
+    "chute": "put it on the kitchen counter before you start"
+   },
+   "bg": {
+    "nom": "телефонът в друга стая",
+    "accroche": "_далеч_ от очите, _далеч_ от ума",
+    "colonne": [
+     "телефонът на бюрото дърпа вниманието ти дори с екрана надолу, друга стая прави ученето много по-лесно"
+    ],
+    "chute": "остави го в кухнята, преди да започнеш"
+   },
+   "cs": {
+    "nom": "telefon v jiné místnosti",
+    "accroche": "_z očí_, z mysli",
+    "colonne": [
+     "telefon na stole táhne pozornost, i když leží displejem dolů, jiná místnost ti učení hodně usnadní"
+    ],
+    "chute": "než začneš, polož ho na kuchyňskou linku"
+   },
+   "de": {
+    "nom": "handy in einem anderen raum",
+    "accroche": "_aus den augen_, _aus dem sinn_",
+    "colonne": [
+     "ein handy auf dem tisch zieht deine aufmerksamkeit, selbst mit dem display nach unten, ein anderer raum macht lernen viel leichter"
+    ],
+    "chute": "leg es vor dem start auf die küchenablage"
+   },
+   "el": {
+    "nom": "το κινητό σε άλλο δωμάτιο",
+    "accroche": "_μακριά από τα μάτια_, _μακριά από το μυαλό_",
+    "colonne": [
+     "ένα κινητό στο γραφείο τραβά την προσοχή σου ακόμα και ανάποδα, ένα άλλο δωμάτιο διευκολύνει πολύ το διάβασμα"
+    ],
+    "chute": "άφησέ το στον πάγκο της κουζίνας πριν ξεκινήσεις"
+   },
+   "es-419": {
+    "nom": "el celular en otra habitación",
+    "accroche": "_fuera de la vista_, _fuera de la mente_",
+    "colonne": [
+     "un celular en el escritorio atrae tu atención incluso boca abajo, otra habitación hace que estudiar sea mucho más fácil"
+    ],
+    "chute": "déjalo en la encimera de la cocina antes de empezar"
+   },
+   "fr": {
+    "nom": "téléphone dans une autre pièce",
+    "accroche": "_loin des yeux_, _loin de la tête_",
+    "colonne": [
+     "un téléphone sur le bureau attire ton attention même face cachée, une autre pièce rend les révisions bien plus faciles"
+    ],
+    "chute": "pose-le sur le plan de travail de la cuisine avant de commencer"
+   },
+   "hu": {
+    "nom": "telefon egy másik szobában",
+    "accroche": "_szem elől_, _agy elől_",
+    "colonne": [
+     "az asztalon heverő telefon akkor is húzza a figyelmed, ha lefordítva van, egy másik szobával sokkal könnyebb tanulni"
+    ],
+    "chute": "tedd a konyhapultra, mielőtt elkezdesz"
+   },
+   "it": {
+    "nom": "il telefono in un'altra stanza",
+    "accroche": "_lontano dagli occhi_, _lontano dalla mente_",
+    "colonne": [
+     "un telefono sulla scrivania attira la tua attenzione anche a faccia in giù, un'altra stanza rende lo studio molto più facile"
+    ],
+    "chute": "mettilo sul piano della cucina prima di iniziare"
+   },
+   "lv": {
+    "nom": "tālrunis citā istabā",
+    "accroche": "_ārpus redzesloka_, ārpus prāta",
+    "colonne": [
+     "tālrunis uz galda velk uzmanību pat ar ekrānu uz leju, cita istaba padara mācīšanos daudz vieglāku"
+    ],
+    "chute": "pirms sākšanas noliec to uz virtuves letes"
+   },
+   "pt-BR": {
+    "nom": "celular em outro cômodo",
+    "accroche": "_longe dos olhos_, _longe da mente_",
+    "colonne": [
+     "o celular na mesa puxa sua atenção mesmo virado para baixo, outro cômodo deixa estudar bem mais fácil"
+    ],
+    "chute": "deixe na bancada da cozinha antes de começar"
+   },
+   "ro": {
+    "nom": "telefonul în altă cameră",
+    "accroche": "_departe_ de ochi, _departe_ de minte",
+    "colonne": [
+     "un telefon pe birou îți trage atenția chiar și cu ecranul în jos, o altă cameră face învățatul mult mai ușor"
+    ],
+    "chute": "pune-l pe blatul din bucătărie înainte să începi"
+   },
+   "sr": {
+    "nom": "telefon u drugoj sobi",
+    "accroche": "_daleko od očiju_, _daleko od uma_",
+    "colonne": [
+     "telefon na stolu vuče pažnju čak i okrenut naopako, druga soba čini učenje mnogo lakšim"
+    ],
+    "chute": "ostavi ga na kuhinjskom pultu pre nego što počneš"
+   },
+   "tr": {
+    "nom": "telefon başka odada",
+    "accroche": "_gözden_ ırak, _akıldan_ ırak",
+    "colonne": [
+     "masadaki telefon ters dönük olsa bile dikkatini çeker, başka bir oda ders çalışmayı çok kolaylaştırır"
+    ],
+    "chute": "başlamadan önce mutfak tezgahına bırak"
+   }
+  },
+  {
+   "type": "calyra",
+   "photo": "images/banque/repas-070.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "a real lunch while you study",
+    "accroche": "protein _keeps_ you _sharp_",
+    "colonne": [
+     "a lunch with protein and vegetables keeps your focus steady through the afternoon session",
+     "i snap my lunch with the calyra app so i know it has enough protein before i sit down"
+    ],
+    "chute": "chickpeas, greens and cottage cheese"
+   },
+   "bg": {
+    "nom": "истински обяд докато учиш",
+    "accroche": "протеинът те пази _концентриран_",
+    "colonne": [
+     "обяд с протеин и зеленчуци държи фокуса ти стабилен през следобедната сесия",
+     "снимам обяда си с приложението calyra, за да знам, че има достатъчно протеин, преди да седна"
+    ],
+    "chute": "нахут, листни зеленчуци и извара"
+   },
+   "cs": {
+    "nom": "pořádný oběd při učení",
+    "accroche": "bílkoviny tě drží _ostrého_",
+    "colonne": [
+     "oběd s bílkovinami a zeleninou drží soustředění stabilní celé odpoledne",
+     "než si sednu, vyfotím oběd v aplikaci calyra, abych věděl, že má dost bílkovin"
+    ],
+    "chute": "cizrna, zelenina a tvaroh"
+   },
+   "de": {
+    "nom": "ein richtiges mittagessen",
+    "accroche": "protein hält dich _fokussiert_",
+    "colonne": [
+     "ein mittagessen mit protein und gemüse hält deinen fokus durch die nachmittagseinheit stabil",
+     "ich fotografiere mein mittagessen mit der calyra-app, damit ich vor dem hinsetzen weiß, ob genug protein drin ist"
+    ],
+    "chute": "kichererbsen, grünzeug und hüttenkäse"
+   },
+   "el": {
+    "nom": "κανονικό γεύμα στο διάβασμα",
+    "accroche": "η _πρωτεΐνη_ σε κρατά _σε εγρήγορση_",
+    "colonne": [
+     "ένα γεύμα με πρωτεΐνη και λαχανικά κρατά σταθερή τη συγκέντρωσή σου σε όλη την απογευματινή συνεδρία",
+     "φωτογραφίζω το γεύμα μου με την εφαρμογή calyra για να ξέρω ότι έχει αρκετή πρωτεΐνη πριν καθίσω"
+    ],
+    "chute": "ρεβίθια, πράσινα και τυρί cottage"
+   },
+   "es-419": {
+    "nom": "un buen almuerzo al estudiar",
+    "accroche": "la _proteína_ te mantiene _alerta_",
+    "colonne": [
+     "un almuerzo con proteína y verduras mantiene tu enfoque estable durante la sesión de la tarde",
+     "le tomo foto a mi almuerzo con la app calyra para saber que tiene suficiente proteína antes de sentarme"
+    ],
+    "chute": "garbanzos, verdes y requesón"
+   },
+   "fr": {
+    "nom": "un vrai déjeuner en révisant",
+    "accroche": "les _protéines_ te gardent _affûté_",
+    "colonne": [
+     "un déjeuner avec protéines et légumes garde ta concentration stable pendant la session de l'après-midi",
+     "je photographie mon déjeuner avec l'appli calyra pour vérifier les protéines avant de m'asseoir"
+    ],
+    "chute": "pois chiches, verdure et fromage blanc"
+   },
+   "hu": {
+    "nom": "igazi ebéd tanulás mellett",
+    "accroche": "a _fehérje_ _élesen_ tart",
+    "colonne": [
+     "a fehérjés, zöldséges ebéd egyenletesen tartja a fókuszod a délutáni tanulás alatt",
+     "az ebédet lefotózom a calyra alkalmazással, hogy tudjam, van benne elég fehérje, mielőtt leülök"
+    ],
+    "chute": "csicseriborsó, saláta és túró"
+   },
+   "it": {
+    "nom": "un vero pranzo mentre studi",
+    "accroche": "le _proteine_ ti tengono _sul pezzo_",
+    "colonne": [
+     "un pranzo con proteine e verdure mantiene stabile la concentrazione durante la sessione del pomeriggio",
+     "fotografo il pranzo con l'app calyra per sapere che ha abbastanza proteine prima di sedermi"
+    ],
+    "chute": "ceci, verdure e cottage cheese"
+   },
+   "lv": {
+    "nom": "pusdienas mācoties",
+    "accroche": "olbaltumvielas tevi _asina_",
+    "colonne": [
+     "pusdienas ar olbaltumvielām un dārzeņiem notur fokusu vienmērīgu visu pēcpusdienas sesiju",
+     "pirms apsēžos, es nofotografēju pusdienas ar lietotni calyra, lai zinātu, vai olbaltumvielu pietiek"
+    ],
+    "chute": "aunazirņi, zaļumi un biezpiens"
+   },
+   "pt-BR": {
+    "nom": "um almoço de verdade",
+    "accroche": "_proteína_ mantém o _foco_",
+    "colonne": [
+     "um almoço com proteína e vegetais mantém seu foco estável durante a sessão da tarde",
+     "eu fotografo o almoço com o app calyra para saber se tem proteína suficiente antes de sentar"
+    ],
+    "chute": "grão-de-bico, folhas e queijo cottage"
+   },
+   "ro": {
+    "nom": "un prânz adevărat la învățat",
+    "accroche": "proteinele te țin _treaz_",
+    "colonne": [
+     "un prânz cu proteine și legume îți ține focusul stabil pe toată sesiunea de după-amiază",
+     "îmi fotografiez prânzul cu aplicația calyra ca să știu că are destule proteine înainte să mă așez"
+    ],
+    "chute": "năut, verdețuri și brânză de vaci"
+   },
+   "sr": {
+    "nom": "pravi ručak uz učenje",
+    "accroche": "_protein_ te drži _oštrim_",
+    "colonne": [
+     "ručak sa proteinima i povrćem drži fokus ujednačenim tokom popodnevnog učenja",
+     "ručak slikam aplikacijom calyra da znam ima li dovoljno proteina pre nego što sednem"
+    ],
+    "chute": "leblebije, zelenje i svež sir"
+   },
+   "tr": {
+    "nom": "çalışırken öğle yemeği",
+    "accroche": "protein seni _keskin_ tutar",
+    "colonne": [
+     "proteinli ve sebzeli bir öğle yemeği öğleden sonraki çalışma boyunca odağını dengede tutar",
+     "oturmadan önce yeterli protein var mı diye öğle yemeğimi calyra uygulamasıyla çekiyorum"
+    ],
+    "chute": "nohut, yeşillik ve lor peyniri"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/surligneur.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "highlight only three lines",
+    "accroche": "_less_ is _more_",
+    "colonne": [
+     "highlighting everything is the same as highlighting nothing, three lines per page keeps your brain choosing what matters"
+    ],
+    "chute": "pick the three sentences you'd explain to a friend"
+   },
+   "bg": {
+    "nom": "маркирай само три реда",
+    "accroche": "_по-малко_ е _повече_",
+    "colonne": [
+     "маркирането на всичко е същото като да не маркираш нищо, три реда на страница карат мозъка ти да избира важното"
+    ],
+    "chute": "избери трите изречения, които би обяснил на приятел"
+   },
+   "cs": {
+    "nom": "zvýrazni jen tři řádky",
+    "accroche": "_méně_ je _více_",
+    "colonne": [
+     "zvýraznit všechno je totéž jako nezvýraznit nic, tři řádky na stránku nutí mozek vybrat to podstatné"
+    ],
+    "chute": "vyber tři věty, které bys vysvětlil kamarádovi"
+   },
+   "de": {
+    "nom": "nur drei zeilen markieren",
+    "accroche": "_weniger_ ist _mehr_",
+    "colonne": [
+     "alles zu markieren ist so, als würdest du nichts markieren, drei zeilen pro seite zwingen dein gehirn, das wichtige zu wählen"
+    ],
+    "chute": "such die drei sätze, die du einem freund erklären würdest"
+   },
+   "el": {
+    "nom": "υπογράμμισε μόνο τρεις γραμμές",
+    "accroche": "_λιγότερο_ είναι _περισσότερο_",
+    "colonne": [
+     "το να υπογραμμίζεις τα πάντα ισοδυναμεί με το να μην υπογραμμίζεις τίποτα, τρεις γραμμές ανά σελίδα αναγκάζουν τον εγκέφαλο να επιλέξει τι μετράει"
+    ],
+    "chute": "διάλεξε τις τρεις προτάσεις που θα εξηγούσες σε έναν φίλο"
+   },
+   "es-419": {
+    "nom": "subraya solo tres líneas",
+    "accroche": "_menos_ es _más_",
+    "colonne": [
+     "subrayarlo todo es igual que no subrayar nada, tres líneas por página hacen que tu cerebro elija lo que importa"
+    ],
+    "chute": "elige las tres frases que le explicarías a un amigo"
+   },
+   "fr": {
+    "nom": "surligne trois lignes",
+    "accroche": "_moins_ c'est _plus_",
+    "colonne": [
+     "tout surligner revient à ne rien surligner, trois lignes par page force ton cerveau à choisir l'essentiel"
+    ],
+    "chute": "choisis les trois phrases que tu expliquerais à un ami"
+   },
+   "hu": {
+    "nom": "csak három sort jelölj ki",
+    "accroche": "_kevesebb_ a _több_",
+    "colonne": [
+     "ha mindent kijelölsz, az olyan, mintha semmit, oldalanként három sor arra kényszeríti az agyad, hogy válasszon"
+    ],
+    "chute": "válaszd ki a három mondatot, amit elmagyaráznál egy barátnak"
+   },
+   "it": {
+    "nom": "evidenzia solo tre righe",
+    "accroche": "_meno_ è _meglio_",
+    "colonne": [
+     "evidenziare tutto equivale a non evidenziare niente, tre righe a pagina costringono il cervello a scegliere ciò che conta"
+    ],
+    "chute": "scegli le tre frasi che spiegheresti a un amico"
+   },
+   "lv": {
+    "nom": "izcel tikai trīs rindas",
+    "accroche": "_mazāk_ ir _vairāk_",
+    "colonne": [
+     "izcelt visu ir tas pats, kas neizcelt neko, trīs rindas lappusē liek smadzenēm izvēlēties būtisko"
+    ],
+    "chute": "izvēlies trīs teikumus, ko izskaidrotu draugam"
+   },
+   "pt-BR": {
+    "nom": "marque só três linhas",
+    "accroche": "_menos_ é _mais_",
+    "colonne": [
+     "marcar tudo é o mesmo que não marcar nada, três linhas por página obrigam o cérebro a escolher o que importa"
+    ],
+    "chute": "escolha as três frases que você explicaria a um amigo"
+   },
+   "ro": {
+    "nom": "marchează doar trei rânduri",
+    "accroche": "_mai puțin_ înseamnă _mai mult_",
+    "colonne": [
+     "a marca tot e ca și cum n-ai marca nimic, trei rânduri pe pagină îl obligă creierul să aleagă ce contează"
+    ],
+    "chute": "alege cele trei propoziții pe care le-ai explica unui prieten"
+   },
+   "sr": {
+    "nom": "označi samo tri reda",
+    "accroche": "_manje_ je _više_",
+    "colonne": [
+     "označiti sve je isto što i ne označiti ništa, tri reda po strani teraju mozak da bira šta je važno"
+    ],
+    "chute": "izaberi tri rečenice koje bi objasnio prijatelju"
+   },
+   "tr": {
+    "nom": "sadece üç satırı vurgula",
+    "accroche": "_az_ daha _çoktur_",
+    "colonne": [
+     "her şeyi vurgulamak hiçbir şeyi vurgulamamakla aynıdır, sayfa başına üç satır beynini önemli olanı seçmeye zorlar"
+    ],
+    "chute": "bir arkadaşa anlatacağın üç cümleyi seç"
+   }
+  },
+  {
+   "type": "artura",
+   "photo": "images/banque/a-fleurs-tete.jpg",
+   "cadrage": {
+    "y": 0.4
+   },
+   "en": {
+    "nom": "a five minute art break",
+    "accroche": "rest on _something slow_",
+    "colonne": [
+     "looking at a detailed painting for a few minutes gives your brain a real pause without a feed",
+     "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
+    ],
+    "chute": "one painting between two study blocks"
+   },
+   "bg": {
+    "nom": "петминутна пауза с изкуство",
+    "accroche": "почивка за очите _с нещо_ _бавно_",
+    "colonne": [
+     "няколко минути поглед върху детайлна картина дават на мозъка ти истинска пауза без фийд",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "една картина между два блока за учене"
+   },
+   "cs": {
+    "nom": "pětiminutová pauza s uměním",
+    "accroche": "odpočiň si na _něčem pomalém_",
+    "colonne": [
+     "pár minut s detailním obrazem dá mozku opravdovou pauzu bez feedu",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden obraz mezi dvěma bloky učení"
+   },
+   "de": {
+    "nom": "eine kunstpause, fünf minuten",
+    "accroche": "ruhe für die augen _mit etwas_ _langsamem_",
+    "colonne": [
+     "ein paar minuten ein detailreiches gemälde anzusehen gibt deinem gehirn eine echte pause ohne feed",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein gemälde zwischen zwei lernblöcken"
+   },
+   "el": {
+    "nom": "διάλειμμα τέχνης πέντε λεπτών",
+    "accroche": "ξεκουράσου σε _κάτι αργό_",
+    "colonne": [
+     "το να κοιτάς έναν λεπτομερή πίνακα για λίγα λεπτά δίνει στον εγκέφαλό σου ένα πραγματικό διάλειμμα, χωρίς feed",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας πίνακας ανάμεσα σε δύο μπλοκ διαβάσματος"
+   },
+   "es-419": {
+    "nom": "pausa de arte de cinco minutos",
+    "accroche": "descansa en _algo lento_",
+    "colonne": [
+     "mirar una pintura con detalle unos minutos le da a tu cerebro una pausa real, sin feed",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "una pintura entre dos bloques de estudio"
+   },
+   "fr": {
+    "nom": "une pause art de cinq minutes",
+    "accroche": "repose-toi sur _quelque chose de lent_",
+    "colonne": [
+     "regarder un tableau détaillé quelques minutes offre à ton cerveau une vraie pause, sans fil d'actu",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un tableau entre deux blocs de révision"
+   },
+   "hu": {
+    "nom": "öt perc művészeti szünet",
+    "accroche": "pihenj valamin, ami _lassú_",
+    "colonne": [
+     "ha pár percig egy részletgazdag festményt nézel, az agyad valódi szünetet kap feed nélkül",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "egy festmény két tanulási blokk között"
+   },
+   "it": {
+    "nom": "una pausa d'arte di 5 minuti",
+    "accroche": "riposati su _qualcosa di lento_",
+    "colonne": [
+     "guardare un dipinto ricco di dettagli per qualche minuto dà al cervello una vera pausa, senza feed",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un dipinto tra due blocchi di studio"
+   },
+   "lv": {
+    "nom": "piecu minūšu mākslas pauze",
+    "accroche": "atpūti acis uz _kaut ko lēnu_",
+    "colonne": [
+     "ilgāka skatīšanās uz detalizētu gleznu dod smadzenēm īstu pauzi bez lentas",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viena glezna starp diviem mācību blokiem"
+   },
+   "pt-BR": {
+    "nom": "cinco minutos de arte",
+    "accroche": "descanse em algo _lento_",
+    "colonne": [
+     "olhar uma pintura cheia de detalhes por alguns minutos dá ao cérebro uma pausa de verdade, sem feed",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "uma pintura entre dois blocos de estudo"
+   },
+   "ro": {
+    "nom": "o pauză de artă, cinci minute",
+    "accroche": "odihnește-ți ochii pe _ceva_ _lent_",
+    "colonne": [
+     "câteva minute cu un tablou plin de detalii îi oferă creierului o pauză reală, fără feed",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un tablou între două blocuri de învățat"
+   },
+   "sr": {
+    "nom": "petominutna pauza za umetnost",
+    "accroche": "odmori oči na _nečemu sporom_",
+    "colonne": [
+     "gledanje detaljne slike nekoliko minuta daje mozgu pravu pauzu bez feeda",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedna slika između dva bloka učenja"
+   },
+   "tr": {
+    "nom": "beş dakikalık sanat molası",
+    "accroche": "_yavaş bir şeyde_ dinlen",
+    "colonne": [
+     "ayrıntılı bir tabloya birkaç dakika bakmak, akış olmadan beynine gerçek bir mola verir",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "iki çalışma bloğu arasında bir tablo"
+   }
+  },
+  {
+   "type": "loisir",
+   "photo": "images/photos/explique-voix.jpg",
+   "cadrage": {
+    "y": 0.5
+   },
+   "en": {
+    "nom": "explain it out loud",
+    "accroche": "teach a _plant_",
+    "colonne": [
+     "saying an idea out loud shows you right away what you don't understand yet, and it makes the study session feel like a conversation"
+    ],
+    "chute": "explain one page to the plant on your shelf"
+   },
+   "bg": {
+    "nom": "обясни го на глас",
+    "accroche": "научи _растение_",
+    "colonne": [
+     "изричането на идея на глас веднага ти показва какво още не разбираш, а сесията за учене прилича на разговор"
+    ],
+    "chute": "обясни една страница на растението на рафта"
+   },
+   "cs": {
+    "nom": "vysvětli to nahlas",
+    "accroche": "uč _rostlinu_",
+    "colonne": [
+     "říct myšlenku nahlas ti hned ukáže, čemu ještě nerozumíš, a učení připomíná rozhovor"
+    ],
+    "chute": "vysvětli jednu stránku květině na polici"
+   },
+   "de": {
+    "nom": "erklär es laut",
+    "accroche": "unterrichte eine _pflanze_",
+    "colonne": [
+     "eine idee laut zu sagen zeigt dir sofort, was du noch nicht verstehst, und die lernsession fühlt sich wie ein gespräch an"
+    ],
+    "chute": "erklär der pflanze im regal eine seite"
+   },
+   "el": {
+    "nom": "εξήγησέ το φωναχτά",
+    "accroche": "κάνε μάθημα σε ένα _φυτό_",
+    "colonne": [
+     "το να λες μια ιδέα φωναχτά σου δείχνει αμέσως τι δεν έχεις καταλάβει ακόμα, και το διάβασμα μοιάζει με συζήτηση"
+    ],
+    "chute": "εξήγησε μια σελίδα στο φυτό του ραφιού σου"
+   },
+   "es-419": {
+    "nom": "explícalo en voz alta",
+    "accroche": "dale clase a una _planta_",
+    "colonne": [
+     "decir una idea en voz alta te muestra de inmediato lo que aún no entiendes, y estudiar se siente como una conversación"
+    ],
+    "chute": "explícale una página a la planta de tu estante"
+   },
+   "fr": {
+    "nom": "explique-le à voix haute",
+    "accroche": "fais cours à une _plante_",
+    "colonne": [
+     "dire une idée à voix haute te montre tout de suite ce que tu n'as pas encore compris, et la séance ressemble à une conversation"
+    ],
+    "chute": "explique une page à la plante de ton étagère"
+   },
+   "hu": {
+    "nom": "magyarázd el hangosan",
+    "accroche": "taníts egy _növényt_",
+    "colonne": [
+     "ha hangosan kimondasz egy gondolatot, rögtön látod, mit nem értesz még, és a tanulás olyan lesz, mint egy beszélgetés"
+    ],
+    "chute": "magyarázz el egy oldalt a polcon álló növénynek"
+   },
+   "it": {
+    "nom": "spiegalo a voce alta",
+    "accroche": "fai lezione a una _pianta_",
+    "colonne": [
+     "dire un'idea a voce alta ti mostra subito cosa non hai ancora capito, e lo studio sembra una conversazione"
+    ],
+    "chute": "spiega una pagina alla pianta sulla tua mensola"
+   },
+   "lv": {
+    "nom": "paskaidro skaļi",
+    "accroche": "iemāci _augu_",
+    "colonne": [
+     "ideju pateikt skaļi uzreiz parāda, ko vēl nesaproti, un mācīšanās kļūst kā saruna"
+    ],
+    "chute": "paskaidro vienu lappusi augam uz plauktiņa"
+   },
+   "pt-BR": {
+    "nom": "explique em voz alta",
+    "accroche": "ensine uma _planta_",
+    "colonne": [
+     "dizer uma ideia em voz alta mostra na hora o que você ainda não entendeu e faz o estudo parecer uma conversa"
+    ],
+    "chute": "explique uma página para a planta da sua estante"
+   },
+   "ro": {
+    "nom": "explică-l cu voce tare",
+    "accroche": "predă unei _plante_",
+    "colonne": [
+     "să spui o idee cu voce tare îți arată pe loc ce nu înțelegi încă, iar sesiunea de învățat devine o conversație"
+    ],
+    "chute": "explică o pagină plantei de pe raft"
+   },
+   "sr": {
+    "nom": "objasni naglas",
+    "accroche": "podučavaj _biljku_",
+    "colonne": [
+     "kad ideju naglas izgovoriš, odmah vidiš šta još ne razumeš, a učenje liči na razgovor"
+    ],
+    "chute": "objasni jednu stranu biljci na polici"
+   },
+   "tr": {
+    "nom": "sesli anlat",
+    "accroche": "bir _bitkiye_ öğret",
+    "colonne": [
+     "bir fikri sesli söylemek neyi henüz anlamadığını hemen gösterir, ders çalışmayı sohbete benzetir"
+    ],
+    "chute": "bir sayfayı rafındaki bitkiye anlat"
+   }
+  }
+ ]
+}

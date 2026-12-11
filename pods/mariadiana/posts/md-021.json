@@ -18,7 +18,8 @@
   "hr": "Slike kao nedjeljno poslijepodne",
   "lv": "Gleznas kā svētdienas pēcpusdiena",
   "ro": "Tablouri ca o duminică după-amiază",
-  "pt-BR": "Pinturas que parecem uma tarde de domingo"
+  "pt-BR": "Pinturas que parecem uma tarde de domingo",
+  "cs": "Obrazy jako nedělní odpoledne"
  },
  "legendes": {
   "en": "#arthistory #painting #renoir #seurat #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #renoir #seurat #muzej",
   "lv": "#mākslasvēsture #glezniecība #renuārs #sera #muzejs",
   "ro": "#istoriaartei #pictura #renoir #seurat #muzeu",
-  "pt-BR": "#históriadaarte #pintura #renoir #seurat #museu"
+  "pt-BR": "#históriadaarte #pintura #renoir #seurat #museu",
+  "cs": "#dejinyumeni #malirstvi #renoir #seurat #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem uma tarde de domingo"
+   },
+   "cs": {
+    "titre": "Obrazy jako nedělní odpoledne"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "A feira de Bezons",
     "texte": "é uma festa de aldeia à beira do Sena, perto de Paris, cheia de dançarinos, namorados e música. Jean-Baptiste Pater foi o único aluno que Watteau aceitou, e a pintou por volta de 1733.",
+    "artiste": "Jean-Baptiste Pater"
+   },
+   "cs": {
+    "titre": "Pouť v Bezons",
+    "texte": "je vesnická pouť na Seině u Paříže, plná tanečníků, milenců a hudby. Jean-Baptiste Pater byl jediný žák, jakého Watteau kdy přijal, a namaloval ji kolem roku 1733.",
     "artiste": "Jean-Baptiste Pater"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Alegre companhia num terraço",
     "texte": "é puro caos: vinho, música, um cachorro, uma mulher rindo. Jan Steen muitas vezes se colocava nas próprias cenas, e os holandeses ainda chamam uma casa bagunçada de casa de Jan Steen.",
     "artiste": "Jan Steen"
+   },
+   "cs": {
+    "titre": "Veselá společnost na terase",
+    "texte": "je čiré šílenství: víno, hudba, pes, smějící se žena. Jan Steen se často vkládal do vlastních scén a Nizozemci dodnes říkají nepořádné domácnosti „Jan Steenova domácnost“.",
+    "artiste": "Jan Steen"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Madame Charpentier e seus filhos",
     "texte": "tornou Renoir famoso no Salão de 1879. O marido dela era o editor de Zola, e o menininho usa um vestido como a irmã, como era costume. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
     "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Madame Charpentierová s dětmi",
+    "texte": "udělala z Renoira slavného na Salonu 1879. Její manžel byl vydavatelem Zolových knih a jejich malý chlapec nosí šaty jako jeho sestra, jak bylo zvykem. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Auguste Renoir"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Estudo para Um domingo na Grande Jatte",
     "texte": "é um das dezenas de estudos que Seurat fez na ilha do Sena antes de pintar sua obra-prima. Em 1884 ele ia lá dia após dia, observando os parisienses descansando à sombra.",
+    "artiste": "Georges Seurat"
+   },
+   "cs": {
+    "titre": "Studie k Nedělnímu odpoledni na ostrově Grande Jatte",
+    "texte": "je jedna z desítek studií, které Seurat vytvořil na ostrově na Seině, než namaloval své mistrovské dílo. V roce 1884 tam chodil den za dnem a sledoval Pařížany odpočívající ve stínu.",
     "artiste": "Georges Seurat"
    }
   }

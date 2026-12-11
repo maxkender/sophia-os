@@ -18,7 +18,8 @@
   "hr": "Slike koje mirišu na dom",
   "lv": "Gleznas, kas atgādina mājas",
   "ro": "Tablouri care se simt ca acasă",
-  "pt-BR": "Pinturas que parecem um lar"
+  "pt-BR": "Pinturas que parecem um lar",
+  "cs": "Obrazy jako domov"
  },
  "legendes": {
   "en": "#arthistory #painting #renoir #degas #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #renoir #degas #muzej",
   "lv": "#mākslasvēsture #glezniecība #renoir #degas #muzejs",
   "ro": "#istoriaartei #pictura #renoir #degas #muzeu",
-  "pt-BR": "#históriadaarte #pintura #renoir #degas #museu"
+  "pt-BR": "#históriadaarte #pintura #renoir #degas #museu",
+  "cs": "#dejinyumeni #malirstvi #renoir #degas #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem um lar"
+   },
+   "cs": {
+    "titre": "Obrazy jako domov"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Interior com um jovem casal",
     "texte": "abre um cômodo para outro, e depois para uma rua ensolarada. Pieter de Hooch, que se mudou para Amsterdã por volta de 1660, pintava casas holandesas comuns como se a própria luz morasse nelas.",
+    "artiste": "Pieter de Hooch"
+   },
+   "cs": {
+    "titre": "Interiér s mladým párem",
+    "texte": "otevírá jednu místnost do další a pak do slunné ulice. Pieter de Hooch, který se kolem roku 1660 přestěhoval do Amsterdamu, maloval obyčejné nizozemské domovy, jako by v nich žilo samotné světlo.",
     "artiste": "Pieter de Hooch"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Mulher passando roupa",
     "texte": "está diante de uma janela clara, apertando uma camisa com todo o peso do corpo. Degas pintou lavadeiras várias vezes nos anos 1870, as mulheres que trabalhavam o dia todo para manter Paris limpa.",
     "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Žehlířka",
+    "texte": "stojí před jasným oknem a vší vahou tlačí na košili. Degas maloval pradleny znovu a znovu v 70. letech 19. století, ženy, které celý den pracovaly, aby byla Paříž čistá.",
+    "artiste": "Edgar Degas"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "As filhas de Catulle Mendès",
     "texte": "são as três meninas de um poeta e da compositora Augusta Holmès, tocando ao piano em 1888. A Artura me dá uma pintura por dia e a história por trás dela; esta ficou comigo.",
     "artiste": "Auguste Renoir"
+   },
+   "cs": {
+    "titre": "Dcery Catulla Mendèse",
+    "texte": "jsou tři dcery básníka a skladatelky Augusty Holmèsové, hrající roku 1888 na klavír. Aplikace Artura mi každý den dá jeden obraz a příběh za ním; tenhle mi zůstal v hlavě.",
+    "artiste": "Auguste Renoir"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Natureza-morta com bule e frutas",
     "texte": "foi pintada no Taiti em 1896, longe da França. Gauguin pôs um bule comum e mangas sobre um pano branco, uma homenagem a Cézanne, cujas naturezas-mortas ele admirava.",
+    "artiste": "Paul Gauguin"
+   },
+   "cs": {
+    "titre": "Zátiší s čajovou konvicí a ovocem",
+    "texte": "bylo namalováno na Tahiti roku 1896, daleko od Francie. Gauguin postavil obyčejnou konvici a manga na bílý ubrus, jako poctu Cézannovi, jehož zátiší obdivoval.",
     "artiste": "Paul Gauguin"
    }
   }

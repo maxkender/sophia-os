@@ -86,6 +86,12 @@
  *       Ouvre les originaux déjà validés aux applications de leur label autres
  *       que Sophia (UnSwipe, Micabo), comme le fait désormais la validation.
  *
+ *   { action: "releves_modeles" }   — admin (la page, à l'ajout d'un compte
+ *       modèle) ou cron `podz-releves-modeles` (chaque minute, s'il y a un
+ *       relevé en attente, 1020) : lance les runs Apify des comptes modèles
+ *       à relever (`podz_releves_modeles`) et écrit les posts des runs finis
+ *       dans `podz_posts_modeles`. Voir `releves_modeles.ts`.
+ *
  *   { action: "etat", pod }   — agent du pod (lecture seule) : file, rangs et
  *       vues des contenus en ligne (avec le r de chaque passage mûr), comptes
  *       du label par langue.
@@ -172,6 +178,8 @@ import {
 import { assertRole, aujourdhuiParis, chargerPrompt, corsHeaders, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 import { effetDeclaration } from "../_shared/podz_langues.ts";
 import { passagesPourTier, tierImport } from "../_shared/tierlist.ts";
+import { relevesModeles } from "./releves_modeles.ts";
+import { deposerImageFinApp, etatFinApp } from "./fin_app.ts";
 
 const BUCKET = "medias";
 
@@ -216,12 +224,24 @@ Deno.serve(async (request) => {
     if (body?.action === "label") return await contenusDuLabel(request, supabase, body);
     if (body?.action === "images") return await imagesDuLabel(request, supabase, String(body.pod ?? ""));
     if (body?.action === "ajouter_image") return await ajouterImageBanque(request, supabase, body);
+    if (body?.action === "fin_app_image" || body?.action === "fin_app_etat") {
+      // 1078 : la banque de la slide de fin de l'application du podz (atelier pods/fins-calyra).
+      const pod = await podDuJeton(request, supabase, String(body.pod ?? ""));
+      if (!pod) return json({ ok: false, error: "unauthorized" }, 401);
+      return body.action === "fin_app_etat" ? await etatFinApp(supabase, pod) : await deposerImageFinApp(supabase, pod, body);
+    }
     if (body?.action === "photos") return await photosDeLaBanque(request, supabase, body);
     if (body?.action === "top_posts") return await topPosts(request, supabase, body);
     if (body?.action === "auto_valider" || body?.action === "ouvrir_applications_originaux") {
       const acces = await assertRole(request, ["admin"]);
       if (acces instanceof Response) return acces;
       return body.action === "auto_valider" ? await autoValider(supabase) : await ouvrirApplicationsOriginaux(supabase);
+    }
+    if (body?.action === "releves_modeles") {
+      // 1020 : les relevés des comptes modèles ajoutés (page d'un label, Bible), lancés et ramassés.
+      const acces = await assertRole(request, ["admin"]);
+      if (acces instanceof Response) return acces;
+      return await relevesModeles(supabase);
     }
     if (body?.action === "valider" || body?.action === "rejeter") {
       const acces = await assertRole(request, ["admin"]);
@@ -234,7 +254,7 @@ Deno.serve(async (request) => {
         ? await valider(supabase, String(body.id ?? ""), userId, tierForce)
         : await rejeter(supabase, String(body.id ?? ""), userId, body.motif ? String(body.motif) : null);
     }
-    return json({ ok: false, error: "action inconnue (deposer | etat | boite | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona)" }, 400);
+    return json({ ok: false, error: "action inconnue (deposer | etat | boite | label | images | ajouter_image | photos | top_posts | upload_url | persona | comptes | valider | rejeter | auto_valider | ouvrir_applications_originaux | valider_persona | rejeter_persona | releves_modeles)" }, 400);
   } catch (e) {
     return json({ ok: false, error: messageErreur(e) }, 500);
   }
@@ -390,6 +410,14 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
   // ajout de langues. Sans déclaration : un remake, comme avant.
   const declaration = lireDeclarationBleo(body);
   if ("erreur" in declaration) return json({ ok: false, code: "declaration_invalide", error: declaration.erreur }, 400);
+  // 0986 : un remake déclare le post prouvé du compte modèle qu'il refait (`remake_de`),
+  // comme dans deposerOriginal : il passe avant les full tests (quota du jour, remakes à faire).
+  const remakeDe = complement ? null : lireRemakeDe(body, declaration.typeBleo);
+  if (remakeDe !== null && typeof remakeDe === "object") {
+    return json({ ok: false, code: "declaration_invalide", error: remakeDe.erreur }, 400);
+  }
+  const remake = remakeDe ? await remakeDeclare(supabase, slug, remakeDe, existante?.id ?? null) : null;
+  if (remake && "code" in remake) return json({ ok: false, code: remake.code, error: `${remake.code} : ${remake.message}` }, remake.statut);
   let bleo: Record<string, unknown> | null = null;
   if (declaration.typeBleo && !complement) {
     const jugement = await jugerDepotBleo(
@@ -399,8 +427,18 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
       accrocheDuTitre(body.titre ? String(body.titre) : null),
       existante?.id ?? null,
     );
-    if (!jugement.ok) return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
-    bleo = jugement.bleo;
+    if (!jugement.ok && remake && (jugement.code === "remakes_a_faire" || jugement.code === "quota_full_tests")) {
+      // Un remake passe avant les full tests : le quota du jour ne le retient pas.
+      bleo = { type_bleo: "full_test", parent_contenu_id: null, famille_id: null, generation: 0, remake: true };
+    } else if (!jugement.ok) {
+      // Son accroche ou son thème est déjà dans le label : le post sort de la liste à refaire.
+      if (remake && (jugement.code === "accroche_existante" || jugement.code === "theme_gagnant")) {
+        await ecarterPostModele(supabase, slug, remake.tiktok_id, `${jugement.code} : ${jugement.message}`);
+      }
+      return json({ ok: false, code: jugement.code, error: `${jugement.code} : ${jugement.message}` }, 409);
+    } else {
+      bleo = jugement.bleo;
+    }
   }
 
   // Livraison « langues » de ce post (complément), lue avant les contrôles :
@@ -649,6 +687,8 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
     transcription: {
       textes: Array.isArray(body.textes) ? body.textes.map(String) : [],
       ...(bleo ? { bleo } : {}),
+      // 0986 : le post du compte modèle refait (compté au compteur de la page Podz).
+      ...(remake ? { remake_de: remake } : {}),
     },
     statut: "a_valider",
     depose_le: new Date().toISOString(),
@@ -670,6 +710,7 @@ async function deposer(request: Request, supabase: Supabase, body: Record<string
     langues: Object.keys(ligne.decks),
     applications: resumeDecksApps(decksAppsFinal ?? existante?.decks_applications ?? null),
     ...(bleo ? { bleo } : {}),
+    ...(remake ? { remake_de: remake } : {}),
   });
 }
 
@@ -1372,8 +1413,9 @@ async function deposerOriginal(request: Request, supabase: Supabase, body: Recor
 type RemakeDeclare = { tiktok_id: string; url: string; compte: string; vues: number; publie_le: string | null };
 
 /**
- * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé (10 k ou plus) d'un
- * compte modèle du podz, ni déjà refait, ni déjà dans le label, ni écarté (`podz_remake_valide`).
+ * 0986 : le post qu'un remake de la voie 1 déclare refaire : un post prouvé d'un compte modèle du
+ * podz (au moins le palier de vues le plus bas, 3 k depuis 1016), ni déjà refait, ni déjà dans le
+ * label, ni écarté (`podz_remake_valide`).
  */
 async function remakeDeclare(
   supabase: Supabase,
@@ -1386,7 +1428,7 @@ async function remakeDeclare(
   if (!data) {
     return {
       code: "remake_inconnu",
-      message: "ce post n'est pas un post prouvé (10 k ou plus) d'un compte modèle du podz : prends-le dans npm run boite, « Posts prouvés à refaire »",
+      message: "ce post n'est pas un post à refaire d'un compte modèle du podz (pas assez de vues, ou pas un de ses comptes modèles) : prends-le dans npm run boite, « Posts prouvés à refaire »",
       statut: 400,
     };
   }

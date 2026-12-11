@@ -19,14 +19,19 @@
  *
  * 6/12 (Max) : un compte modèle d'un podz le dit (« modèle de … ») ; « Compte modèle d'un podz… », dans le menu, en
  * fait un.
+ *
+ * 08/12 (Max, veille 0b) : « Fiche de style », dans le menu, montre sa grille visuelle quand elle est relevée. La tuile
+ * elle-même ne change pas.
  */
 import * as React from "react";
-import { ArrowLeft, ArrowRight, ImageOff, Loader2, Pencil, Rocket, RotateCcw, Star, Tags, Trash2, TriangleAlert } from "lucide-react";
+import { ArrowLeft, ArrowRight, ImageOff, Loader2, Palette, Pencil, Rocket, RotateCcw, Star, Tags, Trash2, TriangleAlert } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
 import type { Blocage, CompteBible, EtapeManuelle, SourceDuCompte } from "./moodboard";
 import { LIBELLE_BLOCAGE, REMARQUE_UGC, vuesCourtes } from "./moodboard";
+import { DialogueFicheStyle } from "./DialogueFicheStyle";
+import { aUneFiche } from "./ficheStyle";
 import { type EntreeMenu, MenuActions } from "./MenuActions";
 
 export interface ActionsTuile {
@@ -61,6 +66,7 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
   podzImport?: string | null;
 }) {
   const [edition, setEdition] = React.useState(false);
+  const [ficheOuverte, setFicheOuverte] = React.useState(false);
   const [note, setNote] = React.useState(c.note_import ?? "");
   const [remarque, setRemarque] = React.useState(c.remarque ?? "");
   const ouvrir = () => { setNote(c.note_import ?? ""); setRemarque(c.remarque ?? ""); setEdition(true); };
@@ -74,6 +80,9 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
     libelle: "Compte modèle d'un podz…", icone: Star, titre: "Le podz choisi refera les posts de ce compte qui ont marché.", onClick: () => onCompteModele?.(c),
   };
   const modifier: EntreeMenu = { libelle: "Modifier la note et la remarque", icone: Pencil, onClick: ouvrir };
+  const fiche: EntreeMenu | false = aUneFiche(c.style_profile) && {
+    libelle: "Fiche de style", icone: Palette, titre: "Sa grille visuelle : persona, images, texte, mécanique, accroche, slides, CTA…", onClick: () => setFicheOuverte(true),
+  };
   const supprimer: EntreeMenu = { libelle: "Supprimer", icone: Trash2, danger: true, onClick: () => actions.onSupprimer(c) };
   const modele = modeleDe?.length ? modeleDe.join(", ") : null;
   const dansBatch = c.etape === "prochain_batch";
@@ -95,11 +104,11 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
     : null;
   const menu: (EntreeMenu | false)[] = c.supprime_at
     ? [{ libelle: "Supprimer pour de bon", icone: Trash2, danger: true, onClick: () => actions.onSupprimerDefinitivement(c) }]
-    : podzValide ? [changerLabel, compteModele, modifier, supprimer]
+    : podzValide ? [fiche, changerLabel, compteModele, modifier, supprimer]
     : [
       pret && !dansBatch && { libelle: "Prochain batch", icone: ArrowRight, onClick: () => actions.onEtape(c, "prochain_batch") },
       dansBatch && { libelle: "Retirer", icone: ArrowLeft, titre: "Retirer du prochain batch : le compte revient dans « À importer ».", onClick: () => actions.onEtape(c, "a_importer") },
-      changerLabel, compteModele, modifier, supprimer,
+      fiche, changerLabel, compteModele, modifier, supprimer,
     ];
 
   return (
@@ -200,6 +209,7 @@ export function TuileCompte({ c, aussi, actions, occupe, blocage, montrerBlocage
       </div>
 
       {principale}
+      {ficheOuverte && <DialogueFicheStyle handle={c.handle} fiche={c.style_profile} onFermer={() => setFicheOuverte(false)} />}
     </article>
   );
 }

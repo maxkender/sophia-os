@@ -1,0 +1,57 @@
+{
+  "source_id": "bsg-o490",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "2e0e3408-fe00-446a-8a9b-b34dbaa0947e",
+  "titre": "5 habits that make people respect you #respect #confidence #habits",
+  "musique_titre": "Probe",
+  "musique_url": "https://www.tiktok.com/music/probe-7277602986661283842",
+  "inspirations": [
+    "2e0e3408-fe00-446a-8a9b-b34dbaa0947e"
+  ],
+  "notes": "G1, déclinaison de 2e0e3408 (ligne 13 de la boîte, « 5 habits that make people respect you », génération 0, en ; meilleur passage tr 14700 vues, r 5.79), écrite dans la langue du parent. items neufs (le parent : parler lentement, ne pas s'excuser de ses idées, tenir parole, écouter). Sophia en dernier item comme le parent. Routine du 9/12 : les 9 full tests prêts (bsg-o475 à o483) ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite renvoie remakes: null, donc aucun lien à refaire) ; le jour se fait en déclinaisons de la boîte, une par thème. Aucun fait daté ni promesse scientifique (Wikipédia bloqué par le réseau de la session). Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "06def6dd",
+      "texte_overlay": "5 habits that make\npeople respect you",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "0030ce92",
+      "texte_overlay": "say no without a long explanation\n\n\"no, thank you\" is a full sentence.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "25361100",
+      "texte_overlay": "know a little about a lot\n\nart, history, the news.\npeople respect someone they can learn from.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "09e2ff01",
+      "texte_overlay": "admit when you're wrong\n\nquickly, and without drama.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "0677dca1",
+      "texte_overlay": "speak well of people who aren't there\n\nit tells everyone\nhow you'll talk about them.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "08417aeb",
+      "texte_overlay": "stay curious every single day\n\ni learn one thing about the world every morning.\nit shows in every conversation.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "stay curious every single day\n\ni open the Sophia app every morning.\nit shows in every conversation."
+    },
+    {
+      "position": 7,
+      "media_id": "4e6ee78a",
+      "texte_overlay": "which one are you working on?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

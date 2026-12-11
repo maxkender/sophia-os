@@ -142,6 +142,93 @@ export const estCodeRuul = (t: string) => CODE_RUUL.test(norm(t));
 export const estQuestionPaie = (t: string) => QUESTION_PAIE.test(norm(t)) || PAIE_PAS_RECUE.test(t);
 export const ditPasRecu = (t: string) => PAS_RECU.test(norm(t)) || /\bonly\s+(received|got)\s+(one|1)\b/i.test(t);
 
+/** 08/12 : un message déjà parti au posteur (même forme que EnvoiBot dans bot_support). */
+interface Envoi {
+  texte: string | null;
+  cree_at: string | null;
+  demande_id?: string | null;
+  categorie?: string | null;
+}
+
+/** Les envois de la même demande, ou de ce posteur depuis moins de 24 h, le plus récent d'abord. */
+function envoisDuFil(envois: Envoi[], o: { demande?: string | null; maintenant?: Date }): Envoi[] {
+  const depuis = (o.maintenant ?? new Date()).getTime() - 24 * 3_600_000;
+  return envois.filter((e) => (!!o.demande && e.demande_id === o.demande) || Date.parse(e.cree_at ?? "") >= depuis)
+    .sort((a, b) => (b.cree_at ?? "").localeCompare(a.cree_at ?? ""));
+}
+
+/** 08/12 : le message « flou » déjà parti (anglais, ou traduit : « … send a screenshot »). */
+const ENVOIE = "(send|share|schick|envoie|envoyez|env[ií]a|envie|invia|mand[ae]|wy[śs]lij|g[öo]nder|k[üu]ldj|po[šs]alji|trimite)";
+const CAPTURE = "(screenshot|capture|captura|zrzut|ekran|k[ée]perny|snimak|bildschirmfoto|print)";
+const FLOU_ENVOYE = new RegExp(`what exactly is happening|${ENVOIE}[^.?!]{0,40}${CAPTURE}|${CAPTURE}[^.?!]{0,40}${ENVOIE}`, "i");
+
+/**
+ * 08/12 (Max) : jamais deux « flou » de suite : le dernier message parti dans cette demande (sinon à ce posteur depuis
+ * 24 h) était déjà « What exactly is happening? ». L'audit du 08/12 : 63 « flou » en 72 h, souvent deux de suite.
+ */
+export function flouDejaEnvoye(envois: Envoi[], o: { demande?: string | null; maintenant?: Date } = {}): boolean {
+  const dernier = envoisDuFil(envois, o)[0];
+  return !!dernier && (dernier.texte?.trim() === TEXTES.flou || FLOU_ENVOYE.test(dernier.texte ?? ""));
+}
+
+/** 08/12 : la phrase de fin (« Your collaboration has been ended. », la page de fin, le compte annulé). */
+const PHRASE_FIN = /collaboration (with vik studios )?(has been ended|has ended|was ended|ended|is over|has been terminated)|contract ended at your request|account has been cancelled/i;
+export const estPhraseFin = (t: string | null | undefined) => PHRASE_FIN.test(t ?? "");
+/** La raison de la fin déjà donnée (texte de fin de l'OS : « Reason: … », ou la fin à sa demande). */
+const RAISON_FIN = /^reason:|contract ended at your request/im;
+/** « Why? », « Yeah but why? », « Why has it been ended? »… (quelques langues). */
+const POURQUOI_FIN = /^\W*((yeah|yes|ok(ay)?|but|and|so|hi|hello)\W+){0,3}(why|pourquoi|warum|perch[eé]|por\s*qu[eé]|neden|mi[ée]rt|dlaczego|za[šs]to|de\s+ce)\b|\bwhy\b[^.?!]{0,60}\b(end|stop|remov|terminat|cancel|kick|fire|deactivat)|\b(what('s| is| was)\s+the\s+reason|reason\s+(for|why))\b/i;
+/** Un mot de paie (le posteur arrêté demande sa dernière paie, même sans « when »). */
+const MOT_PAIE = /\b(pay|paid|payment|payments|payout|money|salary|invoice|milestone|earnings)\b|paie|paiement|pago|pagamento|zahlung|bezahl|ödeme|płatno|wypłat|fizet|plat[aă]/i;
+
+export type SuiteArrete = "fin" | "pourquoi" | "paie" | "equipe" | "reprise";
+
+/**
+ * 10/12 (Max) : le posteur arrêté veut REPRENDRE (« I want to continue », « it was a misunderstanding », « Chcem
+ * pokračovať », « renew my contract »…). Jamais la phrase de fin : c'est une décision de Max (réactiver ou non).
+ */
+const REPRISE = new RegExp([
+  String.raw`\b(continue|keep)\s+(working|to\s+work|posting|with\s+(you|vik)|the\s+(job|work|collaboration|contract))`,
+  String.raw`\b(want|would\s+like|wish|like)\s+to\s+(continue|come\s+back|return|rejoin|stay|keep\s+going|work\s+again|start\s+again)`,
+  String.raw`\b(come\s+back|rejoin|re-join|work\s+again|start\s+again|get\s+back\s+to\s+work)\b`,
+  String.raw`\b(renew|reactivate|reopen|restore|reinstate)\s+(my|the|our)\s+(contract|account|collaboration|profile)`,
+  String.raw`\b(changed\s+my\s+mind|(it\s+was|that\s+was)\s+a\s+(misunderstanding|mistake)|by\s+mistake|did\s*n[o']?t\s+(mean|want)\s+to\s+(stop|leave|quit|end))`,
+  String.raw`pokra[cč]ova|obnoveni|obnovi[tť]|continuer|reprendre|weitermachen|weiterarbeiten|continuare|ricominciare|seguir\s+trabajando|continuar\s+trabajando|kontynuowa|devam\s+etmek|s[aă]\s+continui?|folytatni`,
+].join("|"), "iu");
+/** Une négation juste avant (« Non voglio più continuare », « I don't want to continue ») : ce n'est pas une reprise. */
+const NEGATION_AVANT = /\b(not|don'?t|do\s+not|no\s+longer|never|non|nie|nechcem|nem|nu|kein|ne\s+veux|plus)\b[^.?!]{0,25}$/iu;
+
+/** Le posteur arrêté demande à reprendre (et ce n'est pas une phrase négative). */
+export function estDemandeReprise(message: string): boolean {
+  const t = norm(message);
+  const m = REPRISE.exec(t);
+  return !!m && !NEGATION_AVANT.test(t.slice(Math.max(0, m.index - 40), m.index));
+}
+
+/**
+ * 08/12 (Max) : un posteur arrêté qui écrit encore. La phrase de fin part UNE fois (elle partait à chaque message :
+ * 25 fois à 12 posteurs en 10 jours). Ensuite : « why? » → la raison (une fois, si l'OS la connaît) ; une question de
+ * paie → le vrai statut de sa dernière semaine ; le reste → une remontée à l'équipe, sans texte au posteur.
+ * 10/12 : il veut reprendre → « reprise » : jamais la phrase de fin, la décision va à Max (réactiver ou non).
+ * `envois` : tout ce qui lui est déjà parti (toutes ses demandes).
+ */
+export function suitePosteurArrete(o: { message: string; envois: Envoi[]; raisonConnue: boolean }): SuiteArrete {
+  const deja = (re: RegExp) => o.envois.some((e) => re.test(e.texte ?? ""));
+  if (estDemandeReprise(o.message)) return "reprise";
+  if (POURQUOI_FIN.test(norm(o.message)) && o.raisonConnue && !deja(RAISON_FIN)) return "pourquoi";
+  if (!deja(PHRASE_FIN)) return "fin";
+  if (estQuestionPaie(o.message) || MOT_PAIE.test(o.message)) return "paie";
+  return "equipe";
+}
+
+/** 08/12 (Max) : sa dernière paie connue (fiche : derniere_paie), payée ; null sinon (alors l'équipe, sans texte). */
+export function textePaieArrete(p: { semaine?: string | null; statut?: string | null; montant?: number | null; paye_at?: string | null; maj_at?: string | null } | null | undefined): string | null {
+  if (!p?.semaine || !(p.paye_at || p.statut === "paye")) return null;
+  const le = p.paye_at ?? p.maj_at ?? null;
+  const montant = p.montant && p.montant > 0 ? ` ($${p.montant})` : "";
+  return `Your last payment${montant}, for the week of ${dateCourte(p.semaine)}, was sent${le ? ` on ${dateCourte(le)}` : ""}.`;
+}
+
 /** AAAA-MM-JJ à Paris. */
 function jourParis(d: Date): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);

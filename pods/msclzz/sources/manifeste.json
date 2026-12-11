@@ -542,7 +542,8 @@
     "id": "7383034458912279301",
     "titre": "som original - 71scythe",
     "auteur": "71Scy"
-   }
+   },
+   "ecarte": "09/12 : « How To Win Any Argument », piéger l'autre (manipulation)"
   },
   {
    "rang": 26,
@@ -558,7 +559,9 @@
     "id": "7641246210866842381",
     "titre": "original sound - kaz",
     "auteur": "eli"
-   }
+   },
+   "refait": "mc-035",
+   "slides_reprenables": []
   },
   {
    "rang": 27,
@@ -574,7 +577,15 @@
     "id": "7673230648739515143",
     "titre": "оригинальный звук",
     "auteur": "plenka"
-   }
+   },
+   "refait": "mc-033",
+   "slides_reprenables": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
   },
   {
    "rang": 28,
@@ -590,7 +601,14 @@
     "id": "7613115489488784148",
     "titre": "son original - Trendformusic🤍🇲🇺",
     "auteur": "Trendformusic🤍🇲🇺"
-   }
+   },
+   "refait": "mc-034",
+   "slides_reprenables": [
+    2,
+    4,
+    5,
+    10
+   ]
   },
   {
    "rang": 29,
@@ -679,7 +697,9 @@
     "url": "https://www.tiktok.com/music/original-sound-7684217995341662990"
    },
    "releve_le": "2026-12-06",
-   "ajoute_par": "releve_complet"
+   "ajoute_par": "releve_complet",
+   "refait": "mc-036",
+   "slides_reprenables": []
   },
   {
    "id": "7679444599177334038",
@@ -819,7 +839,9 @@
     "url": "https://www.tiktok.com/music/addiction-slowed-7631225786641336336"
    },
    "releve_le": "2026-12-06",
-   "ajoute_par": "releve_complet"
+   "ajoute_par": "releve_complet",
+   "refait": "mc-038",
+   "slides_reprenables": []
   },
   {
    "id": "7621306017736953110",
@@ -919,7 +941,8 @@
     "url": "https://www.tiktok.com/music/original-sound-7535925470370597663"
    },
    "releve_le": "2026-12-06",
-   "ajoute_par": "releve_complet"
+   "ajoute_par": "releve_complet",
+   "ecarte": "08/12 : sujet de manipulation (« Feel Chosen… Obsessed With You »), pas refait"
   },
   {
    "id": "7687202247570263319",
@@ -960,6 +983,20 @@
    },
    "releve_le": "2026-12-06",
    "ajoute_par": "releve_complet"
+  },
+  {
+   "id": "7712431741918612758",
+   "url": "https://www.tiktok.com/@msclzz/photo/7712431741918612758",
+   "compte": "msclzz",
+   "publie_le": "2026-11-26",
+   "vues": 10800,
+   "refait": "mc-037",
+   "slides_reprenables": [
+    2,
+    3,
+    4,
+    5
+   ]
   }
  ],
  "note_veille_30_11": "Veille du 30/11 : ses 20 derniers posts (20 au 29/11) font tous moins de 10 k vues ; aucun ne vaut preuve, le manifeste ne change pas.",
@@ -968,5 +1005,6 @@
   "videos": false,
   "releve_complet_le": "2026-12-06"
  },
- "note_remakes_07_12": "Règle du 6/12 (remakes des posts prouvés d'abord) : la liste de npm run boite commence par ses posts de manipulation (7703262649676516611, 7696974279384075542, 7702878583785639190, 7698090752676482326, 7705073697966640406, 7697657131415129347, 7696118667158850838) ; on les saute (AGENT.md, « jamais la manipulation ») et on prend les suivants."
+ "note_remakes_07_12": "Règle du 6/12 (remakes des posts prouvés d'abord) : la liste de npm run boite commence par ses posts de manipulation (7703262649676516611, 7696974279384075542, 7702878583785639190, 7698090752676482326, 7705073697966640406, 7697657131415129347, 7696118667158850838) ; on les saute (AGENT.md, « jamais la manipulation ») et on prend les suivants.",
+ "note_remakes_11_12": "11/12 : plus de post du manifeste refaisable dans le gabarit noir hors manipulation (restent : #darkpsychology/#manipulation, ou formats photos bleues/texte sur photo sans découpe possible ; les posts de mars ne sont plus récupérables par la veille). Journée faite en deux déclinaisons G1 de la boîte (mc-039 de mc-002, mc-040 de mc-003)."
 }

@@ -53,14 +53,15 @@ if (!langues.length) throw new Error(`${id} : aucune langue à livrer`);
 const sophia = post.slides.flatMap((s, i) => (estSlideSophia(s) ? [i] : []));
 if (sophia.length !== 1) throw new Error(`${id} : une seule slide Sophia (trouvé : ${sophia.map((i) => i + 1).join(", ") || "aucune"})`);
 if (post.slides[0]?.type !== "couverture") throw new Error(`${id} : la couverture d'abord`);
-if (post.slides[post.slides.length - 1]?.type !== "fin") throw new Error(`${id} : la fin (son paragraphe et sa phrase en gras) en dernier`);
-if (post.slides.slice(1, -1).some((s) => s.type === "couverture" || s.type === "fin")) throw new Error(`${id} : une seule couverture, une seule fin`);
+const neuro = (post as { format?: string }).format === "neuro";
+if (!neuro && post.slides[post.slides.length - 1]?.type !== "fin") throw new Error(`${id} : la fin (son paragraphe et sa phrase en gras) en dernier`);
+if (post.slides.slice(1, neuro ? undefined : -1).some((s) => s.type === "couverture" || s.type === "fin")) throw new Error(`${id} : une seule couverture, une seule fin`);
 if (sophia[0] <= 2 || sophia[0] >= post.slides.length - 2) throw new Error(`${id} : la slide Sophia vient au milieu de la liste (ni dans les deux premières, ni la dernière avant la fin)`);
 if (post.slides.length < 7 || post.slides.length > 11) throw new Error(`${id} : 7 à 11 slides (trouvé ${post.slides.length})`);
 // Ses posts sont tout en minuscules (« u », « ur ») ; seuls les noms propres, les sigles et Sophia gardent leur capitale.
 for (const l of langues) {
   for (const [i, s] of post.slides.entries()) {
-    if (s.type === "categorie") continue; // ses titres et sujets de catégorie ont des capitales (« History & Civilizations »)
+    if (s.type === "categorie" || neuro) continue; // format neuro (@bdnf.milly) : titres et phrases avec capitales // ses titres et sujets de catégorie ont des capitales (« History & Civilizations »)
     const t = textesSlide(post, s, l).replace(/\b(Sophia|I)\b/g, "");
     const debuts = t.match(/(^|[.!?]\s+)[A-Z][a-z]/g);
     if (debuts && s.type !== "fin") throw new Error(`${id} (${l}) slide ${i + 1} : tout en minuscules comme chez elle (« ${debuts[0].trim()}… »)`);
@@ -68,7 +69,7 @@ for (const l of langues) {
 }
 // Chaque photo vient de la banque de l'OS (`banque` : chemin → id), jamais deux fois dans le post.
 const photos = post.slides.flatMap(photosSlide);
-const sansId = photos.filter((p) => !post.banque?.[p]);
+const sansId = photos.filter((p) => !post.banque?.[p] && !(neuro && p.startsWith("images/source/")));
 if (sansId.length) throw new Error(`${id} : photos sans id de la banque (\`banque\` du post) : ${sansId.join(", ")}`);
 if (new Set(photos).size !== photos.length) throw new Error(`${id} : une photo sert deux fois`);
 // Jamais une capture de l'appli (demande d'Adrien du 20/11) : seul le logo, posé au rendu.

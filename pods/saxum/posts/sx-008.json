@@ -1,0 +1,414 @@
+{
+  "id": "sx-008",
+  "format": "original",
+  "source": {
+    "url": "https://www.tiktok.com/@project.saxum/photo/7715538909211413793",
+    "vues": 110900,
+    "publie_le": "2026-12-04",
+    "accroche": "How to glow up (underrated products list)"
+  },
+  "remake_de": "https://www.tiktok.com/@project.saxum/photo/7715538909211413793",
+  "titre": "best list of underrated products to glow up 🌟 #selfimprovement #glowup #glowuptips #routine #fyp",
+  "musique": {
+    "titre": "original sound",
+    "url": "https://www.tiktok.com/music/original-sound-7700395100798470925"
+  },
+  "type_bleo": "full_test",
+  "notes": "MODE TEXTE. Remake de son post prouvé le plus récent, « best list of underrated products » (110,9 k vues, 04/12). C'est une liste de produits, refaite seulement avec les slides où chaque marque s'efface et où il n'y a aucun médicament. Retirées : « Tiger balm » (un médicament) et « Retinol » (le texte de marque couvre la boîte et le tube). Retirée aussi : « BB crème » (le logo sur un tube incliné ne s'efface pas proprement). Gardées : baume à lèvres et SPF, avec leurs marques effacées et jamais nommées (« Vaseline » devient « Lip balm »). Le SPF est la même photo que dans sx-002 : j'en reprends les zones. La slide de l'appli est en 3e : sa grille de repas, le téléphone de Calyra en haut à droite, le texte sans appli.",
+  "images": {
+    "images/source/7715538909211413793/1.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7715538909211413793",
+      "slide": 1
+    },
+    "images/source/7715538909211413793/4.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7715538909211413793",
+      "slide": 4
+    },
+    "images/source/7691742207736368416/5.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7691742207736368416",
+      "slide": 5
+    },
+    "images/source/7715538909211413793/6.jpg": {
+      "source": "saxum",
+      "url": "https://www.tiktok.com/@project.saxum/photo/7715538909211413793",
+      "slide": 6
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7715538909211413793/1.jpg",
+      "zones": [
+        {
+          "id": "tl-recadre",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            64.5,
+            0
+          ],
+          "echelle": 0.7611
+        },
+        {
+          "id": "tr-recadre",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            604.5,
+            0
+          ],
+          "echelle": 0.7611
+        },
+        {
+          "id": "tr-recadre-pull",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            626.25,
+            0
+          ],
+          "echelle": 0.6806
+        },
+        {
+          "id": "casquette",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            244,
+            826,
+            148,
+            74
+          ]
+        }
+      ],
+      "texte": "How to glow up\n(underrated products list)",
+      "reference": "images/source/7715538909211413793/1.jpg",
+      "banque": {
+        "legende": "four photo grid of young men: sunglasses and a beige knit on a city street at dusk, a red striped sweater at night, a black cap in a car, a cream knit mirror selfie in an elevator",
+        "media_id": "925f4277-8a8b-4e8a-9a78-745952c006bc"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-008/1.jpg"
+    },
+    {
+      "image": "images/source/7715538909211413793/4.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "tl-baume",
+          "type": "image",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-baume.jpg"
+        },
+        {
+          "id": "tin-tr",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            806,
+            306,
+            182,
+            92
+          ]
+        },
+        {
+          "id": "tin-tr-lip",
+          "type": "efface",
+          "masque": "lettres",
+          "box": [
+            856,
+            384,
+            52,
+            30
+          ]
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "br-baume",
+          "type": "image",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "src": "images/source/7712928988062043431/cellule-baume.jpg"
+        }
+      ],
+      "texte": "1. Lip balm",
+      "reference": "images/source/7715538909211413793/4.jpg",
+      "banque": {
+        "legende": "four photo grid: a closed tin of rosy lip balm on a cream knit blanket and an open tin of red lip balm on a white sheet",
+        "media_id": "b3c6adb2-e3e3-4c9e-bb47-c78bcb4a1c8a"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-008/2.jpg"
+    },
+    {
+      "image": "images/source/7691742207736368416/5.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        }
+      ],
+      "texte": "Eat healthy and track your carbs",
+      "reference": "images/source/7691742207736368416/5.jpg",
+      "app": true,
+      "calyra": {
+        "box": [
+          610,
+          290,
+          400,
+          650
+        ],
+        "rotation": -4,
+        "carte": {
+          "mois": "February 2026",
+          "jours": [
+            "MON",
+            "TUE",
+            "WED",
+            "THU",
+            "FRI",
+            "SAT",
+            "SUN"
+          ],
+          "calories": "Calories",
+          "proteines": "Protein",
+          "lipides": "Fat",
+          "glucides": "Carbs",
+          "micronutriments": "Micronutrients",
+          "voir_tout": "See all",
+          "calcium": "Calcium"
+        }
+      },
+      "banque": {
+        "legende": "four photo grid of healthy breakfasts: avocado toast with scrambled eggs and cherry tomatoes, eggs with spinach and berries, with a phone showing a calorie and macro tracking screen",
+        "media_id": "90238110-bda7-4910-a9ce-7343ff8fb3d5"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-008/3.jpg"
+    },
+    {
+      "image": "images/source/7715538909211413793/6.jpg",
+      "zones": [
+        {
+          "id": "tl",
+          "type": "copie",
+          "box": [
+            0,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            720
+          ]
+        },
+        {
+          "id": "tr",
+          "type": "copie",
+          "box": [
+            540,
+            0,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            720
+          ]
+        },
+        {
+          "id": "marque-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            140,
+            266,
+            84,
+            76
+          ]
+        },
+        {
+          "id": "texte-boite-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            194,
+            186,
+            154,
+            134
+          ]
+        },
+        {
+          "id": "marque-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            298,
+            418,
+            94,
+            96
+          ]
+        },
+        {
+          "id": "texte-tube-tl",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            326,
+            318,
+            106,
+            124
+          ]
+        },
+        {
+          "id": "marque-boite-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            684,
+            276,
+            76,
+            190
+          ]
+        },
+        {
+          "id": "marque-tube-tr",
+          "type": "efface",
+          "masque": "sombres",
+          "box": [
+            848,
+            250,
+            70,
+            172
+          ]
+        },
+        {
+          "id": "br",
+          "type": "copie",
+          "box": [
+            540,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            0,
+            0
+          ],
+          "depuis": "rendu"
+        },
+        {
+          "id": "bl",
+          "type": "copie",
+          "box": [
+            0,
+            720,
+            540,
+            720
+          ],
+          "de": [
+            540,
+            0
+          ],
+          "depuis": "rendu"
+        }
+      ],
+      "texte": "2. SPF 50+++",
+      "reference": "images/source/7715538909211413793/6.jpg",
+      "banque": {
+        "legende": "four photo grid: a white sunscreen tube and its box on grey bed sheets",
+        "media_id": "342933b9-4472-4f50-90e2-428012fd2d22"
+      },
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/pods/remakes_saxum/references/sx-008/4.jpg"
+    }
+  ]
+}

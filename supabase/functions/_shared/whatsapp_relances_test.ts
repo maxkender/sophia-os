@@ -5,6 +5,7 @@ import {
   NICHE_GENERIQUE, PHRASE_WHATSAPP_EMAIL, refusGardes, relancesDues, VIDEO_GUIDE_WA,
 } from "./whatsapp_relances.ts";
 import { VIDEO_GUIDE_URL } from "./join.ts";
+import { VIDEO_GUIDE_COURT } from "./whatsapp_bienvenue_courte.ts";
 
 // Jeudi 26/11/2026, 13 h à Paris.
 const JEUDI = new Date("2026-11-26T12:00:00Z");
@@ -139,7 +140,15 @@ Deno.test("bienvenue hors Join : une fois, avant le lundi, jamais pour Join", ()
   const d = deciderRelance(f, { modeAutorise: true, maintenant: MARDI });
   assertEquals(d?.type, "welcome_start");
   assertEquals(d?.cle, "welcome:p1");
-  assertEquals(d?.modele?.variables, ["Ana", "Monday 30 November", "Sunday 29 November at midnight (Paris time)", "ana.study", VIDEO_GUIDE_WA]);
+  assertEquals(d?.modele?.variables, ["Ana", "Monday 30 November", "Sunday 29 November at midnight (Paris time)", "ana.study", VIDEO_GUIDE_COURT]);
+  // 09/12 : la version courte dès qu'elle est APPROVED, sinon welcome_start (même clé, même motif).
+  assertEquals(d?.modele?.nom, "welcome_start_short");
+  assertEquals(d?.motif, "relance:welcome_start");
+  assertEquals(deciderRelance(f, { modeAutorise: true, maintenant: MARDI, approuves: new Set(["welcome_start", "account_ready"]) })?.modele?.nom, "welcome_start");
+  assertEquals(
+    deciderRelance(f, { modeAutorise: true, maintenant: MARDI, approuves: new Set(["welcome_start", "welcome_start_short"]) })?.modele?.nom,
+    "welcome_start_short",
+  );
   assertEquals(relancesDues({ ...f, statut_site: "join_signed" }, MARDI), []);
   assertEquals(relancesDues({ ...f, deja: ["relance:welcome_start"] }, MARDI), []);
   assertEquals(relancesDues({ ...f, handle: null }, MARDI), []);

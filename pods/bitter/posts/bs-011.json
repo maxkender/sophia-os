@@ -1,0 +1,655 @@
+{
+ "id": "bs-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+  "vues": 33600,
+  "publie_le": "2025-07-08",
+  "accroche": "july recommendations"
+ },
+ "titre": {
+  "en": "july recommendations",
+  "hu": "július ajánlók",
+  "sr": "jul preporuke",
+  "it": "luglio consigli",
+  "pt-BR": "julho recomendações",
+  "ro": "iulie recomandări",
+  "tr": "temmuz önerileri"
+ },
+ "legendes": {
+  "en": "my july list ☀️\n\n#summerideas #highschool #studytok #productivesummer #niche",
+  "hu": "a júliusi listám ☀️\n\n#nyáriötletek #középiskola #tanulás #nyár #ötletek",
+  "sr": "moja lista za jul ☀️\n\n#letnjeideje #srednjaskola #studytok #leto #ideje",
+  "it": "la mia lista di luglio ☀️\n\n#ideeestate #liceo #studytok #estate #consigli",
+  "pt-BR": "minha lista de julho ☀️\n\n#ideiasdeverao #ensinomedio #studytok #ferias #dicas",
+  "ro": "lista mea din iulie ☀️\n\n#ideidevara #liceu #studytok #vara #idei",
+  "tr": "temmuz listem ☀️\n\n#yazfikirleri #lise #studytok #yaz #öneriler"
+ },
+ "musique": {
+  "titre": "son original (le son de son post)",
+  "url": "https://www.tiktok.com/music/original-sound-7512636904563559210"
+ },
+ "notes": "Preuve : son post « july recommendations (activities, books, songs, etc.) » (33,6 k vues, 08/07/2025), dans la liste « Posts prouvés à refaire ». Remake SANS IA : ses 5 slides au pixel près (images/siennes/7524859669567786254), ses textes effacés et réécrits en Archivo Narrow dans les 7 langues du palier 1, son vert olive gardé, ses rangées de perles, de fraises et de soleils gardées, son @ effacé. Retirés : ses noms d'artistes (Shelly, Blood Orange, Lorde, Solya) et d'auteurs récents (Colleen Hoover, Baldwin, Steinbeck), remplacés par des conseils génériques et des classiques du domaine public (Wuthering Heights, Jane Eyre, Dorian Gray) ; « study for the act/sat/lsat/mcat/gmat » (tests américains) devient « study for next year's exams » ; « english speakers find learning spanish or french easier » devient une règle valable dans chaque langue. Ses images remplacées par des netsuke du Met : son Sonny Angel (couverture) par un lièvre, Curious George par un singe, Ponyo par un démon au tambour, sa figurine Sylvanian dans une orange par une liseuse, la photo de deux personnes réelles par un masque de Hannya. Son texte en arc (« activites, books, songs, etc. ») devient une ligne droite. Elle n'a pas de slide d'appli : la slide Sophia est un point AJOUTÉ en 5e (« learn one new thing a day »), avant sa dernière slide, sur le fond blanc de la 3e slide de son post politique « classic children's books… » (qui ne se refait pas), tout effacé : la phrase vraie (de courtes leçons écrites par des profs, un quiz après chacune, dix minutes par jour) et le LOGO de Sophia, jamais une capture.",
+ "images": {
+  "images/siennes/7524859669567786254/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+   "slide": 1
+  },
+  "images/siennes/7524859669567786254/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+   "slide": 2
+  },
+  "images/siennes/7524859669567786254/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+   "slide": 3
+  },
+  "images/siennes/7524859669567786254/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+   "slide": 4
+  },
+  "images/siennes/7524859669567786254/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7524859669567786254",
+   "slide": 5
+  },
+  "images/siennes/7474489129586232622/3.jpg": {
+   "source": "sa slide (son fond blanc seulement, pour la slide Sophia ; son post politique ne se refait pas)",
+   "url": "https://www.tiktok.com/@bittersheeps/photo/7474489129586232622",
+   "slide": 3
+  },
+  "images/objets/lievre-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59676,
+   "titre": "Netsuke of a Seated Hare, late 18th–early 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59676"
+  },
+  "images/objets/singe2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59240,
+   "titre": "Netsuke of Monkey, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59240"
+  },
+  "images/objets/demon-tambour-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 60047,
+   "titre": "Netsuke of Demon with a Drum, 18th–19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/60047"
+  },
+  "images/objets/liseuse-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59951,
+   "titre": "Netsuke of Woman Reading from a Scroll, 19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59951"
+  },
+  "images/objets/hannya2-netsuke.png": {
+   "source": "The Met (domaine public, CC0), détouré sans IA",
+   "met": 59425,
+   "titre": "Netsuke of Hannya Noh Mask, mid-19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/59425"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/siennes/7524859669567786254/1.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "a",
+     "type": "titre",
+     "box": [
+      90,
+      70,
+      900,
+      240
+     ],
+     "taille": 250,
+     "pas": 1.0,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "b",
+     "type": "titre",
+     "box": [
+      100,
+      300,
+      940,
+      150
+     ],
+     "taille": 130,
+     "pas": 1.1,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "c",
+     "type": "petit",
+     "box": [
+      260,
+      500,
+      560,
+      70
+     ],
+     "taille": 40,
+     "couleur": "#EFB9CD",
+     "align": "centre"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      330,
+      600,
+      420,
+      440
+     ],
+     "src": "images/objets/lievre-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "a": "july",
+    "b": "recommendations",
+    "c": "activities, books, songs, etc."
+   },
+   "hu": {
+    "a": "július",
+    "b": "ajánlók",
+    "c": "programok, könyvek, dalok stb."
+   },
+   "sr": {
+    "a": "jul",
+    "b": "preporuke",
+    "c": "aktivnosti, knjige, pesme itd."
+   },
+   "it": {
+    "a": "luglio",
+    "b": "consigli",
+    "c": "attività, libri, canzoni, ecc."
+   },
+   "pt-BR": {
+    "a": "julho",
+    "b": "recomendações",
+    "c": "atividades, livros, músicas etc."
+   },
+   "ro": {
+    "a": "iulie",
+    "b": "recomandări",
+    "c": "activități, cărți, melodii etc."
+   },
+   "tr": {
+    "a": "temmuz",
+    "b": "önerileri",
+    "c": "aktiviteler, kitaplar, şarkılar vb."
+   }
+  },
+  {
+   "image": "images/siennes/7524859669567786254/2.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      90,
+      100,
+      960,
+      340
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      90,
+      570,
+      420,
+      420
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      400,
+      560,
+      680,
+      500
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      100,
+      720,
+      330
+     ],
+     "taille": 130,
+     "pas": 1.4,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      580,
+      400,
+      420
+     ],
+     "taille": 40,
+     "pas": 1.5,
+     "couleur": "#B3B88A"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      620,
+      560,
+      340,
+      470
+     ],
+     "src": "images/objets/singe2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "learn a new language",
+    "n": "fun way to pass time in a productive manner\n\nalso super useful\n\nit’s easier to start with a language close to one you already speak"
+   },
+   "hu": {
+    "t": "tanulj meg egy új nyelvet",
+    "n": "szórakoztató és hasznos időtöltés\n\nráadásul nagyon praktikus\n\nkönnyebb olyan nyelvvel kezdeni, ami közel áll egy már ismert nyelvhez"
+   },
+   "sr": {
+    "t": "nauči novi jezik",
+    "n": "zabavan način da korisno provedeš vreme\n\nuz to i veoma korisno\n\nlakše je početi sa jezikom koji je blizak nekom koji već znaš"
+   },
+   "it": {
+    "t": "impara una nuova lingua",
+    "n": "un modo divertente per passare il tempo in modo produttivo\n\nanche super utile\n\nè più facile iniziare con una lingua vicina a una che già parli"
+   },
+   "pt-BR": {
+    "t": "aprenda uma língua nova",
+    "n": "jeito divertido de passar o tempo de forma produtiva\n\ne superútil também\n\né mais fácil começar com uma língua parecida com uma que você já fala"
+   },
+   "ro": {
+    "t": "învață o limbă nouă",
+    "n": "un mod distractiv de a-ți petrece timpul productiv\n\nși super util\n\ne mai ușor să începi cu o limbă apropiată de una pe care deja o vorbești"
+   },
+   "tr": {
+    "t": "yeni bir dil öğren",
+    "n": "zamanı verimli geçirmenin eğlenceli bir yolu\n\nüstelik çok da işe yarar\n\nzaten bildiğin bir dile yakın bir dille başlamak daha kolay"
+   }
+  },
+  {
+   "image": "images/siennes/7524859669567786254/3.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      90,
+      100,
+      780,
+      320
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      90,
+      600,
+      520,
+      400
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      660,
+      320,
+      420,
+      760
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      100,
+      720,
+      330
+     ],
+     "taille": 130,
+     "pas": 1.4,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      610,
+      500,
+      420
+     ],
+     "taille": 40,
+     "pas": 1.5,
+     "couleur": "#B3B88A"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      680,
+      560,
+      360,
+      480
+     ],
+     "src": "images/objets/demon-tambour-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "expand your music taste",
+    "n": "you can’t go wrong with music\n\nmy tip: try one album from a genre you never listen to and one classic you’ve never heard all the way through"
+   },
+   "hu": {
+    "t": "bővítsd a zenei ízlésed",
+    "n": "a zenével nem lehet mellényúlni\n\naz én tippem: hallgass meg egy albumot egy olyan műfajból, amit sosem hallgatsz, és egy klasszikust, amit még sosem hallottál végig"
+   },
+   "sr": {
+    "t": "proširi muzički ukus",
+    "n": "sa muzikom ne možeš da pogrešiš\n\nmoj savet: probaj jedan album iz žanra koji nikad ne slušaš i jedan klasik koji ti je ostao neodslušan"
+   },
+   "it": {
+    "t": "allarga i tuoi gusti musicali",
+    "n": "con la musica non si sbaglia mai\n\nil mio consiglio: prova un album di un genere che non ascolti mai e un classico che non hai mai sentito per intero"
+   },
+   "pt-BR": {
+    "t": "amplie seu gosto musical",
+    "n": "não tem como errar com música\n\nminha dica: ouça um álbum de um gênero que você nunca escuta e um clássico que você nunca ouviu inteiro"
+   },
+   "ro": {
+    "t": "lărgește-ți gustul muzical",
+    "n": "cu muzica nu ai cum să greșești\n\nsfatul meu: încearcă un album dintr-un gen pe care nu-l asculți niciodată și un clasic pe care nu l-ai ascultat până la capăt"
+   },
+   "tr": {
+    "t": "müzik zevkini genişlet",
+    "n": "müzikle yanlış gitmezsin\n\nbenim önerim: hiç dinlemediğin bir türden bir albüm ve hiç baştan sona dinlemediğin bir klasik dene"
+   }
+  },
+  {
+   "image": "images/siennes/7524859669567786254/4.jpg",
+   "zones": [
+    {
+     "id": "e1",
+     "type": "efface",
+     "box": [
+      90,
+      120,
+      700,
+      220
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e2",
+     "type": "efface",
+     "box": [
+      90,
+      510,
+      440,
+      480
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "e3",
+     "type": "efface",
+     "box": [
+      510,
+      480,
+      570,
+      600
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      125,
+      880,
+      200
+     ],
+     "taille": 190,
+     "pas": 1.0,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      520,
+      400,
+      460
+     ],
+     "taille": 40,
+     "pas": 1.5,
+     "couleur": "#B3B88A"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      560,
+      620,
+      460,
+      420
+     ],
+     "src": "images/objets/liseuse-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "read!",
+    "n": "no, not the trendy books, i’m talking about classics\n\npersonal recommendations: wuthering heights, jane eyre, the picture of dorian gray, etc."
+   },
+   "hu": {
+    "t": "olvass!",
+    "n": "nem, nem a divatos könyvekre gondolok, hanem a klasszikusokra\n\nszemélyes ajánlásaim: üvöltő szelek, jane eyre, dorian gray arcképe stb."
+   },
+   "sr": {
+    "t": "čitaj!",
+    "n": "ne, ne mislim na knjige koje su sad u modi, nego na klasike\n\nmoje preporuke: orkanski visovi, džejn ejr, slika dorijana greja itd."
+   },
+   "it": {
+    "t": "leggi!",
+    "n": "no, non i libri di tendenza, parlo dei classici\n\ni miei consigli: cime tempestose, jane eyre, il ritratto di dorian gray, ecc."
+   },
+   "pt-BR": {
+    "t": "leia!",
+    "n": "não, não os livros da moda, tô falando dos clássicos\n\nminhas recomendações: o morro dos ventos uivantes, jane eyre, o retrato de dorian gray etc."
+   },
+   "ro": {
+    "t": "citește!",
+    "n": "nu, nu cărțile la modă, mă refer la clasici\n\nrecomandările mele: la răscruce de vânturi, jane eyre, portretul lui dorian gray etc."
+   },
+   "tr": {
+    "t": "oku!",
+    "n": "hayır, moda olan kitapları değil, klasikleri diyorum\n\nkişisel önerilerim: uğultulu tepeler, jane eyre, dorian gray’in portresi vb."
+   }
+  },
+  {
+   "image": "images/siennes/7474489129586232622/3.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      100,
+      110,
+      880,
+      280
+     ],
+     "taille": 110,
+     "pas": 1.4,
+     "couleur": "#B4BC67"
+    },
+    {
+     "id": "n",
+     "type": "texte",
+     "box": [
+      101,
+      430,
+      520,
+      560
+     ],
+     "taille": 38,
+     "pas": 1.5,
+     "couleur": "#9DA36A",
+     "accent": "#B4BC67"
+    },
+    {
+     "id": "logo",
+     "type": "sophia",
+     "box": [
+      640,
+      580,
+      400,
+      440
+     ]
+    }
+   ],
+   "en": {
+    "t": "learn one new thing a day",
+    "n": "summer is perfect for it. i do one short lesson a day in the *Sophia* app: history, philosophy, science… written by teachers, with a quiz after each one. ten minutes a day!"
+   },
+   "hu": {
+    "t": "tanulj meg napi egy új dolgot",
+    "n": "a nyár tökéletes erre. naponta egy rövid leckét veszek a *Sophia* appban: történelem, filozófia, tudomány… tanárok írják, és minden lecke után van egy kvíz. napi tíz perc!"
+   },
+   "sr": {
+    "t": "nauči jednu novu stvar dnevno",
+    "n": "leto je savršeno za to. svaki dan uradim jednu kratku lekciju u aplikaciji *Sophia*: istorija, filozofija, nauka… pišu ih profesori, a posle svake ide kviz. deset minuta dnevno!"
+   },
+   "it": {
+    "t": "impara una cosa nuova al giorno",
+    "n": "l’estate è perfetta per farlo. faccio una breve lezione al giorno nell’app *Sophia*: storia, filosofia, scienze… scritte da professori, con un quiz dopo ognuna. dieci minuti al giorno!"
+   },
+   "pt-BR": {
+    "t": "aprenda uma coisa nova por dia",
+    "n": "o verão é perfeito pra isso. faço uma lição curta por dia no app *Sophia*: história, filosofia, ciência… escritas por professores, com um quiz depois de cada uma. dez minutos por dia!"
+   },
+   "ro": {
+    "t": "învață un lucru nou pe zi",
+    "n": "vara e perfectă pentru asta. fac o lecție scurtă pe zi în aplicația *Sophia*: istorie, filozofie, științe… scrise de profesori, cu un quiz după fiecare. zece minute pe zi!"
+   },
+   "tr": {
+    "t": "her gün yeni bir şey öğren",
+    "n": "yaz bunun için mükemmel. her gün *Sophia* uygulamasında kısa bir ders yapıyorum: tarih, felsefe, bilim… öğretmenler yazıyor ve her dersin ardından bir quiz var. günde on dakika!"
+   }
+  },
+  {
+   "image": "images/siennes/7524859669567786254/5.jpg",
+   "zones": [
+    {
+     "id": "tout",
+     "type": "efface",
+     "box": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "fond": "#FFFFFF"
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "box": [
+      60,
+      60,
+      960,
+      560
+     ],
+     "taille": 160,
+     "pas": 1.3,
+     "couleur": "#000000",
+     "align": "centre"
+    },
+    {
+     "id": "img",
+     "type": "image",
+     "box": [
+      360,
+      640,
+      360,
+      400
+     ],
+     "src": "images/objets/hannya2-netsuke.png",
+     "pose": "bas"
+    }
+   ],
+   "en": {
+    "t": "study for next year’s exams."
+   },
+   "hu": {
+    "t": "készülj a jövő évi vizsgákra."
+   },
+   "sr": {
+    "t": "spremaj se za ispite sledeće godine."
+   },
+   "it": {
+    "t": "studia per gli esami dell’anno prossimo."
+   },
+   "pt-BR": {
+    "t": "estude pras provas do ano que vem."
+   },
+   "ro": {
+    "t": "învață pentru examenele de anul viitor."
+   },
+   "tr": {
+    "t": "gelecek yılın sınavlarına çalış."
+   }
+  }
+ ]
+}

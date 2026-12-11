@@ -14,7 +14,14 @@
   "hu": "dopaminlöketek, a valóditól az olcsóig #mentalmaxxing #dopamin #tierlist #önfejlesztés",
   "hr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
   "ro": "doze de dopamină, de la reale la ieftine #dopamina #mentalmaxxing #tierlist #dezvoltarepersonala",
-  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj"
+  "sr": "dopaminski udari, od pravih do jeftinih #dopamin #mentalmaxxing #tierlist #samorazvoj",
+  "bg": "допаминови удари, от истински до евтини #допамин #mentalmaxxing #tierlist #саморазвитие",
+  "nl": "dopamine kicks, van echt tot goedkoop #dopamine #mentalmaxxing #tierlist #zelfontwikkeling",
+  "cs": "dopaminové dávky, od skutečných po levné #dopamin #mentalmaxxing #tierlist #seberozvoj",
+  "lt": "dopamino dozės, nuo tikrų iki pigių #dopaminas #mentalmaxxing #tierlist #saviugda",
+  "el": "δόσεις ντοπαμίνης, από αληθινές ως φτηνές #ντοπαμίνη #mentalmaxxing #tierlist #αυτοβελτίωση",
+  "fi": "dopamiiniannokset, aidoista halpoihin #dopamiini #mentalmaxxing #tierlist #itsensäkehittäminen",
+  "lv": "dopamīna devas, no īstām līdz lētām #dopamīns #mentalmaxxing #tierlist #pašattīstība"
  },
  "couverture": {
   "image": {
@@ -38,7 +45,14 @@
    "hu": "tier list:",
    "hr": "tier list:",
    "ro": "tier list:",
-   "sr": "tier lista:"
+   "sr": "tier lista:",
+   "bg": "tier list:",
+   "nl": "tier list:",
+   "cs": "tier list:",
+   "lt": "tier list:",
+   "el": "tier list:",
+   "fi": "tier list:",
+   "lv": "tier list:"
   },
   "gros": {
    "en": "Dopamine",
@@ -52,7 +66,14 @@
    "hu": "dopamin",
    "hr": "Dopaminski",
    "ro": "Doze",
-   "sr": "Dopaminski"
+   "sr": "Dopaminski",
+   "bg": "Допаминови",
+   "nl": "Dopamine",
+   "cs": "Dopaminové",
+   "lt": "Dopamino",
+   "el": "Δόσεις",
+   "fi": "Dopamiini-",
+   "lv": "Dopamīna"
   },
   "bas": {
    "en": "hits",
@@ -66,7 +87,14 @@
    "hu": "löketek",
    "hr": "udari",
    "ro": "de dopamină",
-   "sr": "udari"
+   "sr": "udari",
+   "bg": "удари",
+   "nl": "kicks",
+   "cs": "dávky",
+   "lt": "dozės",
+   "el": "ντοπαμίνης",
+   "fi": "annokset",
+   "lv": "devas"
   },
   "par_langue": {
    "hr": {
@@ -104,6 +132,90 @@
      ]
     },
     "mise": "classique"
+   },
+   "bg": {
+    "image": {
+     "src": "7696594173863955730/1",
+     "boite": [
+      190,
+      320,
+      710,
+      525
+     ]
+    },
+    "mise": "classique"
+   },
+   "nl": {
+    "image": {
+     "src": "7705592407714254081/1",
+     "boite": [
+      200,
+      380,
+      650,
+      490
+     ]
+    },
+    "mise": "collage"
+   },
+   "cs": {
+    "image": {
+     "src": "7693499744651414836/1",
+     "boite": [
+      230,
+      370,
+      640,
+      420
+     ]
+    },
+    "mise": "classique"
+   },
+   "lt": {
+    "image": {
+     "src": "7689665265591799048/1",
+     "boite": [
+      290,
+      246,
+      402,
+      616
+     ]
+    },
+    "mise": "collage"
+   },
+   "el": {
+    "image": {
+     "src": "7691710452002327826/1",
+     "boite": [
+      210,
+      400,
+      660,
+      690
+     ]
+    },
+    "mise": "collage"
+   },
+   "fi": {
+    "image": {
+     "src": "7686526569703017735/1",
+     "boite": [
+      300,
+      318,
+      610,
+      600
+     ]
+    },
+    "mise": "classique"
+   },
+   "lv": {
+    "image": {
+     "src": "7694665011779685650/1",
+     "boite": [
+      390,
+      270,
+      350,
+      560
+     ]
+    },
+    "mise": "classique"
    }
   }
  },
@@ -119,7 +231,14 @@
   "hu": "cáfolj meg",
   "hr": "dokaži da griješim",
   "ro": "dovedește că greșesc",
-  "sr": "dokaži da grešim"
+  "sr": "dokaži da grešim",
+  "bg": "докажи, че греша",
+  "nl": "bewijs maar dat ik fout zit",
+  "cs": "dokaž, že se mýlím",
+  "lt": "įrodyk, kad klystu",
+  "el": "απόδειξέ μου ότι κάνω λάθος",
+  "fi": "todista, että olen väärässä",
+  "lv": "pierādi, ka kļūdos"
  },
  "pied": {
   "en": "what’s your cheapest hit?",
@@ -133,7 +252,14 @@
   "hu": "mi a legolcsóbb löketed?",
   "hr": "koji je tvoj najjeftiniji udar?",
   "ro": "care e doza ta cea mai ieftină?",
-  "sr": "koji ti je najjeftiniji udar?"
+  "sr": "koji ti je najjeftiniji udar?",
+  "bg": "кой е твоят най-евтин удар?",
+  "nl": "wat is jouw goedkoopste kick?",
+  "cs": "jaká je tvoje nejlevnější dávka?",
+  "lt": "kokia tavo pigiausia dozė?",
+  "el": "ποια είναι η πιο φτηνή σου δόση;",
+  "fi": "mikä on sinun halvin annoksesi?",
+  "lv": "kura ir tava lētākā deva?"
  },
  "rangs": [
   {
@@ -152,7 +278,14 @@
     "hu": "kiérdemelt, tartós",
     "hr": "zasluženo, traje",
     "ro": "câștigat, durează",
-    "sr": "zasluženo, traje"
+    "sr": "zasluženo, traje",
+    "bg": "заслужено, трае",
+    "nl": "verdiend, blijft",
+    "cs": "zasloužené, vydrží",
+    "lt": "užsitarnauta, ilgam",
+    "el": "κερδισμένο, κρατάει",
+    "fi": "ansaittu, kestää",
+    "lv": "nopelnīts, ilgst"
    },
    "cases": [
     {
@@ -175,7 +308,14 @@
       "hu": "megdönteni|a rekordod",
       "hr": "oboriti|svoj PR",
       "ro": "să-ți bați|PR-ul",
-      "sr": "oboriti|svoj PR"
+      "sr": "oboriti|svoj PR",
+      "bg": "нов личен|рекорд",
+      "nl": "je PR|verbreken",
+      "cs": "nový osobní|rekord",
+      "lt": "naujas asmeninis|rekordas",
+      "el": "νέο προσωπικό|ρεκόρ",
+      "fi": "uusi oma|ennätys",
+      "lv": "jauns personīgais|rekords"
      }
     },
     {
@@ -198,7 +338,14 @@
       "hu": "kiolvasni|egy könyvet",
       "hr": "dovršiti|knjigu",
       "ro": "să termini|o carte",
-      "sr": "završiti|knjigu"
+      "sr": "završiti|knjigu",
+      "bg": "да довършиш|книга",
+      "nl": "een boek|uitlezen",
+      "cs": "dočíst|knihu",
+      "lt": "perskaityti|knygą",
+      "el": "να τελειώσεις|ένα βιβλίο",
+      "fi": "kirjan|loppuun",
+      "lv": "izlasīt|grāmatu"
      }
     },
     {
@@ -221,7 +368,14 @@
       "hu": "egy nap|a szabadban",
       "hr": "dan|vani",
       "ro": "o zi|afară",
-      "sr": "dan|napolju"
+      "sr": "dan|napolju",
+      "bg": "ден|навън",
+      "nl": "een dag|buiten",
+      "cs": "den|venku",
+      "lt": "diena|lauke",
+      "el": "μια μέρα|έξω",
+      "fi": "päivä|ulkona",
+      "lv": "diena|ārā"
      }
     },
     {
@@ -245,7 +399,14 @@
     "hu": "erős",
     "hr": "jako",
     "ro": "puternic",
-    "sr": "jako"
+    "sr": "jako",
+    "bg": "силно",
+    "nl": "sterk",
+    "cs": "silné",
+    "lt": "stipru",
+    "el": "δυνατό",
+    "fi": "vahva",
+    "lv": "spēcīgi"
    },
    "cases": [
     {
@@ -268,7 +429,14 @@
       "hu": "igazi kaját|főzni",
       "hr": "skuhati|pravi obrok",
       "ro": "să gătești|o masă reală",
-      "sr": "skuvati|pravi obrok"
+      "sr": "skuvati|pravi obrok",
+      "bg": "домашна|храна",
+      "nl": "echt eten|koken",
+      "cs": "domácí|jídlo",
+      "lt": "naminis|maistas",
+      "el": "σπιτικό|φαγητό",
+      "fi": "kotiruoka",
+      "lv": "mājas|ēdiens"
      }
     },
     {
@@ -291,7 +459,14 @@
       "hu": "hideg zuhany",
       "hr": "hladni tuš",
       "ro": "duș rece",
-      "sr": "hladan tuš"
+      "sr": "hladan tuš",
+      "bg": "студен душ",
+      "nl": "koude douche",
+      "cs": "studená sprcha",
+      "lt": "šaltas dušas",
+      "el": "κρύο ντους",
+      "fi": "kylmä suihku",
+      "lv": "auksta duša"
      }
     },
     {
@@ -314,7 +489,14 @@
       "hu": "nyerni|sakkban",
       "hr": "pobjeda|u šahu",
       "ro": "să câștigi|la șah",
-      "sr": "pobeda|u šahu"
+      "sr": "pobeda|u šahu",
+      "bg": "победа|на шах",
+      "nl": "winnen|met schaken",
+      "cs": "výhra|v šachu",
+      "lt": "pergalė|šachmatais",
+      "el": "νίκη|στο σκάκι",
+      "fi": "shakkivoitto",
+      "lv": "uzvara|šahā"
      }
     },
     {
@@ -337,7 +519,14 @@
       "hu": "fókuszmunka",
       "hr": "duboki rad",
       "ro": "muncă|profundă",
-      "sr": "duboki rad"
+      "sr": "duboki rad",
+      "bg": "дълбока работа",
+      "nl": "deep work",
+      "cs": "hluboká práce",
+      "lt": "gilus darbas",
+      "el": "βαθιά δουλειά",
+      "fi": "syvätyö",
+      "lv": "dziļš darbs"
      }
     }
    ]
@@ -358,7 +547,14 @@
     "hu": "stabil",
     "hr": "solidno",
     "ro": "solid",
-    "sr": "solidno"
+    "sr": "solidno",
+    "bg": "солидно",
+    "nl": "solide",
+    "cs": "solidní",
+    "lt": "solidu",
+    "el": "σταθερό",
+    "fi": "hyvä",
+    "lv": "stabili"
    },
    "cases": [
     {
@@ -381,7 +577,14 @@
       "hu": "egy teljes album",
       "hr": "cijeli album",
       "ro": "un album|întreg",
-      "sr": "ceo album"
+      "sr": "ceo album",
+      "bg": "цял албум",
+      "nl": "een heel album",
+      "cs": "celé album",
+      "lt": "visas albumas",
+      "el": "ολόκληρο άλμπουμ",
+      "fi": "koko albumi",
+      "lv": "viss albums"
      }
     },
     {
@@ -404,7 +607,14 @@
       "hu": "napfény",
       "hr": "sunce",
       "ro": "lumina|soarelui",
-      "sr": "sunce"
+      "sr": "sunce",
+      "bg": "слънце",
+      "nl": "zonlicht",
+      "cs": "slunce",
+      "lt": "saulės šviesa",
+      "el": "ήλιος",
+      "fi": "auringonvalo",
+      "lv": "saule"
      }
     },
     {
@@ -427,7 +637,14 @@
       "hu": "idő a|háziállattal",
       "hr": "vrijeme|s ljubimcem",
       "ro": "timp cu|animalul tău",
-      "sr": "vreme|sa ljubimcem"
+      "sr": "vreme|sa ljubimcem",
+      "bg": "време с|любимец",
+      "nl": "tijd met|je huisdier",
+      "cs": "čas|s mazlíčkem",
+      "lt": "laikas su|augintiniu",
+      "el": "χρόνος με|το κατοικίδιο",
+      "fi": "aikaa|lemmikin kanssa",
+      "lv": "laiks ar|mājdzīvnieku"
      }
     },
     {
@@ -450,7 +667,14 @@
       "hu": "jó alvás",
       "hr": "dobar san",
       "ro": "somn bun",
-      "sr": "dobar san"
+      "sr": "dobar san",
+      "bg": "добър сън",
+      "nl": "goede slaap",
+      "cs": "dobrý spánek",
+      "lt": "geras miegas",
+      "el": "καλός ύπνος",
+      "fi": "hyvä uni",
+      "lv": "labs miegs"
      }
     }
    ]
@@ -471,7 +695,14 @@
     "hu": "kölcsönvett",
     "hr": "posuđeno",
     "ro": "împrumutat",
-    "sr": "pozajmljeno"
+    "sr": "pozajmljeno",
+    "bg": "назаем",
+    "nl": "geleend",
+    "cs": "na dluh",
+    "lt": "skolinta",
+    "el": "δανεικό",
+    "fi": "lainattu",
+    "lv": "aizņemts"
    },
    "cases": [
     {
@@ -494,7 +725,14 @@
       "hu": "kávé",
       "hr": "kava",
       "ro": "cafea",
-      "sr": "kafa"
+      "sr": "kafa",
+      "bg": "кафе",
+      "nl": "koffie",
+      "cs": "káva",
+      "lt": "kava",
+      "el": "καφές",
+      "fi": "kahvi",
+      "lv": "kafija"
      }
     },
     {
@@ -517,7 +755,14 @@
       "hu": "egy film",
       "hr": "film",
       "ro": "un film",
-      "sr": "film"
+      "sr": "film",
+      "bg": "филм",
+      "nl": "een film",
+      "cs": "film",
+      "lt": "filmas",
+      "el": "ταινία",
+      "fi": "elokuva",
+      "lv": "filma"
      }
     },
     {
@@ -540,7 +785,14 @@
       "hu": "vásárlás",
       "hr": "šoping",
       "ro": "shopping",
-      "sr": "šoping"
+      "sr": "šoping",
+      "bg": "пазаруване",
+      "nl": "shoppen",
+      "cs": "nakupování",
+      "lt": "apsipirkinėjimas",
+      "el": "ψώνια",
+      "fi": "shoppailu",
+      "lv": "iepirkšanās"
      }
     },
     {
@@ -563,7 +815,14 @@
       "hu": "pre-workout|tabletták",
       "hr": "pre-workout|tablete",
       "ro": "pastile|pre-workout",
-      "sr": "pre-workout|tablete"
+      "sr": "pre-workout|tablete",
+      "bg": "хапчета|за тренировка",
+      "nl": "pre-workout|pillen",
+      "cs": "prášky|před tréninkem",
+      "lt": "piliulės|prieš treniruotę",
+      "el": "χάπια|πριν την προπόνηση",
+      "fi": "treeniä edeltävät|pillerit",
+      "lv": "tabletes|pirms treniņa"
      }
     }
    ]
@@ -584,7 +843,14 @@
     "hu": "olcsó",
     "hr": "jeftino",
     "ro": "ieftin",
-    "sr": "jeftino"
+    "sr": "jeftino",
+    "bg": "евтино",
+    "nl": "goedkoop",
+    "cs": "levné",
+    "lt": "pigu",
+    "el": "φτηνό",
+    "fi": "halpa",
+    "lv": "lēti"
    },
    "cases": [
     {
@@ -607,7 +873,14 @@
       "hu": "szemétkaja",
       "hr": "brza hrana",
       "ro": "junk food",
-      "sr": "brza hrana"
+      "sr": "brza hrana",
+      "bg": "боклучава храна",
+      "nl": "junkfood",
+      "cs": "junk food",
+      "lt": "greitas maistas",
+      "el": "πρόχειρο φαγητό",
+      "fi": "roskaruoka",
+      "lv": "neveselīgs ēdiens"
      }
     },
     {
@@ -630,7 +903,14 @@
       "hu": "lájkok",
       "hr": "lajkovi",
       "ro": "like-uri",
-      "sr": "lajkovi"
+      "sr": "lajkovi",
+      "bg": "лайкове",
+      "nl": "likes",
+      "cs": "lajky",
+      "lt": "laikai",
+      "el": "likes",
+      "fi": "tykkäykset",
+      "lv": "laiki"
      }
     },
     {
@@ -653,7 +933,14 @@
       "hu": "gaming",
       "hr": "gaming",
       "ro": "gaming",
-      "sr": "gejming"
+      "sr": "gejming",
+      "bg": "гейминг",
+      "nl": "gamen",
+      "cs": "hraní her",
+      "lt": "žaidimai",
+      "el": "gaming",
+      "fi": "pelaaminen",
+      "lv": "spēlēšana"
      }
     },
     {
@@ -676,7 +963,14 @@
       "hu": "autoplay",
       "hr": "autoplay",
       "ro": "autoplay",
-      "sr": "autoplay"
+      "sr": "autoplay",
+      "bg": "автоплей",
+      "nl": "autoplay",
+      "cs": "autoplay",
+      "lt": "autoplay",
+      "el": "autoplay",
+      "fi": "autoplay",
+      "lv": "autoplay"
      }
     }
    ]
@@ -698,7 +992,14 @@
    "hu": "lemerít",
    "hr": "iscrpljuje te",
    "ro": "te stoarce",
-   "sr": "iscrpljuje te"
+   "sr": "iscrpljuje te",
+   "bg": "изцежда те",
+   "nl": "slurpt je leeg",
+   "cs": "vysává tě",
+   "lt": "išsunkia",
+   "el": "σε στραγγίζει",
+   "fi": "imee sinut tyhjäksi",
+   "lv": "iztukšo tevi"
   },
   "cases": [
    {
@@ -721,7 +1022,14 @@
      "hu": "végtelen reels",
      "hr": "beskonačni|reelsi",
      "ro": "reels-uri|la nesfârșit",
-     "sr": "beskrajni rilsovi"
+     "sr": "beskrajni rilsovi",
+     "bg": "безкрайни рийлс",
+     "nl": "eindeloze reels",
+     "cs": "nekonečné reels",
+     "lt": "begaliniai reels",
+     "el": "ατελείωτα reels",
+     "fi": "loputtomat reelsit",
+     "lv": "bezgalīgi reels"
     }
    },
    {
@@ -744,7 +1052,14 @@
      "hu": "fogadási appok",
      "hr": "kladioničke|aplikacije",
      "ro": "aplicații|de pariuri",
-     "sr": "kladioničke apke"
+     "sr": "kladioničke apke",
+     "bg": "апове за залози",
+     "nl": "gok-apps",
+     "cs": "sázkové appky",
+     "lt": "lažybų|programėlės",
+     "el": "εφαρμογές|στοιχημάτων",
+     "fi": "vedonlyönti-|sovellukset",
+     "lv": "derību|aplikācijas"
     }
    },
    {
@@ -767,7 +1082,14 @@
      "hu": "scrollozás|hajnali 3-kor",
      "hr": "skrolanje|u 3 ujutro",
      "ro": "scroll|la 3 noaptea",
-     "sr": "skrolovanje u 3 ujutru"
+     "sr": "skrolovanje u 3 ujutru",
+     "bg": "скролване|в 3 ч.",
+     "nl": "scrollen om 3u",
+     "cs": "scrollování|ve 3 ráno",
+     "lt": "skrolinimas|3 nakties",
+     "el": "σκρολάρισμα|στις 3 τα ξημερώματα",
+     "fi": "skrollaus|kello 3 yöllä",
+     "lv": "skrollēšana|3 naktī"
     }
    },
    {
@@ -790,7 +1112,14 @@
      "hu": "a te tipped|(kommenteld)",
      "hr": "tvoj izbor|(komentiraj)",
      "ro": "opțiunea ta|(comentează)",
-     "sr": "tvoj izbor|(komentariši)"
+     "sr": "tvoj izbor|(komentariši)",
+     "bg": "твоят вариант|(коментар)",
+     "nl": "jouw optie|(comment)",
+     "cs": "tvoje volba|(komentář)",
+     "lt": "tavo variantas|(komentuok)",
+     "el": "η επιλογή σου|(σχόλιο)",
+     "fi": "sinun vaihtoehto|(kommentoi)",
+     "lv": "tavs variants|(komentē)"
     }
    }
   ]

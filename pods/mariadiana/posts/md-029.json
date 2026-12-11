@@ -18,7 +18,8 @@
   "hr": "Slike koje svi znaju, a nitko ne vidi",
   "lv": "Gleznas, ko zina visi, bet neredz neviens",
   "ro": "Tablouri știute de toți, văzute de nimeni",
-  "pt-BR": "Quadros que todos conhecem e ninguém vê"
+  "pt-BR": "Quadros que todos conhecem e ninguém vê",
+  "cs": "Obrazy, které všichni znají, ale nikdo nevidí"
  },
  "legendes": {
   "en": "#arthistory #painting #vangogh #degas #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vangogh #degas #muzej",
   "lv": "#mākslasvēsture #glezniecība #vangogh #degas #muzejs",
   "ro": "#istoriaartei #pictura #vangogh #degas #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vangogh #degas #museu"
+  "pt-BR": "#históriadaarte #pintura #vangogh #degas #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #degas #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Quadros que todos conhecem e ninguém vê"
+   },
+   "cs": {
+    "titre": "Obrazy, které všichni znají, ale nikdo nevidí"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Íris",
     "texte": "é uma das duas naturezas-mortas de íris que Van Gogh pintou em maio de 1890, em seus últimos dias no asilo de Saint-Rémy. Ele estava prestes a partir para Auvers, onde morreria naquele verão.",
+    "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Kosatce",
+    "texte": "jsou jedním ze dvou zátiší s kosatci, které Van Gogh namaloval v květnu 1890, v posledních dnech v ústavu v Saint-Rémy. Chystal se odjet do Auvers, kde ještě toho léta zemře.",
     "artiste": "Vincent van Gogh"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "A aula de dança",
     "texte": "mostra uma sala de ensaio da Ópera de Paris que tinha pegado fogo no ano anterior. Degas a pintou em 1874 de memória e a partir dos seus desenhos, com o velho mestre de balé Jules Perrot no centro.",
     "artiste": "Edgar Degas"
+   },
+   "cs": {
+    "titre": "Taneční hodina",
+    "texte": "ukazuje zkušebnu pařížské Opery, která o rok dříve vyhořela. Degas ji namaloval roku 1874 z paměti a podle svých kreseb, uprostřed se starým baletním mistrem Julesem Perrotem.",
+    "artiste": "Edgar Degas"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Mulher no jardim do senhor Forest",
     "texte": "foi pintada ao ar livre por Toulouse-Lautrec, mais conhecido pelas noites no Moulin Rouge. Ele costumava pegar emprestado o jardim de um vizinho em Montmartre para pintar suas modelos à luz do dia.",
     "artiste": "Toulouse-Lautrec"
+   },
+   "cs": {
+    "titre": "Žena v zahradě pana Foresta",
+    "texte": "byla namalována pod širým nebem Toulouse-Lautrecem, známějším svými nocemi v Moulin Rouge. Často si půjčoval sousedovu zahradu na Montmartru, aby své modelky maloval za denního světla.",
+    "artiste": "Henri de Toulouse-Lautrec"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Paisagem taitiana",
     "texte": "foi pintada em 1892, durante a primeira estadia de Gauguin no Taiti. Só notei o cavalo pastando no meio do campo graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
+    "artiste": "Paul Gauguin"
+   },
+   "cs": {
+    "titre": "Tahitská krajina",
+    "texte": "byla namalována roku 1892 během Gauguinova prvního pobytu na Tahiti. Koně, který se pase uprostřed pole, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
     "artiste": "Paul Gauguin"
    }
   }

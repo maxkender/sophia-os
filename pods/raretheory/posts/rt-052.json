@@ -14,7 +14,11 @@
     "hu": "3 gondolkodásmód, ami megmentette az életem",
     "sv": "3 tankesätt som har räddat mitt liv",
     "tr": "hayatımı kurtaran 3 düşünce tarzı",
-    "ro": "3 moduri de a gândi ce mi-au salvat viața"
+    "ro": "3 moduri de a gândi ce mi-au salvat viața",
+    "pt-BR": "3 mentalidades que salvaram minha vida",
+    "sr": "3 pogleda koji su mi spasli život",
+    "el": "οι 3 νοοτροπίες που μου έσωσαν τη ζωή",
+    "cs": "3 mindsety, které mi zachránily život"
   },
   "legendes": {
     "en": "how much of ur potential are u actually putting to use?\n\nit's easy to dream about a bigger life and believe we're meant for something greater. but belief without action won't take u anywhere.\n\nat some point, u have to stop waiting for the right moment and start.\n\nsave this for the days u need it.\n\n#mindset #selfimprovement #motivation #growth #studytok",
@@ -24,7 +28,11 @@
     "hu": "a benned rejlő lehetőségek mekkora részét használod ki valójában?\n\nkönnyű egy nagyobb életről álmodni, és elhinni, hogy valami nagyobbra vagyunk hivatva. de cselekvés nélkül a hit sehova nem visz.\n\negy ponton abba kell hagynod a megfelelő pillanatra várást, és el kell kezdened.\n\nmentsd el azokra a napokra, amikor szükséged van rá.\n\n#mindset #önfejlesztés #magyartiktok #studytok #learning",
     "sv": "hur mycket av din potential använder du faktiskt?\n\ndet är lätt att drömma om ett större liv och tro att vi är menade för något mer. men tro utan handling tar dig ingenstans.\n\nnån gång måste du sluta vänta på rätt läge och börja.\n\nspara det här till dagarna när du behöver det.\n\n#mindset #självutveckling #motivation #learning #studytok",
     "tr": "potansiyelinin ne kadarını gerçekten kullanıyorsun?\n\ndaha büyük bir hayatın hayalini kurmak ve daha büyük bir şey için yaratıldığımıza inanmak kolay. ama harekete geçmeyen bir inanç seni hiçbir yere götürmez.\n\nbir noktada doğru anı beklemeyi bırakıp başlaman gerekiyor.\n\nihtiyacın olan günler için kaydet.\n\n#studytok #learning #motivasyon #kendinigeliştir #keşfet",
-    "ro": "cât din potențialul tău folosești de fapt?\n\ne ușor să visezi la o viață mai mare și să crezi că ne e scris ceva mai mult. dar credința fără acțiune nu te duce nicăieri.\n\nla un moment dat trebuie să nu mai aștepți momentul potrivit și să începi.\n\nsalvează asta pt zilele în care ai nevoie.\n\n#studytok #learning #mindset #motivatie #romania"
+    "ro": "cât din potențialul tău folosești de fapt?\n\ne ușor să visezi la o viață mai mare și să crezi că ne e scris ceva mai mult. dar credința fără acțiune nu te duce nicăieri.\n\nla un moment dat trebuie să nu mai aștepți momentul potrivit și să începi.\n\nsalvează asta pt zilele în care ai nevoie.\n\n#studytok #learning #mindset #motivatie #romania",
+    "pt-BR": "o quanto do seu potencial vc realmente tá usando?\n\né fácil sonhar com uma vida maior e acreditar que a gente nasceu pra algo grande. mas acreditar sem agir não leva ninguém a lugar nenhum.\n\nem algum momento, vc tem que parar de esperar a hora certa e começar.\n\nsalva isso pros dias em que vc precisar.\n\n#mindset #selfimprovement #motivation #growth #studytok #motivacao #desenvolvimentopessoal #fyp",
+    "sr": "koliko svog potencijala zaista koristiš?\n\nlako je sanjati o većem životu i verovati da smo stvoreni za nešto više. ali vera bez akcije te nigde neće odvesti.\n\nu nekom trenutku moraš da prestaneš da čekaš pravi trenutak i počneš.\n\nsačuvaj ovo za dane kad ti treba.\n\n#mindset #selfimprovement #motivation #growth #studytok #motivacija #razvoj #balkan",
+    "el": "πόσο από τις δυνατότητές σου αξιοποιείς πραγματικά;\n\nείναι εύκολο να ονειρεύεσαι μια μεγαλύτερη ζωή και να πιστεύεις ότι προορίζεσαι για κάτι μεγαλύτερο. αλλά η πίστη χωρίς δράση δεν σε πάει πουθενά.\n\nκάποια στιγμή πρέπει να σταματήσεις να περιμένεις τη σωστή στιγμή και να ξεκινήσεις.\n\nκράτα το για τις μέρες που θα το χρειαστείς.\n\n#studytok #learning #mindset #κίνητρο #εξέλιξη",
+    "cs": "kolik ze svého potenciálu opravdu využíváš?\n\nje snadné snít o větším životě a věřit, že jsme stvoření pro něco víc. ale víra bez činů tě nikam nedostane.\n\nv jednu chvíli musíš přestat čekat na ten správný okamžik a prostě začít.\n\nulož si to na dny, kdy to budeš potřebovat.\n\n#mindset #studytok #learning #motivace #rozvoj #cztok"
   },
   "musique": {
     "titre": "som original - elvz",
@@ -84,6 +92,22 @@
       "ro": {
         "titre": "3 moduri de a gândi\nce mi-au salvat viața",
         "sous_titre": "totul se rezumă la trei."
+      },
+      "pt-BR": {
+        "titre": "3 mentalidades que\nsalvaram minha vida",
+        "sous_titre": "são só três."
+      },
+      "sr": {
+        "titre": "3 pogleda koji su mi\nspasli život",
+        "sous_titre": "sve su samo tri."
+      },
+      "el": {
+        "titre": "οι 3 νοοτροπίες που\nμου έσωσαν τη ζωή",
+        "sous_titre": "είναι μόνο τρεις."
+      },
+      "cs": {
+        "titre": "3 mindsety, které mi\nzachránily život",
+        "sous_titre": "jsou to jen tři."
       }
     },
     {
@@ -144,6 +168,34 @@
           "fără rutină în 20 de pași, fără clubul de la 5 dimineața. doar trei feluri de a gândi la care tot revin.",
           "citește-le încet. apoi citește-le iar într-o zi proastă."
         ]
+      },
+      "pt-BR": {
+        "titre": "são só três",
+        "paragraphes": [
+          "nada de rotina de 20 passos, nada de clube das 5 da manhã. só três jeitos de pensar que eu sempre volto a ter.",
+          "lê devagar. depois lê de novo num dia ruim."
+        ]
+      },
+      "sr": {
+        "titre": "sve su samo tri",
+        "paragraphes": [
+          "nema rutine od 20 koraka, nema kluba od 5 ujutru. samo tri načina razmišljanja kojima se stalno vraćam.",
+          "čitaj ih polako. pa ih pročitaj opet kad ti je loše."
+        ]
+      },
+      "el": {
+        "titre": "είναι μόνο τρεις",
+        "paragraphes": [
+          "καμία ρουτίνα 20 βημάτων, κανένα club των 5 το πρωί. μόνο τρεις τρόποι σκέψης στους οποίους γυρνάω συνέχεια.",
+          "διάβασέ τους αργά. και μετά ξαναδιάβασέ τους μια κακή μέρα."
+        ]
+      },
+      "cs": {
+        "titre": "jsou to jen tři",
+        "paragraphes": [
+          "žádná rutina o dvaceti krocích, žádný klub pěti ráno. jen tři způsoby myšlení, ke kterým se pořád vracím.",
+          "čti je pomalu. a pak je přečti znovu v den, kdy ti nic nejde."
+        ]
       }
     },
     {
@@ -203,6 +255,34 @@
           "ești un om bun și numele tău înseamnă ceva. acum dovedește-o: îmbracă-te frumos, ai grijă de tine, vino cu o atitudine bună.",
           "și să aștepți să-ți vină ceva mare? nu. fă-l tu mare. îți trebuie doar timp și voința de a merge mai departe."
         ]
+      },
+      "pt-BR": {
+        "titre": "prova que seu nome foi bem escrito",
+        "paragraphes": [
+          "vc é uma boa pessoa e seu nome significa algo. agora prova: se arruma, se cuida, aparece com uma boa atitude.",
+          "e esperar algo grande cair no seu colo? não. faz ficar grande vc mesma. só precisa de tempo e vontade de seguir em frente."
+        ]
+      },
+      "sr": {
+        "titre": "dokaži da ti je ime lepo napisano",
+        "paragraphes": [
+          "dobar si čovek i tvoje ime nešto znači. sad to i dokaži: lepo se obuci, brini o sebi, pojavi se s dobrim stavom.",
+          "a čekaš da ti nešto veliko samo dođe? ne. učini to velikim svojim rukama. treba ti samo vreme i volja da nastaviš."
+        ]
+      },
+      "el": {
+        "titre": "απόδειξε ότι τ' όνομά σου αξίζει",
+        "paragraphes": [
+          "είσαι καλός άνθρωπος και το όνομά σου σημαίνει κάτι. τώρα απόδειξέ το: ντύσου όμορφα, φρόντισε τον εαυτό σου, εμφανίσου με καλή διάθεση.",
+          "και να περιμένεις να σου έρθει κάτι μεγάλο; όχι. κάν' το μεγάλο μόνος σου. χρειάζεται μόνο χρόνος και θέληση να συνεχίσεις."
+        ]
+      },
+      "cs": {
+        "titre": "dokaž, že tvoje jméno něco znamená",
+        "paragraphes": [
+          "jsi dobrý člověk a tvoje jméno něco znamená. teď to dokaž: oblékni se, starej se o sebe, přijď s dobrou náladou.",
+          "a čekat, až k tobě přijde něco velkého? ne. udělej to velké vlastníma rukama. stačí k tomu čas a vůle jít dál."
+        ]
       }
     },
     {
@@ -261,6 +341,34 @@
         "paragraphes": [
           "ad maiora natus sum: „m-am născut pentru lucruri mai mari.”",
           "îți poți schimba drumul, povestea familiei, tot viitorul. n-o să ajungi acolo așteptând. o să ajungi făcând."
+        ]
+      },
+      "pt-BR": {
+        "titre": "acredita que nasceu pra mais",
+        "paragraphes": [
+          "ad maiora natus sum: \"nasci para coisas maiores.\"",
+          "vc pode mudar seu caminho, a história da sua família, seu futuro inteiro. não vai chegar lá esperando. vai chegar fazendo."
+        ]
+      },
+      "sr": {
+        "titre": "veruj da te čeka više",
+        "paragraphes": [
+          "ad maiora natus sum: „rođen sam za veće stvari.”",
+          "možeš da promeniš svoj put, priču svoje porodice, celu svoju budućnost. tamo nećeš stići čekajući. stići ćeš delanjem."
+        ]
+      },
+      "el": {
+        "titre": "πίστεψε ότι γεννήθηκες για περισσότερα",
+        "paragraphes": [
+          "ad maiora natus sum: \"γεννήθηκα για μεγαλύτερα πράγματα.\"",
+          "μπορείς να αλλάξεις τον δρόμο σου, την ιστορία της οικογένειάς σου, όλο το μέλλον σου. δεν θα φτάσεις εκεί περιμένοντας. θα φτάσεις κάνοντας."
+        ]
+      },
+      "cs": {
+        "titre": "věř, že máš na víc",
+        "paragraphes": [
+          "ad maiora natus sum: „narodil jsem se pro větší věci.“",
+          "můžeš změnit svou cestu, příběh své rodiny, celou svou budoucnost. čekáním se tam nedostaneš. dostaneš se tam činy."
         ]
       }
     },
@@ -322,6 +430,34 @@
           "chiar și în cele mai proaste zile fac un lucru mic pt viitorul meu. în fiecare seară fac o lecție scurtă pe Sophia: istorie, filozofie, științe, geopolitică, literatură, economie.",
           "scrisă de profesori adevărați, cu un mic quiz la final. e puțin, dar mă ține în mișcare."
         ]
+      },
+      "pt-BR": {
+        "titre": "uma lição por noite",
+        "paragraphes": [
+          "nos meus piores dias eu ainda faço uma coisinha pelo meu eu do futuro. toda noite faço uma lição curtinha na Sophia: história, filosofia, ciência, geopolítica, literatura, economia.",
+          "escritas por professores de verdade, com um quizinho no final. é pouco, mas me mantém em movimento."
+        ]
+      },
+      "sr": {
+        "titre": "jedna lekcija svake noći",
+        "paragraphes": [
+          "i u najgorim danima uradim jednu malu stvar za sebe iz budućnosti. svake noći odradim jednu kratku lekciju u aplikaciji Sophia: istorija, filozofija, nauka, geopolitika, književnost, ekonomija.",
+          "lekcije pišu pravi profesori, a posle ide mali kviz. sitnica, ali me drži u pokretu."
+        ]
+      },
+      "el": {
+        "titre": "ένα μάθημα το βράδυ",
+        "paragraphes": [
+          "ακόμα και τις χειρότερες μέρες μου κάνω ένα μικρό πράγμα για το μελλοντικό μου εγώ. κάθε βράδυ κάνω ένα μικρό μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "γραμμένα από πραγματικούς καθηγητές, με ένα μικρό κουίζ μετά. μικρό, αλλά με κρατάει σε κίνηση."
+        ]
+      },
+      "cs": {
+        "titre": "jedna lekce každou noc",
+        "paragraphes": [
+          "i v ty nejhorší dny udělám aspoň jednu malou věc pro svoje budoucí já. každou noc udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
+          "píšou je skuteční profesoři a na konci je malý kvíz. je to málo, ale díky tomu se hýbu dál."
+        ]
       }
     },
     {
@@ -381,6 +517,34 @@
           "dacă ești în cel mai jos punct, e ok să-ți fie greu. doar nu te lăsa să rămâi acolo. e ok să mergi mai departe plângând.",
           "imaginează-ți că-ți spui povestea într-o zi și auzi: „wow, ce putere ai avut.” acum înțelegi?"
         ]
+      },
+      "pt-BR": {
+        "titre": "seja a heroína da sua vida",
+        "paragraphes": [
+          "se vc tá no seu pior momento, tudo bem ficar triste. só não deixa vc mesma ficar ali. tudo bem seguir em frente chorando.",
+          "imagina contar sua história um dia e ouvir: \"nossa, vc foi muito forte.\" tá vendo agora?"
+        ]
+      },
+      "sr": {
+        "titre": "budi heroj svog života",
+        "paragraphes": [
+          "ako si na dnu, u redu je biti tužan. samo ne dozvoli sebi da tu ostaneš. u redu je ići dalje i dok plačeš.",
+          "zamisli da jednog dana pričaš svoju priču i čuješ: „vau, kakva snaga.” sad vidiš?"
+        ]
+      },
+      "el": {
+        "titre": "γίνε ο ήρωας της ζωής σου",
+        "paragraphes": [
+          "αν είσαι στο χειρότερο σημείο σου, είναι εντάξει να στεναχωριέσαι. απλώς μην μείνεις εκεί. είναι εντάξει να συνεχίζεις κλαίγοντας.",
+          "φαντάσου να λες μια μέρα την ιστορία σου και να ακούς: \"ουάου, τι δύναμη που είχες.\" τώρα το βλέπεις;"
+        ]
+      },
+      "cs": {
+        "titre": "buď hrdinou svého života",
+        "paragraphes": [
+          "jestli jsi úplně na dně, je v pořádku, že je ti smutno. jen tam nezůstávej. je v pořádku jít dál, i když pláčeš.",
+          "představ si, že jednou vyprávíš svůj příběh a slyšíš: „páni, ty jsi ale síla.“ vidíš to teď?"
+        ]
       }
     },
     {
@@ -416,6 +580,22 @@
       "ro": {
         "texte": "astea trei nu-ți schimbă viața peste noapte. dar schimbă felul în care te trezești în fiecare dimineață.",
         "gras": "SAU.. tot aștepți momentul potrivit."
+      },
+      "pt-BR": {
+        "texte": "essas três não mudam sua vida da noite pro dia. elas mudam como vc levanta toda santa manhã.",
+        "gras": "OU.. continua esperando o momento certo."
+      },
+      "sr": {
+        "texte": "ova tri ne menjaju ti život preko noći. menjaju to kako ustaješ svakog jutra.",
+        "gras": "ILI.. čekaj i dalje pravi trenutak."
+      },
+      "el": {
+        "texte": "αυτά τα τρία δεν σου αλλάζουν τη ζωή από τη μια μέρα στην άλλη. αλλάζουν τον τρόπο που σηκώνεσαι κάθε πρωί.",
+        "gras": "Ή.. συνέχισε να περιμένεις τη σωστή στιγμή."
+      },
+      "cs": {
+        "texte": "tyhle tři mindsety ti život přes noc nezmění, ale změní to, jak každé ráno vstáváš z postele.",
+        "gras": "NEBO.. dál čekej na ten správný okamžik."
       }
     }
   ]

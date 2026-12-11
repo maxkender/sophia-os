@@ -40,6 +40,7 @@ Lance `npm install` une fois par session. `livrer`, `etat`, `boite` et `photos` 
 | --- | --- |
 | `npm run veille -- --jours 800` | Relève ses posts en direct (Apify), en fait des planches et garde leurs slides en taille réelle. Budget : 1 $ par semaine glissante. |
 | `npm run source -- <id>` | Pose ses slides d'un post en 1080 × 1920 dans `images/source/<id>/<n>.jpg`. |
+| `npm run fond -- <pa-NNN>` | Le texte TikTok blanc à ombre posé sur une PHOTO (@gymbratzzzz) : chaque slide qui a `effacer` ([{ zone, seuil, dilate }]) est retouchée SANS IA (FSR d'OpenCV, `pip install opencv-contrib-python-headless` une fois) dans `images/retouche/` ; le rendu part de `retouche`, ses textes n'effacent plus rien (`aucun`). Regarde chaque fond en taille réelle. Un post de photos pleine page : `qualite` 76 dans le post et livraison en deux fois (`--langues fr,en,hu,sr` puis `--langues it,ro,pt-BR --complement`), sinon HTTP 546. |
 | `npm run zones -- <slide>` / `-- <pa-NNN> <n>` | Repère ses textes sur une grille ; ou trace les zones du post sur sa slide rendue. |
 | `npm run photos -- "gym"` / `-- --garder <id> <nom>` | Cherche dans la banque de l'OS (planche à regarder), puis garde la photo choisie dans `images/banque/`. |
 | `npm run rendu -- <id> [--langues fr,en]` (ou `apercu`) | Rend chaque slide (`sortie/<id>/<langue>/<n>.jpg`, 1080 × 1920) et la planche `sortie/apercus/<id>.<langue>.jpg`. |

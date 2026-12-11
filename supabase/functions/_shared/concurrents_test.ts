@@ -500,6 +500,15 @@ Deno.test("calyra : les compteurs de calories sont reconnus", () => {
     "l'appli c'est \"countr ia\"",
     "j’utilise l’app countr",
     "the vent now app",
+    // @ryqz.mp4 (manga_tok) : ses slides de pub.
+    "I use Journey to block distracting apps and make myself complete tasks before earning screen time",
+    "I use Journey to write down my thoughts, track my goals",
+    "Journey: Screen Time Control",
+    "#journeyapp",
+    "4. Use the app Upshift to stay focused and build better habits",
+    "Use Upshift, the #1 productivity app, to help with this.",
+    "Start becoming the best version of yourself.\n\nGet the guide → Link in bio",
+    "Full guide in my bio",
   ]) {
     assertEquals(citeConcurrent(texte, CALYRA), true, texte);
   }
@@ -519,6 +528,11 @@ Deno.test("calyra : pas de faux positif sur les mots courants ni les outils", ()
     "cronómetro de 20 minutos",
     "the Calyra app",
     "l'appli Calyra",
+    "my fitness journey",
+    "the journey of a thousand miles",
+    "enjoy the journey",
+    "the car upshifts at 6000 rpm",
+    "read the full guide below",
   ]) {
     assertEquals(citeConcurrent(texte, CALYRA), false, texte);
   }

@@ -1,0 +1,563 @@
+{
+ "id": "nh-021",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+  "vues": 10300,
+  "publie_le": "2026-12-04",
+  "accroche": "5 rare habits that make you quietly admired (niche list)"
+ },
+ "titre": {
+  "en": "5 rare habits that make you quietly admired (niche list)",
+  "hu": "5 ritka szokás, amitől csendben csodálnak (niche lista)",
+  "sr": "5 retkih navika zbog kojih te tiho cene (niche lista)",
+  "it": "5 abitudini rare che ti fanno ammirare in silenzio (lista di nicchia)",
+  "ro": "5 obiceiuri rare care te fac admirat în tăcere (listă de nișă)",
+  "pt-BR": "5 hábitos raros que fazem você ser admirado em silêncio (lista de nicho)",
+  "tr": "seni sessizce takdir edilen biri yapan 5 nadir alışkanlık (niş liste)"
+ },
+ "legendes": {
+  "en": "the quiet ones get remembered. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a csendeseket jegyzik meg. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "pamte se oni tihi. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "quelli silenziosi sono quelli che si ricordano. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "cei tăcuți sunt cei ținuți minte. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "os quietos são os lembrados. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "akılda kalanlar sessiz olanlardır. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "som original",
+  "url": "https://www.tiktok.com/music/som-original-7253513551367654150"
+ },
+ "images": {
+  "images/source/7715541060167945486/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 1
+  },
+  "images/source/7715541060167945486/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 2
+  },
+  "images/source/7715541060167945486/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 3
+  },
+  "images/source/7715541060167945486/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 4
+  },
+  "images/source/7715541060167945486/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 5
+  },
+  "images/source/7715541060167945486/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7715541060167945486",
+   "slide": 6
+  },
+  "images/banque/homme-costume-salon.jpg": {
+   "source": "banque",
+   "banque": "01b32568-a72c-40b2-938a-aea8b37a3b8b"
+  },
+  "images/banque/homme-bureau-pensif.jpg": {
+   "source": "banque",
+   "banque": "006711e4-8e17-47dd-aab3-f4104ec1a8f3"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « 5 rare habits that make you quietly admired » (10,3 k vues, 04/12). SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (slides 3 et 4) remplacées par des photos d'hommes de la banque (01b32568, 006711e4) ; sa couverture, le tour de potier et la guitare gardés ; « her idea » devient « his idea ». Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon).",
+ "slides": [
+  {
+   "image": "images/source/7715541060167945486/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      600,
+      945,
+      260,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "5 rare habits that make you\n_quietly admired_",
+    "p": "(niche list)"
+   },
+   "hu": {
+    "t": "5 ritka szokás, amitől _csendben csodálnak_",
+    "p": "(niche lista)"
+   },
+   "sr": {
+    "t": "5 retkih navika zbog kojih te _tiho cene_",
+    "p": "(niche lista)"
+   },
+   "it": {
+    "t": "5 abitudini rare che ti fanno _ammirare in silenzio_",
+    "p": "(lista di nicchia)"
+   },
+   "ro": {
+    "t": "5 obiceiuri rare care te fac _admirat în tăcere_",
+    "p": "(listă de nișă)"
+   },
+   "pt-BR": {
+    "t": "5 hábitos raros que fazem você ser _admirado em silêncio_",
+    "p": "(lista de nicho)"
+   },
+   "tr": {
+    "t": "seni _sessizce takdir edilen_ biri yapan 5 nadir alışkanlık",
+    "p": "(niş liste)"
+   }
+  },
+  {
+   "image": "images/source/7715541060167945486/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      460,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "1. do it _before you talk_ about it",
+    "s": "no announcements, no \"i'm starting\". people hear about it when it's done",
+    "c": "people admire _results they didn't see coming_"
+   },
+   "hu": {
+    "t": "1. csináld meg, _mielőtt beszélsz_ róla",
+    "s": "semmi bejelentés, semmi „most kezdem”. akkor hallanak róla, amikor kész",
+    "c": "az emberek a _váratlan eredményeket_ csodálják"
+   },
+   "sr": {
+    "t": "1. uradi to _pre nego što pričaš_ o tome",
+    "s": "bez najava, bez „počinjem”. čuju za to kad je gotovo",
+    "c": "ljudi se dive _rezultatima koje nisu videli da dolaze_"
+   },
+   "it": {
+    "t": "1. fallo _prima di parlarne_",
+    "s": "niente annunci, niente \"sto iniziando\". lo scoprono quando è fatto",
+    "c": "la gente ammira _i risultati che non si aspettava_"
+   },
+   "ro": {
+    "t": "1. fă-o _înainte să vorbești_ despre ea",
+    "s": "fără anunțuri, fără „încep acum”. află când e gata",
+    "c": "oamenii admiră _rezultatele pe care nu le-au văzut venind_"
+   },
+   "pt-BR": {
+    "t": "1. faça _antes de falar_ sobre isso",
+    "s": "sem anúncio, sem \"tô começando\". as pessoas ficam sabendo quando tá pronto",
+    "c": "as pessoas admiram _resultados que não viram chegando_"
+   },
+   "tr": {
+    "t": "1. _anlatmadan önce_ yap",
+    "s": "duyuru yok, \"başlıyorum\" yok. bittiğinde duyarlar",
+    "c": "insanlar _gelmesini görmedikleri sonuçlara_ hayran olur"
+   }
+  },
+  {
+   "image": "images/source/7715541060167945486/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      38,
+      440,
+      536,
+      626
+     ],
+     "src": "images/banque/homme-costume-salon.jpg"
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      580,
+      440,
+      460,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      582,
+      466,
+      458,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. _give credit_ out loud",
+    "s": "\"that was his idea.\" in front of everyone, every time",
+    "c": "people admire someone who _doesn't need the spotlight_"
+   },
+   "hu": {
+    "t": "2. _ismerd el_ hangosan",
+    "s": "„ez az ő ötlete volt.” mindenki előtt, minden alkalommal",
+    "c": "csodálják azt, akinek _nincs szüksége a reflektorfényre_"
+   },
+   "sr": {
+    "t": "2. _odaj priznanje_ naglas",
+    "s": "„to je bila njegova ideja.” pred svima, svaki put",
+    "c": "ljudi se dive nekome kome _ne treba centar pažnje_"
+   },
+   "it": {
+    "t": "2. _dai il merito_ ad alta voce",
+    "s": "\"è stata una sua idea.\" davanti a tutti, ogni volta",
+    "c": "la gente ammira chi _non ha bisogno dei riflettori_"
+   },
+   "ro": {
+    "t": "2. _recunoaște meritele_ cu voce tare",
+    "s": "„a fost ideea lui.” în fața tuturor, de fiecare dată",
+    "c": "oamenii admiră pe cine _nu are nevoie de lumina reflectoarelor_"
+   },
+   "pt-BR": {
+    "t": "2. _dê o crédito_ em voz alta",
+    "s": "\"a ideia foi dele.\" na frente de todo mundo, sempre",
+    "c": "as pessoas admiram quem _não precisa dos holofotes_"
+   },
+   "tr": {
+    "t": "2. _hakkını ver_, yüksek sesle",
+    "s": "\"bu onun fikriydi.\" herkesin önünde, her seferinde",
+    "c": "insanlar _ilgi odağına ihtiyaç duymayan_ birine hayran olur"
+   }
+  },
+  {
+   "image": "images/source/7715541060167945486/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      436,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      260
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      470,
+      440,
+      566,
+      512
+     ],
+     "src": "images/banque/homme-bureau-pensif.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. stay calm when it _goes wrong_",
+    "s": "everyone panics, you ask \"okay, what now?\"",
+    "c": "people remember who _kept their head_"
+   },
+   "hu": {
+    "t": "3. maradj nyugodt, ha _valami félremegy_",
+    "s": "mindenki pánikol, te megkérdezed: „oké, most mi legyen?”",
+    "c": "emlékeznek arra, aki _megőrizte a hidegvérét_"
+   },
+   "sr": {
+    "t": "3. ostani miran kad _krene naopako_",
+    "s": "svi paniče, a ti pitaš: „ok, šta sad?”",
+    "c": "ljudi pamte ko je _ostao priseban_"
+   },
+   "it": {
+    "t": "3. resta calmo quando _va storto_",
+    "s": "tutti vanno nel panico, tu chiedi \"ok, e adesso?\"",
+    "c": "la gente si ricorda chi _ha mantenuto la calma_"
+   },
+   "ro": {
+    "t": "3. rămâi calm când _merge prost_",
+    "s": "toți intră în panică, tu întrebi „bine, acum ce facem?”",
+    "c": "oamenii țin minte cine _și-a păstrat cumpătul_"
+   },
+   "pt-BR": {
+    "t": "3. fique calmo quando _dá errado_",
+    "s": "todo mundo entra em pânico, você pergunta \"beleza, e agora?\"",
+    "c": "as pessoas lembram de quem _manteve a cabeça no lugar_"
+   },
+   "tr": {
+    "t": "3. işler _ters gidince_ sakin kal",
+    "s": "herkes panikler, sen \"tamam, şimdi ne yapıyoruz?\" diye sorarsın",
+    "c": "insanlar _soğukkanlılığını koruyanı_ hatırlar"
+   }
+  },
+  {
+   "image": "images/source/7715541060167945486/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      180
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      536,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      536,
+      520,
+      620
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. be _offline_ on weekends",
+    "s": "they text you on saturday and you answer on monday. your weekend was spent somewhere _other than a screen_",
+    "c": "my weekends start with one short lesson on the Sophia app instead of the feed: history, philosophy, science, written by teachers, with a quiz after each one\n\nten minutes, then _the phone stays off_"
+   },
+   "hu": {
+    "t": "4. légy _offline_ hétvégén",
+    "s": "szombaton írnak, te hétfőn válaszolsz. a hétvégéd _nem képernyő előtt_ telt",
+    "c": "a hétvégém a hírfolyam helyett egy rövid leckével kezdődik a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, mindegyik után egy kvíz\n\ntíz perc, aztán _a telefon kikapcsolva marad_"
+   },
+   "sr": {
+    "t": "4. budi _oflajn_ vikendom",
+    "s": "pišu ti u subotu, a ti odgovaraš u ponedeljak. vikend si proveo _negde drugde, ne pred ekranom_",
+    "c": "moj vikend počinje kratkom lekcijom u aplikaciji Sophia umesto fida: istorija, filozofija, nauka, pišu ih profesori, sa kvizom posle svake\n\ndeset minuta, a onda _telefon ostaje ugašen_"
+   },
+   "it": {
+    "t": "4. stai _offline_ nel weekend",
+    "s": "ti scrivono sabato e rispondi lunedì. il tuo weekend l'hai passato _lontano da uno schermo_",
+    "c": "il mio weekend inizia con una lezione breve sull'app Sophia invece che con il feed: storia, filosofia, scienze, scritte da professori, con un quiz dopo ognuna\n\ndieci minuti, poi _il telefono resta spento_"
+   },
+   "ro": {
+    "t": "4. fii _offline_ în weekend",
+    "s": "îți scriu sâmbătă și răspunzi luni. weekendul ți l-ai petrecut _departe de un ecran_",
+    "c": "weekendul meu începe cu o lecție scurtă în aplicația Sophia în loc de feed: istorie, filozofie, științe, scrise de profesori, cu un quiz după fiecare\n\nzece minute, apoi _telefonul rămâne închis_"
+   },
+   "pt-BR": {
+    "t": "4. fique _offline_ nos fins de semana",
+    "s": "te mandam mensagem no sábado e você responde na segunda. seu fim de semana foi _longe de uma tela_",
+    "c": "meu fim de semana começa com uma lição curta no app Sophia em vez do feed: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma\n\ndez minutos, e depois _o celular fica desligado_"
+   },
+   "tr": {
+    "t": "4. hafta sonları _çevrimdışı_ ol",
+    "s": "cumartesi mesaj atarlar, sen pazartesi cevap verirsin. hafta sonun _ekran dışında_ geçti",
+    "c": "hafta sonum akış yerine Sophia uygulamasında kısa bir dersle başlıyor: tarih, felsefe, bilim, öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\non dakika, sonra _telefon kapalı kalıyor_"
+   }
+  },
+  {
+   "image": "images/source/7715541060167945486/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "e",
+     "type": "efface",
+     "box": [
+      28,
+      440,
+      436,
+      200
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      466,
+      436,
+      260
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. know a lot about _one thing_",
+    "s": "plants, old films, guitar. one thing you really went into",
+    "c": "people admire someone who _goes deep_"
+   },
+   "hu": {
+    "t": "5. érts nagyon _egy dologhoz_",
+    "s": "növények, régi filmek, gitár. egy dolog, amiben igazán elmerültél",
+    "c": "csodálják azt, aki _mélyre megy_"
+   },
+   "sr": {
+    "t": "5. znaj mnogo o _jednoj stvari_",
+    "s": "biljke, stari filmovi, gitara. jedna stvar u koju si stvarno ušao",
+    "c": "ljudi se dive nekome ko _ide u dubinu_"
+   },
+   "it": {
+    "t": "5. sappi tanto di _una cosa sola_",
+    "s": "piante, vecchi film, chitarra. una cosa in cui sei entrato davvero",
+    "c": "la gente ammira chi _va a fondo_"
+   },
+   "ro": {
+    "t": "5. știi foarte multe despre _un singur lucru_",
+    "s": "plante, filme vechi, chitară. un lucru în care chiar ai intrat",
+    "c": "oamenii admiră pe cine _merge în profunzime_"
+   },
+   "pt-BR": {
+    "t": "5. saiba muito sobre _uma coisa só_",
+    "s": "plantas, filmes antigos, violão. uma coisa em que você mergulhou de verdade",
+    "c": "as pessoas admiram quem _vai fundo_"
+   },
+   "tr": {
+    "t": "5. _tek bir konuda_ çok şey bil",
+    "s": "bitkiler, eski filmler, gitar. gerçekten içine daldığın tek bir şey",
+    "c": "insanlar _derine inen_ birine hayran olur"
+   }
+  }
+ ]
+}

@@ -46,23 +46,35 @@
  *   POST { action: "annonce", cle, objet, corps, poster_ids?, limite?, executer? }   admin : un email d'annonce, une fois,
  *       à chaque invité Mellow (hors US, actif, sans STOP), traduit dans sa langue. Sans executer : aperçu.
  *
+ *   POST { action: "renvoyer_mon_invitation" }   10/12 (Max, cohorte du 14/12) : le POSTEUR connecté (bouton « Resend my
+ *       Mellow invitation » du dashboard), une fois par heure au plus. Pas encore invité : son invitation (comme
+ *       inviter_recrue, seulement si reglages.mellow.invitations_actives). Invité, pas inscrit : son état relu chez Mellow
+ *       (poster_sync), puis le lien personnel de l'invitation renvoyé par email à l'adresse invitée (Mellow refuse une
+ *       2e invitation à la même adresse). Déjà inscrit : rien. Chaque essai est noté (mellow_evenements,
+ *       « renvoi_invitation_posteur »).
+ *
  * Les identifiants (MELLOW_USERNAME, MELLOW_PASSWORD) et le jeton ne sortent jamais d'ici.
  */
 import { ErreurMellow, peutEtreAdresseConnue } from "../_shared/mellow_api.ts";
-import { emailRefuseParMellow } from "../_shared/mellow_bot.ts";
-import { controleSolde, deviseSolde, deviseSoldeLue, type LigneTache, lirePosteurs, payerLignes, trierLignes } from "../_shared/mellow_paie.ts";
+import { emailRefuseParMellow, texteEtapeMellow } from "../_shared/mellow_bot.ts";
+import { emailMellowNouveau, emailRenvoiInvitation } from "../_shared/mellow_nouveaux.ts";
+import {
+  bonusPayableAuto, controleSolde, deviseSolde, deviseSoldeLue, filtrerAuto, type LigneTache, lirePosteurs, payerLignes, rapprocher, type TacheMellow,
+  trierLignes,
+} from "../_shared/mellow_paie.ts";
 import { appelMellow as appelBrut, type CoffreMellow, connecterMellow, testerRenouvellement } from "../_shared/mellow_api.ts";
 import {
   aChercherParEmail, aDesBlocages, champsListe, champsPret, compterPlusAnciens, detailsAFaire, type FreelanceMellow,
   indexerFreelances, lireMoyens, type MoyensPaiement, normaliserFreelance, prioriserDetails, profilComplet, trouverFreelance,
 } from "../_shared/mellow_suivi.ts";
-import { assertAuthorised, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
+import { assertAuthorised, assertRole, json, messageErreur, serviceClient } from "../_shared/supabase.ts";
 import { dansFenetreMellow, decisionRelanceMellow, emailRelanceMellow, type EtatRelanceMellow } from "../_shared/parcours_mellow.ts";
 import { aideDejaDite, PIED_EN, rendreEmailRuul } from "../_shared/ruul.ts";
 import { envoyerSuivi } from "../_shared/emails.ts";
 import { adresseDeConnexion } from "../_shared/ruul_adresses.ts";
 import { langueTraduite, normaliserLangue, traduireChamps } from "../_shared/traduction_email.ts";
 import { automationEnPause, bloquer, PAUSE } from "../_shared/pause.ts";
+import { alerterSlack } from "../_shared/slack.ts";
 import { decisionInvitationRecrue, posterIdValide } from "../_shared/mellow_invitation.ts";
 
 const supabase = serviceClient();
@@ -115,6 +127,187 @@ async function etat() {
       ? { ok: true, total: freelances.data?.total ?? freelances.data?.totalElements ?? null }
       : freelances,
   };
+}
+
+/**
+ * 08/12 : toutes les tâches de l'entreprise chez Mellow (GET /customer/tasks, page par page), puis rapprochées de nos
+ * lignes. Lecture seule. Lecture incomplète (une page en erreur) : levée, rien n'est conclu.
+ */
+async function etatTaches() {
+  const taches: TacheMellow[] = [];
+  let pages = 1;
+  for (let page = 1; page <= pages && page <= 200; page++) {
+    const r = await appelBrut<{ items?: TacheMellow[]; pagination?: { pages?: number } }>(
+      "GET", `/customer/tasks?page=${page}`, undefined, coffre);
+    taches.push(...(r?.items ?? []));
+    pages = Number(r?.pagination?.pages ?? 1);
+  }
+  const nos: { id: string; cle: string; statut: string; tache_uuid: string | null; montant: number }[] = [];
+  for (let de = 0; ; de += 1000) {
+    const { data, error } = await supabase.from("mellow_taches").select("id, cle, statut, tache_uuid, montant")
+      .not("tache_uuid", "is", null).order("id").range(de, de + 999);
+    if (error) throw new Error(error.message);
+    nos.push(...(data ?? []));
+    if ((data ?? []).length < 1000) break;
+  }
+  return { ok: true, ...rapprocher(taches, nos) };
+}
+
+type LigneLot = LigneTache & { a_verifier?: string[] | null; valide_at?: string | null };
+
+/** 08/12 : les lignes que le passage automatique peut payer seul (lancées par Max, bonus validés). */
+async function lignesAuto(lignes: LigneLot[]): Promise<LigneLot[]> {
+  if (!lignes.length) return [];
+  const lancees = new Set<string>();
+  const cles = lignes.map((l) => l.cle);
+  for (let i = 0; i < cles.length; i += 200) {
+    const { data, error } = await supabase.from("mellow_paie_lancees").select("cle").in("cle", cles.slice(i, i + 200));
+    if (error) throw new Error(error.message);
+    for (const r of data ?? []) lancees.add(r.cle);
+  }
+  const ids = [...new Set(lignes.flatMap((l) => l.bonus_ids ?? []).filter(Boolean))];
+  const bonusValides = new Set<string>();
+  for (let i = 0; i < ids.length; i += 200) {
+    const { data, error } = await supabase.from("bonus").select("id, statut, paye_at").in("id", ids.slice(i, i + 200));
+    if (error) throw new Error(error.message);
+    for (const b of data ?? []) if (bonusPayableAuto(b)) bonusValides.add(b.id);
+  }
+  return filtrerAuto(lignes, lancees, bonusValides);
+}
+
+/**
+ * Le paiement d'un lot : clic « Payer » de l'admin (cles), ou passage automatique (auto : lignes lancées par Max).
+ * 08/12 : un seul paiement à la fois (verrou) ; le clic de l'admin note les lignes lancées (mellow_paie_lancees).
+ */
+async function payerLot(o: { cles?: string[] | null; exclure?: Set<string>; executer: boolean; auto?: boolean }): Promise<Record<string, unknown>> {
+  let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id, quick_pay_at")
+    .in("statut", ["a_creer", "creee"]);
+  // 08/12 : par paquets. `exclure` = les clés déjà vues par les paquets précédents du même clic.
+  if (o.cles) q = q.in("cle", o.cles);
+  const { data: brutes, error } = await q.limit(1000);
+  if (error) throw new Error(error.message);
+  // Une ligne « à vérifier » (plafond, calcul, bonus à valider) ne part qu'une fois validée par Max.
+  let lignes = ((brutes ?? []) as LigneLot[]).filter((l) => !o.exclure?.has(l.cle) && (!(l.a_verifier?.length) || l.valide_at));
+  if (o.auto) lignes = await lignesAuto(lignes);
+  const executer = o.executer;
+  // 08/12 : un seul paiement à la fois (deux clics, deux onglets ou le passage automatique ne paient jamais deux fois).
+  let verrou: string | null = null;
+  if (executer) {
+    verrou = new Date().toISOString();
+    const libre = new Date(Date.now() - 4 * 60_000).toISOString();
+    const { data: pris, error: ev } = await supabase.from("mellow_paie_verrou").update({ pris_at: verrou })
+      .eq("id", 1).or(`pris_at.is.null,pris_at.lt.${libre}`).select("id");
+    if (ev) throw new Error(ev.message);
+    if (!pris?.length) return { ok: false, error: "un paiement Mellow est déjà en cours : réessaie dans quelques minutes" };
+  }
+  try {
+    // 08/12 : le clic de l'admin lance ces lignes ; le passage automatique paiera ensuite celles des posteurs devenus prêts.
+    if (executer && !o.auto && lignes.length) {
+      const { error: el } = await supabase.from("mellow_paie_lancees")
+        .upsert(lignes.map((l) => ({ cle: l.cle })), { onConflict: "cle", ignoreDuplicates: true });
+      if (el) throw new Error(el.message);
+    }
+    const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+    const reglageMellow = (r?.valeur ?? null) as Record<string, unknown> | null;
+    const serviceId = Number(reglageMellow?.service_id ?? 3086);
+    // 04/12 : seules les lignes des posteurs prêts partent ; le solde est contrôlé sur elles seules, même devise.
+    const aPayer = lignes as LigneTache[];
+    const posteurs = await lirePosteurs(supabase, aPayer.map((l) => l.poster_id));
+    const { pretes } = trierLignes(aPayer, posteurs);
+    let budget: number | null = null;
+    let controle: Record<string, unknown> | null = null;
+    if (executer && pretes.length) {
+      const solde = await lire<{ balanceAmount?: number }>("/customer/balance");
+      if (!solde.ok) return { ok: false, error: `solde illisible : ${solde.error}` };
+      const societes = await lire<unknown>("/customer/companies");
+      const societe = societes.ok
+        ? (Array.isArray(societes.data) ? societes.data : ((societes.data as { items?: unknown[] })?.items ?? []))[0]
+        : null;
+      // Le contrôle d'avance porte sur les posteurs prêts sans blocage connu ; ceux à blocage relu ne partent
+      // ensuite que s'il reste du solde (budget, ligne par ligne).
+      const c = controleSolde({ solde: solde.data, societe, reglage: reglageMellow, lignes: pretes.filter((p) => !p.bloque).map((p) => p.ligne) });
+      if (!c.ok) return { ok: false, error: c.error };
+      budget = c.budget;
+      controle = c;
+    }
+    return {
+      ok: true, executer, controle_solde: controle,
+      ...(await payerLignes(supabase, coffre, aPayer, { serviceId, executer, posteurs, budget, limiteMs: executer ? 90_000 : undefined })),
+    };
+  } finally {
+    if (verrou) await supabase.from("mellow_paie_verrou").update({ pris_at: null }).eq("id", 1).eq("pris_at", verrou);
+  }
+}
+
+const montantTexte = (x: unknown) => `${Math.round(Number(x ?? 0) * 100) / 100} $`;
+
+/**
+ * 08/12 : passage automatique (accord de Max le 08/12, après vérification qu'on ne paie jamais deux fois).
+ * 1. Interrupteur reglages.mellow.paie_auto et grand interrupteur (automation_pause).
+ * 2. Rapprochement Mellow / base : une tâche inconnue chez nous ou payée chez nous seulement → rien ne part, alerte.
+ * 3. Les lignes lancées par Max (bonus validés), comme un clic « Payer » : verrou, solde, statut relu, quick-pay unique.
+ * Journal à chaque passage ; alerte Slack au blocage (une fois) et récap du jour au dernier passage s'il y a du neuf.
+ */
+async function payerAuto(apercu: boolean) {
+  if (!apercu) {
+    const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
+    if ((r?.valeur as Record<string, unknown> | null)?.paie_auto !== true) return { ok: true, eteinte: true };
+    if (await automationEnPause(supabase)) return { ok: true, en_pause: true };
+  }
+  let res: Record<string, unknown>;
+  try {
+    const rap = await etatTaches();
+    const rapprochement = {
+      mellow: rap.mellow, nous: rap.nous, bloquants: rap.bloquants,
+      inconnues_chez_nous: rap.inconnues_chez_nous.slice(0, 20),
+      payees_chez_nous_pas_chez_mellow: rap.payees_chez_nous_pas_chez_mellow.slice(0, 20),
+      payees_chez_mellow_pas_chez_nous: rap.payees_chez_mellow_pas_chez_nous.length,
+      absentes_chez_mellow: rap.absentes_chez_mellow.length,
+    };
+    res = rap.bloquants > 0
+      ? { ok: false, bloque: "rapprochement", error: `${rap.bloquants} écart(s) entre Mellow et la base : rien n'est parti`, rapprochement }
+      : { ...(await payerLot({ executer: !apercu, auto: true })), rapprochement };
+  } catch (e) {
+    // Mellow ou la base illisible : rien n'est parti (le statut de chaque tâche est relu avant tout quick-pay).
+    res = { ok: false, error: `passage interrompu : ${messageErreur(e).slice(0, 300)}` };
+  }
+  if (apercu) return { apercu: true, ...res };
+  const details = (Array.isArray(res.details) ? res.details : []) as { etat?: string }[];
+  const journal = {
+    ...res,
+    details: details.filter((d) => d.etat !== "pas_pret" && d.etat !== "pas_sur_mellow" && d.etat !== "apercu").slice(0, 100),
+  };
+  const { data: avant } = await supabase.from("mellow_paie_auto_journal").select("resultat").order("at", { ascending: false }).limit(1);
+  await supabase.from("mellow_paie_auto_journal").insert({ resultat: journal });
+  const etait = (avant?.[0]?.resultat ?? null) as Record<string, unknown> | null;
+  // Blocage (rapprochement, solde, verrou…) : une alerte quand il commence, pas à chaque passage.
+  if (res.ok === false && (etait == null || etait.ok !== false || etait.error !== res.error)) {
+    await alerterSlack(`⚠️ Paie Mellow automatique : rien n'est parti. ${res.error ?? ""}`.trim());
+  }
+  // Récap du jour au dernier passage (17 h 41 UTC), seulement s'il y a eu du neuf.
+  if (new Date().getUTCHours() >= 17) {
+    const minuit = new Date();
+    minuit.setUTCHours(0, 0, 0, 0);
+    const { data: jour } = await supabase.from("mellow_paie_auto_journal").select("resultat").gte("at", minuit.toISOString());
+    const t = { payees: 0, total: 0, deja: 0, erreurs: 0 };
+    for (const j of jour ?? []) {
+      const x = j.resultat as Record<string, unknown>;
+      t.payees += Number(x.payees ?? 0);
+      t.total = Math.round((t.total + Number(x.total ?? 0)) * 100) / 100;
+      t.deja += Number(x.deja_payees ?? 0);
+      t.erreurs += Number(x.erreurs ?? 0);
+    }
+    const aVerifier = details.filter((d) => d.etat === "a_verifier_chez_mellow").length;
+    if (t.payees || t.erreurs || aVerifier) {
+      await alerterSlack(
+        `💸 Paie Mellow automatique, aujourd'hui : ${t.payees} payée(s), ${montantTexte(t.total)}` +
+          (t.deja ? ` · ${t.deja} déjà payée(s) chez Mellow` : "") + (t.erreurs ? ` · ${t.erreurs} erreur(s)` : "") +
+          (aVerifier ? ` · ${aVerifier} à vérifier chez Mellow` : "") +
+          ` · encore ${Number(res.pas_prets ?? 0)} posteur(s) pas prêts (${montantTexte(res.montant_pas_prets)}).`,
+      );
+    }
+  }
+  return res;
 }
 
 async function reglage(): Promise<{ invitations_actives: boolean }> {
@@ -405,6 +598,81 @@ async function parLots<T>(ids: string[], lire: (lot: string[]) => PromiseLike<{ 
   return tout;
 }
 
+/** 10/12 : parmi ces posteurs, les nouveaux (1066 : candidature Join, jamais payés ailleurs). Erreur : aucun (textes d'avant). */
+async function posteursNouveaux(ids: string[]): Promise<Set<string>> {
+  const res = new Set<string>();
+  for (let i = 0; i < ids.length; i += 150) {
+    const { data, error } = await supabase.rpc("mellow_posteurs_nouveaux", { p_ids: ids.slice(i, i + 150) });
+    if (error) {
+      console.error("[mellow] mellow_posteurs_nouveaux", error.message);
+      return new Set();
+    }
+    for (const x of (data ?? []) as (string | { mellow_posteurs_nouveaux?: string })[]) {
+      const id = typeof x === "string" ? x : x?.mellow_posteurs_nouveaux;
+      if (id) res.add(id);
+    }
+  }
+  return res;
+}
+
+/** 10/12 : le délai entre deux renvois demandés par un posteur. */
+const RENVOI_DELAI_MS = 60 * 60_000;
+
+/**
+ * 10/12 (Max, cohorte du 14/12) : le bouton « Resend my Mellow invitation » du dashboard (le posteur connecté), une
+ * fois par heure. Réponse : { ok, etat, email? } ; etat = invite | renvoye | deja_inscrit | attendre | equipe | pas_mellow.
+ */
+async function renvoyerMonInvitation(posterId: string): Promise<Record<string, unknown>> {
+  const maintenant = new Date();
+  const { data: recent } = await supabase.from("mellow_evenements").select("recu_at").eq("poster_id", posterId)
+    .eq("nom", "renvoi_invitation_posteur").gte("recu_at", new Date(maintenant.getTime() - RENVOI_DELAI_MS).toISOString()).limit(1);
+  if ((recent ?? []).length) return { ok: true, etat: "attendre" };
+  // L'essai est noté d'abord (une empreinte par heure : deux clics en même temps ne partent pas deux fois).
+  const empreinte = `renvoi_invitation_posteur:${posterId}:${maintenant.toISOString().slice(0, 13)}`;
+  const { error: dejaPris } = await supabase.from("mellow_evenements").insert({
+    empreinte, nom: "renvoi_invitation_posteur", poster_id: posterId, corps: {}, resultat: "en_cours",
+  });
+  if (dejaPris) return /duplicate key/i.test(dejaPris.message) ? { ok: true, etat: "attendre" } : { ok: false, etat: "equipe", error: dejaPris.message };
+  const finir = async (r: Record<string, unknown>) => {
+    await supabase.from("mellow_evenements").update({
+      resultat: String(r.etat ?? "?"), traite_at: new Date().toISOString(), corps: r, erreur: typeof r.error === "string" ? r.error : null,
+    }).eq("empreinte", empreinte);
+    return r;
+  };
+  try {
+    const [{ data: p }, { data: hub }, { data: m }] = await Promise.all([
+      supabase.from("profiles").select("prenom, canal_paie, ruul_jeton").eq("id", posterId).maybeSingle(),
+      supabase.from("hub_posteurs").select("pays_code").eq("profile_id", posterId).limit(1).maybeSingle(),
+      supabase.from("mellow_posteurs").select("email, invite_at, inscrit, freelancer_uuid, erreur").eq("poster_id", posterId).maybeSingle(),
+    ]);
+    if (!p || p.canal_paie !== "mellow") return await finir({ ok: false, etat: "pas_mellow" });
+    // Pas encore invité : l'invitation (comme à la création de sa fiche).
+    if (!m?.invite_at) {
+      const r = await inviterRecrue({ poster_id: posterId });
+      if (r.ok && (r as { invite?: boolean }).invite) {
+        const { data: apres } = await supabase.from("mellow_posteurs").select("email").eq("poster_id", posterId).maybeSingle();
+        return await finir({ ok: true, etat: "invite", email: apres?.email ?? null });
+      }
+      return await finir({ ok: true, etat: "equipe", raison: (r as { raison?: string; error?: string }).raison ?? (r as { error?: string }).error ?? "pas invité" });
+    }
+    if (m.inscrit) return await finir({ ok: true, etat: "deja_inscrit", email: m.email });
+    // Invité : l'état relu chez Mellow (il a pu s'inscrire entre-temps), puis le lien personnel par email.
+    const sync = await posterSync({ poster_id: posterId, executer: true }) as Record<string, unknown>;
+    if ((sync.apres as { inscrit?: boolean } | undefined)?.inscrit === true) return await finir({ ok: true, etat: "deja_inscrit", email: m.email });
+    const lien = (typeof sync.lien_inscription === "string" ? sync.lien_inscription : null) ?? await lienInscription(m.freelancer_uuid);
+    if (!lien || !m.email) return await finir({ ok: true, etat: "equipe", raison: "lien d'invitation indisponible" });
+    const pays = hub?.pays_code ? String(hub.pays_code).toUpperCase() : null;
+    const mail = emailRenvoiInvitation({ prenom: p.prenom ?? null, pays, email: m.email, lien });
+    const lienStop = p.ruul_jeton ? `${URL_RUUL}?stop=${p.ruul_jeton}` : OS_URL;
+    const rendu = await emailTraduit(posterId, { objet: mail.objet, corps: mail.corps, lienStop }, [p.prenom, m.email, lien]);
+    const e = await envoyerSuivi({ to: m.email, objet: rendu.objet, html: rendu.html, texte: rendu.texte, stop: lienStop, tags: ["mellow", "mellow_renvoi_invitation"] });
+    if (!e.ok) return await finir({ ok: false, etat: "equipe", error: String(e.erreur ?? "échec de l'envoi") });
+    return await finir({ ok: true, etat: "renvoye", email: m.email });
+  } catch (x) {
+    return await finir({ ok: false, etat: "equipe", error: messageErreur(x) });
+  }
+}
+
 /**
  * 03/12 (Max) : les relances Mellow, une fois par jour. Seulement canal_paie = 'mellow' (les posteurs Ruul, aux États-Unis,
  * gardent les relances Ruul). Sans executer : l'aperçu (qui, quelle étape, le texte anglais), rien n'est envoyé ni écrit.
@@ -425,13 +693,13 @@ async function relances(corps: Record<string, unknown>) {
   }
   // 1. Les suivis Mellow invités et pas encore prêts.
   let q = supabase.from("mellow_posteurs")
-    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur")
+    .select("poster_id, email, invite_at, inscrit, profil_complet, verifie, contrat_signe, pret, erreur, blocages")
     .not("invite_at", "is", null).eq("pret", false);
   const filtre = Array.isArray(corps.poster_ids) ? corps.poster_ids.map(String) : null;
   if (filtre) q = q.in("poster_id", filtre);
   const { data: suivis, error } = await q;
   if (error) throw new Error(error.message);
-  type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null };
+  type Suivi = { poster_id: string; email: string; invite_at: string; inscrit: boolean; profil_complet: boolean; verifie: boolean; contrat_signe: boolean; pret: boolean; erreur: string | null; blocages: unknown };
   const liste = (suivis ?? []) as Suivi[];
   const ids = liste.map((s) => s.poster_id);
 
@@ -445,6 +713,8 @@ async function relances(corps: Record<string, unknown>) {
   ]);
   const profil = new Map(profils.map((p) => [p.id, p]));
   const pays = new Map(hubs.map((h) => [h.profile_id, h.pays_code ? String(h.pays_code).toUpperCase() : null]));
+  // 10/12 (Max, cohorte du 14/12) : les nouveaux (cohorte Join, jamais payés ailleurs) ont leur propre texte.
+  const nouveaux = await posteursNouveaux(ids);
   const historique = new Map<string, { n: number; derniere: string | null }>();
   for (const f of faites) {
     const h = historique.get(f.poster_id) ?? { n: 0, derniere: null };
@@ -496,7 +766,9 @@ async function relances(corps: Record<string, unknown>) {
         continue;
       }
     }
-    const mail = emailRelanceMellow(e, d.numero);
+    const mail = nouveaux.has(s.poster_id)
+      ? emailMellowNouveau({ prenom: e.prenom, pays: e.pays, email: s.email, etape: d.etape, prochaine: texteEtapeMellow(e, e.pays) })
+      : emailRelanceMellow(e, d.numero);
     if (!executer) {
       if (bilan.apercu.length < 10) bilan.apercu.push({ poster_id: s.poster_id, etape: d.etape, numero: d.numero, ...mail });
       continue;
@@ -755,6 +1027,24 @@ async function emailTraduit(posterId: string, e: { objet: string; corps: string;
 }
 
 Deno.serve(async (request) => {
+  // 10/12 : le posteur connecté (bouton « Resend my Mellow invitation ») : son invitation seulement, rien d'autre.
+  if (request.method === "POST") {
+    let action: unknown = null;
+    try {
+      action = (JSON.parse(await request.clone().text()) as { action?: unknown })?.action;
+    } catch { /* lu plus bas */ }
+    if (action === "renvoyer_mon_invitation") {
+      const acces = await assertRole(request, ["poster", "admin"]);
+      if (acces instanceof Response) return acces;
+      if (acces.userId === "cron" || !/^[0-9a-f-]{36}$/i.test(acces.userId)) return json({ ok: false, error: "posteur connecté seulement" }, 400);
+      try {
+        return json(await renvoyerMonInvitation(acces.userId));
+      } catch (e) {
+        console.error("[mellow] renvoyer_mon_invitation", messageErreur(e));
+        return json({ ok: false, etat: "equipe" }, 500);
+      }
+    }
+  }
   const refus = await assertAuthorised(request);
   if (refus) return refus;
   let corps: Record<string, unknown> = {};
@@ -797,6 +1087,21 @@ Deno.serve(async (request) => {
           : null;
         return json({ ok: true, freelancer_id: f.freelancerId ?? f.id ?? null, freelancer_uuid: f.uuid ?? null, lien });
       }
+      // 08/12 : lecture seule d'une tâche déjà créée (son statut chez Mellow), pour ne jamais payer deux fois.
+      // Plusieurs chemins essayés (non documentés) : rien n'est écrit, ni chez Mellow ni en base.
+      case "lire_tache": {
+        const uuid = String(corps.uuid ?? "").trim();
+        if (!/^[0-9a-f-]{36}$/i.test(uuid)) return json({ ok: false, error: "uuid invalide" }, 400);
+        const essais: Record<string, unknown> = {};
+        for (const chemin of [`/customer/tasks/${uuid}`, `/customer/tasks?uuid=${uuid}`, `/customer/tasks/view?uuid=${uuid}`]) {
+          const r = await lire<unknown>(chemin);
+          essais[chemin.replace(uuid, "{uuid}")] = r.ok ? r.data : { erreur: r.error };
+        }
+        return json({ ok: true, essais });
+      }
+      // 08/12 : rapprochement des tâches Mellow et de nos lignes (lecture seule) : payées des deux côtés, inconnues.
+      case "etat_taches":
+        return json(await etatTaches());
       case "reinviter":
         return json(await reinviter(corps));
       case "poster_sync":
@@ -814,43 +1119,15 @@ Deno.serve(async (request) => {
       case "relances":
         return json(await relances(corps));
       case "payer": {
-        let q = supabase.from("mellow_taches").select("id, poster_id, cle, montant, devise, tache_uuid, statut, a_verifier, valide_at, semaine, source, bonus_ids, ruul_paiement_id")
-          .in("statut", ["a_creer", "creee"]);
-        if (Array.isArray(corps.cles)) q = q.in("cle", corps.cles.map(String));
-        const { data: brutes, error } = await q.limit(1000);
-        if (error) throw new Error(error.message);
-        // Une ligne « à vérifier » (plafond, calcul, bonus à valider) ne part qu'une fois validée par Max.
-        const lignes = (brutes ?? []).filter((l: { a_verifier?: string[] | null; valide_at?: string | null }) =>
-          !(l.a_verifier?.length) || l.valide_at);
-        const executer = corps.executer === true;
-        const { data: r } = await supabase.from("reglages").select("valeur").eq("cle", "mellow").maybeSingle();
-        const reglageMellow = (r?.valeur ?? null) as Record<string, unknown> | null;
-        const serviceId = Number(reglageMellow?.service_id ?? 3086);
-        // 04/12 : seules les lignes des posteurs prêts partent ; le solde est contrôlé sur elles seules, même devise.
-        const aPayer = (lignes ?? []) as LigneTache[];
-        const posteurs = await lirePosteurs(supabase, aPayer.map((l) => l.poster_id));
-        const { pretes } = trierLignes(aPayer, posteurs);
-        let budget: number | null = null;
-        let controle: Record<string, unknown> | null = null;
-        if (executer && pretes.length) {
-          const solde = await lire<{ balanceAmount?: number }>("/customer/balance");
-          if (!solde.ok) return json({ ok: false, error: `solde illisible : ${solde.error}` });
-          const societes = await lire<unknown>("/customer/companies");
-          const societe = societes.ok
-            ? (Array.isArray(societes.data) ? societes.data : ((societes.data as { items?: unknown[] })?.items ?? []))[0]
-            : null;
-          // Le contrôle d'avance porte sur les posteurs prêts sans blocage connu ; ceux à blocage relu ne partent
-          // ensuite que s'il reste du solde (budget, ligne par ligne).
-          const c = controleSolde({ solde: solde.data, societe, reglage: reglageMellow, lignes: pretes.filter((p) => !p.bloque).map((p) => p.ligne) });
-          if (!c.ok) return json({ ok: false, error: c.error });
-          budget = c.budget;
-          controle = c;
-        }
-        return json({
-          ok: true, executer, controle_solde: controle,
-          ...(await payerLignes(supabase, coffre, aPayer, { serviceId, executer, posteurs, budget })),
-        });
+        const exclure = new Set(Array.isArray(corps.exclure) ? corps.exclure.map(String) : []);
+        return json(await payerLot({
+          cles: Array.isArray(corps.cles) ? corps.cles.map(String) : null, exclure, executer: corps.executer === true,
+        }));
       }
+      // 08/12 : passage automatique (cron mellow-paie-auto), éteint tant que reglages.mellow.paie_auto n'est pas true.
+      // `apercu: true` : ce qu'il paierait, sans rien écrire ni payer (interrupteur ignoré).
+      case "payer_auto":
+        return json(await payerAuto(corps.apercu === true));
       // 03/12 : vérifie que la session tient sans code SMS (jamais de /login ici).
       case "tester_renouvellement": return json(await testerRenouvellement(coffre));
       case "code": {

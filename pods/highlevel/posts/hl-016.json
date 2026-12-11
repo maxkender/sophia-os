@@ -30,7 +30,18 @@
     "hu": "Hogyan érezze magát biztonságban veled.",
     "sr": "Kako da se oseća sigurno sa tobom.",
     "pt-BR": "Como fazer ela se sentir segura com você.",
-    "es": "Cómo hacer que se sienta segura contigo."
+    "es": "Cómo hacer que se sienta segura contigo.",
+    "de": "Wie du ihr Sicherheit gibst.",
+    "cs": "Jak jí dát pocit bezpečí.",
+    "lv": "Kā dot viņai drošības sajūtu.",
+    "sk": "Ako jej dať pocit bezpečia.",
+    "pl": "Jak sprawić, by czuła się bezpiecznie.",
+    "hr": "Kako da se osjeća sigurno uz tebe.",
+    "lt": "Kaip padaryti, kad ji jaustųsi saugi.",
+    "fr": "Comment la faire se sentir en sécurité.",
+    "fi": "Näin hän kokee olevansa turvassa.",
+    "bg": "Как да се чувства сигурна с теб.",
+    "sv": "Så får du henne att känna sig trygg med dig."
   },
   "legendes": {
     "en": "#datingadvice #relationshipadvice #tipsformen ",
@@ -40,7 +51,18 @@
     "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
     "sr": "#savetizamuškarce #veze #zavođenje ",
     "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "de": "#datingtipps #tippsfürmänner #beziehung ",
+    "cs": "#vztahy #radyprochlapy #randění ",
+    "lv": "#attiecības #padomivīriešiem #randiņi ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -68,6 +90,39 @@
       },
       "es": {
         "titre": "CÓMO HACER\nQUE SE SIENTA\nSEGURA CONTIGO."
+      },
+      "de": {
+        "titre": "WIE DU IHR\nSICHERHEIT\nGIBST."
+      },
+      "cs": {
+        "titre": "JAK JÍ DÁT\nPOCIT BEZPEČÍ."
+      },
+      "lv": {
+        "titre": "KĀ DOT VIŅAI\nDROŠĪBAS\nSAJŪTU."
+      },
+      "sk": {
+        "titre": "AKO JEJ DAŤ\nPOCIT\nBEZPEČIA."
+      },
+      "pl": {
+        "titre": "JAK SPRAWIĆ,\nBY CZUŁA SIĘ\nBEZPIECZNIE."
+      },
+      "hr": {
+        "titre": "KAKO DA SE\nOSJEĆA SIGURNO\nUZ TEBE."
+      },
+      "lt": {
+        "titre": "KAIP PADARYTI,\nKAD JI JAUSTŲSI\nSAUGI."
+      },
+      "fr": {
+        "titre": "COMMENT LA FAIRE\nSE SENTIR EN\nSÉCURITÉ."
+      },
+      "fi": {
+        "titre": "NÄIN HÄN KOKEE\nOLEVANSA\nTURVASSA."
+      },
+      "bg": {
+        "titre": "КАК ДА СЕ ЧУВСТВА\nСИГУРНА\nС ТЕБ."
+      },
+      "sv": {
+        "titre": "SÅ FÅR DU HENNE\nATT KÄNNA SIG TRYGG\nMED DIG."
       }
     },
     {
@@ -127,6 +182,83 @@
           "Si dices que llamas a las 8, llama a las 8.",
           "Las pequeñas promesas cumplidas construyen mucha confianza."
         ]
+      },
+      "de": {
+        "titre": "Tu, was du sagst.",
+        "paragraphes": [
+          "Wenn du sagst, du rufst um 8 an, ruf um 8 an.",
+          "Kleine gehaltene Versprechen schaffen großes Vertrauen."
+        ]
+      },
+      "cs": {
+        "titre": "Udělej, co jsi řekl.",
+        "paragraphes": [
+          "Když řekneš, že zavoláš v 8, zavolej v 8.",
+          "Splněné malé sliby budují velkou důvěru."
+        ]
+      },
+      "lv": {
+        "titre": "Dari to, ko teici.",
+        "paragraphes": [
+          "Ja saki, ka piezvanīsi astoņos, piezvani astoņos.",
+          "Turēti nelieli solījumi veido lielu uzticību."
+        ]
+      },
+      "sk": {
+        "titre": "Urob, čo si povedal.",
+        "paragraphes": [
+          "Ak povieš, že zavoláš o ôsmej, zavolaj o ôsmej.",
+          "Dodržané malé sľuby budujú veľkú dôveru."
+        ]
+      },
+      "pl": {
+        "titre": "Rób to, co mówisz.",
+        "paragraphes": [
+          "Jeśli mówisz, że zadzwonisz o 8, zadzwoń o 8.",
+          "Dotrzymane drobne obietnice budują wielkie zaufanie."
+        ]
+      },
+      "hr": {
+        "titre": "Radi što kažeš.",
+        "paragraphes": [
+          "Ako kažeš da ćeš nazvati u 8, nazovi u 8.",
+          "Održana mala obećanja grade veliko povjerenje."
+        ]
+      },
+      "lt": {
+        "titre": "Daryk tai, ką sakai.",
+        "paragraphes": [
+          "Jei sakai, kad paskambinsi 8 val., paskambink 8 val.",
+          "Ištesėti maži pažadai kuria didelį pasitikėjimą."
+        ]
+      },
+      "fr": {
+        "titre": "Fais ce que tu dis.",
+        "paragraphes": [
+          "Si tu dis que tu appelles à 20 h, appelle à 20 h.",
+          "Les petites promesses tenues construisent une grande confiance."
+        ]
+      },
+      "fi": {
+        "titre": "Tee, mitä sanot.",
+        "paragraphes": [
+          "Jos sanot soittavasi kahdeksalta, soita kahdeksalta.",
+          "Pidetyt pienet lupaukset rakentavat suurta luottamusta."
+        ]
+      },
+      "bg": {
+        "titre": "Прави каквото казваш.",
+        "paragraphes": [
+          "Ако кажеш, че ще се обадиш в 8, обади се в 8.",
+          "Спазените малки обещания градят голямо доверие."
+        ]
+      },
+      "sv": {
+        "titre": "Gör det du sa att du skulle göra.",
+        "paragraphes": [
+          "Om du säger att du ringer klockan 8,\nså ringer du klockan 8.",
+          "Små löften som hålls bygger stort förtroende."
+        ]
       }
     },
     {
@@ -185,6 +317,83 @@
         "paragraphes": [
           "Cuando esté estresada, no subas al mismo tono.",
           "Bájalo. Sé la calma del lugar."
+        ]
+      },
+      "de": {
+        "titre": "Bleib ruhig, wenn sie es nicht ist.",
+        "paragraphes": [
+          "Wenn sie gestresst ist, spiegle nicht ihre Energie.",
+          "Fahr sie herunter. Sei die Ruhe im Raum."
+        ]
+      },
+      "cs": {
+        "titre": "Zůstaň klidný, když ona není.",
+        "paragraphes": [
+          "Když je ve stresu, nepřebírej její energii.",
+          "Sniž ji. Buď klidem v místnosti."
+        ]
+      },
+      "lv": {
+        "titre": "Paliec mierīgs, kad viņa tāda nav.",
+        "paragraphes": [
+          "Kad viņa ir saspringta, neatdarini viņas enerģiju.",
+          "Pazemini to. Esi miers istabā."
+        ]
+      },
+      "sk": {
+        "titre": "Zostaň pokojný, keď ona nie je.",
+        "paragraphes": [
+          "Keď je v strese, neprevezmi jej energiu.",
+          "Zníž ju. Buď pokojom v miestnosti."
+        ]
+      },
+      "pl": {
+        "titre": "Zachowaj spokój, gdy ona go nie ma.",
+        "paragraphes": [
+          "Gdy jest zestresowana, nie przejmuj jej energii.",
+          "Obniż ją. Bądź spokojem w pokoju."
+        ]
+      },
+      "hr": {
+        "titre": "Ostani miran kad ona nije.",
+        "paragraphes": [
+          "Kad je pod stresom, ne preuzimaj njezinu energiju.",
+          "Spusti je. Budi mir u prostoriji."
+        ]
+      },
+      "lt": {
+        "titre": "Likk ramus, kai ji tokia nėra.",
+        "paragraphes": [
+          "Kai ji įsitempusi, nekartok jos energijos.",
+          "Sumažink ją. Būk ramybė kambaryje."
+        ]
+      },
+      "fr": {
+        "titre": "Reste calme quand elle ne l'est pas.",
+        "paragraphes": [
+          "Quand elle est stressée, ne copie pas son énergie.",
+          "Baisse-la. Sois le calme de la pièce."
+        ]
+      },
+      "fi": {
+        "titre": "Pysy rauhallisena, kun hän ei ole.",
+        "paragraphes": [
+          "Kun hän on stressaantunut, älä peilaa hänen energiaansa.",
+          "Laske sitä. Ole huoneen rauha."
+        ]
+      },
+      "bg": {
+        "titre": "Остани спокоен, когато тя не е.",
+        "paragraphes": [
+          "Когато е стресирана, не копирай енергията ѝ.",
+          "Намали я. Бъди спокойствието в стаята."
+        ]
+      },
+      "sv": {
+        "titre": "Håll dig lugn när hon inte är det.",
+        "paragraphes": [
+          "När hon är stressad,\nmatcha inte hennes energi.",
+          "Sänk den. Var lugnet i rummet."
         ]
       }
     },
@@ -263,6 +472,116 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "de": {
+        "titre": "Teile einen stillen Moment.",
+        "avant": [
+          "Pissarro malte diesen Garten im Winter aus seinem Fenster in Paris.",
+          "Steht gemeinsam davor. Reden ist nicht nötig."
+        ],
+        "apres": [
+          "Ich wusste nichts über Kunst. Artura hat das geändert, ein Gemälde pro Tag."
+        ]
+      },
+      "cs": {
+        "titre": "Sdílejte tichou chvíli.",
+        "avant": [
+          "Pissarro namaloval tuhle zahradu v zimě z okna v Paříži.",
+          "Postavte se před ni spolu. Nemusíte mluvit."
+        ],
+        "apres": [
+          "O umění jsem nevěděl nic. Artura to změnila, jeden obraz denně."
+        ]
+      },
+      "lv": {
+        "titre": "Dalies klusā brīdī.",
+        "avant": [
+          "Pisarro uzgleznoja šo dārzu ziemā no sava loga Parīzē.",
+          "Nostājieties tās priekšā kopā. Runāt nav jāvajag."
+        ],
+        "apres": [
+          "Es neko nezināju par mākslu. Artura to izlaboja, pa vienai gleznai dienā."
+        ]
+      },
+      "sk": {
+        "titre": "Zdieľajte tichú chvíľu.",
+        "avant": [
+          "Pissarro namaľoval túto záhradu v zime zo svojho okna v Paríži.",
+          "Postavte sa pred ňu spolu. Netreba rozprávať."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "pl": {
+        "titre": "Podziel się cichą chwilą.",
+        "avant": [
+          "Pissarro namalował ten ogród zimą ze swojego okna w Paryżu.",
+          "Stańcie przed nim razem. Nie trzeba rozmawiać."
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Podijeli tihi trenutak.",
+        "avant": [
+          "Pissarro je naslikao ovaj vrt zimi sa svog prozora u Parizu.",
+          "Stanite zajedno pred njim. Ne treba pričati."
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Pasidalyk tylia akimirka.",
+        "avant": [
+          "Pissarro nutapė šį sodą žiemą pro savo langą Paryžiuje.",
+          "Atsistokite prieš jį kartu. Kalbėti nebūtina."
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Partagez un moment de silence.",
+        "avant": [
+          "Pissarro a peint ce jardin en hiver depuis sa fenêtre à Paris.",
+          "Placez-vous devant ensemble. Pas besoin de parler."
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Jaa hiljainen hetki.",
+        "avant": [
+          "Pissarro maalasi tämän puutarhan talvella ikkunastaan Pariisissa.",
+          "Seisokaa sen edessä yhdessä. Puhumista ei tarvita."
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Сподели тих момент.",
+        "avant": [
+          "Писаро е нарисувал тази градина през зимата от прозореца си в Париж.",
+          "Застанете заедно пред нея. Не е нужно да говорите."
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Dela ett stilla ögonblick.",
+        "avant": [
+          "Pissarro målade den här trädgården på vintern från sitt fönster i Paris.",
+          "Stå framför den tillsammans.\nDet behövs inga ord."
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -321,6 +640,83 @@
         "paragraphes": [
           "Sus miedos, su pasado, lo que te contó: nunca lo uses en su contra.",
           "Ni siquiera en una pelea."
+        ]
+      },
+      "de": {
+        "titre": "Bewahre ihre Geheimnisse.",
+        "paragraphes": [
+          "Ihre Ängste, ihre Vergangenheit, was sie dir erzählt hat: Nutze es nie gegen sie.",
+          "Nicht einmal im Streit."
+        ]
+      },
+      "cs": {
+        "titre": "Chraň její tajemství.",
+        "paragraphes": [
+          "Její obavy, její minulost, co ti svěřila: nikdy to nepoužij proti ní.",
+          "Ani při hádce."
+        ]
+      },
+      "lv": {
+        "titre": "Sargā viņas noslēpumus.",
+        "paragraphes": [
+          "Viņas bailes, viņas pagātne, ko viņa tev stāstīja: nekad neizmanto to pret viņu.",
+          "Pat ne strīdā."
+        ]
+      },
+      "sk": {
+        "titre": "Chráň jej tajomstvá.",
+        "paragraphes": [
+          "Jej strachy, jej minulosť, čo ti zverila: nikdy to nepoužiješ proti nej.",
+          "Ani pri hádke."
+        ]
+      },
+      "pl": {
+        "titre": "Dochowaj jej tajemnic.",
+        "paragraphes": [
+          "Jej lęki, jej przeszłość, to, co ci powiedziała: nigdy nie wykorzystuj tego przeciwko niej.",
+          "Nawet w kłótni."
+        ]
+      },
+      "hr": {
+        "titre": "Čuvaj njezine tajne.",
+        "paragraphes": [
+          "Njezine strahove, prošlost, ono što ti je povjerila: nikad to ne koristi protiv nje.",
+          "Čak ni u svađi."
+        ]
+      },
+      "lt": {
+        "titre": "Saugok jos paslaptis.",
+        "paragraphes": [
+          "Jos baimės, praeitis, tai, ką ji tau papasakojo: niekada nenaudok to prieš ją.",
+          "Net ir ginče."
+        ]
+      },
+      "fr": {
+        "titre": "Garde ses secrets.",
+        "paragraphes": [
+          "Ses peurs, son passé, ce qu'elle t'a confié : ne les retourne jamais contre elle.",
+          "Même pas dans une dispute."
+        ]
+      },
+      "fi": {
+        "titre": "Säilytä hänen salaisuutensa.",
+        "paragraphes": [
+          "Hänen pelkonsa, menneisyytensä, se mitä hän kertoi: älä koskaan käytä sitä häntä vastaan.",
+          "Et edes riidassa."
+        ]
+      },
+      "bg": {
+        "titre": "Пази тайните ѝ.",
+        "paragraphes": [
+          "Страховете ѝ, миналото ѝ, каквото ти е споделила: никога не го използвай срещу нея.",
+          "Дори в кавга."
+        ]
+      },
+      "sv": {
+        "titre": "Håll hennes hemligheter säkra.",
+        "paragraphes": [
+          "Hennes rädslor, hennes förflutna, det hon berättade för dig:\nanvänd det aldrig mot henne.",
+          "Inte ens i ett gräl."
         ]
       }
     },
@@ -381,6 +777,83 @@
           "“Avísame cuando llegues.”",
           "Pocas palabras que dicen más que cualquier halago."
         ]
+      },
+      "de": {
+        "titre": "Sorg dafür, dass sie sicher heimkommt.",
+        "paragraphes": [
+          "„Schreib mir, wenn du zu Hause bist.“",
+          "Ein paar Worte, die mehr sagen als jedes Kompliment."
+        ]
+      },
+      "cs": {
+        "titre": "Dohlédni, ať je doma v bezpečí.",
+        "paragraphes": [
+          "„Napiš mi, až budeš doma.“",
+          "Pár slov, která řeknou víc než jakýkoli kompliment."
+        ]
+      },
+      "lv": {
+        "titre": "Pārliecinies, ka viņa droši nonāk mājās.",
+        "paragraphes": [
+          "„Uzraksti man, kad būsi mājās.”",
+          "Dažos vārdos vairāk nekā jebkurā komplimentā."
+        ]
+      },
+      "sk": {
+        "titre": "Postaraj sa, aby došla domov v bezpečí.",
+        "paragraphes": [
+          "„Napíš mi, keď budeš doma.“",
+          "Pár slov, ktoré povedia viac než akýkoľvek kompliment."
+        ]
+      },
+      "pl": {
+        "titre": "Zadbaj, by bezpiecznie dotarła do domu.",
+        "paragraphes": [
+          "„Napisz, jak będziesz w domu.”",
+          "Kilka słów, które mówią więcej niż każdy komplement."
+        ]
+      },
+      "hr": {
+        "titre": "Pobrini se da sigurno stigne kući.",
+        "paragraphes": [
+          "„Javi mi kad stigneš kući.”",
+          "Nekoliko riječi koje govore više od bilo kojeg komplimenta."
+        ]
+      },
+      "lt": {
+        "titre": "Pasirūpink, kad ji saugiai grįžtų namo.",
+        "paragraphes": [
+          "„Parašyk, kai būsi namie.”",
+          "Keli žodžiai, sakantys daugiau nei bet koks komplimentas."
+        ]
+      },
+      "fr": {
+        "titre": "Assure-toi qu'elle rentre bien.",
+        "paragraphes": [
+          "« Écris-moi quand tu es rentrée. »",
+          "Quelques mots qui en disent plus que n'importe quel compliment."
+        ]
+      },
+      "fi": {
+        "titre": "Varmista, että hän pääsee kotiin.",
+        "paragraphes": [
+          "”Laita viesti, kun olet kotona.”",
+          "Muutama sana, jotka kertovat enemmän kuin mikään kohteliaisuus."
+        ]
+      },
+      "bg": {
+        "titre": "Увери се, че се прибира безопасно.",
+        "paragraphes": [
+          "„Пиши ми, когато се прибереш.”",
+          "Няколко думи, които казват повече от всеки комплимент."
+        ]
+      },
+      "sv": {
+        "titre": "Se till att hon kommer hem säkert.",
+        "paragraphes": [
+          "”Skriv till mig när du är hemma.”",
+          "Några få ord som säger mer\nän någon komplimang."
+        ]
       }
     },
     {
@@ -440,6 +913,83 @@
           "La atracción capta su atención. La seguridad conserva su corazón.",
           "**Un niño la emociona.**\n**Un hombre le da paz.**"
         ]
+      },
+      "de": {
+        "titre": "Die Regel hinter allem",
+        "paragraphes": [
+          "Anziehung bringt ihre Aufmerksamkeit. Sicherheit gewinnt ihr Herz.",
+          "**Ein Junge begeistert sie.**\n**Ein Mann gibt ihr Ruhe.**"
+        ]
+      },
+      "cs": {
+        "titre": "Pravidlo za tím vším",
+        "paragraphes": [
+          "Přitažlivost získá její pozornost. Bezpečí si udrží její srdce.",
+          "**Kluk ji vzrušuje.**\n**Chlap jí dává klid.**"
+        ]
+      },
+      "lv": {
+        "titre": "Noteikums aiz visa",
+        "paragraphes": [
+          "Pievilcība iegūst viņas uzmanību. Drošība patur viņas sirdi.",
+          "**Puika viņu uzbudina.**\n**Vīrietis dod viņai mieru.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Príťažlivosť získa jej pozornosť. Bezpečie si udrží jej srdce.",
+          "**Chlapec ju vzrušuje.**\n**Muž jej dáva pokoj.**"
+        ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Atrakcyjność zdobywa jej uwagę. Bezpieczeństwo zatrzymuje jej serce.",
+          "**Chłopiec ją ekscytuje.**\n**Mężczyzna daje jej spokój.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Privlačnost joj osvaja pažnju. Sigurnost joj zadržava srce.",
+          "**Dječak je uzbuđuje.**\n**Muškarac joj daje mir.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Trauka patraukia jos dėmesį. Saugumas išlaiko jos širdį.",
+          "**Berniukas ją jaudina.**\n**Vyras suteikia jai ramybę.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "L'attirance capte son attention. La sécurité garde son cœur.",
+          "**Un garçon l'excite.**\n**Un homme lui donne la paix.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Vetovoima saa hänen huomionsa. Turvallisuus pitää hänen sydämensä.",
+          "**Poika innostaa häntä.**\n**Mies antaa hänelle rauhan.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Привлекателността печели вниманието ѝ. Сигурността запазва сърцето ѝ.",
+          "**Момчето я вълнува.**\n**Мъжът ѝ дава спокойствие.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Attraktion får hennes uppmärksamhet.\nTrygghet behåller hennes hjärta.",
+          "**En pojke väcker spänning.**\n**En man ger frid.**"
+        ]
       }
     },
     {
@@ -482,6 +1032,61 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "de": {
+        "gras": "Folge mir",
+        "milieu": ", damit du nichts",
+        "suite": "verpasst."
+      },
+      "cs": {
+        "gras": "Sleduj mě,",
+        "milieu": " ať ti neuteče",
+        "suite": "další díl."
+      },
+      "lv": {
+        "gras": "Seko,",
+        "milieu": " lai nepalaistu garām",
+        "suite": "nākamo."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

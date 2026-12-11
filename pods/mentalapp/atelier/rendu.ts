@@ -48,6 +48,45 @@ function mesurer(ctx: SKRSContext2D, texte: string, taille: number, graisse: num
   };
 }
 
+/** Graisse des passages en gras (`**…**`) d'une ligne : les mots clés en gras de leurs paragraphes. */
+const GRAS = 600;
+
+/** Les morceaux d'une ligne : texte normal et passages entre `**`, en alternance. */
+function morceaux(ligne: string): { texte: string; gras: boolean }[] {
+  return ligne.split("**").map((texte, i) => ({ texte, gras: i % 2 === 1 })).filter((m) => m.texte);
+}
+
+/**
+ * Mesure d'une ligne qui peut porter des passages en gras (`**…**`) : la somme
+ * des avances de ses morceaux (le cyrillique ou le grec sont mal mesurés par la
+ * boîte d'encre, l'avance est fiable). Sans gras, la mesure habituelle.
+ */
+function mesurerLigne(ctx: SKRSContext2D, ligne: string, taille: number, graisse: number, approche = 0): Mesure {
+  if (!ligne.includes("**")) return mesurer(ctx, ligne, taille, graisse, approche);
+  const base = mesurer(ctx, ligne.replace(/\*\*/g, ""), taille, graisse, approche);
+  let largeur = 0;
+  for (const m of morceaux(ligne)) {
+    mesurer(ctx, m.texte, taille, m.gras ? GRAS : graisse, approche);
+    largeur += ctx.measureText(m.texte).width;
+  }
+  return { encre: largeur, gauche: 0, droite: largeur, asc: base.asc, desc: base.desc };
+}
+
+/** Dessine une ligne (avec ses passages en gras) à partir de `x`, abscisse d'ancrage de `mesurerLigne`. */
+function dessinerLigne(ctx: SKRSContext2D, ligne: string, x: number, base: number, taille: number, graisse: number, approche = 0) {
+  if (!ligne.includes("**")) {
+    mesurer(ctx, ligne, taille, graisse, approche);
+    ctx.fillText(ligne, x, base);
+    return;
+  }
+  let cx = x;
+  for (const m of morceaux(ligne)) {
+    mesurer(ctx, m.texte, taille, m.gras ? GRAS : graisse, approche);
+    ctx.fillText(m.texte, cx, base);
+    cx += ctx.measureText(m.texte).width;
+  }
+}
+
 /**
  * Graisse d'un bloc : celle imposée, sinon ExtraLight pour un grand titre (au
  * delà d'une ligne de 90 px, le trait du compte reste très fin) et Light pour
@@ -74,6 +113,7 @@ export function approcheDe(b: BlocTexte): number {
  * (« A », « 2l+ ») est calée sur sa hauteur.
  */
 export function tailleCalee(ctx: SKRSContext2D, b: BlocTexte): number {
+  if (b.taille) return b.taille;
   const graisse = graisseDe(b);
   const approche = approcheDe(b);
   const tailles = b.lignes.map((boite, i) => {
@@ -396,7 +436,7 @@ export async function rendreSlide(
     const calee = tailles.get(b) ?? tailleCalee(ctx, b);
     let taille = calee;
     const max = largeurMax(b);
-    const plusLarge = Math.max(...lignes.map((l) => mesurer(ctx, l, taille, graisse, approche).encre));
+    const plusLarge = Math.max(...lignes.map((l) => mesurerLigne(ctx, l, taille, graisse, approche).encre));
     if (plusLarge > max) {
       const reduite = (taille * max) / plusLarge;
       if (reduite < REDUCTION_MAX * taille) avert.push(`${ou(b)} : trop large même à ${Math.round(REDUCTION_MAX * 100)} % (coupe la ligne)`);
@@ -416,7 +456,7 @@ export async function rendreSlide(
   const encreDe = (p: Pose): Boite[] => {
     const bases = basesDe(p);
     return p.lignes.map((ligne, k) => {
-      const m = mesurer(ctx, ligne, p.taille, p.graisse, p.approche);
+      const m = mesurerLigne(ctx, ligne, p.taille, p.graisse, p.approche);
       const x = abscisse(p.b, m);
       return [x - m.gauche, bases[k] - m.asc, m.encre, m.asc + m.desc];
     });
@@ -455,8 +495,8 @@ export async function rendreSlide(
     ctx.textBaseline = "alphabetic";
     ctx.textAlign = "left";
     p.lignes.forEach((ligne, k) => {
-      const m = mesurer(ctx, ligne, p.taille, p.graisse, p.approche);
-      ctx.fillText(ligne, abscisse(p.b, m), bases[k]);
+      const m = mesurerLigne(ctx, ligne, p.taille, p.graisse, p.approche);
+      dessinerLigne(ctx, ligne, abscisse(p.b, m), bases[k], p.taille, p.graisse, p.approche);
     });
   }
 

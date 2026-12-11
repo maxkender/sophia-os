@@ -37,7 +37,14 @@
     "lv": "Kā rakstīt kā vīrietis, nevis kā puika.",
     "cs": "Jak psát jako chlap, ne jako kluk.",
     "sk": "Ako písať ako chlap, nie ako chlapec.",
-    "es": "Cómo escribirle como un hombre, no como un niño."
+    "es": "Cómo escribirle como un hombre, no como un niño.",
+    "pl": "Jak pisać jak mężczyzna, a nie jak chłopiec.",
+    "hr": "Kako pisati kao muškarac, a ne kao dječak.",
+    "lt": "Kaip rašyti kaip vyras, o ne kaip berniukas.",
+    "fr": "Comment écrire en homme, pas en garçon.",
+    "fi": "Näin kirjoitat kuin mies, et kuin poika.",
+    "bg": "Как да пишеш като мъж, а не като момче.",
+    "sv": "Så smsar du som en man, inte en pojke."
   },
   "legendes": {
     "en": "#datingadvice #tipsformen #texting ",
@@ -53,7 +60,14 @@
     "lv": "#attiecības #padomivīriešiem #randiņi ",
     "cs": "#vztahy #radyprochlapy #randění ",
     "sk": "#vztahy #radyprechlapov #randenie ",
-    "es": "#consejosdecitas #consejosparahombres #ligar "
+    "es": "#consejosdecitas #consejosparahombres #ligar ",
+    "pl": "#randki #poradydlafacetów #relacje ",
+    "hr": "#spojevi #savjetizamuškarce #izlasci ",
+    "lt": "#pasimatymai #patarimaivyrams #santykiai ",
+    "fr": "#conseilsrencontre #conseilspourhommes #séduction ",
+    "fi": "#treffivinkit #vinkkejämiehille #seurustelu ",
+    "bg": "#срещи #съветизамъже #връзки ",
+    "sv": "#dejtingtips #tipsförkillar #relationer "
   },
   "slides": [
     {
@@ -99,6 +113,27 @@
       },
       "es": {
         "titre": "CÓMO ESCRIBIRLE\nCOMO UN HOMBRE,\nNO COMO UN NIÑO."
+      },
+      "pl": {
+        "titre": "JAK PISAĆ\nJAK MĘŻCZYZNA,\nNIE JAK CHŁOPIEC."
+      },
+      "hr": {
+        "titre": "KAKO PISATI\nKAO MUŠKARAC,\nA NE KAO DJEČAK."
+      },
+      "lt": {
+        "titre": "KAIP RAŠYTI\nKAIP VYRAS,\nO NE KAIP BERNIUKAS."
+      },
+      "fr": {
+        "titre": "COMMENT ÉCRIRE\nEN HOMME,\nPAS EN GARÇON."
+      },
+      "fi": {
+        "titre": "NÄIN KIRJOITAT\nKUIN MIES,\nET KUIN POIKA."
+      },
+      "bg": {
+        "titre": "КАК ДА ПИШЕШ\nКАТО МЪЖ,\nА НЕ КАТО МОМЧЕ."
+      },
+      "sv": {
+        "titre": "SÅ SMSAR DU SOM\nEN MAN,\nINTE EN POJKE."
       }
     },
     {
@@ -200,6 +235,55 @@
           "**En vez de:**\n“jaja”",
           "**Dile:**\n“Espera, ¿tu hermana hizo qué? Cuéntamelo todo.”"
         ]
+      },
+      "pl": {
+        "titre": "Gdy wyśle długą wiadomość.",
+        "paragraphes": [
+          "**Zamiast:**\n„haha”",
+          "**Napisz:**\n„Czekaj, co zrobiła twoja siostra? Opowiedz mi wszystko.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad ti pošalje dugu poruku.",
+        "paragraphes": [
+          "**Umjesto:**\n„haha”",
+          "**Napiši:**\n„Čekaj, što je tvoja sestra napravila? Ispričaj mi sve.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji atsiunčia ilgą žinutę.",
+        "paragraphes": [
+          "**Vietoj to:**\n„haha”",
+          "**Parašyk:**\n„Palauk, ką padarė tavo sesuo? Papasakok viską.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle t'envoie un long message.",
+        "paragraphes": [
+          "**Au lieu de :**\n« mdr »",
+          "**Écris :**\n« Attends, ta sœur a fait quoi ? Raconte-moi tout. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän lähettää pitkän viestin.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„haha”",
+          "**Kirjoita:**\n„Odota, mitä siskosi teki? Kerro kaikki.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато ти изпрати дълго съобщение.",
+        "paragraphes": [
+          "**Вместо:**\n„хаха”",
+          "**Напиши:**\n„Чакай, какво е направила сестра ти? Разкажи ми всичко.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon skickar ett långt meddelande.",
+        "paragraphes": [
+          "**I stället för:**\n”lol”",
+          "**Säg:**\n”Vänta, gjorde din syster vad?\nBerätta allt.”"
+        ]
       }
     },
     {
@@ -300,6 +384,55 @@
         "paragraphes": [
           "**En vez de:**\n“ya voy” (no es cierto)",
           "**Dile:**\n“Llego 10 minutos tarde. Perdona, el café lo pago yo.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy się spóźniasz.",
+        "paragraphes": [
+          "**Zamiast:**\n„jadę” (nieprawda)",
+          "**Napisz:**\n„Spóźnię się 10 minut. Przepraszam, kawa na mnie.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad kasniš.",
+        "paragraphes": [
+          "**Umjesto:**\n„stižem” (ne stižeš)",
+          "**Napiši:**\n„Kasnim 10 minuta. Oprosti, kava je na meni.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai vėluoji.",
+        "paragraphes": [
+          "**Vietoj to:**\n„jau einu” (neini)",
+          "**Parašyk:**\n„Vėluosiu 10 minučių. Atsiprašau, kava mano.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand tu es en retard.",
+        "paragraphes": [
+          "**Au lieu de :**\n« j'arrive » (non)",
+          "**Écris :**\n« J'aurai 10 minutes de retard. Désolé, le café est pour moi. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun olet myöhässä.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„tulossa” (et ole)",
+          "**Kirjoita:**\n„Olen 10 minuuttia myöhässä. Anteeksi, kahvit tarjoan minä.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато закъсняваш.",
+        "paragraphes": [
+          "**Вместо:**\n„идвам” (не идваш)",
+          "**Напиши:**\n„Ще закъснея с 10 минути. Съжалявам, кафето е за моя сметка.”"
+        ]
+      },
+      "sv": {
+        "titre": "När du är sen.",
+        "paragraphes": [
+          "**I stället för:**\n”på väg” (det är du inte)",
+          "**Säg:**\n”10 minuter sen.\nLåt mig bjuda på kaffe.”"
         ]
       }
     },
@@ -445,6 +578,76 @@
         "apres": [
           "No sabía nada de arte. Artura lo arregló, un cuadro al día."
         ]
+      },
+      "pl": {
+        "titre": "Napisz jej coś wartego przeczytania.",
+        "avant": [
+          "**Zamiast:** „hej”",
+          "**Napisz:** „Widziałem portret znanego chemika. Wszystkie ilustracje w jego książce narysowała jego żona.”"
+        ],
+        "apres": [
+          "Nie wiedziałem nic o sztuce. Artura to zmieniła, jeden obraz dziennie."
+        ]
+      },
+      "hr": {
+        "titre": "Napiši joj nešto vrijedno čitanja.",
+        "avant": [
+          "**Umjesto:** „hej”",
+          "**Napiši:** „Vidio sam portret poznatog kemičara. Sve ilustracije u njegovoj knjizi nacrtala je njegova žena.”"
+        ],
+        "apres": [
+          "Nisam znao ništa o umjetnosti. Artura je to promijenila, jedna slika dnevno."
+        ]
+      },
+      "lt": {
+        "titre": "Parašyk jai ką nors, ką verta skaityti.",
+        "avant": [
+          "**Vietoj to:** „labas”",
+          "**Parašyk:** „Mačiau garsaus chemiko portretą. Visas iliustracijas jo knygoje nupiešė žmona.”"
+        ],
+        "apres": [
+          "Nieko nesupratau apie meną. Artura tai pakeitė – po vieną paveikslą per dieną."
+        ]
+      },
+      "fr": {
+        "titre": "Écris-lui un message qui vaut le coup.",
+        "avant": [
+          "**Au lieu de :** « hey »",
+          "**Écris :** « J'ai vu le portrait d'un célèbre chimiste. Sa femme a dessiné toutes les illustrations de son livre. »"
+        ],
+        "apres": [
+          "Je n'y connaissais rien en art. Artura a changé ça, un tableau par jour."
+        ]
+      },
+      "fi": {
+        "titre": "Kirjoita jotain lukemisen arvoista.",
+        "avant": [
+          "**Älä kirjoita:** „hei”",
+          "**Kirjoita:** „Näin kuuluisan kemistin muotokuvan. Hänen vaimonsa piirsi kaikki kuvat hänen kirjaansa.”"
+        ],
+        "apres": [
+          "En tiennyt taiteesta mitään. Artura muutti sen, yksi maalaus päivässä."
+        ]
+      },
+      "bg": {
+        "titre": "Пиши ѝ нещо, което си струва.",
+        "avant": [
+          "**Вместо:** „хей”",
+          "**Напиши:** „Видях портрет на химик. Илюстрациите в книгата му е рисувала жена му.”"
+        ],
+        "apres": [
+          "Не знаех нищо за изкуството. Artura промени това, по една картина на ден."
+        ]
+      },
+      "sv": {
+        "titre": "Skriv något värt att läsa.",
+        "avant": [
+          "**I stället för:** ”hej”",
+          "**Säg:** ”Såg ett porträtt av en berömd\nkemist. Hans fru ritade alla\nillustrationer i hans bok.”"
+        ],
+        "apres": [
+          "Jag visste ingenting om konst. Artura fixade det, en målning om dagen."
+        ]
       }
     },
     {
@@ -545,6 +748,55 @@
         "paragraphes": [
           "**En vez de:**\n“Guau. Ok.”",
           "**Dile:**\n“No hay problema. Busquemos otro día esta semana.”"
+        ]
+      },
+      "pl": {
+        "titre": "Gdy odwoła spotkanie.",
+        "paragraphes": [
+          "**Zamiast:**\n„Wow. No dobra.”",
+          "**Napisz:**\n„Nie ma sprawy. Znajdźmy inny dzień w tym tygodniu.”"
+        ]
+      },
+      "hr": {
+        "titre": "Kad otkaže.",
+        "paragraphes": [
+          "**Umjesto:**\n„Vau. Ok.”",
+          "**Napiši:**\n„Nema problema. Nađimo drugi dan ovaj tjedan.”"
+        ]
+      },
+      "lt": {
+        "titre": "Kai ji atšaukia.",
+        "paragraphes": [
+          "**Vietoj to:**\n„Oho. Gerai.”",
+          "**Parašyk:**\n„Jokių problemų. Susirasime kitą dieną šią savaitę.”"
+        ]
+      },
+      "fr": {
+        "titre": "Quand elle annule.",
+        "paragraphes": [
+          "**Au lieu de :**\n« Wow. Ok. »",
+          "**Écris :**\n« Pas de souci. Trouvons un autre jour cette semaine. »"
+        ]
+      },
+      "fi": {
+        "titre": "Kun hän peruu.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„Vau. Selvä.”",
+          "**Kirjoita:**\n„Ei se mitään. Etsitään toinen päivä tältä viikolta.”"
+        ]
+      },
+      "bg": {
+        "titre": "Когато отмени.",
+        "paragraphes": [
+          "**Вместо:**\n„Ясно. Добре.”",
+          "**Напиши:**\n„Няма проблем. Да намерим друг ден тази седмица.”"
+        ]
+      },
+      "sv": {
+        "titre": "När hon ställer in.",
+        "paragraphes": [
+          "**I stället för:**\n”Wow. Okej.”",
+          "**Säg:**\n”Inga problem. Vi hittar\nen annan dag den här veckan.”"
         ]
       }
     },
@@ -647,6 +899,55 @@
           "**En vez de:**\n“bd”",
           "**Dile:**\n“Suerte en la entrevista. Lo vas a bordar.”"
         ]
+      },
+      "pl": {
+        "titre": "Wiadomości na dzień dobry.",
+        "paragraphes": [
+          "**Zamiast:**\n„dobry”",
+          "**Napisz:**\n„Powodzenia na rozmowie. Dasz radę.”"
+        ]
+      },
+      "hr": {
+        "titre": "Poruke za dobro jutro.",
+        "paragraphes": [
+          "**Umjesto:**\n„dj”",
+          "**Napiši:**\n„Sretno na razgovoru za posao. Ti to možeš.”"
+        ]
+      },
+      "lt": {
+        "titre": "Žinutės „labas rytas“.",
+        "paragraphes": [
+          "**Vietoj to:**\n„lr”",
+          "**Parašyk:**\n„Sėkmės per pokalbį dėl darbo. Tau pavyks.”"
+        ]
+      },
+      "fr": {
+        "titre": "Les messages du matin.",
+        "paragraphes": [
+          "**Au lieu de :**\n« bj »",
+          "**Écris :**\n« Bonne chance pour l'entretien. Tu vas y arriver. »"
+        ]
+      },
+      "fi": {
+        "titre": "Huomenviestit.",
+        "paragraphes": [
+          "**Älä kirjoita:**\n„mornin”",
+          "**Kirjoita:**\n„Onnea haastatteluun. Sinä pystyt tähän.”"
+        ]
+      },
+      "bg": {
+        "titre": "Съобщения за добро утро.",
+        "paragraphes": [
+          "**Вместо:**\n„дтр”",
+          "**Напиши:**\n„Успех на интервюто. Ще се справиш.”"
+        ]
+      },
+      "sv": {
+        "titre": "God morgon-meddelanden.",
+        "paragraphes": [
+          "**I stället för:**\n”gm”",
+          "**Säg:**\n”Lycka till med intervjun.\nDu fixar det.”"
+        ]
       }
     },
     {
@@ -748,6 +1049,55 @@
           "Cada mensaje debería dejarla un poco más ligera.",
           "**Un niño escribe para llenar el silencio.**\n**Un hombre escribe con intención.**"
         ]
+      },
+      "pl": {
+        "titre": "Zasada, która za tym stoi",
+        "paragraphes": [
+          "Każda wiadomość powinna sprawić, że będzie jej trochę lżej.",
+          "**Chłopiec pisze, żeby zapełnić ciszę.**\n**Mężczyzna pisze z zamiarem.**"
+        ]
+      },
+      "hr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Svaka poruka treba je ostaviti malo lakšom.",
+          "**Dječak piše da ispuni tišinu.**\n**Muškarac piše s namjerom.**"
+        ]
+      },
+      "lt": {
+        "titre": "Taisyklė po visu tuo",
+        "paragraphes": [
+          "Kiekviena žinutė turėtų palikti ją šiek tiek lengvesnę.",
+          "**Berniukas rašo, kad užpildytų tylą.**\n**Vyras rašo turėdamas tikslą.**"
+        ]
+      },
+      "fr": {
+        "titre": "La règle derrière tout ça",
+        "paragraphes": [
+          "Chaque message devrait la laisser un peu plus légère.",
+          "**Un garçon écrit pour remplir le silence.**\n**Un homme écrit avec une intention.**"
+        ]
+      },
+      "fi": {
+        "titre": "Sääntö kaiken takana",
+        "paragraphes": [
+          "Jokaisen viestin pitäisi jättää hänet vähän kevyemmäksi.",
+          "**Poika kirjoittaa täyttääkseen hiljaisuuden.**\n**Mies kirjoittaa tarkoituksella.**"
+        ]
+      },
+      "bg": {
+        "titre": "Правилото зад всичко",
+        "paragraphes": [
+          "Всяко съобщение трябва да я оставя малко по-олекотена.",
+          "**Момчето пише, за да запълни тишината.**\n**Мъжът пише с намерение.**"
+        ]
+      },
+      "sv": {
+        "titre": "Regeln bakom allt",
+        "paragraphes": [
+          "Varje sms ska lämna henne\nlite lättare.",
+          "**En pojke smsar för att fylla tystnaden.**\n**En man smsar med avsikt.**"
+        ]
       }
     },
     {
@@ -820,6 +1170,41 @@
         "gras": "Sígueme",
         "milieu": " para no perderte",
         "suite": "lo que viene."
+      },
+      "pl": {
+        "gras": "Obserwuj,",
+        "milieu": " żeby nie przegapić",
+        "suite": "tego, co dalej."
+      },
+      "hr": {
+        "gras": "Prati me",
+        "milieu": " da ne propustiš",
+        "suite": "što slijedi."
+      },
+      "lt": {
+        "gras": "Sek mane,",
+        "milieu": " kad nepraleistum",
+        "suite": "to, kas toliau."
+      },
+      "fr": {
+        "gras": "Abonne-toi",
+        "milieu": " pour ne pas rater",
+        "suite": "la suite."
+      },
+      "fi": {
+        "gras": "Seuraa,",
+        "milieu": " ettet missaa",
+        "suite": "mitä seuraavaksi tulee."
+      },
+      "bg": {
+        "gras": "Последвай ме,",
+        "milieu": " за да не пропуснеш",
+        "suite": "какво следва."
+      },
+      "sv": {
+        "gras": "Följ mig",
+        "milieu": " så att du inte missar",
+        "suite": "vad som kommer härnäst."
       }
     }
   ]

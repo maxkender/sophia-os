@@ -1,0 +1,678 @@
+{
+  "id": "hl-063",
+  "source": {
+    "url": "https://www.tiktok.com/@highlevelgame_/photo/7679087662711524630",
+    "vues": 748000,
+    "publie_le": "2026-08-28",
+    "accroche": "MARRY HER IF SHE HAS THESE 10 GREEN FLAGS."
+  },
+  "musique": {
+    "titre": "M83 Solitude",
+    "url": "https://www.tiktok.com/music/m83-solitude-7116098620134394625"
+  },
+  "notes": "Remake du post prouvé (748 k vues, 28/08). Même accroche, 10 signes numérotés (deux par carte, 11 slides au plus) avec leur phrase en gras ; ses signes de jalousie et de cuisine remplacés par des signes respectueux. Carte Artura (signe 7) : Van Gogh, L'Arlésienne: Madame Joseph-Michel Ginoux (The Met 436529), LOGO d'Artura ; cta C. Fait vérifié (fiche du Met) : Mme Ginoux tenait le café de la Gare à Arles. Routine du 08/12 (règle du 6/12 : remakes des posts prouvés d'abord). Remake : même accroche, même promesse, même structure ; nos mots, notre carte Artura. Écrit dans les 9 langues où le label a un compte. Tableau téléchargé du Met (npm run oeuvre).",
+  "oeuvres": {
+    "images/oeuvres/vangogh-arlesienne.jpg": {
+      "musee": "The Met",
+      "id": "436529",
+      "titre": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+      "artiste": "Vincent van Gogh",
+      "date": "1888–89",
+      "url": "https://www.metmuseum.org/art/collection/search/436529"
+    }
+  },
+  "titre": {
+    "en": "Marry her if she has these 10 green flags.",
+    "el": "Παντρέψου την αν έχει αυτά τα 10 καλά σημάδια.",
+    "es-419": "Cásate con ella si tiene estas 10 banderas verdes.",
+    "it": "Sposala se ha queste 10 green flag.",
+    "hu": "Vedd feleségül, ha ez a 10 zöld zászló megvan benne.",
+    "sr": "Oženi je ako ima ovih 10 zelenih zastavica.",
+    "pt-BR": "Case com ela se ela tem estes 10 green flags.",
+    "sk": "Vezmi si ju, ak má týchto 10 zelených vlajok.",
+    "es": "Cásate con ella si tiene estas 10 banderas verdes."
+  },
+  "legendes": {
+    "en": "#greenflagsinwomen #tipsformen #datingadvice ",
+    "el": "#συμβουλές #σχέσεις #ραντεβού #άντρες ",
+    "es-419": "#consejosdecitas #consejosparahombres #atraccion ",
+    "it": "#consiglidiappuntamento #consigliperuomini #attrazione ",
+    "hu": "#randitippek #tanácsokférfiaknak #vonzalom ",
+    "sr": "#savetizamuškarce #veze #zavođenje ",
+    "pt-BR": "#dicasdeencontro #dicasparahomens #conquista ",
+    "sk": "#vztahy #radyprechlapov #randenie ",
+    "es": "#consejosdecitas #consejosparahombres #ligar "
+  },
+  "slides": [
+    {
+      "type": "couverture",
+      "en": {
+        "titre": "MARRY HER\nIF SHE HAS THESE\n10 GREEN FLAGS."
+      },
+      "el": {
+        "titre": "ΠΑΝΤΡΕΨΟΥ ΤΗΝ\nΑΝ ΕΧΕΙ ΑΥΤΑ\nΤΑ 10 ΚΑΛΑ\nΣΗΜΑΔΙΑ."
+      },
+      "es-419": {
+        "titre": "CÁSATE CON ELLA\nSI TIENE ESTAS\n10 BANDERAS\nVERDES."
+      },
+      "it": {
+        "titre": "SPOSALA\nSE HA QUESTE\n10 GREEN FLAG."
+      },
+      "hu": {
+        "titre": "VEDD FELESÉGÜL,\nHA EZ A 10 ZÖLD\nZÁSZLÓ MEGVAN\nBENNE."
+      },
+      "sr": {
+        "titre": "OŽENI JE\nAKO IMA OVIH\n10 ZELENIH\nZASTAVICA."
+      },
+      "pt-BR": {
+        "titre": "CASE COM ELA\nSE ELA TEM\nESTES 10 GREEN\nFLAGS."
+      },
+      "sk": {
+        "titre": "VEZMI SI JU,\nAK MÁ TÝCHTO\n10 ZELENÝCH\nVLAJOK."
+      },
+      "es": {
+        "titre": "CÁSATE CON ELLA\nSI TIENE ESTAS\n10 BANDERAS\nVERDES."
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "1. She makes your life peaceful.",
+        "paragraphes": [
+          "You come home and exhale.",
+          "**Peace is a gift.**",
+          "**2. She's on your side.**",
+          "She trusts your judgment,\neven before the whole story."
+        ]
+      },
+      "el": {
+        "titre": "1. Σου φέρνει ηρεμία.",
+        "paragraphes": [
+          "Γυρνάς σπίτι και ανασαίνεις.",
+          "**Η ηρεμία είναι δώρο.**",
+          "**2. Είναι με το μέρος σου.**",
+          "Εμπιστεύεται την κρίση σου, πριν μάθει όλη την ιστορία."
+        ]
+      },
+      "es-419": {
+        "titre": "1. Te da paz.",
+        "paragraphes": [
+          "Llegas a casa y respiras.",
+          "**La paz es un regalo.**",
+          "**2. Está de tu lado.**",
+          "Confía en tu criterio, incluso antes de saber toda la historia."
+        ]
+      },
+      "it": {
+        "titre": "1. Ti porta pace.",
+        "paragraphes": [
+          "Torni a casa e respiri.",
+          "**La pace è un regalo.**",
+          "**2. È dalla tua parte.**",
+          "Si fida del tuo giudizio, anche prima di sapere tutto."
+        ]
+      },
+      "hu": {
+        "titre": "1. Békét hoz az életedbe.",
+        "paragraphes": [
+          "Hazaérsz, és fellélegzel.",
+          "**A béke ajándék.**",
+          "**2. Melletted áll.**",
+          "Bízik az ítéletedben, még a teljes történet előtt is."
+        ]
+      },
+      "sr": {
+        "titre": "1. Donosi ti mir.",
+        "paragraphes": [
+          "Dođeš kući i odahneš.",
+          "**Mir je poklon.**",
+          "**2. Na tvojoj je strani.**",
+          "Veruje tvom sudu, i pre nego što čuje celu priču."
+        ]
+      },
+      "pt-BR": {
+        "titre": "1. Ela traz paz.",
+        "paragraphes": [
+          "Você chega em casa e respira.",
+          "**Paz é um presente.**",
+          "**2. Ela está do seu lado.**",
+          "Confia no seu julgamento, mesmo antes da história toda."
+        ]
+      },
+      "sk": {
+        "titre": "1. Prináša ti pokoj.",
+        "paragraphes": [
+          "Prídeš domov a vydýchneš.",
+          "**Pokoj je dar.**",
+          "**2. Stojí pri tebe.**",
+          "Verí tvojmu úsudku, aj skôr, než pozná celý príbeh."
+        ]
+      },
+      "es": {
+        "titre": "1. Te da paz.",
+        "paragraphes": [
+          "Llegas a casa y respiras.",
+          "**La paz es un regalo.**",
+          "**2. Está de tu lado.**",
+          "Confía en tu criterio, incluso antes de saber toda la historia."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "3. She's honest.",
+        "paragraphes": [
+          "No lies, no games.",
+          "**Truth feels safe.**",
+          "**4. She owns her mistakes.**",
+          "She can say “I was wrong.”"
+        ]
+      },
+      "el": {
+        "titre": "3. Είναι ειλικρινής.",
+        "paragraphes": [
+          "Χωρίς ψέματα, χωρίς παιχνίδια.",
+          "**Η αλήθεια δίνει ασφάλεια.**",
+          "**4. Αναλαμβάνει τα λάθη της.**",
+          "Μπορεί να πει «έκανα λάθος»."
+        ]
+      },
+      "es-419": {
+        "titre": "3. Es honesta.",
+        "paragraphes": [
+          "Sin mentiras, sin juegos.",
+          "**La verdad da seguridad.**",
+          "**4. Asume sus errores.**",
+          "Puede decir “me equivoqué”."
+        ]
+      },
+      "it": {
+        "titre": "3. È sincera.",
+        "paragraphes": [
+          "Niente bugie, niente giochi.",
+          "**La verità fa sentire al sicuro.**",
+          "**4. Ammette i suoi errori.**",
+          "Sa dire “ho sbagliato”."
+        ]
+      },
+      "hu": {
+        "titre": "3. Őszinte.",
+        "paragraphes": [
+          "Nincs hazugság, nincs játszma.",
+          "**Az igazság biztonságot ad.**",
+          "**4. Vállalja a hibáit.**",
+          "Ki tudja mondani: „tévedtem”."
+        ]
+      },
+      "sr": {
+        "titre": "3. Iskrena je.",
+        "paragraphes": [
+          "Bez laži, bez igrica.",
+          "**Istina daje sigurnost.**",
+          "**4. Priznaje greške.**",
+          "Ume da kaže „pogrešila sam”."
+        ]
+      },
+      "pt-BR": {
+        "titre": "3. Ela é honesta.",
+        "paragraphes": [
+          "Sem mentira, sem joguinho.",
+          "**A verdade traz segurança.**",
+          "**4. Ela assume os erros.**",
+          "Ela consegue dizer “eu errei”."
+        ]
+      },
+      "sk": {
+        "titre": "3. Je úprimná.",
+        "paragraphes": [
+          "Žiadne klamstvá, žiadne hry.",
+          "**Pravda dáva istotu.**",
+          "**4. Priznáva chyby.**",
+          "Vie povedať „mýlila som sa“."
+        ]
+      },
+      "es": {
+        "titre": "3. Es honesta.",
+        "paragraphes": [
+          "Sin mentiras, sin juegos.",
+          "**La verdad da seguridad.**",
+          "**4. Asume sus errores.**",
+          "Puede decir “me equivoqué”."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "5. She respects your mission.",
+        "paragraphes": [
+          "She supports your focus.",
+          "**She never asks you to shrink.**",
+          "**6. She has her own goals.**",
+          "She works on herself too."
+        ]
+      },
+      "el": {
+        "titre": "5. Σέβεται τον στόχο σου.",
+        "paragraphes": [
+          "Στηρίζει την προσήλωσή σου.",
+          "**Δεν σου ζητά ποτέ να μικρύνεις.**",
+          "**6. Έχει δικούς της στόχους.**",
+          "Δουλεύει κι εκείνη τον εαυτό της."
+        ]
+      },
+      "es-419": {
+        "titre": "5. Respeta tu misión.",
+        "paragraphes": [
+          "Apoya tu enfoque.",
+          "**Nunca te pide que te achiques.**",
+          "**6. Tiene sus propias metas.**",
+          "Ella también trabaja en sí misma."
+        ]
+      },
+      "it": {
+        "titre": "5. Rispetta la tua missione.",
+        "paragraphes": [
+          "Sostiene la tua concentrazione.",
+          "**Non ti chiede mai di farti piccolo.**",
+          "**6. Ha i suoi obiettivi.**",
+          "Lavora anche su se stessa."
+        ]
+      },
+      "hu": {
+        "titre": "5. Tiszteli a céljaidat.",
+        "paragraphes": [
+          "Támogatja, hogy fókuszálj.",
+          "**Soha nem kéri, hogy kisebb legyél.**",
+          "**6. Neki is vannak céljai.**",
+          "Ő is dolgozik magán."
+        ]
+      },
+      "sr": {
+        "titre": "5. Poštuje tvoju misiju.",
+        "paragraphes": [
+          "Podržava tvoj fokus.",
+          "**Nikad ne traži da budeš manji.**",
+          "**6. Ima svoje ciljeve.**",
+          "I ona radi na sebi."
+        ]
+      },
+      "pt-BR": {
+        "titre": "5. Ela respeita sua missão.",
+        "paragraphes": [
+          "Ela apoia seu foco.",
+          "**Nunca te pede pra diminuir.**",
+          "**6. Ela tem as próprias metas.**",
+          "Ela também trabalha em si mesma."
+        ]
+      },
+      "sk": {
+        "titre": "5. Rešpektuje tvoje poslanie.",
+        "paragraphes": [
+          "Podporuje tvoje sústredenie.",
+          "**Nikdy ťa nežiada, aby si sa zmenšil.**",
+          "**6. Má vlastné ciele.**",
+          "Aj ona na sebe pracuje."
+        ]
+      },
+      "es": {
+        "titre": "5. Respeta tu misión.",
+        "paragraphes": [
+          "Apoya tu enfoque.",
+          "**Nunca te pide que te achiques.**",
+          "**6. Tiene sus propias metas.**",
+          "Ella también trabaja en sí misma."
+        ]
+      }
+    },
+    {
+      "type": "artura",
+      "image": "images/oeuvres/vangogh-arlesienne.jpg",
+      "en": {
+        "titre": "7. She's curious about the world.",
+        "avant": [
+          "Van Gogh painted Madame Ginoux,\nwho ran a café in Arles.\nAsk her who she'd paint."
+        ],
+        "apres": [
+          "I didn't know anything about art.\nArtura fixed that, one painting a day."
+        ]
+      },
+      "el": {
+        "titre": "7. Είναι περίεργη για τον κόσμο.",
+        "avant": [
+          "Ο Βαν Γκογκ ζωγράφισε την κυρία Ζινού, που είχε ένα καφέ στην Αρλ. Ρώτα τη ποιον θα ζωγράφιζε."
+        ],
+        "apres": [
+          "Δεν ήξερα τίποτα για την τέχνη. Το Artura το έφτιαξε αυτό, έναν πίνακα τη μέρα."
+        ]
+      },
+      "es-419": {
+        "titre": "7. Le da curiosidad el mundo.",
+        "avant": [
+          "Van Gogh pintó a Madame Ginoux, que tenía un café en Arlés. Pregúntale a quién pintaría ella."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      },
+      "it": {
+        "titre": "7. È curiosa del mondo.",
+        "avant": [
+          "Van Gogh dipinse Madame Ginoux, che gestiva un caffè ad Arles. Chiedile chi dipingerebbe lei."
+        ],
+        "apres": [
+          "Non sapevo niente di arte. Artura ha sistemato tutto, un quadro al giorno."
+        ]
+      },
+      "hu": {
+        "titre": "7. Kíváncsi a világra.",
+        "avant": [
+          "Van Gogh megfestette Madame Ginoux-t, aki kávézót vitt Arles-ban. Kérdezd meg, ő kit festene."
+        ],
+        "apres": [
+          "Semmit sem tudtam a művészetről. Az Artura ezt megoldotta, napi egy festménnyel."
+        ]
+      },
+      "sr": {
+        "titre": "7. Radoznala je.",
+        "avant": [
+          "Van Gog je naslikao gospođu Žinu, koja je držala kafe u Arlu. Pitaj je koga bi ona naslikala."
+        ],
+        "apres": [
+          "Nisam znao ništa o umetnosti. Artura je to rešila, jedna slika dnevno."
+        ]
+      },
+      "pt-BR": {
+        "titre": "7. Ela é curiosa.",
+        "avant": [
+          "Van Gogh pintou Madame Ginoux, que tinha um café em Arles. Pergunte quem ela pintaria."
+        ],
+        "apres": [
+          "Eu não sabia nada de arte. O Artura resolveu isso, um quadro por dia."
+        ]
+      },
+      "sk": {
+        "titre": "7. Je zvedavá na svet.",
+        "avant": [
+          "Van Gogh namaľoval pani Ginouxovú, ktorá viedla kaviareň v Arles. Opýtaj sa jej, koho by namaľovala ona."
+        ],
+        "apres": [
+          "O umení som nevedel nič. Artura to zmenila, jeden obraz denne."
+        ]
+      },
+      "es": {
+        "titre": "7. Le da curiosidad el mundo.",
+        "avant": [
+          "Van Gogh pintó a Madame Ginoux, que tenía un café en Arlés. Pregúntale a quién pintaría ella."
+        ],
+        "apres": [
+          "No sabía nada de arte. Artura lo arregló, un cuadro al día."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "8. She shows affection.",
+        "paragraphes": [
+          "A hug, a note, a hand on your arm.",
+          "**You feel wanted.**",
+          "**9. She's kind to everyone.**",
+          "The waiter, your mom, a stranger."
+        ]
+      },
+      "el": {
+        "titre": "8. Δείχνει τρυφερότητα.",
+        "paragraphes": [
+          "Μια αγκαλιά, ένα σημείωμα, ένα χέρι στο μπράτσο σου.",
+          "**Νιώθεις ότι σε θέλει.**",
+          "**9. Είναι ευγενική με όλους.**",
+          "Με τον σερβιτόρο, τη μαμά σου, έναν άγνωστο."
+        ]
+      },
+      "es-419": {
+        "titre": "8. Muestra cariño.",
+        "paragraphes": [
+          "Un abrazo, una nota, una mano en tu brazo.",
+          "**Te sientes querido.**",
+          "**9. Es amable con todos.**",
+          "El mesero, tu mamá, un desconocido."
+        ]
+      },
+      "it": {
+        "titre": "8. Mostra affetto.",
+        "paragraphes": [
+          "Un abbraccio, un biglietto, una mano sul braccio.",
+          "**Ti senti voluto.**",
+          "**9. È gentile con tutti.**",
+          "Il cameriere, tua madre, uno sconosciuto."
+        ]
+      },
+      "hu": {
+        "titre": "8. Kimutatja a szeretetét.",
+        "paragraphes": [
+          "Egy ölelés, egy cetli, egy kéz a karodon.",
+          "**Érzed, hogy kellesz.**",
+          "**9. Mindenkivel kedves.**",
+          "A pincérrel, az anyukáddal, egy idegennel."
+        ]
+      },
+      "sr": {
+        "titre": "8. Pokazuje nežnost.",
+        "paragraphes": [
+          "Zagrljaj, poruka, ruka na tvojoj ruci.",
+          "**Osećaš se željenim.**",
+          "**9. Ljubazna je prema svima.**",
+          "Prema konobaru, tvojoj mami, strancu."
+        ]
+      },
+      "pt-BR": {
+        "titre": "8. Ela demonstra carinho.",
+        "paragraphes": [
+          "Um abraço, um bilhete, a mão no seu braço.",
+          "**Você se sente querido.**",
+          "**9. Ela é gentil com todos.**",
+          "O garçom, sua mãe, um estranho."
+        ]
+      },
+      "sk": {
+        "titre": "8. Prejavuje náklonnosť.",
+        "paragraphes": [
+          "Objatie, odkaz, ruka na tvojom ramene.",
+          "**Cítiš sa chcený.**",
+          "**9. Je milá ku všetkým.**",
+          "K čašníkovi, k tvojej mame, k cudziemu."
+        ]
+      },
+      "es": {
+        "titre": "8. Muestra cariño.",
+        "paragraphes": [
+          "Un abrazo, una nota, una mano en tu brazo.",
+          "**Te sientes querido.**",
+          "**9. Es amable con todos.**",
+          "El camarero, tu madre, un desconocido."
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "10. She wants to grow together.",
+        "paragraphes": [
+          "Common goals. She wants you to succeed.",
+          "**She doesn't slow you down.**\n**She lifts you up.**"
+        ]
+      },
+      "el": {
+        "titre": "10. Θέλει να εξελιχθείτε μαζί.",
+        "paragraphes": [
+          "Κοινοί στόχοι. Θέλει να πετύχεις.",
+          "**Δεν σε φρενάρει. Σε ανεβάζει.**"
+        ]
+      },
+      "es-419": {
+        "titre": "10. Quiere crecer contigo.",
+        "paragraphes": [
+          "Metas en común. Quiere que triunfes.",
+          "**No te frena. Te impulsa.**"
+        ]
+      },
+      "it": {
+        "titre": "10. Vuole crescere insieme.",
+        "paragraphes": [
+          "Obiettivi comuni. Vuole che tu abbia successo.",
+          "**Non ti frena. Ti spinge in alto.**"
+        ]
+      },
+      "hu": {
+        "titre": "10. Együtt akar fejlődni.",
+        "paragraphes": [
+          "Közös célok. Azt akarja, hogy sikerülj.",
+          "**Nem fékez. Felemel.**"
+        ]
+      },
+      "sr": {
+        "titre": "10. Želi da rastete zajedno.",
+        "paragraphes": [
+          "Zajednički ciljevi. Želi da uspeš.",
+          "**Ne koči te. Podiže te.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "10. Ela quer crescer junto.",
+        "paragraphes": [
+          "Metas em comum. Ela quer que você vença.",
+          "**Ela não te atrasa. Ela te levanta.**"
+        ]
+      },
+      "sk": {
+        "titre": "10. Chce rásť spolu s tebou.",
+        "paragraphes": [
+          "Spoločné ciele. Chce, aby si uspel.",
+          "**Nebrzdí ťa. Dvíha ťa.**"
+        ]
+      },
+      "es": {
+        "titre": "10. Quiere crecer contigo.",
+        "paragraphes": [
+          "Metas en común. Quiere que triunfes.",
+          "**No te frena. Te impulsa.**"
+        ]
+      }
+    },
+    {
+      "type": "conseil",
+      "en": {
+        "titre": "The rule underneath all of it",
+        "paragraphes": [
+          "Green flags don't shout.\nThey show up every day.",
+          "**Find her. Then be her green flag too.**"
+        ]
+      },
+      "el": {
+        "titre": "Ο κανόνας πίσω από όλα",
+        "paragraphes": [
+          "Τα καλά σημάδια δεν φωνάζουν. Φαίνονται κάθε μέρα.",
+          "**Βρες την. Και γίνε κι εσύ το δικό της καλό σημάδι.**"
+        ]
+      },
+      "es-419": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Las banderas verdes no gritan. Aparecen cada día.",
+          "**Encuéntrala. Y sé tú también su bandera verde.**"
+        ]
+      },
+      "it": {
+        "titre": "La regola dietro a tutto",
+        "paragraphes": [
+          "Le green flag non urlano. Si vedono ogni giorno.",
+          "**Trovala. E sii anche tu la sua green flag.**"
+        ]
+      },
+      "hu": {
+        "titre": "A szabály mindezek mögött",
+        "paragraphes": [
+          "A zöld zászlók nem kiabálnak. Minden nap ott vannak.",
+          "**Találd meg. És légy te is az ő zöld zászlója.**"
+        ]
+      },
+      "sr": {
+        "titre": "Pravilo iza svega",
+        "paragraphes": [
+          "Zelene zastavice ne viču. Vide se svaki dan.",
+          "**Nađi je. I budi i ti njena zelena zastavica.**"
+        ]
+      },
+      "pt-BR": {
+        "titre": "A regra por trás de tudo",
+        "paragraphes": [
+          "Green flags não gritam. Aparecem todo dia.",
+          "**Encontre ela. E seja o green flag dela também.**"
+        ]
+      },
+      "sk": {
+        "titre": "Pravidlo za tým všetkým",
+        "paragraphes": [
+          "Zelené vlajky nekričia. Ukazujú sa každý deň.",
+          "**Nájdi ju. A buď aj ty jej zelenou vlajkou.**"
+        ]
+      },
+      "es": {
+        "titre": "La regla detrás de todo",
+        "paragraphes": [
+          "Las banderas verdes no gritan. Aparecen cada día.",
+          "**Encuéntrala. Y sé tú también su bandera verde.**"
+        ]
+      }
+    },
+    {
+      "type": "suivre",
+      "en": {
+        "gras": "Follow",
+        "suite": "what's next."
+      },
+      "el": {
+        "gras": "Ακολούθησε",
+        "milieu": " για να μη χάσεις",
+        "suite": "τι έρχεται μετά."
+      },
+      "es-419": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      },
+      "it": {
+        "gras": "Seguimi",
+        "milieu": " per non perderti",
+        "suite": "il prossimo."
+      },
+      "hu": {
+        "gras": "Kövess,",
+        "milieu": " hogy ne maradj le",
+        "suite": "a következőről."
+      },
+      "sr": {
+        "gras": "Zaprati",
+        "milieu": " da ne propustiš",
+        "suite": "šta sledi."
+      },
+      "pt-BR": {
+        "gras": "Me siga",
+        "milieu": " para não perder",
+        "suite": "o que vem por aí."
+      },
+      "sk": {
+        "gras": "Sleduj ma,",
+        "milieu": " nech ti neujde",
+        "suite": "ďalšia časť."
+      },
+      "es": {
+        "gras": "Sígueme",
+        "milieu": " para no perderte",
+        "suite": "lo que viene."
+      }
+    }
+  ]
+}

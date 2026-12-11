@@ -1,0 +1,548 @@
+{
+ "id": "nh-020",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+  "vues": 103700,
+  "publie_le": "2026-10-17",
+  "accroche": "how to rewire your brain to enjoy hard things again (neuroscience approved)"
+ },
+ "titre": {
+  "en": "how to rewire your brain to enjoy hard things again (neuroscience approved)",
+  "hu": "hogyan programozd át az agyad, hogy újra élvezd a nehéz dolgokat (az idegtudomány szerint)",
+  "sr": "kako da preprogramiraš mozak da opet uživaš u teškim stvarima (potvrđeno neuronaukom)",
+  "it": "come riprogrammare il cervello per goderti di nuovo le cose difficili (approvato dalle neuroscienze)",
+  "ro": "cum să-ți reprogramezi creierul ca să te bucuri iar de lucrurile grele (aprobat de neuroștiință)",
+  "pt-BR": "como reprogramar seu cérebro pra curtir coisas difíceis de novo (aprovado pela neurociência)",
+  "tr": "beynini zor şeylerden yeniden keyif alacak şekilde programla (nörobilim onaylı)"
+ },
+ "legendes": {
+  "en": "hard things get easier when the easy ones get harder. save this.\n\n#selfimprovement #screentime #dopamine #discipline #lockedin",
+  "hu": "a nehéz dolgok könnyebbek lesznek, ha a könnyűek nehezebbek. mentsd el.\n\n#önfejlesztés #képernyőidő #dopamin #fegyelem #fókusz",
+  "sr": "teške stvari postaju lakše kad lake postanu teže. sačuvaj ovo.\n\n#samorazvoj #vremeekrana #dopamin #disciplina #fokus",
+  "it": "le cose difficili diventano più facili quando quelle facili diventano difficili. salvalo.\n\n#crescitapersonale #tempodischermo #dopamina #disciplina #focus",
+  "ro": "lucrurile grele devin mai ușoare când cele ușoare devin mai grele. salvează asta.\n\n#dezvoltarepersonala #timpecran #dopamina #disciplina #focus",
+  "pt-BR": "as coisas difíceis ficam mais fáceis quando as fáceis ficam mais difíceis. salva isso.\n\n#autodesenvolvimento #tempodetela #dopamina #disciplina #foco",
+  "tr": "kolay şeyler zorlaşınca zor şeyler kolaylaşır. bunu kaydet.\n\n#kişiselgelişim #ekransüresi #dopamin #disiplin #odak"
+ },
+ "musique": {
+  "titre": "deftones",
+  "url": "https://www.tiktok.com/music/deftones-7373989994559556385"
+ },
+ "images": {
+  "images/source/7697719517576842510/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 1
+  },
+  "images/source/7697719517576842510/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 2
+  },
+  "images/source/7697719517576842510/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 3
+  },
+  "images/source/7697719517576842510/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 4
+  },
+  "images/source/7697719517576842510/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 5
+  },
+  "images/source/7697719517576842510/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@jeniiii0214/photo/7697719517576842510",
+   "slide": 6
+  },
+  "images/banque/homme-terrasse-rue.jpg": {
+   "source": "banque",
+   "banque": "00d25da2-2a69-4189-a5c0-d49cbf65b8f3"
+  },
+  "images/banque/homme-the-gilet.jpg": {
+   "source": "banque",
+   "banque": "04638dec-c5a4-41d8-a3dd-6a4cf9b60320"
+  },
+  "images/banque/homme-capuche-ordi.jpg": {
+   "source": "banque",
+   "banque": "0161939d-f214-4931-bd7b-546e8d1a9552"
+  }
+ },
+ "notes": "Remake d'un post prouvé de la liste : @jeniiii0214, « how to rewire your brain to enjoy hard things again » (103,7 k vues, 17/10), le premier de la liste du 11/12. SANS IA : ses 6 slides au pixel près, ses textes réécrits (titres à gauche, mots soulignés gardés) dans les 7 langues. Label genre homme : ses photos de femmes (couverture, slides 2 et 4) remplacées par des photos d'hommes de la banque (00d25da2, 04638dec, 0161939d) ; la main qui écrit (slide 3) et les mains sur le tour de potier (slide 6) gardées. Sa slide 5 (Brainmaxx, capture et nom) devient la slide Sophia : logo et nom, phrase vraie (une leçon courte, écrite par des profs, un quiz après chaque leçon, dix minutes par jour).",
+ "slides": [
+  {
+   "image": "images/source/7697719517576842510/1.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      70,
+      236,
+      960,
+      180
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      92,
+      416,
+      746,
+      566
+     ],
+     "src": "images/banque/homme-terrasse-rue.jpg"
+    },
+    {
+     "id": "p",
+     "type": "petit",
+     "taille": 38,
+     "box": [
+      380,
+      1000,
+      470,
+      72
+     ]
+    }
+   ],
+   "en": {
+    "t": "how to rewire your brain to\n_enjoy hard things_ again",
+    "p": "(neuroscience approved)"
+   },
+   "hu": {
+    "t": "hogyan programozd át az agyad, hogy _újra élvezd a nehéz dolgokat_",
+    "p": "(az idegtudomány szerint)"
+   },
+   "sr": {
+    "t": "kako da preprogramiraš mozak da _opet uživaš u teškim stvarima_",
+    "p": "(potvrđeno neuronaukom)"
+   },
+   "it": {
+    "t": "come riprogrammare il cervello per _goderti di nuovo le cose difficili_",
+    "p": "(approvato dalle neuroscienze)"
+   },
+   "ro": {
+    "t": "cum să-ți reprogramezi creierul ca să _te bucuri iar de lucrurile grele_",
+    "p": "(aprobat de neuroștiință)"
+   },
+   "pt-BR": {
+    "t": "como reprogramar seu cérebro pra _curtir coisas difíceis_ de novo",
+    "p": "(aprovado pela neurociência)"
+   },
+   "tr": {
+    "t": "beynini _zor şeylerden yeniden keyif alacak_ şekilde programla",
+    "p": "(nörobilim onaylı)"
+   }
+  },
+  {
+   "image": "images/source/7697719517576842510/2.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      440,
+      560,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      596,
+      440,
+      440,
+      626
+     ],
+     "src": "images/banque/homme-the-gilet.jpg"
+    }
+   ],
+   "en": {
+    "t": "1. keep the _first hour_ quiet",
+    "s": "no phone, no podcast, no music while you get ready",
+    "c": "your brain starts the day at a calmer baseline, so slow things stop feeling _so painfully boring_"
+   },
+   "hu": {
+    "t": "1. legyen _csendes az első óra_",
+    "s": "se telefon, se podcast, se zene, amíg készülődsz",
+    "c": "az agyad nyugodtabban indítja a napot, így a lassú dolgok már nem _olyan kínzóan unalmasak_"
+   },
+   "sr": {
+    "t": "1. neka _prvi sat_ bude tih",
+    "s": "bez telefona, podkasta i muzike dok se spremaš",
+    "c": "mozak počinje dan smirenije, pa spore stvari više nisu _toliko bolno dosadne_"
+   },
+   "it": {
+    "t": "1. tieni _la prima ora_ in silenzio",
+    "s": "niente telefono, podcast o musica mentre ti prepari",
+    "c": "il cervello parte da una base più calma, così le cose lente non sono più _così noiose_"
+   },
+   "ro": {
+    "t": "1. păstrează _prima oră_ liniștită",
+    "s": "fără telefon, podcast sau muzică cât te pregătești",
+    "c": "creierul pornește ziua mai liniștit, așa că lucrurile lente nu mai par _atât de plictisitoare_"
+   },
+   "pt-BR": {
+    "t": "1. deixe a _primeira hora_ em silêncio",
+    "s": "sem celular, podcast ou música enquanto se arruma",
+    "c": "seu cérebro começa o dia mais calmo, e as coisas lentas param de parecer _tão chatas_"
+   },
+   "tr": {
+    "t": "1. _ilk saati_ sessiz geçir",
+    "s": "hazırlanırken telefon, podcast ya da müzik yok",
+    "c": "beynin güne daha sakin başlar, yavaş şeyler artık _o kadar sıkıcı_ gelmez"
+   }
+  },
+  {
+   "image": "images/source/7697719517576842510/3.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      616,
+      488,
+      444,
+      320
+     ]
+    }
+   ],
+   "en": {
+    "t": "2. start _badly_ on purpose",
+    "s": "tell yourself it's only 5 minutes, and that it's allowed to be bad",
+    "c": "starting is the hardest part. once you're in it, your brain _wants to finish_"
+   },
+   "hu": {
+    "t": "2. kezdd _rosszul_, szándékosan",
+    "s": "mondd magadnak, hogy csak 5 perc, és lehet rossz is",
+    "c": "a kezdés a legnehezebb. ha már benne vagy, az agyad _be akarja fejezni_"
+   },
+   "sr": {
+    "t": "2. počni _loše_, namerno",
+    "s": "reci sebi da je samo 5 minuta i da sme da bude loše",
+    "c": "početak je najteži. kad uđeš u to, mozak _želi da završi_"
+   },
+   "it": {
+    "t": "2. inizia _male_ apposta",
+    "s": "diciti che sono solo 5 minuti e che può venire male",
+    "c": "iniziare è la parte più dura. una volta dentro, il cervello _vuole finire_"
+   },
+   "ro": {
+    "t": "2. începe _prost_, intenționat",
+    "s": "spune-ți că sunt doar 5 minute și că are voie să iasă prost",
+    "c": "începutul e cel mai greu. odată intrat, creierul _vrea să termine_"
+   },
+   "pt-BR": {
+    "t": "2. comece _mal_ de propósito",
+    "s": "diga a si mesmo que são só 5 minutos e que pode ficar ruim",
+    "c": "começar é a parte mais difícil. depois que você entra, o cérebro _quer terminar_"
+   },
+   "tr": {
+    "t": "2. bilerek _kötü_ başla",
+    "s": "kendine sadece 5 dakika olduğunu ve kötü olabileceğini söyle",
+    "c": "başlamak en zor kısım. bir kez içine girince beynin _bitirmek ister_"
+   }
+  },
+  {
+   "image": "images/source/7697719517576842510/4.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      175
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      410,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      560,
+      500,
+      300
+     ]
+    },
+    {
+     "id": "i",
+     "type": "image",
+     "box": [
+      590,
+      560,
+      452,
+      626
+     ],
+     "src": "images/banque/homme-capuche-ordi.jpg"
+    }
+   ],
+   "en": {
+    "t": "3. make easy dopamine\n_harder to reach_",
+    "s": "log out of the apps you open on autopilot. leave your phone in another room while you work",
+    "c": "when the easy option takes effort, the hard one _stops losing_ every time"
+   },
+   "hu": {
+    "t": "3. tedd _nehezebben elérhetővé_\na könnyű dopamint",
+    "s": "jelentkezz ki az appokból, amiket gépiesen nyitsz meg. munka közben a telefon legyen másik szobában",
+    "c": "ha a könnyű út is erőfeszítés, a nehéz _már nem veszít_ mindig"
+   },
+   "sr": {
+    "t": "3. neka lak dopamin bude\n_teže dostupan_",
+    "s": "odjavi se sa aplikacija koje otvaraš automatski. dok radiš, telefon neka bude u drugoj sobi",
+    "c": "kad lak izbor traži trud, težak _prestaje da gubi_ svaki put"
+   },
+   "it": {
+    "t": "3. rendi la dopamina facile\n_più difficile da raggiungere_",
+    "s": "esci dalle app che apri in automatico. mentre lavori, lascia il telefono in un'altra stanza",
+    "c": "quando l'opzione facile richiede fatica, quella difficile _smette di perdere_ ogni volta"
+   },
+   "ro": {
+    "t": "3. fă dopamina ușoară\n_mai greu de atins_",
+    "s": "deconectează-te din aplicațiile pe care le deschizi pe pilot automat. cât lucrezi, lasă telefonul în altă cameră",
+    "c": "când varianta ușoară cere efort, cea grea _nu mai pierde_ de fiecare dată"
+   },
+   "pt-BR": {
+    "t": "3. deixe a dopamina fácil\n_mais difícil de alcançar_",
+    "s": "saia dos apps que você abre no automático. enquanto trabalha, deixe o celular em outro cômodo",
+    "c": "quando a opção fácil dá trabalho, a difícil _para de perder_ toda vez"
+   },
+   "tr": {
+    "t": "3. kolay dopamine\n_ulaşmayı zorlaştır_",
+    "s": "otomatik açtığın uygulamalardan çıkış yap. çalışırken telefonunu başka odada bırak",
+    "c": "kolay seçenek çaba isteyince, zor olan _her seferinde kaybetmez_"
+   }
+  },
+  {
+   "image": "images/source/7697719517576842510/5.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      175
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      410,
+      1030,
+      120
+     ]
+    },
+    {
+     "id": "s2",
+     "type": "sophia",
+     "box": [
+      38,
+      560,
+      476,
+      626
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      520,
+      560,
+      520,
+      600
+     ]
+    }
+   ],
+   "en": {
+    "t": "4. keep your screen time\n_under 2 hours_",
+    "s": "every scroll is a reward for zero effort, so anything that takes effort starts to feel _unbearable_ next to it",
+    "c": "i swapped my last scroll of the night for one short lesson on the Sophia app: history, philosophy, science, written by teachers, with a quiz after each one\n\nten minutes a day and hard things feel _normal again_"
+   },
+   "hu": {
+    "t": "4. tartsd a képernyőidőt\n_2 óra alatt_",
+    "s": "minden görgetés jutalom nulla erőfeszítésért, így mellette minden, ami erőfeszítés, _elviselhetetlennek_ tűnik",
+    "c": "az esti utolsó görgetést lecseréltem egy rövid leckére a Sophia alkalmazásban: történelem, filozófia, tudomány, tanárok írják, mindegyik után egy kvíz\n\nnapi tíz perc, és a nehéz dolgok _újra normálisak_"
+   },
+   "sr": {
+    "t": "4. drži vreme pred ekranom\n_ispod 2 sata_",
+    "s": "svaki skrol je nagrada za nula truda, pa sve što traži trud pored njega deluje _nepodnošljivo_",
+    "c": "poslednji skrol uveče zamenio sam jednom kratkom lekcijom u aplikaciji Sophia: istorija, filozofija, nauka, pišu ih profesori, sa kvizom posle svake\n\ndeset minuta dnevno i teške stvari su _opet normalne_"
+   },
+   "it": {
+    "t": "4. tieni il tempo davanti allo schermo\n_sotto le 2 ore_",
+    "s": "ogni scroll è una ricompensa a sforzo zero, così tutto ciò che richiede fatica sembra _insopportabile_",
+    "c": "ho sostituito l'ultimo scroll della sera con una lezione breve sull'app Sophia: storia, filosofia, scienze, scritte da professori, con un quiz dopo ognuna\n\ndieci minuti al giorno e le cose difficili sono _di nuovo normali_"
+   },
+   "ro": {
+    "t": "4. ține timpul pe ecran\n_sub 2 ore_",
+    "s": "fiecare scroll e o recompensă fără efort, așa că orice cere efort pare _insuportabil_ pe lângă el",
+    "c": "am înlocuit ultimul scroll de seară cu o lecție scurtă în aplicația Sophia: istorie, filozofie, științe, scrise de profesori, cu un quiz după fiecare\n\nzece minute pe zi și lucrurile grele par _iar normale_"
+   },
+   "pt-BR": {
+    "t": "4. mantenha seu tempo de tela\n_abaixo de 2 horas_",
+    "s": "cada rolagem é uma recompensa sem esforço, então tudo que exige esforço parece _insuportável_ do lado dela",
+    "c": "troquei a última rolagem da noite por uma lição curta no app Sophia: história, filosofia, ciências, escritas por professores, com um quiz depois de cada uma\n\ndez minutos por dia e as coisas difíceis parecem _normais de novo_"
+   },
+   "tr": {
+    "t": "4. ekran süreni\n_2 saatin altında_ tut",
+    "s": "her kaydırma sıfır çabaya bir ödül, bu yüzden çaba isteyen her şey yanında _dayanılmaz_ gelir",
+    "c": "gecenin son kaydırmasını Sophia uygulamasında kısa bir dersle değiştirdim: tarih, felsefe, bilim, öğretmenlerin yazdığı dersler, her birinin ardından bir test\n\ngünde on dakika ve zor şeyler _yeniden normal_ geliyor"
+   }
+  },
+  {
+   "image": "images/source/7697719517576842510/6.jpg",
+   "zones": [
+    {
+     "id": "t",
+     "type": "titre",
+     "align": "gauche",
+     "taille": 58,
+     "box": [
+      28,
+      236,
+      1030,
+      104
+     ]
+    },
+    {
+     "id": "s",
+     "type": "texte",
+     "taille": 38,
+     "box": [
+      28,
+      340,
+      1030,
+      110
+     ]
+    },
+    {
+     "id": "c",
+     "type": "texte",
+     "taille": 37,
+     "box": [
+      28,
+      488,
+      460,
+      320
+     ]
+    }
+   ],
+   "en": {
+    "t": "5. _finish_ what you start",
+    "s": "a half read book, a half done project. your brain learns that hard things are something _you quit_",
+    "c": "finish small things and it learns the opposite. the reward at the end is _the whole point_"
+   },
+   "hu": {
+    "t": "5. _fejezd be_, amit elkezdtél",
+    "s": "egy félig olvasott könyv, egy félkész projekt. az agyad megtanulja, hogy a nehéz dolgokat _feladod_",
+    "c": "fejezz be kis dolgokat, és az ellenkezőjét tanulja meg. a jutalom a végén _a lényeg_"
+   },
+   "sr": {
+    "t": "5. _završi_ ono što započneš",
+    "s": "napola pročitana knjiga, napola gotov projekat. mozak uči da su teške stvari nešto od čega _odustaješ_",
+    "c": "završavaj male stvari i naučiće suprotno. nagrada na kraju je _cela poenta_"
+   },
+   "it": {
+    "t": "5. _finisci_ quello che inizi",
+    "s": "un libro letto a metà, un progetto fatto a metà. il cervello impara che le cose difficili _si mollano_",
+    "c": "finisci le cose piccole e imparerà il contrario. la ricompensa alla fine è _il punto di tutto_"
+   },
+   "ro": {
+    "t": "5. _termină_ ce începi",
+    "s": "o carte citită pe jumătate, un proiect făcut pe jumătate. creierul învață că lucrurile grele _se abandonează_",
+    "c": "termină lucruri mici și va învăța opusul. recompensa de la final e _tot rostul_"
+   },
+   "pt-BR": {
+    "t": "5. _termine_ o que você começa",
+    "s": "um livro lido pela metade, um projeto pela metade. seu cérebro aprende que coisa difícil _a gente larga_",
+    "c": "termine coisas pequenas e ele aprende o contrário. a recompensa no final é _o ponto todo_"
+   },
+   "tr": {
+    "t": "5. başladığını _bitir_",
+    "s": "yarım okunmuş bir kitap, yarım kalmış bir proje. beynin zor şeylerin _bırakılan şeyler_ olduğunu öğrenir",
+    "c": "küçük şeyleri bitir, tersini öğrensin. sondaki ödül _asıl mesele_"
+   }
+  }
+ ]
+}

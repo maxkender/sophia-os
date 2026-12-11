@@ -1,3 +1,5 @@
+Transfert vers un autre compte Claude : suis pods/TRANSFERT.md (ta routine est dans ROUTINE-QUOTIDIENNE.md).
+
 # Agent du pod 6 — Remakes @mentalapp (Sophia)
 
 > **Relancé pour Sophia le 15/11** (demande d'Adrien, migration 0723), en
@@ -30,6 +32,11 @@ Le label est 100 % podz : il ne doit pas servir chaque jour le même post tradui
   - C'est le compte marketing de **Journey: Screen Time Control**, une appli d'écran.
   - Son style depuis le **16/09** : des tier lists « mentalmaxxing » de 2 slides, plus quelques comparatifs et guides en 3 ou 4 slides.
   - Les visuels : fond gris-vert uni, police très fine, images détourées, format 4:5 (1080 × 1350).
+- **Le 2e compte modèle : [@motivationwithbasalt](https://www.tiktok.com/@motivationwithbasalt)** (en anglais, ajouté sur la page du label). **Ses posts qui ont marché sont à refaire, comme ceux de @mentalapp** : 113 dans « Posts prouvés à refaire » le 8/12, dont 34 à 10 k ou plus (son plus vu : 119,3 k, une tier list « mental toughness », le 31/10).
+  - **Son format est le tien** : des tier lists (« Testosterone / tier list / rocky edition / ranked by studies, not by gym bros », un personnage détouré, l'échelle S+ → A → B → C → F) sur fond gris-vert clair, en police très fine. Ses sujets : le mental, le sommeil, la testostérone, la force, la longévité, le cœur, le looksmaxxing, l'aisance sociale. Sa couverture fait peut-être 1080 × 1440 : vérifie que ton rendu la cadre bien.
+  - Ses hashtags finissent par #basalt : c'est le compte d'une appli. **Son appli devient l'élément Sophia**, comme celle de @mentalapp ; jamais Basalt, jamais son @, ni « check bio ».
+  - Un classement médical (hormones, compléments, insomnie) se vérifie avant d'être repris ; au moindre doute, passe au post suivant et dis-le dans ton compte rendu.
+  - **Ses posts** : `npm run releve -- --compte motivationwithbasalt` (ses derniers posts) ou `npm run releve -- --urls <lien1>,<lien2>` (ceux de ta liste, au prix de quelques items). Ils entrent dans `sources/manifeste.json` sous leur lien.
 - **Ton travail** : refaire ses posts **à l'identique**, avec **l'élément Sophia** à la place de leur appli, et écrire des **tier lists originales** dans son style.
 - **Langues** : **en, fr, de, it, tr, pt-BR, pl, hu, es** (décisions d'Adrien du 15/11 relayées par la coordination BLEO ; `LANGUES` dans `atelier/api.ts`). Un compte par langue sur le label. Chaque nouvelle tier list se livre dans les 9 langues ; si une langue pose un problème de mise en page ou de traduction, le dire plutôt que livrer approximatif.
 - **Source de vérité** : l'agent de coordination BLEO (consigne d'Adrien du 15/11). Ses messages valent décision pour ce pod.
@@ -73,7 +80,7 @@ Lance `npm install` une fois par session.
 | Commande | Effet |
 | --- | --- |
 | `npm run boite` | La journée (BLEO, voie 2, `pods/ROUTINE.md` §5) : langues à livrer, rythme calculé par l'OS, familles gagnantes à décliner, full tests du jour. Demande `POD_JETON`. |
-| `npm run releve` | Relève en direct (Apify) les posts de @mentalapp depuis le 16/09.<br>Met à jour `sources/manifeste.json` (vues, enregistrements) et télécharge les slides des nouveaux posts.<br>Liste les posts à refaire, dans l'ordre. Budget : 1 $ par semaine glissante. |
+| `npm run releve` | Relève en direct (Apify) les posts de @mentalapp depuis le 16/09 ; `-- --compte motivationwithbasalt` : ceux de ton 2e compte modèle ; `-- --urls <lien1>,<lien2>` : seulement ces posts.<br>Met à jour `sources/manifeste.json` (vues, enregistrements) et télécharge les slides des nouveaux posts.<br>Liste les posts à refaire, dans l'ordre. Budget : 1 $ par semaine glissante. |
 | `npm run geometrie -- <id>` | Lit les textes de chaque slide : blocs `t1`, `t2`… avec leurs boîtes exactes.<br>Écrit les images annotées `sortie/geometrie/<id>/<n>.png` et le squelette `posts/<id>.json`.<br>`--maj` met à jour la géométrie en gardant tes textes ; `--refaire` repart de zéro. |
 | `npm run rendu -- <id>` | Rend chaque langue dans `sortie/<id>/<langue>/<n>.jpg` (JPEG sans métadonnées).<br>Signale ce qui déborde (⚠). |
 | `npm run apercu -- <id>` | Fait la planche de relecture : source, puis une rangée par langue (`sortie/apercus/<id>.jpg`). |
@@ -142,6 +149,41 @@ l'OS sur les comptes du label (rien à livrer tant que le label n'a pas de
 compte), les familles gagnantes d'abord. Ta livraison normale, en anglais :
 une tier list déjà faite relivrée avec l'élément Sophia (ordre de la mission),
 puis, la liste finie, une tier list neuve.
+
+## Ce que la routine a appris
+
+- **09/12 (nouveau compte Claude)** :
+  - **Les slides ne se téléchargent plus depuis le CDN de TikTok** (refusé par le proxy, 403) : `releve` demande maintenant à Apify de garder les slides (`shouldDownloadSlideshowImages: true`) et les lit sur api.apify.com. Sur une machine neuve, `sources/<id>/` est vide : relève par `--urls` seulement les posts dont tes originaux du jour recadrent les images (`grep '"src"' originaux/<id>.json`), quelques centimes.
+  - **Langues bg, nl, lt, sv préparées** (légende de l'élément Sophia dans `atelier/app.ts`, ajoutées à `LANGUES`). Inter Tight couvre le cyrillique. Les textes se traduisent original par original, au rattrapage.
+  - **La mesure des textes sous-estimait le cyrillique et le grec** (`actualBoundingBox` donne 124 px pour une ligne de 212 px) : la légende Sophia débordait de la case. `largeur()` d'`atelier/original.ts` prend maintenant l'avance quand la boîte est trop petite (rien ne change en alphabet latin). `atelier/rendu.ts` (remakes) et `carrousel.ts` ont encore l'ancienne mesure : à corriger avant un remake en bg ou en el.
+  - **Le guichet refuse une déclinaison de la même famille qu'un rattrapage du jour** (`accroche_voisine`) : regarde les rattrapages avant de choisir la ligne de la boîte. mm-o139 (G2 de « Dopamine detox moves pt2 ») est prêt, à déposer un autre jour.
+  - **Remakes cachés** : `npm run boite` n'affichait aucun « Posts prouvés à refaire », mais le guichet refusait les full tests (`remakes_a_faire`, 137 posts) ; réparé le jour même (migration 1031). mm-o138 (full test « Phone habits, ranked from best to worst ») est prêt, à déposer quand les full tests rouvrent.
+  - Couvertures : un recadrage peut emporter un bout de texte ou un point de la slide source, et une couverture ne doit pas reprendre l'image d'une case du même deck. Regarde chaque couverture.
+
+## Les carrousels de @motivationwithbasalt (mode du 09/12)
+
+Ses posts prouvés sont des carrousels de 7 slides en 1080 × 1440 : la couverture, puis une case par slide (pastille du rang, titre, photo, un paragraphe avec un passage en gras, la référence de l'étude en gris), et la dernière slide (S+) montre le widget de leur appli, « Basalt keeps it going, N in a row », « i use Basalt for this » et la carte de l'appli. Demande du chef des podz (Adrien, 09/12) : les refaire tous, dans l'ordre de la boîte, avec l'élément Sophia au milieu. Pilote : 7710679242614377750 (« Talking to people tier list »), déposé le 09/12 en en, fr, de, es, pt-BR.
+
+1. `npm run releve -- --urls <lien>` puis `npm run geometrie -- <id>` ; regarde les images annotées.
+2. Dans `posts/<id>.json` : tous les blocs en `garder` (pastilles, références, marques dans les photos), puis `traduire` pour le titre et le paragraphe de chaque slide. Le gras s'écrit `**…**` dans les textes ; `en` reste sans astérisques. Un paragraphe détecté en morceaux (le gras à part) : le bloc principal porte les lignes, les morceaux passent en `effacer`, et si sa taille sort trop petite, mesure ses lignes sur les pixels et corrige `lignes`.
+3. **La slide Sophia** : une slide insérée, `{ "position": 4.5, "source": 4, … }` (le fond et les blocs de la slide 4 copiés), son titre traduit (« Learning before scrolling »), sa référence en `effacer`, et `app` = `{ "position": 4.5, "icone": <boîte de la photo>, "legende": "<id du paragraphe>" }` : l'icône Sophia à la place de la photo, la légende fixe d'`atelier/app.ts` dessous. `npm run livrer` renumérote les slides 1 … n (la slide 4.5 part en 5e, marquée `position_sophia`).
+4. **La dernière slide** : des blocs posés à la main. `effacer` en bandes de 40 px (pas une seule grande boîte : l'effacement déborde de 45 % de la hauteur d'une ligne) sur le widget, son ombre comprise, et sur le bas (« i use … for this » et la carte) ; le paragraphe réécrit sans l'appli ni la série (« What actually made me better with people is meditating, every single day. »), recentré, avec `"taille"` imposée ; les lignes d'affirmation de la liste réécrites à leur place (gras compris), les références gardées.
+5. Vérifie chaque étude citée avant de reprendre le post (un classement médical au moindre doute : passe au suivant et dis-le). Le 09/12 : passés au profit du pilote, 7709998505464450326 (testostérone, 9 études hormonales) et 7702898551335947542 (tolérance à la douleur, ibuprofène) ; ils restent à vérifier et à refaire.
+6. Le lien du manifeste doit être en `/photo/` (Apify rend parfois `/video/`).
+7. **Refaits** : 7710679242614377750 (« Talking to people », 09/12, en fr de es pt-BR), 7706661521455090966 (« Keeping old friends », 10/12, en it tr pl hu), 7703601380728081686 (« Getting smarter », 10/12, en fr de es pt-BR). Ils restent à livrer dans les autres langues (le rattrapage les commandera).
+8. **Passés** : 7710327151937064214 (« Happiness », 10/12) classe « Quitting social media » en F, avec une étude selon laquelle ceux qui arrêtent finissent plus seuls : ça contredit le bloqueur de Sophia, on ne le refait pas. Suivant possible : 7697190481624714518 (« Brainmaxxing things », 29,6 k), une tier list de 3 slides avec leur appli en S+, sur la slide 3.
+9. Mesure les lignes d'un paragraphe sur les pixels (bandes de pixels sombres dans la zone du texte) plutôt que de te fier à la détection : elle coupe les paragraphes au gras. Donne aussi aux paragraphes `"alignement": "centre"` et `"libre": [24, 1056]`. Sinon, un bloc hérite de l'espace étroit d'un morceau détecté.
+
+## @usefixate, 3e compte modèle (apparu le 11/12)
+
+Le compte d'une appli (Fixate), au fond beige. Ses posts prouvés sont de deux sortes :
+- **la tier list de 2 slides** (« tier list of Hobbies that make you smarter ») : notre format. Leur appli (« f. » avec « calendar app lock » ou « lock apps during work ») devient l'élément Sophia, et leur logo « fixate. » s'efface sur chaque slide. Le tableau se détecte mal (les légendes sont coupées sous les photos) : garde toutes les détections, pose les légendes à la main en mesurant leurs lignes sur les pixels (une bande par cellule), et donne aussi les étiquettes de rang. Pilote : 7716922865832054047, 11/12, en it tr pl hu ;
+- **le graphique 2×2** (« 31 dopamine hits, ranked », « 32 pointless skills ») : une trentaine de petites étiquettes sur deux axes, plus d'une centaine de détections. L'atelier n'a pas encore de mode pour ce format. À faire : poser chaque étiquette à la main, comme pour les légendes.
+- Un post sans leur appli ni élément de téléphone (« College majors ») n'a pas de place pour Sophia : passe-le.
+
+@motivationwithbasalt a aussi des tier lists de 3 slides (« Brainmaxxing things », 7697190481624714518, refaite le 11/12) : sa slide 3 explique le S+, avec une ligne pour leur appli. Cette ligne devient l'élément Sophia, et son texte devient vrai pour Sophia : « my socials stay locked until I’ve finished a lesson ».
+
+Couvertures à éviter (le recadrage emporte du texte) : 7692474077684059400/1, 7687779616861293831/1 [390,260,300,560], 7695071104116870407/1.
 
 ## Règles
 

@@ -13,7 +13,7 @@
 -- La signature change (un paramètre de plus) : l'ancienne est supprimée, sinon PostgREST ne saurait pas laquelle
 -- appeler. Les appels existants (2 ou 4 paramètres nommés) passent tels quels.
 --
--- ⏳ À appliquer (MCP) avant de mettre le front en ligne : il envoie `p_langue`, que l'ancienne signature ne connaît pas.
+-- ✅ Appliquée le 2026-12-11 (MCP).
 --
 -- Retour arrière : supprimer la fonction à 5 paramètres et remettre la définition de 0997 (+ style_profile, 1014).
 

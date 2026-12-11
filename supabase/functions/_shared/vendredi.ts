@@ -115,11 +115,13 @@ export interface Seuils {
    * le seuil ventre_mou_part est recalculé à chaque calcul sur la population (voir partVentreMou). Entre 0 et 1.
    */
   ventre_mou_quantile: number;
+  /** 11/12 (Max) : « il faut kill quelqu'un que si moins de 4 posts depuis le début de la semaine ». */
+  absent_posts_min: number;
 }
 
 export const SEUILS_DEFAUT: Seuils = {
   shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5,
-  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6, ventre_mou_quantile: 0.35,
+  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6, ventre_mou_quantile: 0.35, absent_posts_min: 4,
 };
 
 /**
@@ -239,6 +241,7 @@ export function lireSeuils(v: unknown): Seuils {
     shadowban_vues: n("shadowban_vues"), fidele_semaines: n("fidele_semaines"), ventre_mou_part: n("ventre_mou_part"),
     ventre_mou_posts_min: n("ventre_mou_posts_min"), moyenne_haute: n("moyenne_haute"), viral_vues: n("viral_vues"),
     ponctuel_posts: n("ponctuel_posts"),
+    absent_posts_min: n("absent_posts_min"),
     ventre_mou_quantile: Number(o.ventre_mou_quantile) > 0 && Number(o.ventre_mou_quantile) < 1
       ? Number(o.ventre_mou_quantile) : SEUILS_DEFAUT.ventre_mou_quantile,
   };
@@ -468,6 +471,10 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
           drapeaux: [...drapeaux, "liens_non_colles"],
         };
       }
+      // 11/12 (Max) : kill seulement sous 4 posts depuis le lundi (liens ou TikTok) ; au-dessus, la règle « absent »
+      // ne joue pas et le compte passe aux règles suivantes (rentabilité, ventre mou).
+      const postes = Math.max(e.faits_semaine, apify.posts_semaine);
+      if (postes >= s.absent_posts_min) return classerApresRegle(e, apify, lundi, s, rentab, drapeaux);
     }
     if (e.support_ouvert) {
       return { categorie: "pas_sur", decision: "keep", raison: `Règle « ${e.regle_ckd.regle} », mais une demande support est ouverte`, drapeaux };
@@ -475,6 +482,13 @@ function classerBrut(e: EntreeVendredi, apify: PreuveApify | null, lundi: string
     return { categorie: "regle_ckd", decision: "kill_pay", raison: raisonRegleCkd(e, apify), drapeaux };
   }
 
+  return classerApresRegle(e, apify, lundi, s, rentab, drapeaux);
+}
+
+/** Les règles après celles du samedi : rentabilité, ventre mou, sinon rien à signaler. */
+function classerApresRegle(
+  e: EntreeVendredi, _apify: PreuveApify | null, lundi: string, s: Seuils, rentab: Rentabilite, drapeaux: string[],
+): Classement {
   // g. Pas rentable (08/12, Max) : « si c'est le premier compte de la personne […] on le recreate ; si c'est le deuxième
   // compte qui est en dessous du seuil, là on va vraiment le kill ». Jamais exécuté sans Max.
   const cher = pasRentable(e, rentab, lundi);

@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import type * as React from "react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { Proposition } from "./propositions";
@@ -23,9 +24,9 @@ const tweet = (o: Partial<TweetVeille>): TweetVeille => ({
   creeLe: "2026-12-08T08:00:00Z", ...o,
 });
 const actions: ActionsProposition = { onPasser: vi.fn(), onDecider: vi.fn(), onRefuserLot: vi.fn() };
-const rendre = (propositions: Proposition[]) => render(
+const rendre = (propositions: Proposition[], o: Partial<React.ComponentProps<typeof VuePropositions>> = {}) => render(
   <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
-    <VuePropositions propositions={propositions} recherche="" section="" sectionDe={() => "sophia"} handlesBible={new Set()} actions={actions} occupes={new Set()} />
+    <VuePropositions propositions={propositions} recherche="" section="" sectionDe={() => "sophia"} handlesBible={new Set()} actions={actions} occupes={new Set()} {...o} />
   </QueryClientProvider>,
 );
 
@@ -83,5 +84,31 @@ describe("onglet « Propositions » : fiche de style et Twitter", () => {
     rendre([]);
     fireEvent.click(await screen.findByRole("button", { name: /Twitter 0/ }));
     expect(screen.getByText("Aucun tweet pour l'instant.")).toBeInTheDocument();
+  });
+
+  it("11/12 : Sorties → Plus tard ne montre que les cartes mises de côté, sans Twitter ; « Idées → Autre » et le titre du label", () => {
+    const onIdeesAutre = vi.fn();
+    const onOuvrirLabel = vi.fn();
+    const ps = [
+      proposition({ id: "a", handle: "a.decider", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null }),
+      proposition({ id: "b", handle: "de.cote", statut: "plus_tard", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null }),
+    ];
+    const { unmount } = rendre(ps, { mise: "plus_tard", actions: { ...actions, onIdeesAutre, onOuvrirLabel } });
+    expect(screen.queryByRole("group", { name: /comptes ou tweets/ })).toBeNull();
+    expect([...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition)).toEqual(["de.cote"]);
+    expect(screen.getByTestId("propositions-en-bref")).toHaveTextContent("1 proposition mise à plus tard");
+    const tuile = document.querySelector<HTMLElement>('[data-proposition="de.cote"]')!;
+    fireEvent.click(within(tuile).getByRole("button", { name: "Idées → Autre" }));
+    expect(onIdeesAutre).toHaveBeenCalledWith(expect.objectContaining({ id: "b" }));
+    fireEvent.click(screen.getByRole("button", { name: "smart_girl" }));
+    expect(onOuvrirLabel).toHaveBeenCalledWith("L1");
+    unmount();
+
+    // À décider : sans bloc « Autre » dans les Idées, pas de bouton ; sans fiche à ouvrir, le titre reste un texte.
+    rendre(ps);
+    expect(screen.getByRole("group", { name: /comptes ou tweets/ })).toHaveTextContent("Comptes TikTok 1");
+    expect([...document.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition)).toEqual(["a.decider"]);
+    expect(screen.queryByRole("button", { name: "Idées → Autre" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "smart_girl" })).toBeNull();
   });
 });

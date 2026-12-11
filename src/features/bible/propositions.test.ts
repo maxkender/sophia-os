@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  type BesoinLabel, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin, prioriteDuLabel,
-  type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+  type BesoinLabel, blocAutreIdees, CLE_CONCEPTS, compterPropositions, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet, phraseBesoin,
+  phraseReference, prioriteDuLabel, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, referencesParHandle,
 } from "./propositions";
 import { sectionDuLabel } from "./sources";
 import type { CarteLabel } from "./moodboard";
@@ -160,5 +160,32 @@ describe("les propositions par label (11/12)", () => {
   it("le jour de dépôt court, à l'heure de Paris", () => {
     expect(jourCourtDe("2026-11-18T23:30:00Z")).toBe("19 nov.");
     expect(jourCourtDe("pas une date")).toBe("");
+  });
+
+  it("11/12 : un compte déjà en référence, source de l'import ou modèle d'un podz, même arrêtés (handle sans @, en minuscules)", () => {
+    const refs = referencesParHandle(
+      [{ handle: "Une.Source", actif: false }, { handle: "une.source", actif: true }, { handle: "arretee", actif: false }, { handle: " ", actif: true }],
+      [
+        { nom: "Remakes @studyingsmiski (Sophia)", actif: false, modeles: ["@StudyingSmiski"] },
+        { nom: "Originaux arretee", actif: true, modeles: ["arretee", "arretee"] },
+      ],
+    );
+    expect(refs.get("une.source")).toEqual({ source: { actif: true }, podz: [] });
+    expect(phraseReference(refs.get("studyingsmiski"))).toBe("Déjà en référence : modèle du podz « Remakes @studyingsmiski (Sophia) » (arrêté).");
+    expect(phraseReference(refs.get("arretee"))).toBe("Déjà en référence : source de l'import (arrêtée) ; modèle du podz « Originaux arretee ».");
+    expect(phraseReference(refs.get("une.source"))).toBe("Déjà en référence : source de l'import.");
+    expect(phraseReference(refs.get("inconnu"))).toBeNull();
+    expect(phraseReference({ source: null, podz: [] })).toBeNull();
+    expect(refs.has("")).toBe(false);
+  });
+
+  it("11/12 : le bloc « Autre » des Idées (par son nom, sinon par son titre ; jamais un bloc refusé ni d'une autre section)", () => {
+    const bloc = (o: Partial<CarteLabel>): CarteLabel => ({
+      id: "x", nom: "x", titre: null, section: "idees", badge: "idee", description_da: null, label_id: null, ordre: 1, statut: "a_valider", a_podzer: false, podz_valide_at: null, ...o,
+    });
+    expect(blocAutreIdees([bloc({ id: "a", nom: "autre", titre: "Autre", section: "sophia" }), bloc({ id: "b", nom: "autre_idee", titre: "Autre" })])?.id).toBe("b");
+    expect(blocAutreIdees([bloc({ id: "c", nom: "divers", titre: " Autre " })])?.id).toBe("c");
+    expect(blocAutreIdees([bloc({ id: "d", nom: "autre_idee", statut: "refuse" })])).toBeNull();
+    expect(blocAutreIdees([])).toBeNull();
   });
 });

@@ -36,8 +36,12 @@ vi.mock("./suiviImport", async (orig) => ({ ...(await orig<typeof import("./suiv
 const modeles = vi.hoisted(() => ({
   lireModelesPodz: vi.fn(async (): Promise<PodzModeles[]> => []), changerModelePodz: vi.fn(), lireLabelsCentPodz: vi.fn(async (): Promise<string[]> => []),
   lancerRelevesModeles: vi.fn(async () => {}),
+  // 11/12 : les comptes modèles de tous les podz, même arrêtés (une proposition dit si son compte est déjà en référence).
+  lireModelesTousPodz: vi.fn(async (): Promise<{ nom: string; actif: boolean; modeles: string[] }[]> => []),
 }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
+// 11/12 : la fiche d'un label (page Labels & applications), ouverte dans un panneau depuis les propositions.
+vi.mock("@/pages/admin/AdminLabelPage", () => ({ FicheLabel: ({ id }: { id: string }) => <div data-testid="fiche-label">fiche du label {id}</div> }));
 // 11/12 : la réserve des labels (« Propositions » rangées par label) : aucune, sauf dans les tests qui la montrent.
 const moteur = vi.hoisted(() => ({ listerReserveLabels: vi.fn(async (): Promise<unknown[]> => []) }));
 vi.mock("@/features/moteur/api", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/api")>()), ...moteur }));
@@ -173,68 +177,108 @@ describe("page Bible", () => {
     expect([...libres.querySelectorAll("[data-proposition]")].map((e) => e.getAttribute("data-proposition"))).toEqual(["en.libre"]);
   });
 
-  it("« Propositions », avant « À importer » : les propositions de l'éclaireur par jour, celles à plus tard comprises ; → À importer ou Prochain batch", async () => {
+  it("« Propositions », avant « À importer » : par jour, à décider seulement ; → À importer (label et langue demandés), Idées → Autre, Plus tard (Sorties → Plus tard), déjà en référence", async () => {
     api.lireComptes.mockResolvedValue([compte({ id: "c7", handle: "deja.la" })]);
+    api.lireCartes.mockResolvedValue([...CARTES, carte({ id: "k9", nom: "autre_idee", titre: "Autre", section: "idees", badge: "idee" })]);
     api.rafraichirMiniatures.mockResolvedValue(undefined);
+    // Déjà en référence : une source de l'import arrêtée, et le modèle d'un podz arrêté (comme @studyingsmiski).
+    src.lireSources.mockResolvedValue(donnees([source({ id: "s9", handle: "pour.un.label", actif: false })]));
+    modeles.lireModelesTousPodz.mockResolvedValue([{ nom: "Remakes tableaux (Sophia)", actif: false, modeles: ["Encantre"] }]);
     prop.lirePropositions.mockResolvedValue([
       proposition({}),
-      proposition({ id: "p2", handle: "pour.un.label", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, score: 70, creeLe: "2026-11-19T09:00:00Z" }),
+      proposition({ id: "p2", handle: "pour.un.label", sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, score: 70, creeLe: "2026-11-19T09:00:00Z", langue: "fr" }),
       proposition({ id: "p3", handle: "mis.de.cote", statut: "plus_tard", note: "à revoir en décembre", creeLe: "2026-11-15T10:00:00Z" }),
       proposition({ id: "p4", handle: "deja.la", creeLe: "2026-11-15T11:00:00Z", score: 40 }),
     ]);
     prop.passerDansLaBible.mockResolvedValue({ bibleId: "b9", handle: "encantre", deja: false, miniatures: "ok" });
     prop.deciderProposition.mockResolvedValue(undefined);
     rendre();
-    await screen.findByRole("tab", { name: /Propositions 4/ });
+    // 11/12 : « Propositions » ne compte que celles à décider ; celles à plus tard sont dans les sorties.
+    await screen.findByRole("tab", { name: /Propositions 3/ });
     await screen.findByRole("tab", { name: /À importer 1/ });
-    expect(screen.getAllByRole("tab").map((t) => t.textContent).slice(0, 3)).toEqual(["Propositions 4", "À importer 1", "Prochain batch 0"]);
+    expect(screen.getAllByRole("tab").map((t) => t.textContent).slice(0, 3)).toEqual(["Propositions 3", "À importer 1", "Prochain batch 0"]);
     fireEvent.click(screen.getByRole("tab", { name: /Propositions/ }));
     expect(screen.getByTestId("regle-etape")).toHaveTextContent("l'agent éclaireur trouve chaque jour");
-    expect(await screen.findByTestId("propositions-en-bref")).toHaveTextContent("3 propositions à décider, 1 mise à plus tard.");
+    expect(await screen.findByTestId("propositions-en-bref")).toHaveTextContent("3 propositions à décider.");
+    expect(screen.getByTestId("propositions-en-bref")).toHaveTextContent("celles mises à plus tard (1) attendent dans Sorties → Plus tard");
     fireEvent.click(screen.getByRole("button", { name: "Par jour" }));
     // Un jour par section, le plus récent d'abord ; dans un jour, le meilleur score d'abord.
     const jours = [...document.querySelectorAll("[data-jour]")] as HTMLElement[];
     expect(jours.map((j) => j.dataset.jour)).toEqual(["2026-11-19", "2026-11-15"]);
     expect(jours[0]).toHaveTextContent("jeudi 19 novembre");
     expect([...jours[0]!.querySelectorAll("[data-proposition]")].map((t) => (t as HTMLElement).dataset.proposition)).toEqual(["encantre", "pour.un.label"]);
+    expect(screen.queryByText(/@mis\.de\.cote/)).toBeNull();
 
-    const tuile = screen.getByText(/@encantre/).closest("[data-proposition]") as HTMLElement;
-    expect(tuile).toHaveTextContent("concept nouveau");
-    expect(tuile).toHaveTextContent("38 slideshows sur 40 posts · méd. 33 k · pic 205 k · 2 à 100 k ou plus");
-    expect(within(tuile).getByRole("link", { name: /Um dieses Haar/ })).toHaveAttribute("href", "https://www.tiktok.com/@encantre/photo/1");
-    expect(screen.getByText(/@pour\.un\.label/).closest("[data-proposition]")).toHaveTextContent("pour smart_girl");
-    const deCote = screen.getByText(/@mis\.de\.cote/).closest("[data-proposition]") as HTMLElement;
-    expect(deCote).toHaveTextContent("plus tard");
-    expect(deCote).toHaveTextContent("Note : à revoir en décembre");
-    expect(screen.getByText(/@deja\.la/).closest("[data-proposition]")).toHaveTextContent("déjà dans la Bible");
+    // Par le lien du compte : « @handle » se lit aussi dans les phrases de la page.
+    const tuile = (h: RegExp) => screen.getByRole("link", { name: h }).closest("[data-proposition]") as HTMLElement;
+    expect(tuile(/^@encantre$/)).toHaveTextContent("concept nouveau");
+    expect(tuile(/^@encantre$/)).toHaveTextContent("38 slideshows sur 40 posts · méd. 33 k · pic 205 k · 2 à 100 k ou plus");
+    expect(within(tuile(/^@encantre$/)).getByRole("link", { name: /Um dieses Haar/ })).toHaveAttribute("href", "https://www.tiktok.com/@encantre/photo/1");
+    expect(tuile(/^@pour\.un\.label$/)).toHaveTextContent("pour smart_girl");
+    expect(tuile(/^@deja\.la$/)).toHaveTextContent("déjà dans la Bible");
+    await waitFor(() => expect(screen.getByTestId("reference-encantre")).toHaveTextContent("Déjà en référence : modèle du podz « Remakes tableaux (Sophia) » (arrêté)."));
+    expect(screen.getByTestId("reference-pour.un.label")).toHaveTextContent("Déjà en référence : source de l'import (arrêtée).");
+    expect(screen.queryByTestId("reference-deja.la")).toBeNull();
 
-    fireEvent.click(within(tuile).getByRole("button", { name: "À importer" }));
-    // 7/12 (Max) : « À importer », c'est TOUJOURS sans label.
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", null));
+    // « À importer » : le label et la langue sont demandés, préremplis de ce que l'agent proposait (11/12).
+    fireEvent.click(within(tuile(/^@pour\.un\.label$/)).getByRole("button", { name: "À importer" }));
+    expect(await screen.findByRole("heading", { name: "Envoyer dans « À importer »" })).toBeInTheDocument();
+    expect(screen.getByLabelText("Label")).toHaveValue("k3");
+    expect(screen.getByLabelText("Langue du compte")).toHaveValue("fr");
+    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "a_importer", expect.objectContaining({ id: "k3", label_id: "L1" }), "fr"));
+    await fenetreFermee();
+    // Un concept n'a pas de label : rien n'est présélectionné ; on change aussi la langue.
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("button", { name: "À importer" }));
+    await waitFor(() => expect(screen.getByLabelText("Langue du compte")).toHaveValue("de"));
+    expect(screen.getByLabelText("Label")).toHaveValue("");
+    fireEvent.change(screen.getByLabelText("Langue du compte"), { target: { value: "en" } });
+    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p1", "a_importer", null, "en"));
+    await fenetreFermee();
     // Ses miniatures l'ont suivi (« ok ») : rien n'est relevé, les images ne rechargent pas.
     await new Promise((r) => setTimeout(r, 20));
     expect(api.rafraichirMiniatures).not.toHaveBeenCalled();
-    // « Prochain batch » : on choisit d'abord le label. Un concept n'en a pas : rien n'est présélectionné.
-    fireEvent.click(within(deCote).getByRole("button", { name: "Prochain batch" }));
-    expect(await screen.findByRole("heading", { name: "Envoyer dans le prochain batch" })).toBeInTheDocument();
-    expect(prop.passerDansLaBible).toHaveBeenCalledTimes(1);
-    expect(screen.getByLabelText("Label")).toHaveValue("");
-    fireEvent.change(screen.getByLabelText("Label"), { target: { value: "k3" } });
-    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p3", "prochain_batch", expect.objectContaining({ id: "k3", label_id: "L1" })));
-    await fenetreFermee();
-    fireEvent.click(within(deCote).getByRole("button", { name: "Remettre à décider" }));
-    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p3", "propose", undefined));
+
+    // « Idées → Autre » : d'un clic dans À importer, sous le bloc « Autre » des Idées.
+    fireEvent.click(within(tuile(/^@deja\.la$/)).getByRole("button", { name: "Idées → Autre" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p4", "a_importer", expect.objectContaining({ id: "k9", nom: "autre_idee" })));
+    expect(await screen.findByTestId("info")).toHaveTextContent("@deja.la est dans « À importer », Idées → Autre.");
+
+    // « Plus tard » : la carte part dans Sorties → Plus tard ; la phrase le dit, et « Annuler » la remet à décider.
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("button", { name: "Plus tard" }));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p1", "plus_tard", undefined));
+    expect(await screen.findByTestId("info")).toHaveTextContent("@encantre mis à plus tard : rangé dans Sorties → Plus tard.");
+    fireEvent.click(within(screen.getByTestId("info")).getByRole("button", { name: "Annuler" }));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p1", "propose"));
 
     // Refuser demande la raison : l'agent la relit. Une raison qui n'est pas dans la liste s'écrit (« Autre raison… »).
     const demander = vi.spyOn(window, "prompt").mockReturnValue("trop de citations");
-    fireEvent.click(within(tuile).getByRole("button", { name: "Refuser" }));
-    fireEvent.click(within(tuile).getByRole("menuitem", { name: "Autre raison…" }));
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("button", { name: "Refuser" }));
+    fireEvent.click(within(tuile(/^@encantre$/)).getByRole("menuitem", { name: "Autre raison…" }));
     await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p1", "refuse", "trop de citations"));
     demander.mockRestore();
 
-    fireEvent.click(screen.getByRole("button", { name: /Plus tard 1/ }));
+    // Sorties → Plus tard : les cartes mises de côté, cachées des propositions.
+    fireEvent.click(sortie(/Plus tard/));
+    expect(await screen.findByTestId("propositions-en-bref")).toHaveTextContent("1 proposition mise à plus tard");
+    expect(screen.getByTestId("regle-etape")).toHaveTextContent("mises de côté");
+    expect(screen.queryByRole("group", { name: /comptes ou tweets/ })).toBeNull();
+    const deCote = tuile(/^@mis\.de\.cote$/);
     expect([...document.querySelectorAll("[data-proposition]")].map((t) => (t as HTMLElement).dataset.proposition)).toEqual(["mis.de.cote"]);
+    expect(deCote).toHaveTextContent("plus tard");
+    expect(deCote).toHaveTextContent("Note : à revoir en décembre");
+    // « Prochain batch » demande aussi le label et la langue.
+    fireEvent.click(within(deCote).getByRole("button", { name: "Prochain batch" }));
+    expect(await screen.findByRole("heading", { name: "Envoyer dans le prochain batch" })).toBeInTheDocument();
+    expect(screen.getByLabelText("Label")).toHaveValue("");
+    expect(screen.getByLabelText("Langue du compte")).toHaveValue("de");
+    fireEvent.change(screen.getByLabelText("Label"), { target: { value: "k3" } });
+    fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p3", "prochain_batch", expect.objectContaining({ id: "k3", label_id: "L1" }), "de"));
+    await fenetreFermee();
+    fireEvent.click(within(deCote).getByRole("button", { name: "Remettre à décider" }));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p3", "propose", undefined));
   });
 
   it("onglets avec compteurs, carte de label avec badge et DA, tuile avec lien entier et miniature ; → Prochain batch puis ← Retirer", async () => {
@@ -453,6 +497,15 @@ describe("page Bible", () => {
     expect(prop.deciderProposition).toHaveBeenCalledWith("s4", "refuse", "Thème qu'on ne veut pas sur nos comptes.");
     expect(await screen.findByTestId("info")).toHaveTextContent("5 propositions refusées");
     confirmer.mockRestore();
+
+    // Le titre d'un label ouvre sa fiche (celle de Labels & applications) dans un panneau ; fermé, on est où on était.
+    fireEvent.click(within(groupes()[1]!).getByRole("button", { name: "History" }));
+    expect(await screen.findByTestId("fiche-label")).toHaveTextContent("fiche du label L7");
+    fireEvent.keyDown(document.activeElement ?? document.body, { key: "Escape" });
+    await fenetreFermee();
+    expect(screen.queryByTestId("fiche-label")).toBeNull();
+    expect(screen.getByRole("tab", { name: /Propositions/ })).toHaveAttribute("aria-selected", "true");
+    expect(groupes().map((g) => g.dataset.groupeLabel)).toEqual(["L1", "L7", "concepts"]);
   });
 
   it("une proposition vers le prochain batch : son label proposé est présélectionné ; on peut prendre un label de l'OS sans bloc, en créer un, ou n'en mettre aucun", async () => {
@@ -479,7 +532,7 @@ describe("page Bible", () => {
     fireEvent.click(within(tuile(/@pour\.smart/)).getByRole("button", { name: "Prochain batch" }));
     expect(await screen.findByLabelText("Label")).toHaveValue("k3");
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "prochain_batch", expect.objectContaining({ id: "k3" })));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "prochain_batch", expect.objectContaining({ id: "k3" }), "de"));
     await fenetreFermee();
 
     // Un label de l'OS sans bloc : présélectionné aussi, son bloc est créé à l'envoi.
@@ -487,7 +540,7 @@ describe("page Bible", () => {
     await waitFor(() => expect(screen.getByLabelText("Label")).toHaveValue("label:L7"));
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(api.carteDuLabel).toHaveBeenCalledWith("L7"));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p5", "prochain_batch", expect.objectContaining({ id: "k7", label_id: "L7" })));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p5", "prochain_batch", expect.objectContaining({ id: "k7", label_id: "L7" }), "de"));
     await fenetreFermee();
 
     // Un concept : on crée son label, tout de suite dans l'OS, et le compte part prêt.
@@ -502,14 +555,14 @@ describe("page Bible", () => {
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(api.creerCarte).toHaveBeenCalledWith({ nom: "tableaux_secrets", section: "sophia", description: "", genre: "femme" }));
     await waitFor(() => expect(api.validerCarte).toHaveBeenCalledWith("k8"));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p6", "prochain_batch", expect.objectContaining({ id: "k8", label_id: "L8", badge: "existe" })));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p6", "prochain_batch", expect.objectContaining({ id: "k8", label_id: "L8", badge: "existe" }), "de"));
     await fenetreFermee();
 
     // Sans label : possible (le compte attendra son label dans le prochain batch).
     fireEvent.click(within(tuile(/@un\.concept/)).getByRole("button", { name: "Prochain batch" }));
     await waitFor(() => expect(screen.getByLabelText("Label")).toHaveValue(""));
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
-    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p6", "prochain_batch", null));
+    await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p6", "prochain_batch", null, "de"));
   });
 
   it("« Importer » sur une tuile dont le label existe : la fenêtre s'ouvre, langue pré-remplie et modifiable", async () => {

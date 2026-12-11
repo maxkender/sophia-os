@@ -21,6 +21,9 @@
  * l'écran les passe d'un coup dans une étape, sous un label, à l'import, à la corbeille (ou les restaure).
  * 6/12 (Max) : les comptes modèles des podz se tiennent d'ici (« Comptes modèles », en haut ; « Compte modèle d'un
  * podz… », dans le menu d'une tuile), et une tuile dit de quels podz son compte est le modèle.
+ * 11/12 (Max) : depuis les propositions, « À importer » demande le label et la langue (préremplis) comme « Prochain
+ * batch » ; « Plus tard » range la carte, cachée, dans Sorties → Plus tard ; « Idées → Autre » l'envoie d'un clic
+ * dans À importer, bloc « Autre » des Idées ; le titre d'un label ouvre sa fiche dans un panneau.
  *
  * Admin au sens strict (RLS + route).
  */
@@ -33,7 +36,7 @@ import { Button } from "@/components/ui/button";
 import { listerReserveLabels } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
-import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz } from "./api";
+import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz, lireModelesTousPodz } from "./api";
 import { DialogueAjout, DialogueCarte, DialogueChoixLabel, DialogueFusion, DialogueLabel } from "./DialoguesBible";
 import { DialogueACocher } from "./DialogueACocher";
 import { DialogueImportPost } from "./DialogueImportPost";
@@ -41,7 +44,7 @@ import { CLE_A_COCHER, lireACocher } from "./finApp";
 import { type ComptePret, DialogueLancement } from "./LancementBatch";
 import {
   type Blocage, blocageImport, blocsVersesDans, type CarteLabel, carteValidable, changerCarte, changerEtape, type CompteBible, compterEtapes, detacherCarte, estPodzValide, estVueSource,
-  etapeAvantImport, lancerBatch, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
+  estVuePropositions, etapeAvantImport, lancerBatch, LIBELLE_BADGE, LIBELLE_BLOCAGE, lireApplications, lireCartes, lireComptes, marquerPodz, mettreCorbeille, modifierCompte, nomCarte, rafraichirMiniatures, ranger,
   restaurerCompte, type Section, SECTIONS, supprimerDefinitivement, valeurDuLabel, validerCarte, validerPodz, type Vue, VUES,
 } from "./moodboard";
 import { LigneLabel, TitreApp } from "./Bloc";
@@ -50,8 +53,12 @@ import { CLE_MODELES, estModeleDe, handleModele, podzDuLabel, podzParModele } fr
 import { DialogueCompteModele, DialogueModeles } from "./ModelesPodz";
 import { BarrePliage } from "./Pli";
 import { usePliage } from "./pliage";
+import { PanneauLabel } from "./PanneauLabel";
 import { PanneauSujets } from "./PanneauSujets";
-import { type BesoinLabel, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, sansApercu } from "./propositions";
+import {
+  type BesoinLabel, blocAutreIdees, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, referencesParHandle,
+  sansApercu,
+} from "./propositions";
 import { compterSources, lireSources, rangerSources, regleDeLaVue, REGLES_DEFAUT, sectionDuLabel, sourcesParHandle } from "./sources";
 import { couleurSection, PASTILLE_A_CREER, PASTILLE_PODZ } from "./teintes";
 import { type ActionsTuile, TuileCompte } from "./TuileCompte";
@@ -86,6 +93,8 @@ export function PageBible() {
   const modeles = useQuery({ queryKey: CLE_MODELES, queryFn: lireModelesPodz, staleTime: 60_000 });
   // 0996 : les labels qui ne font que du podz. « Importer » n'y importe rien : le compte devient un compte modèle du podz.
   const centPodz = useQuery({ queryKey: ["pods", "labels-100-podz"], queryFn: lireLabelsCentPodz, staleTime: 60_000 });
+  // 11/12 : les comptes modèles de tous les podz, même arrêtés : une proposition dit si son compte est déjà en référence.
+  const modelesTous = useQuery({ queryKey: ["pods", "modeles-tous"], queryFn: lireModelesTousPodz, staleTime: 5 * 60_000 });
   const [vue, setVue] = React.useState<Vue>("a_importer");
   const [recherche, setRecherche] = React.useState("");
   const [section, setSection] = React.useState<Section | "sans" | "">("");
@@ -105,8 +114,10 @@ export function PageBible() {
   /** Le compte dont on fait un compte modèle d'un podz (menu de sa tuile). */
   const [aModeler, setAModeler] = React.useState<CompteBible | null>(null);
   const pliage = usePliage();
-  /** La proposition qu'on envoie dans le prochain batch : on choisit d'abord son label. */
-  const [propositionARanger, setPropositionARanger] = React.useState<Proposition | null>(null);
+  /** La proposition qu'on passe dans la Bible (« À importer » ou « Prochain batch ») : on choisit d'abord son label et sa langue. */
+  const [propositionAPasser, setPropositionAPasser] = React.useState<{ p: Proposition; etape: "a_importer" | "prochain_batch" } | null>(null);
+  /** 11/12 : le label dont la fiche est ouverte dans le panneau (depuis les propositions). */
+  const [labelOuvert, setLabelOuvert] = React.useState<string | null>(null);
   const [occupes, setOccupes] = React.useState<Set<string>>(new Set());
   /** Les comptes cochés pour une action groupée. Vidée à chaque changement d'onglet. */
   const [selection, setSelection] = React.useState<Set<string>>(new Set());
@@ -123,7 +134,7 @@ export function PageBible() {
   const apercusDemandes = React.useRef(new Set<string>());
   const apercusEnCours = React.useRef(false);
   React.useEffect(() => {
-    if (vue !== "propositions" || apercusEnCours.current) return;
+    if (!estVuePropositions(vue) || apercusEnCours.current) return;
     const lot = (propositions.data ?? []).filter((p) => !apercusDemandes.current.has(p.id) && sansApercu(p)).slice(0, LOT_APERCUS);
     if (!lot.length) return;
     apercusEnCours.current = true;
@@ -157,7 +168,7 @@ export function PageBible() {
   // 11/12 : le besoin de chaque label, pour l'onglet « Propositions » rangé par label. Les sources actives (hors essai
   // raté), les comptes de la Bible déjà en route vers lui, et sa réserve (demande, jours).
   const besoins = React.useMemo(() => {
-    if (vue !== "propositions") return new Map<string, BesoinLabel>();
+    if (!estVuePropositions(vue)) return new Map<string, BesoinLabel>();
     const sourcesActives = new Map<string, number>();
     if (donnees.data) {
       for (const src of sources) {
@@ -193,10 +204,17 @@ export function PageBible() {
   const podz = liste.filter((c) => !c.supprime_at && estPodzValide(carteDe(c)));
   const nSources = compterSources(sources);
   const n: Record<Vue, number> = {
-    propositions: propositions.data?.length ?? 0, ...compterEtapes(liste, etapeDe), ...nSources, weekly: nSources.weekly + podz.length,
+    propositions: (propositions.data ?? []).filter((p) => p.statut === "propose").length,
+    plus_tard: (propositions.data ?? []).filter((p) => p.statut === "plus_tard").length,
+    ...compterEtapes(liste, etapeDe), ...nSources, weekly: nSources.weekly + podz.length,
   };
+  // 11/12 : les comptes déjà en référence (sources de l'import, même arrêtées ; modèles des podz, même arrêtés).
+  const references = React.useMemo(
+    () => (estVuePropositions(vue) ? referencesParHandle(sources.map((s) => ({ handle: s.handle, actif: s.actif })), modelesTous.data ?? []) : new Map()),
+    [vue, sources, modelesTous.data],
+  );
   // Les onglets tenus à la main sur des comptes de la Bible (pas les propositions, pas les sources).
-  const vueComptes = vue !== "propositions" && !estVueSource(vue);
+  const vueComptes = !estVuePropositions(vue) && !estVueSource(vue);
   const groupes = vueComptes ? ranger(liste, toutes, { etape: vue, recherche, section, podzer }, etapeDe) : [];
   // Toutes apps confondues : le nombre affiché sur chaque pastille d'app (inconnu dans « Propositions »).
   const groupesSources = estVueSource(vue) && donnees.data ? rangerSources(donnees.data.sources, donnees.data.labels, toutes, { etape: vue, recherche, section: "" }) : [];
@@ -406,18 +424,38 @@ export function PageBible() {
     });
   };
   // La proposition entre dans la Bible. `carte` absent : sous le label que l'agent proposait ; donné : le bloc choisi.
-  const passer = (p: Proposition, etape: "a_importer" | "prochain_batch", carte?: CarteLabel | null) => surProposition(p, async () => {
-    const r = await passerDansLaBible(p.id, etape, carte);
+  // `langue` : celle choisie dans la fenêtre (absente : celle de la proposition).
+  const passer = (p: Proposition, etape: "a_importer" | "prochain_batch", carte?: CarteLabel | null, langue?: string) => surProposition(p, async () => {
+    const r = await passerDansLaBible(p.id, etape, carte, langue);
     // 7/12 (0997) : les miniatures de la proposition suivent le compte. On ne relève (Apify) que s'il en manque,
     // sinon la tuile tournait puis changeait d'images.
     if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
   });
+  const autreIdees = blocAutreIdees(toutes);
   const actionsProposition: ActionsProposition = {
-    // « À importer » : un clic, et TOUJOURS sans label (7/12, Max) ; le label se choisit ensuite dans la Bible.
-    // « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
-    onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape, null); },
+    // « À importer » et « Prochain batch » : on choisit (ou on crée) d'abord le label et la langue, préremplis de ce
+    // que l'agent proposait (11/12, Max ; avant, « À importer » arrivait toujours sans label).
+    onPasser: (p, etape) => { if (etape === "a_importer" || etape === "prochain_batch") setPropositionAPasser({ p, etape }); },
+    // « Idées → Autre » : d'un clic dans À importer, sous le bloc « Autre » des Idées.
+    onIdeesAutre: autreIdees
+      ? (p) => void surProposition(p, async () => {
+        const r = await passerDansLaBible(p.id, "a_importer", autreIdees);
+        setInfo(`@${p.handle} est dans « À importer », Idées → ${nomCarte(autreIdees)}.`);
+        if (r.bibleId && r.miniatures === "a_faire") void rafraichirMiniatures(r.bibleId).catch(() => null).then(rafraichir);
+      })
+      : undefined,
+    onOuvrirLabel: setLabelOuvert,
     onDecider: (p, statut, raison) => void surProposition(p, async () => {
       await deciderProposition(p.id, statut, raison);
+      // 11/12 : « Plus tard » range la carte hors de l'onglet ; la phrase dit où, et « Annuler » la remet à décider.
+      if (statut === "plus_tard") {
+        setInfo(`@${p.handle} mis à plus tard : rangé dans Sorties → Plus tard.`, async () => {
+          await deciderProposition(p.id, "propose");
+          await qc.invalidateQueries({ queryKey: ["bible", "propositions"] });
+          return `@${p.handle} est de retour dans « Propositions ».`;
+        });
+      }
+      if (statut === "propose" && p.statut === "plus_tard") setInfo(`@${p.handle} est de retour dans « Propositions ».`);
       // 11/12 : refuser se fait maintenant en un clic ; la phrase le confirme, et « Annuler » remet la carte à décider.
       if (statut === "refuse") {
         setInfo(`@${p.handle} refusé : « ${raison ?? ""} ».`, async () => {
@@ -552,7 +590,7 @@ export function PageBible() {
           </div>
           <div role="group" aria-label="App" className="flex flex-wrap items-center gap-1">
             {[{ cle: "" as const, libelle: "Toutes" }, ...SECTIONS]
-              .filter((s) => s.cle === "" || s.cle === section || vue === "propositions" || (parApp.get(s.cle) ?? 0) > 0)
+              .filter((s) => s.cle === "" || s.cle === section || estVuePropositions(vue) || (parApp.get(s.cle) ?? 0) > 0)
               .map((s) => (
                 <button
                   key={s.cle}
@@ -587,7 +625,7 @@ export function PageBible() {
               {choisis.length === visibles.size ? "Tout désélectionner" : `Tout sélectionner (${visibles.size})`}
             </button>
           )}
-          {vue !== "propositions" && !cherche && <span className="ml-auto"><BarrePliage pliage={pliage} apps={clesApps} labels={clesLabels} /></span>}
+          {!estVuePropositions(vue) && !cherche && <span className="ml-auto"><BarrePliage pliage={pliage} apps={clesApps} labels={clesLabels} /></span>}
         </div>
       </div>
 
@@ -614,20 +652,22 @@ export function PageBible() {
           </span>
         </p>
       )}
-      {(comptes.isLoading || cartes.isLoading || (estVueSource(vue) && donnees.isLoading) || (vue === "propositions" && propositions.isLoading)) && <p className="text-sm text-stone-500">Chargement…</p>}
-      {vue === "propositions" && propositions.isError && <p className="text-sm text-destructive">Les propositions n'ont pas pu être lues : {(propositions.error as Error).message}</p>}
+      {(comptes.isLoading || cartes.isLoading || (estVueSource(vue) && donnees.isLoading) || (estVuePropositions(vue) && propositions.isLoading)) && <p className="text-sm text-stone-500">Chargement…</p>}
+      {estVuePropositions(vue) && propositions.isError && <p className="text-sm text-destructive">Les propositions n'ont pas pu être lues : {(propositions.error as Error).message}</p>}
       {donnees.isError && <p className="text-sm text-destructive">Les sources n'ont pas pu être lues : {(donnees.error as Error).message}</p>}
       {vue === "propositions" && <PanneauSujets />}
 
-      {vue === "propositions" ? (
+      {estVuePropositions(vue) ? (
         propositions.data && (
           <VuePropositions
             propositions={propositions.data}
+            mise={vue === "plus_tard" ? "plus_tard" : "a_decider"}
             recherche={recherche}
             section={section}
             sectionDe={(labelId) => sectionDuLabel(labelId, toutes, donnees.data?.labels ?? [])}
             besoins={besoins}
             handlesBible={new Set(liste.filter((c) => !c.supprime_at).map((c) => c.handle))}
+            references={references}
             actions={actionsProposition}
             occupes={occupes}
           />
@@ -782,16 +822,23 @@ export function PageBible() {
         }}
       />
       <DialogueChoixLabel
-        cible={propositionARanger ? { handle: propositionARanger.handle, valeur: propositionARanger.sorte === "label" ? valeurDuLabel(propositionARanger.labelId, toutes, labelsOs) : "" } : null}
-        titre="Envoyer dans le prochain batch"
+        cible={propositionAPasser ? {
+          handle: propositionAPasser.p.handle,
+          valeur: propositionAPasser.p.sorte === "label" ? valeurDuLabel(propositionAPasser.p.labelId, toutes, labelsOs) : "",
+          langue: propositionAPasser.p.langue ?? "",
+        } : null}
+        titre={propositionAPasser?.etape === "prochain_batch" ? "Envoyer dans le prochain batch" : "Envoyer dans « À importer »"}
         bouton="Envoyer"
         sansLabel
-        aide="Choisis le label du compte : un bloc de la Bible, un label de l'OS, ou un nouveau. Sans label, il ne pourra pas être importé."
+        aide={propositionAPasser?.etape === "prochain_batch"
+          ? "Choisis le label du compte (un bloc de la Bible, un label de l'OS, ou un nouveau) et sa langue. Sans label, il ne pourra pas être importé."
+          : "Le label et la langue que l'agent proposait sont déjà choisis : change-les si besoin. Sans label, le compte attend dans « À importer »."}
         cartes={toutes}
         labels={labelsOs}
-        onFermer={() => setPropositionARanger(null)}
-        onChoisir={async (carte) => { if (propositionARanger) await passer(propositionARanger, "prochain_batch", carte); }}
+        onFermer={() => setPropositionAPasser(null)}
+        onChoisir={async (carte, langue) => { if (propositionAPasser) await passer(propositionAPasser.p, propositionAPasser.etape, carte, langue); }}
       />
+      <PanneauLabel labelId={labelOuvert} onFermer={() => setLabelOuvert(null)} />
       <DialogueCarte
         carte={blocAModifier}
         labels={labelsOs}

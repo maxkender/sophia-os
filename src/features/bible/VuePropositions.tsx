@@ -7,10 +7,14 @@
  * 11/12 (Max) : rangées par label par défaut, le label le plus en manque d'abord, avec son besoin (sources, réserve,
  * demande) ; « Par jour » garde l'ancien rangement. Refuser se fait en un clic, avec une raison toute prête, pour une
  * carte ou pour toutes les cartes d'un label.
+ * 11/12 (Max) : les propositions mises à plus tard quittent l'onglet et se rangent, cachées, dans Sorties → Plus tard
+ * (même vue, `mise` « plus_tard »). Une carte dit si le compte est déjà en référence (source de l'import ou modèle
+ * d'un podz, même arrêtés), et « Idées → Autre » l'envoie d'un clic dans À importer, bloc « Autre » des Idées. Le titre
+ * d'un label ouvre sa fiche (celle de Labels & applications) dans un panneau.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, ChevronDown, Clock, FileText, ImageOff, Loader2, PenLine, Rocket, RotateCcw, Search, X } from "lucide-react";
+import { ArrowRight, BookMarked, ChevronDown, Clock, FileText, ImageOff, Lightbulb, Loader2, PenLine, Rocket, RotateCcw, Search, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -21,8 +25,8 @@ import { aUneFiche } from "./ficheStyle";
 import { MenuActions } from "./MenuActions";
 import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
 import {
-  type BesoinLabel, compterPropositions, type FiltreStatut, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet,
-  phraseBesoin, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+  type BesoinLabel, compterPropositions, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet,
+  phraseBesoin, phraseReference, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions, type ReferenceCompte,
 } from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import { lireTweets } from "./tweets";
@@ -32,13 +36,14 @@ export interface ActionsProposition {
   onDecider: (p: Proposition, statut: "plus_tard" | "propose" | "refuse", raison?: string) => void;
   /** Refuser d'un coup toutes les cartes d'un label, avec la même raison. */
   onRefuserLot: (ps: Proposition[], raison: string) => void;
+  /** 11/12 : « Idées → Autre », d'un clic dans À importer, bloc « Autre » des Idées (absent : pas de bouton). */
+  onIdeesAutre?: (p: Proposition) => void;
+  /** 11/12 : ouvrir la fiche d'un label (son titre, ou « pour … » sur une carte). */
+  onOuvrirLabel?: (labelId: string) => void;
 }
 
-const FILTRES: { cle: FiltreStatut; libelle: string }[] = [
-  { cle: "toutes", libelle: "Toutes" },
-  { cle: "a_decider", libelle: "À décider" },
-  { cle: "plus_tard", libelle: "Plus tard" },
-];
+/** Les propositions affichées : à décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
+export type MisePropositions = "a_decider" | "plus_tard";
 
 type Rangement = "label" | "jour";
 const RANGEMENTS: { cle: Rangement; libelle: string }[] = [
@@ -105,11 +110,14 @@ function MenuRefus({ nom, libelle, disabled, questionAutre, onRaison, aGauche }:
   );
 }
 
-function TuileProposition({ p, dejaBible, actions, occupe, parLabel }: {
+function TuileProposition({ p, dejaBible, reference, actions, occupe, parLabel }: {
   p: Proposition; dejaBible: boolean; actions: ActionsProposition; occupe: boolean;
+  /** Ce que le compte est déjà chez nous (source de l'import, modèle d'un podz) ; rien : il n'y est pas. */
+  reference?: ReferenceCompte;
   /** Rangée sous son label : le label va sans dire, le jour de dépôt se lit sur la carte. */
   parLabel?: boolean;
 }) {
+  const enReference = phraseReference(reference);
   const c = p.chiffres;
   const chiffres = [
     c.slideshows != null ? `${c.slideshows} slideshow${c.slideshows > 1 ? "s" : ""}${c.posts != null ? ` sur ${c.posts} posts` : ""}` : null,
@@ -137,12 +145,20 @@ function TuileProposition({ p, dejaBible, actions, occupe, parLabel }: {
 
       <div className="flex flex-wrap gap-1">
         {p.sorte === "label" && p.labelNom
-          ? !parLabel && <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {p.labelNom}</span>
+          ? !parLabel && (p.labelId && actions.onOuvrirLabel
+            ? <button type="button" onClick={() => actions.onOuvrirLabel?.(p.labelId!)} title={`Voir la fiche du label ${p.labelNom}`} className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200 hover:bg-emerald-100 hover:underline">pour {p.labelNom}</button>
+            : <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {p.labelNom}</span>)
           : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[10px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
         {parLabel && <span className="rounded-full bg-stone-50 px-1.5 py-px text-[10px] tabular-nums text-stone-500 ring-1 ring-stone-200 dark:bg-stone-800 dark:ring-stone-700" title={jourEnLettres(jourDe(p.creeLe))}>déposée le {jourCourtDe(p.creeLe)}</span>}
         {p.statut === "plus_tard" && <span className="rounded-full bg-stone-100 px-1.5 py-px text-[10px] font-medium text-stone-600 ring-1 ring-stone-200">plus tard</span>}
         {dejaBible && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[10px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
+        {enReference && <span className="rounded-full bg-amber-50 px-1.5 py-px text-[10px] font-medium text-amber-800 ring-1 ring-amber-200">déjà en référence</span>}
       </div>
+      {enReference && (
+        <p className="flex items-start gap-1 rounded-md bg-amber-50 px-1.5 py-1 text-[11px] font-medium leading-snug text-amber-900 dark:bg-amber-950/40 dark:text-amber-100" data-testid={`reference-${p.handle}`}>
+          <BookMarked className="mt-px size-3 shrink-0" aria-hidden />{enReference}
+        </p>
+      )}
 
       {chiffres && <p className="text-[11px] leading-snug tabular-nums text-stone-600 dark:text-stone-300">{chiffres}</p>}
       {p.concept && <p className="line-clamp-3 text-xs font-medium leading-snug text-stone-800 dark:text-stone-200" title={p.concept}>{p.concept}</p>}
@@ -184,6 +200,7 @@ function TuileProposition({ p, dejaBible, actions, occupe, parLabel }: {
         {fiche && <Bouton icone={FileText} libelle="Fiche de style" onClick={() => setFicheOuverte(true)} />}
         <Bouton icone={ArrowRight} libelle="À importer" fort disabled={occupe} onClick={() => actions.onPasser(p, "a_importer")} />
         <Bouton icone={Rocket} libelle="Prochain batch" disabled={occupe} onClick={() => actions.onPasser(p, "prochain_batch")} />
+        {actions.onIdeesAutre && <Bouton icone={Lightbulb} libelle="Idées → Autre" disabled={occupe} onClick={() => actions.onIdeesAutre?.(p)} />}
         {p.statut === "plus_tard"
           ? <Bouton icone={RotateCcw} libelle="Remettre à décider" disabled={occupe} onClick={() => actions.onDecider(p, "propose")} />
           : <Bouton icone={Clock} libelle="Plus tard" disabled={occupe} onClick={() => actions.onDecider(p, "plus_tard")} />}
@@ -201,7 +218,7 @@ function TuileProposition({ p, dejaBible, actions, occupe, parLabel }: {
   );
 }
 
-/** Un segment de boutons (« Toutes / À décider / Plus tard », « Par label / Par jour »). */
+/** Un segment de boutons (« Par label / Par jour »). */
 function Segments<T extends string>({ nom, choix, valeur, onChoix }: {
   nom: string; choix: { cle: T; libelle: string; n?: number }[]; valeur: T; onChoix: (cle: T) => void;
 }) {
@@ -245,7 +262,18 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   return (
     <section className="space-y-2.5 rounded-xl border border-stone-200 bg-stone-50/60 p-3 dark:border-stone-800 dark:bg-stone-900/40" data-groupe-label={g.cle}>
       <header className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
-        <h2 className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">{g.nom}</h2>
+        <h2 className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">
+          {g.labelId && actions.onOuvrirLabel ? (
+            <button
+              type="button"
+              onClick={() => actions.onOuvrirLabel?.(g.labelId!)}
+              title={`Voir la fiche du label ${g.nom} (comme dans Labels & applications)`}
+              className="underline-offset-4 hover:underline focus-visible:underline"
+            >
+              {g.nom}
+            </button>
+          ) : g.nom}
+        </h2>
         {app && <span className="text-xs text-stone-500">{app}</span>}
         <span className="text-xs tabular-nums text-stone-400">· {nb} proposition{nb > 1 ? "s" : ""}</span>
         {manques.map((m) => (
@@ -278,14 +306,20 @@ function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
   );
 }
 
-export function VuePropositions({ propositions, recherche, section, sectionDe, besoins, handlesBible, actions, occupes }: {
-  propositions: Proposition[]; recherche: string; section: Section | "sans" | ""; sectionDe: (labelId: string) => Section;
+export function VuePropositions({ propositions, mise = "a_decider", recherche, section, sectionDe, besoins, handlesBible, references, actions, occupes }: {
+  propositions: Proposition[];
+  /** À décider (l'onglet « Propositions ») ou mises à plus tard (Sorties → Plus tard). */
+  mise?: MisePropositions;
+  recherche: string; section: Section | "sans" | ""; sectionDe: (labelId: string) => Section;
   /** Le besoin de chaque label (par id) : range les labels « Par label », le plus en manque d'abord. */
   besoins?: ReadonlyMap<string, BesoinLabel>;
   /** Les handles déjà dans la Bible (ajoutés à la main) : la tuile le dit. */
-  handlesBible: Set<string>; actions: ActionsProposition; occupes: Set<string>;
+  handlesBible: Set<string>;
+  /** Les comptes déjà en référence (handle en minuscules, sans @) : sources de l'import, modèles des podz. */
+  references?: ReadonlyMap<string, ReferenceCompte>;
+  actions: ActionsProposition; occupes: Set<string>;
 }) {
-  const [statut, setStatut] = React.useState<FiltreStatut>("toutes");
+  const statut = mise;
   const [rangement, setRangement] = React.useState<Rangement>("label");
   const [ouverts, setOuverts] = React.useState<Set<string>>(new Set());
   const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
@@ -295,19 +329,24 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, b
   const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
   const groupes = rangement === "label" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
   const tuile = (p: Proposition) => (
-    <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"} />
+    <TuileProposition
+      key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} reference={references?.get(p.handle.trim().replace(/^@+/, "").toLowerCase())}
+      actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"}
+    />
   );
   const appDe = (labelId: string | null) => (labelId ? SECTIONS.find((x) => x.cle === sectionDe(labelId))?.libelle ?? null : null);
   const basculer = (cle: string) => setOuverts((s) => { const x = new Set(s); if (x.has(cle)) x.delete(cle); else x.add(cle); return x; });
 
   const parties: { cle: typeof partie; libelle: string; n: number | null }[] = [
-    { cle: "comptes", libelle: "Comptes TikTok", n: n.toutes },
+    { cle: "comptes", libelle: "Comptes TikTok", n: n.a_decider },
     { cle: "twitter", libelle: "Twitter", n: tweets.data?.length ?? null },
   ];
 
+  // Les tweets sont des propositions à décider : rien à mettre « à plus tard » de ce côté.
+  const voitTweets = mise === "a_decider";
   return (
     <>
-      <div role="group" aria-label="Propositions : comptes ou tweets" className="inline-flex rounded-full bg-stone-100 p-0.5 dark:bg-stone-800">
+      {voitTweets && <div role="group" aria-label="Propositions : comptes ou tweets" className="inline-flex rounded-full bg-stone-100 p-0.5 dark:bg-stone-800">
         {parties.map((x) => (
           <button
             key={x.cle}
@@ -319,20 +358,26 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, b
             {x.libelle}{x.n != null && <> <span className="tabular-nums text-stone-400">{x.n}</span></>}
           </button>
         ))}
-      </div>
+      </div>}
 
-      {partie === "twitter" ? (
+      {voitTweets && partie === "twitter" ? (
         <SectionTweets tweets={tweets.data} chargement={tweets.isLoading} erreur={tweets.error as Error | null} />
       ) : (
       <>
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-stone-200 bg-white px-4 py-2.5 dark:border-stone-800 dark:bg-stone-900" data-testid="propositions-en-bref">
-        <p className="text-sm text-stone-600">
-          <b className="text-stone-900 dark:text-white">{n.a_decider}</b> proposition{n.a_decider > 1 ? "s" : ""} à décider,{" "}
-          <b className="text-stone-900 dark:text-white">{n.plus_tard}</b> mise{n.plus_tard > 1 ? "s" : ""} à plus tard. L'agent éclaireur en dépose de nouvelles chaque jour.
-        </p>
+        {mise === "plus_tard" ? (
+          <p className="text-sm text-stone-600">
+            <b className="text-stone-900 dark:text-white">{n.plus_tard}</b> proposition{n.plus_tard > 1 ? "s" : ""} mise{n.plus_tard > 1 ? "s" : ""} à plus tard, hors de l'onglet « Propositions ».
+            {" "}« Remettre à décider » y renvoie une carte.
+          </p>
+        ) : (
+          <p className="text-sm text-stone-600">
+            <b className="text-stone-900 dark:text-white">{n.a_decider}</b> proposition{n.a_decider > 1 ? "s" : ""} à décider. L'agent éclaireur en dépose de nouvelles chaque jour ;
+            {" "}celles mises à plus tard ({n.plus_tard}) attendent dans Sorties → Plus tard.
+          </p>
+        )}
         <div className="flex flex-wrap gap-2">
           <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={setRangement} />
-          <Segments nom="Propositions affichées" choix={FILTRES.map((f) => ({ ...f, n: n[f.cle] }))} valeur={statut} onChoix={setStatut} />
         </div>
       </div>
 

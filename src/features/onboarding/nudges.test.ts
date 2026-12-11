@@ -18,14 +18,13 @@ describe("Onboarding posters : les nudges", () => {
     expect(composerNudge("Hi", r, "slack", "https://join.slack.com/x")).toBe("Hi");
   });
 
-  it("19/11 : la niche du warm-up suit le label du compte ; pas lue : la culture générale", () => {
+  it("10/12 : la consigne unique du warm-up, sans niche", () => {
     for (const etape of ["warmup", "pret"] as const) {
-      expect(NUDGES_DEFAUT[etape]).toContain("in the {niche} niche");
-      expect(composerNudge(NUDGES_DEFAUT[etape], { ...r, slack: true, niche: "running" }, "slack", "")).toContain("accounts in the running niche");
-      expect(composerNudge(NUDGES_DEFAUT[etape], { ...r, slack: true }, "slack", "")).toContain("accounts in the general knowledge niche");
-      expect(composerNudge(NUDGES_DEFAUT[etape], { ...r, slack: true, niche: null }, "slack", "")).toContain("accounts in the general knowledge niche");
+      expect(NUDGES_DEFAUT[etape]).toContain(
+        "Follow 5 accounts once, then use TikTok for a few minutes a day (watch, like). Don't post anything before Monday.",
+      );
+      expect(NUDGES_DEFAUT[etape]).not.toMatch(/at least|niche/);
     }
-    expect(JSON.stringify(NUDGES_DEFAUT)).not.toContain("general knowledge");
   });
 
   it("la situation, les messages par défaut, qui est joignable", () => {

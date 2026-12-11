@@ -174,6 +174,17 @@ Ses posts prouvés sont des carrousels de 7 slides en 1080 × 1440 : la couvertu
 8. **Passés** : 7710327151937064214 (« Happiness », 10/12) classe « Quitting social media » en F, avec une étude selon laquelle ceux qui arrêtent finissent plus seuls : ça contredit le bloqueur de Sophia, on ne le refait pas. Suivant possible : 7697190481624714518 (« Brainmaxxing things », 29,6 k), une tier list de 3 slides avec leur appli en S+, sur la slide 3.
 9. Mesure les lignes d'un paragraphe sur les pixels (bandes de pixels sombres dans la zone du texte) plutôt que de te fier à la détection : elle coupe les paragraphes au gras. Donne aussi aux paragraphes `"alignement": "centre"` et `"libre": [24, 1056]`. Sinon, un bloc hérite de l'espace étroit d'un morceau détecté.
 
+## @usefixate, 3e compte modèle (apparu le 11/12)
+
+Le compte d'une appli (Fixate), au fond beige. Ses posts prouvés sont de deux sortes :
+- **la tier list de 2 slides** (« tier list of Hobbies that make you smarter ») : notre format. Leur appli (« f. » avec « calendar app lock » ou « lock apps during work ») devient l'élément Sophia, et leur logo « fixate. » s'efface sur chaque slide. Le tableau se détecte mal (les légendes sont coupées sous les photos) : garde toutes les détections, pose les légendes à la main en mesurant leurs lignes sur les pixels (une bande par cellule), et donne aussi les étiquettes de rang. Pilote : 7716922865832054047, 11/12, en it tr pl hu ;
+- **le graphique 2×2** (« 31 dopamine hits, ranked », « 32 pointless skills ») : une trentaine de petites étiquettes sur deux axes, plus d'une centaine de détections. L'atelier n'a pas encore de mode pour ce format. À faire : poser chaque étiquette à la main, comme pour les légendes.
+- Un post sans leur appli ni élément de téléphone (« College majors ») n'a pas de place pour Sophia : passe-le.
+
+@motivationwithbasalt a aussi des tier lists de 3 slides (« Brainmaxxing things », 7697190481624714518, refaite le 11/12) : sa slide 3 explique le S+, avec une ligne pour leur appli. Cette ligne devient l'élément Sophia, et son texte devient vrai pour Sophia : « my socials stay locked until I’ve finished a lesson ».
+
+Couvertures à éviter (le recadrage emporte du texte) : 7692474077684059400/1, 7687779616861293831/1 [390,260,300,560], 7695071104116870407/1.
+
 ## Règles
 
 - **Tu proposes, l'humain valide.** Ne contourne jamais la file.

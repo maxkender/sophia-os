@@ -1,0 +1,433 @@
+{
+  "id": "as-001",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+    "vues": 81100,
+    "publie_le": "2026-08-18",
+    "accroche": "Reading List For Beginner Polymaths"
+  },
+  "titre": {
+    "en": "Reading List For Beginner Polymaths",
+    "hu": "Olvasólista kezdő polihisztoroknak",
+    "sr": "Lista knjiga za polimate početnike",
+    "it": "Letture per polimati principianti",
+    "pt-BR": "Leituras para polímatas iniciantes",
+    "el": "Βιβλία για αρχάριους πολυμαθείς",
+    "ro": "Lecturi pentru polimați începători"
+  },
+  "legendes": {
+    "en": "Reading order: use a spiral: Philosophy → Science → History → Psychology → Economics → Literature → Mathematics → Philosophy #readinglist #polymath #darkacademia #booktok",
+    "hu": "Olvasási sorrend: haladj spirálban: filozófia → tudomány → történelem → pszichológia → közgazdaságtan → irodalom → matematika → filozófia #olvasólista #polihisztor #darkacademia #booktok",
+    "sr": "Redosled čitanja: idi u spirali: filozofija → nauka → istorija → psihologija → ekonomija → književnost → matematika → filozofija #knjige #polimata #darkacademia #booktok",
+    "it": "Ordine di lettura: a spirale: filosofia → scienza → storia → psicologia → economia → letteratura → matematica → filosofia #libri #polimata #darkacademia #booktok",
+    "pt-BR": "Ordem de leitura: em espiral: filosofia → ciência → história → psicologia → economia → literatura → matemática → filosofia #livros #polimata #darkacademia #booktok",
+    "el": "Σειρά ανάγνωσης: σε σπιράλ: φιλοσοφία → επιστήμη → ιστορία → ψυχολογία → οικονομία → λογοτεχνία → μαθηματικά → φιλοσοφία #βιβλία #πολυμάθεια #darkacademia #booktok",
+    "ro": "Ordinea de lectură: în spirală: filosofie → știință → istorie → psihologie → economie → literatură → matematică → filosofie #cărți #polimat #darkacademia #booktok"
+  },
+  "musique": {
+    "titre": "Deep Force Cello",
+    "url": "https://www.tiktok.com/music/deep-force-cello-7605367905535264785"
+  },
+  "notes": "Pilote du podz 66 (10/12). Son post le plus vu (81,1 k vues, 7,1 k enregistrements, 8,8 %), 8 slides : la couverture (bibliothèque, titre en Instrument Serif, « Beginner » en italique corail), puis 7 sujets sur son fond noir, un titre et ses livres en puces. Sa couverture retouchée par OpenCV FSR (npm run fond : son titre effacé, l’affiche et deux couvertures lisibles floutées). La slide d’appli s’ajoute en 4e (ses sujets suivants renumérotés 5 à 8), sur le fond noir d’un autre de ses posts (même fond, tout son texte effacé), SANS LOGO : Sophia « 4. Learning Every Day », Artura « 4. Art & Painting », chacune avec sa phrase vraie. Les titres de livres : le titre publié dans la langue quand il est sûr, sinon le titre original anglais. Générée par un script ; chaque slide se relit ici : `bloc` mesuré par npm run zones, `effacer` pour npm run fond.",
+  "images": {
+    "images/source/7675494744369171742/1.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 1
+    },
+    "images/source/7675494744369171742/2.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 2
+    },
+    "images/source/7675494744369171742/3.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 3
+    },
+    "images/source/7675494744369171742/4.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 4
+    },
+    "images/source/7675494744369171742/5.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 5
+    },
+    "images/source/7675494744369171742/6.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 6
+    },
+    "images/source/7675494744369171742/7.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 7
+    },
+    "images/source/7675494744369171742/8.jpg": {
+      "source": "sa slide",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7675494744369171742",
+      "slide": 8
+    },
+    "images/source/7678473273029463327/5.jpg": {
+      "source": "sa slide (fond noir de son post « The Modern Polymath’s Free Yale Curriculum », 32,3 k vues ; tout son texte effacé)",
+      "url": "https://www.tiktok.com/@ascentialism/photo/7678473273029463327",
+      "slide": 5
+    }
+  },
+  "slides": [
+    {
+      "image": "images/source/7675494744369171742/1.jpg",
+      "efface": [],
+      "fond": "images/fond/7675494744369171742/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            255,
+            425,
+            590,
+            610
+          ]
+        ],
+        "seuil": 120,
+        "dilate": 4,
+        "local": true,
+        "flouter": [
+          [
+            0,
+            95,
+            160,
+            400
+          ],
+          [
+            0,
+            680,
+            80,
+            170
+          ],
+          [
+            1020,
+            1040,
+            60,
+            80
+          ]
+        ]
+      },
+      "bloc": {
+        "x": 268,
+        "y": 447,
+        "largeur": 790,
+        "taille": 150,
+        "tailleTitre": 150,
+        "pas": 0.913,
+        "pasTitre": 0.913,
+        "para": 0,
+        "ancre": "haut",
+        "couleur": "rgb(248,241,235)",
+        "couleurTitre": "rgb(248,241,235)",
+        "accent": "rgb(240,108,98)",
+        "ajuste": true,
+        "ombre": true
+      },
+      "en": "## Reading\nList For\n*Beginner*\nPolymaths",
+      "hu": "## Olvasólista\n*kezdő*\npolihisztoroknak",
+      "sr": "## Lista knjiga\nza polimate\n*početnike*",
+      "it": "## Letture per\npolimati\n*principianti*",
+      "pt-BR": "## Leituras\npara polímatas\n*iniciantes*",
+      "el": "## Βιβλία για\n*αρχάριους*\nπολυμαθείς",
+      "ro": "## Lecturi\npentru polimați\n*începători*"
+    },
+    {
+      "image": "images/source/7675494744369171742/2.jpg",
+      "efface": [
+        [
+          148,
+          487,
+          692,
+          319
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 782,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 1. Thinking & Philosophy\n\n• The Problems of Philosophy — Bertrand Russell\n• Meditations — Marcus Aurelius\n• The Republic — Plato\n• The Myth of Sisyphus — Albert Camus",
+      "hu": "## 1. Gondolkodás & filozófia\n\n• A filozófia problémái — Bertrand Russell\n• Elmélkedések — Marcus Aurelius\n• Az állam — Platón\n• Sziszüphosz mítosza — Albert Camus",
+      "sr": "## 1. Mišljenje & filozofija\n\n• Problemi filozofije — Bertrand Rasel\n• Samom sebi — Marko Aurelije\n• Država — Platon\n• Mit o Sizifu — Alber Kami",
+      "it": "## 1. Pensiero & filosofia\n\n• I problemi della filosofia — Bertrand Russell\n• Pensieri — Marco Aurelio\n• La Repubblica — Platone\n• Il mito di Sisifo — Albert Camus",
+      "pt-BR": "## 1. Pensamento & filosofia\n\n• Os problemas da filosofia — Bertrand Russell\n• Meditações — Marco Aurélio\n• A República — Platão\n• O mito de Sísifo — Albert Camus",
+      "el": "## 1. Σκέψη & φιλοσοφία\n\n• Τα προβλήματα της φιλοσοφίας — Μπέρτραντ Ράσελ\n• Τα εις εαυτόν — Μάρκος Αυρήλιος\n• Πολιτεία — Πλάτων\n• Ο μύθος του Σίσυφου — Αλμπέρ Καμύ",
+      "ro": "## 1. Gândire & filosofie\n\n• Problemele filosofiei — Bertrand Russell\n• Gânduri către sine însuși — Marcus Aurelius\n• Republica — Platon\n• Mitul lui Sisif — Albert Camus"
+    },
+    {
+      "image": "images/source/7675494744369171742/3.jpg",
+      "efface": [
+        [
+          149,
+          487,
+          732,
+          270
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 733,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 2. Science\n\n• A Short History of Nearly Everything — Bill Bryson\n• The Demon-Haunted World — Carl Sagan\n• The Selfish Gene — Richard Dawkins",
+      "hu": "## 2. Tudomány\n\n• Majdnem minden rövid története — Bill Bryson\n• The Demon-Haunted World — Carl Sagan\n• Az önző gén — Richard Dawkins",
+      "sr": "## 2. Nauka\n\n• Kratka istorija gotovo svega — Bil Brajson\n• The Demon-Haunted World — Karl Sagan\n• Sebični gen — Ričard Dokins",
+      "it": "## 2. Scienza\n\n• Breve storia di (quasi) tutto — Bill Bryson\n• Il mondo infestato dai demoni — Carl Sagan\n• Il gene egoista — Richard Dawkins",
+      "pt-BR": "## 2. Ciência\n\n• Breve história de quase tudo — Bill Bryson\n• O mundo assombrado pelos demônios — Carl Sagan\n• O gene egoísta — Richard Dawkins",
+      "el": "## 2. Επιστήμη\n\n• Μικρή ιστορία σχεδόν των πάντων — Μπιλ Μπράισον\n• The Demon-Haunted World — Carl Sagan\n• Το εγωιστικό γονίδιο — Ρίτσαρντ Ντόκινς",
+      "ro": "## 2. Știință\n\n• Scurtă istorie a aproape tuturor lucrurilor — Bill Bryson\n• The Demon-Haunted World — Carl Sagan\n• Gena egoistă — Richard Dawkins"
+    },
+    {
+      "image": "images/source/7675494744369171742/4.jpg",
+      "efface": [
+        [
+          149,
+          487,
+          631,
+          278
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 741,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 3. Mathematics & Logic\n\n• How Not to Be Wrong — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• The Joy of x — Steven Strogatz",
+      "hu": "## 3. Matematika & logika\n\n• How Not to Be Wrong — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• The Joy of x — Steven Strogatz",
+      "sr": "## 3. Matematika & logika\n\n• How Not to Be Wrong — Džordan Elenberg\n• Gedel, Ešer, Bah — Daglas Hofštater\n• The Joy of x — Stiven Strogac",
+      "it": "## 3. Matematica & logica\n\n• Come non sbagliare — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• La gioia di x — Steven Strogatz",
+      "pt-BR": "## 3. Matemática & lógica\n\n• O poder do pensamento matemático — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• The Joy of x — Steven Strogatz",
+      "el": "## 3. Μαθηματικά & λογική\n\n• How Not to Be Wrong — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• The Joy of x — Steven Strogatz",
+      "ro": "## 3. Matematică & logică\n\n• How Not to Be Wrong — Jordan Ellenberg\n• Gödel, Escher, Bach — Douglas Hofstadter\n• The Joy of x — Steven Strogatz"
+    },
+    {
+      "image": "images/source/7678473273029463327/5.jpg",
+      "efface": [
+        [
+          148,
+          361,
+          718,
+          678
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 1015,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "app": true,
+      "artura": {
+        "en": "## 4. Art & Painting\n\n• Learn to really look at a painting\n• i use the Artura app: one masterpiece a day and the story behind it, in a few minutes",
+        "hu": "## 4. Művészet & festészet\n\n• Tanuld meg igazán megnézni egy festményt\n• én az Artura appot használom: napi egy remekmű és a mögötte álló történet, pár perc alatt",
+        "sr": "## 4. Umetnost & slikarstvo\n\n• Nauči da zaista gledaš sliku\n• ja koristim aplikaciju Artura: jedno remek-delo dnevno i priču iza njega, za par minuta",
+        "it": "## 4. Arte & pittura\n\n• Impara a guardare davvero un dipinto\n• io uso l’app Artura: un capolavoro al giorno e la storia che c’è dietro, in pochi minuti",
+        "pt-BR": "## 4. Arte & pintura\n\n• Aprenda a olhar de verdade para um quadro\n• eu uso o app Artura: uma obra-prima por dia e a história por trás dela, em poucos minutos",
+        "el": "## 4. Τέχνη & ζωγραφική\n\n• Μάθε να κοιτάς πραγματικά έναν πίνακα\n• χρησιμοποιώ την εφαρμογή Artura: ένα αριστούργημα την ημέρα και την ιστορία πίσω του, σε λίγα λεπτά",
+        "ro": "## 4. Artă & pictură\n\n• Învață să privești cu adevărat un tablou\n• eu folosesc aplicația Artura: o capodoperă pe zi și povestea din spatele ei, în câteva minute"
+      },
+      "en": "## 4. Learning Every Day\n\n• A new subject every day, even a small one\n• i use the Sophia app: short lessons written by teachers, a quiz after each one, ten minutes a day",
+      "hu": "## 4. Tanulás minden nap\n\n• Minden nap egy új téma, akár egy kicsi is\n• én a Sophia appot használom: tanárok által írt rövid leckék, mindegyik után egy kvíz, napi tíz perc",
+      "sr": "## 4. Učenje svaki dan\n\n• Svaki dan nova tema, makar i mala\n• ja koristim aplikaciju Sophia: kratke lekcije koje pišu profesori, kviz posle svake, deset minuta dnevno",
+      "it": "## 4. Imparare ogni giorno\n\n• Un argomento nuovo ogni giorno, anche piccolo\n• io uso l’app Sophia: brevi lezioni scritte da professori, un quiz dopo ognuna, dieci minuti al giorno",
+      "pt-BR": "## 4. Aprender todo dia\n\n• Um assunto novo todo dia, mesmo que pequeno\n• eu uso o app Sophia: aulas curtas escritas por professores, um quiz depois de cada uma, dez minutos por dia",
+      "el": "## 4. Μάθηση κάθε μέρα\n\n• Ένα νέο θέμα κάθε μέρα, έστω και μικρό\n• χρησιμοποιώ την εφαρμογή Sophia: σύντομα μαθήματα γραμμένα από καθηγητές, ένα κουίζ μετά από καθένα, δέκα λεπτά την ημέρα",
+      "ro": "## 4. Învățare zilnică\n\n• Un subiect nou în fiecare zi, chiar și mic\n• eu folosesc aplicația Sophia: lecții scurte scrise de profesori, un quiz după fiecare, zece minute pe zi"
+    },
+    {
+      "image": "images/source/7675494744369171742/5.jpg",
+      "efface": [
+        [
+          148,
+          487,
+          757,
+          278
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 741,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 5. Psychology & Human Nature\n\n• Thinking, Fast and Slow — Daniel Kahneman\n• Influence — Robert Cialdini\n• Man’s Search for Meaning — Viktor Frankl",
+      "hu": "## 5. Pszichológia & emberi természet\n\n• Gyors és lassú gondolkodás — Daniel Kahneman\n• A befolyásolás lélektana — Robert Cialdini\n• …mégis mondj igent az életre! — Viktor Frankl",
+      "sr": "## 5. Psihologija & ljudska priroda\n\n• Misliti, brzo i sporo — Danijel Kaneman\n• Influence — Robert Čaldini\n• Čovekovo traganje za smislom — Viktor Frankl",
+      "it": "## 5. Psicologia & natura umana\n\n• Pensieri lenti e veloci — Daniel Kahneman\n• Le armi della persuasione — Robert Cialdini\n• Uno psicologo nei lager — Viktor Frankl",
+      "pt-BR": "## 5. Psicologia & natureza humana\n\n• Rápido e devagar — Daniel Kahneman\n• As armas da persuasão — Robert Cialdini\n• Em busca de sentido — Viktor Frankl",
+      "el": "## 5. Ψυχολογία & ανθρώπινη φύση\n\n• Σκέψη, αργή και γρήγορη — Ντάνιελ Κάνεμαν\n• Influence — Robert Cialdini\n• Το νόημα της ζωής — Βίκτορ Φρανκλ",
+      "ro": "## 5. Psihologie & natură umană\n\n• Gândire rapidă, gândire lentă — Daniel Kahneman\n• Psihologia persuasiunii — Robert Cialdini\n• Omul în căutarea sensului vieții — Viktor Frankl"
+    },
+    {
+      "image": "images/source/7675494744369171742/6.jpg",
+      "efface": [
+        [
+          148,
+          487,
+          660,
+          277
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 740,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 6. History & Civilization\n\n• Sapiens — Yuval Noah Harari\n• The Lessons of History — Will & Ariel Durant\n• The Silk Roads — Peter Frankopan",
+      "hu": "## 6. Történelem & civilizáció\n\n• Sapiens — Yuval Noah Harari\n• The Lessons of History — Will & Ariel Durant\n• Selyemutak — Peter Frankopan",
+      "sr": "## 6. Istorija & civilizacija\n\n• Sapijens — Juval Noa Harari\n• The Lessons of History — Vil i Ariel Durant\n• Putevi svile — Piter Frankopan",
+      "it": "## 6. Storia & civiltà\n\n• Sapiens — Yuval Noah Harari\n• Le lezioni della storia — Will & Ariel Durant\n• Le vie della seta — Peter Frankopan",
+      "pt-BR": "## 6. História & civilização\n\n• Sapiens — Yuval Noah Harari\n• Lições da história — Will & Ariel Durant\n• O coração do mundo — Peter Frankopan",
+      "el": "## 6. Ιστορία & πολιτισμός\n\n• Sapiens — Γιουβάλ Νώε Χαράρι\n• The Lessons of History — Will & Ariel Durant\n• Οι δρόμοι του μεταξιού — Πίτερ Φράνκοπαν",
+      "ro": "## 6. Istorie & civilizație\n\n• Sapiens — Yuval Noah Harari\n• The Lessons of History — Will & Ariel Durant\n• Drumurile mătăsii — Peter Frankopan"
+    },
+    {
+      "image": "images/source/7675494744369171742/7.jpg",
+      "efface": [
+        [
+          150,
+          487,
+          731,
+          237
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 700,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 7. Economics & Society\n\n• The Undercover Economist — Tim Harford\n• Poor Economics — Abhijit Banerjee & Esther Duflo",
+      "hu": "## 7. Közgazdaságtan & társadalom\n\n• The Undercover Economist — Tim Harford\n• Poor Economics — Abhijit Banerjee & Esther Duflo",
+      "sr": "## 7. Ekonomija & društvo\n\n• The Undercover Economist — Tim Harford\n• Poor Economics — Abhijit Banerdži i Ester Diflo",
+      "it": "## 7. Economia & società\n\n• L’economista mascherato — Tim Harford\n• L’economia dei poveri — Abhijit Banerjee & Esther Duflo",
+      "pt-BR": "## 7. Economia & sociedade\n\n• O economista clandestino — Tim Harford\n• A economia dos pobres — Abhijit Banerjee & Esther Duflo",
+      "el": "## 7. Οικονομία & κοινωνία\n\n• The Undercover Economist — Tim Harford\n• Poor Economics — Abhijit Banerjee & Esther Duflo",
+      "ro": "## 7. Economie & societate\n\n• Economistul sub acoperire — Tim Harford\n• Poor Economics — Abhijit Banerjee & Esther Duflo"
+    },
+    {
+      "image": "images/source/7675494744369171742/8.jpg",
+      "efface": [
+        [
+          149,
+          488,
+          688,
+          236
+        ]
+      ],
+      "bloc": {
+        "x": 163,
+        "y": 505,
+        "bas": 700,
+        "largeur": 800,
+        "taille": 32.5,
+        "tailleTitre": 69,
+        "pas": 1.26,
+        "pasTitre": 1.0,
+        "para": 52,
+        "ancre": "haut",
+        "retraitPuce": 1.57,
+        "decalagePuce": 0.74,
+        "couleur": "rgb(236,236,236)",
+        "couleurTitre": "rgb(248,248,248)",
+        "limite": 1400
+      },
+      "en": "## 8. Literature\n\n• The Odyssey — Homer\n• The Brothers Karamazov — Fyodor Dostoevsky",
+      "hu": "## 8. Irodalom\n\n• Odüsszeia — Homérosz\n• A Karamazov testvérek — Dosztojevszkij",
+      "sr": "## 8. Književnost\n\n• Odiseja — Homer\n• Braća Karamazovi — Fjodor Dostojevski",
+      "it": "## 8. Letteratura\n\n• Odissea — Omero\n• I fratelli Karamazov — Fëdor Dostoevskij",
+      "pt-BR": "## 8. Literatura\n\n• Odisseia — Homero\n• Os irmãos Karamázov — Fiódor Dostoiévski",
+      "el": "## 8. Λογοτεχνία\n\n• Οδύσσεια — Όμηρος\n• Αδελφοί Καραμαζόφ — Φιοντόρ Ντοστογιέφσκι",
+      "ro": "## 8. Literatură\n\n• Odiseea — Homer\n• Frații Karamazov — F. M. Dostoievski"
+    }
+  ]
+}

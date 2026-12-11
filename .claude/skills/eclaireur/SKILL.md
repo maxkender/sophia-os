@@ -30,6 +30,12 @@ compte qui fait des vues mais ne colle pas à l'app. La carte nomme le label :
 lis trois slides d'un modèle avant de chercher (`eclaireur/AGENT.md`, « Choisir
 où chercher »).
 
+Depuis le 10/12 (Max) : un humain peut lancer une recherche sur un label d'un
+seul clic, sans rien expliquer (`sources_sujet_label`, consigne « Demandé dans la
+Bible, sans explication »). Ce sujet passe avant les automatiques : comprends
+d'abord le label en regardant nos comptes qui le portent (leurs derniers posts)
+et ses modèles, puis cherche comme pour un sujet de label.
+
 Depuis le 09/12 : un sujet par label éligible chaque jour (30 au plus), et la
 méthode de Max : partir des hashtags, des sons et des comptes cités par les
 modèles (lignes `PISTES` de `profils`), ne pas conclure avant 2 $ dépensés ou

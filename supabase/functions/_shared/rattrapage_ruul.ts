@@ -4,6 +4,7 @@
  * déjà faites en petit et en gris. Anglais, jamais « bot », « IA », « automatique ».
  */
 
+import { CONSIGNE_WARMUP } from "./consigne_warmup.ts";
 import { PIED_HELP_EMAIL } from "./ruul.ts";
 
 export const FOLLOWS_MIN = 5;
@@ -121,9 +122,9 @@ export function emailRattrapage(
     },
     {
       fait: f.warmup,
-      titre: "Click “Start warmup” on your dashboard and follow at least 5 accounts",
-      html: "Then use TikTok normally (scroll, like) without posting.",
-      texte: "Then use TikTok normally (scroll, like) without posting.",
+      titre: "Click “Start warmup” on your dashboard",
+      html: CONSIGNE_WARMUP,
+      texte: CONSIGNE_WARMUP,
     },
     {
       fait: f.slack,

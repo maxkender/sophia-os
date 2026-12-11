@@ -1,6 +1,6 @@
 {
  "compte": "amayareading",
- "scrape_le": "2026-12-08",
+ "scrape_le": "2026-12-09",
  "posts": [
   {
    "post_id": "original-003",
@@ -453,7 +453,8 @@
     "id": "7670141900171217672",
     "url_tiktok": "https://www.tiktok.com/music/x-7670141900171217672"
    },
-   "statut": "nouveau"
+   "statut": "nouveau",
+   "notes": "remake d'un post prouvé (27,5 k), livré le 09/12 (fr,en,de,es,it,tr)"
   },
   {
    "post_id": "7694340359056313632",
@@ -472,7 +473,8 @@
     "id": "7636068211729599264",
     "url_tiktok": "https://www.tiktok.com/music/x-7636068211729599264"
    },
-   "statut": "nouveau"
+   "statut": "nouveau",
+   "notes": "livré le 09/12 (fr,en,de,es,it,tr)"
   },
   {
    "post_id": "original-004",
@@ -4135,7 +4137,7 @@
    "partages": 1490,
    "enregistrements": 19492,
    "slides": 6,
-   "legende": "It's time to stop wasting your life with these habits. Let’s make a change. \n\n#Habits #productive #ProductivityTips #TaskManagement #lockedin",
+   "legende": "pour les procrastinateurs chroniques #habitudes #productivite #procrastination",
    "musique": {
     "titre": "On Possession Slowed",
     "auteur": ".",
@@ -4143,8 +4145,9 @@
     "id": "7567963991746562871",
     "url_tiktok": "https://www.tiktok.com/music/x-7567963991746562871"
    },
-   "statut": "banque",
-   "compte": "mind.in.motionx"
+   "statut": "rendu_fr",
+   "compte": "mind.in.motionx",
+   "notes": "remake d'un post prouvé de @mind.in.motionx (456 k) ; couverture en schéma, sa slide d'appli planner devenue Sophia (slide 4, cta A) ; titre corrigé à 5 habitudes (le post en a 5) ; livré le 11/12 (fr,en,es,el,fi)"
   },
   {
    "post_id": "7705190384011414797",
@@ -6960,7 +6963,7 @@
    "post_id": "7699145547218816274",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7699145547218816274",
    "publie_le": "2026-10-21",
-   "vues": 23800,
+   "vues": 29800,
    "likes": 3035,
    "partages": 278,
    "enregistrements": 1889,
@@ -6980,12 +6983,12 @@
    "post_id": "7712107451146898696",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7712107451146898696",
    "publie_le": "2026-11-25",
-   "vues": 194100,
+   "vues": 342900,
    "likes": 36200,
    "partages": 3790,
    "enregistrements": 25289,
    "slides": 9,
-   "legende": "save it for when you plan 2027\n\n#fearsetting #2027goals #newyeargoals #goalsetting #selfimprovement",
+   "legende": "à garder pour quand tu prépares 2027 #fearsetting #objectifs2027 #2027 #developpementpersonnel",
    "musique": {
     "titre": "still love you (2x slowed)",
     "auteur": "GLM-RST",
@@ -6993,14 +6996,15 @@
     "id": "7697162081816578054",
     "url_tiktok": "https://www.tiktok.com/music/x-7697162081816578054"
    },
-   "statut": "banque",
-   "compte": "wellnessquitters"
+   "statut": "rendu_fr",
+   "compte": "wellnessquitters",
+   "notes": "remake d'un post prouvé de @wellnessquitters (345 k) ; slides 1 à 8 redessinées en schéma (tableaux, posts/7712107451146898696.schema.py), slide 9 = Sophia, cta C ; livré le 10/12 (fr,en,it,tr,pl)"
   },
   {
    "post_id": "7710698465826786567",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7710698465826786567",
    "publie_le": "2026-11-21",
-   "vues": 6686,
+   "vues": 10000,
    "likes": 751,
    "partages": 14,
    "enregistrements": 183,
@@ -7040,7 +7044,7 @@
    "post_id": "7708721022798794036",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7708721022798794036",
    "publie_le": "2026-11-16",
-   "vues": 7833,
+   "vues": 10800,
    "likes": 1020,
    "partages": 51,
    "enregistrements": 493,
@@ -7060,7 +7064,7 @@
    "post_id": "7707014304792448274",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7707014304792448274",
    "publie_le": "2026-11-11",
-   "vues": 7520,
+   "vues": 9814,
    "likes": 980,
    "partages": 19,
    "enregistrements": 224,
@@ -7080,7 +7084,7 @@
    "post_id": "7706234895957331218",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7706234895957331218",
    "publie_le": "2026-11-09",
-   "vues": 33900,
+   "vues": 42300,
    "likes": 2819,
    "partages": 145,
    "enregistrements": 1417,
@@ -7120,7 +7124,7 @@
    "post_id": "7704743145283554578",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7704743145283554578",
    "publie_le": "2026-11-05",
-   "vues": 7354,
+   "vues": 9092,
    "likes": 817,
    "partages": 22,
    "enregistrements": 270,
@@ -7140,7 +7144,7 @@
    "post_id": "7703560425425669394",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7703560425425669394",
    "publie_le": "2026-11-02",
-   "vues": 2916,
+   "vues": 3918,
    "likes": 138,
    "partages": 7,
    "enregistrements": 65,
@@ -7160,7 +7164,7 @@
    "post_id": "7703204178885086472",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7703204178885086472",
    "publie_le": "2026-11-01",
-   "vues": 7061,
+   "vues": 8048,
    "likes": 663,
    "partages": 10,
    "enregistrements": 65,
@@ -7180,7 +7184,7 @@
    "post_id": "7702831379712691464",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7702831379712691464",
    "publie_le": "2026-10-31",
-   "vues": 22100,
+   "vues": 23200,
    "likes": 619,
    "partages": 19,
    "enregistrements": 281,
@@ -7200,7 +7204,7 @@
    "post_id": "7702624000035261714",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7702624000035261714",
    "publie_le": "2026-10-31",
-   "vues": 3230,
+   "vues": 3949,
    "likes": 173,
    "partages": 9,
    "enregistrements": 46,
@@ -7220,7 +7224,7 @@
    "post_id": "7702211236015934738",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7702211236015934738",
    "publie_le": "2026-10-29",
-   "vues": 225100,
+   "vues": 293500,
    "likes": 33800,
    "partages": 2221,
    "enregistrements": 18552,
@@ -7240,7 +7244,7 @@
    "post_id": "7702028656788524296",
    "url": "https://www.tiktok.com/@wellnessquitters/video/7702028656788524296",
    "publie_le": "2026-10-29",
-   "vues": 2992,
+   "vues": 3552,
    "likes": 153,
    "partages": 3,
    "enregistrements": 56,
@@ -7485,7 +7489,7 @@
    "partages": 1926,
    "enregistrements": 11444,
    "slides": 7,
-   "legende": "Tag the charismatic friend of yours 🫶\n#selfimprovement #charisma #friendgroup #20s #detour",
+   "legende": "tag l'ami qui a toujours une histoire 🫶 #developpementpersonnel #charisme #amis #20ans",
    "musique": {
     "titre": "original sound",
     "auteur": "Khuzaima",
@@ -7493,8 +7497,9 @@
     "id": "7593973861847173905",
     "url_tiktok": "https://www.tiktok.com/music/x-7593973861847173905"
    },
-   "statut": "banque",
-   "compte": "detourdares"
+   "statut": "rendu_fr",
+   "compte": "detourdares",
+   "notes": "remake d'un post prouvé de @detourdares (345 k), slide 7 = Sophia (capture de leçon), cta A ; livré le 09/12 (fr,en,es,de,it)"
   },
   {
    "post_id": "7712331106640530708",
@@ -8776,7 +8781,7 @@
    "partages": 874,
    "enregistrements": 6748,
    "slides": 7,
-   "legende": "#criticalthinking #selfimprovement",
+   "legende": "#espritcritique #developpementpersonnel #neurosciences",
    "musique": {
     "titre": "MOONGAZIN",
     "auteur": "Tx Kiju",
@@ -8784,8 +8789,9 @@
     "id": "7380927933635397648",
     "url_tiktok": "https://www.tiktok.com/music/x-7380927933635397648"
    },
-   "statut": "banque",
-   "compte": "thaddeus.octo"
+   "statut": "rendu_fr",
+   "compte": "thaddeus.octo",
+   "notes": "remake d'un post prouvé de @thaddeus.octo (135 k) ; couverture (sans son personnage) et slide d'appli (Wondering devenue Sophia, slide 6, cta B) en schéma ; livré le 11/12 (fr,en,de,it,hr)"
   },
   {
    "post_id": "7712952512743050502",
@@ -10372,6 +10378,101 @@
    },
    "notes": "full test BLEO, cta A",
    "type_bleo": "full_test"
+  },
+  {
+   "post_id": "var-success-3",
+   "url": "https://www.tiktok.com/@amayareading/video/7705457734870699296?variante=var-success-1?variante=var-success-3",
+   "publie_le": null,
+   "vues": null,
+   "slides": 6,
+   "legende": "#habitudes #reussite #developpementpersonnel",
+   "musique": {
+    "titre": "Bliss",
+    "auteur": "Klsr",
+    "original": false,
+    "id": "7346226879747917826",
+    "url_tiktok": "https://www.tiktok.com/music/x-7346226879747917826"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7705457734870699296_1",
+    "2": "7696836327026724128_6",
+    "3": "7685736268617059616_5",
+    "4": "7703619977630190881_6",
+    "5": "7680975889932225814_6",
+    "6": "7686189452963712288_3"
+   },
+   "notes": "declinaison G2 de var-success-1, cta B",
+   "type_bleo": "declinaison",
+   "parent_contenu_id": "c8742ff4-67e0-4381-8bc4-9998757b5099"
+  },
+  {
+   "post_id": "original-126",
+   "url": "",
+   "publie_le": null,
+   "vues": null,
+   "slides": 7,
+   "legende": "#antivisionboard #visionboard #2027goals",
+   "musique": {
+    "titre": "deftones",
+    "auteur": "shmeswon",
+    "original": true,
+    "id": "7373989994559556385",
+    "url_tiktok": "https://www.tiktok.com/music/x-7373989994559556385"
+   },
+   "statut": "original",
+   "composition": {
+    "1": "7710658274160430358_1",
+    "2": "7712142199261154582_2",
+    "3": "7699939278847085857_4",
+    "4": "7702412215902571809_5",
+    "5": "7699523873712164128_4",
+    "6": "7712142199261154582_6",
+    "7": "7710658274160430358_6"
+   },
+   "notes": "full test BLEO, cta C (slide 5) ; refusé le 09/12 (remakes_a_faire), à redéposer quand la liste des posts prouvés est vide",
+   "type_bleo": "full_test"
+  },
+  {
+   "post_id": "7715730591206968583",
+   "url": "https://www.tiktok.com/@wellnessquitters/video/7715730591206968583",
+   "publie_le": "2026-12-05",
+   "vues": 209800,
+   "likes": 46800,
+   "partages": 3080,
+   "enregistrements": 26911,
+   "slides": 7,
+   "legende": "l'échelle inversée #objectifs #2027 #organisation #developpementpersonnel",
+   "musique": {
+    "titre": "AAA",
+    "auteur": "Vive La Fête",
+    "original": false,
+    "id": "6832366208851920898",
+    "url_tiktok": "https://www.tiktok.com/music/x-6832366208851920898"
+   },
+   "statut": "rendu_fr",
+   "compte": "wellnessquitters",
+   "notes": "remake d'un post prouvé de @wellnessquitters (213 k) ; slides 2 à 6 redessinées en schéma (atelier/schema.ts, généré par posts/7715730591206968583.schema.py), slide 7 = Sophia, cta B ; livré le 10/12 (fr,en,es,de,it)"
+  },
+  {
+   "post_id": "7712837892108012807",
+   "url": "https://www.tiktok.com/@wellnessquitters/video/7712837892108012807",
+   "publie_le": "2026-11-27",
+   "vues": 11800,
+   "likes": 1388,
+   "partages": 89,
+   "enregistrements": 945,
+   "slides": 7,
+   "legende": "habit map, save for later\n\n#badhabits #habits #selfimprovement #mindset #productivity",
+   "musique": {
+    "titre": "som original",
+    "auteur": "坏革命的孩子们",
+    "original": true,
+    "id": "7675811741271362305",
+    "url_tiktok": "https://www.tiktok.com/music/x-7675811741271362305"
+   },
+   "statut": "banque",
+   "compte": "wellnessquitters"
   }
  ]
 }

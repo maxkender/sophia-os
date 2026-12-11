@@ -1,11 +1,11 @@
 /**
  * 6/12 (Max) : les comptes modèles des podz se tiennent depuis la Bible (`pods.modeles`, 0985). Un compte modèle est
  * un compte TikTok dont un podz refait les posts qui ont marché ; rien n'en est importé. Ses posts sont relevés chaque
- * lundi et jeudi ; un compte ajouté est relevé en entier au relevé suivant.
+ * lundi et jeudi ; 8/12 (1020) : un compte ajouté est relevé en entier tout de suite, par l'OS (fonction `pods`).
  */
 import { useQueryClient } from "@tanstack/react-query";
 
-import { changerModelePodz, type PodzModeles } from "./api";
+import { changerModelePodz, lancerRelevesModeles, type PodzModeles } from "./api";
 
 /** La liste des podz actifs et de leurs comptes modèles : sous « pods », elle se relit avec les pages des podz. */
 export const CLE_MODELES = ["pods", "modeles"] as const;
@@ -50,9 +50,13 @@ export function remplacerModeles(podz: PodzModeles[], slug: string, modeles: str
   return podz.map((p) => (p.slug === slug ? { ...p, modeles } : p));
 }
 
+/** 8/12 (1020) : les relevés des comptes modèles (`podz_releves_modeles`), sous « pods » eux aussi. */
+export const CLE_RELEVES = ["pods", "releves"] as const;
+
 /**
  * Ajouter ou retirer un compte modèle : la liste prend tout de suite ce que la base a rendu, puis tout ce qui dépend
- * des podz (leur page, leurs remakes) est relu. L'erreur de la base remonte telle quelle (en français).
+ * des podz (leur page, leurs remakes) est relu. L'erreur de la base remonte telle quelle (en français). Un compte
+ * ajouté est relevé tout de suite (1020) : la base l'a mis dans la file, on lance le relevé sans attendre le cron.
  */
 export function useChangerModele() {
   const qc = useQueryClient();
@@ -60,6 +64,7 @@ export function useChangerModele() {
     const modeles = await changerModelePodz(pod, compte, action);
     qc.setQueryData<PodzModeles[]>(CLE_MODELES, (avant) => (avant ? remplacerModeles(avant, pod, modeles) : avant));
     void qc.invalidateQueries({ queryKey: ["pods"] });
+    if (action === "ajouter") void lancerRelevesModeles().then(() => qc.invalidateQueries({ queryKey: CLE_RELEVES }));
     return modeles;
   };
 }

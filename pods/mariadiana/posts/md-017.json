@@ -18,7 +18,8 @@
   "hr": "Slike kao zlatni sat",
   "lv": "Gleznas kā zelta stunda",
   "ro": "Tablouri ca ora de aur",
-  "pt-BR": "Pinturas que parecem a hora dourada"
+  "pt-BR": "Pinturas que parecem a hora dourada",
+  "cs": "Obrazy jako zlatá hodinka"
  },
  "legendes": {
   "en": "#arthistory #painting #vangogh #claudelorrain #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vangogh #claudelorrain #muzej",
   "lv": "#mākslasvēsture #glezniecība #vangogh #claudelorrain #muzejs",
   "ro": "#istoriaartei #pictura #vangogh #claudelorrain #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vangogh #claudelorrain #museu"
+  "pt-BR": "#históriadaarte #pintura #vangogh #claudelorrain #museu",
+  "cs": "#dejinyumeni #malirstvi #vangogh #claudelorrain #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -111,6 +113,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas que parecem a hora dourada"
+   },
+   "cs": {
+    "titre": "Obrazy jako zlatá hodinka"
    }
   },
   {
@@ -169,6 +174,11 @@
    "pt-BR": {
     "titre": "Pastores tocando flauta",
     "texte": "banha dois pastores holandeses numa luz quente e dourada que parece a da Itália. Aelbert Cuyp nunca foi à Itália: pegou essa luz emprestada de pintores que tinham ido e a derramou sobre os campos em volta de Dordrecht.",
+    "artiste": "Aelbert Cuyp"
+   },
+   "cs": {
+    "titre": "Hrající pastýři",
+    "texte": "zalévají dva nizozemské pastýře teplým, zlatým světlem, které vypadá jako Itálie. Aelbert Cuyp v Itálii nikdy nebyl: to světlo si půjčil od malířů, kteří tam byli, a vylil ho na pole kolem Dordrechtu.",
     "artiste": "Aelbert Cuyp"
    }
   },
@@ -229,6 +239,11 @@
     "titre": "Vista de La Crescenza",
     "texte": "é uma villa no campo, perto de Roma, pintada por volta de 1650. Claude passava os dias desenhando ao ar livre ali, e este é um dos raríssimos lugares reais que ele pintou exatamente como via.",
     "artiste": "Claude Lorrain"
+   },
+   "cs": {
+    "titre": "Pohled na La Crescenzu",
+    "texte": "je vila na venkově za Římem, namalovaná kolem roku 1650. Claude tam trávil dny kreslením pod širým nebem a tohle je jedno z mála skutečných míst, které namaloval přesně tak, jak je viděl.",
+    "artiste": "Claude Lorrain"
    }
   },
   {
@@ -288,6 +303,11 @@
     "titre": "Oliveiras",
     "texte": "é um dos cerca de quinze olivais que Van Gogh pintou em 1889, perto do asilo de Saint-Rémy. Os troncos se torcem como chamas. Só notei que as sombras sob as árvores são pintadas de azul graças ao app Artura, que dá zoom nos detalhes que passariam despercebidos.",
     "artiste": "Vincent van Gogh"
+   },
+   "cs": {
+    "titre": "Olivovníky",
+    "texte": "jsou jedním z asi patnácti olivových hájů, které Van Gogh namaloval roku 1889 poblíž ústavu v Saint-Rémy. Kmeny se kroutí jako plameny. Že jsou stíny pod stromy namalované modře, jsem si všimla jen díky aplikaci Artura, která přibližuje detaily, jež by ti unikly.",
+    "artiste": "Vincent van Gogh"
    }
   },
   {
@@ -346,6 +366,11 @@
    "pt-BR": {
     "titre": "Prados de Sahurs ao sol da manhã",
     "texte": "foi pintado na Normandia em 1894 por Alfred Sisley, um inglês que passou a vida inteira pintando a França. Ele pediu a cidadania francesa duas vezes e morreu em 1899 sem consegui-la.",
+    "artiste": "Alfred Sisley"
+   },
+   "cs": {
+    "titre": "Louky v Sahurs za ranního slunce",
+    "texte": "namaloval roku 1894 v Normandii Alfred Sisley, Angličan, který celý život maloval Francii. O francouzské občanství žádal dvakrát a roku 1899 zemřel, aniž by je dostal.",
     "artiste": "Alfred Sisley"
    }
   }

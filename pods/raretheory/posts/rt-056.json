@@ -1,0 +1,704 @@
+{
+  "id": "rt-056",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "0f2faa63-2a22-4384-a880-0981dac36e0d",
+  "titre": {
+    "en": "myths that are better than any movie",
+    "it": "miti che sono meglio di qualsiasi film",
+    "de": "mythen, die besser sind als jeder film",
+    "ro": "mituri mai tari decât orice film",
+    "tr": "her filmden daha iyi olan mitler",
+    "sk": "mýty, ktoré sú lepšie ako akýkoľvek film",
+    "pl": "mity, które są lepsze niż jakikolwiek film"
+  },
+  "legendes": {
+    "en": "some stories are so old that nobody knows who told them first. they're still better than most movies.\n\nlegends from the andes, from siberia and the arctic, from the pacific islands, from ancient india and from the british isles.\n\npick one and read the original tonight.\n\nsave this for ur next late-night rabbit hole.\n\n#mythology #folklore #history #curiosity #studytok",
+    "it": "alcune storie sono così antiche che nessuno sa chi le abbia raccontate per primo. sono ancora meglio della maggior parte dei film.\n\nleggende delle Ande, della Siberia e dell'Artico, delle isole del Pacifico, dell'India antica e delle isole britanniche.\n\nscegline una e leggi l'originale stasera.\n\nsalvalo per il tuo prossimo rabbit hole notturno.\n\n#mythology #folklore #history #curiosity #studytok #mitologia #leggende #perte",
+    "de": "manche geschichten sind so alt, dass keiner mehr weiß, wer sie zuerst erzählt hat. trotzdem sind sie besser als die meisten filme.\n\nlegenden aus den anden, aus sibirien und der arktis, von den pazifikinseln, aus dem alten indien und von den britischen inseln.\n\nsuch dir eine aus und lies heute abend das original.\n\nspeicher dir das für dein nächstes rabbit hole spät in der nacht.\n\n#studytok #learning #mythologie #geschichte #allgemeinwissen",
+    "ro": "unele povești sunt atât de vechi că nimeni nu știe cine le-a spus prima dată. tot sunt mai bune decât majoritatea filmelor.\n\nlegende din anzi, din siberia și arctica, din insulele pacificului, din india antică și din insulele britanice.\n\nalege una și citește diseară originalul.\n\nsalvează asta pt următorul tău rabbit hole de noapte.\n\n#studytok #learning #mitologie #folclor #romania",
+    "tr": "bazı hikâyeler o kadar eski ki ilk kimin anlattığını kimse bilmiyor. yine de çoğu filmden daha iyiler.\n\nand dağlarından, sibirya ve arktik'ten, pasifik adalarından, antik hindistan'dan ve britanya adaları'ndan efsaneler.\n\nbirini seç ve bu gece orijinalini oku.\n\nbir sonraki gece yarısı tavşan deliğin için kaydet.\n\n#studytok #learning #mitoloji #folklor #keşfet",
+    "sk": "niektoré príbehy sú také staré, že nikto nevie, kto ich rozprával ako prvý. stále sú lepšie než väčšina filmov.\n\nlegendy z Ánd, zo Sibíri a Arktídy, z tichomorských ostrovov, zo starovekej Indie a z Britských ostrovov.\n\nvyber si jeden a prečítaj si ten pôvodný ešte dnes večer.\n\nulož si to na najbližšiu nočnú králičiu noru.\n\n#mythology #folklore #history #curiosity #studytok #slovensko #skola",
+    "pl": "niektóre historie są tak stare, że nikt nie wie, kto opowiedział je pierwszy. nadal są lepsze niż większość filmów.\n\nlegendy z andów, z syberii i arktyki, z wysp pacyfiku, ze starożytnych indii i z wysp brytyjskich.\n\nwybierz jedną i przeczytaj dziś wieczorem oryginał.\n\nzapisz to na kolejną nocną wyprawę w króliczą norę.\n\n#studytok #learning #mitologia #folklor #legendy"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {
+    "images/banque/pyramide-pagode.jpg": "4d1b7b73-8442-41a4-83fa-2b71ec76af8c",
+    "images/banque/temple-peint.jpg": "2fdf2398-4d71-4a43-b57a-894d0bf41b20"
+  },
+  "notes": "Déclinaison G1 de rt-031 (3e et dernière de la famille, après rt-050 et rt-053 ; boîte du 09/12). Titre du parent MOT POUR MOT, même coupe de couverture, autre sous-titre. Autres traditions et sujets (aucune reprise de rt-031, rt-050 ni rt-053), autres photos, cta C (rt-031 avait A, rt-050 B, rt-053 C : la rotation reprend à C faute de mieux). Rien de violent ; aucune divinité d'une religion vivante présentée comme un simple mythe (les récits hindous sont des épopées et des contes, pas des dieux invoqués). Slide Sophia (4, « 03 — where i learn it ») : son LOGO, jamais une capture. Photos : pyramide et pharaon, illustration (4d1b7b73), temple grec peint (2fdf2398), sans visage réel ni marque.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/banque/pyramide-pagode.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.4
+          }
+        },
+        {
+          "image": "images/banque/temple-peint.jpg",
+          "cadrage": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      ],
+      "en": {
+        "titre": "myths that are better\nthan any movie",
+        "sous_titre": "passed down for ages"
+      },
+      "it": {
+        "titre": "miti che sono meglio\ndi qualsiasi film",
+        "sous_titre": "tramandati da secoli"
+      },
+      "de": {
+        "titre": "mythen, die besser\nsind als jeder film",
+        "sous_titre": "seit ewigkeiten erzählt"
+      },
+      "ro": {
+        "titre": "mituri mai tari decât\norice film",
+        "sous_titre": "vechi de secole"
+      },
+      "tr": {
+        "titre": "her filmden daha iyi\nolan mitler",
+        "sous_titre": "çağlar boyu anlatıldı"
+      },
+      "sk": {
+        "titre": "mýty, ktoré sú lepšie\nako akýkoľvek film",
+        "sous_titre": "odovzdávané celé veky"
+      },
+      "pl": {
+        "titre": "mity, które są lepsze\nniż jakikolwiek film",
+        "sous_titre": "opowiadane od wieków"
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of the Andes",
+        "sujets": [
+          "Viracocha and the Creation",
+          "Manco Cápac and Mama Ocllo",
+          "Inti, the Sun God",
+          "Mama Quilla",
+          "Pachamama",
+          "The Legend of Lake Titicaca",
+          "Illapa, the Thunder God",
+          "Supay",
+          "Ekeko",
+          "The Amaru Serpent"
+        ]
+      },
+      "it": {
+        "titre": "Leggende delle Ande",
+        "sujets": [
+          "Viracocha e la creazione",
+          "Manco Cápac e Mama Ocllo",
+          "Inti, il dio del Sole",
+          "Mama Quilla",
+          "Pachamama",
+          "La leggenda del lago Titicaca",
+          "Illapa, il dio del tuono",
+          "Supay",
+          "Ekeko",
+          "Il serpente Amaru"
+        ]
+      },
+      "de": {
+        "titre": "Legenden der Anden",
+        "sujets": [
+          "Viracocha und die Schöpfung",
+          "Manco Cápac und Mama Ocllo",
+          "Inti, der Sonnengott",
+          "Mama Quilla",
+          "Pachamama",
+          "Die Legende vom Titicacasee",
+          "Illapa, der Donnergott",
+          "Supay",
+          "Ekeko",
+          "Die Amaru-Schlange"
+        ]
+      },
+      "ro": {
+        "titre": "Legende din Anzi",
+        "sujets": [
+          "Viracocha și Creația",
+          "Manco Cápac și Mama Ocllo",
+          "Inti, zeul Soare",
+          "Mama Quilla",
+          "Pachamama",
+          "Legenda lacului Titicaca",
+          "Illapa, zeul tunetului",
+          "Supay",
+          "Ekeko",
+          "Șarpele Amaru"
+        ]
+      },
+      "tr": {
+        "titre": "And Efsaneleri",
+        "sujets": [
+          "Viracocha ve Yaratılış",
+          "Manco Cápac ve Mama Ocllo",
+          "Güneş Tanrısı Inti",
+          "Mama Quilla",
+          "Pachamama",
+          "Titicaca Gölü Efsanesi",
+          "Gök Gürültüsü Tanrısı Illapa",
+          "Supay",
+          "Ekeko",
+          "Amaru Yılanı"
+        ]
+      },
+      "sk": {
+        "titre": "Legendy Ánd",
+        "sujets": [
+          "Viracocha a stvorenie sveta",
+          "Manco Cápac a Mama Ocllo",
+          "Inti, boh slnka",
+          "Mama Quilla",
+          "Pachamama",
+          "Legenda o jazere Titicaca",
+          "Illapa, boh hromu",
+          "Supay",
+          "Ekeko",
+          "Had Amaru"
+        ]
+      },
+      "pl": {
+        "titre": "Legendy andyjskie",
+        "sujets": [
+          "Wirakocza i stworzenie świata",
+          "Manco Cápac i Mama Ocllo",
+          "Inti, bóg słońca",
+          "Mama Quilla",
+          "Pachamama",
+          "Legenda jeziora Titicaca",
+          "Illapa, bóg grzmotu",
+          "Supay",
+          "Ekeko",
+          "Wąż Amaru"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Siberian and Arctic Legends",
+        "sujets": [
+          "The Raven Who Made the World",
+          "Sedna",
+          "Nanook the Polar Bear",
+          "The Legend of the Northern Lights",
+          "Tulugaaq",
+          "Yakut Olonkho Epics",
+          "Ulgen and Erlik",
+          "Mother Earth Umay",
+          "The Sami Drum Spirits",
+          "The Legend of the Midnight Sun"
+        ]
+      },
+      "it": {
+        "titre": "Leggende della Siberia e dell'Artico",
+        "sujets": [
+          "Il corvo che creò il mondo",
+          "Sedna",
+          "Nanuk l'orso polare",
+          "La leggenda dell'aurora boreale",
+          "Tulugaaq",
+          "I poemi olonkho yakuti",
+          "Ülgen ed Erlik",
+          "Madre Terra Umay",
+          "Gli spiriti del tamburo sami",
+          "La leggenda del sole di mezzanotte"
+        ]
+      },
+      "de": {
+        "titre": "Sibirische und arktische Legenden",
+        "sujets": [
+          "Der Rabe, der die Welt erschuf",
+          "Sedna",
+          "Nanook, der Eisbär",
+          "Die Legende vom Nordlicht",
+          "Tulugaaq",
+          "Die jakutischen Olonchos-Epen",
+          "Ülgen und Erlik",
+          "Mutter Erde Umaj",
+          "Die Geister der samischen Trommel",
+          "Die Legende von der Mitternachtssonne"
+        ]
+      },
+      "ro": {
+        "titre": "Legende siberiene și arctice",
+        "sujets": [
+          "Corbul care a făcut lumea",
+          "Sedna",
+          "Nanook, ursul polar",
+          "Legenda aurorei boreale",
+          "Tulugaaq",
+          "Epopeile olonkho ale iakuților",
+          "Ülgen și Erlik",
+          "Mama Pământ Umay",
+          "Spiritele tobei sami",
+          "Legenda soarelui de la miezul nopții"
+        ]
+      },
+      "tr": {
+        "titre": "Sibirya ve Arktik Efsaneleri",
+        "sujets": [
+          "Dünyayı Yaratan Karga",
+          "Sedna",
+          "Kutup Ayısı Nanook",
+          "Kuzey Işıkları Efsanesi",
+          "Tulugaaq",
+          "Yakut Olonkho Destanları",
+          "Ülgen ve Erlik",
+          "Ana Yer Umay",
+          "Sami Davul Ruhları",
+          "Gece Yarısı Güneşi Efsanesi"
+        ]
+      },
+      "sk": {
+        "titre": "Sibírske a arktické legendy",
+        "sujets": [
+          "Havran, ktorý stvoril svet",
+          "Sedna",
+          "Nanook, ľadový medveď",
+          "Legenda o polárnej žiare",
+          "Tulugaaq",
+          "Jakutské eposy olonchko",
+          "Ülgen a Erlik",
+          "Matka Zem Umaj",
+          "Duchovia saamského bubna",
+          "Legenda o polnočnom slnku"
+        ]
+      },
+      "pl": {
+        "titre": "Legendy syberyjskie i arktyczne",
+        "sujets": [
+          "Kruk, który stworzył świat",
+          "Sedna",
+          "Nanuk, niedźwiedź polarny",
+          "Legenda zorzy polarnej",
+          "Tulugaaq",
+          "Jakuckie eposy ołonchcho",
+          "Ülgen i Erlik",
+          "Matka Ziemia Umaj",
+          "Duchy bębna Saamów",
+          "Legenda słońca o północy"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Pacific Island Myths",
+        "sujets": [
+          "Maui Fishing Up the Islands",
+          "Pele and Hi'iaka",
+          "Hina and the Moon",
+          "Tangaroa",
+          "Tāwhaki Climbs to Heaven",
+          "Rata and the Canoe",
+          "Lono and the Makahiki",
+          "Ku and the Breadfruit Tree",
+          "The Legend of Aitutaki",
+          "Nafanua"
+        ]
+      },
+      "it": {
+        "titre": "Miti delle isole del Pacifico",
+        "sujets": [
+          "Māui pesca le isole",
+          "Pele e Hiʻiaka",
+          "Hina e la Luna",
+          "Tangaroa",
+          "Tāwhaki sale in cielo",
+          "Rata e la canoa",
+          "Lono e il Makahiki",
+          "Kū e l'albero del pane",
+          "La leggenda di Aitutaki",
+          "Nafanua"
+        ]
+      },
+      "de": {
+        "titre": "Mythen der Pazifikinseln",
+        "sujets": [
+          "Maui angelt die Inseln",
+          "Pele und Hiʻiaka",
+          "Hina und der Mond",
+          "Tangaroa",
+          "Tāwhaki steigt in den Himmel",
+          "Rata und das Kanu",
+          "Lono und das Makahiki-Fest",
+          "Kū und der Brotfruchtbaum",
+          "Die Legende von Aitutaki",
+          "Nafanua"
+        ]
+      },
+      "ro": {
+        "titre": "Mituri din insulele Pacificului",
+        "sujets": [
+          "Māui pescuiește insulele",
+          "Pele și Hiʻiaka",
+          "Hina și Luna",
+          "Tangaroa",
+          "Tāwhaki urcă la cer",
+          "Rata și canoea",
+          "Lono și Makahiki",
+          "Ku și arborele de pâine",
+          "Legenda din Aitutaki",
+          "Nafanua"
+        ]
+      },
+      "tr": {
+        "titre": "Pasifik Adaları Mitleri",
+        "sujets": [
+          "Maui Adaları Oltayla Çıkarıyor",
+          "Pele ve Hi'iaka",
+          "Hina ve Ay",
+          "Tangaroa",
+          "Tāwhaki Göğe Tırmanıyor",
+          "Rata ve Kano",
+          "Lono ve Makahiki",
+          "Ku ve Ekmek Ağacı",
+          "Aitutaki Efsanesi",
+          "Nafanua"
+        ]
+      },
+      "sk": {
+        "titre": "Mýty tichomorských ostrovov",
+        "sujets": [
+          "Maui vylovuje ostrovy",
+          "Pele a Hiʻiaka",
+          "Hina a Mesiac",
+          "Tangaroa",
+          "Tāwhaki stúpa do neba",
+          "Rata a kánoe",
+          "Lono a Makahiki",
+          "Ku a chlebovník",
+          "Legenda o Aitutaki",
+          "Nafanua"
+        ]
+      },
+      "pl": {
+        "titre": "Mity wysp Pacyfiku",
+        "sujets": [
+          "Maui łowi wyspy",
+          "Pele i Hiʻiaka",
+          "Hina i Księżyc",
+          "Tangaroa",
+          "Tāwhaki wspina się do nieba",
+          "Rata i kanu",
+          "Lono i Makahiki",
+          "Kū i drzewo chlebowe",
+          "Legenda o Aitutaki",
+          "Nafanua"
+        ]
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "where i learn it",
+        "paragraphes": [
+          "Sophia gives me one lesson a day, written by actual professors, with a little quiz after. history, philosophy, science, geopolitics, literature, economics.",
+          "10 minutes a day, and the myths come with their history."
+        ]
+      },
+      "it": {
+        "titre": "dove le imparo",
+        "paragraphes": [
+          "Sophia mi dà una lezione al giorno su storia, filosofia, scienze, geopolitica, letteratura o economia, scritta da veri professori, con un quiz alla fine.",
+          "10 minuti al giorno, e i miti arrivano con tutta la loro storia."
+        ]
+      },
+      "de": {
+        "titre": "wo ich das lerne",
+        "paragraphes": [
+          "Sophia gibt mir jeden tag eine lektion, geschrieben von echten professoren, mit einem kleinen quiz danach. geschichte, philosophie, wissenschaft, geopolitik, literatur, wirtschaft.",
+          "10 minuten am tag, und die mythen kommen mit ihrer geschichte."
+        ]
+      },
+      "ro": {
+        "titre": "unde învăț asta",
+        "paragraphes": [
+          "Sophia îmi dă câte o lecție scurtă pe zi, scrisă de profesori adevărați, cu un mic quiz la final. despre istorie, filozofie, științe, geopolitică, literatură, economie.",
+          "10 minute pe zi, iar miturile vin cu istoria lor."
+        ]
+      },
+      "tr": {
+        "titre": "öğrendiğim yer",
+        "paragraphes": [
+          "Sophia bana günde bir ders veriyor, gerçek profesörlerin yazdığı, sonunda da küçük bir quiz olan. tarih, felsefe, bilim, jeopolitik, edebiyat, ekonomi.",
+          "günde 10 dakika, ve artık her mit tarihiyle birlikte geliyor."
+        ]
+      },
+      "sk": {
+        "titre": "tu sa to učím",
+        "paragraphes": [
+          "Sophia mi dáva jednu lekciu denne, píšu ich skutoční profesori a po každej je malý kvíz. ide o dejepis, filozofiu, vedu, geopolitiku, literatúru a ekonómiu.",
+          "10 minút denne a mýty majú aj svoje dejiny."
+        ]
+      },
+      "pl": {
+        "titre": "gdzie się tego uczę",
+        "paragraphes": [
+          "Sophia daje mi jedną lekcję dziennie, napisaną przez prawdziwych profesorów, z małym quizem na końcu. historia, filozofia, nauka, geopolityka, literatura, ekonomia.",
+          "10 minut dziennie, a mity przychodzą razem ze swoją historią."
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of Ancient India",
+        "sujets": [
+          "The Churning of the Ocean",
+          "Savitri and Satyavan",
+          "Nala and Damayanti",
+          "Shakuntala",
+          "The Legend of Ganga's Descent",
+          "Hanuman Leaps the Ocean",
+          "Prahlada and Narasimha",
+          "The Story of Markandeya",
+          "The Panchatantra Tales",
+          "The Jataka Tales"
+        ]
+      },
+      "it": {
+        "titre": "Leggende dell'India antica",
+        "sujets": [
+          "La zangolatura dell'oceano",
+          "Savitri e Satyavan",
+          "Nala e Damayanti",
+          "Shakuntala",
+          "La leggenda della discesa del Gange",
+          "Hanuman salta l'oceano",
+          "Prahlada e Narasimha",
+          "La storia di Markandeya",
+          "Le storie del Panchatantra",
+          "I racconti Jataka"
+        ]
+      },
+      "de": {
+        "titre": "Legenden des alten Indien",
+        "sujets": [
+          "Das Quirlen des Milchozeans",
+          "Savitri und Satyavan",
+          "Nala und Damayanti",
+          "Shakuntala",
+          "Die Legende von Gangas Herabkunft",
+          "Hanuman springt über das Meer",
+          "Prahlada und Narasimha",
+          "Die Geschichte von Markandeya",
+          "Die Erzählungen des Panchatantra",
+          "Die Jataka-Erzählungen"
+        ]
+      },
+      "ro": {
+        "titre": "Legende din India antică",
+        "sujets": [
+          "Frământarea oceanului",
+          "Savitri și Satyavan",
+          "Nala și Damayanti",
+          "Shakuntala",
+          "Legenda coborârii Gangei",
+          "Hanuman sare peste ocean",
+          "Prahlada și Narasimha",
+          "Povestea lui Markandeya",
+          "Povestirile Panchatantra",
+          "Poveștile Jataka"
+        ]
+      },
+      "tr": {
+        "titre": "Antik Hindistan Efsaneleri",
+        "sujets": [
+          "Okyanusun Çalkalanması",
+          "Savitri ve Satyavan",
+          "Nala ve Damayanti",
+          "Shakuntala",
+          "Ganga'nın İnişi Efsanesi",
+          "Hanuman Okyanusu Aşıyor",
+          "Prahlada ve Narasimha",
+          "Markandeya'nın Hikâyesi",
+          "Panchatantra Masalları",
+          "Jataka Masalları"
+        ]
+      },
+      "sk": {
+        "titre": "Legendy starovekej Indie",
+        "sujets": [
+          "Zrážanie oceánu",
+          "Savitri a Satjavan",
+          "Nala a Damajantí",
+          "Šakuntala",
+          "Legenda o zostupe Gangy",
+          "Hanumán preskakuje oceán",
+          "Prahláda a Narasimha",
+          "Príbeh o Márkandéjovi",
+          "Pančatantra",
+          "Džátaky"
+        ]
+      },
+      "pl": {
+        "titre": "Legendy starożytnych Indii",
+        "sujets": [
+          "Ubijanie oceanu",
+          "Sawitri i Satjawan",
+          "Nala i Damajanti",
+          "Śakuntala",
+          "Legenda o zstąpieniu Gangi",
+          "Hanuman przeskakuje ocean",
+          "Prahlada i Narasimha",
+          "Opowieść o Markandeji",
+          "Opowieści z Pańczatantry",
+          "Dżataki"
+        ]
+      }
+    },
+    {
+      "type": "categorie",
+      "en": {
+        "titre": "Legends of the British Isles",
+        "sujets": [
+          "King Arthur and Excalibur",
+          "The Legend of Tristan and Iseult",
+          "Beowulf",
+          "Robin Hood",
+          "The Green Knight",
+          "Lady Godiva",
+          "The Legend of Brân the Blessed",
+          "The Mabinogion",
+          "Herne the Hunter",
+          "The Loch Ness Monster"
+        ]
+      },
+      "it": {
+        "titre": "Leggende delle isole britanniche",
+        "sujets": [
+          "Re Artù ed Excalibur",
+          "La leggenda di Tristano e Isotta",
+          "Beowulf",
+          "Robin Hood",
+          "Il Cavaliere Verde",
+          "Lady Godiva",
+          "La leggenda di Brân il Benedetto",
+          "I Mabinogion",
+          "Herne il Cacciatore",
+          "Il mostro di Loch Ness"
+        ]
+      },
+      "de": {
+        "titre": "Legenden der Britischen Inseln",
+        "sujets": [
+          "König Artus und Excalibur",
+          "Tristan und Isolde",
+          "Beowulf",
+          "Robin Hood",
+          "Der Grüne Ritter",
+          "Lady Godiva",
+          "Die Legende von Brân dem Gesegneten",
+          "Das Mabinogion",
+          "Herne der Jäger",
+          "Das Ungeheuer von Loch Ness"
+        ]
+      },
+      "ro": {
+        "titre": "Legende din Insulele Britanice",
+        "sujets": [
+          "Regele Arthur și Excalibur",
+          "Legenda lui Tristan și Isolda",
+          "Beowulf",
+          "Robin Hood",
+          "Cavalerul Verde",
+          "Lady Godiva",
+          "Legenda lui Brân cel Binecuvântat",
+          "Mabinogion",
+          "Herne Vânătorul",
+          "Monstrul din Loch Ness"
+        ]
+      },
+      "tr": {
+        "titre": "Britanya Adaları Efsaneleri",
+        "sujets": [
+          "Kral Arthur ve Excalibur",
+          "Tristan ve Iseult Efsanesi",
+          "Beowulf",
+          "Robin Hood",
+          "Yeşil Şövalye",
+          "Lady Godiva",
+          "Kutsanmış Brân Efsanesi",
+          "Mabinogion",
+          "Avcı Herne",
+          "Loch Ness Canavarı"
+        ]
+      },
+      "sk": {
+        "titre": "Legendy Britských ostrovov",
+        "sujets": [
+          "Kráľ Artuš a Excalibur",
+          "Legenda o Tristanovi a Izolde",
+          "Beowulf",
+          "Robin Hood",
+          "Zelený rytier",
+          "Lady Godiva",
+          "Legenda o Brânovi Požehnanom",
+          "Mabinogion",
+          "Herne Lovec",
+          "Netvor z Loch Ness"
+        ]
+      },
+      "pl": {
+        "titre": "Legendy Wysp Brytyjskich",
+        "sujets": [
+          "Król Artur i Excalibur",
+          "Legenda o Tristanie i Izoldzie",
+          "Beowulf",
+          "Robin Hood",
+          "Zielony Rycerz",
+          "Lady Godiva",
+          "Legenda o Bránie Błogosławionym",
+          "Mabinogion",
+          "Herne Łowca",
+          "Potwór z Loch Ness"
+        ]
+      }
+    },
+    {
+      "type": "fin",
+      "en": {
+        "texte": "save this and pick one myth for tonight. find the oldest version u can, not the cartoon one.",
+        "gras": "OR.. keep scrolling past the best stories ever told."
+      },
+      "it": {
+        "texte": "salvalo e scegli un mito per stasera. trova la versione più antica che puoi, non quella dei cartoni animati.",
+        "gras": "O.. continua a scrollare oltre le storie più belle mai raccontate."
+      },
+      "de": {
+        "texte": "speicher dir das und such dir einen mythos für heute abend aus. finde die älteste version, nicht die zeichentrickfassung.",
+        "gras": "ODER.. scroll weiter an den besten geschichten vorbei."
+      },
+      "ro": {
+        "texte": "salvează asta și alege un mit pt diseară. caută cea mai veche versiune pe care o găsești, nu pe cea de desene animate.",
+        "gras": "SAU.. continuă să treci pe lângă cele mai bune povești din lume."
+      },
+      "tr": {
+        "texte": "bunu kaydet ve bu gece için bir mit seç. çizgi filmdekini değil, bulabileceğin en eski hâlini oku.",
+        "gras": "YA DA.. anlatılmış en güzel hikâyeleri kaydırıp geç."
+      },
+      "sk": {
+        "texte": "ulož si to a vyber si jeden mýtus na dnes večer. nájdi jeho najstaršiu verziu, nie kreslenú.",
+        "gras": "ALEBO.. scrolluj ďalej popri najlepších príbehoch sveta."
+      },
+      "pl": {
+        "texte": "zapisz to i wybierz jeden mit na dziś. znajdź najstarszą wersję, a nie tę z bajki.",
+        "gras": "ALBO.. dalej przewijaj obok najlepszych historii na świecie."
+      }
+    }
+  ]
+}

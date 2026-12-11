@@ -27,7 +27,8 @@
   "nl": "5 nutteloze skills waardoor je meteen cooler bent",
   "ro": "5 abilități inutile care te fac instant mai cool",
   "sl": "5 nekoristnih veščin, s katerimi si takoj bolj kul",
-  "sv": "5 meningslösa färdigheter som gör dig coolare direkt"
+  "sv": "5 meningslösa färdigheter som gör dig coolare direkt",
+  "bg": "5 безполезни умения, които веднага впечатляват"
  },
  "legendes": {
   "en": "5 Pointless Skills That Make You Instantly Cooler #skills #learnontiktok #selfimprovement",
@@ -51,13 +52,14 @@
   "nl": "5 nutteloze skills waardoor je meteen cooler bent #skills #zelfontwikkeling #leren",
   "ro": "5 abilități inutile care te fac instant mai cool #abilități #dezvoltarepersonală #învățare",
   "sl": "5 nekoristnih veščin, s katerimi si takoj bolj kul #veščine #osebnarast #učenje",
-  "sv": "5 meningslösa färdigheter som gör dig coolare direkt #färdigheter #självutveckling #lärande"
+  "sv": "5 meningslösa färdigheter som gör dig coolare direkt #färdigheter #självutveckling #lärande",
+  "bg": "5 безполезни умения, които веднага впечатляват #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "Cinderella (Instrumental)",
   "url": "https://www.tiktok.com/music/cinderella-instrumental-7638943072840910864"
  },
- "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt). 29/11 : ajouté en fi et no ; faute de vidéos natives (ou d'une miniature sans visage de Michael Jackson), en fi le sifflet devient le pen spinning et le moonwalk le jonglage ; en no le sifflet devient un tour de cartes, la pièce le jonglage, les cartes le Rubik's cube et le moonwalk le poirier. 29/11 : ajouté en cs, sk, hr, hu et nl ; faute de vidéos natives, des étapes changent : en sk la pièce devient un tour de cartes, les cartes le jonglage, le moonwalk la lecture des pensées ; en hr les cartes deviennent 5 tours de magie, le moonwalk la lévitation ; en hu le sifflet devient le jonglage ; en nl le sifflet devient le jonglage, la pièce des tours de magie, les cartes le bonneteau. 02/12 : ajouté en ro, sl et sv selon la règle du 02/12 (une recherche native, sinon la vidéo anglaise de l'étape) : vidéos natives en ro pour le sifflet, la pièce et les cartes, en sl pour les cartes ; toutes les autres étapes gardent la vidéo anglaise du deck (le moonwalk partout, et tout en sv).",
+ "notes": "Variante de fa-003 (sa reprise à 2,5 M, sans « ! »). cta A. Sophia à l'étape 3 « KNOW A FUN FACT FOR EVERY SITUATION ». Pas d'UnSwipe. Autres compétences (siffler avec les doigts, rouler une pièce, mélanger les cartes, moonwalk), autres vidéos. en, de et pt (Portugal). 27/11 : ajouté en pl et tr ; faute de moonwalk natif sans visage de Michael Jackson, le moonwalk devient le pen spinning en pl. 28/11 : ajouté en sr ; faute de vidéos natives, la pièce devient le tour de l'élastique, les cartes le pen spinning et le moonwalk le jonglage. 29/11 : ajouté en et et lt ; faute de vidéos natives, le sifflet devient le jonglage, la pièce un tour de cartes (et) ou de l'élastique (lt), le moonwalk la samba (et) ou la valse lente (lt). 29/11 : ajouté en fi et no ; faute de vidéos natives (ou d'une miniature sans visage de Michael Jackson), en fi le sifflet devient le pen spinning et le moonwalk le jonglage ; en no le sifflet devient un tour de cartes, la pièce le jonglage, les cartes le Rubik's cube et le moonwalk le poirier. 29/11 : ajouté en cs, sk, hr, hu et nl ; faute de vidéos natives, des étapes changent : en sk la pièce devient un tour de cartes, les cartes le jonglage, le moonwalk la lecture des pensées ; en hr les cartes deviennent 5 tours de magie, le moonwalk la lévitation ; en hu le sifflet devient le jonglage ; en nl le sifflet devient le jonglage, la pièce des tours de magie, les cartes le bonneteau. 02/12 : ajouté en ro, sl et sv selon la règle du 02/12 (une recherche native, sinon la vidéo anglaise de l'étape) : vidéos natives en ro pour le sifflet, la pièce et les cartes, en sl pour les cartes ; toutes les autres étapes gardent la vidéo anglaise du deck (le moonwalk partout, et tout en sv). 09/12 : ajouté en bg ; toutes les vidéos en anglais (aucune vidéo bulgare au niveau pour le sifflet, la pièce, le mélange de cartes et le moonwalk).",
  "slides": [
   {
    "type": "couverture",
@@ -520,6 +522,24 @@
       }
      ]
     ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "5",
+       "bronze": true
+      }
+     ],
+     "БЕЗПОЛЕЗНИ УМЕНИЯ",
+     "КОИТО ВЕДНАГА",
+     [
+      {
+       "t": "ВПЕЧАТЛЯВАТ",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -843,6 +863,21 @@
     "titre": [
      "VISSLA MED",
      "FINGRARNA"
+    ],
+    "video": {
+     "id": "FCVDBmISkb0",
+     "titre": "Learn How To Whistle With Your Fingers Correctly In One Minute",
+     "chaine": "Cleverly",
+     "vues": "6.2M views",
+     "date": "9 years ago",
+     "duree": "1:00",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mGARwanznO9v7FNvqNU3Y-rCazCyf3MdPkpPSRMx-w-g=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "СВИРИ С",
+     "ПРЪСТИ"
     ],
     "video": {
      "id": "FCVDBmISkb0",
@@ -1186,6 +1221,21 @@
      "duree": "5:23",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfl-uIm_qPFEB0SA6FhHFzyauPPp3b43uTq-nWsk7eo2k=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ТЪРКАЛЯЙ МОНЕТА",
+     "ПО КОКАЛЧЕТАТА"
+    ],
+    "video": {
+     "id": "wbokdZh7_Gg",
+     "titre": "Coin Trick: How to Roll a Coin Across Your Knuckles [HD]",
+     "chaine": "52Kards",
+     "vues": "19M views",
+     "date": "14 years ago",
+     "duree": "5:23",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nfl-uIm_qPFEB0SA6FhHFzyauPPp3b43uTq-nWsk7eo2k=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1474,6 +1524,19 @@
      "texte": [
       "lär dig något nytt varje dag,",
       "på 5 minuter."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "ЗНАЙ ЛЮБОПИТЕН ФАКТ",
+     "ЗА ВСЯКА СИТУАЦИЯ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново всеки ден,",
+      "за 5 минути."
      ]
     }
    }
@@ -1809,6 +1872,21 @@
      "duree": "8:06",
      "avatar": "https://yt3.ggpht.com/cHunnVr-52XnDIdM3izDltpnOvykNKpbTeXQ880tofpzjPtfOBu1aX2aHIOkNwi8Z5_1ofZ-=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "РАЗБЪРКВАЙ КАРТИ",
+     "КАТО КРУПИЕ"
+    ],
+    "video": {
+     "id": "NdCia_d1u5c",
+     "titre": "How to shuffle cards for beginners // Riffle Shuffle with Bridge in the hands tutorial",
+     "chaine": "Jason Parker",
+     "vues": "3.9M views",
+     "date": "7 years ago",
+     "duree": "8:06",
+     "avatar": "https://yt3.ggpht.com/cHunnVr-52XnDIdM3izDltpnOvykNKpbTeXQ880tofpzjPtfOBu1aX2aHIOkNwi8Z5_1ofZ-=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -2117,6 +2195,21 @@
    "sv": {
     "titre": [
      "MOONWALK"
+    ],
+    "video": {
+     "id": "QGm6v9-1ZBU",
+     "titre": "How to Moonwalk (Dance Moves Tutorial) | Mihran Kirakosian",
+     "chaine": "MihranTV",
+     "vues": "15M views",
+     "date": "9 years ago",
+     "duree": "6:55",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nh2ooSofRqRR5dqOeSdIZo_JGB3y15N-Gz2NoxMz1dXkw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "НАПРАВИ",
+     "МУНУОК"
     ],
     "video": {
      "id": "QGm6v9-1ZBU",

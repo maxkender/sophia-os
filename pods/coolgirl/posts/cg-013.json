@@ -1,0 +1,1166 @@
+{
+ "id": "cg-013",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+  "vues": 33500,
+  "publie_le": "2026-02-21",
+  "accroche": "8 psychology concepts you probably haven’t heard of but will immediately recognize in your own life"
+ },
+ "titre": {
+  "en": "8 psychology concepts you probably haven’t heard of but will immediately recognize in your own life",
+  "hu": "8 pszichológiai jelenség amiről valószínűleg nem hallottál, de rögtön felismered a saját életedben",
+  "sr": "8 psiholoških pojmova za koje verovatno nisi čula, ali ćeš ih odmah prepoznati u svom životu",
+  "it": "8 concetti di psicologia di cui forse non hai mai sentito parlare ma che riconoscerai subito nella tua vita",
+  "ro": "8 concepte de psihologie de care probabil n-ai auzit, dar pe care le vei recunoaște imediat în viața ta",
+  "pt-BR": "8 conceitos de psicologia que você provavelmente nunca ouviu falar, mas vai reconhecer na hora na sua vida",
+  "tr": "8 psikoloji kavramı muhtemelen hiç duymadığın ama kendi hayatında hemen tanıyacağın"
+ },
+ "legendes": {
+  "en": "last one blew my mind 🧠 follow for more psychology concepts\n\n#psychology #itgirl #selfdevelopment #mindset #coolgirl",
+  "hu": "az utolsó teljesen lenyűgözött 🧠 kövess további pszichológiai jelenségekért\n\n#pszichológia #itgirl #önfejlesztés #gondolkodás #tudás",
+  "sr": "poslednji me je oduševio 🧠 prati za još psiholoških pojmova\n\n#psihologija #itgirl #samorazvoj #mindset #znanje",
+  "it": "l’ultimo mi ha sconvolta 🧠 seguimi per altri concetti di psicologia\n\n#psicologia #itgirl #crescitapersonale #mindset #cultura",
+  "ro": "ultimul m-a lăsat fără cuvinte 🧠 urmărește-mă pentru mai multe concepte de psihologie\n\n#psihologie #itgirl #dezvoltarepersonala #mindset #cultura",
+  "pt-BR": "o último me deixou chocada 🧠 me segue para mais conceitos de psicologia\n\n#psicologia #itgirl #autodesenvolvimento #mindset #conhecimento",
+  "tr": "sonuncusu aklımı başımdan aldı 🧠 daha fazla psikoloji kavramı için takip et\n\n#psikoloji #itgirl #kişiselgelişim #mindset #bilgi"
+ },
+ "musique": {
+  "titre": "Ethereal",
+  "url": "https://www.tiktok.com/music/ethereal-7281761738507176737"
+ },
+ "notes": "Remake d'un post prouvé (33,5 k) : « 8 psychology concepts » (21/02, 9 slides : la couverture et huit notions, chacune un titre en capitales et un paragraphe en Open Sans Bold sur une photo) refait SANS IA : ses photos au pixel près, ses textes retirés par `npm run fond` (FSR d'OpenCV) et réécrits dans les 7 langues, ses fautes corrigées (« FRANLIN », « DISCONTINUTY »). Slide 7 (sur sa photo de galerie de tableaux) : sa « cognitive dissonance » devient le conseil Artura, « the mere exposure effect » (Zajonc, 1968 : plus on voit une chose, plus on tend à l’aimer), avec « one masterpiece a day with an app like Artura » et le LOGO dessous ; jamais une capture.",
+ "images": {
+  "images/source/7609346312080772374/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 1
+  },
+  "images/source/7609346312080772374/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 2
+  },
+  "images/source/7609346312080772374/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 3
+  },
+  "images/source/7609346312080772374/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 4
+  },
+  "images/source/7609346312080772374/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 5
+  },
+  "images/source/7609346312080772374/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 6
+  },
+  "images/source/7609346312080772374/7.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 7
+  },
+  "images/source/7609346312080772374/8.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 8
+  },
+  "images/source/7609346312080772374/9.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@coolgirllegacy/photo/7609346312080772374",
+   "slide": 9
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7609346312080772374/1.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      40,
+      569,
+      989,
+      111
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      128,
+      678,
+      884,
+      59
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      128,
+      721,
+      884,
+      62
+     ]
+    },
+    {
+     "id": "t",
+     "type": "titre",
+     "efface": "rien",
+     "box": [
+      20,
+      567,
+      1040,
+      115
+     ],
+     "taille": 92,
+     "pas": 1.0,
+     "largeur": 1000
+    },
+    {
+     "id": "p",
+     "type": "texte",
+     "efface": "rien",
+     "box": [
+      40,
+      682,
+      1000,
+      100
+     ],
+     "taille": 39,
+     "pas": 1.1,
+     "largeur": 960
+    }
+   ],
+   "en": {
+    "t": "8 psychology concepts",
+    "p": "you probably haven’t heard of but will\nimmediately recognize in your own life"
+   },
+   "hu": {
+    "t": "8 pszichológiai jelenség",
+    "p": "amiről valószínűleg nem hallottál, de rögtön\nfelismered a saját életedben"
+   },
+   "sr": {
+    "t": "8 psiholoških pojmova",
+    "p": "za koje verovatno nisi čula, ali ćeš ih\nodmah prepoznati u svom životu"
+   },
+   "it": {
+    "t": "8 concetti di psicologia",
+    "p": "di cui forse non hai mai sentito parlare\nma che riconoscerai subito nella tua vita"
+   },
+   "ro": {
+    "t": "8 concepte de psihologie",
+    "p": "de care probabil n-ai auzit, dar pe care\nle vei recunoaște imediat în viața ta"
+   },
+   "pt-BR": {
+    "t": "8 conceitos de psicologia",
+    "p": "que você provavelmente nunca ouviu falar,\nmas vai reconhecer na hora na sua vida"
+   },
+   "tr": {
+    "t": "8 psikoloji kavramı",
+    "p": "muhtemelen hiç duymadığın ama kendi\nhayatında hemen tanıyacağın"
+   },
+   "fond": "images/fond/7609346312080772374/1.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/2.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      258,
+      805,
+      553,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      189,
+      890,
+      711,
+      53
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      193,
+      942,
+      701,
+      52
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      223,
+      994,
+      640,
+      52
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      214,
+      1046,
+      659,
+      53
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      459,
+      1098,
+      152,
+      44
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      165,
+      788,
+      760,
+      80
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 720,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      165,
+      823,
+      760,
+      386
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 720,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "THE CHEERLEADER EFFECT",
+    "p": "People look more attractive in a group than alone. Your brain averages faces together, softening imperfections. That’s why group photos always hit harder."
+   },
+   "hu": {
+    "t": "A CHEERLEADER-HATÁS",
+    "p": "Az emberek csoportban vonzóbbnak tűnnek, mint egyedül. Az agyad átlagolja az arcokat, és elsimítja a hibákat. Ezért jobbak mindig a csoportképek."
+   },
+   "sr": {
+    "t": "EFEKAT NAVIJAČICA",
+    "p": "Ljudi izgledaju privlačnije u grupi nego sami. Mozak uprosečava lica i ublažava nesavršenosti. Zato su grupne fotografije uvek bolje."
+   },
+   "it": {
+    "t": "L’EFFETTO CHEERLEADER",
+    "p": "Le persone sembrano più attraenti in gruppo che da sole. Il cervello fa la media dei volti e ammorbidisce le imperfezioni. Ecco perché le foto di gruppo colpiscono di più."
+   },
+   "ro": {
+    "t": "EFECTUL MAJORETEI",
+    "p": "Oamenii par mai atrăgători în grup decât singuri. Creierul face media fețelor și estompează imperfecțiunile. De asta pozele de grup ies mereu mai bine."
+   },
+   "pt-BR": {
+    "t": "O EFEITO LÍDER DE TORCIDA",
+    "p": "As pessoas parecem mais atraentes em grupo do que sozinhas. O cérebro faz uma média dos rostos e suaviza as imperfeições. Por isso as fotos em grupo sempre ficam melhores."
+   },
+   "tr": {
+    "t": "AMİGO KIZ ETKİSİ",
+    "p": "İnsanlar grup içinde tek başlarına olduklarından daha çekici görünür. Beynin yüzlerin ortalamasını alır ve kusurları yumuşatır. Grup fotoğraflarının hep daha iyi durmasının sebebi bu."
+   },
+   "fond": "images/fond/7609346312080772374/2.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/3.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      293,
+      879,
+      493,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      287,
+      955,
+      539,
+      44
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      248,
+      1007,
+      618,
+      53
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      278,
+      1059,
+      559,
+      53
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      343,
+      1111,
+      427,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      175,
+      862,
+      760,
+      80
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 720,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      175,
+      888,
+      760,
+      342
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 720,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "THE SPOTLIGHT EFFECT",
+    "p": "You overestimate how much people notice you. That awkward thing you said? They probably forgot within minutes."
+   },
+   "hu": {
+    "t": "A REFLEKTORFÉNY-HATÁS",
+    "p": "Túlbecsülöd, mennyire figyelnek rád az emberek. Az a kínos mondatod? Valószínűleg perceken belül elfelejtették."
+   },
+   "sr": {
+    "t": "EFEKAT REFLEKTORA",
+    "p": "Precenjuješ koliko te ljudi primećuju. Ona neprijatna stvar koju si rekla? Verovatno su je zaboravili za nekoliko minuta."
+   },
+   "it": {
+    "t": "L’EFFETTO RIFLETTORE",
+    "p": "Sopravvaluti quanto gli altri ti notino. Quella cosa imbarazzante che hai detto? Probabilmente l’hanno dimenticata in pochi minuti."
+   },
+   "ro": {
+    "t": "EFECTUL REFLECTORULUI",
+    "p": "Supraestimezi cât de mult te observă ceilalți. Lucrul jenant pe care l-ai spus? Probabil l-au uitat în câteva minute."
+   },
+   "pt-BR": {
+    "t": "O EFEITO HOLOFOTE",
+    "p": "Você superestima o quanto as pessoas reparam em você. Aquela coisa constrangedora que você disse? Provavelmente esqueceram em minutos."
+   },
+   "tr": {
+    "t": "SPOT IŞIĞI ETKİSİ",
+    "p": "İnsanların seni ne kadar fark ettiğini abartırsın. Söylediğin o tuhaf şey mi? Muhtemelen birkaç dakikada unuttular."
+   },
+   "fond": "images/fond/7609346312080772374/3.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/4.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      209,
+      323,
+      673,
+      54
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      267,
+      395,
+      558,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      212,
+      447,
+      666,
+      52
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      204,
+      499,
+      681,
+      53
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      254,
+      551,
+      584,
+      52
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      210,
+      603,
+      662,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      165,
+      306,
+      760,
+      88
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 720,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      165,
+      328,
+      760,
+      394
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 720,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "THE BENJAMIN FRANKLIN EFFECT",
+    "p": "If someone does you a favour, they’re more likely to like you after. Their brain assumes, “I helped them, so I must like them.” Asking for small help builds connection faster."
+   },
+   "hu": {
+    "t": "A BENJAMIN FRANKLIN-HATÁS",
+    "p": "Ha valaki szívességet tesz neked, utána jobban fog kedvelni. Az agya azt gondolja: „Segítettem neki, tehát biztosan kedvelem.” Egy kis segítség kérése gyorsabban köt össze."
+   },
+   "sr": {
+    "t": "EFEKAT BENDŽAMINA FRENKLINA",
+    "p": "Ako ti neko učini uslugu, posle će te više voleti. Njegov mozak zaključi: „Pomogao sam joj, znači da mi se sviđa.” Traženje male pomoći brže gradi bliskost."
+   },
+   "it": {
+    "t": "L’EFFETTO BENJAMIN FRANKLIN",
+    "p": "Se qualcuno ti fa un favore, dopo è più probabile che tu gli piaccia. Il suo cervello pensa: “L’ho aiutata, quindi mi deve piacere.” Chiedere un piccolo aiuto crea legami più in fretta."
+   },
+   "ro": {
+    "t": "EFECTUL BENJAMIN FRANKLIN",
+    "p": "Dacă cineva îți face o favoare, e mai probabil să te placă după aceea. Creierul lui își spune: „Am ajutat-o, deci trebuie s-o plac.” Să ceri un mic ajutor apropie oamenii mai repede."
+   },
+   "pt-BR": {
+    "t": "O EFEITO BENJAMIN FRANKLIN",
+    "p": "Se alguém te faz um favor, a tendência é gostar mais de você depois. O cérebro pensa: “Eu a ajudei, então devo gostar dela.” Pedir uma pequena ajuda cria conexão mais rápido."
+   },
+   "tr": {
+    "t": "BENJAMIN FRANKLIN ETKİSİ",
+    "p": "Biri sana bir iyilik yaparsa, sonrasında seni sevme ihtimali artar. Beyni şöyle düşünür: “Ona yardım ettim, demek ki onu seviyorum.” Küçük bir yardım istemek bağı hızlandırır."
+   },
+   "fond": "images/fond/7609346312080772374/4.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/5.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      70,
+      236,
+      632,
+      56
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      162,
+      321,
+      469,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      119,
+      373,
+      537,
+      44
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      127,
+      426,
+      522,
+      51
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      120,
+      477,
+      537,
+      52
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      211,
+      529,
+      353,
+      44
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      68,
+      219,
+      640,
+      90
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 600,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      68,
+      254,
+      640,
+      386
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 600,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "ILLUSION OF TRANSPARENCY",
+    "p": "You think your nerves or awkwardness are obvious to everyone. They’re not. Most people are too busy thinking about themselves."
+   },
+   "hu": {
+    "t": "AZ ÁTLÁTSZÓSÁG ILLÚZIÓJA",
+    "p": "Azt hiszed, az idegességed vagy az esetlenséged mindenkinek nyilvánvaló. Pedig nem. A legtöbben túlságosan el vannak foglalva önmagukkal."
+   },
+   "sr": {
+    "t": "ILUZIJA PROVIDNOSTI",
+    "p": "Misliš da su tvoja nervoza ili nespretnost svima očigledne. Nisu. Većina ljudi je previše zauzeta razmišljanjem o sebi."
+   },
+   "it": {
+    "t": "L’ILLUSIONE DI TRASPARENZA",
+    "p": "Pensi che il tuo nervosismo o il tuo imbarazzo siano evidenti a tutti. Non è così. Quasi tutti sono troppo occupati a pensare a sé stessi."
+   },
+   "ro": {
+    "t": "ILUZIA TRANSPARENȚEI",
+    "p": "Crezi că emoțiile sau stângăcia ta sunt evidente pentru toți. Nu sunt. Majoritatea oamenilor sunt prea ocupați să se gândească la ei înșiși."
+   },
+   "pt-BR": {
+    "t": "A ILUSÃO DE TRANSPARÊNCIA",
+    "p": "Você acha que o seu nervosismo ou a sua timidez estão óbvios para todo mundo. Não estão. A maioria das pessoas está ocupada demais pensando em si mesma."
+   },
+   "tr": {
+    "t": "ŞEFFAFLIK YANILSAMASI",
+    "p": "Gerginliğinin ya da beceriksizliğinin herkes tarafından fark edildiğini sanırsın. Edilmiyor. İnsanların çoğu kendini düşünmekle fazlasıyla meşgul."
+   },
+   "fond": "images/fond/7609346312080772374/5.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/6.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      212,
+      653,
+      562,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      209,
+      736,
+      668,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      224,
+      788,
+      632,
+      52
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      198,
+      840,
+      684,
+      44
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      270,
+      892,
+      538,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      175,
+      636,
+      740,
+      80
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 700,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      175,
+      669,
+      740,
+      342
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 700,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "THE PRATFALL EFFECT",
+    "p": "When someone competent makes a small mistake, they become more likeable. Perfection creates distance. Tiny flaws make you human."
+   },
+   "hu": {
+    "t": "A PRATFALL-HATÁS",
+    "p": "Ha egy rátermett ember apró hibát vét, szerethetőbbé válik. A tökéletesség távolságot teremt. Az apró hibák emberivé tesznek."
+   },
+   "sr": {
+    "t": "EFEKAT GREŠKE",
+    "p": "Kada sposobna osoba napravi malu grešku, postaje simpatičnija. Savršenstvo stvara distancu. Male mane te čine ljudskom."
+   },
+   "it": {
+    "t": "L’EFFETTO PRATFALL",
+    "p": "Quando una persona competente commette un piccolo errore, diventa più simpatica. La perfezione crea distanza. I piccoli difetti ti rendono umana."
+   },
+   "ro": {
+    "t": "EFECTUL PRATFALL",
+    "p": "Când cineva competent face o mică greșeală, devine mai simpatic. Perfecțiunea creează distanță. Micile defecte te fac umană."
+   },
+   "pt-BR": {
+    "t": "O EFEITO PRATFALL",
+    "p": "Quando alguém competente comete um pequeno erro, fica mais simpático. A perfeição cria distância. Pequenas falhas te tornam humana."
+   },
+   "tr": {
+    "t": "PRATFALL ETKİSİ",
+    "p": "Yetkin biri küçük bir hata yaptığında daha sevimli görünür. Mükemmellik mesafe yaratır. Küçük kusurlar seni insan yapar."
+   },
+   "fond": "images/fond/7609346312080772374/6.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/7.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      278,
+      350,
+      523,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      228,
+      435,
+      668,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      199,
+      487,
+      727,
+      52
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      210,
+      539,
+      704,
+      52
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      204,
+      591,
+      718,
+      52
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      469,
+      645,
+      187,
+      50
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      183,
+      333,
+      760,
+      80
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 720,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      183,
+      368,
+      760,
+      394
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 720,
+     "contour": 1.6
+    },
+    {
+     "id": "logo",
+     "type": "artura",
+     "box": [
+      508,
+      750,
+      110,
+      110
+     ]
+    }
+   ],
+   "en": {
+    "t": "THE MERE EXPOSURE EFFECT",
+    "p": "The more often you see something, the more you tend to like it. That’s why art starts to “click” when you see one masterpiece a day with an app like Artura."
+   },
+   "hu": {
+    "t": "A PUSZTA EXPOZÍCIÓ HATÁSA",
+    "p": "Minél gyakrabban látsz valamit, annál jobban szereted. Ezért kezd a művészet is „összeállni”, ha naponta megnézel egy remekművet egy olyan appal, mint az Artura."
+   },
+   "sr": {
+    "t": "EFEKAT PUKE IZLOŽENOSTI",
+    "p": "Što češće nešto vidiš, to ti se više dopada. Zato umetnost počne da ti „legne” kad svaki dan pogledaš jedno remek-delo uz aplikaciju kao što je Artura."
+   },
+   "it": {
+    "t": "L’EFFETTO DI MERA ESPOSIZIONE",
+    "p": "Più spesso vedi qualcosa, più tende a piacerti. Per questo l’arte inizia a “parlarti” quando guardi un capolavoro al giorno con un’app come Artura."
+   },
+   "ro": {
+    "t": "EFECTUL EXPUNERII SIMPLE",
+    "p": "Cu cât vezi ceva mai des, cu atât îți place mai mult. De aceea arta începe să „prindă” când vezi o capodoperă pe zi cu o aplicație ca Artura."
+   },
+   "pt-BR": {
+    "t": "O EFEITO DA MERA EXPOSIÇÃO",
+    "p": "Quanto mais você vê algo, mais tende a gostar. É por isso que a arte começa a fazer sentido quando você vê uma obra-prima por dia com um app como o Artura."
+   },
+   "tr": {
+    "t": "SALT MARUZ KALMA ETKİSİ",
+    "p": "Bir şeyi ne kadar sık görürsen, onu o kadar sevme eğiliminde olursun. Artura gibi bir uygulamayla her gün bir başyapıt görünce sanatın sana “oturmaya” başlamasının sebebi bu."
+   },
+   "fond": "images/fond/7609346312080772374/7.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/8.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      171,
+      906,
+      481,
+      54
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      143,
+      990,
+      536,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      131,
+      1042,
+      517,
+      52
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      100,
+      1094,
+      620,
+      52
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      83,
+      1146,
+      640,
+      44
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      69,
+      1198,
+      563,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      50,
+      889,
+      700,
+      88
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 660,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      50,
+      923,
+      700,
+      394
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 660,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "EFFORT JUSTIFICATION",
+    "p": "The more effort you put into something, the more you convince yourself it was worth it. Even if it wasn’t. Your brain hates admitting wasted time."
+   },
+   "hu": {
+    "t": "AZ ERŐFESZÍTÉS IGAZOLÁSA",
+    "p": "Minél több energiát fektetsz valamibe, annál inkább meggyőzöd magad, hogy megérte. Még ha nem is. Az agyad utálja beismerni az elvesztegetett időt."
+   },
+   "sr": {
+    "t": "OPRAVDANJE TRUDA",
+    "p": "Što više truda uložiš u nešto, to se više uveravaš da je vredelo. Čak i kad nije. Mozak mrzi da prizna izgubljeno vreme."
+   },
+   "it": {
+    "t": "LA GIUSTIFICAZIONE DELLO SFORZO",
+    "p": "Più impegno metti in qualcosa, più ti convinci che ne valesse la pena. Anche quando non è vero. Il cervello odia ammettere di aver perso tempo."
+   },
+   "ro": {
+    "t": "JUSTIFICAREA EFORTULUI",
+    "p": "Cu cât depui mai mult efort în ceva, cu atât te convingi mai tare că a meritat. Chiar dacă n-a meritat. Creierului îi e greu să recunoască timpul pierdut."
+   },
+   "pt-BR": {
+    "t": "A JUSTIFICATIVA DO ESFORÇO",
+    "p": "Quanto mais esforço você coloca em algo, mais se convence de que valeu a pena. Mesmo quando não valeu. O cérebro odeia admitir tempo perdido."
+   },
+   "tr": {
+    "t": "ÇABANIN GEREKÇELENDİRİLMESİ",
+    "p": "Bir şeye ne kadar emek verirsen, buna değdiğine kendini o kadar inandırırsın. Değmese bile. Beynin boşa giden zamanı kabul etmekten nefret eder."
+   },
+   "fond": "images/fond/7609346312080772374/8.jpg"
+  },
+  {
+   "image": "images/source/7609346312080772374/9.jpg",
+   "zones": [
+    {
+     "id": "m0",
+     "type": "masque",
+     "box": [
+      138,
+      245,
+      758,
+      46
+     ]
+    },
+    {
+     "id": "m1",
+     "type": "masque",
+     "box": [
+      166,
+      316,
+      700,
+      52
+     ]
+    },
+    {
+     "id": "m2",
+     "type": "masque",
+     "box": [
+      167,
+      368,
+      698,
+      53
+     ]
+    },
+    {
+     "id": "m3",
+     "type": "masque",
+     "box": [
+      149,
+      420,
+      734,
+      52
+     ]
+    },
+    {
+     "id": "m4",
+     "type": "masque",
+     "box": [
+      161,
+      472,
+      712,
+      44
+     ]
+    },
+    {
+     "id": "m5",
+     "type": "masque",
+     "box": [
+      138,
+      524,
+      758,
+      52
+     ]
+    },
+    {
+     "id": "m6",
+     "type": "masque",
+     "box": [
+      193,
+      576,
+      635,
+      52
+     ]
+    },
+    {
+     "id": "t",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      116,
+      228,
+      800,
+      80
+     ],
+     "taille": 41,
+     "pas": 1.2,
+     "largeur": 760,
+     "contour": 1.6
+    },
+    {
+     "id": "p",
+     "type": "legende",
+     "efface": "rien",
+     "box": [
+      116,
+      249,
+      800,
+      446
+     ],
+     "taille": 36,
+     "pas": 1.44,
+     "largeur": 760,
+     "contour": 1.6
+    }
+   ],
+   "en": {
+    "t": "TEMPORAL SELF-DISCONTINUITY",
+    "p": "You see your future self as a different person. That’s why you procrastinate, overspend, or delay hard things. It feels like someone else will deal with it. The more connected you feel to “future you,” the better your decisions become."
+   },
+   "hu": {
+    "t": "AZ IDŐBELI ÉN-FOLYTONOSSÁG HIÁNYA",
+    "p": "A jövőbeli önmagadat más emberként látod. Ezért halogatsz, költesz túl, vagy tolod el a nehéz dolgokat. Úgy érzed, majd valaki más megoldja. Minél közelebb érzed magad a „jövőbeli énedhez”, annál jobbak a döntéseid."
+   },
+   "sr": {
+    "t": "VREMENSKI DISKONTINUITET SEBE",
+    "p": "Svoju buduću verziju vidiš kao drugu osobu. Zato odlažeš, preteruješ s trošenjem ili izbegavaš teške stvari. Čini ti se da će neko drugi to rešiti. Što si povezanija sa „budućom sobom”, to su ti odluke bolje."
+   },
+   "it": {
+    "t": "LA DISCONTINUITÀ DEL SÉ FUTURO",
+    "p": "Vedi il tuo io futuro come un’altra persona. Per questo rimandi, spendi troppo o eviti le cose difficili. Ti sembra che se ne occuperà qualcun altro. Più ti senti legata al “te del futuro”, migliori diventano le tue scelte."
+   },
+   "ro": {
+    "t": "DISCONTINUITATEA TEMPORALĂ A SINELUI",
+    "p": "Îți vezi versiunea din viitor ca pe o altă persoană. De aceea amâni, cheltui prea mult sau eviți lucrurile grele. Simți că se va ocupa altcineva. Cu cât te simți mai legată de „tu cea din viitor”, cu atât deciziile tale devin mai bune."
+   },
+   "pt-BR": {
+    "t": "A DESCONTINUIDADE DO EU FUTURO",
+    "p": "Você enxerga o seu eu do futuro como outra pessoa. Por isso procrastina, gasta demais ou adia coisas difíceis. Parece que outra pessoa vai resolver. Quanto mais conectada você se sente ao “você do futuro”, melhores ficam as suas decisões."
+   },
+   "tr": {
+    "t": "ZAMANSAL BENLİK KOPUKLUĞU",
+    "p": "Gelecekteki kendini başka biri gibi görürsün. Bu yüzden erteler, fazla harcar ya da zor işleri ötelersin. Sanki başka biri halledecekmiş gibi gelir. “Gelecekteki sen”e ne kadar bağlı hissedersen, kararların o kadar iyi olur."
+   },
+   "fond": "images/fond/7609346312080772374/9.jpg"
+  }
+ ]
+}

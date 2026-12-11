@@ -5,8 +5,17 @@
 import { assert, assertEquals, assertThrows } from "jsr:@std/assert@1";
 
 import {
+  limiteDansCorps,
+  statutEffectif,
   lireFinContrat,
   orgDeLOs,
+  accueilOs,
+  ecritureDePaie,
+  lireMkDepuis,
+  lirePaieMkActive,
+  ORG_MK,
+  ORG_VIK,
+  orgPaieOs,
   abregerPourJournal,
   aRenouveler,
   avecRetry,
@@ -168,4 +177,53 @@ Deno.test("10/11 : un 429 est réessayé 3 fois, avec un délai qui augmente", a
   let m = 0;
   const echec = await avecRetry(() => Promise.resolve({ statut: 429, valeur: ++m, retryAfter: "30" }), { dormir });
   assertEquals([echec.statut, echec.essais, attentes], [429, 4, [30_000, 30_000, 30_000]]);
+});
+
+Deno.test("09/12 : accueil OS — VIk toujours, MK seulement les nouveaux contrats à prix fixe", () => {
+  const depuis = "2026-12-09T13:33:31.977664+00:00";
+  const vik = "2074065383597823773";
+  const mk = "1908160914854122444";
+  // VIk : toujours, quels que soient la date et le type (rien ne change).
+  assert(accueilOs({ organisation_id: vik, debut_at: "2026-01-01T00:00:00Z", type: "Hourly" }, null));
+  // MK : nouveau contrat à prix fixe → oui.
+  assert(accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  // MK : contrat commencé avant le réglage (créateurs Calyra en place) → non.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-03T09:00:00Z", type: "FixedPrice" }, depuis));
+  // MK : contrat à l'heure (HM) → non, même nouveau.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "Hourly" }, depuis));
+  // MK sans réglage, sans date, ou date illisible → non.
+  assert(!accueilOs({ organisation_id: mk, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, null));
+  assert(!accueilOs({ organisation_id: mk, debut_at: null, type: "FixedPrice" }, depuis));
+  assert(!accueilOs({ organisation_id: mk, debut_at: "pas une date", type: "FixedPrice" }, depuis));
+  // Autres organisations (Micabo, Louis Kender) et sans organisation → non.
+  assert(!accueilOs({ organisation_id: "1990051114607612379", debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  assert(!accueilOs({ organisation_id: null, debut_at: "2026-12-10T09:00:00Z", type: "FixedPrice" }, depuis));
+  assertEquals([lireMkDepuis(depuis), lireMkDepuis(null), lireMkDepuis(""), lireMkDepuis({ a: 1 })], [depuis, null, null, null]);
+});
+
+Deno.test("09/12 : paie OS — VIk toujours, MK seulement avec paie_mk_active, jamais une autre organisation", () => {
+  assert(orgPaieOs(ORG_VIK, false));
+  assert(orgPaieOs(ORG_VIK, true));
+  assert(!orgPaieOs(ORG_MK, false));
+  assert(orgPaieOs(ORG_MK, true));
+  assert(!orgPaieOs("1990051114607612379", true));
+  assert(!orgPaieOs(null, true));
+  // Le réglage : allumé seulement à true (jsonb), éteint sinon (absent, false, texte, nombre).
+  assertEquals([true, "true", false, "false", null, undefined, 1, "on"].map(lirePaieMkActive), [true, true, false, false, false, false, false, false]);
+  // Écritures de paie bloquées sur MK quand c'est éteint ; messages et milestone créée à la main : jamais bloqués.
+  for (const a of ["paie_approuver", "paie_creer_jalon", "paie_approuver_jours", "paie_mk_preparer_semaine", "plan_paie_liberer", "kill_fermer", "fermer_contrat", "aligner_jalon", "decalage_renommer_jalon", "bonus_parrainage", "paie_rattrapage_direct"]) {
+    assert(ecritureDePaie(a), a);
+  }
+  for (const a of ["message_ajout_secours", "jalon_creer", "message"]) assert(!ecritureDePaie(a), a);
+});
+
+Deno.test("10/12 : « Rate limit was exceeded » sous un HTTP 200 compte comme un 429", () => {
+  const corps = { data: null, errors: [{ message: "Rate limit was exceeded for Mutation.endContractByClient by the PUBLIC" }] };
+  assertEquals(limiteDansCorps(corps), true);
+  assertEquals(statutEffectif(200, corps), 429);
+  assertEquals(statutEffectif(200, { data: { ok: true } }), 200);
+  assertEquals(statutEffectif(200, { errors: [{ message: "Contract not found" }] }), 200);
+  assertEquals(statutEffectif(500, corps), 500);
+  assertEquals(statutEffectif(null, null), null);
+  assertEquals(limiteDansCorps(null), false);
 });

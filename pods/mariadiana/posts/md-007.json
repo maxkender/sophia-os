@@ -18,7 +18,8 @@
   "hr": "Slike sa skrivenim tajnama",
   "lv": "Gleznas ar noslēpumiem acu priekšā",
   "ro": "Tablouri cu secrete ascunse la vedere",
-  "pt-BR": "Pinturas com segredos à vista de todos"
+  "pt-BR": "Pinturas com segredos à vista de todos",
+  "cs": "Obrazy s tajemstvími ukrytými před očima"
  },
  "legendes": {
   "en": "#arthistory #painting #vermeer #caravaggio #museum",
@@ -31,7 +32,8 @@
   "hr": "#povijestumjetnosti #slikarstvo #vermeer #caravaggio #muzej",
   "lv": "#mākslasvēsture #glezniecība #vermeer #caravaggio #muzejs",
   "ro": "#istoriaartei #pictura #vermeer #caravaggio #muzeu",
-  "pt-BR": "#históriadaarte #pintura #vermeer #caravaggio #museu"
+  "pt-BR": "#históriadaarte #pintura #vermeer #caravaggio #museu",
+  "cs": "#dejinyumeni #malirstvi #vermeer #caravaggio #muzeum"
  },
  "musique": {
   "titre": "la petite fille de la mer",
@@ -108,6 +110,9 @@
    },
    "pt-BR": {
     "titre": "Pinturas com segredos à vista de todos"
+   },
+   "cs": {
+    "titre": "Obrazy s tajemstvími ukrytými před očima"
    }
   },
   {
@@ -166,6 +171,11 @@
    "pt-BR": {
     "titre": "Um ourives em sua oficina",
     "texte": "parece um casal escolhendo uma aliança. Mas o espelho redondo sobre o balcão mostra a rua lá fora, onde dois homens estão parados, um deles com um falcão no pulso. Petrus Christus o assinou e datou em 1449.",
+    "artiste": "Petrus Christus"
+   },
+   "cs": {
+    "titre": "Zlatník ve svém krámě",
+    "texte": "vypadá jako pár vybírající snubní prsten. Jenže kulaté zrcadlo na pultu ukazuje ulici venku, kde stojí dva muži, jeden se sokolem na zápěstí. Petrus Christus ho podepsal a datoval v roce 1449.",
     "artiste": "Petrus Christus"
    }
   },
@@ -226,6 +236,11 @@
     "titre": "Retrato de um jovem",
     "texte": "esconde rostos onde menos se espera: o pé da mesa e o braço da cadeira são entalhados em máscaras grotescas. Ninguém sabe quem era o jovem. Bronzino o pintou em Florença nos anos 1530.",
     "artiste": "Bronzino"
+   },
+   "cs": {
+    "titre": "Portrét mladého muže",
+    "texte": "ukrývá tváře tam, kde je nikdo nečeká: noha stolu a opěrka židle jsou vyřezané do groteskních masek. Nikdo neví, kdo ten mladý muž byl. Bronzino ho namaloval ve Florencii ve 30. letech 16. století.",
+    "artiste": "Bronzino"
    }
   },
   {
@@ -285,6 +300,11 @@
     "titre": "Alegoria da fé católica",
     "texte": "está cheia de símbolos que Vermeer tirou do livro de emblemas de Cesare Ripa: uma maçã mordida, uma serpente esmagada por uma pedra, o globo sob o pé dela. Aprendi a ver a sala inteira refletida na bola de vidro acima dela no app Artura, uma obra por dia com a sua história.",
     "artiste": "Johannes Vermeer"
+   },
+   "cs": {
+    "titre": "Alegorie katolické víry",
+    "texte": "je plná symbolů, které Vermeer převzal z knihy emblémů Cesara Ripy: pokousané jablko, had rozdrcený kamenem, glóbus pod její nohou. V aplikaci Artura jsem se naučila vidět celou místnost odraženou ve skleněné kouli nad ní, jedno dílo denně s jeho příběhem.",
+    "artiste": "Johannes Vermeer"
    }
   },
   {
@@ -343,6 +363,11 @@
    "pt-BR": {
     "titre": "Os músicos",
     "texte": "tem um estranho na banda: o menino com as uvas, à esquerda, tem asas, então é Cupido. O jovem lá atrás, que olha direto para nós, costuma ser visto como o próprio Caravaggio. Ele o pintou por volta de 1597 para o cardeal del Monte.",
+    "artiste": "Caravaggio"
+   },
+   "cs": {
+    "titre": "Hudebníci",
+    "texte": "mají v kapele cizince: chlapec s hrozny vlevo má křídla, takže je to Amor. Mladý muž vzadu, který se dívá přímo na nás, je často považován za samotného Caravaggia. Namaloval je kolem roku 1597 pro kardinála del Monte.",
     "artiste": "Caravaggio"
    }
   }

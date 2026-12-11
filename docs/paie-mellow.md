@@ -88,6 +88,29 @@ Pour un candidat hors US, l'étape de paie de la checklist n'est cochée que si 
 Un ancien Ruul READY ne coche plus cette étape. Les rappels de Join gardent l'ancienne règle, pour que le passage à
 Mellow ne déclenche aucun email.
 
+## Les nouveaux posteurs (10/12, cohorte du 14/12)
+
+Un nouveau : une candidature Join, jamais passé sur Upwork, aucune semaine payée nulle part (1066,
+`mellow_posteurs_nouveaux`). Ses textes sont dans `_shared/mellow_nouveaux.ts` :
+- jamais « we're moving our payments », « sorry for the extra step » ni « the weeks you've already done are kept » ;
+- une seule consigne de contact : Help sur le dashboard ;
+- ce que Mellow demande : le numéro fiscal (le numéro d'identité nationale dans la plupart des pays), pas besoin
+  d'être indépendant ni d'avoir une entreprise, une carte Visa ou Mastercard.
+
+Hongrie : Mellow demande l'adóazonosító jel (10 chiffres, API `tax-document-types`), et son aide (« Freelance and
+taxes: Hungary ») dit qu'un freelance hongrois doit s'enregistrer comme entrepreneur individuel. La phrase « pas
+besoin d'être indépendant » n'est donc jamais écrite à un posteur de Hongrie.
+
+Où ces textes partent :
+- la bienvenue de Join (« acces ») et ses rappels de paie ;
+- les relances de la fonction mellow (action `relances`) pour un nouveau ; les anciens gardent leur texte ;
+- le WhatsApp `mellow_setup_new_poster` (UTILITY, 24 langues, action `soumettre_modele_mellow_nouveau`) avec les
+  rappels de paie de Join. Tant qu'il n'est pas APPROVED, le rappel reste un email seul. L'ancien modèle
+  `mellow_payment_setup` parle du changement de prestataire et n'est jamais envoyé aux nouveaux.
+- le bloc « Get paid » du dashboard : le bouton « Resend my Mellow invitation » (fonction mellow, action
+  `renvoyer_mon_invitation`, une fois par heure, noté dans `mellow_evenements`). Il invite un posteur pas encore
+  invité, ou renvoie par email le lien personnel de l'invitation : Mellow refuse une 2e invitation à la même adresse.
+
 ## Le cerveau (FAQ, support)
 
 Migration 0938. Les textes d'avant sont sauvegardés dans le réglage `cerveau_avant_0938`.

@@ -1,5 +1,6 @@
 // Usage :
 //   node atelier/cli-veille.ts [--comptes a,b] [--posts 60] [--jours 400] [--top 20]
+//   node atelier/cli-veille.ts --urls <lien1>,<lien2> [--jours 2000]   (relève exactement ces posts)
 //   node atelier/cli-veille.ts --decouvrir "skills in your 20s" "#lifemaxxing" [--posts 30] [--top 10]
 //   (+ --hors-budget, seulement avec l'accord de l'humain)
 //
@@ -68,14 +69,16 @@ const entree = decouverte
       ...(requetes.some((q) => q.startsWith("#")) ? { hashtags: requetes.filter((q) => q.startsWith("#")).map((q) => q.slice(1)) } : {}),
       resultsPerPage: posts,
     }
-  : { profiles: comptesVeille(), resultsPerPage: posts };
+  : opt("--urls")
+    ? { postURLs: opt("--urls")!.split(",").map((u) => u.trim()).filter(Boolean) } // 09/12 : relève exactement ces posts (liste « Posts prouvés à refaire » de npm run boite)
+    : { profiles: comptesVeille(), resultsPerPage: posts };
 
 // Run asynchrone : le proxy coupe une requête au bout de ~30 s.
 type Run = { id: string; status: string; defaultDatasetId: string; usageTotalUsd?: number };
 let run = (
   await appel<{ data: Run }>(`${API}/acts/clockworks~tiktok-scraper/runs`, {
     ...entree,
-    shouldDownloadSlideshowImages: false,
+    shouldDownloadSlideshowImages: true, // les slides passent par Apify (api.apify.com) : le CDN de TikTok est fermé au réseau des podz (09/12)
     shouldDownloadVideos: false,
     shouldDownloadCovers: false,
     proxyCountryCode: "None",

@@ -1,0 +1,500 @@
+{
+ "id": "rc-011",
+ "format": "remake",
+ "source": {
+  "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+  "vues": 769600,
+  "publie_le": "2026-06-24",
+  "accroche": "Lunes"
+ },
+ "titre": {
+  "es": "almuerzos sin arroz para la semana",
+  "en": "lunches without rice for the week",
+  "hu": "rizs nélküli ebédek egész hétre",
+  "sr": "ručkovi bez pirinča za celu nedelju",
+  "it": "pranzi senza riso per la settimana",
+  "ro": "prânzuri fără orez pentru toată săptămâna",
+  "pt-BR": "almoços sem arroz para a semana"
+ },
+ "legendes": {
+  "es": "almuerzos sanos sin arroz, de lunes a sábado 🍗\n\n#recetassanas #comidasaludable #ideasdecomida #almuerzosaludable #altoenproteina",
+  "en": "healthy lunches without rice, monday to saturday 🍗\n\n#healthyrecipes #mealideas #healthylunch #highprotein #eatclean",
+  "hu": "egészséges ebédek rizs nélkül, hétfőtől szombatig 🍗\n\n#egeszseges #receptek #etelotletek #ebed #feherje",
+  "sr": "zdravi ručkovi bez pirinča, od ponedeljka do subote 🍗\n\n#zdravahrana #recepti #idejezaobrok #rucak #proteini",
+  "it": "pranzi sani senza riso, dal lunedì al sabato 🍗\n\n#ricettesane #mangiaresano #ideepasti #pranzosano #proteine",
+  "ro": "prânzuri sănătoase fără orez, de luni până sâmbătă 🍗\n\n#retete #mancaresanatoasa #ideidemancare #pranz #proteine",
+  "pt-BR": "almoços saudáveis sem arroz, de segunda a sábado 🍗\n\n#receitas #comidasaudavel #ideiasderefeicao #almocosaudavel #proteina"
+ },
+ "musique": {
+  "titre": "club.bichota_",
+  "url": "https://www.tiktok.com/music/club-7671215508712360711"
+ },
+ "notes": "Remake de son post à 769,6 k vues (@recetassaludables_3, 24/06/2026, 6 slides : un almuerzo sans riz par jour, du lundi au samedi), SANS IA : ses 6 photos au pixel près, ses jours (l'étiquette blanche de TikTok, texte noir) effacés en entier puis réécrits dans la même étiquette, à la largeur du mot de chaque langue. Aucune marque, aucune personne. Slide Calyra AJOUTÉE à la fin dans son style d'étiquettes (une assiette de poulet de la banque, la vraie capture, libellés traduits). Musique : le son de son post à 1,3 M vues (même compte), celui de ce post n'étant pas relevé.",
+ "images": {
+  "images/source/7654824710932352274/1.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 1
+  },
+  "images/source/7654824710932352274/2.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 2
+  },
+  "images/source/7654824710932352274/3.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 3
+  },
+  "images/source/7654824710932352274/4.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 4
+  },
+  "images/source/7654824710932352274/5.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 5
+  },
+  "images/source/7654824710932352274/6.jpg": {
+   "source": "sa slide",
+   "url": "https://www.tiktok.com/@recetassaludables_3/photo/7654824710932352274",
+   "slide": 6
+  },
+  "images/banque/pollo-plancha.jpg": {
+   "source": "banque",
+   "banque": "24777677-dbf0-40c3-9044-9b67d908c320"
+  }
+ },
+ "slides": [
+  {
+   "image": "images/source/7654824710932352274/1.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      426,
+      22,
+      228,
+      99
+     ]
+    }
+   ],
+   "es": {
+    "j": "Lunes"
+   },
+   "en": {
+    "j": "Monday"
+   },
+   "hu": {
+    "j": "Hétfő"
+   },
+   "sr": {
+    "j": "Ponedeljak"
+   },
+   "it": {
+    "j": "Lunedì"
+   },
+   "ro": {
+    "j": "Luni"
+   },
+   "pt-BR": {
+    "j": "Segunda"
+   }
+  },
+  {
+   "image": "images/source/7654824710932352274/2.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      422,
+      28,
+      236,
+      90
+     ]
+    }
+   ],
+   "es": {
+    "j": "Martes"
+   },
+   "en": {
+    "j": "Tuesday"
+   },
+   "hu": {
+    "j": "Kedd"
+   },
+   "sr": {
+    "j": "Utorak"
+   },
+   "it": {
+    "j": "Martedì"
+   },
+   "ro": {
+    "j": "Marți"
+   },
+   "pt-BR": {
+    "j": "Terça"
+   }
+  },
+  {
+   "image": "images/source/7654824710932352274/3.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      394,
+      27,
+      292,
+      82
+     ]
+    }
+   ],
+   "es": {
+    "j": "Miércoles"
+   },
+   "en": {
+    "j": "Wednesday"
+   },
+   "hu": {
+    "j": "Szerda"
+   },
+   "sr": {
+    "j": "Sreda"
+   },
+   "it": {
+    "j": "Mercoledì"
+   },
+   "ro": {
+    "j": "Miercuri"
+   },
+   "pt-BR": {
+    "j": "Quarta"
+   }
+  },
+  {
+   "image": "images/source/7654824710932352274/4.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      426,
+      40,
+      230,
+      83
+     ]
+    }
+   ],
+   "es": {
+    "j": "Jueves"
+   },
+   "en": {
+    "j": "Thursday"
+   },
+   "hu": {
+    "j": "Csütörtök"
+   },
+   "sr": {
+    "j": "Četvrtak"
+   },
+   "it": {
+    "j": "Giovedì"
+   },
+   "ro": {
+    "j": "Joi"
+   },
+   "pt-BR": {
+    "j": "Quinta"
+   }
+  },
+  {
+   "image": "images/source/7654824710932352274/5.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      407,
+      61,
+      266,
+      91
+     ]
+    }
+   ],
+   "es": {
+    "j": "Viernes"
+   },
+   "en": {
+    "j": "Friday"
+   },
+   "hu": {
+    "j": "Péntek"
+   },
+   "sr": {
+    "j": "Petak"
+   },
+   "it": {
+    "j": "Venerdì"
+   },
+   "ro": {
+    "j": "Vineri"
+   },
+   "pt-BR": {
+    "j": "Sexta"
+   }
+  },
+  {
+   "image": "images/source/7654824710932352274/6.jpg",
+   "zones": [
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      404,
+      44,
+      272,
+      91
+     ]
+    }
+   ],
+   "es": {
+    "j": "Sábado"
+   },
+   "en": {
+    "j": "Saturday"
+   },
+   "hu": {
+    "j": "Szombat"
+   },
+   "sr": {
+    "j": "Subota"
+   },
+   "it": {
+    "j": "Sabato"
+   },
+   "ro": {
+    "j": "Sâmbătă"
+   },
+   "pt-BR": {
+    "j": "Sábado"
+   }
+  },
+  {
+   "ajoutee": true,
+   "taille": [
+    1080,
+    1440
+   ],
+   "zones": [
+    {
+     "id": "fond",
+     "type": "image",
+     "box": [
+      0,
+      0,
+      1080,
+      1440
+     ],
+     "src": "images/banque/pollo-plancha.jpg"
+    },
+    {
+     "id": "j",
+     "type": "etiquette",
+     "box": [
+      340,
+      40,
+      400,
+      90
+     ]
+    },
+    {
+     "id": "app",
+     "type": "calyra",
+     "box": [
+      600,
+      250,
+      440,
+      900
+     ],
+     "rotation": 5
+    },
+    {
+     "id": "s",
+     "type": "etiquette",
+     "box": [
+      90,
+      1160,
+      900,
+      240
+     ],
+     "taille": 46
+    }
+   ],
+   "es": {
+    "j": "Mi truco",
+    "s": "le saco una foto al plato y la app Calyra me calcula las calorías y las proteínas",
+    "carte": {
+     "mois": "febrero de 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIÉ",
+      "JUE",
+      "VIE",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorías",
+     "proteines": "Proteínas",
+     "lipides": "Grasas",
+     "glucides": "Carbohidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver todo",
+     "calcium": "Calcio"
+    }
+   },
+   "en": {
+    "j": "My trick",
+    "s": "i take a photo of my plate and the Calyra app works out the calories and protein",
+    "carte": {
+     "mois": "February 2026",
+     "jours": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "calories": "Calories",
+     "proteines": "Protein",
+     "lipides": "Fat",
+     "glucides": "Carbs",
+     "micronutriments": "Micronutrients",
+     "voir_tout": "See all",
+     "calcium": "Calcium"
+    }
+   },
+   "hu": {
+    "j": "A trükköm",
+    "s": "lefotózom a tányért, és a Calyra alkalmazás kiszámolja a kalóriát és a fehérjét",
+    "carte": {
+     "mois": "2026. február",
+     "jours": [
+      "H",
+      "K",
+      "SZE",
+      "CS",
+      "P",
+      "SZO",
+      "V"
+     ],
+     "calories": "Kalória",
+     "proteines": "Fehérje",
+     "lipides": "Zsír",
+     "glucides": "Szénhidrát",
+     "micronutriments": "Mikrotápanyagok",
+     "voir_tout": "Mind",
+     "calcium": "Kalcium"
+    }
+   },
+   "sr": {
+    "j": "Moj trik",
+    "s": "slikam tanjir i aplikacija Calyra mi izračuna kalorije i proteine",
+    "carte": {
+     "mois": "februar 2026.",
+     "jours": [
+      "PON",
+      "UTO",
+      "SRE",
+      "ČET",
+      "PET",
+      "SUB",
+      "NED"
+     ],
+     "calories": "Kalorije",
+     "proteines": "Proteini",
+     "lipides": "Masti",
+     "glucides": "Ugljeni hidrati",
+     "micronutriments": "Mikronutrijenti",
+     "voir_tout": "Sve",
+     "calcium": "Kalcijum"
+    }
+   },
+   "it": {
+    "j": "Il mio trucco",
+    "s": "faccio una foto al piatto e l’app Calyra mi calcola calorie e proteine",
+    "carte": {
+     "mois": "febbraio 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MER",
+      "GIO",
+      "VEN",
+      "SAB",
+      "DOM"
+     ],
+     "calories": "Calorie",
+     "proteines": "Proteine",
+     "lipides": "Grassi",
+     "glucides": "Carboidrati",
+     "micronutriments": "Micronutrienti",
+     "voir_tout": "Vedi tutto",
+     "calcium": "Calcio"
+    }
+   },
+   "ro": {
+    "j": "Trucul meu",
+    "s": "fac o poză farfuriei și aplicația Calyra îmi calculează caloriile și proteinele",
+    "carte": {
+     "mois": "februarie 2026",
+     "jours": [
+      "LUN",
+      "MAR",
+      "MIE",
+      "JOI",
+      "VIN",
+      "SÂM",
+      "DUM"
+     ],
+     "calories": "Calorii",
+     "proteines": "Proteine",
+     "lipides": "Grăsimi",
+     "glucides": "Carbohidrați",
+     "micronutriments": "Micronutrienți",
+     "voir_tout": "Vezi tot",
+     "calcium": "Calciu"
+    }
+   },
+   "pt-BR": {
+    "j": "Meu truque",
+    "s": "tiro uma foto do prato e o app Calyra calcula as calorias e as proteínas",
+    "carte": {
+     "mois": "fevereiro de 2026",
+     "jours": [
+      "SEG",
+      "TER",
+      "QUA",
+      "QUI",
+      "SEX",
+      "SÁB",
+      "DOM"
+     ],
+     "calories": "Calorias",
+     "proteines": "Proteínas",
+     "lipides": "Gorduras",
+     "glucides": "Carboidratos",
+     "micronutriments": "Micronutrientes",
+     "voir_tout": "Ver tudo",
+     "calcium": "Cálcio"
+    }
+   }
+  }
+ ]
+}

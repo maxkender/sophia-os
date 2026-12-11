@@ -1,0 +1,115 @@
+{
+ "id": "fa-101",
+ "source": {
+  "url": "https://www.tiktok.com/@fathom0g/video/7686790265213914390",
+  "vues": 34100,
+  "accroche": "10/10 YouTube Vídeos To Watch"
+ },
+ "type_bleo": "declinaison",
+ "parent_contenu_id": "e1f55be4-7c51-4cbe-a57c-56ea91e86bec",
+ "titre": {
+  "en": "10/10 YouTube Videos To Watch"
+ },
+ "legendes": {
+  "en": "10/10 YouTube Videos To Watch #learnontiktok #selfmastery #curiosity"
+ },
+ "musique": {
+  "titre": "original sound",
+  "url": "https://www.tiktok.com/music/original-sound-6863714000329657093"
+ },
+ "notes": "cta B, Sophia en 3e étape. Déclinaison G1 de fa-040, titre mot pour mot. Vidéos neuves (paradoxe de Fermi, conscience, paradoxe des anniversaires), aucune commune avec fa-040, fa-012 ou fa-021. Anglais d'abord.",
+ "slides": [
+  {
+   "type": "couverture",
+   "statue": "assets/statues/hercule-lion.webp",
+   "en": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "YOUTUBE VIDEOS",
+     [
+      {
+       "t": "TO WATCH",
+       "bronze": true
+      }
+     ]
+    ]
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE FERMI",
+     "PARADOX"
+    ],
+    "video": {
+     "id": "sNhhvQGsMEc",
+     "titre": "The Fermi Paradox — Where Are All The Aliens? (1/2)",
+     "chaine": "Kurzgesagt – In a Nutshell",
+     "vues": "35M views",
+     "date": "11 years ago",
+     "duree": "6:21",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "WHAT IS",
+     "CONSCIOUSNESS?"
+    ],
+    "video": {
+     "id": "MASBIB7zPo4",
+     "titre": "What is consciousness? - Michael S. A. Graziano",
+     "chaine": "TED-Ed",
+     "vues": "1.7M views",
+     "date": "7 years ago",
+     "duree": "5:13",
+     "avatar": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "app": "sophia",
+   "en": {
+    "titre": [
+     "INSTEAD OF",
+     "SHORTS"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 minutes a day",
+      "to know a bit about everything."
+     ]
+    }
+   }
+  },
+  {
+   "type": "etape",
+   "en": {
+    "titre": [
+     "THE BIRTHDAY",
+     "PARADOX"
+    ],
+    "video": {
+     "id": "ofTb57aZHZs",
+     "titre": "The Birthday Paradox",
+     "chaine": "Vsauce2",
+     "vues": "14M views",
+     "date": "7 years ago",
+     "duree": "8:03",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n4-SynaOAYVwXZmrjPnwaBTfeiup_Vhp7domcqlToCu4I=s176-c-k-c0x00ffffff-no-rj"
+    }
+   }
+  }
+ ]
+}

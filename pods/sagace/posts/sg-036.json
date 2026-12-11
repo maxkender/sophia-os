@@ -19,7 +19,11 @@
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš",
   "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis",
   "fi": "10/10-taidot, joita kadut, jos et opi niitä",
-  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido"
+  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido",
+  "bg": "Умения 10/10, за които ще съжаляваш, че не си научил",
+  "et": "Oskused 10/10, mida sa kahetsed, et ei õppinud",
+  "lt": "Įgūdžiai 10/10, kurių gailėsiesi neišmokęs",
+  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert"
  },
  "legendes": {
   "fr": "Compétences 10/10 que tu regretteras de ne pas avoir apprises #apprendresurtiktok #learnontiktok #developpementpersonnel",
@@ -39,7 +43,11 @@
   "hr": "Vještine 10/10 za kojima ćeš žaliti ako ih ne naučiš #učinatiktoku #osobnirazvoj #vještine",
   "lv": "Prasmes 10/10, kuras tu nožēlosi neapguvis #mācītiestiktokā #pašattīstība #prasmes",
   "fi": "10/10-taidot, joita kadut, jos et opi niitä #opitiktokissa #itsensäkehittäminen #taidot",
-  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido #aprendeentiktok #desarrollopersonal #habilidades"
+  "es": "Habilidades 10/10 que te arrepentirás de no haber aprendido #aprendeentiktok #desarrollopersonal #habilidades",
+  "bg": "Умения 10/10, за които ще съжаляваш, че не си научил #учисвтикток #саморазвитие #умения",
+  "et": "Oskused 10/10, mida sa kahetsed, et ei õppinud #õpitiktokis #eneseareng #oskused",
+  "lt": "Įgūdžiai 10/10, kurių gailėsiesi neišmokęs #mokykistiktoke #saviugda #įgūdžiai",
+  "nl": "Skills 10/10 waarvan je spijt krijgt als je ze niet leert #leerioptiktok #persoonlijkegroei #vaardigheden"
  },
  "musique": {
   "titre": "original sound - クリスティーナ",
@@ -442,6 +450,94 @@
      {
       "t": "DE NO HABER APRENDIDO",
       "cap": 93
+     }
+    ]
+   },
+   "bg": {
+    "lignes": [
+     {
+      "t": "УМЕНИЯ,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "ЗА КОИТО ЩЕ",
+      "cap": 110
+     },
+     {
+      "t": "СЪЖАЛЯВАШ",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "ЧЕ НЕ СИ НАУЧИЛ",
+      "cap": 120
+     }
+    ]
+   },
+   "et": {
+    "lignes": [
+     {
+      "t": "OSKUSED,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "MIDA SA",
+      "cap": 110
+     },
+     {
+      "t": "KAHETSED,",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "ET EI ÕPPINUD",
+      "cap": 120
+     }
+    ]
+   },
+   "lt": {
+    "lignes": [
+     {
+      "t": "ĮGŪDŽIAI,",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "KURIŲ",
+      "cap": 110
+     },
+     {
+      "t": "GAILĖSIESI",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "NEIŠMOKĘS",
+      "cap": 120
+     }
+    ]
+   },
+   "nl": {
+    "lignes": [
+     {
+      "t": "SKILLS",
+      "couleur": "brun",
+      "cap": 144
+     },
+     {
+      "t": "WAARVAN JE",
+      "cap": 110
+     },
+     {
+      "t": "SPIJT KRIJGT",
+      "couleur": "brun",
+      "cap": 240
+     },
+     {
+      "t": "ALS JE ZE NIET LEERT",
+      "cap": 120
      }
     ]
    }
@@ -861,6 +957,98 @@
     "sous": [
      "≈ 30 horas para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СЕ НАУЧИШ",
+     [
+      {
+       "t": "ДА КАРАШ КОЛА",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "SGco46tky6I",
+     "titre": "Как да потеглим без да изгасва колата  | Урок за начинаещи шофьори |Потегляне |Moving off",
+     "chaine": "Ивайло Иванов",
+     "vues": "200 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "2:56",
+     "avatar": "https://yt3.ggpht.com/VomukboUC6-6RDGBRdVVms4JIrLRrZKofgUTnncWOjSOu1_SAu2_8gO9OFQslHrHzXvIa4SA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPPIDA",
+     [
+      {
+       "t": "AUTOT JUHTIMA",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "swNZd_LXO6E",
+     "titre": "Sõit ühesuunalisel teel. (Sõidutund)",
+     "chaine": "Sõiduõpetaja Igor",
+     "vues": "25 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "15:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_l26ukKCh_iJ4iQIDNfilu8uaE_CdjKt6UOcomMOnDzxw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 tundi õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMOKTI",
+     [
+      {
+       "t": "VAIRUOTI",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "8NcsYRkifUU",
+     "titre": "Kaip pradėti važiuoti automobiliu - Vairavimo mokykla Rigveda",
+     "chaine": "RIGVEDA mokymo centras",
+     "vues": "95 tūkst. peržiūrų",
+     "date": "prieš 7 metus",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/r1h7Fz7D0HW2KWRgoGMxznSsTnwHFhwa8tvjGSRlje79FcKHI62r57VQ4Z1K5r6GXBXhFSphXw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEREN",
+     [
+      {
+       "t": "AUTORIJDEN",
+       "couleur": "#2f6fc0"
+      }
+     ]
+    ],
+    "video": {
+     "id": "pkDpbBuHoQo",
+     "titre": "Eerste rijles - Alles dat je moet weten + tips [2026]",
+     "chaine": "Video Rijles",
+     "vues": "110K weergaven",
+     "date": "7 jaar geleden",
+     "duree": "6:22",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kPuMUxSS3ncu9RPytCse_Si7TRX73gGma32ExPmhw7Ng=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 30 uur om te leren"
+    ]
    }
   },
   {
@@ -1278,6 +1466,98 @@
     "sous": [
      "≈ 6 meses para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ГОВОРИШ",
+     [
+      {
+       "t": "ВТОРИ ЕЗИК",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "-MrkDRuXJ7M",
+     "titre": "Как да научим английски език за един месец?",
+     "chaine": "TVNBulgaria",
+     "vues": "38 хил. показвания",
+     "date": "преди 9 години",
+     "duree": "0:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_nNzYEDydqjG-EJtqyb1B_Y3n_X_dpRMpxiGN2YEAF0QlE=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 месеца за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "RÄÄKIDA",
+     [
+      {
+       "t": "TEIST KEELT",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "gLCUmMOtc00",
+     "titre": "Kuidas õppida keelt tõhusalt ja loomulikult | A2 podkast",
+     "chaine": "Õpime Keelt",
+     "vues": "594 vaatamist",
+     "date": "5 kuu eest",
+     "duree": "5:41",
+     "avatar": "https://yt3.ggpht.com/RPvWTLik8B8nZ69gHf3WXecXLCLY43JuKZbNORkjmHGi5NrqVwd2za65XvYqdFpuLhZx0dXYCGI=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 kuud õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "KALBĖTI",
+     [
+      {
+       "t": "ANTRA KALBA",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "N9VsaHmRkcU",
+     "titre": "Kiek galima išmokti Anglų Kalbos per 30 Minučių?",
+     "chaine": "Anglų kalbos kursai Edukus",
+     "vues": "13 tūkst. peržiūrų",
+     "date": "prieš 3 mėnesius",
+     "duree": "29:16",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n-5F8_SEhjDMKQyJQcfOTqF9GzeEp-HaVE8Ro9g4GATA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 mėn. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "EEN 2E TAAL",
+     [
+      {
+       "t": "SPREKEN",
+       "couleur": "#e0a02a"
+      }
+     ]
+    ],
+    "video": {
+     "id": "LBBvkNsoblI",
+     "titre": "★ Snel een taal leren in 2020 ► Handige tips hoe jij een taal makkelijk kan leren in drie maanden",
+     "chaine": "Russell de Haan",
+     "vues": "17K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "5:59",
+     "avatar": "https://yt3.ggpht.com/nzzze8-jyfp2bhhEEgRu86ikkxVXDdhgvSOr0Ch3x5GONwYTnVAl2hixKZRPi7OINDu5XzvOPw=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "≈ 6 maanden om te leren"
+    ]
    }
   },
   {
@@ -1659,6 +1939,90 @@
     },
     "sous": [
      "5 min al día"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА УЧИШ,",
+     [
+      {
+       "t": "ДОКАТО МОЖЕШ",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "това отварям",
+      "вместо да скролвам."
+     ]
+    },
+    "sous": [
+     "5 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPI,",
+     [
+      {
+       "t": "KUNI SAAD",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "seda ma avan",
+      "kerimise asemel."
+     ]
+    },
+    "sous": [
+     "5 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "MOKYTIS,",
+     [
+      {
+       "t": "KOL GALI",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "tai atidarau",
+      "vietoj begalinio naršymo."
+     ]
+    },
+    "sous": [
+     "5 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEREN",
+     [
+      {
+       "t": "NU HET NOG KAN",
+       "couleur": "#e07aa6"
+      }
+     ]
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "wat ik open",
+      "in plaats van scrollen."
+     ]
+    },
+    "sous": [
+     "5 min per dag"
     ]
    }
   },
@@ -2077,6 +2441,98 @@
     "sous": [
      "1 hora para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СПЕСТЯВАШ",
+     [
+      {
+       "t": "ВСЕКИ МЕСЕЦ",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "wsUYbuPMk3w",
+     "titre": "Как лесно да спестяваме Пари всеки месец?",
+     "chaine": "Юли Тонкин",
+     "vues": "5,5 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "4:47",
+     "avatar": "https://yt3.ggpht.com/Bhow4NFYGpsV849okHO-AxgVnduu7Yq3_O9l4EtH4P-fyIyxyKnhuLC2aZAi_sEJ5oAxfbQ4Ig=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 час за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "SÄÄSTA",
+     [
+      {
+       "t": "IGA KUU",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "5vbP4pWWw9o",
+     "titre": "10 rahatarkust, mis on aidanud mul säästa vähemalt 5000€ aastas // Kuidas säästa noorena raha?",
+     "chaine": "Katriinhu",
+     "vues": "24 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "14:05",
+     "avatar": "https://yt3.ggpht.com/ejx-C7bgrE81smPNRJ8O5lT1CTR9mGkmbDvqth4kCYd_8SjJ3HGSTFhDIAWNZDufhUrHzSXKB34=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 tund õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "TAUPYTI",
+     [
+      {
+       "t": "KIEKVIENĄ MĖNESĮ",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "QnT-5y5OFgI",
+     "titre": "KAIP SUTAUPYTI PINIGŲ. KAIP EFEKTYVIAI SUTAUPYTI PIRMUS 10 000 EURŲ INVESTAVIMUI?",
+     "chaine": "Zilvinas Butkevicius",
+     "vues": "6,2 tūkst. peržiūrų",
+     "date": "prieš 6 metus",
+     "duree": "3:29",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mdrg_kqkRhwO3PBR6_mx_t5ie5ydrZ0JtEYXVGO4nYq9xZ=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "ELKE MAAND",
+     [
+      {
+       "t": "SPAREN",
+       "couleur": "#3c9a5f"
+      }
+     ]
+    ],
+    "video": {
+     "id": "uDQZ0Ax_c-0",
+     "titre": "Zo spaar je meer geld elke maand! | Help",
+     "chaine": "VRT NWS",
+     "vues": "175K weergaven",
+     "date": "6 jaar geleden",
+     "duree": "8:55",
+     "avatar": "https://yt3.ggpht.com/QB32K8cOgnEnLuOwwD6Cs9Z_2UCuy4DKRWhyf8oYhmnww7Eh8vIbtuOW1fVU0xwHRyW93RLrNg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1 uur om te leren"
+    ]
    }
   },
   {
@@ -2494,6 +2950,98 @@
     "sous": [
      "2-3 horas para aprender"
     ]
+   },
+   "bg": {
+    "titre": [
+     "ДА СЕ НАУЧИШ",
+     [
+      {
+       "t": "ДА ТАНЦУВАШ",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "q2yZnhaMZjs",
+     "titre": "НАУЧИХ СЕ ДА ТАНЦУВАМ за 7 ДНИ",
+     "chaine": "Melie",
+     "vues": "100 хил. показвания",
+     "date": "преди 5 години",
+     "duree": "13:13",
+     "avatar": "https://yt3.ggpht.com/_GAoLVv3SHH-uIohUlktdl-uAdXTKs0QRTFYD_bsAa5Elr-lJPfymVFcOjnDy8nx4GiyE8Wk=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 часа за учене"
+    ]
+   },
+   "et": {
+    "titre": [
+     "ÕPPIDA",
+     [
+      {
+       "t": "TANTSIMA",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "79fliCvmwis",
+     "titre": "Tantsimine Algajatele - Fokstrott Põhisamm",
+     "chaine": "Tantsukool Tango",
+     "vues": "19 tuh vaatamist",
+     "date": "7 aasta eest",
+     "duree": "6:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kbAlnl0YcfAwovYhlYXe7ECaKwz0c-08HlgMLd5ZO8afg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 tundi õppimist"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "IŠMOKTI",
+     [
+      {
+       "t": "ŠOKTI",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "XjBgX41_v1I",
+     "titre": "DANZA M nemokama šokių pamoka - Lėtas valsas",
+     "chaine": "danzamlt",
+     "vues": "184 tūkst. peržiūrų",
+     "date": "prieš 16 metų",
+     "duree": "0:58",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kBPoz0X67h87UfDwlBeavM85fO9JNlrEfDBE0n4N4=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 val. mokymosi"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "LEREN",
+     [
+      {
+       "t": "DANSEN",
+       "couleur": "#c2393d"
+      }
+     ]
+    ],
+    "video": {
+     "id": "6CSiz0FwU_Y",
+     "titre": "Simpele Danspas Voor Het Uitgaan: De Two-Step - Online Dansles",
+     "chaine": "Iedereen Kan Leren Dansen",
+     "vues": "274K weergaven",
+     "date": "12 jaar geleden",
+     "duree": "4:36",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kek6izfG-FNS3v9FrCue0vSeikXi018XA4dC-WsjYPhA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2-3 uur om te leren"
+    ]
    }
   },
   {
@@ -2910,6 +3458,98 @@
     },
     "sous": [
      "20 min al día"
+    ]
+   },
+   "bg": {
+    "titre": [
+     "ДА ЧЕТЕШ",
+     [
+      {
+       "t": "ПОВЕЧЕ КНИГИ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "3fsu5Kja-jM",
+     "titre": "Как чета 50 книги всяка година ⏰ От момиче, което също „нямаше време за четене”",
+     "chaine": "Antonia Sarafova 📚📈",
+     "vues": "9,7 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "17:31",
+     "avatar": "https://yt3.ggpht.com/r44PPNe_vxhEkqlBrkikrZk-ee5uTai1NlnqlRFYpg4WjwjyBcDnrLcivXoNRdoC8OcHQATggg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 мин на ден"
+    ]
+   },
+   "et": {
+    "titre": [
+     "LUGEDA",
+     [
+      {
+       "t": "ROHKEM RAAMATUID",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "sWCgDAg6bz4",
+     "titre": "Kuidas lugeda 2x rohkem raamatuid ilma pingutamata",
+     "chaine": "Produktiivsusklubi",
+     "vues": "2,3 tuh vaatamist",
+     "date": "6 aasta eest",
+     "duree": "5:06",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_kamegmhn6YFeqByklwy4hIb8a1jyormXwjh2JphV6R=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min päevas"
+    ]
+   },
+   "lt": {
+    "titre": [
+     "SKAITYTI",
+     [
+      {
+       "t": "DAUGIAU KNYGŲ",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "zPm_WvpKjTk",
+     "titre": "Kaip perskaityti daugiau knygų? (tinka ir tiems, kurie nemėgsta skaityti iš viso)",
+     "chaine": "Anglų Kalbos Pamokos",
+     "vues": "4 tūkst. peržiūrų",
+     "date": "prieš 4 metus",
+     "duree": "3:41",
+     "avatar": "https://yt3.ggpht.com/zS2A9uSpDRyGZg2cXOiSJ9HqIaEdcRafZFV2wdZzGmIKaD2B4IEufQHiEvZ65fGjTKO6_fdZQg=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min per dieną"
+    ]
+   },
+   "nl": {
+    "titre": [
+     "MEER",
+     [
+      {
+       "t": "BOEKEN LEZEN",
+       "couleur": "#8a5cc2"
+      }
+     ]
+    ],
+    "video": {
+     "id": "OrCepbLvBfs",
+     "titre": "Hoe ik 100 boeken per jaar lees – 5 stappen om meer te lezen",
+     "chaine": "Floris Leest",
+     "vues": "25K weergaven",
+     "date": "5 jaar geleden",
+     "duree": "12:22",
+     "avatar": "https://yt3.ggpht.com/1Lujc4KjVFTEArGBo27TpS_lV04xpcPvXmg6j6KWQPM2GxZiqDb4UuqVNHrXAd68ZdK1KcMA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "20 min per dag"
     ]
    }
   }

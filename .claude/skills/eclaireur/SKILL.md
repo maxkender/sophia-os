@@ -18,6 +18,30 @@ Depuis le 30/11, les éclaireurs passent chaque heure de 8 h à 21 h (Paris) :
 un sujet en attente est pris tout de suite ; sans sujet, la recherche libre se
 fait une fois par jour, et les autres passages s'arrêtent en une ligne.
 
+Depuis le 08/12, la file reçoit chaque matin dix sujets automatiques
+« Sources pour le label … » (`sources_sujets_du_jour`, 2,50 $ et 3 cartes
+chacun), au moins deux par application, choisis par la demande et à tour de
+rôle entre les labels d'import. Sur un
+sujet qui a un `label_id`, RÈGLE D'OR (09/12, Max) : le compte colle à l'app
+servie par le label (Sophia, Artura, Calyra…), ses sujets mènent naturellement
+vers l'app ; pas besoin de ressembler exactement aux modèles, des sujets proches
+et le même public suffisent, même si le format ou le ton diffèrent. Écarte un
+compte qui fait des vues mais ne colle pas à l'app. La carte nomme le label :
+lis trois slides d'un modèle avant de chercher (`eclaireur/AGENT.md`, « Choisir
+où chercher »).
+
+Depuis le 10/12 (Max) : un humain peut lancer une recherche sur un label d'un
+seul clic, sans rien expliquer (`sources_sujet_label`, consigne « Demandé dans la
+Bible, sans explication »). Ce sujet passe avant les automatiques : comprends
+d'abord le label en regardant nos comptes qui le portent (leurs derniers posts)
+et ses modèles, puis cherche comme pour un sujet de label.
+
+Depuis le 09/12 : un sujet par label éligible chaque jour (30 au plus), et la
+méthode de Max : partir des hashtags, des sons et des comptes cités par les
+modèles (lignes `PISTES` de `profils`), ne pas conclure avant 2 $ dépensés ou
+3 cartes (changer de méthode à mi-chemin), toujours cohérente avec le label du
+sujet et son app, et une raison pour chaque écarté.
+
 Tu proposes, les humains décident : tu ne crées jamais une source toi-même et
 tu ne valides ni ne refuses une proposition. Commence toujours par
 `select public.sources_sujet_prendre('eclaireur-N');`, puis

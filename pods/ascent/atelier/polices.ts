@@ -1,0 +1,30 @@
+// Les polices du compte modèle (@ascentialism, relevé du 10/12) : ses titres
+// en Instrument Serif (un mot en italique corail), son texte en sans condensé
+// léger (Fira Sans Condensed Light, le gras en Regular). En grec, ses titres en
+// Noto Serif Display Condensed Light (Instrument Serif n'a pas de grec ; Fira
+// Sans Condensed l'a). Toutes en SIL OFL (polices/OFL-*.txt), avec le latin
+// étendu des 7 langues (hu ő ű, sr č ć đ, pt-BR ã ç, ro ș ț). Enregistrées sous
+// des noms à nous.
+
+import { GlobalFonts } from "@napi-rs/canvas";
+import { join } from "node:path";
+
+const DOSSIER = join(import.meta.dirname, "..", "polices");
+
+export const POLICE = {
+  titre: "AS Titre",
+  titreItalique: "AS Titre Italique",
+  titreGrec: "AS Titre Grec",
+  titreGrecItalique: "AS Titre Grec Italique",
+  texte: "AS Texte",
+  gras: "AS Texte Gras",
+  italique: "AS Texte Italique",
+} as const;
+
+GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Regular.ttf"), POLICE.titre);
+GlobalFonts.registerFromPath(join(DOSSIER, "InstrumentSerif-Italic.ttf"), POLICE.titreItalique);
+GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-CondensedLight.ttf"), POLICE.titreGrec);
+GlobalFonts.registerFromPath(join(DOSSIER, "NotoSerifDisplay-CondensedLightItalic.ttf"), POLICE.titreGrecItalique);
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Light.ttf"), POLICE.texte);
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-Regular.ttf"), POLICE.gras);
+GlobalFonts.registerFromPath(join(DOSSIER, "FiraSansCondensed-LightItalic.ttf"), POLICE.italique);

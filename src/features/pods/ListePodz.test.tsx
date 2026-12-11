@@ -5,8 +5,14 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import "@/locales";
 
-const api = vi.hoisted(() => ({ listerRemakes: vi.fn() }));
-vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...api }));
+const api = vi.hoisted(() => ({ listerRemakes: vi.fn(), lireRemakesLabels: vi.fn() }));
+vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), listerRemakes: api.listerRemakes }));
+vi.mock("@/features/moteur/labels/pageLabel", async (orig) => ({
+  ...(await orig<typeof import("@/features/moteur/labels/pageLabel")>()),
+  lireRemakesLabels: () => api.lireRemakesLabels(),
+}));
+
+import { versRemakesLabels } from "@/features/moteur/labels/pageLabel";
 
 import type { Pod, RemakesPod } from "./api";
 import { assemblerPodz } from "./identite";
@@ -64,7 +70,31 @@ const rendre = () =>
 const ligne = (nom: string) => screen.getByRole("link", { name: nom }).closest("tr") as HTMLElement;
 
 describe("la liste des podz : les remakes d'abord", () => {
-  beforeEach(() => vi.clearAllMocks());
+  beforeEach(() => {
+    vi.clearAllMocks();
+    api.lireRemakesLabels.mockResolvedValue([]);
+  });
+
+  it("1017 : un podz sans assez de remakes ni de gagnants porte « À agir », la phrase de l'OS en bulle", async () => {
+    api.listerRemakes.mockResolvedValue([remakes({ pod: "remakes_fathom", modeles: ["fathom0g"], prouves: 42, refaits: 37, restants: 5, etat: "alerte" })]);
+    const raison = "plus que 5 remakes à faire (environ 2 jours à son rythme) et aucune famille gagnante à décliner";
+    api.lireRemakesLabels.mockResolvedValue(
+      versRemakesLabels([
+        { label_id: "l1", pod: "remakes_fathom", restants: 5, etat: "alerte", a_agir: true, a_agir_raison: raison },
+        { label_id: "l2", pod: "remakes_sagace", restants: 300, etat: "remakes", a_agir: false },
+      ]),
+    );
+    rendre();
+    const badge = await waitFor(() => {
+      const b = ligne("Remakes @fathom0g (Sophia)").querySelector("[data-a-agir]");
+      if (!b) throw new Error("pas encore lus");
+      return b as HTMLElement;
+    });
+    expect(badge).toHaveTextContent("À agir");
+    expect(badge).toHaveAttribute("title", raison);
+    expect(ligne("Remakes @sagace.fr (Sophia)").querySelector("[data-a-agir]")).toBeNull();
+    expect(ligne("Originaux RH").querySelector("[data-a-agir]")).toBeNull();
+  });
 
   it("l'état à côté du format, les posts prouvés sous le modèle, le besoin du jour d'un podz d'originaux", async () => {
     api.listerRemakes.mockResolvedValue([

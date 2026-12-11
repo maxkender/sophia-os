@@ -130,6 +130,8 @@ export async function chargerAncresNatives(
     .select("slides, vues")
     .eq("langue", langue)
     .eq("statut", "pret")
+    // 08/12 : seuls les vrais natifs servent d'ancres (jamais les posts importés depuis la Bible).
+    .eq("origine", "natif")
     .order("created_at", { ascending: true })
     .limit(MAX_EXEMPLES_BANQUE);
   const exemples = ((banque ?? []) as Array<{ slides: unknown; vues: number | null }>)

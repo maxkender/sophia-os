@@ -28,7 +28,8 @@
   "et": "10/10 oskust, mida saad õppida ühe nädalaga",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per savaitę",
   "fi": "10/10 taitoa, jotka opit viikossa",
-  "no": "10/10 ferdigheter du kan lære på en uke"
+  "no": "10/10 ferdigheter du kan lære på en uke",
+  "bg": "10/10 умения, които да научиш за седмица"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Week #skills #learnontiktok #selfmastery",
@@ -53,13 +54,14 @@
   "et": "10/10 oskust, mida saad õppida ühe nädalaga #oskused #eneseareng #õppimine",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per savaitę #įgūdžiai #saviugda #mokymasis",
   "fi": "10/10 taitoa, jotka opit viikossa #taidot #itsensäkehittäminen #oppiminen",
-  "no": "10/10 ferdigheter du kan lære på en uke #ferdigheter #selvutvikling #læring"
+  "no": "10/10 ferdigheter du kan lære på en uke #ferdigheter #selvutvikling #læring",
+  "bg": "10/10 умения, които да научиш за седмица #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "original sound",
   "url": "https://www.tiktok.com/music/original-sound-7636068211729599264"
  },
- "notes": "cta B. Variante de l'accroche de fa-009 (une seule reprise sur 7 jours) : étapes nouvelles (dactylographie, palais de mémoire, calcul mental), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 28/11 : ajouté en sr. 29/11 : ajouté en et et lt ; faute de vidéos natives, la frappe devient le jonglage (et) ou la lecture rapide (lt), et le palais de mémoire l'entraînement de la mémoire. 29/11 : ajouté en fi et no ; faute de vidéo native sur le palais de mémoire en fi, il devient l'alphabet des signes finnois (sormiaakkoset) ; en no, le palais de mémoire passe par la « reiserute » (méthode des lieux).",
+ "notes": "cta B. Variante de l'accroche de fa-009 (une seule reprise sur 7 jours) : étapes nouvelles (dactylographie, palais de mémoire, calcul mental), autre CTA. Six langues (en, de, pt du Portugal, pt-BR, it, es-419), vidéos natives par langue, miniatures vérifiées (pas de visage tiers). 28/11 : ajouté en sr. 29/11 : ajouté en et et lt ; faute de vidéos natives, la frappe devient le jonglage (et) ou la lecture rapide (lt), et le palais de mémoire l'entraînement de la mémoire. 29/11 : ajouté en fi et no ; faute de vidéo native sur le palais de mémoire en fi, il devient l'alphabet des signes finnois (sormiaakkoset) ; en no, le palais de mémoire passe par la « reiserute » (méthode des lieux). 09/12 : ajouté en bg ; vidéos natives sauf, en anglais : frappe sans regarder et palais de mémoire (pas de vidéo bulgare au niveau).",
  "slides": [
   {
    "type": "couverture",
@@ -465,6 +467,23 @@
       }
      ]
     ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "УМЕНИЯ, КОИТО ДА",
+     [
+      {
+       "t": "НАУЧИШ ЗА СЕДМИЦА",
+       "bronze": true
+      }
+     ]
+    ]
    }
   },
   {
@@ -812,6 +831,21 @@
      "date": "for 10 år siden",
      "duree": "6:25",
      "avatar": "https://yt3.ggpht.com/jcWc0fo1COvas_5WuCsDLswNAkYekg5gP4amZc-dlmne0MXLbwa5TdZWmZbQkrLaU8fNFiWg=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "ПИШИ, БЕЗ",
+     "ДА ГЛЕДАШ"
+    ],
+    "video": {
+     "id": "QAb3ATOpBpE",
+     "titre": "How To Type Faster (Tips for every stage 0  - 50 - 100 - 150 WPM)",
+     "chaine": "Mr Chops",
+     "vues": "3.8M views",
+     "date": "3 years ago",
+     "duree": "4:16",
+     "avatar": "https://yt3.ggpht.com/KUH-ABz1GGHM2AE4B4z5fwmBtP3I1zpx0dZAWoh8eWHuOv8GX9S0w66mbK2qg-B5-mS6LfKr7w=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   },
@@ -1161,6 +1195,21 @@
      "duree": "2:23",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_mxn4yjlKhI3GCEu9UpfySM4-umzfEI1in9qpoaXksrIg=s176-c-k-c0x00ffffff-no-rj"
     }
+   },
+   "bg": {
+    "titre": [
+     "ПОСТРОЙ ДВОРЕЦ",
+     "НА ПАМЕТТА"
+    ],
+    "video": {
+     "id": "p9IOqd1LpkA",
+     "titre": "The Memory Palace : Can You Do It?",
+     "chaine": "Sprouts",
+     "vues": "700K views",
+     "date": "9 years ago",
+     "duree": "3:35",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSAFsiX7DamIFNxlGd-Xwuw7IXUcwMQB_NhdLjd24_sw=s176-c-k-c0x00ffffff-no-rj"
+    }
    }
   },
   {
@@ -1462,6 +1511,19 @@
      "texte": [
       "5 minutter om dagen",
       "for å kunne litt om alt."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "ЗНАЙ ПО МАЛКО",
+     "ЗА ВСИЧКО"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "5 минути на ден",
+      "за да знаеш по малко за всичко."
      ]
     }
    }
@@ -1811,6 +1873,21 @@
      "date": "for 7 år siden",
      "duree": "3:00",
      "avatar": "https://yt3.ggpht.com/ytc/AIdro_luN7fijkAWcKXyU26WvYjXmIE07sQXWc9Bth50GOWScw=s176-c-k-c0x00ffffff-no-rj"
+    }
+   },
+   "bg": {
+    "titre": [
+     "СМЯТАЙ",
+     "НАУМ"
+    ],
+    "video": {
+     "id": "SsLbvFuthwo",
+     "titre": "Научих се да смятам НАУМ по-бързо от калкулатор!",
+     "chaine": "Krisi",
+     "vues": "8,3 хил. показвания",
+     "date": "преди 2 години",
+     "duree": "21:26",
+     "avatar": "https://yt3.ggpht.com/9xEdMAZd4KqYbtsw4VvY3m_hejYrEdWp8rLETMemTe7TBUKPznp3epWgzhdAx_OHAejWfqte6dc=s176-c-k-c0x00ffffff-no-rj"
     }
    }
   }

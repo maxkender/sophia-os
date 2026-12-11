@@ -5,9 +5,11 @@ import { describe, expect, it } from "vitest";
 const lire = (f: string) => fs.readFileSync(path.join(process.cwd(), f), "utf8");
 
 describe("prompt 15, point 6 : ce que voit le posteur", () => {
-  it("d) toujours en anglais : sélecteur de langue caché pour le rôle poster, anglais forcé", () => {
+  it("d) anglais pour le posteur (sauf posteur Mellow, 08/12) : sélecteur de langue caché pour le rôle poster", () => {
     expect(lire("src/components/layout/AppShell.tsx")).toContain('SUPPORTED_LANGUAGES.length > 1 && roleReel !== "poster"');
-    expect(lire("src/components/layout/PosterLayout.tsx")).toContain('roleReel === "poster" && i18n.resolvedLanguage !== "en"');
+    // La langue du posteur passe par useLanguePosteur : anglais forcé, langue de la candidature pour un posteur Mellow.
+    expect(lire("src/components/layout/PosterLayout.tsx")).toContain("useLanguePosteur()");
+    expect(lire("src/features/posteurLangue/useLanguePosteur.ts")).toContain('if (!p.estMellow || !p.natif || p.choix === "en") return "en";');
   });
 
   it("d) « Copy all texts » copie un texte en anglais", () => {

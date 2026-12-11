@@ -58,7 +58,8 @@ if (app[0] === 0 || app[0] === post.slides.length - 1) throw new Error(`${id} : 
 if (post.slides.length < 4 || post.slides.length > 15) throw new Error(`${id} : 4 à 15 slides, comme les siennes (trouvé ${post.slides.length})`);
 if (post.slides.reduce((n, s) => n + s.zones.filter((z) => z.type === "artura" || ((z.type === "carte" || z.type === "carteC") && z.artura)).length, 0) !== 1) throw new Error(`${id} : un seul logo d'Artura dans le post`);
 // Chaque slide : SA slide (images/source/<son post>/<n>.jpg), jamais deux fois, avec sa provenance.
-const SON_POST = /^https:\/\/www\.tiktok\.com\/@coolgirllegacy\/photo\/\d+$/;
+// Un de SES comptes modèles : tous ceux de « Posts prouvés à refaire » (`npm run boite`), pas seulement le premier (8/12).
+const SON_POST = /^https:\/\/www\.tiktok\.com\/@[\w.]+\/photo\/\d+$/;
 const images = post.slides.map((s) => s.image);
 for (const [i, s] of post.slides.entries()) {
   if (!/^images\/source\/\d+\/\d+\.jpg$/.test(s.image)) throw new Error(`${id} slide ${i + 1} : l'image est une de ses slides (images/source/<son post>/<n>.jpg, npm run source)`);
@@ -126,6 +127,9 @@ const corps = {
   decks,
   // BLEO (pods/ROUTINE.md §5) : jugé au guichet sur la boîte du label ; refusé avec un code sinon.
   ...(post.type_bleo ? { type_bleo: post.type_bleo, ...(post.parent_contenu_id ? { parent_contenu_id: post.parent_contenu_id } : {}) } : {}),
+  // 0986 (chef des podz, 09-10/12) : un full test refait d'un de SES posts déclare toujours ce post
+  // (`remake_de`), sinon la boîte le croit encore à refaire (cg-003, cg-005, cg-006).
+  ...(post.type_bleo === "full_test" && post.source?.url ? { remake_de: post.source.url.split("?")[0] } : {}),
 };
 
 if (essai) {

@@ -1,0 +1,550 @@
+{
+ "id": "iv-027",
+ "theme": "elegante",
+ "source": {
+  "url": "https://www.tiktok.com/@ivy...quel/photo/7676556292747496722",
+  "vues": 5686,
+  "publie_le": "2026-08-21",
+  "accroche": "5 Tips para tomar apuntes rápidos y efectivos"
+ },
+ "titre": {
+  "es": "5 Tips para tomar apuntes rápidos y efectivos",
+  "en": "5 tips for fast, effective notes",
+  "sr": "5 saveta za brze i delotvorne beleške",
+  "hu": "5 tipp a gyors és hatékony jegyzeteléshez",
+  "it": "5 consigli per appunti rapidi ed efficaci",
+  "ro": "5 sfaturi pentru notițe rapide și eficiente",
+  "de": "5 Tipps für schnelle und effektive Notizen"
+ },
+ "legendes": {
+  "es": "Para tomar apuntes sin perderte en clase 📓✨ #apuntes #estudiar #tipsdeestudio #estudiante #fyp",
+  "en": "For taking notes without getting lost in class 📓✨ #notes #study #studytips #student #fyp",
+  "sr": "Da beleške ne budu haos na času 📓✨ #beleške #učenje #savetizaučenje #student #fyp",
+  "hu": "Hogy órán se tévedj el a jegyzeteidben 📓✨ #jegyzet #tanulás #tanulásitippek #diák #fyp",
+  "it": "Per prendere appunti senza perdersi a lezione 📓✨ #appunti #studio #consiglidistudio #studente #fyp",
+  "ro": "Ca să iei notițe fără să te pierzi la oră 📓✨ #notite #invatare #sfaturidestudiu #student #fyp",
+  "de": "Damit du im Unterricht beim Mitschreiben nicht den Faden verlierst 📓✨ #notizen #lernen #lerntipps #schule #fyp"
+ },
+ "musique": {
+  "titre": "Bubblegum Dreams",
+  "url": "https://www.tiktok.com/music/bubblegum-dreams-7588892271929968657"
+ },
+ "notes": "Remake du post à 5,7 k vues (21/8/2026) : même accroche et même promesse, 5 tips en 7 slides ; ses tips reformulés par nous (écouter, fond avant forme, abréviations, symboles) avec Artura en tip du milieu et son logo. Fait : The Musicians de Caravaggio date de 1597 (notice du Met). Images : objets et tableaux du Met sans IA. 7 langues traduites à la main (9/12).",
+ "oeuvres": {
+  "images/objets/miroir-egyptien.png": {
+   "musee": "The Met",
+   "id": "545128",
+   "titre": "Mirror",
+   "artiste": "",
+   "date": "ca. 1491–1473 BCE",
+   "url": "https://www.metmuseum.org/art/collection/search/545128"
+  },
+  "images/objets/buste-femme.png": {
+   "musee": "The Met",
+   "id": "250701",
+   "titre": "Marble bust of a woman",
+   "artiste": "",
+   "date": "mid–3rd century CE",
+   "url": "https://www.metmuseum.org/art/collection/search/250701"
+  },
+  "images/objets/astrolabe.png": {
+   "musee": "The Met",
+   "id": "923639",
+   "titre": "Astrolabe",
+   "artiste": "Regiomontanus",
+   "date": "1462",
+   "url": "https://www.metmuseum.org/art/collection/search/923639"
+  },
+  "images/objets/lunettes.png": {
+   "musee": "The Met",
+   "id": "102478",
+   "titre": "Spectacles",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/102478"
+  },
+  "images/objets/manuscrit.png": {
+   "musee": "The Met",
+   "id": "469041",
+   "titre": "Manuscript Leaf",
+   "artiste": "",
+   "date": "14th century",
+   "url": "https://www.metmuseum.org/art/collection/search/469041"
+  },
+  "images/oeuvres/musiciens.jpg": {
+   "musee": "The Met",
+   "id": "435844",
+   "titre": "The Musicians",
+   "artiste": "Caravaggio (Michelangelo Merisi)",
+   "date": "1597",
+   "url": "https://www.metmuseum.org/art/collection/search/435844"
+  },
+  "images/objets/encrier-plumier.png": {
+   "musee": "The Met",
+   "id": "443578",
+   "titre": "Pen Case and Inkwell",
+   "artiste": "",
+   "date": "19th century",
+   "url": "https://www.metmuseum.org/art/collection/search/443578"
+  },
+  "images/objets/sablier.png": {
+   "musee": "The Met",
+   "id": "191871",
+   "titre": "Half-hour sandglass",
+   "artiste": "",
+   "date": "ca. 1500–25",
+   "url": "https://www.metmuseum.org/art/collection/search/191871"
+  },
+  "images/objets/cle.png": {
+   "musee": "The Met",
+   "id": "206349",
+   "titre": "Key",
+   "artiste": "",
+   "date": "16th–17th century",
+   "url": "https://www.metmuseum.org/art/collection/search/206349"
+  }
+ },
+ "slides": [
+  {
+   "type": "couverture",
+   "images": [
+    {
+     "image": "images/objets/miroir-egyptien.png",
+     "x": 20,
+     "y": -40,
+     "l": 200,
+     "rot": -18
+    },
+    {
+     "image": "images/objets/buste-femme.png",
+     "x": 40,
+     "y": 980,
+     "l": 260
+    },
+    {
+     "image": "images/objets/astrolabe.png",
+     "x": 780,
+     "y": 960,
+     "l": 250,
+     "rot": 6
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    }
+   ],
+   "es": {
+    "numero": "5",
+    "lignes": [
+     "# Tips",
+     "para tomar",
+     "~ apuntes",
+     "# rápidos y efectivos"
+    ]
+   },
+   "en": {
+    "numero": "5",
+    "lignes": [
+     "# Tips",
+     "for taking",
+     "~ fast notes",
+     "# that work"
+    ]
+   },
+   "sr": {
+    "numero": "5",
+    "lignes": [
+     "# Saveta",
+     "za beleške",
+     "~ brze",
+     "# i delotvorne"
+    ]
+   },
+   "hu": {
+    "numero": "5",
+    "lignes": [
+     "# Tipp",
+     "a gyors és",
+     "~ hatékony",
+     "# jegyzeteléshez"
+    ]
+   },
+   "it": {
+    "numero": "5",
+    "lignes": [
+     "# Consigli",
+     "per prendere",
+     "~ appunti",
+     "# rapidi ed efficaci"
+    ]
+   },
+   "ro": {
+    "numero": "5",
+    "lignes": [
+     "# Sfaturi",
+     "pentru notițe",
+     "~ rapide",
+     "# și eficiente"
+    ]
+   },
+   "de": {
+    "numero": "5",
+    "lignes": [
+     "# Tipps",
+     "für schnelle",
+     "~ und effektive",
+     "# Notizen"
+    ]
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/lunettes.png",
+     "x": 780,
+     "y": 700,
+     "l": 250,
+     "rot": -6
+    }
+   ],
+   "es": {
+    "titre": "Escucha\nPRIMERO",
+    "chapo": "No copies cada palabra",
+    "texte": "Identifica qué idea trata de explicar el profe y escribe **lo esencial**."
+   },
+   "en": {
+    "titre": "Listen\nFIRST",
+    "chapo": "Don't copy every word",
+    "texte": "Work out which idea the teacher is explaining and write **the essentials**."
+   },
+   "sr": {
+    "titre": "Slušaj\nPRVO",
+    "chapo": "Ne prepisuj svaku reč",
+    "texte": "Shvati koju ideju nastavnik objašnjava i zapiši **suštinu**."
+   },
+   "hu": {
+    "titre": "Hallgass\nELŐSZÖR",
+    "chapo": "Ne másolj le minden szót",
+    "texte": "Figyeld meg, melyik gondolatot magyarázza a tanár, és írd le **a lényeget**."
+   },
+   "it": {
+    "titre": "Ascolta\nPRIMA",
+    "chapo": "Non copiare ogni parola",
+    "texte": "Capisci quale idea sta spiegando il prof e scrivi **l'essenziale**."
+   },
+   "ro": {
+    "titre": "Ascultă\nÎNTÂI",
+    "chapo": "Nu copia fiecare cuvânt",
+    "texte": "Află ce idee explică profesorul și scrie **esențialul**."
+   },
+   "de": {
+    "titre": "Hör zu\nZUERST",
+    "chapo": "Schreib nicht jedes Wort ab",
+    "texte": "Finde heraus, welche Idee die Lehrkraft erklärt, und schreib **das Wesentliche**."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/manuscrit.png",
+     "x": 770,
+     "y": 700,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "No busques\nLO BONITO",
+    "chapo": "Enfócate en el contenido",
+    "texte": "Durante la clase puede quedar un poco desordenado: lo importante es que **lo entiendas**."
+   },
+   "en": {
+    "titre": "Don't aim for\nPRETTY",
+    "chapo": "Focus on the content",
+    "texte": "During class it can look a bit messy: what matters is that **you understand it**."
+   },
+   "sr": {
+    "titre": "Ne traži da\nBUDE LEPO",
+    "chapo": "Fokusiraj se na sadržaj",
+    "texte": "Na času može da izgleda nešto neuredno: važno je da **razumeš**."
+   },
+   "hu": {
+    "titre": "Ne a szépet\nHAJSZOLD",
+    "chapo": "A tartalomra figyelj",
+    "texte": "Órán lehet kissé rendezetlen: a lényeg, hogy **megértsd**."
+   },
+   "it": {
+    "titre": "Non cercare\nIL BELLO",
+    "chapo": "Concentrati sul contenuto",
+    "texte": "A lezione può venire un po' disordinato: l'importante è che **tu lo capisca**."
+   },
+   "ro": {
+    "titre": "Nu căuta\nFRUMOSUL",
+    "chapo": "Concentrează-te pe conținut",
+    "texte": "La oră poate ieși cam dezordonat: important e să **înțelegi**."
+   },
+   "de": {
+    "titre": "Such nicht\nDIE SCHÖNHEIT",
+    "chapo": "Konzentrier dich auf den Inhalt",
+    "texte": "Im Unterricht darf es etwas unordentlich sein: wichtig ist, dass **du es verstehst**."
+   }
+  },
+  {
+   "type": "artura",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/oeuvres/musiciens.jpg",
+     "x": 600,
+     "y": 960,
+     "l": 440,
+     "rot": -3
+    },
+    {
+     "image": "assets/artura/icone.png",
+     "logo": true,
+     "x": 790,
+     "y": 470,
+     "l": 180
+    }
+   ],
+   "largeur": {
+    "texte": 600
+   },
+   "es": {
+    "titre": "Aprende\nA MIRAR",
+    "chapo": "Y a anotar lo esencial",
+    "texte": "Mira Los músicos de **Caravaggio** (1597) y apunta tres detalles. Con **Artura** descubres una obra al día y su historia."
+   },
+   "en": {
+    "titre": "Learn\nTO LOOK",
+    "chapo": "And to note the essentials",
+    "texte": "Look at **Caravaggio**'s The Musicians (1597) and note three details. With **Artura** you discover one artwork a day and its story."
+   },
+   "sr": {
+    "titre": "Nauči\nDA GLEDAŠ",
+    "chapo": "I da zapišeš suštinu",
+    "texte": "Pogledaj **Karavađove** Muzičare (1597) i zapiši tri detalja. Uz **Arturu** svakog dana otkrivaš jedno delo i njegovu priču."
+   },
+   "hu": {
+    "titre": "Tanulj meg\nNÉZNI",
+    "chapo": "És a lényeget leírni",
+    "texte": "Nézd meg **Caravaggio** A zenészek című képét (1597), és jegyezz fel három részletet. Az **Arturával** naponta egy műalkotást és a történetét fedezed fel."
+   },
+   "it": {
+    "titre": "Impara\nA GUARDARE",
+    "chapo": "E ad annotare l'essenziale",
+    "texte": "Guarda I musici di **Caravaggio** (1597) e annota tre dettagli. Con **Artura** scopri un'opera al giorno e la sua storia."
+   },
+   "ro": {
+    "titre": "Învață\nSĂ PRIVEȘTI",
+    "chapo": "Și să notezi esențialul",
+    "texte": "Privește Muzicanții lui **Caravaggio** (1597) și notează trei detalii. Cu **Artura** descoperi o operă pe zi și povestea ei."
+   },
+   "de": {
+    "titre": "Lerne\nHINZUSCHAUEN",
+    "chapo": "Und das Wesentliche zu notieren",
+    "texte": "Schau dir **Caravaggios** Musiker (1597) an und notiere drei Details. Mit **Artura** entdeckst du jeden Tag ein Werk und seine Geschichte."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "etincelles",
+     "x": 960,
+     "y": 90,
+     "couleur": "#C9A227"
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/encrier-plumier.png",
+     "x": 780,
+     "y": 720,
+     "l": 260,
+     "rot": 4
+    }
+   ],
+   "es": {
+    "titre": "Crea tus propias\nABREVIATURAS",
+    "chapo": "Para las palabras largas",
+    "texte": "Identifica las palabras que más usa tu profe y **acórtalas**: «dif.» por «diferencia»."
+   },
+   "en": {
+    "titre": "Create your own\nABBREVIATIONS",
+    "chapo": "For long words",
+    "texte": "Spot the words your teacher uses most and **shorten them**: “diff.” for “difference”."
+   },
+   "sr": {
+    "titre": "Napravi svoje\nSKRAĆENICE",
+    "chapo": "Za duge reči",
+    "texte": "Uoči reči koje nastavnik najčešće koristi i **skrati ih**: „razl.“ umesto „razlika“."
+   },
+   "hu": {
+    "titre": "Találj ki saját\nRÖVIDÍTÉSEKET",
+    "chapo": "A hosszú szavakhoz",
+    "texte": "Figyeld meg, mely szavakat használja leggyakrabban a tanár, és **rövidítsd őket**: „különb.” a „különbség” helyett."
+   },
+   "it": {
+    "titre": "Crea le tue\nABBREVIAZIONI",
+    "chapo": "Per le parole lunghe",
+    "texte": "Individua le parole che il prof usa di più e **accorciale**: «diff.» per «differenza»."
+   },
+   "ro": {
+    "titre": "Creează-ți\nABREVIERI",
+    "chapo": "Pentru cuvintele lungi",
+    "texte": "Observă cuvintele pe care profesorul le folosește cel mai des și **scurtează-le**: „dif.” pentru „diferență”."
+   },
+   "de": {
+    "titre": "Erfinde eigene\nABKÜRZUNGEN",
+    "chapo": "Für lange Wörter",
+    "texte": "Achte auf die Wörter, die deine Lehrkraft am häufigsten benutzt, und **kürze sie**: „Unt.“ für „Unterschied“."
+   }
+  },
+  {
+   "type": "idee",
+   "deco": [
+    {
+     "type": "perles",
+     "x": 960,
+     "y": 60,
+     "taille": 0.8
+    }
+   ],
+   "images": [
+    {
+     "image": "images/objets/sablier.png",
+     "x": 770,
+     "y": 760,
+     "l": 240
+    }
+   ],
+   "es": {
+    "titre": "Marca\nLO IMPORTANTE",
+    "chapo": "Usa símbolos",
+    "texte": "Un **!!** para lo que puede caer en el examen y una **estrella** para lo que quieres repasar."
+   },
+   "en": {
+    "titre": "Mark\nWHAT MATTERS",
+    "chapo": "Use symbols",
+    "texte": "A **!!** for what might come up in the exam and a **star** for what you want to review."
+   },
+   "sr": {
+    "titre": "Obeleži\nONO VAŽNO",
+    "chapo": "Koristi simbole",
+    "texte": "**!!** za ono što može da se pojavi na ispitu i **zvezdicu** za ono što želiš da ponoviš."
+   },
+   "hu": {
+    "titre": "Jelöld meg\nA FONTOSAT",
+    "chapo": "Használj jeleket",
+    "texte": "**!!** annak, ami lehet a dolgozatban, és **csillag** annak, amit át akarsz nézni."
+   },
+   "it": {
+    "titre": "Segna\nCIÒ CHE CONTA",
+    "chapo": "Usa dei simboli",
+    "texte": "Un **!!** per ciò che può uscire all'esame e una **stella** per ciò che vuoi ripassare."
+   },
+   "ro": {
+    "titre": "Marchează\nCE CONTEAZĂ",
+    "chapo": "Folosește simboluri",
+    "texte": "Un **!!** pentru ce poate pica la examen și o **stea** pentru ce vrei să repeți."
+   },
+   "de": {
+    "titre": "Markiere\nDAS WICHTIGE",
+    "chapo": "Nutze Symbole",
+    "texte": "Ein **!!** für das, was in der Prüfung drankommen kann, und ein **Stern** für das, was du wiederholen willst."
+   }
+  },
+  {
+   "type": "fin",
+   "images": [
+    {
+     "image": "images/objets/cle.png",
+     "x": 800,
+     "y": 700,
+     "l": 200,
+     "rot": 10
+    }
+   ],
+   "deco": [
+    {
+     "type": "perles",
+     "x": 930,
+     "y": 70,
+     "taille": 0.9
+    },
+    {
+     "type": "etincelles",
+     "x": 150,
+     "y": 1080,
+     "couleur": "#C9A227"
+    }
+   ],
+   "es": {
+    "lignes": [
+     "No es buscar {perfección}, es buscar {utilidad}"
+    ]
+   },
+   "en": {
+    "lignes": [
+     "It's not about {perfection}, it's about {usefulness}"
+    ]
+   },
+   "sr": {
+    "lignes": [
+     "Ne tražiš {savršenstvo}, već {korist}"
+    ]
+   },
+   "hu": {
+    "lignes": [
+     "Nem a {tökéletességet} keresed, hanem a {hasznosságot}"
+    ]
+   },
+   "it": {
+    "lignes": [
+     "Non cerchi la {perfezione}, cerchi l'{utilità}"
+    ]
+   },
+   "ro": {
+    "lignes": [
+     "Nu cauți {perfecțiunea}, ci {utilitatea}"
+    ]
+   },
+   "de": {
+    "lignes": [
+     "Es geht nicht um {Perfektion}, sondern um {Nutzen}"
+    ]
+   }
+  }
+ ]
+}

@@ -8,10 +8,13 @@ import {
   classerCompte,
   classerReponse,
   classerReponseMots,
+  dejaRecree,
   type EntreeVendredi,
   estSamedi18h,
+  lireRentabilite,
   lireSeuils,
   lundiDe,
+  pasRentable,
   preuveDepuisApify,
   postsDansSemaine,
   texteResume,
@@ -241,4 +244,81 @@ Deno.test("américains : drapeau us, jamais exécutés sans la décision de Max 
     { handle: "fr.one", categorie: "ok", decision_finale: "keep", executable: true, drapeaux: [] },
   ], LUNDI);
   assert(t.includes("Américains : 2 comptes, 2 sans ta décision (dont 1 proposés au kill ou à recréer : @us.one kill_pay)"), t);
+});
+
+// 08/12 (Max) : rentabilité. Sophia en TR : 7 $/sem, 0,875 $ pour 1 000 vues → seuil 8 000 vues/sem.
+const SOPHIA = "00000000-0000-4000-8000-000000000001";
+const RENTAB = lireRentabilite({ actif: true, application_id: SOPHIA, rpm: { tr: 0.875 }, rpm_defaut: 0.96, part: 1, age_min_jours: 21, posts_min: 8 });
+const cher = (x: Partial<EntreeVendredi> = {}) => entree({
+  pays: "TR", langue: "tr", application_id: SOPHIA, debut: "2026-10-20", tarif: 7, seuil_viral: 9500,
+  metriques: { vues: 24_000, posts: 20, max: 2100 }, med28: 120, max28: 2100, med_ref: 150, ...x,
+});
+
+Deno.test("rentabilité : sous le seuil, sans viral, 3 semaines ou plus → recréer (1er compte) ou kill (déjà recréé), jamais sans Max", () => {
+  const premier = classerCompte(cher(), null, { lundi: LUNDI, rentabilite: RENTAB });
+  assertEquals([premier.categorie, premier.decision], ["rentabilite", "recreate"]);
+  assert(attendMax({ drapeaux: premier.drapeaux, decision_max: null }));
+  const r = classerCompte(cher({ recreations: 1 }), null, { lundi: LUNDI, rentabilite: RENTAB });
+  assertEquals([r.categorie, r.decision], ["rentabilite", "kill_pay"]);
+  assert(r.raison.endsWith("déjà recréé une fois : kill"), r.raison);
+  assert(r.drapeaux.includes("rentabilite"));
+  assert(r.raison.includes("6 000 vues/sem (20 posts") && r.raison.includes("8 000") && r.raison.includes("75 %"), r.raison);
+  assert(attendMax({ drapeaux: r.drapeaux, decision_max: null }));
+  assert(!attendMax({ drapeaux: r.drapeaux, decision_max: "kill_pay" }));
+  // Le résumé dit qu'ils attendent Max.
+  const t = texteResume([{ handle: "x", categorie: r.categorie, decision_finale: r.decision, executable: true, drapeaux: r.drapeaux, decision_max: null }], LUNDI);
+  assert(t.includes("💸 Pas rentables : 1 (0 à recréer, 1 au kill), 1 sans ta décision"), t);
+});
+
+Deno.test("doubles (08/12) : une recréation par compte, pas par posteur", () => {
+  const opts = { lundi: LUNDI, rentabilite: RENTAB };
+  // Le posteur a déjà eu une recréation sur son autre compte : celui-ci n'est pas recréé, il a droit à la sienne.
+  const autre = classerCompte(cher({ recreations: 1, compte_recree: false }), null, opts);
+  assertEquals([autre.categorie, autre.decision], ["rentabilite", "recreate"]);
+  // Ce compte est lui-même né d'une recréation : kill.
+  const recree = classerCompte(cher({ recreations: 1, compte_recree: true }), null, opts);
+  assertEquals([recree.categorie, recree.decision], ["rentabilite", "kill_pay"]);
+  assert(recree.drapeaux.includes("deja_recree"));
+  // Ancien cache sans le champ : la règle d'avant (le posteur a déjà eu une recréation).
+  assertEquals(classerCompte(cher({ recreations: 1 }), null, opts).decision, "kill_pay");
+  assertEquals(dejaRecree({ recreations: 0, compte_recree: true }), true);
+  // Pareil pour le shadowban récent d'un posteur fidèle.
+  const derniers = posts(
+    ["2026-12-04", "2026-12-03", "2026-12-03", "2026-12-02", "2026-12-02", "2026-12-01", "2026-11-27", "2026-11-26"],
+    [20, 30, 15, 50, 40, 25, 400, 350],
+  );
+  const sb = entree({ derniers, semaines_postees: 3, med28: 200, max28: 600, recreations: 1, compte_recree: false });
+  assertEquals(classerCompte(sb, null, { lundi: LUNDI }).decision, "recreate");
+  assertEquals(classerCompte({ ...sb, compte_recree: true }, null, { lundi: LUNDI }).decision !== "recreate", true);
+});
+
+Deno.test("rentabilité : on garde si rentable, viral, trop jeune, autre appli, chiffre manquant ou règle éteinte", () => {
+  const garde = (x: Partial<EntreeVendredi>, r = RENTAB) => classerCompte(cher(x), null, { lundi: LUNDI, rentabilite: r }).categorie;
+  assertEquals(garde({ metriques: { vues: 32_000, posts: 20, max: 2100 } }), "ok"); // 8 000 vues/sem : au seuil
+  assertEquals(garde({ max28: 9500 }), "ok"); // un post relevé au seuil viral du pays
+  assertEquals(garde({ metriques: { vues: 24_000, posts: 20, max: 9600 } }), "ok"); // un post de la fenêtre au-dessus
+  assertEquals(garde({ debut: "2026-11-20" }), "ok"); // 14 jours : trop jeune
+  assertEquals(garde({ application_id: "autre" }), "ok");
+  assertEquals(garde({ tarif: null }), "ok");
+  assertEquals(garde({ metriques: { vues: 100, posts: 7, max: 30 } }), "ok"); // moins de 8 posts avec lien
+  assertEquals(garde({ metriques: null }), "ok");
+  assertEquals(garde({}, lireRentabilite({ ...RENTAB, actif: false })), "ok");
+  assertEquals(garde({}, lireRentabilite(null)), "ok"); // pas de réglage : règle éteinte
+  // Langue sans RPM : le RPM par défaut (0,96 $ → seuil 7 292) : 6 000 vues/sem, sous le seuil.
+  assertEquals(garde({ langue: "xx" }), "rentabilite");
+  // Part réglable : à 50 %, 6 000 vues/sem (75 %) passe.
+  assertEquals(garde({}, lireRentabilite({ ...RENTAB, part: 0.5 })), "ok");
+});
+
+Deno.test("rentabilité : le shadowban et le zéro post passent avant ; Upwork sans contrat reste « pas sûr »", () => {
+  const sb = cher({ derniers: posts(["2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30"], [10, 20, 30, 40]), semaines_postees: 0, semaines_payees: 0, med28: 25, max28: 40 });
+  assertEquals(classerCompte(sb, null, { lundi: LUNDI, rentabilite: RENTAB }).categorie, "shadowban");
+  // Sans contrat relié : jamais de Kill (pas sûr) ; une recréation ne ferme rien, elle reste proposée.
+  const sansContrat = classerCompte(cher({ contrat: null, recreations: 1 }), null, { lundi: LUNDI, rentabilite: RENTAB });
+  assertEquals([sansContrat.categorie, sansContrat.decision], ["pas_sur", "keep"]);
+  assertEquals(classerCompte(cher({ contrat: null }), null, { lundi: LUNDI, rentabilite: RENTAB }).decision, "recreate");
+  // Un compte US pas rentable porte les deux drapeaux.
+  const us = classerCompte(cher({ pays: "US" }), null, { lundi: LUNDI, rentabilite: RENTAB });
+  assert(us.drapeaux.includes("us") && us.drapeaux.includes("rentabilite"));
+  assertEquals(pasRentable(cher(), RENTAB, LUNDI)?.startsWith("Pas rentable"), true);
 });

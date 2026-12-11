@@ -27,7 +27,8 @@
   "et": "10/10 oskust, mida saad õppida ühe päevaga!",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną!",
   "fi": "10/10 taitoa, jotka opit yhdessä päivässä!",
-  "no": "10/10 ferdigheter du kan lære på én dag!"
+  "no": "10/10 ferdigheter du kan lære på én dag!",
+  "bg": "10/10 умения, които можеш да научиш за един ден!"
  },
  "legendes": {
   "en": "10/10 Skills You Can Learn In A Day! #selfimprovement #learnontiktok #selfmastery",
@@ -50,13 +51,14 @@
   "et": "10/10 oskust, mida saad õppida ühe päevaga! #oskused #eneseareng #õppimine",
   "lt": "10/10 įgūdžių, kuriuos išmoksi per dieną! #įgūdžiai #saviugda #mokymasis",
   "fi": "10/10 taitoa, jotka opit yhdessä päivässä! #taidot #itsensäkehittäminen #oppiminen",
-  "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring"
+  "no": "10/10 ferdigheter du kan lære på én dag! #ferdigheter #selvutvikling #læring",
+  "bg": "10/10 умения, които можеш да научиш за един ден! #умения #саморазвитие #учене"
  },
  "musique": {
   "titre": "sonido original",
   "url": "https://www.tiktok.com/music/sonido-original-7301405245357132549"
  },
- "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et les nuages deviennent le nœud de marin et le jour de la semaine le calcul mental ; en lt le jour de la semaine devient la lecture rapide et la perspective le nœud plat. 29/11 : ajouté en fi et no ; faute de vidéo native, les nuages deviennent la boussole et « jour de la semaine » le jonglage en fi et no.",
+ "notes": "Sophia en carte d'appli à l'étape 3 « ANSWER RANDOM QUESTIONS », au milieu de la liste comme une compétence (leur post n'avait pas de slide d'appli). Pas d'UnSwipe : une liste de compétences ne s'y prête pas. Ses titres en affiche (une taille par ligne, le mot-clé en couleur) ; quatre compétences à nous, chacune avec une vraie vidéo sans grand visage. 18/11 : ajouté en cs, sk, hr, sl, hu, nl, pl, ro, sv et tr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide en cs, sk, hr, sl, hu, ro et sv, et les nuages deviennent le langage corporel en sk. 27/11 : ajouté en sr ; faute de vidéo native, « jour de la semaine » devient la lecture rapide. 29/11 : ajouté en et et lt ; faute de vidéos natives, en et les nuages deviennent le nœud de marin et le jour de la semaine le calcul mental ; en lt le jour de la semaine devient la lecture rapide et la perspective le nœud plat. 29/11 : ajouté en fi et no ; faute de vidéo native, les nuages deviennent la boussole et « jour de la semaine » le jonglage en fi et no. 09/12 : ajouté en bg ; vidéos natives sauf, en anglais : jour de la semaine (aucune vidéo bulgare) et perspective (vidéos bulgares pas au niveau).",
  "slides": [
   {
    "type": "couverture",
@@ -311,6 +313,18 @@
      ],
      "FERDIGHETER DU KAN",
      "LÆRE PÅ ÉN DAG"
+    ]
+   },
+   "bg": {
+    "lignes": [
+     [
+      {
+       "t": "10/10",
+       "bronze": true
+      }
+     ],
+     "УМЕНИЯ, КОИТО МОЖЕШ",
+     "ДА НАУЧИШ ЗА ЕДИН ДЕН"
     ]
    }
   },
@@ -849,6 +863,30 @@
     "sous": [
      "1–2 timer å lære."
     ]
+   },
+   "bg": {
+    "titre": [
+     "РАЗПОЗНАВАЙ",
+     [
+      {
+       "t": "ВСЕКИ ОБЛАК",
+       "couleur": "#0231c5"
+      }
+     ],
+     "С ЕДИН ПОГЛЕД"
+    ],
+    "video": {
+     "id": "05bHFkJZHcA",
+     "titre": "Видовете ОБЛАЦИ",
+     "chaine": "ГЕОГРАФИЯ за ВСИЧКИ",
+     "vues": "1,5 хил. показвания",
+     "date": "преди 1 година",
+     "duree": "9:13",
+     "avatar": "https://yt3.ggpht.com/tV6sfzfPmm4QayFO221xMPl4y9V1GIEgQ0_p-Ji6vv9zsUI2mQbH1zZtnqBUJNq0CK2MP8jk6A=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "1–2 часа за научаване."
+    ]
    }
   },
   {
@@ -1386,6 +1424,30 @@
     "sous": [
      "2–3 timer å lære."
     ]
+   },
+   "bg": {
+    "titre": [
+     "ЗНАЙ ДЕНЯ",
+     [
+      {
+       "t": "ОТ СЕДМИЦАТА",
+       "couleur": "#e3161d"
+      }
+     ],
+     "НА ВСЯКА ДАТА"
+    ],
+    "video": {
+     "id": "714LTMNJy5M",
+     "titre": "How to Figure Out the Day of the Week For Any Date Ever",
+     "chaine": "Be Smart",
+     "vues": "1.2M views",
+     "date": "8 years ago",
+     "duree": "7:53",
+     "avatar": "https://yt3.ggpht.com/vZZ2-IB7QjYxt-VQPzQyMVqxBQZVWaL-hYu1WsZLsMCtqH0ECwhCWfeMmMP-kPiQsNgES2nglA=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 часа за научаване."
+    ]
    }
   },
   {
@@ -1822,6 +1884,25 @@
      "texte": [
       "lær noe nytt hver dag,",
       "på 5 minutter."
+     ]
+    }
+   },
+   "bg": {
+    "titre": [
+     "ОТГОВАРЯЙ НА",
+     [
+      {
+       "t": "ВСЯКАКВИ",
+       "couleur": "#1f4f14"
+      }
+     ],
+     "ВЪПРОСИ"
+    ],
+    "carte": {
+     "nom": "SOPHIA",
+     "texte": [
+      "научи нещо ново всеки ден,",
+      "за 5 минути."
      ]
     }
    }
@@ -2371,6 +2452,30 @@
     "sous": [
      "3–5 timer å lære."
     ]
+   },
+   "bg": {
+    "titre": [
+     "НАРЕДИ",
+     [
+      {
+       "t": "КУБЧЕТО",
+       "couleur": "#4913cd"
+      }
+     ],
+     "НА РУБИК"
+    ],
+    "video": {
+     "id": "FONzHANZk84",
+     "titre": "Как да наредим кубчето на Рубик? (за начинаещи)",
+     "chaine": "Krisi action",
+     "vues": "967 хил. показвания",
+     "date": "преди 7 години",
+     "duree": "34:09",
+     "avatar": "https://yt3.ggpht.com/IQbtlYS61HCAWnHiYAXQzLlSUjBdEPXY9728r1WLEnbRZURqAp_Nhpg8x7F1tBNDZtjn2X68=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "3–5 часа за научаване."
+    ]
    }
   },
   {
@@ -2907,6 +3012,30 @@
     },
     "sous": [
      "2–3 timer å lære."
+    ]
+   },
+   "bg": {
+    "titre": [
+     "РИСУВАЙ В",
+     [
+      {
+       "t": "ПЕРСПЕКТИВА",
+       "couleur": "#3256a0"
+      }
+     ],
+     "САМО С МОЛИВ"
+    ],
+    "video": {
+     "id": "qOojGBEsWQw",
+     "titre": "How to Draw a Room in 1-Point Perspective for Beginners",
+     "chaine": "Circle Line Art School",
+     "vues": "5.5M views",
+     "date": "7 years ago",
+     "duree": "10:04",
+     "avatar": "https://yt3.ggpht.com/ytc/AIdro_n7u7h9wwRg02pUxXnAIcuEglvAIlkSd71zQht3WcvR6xo=s176-c-k-c0x00ffffff-no-rj"
+    },
+    "sous": [
+     "2–3 часа за научаване."
     ]
    }
   }

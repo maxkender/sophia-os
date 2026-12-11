@@ -1,0 +1,63 @@
+{
+  "source_id": "bsg-o486",
+  "type_bleo": "declinaison",
+  "parent_contenu_id": "23ff769c-14e6-4923-8b1a-ca4e70ffd00b",
+  "titre": "6 habitudes qui te rendront plus intelligente aux yeux des autres #culture #intelligence #pourtoi",
+  "musique_titre": "effycore",
+  "musique_url": "https://www.tiktok.com/music/effycore-7668805365308114961",
+  "inspirations": [
+    "23ff769c-14e6-4923-8b1a-ca4e70ffd00b"
+  ],
+  "notes": "G1, déclinaison de 23ff769c (ligne 9 de la boîte, « 6 habitudes qui te rendront plus intelligente aux yeux des autres », génération 0, fr ; meilleur passage de 38700 vues, r 22.6), écrite dans la langue du parent. conseils en « tu », Sophia en 5e comme le parent, formulation neuve. Routine du 9/12 : les 9 full tests prêts (bsg-o475 à o483) ont été refusés (remakes_a_faire : 8 posts prouvés, mais npm run boite renvoie remakes: null, donc aucun lien à refaire) ; le jour se fait en déclinaisons de la boîte, une par thème. Aucun fait daté ni promesse scientifique (Wikipédia bloqué par le réseau de la session). Angle de placement appliqué ; slide Sophia jamais sur une personne reconnaissable ; aperçu relu avant dépôt.",
+  "slides": [
+    {
+      "position": 1,
+      "media_id": "fb68d09f",
+      "texte_overlay": "6 habitudes qui te rendront\nplus intelligente aux yeux des autres",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 2,
+      "media_id": "36eca6ea",
+      "texte_overlay": "1. apprends l'histoire de ta propre ville\n\nle nom des rues, les vieux bâtiments.\ntu deviens la meilleure guide pour tes amis.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 3,
+      "media_id": "a97eb6bc",
+      "texte_overlay": "2. lis la presse d'un autre pays une fois par semaine\n\nmême traduite.\ntu vois le monde sous un autre angle.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 4,
+      "media_id": "0481e748",
+      "texte_overlay": "3. explique à quelqu'un ce que tu viens d'apprendre\n\nsi tu sais l'expliquer simplement,\nc'est que tu l'as compris.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 5,
+      "media_id": "8347aad9",
+      "texte_overlay": "4. retiens le nom des peintres de tes tableaux préférés\n\net une phrase sur leur vie.\nune visite au musée n'a plus rien à voir.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 6,
+      "media_id": "23f3c332",
+      "texte_overlay": "5. apprends une chose sur le monde chaque matin\n\nhistoire, art, sciences.\nquelques minutes, avec ton café.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg",
+      "texte_sophia": "5. ouvre l'appli Sophia chaque matin\n\nune petite leçon d'histoire, d'art ou de sciences.\nquelques minutes, avec ton café."
+    },
+    {
+      "position": 7,
+      "media_id": "086de4ae",
+      "texte_overlay": "6. écoute plus que tu ne parles\n\nles gens les plus intéressants\nsont souvent les plus curieux.",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    },
+    {
+      "position": 8,
+      "media_id": "f7bb7d83",
+      "texte_overlay": "laquelle tu commences demain ?",
+      "reference_url": "https://mbikecieskoobeizixig.supabase.co/storage/v1/object/public/medias/brut/7656139676008336672/1.jpg"
+    }
+  ]
+}

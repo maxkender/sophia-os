@@ -76,15 +76,25 @@ export type Bloc = {
   droiteSous?: number;
   /** Réduction permise (défaut 0,72). */
   min?: number;
+  /** Son sous-titre en gras (sa couverture « simple ways to / make life exiting »). */
+  sousGras?: boolean;
   /** Le sous-titre ne descend pas sous cette taille quand le bloc se réduit (px). */
   sousMin?: number;
+  /** Son surtitre (« step II ») : une ligne fixe au-dessus du titre, à la couleur du titre. */
+  sur?: { x: number; base: number; taille: number };
+  /** Ses lignes centrées sur la slide (son « step I » : le paragraphe au milieu). */
+  centre?: boolean;
+  /** Ses listes à puces (○) dans le sous-titre : le bord gauche du texte d'une puce (px). Un paragraphe qui commence par « ○ » est une puce ; un paragraphe vide, un quart de ligne en plus. */
+  puce?: number;
+  /** La forme de ses puces : un rond creux (défaut) ou une petite étoile pleine (« pay attention »). */
+  formePuce?: "rond" | "etoile";
 };
 /** Son approche, plus serrée qu'Arimo (mesurée sur ses 18 lignes du 02/12) : en em. */
 const APPROCHE = { titre: -0.016, sous: -0.006 } as const;
 /** Les lettres qui descendent sous la ligne de base, dans les 7 langues. */
 const JAMBAGES = /[gjpqyçşţșțğ,;]/;
 export type Decor = { de: Box; ecart: number; dy: number };
-export type Textes = { titre: string; sous?: string };
+export type Textes = { sur?: string; titre: string; sous?: string };
 export type Slide = {
   /** Une de ses slides (images/source/<son post>/<n>.jpg), ou « fond » pour la slide d'appli. */
   image: string;
@@ -133,7 +143,8 @@ export function textes(s: Slide, langue: string, app: App = "sophia"): Textes | 
   return (estSlideApp(s) ? t[app] : t) as Textes | undefined;
 }
 const complet = (t: Textes | undefined, s: Slide) =>
-  !!t && typeof t.titre === "string" && t.titre.trim() !== "" && (s.bloc.sous === undefined || (typeof t.sous === "string" && t.sous.trim() !== ""));
+  !!t && typeof t.titre === "string" && t.titre.trim() !== "" && (s.bloc.sous === undefined || (typeof t.sous === "string" && t.sous.trim() !== "")) &&
+  (s.bloc.sur === undefined || (typeof t.sur === "string" && t.sur.trim() !== ""));
 /** Une langue est complète quand le titre, la légende et chaque slide (les deux applis pour la sienne) ont leurs textes. */
 export function languesCompletes(post: Post): string[] {
   return Object.keys(post.titre).filter(
@@ -145,7 +156,7 @@ export function languesCompletes(post: Post): string[] {
 export function textesSlide(s: Slide, langue: string, app: App = "sophia"): string {
   const t = textes(s, langue, app);
   if (!t) return "";
-  return [t.titre, t.sous].filter(Boolean).join(" — ").replace(/\n/g, " ");
+  return [t.sur, t.titre, t.sous].filter(Boolean).join(" — ").replace(/\n/g, " ").replace(/○ ?/g, "");
 }
 /** Toutes ses images d'un post : ses slides et celles reprises sur la slide d'appli. */
 export const imagesPost = (post: Post) => post.slides.flatMap((s) => [...(s.image === "fond" ? [] : [s.image]), ...(s.colle ?? []).map((c) => c.de)]);
@@ -161,8 +172,8 @@ async function image(chemin: string): Promise<Image> {
   if (!cache.has(f)) cache.set(f, await loadImage(f));
   return cache.get(f)!;
 }
-function police(ctx: Ctx, taille: number, approche = 0) {
-  ctx.font = `${taille}px "${POLICE.texte}"`;
+function police(ctx: Ctx, taille: number, approche = 0, gras = false) {
+  ctx.font = `${taille}px "${gras ? POLICE.gras : POLICE.texte}"`;
   ctx.letterSpacing = `${approche * taille}px`;
 }
 function rectArrondi(ctx: Ctx, x: number, y: number, l: number, h: number, r: number) {
@@ -229,7 +240,10 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
 
 // --- Le bloc de texte : titre puis sous-titre, qui coulent entre ses images --
 
-type Ligne = { texte: string; taille: number; base: number; x: number; approche: number };
+type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean; puce?: boolean };
+/** Sa puce : un rond creux, de 0,38 em, centré 0,385 em au-dessus de la ligne de base, 0,83 em avant le texte (mesuré sur ses 3 listes). */
+const ETOILE = { avant: 0.49, haut: 0.33, rayon: 0.1 } as const;
+const PUCE = { diametre: 0.38, haut: 0.385, avant: 0.83, trait: 0.045 } as const;
 /** La largeur libre d'une ligne qui part de `x` et occupe [haut, bas] : jusqu'à la première de ses images à droite. */
 function largeurLibre(s: Slide, x: number, haut: number, bas: number, sous = false): number {
   let droite = (sous ? s.bloc.droiteSous : s.bloc.droite) ?? L - MARGE_DROITE;
@@ -301,13 +315,20 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
       const sousLeJambage = [...der.texte].some(
         (ch, i) => JAMBAGES.test(ch) && der.x + ctx.measureText(der.texte.slice(0, i + 1)).width > xs,
       );
-      police(ctx, ts, APPROCHE.sous);
+      police(ctx, ts, APPROCHE.sous, b.sousGras);
       const jambage = sousLeJambage ? (b.jambage ?? 0) : 0;
       // Un sous-titre gardé plus grand que le bloc réduit (`sousMin`) descend d'autant que sa hauteur en plus.
       let bs = lignes[nTitre - 1].base + ((b.ecart ?? b.sous * 1.3) + jambage) * k + (ks - k) * ASC * b.sous;
-      for (const para of t.sous.split("\n")) {
-        const ls = couler(ctx, s, para, ts, APPROCHE.sous, b.xSous ?? b.x, bs, pasS, true);
+      for (const p of t.sous.split("\n")) {
+        if (!p.trim()) { bs += pasS * 0.25; continue; }
+        const puce = b.puce !== undefined && p.startsWith("○");
+        // Une ligne qui commence par deux espaces continue la puce d'au-dessus (sa coupure à elle).
+        const suite = b.puce !== undefined && p.startsWith("  ");
+        const para = puce ? p.replace(/^○\s*/, "") : p.trim();
+        const ls = couler(ctx, s, para, ts, APPROCHE.sous, puce || suite ? b.puce! : (b.xSous ?? b.x), bs, pasS, true);
         if (!ls) { ok = false; break; }
+        if (puce && ls[0]) ls[0].puce = true;
+        if (b.sousGras) for (const l of ls) l.gras = true;
         lignes.push(...ls);
         bs = (ls.at(-1)?.base ?? bs) + pasS;
       }
@@ -315,6 +336,20 @@ function mettreEnPage(ctx: Ctx, s: Slide, t: Textes, ou: string): { lignes: Lign
     }
     const fin = lignes.at(-1)!;
     if (fin.base + DESC * fin.taille > b.bas) continue;
+    if (b.centre)
+      for (const l of lignes) {
+        police(ctx, l.taille, l.approche, l.gras);
+        l.x = (L - ctx.measureText(l.texte).width) / 2;
+      }
+    if (b.sur) {
+      if (!t.sur?.trim()) throw new Error(`${ou} : son surtitre manque`);
+      police(ctx, b.sur.taille, APPROCHE.titre);
+      const w = ctx.measureText(t.sur).width;
+      if (b.sur.x + w > largeurLibre(s, b.sur.x, b.sur.base - ASC * b.sur.taille, b.sur.base + DESC * b.sur.taille) + b.sur.x)
+        throw new Error(`${ou} : son surtitre « ${t.sur} » ne tient pas`);
+      lignes.unshift({ texte: t.sur, taille: b.sur.taille, base: b.sur.base, x: b.sur.x, approche: APPROCHE.titre });
+      return { lignes, k, nTitre: nTitre + 1 };
+    }
     return { lignes, k, nTitre };
   }
   throw new Error(`${ou} : « ${t.titre.replace(/\n/g, " ")}${t.sous ? ` / ${t.sous.replace(/\n/g, " ")}` : ""} » ne tient pas entre ses images, même réduit à ${Math.round(min * 100)} %`);
@@ -434,8 +469,27 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
   const { lignes, k, nTitre } = mettreEnPage(ctx, s, t, ou);
   for (const [i, ln] of lignes.entries()) {
     ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
-    police(ctx, ln.taille, ln.approche);
+    police(ctx, ln.taille, ln.approche, ln.gras);
     ctx.fillText(ln.texte, ln.x, ln.base);
+    if (ln.puce && s.bloc.formePuce === "etoile") {
+      // Son étoile : 5 branches, centrée 0,33 em au-dessus de la ligne de base, 0,49 em avant le texte, rayon 0,1 em.
+      const cx = ln.x - ETOILE.avant * ln.taille, cy = ln.base - ETOILE.haut * ln.taille;
+      const R = ETOILE.rayon * ln.taille, r = R * 0.45;
+      ctx.beginPath();
+      for (let i = 0; i < 10; i++) {
+        const a = -Math.PI / 2 + (i * Math.PI) / 5;
+        const d = i % 2 ? r : R;
+        ctx.lineTo(cx + d * Math.cos(a), cy + d * Math.sin(a));
+      }
+      ctx.closePath();
+      ctx.fill();
+    } else if (ln.puce) {
+      ctx.strokeStyle = ctx.fillStyle as string;
+      ctx.lineWidth = PUCE.trait * ln.taille;
+      ctx.beginPath();
+      ctx.arc(ln.x - PUCE.avant * ln.taille, ln.base - PUCE.haut * ln.taille, (PUCE.diametre * ln.taille - ctx.lineWidth) / 2, 0, 2 * Math.PI);
+      ctx.stroke();
+    }
   }
   if (decor && s.decor) {
     const der = lignes[nTitre - 1];

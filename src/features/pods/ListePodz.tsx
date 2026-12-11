@@ -16,7 +16,7 @@ import { Aide, BarreReserve } from "@/features/moteur/repartition/graphes";
 import { cn } from "@/lib/utils";
 
 import { autonomieMin, type OuvertureLangue, type RemakesPod } from "./api";
-import { EtiquetteEtat, EtiquetteFormat, EtiquetteRemakes, LienCompte } from "./Etiquettes";
+import { EtiquetteAAgir, EtiquetteEtat, EtiquetteFormat, EtiquetteRemakes, LienCompte } from "./Etiquettes";
 import {
   etatLangues,
   filtrerPodz,
@@ -27,7 +27,7 @@ import {
   type FormatPodz,
   type LignePodz,
 } from "./identite";
-import { besoinDuJour, chiffresRemakes, useRemakes } from "./remakes";
+import { besoinDuJour, chiffresRemakes, useAAgir, useRemakes } from "./remakes";
 
 const TH = cn(MICRO_LABEL, "px-3 py-2 text-left font-medium whitespace-nowrap");
 const TD = "px-3 py-3 align-middle";
@@ -97,7 +97,20 @@ function Remakes({ r }: { r: RemakesPod }) {
   );
 }
 
-function Ligne({ ligne, ouvertures, suite, remakes }: { ligne: LignePodz; ouvertures: OuvertureLangue[]; suite: boolean; remakes?: RemakesPod }) {
+function Ligne({
+  ligne,
+  ouvertures,
+  suite,
+  remakes,
+  aAgir,
+}: {
+  ligne: LignePodz;
+  ouvertures: OuvertureLangue[];
+  suite: boolean;
+  remakes?: RemakesPod;
+  /** 1017 : la raison quand le podz est à agir. */
+  aAgir?: string;
+}) {
   const { t, i18n } = useTranslation();
   const langue = i18n.language;
   const { pod, fiche, tableau } = ligne;
@@ -117,6 +130,7 @@ function Ligne({ ligne, ouvertures, suite, remakes }: { ligne: LignePodz; ouvert
           </Link>
           <EtiquetteFormat format={ligne.format} />
           {remakes?.etat && <EtiquetteRemakes etat={remakes.etat} message={remakes.message} />}
+          {aAgir !== undefined && <EtiquetteAAgir raison={aAgir} />}
         </div>
         <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
           {!pod.actif || fiche?.comptes === 0 ? <EtiquetteEtat actif={pod.actif} comptes={fiche?.comptes ?? null} /> : null}
@@ -193,6 +207,7 @@ export function ListePodz({ lignes, ouvertures }: { lignes: LignePodz[]; ouvertu
   // Les remakes d'abord (0986) : lus à part ; sans eux (fonction absente, lecture refusée), la liste reste telle quelle.
   const remakes = useRemakes();
   const remakesParPod = new Map((remakes.data ?? []).map((r) => [r.pod, r]));
+  const aAgir = useAAgir();
   const filtrees = filtrerPodz(lignes, { format, etat });
   const groupes = grouperParApplication(filtrees);
   const compte = (f: FormatPodz | "tous") => filtrerPodz(lignes, { format: f, etat }).length;
@@ -268,6 +283,7 @@ export function ListePodz({ lignes, ouvertures }: { lignes: LignePodz[]; ouvertu
                     ouvertures={ouvertures}
                     suite={i > 0 && Boolean(l.pod.label_id) && g.lignes[i - 1]!.pod.label_id === l.pod.label_id}
                     remakes={remakesParPod.get(l.pod.slug)}
+                    aAgir={aAgir.get(l.pod.slug)}
                   />
                 ))}
               </tbody>

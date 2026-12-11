@@ -1,6 +1,7 @@
 import { assert, assertEquals } from "jsr:@std/assert@1";
 
-import { estReactiver2eCompte, estRienPrevu, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS } from "./support_situations.ts";
+import { detecterCasMellow } from "./mellow_bot.ts";
+import { estReactiver2eCompte, estRienPrevu, estSuppressionCompte, reponseRienPrevu, situationFixe, TEXTES_SITUATIONS, texteSuppressionCompte } from "./support_situations.ts";
 
 const cle = (m: string) => situationFixe(m)?.cle ?? null;
 
@@ -108,4 +109,89 @@ Deno.test("03/12 : un posteur Mellow : les mêmes situations, avec Mellow (jamai
   for (const k of ["frais_mellow", "mellow_deux_comptes", "pas_freelance_mellow"] as const) assert(!/ruul|up\s?work/i.test(TEXTES_SITUATIONS[k]), k);
   // Un posteur Ruul (US) garde ses réponses Ruul.
   assertEquals(situationFixe("the ruul fee on the 10 dollars, do you send it on top?", { plateforme: "ruul" })?.cle, "frais_ruul");
+});
+
+Deno.test("09/12 : « high-quality upload » : pas d'option pour les diaporamas photo", () => {
+  const h = situationFixe("Where is the Turn on high-quality upload option? I can't find it");
+  assertEquals(h?.cle, "haute_qualite");
+  assertEquals(h?.texte, "For photo posts TikTok has no high-quality switch, so there's nothing to turn on: just check that Data Saver is off (Settings and privacy → Data Saver) and keep posting as usual.");
+  assert(h?.fermer);
+  for (const m of [
+    "I don't see the HQ upload setting on desktop",
+    "How do I change the upload quality for my slideshow?",
+    "Où est l'option haute qualité ? Je ne la trouve pas",
+    "No encuentro la opción de alta calidad",
+    "Dove si attiva l'alta qualità?",
+    "Wo kann ich die hohe Qualität aktivieren?",
+    "Onde fica a opção de alta qualidade?",
+    "Unde găsesc opțiunea de calitate înaltă?",
+    "Yüksek kalite seçeneği nerede?",
+    "Hol tudom bekapcsolni a magas minőségű feltöltést?",
+    "Gde je opcija za visok kvalitet?",
+  ]) assertEquals(cle(m), "haute_qualite", m);
+  // Des images de mauvaise qualité restent un problème de contenu.
+  assertEquals(cle("The images sometimes have nothing to do with the caption and sometimes are visibly worse in quality"), "contenu_texte_faux");
+  assertEquals(cle("Thank you, the pictures look great"), null);
+});
+
+Deno.test("09/12 : salarié ou impôts : indépendant, selon les règles de son pays", () => {
+  const i = situationFixe("Do I have to pay taxes myself on this money?");
+  assertEquals(i?.cle, "impots_statut");
+  assertEquals(i?.texte, "You work as an independent contractor, not as an employee. Declaring this income and paying any tax on it follows your country's rules and is up to you.");
+  assert(i?.fermer);
+  for (const m of [
+    "Am I an employee or a contractor?",
+    "Do I get a contract of employment?",
+    "Do I need to declare this income to ANAF?",
+    "Trebuie să plătesc impozit pe banii ăștia?",
+    "Je dois déclarer ça aux impôts ?",
+    "¿Tengo que pagar impuestos?",
+    "Devo pagare le tasse?",
+    "Muss ich Steuern zahlen?",
+    "Preciso pagar impostos?",
+    "Vergi ödemem gerekiyor mu?",
+    "Kell adót fizetnem?",
+    "Da li moram da platim porez?",
+  ]) assertEquals(cle(m), "impots_statut", m);
+  for (const p of ["mellow", "ruul", "upwork"] as const) {
+    assertEquals(situationFixe("Do I pay taxes on this?", { plateforme: p })?.cle, "impots_statut", p);
+  }
+  // Les textes ne parlent jamais de bot, d'IA ni d'automatique.
+  for (const k of ["haute_qualite", "impots_statut"] as const) assert(!/\b(bot|ai|automatic\w*)\b/i.test(TEXTES_SITUATIONS[k]), k);
+});
+
+Deno.test("09/12 : le numéro fiscal de Mellow garde sa règle (jamais la réponse impôts)", () => {
+  for (const m of [
+    "What is my tax number for Mellow?",
+    "Mellow asks for my TIN, what do I put? I don't want to pay taxes twice",
+    "Which tax ID do I enter in Mellow?",
+    "Is the personas kods my tax number? Do I pay taxes with it?",
+    "Ce pun la codul fiscal? E CNP-ul? Plătesc impozit?",
+  ]) {
+    assertEquals(situationFixe(m, { plateforme: "mellow" }), null, m);
+    assertEquals(cle(m), null, m);
+  }
+  assertEquals(detecterCasMellow("What is my tax number for Mellow?"), "numero_fiscal");
+  assertEquals(detecterCasMellow("Which tax ID do I enter in Mellow?"), "numero_fiscal");
+  assertEquals(detecterCasMellow("Mellow asks for my TIN, what do I put? I don't want to pay taxes twice"), "numero_fiscal");
+});
+
+Deno.test("« Delete my account » (10/12) : chaleureux, la fin confirmée, la raison demandée", async () => {
+  const { estDemandeArret } = await import("./support_regles.ts");
+  for (const m of ["Please delete my account", "Hi, can you delete my account?", "I want to close my profile", "remove me from your dashboard please", "Hesabımı sil lütfen", "Quiero eliminar mi cuenta"]) {
+    assert(estSuppressionCompte(m), m);
+  }
+  // Les messages qui ne demandent pas la suppression de son compte.
+  for (const m of ["Should I delete the post with the wrong sound?", "My TikTok account was deleted", "How do I close the app?"]) {
+    assert(!estSuppressionCompte(m), m);
+  }
+  // La fin elle-même passe toujours par la demande d'arrêt.
+  assert(estDemandeArret("Please delete my account"));
+  const t = texteSuppressionCompte("Your account is now closed and our collaboration ends today. Your last week will of course be paid on Monday, Dec 14.");
+  assert(t.startsWith("Of course, and thank you"));
+  assert(t.includes("Your account is now closed"));
+  assert(t.endsWith("could you tell us in a few words why you're leaving? It really helps us improve."));
+  assert(!/\b(bot|ai|automat)/i.test(t));
+  // Jamais une situation fixe qui fermerait sans la vraie fin.
+  assertEquals(situationFixe("Please delete my account"), null);
 });

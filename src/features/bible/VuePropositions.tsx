@@ -4,10 +4,13 @@
  * son format, ses meilleurs posts) et le fait passer dans « À importer » ou « Prochain batch ».
  * 30/11 : dans un jour, les cartes d'un sujet de recherche (0853) sont réunies dans le cadre de ce sujet.
  * 08/12 (Max) : la fiche de style de chaque compte proposé (veille 0b), et la section « Twitter » (veille 2b, 1019).
+ * 11/12 (Max) : rangées par label par défaut, le label le plus en manque d'abord, avec son besoin (sources, réserve,
+ * demande) ; « Par jour » garde l'ancien rangement. Refuser se fait en un clic, avec une raison toute prête, pour une
+ * carte ou pour toutes les cartes d'un label.
  */
 import * as React from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowRight, Clock, FileText, ImageOff, Loader2, Rocket, RotateCcw, Search, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Clock, FileText, ImageOff, Loader2, PenLine, Rocket, RotateCcw, Search, X } from "lucide-react";
 
 import { vuesCourtes } from "@/features/moteur/candidatsSources";
 import { drapeauLangue, nomLangue } from "@/features/moteur/langues";
@@ -15,14 +18,20 @@ import { cn } from "@/lib/utils";
 
 import { DialogueFicheStyle } from "./DialogueFicheStyle";
 import { aUneFiche } from "./ficheStyle";
-import type { EtapeManuelle, Section } from "./moodboard";
-import { compterPropositions, type FiltreStatut, jourEnLettres, parSujet, type Proposition, rangerPropositions } from "./propositions";
+import { MenuActions } from "./MenuActions";
+import { type EtapeManuelle, type Section, SECTIONS } from "./moodboard";
+import {
+  type BesoinLabel, compterPropositions, type FiltreStatut, type GroupeLabel, jourCourtDe, jourDe, jourEnLettres, manquesDuLabel, parSujet,
+  phraseBesoin, type Proposition, RAISONS_REFUS, rangerParLabel, rangerPropositions,
+} from "./propositions";
 import { CLE_TWEETS, SectionTweets } from "./SectionTweets";
 import { lireTweets } from "./tweets";
 
 export interface ActionsProposition {
   onPasser: (p: Proposition, etape: EtapeManuelle) => void;
   onDecider: (p: Proposition, statut: "plus_tard" | "propose" | "refuse", raison?: string) => void;
+  /** Refuser d'un coup toutes les cartes d'un label, avec la même raison. */
+  onRefuserLot: (ps: Proposition[], raison: string) => void;
 }
 
 const FILTRES: { cle: FiltreStatut; libelle: string }[] = [
@@ -30,6 +39,19 @@ const FILTRES: { cle: FiltreStatut; libelle: string }[] = [
   { cle: "a_decider", libelle: "À décider" },
   { cle: "plus_tard", libelle: "Plus tard" },
 ];
+
+type Rangement = "label" | "jour";
+const RANGEMENTS: { cle: Rangement; libelle: string }[] = [
+  { cle: "label", libelle: "Par label" },
+  { cle: "jour", libelle: "Par jour" },
+];
+
+/** Les cartes d'un label montrées d'emblée ; les autres se déplient. */
+export const VISIBLES_PAR_LABEL = 4;
+
+const CLASSE_BOUTON = "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 text-[11px] font-medium transition disabled:opacity-50";
+const CLASSE_BOUTON_REPOS = "border-stone-200 bg-white text-stone-700 hover:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
+const CLASSE_DANGER = "text-red-600 hover:border-red-300 hover:bg-red-50";
 
 function Bouton({ icone: Icone, libelle, onClick, fort, danger, disabled }: {
   icone: typeof Clock; libelle: string; onClick: () => void; fort?: boolean; danger?: boolean; disabled?: boolean;
@@ -40,9 +62,9 @@ function Bouton({ icone: Icone, libelle, onClick, fort, danger, disabled }: {
       onClick={onClick}
       disabled={disabled}
       className={cn(
-        "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 text-[11px] font-medium transition disabled:opacity-50",
-        fort ? "border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900" : "border-stone-200 bg-white text-stone-700 hover:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200",
-        danger && "text-red-600 hover:border-red-300 hover:bg-red-50",
+        CLASSE_BOUTON,
+        fort ? "border-stone-900 bg-stone-900 text-white hover:bg-stone-800 dark:border-white dark:bg-white dark:text-stone-900" : CLASSE_BOUTON_REPOS,
+        danger && CLASSE_DANGER,
       )}
     >
       <Icone className="size-3.5" aria-hidden />
@@ -51,7 +73,43 @@ function Bouton({ icone: Icone, libelle, onClick, fort, danger, disabled }: {
   );
 }
 
-function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; dejaBible: boolean; actions: ActionsProposition; occupe: boolean }) {
+/**
+ * « Refuser » : un menu des raisons qui reviennent (un clic suffit), et « Autre raison… » en texte libre. Occupé, le
+ * bouton reste là mais ne s'ouvre pas.
+ */
+function MenuRefus({ nom, libelle, disabled, questionAutre, onRaison, aGauche }: {
+  /** Le nom lu du menu (« Raisons de refuser @compte »). */
+  nom: string; libelle: string; disabled?: boolean; questionAutre: string; onRaison: (raison: string) => void;
+  /** Le menu part du bord gauche du bouton (sur une carte, où le bouton est à gauche). */
+  aGauche?: boolean;
+}) {
+  if (disabled) return <Bouton icone={X} libelle={libelle} danger disabled onClick={() => undefined} />;
+  return (
+    <MenuActions
+      nom={nom}
+      declencheur={<><X className="size-3.5" aria-hidden />{libelle}</>}
+      classeBouton={cn(CLASSE_BOUTON, CLASSE_BOUTON_REPOS, CLASSE_DANGER)}
+      aGauche={aGauche}
+      entrees={[
+        ...RAISONS_REFUS.map((r) => ({ libelle: r.libelle, titre: r.raison, onClick: () => onRaison(r.raison) })),
+        {
+          libelle: "Autre raison…",
+          icone: PenLine,
+          onClick: () => {
+            const raison = window.prompt(questionAutre, "");
+            if (raison !== null) onRaison(raison);
+          },
+        },
+      ]}
+    />
+  );
+}
+
+function TuileProposition({ p, dejaBible, actions, occupe, parLabel }: {
+  p: Proposition; dejaBible: boolean; actions: ActionsProposition; occupe: boolean;
+  /** Rangée sous son label : le label va sans dire, le jour de dépôt se lit sur la carte. */
+  parLabel?: boolean;
+}) {
   const c = p.chiffres;
   const chiffres = [
     c.slideshows != null ? `${c.slideshows} slideshow${c.slideshows > 1 ? "s" : ""}${c.posts != null ? ` sur ${c.posts} posts` : ""}` : null,
@@ -64,10 +122,6 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
   const apercus = p.exemples.slice(0, 3);
   const [ficheOuverte, setFicheOuverte] = React.useState(false);
   const fiche = aUneFiche(p.ficheStyle) ? p.ficheStyle : null;
-  const refuser = () => {
-    const raison = window.prompt(`Pourquoi refuser @${p.handle} ? L'agent éclaireur relit la raison pour mieux chercher.`, "");
-    if (raison !== null) actions.onDecider(p, "refuse", raison);
-  };
 
   return (
     <article
@@ -83,8 +137,9 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
 
       <div className="flex flex-wrap gap-1">
         {p.sorte === "label" && p.labelNom
-          ? <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {p.labelNom}</span>
+          ? !parLabel && <span className="rounded-full bg-emerald-50 px-1.5 py-px text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-200">pour {p.labelNom}</span>
           : <span className="rounded-full bg-violet-50 px-1.5 py-px text-[10px] font-medium text-violet-700 ring-1 ring-violet-200">concept nouveau</span>}
+        {parLabel && <span className="rounded-full bg-stone-50 px-1.5 py-px text-[10px] tabular-nums text-stone-500 ring-1 ring-stone-200 dark:bg-stone-800 dark:ring-stone-700" title={jourEnLettres(jourDe(p.creeLe))}>déposée le {jourCourtDe(p.creeLe)}</span>}
         {p.statut === "plus_tard" && <span className="rounded-full bg-stone-100 px-1.5 py-px text-[10px] font-medium text-stone-600 ring-1 ring-stone-200">plus tard</span>}
         {dejaBible && <span className="rounded-full bg-sky-50 px-1.5 py-px text-[10px] font-medium text-sky-700 ring-1 ring-sky-200">déjà dans la Bible</span>}
       </div>
@@ -132,24 +187,118 @@ function TuileProposition({ p, dejaBible, actions, occupe }: { p: Proposition; d
         {p.statut === "plus_tard"
           ? <Bouton icone={RotateCcw} libelle="Remettre à décider" disabled={occupe} onClick={() => actions.onDecider(p, "propose")} />
           : <Bouton icone={Clock} libelle="Plus tard" disabled={occupe} onClick={() => actions.onDecider(p, "plus_tard")} />}
-        <Bouton icone={X} libelle="Refuser" danger disabled={occupe} onClick={refuser} />
+        <MenuRefus
+          nom={`Raisons de refuser @${p.handle}`}
+          libelle="Refuser"
+          aGauche
+          disabled={occupe}
+          questionAutre={`Pourquoi refuser @${p.handle} ? L'agent éclaireur relit la raison pour mieux chercher.`}
+          onRaison={(raison) => actions.onDecider(p, "refuse", raison)}
+        />
       </div>
       {ficheOuverte && <DialogueFicheStyle handle={p.handle} fiche={fiche} onFermer={() => setFicheOuverte(false)} />}
     </article>
   );
 }
 
-export function VuePropositions({ propositions, recherche, section, sectionDe, handlesBible, actions, occupes }: {
+/** Un segment de boutons (« Toutes / À décider / Plus tard », « Par label / Par jour »). */
+function Segments<T extends string>({ nom, choix, valeur, onChoix }: {
+  nom: string; choix: { cle: T; libelle: string; n?: number }[]; valeur: T; onChoix: (cle: T) => void;
+}) {
+  return (
+    <div role="group" aria-label={nom} className="inline-flex rounded-full bg-stone-100 p-0.5 dark:bg-stone-800">
+      {choix.map((f) => (
+        <button
+          key={f.cle}
+          type="button"
+          aria-pressed={valeur === f.cle}
+          onClick={() => onChoix(f.cle)}
+          className={cn("rounded-full px-3 py-1 text-xs transition", valeur === f.cle ? "bg-white font-semibold text-stone-900 shadow-sm dark:bg-stone-950 dark:text-white" : "text-stone-500 hover:text-stone-800")}
+        >
+          {f.libelle}{f.n != null && <> <span className="tabular-nums text-stone-400">{f.n}</span></>}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Un label et ses cartes : son besoin en une ligne (sources, en route, réserve, demande), ce qui manque en pastilles,
+ * les meilleures cartes d'abord (les autres se déplient), et « Refuser les N » une fois les bonnes prises.
+ */
+function GroupeDuLabel({ g, app, ouvert, onOuvrir, actions, occupes, tuile }: {
+  g: GroupeLabel; app: string | null; ouvert: boolean; onOuvrir: () => void; actions: ActionsProposition; occupes: Set<string>;
+  tuile: (p: Proposition) => React.ReactNode;
+}) {
+  const nb = g.propositions.length;
+  const visibles = ouvert ? g.propositions : g.propositions.slice(0, VISIBLES_PAR_LABEL);
+  const reste = nb - visibles.length;
+  const manques = manquesDuLabel(g.besoin);
+  const concepts = !g.labelId;
+  const libres = g.propositions.filter((p) => !occupes.has(p.id));
+  const refuserTout = (raison: string) => {
+    const quoi = concepts ? "concepts nouveaux" : `propositions de ${g.nom}`;
+    if (!window.confirm(`Refuser les ${libres.length} ${quoi} affichées ?\n\nRaison : « ${raison} »\n\nOn peut annuler juste après.`)) return;
+    actions.onRefuserLot(libres, raison);
+  };
+
+  return (
+    <section className="space-y-2.5 rounded-xl border border-stone-200 bg-stone-50/60 p-3 dark:border-stone-800 dark:bg-stone-900/40" data-groupe-label={g.cle}>
+      <header className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+        <h2 className="text-base font-semibold tracking-tight text-stone-900 dark:text-white">{g.nom}</h2>
+        {app && <span className="text-xs text-stone-500">{app}</span>}
+        <span className="text-xs tabular-nums text-stone-400">· {nb} proposition{nb > 1 ? "s" : ""}</span>
+        {manques.map((m) => (
+          <span key={m} className="rounded-full bg-amber-50 px-1.5 py-px text-[10px] font-medium text-amber-800 ring-1 ring-amber-200 dark:bg-amber-950/40 dark:text-amber-200 dark:ring-amber-900">{m}</span>
+        ))}
+        {libres.length > 1 && (
+          <span className="ml-auto">
+            <MenuRefus
+              nom={`Raisons de refuser les cartes de ${g.nom}`}
+              libelle={`Refuser les ${libres.length}`}
+              questionAutre={`Pourquoi refuser ces ${libres.length} cartes ? L'agent éclaireur relit la raison pour mieux chercher.`}
+              onRaison={refuserTout}
+            />
+          </span>
+        )}
+      </header>
+      <p className="text-[11px] leading-snug tabular-nums text-stone-500" data-testid={`besoin-${g.cle}`}>
+        {concepts ? "Des formats qu'on n'a pas encore : de quoi faire un label ou un podz, pas des sources à importer telles quelles." : phraseBesoin(g.besoin)}
+      </p>
+      <div className="flex flex-wrap gap-3">
+        {visibles.map(tuile)}
+      </div>
+      {(reste > 0 || (ouvert && nb > VISIBLES_PAR_LABEL)) && (
+        <button type="button" onClick={onOuvrir} className="inline-flex items-center gap-1 text-xs font-medium text-stone-600 underline-offset-2 hover:underline dark:text-stone-300">
+          <ChevronDown className={cn("size-3.5 transition", ouvert && "rotate-180")} aria-hidden />
+          {ouvert ? "Replier" : reste === 1 ? "Voir l'autre carte" : `Voir les ${reste} autres cartes`}
+        </button>
+      )}
+    </section>
+  );
+}
+
+export function VuePropositions({ propositions, recherche, section, sectionDe, besoins, handlesBible, actions, occupes }: {
   propositions: Proposition[]; recherche: string; section: Section | "sans" | ""; sectionDe: (labelId: string) => Section;
+  /** Le besoin de chaque label (par id) : range les labels « Par label », le plus en manque d'abord. */
+  besoins?: ReadonlyMap<string, BesoinLabel>;
   /** Les handles déjà dans la Bible (ajoutés à la main) : la tuile le dit. */
   handlesBible: Set<string>; actions: ActionsProposition; occupes: Set<string>;
 }) {
   const [statut, setStatut] = React.useState<FiltreStatut>("toutes");
+  const [rangement, setRangement] = React.useState<Rangement>("label");
+  const [ouverts, setOuverts] = React.useState<Set<string>>(new Set());
   const [partie, setPartie] = React.useState<"comptes" | "twitter">("comptes");
   const tweets = useQuery({ queryKey: CLE_TWEETS, queryFn: lireTweets });
   const n = compterPropositions(propositions);
-  const jours = rangerPropositions(propositions, { statut, recherche, section }, sectionDe);
-  const tuile = (p: Proposition) => <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} />;
+  const filtre = { statut, recherche, section };
+  const jours = rangement === "jour" ? rangerPropositions(propositions, filtre, sectionDe) : [];
+  const groupes = rangement === "label" ? rangerParLabel(propositions, filtre, sectionDe, besoins ?? new Map()) : [];
+  const tuile = (p: Proposition) => (
+    <TuileProposition key={p.id} p={p} dejaBible={handlesBible.has(p.handle)} actions={actions} occupe={occupes.has(p.id)} parLabel={rangement === "label"} />
+  );
+  const appDe = (labelId: string | null) => (labelId ? SECTIONS.find((x) => x.cle === sectionDe(labelId))?.libelle ?? null : null);
+  const basculer = (cle: string) => setOuverts((s) => { const x = new Set(s); if (x.has(cle)) x.delete(cle); else x.add(cle); return x; });
 
   const parties: { cle: typeof partie; libelle: string; n: number | null }[] = [
     { cle: "comptes", libelle: "Comptes TikTok", n: n.toutes },
@@ -181,32 +330,39 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
           <b className="text-stone-900 dark:text-white">{n.a_decider}</b> proposition{n.a_decider > 1 ? "s" : ""} à décider,{" "}
           <b className="text-stone-900 dark:text-white">{n.plus_tard}</b> mise{n.plus_tard > 1 ? "s" : ""} à plus tard. L'agent éclaireur en dépose de nouvelles chaque jour.
         </p>
-        <div role="group" aria-label="Propositions affichées" className="inline-flex rounded-full bg-stone-100 p-0.5 dark:bg-stone-800">
-          {FILTRES.map((f) => (
-            <button
-              key={f.cle}
-              type="button"
-              aria-pressed={statut === f.cle}
-              onClick={() => setStatut(f.cle)}
-              className={cn("rounded-full px-3 py-1 text-xs transition", statut === f.cle ? "bg-white font-semibold text-stone-900 shadow-sm dark:bg-stone-950 dark:text-white" : "text-stone-500 hover:text-stone-800")}
-            >
-              {f.libelle} <span className="tabular-nums text-stone-400">{n[f.cle]}</span>
-            </button>
-          ))}
+        <div className="flex flex-wrap gap-2">
+          <Segments nom="Ranger les propositions" choix={RANGEMENTS} valeur={rangement} onChoix={setRangement} />
+          <Segments nom="Propositions affichées" choix={FILTRES.map((f) => ({ ...f, n: n[f.cle] }))} valeur={statut} onChoix={setStatut} />
         </div>
       </div>
 
+      {rangement === "label" ? (
+        <div className="space-y-4" data-testid="propositions-par-label">
+          {groupes.length === 0 && <p className="py-10 text-center text-sm text-stone-500">Aucune proposition ici.</p>}
+          {groupes.length > 0 && (
+            <p className="text-xs text-stone-500">
+              Le label le plus en manque d'abord (peu de sources, réserve basse, forte demande), ses meilleures cartes en tête.
+            </p>
+          )}
+          {groupes.map((g) => (
+            <GroupeDuLabel
+              key={g.cle} g={g} app={appDe(g.labelId)} ouvert={ouverts.has(g.cle)} onOuvrir={() => basculer(g.cle)}
+              actions={actions} occupes={occupes} tuile={tuile}
+            />
+          ))}
+        </div>
+      ) : (
       <div className="space-y-7" data-testid="moodboard-propositions">
         {jours.length === 0 && <p className="py-10 text-center text-sm text-stone-500">Aucune proposition ici.</p>}
         {jours.map((j) => {
-          const groupes = parSujet(j.propositions);
+          const groupesSujet = parSujet(j.propositions);
           return (
           <section key={j.jour} className="space-y-3" data-jour={j.jour}>
             <h2 className="flex items-baseline gap-2.5">
               <span className="text-base font-semibold tracking-tight text-stone-900 first-letter:uppercase dark:text-white">{jourEnLettres(j.jour)}</span>
               <span className="text-xs tabular-nums text-stone-400">· {j.propositions.length} proposition{j.propositions.length > 1 ? "s" : ""}</span>
             </h2>
-            {groupes.sujets.map((s) => (
+            {groupesSujet.sujets.map((s) => (
               <div key={s.id} className="space-y-2.5 rounded-xl border border-sky-200 bg-sky-50/50 p-3 dark:border-sky-900 dark:bg-sky-950/20" data-cadre-sujet={s.id}>
                 <h3 className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
                   <span className="inline-flex items-center gap-1 rounded-full bg-sky-100 px-1.5 py-px text-[10px] font-medium text-sky-800 ring-1 ring-sky-200 dark:bg-sky-900/60 dark:text-sky-100 dark:ring-sky-800">
@@ -220,11 +376,11 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
                 </div>
               </div>
             ))}
-            {groupes.libres.length > 0 && (
-              <div className="space-y-2" data-testid={groupes.sujets.length > 0 ? `libres-${j.jour}` : undefined}>
-                {groupes.sujets.length > 0 && <p className="text-[11px] font-medium text-stone-500">Recherche libre · {groupes.libres.length} proposition{groupes.libres.length > 1 ? "s" : ""}</p>}
+            {groupesSujet.libres.length > 0 && (
+              <div className="space-y-2" data-testid={groupesSujet.sujets.length > 0 ? `libres-${j.jour}` : undefined}>
+                {groupesSujet.sujets.length > 0 && <p className="text-[11px] font-medium text-stone-500">Recherche libre · {groupesSujet.libres.length} proposition{groupesSujet.libres.length > 1 ? "s" : ""}</p>}
                 <div className="flex flex-wrap gap-3">
-                  {groupes.libres.map(tuile)}
+                  {groupesSujet.libres.map(tuile)}
                 </div>
               </div>
             )}
@@ -232,6 +388,7 @@ export function VuePropositions({ propositions, recherche, section, sectionDe, h
           );
         })}
       </div>
+      )}
       </>
       )}
     </>

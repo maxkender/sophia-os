@@ -22,7 +22,7 @@ const tweet = (o: Partial<TweetVeille>): TweetVeille => ({
   images: ["https://pbs.twimg.com/media/1.jpg"], liens: ["https://example.com/guide"], pseudos: ["compte.cite"], requete: null, statut: "propose", note: null,
   creeLe: "2026-12-08T08:00:00Z", ...o,
 });
-const actions: ActionsProposition = { onPasser: vi.fn(), onDecider: vi.fn() };
+const actions: ActionsProposition = { onPasser: vi.fn(), onDecider: vi.fn(), onRefuserLot: vi.fn() };
 const rendre = (propositions: Proposition[]) => render(
   <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
     <VuePropositions propositions={propositions} recherche="" section="" sectionDe={() => "sophia"} handlesBible={new Set()} actions={actions} occupes={new Set()} />

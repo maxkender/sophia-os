@@ -143,6 +143,13 @@ select handle_tiktok, langue, sorte, statut, raison_refus, note, concept
   avant de trancher : tiens-en compte comme d'une raison de refus.
 - Une raison de refus est une règle : si « trop de citations » revient, ne
   propose plus de comptes de citations.
+- Depuis le 11/12, la Bible refuse en un clic avec des raisons toutes prêtes
+  (« Ne colle pas à l'app du label… », « Trop proche d'une source ou d'un
+  compte qu'on a déjà… », « Images IA, floues… », « Format pas
+  importable… », « Pas assez régulier… », « Thème qu'on ne veut pas… »), et
+  peut refuser d'un coup toutes les cartes restantes d'un label. Lis-les
+  avec le label de la carte (`label_id`) : une raison qui revient sur un
+  label vaut pour ce label, pas pour tous.
 - `r_moyen` est le vrai résultat d'une source validée chez nous (il arrive
   trois à quatre semaines après la validation). Une piste dont les sources
   validées ont un r au-dessus de 1 mérite plus de budget ; en dessous, moins.

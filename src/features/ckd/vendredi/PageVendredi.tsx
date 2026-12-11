@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils";
 
 import { lundiDeLaSemaine } from "../decisions/logique";
 import {
-  calculerVendredi, deciderVendredi, type DecisionVendredi, type LigneVendredi, lireVendredi, resumeVendredi, simulerSamedi,
+  calculerVendredi, deciderVendredi, garderEtChangerLabel, labelsPossibles, type DecisionVendredi, type LigneVendredi, lireVendredi, resumeVendredi, simulerSamedi,
 } from "./api";
 import {
   compterVendredi, filtrerVendredi, type FiltreVendredi, LIBELLE_CATEGORIE, LIBELLE_CLASSE, LIBELLE_DECISION, LIBELLE_DRAPEAU,
@@ -133,6 +133,7 @@ function LigneVendrediCarte({ l, onChange, onPatch }: {
   onPatch: (id: string, max: DecisionVendredi | null) => void;
 }) {
   const [erreur, setErreur] = React.useState<string | null>(null);
+  const [noteLabel, setNoteLabel] = React.useState<string | null>(l.note?.startsWith("Label changé") ? l.note : null);
   const decider = useMutation({
     mutationFn: (d: DecisionVendredi | null) => deciderVendredi(l.id, d, null),
     onSuccess: () => setErreur(null),
@@ -217,10 +218,62 @@ function LigneVendrediCarte({ l, onChange, onPatch }: {
                 {LIBELLE_DECISION[d]}
               </Button>
             ))}
+            {l.compte_id && l.executable && <ChangerLabel l={l} onFait={(note) => { onPatch(l.id, "keep"); setNoteLabel(note); onChange(); }} />}
           </div>
         )}
+        {noteLabel && <p className="text-xs text-success" data-testid="label-change">{noteLabel}</p>}
         {!l.executable && <p className="text-xs text-muted-foreground">Arrêté par les inactifs automatiques (19:07), sauf si gardé.</p>}
       </div>
     </div>
+  );
+}
+
+/** 11/12 (Max) : « garder mais changer le label » : un bouton, puis la liste des labels qui servent l'application du compte. */
+function ChangerLabel({ l, onFait }: { l: LigneVendredi; onFait: (note: string) => void }) {
+  const [ouvert, setOuvert] = React.useState(false);
+  const [erreur, setErreur] = React.useState<string | null>(null);
+  const labels = useQuery({
+    queryKey: ["vendredi-labels", l.compte_id],
+    queryFn: () => labelsPossibles(l.compte_id!),
+    enabled: ouvert,
+  });
+  const changer = useMutation({
+    mutationFn: (versId: string) => {
+      const de = labels.data?.actuels[0] ?? null;
+      const vers = labels.data?.possibles.find((x) => x.id === versId);
+      if (!vers) throw new Error("label inconnu");
+      return garderEtChangerLabel(l, de, vers).then(() => `Label changé : ${de?.nom ?? "aucun"} → ${vers.nom}`);
+    },
+    onSuccess: (note) => {
+      setOuvert(false);
+      setErreur(null);
+      onFait(note);
+    },
+    onError: (e: Error) => setErreur(e.message),
+  });
+  if (!ouvert) {
+    return <Button size="sm" variant="outline" onClick={() => setOuvert(true)}>Garder + changer le label</Button>;
+  }
+  return (
+    <span className="flex flex-wrap items-center gap-1 text-xs">
+      {labels.isLoading && "…"}
+      {labels.data && (
+        <>
+          <span className="text-muted-foreground">Actuel : {labels.data.actuels.map((x) => x.nom).join(", ") || "aucun"} →</span>
+          <select
+            className="rounded-md border px-2 py-1 text-xs"
+            defaultValue=""
+            disabled={changer.isPending}
+            onChange={(e) => e.target.value && changer.mutate(e.target.value)}
+            aria-label="Nouveau label"
+          >
+            <option value="">Choisir le nouveau label</option>
+            {labels.data.possibles.map((x) => <option key={x.id} value={x.id}>{x.nom}</option>)}
+          </select>
+        </>
+      )}
+      <Button size="sm" variant="ghost" onClick={() => setOuvert(false)}>Annuler</Button>
+      {(erreur ?? labels.error?.message) && <span className="text-destructive">{erreur ?? labels.error?.message}</span>}
+    </span>
   );
 }

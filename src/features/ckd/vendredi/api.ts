@@ -119,6 +119,26 @@ export async function deciderVendredi(id: string, decision: DecisionVendredi | n
   if (error) throw error;
 }
 
+export interface LabelSimple { id: string; nom: string }
+
+/** 11/12 (Max) : « garder mais changer le label » : les labels actuels du compte et ceux qui servent son application. */
+export async function labelsPossibles(compteId: string): Promise<{ actuels: LabelSimple[]; possibles: LabelSimple[] }> {
+  const { data, error } = await supabase.rpc("vendredi_labels_possibles", { p_compte: compteId });
+  if (error) throw error;
+  return data as { actuels: LabelSimple[]; possibles: LabelSimple[] };
+}
+
+/** Change le label du compte tout de suite (compte_deplacer : tracé, annulable) et note « Garder » sur la ligne. */
+export async function garderEtChangerLabel(l: LigneVendredi, de: LabelSimple | null, vers: LabelSimple): Promise<void> {
+  if (!l.compte_id) throw new Error("pas de compte");
+  const { error } = await supabase.rpc("compte_deplacer", {
+    p_compte: l.compte_id, p_de: de?.id ?? null, p_vers: vers.id, p_raison: "Décisions du vendredi : garder et changer le label",
+  });
+  if (error) throw error;
+  const note = `Label changé : ${de?.nom ?? "aucun"} → ${vers.nom}`;
+  await deciderVendredi(l.id, l.decision_proposee === "keep" ? null : "keep", note);
+}
+
 export function calculerVendredi(lundi: string) {
   return invoke<{ ok: boolean; comptes: number; apify: number; apify_restants: number; erreurs: string[]; error?: string }>(
     "vendredi", { action: "calculer", lundi, popups: false },

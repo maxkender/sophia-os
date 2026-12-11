@@ -80,6 +80,8 @@ export type Bloc = {
   align?: "center" | "left";
   /** Le pas des lignes, en fraction de la taille (1.2 par défaut). */
   pas?: number;
+  /** Son surlignage (un aplat derrière chaque ligne, « Here are some ideas >>> ») : couleur, marge en px. */
+  surligne?: [string, number];
   /** Son ombre décalée (la couverture « Gaining weight? ») : dx, dy, couleur. */
   ombre?: [number, number, string];
   /** Jusqu'où le bloc peut s'élargir (centré) dans une langue plus longue, avant que sa taille baisse : pas de mot seul sur une ligne. */
@@ -298,30 +300,38 @@ function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue
     const largeurs: number[] = [];
     for (let w = l; w < (b.largeur_max ?? l); w += 40) largeurs.push(w);
     largeurs.push(b.largeur_max ?? l);
-    for (let k = 1; k > 0.45; k -= 0.03) {
+    for (let k = 1; k > 0.45 && !fait; k -= 0.03) {
       const tt = b.taille * k;
       ctx.font = `${tt}px ${POLICES[b.police]}`;
-      // La plus petite largeur sans mot court laissé seul sur une ligne (sinon la plus grande).
-      const lw = largeurs.find((w) => lignes(ctx, texte, w).every((s, i, t) => t.length === 1 || s.includes(" ") || s.length > 3)) ?? largeurs[largeurs.length - 1];
-      const ls = lignes(ctx, texte, lw);
-      const x = b.align === "left" ? b.zone[0] : b.zone[0] + l / 2 - lw / 2;
-      const pas = tt * (b.pas ?? 1.2);
       const asc = ASC[b.police];
-      const haut = tt * asc + (ls.length - 1) * pas + tt * 0.24;
-      if (haut > h || Math.max(...ls.map((s) => ctx.measureText(s).width)) > lw + 2) continue;
-      const y0 = (b.vertical === "centre" ? y + (h - haut) / 2 : y) + tt * asc;
-      ctx.textAlign = b.align === "left" ? "left" : "center";
-      const xt = b.align === "left" ? x : x + lw / 2;
-      ls.forEach((s, i) => {
-        if (b.ombre) {
-          ctx.fillStyle = b.ombre[2];
-          ctx.fillText(s, xt + b.ombre[0], y0 + i * pas + b.ombre[1]);
-        }
-        ctx.fillStyle = b.couleur;
-        ctx.fillText(s, xt, y0 + i * pas);
-      });
-      fait = true;
-      break;
+      const pas = tt * (b.pas ?? 1.2);
+      // La plus petite largeur où le texte tient, sans mot court laissé seul sur une ligne ; sinon la taille baisse.
+      for (const lw of largeurs) {
+        const ls = lignes(ctx, texte, lw);
+        if (ls.length > 1 && !texte.includes("\n") && ls.some((s) => !s.includes(" ") && s.length <= 3)) continue;
+        const haut = tt * asc + (ls.length - 1) * pas + tt * 0.24;
+        if (haut > h || Math.max(...ls.map((s) => ctx.measureText(s).width)) > lw + 2) continue;
+        const x = b.align === "left" ? b.zone[0] : b.zone[0] + l / 2 - lw / 2;
+        const y0 = (b.vertical === "centre" ? y + (h - haut) / 2 : y) + tt * asc;
+        ctx.textAlign = b.align === "left" ? "left" : "center";
+        const xt = b.align === "left" ? x : x + lw / 2;
+        ls.forEach((s, i) => {
+          if (b.surligne) {
+            const w = ctx.measureText(s).width;
+            const x0 = b.align === "left" ? xt : xt - w / 2;
+            ctx.fillStyle = b.surligne[0];
+            ctx.fillRect(x0 - b.surligne[1], y0 + i * pas - tt * 0.86, w + 2 * b.surligne[1], tt * 1.1);
+          }
+          if (b.ombre) {
+            ctx.fillStyle = b.ombre[2];
+            ctx.fillText(s, xt + b.ombre[0], y0 + i * pas + b.ombre[1]);
+          }
+          ctx.fillStyle = b.couleur;
+          ctx.fillText(s, xt, y0 + i * pas);
+        });
+        fait = true;
+        break;
+      }
     }
     if (!fait) throw new Error(`${langue} : le bloc « ${texte.slice(0, 30)} » ne tient pas dans sa zone`);
   }

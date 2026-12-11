@@ -20,7 +20,8 @@
     "cs": "jak mít větší charisma (podle vědy)",
     "pl": "jak mieć więcej charyzmy (według nauki)",
     "sr": "kako da imaš više karizme (prema nauci)",
-    "el": "πώς να έχεις περισσότερο χάρισμα (σύμφωνα με την επιστήμη)"
+    "el": "πώς να έχεις περισσότερο χάρισμα (σύμφωνα με την επιστήμη)",
+    "tr": "daha fazla kari̇zma (bilime göre)"
   },
   "legendes": {
     "es": "#carisma #confianza #comunicacion #habitos #exito",
@@ -35,7 +36,8 @@
     "cs": "#charisma #sebevedomi #komunikace #navyky #uspech",
     "pl": "#charyzma #pewnosc #komunikacja #nawyki #sukces",
     "sr": "#karizma #samopouzdanje #komunikacija #navike #uspeh",
-    "el": "#χάρισμα #αυτοπεποίθηση #επικοινωνία #συνήθειες #επιτυχία"
+    "el": "#χάρισμα #αυτοπεποίθηση #επικοινωνία #συνήθειες #επιτυχία",
+    "tr": "#karizma #ozguven #iletisim #aliskanlik #basari"
   },
   "musique": {
     "titre": "retire final",
@@ -129,6 +131,11 @@
         "haut": "πώς να έχεις περισσότερο",
         "mot": "ΧΆΡΙΣΜΑ",
         "note": "(σύμφωνα με την επιστήμη)"
+      },
+      "tr": {
+        "haut": "daha fazla",
+        "mot": "KARİZMA",
+        "note": "(bilime göre)"
       }
     },
     {
@@ -245,6 +252,14 @@
           "η γνώμη τους έμοιαζε πολύ με αυτήν **των φοιτητών αυτών των καθηγητών στο τέλος του εξαμήνου**.",
           "σε κρίνουν **πριν μιλήσεις**: πρόσεχε τη στάση και την ενέργειά σου."
         ]
+      },
+      "tr": {
+        "titre": "30 saniye.",
+        "paragraphes": [
+          "harvard'da öğrenciler tanımadıkları hocaların **sessiz 30 saniyelik videosunu** izledi.",
+          "verdikleri not, **o hocaların dönem sonundaki öğrencilerinin** notuna çok yakındı.",
+          "sen konuşmadan **seni yargılıyorlar**: duruşuna ve enerjine dikkat et."
+        ]
       }
     },
     {
@@ -360,6 +375,14 @@
           "μετά είπαν ότι ένιωθαν **μεγαλύτερη συμπάθεια** για τον άλλον απ' όσους κοίταζαν αλλού.",
           "δεν χρειάζεται να καρφώνεις το βλέμμα: **κοίτα αυτόν που σου μιλά**."
         ]
+      },
+      "tr": {
+        "titre": "gözlerine bak",
+        "paragraphes": [
+          "1989'daki bir çalışmada yabancılar **iki dakika göz göze** baktı.",
+          "sonra diğerine **daha çok sempati** duyduklarını söylediler; başka yere bakanlardan fazla.",
+          "dik dik bakmana gerek yok: **seninle konuşana bak**."
+        ]
       }
     },
     {
@@ -471,6 +494,14 @@
           "το χάρισμα είναι και **να έχεις κάτι να πεις**.",
           "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
           "και στο δείπνο έχω **μια ιστορία που δεν ξέρει κανείς**."
+        ]
+      },
+      "tr": {
+        "titre": "anlatacak bir şeyin olsun",
+        "paragraphes": [
+          "karizma aynı zamanda **söyleyecek bir şeyin olması**.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "akşam yemeğinde de **kimsenin bilmediği bir hikâyem** oluyor."
         ]
       }
     },
@@ -587,6 +618,14 @@
           "στο πρίνστον έδειξαν σε ανθρώπους πρόσωπα για **το ένα δέκατο του δευτερολέπτου**.",
           "έκριναν ήδη αν φαίνονται **αξιόπιστοι**, σχεδόν το ίδιο όπως όταν είχαν όσο χρόνο ήθελαν.",
           "χαμογέλα και **χαιρέτα πρώτος**: είναι το πρώτο που βλέπουν."
+        ]
+      },
+      "tr": {
+        "titre": "ilk izlenim.",
+        "paragraphes": [
+          "princeton'da insanlara yüzleri **saniyenin onda biri kadar** gösterdiler.",
+          "güvenilir görünüp görünmediklerine bile karar verdiler; sınırsız zamanları olduğundaki kararlara çok yakın.",
+          "gülümse ve **önce sen selam ver**: gördükleri ilk şey bu."
         ]
       }
     },
@@ -712,6 +751,15 @@
           "πρόσεχε την ενέργειά σου, **κοίτα στα μάτια** και έχε κάτι να πεις.",
           "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
           "αποθήκευσέ το και **χαιρέτα πρώτος σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "karizma öğrenilir.",
+        "paragraphes": [
+          "onunla doğmazsın: **çalışılır**.",
+          "enerjine dikkat et, **gözlerine bak** ve anlatacak bir şeyin olsun.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün önce sen selam ver**."
         ]
       }
     }

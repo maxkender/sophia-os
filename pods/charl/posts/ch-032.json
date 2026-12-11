@@ -21,7 +21,8 @@
     "cs": "jak přestat být plachý (podle vědy)",
     "pl": "jak przestać być nieśmiały (według nauki)",
     "sr": "kako da prestaneš da budeš stidljiv (prema nauci)",
-    "el": "πώς να σταματήσεις να είσαι ντροπαλός (σύμφωνα με την επιστήμη)"
+    "el": "πώς να σταματήσεις να είσαι ντροπαλός (σύμφωνα με την επιστήμη)",
+    "tr": "utangaçlığı nasıl yenersi̇n (bilime göre)"
   },
   "legendes": {
     "es": "#timido #timidez #confianza #conversacion #habitos",
@@ -36,7 +37,8 @@
     "cs": "#plachost #sebevedomi #konverzace #navyky #odvaha",
     "pl": "#niesmialosc #pewnosc #rozmowa #nawyki #odwaga",
     "sr": "#stidljivost #samopouzdanje #razgovor #navike #hrabrost",
-    "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος"
+    "el": "#ντροπαλότητα #αυτοπεποίθηση #συζήτηση #συνήθειες #θάρρος",
+    "tr": "#utangaclik #ozguven #sohbet #aliskanlik #cesaret"
   },
   "musique": {
     "titre": "original sound",
@@ -130,6 +132,11 @@
         "haut": "πώς να σταματήσεις να είσαι",
         "mot": "ΝΤΡΟΠΑΛΌΣ",
         "note": "(σύμφωνα με την επιστήμη)"
+      },
+      "tr": {
+        "haut": "utangaçlığı nasıl",
+        "mot": "YENERSİN",
+        "note": "(bilime göre)"
       }
     },
     {
@@ -246,6 +253,14 @@
           "στο κόρνελ, άνθρωποι έβγαλαν έναν αυτοσχέδιο λόγο. νόμιζαν ότι η νευρικότητά τους φαινόταν πολύ, αλλά **το κοινό μόλις το πρόσεξε**.",
           "όσοι το έμαθαν από πριν **έβγαλαν καλύτερο λόγο**."
         ]
+      },
+      "tr": {
+        "titre": "belli olmuyor.",
+        "paragraphes": [
+          "herkesin **ne kadar gergin olduğunu gördüğünü** sanıyorsun.",
+          "cornell'de insanlar hazırlıksız bir konuşma yaptı. gerginliklerinin çok belli olduğunu düşündüler ama **dinleyiciler neredeyse fark etmedi**.",
+          "bunu önceden öğrenenler **daha iyi konuştu**."
+        ]
       }
     },
     {
@@ -361,6 +376,14 @@
           "στο σικάγο, ερευνητές έβαλαν αγνώστους να μιλήσουν για **προσωπικά θέματα**: ήταν **λιγότερο αμήχανο** και **τους έφερε πιο κοντά** απ' όσο περίμεναν.",
           "τόλμησε **μια αληθινή ερώτηση**."
         ]
+      },
+      "tr": {
+        "titre": "içten konuş",
+        "paragraphes": [
+          "yabancılarla derin sohbetlerden kaçıyoruz çünkü **garip olacağını** sanıyoruz.",
+          "chicago'da araştırmacılar yabancıları **kişisel konularda** konuşturdu: beklediklerinden **daha az garipti** ve onları **daha çok yakınlaştırdı**.",
+          "**gerçek bir soru** sormaya cesaret et."
+        ]
       }
     },
     {
@@ -472,6 +495,14 @@
           "όταν δεν ξέρεις τι να πεις, **η σιωπή βαραίνει περισσότερο**.",
           "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
           "και στην επόμενη κουβέντα έχω **κάτι να πω**."
+        ]
+      },
+      "tr": {
+        "titre": "söyleyecek bir şeyin olsun",
+        "paragraphes": [
+          "ne diyeceğini bilmediğinde **sessizlik daha ağır gelir**.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "sonraki sohbette **konuşacak bir şeyim** oluyor."
         ]
       }
     },
@@ -588,6 +619,14 @@
           "σε μια μελέτη του 2022, άνθρωποι πέρασαν **μία εβδομάδα μιλώντας σε αγνώστους**, σαν παιχνίδι αποστολών.",
           "στο τέλος **φοβούνταν λιγότερο την απόρριψη** και οι κουβέντες πήγαιναν **καλύτερα απ' όσο περίμεναν**.",
           "βάλε στον εαυτό σου πρόκληση: **ένας άγνωστος τη μέρα**, επτά μέρες."
+        ]
+      },
+      "tr": {
+        "titre": "bir hafta alıştırma.",
+        "paragraphes": [
+          "2022'de yapılan bir çalışmada insanlar **bir hafta boyunca yabancılarla konuştu**, görev oyunu gibi.",
+          "sonunda **reddedilmekten daha az korktular** ve sohbetler **beklediklerinden iyi geçti**.",
+          "kendine meydan oku: **günde bir yabancı**, yedi gün."
         ]
       }
     },
@@ -713,6 +752,15 @@
           "θυμήσου ότι δεν φαίνεται, **ρώτα αληθινά** και εξασκήσου μία εβδομάδα.",
           "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
           "αποθήκευσέ το και **ξεκίνα την πρόκληση σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "utangaçlık geçer.",
+        "paragraphes": [
+          "**her konuştuğunda** geçer.",
+          "belli olmadığını hatırla, **içtenlikle sor** ve bir hafta alıştırma yap.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **meydan okumaya bugün başla**."
         ]
       }
     }

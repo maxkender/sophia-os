@@ -19,7 +19,8 @@
     "cs": "jak přestat být průměrný (sám k sobě)",
     "pl": "jak przestać być mierny (wobec siebie)",
     "sr": "kako da prestaneš da budeš prosečan (prema sebi)",
-    "el": "πώς να σταματήσεις να είσαι μέτριος (με τον εαυτό σου)"
+    "el": "πώς να σταματήσεις να είσαι μέτριος (με τον εαυτό σου)",
+    "tr": "kendine karşı siradan olmayı bırakmak"
   },
   "legendes": {
     "es": "#disciplina #habitos #mentalidad #constancia #exito",
@@ -34,7 +35,8 @@
     "cs": "#disciplina #navyky #mysleni #vytrvalost #uspech",
     "pl": "#dyscyplina #nawyki #mindset #konsekwencja #sukces",
     "sr": "#disciplina #navike #mentalitet #istrajnost #uspeh",
-    "el": "#πειθαρχία #συνήθειες #νοοτροπία #επιμονή #επιτυχία"
+    "el": "#πειθαρχία #συνήθειες #νοοτροπία #επιμονή #επιτυχία",
+    "tr": "#disiplin #aliskanlik #zihniyet #azim #basari"
   },
   "musique": {
     "titre": "zzz",
@@ -128,6 +130,11 @@
         "haut": "πώς να σταματήσεις να είσαι",
         "mot": "ΜΈΤΡΙΟΣ",
         "note": "(με τον εαυτό σου)"
+      },
+      "tr": {
+        "haut": "kendine karşı",
+        "mot": "SIRADAN",
+        "note": "olmayı bırakmak"
       }
     },
     {
@@ -244,6 +251,14 @@
           "όσοι άκουσαν «θα είσαι ψηφοφόρος» **ψήφισαν περισσότερο**.",
           "μην πεις «θα γυμναστώ»: πες **«είμαι κάποιος που γυμνάζεται»**."
         ]
+      },
+      "tr": {
+        "titre": "kim olduğunu söyle.",
+        "paragraphes": [
+          "stanford'da seçimden önce bazılarına «**oy kullanacak** mısın?», bazılarına «**seçmen olacak** mısın?» diye sordular.",
+          "«seçmen olacak mısın?» diye sorulanlar **daha çok oy kullandı**.",
+          "«spora gidiyorum» deme: **«spor yapan biriyim»** de."
+        ]
       }
     },
     {
@@ -359,6 +374,14 @@
           "και δούλευε καλύτερα όταν το **έγραφαν** ή το **έλεγαν σε άλλους**.",
           "ένας σταυρός στο χαρτί κάθε μέρα: **έτσι ξαναρχίζεις να εμπιστεύεσαι τον εαυτό σου**."
         ]
+      },
+      "tr": {
+        "titre": "ilerlemeni yaz",
+        "paragraphes": [
+          "**138 çalışmanın** analizi, **ilerlemesini takip edenlerin** hedeflerine daha çok ulaştığını gösterdi.",
+          "**yazıya döktüklerinde** ya da **başkalarına söylediklerinde** daha da iyi işledi.",
+          "her gün kâğıda bir çarpı: **kendine yeniden güvenmeye böyle başlarsın**."
+        ]
       }
     },
     {
@@ -470,6 +493,14 @@
           "η εμπιστοσύνη στον εαυτό σου γυρίζει με **μικρές υποσχέσεις που τηρείς**.",
           "το βράδυ, αντί να ανοίξω το tiktok, κάνω **το μάθημα της ημέρας στην εφαρμογή Sophia**: ιστορία, φιλοσοφία, επιστήμη, οικονομία.",
           "**10 λεπτά και ένα κουίζ**: μικρό, αλλά **το τηρώ κάθε μέρα**."
+        ]
+      },
+      "tr": {
+        "titre": "küçük bir söz",
+        "paragraphes": [
+          "kendine güven, **tuttuğun küçük sözlerle** geri gelir.",
+          "akşamları tiktok açmak yerine **Sophia uygulamasında günün dersini** yapıyorum: tarih, felsefe, bilim, ekonomi.",
+          "**10 dakika ve bir test**: küçük ama **her gün tutuyorum**."
         ]
       }
     },
@@ -586,6 +617,14 @@
           "στη φιλαδέλφεια, εθελοντές μπορούσαν να ακούνε **τα αγαπημένα τους ηχητικά βιβλία μόνο στο γυμναστήριο**.",
           "πήγαιναν **να γυμναστούν πιο συχνά** από όσους μπορούσαν να τα ακούνε οπουδήποτε.",
           "δέσε αυτό που πρέπει να κάνεις με **κάτι που σου αρέσει**."
+        ]
+      },
+      "tr": {
+        "titre": "güzel bir şeye bağla.",
+        "paragraphes": [
+          "philadelphia'da gönüllüler **en sevdikleri sesli kitapları yalnızca spor salonunda** dinleyebiliyordu.",
+          "onları her yerde dinleyenlerden **daha sık spora gittiler**.",
+          "yapman gerekeni **sevdiğin bir şeye** bağla."
         ]
       }
     },
@@ -711,6 +750,15 @@
           "πες ποιος είσαι, **σημείωσέ το** και δέσ' το με κάτι καλό.",
           "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
           "αποθήκευσέ το και **τήρησε μία υπόσχεση σήμερα**."
+        ]
+      },
+      "tr": {
+        "titre": "sıradan değilsin.",
+        "paragraphes": [
+          "sen **kendine verdiği sözü henüz tutmayan** birisin.",
+          "kim olduğunu söyle, **yaz** ve güzel bir şeye bağla.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bugün kendine bir söz tut**."
         ]
       }
     }

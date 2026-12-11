@@ -20,7 +20,8 @@
     "cs": "jak být víc zajímavý (podle neurovědy)",
     "pl": "jak być ciekawszym (według neuronauki)",
     "sr": "kako da budeš zanimljiviji (prema neuronauci)",
-    "el": "πώς να γίνεις πιο ενδιαφέρων (σύμφωνα με τη νευροεπιστήμη)"
+    "el": "πώς να γίνεις πιο ενδιαφέρων (σύμφωνα με τη νευροεπιστήμη)",
+    "tr": "daha ilginç olmanın yolu (sinirbilime göre)"
   },
   "legendes": {
     "es": "#conversacion #carisma #confianza #habitos #exito",
@@ -35,7 +36,8 @@
     "cs": "#konverzace #charisma #sebevedomi #navyky #uspech",
     "pl": "#rozmowa #charyzma #pewnosc #nawyki #sukces",
     "sr": "#razgovor #karizma #samopouzdanje #navike #uspeh",
-    "el": "#συζήτηση #χάρισμα #αυτοπεποίθηση #συνήθειες #επιτυχία"
+    "el": "#συζήτηση #χάρισμα #αυτοπεποίθηση #συνήθειες #επιτυχία",
+    "tr": "#sohbet #karizma #ozguven #aliskanlik #basari"
   },
   "musique": {
     "titre": "original sound - star3d",
@@ -129,6 +131,11 @@
         "haut": "πώς να γίνεις πιο",
         "mot": "ΕΝΔΙΑΦΈΡΩΝ",
         "note": "(σύμφωνα με τη νευροεπιστήμη)"
+      },
+      "tr": {
+        "haut": "daha ilginç olmanın",
+        "mot": "YOLU",
+        "note": "(sinirbilime göre)"
       }
     },
     {
@@ -245,6 +252,14 @@
           "στο χάρβαρντ ανέλυσαν χιλιάδες συζητήσεις και speed dating: όποιος έκανε **περισσότερες ερωτήσεις**, ειδικά **συνέχειας**, συμπαθιόταν περισσότερο.",
           "το να είσαι ενδιαφέρων σημαίνει **να ενδιαφέρεσαι**."
         ]
+      },
+      "tr": {
+        "titre": "anlattıklarında değil.",
+        "paragraphes": [
+          "sevilmek için **harika şeyler anlatman** gerektiğini sanıyorsun.",
+          "harvard'da binlerce sohbeti ve hızlı tanışmayı incelediler: **daha çok soru** soran, özellikle **devam soruları** soran daha çok sevildi.",
+          "ilginç olmak, **ilgilenmek** demek."
+        ]
       }
     },
     {
@@ -360,6 +375,14 @@
           "κάποιοι μάλιστα **παραιτούνταν από λίγα χρήματα** για να μιλήσουν για τον εαυτό τους.",
           "άφησε τον άλλον να μιλήσει: **του κάνεις δώρο**."
         ]
+      },
+      "tr": {
+        "titre": "herkes buna bayılıyor",
+        "paragraphes": [
+          "başka bir harvard çalışmasında kendinden bahsetmek yemek ya da para gibi **ödül devresini** harekete geçirdi.",
+          "bazıları kendinden bahsedebilmek için **biraz paradan bile vazgeçti**.",
+          "karşındakinin konuşmasına izin ver: **ona bir ödül veriyorsun**."
+        ]
       }
     },
     {
@@ -471,6 +494,14 @@
           "κι όταν έρθει η σειρά σου, βοηθά **το να ξέρεις πολλά πράγματα**.",
           "στο μετρό κάνω **ένα μάθημα 10 λεπτών στην εφαρμογή Sophia**, με ένα κουίζ στο τέλος: ιστορία, φιλοσοφία, επιστήμη ή οικονομία.",
           "έτσι έχω πάντα **μια νέα ιστορία** για την επόμενη συζήτηση."
+        ]
+      },
+      "tr": {
+        "titre": "söyleyecek bir şeyin olsun",
+        "paragraphes": [
+          "sıra sana geldiğinde **çok şey bilmek** yardımcı olur.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: tarih, felsefe, bilim ya da ekonomi.",
+          "böylece sonraki sohbet için hep **yeni bir hikâyem** var."
         ]
       }
     },
@@ -587,6 +618,14 @@
           "το 1997, στη νέα υόρκη, ζευγάρια αγνώστων έκαναν εναλλάξ **36 ολοένα πιο προσωπικές ερωτήσεις** για 45 λεπτά.",
           "ένιωσαν **πολύ πιο κοντά** από όσους μίλησαν μόνο για επιφανειακά πράγματα.",
           "άλλαξε το «τι κάνεις;» σε **«ποιο ήταν το καλύτερο της εβδομάδας σου;»**."
+        ]
+      },
+      "tr": {
+        "titre": "daha derin sor.",
+        "paragraphes": [
+          "1997'de new york'ta yabancı çiftler 45 dakika boyunca sırayla **giderek kişiselleşen 36 soru** sordu.",
+          "yalnızca yüzeysel şeylerden konuşanlara göre **çok daha yakın** hissettiler.",
+          "«nasılsın?» yerine **«haftanın en güzel yanı neydi?»** diye sor."
         ]
       }
     },
@@ -712,6 +751,15 @@
           "κάνε μία ερώτηση ακόμα και **άσε τους να σου πουν**.",
           "ποιο θα δοκιμάσεις πρώτο; γράψε τον αριθμό στα σχόλια.",
           "αποθήκευσέ το για **την επόμενη συζήτησή σου**."
+        ]
+      },
+      "tr": {
+        "titre": "sor ve dinle.",
+        "paragraphes": [
+          "insanlar söylediklerini hatırlamaz: **nasıl dinlendiklerini hatırlar**.",
+          "bir soru daha sor ve **anlatmalarına izin ver**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet, **bir sonraki sohbetin için**."
         ]
       }
     }

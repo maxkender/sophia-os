@@ -19,7 +19,8 @@
     "el": "πώς να μάθεις οτιδήποτε (πιο γρήγορα)",
     "en": "how to learn anything (faster)",
     "cs": "jak se naučit cokoliv (rychleji)",
-    "pl": "jak nauczyć się czegokolwiek (szybciej)"
+    "pl": "jak nauczyć się czegokolwiek (szybciej)",
+    "tr": "nasıl öğrenilir her şey (daha hızlı)"
   },
   "legendes": {
     "es": "#aprender #estudiar #memoria #productividad #disciplina",
@@ -34,7 +35,8 @@
     "el": "#μάθηση #μελέτη #μνήμη #παραγωγικότητα #πειθαρχία",
     "en": "#learning #studying #memory #productivity #discipline",
     "cs": "#uceni #studium #pamet #produktivita #disciplina",
-    "pl": "#nauka #studiowanie #pamiec #produktywnosc #dyscyplina"
+    "pl": "#nauka #studiowanie #pamiec #produktywnosc #dyscyplina",
+    "tr": "#ogrenme #calisma #hafiza #verimlilik #disiplin"
   },
   "musique": {
     "titre": "original sound",
@@ -138,6 +140,11 @@
         "haut": "jak nauczyć się",
         "mot": "CZEGOKOLWIEK",
         "note": "(szybciej)"
+      },
+      "tr": {
+        "haut": "nasıl öğrenilir",
+        "mot": "HER ŞEY",
+        "note": "(daha hızlı)"
       }
     },
     {
@@ -254,6 +261,14 @@
           "w badaniu uniwersytetu waszyngtona w st. louis powiedziano studentom, że później **będą musieli to uczyć**. zapamiętali to **lepiej i bardziej uporządkowanie**.",
           "ucz się z myślą, że jutro będziesz to **tłumaczyć komuś**."
         ]
+      },
+      "tr": {
+        "titre": "anlat.",
+        "paragraphes": [
+          "bir şey okuyorsun, çok net geliyor, iki gün sonra **anlatamıyorsun**.",
+          "st. louis'deki washington üniversitesinde öğrencilere bunu sonra **öğretmeleri gerekeceği** söylendi. **daha iyi ve daha düzenli** hatırladılar.",
+          "yarın birine **anlatacakmış** gibi çalış."
+        ]
       }
     },
     {
@@ -369,6 +384,14 @@
           "na uniwersytecie południowej florydy spróbowali je **wymieszać**. tydzień później odpowiadali poprawnie **w 63%**. ci, którzy ćwiczyli blokami, w 20%.",
           "mieszaj tematy: **jest trudniej**, ale zostaje."
         ]
+      },
+      "tr": {
+        "titre": "hepsini karıştır",
+        "paragraphes": [
+          "genelde **tek tür alıştırmayı** ustalaşana kadar yapıp sonrakine geçeriz.",
+          "güney florida üniversitesinde bunları **karıştırmayı** denediler. bir hafta sonra **%63** doğru yaptılar. bloklar halinde çalışanlar %20.",
+          "konuları karıştır: **daha zor**, ama kalıcı."
+        ]
       }
     },
     {
@@ -480,6 +503,14 @@
           "nie potrzebujesz wolnych godzin. potrzebujesz **trochę każdego dnia**.",
           "w metrze robię **10-minutową lekcję w aplikacji Sophia** z quizem na końcu: dziś historia, jutro ekonomia.",
           "zmiana tematu każdego dnia to dokładnie **to, czego wymaga punkt 2**."
+        ]
+      },
+      "tr": {
+        "titre": "her gün bir konu",
+        "paragraphes": [
+          "boş saatlere ihtiyacın yok. **her gün azıcık** yeter.",
+          "metroda **Sophia uygulamasında 10 dakikalık bir ders** yapıyorum, sonunda bir test: bugün tarih, yarın ekonomi.",
+          "her gün konu değiştirmek tam olarak **2. maddenin istediği**."
         ]
       }
     },
@@ -596,6 +627,14 @@
           "na ucla zauważono, że **próba odpowiedzi przed nauką**, nawet jeśli się pomylisz, sprawia, że potem lepiej pamiętasz odpowiedź.",
           "błąd zostawia **lukę**, którą twój mózg chce wypełnić.",
           "zanim przeczytasz temat, **zgadnij odpowiedź**. porażka to też nauka."
+        ]
+      },
+      "tr": {
+        "titre": "önce yanıl.",
+        "paragraphes": [
+          "ucla'da **çalışmadan önce cevap vermeye çalışmanın**, yanılsan bile, cevabı sonra daha iyi hatırlattığını gördüler.",
+          "hata, beyninin doldurmak istediği **bir boşluk** bırakır.",
+          "bir konuyu okumadan önce **cevabı tahmin et**. yanılmak da öğrenmektir."
         ]
       }
     },
@@ -721,6 +760,15 @@
           "wyjaśniaj, mieszaj i myl się wcześnie: **tak uczy się twój mózg**.",
           "którą spróbujesz najpierw? napisz numer w komentarzu.",
           "zapisz to i wybierz, **czego nauczysz się w tym miesiącu**."
+        ]
+      },
+      "tr": {
+        "titre": "her şeyi öğrenebilirsin.",
+        "paragraphes": [
+          "yeteneğin eksik değil: eksik olan **bir yöntem**.",
+          "anlat, karıştır ve erken yanıl: **beynin böyle öğrenir**.",
+          "hangisini önce deneyeceksin? yorumlara numarasını yaz.",
+          "kaydet ve **bu ay ne öğreneceğini** seç."
         ]
       }
     }

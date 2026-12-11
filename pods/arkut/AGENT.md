@@ -134,7 +134,17 @@ sortie affichée.
    déposé le 09/12 dans les 7 langues). Puis la liste de `npm run boite`
    (« goals so big » 1,6 M : sa couverture est un graffiti dessiné sur la
    photo et sa slide 5 un tweet : voir « Ce qu'on garde, ce qu'on retire »).
+   Faits le 10/12 : **ak-002** « goals so big » (sa couverture graffiti
+   remplacée par son tweet en carte), **ak-003** « make it big », **ak-004**
+   « love & inspiration », **ak-005** « everytime I close my eyes » (sa carte
+   aux lettres déchiquetées sautée), **ak-006** « believe in u ».
    Jamais deux fois le même post. Seuls ses diaporamas comptent.
+   Ses cartes bleues et ses tweets : `aplat` (son bleu, son blanc ou son noir
+   exact sur la bande) puis `texte: { style: "libre", … }` (Arimo, `etroit`,
+   `alignement` gauche / centre / justifie, `couleur`, `x`, `taille`,
+   `interligne` ; la taille baisse seule quand une langue est plus longue).
+   Ses logos de vêtements (Nike, Wilson) et un camion à @ : `flous`, répétés
+   deux ou trois fois pour un texte bien lisible.
 3. **Le lundi et le jeudi**, le relevé des comptes modèles fait entrer ses
    nouveaux posts dans la liste (`pods/manifestes.mjs`).
 

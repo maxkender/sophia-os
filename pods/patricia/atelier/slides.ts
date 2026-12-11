@@ -25,6 +25,7 @@
 // - "sombre" (défaut des titres et des répétitions) : pareil pour un texte noir
 //   (il mord parfois son illustration : seul le texte est refait) ;
 // - "rangs" : chaque rangée reprend la couleur des bords de la zone ;
+// - "aucun" (défaut des textes d'une slide `retouche`) : son texte est déjà retiré par `npm run fond` ;
 // - [dx, dy] : on recopie l'image décalée de (dx, dy), bords fondus.
 // Coordonnées en 1080 × 1920, la sortie aussi.
 
@@ -49,7 +50,7 @@ const STYLE: Record<"couverture" | "titre" | "sous" | "texte", Style> = {
   texte: { police: POLICE.moyen, taille: 40, espace: -0.01, pas: 1.3, min: 0.7, lignes: 8 },
 };
 
-export type Effacement = "clair" | "sombre" | "rangs" | [number, number];
+export type Effacement = "clair" | "sombre" | "rangs" | "aucun" | [number, number];
 export type Zone = {
   id: string;
   type: "couverture" | "titre" | "sous" | "texte" | "calyra" | "image" | "masque" | "efface" | "flou";
@@ -81,7 +82,9 @@ export type TexteCalyra = {
   calcium: string;
 };
 /** Une de SES slides (`image`) ; ou la page ajoutée (`fond`, sans image : la page Calyra). */
-export type Slide = { image?: string; fond?: string; zones: Zone[]; [langue: string]: unknown };
+/** `retouche` : la même slide, son texte retiré sans IA (`npm run fond`, retouche FSR d'OpenCV) ; le rendu part d'elle. */
+export type Effacer = { zone: [number, number, number, number]; seuil?: number; dilate?: number };
+export type Slide = { image?: string; fond?: string; retouche?: string; effacer?: Effacer[]; zones: Zone[]; [langue: string]: unknown };
 export type Source = { source: string; url?: string; slide?: number; banque?: string };
 export type Post = {
   id: string;
@@ -94,6 +97,8 @@ export type Post = {
   /** D'où vient chaque image : ses slides (son post, sa slide), la banque de l'OS (id). */
   images?: Record<string, Source>;
   slides: Slide[];
+  /** Qualité JPEG du rendu (85 par défaut) : un post de photos pleine page dans 7 langues demande 72, sinon HTTP 546 au dépôt. */
+  qualite?: number;
   type_bleo?: "full_test" | "declinaison";
   parent_contenu_id?: string;
 };
@@ -417,7 +422,8 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
   const ctx = c.getContext("2d");
   let src: Image | null = null;
   if (s.image) {
-    src = await image(s.image);
+    if (s.effacer?.length && !s.retouche) throw new Error(`${ou} : son texte n'est pas encore retiré (npm run fond -- ${post.id})`);
+    src = await image(s.retouche ?? s.image);
     if (src.width !== L || src.height !== H) throw new Error(`${ou} : ${s.image} fait ${src.width} × ${src.height}, attendu ${L} × ${H} (npm run source les y ramène)`);
     ctx.drawImage(src, 0, 0);
   } else {
@@ -439,8 +445,9 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
       continue;
     }
     if (src) {
-      const methode: Effacement = z.efface ?? (z.type === "couverture" ? "clair" : z.type === "efface" || z.type === "calyra" ? "rangs" : "sombre");
-      if (methode === "clair" || methode === "sombre") retoucher(ctx, z.box, methode === "sombre");
+      const methode: Effacement = z.efface ?? (s.retouche && ["couverture", "titre", "sous", "texte"].includes(z.type) ? "aucun" : z.type === "couverture" ? "clair" : z.type === "efface" || z.type === "calyra" ? "rangs" : "sombre");
+      if (methode === "aucun") { /* son texte déjà retiré (`retouche`, npm run fond) */ }
+      else if (methode === "clair" || methode === "sombre") retoucher(ctx, z.box, methode === "sombre");
       else if (methode === "rangs") rangs(ctx, z.box);
       else rapiecer(ctx, src, z.box, methode);
     }
@@ -480,5 +487,5 @@ export async function rendreSlide(post: Post, s: Slide, langue: string): Promise
     ctx.letterSpacing = "0px";
   }
   // Qualité 85 : 7 langues de photos doivent tenir dans un dépôt (la fonction `pods` refuse un corps trop lourd : HTTP 546).
-  return retirerMetadonnees(c.toBuffer("image/jpeg", 85));
+  return retirerMetadonnees(c.toBuffer("image/jpeg", post.qualite ?? 85));
 }

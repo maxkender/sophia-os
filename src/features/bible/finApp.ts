@@ -12,6 +12,9 @@
  * cocher du compte et devient sa règle (ses prochains posts se cochent seuls, cron fin-app-regles). Sinon, on
  * choisit post par post et on valide tout d'un coup. « Remplacer » sur un post de moins de 3 slides ajoute à la
  * place (la base ne retire pas la dernière d'un post si court).
+ *
+ * 1080 : la vision propose la fin de chaque post (cron fin-app-suggestions) ; sa proposition est pré-sélectionnée,
+ * un clic la change. Max valide un compte entier d'un clic.
  */
 import { supabase } from "@/lib/supabase/client";
 
@@ -44,6 +47,9 @@ export interface PostACocher {
   handle: string | null;
   /** La règle du compte, posée mais pas encore appliquée à ce post (le cron passe chaque minute). */
   regle_compte: ChoixFin | null;
+  /** 1080 : la fin proposée par la vision (pré-sélectionnée), et pourquoi ; null tant qu'elle n'est pas passée. */
+  suggestion?: ChoixFin | null;
+  suggestion_raison?: string | null;
   labels: string[];
   application: { id: string; nom: string } | null;
   slides: SlideACocher[];
@@ -181,4 +187,26 @@ export function verdictExemples(exemples: PostACocher[], choix: Readonly<Record<
     return { etat: "incomplet", restants: exemples.length - faits.length };
   }
   return faits.every((c) => c === faits[0]) ? { etat: "unanime", choix: faits[0]! } : { etat: "partage" };
+}
+
+/** Le choix d'un post : celui de Max s'il a cliqué, sinon celui de la vision. */
+export function choixEffectif(post: PostACocher, choix: Readonly<Record<string, ChoixFin>>): ChoixFin | null {
+  return choix[post.id] ?? post.suggestion ?? null;
+}
+
+/** Les choix de tous les posts (Max d'abord, la vision sinon), pour les exemples comme pour le lot. */
+export function choixEffectifs(posts: PostACocher[], choix: Readonly<Record<string, ChoixFin>>): Record<string, ChoixFin> {
+  const r: Record<string, ChoixFin> = {};
+  for (const p of posts) {
+    const c = choixEffectif(p, choix);
+    if (c) r[p.id] = c;
+  }
+  return r;
+}
+
+/** Ce que propose la vision sur un compte : « 19 Ajouter · 9 Ne pas importer », les plus nombreux d'abord. */
+export function resumeVision(posts: PostACocher[]): { choix: ChoixFin; nombre: number }[] {
+  const n = new Map<ChoixFin, number>();
+  for (const p of posts) if (p.suggestion) n.set(p.suggestion, (n.get(p.suggestion) ?? 0) + 1);
+  return [...n.entries()].map(([choix, nombre]) => ({ choix, nombre })).sort((a, b) => b.nombre - a.nombre);
 }

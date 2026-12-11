@@ -16,11 +16,16 @@ export function slideEstPropre(slide: Pick<PostSlide, "media_library">): boolean
 }
 
 /**
- * Image FINIE livrée par un pod (`pods/…`) : son texte est voulu. Publiable
- * telle quelle, et jamais remplacée par « signaler » (elle perdrait son texte).
+ * Image FINIE, au texte voulu : livrée par un pod (`pods/…`) ou slide de fin
+ * d'une appli (`fins_app/…`, le téléphone ou la carte qui montre l'appli).
+ * Publiable telle quelle, et jamais remplacée par « signaler » (elle perdrait
+ * son texte). Même règle côté serveur : `_shared/image_finie.ts`.
  */
+const PREFIXES_IMAGE_FINIE = ["pods/", "fins_app/"];
+
 export function slideEstLivree(slide: Pick<PostSlide, "media_library">): boolean {
-  return Boolean(slide.media_library?.storage_path?.startsWith("pods/"));
+  const chemin = slide.media_library?.storage_path ?? "";
+  return PREFIXES_IMAGE_FINIE.some((p) => chemin.startsWith(p));
 }
 
 /** Clé i18n du message à montrer quand un signalement est refusé. */

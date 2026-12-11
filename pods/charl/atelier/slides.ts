@@ -21,7 +21,7 @@ import { createCanvas, loadImage, type Image } from "@napi-rs/canvas";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { retirerMetadonnees } from "./metadonnees.ts";
-import { POLICE } from "./polices.ts";
+import { POLICE, policesPour } from "./polices.ts";
 
 export const RACINE = join(import.meta.dirname, "..");
 export const L = 1080;
@@ -306,6 +306,7 @@ function textes(ctx: Ctx, c: TextePoint, T: { x: number; base: number; taille: n
 // ---------------------------------------------------------------------------
 
 export async function rendreSlide(post: Post, s: Slide, langue: string): Promise<Buffer> {
+  policesPour(langue);
   const canvas = createCanvas(L, H);
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = FOND;

@@ -497,6 +497,35 @@ export async function consignePertinence(
   return { instructions: `${prompt ?? DEFAULT_RELEVANCE_PROMPT}${bloc}`, angle };
 }
 
+/**
+ * 10/12 (Max) : un post à fin cochée (1078) perd sa slide de fin (`remplacer`) ou
+ * reçoit une slide de l'application en plus (`ajouter`). L'appli concurrente
+ * que le post d'origine promeut (dans sa légende, dans la slide de fin retirée)
+ * ne doit donc pas faire chuter la note : le juge ne voit que l'accroche et la
+ * légende, et rejetait ces posts (« promotion d'une application concurrente »).
+ * Vide pour tout autre choix (`rien`, `ecarter`, nul) : le prompt reste tel quel.
+ */
+export function blocFinAppPertinence(choix: string | null | undefined, nomApplication: string): string {
+  if (choix !== "remplacer" && choix !== "ajouter") return "";
+  const geste = choix === "remplacer"
+    ? `sa dernière slide (souvent la pub d'une autre appli) est retirée et remplacée par une slide ${nomApplication}`
+    : `une slide ${nomApplication} est ajoutée à la fin`;
+  return `
+
+Ce post sera republié avec une fin refaite : ${geste}. Une application concurrente promue par le post d'origine (citée dans sa légende, ses hashtags ou sa slide de fin) ne compte PAS contre lui : elle disparaît du post republié. Ne baisse pas la note pour cette raison ; juge seulement si le sujet du post amène ${nomApplication} naturellement.`;
+}
+
+/** La consigne de pertinence suivie du bloc de fin cochée (`blocFinAppPertinence`), s'il y en a un. */
+export function consigneAvecFinApp(
+  instructions: string | undefined,
+  choix: string | null | undefined,
+  nomApplication: string,
+): string | undefined {
+  const bloc = blocFinAppPertinence(choix, nomApplication);
+  if (!bloc) return instructions;
+  return `${instructions ?? DEFAULT_RELEVANCE_PROMPT}${bloc}`;
+}
+
 async function chargerContexte(
   supabase: Supabase,
   contenuId: string,
@@ -576,7 +605,7 @@ export type PasPertinence =
  */
 export async function noterPertinenceImport(
   supabase: Supabase,
-  contenu: { id: string; titre?: string | null },
+  contenu: { id: string; titre?: string | null; fin_app_choix?: string | null },
   hookText: string,
   deps: DepsNotation = { scoreRelevance },
 ): Promise<PasPertinence> {
@@ -597,7 +626,7 @@ export async function noterPertinenceImport(
     const { score, reason } = await deps.scoreRelevance({
       caption: contenu.titre ?? "",
       hookText,
-      instructions: consigne.instructions,
+      instructions: consigneAvecFinApp(consigne.instructions, contenu.fin_app_choix, suivante.app.nom),
     });
     const { error } = await supabase.from("contenu_pertinences").upsert(
       {
@@ -893,7 +922,7 @@ export async function noterContenuBackfill(
 ): Promise<void> {
   const { data: contenu, error } = await supabase
     .from("contenus")
-    .select("id, titre, langue_source, vues_source, import_elo_force_seuil, compte_reference_id, pod, source_url, livre")
+    .select("id, titre, langue_source, vues_source, import_elo_force_seuil, compte_reference_id, pod, source_url, livre, fin_app_choix")
     .eq("id", contenuId)
     .maybeSingle();
   if (error) throw new Error(`Contenu ${contenuId} : ${messageErreur(error)}`);
@@ -908,6 +937,7 @@ export async function noterContenuBackfill(
     pod?: string | null;
     source_url?: string | null;
     livre?: boolean | null;
+    fin_app_choix?: string | null;
   };
   const langueSource = c.langue_source ?? "fr";
   // Même note qu'à l'étape 4 de l'import : piste du compte source et son poids
@@ -929,7 +959,7 @@ export async function noterContenuBackfill(
   const { score, reason } = await deps.scoreRelevance({
     caption: c.titre ?? "",
     hookText: accrocheDepuisLigneSource(ligne as LigneLangueBase | null),
-    instructions: consigne.instructions,
+    instructions: consigneAvecFinApp(consigne.instructions, c.fin_app_choix, app.nom),
   });
   const stocke = scoreStockable(score);
   const forcee = Boolean(c.import_elo_force_seuil);

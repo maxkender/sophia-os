@@ -345,3 +345,10 @@ Deno.test("absent : kill seulement sous 4 posts depuis le lundi (Max 11/12)", ()
   const trois = classerCompte(entree({ ...base, faits_semaine: 3 }), { ...apify, posts_semaine: 3 }, { lundi: "2026-12-07" });
   assertEquals(trois.decision, "kill_pay");
 });
+
+Deno.test("paie (11/12) : postsDansSemaine sur 7 jours compte le week-end, pas le lundi suivant", () => {
+  const t = (iso: string) => Date.parse(iso) / 1000;
+  const temps = [t("2026-12-07T09:00:00Z"), t("2026-12-12T10:00:00Z"), t("2026-12-13T20:00:00Z"), t("2026-12-14T08:00:00Z")];
+  assertEquals(postsDansSemaine(temps, "2026-12-07"), 1);
+  assertEquals(postsDansSemaine(temps, "2026-12-07", 7), 3);
+});

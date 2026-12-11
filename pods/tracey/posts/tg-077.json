@@ -246,10 +246,10 @@
     "nom": "чиния за споделяне",
     "accroche": "храната ти дава _тема_ за _разговор_",
     "colonne": [
-     "споделеното ядене значи да говориш само между хапките и да забелязваш какво има в чинията",
-     "гледам хранителните вещества с приложението calyra и това е любимата ми тема на вечеря"
+     "споделеното ядене значи, че говориш само между хапките, и започваш да забелязваш какво наистина има в чинията",
+     "поглеждам хранителните вещества в ястията си с приложението calyra и това е любимата ми тема на вечеря"
     ],
-    "chute": "сьомга, ориз и броколи"
+    "chute": "сьомга, ориз и броколи: попитай какво биха добавили"
    },
    "cs": {
     "nom": "talíř ke sdílení",
@@ -553,7 +553,7 @@
     "accroche": "egy _festmény_ ad _valamit_, amit mondhatsz",
     "colonne": [
      "egy műalkotás előtt sosem kínos a csend, mert mindketten ugyanazt nézitek",
-     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+     "_pro tip_: az arturát használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
     ],
     "chute": "egy galériaút, egy kérdés egy festményről"
    },
@@ -571,7 +571,7 @@
     "accroche": "_glezna_ dod tev, _ko_ pateikt",
     "colonne": [
      "stāvot pie mākslas darba klusums nekad nav neveikls, jo jūs abi skatāties uz vienu un to pašu",
-     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+     "_padoms_: lietoju arturu, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
     ],
     "chute": "viena galerijas viesošanās, viens jautājums par gleznu"
    },

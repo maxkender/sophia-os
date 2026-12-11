@@ -86,6 +86,8 @@ export type Bloc = {
   centre?: boolean;
   /** Ses listes à puces (○) dans le sous-titre : le bord gauche du texte d'une puce (px). Un paragraphe qui commence par « ○ » est une puce ; un paragraphe vide, un quart de ligne en plus. */
   puce?: number;
+  /** La forme de ses puces : un rond creux (défaut) ou une petite étoile pleine (« pay attention »). */
+  formePuce?: "rond" | "etoile";
 };
 /** Son approche, plus serrée qu'Arimo (mesurée sur ses 18 lignes du 02/12) : en em. */
 const APPROCHE = { titre: -0.016, sous: -0.006 } as const;
@@ -240,6 +242,7 @@ function flouter(c: Canvas, ctx: Ctx, [x, y, l, h]: Box, rayon?: number, pas?: n
 
 type Ligne = { texte: string; taille: number; base: number; x: number; approche: number; gras?: boolean; puce?: boolean };
 /** Sa puce : un rond creux, de 0,38 em, centré 0,385 em au-dessus de la ligne de base, 0,83 em avant le texte (mesuré sur ses 3 listes). */
+const ETOILE = { avant: 0.49, haut: 0.33, rayon: 0.1 } as const;
 const PUCE = { diametre: 0.38, haut: 0.385, avant: 0.83, trait: 0.045 } as const;
 /** La largeur libre d'une ligne qui part de `x` et occupe [haut, bas] : jusqu'à la première de ses images à droite. */
 function largeurLibre(s: Slide, x: number, haut: number, bas: number, sous = false): number {
@@ -468,7 +471,19 @@ export async function rendreSlide(post: Post, s: Slide, langue: string, app: App
     ctx.fillStyle = i < nTitre ? (couleurs.titre ?? NOIR) : (couleurs.sous ?? NOIR);
     police(ctx, ln.taille, ln.approche, ln.gras);
     ctx.fillText(ln.texte, ln.x, ln.base);
-    if (ln.puce) {
+    if (ln.puce && s.bloc.formePuce === "etoile") {
+      // Son étoile : 5 branches, centrée 0,33 em au-dessus de la ligne de base, 0,49 em avant le texte, rayon 0,1 em.
+      const cx = ln.x - ETOILE.avant * ln.taille, cy = ln.base - ETOILE.haut * ln.taille;
+      const R = ETOILE.rayon * ln.taille, r = R * 0.45;
+      ctx.beginPath();
+      for (let i = 0; i < 10; i++) {
+        const a = -Math.PI / 2 + (i * Math.PI) / 5;
+        const d = i % 2 ? r : R;
+        ctx.lineTo(cx + d * Math.cos(a), cy + d * Math.sin(a));
+      }
+      ctx.closePath();
+      ctx.fill();
+    } else if (ln.puce) {
       ctx.strokeStyle = ctx.fillStyle as string;
       ctx.lineWidth = PUCE.trait * ln.taille;
       ctx.beginPath();

@@ -2137,13 +2137,7 @@ async function executerPasImport(
       }
     }
 
-    // Strip texte_original des slides partagées (reste language-agnostique)
-    const slidesPropres = slides.map((s) => ({
-      position: s.position,
-      media_id: s.media_id,
-      raw_url: s.raw_url,
-      reference_url: s.reference_url ?? s.raw_url,
-    }));
+    const slidesPropres = slidesPartagees(slides);
 
     // Dernier filet du plancher : c'est CETTE écriture qui ouvre le contenu au
     // tirage (le pool ne lit que `statut = valide`). Quel que soit le chemin
@@ -2913,6 +2907,21 @@ async function tenterRemplacementLabel(
     `[import nettoyage] contenu=${contenu.id} slide=#${rapport.position} remplacé par ${alt.id}`,
   );
   return alt.id;
+}
+
+/**
+ * Les slides que garde un contenu importé : sans texte (il vit dans
+ * `contenu_langues`, le deck reste sans langue). La marque de la slide promo
+ * reste : le placement de minuit y met l'appli (`positionSlidePromo`).
+ */
+export function slidesPartagees(slides: ReadonlyArray<SlideBrut>) {
+  return slides.map((s) => ({
+    position: s.position,
+    media_id: s.media_id,
+    raw_url: s.raw_url,
+    reference_url: s.reference_url ?? s.raw_url,
+    ...(s.sticker_pub ? { sticker_pub: true } : {}),
+  }));
 }
 
 /** Prochain contenu à faire avancer (file d'import). */

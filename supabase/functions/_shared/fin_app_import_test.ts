@@ -4,7 +4,13 @@
  */
 import { assertEquals, assertRejects } from "jsr:@std/assert@1";
 
-import { casStickerImport, CHOIX_FIN_EFFACE, finAppACocher, statutImportInitial } from "./import_contenu.ts";
+import {
+  casStickerImport,
+  CHOIX_FIN_EFFACE,
+  finAppACocher,
+  slidesPartagees,
+  statutImportInitial,
+} from "./import_contenu.ts";
 
 Deno.test("statut d'un contenu qui (re)naît : trop court → done ; slide de fin → a_cocher ; sinon pending", () => {
   assertEquals(statutImportInitial(true, true), "done");
@@ -112,4 +118,15 @@ Deno.test("sticker à l'import (11/12) : couverture, et deuxième slide promo se
     couverture: false,
     dejaUne: false,
   });
+});
+
+Deno.test("fin d'import : le texte quitte les slides, la marque de la slide promo reste (placement de minuit)", () => {
+  const slides = [
+    { position: 1, raw_url: "r1", media_id: "m1", texte_original: "hook" },
+    { position: 4, raw_url: "r4", reference_url: "ref4", media_id: "m4", texte_original: "promo", tentatives: 2, sticker_pub: true },
+  ];
+  assertEquals(slidesPartagees(slides), [
+    { position: 1, media_id: "m1", raw_url: "r1", reference_url: "r1" },
+    { position: 4, media_id: "m4", raw_url: "r4", reference_url: "ref4", sticker_pub: true },
+  ]);
 });

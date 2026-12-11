@@ -13,8 +13,15 @@
  *
  * Le repérage est noté dans `contenus.fin_app_vision`. La vision a 3 essais ; au-delà, le texte seul décide.
  * La consigne se règle dans Prompts (clé `fin_app_slide_pub`) ; le format de la réponse reste ici.
+ *
+ * 11/12 (Max) : la slide promo lue à l'import (sticker pub, `positionSlidePromo`) compte comme la slide pub quand
+ * aucun texte ne cite de concurrent. Le repérage se fait aussi pour « remplacer » et « ajouter » : l'image des slides
+ * qui montrent une appli part pareil. Un post « ajouter » dont une slide fait la pub d'une autre appli (son texte,
+ * ou son sticker) passe en « remplacer la slide pub » : la slide de la banque prend sa place, au lieu d'un post à
+ * deux pubs. La vision seule ne fait pas passer : elle remplace l'image, le choix reste.
  */
 import { motifConcurrentApplication, positionConcurrent } from "./concurrents.ts";
+import { positionSlidePromo } from "./nettoyage_stickers.ts";
 import { callWithFallback, fetchImageAsInline, type Part, TEXT_MODELS, textOf } from "./gemini.ts";
 import { chargerPrompt, messageErreur } from "./supabase.ts";
 
@@ -24,6 +31,9 @@ type Supabase = ReturnType<typeof import("./supabase.ts").serviceClient>;
 export const ESSAIS_VISION_PUB = 3;
 /** Au-delà, les slides du milieu ne sont pas montrées (rare : un diaporama TikTok en a 35 au plus). */
 const SLIDES_MAX = 20;
+
+/** Les choix de fin dont la slide vient de la banque : le repérage se fait au nettoyage. */
+export const CHOIX_REPERAGE: ReadonlySet<string> = new Set(["remplacer_pub", "remplacer", "ajouter"]);
 
 export type TypePhoto = "label" | "bouffe" | "salle" | "nature";
 export const TYPES_PHOTO: readonly TypePhoto[] = ["label", "bouffe", "salle", "nature"];
@@ -46,8 +56,8 @@ export interface ReperageSlidePub {
   fait: true;
   /** La slide pub retenue, ou null (pas de pub : placement normal). */
   pub: number | null;
-  /** D'où vient `pub`. */
-  source: "texte" | "vision" | null;
+  /** D'où vient `pub` : le texte (un concurrent cité), la slide promo de l'import (sticker), ou la vision. */
+  source: "texte" | "sticker" | "vision" | null;
   /** Les slides dont l'image est remplacée (la slide pub comprise). */
   montrent: number[];
   raison: string;
@@ -56,6 +66,8 @@ export interface ReperageSlidePub {
   vision?: VisionSlidePub;
   erreur?: string;
   remplacees?: { position: number; media_id: string | null; type: TypePhoto }[];
+  /** Le choix « ajouter » passé en « remplacer la slide pub » (la slide de la banque prend la place de `pub`). */
+  converti?: "ajouter";
 }
 
 export interface ReperageEnCours {
@@ -120,20 +132,38 @@ export function lireVisionSlidePub(reponse: string, positions: readonly number[]
 }
 
 /**
- * La décision : la slide pub par le texte d'abord (c'est elle que le deck retrouve), sinon par la vision ; les
- * slides dont l'image part, la slide pub comprise. Une slide que la vision prend pour la pub alors que le texte en
- * désigne une autre garde son texte, mais son image part.
+ * La décision : la slide pub par le texte d'abord (c'est elle que le deck retrouve), sinon la slide promo de
+ * l'import (sticker), sinon la vision ; les slides dont l'image part, la slide pub comprise. Une slide que la vision
+ * prend pour la pub alors que le texte en désigne une autre garde son texte, mais son image part.
  */
 export function decisionSlidePub(
   texte: number | undefined,
   vision: VisionSlidePub | null,
-): { pub: number | null; source: "texte" | "vision" | null; montrent: number[] } {
-  const pub = texte ?? vision?.pub ?? null;
-  const source = texte !== undefined ? "texte" : pub !== null ? "vision" : null;
+  promo?: number,
+): { pub: number | null; source: "texte" | "sticker" | "vision" | null; montrent: number[] } {
+  const pub = texte ?? promo ?? vision?.pub ?? null;
+  const source = texte !== undefined ? "texte" : promo !== undefined ? "sticker" : pub !== null ? "vision" : null;
   const montrent = new Set(vision?.montrent ?? []);
   if (vision?.pub != null) montrent.add(vision.pub);
+  if (promo !== undefined) montrent.add(promo);
   if (pub !== null) montrent.add(pub);
   return { pub, source, montrent: [...montrent].sort((a, b) => a - b) };
+}
+
+/**
+ * Où va la slide de la banque après le repérage. « remplacer la slide pub » : à la place de la slide pub (aucune :
+ * pas de slide de fin). « ajouter » avec une slide pub sûre (texte ou sticker) : elle passe en « remplacer la slide
+ * pub ». Sinon le choix reste (« remplacer » a déjà retiré la dernière slide, « ajouter » ajoute à la fin).
+ */
+export function finApresReperage(
+  choix: string | null | undefined,
+  decision: { pub: number | null; source: "texte" | "sticker" | "vision" | null },
+): { position: number | null; converti?: "ajouter" } {
+  if (choix === "remplacer_pub") return { position: decision.pub };
+  if (choix === "ajouter" && decision.pub !== null && (decision.source === "texte" || decision.source === "sticker")) {
+    return { position: decision.pub, converti: "ajouter" };
+  }
+  return { position: null };
 }
 
 /** Les slides montrées au modèle : toutes jusqu'à 20, sinon les 3 premières et les 17 dernières. */
@@ -239,6 +269,8 @@ export interface SlideImport {
   media_id: string | null;
   texte_original?: string | null;
   tentatives?: number;
+  /** Slide promo lue à l'import (sticker pub). */
+  sticker_pub?: boolean;
 }
 
 export interface DepsReperage {
@@ -250,7 +282,8 @@ export interface DepsReperage {
 /**
  * Un pas du repérage. `fait` : le repérage est noté (et les images remplacées) ; sinon la vision a échoué, l'essai
  * est noté et le pas suivant la relancera. `imagesOrigine` (label où l'image est le sujet) : aucune image n'est
- * remplacée, seule la slide pub est notée.
+ * remplacée, seule la slide pub est notée. `contenus.fin_app_position` reçoit la place de la slide de la banque
+ * (`finApresReperage`), et `fin_app_choix` passe à « remplacer_pub » quand « ajouter » est converti.
  */
 export async function reperagerSlidePub(
   supabase: Supabase,
@@ -291,16 +324,24 @@ export async function reperagerSlidePub(
     }
   }
 
-  const decision = decisionSlidePub(texte, vision);
+  const promo = positionSlidePromo(slides);
+  const decision = decisionSlidePub(texte, vision, promo);
+  const fin = finApresReperage(contenu.fin_app_choix, decision);
   const reperage: ReperageSlidePub = {
     fait: true,
     pub: decision.pub,
     source: decision.source,
     montrent: decision.montrent,
-    raison: vision?.raison ?? (texte !== undefined ? "slide qui cite un concurrent (texte)" : "aucune slide pub lue"),
+    raison: vision?.raison ??
+      (texte !== undefined
+        ? "slide qui cite un concurrent (texte)"
+        : promo !== undefined
+        ? "slide promo lue à l'import (sticker pub)"
+        : "aucune slide pub lue"),
     essais,
     ...(vision ? { vision } : {}),
     ...(erreur ? { erreur: erreur.slice(0, 300) } : {}),
+    ...(fin.converti ? { converti: fin.converti } : {}),
   };
 
   if (!opts.imagesOrigine && decision.montrent.length > 0) {
@@ -320,7 +361,11 @@ export async function reperagerSlidePub(
     }
   }
 
-  await noter(supabase, contenu.id, { fin_app_vision: reperage, fin_app_position: reperage.pub });
+  await noter(supabase, contenu.id, {
+    fin_app_vision: reperage,
+    fin_app_position: fin.position,
+    ...(fin.converti ? { fin_app_choix: "remplacer_pub" } : {}),
+  });
   return reperage;
 }
 

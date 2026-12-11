@@ -46,6 +46,7 @@ import { baseDeTraduction, estDeckPret } from "./deck_langue.ts";
 import { integrerApplication, MOT_SOPHIA } from "./placement_application.ts";
 import { promptAvecRetoursApplication } from "./corrections_natives.ts";
 import { deckLivreApplication, estContenuLivre } from "./pods.ts";
+import { positionSlidePromo } from "./nettoyage_stickers.ts";
 import { chargerPrompt, messageErreur } from "./supabase.ts";
 import {
   deckTexteVideo,
@@ -299,19 +300,30 @@ export function analyserSophiaBase(
 }
 
 /**
- * Position imposée du placement : la slide concurrente, sinon la slide Sophia.
- * Deux emplacements de pub DIFFÉRENTS (un concurrent ici, Sophia là) feraient
- * un post à deux pubs une fois l'un remplacé : refus. `concurrente` dit d'où
- * vient la position (l'image d'une slide concurrente n'est pas reprise).
+ * Position imposée du placement : la slide concurrente, sinon la slide Sophia,
+ * sinon la slide promo lue à l'import (sticker pub, 11/12 : son texte est resté,
+ * le placement y met l'appli). Deux emplacements de pub DIFFÉRENTS (un concurrent
+ * ici, Sophia ou la slide promo là) feraient un post à deux pubs une fois l'un
+ * remplacé : refus. `concurrente` dit d'où vient la position : l'image d'une slide
+ * concurrente n'est pas reprise, sauf si c'est la slide promo, dont l'image a déjà
+ * été remplacée à l'import par une photo du label.
  */
-function positionPub(
+export function positionPub(
   concurrent: number | undefined,
   sophia: number | undefined,
+  promo?: number,
 ): { position?: number; concurrente?: boolean; refus?: string } {
   if (concurrent !== undefined && sophia !== undefined && concurrent !== sophia) {
     return { refus: "une slide Sophia et une slide concurrente" };
   }
-  return { position: concurrent ?? sophia, concurrente: concurrent !== undefined };
+  const autre = concurrent ?? sophia;
+  if (promo !== undefined && autre !== undefined && autre !== promo) {
+    return { refus: "une slide promo (sticker) et une autre slide de pub" };
+  }
+  return {
+    position: autre ?? promo,
+    concurrente: concurrent !== undefined && concurrent !== promo,
+  };
 }
 
 /**
@@ -714,10 +726,13 @@ async function cuire(
   const sophiaSource = analyserSophiaBase(base);
   if (sophiaSource.refus) return { statut: "ineligible", raison: sophiaSource.refus };
   const motif = motifConcurrentApplication(app.slug);
-  const pubSource = positionPub(positionConcurrent(base, motif), sophiaSource.position);
-  if (pubSource.refus) return { statut: "ineligible", raison: pubSource.refus };
   // 1084 : la slide pub remplacée sur place (« remplacer_pub ») est la seule slide de pub permise.
   const surPlace = fin?.position;
+  // 11/12 : la slide promo de l'import (sticker pub) est la slide de pub du post ; avec « remplacer la slide pub »,
+  // c'est le repérage qui l'a déjà désignée (`surPlace`).
+  const promo = surPlace === undefined ? positionSlidePromo(contenu.structure_slides) : undefined;
+  const pubSource = positionPub(positionConcurrent(base, motif), sophiaSource.position, promo);
+  if (pubSource.refus) return { statut: "ineligible", raison: pubSource.refus };
   if (surPlace !== undefined && !base.some((s) => Number(s.position) === surPlace)) {
     return { statut: "ineligible", raison: "slide pub repérée absente de la base" };
   }
@@ -784,6 +799,7 @@ async function cuire(
   const pubCible = positionPub(
     positionConcurrent(baseCible, motif) ?? positionConcurrent(base, motif),
     sophiaCible.position ?? sophiaSource.position,
+    promo,
   );
   if (pubCible.refus) return { statut: "ineligible", raison: `base ${langue} : ${pubCible.refus}` };
   if (fin && pubCible.position !== undefined && pubCible.position !== surPlace) {

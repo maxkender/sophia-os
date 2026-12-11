@@ -5,8 +5,10 @@
 import { assert, assertEquals, assertRejects, assertStringIncludes } from "jsr:@std/assert@1";
 
 import {
+  CHOIX_REPERAGE,
   decisionSlidePub,
   ESSAIS_VISION_PUB,
+  finApresReperage,
   lireVisionSlidePub,
   PROMPT_SLIDE_PUB,
   promptSlidePub,
@@ -42,6 +44,27 @@ Deno.test("décision : le texte d'abord, la vision sinon ; la slide pub part tou
   assertEquals(decisionSlidePub(undefined, vision), { pub: 6, source: "vision", montrent: [3, 6] });
   assertEquals(decisionSlidePub(4, null), { pub: 4, source: "texte", montrent: [4] });
   assertEquals(decisionSlidePub(undefined, { pub: null, montrent: [], raison: "" }), { pub: null, source: null, montrent: [] });
+});
+
+Deno.test("décision (11/12) : la slide promo de l'import passe après le texte et avant la vision, son image part", () => {
+  const vision = { pub: 6, montrent: [3], raison: "" };
+  assertEquals(decisionSlidePub(undefined, vision, 5), { pub: 5, source: "sticker", montrent: [3, 5, 6] });
+  assertEquals(decisionSlidePub(4, vision, 5), { pub: 4, source: "texte", montrent: [3, 4, 5, 6] });
+  assertEquals(decisionSlidePub(undefined, null, 5), { pub: 5, source: "sticker", montrent: [5] });
+});
+
+Deno.test("après le repérage : la slide de la banque sur place pour « remplacer la slide pub », et pour « ajouter » avec une pub sûre", () => {
+  assertEquals([...CHOIX_REPERAGE].sort(), ["ajouter", "remplacer", "remplacer_pub"]);
+  assertEquals(finApresReperage("remplacer_pub", { pub: 4, source: "vision" }), { position: 4 });
+  assertEquals(finApresReperage("remplacer_pub", { pub: null, source: null }), { position: null });
+  // « ajouter » + une slide qui fait la pub d'une autre appli : la slide de la banque prend sa place.
+  assertEquals(finApresReperage("ajouter", { pub: 5, source: "sticker" }), { position: 5, converti: "ajouter" });
+  assertEquals(finApresReperage("ajouter", { pub: 3, source: "texte" }), { position: 3, converti: "ajouter" });
+  // La vision seule ne change pas le choix : l'image part, la slide de la banque s'ajoute à la fin.
+  assertEquals(finApresReperage("ajouter", { pub: 3, source: "vision" }), { position: null });
+  // « remplacer » a déjà retiré la dernière slide : rien sur place.
+  assertEquals(finApresReperage("remplacer", { pub: 3, source: "texte" }), { position: null });
+  assertEquals(finApresReperage(null, { pub: 3, source: "texte" }), { position: null });
 });
 
 Deno.test("la consigne nomme l'application, puis la légende et le format ; 20 slides au plus", () => {
@@ -133,7 +156,7 @@ Deno.test("repérage : la slide qui cite JournAI, et l'icône vue par la vision 
   const { supabase, maj, demandes } = monde({ typeCompte: "bouffe" });
   const poses: [number, string][] = [];
   const slides = slidesGym();
-  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips", titre: "gym" }, slides, {
+  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips", titre: "gym", fin_app_choix: "remplacer_pub" }, slides, {
     imagesOrigine: false,
   }, {
     vision: { image, modele: repondre('{"pub": 4, "montrent": [3], "raison": "capture JournAI"}') },
@@ -155,7 +178,7 @@ Deno.test("repérage : la slide qui cite JournAI, et l'icône vue par la vision 
 Deno.test("repérage : écran verrouillé sans nom (« 5. ») trouvé par la vision ; plus de photo du type → une du label", async () => {
   const { supabase, maj } = monde({ typeCompte: "bouffe", photos: { bouffe: [], label: ["l1"] } });
   const slides = slidesGym().map((s) => s.position === 4 ? { ...s, texte_original: "5." } : s);
-  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips" }, slides, { imagesOrigine: false }, {
+  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "gymtips", fin_app_choix: "remplacer_pub" }, slides, { imagesOrigine: false }, {
     vision: { image, modele: repondre('{"pub": 4, "montrent": [], "raison": "écran verrouillé"}') },
     poserMedia: () => Promise.resolve(),
   });
@@ -168,7 +191,7 @@ Deno.test("repérage : écran verrouillé sans nom (« 5. ») trouvé par la vis
 Deno.test("repérage : la vision échoue → essai noté et repris ; au dernier essai, le texte seul décide", async () => {
   const echec = { image, modele: () => Promise.reject(new Error("503")) };
   const { supabase, maj } = monde();
-  const contenu = { id: "c1", compte_reference_id: null, fin_app_vision: null as unknown };
+  const contenu = { id: "c1", compte_reference_id: null, fin_app_choix: "remplacer_pub", fin_app_vision: null as unknown };
   const r1 = await reperagerSlidePub(supabase, contenu, slidesGym(), { imagesOrigine: false }, {
     vision: echec, poserMedia: () => Promise.resolve(),
   });
@@ -187,11 +210,55 @@ Deno.test("repérage : la vision échoue → essai noté et repris ; au dernier 
 Deno.test("repérage : ni texte ni vision → pas de slide pub (placement normal), aucune image remplacée", async () => {
   const { supabase, maj } = monde();
   const slides = slidesGym().map((s) => ({ ...s, texte_original: s.texte_original?.replace(/JournAI/, "a notebook") }));
-  const r = await reperagerSlidePub(supabase, { id: "c1" }, slides, { imagesOrigine: false }, {
+  const r = await reperagerSlidePub(supabase, { id: "c1", fin_app_choix: "remplacer_pub" }, slides, { imagesOrigine: false }, {
     vision: { image, modele: repondre('{"pub": null, "montrent": [], "raison": "que des photos de salle"}') },
     poserMedia: () => { throw new Error("aucune image ne doit partir"); },
   });
   assert(reperageFait(r));
   assertEquals([r.pub, r.montrent, r.raison], [null, [], "que des photos de salle"]);
   assertEquals(maj.at(-1)?.fin_app_position, null);
+});
+
+Deno.test("repérage (11/12) : « ajouter » avec une slide promo (sticker) passe en « remplacer la slide pub » sur elle", async () => {
+  const { supabase, maj } = monde({ typeCompte: "bouffe" });
+  const slides = slidesGym().map((s) =>
+    s.position === 4 ? { ...s, texte_original: "3. my favourite tracker", sticker_pub: true } : s
+  );
+  const r = await reperagerSlidePub(supabase, { id: "c1", compte_reference_id: "x", fin_app_choix: "ajouter" }, slides, {
+    imagesOrigine: false,
+  }, {
+    vision: { image, modele: repondre('{"pub": null, "montrent": [], "raison": "rien vu"}') },
+    poserMedia: () => Promise.resolve(),
+  });
+  assert(reperageFait(r));
+  assertEquals([r.pub, r.source, r.converti, r.montrent], [4, "sticker", "ajouter", [4]]);
+  assertEquals(r.remplacees, [{ position: 4, media_id: "p1", type: "bouffe" }]);
+  assertEquals(maj.at(-1)?.fin_app_position, 4);
+  assertEquals(maj.at(-1)?.fin_app_choix, "remplacer_pub");
+});
+
+Deno.test("repérage (11/12) : « ajouter » et une pub vue par la vision seule → l'image part, le choix reste", async () => {
+  const { supabase, maj } = monde();
+  const slides = slidesGym().map((s) => ({ ...s, texte_original: s.texte_original?.replace(/JournAI/, "a notebook") }));
+  const r = await reperagerSlidePub(supabase, { id: "c1", fin_app_choix: "ajouter" }, slides, { imagesOrigine: false }, {
+    vision: { image, modele: repondre('{"pub": 3, "montrent": [], "raison": "écran de téléphone"}') },
+    poserMedia: () => Promise.resolve(),
+  });
+  assert(reperageFait(r));
+  assertEquals([r.pub, r.source, r.converti], [3, "vision", undefined]);
+  assertEquals(r.remplacees?.map((x) => x.position), [3]);
+  assertEquals(maj.at(-1)?.fin_app_position, null);
+  assert(!("fin_app_choix" in (maj.at(-1) ?? {})));
+});
+
+Deno.test("repérage (11/12) : « remplacer » → les images qui montrent une appli partent, rien sur place", async () => {
+  const { supabase, maj } = monde();
+  const r = await reperagerSlidePub(supabase, { id: "c1", fin_app_choix: "remplacer" }, slidesGym(), { imagesOrigine: false }, {
+    vision: { image, modele: repondre('{"pub": 4, "montrent": [3], "raison": "capture JournAI"}') },
+    poserMedia: () => Promise.resolve(),
+  });
+  assert(reperageFait(r));
+  assertEquals([r.pub, r.source, r.converti, r.montrent], [4, "texte", undefined, [3, 4]]);
+  assertEquals(maj.at(-1)?.fin_app_position, null);
+  assert(!("fin_app_choix" in (maj.at(-1) ?? {})));
 });

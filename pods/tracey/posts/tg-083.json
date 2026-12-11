@@ -14,10 +14,36 @@
  },
  "notes": "Déclinaison G2 de tg-049 (famille gagnante de la boîte du 11/12), accroche reformulée, même promesse. Couverture : IRM neuve (irm-083). Slide Calyra (repas 41800364, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-motifs). Les autres : images existantes.",
  "titre": {
-  "en": "5 small habits that help an adhd brain stay on task"
+  "en": "5 small habits that help an adhd brain stay on task",
+  "bg": "5 малки навика за адхд мозък, който да се фокусира",
+  "cs": "5 malých návyků, které pomáhají adhd mozku udržet se u úkolu",
+  "de": "5 kleine gewohnheiten, die adhs-köpfen beim fokus helfen",
+  "el": "5 μικρές συνήθειες για να μένεις συγκεντρωμένος με ΔΕΠΥ",
+  "es-419": "5 hábitos pequeños que ayudan a un cerebro con tdah a mantenerse en la tarea",
+  "fr": "5 petites habitudes qui aident un cerveau tdah à se focaliser",
+  "hu": "5 apró szokás, ami segít az adhd-s agynak fókuszban maradni",
+  "it": "5 piccole abitudini che aiutano un cervello adhd a restare sul compito",
+  "lv": "5 mazi ieradumi, kas palīdz adhd smadzenēm koncentrēties",
+  "pt-BR": "5 pequenos hábitos que ajudam um cérebro com tdah a manter o foco",
+  "ro": "5 obiceiuri mici pentru un creier cu adhd concentrat",
+  "sr": "5 malih navika koje pomažu adhd mozgu da ostane fokusiran",
+  "tr": "dehb beyninin odaklanmasına yardım eden 5 alışkanlık"
  },
  "legendes": {
-  "en": "#adhd #focus #brain #productivity #neuroscience"
+  "en": "#adhd #focus #brain #productivity #neuroscience",
+  "bg": "#адхд #фокус #мозък #продуктивност #невронаука",
+  "cs": "#adhd #soustredeni #mozek #produktivita #neuroveda",
+  "de": "#adhs #fokus #gehirn #produktivität #neurowissenschaft",
+  "el": "#adhd #συγκέντρωση #εγκέφαλος #παραγωγικότητα #νευροεπιστήμη",
+  "es-419": "#tdah #enfoque #cerebro #productividad #neurociencia",
+  "fr": "#tdah #concentration #cerveau #productivité #neurosciences",
+  "hu": "#adhd #fókusz #agy #termelékenység #idegtudomány",
+  "it": "#adhd #concentrazione #cervello #produttività #neuroscienze",
+  "lv": "#adhd #fokuss #smadzenes #produktivitate #neirozinatne",
+  "pt-BR": "#tdah #foco #cerebro #produtividade #neurociencia",
+  "ro": "#adhd #concentrare #creier #productivitate #neurostiinta",
+  "sr": "#adhd #fokus #mozak #produktivnost #neuronauka",
+  "tr": "#dehb #odak #beyin #üretkenlik #nörobilim"
  },
  "banque": {
   "images/banque/repas-083.jpg": "41800364-e997-4fd9-bf60-6ed8f9cea40e",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "5 small habits that help an\nadhd brain stay on task",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки навика за адхд\nмозък, който да се фокусира",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 malých návyků, které pomáhají\nadhd mozku soustředit se",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine gewohnheiten, die\nadhs-köpfen beim fokus helfen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρές συνήθειες για να\nμένεις συγκεντρωμένος με ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 hábitos pequeños que ayudan\nal cerebro con tdah a enfocarse",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petites habitudes qui aident\nun cerveau tdah à se focaliser",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró szokás, ami segít az\nadhd-s agynak fókuszálni",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole abitudini che aiutano\nun cervello adhd a concentrarsi",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 mazi ieradumi, kas palīdz\nadhd smadzenēm koncentrēties",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 pequenos hábitos que ajudam\num cérebro com tdah a focar",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 obiceiuri mici pentru\nun creier cu adhd concentrat",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 malih navika koje pomažu\nadhd mozgu da ostane fokusiran",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb beyninin odaklanmasına\nyardım eden 5 alışkanlık",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "a timer on the desk turns a vague afternoon into a short sprint, and starting feels easier"
     ],
     "chute": "25 minutes on, 5 minutes off"
+   },
+   "bg": {
+    "nom": "видим таймер",
+    "accroche": "времето, което _виждаш_, е време, което _ползваш_",
+    "colonne": [
+     "таймерът на бюрото превръща неясния следобед в кратък спринт и започването става по-лесно"
+    ],
+    "chute": "25 минути работа, 5 минути почивка"
+   },
+   "cs": {
+    "nom": "viditelný časovač",
+    "accroche": "čas, který _vidíš_, je čas, který _využiješ_",
+    "colonne": [
+     "časovač na stole promění neurčité odpoledne v krátký sprint a začít je snazší"
+    ],
+    "chute": "25 minut práce, 5 minut pauza"
+   },
+   "de": {
+    "nom": "ein sichtbarer timer",
+    "accroche": "zeit, die du _siehst_, nutzt du auch",
+    "colonne": [
+     "ein timer auf dem schreibtisch macht aus einem vagen nachmittag einen kurzen sprint, und das anfangen fällt leichter"
+    ],
+    "chute": "25 minuten arbeiten, 5 minuten pause"
+   },
+   "el": {
+    "nom": "ένα ορατό χρονόμετρο",
+    "accroche": "ο χρόνος που _βλέπεις_ είναι χρόνος που _χρησιμοποιείς_",
+    "colonne": [
+     "ένα χρονόμετρο στο γραφείο κάνει ένα ασαφές απόγευμα σύντομο σπριντ, και το ξεκίνημα γίνεται πιο εύκολο"
+    ],
+    "chute": "25 λεπτά δουλειά, 5 λεπτά διάλειμμα"
+   },
+   "es-419": {
+    "nom": "un temporizador a la vista",
+    "accroche": "el tiempo que _ves_ es el que _usas_",
+    "colonne": [
+     "un temporizador en el escritorio convierte una tarde difusa en un sprint corto, y empezar se siente más fácil"
+    ],
+    "chute": "25 minutos de trabajo, 5 de descanso"
+   },
+   "fr": {
+    "nom": "un minuteur visible",
+    "accroche": "le temps qu'on _voit_ est le temps qu'on _utilise_",
+    "colonne": [
+     "un minuteur sur le bureau transforme un après-midi flou en petit sprint, et se lancer devient plus facile"
+    ],
+    "chute": "25 minutes de travail, 5 minutes de pause"
+   },
+   "hu": {
+    "nom": "egy látható időzítő",
+    "accroche": "az idő, amit _látsz_, az idő, amit _használsz_",
+    "colonne": [
+     "az asztalon álló időzítő a homályos délutánt rövid sprintté változtatja, és könnyebb elkezdeni"
+    ],
+    "chute": "25 perc munka, 5 perc szünet"
+   },
+   "it": {
+    "nom": "un timer ben visibile",
+    "accroche": "il tempo che _vedi_ è il tempo che _usi_",
+    "colonne": [
+     "un timer sulla scrivania trasforma un pomeriggio vago in un breve sprint, e iniziare diventa più facile"
+    ],
+    "chute": "25 minuti di lavoro, 5 di pausa"
+   },
+   "lv": {
+    "nom": "redzams taimeris",
+    "accroche": "laiks, ko _redzi_, ir laiks, ko _izmanto_",
+    "colonne": [
+     "taimeris uz galda pārvērš izplūdušu pēcpusdienu īsā sprintā, un sākt kļūst vieglāk"
+    ],
+    "chute": "25 minūtes darba, 5 minūtes atpūtas"
+   },
+   "pt-BR": {
+    "nom": "um timer visível",
+    "accroche": "o tempo que você _vê_ é o tempo que você _usa_",
+    "colonne": [
+     "um timer na mesa transforma uma tarde vaga num sprint curto, e começar fica mais fácil"
+    ],
+    "chute": "25 minutos de foco, 5 de pausa"
+   },
+   "ro": {
+    "nom": "un cronometru la vedere",
+    "accroche": "timpul pe care îl _vezi_ e timpul pe care îl _folosești_",
+    "colonne": [
+     "un cronometru pe birou face dintr-o după-amiază vagă un sprint scurt, iar începutul devine mai ușor"
+    ],
+    "chute": "25 de minute de lucru, 5 de pauză"
+   },
+   "sr": {
+    "nom": "tajmer na vidiku",
+    "accroche": "vreme koje _vidiš_ je vreme koje _koristiš_",
+    "colonne": [
+     "tajmer na stolu pretvara nejasno popodne u kratak sprint, a početak postaje lakši"
+    ],
+    "chute": "25 minuta rada, 5 minuta pauze"
+   },
+   "tr": {
+    "nom": "görünür bir zamanlayıcı",
+    "accroche": "_gördüğün_ zamanı _kullanırsın_",
+    "colonne": [
+     "masadaki zamanlayıcı belirsiz bir öğleden sonrayı kısa bir koşuya çevirir, başlamak kolaylaşır"
+    ],
+    "chute": "25 dakika çalış, 5 dakika dinlen"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i check my plate with the calyra app to see what's actually in it before i sit down to work"
     ],
     "chute": "chicken, rice and greens before the long task"
+   },
+   "bg": {
+    "nom": "обяд, който държи",
+    "accroche": "_стабилен_ обяд, _стабилен_ следобед",
+    "colonne": [
+     "чиния с протеин и фибри държи следобедния спад по-далеч от сладкия снакс",
+     "проверявам чинията си с приложението calyra какво има в нея, преди да седна да работя"
+    ],
+    "chute": "пилешко, ориз и зеленчуци преди голямата задача"
+   },
+   "cs": {
+    "nom": "oběd, který vydrží",
+    "accroche": "_vydatný_ oběd, _vydatné_ odpoledne",
+    "colonne": [
+     "talíř s bílkovinami a vlákninou drží odpolední útlum na uzdě déle než sladká svačina",
+     "než se pustím do práce, prohlédnu si talíř v aplikaci calyra, abych viděl, co v něm vlastně je"
+    ],
+    "chute": "kuře, rýže a zelenina před dlouhým úkolem"
+   },
+   "de": {
+    "nom": "ein mittagessen, das trägt",
+    "accroche": "ein _stabiles_ mittagessen, ein _stabiler_ nachmittag",
+    "colonne": [
+     "ein teller mit eiweiß und ballaststoffen hält das nachmittagstief länger fern als ein süßer snack",
+     "ich schaue mit der calyra-app, was wirklich auf meinem teller ist, bevor ich mich an die arbeit setze"
+    ],
+    "chute": "hähnchen, reis und grünes gemüse vor der langen aufgabe"
+   },
+   "el": {
+    "nom": "ένα γεύμα που κρατά",
+    "accroche": "ένα _σταθερό_ μεσημεριανό, ένα _σταθερό_ απόγευμα",
+    "colonne": [
+     "ένα πιάτο με πρωτεΐνη και φυτικές ίνες κρατά μακριά την απογευματινή κόπωση περισσότερο από ένα γλυκό",
+     "ελέγχω το πιάτο μου με την εφαρμογή calyra για να δω τι έχει μέσα πριν καθίσω να δουλέψω"
+    ],
+    "chute": "κοτόπουλο, ρύζι και χόρτα πριν τη μεγάλη δουλειά"
+   },
+   "es-419": {
+    "nom": "un almuerzo que rinde",
+    "accroche": "un almuerzo _estable_, una tarde _estable_",
+    "colonne": [
+     "un plato con proteína y fibra mantiene lejos el bajón de la tarde más tiempo que un snack dulce",
+     "miro mi plato con la app calyra para ver qué lleva de verdad antes de ponerme a trabajar"
+    ],
+    "chute": "pollo, arroz y verduras antes de la tarea larga"
+   },
+   "fr": {
+    "nom": "un déjeuner qui tient",
+    "accroche": "un déjeuner _stable_, un après-midi _stable_",
+    "colonne": [
+     "une assiette avec des protéines et des fibres éloigne le coup de barre plus longtemps qu'un en-cas sucré",
+     "je regarde mon assiette avec l'appli calyra pour voir ce qu'il y a dedans avant de me mettre au travail"
+    ],
+    "chute": "poulet, riz et légumes verts avant la longue tâche"
+   },
+   "hu": {
+    "nom": "egy ebéd, ami kitart",
+    "accroche": "_egyenletes_ ebéd, _egyenletes_ délután",
+    "colonne": [
+     "a fehérjés, rostos tányér tovább távol tartja a délutáni bágyadtságot, mint egy édesség",
+     "a calyra alkalmazással nézem meg, mi van a tányéromon, mielőtt munkához ülök"
+    ],
+    "chute": "csirke, rizs és zöldség a hosszú feladat előtt"
+   },
+   "it": {
+    "nom": "un pranzo che regge",
+    "accroche": "un pranzo _solido_, un pomeriggio _solido_",
+    "colonne": [
+     "un piatto con proteine e fibre tiene lontano il calo del pomeriggio più a lungo di uno snack zuccherato",
+     "guardo il mio piatto con l'app calyra per vedere cosa c'è davvero dentro prima di mettermi al lavoro"
+    ],
+    "chute": "pollo, riso e verdure prima del compito lungo"
+   },
+   "lv": {
+    "nom": "pusdienas, kas notur",
+    "accroche": "_vienmērīgas_ pusdienas, _vienmērīga_ pēcpusdiena",
+    "colonne": [
+     "šķīvis ar olbaltumvielām un šķiedrvielām notur pēcpusdienas nogurumu ilgāk nekā salds našķis",
+     "pirms sāku strādāt, aplūkoju savu šķīvi lietotnē calyra, lai redzētu, kas tajā patiesībā ir"
+    ],
+    "chute": "vista, rīsi un zaļumi pirms garā uzdevuma"
+   },
+   "pt-BR": {
+    "nom": "um almoço que sustenta",
+    "accroche": "um almoço _firme_, uma tarde _firme_",
+    "colonne": [
+     "um prato com proteína e fibras segura a moleza da tarde por mais tempo que um doce",
+     "eu confiro meu prato com o app calyra para ver o que tem nele antes de sentar para trabalhar"
+    ],
+    "chute": "frango, arroz e verduras antes da tarefa longa"
+   },
+   "ro": {
+    "nom": "un prânz care ține",
+    "accroche": "un prânz _stabil_, o după-amiază _stabilă_",
+    "colonne": [
+     "o farfurie cu proteine și fibre ține moleșeala la distanță mai mult decât un dulce",
+     "verific farfuria cu aplicația calyra ca să văd ce e în ea înainte să mă apuc de lucru"
+    ],
+    "chute": "pui, orez și verdețuri înainte de sarcina lungă"
+   },
+   "sr": {
+    "nom": "ručak koji drži",
+    "accroche": "_ujednačen_ ručak, _ujednačeno_ popodne",
+    "colonne": [
+     "tanjir sa proteinima i vlaknima duže drži popodnevni pad energije od slatkiša",
+     "prvo proverim tanjir aplikacijom calyra da vidim šta je u njemu, pa tek onda sednem da radim"
+    ],
+    "chute": "piletina, pirinač i povrće pre duge obaveze"
+   },
+   "tr": {
+    "nom": "uzun tutan öğle yemeği",
+    "accroche": "_dengeli_ bir öğle, _dengeli_ bir öğleden sonra",
+    "colonne": [
+     "protein ve lif içeren bir tabak, şekerli bir atıştırmalıktan daha uzun süre öğleden sonra çöküşünü uzak tutar",
+     "çalışmaya oturmadan önce tabağımda ne olduğuna calyra uygulamasıyla bakıyorum"
+    ],
+    "chute": "uzun işten önce tavuk, pilav ve yeşillik"
    }
   },
   {
@@ -76,6 +375,110 @@
      "a phone you can't see can't pull your attention, and the urge to check it fades within minutes"
     ],
     "chute": "charge it in the hallway while you work"
+   },
+   "bg": {
+    "nom": "телефон в друга стая",
+    "accroche": "далеч от _очите_, далеч от _ума_",
+    "colonne": [
+     "телефон, който не виждаш, не дърпа вниманието ти, а желанието да го провериш отшумява за минути"
+    ],
+    "chute": "зареждай го в коридора, докато работиш"
+   },
+   "cs": {
+    "nom": "telefon v jiné místnosti",
+    "accroche": "z _očí_, z _mysli_",
+    "colonne": [
+     "telefon, který nevidíš, ti nemůže brát pozornost, a chuť ho kontrolovat za pár minut odezní"
+    ],
+    "chute": "nabíjej ho na chodbě, zatímco pracuješ"
+   },
+   "de": {
+    "nom": "handy in einem anderen raum",
+    "accroche": "aus den _augen_, aus dem _sinn_",
+    "colonne": [
+     "ein handy, das du nicht siehst, zieht deine aufmerksamkeit nicht an, und der drang nachzusehen verfliegt nach wenigen minuten"
+    ],
+    "chute": "lade es im flur, während du arbeitest"
+   },
+   "el": {
+    "nom": "τηλέφωνο σε άλλο δωμάτιο",
+    "accroche": "μακριά από τα _μάτια_, μακριά από το _μυαλό_",
+    "colonne": [
+     "ένα τηλέφωνο που δεν βλέπεις δεν τραβά την προσοχή σου, και η παρόρμηση να το ελέγξεις περνά σε λίγα λεπτά"
+    ],
+    "chute": "φόρτισέ το στο χολ όσο δουλεύεις"
+   },
+   "es-419": {
+    "nom": "el celular en otro cuarto",
+    "accroche": "lo que no ves no te _distrae_",
+    "colonne": [
+     "un celular que no ves no puede jalar tu atención, y las ganas de revisarlo se pasan en unos minutos"
+    ],
+    "chute": "ponlo a cargar en el pasillo mientras trabajas"
+   },
+   "fr": {
+    "nom": "téléphone dans une autre pièce",
+    "accroche": "loin des _yeux_, loin de l'_esprit_",
+    "colonne": [
+     "un téléphone qu'on ne voit pas ne peut pas attirer ton attention, et l'envie de le vérifier retombe en quelques minutes"
+    ],
+    "chute": "mets-le à charger dans le couloir pendant que tu travailles"
+   },
+   "hu": {
+    "nom": "a telefon egy másik szobában",
+    "accroche": "aki _nem lát_, az nem _kíván_",
+    "colonne": [
+     "a telefon, amit nem látsz, nem húzza el a figyelmed, és a nézegetés vágya percek alatt elmúlik"
+    ],
+    "chute": "töltsd az előszobában, amíg dolgozol"
+   },
+   "it": {
+    "nom": "il telefono in un'altra stanza",
+    "accroche": "lontano dagli _occhi_, lontano dalla _mente_",
+    "colonne": [
+     "un telefono che non vedi non può attirare la tua attenzione, e la voglia di controllarlo passa in pochi minuti"
+    ],
+    "chute": "mettilo in carica in corridoio mentre lavori"
+   },
+   "lv": {
+    "nom": "tālrunis citā istabā",
+    "accroche": "ārpus _redzesloka_, ārpus _prāta_",
+    "colonne": [
+     "tālrunis, ko neredzi, nevar pievērst tavu uzmanību, un vēlme to pārbaudīt pāriet dažu minūšu laikā"
+    ],
+    "chute": "uzlādē to gaitenī, kamēr strādā"
+   },
+   "pt-BR": {
+    "nom": "celular em outro cômodo",
+    "accroche": "longe dos _olhos_, longe da _mente_",
+    "colonne": [
+     "um celular que você não vê não puxa sua atenção, e a vontade de olhar passa em poucos minutos"
+    ],
+    "chute": "deixe carregando no corredor enquanto trabalha"
+   },
+   "ro": {
+    "nom": "telefonul în altă cameră",
+    "accroche": "ochii care nu văd, _mintea_ care nu cere",
+    "colonne": [
+     "un telefon pe care nu-l vezi nu-ți fură atenția, iar pofta de a-l verifica trece în câteva minute"
+    ],
+    "chute": "pune-l la încărcat pe hol cât lucrezi"
+   },
+   "sr": {
+    "nom": "telefon u drugoj sobi",
+    "accroche": "daleko od _očiju_, daleko od _pameti_",
+    "colonne": [
+     "telefon koji ne vidiš ne vuče tvoju pažnju, a želja da ga proveriš prođe za nekoliko minuta"
+    ],
+    "chute": "puni ga u hodniku dok radiš"
+   },
+   "tr": {
+    "nom": "telefon başka odada",
+    "accroche": "_gözden_ ırak, _akıldan_ ırak",
+    "colonne": [
+     "görmediğin bir telefon dikkatini çekemez, kontrol etme isteği birkaç dakikada geçer"
+    ],
+    "chute": "çalışırken koridorda şarj et"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "one painting between two tasks"
+   },
+   "bg": {
+    "nom": "пауза с картина",
+    "accroche": "почини _очите_ си върху _нещо бавно_",
+    "colonne": [
+     "две минути пред една картина почиват мозъка повече от скрола и се връщаш към работата по-спокоен",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една картина между две задачи"
+   },
+   "cs": {
+    "nom": "přestávka s obrazem",
+    "accroche": "dej _očím_ odpočinout na _něčem pomalém_",
+    "colonne": [
+     "dvě minuty s jedním obrazem odpočinou mozku víc než scrollování a k práci se vrátíš klidnější",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz mezi dvěma úkoly"
+   },
+   "de": {
+    "nom": "eine gemäldepause",
+    "accroche": "ruh deine _augen_ an _etwas langsamem_ aus",
+    "colonne": [
+     "zwei minuten vor einem gemälde erholen das gehirn mehr als ein scroll, und du gehst ruhiger zurück an die arbeit",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde zwischen zwei aufgaben"
+   },
+   "el": {
+    "nom": "διάλειμμα με πίνακα",
+    "accroche": "ξεκούρασε τα _μάτια_ σου σε _κάτι αργό_",
+    "colonne": [
+     "δύο λεπτά με έναν πίνακα ξεκουράζουν τον εγκέφαλο περισσότερο από το scroll, και γυρνάς στη δουλειά πιο ήρεμος",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "ένας πίνακας ανάμεσα σε δύο εργασίες"
+   },
+   "es-419": {
+    "nom": "una pausa con un cuadro",
+    "accroche": "descansa los _ojos_ en _algo lento_",
+    "colonne": [
+     "dos minutos frente a un cuadro descansan más al cerebro que un scroll, y vuelves al trabajo más tranquilo",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "un cuadro entre dos tareas"
+   },
+   "fr": {
+    "nom": "une pause tableau",
+    "accroche": "repose tes _yeux_ sur _quelque chose de lent_",
+    "colonne": [
+     "deux minutes devant un tableau reposent plus le cerveau qu'un scroll, et tu reprends le travail plus calme",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau entre deux tâches"
+   },
+   "hu": {
+    "nom": "egy festményszünet",
+    "accroche": "pihentesd a _szemed_ valami _lassún_",
+    "colonne": [
+     "két perc egy festményt nézve jobban kipihenteti az agyat, mint a görgetés, és nyugodtabban térsz vissza a munkához",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény két feladat között"
+   },
+   "it": {
+    "nom": "una pausa con un quadro",
+    "accroche": "riposa gli _occhi_ su _qualcosa di lento_",
+    "colonne": [
+     "due minuti davanti a un quadro riposano il cervello più di uno scroll, e torni al lavoro più calmo",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro tra un compito e l'altro"
+   },
+   "lv": {
+    "nom": "pauze ar gleznu",
+    "accroche": "ļauj _acīm_ atpūsties uz _kaut kā lēna_",
+    "colonne": [
+     "divu minūšu skatiens uz vienu gleznu atpūtina smadzenes labāk nekā ritināšana, un pie darba atgriezies mierīgāks",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna starp diviem uzdevumiem"
+   },
+   "pt-BR": {
+    "nom": "uma pausa com pintura",
+    "accroche": "descanse os _olhos_ em _algo lento_",
+    "colonne": [
+     "dois minutos olhando uma pintura descansam o cérebro mais que rolar a tela, e você volta ao trabalho mais calmo",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "uma pintura entre duas tarefas"
+   },
+   "ro": {
+    "nom": "o pauză cu un tablou",
+    "accroche": "odihnește-ți _ochii_ pe _ceva lent_",
+    "colonne": [
+     "două minute privind un tablou te odihnesc mai mult decât derularea ecranului, iar te întorci la treabă mai calm",
+     "_sfat_: folosesc aplicația artura, o operă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "un tablou între două sarcini"
+   },
+   "sr": {
+    "nom": "pauza uz sliku",
+    "accroche": "odmori _oči_ na _nečemu sporom_",
+    "colonne": [
+     "dva minuta gledanja jedne slike odmaraju mozak više od skrolovanja, pa se vraćaš poslu smireniji",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika između dva zadatka"
+   },
+   "tr": {
+    "nom": "tabloyla mola",
+    "accroche": "_gözlerini_ _yavaş bir şeye_ dinlendir",
+    "colonne": [
+     "bir tabloya iki dakika bakmak beynini kaydırmaktan daha çok dinlendirir, işe daha sakin dönersin",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "iki iş arasında bir tablo"
    }
   },
   {
@@ -107,6 +627,110 @@
      "writing the single next step on a note keeps your eyes on it, so you don't drift into ten other tasks"
     ],
     "chute": "tear it off when it's done"
+   },
+   "bg": {
+    "nom": "една бележка",
+    "accroche": "_едно нещо_ на _бюрото_ ти",
+    "colonne": [
+     "записването на единствената следваща стъпка на листче държи погледа ти върху нея и не се губиш в още десет задачи"
+    ],
+    "chute": "откъсни го, когато е готово"
+   },
+   "cs": {
+    "nom": "jeden lepicí lístek",
+    "accroche": "_jedna věc_ na _tvém stole_",
+    "colonne": [
+     "když napíšeš jediný další krok na lísteček, máš ho stále před očima a neodplouváš k deseti jiným úkolům"
+    ],
+    "chute": "odtrhni ho, až bude hotovo"
+   },
+   "de": {
+    "nom": "ein einziger klebezettel",
+    "accroche": "das _eine_ auf _deinem schreibtisch_",
+    "colonne": [
+     "den nächsten schritt auf einen zettel zu schreiben hält deine augen darauf, und du schweifst nicht in zehn andere aufgaben ab"
+    ],
+    "chute": "reiß ihn ab, wenn es erledigt ist"
+   },
+   "el": {
+    "nom": "ένα σημείωμα",
+    "accroche": "το _ένα πράγμα_ στο _γραφείο_ σου",
+    "colonne": [
+     "το να γράψεις το επόμενο βήμα σε ένα σημείωμα κρατά τα μάτια σου πάνω του, ώστε να μην χαθείς σε δέκα άλλες δουλειές"
+    ],
+    "chute": "σκίσ' το όταν τελειώσει"
+   },
+   "es-419": {
+    "nom": "una sola nota adhesiva",
+    "accroche": "lo _único_ sobre _tu escritorio_",
+    "colonne": [
+     "escribir el siguiente paso en una nota mantiene tus ojos en eso, y no te vas a otras diez tareas"
+    ],
+    "chute": "arráncala cuando esté hecho"
+   },
+   "fr": {
+    "nom": "un seul post-it",
+    "accroche": "la _seule chose_ sur _ton bureau_",
+    "colonne": [
+     "écrire la prochaine étape sur un post-it garde tes yeux dessus, et tu ne pars pas dans dix autres tâches"
+    ],
+    "chute": "arrache-le quand c'est fait"
+   },
+   "hu": {
+    "nom": "egy cetli",
+    "accroche": "az _egyetlen dolog_ az _asztalodon_",
+    "colonne": [
+     "ha cetlire írod a következő lépést, rajta marad a szemed, és nem tévedsz el tíz másik feladatban"
+    ],
+    "chute": "tépd le, ha kész"
+   },
+   "it": {
+    "nom": "un solo post-it",
+    "accroche": "l'_unica cosa_ sulla _tua scrivania_",
+    "colonne": [
+     "scrivere il prossimo passo su un post-it tiene gli occhi su quello, e non ti perdi in altre dieci cose"
+    ],
+    "chute": "strappalo quando è fatto"
+   },
+   "lv": {
+    "nom": "viena lipīgā zīmīte",
+    "accroche": "_viena lieta_ uz _tava galda_",
+    "colonne": [
+     "viena nākamā soļa uzrakstīšana zīmītē notur acis pie tā, un tu nenovirzies uz desmit citiem uzdevumiem"
+    ],
+    "chute": "noplēs to, kad esi pabeidzis"
+   },
+   "pt-BR": {
+    "nom": "um post-it",
+    "accroche": "a _única coisa_ na sua _mesa_",
+    "colonne": [
+     "escrever o próximo passo num bilhete mantém seus olhos nele, e você não se perde em dez outras tarefas"
+    ],
+    "chute": "rasgue quando terminar"
+   },
+   "ro": {
+    "nom": "un bilețel",
+    "accroche": "_singurul lucru_ de pe _biroul tău_",
+    "colonne": [
+     "să scrii pe un bilețel următorul pas îți ține ochii pe el, ca să nu te pierzi în alte zece sarcini"
+    ],
+    "chute": "rupe-l când ai terminat"
+   },
+   "sr": {
+    "nom": "jedan listić",
+    "accroche": "_jedna stvar_ na _tvom stolu_",
+    "colonne": [
+     "kad sledeći korak zapišeš na listić, pogled ostaje na njemu pa ne odlutaš u deset drugih zadataka"
+    ],
+    "chute": "pocepaj ga kad završiš"
+   },
+   "tr": {
+    "nom": "tek bir not kâğıdı",
+    "accroche": "masandaki _tek şey_",
+    "colonne": [
+     "bir sonraki adımı tek bir nota yazmak gözünü ona sabitler, başka on işe dağılmazsın"
+    ],
+    "chute": "bitince yırt at"
    }
   }
  ]

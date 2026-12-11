@@ -14,10 +14,36 @@
  },
  "notes": "Déclinaison G1 de tg-044 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-085). Slide Calyra (repas 9e3d1c34, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-glacier). Les autres : images existantes.",
  "titre": {
-  "en": "5 tiny wins for days your brain won't start"
+  "en": "5 tiny wins for days your brain won't start",
+  "bg": "5 малки победи за дни, в които мозъкът не тръгва",
+  "cs": "5 drobných vítězství pro dny, kdy se tvůj mozek nechce rozjet",
+  "de": "5 kleine erfolge für tage, an denen dein gehirn nicht anspringt",
+  "el": "5 μικρές νίκες για μέρες που ο εγκέφαλος δεν ξεκινά",
+  "es-419": "5 pequeñas victorias para los días en que tu cerebro no arranca",
+  "fr": "5 petites victoires pour les jours où ton cerveau ne démarre pas",
+  "hu": "5 apró győzelem azokra a napokra, amikor az agyad nem indul be",
+  "it": "5 piccole vittorie per i giorni in cui il cervello non parte",
+  "lv": "5 sīki panākumi dienām, kad tavas smadzenes negrib startēt",
+  "pt-BR": "5 pequenas vitórias para os dias em que seu cérebro não começa",
+  "ro": "5 victorii mici pentru zilele în care creierul nu pornește",
+  "sr": "5 sitnih pobeda za dane kad mozak neće da krene",
+  "tr": "beyninin başlamadığı günler için 5 küçük zafer"
  },
  "legendes": {
-  "en": "#adhd #brain #motivation #selfimprovement #neuroscience"
+  "en": "#adhd #brain #motivation #selfimprovement #neuroscience",
+  "bg": "#адхд #мозък #мотивация #самоусъвършенстване #невронаука",
+  "cs": "#adhd #mozek #motivace #seberozvoj #neuroveda",
+  "de": "#adhs #motivation #gehirn #fokus #selbstfürsorge",
+  "el": "#adhd #εγκέφαλος #κίνητρο #αυτοβελτίωση #νευροεπιστήμη",
+  "es-419": "#tdah #motivacion #cerebro #enfoque #autocuidado",
+  "fr": "#tdah #motivation #cerveau #concentration #prendresoindesoi",
+  "hu": "#adhd #agy #motiváció #önfejlesztés #idegtudomány",
+  "it": "#adhd #motivazione #cervello #concentrazione #curadisé",
+  "lv": "#adhd #smadzenes #motivacija #pasattistiba #neirozinatne",
+  "pt-BR": "#tdah #cerebro #motivacao #autodesenvolvimento #neurociencia",
+  "ro": "#adhd #creier #motivatie #dezvoltarepersonala #neurostiinta",
+  "sr": "#adhd #mozak #motivacija #samorazvoj #neuronauka",
+  "tr": "#dehb #beyin #motivasyon #kişiselgelişim #nörobilim"
  },
  "banque": {
   "images/banque/repas-085.jpg": "9e3d1c34-cdd7-4574-986d-c140a75ee30c",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "5 tiny wins for days your\nbrain won't start",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "5 малки победи за дни,\nв които мозъкът не тръгва",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "5 drobných vítězství pro dny,\nkdy se tvůj mozek nechce rozjet",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "5 kleine erfolge für tage,\nan denen nichts anspringt",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "5 μικρές νίκες για μέρες που\nο εγκέφαλος δεν ξεκινά",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "5 pequeñas victorias cuando\ntu cerebro no arranca",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "5 petites victoires quand\nton cerveau ne démarre pas",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "5 apró győzelem, amikor az\nagyad nem indul be",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "5 piccole vittorie quando\nil cervello non parte",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "5 sīki panākumi dienām, kad\ntavas smadzenes negrib startēt",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "5 pequenas vitórias para os\ndias em que o cérebro não liga",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "5 victorii mici pentru zilele\nîn care creierul nu pornește",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "5 sitnih pobeda za dane kad\nmozak neće da krene",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "beyninin başlamadığı\ngünler için 5 küçük zafer",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "a shower is a small start that takes no decisions, and you often come out ready for the next thing"
     ],
     "chute": "just step in, nothing else yet"
+   },
+   "bg": {
+    "nom": "топъл душ",
+    "accroche": "_топлата вода_ е _рестарт_",
+    "colonne": [
+     "душът е малко начало без решения и често излизаш готов за следващото нещо"
+    ],
+    "chute": "просто влез, нищо повече засега"
+   },
+   "cs": {
+    "nom": "teplá sprcha",
+    "accroche": "_horká voda_ je _restart_",
+    "colonne": [
+     "sprcha je malý začátek, který nevyžaduje žádná rozhodnutí, a často z ní vyjdeš připravený na další krok"
+    ],
+    "chute": "prostě vlez dovnitř, nic dalšího zatím"
+   },
+   "de": {
+    "nom": "eine warme dusche",
+    "accroche": "_heißes wasser_ ist ein _neustart_",
+    "colonne": [
+     "duschen ist ein kleiner anfang, der keine entscheidung braucht, und oft kommst du bereit für das nächste heraus"
+    ],
+    "chute": "steig einfach rein, mehr noch nicht"
+   },
+   "el": {
+    "nom": "ζεστό ντους",
+    "accroche": "το _ζεστό νερό_ είναι _επανεκκίνηση_",
+    "colonne": [
+     "το ντους είναι μια μικρή αρχή χωρίς αποφάσεις, και συχνά βγαίνεις έτοιμος για το επόμενο"
+    ],
+    "chute": "απλώς μπες, τίποτα άλλο ακόμα"
+   },
+   "es-419": {
+    "nom": "una ducha caliente",
+    "accroche": "el _agua caliente_ es un _reinicio_",
+    "colonne": [
+     "una ducha es un inicio pequeño que no pide decisiones, y muchas veces sales listo para lo siguiente"
+    ],
+    "chute": "solo métete, nada más por ahora"
+   },
+   "fr": {
+    "nom": "une douche chaude",
+    "accroche": "l'_eau chaude_ remet à _zéro_",
+    "colonne": [
+     "une douche est un petit départ qui ne demande aucune décision, et tu en sors souvent prêt pour la suite"
+    ],
+    "chute": "entre dedans, rien d'autre pour l'instant"
+   },
+   "hu": {
+    "nom": "egy meleg zuhany",
+    "accroche": "a _meleg víz_ egy _újraindítás_",
+    "colonne": [
+     "a zuhany apró kezdés, amihez nem kell döntés, és gyakran készen jössz ki a következő dologra"
+    ],
+    "chute": "csak lépj be, még semmi más"
+   },
+   "it": {
+    "nom": "una doccia calda",
+    "accroche": "l'_acqua calda_ è un _reset_",
+    "colonne": [
+     "una doccia è un piccolo inizio che non richiede decisioni, e spesso ne esci pronto per il passo dopo"
+    ],
+    "chute": "entra e basta, nient'altro per ora"
+   },
+   "lv": {
+    "nom": "silta duša",
+    "accroche": "_karsts ūdens_ ir _atiestatīšana_",
+    "colonne": [
+     "duša ir neliels sākums, kam nav jāpieņem lēmumi, un bieži vien tu iznāc gatavs nākamajam solim"
+    ],
+    "chute": "vienkārši ieej, nekā cita vēl nevajag"
+   },
+   "pt-BR": {
+    "nom": "um banho quente",
+    "accroche": "_água quente_ é um _reinício_",
+    "colonne": [
+     "o banho é um começo pequeno que não pede decisões, e muitas vezes você sai pronto para a próxima coisa"
+    ],
+    "chute": "só entre, nada mais por enquanto"
+   },
+   "ro": {
+    "nom": "un duș cald",
+    "accroche": "_apa caldă_ e o _resetare_",
+    "colonne": [
+     "dușul e un început mic care nu cere decizii, iar de multe ori ieși pregătit pentru următorul pas"
+    ],
+    "chute": "doar intră, nimic altceva deocamdată"
+   },
+   "sr": {
+    "nom": "topao tuš",
+    "accroche": "_topla voda_ je _resetovanje_",
+    "colonne": [
+     "tuš je mali početak koji ne traži odluke, a često izađeš spreman za sledeću stvar"
+    ],
+    "chute": "samo uđi, ništa drugo za sada"
+   },
+   "tr": {
+    "nom": "sıcak bir duş",
+    "accroche": "_sıcak su_ bir _sıfırlamadır_",
+    "colonne": [
+     "duş hiçbir karar gerektirmeyen küçük bir başlangıçtır, çoğu zaman bir sonraki şeye hazır çıkarsın"
+    ],
+    "chute": "sadece gir, başka bir şey yok"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i check what's in it with the calyra app, so i know a sandwich and fruit is a real start"
     ],
     "chute": "something simple, and a glass of water"
+   },
+   "bg": {
+    "nom": "закуска, изядена прав",
+    "accroche": "_всяка_ храна е по-добра от _никаква_",
+    "colonne": [
+     "в дни, когато нищо не тръгва, малката закуска е победа и дава гориво за следващото",
+     "поглеждам какво има в нея с приложението calyra и знам, че сандвич и плод са истински старт"
+    ],
+    "chute": "нещо просто и чаша вода"
+   },
+   "cs": {
+    "nom": "svačina ve stoje",
+    "accroche": "_jakékoli_ jídlo je lepší než _žádné_",
+    "colonne": [
+     "ve dnech, kdy se nic nerozjede, je malá svačina vítězství sama o sobě a dá mozku palivo na další pokus",
+     "prohlížím si, co v ní je, v aplikaci calyra, abych věděl, že sendvič s ovocem je opravdový začátek"
+    ],
+    "chute": "něco jednoduchého a sklenice vody"
+   },
+   "de": {
+    "nom": "ein snack im stehen",
+    "accroche": "_irgendwas_ ist besser als _nichts_",
+    "colonne": [
+     "an tagen, an denen nichts losgeht, ist ein kleiner snack schon ein erfolg, und er gibt dem gehirn treibstoff für den nächsten schritt",
+     "ich schaue mit der calyra-app, was drin ist, und weiß: ein sandwich und obst sind ein echter anfang"
+    ],
+    "chute": "etwas einfaches und ein glas wasser"
+   },
+   "el": {
+    "nom": "σνακ όρθιος",
+    "accroche": "_οποιοδήποτε_ φαγητό είναι καλύτερο από _κανένα_",
+    "colonne": [
+     "τις μέρες που τίποτα δεν ξεκινά, ένα μικρό σνακ είναι νίκη και δίνει καύσιμο για το επόμενο",
+     "κοιτάζω τι έχει με την εφαρμογή calyra, και ξέρω ότι ένα σάντουιτς και φρούτο είναι πραγματικό ξεκίνημα"
+    ],
+    "chute": "κάτι απλό και ένα ποτήρι νερό"
+   },
+   "es-419": {
+    "nom": "un snack para comer de pie",
+    "accroche": "_cualquier_ comida es mejor que _ninguna_",
+    "colonne": [
+     "en los días en que nada arranca, un snack pequeño ya es una victoria, y le da combustible al cerebro para lo siguiente",
+     "miro qué lleva con la app calyra, y sé que un sándwich y una fruta son un inicio de verdad"
+    ],
+    "chute": "algo sencillo y un vaso de agua"
+   },
+   "fr": {
+    "nom": "un en-cas qu'on mange debout",
+    "accroche": "_n'importe quoi_ vaut mieux que _rien_",
+    "colonne": [
+     "les jours où rien ne démarre, un petit en-cas est déjà une victoire, et il donne du carburant au cerveau pour la suite",
+     "je regarde ce qu'il y a dedans avec l'appli calyra, et je sais qu'un sandwich et un fruit, c'est un vrai début"
+    ],
+    "chute": "quelque chose de simple, et un verre d'eau"
+   },
+   "hu": {
+    "nom": "egy snack állva",
+    "accroche": "_bármilyen_ étel jobb, mint _semmi_",
+    "colonne": [
+     "azokon a napokon, amikor semmi nem indul, egy kis snack már győzelem, és üzemanyagot ad a következő lépéshez",
+     "a calyra alkalmazással megnézem, mi van benne, hogy tudjam, egy szendvics és egy gyümölcs igazi kezdés"
+    ],
+    "chute": "valami egyszerű és egy pohár víz"
+   },
+   "it": {
+    "nom": "uno spuntino in piedi",
+    "accroche": "_qualsiasi_ cibo è meglio di _niente_",
+    "colonne": [
+     "nei giorni in cui niente parte, un piccolo spuntino è già una vittoria, e dà carburante al cervello per il passo dopo",
+     "guardo cosa c'è dentro con l'app calyra, e so che un panino e un frutto sono un vero inizio"
+    ],
+    "chute": "qualcosa di semplice e un bicchiere d'acqua"
+   },
+   "lv": {
+    "nom": "našķis, ko ēst stāvot",
+    "accroche": "_jebkāds_ ēdiens ir labāks par _nekādu_",
+    "colonne": [
+     "dienās, kad nekas nesākas, neliels našķis jau ir uzvara, un tas dod smadzenēm degvielu nākamajam mēģinājumam",
+     "skatos, kas tajā ir, lietotnē calyra, lai zinātu, ka sviestmaize ar augli ir īsts sākums"
+    ],
+    "chute": "kaut kas vienkāršs un glāze ūdens"
+   },
+   "pt-BR": {
+    "nom": "um lanche em pé",
+    "accroche": "_qualquer_ comida vence _nenhuma_",
+    "colonne": [
+     "nos dias em que nada começa, um lanche pequeno já é uma vitória e dá combustível para tentar a próxima coisa",
+     "eu confiro o que tem nele com o app calyra, e vejo que um sanduíche e uma fruta já é um bom começo"
+    ],
+    "chute": "algo simples e um copo d'água"
+   },
+   "ro": {
+    "nom": "o gustare în picioare",
+    "accroche": "_orice_ mâncare bate _nimic_",
+    "colonne": [
+     "în zilele în care nimic nu pornește, o gustare mică e deja o victorie și îți dă combustibil pentru următorul pas",
+     "verific ce e în ea cu aplicația calyra, ca să știu că un sandviș și un fruct sunt un start bun"
+    ],
+    "chute": "ceva simplu și un pahar cu apă"
+   },
+   "sr": {
+    "nom": "užina u stojećem stavu",
+    "accroche": "_bilo kakva_ hrana je bolja od _nikakve_",
+    "colonne": [
+     "u danima kad ništa ne kreće, mala užina je već pobeda i daje gorivo za sledeći korak",
+     "aplikacijom calyra proverim šta je u njoj, da znam da su sendvič i voće pravi početak"
+    ],
+    "chute": "nešto jednostavno i čaša vode"
+   },
+   "tr": {
+    "nom": "ayakta yenen atıştırmalık",
+    "accroche": "_her_ yemek _hiçbirinden_ iyidir",
+    "colonne": [
+     "hiçbir şeyin başlamadığı günlerde küçük bir atıştırmalık başlı başına bir zaferdir, beynine sonraki adım için yakıt verir",
+     "içinde ne olduğuna calyra uygulamasıyla bakıyorum, sandviç ve meyvenin gerçek bir başlangıç olduğunu biliyorum"
+    ],
+    "chute": "basit bir şey ve bir bardak su"
    }
   },
   {
@@ -76,6 +375,110 @@
      "a minute outside changes the room your brain is in, and that is often enough to unstick the morning"
     ],
     "chute": "no destination needed"
+   },
+   "bg": {
+    "nom": "излез навън за минута",
+    "accroche": "_една минута_ _чист въздух_",
+    "colonne": [
+     "една минута навън променя стаята, в която е мозъкът ти, и това често стига, за да се отключи сутринта"
+    ],
+    "chute": "не ти трябва дестинация"
+   },
+   "cs": {
+    "nom": "na minutu ven",
+    "accroche": "_jedna minuta_ _čerstvého vzduchu_",
+    "colonne": [
+     "minuta venku změní místnost, ve které se tvůj mozek nachází, a to často stačí, aby se ráno rozhýbalo"
+    ],
+    "chute": "cíl není potřeba"
+   },
+   "de": {
+    "nom": "eine minute nach draußen",
+    "accroche": "_eine minute_ _frische luft_",
+    "colonne": [
+     "eine minute draußen verändert den raum, in dem dein gehirn steckt, und das reicht oft, um den morgen zu lösen"
+    ],
+    "chute": "ein ziel brauchst du nicht"
+   },
+   "el": {
+    "nom": "βγες έξω για ένα λεπτό",
+    "accroche": "_ένα λεπτό_ _καθαρός αέρας_",
+    "colonne": [
+     "ένα λεπτό έξω αλλάζει το δωμάτιο όπου βρίσκεται ο εγκέφαλός σου, και συχνά αρκεί για να ξεκολλήσει το πρωί"
+    ],
+    "chute": "δεν χρειάζεται προορισμός"
+   },
+   "es-419": {
+    "nom": "sal un minuto afuera",
+    "accroche": "_un minuto_ de _aire fresco_",
+    "colonne": [
+     "un minuto afuera cambia el cuarto donde está tu cerebro, y muchas veces basta para destrabar la mañana"
+    ],
+    "chute": "no necesitas un destino"
+   },
+   "fr": {
+    "nom": "sortir une minute",
+    "accroche": "_une minute_ d'_air frais_",
+    "colonne": [
+     "une minute dehors change la pièce où se trouve ton cerveau, et ça suffit souvent à débloquer la matinée"
+    ],
+    "chute": "pas besoin de destination"
+   },
+   "hu": {
+    "nom": "kilépés egy percre",
+    "accroche": "_egy perc_ _friss levegő_",
+    "colonne": [
+     "egy perc a szabadban megváltoztatja a teret, amiben az agyad van, és gyakran ez elég a reggel megmozdításához"
+    ],
+    "chute": "nem kell úti cél"
+   },
+   "it": {
+    "nom": "esci per un minuto",
+    "accroche": "_un minuto_ di _aria fresca_",
+    "colonne": [
+     "un minuto fuori cambia la stanza in cui si trova il tuo cervello, e spesso basta a sbloccare la mattina"
+    ],
+    "chute": "non serve una meta"
+   },
+   "lv": {
+    "nom": "iziet ārā uz minūti",
+    "accroche": "_viena minūte_ _svaiga gaisa_",
+    "colonne": [
+     "minūte ārā nomaina telpu, kurā atrodas tavas smadzenes, un bieži ar to pietiek, lai rīts atkrustos"
+    ],
+    "chute": "galamērķis nav vajadzīgs"
+   },
+   "pt-BR": {
+    "nom": "sair um minuto",
+    "accroche": "_um minuto_ de _ar fresco_",
+    "colonne": [
+     "um minuto lá fora muda o ambiente em que seu cérebro está, e muitas vezes isso basta para desbloquear a manhã"
+    ],
+    "chute": "sem destino"
+   },
+   "ro": {
+    "nom": "ieși un minut afară",
+    "accroche": "_un minut_ de _aer curat_",
+    "colonne": [
+     "un minut afară schimbă camera în care se află creierul tău, și adesea asta ajunge ca să se deblocheze dimineața"
+    ],
+    "chute": "nu ai nevoie de destinație"
+   },
+   "sr": {
+    "nom": "izađi na minut",
+    "accroche": "_jedan minut_ _svežeg vazduha_",
+    "colonne": [
+     "minut napolju menja prostoriju u kojoj se tvoj mozak nalazi, a često je to dovoljno da se jutro odblokira"
+    ],
+    "chute": "ne treba ti odredište"
+   },
+   "tr": {
+    "nom": "bir dakika dışarı çık",
+    "accroche": "_bir dakika_ _temiz hava_",
+    "colonne": [
+     "dışarıda bir dakika beyninin bulunduğu odayı değiştirir, bu da çoğu zaman sabahı açmaya yeter"
+    ],
+    "chute": "bir varış noktası gerekmez"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: i use artura, one artwork a day with its story, zooming into the details you'd miss"
     ],
     "chute": "one painting, then the kettle"
+   },
+   "bg": {
+    "nom": "картина, докато кипва вода",
+    "accroche": "_две минути_, докато _кипва чайникът_",
+    "colonne": [
+     "една картина на екрана две минути е спокойно нещо, когато друго не тръгва, и се брои за победа",
+     "_съвет_: ползвам artura, по едно произведение на ден с историята му, със zoom върху детайлите, които иначе би изпуснал"
+    ],
+    "chute": "една картина, после чайникът"
+   },
+   "cs": {
+    "nom": "obraz, než se uvaří čaj",
+    "accroche": "_dvě minuty_, než se _uvaří voda_",
+    "colonne": [
+     "jeden obraz na obrazovce na dvě minuty je klidná věc, když se nic jiného nerozjede, a počítá se to jako vítězství",
+     "_tip_: používám aplikaci artura, každý den jedno dílo s příběhem a přiblížením detailů, kterých bys jinak nevšiml"
+    ],
+    "chute": "jeden obraz, pak konvice"
+   },
+   "de": {
+    "nom": "gemälde beim wasserkochen",
+    "accroche": "_zwei minuten_, während das _wasser kocht_",
+    "colonne": [
+     "zwei minuten ein gemälde auf dem bildschirm sind etwas ruhiges, wenn sonst nichts anspringt, und das zählt als erfolg",
+     "_pro tipp_: ich nutze artura, jeden tag ein kunstwerk mit seiner geschichte, mit zoom auf details, die man sonst übersieht"
+    ],
+    "chute": "ein gemälde, dann der wasserkocher"
+   },
+   "el": {
+    "nom": "πίνακας όσο βράζει το νερό",
+    "accroche": "_δύο λεπτά_ όσο _βράζει το νερό_",
+    "colonne": [
+     "ένας πίνακας στην οθόνη για δύο λεπτά είναι κάτι ήρεμο όταν τίποτα άλλο δεν ξεκινά, και μετράει ως νίκη",
+     "_μικρό tip_: χρησιμοποιώ το artura, ένα έργο τέχνης τη μέρα με την ιστορία του, με ζουμ στις λεπτομέρειες που θα έχανες"
+    ],
+    "chute": "ένας πίνακας, μετά ο βραστήρας"
+   },
+   "es-419": {
+    "nom": "un cuadro y el agua hirviendo",
+    "accroche": "_dos minutos_ mientras _hierve el agua_",
+    "colonne": [
+     "un cuadro en la pantalla por dos minutos es algo tranquilo cuando nada más arranca, y cuenta como una victoria",
+     "_tip extra_: uso artura, una obra al día con su historia, con zoom a los detalles que se te pasarían"
+    ],
+    "chute": "un cuadro, y luego el hervidor"
+   },
+   "fr": {
+    "nom": "un tableau en attendant l'eau",
+    "accroche": "_deux minutes_ pendant que l'_eau chauffe_",
+    "colonne": [
+     "un tableau sur ton écran pendant deux minutes, c'est un geste calme quand rien d'autre ne démarre, et ça compte comme une victoire",
+     "_petite astuce_: j'utilise artura, une œuvre par jour avec son histoire, en zoomant sur les détails qu'on raterait"
+    ],
+    "chute": "un tableau, puis la bouilloire"
+   },
+   "hu": {
+    "nom": "egy festmény, amíg forr a víz",
+    "accroche": "_két perc_, amíg _forr a víz_",
+    "colonne": [
+     "két perc egy festménnyel a képernyőn nyugodt dolog, ha semmi más nem indul, és győzelemnek számít",
+     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+    ],
+    "chute": "egy festmény, aztán a vízforraló"
+   },
+   "it": {
+    "nom": "un quadro mentre bolle l'acqua",
+    "accroche": "_due minuti_ mentre _bolle l'acqua_",
+    "colonne": [
+     "un quadro sullo schermo per due minuti è un gesto calmo quando niente altro parte, e conta come una vittoria",
+     "_piccolo consiglio_: uso artura, un'opera al giorno con la sua storia, zoomando sui dettagli che ti sfuggirebbero"
+    ],
+    "chute": "un quadro, poi il bollitore"
+   },
+   "lv": {
+    "nom": "glezna, kamēr vārās tējkanna",
+    "accroche": "_divas minūtes_, kamēr _vārās tējkanna_",
+    "colonne": [
+     "viena glezna ekrānā divas minūtes ir mierīga nodarbe, kad nekas cits nesākas, un tā skaitās kā uzvara",
+     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+    ],
+    "chute": "viena glezna, tad tējkanna"
+   },
+   "pt-BR": {
+    "nom": "uma pintura com a água no fogo",
+    "accroche": "_dois minutos_ enquanto a _chaleira ferve_",
+    "colonne": [
+     "uma pintura na tela por dois minutos é algo calmo para fazer quando nada mais começa, e conta como vitória",
+     "_dica_: eu uso o artura, uma obra por dia com a sua história, aproximando os detalhes que você perderia"
+    ],
+    "chute": "uma pintura, depois a chaleira"
+   },
+   "ro": {
+    "nom": "un tablou cât fierbe apa",
+    "accroche": "_două minute_ cât _fierbe ceainicul_",
+    "colonne": [
+     "un tablou pe ecran două minute e ceva calm de făcut când nimic altceva nu pornește, și contează ca o victorie",
+     "_sfat_: folosesc aplicația artura, o operă pe zi cu povestea ei, cu zoom pe detaliile pe care le-ai rata"
+    ],
+    "chute": "un tablou, apoi ceainicul"
+   },
+   "sr": {
+    "nom": "slika dok voda ključa",
+    "accroche": "_dva minuta_ dok _ključa voda_",
+    "colonne": [
+     "jedna slika na ekranu dva minuta je miran poduhvat kad ništa drugo ne kreće, i računa se kao pobeda",
+     "_pro tip_: koristim aplikaciju artura, jedno delo dnevno sa pričom, uz zumiranje detalja koje bi propustio"
+    ],
+    "chute": "jedna slika, pa kuvalo"
+   },
+   "tr": {
+    "nom": "su kaynarken bir tablo",
+    "accroche": "su _kaynarken_ _iki dakika_",
+    "colonne": [
+     "ekranda iki dakika bir tabloya bakmak hiçbir şey başlamazken sakin bir iştir ve zafer sayılır",
+     "_ipucu_: artura kullanıyorum, her gün bir eser ve hikayesi, kaçıracağın detaylara yakınlaşarak"
+    ],
+    "chute": "önce bir tablo, sonra çaydanlık"
    }
   },
   {
@@ -107,6 +627,110 @@
      "sending one line to someone you like makes you feel connected, and that tiny push can get the day moving"
     ],
     "chute": "just \"thinking of you\""
+   },
+   "bg": {
+    "nom": "пиши на един приятел",
+    "accroche": "малко _съобщение_ също е _присъствие_",
+    "colonne": [
+     "един ред до човек, когото обичаш, те кара да се чувстваш свързан и този малък тласък може да задвижи деня"
+    ],
+    "chute": "просто „мисля за теб“"
+   },
+   "cs": {
+    "nom": "napiš jednomu příteli",
+    "accroche": "_malá_ zpráva se počítá jako _přijít_",
+    "colonne": [
+     "poslat jednu větu někomu, koho máš rád, ti dá pocit spojení a to malé šťouchnutí může rozhýbat celý den"
+    ],
+    "chute": "stačí \"myslím na tebe\""
+   },
+   "de": {
+    "nom": "jemandem schreiben",
+    "accroche": "eine _kleine_ nachricht heißt _da sein_",
+    "colonne": [
+     "einer person, die du magst, eine zeile zu schicken lässt dich verbunden fühlen, und dieser kleine schubs kann den tag in gang bringen"
+    ],
+    "chute": "einfach „ich denk an dich“"
+   },
+   "el": {
+    "nom": "στείλε μήνυμα σε φίλο",
+    "accroche": "ένα _μικρό_ μήνυμα μετράει ως _παρουσία_",
+    "colonne": [
+     "μία γραμμή σε κάποιον που συμπαθείς σε κάνει να νιώθεις συνδεδεμένος, και αυτό το μικρό σπρώξιμο μπορεί να κινήσει τη μέρα"
+    ],
+    "chute": "απλώς «σε σκέφτομαι»"
+   },
+   "es-419": {
+    "nom": "escríbele a una amistad",
+    "accroche": "un mensaje _pequeño_ cuenta como _estar presente_",
+    "colonne": [
+     "mandar una línea a alguien que quieres te hace sentir conectado, y ese empujoncito puede poner el día en marcha"
+    ],
+    "chute": "solo «pensé en ti»"
+   },
+   "fr": {
+    "nom": "écrire à un ami",
+    "accroche": "un _petit_ message, c'est déjà _être présent_",
+    "colonne": [
+     "envoyer une ligne à quelqu'un que tu aimes te fait sentir lié, et ce petit coup de pouce peut relancer la journée"
+    ],
+    "chute": "juste « je pense à toi »"
+   },
+   "hu": {
+    "nom": "üzenj egy barátodnak",
+    "accroche": "egy _apró_ üzenet is _megjelenés_",
+    "colonne": [
+     "egy sor valakinek, akit szeretsz, összekapcsoltnak érezteti magad, és ez a kis lökés elindíthatja a napot"
+    ],
+    "chute": "csak annyi: „rád gondoltam”"
+   },
+   "it": {
+    "nom": "scrivi a un'amica o un amico",
+    "accroche": "un messaggio _piccolo_ vale come _esserci_",
+    "colonne": [
+     "mandare una riga a qualcuno che ti piace ti fa sentire legato, e quella piccola spinta può far partire la giornata"
+    ],
+    "chute": "solo «ti penso»"
+   },
+   "lv": {
+    "nom": "uzraksti vienam draugam",
+    "accroche": "_maza_ ziņa skaitās kā _ierašanās_",
+    "colonne": [
+     "vienas rindiņas nosūtīšana kādam, kas tev patīk, liek justies saistītam, un ar šo mazo grūdienu diena var iekustēties"
+    ],
+    "chute": "vienkārši \"domāju par tevi\""
+   },
+   "pt-BR": {
+    "nom": "mandar mensagem a uma amiga",
+    "accroche": "uma mensagem _pequena_ conta como _aparecer_",
+    "colonne": [
+     "mandar uma linha a alguém de quem você gosta faz você se sentir conectado, e esse empurrãozinho pode pôr o dia em movimento"
+    ],
+    "chute": "só \"pensei em você\""
+   },
+   "ro": {
+    "nom": "scrie unui prieten",
+    "accroche": "un mesaj _mic_ contează ca _prezență_",
+    "colonne": [
+     "o singură linie trimisă cuiva drag te face să te simți conectat, iar mica împingere poate pune ziua în mișcare"
+    ],
+    "chute": "doar „m-am gândit la tine”"
+   },
+   "sr": {
+    "nom": "pošalji poruku prijatelju",
+    "accroche": "_mala_ poruka računa se kao _pojavljivanje_",
+    "colonne": [
+     "jedna rečenica nekome koga voliš daje osećaj povezanosti, a taj mali guranac može pokrenuti dan"
+    ],
+    "chute": "samo „mislio sam na tebe”"
+   },
+   "tr": {
+    "nom": "bir arkadaşa yaz",
+    "accroche": "_küçük_ bir mesaj da _ortaya çıkmaktır_",
+    "colonne": [
+     "sevdiğin birine tek bir satır yazmak seni bağlı hissettirir, bu küçük itiş günü harekete geçirebilir"
+    ],
+    "chute": "sadece „aklımdasın“"
    }
   }
  ]

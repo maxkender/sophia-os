@@ -14,10 +14,36 @@
  },
  "notes": "Déclinaison G1 de tg-020 (famille gagnante de la boîte du 11/12), titre du parent mot pour mot. Couverture : IRM neuve (irm-086). Slide Calyra (repas 76d6c136, sans logo ni « pro tip »), slide Artura sur un tableau de la banque (a-chevalet). Les autres : images existantes.",
  "titre": {
-  "en": "10/10 hobbies that make you smarter if you have adhd"
+  "en": "10/10 hobbies that make you smarter if you have adhd",
+  "bg": "10/10 хобита, които те правят по-умен, ако имаш адхд",
+  "cs": "10/10 koníčků, které z tebe udělají chytřejšího, když máš adhd",
+  "de": "10/10 hobbys, die dich bei adhs klüger machen",
+  "el": "10/10 χόμπι που σε κάνουν πιο έξυπνο αν έχεις ΔΕΠΥ",
+  "es-419": "10/10 hobbies que te hacen más listo si tienes tdah",
+  "fr": "10/10 loisirs qui rendent plus intelligent quand on a un tdah",
+  "hu": "10/10 hobbi, amitől okosabb leszel, ha adhd-s vagy",
+  "it": "10/10 hobby che ti rendono più intelligente se hai l'adhd",
+  "lv": "10/10 hobiji, kas padara tevi gudrāku, ja tev ir adhd",
+  "pt-BR": "10/10 hobbies que deixam você mais inteligente se você tem tdah",
+  "ro": "10/10 hobby-uri care te fac mai deștept dacă ai adhd",
+  "sr": "10/10 hobija koji te čine pametnijim ako imaš adhd",
+  "tr": "dehb varsa seni daha zeki yapan 10/10 hobi"
  },
  "legendes": {
-  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience"
+  "en": "#adhd #brain #hobbies #selfimprovement #neuroscience",
+  "bg": "#адхд #мозък #хобита #самоусъвършенстване #невронаука",
+  "cs": "#adhd #mozek #konicky #seberozvoj #neuroveda",
+  "de": "#adhs #hobbys #lernen #fokus #gehirn",
+  "el": "#adhd #εγκέφαλος #χόμπι #αυτοβελτίωση #νευροεπιστήμη",
+  "es-419": "#tdah #hobbies #aprender #enfoque #cerebro",
+  "fr": "#tdah #loisirs #apprendre #concentration #cerveau",
+  "hu": "#adhd #agy #hobbi #önfejlesztés #idegtudomány",
+  "it": "#adhd #hobby #imparare #concentrazione #cervello",
+  "lv": "#adhd #smadzenes #hobiji #pasattistiba #neirozinatne",
+  "pt-BR": "#tdah #cerebro #hobbies #autodesenvolvimento #neurociencia",
+  "ro": "#adhd #creier #hobbyuri #dezvoltarepersonala #neurostiinta",
+  "sr": "#adhd #mozak #hobiji #samorazvoj #neuronauka",
+  "tr": "#dehb #beyin #hobiler #kişiselgelişim #nörobilim"
  },
  "banque": {
   "images/banque/repas-086.jpg": "76d6c136-1b1a-4122-b60c-dd37e1160e7c",
@@ -30,6 +56,58 @@
    "en": {
     "titre": "10/10 hobbies that make you\nsmarter if you have adhd",
     "note": "(neuroscience backed)"
+   },
+   "bg": {
+    "titre": "10/10 хобита, които те\nправят по-умен, ако имаш адхд",
+    "note": "(подкрепено от невронауката)"
+   },
+   "cs": {
+    "titre": "10/10 koníčků, díky nimž\nbudeš chytřejší s adhd",
+    "note": "(podloženo neurovědou)"
+   },
+   "de": {
+    "titre": "10/10 hobbys, die dich bei\nadhs klüger machen",
+    "note": "(neurowissenschaftlich belegt)"
+   },
+   "el": {
+    "titre": "10/10 χόμπι που σε κάνουν\nπιο έξυπνο αν έχεις ΔΕΠΥ",
+    "note": "(με βάση τη νευροεπιστήμη)"
+   },
+   "es-419": {
+    "titre": "10/10 hobbies que te hacen más\nlisto si tienes tdah",
+    "note": "(respaldado por la neurociencia)"
+   },
+   "fr": {
+    "titre": "10/10 loisirs qui rendent plus\nmalin quand on a un tdah",
+    "note": "(selon les neurosciences)"
+   },
+   "hu": {
+    "titre": "10/10 hobbi, amitől okosabb\nleszel, ha adhd-s vagy",
+    "note": "(idegtudományi alapon)"
+   },
+   "it": {
+    "titre": "10/10 hobby che ti rendono più\nsveglio se hai l'adhd",
+    "note": "(basato sulle neuroscienze)"
+   },
+   "lv": {
+    "titre": "10/10 hobiji, kas padara tevi\ngudrāku, ja tev ir adhd",
+    "note": "(neirozinātnes pamatots)"
+   },
+   "pt-BR": {
+    "titre": "10/10 hobbies que deixam você\nmais esperto se você tem tdah",
+    "note": "(baseado em neurociência)"
+   },
+   "ro": {
+    "titre": "10/10 hobby-uri care te fac\nmai deștept dacă ai adhd",
+    "note": "(susținut de neuroștiință)"
+   },
+   "sr": {
+    "titre": "10/10 hobija koji te čine\npametnijim ako imaš adhd",
+    "note": "(potvrđeno neuronaukom)"
+   },
+   "tr": {
+    "titre": "dehb varsa seni daha zeki\nyapan 10/10 hobi",
+    "note": "(nörobilim destekli)"
    }
   },
   {
@@ -45,6 +123,110 @@
      "learning words gives your brain quick wins and constant novelty, which an adhd brain tends to enjoy"
     ],
     "chute": "five new words a day"
+   },
+   "bg": {
+    "nom": "учене на език",
+    "accroche": "_десет минути_ на ден, _нови думи_",
+    "colonne": [
+     "новите думи дават на мозъка бързи победи и постоянна новост, което адхд мозъкът често обича"
+    ],
+    "chute": "пет нови думи на ден"
+   },
+   "cs": {
+    "nom": "učení jazyka",
+    "accroche": "_deset minut_ denně, _nová slovíčka_",
+    "colonne": [
+     "učení slovíček dává mozku rychlé úspěchy a stálou novost, což adhd mozek často baví"
+    ],
+    "chute": "pět nových slov denně"
+   },
+   "de": {
+    "nom": "eine sprache lernen",
+    "accroche": "_zehn minuten_ am tag, _neue wörter_",
+    "colonne": [
+     "wörter zu lernen gibt dem gehirn schnelle erfolge und ständig neues, was ein adhs-gehirn oft mag"
+    ],
+    "chute": "fünf neue wörter am tag"
+   },
+   "el": {
+    "nom": "εκμάθηση γλώσσας",
+    "accroche": "_δέκα λεπτά_ τη μέρα, _νέες λέξεις_",
+    "colonne": [
+     "οι νέες λέξεις δίνουν στον εγκέφαλο γρήγορες νίκες και συνεχή καινοτομία, που ένας εγκέφαλος με ΔΕΠΥ συχνά απολαμβάνει"
+    ],
+    "chute": "πέντε νέες λέξεις τη μέρα"
+   },
+   "es-419": {
+    "nom": "aprender un idioma",
+    "accroche": "_diez minutos_ al día, _palabras nuevas_",
+    "colonne": [
+     "aprender palabras le da al cerebro pequeñas victorias y novedad constante, algo que a un cerebro con tdah suele gustarle"
+    ],
+    "chute": "cinco palabras nuevas al día"
+   },
+   "fr": {
+    "nom": "apprendre une langue",
+    "accroche": "_dix minutes_ par jour, des _mots nouveaux_",
+    "colonne": [
+     "apprendre des mots donne au cerveau des petites victoires et de la nouveauté sans cesse, ce qu'un cerveau tdah aime souvent"
+    ],
+    "chute": "cinq mots nouveaux par jour"
+   },
+   "hu": {
+    "nom": "egy nyelv tanulása",
+    "accroche": "napi _tíz perc_, _új szavak_",
+    "colonne": [
+     "a szótanulás gyors sikerélményt és állandó újdonságot ad az agynak, amit az adhd-s agy általában szeret"
+    ],
+    "chute": "napi öt új szó"
+   },
+   "it": {
+    "nom": "imparare una lingua",
+    "accroche": "_dieci minuti_ al giorno, _parole nuove_",
+    "colonne": [
+     "imparare parole dà al cervello piccole vittorie e novità continua, che un cervello adhd spesso ama"
+    ],
+    "chute": "cinque parole nuove al giorno"
+   },
+   "lv": {
+    "nom": "valodas mācīšanās",
+    "accroche": "_desmit minūtes_ dienā, _jauni vārdi_",
+    "colonne": [
+     "vārdu mācīšanās dod smadzenēm ātras uzvaras un pastāvīgu jaunumu, ko adhd smadzenes bieži mīl"
+    ],
+    "chute": "pieci jauni vārdi dienā"
+   },
+   "pt-BR": {
+    "nom": "aprender um idioma",
+    "accroche": "_dez minutos_ por dia, _palavras novas_",
+    "colonne": [
+     "aprender palavras dá ao cérebro vitórias rápidas e novidade constante, o que um cérebro com tdah costuma curtir"
+    ],
+    "chute": "cinco palavras novas por dia"
+   },
+   "ro": {
+    "nom": "învățatul unei limbi",
+    "accroche": "_zece minute_ pe zi, _cuvinte noi_",
+    "colonne": [
+     "să înveți cuvinte îi dă creierului victorii rapide și noutate constantă, ceea ce un creier cu adhd tinde să iubească"
+    ],
+    "chute": "cinci cuvinte noi pe zi"
+   },
+   "sr": {
+    "nom": "učenje jezika",
+    "accroche": "_deset minuta_ dnevno, _nove reči_",
+    "colonne": [
+     "učenje reči daje mozgu brze pobede i stalnu novinu, što adhd mozak obično voli"
+    ],
+    "chute": "pet novih reči dnevno"
+   },
+   "tr": {
+    "nom": "dil öğrenmek",
+    "accroche": "günde _on dakika_, _yeni kelimeler_",
+    "colonne": [
+     "yeni kelimeler beynine hızlı kazanımlar ve sürekli yenilik verir, dehb beyni bunu çoğu zaman sever"
+    ],
+    "chute": "günde beş yeni kelime"
    }
   },
   {
@@ -61,6 +243,123 @@
      "i check each dish's nutrients with the calyra app to learn what's in what"
     ],
     "chute": "a soup you can make in 30 minutes"
+   },
+   "bg": {
+    "nom": "научаване да готвиш",
+    "accroche": "рецептата е _пъзел_, който _ядеш_",
+    "colonne": [
+     "готвенето тренира планиране, времена и памет наведнъж и накрая има награда",
+     "проверявам хранителните вещества на всяко ястие с приложението calyra, за да науча какво в какво има"
+    ],
+    "chute": "супа за 30 минути"
+   },
+   "cs": {
+    "nom": "učit se vařit",
+    "accroche": "recept je _hádanka_, kterou _sníš_",
+    "colonne": [
+     "vaření procvičuje plánování, načasování i paměť najednou a na konci dostaneš odměnu",
+     "živiny v každém jídle zjišťuju v aplikaci calyra, abych se naučil, co je kde"
+    ],
+    "chute": "polévka, kterou uvaříš za 30 minut"
+   },
+   "de": {
+    "nom": "kochen lernen",
+    "accroche": "ein rezept ist ein _rätsel_ zum _aufessen_",
+    "colonne": [
+     "kochen trainiert planen, timing und gedächtnis auf einmal, und am ende wartet eine belohnung",
+     "ich schaue mir die nährstoffe jedes gerichts mit der calyra-app an, um zu lernen, was worin steckt"
+    ],
+    "chute": "eine suppe in 30 minuten"
+   },
+   "el": {
+    "nom": "μαθαίνω να μαγειρεύω",
+    "accroche": "μια συνταγή είναι ένα _παζλ_ που _τρως_",
+    "colonne": [
+     "το μαγείρεμα εκπαιδεύει σχεδιασμό, χρονισμό και μνήμη μαζί, και παίρνεις ανταμοιβή στο τέλος",
+     "ελέγχω τα θρεπτικά συστατικά κάθε πιάτου με την εφαρμογή calyra για να μάθω τι έχει τι"
+    ],
+    "chute": "μια σούπα σε 30 λεπτά"
+   },
+   "es-419": {
+    "nom": "aprender a cocinar",
+    "accroche": "una receta es un _acertijo_ que te _comes_",
+    "colonne": [
+     "cocinar entrena planeación, tiempos y memoria a la vez, con una recompensa al final",
+     "miro los nutrientes de cada plato con la app calyra para aprender qué lleva cada cosa"
+    ],
+    "chute": "una sopa lista en 30 minutos"
+   },
+   "fr": {
+    "nom": "apprendre à cuisiner",
+    "accroche": "une recette est une _énigme_ qui se _mange_",
+    "colonne": [
+     "cuisiner entraîne la planification, le timing et la mémoire d'un coup, avec une récompense à la fin",
+     "je regarde les nutriments de chaque plat avec l'appli calyra pour apprendre ce qu'il y a dans quoi"
+    ],
+    "chute": "une soupe prête en 30 minutes"
+   },
+   "hu": {
+    "nom": "főzni tanulni",
+    "accroche": "a recept egy _rejtvény_, amit _megehetsz_",
+    "colonne": [
+     "a főzés egyszerre edzi a tervezést, az időzítést és a memóriát, a végén pedig jutalom vár",
+     "a calyra alkalmazással megnézem minden étel tápanyagait, hogy megtanuljam, mi miben van"
+    ],
+    "chute": "egy leves 30 perc alatt"
+   },
+   "it": {
+    "nom": "imparare a cucinare",
+    "accroche": "una ricetta è un _enigma_ che _mangi_",
+    "colonne": [
+     "cucinare allena pianificazione, tempismo e memoria insieme, con una ricompensa alla fine",
+     "guardo i nutrienti di ogni piatto con l'app calyra per imparare cosa c'è in cosa"
+    ],
+    "chute": "una zuppa pronta in 30 minuti"
+   },
+   "lv": {
+    "nom": "mācīties gatavot",
+    "accroche": "recepte ir _mīkla_, ko vari _apēst_",
+    "colonne": [
+     "gatavošana vienlaikus trenē plānošanu, laika izjūtu un atmiņu, un beigās saņem balvu",
+     "skatos katra ēdiena uzturvielas lietotnē calyra, lai iemācītos, kas kur ir"
+    ],
+    "chute": "zupa, ko var uzvārīt 30 minūtēs"
+   },
+   "pt-BR": {
+    "nom": "aprender a cozinhar",
+    "accroche": "uma receita é um _quebra-cabeça_ que você _come_",
+    "colonne": [
+     "cozinhar treina planejamento, tempo e memória de uma vez, e no fim tem recompensa",
+     "eu confiro os nutrientes de cada prato com o app calyra para aprender o que tem em quê"
+    ],
+    "chute": "uma sopa em 30 minutos"
+   },
+   "ro": {
+    "nom": "învățatul gătitului",
+    "accroche": "o rețetă e un _puzzle_ pe care îl _mănânci_",
+    "colonne": [
+     "gătitul antrenează planificarea, timpul și memoria deodată, iar la final primești o recompensă",
+     "verific nutrienții fiecărui fel cu aplicația calyra ca să învăț ce e în ce"
+    ],
+    "chute": "o supă în 30 de minute"
+   },
+   "sr": {
+    "nom": "učenje kuvanja",
+    "accroche": "recept je _slagalica_ koju _pojedeš_",
+    "colonne": [
+     "kuvanje istovremeno vežba planiranje, tajming i pamćenje, a na kraju te čeka nagrada",
+     "aplikacijom calyra proverim hranljive sastojke svakog jela da naučim šta je u čemu"
+    ],
+    "chute": "supa za 30 minuta"
+   },
+   "tr": {
+    "nom": "yemek yapmayı öğrenmek",
+    "accroche": "bir tarif, _yediğin_ bir _bulmaca_",
+    "colonne": [
+     "yemek yapmak planlama, zamanlama ve hafızayı bir arada çalıştırır, sonunda da bir ödül alırsın",
+     "her yemeğin besin değerine calyra uygulamasıyla bakıp neyin içinde ne olduğunu öğreniyorum"
+    ],
+    "chute": "30 dakikada yapılan bir çorba"
    }
   },
   {
@@ -76,6 +375,110 @@
      "chess rewards patience and planning, and a short game fits a short attention span"
     ],
     "chute": "ten minute games online or in a club"
+   },
+   "bg": {
+    "nom": "шах",
+    "accroche": "мисли _три хода_ напред",
+    "colonne": [
+     "шахът възнаграждава търпението и планирането, а кратка партия пасва на кратко внимание"
+    ],
+    "chute": "десетминутни партии онлайн или в клуб"
+   },
+   "cs": {
+    "nom": "šachy",
+    "accroche": "mysli _o tři tahy_ dopředu",
+    "colonne": [
+     "šachy odměňují trpělivost a plánování a krátká partie sedí krátké pozornosti"
+    ],
+    "chute": "desetiminutové partie online nebo v klubu"
+   },
+   "de": {
+    "nom": "schach",
+    "accroche": "denk _drei züge_ voraus",
+    "colonne": [
+     "schach belohnt geduld und planung, und eine kurze partie passt zu kurzer aufmerksamkeit"
+    ],
+    "chute": "zehn-minuten-partien online oder im verein"
+   },
+   "el": {
+    "nom": "σκάκι",
+    "accroche": "σκέψου _τρεις κινήσεις_ μπροστά",
+    "colonne": [
+     "το σκάκι ανταμείβει την υπομονή και τον σχεδιασμό, και ένα σύντομο παιχνίδι ταιριάζει σε σύντομη προσοχή"
+    ],
+    "chute": "παρτίδες δέκα λεπτών online ή σε σύλλογο"
+   },
+   "es-419": {
+    "nom": "ajedrez",
+    "accroche": "piensa _tres jugadas_ adelante",
+    "colonne": [
+     "el ajedrez premia la paciencia y la planeación, y una partida corta va bien con una atención corta"
+    ],
+    "chute": "partidas de diez minutos en línea o en un club"
+   },
+   "fr": {
+    "nom": "les échecs",
+    "accroche": "vois _trois coups_ à l'avance",
+    "colonne": [
+     "les échecs récompensent la patience et la stratégie, et une partie courte va bien à une attention courte"
+    ],
+    "chute": "des parties de dix minutes en ligne ou en club"
+   },
+   "hu": {
+    "nom": "sakk",
+    "accroche": "gondolkodj _három lépéssel_ előre",
+    "colonne": [
+     "a sakk a türelmet és a tervezést díjazza, és egy rövid játszma jól illik a rövid figyelemhez"
+    ],
+    "chute": "tízperces játszmák online vagy klubban"
+   },
+   "it": {
+    "nom": "scacchi",
+    "accroche": "pensa _tre mosse_ avanti",
+    "colonne": [
+     "gli scacchi premiano pazienza e pianificazione, e una partita breve si adatta a un'attenzione breve"
+    ],
+    "chute": "partite da dieci minuti online o in un circolo"
+   },
+   "lv": {
+    "nom": "šahs",
+    "accroche": "domā _trīs gājienus_ uz priekšu",
+    "colonne": [
+     "šahs atalgo pacietību un plānošanu, un īsa partija der īsai uzmanības noturībai"
+    ],
+    "chute": "desmit minūšu partijas tiešsaistē vai klubā"
+   },
+   "pt-BR": {
+    "nom": "xadrez",
+    "accroche": "pense _três jogadas_ à frente",
+    "colonne": [
+     "o xadrez premia paciência e planejamento, e uma partida curta cabe numa atenção curta"
+    ],
+    "chute": "partidas de dez minutos online ou num clube"
+   },
+   "ro": {
+    "nom": "șah",
+    "accroche": "gândește _trei mutări_ înainte",
+    "colonne": [
+     "șahul răsplătește răbdarea și planul, iar o partidă scurtă se potrivește unei atenții scurte"
+    ],
+    "chute": "partide de zece minute online sau într-un club"
+   },
+   "sr": {
+    "nom": "šah",
+    "accroche": "razmišljaj _tri poteza_ unapred",
+    "colonne": [
+     "šah nagrađuje strpljenje i planiranje, a kratka partija odgovara kratkoj pažnji"
+    ],
+    "chute": "partije od deset minuta onlajn ili u klubu"
+   },
+   "tr": {
+    "nom": "satranç",
+    "accroche": "_üç hamle_ ilerisini düşün",
+    "colonne": [
+     "satranç sabrı ve planlamayı ödüllendirir, kısa bir oyun kısa bir dikkat süresine uyar"
+    ],
+    "chute": "çevrimiçi ya da kulüpte on dakikalık oyunlar"
    }
   },
   {
@@ -92,6 +495,123 @@
      "_pro tip_: artura gives me one painting a day and the story behind it, in a few minutes"
     ],
     "chute": "one painter a week"
+   },
+   "bg": {
+    "nom": "учене за един художник",
+    "accroche": "един _живот_ за _няколко минути_",
+    "colonne": [
+     "четенето на историята на един художник и после гледането на работата му тренира внимание и памет наведнъж",
+     "_съвет_: artura ми дава по една картина на ден и историята зад нея, за няколко минути"
+    ],
+    "chute": "един художник на седмица"
+   },
+   "cs": {
+    "nom": "poznat jednoho malíře",
+    "accroche": "_život_ za _pár minut_",
+    "colonne": [
+     "číst příběh jednoho malíře a pak se dívat na jeho dílo procvičuje pozornost i paměť zároveň",
+     "_tip_: aplikace artura mi každý den dá jeden obraz a příběh za ním, za pár minut"
+    ],
+    "chute": "jeden malíř týdně"
+   },
+   "de": {
+    "nom": "einen maler kennenlernen",
+    "accroche": "ein _leben_ in _wenigen minuten_",
+    "colonne": [
+     "die geschichte eines malers zu lesen und dann sein werk anzusehen trainiert aufmerksamkeit und gedächtnis zugleich",
+     "_pro tipp_: artura zeigt mir jeden tag ein gemälde und die geschichte dahinter, in ein paar minuten"
+    ],
+    "chute": "ein maler pro woche"
+   },
+   "el": {
+    "nom": "μαθαίνω για έναν ζωγράφο",
+    "accroche": "μια _ζωή_ σε _λίγα λεπτά_",
+    "colonne": [
+     "το να διαβάζεις την ιστορία ενός ζωγράφου και μετά να βλέπεις το έργο του εκπαιδεύει προσοχή και μνήμη μαζί",
+     "_μικρό tip_: το artura μου δίνει έναν πίνακα τη μέρα και την ιστορία του, σε λίγα λεπτά"
+    ],
+    "chute": "ένας ζωγράφος την εβδομάδα"
+   },
+   "es-419": {
+    "nom": "conocer a un pintor",
+    "accroche": "una _vida_ en _pocos minutos_",
+    "colonne": [
+     "leer la historia de un pintor y luego mirar su obra entrena la atención y la memoria a la vez",
+     "_tip extra_: artura me da una pintura al día y la historia detrás, en pocos minutos"
+    ],
+    "chute": "un pintor por semana"
+   },
+   "fr": {
+    "nom": "découvrir un peintre",
+    "accroche": "une _vie_ en _quelques minutes_",
+    "colonne": [
+     "lire l'histoire d'un peintre puis regarder son travail entraîne l'attention et la mémoire en même temps",
+     "_petite astuce_: artura me donne un tableau par jour et son histoire, en quelques minutes"
+    ],
+    "chute": "un peintre par semaine"
+   },
+   "hu": {
+    "nom": "egy festő megismerése",
+    "accroche": "egy _élet_ _néhány percben_",
+    "colonne": [
+     "ha elolvasod egy festő történetét, majd megnézed a műveit, a figyelem és a memória egyszerre edződik",
+     "_pro tip_: az artura minden nap ad egy festményt és a mögötte álló történetet, pár perc alatt"
+    ],
+    "chute": "hetente egy festő"
+   },
+   "it": {
+    "nom": "conoscere un pittore",
+    "accroche": "una _vita_ in _pochi minuti_",
+    "colonne": [
+     "leggere la storia di un pittore e poi guardare la sua opera allena attenzione e memoria insieme",
+     "_piccolo consiglio_: artura mi dà un dipinto al giorno e la sua storia, in pochi minuti"
+    ],
+    "chute": "un pittore a settimana"
+   },
+   "lv": {
+    "nom": "uzzināt par vienu gleznotāju",
+    "accroche": "_dzīve_ _dažās minūtēs_",
+    "colonne": [
+     "viena gleznotāja stāsta lasīšana un tad viņa darbu apskate vienlaikus trenē uzmanību un atmiņu",
+     "_padoms_: lietotne artura man katru dienu dod vienu gleznu un tās stāstu, dažās minūtēs"
+    ],
+    "chute": "viens gleznotājs nedēļā"
+   },
+   "pt-BR": {
+    "nom": "conhecer um pintor",
+    "accroche": "uma _vida_ em _poucos minutos_",
+    "colonne": [
+     "ler a história de um pintor e depois olhar sua obra treina atenção e memória ao mesmo tempo",
+     "_dica_: o artura me dá uma pintura por dia e a história por trás dela, em poucos minutos"
+    ],
+    "chute": "um pintor por semana"
+   },
+   "ro": {
+    "nom": "să cunoști un pictor",
+    "accroche": "o _viață_ în _câteva minute_",
+    "colonne": [
+     "să citești povestea unui pictor și apoi să-i privești opera antrenează atenția și memoria deodată",
+     "_sfat_: aplicația artura îmi dă un tablou pe zi și povestea din spatele lui, în câteva minute"
+    ],
+    "chute": "un pictor pe săptămână"
+   },
+   "sr": {
+    "nom": "upoznavanje jednog slikara",
+    "accroche": "_život_ za _nekoliko minuta_",
+    "colonne": [
+     "čitanje priče o jednom slikaru, pa gledanje njegovih dela, vežba pažnju i pamćenje istovremeno",
+     "_pro tip_: artura mi svaki dan da jednu sliku i priču iza nje, za par minuta"
+    ],
+    "chute": "jedan slikar nedeljno"
+   },
+   "tr": {
+    "nom": "bir ressam hakkında öğrenmek",
+    "accroche": "_birkaç dakikada_ bir _hayat_",
+    "colonne": [
+     "bir ressamın hikâyesini okuyup sonra eserine bakmak dikkati ve hafızayı birlikte çalıştırır",
+     "_ipucu_: artura uygulaması bana her gün bir tablo ve arkasındaki hikayeyi birkaç dakikada veriyor"
+    ],
+    "chute": "haftada bir ressam"
    }
   },
   {
@@ -107,6 +627,110 @@
      "juggling builds coordination, and every catch is instant feedback"
     ],
     "chute": "start with one scarf"
+   },
+   "bg": {
+    "nom": "жонглиране",
+    "accroche": "три топки, _две ръце_, един мозък",
+    "colonne": [
+     "жонглирането гради координация, а всяко хващане е мигновена обратна връзка"
+    ],
+    "chute": "започни с един шал"
+   },
+   "cs": {
+    "nom": "žonglování",
+    "accroche": "tři míčky, _dvě ruce_, jeden mozek",
+    "colonne": [
+     "žonglování rozvíjí koordinaci a každý chycený míček je okamžitá zpětná vazba"
+    ],
+    "chute": "začni s jedním šátkem"
+   },
+   "de": {
+    "nom": "jonglieren",
+    "accroche": "drei bälle, _zwei hände_, ein gehirn",
+    "colonne": [
+     "jonglieren schult die koordination, und jeder fang ist sofortiges feedback"
+    ],
+    "chute": "fang mit einem tuch an"
+   },
+   "el": {
+    "nom": "ζογκλέρ",
+    "accroche": "τρεις μπάλες, _δύο χέρια_, ένας εγκέφαλος",
+    "colonne": [
+     "το ζογκλάρισμα χτίζει συντονισμό, και κάθε πιάσιμο είναι άμεση ανατροφοδότηση"
+    ],
+    "chute": "ξεκίνα με ένα μαντήλι"
+   },
+   "es-419": {
+    "nom": "hacer malabares",
+    "accroche": "tres pelotas, _dos manos_, un cerebro",
+    "colonne": [
+     "los malabares desarrollan la coordinación, y cada atrapada es retroalimentación inmediata"
+    ],
+    "chute": "empieza con un pañuelo"
+   },
+   "fr": {
+    "nom": "la jonglerie",
+    "accroche": "trois balles, _deux mains_, un cerveau",
+    "colonne": [
+     "la jonglerie développe la coordination, et chaque rattrapage est un retour immédiat"
+    ],
+    "chute": "commence avec un foulard"
+   },
+   "hu": {
+    "nom": "zsonglőrködés",
+    "accroche": "három labda, _két kéz_, egy agy",
+    "colonne": [
+     "a zsonglőrködés fejleszti a koordinációt, és minden elkapás azonnali visszajelzés"
+    ],
+    "chute": "kezdd egy kendővel"
+   },
+   "it": {
+    "nom": "fare il giocoliere",
+    "accroche": "tre palline, _due mani_, un cervello",
+    "colonne": [
+     "la giocoleria sviluppa la coordinazione, e ogni presa è un riscontro immediato"
+    ],
+    "chute": "comincia con un foulard"
+   },
+   "lv": {
+    "nom": "žonglēšana",
+    "accroche": "trīs bumbiņas, _divas rokas_, viens prāts",
+    "colonne": [
+     "žonglēšana attīsta koordināciju, un katrs noķēriens ir tūlītēja atgriezeniskā saite"
+    ],
+    "chute": "sāc ar vienu šalli"
+   },
+   "pt-BR": {
+    "nom": "malabarismo",
+    "accroche": "três bolinhas, _duas mãos_, um cérebro",
+    "colonne": [
+     "o malabarismo desenvolve coordenação, e cada pegada é um feedback imediato"
+    ],
+    "chute": "comece com um lenço"
+   },
+   "ro": {
+    "nom": "jonglerie",
+    "accroche": "trei mingi, _două mâini_, un creier",
+    "colonne": [
+     "jonglatul dezvoltă coordonarea, iar fiecare prindere e feedback imediat"
+    ],
+    "chute": "începe cu o eșarfă"
+   },
+   "sr": {
+    "nom": "žongliranje",
+    "accroche": "tri loptice, _dve ruke_, jedan mozak",
+    "colonne": [
+     "žongliranje razvija koordinaciju, a svako hvatanje je trenutna povratna informacija"
+    ],
+    "chute": "počni sa jednom maramom"
+   },
+   "tr": {
+    "nom": "jonglörlük",
+    "accroche": "üç top, _iki el_, bir beyin",
+    "colonne": [
+     "jonglörlük koordinasyonu geliştirir, her yakalayış anında geri bildirimdir"
+    ],
+    "chute": "bir eşarpla başla"
    }
   }
  ]

@@ -54,6 +54,8 @@ export const POLICE = {
   nunitoItal: "IK Nunito Sans SemiBold Italic",
   nunitoItalGras: "IK Nunito Sans ExtraBold Italic",
   source600: "IK Source Sans 3 SemiBold",
+  /** @tipsconlorena : son italique noir (« EN CASA », « BÍCEPS »). */
+  dmItal: "IK DM Serif Display Italic",
 } as const;
 
 const fichiers: Record<string, string> = {
@@ -89,5 +91,6 @@ const fichiers: Record<string, string> = {
   [POLICE.nunitoItal]: "NunitoSans-600i.ttf",
   [POLICE.nunitoItalGras]: "NunitoSans-800i.ttf",
   [POLICE.source600]: "SourceSans3-600.ttf",
+  [POLICE.dmItal]: "DMSerifDisplay-400i.ttf",
 };
 for (const [nom, f] of Object.entries(fichiers)) GlobalFonts.registerFromPath(join(DOSSIER, f), nom);

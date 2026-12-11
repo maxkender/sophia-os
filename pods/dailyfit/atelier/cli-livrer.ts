@@ -52,7 +52,7 @@ const app = post.slides.flatMap((s, i) => (estSlideApp(s) ? [i] : []));
 if (app.length !== 1) throw new Error(`${id} : une seule slide Calyra (trouvé : ${app.map((i) => i + 1).join(", ") || "aucune"})`);
 if (app[0] === 0 || app[0] === post.slides.length - 1) throw new Error(`${id} : la slide Calyra n'est ni la couverture ni la dernière slide`);
 const sa = post.slides[app[0]];
-if (sa.texte?.style !== "point" && sa.texte?.style !== "blocs") throw new Error(`${id} : la slide Calyra est un point de sa liste (texte « point », ou « blocs » pour @fit.zone86)`);
+if (sa.texte?.style !== "point" && sa.texte?.style !== "blocs" && sa.texte?.style !== "liste") throw new Error(`${id} : la slide Calyra est un point de sa liste (texte « point », ou « blocs » pour @fit.zone86)`);
 // pods/CALYRA.md : « the Calyra app », « aplikacija Calyra », « a Calyra alkalmazás », « l'app Calyra », « o app Calyra », « aplicația Calyra », « την εφαρμογή Calyra ».
 const NOMME: Record<string, RegExp> = {
   en: /\bthe Calyra app\b/,

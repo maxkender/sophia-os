@@ -1,0 +1,589 @@
+{
+  "id": "df-008",
+  "format": "remake",
+  "source": {
+    "url": "https://www.tiktok.com/@fit.zone86/photo/7392678166843641093",
+    "vues": 1200000,
+    "publie_le": "2024-07-17",
+    "accroche": "15 days weight loss challenge"
+  },
+  "type_bleo": "full_test",
+  "remake_de": "https://www.tiktok.com/@fit.zone86/photo/7392678166843641093",
+  "titre": {
+    "en": "15-day weight loss challenge",
+    "sr": "Izazov mršavljenja za 15 dana",
+    "hu": "15 napos fogyókúrás kihívás",
+    "it": "Sfida dimagrimento in 15 giorni",
+    "pt-BR": "Desafio de 15 dias para emagrecer",
+    "ro": "Provocarea de slăbit în 15 zile",
+    "el": "Πρόκληση 15 ημερών για απώλεια βάρους"
+  },
+  "legendes": {
+    "en": "#weightloss #challenge #fitness #fyp #fypage #foryoupage #tiktok",
+    "sr": "#mršavljenje #izazov #fitnes #fyp #fypage #foryoupage #tiktok",
+    "hu": "#fogyás #kihívás #fitness #fyp #fypage #foryoupage #tiktok",
+    "it": "#dimagrire #sfida #fitness #fyp #fypage #foryoupage #tiktok",
+    "pt-BR": "#emagrecer #desafio #fitness #fyp #fypage #foryoupage #tiktok",
+    "ro": "#slabire #provocare #fitness #fyp #fypage #foryoupage #tiktok",
+    "el": "#αδυνάτισμα #πρόκληση #γυμναστική #fyp #fypage #foryoupage #tiktok"
+  },
+  "musique": {
+    "titre": "sonido original",
+    "url": "https://www.tiktok.com/music/sonido-original-7376373292818844422"
+  },
+  "images": {
+    "images/source/7392678166843641093/1.jpg": {
+      "source": "sa slide 1",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7392678166843641093",
+      "slide": 1
+    },
+    "images/source/7392678166843641093/2.jpg": {
+      "source": "sa slide 2",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7392678166843641093",
+      "slide": 2
+    },
+    "images/source/7392678166843641093/3.jpg": {
+      "source": "sa slide 3",
+      "url": "https://www.tiktok.com/@fit.zone86/photo/7392678166843641093",
+      "slide": 3
+    }
+  },
+  "notes": "Son « 15 days weight loss challeng » (@fit.zone86, 1,2 M vues, 17/07/2024). Ses 3 slides au pixel près, son texte retiré sans IA (FSR) et réécrit dans chaque langue (Jost pour sa Futura, Itim pour sa liste ; sa faute « challeng » corrigée), ses icônes (ses pixels, découpés dans sa slide) recollées après chaque ligne traduite. Une slide ajoutée au milieu (3e, la slide Calyra) : sa coche « ✓ Track your carbs for a week », « I use the Calyra app. », sur sa slide vidée de ses lignes, avec la vraie carte calories et macros de l’appli, libellés traduits. Aucune promesse chiffrée. 7 langues traduites à la main (11/12).",
+  "slides": [
+    {
+      "image": "images/source/7392678166843641093/1.jpg",
+      "effacer": {
+        "zones": [
+          [
+            175,
+            58,
+            750,
+            300
+          ]
+        ],
+        "seuil": 150,
+        "dilate": 6
+      },
+      "texte": {
+        "style": "blocs",
+        "blocs": [
+          {
+            "zone": [
+              140,
+              71,
+              800,
+              380
+            ],
+            "police": "jost",
+            "taille": 109,
+            "couleur": "#51290A",
+            "texte": {
+              "en": "15 days weight loss challenge",
+              "sr": "Izazov mršavljenja za 15 dana",
+              "hu": "15 napos fogyókúrás kihívás",
+              "it": "Sfida dimagrimento in 15 giorni",
+              "pt-BR": "Desafio de 15 dias para emagrecer",
+              "ro": "Provocarea de slăbit în 15 zile",
+              "el": "Πρόκληση 15 ημερών για απώλεια βάρους"
+            },
+            "pas": 1.35,
+            "largeur_max": 960
+          }
+        ]
+      },
+      "fond": "images/fond/7392678166843641093/1.jpg"
+    },
+    {
+      "image": "images/source/7392678166843641093/2.jpg",
+      "effacer": {
+        "zones": [],
+        "aplat": [
+          [
+            226,
+            226,
+            650,
+            840
+          ]
+        ],
+        "dilate": 2,
+        "seuil": 170
+      },
+      "texte": {
+        "style": "liste",
+        "x": 238,
+        "xmax": 1050,
+        "taille": 55,
+        "couleur": "#36342B",
+        "police": "itim",
+        "lignes": [
+          {
+            "y": 295,
+            "texte": {
+              "en": "No Soda",
+              "sr": "Bez gaziranih sokova",
+              "hu": "Nincs üdítő",
+              "it": "Niente bibite",
+              "pt-BR": "Sem refrigerante",
+              "ro": "Fără suc acidulat",
+              "el": "Όχι αναψυκτικά"
+            },
+            "icone": [
+              474,
+              232,
+              71,
+              85
+            ],
+            "ecart": 38
+          },
+          {
+            "y": 388,
+            "texte": {
+              "en": "No Ice Cream",
+              "sr": "Bez sladoleda",
+              "hu": "Nincs fagyi",
+              "it": "Niente gelato",
+              "pt-BR": "Sem sorvete",
+              "ro": "Fără înghețată",
+              "el": "Όχι παγωτό"
+            },
+            "icone": [
+              584,
+              321,
+              75,
+              90
+            ],
+            "ecart": 34
+          },
+          {
+            "y": 480,
+            "texte": {
+              "en": "No Chips",
+              "sr": "Bez čipsa",
+              "hu": "Nincs chips",
+              "it": "Niente patatine",
+              "pt-BR": "Sem salgadinho",
+              "ro": "Fără chipsuri",
+              "el": "Όχι πατατάκια"
+            },
+            "icone": [
+              472,
+              423,
+              76,
+              85
+            ],
+            "ecart": 28
+          },
+          {
+            "y": 572,
+            "texte": {
+              "en": "No Candy/ Chocolate",
+              "sr": "Bez slatkiša/ čokolade",
+              "hu": "Nincs cukorka/ csoki",
+              "it": "Niente caramelle/ cioccolato",
+              "pt-BR": "Sem doces/ chocolate",
+              "ro": "Fără bomboane/ ciocolată",
+              "el": "Όχι καραμέλες/ σοκολάτα"
+            },
+            "icone": [
+              734,
+              518,
+              119,
+              70
+            ],
+            "ecart": 20
+          },
+          {
+            "y": 665,
+            "texte": {
+              "en": "No Cookies",
+              "sr": "Bez keksa",
+              "hu": "Nincs keksz",
+              "it": "Niente biscotti",
+              "pt-BR": "Sem biscoito",
+              "ro": "Fără biscuiți",
+              "el": "Όχι μπισκότα"
+            },
+            "icone": [
+              518,
+              622,
+              113,
+              59
+            ],
+            "ecart": 26
+          },
+          {
+            "y": 757,
+            "texte": {
+              "en": "No White bread",
+              "sr": "Bez belog hleba",
+              "hu": "Nincs fehér kenyér",
+              "it": "Niente pane bianco",
+              "pt-BR": "Sem pão branco",
+              "ro": "Fără pâine albă",
+              "el": "Όχι λευκό ψωμί"
+            },
+            "icone": [
+              611,
+              700,
+              94,
+              77
+            ],
+            "ecart": 26
+          },
+          {
+            "y": 849,
+            "texte": {
+              "en": "No Cakes/ Donuts",
+              "sr": "Bez kolača/ krofni",
+              "hu": "Nincs süti/ fánk",
+              "it": "Niente torte/ ciambelle",
+              "pt-BR": "Sem bolo/ donuts",
+              "ro": "Fără prăjituri/ gogoși",
+              "el": "Όχι κέικ/ ντόνατ"
+            },
+            "icone": [
+              672,
+              798,
+              120,
+              68
+            ],
+            "ecart": 28
+          },
+          {
+            "y": 941,
+            "texte": {
+              "en": "No fast food",
+              "sr": "Bez brze hrane",
+              "hu": "Nincs gyorskaja",
+              "it": "Niente fast food",
+              "pt-BR": "Sem fast food",
+              "ro": "Fără fast-food",
+              "el": "Όχι fast food"
+            },
+            "icone": [
+              568,
+              886,
+              106,
+              71
+            ],
+            "ecart": 36
+          },
+          {
+            "y": 1033,
+            "texte": {
+              "en": "No Burger",
+              "sr": "Bez burgera",
+              "hu": "Nincs burger",
+              "it": "Niente burger",
+              "pt-BR": "Sem hambúrguer",
+              "ro": "Fără burger",
+              "el": "Όχι μπέργκερ"
+            },
+            "icone": [
+              494,
+              980,
+              92,
+              71
+            ],
+            "ecart": 17
+          }
+        ]
+      },
+      "fond": "images/fond/7392678166843641093/2.jpg"
+    },
+    {
+      "image": "images/source/7392678166843641093/3.jpg",
+      "effacer": {
+        "zones": [],
+        "aplat": [
+          [
+            224,
+            284,
+            850,
+            684
+          ],
+          [
+            138,
+            407,
+            76,
+            70
+          ],
+          [
+            138,
+            501,
+            76,
+            70
+          ],
+          [
+            138,
+            601,
+            76,
+            70
+          ],
+          [
+            138,
+            696,
+            76,
+            70
+          ],
+          [
+            138,
+            792,
+            76,
+            70
+          ],
+          [
+            138,
+            890,
+            76,
+            70
+          ]
+        ],
+        "dilate": 2,
+        "seuil": 170,
+        "vide": true
+      },
+      "texte": {
+        "style": "liste",
+        "x": 233,
+        "xmax": 1050,
+        "taille": 55,
+        "couleur": "#36342B",
+        "police": "itim",
+        "lignes": [
+          {
+            "y": 362,
+            "texte": {
+              "en": "Track your carbs for a week",
+              "sr": "Prati ugljene hidrate nedelju dana",
+              "hu": "Kövesd egy hétig a szénhidrátot",
+              "it": "Traccia i carboidrati per una settimana",
+              "pt-BR": "Registre seus carboidratos por uma semana",
+              "ro": "Notează-ți carbohidrații o săptămână",
+              "el": "Κατέγραφε υδατάνθρακες μια εβδομάδα"
+            }
+          }
+        ],
+        "blocs": [
+          {
+            "zone": [
+              236,
+              419,
+              800,
+              70
+            ],
+            "police": "itim",
+            "taille": 55,
+            "couleur": "#36342B",
+            "texte": {
+              "en": "I use the Calyra app.",
+              "sr": "Ja koristim aplikaciju Calyra.",
+              "hu": "Én a Calyra alkalmazást használom.",
+              "it": "Io uso l’app Calyra.",
+              "pt-BR": "Eu uso o app Calyra.",
+              "ro": "Eu folosesc aplicația Calyra.",
+              "el": "Χρησιμοποιώ την εφαρμογή Calyra."
+            },
+            "align": "left"
+          }
+        ]
+      },
+      "calyra": {
+        "x": 190,
+        "y": 560,
+        "largeur": 700,
+        "carte": {
+          "en": {
+            "calories": "Calories",
+            "proteines": "Protein",
+            "lipides": "Fat",
+            "glucides": "Carbs"
+          },
+          "sr": {
+            "calories": "Kalorije",
+            "proteines": "Proteini",
+            "lipides": "Masti",
+            "glucides": "Ugljeni hidrati"
+          },
+          "hu": {
+            "calories": "Kalória",
+            "proteines": "Fehérje",
+            "lipides": "Zsír",
+            "glucides": "Szénhidrát"
+          },
+          "it": {
+            "calories": "Calorie",
+            "proteines": "Proteine",
+            "lipides": "Grassi",
+            "glucides": "Carboidrati"
+          },
+          "pt-BR": {
+            "calories": "Calorias",
+            "proteines": "Proteínas",
+            "lipides": "Gorduras",
+            "glucides": "Carboidratos"
+          },
+          "ro": {
+            "calories": "Calorii",
+            "proteines": "Proteine",
+            "lipides": "Grăsimi",
+            "glucides": "Carbohidrați"
+          },
+          "el": {
+            "calories": "Θερμίδες",
+            "proteines": "Πρωτεΐνες",
+            "lipides": "Λιπαρά",
+            "glucides": "Υδατάνθρακες"
+          }
+        }
+      },
+      "fond": "images/fond/7392678166843641093/3-vide.jpg"
+    },
+    {
+      "image": "images/source/7392678166843641093/3.jpg",
+      "effacer": {
+        "zones": [],
+        "aplat": [
+          [
+            224,
+            284,
+            850,
+            684
+          ]
+        ],
+        "dilate": 2,
+        "seuil": 170
+      },
+      "texte": {
+        "style": "liste",
+        "x": 233,
+        "xmax": 1050,
+        "taille": 55,
+        "couleur": "#36342B",
+        "police": "itim",
+        "lignes": [
+          {
+            "y": 362,
+            "texte": {
+              "en": "More Water",
+              "sr": "Više vode",
+              "hu": "Több víz",
+              "it": "Più acqua",
+              "pt-BR": "Mais água",
+              "ro": "Mai multă apă",
+              "el": "Περισσότερο νερό"
+            },
+            "icone": [
+              545,
+              296,
+              71,
+              93
+            ],
+            "ecart": 26
+          },
+          {
+            "y": 459,
+            "texte": {
+              "en": "More Green tea",
+              "sr": "Više zelenog čaja",
+              "hu": "Több zöld tea",
+              "it": "Più tè verde",
+              "pt-BR": "Mais chá verde",
+              "ro": "Mai mult ceai verde",
+              "el": "Περισσότερο πράσινο τσάι"
+            },
+            "icone": [
+              654,
+              393,
+              93,
+              93
+            ],
+            "ecart": 42
+          },
+          {
+            "y": 553,
+            "texte": {
+              "en": "30 minute workout",
+              "sr": "30 minuta treninga",
+              "hu": "30 perc edzés",
+              "it": "30 minuti di allenamento",
+              "pt-BR": "30 minutos de treino",
+              "ro": "30 de minute de mișcare",
+              "el": "30 λεπτά άσκηση"
+            }
+          },
+          {
+            "y": 653,
+            "texte": {
+              "en": "More fiber",
+              "sr": "Više vlakana",
+              "hu": "Több rost",
+              "it": "Più fibre",
+              "pt-BR": "Mais fibras",
+              "ro": "Mai multe fibre",
+              "el": "Περισσότερες φυτικές ίνες"
+            },
+            "icone": [
+              507,
+              590,
+              89,
+              83
+            ],
+            "ecart": 15
+          },
+          {
+            "y": 748,
+            "texte": {
+              "en": "More Vegetables",
+              "sr": "Više povrća",
+              "hu": "Több zöldség",
+              "it": "Più verdure",
+              "pt-BR": "Mais vegetais",
+              "ro": "Mai multe legume",
+              "el": "Περισσότερα λαχανικά"
+            },
+            "icone": [
+              660,
+              682,
+              82,
+              94
+            ],
+            "ecart": 21
+          },
+          {
+            "y": 844,
+            "texte": {
+              "en": "More fish or Chicken",
+              "sr": "Više ribe ili piletine",
+              "hu": "Több hal vagy csirke",
+              "it": "Più pesce o pollo",
+              "pt-BR": "Mais peixe ou frango",
+              "ro": "Mai mult pește sau pui",
+              "el": "Περισσότερο ψάρι ή κοτόπουλο"
+            },
+            "icone": [
+              746,
+              801,
+              110,
+              58
+            ],
+            "ecart": 28
+          },
+          {
+            "y": 942,
+            "texte": {
+              "en": "Keep track of daily food intake",
+              "sr": "Prati šta jedeš svaki dan",
+              "hu": "Kövesd, mit eszel naponta",
+              "it": "Tieni traccia di ciò che mangi",
+              "pt-BR": "Anote o que você come no dia",
+              "ro": "Notează ce mănânci zilnic",
+              "el": "Κατέγραφε τι τρως κάθε μέρα"
+            }
+          }
+        ]
+      },
+      "fond": "images/fond/7392678166843641093/3.jpg"
+    }
+  ]
+}

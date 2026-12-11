@@ -43,6 +43,7 @@ GlobalFonts.registerFromPath(P("PTSansNarrow-Regular.ttf"), "Etroit");
 GlobalFonts.registerFromPath(P("RobotoCondensed-700.ttf"), "RobotoEtroitGras");
 GlobalFonts.registerFromPath(P("RobotoCondensed-400.ttf"), "RobotoEtroit");
 GlobalFonts.registerFromPath(P("CaveatBrush-400.ttf"), "Pinceau");
+GlobalFonts.registerFromPath(P("Itim-Regular.ttf"), "Itim");
 GlobalFonts.registerFromPath(P("Inter-500.ttf"), "Carte");
 GlobalFonts.registerFromPath(P("Inter-700.ttf"), "CarteGras");
 
@@ -73,7 +74,7 @@ export type MisePoint = {
 /** Un bloc de SON texte, là où il était (style « blocs », @fit.zone86) : son rectangle [x, y, l, h] (y = le haut de ses lettres), sa police, sa taille, sa couleur. */
 export type Bloc = {
   zone: [number, number, number, number];
-  police: "jost" | "etroit" | "etroit_gras" | "pinceau";
+  police: "jost" | "etroit" | "etroit_gras" | "pinceau" | "itim";
   taille: number;
   couleur: string;
   align?: "center" | "left";
@@ -87,7 +88,12 @@ export type Bloc = {
   vertical?: "haut" | "centre";
   texte: ParLangue;
 };
+/** Une ligne de SA liste (@fit.zone86) : sa ligne de base, et son icône (découpée dans SA slide) qui suit la fin du texte traduit. */
+export type Ligne = { y: number; texte: ParLangue; icone?: [number, number, number, number]; ecart?: number };
+/** Sa liste : le texte à gauche à partir de x, une taille commune qui baisse d'elle-même pour que la ligne la plus longue (icône comprise) tienne avant xmax. */
+export type Liste = { style: "liste"; x: number; xmax: number; taille: number; couleur: string; police: Bloc["police"]; lignes: Ligne[]; blocs?: Bloc[] };
 export type Texte =
+  | Liste
   | { style: "blocs"; blocs: Bloc[] }
   | { style: "couverture"; haut?: number; bas?: number; titre: ParLangue; sous_titre?: ParLangue; mise?: MiseCouverture }
   | { style: "point"; haut: number; bas: number; numero: string; titre: ParLangue; phrase: ParLangue; mise?: MisePoint };
@@ -97,7 +103,7 @@ export type Slide = {
   image: string;
   fond?: string;
   /** Pour `npm run fond` : les rectangles où retirer son texte sombre ([x, y, l, h] sur 1080 × 1440), le seuil de clarté, et `tout` pour retirer TOUT le rectangle (une illustration). */
-  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][]; vide?: boolean };
+  effacer?: { zones: [number, number, number, number][]; seuil?: number; dilate?: number; tout?: [number, number, number, number][]; vide?: boolean; /** Des rectangles retouchés EN ENTIER (FSR) : ses icônes sur son fond uni. */ rects?: [number, number, number, number][]; /** Des rectangles remplis de la couleur de SON fond quand il est parfaitement uni. */ aplat?: [number, number, number, number][] };
   texte?: Texte;
   /** La slide Calyra : la carte (x, y de son coin, largeur), ses libellés par langue. */
   calyra?: { x: number; y: number; largeur: number; carte: Record<string, Carte> };
@@ -127,6 +133,7 @@ export function textesSlide(s: Slide, langue: string): string {
   const t = s.texte;
   if (!t) return "";
   if (t.style === "blocs") return t.blocs.map((b) => b.texte[langue] ?? "").filter(Boolean).join("\n");
+  if (t.style === "liste") return [...t.lignes.map((l) => l.texte[langue] ?? ""), ...(t.blocs ?? []).map((b) => b.texte[langue] ?? "")].filter(Boolean).join("\n");
   return t.style === "couverture"
     ? [t.titre[langue], t.sous_titre?.[langue]].filter(Boolean).join("\n")
     : [t.titre[langue], t.phrase[langue]].filter(Boolean).join("\n");
@@ -134,6 +141,7 @@ export function textesSlide(s: Slide, langue: string): string {
 function slideComplete(s: Slide, l: string): boolean {
   const t = s.texte;
   if (t?.style === "blocs") return t.blocs.every((b) => !!b.texte[l]?.trim()) && (!s.calyra || !!s.calyra.carte[l]);
+  if (t?.style === "liste") return t.lignes.every((x) => !!x.texte[l]?.trim()) && (t.blocs ?? []).every((b) => !!b.texte[l]?.trim()) && (!s.calyra || !!s.calyra.carte[l]);
   if (t && !t.titre[l]?.trim()) return false;
   if (t?.style === "couverture" && t.sous_titre && !t.sous_titre[l]?.trim()) return false;
   if (t?.style === "point" && !t.phrase[l]?.trim()) return false;
@@ -273,12 +281,13 @@ function point(ctx: SKRSContext2D, t: Extract<Texte, { style: "point" }>, langue
 }
 
 /** Le haut des lettres hautes (k, b, d, H) au-dessus de la ligne de base, en fraction de la taille. */
-const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7 };
+const ASC: Record<Bloc["police"], number> = { jost: 0.78, etroit: 0.71, etroit_gras: 0.72, pinceau: 0.7, itim: 0.72 };
 const POLICES: Record<Bloc["police"], string> = {
   jost: "Jost, Didact",
   etroit: "Etroit, RobotoEtroit",
   etroit_gras: "EtroitGras, RobotoEtroitGras",
   pinceau: "Pinceau, TitreItalique",
+  itim: "Itim, Didact",
 };
 /** Ses blocs de texte (@fit.zone86) : chacun dans sa zone, à sa taille ; la taille baisse d'elle-même si une langue est plus longue. */
 function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue: string) {
@@ -315,6 +324,29 @@ function blocs(ctx: SKRSContext2D, t: Extract<Texte, { style: "blocs" }>, langue
       break;
     }
     if (!fait) throw new Error(`${langue} : le bloc « ${texte.slice(0, 30)} » ne tient pas dans sa zone`);
+  }
+}
+
+/** Sa liste : chaque ligne à sa place, son icône recollée juste après le texte traduit (ses pixels, découpés dans sa slide). */
+async function liste(ctx: SKRSContext2D, t: Liste, langue: string, source: string) {
+  const src = await loadImage(readFileSync(join(RACINE, source)));
+  const police = POLICES[t.police];
+  let k = 1;
+  for (; k > 0.5; k -= 0.02) {
+    ctx.font = `${t.taille * k}px ${police}`;
+    const fin = Math.max(...t.lignes.map((l) => t.x + ctx.measureText(l.texte[langue]).width + (l.icone ? (l.ecart ?? 30) + l.icone[2] : 0)));
+    if (fin <= t.xmax) break;
+  }
+  ctx.font = `${t.taille * k}px ${police}`;
+  ctx.textAlign = "left";
+  ctx.fillStyle = t.couleur;
+  for (const l of t.lignes) {
+    const w = ctx.measureText(l.texte[langue]).width;
+    ctx.fillText(l.texte[langue], t.x, l.y);
+    if (l.icone) {
+      const [ix, iy, il, ih] = l.icone;
+      ctx.drawImage(src, ix, iy, il, ih, t.x + w + (l.ecart ?? 30), iy, il, ih);
+    }
   }
 }
 
@@ -403,6 +435,10 @@ export async function rendreSlide(_post: Post, s: Slide, langue: string): Promis
   ctx.drawImage(img, 0, 0, img.width, img.height);
   ctx.textBaseline = "alphabetic";
   if (s.texte?.style === "blocs") blocs(ctx, s.texte, langue);
+  else if (s.texte?.style === "liste") {
+    await liste(ctx, s.texte, langue, s.image);
+    if (s.texte.blocs) blocs(ctx, { style: "blocs", blocs: s.texte.blocs }, langue);
+  }
   else if (s.texte?.style === "couverture") couverture(ctx, s.texte, langue);
   else if (s.texte?.style === "point") point(ctx, s.texte, langue);
   if (s.calyra) await carteCalyra(ctx, s.calyra, langue);

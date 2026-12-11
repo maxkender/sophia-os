@@ -15,7 +15,8 @@
     "pl": "strony z wikipedii do czytania o 2 w nocy",
     "pt-BR": "wikipedia pra ler às 2 da manhã",
     "sr": "wikipedia tekstovi za čitanje u 2 ujutru",
-    "cs": "co číst na wikipedii ve 2 ráno"
+    "cs": "co číst na wikipedii ve 2 ráno",
+    "el": "άρθρα της wikipedia για τις 2 τη νύχτα"
   },
   "legendes": {
     "en": "if u're up at 2am anyway, make it count.\n\nspace that feels fake, history nobody believes, lists u'll scroll till sunrise, glitches in ur own brain, and nature doing impossible things.\n\nevery single one is a real page.\n\nsave this for ur next sleepless night.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok",
@@ -30,7 +31,8 @@
     "pl": "skoro i tak nie śpisz o 2 w nocy, niech to coś da.\n\nkosmos, który wygląda na zmyślony, historia, w którą nikt nie wierzy, listy, które będziesz przewijać do świtu, błędy w twoim własnym mózgu i natura robiąca rzeczy niemożliwe.\n\nkażda z tych stron jest prawdziwa.\n\nzapisz to na następną nieprzespaną noc.\n\n#studytok #learning #ciekawostki #wiedza #nauka",
     "pt-BR": "se vc vai ficar acordada às 2 da manhã de qualquer jeito, faz valer a pena.\n\nespaço que parece de mentira, história em que ninguém acredita, listas pra rolar até o sol nascer, bugs no seu próprio cérebro e a natureza fazendo o impossível.\n\ntodas são páginas de verdade.\n\nsalva isso pra sua próxima noite sem sono.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #curiosidades #aprendizado #fyp",
     "sr": "kad već ne spavaš u 2 ujutru, neka to nešto vredi.\n\nsvemir koji deluje lažno, istorija u koju niko ne veruje, liste koje ćeš skrolovati do svitanja, greške u tvom mozgu i priroda koja radi nemoguće.\n\nsvaka je prava stranica.\n\nsačuvaj ovo za sledeću neprospavanu noć.\n\n#whattolearnwhenbored #selfimprovement #learning #curiosity #studytok #wikipedia #zanimljivosti",
-    "cs": "když už stejně nespíš ve 2 ráno, ať to něco stojí.\n\nvesmír, který vypadá vymyšleně, dějiny, kterým nikdo nevěří, seznamy, které budeš scrollovat do svítání, chyby v tvém vlastním mozku a příroda, která dělá nemožné věci.\n\nkaždá z těch stránek je skutečná.\n\nulož si to na další probdělou noc.\n\n#studytok #learning #zajimavosti #vzdelavani #cztok"
+    "cs": "když už stejně nespíš ve 2 ráno, ať to něco stojí.\n\nvesmír, který vypadá vymyšleně, dějiny, kterým nikdo nevěří, seznamy, které budeš scrollovat do svítání, chyby v tvém vlastním mozku a příroda, která dělá nemožné věci.\n\nkaždá z těch stránek je skutečná.\n\nulož si to na další probdělou noc.\n\n#studytok #learning #zajimavosti #vzdelavani #cztok",
+    "el": "αν στις 2 τα ξημερώματα δεν κοιμάσαι έτσι κι αλλιώς, κάν' το να αξίζει.\n\nδιάστημα που μοιάζει φτιαχτό, ιστορία που κανείς δεν πιστεύει, λίστες για scroll μέχρι το πρωί, σφάλματα στο ίδιο σου το μυαλό και φύση που κάνει αδύνατα πράγματα.\n\nκάθε μία είναι αληθινή σελίδα.\n\nκράτα το για την επόμενη άυπνη νύχτα σου.\n\n#studytok #learning #μάθηση #περιέργεια #γνώση"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -110,6 +112,10 @@
       "cs": {
         "titre": "co číst na wikipedii\nve 2 ráno",
         "sous_titre": "ještě jedna stránka"
+      },
+      "el": {
+        "titre": "άρθρα της wikipedia\nγια τις 2 τη νύχτα",
+        "sous_titre": "απλώς μία σελίδα ακόμα"
       }
     },
     {
@@ -334,6 +340,23 @@
           "Rychlé rádiové záblesky",
           "Reliktní záření"
         ]
+      },
+      "el": {
+        "titre": "Διάστημα που μοιάζει φτιαχτό",
+        "sujets": [
+          "Το σήμα Wow!",
+          "Το άστρο της Τάμπι",
+          "Το παράδοξο του Φέρμι",
+          "Τοξότης Β2",
+          "Μάγκνετορ",
+          "Ο Πλανήτης Εννέα",
+          "Η Ωχρά Μπλε Κουκκίδα",
+          "Το Βαθύ Πεδίο του Χαμπλ",
+          "Κβάζαρ",
+          "Η κλίμακα Καρντασόφ",
+          "Ταχείες εκλάμψεις ραδιοκυμάτων",
+          "Το κοσμικό υπόβαθρο μικροκυμάτων"
+        ]
       }
     },
     {
@@ -545,6 +568,22 @@
           "Vepřová válka",
           "Spor o autorství Shakespearových děl"
         ]
+      },
+      "el": {
+        "titre": "Ιστορία που κανείς δεν πιστεύει",
+        "sujets": [
+          "Η επιδημία χορού του 1518",
+          "Το χειρόγραφο Βόινιτς",
+          "Ο Κώδικας Σεραφινιάνους",
+          "Η κλοπή της Μόνα Λίζα",
+          "Η υπόθεση του φανταστικού χρόνου",
+          "Το βουητό του Τάος",
+          "Η Μεγάλη Έκθεση",
+          "Ο Λίθος του Σκόουν",
+          "Τίμοθι Ντέξτερ",
+          "Ο Πόλεμος του Γουρουνιού",
+          "Το ζήτημα του συγγραφέα του Σαίξπηρ"
+        ]
       }
     },
     {
@@ -638,6 +677,13 @@
         "paragraphes": [
           "než se zakopu do králičí nory, udělám desetiminutovou lekci v Sophia. jedna krátká lekce denně: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
           "každou napsali skuteční profesoři a končí malým kvízem. většinou právě z ní se pak vyklubou moje noční záložky."
+        ]
+      },
+      "el": {
+        "titre": "τι διαβάζω πρώτα",
+        "paragraphes": [
+          "πριν πέσω σε κάποιο rabbit hole, κάνω το δεκάλεπτο μάθημα στη Sophia. ένα μικρό μάθημα τη μέρα: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "το καθένα το γράφουν πραγματικοί καθηγητές και κλείνει με ένα μικρό κουίζ. συνήθως από εκεί ξεκινούν τα tabs μου στις 2 τη νύχτα."
         ]
       }
     },
@@ -837,6 +883,21 @@
           "Seznam přírodních jevů",
           "Seznam eponym"
         ]
+      },
+      "el": {
+        "titre": "Λίστες που αξίζουν scroll",
+        "sujets": [
+          "Λίστα χαμένων ταινιών",
+          "Λίστα ζώων με ψεύτικα πτυχία",
+          "Λίστα μακροβιότερων οργανισμών",
+          "Λίστα χειρονομιών",
+          "Λίστα αρχαιότερων πανεπιστημίων",
+          "Λίστα νησιών ανά έκταση",
+          "Λίστα πόλεων ανά υψόμετρο",
+          "Λίστα μεγαλύτερων τηλεσκοπίων",
+          "Λίστα φυσικών φαινομένων",
+          "Λίστα επωνύμων"
+        ]
       }
     },
     {
@@ -1034,6 +1095,21 @@
           "Chromestézie",
           "Efekt reflektoru",
           "Efekt roztleskávačky"
+        ]
+      },
+      "el": {
+        "titre": "Σφάλματα στο μυαλό σου",
+        "sujets": [
+          "Jamais vu",
+          "Η ψευδαίσθηση της συχνότητας",
+          "Το φαινόμενο Γκάντσφελντ",
+          "Υπναγωγία",
+          "Το φαινόμενο της πόρτας",
+          "Αποφαινία",
+          "Το φαινόμενο Μαντέλα",
+          "Χρωμαισθησία",
+          "Το φαινόμενο του προβολέα",
+          "Το φαινόμενο της τσιρλίντερ"
         ]
       }
     },
@@ -1259,6 +1335,23 @@
           "Kruhy víl",
           "Měsíční duhy"
         ]
+      },
+      "el": {
+        "titre": "Η φύση κάνει το αδύνατο",
+        "sujets": [
+          "Η αθάνατη μέδουσα",
+          "Ταρδιγράδα",
+          "Αξολότλ",
+          "Η γαρίδα-πιστόλι",
+          "Βιοφωτεινοί κόλποι",
+          "Σύννεφα μαμάτους",
+          "Οι πέτρες που ταξιδεύουν",
+          "Ο σφαιρικός κεραυνός",
+          "Οι Καταρράκτες του Αίματος",
+          "Ο ουράνιος ευκάλυπτος",
+          "Οι κύκλοι των νεράιδων",
+          "Τα σεληνιακά ουράνια τόξα"
+        ]
       }
     },
     {
@@ -1314,6 +1407,10 @@
       "cs": {
         "texte": "ulož si to na další probdělou noc. otevři jednu stránku, klikej na všechny zajímavé odkazy a uvidíš, kam se dostaneš.",
         "gras": "NEBO.. zůstaň na tom samém feedu do 4 ráno."
+      },
+      "el": {
+        "texte": "κράτα το για την επόμενη άυπνη νύχτα σου. άνοιξε μια σελίδα, πάτα κάθε link που σου φαίνεται ενδιαφέρον και δες πού θα καταλήξεις.",
+        "gras": "Ή.. μείνε στο ίδιο feed μέχρι τις 4."
       }
     }
   ]

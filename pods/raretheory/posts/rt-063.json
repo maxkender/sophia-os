@@ -1,0 +1,123 @@
+{
+  "id": "rt-063",
+  "format": "neuro",
+  "fond": "#FE0000",
+  "source": {
+    "url": "https://www.tiktok.com/@bdnf.milly/photo/7704962002870865182",
+    "vues": 273800,
+    "publie_le": "2026-11-07",
+    "accroche": "All roads lead to dopamine (How to become obsessed with Productivity)"
+  },
+  "titre": {
+    "en": "how to become obsessed with productivity"
+  },
+  "legendes": {
+    "en": "productivity isn't willpower, it's a reward loop u can train.\n\nsave this and try one of these tomorrow.\n\n#productivity #neuroscience #dopamine #focus #studytok"
+  },
+  "musique": {
+    "titre": "original sound - starxedittt",
+    "url": "https://www.tiktok.com/music/original-sound-7661656522539223815"
+  },
+  "banque": {},
+  "notes": "Remake du post prouvé le plus haut de @bdnf.milly (273,8 k vues, « How to become obsessed with Productivity », 07/11) : même accroche, mêmes trois pages dans le même ordre (Dopamine Goal Setting, State Dependent Flow, Cognitive Load Management), réécrites ; deux pages ajoutées (Deliberate Recovery, Environment Design) et la slide Sophia pour atteindre les 7 slides du minimum de l'OS. Format neuro (atelier/neuro.ts, créé le 11/12) : 1080 × 1920, fond rouge, Cormorant, figures de ses slides reprises. Slide Sophia (4, cta A) : son LOGO, jamais une capture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "photos": [
+        {
+          "image": "images/source/cerv-plis.jpg"
+        }
+      ],
+      "en": {
+        "lignes": [
+          "How to become",
+          "obsessed",
+          "with",
+          "Productivity"
+        ]
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerveau-profil.jpg"
+        },
+        {
+          "image": "images/source/irm-frontal.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Dopamine Goal Setting",
+        "intro": "The urge to keep going comes from the brain's reward system. It releases dopamine when it expects a goal to be completed. Break a big task into small milestones and every finished step sends that signal again, which keeps u moving toward the next one.",
+        "suite": "So set targets small enough to give u feedback many times a day. Stop staring at the final result and focus on the very next action. Each tiny win feeds the motivation that carries u through the following one."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/cerv-flux-a.jpg"
+        },
+        {
+          "image": "images/source/irm-flux.jpg"
+        }
+      ],
+      "en": {
+        "titre": "State Dependent Flow",
+        "intro": "Deep work happens when the prefrontal cortex locks onto a single stream of information. Every switch between tasks forces the brain to reload its context, and that costs real metabolic energy before u have even started.",
+        "suite": "To build that state, protect blocks of time with no interruptions. Close the tabs, silence the phone and set an end time. With nothing competing for it, working memory stays free and hard problems start to feel smoother."
+      }
+    },
+    {
+      "type": "sophia",
+      "en": {
+        "titre": "Where I Learn More",
+        "intro": "I don't research all of this from scratch. Every night I do one short lesson on Sophia: history, philosophy, science, geopolitics, literature, economics.",
+        "suite": "Each one is written by actual professors, with a little quiz after. It keeps my curiosity working."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-profil.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Cognitive Load Management",
+        "intro": "Productivity is less about raw effort and more about managing a limited resource. The brain can only sustain a certain amount of high intensity analytical work before the quality of its output starts to fall.",
+        "suite": "The most productive people alternate intense output with real disengagement. A walk, a stretch or a quiet minute lets the brain recover, so attention is back at full strength when they return to the task."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-irm-a.jpg"
+        },
+        {
+          "image": "images/source/stud-irm-b.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Deliberate Recovery",
+        "intro": "Rest is part of the work. Attention drifts when the brain is tired, decisions get worse and tasks take longer than they should. Planned breaks stop that decline before it begins.",
+        "suite": "Schedule the pause the way u schedule the task. Ninety minutes of focus, then ten away from every screen, is a simple rhythm to try. u finish the day with more done and less drained."
+      }
+    },
+    {
+      "type": "point",
+      "photos": [
+        {
+          "image": "images/source/stud-neurone.jpg"
+        }
+      ],
+      "en": {
+        "titre": "Environment Design",
+        "intro": "Habits are triggered by cues. When the cue for scrolling sits next to the cue for working, the brain follows the one that rewards it faster. Change what u see and the default behavior changes with it.",
+        "suite": "Put the phone in another room, clear the desk and keep only the next task in view. The less u rely on willpower, the more automatic the work becomes."
+      }
+    }
+  ]
+}

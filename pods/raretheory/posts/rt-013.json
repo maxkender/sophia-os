@@ -14,7 +14,8 @@
     "sk": "témy, vďaka ktorým sú múzeá fakt oveľa zaujímavejšie",
     "pt-BR": "temas que deixam os museus bem mais interessantes",
     "sr": "teme zbog kojih su muzeji mnogo zanimljiviji",
-    "cs": "témata, díky kterým je muzeum mnohem zajímavější"
+    "cs": "témata, díky kterým je muzeum mnohem zajímavější",
+    "el": "θέματα που κάνουν τα μουσεία πολύ πιο ενδιαφέροντα"
   },
   "legendes": {
     "en": "museums are boring until u know what u're looking at. then they're the best place on earth.\n\npaintings with hidden details, objects older than most countries, the techniques behind the masterpieces, famous sculptures and the museums themselves.\n\nlearn one before ur next visit and watch how different it feels.\n\nsave this for ur next museum day.\n\n#arthistory #museum #learning #curiosity #studytok",
@@ -29,7 +30,8 @@
     "sk": "múzeá sú nudné, kým nevieš, na čo sa pozeráš. potom sú to najlepšie miesta na svete.\n\nobrazy so skrytými detailmi, predmety staršie než väčšina krajín, techniky za majstrovskými dielami, slávne sochy a samotné múzeá.\n\nnauč sa jednu tému pred ďalšou návštevou a uvidíš, aký to bude rozdiel.\n\nulož si to na najbližší deň v múzeu.\n\n#arthistory #museum #learning #curiosity #studytok #slovensko #skola",
     "pt-BR": "museu é chato até vc saber o que tá olhando. aí vira o melhor lugar do mundo.\n\nquadros com detalhes escondidos, objetos mais velhos que a maioria dos países, as técnicas por trás das obras-primas, esculturas famosas e os próprios museus.\n\naprende um antes da sua próxima visita e vê como a experiência muda.\n\nsalva isso pro seu próximo dia de museu.\n\n#arthistory #museum #learning #curiosity #studytok #arte #museu #fyp",
     "sr": "muzeji su dosadni dok ne znaš šta gledaš. onda su najbolje mesto na svetu.\n\nslike sa skrivenim detaljima, predmeti stariji od većine država, tehnike iza remek-dela, čuvene skulpture i sami muzeji.\n\nnauči jedno pre sledeće posete i vidi koliko je drugačije.\n\nsačuvaj ovo za sledeći dan u muzeju.\n\n#arthistory #museum #learning #curiosity #studytok #umetnost #muzej",
-    "cs": "muzea jsou nuda, dokud nevíš, na co se díváš. pak jsou to nejlepší místa na světě.\n\nobrazy se skrytými detaily, předměty starší než většina zemí, techniky za mistrovskými díly, slavné sochy a samotná muzea.\n\nnauč se jedno z toho před další návštěvou a uvidíš, jak jinak to bude působit.\n\nulož si to na další den v muzeu.\n\n#studytok #learning #dejinyumeni #muzeum #zajimavosti"
+    "cs": "muzea jsou nuda, dokud nevíš, na co se díváš. pak jsou to nejlepší místa na světě.\n\nobrazy se skrytými detaily, předměty starší než většina zemí, techniky za mistrovskými díly, slavné sochy a samotná muzea.\n\nnauč se jedno z toho před další návštěvou a uvidíš, jak jinak to bude působit.\n\nulož si to na další den v muzeu.\n\n#studytok #learning #dejinyumeni #muzeum #zajimavosti",
+    "el": "τα μουσεία είναι βαρετά μέχρι να ξέρεις τι κοιτάς. μετά είναι το καλύτερο μέρος στον κόσμο.\n\nπίνακες με κρυμμένες λεπτομέρειες, αντικείμενα αρχαιότερα από τις περισσότερες χώρες, οι τεχνικές πίσω από τα αριστουργήματα, διάσημα γλυπτά και τα ίδια τα μουσεία.\n\nμάθε ένα πριν από την επόμενη επίσκεψή σου και δες πόσο διαφορετικά θα το νιώσεις.\n\nκράτα το για την επόμενη μέρα σου στο μουσείο.\n\n#arthistory #museum #learning #τέχνη #μουσείο #studytok"
   },
   "musique": {
     "titre": "original sound - starxedittt",
@@ -96,6 +98,9 @@
       },
       "cs": {
         "titre": "témata, díky kterým\nje muzeum mnohem\nzajímavější"
+      },
+      "el": {
+        "titre": "θέματα που κάνουν\nτα μουσεία πολύ πιο\nενδιαφέροντα"
       }
     },
     {
@@ -320,6 +325,23 @@
           "Hvězdná noc",
           "Nedělní odpoledne na ostrově Grande Jatte"
         ]
+      },
+      "el": {
+        "titre": "Πίνακες με κρυμμένες λεπτομέρειες",
+        "sujets": [
+          "Το πορτρέτο των Αρνολφίνι",
+          "Οι Πρέσβεις",
+          "Οι Μενίνες",
+          "Ο κήπος των επίγειων απολαύσεων",
+          "Ολλανδικές παροιμίες",
+          "Η Νυχτερινή Περίπολος",
+          "Το κορίτσι με το μαργαριταρένιο σκουλαρίκι",
+          "Ο Μυστικός Δείπνος",
+          "Το σφουμάτο της Μόνα Λίζα",
+          "Η Γέννηση της Αφροδίτης",
+          "Έναστρη νύχτα",
+          "Ένα απόγευμα Κυριακής στη Γκραντ Ζατ"
+        ]
       }
     },
     {
@@ -543,6 +565,23 @@
           "Chammurapiho zákoník",
           "Tapiserie z Bayeux",
           "Kniha z Kellsu"
+        ]
+      },
+      "el": {
+        "titre": "Αρχαία αντικείμενα",
+        "sujets": [
+          "Τα πιόνια του Λιούις",
+          "Ο δίσκος της Νέμπρα",
+          "Η μάσκα του Τουταγχαμών",
+          "Η προτομή της Νεφερτίτης",
+          "Το Λάβαρο του Ουρ",
+          "Το κράνος του Σάτον Χου",
+          "Το κύπελλο του Λυκούργου",
+          "Η Πύλη της Ιστάρ",
+          "Ο λέβητας του Γκούντεστρουπ",
+          "Ο Κώδικας του Χαμουραμπί",
+          "Η ταπισερί της Μπαγιέ",
+          "Το Βιβλίο του Κελς"
         ]
       }
     },
@@ -781,6 +820,24 @@
           "Vitráž",
           "Pointilismus"
         ]
+      },
+      "el": {
+        "titre": "Πώς φτιάχνονταν τα αριστουργήματα",
+        "sujets": [
+          "Τοιχογραφία",
+          "Αυγοτέμπερα",
+          "Λαδομπογιά με διαφάνειες",
+          "Κιαροσκούρο",
+          "Σφουμάτο",
+          "Ίμπαστο",
+          "Γραμμική προοπτική",
+          "Τρομπ-λέιγ",
+          "Φύλλο χρυσού",
+          "Εγκαυστική",
+          "Ξυλογραφία",
+          "Βιτρό",
+          "Πουαντιγισμός"
+        ]
       }
     },
     {
@@ -874,6 +931,13 @@
         "paragraphes": [
           "tohle všechno nezkoumám od nuly. každý večer udělám jednu krátkou lekci v Sophia: dějiny, filozofie, věda, geopolitika, literatura, ekonomie.",
           "píšou je skuteční profesoři a na konci je malý kvíz, takže až budu stát před obrazem, opravdu znám jeho příběh."
+        ]
+      },
+      "el": {
+        "titre": "ένα μάθημα τη νύχτα",
+        "paragraphes": [
+          "δεν τα ψάχνω όλα αυτά από το μηδέν. κάθε βράδυ κάνω ένα μικρό μάθημα στη Sophia: ιστορία, φιλοσοφία, επιστήμη, γεωπολιτική, λογοτεχνία, οικονομικά.",
+          "τα γράφουν πραγματικοί καθηγητές, με ένα μικρό κουίζ στο τέλος, οπότε μπροστά στον πίνακα ξέρω ήδη την ιστορία του."
         ]
       }
     },
@@ -1099,6 +1163,23 @@
           "Moai",
           "Brâncușiho Pták v prostoru"
         ]
+      },
+      "el": {
+        "titre": "Γλυπτά που αξίζει να ξέρεις",
+        "sujets": [
+          "Η Νίκη της Σαμοθράκης",
+          "Η Αφροδίτη της Μήλου",
+          "Η Πιετά",
+          "Ο Στοχαστής",
+          "Ο Δισκοβόλος",
+          "Οι αστοί του Καλαί",
+          "Ο Απόλλωνας και η Δάφνη του Μπερνίνι",
+          "Η Καλυμμένη Παρθένος",
+          "Η μικρή χορεύτρια",
+          "Ο Λαοκόων και οι γιοι του",
+          "Τα Μοάι",
+          "Το Πουλί στο διάστημα του Μπρανκούζι"
+        ]
       }
     },
     {
@@ -1323,6 +1404,23 @@
           "Guggenheimovo muzeum v Bilbau",
           "Muzeum Akropole"
         ]
+      },
+      "el": {
+        "titre": "Τα ίδια τα μουσεία",
+        "sujets": [
+          "Το Λούβρο",
+          "Οι Ουφίτσι",
+          "Το Πράδο",
+          "Το Ερμιτάζ",
+          "Το Ράικσμουσεουμ",
+          "Το Μουσείο ντ'Ορσέ",
+          "Τα Μουσεία του Βατικανού",
+          "Το Μητροπολιτικό Μουσείο Τέχνης",
+          "Η Εθνική Πινακοθήκη",
+          "Τα Δωμάτια των Θαυμάτων",
+          "Το Γκουγκενχάιμ του Μπιλμπάο",
+          "Το Μουσείο της Ακρόπολης"
+        ]
       }
     },
     {
@@ -1378,6 +1476,10 @@
       "cs": {
         "texte": "ulož si to před další výlet do muzea. vyber z tohoto seznamu tři věci a běž je najít naživo.",
         "gras": "NEBO.. projdi kolem nich jako všichni ostatní."
+      },
+      "el": {
+        "texte": "κράτα το πριν από την επόμενη επίσκεψη σε μουσείο. διάλεξε τρία πράγματα από τη λίστα και πήγαινε να τα βρεις από κοντά.",
+        "gras": "Ή.. προσπέρασέ τα όπως όλοι οι άλλοι."
       }
     }
   ]

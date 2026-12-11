@@ -83,6 +83,12 @@ Regarde **toujours** la planche, puis **chaque slide en taille réelle** avec l'
 - **Filtre des concurrentes** : « khan » bloque aussi le suédois « bokhandeln ». Vérifie les sous-chaînes avant de livrer.
 - Dans la liste de la boîte, ne refais que des diaporamas (jamais ses vidéos). Garde son accroche et sa structure, mais pas un seul de ses points : écris les tiens.
 
+**Le gabarit « point » (11/12) : ses « quietly do these 8 things ».** Un point par slide, numéroté (pt-067, 11 slides) :
+- `"type": "couverture", "mise": "point"` : une grande photo, le titre centré dessous (4 lignes au plus).
+- `"type": "point"` : `{ "titre": "01. …", "sous": "ligne grise", "puces": ["…", "…", "…"], "chute": "…" }`, une photo à gauche, trois puces à droite, la chute centrée en bas (2 lignes au plus). Les titres commencent par « 01. », « 02. »… (`npm run livrer` le vérifie) ; un post avec des slides « point » peut monter à 11 slides.
+- La slide Sophia (`"mise": "point"`, même mise en page que la liste) se glisse entre deux points (« this is where i keep number 2 »).
+- Ses posts à 50 lignes grises (pt-069) : titre et ligne grise en une ligne chacun, le numéro compris ; vise 30 caractères au plus en de, hu, fr, it, es, sk, puis mesure avant de livrer.
+
 ## Écrire un original (`posts/<id>.json`)
 
 `posts/pt-001.json` (« habits that make you impossible to bore ») est l'exemple complet. Les ids : `pt-001`, `pt-002`…

@@ -7,10 +7,36 @@
   "accroche": "(4 slides, 26,6 k enregistrements ; légende #emotionalregulation)"
  },
  "titre": {
-  "en": "What a portrait tells you based on how much the face shows"
+  "en": "What a portrait tells you based on how much the face shows",
+  "de": "Was ein Porträt dir verrät, je nachdem, wie viel das Gesicht zeigt",
+  "fr": "Ce qu'un portrait te dit selon ce que le visage montre",
+  "it": "Cosa ti dice un ritratto in base a quanto mostra il volto",
+  "es": "Lo que te dice un retrato según cuánto muestra el rostro",
+  "pt-BR": "O que um retrato conta conforme quanto o rosto mostra",
+  "nl": "Wat een portret je vertelt, afhankelijk van hoeveel het gezicht toont",
+  "pl": "Co mówi portret, zależnie od tego, jak dużo pokazuje twarz",
+  "tr": "Bir portre yüzün ne kadarını gösterdiğine göre sana ne anlatır",
+  "sr": "Šta ti portret govori zavisno od toga koliko lice pokazuje",
+  "hu": "Mit árul el egy portré attól függően, mennyit mutat az arc",
+  "ro": "Ce îți spune un portret, în funcție de cât arată chipul",
+  "lv": "Ko portrets stāsta atkarībā no tā, cik daudz parāda seja",
+  "cs": "Co ti prozradí portrét podle toho, kolik ukazuje tvář"
  },
  "legendes": {
-  "en": "which one feels most like you? 🪞\n#art #paintings #portrait #arthistory #slowliving"
+  "en": "which one feels most like you? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "de": "welches fühlt sich am meisten nach dir an? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "fr": "lequel te ressemble le plus ? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "it": "quale ti somiglia di più? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "es": "¿cuál se parece más a ti? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "pt-BR": "qual combina mais com você? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "nl": "welke voelt het meest als jij? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "pl": "która jest najbardziej jak ty? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "tr": "hangisi sana en çok benziyor? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "sr": "koja te najviše opisuje? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "hu": "melyik érzed leginkább magadénak? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "ro": "care ți se potrivește cel mai mult? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "lv": "kura tev šķiet vistuvākā? 🪞\n#art #paintings #portrait #arthistory #slowliving",
+  "cs": "která se ti hodí nejvíc? 🪞\n#art #paintings #portrait #arthistory #slowliving"
  },
  "musique": {
   "titre": "original sound",
@@ -60,6 +86,45 @@
    },
    "en": {
     "titre": "What a portrait tells you based on {how much the face shows}"
+   },
+   "de": {
+    "titre": "Was ein Porträt dir verrät, je nachdem, {wie viel das Gesicht zeigt}"
+   },
+   "fr": {
+    "titre": "Ce qu'un portrait te dit selon {ce que le visage montre}"
+   },
+   "it": {
+    "titre": "Cosa ti dice un ritratto in base a {quanto mostra il volto}"
+   },
+   "es": {
+    "titre": "Lo que te dice un retrato según {cuánto muestra el rostro}"
+   },
+   "pt-BR": {
+    "titre": "O que um retrato conta conforme {quanto o rosto mostra}"
+   },
+   "nl": {
+    "titre": "Wat een portret je vertelt, afhankelijk van {hoeveel het gezicht toont}"
+   },
+   "pl": {
+    "titre": "Co mówi portret, zależnie od tego, {jak dużo pokazuje twarz}"
+   },
+   "tr": {
+    "titre": "Bir portre {yüzün ne kadarını gösterdiğine} göre sana ne anlatır"
+   },
+   "sr": {
+    "titre": "Šta ti portret govori zavisno od toga {koliko lice pokazuje}"
+   },
+   "hu": {
+    "titre": "Mit árul el egy portré attól függően, {mennyit mutat az arc}"
+   },
+   "ro": {
+    "titre": "Ce îți spune un portret, în funcție de {cât arată chipul}"
+   },
+   "lv": {
+    "titre": "Ko portrets stāsta atkarībā no tā, {cik daudz parāda seja}"
+   },
+   "cs": {
+    "titre": "Co ti prozradí portrét podle toho, {kolik ukazuje tvář}"
    }
   },
   {
@@ -68,6 +133,58 @@
    "en": {
     "titre": "Hardly anything",
     "texte": "Hat low, hands folded, a steady look. Cézanne painted a man sitting very still, and you keep looking anyway."
+   },
+   "de": {
+    "titre": "Kaum etwas",
+    "texte": "Hut tief, Hände gefaltet, ein ruhiger Blick. Cézanne hat einen Mann gemalt, der ganz still sitzt, und du schaust trotzdem weiter hin."
+   },
+   "fr": {
+    "titre": "Presque rien",
+    "texte": "Chapeau bas, mains jointes, un regard stable. Cézanne a peint un homme assis, immobile, et tu continues quand même de regarder."
+   },
+   "it": {
+    "titre": "Quasi niente",
+    "texte": "Cappello calato, mani intrecciate, sguardo fermo. Cézanne ha dipinto un uomo seduto immobile, eppure continui a guardarlo."
+   },
+   "es": {
+    "titre": "Casi nada",
+    "texte": "Sombrero bajo, manos juntas, una mirada firme. Cézanne pintó a un hombre sentado muy quieto, y aun así sigues mirando."
+   },
+   "pt-BR": {
+    "titre": "Quase nada",
+    "texte": "Chapéu baixo, mãos juntas, olhar firme. Cézanne pintou um homem sentado bem imóvel, e mesmo assim você continua olhando."
+   },
+   "nl": {
+    "titre": "Bijna niets",
+    "texte": "Hoed laag, handen gevouwen, een rustige blik. Cézanne schilderde een man die doodstil zit, en toch blijf je kijken."
+   },
+   "pl": {
+    "titre": "Prawie nic",
+    "texte": "Kapelusz nisko, dłonie złożone, spokojne spojrzenie. Cézanne namalował mężczyznę siedzącego w bezruchu, a i tak nie możesz przestać patrzeć."
+   },
+   "tr": {
+    "titre": "Neredeyse hiçbir şey",
+    "texte": "Şapka aşağıda, eller kenetli, sakin bir bakış. Cézanne kıpırtısız oturan bir adam resmetti ve yine de bakmaya devam ediyorsun."
+   },
+   "sr": {
+    "titre": "Skoro ništa",
+    "texte": "Šešir nisko, ruke sklopljene, miran pogled. Cézanne je naslikao čoveka koji sedi sasvim nepomično, a ti ipak nastavljaš da gledaš."
+   },
+   "hu": {
+    "titre": "Alig valamit",
+    "texte": "Lehajtott kalap, összekulcsolt kéz, nyugodt tekintet. Cézanne egy mozdulatlanul ülő férfit festett, és te mégis csak nézed."
+   },
+   "ro": {
+    "titre": "Aproape nimic",
+    "texte": "Pălărie lăsată pe frunte, mâini împreunate, privire fermă. Cézanne a pictat un om care stă nemișcat, iar tu tot te uiți."
+   },
+   "lv": {
+    "titre": "Gandrīz neko",
+    "texte": "Cepure zemu, rokas sakrustotas, mierīgs skatiens. Sezāns gleznoja vīrieti, kas sēž pavisam nekustīgi, un tu tāpat skaties."
+   },
+   "cs": {
+    "titre": "Skoro nic",
+    "texte": "Klobouk nízko, ruce sepjaté, klidný pohled. Cézanne namaloval muže, který sedí naprosto nehybně, a ty se stejně díváš dál."
    }
   },
   {
@@ -76,6 +193,58 @@
    "en": {
     "titre": "A little, slowly",
     "texte": "Her head tilts onto her hand and her eyes stay quiet. Modigliani left her face almost still. I learned to look again one painting at a time, on Artura."
+   },
+   "de": {
+    "titre": "Ein bisschen, langsam",
+    "texte": "Ihr Kopf neigt sich auf die Hand, ihre Augen bleiben ruhig. Modigliani hat ihr Gesicht fast regungslos gelassen. Ich habe gelernt, wieder hinzusehen, Gemälde für Gemälde, auf Artura."
+   },
+   "fr": {
+    "titre": "Un peu, doucement",
+    "texte": "Sa tête penche sur sa main et ses yeux restent calmes. Modigliani a laissé son visage presque figé. J'ai appris à regarder à nouveau, un tableau à la fois, sur Artura."
+   },
+   "it": {
+    "titre": "Un po', piano piano",
+    "texte": "La testa si appoggia alla mano e gli occhi restano quieti. Modigliani ha lasciato il suo volto quasi fermo. Ho imparato a guardare di nuovo, un quadro alla volta, su Artura."
+   },
+   "es": {
+    "titre": "Un poco, despacio",
+    "texte": "Su cabeza se inclina sobre la mano y sus ojos siguen tranquilos. Modigliani dejó su rostro casi quieto. Aprendí a volver a mirar, un cuadro a la vez, en Artura."
+   },
+   "pt-BR": {
+    "titre": "Um pouco, devagar",
+    "texte": "A cabeça se inclina sobre a mão e o olhar fica calmo. Modigliani deixou o rosto dela quase imóvel. Aprendi a olhar de novo, uma pintura por vez, no app Artura."
+   },
+   "nl": {
+    "titre": "Een beetje, langzaam",
+    "texte": "Haar hoofd leunt op haar hand en haar ogen blijven rustig. Modigliani liet haar gezicht bijna stil. Ik leerde opnieuw kijken, schilderij voor schilderij, in de app Artura."
+   },
+   "pl": {
+    "titre": "Trochę, powoli",
+    "texte": "Głowa opiera się na dłoni, a oczy pozostają spokojne. Modigliani zostawił jej twarz niemal nieruchomą. Patrzenia uczę się na nowo, obraz po obrazie, w aplikacji Artura."
+   },
+   "tr": {
+    "titre": "Biraz, yavaşça",
+    "texte": "Başı eline yaslanıyor, gözleri sakin kalıyor. Modigliani yüzünü neredeyse durgun bıraktı. Yeniden bakmayı, her seferinde tek bir tabloyla, Artura uygulamasında öğrendim."
+   },
+   "sr": {
+    "titre": "Malo, polako",
+    "texte": "Glava joj se naginje na šaku, a oči ostaju mirne. Modigliani joj je lice ostavio gotovo nepomično. Ponovo učim da gledam, jednu sliku po jednu, u aplikaciji Artura."
+   },
+   "hu": {
+    "titre": "Egy kicsit, lassan",
+    "texte": "A feje a kezére billen, a tekintete csendes marad. Modigliani szinte mozdulatlanul hagyta az arcát. Az Artura alkalmazásban tanultam meg újra nézni, egyszerre egy festményt."
+   },
+   "ro": {
+    "titre": "Puțin, încet",
+    "texte": "Capul i se sprijină în mână, iar ochii rămân liniștiți. Modigliani i-a lăsat chipul aproape nemișcat. Am învățat să privesc din nou, câte un tablou pe rând, în aplicația Artura."
+   },
+   "lv": {
+    "titre": "Mazliet, lēnām",
+    "texte": "Viņas galva noliecas uz rokas, un acis paliek mierīgas. Modiljāni atstāja viņas seju gandrīz nekustīgu. Es iemācījos skatīties no jauna, vienu gleznu pēc otras, lietotnē Artura."
+   },
+   "cs": {
+    "titre": "Trochu, pomalu",
+    "texte": "Hlava se jí opírá o ruku a oči zůstávají tiché. Modigliani nechal její tvář skoro nehybnou. V aplikaci Artura se učím dívat znovu, obraz po obrazu."
    }
   },
   {
@@ -84,6 +253,58 @@
    "en": {
     "titre": "Most of it in shadow",
     "texte": "Aristotle rests a hand on a bust of Homer, and Rembrandt keeps his face in the dark. You have to look twice."
+   },
+   "de": {
+    "titre": "Das meiste im Schatten",
+    "texte": "Aristoteles legt eine Hand auf eine Büste Homers, und Rembrandt hält sein Gesicht im Dunkeln. Du musst zweimal hinschauen."
+   },
+   "fr": {
+    "titre": "Presque tout dans l'ombre",
+    "texte": "Aristote pose une main sur un buste d'Homère, et Rembrandt garde son visage dans le noir. Il faut regarder deux fois."
+   },
+   "it": {
+    "titre": "Quasi tutto in ombra",
+    "texte": "Aristotele posa una mano sul busto di Omero, e Rembrandt tiene il volto nel buio. Devi guardare due volte."
+   },
+   "es": {
+    "titre": "Casi todo en sombra",
+    "texte": "Aristóteles apoya una mano en un busto de Homero, y Rembrandt mantiene su rostro a oscuras. Tienes que mirar dos veces."
+   },
+   "pt-BR": {
+    "titre": "Quase tudo na sombra",
+    "texte": "Aristóteles apoia a mão no busto de Homero, e Rembrandt mantém o rosto no escuro. É preciso olhar duas vezes."
+   },
+   "nl": {
+    "titre": "Het meeste in schaduw",
+    "texte": "Aristoteles legt een hand op een buste van Homerus, en Rembrandt houdt zijn gezicht in het donker. Je moet twee keer kijken."
+   },
+   "pl": {
+    "titre": "Większość w cieniu",
+    "texte": "Arystoteles opiera dłoń na popiersiu Homera, a Rembrandt trzyma twarz w ciemności. Trzeba spojrzeć dwa razy."
+   },
+   "tr": {
+    "titre": "Çoğu gölgede",
+    "texte": "Aristoteles elini Homeros'un büstüne koyuyor, Rembrandt ise yüzünü karanlıkta tutuyor. İki kez bakman gerekiyor."
+   },
+   "sr": {
+    "titre": "Većina u senci",
+    "texte": "Aristotel stavlja ruku na bistu Homera, a Rembrandt drži lice u mraku. Moraš da pogledaš dvaput."
+   },
+   "hu": {
+    "titre": "Nagyrészt árnyékban",
+    "texte": "Arisztotelész egy Homérosz-mellszoborra teszi a kezét, Rembrandt pedig sötétben tartja az arcát. Kétszer kell ránézned."
+   },
+   "ro": {
+    "titre": "Cea mai mare parte în umbră",
+    "texte": "Aristotel își sprijină mâna pe bustul lui Homer, iar Rembrandt își ține chipul în întuneric. Trebuie să te uiți de două ori."
+   },
+   "lv": {
+    "titre": "Lielākoties ēnā",
+    "texte": "Aristotelis atbalsta roku uz Homēra krūšutēla, bet Rembrants savu seju tur tumsā. Jāpaskatās divreiz."
+   },
+   "cs": {
+    "titre": "Většina ve stínu",
+    "texte": "Aristoteles klade ruku na Homérovu bustu a Rembrandt drží svou tvář ve tmě. Musíš se podívat dvakrát."
    }
   }
  ]

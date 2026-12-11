@@ -48,6 +48,12 @@ export function PageVendredi({ maintenant }: { maintenant?: Date }) {
   const [filtre, setFiltre] = React.useState<FiltreVendredi>("a_voir");
   const [message, setMessage] = React.useState<string | null>(null);
   const rafraichir = () => void qc.invalidateQueries({ queryKey: ["vendredi", lundi] });
+  // 11/12 (Max) : « quand je clique, ça doit se mettre en noir direct » : la carte change tout de suite, sans relire la liste.
+  const patcher = (id: string, max: DecisionVendredi | null) => {
+    void qc.cancelQueries({ queryKey: ["vendredi", lundi] });
+    qc.setQueryData<LigneVendredi[]>(["vendredi", lundi], (old) =>
+      old?.map((x) => (x.id === id ? { ...x, decision_max: max, decision_finale: max ?? x.decision_proposee } : x)));
+  };
   const calcul = useMutation({
     mutationFn: () => calculerVendredi(lundi),
     onSuccess: (r) => {
@@ -107,7 +113,7 @@ export function PageVendredi({ maintenant }: { maintenant?: Date }) {
         <p className="text-sm text-muted-foreground">Pas encore calculé cette semaine (vendredi matin, ou « Recalculer »).</p>
       )}
       <div className="space-y-2">
-        {montres.map((l) => <LigneVendrediCarte key={l.id} l={l} onChange={rafraichir} />)}
+        {montres.map((l) => <LigneVendrediCarte key={l.id} l={l} onChange={rafraichir} onPatch={patcher} />)}
       </div>
     </section>
   );
@@ -121,16 +127,26 @@ const LIBELLE_SIGNAL: Record<string, string> = {
   contestation: "Contestation de paie ouverte",
 };
 
-function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () => void }) {
+function LigneVendrediCarte({ l, onChange, onPatch }: {
+  l: LigneVendredi;
+  onChange: () => void;
+  onPatch: (id: string, max: DecisionVendredi | null) => void;
+}) {
   const [erreur, setErreur] = React.useState<string | null>(null);
   const decider = useMutation({
     mutationFn: (d: DecisionVendredi | null) => deciderVendredi(l.id, d, null),
-    onSuccess: () => {
-      setErreur(null);
+    onSuccess: () => setErreur(null),
+    // Refusé par la base : on relit la liste pour remettre le vrai choix.
+    onError: (e: Error) => {
+      setErreur(e.message);
       onChange();
     },
-    onError: (e: Error) => setErreur(e.message),
   });
+  const choisir = (d: DecisionVendredi) => {
+    const max = d === l.decision_proposee || (!l.executable && l.decision_max === d) ? null : d;
+    onPatch(l.id, max);
+    decider.mutate(max);
+  };
   const preuve = resumePreuve(l.preuve);
   const derniers = (l.donnees.derniers ?? []).slice(0, 4).map((p) => p.vues).join(", ");
   // 11/12 (Max) : un STOP du posteur ne se change pas.
@@ -196,8 +212,7 @@ function LigneVendrediCarte({ l, onChange }: { l: LigneVendredi; onChange: () =>
                 key={d}
                 size="sm"
                 variant={l.decision_finale === d ? "default" : "outline"}
-                disabled={decider.isPending}
-                onClick={() => decider.mutate(d === l.decision_proposee || (!l.executable && l.decision_max === d) ? null : d)}
+                onClick={() => choisir(d)}
               >
                 {LIBELLE_DECISION[d]}
               </Button>

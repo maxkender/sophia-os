@@ -188,7 +188,7 @@
    },
    "lv": {
     "nom": "sēņošana",
-    "accroche": "meža pastaiga ar _dārgumu meklējumiem_",
+    "accroche": "meža pastaiga ar _dārgumu medībām_",
     "colonne": [
      "pamanīt vienu sēni starp tūkstošiem lapu ir meklējums, kam adhd smadzenes pieķeras, un katrs atradums ir maza balva"
     ],
@@ -243,11 +243,11 @@
     "chute": "eggs, salad and berries: guess first"
    },
    "bg": {
-    "nom": "разчети чинията",
+    "nom": "разчети чинията си",
     "accroche": "_пъзел_, който е _на_ масата ти",
     "colonne": [
-     "да познаваш протеина, въглехидратите и мазнините в ястие е пристрастяваща игра за зает мозък",
-     "сканирам чиниите си с приложението calyra и проверявам предположението си"
+     "да познаваш протеина, въглехидратите и мазнините в едно ястие е странно пристрастяваща игра за зает мозък, и имаш рунд при всяко хранене",
+     "сканирам чиниите си с приложението calyra и проверявам предположението си, това стана любимата ми игра"
     ],
     "chute": "яйца, салата и горски плодове: първо познай"
    },
@@ -270,11 +270,11 @@
     "chute": "eier, salat und beeren: rate zuerst"
    },
    "el": {
-    "nom": "αποκωδικοποίησε το πιάτο",
+    "nom": "αποκωδικοποίησε το πιάτο σου",
     "accroche": "ένα _παζλ_ που είναι _πάνω_ στο τραπέζι σου",
     "colonne": [
-     "το να μαντεύεις πρωτεΐνη, υδατάνθρακες και λίπος σε ένα γεύμα είναι εθιστικό παιχνίδι για έναν πολυάσχολο εγκέφαλο",
-     "σκανάρω τα πιάτα μου με την εφαρμογή calyra και ελέγχω την εικασία μου"
+     "το να μαντεύεις την πρωτεΐνη, τους υδατάνθρακες και το λίπος ενός γεύματος είναι ένα παράξενα εθιστικό παιχνίδι για έναν πολυάσχολο εγκέφαλο, και παίζεις κάθε γεύμα",
+     "σκανάρω τα πιάτα μου με την εφαρμογή calyra και ελέγχω την εικασία μου, έγινε το αγαπημένο μου παιχνίδι"
     ],
     "chute": "αυγά, σαλάτα και μούρα: μάντεψε πρώτα"
    },
@@ -297,11 +297,11 @@
     "chute": "œufs, salade et fruits rouges : devine d'abord"
    },
    "hu": {
-    "nom": "fejtsd meg a tányért",
+    "nom": "fejtsd meg a tányérod",
     "accroche": "egy _rejtvény_, ami ott van az _asztalodon_",
     "colonne": [
-     "egy étel fehérje-, szénhidrát- és zsírtartalmát megtippelni függőséget okozó játék a pörgő agynak",
-     "a calyra alkalmazással beszkennelem a tányérom, és ellenőrzöm a tippem"
+     "egy étel fehérje-, szénhidrát- és zsírtartalmát megtippelni furcsán függőséget okozó játék a pörgő agynak, és minden étkezésnél kapsz egy kört",
+     "a calyra alkalmazással beszkennelem a tányérjaimat, és ellenőrzöm a tippemet, a kedvenc játékommá vált"
     ],
     "chute": "tojás, saláta és bogyós gyümölcs: előbb tippelj"
    },
@@ -553,7 +553,7 @@
     "accroche": "egy _rejtett_ részlet egy _kincsvadászat_",
     "colonne": [
      "a régi festmények tele vannak apró megtalálnivalókkal, egy kutya, egy tükör, egy szimbólum, és egyet megtalálni győzelemérzés",
-     "_pro tip_: az artura alkalmazást használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
+     "_pro tip_: az arturát használom, napi egy műalkotás a történetével, ráközelítve a részletekre, amiket kihagynál"
     ],
     "chute": "öt perc, egy festmény, találj három részletet"
    },
@@ -568,10 +568,10 @@
    },
    "lv": {
     "nom": "detaļu meklēšana gleznās",
-    "accroche": "_slēpta_ detaļa ir _dārgumu meklējumi_",
+    "accroche": "_slēpta_ detaļa ir _dārgumu medības_",
     "colonne": [
      "vecās gleznās ir pilns ar sīkumiem, ko atrast, suns, spogulis, simbols, un katrs atradums jūtas kā uzvara",
-     "_padoms_: lietoju artura, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
+     "_padoms_: lietoju arturu, katru dienu viens mākslas darbs ar savu stāstu, pietuvinot detaļas, ko citādi palaistu garām"
     ],
     "chute": "piecas minūtes, viena glezna, atrodi trīs detaļas"
    },

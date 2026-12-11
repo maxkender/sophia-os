@@ -18,6 +18,7 @@ import {
   historique,
   LIEN_PAGE,
   lireSeuils,
+  partVentreMou,
   lundiDe,
   type PreuveApify,
   preuveDepuisApify,
@@ -116,7 +117,9 @@ async function calculer(supabase: Supabase, o: { lundi: string; popups: boolean;
   const entrees = lu.entrees;
   bilan.comptes = entrees.length;
   const { data: sReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_seuils").maybeSingle();
-  const seuils = lireSeuils(sReg?.valeur);
+  const seuilsLus = lireSeuils(sReg?.valeur);
+  // 11/12 (Max) : « pas sûr » = les 35 % les plus faibles des comptes qui postent (hors inactifs), recalculé ici.
+  const seuils = { ...seuilsLus, ventre_mou_part: partVentreMou(entrees, seuilsLus) };
   // 08/12 (Max) : la règle de rentabilité (1010) ; sans réglage, elle ne s'applique pas.
   const { data: rReg } = await supabase.from("reglages").select("valeur").eq("cle", "vendredi_rentabilite").maybeSingle();
   const rentabilite = lireRentabilite(rReg?.valeur);

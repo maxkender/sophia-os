@@ -109,11 +109,17 @@ export interface Seuils {
   viral_vues: number;
   /** 05/12 (Max) : en dessous de ce nombre de posts bas d'affilée, le shadowban est ponctuel. */
   ponctuel_posts: number;
+  /**
+   * 11/12 (Max) : « les pas sûr c'est tous ceux qui sont vraiment dans un ventre mou (les 30/40 % les plus faibles) ».
+   * La part des comptes qui postent (au moins ventre_mou_posts_min posts en 28 j) qui tombent en « pas sûr » :
+   * le seuil ventre_mou_part est recalculé à chaque calcul sur la population (voir partVentreMou). Entre 0 et 1.
+   */
+  ventre_mou_quantile: number;
 }
 
 export const SEUILS_DEFAUT: Seuils = {
   shadowban_vues: 100, fidele_semaines: 2, ventre_mou_part: 0.5, ventre_mou_posts_min: 5,
-  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6,
+  moyenne_haute: 300, viral_vues: 1000, ponctuel_posts: 6, ventre_mou_quantile: 0.35,
 };
 
 /**
@@ -233,7 +239,26 @@ export function lireSeuils(v: unknown): Seuils {
     shadowban_vues: n("shadowban_vues"), fidele_semaines: n("fidele_semaines"), ventre_mou_part: n("ventre_mou_part"),
     ventre_mou_posts_min: n("ventre_mou_posts_min"), moyenne_haute: n("moyenne_haute"), viral_vues: n("viral_vues"),
     ponctuel_posts: n("ponctuel_posts"),
+    ventre_mou_quantile: Number(o.ventre_mou_quantile) > 0 && Number(o.ventre_mou_quantile) < 1
+      ? Number(o.ventre_mou_quantile) : SEUILS_DEFAUT.ventre_mou_quantile,
   };
+}
+
+/**
+ * 11/12 (Max) : le ventre mou n'est plus un ratio fixe mais les ventre_mou_quantile (35 %) plus faibles des comptes
+ * qui postent, mesurés par médiane 28 j / médiane de référence. Rend le ratio à passer en ventre_mou_part :
+ * un compte est « pas sûr » si med28 < ratio × med_ref. Sans population, le ratio fixe du réglage reste.
+ */
+export function partVentreMou(
+  entrees: Pick<EntreeVendredi, "n28" | "med28" | "med_ref">[],
+  s: Seuils,
+): number {
+  const ratios = entrees
+    .filter((e) => e.n28 >= s.ventre_mou_posts_min && e.med28 !== null && !!e.med_ref && e.med_ref > 0)
+    .map((e) => (e.med28 as number) / (e.med_ref as number))
+    .sort((a, b) => a - b);
+  if (ratios.length < 10) return s.ventre_mou_part;
+  return ratios[Math.min(ratios.length - 1, Math.floor(s.ventre_mou_quantile * ratios.length))]!;
 }
 
 /**

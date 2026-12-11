@@ -13,6 +13,7 @@ import {
   estSamedi18h,
   lireRentabilite,
   lireSeuils,
+  partVentreMou,
   lundiDe,
   pasRentable,
   preuveDepuisApify,
@@ -321,4 +322,15 @@ Deno.test("rentabilité : le shadowban et le zéro post passent avant ; Upwork s
   const us = classerCompte(cher({ pays: "US" }), null, { lundi: LUNDI, rentabilite: RENTAB });
   assert(us.drapeaux.includes("us") && us.drapeaux.includes("rentabilite"));
   assertEquals(pasRentable(cher(), RENTAB, LUNDI)?.startsWith("Pas rentable"), true);
+});
+
+Deno.test("partVentreMou : le seuil isole les 35 % les plus faibles des comptes qui postent", () => {
+  const s = lireSeuils({ ventre_mou_quantile: 0.35 });
+  const entrees = Array.from({ length: 20 }, (_, i) => ({ n28: 10, med28: (i + 1) * 10, med_ref: 100 }));
+  entrees.push({ n28: 1, med28: 1, med_ref: 100 }); // trop peu de posts : hors population
+  const part = partVentreMou(entrees, s);
+  const sous = entrees.filter((e) => e.n28 >= 5 && e.med28 < part * e.med_ref).length;
+  assertEquals(sous, 7);
+  // Trop peu de comptes : le ratio fixe reste.
+  assertEquals(partVentreMou(entrees.slice(0, 5), s), s.ventre_mou_part);
 });

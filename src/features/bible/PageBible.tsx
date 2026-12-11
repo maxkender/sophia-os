@@ -30,6 +30,7 @@ import { ArrowLeft, ArrowRight, BadgeCheck, Check, ChevronDown, ChevronRight, Gi
 
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Button } from "@/components/ui/button";
+import { listerReserveLabels } from "@/features/moteur/api";
 import { cn } from "@/lib/utils";
 
 import { lancerRelevesModeles, lireLabelsCentPodz, lireModelesPodz } from "./api";
@@ -50,7 +51,7 @@ import { DialogueCompteModele, DialogueModeles } from "./ModelesPodz";
 import { BarrePliage } from "./Pli";
 import { usePliage } from "./pliage";
 import { PanneauSujets } from "./PanneauSujets";
-import { chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, sansApercu } from "./propositions";
+import { type BesoinLabel, chargerApercus, deciderProposition, lirePropositions, LOT_APERCUS, passerDansLaBible, type Proposition, sansApercu } from "./propositions";
 import { compterSources, lireSources, rangerSources, regleDeLaVue, REGLES_DEFAUT, sectionDuLabel, sourcesParHandle } from "./sources";
 import { couleurSection, PASTILLE_A_CREER, PASTILLE_PODZ } from "./teintes";
 import { type ActionsTuile, TuileCompte } from "./TuileCompte";
@@ -77,6 +78,9 @@ export function PageBible() {
     refetchInterval: (q) => (q.state.data?.sources.some((s) => s.neuve) ? 10_000 : q.state.data?.file.enCours ? 20_000 : false),
   });
   const propositions = useQuery({ queryKey: ["bible", "propositions"], queryFn: lirePropositions });
+  // 11/12 : la réserve de chaque label (demande, jours de réserve), pour ranger les propositions du label le plus en
+  // manque au moins en manque. Hors de la clé « bible » : une décision sur une carte ne la relit pas.
+  const reserves = useQuery({ queryKey: ["bible-reserves-labels"], queryFn: () => listerReserveLabels(), staleTime: 5 * 60_000 });
   // Les podz actifs et leurs comptes modèles : hors de la clé « bible » (une action sur un compte ne les relit pas),
   // sous « pods » (un compte modèle changé ici relit aussi la page des podz).
   const modeles = useQuery({ queryKey: CLE_MODELES, queryFn: lireModelesPodz, staleTime: 60_000 });
@@ -149,6 +153,40 @@ export function PageBible() {
   // L'onglet d'un compte avant l'import ; `null` : sa source existe, il se lit dans les onglets des sources. 0996 : un
   // compte déjà compte modèle du podz de son label (100 % podz) n'a plus rien à importer non plus.
   const etapeDe = (c: CompteBible) => (estModeleDe(c.handle, podzDeCarte(carteDe(c))) ? null : etapeAvantImport(c, carteDe(c), sourceParHandle.get(c.handle)));
+
+  // 11/12 : le besoin de chaque label, pour l'onglet « Propositions » rangé par label. Les sources actives (hors essai
+  // raté), les comptes de la Bible déjà en route vers lui, et sa réserve (demande, jours).
+  const besoins = React.useMemo(() => {
+    if (vue !== "propositions") return new Map<string, BesoinLabel>();
+    const sourcesActives = new Map<string, number>();
+    if (donnees.data) {
+      for (const src of sources) {
+        if (!src.actif || src.etape === "essai_rate") continue;
+        for (const l of src.labels) sourcesActives.set(l.id, (sourcesActives.get(l.id) ?? 0) + 1);
+      }
+    }
+    const enRoute = new Map<string, number>();
+    for (const c of liste) {
+      const labelId = carteDe(c)?.label_id;
+      if (c.supprime_at || !labelId || !etapeDe(c)) continue;
+      enRoute.set(labelId, (enRoute.get(labelId) ?? 0) + 1);
+    }
+    const m = new Map<string, BesoinLabel>();
+    const ids = new Set([...(reserves.data ?? []).map((r) => r.label_id), ...sourcesActives.keys(), ...enRoute.keys()]);
+    const reserveDe = new Map((reserves.data ?? []).map((r) => [r.label_id, r]));
+    for (const id of ids) {
+      const r = reserveDe.get(id);
+      m.set(id, {
+        demandeJour: r?.demande_jour ?? 0,
+        reserveJours: r?.reserve_jours ?? null,
+        sources: donnees.data ? sourcesActives.get(id) ?? 0 : null,
+        enRoute: enRoute.get(id) ?? 0,
+      });
+    }
+    return m;
+    // carteDe / etapeDe se recalculent à chaque rendu : leurs vraies dépendances sont listées ici.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [vue, reserves.data, donnees.data, sources, liste, carteParId, sourceParHandle, labelsCentPodz, podzActifs]);
 
   // Les labels à podzer validés : jamais importés, rangés avec leurs comptes dans « Mise à jour hebdo » (catégorie Podz).
   const blocsPodz = toutes.filter(estPodzValide);
@@ -338,6 +376,35 @@ export function PageBible() {
       setOccupes((s) => { const x = new Set(s); x.delete(p.id); return x; });
     }
   };
+  // Défaire un refus : la carte reprend son statut d'avant (« plus tard » ou à décider).
+  const statutAvant = (p: Proposition): "plus_tard" | "propose" => (p.statut === "plus_tard" ? "plus_tard" : "propose");
+  // 11/12 : toutes les cartes d'un label refusées d'un coup, avec la même raison (une à une côté base, une seule relecture).
+  const refuserLot = async (ps: Proposition[], raison: string) => {
+    if (ps.length === 0) return;
+    setErreur(null);
+    setInfo(null);
+    const ids = ps.map((p) => p.id);
+    setOccupes((s) => new Set([...s, ...ids]));
+    const faites: Proposition[] = [];
+    try {
+      for (const p of ps) {
+        await deciderProposition(p.id, "refuse", raison);
+        faites.push(p);
+      }
+    } catch (e) {
+      setErreur(`${faites.length} sur ${ps.length} refusées, puis : ${(e as Error).message}`);
+    } finally {
+      setOccupes((s) => { const x = new Set(s); for (const id of ids) x.delete(id); return x; });
+      await qc.invalidateQueries({ queryKey: ["bible", "propositions"] });
+    }
+    if (faites.length === 0) return;
+    const n = faites.length;
+    setInfo(`${n} proposition${n > 1 ? "s" : ""} refusée${n > 1 ? "s" : ""} : « ${raison} ».`, async () => {
+      for (const p of faites) await deciderProposition(p.id, statutAvant(p));
+      await qc.invalidateQueries({ queryKey: ["bible", "propositions"] });
+      return `${n} proposition${n > 1 ? "s" : ""} de retour dans « Propositions ».`;
+    });
+  };
   // La proposition entre dans la Bible. `carte` absent : sous le label que l'agent proposait ; donné : le bloc choisi.
   const passer = (p: Proposition, etape: "a_importer" | "prochain_batch", carte?: CarteLabel | null) => surProposition(p, async () => {
     const r = await passerDansLaBible(p.id, etape, carte);
@@ -349,7 +416,18 @@ export function PageBible() {
     // « À importer » : un clic, et TOUJOURS sans label (7/12, Max) ; le label se choisit ensuite dans la Bible.
     // « Prochain batch » : on choisit (ou on crée) d'abord le label, pour qu'il parte prêt.
     onPasser: (p, etape) => { if (etape === "prochain_batch") setPropositionARanger(p); else void passer(p, etape, null); },
-    onDecider: (p, statut, raison) => void surProposition(p, () => deciderProposition(p.id, statut, raison)),
+    onDecider: (p, statut, raison) => void surProposition(p, async () => {
+      await deciderProposition(p.id, statut, raison);
+      // 11/12 : refuser se fait maintenant en un clic ; la phrase le confirme, et « Annuler » remet la carte à décider.
+      if (statut === "refuse") {
+        setInfo(`@${p.handle} refusé : « ${raison ?? ""} ».`, async () => {
+          await deciderProposition(p.id, statutAvant(p));
+          await qc.invalidateQueries({ queryKey: ["bible", "propositions"] });
+          return `@${p.handle} est de retour dans « Propositions ».`;
+        });
+      }
+    }),
+    onRefuserLot: (ps, raison) => void refuserLot(ps, raison),
   };
   const validerLabel = async (carte: CarteLabel) => {
     const app = SECTIONS.find((s) => s.cle === carte.section)?.libelle ?? carte.section;
@@ -548,6 +626,7 @@ export function PageBible() {
             recherche={recherche}
             section={section}
             sectionDe={(labelId) => sectionDuLabel(labelId, toutes, donnees.data?.labels ?? [])}
+            besoins={besoins}
             handlesBible={new Set(liste.filter((c) => !c.supprime_at).map((c) => c.handle))}
             actions={actionsProposition}
             occupes={occupes}

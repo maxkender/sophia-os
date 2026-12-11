@@ -38,6 +38,9 @@ const modeles = vi.hoisted(() => ({
   lancerRelevesModeles: vi.fn(async () => {}),
 }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...modeles }));
+// 11/12 : la réserve des labels (« Propositions » rangées par label) : aucune, sauf dans les tests qui la montrent.
+const moteur = vi.hoisted(() => ({ listerReserveLabels: vi.fn(async (): Promise<unknown[]> => []) }));
+vi.mock("@/features/moteur/api", async (orig) => ({ ...(await orig<typeof import("@/features/moteur/api")>()), ...moteur }));
 
 import { appsDe, compterEtapes, declarerApplications, handlesDuTexte, ranger, REMARQUE_UGC, SECTIONS, vuesCourtes } from "./moodboard";
 import { DialogueAjout } from "./DialoguesBible";
@@ -86,6 +89,11 @@ function dansMenu(el: HTMLElement, nom: string | RegExp): HTMLElement {
   if (bouton.getAttribute("aria-expanded") !== "true") fireEvent.click(bouton);
   return within(bouton.parentElement!).getByRole("menuitem", { name: nom });
 }
+/**
+ * Attendre qu'une fenêtre soit fermée : tant qu'elle se ferme, le reste de la page est caché aux rôles d'accessibilité
+ * (le test cliquait parfois une tuile trop tôt).
+ */
+const fenetreFermee = () => waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
 /** Un onglet de sortie (Essai raté, Arrêtées, Corbeille), dans le menu « Sorties ». */
 const sortie = (nom: RegExp): HTMLElement => dansMenu(screen.getByRole("tablist").parentElement!, nom);
 
@@ -150,6 +158,8 @@ describe("page Bible", () => {
     ]);
     rendre();
     fireEvent.click(await screen.findByRole("tab", { name: /Propositions 3/ }));
+    // Par label par défaut (11/12) ; les cadres des sujets sont dans le rangement « Par jour ».
+    fireEvent.click(await screen.findByRole("button", { name: "Par jour" }));
     const cadre = await waitFor(() => {
       const c = document.querySelector<HTMLElement>('[data-cadre-sujet="S1"]');
       if (!c) throw new Error("pas encore de cadre");
@@ -181,6 +191,7 @@ describe("page Bible", () => {
     fireEvent.click(screen.getByRole("tab", { name: /Propositions/ }));
     expect(screen.getByTestId("regle-etape")).toHaveTextContent("l'agent éclaireur trouve chaque jour");
     expect(await screen.findByTestId("propositions-en-bref")).toHaveTextContent("3 propositions à décider, 1 mise à plus tard.");
+    fireEvent.click(screen.getByRole("button", { name: "Par jour" }));
     // Un jour par section, le plus récent d'abord ; dans un jour, le meilleur score d'abord.
     const jours = [...document.querySelectorAll("[data-jour]")] as HTMLElement[];
     expect(jours.map((j) => j.dataset.jour)).toEqual(["2026-11-19", "2026-11-15"]);
@@ -211,12 +222,14 @@ describe("page Bible", () => {
     fireEvent.change(screen.getByLabelText("Label"), { target: { value: "k3" } });
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p3", "prochain_batch", expect.objectContaining({ id: "k3", label_id: "L1" })));
+    await fenetreFermee();
     fireEvent.click(within(deCote).getByRole("button", { name: "Remettre à décider" }));
     await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p3", "propose", undefined));
 
-    // Refuser demande la raison : l'agent la relit.
+    // Refuser demande la raison : l'agent la relit. Une raison qui n'est pas dans la liste s'écrit (« Autre raison… »).
     const demander = vi.spyOn(window, "prompt").mockReturnValue("trop de citations");
     fireEvent.click(within(tuile).getByRole("button", { name: "Refuser" }));
+    fireEvent.click(within(tuile).getByRole("menuitem", { name: "Autre raison…" }));
     await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("p1", "refuse", "trop de citations"));
     demander.mockRestore();
 
@@ -379,6 +392,69 @@ describe("page Bible", () => {
     );
   });
 
+  it("« Propositions » par label (11/12) : le label le plus en manque d'abord, son besoin, les meilleures cartes ; refuser en un clic, une carte ou tout le label, et annuler", async () => {
+    const SOPHIA = "00000000-0000-4000-8000-000000000001";
+    api.lireComptes.mockResolvedValue([]);
+    src.lireSources.mockResolvedValue(donnees(
+      [source({ id: "s1", handle: "h1", labels: [{ id: "L7", nom: "History" }] }), source({ id: "s2", handle: "h2", labels: [{ id: "L7", nom: "History" }] }),
+        source({ id: "s3", handle: "h3", labels: [{ id: "L7", nom: "History" }] }), source({ id: "s4", handle: "h4", labels: [{ id: "L7", nom: "History" }], actif: false, etape: "arretees" })],
+      { labels: [
+        { id: "L1", nom: "smart_girl", style_theme: null, application_id: SOPHIA, apps: [SOPHIA] },
+        { id: "L7", nom: "History", style_theme: null, application_id: SOPHIA, apps: [SOPHIA] },
+      ] },
+    ));
+    moteur.listerReserveLabels.mockResolvedValue([
+      { label_id: "L1", nom: "smart_girl", slug: "smart_girl", application_id: SOPHIA, contenus_prets: 20, passages_restants: 136, comptes: 8, demande_jour: 40, reserve_jours: 3.4 },
+      { label_id: "L7", nom: "History", slug: "history", application_id: SOPHIA, contenus_prets: 900, passages_restants: 300, comptes: 2, demande_jour: 10, reserve_jours: 30 },
+    ]);
+    prop.lirePropositions.mockResolvedValue([
+      proposition({ id: "h1", handle: "pour.history", sorte: "label", labelId: "L7", labelNom: "History", concept: null, score: 95 }),
+      ...[70, 88, 60, 75, 81].map((score, i) => proposition({ id: `s${i}`, handle: `smart.${score}`, sorte: "label", labelId: "L1", labelNom: "smart_girl", concept: null, score })),
+      proposition({ id: "c1", handle: "un.concept", score: 99 }),
+    ]);
+    prop.deciderProposition.mockResolvedValue(undefined);
+    const confirmer = vi.spyOn(window, "confirm").mockReturnValue(true);
+    rendre();
+    fireEvent.click(await screen.findByRole("tab", { name: /Propositions 7/ }));
+
+    // smart_girl manque de tout (aucune source, 3,4 jours de réserve) : il passe avant History, même avec une moins bonne carte.
+    await waitFor(() => expect(screen.getByTestId("besoin-L1")).toHaveTextContent("0 source active · réserve 3,4 j · 40 passages par jour"));
+    const groupes = () => [...document.querySelectorAll<HTMLElement>("[data-groupe-label]")];
+    expect(groupes().map((g) => g.dataset.groupeLabel)).toEqual(["L1", "L7", "concepts"]);
+    expect(screen.getByTestId("besoin-L7")).toHaveTextContent("3 sources actives · réserve 30 j · 10 passages par jour");
+    const smart = groupes()[0]!;
+    expect(smart).toHaveTextContent("réserve basse");
+    expect(smart).toHaveTextContent("peu de sources");
+    expect(groupes()[1]).not.toHaveTextContent("réserve basse");
+    // Les 4 meilleures cartes d'abord ; la 5e se déplie.
+    const cartes = (g: HTMLElement) => [...g.querySelectorAll<HTMLElement>("[data-proposition]")].map((t) => t.dataset.proposition);
+    expect(cartes(smart)).toEqual(["smart.88", "smart.81", "smart.75", "smart.70"]);
+    fireEvent.click(within(smart).getByRole("button", { name: "Voir l'autre carte" }));
+    expect(cartes(smart)).toEqual(["smart.88", "smart.81", "smart.75", "smart.70", "smart.60"]);
+    // Sous son label, la carte ne répète pas « pour smart_girl » : elle dit son jour de dépôt.
+    const tuile = smart.querySelector<HTMLElement>('[data-proposition="smart.60"]')!;
+    expect(tuile).not.toHaveTextContent("pour smart_girl");
+    expect(tuile).toHaveTextContent("déposée le 19 nov.");
+
+    // Une carte : « Refuser », une raison toute prête, c'est fait ; « Annuler » la remet à décider.
+    fireEvent.click(within(tuile).getByRole("button", { name: "Refuser" }));
+    fireEvent.click(within(tuile).getByRole("menuitem", { name: "Ne colle pas à l'app" }));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("s2", "refuse", "Ne colle pas à l'app du label : ses sujets ou son public ne mènent pas vers l'app."));
+    expect(await screen.findByTestId("info")).toHaveTextContent("@smart.60 refusé");
+    fireEvent.click(within(screen.getByTestId("info")).getByRole("button", { name: "Annuler" }));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledWith("s2", "propose"));
+
+    // Tout le label d'un coup, avec la même raison, après confirmation.
+    prop.deciderProposition.mockClear();
+    fireEvent.click(within(smart).getByRole("button", { name: "Refuser les 5" }));
+    fireEvent.click(within(smart).getByRole("menuitem", { name: "Thème qu'on ne veut pas" }));
+    expect(confirmer).toHaveBeenCalledWith(expect.stringContaining("Refuser les 5 propositions de smart_girl affichées ?"));
+    await waitFor(() => expect(prop.deciderProposition).toHaveBeenCalledTimes(5));
+    expect(prop.deciderProposition).toHaveBeenCalledWith("s4", "refuse", "Thème qu'on ne veut pas sur nos comptes.");
+    expect(await screen.findByTestId("info")).toHaveTextContent("5 propositions refusées");
+    confirmer.mockRestore();
+  });
+
   it("une proposition vers le prochain batch : son label proposé est présélectionné ; on peut prendre un label de l'OS sans bloc, en créer un, ou n'en mettre aucun", async () => {
     api.lireComptes.mockResolvedValue([]);
     api.rafraichirMiniatures.mockResolvedValue(undefined);
@@ -404,6 +480,7 @@ describe("page Bible", () => {
     expect(await screen.findByLabelText("Label")).toHaveValue("k3");
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p2", "prochain_batch", expect.objectContaining({ id: "k3" })));
+    await fenetreFermee();
 
     // Un label de l'OS sans bloc : présélectionné aussi, son bloc est créé à l'envoi.
     fireEvent.click(within(tuile(/@pour\.history/)).getByRole("button", { name: "Prochain batch" }));
@@ -411,6 +488,7 @@ describe("page Bible", () => {
     fireEvent.click(screen.getByRole("button", { name: "Envoyer" }));
     await waitFor(() => expect(api.carteDuLabel).toHaveBeenCalledWith("L7"));
     await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p5", "prochain_batch", expect.objectContaining({ id: "k7", label_id: "L7" })));
+    await fenetreFermee();
 
     // Un concept : on crée son label, tout de suite dans l'OS, et le compte part prêt.
     fireEvent.click(within(tuile(/@un\.concept/)).getByRole("button", { name: "Prochain batch" }));
@@ -425,6 +503,7 @@ describe("page Bible", () => {
     await waitFor(() => expect(api.creerCarte).toHaveBeenCalledWith({ nom: "tableaux_secrets", section: "sophia", description: "", genre: "femme" }));
     await waitFor(() => expect(api.validerCarte).toHaveBeenCalledWith("k8"));
     await waitFor(() => expect(prop.passerDansLaBible).toHaveBeenCalledWith("p6", "prochain_batch", expect.objectContaining({ id: "k8", label_id: "L8", badge: "existe" })));
+    await fenetreFermee();
 
     // Sans label : possible (le compte attendra son label dans le prochain batch).
     fireEvent.click(within(tuile(/@un\.concept/)).getByRole("button", { name: "Prochain batch" }));
